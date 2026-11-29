@@ -2,6 +2,8 @@
 
 Added 29 November 2026 from "Lung Cancer MDT, SCTS Education – ST4 Cardiothoracic Course", Getinge Education Centre, Derby, 17 November 2026 (course directors May Al-Saraf and Nathan Burnside; faculty Nathan Burnside, Cheika Kennedy, Sangary Kathirgamakarthigeyan, Helen Weaver, Harry Pick, Michael Shackcloth). Read in full from Tobin's uploaded PDF of the 336-slide deck, the title slide and slides 1 to 6, 18 and 56; slide numbers in these sections are the numbers printed on the slides (corrected 29 November 2026: first given as PDF page numbers, one higher). The scans are real; all 30 cases are fictional.
 
+Slide numbers: every MDT course section (cases 1 to 30 and this principles section) cites the number printed on the slide, which is one lower than the PDF page (corrected 29 November 2026: cases 1–3, 25–30 and this section first cited PDF pages and have been renumbered).
+
 ### Why the MDT matters (as taught, ST4 course slides, slide 2)
 
 - Lung cancer MDTs are a staple of thoracic surgery; surgeons often sit on two or three a week. Their job is an investigation and management plan for each patient.
