@@ -1,0 +1,113 @@
+[
+ {
+  "fig": "d25_action_potential",
+  "slug": "c19",
+  "anchor": "Calcium entering through L-type channels gives 20 to 25% of the calcium",
+  "caption": "Ventricular myocyte action potential, phases 0 to 4 with the channel events, against the slower spontaneously depolarising nodal cell, with excitation-contraction coupling. Schematic drawn for these notes from this section (TSRA chapter as quoted); voltages other than the resting values not to scale."
+ },
+ {
+  "fig": "d25_pvr_history",
+  "slug": "c19",
+  "anchor": "WHO meeting: PH = mPAP >25 mm Hg at rest",
+  "caption": "Timeline of the pulmonary hypertension thresholds from the 1973 WHO meeting to the 2022 ESC/ERS guideline, with the mPAP and PVR cut-offs set at each step. Drawn for these notes from Triantafyllou and Maron, Adv Pulm Hypertens 2023, as summarised in this section."
+ },
+ {
+  "fig": "d25_pvr_outcomes",
+  "slug": "c19",
+  "anchor": "Lowering mPAP to 20 mm Hg alone adds few patients",
+  "caption": "Chart: 1- and 5-year mortality by PVR above or below 2.2 WU in VA-CART, and 7-year survival by PVR 2 WU in Xanthouli's systemic sclerosis cohort. Drawn for these notes from the outcome table in this section (Triantafyllou and Maron 2023)."
+ },
+ {
+  "fig": "d25_modality_grid",
+  "slug": "c9",
+  "anchor": "Choice depends on haemodynamic stability, contrast allergy, renal function, tolerance",
+  "caption": "Performance of CT, MRI, TTE, TOE and abdominal ultrasound for aortic imaging on eight measures, shaded by grade. Drawn for these notes from Table 5 of the ACC/AHA 2022 aortic guideline as given in this section."
+ },
+ {
+  "fig": "d25_aaa_intervals",
+  "slug": "c9",
+  "anchor": "Rupture risk rises above 5.5 cm in men and 5.0 cm in women",
+  "caption": "Chart: ultrasound surveillance interval for AAA before repair by diameter and sex (every 3 years, 12 months, 6 months), with the CT and MRI exceptions. Drawn for these notes from the ACC/AHA 2022 recommendations (section 6.4.3.2, Figure 20) in this section."
+ },
+ {
+  "fig": "d25_repair_surveillance",
+  "slug": "c9",
+  "anchor": "Open thoracic repair is durable: reintervention 1 to 7% at 10 years",
+  "caption": "Imaging schedules after TEVAR, open thoracic repair, EVAR, open AAA repair and acute dissection or IMH on one time axis, by modality. Drawn for these notes from the ACC/AHA 2022 surveillance recommendations in this section and the AAS surveillance table in the next ACC/AHA section; yearly marks are arrangement schematic."
+ },
+ {
+  "fig": "d25_ccs_likelihood",
+  "slug": "c9",
+  "anchor": "Categories: very low ≤5%, low >5–15%, moderate >15–50%",
+  "caption": "Chronic coronary syndrome: the five RF-CL likelihood bands, the first test for each, and annual MI or death in the lower three bands. Drawn for these notes from the 2024 ESC chronic coronary syndromes guideline as summarised in this section (Figures 4 and 6 to 8, Recommendation Tables 3 and 13)."
+ },
+ {
+  "fig": "d25_sequential_testing",
+  "slug": "c9",
+  "anchor": "Sequential testing examples (Figure 8): pre-test 27% with positive CCTA gives 40%",
+  "caption": "Chart: how two positive tests raise the likelihood of obstructive CAD from 27% to 82%, and two negative tests lower it from 60% to under 5%. Drawn for these notes from the worked examples in this section (2024 ESC CCS guideline, Figure 8)."
+ },
+ {
+  "fig": "d25_lvad_numbers",
+  "slug": "c18",
+  "anchor": "Since the 2018 United States allocation change, over 70% of devices",
+  "caption": "Chart: continuous-flow LVAD survival at 1 and 2 years against first-year infection and GI bleeding, right heart failure and disabling stroke (HeartMate 3, MOMENTUM 3). Drawn for these notes from the figures in this section (TSRA)."
+ },
+ {
+  "fig": "d25_stich_10y",
+  "slug": "c18",
+  "anchor": "No mortality benefit at 4 years; at 9.8 years all-cause death",
+  "caption": "Chart: all-cause and cardiovascular death at 9.8 years in STICH, medical therapy against CABG, with REVIVED-BCIS2 and the ESC 2024 recommendation alongside. Drawn for these notes from the revascularisation summary table in this section (2024 ESC CCS guideline)."
+ },
+ {
+  "fig": "d25_pmr_algorithm",
+  "slug": "c1",
+  "anchor": "Figure 11 algorithm (asymptomatic): LV dysfunction → MV surgery, preferably repair (I)",
+  "caption": "Severe primary MR decision pathway: symptomatic patients by surgical risk and TEER suitability, asymptomatic patients through LV dysfunction, the three-of-four rule, AF or pulmonary hypertension and LA dilatation to watchful waiting. Drawn for these notes from the Figure 11 summary and Recommendation Table 6 in this section (2025 ESC/EACTS)."
+ },
+ {
+  "fig": "d25_imr_repair_replace",
+  "slug": "c1",
+  "anchor": "Ischaemic MR, repair or replace: this 2011 BET",
+  "caption": "Chart: early mortality and 5-year survival after repair against replacement for ischaemic MR in the four series of the 2011 ICVTS best evidence topic (Murphy et al.). Drawn for these notes from the numbers quoted in this section."
+ },
+ {
+  "fig": "d25_class_shifts",
+  "slug": "c20",
+  "anchor": "Routine OAC after TAVI without baseline indication not recommended",
+  "caption": "Class of recommendation for transcatheter therapies, 2021 against 2025: five moved up, one moved down, seven new. Drawn for these notes from the recommendation tables in this section (2025 ESC/EACTS Tables 3 and 4)."
+ },
+ {
+  "fig": "d25_transcatheter_2026",
+  "slug": "c20",
+  "anchor": "Viva point: a fully transseptal replacement is now feasible",
+  "caption": "Chart: ENCIRCLE two-year outcomes after transseptal SAPIEN M3 mitral replacement, and new MRI brain lesion volume with ProtEmbo, Sentinel or no protection in PROTEMBO IDE. Drawn for these notes from the trial summaries in this section (ACC summaries of TCT 2026 and ACC.26)."
+ },
+ {
+  "fig": "d25_pvr_fallot",
+  "slug": "c3",
+  "anchor": "How this differs from the tab's table:",
+  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the four indications with class and level, the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in this section (Gurvitz et al., Circulation 2026)."
+ },
+ {
+  "fig": "d25_pericardial_volumes",
+  "slug": "k17",
+  "anchor": "Tamponade risk about 2.2% a year; routine drainage no longer advised",
+  "caption": "Chart: normal pericardial fluid, the volume before the heart shadow enlarges, and the tamponade volume with fast against slow accumulation, with the effusion size grades by echo-free space. Drawn for these notes from the pericardial numbers in this card (Cardiac 16; ESC 2025; TSRA ch. 86)."
+ },
+ {
+  "md": "### Aortic imaging modalities at a glance (EACTS/STS 2024)\n\n| Modality | Strengths | Limits | Best use |\n|---|---|---|---|\n| CT | Very high sensitivity and specificity for acute aortic syndromes, trauma and aneurysm; fast, 3D, widely available; minimum standard isotropic 1 mm | Radiation (avoid cumulative dose in the young); iodinated contrast; needs ECG triggering or fast acquisition for root and ascending aorta | Mainstay for suspected AAS: non-contrast series first, arterial phase thoracic inlet to femoral arteries, portal venous phase for abdominal malperfusion |\n| MRI | Only other modality with 3D coverage and adequate resolution; best soft-tissue contrast; ventricular and valve function and flow; no ionising radiation | Stent and metal artefact, long acquisition, lower spatial resolution than CT, poor access to unstable patients | Aortic wall inflammation; congenital malformations; serial imaging in the young; when radiation must be avoided (pregnancy) |\n| TTE | Commonest initial test; bedside; shows aortic regurgitation, LV dysfunction, tamponade | Tends to overestimate diameters and vary between observers | Root, ascending aorta and aortic valve; longitudinal monitoring if well seen; helps diagnose coarctation and patent ductus |\n| TOE | High-resolution images of most of the thoracic aorta; aortic valve anatomy and function | Short distal ascending segment hidden by the tracheal shadow | Intraoperative guidance in AAS; true and false lumen before and after repair; intubated unstable ICU patients |\n| IVUS | Landing zone, size, tortuosity, plaque, calcification, branches, filling defects; true against false lumen | Little used (alternatives, cost) | Guiding complex thoraco-abdominal endovascular work |\n| Abdominal ultrasound | Screening and monitoring; detects plaque, mural thrombus, rupture, fistula | Interobserver variability, obesity, bowel gas | AAA screening and monitoring (AAA over 30 mm, anteroposterior diameter, outer edge to outer edge); EVAR follow-up, contrast for endoleak |\n\nSource: summarised from this section (EACTS/STS 2024 aortic guideline, diagnostic work-up and aortic imaging).",
+  "slug": "c9",
+  "anchor": "Limits: interobserver variability, obesity, bowel gas. Also detects plaque"
+ },
+ {
+  "md": "### Rheumatic against degenerative (MAC) mitral stenosis at a glance\n\n| | Rheumatic mitral stenosis | Degenerative mitral stenosis with MAC |\n|---|---|---|\n| Who | Commonest cause of MS and of valve-disease death worldwide; commoner in females | Elderly and comorbid; age-dependent; commoner in females; MAC raises AF, stroke and death risk |\n| Lesion | Leaflet thickening and fibrosis, commissural fusion, subvalvular shortening | Calcium extending into the leaflets or subvalvular apparatus, sometimes with MR; no commissural fusion |\n| Assessment | Echo screens and grades; 2D planimetry is the usual MVA measure; TOE in every PMC candidate to exclude LA thrombus | Echo limited by shadowing, planimetry less reliable; TOE used liberally; ECG-gated CT is necessary to map calcium (usually posterior) |\n| Severity marker | Clinically severe at MVA 1.5 cm² or less with clinical factors | Mean transmitral gradient linked to mortality regardless of MR |\n| Percutaneous option | PMC first line for suitable anatomy (I B) | Not amenable to PMC |\n| Operation or device | Surgery if PMC unsuitable (I C); repair harder than in primary MR, replacement more often | Repair or replacement with extensive decalcification and annular patch in selected patients (mortality under 5%); TMVI may be considered (IIb C) |\n| Evidence and outlook | Restenosis after PMC usually means surgical replacement | No RCT evidence; mortality 10% to 30% within 1 year even after successful treatment |\n\nSource: summarised from this section (2025 ESC/EACTS valvular heart disease guidelines, mitral stenosis).",
+  "slug": "c1",
+  "anchor": "Dedicated TMVI devices encouraged (appear safer)"
+ },
+ {
+  "md": "### TAVI in special anatomy and situations at a glance\n\n| Situation | Key points (2025 ESC/EACTS) |\n|---|---|\n| Bicuspid stenosis | Excluded from the landmark trials; NOTION-2 BAV subgroup 7 against 2 events (HR 3.8, P = 0.07); more stroke, annular rupture and PVL in some series; TAVI may be considered at increased surgical risk (IIb B) |\n| Pure aortic regurgitation | Non-dedicated valves are off-label; a second valve in about 10%; dedicated devices reduce migration but pacemaker rate 24%; TAVI may be considered if ineligible for surgery (IIb B) |\n| Small annulus | Supra-annular designs reduce patient-prosthesis mismatch |\n| Radiation-induced stenosis | TAVI proposed on limited observational data |\n| Cancer | TAVI or SAVR by life expectancy and prognosis; complication rates similar; involve oncologists |\n| Cardiogenic shock from AS | Shock in 1.6% to 3.2% of AS admissions; TAVI has largely replaced balloon valvuloplasty; 30-day mortality 13% to 19% |\n| Acute aortic regurgitation | Surgery preferred; TAVI only case reports or valve-in-valve; rapid pacing as a temporary bridge |\n| LV thrombus or endocarditis | Relative contraindications to TAVI |\n\nSource: summarised from this section (2025 ESC/EACTS valvular heart disease guidelines, TAVI evidence and special situations).",
+  "slug": "c20",
+  "anchor": "Acute AR: surgery preferred; TAVI only case reports or valve-in-valve."
+ }
+]

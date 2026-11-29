@@ -1,0 +1,107 @@
+[
+ {
+  "fig": "d21_lima_anatomy",
+  "slug": "c12",
+  "anchor": "Intimal injury from grasping; heat through clips; deep intramyocardial dissection; root vent off during arteriotomy",
+  "caption": "Left internal mammary artery: origin as the second branch of the first part of the subclavian, course 0.5 to 1 cm lateral to the sternal edge, division at the sixth space into superior epigastric and musculophrenic arteries, and the takedown steps. Arrangement schematic, not to scale, drawn for these notes from the mammary anatomy and takedown rows in this section (TSRA Primer, Layton GR)."
+ },
+ {
+  "fig": "d21_coronary_anastomosis",
+  "slug": "c12",
+  "anchor": "Kinks, twists and tension; calcified aorta (palpate first); retained punch tissue; uneven bites",
+  "caption": "Distal and proximal coronary anastomoses with the numbers from the steps: arteriotomy about 1.5 times the vessel diameter beyond the lesion, graft bevelled at about 30 degrees with a heel slit, parachuted 7-0 polypropylene heel to toe; 3 to 4 mm aortotomy and punch, hood at about 30 degrees and 20% larger than the hole, 6-0 polypropylene. Arrangement schematic drawn for these notes from the steps in this section and the arteriotomy row of the previous section (TSRA Primer, Shah AM and Layton GR)."
+ },
+ {
+  "fig": "d21_decs_sirs_forest",
+  "slug": "c14",
+  "anchor": "Two large trials, two different steroids, both negative on their primary end point.",
+  "caption": "Forest plot of relative risks with 95% confidence intervals: DECS (dexamethasone, 4494 patients) composite, components, infection and age subgroups; SIRS (methylprednisolone, 7507 patients) 30-day death and death or major morbidity; and the SIRS kidney substudy. Chart drawn for these notes from the DECS and SIRS tables in this section (Dieleman, JAMA 2012; Whitlock, Lancet 2015; Garg, CMAJ 2019)."
+ },
+ {
+  "fig": "d21_bypass_kidney_lung",
+  "slug": "c14",
+  "anchor": "IV balanced amino acid infusion perioperatively, including during CPB, to reduce AKI",
+  "caption": "Kidney and lung protection on bypass: AKI with a higher against a lower MAP target (two RCTs), AKI with intravenous amino acids, and the MECANO and PROVECS ventilation trials. Chart drawn for these notes from the trial results in this section (2024 EACTS/EACTAIC/EBCP bypass guideline, sections 7.7 and 7.8)."
+ },
+ {
+  "fig": "d21_pk_mechanisms",
+  "slug": "c14",
+  "anchor": "Give intravenous anaesthetics and opioids during bypass at doses at least as high",
+  "caption": "Where each pharmacokinetic mechanism acts on bypass (prime, circuit adsorption, oxygenator, cooling, ultrafiltration, isolated lungs, brain sensitivity), with the guideline's dosing rule. Arrangement schematic drawn for these notes from the mechanism table and practical rule in this section (2024 EACTS/EACTAIC/EBCP bypass guideline, sections 7.4 and 9.11)."
+ },
+ {
+  "fig": "d21_pbm_transfusion",
+  "slug": "c14",
+  "anchor": "Cochrane (25 RCTs, elective CPB surgery): PRBC transfusion",
+  "caption": "Transfusion off-pump against on-pump in the CORONARY and GOPCABE secondary analyses, and the relative risk of red-cell transfusion with cell salvage (Cochrane, network meta-analysis, and with restrictive triggers plus point-of-care testing). Chart drawn for these notes from the numbers in this section (2024 EACTS/EACTAIC/EBCP patient blood management guideline)."
+ },
+ {
+  "fig": "d21_rehab_phases",
+  "slug": "c10",
+  "anchor": "Viva point: phase numbers are old shorthand; the BACPR standards",
+  "caption": "Cardiac rehabilitation phases 1 to 4 with their setting, timing and content, and the BACPR timings to quote now. Timeline drawn for these notes from the phase table in this section (SIGN 57, 2002) and the BACPR viva point."
+ },
+ {
+  "fig": "d21_four_topics",
+  "slug": "c10",
+  "anchor": "Professional, business or financial conflicts of interest? Other parties with legitimate interest",
+  "caption": "The four topics (medical indications, patient preferences, quality of life, contextual features), the principles behind each and their key questions, around the case. Arrangement schematic drawn for these notes from the four principles and the four-topics table in this section (TSRA ch. 125)."
+ },
+ {
+  "fig": "d21_vhd_cad_pathway",
+  "slug": "c10",
+  "anchor": "ACTIVATION: PCI of ≥70% lesions failed non-inferiority, more bleeding",
+  "caption": "Coronary assessment before a valve intervention (CCTA, invasive angiography or none, by pre-test likelihood and procedure) and revascularisation thresholds by the primary valve procedure (CABG with surgery, PCI with TAVI), with classes. Decision pathway drawn for these notes from Recommendation Table 1 and its evidence in this section (2025 ESC/EACTS valvular heart disease guidelines)."
+ },
+ {
+  "fig": "d21_inr_targets",
+  "slug": "c10",
+  "anchor": "Prothrombotic factors: inherited or acquired hypercoagulable state, LVEF <35%, AF with significant MS",
+  "caption": "INR target and range for mechanical valves by valve type and position and by prothrombotic factors, shown as ranges on an INR scale. Chart drawn for these notes from Table 10 as given in this section (2025 ESC/EACTS valvular heart disease guidelines)."
+ },
+ {
+  "fig": "d21_antithrombotic_lanes",
+  "slug": "c10",
+  "anchor": "No DAPT, no DOAC (III); low-dose ASA 12 months (I), then ASA long term (IIb)",
+  "caption": "Antithrombotic therapy over time (surgery, 3 months, 12 months, long term) after mechanical and biological valves, TAVI and repair without another indication for anticoagulation, with classes and the 2025 ESC/EACTS difference for repair. Timeline drawn for these notes from the Figure 3 and Figure 4 summaries in this section (2024 EACTS perioperative medication guideline) and the 2025 ESC/EACTS valve guideline as quoted in this tab."
+ },
+ {
+  "fig": "d21_abi_ruler",
+  "slug": "c10",
+  "anchor": "Ankle pressure <50 mmHg, toe pressure <30 mmHg or TcPO2 <30 mmHg",
+  "caption": "The ankle-brachial index scale: 0.90 or less confirms PAD, over 1.40 means non-compressible arteries; the WIfI ischaemia grades with their ABI, ankle and toe pressures; when to use toe pressure; and CLTI haemodynamics. Chart drawn for these notes from the haemodynamic tests table and WIfI Table 8 in this section (2024 ESC PAAD guidelines)."
+ },
+ {
+  "fig": "d21_nascet_ecst",
+  "slug": "c10",
+  "anchor": "where B is the distal normal ICA diameter",
+  "caption": "How NASCET and ECST measure internal carotid stenosis (residual lumen A, distal normal ICA B, estimated original bulb C), the recommendation classes, and the ECST equivalent of each NASCET grade. Arrangement schematic and chart drawn for these notes from the definitions, Figure 17 values and Recommendation Table 23 as given in this section (2024 ESC PAAD guidelines, section 8.2)."
+ },
+ {
+  "fig": "d21_stress_ulcer",
+  "slug": "c10",
+  "anchor": "Perioperative gastroprotection, preferably a PPI rather than an H2 blocker, to prevent GI bleeding",
+  "caption": "Active ulcer after cardiac surgery with rabeprazole, ranitidine and teprenone in a 210-patient RCT, with the incidence and mortality of upper GI bleeding. Chart drawn for these notes from the stress ulcer prophylaxis text in this section (2024 EACTS perioperative medication guideline)."
+ },
+ {
+  "fig": "d21_gdmt_persistence",
+  "slug": "c10",
+  "anchor": "Swedish CABG cohort (nearly 30,000): statins dispensed 94% at 6 months, 77% at 8 years",
+  "caption": "Persistence of secondary prevention after CABG: drugs dispensed at 6 months and 8 years in the Swedish cohort, and the proportion of CABG patients on combined therapy in five CABG against PCI trials. Chart drawn for these notes from the postoperative optimisation text in this section (2024 EACTS perioperative medication guideline)."
+ },
+ {
+  "md": "### Valve disease and pregnancy at a glance\n\n| Situation | Key numbers and action |\n|---|---|\n| Correct before conception | MS with MVA <1.5 cm², even if asymptomatic; severe AS with symptoms, abnormal exercise test or LV systolic dysfunction; Marfan aorta >45 mm (may be considered at 40 to 45 mm with dissection risk factors); BAV aneurysm ≥50 mm |\n| Prosthesis needed before pregnancy | BHV recommended; avoid MHV (VKA teratogenicity, bleeding); Ross may be considered at expert centres |\n| Haemodynamics | Stenotic gradients rise by about 50%, mainly between first and second trimesters; regurgitation causes problems only in high-risk cases |\n| Mitral stenosis | HF in one third with MVA <1.5 cm² and one half with MVA <1.0 cm², mostly second trimester; PMC if symptoms or SPAP >50 mmHg persist despite diuretics and beta-1-selective blockers, preferably after week 20 |\n| Aortic stenosis | Usually tolerated if prior exercise tolerance normal; HF in up to 25% of symptomatic patients; TAVI in very selected patients, balloon valvuloplasty an alternative |\n| Surgery on bypass | High fetal loss: only for maternal life-threatening conditions when transcatheter treatment is impossible or failed |\n| Mechanical valve (cohort of 212 women) | Valve thrombosis 4.7%, haemorrhage 23.1%. Warfarin ≤5 mg/day: continue throughout, switch to UFH before delivery. Higher doses: dose-adjusted LMWH at least twice daily with strict anti-Xa monitoring in the first trimester |\n| Delivery | Vaginal first choice; caesarean for obstetric indication, severe MS or AS, ascending aorta >45 mm, severe PH, or labour starting on OAC |\n\nSource: summarised from the 2025 ESC/EACTS valvular heart disease guidelines (pregnancy sections), as given in this section.",
+  "slug": "c10",
+  "anchor": "BHV and planned pregnancy: lifetime management; valve-in-valve may bridge to later MHV."
+ },
+ {
+  "md": "### Monitoring on bypass at a glance\n\n| Monitor | Key numbers and points | Recommendation |\n|---|---|---|\n| Arterial line flow | Measure close to the patient; roller-pump calculated flow, or flow measured upstream of open shunts, overestimates delivered flow and corrupts DO2 | Ultrasonic arterial line flow (I C) |\n| DO2 | Suggested as the standard for judging arterial flow; only 38% of survey respondents monitored it regularly | Continuous SvO2 and HCT (I B); blood gases (I C) |\n| Cerebral oximetry (NIRS) | Warning: low baseline (rScO2 below 50%) and intraoperative decrements; less delirium and cognitive dysfunction with NIRS algorithms in meta-analyses of 7 and 14 RCTs | NIRS-guided algorithms (IIa B) |\n| Processed EEG | NAP5 awareness 0.02%; BIS falls about 1.2 units per °C of cooling | To reduce awareness and excessive depth (IIa B) |\n| Transcranial Doppler | Not standard: equipment, expertise, acoustic window; links to outcome unproven | During selective cerebral perfusion (IIb C) |\n| Pulmonary artery catheter | Use fell from 35 to 40% to 9 to 28% of cases; no mortality difference, shorter stay; PA rupture 0.03 to 0.2% | Selected cases to reduce length of stay (IIa B) |\n| Pulse contour CO | Percentage error 41 to 49% against an accepted 30% or less | Selected patients only (IIb B) |\n| TOE | STS use 40% (2011) to 62% (2019), linked to lower mortality; perforation 0.01%; UK morbidity 0.08%, mortality 0.03% | Unless absolutely contraindicated (I B) |\n\nSource: summarised from the 2024 EACTS/EACTAIC/EBCP bypass guideline, section 6, as given in this section.",
+  "slug": "c14",
+  "anchor": "TOE in cardiac surgery unless absolutely contraindicated"
+ },
+ {
+  "md": "### Separation from bypass and adverse events at a glance\n\n| Topic | Numbers and points | Recommendation |\n|---|---|---|\n| Weaning checklist | No perfusionist checklist study; in simulation, anaesthetists with a checklist did 5 of 9 tasks significantly better | Checklist before weaning (I C) |\n| Difficult weaning | Rising vasoactive or inotropic doses, failed first attempt, or a device needed to separate. Predictors: reduced LVEF, mitral, aortic or tricuspid regurgitation, urgent or emergency surgery, long CPB | Multidisciplinary approach (I B); no forced weaning with high-dose drugs (III B); short-term MCS should be considered (IIa B) |\n| Adverse events | 1 per 138 perfusions (USA), 1 per 198 (France), 1 per 15 (Netherlands); serious events 1:2500, 1:1453, 1:1236 | Checklists, SOPs, simulation, multidisciplinary review (I B); reporting systems (I C) |\n| Oxygenator high-pressure excursions | 1.14% and 1.8% (37 of 2024); linked to large BSA, high HCT on CPB, previous stroke, emergency surgery | Proposed algorithm: heparin, AT, epoprostenol and haemodilution to avoid an oxygenator change |\n| Iatrogenic aortic dissection | 0.06 to 0.6 (unit not stated in source); arterial cannula or cross-clamp site; mortality about 30% if found early, higher if missed | Echocardiography central to diagnosis |\n| Air embolism | From circuit, field or vascular access; VAVD adds risk | TOE confirms; drugs, oxygenation, hypothermia, RCP; hyperbaric oxygen if available |\n| Human factors | Communication failures in 10% of 908 potentially preventable deaths (Australian study); perfusionist stress peaks at start and end of bypass | Critical-event checklists shorten time to decision |\n\nSource: summarised from the 2024 EACTS/EACTAIC/EBCP bypass guideline, sections 11 and 12, as given in this section.",
+  "slug": "c14",
+  "anchor": "Establish adverse event reporting systems per clinical and national regulations"
+ }
+]

@@ -501,3 +501,84 @@ Length-of-stay data were available for 102 patients and breathlessness data for 
 - Both co-primary end points were negative: adding a catheter did not shorten hospital stay or improve breathlessness.
 - The secondary result is large: a tenfold reduction in repeat pleural procedures. Combined thoracoscopy, poudrage and catheter is a reasonable choice for patients who want fewer return visits, at the cost of the catheter itself (three related serious events).
 - Surgical relevance: this is a physician-thoracoscopy trial, but the same logic applies to VATS pleurodesis with a catheter placed at the same procedure (the IPC-PLUS idea, already in this tab, of talc and catheter together). The BTS 2023 recommendations in this tab are unchanged.
+
+## Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 312 to 315 and 320 (case 29 in Thoracic 8). Checked against the BTS 2018 and TSRA sections in this tab and two new sources. (1) Emri SA. The Cappadocia mesothelioma epidemic: its influence in Turkey and abroad. Ann Transl Med 2017;5(11):239, doi:10.21037/atm.2017.04.06; online full text read through a summarising tool. (2) IASLC Mesothelioma Staging Project: proposals for revisions of the T descriptors for the forthcoming ninth edition of the TNM classification of pleural mesothelioma. J Thorac Oncol 2024 (PubMed 38521202); abstract only, author list and pages not captured.
+
+### Course points that are new or different here
+| Point | As taught | Check |
+|---|---|---|
+| Site | Pleura 87% of mesotheliomas; also peritoneum and pericardium (slide 312) | Not checked |
+| Causes | Asbestos (especially blue and brown fibres): building, brakes, shipbuilding, railways, and wives and children through household exposure. Asbestos-like materials, SV40 virus, ionising radiation, genetic factors (slide 312) | Household exposure is in BTS 2018 (above). The rest was not checked |
+| Tuzköy, Cappadocia | Listed under genetic factors, "50% mesothelioma death rate" (slide 312) | Emri 2017: the fibre is erionite, a fibrous mineral found in the village rock, air and patients' lungs, at least as potent as asbestos. Mesothelioma caused over 50% of deaths in Karain, Tuzköy and old Sarihidir; Karain had no excess asbestos. Pedigrees showed autosomal dominant susceptibility: a gene-environment interaction. Later BAP1 work in US and European families supports the model |
+| Subtype shares | Epithelioid 50 to 70% (poor survival), sarcomatoid 10 to 20% (very poor), mixed 20 to 30%; also desmoplastic and other rare forms (slide 313) | TSRA (above) gives epithelioid 55%, sarcomatoid 22%, biphasic 24%: broadly similar, with a higher sarcomatoid share |
+| Biopsy | Must show tumour invading the chest wall. Small awake-thoracoscopy biopsies may miss the full thickness; if awake, warn the patient and take generous biopsies. Cytology cannot show invasion and rarely gives a definitive diagnosis (slide 313) | Consistent with BTS 2018 (do not rely on cytology alone, D) and the full-thickness biopsy line from the FRCS Atlas above |
+| BTS surgical grades | VATS partial pleurectomy not in preference to talc (A); no EPP (B); no EPD outside a trial (D) (slide 315) | Confirmed against BTS 2018 above |
+| ASCO 2025 by procedure | P/D the preferred lung-sparing operation; EPD preferred over EPP when maximal cytoreduction is pursued; EPP only in highly selected patients at centres of excellence (slide 315) | Not checked: the guideline text was not read. A news summary (Targeted Oncology, March 2025) reports surgery only for carefully selected early-stage epithelioid disease, in high-volume centres, after MDT review, and never on anatomical resectability alone |
+
+### Clinical T, 9th edition
+The slide (315) gives the new clinical T categories. The IASLC abstract confirms the method: recursive partitioning on the sum of maximal pleural thicknesses (Psum) gave cut-points of 12 and 30 mm, and maximal fissural thickness (Fmax) over 5 mm carried a poor prognosis. Size criteria are added to cT1 to cT3; cT4 and all pathological T descriptors are kept; fissural invasion becomes pT2. The abstract does not spell out each cT category or how Psum is measured; those details below are from the slide.
+
+| cT | Definition (slide 314) |
+|---|---|
+| cT1 | Ipsilateral pleura only; Psum 12 mm or less and Fmax 5 mm or less; no fissural involvement |
+| cT2 | Psum 12 mm or less with fissural involvement (Fmax over 5 mm), mediastinal fat invasion or a solitary focus of chest wall soft-tissue invasion; or Psum over 12 to 30 mm, with or without these |
+| cT3 | Ipsilateral pleura with Psum over 30 mm, with or without fissural involvement, mediastinal fat invasion or a solitary chest wall soft-tissue focus |
+| cT4 | Diffuse chest wall soft tissue, or chest wall invasion with rib involvement; mediastinal organs (oesophagus, trachea, heart, great vessels) or spine; through the diaphragm or pericardium; contralateral pleura; malignant pericardial effusion |
+
+N1: ipsilateral intrathoracic nodes, including hilar, bronchopulmonary, mediastinal, subcarinal, internal mammary, intercostal and peridiaphragmatic. N2: contralateral intrathoracic, or any supraclavicular. M1: distant metastasis (slide 314). This replaces the 8th-edition T descriptors given in the TSRA section above, which were defined by invasion alone.
+
+!fig f76_meso_ct9 | Clinical T for pleural mesothelioma, 9th edition: Psum cut-points (12 and 30 mm) and Fmax (5 mm) define cT1 to cT3; cT4 is defined by invasion. Drawn for these notes from the ST4 course slides (slide 314); cut-points checked against the IASLC T-descriptor abstract (J Thorac Oncol 2024)
+
+Course emphasis (slide 320): mesothelioma staging differs from lung cancer; cytoreductive surgery only within a trial.
+
+## Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years
+
+Added 29 November 2026, prompted by the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 316 to 319. Sources: (1) Treasure T, Lang-Lazdunski L, Waller D, et al., for the MARS trialists. Extra-pleural pneumonectomy versus no extra-pleural pneumonectomy for patients with malignant pleural mesothelioma: clinical outcomes of the Mesothelioma and Radical Surgery (MARS) randomised feasibility study. Lancet Oncol 2011;12(8):763-772, doi:10.1016/S1470-2045(11)70149-8. PMC full text read (PMC3148430). (2) Rintoul RC, Ritchie AJ, Edwards JG, et al. Efficacy and cost of video-assisted thoracoscopic partial pleurectomy versus talc pleurodesis in patients with malignant pleural mesothelioma (MesoVATS): an open-label, randomised, controlled trial. Lancet 2014;384(9948):1118-1127. Abstract read (PubMed 24942631). (3) Scherpereel A, et al. Five-year outcomes of CheckMate 743. J Clin Oncol 2026, doi:10.1200/JCO-25-01328. The paper was not opened; figures are from the ASCO Post (March 2026) and OncoDaily (February 2026) reports, which agree.
+
+This replaces the unchecked FRCS Atlas line on MARS 1 above. MARS 2, CheckMate 743 (interim and 3-year) and NICE TA818 are already in this tab.
+
+### MARS 1 (randomised feasibility study)
+| Item | Detail |
+|---|---|
+| Setting | 12 UK centres; randomised October 2005 to November 2008 |
+| Flow | 112 registered; three cycles of platinum-based induction chemotherapy before randomisation; 50 randomised (24 EPP, 26 no EPP) |
+| Primary end point | Feasibility: 50 randomised within 1 year. It took 3 years, which the authors judged too slow for a definitive trial |
+| Surgery delivered | EPP started in 19 of 24, completed in 16; hemithorax radiotherapy given to 8 of the 16 |
+| Perioperative deaths | 3 of 19 with EPP attempted (15.8%); 3 of 24 by intention to treat (12.5%) |
+| Median survival | 14.4 months (EPP) against 19.5 months (no EPP) |
+| Hazard ratio for death, EPP against no EPP | Unadjusted 1.90 (0.92 to 3.93), P=0.082. Adjusted for sex, histology, stage and age: 2.75 (1.21 to 6.26), P=0.016 |
+| Serious adverse events | 10 against 2 |
+| Conclusion | EPP within trimodal therapy offers no benefit and possibly harms patients; a larger trial is not feasible |
+
+Slide 316 says "112 patients screened and given chemo". In the paper, 112 were registered; screening logs covered 257 patients.
+
+Also on slide 316, not checked: Aziz et al. (EJCTS 2002, Glasgow), EPP mortality 9%, median survival 13 months, 5-year survival 18%. Sugarbaker et al. (JTCVS 1999;117:54-65): 183 patients with EPP and chemotherapy, EPP mortality 3.8%, high morbidity, 5-year survival 15%. The Sugarbaker citation was confirmed; its abstract was not available.
+
+### MesoVATS
+| Item | Detail |
+|---|---|
+| Design | Open-label RCT at 12 UK hospitals, October 2003 to January 2012; stratified by EORTC risk category |
+| Patients | 196 with confirmed or suspected mesothelioma and an effusion; 175 confirmed (87 VATS partial pleurectomy, 88 talc) |
+| Primary end point | 1-year overall survival |
+| Result | 52% (95% CI 41 to 62) against 57% (46 to 66); HR 1.04 (0.76 to 1.42), P=0.81 |
+| Surgical complications | 31% against 14% (P=0.019); air leak over 10 days 6% against 1% (not significant) |
+| Hospital stay | Median 7 against 3 days (P<0.0001) |
+| Conclusion | VATS partial pleurectomy not recommended to improve survival; talc may be preferable (fewer complications, shorter stay) |
+
+Slide 317 matches. "Reported June 2014" is the online date; print publication was September 2014. BTS 2018's grade A recommendation against VATS partial pleurectomy for fluid control is consistent with it (the BTS summary does not name its trials).
+
+### CheckMate 743 at 5 years
+Median follow-up 66.8 months.
+- 5-year OS: 14% with nivolumab plus ipilimumab against 6% with chemotherapy; HR 0.74 (0.62 to 0.88).
+- Non-epithelioid disease: 12% against 1%; HR 0.48 (0.33 to 0.68).
+- Epithelioid disease: 14% against 8%; HR 0.85 (0.69 to 1.03), so the CI crosses 1.
+- Objective response 39% against 44%. Among responders, 17% against 0% were still responding at 5 years. 8% against none progression-free at 5 years.
+- After adjusting for later immunotherapy in the chemotherapy arm (24% crossed over), the HR was 0.64 (0.53 to 0.78).
+- No new safety signals.
+
+Slide 318 matches these figures.
+
+### MARS 2: the slide's subgroup plot (slide 319)
+The slide reproduces the survival curves by histology. Restricted mean survival difference with surgery: epithelioid −1.5 months (−3.2 to 0.2), non-epithelioid −4.2 months (−8.6 to 0.3); interaction P=0.0020. The course reads this as: do not operate on non-epithelioid disease, and there is no evidence of benefit in epithelioid disease. These subgroup figures were taken from the slide and not checked against the paper (only the abstract has been read in these notes).

@@ -11,7 +11,7 @@ Added 20 November 2026 from "FRCS Atlas: single-PDF study compilation" (19 Novem
 Added 20 November 2026 after comparing the FRCS Atlas HTML builds (53-chapter merger ch. 32, section 3 and worked case; 42-chapter merger ch. 25, section 4; Thoracic-and-Congenital "Lung cancer fitness and parenchymal preservation"; index_5 "Lung resection fitness and prehabilitation"; Coverage-and-Study "Lung cancer staging and resection"; Consolidated ch. 28) with this tab. Only points not already in the ST4 course are listed; each says whether it was checked against a primary source.
 
 ### Stair climb: 22 m or 12 m?
-This tab notes that the slide archive's 12 m stair-climb band differs from the ERS/ESTS figures and calls the difference unresolved.
+This tab notes that the slide archive's 12 m stair-climb band differs from the ERS/ESTS figures and calls the difference unresolved. (Corrected 29 November 2026: both figures come from Brunelli et al., Ann Thorac Surg 2008: under 12 m is the high-risk group and over 22 m the low-risk group; see "ST4 MDT course: fitness assessment, points new to these notes".)
 - Both Atlas chapters give 22 m: a climb of 22 m or more (or a shuttle walk over 400 m) is low risk; below that, formal CPET.
 - TSRA Review 3rd ed., ch. 4 (PDF p. 64) agrees:
   - A patient who climbs 22 m of stairs (about 6 to 7 flights) has a VO2max over 15 mL/kg/min.

@@ -103,3 +103,138 @@ Points ESMO draws from them:
 - The ESMO figures for CheckMate 816 (pCR, EFS, 5-year OS) and AEGEAN match those already in this tab and in Thoracic 6. Its EFS hazard ratios for KEYNOTE-671 (0.58, 0.46 to 0.72) and CheckMate 77T (0.59, 0.45 to 0.79) differ slightly from those quoted in Thoracic 6 (0.59 and 0.58, 0.42 to 0.81). ESMO cites both the primary papers and later updates, so these are probably different data cuts; quote the source with the figure.
 - NICE NG122 (February 2026) links nivolumab neoadjuvant (TA876), durvalumab perioperative (TA1030), pembrolizumab perioperative (TA1017), osimertinib (TA1043), alectinib (TA1014), and adjuvant atezolizumab (TA1071) and pembrolizumab (TA1037) after platinum. Tislelizumab is ESMO [I, A] but appears in neither the NG122 list nor the UK appraisals in these notes.
 - Staging editions differ: ESMO words its alectinib and atezolizumab recommendations in current staging terms (stage II to IIIA with a size floor) but describes ALINA, IMpower010, PEARLS and ADAURA by the TNM7 stages they enrolled. Check the edition before quoting an eligible stage.
+
+## Perioperative chemo-immunotherapy: ST4 course pathway and trial slides checked
+
+Added 29 November 2026 from SCTS Education, Lung Cancer MDT – ST4 Cardiothoracic Course slides (Derby, 17 November 2026), slides 78 to 83 (teaching after MDT course case 6). Read in full from the PDF, pathway and table slides viewed. Trial figures checked against "CheckMate 816 in depth" and "KEYNOTE-671 in depth" in this tab (from the full papers) and the CheckMate 77T entry in Thoracic 16; real-world figures against "Surgery after chemo-immunotherapy: the real-world series" in Thoracic 2 (from the abstracts).
+
+Everything on these slides is already in the notes. This section records the checks, one difference, and the course's pathway.
+
+### Trial slides checked
+
+| Trial (slide) | Slides say | Notes and source | Verdict |
+|---|---|---|---|
+| CheckMate 816 (78) | Phase III, 358 patients, resectable IB–IIIA; 3 cycles platinum chemotherapy with or without nivolumab, then surgery; pCR 24.0% against 2.2%; median EFS 31.6 against 20.8 months, HR 0.63; surgery 83.2% against 75.4% | Same | Agrees |
+| KEYNOTE-671 (79) | Phase III, 797 patients, II–IIIB; 4 cycles cisplatin chemotherapy with pembrolizumab or placebo, then up to 13 cycles adjuvant; EFS HR 0.58; pCR 18.1% against 4.0% | Same | Agrees |
+| CheckMate 77T (80) | Phase III, IIA–IIIB; 4 cycles nivolumab with chemotherapy, surgery, 1 year adjuvant nivolumab; 18-month EFS 70.2% against 50.0%, HR 0.58; pCR 25.3% against 4.7% | Same (NEJM 2024 primary analysis). ESMO 2025 quotes HR 0.59, a later figure | Agrees |
+| English real-world series (82) | 130 started; 121 (93.1%) reached surgery; 62% operated more than 6 weeks after the last cycle; 91 (75.2%) started minimally invasive, 18.7% converted; lobectomy 85%; 30- and 90-day mortality 3.3% and 5.8%; pCR 31.4%, 41.9% with PD-L1 50% or more, higher in squamous | Same | Agrees |
+
+Citation of the real-world series as shown on slide 82: Brunelli A, Hoffman R, Wotton R, ... Nardini M, Naidu B, Shackcloth M. Surgical and pathological results following neoadjuvant nivolumab and platinum-based chemotherapy for locally advanced resectable NSCLC: a multicentre real-world series from England. Volume 26, issue 3, pages 253 to 261, May 2025 (Clinical Lung Cancer, as in Thoracic 2).
+
+!fig f73_periop_pcr | Pathological complete response in CheckMate 816, KEYNOTE-671 and CheckMate 77T (chemo-immunotherapy against chemotherapy) and in the English real-world series of nivolumab with chemotherapy. Drawn for these notes from the trial figures confirmed in Thoracic 4 and 16 and the real-world series in Thoracic 2
+
+### One difference
+The pathway slide (81) gives the neoadjuvant phase as "4 cycles". That is the KEYNOTE-671, AEGEAN and CheckMate 77T regimen; CheckMate 816 (nivolumab with chemotherapy before surgery only) gave 3 cycles.
+
+### The pathway as taught (slide 81)
+
+| Step | What is decided |
+|---|---|
+| Initial MDT | Clinical stage; resectability and fitness; molecular profile |
+| Neoadjuvant | Platinum chemotherapy with immunotherapy |
+| Restaging | CT with or without PET-CT: response or progression; treatment toxicity |
+| MDT reassessment | Still resectable? Still fit for surgery? |
+| Surgery | Anatomical resection, nodal assessment, aim for R0 |
+| Histopathology | ypTNM stage, margins and nodes, pathological response |
+| Adjuvant | Immunotherapy, duration specific to the regimen |
+
+The second MDT, after restaging, is the step most often forgotten in a viva answer. The surgical considerations on slide 82 (hilar fibrosis, dense nodal adhesions, response not predicting ease of dissection, pneumonitis, toxicity delaying surgery, conversion acceptable but R0 still required) are already listed under MDT case 6 in Thoracic 8.
+
+## KEYNOTE-407 and the squamous, no-driver, PD-L1 under 50% pathway
+
+Added 29 November 2026 from Paz-Ares L, Luft A, Vicente D, et al., for the KEYNOTE-407 Investigators. Pembrolizumab plus chemotherapy for squamous non-small-cell lung cancer. N Engl J Med 2018;379:2040-2051; doi:10.1056/NEJMoa1810865. Read online from the accepted manuscript (University of Turin repository): abstract and results (PD-L1 subgroups, safety, crossover). Cited on the SCTS ST4 course slides (Derby, 17 November 2026), slide 115, for MDT course case 10. Checkpoint mechanism from slide 116.
+
+KEYNOTE-407 was not in the notes. It underpins NICE TA770 (pembrolizumab with carboplatin and paclitaxel), the first option in the NICE squamous pathway for no targetable alteration and PD-L1 under 50%, already listed in "NICE pathways: systemic therapy for advanced NSCLC" in this tab.
+
+### Design
+- Phase III, double-blind, placebo-controlled; 559 patients with untreated metastatic squamous NSCLC, randomised 1:1.
+- Carboplatin with paclitaxel or nab-paclitaxel for the first 4 cycles in both arms, plus pembrolizumab 200 mg or saline placebo, for up to 35 cycles.
+- Primary end points: overall survival and progression-free survival.
+
+### Results
+
+| Outcome | Pembrolizumab combination | Placebo combination | Hazard ratio (95% CI) |
+|---|---|---|---|
+| Median overall survival | 15.9 months | 11.3 months | 0.64 (0.49 to 0.85), p < 0.001 |
+| Median progression-free survival | 6.4 months | 4.8 months | 0.56 (0.45 to 0.70), p < 0.001 |
+| Grade 3 or worse adverse events | 69.8% | 68.2% | |
+| All treatment stopped for adverse events | 13.3% | 6.4% | |
+
+Overall survival by PD-L1 tumour proportion score (1-year survival, HR): under 1%, 64.2% against 43.3%, HR 0.61 (0.38 to 0.98); 1 to 49%, 65.9% against 50.0%, HR 0.57 (0.36 to 0.90); 50% or more, 63.4% against 51.0%, HR 0.64 (0.37 to 1.10).
+
+Effective crossover from the placebo arm to a PD-1 or PD-L1 inhibitor was 31.7% of the intention-to-treat population, so the survival gain was seen despite crossover.
+
+### Why it matters to the surgeon at the MDT
+- Benefit at every PD-L1 level, including under 1%, is why chemo-immunotherapy, not chemotherapy alone, is the default first line for squamous disease without a target.
+- Immunotherapy needs tissue: histology (squamous or not), driver status and PD-L1 all change the regimen (slide 111). An inadequate sample may bring a request for surgical tissue.
+
+!fig f73_checkpoint | The PD-1/PD-L1 checkpoint: PD-L1 on the tumour cell binds PD-1 on the T cell and switches it off; an anti-PD-1 antibody blocks this and allows the T cell to attack. The same release explains immune-related toxicity. Drawn for these notes from the ST4 course slide 116
+
+### How checkpoint inhibitors work (slide 116)
+T cells recognise abnormal cells. Some tumour cells express PD-L1, which binds PD-1 on the T cell and switches off its response. Pembrolizumab, nivolumab and cemiplimab bind PD-1; atezolizumab and durvalumab bind PD-L1 (drug targets as in the teaching presentation section of this tab). Blocking the interaction leaves the T cell able to attack the tumour. The course's caution: the treatment activates the immune system against the patient's tissues too, not only the tumour.
+
+## Brain metastases in NSCLC: what the lung MDT needs
+
+Added 29 November 2026 from (1) NICE NG99, Brain tumours (primary) and brain metastases in over 16s (2018, updated 2021), section 1.6 to 1.8, read online from the NICE PDF; and (2) Moravan MJ, Fecci PE, Anders CK, et al. Current multidisciplinary management of brain metastases. Cancer 2020;126(7):1390-1406; doi:10.1002/cncr.32714, read online from the full text. Prompted by the SCTS ST4 course slides (Derby, 17 November 2026), slides 117 and 118 (MDT course case 10).
+
+The notes had only NICE NG122's dexamethasone recommendation and its pointer to NG99. This adds the NG99 management recommendations and the review's data.
+
+### Why it cannot wait (slide 117, checked)
+Untreated brain metastases grow, cause vasogenic oedema, mass effect, raised intracranial pressure and neurological deficit. The slide's "median survival without treatment 1 to 2 months" matches Moravan, who gives it as the historical figure for untreated patients, with whole-brain radiotherapy extending survival to about 4 to 6 months.
+
+### How common in NSCLC (Moravan)
+About 10% of patients with advanced NSCLC have brain metastases at presentation and about 20% develop them during the disease. Lung cancer accounts for up to half of all patients with brain metastases.
+
+### NICE NG99 recommendations (paraphrased)
+
+| No. | Recommendation |
+|---|---|
+| 1.6.1 to 1.6.3 | Standard structural MRI first; extracranial imaging if focal treatment may be suitable; complete imaging and any biopsy before neuro-oncology MDT referral |
+| 1.7.1 | Weigh extracranial disease, leptomeningeal disease, site, number and volume, cavity size, performance status, age, preference, and primary type and molecular profile |
+| 1.7.2 | Consider systemic therapy first for metastases likely to respond well (for example small-cell lung cancer, germ cell tumours) |
+| 1.7.3 to 1.7.4 | Single metastasis: consider maximal local treatment with surgery, stereotactic radiosurgery or stereotactic radiotherapy, chosen by comorbidity, oedema, site, size and preference |
+| 1.7.5 | No adjuvant whole-brain radiotherapy after surgery, radiosurgery or stereotactic radiotherapy for a single metastasis |
+| 1.7.7 | Multiple metastases: consider radiosurgery or stereotactic radiotherapy if extracranial disease is controlled or controllable and Karnofsky score is 70 or more |
+| 1.7.8 | No whole-brain radiotherapy in NSCLC with metastases unsuitable for focal treatment and Karnofsky under 70 |
+| 1.7.9 to 1.7.11 | Whole-brain radiotherapy for multiple metastases is a shared decision; no memantine or concurrent systemic therapy with it outside trials |
+| 1.8.3 to 1.8.5 | MRI follow-up: every 3 months in year 1, every 4 to 6 months in year 2, then yearly |
+
+NG99 Table 8 notes that surgery allows the steroid dose to come down early, while radiosurgery usually needs steroids for longer and at higher doses.
+
+### From Moravan 2020
+
+| Topic | Point |
+|---|---|
+| Surgery | For large (over 3 cm), symptomatic metastases; relieves mass effect quickly and gives tissue. For a single metastasis, resection with whole-brain radiotherapy improved survival over radiotherapy alone. Multiple metastases are a relative contraindication |
+| Radiosurgery | Most trials enrolled 1 to 4 metastases under 4 cm; JLGK0901 supports radiosurgery alone for up to 10. Adding whole-brain radiotherapy to radiosurgery or surgery does not improve survival and worsens cognition |
+| Steroids | Dexamethasone for symptoms (a common regimen is 10 mg loading, then 4 to 6 mg every 6 hours; 4 to 8 mg a day often suffices); not for asymptomatic metastases; may blunt immunotherapy but is not a reason to exclude it |
+| Systemic therapy in NSCLC | ALK: next-generation inhibitors; alectinib CNS response 54.2% against 0% with chemotherapy after crizotinib. EGFR: osimertinib first line, CNS response 66% against 43% with earlier inhibitors. PD-L1 positive: pembrolizumab, intracranial response about 33% in one trial. No driver: platinum chemotherapy, CNS response 30 to 50% in some series |
+| MRI after treatment | After radiosurgery: every 2 to 3 months in year 1, then every 4 to 6 months. On systemic therapy: within 1 month, then frequently (every 6 to 9 weeks) in the first year |
+
+### For the surgeon
+- A brain metastasis puts the patient in stage IV (single metastasis M1b, IVA), but that does not end the MDT's work: it still needs histology, driver status and PD-L1 (course learning points, slide 118).
+- ALK and EGFR tumours have the best intracranial responses to drugs, which is one more reason to get adequate tissue for molecular testing.
+- Expect repeated MRI in follow-up (NG99), and remember that steroids given for oedema may blunt immunotherapy.
+
+## ST4 course slides: EGFR inhibitors, ADAURA and other drivers (what the course adds)
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 17 November 2026), slides 175 to 182 (case 17; slide numbers as printed), read in full from the PDF including the page images; mechanism points checked against Tan CS, Kumarakulasinghe NB, Huang YQ, et al. Third generation EGFR TKIs: current data and future directions. Mol Cancer 2018;17:29, doi:10.1186/s12943-018-0778-0 (online full text, first half, read through an extraction tool). ADAURA, the osimertinib trials and the NICE pathways are covered above; only what is new or different is here.
+
+### Inhibitor generations
+
+| Generation | Drugs | Binding (slides 175 and 177) | Check |
+|---|---|---|---|
+| First | Gefitinib, erlotinib | Competitive, reversible, at the ATP site of the kinase domain; active against exon 19 deletion and L858R | Tan: all current inhibitors target the ATP site |
+| Resistance | | After about 12 months most patients progress, most often through T790M | Tan: progression-free survival 9 to 15 months with first- and second-generation drugs; T790M causes 50–60% of acquired resistance |
+| Second | Afatinib, dacomitinib | Slide 177: "reversibly targets T790M and wild-type EGFR; did not perform well". Slide 175 diagram: irreversible covalent binding to all ErbB receptors, inactive on T790M | The two slides contradict each other. Tan: limited efficacy against T790M and more skin and gut toxicity. Use the slide 175 version |
+| Third | Osimertinib | Selective, irreversible, for activating mutations and T790M; less toxicity | Tan: selectively and irreversibly targets sensitising mutations and T790M, sparing wild-type EGFR; C797S, which abolishes the covalent bond, is the commonest EGFR-dependent resistance mechanism |
+
+!fig f74_egfr_tki | EGFR inhibitor generations, binding and resistance, drawn for these notes from the ST4 course slides (175 and 177) and checked against Tan, Mol Cancer 2018.
+
+### Other course points
+- EGFR is a normal receptor, so every tumour expresses it; "EGFR positive" means a sensitising mutation that leaves the growth signal switched on (slide 175).
+- Frequency: 40–50% in Asian patients ("young, female, Asian, never-smoker"); "in the UK it varies between MDTs, average 16%" (slide 176). The notes above give 10–15% of adenocarcinoma in European patients; the UK figure was not confirmed (an England testing audit read for it, Adizie and colleagues, JTO Clin Res Rep 2021, does not give a positivity rate).
+- Exon distribution in advanced NSCLC (slide 178; source on the slide not identified, n = 569): exon 18 G719X 3.2%, exon 19 deletion 48.2%, exon 20 insertion 3.7% (resistant to standard inhibitors), exon 21 L858R 47.2%, others 2.2%. Not checked.
+- Slide 176 says EGFR under-expression is associated with Alzheimer's disease and that long-term blockade might in theory cause dementia, adding that no study has shown this. Not checked; not for the viva.
+- ADAURA "79% risk reduction" (slide 179): the curves on the slide give HR 0.20 for stage IB–IIIA and 0.17 for II–IIIA, that is 80% and 83%.
+- Other targets listed (slide 180): ALK, ROS1, RET fusion, KRAS G12C, MET exon 14 skipping, BRAF V600, with the NICE ALK pathway chart (the NICE pathways are in the sections above).

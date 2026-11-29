@@ -235,3 +235,217 @@ ESMO uses the IASLC 2016 scheme for tumours at several sites. There are four pat
 | ctDNA | Not to guide treatment [IV, E] | Not in the NG122 recommendations held in these notes |
 
 The ESMO text does not say whether a central tumour, or one over 3 cm, needs invasive staging when CT and PET are negative. The ESTS 2014 section in this tab still covers that question.
+
+## ST4 MDT course: BTS nodule algorithms, points new to these notes
+
+Added 29 November 2026 from the ST4 course slide deck ("Lung Cancer MDT, SCTS Education – ST4 Cardiothoracic Course", Derby, 17 November 2026), slides 19 to 30 (numbers as printed on the slides; corrected 29 November 2026 from PDF page numbers, one higher), read in full including the reproduced BTS algorithms. Checked against Callister MEJ, Baldwin DR, Akram AR, et al. British Thoracic Society guidelines for the investigation and management of pulmonary nodules. Thorax 2015;70 Suppl 2:ii1–ii54 (online full text, read through a web extraction tool in two parts covering the recommendations, risk models and sub-solid nodule text; the algorithm figures themselves were seen only as reproduced on the slides), and the McWilliams et al. NEJM 2013 abstract (Brock model; McMaster repository record). The solid nodule thresholds, VDT bands and Brock and Herder variables are already in this tab and are not repeated.
+
+### Risk models: where they came from (slides 24 and 26)
+
+| Model | As taught | Checked |
+|---|---|---|
+| Brock (McWilliams, NEJM 2013) | Derived in a Canadian screening population; estimates the risk that a nodule will become cancer over 2 to 4 years; used at the first CT | BTS 2015: developed in PanCan (current or former smokers aged 50 to 75 on low-dose CT screening), validated in the British Columbia Cancer Agency chemoprevention cohort. Abstract: PanCan 1,871 people with 7,008 nodules (102 malignant); BCCA 1,090 people with 5,021 nodules (42 malignant); AUC over 0.90, including nodules 10 mm or smaller. The 2 to 4 year horizon was not found in the abstract (not found in a primary source) |
+| Herder (Chest 2005) | Built on the Mayo model (patients with nodules in the 1980s, single US centre), with PET-CT added | BTS 2015 confirms: the Mayo model came from a single US tertiary centre in the 1980s; Herder externally validated it and added a four-point PET avidity scale |
+
+Worked VDT example from the slide (BTS app): 90 mm³ on 15 February 2018, 160 mm³ on 17 February 2019 gives 442 days (checked: 367 days × ln 2 ÷ ln(160/90) = 442). That is the 400 to 600 day band: at 1 year from baseline, consider biopsy or further CT by patient preference.
+
+As taught (slide 27): six-month scans are not evidence-based; the solid surveillance algorithm uses CT at 3 months (for 6 mm or 80 mm³ and above) and at 1 year. BTS 2015 uses a 6-month interval in one place only: a pure ground-glass nodule that has grown 2 mm or more and is being watched should be rescanned within 6 months at most [D].
+
+### Sub-solid nodules: the BTS algorithm and grades (slide 29)
+
+Slide statements: many sub-solid nodules are inflammatory or infective at baseline; those that persist are much more likely to be malignant, "1.4 to 5 times more likely than solid nodules". The multiplier was not found in the BTS text read (not found in a primary source). BTS says sub-solid nodules are more likely to be malignant than solid nodules, but only part-solid nodules are independent predictors of malignancy (evidence level 2++).
+
+!fig f72_subsolid | BTS 2015 sub-solid nodule algorithm redrawn, with the recommendation grades from the guideline text. Drawn for these notes from the algorithm as reproduced on the ST4 course slide 29 and the BTS 2015 recommendations
+
+The algorithm, as reproduced on the slide:
+
+1. Under 5 mm, unfit for any treatment, or stable over 4 years: discharge.
+2. Previous imaging: assess the interval change. If stable for less than 4 years, assess risk as below; if grown or changed, go to step 5.
+3. No previous imaging: repeat thin-section CT at 3 months. Resolved: discharge.
+4. Unchanged: assess risk (Brock and morphology), fitness and preference. Low risk (about under 10%): thin-section CT at 1, 2 and 4 years from baseline. Higher risk (about over 10%) or concerning morphology: discuss surveillance, image-guided biopsy, or resection or non-surgical treatment.
+5. Growth or altered morphology: favour resection or non-surgical treatment.
+
+BTS 2015 recommendations behind it:
+
+| Recommendation | Grade |
+|---|---|
+| Repeat thin-section CT at 3 months for all sub-solid nodules | D |
+| Do not follow up sub-solid nodules under 5 mm at baseline | C |
+| Brock for sub-solid nodules 5 mm or more unchanged at 3 months | C |
+| Risk about under 10%: low-dose thin-section CT at 1, 2 and 4 years | D |
+| Risk about over 10%: discuss observation, CT-guided biopsy, or resection or non-surgical treatment, considering age, comorbidity and surgical risk | D |
+| Pure ground-glass nodule growing 2 mm or more: consider resection or non-surgical treatment, or observe with CT within 6 months at most | D |
+| Favour resection over observation for a part-solid nodule whose solid part grows, or a ground-glass nodule that develops a solid part | D |
+| Consider using change in mass to assess growth | D |
+
+The tab's FRCS Atlas note that solid-component growth of 2 mm or more triggers intervention is unchecked; BTS attaches the 2 mm figure to growth of a pure ground-glass nodule. BTS also notes that about a quarter of sub-solid nodules may grow after being stable for 2 years or more (evidence level 3), consistent with following them to 4 years.
+
+### The treatment algorithm and its grades (slide 30)
+
+The slide reproduces BTS algorithm 4: PET-CT for staging if not already done, then fit or unfit for surgery.
+
+| Branch | Course algorithm | BTS recommendation and grade |
+|---|---|---|
+| Fit, choose between | Wedge resection with on-table frozen section, then completion lobectomy at the same anaesthetic | Offer lobectomy to fit patients with a nodule confirmed as cancer, before surgery or after wedge and frozen section at the same anaesthetic [C]; prefer VATS [C] |
+| | Image-guided biopsy first: malignant, then lobectomy or segmentectomy; not malignant, repeat biopsy or proceed if a false negative is suspected | Interpret a negative biopsy against pre-test probability and consider repeating it when probability is high [D] |
+| | Anatomical segmentectomy if unfit for lobectomy | Consider segmentectomy where preserving lung may lower operative risk [D]; diagnostic segmentectomy for nodules under 2 cm without nodes when there is no tissue and frozen section is not possible [D]; sublobar resection for pure ground-glass nodules needing surgery [D] |
+| Unfit | Image-guided biopsy if possible and safe; malignant, or biopsy not possible: SABR, RFA or conventional radical radiotherapy | High probability of malignancy, unfit, biopsy non-diagnostic or not possible: consider SABR or RFA [C]; if unsuitable, conventional radical radiotherapy [D] |
+| Any | | Risk over 70%: resection favoured, non-surgical treatment if unfit [C]. No inhaled steroids [B] or antibiotics [D] for indeterminate nodules |
+
+### Viva angle
+
+- "A 9 mm part-solid nodule is unchanged at 3 months. What now?" Brock [C]. Under about 10%: CT at 1, 2 and 4 years [D]. Over 10%: discuss biopsy, resection or continued CT [D]. A new or growing solid part: favour resection [D].
+- "Why not discharge a stable ground-glass nodule at 2 years, as for solid nodules?" Sub-solid lesions grow slowly and about a quarter grow after 2 years of stability; BTS follows them to 4 years.
+- "Can you operate without a tissue diagnosis?" Yes, if the risk is over 70% (Herder) in a fit patient [C]: wedge with frozen section, then lobectomy at the same anaesthetic. Unfit with high risk and no tissue: SABR or RFA [C].
+
+## ST4 MDT course: nodal stations and routes to tissue, checked
+
+Added 29 November 2026 from the ST4 course slide deck (SCTS Lung Cancer MDT course, Derby, 17 November 2026), slides 34 to 54 (numbers as printed on the slides; corrected 29 November 2026 from PDF page numbers, one higher), read in full including the slide images. Checked against: Annema JT, van Meerbeeck JP, Rintoul RC, et al. Mediastinoscopy vs endosonography for mediastinal nodal staging of lung cancer: a randomized trial. JAMA 2010;304:2245–2252, doi:10.1001/jama.2010.1705 (abstract, Leiden repository); the ESTS 2014 staging guideline Table 4 already in this tab; Farooq S, Rowe A, Grosu HB. The evolving role of interventional pulmonology with endobronchial ultrasonography in the diagnosis of lymphoma: a narrative review. Mediastinum 2026;10:6 (online full text, read through a web extraction tool; the meta-analysis it cites was not read); Travis WD, Asamura H, Bankier AA, et al. The IASLC Lung Cancer Staging Project: proposals for coding T categories for subsolid nodules and assessment of tumor size in part-solid tumors in the forthcoming eighth edition of the TNM classification of lung cancer. J Thorac Oncol 2016;11(8), doi:10.1016/j.jtho.2016.03.025 (abstract only). The nodal rules, the modality table, the EBUS limits and the Chamberlain procedure are already in t8 ("Case 3"); the mediastinoscopy series table is already here (ESTS 2014). Only what is new or corrected is below.
+
+### Sub-solid tumours: clinical T from the solid part (slide 34)
+
+The slide set the TNM 9 table beside a diagram of T coding for ground-glass lesions:
+
+| Pure ground-glass, size | cT | Part-solid (whole lesion under 3 cm), solid part | cT |
+|---|---|---|---|
+| 0.5 cm or less | (no category shown) | 0.5 cm or less | cT1mi |
+| 0.6 to 3 cm | cTis | 0.6 to 1 cm | cT1a |
+| 3 cm or more | cT1a | 1.1 to 2 cm | cT1b |
+| | | 2.1 to 3 cm | cT1c |
+
+Checked against the Travis 2016 abstract: adenocarcinoma in situ is coded Tis (written Tis (AIS) to separate it from squamous carcinoma in situ) and minimally invasive adenocarcinoma T1mi; the greatest dimension is reported clinically and pathologically; CT ground-glass and solid components broadly match lepidic and invasive growth, but this does not hold for mucinous tumours, and the clinical T is provisional until the pathology. The centimetre cut-offs in the table were not in the abstract (slide only). This answers the open point in t8's "Where my notes differ" table: clinical T is set by the solid component, not the whole lesion.
+
+### Which procedure reaches which station: the slide against the notes (slide 46)
+
+| Route | Slide 46 | Difference from the earlier notes |
+|---|---|---|
+| Mediastinoscopy | 2L and R, 4L and R, 7, "10L and R?" | The question mark matches the notes: proximal 10 only, not reliably |
+| EBUS/EUS | 2L and R, 3p, 4L and R, 7, 8, 10L and R, 11L and R; adrenals; liver metastases reported | Adds 11L and 11R by EBUS. "The brave and bold will try 5 and 3a" (transvascular; as taught) |
+| VATS, left | 5, 6, 7, 8, 9, 10, 11 | Same |
+| VATS, right | 2R, 4R, 7, 8, 9, 10, 11 | Same |
+| Image-guided | 1, supraclavicular fossa (N3), axilla, metastatic sites | Same |
+| Thoracotomy, right | 2, 4, 7, 8, 9, 10 to 14, and 10L | Adds 10L from the right |
+| Thoracotomy, left | 5, 6, 7, 8, 9, 10 to 14 | Same |
+| PET | Every station "can be guessed", but NICE does not recommend PET alone for staging | Same |
+
+EBUS manoeuvrability (slide 47, photographs only): the tip flexion of a standard bronchoscope compared with an EBUS scope without and with the needle ready; the EBUS scope bends less, which limits the angles it can reach (as taught).
+
+### How good are mediastinoscopy and EBUS? (slides 50 to 53)
+
+- The mediastinoscopy table on slide 52 is identical, row for row, to ESTS 2014 Table 4 already in this tab (Rami-Porta and Call, Venissac, Lardinois, Leschber, Karfis, Anraku, Cho). Checked. The slide's summary, "most papers report an NPV in the mid-80s", is generous at the low end: the table runs from 0.59 (Karfis) to 0.98 (Anraku, VAM).
+- Mediastinoscopy history and harms (slide 51): first performed by Carlens in 1959 (matches the notes from ESTS 2014); video-assisted since 1995 (as taught; not checked). Complications: recurrent laryngeal nerve injury (temporary or permanent hoarseness), bleeding needing sternotomy, wound infection, airway injury with or without pneumothorax. Disadvantages: operator-dependent (like EBUS), scar, general anaesthetic.
+- Why both (slide 53): mediastinoscopy and EBUS each have an NPV of about 0.85 to 0.9. When concern rests on CT size alone and EBUS is negative, mediastinoscopy does not find significantly more disease (as taught; source not given). When PET-CT is suspicious and EBUS is negative, adding mediastinoscopy "increases the NPV to 94%".
+- **Correction.** ASTER (Annema 2010; 241 patients, four centres including Papworth): sensitivity for mediastinal nodal metastases was 79% for surgical staging, 85% for endosonography alone and 94% for endosonography followed by surgical staging (P=0.02 against surgical staging). Unnecessary thoracotomy fell from 18% to 7%. The 94% is the **sensitivity** of the combined strategy, not its NPV, which the abstract does not report. t8's earlier line "about 94% for the two combined" came from the same slide and carries the same error.
+
+!fig f72_aster | ASTER: sensitivity for mediastinal nodal metastases by staging strategy, and unnecessary thoracotomy by arm. Drawn for these notes from Annema et al., JAMA 2010 (abstract)
+
+- Cost to the hospital (slide 53, as taught; local tender prices): mediastinoscopy about £800, EBUS about £1,400.
+
+### EBUS and lymphoma (slide 50)
+
+Slide: cytology is not histology; lymphoma needs architecture; sensitivity 65%, but EBUS cannot subtype; Hodgkin lymphoma may be labelled non-Hodgkin. Low cell numbers may not support EGFR and PD-L1 testing, so repeat EBUS, CT-guided core or surgical biopsy may be needed.
+
+Checked against Farooq 2026: a meta-analysis of 14 studies (425 patients) gave EBUS-TBNA a pooled sensitivity of 66.2% and specificity of 98.2% for lymphoma, with single-study figures from 32.5% to 89.2%. Sensitivity is higher for relapsed than for new lymphoma (77.8% against 67.1%). Hodgkin lymphoma is harder because Reed-Sternberg cells may be scarce. In one series only 63% of positive samples were good enough for subtyping. The evidence is mostly small retrospective series.
+
+### Viva angle
+
+- "A 2 cm part-solid lesion with a 7 mm solid part: what is the T?" cT1a, from the solid component (0.6 to 1 cm); record the whole size as well. Pure ground-glass of 2 cm: cTis.
+- "EBUS is negative, but the 4R node was PET-avid. Is that N0?" Not on EBUS alone in a PET-positive mediastinum: ASTER found more disease when surgical staging followed negative endosonography (sensitivity 85% to 94%). NICE 1.2.22: consider surgical staging if it would change treatment.
+- "Suspected lymphoma in the mediastinum: EBUS or mediastinoscopy?" EBUS can diagnose about two-thirds, but subtyping often needs a core or surgical biopsy, so plan for tissue architecture from the start.
+
+## Lung cancer histology and immunohistochemistry: ST4 course points
+
+Added 29 November 2026 from SCTS Education, Lung Cancer MDT – ST4 Cardiothoracic Course slides (Derby, 17 November 2026), slides 65 to 73 (the pathology teaching after MDT course case 5). Read in full from the PDF. Checked against the notes already in this tab (pathology tables from the lung-nodule slide deck and the NICE NG122 course cases), TSRA ch. 4 and 14 on disk, and StatPearls, Hypercalcemia of malignancy (statpearls.com, continuing education page read online).
+
+The notes already hold the four-type table (share, features, markers), TTF-1 with Napsin-A, p40 over p63, and Ki-67 in small cell. Only what is new or different is below. Carcinoid grading is in Thoracic 5 (added today).
+
+### The course's summary table (slide 65)
+
+| Histology | Typical features | Useful immunohistochemistry |
+|---|---|---|
+| Adenocarcinoma | Glandular differentiation, mucin production | TTF-1, Napsin-A |
+| Squamous cell carcinoma | Keratinisation, intercellular bridges | p40, CK5/6 |
+| Small cell carcinoma | Small cells, nuclear moulding, high mitotic activity | Synaptophysin, chromogranin, INSM1, CD56 |
+| Carcinoid | Organoid or nested architecture, salt-and-pepper chromatin | Synaptophysin, chromogranin, INSM1 |
+
+### Points not already in the notes
+- Adenocarcinoma is now the commonest type, about 40 to 50%, and the commonest in women and never-smokers (slide 66; TSRA ch. 4 agrees it is the commonest).
+- Most adenocarcinomas show a mixture of patterns (acinar, papillary, lepidic, mucinous); lepidic carries the better prognosis and acinar more recurrence (slides 66 and 67).
+- TTF-1 is also positive in thyroid metastases (it is a thyroid transcription factor) and occasionally in other tumours (slide 67).
+- The molecular panel named by the course: EGFR, ALK, ROS1, BRAF, MET, RET, NTRK and KRAS (slide 67). The NICE advanced-disease pathways in Thoracic 4 use all of these except NTRK.
+- Squamous carcinoma is about 25%, classically central or hilar, but peripheral squamous tumours are increasingly recognised (slide 68).
+- Squamous hypercalcaemia: the slide says "parathormone". The usual mechanism is parathyroid hormone-related protein (PTHrP), which causes about 80% of hypercalcaemia of malignancy, with low to normal PTH; squamous carcinomas of the head, neck and lung are typical sources (checked against StatPearls). (Slides say parathormone; StatPearls says PTHrP.)
+- Central squamous tumours make R0 harder: consider sleeve lobectomy rather than going straight to pneumonectomy (slide 69).
+- Small cell: about 10%, very strongly smoking related; finely granular chromatin, extensive mitoses and necrosis, very high Ki-67 (slide 70).
+
+### Driver frequencies (slide 112)
+The course shows pie charts from Li T et al., J Clin Oncol 2013;31:1039-1049 (not read): in that series NSCLC was about 55% adenocarcinoma, 34% squamous and 11% other. In adenocarcinoma, KRAS and EGFR are the largest known groups and ALK smaller, with many tumours having no known driver; in squamous cancer most have no known driver, the largest identified group being FGFR1 amplification. ALK and EGFR were the first targeted treatments.
+
+## Synchronous multiple primary lung cancer: survival after surgery (Nie 2021)
+
+Added 29 November 2026 from Nie Y, Wang X, Yang F, Zhou Z, Wang J, Chen K. Surgical prognosis of synchronous multiple primary lung cancer: systematic review and meta-analysis. Clin Lung Cancer 2021;22(4):341-350.e3; doi:10.1016/j.cllc.2020.10.022. Abstract only, read through themednet.org; the full text was not read. Quoted on the SCTS ST4 course slides (Derby, 17 November 2026), slide 89.
+
+This adds outcome data to "Multiple primary lung cancers: IASLC 2016 criteria, ACCP 2013 recommendations and repeat resection" above, which has the diagnostic criteria and the recommendations.
+
+### Design
+26 studies, 1,788 operated patients with synchronous multiple primary lung cancer, classified by the TNM 8 rules; PROSPERO CRD42019142420.
+
+### Results
+
+| Group | 5-year overall survival (95% CI) |
+|---|---|
+| True synchronous multiple primaries | 45% (37 to 53) |
+| Pathological stage I | 62% (57 to 67) |
+| Multifocal ground-glass or lepidic cancers | 93% (85 to 100) |
+
+| Factor | Hazard ratio (95% CI) | Significant? |
+|---|---|---|
+| Lymph node metastasis | 2.36 (1.75 to 3.20) | Yes, p < 0.001 |
+| Pneumonectomy | 2.96 (1.36 to 6.45) | Yes, p = 0.006 |
+| Sublobar resection | 1.29 (0.90 to 1.84) | No |
+| Histology | 1.11 (0.82 to 1.50) | No |
+| Laterality | 1.16 (0.93 to 1.44) | No |
+| Adjuvant therapy | 1.07 (0.64 to 1.80) | No |
+
+### Points for the MDT and viva
+- The authors conclude that long-term survival after surgery is acceptable, especially in early stage; sublobar resection can be considered and pneumonectomy should be avoided.
+- The slide labels 45% as "all comers"; in the paper it is the pooled figure for true synchronous primaries, kept separate from multifocal ground-glass disease.
+- The authors call for clearer criteria to separate synchronous primaries from multifocal ground-glass or lepidic cancer; the 93% figure shows how different their biology is.
+- Course framing (slides 87 and 88): three possibilities for bilateral lesions (synchronous primaries, multifocal adenocarcinoma, metastasis), and doubt any result that does not fit the expected pattern (MDT course case 7 in Thoracic 8).
+
+## Cystic lung tumours: points from the ST4 course and the BTOG draft consensus
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT Teaching Course slides (ST4 Cardiothoracic Course, Derby, 17 November 2026), printed slides 222 to 225 (Case 21) and 227 (Case 22), read in full including the figure on slide 224. Slide 224 reproduces a figure from Evison M, Asif M, Bibby A, Edwards J, Haragan A, Hyde G, Johns CS, Kar A, Kimani L, Montero-Fernandez MA, O'Dowd E, Sharkey A, Soo Y, Veale N, Walls G, Yip KP, Sharman A. Diagnosis and management of lung cancer associated with cystic airspaces (LCCA): a British Thoracic Oncology Group consensus statement. SSRN preprint, abstract 7138916, doi:10.2139/ssrn.7138916, watermarked as not peer reviewed. The preprint itself could not be opened (as on 17 November), so the points below are as shown on the slide. The sections above ("Speaker notes from the original lung-nodule slides" and "Staging: what to measure") already cover the radiology, progression and surgical reading.
+
+### Morphology (as taught, slide 224)
+
+Five patterns, in generally increasing radiological suspicion of invasive cancer, although any pattern may be malignant and interval change should always be assessed:
+
+| Pattern | Description on the slide |
+|---|---|
+| Thin-walled cyst | Imperceptible or thin wall |
+| Cyst-wall thickening | The most common type |
+| Endophytic nodule | Projects into the lumen |
+| Exophytic mural nodule | Projects into the surrounding lung |
+| Multilocular, with or without nodules | Clustered locules or septa |
+
+The drawing is in Thoracic 8, MDT course case 21 (f75_cystic_patterns).
+
+### Minimum reporting standard (BTOG draft, statement 2, as shown)
+
+- Whole-lesion size: the longest diameter on multiplanar reformats.
+- Largest solid component: its longest diameter on multiplanar reformats.
+- Comparison with previous imaging.
+- Good practice in addition: wall thickness; endophytic or exophytic nodules; density (ground glass or solid); unilocular or multilocular; number of lesions; recommended action.
+
+### T stage: a disagreement to know
+
+| Source | T category from |
+|---|---|
+| ST4 course, citing the BTOG draft (slide 224) | The whole lesion |
+| 2026 narrative review (Translational Lung Cancer Research), in "Staging: what to measure" above | The solid component, as for part-solid nodules; whole-lesion diameter includes air and overstates tumour burden |
+| TNM 9 | No rule |
+
+Both record both measurements. In an MDT or viva say which you used and why. The course's learning points (slide 225): cystic lesions are staged like solid and part-solid ones; a small solid component does not reassure, and a cystic morphology does not mean non-invasive; interval change is hard to quantify, so compare like-for-like reconstructions.
+
+Course cases: a cystic right upper lobe lesion with PET-positive N1 nodes in a 74-year-old screening patient (Case 21), and a large cystic right upper lobe tumour, avid on PET, proved by CT-guided biopsy (Case 22). Both in Thoracic 8.

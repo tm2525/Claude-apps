@@ -1,0 +1,107 @@
+[
+ {
+  "fig": "d22_ie_case_presentation",
+  "slug": "c8",
+  "anchor": "Proposal: surgery and its timing, or medical therapy with a review date.",
+  "caption": "The order for presenting an endocarditis case at the team meeting, ending in a proposal that answers the three reasons to operate. Drawn for these notes from the case-presentation list and team membership in this section (ST4 course notes) and the three indications stated in this tab"
+ },
+ {
+  "fig": "d22_ie_tsra_numbers",
+  "slug": "c8",
+  "anchor": "Drivers of change: opioid epidemic and injection drug use, more cardiac devices",
+  "caption": "Chart of the valve involvement, microbiology, injecting drug use and outcome figures in TSRA Review ch. 67 (Charles and Yount); bars from zero, ranges shaded. Drawn for these notes from the numbers in this section"
+ },
+ {
+  "fig": "d22_ie_transfer",
+  "slug": "c8",
+  "anchor": "If none applies, the patient continues locally with input from the OPAT team.",
+  "caption": "When to transfer from a Referring Centre to a Heart Valve Centre, and the core team. Drawn for these notes from the Figure 3 triggers, Recommendation Table 4 and Table 7 of the ESC 2023 endocarditis guideline (Delgado et al., Eur Heart J 2023) as given in this section; not a copy of the guideline figure"
+ },
+ {
+  "fig": "d22_ie_imaging_accuracy",
+  "slug": "c8",
+  "anchor": "NVE: sensitivity of PET/CT and SPECT/CT is low (about 31%), specificity about 98%",
+  "caption": "Sensitivity and specificity of FDG-PET/CT, WBC SPECT/CT and CT quoted in ESC 2023 section 5.4; bars from zero, ranges shaded. Chart drawn for these notes from the figures in this section"
+ },
+ {
+  "fig": "d22_ie_aneurysm",
+  "slug": "c8",
+  "anchor": "Sensitivity for aneurysms <5 mm: CTA 57%, MRA 35%",
+  "caption": "Infective cerebral aneurysm: CTA and MRA sensitivity by aneurysm size, and how endovascular treatment or clipping sets the timing of valve surgery. Drawn for these notes from ESC 2023 section 9.2 and Recommendation Table 13 as given in this section"
+ },
+ {
+  "fig": "d22_ie_coronary",
+  "slug": "c8",
+  "anchor": "Emergencies may proceed without coronary imaging",
+  "caption": "Coronary assessment before endocarditis surgery: emergency, coronary risk and the presence of an aortic vegetation decide between no imaging, coronary CTA and invasive angiography. Drawn for these notes from ESC 2023 section 10.1.1 and Recommendation Table 16 as given in this section"
+ },
+ {
+  "fig": "d22_ie_toe_ct",
+  "slug": "c8",
+  "anchor": "Acoustic shadowing, especially at the anterior aortic root, limits TTE and TOE.",
+  "caption": "Sensitivity of TOE against cardiac CT for vegetation, perforation, paravalvular leak and abscess, with the TTE figures; bars from zero. Chart drawn for these notes from the modality comparison in the AHA 2026 statement (DeSimone et al., Circulation 2026) as given in this section"
+ },
+ {
+  "fig": "d22_ie_forest",
+  "slug": "c8",
+  "anchor": "Consensus: gentamicin risk outweighs benefit in staphylococcal PVE. No consensus on rifampicin",
+  "caption": "Odds ratios for gentamicin and rifampicin in staphylococcal prosthetic valve endocarditis and for beta-lactam monotherapy in penicillin-intermediate streptococci, with E. faecalis relapse by regimen. Chart drawn for these notes from the AHA 2026 statement (DeSimone et al.) figures in this section"
+ },
+ {
+  "fig": "d22_ie_substitute_reop",
+  "slug": "c8",
+  "anchor": "Reinfection risk is driven by patient factors (drug use, immunosuppression), not prosthesis type.",
+  "caption": "Reoperation after endocarditis surgery by valve substitute (review Table 3) and in the Flynn meta-analysis; bars from zero; follow-up differs between groups. Chart drawn for these notes from Sidik et al., Cureus 2025, as given in this section"
+ },
+ {
+  "fig": "d22_ie_homograft_root",
+  "slug": "c8",
+  "anchor": "Distal homograft to native ascending aorta with",
+  "caption": "Homograft aortic root replacement for extensive root abscess: proximal, coronary and distal suture lines, the trimmed muscle skirt and use of the homograft anterior mitral leaflet. Arrangement schematic drawn for these notes from the operative steps in this section (Ikonomidis 2011); not a copy of the source illustrations"
+ },
+ {
+  "fig": "d22_av_ross_evidence",
+  "slug": "c4",
+  "anchor": "No randomised trial compares the Ross with modern prosthetic replacement; the REVIVAL trial stopped early.",
+  "caption": "Ross procedure evidence (German Ross Registry survival, 15-year bleeding and stroke, freedom from endocarditis against homograft, 20-year mortality against bioprosthesis) and age selection; bars from zero, bleeding panel on its own axis. Chart drawn for these notes from the EACTS 2026 Ross consensus (Vojacek et al.) as given in this section"
+ },
+ {
+  "fig": "d22_av_double_valve",
+  "slug": "c4",
+  "anchor": "Re-size aortic annulus; implant aortic prosthesis; close aortotomy; de-air; wean; TEE assessment.",
+  "caption": "Combined aortic and mitral valve operation in eight steps, with the reasons for planning annular enlargement early and doing the mitral valve first, and outcome figures. Drawn for these notes from TSRA Review ch. 64 (Taylor and DeAnda) as given in this section"
+ },
+ {
+  "fig": "d22_av_multivalve",
+  "slug": "c4",
+  "anchor": "Staged transcatheter strategy, downstream lesion first (aortic, then mitral, then tricuspid)",
+  "caption": "Multiple and mixed valve disease: treating a concomitant lesion at surgery, the downstream-first staged transcatheter strategy, mixed aortic and mitral disease, and assessment pitfalls. Drawn for these notes from the ESC/EACTS 2025 valve guideline section and Recommendation Tables 11 and 12 as given in this section"
+ },
+ {
+  "fig": "d22_av_tavi_depth",
+  "slug": "c4",
+  "anchor": "Integrate COV, membranous septum length, depth, platform and baseline conduction risk; no single manoeuvre.",
+  "caption": "Implantation depth measured from the native annular plane, CT membranous septum length and the trade-off between pacemaker risk and pop-out or leak after self-expanding TAVR. Arrangement schematic drawn for these notes from Sá and Gallegos, JAHA 2026, as given in this section"
+ },
+ {
+  "fig": "d22_av_bets",
+  "slug": "c4",
+  "anchor": "Moderate functional MR at AVR: the practical point is the list of predictors of deterioration",
+  "caption": "Numbers from three ICVTS best evidence topics: functional MR after AVR alone, valve-in-valve against redo AVR, and bleeding or stroke by valve type in dialysis patients; bars from zero, the middle panel on a 20% axis. Chart drawn for these notes from the BET rows in this section"
+ },
+ {
+  "md": "### Special groups at a glance (ESC 2023)\n\n| Group | Numbers | What changes |\n|---|---|---|\n| Congenital heart disease | Mortality 6–15% | Same surgical indications as acquired IE; right-sided IE commoner; FDG-PET/CT and PET/CTA help with prosthetic material; care in specialist CHD centres |\n| Rheumatic heart disease | REMEDY: incident IE 0.7% over 27 months; median age 28, 66% women | IE raises the risk of death with isolated mitral replacement (OR 5.22); pregnancy is a high-risk period |\n| Pregnancy | About 1 in 100 000 pregnancies; maternal mortality about 18%; fetal mortality 29%; preterm birth 55.7% | Gynaecologists, obstetricians and neonatologists join the Endocarditis Team; urgent surgery should not be delayed despite fetal risk on CPB |\n| Solid organ transplant | IE in 1–2%; S. aureus 34%, enterococci 17% | Surgery less often performed, yet outcomes similar to non-transplant IE |\n| Heart transplant recipients | S. aureus 26%, A. fumigatus 19%; mortality 45%; surgery in 35% | Worse if fungal; mitral commonest |\n| HIV | Incidence falling (Spain: 18.2 to 2.9 per 100 000 patient-years) | Surgical indications as for others |\n| Non-bacterial thrombotic endocarditis | Stroke at presentation 60%; mitral 62%, aortic 24% | Treat the cause; consider anticoagulation (no data for DOACs); Libman–Sacks vegetations never cause perforation |\n| Malignancy | Active cancer 17.6% (Japanese cohort); history of cancer 11.6% (EURO-ENDO) | Same indications but less surgery and higher mortality; involve cardio-oncology |\n\nSource: summarised from ESC 2023 endocarditis guideline sections 12.7 to 12.13 as given in this section.",
+  "slug": "c8",
+  "anchor": "Include cardio-oncology and the treating oncologist in surgical decisions."
+ },
+ {
+  "md": "### Operating on the second valve: when to add it\n\n| Main operation | Second lesion | What to do | Source |\n|---|---|---|---|\n| Surgery where the main problem is aortic | Chronic moderate primary or secondary MR | Mitral surgery is listed as an indication | TSRA ch. 64 |\n| Surgery where the main problem is mitral | Moderate AS or moderate AR | AVR is listed as an indication | TSRA ch. 64 |\n| Surgery for another valve | Severe AS | SAVR (I C) | ESC/EACTS 2025, Recommendation Table 11 |\n| Surgery for another valve | Moderate AS (AVA 1.0 to 1.5 cm² or mean gradient 25 to 40 mmHg, normal flow) | SAVR should be considered (IIa C) | ESC/EACTS 2025, Recommendation Table 11 |\n| Surgery for another valve | Severe AR | Aortic valve surgery (I C) | ESC/EACTS 2025, Recommendation Table 11 |\n| Surgery for another valve | Severe MR | Mitral valve surgery (I C) | ESC/EACTS 2025, Recommendation Table 11 |\n| AVR for AS | Secondary MR, structurally normal mitral valve | May improve after AVR alone; advanced stages need annuloplasty, repair or replacement | TSRA ch. 64 |\n\nSource: summarised from TSRA Review ch. 64 (this section) and the ESC/EACTS 2025 multiple and mixed valve disease section of this tab.",
+  "slug": "c4",
+  "anchor": "Moderate AS, or moderate AR, in a patient having cardiac surgery for another indication."
+ },
+ {
+  "md": "### Valve lesions and temporary support devices\n\n| Device or choice | Contraindicated by, or advised | Note |\n|---|---|---|\n| IABP | Contraindicated by moderate to severe AR | Listed among the devices for direct transition at weaning in valve surgery |\n| Peripheral VA-ECLS | Contraindicated by severe AR (raised LV afterload) | Pre-emptive VA-ECLS for TAVI with severely depressed function and instability after the procedure |\n| Left-sided microaxial pump | Contraindicated by a mechanical aortic valve, severe AS or LV thrombus | Can be passed across a bioprosthesis without damaging it (case reports and the authors' experience) |\n| Aortic prosthesis in a patient likely to need support | Bioprosthesis preferred, with adequate unloading | Keeps a later durable LVAD or microaxial pump possible and lessens stasis and valve thrombosis |\n\nSource: summarised from the EACTS 2025 protected cardiac surgery consensus (Lorusso et al.) as given in this section.",
+  "slug": "c4",
+  "anchor": "TAVI: prophylactic support has been linked with lower periprocedural mortality than rescue insertion"
+ }
+]

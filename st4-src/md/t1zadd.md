@@ -721,7 +721,7 @@ Added 20 November 2026 from "From lung nodule to resection", course teaching sli
 | VO2 max <10 | SABR (peripheral stage I): 54 Gy in 3 fractions, or 5 fractions | NICE NG122; STARS/ROSEL |
 | ppoFEV1 <30% and ppoDLCO <30% | SABR or thermal ablation (RFA, MWA, cryoablation) | NICE NG122 2024 |
 | GOLD III/IV COPD with cancer in destroyed lobe | Combined resection + LVRS | ESTS; LVR evidence |
-| IPF + lung cancer | Sublobar preferred; ILD MDT; acute exacerbation risk 10 to 30% after resection | ESTS; ILD MDT guidance |
+| IPF + lung cancer | Sublobar preferred; ILD MDT; acute exacerbation risk 10 to 30% after resection (corrected 29 November 2026: the large Japanese series, Sato 2014, 1,763 patients, found 9.3%, with 43.9% mortality when it occurred — see Thoracic 19, section added 29 November 2026) | ESTS; ILD MDT guidance |
 | Cardiac comorbidity | Optimise, re-stratify; cardiology MDT | ESC/ACC; ERS/ESTS 2025 |
 | Frailty | Prehabilitation 2 to 6 weeks, reassess; SABR if no better | NICE NG122; ESTS |
 | Declines surgery | SABR (stage I to II); systemic therapy (III to IV) | NICE NG122; AATS 2023 |

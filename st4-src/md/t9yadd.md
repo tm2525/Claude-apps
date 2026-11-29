@@ -195,3 +195,192 @@ Added 24 November 2026 from Zer A, Ahn M-J, Barlesi F, et al., on behalf of the 
 - Replaces the 2017 guideline and its eUpdates. The 2021 eUpdate rows in Thoracic 6 hold no surgical recommendation, and the 2017 surgical recommendations were not read for these notes. Sublobar resection for small peripheral node-negative tumours is now [I, A].
 - NICE NG122 (1.5.1, 1.5.5; 2019, not amended in 2026) still names lobectomy as the standard. It allows sublobar resection or SABR only when lobectomy is declined or contraindicated (comparison table in Thoracic 6).
 - Superior sulcus: the [III, B] recommendation for induction CRT then surgery confirms the sequence already in this tab (TSRA ch. 9). The trial behind it, which the FRCS Atlas names as SWOG 9416 / Intergroup 0160, is not cited in the main ESMO text, so that attribution stays unchecked.
+
+## Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT Teaching Course slides (ST4 Cardiothoracic Course, Derby, 17 November 2026), printed slides 255 to 275 (Case 24), every slide read including the image slides. Checked against: Richards JM, Dunning J, Oparka J, Carnochan FM, Walker WS. Video-assisted thoracoscopic lobectomy: the Edinburgh posterior approach. Ann Cardiothorac Surg 2012;1(1):61–69, doi:10.3978/j.issn.2225-319X.2012.04.17 (online full text); Hansen HJ, Petersen RH. Video-assisted thoracoscopic lobectomy using a standardized three-port anterior approach: the Copenhagen experience. Ann Cardiothorac Surg 2012;1(1):70–76, doi:10.3978/j.issn.2225-319X.2012.04.15 (online full text); Onaitis MW et al. Thoracoscopic lobectomy is a safe and versatile procedure: experience with 500 consecutive patients. Ann Surg 2006;244:420–425 (abstract only); Tosi D et al., Italian VATS Group. Uniportal and three-portal VATS lobectomy. Interact CardioVasc Thorac Surg 2019;29:714–721, doi:10.1093/icvts/ivz153 (online full text); Lim E et al. VIOLET RCT. Health Technol Assess 2022;26(48), doi:10.3310/THBQ1793 (abstract and results text read online); Jin R et al. RVlob trial short-term results. Ann Surg 2022;275:295–302, doi:10.1097/SLA.0000000000004922 (abstract). The existing "Surgical access: open, VATS and robotic" section above already covers VIOLET, the 2026 individual patient data meta-analysis, the robotic trials and NICE HTG742; only what is new or different is added here.
+
+### UK practice, 2024 to 2025 (as presented)
+
+The course showed national audit infographics marked "not yet in public domain" (slides 198 and 256). Treat the figures as provisional.
+
+- 12,054 lung cancer resections: lobectomy 66.2%, wedge 16.1%, segmentectomy 15.1%, pneumonectomy 1.1%, sleeve 1.0%, chest wall 0.5%.
+- Sublobar resections 3,761 (31%, up from 26% two years earlier). Segmentectomy is the fastest-growing operation: 979 to 1,822 in two years (+86%).
+- Segmentectomy share by approach: open 6.4%, VATS 14.1%, robotic 23.4% (robotic resections about four times as likely to be segmentectomies as open ones).
+- A bar chart headed "Lobectomy approaches" gave open 1.51%, robotic 0.62%, VATS 0.39%. The slide does not label the outcome; it is probably mortality. The course's point: real-world comparisons are confounded by case selection, and only randomised trials can compare approaches.
+
+!fig f75_uk_mix | UK lung cancer resections by type in 2024 to 2025 and the share done as segmentectomy by approach, as presented on ST4 course slide 198 (unpublished national audit infographic; provisional figures)
+
+### Three multiport VATS lobectomy strategies
+
+| | Edinburgh posterior (Walker) | Copenhagen anterior (Hansen, Petersen) | Duke two-port (Burfeind, D'Amico) |
+|---|---|---|---|
+| Utility incision | 5 cm, 6th or 7th space (whichever is wider), just in front of latissimus dorsi | About 5 cm, 4th space, in front of latissimus, between breast and scapular angle; wound protector; extends to a muscle-sparing thoracotomy | 4 to 5 cm, 5th space, for instruments (slide drawing) |
+| Camera | 1.5 cm, posterior, in the auscultatory triangle near the upper end of the oblique fissure; stays there | 1 cm, low and anterior at the level of the diaphragm dome, in front of the hilum and phrenic nerve; 10 mm 30° scope, rarely moved | 1.5 cm, 8th space (slide drawing) |
+| Third port | 2 cm, mid-axillary line | 1.5 cm working port, same level as camera, more posterior in line with the scapula | None |
+| Team | Surgeon and assistant behind the patient | Surgeon and assistant in front, sharing one screen | Surgeon in front, assistant behind (slide drawing) |
+| Logic | Fissure-based: find the artery in the oblique fissure first; "fissure-last" for difficult fissures. Same ports for every lobe | Anterior to posterior: veins and arteries first, fissure stapled late with pleura intact; lung never grasped (peanut or sponge stick); vessels looped, not clamped; same sequence for all lobes | Anterior hilar dissection (Onaitis abstract gives no technique detail) |
+| Stated strengths | Excellent posterior hilum and nodal view; instrument tips come towards the camera, safer dissection | Standardised, minimal fissure dissection, good access to hilar vessels, easy to teach (slide 271) | Two incisions |
+| Results in the source | Over 800 VATS major resections in 20 years; conversion under 7%; apical drain often out on day 1, discharge from day 3 | About 1,000 cases; conversion 2% in 2011; 30-day mortality under 1%; at least three N2 stations removed (2R and 4R en bloc, 7; on the left 5 and 6) | 500 consecutive patients 1999 to 2006: conversion 1.6%, no operative deaths, 30-day mortality 1%, 2-year survival 85% for stage I NSCLC (abstract) |
+
+!fig f75_vats_ports | Edinburgh posterior, Copenhagen anterior and Duke two-port VATS lobectomy port layouts. Drawn for these notes from Richards et al. 2012 and Hansen and Petersen 2012 (Ann Cardiothorac Surg 1:61 and 1:70); Duke layout from the drawing reproduced on ST4 course slide 264. Schematic, port positions approximate
+
+Course comments (as taught, slide 263): the Edinburgh approach is fissure-based with the surgeon behind; its drawback is the narrow intercostal space at the camera port and working "against yourself". The first UK VATS lobectomy was done in Edinburgh by William Walker in April 1992 (as taught; the Richards paper does not give the date, so not confirmed).
+
+Duke complications (as taught, slide 264, Table 6 of Onaitis 2006; only the abstract was read, so these are not checked): 30-day mortality 1.2%, atrial fibrillation 10%, pneumonia 5%, air leak over 5 days 4%, respiratory failure 1.2%, chest drain reinsertion 0.8%, myocardial infarction 0.4%, stroke 0.4%, bleeding needing reoperation 0.2%. The abstract gives 30-day mortality as 1%.
+
+McKenna, Houck and Fuller, Ann Thorac Surg 2006;81:421 (as taught, slide 262; not checked): 1,100 VATS anatomical resections, mostly lobectomies; a literature table on slide 266 gives McKenna's conversion 2.5%, mortality 0.8%, three incisions.
+
+### Uniportal and subxiphoid VATS
+
+- **Tosi 2019 (checked, full text):** 49 Italian units, 1,980 lobectomies (1,808 three-port, 172 uniportal). After propensity matching, uniportal patients had about twice the odds of moderate or severe pain (numeric score over 3) on days 2 and 3 (OR 2.36 and 2.26), not on day 1 or at discharge. Uniportal took longer (median 195 against 170 minutes) but had shorter drain time (3 against 4 days) and stay (4 against 5 days); nodes and complications similar; no deaths. Conclusion: uniportal does not by itself guarantee less early pain; analgesia still matters. This adds to the "Uniportal VATS lobectomy" section above.
+- **Subxiphoid uniportal** (Hernandez-Arenas et al., Eur J Cardiothorac Surg 2016;50:1060, as taught, slide 272; not checked): 153 major resections, 105 lobectomies and 48 segmentectomies, through a subxiphoid incision that avoids the intercostal space.
+
+### Thoracotomy: muscle sparing against posterolateral
+
+As taught (slides 258 to 259; not checked, the papers were not opened): Athanassiadi et al., Eur J Cardiothorac Surg 2007;31:496, prospective comparison of posterolateral and muscle-sparing thoracotomy. At one week shoulder flexion, abduction and rotation were better after muscle sparing (for example flexion 139° against 128°), with no difference by one month; blood loss 387 against 514 mL and drainage 536 against 647 mL were lower with muscle sparing; operating time was similar; pain scores were slightly lower after muscle sparing in the first days. The course also cited the meta-analysis by Uzzaman et al., Ann Thorac Surg 2014;97:1093. The thoracotomy table above covers the incisions.
+
+### VIOLET: figures confirmed against the HTA report
+
+| Outcome | VATS | Open |
+|---|---|---|
+| Median stay | 4 days | 5 days (p = 0.006) |
+| One or more complications before discharge | 32.8% | 44.3% (RR 0.74) |
+| Serious adverse events after discharge | 30.7% | 37.8% (RR 0.81, p = 0.053) |
+| Complete (R0) resection | 210/215 (97.7%) on the slide | 219/224 (97.8%) on the slide; 97.7% overall in the HTA report, p = 0.94 |
+| Nodal stations / mediastinal stations | Median 5 / 3 | Median 5 / 3 |
+| cN0 to pN1 upstaging | 6.1% (slide) | 5.2% (slide); RR 1.18, p = 0.68 |
+| cN0/1 to pN2 upstaging | 6.1% (slide) | 4.8% (slide); RR 1.31, p = 0.50 |
+| Recurrence at one year | HR 0.73 (0.42 to 1.27) | |
+| Deaths at one year | 13 | 18; HR 0.67 (0.32 to 1.40) |
+
+Conversion from VATS: 14 intraoperative conversions (about 5.7%). VATS was cost-effective at £20,000 per QALY with probability 1.
+
+Differences from existing lines in these notes, for checking: (1) the section above gives the primary outcome p value as 0.002; the HTA report gives 0.0089. (2) Thoracic 16 gives R0 as 98.8% against 97.4% (from conference abstracts); the slide's NEJM Evidence table gives 97.7% against 97.8%, and the HTA report 97.7% overall with no difference. (3) The line above marked "Nodal upstaging and complete resection rates were similar (from memory)" is confirmed by the HTA report.
+
+### RVlob: figures added from the abstract
+
+320 patients, single centre (Shanghai), May 2017 to May 2020: robotic 157, VATS 163. Similar stay and complications, no deaths. Robotic gave more drain output (830 against 685 mL, p = 0.007), more nodes (11 against 10, p = 0.02), more N1 nodes (6 against 5, p = 0.005) and more stations (6 against 5, p < 0.001), at higher cost (12,821 against 8,009 US dollars; the slide's "4,812 dollars" is the difference). Upstaging did not differ (slide 274). The course's view: no evidence that robotic is better than VATS.
+
+## Superior sulcus approaches: Shaw-Paulson, Dartevelle, Grunenwald and others
+
+Added 29 November 2026 from Petrella F, Casiraghi M, Bertolaccini L, Spaggiari L. Surgical approaches to Pancoast tumors. J Pers Med 2023;13(7):1168, doi:10.3390/jpm13071168 (online full text, a narrative review). Prompted by ST4 course slides 260 to 261 (images only). This confirms the earlier line "Shaw-Paulson's posterior approach is for posterior, vertebral or T1-root disease ... Grunenwald as an alternative to Dartevelle's" (FRCS Atlas, marked not checked) and adds detail.
+
+| Approach (year) | Incision | Gives access to | Best for | Limits |
+|---|---|---|---|---|
+| Posterior, Shaw-Paulson (1961) | Posterolateral thoracotomy, extended up between the medial scapular border and the spine to C7; latissimus and trapezius, then serratus, rhomboids and levator scapulae divided; ribs disarticulated from the transverse processes | Posterior chest wall, vertebral bodies, lower trunk of plexus (C8, T1), stellate ganglion | Posterior apical tumours; first two or three ribs usually resected | Poor exposure of the subclavian vessels. Vertebral body invasion generally a contraindication unless combined with spinal surgery |
+| Anterior transclavicular, Dartevelle (1993) | Supine, neck extended; L-shaped: along the anterior border of sternocleidomastoid, then along the lower border of the medial clavicle; medial half of clavicle resected | Subclavian vein and artery, innominate vein, C8 and T1 roots, stellate ganglion | Anterior inlet tumours with subclavian vessel involvement; add a posterior thoracotomy for larger tumours | Shoulder dysfunction and deformity from clavicle resection; poor view of vertebral bodies |
+| Anterior transmanubrial, Grunenwald (1997) | L-shaped cervico-manubriotomy with resection of the first costal cartilage; an osteomuscular flap of manubrium and clavicle is turned out | Whole subclavicular region; subclavian vein from the jugulo-subclavian confluence; subclavian artery and branches | Anterior apical tumours needing subclavian control | Poor view of vertebral bodies. Advantage over Dartevelle: the whole clavicle and its muscle attachments are kept, so shoulder function and appearance are preserved |
+| Trap-door, Masaoka (1979) | Partial median sternotomy into the 4th space and up to the neck; anterior chest wall retracted as a door | Subclavian vessels, plexus, mediastinum, vertebral bodies | Anterior tumours needing wide upper exposure | Deep posterior wall poorly seen; wound problems |
+| Hemiclamshell | 4th-space anterior thoracotomy plus upper sternotomy; sternoclavicular joint untouched | Proximal supra-aortic branches and innominate vein | Apical tumours invading the proximal great vessels | Poor control of distal branches and posterior wall |
+
+Rule of thumb for the viva: anterior tumours with vessel involvement go anterior (Dartevelle or Grunenwald, adding a posterior incision if the chest wall is involved behind); posterior tumours with root or vertebral involvement go posterior (Shaw-Paulson). Induction chemoradiotherapy then en bloc R0 resection is in the Pancoast section above.
+
+## Sleeve resection: points from the ST4 course
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT Teaching Course slides (Derby, 17 November 2026), printed slides 239 to 251 (Case 23), text and drawings read. Checked against TSRA Review chapter 12, "Pulmonary resection: techniques and considerations" (on disk, sleeve section read in full), and the Tapias and Mathisen and Kahya and Yüksel summaries already in this tab. The sleeve, complication, margin and pulmonary artery sections above already cover most of this; additions only.
+
+### Operative pause: the positive proximal margin
+
+Before forming the anastomosis, send both bronchial margins for frozen section where possible (slide 239). If the proximal margin is positive:
+1. Resect more bronchus if it is technically feasible and still allows a tension-free anastomosis.
+2. Reconsider the extent of resection.
+3. Convert to pneumonectomy only if necessary and physiologically appropriate.
+
+Do not knowingly leave R1 where more can safely be taken, but do not risk the patient for it: the evidence on microscopic R1 after a sleeve is conflicting (course wording; matches the two sleeve-margin series in the margin section above).
+
+### Suture material: a difference to note
+
+| Source | Bronchial suture |
+|---|---|
+| ST4 course (slides 240, 251) | Braided absorbable (polyglactin, Vicryl) in general use; non-absorbable monofilament (polypropylene) gives more stenosis and granulation; "this isn't a coronary anastomosis" |
+| Tapias and Mathisen 2018 (MGH trachea, cited by the course; in this tab) | Interrupted 4-0 polyglactin; granulation tissue rare since absorbable sutures |
+| TSRA ch. 12 (checked) | Absorbable sutures for the bronchial anastomosis, non-absorbable for the vascular anastomosis; buttress the bronchus with a muscle flap to separate it from the arterial suture line |
+| Kahya and Yüksel 2023 (in this tab) | Absorbable monofilament gives fewer airway complications than non-absorbable |
+| "Sleeve resection" section above (marked as written from memory) | 3-0 or 4-0 absorbable monofilament (polydioxanone) |
+
+All agree on absorbable over non-absorbable for the airway. Braided polyglactin (course, MGH) or monofilament polydioxanone (several series) are both used; no source read here compares them directly.
+
+### Complications as taught (slide 241)
+
+Early anastomotic dehiscence; bronchial stenosis; bronchopleural fistula; anastomotic ischaemia leading to stricture; lower respiratory tract infection; atelectasis and retained secretions; and pulmonary artery kinking, which is not in the complication table above. After a right upper sleeve the lower lobe rises and the remaining artery can kink; check the lie of the artery after reinflation (the mechanism is my reading, not from the slide).
+
+### Technique drawings shown (slides 242 to 250)
+
+- Right upper sleeve: division across the right main bronchus and the bronchus intermedius; stay sutures at the corners to bring the ends together.
+- Interrupted technique (all sutures placed, then tied) and continuous technique (running back wall), both shown.
+- Left-sided sleeves: left upper (main bronchus to lower lobe bronchus) and left lower (main bronchus to upper lobe bronchus); already drawn in d7_sleeve_variants above.
+- Vascular sleeve: tangential excision closed directly or with a patch (the course's "cheaters"), circumferential sleeve with end-to-end anastomosis, and conduit.
+- Buttress: a pedicled intercostal muscle flap, harvested with care to keep its vessels, wrapped around the bronchial suture line.
+
+!fig f75_pa_ladder | Pulmonary artery reconstruction from tangential excision with direct suture or patch to sleeve resection and conduit, with the rules for clamping and for a double sleeve. Drawn for these notes from ST4 course slides 248 to 249, TSRA Review ch. 12 and the pulmonary artery section of this tab
+
+Course learning points (slide 251): sleeves spare parenchyma and must aim for R0; buttressing brings healthy tissue to aid healing and reduce air leak; use absorbable braided sutures. In the UK virtually all sleeves are done open (slide 240), about 1% of resections in 2024 to 2025 (unpublished audit data, slide 198).
+
+## Anomalous pulmonary venous connection found before or during lung resection
+
+Added 29 November 2026 from Kaku R, Watanabe A, Yoden M, Oshio M, Ouchi M, Sawai S. Right pneumonectomy for right lower lobe lung cancer with partial anomalous pulmonary venous connection in another ipsilateral lobe: a case report. Surg Case Rep 2025;11(1):cr.25-0390, doi:10.70352/scrj.cr.25-0390 (online full text; a case report whose discussion summarises the literature). Prompted by ST4 course Case 22 (slides 229 to 232), which cited Lyen et al., Anomalous pulmonary venous drainage: a pictorial essay with a CT focus, J Congenit Cardiol 2017;1:7 (not opened). Congenital repair is covered in the congenital tabs; this is the thoracic surgeon's view.
+
+### Facts
+
+- Prevalence 0.1 to 0.7% (Kaku); "about 0.5%" on the course slide.
+- Lobe drained, on 45,538 multidetector CTs (Ho et al., as cited by Kaku): left upper lobe 47%, right upper lobe 38%, right lower lobe 13%, left lower lobe 2%.
+- Drainage site across reported cases (Kaku): superior vena cava 35.8%, left brachiocephalic vein 20.6%, right atrium 19.6%, persistent left SVC 7.6%, inferior vena cava 4.3%, azygos 3.3%, other 8.8%.
+- Patterns the course showed: right upper lobe vein to SVC, azygos or brachiocephalic vein; left superior pulmonary vein to the innominate vein; right vein to the IVC with a hypoplastic lung (scimitar).
+- Often asymptomatic and found only on CT or at operation. It is missed if the CT is not read for it.
+
+### Why it matters at lung resection
+
+- If the anomalous vein drains the lobe being removed, divide it with the lobe: the operation removes the shunt.
+- If it drains lung that will remain, the resection removes normal lung and sends a larger share of flow through the shunt: risk of right heart failure, highest with pneumonectomy. Resection without recognising contralateral anomalous drainage has been described as potentially lethal (Black and colleagues, cited by Kaku).
+- The framework Kaku attributes to Singhal and colleagues: Qp/Qs about 1.0, treat as normal and resect as usual; 1.0 to 1.5, consider correction depending on symptoms and extent of resection; over 1.5 or symptoms, correct before or with the cancer operation. Measure Qp/Qs by echocardiography and right heart catheterisation; in Kaku's patient they differed (1.39 and 1.66).
+- In Kaku's case (right lower lobe tumour, right upper lobe vein to SVC, Qp/Qs 1.66), rerouting was judged impractical and right pneumonectomy was done without right heart failure. This is one case.
+
+!fig f75_papvc | What an anomalous pulmonary vein on the staging CT means for the resection: removed with the lobe, or a shunt left in remaining lung that needs Qp/Qs measurement. Drawn for these notes from Kaku et al., Surg Case Rep 2025 (a case report summarising Singhal's framework) and ST4 course slides 231 to 232
+
+### At operation
+
+- Trace each pulmonary vein to the left atrium on the contrast CT before any lobectomy; the course's first learning point was to study the scans yourself, not the report.
+- Before dividing an upper lobe vein, confirm that the middle lobe (right) or lingular and lower lobe (left) drainage is normal; a vein running to the SVC, azygos or brachiocephalic vein is anomalous until proved otherwise.
+- If anatomy is unexpected, stop and re-read the CT; do not divide a structure you cannot name.
+
+## Technical resectability in stage III: the course table and the EORTC definitions of bulky and invasive N2
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 285 and 286 (case 26 in Thoracic 8). Checked against: (1) Dingemans A-MC, Opitz I, Brunelli A, et al. Consensus definition of stage III non-small-cell lung cancer technical resectability to standardise inclusion criteria for clinical trials: a multisocietal EORTC-Lung Cancer Group collaboration. Lancet Respir Med 2026;14(5):453-462, doi:10.1016/S2213-2600(26)00051-2. Abstract only; the full-text PDF would not open. (2) Houda I, et al., on behalf of the EORTC Lung Cancer Group. An international and multidisciplinary EORTC survey on resectability of stage III non-small cell lung cancer. Lung Cancer 2025;199:108061. Full text read through a summarising tool. The slide also cites the EORTC systematic review (Xenophontos et al., Lung Cancer 2025;207:108671), which was not read.
+
+### Structure by structure, as taught (slide 285)
+| Structure | More favourable | Concerning for unresectability |
+|---|---|---|
+| Pulmonary artery | Contact or limited involvement that a sleeve or patch can reconstruct | Extensive proximal involvement |
+| Pulmonary veins | Confined to a vein that can be divided, or resected with an atrial cuff | Invasion through the pericardium, or tumour within the atrium |
+| Bronchus | Lobar bronchus, suitable for sleeve resection | Contact with the contralateral airways |
+| Chest wall | Localised rib or intercostal involvement, resectable en bloc | Usually a question of whether the patient can tolerate it |
+| Diaphragm | Localised involvement, resectable en bloc | Invasion of abdominal structures |
+| Vertebra or aorta | Transverse process is acceptable | Invasion into the cord or canal |
+
+This table is the course's teaching; the structure-level T4 statements of the EORTC 2026 consensus were not in the abstract.
+
+### Nodal disease: definitions
+| Term | Definition | Source |
+|---|---|---|
+| Bulky N2 | Node over 3 cm in short axis (smallest diameter) | Course slide 286 (EORTC working definition); EORTC survey 2025 (non-bulky 3 cm or less). The survey authors note that no consensus definition existed |
+| Invasive N2 | Infiltration of surrounding tissue (extranodal invasion), whatever the size | Course slide 286; the survey says "invasive growth" lacks a precise definition |
+| N2 single | One station, non-bulky, discrete | EORTC survey |
+| N2 multi | Several stations, non-bulky, discrete | EORTC survey |
+
+Earlier text in these notes uses other thresholds: ACCP-derived bulky N2 as infiltration where discrete nodes cannot be seen, or nodes over 25 mm (Thoracic 1), and "over 2.5 to 3 cm" in the ESMO summary above. Say which definition you mean.
+
+### What is resectable
+| N category | Course (slide 286) | EORTC 2026 consensus (abstract) |
+|---|---|---|
+| N2 single, non-bulky, non-invasive | Generally resectable | Mostly resectable |
+| N2 multistation | Generally unresectable; individual cases considered | Mostly unresectable |
+| N2 bulky | Generally unresectable | Mostly unresectable |
+| N2 invasive | Unresectable | Unresectable |
+| N3 | Unresectable | Unresectable |
+
+Other points from the 2026 consensus: a Delphi of 36 experts from several societies, 34 statements, consensus at 75% agreement. Experienced thoracic surgeons should decide resectability within the MDT (unanimous). Work-up should include PET-CT, brain MRI and invasive mediastinal staging. Stage IIIA is generally resectable; IIIB depends on the nodal disease; IIIC is unresectable. The aim is to standardise trial entry; the authors want more data on N2.
+
+The 2025 survey that preceded it: of 37 non-N3 subsets, 9 were judged resectable or potentially resectable (T1 to T4-size with N0, N1 or single-station N2; only T3-size N1 was judged resectable outright, 83%). 17 were judged unresectable: T4 with multistation N2, and any bulky or invasive N2. N3 was unresectable (77%). There was no agreement for 11 subsets, including T4 by invasion with N0 or N1, and multistation N2 with T1 to T3 tumours.
+
+Course emphasis: once a central tumour is judged unresectable, the course pathway is concurrent chemoradiotherapy then durvalumab (figure in Thoracic 3).

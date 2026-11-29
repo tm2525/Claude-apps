@@ -1,0 +1,112 @@
+[
+ {
+  "fig": "d23_lm_ipd",
+  "slug": "c5",
+  "anchor": "Mortality: no difference with SYNTAX ≤32 or left main plus 0/1-vessel disease",
+  "caption": "Unprotected left main, PCI against CABG: 5- and 10-year mortality, spontaneous MI and stroke from the individual-patient meta-analysis of four trials, with the 2024 classes. Chart drawn for these notes from the figures in this section (ESC 2024 chronic coronary syndromes guideline, section 4.4.5)"
+ },
+ {
+  "fig": "d23_fame3",
+  "slug": "c5",
+  "anchor": "FAME 3: 1500 three-vessel CAD without left main; FFR-guided PCI",
+  "caption": "FAME 3: one- and three-year outcomes of FFR-guided PCI against CABG in three-vessel disease. Chart drawn for these notes from the FAME 3 table in this section (ESC 2024 chronic coronary syndromes guideline)"
+ },
+ {
+  "fig": "d23_revasc_mode",
+  "slug": "c5",
+  "anchor": "Low surgical risk means, for example, no previous cardiac surgery and no severe comorbidity",
+  "caption": "Mode of revascularisation by anatomy, CABG and PCI side by side with class and level. Drawn for these notes from Recommendation Table 23 as given in this section (ESC 2024 chronic coronary syndromes guideline)"
+ },
+ {
+  "fig": "d23_triscore",
+  "slug": "c2",
+  "anchor": "Observed mortality in the derivation cohort ran from 0% to 60% across the same range",
+  "caption": "TRI-SCORE items and predicted in-hospital mortality by score, with the risk bands and the ESC/EACTS 2025 registry finding. Chart drawn for these notes from the calculator table in this section (Dreyfus et al., Eur Heart J 2022; 2025 ESC/EACTS guideline)"
+ },
+ {
+  "fig": "d23_tr_phenotypes",
+  "slug": "c2",
+  "anchor": "Atrial: mainly AF; no significant tethering; marked RA and annular dilatation",
+  "caption": "Atrial against ventricular secondary tricuspid regurgitation. Arrangement schematic drawn for these notes from the phenotype descriptions in this section (2025 ESC/EACTS valve guideline); the AF cohort figure is from the 2025 changes section of this tab"
+ },
+ {
+  "fig": "d23_ts_repair",
+  "slug": "c2",
+  "anchor": "Balloon valvotomy has largely replaced surgical commissurotomy.",
+  "caption": "Tricuspid stenosis: severity thresholds, commissurotomy and where the conduction system lies, with the treatment choices. Schematic drawn for these notes from this section (TSRA Review 3rd ed., ch. 66); arrangement schematic for the valve view"
+ },
+ {
+  "fig": "d23_pericarditis_stages",
+  "slug": "c16",
+  "anchor": "40 to 50% of first episodes have a normal echo",
+  "caption": "Pericarditis stages on a timeline, the definite/possible diagnostic rule and effusion size with risk. Drawn for these notes from Tables 3, 4 and 7 as given in this section (2025 ESC myocarditis and pericarditis guideline)"
+ },
+ {
+  "fig": "d23_post_pe_followup",
+  "slug": "c16",
+  "anchor": "a Swiss screening study found 3.7 per 1,000 patient-years",
+  "caption": "Follow-up after acute PE and who to refer to a CTEPH centre, with the incidence figures. Pathway drawn for these notes from the follow-up recommendations and the Figure 8 description in this section (ESC 2019 acute PE guideline)"
+ },
+ {
+  "fig": "d23_redo_reentry",
+  "slug": "c11",
+  "anchor": "Cut but leave the old sternal wires in as a depth guard for the saw",
+  "caption": "Redo sternotomy: structures behind the sternum, the CT gap that marks high risk, and the re-entry sequence. Arrangement schematic drawn for these notes from the Re-entry, Why a redo is different, Before theatre and course-note sections of this tab"
+ },
+ {
+  "fig": "d23_mori_redo",
+  "slug": "c11",
+  "anchor": "Mortality by number of prior cardiac operations (Figure 2A)",
+  "caption": "Drug-use endocarditis: 30-day mortality by number of previous cardiac operations, and the multivariable predictors of death. Chart drawn for these notes from the figures in this section (Mori et al., J Thorac Cardiovasc Surg 2020)"
+ },
+ {
+  "fig": "d23_sa_evidence",
+  "slug": "c7",
+  "anchor": "(8 studies, median follow-up 2.6 to 6.7 years): mortality HR",
+  "caption": "Concomitant surgical ablation: pooled hazard ratios beyond 2 years, and hybrid against catheter ablation in three trials. Chart drawn for these notes from this section (STS 2023 AF surgery guideline, part 2)"
+ },
+ {
+  "fig": "d23_sa_uptake",
+  "slug": "c7",
+  "anchor": "Complete treatment (SA + LAA occlusion) in 2022 by operation (Figure 1):",
+  "caption": "Share of patients with AF given ablation plus appendage occlusion at surgery in 2022, by operation. Chart drawn for these notes from the table in this section (STS 2023 AF surgery guideline, Figure 1 as read)"
+ },
+ {
+  "fig": "d23_poaf_cardiac",
+  "slug": "c7",
+  "anchor": "POAF persisting at discharge: OAC for at least 4 weeks, then re-evaluate",
+  "caption": "AF after cardiac surgery: incidence and consequences, prevention and treatment classes, and the anticoagulation timeline. Drawn for these notes from this section (2024 EACTS perioperative medication guideline, sections 3.2 and 5)"
+ },
+ {
+  "fig": "d23_hypotension",
+  "slug": "c13",
+  "anchor": "Urine output is a better guide to filling than pulse",
+  "caption": "Ward call for hypotension: bedside checks, first fluid by patient type, and the patterns that point to bleeding, sepsis or infarction. Pathway drawn for these notes from the table in this section (TSRA Primer intern guide, Shah AM)"
+ },
+ {
+  "fig": "d23_fluids_numbers",
+  "slug": "c13",
+  "anchor": "Two-thirds of weight; two-thirds of that is intracellular",
+  "caption": "Body water compartments, the hourly maintenance rule and electrolyte replacement rules of thumb. Drawn for these notes from the table in this section (TSRA Primer intern guide, McMullen and Deitz)"
+ },
+ {
+  "md": "### Surgical AF ablation: the evidence at a glance\n\n| Setting | Study | Result |\n|---|---|---|\n| Mitral surgery | CTSN randomised trial, 260 patients, persistent or long-standing persistent AF | Freedom from AF at 12 months 63% v 29%; more permanent pacemakers; mortality 6.8% v 8.7% (not significant) |\n| Mitral surgery | Polish registry, 3,568 patients, median 5 years | All-cause mortality HR 0.82 (0.7 to 0.96) |\n| Mitral surgery | STS database | Pacemaker 7.8% v 5.9% (adjusted OR 1.33); institutional AKI OR 1.89, with no increase in permanent dialysis |\n| Non-mitral surgery | Randomised trial, 35 patients with paroxysmal AF | CABG plus PVI v CABG alone: AF-free at 18 months 89% v 47% |\n| Non-mitral surgery | Meta-analysis of 16 randomised trials | More sinus rhythm at 1 year after AVR and CABG; no difference in mortality, pacemaker or neurological events |\n| Non-mitral surgery | Network meta-analysis, 2,031 patients | Left atrial or biatrial maze better than PVI; biatrial added nothing over the left atrial maze |\n| Non-mitral surgery | Medicare, 100,000 patients | Ablation lowered 3-year mortality and stroke compared with appendage occlusion alone |\n| Stand-alone | Krul 2013 review, 23 studies, 752 patients | Mortality 0.4%, complications 3.2% |\n| Stand-alone | STS database | Mortality 0.74%, complications 16.43%, stroke 0.72%, pacemaker 1.03% |\n\nSource: summarised from the STS 2023 AF surgery guideline, part 2, as given in this section.",
+  "slug": "c7",
+  "anchor": "Medicare analysis of 100,000: SA lowered 3-year mortality and stroke"
+ },
+ {
+  "md": "### High-risk PE before reperfusion: supportive care at a glance\n\n| Measure | What the guideline advises | Why |\n|---|---|---|\n| Fluid | A modest challenge of 500 mL or less, only if central venous pressure is low; withhold it if CVP is high | More fluid can over-distend the RV and worsen output |\n| Vasopressors | Noradrenaline and/or dobutamine (IIa C) | Noradrenaline raises systemic pressure without changing pulmonary vascular resistance; dobutamine rests on small series |\n| Oxygen and ventilation | Prefer high-flow oxygen or non-invasive ventilation; if intubation is needed, tidal volume about 6 mL/kg lean body weight with plateau pressure under 30 cmH₂O | Induction, intubation and positive-pressure ventilation can precipitate collapse in RV failure |\n| ECMO | With surgical embolectomy or catheter-directed treatment for refractory collapse or arrest (IIb C) | Case series only; complications and bleeding are common; ECMO with anticoagulation alone is controversial |\n\nSource: summarised from the ESC 2019 acute PE guideline, section 6.1 and the high-risk recommendation table, as given in this section.",
+  "slug": "c16",
+  "anchor": "case series only, no trials; complications and bleeding are common"
+ },
+ {
+  "md": "### Multivessel disease and diabetes: CABG against PCI, the numbers\n\n| Trial or analysis | Population | Result (PCI v CABG) |\n|---|---|---|\n| SYNTAXES, 10 years | Multivessel disease | All-cause death similar overall; higher with PCI if SYNTAX 33 or more (HR 1.41; 1.05 to 1.89) |\n| Analysis as quoted (study not named) | Complex multivessel disease with diabetes | 5-year mortality 15.7% v 10.7% (HR 1.44; 1.20 to 1.77) |\n| FREEDOM, median 3.8 years | 1,900 diabetics, multivessel disease, no left main, first-generation DES | All-cause mortality 24.3% v 18.3% (P = .01) |\n| FREEDOM extended, 8 years | 25 centres, 49.6% of patients followed | 23.7% v 18.7% (HR 1.32; 0.97 to 1.79; P = .076) |\n| FREEDOM by age | Split at the median age, 63.3 years | 63.3 or under: 20.7% v 10.2%; over 63.3: 26.3% v 27.6% (interaction P = .01) |\n| 2024 recommendation | Multivessel disease and diabetes | CABG over medical therapy and over PCI (I A); PCI over medical therapy at very high surgical risk (IIa B) |\n\nSource: summarised from the 2024 ESC chronic coronary syndromes guideline, section 4.4.5 and Recommendation Table 23, as given in this tab.",
+  "slug": "c5",
+  "anchor": "FREEDOM extended follow-up: only 25 centres"
+ },
+ {
+  "md": "### Tricuspid stenosis at the bedside and on tests\n\n| Finding | What to expect |\n|---|---|\n| Symptoms | Right heart failure: fatigue, reduced exercise capacity, exertional syncope; when severe, hepatomegaly, leg oedema, ascites and abnormal liver tests, then cachexia and jaundice |\n| Murmur | Low-frequency diastolic murmur at the lower left sternal border, 4th intercostal space; lungs usually clear in isolated TS |\n| Neck veins | Prominent presystolic a wave, slow y descent (delayed right atrial emptying) |\n| Chest film | Right atrial enlargement |\n| ECG (sinus rhythm) | Tall peaked P waves in II, III and aVF |\n| Echo | The gold standard; transthoracic sees the valve better than transoesophageal; high-velocity turbulent diastolic flow, dilated IVC, large right atrium |\n| Catheter and MRI | Catheter: diastolic mean gradient. MRI: RV size and function |\n\nSource: summarised from the Tricuspid stenosis (TSRA) section, TSRA Review 3rd ed., ch. 66.",
+  "slug": "c2",
+  "anchor": "Catheter: diastolic mean gradient. MRI: RV size and function."
+ }
+]

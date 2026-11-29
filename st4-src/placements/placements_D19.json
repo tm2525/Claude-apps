@@ -1,0 +1,107 @@
+[
+ {
+  "fig": "d19_dta_events",
+  "slug": "c6",
+  "anchor": "Table 16. Adverse aortic events at 1 year by baseline descending diameter (Kim et al)",
+  "caption": "One-year definite (dissection or rupture) and probable (adding sudden unexplained death) adverse event rates at descending diameters of 5.0, 5.5, 6.0 and 7.0 cm. Chart drawn for these notes from ACC/AHA 2022 Table 16 (Kim et al) as given in this section."
+ },
+ {
+  "fig": "d19_tevar_open",
+  "slug": "c6",
+  "anchor": "Trial and registry data (no RCTs):",
+  "caption": "TEVAR against open repair for descending aneurysm: early advantage to TEVAR (Makaroun, Fairman) and the late survival advantage to open repair (Medicare, 278 matched pairs). Chart drawn for these notes from the trial and registry figures in this section (ACC/AHA 2022 §6.5.3.2); non-randomised data."
+ },
+ {
+  "fig": "d19_hemiarch_tar",
+  "slug": "c6",
+  "anchor": "hemiarch repair recommended over more extensive arch replacement",
+  "caption": "Operative mortality with hemiarch against total arch replacement in acute type A dissection (GERAADA overall and without neurological deficit; STS database). Chart drawn for these notes from the evidence summary in this section (ACC/AHA 2022 §7.4.1.3)."
+ },
+ {
+  "fig": "d19_fet_cord",
+  "slug": "c6",
+  "anchor": "stent grafts had significantly less SCI than longer ones",
+  "caption": "Frozen elephant trunk and spinal cord risk: stent of about 10 cm ending at or above T6 (native aortic valve level, 6th intercostal arteries), not reaching T8, with the paraplegia trade-off and what FET buys. Schematic drawn for these notes from this section (AATS 2021), the ACC/AHA 2022 type A section and TSRA ch. 75 as written in this tab; vertebral spacing and graft geometry are an arrangement schematic, not to scale."
+ },
+ {
+  "fig": "d19_volume",
+  "slug": "c6",
+  "anchor": "Median hospital volume 3 ATAAD repairs per year; only about 10% of hospitals do >10.",
+  "caption": "Operative mortality of acute type A repair by centre volume: large datasets, National Inpatient Sample lowest against highest volume quartile, and a focused aortic programme before and after. Chart drawn for these notes from the transfer evidence in this section (AATS 2021)."
+ },
+ {
+  "fig": "d19_mesenteric",
+  "slug": "c6",
+  "anchor": "mortality 30% vs 66% with proximal repair first",
+  "caption": "Mortality in type A dissection with mesenteric malperfusion by strategy (proximal repair first, combined same-setting repair, Leshnower TEVAR-first, Yang series), with the incidence of spinal, mesenteric and renal malperfusion. Chart drawn for these notes from section 8 of the AATS 2021 consensus as summarised in this section."
+ },
+ {
+  "fig": "d19_growth",
+  "slug": "c6",
+  "anchor": "0.19 cm/y, faster with larger diameter",
+  "caption": "Mean aortic growth by segment and cause (Marfan root, AAA, arch, descending and TAAA, bicuspid root and ascending phenotypes, tricuspid sporadic ascending). Chart drawn for these notes from the ACC/AHA 2022 §6.3 growth table in this section."
+ },
+ {
+  "fig": "d19_typeb_irad",
+  "slug": "c6",
+  "anchor": "IRAD: in-hospital mortality 13% overall; open repair 32.1% vs medical 9.6%",
+  "caption": "Acute type B dissection: IRAD in-hospital mortality by treatment, and 30-day mortality of uncomplicated against complicated disease. Chart drawn for these notes from this section and the ACC/AHA 2022 mortality figures in part 1 of this tab; treatment groups were not randomised."
+ },
+ {
+  "fig": "d19_fbevar",
+  "slug": "c6",
+  "anchor": "1,109 selected patients, elective repair of asymptomatic intact TAAA",
+  "caption": "Fenestrated and branched repair of intact TAAA (Oderich 2024): early mortality and major adverse events, and 5-year rupture, secondary intervention and all-cause mortality. Chart drawn for these notes from the FB-EVAR table in this section; FRCS Atlas figures, not checked against the paper."
+ },
+ {
+  "fig": "d19_bav_types",
+  "slug": "c6",
+  "anchor": "Right–left cusp fusion 70%–80%; right–non 20%–30%; left–non 3%–6%",
+  "caption": "Bicuspid valve types (fused, its fusion subtypes, 2-sinus) and aortic phenotypes (ascending, root, extended) as ranges. Chart drawn for these notes from ESC 2024 Figure 43 as transcribed in this section; the base of the fusion-subtype percentages is as printed in the notes."
+ },
+ {
+  "fig": "d19_htad_referral",
+  "slug": "c6",
+  "anchor": "Genetic and imaging screening (Figure 39)",
+  "caption": "Who to refer for heritable thoracic aortic disease work-up by age, dissection or dilatation, hypertension, z-score and risk features, then genetic testing, cascade screening and re-testing. Decision pathway drawn for these notes from ESC 2024 Figure 39 and Recommendation Table 56 as written in this section."
+ },
+ {
+  "fig": "d19_turner_ladder",
+  "slug": "c6",
+  "anchor": "Figure 18. Monitoring for Turner syndrome aged ≥15",
+  "caption": "Turner syndrome aged 15 or over: imaging interval and surgical recommendation by aortic size index, with and without risk factors, ACC/AHA 2022 (Figure 18 and recommendations) against ESC 2024 (Figure 40). Chart drawn for these notes from this section and the ESC 2024 heritable disease section in this tab."
+ },
+ {
+  "fig": "d19_typea_entry",
+  "slug": "c6",
+  "anchor": "Figure 11: extent of repair in type A dissection (TEM)",
+  "caption": "Operation chosen by entry tear site: type A extent of repair (EACTS/STS 2024 Figure 11) and the non-A non-B algorithm (Figure 12), with the definitions of complicated and TEVAR-suitable. Decision pathway drawn for these notes from Figures 11 and 12 as transcribed in this section."
+ },
+ {
+  "fig": "d19_btai_open",
+  "slug": "c6",
+  "anchor": "proximal control between the left carotid and left subclavian arteries",
+  "caption": "Open repair of blunt isthmus injury: clamps, interposition graft and left heart bypass from the left atrium or inferior pulmonary vein to the distal aorta or femoral artery, when open repair is chosen, and paraplegia with clamp-and-sew against distal perfusion. Schematic drawn for these notes from this section (and TSRA ch. 115 for left atrial to femoral or distal aortic bypass); arrangement schematic. The AAST paraplegia figures are as recalled in the notes, not checked."
+ },
+ {
+  "fig": "d19_bird_beak",
+  "slug": "c6",
+  "anchor": "Bird-beak: the endograft does not sit flat along the inner curve",
+  "caption": "Bird-beak after TEVAR: the stent graft sits on the outer curve and leaves a gap on the inner curve that pressurises the sac (type Ia endoleak), with causes, fixes and what not to do, after the worked case. Schematic drawn for these notes from this section (EACTS/STS 2024 point checked; FRCS Atlas points marked unchecked); arrangement schematic."
+ },
+ {
+  "md": "### Ascending against descending aorta at a glance\n\n| Feature | Root and ascending aorta | Descending aorta |\n|---|---|---|\n| Smooth muscle origin | Neural crest (root: secondary heart field) | Mesoderm |\n| Elastin | Richest proximally; content falls from proximal to distal | Less |\n| Aneurysm wall | Smooth, non-calcified, not atherosclerotic, free of clot | Irregular, calcified, atherosclerotic, full of clot |\n| Rupture | Generally not without prior dissection | Often ruptures through atherosclerosis without dissecting; predictable, usually above 60 mm |\n| Dissection | Ascending dissections rupture almost uniformly | Occurs as a \"scatter plot\" against diameter, even below 40 mm; under anti-impulse therapy ruptures infrequently (<10%) |\n| Asymptomatic repair (EACTS/STS 2024) | ≥55 mm (I, B), lower by phenotype, risk factors or HTAD | ≥55 mm (I, C); <55 mm with high-risk features (IIa, C) |\n\nSource: summarised from the EACTS/STS 2024 sections in this tab (part 1, \"Why the descending aorta has its own rules\"; Recommendation Tables 12 and 18; development and mechanisms).",
+  "slug": "c6",
+  "anchor": "Why the descending aorta has its own rules:"
+ },
+ {
+  "md": "### Type A intramural haematoma: high-risk features in four sources\n\n| Feature | EACTS/STS 2024 (Table 4) | ACC/AHA 2022 (Table 30) | AATS 2021 | TSRA ch. 75 |\n|---|---|---|---|---|\n| Diameter | >45 mm | >45 to 50 mm | >50 mm | Over 5 cm |\n| Haematoma thickness | ≥10 mm | ≥10 mm | >11 mm | Over 10 mm |\n| Ulcer-like projection | Aortic ulcer or ulcer-like projection | Focal intimal disruption with ulcer-like projection in ascending aorta or arch | Ulcer-like projection | Not listed |\n| Effusion | Pleural effusion (by Hounsfield units) | Pericardial effusion on admission | Pericardial effusion | Not listed |\n| Other | Age >70; growth ≥5 mm/year | Progression to dissection; increasing diameter or haematoma thickness | Aortic regurgitation | Ascending involvement |\n| Action | Emergency surgery with complications or high-risk features (I, B); none: OMT and serial imaging (IIb, C) | Uncomplicated type A IMH: prompt open repair (1, B-NR); expectant care only if raised operative risk and no high-risk features (2b, C-LD) | Surgery with one or more features (I, C); expectant if significant comorbidity and none (IIb, C) | Treat as a type A dissection |\n\nSource: summarised from the EACTS/STS 2024 part 4, ACC/AHA 2022 type B/IMH/PAU, AATS 2021 part 1 and TSRA type A sections of this tab.",
+  "slug": "c6",
+  "anchor": "type A: maximum diameter >45 to 50 mm, haematoma thickness ≥10 mm"
+ },
+ {
+  "md": "### Intact descending and thoracoabdominal aneurysm: repair thresholds by guideline\n\n| Guideline | Descending thoracic aneurysm | Thoracoabdominal aneurysm |\n|---|---|---|\n| ACC/AHA 2022 | ≥5.5 cm (1, B-NR); <5.5 cm with rupture risk factors (2b, B-NR) | Degenerative ≥6.0 cm (1, B-NR); ≥5.5 cm in an experienced aortic team (2a, B-NR); <5.5 cm with rupture risk features (2a, B-NR) |\n| ESC 2024 | ≥55 mm without HTAD (I, B); below 55 mm with high-risk features (IIb, B) | Degenerative ≥60 mm (I, B); ≥55 mm with high-risk features, very low risk, experienced team (IIa, B) |\n| EACTS/STS 2024 | ≥55 mm (I, C); <55 mm with high-risk features (IIa, C) | ≥55 mm (I, C); <55 mm with high-risk features (IIa, C) |\n| ESVS 2026, as quoted by CIRSE 2026 (FRCS Atlas; not checked) | ≥60 mm, with symptoms and rupture considered alongside | Not given |\n| Marfan syndrome | EACTS/STS ≥50 mm of that segment (IIa, C); ACC/AHA ≥5.0 cm reasonable (2a, C-EO) | Same rule (descending and abdominal segments) |\n\nSource: summarised from the ACC/AHA 2022 descending and thoracoabdominal sections, ESC 2024 Recommendation Table 40, EACTS/STS 2024 Recommendation Tables 16, 18 and 19, and this section.",
+  "slug": "c6",
+  "anchor": "as the diameter criterion for an intact descending thoracic aneurysm"
+ }
+]

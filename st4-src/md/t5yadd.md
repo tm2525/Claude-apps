@@ -71,3 +71,174 @@ Added 24 November 2026 from: Suda T. Single-port thymectomy using a subxiphoid a
 | Robotic variant | Subxiphoid camera for the neck view and phrenic nerves, robotic arms through intercostal spaces; much better manipulation |
 
 No series outcomes (conversion, pain scores, myasthenia remission) were given in the sources read; quote these only from a series you have checked.
+
+## Typical and atypical carcinoid: mitotic count, Ki-67 and the small biopsy
+
+Added 29 November 2026 from SCTS Education, Lung Cancer MDT – ST4 Cardiothoracic Course slides (Derby, 17 November 2026), slides 71 to 74, checked against (1) TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 14 (text on disk, re-read) and (2) Reuling EMBP, Naves DD, Daniels JMA, et al. Diagnosis of atypical carcinoid can be made on biopsies > 4 mm² and is accurate. Virchows Arch 2022;480:587-593; doi:10.1007/s00428-022-03279-7 (journal page read online; the full results tables were not seen).
+
+The TSRA ch. 14 section above already gives the WHO grades, the mitotic thresholds, presentation, operations and survival. This adds the course's distinction between mitotic count and Ki-67, and what a biopsy can and cannot tell you.
+
+!fig f73_net_grades | Lung neuroendocrine tumours from low to high grade: typical and atypical carcinoid are separated by mitoses per 2 mm² and necrosis; Ki-67 is supportive only; on a biopsy WHO advises "carcinoid, NOS". Drawn for these notes from the ST4 course slides 71 to 73, TSRA ch. 14 and Reuling et al. 2022
+
+### Definitions (slides 71 to 73)
+
+| | Typical carcinoid | Atypical carcinoid |
+|---|---|---|
+| Architecture | Organoid nests, trabeculae or rosettes of uniform cells; finely granular salt-and-pepper chromatin | The same, but disorganised, with atypia: mild to moderate pleomorphism, prominent nucleoli |
+| Mitoses per 2 mm² | Under 2 | 2 to 10 |
+| Necrosis | None | Focal (punctate) necrosis, and/or the mitotic count above |
+| Immunohistochemistry | Synaptophysin, chromogranin, CD56, INSM1 | The same, with a higher Ki-67 |
+| Smoking | Not associated | |
+| Share of lung tumours | 1 to 2% | |
+
+Checked against TSRA ch. 14 (thresholds agree) and Reuling 2022 (typical "0 or 1 mitoses per 2 mm²").
+
+### Mitotic count against Ki-67
+
+| | Mitotic count | Ki-67 index |
+|---|---|---|
+| What it measures | Cells visibly in mitosis on H&E, per 2 mm² | Immunostain for a protein present in all cycling cells, including those preparing to divide |
+| Precision | Subject to counting error and sampling | Generally more precise (as taught) |
+| Part of the WHO criteria for lung carcinoid? | Yes | No |
+
+Reuling 2022 confirms that Ki-67 is not used to separate typical from atypical carcinoid. WHO 2021 treats a Ki-67 of 5% or more as suggestive of atypical carcinoid, a figure based on literature and expert opinion. In their series biopsy Ki-67 added nothing to separating the two, but they suggest it may carry independent prognostic information.
+
+### The small biopsy
+- WHO 2021 discourages calling a carcinoid typical or atypical on a biopsy; the advice is "carcinoid, NOS", with atypical suggested in a comment.
+- Reuling 2022: atypical carcinoid was missed in all 15 biopsies under 4 mm² and in 14 of 23 (61%) of biopsies of 4 mm² or more. The authors advise diagnosing atypical carcinoid on a biopsy when the mitoses are enough, and keeping "carcinoid, NOS" for 1 mitosis or fewer per 2 mm².
+- So a biopsy reported as typical carcinoid may be atypical in the resection. Plan the operation with nodal assessment, and do not choose endobronchial treatment on biopsy grading alone.
+
+### Course emphasis
+The course's second learning point after MDT course case 5 (Thoracic 8) was that "there are different approaches to carcinoid tumours", meaning a sublobar resection for a small, peripheral, node-negative typical carcinoid and lobectomy with nodal assessment for the rest (operations as in the TSRA ch. 14 section above).
+
+## ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 17 November 2026), slides 128 to 140 (case 12; slide numbers as printed), read in full from the PDF including the page images. Checked against the sections above (BTOG pathway, ITMIG, ESMO 2015, myasthenia) and, for lymphoma, Radiopaedia, "Primary mediastinal large B-cell lymphoma" (online article, read through an extraction tool). Most of the course content is already above; only what is new or different is given here.
+
+### Compartment models
+The course shows three older schemes beside ITMIG (slide 128): the traditional three-compartment model (anterior, middle, posterior, inlet to diaphragm), the traditional four-compartment model (a superior mediastinum above the plane from the sternal angle to the T4–5 disc, then anterior, middle and posterior below it), and Shields' modified three-compartment model (anterior, visceral, paravertebral sulci), which ITMIG later defined on CT.
+
+!fig f74_mediastinal_models | Three older ways of dividing the mediastinum, redrawn schematically for these notes from the comparison on the ST4 course slides (slide 128); not to scale. ITMIG boundaries are drawn in the section above.
+
+Share of mediastinal tumours by ITMIG compartment, as taught: prevascular 50–60%, visceral 25%, paravertebral 25% (slide 129; not checked against a primary source).
+
+### Lymphoma: Hodgkin against primary mediastinal large B-cell lymphoma
+The course names these two as the lymphomas to think of (slide 132): painless cervical or supraclavicular nodes, B symptoms, cough, breathlessness, chest discomfort or SVC obstruction; a large lobulated mass that encases or compresses vessels and airway, often with mediastinal nodes. Work-up: FBC, renal and liver function, LDH, inflammatory markers, CT chest, abdomen and pelvis, PET-CT; tissue is essential.
+
+| Feature | Primary mediastinal large B-cell lymphoma (Radiopaedia) |
+|---|---|
+| Share | About 5% of large B-cell lymphomas |
+| Patient | Diagnosed in the 30s; female to male about 3:2, like nodular sclerosing Hodgkin lymphoma |
+| Origin | Thought to arise from thymic B cells |
+| Mass | Usually about 10 cm at diagnosis, nearly always anterior; cystic areas in up to 44%; may invade the chest wall |
+| SVC syndrome | In up to 35% |
+| Effusions | Pleural or pericardial in up to a third; pleural effusion may predict a poor outcome |
+| Against Hodgkin | When confined to the mediastinum the two are essentially indistinguishable on CT |
+
+Surgical relevance: the surgeon's job is an adequate core or open biopsy (flow cytometry and architecture), with the airway and SVC risks of anaesthesia in mind (Thoracic 12 has the large anterior mass airway assessment).
+
+### Thyroid
+CT features of thyroid origin (slide 131): continuity with the neck (almost always thyroid), high attenuation on unenhanced CT, heterogeneous appearance. If there is no thyroid primary, malignancy often cannot be excluded without resection. Tests: TSH and free T4, thyroid ultrasound, scintigraphy.
+Slide and source differ: the slide names "technetium-99m (sestaMIBI) or iodine-123" for thyroid scintigraphy. The thyroid scan review read (Harris, Khafagi and Lee, Thyroid scans, Aust Fam Physician 2012;41(8), online text) describes technetium-99m pertechnetate, with a view using a sternal-notch marker to look for substernal extension; it does not mention sestamibi.
+
+### BTOG pathway: the earlier caveat is settled
+The pathway reproduced on slide 133 confirms the assignment made in the BTOG section above: round, smooth, well-defined, fat plane preserved, non-calcified, enhancing, solid or mixed cystic-solid lesions are "suspected early-stage/localised thymoma" (minimally invasive thymectomy, RATS or VATS, without preoperative histology); irregular or blurred margins, lost fat plane, calcification, pleural nodules or B symptoms are "suspected more aggressive, higher-stage malignancy" (PET-CT and biopsy; weekly thoracic oncology MDT). Note the pathway's wording: early-stage or localised thymoma, not "low-grade". If surveillance is chosen instead of thymectomy: contrast portal venous CT at 1, 2 and 4 years, MRI in women of child-bearing age.
+
+### Myasthenia: numbers and antibodies
+
+| Point | Slides (slide 138) | Other sources in these notes |
+|---|---|---|
+| Thymoma patients with myasthenia | 20–30% | 30% (TSRA ch. 43); by WHO type, from 15% (type A) to 50% (type B2) across types A to B2 (ESMO 2015, Table 1) |
+| Subclinical disease | May be subtle, subclinical or asymptomatic; acetylcholine receptor antibody can be positive without clinical myasthenia | Agrees |
+| Antibodies | Acetylcholine receptor: the principal one. Anti-titin and anti-ryanodine receptor: striational antibodies of thymoma-associated myasthenia. MuSK: mainly in receptor-negative myasthenia, less often with thymoma | Agrees; the consensus table above lists MuSK-positive disease as not an indication for thymectomy (marked from memory there) |
+| Who to test | Bloods in every patient; neurology for every antibody-positive or symptomatic patient | Agrees with BTOG and ESMO |
+
+### MGTX: the rest of the abstract
+The course reproduces the NEJM 2016 abstract (slide 139). Figures read from it, adding to the MGTX table above:
+
+| Outcome over 3 years | Thymectomy plus prednisone | Prednisone alone | P |
+|---|---|---|---|
+| Time-weighted Quantitative MG score | 6.15 | 8.99 | under 0.001 |
+| Alternate-day prednisone requirement | 32 mg | 54 mg | under 0.001 |
+| Needed azathioprine | 17% | 48% | under 0.001 |
+| Admitted with exacerbation | 9% | 37% | under 0.001 |
+| Treatment-associated complications | No difference | | 0.73 |
+
+126 patients randomised at 36 sites, 2006 to 2012; fewer immunosuppressant-related symptoms (P under 0.001) and less symptom-related distress (P = 0.003) after thymectomy.
+
+## ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment
+
+Added 29 November 2026 from the ST4 course slides 145 to 151 (case 13), read in full from the PDF; checked against: Reuling EMBP, Dickhoff C, Plaisier PW, et al. Endobronchial treatment for bronchial carcinoid: patient selection and predictors of outcome. Respiration 2018;95(4):220–227, doi:10.1159/000484984 (online full text read through an extraction tool); Baudin E, Durand A, Buikhuisen W, et al. ENETS 2025 guidance paper for lung and thymic carcinoids. J Neuroendocrinol 2026;38(4):e70174, doi:10.1111/jne.70174 (institutional repository full text read through an extraction tool, all of the main text; the supplementary grading table was not available); and Mahmood K, Frazer-Green L, Gonzalez AV, et al. Management of central airway obstruction: an American College of Chest Physicians clinical practice guideline. Chest 2025;167(1):283–295, doi:10.1016/j.chest.2024.06.3804 (abstract only; full text not accessible).
+
+### As taught (slide 145)
+
+| Bronchoscopic treatment | Surgical resection |
+|---|---|
+| Restores airway patency | For full-thickness wall involvement |
+| May be definitive for carefully selected small, purely intraluminal typical carcinoids | En bloc excision with assessment of R0 margins |
+| Cannot eradicate full-thickness wall invasion | Definitive pathology and nodal staging |
+| Cannot reliably assess the deep margin | Preserve functioning lung wherever possible |
+
+Wall involvement is judged on imaging and bronchoscopy together.
+
+### What the Dutch series adds (Reuling 2018)
+- 154 patients referred; 125 had bronchoscopic treatment; those with evident, significant extraluminal growth were excluded.
+- Bronchoscopic treatment alone succeeded in 61 of 125 (49%); 82 of those referred (53%) had surgery.
+- Residual or recurrent disease in 10 of 125 (8%), only 6 (5%) after 2 years; median follow-up 82 months. 52 of the 61 successes (85%) were alive without recurrence.
+- Predictors: a purely intraluminal tumour on CT and its diameter; histological grade did not predict outcome. Purely intraluminal tumours under 20 mm succeeded in 72%; the authors send tumours of 20 mm or more to surgery.
+- Radial EBUS can improve assessment of extension through the wall (not used in the study). Adequate CT was defined as slices of 5 mm or less.
+This differs from TSRA ch. 14 above, which reserves bronchoscopic treatment for the inoperable and says even growth not through the cartilage should not be resected bronchoscopically. Reuling is a selected observational series, not a trial.
+
+### ENETS 2025: the surgical points
+
+| Recommendation | Level, grade |
+|---|---|
+| Anatomical resection (segmentectomy, lobectomy or bilobectomy) with routine standardised node dissection for most patients | 3, A |
+| Other approaches for limited reserve or comorbidity | 4, B |
+| Avoid pneumonectomy as far as possible; bronchoplastic (sleeve) resection preferred for suitable central tumours | 4, B |
+| Node dissection: at least six stations, three hilar and three mediastinal, always including subcarinal (ESTS) | (not graded in the text read) |
+| Wedge or segmentectomy may be considered in stage I typical carcinoid, DIPNECH, MEN1, multifocal tumours or competing risks | 5, C |
+| Frozen section of margins, especially for central tumours | (not graded) |
+| After R1: consider re-operation, especially for atypical, bulky node-positive typical, or Cushing syndrome; SBRT if unfit | 5, C |
+| Adjuvant treatment not indicated for most R0 localised disease; consider for pN2 atypical carcinoid | 4, C |
+| Staging: multiphase contrast CT plus somatostatin receptor PET | 2, B |
+| FDG PET mainly when somatostatin receptor uptake is low or absent | 3, B |
+| Brain MRI not routine without symptoms | 3, B |
+| Severe Cushing syndrome with localised disease: surgery may wait a few months while cortisol is controlled | 4, B |
+
+Follow-up after R0 resection: first imaging at 12 months for pT1–T2 N0 typical carcinoid, 6 months for pT3–T4 N0, 3 to 6 months for atypical. ENETS says bronchoscopic debulking may restore patency, help a later resection or defer surgery, and advises follow-up bronchoscopy after sleeve resection or for unresected visible primaries; the text read gives no selection criteria for definitive bronchoscopic treatment. The grading scheme is adapted from the US Public Health Service system; its table was not available.
+
+### CHEST 2025 central airway obstruction guideline
+Abstract only: one good practice statement and 10 graded recommendations, overall certainty very low; therapeutic bronchoscopy (rigid bronchoscopy, debulking, ablation, dilation, stents) can improve symptoms, quality of life and survival; multidisciplinary, shared decisions. The abstract says nothing specific about carcinoid.
+
+## ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked
+
+Added 29 November 2026 from the ST4 course slides 166 to 171 (case 16), read in full from the PDF; checked against the ESMO 2021 and ADRIATIC rows above, NICE TA1099 (recommendation 1.1, read online 29 November 2026), and Soomro Z, Youssef M, Yust-Katz S, Jalali A, Patel AJ, Mandel J. Paraneoplastic syndromes in small cell lung cancer. J Thorac Dis 2020;12(10):6253–6263, doi:10.21037/jtd.2020.03.88 (online full text read through an extraction tool).
+
+!fig f74_sclc_pathway | Small-cell lung cancer by stage as taught on the ST4 course (slide 167), with the ESMO 2021 grades and NICE TA1099 added; drawn for these notes.
+
+### Treatment by stage: course against sources
+
+| Course (slide 167) | Check |
+|---|---|
+| T1 N0 M0: anatomical lobectomy with systematic nodal clearance | ESMO allows cT1–2 N0 [III, B] (table above); the course's summary slide says "typically only T1a/b N0 M0" |
+| Otherwise limited: cisplatin-etoposide with radiotherapy, then durvalumab if no progression, then prophylactic cranial irradiation | ESMO and ADRIATIC as above. NICE TA1099 recommends durvalumab for limited-stage disease that has not progressed after platinum-based chemoradiotherapy, under the commercial arrangement; this settles the "UK funding not checked" note above |
+| Extensive: carboplatin or cisplatin, etoposide and durvalumab, then maintenance durvalumab | ESMO [I, A] for atezolizumab or durvalumab with platinum-etoposide. On the slide the arrow to this box starts from "T2 with at most local spread to nodes", which looks like a drawing slip: node-positive limited disease belongs in the chemoradiotherapy box |
+| "Whole brain irradiation (PCI)" | Prophylactic cranial irradiation, 25 Gy in 10 fractions after a response [I, A]; not the same as therapeutic whole-brain radiotherapy |
+| Brain imaging and mediastinal staging, "Grade IV" (slide 168) | ESMO: mediastinal staging [IV, A], brain imaging [III, A]; IV is the evidence level |
+
+### Paraneoplastic frequencies: slides against Soomro 2020
+
+| Syndrome | Slide 166 | Slide 169 | Soomro 2020 |
+|---|---|---|---|
+| SIADH | 10–40% | 10% | 10–45% at some point in the illness |
+| Ectopic Cushing syndrome | 5% | 4% | 1–5%; of ectopic Cushing cases, 50% are lung tumours and 8–20% small-cell |
+| Lambert–Eaton syndrome | 3–5% | 3% | About 1–3%; 3.8% in a UK prospective series of 264 |
+| Any paraneoplastic syndrome | | about 15% (slide 171) | Neurological syndromes in 3–5%; any neurological syndrome in 9.4% of the UK series; no overall figure given |
+| Encephalomyelitis, anti-Hu (ANNA-1) | Slide 169 | | 75% of patients with paraneoplastic encephalomyelitis have small-cell cancer; anti-Hu also with sensory neuronopathy and cerebellar degeneration |
+| Cerebellar degeneration | Slide 169 | | Anti-Hu and anti-Yo |
+
+Soomro also: limbic encephalitis (anti-Hu, anti-Ma2, anti-CRMP5); opsoclonus-myoclonus (anti-Ri); Lambert–Eaton is from antibodies to P/Q-type voltage-gated calcium channels and improves with 3,4-diaminopyridine and with treatment of the cancer. Neurological syndromes often come before the cancer is found, and can occur in limited-stage disease. SIADH: treat the tumour; fluid restriction to 1 L a day or less if mild, 3% saline if severe; correct sodium by no more than 10–12 mmol/L in 24 hours. Ectopic Cushing syndrome in small-cell disease carries a poorer prognosis (advanced stage, infection, venous thrombosis); lowering cortisol before definitive treatment is reported to reduce morbidity and mortality.
+
+### Hypercortisolism before surgery (slide 170)
+The course lists the perioperative risks: hypokalaemia and metabolic alkalosis, hypertension, hyperglycaemia, infection and poor wound healing, markedly raised venous thromboembolism risk, and weakness that may slow respiratory recovery; screen for SIADH and ectopic ACTH before surgery. It cites the Endocrine Society guideline (Nieman and colleagues, J Clin Endocrinol Metab 2015;100:2807–2831), which was not opened here. Management is in the Cushing section above.

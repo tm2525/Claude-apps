@@ -400,3 +400,26 @@ Added 25 November 2026 from: TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 
 ### Viva summary
 
 Small defect: close without tension. Larger: PTFE (dual-surface), fixed above the rim to ribs, pericardium and spine, lower and tauter than the dome on the left, notched at the cava on the right; autologous flap if infected. Early extubation; film before extubation and on day 1. The complication to name first is patch dehiscence with herniation (2% to 8%, left posteromedial, may strangulate liver or stomach): reoperate early.
+
+## ST4 course slides: goals of chest wall resection and reconstruction (course emphasis)
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 17 November 2026), slides 183 to 193 (case 18, a large posterior chest wall tumour from the sarcoma service; slide numbers as printed), read in full from the PDF; the image-only slides 188 to 192 were viewed as page images. Checked against the chest wall, reconstruction and UK sarcoma guideline sections above.
+
+### As taught, with checks
+
+| Course (slides 186 and 187) | Check against the sections above |
+|---|---|
+| R0 is required; if not achievable, do not operate | Agrees |
+| A 5 cm margin in the plane of the tumour is ideal but rare; an intact fascial plane may provide a margin | TSRA: 2 cm for low-grade and 4 cm for high-grade chondrosarcoma. UK sarcoma guideline (Hayes 2024): the adequate margin depends on subtype, preoperative treatment and resistant barriers such as fascia, adventitia and periosteum |
+| En bloc, including involved muscle and fat and the biopsy tract | Agrees |
+| Change gloves and wash regularly; frozen section if in doubt | Not covered in the sources above |
+| Radiotherapy is not a substitute for R0 | UK sarcoma guideline accepts a planned close or microscopically positive margin against a critical structure with radiotherapy for intermediate and high-grade tumours |
+| Preserve uninvolved ribs and soft tissue | Agrees |
+| Rigid reconstruction for defects over 5 cm: mesh, cement or metal | Agrees with the 5 cm rule above |
+| Metal "reduces need for postoperative ventilation" | Not supported by the comparisons above: MD Anderson (over 1,000) and Spicer (427) found no difference in pulmonary complications between rigid and non-rigid repair; Weyant (262 patients) linked their low respiratory failure rate (3.1%) to rigid repair of defects likely to flail, an author interpretation rather than a tested comparison |
+| Soft tissue: blood supply against infection, obliterate the space, cover a Marlex and methyl methacrylate sandwich; musculocutaneous flap, omentum, free flap, skin graft, negative-pressure dressing | Agrees with the flap table above |
+
+### What the course photographs show (slides 188 to 192)
+Elliptical skin incision around the tumour with a wider dotted margin; the specimen removed en bloc with its skin ellipse; mesh with two titanium bars bridging the defect; a negative-pressure dressing; and thigh markings that appear to plan an anterolateral thigh free flap (my reading; the slide is unlabelled).
+
+!fig f74_chestwall_layers | Full-thickness chest wall resection and the layers of reconstruction, drawn for these notes from the goals on the ST4 course slides (186 and 187) and the reconstruction sections above.

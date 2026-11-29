@@ -1,0 +1,107 @@
+[
+ {
+  "fig": "d24_pedimacs",
+  "slug": "g13",
+  "anchor": "Commonest adverse events: neurological dysfunction and multi-organ failure.",
+  "caption": "Twelve-month survival on a paediatric VAD by device class (paracorporeal continuous 34.9%, pulsatile 68.1%, intracorporeal 84.1%) and by diagnosis (congenital 60.9%, cardiomyopathy 76.8%), with explant-for-recovery and infection rates. Chart drawn for these notes from the Pedimacs outcomes table in this section (TSRA ch. 112)."
+ },
+ {
+  "fig": "d24_norwood_balance",
+  "slug": "g13",
+  "anchor": "Higher than expected SaO2 means overcirculation (Qp:Qs >1)",
+  "caption": "The four post-Norwood scenarios read from saturation and blood pressure (balanced, overcirculated, undercirculated, low cardiac output) with causes and management. Schematic drawn for these notes from the parallel-circulation table in this section (TSRA ch. 119)."
+ },
+ {
+  "fig": "d24_hyperoxia",
+  "slug": "g13",
+  "anchor": "Right-arm PaO2 over 250 mmHg after 10 minutes of 100% O2 excludes cyanotic CHD",
+  "caption": "Arterial PaO2 after 100% oxygen in normal babies, methaemoglobinaemia, lung, neurological and cyanotic heart disease, with the 150 and 250 mmHg right-arm thresholds. Chart drawn for these notes from the hyperoxia test table in this section (Aggarwal 2011); bars show the threshold value quoted for each condition."
+ },
+ {
+  "fig": "d24_pa_band",
+  "slug": "g8",
+  "anchor": "Final circumference set by the gradient across the band",
+  "caption": "Band position at mid-trunk with the RPA at risk if it migrates distally, the Trusler starting circumferences, target haemodynamics, how the band is fixed and adjusted, and the contraindications. Arrangement schematic drawn for these notes from this section (Agasthi and Graziano, StatPearls 2023)."
+ },
+ {
+  "fig": "d24_dorv_types",
+  "slug": "g11",
+  "anchor": "VSD position alone does not define physiology or the best repair; RVOT obstruction is critical.",
+  "caption": "The four VSD positions in double outlet RV (subaortic, subpulmonary, doubly committed, non-committed) with share, presenting physiology with and without RVOT obstruction, and the repair for each. Arrangement schematic drawn for these notes from the classification, Table 108-1 and repair table in this section (TSRA ch. 108)."
+ },
+ {
+  "fig": "d24_mapcas",
+  "slug": "g11",
+  "anchor": "Unifocalisation: ligate aberrant collaterals and anastomose them end-to-side",
+  "caption": "MAPCAs from the descending aorta supplying lung segments alongside small true PAs; the intraoperative mean PA pressure rule (under or over 25 mmHg) for VSD closure; and the four strategies by anatomy. Arrangement schematic drawn for these notes from this section (TSRA ch. 99)."
+ },
+ {
+  "fig": "d24_tapvc_sutureless",
+  "slug": "g12",
+  "anchor": "Limits: all retrospective; groups differed in type, age and weight",
+  "caption": "Forest plot of odds ratios for sutureless against conventional primary TAPVC repair: vein obstruction 0.16, reoperation 0.25, early mortality 0.40, late mortality 0.63 (not significant), with pooled sutureless rates. Chart drawn for these notes from the meta-analysis table in this section (Zhao 2022)."
+ },
+ {
+  "fig": "d24_fontan_leak",
+  "slug": "g12",
+  "anchor": "The central diagnostic step is to separate a focal defect from extensive tunnel failure.",
+  "caption": "Decision pathway for new cyanosis or a neurological event after a lateral tunnel Fontan: investigate for a right-to-left leak, then device closure for a focal leak or surgical revision with a calibrated fenestration for tunnel failure, with the two cases' numbers and the differential. Schematic drawn for these notes from this section (Bianco 2026)."
+ },
+ {
+  "fig": "d24_supravalvar_as",
+  "slug": "g10",
+  "anchor": "Incision into all three sinuses gives more symmetrical root geometry",
+  "caption": "McGoon (one sinus, diamond patch), Doty (two sinuses, inverted Y) and Brom (three sinuses, three triangular patches) on an opened-out root, with the operating threshold and outcomes. Arrangement schematic drawn for these notes from the supravalvar aortic stenosis part of this section (TSRA ch. 103)."
+ },
+ {
+  "fig": "d24_mitral_lesions",
+  "slug": "g10",
+  "anchor": "Valve may be structurally normal but functionally stenotic through hypoplasia.",
+  "caption": "Five forms of congenital mitral stenosis: supravalvar ring (left atrial appendage upstream), double orifice, short thick chords, parachute valve and mitral arcade, with the balloon and ring-resection points. Arrangement schematic drawn for these notes from the lesion table and management text in this section (TSRA ch. 102)."
+ },
+ {
+  "fig": "d24_hlhs_stages",
+  "slug": "g10",
+  "anchor": "Staged palliation: 65 to 70% survival at 5 years (modern era).",
+  "caption": "The three stages of HLHS palliation with their timing, hospital survival at each stage, 5-year survival with staged palliation and 10-year survival after Fontan, plus the share of each anatomical subtype. Chart drawn for these notes from this section (TSRA ch. 106)."
+ },
+ {
+  "fig": "d24_vats_pda",
+  "slug": "g9",
+  "anchor": "Conversion to thoracotomy is always the fallback.",
+  "caption": "Thoracoscopic duct clip: right lateral decubitus, four ports from anterior to posterior with their instruments, six operative steps, and the contraindications and conversion route. Arrangement schematic drawn for these notes from the operative steps in this section (Burke 2007); port spacing is not to scale."
+ },
+ {
+  "fig": "d24_tof_scd",
+  "slug": "g3",
+  "anchor": "Moderate risk (estimated annual risk 1% to 11.5%) is where EP study",
+  "caption": "Annual SCD or VT event rate by PREVENTION-ACHD points and by Brompton score, and the PACES risk bands, in repaired tetralogy. Chart drawn for these notes from Table 33 as given in this section (2025 ACC/AHA ACHD guideline)."
+ },
+ {
+  "fig": "d24_atrial_switch_late",
+  "slug": "g3",
+  "anchor": "24.9%; pacemaker needed in 15% to 30% by adulthood",
+  "caption": "Late problems after the Senning or Mustard operation: baffle leak up to 65%, pathway stenosis up to half of those catheterised, heart failure 44% by 45 years, systemic RV dysfunction 42.8%, arrhythmia and loss of sinus rhythm. Chart drawn for these notes from the natural history table in this section (2025 ACC/AHA ACHD guideline)."
+ },
+ {
+  "fig": "d24_lai_baffle",
+  "slug": "g6",
+  "anchor": "Atrial baffles are rare now that the arterial switch is routine",
+  "caption": "Flow schematic of the intra-atrial baffle in left atrial isomerism: the single SVC carrying azygos return and the hepatic veins routed to the RV, both sets of pulmonary veins to the LV, and why the baffle is hard. Arrangement schematic (flow, not anatomy) drawn for these notes from this section (Perens 2025)."
+ },
+ {
+  "md": "### Congenital mitral valve treatment: results at a glance\n\n| Treatment | When, and key points | Results in the notes |\n|---|---|---|\n| Balloon dilatation (stenosis) | Not gaining weight or frequent chest infections. Not for a parachute-like valve or poorly defined leaflets with thick or short chords | Immediate relief in 90%, almost always with some MR; significant MR or haemopericardium 1 to 2%; event-free survival 70 to 80% at 10 years |\n| Surgical repair of stenosis | Anatomy unsuitable for balloon, failed balloon, or balloon causing severe MR. Ring resection one of the most effective operations | Walter et al.: freedom from reoperation 89.3 and 52.8 at 1 and 15 years (presumably %) |\n| Repair of regurgitation | Symptoms severely limiting lifestyle, or obvious failure of growth. No rings in small children: commissuroplasty sutures | Freedom from reintervention 89%, 84% and 79% at 5, 10 and 20 years; survival up to 94% at 20 years |\n| Mechanical replacement | Do not force an oversized prosthesis (heart block); supra-annular if the smallest is still too big | 441 patients: early mortality 11%; age under 2 years linked to worse survival; transplant-free survival 76% at 20 years in 90-day survivors |\n| Melody (bovine jugular) valve | Annulus under 15 mm; can be balloon expanded with growth | Commonest complications LVOT obstruction (10%) and paravalvular leak |\n\nSource: summarised from \"Congenital mitral valve disease\" in this tab (TSRA ch. 102).",
+  "slug": "g10",
+  "anchor": "Replacement: technique and outcomes as for MS; annulus usually larger"
+ },
+ {
+  "md": "### HLHS stages II and III: the options compared\n\n| Option | How | Points |\n|---|---|---|\n| Bidirectional Glenn (stage II, 2 to 6 months) | SVC divided and sewn end-to-side to the RPA; PA may be augmented; BT shunt taken down | Hospital survival approaching 95%; rare anastomotic stenosis gives facial and bilateral arm oedema |\n| Hemi-Fontan (stage II) | PA to the SVC-RA junction, augmenting the PA | Possibly better haemodynamics; no mortality difference; more demanding; some reports of more atrial arrhythmia |\n| Lateral tunnel Fontan (stage III, 2 to 4 years) | Intra-atrial patch; usually follows a hemi-Fontan | More postoperative arrhythmia (atrial suture lines) |\n| Extracardiac Fontan (stage III) | Tube graft from the IVC to the underside of the RPA | Simpler, fewer arrhythmias; thrombogenic, no growth potential |\n| Fenestration | Fontan circuit to the RA | Decompresses the circuit when PVR is transiently high; can be closed later by catheter |\n\nSource: summarised from \"Hypoplastic left heart syndrome\" in this tab (TSRA ch. 106).",
+  "slug": "g10",
+  "anchor": "Hospital survival after stage III up to 98%."
+ },
+ {
+  "md": "### Congenital heart transplantation: risk factors in numbers\n\n| Factor | Figure in the notes |\n|---|---|\n| Diagnosis | 3-year survival 79% for congenital disease against 88% for cardiomyopathy |\n| Single ventricle | Longest wait and highest early post-transplant mortality |\n| Age | Infants: highest early mortality, but first-year survivors do best (graft half-life approaching 20 years). Adolescents (11 to 17): significantly lower early survival |\n| Sensitisation | PRA 10% or more in 15 to 30% of paediatric candidates; 6-month survival 77% with PRA 50% or more against 93% without (PHTS registry) |\n| Positive T-cell CDC crossmatch | Doubles first-year treated rejection; raises death or graft loss by 50% |\n| Indexed PVR | 6 to 9 Wood units: no significant rise in 30-day mortality; above 9: 30-day survival 78.9% |\n| Bridging | ECMO: substantially higher in-hospital mortality than a VAD. Ventilation up to a week does not worsen survival; longer does |\n| Ischaemic time | 4 hours or more lowers survival, especially in infants; not linked to overall survival in congenital recipients |\n| Fontan | Post-transplant infection 54% against 27% for cardiomyopathy; liver disease may persist after heart-only transplant |\n| ABO-incompatible (infants) | One-year survival similar to compatible transplant |\n\nSource: summarised from \"Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors\" in this tab (Elizer and Mantell 2025).",
+  "slug": "g13",
+  "anchor": "transplant in infants gives one-year survival similar to compatible transplant."
+ }
+]

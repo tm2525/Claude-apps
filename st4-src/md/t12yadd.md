@@ -171,3 +171,72 @@ Other points (LITFL): a percutaneous stoma under 10 days old should not be re-en
 | Tracheostomy | If needed in benign stenosis, place it through the stenosis to save trachea for later resection; benign obstruction is rarely a true emergency | TSRA ch. 40 |
 
 Viva order for a stridulous patient: oxygen and senior help; decide which of the six settings above applies; temporise; secure the airway in the right place (theatre for central obstruction); know how the front-of-neck route differs with a tracheostomy, a laryngectomy and an intact larynx.
+
+## ST4 course slides: cross-field ventilation and carinal reconstruction (course emphasis)
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 17 November 2026), slides 144 to 151 (case 13, a carinal typical carcinoid; slide numbers as printed), read in full from the PDF including the page images. The full technique, alternatives and reconstruction table are in Thoracic 2 ("Carinal resection: cross-field ventilation and reconstruction"); this adds the course's version and a drawing of the sequence.
+
+### Cross-field ventilation as taught (slide 150)
+1. A standard endotracheal or double-lumen tube is placed and the resection begins.
+2. Once the airway is opened, the anaesthetist withdraws the tube proximally.
+3. A sterile endotracheal tube is passed directly into the distal airway through the operative field, connected to the circuit, and ventilation restarts.
+4. When the posterior suture line is complete, the oral tube is often advanced through the anastomosis.
+
+Hazards (slide 150): the tube crowds the field; surgeon and anaesthetist must work in step; airway trauma from handling the bronchial mucosa and disruption of the reconstruction; ventilation stops for short periods.
+
+Difference: the course allows a double-lumen tube at the start; the Thoracic 2 section (whose steps are marked from memory) prefers a long single-lumen tube because a double-lumen tube is stiff at the carina. Both agree on the sequence.
+
+!fig f74_crossfield | Cross-field ventilation during a carinal resection in four steps, drawn for these notes from the sequence on the ST4 course slides (slide 150); panel 4 shows one of the reconstructions on slide 148.
+
+### Reconstruction (slide 148)
+Three types are shown: true neocarina; proximal (tracheal) reimplantation of a bronchus; distal (bronchial) reimplantation of a bronchus. The choice depends on the length resected, the anatomy and the surgeon's experience. This matches the reconstruction table in Thoracic 2.
+
+### Flow-volume loops (slide 144)
+The course shows the eight standard patterns (normal, mild and severe obstruction, variable extrathoracic, fixed central, unilateral main bronchus, restriction, mixed) and the variable intrathoracic pattern of tracheobronchomalacia, with the comment: "common exam question, rarely helpful clinically". The patterns and drawings are in Thoracic 2.
+
+## Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 292 to 302 (case 27 in Thoracic 8). Checked against TSRA ch. 3 and the anaesthesia and stent sources already in this tab. New source: Mahmood K, Frazer-Green L, Gonzalez AV, et al. Management of central airway obstruction: an American College of Chest Physicians clinical practice guideline. Chest 2025;167(1):283-295, doi:10.1016/j.chest.2024.06.3804. Read from the abstract (Duke Scholars record) and the CHEST press release (EurekAlert); the full text was not read, so recommendations not quoted in those two are missing.
+
+### What the slides add to this tab
+| Modality | As taught | Check against this tab |
+|---|---|---|
+| Argon plasma coagulation | Non-contact electrocautery: ionised argon gas carries current from probe to tissue. Superficial haemostasis, devitalisation and ablation. Argon displaces air at the site. High-frequency alternating voltage up to 4000 V (slide 292) | Non-contact coagulation of vascular lesions and gas-embolism risk already here (TSRA). The 4000 V figure was not checked |
+| Cryotherapy | Probe applied directly to tumour; multiple overlapping applications of about 10 seconds on a foot pedal. Freezing causes vasoconstriction and microthrombi, and protein and enzyme damage, so cells necrose; repeated freeze-thaw gives tumour necrosis. Easy and safe, but the effect is delayed, so repeat bronchoscopy is needed to clear debris (slide 293) | Delayed effect and need for repeat bronchoscopy agree. This tab's other source gives 3 to 5 freeze-thaw cycles of 30 to 60 seconds; the slides' 10 seconds differs and was not resolved |
+| Nd:YAG laser | Rigid or flexible bronchoscope. Smoke evacuator (vaporised malignant DNA); eye protection. Parenchymal and endobronchial use. Coagulates and vaporises; penetration 5 to 10 mm; fire parallel to the airway (slide 294) | TSRA: penetrates up to 10 mm, inspired oxygen under 30%. Consistent |
+| Balloon dilatation | For extrinsic narrowing or circumferential submucosal disease, and possibly before a stent. Several sizes, inflated with a pressurised saline-filled syringe to a set pressure, stepping up (for example 6, then 8, then 10 mm in three inflations) (slide 295) | TSRA: hold 30 seconds to 2 minutes; usually an adjunct. The stepwise sizes are new |
+| Stent indications | Extrinsic compression; endobronchial tumour; loss of airway support after debulking; fistula (slide 296) | Matches TSRA's list |
+
+### Stent families named on the course (slide 297)
+| Family | Examples |
+|---|---|
+| Balloon-expandable metal | Palmaz, Strecker |
+| Self-expanding metal | Gianturco-Z, Wallstent, nitinol (Ultraflex) |
+| Silicone | Dumon, Hood, Montgomery T-tube |
+| Combination (hybrid) | Reynder, Dynamic, Polyflex, Novastent, Alveolus (AERO) |
+
+### Metal against silicone, as taught (slides 298 to 301)
+- **Metal:** stainless steel or nitinol (a nickel-titanium alloy); self-expanding or balloon-expandable.
+  - *Covered:* stops tumour ingrowth, reduces fatigue fractures, and spreads the radial force over the mucosa.
+  - *Uncovered:* becomes incorporated into the airway wall and lined by ciliated epithelium within 3 to 4 months. Tissue grows between the struts, which makes a failed stent extremely difficult to remove: a permanent prosthesis. (3 to 4 months as taught; not checked.)
+- **Silicone:** inexpensive and inert. Solid walls prevent ingrowth, and it is easily removed. It migrates more often (10% as taught; this tab's other source gives 3 to 10%). The thick wall limits the lumen and favours retained secretions. Rigid bronchoscopy is usually needed to insert and remove it.
+- **Y-stent:** for carinal disease. A metal Y-stent is delivered over guidewires into both main bronchi; silicone Y-stents also exist (slide 299 shows both).
+
+!fig f76_airway_stents | Airway stents as taught: silicone tube with studs, uncovered and covered self-expanding metal, and Y-stent at the carina (ST4 course slides, slides 296 to 301). Drawn for these notes
+
+### CHEST 2025 central airway obstruction guideline
+Panel method: PICO questions, systematic review (9,688 abstracts screened, 31 studies), modified Delphi. The abstract reports 1 good practice statement and 10 graded recommendations; the press release says 12. Overall certainty of evidence is very low.
+
+| Recommendation (symptomatic malignant or non-malignant CAO unless stated) | Strength, certainty |
+|---|---|
+| Shared decision-making and a multidisciplinary approach | Good practice statement |
+| Therapeutic bronchoscopy as an adjunct to systemic therapy and/or local radiotherapy | Conditional, very low |
+| Rigid rather than flexible bronchoscopy for therapeutic interventions | Conditional, very low |
+| General anaesthesia or deep sedation rather than moderate sedation | Conditional, very low |
+| Stent if other bronchoscopic and systemic treatments have failed, and where feasible for the underlying disorder | Conditional, very low |
+| Non-malignant CAO: either open surgical resection or therapeutic bronchoscopy | Conditional, very low |
+| Malignant CAO with endobronchial tumour: either surgical resection or therapeutic bronchoscopy to relieve the initial obstruction | Conditional, very low |
+
+The sources read do not give the guideline's recommendations on individual ablation tools or balloon dilatation.
+
+Course emphasis (slide 302): surgeons have a role in stage 4 disease; not every centre offers every modality; match the stent to the indication.

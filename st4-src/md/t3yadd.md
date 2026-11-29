@@ -103,3 +103,77 @@ The evidence as ESMO gives it:
 - LAURA: 216 patients randomised 2:1. Median progression-free survival 39.1 against 5.6 months (HR 0.16, 0.10 to 0.24), with fewer brain metastases. Overall survival was immature. Pneumonitis (radiation or drug) was about 10% more frequent with osimertinib. POLESTAR, a Chinese trial of aumolertinib, gave similar results.
 - Sequential CRT: PACIFIC-6 (non-randomised, almost all performance status 0 to 1) gave a median progression-free survival of 10.9 months (the primary report, J Thorac Oncol 2022, which ESMO cites; the final analysis above gives 13.1 months). GEMSTONE-301 randomised Chinese patients without progression after concurrent or sequential CRT to sugemalimab or placebo; progression-free survival HR 0.64 (0.48 to 0.85), well tolerated.
 - Before CRT: stop smoking, plus diet and exercise advice. Patients not suitable for radical radiotherapy are treated by the metastatic guidelines.
+
+## SABR or surgery: the ST4 course's evidence slides checked
+
+Added 29 November 2026 from SCTS Education, Lung Cancer MDT – ST4 Cardiothoracic Course slides (Derby, 17 November 2026), slides 101 to 107 (teaching after MDT course case 9). Read in full from the PDF, image slides viewed. Each claim checked against the sections already in this tab (MISSILE, STARS and ROSEL, revised STARS, population studies), and against: The ASCO Post, "Surgical resection associated with lower mortality than SABR in early-stage NSCLC", November 2026 (report of Kagenaar E, Lugo-Palacios DG, Aggarwal A, et al., J Clin Oncol 2026, doi:10.1200/JCO-26-00399; the JCO paper itself was not read); Kagenaar E et al., SORT target trial protocol, BMJ Open 2025;15:e103038 (read online); Nieder C, Andratschke NH, Guckenberger M, Ann Transl Med 2015;3(11):148 (editorial, read online); Meyers BF et al., J Thorac Cardiovasc Surg 2015, editorial (CTSNet excerpt only).
+
+All six studies on the slides are already summarised in this tab. This section records what the course stressed and where the slides and the sources differ.
+
+### Course emphasis
+- SABR and surgery are not the same treatment: surgery removes the tumour and its lymphatic pathways; SABR ablates the tumour and rarely treats the lymphatics (slide 101).
+- Patients bring their own bias ("I just want it cut out"; "I don't want to know the risks"), and SABRTooth concluded that randomising higher-risk patients between SABR and surgery was not feasible in the NHS, because patients already had treatment preferences and many randomised to surgery chose SABR (slide 103).
+- Learning points (slide 107): NICE and the evidence support surgery first-line for fit patients with T1–2 N0 M0; social circumstances must be respected; SABR is an excellent treatment for early-stage disease.
+
+### Claims checked
+
+| Slide | Slides say | Source says | Verdict |
+|---|---|---|---|
+| 101, MISSILE | SABR then resection; complete pathological response 60%, lower than expected | 60% (95% CI 44 to 76%), 35 evaluable patients | Agrees (this tab) |
+| 102, STARS and ROSEL | 58 patients (31 SABR, 27 surgery); median follow-up 40 months; 3-year OS 95% against 79% | Same; follow-up 40.2 and 35.4 months | Agrees (this tab) |
+| 102 | 6 of 27 surgical patients died within 3 years, one "on the table" | 6 deaths in the surgery arm, 1 treatment-related death; the editorials say one patient died of surgical complications | Number agrees; an intraoperative death not confirmed |
+| 102 | STARS powered for 420 patients | STARS aimed for 420 (3-year OS 82% assumed after surgery) (Nieder 2015) | Agrees |
+| 102 | ROSEL needed 960 patients | ROSEL's non-inferiority limit was HR 1.35; its sample size was not in the sources read | Not confirmed |
+| 102 | Quoted: the STARS surgical group "had a higher-than-expected hazard of death", and the "16-patient surgical cohort drives the entire analysis" | Meyers 2015: surgical mortality 2 to 4 times that expected; the quoted wording was not found | Source of the quotation not found |
+| 104, Paul BMJ 2016 | About 5,000 patients, propensity matched; thoracoscopic resection, especially for larger tumours, may give better cancer-specific survival | 643 matched pairs for 5 cm or less, SABR HR 2.10; no significant difference at 2 cm or less | Agrees, with the size caveat |
+| 105, SORT | T1–2 N0 M0, 2015–2020, about 12,000 patients | 12,546 (2,299 SABR, 10,247 surgery) | Agrees |
+| 105 | Instrumental variable analysis, an emulated randomised trial | The protocol uses as instrument the network's share of eligible patients given SABR over the previous 6 months, within a target-trial emulation | Agrees (protocol) |
+| 105 | 3-year all-cause mortality 30.3% against 21.6% | Same; difference 8.8 points (1.4 to 16.2), p = 0.02 | Agrees |
+| 105 | 3-year lung cancer mortality 20.6% against 14.5% | Same, but the difference (6.1 points, −0.6 to 12.9) was not significant, p = 0.07 | Agrees; add "not significant" |
+| 105 | Over 80: OS difference 4%, not significant | 4.3 points (−3.7 to 12.3), p = 0.62; patients 80 and over had to be performance status 0 or 1 | Agrees; this confirms the over-80 figure marked unconfirmed in Thoracic 8 |
+| 106, revised STARS | 80-patient single-arm study of T1a N0 M0 | 80 patients, tumours 3 cm or less (T1a to T1c), N0 M0 | Slide's "T1a" is too narrow |
+| 106 | "EBUS negative must have been proved" | EBUS in over 90% of SABR patients (2021 paper) and 100% in the 10-year abstract, against 25 to 60% of surgical controls | Close; the staging imbalance favours SABR |
+| 106 | Compared with a generic VATS lobectomy cohort | Propensity-matched 80 of 352 VATS lobectomy patients with mediastinal node dissection | Agrees |
+| 106 | VATS wedge mortality 0.1%, VATS lobectomy 0.37% | Not found in a primary source | Not confirmed |
+| 106 | 3-year OS 91% in both; 5-year 87% SABR, 84% surgery | Same | Agrees |
+
+!fig f73_sort_mortality | SORT emulated target trial (England, T1–2 N0 M0, 2015–2020): adjusted 3-year all-cause mortality, lung cancer mortality and recurrence after SABR and surgery, and the over-80 subgroup. Drawn for these notes from The ASCO Post report of Kagenaar et al., J Clin Oncol 2026, and the SORT protocol (BMJ Open 2025)
+
+### SORT: additional figures (ASCO Post report)
+- 2-year all-cause mortality 21.1% against 13.7% (difference 7.4 points, 0.9 to 13.8, p = 0.02); 1-year difference not significant.
+- 3-year recurrence 34.3% against 27.9% (not significant, p = 0.12).
+- 90-day readmission 23.3% after SABR against 30.2% after surgery (p = 0.07).
+- Age gradient in the 3-year mortality difference: 10.9 points at 18 to 69, 8.4 at 70 to 79, 4.3 at 80 and over.
+- Authors' conclusion: surgery should remain the preferred option; SABR is a curative-intent alternative, particularly for older people.
+
+## ST4 course slides: definitive chemoradiotherapy (course emphasis)
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 17 November 2026), slides 155 to 162 (cases 14 and 15; slide numbers as printed), read in full from the PDF; checked against NICE TA798, recommendation 1.1 (read online 29 November 2026). The content matches "Definitive chemoradiotherapy for unresectable stage III NSCLC" above; three points of emphasis only.
+
+- Who: unresectable stage III disease in patients fit for concurrent treatment, and also patients with operable-stage disease who are unfit for the surgery it would need (slide 160). Case 15 (an 89-year-old with a central tumour and a 10R node) is the example: "surgically unfit does not make you unresectable or untreatable", and age alone is not a contraindication (slide 162).
+- "Immunotherapy is only allowed in the concurrent approach" (slide 160). Checked: NICE TA798 recommends durvalumab only after concurrent (not sequential) platinum-based chemoradiation, with PD-L1 on at least 1% of tumour cells and no progression, under the commercial arrangement. PACIFIC-6 (above) suggests durvalumab is tolerable after sequential treatment, but TA798 does not cover that use.
+- In resectable N1 disease without histology (case 14), the course lists definitive chemoradiotherapy as one of four options, after neoadjuvant or perioperative chemo-immunotherapy, which it prefers (slide 155; Thoracic 8, case 14).
+
+## Course teaching: the chemoradiotherapy pathway, radiotherapy after R1 resection, and Lung ART
+
+Added 29 November 2026 from the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 287 and 306 to 308 (cases 26 and 28 in Thoracic 8). Every number on these slides was checked against sections already in this tab (ESMO 2025, read in full, and the PACIFIC trial section) and the NICE rows in Thoracic 6. No new source was needed. Only the course's framing and a drawing are added here.
+
+### Chemoradiotherapy pathway (slide 287)
+!fig f76_crt_pathway | The PACIFIC pathway for unresectable stage III NSCLC as taught (ST4 course slides, slide 287). Drawn for these notes; timing and duration checked against the PACIFIC section of this tab, and the PD-L1 restriction against NICE TA798 as recorded in Thoracic 6
+
+Checks: 60 Gy in once-daily fractions with concurrent platinum doublet (ESMO [I, A], above). Durvalumab started 1 to 42 days after chemoradiotherapy, every 2 weeks for up to 12 months (PACIFIC, above). The NICE restriction to PD-L1 of 1% or more appears in the Thoracic 6 comparison table (TA798, NG122 1.6.18). The PACIFIC section's line marked "from memory; check the current technology appraisal" is confirmed by that table.
+
+### Radiotherapy after R1 resection (slide 306)
+| Slide says | Check |
+|---|---|
+| NICE gives no guidance; ESMO covers R1 | Consistent: these notes found no NG122 recommendation on PORT. ESMO 2025: PORT 60 Gy in 30 fractions may follow R1, after MDT discussion [III, C]; re-resection preferred in stage I to II (Thoracic 6) |
+| No RCT of PORT after R1 | Confirmed (ESMO 2025, above) |
+| Observational study: 5-year OS 32.4% with PORT against 23.7% without, HR 0.80 (0.70 to 0.92), P<0.001 | Confirmed. This is the US National Cancer Database study (3,395 patients, stage II to III, positive margin; mostly 60 Gy in 30 fractions; Wang et al., J Clin Oncol 2015;33:2727, as shown on the slide) |
+
+### PORT after complete resection of N2 disease: Lung ART (slide 307)
+Slide figures (501 patients, 54 Gy in 27 to 30 fractions, 3-year DFS 47% against 44%, mediastinal relapse 14% against 28%, three treatment-related deaths in the PORT arm: two pneumonitis, one chemotherapy-related sepsis) match the Lung ART table above.
+
+### The course's three rules (slide 308)
+1. Aim for R0: an R1 or R2 resection closes off options in the immunotherapy era.
+2. R1: targeted radiotherapy. R2: no evidence of survival benefit from PORT; treat with chemoradiotherapy (as taught; ESMO 2025 does not grade R2 separately in the rows read).
+3. No routine PORT for N2 (ESMO [I, D] after R0).

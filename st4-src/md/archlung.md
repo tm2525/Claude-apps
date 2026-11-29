@@ -1031,7 +1031,7 @@ Concern for thymoma or high-grade malignancy at any point moves the patient to t
 
 ### Status
 
-Confirmed on 17 November 2026 from the [BTOG pathway document](https://btog.org/btog-lanches-anterior-mediastinal-pathway/). I read it through an automated text extraction, in which the headings on the two tumour routes were muddled; I have assigned the smooth, well-defined features to low-grade thymoma and the irregular, invasive features to high-grade malignancy, which is the only reading that fits the actions. Check those two rows against the pathway PDF before teaching from them. Evidence points are from the [screening cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC13661742) and the [thymic cyst series](https://pesquisa.bvsalud.org/sms/resource/pt/mdl-39294035).
+Confirmed on 17 November 2026 from the [BTOG pathway document](https://btog.org/btog-lanches-anterior-mediastinal-pathway/). I read it through an automated text extraction, in which the headings on the two tumour routes were muddled; I have assigned the smooth, well-defined features to low-grade thymoma and the irregular, invasive features to high-grade malignancy, which is the only reading that fits the actions. Check those two rows against the pathway PDF before teaching from them. (corrected 29 November 2026: checked against the BTOG pathway image on ST4 course slide 133; the assignment is confirmed, though the pathway says early-stage or localised thymoma, not low-grade — see Thoracic 5, section added 29 November 2026.) Evidence points are from the [screening cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC13661742) and the [thymic cyst series](https://pesquisa.bvsalud.org/sms/resource/pt/mdl-39294035).
 
 ## Myasthenia gravis and thymoma
 
