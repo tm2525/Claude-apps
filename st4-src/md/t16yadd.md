@@ -170,14 +170,14 @@ NICE NG122 (2019) still names lobectomy as standard and allows sublobar resectio
 
 ## Follow-up and recurrence after resection: IFCT-0302 and isolated nodal recurrence
 
-Added 29 November 2026, prompted by the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 279 to 281 (case 25 in Thoracic 8). Sources: (1) Westeel V, Foucher P, Scherpereel A, et al. Chest CT scan plus x-ray versus chest x-ray for the follow-up of completely resected non-small-cell lung cancer (IFCT-0302): a multicentre, open-label, randomised, phase 3 trial. Lancet Oncol 2022;23(9):1180-1188 (PubMed 35964621). The abstract page could not be opened; figures are from the ASCO Post report (August 2022) of the paper, read in full. (2) Yamanashi K, Hamaji M, Miyata R, et al. Management and survival outcomes of patients with postoperative recurrence of non-small cell lung cancer at isolated ipsilateral hilar or mediastinal lymph node. J Thorac Dis 2025;17(8):5524-5533, doi:10.21037/jtd-2025-809. Online full text read for the abstract and results. The surveillance schedule itself (ESMO 2025) is already in Thoracic 6.
+Added 29 November 2026, prompted by the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 279 to 281 (case 25 in Thoracic 8). Sources: (1) Westeel V, Foucher P, Scherpereel A, et al. Chest CT scan plus x-ray versus chest x-ray for the follow-up of completely resected non-small-cell lung cancer (IFCT-0302): a multicentre, open-label, randomised, phase 3 trial. Lancet Oncol 2022;23(9):1180-1188 (PubMed 35964621). The abstract page could not be opened; figures are from the ASCO Post report (August 2022) of the paper, read in full. (Checked 3 December 2026 against the PubMed abstract, PMID 35964621: enrolment, arms, median survival, both hazard ratios, recurrence and second primary figures confirmed; 122 French centres. The 5-year survival and symptom figures are not in the abstract.) (2) Yamanashi K, Hamaji M, Miyata R, et al. Management and survival outcomes of patients with postoperative recurrence of non-small cell lung cancer at isolated ipsilateral hilar or mediastinal lymph node. J Thorac Dis 2025;17(8):5524-5533, doi:10.21037/jtd-2025-809. Online full text read for the abstract and results. The surveillance schedule itself (ESMO 2025) is already in Thoracic 6.
 
 ### IFCT-0302
 | Item | Detail |
 |---|---|
 | Design | French multicentre, open-label phase 3; enrolled January 2005 to November 2012 |
-| Patients | 1,775 after complete resection of stage I to III NSCLC: 887 CT-based, 888 minimal follow-up |
-| Arms | CT-based: visits, chest X-ray, chest CT and fibreoptic bronchoscopy. Minimal: visits and chest X-ray |
+| Patients | 1,775 after complete resection of pathological stage I to IIIA NSCLC, TNM 6th edition (corrected 3 December 2026 from the abstract; first given as I to III): 887 CT-based, 888 minimal follow-up |
+| Arms | CT-based: visits, chest X-ray, thoraco-abdominal CT, and fibreoptic bronchoscopy for non-adenocarcinoma histology. Minimal: visits and chest X-ray |
 | Schedule (both arms) | Every 6 months for 2 years, then yearly to 5 years |
 | Primary end point | Overall survival |
 | Result | Median OS 10.3 against 8.5 years; adjusted HR 0.95 (95% CI 0.83 to 1.10), P=0.49; 5-year OS 65.8% against 66.8% |

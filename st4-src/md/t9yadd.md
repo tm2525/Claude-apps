@@ -297,7 +297,7 @@ Do not knowingly leave R1 where more can safely be taken, but do not risk the pa
 | Tapias and Mathisen 2018 (MGH trachea, cited by the course; in this tab) | Interrupted 4-0 polyglactin; granulation tissue rare since absorbable sutures |
 | TSRA ch. 12 (checked) | Absorbable sutures for the bronchial anastomosis, non-absorbable for the vascular anastomosis; buttress the bronchus with a muscle flap to separate it from the arterial suture line |
 | Kahya and Yüksel 2023 (in this tab) | Absorbable monofilament gives fewer airway complications than non-absorbable |
-| "Sleeve resection" section above (marked as written from memory) | 3-0 or 4-0 absorbable monofilament (polydioxanone) |
+| "Sleeve resection" section above (written from memory; partly checked 3 December 2026 against TSRA ch. 12) | 3-0 or 4-0 absorbable monofilament (polydioxanone) |
 
 All agree on absorbable over non-absorbable for the airway. Braided polyglactin (course, MGH) or monofilament polydioxanone (several series) are both used; no source read here compares them directly.
 

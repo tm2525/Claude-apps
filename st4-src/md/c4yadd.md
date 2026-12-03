@@ -233,7 +233,7 @@ Specialised centres defined by volume (at least 40 to 60 repairs), operative mor
 
 ## Valve disease in pregnancy: what the 2025 ESC/EACTS valve guideline says
 
-Added 21 November 2026 from Praz F, Borger MA, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease. Eur J Cardiothorac Surg 2025;67(8):ezaf276 (co-published in Eur Heart J). doi:10.1093/ejcts/ezaf276. Read from an open-access PDF of the EJCTS version, section 16 (management of valvular heart disease during pregnancy) text only. The section 16 recommendation table did not extract, so no class or level is given below. The separate 2025 ESC guideline on cardiovascular disease and pregnancy was not reached (search budget used up) and is not summarised here.
+Added 21 November 2026 from Praz F, Borger MA, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease. Eur J Cardiothorac Surg 2025;67(8):ezaf276 (co-published in Eur Heart J). doi:10.1093/ejcts/ezaf276. Read from an open-access PDF of the EJCTS version, section 16 (management of valvular heart disease during pregnancy) text only. The section 16 recommendation table did not extract, so no class or level is given below. The separate 2025 ESC guideline on cardiovascular disease and pregnancy was not reached (search budget used up) and is not summarised here. (Updated 3 December 2026: the ESC 2025 pregnancy guideline has now been read; its valve and prosthetic valve recommendations with class and level are in the section added 3 December 2026 at the end of this tab.)
 
 ### Before pregnancy: correct these first
 | Lesion | Threshold |
@@ -417,7 +417,7 @@ Added 24 November 2026 from five best evidence topics in Interactive CardioVascu
 
 ## Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check
 
-Added 24 November 2026 from (1) Leon MB, Mack MJ, et al. PARTNER 3 seven-year outcomes. N Engl J Med 2025; doi:10.1056/NEJMoa2509766 (TCT 2025). Read from the ACC meeting summary and the CI Today report; the NEJM paper was not opened. (2) Forrest JK, Yakubov SJ, Deeb GM, Reardon MJ; Evolut Low Risk Trial Investigators. Six-year outcomes after transcatheter vs surgical aortic valve replacement in low-risk patients with aortic stenosis. J Am Coll Cardiol 2026; doi:10.1016/j.jacc.2026.02.5063. Read from the ACC journal review and the CTSNet abstract excerpt; full text not opened. (3) Pibarot P, Ternacle J, Hahn RT, et al. Seven-year valve durability with transcatheter or surgical aortic valve replacement (PARTNER 3 ad hoc analysis). JAMA Cardiol 2026; doi:10.1001/jamacardio.2026.2299. Read from the journal media page and the TCTMD report of the New York Valves 2026 presentation; full text not opened. (4) Heuts S, et al. Time-dependent pooled analysis of low-risk TAVI against SAVR, EACTS Annual Meeting, Barcelona, 9 October 2026 (no journal yet). Read from the TCTMD report only. (5) Veen K, et al. DEDICATE-DZHK6 compared with the Dutch national registry, EACTS 2026 President's Choice (no journal yet). Read from the TCTMD report only. (6) Dayan V, Kaul S, Shah BN. Transcatheter vs surgical aortic valve implantation: age vs lifetime perspective. Eur Heart J 2026; doi:10.1093/eurheartj/ehag407. Read in full from the SCTS-hosted PDF (viewpoint, 4 pages).
+Added 24 November 2026 from (1) Leon MB, Mack MJ, et al. PARTNER 3 seven-year outcomes. N Engl J Med 2025; doi:10.1056/NEJMoa2509766 (TCT 2025). Read from the ACC meeting summary and the CI Today report; the NEJM paper was not opened. (Checked 3 December 2026 against the PubMed abstract, PMID 41144631, "Transcatheter or surgical aortic-valve replacement in low-risk patients at 7 years": both primary end points, death, stroke, readmission and valve failure are confirmed. The abstract gives the first primary end point as a difference of −2.6 percentage points (−9.0 to 3.7), not as a hazard ratio. Full text not open access.) (2) Forrest JK, Yakubov SJ, Deeb GM, Reardon MJ; Evolut Low Risk Trial Investigators. Six-year outcomes after transcatheter vs surgical aortic valve replacement in low-risk patients with aortic stenosis. J Am Coll Cardiol 2026; doi:10.1016/j.jacc.2026.02.5063. Read from the ACC journal review and the CTSNet abstract excerpt; full text not opened. (3) Ternacle J, Hahn RT, Silva I, et al., Pibarot P (corrected 3 December 2026: Ternacle is first author and Pibarot senior author). Seven-year valve durability with transcatheter or surgical aortic valve replacement (PARTNER 3 ad hoc analysis). JAMA Cardiol 2026; doi:10.1001/jamacardio.2026.2299. Read from the journal media page and the TCTMD report of the New York Valves 2026 presentation; full text not opened. (Checked 3 December 2026 against the PubMed abstract, PMID 42340728: confirmed except reintervention, corrected in the table.) (4) Heuts S, et al. Time-dependent pooled analysis of low-risk TAVI against SAVR, EACTS Annual Meeting, Barcelona, 9 October 2026 (no journal yet). Read from the TCTMD report only. (5) Veen K, et al. DEDICATE-DZHK6 compared with the Dutch national registry, EACTS 2026 President's Choice (no journal yet). Read from the TCTMD report only. (6) Dayan V, Kaul S, Shah BN. Transcatheter vs surgical aortic valve implantation: age vs lifetime perspective. Eur Heart J 2026; doi:10.1093/eurheartj/ehag407. Read in full from the SCTS-hosted PDF (viewpoint, 4 pages).
 
 The notes hold the five-year PARTNER 3 and DEDICATE one-year results and the 2025 ESC/EACTS age threshold of 70. Everything below is newer.
 
@@ -425,8 +425,8 @@ The notes hold the five-year PARTNER 3 and DEDICATE one-year results and the 202
 
 | Trial | Patients | Result at latest follow-up |
 |---|---|---|
-| PARTNER 3, 7 years (NEJM 2025) | 1,000 low-risk (mean age 73, STS 1.9%), Sapien 3 transfemoral against SAVR, 71 sites | Death, stroke or valve/procedure/heart failure readmission 34.6% against 37.2% (HR 0.87, 0.70 to 1.08, p=0.21). Hierarchical win ratio 1.04 (0.84 to 1.30). Death 19.5% against 16.8% (p=0.31); stroke 8.5% against 8.1%; readmission 20.6% against 23.5%. Mild or worse paravalvular leak more common, and gradients slightly higher, after TAVI |
-| PARTNER 3 durability, 7 years (JAMA Cardiol 2026) | Same trial, VARC-3 valve end points | Stage 2/3 dysfunction from structural degeneration 7.3% against 7.6%; from leaflet thrombosis 5.2% against 0.9% (p<0.001, mostly subclinical). Bioprosthetic valve failure 6.9% against 7.5%. Reintervention 5.4% against 5.5%; 30-day death after reintervention 0% against 4.4% |
+| PARTNER 3, 7 years (NEJM 2025) | 1,000 low-risk (mean age 73, STS 1.9%), Sapien 3 transfemoral against SAVR, 71 sites | Death, stroke or valve/procedure/heart failure readmission 34.6% against 37.2% (HR 0.87, 0.70 to 1.08, p=0.21). Hierarchical win ratio 1.04 (0.84 to 1.30). Death 19.5% against 16.8% (p=0.31); stroke 8.5% against 8.1%; readmission 20.6% against 23.5%. Mild or worse paravalvular leak more common, and gradients slightly higher (mean 13.1 against 12.1 mmHg at 7 years), after TAVI |
+| PARTNER 3 durability, 7 years (JAMA Cardiol 2026) | Same trial, VARC-3 valve end points | Stage 2/3 dysfunction from structural degeneration 7.3% against 7.6%; from leaflet thrombosis 5.2% against 0.9% (p<0.001, mostly subclinical). Bioprosthetic valve failure 6.9% against 7.5%. Reintervention 6.0% against 5.5%, HR 1.09 (0.62 to 1.90) (corrected 3 December 2026 from the PubMed abstract; first given as 5.4%); 30-day death after reintervention 0% against 4.4% |
 | Evolut Low Risk, 6 years (JACC 2026) | 1,414 attempted implants (730 self-expanding supra-annular TAVI, 684 SAVR), surgical mortality 3% or less | Death or disabling stroke 23.3% against 20.4% (p=0.43); death 23.3% against 20.2% (p=0.24). Reintervention 5.5% against 3.3% at 6 years (p=0.07) and 9.8% against 6.0% at 7 years (sHR 1.68, p=0.02), mostly for regurgitation of the transcatheter valve (5.6% against 1.6%) |
 
 ### The EACTS 2026 pooled analysis (Heuts)
@@ -548,7 +548,7 @@ Added 24 November 2026 from Lorusso R, Salazar L, Nersesian G, Milojevic M, Schm
 
 ## Valve disease and mechanical valves in the ESC 2025 pregnancy guideline, as read through a 2026 commentary
 
-Added 24 November 2026 from Arbustini E, Beneventi F, Bozzani A, et al. ESC guidelines 2025 on cardiovascular disease and pregnancy: considerations and future perspectives. Eur Heart J Suppl 2026;28(Suppl 5):v5–v13. doi:10.1093/eurheartjsupp/suag017. Read in full from the published PDF (pages v5 to v13); Table 1 checked on the rendered pages. **This is a commentary on the guideline, not the guideline itself** (De Backer J, Haugaa KH, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Eur Heart J 2025;46:4462–4568). Classes and levels are given only where the commentary states them. It fills part of the gap left by the section above from the ESC/EACTS 2025 valve guideline, whose pregnancy recommendation table did not extract; it does **not** give the warfarin dose threshold or the trimester-by-trimester anticoagulation scheme, so that query in the section above stays open.
+Added 24 November 2026 from Arbustini E, Beneventi F, Bozzani A, et al. ESC guidelines 2025 on cardiovascular disease and pregnancy: considerations and future perspectives. Eur Heart J Suppl 2026;28(Suppl 5):v5–v13. doi:10.1093/eurheartjsupp/suag017. Read in full from the published PDF (pages v5 to v13); Table 1 checked on the rendered pages. **This is a commentary on the guideline, not the guideline itself** (De Backer J, Haugaa KH, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Eur Heart J 2025;46:4462–4568). Classes and levels are given only where the commentary states them. It fills part of the gap left by the section above from the ESC/EACTS 2025 valve guideline, whose pregnancy recommendation table did not extract; it does **not** give the warfarin dose threshold or the trimester-by-trimester anticoagulation scheme, so that query in the section above stays open. (Settled 3 December 2026 from the guideline itself: low dose means warfarin 5 mg a day or less; the scheme by trimester is in the section added 3 December 2026 below.)
 
 ### Recommendations the commentary states
 
@@ -573,7 +573,7 @@ Added 24 November 2026 from Arbustini E, Beneventi F, Bozzani A, et al. ESC guid
 | 4. Direct oral anticoagulants | | | | | 1 |
 
 - The single level B recommendation for valves is in "prosthetic valves: general"; its wording is not given.
-- The mechanical-valve III C is most likely the low-molecular-weight heparin without anti-Xa monitoring recommendation (the table count and the class III list line up that way; the commentary does not pair them explicitly).
+- The mechanical-valve III C is most likely the low-molecular-weight heparin without anti-Xa monitoring recommendation (the table count and the class III list line up that way; the commentary does not pair them explicitly) (checked 3 December 2026 against the guideline, Recommendation Table 19: confirmed; the single level B recommendation is a bioprosthesis rather than a mechanical valve for young women contemplating pregnancy, I B).
 - Nine recommendations cover delivery on anticoagulants, more than for any single valve lesion: plan the switch and the delivery before labour starts.
 
 ### Context
@@ -716,3 +716,85 @@ Pepper 2020 excluded seven PEARS-supported Ross autografts from its aortic serie
 - **Coronaries:** compression of the right coronary through the sleeve is the recurring early complication.
 
 Viva line. Pers-Ross is a free-standing root Ross with a CT-made mesh round the autograft, aimed at the patients who dilate (regurgitation, big annulus); early results from a few centres are good, but follow-up is under two years, there are no comparative or growth data, and the EACTS 2026 consensus endorses inclusion and tailored annular and STJ support, not mesh.
+
+## ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester
+
+Added 3 December 2026 from De Backer J, Haugaa KH, Hasselberg NE, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Eur Heart J 2025;46:4462–4568. doi:10.1093/eurheartj/ehaf193. Read from the online full text (sections 4.5, 5.2.1 and 12.5, Tables 10 and 11) and from a PDF copy of the guideline for Recommendation Tables 3, 4, 18 and 19, through a text extraction in segments; Figure 21 (the anticoagulation chart) was not seen. Table 10 was read twice. This settles the two points the commentary-based section above left open: the warfarin dose threshold and the scheme by trimester.
+
+!fig f81_mhv_anticoag | Anticoagulation for a mechanical valve from conception to after delivery. Drawn for these notes from the ESC 2025 pregnancy guideline, Table 10 and Recommendation Tables 3 and 19.
+
+### Mechanical valves: the scheme
+
+| Stage | Low VKA dose keeps the INR in range | High VKA dose needed |
+|---|---|---|
+| "Low dose" means | Warfarin 5 mg a day or less; acenocoumarol 2 mg a day or less; phenprocoumon 3 mg a day or less | Above those doses |
+| First trimester | Continue the VKA, or LMWH twice daily | Switch to LMWH twice daily, dose adjusted to peak anti-Xa. The text says as soon after conception as possible, and until week 12 |
+| From week 13 | Shared decision: VKA (most women), INR every 1 to 2 weeks | Back to VKA, or stay on LMWH with dose adjustment |
+| Week 36, or 2 weeks before a planned delivery | Stop the VKA; therapeutic LMWH or adjusted-dose intravenous UFH (I C) | Same |
+| Before delivery | Change LMWH to intravenous UFH at least 36 hours before; stop UFH 4 to 6 hours before; normal aPTT before a regional block (I C) | Same |
+| After delivery | Heparin restarted by agreement of the Pregnancy Heart Team; VKA not before 7 to 14 days (I C) | Same |
+
+- INR target: the same as outside pregnancy. Checked weekly or at least every 2 weeks (I C).
+- LMWH twice daily (starting doses are in the guideline's Table 11, which did not extract cleanly). Peak anti-Xa 4 to 6 hours after the dose: the text says 1.0 to 1.2 U/mL, individualised; Table 11 prints 0.8 to 1.2 U/mL (the guideline is not consistent). A trough over 0.6 IU/mL has been suggested on little evidence. Anti-Xa at least weekly until in range, then every 2 to 4 weeks.
+- UFH is for when anti-Xa testing is not available: aPTT at least twice control.
+- Low-dose aspirin can be added at very high thrombotic risk; consider stopping it 4 days before delivery.
+- Echo once a trimester unless there is valve dysfunction or heart failure.
+
+### Recommendation Table 19: prosthetic valves
+
+| Recommendation | Class, level |
+|---|---|
+| Bioprosthesis rather than a mechanical valve for a young woman contemplating pregnancy (IIa C in 2018) | I B |
+| Choice of valve operation or intervention made with the Pregnancy Heart Team | I C |
+| Anticoagulation plan documented before pregnancy or as soon as it is recognised (continue VKA, or therapeutic LMWH in the first trimester) | I C |
+| Pregnant women with mechanical valves managed by the Pregnancy Heart Team | I C |
+| On VKA: INR weekly or at least every 2 weeks | I C |
+| On therapeutic LMWH: check peak anti-Xa and set the target by individual risk | I C |
+| Higher thrombotic risk: continuing the VKA until week 36 should be considered in the second and third trimesters | IIa C |
+| Second and third trimesters: LMWH with anti-Xa monitoring may be considered (in the list of revised recommendations: for women who need a high VKA dose, after information and consent) | IIb C |
+| LMWH when anti-Xa monitoring is not available | III C |
+| Direct oral anticoagulants in pregnancy (Recommendation Table 4) | III C |
+
+### Why the dose matters: numbers from section 5.2.1
+
+- VKA embryopathy 0.6 to 12% with first-trimester exposure; with low-dose warfarin 0.45 to 0.9%. Later foetopathy 0.7 to 2%. No dose is proven safe.
+- Thromboembolism in pregnancies with a mechanical valve: 2.7% on VKA, 5.8% on UFH, 8.7% on LMWH.
+- ROPAC III: a live birth without serious complication in 54% with a mechanical valve (58% in ROPAC II) against 79% with a tissue valve. Valve thrombosis 9 to 24%; bleeding 20 to 30%. Mitral mechanical valves carry the most risk.
+- The foetus can stay anticoagulated for 8 to 10 days after the mother stops a VKA, which is why labour on a VKA or within 2 weeks of stopping it means caesarean section (I C).
+
+### Urgent delivery on anticoagulation
+
+- On a VKA: four-factor prothrombin complex concentrate 25 U/kg for an INR of 2 to 4, with vitamin K if needed; fresh frozen plasma is the alternative.
+- On heparin: protamine if UFH was given within 4 to 6 hours (or the aPTT is not normal) or therapeutic LMWH within 12 hours. 1 mg per 100 units of UFH; 1 mg per 1 mg of enoxaparin within 8 hours of the dose, 0.5 mg per 1 mg after 8 hours.
+- Late bleeding (after 24 hours) is common: mean day 3.6 after delivery in ROPAC III.
+
+### Valve thrombosis in pregnancy
+
+Investigate a rise in gradient beyond what the rise in cardiac output explains, new heart failure, embolism, syncope or a change in valve clicks. Imaging: transthoracic and transoesophageal echo, fluoroscopy, CT. Subacute, non-obstructive thrombosis: optimise heparin or restore the INR. Thrombolysis may be considered in women who are not critically ill, when surgery is not immediately available, and for right-sided valves. Obstruction usually needs urgent intervention; if the foetus is viable, caesarean delivery before surgery improves foetal survival without raising maternal mortality. No thrombolytic dose is given.
+
+### Recommendation Table 18: native valve disease
+
+| Recommendation | Class, level |
+|---|---|
+| Symptomatic severe aortic stenosis: intervene before pregnancy | I C |
+| Asymptomatic severe aortic stenosis: intervention before pregnancy should be considered after counselling | IIa C |
+| Mitral stenosis with valve area under 1.5 cm²: intervene before pregnancy | I C |
+| Mitral stenosis with symptoms or pulmonary hypertension in pregnancy: restrict activity and give a beta-blocker; add a diuretic if congestion persists | I C |
+| Mitral stenosis with AF, left atrial thrombus or previous embolism: full therapeutic anticoagulation | I C |
+| Percutaneous mitral commissurotomy in pregnancy for severe symptoms or systolic PA pressure over 50 mmHg despite medical treatment | IIa C |
+| Severe aortic or mitral regurgitation with symptoms, impaired ventricular function or marked dilatation: surgery before pregnancy | I C |
+| Regurgitant lesions with congestion: diuretics | I C |
+| Valve surgery in pregnancy only when the mother's life is at risk and other treatments have failed | IIa C |
+| Severe aortic stenosis with symptoms despite medical treatment, in very selected women: balloon valvuloplasty or TAVI may be considered (2018: balloon valvuloplasty IIa C) | IIb C |
+
+Text points: gradients can rise by up to 50% in pregnancy; measure mitral valve area by planimetry. Severe aortic stenosis or previous symptoms: about 1 in 4 develop heart failure. Heart failure in 20 to 25% with at least moderate regurgitation and symptoms or ventricular dysfunction. Consider anticoagulation in mitral stenosis with a left atrial volume index over 60 mL/m². Vaginal delivery is preferred; caesarean for severe mitral stenosis, severe symptomatic aortic stenosis or refractory heart failure.
+
+### Delivery in general (Recommendation Table 3)
+
+| Recommendation | Class, level |
+|---|---|
+| Vaginal delivery for most women with cardiovascular disease | I B |
+| Routine induction before 39 weeks in stable disease | III C |
+| Therapeutic LMWH, lower risk: neuraxial block and delivery 24 hours after the last dose | I C |
+| Planned delivery at about 39 weeks on therapeutic LMWH should be considered | IIa C |
+| Antibiotic prophylaxis at delivery may be considered with a prosthetic valve, previous endocarditis or a transplant with a valve defect (III C in 2018) | IIb C |

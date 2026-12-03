@@ -32,7 +32,7 @@ Added 21 November 2026 from Walker S, Hallifax R, Ricciardi S, Fitzgerald D, Kei
 
 ## Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed
 
-Added 21 November 2026 from (1) Woolhouse I, Bishop L, Darlison L, et al., Maskell NA. BTS guideline for the investigation and management of malignant pleural mesothelioma. Thorax 2018;73(Suppl 1), doi:10.1136/thoraxjnl-2017-211321; summary in BMJ Open Respir Res 2018;5:e000266, doi:10.1136/bmjresp-2017-000266 (PMC5844375). Read from the online summary of recommendations (PMC) in full, with grades checked a second time; the full Thorax guideline text was not read. (2) Popat S, Baas P, Faivre-Finn C, Girard N, Nicholson AG, Nowak AK, Opitz I, Scherpereel A, Reck M, on behalf of the ESMO Guidelines Committee. Malignant pleural mesothelioma: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol 2022;33(2):129-142 (online 2021), doi:10.1016/j.annonc.2021.11.005. Read from the author repository full text (Leiden), recommendation statements with level and grade. The esmo.org page lists no later eUpdate, so this is still ESMO's current mesothelioma guideline on 21 November 2026. (3) MARS 2 Investigators (Lim E et al.), Lancet Respir Med 2024;12(6):457-466, doi:10.1016/S2213-2600(24)00119-X; abstract read (University of Bristol repository); full text not opened.
+Added 21 November 2026 from (1) Woolhouse I, Bishop L, Darlison L, et al., Maskell NA. BTS guideline for the investigation and management of malignant pleural mesothelioma. Thorax 2018;73(Suppl 1), doi:10.1136/thoraxjnl-2017-211321; summary in BMJ Open Respir Res 2018;5:e000266, doi:10.1136/bmjresp-2017-000266 (PMC5844375). Read from the online summary of recommendations (PMC) in full, with grades checked a second time; the full Thorax guideline text was not read. (2) Popat S, Baas P, Faivre-Finn C, Girard N, Nicholson AG, Nowak AK, Opitz I, Scherpereel A, Reck M, on behalf of the ESMO Guidelines Committee. Malignant pleural mesothelioma: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol 2022;33(2):129-142 (online 2021), doi:10.1016/j.annonc.2021.11.005. Read from the author repository full text (Leiden), recommendation statements with level and grade. The esmo.org page lists no later eUpdate, so this is still ESMO's current mesothelioma guideline on 21 November 2026. (3) MARS 2 Investigators (Lim E et al.), Lancet Respir Med 2024;12(6):457-466, doi:10.1016/S2213-2600(24)00119-X; abstract read (University of Bristol repository); full text not opened. (Checked 3 December 2026 against the PMC full text, PMC11136673: the MARS 2 figures in this section are confirmed; see "MARS 2: the full paper", added 3 December 2026.)
 
 The notes above have the TSRA account, the MARS 2 headline numbers and unchecked FRCS Atlas lines. This section adds the graded UK and European recommendations and marks where MARS 2 overtakes them.
 
@@ -119,7 +119,7 @@ ESMO gives each statement a level of evidence (I to V) and a grade (A to E), sho
 - **First-line immunotherapy.** BTS 2018 predates it (it asked for phase III immunotherapy trials). ESMO 2021 already recommends nivolumab plus ipilimumab [I, A]. UK access is through NICE TA818 (next section).
 
 ### What MARS 2 adds
-- Design (abstract): UK phase 3, open-label pragmatic superiority trial at 26 hospitals, June 2015 to January 2021. 1,030 assessed; 335 randomised 1:1 **after two cycles of chemotherapy**: (extended) pleurectomy decortication then two to four more cycles (169), against two to four more cycles alone (166). 86% epithelioid; median follow-up 22.4 months.
+- Design (abstract; confirmed 3 December 2026 against the PMC full text): UK phase 3, open-label pragmatic superiority trial at 26 hospitals, June 2015 to January 2021. 1,030 assessed; 335 randomised 1:1 **after two cycles of chemotherapy**: (extended) pleurectomy decortication then two to four more cycles (169), against two to four more cycles alone (166). 86% epithelioid; median follow-up 22.4 months.
 - Grade 3 or worse serious adverse events: 318 with surgery against 169 without (rate ratio 3.6, 2.3 to 5.5). By type, surgery against no surgery: cardiac 30 v 12, respiratory 84 v 34, infection 124 v 53, further procedures 15 v 8.
 - Median survival and restricted mean survival are already in the notes above (19.3 against 24.8 months; minus 1.9 months at 2 years).
 - **Effect on the guidelines.** MARS 2 tested exactly what BTS asked for: extended pleurectomy decortication within a trial. Its result supports the BTS position and runs against the ESMO [III, C] statement on selected macroscopic complete resection. Neither has been reissued as far as checked today: esmo.org lists no update, and the BTS 2023 pleural guideline still points to BTS 2018.
@@ -535,7 +535,7 @@ Course emphasis (slide 320): mesothelioma staging differs from lung cancer; cyto
 
 ## Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years
 
-Added 29 November 2026, prompted by the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 316 to 319. Sources: (1) Treasure T, Lang-Lazdunski L, Waller D, et al., for the MARS trialists. Extra-pleural pneumonectomy versus no extra-pleural pneumonectomy for patients with malignant pleural mesothelioma: clinical outcomes of the Mesothelioma and Radical Surgery (MARS) randomised feasibility study. Lancet Oncol 2011;12(8):763-772, doi:10.1016/S1470-2045(11)70149-8. PMC full text read (PMC3148430). (2) Rintoul RC, Ritchie AJ, Edwards JG, et al. Efficacy and cost of video-assisted thoracoscopic partial pleurectomy versus talc pleurodesis in patients with malignant pleural mesothelioma (MesoVATS): an open-label, randomised, controlled trial. Lancet 2014;384(9948):1118-1127. Abstract read (PubMed 24942631). (3) Scherpereel A, et al. Five-year outcomes of CheckMate 743. J Clin Oncol 2026, doi:10.1200/JCO-25-01328. The paper was not opened; figures are from the ASCO Post (March 2026) and OncoDaily (February 2026) reports, which agree.
+Added 29 November 2026, prompted by the SCTS Lung Cancer MDT course slides (ST4 course, Derby, 17 November 2026), slides 316 to 319. Sources: (1) Treasure T, Lang-Lazdunski L, Waller D, et al., for the MARS trialists. Extra-pleural pneumonectomy versus no extra-pleural pneumonectomy for patients with malignant pleural mesothelioma: clinical outcomes of the Mesothelioma and Radical Surgery (MARS) randomised feasibility study. Lancet Oncol 2011;12(8):763-772, doi:10.1016/S1470-2045(11)70149-8. PMC full text read (PMC3148430). (2) Rintoul RC, Ritchie AJ, Edwards JG, et al. Efficacy and cost of video-assisted thoracoscopic partial pleurectomy versus talc pleurodesis in patients with malignant pleural mesothelioma (MesoVATS): an open-label, randomised, controlled trial. Lancet 2014;384(9948):1118-1127. Abstract read (PubMed 24942631). (3) Scherpereel A, et al. Five-year outcomes of CheckMate 743. J Clin Oncol 2026, doi:10.1200/JCO-25-01328. The paper was not opened; figures are from the ASCO Post (March 2026) and OncoDaily (February 2026) reports, which agree. (Checked 3 December 2026 against the PubMed abstract, PMID 41734361: median follow-up 66.8 months, 5-year survival 14% against 6%, HR 0.74 (0.62 to 0.88), 24% later immunotherapy in the chemotherapy arm and the adjusted HR 0.64 (0.53 to 0.78) are confirmed. The abstract says the benefit was similar regardless of histology and gives no subgroup, response or progression-free figures, so those lines still rest on the two reports. PubMed lists two errata to this paper, PMID 42228897 and 42715515, whose content was not seen. The PMC full text, PMC13001902, could not be opened.)
 
 This replaces the unchecked FRCS Atlas line on MARS 1 above. MARS 2, CheckMate 743 (interim and 3-year) and NICE TA818 are already in this tab.
 
@@ -581,4 +581,83 @@ Median follow-up 66.8 months.
 Slide 318 matches these figures.
 
 ### MARS 2: the slide's subgroup plot (slide 319)
-The slide reproduces the survival curves by histology. Restricted mean survival difference with surgery: epithelioid −1.5 months (−3.2 to 0.2), non-epithelioid −4.2 months (−8.6 to 0.3); interaction P=0.0020. The course reads this as: do not operate on non-epithelioid disease, and there is no evidence of benefit in epithelioid disease. These subgroup figures were taken from the slide and not checked against the paper (only the abstract has been read in these notes).
+The slide reproduces the survival curves by histology. Restricted mean survival difference with surgery: epithelioid −1.5 months (−3.2 to 0.2), non-epithelioid −4.2 months (−8.6 to 0.3); interaction P=0.0020. The course reads this as: do not operate on non-epithelioid disease, and there is no evidence of benefit in epithelioid disease. These subgroup figures were taken from the slide and not checked against the paper (only the abstract has been read in these notes). (Checked 3 December 2026 against the PMC full text: the text gives hazard ratios for death by cell type, epithelioid 1.12 (0.86 to 1.47) and all other subtypes 2.66 (1.22 to 5.81), p=0.049, which support the course reading. The restricted-mean figures and P=0.0020 on the slide were not found in the text read; they may be in Figure 4, which was not available.)
+
+## MARS 2: the full paper (design, surgery delivered, survival, harm, cost)
+
+Added 3 December 2026 from Lim E, Waller D, Lau K, et al., for the MARS 2 Investigators. Extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2): a phase 3 randomised controlled trial. Lancet Respir Med 2024;12(6):457-466, doi:10.1016/S2213-2600(24)00119-X (PMC11136673, open access). Read from the PMC full text through a summarising tool, three passes, with the numbers below asked for twice; the appendix and the figure panels were not available, so anything the paper gives only there is marked. The earlier MARS 2 lines in this tab came from the abstract; all of them were confirmed against the full text (checked 3 December 2026).
+
+### Design
+| Item | Detail |
+|---|---|
+| Type | UK phase 3, open-label, pragmatic, superiority trial; 26 hospitals (21 recruiting only, 1 surgical only, 4 both). Five sites operated: four established mesothelioma surgery centres and one non-expert centre |
+| Eligibility | Age 16 or over; epithelioid, sarcomatoid or biphasic mesothelioma confined to one hemithorax on CT; judged resectable by a MARS 2 surgeon and the regional MDT; adequate organ and lung function |
+| Before randomisation | Two 3-weekly cycles of platinum and pemetrexed, then repeat contrast CT and surgical review. Only patients still resectable were randomised |
+| Randomisation | 1:1, web-based, stratified by site and minimised by age, performance status and cell type |
+| Surgery arm | Pleurectomy decortication, extended to diaphragm or pericardium where needed, then 2 to 4 more cycles |
+| Control arm | 2 to 4 more cycles of chemotherapy |
+| Surgeons | At least five previous (extended) pleurectomy decortications, with observed operating before and during the trial |
+| Power | 328 patients for 80% power to detect a hazard ratio of 0.70, assuming median control survival of 16.8 months and up to 10% crossover |
+| Primary outcome | Overall survival from randomisation |
+| Secondary outcomes | Progression-free survival, serious adverse events (CTCAE v4.0), EORTC QLQ-C30 and EQ-5D-5L, resource use to 24 months |
+| Analysis | Cox model if hazards were proportional. They were not (the curves crossed at about 42 months), so the headline is restricted mean survival time at 2 years, with a Cox model for 0 to 42 months |
+
+!fig f79_mars2_flow | MARS 2 trial flow, the surgery actually delivered and what each arm received afterwards. Drawn for these notes from Lim et al., Lancet Respir Med 2024 (PMC full text)
+
+### Who was randomised
+- 1,030 assessed; 392 had the repeat CT; 35 were excluded for progression beyond resectability. 33 progressed but stayed resectable, and 28 of these were randomised.
+- 335 randomised (169 surgery, 166 chemotherapy alone), June 2015 to January 2021. Mean age 69 in both arms; 87% men; ECOG 0 in 49% against 42%.
+- Histology: 86% epithelioid in both arms; sarcomatoid 5% against 2%; biphasic 8% against 10%.
+- Clinical stage (surgery against control): T1 44% against 49%, T2 21% against 22%, T3 34% against 30%; N0 72% in both. Ten patients (six and four) had M1 disease. Staging was by CT; PET-CT was recorded in only 110 of 272 (40%).
+- Crossover: 13 from surgery to chemotherapy alone, 2 the other way; 24 withdrew after randomisation.
+
+### The surgery delivered
+| Item | Result |
+|---|---|
+| Operated | 157 of 169 |
+| Extended pleurectomy decortication | 139 (89%) |
+| Pleurectomy decortication | 13 (8%) |
+| Resection status | R1 in 127 (81%), R0 in 5 (3%); the remainder is not broken down in the text |
+| In-hospital death | 6 (4%) |
+| 30-day death | 6 (4%) |
+| 90-day death | 14 (9%) |
+| Median stay | 13 days (IQR 12 to 14) |
+
+### Survival
+| Outcome | Surgery plus chemotherapy | Chemotherapy alone | Effect |
+|---|---|---|---|
+| Median survival (median follow-up 22.4 months) | 19.3 months | 24.8 months | |
+| Restricted mean survival at 2 years | | | Difference −1.9 months (−3.4 to −0.3), p=0.019 |
+| Death, 0 to 42 months | | | HR 1.28 (1.02 to 1.60), p=0.032 |
+| Beyond 42 months | | | No estimate: only 30 patients still in follow-up |
+| Survival at 2 years | 41% (34 to 49) | 52% (44 to 59) | |
+| Survival at 5 years | 14% (8 to 22) | 13% (7 to 20) | |
+| Median progression-free survival | 10.6 months | 11.0 months | HR 0.90 (0.72 to 1.11), p=0.33 |
+| Progression-free at 2 years | 22% | 17% | |
+
+By cell type (hazard ratio for death with surgery): epithelioid 1.12 (0.86 to 1.47); all other subtypes 2.66 (1.22 to 5.81); p=0.049. No difference by expert against non-expert site (p=0.51) or by surgeon (p=0.38). Post hoc analyses by PET-CT use, year of randomisation and the T1 to T2 N0 epithelioid group did not change the direction (figures are in the appendix, not seen).
+
+!fig f79_mars2_survival | MARS 2 survival and progression-free survival at fixed time points. Chart drawn for these notes from Lim et al., Lancet Respir Med 2024 (PMC full text)
+
+### Harm, quality of life and cost
+- Serious adverse events (grade 3 or worse): 318 against 169, incidence rate ratio 3.6 (2.3 to 5.5). Cardiac 30 against 12 (3.01), respiratory 84 against 34 (2.62), infection 124 against 53 (2.13), further procedures 15 against 8 (2.41).
+- Quality of life: every significant EORTC difference favoured chemotherapy alone. Global health −5.5 points and social functioning −10.9 points with surgery. Physical and role function, pain, fatigue and dyspnoea were worst at 6 weeks and narrowed later. Financial difficulty was also more common after surgery.
+- Cost (NHS perspective, 24 months, 2021 to 2022 prices): QALYs 1.02 against 1.21 (difference −0.19, −0.30 to −0.08); mean cost £30,436 against £15,805 (difference £14,631, £11,279 to £17,983). Surgery cost more and gave fewer QALYs, so it was not cost-effective at any threshold.
+
+!fig f79_mars2_costs | MARS 2: the four figures that summarise harm and cost with surgery. Drawn for these notes from Lim et al., Lancet Respir Med 2024 (PMC full text)
+
+### Criticisms to expect in a viva, and the authors' answers
+| Criticism | What the paper says |
+|---|---|
+| The surgery arm got less chemotherapy | True: 3 or more cycles in 60% against 93%, six cycles in 39% against 56%. The authors attribute this to health after surgery; the result held after adjusting for cycles |
+| The control arm got more immunotherapy later | True: 22% against 39% received pembrolizumab, nivolumab or bevacizumab. The result held after adjustment |
+| Crossover diluted the effect | An instrumental variable analysis for crossover agreed with the primary analysis (estimate shown only in a figure) |
+| Staging was weak | CT based; PET-CT in 40%; ten M1 patients were included |
+| Mostly R1 resections and high 90-day mortality | 81% R1 and 9% dead at 90 days, with accredited surgeons; no difference by site expertise or surgeon |
+| The curves cross late | They cross at about 42 months with 30 patients left, and 5-year survival is the same (14% against 13%) |
+| Open label | Yes, but death is an objective end point |
+
+### What the authors conclude
+Extended pleurectomy decortication with chemotherapy gave worse survival to 2 years, more serious adverse events, worse quality of life and higher cost than chemotherapy alone. They note that both randomised trials of cytoreductive surgery in mesothelioma (MARS for extrapleural pneumonectomy, MARS 2 for pleurectomy decortication) found more deaths with surgery. They question offering radical surgery outside trials, and suggest the label "resectable" be reconsidered, because nivolumab with ipilimumab and bevacizumab are licensed only for unresectable disease.
+
+**Viva line**: "MARS 2 randomised 335 UK patients after two cycles of chemotherapy. Surgery cost 1.9 months of restricted mean survival at 2 years, hazard ratio 1.28 to 42 months, with 9% dead at 90 days, 3.6 times the serious adverse events, worse quality of life and about £14,600 more per patient. In non-epithelioid disease the hazard ratio was 2.66."

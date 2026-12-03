@@ -1,6 +1,6 @@
 ## Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)
 
-Added 21 November 2026 from: (1) Gaudino M, Flather M, Capodanno D, Milojevic M, Bhatt DL, et al. European Association for Cardio-Thoracic Surgery (EACTS) expert consensus statement on perioperative myocardial infarction after cardiac surgery. Eur J Cardiothorac Surg 2024;65(2):ezad415. doi:10.1093/ejcts/ezad415. Read from the online full-text PDF, including Tables 2 to 5 and the Figure 2 caption (the text inside the Figure 2 boxes could not be extracted); numbers checked twice. (2) Thygesen K, Alpert JS, Jaffe AS, et al. Fourth Universal Definition of Myocardial Infarction (2018). Circulation 2018;138:e618–e651. doi:10.1161/CIR.0000000000000617. Read from the full-text PDF, the sections on myocardial injury, procedural injury and type 4a and 5 MI. (3) Mills NL, Newby LK, Zaman S, et al. Fifth Universal Definition of Myocardial Infarction (2026). Eur Heart J 2026, doi:10.1093/eurheartj/ehag101 (also JACC, doi:10.1016/j.jacc.2026.07.025, and Circulation, doi:10.1161/CIR.0000000000001477). **The document itself could not be opened.** (Updated 25 November 2026: the procedure-related MI parts of the full text have now been read; the procedure-related MI, evidence, troponin and graft-failure rows below are confirmed, and the detail is in the section added at the end of this tab. The other rows are still from secondary sources.) What is below comes from the ESC news and guideline pages (30 August 2026), TCTMD (11 September 2026) and a review: Heybati K, Ramakrishna H. Beyond types 1–5: the Fifth Universal Definition of Myocardial Infarction. EMJ Cardiol 2026;14(1):22–26. Check the troponin figures against the document before quoting them.
+Added 21 November 2026 from: (1) Gaudino M, Flather M, Capodanno D, Milojevic M, Bhatt DL, et al. European Association for Cardio-Thoracic Surgery (EACTS) expert consensus statement on perioperative myocardial infarction after cardiac surgery. Eur J Cardiothorac Surg 2024;65(2):ezad415. doi:10.1093/ejcts/ezad415. Read from the online full-text PDF, including Tables 2 to 5 and the Figure 2 caption (the text inside the Figure 2 boxes could not be extracted); numbers checked twice. (2) Thygesen K, Alpert JS, Jaffe AS, et al. Fourth Universal Definition of Myocardial Infarction (2018). Circulation 2018;138:e618–e651. doi:10.1161/CIR.0000000000000617. Read from the full-text PDF, the sections on myocardial injury, procedural injury and type 4a and 5 MI. (3) Mills NL, Newby LK, Zaman S, et al. Fifth Universal Definition of Myocardial Infarction (2026). Eur Heart J 2026, doi:10.1093/eurheartj/ehag101 (also JACC, doi:10.1016/j.jacc.2026.07.025, and Circulation, doi:10.1161/CIR.0000000000001477). **The document itself could not be opened.** (Updated 25 November 2026: the procedure-related MI parts of the full text have now been read; the procedure-related MI, evidence, troponin and graft-failure rows below are confirmed, and the detail is in the section added at the end of this tab. The other rows are still from secondary sources.) (Checked 3 December 2026 against the full text, read from the open-access Global Heart co-publication: every Fifth Definition row below is confirmed; detail in the two sections "Fifth Universal Definition of MI (2026), read in full" added to this tab.) What is below comes from the ESC news and guideline pages (30 August 2026), TCTMD (11 September 2026) and a review: Heybati K, Ramakrishna H. Beyond types 1–5: the Fifth Universal Definition of Myocardial Infarction. EMJ Cardiol 2026;14(1):22–26. Check the troponin figures against the document before quoting them.
 
 ### Why this matters
 Perioperative MI (PMI) is FRCS critical condition 9. Every definition counts troponin or CK-MB as a multiple of the upper reference limit (URL, the 99th centile), measured within a time window, usually with a supporting sign of ischaemia. Troponin rises after **every** cardiac operation, so the threshold decides how common PMI looks. In the CORONARY trial (over 4,700 CABG patients), more than 46% had troponin above 10 × URL, and PMI incidence ranged from 0.6% to 19% depending on the definition used (EACTS 2024).
@@ -1069,3 +1069,128 @@ Procedure-related MI is MI caused by a **coronary complication of a cardiac proc
 | PCI and surgery | Different thresholds (type 4a over 5 ×, type 5 over 10 ×) | Same criteria |
 
 Viva line: "Since 2026 there is no type 5 MI. A troponin over 35 times the upper limit at 24 hours after surgery makes it likely and sends you to echo or angiography; you confirm it with a graft problem or a new wall motion abnormality in that territory, within 30 days. Late graft failure is a primary MI."
+
+## Fifth Universal Definition of MI (2026), read in full, part 1: injury, the three clinical types and how the old types map
+
+Added 3 December 2026 from Mills NL, Newby LK, Zaman S, et al., ESC/ACC/AHA/WHF Task Force. Fifth Universal Definition of Myocardial Infarction (2026). Read in full from the open-access co-publication in Global Heart 2026;21(1):64, doi:10.5334/gh.1578 (same text as Eur Heart J 2026, doi:10.1093/eurheartj/ehag101), through a text-extraction tool: sections 1 to 20, Tables 1 to 5 and Boxes 1 to 8; figures from their captions only. Procedure-related MI (section 7.2.3, Box 5) is in the section "Procedure-related MI after cardiac surgery: the Fifth Universal Definition (2026) read in full" and is not repeated; it was re-read and agrees. This confirms every Fifth Definition row in the earlier comparison table in this tab, which came from news reports and a review.
+
+### Definition of MI (section 5)
+
+MI is myocardial cell death from prolonged ischaemia. Clinically it needs **both**:
+
+1. **acute myocardial injury**, and
+2. at least one of: symptoms or other evidence of ischaemia (new ischaemic ECG change or pathological Q waves); imaging evidence of an acute coronary pathology; new loss of viable myocardium or a new regional wall motion abnormality in an ischaemic pattern.
+
+In patients with acute injury and no ST elevation, imaging finds another diagnosis in about 1 in 20.
+
+### Myocardial injury (section 6, Boxes 1 and 2)
+
+| Term | Criteria |
+|---|---|
+| Acute injury | Rise and/or fall of troponin I or T with at least one value above the **sex-specific** 99th centile upper reference limit (URL) |
+| Chronic injury | Considered with two or more values above the sex-specific URL in a stable setting; confirmed when a cause of remodelling is found; excluded if explained by assay interference or reduced clearance |
+| Acute or chronic? | Serial change of **under 20%** suggests chronic, stable injury (20% is the assay's imprecision) |
+
+- Mechanisms of acute injury (Table 2): ischaemia (MI); inflammation (myocarditis, rejection, sepsis); haemodynamic stress (arrhythmia, acute heart failure, PE, malignant hypertension); exercise; catecholamines (Takotsubo, subarachnoid haemorrhage, stroke, phaeochromocytoma); toxins (anthracyclines, checkpoint inhibitors); **trauma (cardioversion, PCI, ablation, device implantation, cardiac surgery, contusion)**.
+- Chronic injury (Table 3): chronic coronary disease, cardiomyopathies, chronic heart failure, hypertension, pulmonary hypertension, valve and congenital disease, tumour.
+- Halving eGFR roughly doubles baseline troponin, but a raised troponin should not be put down to clearance alone. Chronic injury is up to five times more frequent with troponin T than I.
+
+### How the Fourth types map to the Fifth (Table 1)
+
+!fig f82_udmi_map | Fourth Universal Definition types 1 to 5 mapped to the three clinical types of the Fifth (2026). Drawn for these notes from the Fifth Universal Definition, Table 1 and Boxes 3 to 5.
+
+| Fourth (2018) | Fifth (2026) |
+|---|---|
+| Type 1: atherothrombosis only | **Primary MI**: any acute coronary pathology: atherothrombosis, spontaneous dissection, embolism, vasospasm; and restenosis, stent thrombosis or **graft failure more than 30 days after the procedure** |
+| Type 2: supply-demand imbalance, including non-atherothrombotic coronary causes | Split. Dissection, embolism and spasm move to primary. **Secondary MI** is supply-demand imbalance from another acute illness, and now needs objective confirmation |
+| Type 3: cardiac death before testing | Term removed; classify by setting or post-mortem |
+| Types 4a, 4b, 4c: PCI-related, troponin over 5 × URL | **Procedure-related MI**: a coronary complication within 30 days with acute injury; one set of criteria for all procedures |
+| Type 5: CABG-related, troponin over 10 × URL within 48 h | Procedure-related MI (cardiac surgery), same criteria |
+
+Why the change: type 2 mixed different diseases and often changed no treatment; the 5 × and 10 × thresholds were arbitrary, and multiples of the URL are unreliable because URLs differ between assays.
+
+### Primary MI (Box 3)
+
+- **Likely**: acute injury plus one of ischaemic symptoms, new ischaemic ECG change, or new Q waves.
+- **Confirmed** by imaging: an acute coronary pathology (listed above), or a new regional wall motion abnormality or loss of viable myocardium in an ischaemic pattern.
+- Without angiography, the diagnosis stands on biomarkers, ECG and clinical criteria, coded "unknown aetiology". "Primary" means spontaneous.
+- Think of dissection in women under 50 and around pregnancy. With unobstructed arteries, CMR is the preferred test and often finds myocarditis or Takotsubo.
+
+### Secondary MI (Box 4)
+
+- **Considered**: acute injury, another acute condition causing supply-demand mismatch, and ischaemic symptoms, ECG change or Q waves.
+- **Likely**: known coronary disease, or strong suspicion from the extent of ECG change or troponin rise.
+- **Confirmed** (when imaging is feasible and appropriate): **obstructive coronary disease, 70% or more stenosis (or 50% or more and flow-limiting on physiology), without acute coronary pathology**; or a new regional wall motion abnormality or loss of viability.
+- Tachyarrhythmia is the commonest trigger; others are severe hypertension, hypotension, hypoxia and anaemia. There are no universal thresholds. Most patients investigated will not meet the confirmation criteria and the diagnosis is then excluded: what remains is acute myocardial injury.
+- Angiography now if ischaemia persists or primary MI is still possible; otherwise image (CT coronary angiography is acceptable) once the acute illness is treated.
+
+### Other categories (sections 8 to 11)
+
+| Category | 2026 position |
+|---|---|
+| Sudden death | No longer "type 3". Without ECG or post-mortem the code is unspecified MI. Autopsy is encouraged: an acute coronary lesion with necrosis confirms primary MI; **coronary or graft occlusion at autopsy within 30 days of a procedure confirms procedure-related MI** |
+| Silent or unrecognised MI | Q waves are not specific; confirm with late gadolinium enhancement on CMR. Found in about 1 in 5 people over 70 on systematic CMR |
+| Unstable angina | New rest or minimal-exertion angina (CCS 3 or 4) with MI excluded on serial troponin. Rarer since high-sensitivity assays |
+| MINOCA | Now "myocardial **injury** with non-obstructive coronary arteries" (no stenosis of 50% or more): a working diagnosis. CMR within 2 weeks; MI is the final diagnosis in 22 to 27% |
+
+### ICD-11 coding (Table 4)
+
+STEMI BA41.0; NSTEMI BA41.1. A sixth character gives the mechanism: 1 atherothrombosis, 2 dissection, 3 embolism, 4 spasm, 5 restenosis, 6 stent thrombosis and **7 graft failure (each more than 30 days after the procedure)**, 8 undetermined, 9 unknown (no imaging); **A secondary MI; B complication of a percutaneous cardiac procedure within 30 days; C complication of open cardiac surgery within 30 days**. Unrecognised MI BA50. The codes were proposed to WHO and under review at publication.
+
+## Fifth Universal Definition of MI (2026), read in full, part 2: ECG criteria, troponin after cardiac surgery, imaging and special situations
+
+Added 3 December 2026 from Mills NL, Newby LK, Zaman S, et al. Fifth Universal Definition of Myocardial Infarction (2026). Global Heart 2026;21(1):64, doi:10.5334/gh.1578 (as above): sections 12 to 20, Table 5 and Boxes 6 to 8, read in full through a text-extraction tool.
+
+### ECG criteria (section 13, Table 5)
+
+| Finding | Criterion |
+|---|---|
+| ST elevation (working diagnosis of STEMI) | New J-point elevation in two contiguous leads: in V2 to V3, **2.5 mm or more in men under 40, 2 mm or more in men 40 and over, 1.5 mm or more in women**; 1 mm or more in all other leads; no LVH or LBBB. (The extracted table printed "males over 40" for 2.5 mm; the text's version, given here, is the conventional one) |
+| ST depression | New horizontal or downsloping, 0.5 mm or more in two contiguous leads |
+| T-wave inversion | New, 1 mm or more in two contiguous leads |
+| Pathological Q wave | 40 ms or more wide and/or depth 25% or more of the R wave, in two contiguous leads |
+| LBBB or paced rhythm (Sgarbossa) | Concordant ST elevation 1 mm or more; ST depression 1 mm or more in V1 to V3; discordant ST elevation 5 mm or more (the modified rule replaces 5 mm with an ST to S-wave ratio, threshold 0.25) |
+| Posterior MI | ST depression 1 mm or more in V1 to V3, confirmed by elevation in V7 to V9 |
+| RV infarction | ST elevation in V3R to V6R |
+| Occlusion without classic ST elevation | Hyperacute T waves; de Winter pattern; Wellens pattern; diffuse ST depression with aVR elevation (left main or three-vessel disease) |
+
+Up to 1 in 4 patients labelled NSTEMI have an acutely occluded culprit artery. **After cardiac surgery**, ST deviation and T inversion are common (pericarditis, air, electrolytes), Q waves can be transient, and ECG change does not by itself mean graft failure: compare with the preoperative ECG and image.
+
+### Troponin (section 14)
+
+- **99th centile URL, sex-specific.** For high-sensitivity troponin T the female limit is about half the male. About 1 in 3 patients over 75 with possible MI have a raised troponin, against 1 in 20 under 50; age-adjusted limits are not yet established.
+- **Kinetics**: rises within 2 to 3 hours, peaks at 12 to 24 hours, can stay raised for days to weeks. At presentation the URL has about 90% sensitivity overall but about 70% within 3 hours of onset.
+- **After cardiac surgery**: troponin is raised in every patient; **97.5% exceed the old 10 × URL threshold**. The usual peak is at **3 to 12 hours**; a later peak, especially at 12 to 24 hours, suggests a procedural complication. A troponin still rising between 6 and 24 hours goes with new loss of viable myocardium on CMR.
+- **After PCI** for stable disease: about half of patients exceed the URL, peaking at 12 to 24 hours.
+- Interference: haemolysis and biotin lower results; fibrin clots, heterophile antibodies and macrotroponin (half-life of weeks) raise them. Suspect it when the result does not fit; repeat with a different assay.
+- Accelerated pathways: single-sample rule-out below an assay-specific threshold; 0 and 1 hour or 0 and 2 hour pathways with deltas; or a score with 0 and 3 hour samples. Diagnosis still needs a rise or fall with one value above the sex-specific URL.
+- Without high-sensitivity assays use a conventional troponin; CK-MB mass only if no troponin is available.
+
+!fig f82_troponin_peak | When troponin peaks: a later peak after cardiac surgery points to a complication. Drawn for these notes from the Fifth Universal Definition of MI (2026), section 14.1.3.
+
+### Imaging (section 15)
+
+- Invasive angiography is the reference test. Among primary MI, reported shares: spontaneous dissection 0.1 to 4%, embolism 0.2 to 13%, spasm 1 to 20%, in-stent restenosis 1 to 6.5%, stent thrombosis 0.6 to 0.8%. In one study 1 in 20 "type 2" MIs proved to be primary on systematic angiography.
+- OCT or IVUS when no culprit is seen (about 14% of NSTEMI); FFR or resting indices for the significance of a stenosis in possible secondary MI.
+- Echo: regional against global dysfunction and mechanical complications; windows may be poor after surgery, when contrast echo or CMR helps. CMR early after surgery is limited by drains and pacing wires. **CT coronary angiography assesses graft patency** in suspected procedure-related MI.
+- CMR stages of infarction: oedema only; necrosis; with microvascular obstruction; with haemorrhage.
+
+### Special situations (section 16)
+
+| Setting | Points |
+|---|---|
+| Recurrent MI within a month | Troponin may still be raised: look for a new rise. Angiography usually needed to separate primary from procedure-related MI. No separate "reinfarction" code |
+| Heart failure | Up to 90% of acute heart failure has troponin T above the URL; mostly injury, not infarction |
+| Chronic kidney disease | Troponin T raised in 70% against 24% without CKD; MI the final diagnosis in 24% against 11%. Contrast kidney injury is "often overstated" |
+| Critical illness | About 40% have injury with ischaemic ECG change; secondary MI commoner than primary; Takotsubo in about 1.5% |
+| Non-cardiac surgery | Perioperative injury in about 1 in 8 after high-risk surgery; most within 2 days; up to two-thirds have no symptoms; MINS carries about eightfold 30-day mortality. Primary MI is 1 in 20 of those with injury. Take a preoperative troponin |
+| Structural intervention | Injury in 66 to 100% of TAVI; MI in up to 5.6% (pooled 1.1%); coronary obstruction by a leaflet 0.7%; valve embolisation about 1%. **Biomarkers alone must not define procedure-related MI** |
+| Cancer treatment | Checkpoint inhibitors and anthracyclines cause myocarditis that mimics MI; spasm and embolism are commoner |
+
+### Other points
+
+- High-sensitivity troponin with the Fourth Definition raised type 1 diagnoses by 11% and type 2 by 22%, yet fewer than 20% of type 2 MIs received an MI code in ICD-10.
+- Low-resource settings (Box 7): without biomarkers or imaging, MI is presumed from ischaemic symptoms plus new ischaemic ECG change or new Q waves.
+- Research priorities (Box 8) include prognosis after procedure-related MI comparing PCI with surgery, and whether troponin should be measured routinely after cardiac procedures.
+
+Viva line: "The 2026 definition has three clinical types. Primary is a spontaneous coronary event of any mechanism, including late graft failure. Secondary is supply-demand imbalance in another illness, and needs obstructive disease or a new wall motion abnormality to be confirmed. Procedure-related is a coronary complication within 30 days of PCI or surgery, confirmed on angiography or imaging, never on troponin alone."

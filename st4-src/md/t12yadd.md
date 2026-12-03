@@ -184,7 +184,7 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 1
 
 Hazards (slide 150): the tube crowds the field; surgeon and anaesthetist must work in step; airway trauma from handling the bronchial mucosa and disruption of the reconstruction; ventilation stops for short periods.
 
-Difference: the course allows a double-lumen tube at the start; the Thoracic 2 section (whose steps are marked from memory) prefers a long single-lumen tube because a double-lumen tube is stiff at the carina. Both agree on the sequence.
+Difference: the course allows a double-lumen tube at the start; the Thoracic 2 section (tube choice checked 3 December 2026 against Tapias and Lanuti, Ann Cardiothorac Surg 2018, who recommend an extra-long single-lumen tube) prefers a long single-lumen tube because a double-lumen tube is stiff at the carina. Both agree on the sequence.
 
 !fig f74_crossfield | Cross-field ventilation during a carinal resection in four steps, drawn for these notes from the sequence on the ST4 course slides (slide 150); panel 4 shows one of the reconstructions on slide 148.
 
@@ -240,3 +240,25 @@ Panel method: PICO questions, systematic review (9,688 abstracts screened, 31 st
 The sources read do not give the guideline's recommendations on individual ablation tools or balloon dilatation.
 
 Course emphasis (slide 302): surgeons have a role in stage 4 disease; not every centre offers every modality; match the stent to the indication.
+
+## CHEST 2025 central airway obstruction guideline: the remaining recommendations (secondary report)
+
+Added 3 December 2026. The guideline itself (Mahmood K, Frazer-Green L, Gonzalez AV, et al. Chest 2025;167(1):283-295, doi:10.1016/j.chest.2024.06.3804) could still not be opened: the journal page, the CHEST algorithm pages and the 2026 "How I do it" companion paper (Chaddha U, et al. CHEST Pulm 2026, doi:10.1016/j.chpulm.2026.100251) were all refused, and PubMed holds the abstract only. This section is from three secondary reports: the CHEST guideline web page (chestnet.org), CHEST Physician ("Managing central airway obstruction") and the ICU Management & Practice news summary of 30 July 2024, which lists every item. Treat the wording as reported, not verified against the paper.
+
+It completes the table in the section above, which had seven items and said the tools and dilatation recommendations were missing.
+
+| Item (as listed in the news summary) | Reported recommendation | Strength, certainty |
+|---|---|---|
+| Ventilation during rigid therapeutic bronchoscopy | Either jet ventilation or controlled or spontaneous assisted ventilation | Conditional, very low |
+| Endobronchial disease causing symptoms | Excise or ablate tumour or tissue to reopen the airway | Conditional, very low |
+| Non-malignant stenosis | Dilatation, alone or with other treatment | Conditional, very low |
+| Patients with a stent | Surveillance bronchoscopy, either routine or prompted by symptoms | Conditional, very low |
+| Non-ablative local treatment to delay recurrence | May be used or withheld | Conditional, very low |
+| Malignant obstruction, surgery against bronchoscopy | Either for first relief; evidence for surgery is thin outside carcinoid because most disease is advanced; consider resection for localised primary lung or airway tumours, including carcinoid | Conditional, very low |
+
+Points on which the secondary reports differ:
+
+- Number of statements. The abstract says one good practice statement and 10 graded recommendations. The news summary lists 12 items (one good practice statement and 11 conditional), and the press release says 12.
+- The good practice statement. The press release gives it as shared decision-making and a multidisciplinary approach (as in the table above). The news summary gives it as a full assessment of suspected obstruction: history, respiratory examination, chest CT and blood tests, for non-malignant disease and before surgery. Which is correct needs the paper.
+
+Other points reported: obstruction is defined as 50% or more narrowing of the trachea or main bronchi; lung cancer is the commonest malignant cause; lesions are intrinsic, extrinsic or mixed. CHEST Physician adds that rigid bronchoscopy is preferred especially for proximal and critical obstruction, and that the panel answered 11 PICO questions.

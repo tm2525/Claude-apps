@@ -459,7 +459,7 @@ CTEPH after symptomatic PE: cumulative incidence 0.1 to 9.1% in the first 2 year
 
 ## Acute pulmonary embolism: surgical embolectomy outcomes, catheter trials and the 2026 AHA/ACC categories
 
-Added 21 November 2026 from: Kalra R, Bajaj NS, Arora P, et al. Surgical embolectomy for acute pulmonary embolism: systematic review and comprehensive meta-analyses. Ann Thorac Surg 2017;103:982–90. doi:10.1016/j.athoracsur.2016.11.016 (read from the open-access author PDF, results and discussion). Rahouma M, Al-Thani S, Salem H, et al. The outcomes of surgical pulmonary embolectomy for pulmonary embolism: a meta-analysis. J Clin Med 2024, article 4076 (abstract only, via an index page). Jaber WA, Gonsalves CF, Stortecky S, et al. Large-bore mechanical thrombectomy versus catheter-directed thrombolysis in the management of intermediate-risk pulmonary embolism: primary results of the PEERLESS randomized controlled trial. Circulation 2025;151:260–73. doi:10.1161/CIRCULATIONAHA.124.072364 (abstract only, PubMed). HI-PEITHO: N Engl J Med, published online 28 March 2026, doi:10.1056/NEJMoa2516567 (**journal paper not accessible; numbers from two news reports**, ACC.org and HCPLive, which agree; author order differs between them). Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC guideline for the evaluation and management of acute pulmonary embolism in adults. Circulation 2026;153:e977–e1051, doi:10.1161/CIR.0000000000001415, and J Am Coll Cardiol 2026;87:1626–1710 (**guideline not read; from a summary in Endovascular Today, July 2026**).
+Added 21 November 2026 from: Kalra R, Bajaj NS, Arora P, et al. Surgical embolectomy for acute pulmonary embolism: systematic review and comprehensive meta-analyses. Ann Thorac Surg 2017;103:982–90. doi:10.1016/j.athoracsur.2016.11.016 (read from the open-access author PDF, results and discussion). Rahouma M, Al-Thani S, Salem H, et al. The outcomes of surgical pulmonary embolectomy for pulmonary embolism: a meta-analysis. J Clin Med 2024, article 4076 (abstract only, via an index page). Jaber WA, Gonsalves CF, Stortecky S, et al. Large-bore mechanical thrombectomy versus catheter-directed thrombolysis in the management of intermediate-risk pulmonary embolism: primary results of the PEERLESS randomized controlled trial. Circulation 2025;151:260–73. doi:10.1161/CIRCULATIONAHA.124.072364 (abstract only, PubMed; re-read 3 December 2026 and the figures below confirmed; an open-access copy exists, PMC11789609, but could not be opened). HI-PEITHO: N Engl J Med, published online 28 March 2026, doi:10.1056/NEJMoa2516567 (**journal paper not accessible; numbers from two news reports**, ACC.org and HCPLive, which agree; author order differs between them). Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC guideline for the evaluation and management of acute pulmonary embolism in adults. Circulation 2026;153:e977–e1051, doi:10.1161/CIR.0000000000001415, and J Am Coll Cardiol 2026;87:1626–1710 (**guideline not read; from a summary in Endovascular Today, July 2026**).
 
 ### Surgical embolectomy: pooled outcomes
 
@@ -761,3 +761,80 @@ Primary closure is often impossible (contracted pericardium, enlarged heart, per
 Pericardium used inside the heart (patches for valve and annulus repair) is a different setting: autologous pericardium fibroses, xenograft calcifies with time in contact with blood, but repairs usually stay stable; infection is lower than with prosthetic material (De Martino 2019).
 
 Viva line: if the pericardium will not close, the options are leave it open, a PTFE membrane where a redo is expected, or an absorbable or biological membrane; each trades adhesions against epicardial reaction, and none has been shown better in a randomised trial.
+
+## NICE NG158: pulmonary embolism diagnosis, anticoagulation, thrombolysis and caval filters (UK practice)
+
+Added 3 December 2026 from the National Institute for Health and Care Excellence. Venous thromboembolic diseases: diagnosis, management and thrombophilia testing. NICE guideline NG158, published 26 March 2020, last updated 2 August 2023 (nice.org.uk/guidance/ng158). Read from the NICE guideline PDF through a text-extraction tool: all recommendations 1.1 to 1.9, terms used and research recommendations; the rationale sections were read to the caval filter rationale only. NICE uses "offer" (strong) and "consider" (weaker) in place of class and level. Adults only; not pregnancy. This is the UK counterpart to the ESC 2019 sections in this tab.
+
+### Diagnosis
+
+!fig f82_ng158_pe | Suspected pulmonary embolism: the NICE NG158 pathway. Drawn for these notes from NICE NG158 recommendations 1.1.15 to 1.1.21.
+
+- History, examination and chest X-ray first (1.1.15). If suspicion is low, consider the **PERC rule** to decide whether to investigate at all (1.1.16; not validated in COVID-19).
+- **Two-level PE Wells score** (1.1.17):
+
+| Item | Points |
+|---|---|
+| Clinical signs of DVT (leg swelling, pain on deep vein palpation) | 3 |
+| Alternative diagnosis less likely than PE | 3 |
+| Heart rate over 100 | 1.5 |
+| Immobilisation over 3 days, or surgery in the last 4 weeks | 1.5 |
+| Previous DVT or PE | 1.5 |
+| Haemoptysis | 1 |
+| Malignancy (on treatment, treated in the last 6 months, or palliative) | 1 |
+
+**Over 4: PE likely. 4 or less: PE unlikely.** A patient within 4 weeks of thoracic surgery with tachycardia already scores 3.
+
+- **Likely**: offer CTPA at once. If it cannot be done at once, give interim anticoagulation. Contrast allergy, creatinine clearance under 30 mL/min or high radiation risk: V/Q SPECT, or planar V/Q (1.1.18).
+- **Unlikely**: D-dimer with the result within 4 hours, or interim anticoagulation while waiting. Positive: CTPA. Negative: stop anticoagulation and think again (1.1.21).
+- D-dimer: point-of-care tests should be fully quantitative; consider an **age-adjusted threshold over 50** (1.1.12 to 1.1.14).
+- CTPA negative and DVT suspected: proximal leg vein ultrasound (1.1.20).
+- Interim anticoagulant should be one that can be continued. Take baseline bloods (full blood count, renal and liver function, PT, APTT) but do not wait for them; review within 24 hours (1.3.2 to 1.3.4).
+
+### Anticoagulation for confirmed PE
+
+| Situation | NICE |
+|---|---|
+| Standard (1.3.8) | Offer **apixaban or rivaroxaban**. If unsuitable: LMWH for at least 5 days then dabigatran or edoxaban; or LMWH with a vitamin K antagonist for at least 5 days and until INR is 2.0 or more on two readings |
+| Haemodynamic instability (1.3.12) | **Unfractionated heparin infusion**, and consider thrombolysis |
+| Creatinine clearance 15 to 50 (1.3.13) | Apixaban or rivaroxaban; or LMWH then edoxaban (or dabigatran if clearance is 30 or more); or LMWH or UFH with a VKA |
+| Clearance under 15 (1.3.14) | LMWH, UFH, or either with a VKA |
+| Weight under 50 kg or over 120 kg (1.3.11) | Consider drug-level monitoring |
+| Active cancer (1.3.15 to 1.3.18) | Consider a DOAC; if unsuitable LMWH alone or LMWH with a VKA. Treat for 3 to 6 months then review |
+| Triple-positive antiphospholipid syndrome (1.3.20) | LMWH with a VKA, then VKA alone |
+| Treatment failure (1.3.21) | Check adherence, look for another cause, then raise the dose or change to a drug with a different mechanism |
+
+Duration: **at least 3 months** (1.3.5). Provoked (within 3 months of surgery, trauma, significant immobility, pregnancy, or on combined pill or HRT): consider stopping at 3 months if the provoking factor has gone (1.4.2). Unprovoked: consider continuing, weighing recurrence against bleeding; use **HAS-BLED**, and discuss stopping if the score is 4 or more and cannot be modified (1.4.3 to 1.4.6). Those who decline anticoagulation: consider aspirin 75 or 150 mg (1.4.11). Review yearly.
+
+Low-risk PE: consider outpatient treatment using a validated risk tool, with a monitoring plan and direct access to a thrombosis team (1.2.1 to 1.2.4).
+
+### Thrombolysis and mechanical treatment
+
+| Recommendation | Number |
+|---|---|
+| **Consider** systemic thrombolysis for PE with haemodynamic instability | 1.6.2 |
+| **Do not offer** systemic thrombolysis for haemodynamically stable PE, with or without RV dysfunction | 1.6.3 |
+| Confirmed PE with anticoagulation contraindicated: consider a mechanical intervention | 1.1.19 |
+| Caval filter: do not offer for proximal DVT or PE unless anticoagulation is contraindicated, PE has occurred on anticoagulation, or within a prospective study | 1.7.1 |
+| Filter when anticoagulation is contraindicated: remove once anticoagulation is established | 1.7.2 |
+| PE on anticoagulation: filter only after the treatment-failure steps | 1.7.3 |
+| Document a removal plan before insertion | 1.7.4 |
+| Compression stockings do not prevent post-thrombotic syndrome or recurrence: do not offer for that | 1.7.5 |
+
+NG158 makes **no recommendation on surgical embolectomy or catheter-directed treatment for PE**; percutaneous mechanical thrombectomy is referred to interventional procedures guidance (IPG651, which is about DVT). For those, the ESC 2019 recommendations in this tab are the source. Catheter-directed lysis is recommended only for DVT: consider it for symptomatic iliofemoral DVT with symptoms under 14 days, good function, life expectancy of a year or more and low bleeding risk (1.6.1).
+
+### How NICE differs from ESC 2019
+
+| Point | NICE NG158 | ESC 2019 (this tab) |
+|---|---|---|
+| Thrombolysis in high-risk PE | "Consider" | Recommended, I, B |
+| Surgical embolectomy | Not covered | I, C when lysis is contraindicated or has failed |
+| Risk classes (intermediate-high and so on) | Not used; "haemodynamic instability" only | Four classes with PESI, RV imaging and troponin |
+| First-line anticoagulant | Apixaban or rivaroxaban named | A NOAC preferred to a VKA, class I |
+
+### After a PE
+
+- Unprovoked PE without known cancer: review history and baseline bloods and examine; **no further cancer tests without symptoms or signs** (1.8.1, 1.8.2).
+- Thrombophilia: do not test those continuing anticoagulation or after a provoked event. If stopping after an unprovoked event, consider antiphospholipid antibodies; consider hereditary testing only with an affected first-degree relative (1.9.1 to 1.9.4).
+
+Research recommendation of interest: whether lower-dose thrombolysis reduces major bleeding in acute PE with RV dysfunction.

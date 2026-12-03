@@ -7219,6 +7219,331 @@ def f76_nodal_recurrence():
     return svg(h, b)
 
 
+# ---- figs_F79.py
+
+
+
+def f79_mars2_flow():
+    b = box(210, 8, 300, 40, ['1,030 assessed, 26 UK hospitals', 'June 2015 to January 2021'], 'b1')
+    b += arrow(360, 48, 360, 64)
+    b += box(210, 66, 300, 40, ['Two cycles of platinum-pemetrexed,', 'then repeat CT and surgical review'], 'b0')
+    b += arrow(360, 106, 360, 122)
+    b += box(210, 124, 300, 34, '335 randomised 1:1 (86% epithelioid)', 'b1', 'f-h')
+    b += arrow(290, 158, 190, 180) + arrow(430, 158, 530, 180)
+    b += box(20, 182, 330, 56, ['Surgery arm: 169', '(extended) pleurectomy decortication,', 'then 2 to 4 more cycles'], 'warn')
+    b += box(370, 182, 330, 56, ['Chemotherapy alone: 166', '2 to 4 more cycles', '2 crossed over to surgery'], 'ok')
+    b += arrow(185, 238, 185, 254)
+    b += box(20, 256, 330, 74, ['157 operated: 139 extended PD, 13 PD',
+                                'R1 in 127 (81%), R0 in 5 (3%)',
+                                'Death: 6 (4%) by 30 days, 14 (9%) by 90 days',
+                                'Median stay 13 days'], 'b0', 'f-s')
+    b += arrow(535, 238, 535, 254)
+    b += box(370, 256, 330, 74, ['Six cycles completed: 56% (surgery arm 39%)',
+                                 'Later immunotherapy or bevacizumab:',
+                                 '39% (surgery arm 22%)'], 'b0', 'f-s')
+    b += box(20, 344, 680, 40, ['Median survival 19.3 against 24.8 months; hazard ratio for death 1.28 (1.02 to 1.60) to 42 months',
+                                '13 in the surgery arm crossed to chemotherapy alone; 24 withdrew after randomisation'], 'b1', 'f-s')
+    return svg(394, b)
+
+
+def f79_mars2_survival():
+    h, b = bars([('2-year survival: chemotherapy alone', 52, 'ok'),
+                 ('2-year survival: surgery arm', 41, 'warn'),
+                 ('2-year progression-free: chemotherapy', 17, 'ok'),
+                 ('2-year progression-free: surgery arm', 22, 'warn'),
+                 ('5-year survival: chemotherapy alone', 13, 'ok'),
+                 ('5-year survival: surgery arm', 14, 'warn')],
+                '%', 70, 'MARS 2: surgery lost survival to 2 years; the curves met by 5 years', lab_w=300)
+    return svg(h, b)
+
+
+def f79_mars2_costs():
+    b = ''
+    items = [('3.6', ['times the serious', 'adverse events', '(318 against 169)'], 'warn'),
+             ('-0.19', ['QALYs over 2 years', '(1.02 against 1.21)'], 'warn'),
+             ('+£14,631', ['mean cost per patient', '(£30,436 against', '£15,805)'], 'warn'),
+             ('9%', ['dead within 90 days', 'of the operation', '(14 of 157)'], 'b1')]
+    n = len(items)
+    w = (W - 20 - (n - 1) * 14) / n
+    for i, (big, small, cls) in enumerate(items):
+        x = 10 + i * (w + 14)
+        b += f'<rect x="{x}" y="10" width="{w}" height="120" rx="10" class="f-{cls}"/>'
+        b += T(x + w / 2, 48, big, 'f-big') + T(x + w / 2, 74, small, 'f-s')
+    return svg(140, b)
+
+
+# ---- figs_F80.py
+
+
+
+def f80_endosono_pathway():
+    b = box(210, 8, 300, 40, 'Suspected or proven NSCLC, PET-CT done', 'b1', 'f-h')
+    b += arrow(360, 48, 360, 66)
+    b += box(120, 68, 480, 62, ['Tissue staging of the mediastinum is indicated if:',
+                                 'nodes suspicious on imaging, or tumour not FDG-avid,',
+                                 'over 3 cm, or central'], 'b0')
+    b += arrow(360, 130, 360, 148)
+    b += box(60, 150, 600, 62, ['Endosonography, not mediastinoscopy (strong, low certainty)',
+                                 'Systematic, not targeted: look at every draining station incl. 4R, 4L, 7',
+                                 'Ideally EBUS-TBNA plus EUS(-B)-FNA (conditional, moderate)'], 'ok')
+    b += arrow(230, 212, 150, 240) + arrow(490, 212, 570, 240)
+    b += box(30, 242, 240, 44, ['N2 or N3 proven', 'MDT: multimodality plan'], 'warn')
+    b += box(450, 242, 240, 44, ['Negative, and systematic', 'Go to resection'], 'ok')
+    b += arrow(570, 286, 570, 306)
+    b += box(380, 308, 320, 62, ['No add-on mediastinoscopy',
+                                 '(strong against, low certainty)',
+                                 'Exception: high risk of a false negative'], 'b1')
+    b += box(20, 308, 330, 62, ['Same scope, same sitting:',
+                                'central tumour beside airway or oesophagus',
+                                'left adrenal by EUS-B or EUS (conditional)'], 'b1')
+    b += T(360, 392, 'After induction therapy: endosonography suggested for restaging (conditional, very low)', 'f-s')
+    return svg(404, b)
+
+
+def f80_endosono_sensitivity():
+    items = [
+        ('Staging: mediastinoscopy', 77, 'b1'),
+        ('Staging: endosonography', 85, 'ok'),
+        ('Staging: EBUS-TBNA alone', 75, 'b1'),
+        ('Restaging: mediastinoscopy', 66, 'warn'),
+        ('Restaging: endosonography', 64, 'warn'),
+    ]
+    h, b = bars(items, '%', 100, 'Pooled sensitivity for N2/N3: good at staging, poor after induction', 250)
+    b += T(12, h + 8, 'Adding EUS(-B) to EBUS raised sensitivity by 11 points on average (95% CI 8 to 17).', 'f-s', 'start')
+    b += T(12, h + 25, 'MEDIASTrial: unforeseen N2/N3 8.8% without and 7.7% with add-on mediastinoscopy.', 'f-s', 'start')
+    return svg(h + 38, b)
+
+
+def f80_decompression_sites():
+    b = T(200, 22, 'Front of the right chest', 'f-h')
+    # clavicle and sternum
+    b += f'<path d="M70 62 Q200 40 330 62" class="f-l" fill="none"/>'
+    b += line(330, 62, 330, 300)
+    b += T(338, 300, 'sternum', 'f-s', 'start')
+    # ribs 2 to 6 as curved lines
+    for i, y in enumerate(range(96, 300, 44)):
+        b += f'<path d="M330 {y} Q200 {y + 26} 70 {y - 8}" class="f-grid" fill="none"/>'
+        b += T(52, y - 4, f'rib {i + 2}', 'f-s', 'end')
+    # mid-clavicular and axillary lines
+    b += line(200, 50, 200, 300, 'f-dash') + T(200, 318, 'mid-clavicular', 'f-s')
+    b += line(92, 60, 92, 300, 'f-dash') + T(96, 318, 'ant. axillary', 'f-s')
+    # sites: 2nd ICS MCL (between rib 2 and 3), 5th ICS just anterior to mid-axillary (between rib 5 and 6)
+    b += f'<circle cx="200" cy="128" r="9" class="f-warn"/>'
+    b += f'<circle cx="84" cy="250" r="9" class="f-ok"/>'
+    b += box(400, 50, 300, 62, ['Older site, kept for children:', '2nd intercostal space,', 'mid-clavicular line'], 'warn')
+    b += arrow(400, 82, 212, 126)
+    b += box(400, 130, 300, 62, ['Adults, ATLS 10th edition (as reported):', '4th to 5th intercostal space,', 'just anterior to the mid-axillary line'], 'ok')
+    b += arrow(400, 172, 96, 248)
+    b += box(400, 226, 300, 62, ['UK (NICE NG39): open thoracostomy', 'then a drain where the skill exists;', 'needle only if it does not'], 'b1')
+    b += T(550, 310, 'Always follow with a chest drain', 'f-s')
+    return svg(330, b)
+
+
+# ---- figs_F81.py
+
+
+
+def f81_prepreg_aorta():
+    """Pre-pregnancy aortic surgery thresholds, ESC 2025 pregnancy guideline, Recommendation Table 8."""
+    b = T(12, 22, 'Aortic diameter at which surgery before pregnancy is advised (ESC 2025)', 'f-h', 'start')
+    x0, x1 = 250, 690
+    lo, hi = 35, 55
+
+    def X(v):
+        return x0 + (x1 - x0) * (v - lo) / (hi - lo)
+    y = 44
+    for v in (40, 45, 50):
+        b += line(X(v), y, X(v), y + 7 * 44 + 4, 'f-grid')
+        b += T(X(v), y - 4, f'{v} mm', 'f-s')
+    rows = [
+        ('Marfan', [(40, 45, 'b0', 'IIb: growth, FH'), (45, 55, 'warn', 'I C: over 45')]),
+        ('Loeys-Dietz TGFBR1/2', [(40, 45, 'b0', 'IIb: 40 or more'), (45, 55, 'warn', 'I C: 45 or more')]),
+        ('LDS TGFB2/3, SMAD2/3', [(45, 55, 'b1', 'IIa C: 45 or more')]),
+        ('nsHTAD (ACTA2, MYH11...)', [(40, 45, 'b0', 'IIb: 40 to 44'), (45, 55, 'warn', 'I C: 45 or more')]),
+        ('Bicuspid valve', [(45, 50, 'b1', 'IIa: root form, FH'), (50, 55, 'warn', 'I C')]),
+        ('No variant found', [(45, 50, 'b1', 'IIa: risk factors'), (50, 55, 'warn', 'I C')]),
+        ('HTAD arch or distal aorta', [(50, 55, 'b1', 'IIa C')]),
+    ]
+    y += 6
+    for lab, segs in rows:
+        b += T(x0 - 10, y + 22, lab, '', 'end')
+        b += f'<rect x="{x0}" y="{y + 4}" width="{x1 - x0}" height="28" rx="4" class="f-track"/>'
+        for a, c, cls, txt in segs:
+            b += f'<rect x="{X(a)}" y="{y + 4}" width="{X(c) - X(a)}" height="28" rx="4" class="f-{cls}"/>'
+            b += T((X(a) + X(c)) / 2, y + 23, txt, 'f-s')
+        y += 44
+    b += T(12, y + 18, ['Amber = recommended (I C). Blue = should be considered (IIa C). Grey = may be considered (IIb C). FH = family history.',
+                        'Turner: discuss surgery at ASI 25 mm/m2 or more (text, no class). Vascular EDS: no diameter threshold.'],
+           'f-s', 'start')
+    return svg(y + 50, b)
+
+
+def f81_mhv_anticoag():
+    """Mechanical valve anticoagulation through pregnancy, ESC 2025 Table 10, Rec Tables 3 and 19."""
+    b = T(12, 22, 'Mechanical valve: anticoagulation through pregnancy (ESC 2025)', 'f-h', 'start')
+    # time axis
+    xs = [12, 190, 440, 560, 708]
+    labs = ['Weeks 0 to 12', 'Weeks 13 to 36', 'Week 36 on', 'After delivery']
+    for i in range(4):
+        b += box(xs[i], 36, xs[i + 1] - xs[i] - 6, 30, labs[i], 'b1', 'f-h')
+    # row 1 low dose
+    b += T(12, 88, 'Low-dose VKA holds the INR (warfarin 5 mg/day or less)', 'f-h', 'start')
+    b += box(12, 96, 172, 52, ['Continue VKA', 'or LMWH twice daily'], 'ok', 'f-s')
+    b += box(190, 96, 244, 52, ['VKA, INR every 1 to 2 weeks', 'higher-risk: to week 36 (IIa C)'], 'ok', 'f-s')
+    # row 2 high dose
+    b += T(12, 172, 'High-dose VKA needed', 'f-h', 'start')
+    b += box(12, 180, 172, 52, ['Switch to LMWH twice daily', 'peak anti-Xa 1.0 to 1.2'], 'warn', 'f-s')
+    b += box(190, 180, 244, 52, ['Shared decision: back to VKA,', 'or stay on LMWH (IIb C)'], 'b0', 'f-s')
+    # common late columns
+    b += box(440, 96, 114, 136, ['Stop VKA.', 'LMWH or UFH', '(I C).', 'UFH from 36 h', 'before; stop', '4 to 6 h before'], 'b0', 'f-s')
+    b += box(560, 96, 148, 136, ['Heparin restart', 'agreed by the team.', 'VKA back at', '7 to 14 days', '(I C)'], 'b0', 'f-s')
+    b += box(12, 246, 696, 44, ['Labour on VKA, or within 2 weeks of stopping it: caesarean section (I C).',
+                               'No anti-Xa monitoring available: do not use LMWH (III C). DOACs: not recommended (III C).'], 'warn', 'f-s')
+    return svg(302, b)
+
+
+def f81_shunt_pvr_bands():
+    """ASD closure by PVR: ESC 2020 against ACC/AHA 2025."""
+    b = T(12, 22, 'Adult ASD closure by PVR: Europe 2020 against America 2025', 'f-h', 'start')
+    x0, x1 = 150, 700
+    hi = 10.0
+
+    def X(v):
+        return x0 + (x1 - x0) * v / hi
+    for v in (0, 2, 3, 5, 8, 10):
+        b += line(X(v), 40, X(v), 178, 'f-grid')
+        b += T(X(v), 36, f'{v}', 'f-s')
+    b += T(x0 - 10, 36, 'PVR, Wood units', 'f-s', 'end')
+
+    def seg(y, a, c, cls, txt):
+        return (f'<rect x="{X(a)}" y="{y}" width="{X(c) - X(a)}" height="44" rx="4" class="f-{cls}"/>'
+                + T((X(a) + X(c)) / 2, y + 18 if isinstance(txt, list) else y + 27, txt, 'f-s'))
+    b += T(x0 - 10, 72, 'ESC 2020', 'f-h', 'end')
+    b += seg(46, 0, 3, 'ok', ['Close (I B)', 'RV overload'])
+    b += seg(46, 3, 5, 'b0', ['Consider (IIa C)', 'Qp:Qs over 1.5'])
+    b += seg(46, 5, 10, 'warn', ['Fenestrated closure only if PVR falls', 'below 5 on PAH drugs (IIb C); else III'])
+    b += T(x0 - 10, 142, 'ACC/AHA 2025', 'f-h', 'end')
+    b += seg(116, 0, 2, 'ok', ['Close', '(1)'])
+    b += seg(116, 2, 5, 'b0', ['Reasonable (2a)', 'Qp:Qs 1.5 or more'])
+    b += seg(116, 5, 8, 'warn', ['2a if under 5 on PAH', 'therapy; if not, 2b'])
+    b += f'<rect x="{X(8)}" y="116" width="{X(10) - X(8)}" height="44" rx="4" class="f-track"/>'
+    b += T((X(8) + X(10)) / 2, 143, 'no band given', 'f-s')
+    b += T(12, 198, ['Both: never close with Eisenmenger physiology (ESC III C; ACC/AHA 3: Harm).',
+                     'ESC also bars closure when there is desaturation on exercise.'], 'f-s', 'start')
+    return svg(226, b)
+
+
+# ---- figs_F82.py
+
+
+
+def f82_scai_2026():
+    b = T(12, 22, 'SCAI SHOCK stages: what separates each step', 'f-h', 'start')
+    rows = [
+        ('A  At risk', ['No shock. Normal lactate,', 'SBP 100 or more'], 'ok', None),
+        ('B  Beginning', ['SBP under 90, MAP under 60,', 'or HR 100 or more; perfusion intact'], 'b1', 'Hypotension or tachycardia'),
+        ('C  Classic', ['Lactate 2 or more; CI under 2.2,', 'PCWP over 15; BP may be normal'], 'b0', 'HYPOPERFUSION (the key step)'),
+        ('D  Deteriorating', ['Lactate rising, more drugs', 'or a device added'], 'warn', 'Worse despite first treatment'),
+        ('E  Extremis', ['Lactate 8 or more; pH under 7.2', 'or base deficit over 10; CPR'], 'warn', 'Collapse'),
+    ]
+    y = 40
+    for i, (name, crit, cls, step) in enumerate(rows):
+        if step:
+            b += arrow(110, y - 26, 110, y - 2)
+            b += T(124, y - 9, step, 'f-s', 'start')
+        b += box(20, y, 180, 44, name, cls, 'f-h')
+        b += box(210, y, 300, 44, crit, 'b1', 'f-s')
+        y += 72
+    # right column: 2026 reassessment
+    b += box(530, 40, 178, 60, ['Stage by patient data,', 'not by treatment given'], 'f-track'.replace('f-', ''), 'f-s')
+    b += box(530, 184, 178, 76, ['Re-stage at 2 to 3 h', '(worsening?) and', '4 to 6 h (not improving?)'], 'b0', 'f-s')
+    b += box(530, 280, 178, 60, ['On ECLS with perfusion', 'restored: stage C, not E'], 'ok', 'f-s')
+    b += box(530, 112, 178, 60, ['Modifier A: arrest with', 'uncertain neurology'], 'b1', 'f-s')
+    b += T(360, y - 14, 'Improving by one stage is strongly favourable; no change or worse is strongly adverse', 'f-s')
+    return svg(y, b)
+
+
+def f82_htx_surgery():
+    b = T(12, 22, 'Operating on a heart transplant recipient', 'f-h', 'start')
+    cols = [
+        ('Denervated heart', 'b0', ['Rest rate about 90', 'Atropine does not work:', 'isoprenaline or pace', 'Adenosine: prolonged', 'asystole', 'Preload dependent']),
+        ('Immunosuppression', 'warn', ['Never stop without the', 'transplant team', 'IV tacrolimus 10 to 33%', 'of oral daily dose', 'mTOR inhibitor: stop', 'before elective surgery']),
+        ('Drugs to avoid', 'b1', ['Aminoglycosides', 'Erythromycin,', 'clarithromycin', '(CNI toxicity)', 'Etomidate with care', '']),
+        ('Blood', 'ok', ['Leucocyte-depleted', 'CMV-negative for', 'CMV-negative recipient', 'ABO-incompatible graft:', 'washed O cells,', 'AB plasma, platelets']),
+    ]
+    w = 165
+    for i, (h, cls, lines) in enumerate(cols):
+        x = 12 + i * (w + 12)
+        b += box(x, 36, w, 34, h, cls, 'f-h')
+        b += f'<rect x="{x}" y="76" width="{w}" height="124" rx="9" class="f-b1"/>'
+        b += T(x + w / 2, 98, lines, 'f-s')
+    return svg(212, b)
+
+
+def f82_udmi_map():
+    b = T(12, 22, 'Universal Definition of MI: 2018 types to 2026 clinical types', 'f-h', 'start')
+    left = [
+        (44, 'Type 1  atherothrombosis'),
+        (92, ['Type 2  dissection,', 'embolism, spasm']),
+        (140, ['Type 2  supply-demand', 'imbalance, other illness']),
+        (188, 'Type 3  sudden death'),
+        (236, ['Types 4b, 4c  stent thrombosis,', 'restenosis (any time)']),
+        (284, 'Type 4a  PCI, over 5 x URL'),
+        (332, 'Type 5  CABG, over 10 x URL'),
+    ]
+    for y, t in left:
+        b += box(12, y, 250, 40, t, 'b1', 'f-s')
+    b += box(440, 60, 268, 70, ['PRIMARY MI', 'Spontaneous; any acute coronary', 'pathology; graft failure after 30 days'], 'b0', 'f-s')
+    b += box(440, 148, 268, 56, ['SECONDARY MI', 'Needs 70% stenosis or new RWMA'], 'ok', 'f-s')
+    b += box(440, 222, 268, 40, ['Term removed: classify by setting'], 'track', 'f-s')
+    b += box(440, 286, 268, 84, ['PROCEDURE-RELATED MI', 'Coronary complication within 30 days,', 'confirmed on angiography or imaging;', 'troponin alone never diagnostic'], 'warn', 'f-s')
+    b += arrow(262, 64, 438, 86)
+    b += arrow(262, 112, 438, 100)
+    b += arrow(262, 160, 438, 174)
+    b += arrow(262, 208, 438, 240)
+    b += arrow(262, 250, 438, 118, dash=True)
+    b += arrow(262, 262, 438, 310)
+    b += arrow(262, 304, 438, 326)
+    b += arrow(262, 352, 438, 344)
+    b += T(137, 390, 'Types 4b and 4c: dashed arrow if after 30 days, solid if within 30 days', 'f-s', 'start')
+    return svg(402, b)
+
+
+def f82_troponin_peak():
+    h, body = bars([
+        ('Usual peak after cardiac surgery', (3, 12), 'ok'),
+        ('Peak in primary MI', (12, 24), 'b0'),
+        ('Peak after PCI', (12, 24), 'b0'),
+        ('Surgery: late peak, suspect a complication', (12, 24), 'warn'),
+    ], ' h', 30, 'Troponin peaks at 3 to 12 h after uncomplicated cardiac surgery', lab_w=330)
+    return svg(h, body)
+
+
+def f82_ng158_pe():
+    b = T(12, 22, 'Suspected PE: NICE NG158', 'f-h', 'start')
+    b += box(240, 34, 240, 40, ['History, examination, chest X-ray'], 'b1', 'f-s')
+    b += arrow(360, 74, 360, 92)
+    b += box(240, 92, 240, 40, ['Two-level PE Wells score'], 'b0', 'f-h')
+    b += arrow(300, 132, 170, 160)
+    b += arrow(420, 132, 550, 160)
+    b += T(150, 146, 'over 4: likely', 'f-s')
+    b += T(580, 146, '4 or less: unlikely', 'f-s')
+    b += box(40, 160, 260, 56, ['CTPA now', 'If not at once: interim anticoagulation'], 'warn', 'f-s')
+    b += box(420, 160, 260, 56, ['D-dimer, result within 4 h', '(age-adjusted threshold over 50)'], 'b1', 'f-s')
+    b += arrow(420, 196, 302, 196)
+    b += T(361, 188, 'positive', 'f-s')
+    b += arrow(550, 216, 550, 244)
+    b += T(590, 234, 'negative', 'f-s')
+    b += box(420, 244, 260, 44, ['Stop; look for another cause'], 'ok', 'f-s')
+    b += arrow(170, 216, 170, 244)
+    b += T(214, 234, 'PE confirmed', 'f-s')
+    b += box(20, 244, 300, 44, ['Apixaban or rivaroxaban, 3 months or more'], 'ok', 'f-s')
+    b += arrow(170, 288, 170, 312)
+    b += box(20, 312, 330, 56, ['Haemodynamic instability: UFH infusion', 'and consider systemic thrombolysis'], 'warn', 'f-s')
+    b += box(370, 312, 330, 56, ['Stable, even with RV dysfunction:', 'do not offer thrombolysis'], 'b1', 'f-s')
+    return svg(380, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 
@@ -22225,3 +22550,486 @@ def k3_vo2():
     b += T(sx(12) - 6, 136, 'Course pack high risk: under 12', 'f-s', 'end')
     b += T(sx(15) + 6, 136, 'NICE good function: over 15', 'f-s', 'start')
     return svg(148, b)
+
+
+# ---- figs_E1.py
+"""Figures for the Emergencies page "Airway emergencies" (em1). Original schematics drawn from the notes."""
+
+
+
+def _em1_num(x, y, n, cls='b1'):
+    return (f'<circle cx="{x}" cy="{y}" r="11" class="f-{cls}"/>'
+            + T(x, y + 5, str(n), 'f-h'))
+
+
+def _em1_steps(x0, y, w, steps, tcls='f-s'):
+    """Numbered rows. steps: (cls, lines). Returns (y_end, svg)."""
+    b = ''
+    for i, (cls, ls) in enumerate(steps, 1):
+        if isinstance(ls, str):
+            ls = [ls]
+        h = 17 * len(ls) + 14
+        b += f'<rect x="{x0}" y="{y}" width="{w}" height="{h}" rx="9" class="f-{cls}"/>'
+        b += _em1_num(x0 + 18, y + h / 2, i, cls)
+        b += T(x0 + 38, y + h / 2 + 5 - (len(ls) - 1) * 8.5, ls, tcls, 'start')
+        y += h + 7
+    return y, b
+
+
+def em1_which():
+    """Which airway emergency is this: setting on the left, algorithm on the right."""
+    b = box(10, 10, 700, 40, 'Airway in trouble: oxygen, senior anaesthetic and surgical help, then ask which setting this is', 'b1', 'f-h')
+    rows = [('warn', ['Being anaesthetised,', 'cannot intubate'], ['DAS 2025 Plans A to D:', 'intubation, supraglottic airway, facemask, front of neck']),
+            ('warn', ['Tracheostomy,', 'in distress'], ['NTSP green: oxygen to face and stoma; inner tube out,', 'suction catheter, cuff down, tube out']),
+            ('warn', ['Laryngectomy,', 'in distress'], ['NTSP red: no route from the mouth; oxygen, ventilation', 'and intubation all through the stoma']),
+            ('b0', ['Tumour or stenosis of', 'the central airway'], ['Temporise (steroids, adrenaline, heliox); rigid bronchoscopy', 'in theatre with a surgeon ready to open the neck']),
+            ('b0', ['Stridor after', 'extubation'], ['Prevent: cuff leak test, steroids at least 4 h before', 'extubation in high-risk patients; reintubate if failing']),
+            ('b0', ['Stridor after', 'tracheal resection'], ['Small uncuffed tube, steroids, fluid restriction; tracheostomy', 'two rings below the anastomosis if that fails'])]
+    y = 64
+    for cls, left, right in rows:
+        b += box(10, y, 190, 48, left, cls, 'f-h')
+        b += arrow(200, y + 24, 222, y + 24)
+        b += f'<rect x="224" y="{y}" width="486" height="48" rx="9" class="f-b0"/>'
+        b += T(236, y + 20, right, 'f-s', 'start')
+        y += 56
+    return svg(y + 2, b)
+
+
+def em1_ntsp():
+    """Tracheostomy (green) against laryngectomy (red) emergency sequences, side by side."""
+    b = T(12, 22, 'Same start: call for help, look, listen and feel, waveform capnography', 'f-h', 'start')
+    b += box(10, 34, 345, 44, ['Tracheostomy: upper airway patent', '(NTSP green)'], 'ok', 'f-h')
+    b += box(365, 34, 345, 44, ['Laryngectomy: no upper airway', '(NTSP red)'], 'warn', 'f-h')
+    left = [('ok', ['High-flow oxygen to the face', 'AND the stoma']),
+            ('b0', ['Remove speaking valve or cap', 'and the inner tube']),
+            ('b0', ['Pass a suction catheter: passes =', 'tube patent, ventilate through it']),
+            ('b0', ['Will not pass: deflate the cuff,', 'reassess']),
+            ('warn', ['Still not improving: remove the', 'tracheostomy tube']),
+            ('b1', ['Oxygenate by mouth with the stoma', 'covered, or by the stoma (paediatric', 'facemask or laryngeal mask)']),
+            ('b1', ['Oral intubation, cuff beyond the', 'stoma; or small tube (6.0 cuffed)', 'into the stoma over a bougie or scope'])]
+    right = [('warn', ['High-flow oxygen and assessment at', 'the STOMA (face too only if unsure', 'whether it is a laryngectomy)']),
+             ('b0', ['Most stomas have no tube. Remove any', 'stoma cover or tube; leave a tracheo-', 'oesophageal speech prosthesis in place']),
+             ('b1', ['Ventilate the stoma: paediatric', 'facemask or laryngeal mask']),
+             ('b1', ['Intubate the stoma with a small', 'tube if needed']),
+             ('warn', ['Face, mouth and oral intubation are', 'useless: no connection to the lungs'])]
+    y1, s1 = _em1_steps(10, 88, 345, left)
+    y2, s2 = _em1_steps(365, 88, 345, right)
+    b += s1 + s2
+    y = max(y1, y2)
+    b += box(10, y + 2, 700, 40, 'Percutaneous stoma under 10 days old: do not re-enter blind, the tract recoils. Not breathing and no pulse: CPR', 'b0', 'f-s')
+    return svg(y + 52, b)
+
+
+def em1_haemoptysis():
+    """Massive haemoptysis: the order of actions and the mortality figures that set the timing of surgery."""
+    b = T(12, 22, 'Massive haemoptysis: control first, operate later', 'f-h', 'start')
+    steps = [('warn', 'Bleeding side down'),
+             ('warn', ['Large single-lumen tube that takes a bronchoscope;', 'blocker or double-lumen tube if bleeding continues']),
+             ('b0', 'Resuscitate; reverse anticoagulant and antiplatelet effect'),
+             ('b0', ['Early flexible bronchoscopy for the side;', 'rigid for suction and clot']),
+             ('b0', ['Temporary: iced saline, topical adrenaline,', 'balloon blockade 24 to 48 h, argon plasma or laser']),
+             ('b0', 'CT when stable, without then with contrast'),
+             ('ok', ['Bronchial artery embolisation without delay:', 'the most effective first treatment']),
+             ('ok', 'Planned resection, usually lobectomy, after control')]
+    y, s = _em1_steps(10, 34, 420, steps)
+    b += s
+    # mortality columns from zero
+    x0, base, top = 470, 310, 120
+    b += T(580, 54, ['Mortality of surgery', 'by timing'], 'f-h')
+    b += line(x0, base, 700, base)
+    for i, (v, lab, cls) in enumerate([(34, ['During', 'bleeding'], 'warn'), (4, ['Planned, after', 'control'], 'ok')]):
+        x = x0 + 30 + i * 105
+        h = (base - top) * v / 34
+        b += f'<rect x="{x}" y="{base - h}" width="64" height="{h}" rx="4" class="f-{cls}"/>'
+        b += T(x + 32, base - h - 8, f'about {v}%' if v == 34 else f'{v}%', 'f-n')
+        b += T(x + 32, base + 18, lab, 'f-s')
+    b += box(450, base + 50, 260, 64, ['Operate during bleeding only for:', 'trauma, pulmonary artery rupture,', 'tracheo-innominate fistula'], 'warn', 'f-s')
+    return svg(max(y, base + 122) + 4, b)
+
+
+def em1_cuffleak():
+    """Steroids after a failed cuff leak test (ATS/CHEST 2017, 3 trials)."""
+    h, b = bars([('Reintubation: steroids', 5.8, 'ok'), ('Reintubation: no steroids', 17.0, 'warn'),
+                 ('Stridor: steroids', 10.8, 'ok'), ('Stridor: no steroids', 31.9, 'warn')],
+                '%', 40, 'Failed cuff leak test: steroids at least 4 h before extubation cut reintubation and stridor by two thirds')
+    b += box(10, h, 340, 46, ['Cuff leak test: sensitivity 0.56,', 'specificity 0.92 for upper airway obstruction'], 'b0', 'f-s')
+    b += box(370, h, 340, 46, ['A passed test misses almost half', 'of those who obstruct'], 'warn', 'f-s')
+    return svg(h + 56, b)
+
+
+def em1_fire():
+    """Airway fire: limits that prevent it and the order of actions if it happens."""
+    b = T(12, 22, 'Prevent', 'f-h', 'start')
+    tl = [('under 30%', ['inspired oxygen', 'for Nd:YAG laser'], 'warn'),
+          ('under 40%', ['FiO2 and end-tidal O2:', 'laser, diathermy, argon'], 'warn'),
+          ('none', ['nitrous oxide;', 'no gauze in the pharynx'], 'b1'),
+          ('over 5 L/min', ['fresh gas flow to bring', 'FiO2 down quickly'], 'b1')]
+    w = (W - 20 - 3 * 12) / 4
+    for i, (big, small, cls) in enumerate(tl):
+        x = 10 + i * (w + 12)
+        b += f'<rect x="{x}" y="32" width="{w}" height="92" rx="10" class="f-{cls}"/>'
+        b += T(x + w / 2, 66, big, 'f-big')
+        b += T(x + w / 2, 90, small, 'f-s')
+    b += T(12, 150, 'If it ignites: extinguish', 'f-h', 'start') + T(372, 150, 'Once it is out', 'f-h', 'start')
+    left = [('warn', 'Call for help; tell the team'),
+            ('warn', 'Stop the laser or diathermy'),
+            ('warn', 'Stop ventilation and fresh gas flow'),
+            ('warn', 'Remove the tracheal tube if it is alight'),
+            ('warn', 'Remove flammable material from the airway'),
+            ('warn', 'Flood the airway with 0.9% saline')]
+    right = [('ok', 'Re-establish ventilation'),
+             ('ok', 'Minimise oxygen; no nitrous oxide'),
+             ('ok', 'Check the airway for damage and debris'),
+             ('ok', 'Consider bronchoscopy'),
+             ('ok', 'Re-intubate'),
+             ('b0', ['Plan ongoing care; keep the devices', 'and report'])]
+    y1, s1 = _em1_steps(10, 160, 345, left)
+    y2, s2 = _em1_steps(365, 160, 345, right)
+    b += s1 + s2
+    return svg(max(y1, y2) + 4, b)
+
+
+def em1_tear():
+    """Post-intubation tracheal laceration: Cardillo levels as a ladder of depth, with treatment."""
+    b = T(12, 22, 'Tear after intubation: depth, not length, decides (Cardillo 2022)', 'f-h', 'start')
+    rows = [('I', 'ok', ['Mucosa or submucosa only;', 'no emphysema'], ['Conservative:', 'bronchoscopic fibrin sealant']),
+            ('II', 'ok', ['Full thickness with subcutaneous or', 'mediastinal emphysema; oesophagus intact'], ['Conservative:', 'bronchoscopic fibrin sealant']),
+            ('IIIA', 'b1', ['Full thickness with oesophagus or soft', 'tissue herniating into the lumen'], ['Conservative only if breathing is adequate,', 'in an expert unit; surgery if unstable']),
+            ('IIIB', 'warn', ['Full thickness with oesophageal', 'injury or mediastinitis'], ['Emergency surgery']),
+            ('IV', 'warn', ['Loss of substance or', 'fractured rings'], ['Emergency surgery: resection', 'and anastomosis'])]
+    y = 36
+    for i, (lv, cls, what, tx) in enumerate(rows):
+        ind = i * 14
+        b += f'<rect x="{10 + ind}" y="{y}" width="{70}" height="50" rx="9" class="f-{cls}"/>' + T(45 + ind, y + 30, lv, 'f-h')
+        b += f'<rect x="{88 + ind}" y="{y}" width="{300 - ind}" height="50" rx="9" class="f-b0"/>' + T(98 + ind, y + 21, what, 'f-s', 'start')
+        b += arrow(388, y + 25, 404, y + 25)
+        b += f'<rect x="406" y="{y}" width="304" height="50" rx="9" class="f-{cls}"/>' + T(416, y + (21 if len(tx) > 1 else 30), tx, 'f-s', 'start')
+        y += 58
+    b += T(34, y + 12, 'deeper', 'f-s', 'start')
+    b += box(10, y + 24, 700, 44, ['Series of 62: 55 conservative, 7 operated (6 level IIIB, 1 level IV); no deaths in hospital or at 30 days.',
+                                   'Keep spontaneous breathing if possible, suppress cough, antibiotics; bronchoscopy within 48 h and CT'], 'b0', 'f-s')
+    return svg(y + 78, b)
+
+
+# ---- figs_E2.py
+
+
+
+def _em2_num(x, y, n, cls='b1'):
+    return f'<circle cx="{x}" cy="{y}" r="11" class="f-{cls}"/>' + T(x, y + 5, str(n), 'f-n')
+
+
+def em2_drain_problems():
+    """Chest drain troubleshooting: stopped swinging, fallen out, clamping (BTS 2010, BTS 2023 statement)."""
+    b = T(12, 22, 'The chest drain that stops working: three bedside problems', 'f-h', 'start')
+    cols = [
+        (10, 'Stopped swinging', 'b1',
+         ['Usually blockage', 'Look along the whole tube', 'and tubing for kinks', 'Flush with saline',
+          '(small drains: 30 mL', 'every 6 to 8 hours)'],
+         ['Still not working: film or CT;', 'new drain at a NEW site.', 'After surgery a quiet drain', 'does not exclude retained blood']),
+        (250, 'Fallen out or pulled back', 'warn',
+         ['Never push it back in', '(infection)', 'Never re-site through', 'the old hole', 'Too far in and painful:', 'withdraw a little'],
+         ['Working, all side holes inside:', 'leave it, whatever the film', 'shows. Holding suture on', 'every drain']),
+        (490, 'Clamping', 'warn',
+         ['Never clamp a', 'bubbling drain: tension', 'Effusion: clamp at once', 'for repeated cough or', 'chest pain; no more than', '1.5 L in the first hour'],
+         ['Clamp trial before removal', 'is not routine (leak shown in', '2 of 214). Pneumonectomy', 'drain: no suction']),
+    ]
+    for x, head, cls, do, foot in cols:
+        b += box(x, 36, 220, 36, head, cls, 'f-h')
+        b += arrow(x + 110, 72, x + 110, 88)
+        b += box(x, 90, 220, 122, do, 'b0')
+        b += arrow(x + 110, 212, x + 110, 228)
+        b += box(x, 230, 220, 88, foot, 'b1', 'f-s')
+    b += box(10, 332, 700, 44, ['Persistent large leak with a lung that will not expand: check the system, then think of bronchial',
+                                'injury and bronchoscope. A blocked drain with low output does not exclude massive retained bleeding'], 'warn', 'f-s')
+    return svg(386, b)
+
+
+def em2_surgical_emphysema():
+    """Surgical emphysema after thoracic surgery or a drain: stepwise pathway (Lodhia and Tenconi 2021; BTS 2023)."""
+    b = T(12, 22, 'Surgical emphysema: is the lung up, and is it spreading?', 'f-h', 'start')
+    b += box(170, 36, 380, 54, ['Airway, breathing, circulation first: distress, hypoxia or', 'instability means immediate return to theatre'], 'warn')
+    b += arrow(360, 90, 360, 106)
+    b += box(170, 108, 380, 54, ['Film or CT: lung expanded? Drain: swinging or', 'bubbling, no kink, all holes inside the pleura?'], 'b1')
+    b += arrow(250, 162, 180, 186) + T(196, 178, 'Lung up', 'f-h', 'end')
+    b += arrow(470, 162, 540, 186) + T(526, 178, 'Lung not up', 'f-h', 'start')
+    # left branch
+    b += box(10, 188, 340, 40, 'Stable: manage conservatively', 'ok')
+    b += arrow(180, 228, 180, 244)
+    b += box(10, 246, 340, 92, ['Spreading: 2 cm infraclavicular incision', 'under local anaesthetic (open or', 'negative-pressure dressing), or a tunnelled',
+                                'subcutaneous drain on water seal'], 'b0')
+    # right branch
+    b += box(370, 188, 340, 74, ['Fix the drain: reposition or add a drain', '(20F or larger for a big leak; no 3-way tap);', 'check wound and drain site for escaping air'], 'b0')
+    b += arrow(540, 262, 540, 278)
+    b += box(370, 280, 340, 58, ['Low suction, about -20 cmH2O (-2 kPa);', 'bronchoscopy if fistula or airway injury possible'], 'b0')
+    b += arrow(180, 338, 300, 362) + arrow(540, 338, 420, 362)
+    b += box(150, 364, 420, 56, ['No better or worse at 24 to 48 hours, or suspected fistula:', 'VATS re-exploration (about 1% need it)'], 'warn')
+    return svg(430, b)
+
+
+def em2_pa_bleed():
+    """Pulmonary artery bleeding at VATS: the sequence (Thoracic 9; Thoracic course tab)."""
+    b = T(12, 22, 'Pulmonary artery bleeding at VATS: press, tell, control, repair', 'f-h', 'start')
+    steps = [('Press', ['Sponge stick or the lung', 'itself; wait several', 'minutes. It is a low-', 'pressure vessel'], 'warn'),
+             ('Tell', ['Anaesthetist and scrub', 'team; blood, a second', 'sucker, vascular clamps;', 'senior help'], 'b1'),
+             ('Control', ['Proximal control, opening', 'the pericardium if', 'needed; then distal', 'control'], 'b1'),
+             ('Repair', ['5-0 polypropylene', '(course tab: 4-0 or 5-0),', 'or divide and oversew'], 'ok')]
+    for i, (h, lines_, cls) in enumerate(steps):
+        x = 10 + i * 178
+        b += f'<rect x="{x}" y="40" width="166" height="130" rx="9" class="f-{cls}"/>'
+        b += _em2_num(x + 22, 62, i + 1, 'b0') + T(x + 42, 67, h, 'f-h', 'start')
+        b += T(x + 83, 96, lines_, 'f-s')
+        if i < 3:
+            b += arrow(x + 167, 105, x + 177, 105)
+    b += box(10, 186, 344, 62, ['Do not clamp blindly, and do not grab', 'with clips or energy'], 'warn', 'f-s')
+    b += box(366, 186, 344, 62, ['Convert without delay if control is not certain.', 'Conversion for bleeding is not a complication;', 'delay is. Expected conversion rate 5 to 10%'], 'b0', 'f-s')
+    b += T(360, 270, 'Before every VATS hilar dissection: sponge stick on the table; conversion incision and blood agreed at the brief', 'f-s')
+    return svg(282, b)
+
+
+def em2_postop_timeline():
+    """When emergencies present after lung resection: day ranges stated in the notes."""
+    b = T(12, 22, 'After lung resection: when each emergency presents (days after surgery)', 'f-h', 'start')
+    x0, x1 = 250, 690
+    days = [0, 1, 3, 7, 14, 28]
+
+    def X(d):
+        # piecewise-linear axis through the tick days
+        pos = [x0 + i * (x1 - x0) / (len(days) - 1) for i in range(len(days))]
+        for i in range(len(days) - 1):
+            if d <= days[i + 1]:
+                return pos[i] + (pos[i + 1] - pos[i]) * (d - days[i]) / (days[i + 1] - days[i])
+        return x1
+
+    y = 44
+    for d in days:
+        b += line(X(d), y, X(d), y + 252, 'f-grid') + T(X(d), y - 6, str(d), 'f-n')
+    rows = [('Bleeding (re-exploration)', 0, 1, 'warn', 'median 17 h; 77% within 24 h'),
+            ('Cardiac herniation', 0, 3, 'warn', 'within 72 h'),
+            ('Post-pneumonectomy oedema', 0, 3, 'warn', 'within 72 h'),
+            ('Lobar torsion', 0, 21, 'b1', 'median day 4 (day 0 to 3 weeks)'),
+            ('Lung injury, secondary', 3, 12, 'b1', 'days 3 to 12'),
+            ('Early bronchopleural fistula', 0, 14, 'b1', 'under 2 weeks; typically days 8 to 12'),
+            ('Bronchovascular fistula', 7, 28, 'b0', 'mean 4 weeks; 80% within 8')]
+    yy = y + 8
+    for lab, a, c, cls, note in rows:
+        b += T(x0 - 10, yy + 12, lab, '', 'end')
+        b += f'<rect x="{X(a)}" y="{yy}" width="{max(8, X(c) - X(a))}" height="16" rx="4" class="f-{cls}"/>'
+        b += T(X(a) + 2, yy + 30, note, 'f-s', 'start')
+        yy += 35
+    b += T(360, 314, 'Axis not to scale (ticks at days 0, 1, 3, 7, 14, 28). Bars show the ranges quoted in the notes, not frequency', 'f-s')
+    return svg(326, b)
+
+
+def em2_bleed_rates():
+    """Drain bleeding rates quoted as triggers for theatre: trauma against after lung resection."""
+    h, b = bars([('Trauma, TSRA ch. 115 (2 to 4 h)', 250, 'warn'),
+                 ('Trauma, TSRA ch. 114 (2 to 4 h)', 200, 'warn'),
+                 ('After resection, Xu 2023 (3 h)', 200, 'b1'),
+                 ('Hasumi 2024, citing a textbook (2 h)', 100, 'b1')],
+                ' mL/h', 300, 'Hourly drain loss quoted as a trigger for theatre: lower after lung resection', lab_w=270)
+    b += T(12, h + 8, 'Shock, a falling haemoglobin or a haematoma on the film send the patient back whatever the drain shows;', 'f-s', 'start')
+    b += T(12, h + 25, 'in Hasumi the haematoma found exceeded the drained volume in 46%', 'f-s', 'start')
+    return svg(h + 38, b)
+
+
+def em2_oes_leak():
+    """After oesophagectomy: leak against conduit necrosis, ECCG grades by the treatment needed."""
+    b = T(12, 22, 'After oesophagectomy: leak or dead conduit? Endoscopy decides', 'f-h', 'start')
+    b += box(160, 36, 400, 54, ['New sepsis, tachycardia or AF, turbid or bilious drain:', 'CT with oral contrast, then endoscopy for viability'], 'b1')
+    b += arrow(260, 90, 180, 112) + arrow(460, 90, 540, 112)
+    b += box(10, 114, 340, 34, 'Anastomotic leak (ECCG)', 'b0', 'f-h')
+    b += box(370, 114, 340, 34, 'Conduit necrosis (ECCG)', 'warn', 'f-h')
+    left = [('I', ['Local defect: no change, or medical', 'treatment or diet only'], 'ok'),
+            ('II', ['Radiological drain, stent, or bedside', 'opening and packing of the wound'], 'b1'),
+            ('III', ['Surgical therapy'], 'warn')]
+    right = [('I', ['Focal, seen at endoscopy: monitoring', 'or non-surgical therapy'], 'ok'),
+             ('II', ['Focal, no free leak: surgery', 'without diversion'], 'b1'),
+             ('III', ['Extensive: resect the conduit', 'and divert'], 'warn')]
+    for x, col in ((10, left), (370, right)):
+        y = 158
+        for g, lines_, cls in col:
+            b += f'<rect x="{x}" y="{y}" width="340" height="50" rx="9" class="f-{cls}"/>'
+            b += T(x + 26, y + 30, g, 'f-n')
+            b += T(x + 190, y + 30 - (len(lines_) - 1) * 8.5, lines_, 'f-s')
+            y += 58
+    b += box(10, 340, 700, 44, ['Take-down: cervical oesophagostomy and feeding access; reconstruct at 3 to 6 months.',
+                                'A stent that bridges the hole is not source control if the patient stays septic'], 'b1', 'f-s')
+    return svg(394, b)
+
+
+# ---- figs_E3.py
+
+
+
+def _em3_step(x, y, w, h, n, lines, cls='b0'):
+    """Numbered step box: number on the left, text left-aligned."""
+    out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" class="f-{cls}"/>'
+    out += f'<circle cx="{x + 20}" cy="{y + h / 2}" r="12" class="f-b1"/>' + T(x + 20, y + h / 2 + 5, str(n), 'f-n')
+    if isinstance(lines, str):
+        lines = [lines]
+    ty = y + h / 2 - (len(lines) - 1) * 8.5 + 4
+    out += T(x + 42, ty, lines, 'f-s', 'start')
+    return out
+
+
+def em3_resternotomy():
+    """Emergency resternotomy in the ICU: five-instrument set and the order of steps (STS 2017)."""
+    b = T(12, 22, 'Emergency resternotomy: five instruments, seven steps, chest open within 5 minutes', 'f-h', 'start')
+    # sternum schematic (arrangement schematic)
+    b += '<rect x="56" y="48" width="84" height="268" rx="30" class="f-b0"/>'
+    b += line(98, 40, 98, 326, 'f-cut')
+    for i in range(6):
+        y = 84 + i * 40
+        b += line(66, y, 130, y, 'f-l')
+        b += f'<circle cx="98" cy="{y}" r="4" class="f-b1"/>'
+    b += T(98, 346, 'Skin and sutures: knife', 'f-s')
+    b += T(98, 363, 'down to the wires', 'f-s')
+    b += arrow(170, 124, 136, 124) + T(174, 112, 'Cut every wire;', 'f-s', 'start') + T(174, 129, 'pull each out', 'f-s', 'start')
+    b += T(12, 62, 'Midline', 'f-s', 'start')
+    # steps
+    seq = [(['Arrest called: two or three staff gown and glove at once', '(closed sleeve, no hand-wash); massage continues'], 'warn'),
+           (['Dressing off; all-in-one drape; sterile massage', 'resumes within 10 seconds'], 'b0'),
+           (['Stop massage: scalpel through skin and all sutures', 'down to the sternal wires'], 'b0'),
+           (['Cut all wires and pull them out with the heavy needle', 'holder (tamponade may be relieved here)'], 'b0'),
+           (['Suction blood and clot'], 'b0'),
+           (['Retractor in and open. Output back: wait for', 'expert help'], 'ok'),
+           (['No output: find the grafts, then two-handed internal', 'massage 100 to 120/min, systolic over 60; internal shock'], 'warn')]
+    y = 36
+    for i, (lab, cls) in enumerate(seq):
+        b += _em3_step(286, y, 424, 40, i + 1, lab, cls)
+        if i < len(seq) - 1:
+            b += arrow(306, y + 40, 306, y + 47)
+        y += 47
+    b += box(10, 378, 340, 62, ['The small set (the only five that matter):', 'scalpel · wire cutter · heavy needle holder', 'single-piece sternal retractor · sucker'], 'b1', 'f-s')
+    b += box(360, 378, 350, 62, ['Massage: flat palms, right hand behind from the apex.', 'Never lift the apex after mitral surgery; one hand', 'can rupture the right ventricle; mind the LIMA'], 'warn', 'f-s')
+    return svg(450, b)
+
+
+def em3_reexplore():
+    """Drain-loss thresholds for re-exploration after cardiac surgery, by source (bars from zero)."""
+    b = T(12, 22, 'Re-exploration for bleeding: the hourly figures differ by source', 'f-h', 'start')
+    groups = [('TSRA Review ch. 118', [('First hour', 500, 'warn'), ('Each hour for 2 hours', 400, 'warn'),
+                                       ('Each hour for 3 hours', 300, 'warn')], 'Also: 1 litre in the first 4 hours'),
+              ('Cardiac 12 chapter (Adreak)', [('First hour', (700, 1000), 'warn'), ('Each hour for 2 hours', 400, 'b1'),
+                                               ('Each hour for 3 to 4 hours', 300, 'b1'), ('Each hour for 4 to 5 hours', 200, 'b1')], None),
+              ('TSRA Primer', [('Generally, per hour', 200, 'ok')], 'Trend and the look of the blood matter more than one reading')]
+    y = 34
+    for head, items, note in groups:
+        b += T(12, y + 12, head, 'f-n', 'start')
+        h, body = bars(items, ' mL/h', 1000, None, 230)
+        b += f'<g transform="translate(0 {y + 4})">{body}</g>'
+        y += h + 2
+        if note:
+            b += T(230, y + 6, note, 'f-s', 'start')
+            y += 22
+        y += 6
+    b += box(10, y + 4, 700, 46, ['Instability or tamponade: re-explore whatever the volume (I B). Early beats delayed (IIa B);',
+                                 'within 4 hours may improve outcome. Over half of bleeding is surgically correctable'], 'warn', 'f-s')
+    return svg(y + 60, b)
+
+
+def em3_typea_hour():
+    """Acute type A dissection: the first hour in order, with the targets by guideline."""
+    b = T(12, 22, 'Acute type A dissection: the first hour', 'f-h', 'start')
+    seq = [(['Suspect: abrupt chest or back pain, pulse deficit, new AR, neurology.', 'ADD-RS 2 or more: straight to CT'], 'warn'),
+           (['Arterial line, monitored bed, opiate analgesia, crossmatch'], 'b0'),
+           (['Rate first: IV labetalol or esmolol. Vasodilator only after', 'rate control'], 'b0'),
+           (['ECG-gated CT, neck to pelvis; focused TTE (TOE if unstable)'], 'b0'),
+           (['Read the scan for: entry tear, extent, effusion, AR,', 'coronary, cerebral, visceral and limb malperfusion'], 'b0'),
+           (['Call the aortic surgeon; transfer if no cardiac surgery on site'], 'b1'),
+           (['Emergency surgery (I B)'], 'ok')]
+    y = 36
+    for i, (lab, cls) in enumerate(seq):
+        b += _em3_step(10, y, 440, 40, i + 1, lab, cls)
+        if i < len(seq) - 1:
+            b += arrow(30, y + 40, 30, y + 47)
+        y += 47
+    b += T(588, 48, 'Targets', 'f-n')
+    tg = [('ESC 2024', 'SBP under 120; HR 60 or less'),
+          ('EACTS/STS 2024', 'SBP 100 to 120; HR 60 to 80'),
+          ('AATS 2021', 'SBP 100 to 120; HR under 60'),
+          ('TSRA ch. 75', 'SBP under 110')]
+    ty = 58
+    for g, v in tg:
+        b += box(466, ty, 244, 42, [g, v], 'b1', 'f-s')
+        ty += 48
+    b += box(466, ty + 4, 244, 110, ['Do not: thrombolyse or load', 'antiplatelets before imaging;', 'drain the pericardium unless', 'arresting; give pressors unless', 'organ perfusion is failing'], 'warn', 'f-s')
+    b += box(10, y + 6, 700, 30, ['Hypotension = rupture, tamponade or mesenteric malperfusion until proved otherwise; fluid to systolic 90'], 'warn', 'f-s')
+    return svg(y + 46, b)
+
+
+def em3_pacing_failure():
+    """Temporary epicardial pacing stops working: spikes or no spikes (Gillham and Barr 2023; STS 2017)."""
+    b = T(12, 22, 'Epicardial pacing fails: are there pacing spikes?', 'f-h', 'start')
+    b += box(210, 34, 300, 36, 'Bradycardia or pause in a paced patient', 'b1', 'f-h')
+    b += arrow(300, 70, 180, 94) + arrow(420, 70, 540, 94)
+    b += box(10, 96, 340, 34, 'No spikes: failure to pace', 'warn', 'f-h')
+    b += box(370, 96, 340, 34, 'Spikes, no capture: failure to capture', 'warn', 'f-h')
+    b += arrow(180, 130, 180, 144) + arrow(540, 130, 540, 144)
+    b += box(10, 146, 340, 122, ['Causes: wire migration, bad connection,', 'oversensing', 'Wires at the skin; wire to cable; cable to box;', 'replace the cable. Box on? Battery? Mode?',
+                                 'Oversensing: raise the sensitivity value (mV),', 'warm and treat shivering'], 'b0', 'f-s')
+    b += box(370, 146, 340, 122, ['Causes: wire migration, bad connection,', 'output set too low', 'Check wires and connections; recheck the', 'capture threshold; raise the output',
+                                  'Echo for an effusion. Atrial pacing: has', 'atrial fibrillation started?'], 'b0', 'f-s')
+    b += arrow(180, 268, 300, 290) + arrow(540, 268, 420, 290)
+    b += box(110, 292, 500, 52, ['Haemodynamic compromise: transcutaneous pacing now;', 'then a temporary transvenous wire or new epicardial wires'], 'warn', 'f-s')
+    b += box(10, 356, 226, 76, ['Capture threshold', 'under 5 mA: accept', '5 to 10 mA: tell the surgeon', 'over 10 mA: unacceptable'], 'b1', 'f-s')
+    b += box(247, 356, 226, 76, ['Arrest with wires in:', 'DDD 80 to 100, maximum', 'outputs or emergency button;', 'pause pacing to exclude VF'], 'ok', 'f-s')
+    b += box(484, 356, 226, 76, ['Undersensing can pace on', 'the T wave: VT or VF.', 'Pause the box, defibrillate,', 'recheck sensing'], 'warn', 'f-s')
+    return svg(442, b)
+
+
+def em3_mech_complications():
+    """Post-infarct mechanical complications: three sites on one ventricle (arrangement schematic)."""
+    b = T(12, 22, 'After an infarct: three ruptures, three different bridges', 'f-h', 'start')
+    # pericardium (dashed) and ventricles, long-axis schematic
+    b += '<path d="M236 70 C190 150 214 300 360 356 C506 300 530 150 484 70" class="f-dash"/>'
+    b += '<path d="M252 76 C214 150 236 284 360 334 C484 284 506 150 468 76 Z" class="f-b0"/>'
+    # LV cavity (viewer's right) and RV cavity (viewer's left)
+    b += '<path d="M372 86 C372 170 372 250 384 296 C452 262 476 160 450 86 Z" class="f-b1"/>'
+    b += '<path d="M270 86 C246 160 262 246 330 292 C340 240 344 160 344 86 Z" class="f-b1"/>'
+    b += T(300, 120, 'RV', 'f-n') + T(418, 120, 'LV', 'f-n')
+    # septal defect
+    b += line(344, 196, 372, 196, 'f-cut') + line(344, 218, 372, 218, 'f-cut')
+    b += arrow(394, 207, 322, 207)
+    # free wall tear
+    b += '<path d="M464 196 L492 204" class="f-cut"/>'
+    b += arrow(462, 198, 506, 210)
+    # papillary muscle with ruptured head
+    b += '<path d="M430 268 L420 232 L438 236 Z" class="f-warn"/>'
+    b += '<path d="M424 222 C420 190 410 150 400 96" class="f-dash"/>'
+    b += line(404, 88, 440, 88, 'f-l')
+    # callouts
+    b += arrow(226, 180, 340, 194)
+    b += box(10, 150, 216, 130, ['Septal rupture', 'New murmur; over 80% in shock', 'Lower SVR; balloon pump', 'VA-ECLS before closure (I B)', 'Flow pump alone IIb C;', 'large defect III C'], 'b1', 'f-s')
+    b += arrow(540, 150, 506, 204)
+    b += box(528, 40, 182, 148, ['Free-wall rupture', 'Most within 24 to 48 h', 'Tamponade: echo, then', 'theatre', 'No microaxial pump', 'VA-ECLS must not', 'delay surgery'], 'warn', 'f-s')
+    b += arrow(540, 262, 440, 250)
+    b += box(528, 204, 182, 148, ['Papillary muscle', 'About 80% in 5 to 7 days', 'Posteromedial in 77%', 'Murmur may be soft', 'Balloon pump first;', 'complete rupture:', 'theatre now'], 'b1', 'f-s')
+    b += T(120, 302, 'Left-to-right shunt', 'f-s')
+    b += box(10, 368, 700, 46, ['All three: emergency echo for sudden hypotension, new murmur or pulmonary oedema after an infarct;',
+                               'surgery is the treatment of choice; Heart Team and Shock Team; graft at the repair if needed'], 'ok', 'f-s')
+    return svg(424, b)
+
+
+def em3_ecmo_crises():
+    """Peripheral VA-ECMO: where each emergency arises around the circuit (arrangement schematic)."""
+    b = T(12, 22, 'VA-ECMO: where each emergency arises, and the first move', 'f-h', 'start')
+    # circuit loop
+    b += box(40, 170, 150, 70, ['Patient', '(femoral vein and artery)'], 'b1', 'f-s')
+    b += box(300, 110, 120, 44, 'Pump', 'b0', 'f-h')
+    b += box(530, 170, 150, 70, ['Oxygenator', '(membrane lung)'], 'b0', 'f-s')
+    b += '<path d="M115 170 L115 132 L298 132" class="f-l" marker-end="url(#ah)"/>'
+    b += '<path d="M420 132 L605 132 L605 168" class="f-l" marker-end="url(#ah)"/>'
+    b += '<path d="M605 240 L605 304 L115 304 L115 242" class="f-l" marker-end="url(#ah)"/>'
+    b += T(208, 124, 'Drainage (venous)', 'f-s') + T(360, 322, 'Return (arterial)', 'f-s')
+    # callouts
+    b += box(10, 36, 210, 62, ['Air in the drainage limb:', 'stop pump, clamp near', 'the patient, support'], 'warn', 'f-s')
+    b += box(440, 36, 270, 62, ['Pump stops: battery, then hand crank', '(Rotaflow, Cardiohelp). No crank:', 'clamp the cannulae (reverse flow)'], 'warn', 'f-s')
+    b += box(205, 166, 310, 58, ['Line chatter with low flow = hypovolaemia:', '250 mL albumin, lower the speed; check for bleeding'], 'b0', 'f-s')
+    b += box(205, 232, 310, 58, ['Rising pre-membrane pressure = clotting:', 'change the oxygenator or the circuit'], 'b0', 'f-s')
+    b += box(10, 336, 226, 96, ['Cannula out: clamp both', 'lines near the patient,', 'direct pressure, re-insert;', 'full ventilator and drugs'], 'warn', 'f-s')
+    b += box(247, 336, 226, 96, ['Blue head, pink legs:', 'right radial gas; improve', 'the lungs, add a venous', 'cannula or convert to V-AV'], 'b1', 'f-s')
+    b += box(484, 336, 226, 96, ['LV distension (PA diastolic', 'over 25): unload. Cold leg:', 'distal perfusion cannula', '(within 4 hours)'], 'b1', 'f-s')
+    b += arrow(60, 336, 60, 242)
+    return svg(442, b)

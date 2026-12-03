@@ -261,7 +261,7 @@ Six adult statuses: 1, VA-ECMO, non-dischargeable surgical biventricular support
 
 ## Primary graft dysfunction after heart transplantation: the ISHLT 2014 definition
 
-Added 21 November 2026 from Kobashigawa J, Zuckermann A, Macdonald P, et al. Report from a consensus conference on primary graft dysfunction after cardiac transplantation. J Heart Lung Transplant 2014;33:327-340, doi:10.1016/j.healun.2014.02.027, abstract only; grading criteria read from the full text of Singh SSA, Dalzell JR, Berry C, Al-Attar N, Heart Fail Rev 2019;24:805-820, doi:10.1007/s10741-019-09794-1 (PMC full text), and Appendix 2 of the International EXPAND Heart Trial protocol (NCT02323321), which restates the criteria and gives the inotrope score.
+Added 21 November 2026 from Kobashigawa J, Zuckermann A, Macdonald P, et al. Report from a consensus conference on primary graft dysfunction after cardiac transplantation. J Heart Lung Transplant 2014;33:327-340, doi:10.1016/j.healun.2014.02.027, abstract only (3 December 2026: sought again; the journal and ISHLT-hosted PDF still could not be opened; survey figures and the RADIAL score from a secondary summary are in the section added 3 December); grading criteria read from the full text of Singh SSA, Dalzell JR, Berry C, Al-Attar N, Heart Fail Rev 2019;24:805-820, doi:10.1007/s10741-019-09794-1 (PMC full text), and Appendix 2 of the International EXPAND Heart Trial protocol (NCT02323321), which restates the criteria and gives the inotrope score.
 
 ### Definition
 - Consensus of 71 clinicians from 42 centres. Graft dysfunction is **primary** or **secondary**; secondary has a discernible cause (**hyperacute rejection, pulmonary hypertension, a surgical complication**).
@@ -624,7 +624,7 @@ Cardiac arrest rows (Recommendation Table 8): primary PCI after resuscitated arr
 
 ## SCAI cardiogenic shock stages A to E: 2019 classification and 2022 update
 
-Added 21 November 2026 from (1) Baran DA, Grines CL, Bailey S, et al. SCAI clinical expert consensus statement on the classification of cardiogenic shock. Catheter Cardiovasc Interv 2019;94(1):29-37 (endorsed by ACC, AHA, SCCM and STS). Full text not accessible: read from the abstract (Henry Ford Health repository) and the ACC "Ten points to remember" summary. (2) Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK stage classification expert consensus update: a review and incorporation of validation studies. J Soc Cardiovasc Angiogr Interv 2022;1(1):100008, published at the same time in J Am Coll Cardiol (endorsed by ACC, ACEP, AHA, ESC Association for Acute CardioVascular Care, SCCM, ISHLT and STS). Full text not accessible (PubMed Central and the journal blocked the fetch). The stage criteria below come from the Guideline Central summary of this document; the changes from 2019 come from the SCAI document page, the AHA press release and the accompanying editorial (Nathan S, O'Neill WW. The changing landscape of cardiogenic shock. JSCAI 2022;1(1):100012, read in full on PubMed Central). (3) Jentzer JC, van Diepen S, Barsness GW, et al. Cardiogenic shock classification to predict mortality in the cardiac intensive care unit. J Am Coll Cardiol 2019 (29 October); abstract only. (25 November 2026: the 2019 and 2022 full texts were sought again and still could not be opened; the publisher, PubMed Central and repository copies refused access, so the markers stand. A further SCAI SHOCK update was published in JSCAI in 2026; the SCAI Shock Resource Center page says only that it emphasises hypoperfusion over hypotension alone and serial reassessment of the trajectory. It was not read.)
+Added 21 November 2026 from (1) Baran DA, Grines CL, Bailey S, et al. SCAI clinical expert consensus statement on the classification of cardiogenic shock. Catheter Cardiovasc Interv 2019;94(1):29-37 (endorsed by ACC, AHA, SCCM and STS). Full text not accessible: read from the abstract (Henry Ford Health repository) and the ACC "Ten points to remember" summary. (2) Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK stage classification expert consensus update: a review and incorporation of validation studies. J Soc Cardiovasc Angiogr Interv 2022;1(1):100008, published at the same time in J Am Coll Cardiol (endorsed by ACC, ACEP, AHA, ESC Association for Acute CardioVascular Care, SCCM, ISHLT and STS). Full text not accessible (PubMed Central and the journal blocked the fetch). The stage criteria below come from the Guideline Central summary of this document; the changes from 2019 come from the SCAI document page, the AHA press release and the accompanying editorial (Nathan S, O'Neill WW. The changing landscape of cardiogenic shock. JSCAI 2022;1(1):100012, read in full on PubMed Central). (3) Jentzer JC, van Diepen S, Barsness GW, et al. Cardiogenic shock classification to predict mortality in the cardiac intensive care unit. J Am Coll Cardiol 2019 (29 October); abstract only. (25 November 2026: the 2019 and 2022 full texts were sought again and still could not be opened; the publisher, PubMed Central and repository copies refused access, so the markers stand. A further SCAI SHOCK update was published in JSCAI in 2026; the SCAI Shock Resource Center page says only that it emphasises hypoperfusion over hypotension alone and serial reassessment of the trajectory. It was not read.) (Checked 3 December 2026: the 2022 update has now been read in full from the open-access JSCAI text; it confirms the stage table and the list of changes below, with one refinement: in stage E the acid-base criterion is pH under 7.2 or base deficit over 10. The 2026 update was read from its abstract and public-comment draft. Baran 2019 is still abstract only. See "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update" in this tab.)
 
 The 2025 tMCS guideline earlier in this tab endorses SCAI as the common language but does not define the stages. ECLS-SHOCK (above) enrolled SCAI stages C to E.
 
@@ -637,7 +637,7 @@ The 2025 tMCS guideline earlier in this tab endorses SCAI as the common language
 | B Beginning | Relative hypotension or tachycardia without hypoperfusion | Raised JVP; still warm and perfused; may have crackles | Normal lactate; minimal renal impairment; BNP may be raised | SBP under 90 mmHg, MAP under 60 mmHg or a fall of over 30 mmHg from baseline; HR 100 or more |
 | C Classic | Hypoperfusion needing one intervention (drug or device) beyond fluid | Unwell, confused, cold and clammy or mottled, slow capillary refill, urine under 30 mL/h | Lactate 2 mmol/L or more; creatinine up 1.5 times (or by 0.3 mg/dL) or GFR down over 50%; raised liver enzymes and BNP | Invasive measurement strongly recommended: CI under 2.2 L/min/m², PCWP over 15 mmHg |
 | D Deteriorating | As C but worse despite initial therapy | Hypoperfusion persisting or worsening | Lactate rising and persistently over 2 mmol/L; worsening renal and liver tests | Escalating vasopressor doses, more agents, or MCS added to keep perfusion |
-| E Extremis | Actual or impending circulatory collapse | Usually unconscious; near pulseless; repeated defibrillation | Lactate 8 mmol/L or more; pH under 7.2; base deficit over 10 mEq/L | Profound hypotension despite maximal support; bolus vasopressors needed |
+| E Extremis | Actual or impending circulatory collapse | Usually unconscious; near pulseless; repeated defibrillation | Lactate 8 mmol/L or more; pH under 7.2 or base deficit over 10 mEq/L | Profound hypotension despite maximal support; bolus vasopressors needed |
 
 - The B to C step is hypoperfusion: B is hypotensive or tachycardic but perfusing; C is "cold and wet".
 - 2019 wording for D: initial interventions have not restored perfusion after at least 30 minutes, so more or stronger drugs or MCS are needed. For E: often refractory arrest with ongoing CPR, sometimes ECMO-facilitated CPR.
@@ -2432,3 +2432,273 @@ Didactics, water drills and multispecialty simulation (all I B); transfer to, or
 | Weaning | Qualitative criteria, no numbers | MAP 65 mmHg or more on VIS under 10 (IIb C) |
 
 Both agree on early support before organ failure, an Interdisciplinary or Shock Team, and active LV unloading on VA-ECLS.
+
+## SCAI SHOCK stages: the 2022 update read in full, and the 2026 update
+
+Added 3 December 2026 from (1) Naidu SS, Baran DA, Jentzer JC, et al. SCAI SHOCK stage classification expert consensus update: a review and incorporation of validation studies. J Soc Cardiovasc Angiogr Interv 2022;1(1):100008, doi:10.1016/j.jscai.2021.100008 (also J Am Coll Cardiol 2022;79:933–946). Read in full from the open-access journal HTML (ScienceDirect) through a text-extraction tool: all sections, Tables 1 to 3; the figures (pyramid, mortality-by-stage charts) and supplementary tables were not readable. (2) Baran DA, Naidu SS, Jentzer JC, et al. 2026 SCAI SHOCK classification expert consensus update: refined staging and incorporation of clinical phenotypes and patient populations. J Soc Cardiovasc Angiogr Interv 2026, doi:10.1016/j.jscai.2026.105736 (published November 2026). The journal article could not be opened; read from the published abstract and from the full draft that SCAI posted for public comment (scai.org, June 2026; text and Table 2, figures not readable). The final wording may differ from the draft, so quote the 2026 points as "the 2026 update, as drafted". (3) Baran 2019 (Catheter Cardiovasc Interv 2019;94:29–37): full text still not accessible (Wiley, CORE, SCAI page and repositories tried); abstract only. The 2022 paper restates the 2019 scheme and its shortcomings, which is what is used here.
+
+### What the full 2022 text confirms
+
+The stage table in the section "SCAI cardiogenic shock stages A to E: 2019 classification and 2022 update" (this tab, written from summaries) matches Table 3 of the 2022 paper, with these refinements:
+
+| Point | Full text |
+|---|---|
+| Layout | Each domain (examination, biochemistry, haemodynamics) lists what a stage "typically includes" and what it "may include" |
+| Stage A | Typical: normal JVP, warm, strong pulses, normal mentation, normal lactate, SBP 100 mmHg or more or at baseline. May include (if measured): CI 2.5 or more (if acute), CVP 10 or less, PCWP 15 or less, PA saturation 65% or more |
+| Stage B | Typical: raised JVP, warm, normal lactate; SBP under 90, MAP under 60 or a fall over 30 mmHg; HR 100 or more. May include: crackles, minimal acute renal impairment, raised BNP |
+| Stage C | Typical: volume overload, **lactate 2 mmol/L or more**; invasive haemodynamics "strongly recommended": CI under 2.2, PCWP over 15. Relative hypotension is usual but **not required**. The cold, clammy, mottled picture, urine under 30 mL/h, creatinine rise and liver tests are in the "may include" column |
+| Stage D | Everything in C, and getting worse or not improving: lactate rising and persistently over 2; escalating dose or number of pressors, or an MCS device added. It needs an intervention and time, so **a patient must pass through C to reach D** |
+| Stage E | Typical: usually unconscious, **lactate 8 mmol/L or more**, profound hypotension despite maximal support. May include: near pulselessness, repeated defibrillation, CPR, severe acidosis (**pH under 7.2 or base deficit over 10 mEq/L**), bolus vasopressors. Prospectively, E means cardiovascular collapse or CPR in progress. E can be reached directly from any stage |
+| Arrest modifier | "A" now means arrest with possible anoxic brain injury: **GCS under 9, or not obeying commands**. A single shock for brief VF with normal neurology no longer counts. No CPR duration has been validated as a cut-off |
+| Age | Among the strongest predictors of death, but not added as a modifier: it is continuous with no clear threshold |
+
+Small correction to the cards and notes: the stage E acid-base line is pH under 7.2 **or** base deficit over 10, not both.
+
+### The validation studies (Table 1)
+
+| Study | Population | n | Outcome |
+|---|---|---|---|
+| Schrage 2020 | Shock or large MI, one centre | 1,007 | 30-day survival |
+| Baran 2020 | Shock, prospective, staged in real time by the team | 166 | 30-day survival |
+| Thayer 2020 | Shock, multicentre | 1,414 | In-hospital death |
+| Hanson 2020 (NCSI) | AMI shock | 300 | Survival to discharge |
+| Jentzer 2019 | Unselected cardiac ICU | 10,004 | In-hospital death |
+| Jentzer 2020 | Cardiac ICU survivors | 9,096 | Death after discharge |
+| Lawler 2021 (CCCTN) | Cardiac ICU, ACS or heart failure | 1,991 | In-hospital death |
+| Jentzer 2021 | Shock, one centre | 934 | 30-day survival |
+| Pareek 2020 | Out-of-hospital arrest | 393 | 30-day death |
+
+- Every study showed stepwise rising mortality by stage, in AMI and heart failure shock, with and without arrest, despite different definitions. Only Baran 2020 staged patients prospectively. The mortality figures by stage are in the figures, which could not be read; the Jentzer 2019 figures already in this tab stand.
+- Most studies used lactate 2 mmol/L or more for C, rising lactate or more drugs or devices for D, and lactate 5 to 10, pH 7.2 or less, several devices or CPR for E.
+- Within a stage, risk rises with arrest (non-shockable rhythm worse), older age, SIRS, acute kidney injury, severe acidosis, high right atrial pressure, and a "cardiometabolic" phenotype. A high-risk patient in a low stage can do worse than a low-risk patient in a higher stage.
+- **Change of stage matters more than the first stage**: improving by even one stage is strongly favourable; staying the same or worsening is strongly adverse (Baran 2020, Hanson 2020).
+
+### Other points from the 2022 text
+
+- **Three-axis model**: (1) shock severity, the SCAI stage; (2) phenotype and cause: acute or acute-on-chronic, ischaemic or not, left, right or biventricular, congestion profile; (3) risk modifiers that cannot be changed: age, comorbidity, arrest with coma. Stage is severity, not a mortality calculator.
+- **Hypoperfusion without hypotension carries a higher mortality than hypotension with normal perfusion**. Lactate above 2 means at least stage C; but chronic heart failure can have a low index with a normal lactate, and lactate rises for non-cardiac reasons (gut ischaemia, compartment syndrome).
+- RA to wedge ratio and the PA pulsatility index are advised to pick out RV failure needing right-sided or biventricular support (no thresholds given in this paper).
+- **Hub and spoke**: spoke hospitals with MCS manage most stage C patients and should refer when a patient moves to D, before E.
+- The classification is for acute presentations only. Validation after cardiac surgery, on durable MCS and before hospital was listed as outstanding.
+
+### The 2026 update (as drafted)
+
+!fig f82_scai_2026 | SCAI SHOCK stages with the discriminator at each step and the 2026 reassessment times. Drawn for these notes from Naidu 2022 (Table 3) and the 2026 SCAI update (public-comment draft and published abstract).
+
+| Area | 2026 position |
+|---|---|
+| Principle | Stage is set by **patient data** (examination, biochemistry, haemodynamics), not by how much treatment is being given. Device use alone does not set the stage |
+| Stage A | Must be a clear, actionable risk: large infarct, high-risk PCI, VT ablation, transcatheter valve work in decompensated patients, advanced heart failure (inotrope dependence, more than one admission a year, cardiorenal syndrome, NYHA III to IV) |
+| B against C | Hypoperfusion, not hypotension, is the dividing line. **Normotensive hypoperfusion is stage C** (the Cardiogenic Shock Working Group had placed it in B) |
+| Stage D | Failure of the first support strategy with worsening hypoperfusion. No fixed time; **reassess at 2 to 3 hours for worsening and at 4 to 6 hours for failure to improve**. Kidney and liver tests can lag by 12 to 24 hours or more |
+| Stage E | Actual or impending collapse: lactate 8 or more, pH under 7.2, base deficit over 10, repeated bolus pressors, refractory arrest. **ECLS does not define E**: if perfusion normalises on ECLS the patient is restaged as C |
+| Arrest modifier | The only modifier. Applies at any stage to arrest with uncertain neurological recovery. Not for brief CPR or cardioversion in a patient who is awake, talking and protecting the airway |
+| Drug load | Vasoactive-inotropic score recommended to express drug intensity; a high or rising score predicts death. No stage cut-offs |
+| Lactate | Recheck at 2 to 3 hours; aim to restore organ perfusion within 24 hours of reaching stage C ("door to lactate clearance"). No numerical clearance target |
+| Table criteria | Unchanged from 2022 apart from wording (the draft prints CVP under 10 and PCWP under 15 for stage A, against 10 or less and 15 or less in 2022) |
+
+Phenotypes added in 2026:
+
+- **Post-cardiotomy shock**: incidence 2 to 20%; mortality 50 to 70% in high-risk patients needing ECLS. Causes: poor myocardial protection, long bypass or clamp time, technical problems, ongoing ischaemia, poor reserve. The old definition (cannot come off bypass without ECLS or tMCS, or progressive shock on high-dose drugs) is called too binary. Two single-centre studies applied adapted SCAI stages after cardiac surgery and found they tracked in-hospital death, complications and organ failure. Suggested use: triage, prognosis, and earlier or planned tMCS. No surgery-specific thresholds. The EACTS/STS/AATS 2025 tMCS guideline (this tab) has the diagnostic algorithm.
+- **Mixed shock**: about 20% of cardiac ICU shock. In the SHOCK registry 18% of AMI shock had low SVR, 80% of those culture-negative. SVR under 1,000 to 1,200 dyn·s/cm⁵ supports a vasodilatory component; in vasodilatory shock, output under 6 L/min despite filling suggests a cardiac component. Label as primary (cardiac first) or secondary.
+- **RV-predominant shock**: the main pattern in 5% of the SHOCK registry. Assess both ventricles. Markers listed: cardiac power output 0.75 or less (unit not printed in the draft; watts by convention), CVP over 10, wedge or PA diastolic over 15 mmHg.
+- **Heart failure shock** can sit in stage B for a long time with near-normal lactate and pressure despite a low index; trends matter more than single values. **AMI shock** has little compensation and may worsen after leaving the catheter laboratory.
+- Practice points: start staging before hospital; avoid large fluid boluses unless the patient is volume depleted; low threshold to leave a PA catheter in for serial measurements; shock team review from the emergency department; nurses flag a change of stage.
+
+Viva line: "SCAI stages A to E describe severity at the bedside. The step from B to C is hypoperfusion, lactate 2 or more, whatever the blood pressure. D is worsening despite the first intervention. E is collapse, lactate 8 or more. Re-stage at 2 to 3 and 4 to 6 hours: the trajectory predicts survival better than the first stage. Being on ECMO does not make a patient stage E."
+
+## ISHLT 2022 heart transplant recipient guideline, part 4: neurology, cancer, diabetes and blood pressure, arrhythmia, donor-derived infection and retransplantation (Task Force 3, Topics 2, 4, 6 to 8, 10 and 11)
+
+Added 3 December 2026 from Velleca A, Shullo MA, et al. The International Society for Heart and Lung Transplantation (ISHLT) guidelines for the care of heart transplant recipients. J Heart Lung Transplant 2023;42(5):e1–e141, doi:10.1016/j.healun.2022.10.015. Read from the PDF on the ISHLT website through a text-extraction tool: Task Force 3 Topics 2 to 11 (journal pages to about e87). This completes Task Force 3; parts 1 to 3 of this tab had read Topics 1, 3, 5, 6, 8 and 9. The tables print 2010 and current wording side by side and the extraction mixed columns in places; unclear items are marked. Rows already in part 3 (vasculopathy, kidneys, lipids, anticoagulation) were re-read and agree with it.
+
+### Neurological complications (Topic 2)
+
+| Recommendation | Class, level |
+|---|---|
+| New seizures not due to stroke or a structural lesion: reduce the CNI dose (weighing rejection) and correct low magnesium | I, C |
+| Posterior reversible encephalopathy (PRES): lower blood pressure gradually; reduce or stop the CNI and substitute another agent or the other CNI | I, C |
+| Late encephalopathy: neurology review and imaging | I, C |
+| Seizures persisting after CNI reduction: switch to a PSI (sirolimus or everolimus) | IIb, C |
+| Children: screen for neurodevelopmental delay, especially after congenital heart disease or MCS | I, C |
+
+### Malignancy (Topic 4)
+
+| Recommendation | Class, level |
+|---|---|
+| Screen for breast, colon, prostate and lung cancer as in the general population | I, C |
+| Skin: education and a dermatology examination every year | I, C |
+| PTLD: assess and treat in the transplant centre | I, C |
+| Solid tumours unrelated to the lymphoid system: do not reduce immunosuppression unless a drug must change (for example marrow suppression) | I, C |
+| Keep long-term immunosuppression as low as possible, especially at high cancer risk | IIa, C |
+| Rituximab alone for CD20-positive PTLD that does not respond to reduced immunosuppression | IIa, B |
+
+### Diabetes, blood pressure and other drug effects (Topics 6 and 7)
+
+- Screen periodically with fasting glucose or a glucose tolerance test and HbA1c; treat to current diabetes guidelines; annual eye, foot and vascular checks; use steroid-sparing regimens and lower CNI doses (all I, C).
+- Hypertension: same targets as the general population; calcium channel blockers are used most, ACE inhibitor or ARB preferred with diabetes; wean steroids (I, C).
+- Anaemia with CKD: do not use erythropoiesis-stimulating agents to raise haemoglobin above 11.5 g/dL (I, C).
+- Screen for drug adverse effects at every visit; reduce, substitute or stop the offending agent (I, C).
+
+### Arrhythmia (Topic 8, all new): rows not already in part 3
+
+| Recommendation | Class, level |
+|---|---|
+| Echo for any new atrial or ventricular arrhythmia (with biopsy and angiography, part 3) | I, B |
+| Anticoagulate AF or flutter by CHA₂DS₂-VASc score | I, C |
+| Dual-chamber rather than single-chamber ventricular pacing for sinus node disease with AV block | I, A |
+| DC cardioversion for sustained atrial arrhythmia | IIa, A |
+| Ablation for symptomatic sustained atrial tachycardia, AVRT or AVNRT | IIa, B |
+| Rate control of AF with a beta-blocker or non-dihydropyridine calcium blocker if ejection fraction is preserved | IIa, B |
+| Sotalol or amiodarone for rhythm control, watching immunosuppressant levels | IIa, C |
+| Pacing for symptomatic first-degree or Mobitz I block | IIa, C |
+| LVEF 36 to 50% and over 40% ventricular pacing expected: CRT or His-bundle pacing rather than RV pacing | IIa, B |
+| Ablation of AF | IIb, C |
+
+### Donors at higher risk of transmitting infection (Topic 10)
+
+| Recommendation | Class, level |
+|---|---|
+| Recipient of an increased-risk donor heart: test for HIV, HBV and HCV by serology and nucleic acid test at 2 to 8 weeks | I, B |
+| Hepatitis B core antibody-positive donor: generally safe; check HBsAg and HBV DNA at 2 to 8 weeks. No prophylaxis if the recipient is immune | I, B |
+| HBsAg-positive donor heart: only for selected, consenting recipients with antiviral treatment and a year of monitoring | IIa, B |
+| Lamivudine for up to a year for a non-immune recipient of a core antibody-positive heart | IIb, C |
+| Toxoplasma IgG in every donor and recipient to find donor-positive, recipient-negative pairs | I, B |
+| Toxoplasma mismatch: co-trimoxazole as for Pneumocystis prophylaxis (960 mg three times a week or 480 mg daily) for a year | I, B |
+| Lifelong toxoplasma prophylaxis for mismatched heart recipients | IIa, C |
+| Sulfa allergy: dapsone 50 mg daily, pyrimethamine 50 mg weekly and folinic acid 10 mg weekly, after G6PD testing | IIa, C |
+| Chagas risk: PCR weekly for 2 months, fortnightly in month 3, then monthly for at least 6 months | I, C |
+| Donor histoplasmosis: itraconazole for a year | I, C |
+
+The heart carries toxoplasma cysts in muscle, which is why heart recipients are singled out.
+
+### Graft failure and retransplantation (Topic 11)
+
+The extraction mixed the 2010 and current columns here; classes are as printed, and the 2024 candidate guideline (later in this tab) is the cleaner source.
+
+| Statement | Class, level |
+|---|---|
+| Evaluate for retransplant: adults and children with severe vasculopathy and graft dysfunction, without contraindications | IIa, B |
+| Consider listing: graft dysfunction with symptomatic heart failure and no acute rejection | IIa, C |
+| Children with at least moderate systolic or severe diastolic graft dysfunction and at least moderate vasculopathy | I, B |
+| Severe vasculopathy with moderate to severe LV dysfunction but no symptoms | IIb, C |
+| Graft failure from acute rejection, or within 6 months of transplant with haemodynamic compromise: poor candidates; only in carefully selected patients | III, C to B |
+| Kidney transplant is the treatment of choice for end-stage renal disease after heart transplant; consider a living donor | I, C |
+| Advance care planning every year as part of routine follow-up | IIa, C |
+
+Failing grafts: few proven drugs for preserved-ejection-fraction graft failure; milrinone or dopamine may be used; a VAD is possible but difficult; involve palliative care early.
+
+## ISHLT 2022 heart transplant recipient guideline, part 5: long-term prevention, intercurrent surgery, pregnancy, driving and the explanted heart (Task Force 4)
+
+Added 3 December 2026 from Velleca A, Shullo MA, et al., J Heart Lung Transplant 2023;42(5):e1–e141, doi:10.1016/j.healun.2022.10.015 (as above). Read from the ISHLT-hosted PDF through a text-extraction tool: Task Force 4, Topics 1 to 15 (journal pages e88 to about e124, to the start of the references). Not previously read for these notes. Same caution about mixed columns; two items whose class could not be resolved are left ungraded.
+
+### Follow-up (Topic 1)
+
+- Lifelong follow-up at the transplant centre by a multidisciplinary team (IIa, C).
+- Uneventful recovery: clinic every 7 to 10 days in month 1, every 14 days in month 2, monthly to 1 year, then every 3 to 6 months (IIa, C); a long review visit every 1 to 2 years (I, B).
+- Each visit: examination, drug review, bloods, echo; angiography and biopsy by protocol; non-invasive tools (gene expression profiling, donor-specific antibodies, donor-derived cell-free DNA) (I, B). Intimal thickening over 0.3 mm in the first year on intravascular imaging has prognostic value.
+- Local doctors should tell the centre about: admission; new antibiotic, antifungal or antiviral; systolic pressure down 20 mmHg or more; resting heart rate up more than 10; fever 38°C or more; weight gain of 900 g or more in a week; breathlessness, syncope, chest pain, abdominal pain, vomiting or diarrhoea; planned surgery; suspected pregnancy (I, C).
+
+### Bone protection (Topic 2)
+
+| Recommendation | Class, level |
+|---|---|
+| Fracture risk assessment and DXA of spine and femoral neck at listing | I, B |
+| Calcium 1,000 to 1,200 mg and vitamin D 600 to 800 IU a day (25-OH vitamin D over 50 nmol/L) | I, C |
+| Weight-bearing and resistance exercise | I, B |
+| Bisphosphonate started early and continued for at least the first year | I, B |
+| After year 1, off steroids and T-score −1.5 or better: reasonable to stop the bisphosphonate | IIa, C |
+| Repeat DXA at 1 year, then yearly on steroids, at 2 years if osteopenic, 3 years if normal | IIa, C |
+| Calcitonin to prevent early bone loss | III, B |
+
+### Exercise (Topic 3)
+
+Cardiac rehabilitation for adults and children (I, B); it reduces readmission at 1 year. Target 150 minutes a week of moderate or 75 minutes of vigorous aerobic exercise, plus resistance training against steroid and CNI effects on bone and muscle (I, B). Home-based or hybrid programmes are acceptable alternatives (I, B). Avoid both cachexia and obesity (IIa, B).
+
+### Surgery in a transplant recipient (Topic 4)
+
+!fig f82_htx_surgery | Operating on a heart transplant recipient: the denervated heart, immunosuppression and blood products. Drawn for these notes from the ISHLT 2022 recipient guideline, Task Force 4 Topic 4 and Table 14.
+
+| Area | Recommendation (I, C unless stated) |
+|---|---|
+| Planning | Full preoperative assessment with the transplant team for anything under general or regional anaesthesia |
+| Denervated heart | Resting rate about 90, up to 130 untreated. **Bradycardia responds to isoprenaline or pacing, not atropine.** Amiodarone is first line for atrial tachyarrhythmia. **Adenosine can cause prolonged asystole** |
+| Fluids | Careful balance (preload dependent); CVP monitoring for major surgery |
+| Immunosuppression | Never stop without the transplant team. Consider omitting the morning CNI dose to limit renal injury from dehydration |
+| Nil by mouth | IV ciclosporin 25 to 33% of the oral dose; IV tacrolimus 10 to 33% of the oral daily dose; sublingual tacrolimus 50 to 70%; MMF and azathioprine at the oral dose (class not clearly printed) |
+| mTOR inhibitor (sirolimus, everolimus) | Impairs wound healing. Elective surgery: stop at least 1 month before and cover with MMF and adjusted CNI, restart once healed; or stop about 1 week before and restart at 14 to 21 days (I, B) |
+| Steroids | Individualise stress dosing by steroid history and size of surgery; etomidate with care (adrenal suppression) |
+| Antibiotics | Prophylaxis may be given. Avoid aminoglycosides, erythromycin and clarithromycin with a CNI (kidney injury, CYP3A inhibition) |
+| Blood | Leucocyte-depleted products (HLA sensitisation); CMV-negative blood for CMV-negative recipients. ABO-incompatible recipients need specialised products: in an emergency, washed group O red cells and group AB plasma and platelets |
+
+Table 14 adds that indirect vasopressors work poorly on a denervated heart and that sugammadex is a reasonable reversal agent.
+
+### Pregnancy, contraception and sexual health (Topic 5; all I, C unless stated)
+
+- Counsel on risk; discourage pregnancy with graft dysfunction or significant vasculopathy. **No pregnancy in the first year.**
+- Before conception: ECG, echo, and coronary angiography if none within 6 months; renal and liver function.
+- **Continue CNI and steroid; stop mycophenolate (teratogenic)**; azathioprine may replace it. Follow CNI levels closely as volume and clearance change.
+- Rejection surveillance without fluoroscopy where possible (echo-guided biopsy).
+- Breast-feeding is considered safe on prednisolone, ciclosporin, tacrolimus or azathioprine; not on mycophenolate, mTOR inhibitors or belatacept.
+- Men on mycophenolate: stop at least 90 days before unprotected intercourse (evidence acknowledged to be lacking).
+- Combined hormonal contraception: screen for thrombophilia first; avoid with significant hypertension, vasculopathy, oestrogen-sensitive cancer or liver disease; monitor immunosuppressant levels. Barrier methods alone are inadequate. Depot medroxyprogesterone is not routinely advised (bone).
+- Erectile dysfunction: PDE5 inhibitors may be used; nitrates contraindicated.
+
+### Adherence, mood and substances (Topics 6 and 7)
+
+- Ask about adherence at every visit (IIa, B), using more than one method (drug levels, trough variability, self-report).
+- Screen for depression with a validated tool (I, B). **SSRIs (citalopram) or mirtazapine** preferred (I, B). Avoid fluvoxamine and nefazodone (CYP3A4), MAOIs and **St John's wort, which lowers ciclosporin levels** (I, B). Screen for delirium early after transplant (I, C).
+- Tobacco: education throughout (I, C); e-cigarettes not advised as a cessation aid (III, C). Assess alcohol and drug use routinely (I, C). Avoid cannabis and cannabinoids: interactions and adherence (I, C).
+
+### Endocarditis prophylaxis, work and driving (Topics 8 to 10)
+
+- Antibiotic prophylaxis for dental procedures is reasonable in recipients **with valvulopathy** (IIa, C; unchanged from 2010).
+- Return to work is the goal of rehabilitation, within 6 months where feasible (IIa, B to C).
+- Driving: assess early and after any change (I, C). Group 1 (private) drivers may drive when clinically stable; group 2 (vehicles over 3.5 tonnes or more than 9 seats) only after specialist assessment (I, B). A break of 6 weeks (group 1) or 3 months (group 2) after an uneventful transplant is reasonable. NYHA class must be below IV for group 1 and below III for group 2 (I, C). No driving for 2 weeks after haemodynamically significant rejection (I, B). Symptomatic bradycardia: pace before driving (I, C). UK drivers follow DVLA rules, which this guideline does not give.
+
+### The explanted heart and family screening (Topic 11)
+
+- **Examine every explanted native heart pathologically** (I, B) and every explanted graft at retransplant (I, C): gross, histology and genetic testing as appropriate, with results sent to the transplant team. Sarcoidosis and genetic cardiomyopathy are the diagnoses most often missed before transplant.
+- Table 15: photograph; take fresh myocardium from all four chambers before fixation (frozen for genetics, glutaraldehyde for electron microscopy); transverse slices from apex to base for cardiomyopathy, ischaemic and valve disease; sequential segmental analysis for congenital hearts; sample a full mid-ventricular ring and the coronaries; examine any device, stent or prosthesis.
+- Genetic testing where a genetic cause is suspected; then test first-degree relatives (I, C). Offspring of a recipient with congenital heart disease should have a fetal echo (I, C).
+
+### Transition, shared care, travel and pandemics (Topics 12 to 15)
+
+- Transition education from age 12 into the early twenties, within a structured programme (I, C).
+- Shared care with local physicians once stable, with agreed protocols and direct lines to the transplant team (I, C).
+- Travel: specialist travel advice; no high-risk destinations in the first year (I, C). Keep inactivated vaccines up to date (I, A). **No live vaccines**: intranasal influenza, oral typhoid, oral polio, varicella or live zoster, MMR, BCG, yellow fever (III, C).
+- COVID-19: vaccinate before transplant where possible, and recipients, household and carers afterwards; a third mRNA dose after a two-dose course (I, B).
+
+## Primary graft dysfunction after heart transplantation: size of the problem, the RADIAL score and the 2026 update
+
+Added 3 December 2026. The 2014 consensus report (Kobashigawa J, et al. J Heart Lung Transplant 2014;33:327–340) is still not read in full: the journal and the ISHLT-hosted PDF could not be opened. This section is from a secondary summary of that report (Kobashigawa J. A report from a consensus conference on primary graft dysfunction in heart transplantation. ACC.org expert analysis, 11 March 2015, read in full) and from the abstract of the 10-year update (Kobashigawa J, Zuckermann A, Potena L, et al. Summary of the ISHLT consensus conference on graft dysfunction within the first 72 hours after heart transplantation: a 10-year update. J Heart Lung Transplant 2026, doi:10.1016/j.healun.2025.12.029; abstract only). The definition and grading in the section "Primary graft dysfunction after heart transplantation: the ISHLT 2014 definition" are unchanged.
+
+### Numbers from the 2014 conference survey
+
+- 47 centres, almost 10,000 transplants: **PGD in 7.4%**; 30-day mortality with PGD 30%; 1-year mortality 34.6%.
+- No biomarker exists; treatment is supportive.
+
+### RADIAL score
+
+One point each for: **R**ight atrial pressure over 10 mmHg, recipient **A**ge over 60, **D**iabetes, **I**notrope dependence (recipient); donor **A**ge over 30; **L**ength of ischaemia over 240 minutes.
+
+| Score | PGD incidence |
+|---|---|
+| 0 to 1 | 12% |
+| 2 | 19% |
+| 3 or more | 28% |
+
+The 2026 update's abstract says existing risk scores "perform poorly" in current practice, so quote RADIAL as historical.
+
+### Management ladder (2014, as summarised)
+
+1. Exclude a surgical or anatomical cause (which would make it secondary graft dysfunction).
+2. Escalate inotropes.
+3. Balloon pump or ECMO if refractory.
+4. No recovery: convert ECMO to a short-term paracorporeal VAD (left, right or both).
+5. Retransplantation if other organs are preserved.
+
+Consensus points: biopsy the heart when a device is placed directly into it; every patient who dies with PGD should have a post-mortem.
+
+### The 2026 ten-year update (abstract only)
+
+A consensus conference on 9 April 2024, endorsed by ISHLT, revisited the definition and grading, risk scores, prevention and treatment, and the overlap with **vasoplegia**, which often coexists. The title widens the window to graft dysfunction within the **first 72 hours**; the abstract still defines PGD as ventricular dysfunction within 24 hours without a secondary cause. The new grading itself was not readable: do not quote it from here.

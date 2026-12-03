@@ -22,7 +22,7 @@ OUT = os.path.join(ROOT, 'st4')
 sys.path.insert(0, HERE)
 import figs  # noqa: E402
 
-BUILD_DATE = '29 November 2026'
+BUILD_DATE = '3 December 2026'
 
 # slug, title, kind   (kind: topic | course | digest | ref | new)
 SECTIONS = [
@@ -75,6 +75,8 @@ SECTIONS = [
         ('k23', 'Landmark trials in one line', 'card'), ('k24', 'Imaging thresholds: CT, TOE and nuclear', 'card'),
         ('fc1', 'Flashcards: angiography and pressure wire', 'card'), ('fc2', 'Flashcards: aortic root and ascending', 'card'),
         ('fc3', 'Flashcards: endocarditis surgery timing', 'card')]),
+    ('emerg', 'Emergencies', [
+        ('em1', 'Airway emergencies', 'card'), ('em2', 'Chest emergencies', 'card'), ('em3', 'Cardiothoracic emergencies', 'card')]),
     ('ref', 'Reference', [
         ('start', 'Start here', 'ref'), ('frcs', 'FRCS syllabus map', 'ref'), ('handbook', 'Society handbook', 'ref'), ('guidecheck', 'Guideline check', 'ref'), ('trials', 'Trials index', 'ref'),
         ('viva', 'Viva points', 'ref'), ('figures', 'Figure gallery', 'ref'), ('flagged', 'Flagged sections', 'ref')]),

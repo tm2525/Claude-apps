@@ -524,7 +524,7 @@ A BET is a short structured review: a clinical scenario, a three-part question (
 
 ## Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications
 
-Added 24 November 2026 from (1) NEWTON-CABG CardioLink-5 Investigators. Evolocumab and saphenous vein graft disease after CABG. Lancet 2025 (ESC Congress 2025 Hot Line, 1 September 2025). Read from the ESC press release and the ACC trial summary; the paper was not opened. (2) FAVOR IV-QVAS, AHA Scientific Sessions November 2025. Read from the AHA meeting report only; journal not named. (3) Schwann T, et al. Multi-arterial CABG strategies, STS Adult Cardiac Surgery Database; and (4) Puskas J, et al. Off-pump against on-pump CABG by experienced surgeons, STS Adult Cardiac Surgery Database; both late-breaking abstracts at the STS Annual Meeting, New Orleans, 31 January 2026. Read from the STS press releases only; no hazard ratios were given. (5) Lorusso R, Matteucci M, Ronco D, et al. Ventricular free-wall rupture, ventricular pseudoaneurysm and papillary muscle rupture complicating acute myocardial infarction: ESC/EACTS clinical consensus statement. Eur J Cardiothorac Surg 2026;68(5):ezag157. Only the CTSNet summary could be read; the full text was not accessible.
+Added 24 November 2026 from (1) NEWTON-CABG CardioLink-5 Investigators. Evolocumab and saphenous vein graft disease after CABG. Lancet 2025 (ESC Congress 2025 Hot Line, 1 September 2025). Read from the ESC press release and the ACC trial summary; the paper was not opened. (Checked 3 December 2026 against the PubMed abstract: Verma S, Leiter LA, Teoh H, et al. Lancet 2025, doi:10.1016/S0140-6736(25)01633-2, PMID 40907505. Design, numbers and the primary result are confirmed; the paper is not open access.) (2) FAVOR IV-QVAS, AHA Scientific Sessions November 2025. Read from the AHA meeting report only; journal not named. (Corrected 3 December 2026: published as Zhu Y, et al. Lancet 2026;407:1161-70, PMID 41864747. PubMed abstract read and the table below corrected from it; full paper not obtained.) (3) Schwann T, et al. Multi-arterial CABG strategies, STS Adult Cardiac Surgery Database; and (4) Puskas J, et al. Off-pump against on-pump CABG by experienced surgeons, STS Adult Cardiac Surgery Database; both late-breaking abstracts at the STS Annual Meeting, New Orleans, 31 January 2026. Read from the STS press releases only; no hazard ratios were given. (5) Lorusso R, Matteucci M, Ronco D, et al. Ventricular free-wall rupture, ventricular pseudoaneurysm and papillary muscle rupture complicating acute myocardial infarction: ESC/EACTS clinical consensus statement. Eur J Cardiothorac Surg 2026;68(5):ezag157. Only the CTSNet summary could be read; the full text was not accessible.
 
 TACSI, TOP-CABG, DACAB one-year, ROMA, RAPCO and ART are already in this tab. None of the items below is.
 
@@ -533,11 +533,11 @@ TACSI, TOP-CABG, DACAB one-year, ROMA, RAPCO and ART are already in this tab. No
 | Item | Detail |
 |---|---|
 | Design | Investigator-initiated, double-blind, placebo-controlled; 23 sites in Canada, USA, Australia and Hungary; funded by Amgen Canada |
-| Patients | 782 after CABG with at least two vein grafts, on moderate- or high-intensity statin; median age 66; 15% women; median LDL 1.9 mmol/L |
-| Intervention | Evolocumab 140 mg every 2 weeks or placebo, randomised 3 to 21 days after surgery |
+| Patients | 782 (389 evolocumab, 393 placebo; primary outcome data in 554) after CABG with at least two vein grafts, on moderate- or high-intensity statin; median age 66; 15% women; median LDL 1.9 mmol/L |
+| Intervention | Evolocumab 140 mg every 2 weeks or placebo, randomised 3 to 21 days after surgery (the abstract says within 21 days) |
 | Primary end point | Vein graft disease (at least 50% stenosis or occlusion) at 24 months, by CT coronary angiography or clinically indicated angiography |
-| Result | 21.7% against 19.7% of grafts (difference 2.0%, −3.1 to 7.1, p=0.44) despite LDL falling 52% against 4% |
-| Occlusion | Totally occluded grafts 17% against 16%; patients with any occluded graft 30% against 28% |
+| Result | 21.7% (149 of 686) against 19.7% (127 of 644) of grafts (difference 2.0%, −3.1 to 7.1, p=0.44) despite LDL falling 52% against 4% |
+| Occlusion | Totally occluded grafts 17% against 16%; patients with any occluded graft 30% against 28% (ACC summary; not in the abstract) |
 
 What it changes: early vein graft disease was not reduced by extra LDL lowering, which points to technical and thrombotic causes (my reading, not the trial's conclusion); the conduit-handling consensus and antiplatelet trials earlier in this tab address those. Statins after CABG remain standard; adding a PCSK9 inhibitor for graft patency is not supported.
 
@@ -548,9 +548,9 @@ What it changes: early vein graft disease was not reduced by extra LDL lowering,
 | Design | Investigator-initiated, triple-blind, randomised 1:1; 12 Chinese sites, 2019 to 2024 |
 | Patients | 793 having valve surgery with coronary disease |
 | Arms | Graft only lesions with angiography-derived FFR 0.80 or less, against grafting every stenosis of 50% or more |
-| Primary end point (30 days) | Death, MI, stroke, unplanned revascularisation or new dialysis: 7.8% against 13.4% (RR 0.58, p=0.01) |
-| Later | At mean 30 months, death, MI, stroke, unplanned revascularisation or admission for unstable angina or heart failure 20.7% against 26.8% (HR 0.74, p=0.04) |
-| Grafts | Fewer grafts in the physiology-guided arm |
+| Primary end point (30 days) | Death, MI, stroke, unplanned revascularisation or new dialysis: 7.8% against 13.4% (RR 0.58, 0.38 to 0.89, p=0.011; absolute difference −5.6 points). Death at 30 days 2.8% against 4.3% |
+| Later | At a median of 27 months (corrected 3 December 2026 from the PubMed abstract; first given as a mean of 30 months), death, MI, stroke, unplanned revascularisation or admission for unstable angina or heart failure 20.7% against 26.8% (HR 0.74, 0.55 to 0.98, p=0.036) |
+| Grafts | CABG was done in 56% of the physiology-guided arm against 98% (PubMed abstract) |
 
 What it changes: in valve patients with moderate coronary lesions, grafting by physiology rather than by eye means fewer grafts and fewer early complications. It does not test isolated CABG.
 

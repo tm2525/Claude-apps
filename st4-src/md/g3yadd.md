@@ -1,6 +1,6 @@
 ## ESC 2025 pregnancy guideline, as read through a 2026 commentary: mWHO 2.0, CARPREG II, the Pregnancy Heart Team and the "do not" list
 
-Added 24 November 2026 from Arbustini E, Beneventi F, Bozzani A, et al. ESC guidelines 2025 on cardiovascular disease and pregnancy: considerations and future perspectives. Eur Heart J Suppl 2026;28(Suppl 5):v5–v13. doi:10.1093/eurheartjsupp/suag017. Read in full from the published PDF (pages v5 to v13); Table 1 and Figure 1 were checked on the rendered pages. **This is a commentary on the guideline, not the guideline itself** (De Backer J, Haugaa KH, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Eur Heart J 2025;46:4462–4568, endorsed by the European Society of Gynecology). Classes and levels below are given only where the commentary states them. The class descriptions in the figure are the commentary's summary; it does not give the event rates for each mWHO class.
+Added 24 November 2026 from Arbustini E, Beneventi F, Bozzani A, et al. ESC guidelines 2025 on cardiovascular disease and pregnancy: considerations and future perspectives. Eur Heart J Suppl 2026;28(Suppl 5):v5–v13. doi:10.1093/eurheartjsupp/suag017. Read in full from the published PDF (pages v5 to v13); Table 1 and Figure 1 were checked on the rendered pages. **This is a commentary on the guideline, not the guideline itself** (De Backer J, Haugaa KH, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Eur Heart J 2025;46:4462–4568, endorsed by the European Society of Gynecology). Classes and levels below are given only where the commentary states them. The class descriptions in the figure are the commentary's summary; it does not give the event rates for each mWHO class. (Checked 3 December 2026 against the guideline itself: event rates, care levels and the condition lists are in the section added 3 December 2026 below.)
 
 ### The guideline in numbers
 
@@ -75,3 +75,219 @@ Added 24 November 2026 from Arbustini E, Beneventi F, Bozzani A, et al. ESC guid
 
 - Both use mWHO and CARPREG II and both prefer single-embryo transfer.
 - ACC/AHA: routine caesarean without an obstetric or high-risk cardiac reason is "3: No Benefit". ESC 2025: routine induction before 39 weeks in stable disease is III C. Together: vaginal delivery at term by default, with planned exceptions.
+
+## ESC 2025 pregnancy guideline, from the guideline itself: the mWHO 2.0 table and congenital heart disease in pregnancy
+
+Added 3 December 2026 from De Backer J, Haugaa KH, Hasselberg NE, et al. 2025 ESC Guidelines for the management of cardiovascular disease and pregnancy. Eur Heart J 2025;46:4462–4568. doi:10.1093/eurheartj/ehaf193. Read from the online full text (sections 1 to 15, Tables 6 to 15) and from a PDF copy for Recommendation Tables 1 to 23 and Table 16, through a text extraction in segments. Table 6 was read three times; the text of every cell was recovered and its left-to-right order, but not the column lines, so the class of some conditions below is marked as uncertain. This adds to the commentary-based section above, which had no event rates and no condition lists.
+
+### mWHO 2.0: what each class means (Table 6)
+
+| | I | II | II–III | III | IV |
+|---|---|---|---|---|---|
+| Risk | No detectable rise in mortality; none or mild morbidity | Small rise in mortality or moderate morbidity | Intermediate rise in mortality or moderate to severe morbidity | Significantly raised mortality or severe morbidity | Extremely high mortality or severe morbidity |
+| Cardiac events, van Hagen 2016 | 9.9% | 7.7% | 17.7% | 28.9% | 50.3% |
+| Cardiac events, Silversides 2018 | 3.1% | 21.7% | 12.8% | 21.1% | 35.6% |
+| Counselling | Usual clinician | Usual clinician | Pregnancy Heart Team | Pregnancy Heart Team | Pregnancy Heart Team, with discussion of termination if pregnant |
+| Care in pregnancy | Local hospital | Local hospital | Shared between local hospital and the team | Led by the team | Led by the team |
+| Delivery | Local hospital | Local hospital | By cardiovascular status | Expert centre | Expert centre |
+
+The event rates are not monotonic (class I in van Hagen, class II in Silversides): they are as printed. CARPREG II is built in as modifiers: 1 point each for no previous cardiac intervention and late first assessment; 2 points each for ventricular dysfunction, high-risk left-sided valve disease or outflow obstruction, pulmonary hypertension, coronary disease and high-risk aortopathy; 3 points each for a previous cardiac event or arrhythmia, NYHA III to IV or cyanosis, and a mechanical valve.
+
+### Conditions in rising order of class
+
+Each row lists the conditions in the order the table gives them, lowest class first. Items in **bold** have a class confirmed by the guideline's own text or recommendations.
+
+| Group | Lowest class → highest class |
+|---|---|
+| Ventricle and pulmonary hypertension | Mild LV impairment (EF over 45%), impaired subpulmonary RV → moderate LV impairment (EF 30 to 45%), previous peripartum cardiomyopathy with no more than mild residual impairment → severe LV impairment (EF under 30% or NYHA III to IV), previous peripartum cardiomyopathy with more than mild impairment → **pulmonary arterial hypertension (IV)** |
+| Congenital | Repaired simple lesions without residua (ASD, VSD, duct, anomalous pulmonary venous drainage) → unoperated uncomplicated ASD or VSD, repaired tetralogy, arterial switch, repaired AVSD (all without significant residual lesions), uncomplicated Ebstein (mild to moderate TR, no stenosis, no accessory pathway) → unrepaired cyanotic disease (not Eisenmenger), systemic RV with good or mildly reduced function, uncomplicated Fontan (good function, no valve disease or arrhythmia, good exercise tolerance, normal saturations) → Ebstein with any complication, systemic RV with moderate or severe dysfunction, Fontan with any complication → **Eisenmenger syndrome (IV)** |
+| Valves | Mild pulmonary stenosis, mitral prolapse without significant regurgitation → native or tissue valve disease not in I or IV (mild mitral stenosis, moderate aortic stenosis), moderate regurgitation → uncomplicated mechanical valve with stable INR (**the text calls mechanical valves class III or higher**) → moderate mitral stenosis, severe asymptomatic aortic stenosis, severe left-sided regurgitation → severe mitral stenosis, severe symptomatic aortic stenosis |
+| Aorta | See Cardiac 6 (same list) |
+| Other | Previous coronary dissection, previous infarction, previous adverse pregnancy outcome needing admission, previous cardiotoxicity from cancer treatment (class not recoverable from the extract) |
+
+Check the printed Table 6 before quoting the class of any item that is not in bold.
+
+### Congenital heart disease in pregnancy (Recommendation Table 9 and Table 12)
+
+| Recommendation | Class, level |
+|---|---|
+| Vaginal delivery for most women with adult congenital heart disease | I B |
+| Fontan circulation: counselling by the Pregnancy Heart Team on the high risk | I C |
+| Systemic RV (Mustard, Senning or congenitally corrected transposition) with NYHA III to IV, EF under 40% or severe TR: counselling on the high risk (2018: advise against pregnancy, IIa C) | I C |
+| Significant haemodynamic lesions: discuss guideline-directed intervention before pregnancy | I C |
+| Pulmonary arterial hypertension: multidisciplinary counselling on the very high risk; clear contraceptive advice; termination in a pulmonary hypertension centre | I C |
+| Endothelin receptor antagonists, riociguat and selexipag in pregnancy | III C |
+
+| Lesion | Risk figures and management (Table 12) |
+|---|---|
+| Coarctation | Risk rises with residual obstruction (gradient over 20 mmHg, lumen under 12 mm), EF under 40% or aneurysm. Image by MRI and treat residual lesions before pregnancy. Vaginal delivery unless aneurysm, heart failure or severe hypertension |
+| ASD | Unrepaired: arrhythmia 4%, paradoxical embolism 2 to 5%, pre-eclampsia 7%, small-for-dates 21%. Close a significant defect before pregnancy. Device closure in pregnancy only for recurrent stroke on medical treatment |
+| Right ventricular outflow obstruction | Severe (Doppler peak gradient over 64 mmHg) or right heart failure: intervene before pregnancy. Balloon valvotomy in pregnancy if severe and symptomatic despite rest |
+| Repaired tetralogy | Arrhythmia or heart failure in 7 to 10% with pulmonary regurgitation, RV dysfunction or severe obstruction. Foetal mortality 0.7%. Recurrence 50% with 22q11 deletion |
+| Ebstein | Major events 9.9% in ROPAC. Preterm birth 20 to 24%; neonatal death 3%; recurrence 5% |
+| Atrial switch and corrected transposition | Major events up to 28% in retrospective series, 6% in ROPAC. Arrhythmia 6.7%; heart failure 10%. Predictors: symptoms before pregnancy and systemic RV EF under 40%. Echo every 1 to 3 months with natriuretic peptide |
+| Arterial switch | Low risk. Operate before pregnancy if the neo-aortic root is over 55 mm or aortic regurgitation is severe |
+| Fontan | Supraventricular arrhythmia 8 to 11%; heart failure 4 to 14%. Live birth 56%; miscarriage 45 to 54%; preterm 59 to 72%; neonatal death 5 to 18%; postpartum haemorrhage 13%. Higher risk with saturation under 85%, ventricular dysfunction, arrhythmia, valve disease, liver disease. Aspirin or LMWH; cardiovert atrial arrhythmia promptly; air filters on lines if fenestrated |
+| Unrepaired cyanotic disease without PAH | Maternal events 15% or more. Foetal loss about 10% at resting saturation over 90%; live birth 12% under 85% |
+
+ROPAC overall for congenital disease: maternal mortality 0.2%; heart failure 13% in severe lesions and 5 to 6% in simpler ones. Pulmonary arterial hypertension: maternal mortality 11 to 25%. Foetal echo at 18 to 22 weeks when a parent has congenital heart disease.
+
+### The nine class III recommendations (Table 16)
+
+Direct oral anticoagulants; routine induction before 39 weeks; LMWH for a mechanical valve without anti-Xa monitoring; myosin inhibitors; endothelin antagonists, riociguat and selexipag; ACE inhibitors, ARBs, sacubitril-valsartan, mineralocorticoid antagonists, ivabradine and SGLT2 inhibitors; mycophenolate (stop 6 weeks before conception); ergometrine after delivery in aortopathy; a prophylactic temporary pacemaker at delivery for asymptomatic congenital AV block with a narrow QRS and a rate of 50 or more. All are level C. This confirms the list in the commentary-based section above.
+
+## ESC 2020 adult congenital guideline, from the guideline itself, part 1: shunts by PVR, left heart obstruction, coarctation and aortopathy
+
+Added 3 December 2026 from Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J 2021;42:563–645. doi:10.1093/eurheartj/ehaa554. Read from the online full text (sections 3.4.3 to 4.17, text and Tables 8 to 12) and, because the journal page shows the recommendation tables as images, from the PDF copy on the SCTS website (pages 1 to 68: Table 3 and every recommendation table in section 4), through a text extraction in segments. Not read: the key messages after 7.1.3 and the "what to do" table (they repeat the tables). In the ASD table the extracted text printed the 3 to 5 band as "35 WU"; it is confirmed as 3 to 5 by the guideline's own Table 3 and by the matching VSD and duct rows.
+
+!fig f81_shunt_pvr_bands | ASD closure by pulmonary vascular resistance in the European 2020 and American 2025 adult congenital guidelines. Drawn for these notes from ESC 2020 (ASD recommendation table) and the ACC/AHA 2025 recommendations already in this tab.
+
+### Shunt closure by PVR (the point that was unchecked in the notes)
+
+| PVR | ASD | VSD | Duct |
+|---|---|---|---|
+| No PAH (under 3 WU if there are signs of raised pressure) | RV volume overload: close whatever the symptoms (I B) | LV volume overload: close (I C) | LV volume overload: close (I C) |
+| 3 to 5 WU with Qp:Qs over 1.5 | Should be considered (IIa C) | Should be considered (IIa C) | Should be considered (IIa C) |
+| 5 WU or more | Fenestrated closure may be considered only if PVR falls below 5 WU on PAH treatment and Qp:Qs stays over 1.5 (IIb C) | May be considered with Qp:Qs over 1.5, by individual decision in an expert centre (IIb C) | Same as VSD (IIb C) |
+| Not recommended (III C) | Eisenmenger physiology; PVR 5 WU or more despite treatment; desaturation on exercise | Eisenmenger physiology; severe PAH (PVR 5 WU or more) with desaturation on exercise | Eisenmenger physiology; lower-limb desaturation on exercise |
+
+- Qp:Qs over 1.5 belongs to the 3 to 5 and 5-or-more rows. Under 3 WU the trigger is ventricular volume overload, not a ratio. The older line in these notes ("close under 3 WU with Qp:Qs over 1.5") ran the two together.
+- Measuring PVR invasively is mandatory when non-invasive signs suggest raised PA pressure (I C). In 2020 pre-capillary pulmonary hypertension still needed PVR of 3 WU or more with mean PA pressure over 20 mmHg and wedge 15 or less.
+- ASD, other rows: device closure is the method of choice for a suitable secundum defect (I C); LV disease: balloon test occlusion first (I C); suspected paradoxical embolism: closure should be considered whatever the size (IIa C); older patients unsuitable for a device: weigh surgical risk (I C). Device limits: stretched diameter 38 mm or less with a 5 mm rim except towards the aorta, about 80% of patients. A shunt usually matters at 10 mm or more. Antiplatelet for at least 6 months.
+- VSD, other rows: closure should be considered after repeated endocarditis (IIa C) and for cusp prolapse with progressive aortic regurgitation (IIa C).
+- Duct: device closure is the method of choice (I C).
+- AVSD: partial defect with RV overload, close by a congenital surgeon (I C). Symptomatic moderate to severe AV valve regurgitation: surgery, repair preferred (I C). Asymptomatic severe left AV valve regurgitation with LVESD 45 mm or more or EF 60% or less (I C); with preserved LV, consider if AF or systolic PA pressure over 50 mmHg (IIa C). Not with Eisenmenger physiology or PVR 5 WU or more with exercise desaturation (III C).
+
+### Against the American 2025 guideline in this tab
+
+| | ESC 2020 | ACC/AHA 2025 |
+|---|---|---|
+| PAH definition | PVR 3 WU or more | PVR over 2 WU |
+| Clear indication | No PAH, volume overload (I) | PVR 2 WU or less with Qp:Qs 1.5 or more (1) |
+| Middle band | 3 to 5 WU, IIa | Over 2 to under 5 WU, 2a |
+| High band | 5 WU or more: ASD only if it falls below 5 on treatment, fenestrated (IIb) | 5 to 8 WU falling below 5 on PAH therapy: 2a; not reaching 5: 2b |
+| Absolute bar | Eisenmenger, exercise desaturation (III) | Eisenmenger (3: Harm); duct and AVSD above 10 WU |
+
+### Left ventricular outflow and coarctation
+
+| Lesion | Recommendation | Class, level |
+|---|---|---|
+| Valvar aortic stenosis | Symptomatic severe high-gradient (mean 40 mmHg or more) | I B |
+| | Asymptomatic severe with EF under 50%, or symptoms on exercise testing | I C |
+| | Asymptomatic severe with a fall in blood pressure on exercise; or low surgical risk with Vmax over 5.5 m/s, severe calcification with progression of 0.3 m/s a year or more, BNP over 3 times normal, or systolic PA pressure over 60 mmHg | IIa C |
+| Supravalvar stenosis | Symptoms with mean gradient 40 mmHg or more; or under 40 mmHg with symptoms, EF under 50% or other cardiac surgery needed | I C |
+| Subaortic stenosis | Symptoms with mean gradient 40 mmHg or more or severe aortic regurgitation (threshold lowered from 50 mmHg in 2010) | I C |
+| | Asymptomatic with EF under 50% (gradient under 40); severe AR with LVESD over 50 mm or 25 mm/m²; gradient 40 or more with marked hypertrophy or a fall in blood pressure on exercise | IIa C |
+| | Asymptomatic, gradient 40 or more, all else normal and low risk; or AR progressing beyond mild | IIb C |
+| Coarctation, native or recurrent | Hypertensive with invasive peak-to-peak gradient 20 mmHg or more: repair, stent preferred when feasible | I C |
+| | Hypertensive with 50% or more narrowing relative to the aorta at the diaphragm, gradient under 20 | IIa C |
+| | Normotensive with gradient 20 mmHg or more | IIa C |
+| | Normotensive with 50% or more narrowing, gradient under 20 | IIb C |
+
+Coarctation text: an arm-to-leg systolic difference of 20 mmHg or more is significant; bicuspid valve in up to 85%; intracranial aneurysm in up to 10%; ascending aneurysm over 50 mm needs intervention; yearly review with aortic imaging every 3 to 5 years.
+
+### Aortic surgery in aortopathy (ESC 2020)
+
+| Condition | Threshold | Class, level |
+|---|---|---|
+| Marfan or HTAD, young, tricuspid valve, experienced surgeon | Valve-sparing root repair | I C |
+| Marfan | Sinus 50 mm or more | I C |
+| Marfan | 45 mm or more with risk factors (family history of dissection at low diameter, progressive AR, wish for pregnancy, uncontrolled hypertension, growth over 3 mm a year) | IIa C |
+| TGFBR1 or TGFBR2 (including Loeys-Dietz) | 45 mm or more | IIa C |
+| Bicuspid valve | 50 mm or more with a risk factor or coarctation; 55 mm or more otherwise | IIa C |
+| Turner, over 16 years | ASI over 25 mm/m² with risk factors for dissection | IIa C |
+| Turner, over 16 years | ASI over 25 mm/m² without risk factors | IIb C |
+
+These agree with the ESC 2024 aortic guideline thresholds in Cardiac 6 except that ESC 2024 and the ESC 2025 pregnancy guideline now grade Loeys-Dietz by gene.
+
+## ESC 2020 adult congenital guideline, from the guideline itself, part 2: right heart, tetralogy, transposition, Fontan and coronary anomalies
+
+Added 3 December 2026 from Baumgartner H, De Backer J, Babu-Narayan SV, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J 2021;42:563–645. doi:10.1093/eurheartj/ehaa554. Read as stated in part 1 (online full text for sections 4.8 to 4.17; PDF copy on the SCTS website for the recommendation tables).
+
+### Right ventricular outflow and Ebstein
+
+| Lesion | Recommendation | Class, level |
+|---|---|---|
+| Valvar pulmonary stenosis | Balloon valvuloplasty is the treatment of choice when suitable | I C |
+| RVOT obstruction, no valve replacement needed | Doppler peak gradient over 64 mmHg: intervene whatever the symptoms | I C |
+| Severe, valve replacement the only option | Symptomatic; or asymptomatic with falling exercise capacity, falling RV function or TR at least moderate, RV systolic pressure over 80 mmHg, or right-to-left shunt | I C |
+| Peak gradient under 64 mmHg | Consider with symptoms, falling RV function or TR, or right-to-left shunt | IIa C |
+| Peripheral pulmonary stenosis | Catheter treatment if over 50% narrowing and RV systolic pressure over 50 mmHg, or reduced lung perfusion | IIa C |
+| Ebstein | Severe TR with symptoms or objective fall in exercise capacity: repair, by a surgeon experienced in Ebstein | I C |
+| | Close the ASD or PFO at repair if tolerated | I C |
+| | Progressive right heart dilatation or falling RV function whatever the symptoms | IIa C |
+| | Symptomatic arrhythmia or pre-excitation: electrophysiology study and ablation, or surgical ablation at planned surgery | I C |
+| | Isolated device closure of ASD or PFO after paradoxical embolism | IIa C |
+| | Isolated closure for cyanosis (resting saturation under 90%) | IIb C |
+
+Grading of pulmonary stenosis by peak gradient: mild under 36, moderate 36 to 64, severe over 64 mmHg. Ebstein: apical displacement 0.8 cm/m² or more; operative mortality under 6% in specialised centres; freedom from late reoperation 86%, 74%, 62% and 46% at 5, 10, 15 and 20 years.
+
+### Repaired tetralogy of Fallot: pulmonary valve replacement
+
+| Recommendation | Class, level |
+|---|---|
+| Symptomatic with severe pulmonary regurgitation or at least moderate RVOT obstruction | I C |
+| No native outflow tract (conduit, homograft): transcatheter valve preferred if anatomy allows | I C |
+| Asymptomatic with severe regurgitation or obstruction and one of: objective fall in exercise capacity; progressive RV dilatation to RVESVi 80 mL/m² or more or RVEDVi 160 mL/m² or more, or TR progressing to at least moderate; progressive RV systolic dysfunction; RVOT obstruction with RV systolic pressure over 80 mmHg | IIa C |
+| Residual VSD with LV volume overload, or at pulmonary valve surgery: close | IIa C |
+| Sustained VT before valve replacement: mapping and transection of the VT isthmuses | IIa C |
+| ICD for selected patients with several risk factors (LV dysfunction, non-sustained VT, QRS 180 ms or more, extensive RV scar, inducible VT) | IIa C |
+
+Severe regurgitation is a regurgitant fraction over 30 to 40% on MRI. The same volume and pressure criteria are used for RV-to-PA conduits, where symptomatic patients with RV systolic pressure over 60 mmHg or severe regurgitation have a class I indication. Against ACC/AHA 2025 in this tab: the American guideline defines pulmonary valve dysfunction as a regurgitant fraction over 25% or RV pressure over two-thirds systemic, and has no RVEDVi number; 160 mL/m² is the European figure.
+
+### Transposition
+
+| Setting | Recommendation | Class, level |
+|---|---|---|
+| Atrial switch | Symptomatic pulmonary venous atrium obstruction: surgery | I C |
+| | Symptomatic baffle stenosis: stent when feasible, surgery if not; symptomatic baffle leak: covered stent or device, surgery if not | I C |
+| | Severe systemic AV valve regurgitation with EF over 40%: repair or replacement whatever the symptoms (class I in 2010) | IIa C |
+| | Baffle leak before transvenous pacing or ICD leads: close | IIa C |
+| | PA banding in adults to train the LV for an arterial switch | III C |
+| Arterial switch | Coronary stenosis causing ischaemia: stent or surgery | I C |
+| | Neo-aortic root over 55 mm | IIa C |
+| | Branch PA stenosis over 50% with RV systolic pressure over 50 mmHg or reduced perfusion: stent | IIa C |
+| Congenitally corrected | Symptomatic severe TR with systemic RV EF over 40%: tricuspid valve replacement (IIa in 2010) | I C |
+| | Asymptomatic severe TR with progressive RV dilatation or mildly reduced EF | IIa C |
+| | Complete AV block or over 40% ventricular pacing: biventricular pacing | IIa C |
+| | Symptomatic severe TR with EF 40% or less | IIb C |
+
+Outcome figures: atrial switch survival 60 to 75% out to 40 years; arterial switch over 90% of hospital survivors at 30 years; Rastelli under 60% at 20 years. Corrected transposition: complete AV block about 2% a year.
+
+### Univentricular heart and Fontan
+
+| Recommendation | Class, level |
+|---|---|
+| Unoperated or palliated adults: evaluation in a specialised centre with imaging and catheterisation | I C |
+| Late Fontan only for well-selected symptomatic cyanosed patients with low PVR, good AV valve and ventricular function | IIa C |
+| Severe cyanosis with low pulmonary flow and no raised PVR or PA pressure: bidirectional Glenn | IIa C |
+| No conventional option and poor status: heart or heart-lung transplantation | IIa C |
+| After Fontan: sustained atrial arrhythmia with rapid conduction is an emergency: cardiovert promptly | I C |
+| Anticoagulation with atrial thrombus, atrial arrhythmia or thromboembolism | I C |
+| Any Fontan complication: counsel against pregnancy | I C |
+| Unexplained oedema, falling exercise capacity, new arrhythmia, cyanosis or haemoptysis: catheterise at a low threshold | I C |
+| Regular liver imaging; proactive electrophysiology study and ablation | IIa C |
+| Endothelin antagonists or PDE-5 inhibitors with raised pulmonary pressure or resistance and normal end-diastolic pressure | IIb C |
+| Device closure of a fenestration for significant cyanosis | IIb C |
+
+Text: modern operative mortality under 5% with strict selection; about 20% have supraventricular tachyarrhythmia by 10 years; protein-losing enteropathy 5-year survival under 50% historically, 88% in a recent series. The 2025 pregnancy guideline has since changed "counsel against pregnancy" to counselling by the Pregnancy Heart Team for every woman with a Fontan (section above).
+
+### Coronary anomalies
+
+| Anomaly | Recommendation | Class, level |
+|---|---|---|
+| Any | Non-pharmacological stress imaging to look for ischaemia | I C |
+| Left coronary from the pulmonary artery | Surgery | I C |
+| Right coronary from the pulmonary artery | Surgery if symptomatic (I C); if asymptomatic with ventricular dysfunction or ischaemia (IIa C) | |
+| Anomalous aortic origin | Typical angina with stress ischaemia in the matching territory or high-risk anatomy: surgery | I C |
+| | Asymptomatic, either artery, with ischaemia; or anomalous left with high-risk anatomy and no ischaemia | IIa C |
+| | Symptomatic without ischaemia or high-risk anatomy; or asymptomatic anomalous left, no ischaemia or high-risk anatomy, under 35 years | IIb C |
+| | Asymptomatic anomalous right without ischaemia or high-risk anatomy | III C |
+
+High-risk anatomy: intramural course, slit-like orifice, acute-angle take-off, orifice more than 1 cm above the sinotubular junction.
+
+### Arrhythmia, pulmonary hypertension and cyanosis (section 3.4)
+
+- ICD: after cardiac arrest or unstable VT with no reversible cause (I C); systemic LV EF 35% or less with NYHA II to III on treatment (IIa C); systemic RV or single ventricle EF under 35% with other risk factors (IIb C).
+- PAH with congenital disease: counsel against pregnancy with confirmed pre-capillary pulmonary hypertension (I C); risk assessment in all (I C); Eisenmenger with a 6-minute walk under 450 m: an endothelin antagonist first (IIa B).
+- Cyanosis: venesection only for moderate or severe hyperviscosity symptoms with haematocrit over 65% and no dehydration or iron deficiency (remove 400 to 500 mL with 750 to 1000 mL saline replacement); give iron when MCV is under 80 fL.

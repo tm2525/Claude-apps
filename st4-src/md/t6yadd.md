@@ -144,7 +144,7 @@ Added 24 November 2026 from: the EJCTS "Guidelines, Recommendations, and Positio
 | Document | Year | Status in these notes |
 |---|---|---|
 | ERS/ESTS fitness for curative-intent treatment of lung cancer (Brunelli et al.), Eur Respir J and EJCTS | 2025 (CTSNet summary January 2026) | Already in this tab |
-| ERS/ESGE/ESTS endobronchial and oesophageal endosonography for diagnosis and staging, Eur Respir J 68:2600097 | Online 14 May 2026 | Already in this tab and Thoracic 1. The ESTS news page adds: literature to April 2025, GRADE method; endosonography is supported for restaging after induction therapy, for central tumours next to the airway or oesophagus, and for the left adrenal; simulation training is advised; EBUS samples are suitable for PD-L1 |
+| ERS/ESGE/ESTS endobronchial and oesophageal endosonography for diagnosis and staging, Eur Respir J 68:2600097 | Online 14 May 2026 | Already in this tab and Thoracic 1. The ESTS news page adds: literature to April 2025, GRADE method; endosonography is supported for restaging after induction therapy, for central tumours next to the airway or oesophagus, and for the left adrenal; simulation training is advised; EBUS samples are suitable for PD-L1 (checked 3 December 2026 against the online full text: confirmed; detail in Thoracic 1) |
 | NICE NG122, February 2026 update | 2026 | Already in this tab (NGS panels, recommendation 1.2.12). No newer entry as of today |
 | **EACTS Expert Consensus Document on Lung Volume Reduction for Emphysema**, EJCTS, doi:10.1093/ejcts/ezag226 | 2026 | **New.** Listed on the EJCTS page. The full text could not be opened, so its recommendations are not given. This corrects the note in Thoracic 14 that no EACTS document on lung volume reduction existed |
 | **EACTS Expert Consensus Document on Civil Aviation Following Cardiothoracic Surgery and Transcatheter Procedures**, doi:10.1093/icvts/ivag217 | 2026 | **New**, title only. Relevant to flying after pneumothorax and lung resection. Not read |
@@ -295,3 +295,16 @@ Diagnostic standards of care (NOLCP v3.0): peripheral lesion with normal nodes, 
 How far short the service is: the NLCA 2026 report (Cardiac 10) gives a median referral-to-surgery interval of 81 days for stage 1 to 2 NSCLC in England, with about 88% waiting longer than the 49-day NOLCP target.
 
 **Viva line**: since October 2023 there are three standards: 28 days to be told (FDS, 75% rising to 80%), 31 days from decision to treatment (96%), and 62 days from urgent referral or upgrade to first treatment (85%, missed nationally since 2015, 68.8% in October 2025). The lung pathway aims for treatment by day 49, but the median wait for surgery is about 81 days.
+
+## Guideline register update, 3 December 2026: what was and was not obtained in full
+
+Added 3 December 2026. Status of six documents that these notes held from abstracts or memory.
+
+| Document | Status now | Where |
+|---|---|---|
+| ERS/ESGE/ESTS 2026 endosonography guideline, Eur Respir J 2026;68(2):2600097 | Read from the online full text (all 12 questions, discussion, Box 1). The abstract-based lines in this tab and Thoracic 1 were correct | New section in Thoracic 1 |
+| AATS 2025 oesophageal and junctional cancer consensus, J Thorac Cardiovasc Surg 2025;170(3):884-901 | Still abstract only. Tried: journal page and DOI, two Dutch university repository PDFs (Utrecht), the AATS resource and webinar pages, Ovid, PubMed and Europe PMC records. All refused or abstract only. The 23 recommendations remain unread | Thoracic 18, unchanged |
+| ESMO 2025 early NSCLC supplement (TNM 9 table, Figure S2 fitness algorithm, superior sulcus section, Table S2) | Not obtained. Tried: Annals of Oncology full-text page, ScienceDirect, the ESMO living-guideline pages (which load without their content), Guideline Central, two repository records (main PDF only, no supplement). The main-text superior sulcus recommendation stands: neoadjuvant chemoradiotherapy then surgery can be recommended for T3-4 N0-1 after MDT discussion [III, B] | Thoracic 2, 9, 16 unchanged |
+| EORTC 2026 stage III resectability consensus, Lancet Respir Med 2026;14(5):453-462 | Still abstract only. Two repository PDFs (Rotterdam, Maastricht) exist but would not open | Thoracic 9, unchanged |
+| CHEST 2025 central airway obstruction guideline | Paper still not read; all items now listed from secondary reports | New section in Thoracic 12 |
+| ATLS 10th edition | Manual not read; decompression site and haemothorax thresholds from labelled secondary reports | New section in Thoracic 15 |

@@ -150,7 +150,7 @@ The pathway reproduced on slide 133 confirms the assignment made in the BTOG sec
 |---|---|---|
 | Thymoma patients with myasthenia | 20–30% | 30% (TSRA ch. 43); by WHO type, from 15% (type A) to 50% (type B2) across types A to B2 (ESMO 2015, Table 1) |
 | Subclinical disease | May be subtle, subclinical or asymptomatic; acetylcholine receptor antibody can be positive without clinical myasthenia | Agrees |
-| Antibodies | Acetylcholine receptor: the principal one. Anti-titin and anti-ryanodine receptor: striational antibodies of thymoma-associated myasthenia. MuSK: mainly in receptor-negative myasthenia, less often with thymoma | Agrees; the consensus table above lists MuSK-positive disease as not an indication for thymectomy (marked from memory there) |
+| Antibodies | Acetylcholine receptor: the principal one. Anti-titin and anti-ryanodine receptor: striational antibodies of thymoma-associated myasthenia. MuSK: mainly in receptor-negative myasthenia, less often with thymoma | Agrees; the consensus table above lists MuSK-positive disease as not an indication for thymectomy (checked there on 25 November 2026 against the 2020 consensus update) |
 | Who to test | Bloods in every patient; neurology for every antibody-positive or symptomatic patient | Agrees with BTOG and ESMO |
 
 ### MGTX: the rest of the abstract

@@ -166,7 +166,7 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (index.html ap
 | Trial | Design | Result | Status |
 |---|---|---|---|
 | JCOG0802/WJOG4607L, original 2022 report | Segmentectomy against lobectomy, 2 cm or less, consolidation ratio over 0.5 | Five-year relapse-free survival **88.0% against 87.9%** (adds the figures to "no different" above) | FRCS Atlas draft; not checked against a primary source |
-| ESOPEC (Hoeppner et al., N Engl J Med 2025) | Resectable oesophageal adenocarcinoma; perioperative FLOT against preoperative CROSS-type chemoradiotherapy | Three-year overall survival **57.4% against 50.7%**, favouring FLOT. Not a squamous-cell trial and not a trial of surgical technique | FRCS Atlas draft; not checked |
+| ESOPEC (Hoeppner et al., N Engl J Med 2025) | Resectable oesophageal adenocarcinoma; perioperative FLOT against preoperative CROSS-type chemoradiotherapy | Three-year overall survival **57.4% against 50.7%**, favouring FLOT. Not a squamous-cell trial and not a trial of surgical technique | FRCS Atlas draft; not checked (checked 3 December 2026 against the PubMed abstract, PMID 39842010: confirmed) |
 | MDT-BRIDGE (phase II, Nature Medicine 2026) | Perioperative systemic therapy cohort in NSCLC, including borderline resectable disease; regimen not stated in the Atlas | Resection in **74.6%** of the phase II cohort; R0 **96.2%** of those operated on, not of all enrolled | FRCS Atlas draft; not checked |
 | 2024 JAMA Network Open systematic review | Neoadjuvant chemo-immunotherapy trials pooled | Supports response and event-free survival signals across trials; cannot replace a head-to-head randomisation of neoadjuvant-only against perioperative treatment | FRCS Atlas draft; not checked |
 

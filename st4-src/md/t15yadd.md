@@ -335,3 +335,36 @@ In patients over 45 with isolated, mobile, painful rib fractures without a true 
 All nine papers suggested benefit in pain, lung function, quality of life and return to work, but they are small, uncontrolled or single cases, with short follow-up; the authors called for prospective controlled trials. The comparator data come largely from a separate non-operative cohort (Kerr-Valentic), not from head-to-head comparison.
 
 Viva line: "A 2012 BET was positive on low-level data. The subsequent randomised trials in non-ventilated non-flail patients found no benefit, and EAST makes no recommendation, so non-flail fixation is for selected patients (refractory pain, failing spirometry, non-union) and ideally within a trial."
+
+## ATLS 10th edition: needle decompression site and thoracotomy thresholds for haemothorax (secondary reports)
+
+Added 3 December 2026. The ATLS 10th edition manual (American College of Surgeons, 2018) is not free and was not read. What follows comes from three open secondary sources, each labelled: (1) SGEM Xtra, "The top 10 changes to ATLS 10th edition", 26 August 2018, an interview with Neil Parry, a member of the ACS ATLS Committee, giving his personal list; (2) RCEMLearning reference "Thoracic trauma" (Gavin Lloyd; published 30 August 2023), whose ATLS table is cited to the 9th edition; (3) Trauma Bundle, "Thoracic trauma", 26 February 2025, citing Henry S, "ATLS 10th edition offers new insights into managing trauma patients", Bull Am Coll Surg, June 2018 (the Bulletin article itself could not be opened). No verbatim 10th-edition text was obtained; two open-access papers that quote it (PMC10998708, PMC10174999) were refused.
+
+### Needle decompression site
+
+| Source | Adults | Children |
+|---|---|---|
+| ATLS 10th edition, as reported by an ATLS committee member (SGEM) | 4th to 5th intercostal space, anterior axillary line | Not stated |
+| ATLS 10th edition, as reported by Trauma Bundle citing the ACS Bulletin | 5th intercostal space, just anterior to the mid-axillary line | Not stated |
+| RCEMLearning 2023 (UK emergency medicine) | 4th to 5th intercostal space, just anterior to the mid-axillary line | 2nd intercostal space, mid-clavicular line (Resuscitation Council UK paediatric guidance) |
+| NICE NG39 (already in this tab) | Open thoracostomy then a chest drain where the skill exists; needle decompression otherwise | Same |
+
+- The three reports agree on the move from the 2nd space anteriorly to the 4th or 5th space laterally in adults. They differ on the landmark wording (anterior axillary line, or just anterior to the mid-axillary line). Either answer describes the same lateral site; say "5th space, just anterior to the mid-axillary line".
+- Reason given by RCEMLearning: a 4.5 cm 14G cannula failed to reach the pleura through the 2nd space in about a third of patients in one CT study.
+- Finger thoracostomy uses the same lateral site in adults and children (RCEMLearning).
+- Other 10th-edition thoracic changes on the SGEM list: smaller chest tubes for haemothorax (RCEMLearning gives 28 to 32F) and emphasis on early management of blunt aortic injury. Shock: one litre of crystalloid, then early balanced blood products.
+
+!fig f80_decompression_sites | Needle decompression sites: the older anterior site and the lateral site now reported for adults. Drawn for these notes from the secondary reports of ATLS 10th edition named above, RCEMLearning 2023 and NICE NG39.
+
+### Haemothorax: when to open the chest
+
+| Trigger | Figure | Source as read |
+|---|---|---|
+| Immediate drainage | 1,500 mL, or one third of blood volume | ATLS table in RCEMLearning (cited to the 9th edition) |
+| Continuing loss | More than 200 mL an hour for 2 to 4 hours | Same |
+| Transfusion | Continuing need for blood | Same |
+| Massive haemothorax, 10th edition as reported | 1,500 mL at once or 200 mL an hour (the page says for 3 to 4 hours) | Trauma Bundle, citing the ACS Bulletin |
+
+- The 200 mL an hour figure matches TSRA ch. 114 and differs from the 250 mL an hour in ch. 115 (both already in this tab). For ATLS, quote 1,500 mL at once or 200 mL an hour for 2 to 4 hours, and add that physiology decides, not the bottle.
+- Whether the 10th edition's own wording is "2 to 4 hours" could not be confirmed from the manual; the only source giving 2 to 4 hours cites the 9th edition.
+- RCEMLearning also notes: thoracotomy for tamponade if within 10 minutes of arrest; pericardiocentesis only as a temporising step when nobody can open the chest.

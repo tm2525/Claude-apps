@@ -31,7 +31,7 @@ Added 21 November 2026 from NICE, Lung cancer: diagnosis and management (NG122),
 !fig f13_staging_compare | Mediastinal staging after negative endosonography: NICE NG122 (read 21 November 2026) against ERS/ESGE/ESTS 2026 (abstract-level points already confirmed in these notes). Drawn for these notes
 
 - Both send enlarged or PET-positive nodes to endosonography first, ahead of mediastinoscopy.
-- They differ after a negative systematic EBUS/EUS. NICE (1.2.22) still says consider surgical staging if suspicion stays high. The ERS/ESGE/ESTS 2026 guideline (Eur Respir J 68:2600097) does not recommend routine confirmatory mediastinoscopy. That reading of the 2026 guideline comes from its abstract, as recorded in Thoracic 6. I could not open its full recommendations today.
+- They differ after a negative systematic EBUS/EUS. NICE (1.2.22) still says consider surgical staging if suspicion stays high. The ERS/ESGE/ESTS 2026 guideline (Eur Respir J 68:2600097) does not recommend routine confirmatory mediastinoscopy. That reading of the 2026 guideline comes from its abstract, as recorded in Thoracic 6. I could not open its full recommendations today. (checked 3 December 2026 against the full text: confirmed. Add-on mediastinoscopy after a negative systematic endosonography is not recommended, strong, low certainty; the guideline keeps an exception where the risk of a false negative is high — see the section added 3 December 2026)
 - The 2014 ESTS guideline in this tab (De Leyn) advised video-assisted mediastinoscopy after a negative endosonography of CT-enlarged or PET-positive nodes (grade IB). The exception was a well-performed negative endosonography in experienced centres. The 2026 European guideline moves away from that. NICE 1.2.22 sits between the two: surgical staging is to be considered, and only when suspicion stays high.
 - Synchronous tumours: 1.2.23 is NICE's only statement. Prove a second lesion is a metastasis before denying curative treatment.
 
@@ -449,3 +449,116 @@ The drawing is in Thoracic 8, MDT course case 21 (f75_cystic_patterns).
 Both record both measurements. In an MDT or viva say which you used and why. The course's learning points (slide 225): cystic lesions are staged like solid and part-solid ones; a small solid component does not reassure, and a cystic morphology does not mean non-invasive; interval change is hard to quantify, so compare like-for-like reconstructions.
 
 Course cases: a cystic right upper lobe lesion with PET-positive N1 nodes in a 74-year-old screening patient (Case 21), and a large cystic right upper lobe tumour, avid on PET, proved by CT-guided biopsy (Case 22). Both in Thoracic 8.
+
+## ERS/ESGE/ESTS 2026 endosonography guideline, read in full: staging, restaging, central tumours, adrenal, training
+
+Added 3 December 2026 from: ERS/ESGE/ESTS clinical practice guidelines on endobronchial and oesophageal endosonography for the diagnosis and staging of lung cancer. Eur Respir J 2026;68(2):2600097, doi:10.1183/13993003.00097-2026 (task force chairs P. Vilmann and J.T. Annema, junior chair D.A. Korevaar; the byline was not shown on the page read). Read from the journal's online full text through a summarising tool: introduction, methods, all eight PICO questions, all four narrative questions, discussion, Box 1 and the research table. Key numbers were asked for twice. Not seen: the boxes of Figure 1 (only its caption and footnotes loaded), the forest plots, the supplementary appendices and the end of the reference list.
+
+This replaces the abstract-only reading in the "NICE against the 2026 European guideline" note above and in Thoracic 6. The abstract-based lines were right; this section adds the strengths, certainty and the evidence behind them.
+
+### Method
+
+- Joint task force of 22: 16 from ERS, 4 from ESGE, 2 from ESTS, with a patient representative rating outcomes. New searches (MEDLINE and Embase) to April 2025. GRADE. Agreement needed 70%.
+- Twelve questions: eight PICO, four narrative. It is a new guideline replacing the 2015 version.
+- Terms: EUS-B means oesophageal ultrasound done with the EBUS scope. Targeted staging means sampling only the nodes that look suspicious on PET-CT ("hit and run"). Systematic staging means examining every station.
+
+### Who needs tissue staging of the mediastinum
+
+Nodes suspicious on imaging, or a higher risk of occult spread: a primary that is not FDG-avid, larger than 3 cm, or central (introduction and Figure 1 footnote). This matches the ESTS 2014 triggers already in this tab, except that suspected N1 is not listed separately in the text read.
+
+### Recommendations
+
+| Question | Recommendation | Strength | Certainty |
+|---|---|---|---|
+| 1. Endosonography or mediastinoscopy for staging | Endosonography | Strong, for | Low |
+| 2. Systematic or targeted | Systematic | Conditional, for | Very low |
+| 3. EBUS-TBNA plus EUS(-B)-FNA, or EBUS-TBNA alone | Combined; systematic EBUS alone is an acceptable alternative | Conditional, for | Moderate |
+| 4. Add-on mediastinoscopy after negative systematic endosonography | Not recommended | Strong, against | Low |
+| 5. Restaging stage III after induction | Endosonography rather than mediastinoscopy | Conditional, for | Very low |
+| 6. Central tumour beside the airway, not seen at bronchoscopy | EBUS-TBNA of the tumour | Strong | Moderate |
+| 7. Central tumour beside the oesophagus, not seen at bronchoscopy | EUS(-B)-FNA of the tumour | Strong | Moderate |
+| 8. Left adrenal | Either EUS-B-FNA or EUS-FNA | Conditional | Moderate |
+| N1. Training | Learn first on simulators | Conditional | Low |
+| N1. Competence | Prove it with validated assessment, not a procedure count | Conditional | Low |
+| N2. Needles | Not enough evidence for anything beyond standard 21G or 22G | Conditional | Low |
+| N3. Cryobiopsy | Not enough evidence for routine use | Conditional | Very low |
+| N4. PD-L1 | EBUS-TBNA samples are usually suitable | Conditional | Very low |
+
+!fig f80_endosono_pathway | Endosonography in suspected or proven NSCLC. Drawn for these notes from the text of the ERS/ESGE/ESTS 2026 guideline (PICO 1 to 8 and the footnotes of its Figure 1); the published figure itself was not seen.
+
+### Evidence behind the staging questions
+
+| Point | Figures |
+|---|---|
+| Sensitivity for N2/N3, six studies | Endosonography 0.85 (0.80 to 0.89); mediastinoscopy 0.77 (0.68 to 0.84); p = 0.06 |
+| Adverse events in those studies | 3 in 661 after endosonography; 17 in 656 after mediastinoscopy (bleeding 6, recurrent nerve injury 2, wound infection 2, tracheal injury 1) |
+| Serious events, large review | EBUS-TBNA 0.05% (5 of 9,119); EUS-FNA 0.30% (18 of 6,042); no deaths |
+| ASTER long term | 5-year survival 34.7% against 35.3%; median 31 against 33 months; no difference |
+| Systematic against targeted, prospective study of 229 | Sensitivity 77% against 73%; NPV 84% against 81%; upstaging 3.5% |
+| PET-occult mediastinal disease found by systematic sampling | 12% of 155 in one study, treatment changed in all |
+| EBUS-TBNA alone, 13 studies, 1,669 patients | Pooled sensitivity 0.75 (0.66 to 0.82) |
+| Gain from adding EUS(-B) | 0.11 on average (0.08 to 0.17); the one RCT (Oki 2024) found 75.0% against 79.3%, p = 0.70 |
+| Serious events with the combined test | 5 of 1,669 (0.3%), all from the EBUS part; no mediastinitis |
+
+Why question 1 is strong on low-certainty evidence: similar accuracy, clearly fewer complications, quicker recovery and no need for theatre.
+
+What "systematic" means in practice: definitions vary between studies. The task force's minimum is to look at every station that drains the tumour, including 4R, 4L and 7, and to sample when the ultrasound appearance suggests malignancy. Some centres also sample every node of 5 mm or more, or at least three stations; the guideline lists the best method as a research need. TNM 9 gives a further reason: N2a against N2b needs every station assessed.
+
+### Add-on mediastinoscopy (question 4)
+
+| MEDIASTrial and supporting reviews | Figures |
+|---|---|
+| Yield of add-on mediastinoscopy | N2/N3 in 8.0% (14 of 175); number needed to test 12.5 |
+| Unforeseen N2/N3 at resection | 8.8% with immediate resection, 7.7% after mediastinoscopy; non-inferior (difference 1.03%, upper limit 7.2%, p = 0.0144) |
+| Major morbidity and 30-day mortality | 12.9% against 15.4% (p = 0.49) |
+| Complications of add-on mediastinoscopy (review) | 6.0%; recurrent laryngeal nerve injury 2.8% |
+| Survival and quality of life | No difference over 2 years |
+| Review of EBUS alone against EBUS then mediastinoscopy | NPV 79.2% against 91.8%; number needed to test 23.8 |
+| Patient preference (97 patients) | 39% would always have it, 38% never |
+
+The MEDIASTrial figures (8.8%, 7.7%, 8.0%) agree with those already in Thoracic 7 and the course slides. The task force keeps one exception: consider mediastinoscopy when the risk of a false-negative endosonography is high. That is close to NICE 1.2.22 (consider surgical staging if suspicion stays high), so the two documents differ less than the abstract suggested: both drop routine confirmation, both allow it for high suspicion.
+
+### Restaging after induction (question 5)
+
+- No study compares the two tests. Nine endosonography studies (522 patients) and nine mediastinoscopy studies (596 patients).
+- Sensitivity for residual N2/N3: endosonography 0.64 (0.54 to 0.73); mediastinoscopy 0.66 (0.56 to 0.74); p = 0.82.
+- Complications: none in 388 endosonography patients; 12 major in 352 mediastinoscopy patients (3.4%), including one death from haemorrhage and four recurrent nerve injuries.
+- Limits: almost all data come from chemotherapy or chemoradiotherapy, before immunotherapy, and most mediastinoscopies were not video-assisted.
+- Viva point: either test misses about one third of persistent nodal disease, so a negative restaging test is weak evidence of downstaging. The guideline text read gives no instruction on what to do after a negative restaging endosonography; the ESTS 2014 advice in this tab (confirm surgically) is not repeated.
+
+!fig f80_endosono_sensitivity | Pooled sensitivity for mediastinal nodal disease at staging and at restaging. Drawn for these notes from the figures quoted in the ERS/ESGE/ESTS 2026 guideline, PICO 1, 3, 4 and 5.
+
+### Central tumours and the left adrenal (questions 6 to 8)
+
+| Use | Evidence | Result |
+|---|---|---|
+| EBUS-TBNA of a central tumour | 19 studies, 1,711 patients | Yield 0.89; sensitivity for cancer 0.92; adverse events 4.5%, nearly all minor bleeding or desaturation; 2 pneumothoraces |
+| EUS(-B)-FNA of a para-oesophageal tumour | 20 studies, 691 patients | Yield 0.90; sensitivity 0.92; adverse events 1.4% |
+| Left adrenal, head-to-head study of 44 | Both tests in one sitting | Success 89% (EUS-B) against 93% (EUS); sensitivity 87% against 83% |
+| Left adrenal, pooled non-comparative | 18 studies | Gland seen in 84% with EUS-B against 99% with EUS (p = 0.03); no major complication in 1,414 patients |
+
+Practical meaning: one EBUS scope can diagnose the primary, stage the mediastinum and sample the left adrenal in one sitting. EUS-B does worse in inexperienced hands.
+
+### Training, needles, cryobiopsy, PD-L1 (narrative questions)
+
+- Trainee-performed EBUS takes longer, needs more sedation, has more complications and a lower yield. Learning curves ran from about 10 to several hundred procedures, so a fixed number cannot certify competence.
+- Simulation works; a multicentre RCT found virtual-reality training more efficient than apprenticeship. Short spaced sessions beat full-day courses. Pass a test on the simulator, then supervised practice, then a clinical assessment before independent practice.
+- Needles: 19G, 25G and the Franseen 22G biopsy needle gave no consistent gain over 21G or 22G. The one RCT of the Franseen needle (154 patients) found no difference in sensitivity or in suitability for PD-L1 (80.0% against 76.7%) or molecular testing.
+- Cryobiopsy through the EBUS scope: 14 studies, 1,206 patients, no major complications. Higher overall yield (0.91 against 0.69), but the gain was in lymphoma and benign disease; no study showed a gain for lung cancer.
+- PD-L1: 33 studies; samples adequate (usually 100 tumour cells or more) in 0.90 (0.85 to 0.94); agreement with histology 65 to 92%, median 83%.
+
+### What changed from the 2015 guideline (Box 1)
+
+1. Systematic EBUS-TBNA is now stated as the standard, with the combined test as the ideal.
+2. Add-on mediastinoscopy after a negative systematic endosonography is no longer suggested.
+3. EUS-B for the left adrenal is now accepted; in 2015 it was experimental.
+4. Needles and cryobiopsy were reviewed: not enough evidence for lung cancer.
+5. EBUS-TBNA is suggested for PD-L1 testing; 2015 said nothing.
+
+The authors' own summary: mediastinoscopy no longer has a primary role in staging.
+
+### Viva angle
+
+- "EBUS is negative in a PET-positive 4R node. Operate?" Ask whether the EBUS was systematic and the sample adequate (lymphocytes present). If so, the 2026 European guideline and MEDIASTrial support resection without mediastinoscopy; NICE 1.2.22 and the guideline's own exception allow surgical staging when suspicion of a false negative is high.
+- "Why a strong recommendation on low-certainty evidence?" Equal accuracy with about a fifth of the complications (3 in 661 against 17 in 656).
+- "How good is restaging?" Sensitivity about 65% by either route.
