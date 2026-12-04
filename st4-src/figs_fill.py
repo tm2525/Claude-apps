@@ -22635,6 +22635,214 @@ def k3_vo2():
     return svg(148, b)
 
 
+# ---- figs_K11.py
+
+
+
+def k25_wilkins():
+    """Wilkins echo score: four components, grades 1 to 4, and the total with the 8 cut-off (Wilkins 1988; descriptors via Anesth Analg 2016 Table 1)."""
+    b = T(12, 22, 'Wilkins score: four features, each 1 to 4, added to give 4 to 16', 'f-h', 'start')
+    rows = [('Mobility', ['Highly mobile;', 'tips only'], ['Mid and base', 'reduced'], ['Moves forward', 'mainly at base'], ['No or minimal', 'forward motion']),
+            ('Thickening', ['Near normal', '4 to 5 mm'], ['Mid leaflet;', 'margins marked'], ['Whole leaflet', '5 to 8 mm'], ['Marked', 'over 8 to 10 mm']),
+            ('Calcification', ['Single bright', 'area'], ['Scattered,', 'margins only'], ['Into mid', 'leaflet'], ['Most of the', 'leaflet']),
+            ('Subvalvar', ['Just below', 'the valve'], ['Up to 1/3 of', 'chordal length'], ['To distal', 'third'], ['All chords, to', 'papillary muscle'])]
+    x0, cw, rh, y0 = 132, 146, 46, 44
+    for g in range(4):
+        b += T(x0 + g * cw + cw / 2, y0 + 4, f'Grade {g + 1}', 'f-h')
+    cls = ['ok', 'b0', 'b1', 'warn']
+    for r, row in enumerate(rows):
+        y = y0 + 14 + r * (rh + 6)
+        b += T(x0 - 10, y + rh / 2 + 5, row[0], 'f-h', 'end')
+        for g in range(4):
+            b += box(x0 + g * cw + 3, y, cw - 6, rh, row[g + 1], cls[g], 'f-s')
+    y = y0 + 14 + 4 * (rh + 6) + 18
+    b += T(12, y + 4, 'Total', 'f-h', 'start')
+    xa, xb = 70, 700
+    sx = lambda v: xa + (xb - xa) * (v - 4) / 12
+    b += f'<rect x="{sx(4)}" y="{y + 14}" width="{sx(8.5) - sx(4)}" height="34" rx="6" class="f-ok"/>'
+    b += f'<rect x="{sx(8.5)}" y="{y + 14}" width="{sx(16) - sx(8.5)}" height="34" rx="6" class="f-warn"/>'
+    b += T((sx(4) + sx(8.5)) / 2, y + 36, '8 or less: favourable for PMC', 'f-h')
+    b += T((sx(8.5) + sx(16)) / 2, y + 36, 'Over 8: unfavourable (ESC/EACTS 2025)', 'f-h')
+    for v in range(4, 17):
+        b += T(sx(v) if v < 16 else sx(16) - 4, y + 66, str(v), 'f-s')
+    b += T(12, y + 92, 'Does not score commissural calcium or fusion: check those separately (Table 8 contraindications).', 'f-s', 'start')
+    return svg(y + 104, b)
+
+
+def k25_duke():
+    """Duke-ISCVID 2023 and modified Duke: how majors and minors combine (Fowler 2023 Table 1; Li 2000)."""
+    b = T(12, 22, 'Endocarditis criteria: how major (M) and minor (m) criteria combine', 'f-h', 'start')
+    b += box(10, 40, 340, 110, ['DEFINITE (clinical)', '2 M', 'or 1 M + 3 m', 'or 5 m'], 'warn', 'f-h')
+    b += box(370, 40, 340, 110, ['DEFINITE (pathological)', 'Organism or active endocarditis', 'in vegetation, cardiac tissue,', 'explanted prosthesis, device or embolus'], 'warn', '')
+    b += box(10, 166, 340, 92, ['POSSIBLE', 'Duke-ISCVID and Li 2000: 1 M + 1 m, or 3 m', 'ESC 2023: 1 M + 1 or 2 m, or 3 to 4 m'], 'b1', '')
+    b += box(370, 166, 340, 92, ['REJECTED (Duke-ISCVID)', 'Firm alternative diagnosis; no relapse', 'after under 4 days of antibiotics;', 'or does not meet possible'], 'b0', '')
+    b += box(10, 274, 700, 62, ['Duke-ISCVID adds: intraoperative inspection as a major criterion; PCR and sequencing;',
+                               'E. faecalis typical; no timing or separate-site rule for cultures; echo minor criterion removed'], 'ok', 'f-s')
+    return svg(346, b)
+
+
+def k25_syntax():
+    """SYNTAX score bands and the ESC 2024 left main and 2018 three-vessel classes for PCI (Cardiac 5)."""
+    b = T(12, 22, 'SYNTAX score bands and what they do to the PCI recommendation', 'f-h', 'start')
+    xa = 150
+    pos = {0: 150, 22: 360, 32: 540, 60: 700}
+    sx = lambda v: pos[v]
+    bands = [(0, 22, 'ok', 'Low: 22 or less'), (22, 32, 'b1', 'Intermediate: 23 to 32'), (32, 60, 'warn', 'High: 33 or more')]
+    for lo, hi, cls, lab in bands:
+        b += f'<rect x="{sx(lo)}" y="40" width="{sx(hi) - sx(lo) - 2}" height="34" rx="6" class="f-{cls}"/>'
+        b += T((sx(lo) + sx(hi)) / 2, 62, lab, 'f-h')
+    for v in (0, 22, 32, 60):
+        b += T(sx(v), 90, str(v) if v < 60 else '60+', 'f-s')
+    b += T(xa, 104, '(bands not drawn to scale)', 'f-s', 'start')
+    rows = [('Left main (2024)', ['PCI an alternative', 'if as complete: I A'], ['PCI should be', 'considered: IIa A'], ['2018 III B removed; high', 'surgical risk: PCI IIb B']),
+            ('3-vessel (2018)', ['PCI I A', '(diabetes IIb A)'], ['PCI III A', ''], ['PCI III A', ''])]
+    y = 116
+    for lab, a, c, d in rows:
+        b += T(xa - 10, y + 27, lab, 'f-h', 'end')
+        for (lo, hi), txt in zip([(0, 22), (22, 32), (32, 60)], [a, c, d]):
+            b += box(sx(lo) + 1, y, sx(hi) - sx(lo) - 4, 46, [t for t in txt if t], 'b0', 'f-s')
+        y += 54
+    b += T(12, y + 14, 'Score = sum over lesions of segment weight x2 (50 to 99%) or x5 (occlusion), plus adverse-feature points.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+def k25_cha2ds2va():
+    """CHA2DS2-VA points and anticoagulation thresholds (ESC 2024 AF; ESC 2026 HF Table 18)."""
+    b = T(12, 22, 'CHA2DS2-VA: sex no longer scored (ESC 2024); maximum 8', 'f-h', 'start')
+    items = [('C', 'Heart failure', 1), ('H', 'Hypertension', 1), ('A2', 'Age 75+', 2), ('D', 'Diabetes', 1),
+             ('S2', 'Stroke, TIA, embolism', 2), ('V', 'Vascular disease', 1), ('A', 'Age 65 to 74', 1)]
+    w = 96
+    for i, (k, lab, p) in enumerate(items):
+        x = 12 + i * (w + 4)
+        b += f'<rect x="{x}" y="38" width="{w}" height="86" rx="9" class="f-{"b1" if p == 2 else "b0"}"/>'
+        b += T(x + w / 2, 64, k, 'f-h') + T(x + w / 2, 84, lab if len(lab) < 14 else [lab[:lab.rfind(" ", 0, 14)], lab[lab.rfind(" ", 0, 14) + 1:]], 'f-s')
+        b += T(x + w / 2, 118, f'+{p}', 'f-n')
+    y = 142
+    b += box(12, y, 220, 58, ['0', 'Score gives no indication'], 'ok', '')
+    b += box(250, y, 220, 58, ['1', 'Anticoagulation: IIa'], 'b1', '')
+    b += box(488, y, 220, 58, ['2 or more', 'Anticoagulation: I'], 'warn', '')
+    b += T(12, y + 82, 'HCM or cardiac amyloid: anticoagulate whatever the score. Old CHA2DS2-VASc added 1 for female sex.', 'f-s', 'start')
+    return svg(y + 94, b)
+
+
+# ---- figs_K12.py
+
+
+
+def k26_cardiac_risk():
+    """RCRI (Lee 1999) and ThRCRI (Brunelli 2010, 2011): items, points and event rates by class."""
+    b = T(12, 22, 'Cardiac risk before lung resection: RCRI against the thoracic recalibration', 'f-h', 'start')
+    # left panel: RCRI
+    b += box(10, 36, 340, 30, 'RCRI (Lee 1999): 1 point each', 'b0', 'f-h')
+    items_l = ['High-risk surgery (lung resection counts)', 'Ischaemic heart disease', 'Heart failure',
+               'Cerebrovascular disease', 'Insulin treatment', 'Creatinine over 2.0 mg/dL']
+    y = 84
+    for it in items_l:
+        b += T(20, y, it, 'f-s', 'start') + T(340, y, '1', 'f-n', 'end')
+        y += 19
+    # right panel: ThRCRI
+    b += box(370, 36, 340, 30, 'ThRCRI (Brunelli 2010)', 'b1', 'f-h')
+    items_r = [('Ischaemic heart disease', '1.5'), ('Cerebrovascular disease', '1.5'),
+               ('Renal disease (creatinine over 2 mg/dL)', '1'), ('Planned pneumonectomy', '1.5')]
+    y2 = 84
+    for it, p in items_r:
+        b += T(380, y2, it, 'f-s', 'start') + T(700, y2, p, 'f-n', 'end')
+        y2 += 19
+    b += T(380, y2 + 2, 'Heart failure, insulin and surgery type dropped', 'f-s', 'start')
+    # event-rate bars
+    yb = 214
+    b += T(12, yb, 'Major cardiac complications by class (validation cohorts)', 'f-h', 'start')
+    sx = lambda v: v * 15.0
+    rows_l = [('0 factors', 0.4), ('1', 0.9), ('2', 7), ('3 or more', 11)]
+    rows_r = [('Class A', 0.9), ('Class B', 4.2), ('Class C', 8), ('Class D', 18)]
+    y = yb + 16
+    for (lab, v) in rows_l:
+        b += T(90, y + 15, lab, 'f-s', 'end')
+        b += f'<rect x="100" y="{y}" width="{max(2, sx(v))}" height="20" rx="4" class="f-b0"/>'
+        b += T(106 + sx(v), y + 15, f'{v:g}%', 'f-n', 'start')
+        y += 26
+    y = yb + 16
+    for (lab, v) in rows_r:
+        b += T(440, y + 15, lab, 'f-s', 'end')
+        b += f'<rect x="450" y="{y}" width="{max(2, sx(v) * 0.6)}" height="20" rx="4" class="f-b1"/>'
+        b += T(456 + sx(v) * 0.6, y + 15, f'{v:g}%', 'f-n', 'start')
+        y += 26
+    b += T(12, y + 14, 'RCRI: Lee 1999 validation cohort (1,422). ThRCRI: Brunelli 2011 external validation (2,621).', 'f-s', 'start')
+    b += T(12, y + 31, 'Score ranges of ThRCRI classes A to D not found. RCRI and ThRCRI bars use different scales.', 'f-s', 'start')
+    return svg(y + 44, b)
+
+
+def k26_lent():
+    """LENT score (Clive 2014): points and median survival by risk band."""
+    b = T(12, 22, 'LENT score for malignant pleural effusion (0 to 7)', 'f-h', 'start')
+    comps = [('L', ['Pleural fluid LDH', 'under 1500 IU/L: 0', 'over 1500: 1']),
+             ('E', ['ECOG PS', '0: 0 · 1: 1', '2: 2 · 3 to 4: 3']),
+             ('N', ['Blood neutrophil to', 'lymphocyte ratio', 'under 9: 0 · over 9: 1']),
+             ('T', ['Tumour type', 'meso, haem: 0', 'breast, gynae, renal: 1', 'lung, other: 2'])]
+    w = 170
+    for i, (k, lines_) in enumerate(comps):
+        x = 10 + i * (w + 6.7)
+        b += f'<rect x="{x}" y="36" width="{w}" height="110" rx="9" class="f-b0"/>'
+        b += T(x + w / 2, 60, k, 'f-big')
+        b += T(x + w / 2, 82, lines_, 'f-s')
+    bands = [('Low: 0 to 1', 'Median 319 days', 'ok'),
+             ('Moderate: 2 to 4', 'Median 130 days', 'b1'),
+             ('High: 5 to 7', 'Median 44 days', 'warn')]
+    w2 = 228
+    for i, (a, c, cls) in enumerate(bands):
+        x = 10 + i * (w2 + 8)
+        b += box(x, 162, w2, 54, [a, c], cls, 'f-h')
+    b += T(12, 238, 'Development cohort (n = 203). High risk: 65% alive at 1 month, 3% at 6 months.', 'f-s', 'start')
+    b += T(12, 255, 'AUC against ECOG alone: 0.77 v 0.66 at 1 month; 0.85 v 0.76 at 6 months.', 'f-s', 'start')
+    return svg(268, b)
+
+
+def k26_stumbl():
+    """STUMBL score (Battle 2014): score bands, probability of complications and action thresholds."""
+    b = T(12, 22, 'STUMBL score: probability of complications after blunt chest wall injury', 'f-h', 'start')
+    b += T(12, 42, 'Age 1 per 10 years from 10 · each rib fracture 3 · chronic lung disease 5 · '
+           'anticoagulant 4 · SpO2 2 per 5% below 94%', 'f-s', 'start')
+    rows = [('0 to 10', 13, 'ok'), ('11 to 15', 29, 'b0'), ('16 to 20', 52, 'b1'),
+            ('21 to 25', 70, 'b1'), ('26 to 30', 80, 'warn'), ('31 or more', 88, 'warn')]
+    x0, span = 130, 400
+    y = 58
+    for lab, v, cls in rows:
+        b += T(x0 - 10, y + 17, lab, 'f-s', 'end')
+        b += f'<rect x="{x0}" y="{y}" width="{span}" height="22" rx="4" class="f-track"/>'
+        b += f'<rect x="{x0}" y="{y}" width="{span * v / 100}" height="22" rx="4" class="f-{cls}"/>'
+        b += T(x0 + span * v / 100 + 8, y + 16, f'{v}%', 'f-n', 'start')
+        y += 30
+    # thresholds
+    b += line(30, 58 + 30 - 4, 700, 58 + 30 - 4, 'f-dash')
+    b += T(700, 58 + 30 - 8, '11 or more: admit', 'f-s', 'end')
+    b += line(30, 58 + 120 - 4, 700, 58 + 120 - 4, 'f-dash')
+    b += T(700, 58 + 120 - 8, '26 or more: consider ICU', 'f-s', 'end')
+    b += T(12, y + 12, 'Complication = death, pulmonary complication, ICU admission or stay of 7 days or more.', 'f-s', 'start')
+    b += T(12, y + 29, 'c-index 0.80 development, 0.96 validation (a rise the authors treat with caution).', 'f-s', 'start')
+    return svg(y + 42, b)
+
+
+def k26_clavien():
+    """Clavien-Dindo grades (Dindo 2004) as a ladder of the treatment needed."""
+    b = T(12, 22, 'Clavien-Dindo: the grade is set by the treatment the complication needed', 'f-h', 'start')
+    rows = [('I', 'Only antiemetics, antipyretics, analgesics, diuretics, electrolytes, physiotherapy', 'ok'),
+            ('II', 'Other drugs; blood transfusion; total parenteral nutrition', 'b0'),
+            ('IIIa', 'Surgical, endoscopic or radiological intervention, not under general anaesthesia', 'b1'),
+            ('IIIb', 'Intervention under general anaesthesia', 'b1'),
+            ('IVa', 'Life-threatening, needs IC or ICU: single organ dysfunction (dialysis included)', 'warn'),
+            ('IVb', 'Life-threatening, needs IC or ICU: multiorgan dysfunction', 'warn'),
+            ('V', 'Death of the patient', 'warn')]
+    y = 36
+    for g, txt, cls in rows:
+        b += f'<rect x="10" y="{y}" width="70" height="30" rx="7" class="f-{cls}"/>'
+        b += T(45, y + 20, g, 'f-h')
+        b += T(92, y + 20, txt, 'f-s', 'start')
+        y += 36
+    b += T(12, y + 10, 'Grade I includes a wound infection opened at the bedside. CNS events in grade IV exclude TIA.', 'f-s', 'start')
+    b += T(12, y + 27, 'Suffix "d" (disability): complication still present at discharge, needs follow-up.', 'f-s', 'start')
+    return svg(y + 40, b)
+
+
 # ---- figs_E1.py
 """Figures for the Emergencies page "Airway emergencies" (em1). Original schematics drawn from the notes."""
 

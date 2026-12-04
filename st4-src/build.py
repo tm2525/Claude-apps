@@ -74,7 +74,8 @@ SECTIONS = [
         ('k21', 'The 8 index procedures', 'card'), ('k22', 'Anatomy facts and numbers', 'card'),
         ('k23', 'Landmark trials in one line', 'card'), ('k24', 'Imaging thresholds: CT, TOE and nuclear', 'card'),
         ('fc1', 'Flashcards: angiography and pressure wire', 'card'), ('fc2', 'Flashcards: aortic root and ascending', 'card'),
-        ('fc3', 'Flashcards: endocarditis surgery timing', 'card')]),
+        ('fc3', 'Flashcards: endocarditis surgery timing', 'card'),
+        ('k25', 'Scores: cardiac and valve', 'card'), ('k26', 'Scores: thoracic, ICU and general', 'card')]),
     ('emerg', 'Emergencies', [
         ('em1', 'Airway emergencies', 'card'), ('em2', 'Chest emergencies', 'card'), ('em3', 'Cardiothoracic emergencies', 'card')]),
     ('ref', 'Reference', [
