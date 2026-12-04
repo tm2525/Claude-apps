@@ -262,3 +262,212 @@ Points on which the secondary reports differ:
 - The good practice statement. The press release gives it as shared decision-making and a multidisciplinary approach (as in the table above). The news summary gives it as a full assessment of suspected obstruction: history, respiratory examination, chest CT and blood tests, for non-malignant disease and before surgery. Which is correct needs the paper.
 
 Other points reported: obstruction is defined as 50% or more narrowing of the trachea or main bronchi; lung cancer is the commonest malignant cause; lesions are intrinsic, extrinsic or mixed. CHEST Physician adds that rigid bronchoscopy is preferred especially for proximal and critical obstruction, and that the panel answered 11 PICO questions.
+
+## Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change
+
+Added 4 December 2026 from: (1) Rivera GA, Morell F. Laryngeal papillomas. StatPearls, NCBI Bookshelf, updated 8 August 2023 (NBK562327), read online in full through a summarising tool. (2) Welschmeyer A, Berke GS. An updated review of the epidemiological factors associated with recurrent respiratory papillomatosis. Laryngoscope Investig Otolaryngol 2021;6(2):226-33, PMC8035934, full text read through a summarising tool. (3) Benedict JJ, Derkay CS. Recurrent respiratory papillomatosis: a 2020 perspective. Laryngoscope Investig Otolaryngol 2021;6:340-5, doi:10.1002/lio2.545, PMC full text read through a summarising tool. (4) Ivancic R, Iqbal H, deSilva B, Pan Q, Matrka L. Current and future management of recurrent respiratory papillomatosis. Laryngoscope Investig Otolaryngol 2018;3:22-34, doi:10.1002/lio2.132, PMC full text, first two-thirds read (the rest is the reference list). (5) Sechi I et al. Pulmonary involvement in recurrent respiratory papillomatosis: a systematic review. Infect Dis Rep 2024;16(2), doi:10.3390/idr16020016, PMC full text read. (6) Ovcinnikova O et al. A systematic literature review of the epidemiology, clinical, economic and humanistic burden in RRP. Respir Res 2024;25:430, doi:10.1186/s12931-024-03057-w, first half of the PMC full text read. (7) Abstracts only (PubMed, via Arca): Pai SI, Muniappan A et al., Lancet Respir Med 2022 (pulmonary RRP review, doi:10.1016/S2213-2600(22)00008-X); Ratsihorimanana R et al., Eur Respir J 2025 (OrphaLung/GETIF cohort, doi:10.1183/13993003.00618-2024); Fortes HR et al., Respir Med 2017 (state-of-the-art review) and J Bras Pneumol 2017 (CT findings in 16 patients); Novakovic D et al., J Infect Dis 2018; Meites E et al., Clin Infect Dis 2021; Cuestas G et al., Arch Argent Pediatr 2019 (case). (8) Derkay score items: NIH avelumab protocol NCT02859454 (ClinicalTrials.gov PDF, body read; the score form itself is an image and was not legible) and the medicalalgorithms.com calculator page (secondary; option lists only). The Derkay 1998 paper itself (Derkay CS et al., Laryngoscope 1998, PMID 9628513) was not opened.
+
+Already in this tab: the one-line entry "white, smooth, polypoid lesions that recur; malignant potential" in the Hattab 2024 table of airway appearances. Thoracic 19 (TSRA ch. 18) has the solitary adult papilloma row. This section adds the rest.
+
+!fig f83_rrp_sites | Where respiratory papillomas grow, from larynx to lung, with the numbers that matter at each level. Drawn for these notes from StatPearls 2023, Welschmeyer 2021, Ivancic 2018, Sechi 2024, Pai 2022 (abstract) and Fortes 2017 (abstract)
+
+### What it is
+- Benign squamous papillomas of the aerodigestive tract, caused by human papillomavirus, with a strong tendency to recur and spread along the airway; no cure exists (StatPearls).
+- Histology: hyperplastic stratified squamous epithelium over a central fibrovascular core; basal and parabasal hyperplasia and koilocytic atypia (StatPearls).
+- HPV is found in normal-looking laryngeal mucosa next to papillomas, which explains recurrence after apparently complete removal (Welschmeyer). The virus infects basal cells and may stay latent (StatPearls).
+
+### The virus
+
+| Type | Role | Source |
+|---|---|---|
+| HPV 6 and 11 | Cause most cases; low malignant potential | StatPearls; Welschmeyer |
+| HPV 6 against 11 (pooled) | HPV 6 in 56%, HPV 11 in 45%; HPV 6 or 11 in 91% of typed cases | Sechi 2024 |
+| HPV 11 | Linked to more aggressive disease and more surgery, but the evidence conflicts; in one study it shortened intervals between operations only in juvenile onset | Welschmeyer; Ovcinnikova |
+| HPV 16, 18 (and 31, 33, 39) | Uncommon causes of RRP | Welschmeyer; Benedict and Derkay; StatPearls |
+| HPV 16, 18, 31, 33, 35 | Linked to the solitary adult squamous papilloma, with more dysplasia and invasion | Thoracic 19 (TSRA ch. 18) |
+
+### Juvenile-onset against adult-onset disease
+
+| | Juvenile onset (JoRRP) | Adult onset (AoRRP) |
+|---|---|---|
+| Incidence (US, older estimates) | 4.3 per 100,000 children | 1.8 per 100,000 adults (Welschmeyer; StatPearls) |
+| Age at diagnosis | Mean about 5 years (Welschmeyer); median 3.4 years in a US cohort of 576 (Meites 2021) | Mean about 37 years (Welschmeyer) |
+| Transmission | Vertical, at delivery | Thought to be sexual (oral sex suggested), but the evidence on sexual behaviour is mixed (Welschmeyer; StatPearls) |
+| Risk factors | Maternal HPV at delivery (recent genital warts), vaginal delivery, first-born child, teenage mother (Welschmeyer; StatPearls) | Smoking worsens the course (Welschmeyer) |
+| Behaviour | More aggressive: more obstruction, more sites, faster regrowth, more operations (StatPearls). Onset before 5 years is an independent marker of severity (Benedict and Derkay) | Usually milder (StatPearls); dysplasia in 50% against 10% in juvenile onset (Ovcinnikova) |
+
+- Sex ratio is about equal (Welschmeyer).
+- Burden: about 4 operations a year on average (Welschmeyer); juvenile-onset patients in the US 4.4 to 5.1 a year, and 7% have had over 100 operations in a lifetime (Ovcinnikova).
+- In the Australian surveillance 13 of 15 new cases were born vaginally and 60% were first-born (Novakovic 2018).
+
+### Sites
+- Larynx is the commonest site, especially the true vocal folds. Order after that: infrahyoid supraglottis, anterior commissure, subglottis, suprahyoid supraglottis, trachea, piriform sinus, oropharynx (Welschmeyer).
+- Papillomas favour squamociliary junctions (transition zones). Injury to normal mucosa creates new iatrogenic junctions and new foci (StatPearls). New lesions appear next to old ones in 66 to 83% (Welschmeyer).
+- Distal spread to trachea and bronchi marks more severe disease (Ivancic) and is commoner in juvenile onset (Ovcinnikova).
+- Lung parenchyma: pooled prevalence 8% (95% CI 4 to 14%; range 1 to 35% across 11 studies, 1,382 patients) (Sechi 2024); "up to 8.9%" (Pai 2022, abstract). The pooled difference between juvenile and adult onset (5%) was not significant (Sechi). In a French cohort of 122 adults with lower-tract disease, the lung was involved in 85% of juvenile-onset and 15% of adult-onset cases (Ratsihorimanana 2025, abstract).
+- Factors linked to lung involvement in that cohort: juvenile onset, repeated debulking and malignant transformation (Ratsihorimanana, abstract). Tracheostomy is a recognised association (see part 2).
+
+### Presentation and differential
+- Symptoms: hoarseness, voice loss, stridor, respiratory distress, mouth breathing, foreign-body sensation, snoring; dysphonia is commoner in adults (Welschmeyer). Lower airway disease gives chronic cough, wheeze, chronic dyspnoea and recurrent infection (Fortes 2017, abstracts).
+- RRP is the second commonest cause of hoarseness in children (StatPearls).
+- Misdiagnosis: a 6-year-old treated for "refractory asthma" had extensive tracheobronchial and lung papillomatosis with no laryngeal disease; the authors advise considering it in any child with atypical or treatment-resistant asthma (Cuestas 2019, case report, abstract). Variable symptoms delay diagnosis (Welschmeyer). Unexplained chronic cough deserves bronchoscopy (Ling 2023, case report, abstract).
+- Differential at the larynx (StatPearls): malignant or premalignant (leukoplakia, squamous carcinoma, verrucous carcinoma; biopsy separates them) and benign (granuloma, nodules, Reinke oedema; stroboscopy usually separates them). In the trachea and bronchi the wider differential of endobronchial tumours is in Thoracic 19.
+
+### Bronchoscopy and CT
+
+| Test | What it shows | Source |
+|---|---|---|
+| Laryngoscopy and bronchoscopy | Pink to white, grape-like clusters, sessile or pedunculated, each frond with a central vascular core; narrow-band imaging shows the cores as blue dots | StatPearls |
+| Bronchoscopy | The most reliable diagnostic test: sees central lesions, gives tissue, plans treatment | Fortes 2017 (abstract) |
+| Biopsy with HPV typing | Definitive diagnosis | StatPearls; Kohli 2025 consensus (abstract) |
+| CT chest | Nodular lesions in the trachea in 14 of 16 (87.5%); solid lung nodules 87.5%; cavitating nodules 81%; masses 37.5%; air trapping 19%; consolidation 19%; lung disease bilateral in every case; malignant change in 5 of 16 | Fortes 2017, J Bras Pneumol (abstract) |
+| CT pattern of lung disease | Many multilobulated nodules of various sizes, often cavitated, scattered through both lungs | Fortes 2017, Respir Med (abstract) |
+
+CT is not needed for laryngeal disease alone but is the test for lower airway and lung involvement (StatPearls). A new solid mass among cavitating nodules should raise the question of carcinoma (Fortes 2017; see below).
+
+### Staging: the Derkay score
+- Two parts: an anatomical score and a clinical (functional) score (medicalalgorithms.com, secondary). Used at diagnosis and to follow response to treatment.
+- Anatomical: each subsite of pharynx, larynx and trachea scored 0 (none), 1 (surface lesion), 2 (raised lesion), 3 (bulky lesion), and the subsite scores are added (Ivancic 2018; NIH protocol NCT02859454).
+- Clinical items (secondary source, option lists only): voice (normal, abnormal, absent); stridor (none, on activity, at rest); urgency of intervention (scheduled, elective, urgent, emergency); today's respiratory distress (none, mild, moderate, severe, extreme). The points for each option were not found in a primary source.
+- In trials: an anatomical score of 10 or more was needed to enter the NIH avelumab trial; partial response was a fall of 30% or more in the anatomical score, progression a rise of 50% or more (NCT02859454 protocol).
+- The score is higher in juvenile onset; in adults a higher anatomical score goes with a worse Voice Handicap Index (Welschmeyer).
+
+### Malignant transformation to squamous carcinoma
+
+| Measure | Value | Source |
+|---|---|---|
+| Overall RRP | 1 to 4% (StatPearls); 2 to 4% (Welschmeyer); about 2%, spontaneous rate 2 to 3% (Ivancic) | as stated |
+| Adult onset | Direct malignant degeneration 4.5% | Ovcinnikova 2024 |
+| Pulmonary RRP | 32 times the lifetime risk of the RRP population | Pai 2022 (abstract); Kohli 2025 consensus (abstract) |
+| Lung tumour among patients with lung involvement | Pooled 4% (range 1 to 13%) | Sechi 2024 |
+| Cohort with lower-tract disease | 42 of 122 (34%): trachea 6, lung 36; lung involvement was the only factor linked to transformation | Ratsihorimanana 2025 (abstract) |
+| Mortality in that cohort | 16%; risk factors juvenile onset, lung involvement, malignant change | Ratsihorimanana 2025 (abstract) |
+
+Risk factors to quote:
+- Lung involvement (strongest and most consistent).
+- Adult onset (more dysplasia).
+- Smoking: smokers who developed carcinoma had more debulking procedures (6.6 against 2.0) (Ovcinnikova); other studies found smoking independent of transformation risk (Welschmeyer). Treat as uncertain.
+- HPV 11: suggested in case series and in the lung subgroup (Sechi), but not proven.
+- Long-standing disease: transformation has been reported more than 10 years after lung disease began, including while on bevacizumab (US national survey 2017, abstract, see part 2) and after 12 years of stable tracheobronchial disease (Ling 2023, case report).
+- High-risk types: a 21-year-old with HPV 11 and 16 developed stage IV lung squamous carcinoma (Ahmed 2023, case report, abstract).
+
+### Viva lines
+- "Which HPV types?" 6 and 11, low risk; 16 and 18 uncommon. HPV 11 may be more aggressive.
+- "Why does it recur?" Latent virus in normal-looking mucosa around the papilloma.
+- "Which patients get lung disease?" Juvenile onset, many operations, tracheal disease, tracheostomy; about 8% overall.
+- "Why does lung disease matter?" 32 times the risk of squamous carcinoma.
+
+## Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012
+
+Added 4 December 2026 from the sources of part 1 plus: (1) US Food and Drug Administration. FDA approves first immunotherapy for recurrent respiratory papillomatosis. Press announcement, 14 August 2025 (fda.gov), read online. (2) FDA. Summary Basis for Regulatory Action, BLA 125832/0, Papzimeos (zopapogene imadenovec-drba), 14 August 2025 (fda.gov/media/188592), read through a summarising tool in two passes. (3) Norberg SM et al. PRGN-2012 gene therapy in adults with RRP: a pivotal phase 1/2 clinical trial. Lancet Respir Med 2025, doi:10.1016/S2213-2600(24)00368-0, abstract (PubMed via Arca). (4) Norberg SM et al. Sci Transl Med 2023 (phase 1, PRGN-2012), abstract. (5) Best SR et al., RRP Foundation position statement on the management of adults with RRP. Laryngoscope 2026, doi:10.1002/lary.70379, abstract (institutional repository page). (6) Kohli N, Pai SI, Sidell DR et al. A clinical consensus statement on pulmonary RRP. Laryngoscope 2025;135:4642-50, doi:10.1002/lary.32463, abstract and highlighted recommendations only. (7) Balai E et al. (Charing Cross, London). Adjuvant treatments for RRP: descriptive review and proposed management guideline in adults. J Laryngol Otol 2024;138:1133-43, doi:10.1017/S0022215124001026, abstract only (paywalled). (8) Abstracts only (PubMed via Arca): Systemic bevacizumab for RRP: a national survey, Laryngoscope 2017;127:2225-9 (PMID 28657692); Efficacy of systemic bevacizumab for RRP with pulmonary involvement, Laryngoscope 2024;134:577-81 (PMID 37470254); Allen CT et al., J Immunother Cancer 2019 (avelumab phase II); Robbins Y et al., J Immunother Cancer 2021 (bintrafusp alfa); Broekema FI, Dikkers FG, Eur Arch Otorhinolaryngol 2008 (cidofovir side effects); Wierzbicka M et al., 2011 (cidofovir); Hallmo P, Naess O, 1991; Rioux M et al., 2013; Best SR et al., Laryngoscope 2020 (mouse papillomavirus in plume); Subbarayan RS et al., Laryngoscope 2020; Hey S et al., ELS/UEP Delphi consensus 2026 (occupational HPV); Nainani A et al., Respirol Case Rep 2025 (lobectomy). (9) Lei G et al. Tubeless airway management in JoRRP surgery before and after THRIVE. Ther Clin Risk Manag 2025;21:647-54, doi:10.2147/TCRM.S513941, full text read online. Padvi A, Padvi N. Cureus 2024;16:e74404 (emergency debulking, case report), full text read. (10) NICE interventional procedure overview IP 992 (IPG434): radiofrequency cold ablation (coblation) for respiratory papillomatosis, March 2012, read online. (11) TSRA Review ch. 18 (benign tumours of the lung), papilloma paragraphs re-read on disk.
+
+!fig f83_rrp_pathway | Adult RRP: debulking first, when to add medical treatment, the RRP Foundation 2026 order, and the pulmonary branch. Drawn for these notes from StatPearls 2023, RRP Foundation 2026 (abstract), Kohli 2025 (abstract) and Pai 2022 (abstract)
+
+### Surgery: repeated debulking
+Aim: remove papilloma, keep normal mucosa, accept some residual disease; damage to normal tissue creates new transition zones and webs (StatPearls). Standard is suspension microlaryngoscopy, with laser (CO2 at 10,600 nm preferred) as the traditional gold standard (StatPearls).
+
+| Tool | Points | Source |
+|---|---|---|
+| CO2 laser (10,600 nm) | Targets water, cuts and coagulates; less deep injury than photoangiolytic lasers in one report; 17% disease-free at 5 years in one series | Ivancic; Welschmeyer |
+| KTP laser (532 nm) | Photoangiolytic (targets haemoglobin); more coagulation, less collateral damage than pulsed dye; can be used awake in the office in adults | Ivancic; Welschmeyer |
+| Pulsed dye laser (585 nm) | Photoangiolytic; less coagulation than KTP | Ivancic |
+| Microdebrider | Good for bulky disease, shorter operations, no thermal injury; risk of fold injury and scarring; often combined with laser | Ivancic; Welschmeyer |
+| Cold steel | More complications and worse voice than laser in reported series (surgeon-dependent) | Ivancic |
+| Coblation | Plasma field at about 60 to 65 °C, meant to reduce thermal damage and viral seeding (NICE); less bleeding but more thermal damage than other tools (Welschmeyer); NICE IP overview: 32 patients in small series only | NICE IP 992; Welschmeyer |
+| Laser drawbacks | Cost, staffing, rare airway fire, deep tissue and tracheal injury, tracheo-oesophageal fistula, anterior commissure web, subglottic stenosis | Ivancic; Welschmeyer |
+
+New adult cases should first be treated in theatre; office procedures suit established, limited disease (Ivancic). Delay of more than a year to first excision was linked to more procedures later (Ovcinnikova).
+
+### Why tracheostomy is avoided
+- It creates a new squamociliary transition zone and promotes distal spread; avoid unless absolutely necessary, and try intubation with a flexible bronchoscope or videolaryngoscope first (StatPearls).
+- The stoma is a site for rapid colonisation and spread; if one is unavoidable, decannulate as soon as the disease is controlled (Ivancic; Padvi 2024).
+- Lung papillomatosis should be suspected in any RRP patient with a tracheostomy (Xiao 2015, case report, abstract). Pai 2022 linked pulmonary involvement with tracheostomy and tracheal disease (as cited by Sechi 2024; the Pai full text was not opened).
+- How often it is still needed: 2 of 8 (Liu 2023) and 4 of 17 (Barbosa 2026) children with aggressive disease in small series (abstracts).
+
+### When to add an adjuvant
+- More than 4 procedures in a year, rapid regrowth, airway compromise, or distal multisite spread (StatPearls). Cidofovir specifically: RRP Task Force advice is extralaryngeal spread or more than 6 operations a year (StatPearls; Welschmeyer); a 2013 task force survey suggested starting when debulking is needed every 2 to 3 months (Ivancic).
+- About 20% of patients need adjuvant therapy (Tran 2018, case report, abstract).
+- RRP Foundation 2026 (adults, abstract): offer HPV vaccination to all; type the virus and image the lungs; choose case by case between debulking as needed and medical treatment. For patients who want to avoid repeated procedures: HPV-specific immunotherapy first line; systemic bevacizumab second line for those without complete response (it must be continued to keep its effect). For those who choose debulking as needed: consider a local adjuvant.
+- UK view (Charing Cross, JLO 2024, abstract): systemic bevacizumab "appears to be the most effective adjuvant treatment currently available"; intralesional cidofovir has a high complete response rate in adults; Gardasil has preventive and therapeutic value; the INO-3107 DNA vaccine is promising. This predates the FDA approval of PRGN-2012.
+
+### Adjuvants
+
+| Agent | Evidence and use | Concerns | Source |
+|---|---|---|---|
+| Bevacizumab, intralesional | Anti-VEGF injected at surgery, often with KTP laser: better control in the treated fold in 19 of 20 adults; median Derkay score fell 58% in children; better voice quality of life | Pyogenic granuloma | Ivancic; Benedict and Derkay; Ovcinnikova |
+| Bevacizumab, systemic | US survey: 8 patients (7 with lung disease) given 5 to 10 mg/kg every 2 to 4 weeks; all responded (7 partial, 1 complete); interval could be lengthened in 7. Practice described in 2021: 10 mg/kg over 1.5 hours after debridement, repeated every 2 to 3 months. Pulmonary RRP (12 patients, 3 centres): stable-to-partial lung response in 75%, partial-to-complete laryngotracheal response in 83%, less dyspnoea | Bleeding (haemoptysis), hypertension, thrombosis, proteinuria and renal injury, electrolyte upset; check renal function and echocardiogram first; regrowth after stopping; no defined end point; international Delphi consensus exists | US survey 2017; Benedict and Derkay; Laryngoscope 2024; Sporeni 2025 (abstracts) |
+| Cidofovir, intralesional | Antiviral nucleotide analogue, off label. Complete remission 75% (16 juvenile) and 89% (19 adult) in small series; 18 of 32 in a Polish series | Potential carcinogenicity was the main worry: review of 188 patients found dysplasia in 5 (2.7%), no higher than the spontaneous 2 to 3%; hepatotoxicity in 2 of 32 and new lesions at injection sites in 4 in one series; no clinical trial has proven efficacy; pregnancy category C. Systemic toxicities of intravenous cidofovir were not confirmed from a source read here | Ivancic; Broekema 2008; Wierzbicka 2011; StatPearls; Welschmeyer |
+| Interferon alfa | Historical first adjuvant. One RCT: more remission and slower growth in the first 6 months, not sustained | Fever, fatigue, headache, nausea; largely abandoned | Welschmeyer; Ivancic; StatPearls |
+| HPV vaccine as adjuvant | Meta-analysis (Rosenberg; 12 publications, 63 patients): fewer operations a month; mean interval 7.0 months before against 34.5 months after; small adult series 271 to 537 days | Uncontrolled data; randomised trials needed | Benedict and Derkay (secondary for the meta-analysis); Ivancic |
+| Others | Indole-3-carbinol (33% stopped growing, 30% slowed); aciclovir; retinoids (RCT stopped for toxicity); proton pump inhibitors for reflux; photodynamic therapy; intralesional mumps vaccine; MVA E2 vaccine (13 of 29 cleared, phase I/II) | Weak evidence | Welschmeyer; Ivancic; StatPearls; Cabo Beltran 2019 (abstract) |
+
+### HPV vaccination as prevention
+- Australia (quadrivalent programme for females aged 12 to 26 from 2007): juvenile-onset incidence fell from 0.16 per 100,000 in 2012 to 0.02 in 2016; no mother of the 15 new cases had been vaccinated before pregnancy (Novakovic 2018, abstract).
+- United States, 26 centres: incidence fell from 2.0 to 0.5 per 100,000 births between birth cohorts 2004-05 and 2012-13 (rate ratio 0.2) (Meites 2021, abstract).
+- Gardasil 9 adds types 31, 33, 45, 52 and 58; two doses 6 months apart if started at 9 to 14 years, three if started later or immunocompromised (Benedict and Derkay).
+
+### Gene therapy: PRGN-2012 (zopapogene imadenovec)
+- **Regulatory status (verified from the FDA's own documents):** approved by the US FDA on 14 August 2025 as Papzimeos (zopapogene imadenovec-drba) for adults with RRP. It was a traditional (full) approval, not accelerated: the review team "recommends traditional approval" (FDA SBRA). Priority review, orphan drug and breakthrough designations (FDA press announcement). UK (MHRA) status was not checked.
+- What it is: a non-replicating gorilla adenovirus vector encoding an HPV 6/11 fusion antigen, designed to raise HPV 6/11-specific T cells against infected papilloma cells (FDA SBRA).
+- Dosing: 5 x 10^11 particle units subcutaneously on days 1, 15, 43 and 85 (four doses over 12 weeks), the first after surgical debulking; optional debulking on days 43 and 85 (FDA SBRA; Norberg 2025).
+- Pivotal trial (NCT04724980): single centre, single arm, phase 1/2; adults who needed 3 or more interventions in the previous year (median 4, range 3 to 10). Complete response (no intervention needed in the 12 months after treatment): 18 of 35 (51%, 95% CI 34 to 69%). At 24 months: 15 of 35 (43%) (FDA SBRA; Norberg 2025).
+- Responders had a much larger rise in HPV-specific T cells than non-responders (FDA SBRA). In phase 1, response went with more papilloma T-cell infiltration and less HPV gene expression at baseline (Norberg 2023).
+- Safety: all adverse events grade 2 or less; injection site reaction 97%, fatigue 80%, chills 71%, fever 69%; no treatment-related serious events. Thrombosis is an "important potential risk" of adenoviral vectors and has extra precautions in the label (FDA SBRA).
+- Not studied in children; a paediatric study is a post-marketing commitment due by end of 2028 (FDA SBRA).
+
+!fig f83_prgn_chart | PRGN-2012 pivotal trial at the licensed dose (n = 35): complete response at 12 and 24 months and the commonest side effects. Drawn for these notes from Norberg 2025 (abstract) and the FDA Summary Basis for Regulatory Action, August 2025
+
+## Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma
+
+Added 4 December 2026 from the sources listed in parts 1 and 2 (same reading status: abstracts unless stated), plus Flieder 1998 and TSRA ch. 18 for the solitary papilloma (below).
+
+### Other immunotherapy
+- Avelumab (anti-PD-L1), phase II, 12 adults: every laryngeal patient improved and 5 of 9 had a partial response; none of 4 with lung disease responded; fewer operations than each patient's own history (p = 0.008) (Allen 2019, abstract).
+- Bintrafusp alfa (PD-L1 plus TGF-beta trap): failed, and operations increased in 4 of 8; TGF-beta restrains papilloma growth, so drugs that block it should be avoided in RRP (Robbins 2021, abstract).
+- Pembrolizumab: phase II trial reported as encouraging (Ovcinnikova); primary results not read. One case of laryngeal RRP that turned malignant (PD-L1 combined positive score 100) responded to pembrolizumab (Mizuno 2024, case report).
+
+### Anaesthesia and the shared airway
+General principles for rigid bronchoscopy, jet ventilation and airway fire are earlier in this tab ("Rigid bronchoscopy: anaesthesia and ventilation"; FiO2 below 30 to 40% before laser) and on the Airway emergencies page (airway fire card). RRP-specific points:
+- Options: spontaneous ventilation (usually total intravenous anaesthesia), small tracheal tube, intermittent apnoea (tube in and out), jet ventilation (Padvi 2024; Lei 2025).
+- In a stridulous child keep spontaneous breathing and give no relaxant until the airway is secured, because papillomas can obstruct once tone is lost and mask ventilation may fail (Padvi 2024; Harshad 2015, case report).
+- Intubation secures the airway but limits access and may itself spread disease (Padvi 2024); the Beijing group also raise tube irritation as a cause of downward spread (Lei 2025). Jet ventilation in a 1,093-procedure review was linked to laryngospasm, barotrauma and pneumothorax, which is why that centre uses intermittent apnoea (as cited by Lei 2025). The often-quoted risk that jet ventilation blows papilloma fragments distally was not found in a primary source in this search.
+- High-flow nasal oxygen (THRIVE) during tubeless surgery in 122 children: fewer extubations (median 1 against 3), higher lowest saturation (98% against 85%), shorter operations; it does not clear CO2. That unit used the microdebrider, not the CO2 laser, because of fire risk with FiO2 1.0 (Lei 2025).
+- Coblation series were done under jet ventilation (NICE IP 992).
+
+### Smoke plume and staff exposure
+
+| Evidence | Finding | Source |
+|---|---|---|
+| Case | A 44-year-old laser surgeon who had treated anogenital warts developed laryngeal papillomatosis with HPV 6 and 11 DNA | Hallmo and Naess 1991 (abstract) |
+| Cases | Two gynaecologists with years of laser and LEEP work developed HPV 16-positive oropharyngeal cancer | Rioux 2013 (abstract) |
+| Animal model | Plume from KTP laser and coblation of mouse papillomavirus warts was highly infectious, as was material in the laser filter | Best 2020 (abstract) |
+| Against | No HPV 16 DNA found in electrocautery fumes during transoral robotic surgery | Subbarayan 2020 (abstract) |
+| Earlier review | HPV DNA present in plume but viable load thought too low to transmit; precautions still advised | StatPearls |
+| Consensus | Surgical smoke is a potential occupational HPV risk; standard surgical masks are inadequate; offer HPV vaccination to exposed staff | ELS/UEP Delphi 2026 (abstract) |
+
+Practical: smoke evacuation, N95 (FFP-class) or laser masks rather than surgical masks, eye and skin protection, HPV vaccination for exposed staff, who include anaesthetists and scrub nurses (ELS/UEP 2026; Gazal 2026 review; both abstracts).
+
+### The thoracic surgeon's role
+- **Tracheobronchial disease:** bronchoscopic debulking on the same tissue-sparing principle: microdebrider, CO2, Nd:YAG or pulsed dye laser, cryotherapy, electrocoagulation (Tran 2018, case report, abstract), argon plasma coagulation (Yang 2026, case report, abstract); rigid bronchoscopy technique is earlier in this tab.
+- **Pulmonary disease:** MDT care; HPV typing; chest CT to follow progression; biopsy of suspicious lung lesions when possible; consider systemic therapy (Kohli 2025 consensus, abstract). Because the disease is chronic and multifocal, use tissue-sparing procedures for growing lesions (Pai 2022, abstract).
+- **Resection for suspected malignancy:** a growing solid mass, invasion or a change on CT among cavitating nodules needs tissue. Proven carcinoma is treated as primary lung squamous cell carcinoma (Pai 2022, abstract). Example: a left lower lobectomy for a progressing lesion despite bevacizumab; histology showed atypia without invasion, so the line between papilloma and carcinoma can be hard to draw (Nainani 2025, case report). In one 21-year-old, bilateral lung involvement meant stage IVA, incurable disease at diagnosis (Ahmed 2023, case report).
+- **Why stents are generally avoided:** no RRP-specific primary source was found. Reasoning from what was read: papillomas seed on injured mucosa and new transition zones (StatPearls); stents in benign airway disease cause granulation and are a last resort (this tab, Hattab 2024); the disease is lifelong and repeatedly debulked, so a stent would be overgrown and obstruct access. Treat this as inference, not a quoted recommendation.
+
+### Follow-up
+- Lifelong. Scheduled endoscopy with Derkay scoring and voice assessment (Voice Handicap Index) (NIH protocol; Kaskas 2025, abstract).
+- Chest CT for anyone with tracheal or lung disease (Kohli 2025, abstract); keep monitoring for malignant change even after years of stability (Ling 2023, case report).
+- After endoscopic removal of a solitary bronchial papilloma: regular bronchoscopy with biopsy (Thoracic 19, TSRA ch. 18).
+
+### Solitary squamous papilloma of the bronchus in adults: a separate entity
+Source: Flieder DB, Koss MN, Nicholson A, Travis WD et al. Solitary pulmonary papillomas in adults: 14 cases plus 27 from the literature. Am J Surg Pathol 1998, doi:10.1097/00000478-199811000-00003, abstract only; TSRA ch. 18 on disk.
+
+| Point | Detail |
+|---|---|
+| Who | Adults, median age 57 (range 26 to 74); 76% men. Squamous type: 85% men, median 54, 55% smokers (Flieder) |
+| Types | Squamous (27 of 41), glandular (7, rarest, older, mostly women and non-smokers), mixed squamous and glandular (7) (Flieder) |
+| HPV | Found in 5 of 7 squamous papillomas tested, none of the mixed; its presence did not predict recurrence or malignancy (Flieder). TSRA lists HPV 16, 18, 31, 33, 35 with more dysplasia and invasion |
+| Behaviour | Atypia in 29% of squamous lesions; 3 of 18 recurred; separating papilloma from papillary squamous carcinoma is hard (Flieder) |
+| Treatment | Excise completely (Flieder). Endoscopic removal or laser, then bronchoscopic surveillance; sleeve resection if invasive malignancy (TSRA ch. 18). Lobectomy when carcinoma cannot be excluded: one 46 mm, FDG-avid (SUVmax 23) papilloma needed VATS lobectomy with bronchoplasty (Kamada 2026, case report) |
+| Mimic | Fibroepithelial polyp, which has a ciliated lining (TSRA ch. 18) |
+
+How it differs from RRP: single lesion, older adult, often a smoker, central bronchus, no laryngeal disease, and higher-risk HPV types when HPV is present.

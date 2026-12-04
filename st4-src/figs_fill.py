@@ -7544,6 +7544,89 @@ def f82_ng158_pe():
     return svg(380, b)
 
 
+# ---- figs_F83.py
+
+
+
+def f83_rrp_sites():
+    """Where respiratory papillomas grow, from larynx to lung, with the numbers that matter at each level."""
+    b = ''
+    # larynx
+    b += '<path d="M318 30 L402 30 L392 92 L328 92 Z" class="f-b1"/>'
+    b += '<path d="M336 58 L358 74 M384 58 L362 74" class="f-l" style="stroke-width:3;stroke-linecap:round"/>'
+    for x, y in [(340, 62), (378, 62), (352, 70)]:
+        b += f'<circle cx="{x}" cy="{y}" r="5" class="f-warn"/>'
+    # trachea
+    b += '<rect x="328" y="92" width="64" height="168" rx="10" class="f-b0"/>'
+    for i in range(7):
+        b += line(330, 112 + i * 21, 390, 112 + i * 21, 'f-grid')
+    for x, y in [(334, 150), (386, 196), (336, 232)]:
+        b += f'<circle cx="{x}" cy="{y}" r="5" class="f-warn"/>'
+    # stoma marker
+    b += '<rect x="300" y="122" width="28" height="12" rx="3" class="f-track"/>'
+    # bronchi
+    b += '<path d="M342 258 L270 318 L232 358 M378 258 L450 318 L488 358" class="f-l" style="stroke-width:14;stroke-linecap:round"/>'
+    b += '<circle cx="283" cy="306" r="5" class="f-warn"/>'
+    # lungs with cavitating nodules
+    b += '<path d="M120 300 C120 250 210 250 236 300 C250 340 248 420 214 440 C170 460 124 440 118 400 Z" class="f-b0"/>'
+    b += '<path d="M600 300 C600 250 510 250 484 300 C470 340 472 420 506 440 C550 460 596 440 602 400 Z" class="f-b0"/>'
+    for cx, cy, r in [(160, 340, 14), (196, 400, 11), (552, 350, 13), (530, 410, 10)]:
+        b += f'<circle cx="{cx}" cy="{cy}" r="{r}" class="f-warn"/><circle cx="{cx}" cy="{cy}" r="{r - 5}" class="f-lumen"/>'
+    for cx, cy in [(188, 320), (150, 410), (572, 392)]:
+        b += f'<circle cx="{cx}" cy="{cy}" r="6" class="f-warn"/>'
+    # labels
+    b += T(420, 46, 'Larynx: the commonest site', 'f-h', 'start')
+    b += T(420, 64, ['True vocal folds commonest; papillomas favour', 'squamociliary junctions (transition zones)'], 'f-s', 'start')
+    b += T(420, 150, 'Trachea and bronchi: distal spread', 'f-h', 'start')
+    b += T(420, 168, ['Marks more aggressive disease;', 'commoner in juvenile onset'], 'f-s', 'start')
+    b += T(292, 112, 'Tracheostomy', 'f-s', 'end') + T(292, 128, 'stoma: a new', 'f-s', 'end') + T(292, 144, 'transition zone', 'f-s', 'end')
+    b += T(12, 470, 'Lung: about 8% of RRP (pooled), up to 8.9%; solid and cavitating nodules, bilateral', 'f-h', 'start')
+    b += T(12, 490, 'Malignant change to squamous carcinoma: 1 to 4% overall; 32 times the lifetime risk once the lung is involved', 'f-s', 'start')
+    b += T(12, 508, 'Sources: StatPearls (Rivera, Morell 2023); Welschmeyer and Berke 2021; Ivancic 2018; Sechi 2024; Pai 2022; Fortes 2017.', 'f-s', 'start')
+    return svg(520, b)
+
+
+def f83_rrp_pathway():
+    """Adult RRP: debulking first, when to add medical treatment, and the RRP Foundation 2026 order; pulmonary disease branch."""
+    b = ''
+    b += box(10, 8, 700, 46, ['Diagnosis: biopsy with HPV typing; chest CT for distal and lung disease; offer HPV vaccination'], 'b1')
+    b += arrow(360, 54, 360, 70)
+    b += box(10, 72, 700, 52, ['Repeated debulking under suspension microlaryngoscopy (CO2 or KTP laser, microdebrider, cold steel):',
+                                'remove papilloma, spare normal mucosa, accept some residual disease; avoid tracheostomy'], 'b0')
+    b += arrow(360, 124, 360, 140)
+    b += box(10, 142, 700, 52, ['Consider adjuvant if: more than 4 procedures a year, rapid regrowth, airway compromise,',
+                                'or distal multisite spread (StatPearls). Cidofovir: task force threshold over 6 a year or extralaryngeal'], 'warn')
+    b += arrow(190, 194, 190, 212) + arrow(530, 194, 530, 212)
+    b += box(10, 214, 350, 108, ['Patient wants to avoid repeat procedures', '(RRP Foundation 2026, adults):',
+                                 '1st: HPV-specific immunotherapy', '(PRGN-2012, 4 doses over 12 weeks)',
+                                 '2nd: systemic bevacizumab (maintenance)'], 'b0')
+    b += box(370, 214, 340, 108, ['Patient prefers debulking as needed:', 'add a local adjuvant',
+                                  '(intralesional bevacizumab or cidofovir)', 'HPV vaccination for all'], 'b1')
+    b += arrow(360, 322, 360, 340)
+    b += box(10, 342, 340, 82, ['Lung or tracheobronchial disease:', 'CT surveillance, biopsy suspicious lesions,',
+                                'MDT; tissue-sparing procedures', 'for growing lesions; no stents if avoidable'], 'b1')
+    b += box(370, 342, 340, 82, ['Suspected or proven squamous carcinoma', '(growing solid mass, invasion):',
+                                 'treat as primary lung squamous cell', 'cancer: stage and resect if operable'], 'warn')
+    b += arrow(350, 383, 368, 383)
+    b += T(360, 444, 'Drawn for these notes from StatPearls 2023, RRP Foundation position statement 2026 (abstract),', 'f-s')
+    b += T(360, 461, 'Kohli 2025 pulmonary RRP consensus (abstract) and Pai 2022 (abstract).', 'f-s')
+    return svg(472, b)
+
+
+def f83_prgn_chart():
+    """PRGN-2012 pivotal phase 1/2 results at the licensed dose (n = 35)."""
+    h, b = bars([('Complete response at 12 months', 51, 'ok'),
+                 ('Complete response at 24 months', 43, 'ok'),
+                 ('Injection site reaction (grade 1 to 2)', 97, 'b1'),
+                 ('Fatigue', 80, 'b1'),
+                 ('Chills', 71, 'b1'),
+                 ('Fever', 69, 'b1')],
+                '%', 110, 'PRGN-2012: half needed no surgery for a year; side effects were mild', lab_w=290)
+    b += T(12, h + 8, 'Complete response = no surgery needed in the 12 months after treatment. Bars start at zero.', 'f-s', 'start')
+    b += T(12, h + 25, 'Norberg 2025 (Lancet Respir Med) and FDA Summary Basis for Regulatory Action, August 2025.', 'f-s', 'start')
+    return svg(h + 37, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 

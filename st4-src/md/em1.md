@@ -516,6 +516,33 @@ Prevention: the cuff leak test (Thoracic 12; ATS/CHEST 2017):
 - Bleeding from the same patient: think of the innominate artery (card above).
 - ECMO or jet ventilation as a bridge when the cuff cannot be placed below the fistula: no source found.
 
+## Airway papillomatosis with obstruction
+
+**Recognise:** a patient with known recurrent respiratory papillomatosis (RRP) and worsening hoarseness, stridor or breathlessness; obstruction can be fatal if it is the presenting problem (Thoracic 12; StatPearls 2023). Suspect undiagnosed tracheobronchial disease in a child or adult with "asthma" that does not respond to treatment, or unexplained chronic cough (Thoracic 12; Cuestas 2019 and Ling 2023, case reports). Stridor at rest and respiratory distress are the top bands of the Derkay clinical score (Thoracic 12; Derkay score, secondary source).
+
+**First minutes:**
+1. Call the most experienced anaesthetist and the airway surgeon (ENT; thoracic if the disease is tracheobronchial); move to theatre for suspension microlaryngoscopy or rigid bronchoscopy (Thoracic 12; StatPearls 2023; Padvi 2024).
+2. Oxygen; keep the patient breathing spontaneously. Give no neuromuscular blocker until the airway is secured, because papillomas can close the airway and mask ventilation may fail (Thoracic 12; Padvi 2024; Harshad 2015, case report).
+3. Secure the airway from above with a flexible bronchoscope or videolaryngoscope and a small tube, before considering tracheostomy (Thoracic 12; StatPearls 2023; Padvi 2024).
+4. Debulk: microdebrider for bulky disease (fast, no thermal injury), laser for haemostasis and sessile disease (Thoracic 12; Ivancic 2018). Tubeless work with high-flow nasal oxygen (THRIVE) cut extubations and desaturation in children, but it does not clear CO2 (Thoracic 12; Lei 2025).
+5. Laser or diathermy in the airway: fire precautions, FiO2 below 30 to 40% (Thoracic 12; TSRA ch. 3, de Lima 2018); if FiO2 must stay high, use the microdebrider instead of the CO2 laser (Thoracic 12; Lei 2025). Fire drill: airway fire card on this page.
+6. Smoke evacuation and filtering masks for the whole team: the plume can carry HPV (Thoracic 12; ELS/UEP 2026 consensus, abstract; Best 2020 animal study, abstract).
+
+**Then:**
+- Tracheostomy only if absolutely necessary; if done, plan early decannulation once disease is controlled (Thoracic 12; StatPearls 2023; Ivancic 2018; Padvi 2024).
+- Biopsy with HPV typing; chest CT for tracheal and lung disease (Thoracic 12; StatPearls 2023; Kohli 2025 consensus, abstract).
+- Refer to the RRP multidisciplinary team for adjuvant treatment when surgery is needed more than 4 times a year, regrowth is rapid, the airway was compromised, or disease has spread distally: HPV-specific immunotherapy (PRGN-2012, FDA-approved for adults August 2025), systemic or intralesional bevacizumab, cidofovir, HPV vaccination (Thoracic 12; StatPearls 2023; RRP Foundation 2026, abstract; FDA 2025).
+
+**Pitfalls and viva points:**
+- A tracheostomy creates a new transition zone and seeds distal and lung disease (Thoracic 12; StatPearls 2023; Ivancic 2018).
+- Stents are generally avoided in RRP: no RRP-specific source was found; this is inference from papilloma seeding on injured mucosa and stent granulation in benign disease (Thoracic 12).
+- Aggressive removal of normal mucosa causes webs and scarring and new disease foci (Thoracic 12; StatPearls 2023).
+- Jet ventilation carries barotrauma and pneumothorax risk; the claim that it blows papilloma distally was not found in a primary source (Thoracic 12; Lei 2025).
+- A new solid mass in a patient with lung papillomatosis may be squamous carcinoma: 32 times the risk once the lung is involved (Thoracic 12; Pai 2022, abstract).
+- Can't intubate, can't oxygenate: front-of-neck access card on this page (Thoracic 12; DAS 2025).
+
+!fig f83_rrp_sites | Where respiratory papillomas grow, from larynx to lung (figure from Thoracic 12)
+
 ## Sources and what was not found
 
 **From the notes:** Thoracic 12 (Airway: stridor assessment, post-intubation injuries, bronchoscopy, rigid bronchoscopy ventilation, "Acute stridor and the airway emergency", cross-field ventilation, CHEST 2025); Thoracic 17 (life-threatening haemoptysis, after pneumonectomy, bronchopleural fistula, Atlas additions); Thoracic 15 (airway injury, TSRA ch. 115 re-read, Atlas additions); Thoracic 9 (tracheal resection complications, Tapias and Mathisen 2018); Thoracic 2 (carinal resection); Thoracic 7 (lung isolation, emergencies guideline line); Thoracic 10 and Cardiac 13 (TSRA Primer: mediastinoscopy, tracheostomy, rapid sequence); Cardiac 12, 14 and 17 (protamine, NAP6, arrest airway); cheat sheets k7, k8, k14, k20; Thoracic day (anterior mediastinal mass).
