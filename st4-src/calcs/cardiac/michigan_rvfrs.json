@@ -1,0 +1,63 @@
+{
+ "id": "michigan_rvfrs",
+ "title": "Michigan RV failure risk score",
+ "group": "cardiac",
+ "what": "Right heart failure after LVAD implant",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "vaso",
+   "label": "Vasopressor requirement",
+   "type": "check",
+   "w": 4
+  },
+  {
+   "id": "ast",
+   "label": "AST 80 IU/L or more",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "bili",
+   "label": "Bilirubin 2.0 mg/dL or more (about 34 µmol/L)",
+   "type": "check",
+   "w": 2.5
+  },
+  {
+   "id": "cr",
+   "label": "Creatinine 2.3 mg/dL or more (about 203 µmol/L) or RRT",
+   "type": "check",
+   "w": 3
+  }
+ ],
+ "result": {
+  "label": "RVFRS",
+  "unit": "/11.5",
+  "decimals": 1
+ },
+ "bands": [
+  {
+   "max": 3,
+   "label": "3 or less: low (180-day survival 90%)"
+  },
+  {
+   "max": 5,
+   "label": "4 to 5: intermediate (80%)"
+  },
+  {
+   "label": "5.5 or more: high (66%)"
+  }
+ ],
+ "notes": "Ratios for RV failure 0.49, 2.8 and 7.6 across the bands (called likelihood ratio in the table, odds ratio in the text). AUC 0.73; modest outside the derivation centre.",
+ "source": "Matthews JC et al. J Am Coll Cardiol 2008;51:2163 (full text, PMC2842901, via notes card k25).",
+ "verified": "full text (via notes card k25)",
+ "example": {
+  "inputs": {
+   "vaso": true,
+   "bili": true
+  },
+  "expect": 6.5,
+  "from": "Hand-summed: 4 + 2.5 = 6.5, high"
+ },
+ "order": 20
+}

@@ -1,0 +1,88 @@
+{
+ "id": "i_need_help",
+ "title": "I NEED HELP (advanced HF triggers)",
+ "group": "cardiac",
+ "what": "Checklist: any one trigger means refer to an advanced heart failure centre",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "i",
+   "label": "I: inotropes, previous or ongoing",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "n",
+   "label": "N: NYHA III to IV or persistently high natriuretic peptide",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "e1",
+   "label": "E: end-organ (renal or liver) dysfunction",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "e2",
+   "label": "E: EF under 20% (ESC 2026: or poor RV function)",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "d",
+   "label": "D: defibrillator shocks, recurrent",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "h",
+   "label": "H: more than one HF admission in 12 months",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "e3",
+   "label": "E: oedema or escalating diuretics",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "l",
+   "label": "L: low BP (systolic under 90 to 100) or high heart rate",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "p",
+   "label": "P: prognostic drugs cannot be up-titrated or must be cut",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "Triggers present",
+  "unit": "/9",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "No trigger"
+  },
+  {
+   "label": "Refer to advanced HF centre (ISHLT 1 B-NR; ESC I A)"
+  }
+ ],
+ "notes": "A checklist, not a graded score: the count does not stratify risk. ISHLT 2023 MCS text gives 'EF 35% or less'; ISHLT 2024 and ESC 2026 give under 20%.",
+ "source": "ISHLT 2024 candidate guideline Table 3; ESC 2026 HF guideline (notes, card k25).",
+ "verified": "secondary: ISHLT 2024 and ESC 2026 as summarised in the notes (card k25)",
+ "example": {
+  "inputs": {
+   "i": true
+  },
+  "expect": 1,
+  "from": "One trigger = refer"
+ },
+ "order": 19
+}

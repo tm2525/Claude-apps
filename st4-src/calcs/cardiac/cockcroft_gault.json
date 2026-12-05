@@ -1,0 +1,85 @@
+{
+ "id": "cockcroft_gault",
+ "title": "Cockcroft-Gault creatinine clearance",
+ "group": "cardiac",
+ "what": "Creatinine clearance, for the EuroSCORE II renal category and drug dosing",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 110,
+   "default": 65
+  },
+  {
+   "id": "wt",
+   "label": "Weight",
+   "type": "number",
+   "unit": "kg",
+   "min": 30,
+   "max": 250,
+   "default": 75
+  },
+  {
+   "id": "cr",
+   "label": "Serum creatinine",
+   "type": "number",
+   "unit": "µmol/L",
+   "min": 20,
+   "max": 1500,
+   "default": 90
+  },
+  {
+   "id": "sex",
+   "label": "Sex",
+   "type": "select",
+   "options": [
+    {
+     "label": "Male",
+     "w": 1.23
+    },
+    {
+     "label": "Female",
+     "w": 1.04
+    }
+   ]
+  }
+ ],
+ "formula": "(140-age)*wt*sex/cr",
+ "result": {
+  "label": "Creatinine clearance",
+  "unit": "mL/min",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 50.5,
+   "label": "50 or less: EuroSCORE II severe"
+  },
+  {
+   "max": 85.5,
+   "label": "51 to 85: EuroSCORE II moderate"
+  },
+  {
+   "label": "Over 85: EuroSCORE II normal"
+  }
+ ],
+ "band_on": "result",
+ "notes": "Uses whatever weight you enter. For drug dosing the Pharmaceutical Journal uses ideal body weight (actual weight if lower). Unreliable with unstable creatinine, oedema, extremes of muscle mass.",
+ "source": "Cockcroft-Gault in µmol/L: CrCl = (140 - age) x weight x 1.23 (men) or 1.04 (women) / creatinine; Pharmaceutical Journal 'Medication maths: estimations of kidney function'. EuroSCORE II category cut-offs from euroscore.org and QxMD.",
+ "verified": "secondary: Pharmaceutical Journal (worked example checked)",
+ "example": {
+  "inputs": {
+   "age": 75,
+   "wt": 69.8,
+   "cr": 105,
+   "sex": "Female"
+  },
+  "expect": 44.93,
+  "from": "Pharmaceutical Journal worked example (75-year-old woman, IBW 69.8 kg, creatinine 105): 44.93 mL/min"
+ },
+ "order": 2
+}

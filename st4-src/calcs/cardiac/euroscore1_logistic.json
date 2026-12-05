@@ -1,0 +1,158 @@
+{
+ "id": "euroscore1_logistic",
+ "title": "Logistic EuroSCORE (I)",
+ "group": "cardiac",
+ "what": "Predicted operative mortality, original 1995 model (superseded by EuroSCORE II)",
+ "model": "logistic",
+ "intercept": -4.789594,
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 100,
+   "default": 65,
+   "expr": "(x<60?1:x-58)*0.0666354",
+   "hint": "Age term: 1 under 60, then +1 per year (60 = 2, 61 = 3)"
+  },
+  {
+   "id": "female",
+   "label": "Female",
+   "type": "check",
+   "w": 0.3304052
+  },
+  {
+   "id": "lung",
+   "label": "Chronic pulmonary disease",
+   "type": "check",
+   "w": 0.4931341
+  },
+  {
+   "id": "eca",
+   "label": "Extracardiac arteriopathy",
+   "type": "check",
+   "w": 0.6558917
+  },
+  {
+   "id": "neuro",
+   "label": "Neurological dysfunction",
+   "type": "check",
+   "w": 0.841626
+  },
+  {
+   "id": "redo",
+   "label": "Previous cardiac surgery",
+   "type": "check",
+   "w": 1.002625
+  },
+  {
+   "id": "cr",
+   "label": "Creatinine over 200 µmol/L",
+   "type": "check",
+   "w": 0.6521653
+  },
+  {
+   "id": "ae",
+   "label": "Active endocarditis",
+   "type": "check",
+   "w": 1.101265
+  },
+  {
+   "id": "crit",
+   "label": "Critical preoperative state",
+   "type": "check",
+   "w": 0.9058132
+  },
+  {
+   "id": "ua",
+   "label": "Unstable angina (IV nitrates to anaesthetic room)",
+   "type": "check",
+   "w": 0.5677075
+  },
+  {
+   "id": "lv",
+   "label": "LV function",
+   "type": "select",
+   "options": [
+    {
+     "label": "Good, LVEF over 50%",
+     "w": 0
+    },
+    {
+     "label": "Moderate, LVEF 30 to 50%",
+     "w": 0.4191643
+    },
+    {
+     "label": "Poor, LVEF under 30%",
+     "w": 1.094443
+    }
+   ]
+  },
+  {
+   "id": "mi",
+   "label": "Recent MI (within 90 days)",
+   "type": "check",
+   "w": 0.5460218
+  },
+  {
+   "id": "pht",
+   "label": "PA systolic over 60 mmHg",
+   "type": "check",
+   "w": 0.7676924
+  },
+  {
+   "id": "emerg",
+   "label": "Emergency",
+   "type": "check",
+   "w": 0.7127953
+  },
+  {
+   "id": "other",
+   "label": "Other than isolated CABG",
+   "type": "check",
+   "w": 0.5420364
+  },
+  {
+   "id": "aorta",
+   "label": "Surgery on thoracic aorta",
+   "type": "check",
+   "w": 1.159787
+  },
+  {
+   "id": "vsr",
+   "label": "Post-infarct septal rupture",
+   "type": "check",
+   "w": 1.462009
+  }
+ ],
+ "result": {
+  "label": "Predicted operative mortality",
+  "unit": "%",
+  "decimals": 2
+ },
+ "definitions": {
+  "lung": "Long-term bronchodilators or steroids for lung disease",
+  "neuro": "Disease severely affecting ambulation or day-to-day functioning",
+  "redo": "Requiring opening of the pericardium",
+  "crit": "VT/VF or aborted sudden death; preoperative cardiac massage; ventilation before the anaesthetic room; inotropes; IABP; acute renal failure (anuria or oliguria under 10 mL/h)",
+  "emerg": "Carried out on referral before the beginning of the next working day",
+  "other": "Major cardiac procedure other than, or as well as, CABG",
+  "aorta": "Ascending, arch or descending aorta"
+ },
+ "notes": "Built on 1995 data; overpredicts badly now (UK observed mortality about a third of predicted; NACSA used x0.73). Use EuroSCORE II; this is here for history and old papers.",
+ "source": "Roques F, Michel P, Goldstone AR, Nashef SAM. The logistic EuroSCORE. Eur Heart J 2003;24:881-882, Table 1 as reproduced on euroscore.org (fid=199); constant -4.789594; age Xi = 1 if under 60, +1 per year thereafter. Coefficients match the aydindemircioglu/cardiac R package. Definitions from euroscore.org additive page (Nashef 1999).",
+ "verified": "official calculator (euroscore.org reproduction of Roques 2003 Table 1); cross-checked against secondary: cardiac R package",
+ "example": {
+  "inputs": {
+   "age": 72,
+   "female": true,
+   "lv": "Moderate, LVEF 30 to 50%",
+   "other": true
+  },
+  "expect": 7.14,
+  "from": "Hand-computed from the euroscore.org equation (no published worked example found): z = -4.789594 + 14 x 0.0666354 + 0.3304052 + 0.4191643 + 0.5420364 = -2.565093, risk 7.14%"
+ },
+ "order": 3
+}

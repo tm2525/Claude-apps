@@ -1,0 +1,52 @@
+{
+ "id": "acef",
+ "title": "ACEF score",
+ "group": "cardiac",
+ "what": "Age, creatinine and ejection fraction: operative mortality in elective cardiac surgery",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 100,
+   "default": 65
+  },
+  {
+   "id": "ef",
+   "label": "LVEF",
+   "type": "number",
+   "unit": "%",
+   "min": 5,
+   "max": 80,
+   "default": 55
+  },
+  {
+   "id": "cr",
+   "label": "Creatinine over 2.0 mg/dL (about 177 µmol/L)",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "formula": "age/ef + cr",
+ "result": {
+  "label": "ACEF",
+  "unit": "",
+  "decimals": 2
+ },
+ "notes": "Higher is worse; no risk bands in the source. Derived in elective patients only (AUC 0.81); poor calibration externally.",
+ "source": "Ranucci M et al. Circulation 2009;119:3053 (abstract via notes card k25): age / LVEF + 1 if creatinine over 2 mg/dL.",
+ "verified": "abstract (via notes card k25)",
+ "example": {
+  "inputs": {
+   "age": 70,
+   "ef": 50,
+   "cr": false
+  },
+  "expect": 1.4,
+  "from": "Hand-computed: 70 / 50 = 1.40"
+ },
+ "order": 7
+}

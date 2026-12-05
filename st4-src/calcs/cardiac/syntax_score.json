@@ -1,0 +1,52 @@
+{
+ "id": "syntax_score",
+ "title": "SYNTAX score",
+ "group": "cardiac",
+ "what": "Angiographic complexity of left main or three-vessel disease",
+ "model": "link",
+ "url": "https://syntaxscore.org",
+ "inputs": [
+  {
+   "id": "i1",
+   "label": "Dominance (right or left)",
+   "type": "info"
+  },
+  {
+   "id": "i2",
+   "label": "Each lesion of 50% or more in vessels 1.5 mm or more: segments involved",
+   "type": "info"
+  },
+  {
+   "id": "i3",
+   "label": "Total occlusion details: age over 3 months, blunt stump, bridging collaterals, side branch",
+   "type": "info"
+  },
+  {
+   "id": "i4",
+   "label": "Bifurcation (Medina) or trifurcation, angle under 70°",
+   "type": "info"
+  },
+  {
+   "id": "i5",
+   "label": "Aorto-ostial, tortuosity, length over 20 mm, heavy calcification, thrombus, diffuse disease",
+   "type": "info"
+  }
+ ],
+ "bands": [
+  {
+   "max": 22,
+   "label": "0 to 22: low"
+  },
+  {
+   "max": 32,
+   "label": "23 to 32: intermediate"
+  },
+  {
+   "label": "33 or more: high"
+  }
+ ],
+ "notes": "Anatomy only. ESC 2024 left main: PCI an alternative at 22 or less (I A), consider at 23 to 32 (IIa A). SYNTAX II adds clinical variables.",
+ "source": "Sianos G et al. EuroIntervention 2005;1:219 (full text via notes card k25); ESC 2024 CCS.",
+ "verified": "official calculator (URL from brief); bands from full text via notes",
+ "order": 11
+}

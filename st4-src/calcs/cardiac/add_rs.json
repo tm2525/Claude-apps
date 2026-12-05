@@ -1,0 +1,62 @@
+{
+ "id": "add_rs",
+ "title": "ADD-RS (aortic dissection detection)",
+ "group": "cardiac",
+ "what": "Pre-test probability of acute aortic syndrome",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "cond",
+   "label": "High-risk condition",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "pain",
+   "label": "High-risk pain",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "exam",
+   "label": "High-risk examination",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "definitions": {
+  "cond": "Marfan or other connective tissue disease; family history of aortic disease; known aortic valve disease; recent aortic manipulation; known thoracic aneurysm",
+  "pain": "Chest, back or abdominal pain that is abrupt, severe, or ripping/tearing",
+  "exam": "Hypotension or shock; pulse deficit or SBP difference; focal neurological deficit (with pain); new AR murmur (with pain)"
+ },
+ "result": {
+  "label": "ADD-RS",
+  "unit": "/3",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: low"
+  },
+  {
+   "max": 1,
+   "label": "1: moderate. ESC: CXR, bloods, POCUS, D-dimer (under 500 ng/mL makes AAS unlikely); CT if anything positive"
+  },
+  {
+   "label": "2 or 3: high. CT aorta neck to pelvis without delay and/or focused echo"
+  }
+ ],
+ "notes": "1 point per category, however many features in it. ECG for all. Not a rule-out on its own at 0 or 1 if suspicion persists.",
+ "source": "ESC 2024 aortic guideline Figure 30 and ACC/AHA 2022 Tables 24 and 25 (notes Cardiac 4 and 6, card k25).",
+ "verified": "secondary: ESC 2024 and ACC/AHA 2022 guidelines as summarised in the notes (card k25)",
+ "example": {
+  "inputs": {
+   "pain": true,
+   "exam": true
+  },
+  "expect": 2,
+  "from": "Hand-summed: 1 + 1 = 2, high"
+ },
+ "order": 18
+}

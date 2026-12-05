@@ -1,0 +1,130 @@
+{
+ "id": "tri_score",
+ "title": "TRI-SCORE",
+ "group": "cardiac",
+ "what": "In-hospital mortality after isolated tricuspid surgery",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age70",
+   "label": "Age 70 or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "nyha",
+   "label": "NYHA III or IV",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rhf",
+   "label": "Right heart failure signs",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "furo",
+   "label": "Furosemide 125 mg/day or more",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "gfr",
+   "label": "GFR under 30 mL/min",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "bili",
+   "label": "Bilirubin above normal",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "lvef",
+   "label": "LVEF under 60%",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rv",
+   "label": "Moderate or severe RV dysfunction",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "Predicted in-hospital mortality",
+  "unit": "%",
+  "decimals": 0,
+  "map": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    14
+   ],
+   [
+    6,
+    22
+   ],
+   [
+    7,
+    34
+   ],
+   [
+    8,
+    48
+   ],
+   [
+    9,
+    65
+   ]
+  ]
+ },
+ "bands": [
+  {
+   "max": 3,
+   "label": "Low (0 to 3)"
+  },
+  {
+   "max": 5,
+   "label": "Intermediate (4 to 5)"
+  },
+  {
+   "label": "High (6 or more)"
+  }
+ ],
+ "notes": "Score 0 to 12; map row 9 covers 9 or more. Registry: early intervention helped up to 5, not at 6 or more (ESC/EACTS 2025 text says 'over 6').",
+ "source": "Dreyfus J et al. Eur Heart J 2022;43:654, Table 3 (full text read in the notes, PMC8843795; notes card k25).",
+ "verified": "full text (via notes card k25)",
+ "example": {
+  "inputs": {
+   "age70": true,
+   "nyha": true,
+   "rhf": true
+  },
+  "expect": 8,
+  "from": "Dreyfus 2022 Table 3: score 4 = 8% predicted mortality"
+ },
+ "order": 10
+}

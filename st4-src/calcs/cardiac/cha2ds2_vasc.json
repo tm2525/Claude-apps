@@ -1,0 +1,137 @@
+{
+ "id": "cha2ds2_vasc",
+ "title": "CHA2DS2-VASc",
+ "group": "cardiac",
+ "what": "Stroke risk in atrial fibrillation (older version with sex category)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "c",
+   "label": "Heart failure or LV dysfunction",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "h",
+   "label": "Hypertension",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 65",
+     "w": 0
+    },
+    {
+     "label": "65 to 74",
+     "w": 1
+    },
+    {
+     "label": "75 or more",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "label": "Diabetes",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "s",
+   "label": "Stroke, TIA or thromboembolism",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "v",
+   "label": "Vascular disease (MI, PAD, aortic plaque)",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "sc",
+   "label": "Female",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "Adjusted annual stroke rate",
+  "unit": "%",
+  "decimals": 1,
+  "map": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1.3
+   ],
+   [
+    2,
+    2.2
+   ],
+   [
+    3,
+    3.2
+   ],
+   [
+    4,
+    4.0
+   ],
+   [
+    5,
+    6.7
+   ],
+   [
+    6,
+    9.8
+   ],
+   [
+    7,
+    9.6
+   ],
+   [
+    8,
+    6.7
+   ],
+   [
+    9,
+    15.2
+   ]
+  ]
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: no antithrombotic"
+  },
+  {
+   "max": 1,
+   "label": "1: consider"
+  },
+  {
+   "label": "2 or more: oral anticoagulation"
+  }
+ ],
+ "notes": "ESC 2024 replaced it with CHA2DS2-VA (sex removed). Stroke rates (2014 AHA/ACC/HRS) are not monotonic at 7 to 8 (small numbers). Thoracic POAF (AATS 2014): 0 none, 1 consider, 2 or more strongly consider.",
+ "source": "Lip GY, Halperin JL. Am J Med 2010 and 2014 AHA/ACC/HRS AF guideline, as reproduced in the MSD Manual CHA2DS2-VASc calculator (read this session).",
+ "verified": "secondary: MSD Manual calculator",
+ "example": {
+  "inputs": {
+   "h": true,
+   "age": "65 to 74",
+   "sc": true
+  },
+  "expect": 3.2,
+  "from": "MSD Manual: score 3 = 3.2% per year"
+ },
+ "order": 16
+}

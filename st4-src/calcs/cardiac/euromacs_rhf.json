@@ -1,0 +1,70 @@
+{
+ "id": "euromacs_rhf",
+ "title": "EUROMACS-RHF score",
+ "group": "cardiac",
+ "what": "Early (under 30 days) severe right heart failure after LVAD",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "ino",
+   "label": "3 or more inotropes",
+   "type": "check",
+   "w": 2.5
+  },
+  {
+   "id": "intermacs",
+   "label": "INTERMACS profile 1 to 3",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "rv",
+   "label": "Severe RV dysfunction on echo",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "rapcwp",
+   "label": "RA/PCWP ratio 0.54 or more",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "hb",
+   "label": "Haemoglobin 10 g/dL or less (100 g/L)",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "EUROMACS-RHF",
+  "unit": "/9.5",
+  "decimals": 1
+ },
+ "bands": [
+  {
+   "max": 2,
+   "label": "0 to 2: low (RHF 11%)"
+  },
+  {
+   "max": 4,
+   "label": "2.5 to 4: intermediate"
+  },
+  {
+   "label": "Over 4: high (RHF 43%)"
+  }
+ ],
+ "notes": "RHF = right-sided support, inotropes 14 days or more, or inhaled NO 48 h or more. C-index 0.70 derivation, 0.67 validation, 0.58 in an external cohort. Intermediate-band rate not in the abstract.",
+ "source": "Soliman OII et al. Circulation 2018;137:891 (abstract read this session: 5 variables, 9.5 points, bands 0 to 2 = 11%, over 4 = 43.1%); per-item weights from Diagnostics 2024;14:380 Table 1 (secondary, via notes card k25). Weights add to 9.5, matching the abstract.",
+ "verified": "secondary: Diagnostics 2024 Table 1 for weights; abstract for total and bands",
+ "example": {
+  "inputs": {
+   "intermacs": true,
+   "rv": true,
+   "hb": true
+  },
+  "expect": 5,
+  "from": "Hand-summed: 2 + 2 + 1 = 5, high"
+ },
+ "order": 21
+}

@@ -1,0 +1,54 @@
+{
+ "id": "grace",
+ "title": "GRACE (ACS)",
+ "group": "cardiac",
+ "what": "In-hospital and later death after acute coronary syndrome",
+ "model": "link",
+ "url": "https://www.mdcalc.com/calc/1099/grace-acs-riskmortality-calculator",
+ "inputs": [
+  {
+   "id": "i1",
+   "label": "Age",
+   "type": "info"
+  },
+  {
+   "id": "i2",
+   "label": "Heart rate",
+   "type": "info"
+  },
+  {
+   "id": "i3",
+   "label": "Systolic BP",
+   "type": "info"
+  },
+  {
+   "id": "i4",
+   "label": "Creatinine",
+   "type": "info"
+  },
+  {
+   "id": "i5",
+   "label": "Killip class",
+   "type": "info"
+  },
+  {
+   "id": "i6",
+   "label": "Cardiac arrest at presentation",
+   "type": "info"
+  },
+  {
+   "id": "i7",
+   "label": "ST deviation",
+   "type": "info"
+  },
+  {
+   "id": "i8",
+   "label": "Raised cardiac enzymes",
+   "type": "info"
+  }
+ ],
+ "notes": "Nomogram weights not reproduced here. No official GRACE web URL was confirmed in this search; link is to MDCalc (secondary). Risk bands were not in the sources read.",
+ "source": "Granger CB et al. Arch Intern Med 2003;163:2345 (abstract via notes card k25).",
+ "verified": "secondary: MDCalc link",
+ "order": 14
+}

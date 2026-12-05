@@ -1,0 +1,63 @@
+{
+ "id": "radial",
+ "title": "RADIAL score",
+ "group": "cardiac",
+ "what": "Primary graft failure after heart transplantation",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "r",
+   "label": "R: recipient RA pressure 10 mmHg or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "a1",
+   "label": "A: recipient age 60 or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "d",
+   "label": "D: diabetes",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "i",
+   "label": "I: inotrope dependence",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "a2",
+   "label": "A: donor age 30 or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "l",
+   "label": "L: ischaemic time 240 min or more",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "RADIAL",
+  "unit": "/6",
+  "decimals": 0
+ },
+ "notes": "PGF risk rises with each point (C-statistic 0.74 derivation; held in prospective validation). PGF incidence 9%, lethality 80% in the derivation series. Per-score rates and bands are not in the abstract. Poor in a later US cohort (AUC 0.55, Truby 2021).",
+ "source": "Segovia J et al. J Heart Lung Transplant 2011;30:644 (abstract, PubMed 21470878, read this session).",
+ "verified": "abstract",
+ "example": {
+  "inputs": {
+   "r": true,
+   "i": true,
+   "l": true
+  },
+  "expect": 3,
+  "from": "Hand-summed: 1 + 1 + 1 = 3"
+ },
+ "order": 22
+}

@@ -1,0 +1,148 @@
+{
+ "id": "euroscore1_additive",
+ "title": "Additive EuroSCORE (I)",
+ "group": "cardiac",
+ "what": "Original 1999 point score; points roughly equal % operative mortality",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 100,
+   "default": 65,
+   "expr": "x<=60?0:Math.ceil((x-60)/5)",
+   "hint": "1 point per 5 years or part thereof over 60"
+  },
+  {
+   "id": "female",
+   "label": "Female",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "lung",
+   "label": "Chronic pulmonary disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "eca",
+   "label": "Extracardiac arteriopathy",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "neuro",
+   "label": "Neurological dysfunction",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "redo",
+   "label": "Previous cardiac surgery",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "cr",
+   "label": "Creatinine over 200 µmol/L",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "ae",
+   "label": "Active endocarditis",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "crit",
+   "label": "Critical preoperative state",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "ua",
+   "label": "Unstable angina (IV nitrates to anaesthetic room)",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "lv",
+   "label": "LV function",
+   "type": "select",
+   "options": [
+    {
+     "label": "Good, LVEF over 50%",
+     "w": 0
+    },
+    {
+     "label": "Moderate, LVEF 30 to 50%",
+     "w": 1
+    },
+    {
+     "label": "Poor, LVEF under 30%",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "mi",
+   "label": "Recent MI (within 90 days)",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "pht",
+   "label": "PA systolic over 60 mmHg",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "emerg",
+   "label": "Emergency",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "other",
+   "label": "Other than isolated CABG",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "aorta",
+   "label": "Surgery on thoracic aorta",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "vsr",
+   "label": "Post-infarct septal rupture",
+   "type": "check",
+   "w": 4
+  }
+ ],
+ "result": {
+  "label": "Additive EuroSCORE",
+  "unit": "points",
+  "decimals": 0
+ },
+ "notes": "Age rule read literally ('per 5 years or part thereof over 60'): 61 to 65 = 1, 66 to 70 = 2. Underestimates in high-risk patients and overestimates in modern practice. Use EuroSCORE II.",
+ "source": "Nashef SAM, Roques F, Michel P et al. Eur J Cardiothorac Surg 1999;16:9-13; points and definitions as reproduced on euroscore.org (fid=198).",
+ "verified": "official calculator (euroscore.org points table)",
+ "example": {
+  "inputs": {
+   "age": 72,
+   "female": true,
+   "lv": "Moderate, LVEF 30 to 50%",
+   "other": true
+  },
+  "expect": 7,
+  "from": "Hand-summed from the euroscore.org table: age 3 + female 1 + LV 1 + other than CABG 2"
+ },
+ "order": 4
+}

@@ -76,6 +76,8 @@ SECTIONS = [
         ('fc1', 'Flashcards: angiography and pressure wire', 'card'), ('fc2', 'Flashcards: aortic root and ascending', 'card'),
         ('fc3', 'Flashcards: endocarditis surgery timing', 'card'),
         ('k25', 'Scores: cardiac and valve', 'card'), ('k26', 'Scores: thoracic, ICU and general', 'card')]),
+    ('calc', 'Calculators', [
+        ('xc', 'Cardiac calculators', 'calc'), ('xt', 'Thoracic calculators', 'calc'), ('xi', 'ICU and general calculators', 'calc')]),
     ('emerg', 'Emergencies', [
         ('em1', 'Airway emergencies', 'card'), ('em2', 'Chest emergencies', 'card'), ('em3', 'Cardiothoracic emergencies', 'card')]),
     ('ref', 'Reference', [
@@ -89,6 +91,56 @@ CRITICAL = [('Aortic dissection', 'c6'), ('Stridor', 't12'), ('Tension pneumotho
 INDEX_PROC = [('Coronary bypass', 'c5'), ('Aortic valve replacement', 'c4'), ('Mitral valve replacement', 'c1'),
               ('Anatomical lung resection', 't9'), ('Empyema: decortication', 't11'),
               ('Pneumothorax surgery', 't11'), ('Mediastinal resection', 't5')]
+
+
+CALC_PAGES = {'cardiac': 'xc', 'thoracic': 'xt', 'icu': 'xi'}
+
+
+def load_calcs():
+    import glob
+    out = {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'calcs', '*', '*.json'))):
+        sp = json.load(open(f, encoding='utf-8'))
+        sp.setdefault('group', os.path.basename(os.path.dirname(f)))
+        out[sp['id']] = sp
+    return out
+
+
+CALCS = None
+
+
+def calc_href(cid):
+    sp = CALCS.get(cid)
+    if not sp:
+        return None
+    pg = CALC_PAGES.get(sp['group'], 'xi')
+    return f'#{pg}/{pg}--{kebab(sp["title"])}', sp['title']
+
+
+def calc_pages():
+    leads = {'cardiac': 'Cardiac surgical risk, valve, rhythm and support scores.',
+             'thoracic': 'Lung resection risk, nodules, pleura and chest trauma.',
+             'icu': 'Organ failure, sepsis, VTE, liver and general tools.'}
+    pages = {}
+    for grp, pg in CALC_PAGES.items():
+        specs = sorted([s for s in CALCS.values() if s['group'] == grp], key=lambda s: (s.get('order', 99), s['title'].lower()))
+        body = ''
+        for sp in specs:
+            b = f'<p>{escape(sp.get("what", ""))}</p><div class="calc" data-calc="{escape(sp["id"])}"></div>'
+            if sp.get('notes'):
+                b += f'<p class="cnote">{escape(sp["notes"])}</p>'
+            if sp.get('source'):
+                v = f' ({escape(sp["verified"])})' if sp.get('verified') else ''
+                b += f'<p class="src">Source: {escape(sp["source"])}{v}</p>'
+            body += sec_html(pg, sp['title'], b)
+        pages[pg] = (f'<h1 id="{pg}--top">{escape(dict(CALC_TITLES)[pg])}</h1><div class="lead"><p>{leads[grp]} '
+                     'Tick or enter each item; the result updates as you go. Tap Example to load the worked example from the source. '
+                     'Revision tool: check a number against the official calculator before using it clinically.</p></div>'
+                     f'<div class="grp">{len(specs)} calculators</div>{body}')
+    return pages
+
+
+CALC_TITLES = [('xc', 'Cardiac calculators'), ('xt', 'Thoracic calculators'), ('xi', 'ICU and general calculators')]
 
 
 def kebab(s):
@@ -108,6 +160,15 @@ def md_to_sections(slug, text):
         toks[k] = fig_html(m.group(1).strip(), m.group(2).strip())
         return '\n' + k + '\n'
     text = re.sub(r'^!fig\s+(\w+)\s*\|\s*(.+)$', fig, text, flags=re.M)
+
+    def calcgo(m):
+        r = calc_href(m.group(1).strip())
+        if not r:
+            return ''
+        k = f'FIGTOKEN{len(toks)}X'
+        toks[k] = f'<p class="calcgo"><a class="clink2" href="{r[0]}">Open the {escape(r[1])} calculator →</a></p>'
+        return '\n' + k + '\n'
+    text = re.sub(r'^!calc\s+(\w+)\s*$', calcgo, text, flags=re.M)
     text = re.sub(r'^(\d+\. .*)\n(- )', r'\1\n\n\2', text, flags=re.M)
     html = markdown.markdown(text, extensions=['tables', 'sane_lists'])
     for k, v in toks.items():
@@ -277,7 +338,10 @@ def harvest(pages, titles):
 
 
 def main():
+    global CALCS
+    CALCS = load_calcs()
     pages = load_pages()
+    pages.update(calc_pages())
     place_figures(pages)
     titles, group = {}, {}
     for g, gname, items in SECTIONS:
@@ -346,6 +410,7 @@ def main():
                  f'{head}{pages[slug]}</section>')
 
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
+    tpl = tpl.replace('{{CALCS}}', json.dumps(CALCS, ensure_ascii=False).replace('</', '<\\/'))
     page = tpl.replace('{{NAV}}', nav).replace('{{SECTIONS}}', secs).replace('{{BUILD}}', BUILD_DATE)
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page)
 

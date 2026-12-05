@@ -1,0 +1,96 @@
+{
+ "id": "has_bled",
+ "title": "HAS-BLED",
+ "group": "cardiac",
+ "what": "One-year major bleeding risk on anticoagulation in AF",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "h",
+   "label": "Hypertension (systolic 160 or more)",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "renal",
+   "label": "Abnormal renal function",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "liver",
+   "label": "Abnormal liver function",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "s",
+   "label": "Stroke",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "b",
+   "label": "Bleeding history or predisposition",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "l",
+   "label": "Labile INR",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "e",
+   "label": "Elderly (over 65)",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "drugs",
+   "label": "Antiplatelet or NSAID",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "alcohol",
+   "label": "Alcohol excess",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "HAS-BLED",
+  "unit": "/9",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 2,
+   "label": "0 to 2: lower bleeding risk"
+  },
+  {
+   "label": "3 or more: high risk; correct modifiable factors, review often"
+  }
+ ],
+ "definitions": {
+  "renal": "Chronic dialysis, renal transplant, or creatinine 200 µmol/L or more",
+  "liver": "Chronic liver disease (e.g. cirrhosis) or marked derangement of bilirubin, transaminases or ALP",
+  "b": "Previous bleeding or predisposition (bleeding diathesis, anaemia)",
+  "l": "Unstable or high INRs, or poor time in range (e.g. under 60%)"
+ },
+ "notes": "Bleeds per 100 patient-years by score: 0 1.13, 1 1.02, 2 1.88, 3 3.74, 4 8.70, 5 to 9 too few data. A high score is a reason to fix risk factors, not to withhold anticoagulation. ORBIT calibrates better (ROCKET-AF).",
+ "source": "Pisters R et al. Chest 2010;138:1093 (abstract read: items, C 0.72). Per-item points and definitions from J Geriatr Cardiol 2012;9:91 Table 3 and the MSD Manual HAS-BLED calculator (rates from Lip GY, Am J Med 2011); both read this session. High-risk cut-off from the notes.",
+ "verified": "secondary: J Geriatr Cardiol 2012 Table 3 and MSD Manual calculator",
+ "example": {
+  "inputs": {
+   "h": true,
+   "e": true,
+   "drugs": true
+  },
+  "expect": 3,
+  "from": "Hand-summed: 1 + 1 + 1 = 3 (MSD: 3.74 bleeds per 100 patient-years)"
+ },
+ "order": 17
+}

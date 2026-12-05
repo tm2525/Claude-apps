@@ -1,0 +1,130 @@
+{
+ "id": "timi_stemi",
+ "title": "TIMI (STEMI)",
+ "group": "cardiac",
+ "what": "30-day mortality in STEMI at presentation",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 65",
+     "w": 0
+    },
+    {
+     "label": "65 to 74",
+     "w": 2
+    },
+    {
+     "label": "75 or more",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "hx",
+   "label": "Diabetes, hypertension or angina",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "sbp",
+   "label": "Systolic BP under 100",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "hr",
+   "label": "Heart rate over 100",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "killip",
+   "label": "Killip II to IV",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "wt",
+   "label": "Weight under 67 kg",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ant",
+   "label": "Anterior ST elevation or LBBB",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "time",
+   "label": "Time to treatment over 4 h",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "30-day mortality",
+  "unit": "%",
+  "decimals": 1,
+  "map": [
+   [
+    0,
+    0.8
+   ],
+   [
+    1,
+    1.6
+   ],
+   [
+    2,
+    2.2
+   ],
+   [
+    3,
+    4.4
+   ],
+   [
+    4,
+    7.3
+   ],
+   [
+    5,
+    12.4
+   ],
+   [
+    6,
+    16.1
+   ],
+   [
+    7,
+    23.4
+   ],
+   [
+    8,
+    26.8
+   ],
+   [
+    9,
+    35.9
+   ]
+  ]
+ },
+ "notes": "Score 0 to 14; map row 9 covers over 8. Derived in fibrinolysis-trial patients (InTIME II).",
+ "source": "Morrow DA et al. Circulation 2000;102:2031, as reproduced in the MSD Manual table 'Mortality risk at 30 days in STEMI' (read this session).",
+ "verified": "secondary: MSD Manual table",
+ "example": {
+  "inputs": {
+   "age": "65 to 74",
+   "sbp": true,
+   "killip": true
+  },
+  "expect": 23.4,
+  "from": "MSD Manual: score 7 = 23.4%"
+ },
+ "order": 13
+}

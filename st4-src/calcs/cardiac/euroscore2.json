@@ -1,0 +1,277 @@
+{
+ "id": "euroscore2",
+ "title": "EuroSCORE II",
+ "group": "cardiac",
+ "what": "Predicted in-hospital mortality after major cardiac surgery",
+ "model": "logistic",
+ "intercept": -5.324537,
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 100,
+   "default": 65,
+   "expr": "(x<=60?1:x-59)*0.0285181",
+   "hint": "Age term: 1 up to 60, then +1 per year (61 = 2, 62 = 3)"
+  },
+  {
+   "id": "female",
+   "label": "Female",
+   "type": "check",
+   "w": 0.2196434
+  },
+  {
+   "id": "renal",
+   "label": "Creatinine clearance (Cockcroft-Gault)",
+   "type": "select",
+   "options": [
+    {
+     "label": "Over 85 mL/min",
+     "w": 0
+    },
+    {
+     "label": "51 to 85 mL/min",
+     "w": 0.303553
+    },
+    {
+     "label": "50 mL/min or less",
+     "w": 0.8592256
+    },
+    {
+     "label": "On dialysis (any creatinine)",
+     "w": 0.6421508
+    }
+   ]
+  },
+  {
+   "id": "eca",
+   "label": "Extracardiac arteriopathy",
+   "type": "check",
+   "w": 0.5360268
+  },
+  {
+   "id": "mob",
+   "label": "Poor mobility (severe neuro or musculoskeletal)",
+   "type": "check",
+   "w": 0.2407181
+  },
+  {
+   "id": "redo",
+   "label": "Previous cardiac surgery (pericardium opened)",
+   "type": "check",
+   "w": 1.118599
+  },
+  {
+   "id": "cld",
+   "label": "Chronic lung disease",
+   "type": "check",
+   "w": 0.1886564
+  },
+  {
+   "id": "ae",
+   "label": "Active endocarditis (still on antibiotics)",
+   "type": "check",
+   "w": 0.6194522
+  },
+  {
+   "id": "crit",
+   "label": "Critical preoperative state",
+   "type": "check",
+   "w": 1.086517
+  },
+  {
+   "id": "iddm",
+   "label": "Diabetes on insulin",
+   "type": "check",
+   "w": 0.3542749
+  },
+  {
+   "id": "nyha",
+   "label": "NYHA class",
+   "type": "select",
+   "options": [
+    {
+     "label": "I",
+     "w": 0
+    },
+    {
+     "label": "II",
+     "w": 0.1070545
+    },
+    {
+     "label": "III",
+     "w": 0.2958358
+    },
+    {
+     "label": "IV",
+     "w": 0.5597929
+    }
+   ]
+  },
+  {
+   "id": "ccs4",
+   "label": "CCS class 4 angina",
+   "type": "check",
+   "w": 0.2226147
+  },
+  {
+   "id": "lv",
+   "label": "LV function (LVEF)",
+   "type": "select",
+   "options": [
+    {
+     "label": "Good, 51% or more",
+     "w": 0
+    },
+    {
+     "label": "Moderate, 31 to 50%",
+     "w": 0.3150652
+    },
+    {
+     "label": "Poor, 21 to 30%",
+     "w": 0.8084096
+    },
+    {
+     "label": "Very poor, 20% or less",
+     "w": 0.9346919
+    }
+   ]
+  },
+  {
+   "id": "mi",
+   "label": "Recent MI (within 90 days)",
+   "type": "check",
+   "w": 0.1528943
+  },
+  {
+   "id": "pht",
+   "label": "Pulmonary artery systolic pressure",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 31 mmHg",
+     "w": 0
+    },
+    {
+     "label": "31 to 55 mmHg",
+     "w": 0.1788899
+    },
+    {
+     "label": "Over 55 mmHg",
+     "w": 0.3491475
+    }
+   ]
+  },
+  {
+   "id": "urg",
+   "label": "Urgency",
+   "type": "select",
+   "options": [
+    {
+     "label": "Elective",
+     "w": 0
+    },
+    {
+     "label": "Urgent",
+     "w": 0.3174673
+    },
+    {
+     "label": "Emergency",
+     "w": 0.7039121
+    },
+    {
+     "label": "Salvage",
+     "w": 1.362947
+    }
+   ]
+  },
+  {
+   "id": "wt",
+   "label": "Weight of intervention",
+   "type": "select",
+   "options": [
+    {
+     "label": "Isolated CABG",
+     "w": 0
+    },
+    {
+     "label": "Single non-CABG major procedure",
+     "w": 0.0062118
+    },
+    {
+     "label": "Two major procedures",
+     "w": 0.5521478
+    },
+    {
+     "label": "Three or more major procedures",
+     "w": 0.9724533
+    }
+   ]
+  },
+  {
+   "id": "aorta",
+   "label": "Surgery on thoracic aorta",
+   "type": "check",
+   "w": 0.6527205
+  }
+ ],
+ "result": {
+  "label": "Predicted in-hospital mortality",
+  "unit": "%",
+  "decimals": 2
+ },
+ "bands": [
+  {
+   "max": 3.99,
+   "label": "Low (under 4%)"
+  },
+  {
+   "max": 7.99,
+   "label": "Intermediate (4 to 8%)"
+  },
+  {
+   "label": "High (8% or more)"
+  }
+ ],
+ "band_on": "result",
+ "definitions": {
+  "eca": "Claudication; carotid occlusion or over 50% stenosis; amputation for arterial disease; previous or planned intervention on abdominal aorta, limb arteries or carotids",
+  "crit": "Same admission: VT/VF or aborted sudden death; cardiac massage; ventilation before the anaesthetic room; inotropes; IABP or VAD before the anaesthetic room; acute renal failure (anuria or oliguria under 10 mL/h)",
+  "ccs4": "Cannot do any activity without angina, or angina at rest",
+  "nyha": "I no symptoms on moderate exertion; II symptoms on moderate exertion; III on light exertion; IV at rest",
+  "urg": "Urgent: cannot be sent home without surgery. Emergency: before the next working day after the decision. Salvage: CPR en route to theatre or before induction (not after induction)",
+  "wt": "Count major cardiac procedures only (e.g. CABG plus AVR = two); sternotomy, closure and pacing wires do not count",
+  "cld": "Long-term bronchodilators or steroids for lung disease (wording from the EuroSCORE I definition)"
+ },
+ "notes": "A group estimate, not a personal prediction. Built mainly on elective surgery (2010 data); few thoracic aortic cases, not calibrated for type A dissection; ignores frailty and cirrhosis; overestimates in TAVI candidates. Bands are the NACSA isolated-AVR groups and the ESC STS-PROM bands, not part of the model.",
+ "source": "Nashef SAM et al. Eur J Cardiothorac Surg 2012;41:734-745, Table 6 and logistic equation as reproduced on euroscore.org (fid=201); age term Xi = 1 if 60 or under, +1 per year thereafter; constant -5.324537. Confirmed against Dismorr's R implementation (michaeldismorrmd.github.io), which matches the online calculator. Definitions: euroscore.org and QxMD EuroSCORE II page.",
+ "verified": "official calculator (euroscore.org reproduction of the paper's Table 6); cross-checked against secondary: Dismorr R implementation",
+ "example": {
+  "inputs": {
+   "age": 70,
+   "female": true,
+   "renal": "On dialysis (any creatinine)",
+   "eca": true,
+   "mob": true,
+   "redo": true,
+   "cld": true,
+   "ae": true,
+   "crit": true,
+   "iddm": true,
+   "nyha": "II",
+   "ccs4": true,
+   "lv": "Poor, 21 to 30%",
+   "mi": true,
+   "pht": "31 to 55 mmHg",
+   "urg": "Elective",
+   "wt": "Single non-CABG major procedure",
+   "aorta": true
+  },
+  "expect": 89.32,
+  "from": "Dismorr test record 1 (sum of terms 7.448533, z = 2.123996); post states it matches the EuroSCORE II calculator. Simpler check: male 70, elective isolated CABG, nothing else = 0.66%"
+ },
+ "order": 1
+}

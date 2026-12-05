@@ -1,0 +1,62 @@
+{
+ "id": "sts_prom",
+ "title": "STS PROM",
+ "group": "cardiac",
+ "what": "STS predicted risk of operative mortality and morbidity (CABG, valve, valve + CABG)",
+ "model": "link",
+ "url": "https://riskcalc.sts.org",
+ "inputs": [
+  {
+   "id": "i1",
+   "label": "Age, sex, height, weight, race, payer",
+   "type": "info"
+  },
+  {
+   "id": "i2",
+   "label": "Creatinine or dialysis, haematocrit, white cells, platelets",
+   "type": "info"
+  },
+  {
+   "id": "i3",
+   "label": "Diabetes, hypertension, lung disease, liver disease, PAD, cerebrovascular disease, smoking, home oxygen",
+   "type": "info"
+  },
+  {
+   "id": "i4",
+   "label": "LVEF, heart failure, shock, arrhythmia, prior MI, left main and proximal LAD disease, vessels diseased",
+   "type": "info"
+  },
+  {
+   "id": "i5",
+   "label": "Valve lesions and grades, endocarditis",
+   "type": "info"
+  },
+  {
+   "id": "i6",
+   "label": "Previous cardiac surgery or PCI, presentation, urgency, IABP/ECMO/inotropes",
+   "type": "info"
+  },
+  {
+   "id": "i7",
+   "label": "Planned procedure",
+   "type": "info"
+  }
+ ],
+ "bands": [
+  {
+   "max": 3.99,
+   "label": "Under 4%: low"
+  },
+  {
+   "max": 8,
+   "label": "4 to 8%: intermediate"
+  },
+  {
+   "label": "Over 8%: high"
+  }
+ ],
+ "notes": "Proprietary model; equations not published by hand. Overestimates in TAVI candidates; not for type A dissection.",
+ "source": "Shahian DM, O'Brien SM et al. Ann Thorac Surg 2018 (STS PDF via notes card k25); bands ESC 2024 CCS.",
+ "verified": "official calculator (URL from brief and notes)",
+ "order": 6
+}

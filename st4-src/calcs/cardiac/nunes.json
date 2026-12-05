@@ -1,0 +1,63 @@
+{
+ "id": "nunes",
+ "title": "Nunes score (PMC)",
+ "group": "cardiac",
+ "what": "Risk of a suboptimal result after percutaneous mitral valvuloplasty",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "mva",
+   "label": "Mitral valve area 1.0 cm² or less",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "disp",
+   "label": "Maximum leaflet displacement 12 mm or less",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "car",
+   "label": "Commissural area ratio 1.25 or more",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "sub",
+   "label": "Subvalvular involvement",
+   "type": "check",
+   "w": 3
+  }
+ ],
+ "result": {
+  "label": "Nunes score",
+  "unit": "/11",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 3,
+   "label": "Low (0 to 3): suboptimal result 17% (validation 12%)"
+  },
+  {
+   "max": 5,
+   "label": "Intermediate (5): 56% (validation 73%)"
+  },
+  {
+   "label": "High (6 to 11): 74% (validation 88%)"
+  }
+ ],
+ "notes": "A score of 4 cannot occur. Needs quantitative echo (commissural area ratio, leaflet displacement). Net reclassification 45% better than Wilkins; single-group derivation (n = 204, validation 121).",
+ "source": "Nunes MC et al. Circulation 2014;129:886 (abstract, PubMed 24281331, read this session).",
+ "verified": "abstract",
+ "example": {
+  "inputs": {
+   "mva": true,
+   "car": true
+  },
+  "expect": 5,
+  "from": "Nunes 2014 abstract: 2 + 3 = 5, intermediate risk"
+ },
+ "order": 9
+}

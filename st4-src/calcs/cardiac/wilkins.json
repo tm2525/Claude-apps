@@ -1,0 +1,129 @@
+{
+ "id": "wilkins",
+ "title": "Wilkins echo score",
+ "group": "cardiac",
+ "what": "Mitral valve anatomy for percutaneous mitral commissurotomy (balloon valvotomy)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "mob",
+   "label": "Leaflet mobility",
+   "type": "select",
+   "options": [
+    {
+     "label": "1: only tips restricted",
+     "w": 1
+    },
+    {
+     "label": "2: mid and base reduced",
+     "w": 2
+    },
+    {
+     "label": "3: moves forward in diastole, mainly from base",
+     "w": 3
+    },
+    {
+     "label": "4: no or minimal forward movement",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "thick",
+   "label": "Leaflet thickening",
+   "type": "select",
+   "options": [
+    {
+     "label": "1: near normal, 4 to 5 mm",
+     "w": 1
+    },
+    {
+     "label": "2: mid-leaflets normal, margins thick",
+     "w": 2
+    },
+    {
+     "label": "3: whole leaflet 5 to 8 mm",
+     "w": 3
+    },
+    {
+     "label": "4: marked, over 8 to 10 mm",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "calc",
+   "label": "Calcification",
+   "type": "select",
+   "options": [
+    {
+     "label": "1: single bright area",
+     "w": 1
+    },
+    {
+     "label": "2: scattered, leaflet margins",
+     "w": 2
+    },
+    {
+     "label": "3: into mid-leaflet",
+     "w": 3
+    },
+    {
+     "label": "4: most of leaflet",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "sub",
+   "label": "Subvalvar thickening",
+   "type": "select",
+   "options": [
+    {
+     "label": "1: just below leaflets",
+     "w": 1
+    },
+    {
+     "label": "2: chords up to one third",
+     "w": 2
+    },
+    {
+     "label": "3: to distal third of chords",
+     "w": 3
+    },
+    {
+     "label": "4: all chords to papillary muscles",
+     "w": 4
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "Wilkins score",
+  "unit": "/16",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 8,
+   "label": "8 or less: favourable for PMC"
+  },
+  {
+   "label": "Over 8: unfavourable for PMC"
+  }
+ ],
+ "notes": "Does not score commissural calcium or fusion (main cause of severe MR after PMC). Observer-dependent. Use with Cormier group and clinical features (ESC/EACTS 2025).",
+ "source": "Wilkins GT et al. Br Heart J 1988;60:299 (abstract); grade wording from Anesth Analg 2016;123:14 Table 1 and 123sonography (secondary), via notes card k25; cut-off ESC/EACTS 2025.",
+ "verified": "secondary: Anesth Analg 2016 Table 1 and 123sonography (via notes card k25)",
+ "example": {
+  "inputs": {
+   "mob": "2: mid and base reduced",
+   "thick": "2: mid-leaflets normal, margins thick",
+   "calc": "2: scattered, leaflet margins",
+   "sub": "3: to distal third of chords"
+  },
+  "expect": 9,
+  "from": "Hand-summed: 2 + 2 + 2 + 3 = 9 (over 8, unfavourable)"
+ },
+ "order": 8
+}

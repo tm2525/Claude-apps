@@ -1,0 +1,89 @@
+{
+ "id": "cha2ds2_va",
+ "title": "CHA2DS2-VA (ESC 2024)",
+ "group": "cardiac",
+ "what": "Stroke risk in atrial fibrillation; sex no longer counted",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "c",
+   "label": "Chronic heart failure",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "h",
+   "label": "Hypertension",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 65",
+     "w": 0
+    },
+    {
+     "label": "65 to 74",
+     "w": 1
+    },
+    {
+     "label": "75 or more",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "label": "Diabetes",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "s",
+   "label": "Stroke, TIA or arterial thromboembolism",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "v",
+   "label": "Vascular disease (CAD and/or PAD)",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "CHA2DS2-VA",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: no anticoagulation for stroke prevention"
+  },
+  {
+   "max": 1,
+   "label": "1: anticoagulation should be considered (IIa)"
+  },
+  {
+   "label": "2 or more: anticoagulation recommended (I)"
+  }
+ ],
+ "notes": "HCM or cardiac amyloid: anticoagulate whatever the score. In POAF after surgery it predicts stroke but the threshold for anticoagulation is unclear (EACTS 2024).",
+ "source": "ESC 2024 AF guideline; ESC 2026 HF guideline Table 18 (notes Cardiac 7, card k25).",
+ "verified": "secondary: ESC 2024 AF guideline as summarised in the notes (card k25)",
+ "variant": "cha2ds2_vasc",
+ "example": {
+  "inputs": {
+   "h": true,
+   "age": "75 or more"
+  },
+  "expect": 3,
+  "from": "Hand-summed: H 1 + A2 2 = 3"
+ },
+ "order": 15
+}

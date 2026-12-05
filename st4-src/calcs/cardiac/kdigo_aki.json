@@ -1,0 +1,101 @@
+{
+ "id": "kdigo_aki",
+ "title": "KDIGO AKI stage",
+ "group": "cardiac",
+ "what": "AKI stage from creatinine and urine output (higher stage wins)",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "base",
+   "label": "Baseline creatinine",
+   "type": "number",
+   "unit": "µmol/L",
+   "min": 20,
+   "max": 1500,
+   "default": 80
+  },
+  {
+   "id": "cur",
+   "label": "Current creatinine",
+   "type": "number",
+   "unit": "µmol/L",
+   "min": 20,
+   "max": 2000,
+   "default": 80
+  },
+  {
+   "id": "in48",
+   "label": "Rise happened within 48 h",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rrt",
+   "label": "Renal replacement therapy started",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "uo",
+   "label": "Urine output",
+   "type": "select",
+   "options": [
+    {
+     "label": "Not oliguric",
+     "w": 0
+    },
+    {
+     "label": "Under 0.5 mL/kg/h for 6 to 12 h",
+     "w": 1
+    },
+    {
+     "label": "Under 0.5 mL/kg/h for 12 h or more",
+     "w": 2
+    },
+    {
+     "label": "Under 0.3 mL/kg/h for 24 h or more, or anuria 12 h or more",
+     "w": 3
+    }
+   ]
+  }
+ ],
+ "formula": "Math.max(uo, (rrt>0 || cur/base>=3 || cur>=354) ? 3 : (cur/base>=2 ? 2 : ((cur/base>=1.5 || (in48>0 && cur-base>=26.5)) ? 1 : 0)))",
+ "result": {
+  "label": "KDIGO stage",
+  "unit": "",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "No AKI by these criteria"
+  },
+  {
+   "max": 1,
+   "label": "Stage 1"
+  },
+  {
+   "max": 2,
+   "label": "Stage 2"
+  },
+  {
+   "label": "Stage 3"
+  }
+ ],
+ "band_on": "result",
+ "notes": "Stage 1 also needs the 1.5x rise to be within 7 days. Haemodilution on bypass lowers creatinine, so creatinine alone misses about 30% after cardiac surgery. 354 µmol/L = 4.0 mg/dL.",
+ "source": "KDIGO 2012 as given in ADQI 20 (Nadim MK et al. 2018), notes Cardiac 17 (card k25).",
+ "verified": "secondary: ADQI 20 consensus as summarised in the notes (card k25)",
+ "example": {
+  "inputs": {
+   "base": 80,
+   "cur": 170,
+   "in48": true,
+   "rrt": false,
+   "uo": "Under 0.5 mL/kg/h for 6 to 12 h"
+  },
+  "expect": 2,
+  "from": "Hand-checked: 170/80 = 2.1x baseline = stage 2 (urine output stage 1); higher wins"
+ },
+ "order": 23
+}

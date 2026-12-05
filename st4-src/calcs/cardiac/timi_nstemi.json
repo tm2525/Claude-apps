@@ -1,0 +1,99 @@
+{
+ "id": "timi_nstemi",
+ "title": "TIMI (UA/NSTEMI)",
+ "group": "cardiac",
+ "what": "14-day death, MI or urgent revascularisation in UA/NSTEMI",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age 65 or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rf",
+   "label": "3 or more CAD risk factors",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cad",
+   "label": "Known stenosis 50% or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "st",
+   "label": "ST deviation on ECG",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "angina",
+   "label": "2 or more angina episodes in 24 h",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "asa",
+   "label": "Aspirin in last 7 days",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "markers",
+   "label": "Raised cardiac markers",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "14-day event rate",
+  "unit": "%",
+  "decimals": 1,
+  "map": [
+   [
+    0,
+    4.7
+   ],
+   [
+    1,
+    4.7
+   ],
+   [
+    2,
+    8.3
+   ],
+   [
+    3,
+    13.2
+   ],
+   [
+    4,
+    19.9
+   ],
+   [
+    5,
+    26.2
+   ],
+   [
+    6,
+    40.9
+   ]
+  ]
+ },
+ "notes": "Events = all-cause death, new or recurrent MI, or severe ischaemia needing urgent revascularisation. Map row 6 covers 6 and 7.",
+ "source": "Antman EM et al. JAMA 2000;284:835 (abstract via notes card k25).",
+ "verified": "abstract (via notes card k25)",
+ "example": {
+  "inputs": {
+   "age": true,
+   "st": true,
+   "markers": true
+  },
+  "expect": 13.2,
+  "from": "Antman 2000: score 3 = 13.2%"
+ },
+ "order": 12
+}

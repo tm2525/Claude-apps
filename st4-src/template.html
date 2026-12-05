@@ -36,6 +36,35 @@ body[data-g=ref],body[data-g=home],.hsec[data-g=ref],.navg[data-g=ref]{--sec:#8f
 .hsec[data-g=thoracic],.navg[data-g=thoracic]{--sec:#63c2bd;--tint:#17302f}
 body[data-g=cards],.hsec[data-g=cards],.navg[data-g=cards]{--sec:#b9a3e3;--tint:#261d36}
 body[data-g=emerg],.hsec[data-g=emerg],.navg[data-g=emerg]{--sec:#f2a59f;--tint:#3a1a18}}
+body[data-g=calc],.hsec[data-g=calc],.navg[data-g=calc]{--sec:#2f6f3e;--tint:#e3f1e5}
+@media (prefers-color-scheme:dark){body[data-g=calc],.hsec[data-g=calc],.navg[data-g=calc]{--sec:#8fd4a0;--tint:#18301d}}
+.calc{margin:.4em 0 .8em;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.calc .cf{padding:6px 12px 4px}
+.calc .ci{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:.95em;line-height:1.3}
+.calc .ci:last-child{border-bottom:0}
+.calc .ci .cl{flex:1}
+.calc .ci .cw{color:var(--mute);font-size:.82em;white-space:nowrap}
+.calc input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--sec)}
+.calc input[type=number]{width:7.5em;font:inherit;font-size:16px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.calc select{font:inherit;font-size:16px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);max-width:62%}
+.calc .cu{color:var(--mute);font-size:.85em}
+.calc .seg{display:flex;flex-wrap:wrap;gap:6px;flex:0 1 auto;justify-content:flex-end}
+.calc .seg label{border:1px solid var(--line);border-radius:16px;padding:5px 11px;font-size:.88em;cursor:pointer;background:var(--paper)}
+.calc .seg input{display:none}
+.calc .seg input:checked+span{font-weight:650}
+.calc .seg label.on{background:var(--sec);border-color:var(--sec);color:#fff}
+.calc .ci.col{flex-wrap:wrap}.calc .ci.col .seg{justify-content:flex-start;width:100%}
+.calc .cres{position:sticky;bottom:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:12px 14px;background:var(--tint);border-top:1px solid var(--line)}
+.calc .cres .cv{font:700 1.6em/1.1 var(--sans);color:var(--sec)}
+.calc .cres .cs{color:var(--mute);font-size:.9em}
+.calc .cres .cb{font-weight:650}
+.calc .cres .cx{margin-left:auto;display:flex;gap:6px}
+.calc .cres button{font:inherit;font-size:.82em;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:14px;padding:4px 10px;cursor:pointer}
+.calc .clink{display:inline-block;margin:10px 12px;padding:8px 14px;border-radius:18px;background:var(--sec);color:#fff;text-decoration:none;font-weight:600}
+.calc ul{margin:6px 0 4px}
+.calcgo{margin:.6em 0}.clink2{display:inline-block;padding:6px 13px;border-radius:16px;border:1px solid var(--sec);text-decoration:none;font-weight:600;font-size:.92em}
+.calc .cd{display:block;color:var(--mute);font-size:.8em;margin-top:2px;line-height:1.3}
+.cnote{color:var(--mute);font-size:.92em}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:120px}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.58 var(--sans)}
@@ -167,11 +196,65 @@ details.fc{border:1px solid var(--line);border-radius:10px;margin:8px 0;backgrou
 </head>
 <body class="closed" data-g="home">
 <div id="bar"><button id="menu" aria-label="Topics">☰</button><a class="brand" href="#home">CT notes</a>
-<div id="pills"><a href="#home/thoracic" data-g="thoracic">Thoracic</a><a href="#home/cardiac" data-g="cardiac">Cardiac</a><a href="#home/congenital" data-g="congenital">Congenital</a><a href="#home/emerg" data-g="emerg">Emergencies</a><a href="#home/cards" data-g="cards">Cheat sheets</a><a href="#trials" data-g="ref">Trials</a><a href="#figures" data-g="ref">Figures</a><a href="#flagged" data-g="ref">Flagged</a></div>
+<div id="pills"><a href="#home/thoracic" data-g="thoracic">Thoracic</a><a href="#home/cardiac" data-g="cardiac">Cardiac</a><a href="#home/congenital" data-g="congenital">Congenital</a><a href="#home/emerg" data-g="emerg">Emergencies</a><a href="#home/cards" data-g="cards">Cheat sheets</a><a href="#home/calc" data-g="calc">Calculators</a><a href="#trials" data-g="ref">Trials</a><a href="#figures" data-g="ref">Figures</a><a href="#flagged" data-g="ref">Flagged</a></div>
 <span id="off"></span><input id="q" type="search" placeholder="Search all notes" autocomplete="off" autocorrect="off" spellcheck="false"><button id="aa" aria-label="Text size">Aa</button></div>
 <nav id="side">{{NAV}}<div class="meta">Built {{BUILD}} from the ST4 course doc. Personal revision notes, not clinical guidance; check the cited source before relying on a figure. Stars and revised marks are stored on this device only.</div></nav>
 <main><div class="wrap"><div id="results"></div>{{SECTIONS}}</div></main>
 <div id="zoom"></div>
+<script id="calcdata" type="application/json">{{CALCS}}</script>
+<script>
+(function(){
+var C={};try{C=JSON.parse(document.getElementById('calcdata').textContent)}catch(e){}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fn(args,body){try{return Function.apply(null,args.concat('with(Math){return ('+body+')}'))}catch(e){return function(){return NaN}}}
+function fmt(v,d){if(typeof v!=='number')return String(v);if(!isFinite(v))return '–';d=d===undefined?1:d;return v.toFixed(d)}
+function wtxt(w,m){if(m!=='sum'||w===undefined||w===null)return '';return (w>0?'+':'')+w}
+function band(b,v){if(!b||typeof v!=='number'||!isFinite(v))return null;for(var i=0;i<b.length;i++){if(b[i].max===undefined||v<=b[i].max)return b[i]}return b[b.length-1]}
+function lookup(map,v){var r=Math.round(v),out=null;for(var i=0;i<map.length;i++){if(r>=map[i][0])out=map[i][1]}return out}
+function render(el){
+ var S=C[el.dataset.calc];if(!S||el.dataset.done)return;el.dataset.done=1;var m=S.model,h='';
+ if(m==='link'){h='<div class="cf">'+(S.inputs&&S.inputs.length?'<ul>'+S.inputs.map(function(i){return '<li>'+esc(i.label)+'</li>'}).join('')+'</ul>':'')+'</div><a class="clink" href="'+esc(S.url)+'" target="_blank" rel="noopener">Open the official calculator ↗</a>';el.innerHTML=h;return}
+ h='<div class="cf">';
+ var D=S.definitions||{};function L(i){var d=D[i.id]||i.hint;return esc(i.label)+(d?'<small class="cd">'+esc(d)+'</small>':'')}
+ (S.inputs||[]).forEach(function(i,k){var n='c_'+S.id+'_'+i.id;
+  if(i.type==='check'){h+='<label class="ci"><input type="checkbox" data-i="'+i.id+'"><span class="cl">'+L(i)+'</span><span class="cw">'+wtxt(i.w,m)+'</span></label>'}
+  else if(i.type==='select'){var o=i.options||[],short=o.length<=4&&o.every(function(x){return x.label.length<=18});
+   if(short){h+='<div class="ci'+(o.length>3?' col':'')+'"><span class="cl">'+L(i)+'</span><span class="seg">'+o.map(function(x,j){return '<label'+(j===(i.default||0)?' class="on"':'')+'><input type="radio" name="'+n+'" data-i="'+i.id+'" value="'+j+'"'+(j===(i.default||0)?' checked':'')+'><span>'+esc(x.label)+(m==='sum'&&x.w?' ('+wtxt(x.w,m)+')':'')+'</span></label>'}).join('')+'</span></div>'}
+   else{h+='<div class="ci"><span class="cl">'+L(i)+'</span><select data-i="'+i.id+'">'+o.map(function(x,j){return '<option value="'+j+'"'+(j===(i.default||0)?' selected':'')+'>'+esc(x.label)+(m==='sum'&&x.w!==undefined?' ('+wtxt(x.w,m)+')':'')+'</option>'}).join('')+'</select></div>'}}
+  else if(i.type==='number'){h+='<div class="ci"><span class="cl">'+L(i)+'</span><input type="number" inputmode="decimal" step="any" data-i="'+i.id+'"'+(i.default!==undefined?' value="'+i.default+'"':'')+(i.min!==undefined?' min="'+i.min+'"':'')+(i.max!==undefined?' max="'+i.max+'"':'')+'><span class="cu">'+esc(i.unit||'')+'</span></div>'}
+  else if(i.type==='info'){h+='<div class="ci"><span class="cl">'+L(i)+'</span></div>'}});
+ h+='</div><div class="cres"><b class="cv">–</b><span class="cs"></span><span class="cb"></span><span class="cx">'+(S.example?'<button data-a="ex">Example</button>':'')+'<button data-a="reset">Reset</button></span></div>';
+ el.innerHTML=h;
+ var calc=function(){var V={},tot=0,miss=false;
+  (S.inputs||[]).forEach(function(i){var w=0;
+   if(i.type==='check'){var c=el.querySelector('input[data-i="'+i.id+'"]');w=c&&c.checked?(i.w||0):0;V[i.id]=w}
+   else if(i.type==='select'){var r=el.querySelector('input[data-i="'+i.id+'"]:checked'),sel=el.querySelector('select[data-i="'+i.id+'"]');var j=r?+r.value:(sel?+sel.value:0);var o=(i.options||[])[j]||{};w=o.w||0;V[i.id]=(o.v!==undefined?o.v:w)}
+   else if(i.type==='number'){var x=el.querySelector('input[data-i="'+i.id+'"]').value;if(x===''){miss=miss||!i.optional;x=i.optional?(i.default||0):NaN}x=+x;V[i.id]=x;w=i.expr?fn(['x'],i.expr)(x):0}
+   if(i.type!=='info')tot+=(typeof w==='number'&&isFinite(w))?w:(i.type==='number'?NaN:0)});
+  var cv=el.querySelector('.cv'),cs=el.querySelector('.cs'),cb=el.querySelector('.cb'),R=S.result||{},main,sub='',score=tot,res=null;
+  var ids=Object.keys(V),vals=ids.map(function(k){return V[k]});
+  if(miss){cv.textContent='–';cs.textContent='Enter every value';cb.textContent='';return}
+  if(S.outputs){var parts=S.outputs.map(function(o){var v=fn(ids,o.formula).apply(null,vals);var b=band(o.bands,v);return esc(o.label)+': <b>'+esc(fmt(v,o.decimals))+(o.unit?' '+esc(o.unit):'')+'</b>'+(b?' · '+esc(b.label):'')});
+   cv.innerHTML='';cs.innerHTML=parts.join('<br>');cb.textContent='';return}
+  if(m==='logistic'){var z=(S.intercept||0)+tot;res=100*Math.exp(z)/(1+Math.exp(z));main=fmt(res,R.decimals===undefined?2:R.decimals)+'%';sub=R.label||''}
+  else if(m==='formula'){res=fn(ids,S.formula).apply(null,vals);score=res;main=fmt(res,R.decimals)+(typeof res==='number'&&R.unit?' '+R.unit:'');sub=R.label||''}
+  else{main=fmt(tot,(Math.round(tot)===tot)?0:1);sub=R.label||'Score';if(R.map){res=lookup(R.map,tot);if(res!==null)sub+=' · '+(R.map_label||'predicted')+' '+fmt(res,R.decimals||0)+(R.unit||'')}}
+  var b=band(S.bands,S.band_on==='result'&&res!==null?res:score);
+  cv.textContent=main;cs.textContent=sub;cb.textContent=b?b.label:''};
+ el.addEventListener('input',calc);el.addEventListener('change',function(e){var r=e.target;if(r.type==='radio'){[].forEach.call(r.closest('.seg').querySelectorAll('label'),function(l){l.classList.toggle('on',l.contains(r)&&r.checked)})}calc()});
+ el.addEventListener('click',function(e){var b=e.target.closest('button[data-a]');if(!b)return;e.preventDefault();e.stopPropagation();
+  var ex=b.dataset.a==='ex'?(S.example.inputs||{}):{};
+  (S.inputs||[]).forEach(function(i){var v=ex[i.id];
+   if(i.type==='check'){var c=el.querySelector('input[data-i="'+i.id+'"]');c.checked=!!v}
+   else if(i.type==='number'){el.querySelector('input[data-i="'+i.id+'"]').value=v!==undefined?v:(i.default!==undefined?i.default:'')}
+   else if(i.type==='select'){var j=v!==undefined?v:(i.default||0);if(typeof j==='string'){(i.options||[]).forEach(function(o,k){if(o.label===j)j=k})}
+    var sel=el.querySelector('select[data-i="'+i.id+'"]');if(sel)sel.value=j;
+    [].forEach.call(el.querySelectorAll('input[data-i="'+i.id+'"]'),function(r){r.checked=+r.value===+j;r.parentNode.classList.toggle('on',r.checked)})}});
+  calc()});
+ calc()}
+window.renderCalcs=function(root){[].forEach.call((root||document).querySelectorAll('.calc[data-calc]'),render)};
+})();
+</script>
 <script>
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
@@ -195,7 +278,7 @@ function paintRev(){var r=rev();
  $$('.rev').forEach(function(b){var on=r.indexOf(b.dataset.slug)>=0;b.classList.toggle('on',on);b.textContent=on?'Revised ✓':'Mark as revised'});
  $$('.prog').forEach(function(p){var t=$$('.hsec[data-g="'+p.dataset.g+'"] .tile');var d=t.filter(function(x){return x.classList.contains('done')}).length;p.textContent=d+' of '+t.length+' revised'})}
 function flags(){return jget('st4-flags')}
-function prep(s){if(s.dataset.ready)return;s.dataset.ready=1;
+function prep(s){if(window.renderCalcs)window.renderCalcs(s);if(s.dataset.ready)return;s.dataset.ready=1;
  var chips=$('.chips',s),f=flags(),slug=s.dataset.slug;
  $$('details.sec>summary',s).forEach(function(sm){var h=$('h2',sm);if(!h)return;
   if(chips&&h.id){var a=document.createElement('a');a.href='#'+slug+'/'+h.id;a.textContent=h.textContent;chips.appendChild(a)}
