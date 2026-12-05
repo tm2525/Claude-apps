@@ -1,0 +1,225 @@
+{
+ "id": "stumbl",
+ "title": "STUMBL score",
+ "group": "thoracic",
+ "what": "Risk of complications after blunt chest wall injury in the ED (Battle 2014)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 16,
+   "max": 110,
+   "default": 60,
+   "expr": "Math.floor(x/10)"
+  },
+  {
+   "id": "ribs",
+   "label": "Number of rib fractures",
+   "type": "number",
+   "unit": "fractures",
+   "min": 0,
+   "max": 24,
+   "default": 1,
+   "expr": "3*x"
+  },
+  {
+   "id": "cld",
+   "label": "Chronic lung disease",
+   "type": "check",
+   "w": 5
+  },
+  {
+   "id": "ac",
+   "label": "Pre-injury anticoagulant",
+   "type": "check",
+   "w": 4
+  },
+  {
+   "id": "sat",
+   "label": "SpO2",
+   "type": "number",
+   "unit": "%",
+   "min": 50,
+   "max": 100,
+   "default": 97,
+   "expr": "x>=95?0:2*Math.ceil((95-x)/5)"
+  }
+ ],
+ "result": {
+  "label": "Probability of complications",
+  "unit": "%",
+  "decimals": 0,
+  "map": [
+   [
+    0,
+    13
+   ],
+   [
+    1,
+    13
+   ],
+   [
+    2,
+    13
+   ],
+   [
+    3,
+    13
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    5,
+    13
+   ],
+   [
+    6,
+    13
+   ],
+   [
+    7,
+    13
+   ],
+   [
+    8,
+    13
+   ],
+   [
+    9,
+    13
+   ],
+   [
+    10,
+    13
+   ],
+   [
+    11,
+    29
+   ],
+   [
+    12,
+    29
+   ],
+   [
+    13,
+    29
+   ],
+   [
+    14,
+    29
+   ],
+   [
+    15,
+    29
+   ],
+   [
+    16,
+    52
+   ],
+   [
+    17,
+    52
+   ],
+   [
+    18,
+    52
+   ],
+   [
+    19,
+    52
+   ],
+   [
+    20,
+    52
+   ],
+   [
+    21,
+    70
+   ],
+   [
+    22,
+    70
+   ],
+   [
+    23,
+    70
+   ],
+   [
+    24,
+    70
+   ],
+   [
+    25,
+    70
+   ],
+   [
+    26,
+    80
+   ],
+   [
+    27,
+    80
+   ],
+   [
+    28,
+    80
+   ],
+   [
+    29,
+    80
+   ],
+   [
+    30,
+    80
+   ],
+   [
+    31,
+    88
+   ]
+  ]
+ },
+ "bands": [
+  {
+   "max": 10,
+   "label": "0 to 10: 13%"
+  },
+  {
+   "max": 15,
+   "label": "11 to 15: 29% (11 or more: admit)"
+  },
+  {
+   "max": 20,
+   "label": "16 to 20: 52%"
+  },
+  {
+   "max": 25,
+   "label": "21 to 25: 70%"
+  },
+  {
+   "max": 30,
+   "label": "26 to 30: 80% (26 or more: consider ICU)"
+  },
+  {
+   "label": "31 or more: 88%"
+  }
+ ],
+ "notes": "Age: 1 point per 10 years from age 10 (67 = 6). SpO2: 2 points per 5% fall starting at 94% (95 or more 0; 90 to 94 = 2; 85 to 89 = 4). Composite outcome includes stay of 7 days or more. Feasibility trial showed no outcome difference; one UK cohort found 11 or more no better than clinician judgement.",
+ "source": "Battle C et al. Crit Care 2014;18:R98 (PMC4095687 full text, Tables 4 and 5 and worked example).",
+ "verified": "full text",
+ "example": {
+  "inputs": {
+   "age": 67,
+   "ribs": 3,
+   "cld": true,
+   "sat": 87
+  },
+  "expect": 70,
+  "from": "Battle 2014 worked example: age 67 (6) + 3 fractures (9) + chronic lung disease (5) + SpO2 87% (4) = 24 -> Table 5 band 21 to 25 = 70%"
+ },
+ "order": 10
+}

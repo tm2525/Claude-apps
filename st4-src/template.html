@@ -57,6 +57,7 @@ body[data-g=calc],.hsec[data-g=calc],.navg[data-g=calc]{--sec:#2f6f3e;--tint:#e3
 .calc .cres{position:sticky;bottom:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:12px 14px;background:var(--tint);border-top:1px solid var(--line)}
 .calc .cres .cv{font:700 1.6em/1.1 var(--sans);color:var(--sec)}
 .calc .cres .cs{color:var(--mute);font-size:.9em}
+.calc .cres .cout{flex-basis:100%;order:5;font-size:.9em}
 .calc .cres .cb{font-weight:650}
 .calc .cres .cx{margin-left:auto;display:flex;gap:6px}
 .calc .cres button{font:inherit;font-size:.82em;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:14px;padding:4px 10px;cursor:pointer}
@@ -223,7 +224,7 @@ function render(el){
    else{h+='<div class="ci"><span class="cl">'+L(i)+'</span><select data-i="'+i.id+'">'+o.map(function(x,j){return '<option value="'+j+'"'+(j===(i.default||0)?' selected':'')+'>'+esc(x.label)+(m==='sum'&&x.w!==undefined?' ('+wtxt(x.w,m)+')':'')+'</option>'}).join('')+'</select></div>'}}
   else if(i.type==='number'){h+='<div class="ci"><span class="cl">'+L(i)+'</span><input type="number" inputmode="decimal" step="any" data-i="'+i.id+'"'+(i.default!==undefined?' value="'+i.default+'"':'')+(i.min!==undefined?' min="'+i.min+'"':'')+(i.max!==undefined?' max="'+i.max+'"':'')+'><span class="cu">'+esc(i.unit||'')+'</span></div>'}
   else if(i.type==='info'){h+='<div class="ci"><span class="cl">'+L(i)+'</span></div>'}});
- h+='</div><div class="cres"><b class="cv">–</b><span class="cs"></span><span class="cb"></span><span class="cx">'+(S.example?'<button data-a="ex">Example</button>':'')+'<button data-a="reset">Reset</button></span></div>';
+ h+='</div><div class="cres"><b class="cv">–</b>'+(S.outputs?'<span class="cout"></span>':'')+'<span class="cs"></span><span class="cb"></span><span class="cx">'+(S.example?'<button data-a="ex">Example</button>':'')+'<button data-a="reset">Reset</button></span></div>';
  el.innerHTML=h;
  var calc=function(){var V={},tot=0,miss=false;
   (S.inputs||[]).forEach(function(i){var w=0;
@@ -234,13 +235,12 @@ function render(el){
   var cv=el.querySelector('.cv'),cs=el.querySelector('.cs'),cb=el.querySelector('.cb'),R=S.result||{},main,sub='',score=tot,res=null;
   var ids=Object.keys(V),vals=ids.map(function(k){return V[k]});
   if(miss){cv.textContent='–';cs.textContent='Enter every value';cb.textContent='';return}
-  if(S.outputs){var parts=S.outputs.map(function(o){var v=fn(ids,o.formula).apply(null,vals);var b=band(o.bands,v);return esc(o.label)+': <b>'+esc(fmt(v,o.decimals))+(o.unit?' '+esc(o.unit):'')+'</b>'+(b?' · '+esc(b.label):'')});
-   cv.innerHTML='';cs.innerHTML=parts.join('<br>');cb.textContent='';return}
   if(m==='logistic'){var z=(S.intercept||0)+tot;res=100*Math.exp(z)/(1+Math.exp(z));main=fmt(res,R.decimals===undefined?2:R.decimals)+'%';sub=R.label||''}
   else if(m==='formula'){res=fn(ids,S.formula).apply(null,vals);score=res;main=fmt(res,R.decimals)+(typeof res==='number'&&R.unit?' '+R.unit:'');sub=R.label||''}
   else{main=fmt(tot,(Math.round(tot)===tot)?0:1);sub=R.label||'Score';if(R.map){res=lookup(R.map,tot);if(res!==null)sub+=' · '+(R.map_label||'predicted')+' '+fmt(res,R.decimals||0)+(R.unit||'')}}
   var b=band(S.bands,S.band_on==='result'&&res!==null?res:score);
-  cv.textContent=main;cs.textContent=sub;cb.textContent=b?b.label:''};
+  cv.textContent=main;cs.textContent=sub;cb.textContent=b?b.label:'';
+  var ox=el.querySelector('.cout');if(S.outputs){var parts=S.outputs.map(function(o){var v=fn(ids,o.formula).apply(null,vals);var ob=band(o.bands,v);return esc(o.label)+': <b>'+esc(fmt(v,o.decimals))+(o.unit&&typeof v==='number'?' '+esc(o.unit):'')+'</b>'+(ob?' · '+esc(ob.label):'')});ox.innerHTML=parts.join(' &nbsp;·&nbsp; ')}};
  el.addEventListener('input',calc);el.addEventListener('change',function(e){var r=e.target;if(r.type==='radio'){[].forEach.call(r.closest('.seg').querySelectorAll('label'),function(l){l.classList.toggle('on',l.contains(r)&&r.checked)})}calc()});
  el.addEventListener('click',function(e){var b=e.target.closest('button[data-a]');if(!b)return;e.preventDefault();e.stopPropagation();
   var ex=b.dataset.a==='ex'?(S.example.inputs||{}):{};

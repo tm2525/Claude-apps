@@ -1,0 +1,137 @@
+{
+ "id": "child_pugh",
+ "title": "Child-Pugh score",
+ "group": "icu",
+ "what": "Severity of cirrhosis (Child-Turcotte-Pugh)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "bili",
+   "label": "Bilirubin",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 34 µmol/L (under 2 mg/dL)",
+     "w": 1
+    },
+    {
+     "label": "34 to 51 µmol/L (2 to 3 mg/dL)",
+     "w": 2
+    },
+    {
+     "label": "Over 51 µmol/L (over 3 mg/dL)",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "alb",
+   "label": "Albumin",
+   "type": "select",
+   "options": [
+    {
+     "label": "Over 35 g/L",
+     "w": 1
+    },
+    {
+     "label": "28 to 35 g/L",
+     "w": 2
+    },
+    {
+     "label": "Under 28 g/L",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "inr",
+   "label": "INR (or PT prolonged)",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 1.7 (PT under 4 s)",
+     "w": 1
+    },
+    {
+     "label": "1.7 to 2.3 (PT 4 to 6 s)",
+     "w": 2
+    },
+    {
+     "label": "Over 2.3 (PT over 6 s)",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "asc",
+   "label": "Ascites",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 1
+    },
+    {
+     "label": "Mild, or controlled with diuretics",
+     "w": 2
+    },
+    {
+     "label": "Moderate or worse despite diuretics",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "enc",
+   "label": "Encephalopathy",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 1
+    },
+    {
+     "label": "Grade 1 to 2",
+     "w": 2
+    },
+    {
+     "label": "Grade 3 to 4",
+     "w": 3
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "Child-Pugh score",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 6,
+   "label": "Class A (5 to 6)"
+  },
+  {
+   "max": 9,
+   "label": "Class B (7 to 9)"
+  },
+  {
+   "label": "Class C (10 to 15)"
+  }
+ ],
+ "notes": "Cardiac surgery mortality in reviews: A 0 to 3%, B 42 to 50%, C 100%; Petursson 2023 30-day: A 5.9%, early B 5.9%, advanced B 18.8%. Class A and selected B with MELD under 12.7 may be offered surgery. Some sources put the bilirubin 2-point band at 34 to 50 µmol/L; one review summary calls 7 or less class A.",
+ "source": "Thresholds: MSD Manual Professional, Child-Turcotte-Pugh scoring system table (read). Classes and cardiac surgery outcomes: Petursson I et al. JTCVS Open 2023 and Friedman LS 2010 (PMC full texts, via k26 card).",
+ "verified": "secondary: MSD Manual table",
+ "example": {
+  "inputs": {
+   "bili": "34 to 51 µmol/L (2 to 3 mg/dL)",
+   "alb": "28 to 35 g/L",
+   "inr": "Under 1.7 (PT under 4 s)",
+   "asc": "Mild, or controlled with diuretics",
+   "enc": "None"
+  },
+  "expect": 8,
+  "from": "Hand-summed from the MSD table: 2 + 2 + 1 + 2 + 1 = 8, class B"
+ },
+ "order": 11
+}

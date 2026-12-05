@@ -1,0 +1,86 @@
+{
+ "id": "lights",
+ "title": "Light's criteria",
+ "group": "thoracic",
+ "what": "Exudate or transudate from pleural fluid and serum protein and LDH",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "pp",
+   "label": "Pleural fluid protein",
+   "type": "number",
+   "unit": "g/L",
+   "min": 1,
+   "max": 120,
+   "default": 40
+  },
+  {
+   "id": "sp",
+   "label": "Serum protein",
+   "type": "number",
+   "unit": "g/L",
+   "min": 20,
+   "max": 120,
+   "default": 70
+  },
+  {
+   "id": "pl",
+   "label": "Pleural fluid LDH",
+   "type": "number",
+   "unit": "IU/L",
+   "min": 1,
+   "max": 20000,
+   "default": 300
+  },
+  {
+   "id": "sl",
+   "label": "Serum LDH",
+   "type": "number",
+   "unit": "IU/L",
+   "min": 1,
+   "max": 20000,
+   "default": 250
+  },
+  {
+   "id": "uln",
+   "label": "Upper limit of normal, serum LDH",
+   "type": "number",
+   "unit": "IU/L",
+   "min": 50,
+   "max": 1000,
+   "default": 250
+  }
+ ],
+ "formula": "(pp/sp>0.5?1:0)+(pl/sl>0.6?1:0)+(pl>uln*2/3?1:0)",
+ "result": {
+  "label": "Light's criteria met (of 3)",
+  "unit": "",
+  "decimals": 0
+ },
+ "band_on": "result",
+ "bands": [
+  {
+   "max": 0,
+   "label": "Transudate (no criterion met)"
+  },
+  {
+   "label": "Exudate (one or more criteria met)"
+  }
+ ],
+ "definitions": "Exudate if any one: fluid/serum protein over 0.5; fluid/serum LDH over 0.6; fluid LDH over two thirds of the upper limit of normal serum LDH.",
+ "notes": "Use the lab's own LDH upper limit. Do not apply to pericardial fluid (ESC 2025).",
+ "source": "BTS 2023 pleural guideline, Appendix 1 (Thoracic 11, via k26 card); ESC 2025 pericardial guideline (Cardiac 16).",
+ "verified": "secondary: BTS 2023 appendix via the notes",
+ "example": {
+  "inputs": {
+   "pp": 40,
+   "sp": 70,
+   "pl": 300,
+   "sl": 250,
+   "uln": 250
+  },
+  "expect": 3,
+  "from": "Hand-checked: 40/70 = 0.57 (>0.5); 300/250 = 1.2 (>0.6); 300 > 167 -> 3 criteria, exudate"
+ },
+ "order": 8
+}

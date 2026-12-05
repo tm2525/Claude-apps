@@ -1,0 +1,125 @@
+{
+ "id": "rapid",
+ "title": "RAPID score",
+ "group": "thoracic",
+ "what": "3-month mortality risk at presentation with pleural infection (Rahman 2014)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "urea",
+   "label": "Renal: urea",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 5.0 mmol/L",
+     "w": 0
+    },
+    {
+     "label": "5.0 to 8.0 mmol/L",
+     "w": 1
+    },
+    {
+     "label": "Over 8.0 mmol/L",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 50",
+     "w": 0
+    },
+    {
+     "label": "50 to 70",
+     "w": 1
+    },
+    {
+     "label": "Over 70",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "pur",
+   "label": "Purulence of fluid",
+   "type": "select",
+   "options": [
+    {
+     "label": "Purulent",
+     "w": 0
+    },
+    {
+     "label": "Non-purulent",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "src",
+   "label": "Infection source",
+   "type": "select",
+   "options": [
+    {
+     "label": "Community-acquired",
+     "w": 0
+    },
+    {
+     "label": "Hospital-acquired",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "alb",
+   "label": "Dietary: albumin",
+   "type": "select",
+   "options": [
+    {
+     "label": "27 g/L or more",
+     "w": 0
+    },
+    {
+     "label": "Under 27 g/L",
+     "w": 1
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "RAPID score",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 2,
+   "label": "Low risk (0 to 2): 3-month mortality about 2.5% (BTS figure)"
+  },
+  {
+   "max": 4,
+   "label": "Medium risk (3 to 4): about 11%"
+  },
+  {
+   "label": "High risk (5 to 7): about 30%"
+  }
+ ],
+ "notes": "Prognostic only: not an indication for surgery. Validation (MIST2): high risk OR 14.1 for death at 3 months; medium risk OR 3.2, not significant. Mortality figures are read off the BTS 2023 figure (approximate); other notes quote about 2%, 10%, 30%. Albumin of exactly 27 is not assigned in the source table (taken here as 0).",
+ "source": "Rahman NM et al. Chest 2014;145:848 (abstract: variables, bands 0-2/3-4/5-7, ORs). Item cut-offs and mortality per band: BTS 2023 pleural guideline table 18 and figure 1, via k26 card (Thoracic 11).",
+ "verified": "abstract (bands); item cut-offs secondary: BTS 2023 via the notes",
+ "example": {
+  "inputs": {
+   "urea": "Over 8.0 mmol/L",
+   "age": "Over 70",
+   "pur": "Non-purulent",
+   "src": "Community-acquired",
+   "alb": "Under 27 g/L"
+  },
+  "expect": 6,
+  "from": "Hand-summed from the item table: 2 + 2 + 1 + 0 + 1 = 6, high risk"
+ },
+ "order": 7
+}

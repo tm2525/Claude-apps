@@ -1,0 +1,53 @@
+{
+ "id": "qsofa",
+ "title": "qSOFA",
+ "group": "icu",
+ "what": "Bedside prompt for sepsis risk outside ICU (Seymour 2016)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "rr",
+   "label": "Respiratory rate 22/min or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "mnt",
+   "label": "Altered mentation",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "sbp",
+   "label": "Systolic BP 100 mmHg or less",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "qSOFA",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 1,
+   "label": "0 to 1: below threshold"
+  },
+  {
+   "label": "2 or more: 3 to 14 times hospital mortality; look for organ dysfunction"
+  }
+ ],
+ "notes": "A prompt, not a diagnosis of sepsis. AUROC 0.81 outside ICU; poorer in ICU (0.66, against SOFA 0.74).",
+ "source": "Seymour CW et al. JAMA 2016;315:762 (abstract); Singer 2016 (via k26 card).",
+ "verified": "abstract (via k26 card)",
+ "example": {
+  "inputs": {
+   "rr": true,
+   "sbp": true
+  },
+  "expect": 2,
+  "from": "Hand-summed: 1 + 1 = 2, positive"
+ },
+ "order": 2
+}

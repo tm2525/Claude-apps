@@ -1,0 +1,67 @@
+{
+ "id": "thrcri",
+ "title": "ThRCRI (thoracic revised cardiac risk index)",
+ "group": "thoracic",
+ "what": "Major cardiac complications after lobectomy or pneumonectomy (Brunelli 2010)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "ihd",
+   "label": "Ischaemic heart disease",
+   "type": "check",
+   "w": 1.5
+  },
+  {
+   "id": "cvd",
+   "label": "Cerebrovascular disease (stroke or TIA)",
+   "type": "check",
+   "w": 1.5
+  },
+  {
+   "id": "cr",
+   "label": "Creatinine over 2 mg/dL (about 177 µmol/L)",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "pn",
+   "label": "Planned pneumonectomy",
+   "type": "check",
+   "w": 1.5
+  }
+ ],
+ "result": {
+  "label": "ThRCRI score",
+  "unit": "points",
+  "decimals": 1
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "Class A (0): major cardiac events 0.9%"
+  },
+  {
+   "max": 1.5,
+   "label": "Class B (1 to 1.5): 4.2%"
+  },
+  {
+   "max": 2.5,
+   "label": "Class C (2 to 2.5): 8%"
+  },
+  {
+   "label": "Class D (over 2.5): 18%"
+  }
+ ],
+ "notes": "Event rates from external validation in 2,621 lobectomies and pneumonectomies (Brunelli 2011). Score over 1.5 (class C or D), new cardiac symptoms or poor functional capacity: cardiology review (FRCS Atlas: 2 or more; not checked). UK series AUC 0.57 (Wotton 2013). Creatinine conversion to µmol/L is arithmetic (x 88.4).",
+ "source": "Weights: Brunelli A et al. Ann Thorac Surg 2010 (abstract, per k26 card). Class event rates: Brunelli A et al. Ann Thorac Surg 2011;92:445 (abstract, read). Class score ranges 0 / 1-1.5 / 2-2.5 / >2.5: Wotton R et al. J Cardiothorac Surg 2013;8:220, Tables 3 and 5 (full text).",
+ "verified": "abstract (weights, event rates); class ranges secondary: Wotton 2013 tables",
+ "example": {
+  "inputs": {
+   "ihd": true,
+   "pn": true
+  },
+  "expect": 3,
+  "from": "Hand-summed: 1.5 + 1.5 = 3, class D (Wotton 2013 category >2.5)"
+ },
+ "order": 4
+}

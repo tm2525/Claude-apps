@@ -1,0 +1,59 @@
+{
+ "id": "bsa_bmi",
+ "title": "Body surface area and BMI",
+ "group": "icu",
+ "what": "BSA by Mosteller and DuBois, and body mass index",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "ht",
+   "label": "Height",
+   "type": "number",
+   "unit": "cm",
+   "min": 50,
+   "max": 230,
+   "default": 175
+  },
+  {
+   "id": "wt",
+   "label": "Weight",
+   "type": "number",
+   "unit": "kg",
+   "min": 2,
+   "max": 300,
+   "default": 75
+  }
+ ],
+ "formula": "Math.sqrt(ht*wt/3600)",
+ "outputs": [
+  {
+   "label": "BSA (DuBois)",
+   "unit": "m²",
+   "decimals": 2,
+   "formula": "0.007184*Math.pow(wt,0.425)*Math.pow(ht,0.725)"
+  },
+  {
+   "label": "BMI",
+   "unit": "kg/m²",
+   "decimals": 1,
+   "formula": "wt/Math.pow(ht/100,2)"
+  }
+ ],
+ "result": {
+  "label": "BSA (Mosteller)",
+  "unit": "m²",
+  "decimals": 2
+ },
+ "notes": "Mosteller and DuBois agree closely at normal build; DuBois underestimates in obesity and young children (Ashby-Thompson 2020; Orimadegun 2014 abstracts). BMI bands were not sourced here.",
+ "source": "Mosteller RD. N Engl J Med 1987;317:1098 and DuBois D, DuBois EF. Arch Intern Med 1916;17:863, as tabulated in Aorta 2016;4:124, Table 1 (PMC5217729) and the MSD Manual BSA (Du Bois) calculator (0.007184 x height^0.725 x weight^0.425).",
+ "verified": "secondary: Aorta 2016 Table 1 and MSD Manual calculator",
+ "example": {
+  "inputs": {
+   "ht": 180,
+   "wt": 80
+  },
+  "expect": 2.0,
+  "from": "Hand-computed: Mosteller sqrt(180 x 80 / 3600) = sqrt(4) = 2.00 m2; DuBois 0.007184 x 80^0.425 x 180^0.725 = 1.99 m2; BMI 24.7"
+ },
+ "order": 15
+}

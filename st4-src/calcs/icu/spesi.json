@@ -1,0 +1,71 @@
+{
+ "id": "spesi",
+ "title": "sPESI (simplified PESI)",
+ "group": "icu",
+ "what": "Simplified 30-day mortality score in acute PE (ESC 2019, Table 7)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age over 80",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ca",
+   "label": "Cancer",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cp",
+   "label": "Chronic heart failure or chronic pulmonary disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "hr",
+   "label": "Pulse 110/min or more",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "sbp",
+   "label": "Systolic BP under 100 mmHg",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "sat",
+   "label": "Arterial oxygen saturation under 90%",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "sPESI",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: 30-day mortality 1.0% (95% CI 0.0 to 2.1)"
+  },
+  {
+   "label": "1 or more: 10.9% (8.5 to 13.2); intermediate risk"
+  }
+ ],
+ "notes": "sPESI 0 with RV dysfunction or raised troponin is still classed intermediate-low (ESC 2019).",
+ "source": "2019 ESC acute PE guideline, Table 7 (via the notes, Cardiac 16).",
+ "verified": "official guideline (ESC 2019 Table 7, via the notes)",
+ "example": {
+  "inputs": {
+   "ca": true,
+   "hr": true
+  },
+  "expect": 2,
+  "from": "Hand-summed: 1 + 1 = 2, sPESI 1 or more"
+ },
+ "order": 8
+}

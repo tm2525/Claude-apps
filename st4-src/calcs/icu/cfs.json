@@ -1,0 +1,105 @@
+{
+ "id": "cfs",
+ "title": "Clinical Frailty Scale",
+ "group": "icu",
+ "what": "Rockwood Clinical Frailty Scale level (version 2.0 names)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "lvl",
+   "label": "Level",
+   "type": "select",
+   "options": [
+    {
+     "label": "1: Very fit",
+     "w": 1
+    },
+    {
+     "label": "2: Fit (well)",
+     "w": 2
+    },
+    {
+     "label": "3: Managing well",
+     "w": 3
+    },
+    {
+     "label": "4: Living with very mild frailty (vulnerable)",
+     "w": 4
+    },
+    {
+     "label": "5: Living with mild frailty",
+     "w": 5
+    },
+    {
+     "label": "6: Living with moderate frailty",
+     "w": 6
+    },
+    {
+     "label": "7: Living with severe frailty",
+     "w": 7
+    },
+    {
+     "label": "8: Living with very severe frailty",
+     "w": 8
+    },
+    {
+     "label": "9: Terminally ill",
+     "w": 9
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "CFS level",
+  "unit": "",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 1,
+   "label": "Very fit: robust, active, energetic, motivated; often exercises regularly"
+  },
+  {
+   "max": 2,
+   "label": "Fit: no active disease symptoms but less fit than level 1; exercises occasionally"
+  },
+  {
+   "max": 3,
+   "label": "Managing well: medical problems well controlled; not regularly active beyond routine walking"
+  },
+  {
+   "max": 4,
+   "label": "Living with very mild frailty: not dependent for daily help, but symptoms limit activities; often 'slowed up' or tired"
+  },
+  {
+   "max": 5,
+   "label": "Living with mild frailty: more evident slowing; needs help with complex tasks (finances, transport, medicines)"
+  },
+  {
+   "max": 6,
+   "label": "Living with moderate frailty: needs help with all outside activities and housekeeping; trouble with stairs; help with bathing"
+  },
+  {
+   "max": 7,
+   "label": "Living with severe frailty: completely dependent for personal care, but stable and not at high risk of dying within about 6 months"
+  },
+  {
+   "max": 8,
+   "label": "Living with very severe frailty: completely dependent, approaching end of life; may not recover from a minor illness"
+  },
+  {
+   "label": "Terminally ill: life expectancy under 6 months, not otherwise evidently frail"
+  }
+ ],
+ "notes": "Score the usual state about 2 weeks before the acute illness; if two levels fit, take the higher; not for single-system disability. Frail if 4 or more is quoted from EACTS/EAPC 2023 (not checked). Each step raised medium-term death by 21.2% (Rockwood 2005).",
+ "source": "Level descriptions: Dalhousie CFS chart (2007-2009 version, vsqip.org.uk PDF, summarised). Version 2.0 level names: Dalhousie Geriatric Medicine Research CFS page. Rules: Dalhousie CFS guidance 2020 and Rockwood 2005 abstract via k25/k26 cards.",
+ "verified": "official chart (Dalhousie), descriptions paraphrased",
+ "example": {
+  "inputs": {
+   "lvl": "5: Living with mild frailty"
+  },
+  "expect": 5,
+  "from": "Selecting level 5 returns 5 (mild frailty)"
+ },
+ "order": 14
+}

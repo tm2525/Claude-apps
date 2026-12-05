@@ -1,0 +1,78 @@
+{
+ "id": "wells_pe",
+ "title": "Wells score for PE (two-level)",
+ "group": "icu",
+ "what": "Clinical probability of pulmonary embolism (NICE NG158)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "dvt",
+   "label": "Clinical signs and symptoms of DVT",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "alt",
+   "label": "An alternative diagnosis is less likely than PE",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "hr",
+   "label": "Heart rate over 100/min",
+   "type": "check",
+   "w": 1.5
+  },
+  {
+   "id": "imm",
+   "label": "Immobilised over 3 days or surgery in the previous 4 weeks",
+   "type": "check",
+   "w": 1.5
+  },
+  {
+   "id": "prev",
+   "label": "Previous DVT or PE",
+   "type": "check",
+   "w": 1.5
+  },
+  {
+   "id": "hae",
+   "label": "Haemoptysis",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ca",
+   "label": "Malignancy",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "Wells score",
+  "unit": "points",
+  "decimals": 1
+ },
+ "bands": [
+  {
+   "max": 4,
+   "label": "4 or less: PE unlikely: D-dimer"
+  },
+  {
+   "label": "Over 4: PE likely: CTPA (immediately if possible)"
+  }
+ ],
+ "notes": "After thoracic surgery with tachycardia the score is already 3.",
+ "source": "NICE NG158 recommendation 1.1.17 and its two-level Wells table (Cardiac 16, via k26 card).",
+ "verified": "official guideline (NICE NG158, via the notes)",
+ "example": {
+  "inputs": {
+   "alt": true,
+   "hr": true,
+   "imm": true
+  },
+  "expect": 6,
+  "from": "Hand-summed: 3 + 1.5 + 1.5 = 6, PE likely"
+ },
+ "order": 6
+}

@@ -1,0 +1,97 @@
+{
+ "id": "rcri",
+ "title": "RCRI (Lee revised cardiac risk index)",
+ "group": "thoracic",
+ "what": "Major cardiac complications after major non-cardiac surgery (Lee 1999)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "hrs",
+   "label": "High-risk surgery (intrathoracic counts)",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ihd",
+   "label": "Ischaemic heart disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "chf",
+   "label": "Heart failure",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cvd",
+   "label": "Cerebrovascular disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ins",
+   "label": "Preoperative insulin",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cr",
+   "label": "Creatinine over 2.0 mg/dL (about 177 µmol/L)",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "Major cardiac complications (validation cohort)",
+  "unit": "%",
+  "decimals": 1,
+  "map": [
+   [
+    0,
+    0.4
+   ],
+   [
+    1,
+    0.9
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    3,
+    11
+   ]
+  ]
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "Class I (0 factors)"
+  },
+  {
+   "max": 1,
+   "label": "Class II (1 factor)"
+  },
+  {
+   "max": 2,
+   "label": "Class III (2 factors)"
+  },
+  {
+   "label": "Class IV (3 or more): cardiology review before lung resection (BTS/NICE)"
+  }
+ ],
+ "notes": "Any lung resection already scores 1 (intrathoracic). Rates 0.4, 0.9, 7, 11% are the validation cohort (1,422); derivation 0.5, 1.3, 4, 9%. Few thoracic patients; AUC 0.59 in 703 UK lung resections (Wotton 2013).",
+ "source": "Lee TH et al. Circulation 1999;100:1043 (abstract: six predictors and rates by number of factors). Thoracic use: notes Thoracic 2 and 17 (NICE NG122 1.4.3; ERS/ESTS).",
+ "verified": "abstract",
+ "example": {
+  "inputs": {
+   "hrs": true,
+   "ihd": true
+  },
+  "expect": 7,
+  "from": "Lee 1999 abstract: 2 factors = 7% in the validation cohort"
+ },
+ "order": 3
+}

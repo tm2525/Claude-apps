@@ -1,0 +1,192 @@
+{
+ "id": "sofa",
+ "title": "SOFA score",
+ "group": "icu",
+ "what": "Organ dysfunction score (Sepsis-3 table)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "resp",
+   "label": "PaO2/FiO2",
+   "type": "select",
+   "options": [
+    {
+     "label": "400 mmHg (53.3 kPa) or more",
+     "w": 0
+    },
+    {
+     "label": "Under 400 (53.3 kPa)",
+     "w": 1
+    },
+    {
+     "label": "Under 300 (40 kPa)",
+     "w": 2
+    },
+    {
+     "label": "Under 200 (26.7 kPa) with respiratory support",
+     "w": 3
+    },
+    {
+     "label": "Under 100 (13.3 kPa) with respiratory support",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "plt",
+   "label": "Platelets (x10^3/µL)",
+   "type": "select",
+   "options": [
+    {
+     "label": "150 or more",
+     "w": 0
+    },
+    {
+     "label": "Under 150",
+     "w": 1
+    },
+    {
+     "label": "Under 100",
+     "w": 2
+    },
+    {
+     "label": "Under 50",
+     "w": 3
+    },
+    {
+     "label": "Under 20",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "bili",
+   "label": "Bilirubin",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 20 µmol/L",
+     "w": 0
+    },
+    {
+     "label": "20 to 32",
+     "w": 1
+    },
+    {
+     "label": "33 to 101",
+     "w": 2
+    },
+    {
+     "label": "102 to 204",
+     "w": 3
+    },
+    {
+     "label": "Over 204",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "cvs",
+   "label": "Cardiovascular (doses µg/kg/min for 1 h or more)",
+   "type": "select",
+   "options": [
+    {
+     "label": "MAP 70 mmHg or more",
+     "w": 0
+    },
+    {
+     "label": "MAP under 70",
+     "w": 1
+    },
+    {
+     "label": "Dopamine under 5 or any dobutamine",
+     "w": 2
+    },
+    {
+     "label": "Dopamine 5.1 to 15, or adrenaline or noradrenaline 0.1 or less",
+     "w": 3
+    },
+    {
+     "label": "Dopamine over 15, or adrenaline or noradrenaline over 0.1",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "gcs",
+   "label": "Glasgow Coma Scale",
+   "type": "select",
+   "options": [
+    {
+     "label": "15",
+     "w": 0
+    },
+    {
+     "label": "13 to 14",
+     "w": 1
+    },
+    {
+     "label": "10 to 12",
+     "w": 2
+    },
+    {
+     "label": "6 to 9",
+     "w": 3
+    },
+    {
+     "label": "Under 6",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "id": "ren",
+   "label": "Creatinine or urine output",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 110 µmol/L",
+     "w": 0
+    },
+    {
+     "label": "110 to 170",
+     "w": 1
+    },
+    {
+     "label": "171 to 299",
+     "w": 2
+    },
+    {
+     "label": "300 to 440, or urine under 500 mL/day",
+     "w": 3
+    },
+    {
+     "label": "Over 440, or urine under 200 mL/day",
+     "w": 4
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "SOFA score",
+  "unit": "points",
+  "decimals": 0
+ },
+ "notes": "Score the worst value in each system; baseline is 0 unless known prior dysfunction. Sepsis = infection with an acute rise of 2 or more (in-hospital mortality over 10%). Septic shock: vasopressor to keep MAP 65 or more and lactate over 2 mmol/L despite filling (mortality over 40%).",
+ "source": "Singer M et al. JAMA 2016;315:801, Table 1 (PMC full text, via k26 card).",
+ "verified": "full text (via k26 card)",
+ "example": {
+  "inputs": {
+   "resp": "Under 200 (26.7 kPa) with respiratory support",
+   "plt": "Under 100",
+   "bili": "20 to 32",
+   "cvs": "Dopamine 5.1 to 15, or adrenaline or noradrenaline 0.1 or less",
+   "gcs": "13 to 14",
+   "ren": "171 to 299"
+  },
+  "expect": 12,
+  "from": "Hand-summed from Singer 2016 Table 1: 3 + 2 + 1 + 3 + 1 + 2 = 12"
+ },
+ "order": 1
+}

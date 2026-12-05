@@ -1,0 +1,119 @@
+{
+ "id": "pesi",
+ "title": "PESI",
+ "group": "icu",
+ "what": "30-day mortality in acute PE (ESC 2019, Table 7)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 110,
+   "default": 65,
+   "expr": "x"
+  },
+  {
+   "id": "male",
+   "label": "Male",
+   "type": "check",
+   "w": 10
+  },
+  {
+   "id": "ca",
+   "label": "Cancer",
+   "type": "check",
+   "w": 30
+  },
+  {
+   "id": "chf",
+   "label": "Chronic heart failure",
+   "type": "check",
+   "w": 10
+  },
+  {
+   "id": "cpd",
+   "label": "Chronic pulmonary disease",
+   "type": "check",
+   "w": 10
+  },
+  {
+   "id": "hr",
+   "label": "Pulse 110/min or more",
+   "type": "check",
+   "w": 20
+  },
+  {
+   "id": "sbp",
+   "label": "Systolic BP under 100 mmHg",
+   "type": "check",
+   "w": 30
+  },
+  {
+   "id": "rr",
+   "label": "Respiratory rate over 30/min",
+   "type": "check",
+   "w": 20
+  },
+  {
+   "id": "temp",
+   "label": "Temperature under 36 °C",
+   "type": "check",
+   "w": 20
+  },
+  {
+   "id": "ams",
+   "label": "Altered mental state",
+   "type": "check",
+   "w": 60
+  },
+  {
+   "id": "sat",
+   "label": "Arterial oxygen saturation under 90%",
+   "type": "check",
+   "w": 20
+  }
+ ],
+ "result": {
+  "label": "PESI",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 65,
+   "label": "Class I, very low (65 or less): 30-day mortality 0 to 1.6%"
+  },
+  {
+   "max": 85,
+   "label": "Class II, low (66 to 85): 1.7 to 3.5%"
+  },
+  {
+   "max": 105,
+   "label": "Class III, moderate (86 to 105): 3.2 to 7.1%"
+  },
+  {
+   "max": 125,
+   "label": "Class IV, high (106 to 125): 4.0 to 11.4%"
+  },
+  {
+   "label": "Class V, very high (over 125): 10.0 to 24.5%"
+  }
+ ],
+ "notes": "Class III to V: intermediate risk in the ESC scheme; then RV imaging and troponin split intermediate-low from intermediate-high. Not for haemodynamically unstable PE (high risk by definition).",
+ "source": "Konstantinides SV et al. 2019 ESC acute PE guideline, Eur Heart J 2020;41:543, Table 7 (PDF read in the notes, Cardiac 16 section 'ESC 2019 risk classes, PESI and sPESI').",
+ "verified": "official guideline (ESC 2019 Table 7, via the notes)",
+ "example": {
+  "inputs": {
+   "age": 70,
+   "male": true,
+   "ca": true,
+   "hr": true
+  },
+  "expect": 130,
+  "from": "Hand-summed from ESC 2019 Table 7: 70 + 10 + 30 + 20 = 130, class V"
+ },
+ "order": 7
+}

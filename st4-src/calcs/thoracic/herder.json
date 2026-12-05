@@ -1,0 +1,119 @@
+{
+ "id": "herder",
+ "title": "Herder model (Mayo plus PET)",
+ "group": "thoracic",
+ "what": "Probability of malignancy after PET-CT (Herder 2005, built on the Mayo/Swensen model)",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 100,
+   "default": 65
+  },
+  {
+   "id": "smk",
+   "label": "Current or former smoker",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ca",
+   "label": "Extrathoracic cancer diagnosed over 5 years ago",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "diam",
+   "label": "Nodule diameter",
+   "type": "number",
+   "unit": "mm",
+   "min": 4,
+   "max": 30,
+   "default": 15
+  },
+  {
+   "id": "spic",
+   "label": "Spiculation",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "upper",
+   "label": "Upper lobe",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "pet",
+   "label": "FDG uptake on PET",
+   "type": "select",
+   "options": [
+    {
+     "label": "None (indiscernible from background lung)",
+     "w": 0
+    },
+    {
+     "label": "Faint (at or below mediastinal blood pool)",
+     "w": 2.322
+    },
+    {
+     "label": "Moderate (above mediastinal blood pool)",
+     "w": 4.617
+    },
+    {
+     "label": "Intense (markedly above mediastinal blood pool)",
+     "w": 4.771
+    }
+   ]
+  }
+ ],
+ "formula": "100/(1+Math.exp(-(-4.739+3.691*(1/(1+Math.exp(-(-6.8272+0.0391*age+0.7917*smk+1.3388*ca+0.1274*diam+1.0407*spic+0.7838*upper))))+pet)))",
+ "outputs": [
+  {
+   "label": "Mayo (pre-PET) probability",
+   "unit": "%",
+   "decimals": 1,
+   "formula": "100*(1/(1+Math.exp(-(-6.8272+0.0391*age+0.7917*smk+1.3388*ca+0.1274*diam+1.0407*spic+0.7838*upper))))"
+  }
+ ],
+ "result": {
+  "label": "Probability of malignancy",
+  "unit": "%",
+  "decimals": 1
+ },
+ "band_on": "result",
+ "bands": [
+  {
+   "max": 9.99,
+   "label": "Under 10%: CT surveillance (BTS 2015)"
+  },
+  {
+   "max": 70,
+   "label": "10 to 70%: image-guided biopsy (BTS 2015)"
+  },
+  {
+   "label": "Over 70%: resection favoured; non-surgical treatment if unfit (BTS 2015)"
+  }
+ ],
+ "notes": "Mayo probability enters the Herder equation as a fraction (0 to 1). Mayo model derived on 4 to 30 mm nodules on chest films. PET false negatives: under 8 to 10 mm, sub-solid, lepidic, mucinous, carcinoid. A negative biopsy with a high Herder score does not exclude cancer. Uptake definitions are the BTS visual scale; Mourato 2020 used SUVmax bands instead.",
+ "source": "Equations: Mourato FA et al. Radiol Bras 2020;53:1 (PMC7159041, full text), quoting Swensen 1997 (x = -6.8272 + 0.0391 age + 0.7917 smoker + 1.3388 cancer + 0.1274 diameter + 1.0407 spiculation + 0.7838 upper lobe) and Herder 2005 (x = -4.739 + 3.691 Mayo probability + 2.322 faint + 4.617 moderate + 4.771 intense). Uptake definitions and bands: BTS PN risk calculator page and BTS 2015 (Thoracic 1).",
+ "verified": "secondary: Mourato 2020 (reproducing Swensen 1997 and Herder 2005)",
+ "example": {
+  "inputs": {
+   "age": 65,
+   "smk": true,
+   "ca": false,
+   "diam": 15,
+   "spic": true,
+   "upper": true,
+   "pet": "Moderate (above mediastinal blood pool)"
+  },
+  "expect": 87.49,
+  "from": "Hand-computed from the Mourato equations (no published worked example found): Mayo x = -6.8272 + 2.5415 + 0.7917 + 1.911 + 1.0407 + 0.7838 = 0.2415, p = 0.5601; Herder x = -4.739 + 3.691 x 0.5601 + 4.617 = 1.9453, risk 87.5% (with no uptake: 6.5%)"
+ },
+ "order": 6
+}

@@ -1,0 +1,104 @@
+{
+ "id": "ppo_lung",
+ "title": "Predicted postoperative FEV1 and DLCO",
+ "group": "thoracic",
+ "what": "ppoFEV1 and ppoDLCO by 19-segment counting before lung resection",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "fev1",
+   "label": "Preop FEV1",
+   "type": "number",
+   "unit": "% predicted",
+   "min": 10,
+   "max": 150,
+   "default": 70
+  },
+  {
+   "id": "dlco",
+   "label": "Preop DLCO (TLCO)",
+   "type": "number",
+   "unit": "% predicted",
+   "min": 10,
+   "max": 150,
+   "default": 60
+  },
+  {
+   "id": "segs",
+   "label": "Segments to be resected (all)",
+   "type": "number",
+   "unit": "segments",
+   "min": 0,
+   "max": 19,
+   "default": 3
+  },
+  {
+   "id": "obsr",
+   "label": "Of these, obstructed or non-functioning",
+   "type": "number",
+   "unit": "segments",
+   "min": 0,
+   "max": 19,
+   "default": 0
+  },
+  {
+   "id": "obso",
+   "label": "Obstructed segments elsewhere (not resected)",
+   "type": "number",
+   "unit": "segments",
+   "min": 0,
+   "max": 19,
+   "default": 0
+  }
+ ],
+ "formula": "Math.min(fev1*(1-(segs-obsr)/(19-obsr-obso)), dlco*(1-(segs-obsr)/(19-obsr-obso)))",
+ "outputs": [
+  {
+   "label": "ppoFEV1",
+   "unit": "% predicted",
+   "decimals": 1,
+   "formula": "fev1*(1-(segs-obsr)/(19-obsr-obso))"
+  },
+  {
+   "label": "ppoDLCO",
+   "unit": "% predicted",
+   "decimals": 1,
+   "formula": "dlco*(1-(segs-obsr)/(19-obsr-obso))"
+  }
+ ],
+ "result": {
+  "label": "Lower ppo value (stratify on this)",
+  "unit": "% predicted",
+  "decimals": 1
+ },
+ "band_on": "result",
+ "bands": [
+  {
+   "max": 29.99,
+   "label": "Under 30%: high risk, formal CPET (VO2 max) (ACCP 2013)"
+  },
+  {
+   "max": 60,
+   "label": "30 to 60%: stair climb or shuttle walk first; a pass is intermediate risk (ACCP 2013)"
+  },
+  {
+   "label": "Over 60% (both): low risk, no further tests (ACCP 2013)"
+  }
+ ],
+ "definitions": "Segments: RUL 3, RML 2, RLL 5, LUL 3 + lingula 2, LLL 4 (19 in all); right pneumonectomy 10, left 9. ppo = preop % x (1 - a/b), a = functioning segments removed, b = total unobstructed segments.",
+ "notes": "Calculate both and stratify on the lower. Newer ERS/ESTS 2025 tiers (as taught): over 60% normal; 40 to 59% stair climb or shuttle; under 40% CPET and V/Q SPECT; under 30% very high but not an absolute bar (NICE NG122 1.4.12). ESMO: 60% or more go ahead. Segment counting overestimates loss in heterogeneous emphysema: prefer V/Q SPECT.",
+ "source": "Formula and segment counts: notes Thoracic 2 (ST4 slide 14) and Thoracic 17. ACCP 2013 bands as reproduced in TSRA ch. 2 (Thoracic 17); Salati and Brunelli, Curr Surg Rep 2016 (abstract: both over 60% = low risk). ERS/ESTS 2025 tiers as taught on the ST4 slides; ESMO and NICE NG122 from the notes.",
+ "verified": "secondary: TSRA ch. 2 (ACCP 2013 bands) and the course notes; Salati and Brunelli 2016 abstract",
+ "example": {
+  "inputs": {
+   "fev1": 65,
+   "dlco": 52,
+   "segs": 3,
+   "obsr": 0,
+   "obso": 0
+  },
+  "expect": 43.8,
+  "from": "Notes worked case (FRCS Atlas, arithmetic rechecked): RUL lobectomy, FEV1 65%, DLCO 52% -> ppoFEV1 54.7%, ppoDLCO 43.8%; lower = 43.8"
+ },
+ "order": 1
+}

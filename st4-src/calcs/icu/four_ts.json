@@ -1,0 +1,117 @@
+{
+ "id": "four_ts",
+ "title": "4Ts score for HIT",
+ "group": "icu",
+ "what": "Pretest probability of heparin-induced thrombocytopenia (Lo 2006)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "t1",
+   "label": "Thrombocytopenia",
+   "type": "select",
+   "options": [
+    {
+     "label": "Fall over 50% and nadir 20 x10^9/L or more",
+     "w": 2
+    },
+    {
+     "label": "Fall 30 to 50%, or nadir 10 to 19",
+     "w": 1
+    },
+    {
+     "label": "Fall under 30%, or nadir under 10",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "label": "Timing of fall",
+   "type": "select",
+   "options": [
+    {
+     "label": "Clear onset day 5 to 10, or within 1 day with heparin in past 30 days",
+     "w": 2
+    },
+    {
+     "label": "Consistent with day 5 to 10 but unclear, after day 10, or within 1 day with heparin 30 to 100 days ago",
+     "w": 1
+    },
+    {
+     "label": "Fall before day 4 without recent heparin",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "label": "Thrombosis or other sequelae",
+   "type": "select",
+   "options": [
+    {
+     "label": "New thrombosis, skin necrosis, or systemic reaction after IV heparin bolus",
+     "w": 2
+    },
+    {
+     "label": "Progressive or recurrent thrombosis, non-necrotising skin lesions, or suspected thrombosis",
+     "w": 1
+    },
+    {
+     "label": "None",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "label": "Other causes of thrombocytopenia",
+   "type": "select",
+   "options": [
+    {
+     "label": "None apparent",
+     "w": 2
+    },
+    {
+     "label": "Possible",
+     "w": 1
+    },
+    {
+     "label": "Definite",
+     "w": 0
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "4Ts score",
+  "unit": "of 8",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 3,
+   "label": "0 to 3: low probability"
+  },
+  {
+   "max": 5,
+   "label": "4 to 5: intermediate"
+  },
+  {
+   "label": "6 to 8: high"
+  }
+ ],
+ "notes": "Low score has high negative predictive value (positive in 1.6% and 0% in Lo's two centres). After cardiac surgery EACTS 2024 prefers the HIT Expert Probability or Lillo-Le Louet score (I B); confirm with an IgG immunoassay.",
+ "source": "MSD Manual medical calculator 'Pretest probability of HIT (4-T's score)' (EBMcalc, citing Lo GK et al. J Thromb Haemost 2006;4:759) (read); Lo 2006 abstract and EACTS 2024 via k26 card.",
+ "verified": "secondary: MSD Manual calculator",
+ "example": {
+  "inputs": {
+   "t1": "Fall over 50% and nadir 20 x10^9/L or more",
+   "t2": "Clear onset day 5 to 10, or within 1 day with heparin in past 30 days",
+   "t3": "None",
+   "t4": "None apparent"
+  },
+  "expect": 6,
+  "from": "Hand-summed: 2 + 2 + 0 + 2 = 6, high"
+ },
+ "order": 9
+}

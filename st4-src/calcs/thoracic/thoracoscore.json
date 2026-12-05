@@ -1,0 +1,177 @@
+{
+ "id": "thoracoscore",
+ "title": "Thoracoscore (category coding not verified)",
+ "group": "thoracic",
+ "what": "In-hospital death after general thoracic surgery (Falcoz 2007)",
+ "model": "logistic",
+ "intercept": -7.3737,
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "select",
+   "options": [
+    {
+     "label": "Under 55",
+     "w": 0
+    },
+    {
+     "label": "55 to 64",
+     "w": 0.7679
+    },
+    {
+     "label": "65 or over",
+     "w": 1.0073
+    }
+   ]
+  },
+  {
+   "id": "sex",
+   "label": "Sex",
+   "type": "select",
+   "options": [
+    {
+     "label": "Female",
+     "w": 0
+    },
+    {
+     "label": "Male",
+     "w": 0.4505
+    }
+   ]
+  },
+  {
+   "id": "asa",
+   "label": "ASA grade",
+   "type": "select",
+   "options": [
+    {
+     "label": "I or II",
+     "w": 0
+    },
+    {
+     "label": "III, IV or V",
+     "w": 0.6057
+    }
+   ]
+  },
+  {
+   "id": "ps",
+   "label": "Performance status (WHO/Zubrod)",
+   "type": "select",
+   "options": [
+    {
+     "label": "0 to 2",
+     "w": 0
+    },
+    {
+     "label": "3 or 4",
+     "w": 0.689
+    }
+   ]
+  },
+  {
+   "id": "mrc",
+   "label": "MRC dyspnoea score",
+   "type": "select",
+   "options": [
+    {
+     "label": "0 to 2",
+     "w": 0
+    },
+    {
+     "label": "3 to 5",
+     "w": 0.9075
+    }
+   ]
+  },
+  {
+   "id": "pri",
+   "label": "Priority",
+   "type": "select",
+   "options": [
+    {
+     "label": "Elective",
+     "w": 0
+    },
+    {
+     "label": "Urgent or emergency",
+     "w": 0.8443
+    }
+   ]
+  },
+  {
+   "id": "proc",
+   "label": "Procedure class",
+   "type": "select",
+   "options": [
+    {
+     "label": "Other than pneumonectomy",
+     "w": 0
+    },
+    {
+     "label": "Pneumonectomy",
+     "w": 1.2176
+    }
+   ]
+  },
+  {
+   "id": "dx",
+   "label": "Diagnosis group",
+   "type": "select",
+   "options": [
+    {
+     "label": "Benign",
+     "w": 0
+    },
+    {
+     "label": "Malignant",
+     "w": 1.2423
+    }
+   ]
+  },
+  {
+   "id": "com",
+   "label": "Comorbidities",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 0
+    },
+    {
+     "label": "1 or 2",
+     "w": 0.7447
+    },
+    {
+     "label": "3 or more",
+     "w": 0.9065
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "Predicted in-hospital death",
+  "unit": "%",
+  "decimals": 2
+ },
+ "notes": "CODING NOT VERIFIED: which category scores 1 for sex, ASA, PS, dyspnoea, priority, procedure and diagnosis is assumed to be the higher-risk one (male, ASA 3+, PS 3+, MRC 3+, urgent, pneumonectomy, malignant); Falcoz 2007 full text and the SFAR calculator code could not be read. Age band edge (55 to 65 / over 65 in Djuric) is ambiguous at 65. French 2002 to 2005 data; overestimates death in UK series (Sharkey 2015 c 0.705). Use to open the consent discussion, not to decide.",
+ "source": "Coefficients and intercept: Djuric D et al. Vojnosanit Pregl 2018 (full text PDF, quoting the Falcoz equation: 0.7679 if age code 1, 1.0073 if code 2; 0.7447 if comorbidity code 1, 0.9065 if code 2). Intercept -7.3737 and logit form confirmed on the SFAR calculator page. Variables: Falcoz PE et al. J Thorac Cardiovasc Surg 2007 (abstract).",
+ "verified": "secondary: Djuric 2018 (coefficients) and SFAR page (intercept); category coding assumed, not verified",
+ "example": {
+  "inputs": {
+   "age": "65 or over",
+   "sex": "Male",
+   "asa": "III, IV or V",
+   "ps": "0 to 2",
+   "mrc": "0 to 2",
+   "pri": "Elective",
+   "proc": "Other than pneumonectomy",
+   "dx": "Malignant",
+   "com": "1 or 2"
+  },
+  "expect": 3.48,
+  "from": "Hand-computed (k26 illustration, assumed coding): logit -7.3737 + 1.0073 + 0.4505 + 0.6057 + 1.2423 + 0.7447 = -3.3232, risk 3.48%"
+ },
+ "order": 2
+}

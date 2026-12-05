@@ -1,0 +1,241 @@
+{
+ "id": "news2",
+ "title": "NEWS2",
+ "group": "icu",
+ "what": "National Early Warning Score 2 (Royal College of Physicians, 2017)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "rr",
+   "label": "Respiration rate (/min)",
+   "type": "select",
+   "options": [
+    {
+     "label": "12 to 20",
+     "w": 0
+    },
+    {
+     "label": "9 to 11",
+     "w": 1
+    },
+    {
+     "label": "21 to 24",
+     "w": 2
+    },
+    {
+     "label": "8 or less",
+     "w": 3
+    },
+    {
+     "label": "25 or more",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "label": "SpO2 (choose scale)",
+   "type": "select",
+   "options": [
+    {
+     "label": "Scale 1: 96 or more",
+     "w": 0
+    },
+    {
+     "label": "Scale 1: 94 to 95",
+     "w": 1
+    },
+    {
+     "label": "Scale 1: 92 to 93",
+     "w": 2
+    },
+    {
+     "label": "Scale 1: 91 or less",
+     "w": 3
+    },
+    {
+     "label": "Scale 2: 88 to 92, or 93 or more on air",
+     "w": 0
+    },
+    {
+     "label": "Scale 2: 86 to 87",
+     "w": 1
+    },
+    {
+     "label": "Scale 2: 84 to 85",
+     "w": 2
+    },
+    {
+     "label": "Scale 2: 83 or less",
+     "w": 3
+    },
+    {
+     "label": "Scale 2: 93 to 94 on oxygen",
+     "w": 1
+    },
+    {
+     "label": "Scale 2: 95 to 96 on oxygen",
+     "w": 2
+    },
+    {
+     "label": "Scale 2: 97 or more on oxygen",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "label": "Air or oxygen",
+   "type": "select",
+   "options": [
+    {
+     "label": "Air",
+     "w": 0
+    },
+    {
+     "label": "Oxygen",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "sbp",
+   "label": "Systolic BP (mmHg)",
+   "type": "select",
+   "options": [
+    {
+     "label": "111 to 219",
+     "w": 0
+    },
+    {
+     "label": "101 to 110",
+     "w": 1
+    },
+    {
+     "label": "91 to 100",
+     "w": 2
+    },
+    {
+     "label": "90 or less",
+     "w": 3
+    },
+    {
+     "label": "220 or more",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "hr",
+   "label": "Pulse (/min)",
+   "type": "select",
+   "options": [
+    {
+     "label": "51 to 90",
+     "w": 0
+    },
+    {
+     "label": "41 to 50",
+     "w": 1
+    },
+    {
+     "label": "91 to 110",
+     "w": 1
+    },
+    {
+     "label": "111 to 130",
+     "w": 2
+    },
+    {
+     "label": "40 or less",
+     "w": 3
+    },
+    {
+     "label": "131 or more",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "cns",
+   "label": "Consciousness",
+   "type": "select",
+   "options": [
+    {
+     "label": "Alert",
+     "w": 0
+    },
+    {
+     "label": "New confusion, or responds to voice or pain, or unresponsive (CVPU)",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "temp",
+   "label": "Temperature (°C)",
+   "type": "select",
+   "options": [
+    {
+     "label": "36.1 to 38.0",
+     "w": 0
+    },
+    {
+     "label": "35.1 to 36.0",
+     "w": 1
+    },
+    {
+     "label": "38.1 to 39.0",
+     "w": 1
+    },
+    {
+     "label": "39.1 or more",
+     "w": 2
+    },
+    {
+     "label": "35.0 or less",
+     "w": 3
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "NEWS2",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: routine monitoring, at least 12-hourly"
+  },
+  {
+   "max": 4,
+   "label": "1 to 4: low: registered nurse assessment, 4 to 6-hourly (3 in any one parameter: urgent ward doctor review)"
+  },
+  {
+   "max": 6,
+   "label": "5 to 6: medium: urgent review, at least hourly observations"
+  },
+  {
+   "label": "7 or more: high: emergency review by critical care outreach, continuous monitoring"
+  }
+ ],
+ "notes": "Scale 2 only for confirmed hypercapnic respiratory failure with a target of 88 to 92%, under clinical direction. The '3 in one parameter' trigger is not captured by the total. Confusion scores only if new. Point positions were read from text reproductions of RCP Chart 1 whose column layout was flattened: check against the printed chart before use.",
+ "source": "RCP NEWS2 Chart 1 'The NEWS scoring system' (© RCP 2017) as reproduced by North West Ambulance Service and an Oxford OxSTAR document (ranges and column layout read; scores by column 3-2-1-0-1-2-3). Response thresholds: RCP NEWS2 executive summary and NHS Scotland 2020 (via k26 card).",
+ "verified": "secondary: RCP Chart 1 reproductions (NWAS, OxSTAR); point columns reconstructed from flattened text",
+ "example": {
+  "inputs": {
+   "rr": "21 to 24",
+   "spo2": "Scale 1: 94 to 95",
+   "o2": "Air",
+   "sbp": "101 to 110",
+   "hr": "91 to 110",
+   "cns": "Alert",
+   "temp": "38.1 to 39.0"
+  },
+  "expect": 6,
+  "from": "Hand-summed from Chart 1: 2 + 1 + 0 + 1 + 1 + 0 + 1 = 6, medium"
+ },
+ "order": 3
+}

@@ -1,0 +1,207 @@
+{
+ "id": "charlson",
+ "title": "Charlson comorbidity index",
+ "group": "icu",
+ "what": "Weighted comorbidity count predicting mortality (Charlson 1987)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "mi",
+   "label": "Myocardial infarction",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "chf",
+   "label": "Congestive heart failure",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "pvd",
+   "label": "Peripheral vascular disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cvd",
+   "label": "Cerebrovascular disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "dem",
+   "label": "Dementia",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cpd",
+   "label": "Chronic pulmonary disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ctd",
+   "label": "Connective tissue (rheumatic) disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "pud",
+   "label": "Peptic ulcer disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "liver",
+   "label": "Liver disease",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 0
+    },
+    {
+     "label": "Mild",
+     "w": 1
+    },
+    {
+     "label": "Moderate or severe",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "dm",
+   "label": "Diabetes",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 0
+    },
+    {
+     "label": "Without complications",
+     "w": 1
+    },
+    {
+     "label": "With end-organ complications",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "hemi",
+   "label": "Hemiplegia or paraplegia",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "renal",
+   "label": "Moderate or severe renal disease",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "ca",
+   "label": "Solid tumour",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 0
+    },
+    {
+     "label": "Any malignancy without metastasis",
+     "w": 2
+    },
+    {
+     "label": "Metastatic solid tumour",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "id": "leuk",
+   "label": "Leukaemia",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "lymph",
+   "label": "Lymphoma",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "aids",
+   "label": "AIDS",
+   "type": "check",
+   "w": 6
+  },
+  {
+   "id": "age",
+   "label": "Age adjustment (optional)",
+   "type": "select",
+   "options": [
+    {
+     "label": "Not adjusted, or under 50",
+     "w": 0
+    },
+    {
+     "label": "50 to 59",
+     "w": 1
+    },
+    {
+     "label": "60 to 69",
+     "w": 2
+    },
+    {
+     "label": "70 to 79",
+     "w": 3
+    },
+    {
+     "label": "80 or over",
+     "w": 4
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "Charlson index",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: 1-year mortality 12% (Charlson 1987)"
+  },
+  {
+   "max": 2,
+   "label": "1 to 2: 26%"
+  },
+  {
+   "max": 4,
+   "label": "3 to 4: 52%"
+  },
+  {
+   "label": "5 or more: 85%"
+  }
+ ],
+ "notes": "Mortality bands are from 559 medical patients and apply to the unadjusted index. Age adjustment adds 1 point per decade over 50. Mild and moderate-severe liver disease, and diabetes with and without complications, are scored as one choice each (higher level). Updated (Quan) weights differ.",
+ "source": "Weights: classical CCI tables in PMC7522557 (adapted from Ternavasio-de la Vega 2018) and PMC11084328 (J Clin Med 2024), agreeing. Age points: PMC3623106 table note (one point per decade over 50). 1-year mortality bands: Charlson ME et al. J Chronic Dis 1987 (abstract, via k26 card).",
+ "verified": "secondary: two review tables (PMC7522557, PMC11084328)",
+ "example": {
+  "inputs": {
+   "mi": true,
+   "cpd": true,
+   "dm": "Without complications",
+   "ca": "Any malignancy without metastasis"
+  },
+  "expect": 5,
+  "from": "Hand-summed: 1 + 1 + 1 + 2 = 5"
+ },
+ "order": 13
+}

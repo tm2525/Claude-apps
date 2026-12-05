@@ -1,0 +1,257 @@
+{
+ "id": "caprini",
+ "title": "Caprini VTE risk score (2005)",
+ "group": "icu",
+ "what": "Venous thromboembolism risk in surgical patients",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "select",
+   "options": [
+    {
+     "label": "40 or under",
+     "w": 0
+    },
+    {
+     "label": "41 to 60",
+     "w": 1
+    },
+    {
+     "label": "61 to 74",
+     "w": 2
+    },
+    {
+     "label": "75 or over",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "id": "surg",
+   "label": "Type of surgery",
+   "type": "select",
+   "options": [
+    {
+     "label": "None",
+     "w": 0
+    },
+    {
+     "label": "Minor (anaesthetic under 45 min)",
+     "w": 1
+    },
+    {
+     "label": "Major, over 45 min (open, laparoscopic or arthroscopic)",
+     "w": 2
+    },
+    {
+     "label": "Elective major lower limb arthroplasty",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "id": "reop",
+   "label": "Re-operations this admission (anaesthetic over 45 min)",
+   "type": "number",
+   "unit": "",
+   "min": 0,
+   "max": 10,
+   "default": 0,
+   "expr": "2*x"
+  },
+  {
+   "id": "mob",
+   "label": "Mobility",
+   "type": "select",
+   "options": [
+    {
+     "label": "Normal, out of bed",
+     "w": 0
+    },
+    {
+     "label": "Medical patient on bed rest",
+     "w": 1
+    },
+    {
+     "label": "Confined to bed over 72 h",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "id": "rmaj",
+   "label": "Major surgery in the past month",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rchf",
+   "label": "Heart failure in the past month",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rsep",
+   "label": "Sepsis in the past month",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "rpn",
+   "label": "Pneumonia in the past month",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cast",
+   "label": "Immobilising plaster cast in the past month",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "frac",
+   "label": "Hip, pelvis or leg fracture in the past month",
+   "type": "check",
+   "w": 5
+  },
+  {
+   "id": "strk",
+   "label": "Stroke in the past month",
+   "type": "check",
+   "w": 5
+  },
+  {
+   "id": "mtr",
+   "label": "Multiple trauma in the past month",
+   "type": "check",
+   "w": 5
+  },
+  {
+   "id": "sci",
+   "label": "Acute spinal cord injury with paralysis in the past month",
+   "type": "check",
+   "w": 5
+  },
+  {
+   "id": "vv",
+   "label": "Varicose veins",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "swell",
+   "label": "Current swollen legs",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "cvc",
+   "label": "Current central venous access",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "vte",
+   "label": "Previous DVT or PE",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "fhx",
+   "label": "Family history of thrombosis",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "thr",
+   "label": "Thrombophilia (factor V Leiden, prothrombin 20210A, lupus anticoagulant, anticardiolipin, raised homocysteine, other)",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "hit",
+   "label": "Heparin-induced thrombocytopenia",
+   "type": "check",
+   "w": 3
+  },
+  {
+   "id": "ibd",
+   "label": "Inflammatory bowel disease",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "bmi",
+   "label": "BMI over 25",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ami",
+   "label": "Acute MI",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "copd",
+   "label": "COPD",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "ca",
+   "label": "Present or previous malignancy",
+   "type": "check",
+   "w": 2
+  },
+  {
+   "id": "oth",
+   "label": "Other risk factor",
+   "type": "check",
+   "w": 1
+  }
+ ],
+ "result": {
+  "label": "Caprini score",
+  "unit": "points",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 0,
+   "label": "0: lowest risk: early mobilisation or mechanical prophylaxis"
+  },
+  {
+   "max": 4,
+   "label": "1 to 4: low to moderate: mechanical prophylaxis in hospital"
+  },
+  {
+   "max": 6,
+   "label": "5 to 6: high: mechanical; consider LMWH 7 to 10 days"
+  },
+  {
+   "max": 8,
+   "label": "7 to 8: high: mechanical plus LMWH 7 to 10 days"
+  },
+  {
+   "label": "9 or more: highest: mechanical plus LMWH for 30 days"
+  }
+ ],
+ "notes": "Each thrombophilia counts 3 in the 2005 form; tick once here and add the rest under 'other' if several. The 2005 female-specific items (pregnancy, postpartum, hormones) were not on the page read and are omitted. Bands vary by specialty (very high: general surgery 5 or more, arthroplasty 10 or more). ESTS/AATS 2022: extended LMWH after lobectomy if moderate or high Caprini; lung cancer series median 8.",
+ "source": "MDCalc 'Caprini Score for VTE (2005)' page (items, points and bands; secondary). Thoracic use: ESTS/AATS 2022 and series via k26 card (Thoracic 7).",
+ "verified": "secondary: MDCalc",
+ "example": {
+  "inputs": {
+   "age": "61 to 74",
+   "surg": "Major, over 45 min (open, laparoscopic or arthroscopic)",
+   "ca": true,
+   "bmi": true,
+   "copd": true
+  },
+  "expect": 8,
+  "from": "Hand-summed from the MDCalc table: 2 + 2 + 2 + 1 + 1 = 8, high"
+ },
+ "order": 10
+}

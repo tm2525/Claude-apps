@@ -1,0 +1,121 @@
+{
+ "id": "gcs",
+ "title": "Glasgow Coma Scale",
+ "group": "icu",
+ "what": "Level of consciousness (Teasdale and Jennett 1974)",
+ "model": "sum",
+ "inputs": [
+  {
+   "id": "e",
+   "label": "Eyes",
+   "type": "select",
+   "options": [
+    {
+     "label": "4: spontaneous",
+     "w": 4
+    },
+    {
+     "label": "3: to voice",
+     "w": 3
+    },
+    {
+     "label": "2: to pain",
+     "w": 2
+    },
+    {
+     "label": "1: none",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "label": "Verbal",
+   "type": "select",
+   "options": [
+    {
+     "label": "5: oriented",
+     "w": 5
+    },
+    {
+     "label": "4: disoriented, answers",
+     "w": 4
+    },
+    {
+     "label": "3: inappropriate words",
+     "w": 3
+    },
+    {
+     "label": "2: incomprehensible sounds",
+     "w": 2
+    },
+    {
+     "label": "1: none",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "label": "Motor",
+   "type": "select",
+   "options": [
+    {
+     "label": "6: obeys",
+     "w": 6
+    },
+    {
+     "label": "5: localises / purposeful to pain",
+     "w": 5
+    },
+    {
+     "label": "4: withdraws",
+     "w": 4
+    },
+    {
+     "label": "3: abnormal flexion",
+     "w": 3
+    },
+    {
+     "label": "2: extension",
+     "w": 2
+    },
+    {
+     "label": "1: none",
+     "w": 1
+    }
+   ]
+  }
+ ],
+ "result": {
+  "label": "GCS",
+  "unit": "of 15",
+  "decimals": 0
+ },
+ "bands": [
+  {
+   "max": 8,
+   "label": "3 to 8: severe (8 or less usually coma)"
+  },
+  {
+   "max": 12,
+   "label": "9 to 12: moderate"
+  },
+  {
+   "label": "13 to 15: mild"
+  }
+ ],
+ "notes": "Report the components (E V M), not just the total. Intubated patients: verbal cannot be scored.",
+ "source": "MSD Manual, traumatic brain injury (secondary, adapted from Teasdale 1974), via k26 card.",
+ "verified": "secondary: MSD Manual (via k26 card)",
+ "example": {
+  "inputs": {
+   "e": "2: to pain",
+   "v": "3: inappropriate words",
+   "m": "5: localises / purposeful to pain"
+  },
+  "expect": 10,
+  "from": "Hand-summed: E2 + V3 + M5 = 10, moderate"
+ },
+ "order": 4
+}

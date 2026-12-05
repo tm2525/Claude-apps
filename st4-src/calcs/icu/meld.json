@@ -1,0 +1,81 @@
+{
+ "id": "meld",
+ "title": "MELD and MELD-Na",
+ "group": "icu",
+ "what": "Model for End-Stage Liver Disease, with the sodium correction (OPTN policy 9.1.D)",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "cr",
+   "label": "Creatinine",
+   "type": "number",
+   "unit": "µmol/L",
+   "min": 20,
+   "max": 2000,
+   "default": 90
+  },
+  {
+   "id": "dial",
+   "label": "Dialysis twice or more (or 24 h CVVHD) in the past 7 days",
+   "type": "check",
+   "w": 1
+  },
+  {
+   "id": "bili",
+   "label": "Bilirubin",
+   "type": "number",
+   "unit": "µmol/L",
+   "min": 1,
+   "max": 1000,
+   "default": 20
+  },
+  {
+   "id": "inr",
+   "label": "INR",
+   "type": "number",
+   "unit": "",
+   "min": 0.8,
+   "max": 10,
+   "default": 1.2
+  },
+  {
+   "id": "na",
+   "label": "Sodium",
+   "type": "number",
+   "unit": "mmol/L",
+   "min": 100,
+   "max": 160,
+   "default": 137
+  }
+ ],
+ "formula": "Math.min(40,Math.round((Math.round(10*(0.957*Math.log((dial?4:Math.min(Math.max(cr/88.4,1),4)))+0.378*Math.log(Math.max(bili/17.1,1))+1.12*Math.log(Math.max(inr,1))+0.643)))>11?(Math.round(10*(0.957*Math.log((dial?4:Math.min(Math.max(cr/88.4,1),4)))+0.378*Math.log(Math.max(bili/17.1,1))+1.12*Math.log(Math.max(inr,1))+0.643)))+1.32*(137-Math.min(Math.max(na,125),137))-0.033*(Math.round(10*(0.957*Math.log((dial?4:Math.min(Math.max(cr/88.4,1),4)))+0.378*Math.log(Math.max(bili/17.1,1))+1.12*Math.log(Math.max(inr,1))+0.643)))*(137-Math.min(Math.max(na,125),137)):(Math.round(10*(0.957*Math.log((dial?4:Math.min(Math.max(cr/88.4,1),4)))+0.378*Math.log(Math.max(bili/17.1,1))+1.12*Math.log(Math.max(inr,1))+0.643)))))",
+ "outputs": [
+  {
+   "label": "MELD (no sodium)",
+   "unit": "",
+   "decimals": 0,
+   "formula": "Math.min(40,Math.round(10*(0.957*Math.log((dial?4:Math.min(Math.max(cr/88.4,1),4)))+0.378*Math.log(Math.max(bili/17.1,1))+1.12*Math.log(Math.max(inr,1))+0.643)))"
+  }
+ ],
+ "result": {
+  "label": "MELD-Na",
+  "unit": "",
+  "decimals": 0
+ },
+ "definitions": "MELD(i) = 0.957 ln(creatinine mg/dL) + 0.378 ln(bilirubin mg/dL) + 1.120 ln(INR) + 0.643, rounded to the tenth then x 10. Values under 1.0 set to 1.0; creatinine capped at 4.0 mg/dL and set to 4.0 with dialysis twice in 7 days or 24 h CVVHD. If MELD(i) over 11: MELD = MELD(i) + 1.32 x (137 - Na) - 0.033 x MELD(i) x (137 - Na), sodium bounded 125 to 137. Maximum 40.",
+ "notes": "µmol/L converted with creatinine / 88.4 and bilirubin / 17.1 (standard SI factors, not from the OPTN text). The final whole-number rounding of MELD-Na is not stated in the policy text read (rounded here). OPTN text read is the 2017 policy notice; MELD 3.0 (later OPTN policy) not read. Cardiac surgery: MELD under 12.7 favourable (AUC 0.65); over 13 to 17 the inflection for poor outcome after MCS (ISHLT 2023).",
+ "source": "OPTN/UNOS liver policy notice 21 Dec 2017, Policy 9.1.D MELD score (PDF read). Kim WR et al. N Engl J Med 2008;359:1018 (abstract: sodium effect 125 to 140, interaction with MELD). Cardiac thresholds via k26 card.",
+ "verified": "official policy text (OPTN 2017)",
+ "example": {
+  "inputs": {
+   "cr": 176.8,
+   "dial": false,
+   "bili": 51.3,
+   "inr": 1.5,
+   "na": 130
+  },
+  "expect": 26,
+  "from": "Hand-computed per Policy 9.1.D: creatinine 2.0, bilirubin 3.0 mg/dL, INR 1.5: 0.957 x 0.6931 + 0.378 x 1.0986 + 1.120 x 0.4055 + 0.643 = 2.176 -> 2.2 -> MELD(i) 22; Na 130: 22 + 9.24 - 5.08 = 26.16 -> 26"
+ },
+ "order": 12
+}

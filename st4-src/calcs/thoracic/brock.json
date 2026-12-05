@@ -1,0 +1,130 @@
+{
+ "id": "brock",
+ "title": "Brock (PanCan) nodule model",
+ "group": "thoracic",
+ "what": "Probability that a nodule on first CT is cancer (full model with spiculation, McWilliams 2013)",
+ "model": "logistic",
+ "intercept": -6.7892,
+ "inputs": [
+  {
+   "id": "age",
+   "label": "Age",
+   "type": "number",
+   "unit": "years",
+   "min": 18,
+   "max": 100,
+   "default": 62,
+   "expr": "0.0287*(x-62)"
+  },
+  {
+   "id": "sex",
+   "label": "Sex",
+   "type": "select",
+   "options": [
+    {
+     "label": "Male",
+     "w": 0
+    },
+    {
+     "label": "Female",
+     "w": 0.6011
+    }
+   ]
+  },
+  {
+   "id": "fh",
+   "label": "Family history of lung cancer",
+   "type": "check",
+   "w": 0.2961
+  },
+  {
+   "id": "emph",
+   "label": "Emphysema on CT",
+   "type": "check",
+   "w": 0.2953
+  },
+  {
+   "id": "size",
+   "label": "Nodule size (longest diameter)",
+   "type": "number",
+   "unit": "mm",
+   "min": 1,
+   "max": 100,
+   "default": 10,
+   "expr": "-5.3854*(Math.pow(x/10,-0.5)-1.58113883)"
+  },
+  {
+   "id": "type",
+   "label": "Nodule type",
+   "type": "select",
+   "options": [
+    {
+     "label": "Solid",
+     "w": 0
+    },
+    {
+     "label": "Part-solid",
+     "w": 0.377
+    },
+    {
+     "label": "Non-solid (ground glass)",
+     "w": -0.1276
+    }
+   ]
+  },
+  {
+   "id": "upper",
+   "label": "Upper lobe",
+   "type": "check",
+   "w": 0.6581
+  },
+  {
+   "id": "count",
+   "label": "Number of nodules on the scan",
+   "type": "number",
+   "unit": "nodules",
+   "min": 1,
+   "max": 50,
+   "default": 1,
+   "expr": "-0.0824*(x-4)"
+  },
+  {
+   "id": "spic",
+   "label": "Spiculation",
+   "type": "check",
+   "w": 0.7729
+  }
+ ],
+ "result": {
+  "label": "Probability of malignancy",
+  "unit": "%",
+  "decimals": 1
+ },
+ "band_on": "result",
+ "bands": [
+  {
+   "max": 9.99,
+   "label": "Under 10%: CT surveillance (BTS 2015)"
+  },
+  {
+   "label": "10% or more: PET-CT, then Herder (BTS 2015)"
+  }
+ ],
+ "notes": "BTS 2015: use for nodules 8 mm or 300 mm3 or more (and for unchanged sub-solid nodules at 3 months). Derived in screening smokers aged 50 to 75 (PanCan) and validated in BCCA; AUC over 0.90. Brock alone is not a reason to biopsy.",
+ "source": "McWilliams A et al. N Engl J Med 2013;369:910, Table 2 model 2b (full model with spiculation) and its footnote: age centred on 62, nodule count on 4, size transformed as (size/10)^-0.5 - 1.58113883 (PMC3951177 author manuscript, full text). BTS 2015 thresholds via the notes (Thoracic 1).",
+ "verified": "full text",
+ "example": {
+  "inputs": {
+   "age": 62,
+   "sex": "Female",
+   "size": 10,
+   "type": "Solid",
+   "upper": true,
+   "count": 1,
+   "spic": true
+  },
+  "expect": 20.1,
+  "from": "Hand-computed from McWilliams Table 2 (no published worked example found): 62-year-old woman, 10 mm solid spiculated upper-lobe nodule, 1 nodule: z = -6.7892 + 0.6011 + 3.1297 + 0.6581 + 0.2472 + 0.7729 = -1.3802, risk 20.1%"
+ },
+ "order": 5
+}
