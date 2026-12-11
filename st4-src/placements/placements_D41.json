@@ -1,0 +1,122 @@
+[
+ {
+  "fig": "d41_annulus_plane",
+  "slug": "k24",
+  "anchor": "Annulus area about 273–683 mm² (sized on area)",
+  "caption": "The annulus plane on TAVI CT: area sizes balloon-expandable valves (about 273 to 683 mm²) and perimeter sizes self-expanding valves (18 to 30 mm), with the small-annulus cut-off, oversizing by calcium and the iliofemoral lumen. Schematic drawn for these notes from the table in this section (Cardiac 9; Cardiac 20; TSRA ch. 58)."
+ },
+ {
+  "fig": "d41_ct_phases",
+  "slug": "k24",
+  "anchor": "Non-contrast then arterial, carotids to femorals (class I); do not delay for gating",
+  "caption": "Which CT phases answer which question, and where in the R-R interval to acquire. Chart drawn for these notes from the table in this section (Cardiac 9; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_reentry_sagittal",
+  "slug": "k24",
+  "anchor": "Sternum to RV, aorta or graft <10 mm, or adherent; patent graft across the midline",
+  "caption": "Redo sternotomy: the retrosternal gap that makes re-entry high-risk (under 10 mm or adherent) and the findings that change cannulation and clamping. Arrangement schematic drawn for these notes from this section and the Cardiac 9 access and re-entry table."
+ },
+ {
+  "fig": "d41_double_oblique",
+  "slug": "k24",
+  "anchor": "45 refer (and at AVR); 50 root phenotype, BAV with risk, Marfan",
+  "caption": "Why the aorta is measured perpendicular to the centreline (an axial cut through a curve overestimates), with the error, growth and diameter thresholds from this section. Arrangement schematic drawn for these notes (Cardiac 9; Cardiac 6; ESC 2024; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_nodule_size",
+  "slug": "k24",
+  "anchor": "≤400 days work up; 400–600 indeterminate; >600 very low risk",
+  "caption": "Nodule size cut-offs for BTS 2015 solid and sub-solid nodules beside Fleischner 2017, and volume doubling time to scale. Chart drawn for these notes from the table in this section (Thoracic 1; Thoracic 19; TSRA ch. 18)."
+ },
+ {
+  "fig": "d41_nodule_risk",
+  "slug": "k24",
+  "anchor": "Pretest <5% CT; 5–65% PET; >65% stage and resect",
+  "caption": "Where Brock, Herder, the ACCP pretest probability and Lung-RADS 1.1 cut on a (stretched) probability axis. Chart drawn for these notes from the table in this section (Thoracic 1; Thoracic 19)."
+ },
+ {
+  "fig": "d41_staging_pathway",
+  "slug": "k24",
+  "anchor": "N2 in 2.9% peripheral vs 21.6% central",
+  "caption": "Mediastinal staging: accuracy of CT, PET-CT and EBUS/EUS as quoted, when a negative PET is not enough, and the N2 rates behind that rule. Chart drawn for these notes from the table in this section (Thoracic 1; ESTS 2014)."
+ },
+ {
+  "fig": "d41_mitral_accept",
+  "slug": "k24",
+  "anchor": "No more than mild MR; coaptation 5–8 mm; mean gradient <5 mmHg",
+  "caption": "Theatre TOE after mitral repair: coaptation length, the acceptance criteria, what to look for after bypass, and the mid-oesophageal view angles. Arrangement schematic drawn for these notes from the table in this section (Cardiac 1; Cardiac 9; ASE/SCA 2013)."
+ },
+ {
+  "fig": "d41_av_repair_measures",
+  "slug": "k24",
+  "anchor": "Commissural angle 180° after repair; fenestration >10 mm or perforation >1 cm² against repair",
+  "caption": "The five TOE measurements after aortic valve repair or valve-sparing root replacement, with target and against-repair values. Arrangement schematic drawn for these notes from the table in this section (Cardiac 4; EACTS 2026)."
+ },
+ {
+  "fig": "d41_highrisk_tests",
+  "slug": "k24",
+  "anchor": "≥3 of 16 segments hypokinetic or akinetic",
+  "caption": "The high-risk or significant result for each ischaemia test, the pre-test window for SPECT or PET, and the viability caveat. Chart drawn for these notes from the table in this section (Cardiac 5; Cardiac 4; ESC 2024 CCS)."
+ },
+ {
+  "fig": "d41_vq_radiation",
+  "slug": "k24",
+  "anchor": "Deterministic from 0.1 Gy; 100 mSv adds about 1% lifetime cancer death at 40",
+  "caption": "Sensitivity and specificity of lung scanning and CTPA for pulmonary embolism as quoted, and radiation doses in mSv with the contrast rules. Chart drawn for these notes from the table in this section (Thoracic 17; Cardiac 6; Cardiac 9; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_indexed",
+  "slug": "k2",
+  "anchor": "CSA ÷ height ≥10 cm²/m (IIa); ASI ≥3.08 cm/m² or AHI ≥3.21 cm/m (IIb)",
+  "caption": "Indexed aortic measures (ASI, AHI, area to height, z-score, ascending length) with their cut-offs. Chart drawn for these notes from this section and the Turner rows (Cardiac 6; ESC 2024; ACC/AHA 2022; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_esc_fig24",
+  "slug": "k2",
+  "anchor": "High-risk features: surgery if low risk (IIb). Otherwise CT/CMR at 6 months",
+  "caption": "Root or ascending aorta with a normal valve: the action at each diameter band, the earlier thresholds and the risk factors. Chart drawn for these notes from the tables in this section (Cardiac 6; ESC 2024 Fig 24; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_concomitant",
+  "slug": "k2",
+  "anchor": "Hemiarch: EACTS/STS 2024 gives >45 mm (IIb). ESC 2024 gives >50 mm (IIa) and >45 mm (IIb)",
+  "caption": "Thresholds for replacing the aorta at another cardiac operation and for adding a hemiarch, with both guidelines' hemiarch figures. Chart drawn for these notes from the table in this section (Cardiac 6; Cardiac 4; ESC 2024; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_segment_map",
+  "slug": "k2",
+  "anchor": "Chronic TBAD rupture risk reaches 20% above 55 mm",
+  "caption": "Elective size thresholds by aortic segment, showing where ESC 2024 and EACTS/STS 2024 differ for thoracoabdominal aneurysm and chronic dissection. Arrangement schematic drawn for these notes from the threshold tables on this page (Cardiac 6)."
+ },
+ {
+  "fig": "d41_growth_triggers",
+  "slug": "k2",
+  "anchor": "Typical growth: TAA grows faster in women (0.96 against 0.45 mm per year)",
+  "caption": "Growth rates that trigger action by segment, beside typical growth. Chart drawn for these notes from the table in this section (Cardiac 6; EACTS/STS 2024; ESC 2024; ACC/AHA 2022; TSRA)."
+ },
+ {
+  "fig": "d41_penn_geraada",
+  "slug": "k2",
+  "anchor": "ADD-RS ≥2: CT neck to pelvis without delay",
+  "caption": "Penn class with the quoted odds of death, and the GERAADA 30-day mortality bands. Chart drawn for these notes from the classification table in this section (Cardiac 6; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d41_typea_operation",
+  "slug": "k2",
+  "anchor": "Dynamic: flap over the ostium, fixed by true-lumen flow",
+  "caption": "Acute type A: haemodynamic targets, the recommendations that shape the operation, and outcome by malperfusion bed. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6; EACTS/STS 2024; ESC 2024; AATS 2021)."
+ },
+ {
+  "fig": "d41_typeb_ct",
+  "slug": "k2",
+  "anchor": "Uncomplicated acute TBAD: 30-day mortality 10%. Complicated: 20% by day 2",
+  "caption": "Type B dissection: the high-risk CT features (ESC 2024, with the EACTS/STS additions) marked on a schematic aorta, and what they lead to. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6)."
+ },
+ {
+  "fig": "d41_surveillance_esc",
+  "slug": "k2",
+  "anchor": "Use CMR instead of CT after the first year when frequent imaging is needed",
+  "caption": "Imaging schedule after aortic repair or acute aortic syndrome (ESC 2024, with the EACTS/STS row). Chart drawn for these notes from the table in this section (Cardiac 6)."
+ }
+]

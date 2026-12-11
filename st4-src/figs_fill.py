@@ -23301,13 +23301,14 @@ def _d41_lbox(x, y, w, h, lines, cls='b0', head=None, n=None):
     out = _d41_rect(x, y, w, h, cls, 9)
     tx = x + 12
     if n is not None:
-        out += _d41_num(x + 18, y + 19, n)
+        out += _d41_num(x + 18, y + 16, n)
         tx = x + 36
-    ty = y + 23
+    ty = y + 20
     if head:
         out += T(tx, ty, head, 'f-h', 'start')
-        ty += 18
-    out += T(tx if not head else x + 12, ty, lines, 'f-s', 'start')
+        ty += 17
+    for i, ln in enumerate(lines):
+        out += T(tx if not head else x + 12, ty + i * 15, ln, 'f-s', 'start')
     return out
 
 
@@ -23332,9 +23333,9 @@ def d41_annulus_plane():
     b += _d41_lbox(x, 150, 420, 68, ['Mismatch risk: root enlargement, stentless or sutureless valve,',
                                  'supra-annular TAVI. Predicted indexed EOA 0.85 cm²/m² or less',
                                  ], 'warn', 'Small annulus: area 430 mm² or less, or sizer 21 mm or less')
-    b += T(x + 12, 236, 'Outside either range favours surgery. Indexed EOA 0.65 or less = severe mismatch.', 'f-s', 'start')
+    b += T(x + 12, 236, ['Outside either range favours surgery.', 'Indexed EOA 0.65 or less = severe mismatch.'], 'f-s', 'start')
     # area scale
-    y = 262
+    y = 280
     b += T(12, y + 4, 'Annulus area, mm²', 'f-h', 'start')
     x0, x1, v0, v1 = 60, 660, 200, 700
     X = lambda v: x0 + (x1 - x0) * (v - v0) / (v1 - v0)
@@ -23360,15 +23361,15 @@ def d41_annulus_plane():
 
 def d41_ct_phases():
     b = T(12, 20, 'Which CT phases answer which question', 'f-h', 'start')
-    cols = [(306, 'Non-contrast'), (408, 'Arterial'), (510, 'Delayed'), (612, 'ECG gating')]
+    cols = [(256, 'Non-contrast'), (370, 'Arterial'), (484, 'Delayed'), (598, 'ECG gating')]
     for x, lab in cols:
-        b += T(x + 48, 44, lab, 'f-h')
+        b += T(x + 55, 44, lab, 'f-h')
     rows = [('Suspected dissection', 'carotids to femorals (class I)', ['first', 'then', None, 'do not wait for it'], ['ok', 'ok', None, 'warn']),
             ('Root and ascending', 'EACTS/STS 2024', [None, None, None, 'triggered or fast'], [None, None, None, 'ok']),
             ('Arch and descending', '', [None, None, None, 'not needed'], [None, None, None, 'b0']),
             ('Redo surgery (grafts)', 'calcium: non-contrast shows it best', ['calcium', 'contrast', None, 'gated'], ['b1', 'ok', None, 'ok']),
             ('After EVAR or TEVAR', 'three phases', ['yes', 'yes', 'finds type II leak', None], ['ok', 'ok', 'ok', None]),
-            ('Bleeding after surgery', 'never delay re-exploration if unstable', [None, 'contrast blush', 'blush grows', None], [None, 'ok', 'warn', None])]
+            ('Bleeding after surgery', '', [None, 'contrast blush', 'blush grows', None], [None, 'ok', 'warn', None])]
     y = 54
     for name, sub, cells, cl in rows:
         b += line(12, y, 708, y, 'f-grid')
@@ -23377,10 +23378,10 @@ def d41_ct_phases():
             b += T(12, y + 36, sub, 'f-s', 'start')
         for (x, _), c, k in zip(cols, cells, cl):
             if c:
-                b += _d41_cell(x, y + 8, 96, 30, k, c)
+                b += _d41_cell(x, y + 8, 110, 30, k, c)
         y += 46
     b += line(12, y, 708, y, 'f-grid')
-    b += T(12, y + 18, 'Sternal infection CT: gas and fluid are normal for 2 to 3 weeks.', 'f-s', 'start')
+    b += T(12, y + 18, 'Bleeding: never delay re-exploration in the unstable. Sternal infection CT: gas and fluid are normal for 2 to 3 weeks.', 'f-s', 'start')
     # R-R strip
     y += 44
     b += T(12, y, 'Where in the R-R interval to acquire (% of R-R)', 'f-h', 'start')
@@ -23404,7 +23405,7 @@ def d41_ct_phases():
 
 def d41_reentry_sagittal():
     b = T(12, 20, 'Redo sternotomy CT: the gap behind the sternum, and what changes the cannulation plan', 'f-h', 'start')
-    b += T(150, 42, 'Side view, front on the left. Arrangement schematic.', 'f-s')
+    b += T(12, 42, 'Side view, front on the left. Schematic.', 'f-s', 'start')
     # sternum
     b += _d41_rect(52, 60, 18, 270, 'b1', 8) + T(61, 348, 'Sternum', 'f-s')
     # aorta and RV
@@ -23413,7 +23414,7 @@ def d41_reentry_sagittal():
     b += '<ellipse cx="170" cy="252" rx="72" ry="64" class="f-b0"/>' + T(176, 256, 'RV', 'f-h')
     # graft
     b += '<path d="M178 104 C120 110 84 150 82 200 C82 236 96 262 112 280" class="f-cut" style="stroke-width:3"/>'
-    b += T(112, 136, 'Graft', 'f-s', 'end')
+    b += T(94, 190, 'Graft', 'f-s', 'start')
     # gap marker
     b += line(70, 300, 70, 316, 'f-grid') + line(108, 296, 108, 316, 'f-grid')
     b += _d41_dim(72, 312, 106, 312)
@@ -23425,7 +23426,7 @@ def d41_reentry_sagittal():
                                'consider a non-sternotomy approach'], 'b1', 'Then')
     b += _d41_lbox(x, 190, w, 62, ['On TOE or epiaortic scan, mobile or over 4 to 5 mm thick:', 'change cannulation and clamp'], 'b0', 'Aortic atheroma')
     b += _d41_lbox(x, 260, w, 62, ['Mobile or protruding: avoid retrograde femoral perfusion', 'in minimally invasive surgery'], 'b0', 'Aorto-iliac atheroma or tortuosity')
-    b += _d41_lbox(x, 330, w, 46, ['Circumferential ascending calcium: clamp unsafe; favours TAVI'], 'b0', 'Porcelain aorta')
+    b += _d41_lbox(x, 330, w, 50, ['Circumferential ascending calcium: clamp unsafe; favours TAVI'], 'b0', 'Porcelain aorta')
     b += T(12, 408, 'Non-contrast CT shows calcium best; a contrast, gated scan shows the grafts before a redo.', 'f-s', 'start')
     return svg(420, b)
 
@@ -23451,7 +23452,7 @@ def d41_double_oblique():
     y = 338
     b += T(12, y, 'What the diameter means (mm)', 'f-h', 'start')
     items = [('45', ['Refer; replace', 'at AVR'], 'b0'), ('50', ['Root phenotype, BAV', 'with risk, Marfan'], 'b1'),
-             ('over 52', ['Ascending phenotype,', 'low risk'], 'b1'), ('55', ['All'], 'warn'), ('arch over 45', ['Proximal arch:', 'add hemiarch'], 'ok')]
+             ('over 52', ['Ascending', 'phenotype, low risk'], 'b1'), ('55', ['All'], 'warn'), ('arch over 45', ['Proximal arch:', 'add hemiarch'], 'ok')]
     wd = 132
     for i, (big, small, cls) in enumerate(items):
         x = 10 + i * (wd + 10)
@@ -23463,9 +23464,9 @@ def d41_double_oblique():
 def d41_nodule_size():
     b = T(12, 20, 'Nodule size and growth thresholds: BTS 2015 beside Fleischner 2017 (cells not to scale)', 'f-h', 'start')
     x0, wt = 150, 560
-    rows = [('BTS 2015, solid', [('Under 5 mm or 80 mm³', ['Discharge'], 'ok'), ('5 to under 6 mm', ['CT at 1 year'], 'b0'),
-                                 ('6 mm or 80 mm³ and over', ['(below 8 mm / 300 mm³)', 'CT at 3 months'], 'b1'),
-                                 ('8 mm or 300 mm³ and over', ['Brock risk model'], 'warn')]),
+    rows = [('BTS 2015, solid', [('Under 5 mm', ['or under 80 mm³', 'Discharge'], 'ok'), ('5 to under 6 mm', ['CT at 1 year'], 'b0'),
+                                 ('6 mm or more', ['or 80 mm³ or more', 'below 8 mm, 300 mm³', 'CT at 3 months'], 'b1'),
+                                 ('8 mm or more', ['or 300 mm³ or more', 'Brock risk model'], 'warn')]),
             ('Fleischner 2017,', [('Under 6 mm', ['(under 100 mm³)'], 'ok'), ('6 to 8 mm', ['(100 to 250 mm³)', 'CT at 6 to 12 months'], 'b1'),
                                   ('Over 8 mm', ['(over 250 mm³) CT, PET', 'or sampling at 3 months'], 'warn')]),
             ('BTS, sub-solid', [('Under 5 mm', ['Discharge'], 'ok'), ('5 mm or more', ['CT at 3 months'], 'b1'),
@@ -23473,28 +23474,26 @@ def d41_nodule_size():
             ('Perifissural', [('Under 10 mm, typical', ['No follow-up'], 'ok')])]
     y = 34
     for name, cells in rows:
-        b += T(12, y + 30, name, 'f-h', 'start')
+        b += T(12, y + 36, name, 'f-h', 'start')
         if name.startswith('Fleischner'):
-            b += T(12, y + 47, 'incidental', 'f-h', 'start')
+            b += T(12, y + 53, 'incidental', 'f-h', 'start')
         n = len(cells)
         w = (wt - (n - 1) * 8) / n if n > 1 else 200
         for i, (head, lines, cls) in enumerate(cells):
-            b += _d41_cell(x0 + i * (w + 8), y, w, 66, cls, lines, head=head)
-        y += 76
+            b += _d41_cell(x0 + i * (w + 8), y, w, 78, cls, lines, head=head)
+        y += 88
     # doubling time, to scale
     y += 6
     b += T(12, y + 4, 'Volume doubling time, days (to scale)', 'f-h', 'start')
     xa, xb = 60, 660
     X = lambda v: xa + (xb - xa) * v / 1000
-    yy = y + 16
+    yy = y + 30
     for a, z, lab, cls in [(0, 400, '400 or less: work up', 'warn'), (400, 600, '400 to 600: indeterminate', 'b1'), (600, 1000, 'Over 600: very low risk', 'ok')]:
-        b += _d41_rect(X(a) + 1, yy, X(z) - X(a) - 2, 30, cls) + T((X(a) + X(z)) / 2, yy + 20, lab, 'f-s')
-    b += line(X(800), yy - 4, X(800), yy + 40, 'f-cut') + T(X(800), yy + 56, 'sub-solid: doubling over 800 days', 'f-s')
-    for v in (0, 400, 600):
-        b += T(X(v), yy + 46, str(v), 'f-s')
-    b += T(12, yy + 80, ['Localise before resection if under 10 mm, sub-solid, or over 10 mm deep to the pleura.',
+        b += _d41_rect(X(a) + 1, yy, X(z) - X(a) - 2, 24, cls) + T((X(a) + X(z)) / 2, yy + 42, lab, 'f-s')
+    b += line(X(800), yy - 6, X(800), yy + 30, 'f-cut') + T(X(800) + 8, yy - 6, 'sub-solid: over 800 days', 'f-s', 'start')
+    b += T(12, yy + 68, ['Localise before resection if under 10 mm, sub-solid, or over 10 mm deep to the pleura.',
                          'CT biopsy: sensitivity about 90%; pneumothorax 15 to 25%; drain about 5%.'], 'f-s', 'start')
-    return svg(yy + 108, b)
+    return svg(yy + 96, b)
 
 
 def _d41_d41_px(v, x0=200, wd=500):
@@ -23510,7 +23509,8 @@ def d41_nodule_risk():
     y0 = 50
     b += line(X(0), y0, X(100), y0)
     for v in (0, 5, 10, 15, 65, 70, 100):
-        b += line(X(v), y0 - 5, X(v), y0 + 5) + T(X(v), y0 - 10, f'{v}%', 'f-s')
+        b += line(X(v), y0 - 5, X(v), y0 + 5)
+        b += T(X(v) + (-2 if v == 65 else 2 if v == 70 else 0), y0 - 10, f'{v}%', 'f-s', 'end' if v == 65 else 'start' if v == 70 else 'middle')
     rows = [('Brock (BTS)', '8 mm or 300 mm³ and over', [(0, 10, ['Under 10%:', 'CT surveillance'], 'ok'), (10, 100, ['10% or more: PET-CT, then Herder'], 'warn')]),
             ('Herder (after PET)', 'BTS', [(0, 10, ['Under 10%:', 'surveillance'], 'ok'), (10, 70, ['10 to 70%: biopsy'], 'b1'), (70, 100, ['Over 70%:', 'excision'], 'warn')]),
             ('ACCP pretest', 'solitary nodule 8 to 30 mm', [(0, 5, ['Under 5%:', 'CT'], 'ok'), (5, 65, ['5 to 65%: PET'], 'b1'), (65, 100, ['Over 65%: stage', 'and resect'], 'warn')]),
@@ -23560,7 +23560,7 @@ def d41_mitral_accept():
     b += '<path d="M186 206 L150 270 M194 206 L232 270" class="f-dash"/>'
     # coaptation bracket
     b += line(206, 150, 222, 150, 'f-grid') + line(206, 206, 222, 206, 'f-grid') + _d41_dim(216, 152, 216, 204)
-    b += T(228, 174, ['Coaptation length', '5 to 8 mm'], 'f-n', 'start')
+    b += T(228, 174, ['Coaptation', '5 to 8 mm'], 'f-n', 'start')
     b += T(170, 322, 'Arrangement schematic, systole', 'f-s')
     x, w = 356, 354
     b += _d41_lbox(x, 34, w, 80, ['No more than mild MR', 'Coaptation length 5 to 8 mm', 'Mean gradient under 5 mmHg'], 'ok', 'Accept the repair')
@@ -23595,7 +23595,7 @@ def d41_av_repair_measures():
     # cusps: hinge at the annulus, meet in the middle, coapt from y=232 up to y=196
     b += f'<path d="M{cx - ha} {ann_y} C{cx - 50} 252 {cx - 22} 236 {cx - 2} 232 L{cx - 2} 196" class="f-l" style="stroke-width:2.5"/>'
     b += f'<path d="M{cx + ha} {ann_y} C{cx + 50} 252 {cx + 22} 236 {cx + 2} 232 L{cx + 2} 196" class="f-cut" style="stroke-width:2.5"/>'
-    b += T(cx, 84, 'Aorta', 'f-s') + T(cx, 344, 'Outflow tract', 'f-s')
+    b += T(cx, 84, 'Aorta', 'f-s') + T(cx, 360, 'Outflow tract', 'f-s')
     # 1 effective height: annulus plane to the top of the free margin
     b += line(40, ann_y, cx + ha, ann_y, 'f-dash') + line(40, 196, cx - 4, 196, 'f-dash')
     b += _d41_dim(52, 198, 52, ann_y - 2) + _d41_num(30, 248, 1)
@@ -23607,12 +23607,12 @@ def d41_av_repair_measures():
     b += _d41_dim(cx - ha + 3, ann_y + 14, cx + ha - 3, ann_y + 14) + _d41_num(cx, ann_y + 28, 4)
     b += _d41_dim(cx - hj + 3, stj_y, cx + hj - 3, stj_y) + _d41_num(cx, stj_y - 16, 5)
     x, w = 330, 380
-    b += _d41_lbox(x, 34, w, 58, ['8 to 10 mm, target 9 to 10. Under 9 mm = prolapse;', 'under 0 = complete prolapse'], 'ok', 'Effective height', 1)
-    b += _d41_lbox(x, 98, w, 42, ['4 to 5 mm; under 4 mm against repair'], 'ok', 'Coaptation length', 2)
-    b += _d41_lbox(x, 146, w, 76, ['Echo, tricuspid / bicuspid: 17 / 20 mm or more;', '16 / 19 mm or less = retracted. In theatre: 19 to 20 /', '23 to 24 mm; under 16 / 19 against repair'], 'b0', 'Geometric cusp height (accent cusp)', 3)
-    b += _d41_lbox(x, 228, w, 76, ['25 mm or less; over 25 to 26 dilated; 26 or more before', 'surgery predicts failure. After repair: 21 to 24 accept,', '26 to 27 back on bypass'], 'b0', 'Annulus (basal ring)', 4)
-    b += _d41_lbox(x, 310, w, 42, ['Annulus : STJ ratio 1.2 to 1.3'], 'b0', 'Sinotubular junction', 5)
-    y = 366
+    b += _d41_lbox(x, 34, w, 60, ['8 to 10 mm, target 9 to 10. Under 9 mm = prolapse;', 'under 0 = complete prolapse'], 'ok', 'Effective height', 1)
+    b += _d41_lbox(x, 100, w, 50, ['4 to 5 mm; under 4 mm against repair'], 'ok', 'Coaptation length', 2)
+    b += _d41_lbox(x, 152, w, 76, ['Echo, tricuspid / bicuspid: 17 / 20 mm or more;', '16 / 19 mm or less = retracted. In theatre: 19 to 20 /', '23 to 24 mm; under 16 / 19 against repair'], 'b0', 'Geometric cusp height (accent cusp)', 3)
+    b += _d41_lbox(x, 234, w, 76, ['25 mm or less; over 25 to 26 dilated; 26 or more before', 'surgery predicts failure. After repair: 21 to 24 accept,', '26 to 27 back on bypass'], 'b0', 'Annulus (basal ring)', 4)
+    b += _d41_lbox(x, 316, w, 50, ['Annulus : STJ ratio 1.2 to 1.3'], 'b0', 'Sinotubular junction', 5)
+    y = 376
     b += box(10, y, 345, 62, ['Second clamp: residual AR over grade 1, or', 'eccentric. Mean/peak gradient over 15/30 mmHg', 'predicts stenosis and reoperation'], 'warn', 'f-s')
     b += box(365, y, 345, 62, ['Recurrence: coaptation below the annulus over 70%;', 'short coaptation or effective height under 9 mm', '30 to 40%'], 'b1', 'f-s')
     b += T(12, y + 82, 'Bicuspid: commissural angle 180° after repair; fenestration over 10 mm or perforation over 1 cm² argue against repair.', 'f-s', 'start')
@@ -23624,19 +23624,19 @@ def d41_highrisk_tests():
     items = [('under −10', 'Exercise ECG', ['Duke Treadmill Score'], 'b0'),
              ('10% of LV', 'SPECT or PET', ['Ischaemia, 10% or more'], 'b0'),
              ('3 of 16', 'Stress echo', ['or more segments hypokinetic', 'or akinetic'], 'b0'),
-             ('2 of 16', 'Stress CMR', ['or more with perfusion defects, or 3', 'or more dobutamine-induced'], 'b0'),
-             ('LM 50%', 'CCTA', ['3-vessel 70%; 2-vessel 70% with prox.', 'LAD; prox. LAD 70% + FFR-CT 0.8 or less'], 'b0'),
+             ('2 of 16', 'Stress CMR', ['or more with perfusion defects,', 'or 3 or more dobutamine-induced', 'dysfunctional segments'], 'b0'),
+             ('LM 50%', 'CCTA', ['or more; 3-vessel 70%; 2-vessel', '70% with proximal LAD; or proximal', 'LAD 70% with FFR-CT 0.8 or less'], 'b0'),
              ('under 2.0', 'PET flow reserve', ['Abnormal (2.5 for non-obstructive', 'disease); thresholds vary'], 'b0'),
              ('FFR 0.80', 'Pressure wire', ['or less; iFR 0.89 or less;', 'angiographic 50% LM, 70% other'], 'b1'),
              ('SV +20%', 'Dobutamine echo, low-flow AS', ['= flow reserve; true severe if', 'AVA stays 1 cm² or less'], 'b1')]
     for i, (big, head, lines, cls) in enumerate(items):
         x = 10 + (i % 2) * 355
-        y = 34 + (i // 2) * 76
-        b += _d41_rect(x, y, 345, 68, cls, 9)
-        b += T(x + 66, y + 42, big, 'f-n')
-        b += line(x + 128, y + 10, x + 128, y + 58, 'f-grid')
-        b += T(x + 138, y + 23, head, 'f-h', 'start') + T(x + 138, y + 41, lines, 'f-s', 'start')
-    y = 34 + 4 * 76 + 8
+        y = 34 + (i // 2) * 90
+        b += _d41_rect(x, y, 345, 82, cls, 9)
+        b += T(x + 56, y + 46, big, 'f-n')
+        b += line(x + 112, y + 10, x + 112, y + 72, 'f-grid')
+        b += T(x + 122, y + 23, head, 'f-h', 'start') + T(x + 122, y + 41, lines, 'f-s', 'start')
+    y = 34 + 4 * 90 + 8
     b += T(12, y + 4, 'When SPECT or PET is the right test: pre-test likelihood over 15 to 85% (I B)', 'f-h', 'start')
     x0, x1 = 60, 660
     X = lambda v: x0 + (x1 - x0) * v / 100
@@ -23685,9 +23685,9 @@ def d41_segment_map():
     cx, cy, r = 150, 130, 74
     b += _d41_aorta_cane(cx, cy, r, 250, 500, 28)
     b += f'<ellipse cx="{cx - r}" cy="262" rx="26" ry="22" class="f-b1"/>'
-    b += line(cx + r - 36, 330, cx + r + 46, 330, 'f-dash') + T(cx + r + 4, 322, 'diaphragm', 'f-s', 'start')
+    b += line(cx + r - 30, 330, cx + r + 30, 330, 'f-dash') + T(cx + r - 36, 334, 'diaphragm', 'f-s', 'end')
     b += '<path d="M118 62 L112 36 M150 56 L150 30 M182 62 L188 36" class="f-l" style="stroke-width:6;stroke-linecap:round;opacity:.5"/>'
-    b += _d41_num(cx - r - 40, 200, 1) + _d41_num(cx, 92, 2) + _d41_num(cx + r + 36, 230, 3) + _d41_num(cx + r + 36, 400, 4) + _d41_num(cx + r - 36, 290, 5)
+    b += _d41_num(cx - r - 40, 200, 1) + _d41_num(cx, 92, 2) + _d41_num(cx + r + 36, 230, 3) + _d41_num(cx + r + 36, 400, 4) + _d41_num(cx + r - 36, 440, 5)
     b += T(cx - r, 302, 'Root', 'f-s')
     x, w = 300, 410
     b += _d41_lbox(x, 34, w, 112, ['55 mm or more: any valve (I B)', '50 or more: BAV root phenotype (I B); TAV root phenotype, low',
@@ -23695,20 +23695,21 @@ def d41_segment_map():
                                '50 or more plus a risk factor: BAV IIa C; TAV IIb'], 'b1', 'Root and ascending', 1)
     b += _d41_lbox(x, 152, w, 60, ['Isolated, asymptomatic, low risk: 55 mm or more (IIa B)', 'Unexplained recurrent chest pain: open arch replacement (I C)'], 'b0', 'Arch', 2)
     b += _d41_lbox(x, 218, w, 60, ['55 mm or more, no HTAD (I B); TEVAR over open repair if the', 'anatomy suits (I B). Under 55 with high-risk features (IIb)'], 'b0', 'Descending thoracic', 3)
-    b += _d41_lbox(x, 284, w, 78, ['ESC 2024: 60 mm or more (I B); 55 or more with high-risk', 'features at low risk (IIa B)',
-                               'EACTS/STS 2024: 55 or more (I); below 55 with high-risk features (IIa)'], 'warn', 'Thoracoabdominal: the guidelines differ', 4)
-    b += _d41_lbox(x, 368, w, 94, ['EACTS/STS: 55 mm or more (I B)', 'ESC 2024: 60 or more (I), or 55 or more at low risk (IIa)',
+    b += _d41_lbox(x, 284, w, 92, ['ESC 2024: 60 mm or more (I B); 55 or more with high-risk', 'features at low risk (IIa B)',
+                               'EACTS/STS 2024: 55 mm or more (I); below 55 with', 'high-risk features (IIa)'], 'warn', 'Thoracoabdominal: the guidelines differ', 4)
+    b += _d41_lbox(x, 382, w, 94, ['EACTS/STS: 55 mm or more (I B)', 'ESC 2024: 60 or more (I), or 55 or more at low risk (IIa)',
                                'Multistep repair (FET then TEVAR): over 50 (IIa C)', 'HTAD: under 55 by aortic team decision (IIa C)'], 'warn', 'Chronic dissection, descending', 5)
-    b += T(12, 520, ['Natural history: at 60 mm the yearly descending rupture risk is about 10%; chronic type B rupture risk reaches 20% above 55 mm.',
-                     'Distal landing in chronic dissection: distal descending aorta 40 mm or less with current devices (EACTS/STS 2024).'], 'f-s', 'start')
-    return svg(548, b)
+    b += T(12, 526, ['Natural history: at 60 mm the yearly descending rupture risk is about 10%; chronic type B rupture risk reaches',
+                     '20% above 55 mm. Distal landing in chronic dissection: distal descending aorta 40 mm or less with current',
+                     'devices (EACTS/STS 2024).'], 'f-s', 'start')
+    return svg(572, b)
 
 
 def d41_esc_fig24():
     b = T(12, 20, 'Root or ascending aorta, TAV or BAV with a normal valve: what each diameter triggers (ESC 2024 Fig 24)', 'f-h', 'start')
-    cells = [('40 to 44 mm', ['(36 to 44 in women)', 'Baseline CT/CMR; TTE', 'at 1 year, then every', '2 to 3 years if growth', 'under 3 mm/yr'], 'ok'),
+    cells = [('40 to 44 mm', ['(36 to 44 in women)', 'Baseline CT/CMR;', 'TTE at 1 year, then', 'every 2 to 3 years', 'if growth <3 mm/yr'], 'ok'),
              ('45 to 49 mm', ['TTE yearly', '(6-monthly if growth', '3 mm/yr or more)'], 'ok'),
-             ('50 to 52 mm', ['ascending', 'High-risk features:', 'surgery if low risk (IIb).', 'Otherwise CT/CMR', 'at 6 months'], 'b1'),
+             ('50 to 52 mm', ['ascending', 'High-risk features:', 'surgery if low risk', '(IIb). Otherwise', 'CT/CMR at 6 months'], 'b1'),
              ('53 to 54 mm', ['ascending', 'Surgery if low', 'risk (IIa)'], 'warn'),
              ('55 mm or more', ['Surgery (I)'], 'warn')]
     w = 132
@@ -23720,11 +23721,12 @@ def d41_esc_fig24():
     b += T(12, 182, 'Earlier than the ladder', 'f-h', 'start')
     b += box(10, 192, 345, 62, ['Root phenotype: BAV 50 mm or more (I B);', 'TAV at low risk 50 mm or more', '(IIa EACTS/STS; IIb ESC figure)'], 'b1', 'f-s')
     b += box(365, 192, 345, 62, ['Tubular ascending, low risk (under 3%): over 52 mm', '(IIa B). Symptomatic aneurysm: almost any size', '(IIa, EACTS/STS)'], 'b1', 'f-s')
-    b += box(10, 262, 700, 62, ['Risk factors that bring surgery to 50 mm (EACTS/STS 2024): age under 50; height under 1.69 m; ascending length over 11 cm;',
-                                'growth over 3 mm per year; family history of AAS; coarctation; refractory hypertension; patient preference.',
+    b += box(10, 262, 700, 80, ['Risk factors that bring surgery to 50 mm (EACTS/STS 2024): age under 50; height under 1.69 m;',
+                                'ascending length over 11 cm; growth over 3 mm per year; family history of AAS; coarctation;',
+                                'refractory hypertension; patient preference.',
                                 'ESC 2024 adds root phenotype (TAV) and CSA/height over 13 cm²/m for short stature'], 'b0', 'f-s')
-    b += T(12, 344, 'ACC/AHA 2022: 50 mm or more is reasonable in an experienced aortic team (IIa); BAV 5.0 to 5.5 cm with a risk factor.', 'f-s', 'start')
-    return svg(356, b)
+    b += T(12, 362, 'ACC/AHA 2022: 50 mm or more is reasonable in an experienced aortic team (IIa); BAV 5.0 to 5.5 cm with a risk factor.', 'f-s', 'start')
+    return svg(374, b)
 
 
 def d41_concomitant():
@@ -23771,7 +23773,7 @@ def d41_penn_geraada():
     for i, (head, lines, cls) in enumerate(cells):
         b += _d41_cell(10 + i * (w + 10), 34, w, 70, cls, lines, head=head)
     h, bb = bars([('Ab: branch malperfusion', 2.4, 'b1'), ('Ac: circulatory collapse', 3.4, 'b1'), ('Abc: both', 13.1, 'warn')],
-                 '', 15, 'Odds of death against class Aa', 250)
+                 '', 15, 'Odds of death against class A, as the notes quote it', 250)
     b += f'<g transform="translate(0 112)">{bb}</g>'
     y = 112 + h + 6
     b += T(12, y + 4, 'GERAADA score: predicted 30-day mortality after type A repair (IIa C)', 'f-h', 'start')
@@ -23788,23 +23790,23 @@ def d41_penn_geraada():
 def d41_typea_operation():
     b = T(12, 20, 'Acute type A: targets before theatre and the recommendations that shape the operation', 'f-h', 'start')
     for i, (big, small, cls) in enumerate([('100 to 120', 'systolic, mmHg', 'b1'), ('60 to 80', 'heart rate', 'b1'),
-                                           ('Beta-blocker', 'IV, before vasodilator', 'b0'), ('Systolic 90', 'volume if hypotensive (IIa C)', 'warn')]):
+                                           ('Beta-blocker', 'IV, before vasodilator', 'b0'), ('Fill to systolic 90', 'if hypotensive (IIa C)', 'warn')]):
         x = 10 + i * 177
         b += _d41_rect(x, 34, 167, 56, cls, 9) + T(x + 83.5, 58, big, 'f-n') + T(x + 83.5, 76, small, 'f-s')
-    cx, cy, r = 140, 196, 62
-    b += _d41_aorta_cane(cx, cy, r, 300, 340, 26)
-    b += f'<ellipse cx="{cx - r}" cy="310" rx="25" ry="21" class="f-b1"/>'
-    b += '<path d="M112 136 L104 112 M140 132 L140 108 M168 136 L176 112" class="f-l" style="stroke-width:6;stroke-linecap:round;opacity:.5"/>'
-    b += line(cx + 26, 140, cx + 70, 176, 'f-cut')
-    b += _d41_num(92, 104, 1) + _d41_num(cx - r - 40, 310, 2) + _d41_num(cx + 82, 168, 3) + _d41_num(140, 96, 4) + _d41_num(cx + r + 34, 300, 5)
-    b += T(cx - r, 350, 'Root', 'f-s')
+    cx, cy, r = 140, 216, 62
+    b += _d41_aorta_cane(cx, cy, r, 312, 352, 26)
+    b += f'<ellipse cx="{cx - r}" cy="322" rx="25" ry="21" class="f-b1"/>'
+    b += '<path d="M112 156 L104 134 M140 152 L140 130 M168 156 L176 134" class="f-l" style="stroke-width:6;stroke-linecap:round;opacity:.5"/>'
+    b += line(cx + 26, 160, cx + 70, 196, 'f-cut')
+    b += _d41_num(84, 132, 1) + _d41_num(cx - r - 40, 322, 2) + _d41_num(cx + 84, 188, 3) + _d41_num(140, 114, 4) + _d41_num(cx + r + 34, 312, 5)
+    b += T(cx - r, 362, 'Root', 'f-s')
     x, w = 290, 420
-    b += _d41_lbox(x, 100, w, 42, ['Antegrade (axillary or direct aortic) over femoral (IIa B)'], 'b0', 'Arterial inflow', 1)
-    b += _d41_lbox(x, 148, w, 60, ['Replace if the tear is in the sinuses, the root is over about 45 mm,', 'or heritable disease (tear or aneurysm I B; heritable IIa C)'], 'b0', 'Root', 2)
-    b += _d41_lbox(x, 214, w, 42, ['Open distal anastomosis under circulatory arrest (I B)'], 'b0', 'Distal anastomosis (red line)', 3)
-    b += _d41_lbox(x, 262, w, 42, ['Bilateral NIRS (I C)'], 'b0', 'Brain monitoring', 4)
-    b += _d41_lbox(x, 310, w, 42, ['Arterial outlet temperature under 37°C (I C)'], 'b0', 'Rewarming', 5)
-    y = 376
+    b += _d41_lbox(x, 100, w, 50, ['Antegrade (axillary or direct aortic) over femoral (IIa B)'], 'b0', 'Arterial inflow', 1)
+    b += _d41_lbox(x, 152, w, 60, ['Replace if the tear is in the sinuses, the root is over about 45 mm,', 'or heritable disease (tear or aneurysm I B; heritable IIa C)'], 'b0', 'Root', 2)
+    b += _d41_lbox(x, 218, w, 50, ['Open distal anastomosis under circulatory arrest (I B)'], 'b0', 'Distal anastomosis (red line)', 3)
+    b += _d41_lbox(x, 270, w, 50, ['Bilateral NIRS (I C)'], 'b0', 'Brain monitoring', 4)
+    b += _d41_lbox(x, 322, w, 50, ['Arterial outlet temperature under 37°C (I C)'], 'b0', 'Rewarming', 5)
+    y = 394
     b += T(12, y, 'Malperfusion syndrome in about 30%: mortality 30.5% against 6.2% without', 'f-h', 'start')
     cells = [('Coronary (M1)', ['Usually RCA (inferior', 'ST elevation);', 'mortality up to 40%'], 'b1'),
              ('Cerebral (M2)', ['Operate anyway (IIa B):', 'surgery 25 to 27%', 'against 76% medical'], 'b1'),
@@ -23865,8 +23867,9 @@ def d41_growth_triggers():
     b += f'<g transform="translate(0 {h})">{b2}</g>'
     y = h + h2
     b += T(12, y + 8, ['Inter-study variability is 2 to 3 mm: confirm growth over 3 mm by CT or CMR against the baseline.',
-                       'Type B dissection: a total diameter increase over 5 mm on serial imaging is high-risk. Chronic dissection: also total over 60 mm.'], 'f-s', 'start')
-    return svg(y + 36, b)
+                       'Type B dissection: a total diameter increase over 5 mm on serial imaging is high-risk.',
+                       'Chronic dissection (textbook): also a total diameter over 60 mm.'], 'f-s', 'start')
+    return svg(y + 52, b)
 
 
 def d41_surveillance_esc():
@@ -23879,7 +23882,7 @@ def d41_surveillance_esc():
     rows = [('After TEVAR (I B)', [0, 3, 4, 5, 6, 7], 'every 5 y (IIa B)', None),
             ('After TEVAR for AAS (I B)', [0, 2, 3, 4, 5, 6, 7], '', None),
             ('Medical type B or IMH (I C)', [0, 1, 2, 3, 4, 5, 6, 7], 'yearly', None),
-            ('Medical PAU (I C)', [0, 2, 3], '', (4, '6-monthly; longer after 2 stable years')),
+            ('Medical PAU (I C)', [0], '', (2, 'then 6-monthly; longer after 2 stable years')),
             ('Open TAA repair (I B)', [0, 3, 4], '', (5, 'then every 5 years')),
             ('Open surgery for AAS (IIa B)', [2, 3, 4, 5, 6, 7], 'every 2 y', None),
             ('EACTS/STS: dissection, IMH, endovascular', [2, 3, 4, 5, 6, 7], '', None)]
@@ -23896,8 +23899,8 @@ def d41_surveillance_esc():
             b += T(650, y + 23, after, 'f-s')
         y += 36
     b += line(12, y, 708, y, 'f-grid')
-    b += T(12, y + 20, ['Dot = CT (or CMR). After TEVAR for AAS: every 3 to 6 months if abnormal. Open TAA repair: first CT within 1 month. Open surgery',
-                        'for AAS: CT and TTE within 6 months; every 2 years only after 5 years free of complications.',
+    b += T(12, y + 20, ['Dot = CT (or CMR). After TEVAR for AAS: every 3 to 6 months if abnormal. Open TAA repair: first CT within 1 month.',
+                        'Open surgery for AAS: CT and TTE within 6 months; every 2 years only after 5 years free of complications.',
                         'Use CMR instead of CT after the first year when frequent imaging is needed (IIa C).'], 'f-s', 'start')
     y += 76
     b += box(10, y, 345, 62, ['Unoperated root or ascending: re-image at 6 to 12', 'months, then yearly if stable; every 6 months if', 'growth 3 mm/yr or more, or near threshold'], 'b0', 'f-s')
