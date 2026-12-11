@@ -173,6 +173,20 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 - Malperfusion syndrome mortality 30.5% against 6.2% without; mesenteric 65 to 95% (Cardiac 6; ACC/AHA 2022, ESC 2024).
 - Catheter-induced dissection confined to the root: non-operative care is reasonable (IIa B) (Cardiac 6; AATS 2021).
 
+### Type A dissection on CT: what to look for in two minutes
+
+1. **Phases**: non-contrast first (bright wall crescent = intramural haematoma; dense fluid = blood), then gated arterial, neck to pelvis (Cardiac 6; ESC 2024, I C).
+2. **Ascending aorta**: a flap across the lumen = type A, wherever the entry tear is (Cardiac 6).
+3. **Real or artefact?** A double contour at the root, left anterior and right posterior, that jumps between slices on an ungated scan is pulsation artefact. Gate, or TOE (Abbas 2014; Cardiac 9).
+4. **False lumen**: beak sign, larger channel, cobweb strands. True lumen: outer wall calcium, continuous with normal aorta, inner channel in the arch (Cardiac 6, part 3).
+5. **Root**: flap to valve distance; each coronary ostium (Abbas 2014).
+6. **Pericardium**: dense fluid = rupture; flattened right ventricle = tamponade (Abbas 2014).
+7. **Arch vessels**: flap in each, lumen of origin, correct side (Dreisbach).
+8. **Coeliac, SMA, renals**: lumen of origin; static or dynamic obstruction; kidneys enhancing equally (Valente 2016).
+9. **Access**: flap in the iliacs and femorals, which side has the true lumen; right axillary free of dissection (Abbas 2014; axillary point is inference).
+
+!fig f84_checklist | Reading the scan from top to bottom before theatre. Original schematic drawn for these notes (Cardiac 6, Reading the CT in acute type A dissection).
+
 ## 7. High-risk (massive) pulmonary embolism
 
 **Recognise:** PE with any one of: arrest; obstructive shock (systolic under 90 or pressors needed, with hypoperfusion); systolic under 90 or a fall of 40 or more for over 15 minutes (Cardiac 16; ESC 2019).

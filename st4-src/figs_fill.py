@@ -7627,6 +7627,494 @@ def f83_prgn_chart():
     return svg(h + 37, b)
 
 
+# ---- figs_F84.py
+"""F84: original schematic drawings for 'Reading the CT in acute type A dissection'.
+All drawn from scratch for these notes; none traced from or modelled on a published figure."""
+from math import cos, sin, radians
+
+
+
+# ------------------------------------------------------------ helpers
+
+def _f84_pt(cx, cy, r, deg):
+    a = radians(deg)
+    return cx + r * cos(a), cy - r * sin(a)
+
+
+def _f84_circ(cx, cy, r, cls='f-b1', extra=''):
+    return f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" class="{cls}"{extra}/>'
+
+
+def _f84_ell(cx, cy, rx, ry, cls='f-b1', extra=''):
+    return f'<ellipse cx="{cx:.1f}" cy="{cy:.1f}" rx="{rx}" ry="{ry}" class="{cls}"{extra}/>'
+
+
+def _f84_seg(cx, cy, r, a1, a2, bulge, cls='f-b0'):
+    """Part of a circle cut off by a curved flap. The arc runs anticlockwise on screen from a1 to a2
+    (degrees, 0 = image right, 90 = top); the flap returns from a2 to a1 through a control point pushed
+    'bulge' pixels from the chord midpoint (positive = away from the arc)."""
+    x1, y1 = _f84_pt(cx, cy, r, a1)
+    x2, y2 = _f84_pt(cx, cy, r, a2)
+    large = 1 if (a2 - a1) % 360 > 180 else 0
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    am = radians(a1 + ((a2 - a1) % 360) / 2)
+    qx, qy = mx - bulge * cos(am), my + bulge * sin(am)
+    return (f'<path d="M{x1:.1f} {y1:.1f} A{r} {r} 0 {large} 0 {x2:.1f} {y2:.1f} Q{qx:.1f} {qy:.1f} {x1:.1f} {y1:.1f}Z" class="{cls}"/>'
+            f'<path d="M{x2:.1f} {y2:.1f} Q{qx:.1f} {qy:.1f} {x1:.1f} {y1:.1f}" class="f-l" style="stroke-width:2.6"/>'
+            + _f84_ring(cx, cy, r))
+
+
+def _f84_arc(cx, cy, r, a1, a2, cls='f-l', sw=5):
+    x1, y1 = _f84_pt(cx, cy, r, a1)
+    x2, y2 = _f84_pt(cx, cy, r, a2)
+    large = 1 if (a2 - a1) % 360 > 180 else 0
+    return f'<path d="M{x1:.1f} {y1:.1f} A{r} {r} 0 {large} 0 {x2:.1f} {y2:.1f}" class="{cls}" style="stroke-width:{sw}"/>'
+
+
+def _f84_ring(cx, cy, r, sw=1.5):
+    return f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" class="f-l" style="stroke-width:{sw}"/>'
+
+
+def _f84_qpt(p0, q, p1, t):
+    return ((1 - t) ** 2 * p0[0] + 2 * t * (1 - t) * q[0] + t * t * p1[0],
+            (1 - t) ** 2 * p0[1] + 2 * t * (1 - t) * q[1] + t * t * p1[1])
+
+
+def _f84_lead(x1, y1, x2, y2):
+    return line(x1, y1, x2, y2, 'f-grid')
+
+
+def _f84_chest(cx, cy, asc_flap=False, desc_flap=False):
+    """Axial slice at the level of the pulmonary artery bifurcation, viewed from the feet
+    (patient's right on the left of the picture). Returns the drawing and the centres of the two aortic cuts."""
+    b = _f84_ell(cx, cy, 166, 118, 'f-b0')
+    b += _f84_ell(cx - 112, cy + 4, 50, 80, 'f-lumen') + _f84_ell(cx + 112, cy + 4, 50, 80, 'f-lumen')
+    b += f'<rect x="{cx - 24}" y="{cy - 112}" width="48" height="11" rx="4" class="f-b1"/>'      # sternum
+    b += _f84_circ(cx, cy + 78, 22) + _f84_circ(cx, cy + 101, 6, 'f-lumen')                              # vertebra, canal
+    # pulmonary trunk dividing into right and left arteries (right artery passes behind the ascending aorta)
+    b += (f'<path d="M{cx + 14} {cy - 58} C{cx + 32} {cy - 70} {cx + 52} {cy - 54} {cx + 46} {cy - 34} '
+          f'L{cx + 64} {cy - 12} L{cx + 56} {cy} L{cx + 30} {cy - 14} L{cx - 58} {cy + 4} L{cx - 60} {cy - 10} '
+          f'L{cx + 8} {cy - 26}Z" class="f-b1"/>')
+    b += _f84_ell(cx - 54, cy - 38, 9, 11)                                                           # SVC
+    b += _f84_ell(cx - 16, cy + 22, 9, 6, 'f-lumen') + _f84_ell(cx + 22, cy + 22, 9, 6, 'f-lumen')      # main bronchi
+    ax, ay, dx, dy = cx - 14, cy - 50, cx + 42, cy + 54
+    b += _f84_circ(ax, ay, 24) + _f84_circ(dx, dy, 18)
+    if asc_flap:
+        b += _f84_seg(ax, ay, 24, 230, 75, 7)
+    if desc_flap:
+        b += _f84_seg(dx, dy, 18, 200, 20, 4)
+    return b, (ax, ay, dx, dy)
+
+
+# ------------------------------------------------------------ 1 type A against type B on one slice
+
+def f84_axial_ab():
+    b = T(12, 20, 'One axial slice at the pulmonary artery: is there a flap in the ascending aorta?', 'f-h', 'start')
+    for cx, a, title in ((180, True, 'Type A: flap in the ascending aorta'), (540, False, 'Type B: ascending aorta clean')):
+        cy = 178
+        b += T(cx, 44, title, 'f-h')
+        c, (ax, ay, dx, dy) = _f84_chest(cx, cy, a, True)
+        b += c
+        b += T(cx - 160, cy - 104, 'R', 'f-n') + T(cx + 160, cy - 104, 'L', 'f-n')
+        # labels sit in the lungs
+        b += T(cx - 112, cy - 40, ['Ascending', 'aorta'], 'f-s') + _f84_lead(cx - 84, cy - 44, ax - 17, ay - 17)
+        b += T(cx - 112, cy + 10, 'SVC', 'f-s') + _f84_lead(cx - 100, cy + 2, cx - 62, cy - 32)
+        b += T(cx + 112, cy - 46, ['Pulmonary', 'artery'], 'f-s') + _f84_lead(cx + 82, cy - 46, cx + 46, cy - 44)
+        b += T(cx + 114, cy + 24, ['Descending', 'aorta'], 'f-s') + _f84_lead(cx + 92, cy + 46, dx + 19, dy)
+        b += T(cx, cy + 82, 'Spine', 'f-s') + T(cx, cy - 122, 'Sternum', 'f-s')
+        if a:
+            b += T(cx - 112, cy + 46, 'Flap', 'f-n') + _f84_lead(cx - 96, cy + 36, ax - 6, ay + 4)
+        b += T(cx + 112, cy + 74, 'Flap', 'f-n') + _f84_lead(cx + 96, cy + 68, dx + 4, dy + 2)
+    b += box(10, 306, 340, 74, ['Flap crosses the ascending aorta: two channels.', 'If it continues round the arch the descending', 'aorta is double-barrelled too (DeBakey I);', 'DeBakey II stops in the ascending aorta'], 'warn', 'f-s')
+    b += box(370, 306, 340, 74, ['Flap only in the descending aorta.', 'Follow the flap upwards slice by slice: if it stops', 'before the ascending aorta this is type B, even', 'when the arch is involved (non-A non-B)'], 'b1', 'f-s')
+    b += T(12, 400, ['Viewed from the feet: the patient’s right is on the left. Shaded lumen = brighter (true) channel; pale = false channel.',
+                     'Schematic drawn for these notes; not a real scan.'], 'f-s', 'start')
+    return svg(428, b)
+
+
+# ------------------------------------------------------------ 2 true against false lumen
+
+def f84_true_false():
+    b = T(12, 20, 'Which channel is the false lumen? Signs on one axial cut', 'f-h', 'start')
+    cx, cy, r = 190, 200, 112
+    b += _f84_circ(cx, cy, r, 'f-b1')
+    # false lumen = large part of the circle (arc from 235 deg anticlockwise round to 110 deg)
+    b += _f84_seg(cx, cy, r, 235, 110, 30, 'f-b0')
+    p0, p1 = _f84_pt(cx, cy, r, 110), _f84_pt(cx, cy, r, 235)
+    q = ((p0[0] + p1[0]) / 2 - 30 * cos(radians(352.5)), (p0[1] + p1[1]) / 2 + 30 * sin(radians(352.5)))
+    # thrombus against the outer wall of the false lumen
+    x1, y1 = _f84_pt(cx, cy, r - 1, 325)
+    x2, y2 = _f84_pt(cx, cy, r - 1, 25)
+    b += f'<path d="M{x1:.1f} {y1:.1f} A{r - 1} {r - 1} 0 0 0 {x2:.1f} {y2:.1f} Q{cx + r - 40} {cy + 4} {x1:.1f} {y1:.1f}Z" class="f-warn"/>'
+    # cobweb strands: thin threads from the flap to the outer wall near the lower angle
+    for t, wa in ((0.80, 262), (0.66, 284)):
+        fx, fy = _f84_qpt(p0, q, p1, t)
+        wx, wy = _f84_pt(cx, cy, r, wa)
+        b += f'<path d="M{fx:.1f} {fy:.1f} L{wx:.1f} {wy:.1f}" class="f-l" style="stroke-width:1"/>'
+    # calcification on the outer wall of the true lumen and on the true-lumen face of the flap
+    b += _f84_arc(cx, cy, r, 150, 170, 'f-l', 6) + _f84_arc(cx, cy, r, 186, 208, 'f-l', 6)
+    c0, c1, c2 = _f84_qpt(p0, q, p1, 0.36), _f84_qpt(p0, q, p1, 0.46), _f84_qpt(p0, q, p1, 0.56)
+    b += f'<path d="M{c0[0] - 4:.1f} {c0[1]:.1f} Q{c1[0] - 5:.1f} {c1[1]:.1f} {c2[0] - 4:.1f} {c2[1]:.1f}" class="f-l" style="stroke-width:6"/>'
+    # beak markers
+    for a_ in (110, 235):
+        bx, by = _f84_pt(cx, cy, r - 13, a_ - 10 if a_ == 110 else a_ + 10)
+        b += f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="15" class="f-cut" style="stroke-dasharray:3 3"/>'
+    b += T(cx + 34, cy - 30, 'False lumen', 'f-n')
+    b += T(30, cy + 62, ['True', 'lumen'], 'f-n') + _f84_lead(48, cy + 62, cx - 88, cy + 30)
+    # callouts
+    b += T(186, 62, 'Beak sign', 'f-h', 'start') + _f84_lead(196, 68, cx - 22, cy - r + 16)
+    b += T(14, 356, 'Beak sign', 'f-h', 'start') + _f84_lead(78, 348, cx - 56, cy + 86)
+    b += T(206, 372, 'Cobweb strands', 'f-h', 'start') + _f84_lead(236, 358, cx - 16, cy + 92)
+    b += T(10, 100, ['Calcium on', 'the outer', 'wall'], 'f-s', 'start') + _f84_lead(50, 142, cx - r + 4, cy - 34)
+    b += T(296, 330, 'Thrombus', 'f-s', 'start') + _f84_lead(316, 318, cx + r - 12, cy + 30)
+    b += _f84_lead(c1[0] - 2, c1[1], cx - 26, cy + 14) + T(cx - 22, cy + 20, ['Flap calcium faces', 'the true lumen'], 'f-s', 'start')
+    rows = [('Beak sign', ['Acute angle where the flap meets the outer wall.', 'False lumen only; the most useful sign'], 'warn'),
+            ('Larger channel', ['Usually the false lumen; the true lumen is', 'squeezed to a crescent'], 'warn'),
+            ('Cobweb sign', ['Strands of media crossing the channel. Found only in the', 'false lumen; rated less reliable than the beak'], 'b1'),
+            ('Outer wall calcium', ['Marks the true lumen in acute dissection; can line the', 'false lumen in chronic dissection'], 'ok'),
+            ('Flap calcium', ['Lies on the true-lumen face of the flap'], 'ok'),
+            ('Thrombus', ['Much commoner in the false lumen (46% against 6%)'], 'b1'),
+            ('Enhancement', ['True lumen fills earlier and brighter in the arterial phase'], 'ok'),
+            ('Arch wrap', ['Where one channel wraps round the other in the arch,', 'the inner one is the true lumen'], 'ok'),
+            ('Flap curve', ['Weak sign: acute flaps curve either way; chronic are flat'], 'b0')]
+    y = 34
+    for head_, txt, cls in rows:
+        h = 26 + 15 * len(txt)
+        b += f'<rect x="372" y="{y}" width="338" height="{h}" rx="7" class="f-{cls}"/>'
+        b += T(382, y + 18, head_, 'f-n', 'start')
+        for i, t in enumerate(txt):
+            b += T(382, y + 35 + 15 * i, t, 'f-s', 'start')
+        y += h + 5
+    b += T(12, y - 6, 'Then trace the true lumen back to undissected aorta.', 'f-s', 'start')
+    return svg(y + 6, b)
+
+
+# ------------------------------------------------------------ 3 real flap against pulsation artefact
+
+def f84_flap_vs_motion():
+    b = T(12, 20, 'Real flap or pulsation artefact? The aortic root on an ungated and a gated scan', 'f-h', 'start')
+    cy, r = 146, 62
+    cols = [(125, 'Real flap'), (360, 'Ungated: pulsation artefact'), (595, 'Same level, ECG-gated')]
+    for cx, lab in cols:
+        b += T(cx, 46, lab, 'f-h')
+        b += T(cx, 62, 'anterior', 'f-s') + T(cx - r - 26, cy + 4, 'R', 'f-n') + T(cx + r + 26, cy + 4, 'L', 'f-n')
+    # 1 real flap
+    cx = 125
+    b += _f84_circ(cx, cy, r) + _f84_seg(cx, cy, r, 215, 40, 14)
+    b += T(cx - 22, cy - 18, 'True', 'f-s') + T(cx + 18, cy + 30, 'False', 'f-s')
+    # 2 artefact: a ghost outline shifted along the left-anterior to right-posterior axis
+    cx = 360
+    b += _f84_circ(cx, cy, r)
+    b += f'<circle cx="{cx + 7}" cy="{cy - 7}" r="{r}" class="f-dash"/>'
+    b += f'<circle cx="{cx - 7}" cy="{cy + 7}" r="{r}" class="f-dash"/>'
+    b += _f84_arc(cx, cy, r - 9, 15, 75, 'f-cut', 3) + _f84_arc(cx, cy, r - 9, 195, 255, 'f-cut', 3)
+    b += _f84_lead(cx + 60, cy - 66, cx + 40, cy - 40) + T(cx + 62, cy - 70, 'left anterior', 'f-s', 'start')
+    b += _f84_lead(cx - 60, cy + 70, cx - 40, cy + 40) + T(cx - 62, cy + 82, 'right posterior', 'f-s', 'end')
+    # 3 gated
+    cx = 595
+    b += _f84_circ(cx, cy, r)
+    b += T(cx, cy + 5, 'one sharp wall', 'f-s')
+    y = 244
+    b += box(10, y, 230, 122, ['Line right across the lumen,', 'dividing it into two channels.', 'Followed from slice to slice as', 'one continuous sheet, in the', 'same place each time.', 'Look for a beak at each end'], 'warn', 'f-s')
+    b += box(250, y, 220, 122, ['Curved double contour at the wall,', 'left anterior and right posterior.', 'Jumps position between slices.', 'Root and proximal ascending aorta.', 'Reported in 57 to 93% of ungated', 'scans in some series'], 'b1', 'f-s')
+    b += box(480, y, 230, 122, ['Gating (or a very fast scan) freezes', 'the root: the artefact goes, a real', 'flap stays. Also shows the coronary', 'ostia and the valve.', 'If still unsure and unstable: TOE'], 'ok', 'f-s')
+    b += T(12, y + 142, 'Dashed circles: the root at other moments of the beat, blurred onto one ungated slice. Schematic, not a real scan.', 'f-s', 'start')
+    return svg(y + 154, b)
+
+
+# ------------------------------------------------------------ 4 non-contrast signs
+
+def f84_noncontrast():
+    b = T(12, 20, 'The non-contrast phase, then the same slice after contrast', 'f-h', 'start')
+    xs = [158, 316, 474, 632]
+    heads = ['Normal', 'Intramural haematoma', 'Dissection', 'Aneurysm with thrombus']
+    r = 50
+    for row, (cy, lab) in enumerate(((118, ['Non-', 'contrast']), (284, ['Arterial', 'phase']))):
+        b += T(14, cy - 4, lab, 'f-n', 'start')
+        for cx, h in zip(xs, heads):
+            if row == 0:
+                b += T(cx, 44, h, 'f-h')
+            lum = 'f-b0' if row == 0 else 'f-b1'
+            if h == 'Normal':
+                b += _f84_circ(cx, cy, r, lum) + _f84_ring(cx, cy, r)
+                b += _f84_arc(cx, cy, r, 20, 50) + _f84_arc(cx, cy, r, 200, 235)
+            elif h == 'Intramural haematoma':
+                b += _f84_circ(cx, cy, r, 'f-warn')
+                b += _f84_circ(cx - 9, cy - 5, r - 13, lum) + _f84_ring(cx - 9, cy - 5, r - 13)
+                b += _f84_arc(cx - 9, cy - 5, r - 13, 330, 10) + _f84_arc(cx - 9, cy - 5, r - 13, 280, 310)
+            elif h == 'Dissection':
+                b += _f84_circ(cx, cy, r, lum)
+                if row == 1:
+                    b += _f84_seg(cx, cy, r, 250, 70, 8, 'f-b0')
+                else:
+                    x1, y1 = _f84_pt(cx, cy, r, 70)
+                    x2, y2 = _f84_pt(cx, cy, r, 250)
+                    b += f'<path d="M{x2:.1f} {y2:.1f} Q{cx - 8} {cy + 3} {x1:.1f} {y1:.1f}" class="f-dash"/>' + _f84_ring(cx, cy, r)
+                b += f'<path d="M{cx + 1} {cy - 22} Q{cx - 4} {cy - 8} {cx - 4} {cy + 6}" class="f-l" style="stroke-width:5"/>'
+            else:
+                b += _f84_circ(cx, cy, r, 'f-b0') + _f84_ring(cx, cy, r)
+                b += _f84_ell(cx - 10, cy - 4, 28, 33, lum) + _f84_ell(cx - 10, cy - 4, 28, 33, 'f-l')
+                b += _f84_arc(cx, cy, r, 320, 350) + _f84_arc(cx, cy, r, 20, 45) + _f84_arc(cx, cy, r, 250, 280)
+    caps1 = [['Calcium stays', 'at the wall'], ['Bright crescent in', 'the wall, over 45 HU;', 'calcium pushed inwards'],
+             ['Calcium away from', 'the wall, on the flap', '(flap itself not seen)'], ['Calcium outside', 'the thrombus']]
+    caps2 = [['Round lumen,', 'thin wall'], ['Crescent does not', 'enhance; smooth', 'lumen, no flap'],
+             ['Flap and two', 'enhancing channels'], ['Irregular surface;', 'does not spiral']]
+    for cx, c1_, c2_ in zip(xs, caps1, caps2):
+        b += T(cx, 190, c1_, 'f-s') + T(cx, 356, c2_, 'f-s')
+    b += box(10, 412, 700, 46, ['Why the phase is done first: once contrast is in, a bright crescent of haematoma cannot be told from', 'low-density wall thickening or thrombus. High-density pericardial, pleural or mediastinal fluid on this phase = blood.'], 'b0', 'f-s')
+    b += T(12, 478, 'Thick dark arcs = calcification. Amber = haematoma. Schematic, not a real scan.', 'f-s', 'start')
+    return svg(490, b)
+
+
+# ------------------------------------------------------------ 5 other mimics
+
+def _f84_tile(x, y, w, h, head):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" class="f-b0"/>' + T(x + 10, y + 20, head, 'f-n', 'start')
+
+
+def f84_mimics():
+    b = T(12, 20, 'Other things that look like a flap or a second channel', 'f-h', 'start')
+    w, h = 226, 226
+    xs = [10, 247, 484]
+    # 1 streak artefact
+    x, y = xs[0], 32
+    b += _f84_tile(x, y, w, h, 'Streak artefact')
+    cx, cy = x + 126, y + 86
+    b += _f84_circ(cx, cy, 34)
+    b += _f84_ell(cx - 62, cy + 6, 10, 12, 'f-b1') + T(cx - 62, cy + 36, 'SVC', 'f-s')
+    for dy in (-34, -14, 6, 26):
+        b += line(cx - 54, cy + 5, cx + 62, cy + dy, 'f-l')
+    b += T(x + 10, y + 148, ['Straight lines fanning out from dense', 'contrast in the SVC or a metal lead.', 'They change from slice to slice.', 'Inject the right arm'], 'f-s', 'start')
+    # 2 left brachiocephalic vein
+    x = xs[1]
+    b += _f84_tile(x, y, w, h, 'Left brachiocephalic vein')
+    cx, cy = x + 113, y + 92
+    b += f'<rect x="{cx - 46}" y="{cy - 12}" width="92" height="34" rx="17" class="f-b1" transform="rotate(-28 {cx} {cy})"/>'
+    b += f'<path d="M{cx - 66} {cy - 14} C{cx - 30} {cy - 42} {cx + 20} {cy - 44} {cx + 70} {cy - 52}" class="f-l" style="stroke-width:9;opacity:.45"/>'
+    b += T(cx + 44, cy + 30, 'Arch', 'f-s') + T(cx + 52, cy - 58, 'Vein', 'f-s')
+    b += T(x + 10, y + 148, ['Lies against the arch and branches', 'and can pass for a second channel.', 'Dense contrast in it (left arm', 'injection) throws streaks over the arch'], 'f-s', 'start')
+    # 3 pericardial recess
+    x = xs[2]
+    b += _f84_tile(x, y, w, h, 'Superior pericardial recess')
+    cx, cy = x + 113, y + 84
+    b += _f84_arc(cx, cy, 43, 200, 320, 'f-vessel', 10)
+    b += _f84_circ(cx, cy, 34)
+    b += T(cx, cy + 4, 'Asc', 'f-s')
+    b += T(x + 10, y + 148, ['Crescent of fluid by the ascending', 'aorta near the root. It is outside the', 'wall. Bloody fluid here can pass for', 'intramural haematoma'], 'f-s', 'start')
+    # 4 atelectasis / pleural fluid
+    x, y = xs[0], 32 + h + 10
+    b += _f84_tile(x, y, w, h, 'Atelectasis or pleural fluid')
+    cx, cy = x + 100, y + 86
+    b += f'<path d="M{cx + 22} {cy - 44} C{cx + 86} {cy - 30} {cx + 86} {cy + 30} {cx + 20} {cy + 44} C{cx + 44} {cy + 16} {cx + 44} {cy - 16} {cx + 22} {cy - 44}Z" class="f-warn"/>'
+    b += _f84_circ(cx, cy, 30)
+    b += T(cx, cy + 4, 'Desc', 'f-s')
+    b += T(x + 10, y + 148, ['Collapsed lung or fluid against the', 'descending aorta looks like a second', 'channel. It is outside the wall and', 'runs on into the lung or pleura'], 'f-s', 'start')
+    # 5 root: sinuses and cusps
+    x = xs[1]
+    b += _f84_tile(x, y, w, h, 'Normal root')
+    cx, cy = x + 113, y + 86
+    for a in (90, 210, 330):
+        px, py = _f84_pt(cx, cy, 17, a)
+        b += _f84_circ(px, py, 22)
+    for a in (30, 150, 270):
+        px, py = _f84_pt(cx, cy, 30, a)
+        b += line(cx, cy, round(px, 1), round(py, 1))
+    b += T(x + 10, y + 148, ['Sinuses and valve cusps cut obliquely', 'give lines across the root, at the', 'level of the coronary origins. They', 'do not continue above the root'], 'f-s', 'start')
+    # 6 wall variants
+    x = xs[2]
+    b += _f84_tile(x, y, w, h, 'Wall and nearby vessels')
+    cx, cy = x + 113, y + 84
+    b += _f84_circ(cx, cy, 30)
+    b += _f84_ell(cx - 26, cy - 24, 13, 10) + _f84_circ(cx + 44, cy - 2, 5)
+    b += T(cx - 60, cy - 36, 'bump', 'f-s') + T(cx + 66, cy + 16, 'vein', 'f-s')
+    b += T(x + 10, y + 148, ['Ductus diverticulum: smooth bump at', 'the isthmus. Left superior intercostal', 'vein beside the arch. Arch branch', 'origins, thymus, aneurysm thrombus'], 'f-s', 'start')
+    return svg(32 + 2 * h + 22, b)
+
+
+# ------------------------------------------------------------ 6 checklist, top to bottom
+
+def _f84_num(x, y, n):
+    return f'<circle cx="{x}" cy="{y}" r="11" class="f-b1"/>' + T(x, y + 5, str(n), 'f-n')
+
+
+def f84_checklist():
+    b = T(12, 20, 'Reading the scan from top to bottom before theatre', 'f-h', 'start')
+    # aorta, front view: root lower left, arch, descending on the right of the picture
+    b += '<path d="M118 248 C104 200 108 120 150 100 C196 80 236 110 236 170 L236 470" class="f-vessel" style="stroke-width:26"/>'
+    b += '<path d="M236 470 L204 560 M236 470 L268 560" class="f-vessel" style="stroke-width:15"/>'
+    for d in ('M142 100 L128 52', 'M172 90 L172 46', 'M204 96 L222 52'):
+        b += f'<path d="{d}" class="f-vessel" style="stroke-width:11"/>'
+    b += '<path d="M128 52 L86 58" class="f-vessel" style="stroke-width:8"/>'                     # right subclavian / axillary
+    for d in ('M236 396 L196 388', 'M236 418 L196 412', 'M236 442 L190 448', 'M236 442 L282 448'):
+        b += f'<path d="{d}" class="f-vessel" style="stroke-width:8"/>'
+    # heart and pericardium
+    b += '<path d="M84 262 C70 300 96 348 140 352 C176 352 190 318 176 284 C166 262 140 250 120 250 C104 250 92 252 84 262Z" class="f-b0"/>'
+    b += '<path d="M84 262 C70 300 96 348 140 352 C176 352 190 318 176 284 C166 262 140 250 120 250 C104 250 92 252 84 262Z" class="f-l"/>'
+    b += '<path d="M72 252 C50 306 90 366 142 366 C192 366 206 314 188 274" class="f-dash"/>'
+    b += '<path d="M104 262 L88 280 M134 262 L152 280" class="f-l" style="stroke-width:3"/>'       # coronaries
+    b += line(20, 372, 300, 372, 'f-dash') + T(22, 388, 'Diaphragm', 'f-s', 'start')
+    # flap drawn as a dark line inside the vessel
+    b += '<path d="M112 240 C100 200 104 126 150 106 C192 88 230 114 230 170 L230 466 L262 556" class="f-l" style="stroke-width:2.6"/>'
+    marks = [(1, 172, 40), (2, 172, 88), (3, 98, 170), (4, 122, 262), (5, 60, 318), (6, 262, 250), (7, 296, 418), (8, 286, 536), (9, 70, 44)]
+    for n, x, y in marks:
+        b += _f84_num(x, y, n)
+    items = [('1 Arch vessels', ['Flap into innominate, carotids, subclavian? Which lumen', 'feeds each? Aberrant subclavian, vertebral origin']),
+             ('2 Arch', ['Entry tear here? Diameter. Inner channel is the true lumen']),
+             ('3 Ascending aorta', ['Flap: yes = type A. Entry tear (often right lateral wall),', 'largest diameter']),
+             ('4 Root, valve, coronaries', ['How far the flap is from the valve; sinuses; each coronary', 'ostium: from which lumen, flap into the artery?']),
+             ('5 Pericardium, mediastinum, pleura', ['Dense fluid = blood. Squashed right ventricle = tamponade.', 'Mediastinal haematoma, left haemothorax = rupture']),
+             ('6 Descending aorta', ['How far the flap runs; true lumen size (slit = collapse);', 're-entry tears']),
+             ('7 Coeliac, SMA, renals', ['Each one: true or false lumen, flap inside it, enhancing?', 'Kidneys equal? Bowel wall and liver enhancing?']),
+             ('8 Iliacs and femorals', ['Where the flap ends; which femoral is fed by the true lumen;', 'diameter, patency and tortuosity for cannulation']),
+             ('9 Right axillary and subclavian', ['Dissected? Patent and big enough for the arterial cannula'])]
+    y = 34
+    for head, txt in items:
+        h = 24 + 15 * len(txt)
+        b += f'<rect x="350" y="{y}" width="360" height="{h}" rx="7" class="f-b0"/>'
+        b += T(360, y + 17, head, 'f-n', 'start')
+        for i, t in enumerate(txt):
+            b += T(360, y + 33 + 15 * i, t, 'f-s', 'start')
+        y += h + 5
+    b += T(12, 590, 'Dark line: the flap. Dashed outline: pericardium. Schematic of the order of reading, not anatomy to scale.', 'f-s', 'start')
+    return svg(max(y + 8, 604), b)
+
+
+# ------------------------------------------------------------ 7 branch obstruction on axial CT
+
+def _f84_branch(cx, cy, r, cls='f-b1'):
+    """Aortic cut with one branch leaving anteriorly (towards the top of the picture)."""
+    return (f'<rect x="{cx - 9}" y="{cy - r - 50}" width="18" height="58" rx="3" class="{cls}"/>'
+            f'<path d="M{cx - 9} {cy - r + 4} L{cx - 9} {cy - r - 50} L{cx + 9} {cy - r - 50} L{cx + 9} {cy - r + 4}" class="f-l"/>'
+            + _f84_circ(cx, cy, r, 'f-b0'))
+
+
+def f84_branch_ct():
+    b = T(12, 20, 'Branch obstruction as it looks on an axial cut (branch leaving the front of the aorta)', 'f-h', 'start')
+    cy, r = 158, 52
+    heads = [(125, 'Dynamic'), (360, 'Static'), (595, 'Fed by the false lumen')]
+    for cx, h in heads:
+        b += T(cx, 46, h, 'f-h')
+    # dynamic: true lumen squashed to an anterior sliver, flap draped over the ostium
+    cx = 125
+    b += _f84_branch(cx, cy, r, 'f-b0')
+    b += _f84_seg(cx, cy, r, 40, 140, 26, 'f-b1')
+    b += T(cx, cy + 18, 'False lumen', 'f-s') + _f84_lead(cx + 56, cy - 62, cx + 20, cy - 42) + T(cx + 58, cy - 72, ['true lumen', 'a slit'], 'f-s', 'start')
+    b += _f84_lead(cx - 48, cy - 84, cx - 10, cy - 78) + T(cx - 50, cy - 80, 'faint', 'f-s', 'end')
+    # static: flap runs into the branch, thrombosed false channel narrows it
+    cx = 360
+    b += _f84_branch(cx, cy, r, 'f-b1')
+    b += _f84_seg(cx, cy, r, 285, 95, 6, 'f-b1')
+    b += f'<rect x="{cx - 9}" y="{cy - r - 50}" width="9" height="56" class="f-warn"/>'
+    b += line(cx, cy - r - 50, cx, cy - r + 8).replace('class="f-l"', 'class="f-l" style="stroke-width:2.6"')
+    b += T(cx + 22, cy + 6, 'True', 'f-s') + T(cx - 26, cy + 6, 'False', 'f-s')
+    b += _f84_lead(cx + 40, cy - 84, cx - 4, cy - 80) + T(cx + 42, cy - 86, ['flap or clot', 'in the branch'], 'f-s', 'start')
+    # false-lumen supply
+    cx = 595
+    b += _f84_branch(cx, cy, r, 'f-b0')
+    b += _f84_seg(cx, cy, r, 200, 340, 10, 'f-b1')
+    b += T(cx, cy - 14, 'False lumen', 'f-s') + T(cx, cy + 40, 'True', 'f-s')
+    b += _f84_lead(cx + 54, cy - 84, cx + 10, cy - 80) + T(cx + 56, cy - 80, ['paler,', 'fills late'], 'f-s', 'start')
+    y = 228
+    b += box(10, y, 230, 106, ['Branch itself is normal: no flap in it.', 'The flap lies across its mouth like', 'a curtain and the true lumen above', 'is collapsed. Easy to miss: a single', 'scan is one moment of the beat'], 'warn', 'f-s')
+    b += box(250, y, 220, 106, ['The dissection enters the branch.', 'Two channels or clot inside it,', 'narrowing or blocking the true', 'channel. Look on thin slices and', 'reformats along the branch'], 'warn', 'f-s')
+    b += box(480, y, 230, 106, ['Branch arises from the false', 'lumen. Open, but it enhances', 'with the false lumen, so later', 'and paler. State the lumen of', 'origin for every branch'], 'b1', 'f-s')
+    b += T(12, y + 126, ['Then look at the organ: a kidney that enhances less than the other, or an infarct. The portal venous phase is there',
+                         'to show the gut and solid organs. Shaded = brighter channel. Schematic, not a real scan.'], 'f-s', 'start')
+    return svg(y + 154, b)
+
+
+# ------------------------------------------------------------ 8 haemopericardium and tamponade
+
+def f84_tamponade():
+    b = T(12, 20, 'Blood in the pericardium, and the signs that it is compressing the heart', 'f-h', 'start')
+    cx, cy = 190, 190
+    b += _f84_ell(cx, cy, 170, 124, 'f-b0')
+    b += _f84_ell(cx - 122, cy + 16, 38, 74, 'f-lumen') + _f84_ell(cx + 128, cy + 26, 32, 66, 'f-lumen')
+    b += f'<rect x="{cx - 24}" y="{cy - 118}" width="48" height="11" rx="4" class="f-b1"/>'
+    b += _f84_circ(cx, cy + 86, 20) + _f84_circ(cx + 40, cy + 62, 15)
+    # pericardial sac full of blood
+    b += (f'<path d="M{cx - 78} {cy - 20} C{cx - 70} {cy - 96} {cx + 60} {cy - 104} {cx + 88} {cy - 30} '
+          f'C{cx + 104} {cy + 24} {cx + 60} {cy + 50} {cx + 6} {cy + 44} C{cx - 50} {cy + 40} {cx - 84} {cy + 20} {cx - 78} {cy - 20}Z" class="f-warn"/>')
+    # heart: right ventricle flattened in front, septum bowed to the left
+    b += (f'<path d="M{cx - 56} {cy - 12} C{cx - 40} {cy - 50} {cx + 20} {cy - 62} {cx + 60} {cy - 40} '
+          f'C{cx + 84} {cy - 10} {cx + 60} {cy + 26} {cx + 10} {cy + 24} C{cx - 30} {cy + 24} {cx - 62} {cy + 14} {cx - 56} {cy - 12}Z" class="f-b1"/>')
+    b += f'<path d="M{cx - 44} {cy - 28} C{cx - 10} {cy - 22} {cx + 20} {cy - 34} {cx + 56} {cy - 42}" class="f-l" style="stroke-width:2.6"/>'
+    b += f'<path d="M{cx - 30} {cy + 20} C{cx - 18} {cy} {cx - 20} {cy - 14} {cx - 14} {cy - 26}" class="f-l"/>'
+    b += T(cx - 6, cy - 40, 'RV', 'f-s') + T(cx + 28, cy, 'LV', 'f-s') + T(cx - 40, cy + 4, 'RA', 'f-s')
+    b += T(cx - 160, cy + 106, 'R', 'f-n') + T(cx + 160, cy + 106, 'L', 'f-n')
+    b += _f84_lead(cx - 118, cy - 70, cx - 50, cy - 62) + T(cx - 122, cy - 78, ['Dense', 'fluid'], 'f-s')
+    b += _f84_lead(cx + 96, cy - 96, cx + 14, cy - 50) + T(cx + 100, cy - 98, 'Flat RV wall', 'f-s', 'start')
+    # liver-level inset
+    ix, iy = 190, 386
+    b += T(14, iy - 40, 'Upper abdomen', 'f-n', 'start')
+    b += T(132, iy - 40, 'IVC full and round; contrast refluxing into it', 'f-s', 'start')
+    b += _f84_ell(ix, iy + 22, 150, 50, 'f-b0')
+    b += _f84_circ(ix - 30, iy + 16, 20) + T(ix - 30, iy + 21, 'IVC', 'f-s')
+    b += _f84_circ(ix + 30, iy + 34, 11) + _f84_circ(ix + 8, iy + 50, 5)
+    b += T(ix + 58, iy + 38, 'Ao', 'f-s') + _f84_lead(ix + 8, iy + 50, ix - 40, iy + 58) + T(ix - 44, iy + 62, 'azygos', 'f-s', 'end')
+    rows = [('Haemopericardium', ['High-density pericardial fluid, best seen on the', 'non-contrast phase. In type A it indicates', 'rupture into the pericardium'], 'warn'),
+            ('Chambers compressed', ['Right ventricular free wall pushed in or flat;', 'small, deformed chambers'], 'warn'),
+            ('Septum', ['Interventricular septum bowed or angled'], 'b1'),
+            ('Veins', ['SVC and IVC distended'], 'b1'),
+            ('Contrast reflux', ['Contrast runs back into the IVC and azygos vein'], 'b1'),
+            ('Elsewhere', ['Mediastinal haematoma or dense pleural fluid', '(usually left) also mean rupture'], 'warn'),
+            ('Remember', ['Tamponade is a clinical diagnosis: the scan', 'supports it, the patient proves it'], 'b0')]
+    y = 34
+    for head, txt, cls in rows:
+        h = 26 + 15 * len(txt)
+        b += f'<rect x="392" y="{y}" width="318" height="{h}" rx="7" class="f-{cls}"/>'
+        b += T(402, y + 18, head, 'f-n', 'start')
+        for i, t in enumerate(txt):
+            b += T(402, y + 35 + 15 * i, t, 'f-s', 'start')
+        y += h + 5
+    b += T(12, 474, 'Amber = blood. Schematic, not a real scan.', 'f-s', 'start')
+    return svg(max(y + 6, 486), b)
+
+
+# ------------------------------------------------------------ 9 decision strip
+
+def f84_decision_strip():
+    b = T(12, 20, 'Name the lesion by where the flap or haematoma lies', 'f-h', 'start')
+    cols = [(['Type A'], 'warn'), (['Non-A non-B'], 'b1'), (['Type B'], 'b1'), (['Intramural', 'haematoma'], 'b1'), (['Penetrating', 'ulcer'], 'b1')]
+    cw = 130
+    for r_, lab in enumerate(('Ascending', 'Arch', 'Descending')):
+        b += T(12, 100 + r_ * 84, lab, 'f-s', 'start')
+    for i, (name, cls) in enumerate(cols):
+        cx = 132 + i * cw
+        b += T(cx, 54 - 17 * (len(name) - 1), name, 'f-h')
+        ya, yb, yd = 96, 180, 264
+        # ascending
+        b += _f84_circ(cx, ya, 28)
+        # arch (cut along its length)
+        b += f'<rect x="{cx - 44}" y="{yb - 20}" width="88" height="40" rx="20" class="f-b1"/>'
+        # descending
+        b += _f84_circ(cx, yd, 22)
+        if i == 0:
+            b += _f84_seg(cx, ya, 28, 240, 50, 6)
+            b += f'<path d="M{cx - 40} {yb + 6} Q{cx} {yb - 14} {cx + 40} {yb + 6}" class="f-l" style="stroke-width:2.6"/>'
+            b += _f84_seg(cx, yd, 22, 200, 20, 4)
+        elif i == 1:
+            b += f'<path d="M{cx - 40} {yb + 6} Q{cx} {yb - 14} {cx + 40} {yb + 6}" class="f-l" style="stroke-width:2.6"/>'
+            b += _f84_seg(cx, yd, 22, 200, 20, 4)
+        elif i == 2:
+            b += _f84_seg(cx, yd, 22, 200, 20, 4)
+        elif i == 3:
+            b += _f84_circ(cx, ya, 28, 'f-warn') + _f84_circ(cx - 5, ya - 3, 20)
+        else:
+            b += _f84_ell(cx + 20, yd, 13, 16, 'f-warn') + _f84_circ(cx + 21, yd, 7) + _f84_circ(cx, yd, 22)
+            b += _f84_arc(cx, yd, 22, 40, 80, 'f-l', 5) + _f84_arc(cx, yd, 22, 285, 325, 'f-l', 5)
+    txt = [['Flap in the', 'ascending aorta,', 'whatever else', 'is involved'],
+           ['Flap in the arch,', 'ascending clean:', 'arch entry or', 'retrograde from', 'the descending'],
+           ['Flap only beyond', 'the arch;', 'ascending and', 'arch clean'],
+           ['Bright crescent,', 'no flap, no flow.', 'Type A or B by', 'the same rule', '(drawn: type A)'],
+           ['Crater through', 'plaque, often with', 'haematoma. Mostly', 'in the descending', '(over 90%)']]
+    for i, (t, (name, cls)) in enumerate(zip(txt, cols)):
+        b += box(70 + i * cw, 300, 124, 96, t, cls, 'f-s')
+    b += T(12, 420, ['The rule is the ascending aorta, not the entry tear: a tear in the descending aorta with a flap running back into the',
+                     'ascending aorta is type A. Subtle variant: a limited tear gives only an eccentric bulge of the wall, with no flap.'], 'f-s', 'start')
+    return svg(448, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 

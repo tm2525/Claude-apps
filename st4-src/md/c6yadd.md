@@ -196,3 +196,191 @@ The text advises keeping these women in hospital for about a week after delivery
 | Valve surgery in pregnancy only when the mother's life is at risk and other options have failed (valve table) | IIa C |
 
 Figures quoted in the text: maternal mortality 7.3% for cardiac surgery in pregnancy; foetal mortality 26.5% overall and 10.3% when surgery is in the third trimester. Bypass carries a foetal loss of at least 20% (valve section).
+
+## Reading the CT in acute type A dissection, part 1: the protocol and what each phase is for
+
+Added 11 December 2026. Sources and how each was read (short names are used in all four parts):
+
+- **Abbas**: Abbas A, Brown IW, Peebles CR, Harden SP, Shambrook JS. The role of multidetector-row CT in the diagnosis, classification and management of acute aortic syndrome. Br J Radiol 2014;87:20140354. PMC4170868. Full text.
+- **Valente**: Valente T, Rossi G, Lassandro F, et al. MDCT evaluation of acute aortic syndrome. Br J Radiol 2016;89:20150825. PMC4985458. Full text.
+- **BSCI**: Vardhanabhuti V, Nicol E, Morgan-Hughes G, et al. Recommendations for accurate CT diagnosis of suspected acute aortic syndrome, for the British Society of Cardiovascular Imaging and British Society of Cardiovascular CT. Br J Radiol 2016;89:20150705. PMC4985448. Full text; acquisition sections only.
+- **Hallinan**: Hallinan JTPD, Anil G. Multi-detector computed tomography in the diagnosis and management of acute aortic syndromes. World J Radiol 2014;6:355–365. PMC4072820. Full text.
+- **Singh**: Singh N, Goel P, Singh Y. Pictorial essay: CT findings in acute aortic syndromes. SA J Radiol 2018;22:1309. PMC6837812. Full text.
+- **Ueda**: Ueda T, Chin A, Petrovitch I, Fleischmann D. A pictorial review of acute aortic syndrome. Insights Imaging 2012;3:561–571. PMC3505562. Full text.
+- **de Monyé**: de Monyé W, Murphy M, Hodgson R, et al. Acute aortic syndromes: pathology and imaging. Imaging 2004;16:230–239. Full text; its Table 3 is an image and was not read.
+- **Dreisbach**: Dreisbach JG, Rodrigues JCL, Roditi G. UK study of emergency CT reports in acute aortic syndrome, 2013 to 2016. PMC9328041. Full text; the journal and title were not shown on the page read.
+- **Kornberger**: Kornberger A, Burck I, El Beyrouti H, et al. Ther Clin Risk Manag 2018;14:2019–2027. PMC6202037. Full text.
+- **Madani**: Madani MH, Turner VL, Hallett RL, et al. Limited aortic intimal tears. Radiol Cardiothorac Imaging 2022;4:e220155. Full text. **Farias**: Farias LPG, et al. Radiol Cardiothorac Imaging 2021;3:e210239. PMC8686010. Full text (case report).
+- **ACR**: ACR Appropriateness Criteria, Suspected Acute Aortic Syndrome, revised 2021. Read from a PDF copy on a university site; the ACR's own page did not load.
+- **Abstract only**: Batra P, et al. RadioGraphics 2000;20:309–320 (pitfalls). Williams DM, et al. Radiology 1997;203:37–44 (branch compromise). RadioGraphics 2007;27:1595–1610 (tamponade on CT). McMahon MA, Squirrell CA. RadioGraphics 2010;30:445–460 and Castañer E, et al. RadioGraphics 2003;23:S93–S110 (abstract and figure captions).
+- **Not obtained**: LePage MA, Quint LE, Sonnad SS, Deeb GM, Williams DM. AJR 2001;177:207–211, the source of the beak-sign data. Neither full text nor abstract would load; its conclusions are taken from three secondary summaries and its percentages are not given here.
+- **Guidelines**: ESC 2024, EACTS/STS 2024 and ACC/AHA 2022 were not re-read; their points are taken from the full-text summaries already in Cardiac 6 and Cardiac 9.
+
+### The phases
+
+| Phase | What it is for | Source |
+|---|---|---|
+| Non-contrast, arch to diaphragm, low dose | Intramural haematoma (bright crescent); displaced intimal calcium; blood in the pericardium, pleura or mediastinum | BSCI; Abbas; ESC 2024 |
+| Arterial, ECG-gated chest, then on to the femoral arteries | The flap, the two channels, entry tear, root and coronary ostia, branches, access vessels | ESC 2024 (I C, neck to pelvis); Abbas |
+| Later phase (portal venous, or 1 to 2 minutes) | Slow false lumen filling; gut and solid-organ malperfusion; rupture | ESC 2024; Valente; Hallinan |
+
+- Extend the arterial phase to the circle of Willis if selective cerebral perfusion is planned and the cerebral anatomy is unknown (ESC 2024, in Cardiac 9).
+- Target at least 250 HU in the aorta. Inject the right arm: a left-arm injection fills the left brachiocephalic vein with dense contrast and throws streaks over the arch vessels (Abbas; BSCI).
+- Bolus tracking can trigger on the false lumen, so a manual start may be needed (BSCI).
+- No beta-blockade for the scan in the acute setting (BSCI; Abbas adds no nitrates).
+- The ACR rates CT angiography of chest, abdomen and pelvis "usually appropriate". Pooled accuracy in its narrative: sensitivity 100%, specificity 98%. Adding a non-contrast series raised agreement between readers for intramural haematoma from a kappa of 0.65 to 0.92. It found no studies comparing a delayed phase with the arterial phase (ACR).
+- In UK practice the protocol is often incomplete: 51% of scans for suspected acute aortic syndrome had a non-contrast series, and 4 of 13 scans on gating-capable machines were gated (Dreisbach).
+
+### Why gating matters at the root
+
+- The root moves through the beat, so an ungated slice records two positions of the wall. The result is a curved double contour that passes for a flap. Some series report it in 57 to 93% of ungated scans (BSCI).
+- Gating freezes the root. It removes the artefact and shows the coronary ostia and proximal coronaries (Abbas; ACC/AHA 2022).
+- Phase: end-diastole at slower heart rates, end-systole when faster or irregular. The cut-off depends on the scanner: 65 beats a minute at 64 rows, 75 at 128 to 256 rows. High-pitch dual-source scanning may not need ECG synchronisation (BSCI). EACTS/STS 2024 accepts ECG-triggered or fast acquisition.
+- Cost of not gating: in a series of 150 referrals quoted by Kornberger, 10 (6.7%) had a false-positive diagnosis of dissection, 9 of them on ungated scans. In Dreisbach, motion artefact caused 3 of 7 false positives and some wrong type A labels.
+- The notes already say: do not delay for gating if it is not to hand (Cardiac 9).
+
+## Reading the CT in acute type A dissection, part 2: is it a dissection, and is it type A?
+
+Added 11 December 2026. Sources as listed in part 1.
+
+### The diagnosis
+
+- A dissection on CT is a flap of intima and media dividing the aorta into two channels (Abbas; Dreisbach). A displaced flap is seen in about 70% of cases (Singh; Hallinan).
+- Type A means the flap is in the ascending aorta. The entry tear does not decide the type (Cardiac 6, ESC 2024).
+
+!fig f84_axial_ab | One axial slice at the level of the pulmonary artery: type A (flap in the ascending and descending aorta) against type B (descending only). Original schematic drawn for these notes; not a real scan and not copied from any figure.
+
+!fig f84_decision_strip | Naming the lesion by where the flap or haematoma lies: type A, non-A non-B, type B, intramural haematoma and penetrating ulcer. Original schematic drawn for these notes from the definitions in Cardiac 6 (ESC 2024, EACTS/STS 2024), Ueda 2012 and Valente 2016.
+
+Errors found in UK emergency reports (Dreisbach):
+
+- A short flap confined to the root or ascending aorta, missed.
+- An arch dissection with a clean ascending aorta, called type A.
+- Motion artefact in the root, called type A.
+- A partly thrombosed false lumen, missed.
+- Atheroma or aortitis, called intramural haematoma.
+
+### The non-contrast phase first
+
+!fig f84_noncontrast | Non-contrast and arterial phases side by side: normal, intramural haematoma, dissection, and aneurysm with mural thrombus. Original schematic drawn for these notes from the descriptions in Abbas 2014, Singh 2018, Hallinan 2014 and Valente 2016; not a real scan and not copied from any figure.
+
+- **Intramural haematoma**: a crescent of high density in the wall, over 45 HU (Abbas; ACR) or about 60 ± 15 HU (Valente). It pushes intimal calcium inwards (Singh). After contrast it does not enhance and there is no flap (Abbas). Wall thickness over 5 mm suggests it (Valente). Risk thresholds are in the existing IMH section.
+- **Displaced intimal calcium**: calcium lying away from the wall marks the flap, and it surrounds the true lumen (Singh). Calcified thrombus can imitate it (Castañer, caption only).
+- **Aneurysm with mural thrombus** against a thrombosed false lumen: in dissection the calcium is central, the surface is smooth and the abnormality spirals; in thrombus the calcium is peripheral and the surface irregular (Singh; Hallinan).
+- **Blood outside the aorta**: high-density fluid in the pericardium, left pleura or mediastinum on this phase indicates rupture (Abbas; Valente).
+
+### Real flap or pulsation artefact
+
+!fig f84_flap_vs_motion | A real flap against pulsation artefact at the aortic root, and the effect of ECG gating. Original schematic drawn for these notes from Abbas 2014 and de Monyé 2004 (site and behaviour of the artefact) and BSCI 2016 (frequency); not a real scan.
+
+| | Real flap | Pulsation artefact |
+|---|---|---|
+| Site | Anywhere | Root and proximal ascending aorta (Kornberger; de Monyé) |
+| Position on the wall | Any | Left anterior and right posterior (Abbas; de Monyé) |
+| Shape | A line across the lumen, two channels | A crescent or double contour at the wall (de Monyé) |
+| Slice to slice | Continuous | Jumps position (de Monyé) |
+| Gated scan | Still there | Gone (Abbas; Ueda) |
+
+- Ueda shows the opposite trap: an ungated "artefact" that a gated scan next day proved to be a real tear. If the ascending aorta is in doubt, repeat gated or use TOE (Cardiac 9).
+- The "continuous" and "any position" rows are the converse of what the sources say about the artefact; no source read states them directly.
+
+### Other mimics
+
+!fig f84_mimics | Six other mimics of a flap or second channel: streak artefact, left brachiocephalic vein, superior pericardial recess, atelectasis or pleural fluid, the normal root, and wall variants with nearby vessels. Original schematic drawn for these notes from the lists in Batra 2000 (abstract), Abbas 2014, de Monyé 2004 and Kornberger 2018; not a real scan.
+
+| Mimic | Where | How to tell | Source |
+|---|---|---|---|
+| Streak artefact | Ascending aorta and arch, next to the SVC, the left brachiocephalic vein or a metal lead | Straight lines fanning out from the dense source; differs between slices | Abbas; de Monyé |
+| Left brachiocephalic vein and other mediastinal veins | In front of the arch and its branches | A separate vessel; right-arm injection avoids the streak | Batra (abstract); Abbas |
+| Superior pericardial recess | Beside the ascending aorta at the root | Fluid outside the wall. Bloody fluid here can pass for intramural haematoma | Abbas; Kornberger; McMahon (caption) |
+| Atelectasis, pleural fluid or thickening | Against the descending aorta | Outside the wall | Batra (abstract); Kornberger |
+| Normal sinuses and valve cusp | Root, at the level of the left coronary origin | Normal anatomy | Batra (abstract); de Monyé |
+| Left superior intercostal vein | Beside the lateral arch | Seen on one slice only | de Monyé; Valente |
+| Ductus diverticulum | Anteromedial, at the isthmus | Smooth bump, not a flap | de Monyé; Batra (abstract) |
+| Arch branch origins, thymus | Arch and front of the mediastinum | Normal anatomy | Batra (abstract); Kornberger |
+| Poor contrast timing | Whole aorta | Repeat | Batra (abstract) |
+| Aneurysm with thrombus; penetrating ulcer | Usually descending | Calcium position and surface, above | Batra (abstract); Singh |
+
+The drawing places the pericardial recess behind the ascending aorta. That is standard anatomy; the sources read give only "ascending aorta" or "root". Batra was read as an abstract, so it supports the list but not the detail.
+
+## Reading the CT in acute type A dissection, part 3: true against false lumen, and the variants
+
+Added 11 December 2026. Sources as listed in part 1. LePage 2001 is the study behind most of these signs. Its text could not be read, so its findings are given as reported in a teaching-file summary (AuntMinnie), an index abstract and Radiopaedia, without its percentages.
+
+!fig f84_true_false | True against false lumen on one axial cut: beak sign, cobweb strands, the larger false lumen, calcium on the outer wall and on the flap, and thrombus. Original schematic drawn for these notes from the descriptions in Abbas 2014, Hallinan 2014, Valente 2016 and the secondary summaries of LePage 2001; not a real scan and not copied from any figure.
+
+| Sign | Points to | How reliable | Source |
+|---|---|---|---|
+| Beak sign: acute angle between the flap and the outer wall, sometimes filled with clot | False lumen | Found only in the false lumen and often present. One of the two most useful signs in LePage, in acute and chronic dissection | Hallinan; Abbas; LePage (secondary) |
+| Larger cross-section | False lumen | The other most useful sign in LePage. Abbas warns that size alone is not reliable | LePage (secondary); Hallinan; Abbas |
+| Cobweb sign: thin strands of media crossing the channel | False lumen | Specific, but rated less reliable than the beak | Hallinan; Abbas; McMahon (caption); Singh |
+| Calcium on the outer wall | True lumen | Good in acute dissection. In chronic dissection the false lumen wall can calcify | LePage (secondary); Hallinan; Abbas |
+| Calcium on one face of the flap | True lumen (the calcified face) | Generally true | LePage (secondary); Hallinan |
+| Thrombus in the channel | False lumen | 46% of false lumens against 6% of true lumens. An aneurysmal true lumen can hold thrombus too | Valente; LePage (secondary) |
+| Earlier, brighter enhancement | True lumen | Usual. The false lumen can look denser on the later phase as contrast pools | Valente; Hallinan; Singh |
+| Wrapping in the arch | The inner channel is true | Held in every case in LePage | LePage (secondary) |
+| Flap curvature | Not much | Acute flaps curve towards or away from the false lumen equally often; chronic flaps are flat | Hallinan |
+| Continuity with the undissected aorta | True lumen | The surgical check. Not stated as a tested sign in any source read | (not found in a primary source) |
+
+### Points for the viva
+
+- Order of use: follow the true lumen from undissected aorta if you can. If not, look for the beak, then the larger channel, then outer wall calcium.
+- The true lumen can be squeezed to a crescent (Castañer, caption only). On angiography with intravascular ultrasound, a flap concave towards the false lumen was 91% sensitive and 72% specific for a pressure deficit in the true lumen (Williams, abstract only). A false lumen border bulging into the true lumen likewise suggests the false lumen is at higher pressure (de Monyé). That is the setting for dynamic branch obstruction (part 4).
+- Unusual flaps: three channels from a second dissection in one wall (the "Mercedes-Benz" sign), and intimo-intimal intussusception (McMahon and Castañer; both named in figure captions only, so not described further here).
+- Which branches come off which lumen: the coeliac, superior mesenteric and right renal arteries usually arise from the true lumen and the left renal from the false (Valente).
+- Why it matters to the surgeon: the arterial cannula and the wire must be in the true lumen, and the report has to say which femoral or axillary artery offers one (Cardiac 6; part 4).
+
+### The variants
+
+- **Intramural haematoma**: 5 to 15% of acute aortic syndromes (Valente; Singh). No flap and no flow channel. Look for a small intimal tear all the same: at autopsy only 4% had none (Ueda). An ulcer-like projection is a pouch of contrast that communicates with the lumen and carries a worse outlook than an intramural blood pool, which has a very narrow neck, usually at an intercostal or lumbar artery (Abbas).
+- **Penetrating ulcer**: a crater with jagged edges through plaque, over 90% in the descending aorta (Ueda; Valente). About 80% have high-density haematoma beside them on the non-contrast phase (Valente).
+- **Limited tear** (class 3, "subtle" or "discrete" dissection): a tear through intima and inner media that does not run on, so there is no flap and no second channel (Farias; Ueda). About 4 to 5% of acute aortic syndromes (Madani; Farias). In Madani's 42 patients every one had a bulge of the remaining wall at the base of the tear; 74% were type A; 69% had intramural haematoma; 12 had haemopericardium. Echo found 9 of 26. The clue is an eccentric contour bulge, sometimes with a linear filling defect. Thin slices, 3D rendering and endoluminal views help (Madani; Ueda).
+
+## Reading the CT in acute type A dissection, part 4: what the surgeon reads off the scan before theatre
+
+Added 11 December 2026. Sources as listed in part 1.
+
+!fig f84_checklist | Reading the scan from top to bottom before theatre: nine stations from the arch vessels to the femoral and axillary arteries, with the question at each. Original schematic drawn for these notes from Abbas 2014, Hallinan 2014, Valente 2016, Dreisbach and the guideline summaries in Cardiac 6 and Cardiac 9.
+
+| Read | What to look for | Why | Source |
+|---|---|---|---|
+| Entry tear | Most often the right lateral wall of the ascending aorta, or just beyond the left subclavian. Re-entry tears lie anywhere from the descending aorta to the iliacs and are often missed | Resecting the entry is an aim of the operation; an arch tear extends the repair | Abbas; Valente; Cardiac 6 |
+| Root | Distance from the flap to the valve; sinuses | Regurgitation and rupture risk; root replacement or valve resuspension | Abbas; Cardiac 6 |
+| Coronary ostia | Each ostium: true or false lumen, flap running into the artery. Needs gating | Coronary malperfusion; reimplantation or grafting | Abbas; ACC/AHA 2022 |
+| Pericardium, mediastinum, pleura | Dense fluid; compressed right ventricle | Rupture and tamponade | Abbas; Valente |
+| Arch vessels | Flap in each; lumen of origin; aberrant subclavian; get the side right | Cerebral perfusion plan, cannulation | Abbas; Dreisbach |
+| Distal extent | How far the flap runs; true lumen calibre | DeBakey type; malperfusion risk | Hallinan |
+| Coeliac, SMA, renals | Lumen of origin, flap or clot in the branch, organ enhancement | Malperfusion: decides order and extent of treatment | Valente; Abbas |
+| Iliac and femoral arteries | Flap extension; diameter, patency, tortuosity | Femoral cannulation | Abbas; Hallinan |
+| Right axillary and subclavian | Dissected or not; calibre | Axillary cannulation is the preferred inflow (Cardiac 6) | Inference from the cannulation advice; not stated in an imaging source read |
+| Whole aorta | Maximum diameter of each segment | Extent of replacement | Cardiac 9 |
+
+EACTS/STS 2024 records the findings as TEM: type, entry site and malperfusion (Cardiac 6).
+
+### Branch vessels: static against dynamic
+
+!fig f84_branch_ct | Branch obstruction as it appears on an axial cut: dynamic, static, and a branch fed by the false lumen. Original schematic drawn for these notes from the definitions in Williams 1997 (abstract), Valente 2016, Abbas 2014 and de Monyé 2004; not a real scan. The existing figure d2_malperfusion shows the same mechanisms in long section with their treatment.
+
+- **Dynamic**: the dissection spares the branch, but the flap covers its mouth "like a curtain" and the true lumen at or above it is compressed (Williams, abstract; Valente).
+- **Static**: the dissection runs into the branch and narrows it (Williams, abstract; Abbas). De Monyé adds: without a re-entry tear in the branch.
+- Two further mechanisms: mixed, and ostial disconnection (Valente). Dreisbach lists thromboembolism as well.
+- About one third of dissections cause end-organ ischaemia (Abbas). Branches were involved in 48% of dissections in Dreisbach; the report was wrong about them in 24% of those, and dynamic renal and mesenteric obstruction was the usual miss.
+- Maximum intensity projections help (Abbas). Abbas illustrates a left renal artery arising from the false lumen with a poorly perfused kidney.
+- Specific CT signs of bowel, liver, cord or limb ischaemia were not described in any source read. ESC 2024 adds the portal venous phase to look for abdominal malperfusion.
+
+### Haemopericardium and tamponade
+
+!fig f84_tamponade | Haemopericardium and the CT signs that go with tamponade: dense pericardial fluid, a flattened right ventricle, a bowed septum, distended venae cavae and contrast reflux into the IVC and azygos vein. Original schematic drawn for these notes from Abbas 2014 and the abstract of RadioGraphics 2007;27:1595–1610; not a real scan.
+
+- Haemopericardium: high-density pericardial fluid on the non-contrast phase. In type A it indicates rupture (Abbas; Valente).
+- Tamponade is suggested by compression of the right ventricular free wall (Abbas).
+- Signs listed in the RadioGraphics 2007 review (abstract only): a pericardial effusion, usually large; distended superior and inferior venae cavae; reflux of contrast into the azygos vein and IVC; deformed, compressed chambers; an angled or bowed interventricular septum. The same abstract stresses that tamponade is a clinical diagnosis.
+- Other signs of rupture: mediastinal haematoma, haemothorax (usually left) and fat stranding round the aorta (Hallinan, listed for a ruptured aneurysm). Blood can track along the pulmonary artery sheath (Castañer, caption only).
+- Management is in the existing type A sections: do not drain unless the patient is arresting.
+
+### Not found or not checked
+
+- LePage 2001 percentages for each true and false lumen sign.
+- A source giving CT density values for haemopericardium, or CT signs of mesenteric, spinal or limb ischaemia in dissection.
+- Any imaging paper that states how to assess the axillary artery for cannulation.
+- The RadioGraphics reviews (Batra 2000, Castañer 2003, tamponade 2007, McMahon 2010, and the 2021 "pearls and pitfalls" review) are behind a paywall and were read as abstracts or captions only.
