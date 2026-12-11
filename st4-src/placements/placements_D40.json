@@ -1,0 +1,110 @@
+[
+ {
+  "fig": "d40_as_ladder",
+  "slug": "k1",
+  "anchor": "Typical progression is about 0.3 m/s per year",
+  "caption": "Aortic stenosis grading ladder: peak velocity, mean gradient, valve area, indexed area and dimensionless index for mild, moderate, severe and very severe, with the two definitions of moderate for concomitant AVR. Chart drawn for these notes from the table in this section (ESC/EACTS 2025 thresholds sheet; TSRA ch. 48)."
+ },
+ {
+  "fig": "d40_as_esc_acc",
+  "slug": "k1",
+  "anchor": "ACC/AHA 2020 differences: an exercise BP fall of 10 mmHg or more",
+  "caption": "Where the two guidelines differ on asymptomatic severe AS (exercise BP fall, very high velocity, LVEF) and on SAVR or TAVI by age. Chart drawn for these notes from the table and the ACC/AHA note in this section (ESC/EACTS 2025; ACC/AHA 2020 via TSRA ch. 55)."
+ },
+ {
+  "fig": "d40_ar_ladder",
+  "slug": "k1",
+  "anchor": "Viva order: give the three specific signs first",
+  "caption": "Aortic regurgitation grading ladder, with the three specific signs starred and the half-time disagreement (guideline <200 ms, TSRA <300 ms). Chart drawn for these notes from the table in this section (ESC/EACTS 2025; BSE 2024; TSRA ch. 56)."
+ },
+ {
+  "fig": "d40_mr_ladder",
+  "slug": "k1",
+  "anchor": "Secondary MR: grade after GDMT, euvolaemic and normotensive",
+  "caption": "Mitral regurgitation grading ladder for primary and secondary MR, with the lower secondary cut-offs and the atrial secondary MR criteria. Chart drawn for these notes from the table in this section (ESC/EACTS 2025; ASE 2017; TSRA ch. 48)."
+ },
+ {
+  "fig": "d40_smr_path",
+  "slug": "k1",
+  "anchor": "NYHA ≥II; LVEF 20–50%; LVESD ≤70 mm; SPAP ≤70 mmHg",
+  "caption": "Secondary mitral regurgitation: TEER, surgery at CABG and atrial secondary MR with their classes, and the Table 7 (COAPT-type) criteria. Schematic drawn for these notes from the secondary MR rows of the table in this section (ESC/EACTS 2025)."
+ },
+ {
+  "fig": "d40_ms_schemes",
+  "slug": "k1",
+  "anchor": "The grading schemes differ. In the 2009 European/American scheme",
+  "caption": "Mitral stenosis: the same valve area graded by EAE/ASE 2009, TSRA, ESC/EACTS 2025 and ACC/AHA staging, with the supporting half-time and gradient numbers. Chart drawn for these notes from the table and the schemes note in this section (ESC/EACTS 2025; EAE/ASE 2009; TSRA ch. 48)."
+ },
+ {
+  "fig": "d40_tr_ladder",
+  "slug": "k1",
+  "anchor": "Systolic reversal; dense, triangular, early peaking",
+  "caption": "Tricuspid regurgitation: severe, massive and torrential by vena contracta and EROA, with the other signs of severe TR. Chart drawn for these notes from the grading table in this section (ESC/EACTS 2025 Fig 15; sheet values shown where they differ)."
+ },
+ {
+  "fig": "d40_rv_numbers",
+  "slug": "k1",
+  "anchor": "The ESC/EACTS 2025 RV figures are newer than the sheet values",
+  "caption": "Right ventricle: dysfunction and severe dysfunction thresholds (TAPSE, s′, FAC, strain, 3D RVEF) and the dilatation cut-offs. Chart drawn for these notes from the RV tables in this section (ESC/EACTS 2025; older sheet values shown where they differ)."
+ },
+ {
+  "fig": "d40_tr_triggers",
+  "slug": "k1",
+  "anchor": "The sources disagree on moderate TR. ESC/EACTS 2025 Rec Table 9",
+  "caption": "Tricuspid regurgitation: intervention at left-sided surgery and for isolated severe TR, with class of recommendation, TRI-SCORE and the tenting limits for a ring. Schematic drawn for these notes from the table in this section (ESC/EACTS 2025 Rec Table 9)."
+ },
+ {
+  "fig": "d40_pv_ladder",
+  "slug": "k1",
+  "anchor": "RVEDVi 160 mL/m² is no longer a stand-alone trigger in the 2025 US guideline",
+  "caption": "Pulmonary stenosis and regurgitation grading ladder, and what the 2025 US guideline changed for PR after Fallot repair. Chart drawn for these notes from the tables in this section (ACC/AHA ACHD 2025; ESC 2020)."
+ },
+ {
+  "fig": "d40_lv_triggers",
+  "slug": "k1",
+  "anchor": "<1.68 m²: use indexed LV and aortic dimensions",
+  "caption": "LVEF and LVESD triggers by lesion in asymptomatic patients, the TEER window in ventricular secondary MR, and the indexed, atrial and right-heart values. Chart drawn for these notes from the two tables in this section (ESC/EACTS 2025), with the ACC/AHA 2020 AR classes from the AR triggers section."
+ },
+ {
+  "fig": "d40_prosthetic_obstruction",
+  "slug": "k1",
+  "anchor": "<145 HU thrombus, ≥145 HU pannus; supportive only",
+  "caption": "Prosthetic valves: numbers that suggest aortic or mitral obstruction, the CT density cut-off for thrombus against pannus, and normal regurgitant volumes by valve type. Chart drawn for these notes from the tables in this section (thresholds sheet, approximate; ASE)."
+ },
+ {
+  "fig": "d40_ppm_bands",
+  "slug": "k1",
+  "anchor": "Small aortic annulus: surgical sizer ≤21 mm, or CT annulus area ≤430 mm²",
+  "caption": "Patient-prosthesis mismatch: indexed EOA bands for aortic and mitral prostheses, with the lower bands at BMI 30 or more and the TSRA ranges. Chart drawn for these notes from the table in this section (Cardiac 8 and 9; TSRA ch. 48); each strip is on its own scale."
+ },
+ {
+  "fig": "d40_pvl_grading",
+  "slug": "k1",
+  "anchor": "Circumferential extent over-calls multiple small jets and under-calls a single wide jet",
+  "caption": "Paravalvular leak graded by share of the ring (surgical and transcatheter-trial cut-offs), and a washing jet against a leak. Schematic drawn for these notes from the tables in this section (ASE 2009/2024, EACVI 2016); arrangement schematic."
+ },
+ {
+  "fig": "d40_ie_surgery",
+  "slug": "k1",
+  "anchor": "Timing bands: emergency <24 h; urgent 3–5 days",
+  "caption": "Endocarditis: echo findings that trigger emergency or urgent surgery with their classes, and the vegetation size thresholds at 10, 20 and 30 mm. Schematic drawn for these notes from the tables in this section (ESC 2023)."
+ },
+ {
+  "fig": "d40_toe_angles",
+  "slug": "k1",
+  "anchor": "A focused intraoperative study uses 11 views; the full examination is 28 views",
+  "caption": "TOE views by multiplane angle, with what each view is used for and the blind spot. Chart drawn for these notes from the table in this section (ASE/SCA 2013 angles as corrected in the notes)."
+ },
+ {
+  "fig": "d40_theatre_measures",
+  "slug": "k1",
+  "anchor": "Anaesthesia under-grades regurgitation, often by a full grade",
+  "caption": "Post-repair TOE: where mitral coaptation length and aortic effective height and coaptation length are measured, with the accept and return-to-bypass criteria. Schematic drawn for these notes from the tables in this section (Cardiac 1; EACTS 2026 repair consensus); arrangement schematic, not to scale."
+ },
+ {
+  "fig": "d40_constriction_restriction",
+  "slug": "k1",
+  "anchor": "Mayo criteria (septal bounce plus e′ >8 cm/s or HV ratio >0.78)",
+  "caption": "Constriction against restriction: medial e′ cut-offs, discordant against concordant ventricular pressures, the other echo signs and the catheter findings. Schematic drawn for these notes from the table in this section (ESC 2025 pericardial; TSRA ch. 48 and 86); pressure traces are arrangement schematics."
+ }
+]

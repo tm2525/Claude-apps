@@ -22600,6 +22600,1311 @@ def d26_lungrads():
     return svg(y + 92, b)
 
 
+# ---- figs_D40.py
+"""D40 drawings (11 December 2026): cheat sheet k1 'Echo and valve numbers'.
+Every number and label is taken from /home/claude/corpus3/tab-k1.txt (with tab-c1, c4 and c9 for the
+measurement names). Schematics are not to scale."""
+import math
+
+
+
+def _d40_head(s, y=22):
+    return T(12, y, s, 'f-h', 'start')
+
+
+def _d40_note(y, s):
+    return T(12, y, s, 'f-s', 'start')
+
+
+def _d40_rect(x, y, w, h, cls, rx=6):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _d40_cell(x, y, w, h, txt, cls, tcls='f-s'):
+    out = _d40_rect(x, y, w, h, cls)
+    if txt:
+        lines = txt if isinstance(txt, list) else [txt]
+        ty = y + h / 2 - (len(lines) - 1) * 8.5 + 4.5
+        out += T(x + w / 2, ty, lines, tcls)
+    return out
+
+
+def _d40_ladder(y, cols, rows, lab_w=176, rh=36, gap=5):
+    """cols: [(name, cls)]. rows: (label, [cell text or None per column], optional row height)."""
+    n = len(cols)
+    cw = (710 - lab_w) / n
+    out = ''
+    for i, (name, _c) in enumerate(cols):
+        out += T(lab_w + i * cw + cw / 2, y + 12, name, 'f-n')
+    y += 22
+    for row in rows:
+        lab, cells = row[0], row[1]
+        h = row[2] if len(row) > 2 else rh
+        lab = lab if isinstance(lab, list) else [lab]
+        out += T(lab_w - 10, y + h / 2 - (len(lab) - 1) * 8.5 + 4.5, lab, '', 'end')
+        for i, c in enumerate(cells):
+            x = lab_w + i * cw
+            if c is None:
+                out += _d40_rect(x + 2, y, cw - 4, h, 'track')
+            else:
+                out += _d40_cell(x + 2, y, cw - 4, h, c, cols[i][1])
+        y += h + gap
+    return y, out
+
+
+def _d40_pill(cx, cy, w, s):
+    return f'<rect x="{cx - w / 2}" y="{cy - 12}" width="{w}" height="24" rx="12" class="f-b0"/>' + T(cx, cy + 5, s, 'f-n')
+
+
+def _d40_dim(x1, y1, x2, y2):
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="f-l" marker-start="url(#ah)" marker-end="url(#ah)"/>'
+
+
+# ------------------------------------------------------------------ aortic stenosis
+
+def d40_as_ladder():
+    """k1 'Aortic stenosis: severity grading'."""
+    b = _d40_head('Aortic stenosis: the grading ladder (ESC/EACTS 2025 thresholds sheet)')
+    cols = [('Mild', 'ok'), ('Moderate', 'b1'), ('Severe', 'warn'), ('Very severe', 'warn')]
+    rows = [('Peak velocity (m/s)', ['2.6–2.9', '3.0–3.9', '≥4.0', '>5.0']),
+            ('Mean gradient (mmHg)', ['<20', '20–39', '≥40', '≥60']),
+            ('AVA (cm²)', ['>1.5', '1.0–1.5', '≤1.0', None]),
+            ('Indexed AVA (cm²/m²)', ['>0.85', '0.60–0.85', '≤0.6', None]),
+            (['Dimensionless index', '(LVOT VTI ÷ AV VTI)'], ['>0.50', '0.25–0.50', '<0.25', None])]
+    y, o = _d40_ladder(32, cols, rows, lab_w=180)
+    b += o
+    b += box(10, y + 6, 340, 66, ['Moderate AS for concomitant AVR', 'ESC/EACTS 2025 and TSRA ch. 48: 25–40 mmHg', 'Grading sheet: 20–39 mmHg'], 'b0', 'f-s')
+    b += box(370, y + 6, 340, 66, ['Typical progression: about 0.3 m/s per year', 'Upper limit of normal flow:', 'cardiac index 4.3 L/min/m², SVi 58 mL/m²'], 'b0', 'f-s')
+    b += _d40_note(y + 92, 'Mean gradient is the most reliable parameter; peak velocity is the strongest single predictor (ESC/EACTS 2025).')
+    return svg(y + 104, b)
+
+
+def d40_as_esc_acc():
+    """k1 'Aortic stenosis: intervention triggers': where ESC/EACTS 2025 and ACC/AHA 2020 differ."""
+    b = _d40_head('Asymptomatic severe AS and valve choice: Europe 2025 against America 2020')
+    b += T(170, 48, 'ESC/EACTS 2025', 'f-h') + T(550, 48, 'ACC/AHA 2020', 'f-h')
+    rows = [('Exercise BP', ['Sustained fall in systolic BP', '>20 mmHg (IIa C)'], ['Fall of 10 mmHg or more (IIa)']),
+            ('Velocity', ['Mean ≥60 mmHg or', 'Vmax >5.0 m/s (IIa B)'], ['Vmax 5 m/s or more (IIa)']),
+            ('LVEF', ['<50% with no other cause (I B)', '<55% at low risk (IIa B)'], ['Falling below 60%', 'on three studies (IIb)'])]
+    y = 58
+    for lab, l, r in rows:
+        b += box(10, y, 290, 48, l, 'b1', 'f-s') + box(420, y, 290, 48, r, 'b0', 'f-s')
+        b += _d40_pill(360, y + 24, 104, lab)
+        y += 56
+    # age strips
+    y += 20
+    b += _d40_head('SAVR or TAVI by age', y)
+    x0, x1 = 150, 700
+
+    def X(v):
+        return x0 + (x1 - x0) * (v - 55) / 35
+    y += 14
+    for v in (65, 70, 80):
+        b += line(X(v), y, X(v), y + 112, 'f-grid') + T(X(v), y + 126, f'{v}', 'f-s')
+    b += T(x1, y + 126, 'age, years', 'f-s', 'end')
+    b += T(x0 - 10, y + 30, 'ESC/EACTS 2025', 'f-n', 'end')
+    b += _d40_cell(X(55), y + 6, X(70) - X(55), 42, ['SAVR under 70', 'at low risk (I B)'], 'b1')
+    b += _d40_cell(X(70), y + 6, X(90) - X(70), 42, ['TAVI at 70 or over: tricuspid valve,', 'suitable anatomy (I A)'], 'ok')
+    b += T(x0 - 10, y + 86, 'ACC/AHA 2020', 'f-n', 'end')
+    b += _d40_cell(X(55), y + 62, X(65) - X(55), 42, ['SAVR', 'under 65'], 'b1')
+    b += _d40_cell(X(65), y + 62, X(80) - X(65), 42, ['Either', '65 to 80'], 'b0')
+    b += _d40_cell(X(80), y + 62, X(90) - X(80), 42, ['TAVI', 'over 80'], 'ok')
+    b += _d40_note(y + 150, 'Low risk in the European rule: STS and EuroSCORE II <4%.')
+    return svg(y + 162, b)
+
+
+# ------------------------------------------------------------------ aortic regurgitation
+
+def d40_ar_ladder():
+    """k1 'Aortic regurgitation: severity grading'."""
+    b = _d40_head('Aortic regurgitation: the grading ladder (ESC/EACTS 2025)')
+    cols = [('Mild', 'ok'), ('Moderate', 'b1'), ('Severe', 'warn')]
+    rows = [('Vena contracta *', ['<3 mm', '3–6 mm', '>6 mm']),
+            (['Jet width ÷ LVOT', '(central jets)'], ['<25%', '25–64%', '≥65%']),
+            ('Pressure half-time', ['>500 ms', '200–500 ms', '<200 ms']),
+            (['Descending aorta', 'flow reversal *'], ['Brief, early', 'Intermediate', ['Holodiastolic,', 'EDV ≥20 cm/s']]),
+            ('EROA *', ['<10 mm²', '10–29 mm²', '≥30 mm²']),
+            ('Regurgitant volume *', ['<30 mL', '30–59 mL', '≥60 mL per beat']),
+            ('Regurgitant fraction', ['<30%', '30–49%', '≥50% (2025 Fig 4: >50%)']),
+            ('CMR regurgitant fraction', [None, None, '>40%'])]
+    y, o = _d40_ladder(32, cols, rows, lab_w=190)
+    b += o
+    b += box(10, y + 6, 340, 66, ['* Viva order: the three specific signs first', 'VC >6 mm · holodiastolic reversal ·', 'EROA ≥30 mm² with RVol ≥60 mL'], 'b0', 'f-s')
+    b += box(370, y + 6, 340, 66, ['Half-time disagreement', 'Guideline: <200 ms is severe', 'TSRA ch. 56: <300 ms (BSE: more sensitive)'], 'b0', 'f-s')
+    b += _d40_note(y + 92, 'CMR LVESVi ≥43 mL/m² is proposed as the surgical cut-off. High BP at the scan overestimates regurgitant volume.')
+    return svg(y + 104, b)
+
+
+# ------------------------------------------------------------------ mitral regurgitation
+
+def d40_mr_ladder():
+    """k1 'Mitral regurgitation: severity grading'."""
+    b = _d40_head('Mitral regurgitation: the grading ladder, primary and secondary')
+    cols = [('Mild', 'ok'), ('Moderate', 'b1'), ('Severe', 'warn')]
+    rows = [('Vena contracta', ['<3 mm', '3–6.9 mm', '≥7 mm (≥8 mm biplane)']),
+            ('EROA, primary', ['<20 mm²', '20–39 mm²', '≥40 mm²']),
+            (['EROA, secondary', '(elliptical orifice)'], [None, None, '≥30 mm²']),
+            ('Regurgitant volume', ['<30 mL', '30–59 mL', ['≥60 mL', '(≥45 mL in low flow)']]),
+            ('Regurgitant fraction', ['<30%', '30–49%', '≥50%']),
+            ('Pulmonary vein flow', ['Systolic dominant', 'Systolic blunting', 'Systolic reversal']),
+            ('Mitral inflow', ['A wave dominant', None, 'E wave dominant, >1.2 m/s']),
+            ('VTI mitral ÷ VTI LVOT', [None, None, '>1.4'])]
+    y, o = _d40_ladder(32, cols, rows, lab_w=190)
+    b += o
+    b += box(10, y + 6, 340, 84, ['Secondary MR', 'Grade after GDMT, euvolaemic and normotensive', 'EROA ≥30 mm² and/or RVol ≥45 mL', 'affect outcome'], 'b0', 'f-s')
+    b += box(370, y + 6, 340, 84, ['Atrial secondary MR: all four needed', 'LVEF ≥50% · annulus AP diameter >35 mm', 'LVEDD <56 mm in women, <63 mm in men', 'LAVI >34 mL/m²'], 'b0', 'f-s')
+    b += _d40_note(y + 110, 'Severe morphology: flail, large coaptation defect, severe tenting, large convergence zone.')
+    b += _d40_note(y + 127, 'TSRA gives moderate RF as 30–50%. Prolapse: more than 2 mm beyond the annular plane in the long-axis view.')
+    return svg(y + 139, b)
+
+
+def d40_smr_path():
+    """k1 'Mitral regurgitation: intervention triggers' (secondary MR rows, ESC/EACTS 2025)."""
+    b = _d40_head('Secondary mitral regurgitation: which intervention, and its class (ESC/EACTS 2025)')
+    b += box(10, 36, 340, 38, 'Ventricular secondary MR', 'b1', 'f-h')
+    b += box(370, 36, 340, 38, 'Atrial secondary MR', 'b1', 'f-h')
+    b += arrow(95, 74, 95, 92) + arrow(265, 74, 265, 92) + arrow(540, 74, 540, 92)
+    b += box(10, 94, 164, 84, ['No CAD, LVEF <50%,', 'persistent on', 'GDMT and CRT'], 'b0', 'f-s')
+    b += box(186, 94, 164, 84, ['Having CABG'], 'b0', 'f-s')
+    b += box(370, 94, 340, 84, ['Severe and symptomatic'], 'b0', 'f-s')
+    b += arrow(92, 178, 92, 198) + arrow(226, 178, 226, 198) + arrow(310, 178, 310, 198) + arrow(540, 178, 540, 198)
+    b += box(10, 200, 164, 70, ['TEER if Table 7', 'criteria are met', 'I A'], 'ok', 'f-s')
+    b += box(186, 200, 80, 70, ['Severe:', 'MV surgery', 'I B'], 'ok', 'f-s')
+    b += box(270, 200, 80, 70, ['Moderate:', 'MV surgery', 'IIb B'], 'b0', 'f-s')
+    b += box(370, 200, 340, 70, ['MV surgery with AF ablation and LAAO', 'IIa B'], 'b1', 'f-s')
+    b += _d40_head('Table 7 (COAPT-type criteria) for the TEER recommendation', 298)
+    items = [('NYHA ≥II', ''), ('LVEF', '20–50%'), ('LVESD', '≤70 mm'), ('SPAP', '≤70 mmHg'), ('RV', 'no severe dysfunction')]
+    w = 132
+    for i, (a, c) in enumerate(items):
+        x = 10 + i * (w + 10)
+        b += _d40_rect(x, 310, w, 52, 'b0', 9)
+        if c:
+            b += T(x + w / 2, 331, a, 'f-n') + T(x + w / 2, 350, c, 'f-s')
+        else:
+            b += T(x + w / 2, 341, a, 'f-n')
+    b += box(10, 370, 700, 34, 'BNP ≥300 or NT-proBNP ≥1000 pg/mL, or a heart failure admission in the past year', 'b0', 'f-s')
+    b += _d40_note(424, 'Any severe MR at other valve surgery: concomitant MV surgery (I C).')
+    return svg(436, b)
+
+
+# ------------------------------------------------------------------ mitral stenosis
+
+def d40_ms_schemes():
+    """k1 'Mitral stenosis: grading and intervention': the grading schemes side by side."""
+    b = _d40_head('Mitral stenosis: the same valve area gets a different grade in each scheme')
+    x0, x1 = 170, 700
+
+    def X(v):
+        return x0 + (2.0 - v) / 1.5 * (x1 - x0)
+    for v in (2.0, 1.5, 1.0, 0.5):
+        b += line(X(v), 44, X(v), 262, 'f-grid') + T(X(v), 40, f'{v:.1f}', 'f-s')
+    b += T(x0 - 14, 40, 'MVA, cm²', 'f-s', 'end')
+    rows = [(['EAE/ASE 2009'], [(1.5, 1.0, 'b1', ['Moderate: 1.0–1.5 cm²', 'gradient 5–10 mmHg']), (1.0, 0.5, 'warn', ['Severe: <1.0 cm²', 'gradient >10 mmHg'])]),
+            (['TSRA ch. 48'], [(1.5, 1.0, 'warn', ['Severe: 1.0–1.5 cm²', '5–10 mmHg, PHT >150 ms'])]),
+            (['ESC/EACTS 2025'], [(1.5, 0.5, 'warn', ['Clinically significant or severe: ≤1.5 cm²', 'the intervention threshold'])]),
+            (['ACC/AHA staging'], [(1.0, 0.5, 'warn', ['Very severe: ≤1.0 cm²'])])]
+    y = 52
+    for lab, segs in rows:
+        b += _d40_rect(x0, y, x1 - x0, 44, 'track', 4)
+        b += T(x0 - 14, y + 27, lab, 'f-n', 'end')
+        for a, c, cls, txt in segs:
+            b += _d40_cell(X(a), y, X(c) - X(a), 44, txt, cls)
+        y += 54
+    b += _d40_note(y + 18, 'The 2009 gradients are at 60–80 bpm in sinus rhythm. Say which scheme you are quoting.')
+    y += 32
+    it = [('≥150 ms', ['pressure half-time', 'supports severe', '(≥220 ms very severe)']),
+          ('>10 mmHg', ['mean gradient at', '60–80 bpm:', 'supports severe']),
+          ('>15 mmHg', ['exercise mean gradient:', 'significant if resting', 'values are equivocal']),
+          ('220 ÷ PHT', ['MVA by half-time: unreliable', 'after PMC, with AR', 'or a stiff LV'])]
+    w = 167.5
+    for i, (big, sm) in enumerate(it):
+        x = 10 + i * (w + 10)
+        b += _d40_rect(x, y, w, 88, 'b0', 9) + T(x + w / 2, y + 24, big, 'f-h') + T(x + w / 2, y + 44, sm, 'f-s')
+    return svg(y + 98, b)
+
+
+# ------------------------------------------------------------------ tricuspid
+
+def d40_tr_ladder():
+    """k1 'Tricuspid regurgitation: grading, and RV size and function'."""
+    b = _d40_head('Tricuspid regurgitation: severe, massive, torrential (ESC/EACTS 2025)')
+    cols = [('Severe', 'b1'), ('Massive', 'warn'), ('Torrential', 'warn')]
+    rows = [(['Vena contracta', '(biplane)'], [['≥7 mm', '(sheet: 7–13)'], '14–20 mm', '≥21 mm'], 42),
+            ('EROA (PISA)', [['≥40 mm²', '(sheet: 40–59)'], '60–79 mm²', '≥80 mm²'], 42)]
+    y, o = _d40_ladder(32, cols, rows, lab_w=150)
+    b += o
+    b += _d40_head('Other signs of severe TR', y + 22)
+    y += 34
+    it = [('≥45 mL', ['regurgitant volume', 'per beat']), ('≥50%', ['regurgitant', 'fraction']),
+          ('≥9 mm', ['PISA radius (Nyquist', '20–30 cm/s); sheet: >9']), ('≥75 mm²', ['3D vena contracta', 'area'])]
+    w = 167.5
+    for i, (big, sm) in enumerate(it):
+        x = 10 + i * (w + 10)
+        b += _d40_rect(x, y, w, 76, 'b0', 9) + T(x + w / 2, y + 26, big, 'f-h') + T(x + w / 2, y + 46, sm, 'f-s')
+    y += 86
+    b += box(10, y, 340, 44, ['Hepatic veins: systolic reversal'], 'b0', 'f-s')
+    b += box(370, y, 340, 44, ['CW jet: dense, triangular, early peaking'], 'b0', 'f-s')
+    b += _d40_note(y + 64, 'In severe TR, echo underestimates PA pressure and overestimates RV function: right heart catheter for')
+    b += _d40_note(y + 81, 'every intervention candidate. High echo probability of PH: TR velocity >3.4 m/s.')
+    return svg(y + 93, b)
+
+
+def d40_rv_numbers():
+    """k1 'Tricuspid regurgitation: grading, and RV size and function' (RV tables)."""
+    b = _d40_head('Right ventricle: when it is impaired and when it is dilated (ESC/EACTS 2025)')
+    cols = [('Dysfunction', 'b1'), ('Severe dysfunction', 'warn')]
+    rows = [('TAPSE', ['<17 mm', '<10 mm']),
+            ('RV TDI s′', ['<10 cm/s (sheet: <9.5 cm/s)', '<6 cm/s']),
+            ('Fractional area change', ['≤35% (sheet: <35%)', '≤22%']),
+            ('RV free wall strain', ['<23%', '<11%']),
+            ('RV GLS', ['<21%', '<9%']),
+            ('3D RVEF', ['<50%', '<35%'])]
+    y, o = _d40_ladder(32, cols, rows, lab_w=190, rh=30)
+    b += o
+    b += _d40_head('Dilated if', y + 22)
+    y += 34
+    it = [('>24 mm/m²', ['basal diameter', 'index']), ('>21 mm/m²', ['mid-diameter', 'index']), ('>21 mm/m²', ['tricuspid annulus', 'index']),
+          ('>95 mL/m²', ['RVEDVi']), ('>37 mL/m²', ['RVESVi'])]
+    w = 132
+    for i, (big, sm) in enumerate(it):
+        x = 10 + i * (w + 10)
+        b += _d40_rect(x, y, w, 72, 'b0', 9) + T(x + w / 2, y + 26, big, 'f-h') + T(x + w / 2, y + 46, sm, 'f-s')
+    y += 82
+    b += box(10, y, 700, 34, 'TAPSE ÷ SPAP <0.31 mm/mmHg: uncoupling (thresholds sheet)', 'warn', 'f-s')
+    b += _d40_note(y + 54, 'Sheet values (s′ 9.5 cm/s, basal diameter >41 mm) are older and approximate; the 2025 figures are newer.')
+    return svg(y + 66, b)
+
+
+def d40_tr_triggers():
+    """k1 'Tricuspid: intervention triggers' (ESC/EACTS 2025 Rec Table 9)."""
+    b = _d40_head('Tricuspid regurgitation: when to intervene (ESC/EACTS 2025 Rec Table 9)')
+    b += box(10, 36, 340, 36, 'At left-sided surgery', 'b1', 'f-h')
+    b += box(370, 36, 340, 36, 'Isolated severe TR', 'b1', 'f-h')
+    left = [(['Severe primary or secondary TR:', 'TV surgery, repair if possible'], 'I B', 'ok'),
+            (['Moderate primary or secondary TR:', 'repair; no annulus criterion'], 'IIa B', 'b1'),
+            (['Mild secondary TR with annulus', '≥40 mm or >21 mm/m²'], 'IIb B', 'b0')]
+    right = [(['Primary, symptomatic; no severe', 'RV dysfunction or severe PH'], 'I C', 'ok'),
+             (['Primary, asymptomatic; RV dilating', 'or function falling'], 'IIa C', 'b1'),
+             (['Secondary; symptomatic or RV dilating;', 'no severe LV/RV dysfunction or PH'], 'IIa B', 'b1'),
+             (['High risk, symptomatic:', 'transcatheter treatment'], 'IIa A', 'b1')]
+    for x, col in ((10, left), (370, right)):
+        y = 82
+        for txt, cl, cls in col:
+            b += _d40_rect(x, y, 340, 50, cls, 9)
+            b += T(x + 12, y + 21, txt, 'f-s', 'start') + T(x + 328, y + 30, cl, 'f-n', 'end')
+            y += 58
+    b += T(22, 272, ['Mild TR with annulus dilatation was IIa B in 2021.', 'Annulus: 2D, four-chamber view, end-diastole.'], 'f-s', 'start')
+    y = 322
+    b += _d40_head('Checks before an isolated or ring-only operation', y)
+    b += box(10, y + 12, 340, 66, ['TRI-SCORE', '≤3: isolated surgery improves 10-year survival', '≥6: no benefit over conservative care'], 'b0', 'f-s')
+    b += box(370, y + 12, 340, 66, ['Tenting height >8 mm or area >1.6 cm²', 'A ring alone is likely to fail:', 'augment or replace'], 'warn', 'f-s')
+    b += _d40_note(y + 98, 'Severe tricuspid stenosis (mean gradient >5 mmHg): surgery, usually replacement, if symptomatic or at')
+    b += _d40_note(y + 115, 'left-sided surgery (I C). Concomitant repair raises the pacemaker rate: 14.1% against 2.5% (CTSN).')
+    return svg(y + 127, b)
+
+
+# ------------------------------------------------------------------ pulmonary valve
+
+def d40_pv_ladder():
+    """k1 'Pulmonary valve: grading and replacement triggers' (ACC/AHA ACHD 2025)."""
+    b = _d40_head('Pulmonary stenosis and regurgitation: the grading ladder (ACC/AHA ACHD 2025)')
+    cols = [('Mild', 'ok'), ('Moderate', 'b1'), ('Severe', 'warn')]
+    rows = [('PS peak gradient', ['<36 mmHg', '36–64 mmHg', ['>64 mmHg', '(mean >35–40)']], 40),
+            ('PS peak velocity', ['<3 m/s', '3–4 m/s', '>4 m/s']),
+            ('PR, CMR RF', ['<20%', '20–40%', '>40%']),
+            ('PR, CMR RVol', ['<30 mL', '30–59 mL', '60 mL (as printed)']),
+            ('PR on echo', [['Flat PHT; reversal', 'at valve level only'], ['PHT <100 ms (RF ≥20%)', 'PR index <0.77 (RF >24.5%)', 'branch PA reversal'], 'As for moderate'], 62)]
+    y, o = _d40_ladder(32, cols, rows, lab_w=150)
+    b += o
+    b += _d40_head('PR after Fallot repair: what the 2025 US guideline changed', y + 22)
+    b += box(10, y + 34, 340, 66, ['RVEDVi ≥160 mL/m²', 'ESC 2020: a trigger (IIa)', 'ACC/AHA 2025: no longer stand-alone'], 'b0', 'f-s')
+    b += box(370, y + 34, 340, 66, ['RV pressure', 'Sheet: >80 mmHg', 'ACC/AHA 2025: RVSP >2/3 systemic'], 'b0', 'f-s')
+    b += _d40_note(y + 120, 'RVESVi >80 mL/m² appears in both. PS: balloon first; surgery for a dysplastic valve or annular hypoplasia.')
+    return svg(y + 132, b)
+
+
+# ------------------------------------------------------------------ ventricular thresholds
+
+def d40_lv_triggers():
+    """k1 'LV and RV thresholds at a glance': LVEF and LVESD triggers by lesion (ESC/EACTS 2025)."""
+    b = _d40_head('LV triggers: primary MR triggers at a higher LVEF and a smaller LVESD than AR')
+    # LVEF panel
+    x0, x1 = 170, 700
+
+    def X(v):
+        return x0 + (x1 - x0) * (v - 15) / 55
+    b += T(x0 - 14, 46, 'LVEF, %', 'f-s', 'end')
+    for v in (20, 50, 55, 60):
+        b += line(X(v), 50, X(v), 232, 'f-grid') + T(X(v), 46, f'{v}', 'f-s')
+    rows = [('AS', [(15, 50, 'warn', '<50%: I'), (50, 55, 'b1', 'IIa')], '<55%'),
+            ('AR', [(15, 50, 'warn', '≤50%: I'), (50, 55, 'b0', 'IIb')], '≤55%'),
+            ('Primary MR', [(15, 60, 'warn', '≤60%: I')], ''),
+            ('Ventricular SMR', [(20, 50, 'ok', 'TEER window: 20–50%')], '')]
+    y = 56
+    for lab, segs, _t in rows:
+        b += _d40_rect(x0, y, x1 - x0, 36, 'track', 4)
+        b += T(x0 - 14, y + 23, lab, 'f-n', 'end')
+        for a, c, cls, txt in segs:
+            b += _d40_cell(X(a), y, X(c) - X(a), 36, txt, cls)
+        y += 44
+    # LVESD panel
+    y += 18
+
+    def X2(v):
+        return x0 + (x1 - x0) * (v - 30) / 50
+    b += T(x0 - 14, y + 4, 'LVESD, mm', 'f-s', 'end')
+    for v in (40, 50, 70):
+        b += line(X2(v), y + 8, X2(v), y + 146, 'f-grid') + T(X2(v), y + 4, f'{v}', 'f-s')
+    y += 14
+    rows2 = [('Primary MR', [(40, 80, 'warn', '≥40 mm: I')]),
+             ('AR', [(50, 80, 'warn', '>50 mm: I')]),
+             ('Ventricular SMR', [(30, 70, 'ok', 'TEER only if ≤70 mm')])]
+    for lab, segs in rows2:
+        b += _d40_rect(x0, y, x1 - x0, 36, 'track', 4)
+        b += T(x0 - 14, y + 23, lab, 'f-n', 'end')
+        for a, c, cls, txt in segs:
+            b += _d40_cell(X2(a), y, X2(c) - X2(a), 36, txt, cls)
+        y += 44
+    y += 10
+    it = [('AR, indexed', ['LVESDi >25 mm/m²: I', 'LVESDi >22 mm/m²: IIb', 'LVESVi >45 mL/m²: IIb']),
+          ('Primary MR, indexed', ['LVESDi ≥20 mm/m²: I', 'LAVI ≥60 mL/m²', 'resting SPAP >50 mmHg']),
+          ('Index when', ['BSA <1.68 m²:', 'use indexed LV and', 'aortic dimensions']),
+          ('Right ventricle', ['TAPSE <17 mm', 'FAC <35% (2025: ≤35%)', 'TR: operate before', 'RV failure'])]
+    w = 167.5
+    for i, (h, sm) in enumerate(it):
+        x = 10 + i * (w + 10)
+        b += _d40_rect(x, y, w, 104, 'b0', 9) + T(x + w / 2, y + 22, h, 'f-n') + T(x + w / 2, y + 43, sm, 'f-s')
+    y += 12
+    b += _d40_note(y + 112, 'Classes are for asymptomatic patients (ESC/EACTS 2025). ACC/AHA 2020 for AR: LVEF ≤55% is Class I,')
+    b += _d40_note(y + 129, 'LVESD >50 mm is IIa, LVEDD >65 mm is IIb.')
+    return svg(y + 141, b)
+
+
+# ------------------------------------------------------------------ prostheses
+
+def d40_prosthetic_obstruction():
+    """k1 'Prosthetic valves: normal regurgitation, obstruction and deterioration'."""
+    b = _d40_head('Prosthesis: numbers that suggest obstruction, and normal washing volumes')
+    panels = [('Aortic prosthesis', 10, [('>4 m/s', ['peak velocity']), ('≥35 mmHg', ['mean gradient, or a rise', '≥20 mmHg from baseline']),
+                                         ('<0.25', ['Doppler velocity', 'index']), ('>100 ms', ['acceleration time', '(AT/ET >0.37)'])]),
+              ('Mitral prosthesis', 370, [('≥2.5 m/s', ['peak E velocity']), ('>10 mmHg', ['mean gradient']),
+                                          ('>200 ms', ['pressure half-time']), ('>2.5', ['VTI prosthesis ÷ LVOT:', 'obstruction or', 'significant regurgitation'])])]
+    for title, px, items in panels:
+        b += T(px + 170, 50, title, 'f-h')
+        for i, (big, sm) in enumerate(items):
+            x = px + (i % 2) * 173
+            y = 60 + (i // 2) * 96
+            b += _d40_rect(x, y, 167, 88, 'warn' if i < 2 else 'b0', 9)
+            b += T(x + 83.5, y + 26, big, 'f-h') + T(x + 83.5, y + 46, sm, 'f-s')
+    b += _d40_note(266, 'Aortic DVI <0.25 with a long acceleration time points to obstruction rather than high flow or mismatch.')
+    # CT density strip
+    y = 290
+    b += _d40_head('CT of a subprosthetic mass (supportive only)', y)
+    b += _d40_cell(170, y + 12, 265, 34, 'Thrombus: <145 HU', 'b1')
+    b += _d40_cell(435, y + 12, 265, 34, 'Pannus: ≥145 HU', 'warn')
+    b += T(435, y + 62, '145 HU', 'f-s')
+    # normal regurgitant volumes
+    y += 92
+    b += _d40_head('Normal regurgitation inside the sewing ring, mL per beat', y)
+    lab_w, span, vmax = 250, 380, 10
+    y += 10
+    for lab, lo, hi, note in [('Bileaflet', 5, 10, 'two jets per pivot'), ('Single tilting disc', 5, 9, 'small peripheral jets'), ('Caged ball', 2, 6, 'closing volume only')]:
+        b += T(lab_w - 10, y + 20, lab, '', 'end')
+        b += _d40_rect(lab_w, y + 4, span, 22, 'track', 4)
+        b += _d40_rect(lab_w + span * lo / vmax, y + 4, span * (hi - lo) / vmax, 22, 'b1', 4)
+        b += T(lab_w + span * hi / vmax + 8, y + 20, f'{lo}–{hi}', 'f-n', 'start')
+        b += T(lab_w + span * lo / vmax - 8, y + 20, note, 'f-s', 'end') if lo >= 5 else T(lab_w + span * hi / vmax + 44, y + 20, note, 'f-s', 'start')
+        y += 32
+    b += _d40_note(y + 18, 'Range bars from zero to 10 mL. Bioprosthesis: little or none. Medtronic Hall adds a central jet.')
+    return svg(y + 30, b)
+
+
+def d40_ppm_bands():
+    """k1 'Patient-prosthesis mismatch and paravalvular leak' (PPM table)."""
+    b = _d40_head('Patient-prosthesis mismatch: indexed EOA bands, and the lower bands when BMI is 30 or more')
+    x0, x1 = 170, 700
+
+    def strip(y, lab, lo, hi, sev, mod, lab_sev, lab_mod, lab_none):
+        def X(v):
+            return x0 + (x1 - x0) * (v - lo) / (hi - lo)
+        o = T(x0 - 14, y + 25, lab, 'f-n', 'end')
+        o += _d40_cell(x0, y, X(sev) - x0, 40, lab_sev, 'warn')
+        o += _d40_cell(X(sev), y, X(mod) - X(sev), 40, lab_mod, 'b1')
+        o += _d40_cell(X(mod), y, x1 - X(mod), 40, lab_none, 'ok')
+        o += T(X(sev), y + 56, lab_sev.split('≤')[1], 'f-n') + T(X(mod), y + 56, (lab_mod[0] if isinstance(lab_mod, list) else lab_mod).split('≤')[1], 'f-n')
+        return o
+    b += T(x1, 44, 'indexed EOA, cm²/m² (each strip on its own scale)', 'f-s', 'end')
+    b += strip(52, 'Aortic', 0.40, 1.00, 0.65, 0.85, 'Severe: ≤0.65', ['Moderate: ≤0.85', '(TSRA 0.66–0.85)'], 'None: >0.85')
+    b += strip(122, ['Aortic, BMI ≥30'], 0.40, 1.00, 0.55, 0.70, 'Severe: ≤0.55', 'Moderate: ≤0.70', 'Above 0.70')
+    b += strip(206, 'Mitral', 0.60, 1.40, 0.9, 1.2, 'Severe: ≤0.9', ['Moderate: ≤1.2', '(TSRA 0.91–1.2)'], 'None: >1.2')
+    b += strip(276, ['Mitral, BMI ≥30'], 0.60, 1.40, 0.75, 1.0, 'Severe: ≤0.75', 'Moderate: ≤1.0', 'Above 1.0')
+    y = 352
+    b += box(10, y, 340, 66, ['Small aortic annulus', 'surgical sizer ≤21 mm, or', 'CT annulus area ≤430 mm²'], 'b0', 'f-s')
+    b += box(370, y, 340, 66, ['Predicted EOAi ≤0.85: enlarge the root', 'or change the prosthesis. In the young, aim for a', 'bioprosthesis of 23 mm or more (valve-in-valve)'], 'b1', 'f-s')
+    return svg(y + 76, b)
+
+
+def _d40_wedge(cx, cy, r, a0, a1, cls):
+    """Pie wedge from fraction a0 to a1 of the circle, clockwise from 12 o'clock."""
+    def P(a):
+        t = 2 * math.pi * a - math.pi / 2
+        return cx + r * math.cos(t), cy + r * math.sin(t)
+    (xa, ya), (xb, yb) = P(a0), P(a1)
+    large = 1 if (a1 - a0) > 0.5 else 0
+    return f'<path d="M{cx} {cy} L{xa:.1f} {ya:.1f} A{r} {r} 0 {large} 1 {xb:.1f} {yb:.1f} Z" class="f-{cls}"/>'
+
+
+def _d40_donut(cx, cy, cuts):
+    r = 66
+    o = _d40_wedge(cx, cy, r, 0, cuts[0], 'ok') + _d40_wedge(cx, cy, r, cuts[0], cuts[1], 'b1') + _d40_wedge(cx, cy, r, cuts[1], 1, 'warn')
+    o += f'<circle cx="{cx}" cy="{cy}" r="42" class="f-lumen"/>'
+    for a in cuts:
+        t = 2 * math.pi * a - math.pi / 2
+        o += T(cx + (r + 20) * math.cos(t), cy + (r + 20) * math.sin(t) + 4, f'{int(a * 100)}%', 'f-n')
+    return o
+
+
+def d40_pvl_grading():
+    """k1 'Patient-prosthesis mismatch and paravalvular leak' (PVL tables)."""
+    b = _d40_head('Paravalvular leak: how much of the ring, and how to tell it from a washing jet')
+    b += T(120, 46, 'Surgical aortic prosthesis', 'f-n') + T(350, 46, 'Some transcatheter trials', 'f-n')
+    b += _d40_donut(120, 140, (0.10, 0.30)) + _d40_donut(350, 140, (0.10, 0.20))
+    b += T(120, 144, 'sewing ring', 'f-s') + T(350, 144, 'ring', 'f-s')
+    for cx, mod, sev in ((120, '10–29%', '≥30%'), (350, '10–19%', '≥20%')):
+        b += _d40_rect(cx - 104, 232, 64, 40, 'ok') + T(cx - 72, 249, ['Mild', '<10%'], 'f-s')
+        b += _d40_rect(cx - 34, 232, 68, 40, 'b1') + T(cx, 249, ['Moderate', mod], 'f-s')
+        b += _d40_rect(cx + 40, 232, 64, 40, 'warn') + T(cx + 72, 249, ['Severe', sev], 'f-s')
+    # schematic: washing jets inside the ring, leak outside it
+    cx, cy = 590, 140
+    b += T(cx, 46, 'En face (arrangement schematic)', 'f-n')
+    b += f'<circle cx="{cx}" cy="{cy}" r="62" class="f-b0"/><circle cx="{cx}" cy="{cy}" r="46" class="f-lumen"/>'
+    b += line(cx - 12, cy - 44, cx - 12, cy + 44) + line(cx + 12, cy - 44, cx + 12, cy + 44)
+    for dy in (-38, 38):
+        for dx in (-12, 12):
+            b += f'<circle cx="{cx + dx}" cy="{cy + dy}" r="5" class="f-b1"/>'
+    a0, a1 = math.radians(-25), math.radians(45)
+    pi, po = (lambda a: (cx + 63 * math.cos(a), cy + 63 * math.sin(a))), (lambda a: (cx + 63 * math.cos(a), cy + 63 * math.sin(a)))
+    (xa, ya), (xb, yb) = pi(a0), po(a1)
+    b += f'<path d="M{xa:.1f} {ya:.1f} A63 63 0 0 1 {xb:.1f} {yb:.1f} A46 46 0 0 0 {xa:.1f} {ya:.1f} Z" class="f-warn"/>'
+    b += T(cx, 226, 'Washing jets: inside, at the hinges', 'f-s')
+    b += T(cx, 243, 'Leak: crescent outside the ring', 'f-s')
+    y = 290
+    b += box(10, y, 340, 104, ['Washing jet', 'Inside the ring, at the hinges', 'Multiple, symmetrical, low momentum,', 'uniform colour; can look up to 5 cm long', 'No associated signs'], 'b1', 'f-s')
+    b += box(370, y, 340, 104, ['Paravalvular leak', 'Outside the ring', 'Usually single, eccentric, crescentic neck, mosaic,', 'convergence zone beyond the valve', 'Rocking: usually >40% of ring dehisced; haemolysis'], 'warn', 'f-s')
+    b += _d40_note(y + 124, 'Jet neck as a share of the ring over-calls multiple small jets and under-calls a single wide jet: add vena')
+    b += _d40_note(y + 141, 'contracta, flow reversal and ventricular size. A new leak is endocarditis until proved otherwise.')
+    return svg(y + 153, b)
+
+
+# ------------------------------------------------------------------ endocarditis
+
+def d40_ie_surgery():
+    """k1 'Endocarditis: echo findings that trigger surgery' (ESC 2023)."""
+    b = _d40_head('Endocarditis: which echo finding, how soon, which class (ESC 2023)')
+    b += box(10, 34, 700, 40, 'Emergency, within 24 h', 'warn', 'f-h')
+    b += _d40_rect(10, 80, 700, 44, 'b0', 9)
+    b += T(22, 99, ['Severe acute regurgitation, obstruction or fistula', 'with refractory pulmonary oedema or shock'], 'f-s', 'start') + T(698, 107, 'I B', 'f-n', 'end')
+    b += box(10, 136, 700, 40, 'Urgent, 3–5 days (left-sided native or prosthetic valve)', 'b1', 'f-h')
+    rows = [(['Severe regurgitation or obstruction with HF symptoms', 'or poor haemodynamic tolerance on echo'], 'I B'),
+            (['Abscess, false aneurysm, fistula, enlarging vegetation,', 'prosthetic dehiscence, new AV block'], 'I B'),
+            (['Persistent positive cultures >1 week despite antibiotics'], 'IIa B'),
+            (['Prosthetic valve IE due to S. aureus or non-HACEK Gram-negatives'], 'IIa C')]
+    y = 182
+    for txt, cl in rows:
+        h = 44 if len(txt) == 2 else 30
+        b += _d40_rect(10, y, 700, h, 'b0', 9)
+        b += T(22, y + 19, txt, 'f-s', 'start') + T(698, y + h / 2 + 5, cl, 'f-n', 'end')
+        y += h + 6
+    # vegetation size strip
+    y += 12
+    b += _d40_head('Vegetation size', y)
+    x0, x1 = 30, 690
+
+    def X(v):
+        return x0 + (x1 - x0) * v / 40
+    y += 12
+    b += _d40_rect(x0, y, X(10) - x0, 26, 'track', 4)
+    b += _d40_cell(X(10), y, X(20) - X(10), 26, '≥10 mm', 'b1') + _d40_cell(X(20), y, X(30) - X(20), 26, '>20 mm', 'b1') + _d40_cell(X(30), y, x1 - X(30), 26, '>30 mm', 'warn')
+    for v in (10, 20, 30):
+        b += T(X(v), y + 42, f'{v} mm', 'f-s')
+    y += 52
+    b += box(10, y, 226, 116, ['Left-sided, ≥10 mm: urgent', 'after ≥1 embolic episode', 'despite antibiotics: I B', 'with another indication: I C', 'no severe dysfunction or', 'embolism, low risk: IIb B'], 'b0', 'f-s')
+    b += box(247, y, 226, 116, ['Right-sided, >20 mm', 'residual tricuspid vegetation', 'after recurrent septic', 'pulmonary emboli: I C', '(older sheet row: ≥20 mm)'], 'b0', 'f-s')
+    b += box(484, y, 226, 116, ['>30 mm', 'neurological risk', 'particularly high'], 'warn', 'f-s')
+    y += 128
+    b += _d40_note(y + 8, 'Right-sided IE also: RV dysfunction from acute severe TR unresponsive to diuretics (I B); ventilation after')
+    b += _d40_note(y + 25, 'recurrent emboli (I B); left-sided involvement (I C); bacteraemia after ≥1 week (IIa C).')
+    b += _d40_note(y + 42, 'Non-urgent surgery: during the same admission.')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ TOE
+
+def d40_toe_angles():
+    """k1 'TOE: key views': multiplane angle for each view (ASE/SCA 2013 angles as corrected in the notes)."""
+    b = _d40_head('TOE views by multiplane angle: where to turn the dial')
+    x0, x1 = 196, 446
+
+    def X(v):
+        return x0 + (x1 - x0) * v / 180
+    views = [('ME four-chamber', 10, 20, 'Both ventricles; A2/P2', 'b1'),
+             ('ME AV short axis', 25, 45, 'Cusps, planimetry, ostia', 'b1'),
+             ('ME commissural', 50, 70, 'P3, A2, P1; localises a prolapse', 'b1'),
+             ('ME RV inflow-outflow', 50, 70, 'TV, RVOT, PV; TR velocity', 'b1'),
+             ('ME two-chamber', 80, 100, 'Inferior and anterior walls; appendage', 'b1'),
+             ('ME bicaval', 90, 110, 'Septum, PFO, venous cannula and wire', 'b1'),
+             ('ME long axis', 120, 140, 'P2 and A2; LVOT, sinuses; vena contracta', 'b1'),
+             ('TG mid-papillary SAX', 0, 20, 'All three coronary territories; filling', 'warn'),
+             ('Deep TG five-chamber', 0, 20, 'AV and LVOT gradients; PVL', 'warn')]
+    top = 52
+    n = len(views)
+    for v in (0, 45, 90, 135, 180):
+        b += line(X(v), top - 4, X(v), top + n * 30 + 2, 'f-grid') + T(X(v), top - 10, f'{v}°', 'f-s')
+    y = top
+    for lab, lo, hi, use, cls in views:
+        b += T(x0 - 12, y + 18, lab, '', 'end')
+        b += _d40_rect(X(lo), y + 4, X(hi) - X(lo), 20, cls, 4)
+        b += T(X(hi) + 6, y + 18, f'{lo}–{hi}°', 'f-n', 'start') if hi < 120 else T(X(lo) - 6, y + 18, f'{lo}–{hi}°', 'f-n', 'end')
+        b += T(458, y + 18, use, 'f-s', 'start')
+        if lab == 'ME long axis':
+            b += line(10, y + 31, 710, y + 31, 'f-dash')
+            y += 4
+        y += 30
+    y += 12
+    b += box(10, y, 340, 66, ['Descending aorta SAX/LAX: 0/90°', 'Upper oesophageal arch: 0° and 70–90°', 'Atheroma, dissection, IABP tip, AR flow reversal'], 'b0', 'f-s')
+    b += box(370, y, 340, 66, ['Blind spot: distal ascending aorta and', 'proximal arch (trachea), so scan epiaortically', 'Focused study 11 views; full examination 28'], 'warn', 'f-s')
+    b += _d40_note(y + 86, 'Mid-oesophageal views above the dashed line, transgastric below.')
+    b += _d40_note(y + 103, 'Four-chamber: about 10–20°, turned from 0° to drop the LVOT.')
+    return svg(y + 115, b)
+
+
+def d40_theatre_measures():
+    """k1 'TOE in theatre: measurements and acceptance criteria': where the repair measurements are taken."""
+    b = _d40_head('Post-repair TOE: where coaptation length and effective height are measured')
+    b += _d40_note(42, 'Arrangement schematics, not to scale. Left: mitral repair in systole. Right: aortic valve repair in diastole.')
+    # ---- mitral: annular plane at y=110, leaflets meet and run together below it
+    b += T(180, 68, 'Mitral repair', 'f-h')
+    b += line(20, 112, 264, 112, 'f-dash') + T(20, 104, 'Annular plane', 'f-s', 'start')
+    b += T(144, 96, 'LA', 'f-n') + T(144, 250, 'LV', 'f-n')
+    b += '<path d="M34 112 C84 118 124 130 140 150 L140 206" class="f-l" style="stroke-width:4"/>'
+    b += '<path d="M254 112 C214 118 168 128 148 150 L148 206" class="f-l" style="stroke-width:4"/>'
+    b += T(56, 142, 'Anterior', 'f-s') + T(236, 142, 'Posterior', 'f-s')
+    b += _d40_dim(166, 152, 166, 204)
+    b += T(176, 176, ['Coaptation length', '5–8 mm'], 'f-n', 'start')
+    b += box(10, 270, 340, 84, ['Accept', 'No more than mild MR · mean gradient <5 mmHg', 'coaptation length 5–8 mm · no SAM', 'Carpentier rule: A2–P2 height ≥8 mm, trivial MR'], 'ok', 'f-s')
+    b += box(10, 362, 340, 66, ['Go back on bypass', 'More than mild MR, gradient >5 mmHg,', 'short coaptation, or persistent SAM'], 'warn', 'f-s')
+    # ---- aortic: basal ring at y=210, cusps rise to meet in the midline
+    cx = 536
+    b += T(cx, 68, 'Aortic valve repair', 'f-h')
+    b += f'<path d="M{cx - 46} 84 L{cx - 46} 120 C{cx - 68} 140 {cx - 68} 184 {cx - 44} 212 L{cx - 44} 250" class="f-l"/>'
+    b += f'<path d="M{cx + 46} 84 L{cx + 46} 120 C{cx + 68} 140 {cx + 68} 184 {cx + 44} 212 L{cx + 44} 250" class="f-l"/>'
+    b += line(cx - 70, 212, cx + 70, 212, 'f-dash')
+    b += f'<path d="M{cx - 44} 212 C{cx - 28} 214 {cx - 8} 200 {cx - 4} 176 L{cx - 4} 148" class="f-l" style="stroke-width:4"/>'
+    b += f'<path d="M{cx + 44} 212 C{cx + 28} 214 {cx + 8} 200 {cx + 4} 176 L{cx + 4} 148" class="f-l" style="stroke-width:4"/>'
+    b += T(cx, 100, 'Aorta', 'f-n') + T(cx, 244, 'LVOT', 'f-n')
+    # coaptation length (contact zone 148..176)
+    b += _d40_dim(cx + 18, 148, cx + 18, 176)
+    b += T(cx + 80, 150, ['Coaptation', 'length ≥4 mm'], 'f-n', 'start') + line(cx + 22, 160, cx + 76, 156, 'f-dash')
+    # effective height: ring plane to top of coaptation
+    b += _d40_dim(cx - 18, 148, cx - 18, 210)
+    b += T(cx - 80, 150, ['Effective', 'height 9–10 mm'], 'f-n', 'end') + line(cx - 22, 172, cx - 76, 160, 'f-dash')
+    b += T(cx + 76, 216, 'Basal ring', 'f-s', 'start')
+    b += box(370, 270, 340, 84, ['Accept (EACTS 2026)', 'AR grade ≤1 and central · coaptation ≥4 mm', 'effective height ≥9 mm · gradient ≤15/30 mmHg', 'annulus 21–24 mm'], 'ok', 'f-s')
+    b += box(370, 362, 340, 66, ['Go back on bypass', 'AR >grade 1 or eccentric · coaptation <4 mm', 'effective height <9 mm (prolapse) · annulus 26–27 mm'], 'warn', 'f-s')
+    b += _d40_note(448, 'Before repair: cusp geometric height retracted if ≤16 mm (tricuspid) or ≤19 mm (bicuspid); basal ring ≥26 mm')
+    b += _d40_note(465, 'predicts failure without annuloplasty. Anaesthesia under-grades regurgitation, often by a full grade:')
+    b += _d40_note(482, 'decide on the awake study, or restore BP before judging.')
+    return svg(494, b)
+
+
+# ------------------------------------------------------------------ pericardium
+
+def _d40_peaks(x, y, hs, cls='f-l'):
+    """A row of systolic pressure peaks of the given heights."""
+    d = f'M{x} {y}'
+    for i, h in enumerate(hs):
+        xa = x + i * 44
+        d += f' L{xa + 6} {y} C{xa + 12} {y - h} {xa + 28} {y - h} {xa + 34} {y} L{xa + 44} {y}'
+    return f'<path d="{d}" class="{cls}"/>'
+
+
+def d40_constriction_restriction():
+    """k1 'Constriction against restriction'."""
+    b = _d40_head('Constriction against restriction: the echo and catheter discriminators')
+    # medial e' strip
+    x0, x1 = 170, 700
+
+    def X(v):
+        return x0 + (x1 - x0) * v / 14
+    b += T(x0 - 14, 66, 'Medial e′, cm/s', 'f-n', 'end')
+    b += _d40_cell(x0, 46, X(6) - x0, 34, 'Restriction: ≤6', 'warn')
+    b += _d40_rect(X(6), 46, X(8) - X(6), 34, 'track', 4)
+    b += _d40_cell(X(8), 46, x1 - X(8), 34, 'Constriction: preserved, Mayo >8', 'b1')
+    b += T(X(6), 96, '6', 'f-n') + T(X(8), 96, '8', 'f-n')
+    # two panels with ventricular pressure peaks
+    for px, title, lv, rv, word, cls in ((10, 'Constriction', (40, 28, 40, 28), (14, 24, 14, 24), 'Discordant (ventricular interdependence)', 'b1'),
+                                         (370, 'Restriction', (40, 30, 40, 30), (22, 13, 22, 13), 'Concordant', 'b0')):
+        b += _d40_rect(px, 112, 340, 190, cls, 10)
+        b += T(px + 170, 134, title, 'f-h')
+        b += T(px + 14, 170, 'LV', 'f-n', 'start') + _d40_peaks(px + 60, 190, lv)
+        b += T(px + 14, 232, 'RV', 'f-n', 'start') + _d40_peaks(px + 60, 240, rv, 'f-cut')
+        b += line(px + 60, 248, px + 236, 248, 'f-grid')
+        b += T(px + 170, 268, 'systolic peaks through the respiratory cycle', 'f-s')
+        b += T(px + 170, 290, word, 'f-n')
+    b += box(10, 312, 340, 138, ['Annulus reversus: medial e′ > lateral e′ in 75%', 'Septal bounce or respiratory shift', 'Hepatic vein expiratory diastolic', 'reversal ratio >0.78', 'Respiratory variation: mitral E >25%,', 'tricuspid E >40%', 'Pericardium of normal thickness in up to 20%'], 'b0', 'f-s')
+    # square root sign
+    b += _d40_rect(370, 312, 340, 138, 'b0', 9)
+    b += T(540, 332, 'Catheter in constriction', 'f-n')
+    b += '<path d="M396 394 L412 394 L424 414 L442 374 L500 374" class="f-l" style="stroke-width:2.5"/>'
+    b += T(448, 438, 'Square root sign', 'f-s')
+    b += T(520, 360, ['Equal end-diastolic', 'pressures', 'RVEDP >1/3 RVSP', '(95% sensitive)'], 'f-s', 'start')
+    b += _d40_note(470, 'Pressure traces are arrangement schematics. Mayo criteria: septal bounce plus e′ >8 cm/s or hepatic vein')
+    b += _d40_note(487, 'ratio >0.78. The respiratory-pressure row comes from an unchecked FRCS Atlas draft.')
+    return svg(499, b)
+
+
+# ---- figs_D41.py
+
+
+
+# ---------------------------------------------------------------- helpers
+
+def _d41_rect(x, y, w, h, cls, rx=6):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _d41_cell(x, y, w, h, cls, lines, tcls='f-s', head=None):
+    """Rounded cell with an optional bold first line and small lines under it."""
+    if isinstance(lines, str):
+        lines = [lines]
+    out = _d41_rect(x, y, w, h, cls)
+    n = len(lines) + (1 if head else 0)
+    ty = y + h / 2 - (n - 1) * 8.5 + 5
+    if head:
+        out += T(x + w / 2, ty, head, 'f-h')
+        ty += 17
+    out += T(x + w / 2, ty, lines, tcls)
+    return out
+
+
+def _d41_num(x, y, n):
+    return f'<circle cx="{x}" cy="{y}" r="10" class="f-b1"/>' + T(x, y + 5, str(n), 'f-h')
+
+
+def _d41_dim(x1, y1, x2, y2):
+    return (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="f-l" '
+            'marker-start="url(#ah)" marker-end="url(#ah)"/>')
+
+
+def _d41_lbox(x, y, w, h, lines, cls='b0', head=None, n=None):
+    """Left-aligned text box, optional bold heading and number marker."""
+    out = _d41_rect(x, y, w, h, cls, 9)
+    tx = x + 12
+    if n is not None:
+        out += _d41_num(x + 18, y + 19, n)
+        tx = x + 36
+    ty = y + 23
+    if head:
+        out += T(tx, ty, head, 'f-h', 'start')
+        ty += 18
+    out += T(tx if not head else x + 12, ty, lines, 'f-s', 'start')
+    return out
+
+
+def _d41_aorta_cane(cx, cy, r, y_asc, y_desc, w=26):
+    d = f'M{cx - r} {y_asc} L{cx - r} {cy} A{r} {r} 0 0 1 {cx + r} {cy} L{cx + r} {y_desc}'
+    return f'<path d="{d}" class="f-vessel" style="stroke-width:{w}"/>'
+
+
+# ================================================================ k24
+
+def d41_annulus_plane():
+    b = T(12, 20, 'TAVI CT: what is measured in the annulus plane (systole, 30 to 40% of R-R, double-oblique)', 'f-h', 'start')
+    cx, cy = 150, 138
+    b += f'<ellipse cx="{cx}" cy="{cy}" rx="104" ry="76" class="f-b1"/>'
+    b += f'<ellipse cx="{cx}" cy="{cy}" rx="112" ry="84" class="f-dash"/>'
+    b += T(cx, cy - 4, 'AREA', 'f-h') + T(cx, cy + 14, 'inside the outline', 'f-s')
+    b += T(cx, 44, 'PERIMETER (length of the outline)', 'f-s')
+    b += T(cx, 244, ['Diastolic sizing undersizes'], 'f-s')
+    x = 290
+    b += _d41_lbox(x, 34, 420, 50, ['Annulus area about 273 to 683 mm²'], 'b0', 'Balloon-expandable: sized on area')
+    b += _d41_lbox(x, 92, 420, 50, ['Perimeter-derived diameter about 18 to 30 mm'], 'b0', 'Self-expanding: sized on perimeter')
+    b += _d41_lbox(x, 150, 420, 68, ['Mismatch risk: root enlargement, stentless or sutureless valve,',
+                                 'supra-annular TAVI. Predicted indexed EOA 0.85 cm²/m² or less',
+                                 ], 'warn', 'Small annulus: area 430 mm² or less, or sizer 21 mm or less')
+    b += T(x + 12, 236, 'Outside either range favours surgery. Indexed EOA 0.65 or less = severe mismatch.', 'f-s', 'start')
+    # area scale
+    y = 262
+    b += T(12, y + 4, 'Annulus area, mm²', 'f-h', 'start')
+    x0, x1, v0, v1 = 60, 660, 200, 700
+    X = lambda v: x0 + (x1 - x0) * (v - v0) / (v1 - v0)
+    b += _d41_rect(x0, y + 16, x1 - x0, 24, 'track', 4)
+    b += _d41_rect(X(273), y + 16, X(683) - X(273), 24, 'ok', 4)
+    b += T((X(430) + X(683)) / 2, y + 33, 'balloon-expandable range', 'f-s')
+    b += line(X(430), y + 10, X(430), y + 46, 'f-cut')
+    for v, lab in [(273, '273'), (430, '430: small at or below'), (683, '683')]:
+        b += T(X(v), y + 60, lab, 'f-n')
+    # oversizing and access
+    y2 = y + 82
+    b += T(12, y2 + 4, 'Oversizing by annular calcium (risk: annular rupture)', 'f-h', 'start')
+    for i, (big, small, cls) in enumerate([('10%', 'minimal calcium', 'ok'), ('5%', 'moderate calcium', 'b1'), ('True size', 'severe calcium', 'warn')]):
+        xx = 12 + i * 130
+        b += _d41_rect(xx, y2 + 14, 120, 58, cls, 9) + T(xx + 60, y2 + 40, big, 'f-n') + T(xx + 60, y2 + 58, small, 'f-s')
+    ax, ay, r = 450, y2 + 44, 26
+    b += f'<circle cx="{ax}" cy="{ay}" r="{r}" class="f-lumen"/>'
+    b += f'<path d="M{ax} {ay - r - 4} A{r + 4} {r + 4} 0 1 1 {ax - r - 4} {ay}" class="f-cut" style="stroke-width:5"/>'
+    b += _d41_dim(ax - r + 3, ay, ax + r - 3, ay)
+    b += T(ax + 46, y2 + 22, ['Iliofemoral lumen 5.0 to 5.5 mm', 'or more for 14 Fr sheaths;', 'calcium over 270° (red arc)', 'unfavourable: other access or surgery'], 'f-s', 'start')
+    return svg(y2 + 86, b)
+
+
+def d41_ct_phases():
+    b = T(12, 20, 'Which CT phases answer which question', 'f-h', 'start')
+    cols = [(306, 'Non-contrast'), (408, 'Arterial'), (510, 'Delayed'), (612, 'ECG gating')]
+    for x, lab in cols:
+        b += T(x + 48, 44, lab, 'f-h')
+    rows = [('Suspected dissection', 'carotids to femorals (class I)', ['first', 'then', None, 'do not wait for it'], ['ok', 'ok', None, 'warn']),
+            ('Root and ascending', 'EACTS/STS 2024', [None, None, None, 'triggered or fast'], [None, None, None, 'ok']),
+            ('Arch and descending', '', [None, None, None, 'not needed'], [None, None, None, 'b0']),
+            ('Redo surgery (grafts)', 'calcium: non-contrast shows it best', ['calcium', 'contrast', None, 'gated'], ['b1', 'ok', None, 'ok']),
+            ('After EVAR or TEVAR', 'three phases', ['yes', 'yes', 'finds type II leak', None], ['ok', 'ok', 'ok', None]),
+            ('Bleeding after surgery', 'never delay re-exploration if unstable', [None, 'contrast blush', 'blush grows', None], [None, 'ok', 'warn', None])]
+    y = 54
+    for name, sub, cells, cl in rows:
+        b += line(12, y, 708, y, 'f-grid')
+        b += T(12, y + (20 if sub else 28), name, 'f-h', 'start')
+        if sub:
+            b += T(12, y + 36, sub, 'f-s', 'start')
+        for (x, _), c, k in zip(cols, cells, cl):
+            if c:
+                b += _d41_cell(x, y + 8, 96, 30, k, c)
+        y += 46
+    b += line(12, y, 708, y, 'f-grid')
+    b += T(12, y + 18, 'Sternal infection CT: gas and fluid are normal for 2 to 3 weeks.', 'f-s', 'start')
+    # R-R strip
+    y += 44
+    b += T(12, y, 'Where in the R-R interval to acquire (% of R-R)', 'f-h', 'start')
+    x0, x1 = 60, 560
+    X = lambda v: x0 + (x1 - x0) * v / 100
+    ya = y + 30
+    b += line(x0, ya + 62, x1, ya + 62)
+    for v in (0, 30, 35, 40, 45, 70, 80, 100):
+        b += line(X(v), ya + 58, X(v), ya + 66) + T(X(v), ya + 82, str(v), 'f-s')
+    b += T(x0 - 8, ya + 66, 'R', 'f-h', 'end') + T(x1 + 8, ya + 66, 'R', 'f-h', 'start')
+    b += _d41_rect(X(30), ya - 6, X(40) - X(30), 22, 'b1', 4) + T(X(40) + 8, ya + 10, 'TAVI annulus: systole, 30 to 40%', 'f-s', 'start')
+    b += _d41_rect(X(35), ya + 24, X(45) - X(35), 22, 'warn', 4)
+    b += T(X(35) - 8, ya + 40, 'Coronary CTA above about 70/min:', 'f-s', 'end')
+    b += _d41_rect(X(70), ya + 24, X(80) - X(70), 22, 'ok', 4)
+    b += T(X(45) + 6, ya + 40, 'end-systole', 'f-s', 'start')
+    b += T(X(80) + 8, ya + 34, ['Coronary CTA at slow rates:', 'mid-diastole, 70 to 80%'], 'f-s', 'start')
+    b += T(12, ya + 108, ['Coronary CTA target rate under 65. Dose: prospective gating 1 to 5 mSv against retrospective 8 to 15 mSv',
+                          '(range unchecked in the notes; one paired 64-slice study gave 4.1 against 20.0 mSv).'], 'f-s', 'start')
+    return svg(ya + 136, b)
+
+
+def d41_reentry_sagittal():
+    b = T(12, 20, 'Redo sternotomy CT: the gap behind the sternum, and what changes the cannulation plan', 'f-h', 'start')
+    b += T(150, 42, 'Side view, front on the left. Arrangement schematic.', 'f-s')
+    # sternum
+    b += _d41_rect(52, 60, 18, 270, 'b1', 8) + T(61, 348, 'Sternum', 'f-s')
+    # aorta and RV
+    b += '<path d="M200 66 C200 110 176 130 160 168" class="f-vessel" style="stroke-width:46"/>'
+    b += T(214, 92, 'Aorta', 'f-h')
+    b += '<ellipse cx="170" cy="252" rx="72" ry="64" class="f-b0"/>' + T(176, 256, 'RV', 'f-h')
+    # graft
+    b += '<path d="M178 104 C120 110 84 150 82 200 C82 236 96 262 112 280" class="f-cut" style="stroke-width:3"/>'
+    b += T(112, 136, 'Graft', 'f-s', 'end')
+    # gap marker
+    b += line(70, 300, 70, 316, 'f-grid') + line(108, 296, 108, 316, 'f-grid')
+    b += _d41_dim(72, 312, 106, 312)
+    b += T(40, 372, ['Sternum to RV, aorta or graft:', 'under 10 mm, or adherent'], 'f-n', 'start')
+    b += arrow(110, 356, 92, 318)
+    x, w = 310, 400
+    b += _d41_lbox(x, 34, w, 62, ['Gap under 10 mm, structure adherent to the sternum,', 'or a patent graft across the midline'], 'warn', 'High-risk re-entry')
+    b += _d41_lbox(x, 104, w, 78, ['Expose or cannulate peripherally before sternotomy.', 'Patent LIMA or vein graft crossing the midline:',
+                               'consider a non-sternotomy approach'], 'b1', 'Then')
+    b += _d41_lbox(x, 190, w, 62, ['On TOE or epiaortic scan, mobile or over 4 to 5 mm thick:', 'change cannulation and clamp'], 'b0', 'Aortic atheroma')
+    b += _d41_lbox(x, 260, w, 62, ['Mobile or protruding: avoid retrograde femoral perfusion', 'in minimally invasive surgery'], 'b0', 'Aorto-iliac atheroma or tortuosity')
+    b += _d41_lbox(x, 330, w, 46, ['Circumferential ascending calcium: clamp unsafe; favours TAVI'], 'b0', 'Porcelain aorta')
+    b += T(12, 408, 'Non-contrast CT shows calcium best; a contrast, gated scan shows the grafts before a redo.', 'f-s', 'start')
+    return svg(420, b)
+
+
+def d41_double_oblique():
+    b = T(12, 20, 'Aortic CT: measure perpendicular to the centreline, not on the axial slice', 'f-h', 'start')
+    path = 'M110 300 C110 230 200 222 200 164 C200 108 130 100 140 44'
+    b += f'<path d="{path}" class="f-vessel" style="stroke-width:42"/>'
+    b += f'<path d="{path}" class="f-dash"/>'
+    b += T(78, 300, 'centreline', 'f-s', 'end')
+    # axial (horizontal) cut and perpendicular cut at the oblique part (about 155, 232)
+    b += line(96, 234, 226, 234, 'f-cut') + T(232, 238, 'Axial slice', 'f-n', 'start')
+    b += line(128, 204, 184, 264) + T(190, 276, 'Perpendicular plane', 'f-n', 'start')
+    b += T(190, 293, '(double-oblique)', 'f-s', 'start')
+    # insets
+    b += '<ellipse cx="420" cy="84" rx="50" ry="29" class="f-warn"/>' + _d41_dim(373, 84, 467, 84)
+    b += T(484, 74, ['Axial cut through a curve:', 'oval; diameter overestimated', 'in a tortuous aorta'], 'f-s', 'start')
+    b += '<circle cx="420" cy="170" r="29" class="f-ok"/>' + _d41_dim(394, 170, 446, 170)
+    b += T(484, 160, ['Perpendicular to the centreline:', 'true cross-section. Gated scan,', 'one consistent phase every time'], 'f-s', 'start')
+    b += _d41_lbox(350, 216, 360, 96, ['Root: maximum sinus-to-sinus.', 'Measurement error about 2 mm: under 3 mm is not growth',
+                                   'unless confirmed. Growth: 5 mm in a year, or 3 mm/year for',
+                                   'two years (American); over 3 mm/year (EACTS/STS)'], 'b0', 'Reading the number')
+    y = 338
+    b += T(12, y, 'What the diameter means (mm)', 'f-h', 'start')
+    items = [('45', ['Refer; replace', 'at AVR'], 'b0'), ('50', ['Root phenotype, BAV', 'with risk, Marfan'], 'b1'),
+             ('over 52', ['Ascending phenotype,', 'low risk'], 'b1'), ('55', ['All'], 'warn'), ('arch over 45', ['Proximal arch:', 'add hemiarch'], 'ok')]
+    wd = 132
+    for i, (big, small, cls) in enumerate(items):
+        x = 10 + i * (wd + 10)
+        b += _d41_rect(x, y + 12, wd, 78, cls, 9) + T(x + wd / 2, y + 36, big, 'f-n') + T(x + wd / 2, y + 56, small, 'f-s')
+    b += T(12, y + 112, 'Size for body: area/height 10 cm²/m or more (American); annulus to innominate over 11 cm (EACTS/STS).', 'f-s', 'start')
+    return svg(y + 124, b)
+
+
+def d41_nodule_size():
+    b = T(12, 20, 'Nodule size and growth thresholds: BTS 2015 beside Fleischner 2017 (cells not to scale)', 'f-h', 'start')
+    x0, wt = 150, 560
+    rows = [('BTS 2015, solid', [('Under 5 mm or 80 mm³', ['Discharge'], 'ok'), ('5 to under 6 mm', ['CT at 1 year'], 'b0'),
+                                 ('6 mm or 80 mm³ and over', ['(below 8 mm / 300 mm³)', 'CT at 3 months'], 'b1'),
+                                 ('8 mm or 300 mm³ and over', ['Brock risk model'], 'warn')]),
+            ('Fleischner 2017,', [('Under 6 mm', ['(under 100 mm³)'], 'ok'), ('6 to 8 mm', ['(100 to 250 mm³)', 'CT at 6 to 12 months'], 'b1'),
+                                  ('Over 8 mm', ['(over 250 mm³) CT, PET', 'or sampling at 3 months'], 'warn')]),
+            ('BTS, sub-solid', [('Under 5 mm', ['Discharge'], 'ok'), ('5 mm or more', ['CT at 3 months'], 'b1'),
+                                ('Solid part 6 mm or more', ['Biopsy or resect'], 'warn')]),
+            ('Perifissural', [('Under 10 mm, typical', ['No follow-up'], 'ok')])]
+    y = 34
+    for name, cells in rows:
+        b += T(12, y + 30, name, 'f-h', 'start')
+        if name.startswith('Fleischner'):
+            b += T(12, y + 47, 'incidental', 'f-h', 'start')
+        n = len(cells)
+        w = (wt - (n - 1) * 8) / n if n > 1 else 200
+        for i, (head, lines, cls) in enumerate(cells):
+            b += _d41_cell(x0 + i * (w + 8), y, w, 66, cls, lines, head=head)
+        y += 76
+    # doubling time, to scale
+    y += 6
+    b += T(12, y + 4, 'Volume doubling time, days (to scale)', 'f-h', 'start')
+    xa, xb = 60, 660
+    X = lambda v: xa + (xb - xa) * v / 1000
+    yy = y + 16
+    for a, z, lab, cls in [(0, 400, '400 or less: work up', 'warn'), (400, 600, '400 to 600: indeterminate', 'b1'), (600, 1000, 'Over 600: very low risk', 'ok')]:
+        b += _d41_rect(X(a) + 1, yy, X(z) - X(a) - 2, 30, cls) + T((X(a) + X(z)) / 2, yy + 20, lab, 'f-s')
+    b += line(X(800), yy - 4, X(800), yy + 40, 'f-cut') + T(X(800), yy + 56, 'sub-solid: doubling over 800 days', 'f-s')
+    for v in (0, 400, 600):
+        b += T(X(v), yy + 46, str(v), 'f-s')
+    b += T(12, yy + 80, ['Localise before resection if under 10 mm, sub-solid, or over 10 mm deep to the pleura.',
+                         'CT biopsy: sensitivity about 90%; pneumothorax 15 to 25%; drain about 5%.'], 'f-s', 'start')
+    return svg(yy + 108, b)
+
+
+def _d41_d41_px(v, x0=200, wd=500):
+    """Stretched probability axis: 0 to 15% takes 46% of the width."""
+    if v <= 15:
+        return x0 + wd * 0.46 * v / 15
+    return x0 + wd * 0.46 + wd * 0.54 * (v - 15) / 85
+
+
+def d41_nodule_risk():
+    b = T(12, 20, 'Where the nodule risk models cut: probability of malignancy (stretched axis)', 'f-h', 'start')
+    X = _d41_d41_px
+    y0 = 50
+    b += line(X(0), y0, X(100), y0)
+    for v in (0, 5, 10, 15, 65, 70, 100):
+        b += line(X(v), y0 - 5, X(v), y0 + 5) + T(X(v), y0 - 10, f'{v}%', 'f-s')
+    rows = [('Brock (BTS)', '8 mm or 300 mm³ and over', [(0, 10, ['Under 10%:', 'CT surveillance'], 'ok'), (10, 100, ['10% or more: PET-CT, then Herder'], 'warn')]),
+            ('Herder (after PET)', 'BTS', [(0, 10, ['Under 10%:', 'surveillance'], 'ok'), (10, 70, ['10 to 70%: biopsy'], 'b1'), (70, 100, ['Over 70%:', 'excision'], 'warn')]),
+            ('ACCP pretest', 'solitary nodule 8 to 30 mm', [(0, 5, ['Under 5%:', 'CT'], 'ok'), (5, 65, ['5 to 65%: PET'], 'b1'), (65, 100, ['Over 65%: stage', 'and resect'], 'warn')]),
+            ('Lung-RADS 1.1', 'screening; risk by category', [(1, 3, ['3'], 'ok'), (5, 15, ['4A: 5 to 15%'], 'b1'), (15, 100, ['4B / 4X: over 15%'], 'warn')])]
+    y = 66
+    for name, sub, segs in rows:
+        b += T(12, y + 20, name, 'f-h', 'start') + T(12, y + 37, sub, 'f-s', 'start')
+        for a, z, lines, cls in segs:
+            x1, x2 = X(a), X(z)
+            b += _d41_rect(x1 + 1, y, x2 - x1 - 2, 44, cls)
+            b += T((x1 + x2) / 2, y + 27 - (len(lines) - 1) * 8.5, lines, 'f-s')
+        y += 58
+    b += T(X(2), y - 2, 'category 3: 1 to 3%', 'f-s', 'start')
+    b += T(12, y + 24, 'Herder grades PET uptake visually against blood pool. Brock and Herder cut-offs are the BTS 2015 ones.', 'f-s', 'start')
+    return svg(y + 36, b)
+
+
+def d41_staging_pathway():
+    b = T(12, 20, 'Mediastinal staging: what each step can and cannot exclude', 'f-h', 'start')
+    w = 222
+    b += _d41_lbox(10, 34, w, 112, ['Positive node: short axis', '10 mm or more', 'Sensitivity about 55%,', 'specificity about 80%', '(ESTS 2014: 55% and 81%)'], 'b0', 'CT')
+    b += arrow(234, 90, 247, 90)
+    b += _d41_lbox(249, 34, w, 112, ['Sensitivity about 80%,', 'specificity about 88%', '(ESTS: 80 to 90%, 85 to 95%)', 'NPV about 95% in', 'peripheral cT1 N0'], 'b1', 'PET-CT')
+    b += arrow(473, 90, 486, 90)
+    b += _d41_lbox(488, 34, w, 112, ['Sensitivity 83 to 94%,', 'specificity 97 to 100%', 'Negative LR 0.12 to 0.15:', '13 to 15% residual risk'], 'ok', 'EBUS / EUS')
+    b += box(10, 158, 700, 40, 'Negative PET is not enough if the tumour is central, over 3 cm, or N1 is suspected: stage invasively', 'warn', 'f-s')
+    b += box(10, 206, 700, 40, 'EBUS sampling: nodes over 5 mm; 3 passes per station; N3 first, then N2, then N1', 'b0', 'f-s')
+    h, bb = bars([('N2 in PET-negative stage I: peripheral', 2.9, 'ok'), ('N2 in PET-negative stage I: central', 21.6, 'warn'),
+                  ('PET NPV, tumour 3 cm or less', 94, 'b1'), ('PET NPV, tumour over 3 cm', 89, 'b1')], '%', 100,
+                 'Why central and large tumours still need tissue (ESTS 2014)', 290)
+    b += f'<g transform="translate(0 252)">{bb}</g>'
+    y = 252 + h
+    b += T(12, y + 10, ['Bulky N2: nodes over 25 mm short axis, or infiltrative. PET SUV over 2.5 positive (TSRA); ESTS 2014: no agreed cut-off,',
+                        'visual reading preferred. PET false negatives: under 8 to 10 mm, sub-solid, lepidic, mucinous, typical carcinoid.',
+                        'DW-MRI nodes: sensitivity 0.95 against 0.89 for PET. Adrenal under 10 HU unenhanced = adenoma.'], 'f-s', 'start')
+    return svg(y + 56, b)
+
+
+def d41_mitral_accept():
+    b = T(12, 20, 'Theatre TOE after mitral repair: what to measure before accepting', 'f-h', 'start')
+    b += T(170, 46, 'Left atrium', 'f-s') + T(170, 300, 'Left ventricle', 'f-s')
+    # annulus points and leaflets in systole
+    b += '<circle cx="50" cy="96" r="5" class="f-ah"/><circle cx="290" cy="96" r="5" class="f-ah"/>'
+    b += '<path d="M50 96 C110 92 168 120 182 150 L186 206" class="f-l" style="stroke-width:3.5"/>'
+    b += '<path d="M290 96 C250 100 204 126 192 150 L194 206" class="f-l" style="stroke-width:3.5"/>'
+    b += T(98, 84, 'Anterior leaflet', 'f-s') + T(258, 84, 'Posterior', 'f-s')
+    b += '<path d="M186 206 L150 270 M194 206 L232 270" class="f-dash"/>'
+    # coaptation bracket
+    b += line(206, 150, 222, 150, 'f-grid') + line(206, 206, 222, 206, 'f-grid') + _d41_dim(216, 152, 216, 204)
+    b += T(228, 174, ['Coaptation length', '5 to 8 mm'], 'f-n', 'start')
+    b += T(170, 322, 'Arrangement schematic, systole', 'f-s')
+    x, w = 356, 354
+    b += _d41_lbox(x, 34, w, 80, ['No more than mild MR', 'Coaptation length 5 to 8 mm', 'Mean gradient under 5 mmHg'], 'ok', 'Accept the repair')
+    b += _d41_lbox(x, 122, w, 80, ['New lateral hypokinesia: circumflex', 'New AR: stitch through the non- or left', 'coronary cusp'], 'warn', 'After bypass, look for')
+    b += _d41_lbox(x, 210, w, 62, ['Fill, slow the heart, stop inotropes, raise afterload', 'before going back on'], 'b1', 'SAM in theatre (1 to 2% of repairs)')
+    b += T(x, 294, ['Functional MR is underestimated under', 'anaesthesia: decide on the awake study.'], 'f-s', 'start')
+    # view angles
+    y = 352
+    b += T(12, y, 'Mid-oesophageal mitral views by multiplane angle (ASE/SCA 2013)', 'f-h', 'start')
+    x0, x1 = 60, 660
+    X = lambda v: x0 + (x1 - x0) * v / 180
+    ya = y + 18
+    b += _d41_rect(x0, ya, x1 - x0, 22, 'track', 4)
+    for a, z, l1, l2, cls in [(0, 10, '4-chamber', '0 to 10°', 'b1'), (50, 70, 'Commissural', 'P3, A2, P1', 'ok'),
+                              (80, 100, '2-chamber', 'P3, A3 to A1', 'b1'), (120, 140, 'Long axis', 'A2, P2', 'ok')]:
+        b += _d41_rect(X(a), ya, X(z) - X(a), 22, cls, 4)
+        b += T((X(a) + X(z)) / 2, ya + 40, [l1, l2], 'f-s')
+    for v in (50, 70, 80, 100, 120, 140, 180):
+        b += T(X(v), ya - 4, f'{v}°', 'f-s')
+    return svg(ya + 70, b)
+
+
+def d41_av_repair_measures():
+    b = T(12, 20, 'Theatre TOE after aortic valve repair or valve-sparing root: the five measurements', 'f-h', 'start')
+    cx, ann_y, sin_y, stj_y, top_y = 180, 300, 236, 170, 56
+    ha, hs, hj, ht = 58, 98, 54, 58
+    for s in (-1, 1):
+        a, sx, j, t = cx + s * ha, cx + s * hs, cx + s * hj, cx + s * ht
+        b += (f'<path d="M{a} {ann_y} C{a + s * 34} {ann_y - 18} {sx} {sin_y + 24} {sx} {sin_y} '
+              f'C{sx} {sin_y - 28} {j + s * 4} {stj_y + 16} {j} {stj_y} L{t} {stj_y - 14} L{t} {top_y}" '
+              'class="f-l" style="stroke-width:3"/>')
+    # cusps: hinge at the annulus, meet in the middle, coapt from y=232 up to y=196
+    b += f'<path d="M{cx - ha} {ann_y} C{cx - 50} 252 {cx - 22} 236 {cx - 2} 232 L{cx - 2} 196" class="f-l" style="stroke-width:2.5"/>'
+    b += f'<path d="M{cx + ha} {ann_y} C{cx + 50} 252 {cx + 22} 236 {cx + 2} 232 L{cx + 2} 196" class="f-cut" style="stroke-width:2.5"/>'
+    b += T(cx, 84, 'Aorta', 'f-s') + T(cx, 344, 'Outflow tract', 'f-s')
+    # 1 effective height: annulus plane to the top of the free margin
+    b += line(40, ann_y, cx + ha, ann_y, 'f-dash') + line(40, 196, cx - 4, 196, 'f-dash')
+    b += _d41_dim(52, 198, 52, ann_y - 2) + _d41_num(30, 248, 1)
+    # 2 coaptation length
+    b += line(cx + 6, 196, cx + 22, 196, 'f-grid') + line(cx + 6, 232, cx + 22, 232, 'f-grid') + _d41_dim(cx + 16, 198, cx + 16, 230) + _d41_num(cx + 36, 212, 2)
+    # 3 geometric height: the cusp itself (drawn in the accent colour)
+    b += _d41_num(cx + 52, 268, 3)
+    # 4 annulus, 5 STJ
+    b += _d41_dim(cx - ha + 3, ann_y + 14, cx + ha - 3, ann_y + 14) + _d41_num(cx, ann_y + 28, 4)
+    b += _d41_dim(cx - hj + 3, stj_y, cx + hj - 3, stj_y) + _d41_num(cx, stj_y - 16, 5)
+    x, w = 330, 380
+    b += _d41_lbox(x, 34, w, 58, ['8 to 10 mm, target 9 to 10. Under 9 mm = prolapse;', 'under 0 = complete prolapse'], 'ok', 'Effective height', 1)
+    b += _d41_lbox(x, 98, w, 42, ['4 to 5 mm; under 4 mm against repair'], 'ok', 'Coaptation length', 2)
+    b += _d41_lbox(x, 146, w, 76, ['Echo, tricuspid / bicuspid: 17 / 20 mm or more;', '16 / 19 mm or less = retracted. In theatre: 19 to 20 /', '23 to 24 mm; under 16 / 19 against repair'], 'b0', 'Geometric cusp height (accent cusp)', 3)
+    b += _d41_lbox(x, 228, w, 76, ['25 mm or less; over 25 to 26 dilated; 26 or more before', 'surgery predicts failure. After repair: 21 to 24 accept,', '26 to 27 back on bypass'], 'b0', 'Annulus (basal ring)', 4)
+    b += _d41_lbox(x, 310, w, 42, ['Annulus : STJ ratio 1.2 to 1.3'], 'b0', 'Sinotubular junction', 5)
+    y = 366
+    b += box(10, y, 345, 62, ['Second clamp: residual AR over grade 1, or', 'eccentric. Mean/peak gradient over 15/30 mmHg', 'predicts stenosis and reoperation'], 'warn', 'f-s')
+    b += box(365, y, 345, 62, ['Recurrence: coaptation below the annulus over 70%;', 'short coaptation or effective height under 9 mm', '30 to 40%'], 'b1', 'f-s')
+    b += T(12, y + 82, 'Bicuspid: commissural angle 180° after repair; fenestration over 10 mm or perforation over 1 cm² argue against repair.', 'f-s', 'start')
+    return svg(y + 94, b)
+
+
+def d41_highrisk_tests():
+    b = T(12, 20, 'Ischaemia testing: the result that counts as high-risk or significant (ESC 2024 CCS unless stated)', 'f-h', 'start')
+    items = [('under −10', 'Exercise ECG', ['Duke Treadmill Score'], 'b0'),
+             ('10% of LV', 'SPECT or PET', ['Ischaemia, 10% or more'], 'b0'),
+             ('3 of 16', 'Stress echo', ['or more segments hypokinetic', 'or akinetic'], 'b0'),
+             ('2 of 16', 'Stress CMR', ['or more with perfusion defects, or 3', 'or more dobutamine-induced'], 'b0'),
+             ('LM 50%', 'CCTA', ['3-vessel 70%; 2-vessel 70% with prox.', 'LAD; prox. LAD 70% + FFR-CT 0.8 or less'], 'b0'),
+             ('under 2.0', 'PET flow reserve', ['Abnormal (2.5 for non-obstructive', 'disease); thresholds vary'], 'b0'),
+             ('FFR 0.80', 'Pressure wire', ['or less; iFR 0.89 or less;', 'angiographic 50% LM, 70% other'], 'b1'),
+             ('SV +20%', 'Dobutamine echo, low-flow AS', ['= flow reserve; true severe if', 'AVA stays 1 cm² or less'], 'b1')]
+    for i, (big, head, lines, cls) in enumerate(items):
+        x = 10 + (i % 2) * 355
+        y = 34 + (i // 2) * 76
+        b += _d41_rect(x, y, 345, 68, cls, 9)
+        b += T(x + 66, y + 42, big, 'f-n')
+        b += line(x + 128, y + 10, x + 128, y + 58, 'f-grid')
+        b += T(x + 138, y + 23, head, 'f-h', 'start') + T(x + 138, y + 41, lines, 'f-s', 'start')
+    y = 34 + 4 * 76 + 8
+    b += T(12, y + 4, 'When SPECT or PET is the right test: pre-test likelihood over 15 to 85% (I B)', 'f-h', 'start')
+    x0, x1 = 60, 660
+    X = lambda v: x0 + (x1 - x0) * v / 100
+    b += _d41_rect(x0, y + 14, x1 - x0, 22, 'track', 4) + _d41_rect(X(15), y + 14, X(85) - X(15), 22, 'ok', 4)
+    for v in (0, 15, 85, 100):
+        b += T(X(v), y + 52, f'{v}%', 'f-s')
+    b += box(10, y + 64, 345, 62, ['Calcium score 0: NPV over 95%, but 58% of', 'under-40s with obstructive CAD have a', 'score of 0'], 'b0', 'f-s')
+    b += box(365, y + 64, 345, 62, ['Viability: in STICH and REVIVED it did not predict', 'benefit. FDG mismatch and SPECT viability', 'cut-offs are not in the notes'], 'warn', 'f-s')
+    b += T(12, y + 146, ['Severe-disease clues: transient ischaemic dilatation; fall in post-stress EF; balanced 3-vessel disease can look normal.',
+                         'CMR scar in HCM: late enhancement 15% of LV mass or more is used in shared ICD decisions.'], 'f-s', 'start')
+    return svg(y + 174, b)
+
+
+def d41_vq_radiation():
+    b = T(12, 20, 'Lung scan accuracy for pulmonary embolism, as quoted in the notes', 'f-h', 'start')
+    lab_w, span = 250, 380
+    rows = [('Modified PIOPED II (planar V/Q)', 85, 93, None), ('PISAPED (perfusion only)', 80, 97, None), ('SPECT', 97, 91, None),
+            ('CTPA', 83, 96, None), ('V/Q for CTEPH', 97.4, 95, ('96 to 97.4%', '90 to 95%'))]
+    y = 34
+    b += _d41_rect(lab_w, y - 2, 12, 12, 'b1', 2) + T(lab_w + 18, y + 9, 'sensitivity', 'f-s', 'start')
+    b += _d41_rect(lab_w + 110, y - 2, 12, 12, 'ok', 2) + T(lab_w + 128, y + 9, 'specificity', 'f-s', 'start')
+    y += 18
+    for lab, se, sp, rng in rows:
+        b += T(lab_w - 10, y + 21, lab, '', 'end')
+        b += _d41_rect(lab_w, y + 2, span * se / 100, 13, 'b1', 3) + T(lab_w + span * se / 100 + 6, y + 13, rng[0] if rng else f'{se}%', 'f-s', 'start')
+        b += _d41_rect(lab_w, y + 17, span * sp / 100, 13, 'ok', 3) + T(lab_w + span * sp / 100 + 6, y + 29, rng[1] if rng else f'{sp}%', 'f-s', 'start')
+        y += 40
+    b += T(12, y + 12, ['Modified PIOPED II calls PE with 2 or more large mismatched segmental defects. Perfusion agent: Tc-99m MAA,',
+                        'particles 10 to 100 µm, 40 to 150 MBq. ppo by perfusion = preop × (1 − fraction of perfusion to the lung resected).'], 'f-s', 'start')
+    y += 50
+    h, bb = bars([('Prospective gated CT', (1, 5), 'ok'), ('Retrospective gated CT', (8, 15), 'b1'), ('Coronary CTA (EACTS/STS 2024)', (9, 21), 'b1'),
+                  ('Adds about 1% lifetime cancer death at 40', 100, 'warn'), ('Fenestrated repair, up to', 180, 'warn')],
+                 ' mSv', 200, 'Radiation dose, mSv', 290)
+    b += f'<g transform="translate(0 {y})">{bb}</g>'
+    y += h
+    b += box(10, y, 345, 62, ['Contrast and kidney. Higher risk: AKI or eGFR', 'under 30 (older KDIGO 45). Saline if not on', 'dialysis and no heart failure'], 'b0', 'f-s')
+    b += box(365, y, 345, 62, ['Do not withhold a decisive scan. Metformin:', 'withhold after contrast if eGFR under 30 or AKI', '(from memory in the notes)'], 'b0', 'f-s')
+    b += T(12, y + 82, 'Deterministic effects from 0.1 Gy. Surveillance of small aneurysms and the young: MRI or ultrasound.', 'f-s', 'start')
+    return svg(y + 94, b)
+
+
+# ================================================================ k2
+
+def d41_segment_map():
+    b = T(12, 20, 'Elective size thresholds by aortic segment: where ESC 2024 and EACTS/STS 2024 differ', 'f-h', 'start')
+    cx, cy, r = 150, 130, 74
+    b += _d41_aorta_cane(cx, cy, r, 250, 500, 28)
+    b += f'<ellipse cx="{cx - r}" cy="262" rx="26" ry="22" class="f-b1"/>'
+    b += line(cx + r - 36, 330, cx + r + 46, 330, 'f-dash') + T(cx + r + 4, 322, 'diaphragm', 'f-s', 'start')
+    b += '<path d="M118 62 L112 36 M150 56 L150 30 M182 62 L188 36" class="f-l" style="stroke-width:6;stroke-linecap:round;opacity:.5"/>'
+    b += _d41_num(cx - r - 40, 200, 1) + _d41_num(cx, 92, 2) + _d41_num(cx + r + 36, 230, 3) + _d41_num(cx + r + 36, 400, 4) + _d41_num(cx + r - 36, 290, 5)
+    b += T(cx - r, 302, 'Root', 'f-s')
+    x, w = 300, 410
+    b += _d41_lbox(x, 34, w, 112, ['55 mm or more: any valve (I B)', '50 or more: BAV root phenotype (I B); TAV root phenotype, low',
+                               'risk (IIa EACTS/STS; IIb ESC figure)', 'Over 52: tubular ascending, low risk (IIa B)',
+                               '50 or more plus a risk factor: BAV IIa C; TAV IIb'], 'b1', 'Root and ascending', 1)
+    b += _d41_lbox(x, 152, w, 60, ['Isolated, asymptomatic, low risk: 55 mm or more (IIa B)', 'Unexplained recurrent chest pain: open arch replacement (I C)'], 'b0', 'Arch', 2)
+    b += _d41_lbox(x, 218, w, 60, ['55 mm or more, no HTAD (I B); TEVAR over open repair if the', 'anatomy suits (I B). Under 55 with high-risk features (IIb)'], 'b0', 'Descending thoracic', 3)
+    b += _d41_lbox(x, 284, w, 78, ['ESC 2024: 60 mm or more (I B); 55 or more with high-risk', 'features at low risk (IIa B)',
+                               'EACTS/STS 2024: 55 or more (I); below 55 with high-risk features (IIa)'], 'warn', 'Thoracoabdominal: the guidelines differ', 4)
+    b += _d41_lbox(x, 368, w, 94, ['EACTS/STS: 55 mm or more (I B)', 'ESC 2024: 60 or more (I), or 55 or more at low risk (IIa)',
+                               'Multistep repair (FET then TEVAR): over 50 (IIa C)', 'HTAD: under 55 by aortic team decision (IIa C)'], 'warn', 'Chronic dissection, descending', 5)
+    b += T(12, 520, ['Natural history: at 60 mm the yearly descending rupture risk is about 10%; chronic type B rupture risk reaches 20% above 55 mm.',
+                     'Distal landing in chronic dissection: distal descending aorta 40 mm or less with current devices (EACTS/STS 2024).'], 'f-s', 'start')
+    return svg(548, b)
+
+
+def d41_esc_fig24():
+    b = T(12, 20, 'Root or ascending aorta, TAV or BAV with a normal valve: what each diameter triggers (ESC 2024 Fig 24)', 'f-h', 'start')
+    cells = [('40 to 44 mm', ['(36 to 44 in women)', 'Baseline CT/CMR; TTE', 'at 1 year, then every', '2 to 3 years if growth', 'under 3 mm/yr'], 'ok'),
+             ('45 to 49 mm', ['TTE yearly', '(6-monthly if growth', '3 mm/yr or more)'], 'ok'),
+             ('50 to 52 mm', ['ascending', 'High-risk features:', 'surgery if low risk (IIb).', 'Otherwise CT/CMR', 'at 6 months'], 'b1'),
+             ('53 to 54 mm', ['ascending', 'Surgery if low', 'risk (IIa)'], 'warn'),
+             ('55 mm or more', ['Surgery (I)'], 'warn')]
+    w = 132
+    for i, (head, lines, cls) in enumerate(cells):
+        x = 10 + i * (w + 10)
+        b += _d41_cell(x, 34, w, 124, cls, lines, head=head)
+        if i < 4:
+            b += arrow(x + w + 1, 96, x + w + 9, 96)
+    b += T(12, 182, 'Earlier than the ladder', 'f-h', 'start')
+    b += box(10, 192, 345, 62, ['Root phenotype: BAV 50 mm or more (I B);', 'TAV at low risk 50 mm or more', '(IIa EACTS/STS; IIb ESC figure)'], 'b1', 'f-s')
+    b += box(365, 192, 345, 62, ['Tubular ascending, low risk (under 3%): over 52 mm', '(IIa B). Symptomatic aneurysm: almost any size', '(IIa, EACTS/STS)'], 'b1', 'f-s')
+    b += box(10, 262, 700, 62, ['Risk factors that bring surgery to 50 mm (EACTS/STS 2024): age under 50; height under 1.69 m; ascending length over 11 cm;',
+                                'growth over 3 mm per year; family history of AAS; coarctation; refractory hypertension; patient preference.',
+                                'ESC 2024 adds root phenotype (TAV) and CSA/height over 13 cm²/m for short stature'], 'b0', 'f-s')
+    b += T(12, 344, 'ACC/AHA 2022: 50 mm or more is reasonable in an experienced aortic team (IIa); BAV 5.0 to 5.5 cm with a risk factor.', 'f-s', 'start')
+    return svg(356, b)
+
+
+def d41_concomitant():
+    h, b = bars([('Valve surgery, low risk: root or ascending (IIa)', 45, 'b1'),
+                 ('Valve surgery, higher risk (IIa)', 50, 'b1'),
+                 ('Non-aortic-valve cardiac surgery (IIa C)', 50, 'b1'),
+                 ('Ascending replacement: replace the root too (IIa)', 45, 'ok'),
+                 ('Hemiarch: proximal arch over, EACTS/STS (IIb)', 45, 'ok'),
+                 ('Hemiarch: proximal arch over, ESC 2024 (IIa C)', 50, 'ok'),
+                 ('Isolated arch aneurysm, low risk (IIa B)', 55, 'warn')],
+                ' mm', 60, 'With the chest already open the threshold falls to 45 to 50 mm', 340)
+    b += T(12, h + 8, ['Hemiarch: EACTS/STS 2024 gives over 45 mm (IIb); ESC 2024 gives over 50 mm (IIa) and over 45 mm (IIb).',
+                       'Arch repair with disease into the proximal descending aorta: elephant trunk or FET (IIa C).'], 'f-s', 'start')
+    return svg(h + 36, b)
+
+
+def d41_indexed():
+    b = T(12, 20, 'Indexing the aorta to the patient: the measures and their cut-offs', 'f-h', 'start')
+    # cross-section icon
+    b += '<circle cx="70" cy="92" r="40" class="f-b1"/>' + _d41_dim(33, 92, 107, 92)
+    b += T(70, 84, 'diameter', 'f-s') + T(70, 112, 'area (CSA)', 'f-s')
+    b += T(70, 152, 'Double-oblique', 'f-s') + T(70, 168, 'cross-section', 'f-s')
+    cells = [('Aortic size index (ASI)', 'diameter ÷ BSA', ['Over 22 mm/m²: suspect root dilatation (ESC)', '3.08 cm/m² or more: surgery may be', 'reasonable (IIb, ACC/AHA)'], 'b0'),
+             ('Aortic height index (AHI)', 'diameter ÷ height', ['3.21 cm/m or more: surgery may be', 'reasonable (IIb, ACC/AHA)'], 'b0'),
+             ('Area to height', 'CSA ÷ height', ['10 cm²/m or more (IIa; Marfan root 2a)', 'Over 13 cm²/m, short stature: ESC risk factor'], 'b1'),
+             ('z-score', 'SD above predicted for age, sex, size', ['Over 2: aortic dilatation (ESC 2024)'], 'b1')]
+    for i, (head, form, lines, cls) in enumerate(cells):
+        x = 150 + (i % 2) * 285
+        y = 34 + (i // 2) * 104
+        b += _d41_rect(x, y, 275, 96, cls, 9)
+        b += T(x + 12, y + 22, head, 'f-h', 'start') + T(x + 12, y + 40, form, 'f-n', 'start') + T(x + 12, y + 58, lines, 'f-s', 'start')
+    y = 250
+    b += box(10, y, 345, 78, ['Ascending length, annulus to innominate along', 'the centreline: over 11 cm is a risk factor; 13 cm or', 'more carries nearly 5 times the yearly event rate', 'of under 9 cm'], 'warn', 'f-s')
+    b += box(365, y, 345, 78, ['Turner, age 15 or over: ASI over 23 mm/m², AHI over', '23 mm/m or z over 3.5 with risk factors (IIa); over 25,', '25 or z over 4 without (IIb). ACC/AHA: ASI over 2.0', 'cm/m² abnormal; 2.5 or more raised dissection risk'], 'b0', 'f-s')
+    b += T(12, y + 98, 'Unindexed screen: suspect root dilatation in men over 40 mm and women over 36 mm. Aneurysm: over 1.5 times predicted.', 'f-s', 'start')
+    return svg(y + 110, b)
+
+
+def d41_penn_geraada():
+    b = T(12, 20, 'Acute type A risk at presentation: Penn class and the GERAADA bands', 'f-h', 'start')
+    cells = [('Aa', ['No ischaemia', 'about 5% mortality'], 'ok'), ('Ab', ['Branch', 'malperfusion'], 'b1'),
+             ('Ac', ['Circulatory', 'collapse'], 'b1'), ('Abc', ['Both'], 'warn')]
+    w = 167
+    for i, (head, lines, cls) in enumerate(cells):
+        b += _d41_cell(10 + i * (w + 10), 34, w, 70, cls, lines, head=head)
+    h, bb = bars([('Ab: branch malperfusion', 2.4, 'b1'), ('Ac: circulatory collapse', 3.4, 'b1'), ('Abc: both', 13.1, 'warn')],
+                 '', 15, 'Odds of death against class Aa', 250)
+    b += f'<g transform="translate(0 112)">{bb}</g>'
+    y = 112 + h + 6
+    b += T(12, y + 4, 'GERAADA score: predicted 30-day mortality after type A repair (IIa C)', 'f-h', 'start')
+    x0, x1 = 60, 660
+    X = lambda v: x0 + (x1 - x0) * v / 50
+    for a, z, lab, cls in [(0, 15, 'Low: under 15%', 'ok'), (15, 30, 'Intermediate: 15 to 30%', 'b1'), (30, 50, 'High: over 30%', 'warn')]:
+        b += _d41_rect(X(a) + 1, y + 16, X(z) - X(a) - 2, 32, cls) + T((X(a) + X(z)) / 2, y + 37, lab, 'f-s')
+    for v in (0, 15, 30):
+        b += T(X(v), y + 64, f'{v}%', 'f-s')
+    b += T(12, y + 86, 'Untreated acute type A: mortality 1 to 2% per hour early on.', 'f-s', 'start')
+    return svg(y + 98, b)
+
+
+def d41_typea_operation():
+    b = T(12, 20, 'Acute type A: targets before theatre and the recommendations that shape the operation', 'f-h', 'start')
+    for i, (big, small, cls) in enumerate([('100 to 120', 'systolic, mmHg', 'b1'), ('60 to 80', 'heart rate', 'b1'),
+                                           ('Beta-blocker', 'IV, before vasodilator', 'b0'), ('Systolic 90', 'volume if hypotensive (IIa C)', 'warn')]):
+        x = 10 + i * 177
+        b += _d41_rect(x, 34, 167, 56, cls, 9) + T(x + 83.5, 58, big, 'f-n') + T(x + 83.5, 76, small, 'f-s')
+    cx, cy, r = 140, 196, 62
+    b += _d41_aorta_cane(cx, cy, r, 300, 340, 26)
+    b += f'<ellipse cx="{cx - r}" cy="310" rx="25" ry="21" class="f-b1"/>'
+    b += '<path d="M112 136 L104 112 M140 132 L140 108 M168 136 L176 112" class="f-l" style="stroke-width:6;stroke-linecap:round;opacity:.5"/>'
+    b += line(cx + 26, 140, cx + 70, 176, 'f-cut')
+    b += _d41_num(92, 104, 1) + _d41_num(cx - r - 40, 310, 2) + _d41_num(cx + 82, 168, 3) + _d41_num(140, 96, 4) + _d41_num(cx + r + 34, 300, 5)
+    b += T(cx - r, 350, 'Root', 'f-s')
+    x, w = 290, 420
+    b += _d41_lbox(x, 100, w, 42, ['Antegrade (axillary or direct aortic) over femoral (IIa B)'], 'b0', 'Arterial inflow', 1)
+    b += _d41_lbox(x, 148, w, 60, ['Replace if the tear is in the sinuses, the root is over about 45 mm,', 'or heritable disease (tear or aneurysm I B; heritable IIa C)'], 'b0', 'Root', 2)
+    b += _d41_lbox(x, 214, w, 42, ['Open distal anastomosis under circulatory arrest (I B)'], 'b0', 'Distal anastomosis (red line)', 3)
+    b += _d41_lbox(x, 262, w, 42, ['Bilateral NIRS (I C)'], 'b0', 'Brain monitoring', 4)
+    b += _d41_lbox(x, 310, w, 42, ['Arterial outlet temperature under 37°C (I C)'], 'b0', 'Rewarming', 5)
+    y = 376
+    b += T(12, y, 'Malperfusion syndrome in about 30%: mortality 30.5% against 6.2% without', 'f-h', 'start')
+    cells = [('Coronary (M1)', ['Usually RCA (inferior', 'ST elevation);', 'mortality up to 40%'], 'b1'),
+             ('Cerebral (M2)', ['Operate anyway (IIa B):', 'surgery 25 to 27%', 'against 76% medical'], 'b1'),
+             ('Mesenteric (M3)', ['Mortality 65 to 95%.', 'Reperfuse first: IIb C', '(EACTS/STS); IIa B (AATS)'], 'warn'),
+             ('Spinal', ['Raise perfusion pressure;', 'CSF drainage if', 'symptomatic (IIb C)'], 'b0')]
+    for i, (head, lines, cls) in enumerate(cells):
+        b += _d41_cell(10 + i * 177, y + 12, 167, 88, cls, lines, head=head)
+    b += T(12, y + 120, 'Emergency surgery is I B in all four guidelines. Numbered sites are schematic.', 'f-s', 'start')
+    return svg(y + 132, b)
+
+
+def d41_typeb_ct():
+    b = T(12, 20, 'Type B dissection on CT: the features that make an uncomplicated case high-risk', 'f-h', 'start')
+    # arch and descending aorta, outer and inner walls
+    b += '<path d="M30 230 L30 200 C30 62 230 62 230 200 L230 440" class="f-l" style="stroke-width:3"/>'
+    b += '<path d="M96 230 L96 200 C96 136 150 136 150 200 L150 440" class="f-l" style="stroke-width:3"/>'
+    # left subclavian
+    b += '<path d="M170 106 L176 44 M200 124 L212 52" class="f-l" style="stroke-width:3"/>' + T(196, 38, 'LSA', 'f-s')
+    # flap with an entry tear (gap) near the top
+    b += '<path d="M180 190 L182 214" class="f-cut" style="stroke-width:3"/>'
+    b += '<path d="M184 252 L184 440" class="f-cut" style="stroke-width:3"/>'
+    b += T(167, 346, 'TL', 'f-s') + T(207, 346, 'FL', 'f-s')
+    b += T(63, 252, 'Arch', 'f-s')
+    b += _d41_num(206, 232, 1) + arrow(196, 232, 186, 232)
+    b += '<path d="M246 126 C262 160 262 200 250 232" class="f-dash"/>' + _d41_num(274, 180, 2)
+    b += _d41_dim(187, 300, 228, 300) + _d41_num(250, 300, 3)
+    b += _d41_dim(152, 410, 228, 410) + _d41_num(250, 410, 4)
+    b += _d41_num(128, 176, 5)
+    b += T(130, 462, 'Arrangement schematic', 'f-s')
+    x, w = 300, 410
+    b += _d41_rect(x, 34, w, 178, 'b1', 9) + T(x + 12, 56, 'ESC 2024 high-risk imaging features', 'f-h', 'start')
+    for i, (n, t) in enumerate([(1, 'Entry tear over 10 mm'), (5, 'Entry on the lesser (inner) curve'), (3, 'False lumen over 20 to 22 mm'),
+                                (4, 'Aortic diameter over 40 mm')]):
+        yy = 80 + i * 26
+        b += _d41_num(x + 24, yy, n) + T(x + 44, yy + 5, t, '', 'start')
+    b += T(x + 12, 188, ['Also: diameter increase over 5 mm; haemorrhagic effusion'], 'f-s', 'start')
+    b += _d41_rect(x, 220, w, 78, 'b0', 9) + T(x + 12, 242, 'EACTS/STS 2024 adds', 'f-h', 'start')
+    b += _d41_num(x + 24, 264, 2) + T(x + 44, 269, 'Entry under 20 mm from the LSA', '', 'start')
+    b += T(x + 12, 288, 'False lumen over 22 mm; adverse false-lumen flow on MRI', 'f-s', 'start')
+    b += box(x, 306, w, 62, ['Uncomplicated with high-risk features: TEVAR in the subacute', 'phase, 14 to 90 days (IIa; ESC needs life expectancy over 5 years).',
+                             'None: medical therapy and surveillance (I B)'], 'ok', 'f-s')
+    b += box(x, 376, w, 78, ['Complicated: rupture; malperfusion; extension or enlargement on', 'serial imaging; refractory hypertension (over 3 drug classes);',
+                             'refractory pain over 12 h. Emergency TEVAR (I), not in suspected', 'HTAD; FET if unsuitable for TEVAR (IIa B)'], 'warn', 'f-s')
+    return svg(474, b)
+
+
+def d41_growth_triggers():
+    h, b = bars([('Root or ascending, risk factor: over (EACTS/STS, ESC)', 3, 'b1'),
+                 ('US class I under 55 mm: 2 years running, each', 3, 'b1'),
+                 ('US class I under 55 mm: or in a single year', 5, 'b1'),
+                 ('Marfan, LDS, nsHTAD high-risk feature: over', 3, 'b1'),
+                 ('Type B IMH high-risk feature', 5, 'ok'),
+                 ('DTA and AAA (or 5 mm in 6 months)', 10, 'warn'),
+                 ('Chronic dissection, textbook: over (or 5 in 6 months)', 10, 'warn')],
+                ' mm/yr', 12, 'Growth that triggers action: 3 mm a year proximally, 10 mm a year distally', 370)
+    h2, b2 = bars([('TAA in men', 0.45, 'b0'), ('TAA in women', 0.96, 'b0'), ('Dissected aorta after surgery, about', 1, 'b0'),
+                   ('Descending and thoracoabdominal', (1.9, 3.4), 'b0')], ' mm/yr', 12, 'Typical growth, for comparison (ESC 2024)', 370)
+    b += f'<g transform="translate(0 {h})">{b2}</g>'
+    y = h + h2
+    b += T(12, y + 8, ['Inter-study variability is 2 to 3 mm: confirm growth over 3 mm by CT or CMR against the baseline.',
+                       'Type B dissection: a total diameter increase over 5 mm on serial imaging is high-risk. Chronic dissection: also total over 60 mm.'], 'f-s', 'start')
+    return svg(y + 36, b)
+
+
+def d41_surveillance_esc():
+    b = T(12, 20, 'Imaging after aortic repair or acute aortic syndrome (ESC 2024; EACTS/STS 2024 last row)', 'f-h', 'start')
+    cols = ['1 m', '3 m', '6 m', '12 m', '2 y', '3 y', '4 y', '5 y']
+    xs = [268 + i * 44 for i in range(8)]
+    for x, c in zip(xs, cols):
+        b += T(x, 46, c, 'f-s')
+    b += T(650, 46, 'after 5 years', 'f-s')
+    rows = [('After TEVAR (I B)', [0, 3, 4, 5, 6, 7], 'every 5 y (IIa B)', None),
+            ('After TEVAR for AAS (I B)', [0, 2, 3, 4, 5, 6, 7], '', None),
+            ('Medical type B or IMH (I C)', [0, 1, 2, 3, 4, 5, 6, 7], 'yearly', None),
+            ('Medical PAU (I C)', [0, 2, 3], '', (4, '6-monthly; longer after 2 stable years')),
+            ('Open TAA repair (I B)', [0, 3, 4], '', (5, 'then every 5 years')),
+            ('Open surgery for AAS (IIa B)', [2, 3, 4, 5, 6, 7], 'every 2 y', None),
+            ('EACTS/STS: dissection, IMH, endovascular', [2, 3, 4, 5, 6, 7], '', None)]
+    y = 56
+    for name, dots, after, band in rows:
+        b += line(12, y, 708, y, 'f-grid')
+        b += T(12, y + 23, name, '', 'start')
+        for i in dots:
+            b += f'<circle cx="{xs[i]}" cy="{y + 18}" r="7" class="f-ah"/>'
+        if band:
+            x1 = xs[band[0]] - 14
+            b += _d41_rect(x1, y + 5, 706 - x1, 26, 'b1') + T((x1 + 706) / 2, y + 23, band[1], 'f-s')
+        if after:
+            b += T(650, y + 23, after, 'f-s')
+        y += 36
+    b += line(12, y, 708, y, 'f-grid')
+    b += T(12, y + 20, ['Dot = CT (or CMR). After TEVAR for AAS: every 3 to 6 months if abnormal. Open TAA repair: first CT within 1 month. Open surgery',
+                        'for AAS: CT and TTE within 6 months; every 2 years only after 5 years free of complications.',
+                        'Use CMR instead of CT after the first year when frequent imaging is needed (IIa C).'], 'f-s', 'start')
+    y += 76
+    b += box(10, y, 345, 62, ['Unoperated root or ascending: re-image at 6 to 12', 'months, then yearly if stable; every 6 months if', 'growth 3 mm/yr or more, or near threshold'], 'b0', 'f-s')
+    b += box(365, y, 345, 62, ['Unoperated arch or descending, 50 to 55 mm: every', '6 months by CT or CMR (TTE not accurate, III)'], 'b0', 'f-s')
+    return svg(y + 72, b)
+
+
 # ---- figs_K3.py
 
 
