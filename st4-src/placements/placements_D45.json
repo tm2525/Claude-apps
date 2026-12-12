@@ -1,0 +1,182 @@
+[
+ {
+  "fig": "d45_urgent21",
+  "slug": "k9",
+  "anchor": "Inpatient on inotropes and/or IABP with cardiac index under 2.0",
+  "caption": "NHSBT urgent heart category 21 as a decision tree: inpatient on inotropes or balloon pump, cardiac index under 2.0, plus one of three organ or pressure criteria; categories 22, 23 and super-urgent above, and the 45-minute, 90-minute and 14-day time rules. Schematic drawn for these notes from the table in this section (Cardiac 15; NHSBT POL228/13)."
+ },
+ {
+  "fig": "d45_listing_comorbid",
+  "slug": "k9",
+  "anchor": "Active infection; systemic disease with end-organ damage",
+  "caption": "Heart listing comorbidities factor by factor, ISHLT 2016 against ISHLT 2024 with classes, older 2006 and TSRA positions noted. Schematic drawn for these notes from the table in this section (Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline)."
+ },
+ {
+  "fig": "d45_lung_tier_ladders",
+  "slug": "k9",
+  "anchor": "Age 65 to 70; BMI 30 to 34.9 or 16 to 17",
+  "caption": "Lung candidates, ISHLT 2021: age, BMI, GFR and LVEF drawn as ladders showing which number falls in increased risk, substantially increased risk or absolute contraindication. Chart drawn for these notes from the table in this section (Thoracic 14; ISHLT 2021); bands not to scale."
+ },
+ {
+  "fig": "d45_lung_uk_vs_ishlt",
+  "slug": "k9",
+  "anchor": "Cancer within 5 years absolute; BMI over 35 absolute",
+  "caption": "Lung transplant contraindications side by side: ISHLT 2021 tiers against the stricter NHSBT policy, with the older TSRA list. Schematic drawn for these notes from the table in this section and the ISHLT 2021 tier section (Thoracic 14; NHSBT POL231/8)."
+ },
+ {
+  "fig": "d45_bsd_preconditions",
+  "slug": "k9",
+  "anchor": "Not below 37 weeks' corrected gestation",
+  "caption": "Brain stem death testing preconditions, AoMRC 2025: observation periods as a chart, biochemical and temperature windows, who may test and the age limits. Schematic drawn for these notes from the table in this section (Cardiac 15; AoMRC Code 2025)."
+ },
+ {
+  "fig": "d45_brainstem_reflexes",
+  "slug": "k9",
+  "anchor": "Pupillary (II, III); corneal (V, VII)",
+  "caption": "The six brain stem reflexes against the cranial nerves each one tests, the two sets and the time of death (2025 against 2008), ancillary testing and DCD observation. Schematic drawn for these notes from the table in this section (Cardiac 15; AoMRC Code 2025)."
+ },
+ {
+  "fig": "d45_donor_derangements",
+  "slug": "k9",
+  "anchor": "Hypotension 81%, DI 65%, DIC 28%",
+  "caption": "How often each derangement follows brain stem death (hypotension 81%, diabetes insipidus 65%), with what the NHSBT bundle gives for them and what it leaves out. Chart drawn for these notes from the table in this section (Cardiac 15; NHSBT; Bera 2020; Dhar NEJM 2023)."
+ },
+ {
+  "fig": "d45_lung_retrieval_sources",
+  "slug": "k9",
+  "anchor": "PGE1 500 µg into PA; antegrade 3 to 4 L Perfadex",
+  "caption": "Lung retrieval numbers from three sources side by side (TSRA ch. 20, TSRA Primer Chen and Miller): heparin dose, P/F at retrieval, antegrade and retrograde flush. Chart drawn for these notes from the table in this section (Thoracic 14; Thoracic 10)."
+ },
+ {
+  "fig": "d45_pgd3_frequency",
+  "slug": "k9",
+  "anchor": "30.8% at any time in 72 h; 16.8% at 48 or 72 h",
+  "caption": "How often lung PGD grade 3 occurs (Diamond 2013) against the older TSRA and Primer figures. Chart drawn for these notes from the table in this section (Thoracic 14; Thoracic 10)."
+ },
+ {
+  "fig": "d45_clad_prevalence",
+  "slug": "k9",
+  "anchor": "Chronic rejection 22% at 2 years, 50% at 5, 77% at 10",
+  "caption": "Chronic lung allograft dysfunction over time (22%, 50%, 77%) and the BOS against restrictive phenotype split. Chart drawn for these notes from the table in this section (Thoracic 14; Kotecha 2020; ISHLT registry 2019; FRCS Atlas draft for the phenotype split, not checked)."
+ },
+ {
+  "fig": "d45_heart_lung_survival",
+  "slug": "k9",
+  "anchor": "Median 12.5 years; 14.8 years if alive at 1 year",
+  "caption": "Median survival after heart and lung transplant (ISHLT registry 2019), and the PRA and cPRA bands for the sensitised heart candidate. Chart drawn for these notes from the table in this section (Cardiac 15; Thoracic 14; ISHLT 2024; ACC 2014; TSRA ch. 74)."
+ },
+ {
+  "fig": "d45_lvad_profile_class",
+  "slug": "k9",
+  "anchor": "Survival benefit from LVAD",
+  "caption": "INTERMACS profile against the class of recommendation for durable LVAD (1 to 3 I A; 4 IIb B; 5 to 7 insufficient evidence), the \"I NEED HELP\" triggers and the contraindications. Schematic drawn for these notes from the table in this section (Cardiac 15; ISHLT 2023; profile 3 to 7 descriptions FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d45_papi",
+  "slug": "k9",
+  "anchor": "(PA systolic − PA diastolic) / RA pressure",
+  "caption": "Where the three PAPi pressures are measured on a right heart catheter, the PAPi cut-off and its caveat, and the six findings that favour biventricular support. Arrangement schematic drawn for these notes from the table in this section (Cardiac 15; Cardiac 17; ISHLT 2023)."
+ },
+ {
+  "fig": "d45_rhf_timeline",
+  "slug": "k9",
+  "anchor": "RVAD or ECMO within 30 days, or failure to wean inotropes",
+  "caption": "Right heart failure after LVAD on a time line: before implant, early acute, early post-implant (to 30 days) and late, with the TF8 definition and suspicion criteria. Schematic drawn for these notes from the table in this section (Cardiac 15; ISHLT 2023); time axis not to scale."
+ },
+ {
+  "fig": "d45_vad_map_strip",
+  "slug": "k9",
+  "anchor": "75 to 90 mmHg; MAP over 90 more stroke and thrombosis",
+  "caption": "Durable LVAD: the mean arterial pressure window (75 to 90 mmHg, risks either side, older TSRA rule), NIHSS stroke grading, and anticoagulation, haemolysis, GI bleeding and survival figures. Chart drawn for these notes from the table in this section (Cardiac 15; ISHLT 2023; MCS-ARC; TSRA)."
+ },
+ {
+  "fig": "d45_stenosis_strip",
+  "slug": "k10",
+  "anchor": "40 to 90% (non-LM); 40 to 70% for left main",
+  "caption": "Angiographic stenosis scale with the ESC 2024 intermediate band for non-left-main and left main lesions and the TSRA significance lines, the physiology cut-offs (FFR, iFR, QFR, IMR) and event-risk bands. Chart drawn for these notes from the table in this section (Cardiac 5; ESC 2024 CCS; TSRA ch. 50, 52)."
+ },
+ {
+  "fig": "d45_lvef_revasc",
+  "slug": "k10",
+  "anchor": "LVEF 35% or less, high risk or inoperable",
+  "caption": "ESC 2024 CCS revascularisation recommendations split at an LVEF of 35%, with classes. Schematic drawn for these notes from the table in this section (Cardiac 5; ESC 2024 CCS; TSRA ch. 50 for the 2011 list)."
+ },
+ {
+  "fig": "d45_stemi_clock",
+  "slug": "k10",
+  "anchor": "No routine PCI of occluded IRA",
+  "caption": "STEMI by time from symptom onset (under 12 h, 12 to 48 h, over 48 h) with classes, and where CABG comes in. Schematic drawn for these notes from the table in this section (Cardiac 5; ESC 2023 ACS; EACTS 2024; ESC/EACTS 2025 consensus); axis not to scale."
+ },
+ {
+  "fig": "d45_cabg_reexplore",
+  "slug": "k10",
+  "anchor": "Over 400 ml in 1 h, over 300 ml/h for 2 h, over 200 ml/h for 4 h",
+  "caption": "Re-exploration for bleeding after CABG drawn as drain rate against time (over 400 ml in 1 h, over 300 ml/h for 2 h, over 200 ml/h for 4 h), with the paediatric rule. Chart drawn for these notes from the table in this section (Cardiac 5; TSRA ch. 50; Congenital 5, TSRA Primer)."
+ },
+ {
+  "fig": "d45_mech_sources",
+  "slug": "k10",
+  "anchor": "0.27% STEMI, 0.06% NSTEMI",
+  "caption": "Post-infarct free wall, septal and papillary muscle rupture: older TSRA incidence and mortality against the ESC/EACTS 2026 and tMCS 2025 consensus figures, and untreated septal rupture mortality over time. Chart drawn for these notes from the table in this section (Cardiac 5; TSRA ch. 51; ESC 2023 ACS)."
+ },
+ {
+  "fig": "d45_paed_vitals",
+  "slug": "k10",
+  "anchor": "110 to 135 / 65 to 85",
+  "caption": "Normal heart rate, systolic blood pressure and breathing rate by age, premature to over 12 years. Chart drawn for these notes from the table in this section (Congenital 13; TSRA ch. 119); heart rate and BP axes do not start at zero."
+ },
+ {
+  "fig": "d45_neonatal_transition",
+  "slug": "k10",
+  "anchor": "90% closed at 48 h; functional closure 2 to 4 days",
+  "caption": "After birth: the duct closes over days and PVR falls from about 8 to 2 WU/m² over weeks (TSRA ch. 88; course slides say adult levels by about 6 weeks), with targets after congenital surgery. Arrangement schematic drawn for these notes from the table in this section; the curve shape is not data."
+ },
+ {
+  "fig": "d45_qpqs_sampling",
+  "slug": "k10",
+  "anchor": "(SaO2 − mixed venous) / (pulmonary venous − PA sat)",
+  "caption": "The four saturations in the Qp:Qs formula and where each is sampled, shunt size bands, and indexed PVR bands for operability (the memory figures labelled as unchecked, beside the TSRA figures). Arrangement schematic drawn for these notes from the table in this section (Congenital 5; Congenital 8; Congenital 3)."
+ },
+ {
+  "fig": "d45_closure_timing",
+  "slug": "k10",
+  "anchor": "Indomethacin 0.1 to 0.2 mg/kg 12-hourly",
+  "caption": "When the duct, complete AVSD, VSD and ASD are closed in children, by age. Schematic drawn for these notes from the table in this section (Congenital 5; Congenital 9; TSRA ch. 91 to 93; TSRA Primer; course slides; Crawford 2004)."
+ },
+ {
+  "fig": "d45_rvot_ladders",
+  "slug": "k10",
+  "anchor": "Mild RF under 20%; moderate 20 to 40%",
+  "caption": "Grading ladders for pulmonary stenosis, pulmonary regurgitation on CMR and paediatric aortic stenosis, with subaortic membrane, branch PA stenosis and biventricular repair thresholds. Chart drawn for these notes from the table in this section (Congenital 3; ACC/AHA ACHD 2025; Congenital 10; TSRA ch. 103)."
+ },
+ {
+  "fig": "d45_coarct_criteria",
+  "slug": "k10",
+  "anchor": "Arm–leg systolic gradient over 20 mmHg",
+  "caption": "Coarctation: where the isthmus ratio diameters are measured, the criteria for a significant coarctation, when to intervene, and blood pressure and recoarctation figures. Arrangement schematic drawn for these notes from the table in this section and Congenital 3 (ACC/AHA ACHD 2025; TSRA ch. 90, 96)."
+ },
+ {
+  "fig": "d45_sv_stages",
+  "slug": "k10",
+  "anchor": "Mean PA pressure under 15 mmHg; PVR under 4 WU/m²",
+  "caption": "Single-ventricle staging with saturations, and the Glenn and Fontan age windows from each source drawn side by side. Chart drawn for these notes from the table in this section (Congenital 5; Congenital 12; Congenital 13)."
+ },
+ {
+  "fig": "d45_pge1_ladder",
+  "slug": "k10",
+  "anchor": "Increase by 0.05 microgram/kg/min every 5 to 10 min up to 0.4",
+  "caption": "Prostaglandin E1 dose ladder: start, escalation and maintenance, preparation with a worked example, and targets. Schematic drawn for these notes from the table in this section (Congenital 13; Aggarwal 2011; Congenital 5 for the shunt line, BT size from memory as labelled); not to scale."
+ },
+ {
+  "fig": "d45_zscore_line",
+  "slug": "k10",
+  "anchor": "Z over 2 (diameter over 2 SD above predicted)",
+  "caption": "Z-score cut-offs on one line, from the tricuspid valve in PA-IVS and the transverse arch to aortic dilatation, HTAD referral and Turner thresholds. Chart drawn for these notes from the table in this section (Congenital 10; Congenital 11; Cardiac 6; arch figure from the FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d45_prais2_or",
+  "slug": "k10",
+  "anchor": "Additional cardiac risk 2.20",
+  "caption": "PRAiS2 comorbidity odds ratios, and how well PRAiS2 and STAT discriminate. Chart drawn for these notes from the table in this section (Congenital 5; Brown 2017; Rogers 2017; O'Brien 2009; Jacobs 2021)."
+ }
+]

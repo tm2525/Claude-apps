@@ -1,0 +1,146 @@
+[
+ {
+  "fig": "d43_t_size_ladder",
+  "slug": "k6",
+  "anchor": "T descriptors are unchanged in TNM 9; in use from 1 January 2025",
+  "caption": "T category by size to scale, with the invasion and separate-nodule descriptors for T1 to T4. Drawn for these notes from the T table on this page (Thoracic 1; Thoracic 16; IASLC TNM 9)."
+ },
+ {
+  "fig": "d43_n_m_ladder",
+  "slug": "k6",
+  "anchor": "An effusion is M1a only if malignant",
+  "caption": "N and M categories in TNM 9, showing the N2a/N2b and M1c1/M1c2 splits and the M categories mapping to IVA and IVB. Drawn from the N and M table on this page (Thoracic 1; Thoracic 16; IASLC TNM 9)."
+ },
+ {
+  "fig": "d43_stage_grid",
+  "slug": "k6",
+  "anchor": "Same groups in the Thoracic summary: IIB T3 N0",
+  "caption": "TNM 9 stage groups as a T by N grid, shaded by stage. From the stage table on this page (Thoracic 16 teaching slide, to be checked against IASLC)."
+ },
+ {
+  "fig": "d43_reach_matrix",
+  "slug": "k6",
+  "anchor": "Acceptable unforeseen pN2 after thorough staging: 10%",
+  "caption": "Which staging procedure reaches which node station, including VATS on each side and Chamberlain. From the reach table on this page (Thoracic 1; ESTS 2014; TSRA ch. 5)."
+ },
+ {
+  "fig": "d43_ests2014_pathway",
+  "slug": "k6",
+  "anchor": "Minimum at endosonography or mediastinoscopy: 4R, 4L and 7",
+  "caption": "ESTS 2014 preoperative mediastinal staging by entry group, with the recommendation level of each step, and the 2026 update noted. From the algorithm table on this page (Thoracic 1; ESTS 2014; ERS/ESGE/ESTS 2026)."
+ },
+ {
+  "fig": "d43_fleischner_timeline",
+  "slug": "k6",
+  "anchor": "Subsolid lesions grow slowly (doubling times over 800 days)",
+  "caption": "Fleischner 2017 follow-up for solid and sub-solid incidental nodules on a months axis. From the Fleischner tables on this page (Thoracic 1; Thoracic 19; Fleischner 2017, TSRA Table 7-1)."
+ },
+ {
+  "fig": "d43_ctr_map",
+  "slug": "k6",
+  "anchor": "Solid diameter ÷ whole tumour diameter; 0.5 separates",
+  "caption": "Entry windows of JCOG0802, JCOG0804 and JCOG1211 by tumour size and consolidation-tumour ratio, with CTR defined; CALGB 140503 entry stated separately. From the trial criteria table on this page (Thoracic 2; Thoracic 16). Arrangement schematic for the CTR sketch."
+ },
+ {
+  "fig": "d43_sublobar_results",
+  "slug": "k6",
+  "anchor": "Conflict: JCOG0802 local relapse 11.2% against 5.8% on the slides",
+  "caption": "JCOG0802 overall survival at 5 and 10 years, CALGB 140503 recurrence-free survival, and local or locoregional relapse in both, bars from zero. From the trial table on this page (Thoracic 2; Thoracic 16; Altorki 2023)."
+ },
+ {
+  "fig": "d43_r_ladder",
+  "slug": "k6",
+  "anchor": "Overall R is the highest descriptor that applies",
+  "caption": "R descriptors in TNM 9 in order of severity, with node-positive median survival by R status from Edwards 2020 (abstract). From the R status table on this page (Thoracic 16; Detterbeck 2024; Thoracic 9)."
+ },
+ {
+  "fig": "d43_os5_pairs",
+  "slug": "k6",
+  "anchor": "Conflicts: KEYNOTE-671 EFS HR 0.59 (Thoracic 4)",
+  "caption": "Five-year overall survival in CheckMate 816, KEYNOTE-671, ADAURA and PACIFIC against their comparators, bars from zero. From the trials table on this page (Thoracic 4; Thoracic 16)."
+ },
+ {
+  "fig": "d43_recurrence_hr",
+  "slug": "k6",
+  "anchor": "Slides give alectinib after four cycles of chemotherapy",
+  "caption": "Approximate hazard ratios for disease-free or event-free survival in the adjuvant and perioperative trials, with the source conflicts stated. From the trials table on this page (Thoracic 4; Thoracic 6; Thoracic 16)."
+ },
+ {
+  "fig": "d43_sabr_bed",
+  "slug": "k6",
+  "anchor": "Ultracentral definition: within 1 cm of the bronchial tree",
+  "caption": "Biologically effective dose of the three UK SABR Consortium schedules against the 100 Gy target, with the BED formula worked and the three ultracentral definitions. From the SABR table on this page (Thoracic 3; Thoracic 6; Thoracic 8)."
+ },
+ {
+  "fig": "d43_nice_staging_steps",
+  "slug": "k6",
+  "anchor": "NG122 dates from 2019; the February 2026 edit was administrative",
+  "caption": "NICE NG122 diagnosis and staging steps with recommendation numbers: imaging, node-size branch, where to take tissue, brain imaging by stage. From the NG122 table on this page (Thoracic 1; NICE NG122)."
+ },
+ {
+  "fig": "d43_test_shelf_life",
+  "slug": "k5",
+  "anchor": "Principle: the question is no longer fit or unfit",
+  "caption": "How recent each preoperative test must be at surgery, on a weeks axis. From the work-up table on this page (Thoracic 2; ERS/ESTS 2025 as taught on slides; NICE NG122)."
+ },
+ {
+  "fig": "d43_segment_count",
+  "slug": "k5",
+  "anchor": "Calculate both ppoFEV1 and ppoDLCO and stratify on the lower",
+  "caption": "The 19 segments by lobe, the segment and simplified ppo formulas and the worked examples. Arrangement schematic. From the ppo table on this page (Thoracic 1; Thoracic 2; Thoracic 17)."
+ },
+ {
+  "fig": "d43_ers2009_flow",
+  "slug": "k5",
+  "anchor": "CPET highly recommended",
+  "caption": "ERS/ESTS 2009 fitness algorithm as reproduced in BJA Education 2019, with the misprinted branch corrected as the notes state. From the algorithm table on this page (Thoracic 17)."
+ },
+ {
+  "fig": "d43_field_tests",
+  "slug": "k5",
+  "anchor": "Conflict, stair climb: 12 m (course slides",
+  "caption": "Stair climb, shuttle and six-minute walk thresholds, with Brunelli 2008 risk groups and the ACCP bedside high-risk signs. From the field test table on this page (Thoracic 1; Thoracic 2; Thoracic 6; Thoracic 17)."
+ },
+ {
+  "fig": "d43_cardiac_triage",
+  "slug": "k5",
+  "anchor": "NICE numbering: Thoracic 6 (read 21 November against the current text)",
+  "caption": "Cardiac triage before lung resection: 30-day infarction rule, low and higher risk, stable angina, and the ThRCRI cut-off (unchecked). From the cardiac risk table on this page (Thoracic 2; Thoracic 6; Thoracic 16; NICE NG122)."
+ },
+ {
+  "fig": "d43_guideline_cutoffs",
+  "slug": "k5",
+  "anchor": "Viva line: BTS 2010 is a tripartite risk assessment",
+  "caption": "The five fitness guidelines with their ppo and peak VO2 cut-offs on shared scales and their field tests. From the guideline comparison table on this page (Thoracic 6; Thoracic 8; Thoracic 17; 2025 cut-offs not checked)."
+ },
+ {
+  "fig": "d43_highrisk_options",
+  "slug": "k5",
+  "anchor": "No frailty score or threshold for lung resection is given in the notes.",
+  "caption": "High-risk scenarios and the strategy for each, with the ERAS/ESTS 2019 feeding triggers. From the high-risk table on this page (Thoracic 1; Thoracic 2; Thoracic 16)."
+ },
+ {
+  "fig": "d43_smoking_timeline",
+  "slug": "k5",
+  "anchor": "wording is NG122 1.3.3; it was not found in the parts of NG209 read",
+  "caption": "Smoking cessation statements from NICE NG122, NG209 and ERAS/ESTS 2019 in time order around surgery. From the smoking table on this page (Thoracic 6; Thoracic 16; Thoracic 17; syllabus map)."
+ },
+ {
+  "fig": "d43_eras_day",
+  "slug": "k5",
+  "anchor": "Non-intubated surgery; incentive spirometry and NIV have no proven benefit",
+  "caption": "ERAS/ESTS 2019 targets on a day-of-surgery line, then before, in theatre and after. From the ERAS table on this page (Thoracic 16; ERAS/ESTS 2019)."
+ },
+ {
+  "fig": "d43_drain_thresholds",
+  "slug": "k5",
+  "anchor": "Cut drain time by 1.1 days and stay by 1 day in one trial",
+  "caption": "Fluid and digital air-flow thresholds for chest drain removal across ERAS/ESTS 2019, STS 2024 and the 2011 consensus. From the drain table on this page (Thoracic 7; Thoracic 16; Thoracic 17)."
+ },
+ {
+  "fig": "d43_airleak_grades",
+  "slug": "k5",
+  "anchor": "Bronchopleural fistula: 0.5% after lobectomy",
+  "caption": "Intraoperative air-leak grades by flow with the Delphi 2022 consensus, and where bronchopleural and alveolar-pleural fistulas arise (arrangement schematic). From the air leak table on this page (Thoracic 17; Thoracic 9)."
+ }
+]

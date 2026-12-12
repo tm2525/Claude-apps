@@ -779,3 +779,241 @@ These incidences are lower, and the free-wall timing earlier, than the TSRA figu
 - Gaps: predictors, timing, concomitant CABG, sutured against sutureless repair, repair against replacement, transcatheter against surgery, and the role of tMCS.
 
 Viva line: "Free-wall rupture: echo, straight to theatre, no Impella, sutureless patch for an ooze, and keep the blood pressure down at extubation because 7 to 17% re-rupture. Pseudoaneurysm: narrow neck, ratio under 0.5, always repair. Papillary muscle: posteromedial, complete rupture goes to theatre now, chordal-sparing replacement in most."
+
+## Reading a coronary angiogram, part 1: which view, which vessel
+
+Added 12 December 2026. Sources and how each was read (short names are used in all four parts):
+
+- **Kesieme**: Kesieme EB, Iruolagbe CO, Omoregbee BI, Inuwa IM. Basic overview of conventional coronary angiography for planning cardiac surgery. Cureus 2024;16:e52942. doi:10.7759/cureus.52942. PMC10894027. Full text (the source already behind the fc1 cards).
+- **Kern**: Kern MJ. Angiographic projections made simple: an easy guide to understanding oblique views. Cath Lab Digest 2011;19(8). Full text.
+- **Francis**: Francis J. Coronary angiographic views. johnsonfrancis.org, 16 May 2021. Full text; a teaching page and not peer reviewed.
+- **Shavelle**: Shavelle D. Basic coronary angiography (board-review slide set, USC). Full text; slides.
+- **wikidoc**: Coronary angiography standard views and Coronary angiographic projections (wikidoc, 2012 to 2013). Full text; no references, and one page contradicts itself.
+- **Ghafari**: Ghafari C, Carlier S. World J Cardiol 2021;13:416–437. PMC8462039. Read in part (first two thirds).
+- **Kayaert**: Kayaert P, et al. Physiology-based revascularization of left main coronary artery disease. J Interv Cardiol 2021:4218769. PMC7892248. Read in part (first 60%).
+- **Mehrotra**: Mehrotra S, et al. Indian Heart J 2018;70(Suppl 3):S456–S465. Read in part (first two thirds). **Cho**: Cho SC, et al. Korean Circ J 2019;49:369–383. Read in part.
+- **TIMI tables**: J Med Life 2011;4:377–386 (PMC3227156, Table: grading of coronary flow) and Indian Heart J 2017;69:573–579 (PMC5650587, TIMI flow grade table). Tables only. **Appleby**: Curr Control Trials Cardiovasc Med 2000;1:31–34 (PMC59594), full text, for the frame count. The original TIMI Study Group paper (N Engl J Med 1985;312:932) was not read.
+- **Rentrop**: Rentrop KP, Cohen M, Blanke H, Phillips RA. J Am Coll Cardiol 1985;5:587–592. Abstract only. **Werner**: Werner GS. The role of coronary collaterals in chronic total occlusions. 2014; doi:10.2174/1573403X10666140311123814 (the page did not name the journal; the DOI prefix is that of Current Cardiology Reviews). Full text.
+- **Movahed**: Movahed MR. Post coronary bypass surgery angiography and interventions. CTSNet, 2009. Full text. **Kolozsvari**: Kolozsvari R, et al. J Cardiothorac Surg 2012;7:12 (string sign case series). Full text. **Gaudino**: Gaudino M, et al. Eur Heart J 2021;42:1433–1441. Full text.
+- **McLean**: McLean RC, et al. J Cardiovasc Surg 2011;52:877–885 (PMC4430084). Full text; the PMC text has OCR errors. **Tinica**: Tinica G, et al. Anatol J Cardiol 2018;20:275–282 (PMC6280286). Full text.
+- **Not read again**: ESC 2024 CCS, TSRA ch. 45 and 52, and the FFR papers. Points from them are taken from Cardiac 5 and the fc1 deck.
+
+!fig f85_carm | How the views are named: the oblique (LAO, RAO) by the side the detector sits on, and the tilt (cranial, caudal) by whether it leans towards the head or the feet. Arrangement schematic drawn for these notes; not to scale.
+
+### Step 1: name the view before reading anything
+
+!fig f85_which_view | Telling the view from the spine, the catheter and the diaphragm. Arrangement schematic drawn for these notes from the rules in Kesieme 2024 and wikidoc; not a real image.
+
+| Clue | Means | Source |
+|---|---|---|
+| Spine and catheter on the right of the screen | LAO | Kesieme; wikidoc |
+| Spine and catheter on the left | RAO | Kesieme; wikidoc |
+| Spine and catheter in the middle | AP | wikidoc |
+| Diaphragm over the heart shadow | Cranial (a breath in clears it) | Kesieme; wikidoc |
+| No diaphragm | Caudal | Kesieme |
+| Heart short and round | LAO | Kern |
+| Heart long, apex out to the left chest wall | RAO | Kern |
+
+- The catheter lies with the spine because it comes up the descending aorta. That reason is inferred from anatomy; the sources give only the rule.
+- **Conflicts.** Francis says the RAO right coronary view has the spine on the right, against Kesieme. One wikidoc page puts the spine on the right in both obliques. Kesieme is the peer-reviewed source and is followed here. Kesieme's text also says the detector tilts to the feet in a cranial view, which looks like a slip.
+
+### Step 2: left or right injection, and name each vessel
+
+- **LAD**: the vessel that reaches the apex, giving septals at about right angles. Its split at the apex is the "whale tail" (Kesieme; Appleby).
+- **Circumflex**: runs in the left AV groove and gives the obtuse marginals (Kern; Shavelle). In LAO cranial the marginals overlap the spine and the diagonals lie between the spine and the LAD (Francis). So the circumflex is the left-system vessel nearest the spine. Francis states this for LAO cranial only; for the other views the drawings infer it from anatomy.
+- **Right coronary** (views in part 2): in LAO the body makes a "C" (Kesieme; Shavelle). In RAO the PDA runs lengthways along the floor of the heart and its septals help identify it (Kern; Shavelle).
+
+!fig f85_left_views | The left coronary in the four working views, and what each lays out. Arrangement schematic: layout worked out from the direction of view for these notes and checked against the descriptions in Kesieme 2024, Kern 2011 and Francis 2021; not taken from an angiogram.
+
+| View | Shows best | Source |
+|---|---|---|
+| RAO caudal | Circumflex and marginals (and ramus); distal left main, proximal LAD | Kesieme; Kern; Francis |
+| RAO cranial | Mid and distal LAD, septals, diagonals. Circumflex tips up and overlaps | Kesieme; Kern |
+| AP cranial | Proximal and mid LAD, branches separated | Francis; Shavelle |
+| LAO cranial | LAD parallel to the spine, diagonal origins; PDA in left dominance | Kesieme |
+| LAO caudal (spider) | Left main and its division, proximal LAD and circumflex. Mid LAD foreshortened | Kesieme; Francis |
+| Lateral | LIMA insertion into the LAD | Shavelle; Francis |
+
+- General rule: cranial for the LAD and its diagonals, caudal for the circumflex and the proximal vessels (Kern; wikidoc; fc1).
+- Typical angles, which differ between sources: spider LAO 40 to 50° with caudal 25 to 40° (Francis); RAO caudal about 20/20 (wikidoc, Shavelle). No angle is a rule.
+- The sources disagree on where the LAD and circumflex sit in the spider view. Francis puts the LAD on the catheter side. The drawing is a schematic of the division only.
+
+## Reading a coronary angiogram, part 2: the right coronary, dominance, grading a stenosis and the left main
+
+Added 12 December 2026. Sources as listed in part 1.
+
+### The right coronary
+
+!fig f85_right_views | The right coronary in three views, and dominance. Arrangement schematic drawn for these notes from Kesieme 2024, Kern 2011 and Shavelle; not taken from an angiogram.
+
+| View | Shows best | Source |
+|---|---|---|
+| LAO | Ostium, proximal and mid vessel; the "C"; the crux | Kesieme; Francis; wikidoc |
+| RAO | Mid vessel; PDA lengthways | Kesieme; Kern; wikidoc |
+| LAO or AP cranial | Distal vessel and its division into PDA and posterolateral branches | Kesieme; wikidoc |
+
+### Dominance
+
+- Dominance goes with whichever artery gives the PDA: the right coronary (right dominant, 70 to 85%) or the circumflex (left dominant, 10 to 15%) (TSRA ch. 45, already in Cardiac 19 and fc1). Co-dominant means both supply it (Kesieme). Shavelle's second definition adds a large posterolateral branch.
+- A small right coronary that stops short of the crux sends you back to the left injection for the PDA; LAO cranial shows a left-dominant PDA (Kesieme).
+- Why it matters: left dominance is linked to higher long-term MACCE after elective surgery (Kesieme). In left dominance the circumflex is the PDA source and lies closer to the mitral annulus (Cardiac 1, mitral anatomy).
+
+### Describe each lesion the same way
+
+- **Site**: vessel and segment. Ostial means within 3 mm of the origin (Kesieme).
+- **Severity** in diameter stenosis: under 50% mild, 50 to 70% moderate, 70% or more severe, 100% occluded. Significant means 70% or more, or 50% or more for the left main (Kesieme; Cardiac 5; fc1).
+- **Length**: under 1 cm, 1 to 2 cm, 2 cm or more (Kesieme).
+- **Shape**: concentric or eccentric; smooth, irregular or ulcerated. Note tandem or sequential lesions (Kesieme).
+- **Occlusion age**: a chronic total occlusion is 3 months or more; recent is 1 to 3 months (Kesieme).
+- **Flow** past it (TIMI, part 3) and calcium.
+
+### Why one view lies
+
+!fig f85_stenosis_traps | Four ways a single view misjudges a stenosis: an eccentric lumen, foreshortening, overlap and diffuse disease, plus diameter against area loss. Schematic drawn for these notes from Kesieme 2024, Ghafari 2021 and Kayaert 2021; not a real image.
+
+| Trap | What happens | Source |
+|---|---|---|
+| The angiogram is a lumenogram | It shows the contrast-filled lumen in two dimensions, not the wall. Plaque is hidden by positive remodelling | Ghafari; Mehrotra |
+| Eccentric lesion | The lumen changes shape and size from view to view | Ghafari; Kesieme |
+| Foreshortening | A segment running towards the detector is shortened | Ghafari; fc1 (Naber) |
+| Overlap | Branches cross the lesion | Ghafari; Mehrotra |
+| Diffuse disease | The reference segment is diseased, so the stenosis is underestimated. Extensive disease can look "normal" | Ghafari; Mehrotra |
+| By eye | Underestimates stenoses under 50% and overestimates those over 50%. Variability within and between observers is high | Ghafari |
+| Diameter against area | 50% diameter is about 75% area; 75% is about 95%; 90% is about 99% | Kesieme |
+
+- The rule: two views at least, well apart; the worse view governs (Cardiac 5, FRCS Atlas notes; Kesieme).
+- Eye against physiology is already in Cardiac 5 and fc1 (FAME, PRIME-FFR: only stenoses over 90% reliably predicted significance). QCA and its limits are also in fc1.
+
+### The left main
+
+!fig f85_left_main | The left main: ostium, shaft and division, why the eye is poor at it, and the three ways to settle an intermediate lesion. Schematic drawn for these notes from Kayaert 2021, Mehrotra 2018, Cho 2019 and Cardiac 5 (ESC 2024); not a real image.
+
+Why angiography is weakest here (Kayaert unless stated):
+
+- Often there is no normal segment to compare with. Check against Murray's law: the left main should be wider than its larger daughter.
+- Angulation, eccentricity, reverse taper, the bifurcation, overlapping branches, foreshortening, catheter distortion at the ostium and "tenting" pseudostenosis.
+- Contrast streaming and a calcified aortic cusp hide the ostium (Mehrotra).
+- Damping or ventricularisation of the catheter pressure can mean a tight ostial lesion, or a catheter against the wall (Movahed).
+- In a study of 152 lesions, nearly half the left main lesions were misclassified by the 50% cut-off against FFR 0.80 or less, compared with about a third elsewhere. The 50% cut-off was only 35% sensitive.
+- The distal bifurcation is involved in 75% of left main disease (Cardiac 5, ESC 2024).
+
+Settling an intermediate lesion:
+
+| Tool | Threshold | Source |
+|---|---|---|
+| FFR or iFR | FFR 0.80 or less, iFR 0.89 or less. Left main studies mostly used 0.75. ESC 2024 for left main: IIa A | Kayaert; Cardiac 5 |
+| Downstream disease | Disease in the LAD or circumflex acts in series and makes the left main FFR read too high. A cut-off of 0.85 has been proposed; or go to IVUS | Kayaert; fc1 (Blows) |
+| IVUS minimal lumen area | Over 6 mm²: defer (LITRO: 97.7% free of cardiac death at 3 years). 5 to 6 mm²: add physiology. Under 5 mm²: treat. Cut-offs from 4.5 to 5.9 mm² have been proposed; the lower ones come from Asian cohorts with smaller left mains. ESC 2024 for left main: IIa B | Kayaert; Mehrotra; Cho; Cardiac 5 |
+
+- Over 90% needs no physiology (Kayaert, quoting European guidance).
+- IVUS is preferred at the left main ostium. OCT needs blood cleared and penetrates only 1 to 2 mm (Mehrotra).
+
+## Reading a coronary angiogram, part 3: flow, collaterals and grafts
+
+Added 12 December 2026. Sources as listed in part 1.
+
+### TIMI flow grade
+
+!fig f85_timi_rentrop | TIMI flow grades 0 to 3 and Rentrop collateral grades 0 to 3. Schematic drawn for these notes from the grade definitions in the TIMI tables (J Med Life 2011; Indian Heart J 2017), Appleby 2000 and Rentrop 1985 (abstract); not a real image.
+
+| Grade | Name | Definition |
+|---|---|---|
+| 0 | No perfusion | No antegrade flow beyond the occlusion |
+| 1 | Penetration with minimal perfusion | Contrast passes but does not opacify the whole distal vessel during the run |
+| 2 | Partial perfusion | Contrast fills the whole distal vessel, but enters or clears more slowly than in other vessels |
+| 3 | Complete perfusion | Fills and clears as fast as the vessel above the lesion or the other coronary |
+
+- Source: the two TIMI tables agree. The original 1985 TIMI paper was not read.
+- **Corrected TIMI frame count**: frames from the first contrast at the origin to a fixed distal landmark. The landmarks are the distal LAD split, the most distal obtuse marginal and the first posterolateral branch of the right coronary. Divide the LAD count by 1.7; normal is 21 ± 3 frames at 30 frames a second (Appleby).
+- The TIMI myocardial perfusion grade measures the blush in the muscle, not the artery. Appleby defines only its ends (0 closed, 3 normal), so the middle grades are not given here.
+
+### Collaterals: Rentrop grade
+
+Inject the donor artery and look at the blocked one (Rentrop):
+
+| Grade | Collateral filling of the blocked artery |
+|---|---|
+| 0 | None |
+| 1 | Side branches only; the main epicardial vessel does not fill |
+| 2 | Partial filling of the main epicardial vessel |
+| 3 | Complete filling of the main epicardial vessel |
+
+- Rentrop grades the effect of collaterals on the blocked vessel, not the collaterals themselves (Werner). Werner's collateral connection grades measure the channel itself: CC0 none, CC1 thread-like, CC2 side-branch-like (0.4 mm or more).
+- Collaterals are found in almost every chronic total occlusion, and Rentrop 3 in about 85% (Werner). Kesieme quotes preformed collaterals in about 20 to 25% of normal people.
+- In Rentrop's 16 patients, filling rose by one to three grades within 60 to 90 seconds of balloon occlusion (abstract).
+- Limits: even well-collateralised occlusions cause ischaemia on exercise in over 90%. Mean FFR beyond an occlusion was 0.29. Collaterals regress after revascularisation (Werner).
+- For the surgeon, late filling of the distal vessel through collaterals shows a target beyond an occlusion (part 4).
+
+### Graft angiography
+
+!fig f85_grafts | Where to find each graft, and what a patent, stenosed, string-sign and occluded graft look like. Arrangement schematic drawn for these notes from Movahed 2009 (ostial order, the knob), Kolozsvari 2012 (string sign) and Gaudino 2021 (FitzGibbon grades); not to scale.
+
+Finding the grafts (Movahed unless stated):
+
+- Right coronary vein grafts leave the right side of the aorta and left-system grafts the front. Among the left grafts the LAD graft is lowest, then the diagonal; the circumflex graft is usually highest.
+- Catheters: JR4 for most vein grafts; multipurpose for a downward right graft; Amplatz for an upward left graft or a big aorta. The mammary is reached from the subclavian, with JR4 then an IMA catheter (Movahed; fc1). From the arm, use the left for the LIMA and the right for the RIMA.
+- If a graft is missing, search each level of the aorta, then do an aortogram. A knob on the aortic wall usually marks an occluded vein graft.
+- Views: LAO for right grafts, RAO for left grafts (Movahed); lateral for the LIMA into the LAD (Shavelle; Francis). Ostial markers save contrast but are no longer usual (Movahed).
+- Inject the native vessels as well: retrograde filling of a graft, or competitive flow, can show a graft is patent (Movahed).
+
+Reading each graft:
+
+| Finding | Meaning | Source |
+|---|---|---|
+| FitzGibbon A | Excellent graft, unimpaired run-off | Gaudino |
+| FitzGibbon B | Anastomosis or trunk narrowed to under 50% of the grafted artery's calibre | Gaudino |
+| FitzGibbon O | Occluded | Gaudino |
+| Vein graft stenosis | 25 to 75% non-critical; 75 to 99% critical, which predicted death, MI or repeat revascularisation (HR 2.36) | Gaudino (Halabi) |
+| String sign | A mammary graft thin along its whole length but open | Kolozsvari |
+
+- **String sign** (Kolozsvari): found in 6 of 105 patients (6%) at 28 ± 11 months. Competitive flow was present in all 6; native LAD stenosis was 31 to 57% by QCA in most. The commonest cause is grafting a lesion that is not functionally significant. Others: an undivided large side branch (steal), harvest injury, spasm. Barner described it in 1974 as "disuse atrophy" (as quoted). That it points to the target rather than to a failed anastomosis is the authors' conclusion about their cases, not a rule.
+- No universal definition of graft failure exists (Gaudino). Failure from competitive flow seldom causes events, because the native vessel still supplies the territory (Gaudino).
+- Patency figures and failure mechanisms by time are already in Cardiac 5. FitzGibbon B as defined here is not the same as a percentage stenosis.
+
+## Reading a coronary angiogram, part 4: the surgeon's read, physiology and viva points
+
+Added 12 December 2026. Sources as listed in part 1.
+
+### Is it graftable?
+
+!fig f85_target | Four questions about each target beyond the stenosis: tight enough, big enough, a soft wall at the landing zone, and somewhere to run to. Schematic drawn for these notes from McLean 2011, Tinica 2018, Kesieme 2024 and Cardiac 5; not a real image.
+
+| Question | Evidence | Source |
+|---|---|---|
+| Is the stenosis tight enough for the conduit? | Arterial grafts risk competitive flow under about 70% on the left or 90% in a dominant right. In Tinica, arterial grafts that occluded had mean target stenosis 78.5% against 91.2% when patent; under 90% gave OR 3.02. Vein grafts showed no difference | Cardiac 5; Tinica |
+| Is the vessel big enough? | A target of 1.5 mm or less predicted early vein graft thrombosis (OR 2.37, McLean). Late occlusion was 43% against 22% for vein grafts and 31% against 15% for arterial grafts (Tinica). In the VA study, 10-year patency for vein was 88% over 2 mm and 55% under (Tinica, quoting Goldman). Complete revascularisation in the notes means grafting every vessel of 1.5 mm or more | McLean; Tinica; Cardiac 5 |
+| Is the wall soft at the landing zone? | Calcium at the distal anastomosis raised early vein graft thrombosis (OR 2.09). Calcified right coronary and LAD may need endarterectomy | McLean; Kesieme |
+| Is the segment buried? | A myocardial bridge, usually in the LAD, makes exposure harder | Kesieme; Shavelle |
+| Is there run-off? | Diffuse distal disease and poor run-off lower flow. Small targets with limited run-off are linked to flow competition | Kesieme; Gaudino |
+| Does the territory matter? | A viable territory large enough to be worth it. Viability testing is in Cardiac 5 (STICH, REVIVED) | Gaudino; Cardiac 5 |
+
+- An occluded vessel can still be a target if its distal part fills late through collaterals (Rentrop grade, part 3). That use is inferred: no source read states it as a rule.
+- Kesieme quotes an analysis of 5,171 patients that supported grafting small diseased vessels when technically feasible.
+
+### Where physiology and imaging fit
+
+- Intermediate lesions (40 to 90%; left main 40 to 70%): FFR 0.80 or less, or iFR 0.89 or less. ESC 2024 I A (Cardiac 5; fc1).
+- For CABG planning the reason to ask is the conduit. An arterial graft to a lesion that is not physiologically significant risks a string sign or occlusion (Kolozsvari; Gaudino). Kolozsvari found FFR 0.83 and 0.89 in two string-sign cases.
+- Pitfalls of the pressure wire in aortic stenosis, serial lesions and catheter damping are in fc1 and Cardiac 5.
+- IVUS shows the whole wall and plaque burden. It helps where overlap hides the lesion, in ambiguous intermediate lesions, for sizing, and at the left main (Kesieme; Mehrotra). OCT resolves 10 to 15 µm against 100 to 150 µm for IVUS but penetrates 1 to 2 mm against about 10 mm (Mehrotra). Their place in PCI is in Cardiac 5 (ESC 2024 I A for complex lesions).
+
+### Reading order
+
+!fig f85_checklist | A fixed order for reading the angiogram, from naming the view to the targets and grafts. Order compiled for these notes from parts 1 to 4.
+
+### Viva points
+
+- "What view is this?" Name it before anything else: spine side for the oblique, diaphragm for the tilt.
+- "Which vessel?" The LAD has septals and reaches the apex. The circumflex runs in the AV groove and in LAO its marginals cross the spine. The right coronary is a "C" in LAO.
+- "How tight is it?" Give a range in the worse of two views. Say whether it is significant (70%, or 50% for the left main) and whether physiology is needed.
+- "What would you graft?" Go vessel by vessel: stenosis, size, wall, run-off. Choose the conduit to suit (artery to a tight lesion).
+- "The LIMA is a thread": string sign, competitive flow. Check the native LAD stenosis and FFR before blaming the anastomosis.
+- "Can't find the vein graft": search the aortic wall at each level and do an aortogram. A knob means it is occluded.
+
+### Not found or not checked
+
+- The original TIMI 1985 definitions (the tables quote them second-hand) and TIMI perfusion grades 1 and 2.
+- The Rentrop paper beyond its abstract; collateral flow index thresholds.
+- A peer-reviewed source for the spine rule in every view. Francis supports it only for LAO cranial, and the sources disagree on which side the spine is in RAO (Kesieme followed).
+- The Green, Frobisher and Ramcharitar trainee guide to views (abstract seen only, no full text found).
+- FitzGibbon's original paper; the grades are taken from Gaudino.
