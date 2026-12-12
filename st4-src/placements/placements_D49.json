@@ -1,0 +1,164 @@
+[
+ {
+  "fig": "d49_score_thresholds",
+  "slug": "k16",
+  "anchor": "CHA2DS2-VA (sex removed). Anticoagulation Class I at a score of 2 or more",
+  "caption": "Where the CHA2DS2-VASc (or CHA2DS2-VA) score changes a decision: anticoagulation, POAF after thoracic surgery, telemetry, LAAOS III entry, PAD and VKA bridging, with HAS-BLED and the score-independent cases. Chart drawn for these notes from the table in this section (Cardiac 7, Cardiac 10, Thoracic 7, Congenital 3)."
+ },
+ {
+  "fig": "d49_ablation_classes",
+  "slug": "k16",
+  "anchor": "Endoscopic or hybrid ablation, symptomatic persistent AF refractory to drugs",
+  "caption": "Class and level for concomitant and stand-alone surgical AF ablation in ESC/EACTS 2024, ESC/EACTS 2025, STS 2023 and ACC/AHA 2023 side by side; the ACC/AHA column is labelled not checked, as in the notes. Chart drawn for these notes from the table in this section (Cardiac 7, Cardiac 10)."
+ },
+ {
+  "fig": "d49_laa_closure",
+  "slug": "k16",
+  "anchor": "Ischaemic stroke or SE 4.8% vs 7.0%, HR 0.67",
+  "caption": "LAAOS III results (whole follow-up and after 30 days), trial size and NNT, and how to confirm closure on TOE (no flow, stump under 1 cm), with the techniques that perform poorly. Arrangement schematic of the appendage and chart drawn for these notes from this section (Cardiac 7; LAAOS III, NEJM 2021; STS 2023)."
+ },
+ {
+  "fig": "d49_maze_results",
+  "slug": "k16",
+  "anchor": "Freedom from AF 92% at 1 y, 84% at 5 y, 77% at 10 y",
+  "caption": "Freedom from AF after Cox-Maze IV, box against no box, biatrial against left-sided, the CTSN mitral trial and PVI alone, with the pacemaker and flutter cost. Chart drawn for these notes from the table in this section (Cardiac 7; session slides marked not re-checked, STS 2023, TSRA ch. 84)."
+ },
+ {
+  "fig": "d49_poaf_prevention_conflict",
+  "slug": "k16",
+  "anchor": "Conflict: amiodarone is IIb A in EACTS 2024 and I A in ESC 2024",
+  "caption": "The amiodarone prophylaxis conflict (EACTS 2024 IIb A against ESC 2024 I A), PALACS posterior pericardiotomy results, the TIGHT K potassium thresholds and the class III and no-recommendation items. Chart drawn for these notes from the table in this section (Cardiac 7, Cardiac 10, Thoracic 7)."
+ },
+ {
+  "fig": "d49_amiodarone_infusion",
+  "slug": "k16",
+  "anchor": "150 mg over 10 minutes, 1 mg/min for 6 hours, 0.5 mg/min for 18 hours",
+  "caption": "The 24-hour IV amiodarone regimen, cardioversion energy for unstable AF, drug choice by LVEF and choice of anticoagulant after cardiac surgery. Chart drawn for these notes from the table in this section (Cardiac 13, TSRA Primer; Cardiac 7, EACTS 2024; Cardiac 5)."
+ },
+ {
+  "fig": "d49_poaf_thoracic_course",
+  "slug": "k16",
+  "anchor": "AF on ECG for at least 30 seconds (I C); peaks days 2 to 4",
+  "caption": "AF after thoracic surgery: timing (peak days 2 to 4, resolution by 4 to 6 weeks), incidence, the negative COP-AF colchicine trial and the cumulative amiodarone dose limits. Curve shape is schematic. Chart drawn for these notes from the table in this section (Thoracic 7; AATS 2014, ESC 2024)."
+ },
+ {
+  "fig": "d49_poaf_thoracic_clock",
+  "slug": "k16",
+  "anchor": "Elective cardioversion after 48 h: anticoagulate 3 weeks before and 4 after; or TOE then cardiovert",
+  "caption": "The anticoagulation and cardioversion clock for AF after thoracic surgery, what happens once sinus rhythm returns, and the class III actions. Timeline drawn for these notes from the table in this section (Thoracic 7; AATS 2014)."
+ },
+ {
+  "fig": "d49_postop_block_clock",
+  "slug": "k16",
+  "anchor": "Observe at least 5 days (I, C); usual practice 3 to 7 days",
+  "caption": "How long to wait before a permanent pacemaker after cardiac surgery (ESC 2021, with the unchecked Atlas 5 to 7 days shown separately), incidence of block by operation and how often patients recover. Timeline and chart drawn for these notes from the table in this section (Cardiac 18; ESC 2021, TSRA ch. 85)."
+ },
+ {
+  "fig": "d49_tavi_ecg",
+  "slug": "k16",
+  "anchor": "New LBBB with QRS over 150 ms or PR over 240 ms, stable over 48 h",
+  "caption": "The ECG thresholds after TAVI (QRS over 150 ms, PR over 240 ms), the 24 to 48 h and 5-day clock, and the predictors of pacing grouped by patient, anatomy and procedure. Schematic ECG not to scale; drawn for these notes from the table in this section (Cardiac 18; ESC 2021)."
+ },
+ {
+  "fig": "d49_device_theatre",
+  "slug": "k16",
+  "anchor": "Bipolar more than 5 cm from device, or monopolar below the umbilicus",
+  "caption": "Pacemakers and ICDs in theatre: diathermy distance and site, the magnet response of each device, the post-surgical permanent mode and the lead acceptance numbers. Arrangement schematic drawn for these notes from the table in this section (Cardiac 18; ESC 2021, TSRA ch. 85, Cardiac 13)."
+ },
+ {
+  "fig": "d49_crt_2021_2026",
+  "slug": "k16",
+  "anchor": "Sinus rhythm, LBBB, QRS 150 ms or more",
+  "caption": "CRT classes by QRS width and morphology in ESC 2021 (pacing) against ESC 2026 (heart failure), the two recommendations that moved, and the ESC 2021-only indications. Chart drawn for these notes from this section and its conflict note (Cardiac 18)."
+ },
+ {
+  "fig": "d49_icd_esc2022",
+  "slug": "k16",
+  "anchor": "CAD, NYHA II to III, LVEF 35% or less after at least 3 months of optimal therapy",
+  "caption": "ICD indications in ESC 2022 by LVEF cut-off, the post-MI timeline (48 h, 40 days, 6 to 12 weeks) and the other class I to III indications, with the older TSRA position noted. Chart drawn for these notes from the table in this section (Cardiac 18; ESC 2022, TSRA ch. 85)."
+ },
+ {
+  "fig": "d49_device_infection",
+  "slug": "k16",
+  "anchor": "Pacemaker 1.19%, ICD 1.91%, CRT-P 2.18%, CRT-D 3.35%",
+  "caption": "Lifetime device infection by system, complications by procedure, infection risk factors (odds ratios) and the prophylaxis recommendations. Chart drawn for these notes from the table in this section (Cardiac 18; ESC 2021)."
+ },
+ {
+  "fig": "d49_extraction_outcomes",
+  "slug": "k16",
+  "anchor": "Major complications 0.19 to 1.80%; procedure death 0.19 to 1.20%",
+  "caption": "Lead extraction outcomes (ELECTRa, HRS 2017), risk factors, antibiotic duration after extraction, the definition, surgical back-up and open extraction, with the 15.3% conflict explained. Chart drawn for these notes from the table in this section (Cardiac 18; HRS 2017, ELECTRa, ESC 2021)."
+ },
+ {
+  "fig": "d49_aad_limits",
+  "slug": "k16",
+  "anchor": "Oral 200 to 400 mg/day; stop if QRS widens by over 25%",
+  "caption": "Anti-arrhythmic stop rules on the ECG (QRS widening for flecainide, QTc for amiodarone, torsades with sotalol) and the doses of each drug. Schematic beat not to scale; drawn for these notes from the table in this section (Cardiac 18; ESC 2022 Table 8, Lei 2025)."
+ },
+ {
+  "fig": "d49_haemothorax_sources",
+  "slug": "k18",
+  "anchor": "Conflict: TSRA ch. 115 says 250 ml an hour, ch. 114 and the other tabs say 200 ml an hour",
+  "caption": "Thoracotomy thresholds for haemothorax by source (250 against 200 ml an hour; the unchecked Atlas figures labelled), initial and 24-hour output, and the retained haemothorax timing. Chart drawn for these notes from the table in this section (Thoracic 15, Thoracic 10, Thoracic summary)."
+ },
+ {
+  "fig": "d49_ng39_clock",
+  "slug": "k18",
+  "anchor": "RSI as soon as possible and within 45 minutes of the initial call",
+  "caption": "The time limits in NICE NG39 and NG40 (RSI 45 minutes, journey 60 minutes, leaving the ED 30 minutes, tranexamic acid 3 hours) with the bleeding, imaging and surgery recommendations. Timeline drawn for these notes from the table in this section (Thoracic 15; NICE NG39, NG40)."
+ },
+ {
+  "fig": "d49_ert_limits",
+  "slug": "k18",
+  "anchor": "Lost signs of life in transit or unresponsive to resuscitation with: blunt trauma and under 10 minutes CPR",
+  "caption": "Resuscitative thoracotomy CPR time limits by mechanism as listed in the notes (the TSRA copy is flagged as partly garbled), with survival, clamp time, defibrillation energy and REBOA. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 114, Thoracic summary, Atlas unchecked)."
+ },
+ {
+  "fig": "d49_cardiac_injury",
+  "slug": "k18",
+  "anchor": "RV, then LV, RA, LA (Atlas: RV about 40 to 50%, LV 30 to 40%, unchecked)",
+  "caption": "Cardiac injury: chamber order in penetrating wounds (Atlas shares unchecked), blunt valve injury order, FAST and blunt screening, and the repair by wound. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 114)."
+ },
+ {
+  "fig": "d49_btai_guidelines",
+  "slug": "k18",
+  "anchor": "Non-operative; no routine follow-up imaging",
+  "caption": "Blunt aortic injury management by grade in SVS 2026, ESVS 2026, EACTS/STS 2024, ACC/AHA 2022 and ESC 2024 side by side, with the high-risk features that move a lesion to urgent repair. Chart drawn for these notes from the table and notes in this section (Thoracic 15; Cardiac 6)."
+ },
+ {
+  "fig": "d49_btai_followup",
+  "slug": "k18",
+  "anchor": "Systolic 90 to 110 mmHg, heart rate under 100 (ESVS 2026)",
+  "caption": "Anti-impulse targets by guideline, early TEVAR outcomes (ESVS 2026) and the imaging calendar after non-operative management and after TEVAR. Chart drawn for these notes from the table in this section (Thoracic 15; Cardiac 6; ESVS 2026, EACTS/STS 2024, ESC 2024, ACC/AHA 2022)."
+ },
+ {
+  "fig": "d49_tbi_decision",
+  "slug": "k18",
+  "anchor": "Membranous tear under 2 cm, little leak, expanded lung, no oesophageal injury",
+  "caption": "Tracheobronchial injury: where blunt tears lie, when to suspect and bronchoscope, the watch against repair criteria (FRCS Atlas draft, unchecked) and the repair. Arrangement schematic drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 115)."
+ },
+ {
+  "fig": "d49_oes_diaphragm",
+  "slug": "k18",
+  "anchor": "About 5% of thoraco-abdominal trauma; two thirds penetrating; blunt 75 to 80% left",
+  "caption": "Oesophageal perforation mortality by timing, the accuracy of contrast, CT and endoscopy, and diaphragmatic injury numbers and approach. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 36 and 115)."
+ },
+ {
+  "fig": "d49_ssrf_effects",
+  "slug": "k18",
+  "anchor": "Mortality OR 0.30; pneumonia OR 0.24; tracheostomy OR 0.24",
+  "caption": "EAST 2017 pooled effect of rib fixation in flail chest (odds ratios and days saved) and the Dehghan 2022 trial results. Chart drawn for these notes from the table in this section (Thoracic 15; Kasotakis 2017, JAMA Surg 2022)."
+ },
+ {
+  "fig": "d49_flail",
+  "slug": "k18",
+  "anchor": "Age over 45 with 4 or more rib fractures; pain score over 6",
+  "caption": "Flail chest definition, why the contusion matters, the Todd pathway triggers and the EAST 2012 recommendations with their levels. Arrangement schematic drawn for these notes from the table in this section and Thoracic 15 (EAST 2012, TSRA ch. 115)."
+ },
+ {
+  "fig": "d49_blast_lung",
+  "slug": "k18",
+  "anchor": "Triad apnoea, bradycardia, hypotension; signs up to 48 hours later",
+  "caption": "Blast lung: the overpressure thresholds (StatPearls), the 48-hour window, the triad and management, including air embolism and mass casualty planning. Chart drawn for these notes from the table in this section (Thoracic 15; CDC Primer, StatPearls)."
+ }
+]

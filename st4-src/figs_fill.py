@@ -8676,15 +8676,16 @@ def _f86_rows(x, y, w, items, gap=5):
 
 # ------------------------------------------------------------ 1 the order of reading (also used by the card)
 
+
+# ------------------------------------------------------------ 1 the order of reading (also used by the card)
+
 def f86_reading_order():
     b = T(12, 20, 'A fixed order for the film after cardiac or thoracic surgery', 'f-h', 'start')
     ox, oy, s = 10, 34, 1.36
     G = _f86_G(ox, oy, s)
     over = ''
-    # sternal wires
     for y in (52, 72, 92, 112, 132, 152):
         over += _f86_e(120, y, 5, 3, 'f-l', ' style="stroke-width:1.1"')
-    # a drain from below
     over += _f86_p('M112 236 C112 200 114 160 116 128', 'f-stent', 2)
     b += _f86_g(ox, oy, s, _f86_film(over=over))
     b += _f86_RL(G)
@@ -8694,50 +8695,40 @@ def f86_reading_order():
         b += _f86_num(gx, gy, n)
     items = [('1 The film', ['Name, date, time. Supine AP or erect? Rotated (wires off the', 'spine)? Depth of breath. Put the previous film beside it']),
              ('2 Airway', ['Tube tip against the carina; trachea central; both main', 'bronchi clear']),
-             ('3 Lines from the neck and groin', ['Follow each one from skin to tip: central line, pulmonary artery', 'catheter, pacing leads, balloon marker, cannulae']),
-             ('4 Mediastinum and heart', ['Width against the last film; air round the heart; sternal wires', 'in one column; valve rings; drains']),
+             ('3 Lines from the neck and groin', ['Follow each from skin to tip: central line, PA catheter,', 'pacing leads, balloon marker, cannulae']),
+             ('4 Mediastinum and heart', ['Width against the last film; air round the heart; sternal', 'wires in one column; valve rings; drains']),
              ('5 Lungs', ['Behind the heart first (left lower lobe); then each lobe for', 'collapse, oedema, consolidation']),
-             ('6 Pleura', ['Supine air lies at the base and beside the heart, not the apex.', 'Fluid lies behind the lung as a haze']),
-             ('7 Diaphragm and below', ['Both domes seen through to the spine; a raised dome; gastric', 'tube tip; free gas; pump or femoral cannula']),
+             ('6 Pleura', ['Supine air lies at the base and beside the heart, not the', 'apex. Fluid lies behind the lung as a haze']),
+             ('7 Diaphragm and below', ['Both domes; a raised dome; gastric tube tip; free gas;', 'pump, driveline or femoral cannula']),
              ('8 Chest wall', ['Surgical emphysema, ribs, clips, swabs and anything', 'that should not be there'])]
     r, y = _f86_rows(346, 30, 364, items)
     b += r
-    b += T(12, 384, ['Order assembled for these notes; no source read sets one out.', 'Schematic, not a real film. Patient’s right is on the left.'], 'f-s', 'start')
-    return svg(max(y + 6, 420), b)
+    f, y2 = _f86_foot(max(y + 12, 384), 'Order assembled for these notes; no source read sets one out. Schematic, not a real film. Patient’s right is on the left of the picture.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 2 where each line and tube should lie
 
 def f86_lines_map():
     b = T(12, 20, 'Where each line and tube should lie on the frontal film', 'f-h', 'start')
-    ox, oy, s = 150, 34, 1.75
+    ox, oy, s = 172, 34, 1.55
     G = _f86_G(ox, oy, s)
-    under = ''
-    # descending aorta with balloon (behind the heart)
     over = ''
-    over += _f86_p('M139 92 L139 196', 'f-stent', 5)                         # balloon outline (radiolucent)
+    over += _f86_p('M139 92 L139 196', 'f-stent', 5)
     over += _f86_p('M139 196 L139 238', 'f-l', 1.2)
-    over += _f86_c(139, 90, 2.6, 'f-warn')                                    # tip marker
-    # gastric tube: midline, crosses the carina, turns left under the diaphragm
+    over += _f86_c(139, 90, 2.6, 'f-warn')
     over += _f86_p('M122 4 L122 196 C122 214 140 222 162 218', 'f-duct', 2.2)
-    # endotracheal tube
     over += _f86_p('M119 4 L119 62', 'f-l', 3.2)
-    # central line, right internal jugular to the lower SVC
     over += _f86_p('M100 4 C102 40 106 70 107 116', 'f-cut', 1.6)
-    # pulmonary artery catheter: SVC, right atrium, right ventricle, pulmonary trunk, right pulmonary artery
     over += _f86_p('M96 4 C98 50 102 100 104 132 C106 176 138 186 146 160 C150 138 136 118 122 114 C112 112 104 113 98 116', 'f-nerve', 1.8)
-    # mediastinal drain and left pleural drain
     over += _f86_p('M114 238 C114 206 114 170 116 130', 'f-stent', 2.2)
     over += _f86_p('M130 238 C150 226 178 212 196 176', 'f-stent', 2.2)
-    # epicardial pacing wires
     over += _f86_p('M102 150 C100 190 104 214 100 238', 'f-l', 0.9) + _f86_p('M150 186 C150 210 144 224 146 238', 'f-l', 0.9)
-    # carina level tick
-    b += _f86_g(ox, oy, s, _f86_film(under=under, over=over))
+    b += _f86_g(ox, oy, s, _f86_film(over=over))
     b += _f86_RL(G)
-    # carina line
-    cx, cy = G(120, 90)
-    b += line(G(84, 90)[0], cy, G(100, 90)[0], cy, 'f-dash')
-    b += T(G(82, 90)[0], cy + 4, 'Carina', 'f-s', 'end')
+    cy = G(120, 90)[1]
+    b += line(G(70, 90)[0], cy, G(98, 90)[0], cy, 'f-dash')
+    b += _f86_tag(G(58, 90)[0], cy + 4, 'Carina')
 
     def lab(n, lx, ly, tx, ty, head, txt, anchor='start'):
         gx, gy = G(lx, ly)
@@ -8745,65 +8736,56 @@ def f86_lines_map():
         o += T(tx, ty, f'{n} {head}', 'f-n', anchor)
         o += T(tx, ty + 15, txt, 'f-s', anchor)
         return o
-    # left column (picture left = patient's right)
-    b += lab(1, 119, 40, 142, 70, 'Tracheal tube', ['tip about 5 cm above', 'the carina; never', 'closer than 2 cm'], 'end')
-    b += lab(2, 106, 104, 142, 196, 'Central line', ['tip in the low SVC,', 'about 2 vertebral', 'bodies below the', 'carina'], 'end')
-    b += lab(3, 100, 116, 142, 290, 'PA catheter', ['tip in the right or left', 'pulmonary artery,', 'inside the mediastinal', 'shadow'], 'end')
-    b += lab(7, 114, 200, 142, 388, 'Mediastinal drain', ['behind the sternum;', 'side holes inside', 'the chest'], 'end')
-    # right column
-    b += lab(4, 139, 90, 578, 70, 'Balloon pump marker', ['at the aortic knuckle,', 'at or just above the', 'carina'])
-    b += lab(5, 150, 220, 578, 400, 'Gastric tube', ['down the midline, crosses', 'the carina, tip well', 'below the left dome'])
-    b += lab(6, 150, 196, 578, 296, 'Pacing wires', ['fine wires from the heart', 'to the upper abdomen'])
-    b += lab(8, 190, 190, 578, 190, 'Pleural drain', ['last side hole (the gap', 'in the marker line)', 'inside the rib cage'])
-    b += T(12, 474, ['Arrangement schematic drawn for these notes, not a real film. Dashed band behind the heart: the balloon,', 'which is radiolucent; only its tip marker shows.'], 'f-s', 'start')
-    return svg(500, b)
+    b += lab(1, 119, 40, 162, 66, 'Tracheal tube', ['tip about 5 cm above', 'the carina; never', 'closer than 2 cm'], 'end')
+    b += lab(2, 106, 104, 162, 170, 'Central line', ['tip in the low SVC,', 'about 2 vertebral', 'bodies below carina'], 'end')
+    b += lab(3, 100, 116, 162, 268, 'PA catheter', ['tip in the right or', 'left pulmonary artery,', 'inside the mediastinal', 'shadow'], 'end')
+    b += lab(7, 114, 200, 162, 376, 'Mediastinal drain', ['behind the sternum;', 'side holes inside', 'the chest'], 'end')
+    b += lab(4, 139, 90, 556, 66, 'Balloon marker', ['at the aortic knuckle,', 'at or just above', 'the carina'])
+    b += lab(8, 190, 190, 556, 170, 'Pleural drain', ['last side hole (gap in', 'the marker line)', 'inside the rib cage'])
+    b += lab(6, 150, 196, 556, 268, 'Pacing wires', ['fine wires from the', 'heart surface to the', 'upper abdomen'])
+    b += lab(5, 160, 218, 556, 376, 'Gastric tube', ['midline, crosses the', 'carina and the', 'diaphragm; tip well', 'below the left dome'])
+    f, y2 = _f86_foot(462, 'Arrangement schematic drawn for these notes, not a real film. Dashed band behind the heart: the balloon, which is radiolucent; only its tip marker shows.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 3 tip targets: tracheal tube, central line, PA catheter
 
 def f86_tip_targets():
     b = T(12, 20, 'Tip targets: tracheal tube, central line and pulmonary artery catheter', 'f-h', 'start')
-    # ---- panel A: trachea
-    b += T(170, 46, 'Tracheal tube against the carina', 'f-h')
-    tx = 170
+    b += T(150, 46, 'Tracheal tube against the carina', 'f-h')
+    tx = 130
     b += f'<path d="M{tx - 22} 60 L{tx - 22} 262 L{tx - 78} 318 L{tx - 62} 334 L{tx} 286 L{tx + 62} 334 L{tx + 78} 318 L{tx + 22} 262 L{tx + 22} 60" class="f-lumen"/>'
     b += f'<rect x="{tx - 8}" y="60" width="16" height="112" rx="3" class="f-b1"/>'
     b += f'<ellipse cx="{tx}" cy="152" rx="20" ry="10" class="f-b1"/>'
-    b += line(tx + 30, 172, tx + 72, 172, 'f-l') + line(tx + 30, 286, tx + 72, 286, 'f-l') + line(tx + 30, 240, tx + 72, 240, 'f-dash')
+    b += line(tx + 30, 172, tx + 72, 172, 'f-l') + line(tx + 30, 286, tx + 72, 286, 'f-l') + line(tx + 30, 258, tx + 72, 258, 'f-dash')
     b += arrow(tx + 60, 180, tx + 60, 284) + arrow(tx + 60, 278, tx + 60, 174)
-    b += T(tx + 80, 214, ['about 5 cm', '(2 to 6 cm', 'accepted)'], 'f-n', 'start')
-    b += T(tx + 80, 276, ['under 2 cm:', 'too low'], 'f-s', 'start')
-    b += T(tx, 306, 'Carina', 'f-s') + T(tx, 322, 'T4 to T5', 'f-s')
+    b += T(tx + 80, 200, ['about 5 cm', '(2 to 6 cm', 'accepted)'], 'f-n', 'start')
+    b += T(tx + 80, 262, ['2 cm: the', 'minimum'], 'f-s', 'start')
+    b += T(tx - 84, 300, ['Carina,', 'T4 to T5'], 'f-s', 'end')
     b += T(tx - 34, 96, ['Tip between', 'T2 and T4'], 'f-s', 'end') + _f86_lead(tx - 30, 110, tx - 8, 164)
-    b += T(tx - 34, 156, 'Cuff', 'f-s', 'end')
+    b += T(tx - 26, 156, 'Cuff', 'f-s', 'end')
     b += box(10, 352, 330, 92, ['Neck flexed: the tip goes down. Neck extended:', 'it comes up. About 2 cm each way (one review', 'says up to 4 cm). Too low: right main bronchus,', 'left lung collapses. Too high: cuff at the cords'], 'b0', 'f-s')
-    # ---- panel B: veins and pulmonary artery
+    # ---- panel B
     b += T(545, 46, 'Central line and PA catheter', 'f-h')
     px = 380
-    # vertebral ladder
     for i in range(7):
         y = 64 + i * 38
         b += f'<rect x="{px + 150}" y="{y}" width="30" height="30" rx="4" class="f-b0"/>'
-    # trachea and carina
     b += f'<path d="M{px + 157} 58 L{px + 157} 150 L{px + 120} 184 M{px + 173} 58 L{px + 173} 150 L{px + 212} 184 M{px + 165} 164 L{px + 140} 188 M{px + 165} 164 L{px + 192} 188" class="f-l"/>'
-    b += line(px + 60, 164, px + 148, 164, 'f-dash') + T(px + 56, 168, 'Carina', 'f-s', 'end')
-    # SVC and right atrium
+    b += line(px + 40, 164, px + 148, 164, 'f-dash') + T(px + 36, 168, 'Carina', 'f-s', 'end')
     b += f'<path d="M{px + 100} 58 L{px + 100} 232 C{px + 70} 250 {px + 70} 316 {px + 104} 330 L{px + 150} 330 L{px + 150} 240 L{px + 124} 232 L{px + 124} 58 Z" class="f-b1"/>'
-    b += T(px + 110, 300, 'RA', 'f-n') + T(px + 112, 76, 'SVC', 'f-s')
-    # target zone
+    b += T(px + 110, 300, 'RA', 'f-n') + T(px + 92, 80, 'SVC', 'f-s', 'end')
     b += f'<rect x="{px + 98}" y="196" width="28" height="44" rx="5" class="f-ok"/>'
-    b += _f86_lead(px + 96, 218, px + 60, 218) + T(px + 56, 206, ['Tip here: low SVC,', 'at or just above the', 'cavoatrial junction'], 'f-n', 'end')
-    # 2 vertebral bodies bracket
+    b += _f86_lead(px + 96, 218, px + 74, 218) + T(px + 70, 206, ['Tip here: low SVC,', 'at or just above', 'the cavoatrial', 'junction'], 'f-n', 'end')
     b += line(px + 186, 164, px + 198, 164, 'f-l') + line(px + 186, 240, px + 198, 240, 'f-l') + line(px + 198, 164, px + 198, 240, 'f-l')
-    b += T(px + 204, 196, ['2 vertebral bodies', 'below the carina', '(another review:', '3 to 4 cm)'], 'f-s', 'start')
-    # right pulmonary artery crossing with PA catheter tip
-    b += f'<path d="M{px + 186} 262 L{px + 290} 262 L{px + 290} 286 L{px + 186} 286" class="f-b0"/>'
-    b += T(px + 240, 278, 'pulmonary artery', 'f-s')
+    b += T(px + 210, 186, ['2 vertebral bodies', 'below the carina', '(another review:', '3 to 4 cm)'], 'f-s', 'start')
+    b += f'<path d="M{px + 186} 262 L{px + 300} 262 L{px + 300} 286 L{px + 186} 286" class="f-b0"/>'
+    b += T(px + 254, 306, 'Pulmonary artery', 'f-s')
     b += f'<path d="M{px + 112} 58 L{px + 112} 250 C{px + 112} 316 {px + 160} 322 {px + 170} 300 C{px + 176} 284 {px + 200} 274 {px + 232} 274" class="f-nerve"/>'
     b += _f86_c(px + 232, 274, 3.5, 'f-warn')
     b += box(360, 352, 350, 92, ['PA catheter tip: right or left pulmonary artery, no', 'further than the proximal interlobar artery (within', '2 cm of the hilum). Over 1 cm beyond the mediastinal', 'edge is too far: wedged, infarct or rupture'], 'b0', 'f-s')
-    b += T(12, 464, 'Enlarged arrangement schematics drawn for these notes; not to scale and not real films.', 'f-s', 'start')
-    return svg(476, b)
+    f, y2 = _f86_foot(464, 'Enlarged arrangement schematics drawn for these notes; not to scale and not real films. Yellow: PA catheter.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 4 mechanical support on the film
@@ -8816,47 +8798,47 @@ def f86_support_devices():
     for x, h in zip(xs, heads):
         b += T(x + 113, 44, h, 'f-h')
     oy = 54
-    # --- a: IABP and Impella
+    R = lambda v: round(v, 1)
+    # --- a
     G = _f86_G(xs[0], oy, s)
     over = _f86_p('M139 94 L139 198', 'f-stent', 5) + _f86_p('M139 198 L139 238', 'f-l', 1.2) + _f86_c(139, 91, 3, 'f-warn')
-    # Impella: catheter from the aortic arch down through the valve to the apex
     over += _f86_p('M139 238 L139 86 C139 66 118 66 116 92 L122 128', 'f-l', 1.1)
     over += _f86_p('M122 128 L140 164', 'f-l', 4.2) + _f86_p('M140 164 C150 184 170 184 166 170', 'f-l', 1.6)
     over += _f86_c(126, 136, 2.6, 'f-warn')
     over += _f86_p('M84 90 L100 90', 'f-dash')
     b += _f86_g(xs[0], oy, s, _f86_film(over=over)) + _f86_RL(G)
-    b += _f86_lead(*G(142, 90), *G(190, 60)) + T(*[round(v, 1) for v in G(192, 52)], ['Balloon', 'marker'], 'f-s', 'middle')
-    b += T(*[round(v, 1) for v in G(64, 94)], 'Carina', 'f-s')
-    b += _f86_lead(*G(134, 150), *G(70, 150)) + T(*[round(v, 1) for v in G(62, 140)], ['Impella', 'pump'], 'f-s', 'middle')
-    b += _f86_lead(*G(166, 176), *G(196, 214)) + T(*[round(v, 1) for v in G(198, 226)], 'Pigtail', 'f-s', 'middle')
-    # --- b: ECMO
+    b += _f86_lead(*G(142, 90), *G(192, 54)) + _f86_tag(*map(R, G(196, 46)), 'Balloon marker')
+    b += _f86_tag(*map(R, G(60, 94)), 'Carina')
+    b += _f86_lead(*G(124, 148), *G(62, 160)) + _f86_tag(*map(R, G(56, 170)), 'Impella')
+    b += _f86_lead(*G(166, 178), *G(186, 222)) + _f86_tag(*map(R, G(186, 230)), 'Pigtail')
+    # --- b
     G = _f86_G(xs[1], oy, s)
-    over = _f86_p('M100 4 C101 40 104 80 106 118', 'f-l', 5)                         # jugular return cannula
-    over += _f86_p('M104 238 L104 188', 'f-l', 5)                                    # femoral drainage cannula to the IVC / RA junction
-    over += _f86_p('M118 238 C118 190 118 150 112 132', 'f-stent', 3.4)              # central venous (right atrial) cannula
-    over += _f86_p('M128 238 C130 190 132 140 126 104', 'f-stent', 3.4)              # central aortic cannula
+    over = _f86_p('M100 4 C101 40 104 80 106 118', 'f-l', 5)
+    over += _f86_p('M104 238 L104 188', 'f-l', 5)
+    over += _f86_p('M118 238 C118 190 118 150 112 132', 'f-stent', 3.4)
+    over += _f86_p('M128 238 C130 190 132 140 126 104', 'f-stent', 3.4)
     b += _f86_g(xs[1], oy, s, _f86_film(over=over)) + _f86_RL(G)
-    b += _f86_lead(*G(98, 60), *G(64, 60)) + T(*[round(v, 1) for v in G(56, 50)], ['Jugular', 'cannula'], 'f-s', 'middle')
-    b += _f86_lead(*G(101, 200), *G(64, 214)) + T(*[round(v, 1) for v in G(50, 218)], ['Femoral', 'cannula'], 'f-s', 'middle')
-    b += _f86_lead(*G(130, 120), *G(186, 60)) + T(*[round(v, 1) for v in G(190, 50)], ['Central', 'cannulae'], 'f-s', 'middle')
-    # --- c: LVAD
+    b += _f86_lead(*G(101, 40), *G(60, 46)) + _f86_tag(*map(R, G(50, 50)), 'Jugular')
+    b += _f86_lead(*G(102, 210), *G(60, 220)) + _f86_tag(*map(R, G(50, 226)), 'Femoral')
+    b += _f86_lead(*G(131, 160), *G(186, 220)) + _f86_tag(*map(R, G(188, 228)), 'Central')
+    # --- c
     G = _f86_G(xs[2], oy, s)
     over = _f86_c(172, 192, 17, 'f-b1', ' style="stroke-width:3"') + _f86_c(172, 192, 6, 'f-b0')
-    over += _f86_p('M166 180 L154 160', 'f-l', 5)                                    # inflow cannula into the ventricle
-    over += _f86_p('M188 196 C204 196 208 180 200 168', 'f-l', 3)                    # angled outflow / bend relief
-    over += _f86_p('M176 208 C176 226 150 230 120 238', 'f-l', 1.4)                  # driveline
+    over += _f86_p('M166 180 L154 160', 'f-l', 5)
+    over += _f86_p('M188 196 C204 196 208 180 200 168', 'f-l', 3)
+    over += _f86_p('M176 208 C176 226 150 230 120 238', 'f-l', 1.4)
     for y in (52, 72, 92, 112, 132, 152):
         over += _f86_e(120, y, 5, 3, 'f-l', ' style="stroke-width:1.1"')
     b += _f86_g(xs[2], oy, s, _f86_film(over=over)) + _f86_RL(G)
-    b += _f86_lead(*G(172, 176), *G(196, 132)) + T(*[round(v, 1) for v in G(196, 112)], ['Round', 'pump'], 'f-s', 'middle')
-    b += _f86_lead(*G(156, 164), *G(64, 150)) + T(*[round(v, 1) for v in G(56, 140)], ['Inflow', 'cannula'], 'f-s', 'middle')
-    b += _f86_lead(*G(140, 232), *G(70, 222)) + T(*[round(v, 1) for v in G(56, 226)], 'Driveline', 'f-s', 'middle')
+    b += _f86_lead(*G(186, 180), *G(204, 130)) + _f86_tag(*map(R, G(204, 122)), 'Pump')
+    b += _f86_lead(*G(156, 162), *G(60, 150)) + _f86_tag(*map(R, G(56, 158)), 'Inflow')
+    b += _f86_lead(*G(140, 232), *G(70, 222)) + _f86_tag(*map(R, G(56, 226)), 'Driveline')
     y = 290
     b += box(xs[0], y, 228, 176, ['Balloon marker: about 1 cm below', 'the top of the arch, at or above', 'the carina (one review: 2 cm', 'above). Lower marker not below', 'L1. Impella: inlet over the', 'ventricle (CP 3.5 cm, 5.5 about', '5 cm below the valve), outlet in', 'the ascending aorta, pigtail', 'towards the apex'], 'b0', 'f-s')
     b += box(xs[1], y, 228, 176, ['Veno-venous: femoral tip at the', 'IVC to right atrium junction,', 'jugular tip at the SVC to right', 'atrium junction. Dual-lumen: right', 'jugular, tip in the IVC. Central', 'VA: right atrium and ascending', 'aorta. Any move against a bony', 'landmark: check the circuit.', 'Wider mediastinum: bleeding'], 'b0', 'f-s')
     b += box(xs[2], y, 228, 176, ['HeartMate 3 and HVAD: round pump', 'in the pericardium, inflow cannula', 'at its centre. HeartMate 3 has an', 'angled outflow; HVAD a straight', 'one. HeartMate II: bell-shaped', 'pump under the left dome.', 'Sudden pulmonary oedema: think', 'pump failure. Follow the driveline', 'for a kink or break'], 'b0', 'f-s')
-    b += T(12, 486, ['Arrangement schematics drawn for these notes, not real films. Dashed lines: the radiolucent balloon (left) and the central cannulae of an', 'open-chest circuit (middle), drawn only to show the route.'], 'f-s', 'start')
-    return svg(512, b)
+    f, y2 = _f86_foot(486, 'Arrangement schematics drawn for these notes, not real films. Dashed: the radiolucent balloon (left) and the cannulae of an open-chest central circuit (middle), drawn only to show the route; peripheral and central cannulae would not be seen together.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 5 sternal wires
@@ -8881,11 +8863,9 @@ def f86_sternal_wires():
     heads = ('Normal', '“Wandering wires”', 'Midsternal stripe')
     for x, h in zip(cols, heads):
         b += T(x, 46, h, 'f-h') + _f86_sternum(x, 60)
-    # normal
     for y in ys:
         b += _f86_wire(cols[0], y)
     b += line(cols[0], 66, cols[0], 280, 'f-dash')
-    # wandering
     dx = [0, 16, -14, 0, 18, 0, 0]
     rot = [0, 0, 0, 38, 0, 0, 0]
     brk = [0, 0, 0, 0, 0, 1, 0]
@@ -8896,7 +8876,6 @@ def f86_sternal_wires():
     b += _f86_lead(cols[1] - 30, 140, cols[1] - 62, 132) + T(cols[1] - 66, 128, ['Displaced', 'the other way'], 'f-s', 'end')
     b += _f86_lead(cols[1] + 22, 168, cols[1] + 66, 164) + T(cols[1] + 70, 168, 'Rotated', 'f-s', 'start')
     b += _f86_lead(cols[1] - 16, 224, cols[1] - 62, 220) + T(cols[1] - 66, 224, 'Broken', 'f-s', 'end')
-    # stripe
     b += f'<rect x="{cols[2] - 5}" y="64" width="10" height="218" class="f-lumen" style="stroke-width:.8"/>'
     for y in ys:
         b += _f86_wire(cols[2], y)
@@ -8905,98 +8884,95 @@ def f86_sternal_wires():
     b += box(10, y, 225, 124, ['Wires lie one above the other', 'in the midline. On a straight', 'film they overlie the spine,', 'so they also show rotation.', 'Compare with the first', 'postoperative film'], 'ok', 'f-s')
     b += box(247, y, 225, 124, ['Wires newly out of line. In', 'dehiscence: displaced about', '85%, rotated about 50%,', 'broken about 20%. Seen a mean', 'of 3 days before the clinical', 'diagnosis in 70%'], 'warn', 'f-s')
     b += box(484, y, 226, 124, ['Up to 3 mm can be normal', 'after sternotomy. Over 3 mm,', 'or widening on serial films,', 'is abnormal. Less reliable', 'than wire position. One', 'broken wire alone means little'], 'b1', 'f-s')
-    b += T(12, 448, ['Schematic drawn for these notes, not a real film. Percentages as reported in a secondary teaching file summarising Boiselle 1999;', 'the original paper was not read.'], 'f-s', 'start')
-    return svg(474, b)
+    f, y2 = _f86_foot(448, 'Schematic drawn for these notes, not a real film. Percentages as reported in a secondary teaching file summarising Boiselle 1999; the original paper was not read.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 6 prosthetic valves, frontal and lateral
 
 def f86_valve_positions():
     b = T(12, 20, 'Which valve is it? Frontal and lateral films', 'f-h', 'start')
-    # ---- frontal
-    ox, oy, s = 20, 40, 1.3
+    R = lambda v: round(v, 1)
+    ox, oy, s = 20, 56, 1.3
     G = _f86_G(ox, oy, s)
-    over = _f86_p('M152 108 L100 188', 'f-cut', 1.6, ';stroke-dasharray:6 4')
-    over += _f86_e(128, 128, 12, 5, 'f-l', ' style="stroke-width:2.4" transform="rotate(-30 128 128)"')        # aortic
-    over += _f86_e(148, 160, 15, 9, 'f-l', ' style="stroke-width:2.4" transform="rotate(40 148 160)"')          # mitral
-    over += _f86_e(116, 168, 12, 9, 'f-l', ' style="stroke-width:1.4;stroke-dasharray:3 3" transform="rotate(-50 116 168)"')  # tricuspid
+    over = _f86_p('M156 102 L96 190', 'f-cut', 1.6, ';stroke-dasharray:6 4')
+    over += _f86_e(126, 126, 12, 5, 'f-l', ' style="stroke-width:2.4" transform="rotate(-30 126 126)"')
+    over += _f86_e(150, 162, 15, 9, 'f-l', ' style="stroke-width:2.4" transform="rotate(40 150 162)"')
+    over += _f86_e(114, 172, 12, 9, 'f-l', ' style="stroke-width:1.4;stroke-dasharray:3 3" transform="rotate(-50 114 172)"')
     b += _f86_g(ox, oy, s, _f86_film(over=over)) + _f86_RL(G)
-    b += T(ox + 156, 36, 'Frontal', 'f-h')
-    b += _f86_lead(*G(120, 122), *G(62, 82)) + T(*[round(v, 1) for v in G(58, 70)], ['Aortic:', 'above the line'], 'f-n', 'middle')
-    b += _f86_lead(*G(160, 166), *G(196, 214)) + T(*[round(v, 1) for v in G(186, 224)], ['Mitral: below'], 'f-n', 'middle')
-    b += _f86_lead(*G(108, 174), *G(64, 212)) + T(*[round(v, 1) for v in G(60, 220)], ['Tricuspid:', 'near the midline'], 'f-s', 'middle')
-    b += _f86_lead(*G(152, 108), *G(190, 60)) + T(*[round(v, 1) for v in G(192, 40)], ['Pulmonary', 'bay'], 'f-s', 'middle')
-    # ---- lateral (front of the chest on the left)
-    lx, ly = 372, 40
-    b += T(lx + 156, 36, 'Lateral', 'f-h')
-    b += f'<rect x="{lx}" y="{ly + 2}" width="320" height="308" rx="12" class="f-b0"/>'
-    # lung field
+    b += T(ox + 156, 46, 'Frontal', 'f-h')
+    b += _f86_lead(*G(118, 122), *G(60, 96)) + _f86_tag(*map(R, G(54, 92)), ['Aortic:', 'above'], 'f-n')
+    b += _f86_lead(*G(162, 168), *G(196, 214)) + _f86_tag(*map(R, G(196, 222)), 'Mitral: below', 'f-n')
+    b += _f86_lead(*G(108, 178), *G(60, 200)) + _f86_tag(*map(R, G(54, 208)), ['Tricuspid:', 'midline'])
+    b += _f86_lead(*G(156, 102), *G(196, 64)) + _f86_tag(*map(R, G(196, 54)), ['Pulmonary', 'bay'])
+    # ---- lateral
+    lx, ly = 372, 56
+    b += T(lx + 160, 46, 'Lateral', 'f-h')
+    b += f'<rect x="{lx}" y="{ly + 2}" width="320" height="300" rx="12" class="f-b0"/>'
     b += f'<path d="M{lx + 34} {ly + 40} C{lx + 80} {ly + 10} {lx + 230} {ly + 12} {lx + 262} {ly + 60} L{lx + 276} {ly + 276} C{lx + 200} {ly + 236} {lx + 110} {ly + 232} {lx + 30} {ly + 262} Z" class="f-lumen"/>'
-    # sternum and spine
     b += f'<rect x="{lx + 14}" y="{ly + 50}" width="12" height="190" rx="5" class="f-b1"/>'
     for i in range(8):
         b += f'<rect x="{lx + 284 - i * 1.5:.0f}" y="{ly + 30 + i * 33}" width="24" height="27" rx="4" class="f-b1"/>'
-    # heart
     b += f'<path d="M{lx + 34} {ly + 150} C{lx + 60} {ly + 110} {lx + 130} {ly + 104} {lx + 176} {ly + 140} C{lx + 206} {ly + 166} {lx + 200} {ly + 228} {lx + 160} {ly + 238} C{lx + 110} {ly + 236} {lx + 60} {ly + 250} {lx + 32} {ly + 258} Z" class="f-b1"/>'
-    # trachea to carina
     b += f'<path d="M{lx + 150} {ly + 8} L{lx + 170} {ly + 106} L{lx + 184} {ly + 104} L{lx + 164} {ly + 8} Z" class="f-lumen" style="stroke-width:1.2"/>'
     car = (lx + 177, ly + 106)
     apex = (lx + 40, ly + 250)
     b += f'<path d="M{car[0]} {car[1]} L{apex[0]} {apex[1]}" class="f-cut" style="stroke-width:2;stroke-dasharray:6 4"/>'
-    # valves
-    b += f'<ellipse cx="{lx + 112}" cy="{ly + 150}" rx="15" ry="6" class="f-l" style="stroke-width:2.4" transform="rotate(-25 {lx + 112} {ly + 150})"/>'    # aortic
-    b += f'<ellipse cx="{lx + 152}" cy="{ly + 196}" rx="8" ry="19" class="f-l" style="stroke-width:2.4" transform="rotate(-20 {lx + 152} {ly + 196})"/>'    # mitral
-    b += f'<ellipse cx="{lx + 66}" cy="{ly + 150}" rx="12" ry="5" class="f-l" style="stroke-width:1.4;stroke-dasharray:3 3" transform="rotate(20 {lx + 66} {ly + 150})"/>'   # pulmonary
-    b += f'<ellipse cx="{lx + 96}" cy="{ly + 220}" rx="6" ry="15" class="f-l" style="stroke-width:1.4;stroke-dasharray:3 3" transform="rotate(-15 {lx + 96} {ly + 220})"/>'  # tricuspid
-    b += _f86_lead(lx + 112, ly + 142, lx + 100, ly + 70) + T(lx + 96, ly + 62, 'Aortic', 'f-n')
-    b += _f86_lead(lx + 62, ly + 142, lx + 56, ly + 96) + T(lx + 54, ly + 88, 'Pulmonary', 'f-s')
-    b += _f86_lead(lx + 160, ly + 204, lx + 226, ly + 212) + T(lx + 244, ly + 216, 'Mitral', 'f-n')
-    b += _f86_lead(lx + 98, ly + 236, lx + 120, ly + 280) + T(lx + 136, ly + 294, 'Tricuspid', 'f-s')
-    b += T(lx + 216, ly + 96, 'Carina', 'f-s') + T(lx + 20, ly + 290, 'Apex', 'f-s', 'start')
-    b += T(lx + 20, ly + 30, 'Front', 'f-s', 'start') + T(lx + 300, ly + 22, 'Back', 'f-s', 'end')
-    y = 366
+    b += f'<ellipse cx="{lx + 112}" cy="{ly + 150}" rx="15" ry="6" class="f-l" style="stroke-width:2.4" transform="rotate(-25 {lx + 112} {ly + 150})"/>'
+    b += f'<ellipse cx="{lx + 152}" cy="{ly + 196}" rx="8" ry="19" class="f-l" style="stroke-width:2.4" transform="rotate(-20 {lx + 152} {ly + 196})"/>'
+    b += f'<ellipse cx="{lx + 66}" cy="{ly + 150}" rx="12" ry="5" class="f-l" style="stroke-width:1.4;stroke-dasharray:3 3" transform="rotate(20 {lx + 66} {ly + 150})"/>'
+    b += f'<ellipse cx="{lx + 96}" cy="{ly + 220}" rx="6" ry="15" class="f-l" style="stroke-width:1.4;stroke-dasharray:3 3" transform="rotate(-15 {lx + 96} {ly + 220})"/>'
+    b += _f86_lead(lx + 112, ly + 142, lx + 112, ly + 84) + _f86_tag(lx + 112, ly + 80, 'Aortic', 'f-n')
+    b += _f86_lead(lx + 62, ly + 142, lx + 64, ly + 108) + _f86_tag(lx + 64, ly + 104, 'Pulmonary')
+    b += _f86_lead(lx + 160, ly + 204, lx + 222, ly + 212) + _f86_tag(lx + 240, ly + 216, 'Mitral', 'f-n')
+    b += _f86_lead(lx + 100, ly + 236, lx + 126, ly + 270) + _f86_tag(lx + 146, ly + 282, 'Tricuspid')
+    b += _f86_tag(lx + 226, ly + 102, 'Carina') + T(lx + 18, ly + 290, 'Apex', 'f-s', 'start')
+    b += T(lx + 30, ly + 26, 'Front', 'f-s', 'start') + T(lx + 262, ly + 26, 'Back', 'f-s', 'end')
+    y = 374
     b += box(10, y, 345, 92, ['Frontal: line from the pulmonary bay to the right', 'cardiophrenic angle. Aortic above, mitral below,', 'tricuspid near the midline. Positions move when', 'chambers enlarge, and the spine hides the rings'], 'b0', 'f-s')
     b += box(365, y, 345, 92, ['Lateral: line from the carina to the apex. Aortic', 'and pulmonary above, mitral and tricuspid below.', 'The lateral film is the better one: it throws the', 'ring clear of the spine'], 'ok', 'f-s')
-    b += T(12, 478, ['Arrangement schematic drawn for these notes; ring shapes and tilts are illustrative, not from a source. Dashed rings: the less', 'commonly replaced valves. Not a real film.'], 'f-s', 'start')
-    return svg(504, b)
+    f, y2 = _f86_foot(486, 'Arrangement schematic drawn for these notes; ring shapes and tilts are illustrative, not taken from a source. Dashed rings: the less commonly replaced valves. Not a real film.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 7 pneumothorax and blood on the supine film
 
 def f86_supine_film():
     b = T(12, 20, 'Air and blood on the supine film', 'f-h', 'start')
+    R = lambda v: round(v, 1)
     s = 0.94
     xs = (8, 246, 484)
     heads = ('Erect: air at the apex', 'Supine: air at the base', 'Supine: blood')
     for x, h in zip(xs, heads):
         b += T(x + 113, 44, h, 'f-h')
     oy = 54
-    # erect: left apical pneumothorax
+    # erect: left lung shrunk from the apex and side; space beyond it without markings
     G = _f86_G(xs[0], oy, s)
-    under = _f86_p('M140 62 C160 50 186 62 194 104 L198 196 Q172 172 140 190 Z', 'f-b0')
-    b += _f86_g(xs[0], oy, s, _f86_film(under=under)) + _f86_RL(G)
-    b += _f86_lead(*G(184, 70), *G(196, 30)) + T(*[round(v, 1) for v in G(180, 20)], 'Pleural line', 'f-s', 'middle')
-    # supine: left deep sulcus, sharp heart border, depressed dome
+    under = _f86_p(_f86_llung(), 'f-dash') + _f86_p('M134 78 C150 64 172 80 180 112 L188 194 Q164 178 134 196 Z', 'f-lumen', 2.4)
+    b += _f86_g(xs[0], oy, s, _f86_film(ll=False, under=under)) + _f86_RL(G)
+    b += _f86_lead(*G(166, 74), *G(186, 40)) + _f86_tag(*map(R, G(186, 32)), 'Lung edge')
+    b += _f86_tag(*map(R, G(200, 228)), 'No markings')
+    # supine: deep sulcus, crisp heart edge, double diaphragm
     G = _f86_G(xs[1], oy, s)
     ll = 'M134 36 C156 22 194 40 204 100 L214 228 Q184 196 134 204 Z'
     under = _f86_p(ll, 'f-lumen')
     over = _f86_p('M176 140 C190 160 190 190 168 200', 'f-l', 3) + _f86_p('M136 206 Q176 196 206 220', 'f-l', 2.2)
     over += _f86_p('M140 214 Q176 206 200 226', 'f-dash')
     b += _f86_g(xs[1], oy, s, _f86_film(ll=False, under=under, over=over)) + _f86_RL(G)
-    b += _f86_lead(*G(212, 224), *G(226, 190)) + T(*[round(v, 1) for v in G(214, 178)], ['Deep', 'sulcus'], 'f-n', 'middle')
-    b += _f86_lead(*G(184, 160), *G(204, 132)) + T(*[round(v, 1) for v in G(206, 116)], ['Crisp', 'heart', 'edge'], 'f-s', 'middle')
-    b += _f86_lead(*G(160, 212), *G(120, 226)) + T(*[round(v, 1) for v in G(84, 230)], 'Double diaphragm', 'f-s', 'middle')
-    # supine: right haemothorax as a haze
+    b += _f86_lead(*G(210, 222), *G(222, 120)) + _f86_tag(*map(R, G(204, 112)), 'Deep sulcus', 'f-n')
+    b += _f86_lead(*G(186, 166), *G(196, 70)) + _f86_tag(*map(R, G(196, 62)), 'Crisp edge')
+    b += _f86_lead(*G(150, 212), *G(80, 224)) + _f86_tag(*map(R, G(62, 228)), 'Two domes')
+    # supine: right haemothorax
     G = _f86_G(xs[2], oy, s)
-    under = _f86_p(_f86_rlung(), 'f-b1', None, ';opacity:.75')
+    under = _f86_p(_f86_rlung(), 'f-warn', None, ';opacity:.55')
     b += _f86_g(xs[2], oy, s, _f86_film(under=under)) + _f86_RL(G)
-    b += T(*[round(v, 1) for v in G(68, 120)], ['Whole side', 'grey; vessels', 'still seen'], 'f-s', 'middle')
+    b += _f86_tag(*map(R, G(70, 228)), 'Grey haze, no meniscus')
     y = 290
     b += box(xs[0], y, 228, 142, ['White line convex to the hilum,', 'no lung markings beyond it.', 'The usual place on an erect', 'film is the apex. An expiratory', 'film makes it look larger'], 'b0', 'f-s')
     b += box(xs[1], y, 228, 142, ['Air collects in front and under', 'the lung: deep costophrenic', 'sulcus, lowered dome, double', 'diaphragm, crisp heart edge and', 'fat pads, cardiophrenic sulcus', 'seen. The supine film misses', '29 to 72% of pneumothoraces'], 'warn', 'f-s')
     b += box(xs[2], y, 228, 142, ['Fluid lies behind the lung, so', 'there is no meniscus. Rapid', 'diffuse opacification of a', 'hemithorax after surgery is', 'haemothorax until shown', 'otherwise; check the drain'], 'warn', 'f-s')
-    b += T(12, 452, ['Schematics drawn for these notes, not real films. “Vessels still seen” through the haze is standard teaching and was not stated', 'in a source read.'], 'f-s', 'start')
-    return svg(478, b)
+    f, y2 = _f86_foot(452, 'Schematics drawn for these notes, not real films. "No meniscus" and the posterior layering of fluid are standard teaching and were not stated in a source read.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 8 lobar collapse and the raised dome
@@ -9013,104 +8989,95 @@ def f86_collapse_patterns():
         o = T(x + w / 2, y + 12, head, 'f-h') + _f86_g(x, y + 20, s, film) + _f86_RL(_f86_G(x, y + 20, s))
         o += T(x + w / 2, y + 20 + w + 16, txt, 'f-s')
         return o
-    # left lower lobe: triangle behind the heart, medial left dome lost
     over = _f86_p('M136 110 L176 196 L136 198 Z', 'f-warn', None, ';opacity:.85')
     b += cell(0, 0, 'Left lower lobe', _f86_film(over=over, ld=6), ['Triangle behind the heart; medial', 'left dome lost. The commonest'])
-    # left upper lobe: veil over the upper zone, lucent crescent by the knuckle
     under = _f86_p('M134 36 C156 22 194 40 204 100 L200 140 L134 150 Z', 'f-warn', None, ';opacity:.6')
-    over = _f86_p('M150 60 C160 70 160 90 150 100', 'f-lumen', 1) + _f86_p('M150 60 C156 72 156 88 150 100', 'f-l', 1)
+    over = _f86_p('M150 60 C160 70 160 90 150 100', 'f-lumen', 1)
     b += cell(1, 0, 'Left upper lobe', _f86_film(under=under, over=over, ld=8), ['Hazy veil, lost upper heart border,', 'air crescent by the knuckle'])
-    # right upper lobe: dense apex, fissure pulled up
     under = _f86_p('M106 36 C84 22 46 40 40 76 Q76 60 106 86 Z', 'f-warn', None, ';opacity:.85')
     b += cell(2, 0, 'Right upper lobe', _f86_film(under=under, rd=6), ['Dense apex; the fissure swings', 'up and in like a closing fan'])
-    # right middle lobe: right heart border lost
     under = _f86_p('M106 128 L60 150 L64 176 L106 184 Z', 'f-warn', None, ';opacity:.7')
     b += cell(0, 1, 'Right middle lobe', _f86_film(under=under), ['Right heart border lost;', 'dome still seen'])
-    # right lower lobe
     under = _f86_p('M106 110 L56 190 Q84 176 106 188 Z', 'f-warn', None, ';opacity:.85')
     b += cell(1, 1, 'Right lower lobe', _f86_film(under=under, rd=6), ['Triangle at the base; dome lost,', 'right heart border kept'])
-    # raised left dome
-    b += cell(2, 1, 'Raised dome', _f86_film(ld=46), ['Phrenic palsy: one dome high,', 'the lung above it clear'])
+    b += cell(2, 1, 'Raised dome', _f86_film(ld=70), ['Phrenic palsy: one dome high,', 'the lung above it clear'])
     b += box(10, 628, 700, 58, ['Signs of volume loss in any lobe: a raised dome, a displaced fissure, crowded vessels, the mediastinum pulled across,', 'the other lobes over-inflated, and the loss of whichever border the lobe touches. It is usually worse than it looks'], 'b0', 'f-s')
-    b += T(12, 706, 'Schematics drawn for these notes from the written descriptions in Khan 2009 (part II); shapes are illustrative, not real films.', 'f-s', 'start')
-    return svg(718, b)
+    f, y2 = _f86_foot(706, 'Schematics drawn for these notes from the written descriptions in Khan 2009 (part II); shapes are illustrative, not real films.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 9 the pneumonectomy space over time
 
 def f86_space_timeline():
     b = T(12, 20, 'The pneumonectomy space: how full, and when', 'f-h', 'start')
-    x0, x1, y0, y1 = 70, 690, 300, 70          # plot box: y0 = empty (air only), y1 = full of fluid
+    x0, x1, y0, y1 = 70, 690, 330, 110
 
     def Y(f):
-        return y0 - (y0 - y1) * f
+        return round(y0 - (y0 - y1) * f)
     xs = {'Day 1': 90, 'Day 4 to 5': 190, '2 weeks': 310, '1 month': 420, '4 months': 560, '6 to 8 months': 660}
     for f, lab in ((0, 'Air only'), (0.5, 'Half'), (1, 'Full')):
         b += line(x0, Y(f), x1, Y(f), 'f-grid') + T(x0 - 8, Y(f) + 4, lab, 'f-s', 'end')
     for k, x in xs.items():
         b += line(x, y0, x, y0 + 6, 'f-l') + T(x, y0 + 22, k, 'f-s')
     pts = [(90, 0.04), (190, 0.5), (310, 0.85), (420, 0.95), (560, 1.0), (660, 1.0)]
-    d = 'M' + ' L'.join(f'{x} {Y(f):.0f}' for x, f in pts)
+    d = 'M' + ' L'.join(f'{x} {Y(f)}' for x, f in pts)
     b += f'<path d="{d}" class="f-l" style="stroke-width:2.8"/>'
     for x, f in pts[:5]:
-        b += _f86_c(x, round(Y(f)), 4.5, 'f-b1')
-    # fistula branch
-    b += f'<path d="M310 {Y(0.85):.0f} L372 {Y(0.5):.0f} L420 {Y(0.42):.0f}" class="f-cut" style="stroke-dasharray:6 4"/>'
-    b += arrow(372, Y(0.82), 372, Y(0.54))
+        b += _f86_c(x, Y(f), 4.5, 'f-b1')
+    b += f'<path d="M310 {Y(0.85)} L372 {Y(0.5)} L420 {Y(0.42)}" class="f-cut" style="stroke-dasharray:6 4"/>'
+    b += arrow(372, Y(0.8), 372, Y(0.54))
     b += T(384, Y(0.36), ['Level falls over 2 cm, or air returns', 'to a space that had filled: fistula'], 'f-n', 'start')
-    # fast-fill branch
-    b += f'<path d="M90 {Y(0.04):.0f} L150 {Y(0.9):.0f}" class="f-cut" style="stroke-dasharray:6 4"/>'
-    b += T(160, Y(0.93), ['Fills in a day or two, mediastinum', 'pushed away: blood or chyle'], 'f-n', 'start')
-    # annotations on the normal curve
-    b += T(96, Y(0.04) - 34, ['Air; trachea', 'central'], 'f-s', 'start')
+    b += f'<path d="M90 {Y(0.04)} L150 {Y(0.9)}" class="f-cut" style="stroke-dasharray:6 4"/>'
+    b += _f86_lead(150, Y(0.9), 160, 64) + T(164, 56, ['Fills in a day or two and pushes the', 'mediastinum away: blood or chyle'], 'f-n', 'start')
+    b += T(112, Y(0.04) + 4, 'Air; trachea central', 'f-s', 'start')
     b += T(198, Y(0.5) + 20, 'About half', 'f-s', 'start')
-    b += T(300, Y(0.85) + 30, ['80 to 90%', 'full'], 'f-s', 'start')
+    b += T(302, Y(0.85) - 14, '80 to 90% full', 'f-s', 'end')
     b += T(560, Y(1.0) - 26, ['Obliterated by about', '4 months (range 1 to 7)'], 'f-s')
     b += T(660, Y(1.0) + 22, ['Shift', 'greatest'], 'f-s')
-    y = 344
+    y = 374
     b += box(10, y, 345, 108, ['Expected: the level rises on every film and the', 'trachea moves steadily towards the operated side;', 'the dome rises and the rib spaces narrow. One', 'source gives about two rib spaces a day. The left', 'fills faster than the right'], 'ok', 'f-s')
     b += box(365, y, 345, 108, ['Not expected: a fall of more than 2 cm; a new level', 'in an opaque space; a space that will not fill; the', 'trachea moving back to the midline. A fall under', '1.5 cm can be posture or breathing, unless the', 'mediastinum also moves away'], 'warn', 'f-s')
-    b += T(12, 472, ['Chart drawn for these notes from the time points in the sources (teaching files after Fraser and Paré and Tsukada and Stark; Chae 2006 captions;', 'Motas 2022). The curve joins those points; it is not measured data. Dashed: abnormal courses.'], 'f-s', 'start')
-    return svg(498, b)
+    f, y2 = _f86_foot(502, 'Chart drawn for these notes from the time points in the sources (teaching files after Fraser and Paré and Tsukada and Stark; Chae 2006 captions; Motas 2022). The curve joins those points; it is not measured data. Dashed: abnormal courses.')
+    return svg(y2 + 6, b + f)
 
 
 # ------------------------------------------------------------ 10 after lobectomy: expected against worrying
 
 def f86_after_lobectomy():
     b = T(12, 20, 'After right upper lobectomy: expected film against the film that needs action', 'f-h', 'start')
+    R = lambda v: round(v, 1)
     s = 1.2
     xs = (30, 402)
     oy = 56
     b += T(xs[0] + 144, 46, 'Expected', 'f-h') + T(xs[1] + 144, 46, 'Needs action', 'f-h')
-    # expected: small apical air cap, raised right dome with a peak, slight shift to the right, drain
     G = _f86_G(xs[0], oy, s)
     rl = 'M100 36 C78 22 46 40 36 100 L30 190 Q52 160 66 164 L70 150 L76 166 Q92 168 100 180 Z'
     under = _f86_p(rl, 'f-lumen') + _f86_p('M100 52 C82 44 58 54 48 78', 'f-l', 1)
-    over = _f86_p('M44 236 C40 180 44 110 70 58', 'f-stent', 2.2)
+    over = _f86_p('M44 228 C40 180 44 110 70 58', 'f-stent', 2.2)
     over += _f86_p('M60 96 L92 108', 'f-l', 0.9, ';stroke-dasharray:2 2')
     b += _f86_g(xs[0], oy, s, _f86_film(rl=False, m=-6, under=under, over=over)) + _f86_RL(G)
-    b += _f86_lead(*G(70, 50), *G(40, 20)) + T(*[round(v, 1) for v in G(66, 14)], 'Small air cap', 'f-s', 'middle')
-    b += _f86_lead(*G(70, 152), *G(60, 214)) + T(*[round(v, 1) for v in G(72, 226)], 'Juxtaphrenic peak', 'f-n', 'middle')
-    b += _f86_lead(*G(76, 102), *G(40, 122)) + T(*[round(v, 1) for v in G(18, 134)], ['Staple', 'line'], 'f-s', 'start')
-    b += _f86_lead(*G(46, 200), *G(30, 206))
-    # needs action: dense lobe in the wrong place, air under the skin, larger air space with fluid level
+    b += _f86_lead(*G(64, 50), *G(60, 24)) + _f86_tag(*map(R, G(60, 18)), 'Small air cap')
+    b += _f86_lead(*G(70, 152), *G(80, 214)) + _f86_tag(*map(R, G(84, 224)), 'Juxtaphrenic peak', 'f-n')
+    b += _f86_lead(*G(80, 104), *G(196, 30)) + _f86_tag(*map(R, G(196, 22)), 'Staple line')
+    b += _f86_lead(*G(42, 200), *G(14, 120))
+    b += _f86_tag(*map(R, G(30, 112)), 'Drain', 'f-s', 'start')
     G = _f86_G(xs[1], oy, s)
     rl = 'M104 36 C82 22 46 40 36 100 L30 196 Q66 168 104 186 Z'
     under = _f86_p(rl, 'f-lumen')
     under += _f86_p('M104 70 C80 60 54 76 52 110 C54 136 84 142 104 128 Z', 'f-warn', None, ';opacity:.9')
-    under += _f86_p('M38 52 L100 52', 'f-l', 1.6)
+    under += _f86_p('M40 52 L100 52', 'f-l', 1.6)
     over = ''
-    for x, y in ((14, 70), (10, 100), (12, 130), (16, 160), (20, 44), (228, 60), (226, 90)):
+    for x, y in ((14, 70), (10, 100), (12, 130), (16, 160), (20, 44), (222, 60), (220, 90)):
         over += _f86_p(f'M{x} {y} l8 -10 M{x + 4} {y + 8} l8 -10', 'f-l', 0.9)
     b += _f86_g(xs[1], oy, s, _f86_film(rl=False, under=under, over=over)) + _f86_RL(G)
-    b += _f86_lead(*G(60, 104), *G(40, 220)) + T(*[round(v, 1) for v in G(74, 232)], ['Dense lobe in the', 'wrong place'], 'f-n', 'middle')
-    b += _f86_lead(*G(96, 52), *G(150, 26)) + T(*[round(v, 1) for v in G(176, 18)], ['Air-fluid level', 'that is new'], 'f-s', 'middle')
-    b += _f86_lead(*G(226, 76), *G(206, 122)) + T(*[round(v, 1) for v in G(200, 136)], ['Air in the', 'chest wall'], 'f-s', 'middle')
+    b += _f86_lead(*G(60, 110), *G(60, 214)) + _f86_tag(*map(R, G(66, 224)), 'Dense lobe, odd place', 'f-n')
+    b += _f86_lead(*G(90, 52), *G(150, 24)) + _f86_tag(*map(R, G(170, 18)), 'New fluid level')
+    b += _f86_lead(*G(222, 90), *G(196, 150)) + _f86_tag(*map(R, G(190, 160)), 'Air in the wall')
     y = 366
     b += box(10, y, 345, 124, ['Air in the pleura clears quickly; fluid slowly, and a', 'small pocket may stay. A triangular peak on the', 'dome after upper lobectomy is normal and passes.', 'Staples mark the cut edge. Middle lobectomy', 'leaves almost no volume loss. Most air leaks', 'stop within 24 to 48 hours'], 'ok', 'f-s')
     b += box(365, y, 345, 124, ['Collapse or consolidation in an odd position, early:', 'torsion until CT shows otherwise (middle lobe after', 'right upper lobectomy). Falling fluid, a pneumothorax', 'that persists or grows, or new surgical emphysema:', 'air leak or fistula. A hemithorax that whites out', 'fast: blood'], 'warn', 'f-s')
-    b += T(12, 510, ['Arrangement schematics drawn for these notes, not real films. The slight shift towards the operated side in the left panel is drawn', 'from first principles; the sources read describe it only after pneumonectomy.'], 'f-s', 'start')
-    return svg(536, b)
+    f, y2 = _f86_foot(510, 'Arrangement schematics drawn for these notes, not real films. The slight shift towards the operated side in the left panel is drawn from first principles; the sources read describe the shift only after pneumonectomy.')
+    return svg(y2 + 6, b + f)
 
 
 # ---- figs_F87.py
@@ -9493,8 +9460,8 @@ def f87_pet_traps():
     y = h + 4
     b += _f87_rect(10, y, 344, 150, 'f-warn', 9) + T(22, y + 20, 'Avid but benign (false positive)', 'f-h', 'start')
     b += T(22, y + 40, ['Tuberculosis, sarcoidosis and other granulomas',
-                        'Infection, abscess, pneumonia beyond an obstruction',
-                        'Silicosis and progressive massive fibrosis',
+                        'Infection, abscess, cryptococcosis',
+                        'Progressive massive fibrosis',
                         'Radiation change; granulation tissue round a tumour',
                         'Brown fat; a second, unrelated lesion (thyroid, tonsil)',
                         'So: an avid node is biopsied, never assumed'], 'f-s', 'start')
@@ -9533,9 +9500,9 @@ def f87_m_sites():
     items = [('1 Brain', ['Not cleared by PET. NICE: none at stage I, contrast CT', 'at stage II, contrast MRI at stage III']),
              ('2 Supraclavicular and scalene nodes', ['Station 1 is N3, not M1. Axillary and other non-regional', 'nodes are not on the IASLC map: treat as distant, biopsy']),
              ('3 The other lung', ['A second nodule is M1a only if it is a metastasis: most', 'extra nodules are benign, some are second primaries']),
-             ('4 Pleura and pericardium', ['Nodular or mediastinal pleural thickening, effusion:', 'M1a only if proved malignant. CT misses about a third']),
-             ('5 Liver', ['Low-density, poorly enhancing lesions; PET helps.', 'A haemangioma or cyst is the usual mimic']),
-             ('6 Adrenals', ['10 HU or less unenhanced, or no FDG uptake: adenoma.', 'Avid and the only distant site: biopsy before refusing surgery']),
+             ('4 Pleura and pericardium', ['Nodular or mediastinal pleural thickening, effusion:', 'M1a only if proved malignant. CT sensitivity 62 to 75%']),
+             ('5 Liver', ['Low-density, poorly enhancing lesions; PET helps.', 'Some mimic a haemangioma: MRI is more accurate']),
+             ('6 Adrenals', ['Under 10 HU unenhanced, or no FDG uptake: adenoma.', 'Avid and the only distant site: biopsy before refusing surgery']),
              ('7 Bone', ['PET-CT beats bone scan. Sclerotic deposits can be PET-', 'negative; bone islands and haemangiomas mislead'])]
     rb, y = _f87_rows(318, 30, 392, items)
     b += rb
@@ -10631,7 +10598,7 @@ def f89_valve_gradients():
     b += f'<path d="{_f89_d(wdg)}" class="f-l" style="stroke-width:1.4;fill:none;stroke-dasharray:5 4"/>'
     b += T(xm + .30 * wm, Ym(44) + 4, 'LV systole (off scale)', 'f-s')
     b += T(xm + .50 * wm, Ym(29.5), 'v', 'f-n') + T(xm + 1.05 * wm, Ym(26), 'a', 'f-n')
-    b += T(538, 342, 'Shaded: diastolic gradient. Dashed: the wedge, late and damped', 'f-s')
+    b += T(538, 342, 'Shaded: gradient. Dashed: wedge, late, damped', 'f-s')
     b += T(360, 370, 'Arrangement schematics. A catheter pullback gives only the peak-to-peak figure; the wedge overstates the mitral gradient.', 'f-s')
     return svg(380, b)
 
@@ -10675,7 +10642,7 @@ def f89_brockenbrough():
                     ['LV pressure up, aortic pressure down: pulse pressure', 'narrower, gradient larger (Brockenbrough sign)'], Y)
     b += _f89_pvc_panel(365, 'Fixed aortic stenosis', (170, 115, 205), ((112, 70), (90, 68), (130, 58)),
                     ['LV pressure up and aortic pulse pressure', 'wider: the stronger beat ejects more'], Y)
-    b += T(360, 342, 'Arrangement schematics; arrows mark the aortic pulse pressure. Black: left ventricle. Colour: aorta.', 'f-s')
+    b += T(360, 342, 'Arrangement schematics; arrows mark the aortic pulse pressure. Plain line: left ventricle. Coloured line: aorta.', 'f-s')
     return svg(352, b)
 
 
@@ -10689,8 +10656,8 @@ def _f89_vent(x0, w, peak, plateau, Y, dip=4):
 def f89_pericardial():
     b = T(12, 20, 'Constriction, restriction and tamponade on the pressure traces', 'f-h', 'start')
     Y = lambda p: 232 - p * 1.15
-    spec = [('Constriction', (96, 98, 120, 122), (50, 49, 34, 33), 'Out of phase: RV up as LV falls'),
-            ('Restriction', (98, 100, 120, 122), (36, 37, 48, 49), 'In phase: both fall together')]
+    spec = [('Constriction', (90, 92, 124, 126), (58, 57, 28, 27), 'Out of phase: RV up as LV falls'),
+            ('Restriction', (90, 92, 124, 126), (30, 31, 52, 53), 'In phase: both fall together')]
     for i, (name, lvs, rvs, word) in enumerate(spec):
         x = 10 + i * 237
         b += _f89_rect(x, 32, 226, 250, 'b0') + T(x + 113, 52, name, 'f-h')
@@ -10708,7 +10675,7 @@ def f89_pericardial():
     x = 484
     b += _f89_rect(x, 32, 226, 250, 'b0') + T(x + 113, 52, 'Tamponade', 'f-h')
     b += line(x + 16, 76, x + 112, 76, 'f-cut') + T(x + 64, 70, 'inspiration', 'f-s') + T(x + 164, 70, 'expiration', 'f-s')
-    b += T(x + 12, 96, 'Artery: systolic falls over 10', 'f-s', 'start')
+    b += T(x + 12, 96, 'Artery: systolic falls over 10 mmHg', 'f-s', 'start')
     Ya = lambda p: 196 - (p - 50) * 1.1
     art = []
     for k, (sy, di) in enumerate(((92, 62), (90, 60), (112, 66), (114, 68))):
@@ -10730,7 +10697,7 @@ def f89_pericardial():
                                  'PA systolic under 55 mmHg: 90% and 29% (Talreja 2008, secondary report)'], 'b1',
                'Constriction against restriction: how well each sign works')
     b += _f89_lbox(484, 292, 226, 98, ['Clinical diagnosis; the trace', 'supports it. Filling pressures', 'equal, no dip and plateau.', 'Neck veins: no Kussmaul sign'], 'warn', 'Tamponade')
-    b += T(360, 410, 'Arrangement schematics. Black: left ventricle or artery. Colour: right ventricle or right atrium.', 'f-s')
+    b += T(360, 410, 'Arrangement schematics. Plain line: left ventricle or artery. Coloured: right ventricle or right atrium.', 'f-s')
     return svg(420, b)
 
 
@@ -10757,7 +10724,7 @@ def f89_iabp_timing():
     for n, (px, py) in enumerate([(72, Y(80) + 22), (60 + .18 * w, Y(120) - 20), (60 + .36 * w, Y(95) + 24),
                                   (60 + .54 * w + 24, Y(136) - 8), (60 + w, Y(60) + 22), (60 + 1.18 * w + 20, Y(112) - 14)], 1):
         b += _f89_num(px, py, n)
-    b += T(60 + 1.70 * w, Y(84) - 26, ['balloon idle:', 'plain beat'], 'f-s')
+    b += T(60 + 1.70 * w, Y(68), ['balloon idle:', 'plain beat'], 'f-s')
     items = ['Unassisted end-diastole', 'Unassisted systole', 'Inflation at the notch: sharp V',
              'Augmentation: the tallest peak', 'Assisted end-diastole: below 1', 'Assisted systole: a little below 2']
     b += T(462, 56, 'Correct timing', 'f-h', 'start')
@@ -33442,7 +33409,7 @@ def d49_ablation_classes():
         y += 52
     b += _d49_legend(y + 4)
     y += 50
-    b += _d49_S(12, y, ['ACC/AHA column comes from a secondary summary and memory. Level A for ESC hybrid ablation is on the session slide only.',
+    b += _d49_S(12, y, ['ACC/AHA column comes from a secondary summary and memory. Level A for ESC hybrid ablation: session slide only.',
                     'STS 2023 prefers the Cox-maze III/IV set for stand-alone ablation in persistent AF.',
                     'STS 2017 (older, TSRA ch. 84): mitral I A; AVR or CABG I B; stand-alone IIa B; PVI alone III C.',
                     'EHRA/HRS/APHRS/LAHRS 2024 consensus: ablate when the left atrium is opened ("to do"); biatrial maze, or at least',
@@ -33986,8 +33953,9 @@ def d49_haemothorax_sources():
     b += _d49_rect(D(3), y - 36, D(7) - D(3), 22, 'b1', 4) + T((D(3) + D(7)) / 2, y - 21, '3 to 7 days (summary)', 'f-s')
     b += _d49_rect(D(7), y - 36, D(14) - D(7), 22, 'b0', 4) + T((D(7) + D(14)) / 2, y - 21, '7 to 14 days: lysis acceptable (III)', 'f-s')
     b += _d49_S(12, y + 42, ['TSRA ch. 115: VATS washout rather than another drain (level I), within 72 hours (level II); empyema follows in up to 25%.',
-                         'Atlas (unchecked): early VATS within 3 to 5 days when CT shows over 300 to 500 mL of clot. Air leak beyond 3 days: VATS (II).'], 'start')
-    return svg(y + 74, b)
+                         'Atlas (unchecked): early VATS within 3 to 5 days when CT shows over 300 to 500 mL of clot.',
+                         'Air leak beyond 3 days: VATS (level II).'], 'start')
+    return svg(y + 88, b)
 
 
 def d49_ng39_clock():
@@ -34089,8 +34057,8 @@ def d49_cardiac_injury():
                'Beside a coronary')
     b += _d49_lbox(484, y, 226, 112, ['Pressure or a side-biting', 'clamp until bypass.', 'Impaled object: leave until', 'the chest is open'], 'warn', 'Large wound')
     y += 122
-    b += _d49_S(12, y + 6, ['Retained foreign bodies: remove at the index operation. AAST heart injury scale: grades 1 to 6; advance one grade for multiple',
-                        'wounds to one chamber or more than one chamber; grade 6 = avulsion or over 50% tissue loss of a chamber.'], 'start')
+    b += _d49_S(12, y + 6, ['Retained foreign bodies: remove at the index operation. AAST heart injury scale: grades 1 to 6; advance one grade',
+                        'for multiple wounds to one chamber or more than one chamber; grade 6 = avulsion or over 50% tissue loss of a chamber.'], 'start')
     return svg(y + 34, b)
 
 
@@ -34102,12 +34070,12 @@ def d49_btai_guidelines():
         b += _d49_S(x + 52, 42, c, 'middle', 'f-h')
     rows = [
         (['I  Intimal tear', 'ESVS grade 1'], [('Non-op', 'no routine scan', 'ok'), ('Non-op', 'BP, scans (I, C)', 'ok'),
-                                                ('Non-op', 'imaging (I, C)', 'ok'), ('Non-op', 'imaging (1, C-LD)', 'ok'),
+                                                ('Non-op', 'scans (I, C)', 'ok'), ('Non-op', 'scans (1, C-LD)', 'ok'),
                                                 ('Medical', 'surveil (IIa, C)', 'ok')]),
-        (['II  Intramural', 'haematoma', 'ESVS grade 1'], [('Non-op', 'one CTA at 1-3 mo', 'ok'), ('Non-op', 'as grade 1', 'ok'),
+        (['II  Intramural', 'haematoma', 'ESVS grade 1'], [('Non-op', 'one CTA 1-3 mo', 'ok'), ('Non-op', 'as grade 1', 'ok'),
                                                            ('High-risk:', 'TEVAR (IIa, C)', 'b1'), ('High-risk:', 'intervene (2a)', 'b1'),
                                                            ('Medical', 'surveil (IIa, C)', 'ok')]),
-        (['III  Pseudo-', 'aneurysm', 'ESVS grade 2'], [('Stable:', 'TEVAR after 24 h', 'b1'), ('No high risk:', '>24 h (IIa, C)', 'b1'),
+        (['III  Pseudo-', 'aneurysm', 'ESVS grade 2'], [('Stable:', 'TEVAR >24 h', 'b1'), ('No high risk:', '>24 h (IIa, C)', 'b1'),
                                                         ('TEVAR (I, C)', 'suitable anatomy', 'warn'), ('Intervene', '(1, C-LD)', 'warn'),
                                                         ('Repair', '(I, C)', 'warn')]),
         (['IV  Rupture', 'ESVS grade 3'], [('Emergent', 'repair', 'warn'), ('Immediate', 'TEVAR (I, C)', 'warn'), ('TEVAR', '(I, C)', 'warn'),
@@ -34115,8 +34083,8 @@ def d49_btai_guidelines():
     ]
     y = 64
     for lab, cells in rows:
-        b += _d49_S(12, y + 26 - (len(lab) - 1) * 7.5, lab, 'start', '')
-        b += T(12, y + 26 - (len(lab) - 1) * 7.5, lab[0], 'f-h', 'start')
+        ly = y + 26 - (len(lab) - 1) * 7.5
+        b += T(12, ly, lab[0], 'f-h', 'start') + _d49_S(12, ly + 15, lab[1:], 'start')
         for x, (h, s, cls) in zip(cx, cells):
             b += _d49_cell(x, y, 104, 52, cls, [s], head=h)
         y += 58
@@ -34135,7 +34103,7 @@ def d49_btai_guidelines():
 
 def d49_btai_followup():
     b = _d49_hd('Blunt aortic injury: blood pressure targets, TEVAR numbers and the imaging calendar')
-    b += _d49_S(12, 44, 'Anti-impulse targets: systolic pressure, mmHg (heart rate under 100 in both ESVS and EACTS/STS)', 'start', 'f-h')
+    b += _d49_S(12, 44, 'Anti-impulse targets, mmHg (ESC: mean pressure; the others: systolic)', 'start', 'f-h')
     x0 = 230
     P = lambda v: x0 + (v - 60) * 5.4
     y = 56
@@ -34143,14 +34111,14 @@ def d49_btai_followup():
     y += 32
     b += T(x0 - 10, y + 17, 'EACTS/STS 2024', '', 'end') + _d49_rect(x0, y, P(100) - x0, 24, 'b1', 4) + T(P(100) + 8, y + 17, 'systolic under 100', 'f-n', 'start')
     y += 32
-    b += T(x0 - 10, y + 17, 'ESC 2024', '', 'end') + _d49_rect(x0, y, P(80) - x0, 24, 'b0', 4) + T(P(80) + 8, y + 17, 'mean not over 80', 'f-n', 'start')
+    b += T(x0 - 10, y + 17, 'ESC 2024', '', 'end') + _d49_rect(x0, y, P(80) - x0, 24, 'b0', 4) + T(P(80) + 8, y + 17, 'mean pressure not over 80', 'f-n', 'start')
     y += 32
     b += line(x0, y + 2, P(140), y + 2)
     for v in (60, 80, 100, 120, 140):
         b += _d49_tick(P(v), y + 2, str(v))
     y += 34
     b += _d49_S(12, y, ['With brain injury, cerebral perfusion first: SVS 2026 advises against anti-impulse therapy in grades I and II with TBI;',
-                    'ESVS: grade 1 with TBI, TEVAR may be considered (IIb, C). Scale starts at 60.'], 'start')
+                    'ESVS: grade 1 with TBI, TEVAR may be considered (IIb, C). Heart rate under 100 (ESVS, EACTS/STS). Scale starts at 60.'], 'start')
     y += 42
     b += _d49_S(12, y, 'Early TEVAR outcomes, 1,882 patients (ESVS 2026)', 'start', 'f-h')
     y += 10
@@ -34216,10 +34184,11 @@ def d49_oes_diaphragm():
     b += _d49_tile(247, y, 226, 96, 'Over 95%', ['CT sensitivity'], 'ok')
     b += _d49_tile(484, y, 226, 96, '33%', ['endoscopy positive predictive value', '(negative predictive 100%)'], 'warn')
     y += 108
-    b += _d49_S(12, y, ['Trauma (TSRA ch. 115): over 80% have another chest injury; contrast swallow then contrast CT first line; insufflation can',
-                    'worsen the injury; stents not recommended in trauma (useful for iatrogenic). Repair: myotomy to show the whole mucosal tear,',
-                    'two layers, flap. Late or wrong incision: wide drainage, delayed repair, or exclusion with cervical oesophagostomy.'], 'start')
-    y += 62
+    b += _d49_S(12, y, ['Trauma (TSRA ch. 115): over 80% have another chest injury; contrast swallow then contrast CT first line;',
+                    'insufflation can worsen the injury; stents not recommended in trauma (useful for iatrogenic). Repair: myotomy',
+                    'to show the whole mucosal tear, two layers, flap. Late or wrong incision: wide drainage, delayed repair,',
+                    'or exclusion with cervical oesophagostomy.'], 'start')
+    y += 78
     b += _d49_S(12, y, 'Diaphragm', 'start', 'f-h')
     y += 10
     b += _d49_tile(10, y, 170, 96, 'About 5%', ['of thoraco-abdominal', 'trauma'], 'b0')
@@ -34227,9 +34196,9 @@ def d49_oes_diaphragm():
     b += _d49_tile(370, y, 170, 96, '75 to 80%', ['of blunt injuries', 'are on the left'], 'b1')
     b += _d49_tile(550, y, 160, 96, 'Up to 53%', ['have abdominal injury', 'needing repair'], 'warn')
     y += 108
-    b += _d49_cell(10, y, 345, 62, 'b1', ['Abdominal approach; left stab, stable:', 'diagnostic laparoscopy; mesh only in', 'an uncontaminated field'], head='Acute')
-    b += _d49_cell(365, y, 345, 62, 'b0', ['Either approach; the chest avoids', 'adhesions; CT with oral and IV contrast'], head='Chronic hernia')
-    return svg(y + 72, b)
+    b += _d49_cell(10, y, 345, 82, 'b1', ['Abdominal approach; left stab, stable:', 'diagnostic laparoscopy; mesh only in', 'an uncontaminated field'], head='Acute')
+    b += _d49_cell(365, y, 345, 82, 'b0', ['Either approach; the chest avoids', 'adhesions; CT with oral and IV contrast'], head='Chronic hernia')
+    return svg(y + 92, b)
 
 
 def d49_ssrf_effects():
@@ -34274,13 +34243,13 @@ def d49_flail():
         else:
             b += f'<path d="M40 {y} Q120 {y - 14} 200 {y + 2} Q260 {y + 10} 300 {y + 22}" class="f-l" style="stroke-width:6;stroke-linecap:round;opacity:.5"/>'
     b += T(167, 40, 'flail segment (red)', 'f-s')
-    b += _d49_S(170, 248, ['3 or more adjacent ribs, each broken in 2 places:', 'the segment moves paradoxically'], 'middle', '')
-    b += T(170, 284, 'Arrangement schematic', 'f-s')
+    b += _d49_S(165, 236, ['3 or more adjacent ribs, each', 'broken in 2 places: the segment', 'moves paradoxically'], 'middle', '')
+    b += T(165, 290, 'Arrangement schematic', 'f-s')
     b += _d49_lbox(330, 40, 380, 100, ['Paradox lowers vital capacity, but the underlying', 'contusion contributes most to failed ventilation.',
                                    'Contusion in 30 to 75% of blunt chest trauma;', 'flail mortality 10 to 20%.'], 'b1', 'The contusion does the damage')
     b += _d49_lbox(330, 150, 380, 116, ['Entry: age over 45 with 4 or more rib fractures', 'Triggers: pain score over 6; incentive', 'spirometry under 15 mL/kg; weak cough',
                                     'Rib fractures in nearly 40% of blunt trauma'], 'b0', 'Multidisciplinary pathway (Todd)')
-    y = 300
+    y = 320
     b += _d49_S(12, y, 'EAST 2012 (level of recommendation at the right)', 'start', 'f-h')
     y += 10
     for txt, k, cls in [('Do not excessively fluid-restrict; avoid unnecessary fluid once resuscitated', 'level 2', 'b1'),
@@ -34305,7 +34274,7 @@ def d49_blast_lung():
     for v, lab in [(5, 'about 5 psi: ossicle damage'), (40, 'about 40 psi: respiratory injury')]:
         b += line(P(v), y - 20, P(v), y + 20, 'f-cut') + T(P(v), y - 26, lab, 'f-n')
     b += T(x0, y + 36, '0', 'f-s') + T(x1, y + 36, 'psi', 'f-s')
-    b += _d49_S(x0, y + 54, 'Overpressure, primary blast (high-order explosives only); StatPearls thresholds, not to scale beyond the marks', 'start')
+    b += _d49_S(x0, y + 54, 'Overpressure, primary blast (high-order explosives only); StatPearls thresholds; scale 0 to 50 psi', 'start')
     y += 84
     b += _d49_S(12, y, 'Signs can appear up to 48 hours later: film everyone exposed', 'start', 'f-h')
     y += 40

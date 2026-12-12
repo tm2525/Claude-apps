@@ -562,3 +562,52 @@ The authors' own summary: mediastinoscopy no longer has a primary role in stagin
 - "EBUS is negative in a PET-positive 4R node. Operate?" Ask whether the EBUS was systematic and the sample adequate (lymphocytes present). If so, the 2026 European guideline and MEDIASTrial support resection without mediastinoscopy; NICE 1.2.22 and the guideline's own exception allow surgical staging when suspicion of a false negative is high.
 - "Why a strong recommendation on low-certainty evidence?" Equal accuracy with about a fifth of the complications (3 in 661 against 17 in 656).
 - "How good is restaging?" Sensitivity about 65% by either route.
+
+## Reading the staging CT and PET-CT in lung cancer, part 1: the order, and the tumour itself
+
+Added 12 December 2026. This builds on "Reading the staging CT" earlier in this tab and does not repeat its tables. Sources, with short names used in all four parts:
+
+- **Beer**: Beer L, Jajodia A, Prosch H. Pearls and pitfalls in lung cancer staging. BJR Open 2020;2:20200019. PMC7594898. Full text, read in two passes through a summarising tool. The page's own nodal figures read "55%, with a sensitivity of 81%", so the notes use the ESTS 2014 figures for CT instead.
+- **Erasmus**: Erasmus LT, Strange TA, Agrawal R, et al. Lung cancer staging: imaging and potential pitfalls. Diagnostics 2023;13:3359. Full text; the first 100,000 of 128,175 characters were read.
+- **Kim**: Kim JH, van Beek EJ, Murchison JT, Marin A, Mirsadraee S. The IASLC lymph node map: a radiologic atlas and review. Tuberc Respir Dis 2015;78:180–189. Full text.
+- **Cochrane**: PET-CT for assessing mediastinal lymph node involvement in suspected resectable NSCLC. Cochrane Database Syst Rev 2014, CD009519 (Schmidt-Hansen and colleagues; only initials were shown on the page read). Results and conclusions read in full text.
+- **ACR**: ACR Appropriateness Criteria, Noninvasive Clinical Staging of Primary Lung Cancer, revised 2018. Evidence table read in full; the narrative page did not load.
+- **Quint**: Quint LE. Lung cancer: assessing resectability. Cancer Imaging 2003;4:15–18. PMC1434522. Full text.
+- **Foroulis**: Foroulis CN, Zarogoulidis P, Darwiche K, et al. Superior sulcus (Pancoast) tumors. J Thorac Dis 2013;5(Suppl 4):S342–S358. Full text; the first 100,000 of 143,409 characters were read.
+- **Chang**: Chang JM, Lee HJ, Goo JM, et al. False positive and false negative FDG-PET scans in various thoracic diseases. Korean J Radiol 2006;7:57–69. PMC2667579. Full text.
+- **BSCI/BSTI**: Williams MC, Abbas A, Tirr E, et al. Reporting incidental coronary, aortic valve and cardiac calcification on non-gated thoracic CT. Br J Radiol 2021;94:20200894. PMC7774698. Full text.
+- **Polaczek**: Polaczek M, Szaro P, Jakubowska L, et al. Pulmonary veins variations with potential impact in thoracic surgery: a CT-based atlas. J Thorac Dis 2020;12:383–393. PMC7139082. Full text. **He**: He H, Chen P, Chen X, et al. Lingular artery variations on 3D CT. J Thorac Dis 2021;13:5035–5041. PMC8411136. Full text.
+- **Andreetti**: Andreetti C, Poggi C, Ibrahim M, et al. Surgical treatment of lung cancer with adjacent lobe invasion in relation to fissure integrity. 2019; doi:10.1111/1759-7714.13217. Full text; the journal name was not shown on the page read.
+- **Abstract only**: Glazer HS, et al. Indeterminate mediastinal invasion in bronchogenic carcinoma: CT evaluation. Radiology 1989;173:37–42. Glazer HS, et al. Pleural and chest wall invasion in bronchogenic carcinoma: CT evaluation. Radiology 1985;157:191–194. Ultrasound vs CT in detecting chest wall invasion by tumor: a prospective study. Chest, April 2008 (authors not shown on the page read).
+- **Not obtained**: El-Sherief AH, et al. Mapping of intrathoracic lymph nodes, RadioGraphics 2014: the page would not load. The station drawings follow the written boundaries in Kim and the station card in Lung cancer staging and treatment.
+- TNM 9 categories, stage groups and staging test figures are taken from the cards in Lung cancer staging and treatment and agree with them.
+
+### The order
+
+!fig f87_checklist | The nine steps in the order a surgeon reads a staging CT and PET-CT, marked on one axial slice and on the upper abdomen. Original arrangement schematic drawn for these notes; not a real scan.
+
+1. **The study**: contrast or not, slice thickness, date. Use 1 mm slices; thick slices (1.5 to 5 mm) can hide a solid component and make a tumour look like pure ground glass (Beer). High blood glucose blunts FDG uptake, so check it on the PET report (Chang).
+2. **The tumour**: lobe, segment, size, solid part.
+3. **What it touches**: pleura, fissure, chest wall, mediastinum, diaphragm, spine, airway.
+4. **Nodes**, station by station from the neck down (part 3).
+5. **Pleura and the other lung.**
+6. **Distant sites** (part 4).
+7. **Resectability**: the central structures (part 2).
+8. **Anatomy of the operation**: fissures, veins, arteries, airway (part 4).
+9. **Bystanders**: emphysema, fibrosis, cardiac calcium (part 4).
+
+### Size and the solid component
+
+!fig f87_size_ruler | T by size under TNM 9, and three measuring traps: the solid part of a part-solid tumour, the longest axis in any plane, and a tumour hidden in collapse. Original schematic drawn for these notes from the TNM 9 cards, Beer 2020 and Erasmus 2023.
+
+- Measure the single longest diameter, to the nearest millimetre, on 1 mm lung-window sections in whichever plane shows it: axial, coronal or sagittal (Erasmus; Beer). Lung window with a sharp kernel: a soft-tissue window underestimates size (Beer).
+- Axial-only measurement is almost always shorter than the true longest diameter. It understages T by at least one category in 18 to 27% of cases (Erasmus). Over three quarters of radiologists in one survey measured on the axial plane only (Erasmus).
+- Part-solid tumour: the solid part sets clinical T; record the total size as well (TNM 9 card; Beer). If there are several solid foci, measure the largest (Beer).
+- Pure ground glass: 0.5 to 3 cm is Tis; over 3 cm is T1a (Beer).
+- Collapse or obstructive pneumonitis is T2, and size cannot be measured reliably inside it. PET-CT separates the avid tumour from the less avid collapsed lung (Beer; Erasmus).
+
+### Lobe, segment and fissure
+
+- Name the lobe and segment, then where the tumour sits relative to the segmental veins: this decides whether a segmentectomy can give a margin (existing sublobar sections, Thoracic 1 and 9).
+- **Crossing a fissure**: invasion of an adjacent lobe across the fissure is T2, from the sixth edition onwards; the eighth kept it and later editions take no account of whether the fissure is complete (Andreetti). In Andreetti's 135 patients, invasion through an incomplete fissure did better than invasion across a complete one (mean survival 63.9 against 48.9 months, p = 0.01). CT often suggests invasion where pathology shows only an adhesion (Andreetti). The operation becomes lobectomy plus wedge or segment, bilobectomy, or pneumonectomy.
+- A second nodule changes T or M: same lobe T3, another ipsilateral lobe T4, the other lung M1a (TNM 9 card). Most extra nodules in patients with lung cancer are benign, so a nodule that would change treatment needs tissue (Beer).

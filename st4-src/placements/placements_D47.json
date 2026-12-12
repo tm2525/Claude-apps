@@ -1,0 +1,224 @@
+[
+ {
+  "fig": "d47_doac_profiles",
+  "slug": "k13",
+  "anchor": "Apixaban, edoxaban, rivaroxaban",
+  "caption": "DOAC half-life and renal clearance with the reduced AF doses; dabigatran is 85 to 90% renally cleared. Chart drawn for these notes from EACTS 2024 Table 5 as given in this section (Cardiac 10)."
+ },
+ {
+  "fig": "d47_bridge",
+  "slug": "k13",
+  "anchor": "Mechanical valve; AF with rheumatic valve disease; thrombosis within 12 weeks",
+  "caption": "Who to bridge (EACTS 2024) beside the BRIDGE trial result (major bleeding 3.2% against 1.3%, thromboembolism 0.3% against 0.4%), with the pre-operative VKA steps. Drawn for these notes from this section and Cardiac 10."
+ },
+ {
+  "fig": "d47_reversal_map",
+  "slug": "k13",
+  "anchor": "Off-label 4F-PCC typically 50 U/kg",
+  "caption": "Which reversal agent for which anticoagulant, with doses and classes. Drawn for these notes from this section (EACTS 2024 medication; ESC/EACTS 2025; NICE NG39; AHA 2026 for oritavancin)."
+ },
+ {
+  "fig": "d47_inr_ladder",
+  "slug": "k13",
+  "anchor": "Withhold; oral vitamin K adds nothing",
+  "caption": "What to do at each INR level, before surgery and when the INR is high without bleeding; strip not to scale. Drawn for these notes from the stopping and reversal tables on this page."
+ },
+ {
+  "fig": "d47_aspirin_cabg",
+  "slug": "k13",
+  "anchor": "Restart within 24 h, ideally <6 h (I B)",
+  "caption": "Aspirin around CABG as a timeline: continue (I B), when to stop, the ATACAS pre-op dose result, restart within 6 to 24 h, DAPT at 48 h. Drawn for these notes from this section (EACTS 2024 medication; PBM 2024); times not to scale."
+ },
+ {
+  "fig": "d47_act_ladder",
+  "slug": "k13",
+  "anchor": "ACT <400 s after 300 IU/kg; antithrombin",
+  "caption": "ACT thresholds on one scale (130, 400, 480 s; 300 to 600 s target) with the heparin doses quoted on this page; the 300 to 400 IU/kg figure is from the FRCS Atlas draft, not checked. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_protamine",
+  "slug": "k13",
+  "anchor": "Type I hypotension: stop, support",
+  "caption": "Protamine to heparin ratio (under 1.0, against the old 1:1) and the three protamine reactions with their management. Drawn for these notes from this section (PBM 2024; CPB 2024; Cardiac 14)."
+ },
+ {
+  "fig": "d47_haemostatic_ladder",
+  "slug": "k13",
+  "anchor": "Consensus 25 U/kg; RCT 15 U/kg vs FFP 10 to 15 ml/kg",
+  "caption": "Haemostatic drugs and products by class of recommendation with trigger and dose, and ATACAS seizure rates by tranexamic acid dose. Drawn for these notes from this section (PBM 2024; ERAS 2019)."
+ },
+ {
+  "fig": "d47_amiodarone",
+  "slug": "k13",
+  "anchor": "150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h",
+  "caption": "The three amiodarone regimens on this page (arrest, new AF, ESC 2022 loading) as step sequences. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_k_mg",
+  "slug": "k13",
+  "anchor": "Keep 4.0; 10 mmol IV raises about 0.1",
+  "caption": "Potassium target with the TIGHT K thresholds marked, and the magnesium target and dose effect. Drawn for these notes from this section (Cardiac 13; Cardiac 7)."
+ },
+ {
+  "fig": "d47_receptors",
+  "slug": "k13",
+  "anchor": "Start 0.05, up to 3.3 mcg/kg/min (ceiling far above UK practice)",
+  "caption": "Receptor profile and chapter dose for each inotrope and pressor; dot size reflects the chapter wording, not measured potency. Drawn for these notes from Cardiac 13 (TSRA Primer, US doses)."
+ },
+ {
+  "fig": "d47_pressure_targets",
+  "slug": "k13",
+  "anchor": "Systolic 110 to 140, diastolic 60 to 90 mmHg (consensus)",
+  "caption": "The blood pressure targets quoted on this page on one mmHg scale: MAP on bypass, after surgery and with an LVAD, post-operative systolic and diastolic, and the nil-by-mouth treatment threshold. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_abx_halflife",
+  "slug": "k13",
+  "anchor": "Cefazolin 1.5 h; cefuroxime 1 to 2 h; vancomycin 4 to 6 h",
+  "caption": "Prophylactic antibiotic half-lives with two half-lives (calculated from the table) as the redosing point, beside the ERAS 4-hour rule. Drawn for these notes from EACTS 2024 Table 8 as given here."
+ },
+ {
+  "fig": "d47_la_disagree",
+  "slug": "k13",
+  "anchor": "Exam answer: the lower figure; doses add across agents",
+  "caption": "Local anaesthetic maximum doses where sources disagree, plasma level by block site, and the two lipid emulsion schemes side by side. Drawn for these notes from this section (Thoracic 17; BJA Ed 2020; CMAJ 2022; StatPearls; AoA QRH 2023)."
+ },
+ {
+  "fig": "d47_analgesia_opposites",
+  "slug": "k13",
+  "anchor": "Paracetamol 1 g every 6 h; adjuncts tramadol",
+  "caption": "Cardiac (ERAS 2019) against thoracic (PROSPECT 2021, ERAS/ESTS 2019) analgesia advice, and where the two thoracic documents disagree. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_ie_monitoring",
+  "slug": "k13",
+  "anchor": "Max 240 mg/day; trough <1 mg/L",
+  "caption": "Gentamicin and vancomycin target levels on mg/L scales, with rifampicin timing in ESC 2023 against AHA 2026. Drawn for these notes from this section (Cardiac 8)."
+ },
+ {
+  "fig": "d47_ie_empirical",
+  "slug": "k13",
+  "anchor": "Ampicillin 12 g/day + ceftriaxone 4 g/day, or ampicillin",
+  "caption": "Empirical endocarditis regimens by setting, then the backbone by organism (ESC 2023), with the AHA 2026 difference marked. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_pe_lysis",
+  "slug": "k13",
+  "anchor": "100 mg over 2 hours; accelerated (unlicensed)",
+  "caption": "Standard and accelerated thrombolytic regimens for PE with classes of recommendation and absolute contraindications. Drawn for these notes from ESC 2019 Table 10 as given here (Cardiac 16)."
+ },
+ {
+  "fig": "d47_lysis_other",
+  "slug": "k13",
+  "anchor": "tPA 10 mg + DNase 5 mg twice daily for 3 days",
+  "caption": "Intrapleural tPA and DNase schedule, mechanical valve thrombosis and BT shunt thrombosis lysis regimens. Drawn for these notes from this section (BTS 2023; ESC/EACTS; Congenital 8)."
+ },
+ {
+  "fig": "d47_prostin",
+  "slug": "k13",
+  "anchor": "Antenatal, well: 5 nanograms/kg/min",
+  "caption": "Prostaglandin E1 doses from three sources on one log scale in nanograms/kg/min (UK network, SmPC, Aggarwal 2011), with preparation and side effects. Drawn for these notes from this section (Congenital 5, 13)."
+ },
+ {
+  "fig": "d47_arrest_numbers",
+  "slug": "k14",
+  "anchor": "0.7% to 8% (STS 2017); 0.56% to 1.2% (Bradshaw 2026)",
+  "caption": "Incidence and survival of arrest after cardiac surgery from STS 2017 and Bradshaw 2026, against in-hospital arrest generally. Chart drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_call_arrest",
+  "slug": "k14",
+  "anchor": "VF or asystole on ECG (I C); organised ECG with flat arterial",
+  "caption": "How to call the arrest from the monitor, with the balloon pump and pacing pitfalls. Drawn for these notes from this section (STS 2017); monitor traces are an arrangement schematic."
+ },
+ {
+  "fig": "d47_arrest_clock",
+  "slug": "k14",
+  "anchor": "3 stacked shocks, no compressions between (I B)",
+  "caption": "The post-cardiac surgery arrest against the clock: 10 seconds, 1 minute, 2 minutes, 5 minutes, day 10. Drawn for these notes from this section (STS 2017; Bradshaw 2026); times not to scale."
+ },
+ {
+  "fig": "d47_arrest_drugs",
+  "slug": "k14",
+  "anchor": "No adrenaline or vasopressin unless directed by an experienced clinician",
+  "caption": "Adrenaline doses in the CALS approach against standard ACLS, and the other arrest drugs side by side. Drawn for these notes from this section (STS 2017; TSRA ch. 124; Bradshaw 2026)."
+ },
+ {
+  "fig": "d47_airway_arrest",
+  "slug": "k14",
+  "anchor": "Disconnect, bag-valve, check tube, bilateral air entry, ETCO2 (I C)",
+  "caption": "Airway and ventilation steps in the arrest, then the blocked tube and tension pneumothorax branches; the ATLS site is as reported, manual not seen. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_resternotomy_roles",
+  "slug": "k14",
+  "anchor": "Massage; airway; defibrillation; team leader; drugs and syringe drivers; ICU coordinator",
+  "caption": "The six resternotomy roles around the bed with the key numbers (20 to 50% of arrests, within 5 minutes, 10 seconds to sterile massage, Rousou 56%). Positions are an arrangement schematic; roles and figures from STS 2017 in this section."
+ },
+ {
+  "fig": "d47_internal_energy",
+  "slug": "k14",
+  "anchor": "20 J (CALS, memory); 10 to 20 J (handbook); 30 J at resuscitative thoracotomy",
+  "caption": "Internal against external shock energies from the sources on this page (the CALS 20 J figure is from memory), with internal massage and back-on-bypass doses. Chart drawn for these notes."
+ },
+ {
+  "fig": "d47_paeds_sequence",
+  "slug": "k14",
+  "anchor": "Up to 3 stacked shocks, then CPR 2 min; adrenaline and amiodarone after the 5th shock",
+  "caption": "Paediatric shockable arrest: when adrenaline and amiodarone go in, by shock number, in the standard and the monitored witnessed sequences (RCUK 2025). Drawn for these notes from this section (Congenital 13)."
+ },
+ {
+  "fig": "d47_paeds_numbers",
+  "slug": "k14",
+  "anchor": "25/min infants, 20/min over 1 year, 15/min over 8, 10/min over 12",
+  "caption": "Paediatric ventilation rates by age, compression and diastolic pressure targets, and ECPR survival after single-ventricle stages. Chart drawn for these notes from this section (RCUK 2025; AHA 2025)."
+ },
+ {
+  "fig": "d47_ecpr_windows",
+  "slug": "k14",
+  "anchor": "Bystander CPR at once, no ROSC within 10 minutes, support within 50 to 60 minutes",
+  "caption": "ECPR time windows from the 2025 guideline and TSRA ch. 120, and the low-flow and INCEPTION times, on one minutes scale; with exclusions and survival. Drawn for these notes from this section (Cardiac 15)."
+ },
+ {
+  "fig": "d47_tamponade_echo",
+  "slug": "k14",
+  "anchor": "RA collapse >0.34 of cycle: sensitivity >90%, specificity 100%",
+  "caption": "Sensitivity and specificity of the tamponade echo signs and FAST, the volumes that tamponade, and management after cardiac surgery against trauma. Chart drawn for these notes from this section (ESC 2025; TSRA ch. 86, 114)."
+ },
+ {
+  "fig": "d47_transfusion_triggers",
+  "slug": "k14",
+  "anchor": "Restrictive ≤75 g/L over liberal ≤90 g/L if condition allows (I A)",
+  "caption": "Haemoglobin, fibrinogen and HIT thresholds on their own scales with the product recommendations and classes. Drawn for these notes from this section (EACTS/EACTAIC 2024; NICE NG39)."
+ },
+ {
+  "fig": "d47_haemothorax_sources",
+  "slug": "k14",
+  "anchor": ">1,500 ml at once; >250 ml/h for 2 to 4 h; >1,500 ml in 24 h",
+  "caption": "TSRA ch. 115 against ch. 114 and the summary tab for haemothorax thresholds and retained clot timing; FRCS Atlas draft figures marked not checked. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d47_rsi",
+  "slug": "k14",
+  "anchor": "Pre-oxygenate 100% for 3 to 5 min; etomidate 0.3 mg/kg",
+  "caption": "Rapid sequence induction drugs and doses with the suxamethonium onset and offset on a minutes scale, and induction cautions. Drawn for these notes from this section (TSRA Primer; Cardiac 16)."
+ },
+ {
+  "fig": "d47_haemoptysis_numbers",
+  "slug": "k14",
+  "anchor": "Bronchial 90%, pulmonary artery 5%; emergency surgery mortality about 34% vs 4% planned",
+  "caption": "Massive haemoptysis thresholds, source of bleeding and emergency against planned surgical mortality. Chart drawn for these notes from this section (TSRA ch. 22)."
+ },
+ {
+  "fig": "d47_thoracic_bleed_numbers",
+  "slug": "k14",
+  "anchor": "About 2% after sleeve; mean 4 weeks (80% within 8)",
+  "caption": "Bronchovascular fistula timing and outcome, and neck haematoma after retrosternal goitre surgery with the two timing sources. Drawn for these notes from this section (Wallwork and Belcher 2021; StatPearls; Open Atlas)."
+ },
+ {
+  "fig": "d47_periarrest_rhythms",
+  "slug": "k14",
+  "anchor": "Capture ideally <0.7 V; sensing 0.4 to 10 mV atrial",
+  "caption": "Peri-arrest tachycardia choices and the epicardial pacing sensing ranges on a log scale, with the capture threshold. Drawn for these notes from this section (Cardiac 13; Bradshaw 2026)."
+ }
+]
