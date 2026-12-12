@@ -1,0 +1,164 @@
+[
+ {
+  "fig": "d46_sievers",
+  "slug": "k11",
+  "anchor": "0 no raphe (congenitally bicuspid)",
+  "caption": "Sievers bicuspid aortic valve types 0, 1 and 2 by the number of raphes, seen from above. Arrangement schematic drawn for these notes from the row in this section (Cardiac 20 and Cardiac 4; TSRA ch. 58)."
+ },
+ {
+  "fig": "d46_valve_stages",
+  "slug": "k11",
+  "anchor": "A at risk · B progressive · C asymptomatic severe",
+  "caption": "ACC/AHA valve stages A to D for MR and MS, and Carpentier types I to III for the tricuspid valve. Chart drawn for these notes from the rows in this section (Cardiac 1, Korean position paper table; Cardiac 2)."
+ },
+ {
+  "fig": "d46_ccs_angina",
+  "slug": "k11",
+  "anchor": "I strenuous, rapid or prolonged exertion only",
+  "caption": "CCS angina classes I to IV as a staircase of the exertion that brings on angina. Chart drawn for these notes from the row in this section (Cardiac 9; ESC 2024 CCS). NYHA definitions are not in the notes and are not drawn."
+ },
+ {
+  "fig": "d46_debakey_freq",
+  "slug": "k11",
+  "anchor": "Frequency I 60%, II 10% to 15%, III 25% to 30%",
+  "caption": "How common each dissection type is (DeBakey I 60%, II 10 to 15%, III 25 to 30%; non-A non-B 3 to 10% of acute aortic syndromes), with the two definitions of Stanford B. Chart drawn for these notes from the rows in this section (Cardiac 6; ESC 2024, ACC/AHA 2022, EACTS/STS 2024)."
+ },
+ {
+  "fig": "d46_arch_types",
+  "slug": "k11",
+  "anchor": "II innominate between outer and inner curvature planes",
+  "caption": "Aortic arch types I to III by the level of the innominate origin against the outer and inner curvature planes. Arrangement schematic drawn for these notes from the row in this section and Cardiac 6 (EACTS/STS 2024)."
+ },
+ {
+  "fig": "d46_duke_iscvid_changes",
+  "slug": "k11",
+  "anchor": "Duke-ISCVID sensitivity is higher than modified Duke 2000",
+  "caption": "What Duke-ISCVID 2023 added, relaxed and removed, with the ESC 2023 combinations for definite and possible endocarditis. Chart drawn for these notes from the rows in this section (Cardiac 8; AHA 2026 statement, ESC 2023)."
+ },
+ {
+  "fig": "d46_paivs_rv",
+  "slug": "k11",
+  "anchor": "Tripartite, bipartite, unipartite",
+  "caption": "Pulmonary atresia with intact septum: tripartite, bipartite and unipartite right ventricle, by which of the inlet, apical trabecular and outlet parts are present. Arrangement schematic drawn for these notes from Congenital 6 and Congenital 11."
+ },
+ {
+  "fig": "d46_masaoka",
+  "slug": "k11",
+  "anchor": "IIA microscopic transcapsular (<3 mm)",
+  "caption": "Masaoka-Koga stages I to IVB by depth of invasion, with the TNM equivalents and the note on which system is current. Arrangement schematic drawn for these notes from the rows in this section (Thoracic 5; ESMO 2015; FRCS Atlas draft not checked)."
+ },
+ {
+  "fig": "d46_thymic_survival",
+  "slug": "k11",
+  "anchor": "Survival figures differ: ESMO 2015 against TSRA",
+  "caption": "Thymic tumour survival by Masaoka-Koga stage, ESMO 2015 (10-year overall survival) beside TSRA (10-year or overall survival): the two sources differ. Chart drawn for these notes from the rows in this section (Thoracic 5; ESMO 2015 Table 3; TSRA ch. 42/43)."
+ },
+ {
+  "fig": "d46_goj_2cm",
+  "slug": "k11",
+  "anchor": "Tumour >2 cm into proximal stomach (old Siewert III)",
+  "caption": "Junctional tumours under AJCC 8: 2 cm or less into the proximal stomach is staged and treated as oesophageal, more than 2 cm as gastric. Arrangement schematic drawn for these notes from the row in this section (Thoracic 18; TSRA ch. 31, AJCC 8th edition)."
+ },
+ {
+  "fig": "d46_dnm_shares",
+  "slug": "k11",
+  "anchor": "IIC lower posterior mediastinum alone (19%)",
+  "caption": "Descending necrotising mediastinitis: share of each Endo type with the Sugio-Okamoto IIC addition, and the four Estrera criteria. Chart drawn for these notes from the rows in this section (Thoracic 7; Kamada 2026)."
+ },
+ {
+  "fig": "d46_aast_heart",
+  "slug": "k11",
+  "anchor": "AAST: the printed table runs the blunt and penetrating columns together",
+  "caption": "AAST heart injury scale, grades 1 to 6, blunt beside penetrating, as split in the notes (grade 5 is one cell in print). Chart drawn for these notes from the rows in this section (Thoracic 15; TSRA ch. 114 Table 114-1)."
+ },
+ {
+  "fig": "d46_euroscore_timeline",
+  "slug": "k12",
+  "anchor": "An annually recalibrated version of EuroSCORE logistic",
+  "caption": "EuroSCORE versions in date order and how the UK audit has used them, with what the scores are and are not calibrated for. Timeline drawn for these notes from the rows in this section (Cardiac 10, NACSA reports, Ohri 2022; ESC/EACTS 2025; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d46_avr_risk_groups",
+  "slug": "k12",
+  "anchor": "low under 4%, medium 4 to 8%, high 8% or more",
+  "caption": "Isolated AVR mortality in the UK audit by EuroSCORE II group (0.7%, 2.5%, 9.4%), the STS-PROM bands after CABG, and the age and score rule for low-risk SAVR in 2025 against 2021. Chart drawn for these notes from the rows in this section (Cardiac 10 NACSA; Cardiac 5 ESC 2024 CCS; Cardiac 4 ESC/EACTS 2025)."
+ },
+ {
+  "fig": "d46_congenital_cstat",
+  "slug": "k12",
+  "anchor": "Development AUC 0.83, test 0.86",
+  "caption": "Congenital risk models: C-statistics for STAT 2009, STAT 2020 and PRAiS2, and what RACHS-1, Aristotle Basic, STAT and PRAiS2 each are. Chart drawn for these notes from the rows in this section (Congenital 5; O'Brien 2009, Jacobs 2021, Rogers 2017, Kansy 2013)."
+ },
+ {
+  "fig": "d46_cstat_pairs",
+  "slug": "k12",
+  "anchor": "Hosmer-Lemeshow across risk deciles",
+  "caption": "Discrimination as concordant (died, survived) pairs, calibration, and the risk-adjusted mortality formula. Chart drawn for these notes from the rows in this section (Cardiac 10); the three example pairs are invented."
+ },
+ {
+  "fig": "d46_funnel_limits",
+  "slug": "k12",
+  "anchor": "Two sets of limits: HQIP/NACSA describe 2 SD as about 95%",
+  "caption": "Funnel-plot alert and alarm limits as the adult cardiac audit and the congenital audit each state them. Chart drawn for these notes from the rows in this section (HQIP November 2025; NCHDA 2019)."
+ },
+ {
+  "fig": "d46_posttest",
+  "slug": "k12",
+  "anchor": "Worked: Sn 90%, Sp 80%: LR+ 4.5, LR− 0.125",
+  "caption": "Pre-test probability to post-test probability through odds and the likelihood ratio, worked with the invented test in this section, and the LR strength scale. Chart drawn for these notes from the rows in this section (Syllabus map; Deeks and Altman 2004)."
+ },
+ {
+  "fig": "d46_effect_measures",
+  "slug": "k12",
+  "anchor": "Deaths 1.5% to 0.8%: ARR 0.7 points",
+  "caption": "ARR, RRR and NNT worked from the WHO checklist deaths, and odds ratio against relative risk for a rare and a common outcome. Chart drawn for these notes from the rows in this section (Syllabus map; Haynes 2009; the OR example is worked, not from a source)."
+ },
+ {
+  "fig": "d46_error_table",
+  "slug": "k12",
+  "anchor": "Five unadjusted looks at P = 0.05",
+  "caption": "Type I and type II error and power as a two-by-two table, the effect of interim looks, and the I² benchmarks. Chart drawn for these notes from the rows in this section (Syllabus map; CONSORT 2025; Higgins 2003)."
+ },
+ {
+  "fig": "d46_logrank_worked",
+  "slug": "k12",
+  "anchor": "Lung Cancer Study Group: log-rank 9.1 on 1 df",
+  "caption": "Log-rank worked example: observed against expected relapses in each arm, the hazard ratio 0.58 and the chi-squared 9.1. Chart drawn for these notes from the worked example in the Syllabus map (Clark 2003)."
+ },
+ {
+  "fig": "d46_class_level",
+  "slug": "k12",
+  "anchor": "COR and LOE set independently",
+  "caption": "Class of recommendation and level of evidence in ESC, ACC/AHA and ISHLT guidelines side by side, with the ESMO brackets. Chart drawn for these notes from the rows in this section (Cardiac 8 ESC 2023; Cardiac 6 ACC/AHA 2022; Cardiac 15 ISHLT 2023; Thoracic 5 ESMO 2015)."
+ },
+ {
+  "fig": "d46_reporting",
+  "slug": "k12",
+  "anchor": "Concealment prevents selection bias before assignment",
+  "caption": "CONSORT 2025, PRISMA 2020 and STROBE 2007 at a glance, and where allocation concealment and blinding act in a trial. Chart drawn for these notes from the rows in this section (Syllabus map; Hopewell 2025, Page 2021, von Elm 2007)."
+ },
+ {
+  "fig": "d46_consent_timeline",
+  "slug": "k12",
+  "anchor": "The supporting opinion must be reasonable and have a logical basis",
+  "caption": "Consent authorities in date order: Bolam 1957, Bolitho 1997, Montgomery 2015, GMC 2020, McCulloch 2023. Timeline drawn for these notes from the rows in this section (Syllabus map)."
+ },
+ {
+  "fig": "d46_mca_principles",
+  "slug": "k12",
+  "anchor": "Assume capacity · all practicable help first",
+  "caption": "The five principles of the Mental Capacity Act 2005 (section 1) and who can consent by age. Chart drawn for these notes from the rows in this section (Syllabus map; MCA 2005, Gillick 1985, GMC 0 to 18)."
+ },
+ {
+  "fig": "d46_candour_ladder",
+  "slug": "k12",
+  "anchor": "Judgement whether to tell; always report",
+  "caption": "Duty of candour by level of harm: the professional duty has no harm threshold, the statutory duty starts at moderate or prolonged psychological harm. Chart drawn for these notes from the rows in this section (Syllabus map; CQC Regulation 20; GMC and NMC guidance)."
+ },
+ {
+  "fig": "d46_who_checklist",
+  "slug": "k12",
+  "anchor": "Haynes 2009, 7,688 patients: deaths 1.5% to 0.8%",
+  "caption": "WHO checklist results (deaths 1.5% to 0.8%, complications 11.0% to 7.0%) and the dates of the safety frameworks. Chart and timeline drawn for these notes from the rows in this section (Syllabus map; Haynes 2009; NHS England; CPOC NatSSIPs 2)."
+ }
+]

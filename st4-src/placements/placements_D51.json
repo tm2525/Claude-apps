@@ -1,0 +1,188 @@
+[
+ {
+  "fig": "d51_index_list",
+  "slug": "k21",
+  "anchor": "PBA 4a: fluent without guidance; 4b: also anticipates and deals with common problems",
+  "caption": "The eight index procedures and their PBA targets: level 4a/b for all except isolated MVR (3a/b). Chart drawn for these notes from this section (Syllabus map; JCST curriculum 2026, appendix 4)."
+ },
+ {
+  "fig": "d51_cabg_strip",
+  "slug": "k21",
+  "anchor": "Intimal injury from grasping; heat through clips; deep intramyocardial dissection",
+  "caption": "Isolated first-time CABG as a step strip with the numbers in each step. Drawn for these notes from this table (Cardiac 12, chapters by Layton GR and Shah AM). The graft-check figures are from the FRCS Atlas draft and are not checked."
+ },
+ {
+  "fig": "d51_cabg_rates",
+  "slug": "k21",
+  "anchor": "10-year all-cause death 66.1% to 58.9% (HR 0.84)",
+  "caption": "Complication rates after CABG as ranges, bars from zero (Cardiac 5; TSRA Review ch. 50), with UK mortality and reopening figures (Cardiac 10; NACSA 2025 and 2023)."
+ },
+ {
+  "fig": "d51_avr_strip",
+  "slug": "k21",
+  "anchor": "DEDICATE (low risk): death or stroke at 1 year 5.4% vs 10.0%",
+  "caption": "Isolated AVR as a step strip with the numbers in each step. Drawn for these notes from this table (Cardiac 4, TSRA Review ch. 55; Cardiac 8 for the PPM thresholds; Cardiac 12 for the cardioplegia pitfall)."
+ },
+ {
+  "fig": "d51_avr_cabg_when",
+  "slug": "k21",
+  "anchor": "Not in the notes: separate complication rates for AVR + CABG",
+  "caption": "AVR + CABG: thresholds for adding the second operation as the two sources give them (ESC/EACTS 2025; TSRA Review ch. 54), the order to remember, and UK mortality against isolated AVR (NACSA 2025)."
+ },
+ {
+  "fig": "d51_mvr_strip",
+  "slug": "k21",
+  "anchor": "Not in the notes: an isolated MVR mortality figure",
+  "caption": "Isolated MVR stage by stage, using only what this table gives; the notes hold no step list for MVR itself (Cardiac 1, TSRA Review ch. 59; Cardiac 8; Cardiac 12)."
+ },
+ {
+  "fig": "d51_av_disruption",
+  "slug": "k21",
+  "anchor": "Back on bypass, explant, patch from inside, smaller low-profile valve",
+  "caption": "The three sites of atrioventricular disruption after MVR, with cause, treatment and prevention. Arrangement schematic drawn for these notes (Cardiac 1; TSRA Review ch. 59; David 2020)."
+ },
+ {
+  "fig": "d51_lobectomy_strip",
+  "slug": "k21",
+  "anchor": "Explore first (pleura, fissures, N1, N2)",
+  "caption": "Anatomical lung resection as a step strip, from fitness to the bronchial test. Drawn for these notes from this table (Thoracic 9, 10, 17; TSRA Primer; ESTS)."
+ },
+ {
+  "fig": "d51_lobe_order",
+  "slug": "k21",
+  "anchor": "Inferior ligament and vein, bronchus, artery (protect lingular or middle lobe branch), fissure",
+  "caption": "Order of division for right upper, left upper and lower lobectomy, with the pitfalls. Drawn for these notes from this table (Thoracic 9, 10; TSRA Primer)."
+ },
+ {
+  "fig": "d51_lung_rates",
+  "slug": "k21",
+  "anchor": "Lobectomy 0.5%; bilobectomy 2.2%; sleeve 2.8%; pneumonectomy 3 to 5%",
+  "caption": "Bronchopleural fistula and acute lung injury by extent of resection, bars from zero, with air leak, torsion and pulmonary complication figures (Thoracic 17; Wallwork and Belcher; Dulu 2006; TSRA ch. 2)."
+ },
+ {
+  "fig": "d51_empyema_strip",
+  "slug": "k21",
+  "anchor": "Not in the notes: a step-by-step decortication operation",
+  "caption": "Empyema from the drain decision to decortication: the BTS 2023 steps before theatre and the operative principles (TSRA Review ch. 23; BTS 2023). The notes hold no step-by-step decortication."
+ },
+ {
+  "fig": "d51_empyema_vats_open",
+  "slug": "k21",
+  "anchor": "Stay 2.3 days shorter; complications 152 vs 197 per 1000",
+  "caption": "Empyema surgery, VATS against thoracotomy: complications and mortality per 1000, bars from zero (Thoracic 11; BTS 2023)."
+ },
+ {
+  "fig": "d51_ptx_strip",
+  "slug": "k21",
+  "anchor": "Resect bleb or lesion, then symphysis: abrasion or apical parietal pleurectomy",
+  "caption": "Pneumothorax surgery as a step strip, with the two guidelines' positions on pleurodesis side by side (Thoracic 11; TSRA Review ch. 23; BTS 2023; ERS/EACTS/ESTS 2024)."
+ },
+ {
+  "fig": "d51_ptx_per1000",
+  "slug": "k21",
+  "anchor": "Recurrence 54 vs 298 per 1000 (RR 0.18)",
+  "caption": "Pneumothorax surgery per 1000 patients: VATS against thoracotomy, and surgery at first presentation against a chest drain; bars from zero (Thoracic 11; BTS 2023)."
+ },
+ {
+  "fig": "d51_mediastinal_strip",
+  "slug": "k21",
+  "anchor": "Not in the notes: step-by-step thymectomy",
+  "caption": "Resection of a mediastinal mass as a decision strip, from imaging to margins and nodes (Thoracic 5; TSRA ch. 43; ESMO 2015; course notes). The notes hold no step-by-step thymectomy."
+ },
+ {
+  "fig": "d51_masaoka",
+  "slug": "k21",
+  "anchor": "I 90%; II 70%; III 55%; IVA 35% (10-year or overall)",
+  "caption": "Thymoma survival after resection by Masaoka stage, bars from zero (Thoracic 5; TSRA ch. 43), with the recurrence and follow-up figures (ESMO 2015)."
+ },
+ {
+  "fig": "d51_coronary_numbers",
+  "slug": "k22",
+  "anchor": "Right coronary about 55%, circumflex about 45%; may cross an atriotomy",
+  "caption": "Coronary numbers at a glance, showing the two chapters' different dominance figures side by side (Cardiac 19, TSRA ch. 45; Cardiac 12, TSRA Primer; Congenital 2 for Fallot). Bars from zero."
+ },
+ {
+  "fig": "d51_septal_pacemaker",
+  "slug": "k22",
+  "anchor": "Divides the sinus node artery; pacemaker about 12% (c19)",
+  "caption": "Permanent pacemaker rates after the superior septal approach against left atriotomy, bars from zero (Cardiac 19; Cardiac 1, Aydin 2014)."
+ },
+ {
+  "fig": "d51_mitral_distances",
+  "slug": "k22",
+  "anchor": "Safety zone 6 to 10 mm; deep stitch causes AR",
+  "caption": "Distances from the mitral annulus to the aortic cusps, circumflex, coronary sinus and His bundle, with the differing circumflex measurements listed. Arrangement schematic drawn for these notes (Cardiac 1; Cardiac 2)."
+ },
+ {
+  "fig": "d51_nerve_roots",
+  "slug": "k22",
+  "anchor": "C3 to C5; centre of the diaphragm; periphery from intercostals",
+  "caption": "Root values of the phrenic, long thoracic and thoracodorsal nerves and what each supplies. Chart drawn for these notes from this table (Thoracic 9, 13, 17)."
+ },
+ {
+  "fig": "d51_ppo_segments",
+  "slug": "k22",
+  "anchor": "19 in total: right 10, left 9 (RUL 3, RML 2, RLL 5, LUL 5, LLL 4)",
+  "caption": "The 19-segment count used for predicted postoperative function, lobe by lobe, with the formula and a worked example (Thoracic 17; Thoracic 2; BJA Education 2019). Arrangement schematic."
+ },
+ {
+  "fig": "d51_pleural_reflections",
+  "slug": "k22",
+  "anchor": "Lung to 6th, 8th, 11th (front, side, back); pleura one space lower",
+  "caption": "Lower borders of lung and pleura at the front, side and back: the pleura reaches one space lower. Arrangement schematic drawn for these notes (Thoracic 9)."
+ },
+ {
+  "fig": "d51_levels_ladder",
+  "slug": "k22",
+  "anchor": "Caval T8 (with right phrenic); oesophageal T10 (vagi, in right crus)",
+  "caption": "Vertebral levels in this table as a ladder: carina, thoracic duct crossing (two chapters differ), diaphragm openings, crura and cisterna chyli (Thoracic 9, 11, 13)."
+ },
+ {
+  "fig": "d51_arch_variants",
+  "slug": "k22",
+  "anchor": "Proximal arch under 60%, distal under 50%, isthmus under 40% of ascending diameter",
+  "caption": "Frequency of aortic arch branching variants with the source of each figure, bars from zero, and the arch hypoplasia thresholds (Cardiac 6, ACC/AHA 2022; Congenital 2, Priya 2018, Weinberg 2006)."
+ },
+ {
+  "fig": "d51_embryo_timeline",
+  "slug": "k22",
+  "anchor": "Duct closes functionally 2 to 4 days, anatomically by 3 weeks",
+  "caption": "Cardiac embryology by week with the lesion each failure leaves, and the changes after birth. Timeline drawn for these notes from this table (Congenital 2, 5, 8)."
+ },
+ {
+  "fig": "d51_leftmain_trials",
+  "slug": "k23",
+  "anchor": "4.9 y 28% vs 19%, HR 1.58 (1.24–2.01)",
+  "caption": "Left main trials, PCI against CABG: each trial's primary composite, bars from zero (Cardiac 5; ESC 2024 CCS Table 9). Composites differ between trials."
+ },
+ {
+  "fig": "d51_conduit_offpump",
+  "slug": "k23",
+  "anchor": "Composite 23.1% vs 23.6%, HR 0.98 (0.87–1.10)",
+  "caption": "Conduit and off-pump trials: ART, RADIAL pooled, ROOBY and CORONARY, bars from zero (Cardiac 5, NEJM 2019, JAMA 2020; Cardiac 14, Shroyer 2009)."
+ },
+ {
+  "fig": "d51_early_as",
+  "slug": "k23",
+  "anchor": "Death or AS admission 18% vs 23%, HR 0.79, not significant",
+  "caption": "Early intervention against surveillance in aortic stenosis without symptoms: EARLY TAVR, EVOLVED, RECOVERY and PROGRESS, bars from zero (Cardiac 4; ESC/EACTS 2025). RECOVERY 10-year figures are from a meeting report only."
+ },
+ {
+  "fig": "d51_mitral_tricuspid",
+  "slug": "k23",
+  "anchor": "Win ratio 2.42; freedom from death or HF admission at 3 y",
+  "caption": "Mitral and tricuspid trials: the paired figures from the CTSN trials, MATTERHORN and TRIC-I-HF, bars from zero (Cardiac 1; Cardiac 2)."
+ },
+ {
+  "fig": "d51_af_ie_adjuncts",
+  "slug": "k23",
+  "anchor": "Stroke or systemic embolism 4.8% vs 7.0%, HR 0.67",
+  "caption": "Endocarditis timing and AF adjuncts: EASE, LAAOS III, CTSN surgical ablation, PALACS and COP-AF, bars from zero (Cardiac 7, 8, 10; Thoracic 7)."
+ },
+ {
+  "fig": "d51_sublobar_timeline",
+  "slug": "k23",
+  "anchor": "83.6% vs 79.8%, HR 0.864 (0.668–1.119), no longer significant",
+  "caption": "Sublobar resection trials on a timeline, 1995 to 2025, with each headline result (Thoracic 2, 6, 16; Thoracic course day notes). Time axis broken and not to scale."
+ }
+]

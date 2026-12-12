@@ -1,0 +1,194 @@
+[
+ {
+  "fig": "d44_ptx_size",
+  "slug": "k7",
+  "anchor": "Apex-to-cupola 3 cm or more on erect film, roughly 35% collapse",
+  "caption": "Where pneumothorax size is measured: TSRA 'large' (apex to cupola 3 cm) against the BTS 2023 'sufficient size' (2 cm laterally or apically), with the BTS change that size no longer decides treatment. Arrangement schematic drawn for these notes from the table in this section (TSRA ch. 23; BTS 2023)."
+ },
+ {
+  "fig": "d44_bts_ers",
+  "slug": "k7",
+  "anchor": "Discourage for life unless surgical pleurectomy",
+  "caption": "BTS 2023 beside ERS/EACTS/ESTS 2024 on the questions where they differ, with the points on which they agree. Drawn for these notes from the table in this section (Thoracic 11)."
+ },
+ {
+  "fig": "d44_ptx_surgery_results",
+  "slug": "k7",
+  "anchor": "Recurrence 54 vs 298 per 1000 (RR 0.18); complications 153 vs 39 per 1000",
+  "caption": "Pneumothorax surgery in numbers: recurrence per 1000 after VATS and thoracotomy, surgery at first presentation against a drain, and recurrence after VATS by smoking. Chart drawn for these notes from the results table in this section (BTS 2023; ERS/EACTS/ESTS 2024). Unchecked draft and memory figures are not charted."
+ },
+ {
+  "fig": "d44_lights_sampling",
+  "slug": "k7",
+  "anchor": "Any one of: pf/serum protein over 0.5",
+  "caption": "Light's three criteria, how much pleural fluid to send for cytology and culture, and the sampling errors that shift pH. Chart drawn for these notes from the table in this section (BTS 2023)."
+ },
+ {
+  "fig": "d44_drain_thresholds",
+  "slug": "k7",
+  "anchor": "Drain at pH under 7.2 (I); LDH over 1,000 IU/L or glucose under 2.2 mmol/L (IIa)",
+  "caption": "Parapneumonic effusion: BTS 2023 pH bands with the evidence cut-offs, beside the AATS 2017 thresholds for pH, LDH and glucose. Chart drawn for these notes from the table in this section (BTS 2023; AATS 2017)."
+ },
+ {
+  "fig": "d44_chyle_output",
+  "slug": "k7",
+  "anchor": "Leak 1 L a day or more for 3 to 5 days despite enteral rest",
+  "caption": "Chyle leak: daily output at which each source says to operate, set against normal duct flow. Chart drawn for these notes from the table in this section (TSRA ch. 25; Thoracic 10 and 11; Jeon 2021; FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d44_chyle_rates",
+  "slug": "k7",
+  "anchor": "50 to 70% success (TSRA); 83% after lung surgery",
+  "caption": "Chylothorax incidence after oesophagectomy and lung surgery by source, and success of embolisation against ligation. Chart drawn for these notes from the table in this section (TSRA ch. 25 and 31; Jeon 2021; FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d44_rapid",
+  "slug": "k7",
+  "anchor": "RAPID is prognostic, not an indication for surgery",
+  "caption": "RAPID score grid and approximate deaths per 1000 at 3 and 12 months by risk band. Chart drawn for these notes from the tables in this section (BTS 2023 table 18 and figure, approximate)."
+ },
+ {
+  "fig": "d44_empyema_regimen",
+  "slug": "k7",
+  "anchor": "tPA 10 mg twice daily + DNase 5 mg twice daily for 3 days",
+  "caption": "Pleural infection: small-bore drain, 48-hour review and the three-day tPA plus DNase regimen, with the alternatives and when to call a surgeon. Schematic drawn for these notes from the table in this section (BTS 2023; MIST-2)."
+ },
+ {
+  "fig": "d44_mpe_pathway",
+  "slug": "k7",
+  "anchor": "Over 25% of lung not apposed to chest wall on CXR",
+  "caption": "Malignant pleural effusion: the choice between indwelling pleural catheter and talc by lung expandability. Schematic drawn for these notes from the table in this section (BTS 2023)."
+ },
+ {
+  "fig": "d44_mpe_numbers",
+  "slug": "k7",
+  "anchor": "Pleurodesis 431 vs 190 per 1000 vs symptom-guided",
+  "caption": "Malignant pleural effusion in numbers: re-intervention per 1000 with IPC, talc, poudrage and slurry, pleurodesis with daily IPC drainage, and causes. Chart drawn for these notes from the table in this section (BTS 2023; TSRA ch. 24)."
+ },
+ {
+  "fig": "d44_drain_sizes",
+  "slug": "k7",
+  "anchor": "Single drain, 19 to 24F; early move to water seal",
+  "caption": "Chest drain size on a French-gauge scale by setting, and the removal thresholds. Chart drawn for these notes from the table in this section (BTS 2023; STS 2024; Thoracic 10; the haemothorax size is from the FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d44_thoracotomy_triggers",
+  "slug": "k7",
+  "anchor": "More than 250 mL an hour for 2 to 4 hours (ch. 115)",
+  "caption": "Haemothorax: thoracotomy triggers at insertion, ongoing and at 24 hours, as each source in the notes gives them. Chart drawn for these notes from the table in this section (TSRA ch. 114 and 115; Thoracic 10; FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d44_retained_timeline",
+  "slug": "k7",
+  "anchor": "VATS within 72 hours (level II); empyema follows in up to 25%",
+  "caption": "Retained haemothorax and traumatic air leak: timing of VATS and thrombolysis by source on a 14-day line. Timeline drawn for these notes from the table in this section (TSRA ch. 115; Thoracic summary; FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d44_flail_segment",
+  "slug": "k7",
+  "anchor": "3 or more adjacent ribs each broken in 2 or more places; paradox",
+  "caption": "Flail chest: the definition drawn, with mortality, associated injury and fixation timing. Arrangement schematic drawn for these notes from the table in this section (TSRA ch. 115; EAST 2012)."
+ },
+ {
+  "fig": "d44_east2017",
+  "slug": "k7",
+  "anchor": "Mortality OR 0.30; pneumonia OR 0.24; tracheostomy OR 0.24",
+  "caption": "EAST 2017 pooled effect of rib fixation in flail chest: odds ratios and days saved. Chart drawn for these notes from the table in this section (EAST 2017)."
+ },
+ {
+  "fig": "d44_la_sites",
+  "slug": "k7",
+  "anchor": "Peak plasma level by site: intrapleural > intercostal",
+  "caption": "Local anaesthetic: order of peak plasma level by injection site, and where the BJA Education 2020 and CMAJ 2022 dose tables differ. Chart drawn for these notes from the table and notes in this section; bar heights show order only."
+ },
+ {
+  "fig": "d44_goj_2cm",
+  "slug": "k8",
+  "anchor": "2 cm or less (old Siewert I and II): staged and treated as oesophageal",
+  "caption": "Junctional tumours in AJCC 8: the 2 cm rule that sends a tumour to oesophageal or gastric staging, with the N categories. Arrangement schematic drawn for these notes from the table in this section (TSRA ch. 31)."
+ },
+ {
+  "fig": "d44_oes_cstage",
+  "slug": "k8",
+  "anchor": "T1-4a N2; T4b N0-2; any T N3",
+  "caption": "Clinical stage groups for squamous cell carcinoma and adenocarcinoma as T by N grids. Grid drawn for these notes from the stage table in this section (AJCC 8 via TSRA ch. 31)."
+ },
+ {
+  "fig": "d44_oes_ypstage",
+  "slug": "k8",
+  "anchor": "5-year OS by stage: I 70 to 80%; II 45%; III 20%; IV under 5%",
+  "caption": "ypTNM stage groups as a T by N grid, with 5-year overall survival by stage. Drawn for these notes from the ypTNM table and survival line in this section (AJCC 8 via TSRA ch. 31)."
+ },
+ {
+  "fig": "d44_ng83_staging",
+  "slug": "k8",
+  "anchor": "Other staging figures: EUS FNA of nodes over 1 cm short axis",
+  "caption": "NICE NG83 staging tests by strength of recommendation, with three other staging figures from the notes. Drawn for these notes from the table in this section (NICE NG83; TSRA ch. 31; one FRCS Atlas draft figure, not checked)."
+ },
+ {
+  "fig": "d44_cross_flot",
+  "slug": "k8",
+  "anchor": "pCR 16.8% vs 10.0%; 90-day mortality 3.1% vs 5.6%",
+  "caption": "CROSS and FLOT schedules side by side (not to scale), with the ESOPEC secondary results. Drawn for these notes from the table in this section (ESOPEC, Hoeppner NEJM 2025; NICE NG83 surveillance 2025)."
+ },
+ {
+  "fig": "d44_oes_complications",
+  "slug": "k8",
+  "anchor": "Intrathoracic 11% ± 6% vs cervical 19% ± 15%",
+  "caption": "Complication rates after oesophagectomy. Chart drawn for these notes from the complication table in this section (TSRA ch. 31; Thoracic 10)."
+ },
+ {
+  "fig": "d44_perf_numbers",
+  "slug": "k8",
+  "anchor": "14% if treated within 24 h; 27% after",
+  "caption": "Oesophageal perforation: mortality by delay, what the swallow misses against CT, and the key intervals. Chart drawn for these notes from the table in this section (TSRA ch. 36 and 37; Thoracic 10)."
+ },
+ {
+  "fig": "d44_manometry",
+  "slug": "k8",
+  "anchor": "Simultaneous contractions over 30 mmHg in 20% or more of swallows",
+  "caption": "Manometry pressure thresholds on one mmHg scale, with the pH-study and DCI figures. Chart drawn for these notes from the threshold table in this section (TSRA ch. 34 and 35; Thoracic 10)."
+ },
+ {
+  "fig": "d44_achalasia_results",
+  "slug": "k8",
+  "anchor": "Tunnel from 10 cm above GOJ, myotomy to 2 cm onto stomach",
+  "caption": "Achalasia: symptom relief after dilation, Heller myotomy and POEM, and the cost of each. Chart drawn for these notes from the table in this section (TSRA ch. 35)."
+ },
+ {
+  "fig": "d44_ant_mass_mix",
+  "slug": "k8",
+  "anchor": "Anterior mass mix: thymic epithelial tumour 35%",
+  "caption": "Anterior mediastinal mass: the case mix in TSRA and ESMO 2015, with the tumour-marker rules. Chart drawn for these notes from the tables in this section (TSRA ch. 43; ESMO 2015)."
+ },
+ {
+  "fig": "d44_ant_mass_workup",
+  "slug": "k8",
+  "anchor": "Contrast portal venous or delayed phase (65 s delay)",
+  "caption": "Work-up of an anterior mediastinal mass: bloods, CT phase and the four branches. Schematic drawn for these notes from the table in this section (BTOG 2024; ESMO 2015); the low-grade thymoma branch is marked label check pending in the notes."
+ },
+ {
+  "fig": "d44_masaoka",
+  "slug": "k8",
+  "anchor": "ESMO 2015 keeps Masaoka-Koga as routine",
+  "caption": "Masaoka-Koga stages with survival in ESMO 2015 and TSRA, and 10-year recurrence for thymoma against thymic carcinoma. Chart drawn for these notes from the tables in this section (ESMO 2015; TSRA ch. 43)."
+ },
+ {
+  "fig": "d44_thymic_tnm",
+  "slug": "k8",
+  "anchor": "This is the 8th-edition TNM printed in ESMO 2015",
+  "caption": "IASLC/ITMIG TNM categories for thymic tumours and the stage groups with their Masaoka-Koga equivalents. Drawn for these notes from the tables in this section (ESMO 2015 Table 4)."
+ },
+ {
+  "fig": "d44_mgtx",
+  "slug": "k8",
+  "anchor": "Minimal manifestation status 88% vs 58%",
+  "caption": "MGTX: who was enrolled, prednisone dose at 3 years and minimal manifestation status at 5 years, with who is offered thymectomy. Chart drawn for these notes from the table in this section (NEJM 2016; Lancet Neurol 2019; consensus 2020); arm names from Thoracic 5."
+ },
+ {
+  "fig": "d44_trachea_limits",
+  "slug": "k8",
+  "anchor": "Mortality 1.2%; anastomotic complication 9%",
+  "caption": "Tracheal resection: length limits on a centimetre scale, lumen sizes to the same scale, and the MGH series results. Drawn for these notes from the table in this section (TSRA ch. 40 and 41; Tapias and Mathisen 2018; Wright 2004)."
+ }
+]

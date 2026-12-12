@@ -1,0 +1,140 @@
+[
+ {
+  "fig": "d48_ie_iscvid_vs_esc",
+  "slug": "k15",
+  "anchor": "Performance: similar sensitivity, higher specificity than ESC 2023",
+  "caption": "Duke-ISCVID 2023 against the 2023 ESC modified criteria, row by row, with sensitivity and specificity in enterococcal bacteraemia (79% v 74%; 55% v 69%). Chart drawn for these notes from the two tables in this section (Cardiac 8; ESC 2023; AHA 2026). Blank ESC cells mean the sheet gives no ESC line."
+ },
+ {
+  "fig": "d48_ie_echo_sequence",
+  "slug": "k15",
+  "anchor": "TTE sensitivity 28%, specificity 98%; 2D TOE 87% and 95%",
+  "caption": "Echo sequence in suspected endocarditis with class of recommendation (TTE, TOE, repeat at 5 to 7 days, TOE before oral switch, intra-operative), and abscess detection by TTE against 2D TOE. Drawn for these notes from the table in this section (Cardiac 8; ESC 2023; AHA 2026; Baltodano-Arellano 2024)."
+ },
+ {
+  "fig": "d48_ie_atlas_corrections",
+  "slug": "k15",
+  "anchor": "Surgery survival advantage up to 20% in first year",
+  "caption": "Three points where the FRCS Atlas draft differs from ESC 2023 (fungi, cultures positive over 1 week, PET in PVE), with the survival, mortality and septic shock figures and the two definitions. Chart drawn for these notes from this page (Cardiac 8; ESC 2023)."
+ },
+ {
+  "fig": "d48_ie_veg_ruler",
+  "slug": "k15",
+  "anchor": "Vegetation size = maximal length; measure on multiplanar reconstruction",
+  "caption": "Every vegetation size threshold on one ruler, 10 to 30 mm, each labelled with its source (ESC 2023, AHA 2022 and 2026, ESC 2015, Baltodano-Arellano 2024). Chart drawn for these notes from the table in this section (Cardiac 8); ruler schematic."
+ },
+ {
+  "fig": "d48_ie_embolic_risk",
+  "slug": "k15",
+  "anchor": "EASE (NEJM 2012, n=76): surgery within 48 h",
+  "caption": "Embolic risk in numbers and the EASE result: death or embolism at 6 weeks 3% with surgery within 48 h against 23% with conventional care. Chart drawn for these notes from this section and the EASE entry in Cardiac 8 (ESC 2023; NEJM 2012)."
+ },
+ {
+  "fig": "d48_ie_timing_guidelines",
+  "slug": "k15",
+  "anchor": "Bacteraemia or fever beyond 5 to 7 days: I B",
+  "caption": "Timing words in ESC 2023, AHA 2026 and AATS 2016 side by side, and how many days of persistent bacteraemia each source requires. Chart drawn for these notes from this section and the timing line of the section above (Cardiac 8)."
+ },
+ {
+  "fig": "d48_ie_stroke_timing",
+  "slug": "k15",
+  "anchor": "AATS 2016: ≥3 weeks after intracranial haemorrhage (IIa); course notes",
+  "caption": "Valve surgery after a neurological event: ESC 2023 against AHA 2026 by situation, coloured by operate, delay or case by case. Chart drawn for these notes from the table in this section (Cardiac 8); n/a as printed in the table."
+ },
+ {
+  "fig": "d48_ie_complication_rates",
+  "slug": "k15",
+  "anchor": "Complex reconstruction; pooled perioperative survival 84%",
+  "caption": "How often the complications occur: splenic infarct and abscess, spondylodiscitis, acute renal failure, dialysis, and pacemaker after surgery, with the management lines. Chart drawn for these notes from the table in this section (Cardiac 8; ESC 2023)."
+ },
+ {
+  "fig": "d48_ie_pve_tavi",
+  "slug": "k15",
+  "anchor": "Severe regurgitation when >40% of annulus",
+  "caption": "Prosthetic, TAVI and transcatheter pulmonary valve endocarditis at a glance: share of all endocarditis, test sensitivity, mortality, surgery rates and incidence. Chart drawn for these notes from the table in this section (Cardiac 8; ESC 2023; AHA 2026)."
+ },
+ {
+  "fig": "d48_ie_pve_clock",
+  "slug": "k15",
+  "anchor": "Early PVE <12 months; late ≥12 months (empirical antibiotic tables)",
+  "caption": "The two meanings of early PVE: within 6 months for the surgical recommendation, under 12 months for empirical antibiotics. Drawn for these notes from this section (Cardiac 8; ESC 2023); time axis is an arrangement schematic."
+ },
+ {
+  "fig": "d48_cied_implant",
+  "slug": "k15",
+  "anchor": "WRAP-IT; IIb B at reimplantation in high risk",
+  "caption": "Device implant prophylaxis, the antibiotic envelope, and when a new system can be implanted after extraction. Chart drawn for these notes from the table in this section (Cardiac 8; ESC 2023)."
+ },
+ {
+  "fig": "d48_ie_right_sided",
+  "slug": "k15",
+  "anchor": "Team decision with an addiction treatment plan",
+  "caption": "Right-sided endocarditis: ESC 2023 surgical indications by class, the AHA 2026 list, the two positions on valvectomy, and technique. Chart drawn for these notes from the table in this section (Cardiac 8; ESC 2023; AHA 2022; AHA 2026)."
+ },
+ {
+  "fig": "d48_ie_valve_culture",
+  "slug": "k15",
+  "anchor": "Does not change duration; finish 4 to 6 weeks counting pre-op days",
+  "caption": "Positive valve culture and the antibiotic clock: ESC 2023, the course notes, AHA 2026 and Sidik 2025 disagree. Drawn for these notes from the counting table in this section (Cardiac 8); bars are an arrangement schematic, not to scale."
+ },
+ {
+  "fig": "d48_ie_prophylaxis_who",
+  "slug": "k15",
+  "anchor": "Not warranted before dental, respiratory, GI or GU procedures",
+  "caption": "Who gets dental antibiotic prophylaxis by class of recommendation, and for which procedures (ESC against NICE CG64). Chart drawn for these notes from the table in this section (Cardiac 8; ESC 2023, adopted by SDCEP; NICE CG64)."
+ },
+ {
+  "fig": "d48_ie_prophylaxis_dose",
+  "slug": "k15",
+  "anchor": "Systematic decolonisation without screening not recommended (III C)",
+  "caption": "Single-dose prophylaxis regimen for adults and children, and the rules around valve surgery (dental sepsis, S. aureus screening, 24 to 48 h). Chart drawn for these notes from the regimen table and notes in this section (Cardiac 8; SDCEP; ESC 2023; EACTS 2024); time line is an arrangement schematic."
+ },
+ {
+  "fig": "d48_tamponade_echo",
+  "slug": "k17",
+  "anchor": "1 to 2% viral or idiopathic; about 20% non-idiopathic",
+  "caption": "Echo signs of tamponade with their sensitivity and specificity ranges, and the pulsus and flow-variation thresholds. Chart drawn for these notes from the table in this section (Cardiac 16; ESC 2025 Table 17; TSRA ch. 86)."
+ },
+ {
+  "fig": "d48_pericardiocentesis_sites",
+  "slug": "k17",
+  "anchor": "About 5 ml agitated saline, look for bubbles in the pericardium",
+  "caption": "Three pericardiocentesis entry sites on the front of the chest, the drainage rules and the complication rates. Drawn for these notes from the table in this section (Cardiac 16; ESC 2025; De Carlini 2017; Mayo Clin Proc 2002); arrangement schematic, not to scale."
+ },
+ {
+  "fig": "d48_window_time_recurrence",
+  "slug": "k17",
+  "anchor": "No randomised trial (Cardiac 16)",
+  "caption": "Pericardial window: theatre time (Muhammad 2011), quoted recurrence ranges, and which route suits which patient. Chart drawn for these notes from the table in this section (Cardiac 16; Langdon 2016; Muhammad 2011)."
+ },
+ {
+  "fig": "d48_constriction_mayo",
+  "slug": "k17",
+  "anchor": "Mayo criterion medial e′: ESC 2025 says over 8 cm/s",
+  "caption": "Mayo echo criteria for constriction: sensitivity and specificity with one or all criteria, the e′ cut-off conflict, and the effusive-constrictive and transient constriction rules. Chart drawn for these notes from the table in this section (Cardiac 16; ESC 2025); Atlas figures are marked unchecked."
+ },
+ {
+  "fig": "d48_pe_scores",
+  "slug": "k17",
+  "anchor": "Classed intermediate, not low",
+  "caption": "sPESI items and 30-day mortality, PESI class cut-offs, RV dysfunction thresholds and the definition of instability. Chart drawn for these notes from the definitions table in this section (Cardiac 16; ESC 2019)."
+ },
+ {
+  "fig": "d48_pe_lysis",
+  "slug": "k17",
+  "anchor": "ESC list still shows 2019 as current ESC acute PE guideline",
+  "caption": "Alteplase regimens, absolute contraindications, and ESC 2019 against the 2026 AHA/ACC categories for reperfusion. Chart drawn for these notes from this section (Cardiac 16; ESC 2019); the AHA/ACC lines are from a secondary summary only."
+ },
+ {
+  "fig": "d48_ph_grid",
+  "slug": "k17",
+  "anchor": "PAH drugs are not established for PVR 2 to 3 WU",
+  "caption": "Pulmonary hypertension types on a PAWP against PVR grid, the TR velocity probability bands, and the conflict with the older TSRA thresholds. Chart drawn for these notes from the table in this section (Cardiac 16, 17 and 19; ESC/ERS 2022)."
+ },
+ {
+  "fig": "d48_cteph_schemes",
+  "slug": "k17",
+  "anchor": "Say which scheme you are using.",
+  "caption": "UCSD level, UCSD (Jamieson) surgical type and TSRA type side by side, UCSD distal against proximal results, and the ESC/ERS endarterectomy figures. Chart drawn for these notes from the table in this section (Cardiac 16; UCSD 2023; Fernandes 2023; TSRA ch. 82; ESC/ERS 2022)."
+ }
+]
