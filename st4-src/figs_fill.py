@@ -10767,7 +10767,7 @@ ASE/SCA 2013 (Hahn) and the screen positions already in Cardiac 9; layout detail
 from math import cos, sin, radians, sqrt
 
 
-_f90_HALF = 45          # half-angle of the sector
+_f90_HALF = 42          # half-angle of the sector
 _f90_R = 186            # sector radius for the two-up panels
 
 
@@ -10859,7 +10859,6 @@ def _f90_mecomm(cx, t):
     b += _f90_e(cx - 30, t + 150, 9, 14, 'f-b1') + _f90_e(cx + 30, t + 150, 9, 14, 'f-b1')
     b += _f90_lab(cx, t + 55, 'LA') + _f90_lab(cx, t + 140, 'LV')
     b += T(cx - 42, t + 112, 'P3', 'f-n') + T(cx, t + 118, 'A2', 'f-n') + T(cx + 42, t + 112, 'P1', 'f-n')
-    b += T(cx, t + 178, 'papillary muscles', 'f-s')
     return b
 
 
@@ -10950,25 +10949,28 @@ def _f90_tgbasal(cx, t):
     b += _f90_p(f'M{cx} {cy - 40} Q{cx - 36} {cy} {cx} {cy + 40}', 'f-l', 3.2)           # anterior leaflet edge
     b += _f90_p(f'M{cx} {cy - 40} Q{cx + 22} {cy} {cx} {cy + 40}', 'f-l', 3.2)           # posterior leaflet edge
     b += T(cx - 30, cy + 5, 'AML', 'f-n') + T(cx + 32, cy + 5, 'PML', 'f-n')
-    b += T(cx, cy - 66 - 6, 'posteromedial commissure', 'f-s') + T(cx, cy + 82, 'anterolateral commissure', 'f-s')
+    b += T(cx, cy - 44, 'PM', 'f-s') + T(cx, cy + 56, 'AL', 'f-s')
     return b
 
 
 def _f90_tgmid(cx, t, label=True):
-    cy = t + 116
-    b = _f90_p(f'M{cx - 48} {cy - 44} C{cx - 120} {cy - 40} {cx - 120} {cy + 44} {cx - 48} {cy + 46} '
-           f'C{cx - 80} {cy + 20} {cx - 80} {cy - 20} {cx - 48} {cy - 44} Z', 'f-lumen')   # RV crescent
-    segs = [(-30, 30, 'f-warn', 'Inf'), (30, 90, 'f-ok', 'InfLat'), (90, 150, 'f-ok', 'AntLat'),
-            (150, 210, 'f-b1', 'Ant'), (210, 270, 'f-b1', 'AntSep'), (270, 330, 'f-warn', 'InfSep')]
+    cy = t + 112
+    b = _f90_p(f'M{cx - 50} {cy - 46} C{cx - 124} {cy - 42} {cx - 124} {cy + 46} {cx - 50} {cy + 48} '
+           f'C{cx - 84} {cy + 20} {cx - 84} {cy - 20} {cx - 50} {cy - 46} Z', 'f-lumen')   # RV crescent
+    segs = [(-30, 30, 'f-warn', 'I'), (30, 90, 'f-ok', 'IL'), (90, 150, 'f-ok', 'AL'),
+            (150, 210, 'f-b1', 'A'), (210, 270, 'f-b1', 'AS'), (270, 330, 'f-warn', 'IS')]
     for a1, a2, cls, nm in segs:
-        b += _f90_arcband(cx, cy, 42, 62, a1, a2, cls)
-    b += _f90_c(cx, cy, 42, 'f-lumen')
-    b += _f90_e(cx + 8, cy - 28, 8, 11, 'f-b1') + _f90_e(cx + 24, cy + 26, 9, 11, 'f-b1', -30)
+        b += _f90_arcband(cx, cy, 36, 66, a1, a2, cls)
+    b += _f90_c(cx, cy, 36, 'f-lumen')
+    x, y = _f90_pt(cx, cy, 22, 15)
+    b += _f90_e(x, y, 7, 8, 'f-b1')
+    x, y = _f90_pt(cx, cy, 22, 135)
+    b += _f90_e(x, y, 7, 8, 'f-b1')
     if label:
         for a1, a2, cls, nm in segs:
-            x, y = _f90_pt(cx, cy, 52, (a1 + a2) / 2)
-            b += T(round(x, 1), round(y + 4, 1), nm, 'f-s')
-        b += _f90_lab(cx - 90, cy + 5, 'RV') + _f90_lab(cx - 6, cy + 6, 'LV')
+            x, y = _f90_pt(cx, cy, 51, (a1 + a2) / 2)
+            b += T(round(x, 1), round(y + 5, 1), nm, 'f-n')
+        b += _f90_lab(cx - 94, cy + 5, 'RV') + _f90_lab(cx - 8, cy + 5, 'LV')
     return b
 
 
@@ -11006,7 +11008,7 @@ def _f90_two_up(fid, title, views, foot=None):
         top = ty + 30
         cid = f'{fid}-{i}'
         b += _f90_sector(cid, cx, top) + _f90_clip(cid, fn(cx, top)) + _f90_outline(cx, top)
-        b += _f90_notes(cx - 168, top + 156, nts)
+        b += _f90_notes(cx - 168, top + _f90_R + 22, nts)
     nrows = (len(views) + 1) // 2
     y = y0 + nrows * 330
     if foot:
@@ -11104,7 +11106,7 @@ def f90_tg():
 
 def f90_scallop_planes():
     b = T(12, 20, 'Which scallops each mid-oesophageal plane cuts (valve seen from the atrium, surgeon’s orientation)', 'f-h', 'start')
-    cx, cy = 210, 210
+    cx, cy = 222, 214
     # anterior leaflet (upper) and posterior leaflet (lower) as two curved bands
     b += _f90_p(f'M{cx - 150} {cy} C{cx - 120} {cy - 120} {cx + 120} {cy - 120} {cx + 150} {cy} '
             f'C{cx + 90} {cy - 28} {cx - 90} {cy - 28} {cx - 150} {cy} Z', 'f-b1')
@@ -11117,17 +11119,17 @@ def f90_scallop_planes():
     for nm, x, y in (('A1', -96, -48), ('A2', 0, -60), ('A3', 96, -48), ('P1', -104, 42), ('P2', 0, 56), ('P3', 104, 42)):
         b += T(cx + x, cy + y, nm, 'f-n')
     b += T(cx, cy - 116, 'Aortic valve (12 o’clock)', 'f-s') + T(cx - 160, cy - 60, ['Appendage', 'side'], 'f-s', 'end')
-    b += T(cx - 156, cy + 24, 'AL comm', 'f-s', 'end') + T(cx + 156, cy + 24, 'PM comm', 'f-s', 'start')
+    b += T(cx - 150, cy + 26, 'AL comm', 'f-s', 'end') + T(cx + 150, cy + 26, 'PM comm', 'f-s', 'start')
     # planes
-    planes = [((cx + 10, cy - 110), (cx - 6, cy + 100), 'LAX', 'f-cut'),
-              ((cx - 168, cy + 2), (cx + 168, cy + 6), 'Comm', 'f-cut'),
+    planes = [((cx + 18, cy - 110), (cx + 4, cy + 100), 'LAX', 'f-cut'),
+              ((cx - 166, cy + 2), (cx + 166, cy - 6), 'Comm', 'f-cut'),
               ((cx + 90, cy - 96), (cx - 78, cy + 92), '4C', 'f-dash'),
               ((cx - 146, cy - 64), (cx + 126, cy + 66), '2C', 'f-dash')]
     for (x1, y1), (x2, y2), nm, cls in planes:
         b += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="{cls}"/>'
-        b += T(x2 + (8 if x2 >= x1 else -8), y2 + 14, nm, 'f-h', 'start' if x2 >= x1 else 'end')
+        b += T(x2 + (8 if x2 >= x1 else -8), y2 + (14 if nm != 'Comm' else -8), nm, 'f-h', 'start' if x2 >= x1 else 'end')
     # table on the right
-    x = 410
+    x = 414
     rows = [('Four-chamber 10–20°', 'A3–A2 and P2–P1'),
             ('Five-chamber (withdraw)', 'A2–A1 and P1–P2'),
             ('Commissural 50–70°', 'P3, A2, P1 (left to right on screen)'),
@@ -11136,9 +11138,9 @@ def f90_scallop_planes():
     b += T(x, 50, 'Plane and scallops cut (ASE/SCA 2013)', 'f-h', 'start')
     for i, (a, s) in enumerate(rows):
         y = 64 + i * 44
-        b += box(x, y, 300, 38, '', 'b0')
+        b += box(x, y, 296, 38, '', 'b0')
         b += T(x + 10, y + 16, a, 'f-n', 'start') + T(x + 10, y + 32, s, 'f-s', 'start')
-    b += box(x, 290, 300, 92, ['Commissural view turned left: whole posterior', 'leaflet (P3–P2–P1); turned right: whole anterior', 'leaflet (A3–A2–A1). The screen shows P3 on the', 'left, the reverse of this surgeon’s orientation'], 'warn', 'f-s')
+    b += box(x, 290, 296, 92, ['Commissural view turned left: whole posterior', 'leaflet (P3–P2–P1); turned right: whole anterior', 'leaflet (A3–A2–A1). The screen shows P3 on the', 'left, the reverse of this surgeon’s orientation'], 'warn', 'f-s')
     b += T(12, 400, ['Planes drawn approximately; the cut depends on depth and flexion, so say which way the probe moved.',
                      'Arrangement schematic drawn for these notes; scallop lists from ASE/SCA 2013 (Hahn).'], 'f-s', 'start')
     return svg(432, b)
@@ -11148,44 +11150,40 @@ def f90_scallop_planes():
 
 def f90_segments():
     b = T(12, 20, 'The 17-segment model and the coronary territories on the transgastric short axis', 'f-h', 'start')
-    cx, cy = 180, 210
-    # bull's eye: base outer ring, mid ring, apical ring, cap. Angles clockwise from top; anterior at top here
-    names_b = ['Anterior', 'Anterolateral', 'Inferolateral', 'Inferior', 'Inferoseptal', 'Anteroseptal']
-    terr6 = ['f-b1', 'f-ok', 'f-ok', 'f-warn', 'f-warn', 'f-b1']
-    for i in range(6):
+    cx, cy = 190, 210
+    # bull's eye: basal outer ring, mid ring, apical ring, cap. Anterior at top, septum on the left.
+    order = [('Ant', 'f-b1'), ('AntLat', 'f-ok'), ('InfLat', 'f-ok'), ('Inf', 'f-warn'), ('InfSep', 'f-warn'), ('AntSep', 'f-b1')]
+    for i, (nm, cls) in enumerate(order):
         a1, a2 = -30 + i * 60, 30 + i * 60
-        b += _f90_arcband(cx, cy, 104, 150, a1, a2, terr6[i]) + _f90_arcband(cx, cy, 60, 104, a1, a2, terr6[i])
-    terr4 = ['f-b1', 'f-ok', 'f-warn', 'f-b1']
-    for i in range(4):
-        a1, a2 = -45 + i * 90, 45 + i * 90
-        b += _f90_arcband(cx, cy, 24, 60, a1, a2, terr4[i])
-    b += _f90_c(cx, cy, 24, 'f-b1')
-    for i in range(6):
+        b += _f90_arcband(cx, cy, 104, 150, a1, a2, cls) + _f90_arcband(cx, cy, 60, 104, a1, a2, cls)
         x, y = _f90_pt(cx, cy, 127, i * 60)
-        b += T(round(x, 1), round(y + 5, 1), str(i + 1), 'f-n')
+        b += T(round(x, 1), round(y + 5, 1), nm, 'f-n')
         x, y = _f90_pt(cx, cy, 82, i * 60)
-        b += T(round(x, 1), round(y + 5, 1), str(i + 7), 'f-n')
-    for i in range(4):
+        b += T(round(x, 1), round(y + 5, 1), nm, 'f-s')
+    ap = [('Ant', 'f-b1'), ('Lat', 'f-b1'), ('Inf', 'f-b1'), ('Sep', 'f-b1')]
+    for i, (nm, cls) in enumerate(ap):
+        a1, a2 = -45 + i * 90, 45 + i * 90
+        b += _f90_arcband(cx, cy, 24, 60, a1, a2, cls)
         x, y = _f90_pt(cx, cy, 42, i * 90)
-        b += T(round(x, 1), round(y + 5, 1), str(i + 13), 'f-n')
-    b += T(cx, cy + 5, '17', 'f-n')
+        b += T(round(x, 1), round(y + 5, 1), nm, 'f-s')
+    b += _f90_c(cx, cy, 24, 'f-b1') + T(cx, cy + 5, 'Cap', 'f-s')
     b += T(cx, cy - 158, 'Anterior', 'f-s') + T(cx, cy + 168, 'Inferior', 'f-s')
-    b += T(cx - 156, cy - 70, 'Septum', 'f-s', 'end') + T(cx + 156, cy - 70, 'Lateral', 'f-s', 'start')
-    b += T(cx, 396, ['Basal 1–6, mid 7–12, apical 13–16, cap 17.', 'Bull’s eye drawn with anterior at the top.'], 'f-s')
+    b += T(cx - 154, cy - 112, 'Septum', 'f-s', 'end') + T(cx + 154, cy - 112, 'Lateral', 'f-s', 'start')
+    b += T(cx, 396, ['Outer ring basal, middle ring mid, inner ring apical, centre cap.', 'Apical lateral: LAD or circumflex (Reeves 2013).'], 'f-s')
     # right: TG mid SAX as seen, inferior at top
     x0 = 380
     b += T(x0 + 160, 52, 'As seen on TG mid-papillary short axis', 'f-h')
     b += T(x0 + 160, 68, 'inferior at the top (near the probe)', 'f-s')
     cid = 'f90seg-0'
-    b += _f90_sector(cid, x0 + 160, 78, 170, 45) + _f90_clip(cid, _f90_tgmid(x0 + 160, 72)) + _f90_outline(x0 + 160, 78, 170, 45)
-    keys = [('f-b1', 'LAD: anterior, anteroseptal; apex and cap'), ('f-ok', 'Circumflex: anterolateral (or LAD),'),
+    b += _f90_sector(cid, x0 + 160, 78, 186, 42) + _f90_clip(cid, _f90_tgmid(x0 + 160, 76)) + _f90_outline(x0 + 160, 78, 186, 42)
+    keys = [('f-b1', 'LAD: anterior, anteroseptal; apex, cap'), ('f-ok', 'Circumflex: anterolateral (or LAD),'),
             ('f-ok', '   inferolateral (or RCA)'), ('f-warn', 'RCA: inferior; inferoseptal (or LAD)')]
     for i, (cls, s) in enumerate(keys):
-        y = 278 + i * 22
+        y = 290 + i * 20
         if not s.startswith('   '):
             b += f'<rect x="{x0 + 6}" y="{y - 12}" width="16" height="14" rx="3" class="{cls}"/>'
         b += T(x0 + 30, y, s.strip(), 'f-s', 'start')
-    b += T(x0 + 6, 372, ['Wall motion scoring uses 16 segments (no cap);', 'the cap is added for perfusion (Lang 2015).'], 'f-s', 'start')
+    b += T(x0 + 6, 384, ['Wall motion scoring uses 16 segments (no cap);', 'the cap is added for perfusion (Lang 2015).'], 'f-s', 'start')
     return svg(420, b)
 
 
@@ -11199,8 +11197,8 @@ def _f90_desc_sax(cx, t):
 
 
 def _f90_desc_lax(cx, t):
-    return (_f90_p(f'M{cx - 120} {t + 40} L{cx + 120} {t + 40} L{cx + 120} {t + 88} L{cx - 120} {t + 88} Z', 'f-lumen')
-            + _f90_lab(cx, t + 70, 'Descending aorta') + T(cx, t + 120, 'two parallel walls', 'f-s'))
+    return (_f90_p(f'M{cx - 140} {t + 62} L{cx + 140} {t + 62} L{cx + 140} {t + 112} L{cx - 140} {t + 112} Z', 'f-lumen')
+            + _f90_lab(cx, t + 92, 'Descending aorta') + T(cx, t + 140, 'two parallel walls', 'f-s'))
 
 
 def _f90_arch_sax(cx, t):
@@ -11303,7 +11301,7 @@ def f90_devices():
         top = ty + 30
         cid = f'f90dev-{i}'
         b += _f90_sector(cid, cx, top) + _f90_clip(cid, fn(cx, top)) + _f90_outline(cx, top)
-        b += _f90_notes(cx - 168, top + 156, nts)
+        b += _f90_notes(cx - 168, top + _f90_R + 22, nts)
     # balloon pump: arrangement of the aorta, not a TOE view
     x0, y0 = 540, 370
     b += _f90_panel_head(x0, y0 + 4, 'Intra-aortic balloon pump', 'descending aorta, then up to the arch')
@@ -11333,7 +11331,7 @@ def f90_checklist():
             '3  The repair or valve: residual leak, gradient, SAM',
             '4  Prosthesis: leaflets move, washing jets v PVL',
             '5  Aorta at the cannulation site: new flap',
-            '6  Recheck after protamine and after chest closure']
+            '6  Look again later: grafts can kink at chest closure']
     b += box(10, 34, 345, 34, 'Before bypass: confirm, and look for surprises', 'b1', 'f-h')
     b += box(365, 34, 345, 34, 'After bypass: judge the result, then complications', 'warn', 'f-h')
     for i, s in enumerate(pre):
