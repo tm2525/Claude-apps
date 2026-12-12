@@ -10880,11 +10880,11 @@ def _f90_melax(cx, t):
     b += _f90_p(f'M{cx + 18} {t + 88} C{cx + 34} {t + 74} {cx + 60} {t + 76} {cx + 70} {t + 88} L{cx + 130} {t + 92} '
             f'L{cx + 130} {t + 128} L{cx + 70} {t + 128} C{cx + 60} {t + 140} {cx + 34} {t + 142} {cx + 18} {t + 128} Z', 'f-lumen')
     b += _f90_p(f'M{cx + 22} {t + 92} L{cx + 40} {t + 106} M{cx + 22} {t + 124} L{cx + 40} {t + 112}', 'f-l', 3)  # AV cusps
-    b += _f90_e(cx + 70, t + 166, 34, 12, 'f-lumen')                                                    # RVOT, far field
+    b += _f90_e(cx + 52, t + 164, 30, 11, 'f-lumen')                                                    # RVOT, far field
     b += _f90_p(f'M{cx - 34} {t + 74} L{cx - 18} {t + 96} M{cx + 14} {t + 76} L{cx - 6} {t + 98}', 'f-l', 3)   # MV
     b += _f90_lab(cx - 6, t + 55, 'LA') + _f90_lab(cx - 40, t + 150, 'LV') + _f90_lab(cx + 88, t + 114, 'Ao')
     b += T(cx - 34, t + 112, 'P2', 'f-n') + T(cx + 4, t + 114, 'A2', 'f-n')
-    b += T(cx + 70, t + 170, 'RVOT', 'f-s') + T(cx + 32, t + 152, 'RCC', 'f-s')
+    b += T(cx + 52, t + 168, 'RVOT', 'f-s') + T(cx + 24, t + 152, 'RCC', 'f-s')
     return b
 
 
@@ -10898,7 +10898,7 @@ def _f90_avsax(cx, t):
     b += _f90_p(f'M{cx - 34} {t + 64} L{cx - 26} {t + 92}', 'f-l', 2)                         # atrial septum
     b += _f90_lab(cx + 4, t + 44, 'LA') + _f90_lab(cx - 64, t + 110, 'RA')
     b += T(cx - 10, t + 102, 'N', 'f-n') + T(cx + 18, t + 102, 'L', 'f-n') + T(cx + 4, t + 128, '_f90_R', 'f-n')
-    b += T(cx + 66, t + 166, 'RVOT', 'f-s') + T(cx - 40, t + 70, 'IAS', 'f-s')
+    b += T(cx + 34, t + 164, 'RVOT', 'f-s') + T(cx - 40, t + 70, 'IAS', 'f-s')
     return b
 
 
@@ -10923,8 +10923,8 @@ def _f90_bicaval(cx, t):
     b += _f90_e(cx + 34, t + 156, 16, 9, 'f-lumen', 20)                                       # RA appendage
     b += _f90_p(f'M{cx - 44} {t + 86} C{cx - 14} {t + 80} {cx + 14} {t + 80} {cx + 44} {t + 86}', 'f-l', 2.2)  # septum
     b += _f90_p(f'M{cx - 52} {t + 140} L{cx - 38} {t + 152}', 'f-l', 2.5)                       # Eustachian valve
-    b += _f90_lab(cx, t + 56, 'LA') + _f90_lab(cx, t + 126, 'RA') + _f90_lab(cx + 100, t + 140, 'SVC') + _f90_lab(cx - 100, t + 144, 'IVC')
-    b += T(cx, t + 96, 'fossa ovalis', 'f-s') + T(cx + 36, t + 178, 'RAA', 'f-s')
+    b += _f90_lab(cx, t + 56, 'LA') + _f90_lab(cx, t + 134, 'RA') + _f90_lab(cx + 100, t + 140, 'SVC') + _f90_lab(cx - 100, t + 144, 'IVC')
+    b += T(cx, t + 112, 'septum, fossa', 'f-s') + T(cx + 36, t + 178, 'RAA', 'f-s')
     return b
 
 
@@ -10938,7 +10938,7 @@ def _f90_rvio(cx, t):
     b += _f90_p(f'M{cx - 78} {t + 116} L{cx - 64} {t + 132} M{cx - 34} {t + 112} L{cx - 46} {t + 132}', 'f-l', 3)  # TV
     b += _f90_p(f'M{cx + 80} {t + 114} L{cx + 92} {t + 126}', 'f-l', 3)                                           # PV
     b += _f90_lab(cx, t + 51, 'LA') + _f90_lab(cx - 54, t + 97, 'RA') + _f90_lab(cx + 4, t + 113, 'AV')
-    b += _f90_lab(cx - 60, t + 172, 'RV') + T(cx + 46, t + 186, 'RVOT', 'f-s', 'start')
+    b += _f90_lab(cx - 74, t + 150, 'RV') + T(cx + 46, t + 186, 'RVOT', 'f-s', 'start')
     b += T(cx - 56, t + 146, 'TV', 'f-s') + T(cx + 104, t + 108, 'PV', 'f-s', 'start')
     return b
 
@@ -10949,7 +10949,7 @@ def _f90_tgbasal(cx, t):
     b += _f90_p(f'M{cx} {cy - 40} Q{cx - 36} {cy} {cx} {cy + 40}', 'f-l', 3.2)           # anterior leaflet edge
     b += _f90_p(f'M{cx} {cy - 40} Q{cx + 22} {cy} {cx} {cy + 40}', 'f-l', 3.2)           # posterior leaflet edge
     b += T(cx - 30, cy + 5, 'AML', 'f-n') + T(cx + 32, cy + 5, 'PML', 'f-n')
-    b += T(cx, cy - 44, 'PM', 'f-s') + T(cx, cy + 56, 'AL', 'f-s')
+    b += T(cx + 12, cy - 30, 'PM', 'f-s', 'start') + T(cx + 12, cy + 40, 'AL', 'f-s', 'start')
     return b
 
 
@@ -10970,7 +10970,7 @@ def _f90_tgmid(cx, t, label=True):
         for a1, a2, cls, nm in segs:
             x, y = _f90_pt(cx, cy, 51, (a1 + a2) / 2)
             b += T(round(x, 1), round(y + 5, 1), nm, 'f-n')
-        b += _f90_lab(cx - 94, cy + 5, 'RV') + _f90_lab(cx - 8, cy + 5, 'LV')
+        b += _f90_lab(cx - 82, cy + 5, 'RV') + _f90_lab(cx - 8, cy + 5, 'LV')
     return b
 
 
@@ -10991,7 +10991,7 @@ def _f90_deeptg(cx, t):
     b += _f90_p(f'M{cx - 20} {t + 160} L{cx - 4} {t + 168} M{cx + 20} {t + 160} L{cx + 4} {t + 168}', 'f-l', 3)
     b += line(cx, t + 6, cx, t + 186, 'f-cut')
     b += _f90_lab(cx - 18, t + 96, 'LV') + T(cx + 32, t + 166, 'AV', 'f-n', 'start') + T(cx + 32, t + 140, 'LVOT', 'f-s', 'start')
-    b += T(cx + 48, t + 92, 'MV side', 'f-s', 'start') + T(cx - 30, t + 30, 'apex', 'f-s', 'end')
+    b += T(cx - 30, t + 30, 'apex', 'f-s', 'end')
     return b
 
 
@@ -11028,7 +11028,7 @@ def f90_probe_moves():
     b += _f90_p(f'M{ox + 210} 40 L{ox + 210} 300 C{ox + 210} 330 {ox + 190} 350 {ox + 150} 356', 'f-dash')
     b += _f90_e(ox + 120, 170, 62, 74, 'f-b1', -20) + T(ox + 112, 176, 'Heart', 'f-n')
     b += _f90_e(ox + 150, 82, 30, 16, 'f-lumen') + T(ox + 150, 86, 'Arch', 'f-s')
-    levels = [(70, 'UE', '20–25 cm'), (160, 'ME', '30–35 cm (4C)'), (300, 'TG', 'stomach'), (352, 'Deep TG', 'deeper, anteflexed')]
+    levels = [(70, 'UE', 'withdraw: arch'), (160, 'ME', '30–35 cm (4C)'), (300, 'TG', 'stomach'), (352, 'Deep TG', 'advance, anteflex')]
     for y, nm, d in levels:
         x = ox + 210 if y < 330 else ox + 150
         b += _f90_c(x, y, 6, 'f-warn')
@@ -11037,7 +11037,7 @@ def f90_probe_moves():
     # right: the movements
     x = 400
     rows = [('Advance / withdraw', 'Deeper or higher: changes level (UE, ME, TG)'),
-            ('Turn right / left', 'Clockwise faces the right heart; anticlockwise the left'),
+            ('Turn right / left', 'Right = clockwise: towards right-sided structures'),
             ('Anteflex / retroflex', 'Big wheel: tip forward or back'),
             ('Flex right / left', 'Small wheel: tip to the patient’s right or left'),
             ('Rotate forward / back', 'Button: imaging plane 0 to 180°')]
@@ -11118,7 +11118,7 @@ def f90_scallop_planes():
         b += _f90_p(f'M{cx + s * 46} {cy - 16} L{cx + s * 56} {cy - 82}', 'f-grid')
     for nm, x, y in (('A1', -96, -48), ('A2', 0, -60), ('A3', 96, -48), ('P1', -104, 42), ('P2', 0, 56), ('P3', 104, 42)):
         b += T(cx + x, cy + y, nm, 'f-n')
-    b += T(cx, cy - 116, 'Aortic valve (12 o’clock)', 'f-s') + T(cx - 160, cy - 60, ['Appendage', 'side'], 'f-s', 'end')
+    b += T(cx, cy - 116, 'Aortic valve (12 o’clock)', 'f-s') + T(14, cy - 104, ['Appendage', 'side'], 'f-s', 'start')
     b += T(cx - 150, cy + 26, 'AL comm', 'f-s', 'end') + T(cx + 150, cy + 26, 'PM comm', 'f-s', 'start')
     # planes
     planes = [((cx + 18, cy - 110), (cx + 4, cy + 100), 'LAX', 'f-cut'),
@@ -11127,7 +11127,10 @@ def f90_scallop_planes():
               ((cx - 146, cy - 64), (cx + 126, cy + 66), '2C', 'f-dash')]
     for (x1, y1), (x2, y2), nm, cls in planes:
         b += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="{cls}"/>'
-        b += T(x2 + (8 if x2 >= x1 else -8), y2 + (14 if nm != 'Comm' else -8), nm, 'f-h', 'start' if x2 >= x1 else 'end')
+        if nm == 'Comm':
+            b += T(x1 - 4, y1 - 8, nm, 'f-h', 'start')
+        else:
+            b += T(x2 + (8 if x2 >= x1 else -8), y2 + 14, nm, 'f-h', 'start' if x2 >= x1 else 'end')
     # table on the right
     x = 414
     rows = [('Four-chamber 10–20°', 'A3–A2 and P2–P1'),
@@ -11168,7 +11171,7 @@ def f90_segments():
         b += T(round(x, 1), round(y + 5, 1), nm, 'f-s')
     b += _f90_c(cx, cy, 24, 'f-b1') + T(cx, cy + 5, 'Cap', 'f-s')
     b += T(cx, cy - 158, 'Anterior', 'f-s') + T(cx, cy + 168, 'Inferior', 'f-s')
-    b += T(cx - 154, cy - 112, 'Septum', 'f-s', 'end') + T(cx + 154, cy - 112, 'Lateral', 'f-s', 'start')
+    b += T(14, cy - 150, 'Septum: left', 'f-s', 'start') + T(cx + 100, cy - 150, 'Lateral: right', 'f-s', 'start')
     b += T(cx, 396, ['Outer ring basal, middle ring mid, inner ring apical, centre cap.', 'Apical lateral: LAD or circumflex (Reeves 2013).'], 'f-s')
     # right: TG mid SAX as seen, inferior at top
     x0 = 380
@@ -11205,7 +11208,7 @@ def _f90_arch_sax(cx, t):
     return (_f90_c(cx, t + 60, 30, 'f-lumen') + _f90_p(f'M{cx + 22} {t + 40} L{cx + 70} {t + 18} L{cx + 76} {t + 32} L{cx + 30} {t + 52} Z', 'f-lumen')
             + _f90_lab(cx, t + 65, 'Arch') + _f90_e(cx, t + 140, 50, 22, 'f-lumen') + _f90_lab(cx, t + 145, 'PA')
             + _f90_p(f'M{cx + 44} {t + 128} L{cx + 54} {t + 150}', 'f-l', 3)
-            + T(cx + 80, t + 52, 'great vessel', 'f-s', 'start') + T(cx + 58, t + 170, 'pulmonary valve', 'f-s', 'start'))
+            + T(cx - 6, t + 178, 'pulmonary valve', 'f-s'))
 
 
 def _f90_asc_sax(cx, t):
@@ -11220,7 +11223,7 @@ def f90_aorta():
     views = [
         ('Descending aorta short axis', '0°, turn left', _f90_desc_sax,
          ['Aorta in the near field; intercostals on screen right', 'Answers: atheroma, flap, IABP tip, left effusion', '']),
-        ('Descending aorta long axis', '90–100°', _f90_desc_lax,
+        ('Descending aorta long axis', '90–110°', _f90_desc_lax,
          ['Locate a lesion by distance from the incisors or', 'from the left subclavian; diastolic flow reversal = AR', '']),
         ('Upper oesophageal arch short axis', '70–90°', _f90_arch_sax,
          ['Great-vessel origins at the top of the arch, usually', 'screen right; PA and pulmonary valve in the far field', '']),
@@ -11232,31 +11235,31 @@ def f90_aorta():
 
 
 def f90_blind_spot():
-    b = T(12, 20, 'The blind spot: air in the trachea and left main bronchus hides the distal ascending aorta and proximal arch', 'f-h', 'start')
+    b = T(12, 20, ['The blind spot: air in the trachea and left main bronchus hides', 'the distal ascending aorta and the proximal arch'], 'f-h', 'start')
     # side-on arrangement, anterior on the left
-    b += _f90_p('M120 360 L120 170 C120 100 180 70 250 70 C320 70 380 100 390 160 L390 360', 'f-vessel')
-    b += _f90_p('M120 230 L120 130 C120 100 140 84 170 76', 'f-cut', 6)
-    b += _f90_p('M250 44 L250 200 M250 200 L222 250 M250 200 L282 236', 'f-l', 22).replace('class="f-l"', 'class="f-b1"')
-    b += _f90_p('M250 44 L250 200 L222 250 M250 200 L282 236', 'f-grid')
-    b += f'<rect x="304" y="40" width="22" height="330" rx="10" class="f-b0"/>'
-    b += _f90_c(315, 160, 7, 'f-warn') + _f90_c(315, 290, 7, 'f-warn')
-    for (x2, y2), blocked in (((124, 150), True), ((124, 200), True), ((124, 290), False), ((124, 330), False)):
-        y1 = 160 if blocked else 290
-        if blocked:
-            b += line(308, y1, 262, y1 + (y2 - y1) * 46 / 184, 'f-dash')
-            b += T(270, y1 + (y2 - y1) * 46 / 184 - 6, '×', 'f-h')
-        else:
-            b += line(308, y1, x2 + 6, y2, 'f-dash')
-    b += T(250, 36, 'Trachea', 'f-s') + T(315, 386, 'Oesophagus', 'f-s')
-    b += T(100, 360, ['Ascending', 'aorta'], 'f-s', 'end') + T(410, 360, ['Descending', 'aorta'], 'f-s', 'start')
-    b += T(250, 92, 'Arch', 'f-s') + T(90, 160, ['Blind', 'segment'], 'f-h', 'end')
-    b += T(334, 164, 'probe high', 'f-s', 'start') + T(334, 294, 'probe mid', 'f-s', 'start')
+    b += _f90_p('M120 380 L120 190 C120 120 180 90 250 90 C320 90 380 120 390 180 L390 380', 'f-vessel')
+    b += _f90_p('M120 250 L120 150 C120 120 140 104 170 96', 'f-cut', 6)
+    b += '<rect x="240" y="56" width="22" height="160" rx="8" class="f-b1"/>'
+    b += '<rect x="218" y="206" width="16" height="56" rx="6" class="f-b1" transform="rotate(30 226 234)"/>'
+    b += '<rect x="268" y="206" width="16" height="56" rx="6" class="f-b1" transform="rotate(-30 276 234)"/>'
+    b += '<rect x="304" y="56" width="22" height="330" rx="10" class="f-b0"/>'
+    b += _f90_c(315, 170, 7, 'f-warn') + _f90_c(315, 320, 7, 'f-warn')
+    for y2 in (160, 220):
+        yt = 170 + (y2 - 170) * 44 / 190
+        b += line(308, 170, 263, round(yt, 1), 'f-dash') + T(250, round(yt + 5, 1), '\u00d7', 'f-h')
+    for y2 in (300, 350):
+        b += line(308, 320, 132, y2, 'f-dash')
+    b += T(251, 50, 'Trachea', 'f-s') + T(315, 404, 'Oesophagus', 'f-s')
+    b += T(100, 380, ['Ascending', 'aorta'], 'f-s', 'end') + T(410, 380, ['Descending', 'aorta'], 'f-s', 'start')
+    b += T(170, 78, 'Arch', 'f-s') + T(102, 190, ['Blind', 'segment'], 'f-h', 'end')
+    b += T(332, 174, 'probe high', 'f-s', 'start') + T(332, 324, 'probe mid', 'f-s', 'start')
+    b += T(280, 278, 'bronchi', 'f-s', 'start')
     x = 470
-    b += box(x, 50, 240, 92, ['What it hides', 'The usual site for aortic', 'cannulation and the', 'cross-clamp'], 'warn', 'f-s')
-    b += box(x, 152, 240, 92, ['What to do', 'Epiaortic scan on the', 'aorta before cannulating', 'when atheroma is suspected'], 'ok', 'f-s')
-    b += box(x, 254, 240, 92, ['Same blind spot for', 'flap and haematoma: a', 'normal TOE does not clear', 'this segment'], 'b1', 'f-s')
-    b += T(12, 404, 'Side-on arrangement schematic, anterior to the left; drawn for these notes from Hahn 2013 and Nicoara 2020.', 'f-s', 'start')
-    return svg(416, b)
+    b += box(x, 60, 240, 92, ['What it hides', 'The usual site for aortic', 'cannulation and the', 'cross-clamp'], 'warn', 'f-s')
+    b += box(x, 162, 240, 92, ['What to do', 'Epiaortic scan on the', 'aorta before cannulating', 'when atheroma is suspected'], 'ok', 'f-s')
+    b += box(x, 264, 240, 92, ['The same segment hides', 'a flap or haematoma: a', 'normal TOE does not', 'clear it'], 'b1', 'f-s')
+    b += T(12, 424, 'Side-on arrangement schematic, anterior to the left; drawn for these notes from Hahn 2013 and Nicoara 2020.', 'f-s', 'start')
+    return svg(436, b)
 
 
 # ------------------------------------------------------------------ 8 cannulas and devices
@@ -11304,16 +11307,17 @@ def f90_devices():
         b += _f90_notes(cx - 168, top + _f90_R + 22, nts)
     # balloon pump: arrangement of the aorta, not a TOE view
     x0, y0 = 540, 370
-    b += _f90_panel_head(x0, y0 + 4, 'Intra-aortic balloon pump', 'descending aorta, then up to the arch')
-    b += _f90_p(f'M{x0 - 120} {y0 + 120} C{x0 - 120} {y0 + 50} {x0 - 40} {y0 + 40} {x0} {y0 + 50} C{x0 + 50} {y0 + 60} {x0 + 70} {y0 + 90} {x0 + 70} {y0 + 140} L{x0 + 70} {y0 + 240}', 'f-vessel')
-    b += _f90_p(f'M{x0 + 10} {y0 + 52} L{x0 + 22} {y0 + 14}', 'f-l', 7)
-    b += _f90_p(f'M{x0 + 70} {y0 + 240} L{x0 + 70} {y0 + 112}', 'f-cut', 6)
-    b += line(x0 + 96, y0 + 66, x0 + 96, y0 + 112, 'f-l') + line(x0 + 90, y0 + 66, x0 + 102, y0 + 66) + line(x0 + 90, y0 + 112, x0 + 102, y0 + 112)
-    b += T(x0 + 106, y0 + 94, '1–2 cm', 'f-n', 'start') + T(x0 + 26, y0 + 14, 'left subclavian', 'f-s', 'start')
-    b += T(x0 - 120, y0 + 140, 'Arch', 'f-s')
-    b += _f90_notes(x0 - 170, y0 + 268, ['Tip 1–2 cm beyond the left subclavian origin.', 'Before insertion: no more than mild AR,', 'no dissection, no mobile atheroma (Nicoara 2020)'])
-    b += T(12, 704, 'Arrangement schematics drawn for these notes from Nicoara 2020, Chen 2022 and Douflé 2015; the balloon panel is anatomy, not a TOE view.', 'f-s', 'start')
-    return svg(716, b)
+    b += _f90_panel_head(x0, y0 + 4, 'Intra-aortic balloon pump', 'anatomy, not a TOE view')
+    b += _f90_p(f'M{x0 - 120} {y0 + 150} C{x0 - 120} {y0 + 80} {x0 - 40} {y0 + 70} {x0} {y0 + 80} C{x0 + 50} {y0 + 90} {x0 + 70} {y0 + 120} {x0 + 70} {y0 + 170} L{x0 + 70} {y0 + 250}', 'f-vessel')
+    b += _f90_p(f'M{x0 + 14} {y0 + 82} L{x0 + 26} {y0 + 50}', 'f-l', 7)
+    b += _f90_p(f'M{x0 + 70} {y0 + 250} L{x0 + 70} {y0 + 142}', 'f-cut', 6)
+    b += line(x0 + 96, y0 + 96, x0 + 96, y0 + 142, 'f-l') + line(x0 + 90, y0 + 96, x0 + 102, y0 + 96) + line(x0 + 90, y0 + 142, x0 + 102, y0 + 142)
+    b += T(x0 + 106, y0 + 124, '1–2 cm', 'f-n', 'start') + T(x0 + 34, y0 + 54, 'left subclavian', 'f-s', 'start')
+    b += T(x0 - 150, y0 + 196, 'Arch', 'f-s') + T(x0 + 82, y0 + 220, 'Balloon', 'f-s', 'start')
+    b += _f90_notes(x0 - 170, y0 + 278, ['Tip 1–2 cm beyond the left subclavian origin.', 'Before insertion: no more than mild AR,', 'no dissection, no mobile atheroma (Nicoara 2020)'])
+    b += T(12, 704, ['Arrangement schematics drawn for these notes from Nicoara 2020, Chen 2022 and Doufl\u00e9 2015.',
+                     'The red line is the cannula or catheter; the orange oval in the coronary sinus is the cannula balloon.'], 'f-s', 'start')
+    return svg(732, b)
 
 
 # ------------------------------------------------------------------ 9 the checklist (used by the card)
