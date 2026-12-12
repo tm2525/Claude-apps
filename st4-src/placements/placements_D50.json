@@ -1,0 +1,140 @@
+[
+ {
+  "fig": "d50_lvef_ladder",
+  "slug": "k19",
+  "anchor": "Two: reduced EF (under 50%) and preserved EF (50% or more)",
+  "caption": "LVEF threshold ladder: what each cut-off from 50% down to under 20% triggers. Ladder drawn for these notes from the rows of this section (ESC 2026 HF, ESC 2021 pacing, ESC 2024 CCS, TSRA Review; Cardiac 18)."
+ },
+ {
+  "fig": "d50_icd_clock",
+  "slug": "k19",
+  "anchor": "First 40 days after MI (DINAMIT, IRIS)",
+  "caption": "Primary-prevention ICD timeline after infarction (40 days, re-measure at 6 to 12 weeks, 3 months of therapy) and the class for each group, with the two CRT class I rows. Drawn for these notes from this section (ESC 2022 VA/SCD, ESC 2024 CCS; Cardiac 18); time axis not to scale."
+ },
+ {
+  "fig": "d50_hcm_thresholds",
+  "slug": "k19",
+  "anchor": "LV wall 15 mm or more in any segment, not explained by loading",
+  "caption": "HCM cut-offs as two strips: wall thickness (13 and 15 mm) and peak LVOT gradient (30 and 50 mmHg), with where ESC 2023 and AHA/ACC 2024 differ. Drawn for these notes from this section (Cardiac 18); strips not to scale."
+ },
+ {
+  "fig": "d50_hcm_drug_steps",
+  "slug": "k19",
+  "anchor": "Non-vasodilating beta-blocker, first line",
+  "caption": "Drug steps before septal reduction in obstructive HCM with the ESC 2023 and AHA/ACC 2024 class beside each step, and the mavacamten trial results. Drawn for these notes from this section (ESC Table 19, AHA 8.1.1, Autore 2023; Cardiac 18)."
+ },
+ {
+  "fig": "d50_srt_spectrum",
+  "slug": "k19",
+  "anchor": "Gradient 50 mmHg or more (rest or provoked), NYHA III to IV despite max drugs",
+  "caption": "Septal reduction indications sorted by strength of recommendation, from recommended to harm, with ESC 2023 and AHA/ACC 2024 classes. Drawn for these notes from this section (ESC Table 20, AHA 8.1.2; Cardiac 18)."
+ },
+ {
+  "fig": "d50_myectomy_asa",
+  "slug": "k19",
+  "anchor": "26.1% (585 patients; adjusted HR 1.68)",
+  "caption": "Myectomy against alcohol septal ablation: 10-year mortality in the long-term series, in-hospital mortality by US hospital volume tertile, and the ranges for AV block and repeat procedure after ablation. Charts drawn for these notes from this section (Autore 2023, originals not opened; ESC 2023; Cardiac 18). Non-randomised data."
+ },
+ {
+  "fig": "d50_hcm_scd_systems",
+  "slug": "k19",
+  "anchor": "From age 16; under 16 use HCM Risk-Kids",
+  "caption": "Two ways to decide on a primary-prevention ICD in HCM: the ESC 2023 HCM Risk-SCD inputs and 5-year risk bands beside the AHA/ACC 2024 major risk factors, with the ESC 2022 against 2023 conflict. Drawn for these notes from this section (Cardiac 18)."
+ },
+ {
+  "fig": "d50_lva_timeline",
+  "slug": "k19",
+  "anchor": "5 to 10 days; fibrous replacement complete by 6 to 8 weeks",
+  "caption": "LV aneurysm: timeline of wall weakness and scar formation after infarction, and the two end-systolic volume index thresholds for reconstruction (Atlas draft 60, not checked; TSRA over 80). Drawn for these notes from this section (TSRA Review ch. 69; Cardiac 18); arrangement schematic, not to scale."
+ },
+ {
+  "fig": "d50_smr_thresholds",
+  "slug": "k19",
+  "anchor": "EROA 30 mm² or more and/or RVol 45 mL or more have outcome impact",
+  "caption": "Severe MR thresholds on two axes (EROA and regurgitant volume): secondary MR in the older chapter, secondary MR in ESC/EACTS 2025, and primary MR. Drawn for these notes from this section (Cardiac 1; ESC/EACTS 2025, TSRA Review ch. 59)."
+ },
+ {
+  "fig": "d50_imr_trials",
+  "slug": "k19",
+  "anchor": "CTSN severe ischaemic MR (n=251)",
+  "caption": "Ischaemic and secondary MR trials at a glance: CTSN severe MR (2-year death and recurrent MR), COAPT at 5 years and MATTERHORN at 1 year, with RESHAPE-HF2, MITRA-FR and CTSN moderate MR summarised. Charts drawn for these notes from this section (Cardiac 1; NEJM 2014 to 2024)."
+ },
+ {
+  "fig": "d50_mech_incidence",
+  "slug": "k19",
+  "anchor": "Prevalence 0.27% STEMI, 0.06% NSTEMI; in-hospital mortality 42.4% and 18%",
+  "caption": "Incidence of free wall, septal and papillary muscle rupture as given by TSRA ch. 51 and by the ESC/EACTS 2026 consensus, with prevalence and in-hospital mortality of any mechanical complication (ESC 2023 ACS). Charts drawn for these notes from this section (Cardiac 5); the two sources disagree and both are shown."
+ },
+ {
+  "fig": "d50_vsd_support",
+  "slug": "k19",
+  "anchor": "Over 80% present in shock; mortality 19 to 60%",
+  "caption": "Post-infarct VSD: mortality without surgery over time, results with surgery, the class of each support device before closure, and the two views on timing. Drawn for these notes from this section and the VSD column of the section above (TSRA Review ch. 51; EACTS/STS/AATS tMCS 2025; ESC 2023 ACS; Cardiac 5)."
+ },
+ {
+  "fig": "d50_stich_revived",
+  "slug": "k19",
+  "anchor": "REVIVED about 10 years older; prior MI 50% vs 78%",
+  "caption": "Why STICH and REVIVED-BCIS2 differ: baseline populations side by side, the results of CABG at severe LV dysfunction, and the ESC 2024 CCS classes. Charts drawn for these notes from this section (Cardiac 5, Cardiac 18; ESC 2024 CCS)."
+ },
+ {
+  "fig": "d50_nine_conditions",
+  "slug": "k20",
+  "anchor": "CEX or CBD at level 4 by certification; no minimum number",
+  "caption": "The nine critical conditions as a numbered grid, the four framework steps used for each on this page, and the evidence standard. Drawn for these notes from this section (JCST curriculum 2026, appendices 3 and 9)."
+ },
+ {
+  "fig": "d50_frame_dissection",
+  "slug": "k20",
+  "anchor": "ADD-RS: 1 point each for high-risk condition, pain, examination",
+  "caption": "Viva framework flow for aortic dissection: recognise, immediate, investigate, definitive by type, the trap and the key numbers. Drawn for these notes from the rows of this section (Cardiac 6; ESC 2024 PAAD, EACTS/STS 2024); the tamponade point is a memory row, not checked."
+ },
+ {
+  "fig": "d50_frame_stridor",
+  "slug": "k20",
+  "anchor": "Buy time: steroids, nebulised adrenaline, heliox reduce oedema",
+  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 12, 15; TSRA Review); the stent point and the lumen figures are from the FRCS Atlas draft, not checked."
+ },
+ {
+  "fig": "d50_frame_pneumothorax",
+  "slug": "k20",
+  "anchor": "Decompress before imaging (NG39 in hospital)",
+  "caption": "Viva framework flow for tension and secondary pneumothorax in two lanes, with the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 11, 15; NICE NG39, BTS 2023, TSRA Review ch. 23, CSU-ALS)."
+ },
+ {
+  "fig": "d50_frame_tamponade",
+  "slug": "k20",
+  "anchor": "Beck triad (often absent if slow), tachycardia, SBP under 90",
+  "caption": "Viva framework flow for cardiac tamponade by setting (medical, after cardiac surgery, trauma), with the trap and the key numbers. Drawn for these notes from the rows of this section (Cardiac 16, 17; ESC 2025, TSRA Review ch. 86, 114, 116, CSU-ALS)."
+ },
+ {
+  "fig": "d50_frame_haemothorax",
+  "slug": "k20",
+  "anchor": "Shock, dull chest, white-out on film",
+  "caption": "Viva framework flow for acute haemothorax: recognise, immediate, investigate, definitive (trauma thresholds, retained blood, after cardiac surgery), the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 15, Cardiac 17; TSRA Review ch. 114, 115, 118); drain size and site are from the FRCS Atlas draft, not checked."
+ },
+ {
+  "fig": "d50_frame_lcos",
+  "slug": "k20",
+  "anchor": "Rate and rhythm, preload, contractility, afterload; then exclude tamponade and graft failure",
+  "caption": "Viva framework flow for low cardiac output after cardiac surgery: the four headings, investigations, definitive steps, targets and key numbers. Drawn for these notes from the rows of this section (Cardiac 5, 17; TSRA Review ch. 50, 116, 118)."
+ },
+ {
+  "fig": "d50_frame_endocarditis",
+  "slug": "k20",
+  "anchor": "Blood cultures before antibiotics; TTE and TOE in all",
+  "caption": "Viva framework flow for endocarditis: recognise, immediate, investigate, surgery by urgency, the stroke rule and the key numbers. Drawn for these notes from the rows of this section (Cardiac 8; ESC 2023)."
+ },
+ {
+  "fig": "d50_frame_respfailure",
+  "slug": "k20",
+  "anchor": "ABG, film, ECG, cultures, review drain; oxygen; physiotherapy",
+  "caption": "Viva framework flow for respiratory failure after thoracic surgery: definitions, immediate steps, treatable causes, lung injury and ventilation, and the key numbers. Drawn for these notes from the rows of this section (Thoracic 17; TSRA Review ch. 117, 13; Licker 2003, 2009; Dulu 2006)."
+ },
+ {
+  "fig": "d50_frame_pmi",
+  "slug": "k20",
+  "anchor": "Do not wait for troponin peak. Urgent coronary angiography (I C)",
+  "caption": "Viva framework flow for myocardial ischaemia or infarction after cardiac surgery: recognise, immediate, investigate, PCI or redo, and the key numbers. Drawn for these notes from the rows of this section (Cardiac 17; ESC/EACTS 2018, EACTS 2024, Fourth and Fifth UDMI)."
+ }
+]
