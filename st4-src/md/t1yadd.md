@@ -701,7 +701,7 @@ Traps in reading the map (Kim; Beer):
 - **The ligamentum** is not seen on axial CT unless calcified; estimate it on coronal images. Stations 5 and 6 are hard to separate, but both are N2 and the stage does not change (Kim).
 - **1 against 2**: the borders do not match, and arm position moves the nodes (Kim).
 - **12 to 14 against an intrapulmonary metastasis**: a node is N1; a separate nodule in the same lobe is T3 (Kim).
-- **Off the map**: axillary, internal mammary, diaphragmatic, intercostal and retrocrural nodes, so N3 or M1 is unclear (Kim; Beer); Erasmus counts them as M. Axillary metastasis: 0.75% (ACR).
+- **Off the map**: axillary, internal mammary, diaphragmatic, intercostal and retrocrural nodes, so N3 or M1 is unclear (Kim; Beer); Erasmus counts axillary, internal mammary and diaphragmatic nodes as M. Axillary metastasis: 0.75% (ACR).
 - **No side** is defined for 3a, 3p and 8 (Kim).
 
 ### Size and its limits

@@ -304,30 +304,25 @@ Before starting, discuss: risks and benefits for that patient; possible prolonge
 
 ## Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines
 
-Added 12 December 2026. Sources and how each was read (short names are used in all four parts):
+Added 12 December 2026. Sources and how each was read (short names are used in all four parts; sources used only in parts 2 and 4 are listed there):
 
 - **Khan I and II**: Khan AN, Al-Jahdali H, Al-Ghanem S, Gouda A. Reading chest radiographs in the critically ill. Part I (instrumentation) Ann Thorac Med 2009;4:75–87, PMC2700481; Part II (lung disease) 2009;4:149–157, PMC2714572. Full text.
 - **Mathew 1 and 2**: Mathew RP, Alexander T, Patel V, Low G. Chest radiographs of cardiac devices. Part 1 (lines and tubes) S Afr J Rad 2019;23:a1729, PMC6837827; Part 2 (ventricular assist devices) a1732. Full text.
 - **Sakthivel**: Sakthivel MK, et al. Malpositioned lines and tubes. J Clin Imaging Sci 2020;10:66, PMC7655993. Full text.
 - **Baratella**: Baratella E, et al. Chest X-ray in ICU patients: thoracic devices. Diagn Interv Radiol 2021;27:633–638, PMC8480947. Full text.
-- **Chaturvedi**: Chaturvedi A, et al. CT and chest radiography in evaluation of mechanical circulatory support devices. Insights Imaging 2023, doi:10.1186/s13244-023-01469-8, PMC10350447. Full text.
-- **Lee**: Lee S, Chaturvedi A. Imaging adults on ECMO. Insights Imaging 2014, doi:10.1007/s13244-014-0357-x. Full text.
-- **Schlöglhofer**: Schlöglhofer T, et al. Inflow cannula position as risk factor for stroke with HeartMate 3. Artif Organs 2022;46:1149–1157, PMC9305857. Full text.
 - **Omar**: Omar HR, et al. Occult pneumothorax, revisited. J Trauma Manag Outcomes 2010;4:12, PMC2984474. Full text.
-- **Murota**: Murota M, et al. Imaging findings of expected and complicated postoperative changes in lung cancer. Jpn J Radiol 2025;43:1590–1605, PMC12479577. Full text.
+- **Smaller sources, full text**: Tolsma M, et al. J Cardiothorac Surg 2014, doi:10.1186/s13019-014-0174-9; Bharadwaj SN, et al. Ann Thorac Surg Short Rep 2023;1:526, PMC11708271.
 - **Ufuk**: Ufuk F, et al. Non-pulmonary postoperative complications of cardiothoracic surgery. Diagn Interv Radiol 2025;31:576–590. Full text (PDF).
 - **NPSA 2011**: National Patient Safety Agency. Patient Safety Alert NPSA/2011/PSA002, misplaced nasogastric feeding tubes. Full text (RCR copy).
-- **Smaller sources, full text**: Saxena P, et al. Which valve is which? Ann Card Anaesth 2015;18:587, PMC4881676 (one page); Motas N, et al. Exp Ther Med 2022;24:548, PMC9366286; Smith DA, et al. Am J Respir Crit Care Med 2016;193:925, PMC4849183 (case); Tolsma M, et al. J Cardiothorac Surg 2014, doi:10.1186/s13019-014-0174-9; Becker T, et al. Ultrasound J 2024;16:27, PMC11078911.
 - **Secondary teaching files (not peer reviewed; their primary papers were not read)**: Williams S, AuntMinnie, "Post sternotomy complications" and "Pneumonectomy" (citing Boiselle 1999 and 2002, Tsukada and Stark AJR 1997, Chae 2006); LearningRadiology "Post-pneumonectomy changes" (after Fraser and Paré) and "Sternal dehiscence" (after Boiselle 1999); Radiopaedia "Sternal dehiscence"; Francis J, "Prosthetic heart valves on CXR" (blog); Radiology Key "Localizing prosthetic valves" (open part of a book chapter only).
-- **Abstract or captions only**: Chae EJ, et al. RadioGraphics 2006;26:1449–1468 (figure captions); Sigakis CJG, et al. RadioGraphics 2018;38:1027–1045 (LVAD captions).
 - **Not obtained**: Boiselle PM, et al. AJR 1999;173:777–780 (wandering wires); Peivandi 2006; Kim EA, et al. RadioGraphics 2002;22:67–86; the AP-film valve study (PubMed 16536714, title only).
 
 ### The order
 
 !fig f86_reading_order | A fixed order for the film after surgery: the film, airway, lines, mediastinum and heart, lungs, pleura, diaphragm, chest wall. Original schematic drawn for these notes; the order is assembled here and no source read sets it out.
 
-- Most films after surgery are supine and AP, taken at about 40 inches rather than 72. That magnifies the heart and mediastinum, sends blood to the apices, and a poor breath widens the mediastinum further (Khan I). Compare with the last film before calling anything new.
-- Order the film for a reason. Over half of cardiothoracic ICU films in one US unit were "routine daily"; 13.0% of indicated films had an actionable finding against 3.8% of the rest (Bharadwaj, Ann Thorac Surg Short Rep 2023, PMC11708271, full text).
+- Most films after surgery are supine AP at about 40 inches, not 72. That magnifies the heart and mediastinum, sends blood to the apices, and a poor breath widens the mediastinum further (Khan I). Compare with the last film before calling anything new.
+- Order the film for a reason. Over half of cardiothoracic ICU films in one US unit were "routine daily"; 13.0% of indicated films had an actionable finding against 3.8% of the rest (Bharadwaj).
 
 ### Airway and lines
 
@@ -338,7 +333,6 @@ Added 12 December 2026. Sources and how each was read (short names are used in a
 | Device | Where the tip should be | Wrong position and what it does | Source |
 |---|---|---|---|
 | Tracheal tube | About 5 cm above the carina (3 to 5 cm in one review, 2 to 6 cm in another); at least 2 cm. Carina at T4 to T5; if not seen, tip at T2 to T4 or T3 to T4 | Moves about 2 cm with neck flexion (down) or extension (up); up to 4 cm in Baratella. Misplaced in about 10%. Right main bronchus: left lung collapses; bronchus intermedius: right upper lobe collapses | Khan I; Mathew 1; Sakthivel; Baratella |
-| Tracheostomy | Midway between stoma and carina, about T3; holds position with neck movement | Tube over two thirds of the tracheal width | Mathew 1 |
 | Central line | Low SVC, at or just above the cavoatrial junction: about two vertebral bodies below the carina (Mathew 1) or 3 to 4 cm below it (Sakthivel); left-sided lines lower | Too high: thrombosis, SVC erosion (left lines). Too low: arrhythmia, perforation. Course down the left of the spine or across the midline: left SVC, artery or outside the vein | Mathew 1; Sakthivel; Baratella |
 | PA catheter | Right or left pulmonary artery, no further than the proximal interlobar artery (within 2 cm of the hilum); inside the mediastinal shadow | More than 1 cm beyond the mediastinal edge: too far; wedge-shaped peripheral opacity = infarct. Loop in the right heart | Mathew 1; Baratella; Khan I; Sakthivel |
 | Gastric tube | Down the midline, bisecting the carina, crossing the diaphragm in the midline, tip clearly below the left hemidiaphragm; at least 10 cm past the gastro-oesophageal junction | In a bronchus: remove at once. X-ray is second line in the UK, after pH 1 to 5.5, and must be read by someone assessed as competent | NPSA 2011; Mathew 1; Baratella |
@@ -350,7 +344,13 @@ Added 12 December 2026. Sources and how each was read (short names are used in a
 
 ## Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves
 
-Added 12 December 2026. Sources as listed in part 1.
+Added 12 December 2026. Sources as listed in part 1, and:
+
+- **Chaturvedi**: Chaturvedi A, et al. CT and chest radiography in evaluation of mechanical circulatory support devices. Insights Imaging 2023, doi:10.1186/s13244-023-01469-8, PMC10350447. Full text.
+- **Lee**: Lee S, Chaturvedi A. Imaging adults on ECMO. Insights Imaging 2014, doi:10.1007/s13244-014-0357-x. Full text.
+- **Schlöglhofer**: Schlöglhofer T, et al. Inflow cannula position as risk factor for stroke with HeartMate 3. Artif Organs 2022;46:1149–1157, PMC9305857. Full text.
+- **Also full text**: Saxena P, et al. Which valve is which? Ann Card Anaesth 2015;18:587, PMC4881676 (one page); Becker T, et al. Ultrasound J 2024;16:27, PMC11078911.
+- **Captions only**: Sigakis CJG, et al. RadioGraphics 2018;38:1027–1045 (LVAD figure captions; body paywalled).
 
 ### Mechanical support
 
@@ -389,11 +389,11 @@ Added 12 December 2026. Sources as listed in part 1.
 
 ## Reading the chest X-ray after cardiac and thoracic surgery, part 3: mediastinum, pleura, collapse and oedema
 
-Added 12 December 2026. Sources as listed in part 1.
+Added 12 December 2026. Sources as listed in parts 1, 2 and 4.
 
 ### How common each finding is
 
-On arrival in ICU after conventional cardiac surgery (1,102 patients), Tolsma found: atelectasis 23%, effusion 16%, congestion 16%, consolidation 5.7%; device malposition 0.9%, pneumothorax 0.9%, widened mediastinum 1.2%. After port-access and bilateral VATS surgery the minor findings were commoner. Left lower lobe atelectasis is reported in about 90% and right lower lobe in about 60% after cardiothoracic surgery (Williams).
+On arrival in ICU after conventional cardiac surgery (1,102 patients), Tolsma (listed in part 1) found: atelectasis 23%, effusion 16%, congestion 16%, consolidation 5.7%, widened mediastinum 1.2%. (Its device malposition and pneumothorax rows came back with identical figures and were not used.) After port-access and bilateral VATS surgery the minor findings were commoner. Left lower lobe atelectasis is reported in about 90% and right lower lobe in about 60% after cardiothoracic surgery (Williams).
 
 ### The wide mediastinum
 
@@ -435,7 +435,11 @@ On arrival in ICU after conventional cardiac surgery (1,102 patients), Tolsma fo
 
 ## Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points
 
-Added 12 December 2026. Sources as listed in part 1.
+Added 12 December 2026. Sources as listed in part 1, and:
+
+- **Murota**: Murota M, et al. Imaging findings of expected and complicated postoperative changes in lung cancer. Jpn J Radiol 2025;43:1590–1605, PMC12479577. Full text.
+- **Also full text**: Motas N, et al. Exp Ther Med 2022;24:548, PMC9366286; Smith DA, et al. Am J Respir Crit Care Med 2016;193:925, PMC4849183 (case).
+- **Captions only**: Chae EJ, et al. RadioGraphics 2006;26:1449–1468 (abstract page and figure captions).
 
 ### The pneumonectomy space
 
