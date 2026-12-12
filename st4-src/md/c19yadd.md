@@ -219,3 +219,202 @@ How loops are measured (Bastos): a 4 to 7 F conductance catheter with 12 electro
 - Why Ees and not EF for contractility: EF depends on afterload and preload; Ees, from a family of loops, is relatively load-independent.
 - Mitral regurgitation and aortic regurgitation both lose an isovolumetric phase (MR loses contraction, AR loses relaxation); stenoses keep both.
 - The phrase "time-varying elastance" and a numeric normal Ees were not in the sources read this session.
+
+## Reading pressure traces, part 1: a fixed order, and the arterial line
+
+Added 12 December 2026. Sources and how each was read (short names are used in all four parts):
+
+- **Saugel**: Saugel B, Kouz K, Meidert AS, et al. How to measure blood pressure using an arterial catheter: a systematic 5-step approach. Crit Care 2020;24:172. PMC7183114. Full text, read through a summarising tool.
+- **Lam**: Lam S, Liu H, Jian Z, Settels J, Bohringer C. Intraoperative invasive blood pressure monitoring and the potential pitfalls of invasively measured systolic blood pressure. Cureus 2021;13:e17610. PMC8483407. Full text, through a summarising tool.
+- **Michard 2024**: Michard F. Towards the automatic detection and correction of abnormal arterial pressure waveforms. PMC11297833 (DOI 10.1007/s10877-024-01152-3; journal inferred from the DOI). Full text, through a summarising tool.
+- **REBEL EM**: Rezaie S. Damping and arterial lines. REBEL EM, 4 July 2022. Online page.
+- **Monnet**: Monnet X, Marik PE, Teboul JL. Prediction of fluid responsiveness: an update. Ann Intensive Care 2016;6:111. PMC5114218. Full text, through a summarising tool.
+- **Michard 2015**: Michard F, Chemla D, Teboul JL. Applicability of pulse pressure variation: how many shades of grey? Crit Care 2015. PMC4372274. Full text; its figure of limitations was not readable.
+- **RFPG**: Radial-to-femoral pressure gradient quantification in cardiac surgery (PubMed 36004190). Abstract only; authors and journal were not shown on the page read.
+- Part 2 to 4 sources are listed in each part. No society guideline covers trace reading; these are reviews.
+
+### The order
+
+!fig f89_checklist | The same seven steps for any trace: set-up, is it real, time it against the ECG, shape, number, breathing, fit. Original schematic drawn for these notes from Saugel 2020, Bootsma 2022 and Hsu 2021.
+
+1. **Set-up.** Zeroed to air, levelled at the phlebostatic axis (fourth space, mid-axillary line). A 10 cm height error gives 7.5 mmHg (Saugel; Lam gives 7.4). Too high reads low, too low reads high (Cardiac 17, Pulmonary artery catheter section).
+2. **Is it real?** Fast-flush test before any number is believed (below).
+3. **Time it.** ECG first; every wave is named by when it comes in the cycle, not by its height.
+4. **Shape.** Name each wave; ask which is too big, too steep, missing or late.
+5. **Number.** Read at end-expiration (part 2).
+6. **Breathing.** Respiratory swing is information: pulsus paradoxus, Kussmaul sign, pulse pressure variation, ventricular discordance.
+7. **Fit.** Against the other traces and then the patient.
+
+### The arterial waveform
+
+!fig f89_art_wave | The named parts of one beat, and an aortic root trace against a radial trace. Arrangement schematic drawn for these notes from Saugel 2020, Lam 2021 and REBEL EM; not a recording.
+
+- Peak of the upstroke = systolic; dicrotic notch = aortic valve closure with brief backflow; trough just before the next upstroke = diastolic (REBEL EM).
+- Moving out from the heart the trace gets a higher systolic peak, a steeper upstroke, a lower diastolic and a lower, later notch; the diastolic fall is smaller than the systolic rise (Saugel). Systolic rises with distance (dorsalis pedis above radial above femoral); diastolic and mean change much less (Lam).
+- **After bypass the radial line can under-read.** Radial-to-femoral gradient (systolic 25 mmHg or more and/or mean 10 mmHg or more) in 34.8% of cardiac surgical patients, lasting 54 ± 48 minutes on average; 48% when the radial artery was under 1.8 mm. Radial-only patients got more phenylephrine; the authors advise against a single radial line in cardiac surgery (RFPG, abstract). The notes already carry central or femoral-to-radial gradients in 45% and 34% and the advice to keep upper and lower body lines for 12 to 48 hours after arch surgery (Cardiac 9). Check against the femoral or aortic root before treating a low radial number.
+
+### Damping and the fast-flush test
+
+!fig f89_damping | The fast-flush test and the waveform it predicts: adequate, underdamped (ringing) and overdamped. Arrangement schematic drawn for these notes from REBEL EM, Saugel 2020, Lam 2021 and Michard 2024.
+
+- Flush at 300 mmHg; a square wave appears; count the oscillations as it returns. One to two: adequate. More than two: underdamped. None: overdamped (REBEL EM). Bootsma (part 2 sources) gives 1.5 to 2 as optimal.
+- Underdamped: systolic over-read, diastolic under-read, pulse pressure wide, deep notch, extra diastolic waves (Saugel). Causes: stiff or long tubing, defective transducer (Saugel), catheter whip (REBEL EM). Seen in up to a third of critically ill patients (Michard 2024). Underdamped systems over-read systolic by 28.5 ± 15.9 mmHg on average; observed damping coefficients are 0.12 to 0.33 against an optimum of 0.64 (Lam).
+- Overdamped: systolic under-read, diastolic over-read, slurred upstroke, notch lost (Saugel). Causes: air, clot, kink, loose connection, low bag pressure (Saugel).
+- **Mean pressure is little affected by either** (Lam; REBEL EM): treat to the mean until the line is fixed.
+
+### Pulse pressure variation: when it can be used
+
+- Breathing on a ventilator changes stroke volume beat to beat; a large swing in pulse pressure predicts that fluid will raise output. Pooled sensitivity 88%, specificity 89%, median threshold 12%; 9 to 13% is a grey zone (Monnet).
+- **False positive**: spontaneous breathing, arrhythmia, raised abdominal pressure, right heart failure (poorly documented). **False negative**: low tidal volume or low lung compliance, open chest, heart rate to respiratory rate ratio under 3.6 (Monnet).
+- In ICU practice it was usable without limitation in only 17% of instances (Monnet); applicability ranges from 0% (extubated) to 99% (ventilated at 8 ml/kg in theatre) (Michard 2015).
+- When it cannot be used: tidal volume challenge to 8 ml/kg (rise of 3.5% or more in pulse pressure variation), passive leg raise (output up 10% or more), end-expiratory occlusion of 15 seconds (output up 5% or more) (Monnet).
+- With the sternum open after cardiac surgery it is unreliable by the list above; that is an inference for cardiac surgery, not a statement in a cardiac surgical source read.
+
+## Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output
+
+Added 12 December 2026. Sources:
+
+- **Bootsma 1**: Bootsma IT, Boerma EC, Scheeren TWL, de Lange F. The contemporary pulmonary artery catheter. Part 1: placement and waveform analysis. J Clin Monit Comput 2022. PMC8894225. Full text, through a summarising tool. Already the source of the insertion steps in Cardiac 17.
+- **Bootsma 2**: the same authors, Part 2: measurements, limitations, and clinical applications. J Clin Monit Comput 2022. PMC7917533. Full text, through a summarising tool.
+- **Hsu**: Hsu S, Fang JC, Borlaug BA. Hemodynamics for the heart failure clinician: a state-of-the-art review. J Card Fail 2022;28:133–148. PMC8748277. Read through a summarising tool: the first 100,000 of 133,000 characters.
+- **TSRA ch. 47** (on disk, re-read for the venous waves).
+
+The float itself (depths, pressures, safety rules) is already drawn in f61_pac_waveforms and d4_swan_float (Cardiac 17, Pulmonary artery catheter: insertion, waveforms, complications and evidence; Cardiac 19). This part adds what the trace looks like when it is abnormal.
+
+### The right atrial trace
+
+!fig f89_cvp_patterns | Six right atrial patterns, each timed against the ECG: normal, atrial fibrillation, AV dissociation with cannon waves, tricuspid regurgitation, tamponade, and constriction or restriction. Arrangement schematics drawn for these notes from Bootsma 1, Hsu 2021 and TSRA ch. 47; not recordings. Extends cvpwave.
+
+- **Timing**: a follows the P wave, c follows the R wave, v follows the T wave; x is atrial relaxation, y is early ventricular filling (Bootsma 1; TSRA ch. 47).
+- **Where to read**: the base of the c wave just after the R wave, or the base of the a wave if no c is seen; normal 0 to 10 mmHg supine (Bootsma 1).
+- **Atrial fibrillation**: no a wave; c stands out (Bootsma 1).
+- **Cannon a wave**: atrium contracting on a shut tricuspid valve in AV dissociation (complete heart block, VT). It can fall before, on or after c, and can appear on the wedge trace too (Bootsma 1; TSRA ch. 47).
+- **Giant v with steep y**: tricuspid regurgitation. The v starts early in systole, merges with c and wipes out x (Bootsma 1).
+- **Large a, slow y**: tricuspid stenosis (Bootsma 1; TSRA ch. 47). Large a also with RV hypertrophy or failure, pulmonary stenosis, pulmonary hypertension.
+- **Steep y**: constriction, restriction, RV infarction: tall a and v, steep x and y, an M or W (Bootsma 1). Rapid early filling that stops abruptly.
+- **Loss of y**: tamponade. The trace is high, x is kept, y is blunted or absent, because the heart cannot fill when the atrium empties (Bootsma 1; Hsu). This is the single most useful trace sign to tell tamponade from constriction (Cardiac 16, Tamponade against constriction).
+- **Kussmaul sign**: right atrial pressure rises with inspiration (Hsu); in constriction (Cardiac 16).
+
+### The wedge trace
+
+!fig f89_wedge | A wedge with a large v wave set against the ECG, radial and pulmonary artery traces, and where to read the number in a spontaneously breathing and a ventilated patient. Arrangement schematic drawn for these notes from Bootsma 1 and Hsu 2021.
+
+- The wedge is delayed and damped, so its a wave appears just after the R wave (Bootsma 1). Read the base of the a wave, just before the QRS, at end-expiration, averaged over three readings (Bootsma 1). Hsu: take mean wedge by bisecting the a wave, not the large v.
+- **Large v wave**: mitral regurgitation, or a stiff, small left atrium (Hsu). Its height does not predict the severity of regurgitation (Bootsma 1).
+- **Wedge with giant v or pulmonary artery?** The wedge v rises after the arterial upstroke and after the T wave; the pulmonary artery upstroke comes slightly before both (Bootsma 1). Time it; do not judge by height.
+- **End-expiration** in both breathing modes: unaided, inspiration pulls the trace down; on a ventilator, it pushes it up (Hsu: read the maximum unaided, the minimum ventilated). PEEP of 10 cmH2O or more can make CVP and wedge over-read (Bootsma 1).
+- **Overwedging**: a trace above pulmonary artery diastolic, rising until deflation, non-pulsatile, or a wedge at under 1.5 ml: pull back (Bootsma 1). West zone rules are in Cardiac 17.
+- Wedge differs from LVEDP in mitral disease and with a stiff atrium (Hsu).
+
+### Thermodilution and mixed venous saturation
+
+!fig f89_thermodilution | Cooling curves for low, normal and high output, and what makes thermodilution over-read or under-read. Arrangement schematic drawn for these notes from Bootsma 2.
+
+- A cold bolus is injected proximally and the thermistor near the tip records the fall in temperature; a modified Stewart-Hamilton equation turns the area under the curve into output. **Smaller area = higher output** (Bootsma 2).
+- **Over-reads**: too little or too warm injectate; a shunt in either direction. **Under-reads**: rapid infusion running during the bolus; high-flow states. **Either way**: tricuspid regurgitation (Bootsma 2). Operator-dependent (Bootsma 2).
+- Continuous output lags: the trend value averages 4 to 12 minutes; after a pacing change it took at least 270 seconds to register (Bootsma 2).
+- Mixed venous saturation normal 60 to 80% (Bootsma 2; agrees with Cardiac 19). SvO2 = SaO2 − VO2 ÷ (output × 1.34 × Hb): it falls with low output, low haemoglobin, low arterial saturation or high consumption, so a fall needs a cause, not a reflex inotrope (Bootsma 2). Above 75% may mean a left-to-right shunt; a step-up of more than 6% from cava to pulmonary artery suggests one (Bootsma 2; Hsu gives 8%). A wedged catheter reads falsely high (Cardiac 19).
+- Right ventricular indices: PAPi = (PA systolic − PA diastolic) ÷ RA pressure (Bootsma 2); under 1.85 and RA to wedge ratio over 0.8 are stage C shock criteria (Hsu), as in Cardiac 15.
+
+## Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown
+
+Added 12 December 2026. Sources:
+
+- **Brito**: Brito J, Raposo L, Teles RC. Invasive assessment of aortic stenosis in contemporary practice. 2022, DOI 10.3389/fcvm.2022.1007139 (journal inferred from the DOI as Frontiers in Cardiovascular Medicine). PMC9751012. Full text, through a summarising tool.
+- **Yang**: Yang CS, Marshall ES, Fanari Z, et al. Discrepancies between direct catheter and echocardiography based values in aortic stenosis. Catheter Cardiovasc Interv 2016;87:488–497. PMC4663183. Author manuscript, full text through a summarising tool.
+- **Nishimura 1994**: Nishimura RA, Rihal CS, Tajik AJ, Holmes DR. Accurate measurement of the transmitral gradient in patients with mitral stenosis. J Am Coll Cardiol 1994;24:152–158 (volume not shown on the page read). Abstract only.
+- **Vinayakumar**: Vinayakumar D, Bijilesh U, Sajeev CG, et al. Correlation of PCWP with left atrial pressure in mitral stenosis undergoing balloon valvotomy. Indian Heart J 2016;68:143–146. PMC4867958. Full text, through a summarising tool.
+- **Bauch**: Bauch TD, Smith AJ, Murgo JP, et al. Gradient variability in hypertrophic cardiomyopathy. Catheter Cardiovasc Interv 2019;94. PMC6618132. Full text, through a summarising tool; a single patient.
+- **Bello**: Bello A, et al. Hypertrophic cardiomyopathy and the Brockenbrough-Braunwald-Morrow phenomenon: a case report. Cureus 2019. PMC6827703. Full text.
+- **Talreja**: Talreja DR, et al., 100 patients, constriction against restriction (PubMed 18206742). Abstract only; the page showed no journal or year beyond 2008 in the record. Per-criterion figures are taken from the discussion of **Konik**: Konik E, Geske J, Edwards W, Gersh B. Pericardiectomy as a diagnostic and therapeutic procedure. BMJ Case Rep 2016. PMC5129170. Full text. Treat those figures as a secondary report.
+- **Not obtained**: Nishimura RA, Carabello BA. Hemodynamics in the cardiac catheterization laboratory of the 21st century. Circulation 2012 (the journal page failed to load). Nothing here is taken from it.
+
+### Aortic stenosis and mitral stenosis
+
+!fig f89_valve_gradients | Simultaneous left ventricular and aortic pressures in aortic stenosis, marking peak-to-peak, peak instantaneous and mean gradients; and left ventricular and left atrial pressures in mitral stenosis, with the later, damped wedge. Arrangement schematics drawn for these notes from Brito 2022, Yang 2016 and Nishimura 1994; not recordings.
+
+- **Three gradients.** Peak-to-peak: LV peak minus aortic peak, which occur at different times; peak instantaneous: the largest difference at one moment; mean: the average over ejection, the area between the curves (Brito). Echo reports peak instantaneous and mean, so peak-to-peak is not comparable with the echo maximum.
+- **Pullback** from LV to aorta with one catheter only approximates peak-to-peak and is imprecise for diagnosis; simultaneous pressures are preferred (Brito; Yang).
+- Severe aortic stenosis: mean 40 mmHg or more (Brito; agrees with k1). Average at least 3 beats in sinus rhythm, 8 to 10 if irregular (Brito). A double-lumen catheter can damp the aortic trace and inflate the gradient; the catheter itself raises the gradient in very tight valves (Brito).
+- **Gorlin** area falls in accuracy with bradycardia, tachycardia, aortic regurgitation or low output (Brito). In Yang (40 patients) catheter and echo areas agreed poorly and the side of 1.0 cm² changed in 30%.
+- Low-flow, low-gradient with poor function: dobutamine. Pseudostenosis if output rises, mean stays under 30 mmHg and area rises; true stenosis if mean reaches 40 (Brito).
+- **Mitral stenosis.** The wedge stands in for left atrial pressure but is late and damped. Wedge-to-LV gradients over-read the direct left atrial gradient by a mean 3.3 mmHg (53%), 2.5 mmHg after phase correction (Nishimura 1994, abstract). With phase correction, Vinayakumar (30 patients) found gradients about 1.9 mmHg higher by wedge before valvotomy, and judged wedge acceptable. When it matters, measure left atrial pressure directly (transseptal) or rely on Doppler.
+
+### The beat after an ectopic: hypertrophic obstruction
+
+!fig f89_brockenbrough | The beat after a ventricular ectopic: in hypertrophic obstruction the aortic pulse pressure narrows as LV pressure rises; in fixed aortic stenosis it widens. Arrangement schematics drawn for these notes from Bauch 2019 and Bello 2019; not recordings.
+
+- **Brockenbrough-Braunwald-Morrow sign**: after the compensatory pause, the stronger beat narrows a dynamic outflow tract, so LV pressure rises while aortic systolic and pulse pressure fall (Bello). In Bauch's patient LV systolic rose from about 159 to 201 mmHg, aortic fell from 116 to 94, and the gradient rose from about 50 to 118 mmHg; the sign was present after 93% of ectopics.
+- **Fixed stenosis** (valvar or discrete subvalvar): pulse pressure widens with LV pressure after the ectopic (Bauch, citing Brockenbrough 1961).
+- Up to 75% of patients have no resting gradient, so provocation matters (Bello). The 30 and 50 mmHg thresholds are in Cardiac 18 (Hypertrophic obstructive cardiomyopathy, part 1).
+
+### Constriction, restriction and tamponade
+
+!fig f89_pericardial | Left and right ventricular pressures through breathing in constriction (out of phase) and restriction (in phase), and tamponade with pulsus paradoxus and loss of the y descent; with the accuracy of each catheter sign. Arrangement schematics drawn for these notes from Hsu 2021, Bootsma 1 and Talreja 2008 as reported by Konik 2016. Extends d40_constriction_restriction and tamponade.
+
+- **Shared**: high, equal diastolic pressures; dip and plateau; steep y; Kussmaul sign often (Hsu).
+- **The discriminator is ventricular interdependence.** In constriction the pericardium fixes total volume, so on inspiration RV systolic pressure rises as LV systolic falls (discordant). In restriction they rise and fall together (concordant) (Hsu). Constriction also shows dissociation of intrathoracic and intracardiac pressures: the wedge-to-LV diastolic gradient falls by 5 mmHg or more on inspiration (Hsu).
+- **Systolic area index** (RV to LV systolic pressure-time area, inspiration against expiration) over 1.1: 97% sensitive, 100% specific. Conventional criteria each had accuracy under 75% (Talreja abstract): RVEDP over one third of RV systolic 93% and 46%; LV and RV end-diastolic within 5 mmHg 46% and 54%; PA systolic under 55 mmHg 90% and 29%; inspiratory fall in RA under 5 mmHg 71% and 37% (Konik, quoting Talreja).
+- **Tamponade**: no dip and plateau, y lost, pulsus paradoxus over 10 mmHg usual, Kussmaul sign absent (Cardiac 16; Bootsma 1). The diagnosis is clinical and echo; the trace supports it.
+
+## Reading pressure traces, part 4: the balloon pump trace, traps and viva points
+
+Added 12 December 2026. Sources:
+
+- **LITFL**: Nickson C. Intra-aortic balloon pump trouble-shooting. Life in the Fast Lane, last modified 8 October 2024. Online page.
+- **TSRA ch. 121** (on disk, re-read): inflation at the dicrotic notch, deflation just before the upstroke; check for deflation too early or too late.
+- **Osentowski and Holt**, J Extra Corpor Technol 2007, already summarised in Cardiothoracic emergencies (balloon pump card); the four errors below agree with it.
+- **Not obtained**: Krishna M, Zacharowski K. Principles of intra-aortic balloon pump counterpulsation. BJA CEACCP 2009 (publisher page refused). Nothing is taken from it.
+
+### The 1:2 trace, labelled
+
+!fig f89_iabp_timing | The arterial trace at 1:2 with its six landmarks, and the four timing errors each drawn against correct timing. Arrangement schematic drawn for these notes from LITFL (Nickson 2024) and TSRA ch. 121; not a recording. Extends iabp and d4_iabp_position.
+
+Run at 1:2 to see assisted and unassisted beats side by side. With correct timing (LITFL):
+
+1. Inflation at the dicrotic notch gives a sharp V.
+2. The augmentation upstroke is straight and parallel to the systolic upstroke.
+3. Augmented diastolic pressure is at least as high as the unassisted systolic peak.
+4. Assisted end-diastolic pressure is about 15 to 20 mmHg below the unassisted one.
+5. Assisted systolic pressure is about 5 mmHg below the unassisted one.
+
+ECG trigger: inflate mid T wave, deflate at the R wave (Cardiac 13).
+
+### The four timing errors
+
+| Error | What the trace shows | What it does | Fix |
+|---|---|---|---|
+| Early inflation | No V; augmentation merges with the systolic peak | Aortic valve shuts early; LVEDV, LVEDP and wedge rise; wall stress and oxygen demand up; possible regurgitation | Delay inflation to the notch |
+| Late inflation | Inflation after the notch, no V; augmentation below unassisted systole | Less coronary perfusion | Bring inflation forward to the notch |
+| Early deflation | Sharp drop after the augmentation peak; U-shaped trough; assisted end-diastole not lowered by the next beat | Less coronary perfusion, possible retrograde coronary and carotid flow, angina; little afterload reduction | Deflate later, at end-diastole |
+| Late deflation | Wide augmentation; assisted end-diastole not below unassisted; slow assisted upstroke | LV ejects against the balloon: afterload and oxygen use rise | Deflate earlier |
+
+Source: LITFL; agrees with Osentowski and Holt as summarised in the emergencies card. The two dangerous ones raise oxygen demand: early inflation and late deflation.
+
+Irregular rhythm or ectopics spoil ECG triggering: trigger from pacing spikes or the arterial pressure, or use a fixed internal rate (LITFL; TSRA ch. 121).
+
+### Traps and mimics
+
+- A ringing radial line: systolic too high, so a hypertensive "crisis" can be artefact (REBEL EM). Trust the mean, flush, re-check with a cuff.
+- A low radial after bypass may be a radial-to-femoral gradient, not hypotension (RFPG).
+- A wedge with a giant v looks like a pulmonary artery trace and the catheter may be advanced into a vessel that is already wedged. Time it against the ECG (Bootsma 1).
+- Overwedging reads high (Bootsma 1).
+- A thermodilution output in severe tricuspid regurgitation or a shunt is unreliable (Bootsma 2).
+- A pullback peak-to-peak gradient is not an echo peak gradient (Brito).
+- Pulse pressure variation with an open chest, arrhythmia or spontaneous breathing (Monnet).
+- Equal diastolic pressures are in both constriction and restriction: look at ventricular discordance (Hsu).
+
+### Viva points
+
+- "Read me this CVP." Check zero and level, time against the ECG, name a, c, v, x, y, then the abnormality: cannon a (AV dissociation), giant cv with no x (TR), absent y (tamponade), steep y (constriction or restriction).
+- "Why is this wedge 30?" Is it a true wedge (zone 3, a and v present, below PA diastolic), read at end-expiration at the a wave, or the peak of a v wave?
+- "Constriction or restriction?" Discordant LV and RV systolic pressures on breathing; systolic area index over 1.1.
+- "What has gone wrong with this balloon?" Find the notch, then inflation (V present? augmentation peak high enough?), then deflation (is assisted end-diastole lower than unassisted?).
+- "Your radial says 70/40 after the pump goes off." Check the femoral or aortic root before adding vasoconstrictor.
+
+### Not found or not checked
+
+- Natural frequency targets and the Gardner damping chart: named in Michard 2024 and Lam, but no numeric zones were given in any source read.
+- The Carabello sign and the aortic spike-and-dome contour in hypertrophic obstruction: not in any source obtained, so left out.
+- The Nishimura and Carabello 2012 review and the Krishna and Zacharowski 2009 balloon pump review could not be loaded.
+- Talreja 2008 per-criterion figures come from a case report quoting it, not the paper.

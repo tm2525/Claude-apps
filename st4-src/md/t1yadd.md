@@ -611,3 +611,121 @@ Added 12 December 2026. This builds on "Reading the staging CT" earlier in this 
 - Name the lobe and segment, then where the tumour sits relative to the segmental veins: this decides whether a segmentectomy can give a margin (existing sublobar sections, Thoracic 1 and 9).
 - **Crossing a fissure**: invasion of an adjacent lobe across the fissure is T2, from the sixth edition onwards; the eighth kept it and later editions take no account of whether the fissure is complete (Andreetti). In Andreetti's 135 patients, invasion through an incomplete fissure did better than invasion across a complete one (mean survival 63.9 against 48.9 months, p = 0.01). CT often suggests invasion where pathology shows only an adhesion (Andreetti). The operation becomes lobectomy plus wedge or segment, bilobectomy, or pneumonectomy.
 - A second nodule changes T or M: same lobe T3, another ipsilateral lobe T4, the other lung M1a (TNM 9 card). Most extra nodules in patients with lung cancer are benign, so a nodule that would change treatment needs tissue (Beer).
+
+## Reading the staging CT and PET-CT in lung cancer, part 2: invasion signs and the central structures
+
+Added 12 December 2026. Sources as listed in part 1. The rule from the earlier section stands: read the size, then the highest structure touched, and take whichever gives the higher T.
+
+### Chest wall (T3)
+
+!fig f87_chestwall | Contact only, indeterminate signs and definite invasion of the chest wall, with the accuracy of pain, ultrasound and CT. Original arrangement schematic drawn for these notes from Glazer 1985 (abstract), the Chest 2008 ultrasound study (abstract), Beer 2020 and Quint 2003; not a real scan.
+
+| Sign | How reliable | Source |
+|---|---|---|
+| Rib destruction; soft tissue mass in the wall; broad extension into the intercostal space | The only signs to trust | Quint; Beer |
+| Obtuse angle, contact over 3 cm, pleural thickening | Two or three together: sensitivity 87%, specificity 59% | Glazer 1985 (abstract) |
+| Loss of the extrapleural fat line; impaired movement | Inflammation does the same | Beer; Glazer 1985 (abstract) |
+| Focal chest wall pain | Sensitivity 67%, specificity 94%: more specific than CT | Glazer 1985 (abstract) |
+| Transthoracic ultrasound | Sensitivity 89%, specificity 95%; CT in the same 90 patients 42% and 100% | Chest 2008 (abstract) |
+| Dynamic MRI | Accuracy 77% against 47% for CT | Beer |
+
+Chest wall invasion alone does not make a tumour unresectable; with mediastinal nodes most surgeons will not operate (Quint). Use sagittal and coronal reformats for the chest wall and diaphragm (Beer).
+
+### Mediastinum (T4) and the Glazer rules
+
+!fig f87_mediastinum | A tumour against the aorta: contact length, the arc of aortic wall touched, and the fat plane. Original arrangement schematic drawn for these notes from Glazer 1989 (abstract), Quint 2003 and Beer 2020; not a real scan.
+
+- Glazer 1989 reviewed 80 tumours whose CT was indeterminate for mediastinal invasion. At thoracotomy 60% were not invaded, 22% were focally invaded but resectable and 18% were not resectable. Any one of contact 3 cm or less, under 90° of aortic circumference, or a preserved fat plane marked a tumour as resectable: 36 of 37 (97%) were (abstract).
+- The converse signs (contact over 3 cm, over 90°, lost fat plane, mass effect) suggest invasion but CT cannot separate contiguity from invasion: sensitivity 40 to 78%, specificity 69 to 99% (Beer, summarising earlier series; Quint).
+- Minimal invasion through the mediastinal pleura into fat is generally resectable; gross fat infiltration usually is not (Quint). Beer counts invasion of the mediastinal pleura alone as T3; the T card lists parietal pleura, chest wall, phrenic nerve and parietal pericardium as T3 (Erasmus).
+
+### Diaphragm, nerves, spine
+
+- **Diaphragm** (T4): axial slices understate it; read the sagittal and coronal views (Beer).
+- **Phrenic nerve** (T3): a raised hemidiaphragm; confirm by sniff test (existing section).
+- **Recurrent laryngeal nerve** (T4): hoarseness with an aortopulmonary window mass. On PET-CT the paralysed cord takes up no FDG while the working cord does, so the avid cord is the normal one (Erasmus).
+- **Vertebral body** (T4): minimal invasion may be resected en bloc (Quint).
+
+### Superior sulcus
+
+The inlet compartments and the approach are in the existing figure d8_pancoast_inlet.
+
+- At least T3 from chest wall invasion. T4 with invasion of the brachial plexus (Beer gives roots above C8), the vertebral body or spinal canal, or the subclavian vessels (Beer; Foroulis).
+- MRI is better than CT for the inlet: it shows plexus, vertebral, epidural and vascular invasion and agrees more closely with operative findings (Foroulis; ACR; NICE 1.2.4 in this tab). CT confirms destruction of the first two ribs (Foroulis).
+- Absolute contraindications in Foroulis: distant metastasis, N2 or N3, plexus above T1, over 50% of a vertebral body, oesophageal or tracheal invasion. Subclavian vein can be ligated and the artery reconstructed.
+- Foroulis cites ACCP 2007 and SIGN 2005 for mediastinoscopy before resection even when CT and PET are negative; N2 disease carries 0 to 10% five-year survival.
+
+### The central structures
+
+!fig f87_central | Seven central structures read for resectability: carina and trachea, SVC, pulmonary artery, pulmonary veins and left atrium, aorta, oesophagus and vertebral body. Original arrangement schematic drawn for these notes from Quint 2003 and the existing Thoracic 1 tables; not anatomy to scale.
+
+| Structure | What to read | What it means | Source |
+|---|---|---|---|
+| Main bronchus, carina | Distance from the tumour to the carina | Main bronchus is T2 at any distance; carina is T4. Carina plus the distal 3 to 4 cm of trachea can sometimes be resected | TNM 9 card; Quint |
+| Pulmonary artery | Main or intrapericardial artery; room to clamp | Pneumonectomy, or lobectomy with arterioplasty. Intrapericardial extension may still be resectable if there is uninvolved artery to clamp | Quint |
+| Great vessel boundary | The pericardial reflection is not visible on CT | Beer's landmarks: on the right, a line at the middle of the SVC; on the left, about 1 cm from the bifurcation | Beer |
+| Pulmonary veins, left atrium | Vein origin, atrial wall | Both lobar veins: usually pneumonectomy. A cuff of atrium beside the vein may be resectable | Quint |
+| SVC | Contact, narrowing | Primary suture, patch or graft in selected patients | Quint |
+| Aorta | Arc touched, fat plane | Adventitial invasion may be dissected off | Quint; Glazer |
+| Oesophagus | Fat plane, wall | Not resectable | Thoracic 1 |
+
+When the tumour is central, ask which operation gives a clear margin: lobectomy, sleeve, bilobectomy or pneumonectomy (existing Reading thoracic imaging section). Then check that the patient can survive that operation (Thoracic 2).
+
+## Reading the staging CT and PET-CT in lung cancer, part 3: nodes slice by slice, size, PET, and when to sample
+
+Added 12 December 2026. Sources as listed in part 1. The station boundaries are in the card "IASLC node stations and boundaries" and the figure d7_iaslc_map (front view); this part shows them on axial slices, the way the scan is read. Reach of each test is in nodereach, and the pathway in d41_staging_pathway and f13_staging_compare.
+
+### Scroll from the neck down
+
+!fig f87_nodes_upper | Stations on three axial levels: above the arch, at the arch and in the aortopulmonary window, with the left tracheal border as the oncological midline. Original arrangement schematic drawn for these notes from the written IASLC boundaries (Kim 2015; node station card); seen from the feet, not a scan.
+
+!fig f87_nodes_lower | Stations at the carina, below it and at the inferior pulmonary veins, where mediastinal (N2) stations give way to hilar and interlobar (N1) ones. Original arrangement schematic drawn for these notes from the written IASLC boundaries (Kim 2015; node station card); seen from the feet, not a scan.
+
+| Level | Landmark | Stations | Source |
+|---|---|---|---|
+| Neck to clavicles | Lower margin of cricoid to clavicles and top of manubrium | 1R, 1L (midline of trachea divides them). Always N3 | Kim; card |
+| Above the arch | Left brachiocephalic vein crossing the trachea | 2R above its lower edge, 2L down to the top of the arch; 3a in front of the SVC or left carotid; 3p behind the trachea | Kim |
+| Arch | Top of the arch | 4L starts; 4R runs on below the vein; 6 in front of and lateral to the arch | Kim |
+| Aortopulmonary window | Lower arch to the top of the left pulmonary artery | 4L medial to the ligamentum, 5 lateral to it | Kim |
+| Azygos arch | Lower border of the azygos | 4R becomes 10R: N2 becomes N1 | Kim; card |
+| Left pulmonary artery | Upper rim | 4L becomes 10L | Kim; card |
+| Carina | Medial walls of the main bronchi | 7, down to the lower edge of the bronchus intermedius (right) or top of the left lower lobe bronchus | Kim |
+| Below 7 | Oesophagus | 8 to the diaphragm | Kim |
+| Inferior pulmonary vein | Pulmonary ligament | 9 | Kim |
+| Inside the lung | Lobar bronchi | 11 between lobar bronchi (11Rs, 11Ri on the right); 12 to 14 along lobar and smaller bronchi | Kim |
+
+Traps in reading the map (Kim; Beer):
+
+- **The midline** for 2 and 4 is the left lateral wall of the trachea, not the middle of it. A pretracheal node is 4R. For a left tumour it is N3 (card).
+- **4 against 10**: on the right the lower border of the azygos, on the left the top of the pulmonary artery. Coronal reformats help when in doubt (Beer).
+- **The ligamentum** is not seen on axial CT unless calcified; estimate it on coronal images. Stations 5 and 6 are hard to separate, but both are N2 and the stage does not change (Kim).
+- **1 against 2**: the borders do not match, and arm position moves the nodes (Kim).
+- **12 to 14 against an intrapulmonary metastasis**: a node is N1; a separate nodule in the same lobe is T3 (Kim).
+- **Off the map**: axillary, internal mammary, diaphragmatic, intercostal and retrocrural nodes are not on it, so N3 or M1 is unclear (Kim; Beer). Erasmus counts axillary, cervical, internal mammary, diaphragmatic and retroperitoneal nodes as M. Axillary metastasis: 0.75% of lung cancers (ACR).
+- **No side** is defined for 3a, 3p and 8 (Kim).
+
+### Size and its limits
+
+- The CT criterion is a short axis of 10 mm or more (ESTS 2014 and NICE, in this tab): sensitivity about 55%, specificity about 81%.
+- Prevalence of metastasis was 30% in nodes of 10 to 15 mm and 67% in nodes over 15 mm (ACR). Beer quotes that size alone would overstage 42% of nodes over 1 cm and miss 17% of metastases in nodes under 1 cm.
+- Bulky N2 (over 25 mm short axis, or infiltration without discrete nodes) goes to chemoradiotherapy (ESTS 2014, in this tab).
+
+### PET avidity
+
+!fig f87_pet_traps | Accuracy of PET-CT for mediastinal nodes by reading criterion against CT size, with the commonest causes of false-positive and false-negative uptake. Original chart and lists drawn for these notes from the Cochrane review CD009519 (2014), ESTS 2014 and ACR 2018, Chang 2006, Beer 2020 and Erasmus 2023.
+
+- Cochrane (45 studies, 6,095 patients): uptake above background, sensitivity 77.4% (95% CI 65.3 to 86.1), specificity 90.1% (85.3 to 93.5); SUVmax 2.5 or more, sensitivity 81.3% (70.2 to 88.9), specificity 79.4% (70.0 to 86.5). Sensitivity fell where over 55% of tumours were adenocarcinoma. Its conclusion: PET-CT cannot be used alone; a positive or equivocal result needs tissue.
+- These sit within the ESTS 2014 range already in the notes (sensitivity 80 to 90%, specificity 85 to 95%); ESTS prefers visual reading to a fixed SUV.
+- **False positives**: tuberculosis and tuberculous nodes, abscess, cryptococcosis, sarcoidosis, progressive massive fibrosis, radiation fibrosis, granulation tissue round a tumour (Chang); brown fat (Beer); a second unrelated lesion such as a thyroid nodule or a paraganglioma mimicking N3 (Erasmus).
+- **False negatives**: deposits under about 1 cm (PET resolution), lepidic and mucinous adenocarcinoma, carcinoid, hyperglycaemia (Chang); necrotic nodes (Erasmus).
+
+### What sends the patient for EBUS, EUS or mediastinoscopy
+
+| Trigger | First test | Source |
+|---|---|---|
+| Node 10 mm or more short axis, or PET-positive, and nodal status changes treatment | Systematic EBUS-TBNA, EUS-FNA or both | NICE 1.2.20 to 1.2.21; ERS/ESGE/ESTS 2026 |
+| Normal nodes on CT and PET, but tumour central, over 3 cm, not FDG-avid, or cN1 | Endosonography | ESTS 2014; ERS/ESGE/ESTS 2026 |
+| Station 5 or 6 only (left upper lobe) | Anterior mediastinotomy, extended cervical mediastinoscopy or VATS, if it changes strategy | ESTS 2014; d8_station56_routes |
+| Station 8 or 9, or left adrenal | EUS or EUS-B | ESTS 2014; ERS/ESGE/ESTS 2026 |
+| Negative systematic endosonography, high suspicion | NICE: consider surgical staging. European 2026: routine confirmatory mediastinoscopy not recommended | NICE 1.2.22; ERS/ESGE/ESTS 2026 |
+| Superior sulcus tumour | Mediastinal staging even if CT and PET are negative | Foroulis (citing ACCP 2007, SIGN 2005) |
