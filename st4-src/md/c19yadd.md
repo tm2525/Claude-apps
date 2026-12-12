@@ -231,19 +231,14 @@ Added 12 December 2026. Sources and how each was read (short names are used in a
 - **Monnet**: Monnet X, Marik PE, Teboul JL. Prediction of fluid responsiveness: an update. Ann Intensive Care 2016;6:111. PMC5114218. Full text, through a summarising tool.
 - **Michard 2015**: Michard F, Chemla D, Teboul JL. Applicability of pulse pressure variation: how many shades of grey? Crit Care 2015. PMC4372274. Full text; its figure of limitations was not readable.
 - **RFPG**: Radial-to-femoral pressure gradient quantification in cardiac surgery (PubMed 36004190). Abstract only; authors and journal were not shown on the page read.
-- Part 2 to 4 sources are listed in each part. No society guideline covers trace reading; these are reviews.
+- No society guideline covers trace reading; these are reviews.
 
 ### The order
 
 !fig f89_checklist | The same seven steps for any trace: set-up, is it real, time it against the ECG, shape, number, breathing, fit. Original schematic drawn for these notes from Saugel 2020, Bootsma 2022 and Hsu 2021.
 
 1. **Set-up.** Zeroed to air, levelled at the phlebostatic axis (fourth space, mid-axillary line). A 10 cm height error gives 7.5 mmHg (Saugel; Lam gives 7.4). Too high reads low, too low reads high (Cardiac 17, Pulmonary artery catheter section).
-2. **Is it real?** Fast-flush test before any number is believed (below).
-3. **Time it.** ECG first; every wave is named by when it comes in the cycle, not by its height.
-4. **Shape.** Name each wave; ask which is too big, too steep, missing or late.
-5. **Number.** Read at end-expiration (part 2).
-6. **Breathing.** Respiratory swing is information: pulsus paradoxus, Kussmaul sign, pulse pressure variation, ventricular discordance.
-7. **Fit.** Against the other traces and then the patient.
+2. **Is it real?** Fast-flush test (below). 3. **Time it** against the ECG: waves are named by timing, not height. 4. **Shape.** 5. **Number** at end-expiration (part 2). 6. **Breathing**: the swing is information. 7. **Fit** with the other traces and the patient.
 
 ### The arterial waveform
 
@@ -251,7 +246,7 @@ Added 12 December 2026. Sources and how each was read (short names are used in a
 
 - Peak of the upstroke = systolic; dicrotic notch = aortic valve closure with brief backflow; trough just before the next upstroke = diastolic (REBEL EM).
 - Moving out from the heart the trace gets a higher systolic peak, a steeper upstroke, a lower diastolic and a lower, later notch; the diastolic fall is smaller than the systolic rise (Saugel). Systolic rises with distance (dorsalis pedis above radial above femoral); diastolic and mean change much less (Lam).
-- **After bypass the radial line can under-read.** Radial-to-femoral gradient (systolic 25 mmHg or more and/or mean 10 mmHg or more) in 34.8% of cardiac surgical patients, lasting 54 ± 48 minutes on average; 48% when the radial artery was under 1.8 mm. Radial-only patients got more phenylephrine; the authors advise against a single radial line in cardiac surgery (RFPG, abstract). The notes already carry central or femoral-to-radial gradients in 45% and 34% and the advice to keep upper and lower body lines for 12 to 48 hours after arch surgery (Cardiac 9). Check against the femoral or aortic root before treating a low radial number.
+- **After bypass the radial line can under-read.** Radial-to-femoral gradient (systolic 25 mmHg or more and/or mean 10 mmHg or more) in 34.8% of cardiac surgical patients, lasting 54 ± 48 minutes on average; 48% when the radial artery was under 1.8 mm. Radial-only patients got more phenylephrine; the authors advise against a single radial line in cardiac surgery (RFPG, abstract). The notes already carry central or femoral-to-radial gradients in 45% and 34% and the advice to keep upper and lower body lines for 12 to 48 hours after arch surgery (Cardiac 9).
 
 ### Damping and the fast-flush test
 
@@ -268,7 +263,7 @@ Added 12 December 2026. Sources and how each was read (short names are used in a
 - **False positive**: spontaneous breathing, arrhythmia, raised abdominal pressure, right heart failure (poorly documented). **False negative**: low tidal volume or low lung compliance, open chest, heart rate to respiratory rate ratio under 3.6 (Monnet).
 - In ICU practice it was usable without limitation in only 17% of instances (Monnet); applicability ranges from 0% (extubated) to 99% (ventilated at 8 ml/kg in theatre) (Michard 2015).
 - When it cannot be used: tidal volume challenge to 8 ml/kg (rise of 3.5% or more in pulse pressure variation), passive leg raise (output up 10% or more), end-expiratory occlusion of 15 seconds (output up 5% or more) (Monnet).
-- With the sternum open after cardiac surgery it is unreliable by the list above; that is an inference for cardiac surgery, not a statement in a cardiac surgical source read.
+- With the sternum open it is unreliable by the list above (inference; no cardiac surgical source read).
 
 ## Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output
 
@@ -321,24 +316,24 @@ The float itself (depths, pressures, safety rules) is already drawn in f61_pac_w
 Added 12 December 2026. Sources:
 
 - **Brito**: Brito J, Raposo L, Teles RC. Invasive assessment of aortic stenosis in contemporary practice. 2022, DOI 10.3389/fcvm.2022.1007139 (journal inferred from the DOI as Frontiers in Cardiovascular Medicine). PMC9751012. Full text, through a summarising tool.
-- **Yang**: Yang CS, Marshall ES, Fanari Z, et al. Discrepancies between direct catheter and echocardiography based values in aortic stenosis. Catheter Cardiovasc Interv 2016;87:488–497. PMC4663183. Author manuscript, full text through a summarising tool.
+- **Yang**: Yang CS, et al. Catheter Cardiovasc Interv 2015;87:488–497 (as the PMC page gives it). PMC4663183. Author manuscript, through a summarising tool.
 - **Nishimura 1994**: Nishimura RA, Rihal CS, Tajik AJ, Holmes DR. Accurate measurement of the transmitral gradient in patients with mitral stenosis. J Am Coll Cardiol 1994;24:152–158 (volume not shown on the page read). Abstract only.
-- **Vinayakumar**: Vinayakumar D, Bijilesh U, Sajeev CG, et al. Correlation of PCWP with left atrial pressure in mitral stenosis undergoing balloon valvotomy. Indian Heart J 2016;68:143–146. PMC4867958. Full text, through a summarising tool.
+- **Vinayakumar**: Vinayakumar D, et al. Indian Heart J 2016;68:143–146. PMC4867958. Full text, through a summarising tool.
 - **Bauch**: Bauch TD, Smith AJ, Murgo JP, et al. Gradient variability in hypertrophic cardiomyopathy. Catheter Cardiovasc Interv 2019;94. PMC6618132. Full text, through a summarising tool; a single patient.
 - **Bello**: Bello A, et al. Hypertrophic cardiomyopathy and the Brockenbrough-Braunwald-Morrow phenomenon: a case report. Cureus 2019. PMC6827703. Full text.
-- **Talreja**: Talreja DR, et al., 100 patients, constriction against restriction (PubMed 18206742). Abstract only; the page showed no journal or year beyond 2008 in the record. Per-criterion figures are taken from the discussion of **Konik**: Konik E, Geske J, Edwards W, Gersh B. Pericardiectomy as a diagnostic and therapeutic procedure. BMJ Case Rep 2016. PMC5129170. Full text. Treat those figures as a secondary report.
-- **Not obtained**: Nishimura RA, Carabello BA. Hemodynamics in the cardiac catheterization laboratory of the 21st century. Circulation 2012 (the journal page failed to load). Nothing here is taken from it.
+- **Talreja**: Talreja DR, et al. 2008, 100 patients (PubMed 18206742). Abstract only; journal not shown. Per-criterion figures come from **Konik**: Konik E, Geske J, Edwards W, Gersh B. BMJ Case Rep 2016. PMC5129170. Full text; a secondary report.
+- **Not obtained**: Nishimura RA, Carabello BA. Circulation 2012 (page failed to load).
 
 ### Aortic stenosis and mitral stenosis
 
 !fig f89_valve_gradients | Simultaneous left ventricular and aortic pressures in aortic stenosis, marking peak-to-peak, peak instantaneous and mean gradients; and left ventricular and left atrial pressures in mitral stenosis, with the later, damped wedge. Arrangement schematics drawn for these notes from Brito 2022, Yang 2016 and Nishimura 1994; not recordings.
 
-- **Three gradients.** Peak-to-peak: LV peak minus aortic peak, which occur at different times; peak instantaneous: the largest difference at one moment; mean: the average over ejection, the area between the curves (Brito). Echo reports peak instantaneous and mean, so peak-to-peak is not comparable with the echo maximum.
+- **Three gradients.** Peak-to-peak: LV peak minus aortic peak, which occur at different times; peak instantaneous: the largest difference at one moment; mean: the average over ejection, the area between the curves (Brito).
 - **Pullback** from LV to aorta with one catheter only approximates peak-to-peak and is imprecise for diagnosis; simultaneous pressures are preferred (Brito; Yang).
 - Severe aortic stenosis: mean 40 mmHg or more (Brito; agrees with k1). Average at least 3 beats in sinus rhythm, 8 to 10 if irregular (Brito). A double-lumen catheter can damp the aortic trace and inflate the gradient; the catheter itself raises the gradient in very tight valves (Brito).
-- **Gorlin** area falls in accuracy with bradycardia, tachycardia, aortic regurgitation or low output (Brito). In Yang (40 patients) catheter and echo areas agreed poorly and the side of 1.0 cm² changed in 30%.
+- **Gorlin** area is less accurate with slow or fast rates, aortic regurgitation or low output (Brito); in Yang (40 patients) the side of 1.0 cm² changed in 30%.
 - Low-flow, low-gradient with poor function: dobutamine. Pseudostenosis if output rises, mean stays under 30 mmHg and area rises; true stenosis if mean reaches 40 (Brito).
-- **Mitral stenosis.** The wedge stands in for left atrial pressure but is late and damped. Wedge-to-LV gradients over-read the direct left atrial gradient by a mean 3.3 mmHg (53%), 2.5 mmHg after phase correction (Nishimura 1994, abstract). With phase correction, Vinayakumar (30 patients) found gradients about 1.9 mmHg higher by wedge before valvotomy, and judged wedge acceptable. When it matters, measure left atrial pressure directly (transseptal) or rely on Doppler.
+- **Mitral stenosis.** The wedge stands in for left atrial pressure but is late and damped. Wedge-to-LV gradients over-read the direct left atrial gradient by a mean 3.3 mmHg (53%), 2.5 mmHg after phase correction (Nishimura 1994, abstract). With phase correction, Vinayakumar (30 patients) found gradients about 1.9 mmHg higher by wedge before valvotomy, and judged wedge acceptable.
 
 ### The beat after an ectopic: hypertrophic obstruction
 

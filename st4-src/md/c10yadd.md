@@ -301,3 +301,182 @@ Standard handoffs: before the operation (baseline haemodynamics, plan, risks) an
 
 ### Consent and futility (section 15)
 Before starting, discuss: risks and benefits for that patient; possible prolonged dependence on the device and its effect on independence and quality of life; possible escalation to transplant or LVAD; and that support may become futile. Allow time for reflection with family. The patient either consents or chooses a do-not-initiate MCS order. Involve palliative care and ethics early, to help judge futility and withdrawal, guide on ethical and legal aspects and support everyone involved.
+
+## Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines
+
+Added 12 December 2026. Sources and how each was read (short names are used in all four parts):
+
+- **Khan I and II**: Khan AN, Al-Jahdali H, Al-Ghanem S, Gouda A. Reading chest radiographs in the critically ill. Part I (instrumentation) Ann Thorac Med 2009;4:75–87, PMC2700481; Part II (lung disease) 2009;4:149–157, PMC2714572. Full text.
+- **Mathew 1 and 2**: Mathew RP, Alexander T, Patel V, Low G. Chest radiographs of cardiac devices. Part 1 (lines and tubes) S Afr J Rad 2019;23:a1729, PMC6837827; Part 2 (ventricular assist devices) a1732. Full text.
+- **Sakthivel**: Sakthivel MK, et al. Malpositioned lines and tubes. J Clin Imaging Sci 2020;10:66, PMC7655993. Full text.
+- **Baratella**: Baratella E, et al. Chest X-ray in ICU patients: thoracic devices. Diagn Interv Radiol 2021;27:633–638, PMC8480947. Full text.
+- **Chaturvedi**: Chaturvedi A, et al. CT and chest radiography in evaluation of mechanical circulatory support devices. Insights Imaging 2023, doi:10.1186/s13244-023-01469-8, PMC10350447. Full text.
+- **Lee**: Lee S, Chaturvedi A. Imaging adults on ECMO. Insights Imaging 2014, doi:10.1007/s13244-014-0357-x. Full text.
+- **Schlöglhofer**: Schlöglhofer T, et al. Inflow cannula position as risk factor for stroke with HeartMate 3. Artif Organs 2022;46:1149–1157, PMC9305857. Full text.
+- **Omar**: Omar HR, et al. Occult pneumothorax, revisited. J Trauma Manag Outcomes 2010;4:12, PMC2984474. Full text.
+- **Murota**: Murota M, et al. Imaging findings of expected and complicated postoperative changes in lung cancer. Jpn J Radiol 2025;43:1590–1605, PMC12479577. Full text.
+- **Ufuk**: Ufuk F, et al. Non-pulmonary postoperative complications of cardiothoracic surgery. Diagn Interv Radiol 2025;31:576–590. Full text (PDF).
+- **NPSA 2011**: National Patient Safety Agency. Patient Safety Alert NPSA/2011/PSA002, misplaced nasogastric feeding tubes. Full text (RCR copy).
+- **Smaller sources, full text**: Saxena P, et al. Which valve is which? Ann Card Anaesth 2015;18:587, PMC4881676 (one page); Motas N, et al. Exp Ther Med 2022;24:548, PMC9366286; Smith DA, et al. Am J Respir Crit Care Med 2016;193:925, PMC4849183 (case); Tolsma M, et al. J Cardiothorac Surg 2014, doi:10.1186/s13019-014-0174-9; Becker T, et al. Ultrasound J 2024;16:27, PMC11078911.
+- **Secondary teaching files (not peer reviewed; their primary papers were not read)**: Williams S, AuntMinnie, "Post sternotomy complications" and "Pneumonectomy" (citing Boiselle 1999 and 2002, Tsukada and Stark AJR 1997, Chae 2006); LearningRadiology "Post-pneumonectomy changes" (after Fraser and Paré) and "Sternal dehiscence" (after Boiselle 1999); Radiopaedia "Sternal dehiscence"; Francis J, "Prosthetic heart valves on CXR" (blog); Radiology Key "Localizing prosthetic valves" (open part of a book chapter only).
+- **Abstract or captions only**: Chae EJ, et al. RadioGraphics 2006;26:1449–1468 (figure captions); Sigakis CJG, et al. RadioGraphics 2018;38:1027–1045 (LVAD captions).
+- **Not obtained**: Boiselle PM, et al. AJR 1999;173:777–780 (wandering wires); Peivandi 2006; Kim EA, et al. RadioGraphics 2002;22:67–86; the AP-film valve study (PubMed 16536714, title only).
+
+### The order
+
+!fig f86_reading_order | A fixed order for the film after surgery: the film, airway, lines, mediastinum and heart, lungs, pleura, diaphragm, chest wall. Original schematic drawn for these notes; the order is assembled here and no source read sets it out.
+
+- Most films after surgery are supine and AP, taken at about 40 inches rather than 72. That magnifies the heart and mediastinum, sends blood to the apices, and a poor breath widens the mediastinum further (Khan I). Compare with the last film before calling anything new.
+- Order the film for a reason. Over half of cardiothoracic ICU films in one US unit were "routine daily"; 13.0% of indicated films had an actionable finding against 3.8% of the rest (Bharadwaj, Ann Thorac Surg Short Rep 2023, PMC11708271, full text).
+
+### Airway and lines
+
+!fig f86_lines_map | Where each line and tube should lie on the frontal film. Arrangement schematic drawn for these notes from Khan I, Mathew 1, Sakthivel, Baratella, Chaturvedi and NPSA 2011; not a real film.
+
+!fig f86_tip_targets | Tip targets for the tracheal tube, central line and pulmonary artery catheter. Enlarged arrangement schematics drawn for these notes from the same sources; not to scale.
+
+| Device | Where the tip should be | Wrong position and what it does | Source |
+|---|---|---|---|
+| Tracheal tube | About 5 cm above the carina (3 to 5 cm in one review, 2 to 6 cm in another); at least 2 cm. Carina at T4 to T5; if not seen, tip at T2 to T4 or T3 to T4 | Moves about 2 cm with neck flexion (down) or extension (up); up to 4 cm in Baratella. Misplaced in about 10%. Right main bronchus: left lung collapses; bronchus intermedius: right upper lobe collapses | Khan I; Mathew 1; Sakthivel; Baratella |
+| Tracheostomy | Midway between stoma and carina, about T3; holds position with neck movement | Tube over two thirds of the tracheal width | Mathew 1 |
+| Central line | Low SVC, at or just above the cavoatrial junction: about two vertebral bodies below the carina (Mathew 1) or 3 to 4 cm below it (Sakthivel); left-sided lines lower | Too high: thrombosis, SVC erosion (left lines). Too low: arrhythmia, perforation. Course down the left of the spine or across the midline: left SVC, artery or outside the vein | Mathew 1; Sakthivel; Baratella |
+| PA catheter | Right or left pulmonary artery, no further than the proximal interlobar artery (within 2 cm of the hilum); inside the mediastinal shadow | More than 1 cm beyond the mediastinal edge: too far; wedge-shaped peripheral opacity = infarct. Loop in the right heart | Mathew 1; Baratella; Khan I; Sakthivel |
+| Gastric tube | Down the midline, bisecting the carina, crossing the diaphragm in the midline, tip clearly below the left hemidiaphragm; at least 10 cm past the gastro-oesophageal junction | In a bronchus: remove at once. X-ray is second line in the UK, after pH 1 to 5.5, and must be read by someone assessed as competent | NPSA 2011; Mathew 1; Baratella |
+| Chest drain | Last side hole (the gap in the marker line) inside the chest. Air: anterosuperior. Fluid: posteroinferior | In the fissure (stops working when the lung re-expands), lung or chest wall. About 10% misplaced. One AP film cannot tell anterior from posterior | Khan I; Mathew 1; Baratella |
+| Pacing lead (transvenous) | Right ventricular apex without a sharp angle; on the lateral, 3 to 4 mm deep to the epicardial fat | Tip beyond the fat stripe: perforation | Khan I |
+
+- **Mediastinal drains and epicardial pacing wires**: no radiology source read describes their film appearance. The wire layout is in Cardiac 18, "Temporary epicardial pacing wires: placement, checks and removal" (figure f41_pacing_wires).
+- A tip against a vessel wall may signal impending perforation; widened mediastinum, a bigger heart shadow or a new effusion after a line suggests it has happened (Baratella).
+
+## Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves
+
+Added 12 December 2026. Sources as listed in part 1.
+
+### Mechanical support
+
+!fig f86_support_devices | What to find on the film with a balloon pump and Impella, ECMO cannulae and a durable LVAD. Arrangement schematics drawn for these notes from Chaturvedi 2023, Lee 2014 and Mathew 2; not real films. The existing figures d4_iabp_position and d4_impella_position show the same devices in the aorta and ventricle.
+
+| Device | On the film | Source |
+|---|---|---|
+| Balloon pump | Upper marker about 1 cm below the top of the arch, at or above the carina; on CT 2 to 3 cm beyond the left subclavian. Lower marker not below L1. Mathew 2 says 2 cm above the carina, with the aortopulmonary window as an alternative; Sakthivel about 2 cm below the subclavian take-off. The balloon itself is radiolucent | Chaturvedi; Mathew 2; Sakthivel |
+| Balloon pump, how far to trust the film | Marker judged correct in 96.8% on the film but 38.1% on CT (Rastan, quoted by Chaturvedi). Too high: cerebral and arm flow; too low: mesenteric and renal | Chaturvedi; Sakthivel |
+| Impella CP | Inlet about 3.5 cm below the aortic valve, over the ventricle; outlet in the ascending aorta; pigtail towards the apex, away from the mitral valve | Chaturvedi |
+| Impella 5.5 | No pigtail; inlet about 5 cm below the annulus | Chaturvedi |
+| Impella malposition | Outlet in the arch with the inlet at the valve (too shallow); coiled in the ventricle with the outlet well below the carina (too deep). Pigtail caught in the papillary muscles is seen only on CT | Chaturvedi |
+| VV ECMO | Femoral drainage tip at the IVC to right atrium junction, jugular return tip at the SVC to right atrium junction. Dual-lumen: right jugular, tip in the IVC, return port as a gap in the cannula over the atrium | Mathew 2; Lee |
+| VA ECMO | Peripheral: arterial cannula to the iliac or abdominal aorta, venous tip in the cava near the atrium. Central: right atrium and ascending aorta | Lee |
+| ECMO, trusting the film | Any change against a bony landmark means check the circuit. Widening mediastinum is the earliest clue to bleeding after central cannulation. In one paediatric study the film agreed poorly with ultrasound (kappa 0.13; PPV 54%) | Lee; Becker |
+| Durable LVAD | HeartMate 3 and HVAD: round pump in the pericardium, inflow at its centre; HeartMate 3 outflow angled, HVAD straight. HeartMate II: bell-shaped pump below the left dome, inflow angle ideally over 55 to 65 degrees, outflow over 100 degrees | Mathew 2; Sigakis (captions) |
+| LVAD, what the film adds | HeartMate 3: inflow angle on the standing PA film under 10 degrees predicted ischaemic stroke (sensitivity 75%, specificity 100%; 42 patients). Sudden pulmonary oedema may mean pump failure. Look for driveline kinks | Schlöglhofer; Mathew 2 |
+
+### Sternal wires
+
+!fig f86_sternal_wires | Normal wires, wandering wires and the midsternal stripe. Schematic drawn for these notes from the teaching-file summaries of Boiselle 1999 and Boiselle and Mansilla 2002; not a real film.
+
+- Dehiscence in 0.2 to 5% (Radiopaedia) or 1 to 3% (Ufuk); typically around day 9 (range 1 to 40) (Williams).
+- Signs: wires newly out of line ("wandering wires"); displacement in about 85%, rotation about 50%, breaks about 20%; abnormal wires preceded the clinical diagnosis by a mean of 3 days in 70% but were seldom reported at the time (Williams, after Boiselle; original not read).
+- LearningRadiology: usually 2 cm displacement of two or more wires; one broken wire on its own means little.
+- Midsternal stripe: up to 3 mm can be normal; over 3 mm, or widening on serial films, is abnormal (Williams). LearningRadiology rates the stripe of little diagnostic value. Wire position is the better sign.
+- Management: Cardiac 17, "Sternal dehiscence and rigid plate fixation".
+
+### Valves and rings
+
+!fig f86_valve_positions | Locating a prosthetic valve on the frontal and lateral film. Arrangement schematic drawn for these notes from Saxena 2015, Radiology Key (open part) and Francis (blog); ring shapes and tilts are illustrative.
+
+- **Lateral** (the better film): a line from the carina to the cardiac apex; aortic and pulmonary valves above, mitral and tricuspid below (Saxena). Radiology Key draws the line from the left main bronchus to the apex and says both views are needed, as the spine hides rings on the frontal film.
+- **Frontal**: a line from the pulmonary bay to the right cardiophrenic angle; aortic above, mitral below, tricuspid near the midline; chamber enlargement moves them (Francis, blog only). A study titled "The imaginary line method is not reliable ... on AP chest radiographs" exists (PubMed 16536714); only its title was seen.
+- Bioprostheses now outnumber mechanical valves about 4 to 1 and many have little metal (Radiology Key). Stented porcine valve struts point in the direction of flow (Williams). Annuloplasty rings are visible but no source read describes how to place them.
+
+## Reading the chest X-ray after cardiac and thoracic surgery, part 3: mediastinum, pleura, collapse and oedema
+
+Added 12 December 2026. Sources as listed in part 1.
+
+### How common each finding is
+
+On arrival in ICU after conventional cardiac surgery (1,102 patients), Tolsma found: atelectasis 23%, effusion 16%, congestion 16%, consolidation 5.7%; device malposition 0.9%, pneumothorax 0.9%, widened mediastinum 1.2%. After port-access and bilateral VATS surgery the minor findings were commoner. Left lower lobe atelectasis is reported in about 90% and right lower lobe in about 60% after cardiothoracic surgery (Williams).
+
+### The wide mediastinum
+
+- First check that it is real: supine, AP, short distance and poor breath all widen it (Khan I). Compare like with like.
+- After cardiac surgery widening suggests bleeding but is not specific (Ufuk). A large globular heart suggests a large effusion (Ufuk). After central ECMO, widening is the earliest film sign of bleeding (Lee). After a central line, think vessel perforation (Baratella).
+- Normal postoperative air and fluid behind the sternum: air usually gone by day 7, small pockets up to 2 weeks (Williams).
+- No source read gives a width or percentage increase that defines bleeding. Thresholds for re-exploration are in Cardiac 13, "Bleeding after cardiac surgery"; tamponade in Emergencies 3, "Tamponade after cardiac surgery". The blunt trauma signs are in Thoracic 15, "The widened mediastinum and blunt aortic injury".
+- Pneumomediastinum can show as a sharper left heart border (Baratella).
+
+### Air and blood in the pleura
+
+!fig f86_supine_film | Pneumothorax on the erect film against the supine film, and haemothorax on the supine film. Schematics drawn for these notes from Omar 2010, Khan I, Murota 2025 and Ufuk 2025; not real films.
+
+- **Supine pneumothorax**: air collects first anteromedially and under the lung, not at the apex. Signs (Omar): visible cardiophrenic sulcus, deep sulcus sign, lowered dome, double diaphragm, crisp heart border, sharp pericardial fat pads, the edge of a collapsed lower lobe, air in the minor fissure, the lateral edge of the middle lobe.
+- The supine film misses 29 to 72% of pneumothoraces; AP film sensitivity 50% against 92% erect; ultrasound 92 to 100%, CT about 100% (Omar). A posteromedial collection is described after left lower lobe collapse (Omar).
+- Positive pressure can turn a small one into tension (Omar). An expiratory film makes a pneumothorax look larger (Table 3 of an ICU review, PMC2700561; citation not shown on the page).
+- **Haemothorax**: rapid diffuse opacification of the hemithorax (Ufuk; Murota). On non-contrast CT about 50 HU, often layered (Murota). Thresholds for drainage and thoracotomy are in the existing card "Haemothorax: drain and thoracotomy thresholds".
+
+### Collapse and the raised dome
+
+!fig f86_collapse_patterns | The five lobar collapses and the raised dome of phrenic palsy on the frontal film. Schematics drawn for these notes from the written descriptions in Khan II; shapes illustrative.
+
+| Lobe | Signs (Khan II) |
+|---|---|
+| Left lower (commonest in ICU: the heart presses on the bronchus) | Triangle behind the heart; medial left dome lost. Missed on an underpenetrated film |
+| Left upper | Hazy hilum, lost upper left heart border, air crescent beside the arch (Luftsichel) |
+| Right upper | Minor fissure up and in "like a Chinese fan" |
+| Right middle | Right heart border lost |
+| Right lower | Right dome lost, right heart border kept |
+
+- General signs: raised dome, displaced fissure, crowded vessels, shift, compensatory hyperinflation, lost borders. Collapse is usually worse than it looks; a mucus plug can cause hypoxia with a near-normal film (Khan II).
+- **Phrenic palsy**: 1 to 5% after cardiothoracic surgery, from direct, thermal or traction injury; the film usually shows a raised dome; fluoroscopic sniff test shows paradoxical movement (Ufuk). Williams counts phrenic dysfunction among the causes of left lower lobe collapse.
+
+### Pulmonary oedema
+
+- Cardiogenic: cardiomegaly, effusions, upper lobe diversion, septal lines, peribronchial cuffing, basal oedema. Acute infarction is the exception, before these develop (Khan II).
+- ARDS usually lacks cardiomegaly and upper lobe diversion, though the two can coexist (Khan II). The supine AP film is poor for heart size and diversion (Khan II), and supine films send blood to the apices anyway (Khan I).
+- After pneumonectomy: see Emergencies 2, "Respiratory failure after lung resection". With an LVAD, new oedema raises pump failure (Mathew 2).
+
+## Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points
+
+Added 12 December 2026. Sources as listed in part 1.
+
+### The pneumonectomy space
+
+!fig f86_space_timeline | How full the pneumonectomy space should be, and when, with the two abnormal courses. Chart drawn for these notes from the time points in the teaching files, Chae 2006 (captions) and Motas 2022; the curve joins those points and is not measured data. The existing figure d7_space_film shows the same course as three films.
+
+| Time | Expected | Source |
+|---|---|---|
+| Day 1 | Air, little fluid; trachea central or slightly towards the space; dome slightly up | Chae (captions); LearningRadiology |
+| Day 4 to 5 | About half full | Williams |
+| 2 weeks | 80 to 90% full; gas usually resorbed in 7 to 14 days (up to 6 months) | LearningRadiology; Williams |
+| 1 month | Total opacification and dome raised in Chae's example | Chae (captions) |
+| 1 to 7 months | Obliterated (about 4 months in LearningRadiology); greatest shift at 6 to 8 months | Motas; LearningRadiology |
+
+- One teaching site gives a rise of about two rib spaces a day and says the left fills faster than the right, as does an extrapleural pneumonectomy (LearningRadiology). A contralateral shift of up to 3.5 cm on expiration is acceptable (Williams).
+- **Fistula**: a level that falls abruptly by more than 2 cm; a new level in a space that had filled; a space that will not fill; inspiratory shift away from the space; spreading mediastinal emphysema. A fall under 1.5 cm may be posture or breath, unless the mediastinum moves away (Williams, citing Tsukada and Stark 1997). This supports the 2 cm figure in the existing notes (Thoracic 17, FRCS Atlas additions), which was marked unchecked; the primary paper was still not read.
+- The most sensitive late sign is a mediastinum that had shifted towards the space coming back to the midline (LearningRadiology).
+- **Empyema**: multiple levels, enhancing pleura, mediastinum pushed away (Williams). **Blood or chyle**: a space that fills fast and pushes the mediastinum away (Motas; Williams).
+- Trap: fluid can drain away without a fistula ("benign emptying"); confirm with bronchoscopy and a ventilation scan and avoid needling the space (Smith 2016, one case).
+- First actions for a fistula are in Emergencies 2, "Bronchopleural fistula and post-pneumonectomy empyema".
+
+### After lobectomy
+
+!fig f86_after_lobectomy | After right upper lobectomy: the expected film against the film that needs action. Arrangement schematics drawn for these notes from Murota 2025; not real films.
+
+- Expected (Murota): pleural air clears quickly and fluid slowly, sometimes leaving a small loculated pocket; staples along the cut edge; little or no volume loss after middle lobectomy; a transient triangular peak on the dome after upper lobectomy (juxtaphrenic peak) and "pseudo-lobar collapse", both of which can be mistaken for atelectasis.
+- Air leak: most stop within 24 to 48 hours; over 5 to 7 days is persistent (Murota; the notes use more than 5 days, Delphi 2022). Film: residual pneumothorax or surgical emphysema. Pathway: Emergencies 2, "Surgical emphysema and persistent air leak".
+- Fistula after resection: less fluid, persistent pneumothorax or surgical emphysema; on CT a direct bronchus-to-pleura track in about half (Murota).
+- **Torsion**: under 0.4%, early; middle lobe after right upper lobectomy, lingula after upper-division segmentectomy. Collapse or consolidation in an unexpected place should raise it; contrast CT shows tapering vessels, a rotated bronchus and poor enhancement (Murota). Management: Emergencies 2, "Cardiac herniation and lobar torsion".
+
+### Viva points
+
+- Say the order aloud, then the device list, before the lungs: examiners want the tube in the bronchus and the line in the artery found first.
+- A pneumothorax on a supine film is at the base. Say "deep sulcus" and ask for an erect film, ultrasound or CT.
+- A balloon marker can look right on the film and be wrong on CT (96.8% against 38.1%).
+- The lateral film locates a valve; the frontal one often cannot.
+- After pneumonectomy the trend matters more than one film: a level should only go up, and the trachea should only move towards the space.
+- A new opacity in an odd place early after upper lobectomy is torsion until proved otherwise.
+
+### Not found or not checked
+
+- Boiselle 1999 and 2002, Tsukada and Stark 1997 and Kim 2002: figures above come from teaching-file summaries.
+- A radiology source on the film appearance of mediastinal drains, epicardial wires or annuloplasty rings.
+- Any threshold of mediastinal widening that predicts bleeding after cardiac surgery.
+- Normal post-lobectomy shift, hyperinflation and rib crowding: not described in Murota; the left panel of f86_after_lobectomy draws them from first principles.
