@@ -49603,6 +49603,216 @@ def k26_clavien():
     return svg(y + 40, b)
 
 
+# ---- figs_K14.py
+
+
+
+def _k28_tile(x, y, w, h, head, lines_, cls):
+    b = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" class="f-{cls}"/>'
+    b += T(x + 12, y + 22, head, 'f-h', 'start')
+    b += T(x + 12, y + 42, lines_, 'f-s', 'start')
+    return b
+
+
+def k28_checklist():
+    """One-screen checklist before separation from bypass (2024 CPB guideline; TSRA ch. 47, 49, 55; Gillham 2023)."""
+    b = T(12, 22, 'Before coming off bypass: one-screen checklist', 'f-h', 'start')
+    b += T(12, 41, 'Plain: physiology. Blue: pressures and TOE. Amber: local practice (no source found). Green: the recommendation.', 'f-s', 'start')
+    tiles_ = [
+        ('Temperature', ['Nasopharyngeal about 36°C (35 to 37)', 'Oxygenator outlet 37°C or less (I A)',
+                         'Rewarm slowly: 0.3 to 0.5°C per minute'], 'b0'),
+        ('Rhythm, rate, pacing wires', ['Optimise rate and rhythm; pace at 90 to 100', 'Check capture on atrial and ventricular wires',
+                                        'Threshold under 5 mA acceptable (Gillham)'], 'b0'),
+        ('Ventilation', ['Ventilator on, confirmed aloud', 'Not ventilated during the clamp (III A)',
+                         'How to re-expand the lungs: local practice'], 'b0'),
+        ('De-airing', ['Head down, fill, ventilate, root vent', 'TOE: no residual air before weaning',
+                       'Then the vent comes off'], 'b0'),
+        ('Potassium, calcium, glucose', ['K over 6.5 to 7: MUF, calcium or insulin', 'Low Ca: CaCl2 5 to 15 mg/kg if needed',
+                                         'Glucose under 10 mmol/L (I B)'], 'b0'),
+        ('Haematocrit, pH, lactate', ['On CPB: HCT under 18% transfuse (I C)', 'Correct pH; lactate over 4: more bleeding',
+                                      'Lactate over 3 at 6 h: OR 3.28'], 'b0'),
+        ('Pressures', ['MAP under 65 for 10 min after CPB:', 'more dialysis (OR 1.12)',
+                       'Fill: CVP or wedge 18 to 20 (AVR LVH 15 to 18)'], 'b1'),
+        ('TOE', ['LV and RV function before and after (I B)', 'Valve result; new wall motion defect',
+                 'Cannulas, aorta, residual air'], 'b1'),
+        ('Team, lines, alarms', ['Transducers zeroed, alarms on', 'Vents and suckers off, cardioplegia clamped',
+                                 'Local practice: not in any source read'], 'warn'),
+        ('The rule', ['Checklist before every wean: I C', 'Guideline list in its appendix: adapt',
+                      'locally; failed wean: see the algorithm'], 'ok'),
+    ]
+    w, h = 345, 96
+    for i, (head, ls, cls) in enumerate(tiles_):
+        x = 10 + (i % 2) * (w + 10)
+        y = 54 + (i // 2) * (h + 8)
+        b += _k28_tile(x, y, w, h, head, ls, cls)
+    y = 54 + 5 * (h + 8) + 12
+    b += T(12, y, 'Drawn for these notes from the 2024 EACTS/EACTAIC/EBCP CPB guideline (full text), TSRA ch. 47, 49 and 55,', 'f-s', 'start')
+    b += T(12, y + 16, 'Gillham BJA Educ 2023 and the StatPearls CPB page.', 'f-s', 'start')
+    return svg(y + 28, b)
+
+
+def k28_timeline():
+    """Separation as a sequence: flow down while the heart takes over, then decannulation (arrangement schematic)."""
+    b = T(12, 22, 'Separation: the pump hands the output back to the heart', 'f-h', 'start')
+    b += T(12, 41, 'Arrangement schematic. The sources give no step sizes or times, so none are drawn.', 'f-s', 'start')
+    x0, x1, ytop, ybot = 90, 700, 70, 230
+    b += line(x0, ybot, x1, ybot) + line(x0, ytop - 10, x0, ybot)
+    b += T(x0 - 8, ytop + 4, 'Full', 'f-s', 'end') + T(x0 - 8, ybot, 'None', 'f-s', 'end')
+    b += T(30, 152, 'Output', 'f-s', 'middle')
+    # pump flow: full, then down in steps, then off
+    pts = [(x0, 80), (200, 80), (200, 115), (265, 115), (265, 150), (330, 150), (330, 185), (395, 185), (395, ybot)]
+    d = 'M' + ' L'.join(f'{x} {y}' for x, y in pts)
+    b += f'<path d="{d}" class="f-cut"/>'
+    b += T(110, 72, 'Pump flow', 'f-n', 'start')
+    # heart output rises
+    b += f'<path d="M200 {ybot - 4} C260 {ybot - 20} 330 110 420 88 L{x1} 86" class="f-duct"/>'
+    b += T(560, 78, "Heart's own output", 'f-n', 'middle')
+    # markers
+    b += line(200, ytop - 10, 200, ybot, 'f-dash') + line(395, ytop - 10, 395, ybot, 'f-dash')
+    b += T(204, ytop - 14, 'Venous line partly clamped', 'f-s', 'start')
+    b += T(399, ybot - 8, 'Venous line fully', 'f-s', 'start')
+    b += T(399, ybot + 16, 'clamped; pump off', 'f-s', 'start')
+    b += T(550, 165, ['Between the dashed lines:', 'pump flow comes down in steps', 'as venous drainage is cut'], 'f-s', 'middle')
+    # watch band
+    yb = 262
+    b += box(10, yb, 345, 70, ['Fill from the reservoir to the top of', 'the Starling curve; the stiff ventricle',
+                               'needs preload in a narrow range'], 'b0', 'f-s')
+    b += box(365, yb, 345, 70, ['Watch: arterial trace and MAP, CVP and', 'PA or wedge, ECG and ST, TOE LV and RV',
+                                'size and function, valves, air'], 'b1', 'f-s')
+    # after: decannulation strip
+    ys = yb + 88
+    b += T(12, ys, 'Then, in this order', 'f-h', 'start')
+    steps = [('Venous', 'cannula out'), ('Root vent', 'out'), ('Protamine;', 'suckers off'), ('Check', 'filling'),
+             ('Aortic', 'cannula out'), ('Circuit kept', 'to closure')]
+    w = 104
+    for i, (a, c) in enumerate(steps):
+        x = 10 + i * (w + 15.2)
+        cls = 'warn' if i == 2 else ('ok' if i == 5 else 'b0')
+        b += box(x, ys + 12, w, 48, [a, c], cls, 'f-s')
+        if i < 5:
+            b += arrow(x + w + 1, ys + 36, x + w + 14, ys + 36)
+    y = ys + 84
+    b += T(12, y, 'Drawn for these notes from the StatPearls CPB page (read online), TSRA ch. 49 and 116 (Cardiac 14, 17), k21 (Strobel)', 'f-s', 'start')
+    b += T(12, y + 16, 'and the 2024 EACTS/EACTAIC/EBCP CPB guideline (suction off with protamine, IIa C; circuit kept to closure, I C).', 'f-s', 'start')
+    return svg(y + 28, b)
+
+
+def k28_algorithm():
+    """Difficult weaning in three steps (2024 CPB guideline, Figure 2 and Recommendation Table 55), new layout."""
+    b = T(12, 22, 'Difficult weaning: three steps (2024 EACTS/EACTAIC/EBCP CPB guideline)', 'f-h', 'start')
+    b += T(12, 41, 'Difficult = rising vasoactive or inotropic doses, a failed first attempt, or a device needed to separate.', 'f-s', 'start')
+    # step 1
+    b += f'<rect x="10" y="56" width="52" height="64" rx="9" class="f-b1"/>' + T(36, 96, '1', 'f-big')
+    b += box(72, 56, 638, 64, ['Optimise preload and afterload for cardiac output and MAP (TOE, or look at the RV)',
+                               'Optimise heart rate and rhythm'], 'b0', '')
+    b += arrow(360, 120, 360, 152)
+    b += T(372, 141, 'still cannot wean', 'f-s', 'start')
+    # step 2
+    b += f'<rect x="10" y="154" width="52" height="50" rx="9" class="f-b1"/>' + T(36, 187, '2', 'f-big')
+    b += box(72, 154, 638, 50, 'Evaluate structural and dynamic abnormalities (TOE central)', 'b0', 'f-h')
+    b += arrow(220, 204, 190, 228) + arrow(560, 204, 590, 228)
+    b += box(10, 230, 340, 92, ['Structural', 'intracardiac shunt · valve regurgitation', 'paraprosthetic leak · occluded graft'], 'b1', '')
+    b += box(370, 230, 340, 92, ['Dynamic', 'LV dysfunction · RV dysfunction', 'diastolic dysfunction'], 'b1', '')
+    b += arrow(180, 322, 180, 340) + arrow(540, 322, 540, 340)
+    b += box(10, 342, 340, 44, 'Surgical revision, if indicated', 'warn', 'f-h')
+    b += box(370, 342, 340, 44, ['Drugs per guideline or local protocol', '(inotropes or vasopressors first line, I A)'], 'b0', 'f-s')
+    b += arrow(360, 390, 360, 424)
+    b += T(372, 404, 'still cannot wean with preload, afterload, rate, rhythm', 'f-s', 'start')
+    b += T(372, 419, 'and contractility optimised', 'f-s', 'start')
+    # step 3
+    b += f'<rect x="10" y="428" width="52" height="50" rx="9" class="f-b1"/>' + T(36, 461, '3', 'f-big')
+    b += box(72, 428, 638, 50, 'Consider short-term mechanical circulatory support (IIa B)', 'warn', 'f-h')
+    # recommendations
+    y = 500
+    b += T(12, y, 'Recommendations', 'f-h', 'start')
+    recs = [('I C', 'Checklist before weaning'), ('I B', 'Multidisciplinary approach'),
+            ('III B', 'Do not force the wean with high-dose drugs'), ('IIa B', 'Short-term MCS in difficult weaning')]
+    for i, (cl, txt) in enumerate(recs):
+        x = 10 + (i % 2) * 355
+        yy = y + 12 + (i // 2) * 38
+        cls = 'warn' if cl.startswith('III') else 'ok'
+        b += f'<rect x="{x}" y="{yy}" width="58" height="30" rx="7" class="f-{cls}"/>' + T(x + 29, yy + 20, cl, 'f-n')
+        b += T(x + 68, yy + 20, txt, '', 'start')
+    y = y + 100
+    b += T(12, y, 'Predictors: low LVEF; mitral, aortic or tricuspid regurgitation; urgent surgery; long CPB (Denault);', 'f-s', 'start')
+    b += T(12, y + 16, 'female sex, diastolic dysfunction (Bernard). Redrawn in a new layout from the guideline text, Figure 2 and Table 55.', 'f-s', 'start')
+    return svg(y + 28, b)
+
+
+def k28_patterns():
+    """LV failure, RV failure, vasoplegia and hypovolaemia: pressures, output, resistance, TOE and first action."""
+    b = T(12, 22, 'Failing to wean: read the pattern before reaching for a drug', 'f-h', 'start')
+    cols = [('', 10, 110), ('MAP', 120, 56), ('CVP', 176, 56), ('Wedge', 232, 60), ('CI', 292, 52),
+            ('SVR', 344, 56), ('TOE', 400, 170), ('First action', 570, 140)]
+    y0 = 36
+    for name, x, w in cols:
+        b += T(x + w / 2, y0 + 14, name, 'f-h')
+    rows = [
+        ('LV failure', ['↓ low'], ['↑ high'], ['↑ high'], ['↓ low'], ['↑ high'],
+         ['Poor LV contraction,', 'global or new regional'], ['Inotrope by SVR;', 'IABP; then MCS'], 'b0'),
+        ('RV failure', ['↓ low *'], ['↑ high'], ['normal', 'or low'], ['↓ low'], ['not', 'stated'],
+         ['Dilated RV, septum to', 'the left, small LV;', 'TAPSE under 1.7 cm'], ['iNO or prostacyclin;', 'milrinone + pressor;', 'do not overfill'], 'b1'),
+        ('Vasoplegia', ['↓ low'], ['normal', 'or low'], ['normal', 'or low'], ['normal', 'or ↑'], ['↓ low', 'under 800'],
+         ['Good function, filled', '(inferred)'], ['Alpha-1 agonist or', 'vasopressin (I C);', 'methylene blue (IIa B)'], 'warn'),
+        ('Hypovolaemia', ['↓ low'], ['↓ low'], ['↓ low'], ['↓ low'], ['normal'],
+         ['Small, underfilled', 'ventricles (inferred)'], ['Volume'], 'ok'),
+    ]
+    y = y0 + 26
+    rh = 66
+    for r in rows:
+        name, *cells, cls = r
+        b += f'<rect x="10" y="{y}" width="700" height="{rh - 6}" rx="8" class="f-{cls}"/>'
+        b += T(20, y + 34, name, 'f-h', 'start')
+        for (cname, x, w), cell in zip(cols[1:], cells):
+            n = len(cell)
+            ty = y + (rh - 6) / 2 - (n - 1) * 8.5 + 5
+            if cname in ('TOE', 'First action'):
+                b += T(x + 6, ty, cell, 'f-s', 'start')
+            else:
+                b += T(x + w / 2, ty, cell, 'f-s' if n > 1 else '')
+        y += rh
+    b += T(12, y + 8, 'Sources: shock profiles, TSRA ch. 116 (Cardiac 17); RV failure, TSRA Primer right heart chapter (Cardiac 13); vasoplegia', 'f-s', 'start')
+    b += T(12, y + 24, 'SVR under 800 from the FRCS Atlas draft (unchecked); drug classes, 2024 CPB guideline 9.4. * RV failure MAP is the', 'f-s', 'start')
+    b += T(12, y + 40, 'low-output picture (inferred); TOE in vasoplegia and hypovolaemia inferred. LV row as "cardiogenic shock" in TSRA ch. 116.', 'f-s', 'start')
+    return svg(y + 52, b)
+
+
+def k28_after():
+    """From pump off to chest closed: decannulation, protamine, MUF, residual blood, circuit kept ready."""
+    b = T(12, 22, 'After separation: protamine and keeping the way back open', 'f-h', 'start')
+    seq = [('Venous cannula out', ['Purse-string left', 'untied until the', 'aortic cannula is out'], 'b0'),
+           ('Protamine', ['Under 1.0 of the', 'initial heparin (I B)', 'Slow infusion'], 'warn'),
+           ('Suckers off', ['Stop cardiotomy', 'suction as it starts', '(IIa C)'], 'warn'),
+           ('Aortic cannula out', ['After filling is', 'checked'], 'b0')]
+    w = 160
+    for i, (h, ls, cls) in enumerate(seq):
+        x = 10 + i * (w + 20)
+        b += f'<rect x="{x}" y="40" width="{w}" height="104" rx="9" class="f-{cls}"/>'
+        b += T(x + w / 2, 64, h, 'f-h') + T(x + w / 2, 86, ls, 'f-s')
+        if i < 3:
+            b += arrow(x + w + 2, 92, x + w + 18, 92)
+    # reactions
+    y = 162
+    b += T(12, y, 'Protamine reactions (TSRA ch. 49; PBM 2024)', 'f-h', 'start')
+    rx = [('Type I', 'Hypotension from fast injection', 'Stop, support', 'b0'),
+          ('Type II', 'Anaphylaxis (IgE)', 'Stop; steroid, antihistamine', 'b1'),
+          ('Type III', 'Pulmonary vasoconstriction, RV failure', 'Stop, re-heparinise, back on bypass', 'warn')]
+    for i, (t, what, act, cls) in enumerate(rx):
+        yy = y + 12 + i * 40
+        b += f'<rect x="10" y="{yy}" width="700" height="34" rx="7" class="f-{cls}"/>'
+        b += T(22, yy + 22, t, 'f-h', 'start') + T(100, yy + 22, what, '', 'start') + T(700, yy + 22, act, 'f-s', 'end')
+    # then
+    y = y + 12 + 3 * 40 + 14
+    b += box(10, y, 225, 82, ['MUF (or CUF + MUF) in', 'high-risk or anaemic', 'patients (I A)'], 'b1', 'f-s')
+    b += box(247, y, 225, 82, ['Return the residual circuit', 'volume (I C); processed', 'return (IIa B)'], 'b1', 'f-s')
+    b += box(485, y, 225, 82, ['Circuit working, lines on the', 'table, until the chest is closed', '(I C); heparinise if back on'], 'ok', 'f-s')
+    y += 100
+    b += T(12, y, 'Not found in a source read: protamine test dose, ACT target after reversal (local practice).', 'f-s', 'start')
+    b += T(12, y + 16, 'The old 1 mg per 100 IU rule is superseded. Drawn for these notes from the 2024 EACTS/EACTAIC/EBCP', 'f-s', 'start')
+    b += T(12, y + 32, 'CPB and PBM guidelines and the StatPearls CPB page.', 'f-s', 'start')
+    return svg(y + 44, b)
+
+
 # ---- figs_E1.py
 """Figures for the Emergencies page "Airway emergencies" (em1). Original schematics drawn from the notes."""
 
