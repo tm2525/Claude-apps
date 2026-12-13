@@ -761,3 +761,40 @@ After cardioplegia, over 6.5 to 7 mmol/L: consider ultrafiltration, calcium or i
 - Steroids in vasoplegia; rhythm management specific to RV failure.
 - A guideline statement on stroke imaging and thrombectomy after cardiac surgery (Atlas draft and a scoping review only).
 - Still marked unchecked in the notes: the vasoplegia figures, the systolic 120 to 130 target for medical bleeding, the RV pressure figures, the tamponade-in-dissection drainage rule, the no-thrombolysis rule in dissection.
+
+
+## Gaps filled (13 December 2026): where to put the internal paddles
+
+Added 13 December 2026 from: Karapanagiotidis GT, Gukop PS, Zakkar M, Tossios P, Leventis F, Ntontos G, Sarsam MAI. Combination of internal (epicardial) and external (transthoracic) defibrillation during heart surgery. Indian J Thorac Cardiovasc Surg 2020;36(2):163-5 (published online 26 November 2019; PMC7525868), PMC full text read through a web extraction tool, with the key numbers asked for twice. Figure 4 caption of a World Journal of Emergency Surgery review, "Emergency department thoracotomy for the critically injured patient: objectives, indications, and outcomes" (World J Emerg Surg 2006;1:4; doi:10.1186/1749-7922-1-4), caption only (the article text was not opened). OpenAnesthesia, "Factors affecting defibrillation" (Cronin J, Ing RJ; updated 3 March 2026), page read; its open-chest energy is cited to Tacker 1978, which was not read. CALS-ANZ 2022 (Karcher C, et al. Crit Care Resusc 2022;24:218-23; PMC10692601), resternotomy section read. The STS 2017 expert consensus and the ERC 2021 special circumstances guideline were not obtained in this round, and neither of the pages read states where to put the paddles in those documents. This fills "Where on the heart to place the paddles: no source found" in section 1.
+
+### Placement
+
+| Point | Detail | Source |
+|---|---|---|
+| The two positions | One paddle on the right atrium, the other on the left ventricle | Karapanagiotidis 2019, citing Kimura 1986 ("internally the paddles should be placed to the right atrium and to the left ventricle") |
+| Front and back | Paddles on the anterior and posterior aspects of the heart, so the heart lies between them | WJES 2006 ED thoracotomy review, Figure 4 caption |
+| Putting the two together | Right paddle flat on the right atrium at the front; left paddle slid behind the left ventricle | Arrangement inferred from the two sources above; not stated as one sentence in either |
+| Pleural adhesions (redo) | Where the right pleura was densely stuck to the atrium, the paddle was put on the pleura over the right atrium and still worked | Karapanagiotidis 2019 (4 cases) |
+| Grafts | Keep the paddles off the distal anastomoses | Already in section 1 (TSRA Primer) |
+
+### Energy and paddle size
+
+| Source | Energy | Paddle |
+|---|---|---|
+| CALS-ANZ 2022 | 20 J with internal pads at resternotomy if shockable | - |
+| Karapanagiotidis 2019 | Routine 30 J; "optimal initial energy for open-chest defibrillation is 10 to 30 J" (citing Lown 2002) | 5 cm diameter |
+| OpenAnesthesia 2026 | 5 to 20 J with internal paddles (citing Tacker 1978) | - |
+| Already in section 1 | 10 to 20 J rising if needed (TSRA Primer); 5 J on bypass (LITFL, secondary) | - |
+
+### Combined internal and external shocks (Karapanagiotidis 2019)
+
+- 32 patients with VF during heart surgery (6 redo), shocked after the clamp came off, at over 30°C, after de-airing and correction of potassium and acid-base.
+- One paddle internal on the right atrium; the other external on the chest under the nipple, centred in the left fifth intercostal space over the apex. Both 5 cm.
+- A single 30 J shock worked in 29 of 32 (90%); the other 3 needed a second 30 J shock; VF recurred on bypass in 1 (3%).
+- Use: a redo, where the left ventricle would otherwise need dissecting free to reach it. They mark the external paddle with a silk stitch so it is not used inside the chest.
+
+!fig f95_paddles | Internal defibrillation at resternotomy: one paddle on the right atrium at the front, the other behind the left ventricle, off the grafts; energies from each source, and the combined internal (right atrium) and external (apex) option for redos. Drawn for these notes from Karapanagiotidis 2019 (citing Kimura 1986), the WJES 2006 figure caption, CALS-ANZ 2022 and OpenAnesthesia; the front-and-back arrangement is schematic
+
+### Viva line
+
+"Paddles on the right atrium and behind the left ventricle, with the heart between them, off the grafts; 20 J (CALS), range 10 to 30 J; 5 J on bypass. In a redo where the left ventricle is stuck down, one internal paddle on the right atrium and one external pad over the apex: 30 J worked first time in 90%."

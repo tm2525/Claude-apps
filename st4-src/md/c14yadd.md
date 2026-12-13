@@ -1343,3 +1343,93 @@ Pooled odds ratios (CPB guideline 2024, sections 10.1 and 10.2; confidence inter
 - "Why not just go colder?" Diminishing metabolic return, longer bypass, coagulopathy, inflammation; meta-analyses link deep arrest to more stroke and death than moderate arrest with ACP, and GOT ICE found low-moderate non-inferior for cognition with less transfusion at high-moderate.
 - "Unilateral or bilateral?" Unilateral works through a complete circle of Willis; image the circle, watch bilateral NIRS, add the left carotid (and subclavian) if the ring is incomplete, desaturation occurs, or arrest is long.
 - "RCP: what limits it?" Pressure (keep internal jugular about 20 mmHg, no more than about 25), jugular valves and venous run-off; only 3 to 5% returns through the arch vessels. It flushes debris and air and keeps the brain cold.
+
+## Gaps filled (13 December 2026): cardioplegia dose volumes in practice
+
+Added 13 December 2026 from: Caputo M, Dihmis WC, Bryan AJ, Suleiman M-S, Angelini GD. Warm blood hyperkalaemic reperfusion ("hot shot") prevents myocardial substrate derangement in patients undergoing coronary artery bypass surgery. Eur J Cardiothorac Surg 1998;13(5):559-64 (academic.oup.com/ejcts/article/13/5/559/418042), full text (HTML) read through a web extraction tool. An evidence table on Oxford Academic comparing blood with crystalloid cardioplegia (academic.oup.com/view-large/11793540; the parent article is not named on that page), read through the same tool: it gives the protocols of Ovrum 2004, Martin 1994, Sirlak 2003, Shanewise 1998, Elwatidy 1999 and Jacquet 1999 as summarised by its authors, so these are second-hand. Ginther RM Jr, Gorney R, Forbess JM. Use of del Nido cardioplegia solution and a low-prime recirculating cardioplegia circuit in pediatrics. J Extra Corpor Technol 2013;45(1):46-50 (PMC4557463), PMC full text read through the tool. This fills the gap left in Cardioplegia in depth 2 and 3 ("dose volumes in mL/kg for St Thomas' crystalloid ... not found"; "clinical induction volumes in mL/kg for Buckberg: not found"). For comparison only, not prescribing; follow the unit protocol.
+
+### What could and could not be found
+
+- No product label, Hearse paper or original Buckberg paper giving a mL/kg dose was readable. The Plegisol label gives no volume (part 2). The original Buckberg protocols remain unread.
+- What the trials actually gave is below. Most adult protocols use a fixed first dose of about 500 to 1000 mL, then 200 to 500 mL repeats every 20 to 30 minutes, or after each distal anastomosis. The only weight-based adult dose found was 10 to 15 mL/kg (Sirlak).
+
+### Blood cardioplegia (Buckberg-type 4:1 and St Thomas'-based blood)
+
+| Study | Induction | Maintenance | Terminal warm ("hot shot") | Notes |
+|---|---|---|---|---|
+| Caputo 1998 (Bristol, full text) | 1 L at 10 to 12°C into the aortic root under pressure | 300 mL every 30 min, or sooner if electrical activity returns | 500 mL at 37°C over 2 min at 50 mmHg root pressure, just before the clamp comes off | Blood 4:1 with St Thomas' No. 1, potassium topped up to 20 mM; systemic 32°C |
+| Elwatidy 1999, warm group (table) | 1 L of 4:1 blood at 37°C, potassium 16 mEq/L | Tepid retrograde, potassium 8 mEq/L | 1 L warm retrograde | Second-hand |
+| Elwatidy 1999, cold group (table) | 1 L cold, potassium 16 mEq/L, with topical cooling | 500 mL retrograde every 20 min | 1 L warm at the end | Second-hand |
+| Shanewise 1998 (table) | 600 mL antegrade plus 600 mL retrograde | 200 mL retrograde every 20 min, plus 100 mL down each graft | Not stated | 4:1 blood to Plegisol; systemic 25°C |
+| Ovrum 2004, blood group (table) | 500 to 800 mL, potassium 20 mmol/L, 6 to 10°C | 100 to 300 mL more if electrical activity returned | Not stated | Mean total about 817 mL |
+| Sirlak 2003, blood group (table) | 10 to 15 mL/kg antegrade, 32 to 34°C, potassium 16 mEq/L | 400 mL every 20 min | Not stated | Second-hand |
+| McCann 2006 (pigs; already in part 3) | 1 L at 37°C, 70 to 80 mmHg, 200 to 250 mL/min | 1 L cold, then 150 mL/min at 30 to 40 mmHg | 3 min at 37°C | Experimental |
+
+### Crystalloid cardioplegia
+
+| Study | Induction | Maintenance | Notes |
+|---|---|---|---|
+| Elwatidy 1999 (table) | 1 L antegrade at 4°C, potassium 10 mEq/L | 250 mL after each distal anastomosis | Second-hand |
+| Martin 1994 (table) | 1 L cold (8°C, potassium 23 mEq/L), intermittent antegrade | Intermittent doses with slush | Systemic 28°C |
+| Jacquet 1999 (table) | 500 mL antegrade (potassium 14 mEq/L) plus 500 mL retrograde | 500 mL every 60 min | Systemic hypothermia |
+| Ovrum 2004 (table) | 500 to 800 mL at 4 to 6°C | 100 to 300 mL if activity returned | Mean total about 810 mL |
+| Sirlak 2003 (table) | 10 to 15 mL/kg antegrade at 4 to 6°C, potassium 16 mEq/L | 400 mL every 20 min | Second-hand |
+
+!fig f95_cp_doses | First (induction) dose of cardioplegia in the published protocols found, blood and crystalloid, in mL: most adult protocols give a fixed 500 to 1000 mL first dose. Drawn for these notes from Caputo 1998 (full text) and the protocols in an Oxford Academic evidence table (second-hand); del Nido maximum from Matte 2012 (part 3)
+
+### Paediatric del Nido doses (Ginther 2013)
+
+Adds to the adult del Nido dosing in part 3 (Matte 2012: 20 mL/kg, 10 mL/kg if under 30 min, maximum about 1 L).
+
+| Item | Detail |
+|---|---|
+| First dose | 20 mL/kg, single, cold (4 to 6°C at the bag), antegrade; capped at 1200 mL |
+| Larger first dose | 25 mL/kg for a hypertrophied ventricle or other reasons the surgeon expects poor distribution; 30 to 40 mL/kg prepared if needed |
+| Aortic regurgitation | If arrest fails through an incompetent valve, 10 mL/kg directly into each coronary ostium |
+| Root pressure | 30 to 40 mmHg in neonates and infants, 40 to 50 mmHg in children and small adults (circuit pressure 70 to 90 mmHg) |
+| Redosing | Only for aortic regurgitation or ischaemic time over 120 min: 10 to 20 mL/kg about every 90 to 120 min; not given routinely if the ECG stays silent |
+| Single-dose rate | 90% (275 of 304) of cross-clamp patients in their 2010 audit had one dose |
+
+### Viva lines
+
+- "How much cardioplegia do you give?" There is no single standard. Published adult protocols give about 1 L first (Caputo; Elwatidy), or 10 to 15 mL/kg (Sirlak), with 200 to 500 mL every 20 to 30 minutes and a 500 mL to 1 L warm terminal dose if used. del Nido is 20 mL/kg to about 1 L, once.
+- Caputo's hot shot: 500 mL at 37°C over 2 minutes at 50 mmHg, just before unclamping.
+
+## Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism
+
+Added 13 December 2026 from: Mora-Mangano C, Chow JL, Kanevsky M. Cardiopulmonary bypass and the anesthesiologist. Chapter 22 of a cardiac anaesthesia textbook (read from a university teaching copy, mcgill.ca file "wk_6a_kaplan_22_cpb1.pdf"; the book and edition are not named in the file), page 540 read through a web extraction tool. It gives the Mills and Ochsner settings second-hand. Guy TS, Kelly MP, Cason B, Tseng E. Retrograde cerebral perfusion and delayed hyperbaric oxygen for massive air embolism during cardiac surgery. Interact CardioVasc Thorac Surg 2009;8:382-3 (case report; read from a copy on the UHMS site). van der Zee MP, Koene BM, Mariani MA. Fatal air embolism during cardiopulmonary bypass: analysis of an incident and prevention measures. Interact CardioVasc Thorac Surg 2014;19(5):875-7, full text (HTML) read. Hubara E, Motro Feingold I, Skourikhin Y, et al. Cerebral air embolism in pediatric patients undergoing cardiac surgery. J Cardiothorac Surg 2024;19:655 (PMC11661006), full text read through the tool. Deniz H, Gedik HS, Korkmaz K. Açık kalp cerrahisinde masif hava embolisi [Massive air embolism during open heart surgery]. Düzce Tıp Dergisi 2011;13(1):61-2 (Turkish case report, read through the tool). All the reports are case reports or small series: there is no trial. This adds to De-airing the heart (5), which says the flow, temperature and duration of retrograde perfusion, the barbiturate dose and the blood pressure target in Mills and Ochsner were not found; the original paper itself is still read as an abstract only.
+
+### Settings reported
+
+| Source | Route | Flow | Temperature | Duration | Other measures | Outcome |
+|---|---|---|---|---|---|---|
+| Mills and Ochsner 1980, as quoted by Mora-Mangano | SVC | 1.2 L/min | 20°C | 1 to 2 min | Pressure not stated | Used in 5 of 8 massive emboli; none of the 5 had neurological injury |
+| Guy 2009 | Retrograde (coronary sinus) cardioplegia cannula put into the SVC pointing towards the head, SVC snared | About 200 mL/min of cold blood from the cardioplegia circuit, bypass off, ascending aortic vent on to aspirate air | Cold cardioplegia blood, then cooled to 28°C (they call cooling optional) | 1 min (they call it arbitrary) | Deep head-down; delayed hyperbaric oxygen on day 1 (2.8 ATA for 30 min, then 2.0 ATA for 60 min) | Seizure at a few hours (phenytoin), global cortical depression on day 1, full neurological recovery |
+| Hubara 2024 (child, patient 6) | SVC cannula, root vented through the cardioplegia site | 35% of full flow, stated as 120 mL/kg, with no systemic perfusion | Not stated | 3 min | Hyperbaric oxygen as early as possible (their first session is usually 6 hours) | Series of 6 children: 3 minimal deficit, 3 substantial damage |
+| Deniz 2011 | SVC cannula | About 500 mL/min | Not stated | 5 min | High-dose pentobarbital, high-dose prednisolone, mannitol, carotid massage, 100% oxygen; hyperbaric oxygen suggested within 5 hours | Case report |
+| van der Zee 2014 | Retrograde perfusion considered and rejected by the team | - | Cooled to 30°C | - | Deep head-down, higher PaO2, MAP raised to about 70 mmHg with noradrenaline, steroids, ice to the head | Brain swelling on CT; died on day 3 |
+
+The safety limit Guy gives: keep retrograde perfusion to 1 to 2 minutes in a normothermic patient, to avoid warm ischaemia.
+
+!fig f95_rcp_air | Retrograde perfusion through the SVC after massive arterial air: pump stopped, SVC snared, cold oxygenated blood driven up the jugular veins so that air leaves the cerebral arteries backwards and out through an aortic vent or stab; settings from the reports found. Arrangement schematic, drawn for these notes from Mills and Ochsner 1980 (as quoted by Mora-Mangano), Guy 2009 and Hubara 2024
+
+### The textbook sequence (Mora-Mangano, page 540)
+
+1. Stop bypass; aspirate as much gas as possible from the aorta and heart.
+2. Steep head-down.
+3. Clear the air from the arterial line.
+4. Once bypass restarts, begin or deepen hypothermia to 18 to 27°C while the operation is finished.
+5. Clear gas from the coronary circulation before coming off.
+6. Steroids to try to limit cerebral oedema (no dose given).
+7. Prophylactic phenytoin "seems reasonable", because seizures after brain ischaemia go with worse outcomes.
+8. Moderate hypertension (no number given).
+9. Hyperbaric oxygen: dramatic recovery is reported even when started up to 26 hours after the event; no prospective cardiac surgical study; consider immediate transfer.
+
+### Barbiturates and blood pressure: what is and is not known
+
+- Barbiturate: Mills and Ochsner advised deep barbiturate anaesthesia (abstract), and Mills and Harmon advised thiopental to EEG silence (letters, already in the emergencies tab). The only named drug in a case was "high-dose" pentobarbital (Deniz). No dose in mg/kg was found in any source read.
+- Blood pressure: "raise the blood pressure" (Mills and Ochsner abstract); "moderate hypertension" (Mora-Mangano); MAP about 70 mmHg in the fatal van der Zee case. No numeric target was found in a protocol.
+
+### Viva line
+
+"Mills and Ochsner described retrograde SVC perfusion at about 1.2 L/min of blood at 20°C for 1 to 2 minutes, with the aorta vented, then cooling on bypass, a raised blood pressure, steroids and deep barbiturate anaesthesia. Limit warm retrograde flow to 1 to 2 minutes. Hyperbaric oxygen is reported to help even when delayed. The evidence is case reports only."

@@ -12608,6 +12608,176 @@ def f94_decision():
     return svg(506, b)
 
 
+# ---- figs_F95.py
+
+
+
+def _f95_r(x, y, w, h, cls, rx=6):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def f95_cp_doses():
+    """First cardioplegia dose in published protocols (mL)."""
+    items = [
+        ('Caputo 1998, blood 4:1', 1000, 'b0'),
+        ('Elwatidy 1999, blood', 1000, 'b0'),
+        ('Shanewise 1998, blood (ante + retro)', 1200, 'b0'),
+        ('Ovrum 2004, blood', (500, 800), 'b0'),
+        ('Elwatidy 1999, crystalloid', 1000, 'ok'),
+        ('Martin 1994, crystalloid', 1000, 'ok'),
+        ('Jacquet 1999, crystalloid (ante + retro)', 1000, 'ok'),
+        ('Ovrum 2004, crystalloid', (500, 800), 'ok'),
+        ('del Nido, adult maximum (Matte 2012)', 1000, 'warn'),
+    ]
+    h, b = bars(items, ' mL', 1300, 'First dose: most adult protocols give a fixed 500 to 1000 mL', lab_w=300)
+    b += _f95_r(10, h, 700, 70, 'b1', 8)
+    b += T(22, h + 22, 'Weight-based: Sirlak 2003 gave 10 to 15 mL/kg (blood or crystalloid); del Nido 20 mL/kg (10 if under 30 min).', 'f-s', 'start')
+    b += T(22, h + 40, 'Repeats: 200 to 500 mL every 20 to 30 min, or after each distal. Hot shot (Caputo): 500 mL, 37°C, 2 min, 50 mmHg.', 'f-s', 'start')
+    b += T(22, h + 58, 'All except Caputo 1998 and Matte 2012 are second-hand (from an evidence table). Not for prescribing.', 'f-s', 'start')
+    return svg(h + 82, b)
+
+
+def f95_rcp_air():
+    """Retrograde SVC perfusion after massive arterial air: route and reported settings."""
+    b = T(12, 22, 'Massive arterial air: retrograde perfusion through the SVC (arrangement schematic)', 'f-h', 'start')
+    # head and brain
+    b += '<ellipse cx="200" cy="96" rx="70" ry="52" class="f-b1"/>'
+    b += T(200, 82, 'Brain', 'f-h') + T(200, 100, ['air in the', 'cerebral arteries'], 'f-s')
+    # jugular (venous) path: SVC up to head
+    b += '<path d="M150 330 L150 220 C150 180 160 160 170 140" class="f-vessel" style="stroke-width:9;opacity:.35"/>'
+    b += arrow(150, 300, 150, 230) + arrow(156, 200, 168, 150)
+    b += T(118, 262, ['SVC and', 'jugular', 'veins'], 'f-s', 'end')
+    # carotid (arterial) path: head down to aorta
+    b += '<path d="M232 142 C244 170 250 190 250 214 L250 258" class="f-vessel" style="stroke-width:9"/>'
+    b += arrow(240, 160, 250, 210)
+    b += T(268, 186, ['Air leaves the carotids', 'backwards'], 'f-s', 'start')
+    # aortic arch and vent
+    b += '<path d="M250 258 C250 300 300 312 340 300 L340 380" class="f-vessel" style="stroke-width:11"/>'
+    b += '<circle cx="300" cy="306" r="7" class="f-warn"/>'
+    b += arrow(308, 312, 372, 384)
+    b += T(378, 398, ['Aortic vent on suction,', 'or a stab in the aorta'], 'f-s', 'start')
+    b += T(352, 340, 'Aorta', 'f-s', 'start')
+    # SVC snare and cannula
+    b += line(132, 318, 168, 318, 'f-cut')
+    b += T(176, 322, 'SVC snared', 'f-s', 'start')
+    b += '<path d="M60 380 L150 340" class="f-l" style="stroke-width:4"/>'
+    b += T(16, 400, ['Cold oxygenated blood into the', 'SVC cannula, pointing to the head'], 'f-s', 'start')
+    b += T(282, 62, ['Pump stopped,', 'arterial line clamped,', 'steep head-down'], 'f-s', 'start')
+    # settings table on right
+    x = 440
+    rows = [('Mills and Ochsner 1980*', '1.2 L/min, 20°C, 1 to 2 min', 'b0'),
+            ('Guy 2009 (case)', '~200 mL/min cold, 1 min; cool to 28°C', 'b1'),
+            ('Hubara 2024 (child)', '35% of full flow, 3 min', 'b1'),
+            ('Deniz 2011 (case)', '~500 mL/min, 5 min', 'b1')]
+    b += T(x, 62, 'Reported settings', 'f-h', 'start')
+    for i, (h, s, c) in enumerate(rows):
+        y = 74 + i * 56
+        b += _f95_r(x, y, 270, 48, c, 8)
+        b += T(x + 10, y + 20, h, 'f-h', 'start') + T(x + 10, y + 38, s, 'f-s', 'start')
+    b += box(x, 304, 270, 62, ['Normothermic: keep it to', '1 to 2 min (Guy 2009)'], 'warn', 'f-s')
+    b += T(12, 440, '* As quoted by Mora-Mangano (textbook chapter); the 1980 paper was read as an abstract only. Then: restart bypass,', 'f-s', 'start')
+    b += T(12, 456, 'cool, raise the pressure, steroids, deep barbiturate (no dose found), hyperbaric oxygen if available. Case reports only.', 'f-s', 'start')
+    return svg(470, b)
+
+
+def f95_paddles():
+    """Internal paddle placement at resternotomy."""
+    b = T(12, 22, 'Internal defibrillation: right atrium in front, left ventricle behind', 'f-h', 'start')
+    # sternotomy edges
+    b += '<path d="M60 50 L60 330" class="f-l" style="stroke-width:6;opacity:.35"/>'
+    b += '<path d="M400 50 L400 330" class="f-l" style="stroke-width:6;opacity:.35"/>'
+    b += T(230, 46, 'Open chest, seen from the head of the table (schematic)', 'f-s')
+    # posterior paddle (behind LV) drawn dashed first
+    b += '<ellipse cx="300" cy="230" rx="62" ry="40" class="f-track" stroke-dasharray="6 4"/>'
+    b += '<path d="M300 270 L340 340" class="f-dash" style="stroke-width:5"/>'
+    # heart
+    b += '<path d="M150 110 C200 80 290 90 330 140 C370 190 340 270 280 300 C230 320 170 300 150 250 C130 200 120 140 150 110 Z" class="f-b1"/>'
+    b += '<ellipse cx="160" cy="160" rx="40" ry="34" class="f-b0"/>'
+    b += T(178, 132, 'Right atrium', 'f-s', 'start')
+    b += T(245, 190, 'Right ventricle', 'f-s')
+    b += T(300, 252, 'LV (behind)', 'f-s')
+    # graft line
+    b += '<path d="M250 100 C262 150 268 200 262 250" class="f-vessel" style="stroke-width:4"/>'
+    b += T(258, 86, 'graft', 'f-s', 'start')
+    # anterior paddle on RA
+    b += '<circle cx="150" cy="176" r="22" class="f-warn"/>'
+    b += '<path d="M140 196 L100 330" class="f-l" style="stroke-width:5"/>'
+    b += T(150, 184, 'A', 'f-h')
+    b += T(300, 352, 'B: slid behind the LV', 'f-s', 'start')
+    b += T(66, 348, 'A: flat on the right atrium', 'f-s', 'start')
+    # right panel
+    x = 430
+    b += box(x, 60, 280, 74, ['Positions: right atrium and left', 'ventricle (Karapanagiotidis, citing', 'Kimura); front and back (WJES)'], 'b0', 'f-s')
+    b += box(x, 144, 280, 92, ['Energy: 20 J (CALS-ANZ 2022)', '10 to 30 J (Lown, via Karapanagiotidis)', '5 to 20 J (OpenAnesthesia)', '5 J on bypass (LITFL)'], 'b1', 'f-s')
+    b += box(x, 246, 280, 92, ['Redo option: A on the right atrium,', 'external pad over the apex (left 5th', 'space); 30 J first shock worked in', '29 of 32 (90%)'], 'ok', 'f-s')
+    b += T(12, 380, 'Keep the paddles off the grafts (TSRA Primer). Paddles 5 cm across in Karapanagiotidis. The front-and-back', 'f-s', 'start')
+    b += T(12, 396, 'arrangement combines the two sources and is schematic.', 'f-s', 'start')
+    return svg(410, b)
+
+
+def f95_femoral_triangle():
+    """Right femoral triangle, anterior view."""
+    b = T(12, 22, 'Right femoral triangle from the front (schematic, not to scale)', 'f-h', 'start')
+    asis, pub, apex = (90, 84), (600, 118), (340, 430)
+    # inguinal ligament
+    b += f'<path d="M{asis[0]} {asis[1]} Q340 128 {pub[0]} {pub[1]}" class="f-l" style="stroke-width:4"/>'
+    b += f'<circle cx="{asis[0]}" cy="{asis[1]}" r="7" class="f-b1"/>' + T(asis[0] - 6, asis[1] - 14, 'ASIS', 'f-s', 'start')
+    b += f'<circle cx="{pub[0]}" cy="{pub[1]}" r="7" class="f-b1"/>' + T(pub[0] + 4, pub[1] - 16, 'Pubic tubercle', 'f-s', 'middle')
+    b += T(470, 102, 'Inguinal ligament (base)', 'f-s', 'middle')
+    # sartorius band (lateral border) and adductor longus band (medial border)
+    b += f'<path d="M{asis[0]} {asis[1]} L{apex[0]} {apex[1]} L{apex[0] - 16} {apex[1] + 12} L{asis[0] - 16} {asis[1] + 10} Z" class="f-b1"/>'
+    b += f'<path d="M{pub[0]} {pub[1]} L{apex[0]} {apex[1]} L{apex[0] + 16} {apex[1] + 12} L{pub[0] + 16} {pub[1] + 10} Z" class="f-b1"/>'
+    b += T(150, 300, ['Sartorius', '(lateral border)'], 'f-s', 'end')
+    b += T(520, 300, ['Adductor longus', '(medial border)'], 'f-s', 'start')
+    b += T(apex[0], apex[1] + 36, 'Apex', 'f-s')
+    # femoral head (deep)
+    b += '<circle cx="318" cy="200" r="44" class="f-track" stroke-dasharray="5 4"/>'
+    b += arrow(150, 214, 296, 214) + T(20, 210, ['Femoral head', '(deep, palpable', 'on fluoroscopy)'], 'f-s', 'start')
+    # safe window shading over artery
+    b += '<rect x="306" y="128" width="24" height="112" rx="4" class="f-ok"/>'
+    # sheath around artery, vein, canal
+    b += '<path d="M300 126 L300 306 L424 306 L424 136" class="f-dash"/>'
+    b += T(362, 324, 'Femoral sheath', 'f-s')
+    # nerve (outside sheath)
+    b += '<path d="M282 122 L270 330" class="f-nerve" style="stroke-width:4"/>'
+    # artery and branches
+    b += '<path d="M318 70 L318 240" class="f-vessel" style="stroke-width:10"/>' + T(300, 64, 'External iliac a.', 'f-s', 'end')
+    b += '<path d="M318 240 L312 384" class="f-vessel" style="stroke-width:8"/>'
+    b += '<path d="M318 240 L292 360" class="f-vessel" style="stroke-width:6;opacity:.55"/>'
+    # inferior epigastric
+    b += '<path d="M318 104 C332 94 344 80 352 62" class="f-vessel" style="stroke-width:3"/>'
+    b += T(358, 60, 'Inferior epigastric a. (arises just above the ligament)', 'f-s', 'start')
+    # vein
+    b += '<path d="M358 128 L354 340" class="f-vessel" style="stroke-width:12;opacity:.35"/>'
+    # canal
+    b += '<rect x="384" y="146" width="32" height="64" rx="6" class="f-b0"/>'
+    # letters
+    b += T(268, 146, 'N', 'f-h') + T(334, 146, 'A', 'f-h', 'start') + T(374, 146, 'V', 'f-h') + T(400, 184, 'E/L', 'f-s')
+    # window labels
+    b += line(332, 124, 584, 124, 'f-grid') + line(332, 240, 584, 240, 'f-grid')
+    b += T(606, 150, ['Upper limit:', 'ligament level'], 'f-s', 'start')
+    b += T(606, 204, 'Safe window', 'f-h', 'start')
+    b += T(606, 236, ['Lower limit:', 'bifurcation'], 'f-s', 'start')
+    # legend
+    b += box(10, 452, 700, 80, ['Lateral to medial: femoral nerve (outside the sheath), artery, vein, canal with lymphatics (NAVEL).',
+                                 'Common femoral (about 4 cm) over the femoral head; below the bifurcation, superficial femoral and profunda.',
+                                 'Khalil 2021: the lower third of the head, above the pubic tubercle, was the safest single zone.'], 'b1', 'f-s')
+    return svg(542, b)
+
+
+def f95_cfa_zones():
+    """Bifurcation position relative to the femoral head (Khalil 2021)."""
+    items = [('Above the femoral head', 0, 'ok'),
+             ('Upper third of the head', 2, 'b0'),
+             ('Middle third', 8, 'b0'),
+             ('Lower third', 23, 'b0'),
+             ('Below the head', 66.3, 'warn')]
+    h, b = bars(items, '%', 80, 'Common femoral bifurcation: two-thirds lie below the femoral head, none above it', lab_w=250)
+    b += T(12, h + 6, '380 arteries in 190 patients on CT angiography (Khalil 2021). Values for the thirds are approximate as reported.', 'f-s', 'start')
+    b += T(12, h + 22, 'Puncture over the lower third, above the pubic tubercle, would have avoided a low puncture in 84.7%.', 'f-s', 'start')
+    return svg(h + 34, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 
