@@ -1,0 +1,182 @@
+[
+ {
+  "fig": "d59_case01_card",
+  "slug": "t8",
+  "anchor": "Course recommendation (slide 15): surgical resection.",
+  "caption": "Course case 1: RLL tumour and left upper lobe ground-glass nodule, the stage, the tripartite fitness working (ppoFEV1 51%, ppoDLCO 34%) on the transfer-factor bands, and the decision. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 4 to 15; ppo arithmetic from these notes); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case02_card",
+  "slug": "t8",
+  "anchor": "Course recommendation (slide 31): surgery to resect the nodule.",
+  "caption": "Course case 2: cavitating RUL squamous carcinoma after CABG, the staging conflict (T1b against 30 mm), fitness (ppoFEV1 58%, ppoDLCO 44%) and the decision. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 16 to 31); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case03_card",
+  "slug": "t8",
+  "anchor": "The question is staging: which nodes, which N category",
+  "caption": "Course case 3: LUL tumour with avid foci beside the aortic arch; which stations would be N2 or N3 for a left tumour and the biopsy that proves the highest stage. Dashed rings are teaching positions, not findings. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 32 to 57); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case04_card",
+  "slug": "t8",
+  "anchor": "The discussion slide (slide 60) frames three steps",
+  "caption": "Course case 4: RUL nodule labelled PET misregistration with a post-biopsy pneumothorax, restrictive spirometry and ppo values, and how the MDT reasoning runs. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 58 to 61; pneumothorax edge drawn schematically, size not given); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case05_card",
+  "slug": "t8",
+  "anchor": "Discussion slide 64 asks: operability, treatment options",
+  "caption": "Course case 5: middle lobe lesion against the heart, the route to tissue, normal lung function and the carcinoid resection rule. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 62 to 74); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case06_card",
+  "slug": "t8",
+  "anchor": "The pathway as taught (slide 81): initial MDT",
+  "caption": "Course case 6: part-solid posterior LUL tumour measured on the whole lesion (T3 N0, IIB), ppo values and the neoadjuvant chemo-immunotherapy pathway the MDT chose. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 75 to 83); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case07_card",
+  "slug": "t8",
+  "anchor": "Slide 88: assuming the left upper lobe lesion is a primary cancer",
+  "caption": "Course case 7: LUL cyst with a mural nodule and a growing RUL adenocarcinoma, and what each label (synchronous, multifocal, metastatic) means for treatment and 5-year survival (Nie 2021 as checked in this section). Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 84 to 90); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case08_card",
+  "slug": "t8",
+  "anchor": "Discussion slide 93. The slides do not state the decision.",
+  "caption": "Course case 8: RUL lesion and stable LUL ground-glass nodule in a scoliotic chest, the low DLCO with high KCO, segment-count ppo values (not accurate here, as taught) and the open decision. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 91 to 97; spine curve drawn schematically, not from the scan); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case09_card",
+  "slug": "t8",
+  "anchor": "So the answer as taught: offer both",
+  "caption": "Course case 9: S6 tumour (T1b N0), ppo values after RLL lobectomy against S6 segmentectomy, and the offer-both decision. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 98 to 107; SORT figures as checked in this section); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case10_card",
+  "slug": "t8",
+  "anchor": "A single extrathoracic metastasis is M1b, stage IVA in TNM 9",
+  "caption": "Course case 10: left hilar squamous carcinoma with avid nodes and a brain metastasis (M1b, IVA), the surgeon's role and first-line treatment. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 108 to 118; node positions not given and placed schematically); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case11_card",
+  "slug": "t8",
+  "anchor": "The course's question (slide 122): when a nodule looks like early lung cancer",
+  "caption": "Course case 11: right apical, possibly calcified, PET-avid lesion that proved to be TB: what makes you pause, the tests and the decision. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 119 to 124, NICE NG33 points as checked here); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case12_card",
+  "slug": "t8",
+  "anchor": "Place the mass with the ITMIG three-compartment model",
+  "caption": "Course case 12: axial view of a solid prevascular mass, the three compartments, the BTOG pathway to thymectomy without biopsy and post-resection staging. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 125 to 140); compartment lines and vessels schematic, positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case13_card",
+  "slug": "t8",
+  "anchor": "Bronchoscopic treatment can restore the airway and may be definitive",
+  "caption": "Course case 13: tumour at the carina (cT4 N0 M0, IIIA), bronchoscopic treatment against resection, and the carinal resection decision. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 141 to 151); division lines illustrate a carinal resection and are not from the slides; not to scale."
+ },
+ {
+  "fig": "d59_case14_card",
+  "slug": "t8",
+  "anchor": "Why not operate first: patients who have surgery first often do not go on",
+  "caption": "Course case 14: anterior RUL tumour with an avid hilar node and no histology, the possible stages and the four options with the course's view of each. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 152 to 156); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case15_card",
+  "slug": "t8",
+  "anchor": "Definitive chemoradiotherapy is the established treatment for unresectable stage III disease",
+  "caption": "Course case 15: central right tumour engulfing the superior pulmonary vein with an avid 10R node in an 89-year-old, why he is not surgical, and the chemoradiotherapy teaching. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 157 to 162; vein course schematic); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case16_card",
+  "slug": "t8",
+  "anchor": "By stage (slide 167): T1 with no nodes or metastases",
+  "caption": "Course case 16: 18 mm faintly avid RUL nodule with Cushing syndrome, the differential, preparation for surgery and the small-cell rule. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 163 to 171); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case17_card",
+  "slug": "t8",
+  "anchor": "Operate: lobectomy with systematic node dissection. Do not put an EGFR-positive patient",
+  "caption": "Course case 17: 2 cm peripheral RUL EGFR-mutant adenocarcinoma, why EGFR decides the pathway, and lobectomy then adjuvant osimertinib. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 172 to 182); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case18_margins",
+  "slug": "t8",
+  "anchor": "The full topic, with drawings, is in Thoracic 13.",
+  "caption": "Course case 18: the operate-or-not decision for a posterior chest wall tumour, the margin each source gives (slides 5 cm; TSRA 2 and 4 cm for chondrosarcoma; UK sarcoma guideline subtype-dependent) and the rigid-repair evidence. Drawn for these notes from this section (ST4 course slides 183 to 193 and the checks against Thoracic 13)."
+ },
+ {
+  "fig": "d59_case19_card",
+  "slug": "t8",
+  "anchor": "NICE NG122 (slide 197): lobectomy, open or thoracoscopic, is the treatment of choice",
+  "caption": "Course case 19: peripheral RLL tumour, ppo values for lobectomy against one segment on the transfer-factor bands, and NICE against the sublobar trials. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 194 to 214; ppo arithmetic from these notes); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case20_card",
+  "slug": "t8",
+  "anchor": "Diagnosis is sarcoidosis (slide 218)",
+  "caption": "Course case 20: diffuse mediastinal and bilateral hilar lymphadenopathy in a young man, the differential, least-harmful-first tissue, and the sarcoidosis plan. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 215 to 220; node positions schematic); not to scale."
+ },
+ {
+  "fig": "d59_case22_card",
+  "slug": "t8",
+  "anchor": "Surgery was recommended. The two intraoperative slides (229 and 230)",
+  "caption": "Course case 22: large cystic RUL tumour with two of the anomalous venous patterns listed on slide 231 (which one this patient had is not stated), and what to do before and at VATS. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 226 to 232, Kaku 2025 as checked here); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case23_card",
+  "slug": "t8",
+  "anchor": "Sleeve lobectomy: a parenchyma-sparing operation; always aim for R0 (slide 251).",
+  "caption": "Course case 23: endobronchial tumour at the RUL orifice, the two lines of division and the rejoin for a sleeve, the margin pause and suture, and ppo values for sleeve against pneumonectomy. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 233 to 251; ppo arithmetic from these notes); not to scale."
+ },
+ {
+  "fig": "d59_case24_card",
+  "slug": "t8",
+  "anchor": "and gives no further guidance on approach; hilar and mediastinal node sampling",
+  "caption": "Course case 24: cavitating RUL tumour in a woman with a circumflex stent, fitness, the approach rule and the VIOLET and RVlob evidence. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 252 to 275, VIOLET HTA and RVlob as checked here); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case25_card",
+  "slug": "t8",
+  "anchor": "Full restaging, as for a new presentation: PET-CT, brain imaging and tissue",
+  "caption": "Course case 25: avid right paratracheal nodes two years after an R0 right upper lobectomy, the work-up, options and the follow-up schedule. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 276 to 281; node positions from the notes' reading of uncaptioned images); positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case26_card",
+  "slug": "t8",
+  "anchor": "Resectability depends on the structures involved and the nature of any N2 disease",
+  "caption": "Course case 26: large right lower hilar tumour, the N2 resectability rules and the PACIFIC chemoradiotherapy pathway. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 282 to 288); size not given, positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case27_card",
+  "slug": "t8",
+  "anchor": "Yes. Rigid bronchoscopic recanalisation (thermal ablation and debulking)",
+  "caption": "Course case 27: tumour narrowing the right main bronchus with a stent across it, and the recanalisation and stenting choices in stage 4 disease. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 289 to 302); stent extent schematic, not to scale."
+ },
+ {
+  "fig": "d59_case28_card",
+  "slug": "t8",
+  "anchor": "NICE gives no guidance on this scenario; ESMO covers R1 (slide 306).",
+  "caption": "Course case 28: middle lobectomy after chemo-immunotherapy with R1 at the vascular margin, the PORT and re-resection options and why not PORT for N2 alone. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 303 to 308, ESMO 2025 checks here); the vessel is not specified, positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case29_card",
+  "slug": "t8",
+  "anchor": "Cause. Tuzköy is the clue.",
+  "caption": "Course case 29: diffuse left pleural thickening and plaques with invasive mesothelioma, the erionite cause, the biopsy rule and why surgery and nivolumab-ipilimumab are not offered. Arrangement schematic drawn for these notes from the case text in this section (ST4 course slides 309 to 320); plaque positions schematic, positions as the text gives them, not to scale and not traced from the course scans."
+ },
+ {
+  "fig": "d59_case30_risk",
+  "slug": "t8",
+  "anchor": "Conclusion taught: surgery is often the only curative option",
+  "caption": "Course case 30: the acute exacerbation risk score applied to this patient (at least 11 of 22, the rest unknown), ppoDLCO of 39 to 42% against the 40% boundary, and the odds ratios by extent of resection (Sato 2014). Drawn for these notes from this section (ST4 course slides 321 to 335 and the checks against Sato 2014 and Axtell 2023); ppo arithmetic from these notes."
+ },
+ {
+  "fig": "d59_case10_partsolid",
+  "slug": "t8",
+  "anchor": "Options to present: image-guided biopsy; diagnostic and therapeutic sublobar resection",
+  "caption": "Case 10: a part-solid nodule whose solid component grew from 3 to 6 mm, the checks before calling it real growth, why low PET uptake does not discharge it, and the three options. Arrangement schematic drawn for these notes from this section (fictional course pack case); not to scale."
+ }
+]

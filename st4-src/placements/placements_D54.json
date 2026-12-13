@@ -1,0 +1,122 @@
+[
+ {
+  "fig": "d54_aki_bundle",
+  "slug": "c10",
+  "anchor": "Oliguria: check the catheter, congestion, hypovolaemia, low output and intrinsic injury",
+  "caption": "AKI after cardiac surgery as a bundle: what to check before, on bypass and after; the oliguria checks in order; what is not renal prophylaxis; when renal replacement starts. Drawn for these notes from this section (STS, SCA and AmSECT 2023 guideline)."
+ },
+ {
+  "fig": "d54_rescue_theatre",
+  "slug": "c10",
+  "anchor": "Failure to wean from bypass: review rhythm, loading, oxygenation",
+  "caption": "Three theatre rescues: the checks before inotropes on failure to wean, the response to systolic anterior motion, and new regional dysfunction. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d54_periop_med_clock",
+  "slug": "c10",
+  "anchor": "Vitamin K antagonist at least 4 days before. DOAC 48 to 96 hours",
+  "caption": "Stop and restart times from the 2024 EACTS perioperative medication guideline on two clocks (axes not to scale): anticoagulants, SGLT2 inhibitors, heparin bridge, antibiotics, postoperative AF, bioprostheses and TAVI. Drawn for these notes from the table in this section (Jeppsson, Rocca et al., Eur J Cardiothorac Surg 2025)."
+ },
+ {
+  "fig": "d54_pmi_three_states",
+  "slug": "c10",
+  "anchor": "Signals: unexpected low output, new regional wall motion abnormality",
+  "caption": "Biomarker-defined injury, suspected ongoing ischaemia and defined infarction kept apart, with signals, causes and the action when ischaemia is plausible. Drawn for these notes from this section (EACTS 2024 statement; action from the 2018 ESC/EACTS revascularisation guideline)."
+ },
+ {
+  "fig": "d54_scts_retraining",
+  "slug": "c10",
+  "anchor": "For a consultant returning after restriction, suspension, investigation or absence",
+  "caption": "SCTS January 2026 statement on retraining consultants: the steps, who supervises, and the review clock (monthly reviews, formal review at least every 3 months, target 3 to 12 months). Drawn for these notes from this section."
+ },
+ {
+  "fig": "d54_nice_three",
+  "slug": "c10",
+  "anchor": "Choosing a TAVI valve: suitability first, then cost (NICE HTG757)",
+  "caption": "Three NICE HealthTech decisions: TAVI valve choice (HTG757), TAVI for native aortic regurgitation (HTG752) and the percutaneous microaxial flow pump in cardiogenic shock (HTG775). Drawn for these notes from this section."
+ },
+ {
+  "fig": "d54_valve_network",
+  "slug": "c10",
+  "anchor": "Heart Valve Clinics (outpatient diagnosis and surveillance",
+  "caption": "Heart Valve Network and Heart Team in the 2025 ESC/EACTS valve guideline: clinics linked to a centre, rehabilitation, and the core and extended team. Arrangement schematic drawn for these notes from this section; not a copy of the guideline's Figure 1."
+ },
+ {
+  "fig": "d54_volume_outcome",
+  "slug": "c10",
+  "anchor": "About 50 per operator per year (about 100 per centre)",
+  "caption": "Procedure volumes associated with better outcomes (section 3.1.2) and the surgical procedures best done in the most experienced centres (Table 6). Drawn for these notes from this section (2025 ESC/EACTS valve guideline)."
+ },
+ {
+  "fig": "d54_antithrombotic_shifts",
+  "slug": "c10",
+  "anchor": "Lifelong OAC with a VKA for all MHVs to prevent thromboembolism",
+  "caption": "Prosthetic valve antithrombotic recommendations, 2021 class against 2025 class and level: most gained firmer evidence; bridging for non-cardiac surgery moved down to IIa. Drawn for these notes from Tables 3 and 4 as given in this section."
+ },
+ {
+  "fig": "d54_mhv_ncs",
+  "slug": "c10",
+  "anchor": "Continue VKA for minor or minimally invasive procedures with no or minimal bleeding (new)",
+  "caption": "Mechanical valve and elective non-cardiac surgery: continue the VKA for minor procedures; stop at least 4 days for major surgery; bridge only with thromboembolic risk factors; no bridging may be considered for new-generation aortic valves. Drawn for these notes from this section (2025 ESC/EACTS)."
+ },
+ {
+  "fig": "d54_mhv_thrombosis",
+  "slug": "c10",
+  "anchor": "Figure 20 (left-sided MHV thrombosis): TTE plus TOE",
+  "caption": "Suspected left-sided mechanical valve thrombosis: imaging, then Heart Team for obstruction with acute heart failure, surgery for a large thrombus with embolism, and anticoagulation steps otherwise. Arrangement drawn for these notes from the text of Figure 20 and Recommendation Table 17 in this section; not a copy of the published figure."
+ },
+ {
+  "fig": "d54_bhv_hvd",
+  "slug": "c10",
+  "anchor": "Table 12: haemodynamic valve deterioration (compared with echo at 1 to 3 months)",
+  "caption": "Moderate and severe haemodynamic deterioration of aortic and mitral bioprostheses against the echo at 1 to 3 months, with the combining rules. Drawn for these notes from Table 12 as given in this section (2025 ESC/EACTS)."
+ },
+ {
+  "fig": "d54_as_ncs",
+  "slug": "c10",
+  "anchor": "Figure 21 (severe AS needing NCS): urgent NCS",
+  "caption": "Severe aortic stenosis needing non-cardiac surgery: urgent against elective, surgical risk and the risk of an aortic valve procedure. Arrangement drawn for these notes from the text of Figure 21 and the lesion table in this section; not a copy of the published figure."
+ },
+ {
+  "fig": "d54_preg_numbers",
+  "slug": "c10",
+  "anchor": "MS: HF in one third with MVA <1.5 cm² and one half with MVA <1.0 cm²",
+  "caption": "Pregnancy numbers in the 2025 ESC/EACTS valve guideline: heart failure in mitral and aortic stenosis, and valve thrombosis and haemorrhage in 212 women with mechanical valves; bars from zero. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d54_paad_targets",
+  "slug": "c10",
+  "anchor": "Targets (Figure 7)",
+  "caption": "Risk-factor targets in peripheral arterial and aortic disease on their own scales: blood pressure, LDL-C, HbA1c, BMI and waist, with the lenient and previous targets marked. Drawn for these notes from Figure 7 and Recommendation Tables 8 to 10 as given in this section (ESC 2024)."
+ },
+ {
+  "fig": "d54_lipid_ladder",
+  "slug": "c10",
+  "anchor": "Previous (2017) LDL target was <1.8 mmol/L or >50% reduction",
+  "caption": "Lipid lowering in PAAD: statin, then ezetimibe, then a PCSK9 inhibitor to LDL-C under 1.4 mmol/L, with bempedoic acid, icosapent ethyl and fibrates. Drawn for these notes from Recommendation Table 9 in this section (ESC 2024); the EACTS 2024 post-CABG steps are from Cardiac 10, part 5."
+ },
+ {
+  "fig": "d54_ali_grades",
+  "slug": "c10",
+  "anchor": "Figure 16: capillary refill intact in I, slow but intact in IIA",
+  "caption": "Acute limb ischaemia grades I to III: sensory, motor, Doppler and capillary refill findings and the action for each grade, with initial treatment. Drawn for these notes from Table 9, Figure 16 and the treatment text in this section (ESC 2024)."
+ },
+ {
+  "fig": "d54_pvd_screening",
+  "slug": "c10",
+  "anchor": "Stable patients for CABG with TIA/stroke in the past 6 months and no carotid revascularisation: carotid DUS",
+  "caption": "Polyvascular disease and cardiac procedures: carotid duplex before CABG, ilio-femoral screening before TAVI, treatment in polyvascular disease, and the excess risk when PAD travels with heart failure or AF (bars from zero). Drawn for these notes from this section (ESC 2024, Recommendation Table 70)."
+ },
+ {
+  "fig": "d54_pbm_phases",
+  "slug": "c10",
+  "anchor": "Central Illustration: four phases",
+  "caption": "Patient blood management in four phases, from before admission to the postoperative period, and the three recommended parts of an institutional programme. Drawn for these notes from the Central Illustration and Table 18 as given in this section (EACTS/EACTAIC/EBCP 2024)."
+ },
+ {
+  "fig": "d54_hf_restart",
+  "slug": "c10",
+  "anchor": "Postoperative BP target by expert consensus: 110 to 140 mmHg systolic, 60 to 90 mmHg diastolic.",
+  "caption": "Heart failure drugs after cardiac surgery: postoperative blood pressure target, the order of restarting ACE inhibitor or ARB, MRA, SGLT2 inhibitor and sacubitril/valsartan, and the Table 7 contraindications. Drawn for these notes from this section (EACTS 2024 perioperative medication guideline, part 5)."
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "fig": "d55_bronch_routes",
+  "slug": "t1",
+  "anchor": "CT-guided biopsy still has the highest yield for peripheral lesions",
+  "caption": "Peripheral nodule biopsy by route: diagnostic yield beside pneumothorax rate (conventional unguided and with radial EBUS, electromagnetic navigation, robotic, CT-guided). Chart drawn for these notes from the comparison in this section; yields are approximate as given."
+ },
+ {
+  "fig": "d55_granuloma_nodes",
+  "slug": "t1",
+  "anchor": "Granulomas on a needle sample do not exclude cancer in the same patient",
+  "caption": "Where PET-avid nodes sit in tuberculosis, sarcoidosis and lung cancer, what the sample shows, and the Scadding stages. Arrangement schematic drawn for these notes from the comparison table in this section; the imaging patterns are marked unchecked in the notes."
+ },
+ {
+  "fig": "d55_tissue_or_time",
+  "slug": "t1",
+  "anchor": "Which nodules need tissue, and which need time (slide 9)",
+  "caption": "Which nodules go to tissue now, which to PET-CT and risk models, and which to surveillance, by nodule type. Drawn for these notes from the slide 9 speaker notes in this section (as taught, not checked)."
+ },
+ {
+  "fig": "d55_nice_vs_ests",
+  "slug": "t1",
+  "anchor": "NICE triggers endosonography on node size and PET avidity",
+  "caption": "Invasive mediastinal staging triggers side by side: NICE NG122 against the ESTS 2014 guideline, including the tumour over 3 cm that ESTS only says may be considered. Drawn for these notes from the recommendations and the 'where they differ' note in this section."
+ },
+ {
+  "fig": "d55_esmo_stage_tests",
+  "slug": "t1",
+  "anchor": "Report PD-L1 as the tumour proportion score, in at least three bands",
+  "caption": "ESMO 2025: which test applies at which clinical stage (tissue, EGFR, ALK, PD-L1, brain MRI) with level and grade, beside NICE NG122 brain imaging by stage. Drawn for these notes from the graded recommendations and the ESMO against NICE table in this section."
+ },
+ {
+  "fig": "d55_histology_sites",
+  "slug": "t1",
+  "anchor": "Small cell: about 10%, very strongly smoking related",
+  "caption": "Where each lung cancer type tends to arise, its share (course slides beside TSRA ch. 4) and its immunohistochemistry. Arrangement schematic drawn for these notes from this section, TSRA ch. 4 and the course case notes in this tab."
+ },
+ {
+  "fig": "d55_nie_survival",
+  "slug": "t1",
+  "anchor": "The authors conclude that long-term survival after surgery is acceptable",
+  "caption": "Synchronous multiple primary lung cancer after surgery: 5-year overall survival by group and hazard ratios for death (forest plot, log scale). Chart drawn for these notes from the Nie 2021 meta-analysis figures in this section (abstract only)."
+ },
+ {
+  "fig": "d55_smoking_rr",
+  "slug": "t1",
+  "anchor": "Up to 85% of lung cancer deaths. Relative risk depends on histology and pack-years",
+  "caption": "Relative risk of lung cancer from smoking by histology, with second-hand smoke and smoking plus asbestos. Chart drawn for these notes from the TSRA ch. 4 risk-factor table in this section (American figures)."
+ },
+ {
+  "fig": "d55_staging_accuracy",
+  "slug": "t1",
+  "anchor": "EBUS is the preferred initial staging test; mediastinoscopy and VATS are kept",
+  "caption": "Sensitivity and negative predictive value of EBUS-TBNA, EBUS plus EUS, cervical mediastinoscopy and VATS, with the stations each cannot reach. Chart drawn for these notes from TSRA ch. 5 as summarised in this section."
+ },
+ {
+  "fig": "d55_screening_trials",
+  "slug": "t1",
+  "anchor": "Benefit despite younger smokers with fewer pack-years.",
+  "caption": "Lung cancer screening trials: relative mortality reduction with chest X-ray, NLST and NELSON, and the costs of screening (number needed to screen, positives, false positives, overdiagnosis). Chart drawn for these notes from TSRA ch. 6 as summarised in this section."
+ },
+ {
+  "fig": "d55_size_risk",
+  "slug": "t1",
+  "anchor": "Low and intermediate: serial imaging per guidelines.",
+  "caption": "Solitary pulmonary nodule: malignancy risk by size and the low, intermediate and high risk categories. Chart drawn for these notes from TSRA ch. 7 as summarised in this section; the chapter gives no figure for 1 to 2 cm."
+ },
+ {
+  "fig": "d55_central_peripheral",
+  "slug": "t1",
+  "anchor": "Peripheral: image-guided biopsy when it guides treatment",
+  "caption": "Central against peripheral primary: the inner third and 2 cm from the carina, and how first biopsy, staging, preoperative CT, operation, frozen section and SABR differ. Arrangement schematic drawn for these notes from the deck's slide 10 table and speaker notes in this section."
+ },
+ {
+  "fig": "d55_surveillance_timeline",
+  "slug": "t1",
+  "anchor": "Patients on adjuvant therapy follow the oncology protocol plus the CT schedule.",
+  "caption": "Surveillance after lung cancer resection from 6 weeks to beyond 5 years, with the place of ctDNA. Timeline drawn for these notes from the teaching deck's slides 21 and 22 in this section (teaching slides, not a guideline)."
+ },
+ {
+  "fig": "d55_post_io_surgery",
+  "slug": "t1",
+  "anchor": "Steroids given too early may negate immunotherapy",
+  "caption": "Resection after perioperative immunotherapy in an English real-world series: lobectomy, pathological complete response and conversion rates, and the operative difficulties. Chart drawn for these notes from the course case 6 notes in this section (as noted on the day, not checked)."
+ },
+ {
+  "fig": "d55_atlas_vs_bts",
+  "slug": "t1",
+  "anchor": "Contradictions to avoid repeating in a viva",
+  "caption": "Three FRCS Atlas draft statements beside the primary source: solid nodule 5 to 7.9 mm (BTS 2015), tumour over 3 cm with a normal mediastinum (ESTS 2014) and the 2 mm subsolid growth rule (BTS 2015). Drawn for these notes from this section and the BTS nodule section in this tab."
+ },
+ {
+  "fig": "d55_n2_steps",
+  "slug": "t7",
+  "anchor": "The handbook assigns no node-count rule, dose or class",
+  "caption": "Potentially resectable N2 disease: the six-step framework from confirming extent to agreeing the resection. Pathway drawn for these notes from the table in this section; no rule, dose or class is assigned."
+ },
+ {
+  "fig": "d55_access_choice",
+  "slug": "t7",
+  "anchor": "Conversion: agree the trigger, roles, compression and communication",
+  "caption": "Open, VATS and robotic access compared, and the four things to agree before the case for conversion. Drawn for these notes from this section and the VIOLET entry in 'Additions'."
+ },
+ {
+  "fig": "d55_mdt_template",
+  "slug": "t7",
+  "anchor": "Patient (symptoms, reserve, frailty, values); disease",
+  "caption": "The thoracic MDT presentation template as six blocks in order. Drawn for these notes from the template in this section."
+ },
+ {
+  "fig": "d55_metastasectomy",
+  "slug": "t7",
+  "anchor": "Consent should describe the uncertainty, not quote postoperative survival",
+  "caption": "Pulmonary metastasectomy: decide metastasis, new primary or benign, review the selection factors, then consent on the uncertainty, with the evidence and context. Pathway drawn for these notes from this section."
+ },
+ {
+  "fig": "d55_air_leak",
+  "slug": "t7",
+  "anchor": "Persistent leak: separate parenchymal leak from bronchial disruption",
+  "caption": "After lobectomy: STS 2024 drain statements with the 450 mL fluid threshold, and the steps for a persistent air leak. Drawn for these notes from this section and the case prompt on a large leak with fever."
+ },
+ {
+  "fig": "d55_trauma_airway",
+  "slug": "t7",
+  "anchor": "Agree the airway plan (oxygenation, lung isolation, bronchoscopy, surgical rescue)",
+  "caption": "Thoracic trauma and airway emergencies: what to treat without waiting for CT, how to read drain output, the persistent leak and retained haemothorax, and the airway plan. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d55_sarcoma_mets",
+  "slug": "t7",
+  "anchor": "The guideline gives no numerical limit on the number of metastases",
+  "caption": "Sarcoma lung metastases: the 'test of time' decision and alternatives, with the follow-up intervals by grade. Drawn for these notes from the UK soft tissue sarcoma guideline 2025 (Hayes et al.) as summarised in this section."
+ },
+ {
+  "fig": "d55_bleed_roles",
+  "slug": "t7",
+  "anchor": "Prompt: dense hilar node with an arterial injury.",
+  "caption": "Intraoperative problems at lung resection: the bleeding sequence with the prompt's role questions, and the first moves for air leak, bronchial concern, unexpected disease and resection after induction. Drawn for these notes from the table and prompt in this section."
+ },
+ {
+  "fig": "d55_mediastrial",
+  "slug": "t7",
+  "anchor": "Unforeseen N2 disease was 8.8% after immediate surgery",
+  "caption": "MEDIASTrial: unforeseen N2 after immediate surgery against mediastinoscopy first, and the yield of the mediastinoscopy, after systematic endosonography. Chart drawn for these notes from this section."
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "fig": "d57_ie_chd_substrates",
+  "slug": "c8",
+  "anchor": "Transthoracic echo often misses conduit vegetations; use PET-CT",
+  "caption": "Endocarditis in congenital heart disease: the highest-risk substrates (prosthetic valve or conduit, residual shunt next to prosthetic material) and how to image a conduit. Schematic drawn for these notes from this section and ESC 2023 section 12.7 in this tab; arrangement schematic."
+ },
+ {
+  "fig": "d57_ie_vhd2025_map",
+  "slug": "c8",
+  "anchor": "Reoperation recommended if a PVL is related to endocarditis (I C).",
+  "caption": "The endocarditis points the ESC/EACTS 2025 valve guideline states itself, placed on the valve they concern, with the prosthetic valve rows. Drawn for these notes from this section; valve plane is an arrangement schematic."
+ },
+ {
+  "fig": "d57_ie_2015_2023_shifts",
+  "slug": "c8",
+  "anchor": "Stop antiplatelet or anticoagulant therapy with major bleeding, including ICH (I C)",
+  "caption": "Class of recommendation in ESC 2015 against ESC 2023 for the revised rows (Table 4), with the new surgical rows from Table 3. Chart drawn for these notes from the tables in this section."
+ },
+ {
+  "fig": "d57_ie_bcnie_durations",
+  "slug": "c8",
+  "anchor": "If cultures are negative and there is no clinical response, consider BCNIE causes",
+  "caption": "Blood culture-negative endocarditis: regimen, minimum duration and success criterion by organism (ESC 2023 Table 11), with fungi, non-HACEK Gram-negatives and HACEK. Bars placed on a months scale from the wording. Chart drawn for these notes from this section."
+ },
+ {
+  "fig": "d57_ie_special_groups",
+  "slug": "c8",
+  "anchor": "Source: summarised from ESC 2023 endocarditis guideline sections 12.7 to 12.13",
+  "caption": "Mortality and frequency figures for right-sided endocarditis and the special groups in ESC 2023 sections 12.6 to 12.13; bars from zero, ranges shaded. Chart drawn for these notes from this section."
+ },
+ {
+  "fig": "d57_ie_sex_differences",
+  "slug": "c8",
+  "anchor": "Women were 43% less likely to have valve replacement",
+  "caption": "Sex differences in endocarditis (ESC 2023 section 14) and three summary messages for the surgeon from section 15. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d57_ie_lipoglycopeptides",
+  "slug": "c8",
+  "anchor": "Oritavancin falsely prolongs clotting tests",
+  "caption": "Dalbavancin and oritavancin dose schedules, the duration credit for each dose, and how long oritavancin falsely prolongs aPTT, ACT and PT/INR (bars from zero). Drawn for these notes from the AHA 2026 statement as given in this section."
+ },
+ {
+  "fig": "d57_ie_sat_pathway",
+  "slug": "c8",
+  "anchor": "Reasonable for PVE or CIED IE with a surgical indication but prohibitive risk",
+  "caption": "Suppressive antimicrobial therapy: when it is reasonable, when it is not a substitute for surgery, and the relapse and mortality figures. Decision pathway drawn for these notes from the AHA 2026 statement as given in this section."
+ },
+ {
+  "fig": "d57_ie_pwid_completion",
+  "slug": "c8",
+  "anchor": "Figure 2 algorithm: team approach; offer 6 weeks IV",
+  "caption": "Completing 6 weeks of antibiotics in people who inject drugs: i.v., enhanced OPAT, oral or long-acting options, with addiction care. Our own layout of the steps of the AHA 2022 Figure 2 algorithm as given in this section (not a copy of the published figure)."
+ },
+ {
+  "fig": "d57_ie_sidik_numbers",
+  "slug": "c8",
+  "anchor": "Surgery needed in up to 50% of IE, mostly for heart failure",
+  "caption": "The epidemiology, imaging and outcome figures in Sidik et al. 2025, part 1; bars from zero, ranges shaded. Chart drawn for these notes from this section."
+ },
+ {
+  "fig": "d57_ie_3dtoe_modes",
+  "slug": "c8",
+  "anchor": "Volume rendering: realistic 3D views (transillumination, transparency)",
+  "caption": "The three 3D TOE modes and the job each does: multiplanar reconstruction to measure, volume rendering to plan, biplane to follow a lead. Schematic drawn for these notes from Baltodano-Arellano 2024 as given in this section; the echo images are not reproduced."
+ },
+ {
+  "fig": "d57_ie_atlas_case",
+  "slug": "c8",
+  "anchor": "Man aged 62, mechanical aortic valve for 4 years",
+  "caption": "The FRCS Atlas worked case as a decision path: indication, stroke, coronary assessment and operation, with what does and does not justify delay. Drawn for these notes from this section (answers checked against ESC 2023)."
+ },
+ {
+  "fig": "d57_av_valve_select",
+  "slug": "c4",
+  "anchor": "Transcatheter implantation from 70 years with suitable tricuspid aortic anatomy",
+  "caption": "Every ESC/EACTS 2025 reason for a mechanical valve or a bioprosthesis with its class and level, and the related anticoagulation and transcatheter statements. Drawn for these notes from section 14.1 as given in this section."
+ },
+ {
+  "fig": "d57_av_myectomy_add",
+  "slug": "c4",
+  "anchor": "Complications to check after bypass: AV block, left bundle branch block, VSD",
+  "caption": "Adding a myectomy at aortic valve surgery: mechanism first, coronary imaging, myectomy rather than ablation, intraoperative TOE, and the four complications to check after bypass. Drawn for these notes from the ESC 2023 and AHA 2024 rows in this section."
+ },
+ {
+  "fig": "d57_av_pregnancy_valve",
+  "slug": "c4",
+  "anchor": "In 212 women: valve thrombosis in 4.7% of pregnancies",
+  "caption": "Valve lesions to correct before pregnancy, heart failure and mechanical valve complication rates in pregnancy (bars from zero), and valve choice and delivery. Drawn for these notes from the ESC/EACTS 2025 valve guideline section 16 as given in this section."
+ },
+ {
+  "fig": "d57_av_hemi_commando",
+  "slug": "c4",
+  "anchor": "Homograft: place interrupted, non-pledgeted sutures from the anterior to the posterior trigone",
+  "caption": "Hemi-Commando after Vojacek: the field after radical debridement, the homograft with its donor anterior mitral leaflet sewn to the patient's leaflet edge, the six steps and the Cleveland Clinic outcomes. Schematic drawn for these notes from the operative steps in this section; arrangement schematic."
+ },
+ {
+  "fig": "d57_av_tmcs_matrix",
+  "slug": "c4",
+  "anchor": "Source: summarised from the EACTS 2025 protected cardiac surgery consensus (Lorusso et al.)",
+  "caption": "Temporary support devices against aortic valve lesions (contraindicated, can be passed across, not stated), and where the consensus places support in valve surgery and TAVI. Drawn for these notes from the EACTS 2025 protected cardiac surgery consensus as given in this section."
+ },
+ {
+  "fig": "d57_av_preg_classes",
+  "slug": "c4",
+  "anchor": "A woman with a mechanical mitral valve tells you she is 6 weeks pregnant",
+  "caption": "The valve and anticoagulation recommendations of the ESC 2025 pregnancy guideline that the 2026 commentary states, grouped as do, consider and do not, with ROPAC and delivery figures. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d57_av_ncs_valve",
+  "slug": "c4",
+  "anchor": "NCS: symptomatic severe AS needing urgent high-risk NCS",
+  "caption": "Non-cardiac surgery with severe aortic stenosis or a mechanical valve: which comes first, and the vitamin K antagonist timeline with classes. Drawn for these notes from Table 13 and the key messages in this section, with the bridging statement from the prosthesis selection section of this tab."
+ },
+ {
+  "fig": "d57_av_commando_patch",
+  "slug": "c4",
+  "anchor": "Size the mitral valve so that at most one-quarter of its circumference is completed by patch",
+  "caption": "The folded bovine pericardial patch of the Commando operation flat and in place, the sizing and haemostasis rules, and cross-clamp time and mortality for calcific disease against endocarditis (bars from zero). Schematic drawn for these notes from Perri and Johnston 2022 as given in this section; arrangement schematic, the authors' figures not copied."
+ },
+ {
+  "fig": "d57_av_lvesdi_strip",
+  "slug": "c4",
+  "anchor": "Does she meet a Class I indication with a normal LVEF and LVESD under 50 mm?",
+  "caption": "Indexed LVESD thresholds in asymptomatic severe AR (I B over 25, IIb B over 22, the old 20) with the three worked values, and explant against redo TAVI mortality (FRCS Atlas draft, not checked). Drawn for these notes from this section."
+ },
+ {
+  "fig": "d57_av_futility",
+  "slug": "c4",
+  "anchor": "frailty, cognitive impairment, severe lung or liver disease and cancer with limited prognosis",
+  "caption": "When not to intervene in symptomatic severe aortic stenosis, and the Heart Team red flags for palliation. Drawn for these notes from this section; the Class III C is the 2021 wording as recalled, not re-read against 2025."
+ }
+]

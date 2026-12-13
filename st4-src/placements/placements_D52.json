@@ -1,0 +1,122 @@
+[
+ {
+  "fig": "d52_ct_coverage",
+  "slug": "c6",
+  "anchor": "Extend the arterial phase to the circle of Willis if selective cerebral perfusion is planned",
+  "caption": "The three CT phases for suspected acute aortic syndrome: the range each covers and what each shows, with the technique points and the scanner-dependent heart-rate cut-off for gating. Drawn for these notes from part 1 of this section (BSCI, Abbas, Valente, Hallinan, ACR, Dreisbach, Kornberger, ESC 2024); range of the later phase not given in the sources."
+ },
+ {
+  "fig": "d52_cord_territories",
+  "slug": "c6",
+  "anchor": "Four-territory concept: left subclavian, intercostal, lumbar, internal iliac arteries",
+  "caption": "The four arterial territories that supply the spinal cord and what losing one or two means, with the circle of Willis numbers before arch work. Arrangement schematic drawn for these notes from the EACTS/STS 2024 preoperative assessment text in this section."
+ },
+ {
+  "fig": "d52_eacts_tbad_grid",
+  "slug": "c6",
+  "anchor": "Suitable = landing zone >20 mm from start of landing zone to entry",
+  "caption": "EACTS/STS 2024 Figure 13 and Recommendation Table 7 as a grid: TEVAR or frozen elephant trunk by high-risk features and complications, with the Table 3 high-risk features. Arrangement schematic; drawn for these notes from this section (EACTS/STS 2024, pp. 27 to 31)."
+ },
+ {
+  "fig": "d52_asc_length",
+  "slug": "c6",
+  "anchor": "Length: centreline from annulus to leading edge of innominate artery (Figure 18)",
+  "caption": "Ascending length measured along the centreline, elongation and the narrowed ascending-arch angle, Laplace, and the diameter hinge points. Drawn for these notes from EACTS/STS 2024 Recommendation Tables 12 and 13 and their text in this section (ESC 2024 length figure from the ESC thresholds section in this tab); arrangement schematic."
+ },
+ {
+  "fig": "d52_chronic_staged",
+  "slug": "c6",
+  "anchor": "Retrograde false lumen flow: aortic septotomy, Knickerbocker technique, Candy-Plug",
+  "caption": "A staged endovascular route for chronic type B dissection with aneurysm: frozen elephant trunk, completion TEVAR to the coeliac, then false-lumen occlusion, with the Recommendation Table 15 thresholds. Arrangement schematic drawn for these notes from EACTS/STS 2024 (this section)."
+ },
+ {
+  "fig": "d52_asc_vs_desc",
+  "slug": "c6",
+  "anchor": "Why the descending aorta has its own rules: - Different embryology",
+  "caption": "Ascending against descending aorta: embryology, wall, how each ruptures, repair thresholds, and a descending diameter strip with the hinge points. Schematic drawn for these notes from EACTS/STS 2024 (Recommendation Tables 18 and 19 and their text, this section)."
+ },
+ {
+  "fig": "d52_zones_full",
+  "slug": "c6",
+  "anchor": "Roselli modification of zone 0: 0A annulus to distal margin of highest coronary",
+  "caption": "All eleven aortic landing zones from the ascending aorta to the external iliac origins, with the Roselli split of zone 0 and the SVS/STS reporting labels. Arrangement schematic, not to scale, drawn for these notes from the ACC/AHA 2022 zone table in this section."
+ },
+ {
+  "fig": "d52_lds_sites",
+  "slug": "c6",
+  "anchor": "90 TGFBR1/2 patients: aneurysm of ascending aorta 78%, arch 10%",
+  "caption": "Where the aneurysms are in Loeys-Dietz syndrome (TGFBR1 or TGFBR2, 90 patients), with the ACC/AHA 2022 imaging and surgery recommendations. Arrangement schematic and chart drawn for these notes from this section (ACC/AHA 2022 section 6.1.2)."
+ },
+ {
+  "fig": "d52_bav_us",
+  "slug": "c6",
+  "anchor": "Table 14. Risk factors for dissection: family history of dissection; growth",
+  "caption": "ACC/AHA 2022 bicuspid aortopathy: what each root or ascending diameter triggers, from lifelong surveillance at 4.0 cm to replacement at 5.5 cm, with the Table 14 risk factors and the follow-up evidence. Drawn for these notes from this section (ACC/AHA 2022 section 6.1.3)."
+ },
+ {
+  "fig": "d52_arch_mass_effect",
+  "slug": "c6",
+  "anchor": "Symptoms from mass effect: Ortner's syndrome (hoarseness from left recurrent laryngeal nerve)",
+  "caption": "What an arch aneurysm presses on (trachea, oesophagus, left recurrent laryngeal nerve, SVC) and when to repair the arch. Arrangement schematic drawn for these notes from ACC/AHA 2022 section 6.5.2 (this section) and EACTS/STS 2024 Recommendation Table 14 (EACTS/STS section 5 in this tab)."
+ },
+ {
+  "fig": "d52_signs_map",
+  "slug": "c6",
+  "anchor": "Table 22. Signs and causes (selected)",
+  "caption": "Each presenting sign of an acute aortic syndrome mapped to the branch or structure behind it, from ACC/AHA 2022 Table 22. Arrangement schematic drawn for these notes from this section."
+ },
+ {
+  "fig": "d52_baai_grades",
+  "slug": "c6",
+  "anchor": "Table 33 (Starnes grades): 1 minor intimal tear, defect or thrombus",
+  "caption": "Blunt abdominal aortic injury by Starnes grade, with the ACC/AHA 2022 management recommendations and reported outcomes. Drawn for these notes from this section (ACC/AHA 2022 section 7.7.2); schematic."
+ },
+ {
+  "fig": "d52_preg_gestation",
+  "slug": "c6",
+  "anchor": "Type A in the first 26 weeks: emergency cardiac surgery, accepting fetal loss",
+  "caption": "Aortic dissection in pregnancy on a gestational timeline: surgery first, weigh, or caesarean then repair, when most dissections occur, surveillance and beta-blockade, with the trimester risks. Drawn for these notes from ACC/AHA 2022 section 8 (this section); dots and the start of the third trimester are schematic."
+ },
+ {
+  "fig": "d52_infection_options",
+  "slug": "c6",
+  "anchor": "Table 36. Mycotic aneurysm options | Procedure | Indications",
+  "caption": "In situ reconstruction, extra-anatomic bypass and an endovascular bridge for infected native aorta or graft: when each is used, its gains and costs, and the tenets of treatment. Arrangement schematic of an infrarenal example, drawn for these notes from ACC/AHA 2022 Table 36 and section 9.2 (this section)."
+ },
+ {
+  "fig": "d52_aaa_screen",
+  "slug": "c6",
+  "anchor": "Duplex screening for AAA in men aged ≥65 years with a history of smoking",
+  "caption": "Who to screen for AAA by duplex, by sex and age, with the ESC 2024 classes, the yield figures and the medical therapy recommendations for the aorta. Drawn for these notes from this section (ESC 2024 Recommendation Table 6 and section 7)."
+ },
+ {
+  "fig": "d52_root_lesions",
+  "slug": "c6",
+  "anchor": "Figure 25: lesion-to-operation mapping and peri-operative imaging",
+  "caption": "ESC 2024 Figure 25 redrawn as schematic root profiles: which lesion (Ia, Ib, Ic, valve disease) gets which operation, imaging around root surgery and antithrombotic therapy afterwards. Schematic drawn for these notes from this section (ESC 2024 section 9.2.5.1)."
+ },
+ {
+  "fig": "d52_aaa_pathway",
+  "slug": "c6",
+  "anchor": "Figure 26: AAA decision pathway 1. Fusiform AAA ≥55 mm (men)",
+  "caption": "ESC 2024 AAA decision pathway with the Recommendation Table 41 classes, surveillance intervals and open against EVAR numbers. Drawn for these notes from this section (ESC 2024 sections 9.2.5.5) and the Table 18 extract in this tab."
+ },
+ {
+  "fig": "d52_htad_lanes",
+  "slug": "c6",
+  "anchor": "Loeys–Dietz is the commonest other syndromic and ACTA2 the commonest non-syndromic entity",
+  "caption": "ESC 2024 Figures 41 and 42 as lanes: imaging and root surgery thresholds for Marfan, Loeys-Dietz and ACTA2, and the Loeys-Dietz thresholds by gene. Drawn for these notes from this section (ESC 2024 sections 10.1.3 to 10.1.4.2)."
+ },
+ {
+  "fig": "d52_phenotype_cases",
+  "slug": "c6",
+  "anchor": "Worked case 1: root phenotype with a family history",
+  "caption": "The two Atlas worked cases side by side: a 49 mm root phenotype (root replacement) against a 47 mm tubular aorta at bicuspid AVR (consider adding an ascending graft), with the measurement pitfall and the Atlas referral checklist. Schematic profiles drawn for these notes from this section (FRCS Atlas teaching cases; ACC/AHA 2022 section 6.1.3.2 for the 2a recommendation)."
+ },
+ {
+  "fig": "d52_nirs_drop",
+  "slug": "c6",
+  "anchor": "Cerebral oximetry falls during unilateral antegrade perfusion: what to check",
+  "caption": "What to check when the cerebral oximetry falls during right-sided unilateral antegrade perfusion. Arrangement schematic; the six steps are the FRCS Atlas draft sequence (not checked against a primary source); EACTS/STS 2024 recommends bilateral NIRS with an algorithm (I C). Drawn for these notes from this section."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "fig": "d53_listing_2016_2024",
+  "slug": "c15",
+  "anchor": "Amyloid, HCM and RCM, Fontan, infections including COVID-19",
+  "caption": "What moved between the 2016 and 2024 ISHLT listing criteria, topic by topic, with class and level on each side. Chart drawn for these notes from the 2016 against 2024 table in this section (Peled et al., ISHLT 2024; Mehra et al., ISHLT 2016); the comparison is the notes' own, not the guideline's."
+ },
+ {
+  "fig": "d53_decompensation_path",
+  "slug": "c15",
+  "anchor": "Upgrade under local rules if decompensation does not improve with treatment",
+  "caption": "A listed candidate who decompensates: treat on the haemodynamic profile, then no upgrade if it settles or upgrade if it does not, with cardiorenal steps and the delisting branch for those who improve. Decision pathway drawn for these notes from sections 3.3.1.10 and 3.3.2 in this section (ISHLT 2024 candidate guideline)."
+ },
+ {
+  "fig": "d53_virus_timing",
+  "slug": "c15",
+  "anchor": "Donor NAT positive with symptom onset 11 to 90 days before",
+  "caption": "Timing strips: a SARS-CoV-2 NAT-positive donor by days from symptom onset, a candidate with new COVID-19 by days from onset, and prophylactic against pre-emptive DAA courses for an HCV-viraemic donor heart. Drawn for these notes from section 3.4.2 and Table 21 in this section (ISHLT 2024 candidate guideline)."
+ },
+ {
+  "fig": "d53_pcs_escalation_grid",
+  "slug": "c15",
+  "anchor": "The arrows run both ways: de-escalate as soon as possible.",
+  "caption": "Intraoperative support by SCAI stage (B, C to D, E) for LV or biventricular failure against isolated RV failure, with the reversible causes to exclude first. Grid drawn for these notes from the text of Figure 3 and Consensus Table 3 in this section (EACTS 2025 protected cardiac surgery consensus); the grid layout is the notes' own."
+ },
+ {
+  "fig": "d53_donor_infection_clock",
+  "slug": "c15",
+  "anchor": "The heart carries toxoplasma cysts in muscle",
+  "caption": "After a higher-risk donor heart: test times and prophylaxis courses on a 12-month axis (increased-risk donor, anti-HBc and HBsAg-positive donors, toxoplasma mismatch, Chagas, histoplasmosis), with the 2022 and 2024 retest times shown side by side where they differ. Drawn for these notes from Topic 10 in this section (ISHLT 2022 recipient guideline) and the Task Force II part 4 section of this tab (ISHLT 2024)."
+ },
+ {
+  "fig": "d53_radial_pgd",
+  "slug": "c15",
+  "anchor": "The 2026 update's abstract says existing risk scores",
+  "caption": "The six RADIAL factors, PGD incidence by score (12%, 19%, 28%; historical), the 2014 survey numbers and the 2014 management ladder. Chart drawn for these notes from this section (Kobashigawa 2014 as summarised on ACC.org; 2026 update abstract)."
+ },
+ {
+  "fig": "d53_dmcs_selection",
+  "slug": "c15",
+  "anchor": "Note: TF2 (part 3) prints a different, older-style nutrition set",
+  "caption": "Fixed comorbidities and psychosocial factors before a durable device, sorted into proceed after optimising, relative contraindication (IIb) and not a candidate (III). Chart drawn for these notes from the Task Force 1 tables in this section, with heavy active smoking from Task Force 2 (ISHLT 2023 MCS guideline)."
+ },
+ {
+  "fig": "d53_rv_before_lvad",
+  "slug": "c15",
+  "anchor": "Target CVP ≤15 mm Hg before LVAD",
+  "caption": "Haemodynamic and echo thresholds favouring biventricular support, the right heart catheter, optimisation to CVP 15 mmHg or less and planned BiVAD, with the prealbumin bands. Drawn for these notes from Task Force 2 in this section (ISHLT 2023 MCS guideline; markers adapted there from Shehab et al.)."
+ },
+ {
+  "fig": "d53_lvad_prophylaxis",
+  "slug": "c15",
+  "anchor": "Timing: within 1 hour before incision; vancomycin started 2 hours before",
+  "caption": "Infection prevention around LVAD implant on a timeline: decolonisation before, antibiotic timing at incision, redosing and the 48-hour stop, and what not to give routinely. Drawn for these notes from Task Force 2 in this section (ISHLT 2023 MCS guideline); timeline not to scale."
+ },
+ {
+  "fig": "d53_lvad_concomitant",
+  "slug": "c15",
+  "anchor": "Surgical ablation in selected patients",
+  "caption": "What to do to each structure at LVAD implant (interatrial shunt, tricuspid, aortic and mitral valves, LAA, thrombus, VSD), with class and level. Arrangement schematic drawn for these notes from the concomitant procedures table in this section (ISHLT 2023 MCS guideline, Task Force 3); not to scale."
+ },
+ {
+  "fig": "d53_lvad_echo_map",
+  "slug": "c15",
+  "anchor": "Figure 2 (low-flow alarm): echo first to screen",
+  "caption": "Echo findings of LVAD complications placed on the heart and device (aortic valve, RV, pericardium, outflow graft, LV size, inflow cannula), with the low-flow alarm pathway. Arrangement schematic drawn for these notes from Table 1 and the Figure 2 text in this section (ISHLT 2023 MCS guideline, Task Force 4); not to scale."
+ },
+ {
+  "fig": "d53_lvad_gi_bleed",
+  "slug": "c15",
+  "anchor": "No source found in 20% to 30%. Recurrence after a first event 30% to 40%.",
+  "caption": "GI bleeding on a continuous-flow LVAD: how often, what to do with any bleed, how to find a first bleed, how to prevent recurrence, and what is not established or harmful. Pathway drawn for these notes from the bleeding table and text in this section (ISHLT 2023 MCS guideline, Task Force 4)."
+ },
+ {
+  "fig": "d53_tf4_changes",
+  "slug": "c15",
+  "anchor": "Urgent transfer to implanting centre",
+  "caption": "Inpatient LVAD recommendations whose class moved between 2013 and 2023, as a dumbbell chart, with the reworded items below. Chart drawn for these notes from the Task Force 4 summary table in this section (ISHLT 2023 MCS guideline)."
+ },
+ {
+  "fig": "d53_lvad_outpatient",
+  "slug": "c15",
+  "anchor": "Basic criteria: stable sternum (usually 6 to 9 weeks)",
+  "caption": "Outpatient LVAD follow-up on a 36-month axis (exercise testing, quality of life, echo, sternal healing) with the driving and flying rules. Drawn for these notes from Task Force 5 in this section (ISHLT 2023 MCS guideline)."
+ },
+ {
+  "fig": "d53_lvad_arrhythmia",
+  "slug": "c15",
+  "anchor": "VT ablation now considered reasonable and may improve survival",
+  "caption": "Ventricular and atrial arrhythmia on an LVAD, steered by pump flow, and the ICD, S-ICD and CRT recommendations, noting the ICD reactivation class differs between the text (B) and summary table (A). Pathway drawn for these notes from this section and the Task Force 5 summary part 2 section of this tab (ISHLT 2023 MCS guideline)."
+ },
+ {
+  "fig": "d53_lvad_bp_ladder",
+  "slug": "c15",
+  "anchor": "2013 targets replaced: pulsatile pumps SBP 130 and DBP 85 mmHg",
+  "caption": "Blood pressure on a continuous-flow LVAD: the 2023 MAP target against the replaced 2013 targets, the three lines of drugs, and the SGLT2 class on which the Task Force 5 text and summary table differ. Drawn for these notes from this section, with the recovery-protocol MAP from Task Force 7 in this tab (ISHLT 2023 MCS guideline)."
+ },
+ {
+  "fig": "d53_achd_vad",
+  "slug": "c15",
+  "anchor": "Two failure modes: systemic ventricular failure, or failure at the cavopulmonary connection.",
+  "caption": "Inflow cannulation of a systemic morphological RV (trabeculae and moderator band excised, cannula aimed at the tricuspid valve) and the failing Fontan decision by which part has failed. Arrangement schematic and pathway drawn for these notes from Task Force 6 in this section (ISHLT 2023 MCS guideline); not to scale."
+ },
+ {
+  "fig": "d53_explant_rates",
+  "slug": "c15",
+  "anchor": "15 alive and well at 2.1 ± 0.9 years, mean EF 47.5%",
+  "caption": "Explanted patients over those studied in the recovery series of Table 1 (Birks 2006 and 2011, RESTAGE-HF, Maybaum 2007) against the INTERMACS registry at 1 and 3 years. Chart drawn for these notes from Table 1 in this section (ISHLT 2023 MCS guideline, Task Force 7); bars are counts over denominators as printed."
+ },
+ {
+  "fig": "d53_pbm_mcs",
+  "slug": "c15",
+  "anchor": "Centre surveys: HCT triggers 25–40%",
+  "caption": "Anticoagulation by device (IABP, microaxial pump, centrifugal PC-ECLS), the transfusion targets on centrifugal temporary support, and early anticoagulation after a durable LVAD on a timeline. Drawn for these notes from Tables 13 to 17 and the text in this section (2024 EACTS/EACTAIC/EBCP patient blood management guideline); timeline not to scale."
+ },
+ {
+  "fig": "d53_atlas_disagree",
+  "slug": "c15",
+  "anchor": "Contradiction on pulmonary vascular resistance",
+  "caption": "Where the FRCS Atlas draft and the checked sources draw their lines: PVR before an isolated heart transplant (ISHLT 2024 testing trigger, TSRA fixed PVR over 5 to 6 WU, Atlas over 3 to 5 WU) and the frequency of post-cardiotomy shock (under 4% against the Atlas's unfound 0.5 to 1.5%). Drawn for these notes from this section, the ISHLT 2024 listing section and the viva points of this tab; Atlas figures are drafts, not checked."
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "fig": "d58_fitt_week",
+  "slug": "c5",
+  "anchor": "Prescribe by FITT: frequency, intensity, time, type.",
+  "caption": "Exercise prescription by FITT: an illustrative week of aerobic and resistance training, weekly aerobic time, intensity, type and contraindications. Drawn for these notes from the ESC 2024 chronic coronary syndromes guideline, section 4.1.3 and Recommendation Table 15, as given in this section."
+ },
+ {
+  "fig": "d58_tmcs_devices",
+  "slug": "c5",
+  "anchor": "Outcome: in the Delmas European registry of post-infarct VSD",
+  "caption": "Which temporary mechanical support the EACTS 2025 protected cardiac surgery consensus lists for each coronary and post-infarct situation, numbered in the order listed (escalation order; no class or level). Drawn for these notes from the consensus tables in this section."
+ },
+ {
+  "fig": "d58_cabg_technique_2018",
+  "slug": "c5",
+  "anchor": "Viva line: \"In the 2018 guideline the only class I conduit",
+  "caption": "Where each 2018 ESC/EACTS CABG technique recommendation (section 15) acts on the operation: aorta, off-pump, mammary, radial and vein conduits, flow measurement and completeness, with class and level. Arrangement schematic drawn for these notes from the table and text in this section; graft-to-target pairing is only an example."
+ },
+ {
+  "fig": "d58_carotid_prevalence",
+  "slug": "c5",
+  "anchor": "Asymptomatic stenosis ≥70% carries a 5-year ipsilateral stroke risk of 14.6%",
+  "caption": "Prevalence of carotid stenosis in high-risk groups (ESC 2024 PAAD Table 6) against the 20% at which selective screening may be cost-effective, with the recommendations relevant to the CABG patient. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d58_ischaemia_mechanisms",
+  "slug": "c5",
+  "anchor": "Diffuse disease without a focal stenosis, bridging and congenital anomalies",
+  "caption": "Mechanisms of ischaemia in chronic coronary syndromes by compartment (epicardial or microvascular) and type (structural or functional), with systemic contributors. Arrangement schematic drawn for these notes from the ESC 2024 Figure 1 content as given in this section; not a copy of the published figure."
+ },
+ {
+  "fig": "d58_ccs_class_shifts",
+  "slug": "c5",
+  "anchor": "2018 equivalents: proximal LAD 1–2-vessel disease",
+  "caption": "How revascularisation classes moved from the 2018 ESC/EACTS guideline to the 2024 ESC chronic coronary syndromes guideline for left main, diabetic three-vessel, one- or two-vessel disease and LVEF 35% or less; the reworded 2024 rows compare PCI with medical therapy in high-risk patients. Drawn for these notes from the 2024 summary tables and 2018 equivalents in this section."
+ },
+ {
+  "fig": "d58_visual_vs_ffr",
+  "slug": "c5",
+  "anchor": "Visual severity correlates poorly with physiology (FAME, PRIME-FFR)",
+  "caption": "Share of stenoses found significant on the pressure wire by visual severity (FAME, PRIME-FFR), angiographic cut-offs for the left main and small vessels, and what adding FFR or iFR changed. Drawn for these notes from the ESC 2024 chronic coronary syndromes guideline as given in this section; the 71 to 90% bar is 100 minus the stated 20%."
+ },
+ {
+  "fig": "d58_antianginal_steps",
+  "slug": "c5",
+  "anchor": "Cautions: beta-blockers not in sick sinus syndrome",
+  "caption": "Antianginal therapy step by step: short-acting nitrate, beta-blocker and/or CCB, combination, add-on drugs and class III combinations. Drawn for these notes from ESC 2024 Recommendation Table 16 and the text in this section."
+ },
+ {
+  "fig": "d58_extended_nnt",
+  "slug": "c5",
+  "anchor": "DAPT trial NNT/NNH are pooled for clopidogrel and prasugrel.",
+  "caption": "Number needed to treat and number needed to harm for a second antithrombotic added to aspirin long term (COMPASS, DAPT trial, PEGASUS-TIMI 54; ESC 2024 Table 8), with the post-CABG recommendations. Drawn for these notes from this section; bleeding definitions differ between trials."
+ },
+ {
+  "fig": "d58_ldl_ladder",
+  "slug": "c5",
+  "anchor": "Inclisiran (siRNA, every 3–6 months)",
+  "caption": "LDL-C reduction by each lipid-lowering drug and the order in which ESC 2024 adds them, with goals and class. Drawn for these notes from section 4.3.2 and Recommendation Table 18 as given in this section."
+ },
+ {
+  "fig": "d58_risk_completeness",
+  "slug": "c5",
+  "anchor": "Incomplete anatomical revascularisation in high-risk multivessel CAD",
+  "caption": "STS-PROM risk bands, how often revascularisation is anatomically incomplete after PCI and CABG, silent first-year graft failure, and the SYNTAX II 2020 c-index. Drawn for these notes from ESC 2024 sections 4.4.3 and 4.4.4 as given in this section."
+ },
+ {
+  "fig": "d58_ach_protocol",
+  "slug": "c5",
+  "anchor": "ACh protocol (Figure 14): stop CCBs and nitrates",
+  "caption": "Invasive coronary function testing: the acetylcholine dose sequence, nitroglycerine and adenosine, the definitions of epicardial and microvascular spasm, and abnormal CFR, IMR, HMR and MRR values. Drawn for these notes from the ESC 2024 text as given in this section; bar heights show order only."
+ },
+ {
+  "fig": "d58_ilias_chart",
+  "slug": "c5",
+  "anchor": "ILIAS registry: ANOCA in up to 70% of patients",
+  "caption": "How common non-obstructive arteries, ANOCA and each acetylcholine finding are (ILIAS registry and ESC 2024), with the testing and treatment recommendations. Drawn for these notes from this section."
+ },
+ {
+  "fig": "d58_revasc_failure",
+  "slug": "c5",
+  "anchor": "Treatment is individual (conservative, redo CABG, native-vessel PCI or graft PCI)",
+  "caption": "Failed revascularisation by problem (stent thrombosis, in-stent restenosis, graft failure), graft occlusion rates, and the late graft failure choices with class and level. Drawn for these notes from ESC 2024 section 6.4 and Recommendation Table 30 as given in this section."
+ }
+]
