@@ -42993,6 +42993,1418 @@ def d59_case10_partsolid():
     return svg(y + 40, b)
 
 
+# ---- figs_D60.py
+"""D60: 'How to do it' drawings for em1 Airway emergencies (13 December 2026).
+Front-of-neck access, stoma emergencies, tracheo-innominate bleeding, lung isolation,
+airway fire, rigid bronchoscopy and double-lumen tube position."""
+import re
+
+
+_d60_NUM = re.compile(r'-?\d+(?:\.\d+)?')
+
+
+def _d60_d60_tp(d, ox, oy, s=1.0):
+    """Move and scale an absolute path (M, L, Q, C, Z only): numbers alternate x, y."""
+    k = [0]
+
+    def f(m):
+        v = float(m.group(0))
+        r = ox + v * s if k[0] % 2 == 0 else oy + v * s
+        k[0] += 1
+        return f'{r:.1f}'
+    return _d60_NUM.sub(f, d)
+
+
+def _d60_d60_path(d, cls='f-l', ox=0, oy=0, s=1.0, extra=''):
+    return f'<path d="{_d60_d60_tp(d, ox, oy, s)}" class="{cls}"{extra}/>'
+
+
+def _d60_d60_wrap(text, n):
+    words, out, cur = text.split(), [], ''
+    for w_ in words:
+        if cur and len(cur) + 1 + len(w_) > n:
+            out.append(cur)
+            cur = w_
+        else:
+            cur = (cur + ' ' + w_).strip()
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _d60_d60_num(x, y, n, cls='b1', r=11):
+    return (f'<circle cx="{x}" cy="{y}" r="{r}" class="f-{cls}"/>'
+            + T(x, y + 5, str(n), 'f-n'))
+
+
+def _d60_d60_strip(y0, items, cols=4, ph=128, nchar=27, x0=10, wtot=700):
+    """Numbered picture panels. items: (draw(x, y, w, h) -> svg, caption, cls). Returns (y_end, svg)."""
+    gap = 10
+    w = (wtot - (cols - 1) * gap) / cols
+    caps = [_d60_d60_wrap(c, nchar) for _, c, _ in items]
+    out = ''
+    y = y0
+    for r0 in range(0, len(items), cols):
+        row = items[r0:r0 + cols]
+        nl = max(len(caps[r0 + i]) for i in range(len(row)))
+        h = ph + 14 + nl * 15
+        for i, (fn, _, cls) in enumerate(row):
+            x = x0 + i * (w + gap)
+            out += f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" rx="10" class="f-{cls}"/>'
+            out += fn(x, y, w, ph)
+            out += _d60_d60_num(x + 15, y + 15, r0 + i + 1, 'warn' if cls == 'warn' else 'b1')
+            for j, ln in enumerate(caps[r0 + i]):
+                out += f'<text x="{x + w / 2:.1f}" y="{y + ph + 12 + j * 15}" text-anchor="middle" class="f-t f-s">{ln}</text>'
+        y += h + gap
+    return y, out
+
+
+def _d60_d60_lab(x, y, tx, ty, lines, anchor='start', cls='f-s'):
+    """Leader line from a structure (x, y) to a label at (tx, ty)."""
+    return line(x, y, tx + (-4 if anchor == 'start' else 4), ty - 4, 'f-grid') + T(tx, ty, lines, cls, anchor)
+
+
+# ------------------------------------------------------------------ shared anatomy
+
+def _d60_d60_neck(ox, oy, s=1.0, isthmus=True, vessels=True, labels=False):
+    """Front of the neck, native frame 200 x 260 (chin at top, sternal notch at bottom)."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, ox, oy, s, e)
+    X = lambda v: ox + v * s
+    Y = lambda v: oy + v * s
+    b = P('M30 0 C34 80 30 170 22 228 C14 244 0 252 -10 256 L210 256 C200 252 186 244 178 228 C170 170 166 80 170 0 Z', 'f-track')
+    b += P('M30 0 C34 80 30 170 22 228 C14 244 0 252 -10 256')
+    b += P('M170 0 C166 80 170 170 178 228 C186 244 200 252 210 256')
+    b += P('M14 4 C60 34 140 34 186 4')                       # line of the jaw
+    b += P('M70 252 C84 240 116 240 130 252')                 # sternal notch
+    b += P('M70 252 C50 248 20 246 0 250') + P('M130 252 C150 248 180 246 200 250')  # clavicles
+    # trachea and rings
+    b += f'<rect x="{X(80):.1f}" y="{Y(152):.1f}" width="{40 * s:.1f}" height="{90 * s:.1f}" rx="{6 * s:.1f}" class="f-b0"/>'
+    for i in range(7):
+        yy = 158 + i * 12
+        b += P(f'M82 {yy} L118 {yy}', 'f-grid')
+    if isthmus:
+        b += P('M56 132 C46 150 46 196 62 204 C72 206 78 196 80 186 L120 186 C122 196 128 206 138 204 C154 196 154 150 144 132 C138 126 130 132 128 150 L128 168 L72 168 L72 150 C70 132 62 126 56 132 Z', 'f-warn', ' style="opacity:.55"')
+    # hyoid
+    b += f'<rect x="{X(72):.1f}" y="{Y(48):.1f}" width="{56 * s:.1f}" height="{8 * s:.1f}" rx="{4 * s:.1f}" class="f-b1"/>'
+    # thyroid cartilage, notch at the top
+    b += P('M64 70 L92 70 L100 82 L108 70 L136 70 L130 108 L104 120 L96 120 L70 108 Z', 'f-b1')
+    b += P('M100 82 L100 118', 'f-grid')
+    # cricothyroid membrane
+    b += P('M86 121 L114 121 L116 136 L84 136 Z', 'f-ok')
+    # cricoid arch
+    b += f'<rect x="{X(78):.1f}" y="{Y(136):.1f}" width="{44 * s:.1f}" height="{12 * s:.1f}" rx="{5 * s:.1f}" class="f-b1"/>'
+    if vessels:
+        b += P('M70 123 C82 127 92 124 100 124 C108 124 118 127 130 123', 'f-cut')   # cricothyroid arteries
+        b += P('M76 40 C74 120 72 180 68 246', 'f-vessel', ' style="stroke-width:5"')
+        b += P('M124 40 C126 120 128 180 132 246', 'f-vessel', ' style="stroke-width:5"')
+    return b
+
+
+def _d60_d60_hand(x, y, s=1.0, index=True):
+    """Schematic laryngeal handshake: thumb and middle finger either side, index in the midline above (x, y)."""
+    b = f'<ellipse cx="{x - 34 * s:.1f}" cy="{y - 18 * s:.1f}" rx="{9 * s:.1f}" ry="{14 * s:.1f}" class="f-b0" style="opacity:.92"/>'
+    b += f'<ellipse cx="{x + 34 * s:.1f}" cy="{y - 18 * s:.1f}" rx="{9 * s:.1f}" ry="{14 * s:.1f}" class="f-b0" style="opacity:.92"/>'
+    if index:
+        b += f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{8 * s:.1f}" ry="{11 * s:.1f}" class="f-b0" style="opacity:.92"/>'
+    return b
+
+
+def _d60_d60_fingers(x, y, s=1.0, mode='i'):
+    """Finger pads on the larynx: mode 'f' sides only, 's' sides, 'i' sides plus index on the membrane at (x, y)."""
+    fw, fh = 14 * s, 30 * s
+    b = ''
+    for sd in (-1, 1):
+        b += f'<rect x="{x + sd * 44 * s - fw / 2:.1f}" y="{y - 50 * s:.1f}" width="{fw:.1f}" height="{fh:.1f}" rx="{fw / 2:.1f}" class="f-b1"/>'
+    if mode == 'i':
+        b += f'<rect x="{x - fw / 2:.1f}" y="{y - 20 * s:.1f}" width="{fw:.1f}" height="{fh:.1f}" rx="{fw / 2:.1f}" class="f-ok"/>'
+    return b
+
+
+def _d60_d60_sag(ox, oy, s=1.0, cords=True, oes=True):
+    """Midline sagittal larynx and upper trachea, anterior to the LEFT. Native frame 200 x 240."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, ox, oy, s, e)
+    X = lambda v: ox + v * s
+    Y = lambda v: oy + v * s
+    b = P('M20 0 C14 60 16 140 22 240 L60 240 L60 0 Z', 'f-track')      # skin and fat
+    b += P('M20 0 C14 60 16 140 22 240')                                 # skin
+    b += P('M64 20 L150 20 L150 240 L64 240 Z', 'f-lumen')               # airway lumen
+    if oes:
+        b += f'<rect x="{X(162):.1f}" y="{Y(20):.1f}" width="{34 * s:.1f}" height="{220 * s:.1f}" rx="{10 * s:.1f}" class="f-track"/>'
+        b += f'<rect x="{X(162):.1f}" y="{Y(20):.1f}" width="{34 * s:.1f}" height="{220 * s:.1f}" rx="{10 * s:.1f}" class="f-dash"/>'
+    # thyroid cartilage (anterior), with prominence
+    b += P('M58 24 L46 34 L56 40 L60 104 L68 104 L66 24 Z', 'f-b1')
+    # cricothyroid membrane: gap from thyroid lower edge (104) to cricoid arch (128)
+    b += P('M62 104 L62 128', 'f-ok', ' style="stroke-width:5"')
+    # cricoid: low anterior arch, tall posterior plate
+    b += P('M56 128 L70 128 L70 146 L56 146 Z', 'f-b1')
+    b += P('M146 78 L162 78 L162 150 L146 150 Z', 'f-b1')
+    # tracheal rings (anterior) and posterior membranous wall
+    for i in range(6):
+        yy = 154 + i * 14
+        b += P(f'M56 {yy} L68 {yy} L68 {yy + 8} L56 {yy + 8} Z', 'f-b1')
+    b += P('M150 150 L150 240', 'f-l')
+    if cords:
+        b += P('M66 84 L96 90 L66 92 Z', 'f-b0') + P('M146 82 L118 90 L146 94 Z', 'f-b0')
+    return b
+
+
+def _d60_d60_scalpel(x, y, ang=0, s=1.0, edge='down'):
+    """Scalpel with the blade tip at (x, y), pointing in direction ang (degrees, 0 = to the right)."""
+    e = '0,-5 26,-4 34,0 26,5 0,5' if edge == 'down' else '0,-5 26,-5 34,0 26,4 0,5'
+    return (f'<g transform="translate({x},{y}) rotate({ang}) scale({s})">'
+            f'<rect x="-92" y="-5" width="60" height="10" rx="4" class="f-b1"/>'
+            f'<rect x="-34" y="-3" width="4" height="6" class="f-b0"/>'
+            f'<polygon points="{e}" transform="translate(-34,0)" class="f-b0"/></g>')
+
+
+# ------------------------------------------------------------------ 1 front-of-neck landmarks
+
+def d60_fona_landmarks():
+    """Cricothyroid membrane: surface and deep landmarks with the danger structures."""
+    b = T(12, 22, 'Front-of-neck access: the landmarks under the fingers and the structures to avoid', 'f-h', 'start')
+    ox, oy, s = 120, 46, 1.3
+    b += _d60_d60_neck(ox, oy, s)
+    X = lambda v: ox + v * s
+    Y = lambda v: oy + v * s
+    # labels on the left
+    b += _d60_d60_lab(X(72), Y(52), 20, Y(50), 'Hyoid', 'start')
+    b += _d60_d60_lab(X(100), Y(80), 20, Y(78), ['Thyroid notch and', 'laryngeal prominence'], 'start')
+    b += _d60_d60_lab(X(70), Y(100), 20, Y(112), 'Thyroid cartilage', 'start')
+    b += _d60_d60_lab(X(80), Y(142), 20, Y(150), 'Cricoid cartilage', 'start', 'f-h')
+    b += _d60_d60_lab(X(84), Y(205), 20, Y(214), 'Tracheal rings', 'start')
+    b += _d60_d60_lab(X(100), Y(244), 20, Y(268), 'Sternal notch', 'start')
+    # labels on the right
+    b += _d60_d60_lab(X(114), Y(130), 420, Y(128) + 4, 'Cricothyroid membrane', 'start', 'f-h')
+    b += _d60_d60_lab(X(124), Y(125), 420, Y(112) - 4, 'Cricothyroid arteries: upper third', 'start')
+    b += _d60_d60_lab(X(126), Y(60), 420, Y(60), ['Anterior jugular veins:', 'off the midline'], 'start')
+    b += _d60_d60_lab(X(142), Y(176), 420, Y(176), ['Thyroid isthmus over', 'rings 2 and 3; lobes either side'], 'start')
+    # right-hand notes
+    b += box(420, 296, 290, 112, ['Membrane (cadaver means, abstract):', 'height 10.1 mm men, 9.3 mm women;', 'width 12.3 mm men, 9.5 mm women.',
+                                  'Height under 8 mm on ultrasound in', '12% of women and 5% of men'], 'b0', 'f-s')
+    b += box(10, 418, 700, 62, ['Stay in the midline (the veins lie to the side). Enter low in the membrane, along the top of the cricoid',
+                                '(the arteries cross the upper third). The vertical incision runs up from the sternal notch over the',
+                                'isthmus level: the knife cuts skin only, then blunt dissection with the fingers of both hands'], 'warn', 'f-s')
+    b += T(12, 498, 'Arrangement schematic, front view, not to scale. Red: danger structures. Green: the target.', 'f-s', 'start')
+    return svg(510, b)
+
+
+# ------------------------------------------------------------------ 2 position and laryngeal handshake
+
+def d60_fona_handshake():
+    """Position for eFONA and the laryngeal handshake in three moves."""
+    b = T(12, 22, 'Before the knife: position, operator side and the laryngeal handshake', 'f-h', 'start')
+    # Panel A: side view, neck extended over a pillow between the shoulder blades
+    b += '<rect x="10" y="36" width="400" height="200" rx="12" class="f-track"/>'
+    b += T(210, 58, 'Neck fully extended, no rotation (side view)', 'f-h')
+    b += '<rect x="30" y="200" width="360" height="9" rx="4" class="f-b0"/>'
+    b += '<ellipse cx="236" cy="190" rx="34" ry="10" class="f-b1"/>'
+    b += '<rect x="214" y="126" width="170" height="56" rx="16" class="f-b1"/>'             # torso
+    b += '<path d="M222 132 C196 124 176 112 160 112 C148 112 136 118 128 126 L120 170 C150 170 190 176 222 176 Z" class="f-b1"/>'  # neck
+    b += '<circle cx="104" cy="160" r="34" class="f-b1"/>'                                    # head
+    b += '<path d="M80 134 C76 126 84 120 90 126" class="f-l"/>'                              # nose
+    b += '<circle cx="170" cy="113" r="5" class="f-ok"/>'
+    b += _d60_d60_lab(170, 113, 196, 88, 'Membrane: high point of the neck', 'start')
+    b += T(236, 226, 'Pillow between the shoulder blades', 'f-s')
+    b += T(104, 226, 'head', 'f-s') + T(300, 158, 'chest', 'f-s')
+    # Panel B: operator side, top view
+    b += '<rect x="420" y="36" width="290" height="200" rx="12" class="f-track"/>'
+    b += T(565, 58, 'Where to stand (top view)', 'f-h')
+    b += '<rect x="536" y="96" width="58" height="128" rx="22" class="f-b1"/>'
+    b += '<circle cx="565" cy="86" r="17" class="f-b1"/>'
+    b += T(565, 90, 'head', 'f-s')
+    b += '<circle cx="650" cy="112" r="16" class="f-ok"/>'
+    b += T(650, 146, ['Right-handed:', "patient's left"], 'f-s')
+    b += T(480, 146, ['Left-handed:', "patient's right"], 'f-s')
+    b += '<circle cx="480" cy="112" r="16" class="f-dash"/>'
+    b += T(565, 160, 'feet', 'f-s')
+    # Row 2: the handshake, three moves
+    caps = [('1  Identify the hyoid and the thyroid laminae', 'f'), ('2  Stabilise the larynx', 's'),
+            ('3  Index finger: the membrane in the midline', 'i')]
+    for i, (cap, mode) in enumerate(caps):
+        ox = 10 + i * 236
+        b += f'<rect x="{ox}" y="246" width="226" height="226" rx="12" class="f-track"/>'
+        nx, ny, sc = ox + 43, 256, 0.7
+        b += _d60_d60_neck(nx, ny, sc, isthmus=False, vessels=False)
+        X = lambda v: nx + v * sc
+        Y = lambda v: ny + v * sc
+        if mode == 'f':
+            for sd in (-1, 1):
+                b += f'<rect x="{X(100 + sd * 44) - 7:.1f}" y="{Y(40):.1f}" width="14" height="30" rx="7" class="f-b1"/>'
+                b += arrow(X(100 + sd * 44), Y(86), X(100 + sd * 44), Y(112))
+        elif mode == 's':
+            for sd in (-1, 1):
+                b += f'<rect x="{X(100 + sd * 44) - 7:.1f}" y="{Y(78):.1f}" width="14" height="30" rx="7" class="f-b1"/>'
+        else:
+            for sd in (-1, 1):
+                b += f'<rect x="{X(100 + sd * 44) - 7:.1f}" y="{Y(78):.1f}" width="14" height="30" rx="7" class="f-b1"/>'
+            b += f'<rect x="{X(100) - 7:.1f}" y="{Y(100):.1f}" width="14" height="30" rx="7" class="f-ok"/>'
+        b += T(ox + 113, 452, _d60_d60_wrap(cap, 34), 'f-s')
+    b += T(12, 492, 'Non-dominant hand. Finger positions are an arrangement schematic; below the membrane the cricoid is the next', 'f-s', 'start')
+    b += T(12, 509, 'solid prominence in the midline.', 'f-s', 'start')
+    b += box(10, 520, 700, 44, ['Find and mark the membrane before induction where possible; ultrasound helps if palpation fails,',
+                                'but in the emergency it must not delay access'], 'b1', 'f-s')
+    return svg(574, b)
+
+
+# ------------------------------------------------------------------ 3 access: layers, stab and twist
+
+def _d60_d60_enface(x, y, w, h, mode):
+    """Front view of the membrane between thyroid (above) and cricoid (below). Viewer's right = patient's left."""
+    cx = x + w / 2
+    b = f'<path d="M{cx - 60} {y + 14} L{cx + 60} {y + 14} L{cx + 52} {y + 40} L{cx + 8} {y + 50} L{cx - 8} {y + 50} L{cx - 52} {y + 40} Z" class="f-b1"/>'
+    b += f'<path d="M{cx - 30} {y + 50} L{cx + 30} {y + 50} L{cx + 34} {y + 84} L{cx - 34} {y + 84} Z" class="f-ok"/>'
+    b += f'<rect x="{cx - 50}" y="{y + 84}" width="100" height="18" rx="7" class="f-b1"/>'
+    my = y + 76
+    if mode == 'stab':
+        b += f'<line x1="{cx - 16}" y1="{my}" x2="{cx + 16}" y2="{my}" class="f-cut" style="stroke-width:4"/>'
+        b += f'<polygon points="{cx - 16},{my - 3} {cx + 16},{my - 3} {cx + 16},{my + 1} {cx - 16},{my + 1}" class="f-b0"/>'
+        b += arrow(cx + 50, my - 22, cx + 22, my - 4)
+        b += T(cx + 52, my - 26, 'edge', 'f-s', 'start')
+    elif mode == 'twist':
+        b += f'<polygon points="{cx - 16},{my} {cx + 16},{my} {cx},{my + 10}" class="f-lumen"/>'
+        b += f'<polygon points="{cx - 2},{my - 14} {cx + 2},{my - 14} {cx + 2},{my + 4} {cx},{my + 10} {cx - 2},{my + 4}" class="f-b0"/>'
+        b += f'<path d="M{cx + 24} {my - 10} C{cx + 34} {my} {cx + 30} {my + 12} {cx + 18} {my + 16}" class="f-l" marker-end="url(#ah)"/>'
+        b += T(cx + 36, my + 4, '90°', 'f-s', 'start')
+    elif mode == 'lost':
+        b += f'<line x1="{cx - 16}" y1="{my}" x2="{cx + 16}" y2="{my}" class="f-l" style="stroke-width:2"/>'
+        b += f'<polygon points="{cx + 34},{my - 30} {cx + 38},{my - 30} {cx + 38},{my - 12} {cx + 36},{my - 6} {cx + 34},{my - 12}" class="f-dash"/>'
+        b += arrow(cx + 6, my - 6, cx + 28, my - 22)
+    else:
+        b += f'<polygon points="{cx - 14},{my} {cx + 18},{my} {cx + 4},{my + 10}" class="f-lumen"/>'
+        b += f'<polygon points="{cx + 2},{my - 14} {cx + 6},{my - 14} {cx + 6},{my + 4} {cx + 4},{my + 10} {cx + 2},{my + 4}" class="f-b0"/>'
+        b += f'<circle cx="{cx - 6}" cy="{my + 3}" r="4" class="f-duct" style="stroke-width:3"/>'
+        b += arrow(cx + 10, my - 18, cx + 44, my - 18)
+        b += T(cx + 48, my - 14, 'pull', 'f-s', 'start')
+        b += _d60_d60_lab(cx - 10, my + 3, x + 18, my - 2, 'bougie', 'start')
+    return b
+
+
+def d60_fona_access():
+    """Sagittal layers and the stab, twist, bougie, tube sequence at the membrane."""
+    b = T(12, 22, 'Access: what the blade goes through, how deep, and what the twist does', 'f-h', 'start')
+    sc = 0.95
+    ox, oy = 40, 56
+    b += _d60_d60_sag(ox, oy, sc)
+    b += _d60_d60_scalpel(ox + 80 * sc, oy + 122 * sc, 0, 1.15)
+    b += T(ox + 96, oy - 14, 'A  Stab: perpendicular to the skin', 'f-h')
+    N = lambda xx, yy, n, c: _d60_d60_num(ox + xx * sc, oy + yy * sc, n, c, 9)
+    b += N(18, 200, 1, 'b0') + N(40, 220, 2, 'b0') + N(80, 98, 3, 'ok') + N(106, 200, 4, 'b0')
+    b += N(179, 124, 5, 'warn') + N(132, 66, 6, 'b1') + N(86, 44, 7, 'b1')
+    ox2 = 290
+    b += _d60_d60_sag(ox2, oy, sc)
+    b += T(ox2 + 96, oy - 14, 'B  Bougie, then the tube', 'f-h')
+    pth = 'M-40 122 L64 122 C96 124 106 144 108 238'
+    b += _d60_d60_path(pth, 'f-l', ox2, oy, sc, ' style="stroke-width:12;opacity:.3;stroke-linecap:round"')
+    b += _d60_d60_path(pth, 'f-duct', ox2, oy, sc, ' style="stroke-width:3"')
+    b += f'<ellipse cx="{ox2 + 107 * sc:.1f}" cy="{oy + 206 * sc:.1f}" rx="32" ry="9" class="f-b1"/>'
+    b += T(ox2 + 96, oy + 254, ['Bougie 10 to 15 cm; 6.0 cuffed', 'tube over it, cuff in the trachea'], 'f-s')
+    leg = [('1', 'Skin'), ('2', 'Subcutaneous fat'), ('3', 'Cricothyroid membrane: the target'),
+           ('4', 'Subglottic lumen: stop here'), ('5', 'Cricoid plate, posterior wall,'), ('', 'then the oesophagus'),
+           ('6', 'Vocal cords: above the membrane'), ('7', 'Thyroid cartilage')]
+    y = 340
+    for n, t in leg:
+        if n:
+            b += _d60_d60_num(24, y - 4, n, 'warn' if n == '5' else ('ok' if n == '3' else 'b0'), 9)
+        b += T(40, y, t, 'f-s', 'start')
+        y += 19
+    b += box(270, 350, 220, 112, ['Kit (DAS 2025): size 10', 'scalpel (card also allows 20),', 'angled-tip bougie, 6.0 cuffed', 'tube, 10 mL syringe, bag,',
+                                  'suction. Blade as wide as', 'the tube (DAS 2015)'], 'b1', 'f-s')
+    px = 500
+    for i, (mode, title, cap) in enumerate([
+            ('stab', 'C  Transverse stab', ['Cutting edge towards you']),
+            ('twist', 'D  Twist', ['Sharp edge to the feet:', 'a triangular hole']),
+            ('bougie', 'E  Swap hands, pull', ['Bougie down the side of the', 'blade furthest from you'])]):
+        yy = 36 + i * 158
+        b += f'<rect x="{px}" y="{yy}" width="210" height="152" rx="10" class="f-track"/>'
+        b += T(px + 10, yy + 18, title, 'f-h', 'start')
+        b += _d60_d60_enface(px, yy + 14, 210, 120, mode)
+        b += T(px + 105, yy + 132, cap, 'f-s')
+    b += T(500, 526, "Front views: viewer's right is the", 'f-s', 'start')
+    b += T(500, 542, "patient's left (right-handed operator)", 'f-s', 'start')
+    b += T(12, 526, 'A and B: arrangement schematic,', 'f-s', 'start') + T(12, 542, 'midline section, front to the left.', 'f-s', 'start')
+    return svg(554, b)
+
+
+# ------------------------------------------------------------------ 4 steps: palpable membrane
+
+def _d60_d60_mini_sag(x, y, s=0.5):
+    return _d60_d60_sag(x, y, s)
+
+
+def _d60_d60_capno(x, y, w):
+    d = f'M{x} {y} '
+    step = w / 4
+    for i in range(4):
+        x0 = x + i * step
+        d += f'L{x0 + step * 0.15} {y} L{x0 + step * 0.25} {y - 26} L{x0 + step * 0.7} {y - 30} L{x0 + step * 0.78} {y} '
+    return f'<path d="{d}L{x + w} {y}" class="f-l" style="stroke-width:2"/>'
+
+
+def d60_fona_steps():
+    """Scalpel-bougie-tube for a palpable (or ultrasound-marked) membrane: eight panels."""
+    b = T(12, 22, 'Palpable membrane: transverse stab, twist, bougie, tube (DAS 2025 card and Figure 6)', 'f-h', 'start')
+
+    def p1(x, y, w, h):
+        cx = x + w / 2
+        o = _d60_d60_neck(cx - 48, y + 4, 0.48, isthmus=False, vessels=False)
+        o += _d60_d60_fingers(cx, y + 4 + 128 * 0.48, 0.6, 'i')
+        return o
+
+    def p2(x, y, w, h):
+        o = _d60_d60_mini_sag(x + 44, y + 8, 0.5)
+        o += _d60_d60_scalpel(x + 44 + 40, y + 8 + 61, 0, 0.75)
+        return o
+
+    def p3(x, y, w, h):
+        return _d60_d60_enface(x - 10, y - 6, w + 20, h, 'twist')
+
+    def p4(x, y, w, h):
+        cx = x + w / 2
+        o = _d60_d60_enface(x - 10, y - 6, w + 20, h, 'bougie')
+        return o
+
+    def p5(x, y, w, h):
+        o = _d60_d60_mini_sag(x + 54, y + 8, 0.5)
+        o += _d60_d60_path('M-60 122 L64 122 C96 124 106 144 108 238', 'f-duct', x + 54, y + 8, 0.5, ' style="stroke-width:3"')
+        o += T(x + 10, y + 120, '10-15 cm', 'f-s', 'start')
+        return o
+
+    def p6(x, y, w, h):
+        o = _d60_d60_mini_sag(x + 54, y + 8, 0.5)
+        o += _d60_d60_path('M-60 122 L64 122 C96 124 106 144 108 238', 'f-duct', x + 54, y + 8, 0.5, ' style="stroke-width:3"')
+        o += _d60_d60_path('M-70 122 L50 122', 'f-l', x + 54, y + 8, 0.5, ' style="stroke-width:10;opacity:.35;stroke-linecap:round"')
+        o += f'<path d="M{x + 30} {y + 56} C{x + 22} {y + 64} {x + 22} {y + 76} {x + 34} {y + 82}" class="f-l" marker-end="url(#ah)"/>'
+        o += T(x + 14, y + 104, 'rotate', 'f-s', 'start')
+        return o
+
+    def p7(x, y, w, h):
+        o = _d60_d60_mini_sag(x + 54, y + 8, 0.5)
+        o += _d60_d60_path('M-60 122 L64 122 C96 124 106 144 108 200', 'f-l', x + 54, y + 8, 0.5, ' style="stroke-width:10;opacity:.35;stroke-linecap:round"')
+        o += f'<ellipse cx="{x + 54 + 53}" cy="{y + 8 + 92}" rx="17" ry="5" class="f-b1"/>'
+        o += T(x + 12, y + 50, 'O2 100%', 'f-s', 'start')
+        return o
+
+    def p8(x, y, w, h):
+        o = _d60_d60_capno(x + 16, y + 80, w - 32)
+        o += T(x + w / 2, y + 104, 'waveform capnography', 'f-s')
+        return o
+
+    items = [(p1, 'Laryngeal handshake; stabilise the larynx and tension the skin with the non-dominant hand', 'b0'),
+             (p2, 'Scalpel in the dominant hand, perpendicular to the skin: transverse stab through the membrane, cutting edge towards you', 'b0'),
+             (p3, 'Twist the blade 90 degrees so the sharp edge points to the feet: a triangular hole', 'b0'),
+             (p4, 'Swap hands. Gentle traction towards you, handle kept vertical to the skin', 'b0'),
+             (p5, 'Angled bougie slid along the blade into the trachea, parallel to the floor; advance 10 to 15 cm', 'b0'),
+             (p6, 'Scalpel out. Stabilise the trachea; railroad a lubricated 6.0 cuffed tube, rotating it as it goes', 'b0'),
+             (p7, 'Remove the bougie, inflate the cuff, ventilate with 100% oxygen', 'b0'),
+             (p8, 'Confirm with waveform capnography, check the depth (not endobronchial), secure the tube', 'ok')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=128, nchar=25)
+    b += s
+    b += box(10, y, 700, 44, ['Before step 1: declare CICO, call for help, confirm full neuromuscular block, keep oxygenating from above',
+                              '(facemask, high-flow nasal oxygen or supraglottic airway), neck fully extended'], 'warn', 'f-s')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ 5 impalpable membrane: vertical incision
+
+def d60_fona_vertical():
+    """Impalpable or unassessed membrane: 8 to 10 cm vertical incision, finger dissection, then the stab."""
+    b = T(12, 22, 'Impalpable or unassessed membrane: vertical incision first (the DAS 2025 default)', 'f-h', 'start')
+    s0 = 0.6
+
+    def neck(x, y, w):
+        return _d60_d60_neck(x + w / 2 - 100 * s0, y + 2, s0)
+
+    def p1(x, y, w, h):
+        o = neck(x, y, w)
+        cx = x + w / 2
+        o += _d60_d60_fingers(cx, y + 2 + 128 * s0, 0.7, 'f')
+        return o
+
+    def p2(x, y, w, h):
+        o = neck(x, y, w)
+        cx = x + w / 2
+        o += f'<line x1="{cx}" y1="{y + 2 + 246 * s0}" x2="{cx}" y2="{y + 2 + 66 * s0}" class="f-cut" style="stroke-width:3"/>'
+        o += arrow(cx, y + 2 + 90 * s0, cx, y + 2 + 62 * s0)
+        return o
+
+    def p3(x, y, w, h):
+        o = neck(x, y, w)
+        cx = x + w / 2
+        yy = y + 2 + 150 * s0
+        o += f'<path d="M{cx - 10} {yy - 40} C{cx - 4} {yy - 10} {cx - 4} {yy + 20} {cx - 10} {yy + 46} M{cx + 10} {yy - 40} C{cx + 4} {yy - 10} {cx + 4} {yy + 20} {cx + 10} {yy + 46}" class="f-l"/>'
+        for sd in (-1, 1):
+            o += f'<rect x="{cx + sd * 12 - 6}" y="{yy - 10}" width="12" height="26" rx="6" class="f-b1"/>'
+            o += arrow(cx + sd * 20, yy + 3, cx + sd * 44, yy + 3)
+        return o
+
+    def p4(x, y, w, h):
+        o = neck(x, y, w)
+        cx = x + w / 2
+        o += f'<rect x="{cx - 6}" y="{y + 2 + 98 * s0}" width="12" height="24" rx="6" class="f-ok"/>'
+        o += f'<line x1="{cx - 9}" y1="{y + 2 + 134 * s0}" x2="{cx + 9}" y2="{y + 2 + 134 * s0}" class="f-cut" style="stroke-width:3"/>'
+        return o
+
+    items = [(p1, 'Handshake to find the midline; stabilise the larynx and tension the skin', 'b0'),
+             (p2, 'Vertical midline skin incision 8 to 10 cm, from the sternal notch towards the chin', 'warn'),
+             (p3, 'Fingers of both hands: blunt dissection, separating the strap muscles', 'b0'),
+             (p4, 'Non-dominant index finger on the membrane; transverse stab just below it', 'ok')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=162, nchar=25)
+    b += s
+    b += box(10, y, 700, 62, ['Then exactly as for a palpable membrane: twist, swap hands, bougie 10 to 15 cm, rotate the 6.0 tube on,',
+                              'cuff, ventilate, capnography. A transverse stab without the skin incision is only for a membrane already',
+                              'found palpable or marked with ultrasound. Use the scalpel in the dominant hand, cutting away from the other hand.'], 'b1', 'f-s')
+    b += T(12, y + 82, 'DAS 2015 named this the scalpel-finger-bougie technique, for an impalpable membrane or when other techniques failed.', 'f-s', 'start')
+    return svg(y + 94, b)
+
+
+# ------------------------------------------------------------------ 6 what goes wrong
+
+def d60_fona_failures():
+    """Front-of-neck access: failure modes with how to recognise them."""
+    b = T(12, 22, 'Front-of-neck access: what goes wrong, and how you know', 'f-h', 'start')
+
+    def sag(x, y, path, cls='f-duct'):
+        o = _d60_d60_mini_sag(x + 54, y + 8, 0.5)
+        o += _d60_d60_path(path, cls, x + 54, y + 8, 0.5, ' style="stroke-width:3"')
+        return o
+
+    def f1(x, y, w, h):
+        o = sag(x, y, 'M-60 122 L40 122 C48 140 48 170 46 236')
+        o += T(x + 14, y + 112, 'hold-up', 'f-s', 'start')
+        return o
+
+    def f2(x, y, w, h):
+        return sag(x, y, 'M-60 120 L64 122 C110 130 140 150 156 164')
+
+    def f3(x, y, w, h):
+        return _d60_d60_enface(x - 10, y - 6, w + 20, h, 'lost')
+
+    def f4(x, y, w, h):
+        o = sag(x, y, 'M-60 122 L64 122 C96 124 106 144 108 238', 'f-duct')
+        o += _d60_d60_path('M-70 122 L54 122', 'f-l', x + 54, y + 8, 0.5, ' style="stroke-width:10;opacity:.35;stroke-linecap:round"')
+        o += f'<line x1="{x + 82}" y1="{y + 60}" x2="{x + 92}" y2="{y + 76}" class="f-cut" style="stroke-width:3"/>'
+        o += f'<line x1="{x + 92}" y1="{y + 60}" x2="{x + 82}" y2="{y + 76}" class="f-cut" style="stroke-width:3"/>'
+        return o
+
+    def f5(x, y, w, h):
+        cx = x + w / 2
+        o = _d60_d60_neck(cx - 48, y + 4, 0.48, isthmus=False)
+        o += f'<circle cx="{cx}" cy="{y + 4 + 124 * 0.48}" r="18" class="f-dash"/>'
+        return o
+
+    def f6(x, y, w, h):
+        o = _d60_d60_mini_sag(x + 54, y + 8, 0.5)
+        o += _d60_d60_path('M-70 122 L64 122 C96 124 108 150 112 214', 'f-l', x + 54, y + 8, 0.5, ' style="stroke-width:10;opacity:.35;stroke-linecap:round"')
+        o += T(x + 10, y + 40, 'too deep', 'f-s', 'start')
+        return o
+
+    def f7(x, y, w, h):
+        cx = x + w / 2
+        o = f'<rect x="{cx - 50}" y="{y + 36}" width="100" height="10" rx="5" class="f-b1"/>'
+        o += f'<path d="M{cx - 40} {y + 46} C{cx - 30} {y + 80} {cx + 10} {y + 70} {cx + 20} {y + 96}" class="f-l" style="stroke-width:4"/>'
+        o += f'<line x1="{cx + 4}" y1="{y + 66}" x2="{cx + 24}" y2="{y + 86}" class="f-cut" style="stroke-width:3"/>'
+        o += T(cx, y + 116, 'narrow cannula', 'f-s')
+        return o
+
+    def f8(x, y, w, h):
+        cx = x + w / 2
+        o = ''
+        for i, t in enumerate(['extend the incision', 'more blunt dissection', 'reposition', 'change operator', 'smaller tube']):
+            o += f'<rect x="{x + 14}" y="{y + 30 + i * 19}" width="{w - 28}" height="16" rx="6" class="f-b0"/>'
+            o += T(cx, y + 42 + i * 19, t, 'f-s')
+        return o
+
+    items = [(f1, 'Bougie in front of the trachea (false passage): hold-up at under 5 cm', 'warn'),
+             (f2, 'Bougie too steep or too deep: posterior wall and oesophagus at risk; keep it parallel to the floor', 'warn'),
+             (f3, 'Blade slips out or is not kept perpendicular: the hole is lost', 'warn'),
+             (f4, 'Tube not rotated as it advances, or the bougie held instead of the trachea', 'warn'),
+             (f5, 'Excessive lateral traction. Off the midline: the veins; high in the membrane: the arteries', 'warn'),
+             (f6, 'Tube pushed too far: endobronchial intubation; check the depth', 'warn'),
+             (f7, 'Narrow cannula: needs high-pressure gas (barotrauma); kinks or displaces', 'warn'),
+             (f8, 'Not working: DAS 2025 recovery moves', 'b1')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=126, nchar=25)
+    b += s
+    b += box(10, y, 700, 62, ['Later: glottic or subglottic stenosis from perichondritis of the cricoid. Pneumothorax is an early complication.',
+                              'After any front-of-neck airway: document, hand over, review at airway M&M, and warn the patient to seek',
+                              'help for pain, fever or crepitus (mediastinitis)'], 'b0', 'f-s')
+    return svg(y + 72, b)
+
+
+# ------------------------------------------------------------------ tubes and airway tree
+
+def _d60_d60_tube(pts, w, cls='f-b0', extra=''):
+    """Closed outline of a tube of width w along the polyline pts."""
+    import math
+    n = len(pts)
+    L, Rr = [], []
+    for i in range(n):
+        if i == 0:
+            dx, dy = pts[1][0] - pts[0][0], pts[1][1] - pts[0][1]
+        elif i == n - 1:
+            dx, dy = pts[-1][0] - pts[-2][0], pts[-1][1] - pts[-2][1]
+        else:
+            dx, dy = pts[i + 1][0] - pts[i - 1][0], pts[i + 1][1] - pts[i - 1][1]
+        d = math.hypot(dx, dy) or 1
+        nx, ny = -dy / d * w / 2, dx / d * w / 2
+        L.append((pts[i][0] + nx, pts[i][1] + ny))
+        Rr.append((pts[i][0] - nx, pts[i][1] - ny))
+    q = L + Rr[::-1]
+    return '<path d="M' + ' L'.join(f'{a:.1f} {b_:.1f}' for a, b_ in q) + f' Z" class="{cls}"{extra}/>'
+
+
+def _d60_d60_tree(ox, oy, s=1.0, bleed=None, rul=True):
+    """Front view of trachea and main bronchi; patient's right on the viewer's left. Native 200 x 210; carina at (100, 100)."""
+    P = lambda pts: [(ox + a * s, oy + b_ * s) for a, b_ in pts]
+    segs = [([(100, 0), (100, 100)], 30), ([(100, 98), (66, 128), (58, 140)], 20), ([(70, 124), (40, 106), (26, 100)], 12),
+            ([(60, 136), (52, 200)], 16), ([(100, 98), (140, 128), (160, 144)], 18), ([(158, 142), (186, 126), (196, 122)], 12),
+            ([(158, 142), (174, 200)], 14)]
+    b = ''
+    pl = lambda pts: 'M' + ' L'.join(f'{a:.1f} {c:.1f}' for a, c in P(pts))
+    for pts, w in segs:
+        b += f'<path d="{pl(pts)}" class="f-l" style="stroke-width:{(w + 3) * s:.1f};stroke-linecap:round;stroke-linejoin:round"/>'
+    for pts, w in segs:
+        b += f'<path d="{pl(pts)}" class="f-b0" style="fill:none;stroke-width:{(w - 1) * s:.1f};stroke-linecap:round;stroke-linejoin:round"/>'
+    for i in range(6):
+        yy = oy + (10 + i * 14) * s
+        b += f'<line x1="{ox + 87 * s:.1f}" y1="{yy:.1f}" x2="{ox + 113 * s:.1f}" y2="{yy:.1f}" class="f-grid"/>'
+    if bleed == 'R':
+        b += f'<circle cx="{ox + 52 * s:.1f}" cy="{oy + 186 * s:.1f}" r="{6 * s:.1f}" class="f-warn"/>'
+        b += f'<path d="M{ox + 52 * s:.1f} {oy + 180 * s:.1f} L{ox + 56 * s:.1f} {oy + 140 * s:.1f}" class="f-cut" style="stroke-width:3;stroke-dasharray:3 3"/>'
+    return b
+
+
+def _d60_d60_headneck(ox, oy, s=1.0, kind='normal'):
+    """Sagittal head and neck, face to the LEFT. Native 220 x 300. kind: normal, trach, lary."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, ox, oy, s, e)
+    b = P('M80 0 C40 0 30 30 28 50 L14 70 L30 78 L26 92 L34 100 L30 112 C36 128 50 132 72 136 L74 300 L200 300 L196 150 C214 120 214 30 170 6 C150 -2 110 -4 80 0 Z', 'f-b1')
+    b += P('M22 72 L130 68 L130 80 L28 82 Z', 'f-lumen')          # nasal passage
+    b += P('M32 101 L130 100 L130 110 L34 107 Z', 'f-lumen')      # oral passage
+    if kind == 'lary':
+        b += P('M130 60 L156 60 L156 300 L138 300 L138 196 L130 186 Z', 'f-lumen')
+        b += P('M100 300 L100 258 C100 246 90 240 74 240 L74 214 C108 214 128 230 128 258 L128 300 Z', 'f-lumen')
+        b += P('M128 262 L138 262 L138 270 L128 270 Z', 'f-warn')
+    else:
+        b += P('M130 60 L156 60 L156 300 L138 300 L138 194 L130 194 L130 300 L104 300 L104 176 L130 176 Z', 'f-lumen')
+        b += P('M104 206 L117 210 L104 214 Z', 'f-b0') + P('M130 206 L119 210 L130 214 Z', 'f-b0')
+        b += P('M130 178 L118 162', 'f-l', ' style="stroke-width:3"')
+    if kind == 'trach':
+        tp = 'M28 250 L74 250 C96 250 110 256 114 270 L118 300'
+        b += P(tp, 'f-l', ' style="stroke-width:12;opacity:.35;stroke-linecap:round"') + P(tp, 'f-l')
+        b += P('M70 238 L70 262', 'f-l', ' style="stroke-width:5"')
+        b += f'<ellipse cx="{ox + 117 * s:.1f}" cy="{oy + 286 * s:.1f}" rx="{14 * s:.1f}" ry="{5 * s:.1f}" class="f-b1"/>'
+    return b
+
+
+# ------------------------------------------------------------------ 7 stoma anatomy and oxygenation routes
+
+def d60_stoma_anatomy():
+    """Tracheostomy against laryngectomy: anatomy and where to put the oxygen."""
+    b = T(12, 22, 'Two stomas, two anatomies: where the oxygen has to go', 'f-h', 'start')
+    for i, (kind, title, sub, cls) in enumerate([('trach', 'Tracheostomy (green sign)', 'upper airway still joined to the lungs', 'ok'),
+                                                 ('lary', 'Laryngectomy (red sign)', 'neck-only breather: mouth not joined to the lungs', 'warn')]):
+        x0 = 10 + i * 355
+        b += f'<rect x="{x0}" y="34" width="345" height="300" rx="12" class="f-{cls}"/>'
+        b += T(x0 + 172, 54, title, 'f-h') + T(x0 + 172, 71, sub, 'f-s')
+        ox, oy, sc = x0 + 62, 80, 0.8
+        b += _d60_d60_headneck(ox, oy, sc, kind)
+        fy = oy + 90 * sc
+        sy = oy + (250 if kind == 'trach' else 228) * sc
+        b += arrow(x0 + 12, fy, ox + 20 * sc, fy)
+        b += T(x0 + 12, fy - 8, 'face', 'f-s', 'start')
+        b += arrow(x0 + 12, sy, ox + (26 if kind == 'trach' else 72) * sc, sy)
+        b += T(x0 + 12, sy - 8, 'stoma', 'f-s', 'start')
+        lx = x0 + 250
+        if kind == 'lary':
+            b += f'<line x1="{x0 + 52}" y1="{fy - 9}" x2="{x0 + 70}" y2="{fy + 9}" class="f-cut" style="stroke-width:3"/>'
+            b += f'<line x1="{x0 + 70}" y1="{fy - 9}" x2="{x0 + 52}" y2="{fy + 9}" class="f-cut" style="stroke-width:3"/>'
+            b += _d60_d60_lab(ox + 146 * sc, oy + 160 * sc, lx, oy + 150 * sc, ['Pharynx leads', 'only to the', 'oesophagus'], 'start')
+            b += _d60_d60_lab(ox + 133 * sc, oy + 266 * sc, lx, oy + 238 * sc, ['Speech valve:', 'leave it in'], 'start')
+            b += T(x0 + 12, sy + 22, ['trachea ends', 'at the skin'], 'f-s', 'start')
+        else:
+            b += _d60_d60_lab(ox + 117 * sc, oy + 210 * sc, lx, oy + 170 * sc, ['Larynx in', 'place'], 'start')
+            b += _d60_d60_lab(ox + 147 * sc, oy + 240 * sc, lx, oy + 226 * sc, 'Oesophagus', 'start')
+            b += _d60_d60_lab(ox + 124 * sc, oy + 286 * sc, lx, oy + 270 * sc, ['Tube and', 'cuff'], 'start')
+    rowsL = [('ok', ['High-flow oxygen to face AND stoma']),
+             ('b0', ['Primary: bag-mask, oral or nasal airway or', 'supraglottic airway with the stoma covered;', 'or paediatric facemask or LMA on the stoma']),
+             ('b0', ['Secondary: oral tube with the cuff beyond', 'the stoma, or a small tube (6.0 cuffed) into', 'the stoma over a bougie or fibrescope'])]
+    rowsR = [('warn', ['Oxygen at the STOMA (face as well only if', 'unsure it is a laryngectomy)']),
+             ('b0', ['Most stomas have no tube: remove any cover', 'or tube; leave the speech prosthesis in']),
+             ('b0', ['Ventilate the stoma with a paediatric mask or', 'LMA; intubate it with a small tube if needed.', 'Mouth and face: no route to the lungs'])]
+    y = 346
+    yl = y
+    for cls, ls in rowsL:
+        hh = 14 + 17 * len(ls)
+        b += box(10, yl, 345, hh, ls, cls, 'f-s')
+        yl += hh + 6
+    yr = y
+    for cls, ls in rowsR:
+        hh = 14 + 17 * len(ls)
+        b += box(365, yr, 345, hh, ls, cls, 'f-s')
+        yr += hh + 6
+    yy = max(yl, yr)
+    b += T(12, yy + 14, 'Arrangement schematic, midline section, face to the left. Sequences as in the NTSP-based algorithms on this page.', 'f-s', 'start')
+    return svg(yy + 26, b)
+
+
+# ------------------------------------------------------------------ 8 blocked or displaced tracheostomy: steps
+
+def _d60_d60_nm(x, y, s=1.0, tube=True, inner=True, cuff='up', cath=False, oral=False, mask=False, out=False, bougie=False, fresh=False):
+    """Mini sagittal neck with a tracheostomy, front to the LEFT. Native 150 x 130; stoma at y 62."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, x, y, s, e)
+    b = P('M24 0 C20 40 20 90 24 130 L0 130 L0 0 Z', 'f-track') + P('M24 0 C20 40 20 90 24 130')
+    b += P('M50 0 L84 0 L84 130 L50 130 Z', 'f-lumen')
+    for i in range(7):
+        b += P(f'M50 {6 + i * 18} L56 {6 + i * 18}', 'f-grid')
+    b += P('M50 14 L62 18 L50 22 Z', 'f-b0') + P('M84 14 L72 18 L84 22 Z', 'f-b0')
+    b += P('M92 0 L112 0 L112 130 L92 130 Z', 'f-track') + P('M92 0 L112 0 L112 130 L92 130 Z', 'f-dash')
+    if fresh:
+        b += P('M24 54 L50 58 L50 66 L24 70 Z', 'f-warn', ' style="opacity:.7"')
+    tp = 'M-6 62 L36 62 C54 62 64 70 66 84 L68 118'
+    if out:
+        tp = 'M-20 40 L6 40 C20 40 26 46 28 58 L30 88'
+    if tube:
+        b += P(tp, 'f-l', ' style="stroke-width:12;opacity:.3;stroke-linecap:round"') + P(tp, 'f-l')
+        if inner:
+            b += P(tp, 'f-l', ' style="stroke-width:5;opacity:.5"')
+        fx = 2 if out else 34
+        b += P(f'M{fx} {44 if not out else 24} L{fx} {80 if not out else 56}', 'f-l', ' style="stroke-width:4"')
+        if not out:
+            if cuff == 'up':
+                b += f'<ellipse cx="{x + 67 * s:.1f}" cy="{y + 108 * s:.1f}" rx="{16 * s:.1f}" ry="{6 * s:.1f}" class="f-b1"/>'
+            elif cuff == 'down':
+                b += f'<ellipse cx="{x + 67 * s:.1f}" cy="{y + 108 * s:.1f}" rx="{10 * s:.1f}" ry="{4 * s:.1f}" class="f-dash"/>'
+            elif cuff == 'big':
+                b += f'<ellipse cx="{x + 67 * s:.1f}" cy="{y + 106 * s:.1f}" rx="{19 * s:.1f}" ry="{10 * s:.1f}" class="f-warn"/>'
+    if cath:
+        b += P('M-10 60 L36 61 C54 62 62 70 64 86 L66 128', 'f-duct', ' style="stroke-width:2"')
+    if bougie:
+        b += P('M-6 62 L36 62 C54 64 62 74 64 90 L66 112', 'f-l', ' style="stroke-width:11;opacity:.3;stroke-linecap:round"')
+        b += P('M-10 62 L36 62 C54 64 62 74 64 90 L66 128', 'f-duct', ' style="stroke-width:3"')
+    if oral:
+        b += P('M70 4 L68 112', 'f-l', ' style="stroke-width:11;opacity:.3;stroke-linecap:round"') + P('M70 4 L68 112', 'f-l')
+        b += f'<ellipse cx="{x + 68 * s:.1f}" cy="{y + 98 * s:.1f}" rx="{16 * s:.1f}" ry="{6 * s:.1f}" class="f-b1"/>'
+    if mask:
+        b += P('M-4 40 L22 46 L22 78 L-4 84 Z', 'f-b1')
+        b += P('M-30 62 L-4 62', 'f-l', ' style="stroke-width:6"')
+    return b
+
+
+def d60_trach_steps():
+    """Blocked or displaced tracheostomy: the NTSP green sequence as pictures."""
+    b = T(12, 22, 'Blocked or displaced tracheostomy: work down until the patient improves', 'f-h', 'start')
+    s0 = 0.95
+
+    def at(fn_kw, extra=None):
+        def f(x, y, w, h):
+            o = _d60_d60_nm(x + 40, y + 6, s0, **fn_kw)
+            if extra:
+                o += extra(x, y, w, h)
+            return o
+        return f
+
+    def o2(x, y, w, h):
+        o = arrow(x + 76, y + 30, x + 76, y + 4) + T(x + 92, y + 22, 'face', 'f-s', 'start')
+        o += arrow(x + 2, y + 104, x + 30, y + 72) + T(x + 6, y + 120, 'stoma', 'f-s', 'start')
+        return o
+
+    def pull(x, y, w, h):
+        return arrow(x + 40, y + 50, x + 10, y + 50) + T(x + 12, y + 40, 'out', 'f-s', 'start')
+
+    def syr(x, y, w, h):
+        return T(x + 10, y + 112, 'cuff', 'f-s', 'start') + T(x + 10, y + 126, 'down', 'f-s', 'start')
+
+    def capn(x, y, w, h):
+        return T(x + 12, y + 120, 'pass?', 'f-s', 'start')
+
+    def outa(x, y, w, h):
+        return arrow(x + 36, y + 66, x + 18, y + 50)
+
+    items = [(at({}, o2), 'High-flow oxygen to face and stoma; look, listen, feel; waveform capnography', 'ok'),
+             (at({'inner': False}, pull), 'Remove the speaking valve or cap and the inner tube', 'b0'),
+             (at({'cath': True}, capn), 'Pass a suction catheter. Passes: tube patent, ventilate through it if not breathing', 'b0'),
+             (at({'cuff': 'down'}, syr), 'Will not pass: deflate the cuff and reassess', 'b0'),
+             (at({'out': True}, outa), 'Still not improving: remove the tracheostomy tube', 'warn'),
+             (at({'tube': False, 'mask': True}), 'Primary oxygenation: paediatric facemask or LMA on the stoma, or by mouth with the stoma covered', 'b1'),
+             (at({'tube': False, 'oral': True}), 'Secondary: oral intubation with the cuff beyond the stoma', 'b1'),
+             (at({'tube': False, 'bougie': True}), 'Or intubate the stoma: small tracheostomy tube or 6.0 cuffed tube over a bougie or scope', 'b1')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=136, nchar=25)
+    b += s
+    b += box(10, y, 700, 44, ['Call anaesthetics and ENT first. No breathing and no pulse at any point: CPR.',
+                              'Last resort: a surgical airway below the stoma.'], 'warn', 'f-s')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ 9 re-insertion: what goes wrong
+
+def d60_trach_reinsertion():
+    """Re-inserting a tracheostomy tube: right tract, false passage, and the fresh stoma."""
+    b = T(12, 22, 'Putting a tube back: the tract, the false passage, and the fresh stoma', 'f-h', 'start')
+    s0 = 1.0
+
+    def ok_(x, y, w, h):
+        return _d60_d60_nm(x + 70, y + 8, s0)
+
+    def falsep(x, y, w, h):
+        o = _d60_d60_nm(x + 70, y + 8, s0, tube=False)
+        tp = 'M-6 62 L30 62 C40 64 44 80 44 130'
+        o += _d60_d60_path(tp, 'f-l', x + 70, y + 8, s0, ' style="stroke-width:12;opacity:.3;stroke-linecap:round"') + _d60_d60_path(tp, 'f-cut', x + 70, y + 8, s0)
+        return o
+
+    def fresh(x, y, w, h):
+        o = _d60_d60_nm(x + 70, y + 8, s0, tube=False, fresh=True)
+        o += arrow(x + 70 + 70, y - 2 + 8, x + 70 + 70, y + 8 + 40)
+        o += T(x + 70 + 86, y + 20, 'from above', 'f-s', 'start')
+        return o
+
+    items = [(ok_, 'Matured tract: the tube follows it into the trachea; capnography confirms', 'ok'),
+             (falsep, 'Blind re-insertion: false passage in front of or beside the trachea (or into the oesophagus); trauma', 'warn'),
+             (fresh, 'Fresh stoma: the tract recoils. Re-intubate through the mouth; do not push blindly into it', 'warn')]
+    y, s = _d60_d60_strip(36, items, cols=3, ph=150, nchar=34)
+    b += s
+    b += box(10, y, 700, 44, ['How fresh is fresh: under 14 days in the TSRA Primer; under 10 days for a percutaneous stoma (LITFL).',
+                              'Both say go from above. Stay or maturation sutures, if present, are documented on the bedhead sign.'], 'b0', 'f-s')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ 10 tracheo-innominate fistula: where it happens
+
+def _d60_d60_tifneck(ox, oy, s=1.0, low=False):
+    """Sagittal neck and upper chest, front to the LEFT, rings numbered. Native 200 x 300."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, ox, oy, s, e)
+    b = P('M20 0 C14 80 16 160 22 300 L0 300 L0 0 Z', 'f-track') + P('M20 0 C14 80 16 160 22 300')
+    b += P('M28 160 L46 156 L64 300 L44 300 Z', 'f-b1')                     # manubrium and sternum
+    b += P('M90 0 L126 0 L126 300 L90 300 Z', 'f-lumen')
+    b += P('M86 0 L96 0 L96 26 L86 26 Z', 'f-b1')                           # cricoid arch (front)
+    for k in range(1, 13):
+        yy = 30 + (k - 1) * 16
+        b += P(f'M86 {yy} L96 {yy} L96 {yy + 9} L86 {yy + 9} Z', 'f-b1')
+        if k <= 10:
+            b += T(ox + 119 * s, oy + (yy + 8) * s, str(k), 'f-s')
+    b += P('M134 0 L156 0 L156 300 L134 300 Z', 'f-track') + P('M134 0 L156 0 L156 300 L134 300 Z', 'f-dash')
+    b += f'<ellipse cx="{ox + 70 * s:.1f}" cy="{oy + 150 * s:.1f}" rx="{14 * s:.1f}" ry="{30 * s:.1f}" class="f-warn"/>'
+    if low:
+        tp = 'M-10 108 L60 108 C84 108 100 120 104 140 L106 176'
+        b += P(tp, 'f-l', ' style="stroke-width:14;opacity:.3;stroke-linecap:round"') + P(tp, 'f-l')
+        b += P('M56 92 L56 124', 'f-l', ' style="stroke-width:5"')
+        b += f'<ellipse cx="{ox + 104 * s:.1f}" cy="{oy + 164 * s:.1f}" rx="{13 * s:.1f}" ry="{7 * s:.1f}" class="f-b1"/>'
+        b += P('M90 140 L82 150 L90 160', 'f-cut', ' style="stroke-width:3"')
+    else:
+        tp = 'M-10 56 L60 56 C84 56 100 68 104 88 L106 124'
+        b += P(tp, 'f-l', ' style="stroke-width:14;opacity:.3;stroke-linecap:round"') + P(tp, 'f-l')
+        b += P('M56 40 L56 72', 'f-l', ' style="stroke-width:5"')
+        b += f'<ellipse cx="{ox + 104 * s:.1f}" cy="{oy + 112 * s:.1f}" rx="{13 * s:.1f}" ry="{7 * s:.1f}" class="f-b1"/>'
+    return b
+
+
+def d60_tif_anatomy():
+    """Why a low tracheostomy bleeds: the innominate artery crosses the lower trachea."""
+    b = T(12, 22, 'Tracheo-innominate fistula: the stoma level decides how close the tube sits to the artery', 'f-h', 'start')
+    for i, (low, title, cls) in enumerate([(False, 'Stoma at ring 3 or above', 'ok'), (True, 'Low stoma, below ring 3', 'warn')]):
+        x0 = 10 + i * 232
+        b += f'<rect x="{x0}" y="34" width="222" height="360" rx="12" class="f-{cls}"/>'
+        b += T(x0 + 111, 54, title, 'f-h')
+        b += _d60_d60_tifneck(x0 + 8, 68, 0.88, low)
+        b += T(x0 + 111, 386, 'rings numbered from the cricoid', 'f-s')
+    sc = 0.88
+    b += _d60_d60_lab(250 + 70 * sc, 68 + 150 * sc, 250 + 148, 68 + 118, ['Innominate', 'artery'], 'start')
+    b += _d60_d60_lab(250 + 84 * sc, 68 + 150 * sc, 250 + 148, 68 + 196, ['Tip or cuff', 'erodes the', 'front wall'], 'start')
+    b += _d60_d60_lab(18 + 50 * sc, 68 + 240 * sc, 18 + 148, 68 + 250, 'Sternum', 'start')
+    b += _d60_d60_lab(18 + 70 * sc, 68 + 150 * sc, 18 + 148, 68 + 160, ['Innominate', 'artery'], 'start')
+    rows = [('b0', ['Artery usually crosses the', 'trachea at rings 6 to 9;', 'a stoma below ring 3 raises', 'the risk (StatPearls)']),
+            ('b0', ['Mechanism: angulation of the', 'tube tip, or a high-pressure', 'cuff, erodes through the', 'trachea into the artery', '(TSRA ch. 40)']),
+            ('warn', ['Under 1%; about 70% within', '3 weeks (StatPearls); 3 days', 'to 6 weeks (ACEP Now)']),
+            ('warn', ['Sentinel bleed first: up to', '30% (StatPearls) or 35 to', '50% (ACEP Now)'])]
+    y = 34
+    for cls, ls in rows:
+        hh = 14 + 17 * len(ls)
+        b += box(484, y, 226, hh, ls, cls, 'f-s')
+        y += hh + 6
+    b += T(12, 412, 'Arrangement schematic, midline section, front to the left; artery shown in cross-section.', 'f-s', 'start')
+    return svg(max(y, 400) + 22, b)
+
+
+# ------------------------------------------------------------------ 11 tracheo-innominate fistula: control
+
+def _d60_d60_tm(x, y, s=1.0, mode='tube'):
+    """Mini TIF section: native 150 x 140; front to the LEFT; stoma at y 40; artery at y 92."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, x, y, s, e)
+    b = P('M20 0 C16 50 16 100 20 140 L0 140 L0 0 Z', 'f-track') + P('M20 0 C16 50 16 100 20 140')
+    b += P('M24 76 L38 72 L50 140 L36 140 Z', 'f-b1')
+    b += P('M60 0 L88 0 L88 140 L60 140 Z', 'f-lumen')
+    b += P('M96 0 L114 0 L114 140 L96 140 Z', 'f-track') + P('M96 0 L114 0 L114 140 L96 140 Z', 'f-dash')
+    art = f'<ellipse cx="{x + 50 * s:.1f}" cy="{y + 96 * s:.1f}" rx="{8 * s:.1f}" ry="{14 * s:.1f}" class="f-warn"/>'
+    tp = 'M-4 40 L40 40 C58 40 70 50 72 64 L74 104'
+    trach = P(tp, 'f-l', ' style="stroke-width:11;opacity:.3;stroke-linecap:round"') + P(tp, 'f-l') + P('M36 28 L36 52', 'f-l', ' style="stroke-width:4"')
+    if mode == 'bleed':
+        b += art + trach + f'<ellipse cx="{x + 74 * s:.1f}" cy="{y + 92 * s:.1f}" rx="{12 * s:.1f}" ry="{5 * s:.1f}" class="f-b1"/>'
+        for i in range(3):
+            b += f'<circle cx="{x + (6 + i * 7) * s:.1f}" cy="{y + (54 + i * 9) * s:.1f}" r="{3 * s:.1f}" class="f-warn"/>'
+        b += P('M60 90 L54 96 L60 102', 'f-cut', ' style="stroke-width:2"')
+    elif mode == 'cuff':
+        b += art + trach + f'<ellipse cx="{x + 74 * s:.1f}" cy="{y + 94 * s:.1f}" rx="{15 * s:.1f}" ry="{10 * s:.1f}" class="f-warn"/>'
+    elif mode == 'oral':
+        b += art
+        b += P('M76 0 L74 128', 'f-l', ' style="stroke-width:11;opacity:.3;stroke-linecap:round"') + P('M76 0 L74 128', 'f-l')
+        b += f'<ellipse cx="{x + 74 * s:.1f}" cy="{y + 112 * s:.1f}" rx="{14 * s:.1f}" ry="{6 * s:.1f}" class="f-b1"/>'
+        b += P('M-4 22 L26 22', 'f-l', ' style="stroke-width:11;opacity:.3;stroke-linecap:round"')
+    elif mode == 'finger':
+        b += art
+        b += P('M76 0 L74 128', 'f-l', ' style="stroke-width:11;opacity:.3;stroke-linecap:round"') + P('M76 0 L74 128', 'f-l')
+        b += f'<ellipse cx="{x + 74 * s:.1f}" cy="{y + 112 * s:.1f}" rx="{14 * s:.1f}" ry="{6 * s:.1f}" class="f-b1"/>'
+        b += P('M-10 40 L30 40 C46 40 54 52 56 70 L58 92', 'f-b1', ' style="stroke-width:12;stroke-linecap:round"')
+        b += P('M-10 40 L30 40 C46 40 54 52 56 70 L58 92', 'f-ok', ' style="stroke-width:10;stroke-linecap:round"')
+    elif mode == 'theatre':
+        b += art
+        b += P('M38 74 L50 140', 'f-cut', ' style="stroke-width:3;stroke-dasharray:6 4"')
+        b += P('M42 84 L58 84', 'f-l', ' style="stroke-width:3"') + P('M42 108 L58 108', 'f-l', ' style="stroke-width:3"')
+        b += P('M56 70 L58 128', 'f-ok', ' style="stroke-width:5"')
+    elif mode == 'stent':
+        b += art + P('M50 74 L50 118', 'f-stent')
+    return b
+
+
+def d60_tif_steps():
+    """Tracheo-innominate bleeding: cuff, airway from above, finger, theatre."""
+    b = T(12, 22, 'Tracheo-innominate bleeding: cuff, airway from above, finger, theatre', 'f-h', 'start')
+    s0 = 1.0
+
+    def m(mode, extra=None):
+        def f(x, y, w, h):
+            o = _d60_d60_tm(x + 36, y + 8, s0, mode)
+            if extra:
+                o += extra(x, y, w, h)
+            return o
+        return f
+
+    def fing(x, y, w, h):
+        return arrow(x + 36 + 56, y + 8 + 96, x + 36 + 42, y + 8 + 96)
+
+    items = [(m('bleed'), 'Sentinel bleed: treat as a fistula until bronchoscopy shows otherwise. Call for help, blood, massive transfusion', 'warn'),
+             (m('cuff'), 'Overinflate the cuff, blind, no set volume, until the bleeding stops; suction the airway', 'b0'),
+             (m('oral'), 'Fails: cuffed oral tube, balloon beyond the stoma and above the carina; withdraw the tracheostomy tube', 'b0'),
+             (m('finger', fing), 'Finger through the stoma, alongside the tube, into the pretracheal space: press the artery forward onto the back of the sternum', 'warn'),
+             (m('theatre'), 'Hold the pressure into theatre. Sternotomy (or collar plus partial); divide the artery or reconstruct; tissue over the trachea', 'ok'),
+             (m('stent'), 'Too high-risk for surgery: stent graft, or an occlusion balloon, as a bridge', 'b1')]
+    y, s = _d60_d60_strip(36, items, cols=3, ph=156, nchar=36)
+    b += s
+    b += box(10, y, 700, 80, ['Conflicts: bronchoscopy with the tube temporarily removed (TSRA ch. 40) against leaving the tube in if stable',
+                              'enough for bronchoscopy (ACEP Now). Resect and reconstruct the artery (TSRA ch. 40) against ligate and divide,',
+                              'with grafts not standard in an infected field (StatPearls). Reported control: stoma pressure 80%, finger',
+                              'compression 90% (ACEP Now). Perioperative mortality over 50%; neurological events up to 10% after ligation.'], 'b0', 'f-s')
+    return svg(y + 90, b)
+
+
+# ------------------------------------------------------------------ 12 lung isolation for massive haemoptysis: options
+
+def _d60_d60_ett(pts, ox, oy, s, cuffs=(), w=10):
+    b = _d60_d60_tube([(ox + a * s, oy + c * s) for a, c in pts], w * s, 'f-b1', ' style="opacity:.85"')
+    for (cx, cy, rx) in cuffs:
+        b += f'<ellipse cx="{ox + cx * s:.1f}" cy="{oy + cy * s:.1f}" rx="{rx * s:.1f}" ry="{5 * s:.1f}" class="f-b0"/>'
+    return b
+
+
+def d60_isolation_options():
+    """Three ways to protect the good lung when one side bleeds."""
+    b = T(12, 22, 'Massive haemoptysis: three ways to keep blood out of the good lung (bleed on the right here)', 'f-h', 'start')
+    sc = 1.0
+    titles = [('A  Selective intubation', 'tube into the good main bronchus'), ('B  Bronchial blocker', 'balloon in the bleeding bronchus'),
+              ('C  Double-lumen tube', 'good lung ventilated on its own')]
+    for i, (t, sub) in enumerate(titles):
+        x0 = 10 + i * 236
+        b += f'<rect x="{x0}" y="34" width="226" height="272" rx="12" class="f-track"/>'
+        b += T(x0 + 113, 54, t, 'f-h') + T(x0 + 113, 70, sub, 'f-s')
+        ox, oy = x0 + 13, 94
+        b += _d60_d60_tree(ox, oy, sc, bleed='R')
+        if i == 0:
+            b += _d60_d60_ett([(100, -4), (100, 92), (128, 118), (146, 134)], ox, oy, sc, [(140, 128, 10)])
+        elif i == 1:
+            b += _d60_d60_ett([(100, -4), (100, 60)], ox, oy, sc, [(100, 50, 16)], w=16)
+            b += _d60_d60_path('M96 -2 L96 90 L68 124 L58 146', 'f-l', ox, oy, sc, ' style="stroke-width:2"')
+            b += f'<ellipse cx="{ox + 57 * sc:.1f}" cy="{oy + 150 * sc:.1f}" rx="{9 * sc:.1f}" ry="{6 * sc:.1f}" class="f-warn"/>'
+            b += _d60_d60_path('M104 -2 L104 86', 'f-duct', ox, oy, sc, ' style="stroke-width:3"')
+            b += _d60_d60_lab(ox + 50 * sc, oy + 150 * sc, x0 + 8, oy + 196, 'balloon', 'start')
+            b += _d60_d60_lab(ox + 104 * sc, oy + 80 * sc, x0 + 150, oy + 50, 'scope', 'start')
+        else:
+            b += _d60_d60_ett([(104, -4), (104, 92), (130, 120), (146, 134)], ox, oy, sc, [(140, 128, 9)], w=8)
+            b += _d60_d60_ett([(94, -4), (94, 80)], ox, oy, sc, [(99, 46, 18)], w=8)
+            b += _d60_d60_lab(ox + 94 * sc, oy + 82 * sc, x0 + 8, oy + 66, ['tracheal', 'lumen'], 'start')
+            b += _d60_d60_lab(ox + 140 * sc, oy + 126 * sc, x0 + 160, oy + 52, ['bronchial', 'lumen'], 'start')
+    b += T(12 + 13 + 22 * sc, 94 + 92 * sc, 'RUL', 'f-s')
+    notes = [('b0', ['Over a bronchoscope, after a', 'large single-lumen tube.', 'On the right it can block the', 'right upper lobe; it also shuts', 'off access to the bleeding lung']),
+             ('b0', ['Arndt, Cohen, EZ or Uniblocker.', 'Blocker and scope must fit the', 'tube with 1 mm (better 2 mm)', 'to spare: 8.0 tube, 7 Fr blocker,', 'scope under 5 mm (ideally 4)']),
+             ('warn', ['Ventilates the good lung, but', 'lumens too small for a', 'therapeutic scope or clot; 36%', 'failure in less experienced', 'hands. Authors prefer a', 'single-lumen tube'])]
+    y = 314
+    for i, (cls, ls) in enumerate(notes):
+        b += box(10 + i * 236, y, 226, 112, ls, cls, 'f-s')
+    b += T(12, 446, 'Front view, patient\'s right on the left; arrangement schematic. Red dot: the bleeding lobe. Source: Charya 2021 (J Thorac Dis).', 'f-s', 'start')
+    return svg(458, b)
+
+
+# ------------------------------------------------------------------ 13 lung isolation: steps
+
+def d60_isolation_steps():
+    """Massive haemoptysis: position, tube, find the side, isolate, temporise, embolise."""
+    b = T(12, 22, 'Massive haemoptysis: the airway sequence', 'f-h', 'start')
+    sc = 0.56
+
+    def tree(extra=None, bleed='R'):
+        def f(x, y, w, h):
+            ox, oy = x + w / 2 - 100 * sc, y + 14
+            o = _d60_d60_tree(ox, oy, sc, bleed=bleed)
+            if extra:
+                o += extra(ox, oy)
+            return o
+        return f
+
+    def lat(x, y, w, h):
+        cx = x + w / 2
+        o = f'<rect x="{cx - 60}" y="{y + 110}" width="120" height="8" rx="3" class="f-b0"/>'
+        o += f'<ellipse cx="{cx}" cy="{y + 86}" rx="46" ry="20" class="f-warn"/>' + T(cx, y + 90, 'bleeding', 'f-s')
+        o += f'<ellipse cx="{cx}" cy="{y + 44}" rx="46" ry="20" class="f-ok"/>' + T(cx, y + 48, 'good lung', 'f-s')
+        return o
+
+    def sl(ox, oy):
+        return _d60_d60_ett([(100, -20), (100, 70)], ox, oy, sc, [(100, 58, 16)], w=18)
+
+    def scope(ox, oy):
+        return sl(ox, oy) + _d60_d60_path('M100 -10 L100 92 L66 126 L58 150', 'f-duct', ox, oy, sc, ' style="stroke-width:3"')
+
+    def blk(ox, oy):
+        o = sl(ox, oy) + _d60_d60_path('M96 -10 L96 90 L68 124 L58 146', 'f-l', ox, oy, sc, ' style="stroke-width:2"')
+        return o + f'<ellipse cx="{ox + 57 * sc:.1f}" cy="{oy + 150 * sc:.1f}" rx="{9 * sc:.1f}" ry="{6 * sc:.1f}" class="f-warn"/>'
+
+    def mst(ox, oy):
+        return _d60_d60_ett([(100, -20), (100, 92), (128, 118), (146, 134)], ox, oy, sc, [(140, 128, 10)], w=12)
+
+    def saline(ox, oy):
+        o = scope(ox, oy)
+        o += T(ox + 196 * sc, oy + 60 * sc, '4 °C', 'f-s', 'end')
+        return o
+
+    def emb(x, y, w, h):
+        cx = x + w / 2
+        o = _d60_d60_tree(cx - 100 * sc, y + 14, sc, bleed='R')
+        o += _d60_d60_path('M30 0 C40 40 30 80 40 120 L52 180', 'f-cut', cx - 100 * sc, y + 14, sc, ' style="stroke-width:2;stroke-dasharray:4 3"')
+        return o
+
+    items = [(lat, 'Bleeding side down; known pathology decides the side, not the examination', 'b0'),
+             (tree(sl), 'Large single-lumen tube: 8.5 to 9 men, 8.0 to 8.5 women, so a scope fits', 'b0'),
+             (tree(scope), 'Early flexible bronchoscopy to find the side; clot may not mark the source', 'b0'),
+             (tree(blk), 'Isolate: blocker into the bleeding bronchus, balloon inflated under vision', 'b1'),
+             (tree(mst), 'Or: tube advanced over the scope into the good main bronchus', 'b1'),
+             (tree(saline), 'Temporise: iced saline (4 °C, 50 mL aliquots), dilute adrenaline up to 0.6 mg', 'b0'),
+             (tree(blk), 'Leave the blocker 24 to 48 hours; deflate at intervals to check', 'b0'),
+             (emb, 'CT when stable, then bronchial artery embolisation without delay', 'ok')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=128, nchar=25)
+    b += s
+    b += box(10, y, 700, 62, ['What goes wrong: sudden loss of ventilation with a rising peak pressure means the balloon has slipped into the',
+                              'trachea: deflate and withdraw. Left blockers are hard to place (angled bronchus), right ones hard to seat',
+                              '(early upper lobe take-off). Rigid bronchoscopy gives more suction but is not a bedside tool.'], 'warn', 'f-s')
+    return svg(y + 72, b)
+
+
+# ------------------------------------------------------------------ 14 airway fire drill
+
+def _d60_d60_flame(x, y, s=1.0):
+    return (f'<path d="M{x} {y} C{x - 10 * s} {y - 10 * s} {x - 6 * s} {y - 20 * s} {x} {y - 30 * s} '
+            f'C{x + 2 * s} {y - 20 * s} {x + 10 * s} {y - 16 * s} {x + 8 * s} {y - 6 * s} C{x + 7 * s} {y - 2 * s} {x + 4 * s} {y} {x} {y} Z" class="f-warn"/>')
+
+
+def _d60_d60_x(x, y, r=9):
+    return (f'<line x1="{x - r}" y1="{y - r}" x2="{x + r}" y2="{y + r}" class="f-cut" style="stroke-width:3"/>'
+            f'<line x1="{x + r}" y1="{y - r}" x2="{x - r}" y2="{y + r}" class="f-cut" style="stroke-width:3"/>')
+
+
+def d60_fire_steps():
+    """Airway fire: the drill as pictures (QRH 3-7)."""
+    b = T(12, 22, 'Airway fire: the drill, in order (Association of Anaesthetists QRH 3-7, 2018)', 'f-h', 'start')
+    hs = 0.42
+
+    def hn(x, y, w, kind='normal'):
+        return _d60_d60_headneck(x + w / 2 - 110 * hs, y + 4, hs, kind)
+
+    def tube_in(x, y, w, dx=0, dy=0):
+        ox, oy = x + w / 2 - 110 * hs, y + 4
+        tp = f'M{34 + dx} {104 + dy} L{100 + dx} {106 + dy} C{116 + dx} {108 + dy} {118 + dx} {130 + dy} {118 + dx} {170 + dy} L{117 + dx} {250 + dy}'
+        return _d60_d60_path(tp, 'f-l', ox, oy, hs, ' style="stroke-width:5;stroke-linecap:round"')
+
+    def p1(x, y, w, h):
+        cx = x + w / 2
+        o = f'<rect x="{cx - 14}" y="{y + 40}" width="28" height="70" rx="10" class="f-b1"/>'
+        o += f'<rect x="{cx - 6}" y="{y + 30}" width="12" height="12" rx="2" class="f-b0"/>'
+        o += f'<path d="M{cx + 6} {y + 34} L{cx + 30} {y + 30} L{cx + 40} {y + 44}" class="f-l" style="stroke-width:3"/>'
+        o += T(cx, y + 80, 'CO2', 'f-s')
+        return o
+
+    def p2(x, y, w, h):
+        cx = x + w / 2
+        o = f'<rect x="{cx - 50}" y="{y + 60}" width="70" height="12" rx="5" class="f-b1"/>'
+        o += f'<line x1="{cx + 20}" y1="{y + 66}" x2="{cx + 52}" y2="{y + 66}" class="f-cut" style="stroke-width:3;stroke-dasharray:4 3"/>'
+        o += _d60_d60_x(cx + 36, y + 66, 14)
+        o += T(cx, y + 100, 'laser, diathermy, argon', 'f-s')
+        return o
+
+    def p3(x, y, w, h):
+        cx = x + w / 2
+        o = f'<path d="M{cx - 60} {y + 50} L{cx - 20} {y + 50} L{cx - 4} {y + 66} M{cx - 60} {y + 82} L{cx - 20} {y + 82} L{cx - 4} {y + 66}" class="f-l" style="stroke-width:6"/>'
+        o += f'<line x1="{cx + 14}" y1="{y + 66}" x2="{cx + 60}" y2="{y + 66}" class="f-l" style="stroke-width:8"/>'
+        o += _d60_d60_x(cx + 5, y + 66, 8)
+        o += T(cx - 30, y + 40, 'circuit', 'f-s') + T(cx + 38, y + 56, 'tube', 'f-s')
+        return o
+
+    def p4(x, y, w, h):
+        o = hn(x, y, w) + tube_in(x, y, w, -40, -30)
+        o += _d60_d60_flame(x + w / 2 - 110 * hs + 70 * hs, y + 4 + 76 * hs, 0.8)
+        o += arrow(x + w / 2 - 20, y + 20, x + w / 2 - 50, y + 10)
+        return o
+
+    def p5(x, y, w, h):
+        o = hn(x, y, w)
+        ox, oy = x + w / 2 - 110 * hs, y + 4
+        o += f'<rect x="{ox + 108 * hs:.1f}" y="{oy + 200 * hs:.1f}" width="10" height="8" rx="2" class="f-warn"/>'
+        o += arrow(ox + 110 * hs, oy + 196 * hs, ox + 60 * hs, oy + 120 * hs)
+        return o
+
+    def p6(x, y, w, h):
+        o = hn(x, y, w)
+        ox, oy = x + w / 2 - 110 * hs, y + 4
+        o += f'<rect x="{ox - 30:.1f}" y="{oy + 30:.1f}" width="34" height="10" rx="3" class="f-b1"/>'
+        o += f'<path d="M{ox + 4:.1f} {oy + 35:.1f} L{ox + 20 * hs + 6:.1f} {oy + 104 * hs:.1f}" class="f-duct" style="stroke-width:3;stroke-dasharray:3 3"/>'
+        o += T(ox - 14, oy + 60, '0.9%', 'f-s')
+        return o
+
+    def p7(x, y, w, h):
+        cx = x + w / 2
+        o = f'<ellipse cx="{cx - 20}" cy="{y + 66}" rx="34" ry="22" class="f-b1"/>'
+        o += f'<line x1="{cx + 14}" y1="{y + 66}" x2="{cx + 56}" y2="{y + 66}" class="f-l" style="stroke-width:6"/>'
+        o += T(cx - 20, y + 70, 'low O2', 'f-s') + T(cx, y + 108, 'no nitrous oxide', 'f-s')
+        return o
+
+    def p8(x, y, w, h):
+        o = hn(x, y, w) + tube_in(x, y, w)
+        ox, oy = x + w / 2 - 110 * hs, y + 4
+        o += _d60_d60_path('M10 60 L100 104 C114 110 116 140 116 180', 'f-duct', ox, oy, hs, ' style="stroke-width:2"')
+        return o
+
+    items = [(p1, 'Call for help, tell the team; fire alarm; CO2 extinguisher into theatre', 'warn'),
+             (p2, 'Stop the laser or diathermy', 'warn'),
+             (p3, 'Stop ventilation and the fresh gas flow', 'warn'),
+             (p4, 'Remove the tracheal tube if it is on fire', 'warn'),
+             (p5, 'Remove flammable material from the airway', 'b0'),
+             (p6, 'Flood the airway with 0.9% saline', 'b0'),
+             (p7, 'Re-establish ventilation: minimise oxygen, avoid nitrous oxide', 'b1'),
+             (p8, 'Check for damage and debris; consider bronchoscopy; re-intubate', 'ok')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=126, nchar=25)
+    b += s
+    b += box(10, y, 700, 44, ['Then: plan ongoing care and consider intensive care; keep the materials and devices; report to the MHRA.',
+                              'Prevention limits are in the figure above (FiO2 under 30% for Nd:YAG, under 40% for laser, diathermy and argon).'], 'b0', 'f-s')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ 15 rigid bronchoscopy: insertion
+
+def _d60_d60_supine(ox, oy, s=1.0):
+    """Supine patient, head on the LEFT, front of the neck UP. Native frame x -10..320, y -40..124."""
+    P = lambda d, c='f-l', e='': _d60_d60_path(d, c, ox, oy, s, e)
+    b = P('M-6 120 C-12 80 -6 40 10 22 L18 8 L28 14 L30 26 L38 30 L56 30 L62 26 L72 32 C84 30 110 26 150 26 L320 24 L320 120 Z', 'f-b1')
+    # airway along the final scope line y = 40 + 0.1133 x
+    yc = lambda x: 40 + 0.1133 * x
+    b += P(f'M38 30 L56 30 L60 42 C70 62 92 72 118 {yc(118) - 10:.1f} L320 {yc(320) - 10:.1f} L320 {yc(320) + 10:.1f} L120 {yc(120) + 10:.1f} C88 84 66 80 50 60 Z', 'f-lumen')
+    b += P(f'M120 {yc(120) + 14:.1f} L320 {yc(320) + 14:.1f} L320 {yc(320) + 28:.1f} L110 {yc(110) + 26:.1f} Z', 'f-dash')
+    b += P(f'M114 {yc(114) - 10:.1f} L104 {yc(104) - 2:.1f}', 'f-l', ' style="stroke-width:3"')      # epiglottis
+    b += P(f'M134 {yc(134) - 10:.1f} L138 {yc(138) - 4:.1f} L142 {yc(142) - 10:.1f} Z', 'f-b0') + P(f'M134 {yc(134) + 10:.1f} L138 {yc(138) + 4:.1f} L142 {yc(142) + 10:.1f} Z', 'f-b0')
+    for i in range(10):
+        xx = 160 + i * 16
+        b += P(f'M{xx} {yc(xx) - 10:.1f} L{xx} {yc(xx) - 6:.1f}', 'f-grid')
+    b += P('M-10 124 L320 124', 'f-l', ' style="stroke-width:3"')
+    b += P('M36 26 L44 26 L44 31 L36 31 Z', 'f-b0')        # upper teeth, guard
+    return b
+
+
+def _d60_d60_rigid(ox, oy, s, x1, y1, x2, y2):
+    import math
+    X1, Y1, X2, Y2 = ox + x1 * s, oy + y1 * s, ox + x2 * s, oy + y2 * s
+    o = f'<line x1="{X1:.1f}" y1="{Y1:.1f}" x2="{X2:.1f}" y2="{Y2:.1f}" class="f-l" style="stroke-width:{12 * s + 2:.1f};stroke-linecap:butt"/>'
+    o += f'<line x1="{X1:.1f}" y1="{Y1:.1f}" x2="{X2:.1f}" y2="{Y2:.1f}" class="f-b0" style="fill:none;stroke-width:{12 * s - 1:.1f}"/>'
+    a = math.atan2(Y2 - Y1, X2 - X1)
+    nx, ny = -math.sin(a), math.cos(a)
+    w = 6 * s
+    o += f'<polygon points="{X2 + nx * w:.1f},{Y2 + ny * w:.1f} {X2 - nx * w + math.cos(a) * 6:.1f},{Y2 - ny * w + math.sin(a) * 6:.1f} {X2 - nx * w:.1f},{Y2 - ny * w:.1f}" class="f-b1"/>'
+    return o
+
+
+def d60_rigid_insertion():
+    """Rigid bronchoscope: position, angles and turns from mouth to trachea."""
+    b = T(12, 22, 'Rigid bronchoscopy: getting the barrel from the mouth into the trachea', 'f-h', 'start')
+    sc = 0.62
+
+    def pan(scope=None, extra=None):
+        def f(x, y, w, h):
+            ox, oy = x + 12 + 10 * sc, y + 22 + 40 * sc
+            o = _d60_d60_supine(ox, oy, sc)
+            if scope:
+                o += _d60_d60_rigid(ox, oy, sc, *scope)
+            if extra:
+                o += extra(ox, oy)
+            return o
+        return f
+
+    def thumb(ox, oy):
+        return f'<circle cx="{ox + 40 * sc:.1f}" cy="{oy + 18 * sc:.1f}" r="7" class="f-ok"/>' + T(ox + 40 * sc, oy - 6, 'thumb', 'f-s')
+
+    def rot(ox, oy):
+        cx, cy = ox + 80 * sc, oy + 30 * sc
+        return f'<path d="M{cx - 14:.1f} {cy - 22:.1f} C{cx:.1f} {cy - 34:.1f} {cx + 18:.1f} {cy - 26:.1f} {cx + 16:.1f} {cy - 10:.1f}" class="f-l" marker-end="url(#ah)"/>' + T(cx + 22, cy - 26, '90°', 'f-s', 'start')
+
+    def fing(ox, oy):
+        return f'<rect x="{ox + 150 * sc:.1f}" y="{oy + 70 * sc:.1f}" width="26" height="8" rx="4" class="f-ok"/>'
+
+    def topv(x, y, w, h):
+        cx, cy = x + w / 2 + 16, y + 60
+        o = f'<circle cx="{cx}" cy="{cy}" r="32" class="f-b1"/>'
+        o += f'<polygon points="{cx - 26},{cy - 6} {cx - 46},{cy - 2} {cx - 28},{cy + 8}" class="f-b1"/>'
+        o += f'<path d="M{cx - 18} {cy + 16} C{cx - 12} {cy + 24} {cx - 4} {cy + 26} {cx + 4} {cy + 24}" class="f-l"/>'
+        o += f'<line x1="{cx - 16}" y1="{cy + 18}" x2="{cx + 34}" y2="{cy + 50}" class="f-l" style="stroke-width:7"/>'
+        o += f'<path d="M{cx + 30} {cy - 30} C{cx + 14} {cy - 44} {cx - 20} {cy - 44} {cx - 36} {cy - 24}" class="f-l" marker-end="url(#ah)"/>'
+        o += T(cx - 52, cy + 8, ["patient's", 'right'], 'f-s', 'end')
+        o += T(cx + 44, cy + 34, 'barrel', 'f-s', 'start')
+        return o
+
+    items = [(pan(None, thumb), 'Shoulders just above the table break so the neck extends; guard on the upper teeth, thumb protecting lips and teeth', 'b0'),
+             (pan((46, -38, 48, 58)), 'Barrel in at right angles to the mouth (vertical), bevel up, just past the tongue', 'b0'),
+             (pan((-10, 27, 116, 54)), 'Lower it towards parallel with the chest; lift the epiglottis with the tip to see the cords', 'b0'),
+             (pan((-10, 28, 140, 60), rot), 'Rotate the barrel 90°: the bevel parts the cords and it passes between them', 'b0'),
+             (pan((0, 40, 290, 73)), 'In the trachea: turn back and advance, protecting the posterior wall; ventilate from the distal trachea', 'b0'),
+             (topv, 'Face seen from above. Left bronchi: barrel at the right corner of the mouth, head turned right; reverse for the right', 'b1')]
+    y, s = _d60_d60_strip(36, items, cols=3, ph=128, nchar=36)
+    b += s
+    b += box(10, y, 700, 80, ['Scopes: adults take the largest the airway allows, 6 to 9 mm (TSRA ch. 3); tracheal barrel 33 cm, bronchial barrel',
+                              '43 cm with side holes to ventilate the other lung (Tandon 2020). Ventilation: intermittent or continuous insufflation,',
+                              'jet, or spontaneous. Absolute contraindication: unstable cervical spine. Conflict after the cords: rotate back',
+                              'to the start (TSRA ch. 3) against a further 90° in the same direction (Tandon 2020).'], 'b0', 'f-s')
+    b += T(12, y + 100, 'Supine, head on the left, front of the neck up; arrangement schematic, not to scale.', 'f-s', 'start')
+    return svg(y + 112, b)
+
+
+# ------------------------------------------------------------------ 16 rigid bronchoscopy: central obstruction and foreign body
+
+def _d60_d60_seg(x, y, w, h=34):
+    """Horizontal airway segment (trachea opened lengthwise), lumen between two walls."""
+    o = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" class="f-lumen"/>'
+    for i in range(int(w // 14)):
+        o += f'<line x1="{x + 6 + i * 14}" y1="{y}" x2="{x + 6 + i * 14}" y2="{y + 4}" class="f-grid"/>'
+    return o
+
+
+def _d60_d60_barrel(x1, y, x2, h=20, bevel=True):
+    o = f'<rect x="{x1}" y="{y - h / 2}" width="{x2 - x1}" height="{h}" class="f-b0"/>'
+    o += f'<line x1="{x1}" y1="{y - h / 2}" x2="{x2}" y2="{y - h / 2}" class="f-l" style="stroke-width:2"/>'
+    o += f'<line x1="{x1}" y1="{y + h / 2}" x2="{x2 - (8 if bevel else 0)}" y2="{y + h / 2}" class="f-l" style="stroke-width:2"/>'
+    if bevel:
+        o += f'<line x1="{x2}" y1="{y - h / 2}" x2="{x2 - 8}" y2="{y + h / 2}" class="f-l" style="stroke-width:2"/>'
+    return o
+
+
+def d60_rigid_work():
+    """Rigid bronchoscopy for central obstruction and foreign body: core-out, dilate, grasp, balloon, en bloc, re-look."""
+    b = T(12, 22, 'Rigid bronchoscopy at work: tumour core-out, dilatation, and foreign body removal', 'f-h', 'start')
+
+    def tum(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += f'<path d="M{x + 90} {y + 90} C{x + 92} {y + 64} {x + 110} {y + 58} {x + 126} {y + 66} C{x + 130} {y + 76} {x + 128} {y + 86} {x + 126} {y + 90} Z" class="f-warn"/>'
+        o += _d60_d60_barrel(x + 10, y + 70, x + 100, 22)
+        o += f'<path d="M{x + 70} {y + 40} C{x + 82} {y + 30} {x + 98} {y + 34} {x + 102} {y + 46}" class="f-l" marker-end="url(#ah)"/>'
+        o += T(x + 108, y + 36, '90-180°', 'f-s', 'start')
+        return o
+
+    def forc(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += f'<path d="M{x + 110} {y + 90} C{x + 112} {y + 80} {x + 118} {y + 76} {x + 126} {y + 80} L{x + 128} {y + 90} Z" class="f-warn"/>'
+        o += _d60_d60_barrel(x + 10, y + 70, x + 80, 22)
+        o += f'<line x1="{x + 30}" y1="{y + 70}" x2="{x + 108}" y2="{y + 74}" class="f-l" style="stroke-width:3"/>'
+        o += f'<path d="M{x + 106} {y + 70} L{x + 120} {y + 64} M{x + 106} {y + 78} L{x + 120} {y + 84}" class="f-l" style="stroke-width:2.5"/>'
+        return o
+
+    def dil(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        cx = x + w / 2
+        o += f'<path d="M{cx - 18} {y + 50} C{cx - 6} {y + 62} {cx + 6} {y + 62} {cx + 18} {y + 50} M{cx - 18} {y + 90} C{cx - 6} {y + 78} {cx + 6} {y + 78} {cx + 18} {y + 90}" class="f-warn"/>'
+        o += f'<rect x="{cx - 34}" y="{y + 63}" width="68" height="14" rx="7" class="f-b1"/>'
+        o += f'<line x1="{cx - 34}" y1="{y + 102}" x2="{cx - 18}" y2="{y + 102}" class="f-l"/>' + f'<line x1="{cx + 18}" y1="{y + 102}" x2="{cx + 34}" y2="{y + 102}" class="f-l"/>'
+        o += T(cx, y + 118, '5 mm or more each side', 'f-s')
+        return o
+
+    def grasp(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += f'<rect x="{x + 104}" y="{y + 62}" width="18" height="16" rx="5" class="f-b1"/>'
+        o += _d60_d60_barrel(x + 10, y + 70, x + 84, 26)
+        o += f'<line x1="{x + 30}" y1="{y + 70}" x2="{x + 100}" y2="{y + 70}" class="f-l" style="stroke-width:3"/>'
+        o += f'<path d="M{x + 98} {y + 70} L{x + 108} {y + 60} M{x + 98} {y + 70} L{x + 108} {y + 80}" class="f-l" style="stroke-width:2.5"/>'
+        return o
+
+    def fog(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += f'<rect x="{x + 78}" y="{y + 56}" width="22" height="28" rx="6" class="f-b1"/>'
+        o += f'<line x1="{x + 20}" y1="{y + 70}" x2="{x + 120}" y2="{y + 70}" class="f-l" style="stroke-width:2"/>'
+        o += f'<ellipse cx="{x + 120}" cy="{y + 70}" rx="10" ry="12" class="f-b0"/>'
+        o += arrow(x + 112, y + 104, x + 60, y + 104) + T(x + 86, y + 120, 'pull back', 'f-s')
+        return o
+
+    def bloc(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += _d60_d60_barrel(x + 30, y + 70, x + 110, 26)
+        o += f'<rect x="{x + 112}" y="{y + 60}" width="22" height="20" rx="6" class="f-b1"/>'
+        o += arrow(x + 70, y + 104, x + 20, y + 104) + T(x + 76, y + 120, 'out together', 'f-s')
+        return o
+
+    def relook(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += _d60_d60_barrel(x + 10, y + 70, x + 70, 26)
+        o += f'<path d="M{x + 40} {y + 70} L{x + 90} {y + 70} C{x + 110} {y + 70} {x + 118} {y + 76} {x + 124} {y + 86}" class="f-duct" style="stroke-width:3"/>'
+        o += f'<circle cx="{x + 136}" cy="{y + 84}" r="3" class="f-b1"/>'
+        o += T(x + 120, y + 40, 'fragments?', 'f-s')
+        return o
+
+    def bad(x, y, w, h):
+        o = _d60_d60_seg(x + 10, y + 50, w - 20, 40)
+        o += f'<path d="M{x + 80} {y + 50} C{x + 90} {y + 70} {x + 100} {y + 66} {x + 108} {y + 50}" class="f-cut" style="stroke-width:2"/>'
+        o += f'<circle cx="{x + 96}" cy="{y + 74}" r="4" class="f-warn"/>'
+        return o
+
+    items = [(tum, 'Core-out: the bevelled barrel, rotated 90 to 180°, shears the tumour; lateral pressure on the stalk for haemostasis', 'b0'),
+             (forc, 'Large forceps take the cored tissue out; laser, cautery or argon for bleeding points', 'b0'),
+             (dil, 'Balloon: smallest first, 1 mm steps; 1 min (malignant) or 2 min (benign)', 'b0'),
+             (grasp, 'Foreign body: forceps or basket through the barrel; keep spontaneous breathing if it part-blocks the trachea', 'b1'),
+             (fog, 'Fogarty balloon passed beyond it, inflated with 1 to 3 mL saline, pulled back to the central airway', 'b1'),
+             (bloc, 'Too big for the barrel: withdraw scope (or tube) and object together, en bloc', 'b1'),
+             (relook, 'Look again afterwards for residual fragments; flexible scope through the barrel for distal airways', 'ok'),
+             (bad, 'Goes wrong: mucosal tear, bleeding, asphyxia, trauma to cords or wall; the scope can block a critical stenosis', 'warn')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=126, nchar=25)
+    b += s
+    b += box(10, y, 700, 44, ['Works now: core-out, balloon, Nd:YAG laser (FiO2 under 30%), cautery, argon plasma, microdebrider, stent. Not in an',
+                              'emergency: cryotherapy, photodynamic therapy, brachytherapy. Tracheostomy set open in theatre.'], 'b0', 'f-s')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ 17 double-lumen tube: insertion and clamp test
+
+def _d60_d60_dlt(ox, oy, s=1.0, side='L', clamp=False, vent=('L', 'R')):
+    """Tree with a double-lumen tube in place; arrows show which lungs ventilate."""
+    b = _d60_d60_tree(ox, oy, s)
+    if side == 'L':
+        b += _d60_d60_ett([(104, -24), (104, 92), (130, 120), (144, 132)], ox, oy, s, [], w=8)
+        b += f'<ellipse cx="{ox + 138 * s:.1f}" cy="{oy + 126 * s:.1f}" rx="{8 * s:.1f}" ry="{5 * s:.1f}" class="f-b1" transform="rotate(40 {ox + 138 * s:.1f} {oy + 126 * s:.1f})"/>'
+    else:
+        b += _d60_d60_ett([(96, -24), (96, 92), (72, 118), (62, 134)], ox, oy, s, [], w=8)
+        b += f'<ellipse cx="{ox + 64 * s:.1f}" cy="{oy + 128 * s:.1f}" rx="{8 * s:.1f}" ry="{5 * s:.1f}" class="f-b1" transform="rotate(-50 {ox + 64 * s:.1f} {oy + 128 * s:.1f})"/>'
+        b += f'<circle cx="{ox + 69 * s:.1f}" cy="{oy + 123 * s:.1f}" r="{3.5 * s:.1f}" class="f-lumen"/>'
+    tx = 94 if side == 'L' else 106
+    b += _d60_d60_ett([(tx, -24), (tx, 76)], ox, oy, s, [], w=8)
+    b += f'<ellipse cx="{ox + 100 * s:.1f}" cy="{oy + 40 * s:.1f}" rx="{17 * s:.1f}" ry="{5 * s:.1f}" class="f-b0"/>'
+    if clamp:
+        b += f'<rect x="{ox + (tx - 8) * s:.1f}" y="{oy - 18 * s:.1f}" width="{16 * s:.1f}" height="{6 * s:.1f}" rx="2" class="f-warn"/>'
+    if 'L' in vent:
+        b += arrow(ox + 170 * s, oy + 160 * s, ox + 190 * s, oy + 180 * s)
+    if 'R' in vent:
+        b += arrow(ox + 44 * s, oy + 160 * s, ox + 24 * s, oy + 180 * s)
+    return b
+
+
+def d60_dlt_insertion():
+    """Left double-lumen tube: insertion, depth and the three-step clamp test (Ashok and Francis 2018)."""
+    b = T(12, 22, 'Left double-lumen tube: in, turn, advance, then prove which lung each lumen ventilates', 'f-h', 'start')
+    sc = 0.56
+
+    def tree(**kw):
+        def f(x, y, w, h):
+            return _d60_d60_dlt(x + w / 2 - 100 * 0.52, y + 16, 0.52, **kw)
+        return f
+
+    def p1(x, y, w, h):
+        cx = x + w / 2
+        o = _d60_d60_tube([(cx - 6, y + 20), (cx - 6, y + 96), (cx + 10, y + 116)], 9, 'f-b1')
+        o += _d60_d60_tube([(cx + 6, y + 20), (cx + 6, y + 86)], 9, 'f-b1')
+        o += f'<ellipse cx="{cx}" cy="{y + 60}" rx="14" ry="5" class="f-b0"/>'
+        o += f'<ellipse cx="{cx + 4}" cy="{y + 106}" rx="7" ry="4" class="f-b1"/>'
+        o += f'<path d="M{cx - 6} {y + 10} L{cx - 6} {y + 96} L{cx + 8} {y + 112}" class="f-dash"/>'
+        o += T(cx + 22, y + 40, 'stylet in', 'f-s', 'start') + T(cx + 22, y + 56, 'bronchial', 'f-s', 'start') + T(cx + 22, y + 72, 'lumen', 'f-s', 'start')
+        return o
+
+    def p2(x, y, w, h):
+        cx = x + w / 2
+        o = f'<rect x="{cx - 30}" y="{y + 20}" width="60" height="100" rx="8" class="f-lumen"/>'
+        o += f'<path d="M{cx - 30} {y + 64} L{cx - 8} {y + 70} L{cx - 30} {y + 76} Z M{cx + 30} {y + 64} L{cx + 8} {y + 70} L{cx + 30} {y + 76} Z" class="f-b0"/>'
+        o += _d60_d60_tube([(cx, y + 4), (cx, y + 92)], 10, 'f-b1')
+        o += f'<ellipse cx="{cx}" cy="{y + 86}" rx="8" ry="4" class="f-b1"/>'
+        o += T(cx + 40, y + 74, 'cords', 'f-s', 'start')
+        return o
+
+    def p3(x, y, w, h):
+        cx, cy = x + w / 2, y + 66
+        o = f'<circle cx="{cx - 9}" cy="{cy}" r="12" class="f-b1"/><circle cx="{cx + 9}" cy="{cy}" r="12" class="f-b1"/>'
+        o += f'<path d="M{cx - 30} {cy - 34} C{cx - 4} {cy - 48} {cx + 26} {cy - 40} {cx + 34} {cy - 18}" class="f-l" marker-end="url(#ah)"/>'
+        o += T(cx, cy + 40, '90° to the side', 'f-s') + T(cx, cy + 56, 'being intubated', 'f-s')
+        return o
+
+    def p4(x, y, w, h):
+        return _d60_d60_dlt(x + w / 2 - 100 * 0.52, y + 16, 0.52, vent=())
+
+    items = [(p1, 'Check both cuffs, lubricate; stylet in the bronchial lumen', 'b0'),
+             (p2, 'Laryngoscopy; once the bronchial cuff is past the cords, remove the stylet', 'b0'),
+             (p3, 'Rotate 90° towards the side to be intubated (left for a left tube)', 'b0'),
+             (p4, 'Advance until resistance; depth about 12 + height (cm)/10 at the teeth', 'b0'),
+             (tree(), 'Tracheal cuff: least volume that seals. Ventilate: both sides move, capnography', 'b1'),
+             (tree(clamp=True, vent=('L',)), 'Clamp and disconnect the tracheal limb; bronchial cuff 1 to 3 mL: one side only, no leak', 'b1'),
+             (tree(), 'Release the clamp: both sides again', 'b1'),
+             (tree(vent=()), 'Confirm with the fibreoptic scope, and again after turning the patient', 'ok')]
+    y, s = _d60_d60_strip(36, items, cols=4, ph=128, nchar=25)
+    b += s
+    b += box(10, y, 700, 62, ['Sizes 35, 37, 39 and 41 Fr: usually 37 for an average woman, 39 for an average man; measuring the left main bronchus',
+                              'on CT is the most accurate. Left tube for most cases; right tube for left-sided surgery (left pneumonectomy, left',
+                              'lung transplant) or a distorted left main bronchus. Height 170 cm: about 29 cm at the teeth.'], 'b0', 'f-s')
+    return svg(y + 72, b)
+
+
+# ------------------------------------------------------------------ 18 double-lumen tube: where it should sit
+
+def d60_dlt_position():
+    """Where a left and a right double-lumen tube should sit, and the fibreoptic views that prove it."""
+    b = T(12, 22, 'Double-lumen tube position: what the scope should show', 'f-h', 'start')
+    sc = 0.9
+    for i, (side, title) in enumerate([('L', 'Left tube'), ('R', 'Right tube')]):
+        x0 = 10 + i * 232
+        b += f'<rect x="{x0}" y="34" width="222" height="330" rx="12" class="f-track"/>'
+        b += T(x0 + 111, 54, title, 'f-h')
+        ox, oy = x0 + 111 - 100 * sc, 92
+        b += _d60_d60_dlt(ox, oy, sc, side, vent=())
+        if side == 'L':
+            b += _d60_d60_num(ox + 74 * sc, oy + 70 * sc, 1, 'b0', 9) + _d60_d60_num(ox + 160 * sc, oy + 112 * sc, 2, 'b1', 9)
+            b += T(x0 + 12, 300, ['1  Tracheal lumen opens above', '    the carina', '2  Bronchial cuff just inside', '    the left main bronchus'], 'f-s', 'start')
+        else:
+            b += _d60_d60_num(ox + 44 * sc, oy + 112 * sc, 1, 'b1', 9)
+            b += T(x0 + 12, 300, ['1  Side slot faces the right', '    upper lobe bronchus'], 'f-s', 'start')
+    vx = 484
+    b += f'<rect x="{vx}" y="34" width="226" height="330" rx="12" class="f-track"/>'
+    b += T(vx + 113, 54, 'Scope views', 'f-h')
+    cx, cy = vx + 58, 120
+    b += f'<circle cx="{cx}" cy="{cy}" r="44" class="f-b0"/>'
+    b += f'<ellipse cx="{cx - 18}" cy="{cy + 4}" rx="14" ry="18" class="f-lumen"/>'
+    b += f'<ellipse cx="{cx + 18}" cy="{cy + 4}" rx="14" ry="18" class="f-lumen"/>'
+    b += f'<path d="M{cx + 6} {cy - 4} C{cx + 14} {cy - 12} {cx + 24} {cy - 12} {cx + 31} {cy - 4}" class="f-b1" style="stroke-width:4;fill:none"/>'
+    b += T(vx + 110, cy - 30, ['Left tube, via', 'the tracheal', 'lumen: carina;', 'cuff edge a thin', 'crest in the', 'left main'], 'f-s', 'start')
+    cy2 = 262
+    b += f'<circle cx="{cx}" cy="{cy2}" r="44" class="f-b0"/>'
+    b += f'<ellipse cx="{cx + 4}" cy="{cy2}" rx="20" ry="26" class="f-lumen"/>'
+    b += f'<ellipse cx="{cx - 28}" cy="{cy2 - 4}" rx="8" ry="10" class="f-lumen"/>'
+    b += T(vx + 110, cy2 - 30, ['Right tube, via', 'the bronchial', 'lumen: side slot', 'lined up with', 'the upper lobe', 'orifice'], 'f-s', 'start')
+    b += box(10, 374, 345, 80, ['Cuff must not herniate over the carina.', 'Malposition is the commonest problem: from', 'an overinflated bronchial cuff, neck flexion or',
+                                'extension when positioning, surgical traction'], 'warn', 'f-s')
+    b += box(365, 374, 345, 80, ['Blocker instead: inside the tube (coaxial) or', 'beside it (independent); displaces more often,', 'always needs the fibreoptic scope; useful in',
+                                 'the difficult airway'], 'b0', 'f-s')
+    b += T(12, 472, "Front view, patient's right on the left; scope views are arrangement schematics. Named malposition patterns: no source read.", 'f-s', 'start')
+    return svg(484, b)
+
+
 # ---- figs_D61.py
 """D61: "How to do it" procedure drawings for em2 Chest emergencies (13 December 2026).
 Original schematics. Every label comes from the source named in the caption."""
@@ -45129,6 +46541,2823 @@ def d62_iabp_tip_check():
     b += box(x, 174, 254, 112, ['Other wordings: 2 to 3 cm beyond the', 'left subclavian (TSRA ch. 121); below', 'the knuckle, above the left hilum', '(Primer); 2nd space just above the', 'left main bronchus (LITFL)'], 'b1', 'f-s')
     b += box(x, 296, 254, 136, ['Too high: subclavian and', 'vertebral occlusion. Too low:', 'loses effect; mesenteric and', 'renal occlusion. Daily film;', 'blood in the helium line =', 'rupture: pause, replace'], 'warn', 'f-s')
     return svg(442, b)
+
+
+# ---- figs_D63.py
+"""D63: 'How to do it' drawings for the cardiac index procedures on k21 (CABG, AVR, AVR + CABG).
+Arrangement schematics, not to scale. Sources are named in each figure and in howto.json."""
+
+
+PW, PH = 168, 214          # step panel size
+_d63_PX = [10, 187, 364, 541]   # step panel x positions
+
+
+# ------------------------------------------------------------------ helpers
+def _d63_num(x, y, n, cls='b1'):
+    return f'<circle cx="{x}" cy="{y}" r="10" class="f-{cls}"/>' + T(x, y + 4.5, str(n), 'f-n')
+
+
+def _d63_lead(x1, y1, x2, y2, text, anchor='start', cls='f-s'):
+    """Leader line from a structure (x1, y1) to a label at (x2, y2)."""
+    dx = 4 if anchor == 'start' else -4
+    return line(x1, y1, x2, y2, 'f-grid') + T(x2 + dx, y2 + 4, text, cls, anchor)
+
+
+def _d63_panel(x, y, n, title, cap, cls='b0'):
+    s = f'<rect x="{x}" y="{y}" width="{PW}" height="{PH}" rx="9" class="f-{cls}"/>'
+    s += _d63_num(x + 16, y + 18, n)
+    s += T(x + 32, y + 23, title, 'f-n', 'start')
+    cy = y + PH - 10 - 15 * (len(cap) - 1)
+    for i, c in enumerate(cap):
+        s += f'<text x="{x + PW / 2}" y="{cy + i * 15}" text-anchor="middle" class="f-t f-s">{c}</text>'
+    return s
+
+
+def _d63_strip(panels, y0):
+    """panels: list of (title, caption lines, draw(x, y) -> svg, cls). Two rows of four."""
+    b = ''
+    for i, (title, cap, draw, cls) in enumerate(panels):
+        x = _d63_PX[i % 4]
+        y = y0 + (i // 4) * (PH + 10)
+        b += _d63_panel(x, y, i + 1, title, cap, cls)
+        b += draw(x, y + 36)
+        if i % 4 != 3:
+            b += arrow(x + PW + 1, y + PH / 2, x + PW + 8, y + PH / 2)
+    return b, y0 + ((len(panels) + 3) // 4) * (PH + 10)
+
+
+def _d63_sternum(cx, y0=84, cls='f-b0', s=1.0):
+    """Manubrium, body and xiphoid, front view; y0 is the notch."""
+    def X(d):
+        return cx + d * s
+
+    def Y(d):
+        return y0 + d * s
+    out = (f'<path d="M{X(-30)} {Y(0)} Q{cx} {Y(12)} {X(30)} {Y(0)} L{X(24)} {Y(48)} L{X(-24)} {Y(48)} Z" class="{cls}"/>'
+           f'<path d="M{X(-22)} {Y(50)} L{X(22)} {Y(50)} L{X(20)} {Y(228)} L{X(-20)} {Y(228)} Z" class="{cls}"/>'
+           f'<path d="M{X(-12)} {Y(230)} L{X(12)} {Y(230)} L{cx} {Y(262)} Z" class="{cls}"/>')
+    return out
+
+
+def _d63_H(ox, oy, s):
+    """Map heart coordinates to the page."""
+    return lambda x, y: (round(ox + x * s, 1), round(oy + y * s, 1))
+
+
+def _d63_d(P, *toks):
+    out = []
+    for t in toks:
+        if isinstance(t, str):
+            out.append(t)
+        else:
+            x, y = P(*t)
+            out.append(f'{x} {y}')
+    return ' '.join(out)
+
+
+def _d63_heart(P, aorta=True):
+    """Front view: SVC, IVC, right atrium, ventricles (apex lower right), ascending aorta and arch."""
+    b = f'<path d="{_d63_d(P, "M", (-16, -40), "L", (16, -40), "L", (16, 60), "L", (-16, 60), "Z")}" class="f-b1"/>'
+    b += f'<path d="{_d63_d(P, "M", (-16, 130), "L", (16, 130), "L", (16, 200), "L", (-16, 200), "Z")}" class="f-b1"/>'
+    dv = _d63_d(P, "M", (10, 120), "C", (10, 70), (70, 52), (130, 54), "C", (190, 56), (238, 78), (244, 124),
+            "C", (250, 186), (228, 240), (190, 264), "C", (120, 244), (20, 186), (10, 120), "Z")
+    b += f'<path d="{dv}" class="f-b0"/>'
+    rx, ry = P(0, 92)
+    w = P(40, 0)[0] - P(0, 0)[0]
+    b += f'<ellipse cx="{rx}" cy="{ry}" rx="{w}" ry="{w * 1.25:.1f}" class="f-b1"/>'
+    if aorta:
+        da = _d63_d(P, "M", (84, 64), "L", (84, -60), "C", (84, -104), (150, -116), (196, -96), "L", (236, -78),
+                "L", (236, -50), "L", (192, -68), "C", (158, -82), (116, -76), (116, -48), "L", (116, 64), "Z")
+        b += f'<path d="{da}" class="f-lumen"/>'
+    return b
+
+
+# ------------------------------------------------------------------ 1 sternotomy landmarks
+def d63_sternotomy_landmarks():
+    b = T(12, 22, 'Median sternotomy: surface landmarks and what lies beneath', 'f-h', 'start')
+    b += T(12, 42, 'Front view. Solid: what you see and feel. Dashed: deep structures. Arrangement schematic, not to scale.', 'f-s', 'start')
+    cx = 180
+    # torso outline
+    b += (f'<path d="M{cx - 40} 52 L{cx - 40} 70 Q{cx - 150} 74 {cx - 160} 120 L{cx - 150} 420 '
+          f'L{cx + 150} 420 L{cx + 160} 120 Q{cx + 150} 74 {cx + 40} 70 L{cx + 40} 52" class="f-track"/>')
+    b += (f'<path d="M{cx - 40} 52 L{cx - 40} 70 Q{cx - 150} 74 {cx - 160} 120 L{cx - 150} 420 '
+          f'M{cx + 150} 420 L{cx + 160} 120 Q{cx + 150} 74 {cx + 40} 70 L{cx + 40} 52" class="f-l"/>')
+    # ribs (ghosted) and clavicles
+    for i, y in enumerate([104, 134, 166, 196, 226, 256, 286]):
+        for sgn in (-1, 1):
+            b += (f'<path d="M{cx + sgn * 22} {y} Q{cx + sgn * 90} {y - 6} {cx + sgn * 140} {y + 26}" '
+                  f'class="f-grid" style="stroke-width:5;opacity:.35"/>')
+    for sgn in (-1, 1):
+        b += f'<path d="M{cx + sgn * 28} 90 Q{cx + sgn * 80} 76 {cx + sgn * 136} 84" class="f-l" style="stroke-width:7;opacity:.35"/>'
+    b += _d63_sternum(cx, 84, 'f-b0')
+    # deep: pericardium and RV behind the lower sternum
+    b += f'<path d="M{cx - 70} 250 C{cx - 80} 190 {cx - 30} 168 {cx + 20} 170 C{cx + 90} 172 {cx + 120} 220 {cx + 110} 290 C{cx + 100} 340 {cx + 20} 362 {cx - 30} 350 C{cx - 70} 330 {cx - 70} 290 {cx - 70} 250 Z" class="f-dash" style="stroke-width:1.6"/>'
+    # deep: thymus and innominate vein
+    b += f'<path d="M{cx - 30} 118 C{cx - 40} 140 {cx - 26} 168 {cx - 6} 168 C{cx + 6} 150 {cx + 4} 130 {cx - 4} 116 Z" class="f-dash"/>'
+    b += f'<path d="M{cx + 4} 116 C{cx + 2} 140 {cx + 14} 168 {cx + 30} 166 C{cx + 38} 146 {cx + 30} 124 {cx + 18} 114 Z" class="f-dash"/>'
+    b += f'<path d="M{cx + 70} 92 C{cx + 30} 100 {cx - 10} 104 {cx - 34} 118" class="f-vessel" style="stroke-width:9;opacity:.35"/>'
+    b += f'<path d="M{cx - 18} 112 C{cx - 22} 98 {cx - 20} 84 {cx - 14} 70" class="f-dash" style="stroke-width:2"/>'
+    # internal mammary arteries 0.5 to 1 cm lateral to the edges
+    for sgn in (-1, 1):
+        b += (f'<path d="M{cx + sgn * 38} 92 L{cx + sgn * 34} 266 M{cx + sgn * 34} 266 L{cx + sgn * 30} 330 '
+              f'M{cx + sgn * 34} 266 L{cx + sgn * 70} 330" class="f-vessel" style="stroke-width:3.5;opacity:.8"/>')
+    # incision
+    b += line(cx, 76, cx, 352, 'f-cut')
+    b += f'<circle cx="{cx}" cy="86" r="4" class="f-warn"/><circle cx="{cx}" cy="346" r="4" class="f-warn"/>'
+    # labels on the right
+    lx = 360
+    b += _d63_lead(cx + 6, 86, lx, 78, 'Suprasternal (jugular) notch: top of the incision')
+    b += _d63_lead(cx + 24, 132, lx, 108, 'Sternal angle: manubrium meets body at the 2nd rib')
+    b += _d63_lead(cx + 60, 95, lx, 138, 'Left innominate vein, under the band above the notch')
+    b += _d63_lead(cx - 19, 80, lx, 168, 'High innominate artery (elderly women): do not burn deep', 'start')
+    b += _d63_lead(cx + 26, 150, lx, 198, 'Thymus and fat: divided in the midline')
+    b += _d63_lead(cx + 38, 210, lx, 228, 'Internal mammary artery 0.5 to 1 cm lateral to the edge')
+    b += _d63_lead(cx + 34, 266, lx, 258, 'Divides at the 6th space (epigastric, musculophrenic)')
+    b += _d63_lead(cx + 96, 300, lx, 288, 'Pericardium; right ventricle directly behind the sternum')
+    b += _d63_lead(cx + 6, 346, lx, 318, 'Xiphoid: incision ends just below its tip')
+    b += _d63_lead(cx + 2, 230, lx, 348, 'Midline: check it against both sternal edges')
+    b += box(lx - 6, 372, 356, 64, ['Redo: the right ventricle may be stuck to the back of', 'the sternum; secure peripheral cannulation first'], 'warn', 'f-s')
+    b += T(12, 452, 'Drawn for these notes from the TSRA Primer "Setting up" (Kraev, Shieh), TSRA Review ch. 45 and', 'f-s', 'start')
+    b += T(12, 468, 'the Open Manual of Surgery sternotomy chapter (Davis, Bishop 2025). Not to scale.', 'f-s', 'start')
+    return svg(480, b)
+
+
+# ------------------------------------------------------------------ 2 sternotomy layers
+def d63_sternotomy_layers():
+    b = T(12, 22, 'Median sternotomy: layer by layer, in cross-section', 'f-h', 'start')
+    b += T(12, 42, 'Axial section through the sternal body, seen from the feet (patient\'s right on the left). Not to scale.', 'f-s', 'start')
+    cx = 360
+    # lungs
+    b += f'<ellipse cx="{cx - 160}" cy="252" rx="76" ry="74" class="f-lumen"/>'
+    b += f'<ellipse cx="{cx + 160}" cy="252" rx="76" ry="74" class="f-lumen"/>'
+    b += T(cx - 168, 262, 'Lung', 'f-s') + T(cx + 168, 262, 'Lung', 'f-s')
+    # pericardium and RV
+    b += f'<ellipse cx="{cx}" cy="262" rx="78" ry="62" class="f-lumen"/>'
+    b += f'<path d="M{cx - 60} 236 C{cx - 40} 214 {cx + 40} 214 {cx + 62} 238 C{cx + 40} 256 {cx - 40} 256 {cx - 60} 236 Z" class="f-b0"/>'
+    b += T(cx, 242, 'RV', 'f-n')
+    # retrosternal fat / thymus
+    b += f'<ellipse cx="{cx}" cy="190" rx="44" ry="11" class="f-b1"/>'
+    # pleura (dashed) reflecting towards the midline
+    b += f'<path d="M{cx - 242} 300 C{cx - 242} 190 {cx - 120} 168 {cx - 58} 182" class="f-dash" style="stroke-width:1.8"/>'
+    b += f'<path d="M{cx + 242} 300 C{cx + 242} 190 {cx + 120} 168 {cx + 58} 182" class="f-dash" style="stroke-width:1.8"/>'
+    # costal cartilages and sternum
+    b += f'<rect x="{cx - 230}" y="152" width="190" height="20" rx="6" class="f-b0"/>'
+    b += f'<rect x="{cx + 40}" y="152" width="190" height="20" rx="6" class="f-b0"/>'
+    b += f'<rect x="{cx - 40}" y="144" width="80" height="34" rx="8" class="f-b0"/>'
+    b += f'<rect x="{cx - 32}" y="151" width="64" height="20" rx="5" class="f-track"/>'
+    # IMA and veins, 0.5 to 1 cm lateral to the edge, behind the cartilages
+    for sgn in (-1, 1):
+        x = cx + sgn * 58
+        b += f'<circle cx="{x}" cy="180" r="5.5" class="f-warn"/>'
+        b += f'<circle cx="{x - 11}" cy="180" r="3.5" class="f-b1"/><circle cx="{x + 11}" cy="180" r="3.5" class="f-b1"/>'
+    # pectoralis major
+    b += f'<path d="M{cx - 250} 150 L{cx - 46} 150 L{cx - 46} 134 C{cx - 120} 122 {cx - 200} 124 {cx - 250} 136 Z" class="f-b1"/>'
+    b += f'<path d="M{cx + 250} 150 L{cx + 46} 150 L{cx + 46} 134 C{cx + 120} 122 {cx + 200} 124 {cx + 250} 136 Z" class="f-b1"/>'
+    # fibres decussating in the midline
+    for d in (-12, -4, 4, 12):
+        b += line(cx + d - 8, 128, cx + d + 8, 142, 'f-grid') + line(cx + d + 8, 128, cx + d - 8, 142, 'f-grid')
+    # subcutaneous fat and skin
+    b += f'<path d="M{cx - 260} 128 C{cx - 150} 106 {cx + 150} 106 {cx + 260} 128 L{cx + 260} 118 C{cx + 150} 92 {cx - 150} 92 {cx - 260} 118 Z" class="f-track"/>'
+    b += f'<path d="M{cx - 260} 118 C{cx - 150} 92 {cx + 150} 92 {cx + 260} 118" class="f-l" style="stroke-width:2.5"/>'
+    # saw / cut line
+    b += line(cx, 70, cx, 210, 'f-cut')
+    b += T(cx + 6, 78, 'midline cut', 'f-s', 'start')
+    # numbered layers
+    pts = [(1, cx - 110, 98, 'Skin: one stroke, notch to xiphoid'),
+           (2, cx - 110, 117, 'Subcutaneous fat: cautery'),
+           (3, cx - 20, 135, 'Pectoral fascia and periosteum: follow the decussating fibres'),
+           (4, cx - 26, 161, 'Sternum: cortex, marrow, cortex; saw with ventilation held'),
+           (5, cx + 30, 190, 'Retrosternal fat and thymus (innominate vein at the top)'),
+           (6, cx + 70, 290, 'Pericardium: opened longitudinally after the thymus'),
+           (7, cx + 20, 236, 'Right ventricle: directly behind the sternum')]
+    for n, x, y, _ in pts:
+        b += _d63_num(x, y, n, 'b0')
+    # side labels
+    b += _d63_lead(cx - 58, 186, 100, 214, 'IMA and veins:', 'end')
+    b += T(96, 232, '0.5 to 1 cm', 'f-s', 'end') + T(96, 248, 'lateral to', 'f-s', 'end') + T(96, 264, 'the edge', 'f-s', 'end')
+    b += _d63_lead(cx - 200, 128, 40, 80, 'Pectoralis major', 'start')
+    b += _d63_lead(cx + 238, 270, 640, 292, 'Pleura: the', 'start')
+    b += T(644, 310, 'saw can', 'f-s', 'start') + T(644, 326, 'open it', 'f-s', 'start')
+    b += _d63_lead(cx + 150, 170, 640, 80, 'Costal cartilage', 'end')
+    # key list
+    y = 352
+    b += f'<rect x="10" y="{y}" width="700" height="{len(pts) * 19 + 16}" rx="9" class="f-b0"/>'
+    for i, (n, _, _, s) in enumerate(pts):
+        b += _d63_num(30, y + 18 + i * 19, n, 'b0') if False else T(30, y + 22 + i * 19, str(n), 'f-n')
+        b += T(48, y + 22 + i * 19, s, 'f-s', 'start')
+    y += len(pts) * 19 + 26
+    b += box(10, y, 345, 58, ['Cutting through muscle: you are off the', 'midline. Stop and find it again'], 'warn', 'f-s')
+    b += box(365, y, 345, 58, ['Ask the anaesthetist to hold ventilation so the', 'lungs fall back; resume once the cut is done'], 'b1', 'f-s')
+    y += 76
+    b += T(12, y, 'Drawn for these notes from the TSRA Primer "Setting up" (Kraev, Shieh), TSRA Review ch. 45 and 55, and', 'f-s', 'start')
+    b += T(12, y + 16, 'Davis and Bishop 2025 (Open Manual of Surgery). Arrangement schematic.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 3 sternotomy steps
+def _d63_p_mark(x, y):
+    cx = x + 84
+    return (_d63_sternum(cx, y + 4, 'f-b0', 0.34) + line(cx, y, cx, y + 96, 'f-cut')
+            + f'<circle cx="{cx}" cy="{y + 6}" r="3" class="f-warn"/><circle cx="{cx}" cy="{y + 92}" r="3" class="f-warn"/>'
+            + T(cx + 30, y + 12, 'notch', 'f-s', 'start') + T(cx + 30, y + 94, 'xiphoid', 'f-s', 'start'))
+
+
+def _d63_p_skin(x, y):
+    cx = x + 84
+    return (f'<path d="M{x + 20} {y + 30} C{x + 60} {y + 22} {x + 108} {y + 22} {x + 148} {y + 30}" class="f-l" style="stroke-width:2.5"/>'
+            + f'<rect x="{x + 20}" y="{y + 34}" width="128" height="18" class="f-track"/>'
+            + f'<rect x="{x + 50}" y="{y + 56}" width="68" height="20" rx="5" class="f-b0"/>'
+            + line(cx, y + 6, cx, y + 30, 'f-cut')
+            + f'<path d="M{cx - 4} {y + 4} L{cx + 34} {y - 2} L{cx + 36} {y + 4} L{cx + 2} {y + 10} Z" class="f-b1"/>'
+            + T(x + 24, y + 48, 'fat', 'f-s', 'start') + T(cx, y + 70, 'sternum', 'f-s'))
+
+
+def _d63_p_cautery(x, y):
+    cx = x + 84
+    s = (f'<rect x="{x + 20}" y="{y + 10}" width="128" height="16" class="f-track"/>'
+         f'<rect x="{x + 50}" y="{y + 36}" width="68" height="26" rx="5" class="f-b0"/>')
+    for d in (-10, 0, 10):
+        s += line(cx + d - 6, y + 27, cx + d + 6, y + 35, 'f-grid') + line(cx + d + 6, y + 27, cx + d - 6, y + 35, 'f-grid')
+    s += line(cx, y + 2, cx, y + 34, 'f-cut') + T(cx, y + 80, 'decussation', 'f-s')
+    return s
+
+
+def _d63_p_ends(x, y):
+    cx = x + 84
+    return (_d63_sternum(cx, y + 18, 'f-b0', 0.28)
+            + f'<path d="M{cx - 26} {y + 12} Q{cx} {y + 2} {cx + 26} {y + 12}" class="f-l" style="stroke-width:3"/>'
+            + f'<path d="M{cx - 44} {y + 26} C{cx - 10} {y + 18} {cx + 20} {y + 18} {cx + 50} {y + 10}" class="f-vessel" style="stroke-width:7;opacity:.4"/>'
+            + T(cx + 32, y + 4, 'band', 'f-s', 'start') + T(cx - 50, y + 44, 'vein', 'f-s', 'start')
+            + f'<circle cx="{cx}" cy="{y + 92}" r="9" class="f-dash"/>')
+
+
+def _d63_p_saw(x, y):
+    s = f'<path d="M{x + 18} {y + 30} L{x + 150} {y + 60} L{x + 150} {y + 72} L{x + 18} {y + 44} Z" class="f-b0"/>'
+    s += f'<path d="M{x + 22} {y + 50} C{x + 14} {y + 44} {x + 14} {y + 32} {x + 24} {y + 26}" class="f-l" style="stroke-width:3"/>'
+    s += f'<rect x="{x + 10}" y="{y + 4}" width="44" height="20" rx="4" class="f-b1"/>'
+    s += arrow(x + 44, y + 30, x + 130, y + 50)
+    s += f'<ellipse cx="{x + 70}" cy="{y + 88}" rx="44" ry="7" class="f-dash"/>'
+    s += T(x + 70, y + 76, 'lungs fall back', 'f-s')
+    s += T(x + 74, y + 18, 'blade up', 'f-s', 'start')
+    return s
+
+
+def _d63_p_edges(x, y):
+    s = ''
+    for x0 in (x + 26, x + 102):
+        s += f'<rect x="{x0}" y="{y + 24}" width="40" height="30" rx="6" class="f-b0"/>'
+        s += f'<rect x="{x0 + 6}" y="{y + 31}" width="28" height="16" rx="4" class="f-track"/>'
+    s += f'<rect x="{x + 22}" y="{y + 62}" width="124" height="10" rx="3" class="f-b1"/>'
+    s += T(x + 84, y + 88, 'pad behind', 'f-s')
+    s += T(x + 46, y + 18, 'wax', 'f-s') + T(x + 122, y + 18, 'wax', 'f-s')
+    return s
+
+
+def _d63_p_thymus(x, y):
+    cx = x + 84
+    s = (f'<rect x="{x + 18}" y="{y}" width="14" height="96" rx="4" class="f-b0"/>'
+         f'<rect x="{x + 136}" y="{y}" width="14" height="96" rx="4" class="f-b0"/>')
+    s += f'<path d="M{x + 36} {y + 18} C{cx - 10} {y + 10} {cx + 20} {y + 8} {x + 132} {y + 14}" class="f-vessel" style="stroke-width:8;opacity:.4"/>'
+    s += f'<ellipse cx="{cx - 15}" cy="{y + 50}" rx="17" ry="26" class="f-b1"/><ellipse cx="{cx + 15}" cy="{y + 50}" rx="17" ry="26" class="f-b1"/>'
+    s += line(cx, y + 24, cx, y + 80, 'f-cut')
+    s += T(cx, y + 94, 'thymus', 'f-s')
+    return s
+
+
+def _d63_p_pericardium(x, y):
+    cx = x + 84
+    s = (f'<rect x="{x + 14}" y="{y}" width="12" height="96" rx="4" class="f-b0"/>'
+         f'<rect x="{x + 142}" y="{y}" width="12" height="96" rx="4" class="f-b0"/>')
+    s += f'<path d="M{x + 40} {y + 8} C{x + 30} {y + 50} {x + 50} {y + 90} {cx} {y + 94} C{x + 118} {y + 90} {x + 138} {y + 50} {x + 128} {y + 8}" class="f-b1"/>'
+    s += f'<ellipse cx="{cx}" cy="{y + 56}" rx="30" ry="30" class="f-b0"/>'
+    s += T(cx, y + 61, 'heart', 'f-s')
+    for yy in (y + 20, y + 52, y + 80):
+        s += line(x + 36, yy, x + 26, yy - 4, 'f-l') + line(x + 132, yy, x + 142, yy - 4, 'f-l')
+    return s
+
+
+def d63_sternotomy_steps():
+    b = T(12, 22, 'Median sternotomy: eight steps from skin to pericardium', 'f-h', 'start')
+    b += T(12, 42, 'Small drawings, not to scale. Steps in the order of the TSRA Primer.', 'f-s', 'start')
+    panels = [('Mark', ['Feel the notch, xiphoid', 'and both sternal edges;', 'mark the midline'], _d63_p_mark, 'b0'),
+              ('Skin', ['One stroke with a', 'no. 10 blade held like a', 'violin bow'], _d63_p_skin, 'b0'),
+              ('To bone', ['Cautery to periosteum', 'along the decussation;', 'muscle means off', 'the midline'], _d63_p_cautery, 'b0'),
+              ('Free ends', ['Free the xiphoid and the', 'band above the notch;', 'the innominate vein', 'lies just beneath'], _d63_p_ends, 'warn'),
+              ('Saw', ['Test the saw; hook at', 'the notch, blade angled', 'slightly up; hold', 'ventilation; cut slowly'], _d63_p_saw, 'b0'),
+              ('Edges', ['Lap pad behind; cautery', 'to periosteum; bone wax', 'or paste to marrow;', 'then the retractor'], _d63_p_edges, 'b0'),
+              ('Thymus', ['Divide the thymus in', 'the midline, watching', 'the innominate vein', 'running along its top'], _d63_p_thymus, 'warn'),
+              ('Pericardium', ['Open longitudinally;', 'stay sutures to the', 'skin and subcutaneous', 'tissue cradle the heart'], _d63_p_pericardium, 'b0')]
+    s, y = _d63_strip(panels, 56)
+    b += s
+    b += box(10, y + 4, 700, 58, ['Pitfalls: drifting off the midline; entering the pericardium or pleura with the saw; the innominate vein;',
+                                   'missed bleeders in the strap muscles or below the xiphoid (a reason to come back to theatre)'], 'warn', 'f-s')
+    y += 80
+    b += T(12, y, 'Drawn for these notes from the TSRA Primer "Setting up" (Kraev, Shieh; read online), TSRA Review ch. 45', 'f-s', 'start')
+    b += T(12, y + 16, '(thymus and innominate vein) and ch. 55 (pericardial cradle).', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 4 skeletonised LIMA
+def d63_lima_skeleton():
+    b = T(12, 22, 'Left internal mammary artery: pedicled or skeletonised, seen in section', 'f-h', 'start')
+    b += T(12, 42, 'Under the lifted left hemisternum, chest wall at the top. Arrangement schematic, not to scale.', 'f-s', 'start')
+
+    def wall(ox, skel):
+        s = f'<rect x="{ox}" y="64" width="330" height="34" rx="4" class="f-b0"/>'
+        s += T(ox + 165, 86, 'Costal cartilage and intercostal muscle', 'f-s')
+        s += f'<path d="M{ox} 168 L{ox + 330} 168" class="f-dash"/>'
+        cx = ox + 165
+        if skel:
+            # fascia cut medial to the artery; artery lifted away alone; veins stay with the fascia
+            s += f'<rect x="{ox}" y="132" width="{165 - 22}" height="10" class="f-b1"/>'
+            s += f'<rect x="{cx - 8}" y="132" width="{165 + 8}" height="10" class="f-b1"/>'
+            s += line(cx - 15, 128, cx - 15, 146, 'f-cut')
+            s += f'<circle cx="{cx - 34}" cy="114" r="7" class="f-b1"/><circle cx="{cx + 34}" cy="114" r="7" class="f-b1"/>'
+            s += f'<circle cx="{cx}" cy="196" r="10" class="f-warn"/>'
+            s += f'<circle cx="{cx}" cy="114" r="10" class="f-dash"/>'
+            s += arrow(cx, 126, cx, 182)
+        else:
+            s += f'<rect x="{ox}" y="132" width="330" height="10" class="f-b1"/>'
+            s += f'<path d="M{cx - 58} 98 L{cx + 58} 98 L{cx + 50} 144 L{cx - 50} 144 Z" class="f-dash" style="stroke-width:2"/>'
+            s += f'<circle cx="{cx - 28}" cy="116" r="7" class="f-b1"/><circle cx="{cx + 28}" cy="116" r="7" class="f-b1"/>'
+            s += f'<circle cx="{cx}" cy="116" r="10" class="f-warn"/>'
+            s += line(cx - 58, 98, cx - 50, 144, 'f-cut') + line(cx + 58, 98, cx + 50, 144, 'f-cut')
+        return s
+    b += T(175, 60, 'Pedicled', 'f-n') + T(545, 60, 'Skeletonised', 'f-n')
+    b += wall(10, False) + wall(380, True)
+    b += _d63_lead(175, 144, 180, 196, 'artery, both veins, fascia', 'start')
+    b += T(184, 212, 'and muscle as one strip', 'f-s', 'start')
+    b += _d63_lead(30, 142, 20, 196, 'Endothoracic fascia', 'start')
+    b += T(24, 212, 'and transversus', 'f-s', 'start')
+    b += T(334, 162, 'pleura', 'f-s', 'end') + T(704, 162, 'pleura', 'f-s', 'end')
+    b += _d63_lead(545 + 34, 120, 610, 176, 'veins stay put', 'start')
+    b += _d63_lead(545 + 10, 196, 600, 222, 'artery alone', 'start')
+    b += _d63_lead(545 - 15, 140, 400, 196, 'fascia opened', 'start')
+    b += T(404, 212, 'medial to the artery', 'f-s', 'start')
+    # steps
+    steps = [('1', 'Retractor lifts the left hemisternum (rakes at the manubriosternal junction and xiphoid); lower the table'),
+             ('2', 'Clear fat off the endothoracic fascia; open the pleura or stay extrapleural'),
+             ('3', 'Start mid-vessel: about the 3rd rib (TSRA Primer) or 4th space (Hosono 2025)'),
+             ('4', 'Incise fascia and transversus medial to the artery; separate the artery from its veins'),
+             ('5', 'Branches: clip on the artery side, cauterise the chest-wall side away from the clip,'),
+             ('', 'or seal 1 mm or more from the trunk (ultrasonic); low cautery; never grasp the artery'),
+             ('6', 'Up to the subclavian vein (the phrenic nerve lies behind the IMA at the inlet);'),
+             ('', 'down to the bifurcation at the 6th space'),
+             ('7', 'Heparin, then divide distally: check flow, papaverine, bulldog; recheck the bed after protamine')]
+    y = 240
+    b += f'<rect x="10" y="{y}" width="700" height="{len(steps) * 19 + 16}" rx="9" class="f-b0"/>'
+    for i, (n, s) in enumerate(steps):
+        if n:
+            b += T(28, y + 22 + i * 19, n, 'f-n')
+        b += T(44, y + 22 + i * 19, s, 'f-s', 'start')
+    y += len(steps) * 19 + 26
+    b += box(10, y, 345, 76, ['Why skeletonise: diabetics and bilateral ITA.', 'Sternal infection about 10% to about 2%;', 'about 3 cm more length; 15 to 20 min longer'], 'ok', 'f-s')
+    b += box(365, y, 345, 76, ['Against: more endothelial handling; recent', 'reports suggest worse patency; no RCT yet.', 'Single ITA: no convincing benefit'], 'warn', 'f-s')
+    y += 94
+    b += T(12, y, 'Drawn for these notes from the TSRA Primer (Layton), Kreso et al. CTSNet 2022, Hosono et al. J Thorac Dis 2025', 'f-s', 'start')
+    b += T(12, y + 16, '(read online), TSRA Review ch. 45 (phrenic nerve) and the conduit sections of Cardiac 5.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 5 long saphenous vein
+def d63_lsv_landmarks():
+    b = T(12, 22, 'Long saphenous vein: landmarks and incisions', 'f-h', 'start')
+    b += T(12, 42, 'Right leg, medial view (front of the leg to the left). Arrangement schematic, not to scale.', 'f-s', 'start')
+    # leg outline: thigh, knee, calf, ankle, foot
+    b += ('<path d="M70 60 L200 60 C206 140 196 220 184 262 C180 290 190 318 196 360 '
+          'C200 410 182 470 176 520 L178 548 C196 554 220 558 236 566 L236 590 L120 590 '
+          'C116 560 118 530 120 520 C110 470 96 410 98 360 C100 318 108 290 104 262 C92 220 68 140 70 60 Z" class="f-track"/>')
+    b += ('<path d="M70 60 C68 140 92 220 104 262 C108 290 100 318 98 360 C96 410 110 470 120 520 C118 530 116 560 120 590 '
+          'L236 590 L236 566 C220 558 196 554 178 548 L176 520 C182 470 200 410 196 360 C190 318 180 290 184 262 C196 220 206 140 200 60" class="f-l"/>')
+    # medial malleolus and knee
+    b += '<ellipse cx="160" cy="532" rx="13" ry="10" class="f-b0"/>'
+    b += '<ellipse cx="148" cy="276" rx="26" ry="20" class="f-dash"/>'
+    # the vein: in front of the malleolus, up the medial leg, behind the medial knee, to the groin
+    vein = 'M140 540 C134 500 126 450 130 400 C134 350 160 310 166 276 C172 240 160 180 146 130 C140 106 134 86 130 66'
+    b += f'<path d="{vein}" class="f-vessel" style="stroke-width:7;opacity:.7"/>'
+    # open incision (dashed red) and bridging incisions (solid segments with gaps)
+    b += '<path d="M146 534 C140 496 132 450 136 400" class="f-cut" style="stroke-dasharray:7 5"/>'
+    b += '<path d="M140 380 C144 360 156 336 160 316" class="f-cut" style="stroke-width:3"/>'
+    b += '<path d="M168 250 C168 232 164 214 160 196" class="f-cut" style="stroke-width:3"/>'
+    b += '<path d="M150 150 C146 132 142 116 138 100" class="f-cut" style="stroke-width:3"/>'
+    # endoscopic port
+    b += '<rect x="158" y="246" width="20" height="10" rx="3" class="f-ok"/>'
+    # labels
+    lx = 250
+    b += _d63_lead(146, 540, lx, 520, 'Start 0.5 to 1 cm in front of and above the medial malleolus')
+    b += _d63_lead(140, 440, lx, 420, 'Open: one incision from the malleolus up the medial leg ...')
+    b += _d63_lead(158, 330, lx, 360, 'Bridging: short incisions with skin bridges, vein under vision')
+    b += _d63_lead(172, 276, lx, 300, '... past the medial side of the knee ...')
+    b += _d63_lead(178, 251, lx, 250, 'Endoscopic: 2 to 3 cm incision at or above the knee')
+    b += _d63_lead(132, 72, lx, 80, '... to the groin (saphenofemoral junction)')
+    b += box(lx, 110, 460, 112, ['Then: clip or tie the side branches; cannulate and', 'distend gently (no high-pressure distension); avoid', 'varicose segments; repair avulsions with fine', 'longitudinal sutures; store in a buffered solution,', 'not saline; reverse the vein'], 'b0', 'f-s')
+    b += box(lx, 566, 225, 80, ['Low leg-wound risk: open,', 'preferably no-touch', '(2024 ESC/EACTS consensus)'], 'ok', 'f-s')
+    b += box(lx + 235, 566, 225, 80, ['High leg-wound risk:', 'endoscopic. REGROUP: 71%', 'fewer wound complications'], 'b1', 'f-s')
+    b += box(lx, 656, 460, 58, ['Saphenous nerve is the nerve at risk: paraesthesia at 3 months or more 32%', 'open vs 11% minimally invasive; leg wound infection 13% vs 3% (Aziz 2006)'], 'warn', 'f-s')
+    b += T(12, 736, 'Drawn for these notes from the TSRA Primer (Layton), Aziz, Athanasiou, Darzi EJCTS 2006 (systematic review, read', 'f-s', 'start')
+    b += T(12, 752, 'online) and the 2024 ESC/EACTS conduit consensus in Cardiac 5. Radial artery: the forearm figure in this section.', 'f-s', 'start')
+    return svg(762, b)
+
+
+# ------------------------------------------------------------------ 6 CABG set-up
+def d63_cabg_setup():
+    b = T(12, 22, 'On-pump CABG: cannulation, cardioplegia and clamp', 'f-h', 'start')
+    b += T(12, 42, "Front view, patient's right on the left. Arrangement schematic, not to scale.", 'f-s', 'start')
+    P = _d63_H(150, 250, 0.95)
+    # innominate artery from the arch
+    b += _d63_heart(P)
+    b += f'<path d="{_d63_d(P, "M", (128, -106), "L", (116, -170))}" class="f-vessel" style="stroke-width:6;opacity:.45"/>'
+    x, y = P(0, 96)
+    b += T(x, y, 'RA', 'f-n')
+    x, y = P(150, 170)
+    b += T(x, y, 'ventricles', 'f-s')
+    # A aortic cannula: distal ascending aorta near the innominate
+    b += f'<path d="{_d63_d(P, "M", (96, -70), "L", (40, -140))}" class="f-l" style="stroke-width:5"/>'
+    b += _d63_num(*P(30, -152), 'A')
+    x, y = P(116, -186)
+    b += T(x, y, 'innominate', 'f-s')
+    # B cross-clamp
+    x0, y0 = P(70, -26)
+    x1, _ = P(130, -26)
+    b += f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="9" rx="3" class="f-warn"/>'
+    b += _d63_num(*P(56, -22), 'B')
+    # C root cannula on the fat pad, below the clamp
+    b += f'<path d="{_d63_d(P, "M", (114, 34), "L", (170, 14))}" class="f-l" style="stroke-width:3"/>'
+    b += _d63_num(*P(184, 12), 'C')
+    # room for proximals (green) on the ascending aorta between clamp and root cannula
+    b += f'<path d="{_d63_d(P, "M", (117, -10), "L", (117, 24))}" class="f-duct"/>'
+    # D two-stage venous cannula: right atrial appendage, tip in the IVC
+    b += f'<path d="{_d63_d(P, "M", (-110, 40), "C", (-60, 40), (6, 40), (14, 70), "L", (4, 186))}" class="f-l" style="stroke-width:5"/>'
+    b += _d63_num(*P(-124, 40), 'D')
+    x, y = P(0, 216)
+    b += T(x, y, 'IVC', 'f-s')
+    x, y = P(0, -50)
+    b += T(x, y, 'SVC', 'f-s')
+    # E retrograde, coronary sinus (optional)
+    b += f'<path d="{_d63_d(P, "M", (-110, 150), "C", (-50, 150), (20, 160), (80, 196))}" class="f-l" stroke-dasharray="4 3" style="stroke-width:2.5"/>'
+    b += _d63_num(*P(-124, 150), 'E')
+    # legend
+    leg = [('A', 'Aortic cannula: distal ascending aorta, inner'),
+           ('', 'curve near the innominate; CT for calcium'),
+           ('B', 'Cross-clamp'),
+           ('C', 'Root cannula: antegrade cardioplegia and root'),
+           ('', 'vent (often enough venting for CABG)'),
+           ('', 'Green: leave room for clamp, root cannula'),
+           ('', 'and proximal anastomoses'),
+           ('D', 'Two-stage venous cannula: right atrial'),
+           ('', 'appendage, tip in the IVC'),
+           ('E', 'Retrograde (optional): tight proximal'),
+           ('', 'coronaries or marked hypertrophy')]
+    y = 64
+    b += f'<rect x="396" y="50" width="314" height="{len(leg) * 19 + 14}" rx="9" class="f-b0"/>'
+    for n, s in leg:
+        if n:
+            b += T(410, y, n, 'f-n', 'start')
+        b += T(430, y, s, 'f-s', 'start')
+        y += 19
+    nums = [('1', 'Heparin 400 units/kg; ACT over 480 s'),
+            ('', '(TSRA ch. 55 gives over 420 s)'),
+            ('2', 'Systolic under 100 mmHg; double purse-'),
+            ('', 'string in the media; arterial cannula first'),
+            ('3', 'De-air, connect wet to wet, test the line'),
+            ('4', 'Flow 2.1 to 2.5 L/min/m²; MAP 50 to 80;'),
+            ('', 'pump-cannula gradient under 100 mmHg'),
+            ('5', 'Heart empty: stop ventilating; check drainage,'),
+            ('', 'flow, oxygenation; then clamp'),
+            ('6', 'Root 60 to 100 mmHg, arrest in 30 to 60 s;'),
+            ('', 'retrograde 40 mmHg or less; redose ~20 min')]
+    y0 = y + 6
+    y = y0 + 18
+    b += f'<rect x="396" y="{y0}" width="314" height="{len(nums) * 19 + 14}" rx="9" class="f-track"/>'
+    for n, s in nums:
+        if n:
+            b += _d63_num(414, y - 4, n, 'b1')
+        b += T(432, y, s, 'f-s', 'start')
+        y += 19
+    y = max(y + 14, 500)
+    b += T(12, y, 'Drawn for these notes from the TSRA Primer "Cardiopulmonary bypass fundamentals" (Strobel; read online), TSRA', 'f-s', 'start')
+    b += T(12, y + 16, 'Review ch. 45 (fat pad as cardioplegia and proximal site), ch. 54 (retrograde indications) and ch. 55.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 7 distal anastomosis steps
+def _d63_vessel(x, y, w=140, lesion=None):
+    s = f'<rect x="{x}" y="{y}" width="{w}" height="18" rx="9" class="f-lumen"/>'
+    if lesion:
+        s += f'<path d="M{x + lesion} {y + 1} Q{x + lesion + 8} {y + 8} {x + lesion + 16} {y + 1} Z" class="f-warn"/>'
+        s += f'<path d="M{x + lesion} {y + 17} Q{x + lesion + 8} {y + 10} {x + lesion + 16} {y + 17} Z" class="f-warn"/>'
+    return s
+
+
+def _d63_d_expose(x, y):
+    cx = x + 84
+    s = f'<path d="M{cx - 50} {y + 30} C{cx - 50} {y + 4} {cx + 50} {y + 4} {cx + 54} {y + 34} C{cx + 50} {y + 70} {cx + 10} {y + 92} {cx} {y + 96} C{cx - 30} {y + 80} {cx - 50} {y + 60} {cx - 50} {y + 30} Z" class="f-b0"/>'
+    s += f'<path d="M{cx + 6} {y + 10} C{cx + 4} {y + 40} {cx - 2} {y + 70} {cx} {y + 94}" class="f-vessel" style="stroke-width:3"/>'
+    s += f'<rect x="{cx + 30}" y="{y + 50}" width="24" height="14" rx="4" class="f-b1"/>'
+    s += T(cx + 12, y + 30, 'LAD', 'f-s', 'start') + T(cx + 42, y + 78, 'swab', 'f-s')
+    return s
+
+
+def _d63_d_arteriotomy(x, y):
+    s = _d63_vessel(x + 14, y + 40, 140, 30)
+    s += line(x + 82, y + 41, x + 112, y + 41, 'f-cut')
+    s += f'<path d="M{x + 80} {y + 6} L{x + 98} {y + 36} L{x + 104} {y + 34} L{x + 90} {y + 2} Z" class="f-b1"/>'
+    s += T(x + 44, y + 80, 'lesion', 'f-s') + T(x + 120, y + 80, 'beyond it', 'f-s')
+    return s
+
+
+def _d63_d_size(x, y):
+    s = _d63_vessel(x + 14, y + 40, 140)
+    s += f'<ellipse cx="{x + 84}" cy="{y + 41}" rx="24" ry="4" class="f-lumen"/>'
+    s += line(x + 60, y + 70, x + 108, y + 70, 'f-l') + line(x + 60, y + 64, x + 60, y + 76, 'f-l') + line(x + 108, y + 64, x + 108, y + 76, 'f-l')
+    s += T(x + 84, y + 90, '1.5 x diameter', 'f-s')
+    s += line(x + 150, y + 40, x + 150, y + 58, 'f-l') + T(x + 146, y + 30, 'd', 'f-s')
+    s += f'<path d="M{x + 30} {y + 8} L{x + 74} {y + 38}" class="f-l" style="stroke-width:2.5"/>'
+    s += T(x + 26, y + 6, 'probe', 'f-s', 'start')
+    return s
+
+
+def _d63_d_bevel(x, y):
+    s = f'<path d="M{x + 20} {y + 20} L{x + 100} {y + 20} L{x + 140} {y + 70} L{x + 60} {y + 70} Z" class="f-b1"/>'
+    s += line(x + 100, y + 20, x + 118, y + 42, 'f-cut')
+    s += T(x + 136, y + 30, 'heel slit', 'f-s')
+    s += f'<path d="M{x + 40} {y + 70} A26 26 0 0 1 {x + 60} {y + 50}" class="f-l"/>'
+    s += T(x + 30, y + 90, 'about 30°', 'f-s', 'start')
+    return s
+
+
+def _d63_d_parachute(x, y):
+    s = _d63_vessel(x + 14, y + 74, 140)
+    s += f'<path d="M{x + 24} {y + 4} L{x + 76} {y + 4} L{x + 98} {y + 36} L{x + 46} {y + 36} Z" class="f-b1"/>'
+    for i in range(5):
+        xx = x + 54 + i * 8
+        s += f'<path d="M{xx} {y + 36} C{xx - 4} {y + 54} {xx + 20} {y + 60} {xx + 20} {y + 75}" class="f-l" style="stroke-width:1"/>'
+    s += T(x + 24, y + 58, 'heel', 'f-s', 'start')
+    return s
+
+
+def _d63_d_toe(x, y):
+    s = _d63_vessel(x + 14, y + 50, 140)
+    s += f'<path d="M{x + 40} {y + 50} L{x + 110} {y + 50} L{x + 90} {y + 14} L{x + 20} {y + 14} Z" class="f-b1"/>'
+    s += f'<path d="M{x + 50} {y + 64} Q{x + 80} {y + 78} {x + 118} {y + 56}" class="f-l" marker-end="url(#ah)"/>'
+    s += T(x + 38, y + 92, 'heel', 'f-s') + T(x + 124, y + 92, 'toe', 'f-s')
+    return s
+
+
+def _d63_d_flush(x, y):
+    s = _d63_vessel(x + 14, y + 60, 140)
+    s += f'<path d="M{x + 60} {y + 60} L{x + 110} {y + 60} L{x + 76} {y + 4} L{x + 40} {y + 4} Z" class="f-b1"/>'
+    s += arrow(x + 64, y + 10, x + 82, y + 50)
+    s += f'<rect x="{x + 24}" y="{y + 18}" width="30" height="10" rx="3" class="f-warn"/>'
+    s += T(x + 40, y + 44, 'bulldog', 'f-s')
+    s += f'<circle cx="{x + 112}" cy="{y + 62}" r="5" class="f-l"/>'
+    s += T(x + 124, y + 48, 'tie', 'f-s', 'start')
+    return s
+
+
+def _d63_d_lie(x, y):
+    cx = x + 84
+    s = f'<path d="M{cx - 54} {y + 30} C{cx - 54} {y + 4} {cx + 50} {y + 4} {cx + 54} {y + 34} C{cx + 50} {y + 70} {cx + 10} {y + 92} {cx} {y + 96} C{cx - 30} {y + 80} {cx - 54} {y + 60} {cx - 54} {y + 30} Z" class="f-b0"/>'
+    s += f'<path d="M{cx - 30} {y - 4} C{cx - 20} {y + 20} {cx - 6} {y + 40} {cx + 4} {y + 56}" class="f-vessel" style="stroke-width:9;opacity:.4"/>'
+    for yy in (y + 22, y + 40):
+        s += line(cx - 24, yy, cx - 12, yy + 4, 'f-l')
+    s += f'<path d="M{cx + 70} {y - 2} C{cx + 50} {y + 30} {cx + 40} {y + 50} {cx + 24} {y + 70}" class="f-b1" style="fill:none;stroke-width:5"/>'
+    s += line(cx + 50, y + 26, cx + 60, y + 34, 'f-cut')
+    s += T(cx - 50, y + 4, 'LIMA', 'f-s', 'start') + T(cx + 62, y + 60, 'vein', 'f-s', 'start')
+    return s
+
+
+def d63_distal_steps():
+    b = T(12, 22, 'Distal coronary anastomosis: eight steps', 'f-h', 'start')
+    b += T(12, 42, 'Small drawings, not to scale; graft in blue, coronary artery as a tube.', 'f-s', 'start')
+    panels = [('Expose', ['LAD: swab behind heart.', 'Circumflex: apex to the', 'midline, table tilted.', 'RCA: head down'], _d63_d_expose, 'b0'),
+              ('Open', ['Disease-free segment', 'beyond the lesion; root', 'vent on; open in', 'two stages'], _d63_d_arteriotomy, 'b0'),
+              ('Size', ['Extend to about 1.5', 'times the vessel', 'diameter; probe before', 'sewing; no deep dissection'], _d63_d_size, 'b0'),
+              ('Graft', ['Bevel the graft at', 'about 30°; slit the', 'heel to match the', 'arteriotomy'], _d63_d_bevel, 'b0'),
+              ('Heel', ['Double-armed 7-0', 'polypropylene; start at', 'the heel; parachute', 'the loops down'], _d63_d_parachute, 'b0'),
+              ('Toe', ['Forehand round to the', 'toe, then complete', 'from the other side;', 'even bites'], _d63_d_toe, 'b0'),
+              ('Flush, tie', ['Flush before tying;', 'mammary: release the', 'bulldog briefly'], _d63_d_flush, 'b0'),
+              ('Lie', ['Tack mammary fascia', 'with 6-0. Vein: fill the', 'heart, add 1 to 2 cm,', 'mark against twisting'], _d63_d_lie, 'b0')]
+    s, y = _d63_strip(panels, 56)
+    b += s
+    b += box(10, y + 4, 700, 58, ['Pitfalls: grasping the artery (intimal injury); deep intramyocardial dissection; root vent off while opening;',
+                                   'kinks, twists and tension; uneven bites. Graft flow check: see the strip figure in this section'], 'warn', 'f-s')
+    y += 80
+    b += T(12, y, 'Drawn for these notes from the TSRA Primer chapters "Mammary takedown, saphenous vein harvest and targets"', 'f-s', 'start')
+    b += T(12, y + 16, '(Layton) and "Coronary artery anastomoses" (Shah), as summarised in Cardiac 12.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 8 de-airing and weaning
+def d63_deair_wean():
+    b = T(12, 22, 'De-airing and coming off bypass after CABG or AVR', 'f-h', 'start')
+    b += T(12, 42, 'Where air hides (left) and the order of steps (right). Arrangement schematic, not to scale.', 'f-s', 'start')
+    P = _d63_H(100, 250, 0.8)
+    # left atrium behind the root (dashed)
+    b += _d63_heart(P)
+    x, y = P(150, 40)
+    b += f'<ellipse cx="{x}" cy="{y}" rx="40" ry="16" class="f-dash"/>'
+    # root vent below the clamp
+    x0, y0 = P(70, -26)
+    x1, _ = P(130, -26)
+    b += f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="8" rx="3" class="f-warn"/>'
+    b += f'<path d="{_d63_d(P, "M", (114, 30), "L", (170, 8))}" class="f-l" style="stroke-width:3"/>'
+    # right coronary from the front of the root, down the right AV groove
+    b += f'<path d="{_d63_d(P, "M", (86, 60), "C", (62, 80), (54, 150), (72, 226))}" class="f-vessel" style="stroke-width:3"/>'
+    # bubbles
+    for (bx, by) in ((104, 24), (110, 36), (142, 38), (160, 44), (186, 246), (176, 238), (82, 66)):
+        x, y = P(bx, by)
+        b += f'<circle cx="{x}" cy="{y}" r="3.5" class="f-lumen"/>'
+    b += _d63_lead(*P(170, 8), 200, 76, 'Root vent: air out here', 'start')
+    b += _d63_lead(*P(160, 30), 240, 112, 'Left atrium', 'start')
+    b += _d63_lead(*P(190, 252), 280, 420, 'LV apex', 'start')
+    b += _d63_lead(*P(57, 150), 20, 120, 'Right coronary: front of', 'start')
+    b += T(24, 136, 'the root, takes air', 'f-s', 'start')
+    b += box(10, 460, 316, 80, ['Air in the right coronary: right', 'ventricle fails. Back on full bypass,', 'higher perfusion pressure, more', 'de-airing; usually recovers'], 'warn', 'f-s')
+    steps = [('1', 'Carbon dioxide into the field during the open part'),
+             ('2', 'Close; fill the heart (less drainage, vent off);'),
+             ('', 'gentle ventilation; head down'),
+             ('3', 'Root vent on suction; gentle massage until no'),
+             ('', 'air comes out; needle for LA or apex pockets'),
+             ('4', 'Lower flow briefly, clamp off, full flow again'),
+             ('5', 'Keep the root vent running; TOE: no air before'),
+             ('', 'the vents come out'),
+             ('6', 'Rewarm (about 36°C). Check breathing, beating,'),
+             ('', 'bleeding; warm, working, wires (A and V)'),
+             ('7', 'Lower venous drainage and arterial flow together,'),
+             ('', 'step by step, until the pump is off'),
+             ('8', 'Venous cannula out first, then root vent and'),
+             ('', 'cardioplegia; arterial last (transfuse through it);'),
+             ('', 'tie the venous purse-string only after that;'),
+             ('', 'protamine (ratio below 1.0)')]
+    y0 = 54
+    y = y0 + 22
+    b += f'<rect x="340" y="{y0}" width="370" height="{len(steps) * 19 + 18}" rx="9" class="f-track"/>'
+    for n, s in steps:
+        if n:
+            b += _d63_num(358, y - 4, n, 'b1')
+        b += T(376, y, s, 'f-s', 'start')
+        y += 19
+    y += 14
+    b += box(340, y, 180, 112, ['AVR, hypertrophied', 'LV: keep it full,', 'CVP 15 to 18 mmHg;', 'empty LV obstructs', 'the outflow'], 'b1', 'f-s')
+    b += box(530, y, 180, 112, ['Will not wean: check', 'rhythm, filling, gas,', 'temperature, grafts,', 'valve; drugs, then', 'mechanical support'], 'b0', 'f-s')
+    y = max(y + 130, 556)
+    b += T(12, y, 'Drawn for these notes from the TSRA Primer "Cardiopulmonary bypass fundamentals" (Strobel; read online), the', 'f-s', 'start')
+    b += T(12, y + 16, 'de-airing steps in Kumar, J Thorac Dis 2020 (congenital review, read online), TSRA ch. 54, 55 and 116, and the', 'f-s', 'start')
+    b += T(12, y + 32, '2024 EACTS/EACTAIC/EBCP bypass guideline as summarised in Cardiac 10 and 14.', 'f-s', 'start')
+    return svg(y + 42, b)
+
+
+# ------------------------------------------------------------------ 9 AVR: aortotomy and the root seen from above
+def d63_avr_root():
+    import math
+    b = T(12, 22, 'AVR: where to open the aorta, and the four structures around the annulus', 'f-h', 'start')
+    b += T(12, 42, 'Left: root from the front. Right: annulus from above after excision, anterior at the top. Not to scale.', 'f-s', 'start')
+    # left: ascending aorta and root, front view
+    cx = 150
+    b += (f'<path d="M{cx - 40} 70 L{cx - 40} 230 C{cx - 72} 250 {cx - 76} 300 {cx - 46} 330 '
+          f'L{cx + 46} 330 C{cx + 76} 300 {cx + 72} 250 {cx + 40} 230 L{cx + 40} 70 Z" class="f-lumen"/>')
+    b += line(cx - 40, 232, cx + 40, 232, 'f-dash')
+    b += f'<path d="M{cx - 50} 330 Q{cx - 22} 300 {cx} 330 Q{cx + 22} 300 {cx + 50} 330" class="f-l"/>'
+    # RCA from the right sinus (front); left main behind (dashed)
+    b += f'<circle cx="{cx - 6}" cy="290" r="6" class="f-warn"/>'
+    b += f'<path d="M{cx - 12} 292 C{cx - 60} 300 {cx - 90} 330 {cx - 96} 370" class="f-vessel" style="stroke-width:4"/>'
+    b += f'<path d="M{cx + 50} 284 C{cx + 80} 286 {cx + 100} 300 {cx + 110} 320" class="f-dash" style="stroke-width:2.5"/>'
+    # cross-clamp
+    b += f'<rect x="{cx - 52}" y="96" width="104" height="9" rx="3" class="f-warn"/>'
+    # transverse aortotomy and oblique alternative
+    b += line(cx - 40, 214, cx + 40, 214, 'f-cut')
+    b += f'<path d="M{cx - 34} 200 C{cx - 4} 210 {cx + 18} 240 {cx + 30} 300" class="f-cut" style="stroke-dasharray:6 4"/>'
+    b += _d63_lead(cx + 40, 214, 230, 160, 'Transverse: 1 to 2 cm above the ostia', 'start')
+    b += T(234, 178, '(complete; about 2 to 2.5 cm above', 'f-s', 'start') + T(234, 194, 'the STJ in front, 1 cm behind)', 'f-s', 'start')
+    b += _d63_lead(cx + 30, 296, 230, 252, 'Oblique (J): into the non-coronary', 'start')
+    b += T(234, 270, 'sinus, if the root may need enlarging', 'f-s', 'start')
+    b += _d63_lead(cx + 40, 232, 230, 220, 'Sinotubular junction', 'start')
+    b += _d63_lead(cx - 6, 290, 30, 410, 'Right coronary ostium (front)', 'start')
+    b += _d63_lead(cx + 104, 312, 230, 330, 'Left main (behind)', 'start')
+    b += T(cx, 90, 'clamp', 'f-s')
+    # right: annulus from above
+    rx0, ry0, r = 604, 236, 78
+    b += f'<circle cx="{rx0}" cy="{ry0}" r="{r + 26}" class="f-lumen"/>'
+    b += f'<circle cx="{rx0}" cy="{ry0}" r="{r}" class="f-b0"/>'
+    for ang in (90, -30, 210):
+        a = math.radians(ang)
+        b += line(rx0 + round((r + 26) * math.cos(a), 1), ry0 + round((r + 26) * math.sin(a), 1),
+                  rx0 + round(r * math.cos(a), 1), ry0 + round(r * math.sin(a), 1), 'f-l')
+    b += T(rx0, ry0 - 36, 'Right', 'f-s') + T(rx0 - 38, ry0 + 28, 'Left', 'f-s') + T(rx0 + 38, ry0 + 24, 'Non-', 'f-s') + T(rx0 + 38, ry0 + 40, 'coronary', 'f-s')
+    # ostia in the sinus walls
+    b += f'<circle cx="{rx0}" cy="{ry0 - r - 13}" r="7" class="f-warn"/>'
+    a = math.radians(150)
+    lx, ly = rx0 + (r + 13) * math.cos(a), ry0 + (r + 13) * math.sin(a)
+    b += f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="7" class="f-warn"/>'
+    # conduction below N-R, AML below L-N
+    b += f'<path d="M{rx0 + 60} {ry0 - 70} Q{rx0 + r + 14} {ry0 - 50} {rx0 + r + 2} {ry0 - 12}" class="f-cut" style="stroke-width:5"/>'
+    b += f'<path d="M{rx0 - 34} {ry0 + r - 6} Q{rx0} {ry0 + r + 14} {rx0 + 34} {ry0 + r - 6}" class="f-cut" style="stroke-width:5"/>'
+    b += _d63_num(rx0, ry0 - r - 40, 1, 'warn')
+    b += _d63_num(lx - 22, ly - 14, 2, 'warn')
+    b += _d63_num(rx0 + r + 20, ry0 - 70, 3, 'warn')
+    b += _d63_num(rx0, ry0 + r + 40, 4, 'warn')
+    items = [('1', 'Right coronary ostium', 'keep the sewing ring and struts clear;'),
+             ('2', 'Left main ostium', 'direct ostial cannula can injure it'),
+             ('3', 'Conduction tissue', 'below the non-coronary to right commissure: deep bites = heart block'),
+             ('4', 'Anterior mitral leaflet', 'below the left to non-coronary commissure')]
+    y = 432
+    b += f'<rect x="10" y="{y}" width="700" height="100" rx="9" class="f-warn"/>'
+    rows = ['1, 2  Coronary ostia: keep the sewing ring and struts clear and check both are open after seating;',
+            '       downsize one size if an ostium is 5 mm or less above its nadir; direct ostial cardioplegia can injure them.',
+            '3     Conduction tissue below the non-coronary to right commissure: deep bites there cause heart block.',
+            '4     Anterior mitral leaflet below the left to non-coronary commissure: do not cut or sew into it.']
+    for i, s in enumerate(rows):
+        b += T(24, y + 24 + i * 19, s, 'f-s', 'start')
+    y += 122
+    b += T(12, y, 'Drawn for these notes from TSRA Review ch. 54 and 55, Yang, Ann Cardiothorac Surg 2024 (aortotomy height, ostial', 'f-s', 'start')
+    b += T(12, y + 16, 'distance), Hirota et al. 2011 (J-shaped aortotomy) and the myocardial protection table in Cardiac 14.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 10 AVR steps
+def _d63_ring(cx, cy, r, cls='f-b0'):
+    return f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * 0.42:.1f}" class="{cls}"/>'
+
+
+def _d63_a_open(x, y):
+    s = f'<path d="M{x + 60} {y} L{x + 60} {y + 66} C{x + 44} {y + 76} {x + 44} {y + 96} {x + 56} {y + 100} L{x + 112} {y + 100} C{x + 124} {y + 96} {x + 124} {y + 76} {x + 108} {y + 66} L{x + 108} {y} Z" class="f-lumen"/>'
+    s += f'<rect x="{x + 50}" y="{y + 10}" width="68" height="8" rx="3" class="f-warn"/>'
+    s += line(x + 60, y + 52, x + 108, y + 52, 'f-cut')
+    s += f'<path d="M{x + 64} {y + 44} C{x + 80} {y + 52} {x + 92} {y + 70} {x + 98} {y + 96}" class="f-cut" style="stroke-dasharray:5 4"/>'
+    s += f'<circle cx="{x + 80}" cy="{y + 82}" r="4" class="f-warn"/>'
+    s += T(x + 116, y + 56, 'cut', 'f-s', 'start')
+    return s
+
+
+def _d63_a_excise(x, y):
+    cx, cy = x + 84, y + 50
+    s = _d63_ring(cx, cy, 60)
+    s += f'<path d="M{cx - 60} {cy} Q{cx} {cy + 6} {cx} {cy} M{cx} {cy} L{cx - 18} {cy - 22} M{cx} {cy} L{cx + 34} {cy - 18}" class="f-l"/>'
+    s += f'<path d="M{cx + 40} {cy + 18} L{cx + 70} {cy + 44} M{cx + 52} {cy + 14} L{cx + 64} {cy + 46}" class="f-l" style="stroke-width:2.5"/>'
+    s += f'<path d="M{cx - 60} {cy} A60 25 0 0 0 {cx + 40} {cy + 20}" class="f-cut" style="stroke-dasharray:5 4"/>'
+    s += T(cx + 50, cy + 60, 'scissors', 'f-s')
+    return s
+
+
+def _d63_a_decalc(x, y):
+    cx, cy = x + 84, y + 36
+    s = _d63_ring(cx, cy, 60)
+    s += f'<rect x="{cx - 40}" y="{cy + 34}" width="80" height="18" rx="4" class="f-track"/>'
+    s += line(cx - 40, cy + 34, cx + 40, cy + 34, 'f-dash')
+    s += T(cx, cy + 64, 'gauze in the LV', 'f-s')
+    for (dx, dy) in ((-40, -10), (-20, 18), (30, 16), (48, -6), (8, -22)):
+        s += f'<circle cx="{cx + dx}" cy="{cy + dy}" r="4" class="f-warn"/>'
+    s += f'<path d="M{cx + 70} {cy - 34} L{cx + 32} {cy + 12} M{cx + 78} {cy - 28} L{cx + 36} {cy + 16}" class="f-l" style="stroke-width:2.5"/>'
+    return s
+
+
+def _d63_a_size(x, y):
+    cx, cy = x + 84, y + 54
+    s = _d63_ring(cx, cy, 60)
+    s += _d63_ring(cx, cy, 52, 'f-b1')
+    s += f'<rect x="{cx - 4}" y="{y}" width="8" height="{cy - y}" rx="3" class="f-b0"/>'
+    s += T(cx + 10, y + 12, 'sizer', 'f-s', 'start')
+    for ang in (-150, -30, 90):
+        import math
+        a = math.radians(ang)
+        s += f'<circle cx="{cx + 56 * math.cos(a):.1f}" cy="{cy + 23 * math.sin(a):.1f}" r="3.5" class="f-warn"/>'
+    s += T(cx, cy + 46, 'touches 3 nadirs', 'f-s')
+    return s
+
+
+def _d63_a_sutures(x, y):
+    s = f'<rect x="{x + 14}" y="{y}" width="140" height="44" rx="4" class="f-lumen"/>'
+    s += T(x + 120, y + 16, 'aorta', 'f-s')
+    s += f'<rect x="{x + 14}" y="{y + 44}" width="90" height="14" class="f-b1"/>'
+    s += T(x + 59, y + 55, 'annulus', 'f-s')
+    s += f'<rect x="{x + 14}" y="{y + 58}" width="140" height="40" rx="4" class="f-lumen"/>'
+    s += T(x + 120, y + 92, 'LV', 'f-s')
+    s += f'<rect x="{x + 34}" y="{y + 60}" width="44" height="8" rx="3" class="f-warn"/>'
+    s += f'<path d="M{x + 40} {y + 60} L{x + 40} {y + 8} M{x + 72} {y + 60} L{x + 72} {y + 8}" class="f-l"/>'
+    s += arrow(x + 100, y + 86, x + 100, y + 20)
+    return s
+
+
+def _d63_a_ring(x, y):
+    cx = x + 84
+    s = _d63_ring(cx, y + 80, 56)
+    s += f'<rect x="{cx - 44}" y="{y + 10}" width="88" height="14" rx="7" class="f-ok"/>'
+    for dx in (-40, -28, -16, 16, 28, 40):
+        s += line(cx + dx, y + 24, cx + dx * 1.2, y + 80, 'f-l')
+    s += T(cx, y + 6, 'sewing ring', 'f-s')
+    return s
+
+
+def _d63_a_seat(x, y):
+    cx = x + 84
+    s = _d63_ring(cx, y + 78, 56)
+    s += f'<rect x="{cx - 46}" y="{y + 66}" width="92" height="12" rx="6" class="f-ok"/>'
+    s += f'<path d="M{cx - 38} {y + 66} L{cx - 28} {y + 24} M{cx} {y + 66} L{cx} {y + 18} M{cx + 38} {y + 66} L{cx + 28} {y + 24}" class="f-l" style="stroke-width:3"/>'
+    s += arrow(cx + 62, y + 12, cx + 62, y + 52)
+    for dx in (-46, -20, 20, 46):
+        s += f'<circle cx="{cx + dx}" cy="{y + 64}" r="3" class="f-l"/>'
+    s += T(cx - 60, y + 10, 'knots', 'f-s', 'start')
+    return s
+
+
+def _d63_a_close(x, y):
+    s = f'<path d="M{x + 60} {y} L{x + 60} {y + 100} M{x + 108} {y} L{x + 108} {y + 100}" class="f-l"/>'
+    s += line(x + 60, y + 50, x + 108, y + 50, 'f-dash')
+    for i in range(7):
+        xx = x + 62 + i * 7
+        s += f'<path d="M{xx} {y + 42} L{xx + 5} {y + 58}" class="f-l" style="stroke-width:1.2"/>'
+    for i in range(7):
+        xx = x + 62 + i * 7
+        s += f'<path d="M{xx} {y + 36} L{xx + 5} {y + 64}" class="f-l" style="stroke-width:1;opacity:.6"/>'
+    s += T(x + 116, y + 46, 'layer 1', 'f-s', 'start') + T(x + 116, y + 70, 'layer 2', 'f-s', 'start')
+    return s
+
+
+def d63_avr_steps():
+    b = T(12, 22, 'Aortic valve replacement: eight steps after the clamp', 'f-h', 'start')
+    b += T(12, 42, 'Small drawings, not to scale. Annulus drawn as an ellipse seen obliquely from above.', 'f-s', 'start')
+    panels = [('Aortotomy', ['Transverse 1 to 2 cm', 'above the ostia, or', 'oblique into the', 'non-coronary sinus'], _d63_a_open, 'b0'),
+              ('Excise', ['Cut the leaflets out', 'sharply at the annulus'], _d63_a_excise, 'b0'),
+              ('Decalcify', ['Gauze in the LV to', 'catch debris; remove', 'calcium with forceps', 'or a crushing clamp'], _d63_a_decalc, 'warn'),
+              ('Wash, size', ['Gauze out; irrigate the', 'LV; largest sizer that', 'touches all 3 nadirs;', 'avoid mismatch'], _d63_a_size, 'b0'),
+              ('Sutures', ['Pledgeted mattress,', 'ventricle to aorta;', 'about 15: one per', 'commissure, 4 per cusp'], _d63_a_sutures, 'b0'),
+              ('Ring', ['Each pair through the', 'sewing ring, divided', 'into thirds by sinus'], _d63_a_ring, 'b0'),
+              ('Seat, tie', ['Lower and seat supra-', 'annular; tie; check', 'both ostia are open', 'and no gap at the ring'], _d63_a_seat, 'b0'),
+              ('Close', ['Two layers (e.g. 5-0', 'polypropylene); strip', 'or mattress layer if', 'the wall is fragile'], _d63_a_close, 'b0')]
+    s, y = _d63_strip(panels, 56)
+    b += s
+    b += box(10, y + 4, 700, 58, ['No deep bites below the non-coronary to right commissure (heart block). Any technique works if the bites are',
+                                   'even and solid all round; pledgets may reduce leak in a friable annulus, but the data conflict'], 'warn', 'f-s')
+    y += 80
+    b += T(12, y, 'Drawn for these notes from TSRA Review ch. 55, Hirota et al. 2011 (InTech, CC BY; gauze, suture count, closure), Yang,', 'f-s', 'start')
+    b += T(12, y + 16, 'Ann Cardiothorac Surg 2024 (sizing, thirds, checks) and the TSRA Primer "Aortic valve" (Kakavand, Chen).', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 11 AVR: what goes wrong
+def d63_avr_wrong():
+    b = T(12, 22, 'Aortic valve replacement: what goes wrong, how you see it, what prevents it', 'f-h', 'start')
+    rows = [('Heart block', 'Deep bites below the non-coronary to right', 'commissure', 'New AV block: pace on the', 'A and V wires'),
+            ('Mitral leaflet injury', 'Cutting or sewing into the leaflet below the', 'left to non-coronary commissure', 'New mitral regurgitation', 'on TOE'),
+            ('Ostial obstruction', 'Sewing ring or strut over an ostium; low-', 'lying ostium (5 mm or less from nadir)', 'Check both ostia after', 'seating; downsize'),
+            ('Debris embolism', 'Calcium left in the ventricle', '', 'Gauze in the LV while', 'decalcifying; irrigate'),
+            ('Paravalvular leak', 'Uneven or weak annular bites; friable', 'calcified annulus', 'Even, solid bites all', 'round; pledgets (mixed data)'),
+            ('Mismatch', 'Valve too small for the patient', '(EOAi 0.85 or less; 0.65 severe)', 'Size properly; root', 'enlargement if needed'),
+            ('Poor protection', 'Antegrade root cardioplegia in severe aortic', 'regurgitation', 'Retrograde, or direct', 'into the ostia'),
+            ('Low output after', 'Hypertrophied LV underfilled; AF', '', 'CVP 15 to 18 mmHg;', 'keep sinus rhythm')]
+    b += T(20, 48, 'Problem', 'f-n', 'start') + T(190, 48, 'Cause', 'f-n', 'start') + T(510, 48, 'Recognise / prevent', 'f-n', 'start')
+    y = 58
+    for i, (p, c1, c2, r1, r2) in enumerate(rows):
+        cls = 'warn' if i < 3 else 'b0'
+        b += f'<rect x="10" y="{y}" width="700" height="46" rx="8" class="f-{cls}"/>'
+        b += T(20, y + 27, p, 'f-n', 'start')
+        b += T(190, y + 19, c1, 'f-s', 'start') + T(190, y + 36, c2, 'f-s', 'start')
+        b += T(510, y + 19, r1, 'f-s', 'start') + T(510, y + 36, r2, 'f-s', 'start')
+        y += 52
+    y += 12
+    b += T(12, y, 'Drawn for these notes from TSRA Review ch. 55, the TSRA Primer "Aortic valve" (Kakavand, Chen; read online), Hirota', 'f-s', 'start')
+    b += T(12, y + 16, 'et al. 2011, Yang 2024, Erwin et al. Ann Cardiothorac Surg 2024 (mitral leaflet) and the mismatch table in Cardiac 8.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 12 AVR + CABG: where each step happens
+def d63_avr_cabg_map():
+    b = T(12, 22, 'AVR + CABG: where each step happens, in order', 'f-h', 'start')
+    b += T(12, 42, "Front view, patient's right on the left. Arrangement schematic: graft sites are illustrative.", 'f-s', 'start')
+    P = _d63_H(140, 262, 0.78)
+    b += _d63_heart(P)
+    x, y = P(0, 96)
+    b += T(x, y, 'RA', 'f-n')
+    # 2 cannulae: distal ascending aorta and two-stage venous
+    b += f'<path d="{_d63_d(P, "M", (96, -70), "L", (40, -140))}" class="f-l" style="stroke-width:5"/>'
+    b += _d63_num(*P(28, -154), 2)
+    b += f'<path d="{_d63_d(P, "M", (-120, 40), "C", (-60, 40), (6, 40), (14, 70), "L", (4, 186))}" class="f-l" style="stroke-width:5"/>'
+    b += _d63_num(*P(-134, 40), 2)
+    # 3 clamp, root cannula, retrograde
+    x0, y0 = P(70, -26)
+    x1, _ = P(130, -26)
+    b += f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="8" rx="3" class="f-warn"/>'
+    b += f'<path d="{_d63_d(P, "M", (114, 34), "L", (160, 18))}" class="f-l" style="stroke-width:3"/>'
+    b += _d63_num(*P(172, 14), 3)
+    b += f'<path d="{_d63_d(P, "M", (-120, 150), "C", (-50, 150), (20, 160), (80, 196))}" class="f-l" stroke-dasharray="4 3" style="stroke-width:2.5"/>'
+    b += _d63_num(*P(-134, 150), 3)
+    # 4 LV vent through the right superior pulmonary vein (behind)
+    b += f'<path d="{_d63_d(P, "M", (-120, -10), "C", (-40, -10), (60, 40), (170, 190))}" class="f-l" stroke-dasharray="2 4" style="stroke-width:3"/>'
+    b += _d63_num(*P(-134, -10), 4)
+    # 5 vein grafts: obtuse marginal (lateral wall) and right coronary territory
+    b += f'<path d="{_d63_d(P, "M", (240, 150), "C", (290, 80), (250, -10), (117, -4))}" class="f-b1" style="fill:none;stroke-width:6"/>'
+    b += f'<path d="{_d63_d(P, "M", (70, 232), "C", (-50, 250), (-70, 30), (83, 6))}" class="f-b1" style="fill:none;stroke-width:6"/>'
+    b += _d63_num(*P(262, 170), 5)
+    b += _d63_num(*P(92, 252), 5)
+    # 6 cardioplegia down the vein grafts (open proximal ends)
+    b += arrow(*P(190, -40), *P(240, -10))
+    b += _d63_num(*P(206, -60), 6)
+    b += arrow(*P(-60, 70), *P(-56, 120))
+    b += _d63_num(*P(-84, 86), 6)
+    # 7, 8 oblique aortotomy into the non-coronary sinus; AVR and closure
+    b += f'<path d="{_d63_d(P, "M", (88, -4), "C", (98, 10), (108, 36), (112, 62))}" class="f-cut" style="stroke-dasharray:6 4;stroke-width:2.5"/>'
+    b += _d63_num(*P(62, 8), 7, 'warn')
+    b += _d63_num(*P(62, 40), 8, 'warn')
+    # 9 mammary to LAD
+    b += f'<path d="{_d63_d(P, "M", (120, 60), "C", (140, 120), (160, 200), (186, 258))}" class="f-dash" style="stroke-width:1.5"/>'
+    b += f'<path d="{_d63_d(P, "M", (300, -150), "C", (290, -40), (190, 40), (150, 140))}" class="f-vessel" style="stroke-width:4;opacity:.7"/>'
+    b += _d63_num(*P(124, 150), 9)
+    x, y = P(300, -166)
+    b += T(x, y, 'LIMA', 'f-s')
+    x, y = P(200, 230)
+    b += T(x, y, 'LAD', 'f-s')
+    # 10 proximals on the ascending aorta
+    for (px, py) in ((117, -4), (83, 6)):
+        b += f'<circle cx="{P(px, py)[0]}" cy="{P(px, py)[1]}" r="5" class="f-ok"/>'
+    b += _d63_num(*P(150, -80), 10, 'ok')
+    b += line(*P(146, -70), *P(120, -8), 'f-grid')
+    steps = [('1', 'TOE'),
+             ('2', 'Aortic and two-stage venous cannulation'),
+             ('3', 'Clamp; antegrade plus retrograde'),
+             ('', 'cardioplegia (aortic regurgitation: into'),
+             ('', 'the ostia after the aortotomy)'),
+             ('4', 'LV vent (right superior pulmonary vein)'),
+             ('5', 'Vein graft distal anastomoses'),
+             ('6', 'Cardioplegia down the vein grafts'),
+             ('7', 'Oblique aortotomy into non-coronary sinus'),
+             ('8', 'AVR, then close the aortotomy'),
+             ('9', 'Mammary to LAD distal'),
+             ('10', 'Proximal anastomoses')]
+    y0 = 54
+    y = y0 + 22
+    b += f'<rect x="400" y="{y0}" width="310" height="{len(steps) * 19 + 18}" rx="9" class="f-track"/>'
+    for n, s in steps:
+        if n:
+            b += _d63_num(420, y - 4, n, 'warn' if n in ('7', '8') else ('ok' if n == '10' else 'b1'))
+        b += T(438, y, s, 'f-s', 'start')
+        y += 19
+    y += 12
+    b += box(400, y, 310, 96, ['Retrograde for tight proximal coronaries,', 'marked LV hypertrophy or aortic', 'regurgitation. Vein distals come before', 'the aortotomy so plegia can go down them'], 'b1', 'f-s')
+    y += 106
+    b += box(400, y, 310, 76, ['Weaning: severe AS with a hypertrophied', 'LV: keep it filled to avoid systolic', 'outflow obstruction'], 'warn', 'f-s')
+    y = max(y + 94, 540)
+    b += T(12, y, 'Drawn for these notes from the CABG + AVR operative steps in TSRA Review ch. 54; the order is also shown as a flow', 'f-s', 'start')
+    b += T(12, y + 16, 'chart in the existing sequence figure in this section. Exact graft and proximal sites are not given there.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ---- figs_D64.py
+"""D64: how-to-do-it drawings for k21 (the 8 index procedures), sections 4 (isolated MVR) and 5 (anatomical lung resection)."""
+import math
+
+
+
+# ---------------------------------------------------------------- helpers
+
+def _d64_num(x, y, n, cls='f-b1'):
+    return f'<circle cx="{x}" cy="{y}" r="10" class="{cls}"/>' + T(x, y + 4.5, str(n), 'f-n')
+
+
+def _d64_tube(pts, w, cls):
+    """Polygon of width w along a polyline."""
+    left, right = [], []
+    n = len(pts)
+    for i, (x, y) in enumerate(pts):
+        if i == 0:
+            dx, dy = pts[1][0] - x, pts[1][1] - y
+        elif i == n - 1:
+            dx, dy = x - pts[i - 1][0], y - pts[i - 1][1]
+        else:
+            dx, dy = pts[i + 1][0] - pts[i - 1][0], pts[i + 1][1] - pts[i - 1][1]
+        L = math.hypot(dx, dy) or 1
+        nx, ny = -dy / L * w / 2, dx / L * w / 2
+        left.append((x + nx, y + ny))
+        right.append((x - nx, y - ny))
+    p = left + right[::-1]
+    return '<polygon points="' + ' '.join(f'{a:.1f},{b:.1f}' for a, b in p) + f'" class="{cls}"/>'
+
+
+def _d64_panel(x, y, w, h):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" class="f-track"/>'
+
+
+def _d64_tbox(x, y, w, h, head, lines, cls='b0', n=None):
+    """Box with a bold first line and small left-aligned lines below."""
+    out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" class="f-{cls}"/>'
+    tx = x + 12
+    if n is not None:
+        out += _d64_num(x + 18, y + 17, n)
+        tx = x + 34
+    out += T(tx, y + 22, head, 'f-h', 'start')
+    out += T(x + 12, y + 41, lines, 'f-s', 'start')
+    return out
+
+
+def _d64_title(t, sub=None):
+    out = T(12, 22, t, 'f-h', 'start')
+    if sub:
+        out += T(12, 40, sub, 'f-s', 'start')
+    return out
+
+
+def _d64_pledget(x, y, w=12, h=6, rot=0):
+    return (f'<rect x="{x - w / 2:.1f}" y="{y - h / 2:.1f}" width="{w}" height="{h}" rx="2" class="f-warn" '
+            f'transform="rotate({rot} {x:.1f} {y:.1f})"/>')
+
+
+# ================================================================ MVR
+
+def d64_mvr_atriotomy():
+    """Three atrial routes to the mitral valve, seen from the right."""
+    b = _d64_title('Opening the left atrium: the three routes',
+               "Heart seen from the patient's right; head at the top, front to the left. Arrangement schematic, not to scale.")
+    b += _d64_panel(10, 52, 380, 330)
+    # left atrium and pulmonary veins (behind the groove)
+    b += f'<ellipse cx="318" cy="242" rx="56" ry="78" class="f-b1"/>'
+    b += _d64_tube([(352, 205), (386, 190)], 18, 'f-warn')
+    b += _d64_tube([(352, 282), (386, 298)], 18, 'f-warn')
+    # right ventricle edge and AV groove
+    b += '<path d="M118 176 Q40 220 48 372" class="f-l"/>'
+    b += '<path d="M118 176 Q100 260 116 372" class="f-dash"/>'
+    b += T(74, 300, 'RV', 'f-s')
+    # right atrium with appendage
+    b += f'<ellipse cx="196" cy="240" rx="80" ry="96" class="f-b0"/>'
+    b += '<ellipse cx="128" cy="160" rx="30" ry="17" transform="rotate(-35 128 160)" class="f-b0"/>'
+    # cavae and aorta
+    b += _d64_tube([(150, 58), (150, 150)], 30, 'f-b0')
+    b += _d64_tube([(215, 58), (215, 150)], 30, 'f-b0')
+    b += _d64_tube([(204, 330), (204, 378)], 30, 'f-b0')
+    b += T(150, 78, 'Aorta', 'f-s') + T(215, 78, 'SVC', 'f-s') + T(204, 362, 'IVC', 'f-s')
+    b += T(186, 300, 'RA', 'f-h')
+    b += T(330, 238, 'LA', 'f-h')
+    # interatrial groove
+    b += '<path d="M272 160 Q262 240 272 322" class="f-dash"/>'
+    # 1 left atriotomy
+    b += '<path d="M292 168 Q302 244 292 322" class="f-cut"/>'
+    b += '<path d="M292 168 Q276 150 250 146" class="f-cut" stroke-dasharray="4 3"/>'
+    b += _d64_num(306, 330, 1, 'f-warn')
+    # 2 transseptal: right atriotomy parallel to AV groove, septum at fossa ovalis
+    b += '<path d="M140 190 Q132 260 146 326" class="f-cut"/>'
+    b += '<ellipse cx="222" cy="248" rx="22" ry="16" class="f-dash"/>'
+    b += '<path d="M210 248 L234 248" class="f-cut"/>'
+    b += _d64_num(128, 340, 2, 'f-warn')
+    # 3 superior septal: carried up between aorta and SVC onto the roof
+    b += '<path d="M140 190 Q160 150 183 130 L183 100" class="f-cut" stroke-dasharray="4 3"/>'
+    b += _d64_num(183, 88, 3, 'f-warn')
+    # labels inside the panel
+    b += T(380, 120, ['interatrial', '(Sondergaard)', 'groove'], 'f-s', 'end')
+    b += line(330, 140, 278, 176, 'f-dash')
+    b += T(380, 344, ['right', 'pulmonary veins'], 'f-s', 'end')
+    b += T(222, 278, 'fossa ovalis', 'f-s')
+    b += T(30, 70, ['right AV', 'groove'], 'f-s', 'start')
+    b += line(52, 98, 104, 200, 'f-dash')
+    # route boxes
+    b += _d64_tbox(400, 52, 310, 100, 'Left atriotomy (default)', [
+        'In the interatrial groove: in front of the right',
+        'pulmonary veins, behind the groove; extend it',
+        'medially and up under the aorta, and keep',
+        'away from the annulus at the lower end'], 'b0', 1)
+    b += _d64_tbox(400, 160, 310, 96, 'Transseptal (bicaval cannulation)', [
+        'Right atrium opened parallel to the right AV',
+        'groove, then the septum at the fossa ovalis.',
+        'Small left atrium, redo, tricuspid work;',
+        'two suture lines'], 'b0', 2)
+    b += _d64_tbox(400, 264, 310, 118, 'Superior septal (Guiraudon)', [
+        'Both incisions joined midway between aorta',
+        'and SVC, carried onto the left atrial roof,',
+        'stopping short of the appendage base.',
+        'Widest view; divides the sinus node artery in',
+        'many: pacemaker 10.6% against 4.5%'], 'warn', 3)
+    b += box(10, 392, 700, 52, ['Exposure: back and shoulders raised, table rotated to the left (Kon and Riley); atrial lift retractor (CTSNet).',
+                                'Superior septal closure: roof with double-running 3-0, right atriotomy with 4-0 polypropylene (CTSNet).'], 'b1', 'f-s')
+    return svg(454, b)
+
+
+def _d64_rib_pt(yi, t):
+    x = (1 - t) ** 2 * 290 + 2 * t * (1 - t) * 175 + t ** 2 * 60
+    y = (1 - t) ** 2 * yi + 2 * t * (1 - t) * (yi - 6) + t ** 2 * (yi + 64)
+    return x, y
+
+
+def d64_mvr_mini():
+    """Right minithoracotomy for the mitral valve: surface landmarks and inside steps."""
+    b = _d64_title('Right minithoracotomy for the mitral valve',
+               "Right chest from the front, patient's right on the left. Arrangement schematic: rib curves and port spacing are not to scale.")
+    b += _d64_panel(10, 52, 330, 330)
+    # sternum and ribs
+    b += '<rect x="290" y="62" width="30" height="250" rx="6" class="f-b0"/>'
+    b += T(305, 330, 'sternum', 'f-s')
+    ys = [70 + 34 * i for i in range(6)]
+    for i, yi in enumerate(ys):
+        pts = [_d64_rib_pt(yi, k / 20) for k in range(21)]
+        d = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
+        b += f'<path d="{d}" class="f-l"/>'
+        if i in (3, 4):
+            b += T(296 - 8, yi + 4, f'rib {i + 1}', 'f-s', 'end') if False else ''
+    b += T(250, ys[3] - 8, 'rib 4', 'f-s') + T(250, ys[4] - 8, 'rib 5', 'f-s')
+    # anterior axillary line
+    b += line(112, 116, 112, 322, 'f-dash')
+    b += T(116, 322, 'anterior axillary line', 'f-s', 'start')
+    # incision in the 4th space, just anterior (medial) to the AAL
+    mid4 = [((_d64_rib_pt(ys[3], t)[0] + _d64_rib_pt(ys[4], t)[0]) / 2, (_d64_rib_pt(ys[3], t)[1] + _d64_rib_pt(ys[4], t)[1]) / 2) for t in [k / 40 for k in range(41)]]
+    seg = [p for p in mid4 if 120 <= p[0] <= 182]
+    d = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in seg)
+    b += f'<path d="{d}" class="f-cut" stroke-width="4"/>'
+    # camera one space above
+    mid3 = [((_d64_rib_pt(ys[2], t)[0] + _d64_rib_pt(ys[3], t)[0]) / 2, (_d64_rib_pt(ys[2], t)[1] + _d64_rib_pt(ys[3], t)[1]) / 2) for t in [k / 40 for k in range(41)]]
+    cam = min(mid3, key=lambda p: abs(p[0] - 150))
+    b += f'<circle cx="{cam[0]:.1f}" cy="{cam[1]:.1f}" r="7" class="f-b1"/>'
+    b += line(cam[0], cam[1] - 8, cam[0], 108, 'f-dash')
+    b += T(20, 70, ['camera 10 mm, 0 degree,', 'one space above; CO2 in'], 'f-s', 'start')
+    inc = seg[len(seg) // 2]
+    b += line(inc[0] - 10, inc[1] + 6, 60, 326, 'f-dash')
+    b += T(20, 340, ['4 to 5 cm, 4th space, just in', 'front of the anterior axillary', 'line; soft tissue retractor'], 'f-s', 'start')
+    # femoral
+    b += box(10, 392, 330, 40, 'Bypass: femoral artery and vein; groin', 'b1', 'f-s')
+    # inside sketch: pericardiotomy in front of the phrenic nerve
+    b += _d64_panel(350, 52, 360, 120)
+    b += '<path d="M662 60 Q652 112 668 164" class="f-nerve"/>'
+    b += T(704, 96, ['phrenic', 'nerve'], 'f-s', 'end')
+    b += '<path d="M540 64 Q530 112 546 160" class="f-cut"/>'
+    for yy in (78, 112, 146):
+        b += line(536, yy, 500, yy - 4, 'f-l')
+    b += T(492, 90, ['stays out', 'through the', 'chest wall'], 'f-s', 'end')
+    b += line(548, 112, 656, 112, 'f-dash')
+    b += T(600, 104, '2 cm or more,', 'f-s') + T(600, 128, 'better over 3', 'f-s')
+    b += T(362, 160, 'Pericardium from inside', 'f-s', 'start')
+    rows = [
+        ('Diaphragm', 'stitch in its tendinous part, pulled down'),
+        ('Pericardium', 'opened in front of the phrenic nerve; no stay near it'),
+        ('Clamp', 'dissect between right PA and aorta towards the left'),
+        ('', 'shoulder; transthoracic clamp or endoaortic balloon'),
+        ('Cardioplegia', 'long root needle'),
+        ('Atrium', 'groove atriotomy, then an atrial lift retractor'),
+        ('Finish', 'atriotomy 4-0 from both ends; RV wire before the clamp'),
+        ('', 'comes off; de-air through the root vent in a CO2 field'),
+    ]
+    y = 196
+    k = 0
+    for head, txt in rows:
+        if head:
+            if k:
+                y += 8
+            k += 1
+            b += _d64_num(364, y - 4, k)
+            b += T(380, y, head, 'f-h', 'start')
+            b += T(380, y + 17, txt, 'f-s', 'start')
+            y += 34
+        else:
+            b += T(380, y, txt, 'f-s', 'start')
+            y += 17
+    b += T(12, 470, 'UK Mini Mitral (330 patients): no difference in 12-week', 'f-s', 'start')
+    b += T(12, 487, 'physical function against sternotomy; shorter stay.', 'f-s', 'start')
+    return svg(496, b)
+
+
+def d64_mvr_steps():
+    """Isolated MVR in eight small panels, surgeon's view."""
+    b = _d64_title('Isolated mitral valve replacement in eight steps',
+               "Surgeon's view through the left atrium, anterior leaflet at the top. Each panel from the notes' step list.")
+    steps = [
+        ('Expose', ['Groove atriotomy, or', 'transseptal; atrial lift', 'retractor']),
+        ('Inspect', ['Confirm it cannot be', 'repaired; 3-0 stays at', 'both commissures']),
+        ('Anterior leaflet', ['Cut out a D-shape, leave', 'an 8 to 10 mm rim on', 'primary chordae (or', 'detach and translocate)']),
+        ('Posterior leaflet', ['Keep it and its', 'chordae; decalcify only', 'enough to seat sutures']),
+        ('Sutures', ['2-0 pledgeted mattress,', 'ventricle to atrium, out', '1 to 2 mm beyond the', 'annulus; 24 to 28']),
+        ('Size', ['Do not oversize; split', 'the retained anterior', 'band in the midline', 'before tying']),
+        ('Parachute', ['Every suture through', 'the ring; lower it; tie', '6, then 12, 3 and 9', "o'clock"]),
+        ('Check', ['Struts and leaflets clear', 'of chordae and outflow;', 'do not lift the heart;', 'close, de-air, TOE']),
+    ]
+    pw, gap = 168, 9
+    for i, (head, cap) in enumerate(steps):
+        r, c = divmod(i, 4)
+        x = 10 + c * (pw + gap)
+        y = 52 + r * 212
+        b += _d64_panel(x, y, pw, 204)
+        b += _d64_num(x + 18, y + 18, i + 1)
+        b += T(x + 34, y + 23, head, 'f-h', 'start')
+        cx, cy = x + pw / 2, y + 88
+        if i == 0:
+            b += f'<ellipse cx="{cx}" cy="{cy}" rx="64" ry="44" class="f-dash"/>'
+            b += f'<ellipse cx="{cx}" cy="{cy + 10}" rx="40" ry="24" class="f-b1"/>'
+            b += f'<rect x="{cx - 46}" y="{cy - 40}" width="92" height="12" rx="4" class="f-b0"/>'
+            b += line(cx, cy - 40, cx, cy - 56, 'f-l')
+        else:
+            b += f'<ellipse cx="{cx}" cy="{cy}" rx="58" ry="40" class="f-b1"/>'
+        if i == 1:
+            b += f'<path d="M{cx - 54} {cy} Q{cx} {cy - 34} {cx + 54} {cy} Q{cx} {cy + 8} {cx - 54} {cy}Z" class="f-b0"/>'
+            b += f'<path d="M{cx - 54} {cy + 4} Q{cx} {cy + 40} {cx + 54} {cy + 4} Q{cx} {cy + 16} {cx - 54} {cy + 4}Z" class="f-ok"/>'
+            for sx in (-1, 1):
+                b += line(cx + sx * 56, cy + 2, cx + sx * 74, cy - 18, 'f-l')
+                b += f'<circle cx="{cx + sx * 56}" cy="{cy + 2}" r="3" class="f-warn"/>'
+        if i == 2:
+            b += f'<path d="M{cx - 54} {cy} Q{cx} {cy - 34} {cx + 54} {cy} Q{cx} {cy + 8} {cx - 54} {cy}Z" class="f-b0"/>'
+            b += f'<path d="M{cx - 44} {cy - 8} Q{cx} {cy - 34} {cx + 44} {cy - 8}" class="f-cut"/>'
+            b += f'<path d="M{cx - 40} {cy - 2} Q{cx} {cy - 18} {cx + 40} {cy - 2}" class="f-cut"/>'
+            b += f'<path d="M{cx - 54} {cy + 4} Q{cx} {cy + 40} {cx + 54} {cy + 4} Q{cx} {cy + 16} {cx - 54} {cy + 4}Z" class="f-ok"/>'
+        if i == 3:
+            b += f'<path d="M{cx - 54} {cy + 4} Q{cx} {cy + 40} {cx + 54} {cy + 4} Q{cx} {cy + 16} {cx - 54} {cy + 4}Z" class="f-ok"/>'
+            b += f'<path d="M{cx - 30} {cy - 18} Q{cx} {cy - 30} {cx + 30} {cy - 18}" class="f-dash"/>'
+            b += T(cx, cy - 2, 'rim', 'f-s')
+        if i in (4, 5, 6):
+            for k in range(16):
+                a = 2 * math.pi * k / 16
+                px, py = cx + 56 * math.cos(a), cy + 38 * math.sin(a)
+                b += _d64_pledget(px, py, 10, 5, math.degrees(a) + 90)
+        if i == 5:
+            b += f'<circle cx="{cx}" cy="{cy}" r="28" class="f-b0"/>'
+            b += line(cx + 20, cy - 20, cx + 46, cy - 52, 'f-l')
+            b += T(cx, cy + 4, 'sizer', 'f-s')
+        if i == 6:
+            b += f'<ellipse cx="{cx}" cy="{cy - 52}" rx="34" ry="10" class="f-b0"/>'
+            for k in (-30, -15, 0, 15, 30):
+                b += line(cx + k * 1.6, cy + 30, cx + k, cy - 46, 'f-grid')
+            b += arrow(cx + 50, cy - 56, cx + 50, cy - 26)
+        if i == 7:
+            b += f'<ellipse cx="{cx}" cy="{cy}" rx="44" ry="30" class="f-b0"/>'
+            b += f'<path d="M{cx - 30} {cy - 22} L{cx - 4} {cy - 22} L{cx - 4} {cy + 22} L{cx - 30} {cy + 22}Z" class="f-b1"/>'
+            b += f'<path d="M{cx + 30} {cy - 22} L{cx + 4} {cy - 22} L{cx + 4} {cy + 22} L{cx + 30} {cy + 22}Z" class="f-b1"/>'
+        b += T(x + 10, y + 148, cap, 'f-s', 'start')
+    return svg(480, b)
+
+
+def d64_mvr_sutures():
+    """Non-everting against everting pledgeted sutures, and seating checks."""
+    b = _d64_title('Pledgeted annular sutures: non-everting and everting',
+               'Section through the posterior annulus; left atrium above, ventricle below. Arrangement schematic.')
+
+    def section(ox, everting):
+        out = _d64_panel(ox, 52, 345, 214)
+        # wall: atrial part above the annulus, ventricular part below
+        out += f'<path d="M{ox + 20} 60 L{ox + 52} 60 L{ox + 92} 150 L{ox + 70} 258 L{ox + 20} 258 Z" class="f-b0"/>'
+        out += T(ox + 36, 84, 'LA wall', 'f-s', 'start')
+        out += T(ox + 26, 236, 'LV wall', 'f-s', 'start')
+        # posterior leaflet hanging into the LV
+        out += f'<path d="M{ox + 90} 152 Q{ox + 112} 190 {ox + 138} 226 L{ox + 132} 230 Q{ox + 106} 196 {ox + 86} 158 Z" class="f-ok"/>'
+        out += T(ox + 146, 236, 'posterior leaflet', 'f-s', 'start')
+        # sewing ring and valve
+        out += f'<rect x="{ox + 92}" y="120" width="40" height="18" rx="7" class="f-b1"/>'
+        out += f'<rect x="{ox + 132}" y="112" width="130" height="10" rx="3" class="f-b0"/>'
+        out += T(ox + 200, 106, 'prosthesis', 'f-s')
+        out += T(ox + 112, 156, '', 'f-s')
+        if not everting:
+            out += _d64_pledget(ox + 96, 170, 20, 7, 0)
+            out += f'<path d="M{ox + 98} 166 L{ox + 98} 152 L{ox + 108} 138 L{ox + 112} 120" class="f-l"/>'
+            out += arrow(ox + 150, 196, ox + 150, 150)
+            out += T(ox + 158, 176, ['needle: ventricle', 'to atrium'], 'f-s', 'start')
+            out += T(ox + 60, 192, 'pledget', 'f-s', 'end')
+        else:
+            out += _d64_pledget(ox + 66, 128, 20, 7, 66)
+            out += f'<path d="M{ox + 70} 132 Q{ox + 84} 168 {ox + 96} 168 Q{ox + 106} 160 {ox + 106} 138" class="f-l"/>'
+            out += arrow(ox + 150, 150, ox + 150, 196)
+            out += T(ox + 158, 166, ['needle: atrium', 'to ventricle'], 'f-s', 'start')
+            out += T(ox + 56, 112, 'pledget', 'f-s', 'end')
+        out += T(ox + 112, 290 - 4, '', 'f-s')
+        return out
+
+    b += section(10, False) + section(365, True)
+    b += T(182, 70, 'Non-everting', 'f-h') + T(537, 70, 'Everting', 'f-h')
+    b += box(10, 274, 345, 64, ['Pledgets on the ventricular side (García-Villarreal;', 'Nappi). Preferred with a calcified annulus: everted', 'bites can tear out (Misfeld and Yan 2025)'], 'b0', 'f-s')
+    b += box(365, 274, 345, 64, ['Pledgets on the atrial side (the notes; not confirmed', 'in a primary source). "Most surgeons favour an everting', 'pledgeted mattress technique" (Kim 2014)'], 'b0', 'f-s')
+    b += _d64_tbox(10, 348, 228, 120, 'Seat', ['Pass every suture through', 'the sewing ring, lower', '("parachute") the valve and', "tie at 6, then 12, 3 and 9 o'clock", '(García-Villarreal; Gaudiani)'], 'b1', 1)
+    b += _d64_tbox(246, 348, 228, 120, 'Check', ['Struts or leaflets must not', 'catch on retained chordae;', 'the outflow tract must be', 'clear (Ozdemir 2014)', ''], 'b1', 2)
+    b += _d64_tbox(482, 348, 228, 120, 'Orient', ['Bileaflet mechanical: anti-', 'anatomic favoured; the anatomic', 'plane gave a "lazy" posterior', 'leaflet and thrombosis (preprint).', 'Bioprosthesis: struts off the LVOT'], 'b1', 3)
+    return svg(478, b)
+
+
+def d64_mvr_errors():
+    """What goes wrong at MVR: deep bites, AV groove rupture, outflow and air."""
+    b = _d64_title('MVR: what goes wrong, how it shows, what to do',
+               'Left: section through the posterior AV junction. Arrangement schematic, not to scale.')
+    b += _d64_panel(10, 52, 320, 290)
+    # AV groove fat with circumflex and coronary sinus
+    b += '<ellipse cx="96" cy="186" rx="62" ry="46" class="f-b0"/>'
+    b += T(60, 250, 'AV groove fat', 'f-s')
+    # walls
+    b += '<path d="M120 60 L160 60 L190 176 L160 330 L118 330 L146 184 Z" class="f-b0"/>'
+    b += '<circle cx="84" cy="172" r="12" class="f-warn"/>'
+    b += '<circle cx="112" cy="204" r="13" class="f-b1"/>'
+    b += T(22, 120, ['circumflex', 'artery'], 'f-s', 'start') + line(60, 134, 78, 162, 'f-dash')
+    b += T(22, 286, ['coronary', 'sinus'], 'f-s', 'start') + line(52, 278, 104, 214, 'f-dash')
+    # leaflet and prosthesis
+    b += '<path d="M190 178 Q214 222 244 262 L238 266 Q208 228 184 184 Z" class="f-ok"/>'
+    b += '<rect x="186" y="146" width="42" height="18" rx="7" class="f-b1"/>'
+    b += '<rect x="228" y="140" width="92" height="10" rx="3" class="f-b0"/>'
+    b += T(274, 132, 'prosthesis', 'f-s')
+    b += T(200, 82, 'left atrium', 'f-s', 'start') + T(220, 312, 'left ventricle', 'f-s', 'start')
+    # correct and deep bites
+    b += '<path d="M196 188 L194 176 L204 164" class="f-l"/>'
+    b += '<path d="M200 164 Q150 150 76 186 Q120 214 186 196" class="f-cut"/>'
+    b += T(250, 196, ['correct: in', 'the annulus'], 'f-s', 'start') + line(248, 192, 204, 182, 'f-dash')
+    b += T(148, 112, 'too deep', 'f-s') + line(148, 118, 130, 156, 'f-dash')
+    b += box(10, 350, 320, 84, ['Prevent: keep the posterior leaflet, limit', 'decalcification, do not oversize, do not lift', 'the heart once the valve is in; with CABG,', 'do the distals first (TSRA ch. 59)'], 'ok', 'f-s')
+    rows = [
+        ('Deep lateral bite: circumflex', ['6 to 8 o\'clock (A1/P1). Watch lateral wall motion on TOE;', 'graft, catheter intervention or medical (Misfeld and Yan)'], 'warn'),
+        ('Deep posteromedial bite: AV node, His', ['Heart block: "posteromedial injury, pacemaker" (TSRA ch. 45)', ''], 'b0'),
+        ('Deep anterior bite: aortic cusp', ['Through the aortomitral curtain: new aortic regurgitation', '(Cardiac 1)'], 'b0'),
+        ('AV groove rupture (type 1)', ['Bleeding from behind the heart after the valve is in: back on', 'bypass, explant, pericardial patch inside, smaller valve'], 'warn'),
+        ('Retained tissue in the outflow', ['Caught leaflet or outflow obstruction: split the anterior band,', 'check struts against chordae before closing (notes)'], 'b0'),
+        ('Air to the right coronary', ['Inferior ST change, RV dysfunction: vents on, raise perfusion', 'pressure (Cardiac 1; ECG and treatment unconfirmed)'], 'b0'),
+    ]
+    y = 52
+    for head, lines, cls in rows:
+        b += _d64_tbox(340, y, 370, 64, head, [l for l in lines if l], cls)
+        y += 69
+    return svg(470, b)
+
+
+# ================================================================ lung resection
+
+def d64_lateral_position():
+    """Lateral decubitus for lung resection, from above, with the table-break inset."""
+    b = _d64_title('Lateral decubitus for lung resection (right side up)',
+               'Seen from above, head to the left. Arrangement schematic from the written descriptions.')
+    b += '<rect x="30" y="118" width="420" height="140" rx="6" class="f-b0"/>'
+    b += line(238, 112, 238, 264, 'f-dash')
+    b += T(238, 106, 'table break', 'f-s')
+    b += T(40, 134, 'back', 'f-s', 'start') + T(40, 252, 'front', 'f-s', 'start')
+    # pillow and head
+    b += '<rect x="44" y="164" width="44" height="54" rx="10" class="f-ok"/>'
+    b += '<ellipse cx="72" cy="190" rx="26" ry="22" class="f-b1"/>'
+    # torso and pelvis
+    b += '<ellipse cx="312" cy="192" rx="36" ry="40" class="f-b1"/>'
+    b += '<path d="M100 166 Q110 146 160 146 L280 150 Q312 160 316 190 Q312 222 280 230 L160 234 Q110 234 100 214 Z" class="f-b1"/>'
+    b += '<rect x="150" y="146" width="22" height="92" rx="10" class="f-dash"/>'
+    # arms forward onto board and support
+    b += '<rect x="112" y="262" width="120" height="44" rx="8" class="f-b0"/>'
+    b += _d64_tube([(128, 226), (150, 286)], 16, 'f-b1')
+    b += _d64_tube([(146, 222), (192, 280)], 16, 'f-b1')
+    # legs: lower flexed, upper straight, pillow between
+    b += _d64_tube([(330, 214), (378, 248), (432, 222)], 22, 'f-b1')
+    b += '<rect x="356" y="190" width="40" height="34" rx="8" class="f-ok"/>'
+    b += _d64_tube([(338, 182), (440, 176)], 22, 'f-b1')
+    # labels
+    b += T(162, 330, '', 'f-s')
+    b += line(172, 150, 196, 84, 'f-dash') + T(200, 70, ['roll under the dependent chest at the', 'scapular tip: opens the spaces'], 'f-s', 'start')
+    b += line(232, 296, 260, 318, 'f-dash') + T(264, 322, ['arms flexed without tension: "prayer"', 'or on a padded support'], 'f-s', 'start')
+    b += line(376, 196, 400, 150, 'f-dash') + T(380, 140, ['pillow', 'between legs'], 'f-s', 'start')
+    b += T(20, 312, ['pad axilla and arms;', 'protect the ulnar nerve'], 'f-s', 'start')
+    # inset: table flexed
+    b += _d64_panel(480, 52, 230, 140)
+    b += '<path d="M492 160 L595 124 L698 160" class="f-l" stroke-width="5"/>'
+    b += '<path d="M520 146 Q595 92 670 146 Z" class="f-b1"/>'
+    b += T(595, 180, 'table flexed at the break', 'f-s')
+    b += T(595, 72, 'End-on, schematic', 'f-s')
+    b += T(595, 116, 'flank', 'f-s')
+    b += _d64_tbox(480, 200, 230, 152, 'Before the knife', [
+        'Correct side up, confirmed',
+        'Double-lumen tube or blocker;',
+        'lung isolated before the first port',
+        'Ventilated tidal volume about 300 mL',
+        'Drape for a thoracotomy',
+        'Break at 5th space or hips (sources)'], 'b1')
+    b += box(10, 362, 700, 44, ['Surgeon behind the patient for the Edinburgh posterior approach; in front for Copenhagen anterior and uniportal.', 'Pitfalls: wrong side, brachial plexus or ulnar nerve injury (TSRA Primer).'], 'b0', 'f-s')
+    return svg(416, b)
+
+
+def d64_thoracotomy_layers():
+    """Posterolateral thoracotomy: skin line, layers and entry, closure."""
+    b = _d64_title('Posterolateral thoracotomy: line, layers, entry and closure',
+               'Left: right back with the patient lying on the left side, head at the top. Arrangement schematic.')
+    for k in range(10):
+        b += f'<circle cx="46" cy="{72 + 26 * k}" r="5" class="f-b0"/>'
+    b += T(46, 338, 'spine', 'f-s')
+    for k in range(9):
+        y = 84 + 28 * k
+        b += f'<path d="M56 {y} Q170 {y + 8} 300 {y + 40}" class="f-grid" fill="none"/>'
+    b += '<path d="M108 70 L230 88 L132 238 L114 214 Z" class="f-b0"/>'
+    b += T(170, 116, 'scapula', 'f-s')
+    b += '<path d="M112 186 L118 226 L80 248 Z" class="f-ok"/>'
+    b += line(52, 262, 112, 150, 'f-l') + line(52, 286, 270, 236, 'f-l')
+    b += T(60, 140, 'trapezius', 'f-s', 'start')
+    b += T(196, 268, 'latissimus edge', 'f-s', 'start')
+    b += T(132, 254, 'tip', 'f-s', 'start')
+    b += '<path d="M78 150 Q80 262 160 266 Q232 262 292 222" class="f-cut" stroke-width="3"/>'
+    b += line(292, 222, 292, 206, 'f-l')
+    b += T(296, 200, '', 'f-s')
+    b += T(300, 196, 'AAL', 'f-s', 'end')
+    # layers
+    b += _d64_panel(320, 52, 390, 290)
+    b += T(332, 70, 'cranial', 'f-s', 'start') + T(698, 70, 'caudal', 'f-s', 'end')
+    lay = [(78, 22, 'f-b0', 'skin and fat'), (102, 24, 'f-warn', 'latissimus dorsi: divided'),
+           (128, 24, 'f-warn', 'serratus anterior: spared or divided')]
+    for y, h, cls, lab in lay:
+        b += f'<rect x="330" y="{y}" width="370" height="{h}" class="{cls}"/>'
+        b += T(340, y + h / 2 + 4, lab, 'f-s', 'start')
+    b += '<rect x="470" y="170" width="100" height="22" class="f-b1"/>'
+    b += '<ellipse cx="430" cy="181" rx="40" ry="18" class="f-b0"/>'
+    b += '<ellipse cx="610" cy="181" rx="40" ry="18" class="f-b0"/>'
+    b += T(430, 185, 'upper rib', 'f-s') + T(610, 185, 'lower rib', 'f-s')
+    b += T(520, 162, 'intercostals', 'f-s')
+    for k, lab in enumerate('VAN'):
+        b += f'<circle cx="{464 + 0}" cy="{168 + 9 * k}" r="4" class="f-warn"/>'
+    b += line(460, 196, 420, 226, 'f-dash')
+    b += T(334, 240, ['bundle under the rib above:', 'vein, artery, nerve'], 'f-s', 'start')
+    b += line(330, 210, 700, 210, 'f-l')
+    b += T(696, 224, 'pleura', 'f-s', 'end')
+    b += T(600, 300, 'lung', 'f-s')
+    b += '<path d="M566 60 L566 206" class="f-cut" stroke-width="3"/>'
+    b += arrow(566, 214, 566, 236)
+    b += T(580, 260, ['enter on the upper', 'border of the lower rib'], 'f-s', 'start')
+    steps = [
+        ('Count', ['Ribs from the top posteriorly, or', 'from inside; 5th space for lung', '(on the fissure and hilum)']),
+        ('Incision', ['2 to 3 cm below the scapular tip,', 'from midway between scapula and', 'spine to the anterior axillary line']),
+        ('Muscles', ['Latissimus divided; serratus kept', 'by freeing its rib attachments;', 'trapezius edge for more room']),
+        ('Enter', ['Harvest any intercostal flap first;', 'lung down; along the top of the', 'lower rib']),
+        ('Spread', ['Slowly; free the costotransverse', 'ligament or cut the rib behind;', 'shingle a rib for room']),
+        ('Close', ['2 to 3 pericostal or intracostal', 'sutures; reinflate under vision;', 'oppose latissimus ends; layers']),
+    ]
+    for i, (head, ls) in enumerate(steps):
+        r, c = divmod(i, 3)
+        b += _d64_tbox(10 + c * 236, 352 + r * 96, 228, 88, head, ls, 'b0', i + 1)
+    return svg(548, b)
+
+
+def d64_hilum_back():
+    """Right and left hilum from behind, lung retracted forward."""
+    b = _d64_title('The hilum from behind: what the posterior approach shows',
+               'Lung pulled forward, posterior pleura opened. Arrangement schematic, not to scale.')
+    # ---------- right
+    ox = 10
+    b += T(ox + 172, 66, 'Right (spine to the left)', 'f-h')
+    b += f'<rect x="{ox + 40}" y="84" width="22" height="316" rx="8" class="f-track" stroke-dasharray="3 3"/>'
+    b += f'<rect x="{ox + 40}" y="84" width="22" height="316" rx="8" class="f-dash"/>'
+    b += T(ox + 51, 406 - 0, '', 'f-s')
+    b += _d64_tube([(ox + 96, 84), (ox + 96, 146)], 26, 'f-b0')
+    b += _d64_tube([(ox + 96, 144), (ox + 152, 172)], 22, 'f-b0')
+    b += _d64_tube([(ox + 150, 170), (ox + 214, 134)], 16, 'f-b0')
+    b += _d64_tube([(ox + 150, 170), (ox + 170, 262), (ox + 184, 322)], 20, 'f-b0')
+    # PA in front of the bronchus (hidden), posterior ascending artery in the fissure
+    b += f'<path d="M{ox + 128} 156 Q{ox + 200} 186 {ox + 214} 214 L{ox + 222} 284" class="f-dash"/>'
+    b += _d64_tube([(ox + 214, 204), (ox + 250, 176)], 9, 'f-b1')
+    # azygos
+    b += _d64_tube([(ox + 28, 400), (ox + 28, 150), (ox + 44, 120), (ox + 86, 108), (ox + 136, 114)], 14, 'f-warn')
+    # vagus
+    b += f'<path d="M{ox + 80} 84 Q{ox + 104} 160 {ox + 128} 206 T{ox + 128} 400" class="f-nerve"/>'
+    # nodes
+    b += f'<circle cx="{ox + 116}" cy="{230}" r="11" class="f-ok"/>' + T(ox + 116, 234, '7', 'f-s')
+    b += f'<circle cx="{ox + 186}" cy="{186}" r="9" class="f-ok"/>' + T(ox + 186, 190, '11', 'f-s')
+    b += f'<circle cx="{ox + 138}" cy="{146}" r="9" class="f-ok"/>' + T(ox + 138, 150, '10', 'f-s')
+    # inferior vein and ligament
+    b += f'<ellipse cx="{ox + 200}" cy="{340}" rx="16" ry="9" class="f-warn"/>'
+    b += line(ox + 200, 350, ox + 200, 400, 'f-dash')
+    # labels (right side of panel)
+    lx = ox + 236
+    b += T(lx - 6, 100, ['azygos over the', 'main bronchus'], 'f-s', 'start')
+    b += line(lx - 8, 104, ox + 120, 112, 'f-dash')
+    b += T(lx, 138, ['upper lobe', 'bronchus'], 'f-s', 'start')
+    b += T(lx + 22, 176, ['posterior', 'ascending a.'], 'f-s', 'start')
+    b += T(lx, 232, ['PA in front', '(dashed)'], 'f-s', 'start')
+    b += line(lx - 2, 236, ox + 220, 250, 'f-dash')
+    b += T(lx, 280, ['intermediate', 'bronchus'], 'f-s', 'start')
+    b += line(lx - 2, 282, ox + 178, 280, 'f-dash')
+    b += T(lx, 334, ['inferior vein', 'at the top of', 'the ligament'], 'f-s', 'start')
+    b += T(ox + 70, 400 - 70, '', 'f-s')
+    b += T(ox + 74, 266, '', 'f-s')
+    b += T(ox + 66, 300, ['7 between', 'oesophagus and', 'bronchus'], 'f-s', 'start') if False else ''
+    # ---------- left
+    ox = 365
+    b += line(360, 56, 360, 410, 'f-grid')
+    b += T(ox + 172, 66, 'Left (spine to the right)', 'f-h')
+    b += f'<rect x="{ox + 318}" y="84" width="20" height="316" rx="8" class="f-dash"/>'
+    # bronchi
+    b += _d64_tube([(ox + 330, 128), (ox + 206, 190)], 22, 'f-b0')
+    b += _d64_tube([(ox + 206, 190), (ox + 142, 158)], 16, 'f-b0')
+    b += _d64_tube([(ox + 206, 190), (ox + 182, 300)], 18, 'f-b0')
+    # aorta arch and descending
+    b += _d64_tube([(ox + 150, 108), (ox + 220, 92), (ox + 280, 104), (ox + 296, 150), (ox + 296, 400)], 34, 'f-b0')
+    b += T(ox + 296, 300, 'aorta', 'f-s')
+    # left PA over and behind the bronchus
+    b += f'<path d="M{ox + 250} 118 Q{ox + 236} 130 {ox + 222} 146" class="f-dash"/>'
+    b += _d64_tube([(ox + 224, 144), (ox + 196, 162), (ox + 168, 204), (ox + 152, 262), (ox + 150, 316)], 18, 'f-b1')
+    b += _d64_tube([(ox + 192, 168), (ox + 150, 118)], 8, 'f-b1')
+    b += _d64_tube([(ox + 158, 236), (ox + 110, 244)], 8, 'f-b1')
+    # ligamentum, vagus, recurrent nerve
+    b += line(ox + 236, 116, ox + 230, 142, 'f-l')
+    b += f'<path d="M{ox + 262} 52 Q{ox + 250} 100 {ox + 246} 130 Q{ox + 236} 200 {ox + 226} 400" class="f-nerve"/>'
+    b += f'<path d="M{ox + 248} 128 Q{ox + 238} 156 {ox + 224} 136 Q{ox + 216} 118 {ox + 226} 100" class="f-nerve"/>'
+    # nodes and inferior vein
+    b += f'<circle cx="{ox + 270}" cy="{200}" r="11" class="f-ok"/>' + T(ox + 270, 204, '7', 'f-s')
+    b += f'<circle cx="{ox + 206}" cy="{136}" r="9" class="f-ok"/>' + T(ox + 206, 140, '5', 'f-s')
+    b += f'<ellipse cx="{ox + 186}" cy="{338}" rx="16" ry="9" class="f-warn"/>'
+    b += line(ox + 186, 348, ox + 186, 400, 'f-dash')
+    b += T(ox + 14, 100, ['posterior branches', 'from the inner curve'], 'f-s', 'start')
+    b += T(ox + 14, 200, ['upper lobe', 'bronchus (front)'], 'f-s', 'start')
+    b += line(ox + 90, 196, ox + 140, 162, 'f-dash')
+    b += T(ox + 14, 262, ['superior', 'segment a.'], 'f-s', 'start')
+    b += T(ox + 14, 300, ['PA over, then', 'behind the', 'bronchus'], 'f-s', 'start')
+    b += line(ox + 96, 300, ox + 150, 290, 'f-dash')
+    b += T(ox + 14, 376, ['inferior vein,', 'ligament'], 'f-s', 'start')
+    b += T(ox + 250, 236, '', 'f-s')
+    b += box(10, 420, 700, 60, ['Blue: pulmonary artery. Red: veins. Outlined: airway and aorta. Yellow: vagus (behind the hilum) and, on the left, the', 'recurrent nerve round the ligamentum. 7: subcarinal; right: free the oesophagus off the intermediate bronchus; left: hold', 'aorta, oesophagus and lung away. Bronchial arteries arise behind the hilum: clip them proximally.'], 'b0', 'f-s')
+    return svg(490, b)
+
+
+_d64_KIND = {'v': 'f-warn', 'a': 'f-b1', 'b': 'f-lumen', 'f': 'f-ok', 'o': 'f-dash'}
+
+
+def d64_lobe_grid():
+    """Order of division for each of the five lobes by three approaches."""
+    b = _d64_title('Five lobectomies, three approaches: order of division',
+               'Read down each cell. Red: vein. Blue: artery. Outlined: bronchus. Green: fissure. Dashed: other steps.')
+    cols = [('Anterior VATS (Thoracic 9;', 'TSRA Primer)'), ('Posterior VATS', '(Edinburgh, Richards 2012)'), ('Uniportal', '(Gonzalez-Rivas 2013)')]
+    xs = [106, 308, 510]
+    cw = 196
+    for (h1, h2), x in zip(cols, xs):
+        b += f'<rect x="{x}" y="50" width="{cw}" height="40" rx="8" class="f-b1"/>'
+        b += T(x + cw / 2, 66, h1, 'f-s') + T(x + cw / 2, 82, h2, 'f-s')
+    rows = [
+        ('Right upper', ['keep: middle', 'lobe vein'],
+         [('v', 'superior vein (upper br.)'), ('a', 'truncus anterior'), ('b', 'upper lobe bronchus'), ('a', 'posterior ascending a.'), ('f', 'fissures')],
+         [('a', 'post. ascending a. (clip)'), ('b', 'bronchus; clip bronchial a.'), ('o', 'nodes swept to specimen'), ('a', 'apical + anterior aa.'), ('v', 'superior vein; keep ML v.'), ('f', 'transverse fissure'), ('o', 'inferior ligament')],
+         [('a', 'apico-anterior trunk'), ('v', 'superior vein'), ('b', 'bronchus'), ('f', 'fissure last')]),
+        ('Middle', ['keep: upper', 'lobe veins,', 'lower lobe a.'],
+         [('v', 'middle lobe vein'), ('b', 'middle lobe bronchus'), ('a', '1 or 2 middle lobe aa.'), ('f', 'fissures')],
+         [('f', 'anterior oblique fissure'), ('v', 'vein'), ('b', 'bronchus'), ('a', 'arteries'), ('f', 'transverse fissure')],
+         [('f', 'anterior major fissure'), ('v', 'vein'), ('b', 'bronchus'), ('a', 'medial segmental a.'), ('f', 'anterior minor fissure'), ('f', 'posterior fissure')]),
+        ('Right lower', ['keep: middle', 'lobe bronchus', 'and artery'],
+         [('o', 'inferior ligament'), ('v', 'inferior vein'), ('a', 'basal + sup. segmental aa.'), ('b', 'bronchus')],
+         [('a', 'PA trunk, or basal + apical'), ('f', 'anterior oblique fissure'), ('o', 'inferior ligament'), ('v', 'inferior vein'), ('b', 'bronchus (see ML bronchus)')],
+         [('o', 'ligament'), ('v', 'inferior vein'), ('a', 'find sup. segmental a.'), ('o', 'clear interbronchial nodes'), ('a', 'basal + sup. segmental aa.'), ('b', 'bronchus'), ('f', 'fissure')]),
+        ('Left upper', ['keep: main PA,', 'nerve at 5,', 'common trunk'],
+         [('v', 'sup. vein (inferior seen)'), ('a', 'first arterial branches'), ('b', 'upper lobe bronchus'), ('a', 'remaining aa. (3 to 7)'), ('f', 'fissure')],
+         [('f', 'posterior fissure'), ('a', 'arterial branches in turn'), ('b', 'bronchus (sling: "crane")'), ('v', 'superior vein'), ('o', 'inferior ligament')],
+         [('a', 'anterior trunk'), ('v', 'superior vein'), ('b', 'bronchus'), ('f', 'fissure last (lingular a.)')]),
+        ('Left lower', ['keep: lingular', 'a. and v.'],
+         [('o', 'inferior ligament'), ('v', 'inferior vein'), ('a', 'arteries in the fissure'), ('b', 'bronchus')],
+         [('f', 'posterior fissure'), ('a', 'arterial branches'), ('f', 'anterior fissure'), ('o', 'ligament'), ('v', 'inferior vein'), ('b', 'bronchus at its base')],
+         [('o', 'ligament'), ('v', 'inferior vein'), ('a', 'artery'), ('b', 'bronchus'), ('f', 'fissure last')]),
+    ]
+    y = 98
+    for lobe, keep, *cells in rows:
+        n = max(len(c) for c in cells)
+        h = n * 16 + 14
+        b += f'<rect x="10" y="{y}" width="90" height="{h}" rx="8" class="f-b0"/>'
+        b += T(18, y + 18, lobe, 'f-h', 'start')
+        b += T(18, y + 36, keep, 'f-s', 'start')
+        for cell, x in zip(cells, xs):
+            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{h}" rx="8" class="f-b0"/>'
+            for k, (kind, txt) in enumerate(cell):
+                yy = y + 12 + k * 16
+                b += f'<rect x="{x + 8}" y="{yy - 1}" width="10" height="10" rx="2" class="{_d64_KIND[kind]}"/>'
+                b += T(x + 24, yy + 8, f'{k + 1} {txt}', 'f-s', 'start')
+        y += h + 6
+    b += T(12, y + 14, 'Lower lobes in the TSRA Primer: inferior vein, bronchus, then artery; Thoracic 9 puts the arteries before the bronchus.', 'f-s', 'start')
+    b += T(12, y + 31, 'Before any vein: see the vein of the lobe that stays (common trunk). Before any bronchus: clamp and reinflate.', 'f-s', 'start')
+    return svg(y + 42, b)
+
+
+def d64_stapler():
+    """Passing and firing an endostapler on a vessel; loads; bronchus check."""
+    b = _d64_title('Endostapler technique: vessel and bronchus',
+               'Vessel seen from the front, stapler jaws across it. Arrangement schematic.')
+    b += _d64_tube([(30, 160), (400, 160)], 30, 'f-warn')
+    b += T(44, 140, 'vein', 'f-s', 'start')
+    b += line(120, 128, 120, 192, 'f-dash') + line(320, 128, 320, 192, 'f-dash')
+    b += line(124, 200, 206, 200, 'f-l') + T(164, 218, 'cleared length', 'f-s')
+    b += '<rect x="230" y="104" width="7" height="104" rx="3" class="f-dash"/>'
+    b += '<path d="M230 104 Q233 92 242 90" class="f-dash"/>'
+    b += '<rect x="212" y="110" width="16" height="98" rx="3" class="f-b1"/>'
+    b += '<rect x="210" y="208" width="30" height="34" rx="4" class="f-b1"/>'
+    b += _d64_tube([(225, 240), (190, 290), (130, 306)], 18, 'f-b1')
+    b += '<path d="M268 140 Q280 160 268 180" class="f-stent"/>'
+    b += '<path d="M268 140 Q254 112 242 92" class="f-stent"/>'
+    b += T(250, 82, 'anvil behind (dashed)', 'f-s', 'start')
+    b += T(286, 132, 'leader', 'f-s', 'start')
+    b += T(196, 100, 'cartridge', 'f-s', 'end') + line(198, 104, 212, 114, 'f-dash')
+    b += _d64_num(104, 218, 1) + _d64_num(300, 104, 2) + _d64_num(170, 274, 3) + _d64_num(262, 262, 4)
+    rows = [
+        ('Vessels', ['Vascular load; 30 mm curved-tip', 'vascular reload (robotic)']),
+        ('Bronchus', ['Thicker load: 4.8 mm (green)', 'for the upper lobe bronchus']),
+        ('Bulky tissue', ['Extra-thick load first, standard', 'as the tissue thins']),
+        ('Small branches', ['Clips or ties where the stapler', 'angle is poor']),
+    ]
+    y = 52
+    for head, ls in rows:
+        b += _d64_tbox(420, y, 290, 62, head, ls, 'b0')
+        y += 67
+    notes = [
+        'Dissect in the perivascular plane and clear the vessel as far distally as possible, to give the stapler room',
+        'Pass a leader round it (vessel loop, silicone leader or red rubber catheter) and lead the anvil through on it',
+        'Articulate or rotate so the anvil hugs the back of the vessel; curved-tip staplers pass more easily',
+        'Fire with no traction on the vessel',
+    ]
+    for i, t in enumerate(notes):
+        b += _d64_num(22, 340 + 24 * i - 4, i + 1) + T(38, 340 + 24 * i, t, 'f-s', 'start')
+    b += box(10, 436, 700, 44, ['Before firing on a bronchus: clamp and ventilate, and see the lobe that stays inflate. Divide close to its origin', 'without narrowing the airway; do not strip it. Rest instruments on the upper border of the lower rib.'], 'ok', 'f-s')
+    return svg(490, b)
+
+
+def d64_fissure_tunnel():
+    """Completing a fused fissure: the tunnel above the artery."""
+    b = _d64_title('Completing a fused fissure: the tunnel over the artery',
+               'Side view along the fissure. Arrangement schematic from Decaluwé 2017.')
+    b += T(185, 74, 'upper lobe', 'f-s')
+    b += '<path d="M40 150 L330 150 L330 186 L40 186 Z" class="f-ok"/>'
+    b += T(185, 172, 'fused fissure (parenchyma)', 'f-s')
+    b += _d64_tube([(30, 222), (340, 222)], 24, 'f-b1')
+    b += T(185, 226, 'pulmonary artery', 'f-s')
+    b += T(185, 268, 'lower lobe', 'f-s')
+    b += '<path d="M44 198 L322 198" class="f-l" stroke-dasharray="6 4" marker-end="url(#ah)"/>'
+    b += T(60, 210 - 0, '', 'f-s')
+    # stapler: anvil in tunnel, cartridge above
+    b += '<rect x="80" y="191" width="230" height="8" rx="3" class="f-b0"/>'
+    b += '<rect x="80" y="128" width="230" height="16" rx="3" class="f-b0"/>'
+    b += '<rect x="40" y="126" width="40" height="76" rx="6" class="f-b0"/>'
+    b += T(318, 196, 'anvil in the tunnel', 'f-s', 'start') if False else ''
+    b += T(196, 122, 'cartridge over the fissure', 'f-s')
+    b += box(10, 296, 350, 60, ['Anvil tip on top of the artery, after it is seen;', 'hold the tip still, pull the parenchyma in, fire'], 'b1', 'f-s')
+    rows = [
+        ('Right upper: horizontal fissure', ['Between middle lobe artery (A4) and the', 'posterior-segment vein (V2) to the secondary carina']),
+        ('Right upper: posterior oblique', ['Between A6 and A2 to the secondary carina,', 'lateral to the intermediate bronchus']),
+        ('Right anterior oblique', ['Starts between lower and middle lobe veins;', 'anvil on top of the artery']),
+        ('Left oblique (upper or lower)', ['Starts between upper and lower veins; take', 'node 11 to see the PA; exit between A2 and A6']),
+    ]
+    y = 52
+    for head, ls in rows:
+        b += _d64_tbox(370, y, 340, 70, head, ls, 'b0')
+        y += 76
+    b += box(10, 364, 700, 62, ['Why: stapling a fused fissure last reduces air leak (Thoracic 9); fissures are incomplete in about half (Thoracic 1).',
+                                'Edinburgh alternative: lung forward, open the posterior hilar pleura, drape the fissure over a clamp; fissure-last',
+                                'is their second choice (Richards 2012). 60 mm staplers for the main fissures (Decaluwé 2017).'], 'ok', 'f-s')
+    return svg(436, b)
+
+
+def d64_nodes_dissect():
+    """Where the mediastinal stations are taken, right and left, operative view."""
+    b = _d64_title('Mediastinal node dissection at lobectomy: right and left',
+               'Operative view from the side, lung pulled down and away. Arrangement schematic, not to scale.')
+    # right
+    ox = 10
+    b += T(ox + 30, 72, 'back', 'f-s', 'start') + T(ox + 330, 72, 'front', 'f-s', 'end')
+    b += f'<rect x="{ox + 84}" y="84" width="24" height="290" rx="8" class="f-dash"/>'
+    b += _d64_tube([(ox + 176, 84), (ox + 176, 176)], 26, 'f-b0')
+    b += T(ox + 176, 80, 'trachea', 'f-s')
+    b += _d64_tube([(ox + 176, 174), (ox + 194, 262)], 20, 'f-b0')
+    b += _d64_tube([(ox + 262, 84), (ox + 262, 214)], 30, 'f-b0')
+    b += T(ox + 262, 104, 'SVC', 'f-s')
+    b += _d64_tube([(ox + 52, 374), (ox + 52, 190), (ox + 70, 166), (ox + 140, 160), (ox + 246, 170)], 14, 'f-warn')
+    b += f'<path d="M{ox + 302} 84 Q{ox + 296} 230 {ox + 306} 374" class="f-nerve"/>'
+    b += f'<path d="M{ox + 150} 84 Q{ox + 140} 200 {ox + 146} 374" class="f-nerve"/>'
+    b += f'<path d="M{ox + 192} 92 L{ox + 244} 92 L{ox + 244} 150 L{ox + 192} 150 Z" class="f-ok"/>'
+    b += T(ox + 218, 118, '2R', 'f-n') + T(ox + 218, 138, '4R', 'f-n')
+    b += f'<circle cx="{ox + 126}" cy="232" r="13" class="f-ok"/>' + T(ox + 126, 237, '7', 'f-n')
+    b += f'<circle cx="{ox + 96}" cy="300" r="10" class="f-ok"/>' + T(ox + 96, 304, '8', 'f-s')
+    b += f'<circle cx="{ox + 180}" cy="334" r="10" class="f-ok"/>' + T(ox + 180, 338, '9', 'f-s')
+    b += f'<circle cx="{ox + 214}" cy="188" r="10" class="f-ok"/>' + T(ox + 214, 192, '10R', 'f-s')
+    b += T(ox + 318, 360, 'phrenic', 'f-s', 'end')
+    b += T(ox + 230, 280, ['intermediate', 'bronchus'], 'f-s', 'start')
+    b += T(ox + 100, 398 - 50, '', 'f-s')
+    # left
+    ox = 365
+    b += line(360, 56, 360, 380, 'f-grid')
+    b += T(ox + 14, 72, 'front', 'f-s', 'start') + T(ox + 330, 72, 'back', 'f-s', 'end')
+    b += _d64_tube([(ox + 70, 190), (ox + 110, 104), (ox + 190, 84), (ox + 262, 112), (ox + 270, 160), (ox + 270, 374)], 34, 'f-b0')
+    b += T(ox + 270, 300, 'aorta', 'f-s')
+    b += f'<rect x="{ox + 300}" y="150" width="20" height="224" rx="8" class="f-dash"/>'
+    b += _d64_tube([(ox + 120, 200), (ox + 180, 196), (ox + 210, 240)], 22, 'f-b1')
+    b += T(ox + 150, 228, 'left PA', 'f-s')
+    b += _d64_tube([(ox + 250, 210), (ox + 180, 270)], 20, 'f-b0')
+    b += line(ox + 146, 130, ox + 150, 188, 'f-l')
+    b += f'<path d="M{ox + 196} 50 Q{ox + 168} 120 {ox + 172} 160 Q{ox + 190} 240 {ox + 220} 374" class="f-nerve"/>'
+    b += f'<path d="M{ox + 170} 150 Q{ox + 150} 196 {ox + 136} 160 Q{ox + 130} 130 {ox + 140} 110" class="f-nerve"/>'
+    b += f'<path d="M{ox + 54} 84 Q{ox + 40} 230 {ox + 60} 374" class="f-nerve"/>'
+    b += f'<circle cx="{ox + 112}" cy="160" r="12" class="f-ok"/>' + T(ox + 112, 165, '5', 'f-n')
+    b += f'<circle cx="{ox + 82}" cy="124" r="12" class="f-ok"/>' + T(ox + 82, 129, '6', 'f-n')
+    b += f'<circle cx="{ox + 250}" cy="250" r="13" class="f-ok"/>' + T(ox + 250, 255, '7', 'f-n')
+    b += f'<circle cx="{ox + 292}" cy="320" r="10" class="f-ok"/>' + T(ox + 292, 324, '8', 'f-s')
+    b += f'<circle cx="{ox + 200}" cy="340" r="10" class="f-ok"/>' + T(ox + 200, 344, '9', 'f-s')
+    b += f'<circle cx="{ox + 160}" cy="282" r="11" class="f-ok"/>' + T(ox + 160, 286, '10L', 'f-s')
+    b += T(ox + 66, 366, 'phrenic', 'f-s', 'start')
+    b += T(ox + 204, 66, 'vagus', 'f-s', 'start')
+    b += T(ox + 92, 206, '', 'f-s')
+    b += T(ox + 20, 236, ['recurrent', 'nerve round', 'ligamentum'], 'f-s', 'start')
+    b += line(ox + 84, 236, ox + 138, 176, 'f-dash')
+    # how-to boxes
+    b += T(12, 396, 'Dashed column: oesophagus. Red: azygos. Yellow: phrenic (front), vagus (behind the hilum) and the left recurrent nerve.', 'f-s', 'start')
+    b += _d64_tbox(10, 406, 345, 118, 'Right', [
+        '2R/4R: open the pleura below the azygos,', 'lift it, hold the SVC aside; en bloc', '7: head down, roll forward; free the', 'oesophagus off the intermediate bronchus', '9 then 8: divide the ligament first'], 'b0')
+    b += _d64_tbox(365, 406, 345, 118, 'Left', [
+        '5: lateral to the ligamentum; no diathermy', 'near the recurrent nerve. 6: in front of the', 'arch; watch the phrenic. 7: endo-peanuts', 'hold aorta, oesophagus and lung away', '9 and 8 along the ligament'], 'b0')
+    b += box(10, 532, 700, 44, ['Standard: at least three mediastinal stations, always 7, with hilar and intrapulmonary nodes (ESTS 2006).',
+                                'Fewer stations, or no 7: an uncertain resection, R(un) (IASLC; Edwards 2020).'], 'ok', 'f-s')
+    return svg(586, b)
+
+
+def d64_airleak_close():
+    """Air-leak test, space, drain and closure at the end of a lobectomy."""
+    b = _d64_title('Finishing a lobectomy: leak test, space, drain, closure')
+    steps = [
+        ('Flood', ['Fill the chest with', 'saline over the stump', 'and the staple lines']),
+        ('Inflate', ['Ventilate to 20 to 25', 'cmH2O (Thoracic 9); 20', '(Demmy); 20 to 30', '(Thoracic day)']),
+        ('Look', ['Bubbles from the stump:', 're-close; staple lines:', 'suture, or sealant or', 'buttress in emphysema']),
+        ('Cover', ['High-risk stump: cover', 'with intercostal muscle,', 'pericardial fat or', 'pleura']),
+        ('Space', ['Upper lobe: free the', 'inferior ligament if the', 'apex is empty; pleural', 'tent; check the middle', 'lobe lies straight']),
+        ('Drain and close', ['One drain (Edinburgh:', '32 Fr apical); block', 'under vision. After', 'thoracotomy: pericostal', 'or intracostal, layers']),
+    ]
+    for i, (head, ls) in enumerate(steps):
+        r, c = divmod(i, 3)
+        x, y = 10 + c * 236, 36 + r * 138
+        b += _d64_panel(x, y, 228, 130)
+        b += _d64_num(x + 18, y + 18, i + 1)
+        b += T(x + 34, y + 23, head, 'f-h', 'start')
+        dx, dy = x + 40, y + 78
+        if i == 0:
+            b += f'<path d="M{dx - 26} {dy - 30} L{dx - 26} {dy + 30} L{dx + 26} {dy + 30} L{dx + 26} {dy - 30}" class="f-l"/>'
+            b += f'<rect x="{dx - 25}" y="{dy - 4}" width="50" height="33" class="f-b1"/>'
+        elif i == 1:
+            b += f'<ellipse cx="{dx}" cy="{dy}" rx="22" ry="30" class="f-b0"/>'
+            b += arrow(dx, dy - 50, dx, dy - 32)
+        elif i == 2:
+            b += _d64_tube([(dx, dy - 34), (dx, dy + 10)], 14, 'f-b0')
+            b += line(dx - 9, dy + 10, dx + 9, dy + 10, 'f-cut')
+            for k, (ux, uy) in enumerate([(4, 20), (-6, 30), (6, 40)]):
+                b += f'<circle cx="{dx + ux}" cy="{dy + uy}" r="{3 + k}" class="f-b1"/>'
+        elif i == 3:
+            b += _d64_tube([(dx, dy - 34), (dx, dy + 10)], 14, 'f-b0')
+            b += f'<path d="M{dx - 16} {dy - 6} Q{dx} {dy + 26} {dx + 16} {dy - 6}" class="f-ok"/>'
+        elif i == 4:
+            b += f'<path d="M{dx - 26} {dy - 34} Q{dx} {dy - 44} {dx + 26} {dy - 34} L{dx + 26} {dy + 30} L{dx - 26} {dy + 30} Z" class="f-dash"/>'
+            b += f'<ellipse cx="{dx}" cy="{dy + 6}" rx="20" ry="22" class="f-b0"/>'
+        else:
+            b += f'<path d="M{dx - 26} {dy - 34} L{dx - 26} {dy + 30} L{dx + 26} {dy + 30} L{dx + 26} {dy - 34}" class="f-l"/>'
+            b += _d64_tube([(dx + 30, dy + 24), (dx + 2, dy - 4), (dx - 4, dy - 30)], 6, 'f-b1')
+        b += T(x + 78, y + 50, ls, 'f-s', 'start')
+    return svg(320, b)
+
+
+# ---- figs_D65.py
+"""D65: "How to do it" drawings for k21 "The 8 index procedures", sections 6 (empyema), 7 (pneumothorax)
+and 8 (mediastinal lesion / thymectomy). Every label comes from the sources named in each docstring.
+All layouts are arrangement schematics, not to scale."""
+
+
+
+# ------------------------------------------------------------------ helpers
+
+def _d65_d65_wrap(text, n):
+    words, out, cur = text.split(), [], ''
+    for w_ in words:
+        if cur and len(cur) + 1 + len(w_) > n:
+            out.append(cur)
+            cur = w_
+        else:
+            cur = (cur + ' ' + w_).strip()
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _d65_d65_num(x, y, n, cls='b1', r=10):
+    return (f'<circle cx="{x}" cy="{y}" r="{r}" class="f-{cls}"/>'
+            f'<text x="{x}" y="{y + 4.5}" text-anchor="middle" class="f-t f-s f-n">{n}</text>')
+
+
+def _d65_d65_g(x, y, s):
+    return f'<g transform="translate({x},{y})">{s}</g>'
+
+
+def _d65_d65_p(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _d65_d65_strip(panels, y0, cols=4, pic_h=112, gap=10, x0=10, width=700):
+    """Numbered step panels. panels: (pic_svg or None, caption, cls). pic drawn in a 160 x pic_h local box."""
+    pw = (width - (cols - 1) * gap) / cols
+    nch = int((pw - 18) / 6.3)
+    b = ''
+    y = y0
+    for r in range(0, len(panels), cols):
+        row = panels[r:r + cols]
+        caps = [_d65_d65_wrap(c, nch) for _, c, _ in row]
+        ph = max((pic_h + 24 if p is not None else 44) + 16 * (len(cl) - 1) for (p, _, _), cl in zip(row, caps)) + 14
+        for i, ((pic, cap, cls), cl) in enumerate(zip(row, caps)):
+            x = x0 + i * (pw + gap)
+            b += f'<rect x="{x:.1f}" y="{y}" width="{pw:.1f}" height="{ph}" rx="9" class="f-{cls}"/>'
+            if pic is not None:
+                b += _d65_d65_g(round(x + (pw - 160) / 2, 1), y + 6, pic)
+                ty = y + pic_h + 24
+            else:
+                ty = y + 44
+            b += _d65_d65_num(x + 14, y + 15, r + i + 1)
+            for j, l in enumerate(cl):
+                b += T(x + 9, ty + 16 * j, l, 'f-s', 'start')
+        y += ph + gap
+    return b, y
+
+
+def _d65_d65_lines(x, y, items, n, head=None, step=16):
+    """Bulleted wrapped text block; returns (svg, y_end)."""
+    b = ''
+    if head:
+        b += T(x, y, head, 'f-h', 'start')
+        y += 19
+    for it in items:
+        ls = _d65_d65_wrap(it, n)
+        b += f'<circle cx="{x + 3}" cy="{y - 4}" r="2.2" class="f-b1"/>'
+        for j, l in enumerate(ls):
+            b += T(x + 11, y + step * j, l, 'f-s', 'start')
+        y += step * len(ls) + 4
+    return b, y
+
+
+def _d65_d65_card(x, y, w, head, items, cls='b0', n=None):
+    """Box with heading and bullet list sized to its contents; returns (svg, height)."""
+    n = n or int((w - 30) / 6.3)
+    inner, ye = _d65_d65_lines(x + 10, y + 20 + 19, items, n)
+    h = ye - y + 2
+    b = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" class="f-{cls}"/>'
+    b += T(x + 10, y + 20, head, 'f-h', 'start') + inner
+    return b, h
+
+
+# ---- lateral chest wall (patient on the side, head up, front on the left)
+
+def _d65_d65_rib_y(ox, oy, w, k, x):
+    """y of rib k at x on the lateral chest drawing (ribs rise towards the back)."""
+    yf = oy + 18 + k * 26
+    return yf - 28 * (x - (ox + 10)) / (w - 20)
+
+
+def _d65_d65_lat(ox, oy, w=300, h=300, nrib=10, labels=True, scap=True):
+    s = f'<rect x="{ox}" y="{oy}" width="{w}" height="{h}" rx="44" class="f-track"/>'
+    s += f'<rect x="{ox}" y="{oy}" width="{w}" height="{h}" rx="44" class="f-dash" style="stroke-dasharray:none"/>'
+    for k in range(2, nrib + 1):
+        y1 = _d65_d65_rib_y(ox, oy, w, k, ox + 10)
+        y2 = _d65_d65_rib_y(ox, oy, w, k, ox + w - 10)
+        if y1 < oy + h - 8:
+            s += f'<line x1="{ox + 10}" y1="{y1:.1f}" x2="{ox + w - 10}" y2="{y2:.1f}" class="f-grid"/>'
+    for frac, lab in ((0.36, 'A'), (0.5, 'M'), (0.64, 'P')):
+        x = ox + frac * w
+        s += f'<line x1="{x}" y1="{oy + 8}" x2="{x}" y2="{oy + h - 8}" class="f-dash"/>'
+        if labels:
+            s += T(x, oy + h + 15, lab, 'f-s f-n')
+    if scap:
+        sx = ox + 0.84 * w
+        ty = _d65_d65_rib_y(ox, oy, w, 7, sx)
+        s += (f'<path d="M{sx - 34} {oy + 10} L{sx + 30} {oy + 12} L{sx} {ty:.1f} Z" class="f-b1" '
+              f'style="opacity:.7"/>')
+    return s
+
+
+def _d65_d65_space(ox, oy, w, k, frac):
+    """Point in intercostal space k (between rib k and k+1) at a fraction of the width."""
+    x = ox + frac * w
+    return x, (_d65_d65_rib_y(ox, oy, w, k, x) + _d65_d65_rib_y(ox, oy, w, k + 1, x)) / 2
+
+
+def _d65_d65_port(x, y, lab, cls='warn', r=8):
+    return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" class="f-{cls}"/>'
+            f'<text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle" class="f-t f-s f-n">{lab}</text>')
+
+
+def _d65_d65_util(x1, y1, x2, y2):
+    return f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f}" class="f-cut" style="stroke-width:6;stroke-linecap:round"/>'
+
+
+# ---- mini pictures (local 160 x ~112 box)
+
+def _d65_d65_mini_lat(ports=(), util=None, tubes=()):
+    """Small lateral chest. ports: (k, frac, label); util: (k, frac1, frac2); tubes: list of path strings."""
+    ox, oy, w, h = 14, 4, 132, 100
+    s = f'<rect x="{ox}" y="{oy}" width="{w}" height="{h}" rx="22" class="f-track"/>'
+    s += f'<rect x="{ox}" y="{oy}" width="{w}" height="{h}" rx="22" class="f-dash" style="stroke-dasharray:none"/>'
+    for k in range(1, 9):
+        yf = oy + 2 + k * 11
+        if yf + 2 < oy + h:
+            s += f'<line x1="{ox + 6}" y1="{yf + 4}" x2="{ox + w - 6}" y2="{yf - 6}" class="f-grid"/>'
+
+    def sp(k, frac):
+        x = ox + frac * w
+        y = oy + 2 + (k + 0.5) * 11 + 4 - 10 * (x - ox - 6) / (w - 12)
+        return x, y
+    if util:
+        k, f1, f2 = util
+        x1, y1 = sp(k, f1)
+        x2, y2 = sp(k, f2)
+        s += _d65_d65_util(x1, y1, x2, y2) + T(x1 - 6, y1 + 4, 'W', 'f-s f-n', 'end')
+    for t in tubes:
+        s += _d65_d65_p(t, 'f-l', 'stroke-width:3.5')
+    for k, frac, lab in ports:
+        x, y = sp(k, frac)
+        s += _d65_d65_port(x, y, lab, r=7)
+    s += T(ox + 4, oy + h + 9, 'front', 'f-s', 'start') + T(ox + w - 4, oy + h + 9, 'back', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_mini_axial(lung_r=(26, 34), peel=True, loculi=False):
+    """Small axial hemithorax: mediastinum on the left, chest wall arc on the right."""
+    s = _d65_d65_p('M24 10 C110 2 154 36 152 60 C150 88 108 110 24 104 Z', 'f-b0')
+    if peel:
+        s += _d65_d65_p('M28 16 C106 10 144 38 144 60 C143 84 104 102 28 98', 'f-warn', 'fill:none;stroke-width:5')
+    s += f'<ellipse cx="{30 + lung_r[0]}" cy="57" rx="{lung_r[0]}" ry="{lung_r[1]}" class="f-b1"/>'
+    if peel:
+        s += (f'<ellipse cx="{30 + lung_r[0]}" cy="57" rx="{lung_r[0]}" ry="{lung_r[1]}" class="f-warn" '
+              f'style="fill:none;stroke-width:4"/>')
+    if loculi:
+        for d in ('M70 22 C84 40 80 70 96 92', 'M100 18 C112 40 106 60 128 76', 'M88 52 L140 46'):
+            s += _d65_d65_p(d, 'f-dash')
+    s += f'<rect x="10" y="20" width="16" height="74" rx="6" class="f-track"/>'
+    s += T(18, 112, 'mediastinum', 'f-s', 'start')
+    return s
+
+
+# ================================================================ 6. empyema
+
+def d65_empyema_access():
+    """k21 section 6. Landmarks and access for empyema surgery. Ports from Komanapalli and Sukumar, CTSNet 2011
+    (thoracoscopic decortication); open route and planes from Scarci and Raveglia, Shanghai Chest 2017."""
+    b = T(12, 22, 'Empyema: where to go in, and the layers you meet', 'f-h', 'start')
+    b += T(12, 40, 'Patient lateral as for posterolateral thoracotomy, lung isolated (double-lumen tube or blocker).', 'f-s', 'start')
+    ox, oy, w, h = 20, 66, 300, 300
+    b += _d65_d65_lat(ox, oy, w, h)
+    # ASIS line
+    ax = ox + 0.47 * w
+    b += f'<circle cx="{ax}" cy="{oy + h + 34}" r="6" class="f-b1"/>'
+    b += T(ax + 10, oy + h + 38, 'ASIS', 'f-s f-n', 'start')
+    b += f'<line x1="{ax}" y1="{oy + h + 26}" x2="{ax}" y2="{oy + 150}" class="f-dash" style="stroke-dasharray:2 3"/>'
+    # camera 6th/7th space on ASIS line
+    cx_, cy_ = _d65_d65_space(ox, oy, w, 7, 0.47)
+    b += _d65_d65_port(cx_, cy_ - 4, 'C')
+    # working port 5th space between mid and anterior axillary lines
+    x1, y1 = _d65_d65_space(ox, oy, w, 5, 0.38)
+    x2, y2 = _d65_d65_space(ox, oy, w, 5, 0.48)
+    b += _d65_d65_util(x1, y1, x2, y2) + _d65_d65_port(x1 - 12, y1 + 2, 'W')
+    # optional posterior port
+    px, py = _d65_d65_space(ox, oy, w, 6, 0.70)
+    b += _d65_d65_port(px, py, '3', 'b1')
+    # posterolateral thoracotomy through bed of 6th rib
+    xa, xb = ox + 0.30 * w, ox + 0.94 * w
+    pts = []
+    for i in range(9):
+        x = xa + (xb - xa) * i / 8
+        y = _d65_d65_rib_y(ox, oy, w, 6, x) + 2 - (18 * ((i / 8) ** 2) if i > 5 else 0)
+        pts.append(f'{x:.1f} {y:.1f}')
+    b += _d65_d65_p('M' + ' L'.join(pts), 'f-cut', 'stroke-dasharray:7 4;stroke-width:2.5')
+    # rib labels at the front
+    for k in (4, 6, 8):
+        yk = _d65_d65_rib_y(ox, oy, w, k, ox + 10)
+        b += T(ox - 4, yk + 4, str(k), 'f-s', 'end')
+    b += T(ox + 2, oy - 8, 'Front', 'f-s', 'start') + T(ox + w - 2, oy - 8, 'Back', 'f-s', 'end')
+    b += T(ox + 0.84 * w, oy + 30, 'scapula', 'f-s')
+    b += T(ox + 12, oy + h + 58, 'Axillary lines: A anterior, M mid, P posterior. Ribs numbered at the front.', 'f-s', 'start')
+    # legend
+    ly = oy + h + 82
+    leg = [('C', 'warn', 'Camera, 30 degree scope: 6th or 7th space, in line with or just in front of the ASIS'),
+           ('W', 'warn', 'Working incision: 5th space between mid and anterior axillary lines, room for 3 fingers'),
+           ('3', 'b1', 'Optional third port, posterior, to reach the anterior cavity (2 or 3 ports in all)')]
+    for i, (lab, cls, txt) in enumerate(leg):
+        b += _d65_d65_port(ox + 8, ly + i * 36 - 4, lab, cls)
+        for j, l in enumerate(_d65_d65_wrap(txt, 46)):
+            b += T(ox + 24, ly + i * 36 + j * 15, l, 'f-s', 'start')
+    b += _d65_d65_p(f'M{ox} {ly + 108} L{ox + 22} {ly + 108}', 'f-cut', 'stroke-dasharray:7 4;stroke-width:2.5')
+    b += T(ox + 30, ly + 112, 'Open: posterolateral thoracotomy into the bed of the', 'f-s', 'start')
+    b += T(ox + 30, ly + 127, '6th rib; remove a segment if the ribs are crowded', 'f-s', 'start')
+    # right panel: layers
+    rx = 372
+    b += T(rx, 74, 'Layers from outside in (section)', 'f-h', 'start')
+    bx, bw = rx, 150
+    layers = [(88, 40, 'f-b0', 'Chest wall: skin, muscle, ribs', 108),
+              (128, 4, 'f-l', 'Parietal pleura', 126),
+              (132, 22, 'f-warn', 'Parietal peel (cortex)', 146),
+              (154, 64, 'f-track', 'Cavity: pus, fibrin, loculi', 186),
+              (218, 24, 'f-warn', 'Visceral peel (cortex)', 228),
+              (242, 4, 'f-l', 'Visceral pleura', 248),
+              (246, 60, 'f-b1', 'Lung', 280)]
+    for y, hh, cls, lab, lyy in layers:
+        if cls == 'f-l':
+            b += f'<line x1="{bx}" y1="{y + 2}" x2="{bx + bw}" y2="{y + 2}" class="f-l" style="stroke-width:2.5"/>'
+        else:
+            b += f'<rect x="{bx}" y="{y}" width="{bw}" height="{hh}" class="{cls}"/>'
+        b += f'<line x1="{bx + bw + 4}" y1="{y + hh / 2 + 1}" x2="{bx + bw + 14}" y2="{lyy - 4}" class="f-grid"/>'
+        b += T(bx + bw + 18, lyy, lab, 'f-s', 'start')
+    for i in range(3):
+        b += f'<ellipse cx="{bx + 30 + i * 46}" cy="104" rx="16" ry="9" class="f-b1"/>'
+    for d in (f'M{bx + 20} 156 C{bx + 30} 180 {bx + 22} 200 {bx + 34} 216',
+              f'M{bx + 80} 156 C{bx + 70} 184 {bx + 90} 196 {bx + 82} 216',
+              f'M{bx + 120} 156 C{bx + 130} 176 {bx + 116} 200 {bx + 128} 216'):
+        b += _d65_d65_p(d, 'f-dash')
+    # plane arrows
+    b += f'<line x1="{bx - 10}" y1="244" x2="{bx + 60}" y2="244" class="f-l" marker-end="url(#ah)" style="stroke-width:2.2"/>'
+    b += f'<line x1="{bx - 10}" y1="128" x2="{bx + 60}" y2="128" class="f-l" marker-end="url(#ah)" style="stroke-width:2.2"/>'
+    b += _d65_d65_num(bx - 22, 244, 1, 'ok') + _d65_d65_num(bx - 22, 128, 2, 'b1')
+    b += box(rx - 36, 324, 384, 92, [], 'ok')
+    b += _d65_d65_num(rx - 20, 344, 1, 'ok')
+    b += T(rx - 4, 348, ['Decortication plane: between visceral peel and lung.',
+                         'Lung inflated, incise the cortex with a No. 11 blade', 'until lung shows, then define the plane sharply;',
+                         'start at the upper, least affected lung'], 'f-s', 'start')
+    b += box(rx - 36, 426, 384, 74, [], 'b1')
+    b += _d65_d65_num(rx - 20, 446, 2, 'b1')
+    b += T(rx - 4, 450, ['Extrapleural plane: only 2 to 3 cm above and below',
+                         'the incision, to seat the spreader when the cortex', 'is very thick'], 'f-s', 'start')
+    b += T(rx - 36, 520, ['Parietal side: remove the parietal pleura partially,', 'so the chest wall can move.'], 'f-s', 'start')
+    return svg(ly + 140, b)
+
+
+def _d65_d65_e1():
+    return _d65_d65_mini_lat(ports=((7, 0.47, 'C'), (6, 0.72, '3')), util=(5, 0.36, 0.5))
+
+
+def _d65_d65_e2():
+    s = _d65_d65_mini_axial(lung_r=(22, 30), peel=False, loculi=True)
+    s += _d65_d65_p('M160 30 L112 48', 'f-l', 'stroke-width:4')
+    s += '<ellipse cx="112" cy="70" rx="12" ry="7" class="f-b0" transform="rotate(-25 112 70)"/>'
+    s += _d65_d65_p('M160 84 L118 72', 'f-l', 'stroke-width:9;stroke-linecap:round;opacity:.35')
+    s += T(150, 22, 'sucker', 'f-s', 'end') + T(158, 100, 'finger', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_e3():
+    s = _d65_d65_p('M20 8 C80 0 140 10 146 30 L146 100 L20 100 Z', 'f-b0')
+    s += _d65_d65_p('M24 104 C60 90 110 90 146 104', 'f-l')
+    s += '<ellipse cx="62" cy="56" rx="28" ry="38" class="f-b1"/>'
+    for (x, y) in ((110, 30), (120, 52), (106, 74), (126, 84)):
+        s += f'<ellipse cx="{x}" cy="{y}" rx="9" ry="5" class="f-warn"/>'
+    s += f'<line x1="132" y1="14" x2="132" y2="96" class="f-l" marker-end="url(#ah)"/>'
+    s += '<circle cx="104" cy="30" r="7" class="f-l"/>' + _d65_d65_p('M110 26 L156 6', 'f-l', 'stroke-width:2')
+    s += T(62, 60, 'lung', 'f-s') + T(150, 108, 'diaphragm', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_e4():
+    s = f'<rect x="10" y="70" width="140" height="36" class="f-b1"/>'
+    s += f'<rect x="10" y="50" width="140" height="20" class="f-warn"/>'
+    s += _d65_d65_p('M84 50 L84 72', 'f-cut', 'stroke-width:3')
+    s += '<polygon points="76,46 92,46 84,66" class="f-b0"/>' + _d65_d65_p('M84 46 L104 8', 'f-l', 'stroke-width:3')
+    s += T(28, 64, 'peel', 'f-s', 'start') + T(30, 94, 'lung, inflated', 'f-s', 'start')
+    s += T(110, 20, 'No. 11', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_e5():
+    s = f'<rect x="10" y="66" width="140" height="40" class="f-b1"/>'
+    s += f'<rect x="10" y="56" width="58" height="10" class="f-warn"/>'
+    s += _d65_d65_p('M68 60 C92 54 104 36 126 26', 'f-warn', 'fill:none;stroke-width:9')
+    s += '<circle cx="130" cy="24" r="6" class="f-l"/>' + _d65_d65_p('M135 20 L156 8', 'f-l', 'stroke-width:2')
+    s += _d65_d65_p('M30 46 L60 46', 'f-l')
+    s += f'<line x1="60" y1="46" x2="88" y2="46" class="f-l" marker-end="url(#ah)"/>'
+    s += _d65_d65_p('M108 66 L108 106', 'f-dash')
+    s += T(20, 40, 'swipe along', 'f-s', 'start') + T(112, 98, 'fissure', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_e6():
+    s = _d65_d65_p('M20 6 L20 104 L150 104 L150 6', 'f-l')
+    s += _d65_d65_p('M20 78 C60 54 110 54 150 98', 'f-l', 'stroke-width:2.5')
+    s += _d65_d65_p('M30 70 C40 30 70 12 96 12 C130 14 140 50 136 86 C112 60 66 56 30 70 Z', 'f-b1')
+    s += f'<line x1="134" y1="64" x2="142" y2="90" class="f-l" marker-end="url(#ah)"/>'
+    s += T(26, 100, 'diaphragm', 'f-s', 'start') + T(78, 40, 'lower lobe', 'f-s')
+    s += T(146, 22, 'sulcus', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_e7():
+    s = _d65_d65_mini_axial(lung_r=(56, 44), peel=False)
+    s += '<ellipse cx="54" cy="57" rx="24" ry="30" class="f-dash"/>'
+    for (x1, y1, x2, y2) in ((84, 40, 104, 28), (90, 60, 114, 60), (84, 78, 104, 90)):
+        s += f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="f-l" marker-end="url(#ah)"/>'
+    return s
+
+
+def _d65_d65_e8():
+    tubes = ('M50 104 L50 60 C50 40 60 26 70 20', 'M118 104 L118 56 C118 40 110 28 104 22',
+             'M84 112 L84 92 L136 92')
+    return _d65_d65_mini_lat(tubes=tubes)
+
+
+def d65_decort_steps():
+    """k21 section 6. Steps of thoracoscopic decortication (Komanapalli and Sukumar, CTSNet 2011) with the
+    peeling technique of open decortication (Scarci and Raveglia, Shanghai Chest 2017)."""
+    b = T(12, 22, 'Decortication, step by step (VATS; the same moves open)', 'f-h', 'start')
+    panels = [
+        (_d65_d65_e1(), 'Ports: camera 6th or 7th space in line with the ASIS; working 5th space; optional posterior port', 'b0'),
+        (_d65_d65_e2(), 'Make space blind, guided by the CT: suck out fluid, break simple loculi with a finger', 'b0'),
+        (_d65_d65_e3(), 'Ring forceps and sucker clear fibrin and clot over the lateral cavity, apex to diaphragm', 'b0'),
+        (_d65_d65_e4(), 'Lung inflated: cut the cortex with a No. 11 blade until lung shows; start at the upper lobe', 'b1'),
+        (_d65_d65_e5(), 'Peel with curette, peanut and ring forceps; swipe along the lung, do not push it down; free each fissure', 'b1'),
+        (_d65_d65_e6(), 'Free the lower lobe off the diaphragm so it fills the sulcus; then posterior and anterior spaces (roll the patient)', 'b1'),
+        (_d65_d65_e7(), 'Ventilate on and off to judge progress. Poor progress or lung will not expand: convert to open', 'warn'),
+        (_d65_d65_e8(), 'Irrigate, stop bleeding on both surfaces; drains anterior and posterior (right-angle over the diaphragm); suction', 'ok'),
+    ]
+    s, y = _d65_d65_strip(panels, 38, cols=4, pic_h=116)
+    b += s
+    b += T(12, y + 8, ['Drains out when under 200 ml per 24 h (CTSNet 2011). Left side: protect the phrenic nerve',
+                       'when freeing the lung from the mediastinum.'], 'f-s', 'start')
+    return svg(y + 36, b)
+
+
+def d65_decort_plane():
+    """k21 section 6. Danger sites and errors in decortication: Scarci and Raveglia, Shanghai Chest 2017;
+    conversion and oesophageal perforation from Komanapalli and Sukumar, CTSNet 2011."""
+    b = T(12, 22, 'Decortication: wrong planes and what goes wrong', 'f-h', 'start')
+    b += T(12, 40, "Left hemithorax, front view (coronal), patient's left on the right. Arrangement schematic.", 'f-s', 'start')
+    # coronal left hemithorax
+    b += _d65_d65_p('M120 70 C150 52 250 50 290 120 C312 170 316 300 300 372 L120 372 Z', 'f-b0')
+    # parietal peel along the wall
+    b += _d65_d65_p('M128 80 C160 64 244 64 280 124 C300 170 304 296 292 360', 'f-warn', 'fill:none;stroke-width:7')
+    # trapped lung with visceral peel
+    b += _d65_d65_p('M140 110 C170 92 230 96 248 150 C262 200 262 290 240 330 C200 344 160 340 140 320 Z', 'f-b1')
+    b += _d65_d65_p('M140 110 C170 92 230 96 248 150 C262 200 262 290 240 330 C200 344 160 340 140 320 Z', 'f-warn', 'fill:none;stroke-width:5')
+    b += T(196, 230, 'Trapped', 'f-s') + T(196, 246, 'lung', 'f-s')
+    # mediastinum and spine
+    b += f'<rect x="64" y="70" width="56" height="302" rx="10" class="f-track"/>'
+    b += f'<rect x="76" y="70" width="22" height="302" rx="6" class="f-b0"/>'
+    b += T(87, 386, 'spine', 'f-s')
+    b += f'<line x1="108" y1="96" x2="108" y2="360" class="f-l" style="stroke-width:7;opacity:.45"/>'
+    b += _d65_d65_p('M114 92 C116 180 112 280 116 360', 'f-vessel', 'stroke-width:6')
+    # diaphragm
+    b += _d65_d65_p('M120 372 C180 352 260 352 306 380', 'f-l', 'stroke-width:2.5')
+    b += T(240, 398, 'abdomen', 'f-s')
+    # apex vessels
+    b += _d65_d65_p('M110 58 C170 44 230 46 290 64', 'f-vessel', 'stroke-width:9')
+    b += T(104, 56, 'subclavian vessels', 'f-s', 'end')
+    # danger numbers
+    b += _d65_d65_num(150, 60, 1, 'warn') + _d65_d65_num(132, 196, 2, 'warn') + _d65_d65_num(132, 300, 3, 'warn')
+    b += _d65_d65_num(286, 372, 4, 'warn') + _d65_d65_num(272, 230, 5, 'ok')
+    b += T(20, 150, ['oesophagus', '(NG tube)'], 'f-s', 'start') + _d65_d65_p('M60 154 L104 160', 'f-grid')
+    b += T(20, 250, ['hemiazygos,', 'perispinal', 'vessels'], 'f-s', 'start') + _d65_d65_p('M62 262 L110 270', 'f-grid')
+    b += T(20, 414, ['Red bands: peel on the wall (parietal)', 'and on the lung (visceral).'], 'f-s', 'start')
+    # right column cards
+    x, wc = 360, 350
+    cards = [
+        ('1 Apex', ['Stay inside the pleura at the top: the subclavian vessels lie above it'], 'warn'),
+        ('2 Mediastinal side', ['Mistaking parietal pleura for cortex leads into the oesophagus; a large NG tube guides the finger'], 'warn'),
+        ('3 Beside the spine', ['Same error tears perispinal vessels or the hemiazygos. Do not repair it directly: sponge-stick tamponade, then control above and below'], 'warn'),
+        ('4 Diaphragm', ['In thin patients it may be thinner than the cortex: follow the inflated lung contour so you do not enter the abdomen'], 'warn'),
+        ('5 Lung surface', ['Ripping with fingers causes bleeding and lung damage. Fragile lung: criss-cross No. 11 incisions instead. Troublesome leak with lost capnography: do not close, keep working on it'], 'ok'),
+    ]
+    y = 54
+    for head, items, cls in cards:
+        s, h = _d65_d65_card(x, y, wc, head, items, cls)
+        b += s
+        y += h + 8
+    s, h = _d65_d65_card(x, y, wc, 'At VATS (CTSNet 2011)', ['Unsure of progress, bleeding, size of air leak or re-expansion: convert to open',
+                                                          'Empyema after oesophageal perforation: not thoracoscopic'], 'b1')
+    b += s
+    y += h
+    return svg(max(y, 420) + 12, b)
+
+
+def d65_open_window():
+    """k21 section 6. Open drainage when the patient cannot have decortication. Modified (Symbas) Eloesser flap
+    from Vishnu et al., J Chest Surg 2021; Clagett stages from Radiopaedia (Clagett thoracotomy, rev. 2022);
+    window reconstruction from Kleeven et al., J Thorac Dis 2023. Arrangement schematic."""
+    b = T(12, 22, 'Open drainage: modified Eloesser flap and Clagett window', 'f-h', 'start')
+    # panel A: inverted U flap on lower lateral chest
+    b += T(12, 46, 'A  Modified Eloesser (Symbas): skin', 'f-h', 'start')
+    ox, oy, w, h = 20, 60, 220, 220
+    b += f'<rect x="{ox}" y="{oy}" width="{w}" height="{h}" rx="30" class="f-track"/>'
+    for k in range(6):
+        yk = oy + 30 + k * 32
+        b += f'<line x1="{ox + 8}" y1="{yk + 12}" x2="{ox + w - 8}" y2="{yk - 10}" class="f-grid"/>'
+    b += _d65_d65_p(f'M{ox + 10} {oy + 196} C{ox + 80} {oy + 186} {ox + 150} {oy + 186} {ox + w - 10} {oy + 194}', 'f-l', 'stroke-width:2')
+    b += T(ox + 12, oy + 212, 'diaphragm level', 'f-s', 'start')
+    b += f'<ellipse cx="{ox + 110}" cy="{oy + 124}" rx="74" ry="62" class="f-dash"/>'
+    b += T(ox + 110, oy + 54, 'cavity under the skin', 'f-s')
+    fx, fy = ox + 82, oy + 112
+    b += _d65_d65_p(f'M{fx} {fy + 72} L{fx} {fy + 20} C{fx} {fy - 4} {fx + 56} {fy - 4} {fx + 56} {fy + 20} L{fx + 56} {fy + 72}', 'f-cut', 'stroke-width:3')
+    b += _d65_d65_p(f'M{fx} {fy + 72} L{fx + 56} {fy + 72}', 'f-dash')
+    b += T(fx + 28, fy + 40, 'flap', 'f-s f-n')
+    b += T(ox, oy + h + 18, 'Inverted U cut; dashed line: its base', 'f-s', 'start')
+    # panel B: section showing the flap turned in
+    b += T(262, 46, 'B  Flap turned in (section)', 'f-h', 'start')
+    sx, sy = 262, 60
+    b += f'<rect x="{sx}" y="{sy}" width="200" height="220" rx="12" class="f-b0"/>'
+    b += f'<rect x="{sx}" y="{sy}" width="30" height="220" class="f-track"/>'
+    b += _d65_d65_p(f'M{sx} {sy} L{sx} {sy + 220}', 'f-l', 'stroke-width:2')
+    b += T(sx + 15, sy + 16, 'wall', 'f-s')
+    b += f'<ellipse cx="{sx + 15}" cy="{sy + 70}" rx="11" ry="15" class="f-b1"/>'
+    b += f'<ellipse cx="{sx + 15}" cy="{sy + 150}" rx="11" ry="15" class="f-dash"/>'
+    b += _d65_d65_p(f'M{sx + 30} {sy + 40} C{sx + 120} {sy + 36} {sx + 186} {sy + 90} {sx + 186} {sy + 180}', 'f-dash')
+    b += _d65_d65_p(f'M{sx + 30} {sy + 190} C{sx + 90} {sy + 182} {sx + 150} {sy + 180} {sx + 196} {sy + 188}', 'f-l', 'stroke-width:2.5')
+    b += T(sx + 150, sy + 206, 'diaphragm', 'f-s')
+    b += T(sx + 110, sy + 90, 'cavity', 'f-s')
+    b += _d65_d65_p(f'M{sx} {sy + 118} C{sx + 14} {sy + 126} {sx + 18} {sy + 146} {sx + 26} {sy + 166} C{sx + 40} {sy + 182} {sx + 80} {sy + 184} {sx + 124} {sy + 182}', 'f-cut', 'stroke-width:5')
+    b += T(sx + 36, sy + 146, 'skin flap', 'f-s', 'start')
+    b += f'<line x1="{sx + 144}" y1="{sy + 124}" x2="{sx + 126}" y2="{sy + 174}" class="f-l" marker-end="url(#ah)"/>'
+    b += T(sx + 136, sy + 116, 'tacked to the floor', 'f-s')
+    b += T(sx, sy + 238, 'Dashed oval: rib segment resected', 'f-s', 'start')
+    # panel C: Clagett
+    b += T(486, 46, 'C  Clagett (three stages)', 'f-h', 'start')
+    cy = 60
+    items = [('1', 'Resect a posterolateral lower rib; open window in the lateral chest', 'b1'),
+             ('2', 'Continuous drainage and irrigation with antibiotic solution', 'b1'),
+             ('3', 'Cavity lined with healthy granulation, patient recovered: fill with antibiotic solution and close', 'ok')]
+    for n, txt, cls in items:
+        ls = _d65_d65_wrap(txt, 28)
+        hh = 18 + 16 * len(ls)
+        b += f'<rect x="486" y="{cy}" width="224" height="{hh}" rx="9" class="f-{cls}"/>'
+        b += _d65_d65_num(500, cy + 16, n, cls)
+        for j, l in enumerate(ls):
+            b += T(516, cy + 20 + 16 * j, l, 'f-s', 'start')
+        cy += hh + 8
+    b += f'<rect x="486" y="{cy}" width="224" height="66" rx="9" class="f-warn"/>'
+    b += T(496, cy + 20, ['Not possible with a', 'bronchopleural fistula; or let', 'it heal by secondary intention'], 'f-s', 'start')
+    # bottom notes
+    y = max(cy + 72, 312)
+    s1, h1 = _d65_d65_card(10, y, 345, 'Eloesser flap (Vishnu 2021)', [
+        'Original: U flap based above, with rib resection. Symbas: inverted U at the base of the thorax',
+        'Window in the most dependent part, near the diaphragm: gravity drains it sitting up',
+        'Debride, culture, wash out; paraffin gauze; most needed 2 to 3 rounds of dressing with low suction and irrigation',
+        '28 windows closed on their own at a mean of 7 months'], 'b0')
+    s2, h2 = _d65_d65_card(365, y, 345, 'Closing a window (Kleeven 2023; notes)', [
+        'Reconstruct defects over 5 cm or spanning more than 4 ribs: latissimus dorsi or serratus anterior most used',
+        'Immediate open window resolved in 3 against 38 months when delayed (Massera, via Zahid 2011)',
+        'Avoid an open window after left upper lobectomy: broncho-arterial fistula (Mazzella)'], 'b0')
+    b += s1 + s2
+    return svg(y + max(h1, h2) + 10, b)
+
+
+# ================================================================ 7. pneumothorax
+
+def d65_ptx_landmarks():
+    """k21 section 7. Ports from Komanapalli and Sukumar, CTSNet 2022; pleurectomy limits from van Brakel and
+    Barendregt, ICVTS 2013 (apex to 5th rib, 2 cm from the sympathetic chain, lateral to the internal mammary);
+    bleb sites from Dzeljilji et al., J Thorac Dis 2019; apical blood supply from Beauchamp and Ouellette."""
+    b = T(12, 22, 'Pneumothorax surgery: ports, and the inside of the upper chest wall', 'f-h', 'start')
+    ox, oy, w, h = 20, 60, 250, 260
+    b += _d65_d65_lat(ox, oy, w, h, nrib=9)
+    ax = ox + 0.5 * w
+    b += f'<circle cx="{ax}" cy="{oy + h + 34}" r="6" class="f-b1"/>' + T(ax + 10, oy + h + 38, 'ASIS', 'f-s f-n', 'start')
+    b += f'<line x1="{ax}" y1="{oy + h + 26}" x2="{ax}" y2="{oy + 170}" class="f-dash" style="stroke-dasharray:2 3"/>'
+    cx_, cy_ = _d65_d65_space(ox, oy, w, 7, 0.5)
+    b += _d65_d65_port(cx_, cy_ - 2, 'C')
+    x1, y1 = _d65_d65_space(ox, oy, w, 4, 0.40)
+    x2, y2 = _d65_d65_space(ox, oy, w, 4, 0.49)
+    b += _d65_d65_util(x1, y1, x2, y2) + _d65_d65_port(x1 - 12, y1 + 2, 'W')
+    for k in (4, 6, 8):
+        yk = _d65_d65_rib_y(ox, oy, w, k, ox + 10)
+        b += T(ox - 4, yk + 4, str(k), 'f-s', 'end')
+    b += T(ox + 2, oy - 8, 'Front', 'f-s', 'start') + T(ox + w - 2, oy - 8, 'Back', 'f-s', 'end')
+    ly = oy + h + 62
+    b += _d65_d65_port(ox + 8, ly - 4, 'C')
+    b += T(ox + 24, ly, ['Camera: 7th space, mid-axillary line,', 'in front of the ASIS'], 'f-s', 'start')
+    b += _d65_d65_port(ox + 8, ly + 38, 'W')
+    b += T(ox + 24, ly + 42, ['Working: 4th or 5th space, between', 'mid and anterior axillary lines'], 'f-s', 'start')
+    b += T(ox, ly + 84, ['Straight lateral, one-lung ventilation; supine', 'if both sides are done at once.'], 'f-s', 'start')
+    # right: unrolled inner chest wall, upper half
+    rx, ry, rw = 318, 88, 392
+    b += T(rx, 44, 'Inner chest wall, unrolled (arrangement schematic)', 'f-h', 'start')
+    # apex dome
+    b += _d65_d65_p(f'M{rx + 20} {ry + 70} C{rx + 60} {ry + 10} {rx + rw - 60} {ry + 10} {rx + rw - 20} {ry + 70}', 'f-l')
+    b += _d65_d65_p(f'M{rx + 36} {ry + 18} C{rx + 120} {ry - 12} {rx + rw - 120} {ry - 12} {rx + rw - 36} {ry + 18}', 'f-vessel', 'stroke-width:9')
+    b += T(rx + rw / 2, ry - 18, 'subclavian vessels above the apex', 'f-s')
+    top, bot = ry + 70, ry + 330
+    b += f'<rect x="{rx + 20}" y="{top}" width="{rw - 40}" height="{bot - top}" class="f-b0"/>'
+    for k in range(1, 9):
+        yk = top + (k - 1) * 30 + 14
+        b += f'<line x1="{rx + 20}" y1="{yk}" x2="{rx + rw - 20}" y2="{yk}" class="f-grid"/>'
+        b += T(rx + 14, yk + 4, str(k), 'f-s', 'end')
+    # pleurectomy zone: apex to 5th rib, posterior border 2 cm from chain, anterior border lateral to IMA
+    ima_x, ch_x = rx + 52, rx + rw - 52
+    z1, z2 = ima_x + 34, ch_x - 30
+    y5 = top + 4 * 30 + 14
+    b += _d65_d65_p(f'M{z1} {y5} L{z1} {top + 4} C{z1 + 40} {ry + 34} {z2 - 40} {ry + 34} {z2} {top + 4} L{z2} {y5} Z', 'f-ok', 'opacity:.9')
+    b += T((z1 + z2) / 2, top + 54, 'Apical pleurectomy:', 'f-h') + T((z1 + z2) / 2, top + 72, 'apex down to the 5th rib', 'f-s')
+    b += T((z1 + z2) / 2, top + 88, '(lateral pleura all removed)', 'f-s')
+    # IMA and sympathetic chain
+    b += f'<line x1="{ima_x}" y1="{top}" x2="{ima_x}" y2="{bot}" class="f-vessel" style="stroke-width:6"/>'
+    b += f'<line x1="{ch_x}" y1="{top}" x2="{ch_x}" y2="{bot}" class="f-nerve"/>'
+    for k in range(2, 9):
+        yk = top + (k - 1) * 30 + 14
+        b += f'<circle cx="{ch_x}" cy="{yk}" r="4" class="f-warn"/>'
+    b += T(ima_x - 4, bot + 16, 'internal mammary', 'f-s', 'start')
+    b += T(ch_x + 4, bot + 16, 'sympathetic chain', 'f-s', 'end')
+    b += T(rx + 24, bot + 34, 'front (sternum)', 'f-s', 'start') + T(rx + rw - 24, bot + 34, 'back (spine)', 'f-s', 'end')
+    # border arrows
+    b += f'<line x1="{z2}" y1="{y5 + 30}" x2="{ch_x}" y2="{y5 + 30}" class="f-l"/>'
+    b += T((z2 + ch_x) / 2, y5 + 48, '2 cm', 'f-s f-n')
+    b += f'<line x1="{ima_x}" y1="{y5 + 30}" x2="{z1}" y2="{y5 + 30}" class="f-l"/>'
+    b += T(z1 + 4, y5 + 48, 'a few cm', 'f-s f-n', 'start')
+    b += T((z1 + z2) / 2, bot - 40, ['Rami and ganglia T2 to T4 here;', 'nerve of Kuntz in 40 to 80%'], 'f-s')
+    b += _d65_d65_num(ch_x + 18, top + 44, '!', 'warn', 8)
+    ny = bot + 58
+    s, hh = _d65_d65_card(rx, ny, rw, 'Blebs: where to look', [
+        'Apex of the upper lobe (70% in one series) and the posterior lower lobe (22%); always check the superior segment of the lower lobe',
+        'Apical pleura is fed by subclavian branches: apical pleurectomy can bleed'], 'b1')
+    b += s
+    return svg(max(ny + hh, ly + 120) + 10, b)
+
+
+def _d65_d65_q2():
+    s = _d65_d65_p('M20 104 L20 50 C20 14 60 4 84 4 C116 4 146 24 146 60 L146 104 Z', 'f-b1')
+    for (x, y, r) in ((70, 10, 6), (84, 8, 5), (98, 12, 4)):
+        s += f'<circle cx="{x}" cy="{y}" r="{r}" class="f-warn"/>'
+    s += '<circle cx="84" cy="22" r="8" class="f-l"/>' + _d65_d65_p('M90 28 L150 70', 'f-l', 'stroke-width:2')
+    s += _d65_d65_p('M20 74 C60 66 110 70 146 80', 'f-dash')
+    s += f'<circle cx="120" cy="88" r="4" class="f-warn"/>'
+    s += T(30, 98, 'lower lobe', 'f-s', 'start') + T(40, 40, 'apex', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_q3():
+    s = _d65_d65_p('M20 104 L20 50 C20 14 60 4 84 4 C116 4 146 24 146 60 L146 104 Z', 'f-b1')
+    s += f'<circle cx="84" cy="10" r="6" class="f-warn"/>'
+    s += '<circle cx="84" cy="20" r="8" class="f-l"/>' + _d65_d65_p('M84 12 L84 0', 'f-l', 'stroke-width:2')
+    s += _d65_d65_p('M36 40 L134 40', 'f-l', 'stroke-width:7;opacity:.5')
+    s += _d65_d65_p('M36 34 L134 34', 'f-cut', 'stroke-dasharray:4 3')
+    s += T(84, 62, 'stapler below the clamp', 'f-s') + T(84, 78, 'with a margin of', 'f-s') + T(84, 94, 'normal lung', 'f-s')
+    return s
+
+
+def _d65_d65_q4():
+    s = f'<rect x="10" y="8" width="140" height="96" class="f-b0"/>'
+    for k in range(5):
+        s += f'<line x1="10" y1="{20 + k * 20}" x2="150" y2="{20 + k * 20}" class="f-grid"/>'
+    s += _d65_d65_p('M128 70 L128 104', 'f-cut', 'stroke-width:2.5')
+    s += _d65_d65_p('M30 70 L128 70', 'f-cut', 'stroke-width:2.5')
+    s += _d65_d65_p('M30 70 C40 40 90 30 128 70 Z', 'f-ok')
+    s += _d65_d65_p('M60 52 C70 40 84 28 104 20', 'f-l', 'stroke-width:3')
+    s += '<ellipse cx="104" cy="18" rx="10" ry="6" class="f-b1"/>'
+    s += T(16, 96, 'raw wall', 'f-s', 'start') + T(122, 100, 'spine', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_q5():
+    s = f'<rect x="10" y="50" width="140" height="54" class="f-b0"/>'
+    s += _d65_d65_p('M10 50 L22 44 L34 50 L46 44 L58 50 L70 44 L82 50 L94 44 L106 50 L118 44 L130 50 L142 44 L150 48', 'f-cut')
+    for x in range(18, 150, 14):
+        s += f'<circle cx="{x}" cy="{58 + (x % 3) * 4}" r="2" class="f-warn"/>'
+    s += f'<rect x="70" y="26" width="40" height="14" rx="3" class="f-warn"/>'
+    s += _d65_d65_p('M110 32 L156 10', 'f-l', 'stroke-width:2')
+    s += T(20, 96, 'punctate bleeding', 'f-s', 'start') + T(20, 24, 'scratch pad', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_q6():
+    tubes = ('M56 104 L56 60 C56 40 64 26 74 20', 'M116 104 L116 56 C116 40 108 28 102 22')
+    return _d65_d65_mini_lat(tubes=tubes)
+
+
+def d65_ptx_steps():
+    """k21 section 7. VATS blebectomy and subtotal parietal pleurectomy, from Komanapalli and Sukumar,
+    Thoracoscopic management of spontaneous pneumothorax, CTSNet 2022."""
+    b = T(12, 22, 'VATS bleb resection and pleurectomy, step by step', 'f-h', 'start')
+    panels = [
+        (_d65_d65_mini_lat(ports=((7, 0.5, 'C'),), util=(4, 0.36, 0.5)), 'Lateral, one-lung ventilation. Camera 7th space mid-axillary; working incision 4th or 5th space', 'b0'),
+        (_d65_d65_q2(), 'Ring clamp brings the apex into view. Find the blebs; inspect the superior segment of the lower lobe and the rest', 'b0'),
+        (_d65_d65_q3(), 'Fire the stapler (blue or green load) just below the clamp, taking normal lung; no buttress needed', 'b1'),
+        (_d65_d65_q4(), 'Cut the pleura posteriorly beside the spine in line with the working incision; peanut into the extrapleural plane; sponge stick strips it to the apex', 'b1'),
+        (_d65_d65_q5(), 'Cut it at the mediastinal reflection. Abrade mediastinal and diaphragmatic pleura with a scratch pad until it bleeds in points', 'b1'),
+        (_d65_d65_q6(), 'Check apex to diaphragm and cauterise bleeders; irrigate; two 28F drains, anterior and posterior; suction day 1, then water seal', 'ok'),
+    ]
+    s, y = _d65_d65_strip(panels, 38, cols=3, pic_h=112)
+    b += s
+    b += T(12, y + 8, ['Air leak beyond 3 days: leave one drain, home with a flutter valve (CTSNet 2022).',
+                       'Do not add talc to a pleurectomy or abrasion.'], 'f-s', 'start')
+    return svg(y + 36, b)
+
+
+def d65_ptx_symphysis():
+    """k21 section 7. Three ways to get pleural symphysis and what goes wrong. Technique: CTSNet 2022 and
+    Beauchamp and Ouellette (talc dose); comparisons from Sepehripour 2012 BET (in the notes); complications
+    from CTSNet 2022, van Brakel 2013 and Dzeljilji 2019."""
+    b = T(12, 22, 'Making the surfaces stick: pleurectomy, abrasion or talc', 'f-h', 'start')
+    cols = [
+        ('Pleurectomy', 'Parietal pleura stripped in the extrapleural plane; raw chest wall meets lung', 'p'),
+        ('Abrasion', 'Pleura left in place and scratched until it bleeds in points', 'a'),
+        ('Talc poudrage', 'Talc blown onto the pleura at VATS; at most 5 g in the chest', 't'),
+    ]
+    for i, (head, txt, kind) in enumerate(cols):
+        x = 10 + i * 236
+        b += f'<rect x="{x}" y="36" width="224" height="232" rx="10" class="f-b0"/>'
+        b += T(x + 112, 58, head, 'f-h')
+        # section: wall (top), pleura, space, lung (bottom)
+        b += f'<rect x="{x + 16}" y="72" width="192" height="34" class="f-track"/>'
+        b += T(x + 112, 94, 'chest wall', 'f-s')
+        if kind == 'p':
+            b += _d65_d65_p(f'M{x + 16} 108 L{x + 80} 108', 'f-l', 'stroke-width:3')
+            b += _d65_d65_p(f'M{x + 80} 108 C{x + 110} 116 {x + 140} 132 {x + 170} 128', 'f-l', 'stroke-width:3')
+            b += T(x + 176, 146, 'stripped', 'f-s', 'end')
+        elif kind == 'a':
+            b += _d65_d65_p(f'M{x + 16} 108 L{x + 28} 114 L{x + 40} 108 L{x + 52} 114 L{x + 64} 108 L{x + 76} 114 L{x + 88} 108 L{x + 100} 114 L{x + 112} 108 L{x + 124} 114 L{x + 136} 108 L{x + 148} 114 L{x + 160} 108 L{x + 172} 114 L{x + 184} 108 L{x + 196} 114 L{x + 208} 108', 'f-cut')
+            for xx in range(x + 22, x + 208, 16):
+                b += f'<circle cx="{xx}" cy="104" r="2" class="f-warn"/>'
+        else:
+            b += _d65_d65_p(f'M{x + 16} 108 L{x + 208} 108', 'f-l', 'stroke-width:3')
+            for j in range(18):
+                b += f'<circle cx="{x + 24 + j * 10.5}" cy="{114 + (j % 3) * 5}" r="2.4" class="f-b1"/>'
+        b += f'<rect x="{x + 16}" y="160" width="192" height="30" class="f-b1"/>'
+        b += T(x + 112, 180, 'lung', 'f-s')
+        for j, l in enumerate(_d65_d65_wrap(txt, 32)):
+            b += T(x + 12, 212 + 16 * j, l, 'f-s', 'start')
+    # comparisons
+    y = 282
+    s1, h1 = _d65_d65_card(10, y, 345, 'Abrasion against pleurectomy (one study)', [
+        'Operating time 38 against 55 min; bleeding and re-exploration 0.9% against 7.4%; less pain',
+        'Recurrence 6.2% against 4.6%, not significant (Sepehripour 2012 BET)'], 'b1')
+    s2, h2 = _d65_d65_card(365, y, 345, 'Talc against pleurectomy (cohort)', [
+        'Recurrence 1.79% against 9.15% (Cardillo, in the same BET)',
+        'Do not combine talc with pleurectomy or abrasion: systemic absorption (CTSNet 2022)'], 'b1')
+    b += s1 + s2
+    y += max(h1, h2) + 12
+    b += T(12, y + 8, 'What goes wrong', 'f-h', 'start')
+    items = [
+        ('Sympathetic chain', 'Hand anhidrosis after pleurectomy reported when the chain at T2 to T4 was disturbed: keep 2 cm away', 'warn'),
+        ('Bleeding', 'Haemothorax 12% after near-complete pleurectomy in one series; bleeding 1 to 5% (CTSNet)', 'warn'),
+        ('Air leak, pain', 'Prolonged air leak 1 to 8%; chronic chest wall pain about 20%; recurrence 0 to 5%', 'b0'),
+    ]
+    yy = y + 20
+    for i, (head, txt, cls) in enumerate(items):
+        x = 10 + i * 236
+        ls = _d65_d65_wrap(txt, 32)
+        hh = 30 + 16 * len(ls)
+        b += f'<rect x="{x}" y="{yy}" width="224" height="{hh}" rx="9" class="f-{cls}"/>'
+        b += T(x + 10, yy + 20, head, 'f-h', 'start')
+        for j, l in enumerate(ls):
+            b += T(x + 10, yy + 38 + 16 * j, l, 'f-s', 'start')
+    return svg(yy + 30 + 16 * 4 + 10, b)
+
+
+# ================================================================ 8. thymectomy
+
+def d65_thymus_landmarks():
+    """k21 section 8. Operative landmarks for thymectomy, front view through a sternotomy. Drawn from the Mayo
+    sternal-splitting technique (CTSNet), Singh et al. Ann Cardiothorac Surg 2016 (bilateral VATS), Kaba et al.
+    VATS 2017, Rea et al. Ann Cardiothorac Surg 2015, Ferrari-Light and Cerfolio, Shanghai Chest 2019, and
+    TSRA ch. 42. Arrangement schematic."""
+    b = T(12, 22, 'Thymectomy landmarks: front view through the opened sternum', 'f-h', 'start')
+    b += T(12, 40, "Patient's right on the left. Arrangement schematic, not to scale.", 'f-s', 'start')
+    cx = 220
+    # retracted sternal halves
+    b += f'<rect x="{cx - 196}" y="60" width="26" height="380" rx="8" class="f-b1"/>'
+    b += f'<rect x="{cx + 170}" y="60" width="26" height="380" rx="8" class="f-b1"/>'
+    b += T(cx - 183, 456, 'sternum', 'f-s') + T(cx + 183, 456, 'sternum', 'f-s')
+    # pleura edges (opened)
+    b += _d65_d65_p(f'M{cx - 160} 120 C{cx - 168} 220 {cx - 168} 340 {cx - 156} 430', 'f-dash')
+    b += _d65_d65_p(f'M{cx + 160} 120 C{cx + 168} 220 {cx + 168} 340 {cx + 156} 430', 'f-dash')
+    # pericardium
+    b += f'<ellipse cx="{cx}" cy="350" rx="146" ry="92" class="f-track"/>'
+    b += f'<ellipse cx="{cx}" cy="350" rx="146" ry="92" class="f-dash" style="stroke-dasharray:none"/>'
+    b += T(cx, 432, 'pericardium', 'f-s')
+    # trachea and thyroid
+    b += f'<rect x="{cx - 14}" y="56" width="28" height="70" rx="6" class="f-b0"/>'
+    b += f'<ellipse cx="{cx - 30}" cy="66" rx="22" ry="12" class="f-b0"/><ellipse cx="{cx + 30}" cy="66" rx="22" ry="12" class="f-b0"/>'
+    b += T(cx + 58, 62, 'thyroid', 'f-s', 'start')
+    # recurrent laryngeal nerves (deep, beside trachea)
+    b += _d65_d65_p(f'M{cx - 18} 128 L{cx - 18} 58', 'f-nerve', 'stroke-dasharray:4 3')
+    b += _d65_d65_p(f'M{cx + 18} 128 L{cx + 18} 58', 'f-nerve', 'stroke-dasharray:4 3')
+    # SVC and innominate vein
+    b += _d65_d65_p(f'M{cx - 64} 168 L{cx - 64} 280', 'f-vessel', 'stroke-width:22')
+    b += T(cx - 92, 250, 'SVC', 'f-s', 'end')
+    b += _d65_d65_p(f'M{cx + 140} 120 C{cx + 60} 136 {cx - 20} 150 {cx - 64} 170', 'f-vessel', 'stroke-width:16')
+    b += T(cx + 150, 104, 'innominate vein', 'f-s', 'end')
+    # internal mammary veins joining innominate / SVC
+    b += _d65_d65_p(f'M{cx - 140} 300 C{cx - 140} 220 {cx - 110} 180 {cx - 70} 176', 'f-vessel', 'stroke-width:4')
+    b += _d65_d65_p(f'M{cx + 140} 300 C{cx + 140} 200 {cx + 140} 150 {cx + 136} 124', 'f-vessel', 'stroke-width:4')
+    b += T(cx - 144, 316, 'IMV', 'f-s', 'middle') + T(cx + 140, 316, 'IMV', 'f-s', 'middle')
+    # aortic arch hint and AP window
+    b += _d65_d65_p(f'M{cx - 30} 236 C{cx - 10} 180 {cx + 70} 176 {cx + 92} 230', 'f-l', 'stroke-width:10;opacity:.25')
+    # thymus (two lobes with horns)
+    lobe = (f'M{cx - 6} 96 C{cx - 12} 130 {cx - 26} 160 {cx - 44} 196 C{cx - 84} 250 {cx - 80} 340 {cx - 20} 356 '
+            f'C{cx - 2} 320 {cx} 240 {cx - 2} 200 C{cx - 4} 160 {cx - 2} 120 {cx - 6} 96 Z')
+    b += _d65_d65_p(lobe, 'f-b1', 'opacity:.9')
+    # mirror for left lobe
+    b += f'<g transform="translate({2 * cx},0) scale(-1,1)">' + _d65_d65_p(lobe, 'f-b1', 'opacity:.9') + '</g>'
+    b += T(cx - 34, 300, 'thymus', 'f-h')
+    # thyrothymic ligaments
+    b += _d65_d65_p(f'M{cx - 8} 96 L{cx - 22} 78', 'f-l', 'stroke-width:2')
+    b += _d65_d65_p(f'M{cx + 8} 96 L{cx + 22} 78', 'f-l', 'stroke-width:2')
+    # thymic veins to innominate vein
+    for xx in (cx - 6, cx + 14, cx + 32):
+        yv = 150 - (xx - cx) * 0.18
+        b += _d65_d65_p(f'M{xx} {yv + 30} L{xx} {yv + 2}', 'f-vessel', 'stroke-width:4')
+    # phrenic nerves on the pericardium (left closer to thymus)
+    b += _d65_d65_p(f'M{cx - 112} 130 C{cx - 124} 240 {cx - 132} 340 {cx - 120} 440', 'f-nerve')
+    b += _d65_d65_p(f'M{cx + 92} 130 C{cx + 98} 240 {cx + 100} 340 {cx + 110} 440', 'f-nerve')
+    b += T(cx - 120, 452, 'R phrenic', 'f-s') + T(cx + 112, 474, 'L phrenic', 'f-s')
+    # pericardiophrenic fat
+    b += f'<ellipse cx="{cx - 104}" cy="414" rx="22" ry="12" class="f-warn" style="opacity:.6"/>'
+    b += f'<ellipse cx="{cx + 104}" cy="414" rx="22" ry="12" class="f-warn" style="opacity:.6"/>'
+    # numbered danger and landmark markers
+    marks = [(cx - 40, 74, 1), (cx + 6, 186, 2), (cx + 120, 150, 3), (cx - 126, 200, 4), (cx + 84, 300, 5),
+             (cx + 70, 214, 6), (cx - 152, 396, 7)]
+    for x, y, n in marks:
+        b += _d65_d65_num(x, y, n, 'warn' if n in (1, 3, 4, 5) else 'b1', 9)
+    # legend
+    lx = 450
+    leg = [
+        (1, 'Upper poles: traction down to the thyroid, divide the thyrothymic ligament. The most dangerous part (Kaba). In the neck stay in front of the trachea to spare the recurrent nerves (Singh)', 'warn'),
+        (2, 'Thymic veins drain into the innominate vein: tie them (silk, not clips: Mayo), or clip and seal at VATS', 'b1'),
+        (3, 'Innominate vein: injury is the most feared vascular complication (Ferrari-Light)', 'warn'),
+        (4, 'Right phrenic: keep medial to the right internal mammary vein, IMV (Singh); partly shielded by the SVC (Rea)', 'warn'),
+        (5, 'Left phrenic lies closer to the thymus: the left side is harder (Mayo)', 'warn'),
+        (6, 'Aortopulmonary window: ectopic thymus; lift the left phrenic gently to clear it (Rea)', 'b1'),
+        (7, 'Pericardiophrenic fat pads: removed with the inferior horns', 'b1'),
+    ]
+    y = 64
+    for n, txt, cls in leg:
+        b += _d65_d65_num(lx + 8, y - 4, n, cls, 9)
+        ls = _d65_d65_wrap(txt, 39)
+        for j, l in enumerate(ls):
+            b += T(lx + 22, y + 16 * j, l, 'f-s', 'start')
+        y += 16 * len(ls) + 8
+    b += box(lx - 4, y + 4, 264, 56, ['Sternal retractor placed too high:', 'brachial plexus injury (TSRA ch. 42)'], 'warn', 'f-s')
+    return svg(max(y + 70, 486), b)
+
+
+def _d65_d65_torso_mini(extra=''):
+    s = _d65_d65_p('M60 4 L60 14 L22 24 L18 106 L142 106 L138 24 L100 14 L100 4 Z', 'f-b0')
+    s += _d65_d65_p('M64 16 C50 14 36 18 26 24', 'f-grid') + _d65_d65_p('M96 16 C110 14 124 18 134 24', 'f-grid')
+    return s + extra
+
+
+def _d65_d65_t1():
+    s = _d65_d65_torso_mini()
+    s += _d65_d65_p('M80 22 L80 60', 'f-cut', 'stroke-width:4')
+    s += _d65_d65_p('M80 60 L80 94', 'f-cut', 'stroke-dasharray:4 3;stroke-width:2.5')
+    s += T(86, 46, 'partial', 'f-s', 'start') + T(86, 86, 'full if thymoma', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_thy(cx=80, top=30, scale=0.6):
+    lobe = (f'M{cx - 4} {top} C{cx - 8} {top + 20} {cx - 12} {top + 30} {cx - 22} {top + 44} '
+            f'C{cx - 36} {top + 62} {cx - 34} {top + 80} {cx - 10} {top + 84} C{cx} {top + 70} {cx} {top + 50} {cx - 2} {top + 40} Z')
+    lobe2 = (f'M{cx + 4} {top} C{cx + 8} {top + 20} {cx + 12} {top + 30} {cx + 22} {top + 44} '
+             f'C{cx + 36} {top + 62} {cx + 34} {top + 80} {cx + 10} {top + 84} C{cx} {top + 70} {cx} {top + 50} {cx + 2} {top + 40} Z')
+    return _d65_d65_p(lobe, 'f-b1') + _d65_d65_p(lobe2, 'f-b1')
+
+
+def _d65_d65_open_field(nerve_l=118):
+    s = f'<rect x="8" y="4" width="14" height="104" rx="5" class="f-b1"/><rect x="138" y="4" width="14" height="104" rx="5" class="f-b1"/>'
+    s += f'<ellipse cx="80" cy="88" rx="56" ry="26" class="f-track"/>'
+    s += _d65_d65_p('M36 30 C32 60 32 84 38 108', 'f-nerve') + _d65_d65_p(f'M{nerve_l} 30 C{nerve_l + 4} 60 {nerve_l + 4} 84 {nerve_l - 2} 108', 'f-nerve')
+    return s
+
+
+def _d65_d65_t2():
+    s = _d65_d65_open_field() + _d65_d65_thy()
+    s += _d65_d65_p('M28 20 L28 108', 'f-dash') + _d65_d65_p('M132 20 L132 108', 'f-dash')
+    return s
+
+
+def _d65_d65_t3():
+    s = _d65_d65_open_field() + _d65_d65_thy()
+    s += f'<line x1="56" y1="112" x2="62" y2="96" class="f-l" style="stroke-width:2"/>'
+    s += _d65_d65_p('M50 100 L74 104', 'f-cut', 'stroke-width:2.5')
+    s += T(98, 116, 'tie', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_t4():
+    s = _d65_d65_open_field() + _d65_d65_thy(top=36)
+    s += f'<ellipse cx="66" cy="14" rx="14" ry="8" class="f-b0"/><ellipse cx="94" cy="14" rx="14" ry="8" class="f-b0"/>'
+    s += _d65_d65_p('M74 36 L68 22', 'f-l', 'stroke-width:2') + _d65_d65_p('M66 30 L78 26', 'f-cut', 'stroke-width:2.5')
+    s += T(80, 6, 'thyroid', 'f-s')
+    return s
+
+
+def _d65_d65_t5():
+    s = _d65_d65_open_field() + _d65_d65_thy()
+    s += _d65_d65_p('M22 50 L52 62', 'f-vessel', 'stroke-width:3') + _d65_d65_p('M22 70 L50 76', 'f-vessel', 'stroke-width:3')
+    s += _d65_d65_p('M34 50 L38 60', 'f-cut', 'stroke-width:2') + _d65_d65_p('M34 68 L36 78', 'f-cut', 'stroke-width:2')
+    s += _d65_d65_p('M40 24 C60 26 70 28 80 34', 'f-vessel', 'stroke-width:7')
+    s += T(84, 20, 'SVC junction', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_t6():
+    s = _d65_d65_open_field(nerve_l=104) + _d65_d65_thy()
+    s += T(118, 20, 'closer', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_t7():
+    s = _d65_d65_p('M150 22 C110 30 60 40 14 52', 'f-vessel', 'stroke-width:12')
+    s += _d65_d65_thy(top=40)
+    for xx in (74, 90):
+        s += _d65_d65_p(f'M{xx} 72 L{xx} 44', 'f-vessel', 'stroke-width:4')
+        s += _d65_d65_p(f'M{xx - 6} 54 L{xx + 6} 54', 'f-l', 'stroke-width:2') + _d65_d65_p(f'M{xx - 6} 62 L{xx + 6} 62', 'f-l', 'stroke-width:2')
+    s += T(150, 14, 'innominate vein', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_t8():
+    s = _d65_d65_torso_mini()
+    for y in (32, 50, 68, 86):
+        s += _d65_d65_p(f'M72 {y} L88 {y}', 'f-l', 'stroke-width:2')
+    s += _d65_d65_p('M34 96 C60 80 80 60 112 30', 'f-l', 'stroke-width:3.5')
+    s += T(112, 46, 'to left apex', 'f-s', 'start')
+    return s
+
+
+def d65_thymectomy_open_steps():
+    """k21 section 8. Transsternal thymectomy steps from the Mayo sternal-splitting technique (CTSNet, 'Sternal
+    splitting approaches to thymectomy for myasthenia gravis and resection of thymoma'); retractor warning TSRA ch. 42."""
+    b = T(12, 22, 'Transsternal thymectomy, step by step', 'f-h', 'start')
+    panels = [
+        (_d65_d65_t1(), 'Upper sternal split from 1 to 2 cm below the notch to the 3rd or 4th space; full sternotomy for a thymoma', 'b0'),
+        (_d65_d65_t2(), 'Retractor (not too high: brachial plexus). Open both pleurae and find both phrenic nerves first', 'warn'),
+        (_d65_d65_t3(), 'Right inferior horn walked off the pericardium with its fat pad; clamp, divide, tie (2-0 silk)', 'b0'),
+        (_d65_d65_t4(), 'Right upper horn freed all round up to the thyrothymic ligament; divide and tie (3-0 silk)', 'b0'),
+        (_d65_d65_t5(), 'Retract to the other side; tie the lateral internal mammary branches; free the lobe up to the innominate and SVC junction', 'b0'),
+        (_d65_d65_t6(), 'Repeat on the left: harder, the phrenic nerve lies closer. No cautery near either nerve', 'warn'),
+        (_d65_d65_t7(), 'Thymic veins to the innominate vein: clamp, divide, tie with 3-0 silk, not clips', 'b1'),
+        (_d65_d65_t8(), 'Meticulous haemostasis (worse after plasma exchange). One drain from the right anterior chest across to the left apex; wires', 'ok'),
+    ]
+    s, y = _d65_d65_strip(panels, 38, cols=4, pic_h=112)
+    b += s
+    b += T(12, y + 8, 'Thymoma: look for invasion; take involved structures en bloc with frozen sections of the margins (Mayo text).', 'f-s', 'start')
+    return svg(y + 20, b)
+
+
+def _d65_d65_mini_front(ports=(), cuts=(), title=''):
+    s = _d65_d65_p('M60 4 L60 14 L22 24 L18 106 L142 106 L138 24 L100 14 L100 4 Z', 'f-b0')
+    s += f'<rect x="74" y="18" width="12" height="62" rx="4" class="f-grid" style="fill:none"/>'
+    s += f'<circle cx="54" cy="56" r="3" class="f-b1"/><circle cx="106" cy="56" r="3" class="f-b1"/>'
+    for d in cuts:
+        s += _d65_d65_p(d, 'f-cut', 'stroke-width:4')
+    for x, y, lab in ports:
+        s += _d65_d65_port(x, y, lab, r=6.5)
+    return s
+
+
+def d65_thymectomy_mis_ports():
+    """k21 section 8. Minimally invasive thymectomy set-ups: right VATS (Kaba et al., VATS 2017), left robotic
+    (Rea et al., Ann Cardiothorac Surg 2015), bilateral VATS (Singh et al., Ann Cardiothorac Surg 2016),
+    subxiphoid single port (Suda 2016, in the notes). Port sites placed from the text; arrangement schematic."""
+    b = T(12, 22, 'Minimally invasive thymectomy: four set-ups', 'f-h', 'start')
+    b += T(12, 40, "Front view, patient's right on the left; dots are nipples. Port sites as described in the text; arrangement schematic.", 'f-s', 'start')
+    cfg = [
+        ('Right VATS', _d65_d65_mini_front(ports=((30, 52, 'C'), (24, 38, 'A'), (40, 78, 'B'))),
+         ['30 degree semi-supine, roll under the right shoulder', 'C: 10 mm camera, 30 degree scope', 'A: anterior axillary fossa, lateral to pectoralis major', 'B: 5th to 6th space, lateral to the midclavicular line', 'No CO2 (other pleura opened); one drain across both chests'], 'Kaba 2017'),
+        ('Left robotic', _d65_d65_mini_front(ports=((132, 66, 'C'), (96, 70, '1'), (134, 40, '2'))),
+         ['Left side up 30 degrees, double-lumen tube', 'C: 12 mm, 5th space, anterior axillary line', '1: 5 mm, 5th space, between midclavicular and parasternal lines', '2: 5 mm, 3rd space, anterior axillary line', 'CO2 8 to 12 mmHg; 28F drain'], 'Rea 2015'),
+        ('Bilateral VATS', _d65_d65_mini_front(ports=((136, 84, '1'), (128, 100, '2'), (118, 70, '3'), (24, 84, '1'), (32, 100, '2'), (42, 70, '3'))),
+         ['Supine, arms out; left side first, then right', '1: 5 mm, 2 to 3 ribs below the inframammary crease, mid-axillary', '2: anterior axillary line at the diaphragm insertion', '3: at the inframammary crease', 'CO2 8 to 10 mmHg; 16F drain each side'], 'Singh 2016'),
+        ('Subxiphoid', _d65_d65_mini_front(cuts=('M68 98 L92 98',)),
+         ['Supine, legs apart, surgeon between them', 'About 3 cm incision 1 cm below the xiphoid', 'Single-port platform with three mini-ports', 'CO2 8 mmHg lifts the sternum', '20F drain through the wound'], 'Suda 2016'),
+    ]
+    y0 = 52
+    pw = 169
+    hmax = 0
+    for i, (head, pic, lines, src) in enumerate(cfg):
+        x = 10 + i * (pw + 8)
+        s = T(x + pw / 2, y0 + 18, head, 'f-h')
+        s += _d65_d65_g(x + (pw - 160) / 2, y0 + 28, pic)
+        yy = y0 + 160
+        for ln in lines:
+            for j, l in enumerate(_d65_d65_wrap(ln, 25)):
+                s += T(x + 8, yy, l, 'f-s', 'start')
+                yy += 15
+            yy += 4
+        s += T(x + 8, yy + 4, src, 'f-s f-n', 'start')
+        hmax = max(hmax, yy + 14 - y0)
+        b += s
+    for i in range(4):
+        x = 10 + i * (pw + 8)
+        b = f'<rect x="{x}" y="{y0}" width="{pw}" height="{hmax}" rx="9" class="f-b0"/>' + b
+    y = y0 + hmax + 12
+    s1, h1 = _d65_d65_card(10, y, 345, 'Why one side or the other', [
+        'Right: more room, clearer landmarks (innominate vein, SVC) (Kaba; Ferrari-Light)',
+        'Left: more complete removal of thymic tissue; right phrenic partly shielded by the SVC (Ferrari-Light; Rea)'], 'b1')
+    s2, h2 = _d65_d65_card(365, y, 345, 'Which patients (ESMO 2015; Kaba; Suda)', [
+        'Presumed stage I, possibly II; not stage III. Convert if needed for R0',
+        'No imaging sign of invasion of the innominate vein, pericardium or phrenic nerve'], 'warn')
+    b += s1 + s2
+    return svg(y + max(h1, h2) + 10, b)
+
+
+def _d65_d65_vats_view(extra=''):
+    """Right pleural cavity looking at the anterior mediastinum: sternum top, pericardium below, phrenic on it."""
+    s = f'<rect x="4" y="2" width="152" height="12" rx="4" class="f-b1"/>'
+
+    s += f'<ellipse cx="86" cy="92" rx="70" ry="30" class="f-track"/>'
+    s += _d65_d65_p('M20 30 C40 60 46 90 50 118', 'f-nerve')
+    s += _d65_d65_p('M30 16 L150 16', 'f-vessel', 'stroke-width:3')
+    return s + extra
+
+
+def _d65_d65_m1():
+    s = _d65_d65_vats_view(f'<ellipse cx="48" cy="104" rx="20" ry="9" class="f-warn"/>')
+    s += _d65_d65_p('M60 30 C84 24 110 30 120 50 C110 70 80 70 64 60 Z', 'f-b1')
+    s += T(12, 112, 'fat', 'f-s', 'start') + T(48, 66, 'phrenic', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_m2():
+    s = _d65_d65_vats_view()
+    s += _d65_d65_p('M60 30 C84 24 110 30 120 50 C110 70 80 70 64 60 Z', 'f-b1')
+    s += _d65_d65_p('M34 32 C50 60 56 80 60 108', 'f-cut', 'stroke-dasharray:4 3')
+    s += T(156, 112, 'in front of the nerve', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_m3():
+    s = _d65_d65_vats_view()
+    s += _d65_d65_p('M30 20 L150 20', 'f-cut', 'stroke-width:2.5;stroke-dasharray:5 3')
+    s += _d65_d65_p('M8 30 L8 80', 'f-vessel', 'stroke-width:14')
+    s += _d65_d65_p('M8 34 C40 38 70 32 100 36', 'f-vessel', 'stroke-width:8')
+    s += T(20, 70, 'SVC', 'f-s', 'start') + T(156, 50, 'innominate', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_m4():
+    s = _d65_d65_vats_view()
+    s += f'<ellipse cx="30" cy="22" rx="16" ry="8" class="f-b0"/>' + T(50, 30, 'thyroid', 'f-s', 'start')
+    s += _d65_d65_p('M60 70 C50 50 40 30 32 12', 'f-b1', 'stroke-width:8;fill:none')
+    s += f'<line x1="60" y1="40" x2="82" y2="66" class="f-l" marker-end="url(#ah)"/>'
+    s += T(92, 60, 'traction', 'f-s', 'start')
+    return s
+
+
+def _d65_d65_m5():
+    s = _d65_d65_p('M150 20 C110 28 60 36 10 46', 'f-vessel', 'stroke-width:12')
+    s += _d65_d65_p('M50 100 C60 70 80 60 120 64 C130 80 110 100 50 100 Z', 'f-b1')
+    for xx in (74, 98):
+        s += _d65_d65_p(f'M{xx} 66 L{xx} 40', 'f-vessel', 'stroke-width:4')
+        s += f'<rect x="{xx - 6}" y="50" width="12" height="4" class="f-l"/>'
+    s += T(150, 12, 'innominate vein', 'f-s', 'end')
+    return s
+
+
+def _d65_d65_m6():
+    s = f'<rect x="4" y="2" width="152" height="12" rx="4" class="f-b1"/>'
+    s += f'<ellipse cx="74" cy="92" rx="70" ry="30" class="f-track"/>'
+    s += _d65_d65_p('M140 30 C120 60 114 90 110 118', 'f-nerve')
+    s += f'<ellipse cx="112" cy="104" rx="18" ry="8" class="f-warn"/>'
+    s += T(14, 40, 'camera into the', 'f-s', 'start') + T(14, 56, 'left chest', 'f-s', 'start')
+    s += T(108, 70, 'L phrenic', 'f-s', 'end')
+    return s
+
+
+def d65_thymectomy_mis_steps():
+    """k21 section 8. Lateral VATS thymectomy order (right side: Kaba et al., VATS 2017); left robotic order
+    from Rea et al. 2015 and Ferrari-Light and Cerfolio 2019."""
+    b = T(12, 22, 'Lateral VATS thymectomy (right side), step by step', 'f-h', 'start')
+    b += T(12, 40, 'Pictures: view into the right chest; sternum and internal mammary vessels at the top, pericardium below, phrenic nerve on it.', 'f-s', 'start')
+    panels = [
+        (_d65_d65_m1(), 'Look round; find the right phrenic nerve. Remove the right pericardiophrenic fat', 'b0'),
+        (_d65_d65_m2(), 'Lift the thymus off the pericardium in front of the phrenic nerve (blunt or 5 mm sealer)', 'warn'),
+        (_d65_d65_m3(), 'Open the mediastinal pleura along the internal mammary vessels under the sternum: shows the SVC and the innominate junction', 'b0'),
+        (_d65_d65_m4(), 'Upper poles by traction and countertraction up to the thyroid: the most dangerous part', 'warn'),
+        (_d65_d65_m5(), 'Clip and divide the internal mammary branches and the main thymic veins', 'b1'),
+        (_d65_d65_m6(), 'Free the left lobe off the pericardium; move the camera into the left chest to see the left phrenic; take left pericardiophrenic fat', 'warn'),
+        (None, 'Bag the specimen; check for fat left behind and bleeding; one drain through the most anterior port across both chests. With a thymoma, use the normal thymus as the handle and take the tumour last, no-touch', 'ok'),
+        (None, 'Left robotic order (Rea; Ferrari-Light): left pericardiophrenic fat first, pleura opened between the mammary vessels and the phrenic, up to the upper horns, innominate vein and thymic veins, right side behind the sternum, then lift the left phrenic to clear the AP window', 'b1'),
+    ]
+    s, y = _d65_d65_strip(panels, 52, cols=4, pic_h=112)
+    b += s
+    return svg(y + 4, b)
+
+
+def d65_thymoma_enbloc():
+    """k21 section 8. En bloc resection and phrenic nerve protection. Extent and phrenic rules from ESMO 2015 and
+    TSRA ch. 43 as given in the tab; technique points from Mayo (CTSNet), Singh 2016, Kaba 2017, Rea 2015 and
+    Ferrari-Light 2019. Axial arrangement schematic."""
+    b = T(12, 22, 'Invasive thymoma: what goes en bloc, and keeping the phrenic nerves', 'f-h', 'start')
+    b += T(12, 40, "Axial schematic seen from below, patient's right on the left.", 'f-s', 'start')
+    cx, cy = 190, 230
+    # chest outline
+    b += f'<ellipse cx="{cx}" cy="{cy}" rx="176" ry="146" class="f-track"/>'
+    b += f'<ellipse cx="{cx}" cy="{cy}" rx="176" ry="146" class="f-dash" style="stroke-dasharray:none"/>'
+    b += f'<rect x="{cx - 24}" y="{cy - 150}" width="48" height="26" rx="8" class="f-b1"/>' + T(cx, cy - 158, 'sternum', 'f-s')
+    b += f'<rect x="{cx - 20}" y="{cy + 112}" width="40" height="34" rx="10" class="f-b1"/>' + T(cx, cy + 162, 'spine', 'f-s')
+    # lungs
+    b += _d65_d65_p(f'M{cx - 40} {cy - 110} C{cx - 120} {cy - 120} {cx - 170} {cy - 40} {cx - 160} {cy + 40} C{cx - 150} {cy + 110} {cx - 70} {cy + 130} {cx - 40} {cy + 100} Z', 'f-b0')
+    b += _d65_d65_p(f'M{cx + 50} {cy - 100} C{cx + 120} {cy - 120} {cx + 170} {cy - 40} {cx + 160} {cy + 40} C{cx + 150} {cy + 110} {cx + 70} {cy + 130} {cx + 50} {cy + 100} Z', 'f-b0')
+    b += T(cx - 120, cy + 30, 'R lung', 'f-s') + T(cx + 120, cy + 50, 'L lung', 'f-s')
+    # pericardium and heart
+    b += f'<ellipse cx="{cx + 6}" cy="{cy + 10}" rx="70" ry="62" class="f-b1"/>'
+    b += f'<ellipse cx="{cx + 6}" cy="{cy + 10}" rx="76" ry="68" class="f-l" style="fill:none"/>'
+    b += T(cx + 6, cy + 30, 'heart', 'f-s')
+    # phrenic nerves on the pericardium
+    b += f'<circle cx="{cx - 68}" cy="{cy - 10}" r="6" class="f-warn"/>' + f'<circle cx="{cx + 80}" cy="{cy - 14}" r="6" class="f-warn"/>'
+    b += T(cx - 78, cy - 20, 'R phrenic', 'f-s', 'end')
+    # tumour in the anterior mediastinum, invading left
+    b += _d65_d65_p(f'M{cx - 30} {cy - 118} C{cx + 20} {cy - 130} {cx + 100} {cy - 110} {cx + 108} {cy - 60} C{cx + 104} {cy - 34} {cx + 60} {cy - 46} {cx + 20} {cy - 56} C{cx - 20} {cy - 62} {cx - 40} {cy - 90} {cx - 30} {cy - 118} Z', 'f-warn')
+    b += T(cx + 30, cy - 86, 'thymoma', 'f-h')
+    # en bloc line
+    b += _d65_d65_p(f'M{cx - 44} {cy - 122} C{cx + 20} {cy - 142} {cx + 130} {cy - 120} {cx + 128} {cy - 50} C{cx + 126} {cy - 16} {cx + 96} {cy - 4} {cx + 70} {cy - 30} C{cx + 30} {cy - 50} {cx - 30} {cy - 56} {cx - 52} {cy - 90} Z', 'f-cut', 'stroke-dasharray:7 4;stroke-width:2.5')
+    b += _d65_d65_num(cx + 118, cy - 74, 1, 'warn', 9) + _d65_d65_num(cx + 82, cy - 30, 2, 'warn', 9) + _d65_d65_num(cx + 46, cy - 52, 3, 'warn', 9)
+    b += T(cx + 92, cy - 4, 'L phrenic', 'f-s', 'start')
+    # legend under the axial view
+    ly = cy + 206
+    b += _d65_d65_p(f'M12 {ly - 26} L32 {ly - 26}', 'f-cut', 'stroke-dasharray:7 4;stroke-width:2.5')
+    b += T(38, ly - 22, 'en bloc resection line', 'f-s', 'start')
+    leg = [(1, 'Adherent lung: wedge'), (2, 'One phrenic nerve if involved; never both'), (3, 'Pericardium: patch')]
+    for i, (n, t) in enumerate(leg):
+        b += _d65_d65_num(22, ly + i * 22 - 4, n, 'warn', 9) + T(38, ly + i * 22, t, 'f-s', 'start')
+    b += T(12, ly + 70, ['Innominate vein or SVC: partial resection and suture,', 'or resection with a prosthetic graft (ESMO 2015).'], 'f-s', 'start')
+    # right column
+    x, wc = 390, 320
+    s1, h1 = _d65_d65_card(x, 54, wc, 'Extent (ESMO 2015; TSRA ch. 43)', [
+        'Tumour, residual thymus and perithymic fat; capsule unbreached',
+        'Phrenic to phrenic, thyroid to diaphragm; anterior mediastinal and anterior cervical nodes',
+        'Clip uncertain margins; orient and mark the specimen; no frozen section of margins'], 'b0')
+    b += s1
+    y = 54 + h1 + 8
+    s2, h2 = _d65_d65_card(x, y, wc, 'Keeping the phrenic nerves', [
+        'Open both pleurae and find both nerves before dissecting (Mayo; Kaba)',
+        'No cautery near the nerve; use a safe energy source (Mayo; Kaba)',
+        'Free thymus under the nerve by cutting the pleura beside it, keeping its blood supply (Singh)',
+        'Stay medial to the right internal mammary vein (Singh)',
+        'From the left, find the right nerve near the diaphragm; ICG or a 30 degree scope helps (Ferrari-Light)',
+        'Lift the left nerve gently at the AP window (Rea)'], 'ok')
+    b += s2
+    y += h2 + 8
+    s3, h3 = _d65_d65_card(x, y, wc, 'Trade-off', [
+        'Keeping an involved nerve does not change overall survival but raises local recurrence (ESMO 2015)'], 'warn')
+    b += s3
+    y += h3
+    return svg(max(y, ly + 110) + 10, b)
 
 
 # ---- figs_K3.py

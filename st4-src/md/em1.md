@@ -37,6 +37,32 @@ Plan D, scalpel-bougie-tube (Thoracic 12; NHS Lanarkshire 2026):
 
 !fig f63_das_plans | DAS 2025 Plans A to D, with working detail from a UK local adaptation (existing figure; Thoracic 12)
 
+### How to do it: emergency front-of-neck airway (scalpel-bougie-tube)
+
+Sources for this block: DAS 2025 CICO action cards (vertical incision; transverse stab) and DAS 2025 Figure 6 "eFONA technique" (das.uk.com PDFs, read 13 December 2026 through a summarising tool); DAS 2015 (Frerk et al., Br J Anaesth 2015, PMC full text, guideline text read through a summarising tool); Fagan, Open Access Atlas of Otolaryngology, "Cricothyroidotomy and needle cricothyrotomy" (full text); Miyamoto et al. 2021 (cadaver dimensions, abstract only); Vanner and Crawley 2023, Trends Anaesth Crit Care (full text).
+
+1. **Declare and prepare.** Declare "can't intubate, can't oxygenate", call for help, confirm full neuromuscular block, and keep oxygenating from above (facemask, high-flow nasal oxygen or supraglottic airway) (DAS 2025 CICO cards; DAS 2015).
+2. **Kit.** Size 10 scalpel (the vertical-incision card also allows size 20), bougie with an angled tip, 6.0 cuffed tracheal tube, 10 mL syringe, self-inflating bag or circuit, suction (DAS 2025 CICO cards). The blade must be as wide as the tube (DAS 2015).
+3. **Position.** Neck fully extended without rotation, pillow between the shoulder blades; a right-handed operator stands on the patient's left, a left-handed one on the right (DAS 2025 CICO cards; DAS 2015). The sniffing position is unsuitable (DAS 2015).
+4. **Landmarks: the laryngeal handshake.** Non-dominant hand: identify the hyoid and the thyroid laminae, stabilise the larynx, feel the membrane with the index finger (DAS 2015). Below the membrane the cricoid is the next solid prominence in the midline (Fagan). Find and mark the membrane before induction where possible; ultrasound helps if palpation fails but must not delay access in the emergency (DAS 2015).
+5. **What lies there.** The membrane averaged 10.1 mm high in men and 9.3 mm in women, and 12.3 and 9.5 mm wide (Miyamoto 2021, cadavers, abstract); on ultrasound it is under 8 mm high in 12% of women and 5% of men (Vanner and Crawley 2023). A cricothyroid artery crossed the upper third of the membrane in 7 of 9 cadavers (Miyamoto 2021), so the membrane is entered along the upper border of the cricoid (Fagan). The anterior jugular veins lie off the midline; the thyroid isthmus usually crosses rings 2 and 3 (Fagan). Layers: skin, subcutaneous fat, cricothyroid membrane, subglottic mucosa (Fagan).
+6. **Choose the incision.** Vertical skin incision by default if the membrane is impalpable or was not assessed; a transverse stab only if it was found palpable or marked with ultrasound beforehand (DAS 2025 CICO cards).
+7. **Palpable membrane: stab, twist, bougie, tube** (DAS 2025 transverse-stab card and Figure 6): tension the skin and stabilise the larynx with the non-dominant hand; scalpel in the dominant hand, perpendicular to the skin, transverse stab through the membrane with the cutting edge towards you; twist 90 degrees so the sharp edge points to the feet (a triangular hole); swap hands and pull gently towards you, handle vertical; slide the angled bougie along the blade, on the side furthest from you (DAS 2015), parallel to the floor, 10 to 15 cm into the trachea; remove the scalpel, stabilise the trachea, railroad the lubricated 6.0 cuffed tube over the bougie, rotating it as it goes; remove the bougie, inflate the cuff, ventilate with 100% oxygen.
+8. **Impalpable membrane: vertical incision** (DAS 2025 vertical-incision card; DAS 2015 "scalpel-finger-bougie"): 8 to 10 cm vertical midline skin incision from the sternal notch towards the chin (caudad to cephalad); separate the strap muscles by blunt dissection with the fingers of both hands; find the membrane with the non-dominant index finger; then the transverse stab and step 7.
+9. **Confirm.** Waveform capnography, check the depth (avoid endobronchial intubation), secure the tube (DAS 2025 CICO cards; DAS 2015).
+10. **Not working.** Extend the incision, dissect further down to the membrane, reposition the patient or the operator, change operator, or use a smaller tube (DAS 2025 vertical-incision card).
+11. **What goes wrong.** The DAS 2025 card warns against excessive lateral traction, the blade slipping out, a scalpel not held perpendicular, a bougie passed vertically or too deep, failing to rotate the tube, and holding the bougie instead of stabilising the trachea. A bougie hold-up at under 5 cm suggests it is pretracheal (DAS 2015). Narrow-bore cannulae need a high-pressure gas source, carry a significant barotrauma risk, and kink or displace; the evidence suggests surgical cricothyroidotomy is faster and more reliable than Seldinger kits (DAS 2015). Early complications: bleeding, a paratracheal false tract, perforation of the posterior wall into the oesophagus, pneumothorax; late: glottic or subglottic stenosis (Fagan).
+12. **Afterwards.** Document, hand over, review at the airway M&M meeting, and warn the patient to seek help for pain, fever or crepitus (mediastinitis) (DAS 2015).
+
+- Conflict: the ENT atlas describes a transverse skin and membrane incision, dilating the tract and a tube under 7 mm internal diameter (Fagan); the anaesthetic standard on this page is DAS scalpel-bougie-6.0 tube with a vertical skin incision unless the membrane was known to be palpable.
+
+!fig d60_fona_landmarks | Front-of-neck landmarks: what the handshake finds, the cricothyroid membrane, and the vessels and thyroid isthmus to avoid. Arrangement schematic drawn for these notes from Fagan (Open Access Atlas, cricothyroidotomy), Miyamoto 2021 (abstract) and Vanner and Crawley 2023
+!fig d60_fona_handshake | Position, where to stand, and the laryngeal handshake in three moves. Drawn for these notes from the DAS 2025 CICO action cards and DAS 2015 (Frerk et al.); finger positions are an arrangement schematic
+!fig d60_fona_access | What the blade goes through, the stab and the twist, then bougie and tube. Arrangement schematic drawn for these notes from Fagan (layers), DAS 2015 and the DAS 2025 CICO cards (technique and kit)
+!fig d60_fona_steps | Palpable membrane: scalpel-bougie-tube in eight steps. Drawn for these notes from the DAS 2025 transverse-stab card and DAS 2025 Figure 6 (original drawings, not traced)
+!fig d60_fona_vertical | Impalpable or unassessed membrane: vertical incision, finger dissection, then the stab. Drawn for these notes from the DAS 2025 vertical-incision card and DAS 2015
+!fig d60_fona_failures | What goes wrong at front-of-neck access, how you recognise it, and the DAS 2025 recovery moves. Drawn for these notes from the DAS 2025 CICO cards, DAS 2015 and Fagan
+
 ## Blocked or displaced tracheostomy; the laryngectomy patient
 
 **Recognise:** a patient with a neck stoma in distress. Use DOPE: displacement, obstruction, patient, equipment (Thoracic 12; NTSP via LITFL). First question: tracheostomy (upper airway patent, green algorithm) or laryngectomy (no upper airway, red algorithm) (Thoracic 12; NTSP).
@@ -69,6 +95,21 @@ Plan D, scalpel-bougie-tube (Thoracic 12; NHS Lanarkshire 2026):
 
 !fig em1_ntsp | Tracheostomy (green) against laryngectomy (red): the two NTSP sequences side by side. Drawn for these notes from Thoracic 12 (NTSP-based sources: St George's poster, NHS Scotland laryngectomy algorithm, LITFL)
 
+### How to do it: the blocked or displaced tracheostomy and the laryngectomy stoma
+
+Sources: ICS/FICM "Guidance for: Tracheostomy care", August 2020 (full text read through a summarising tool); LITFL "Airway: tracheostomy emergencies" (Miers and Mackenzie, 2025, full page); McGrath and Myatra, "The patient with a tracheostomy", Core Topics in Airway Management 2020 (chapter summary only); the NTSP-based steps already in this card.
+
+1. **Which stoma?** Green bedhead sign: tracheostomy, upper airway potentially patent. Red: laryngectomy, a neck-only breather with no connection between the upper airway and the lungs (ICS/FICM 2020). A laryngectomy joins the trachea to the neck as a blind-ending stoma (McGrath and Myatra 2020, summary).
+2. **Tracheostomy, in order until the patient improves:** high-flow oxygen to stoma and face; remove the cap or speaking valve and the inner cannula; pass a suction catheter (a patent tube lets it pass easily deep into the trachea); make sure the cuff is deflated; remove the outer tube, cutting sutures if needed (LITFL 2025; NTSP steps above).
+3. **Then oxygenate:** bag-valve-mask by mouth or LMA, with oxygen to the stoma; or a new tracheostomy tube or a size 6 tracheal tube over a bougie or fibrescope into the stoma; or oral intubation with the cuff placed deep, beyond the stoma; last, a surgical airway below the stoma (LITFL 2025).
+4. **Laryngectomy:** there is no connection between mouth and lungs, so upper-airway manoeuvres are futile; most patients have no tube; leave a tracheo-oesophageal valve in place; oxygen, ventilation and intubation go through the stoma (LITFL 2025; NTSP red steps above).
+5. **Fresh stoma:** a percutaneous tracheostomy under 10 days old is very hard to replace because the tract recoils (LITFL 2025); go from above. TSRA Primer: under 14 days, reintubate through the mouth (card above).
+6. **Pitfall:** blind re-insertion can make a false passage beside or in front of the trachea, or into the oesophagus, or cause trauma (LITFL, card above). Waveform capnography is the check in the NTSP sequence.
+
+!fig d60_stoma_anatomy | Tracheostomy against laryngectomy: the anatomy, and where the oxygen has to go. Arrangement schematic drawn for these notes from ICS/FICM 2020, LITFL 2025 and the NTSP-based steps in this card
+!fig d60_trach_steps | Blocked or displaced tracheostomy: the green sequence as pictures. Drawn for these notes from the NTSP-based steps in this card (St George's poster, LITFL)
+!fig d60_trach_reinsertion | Putting a tube back: the matured tract, the false passage, and the fresh stoma. Drawn for these notes from LITFL 2025 and the TSRA Primer (Cardiac 13)
+
 ## Tracheo-innominate fistula bleeding
 
 **Recognise:** any sentinel bleed after a low tracheostomy or tracheal surgery is this until bronchoscopy shows otherwise; then massive haemoptysis (Thoracic 12; TSRA ch. 40; Thoracic 9, Tapias and Mathisen 2018). A large bleed from a mature stoma is a fistula until proved otherwise (Cardiac 13; TSRA Primer). Typically 1 to 3 weeks after tracheostomy (Atlas draft, unchecked). Distinguish from granulation bleeding or irritation: bronchoscopy with temporary removal of the tube (TSRA ch. 40, re-read 3 December 2026).
@@ -95,6 +136,24 @@ Plan D, scalpel-bougie-tube (Thoracic 12; NHS Lanarkshire 2026):
 - Mortality figure: no source found in the notes or TSRA.
 
 !fig d8_fistula_management | Tracheo-innominate fistula: cuff, finger, tube, theatre; and the plan for a benign tracheo-oesophageal fistula (existing figure; Thoracic 12, TSRA ch. 40)
+
+### How to do it: controlling tracheo-innominate bleeding
+
+Sources: TSRA ch. 40 (on disk, full text); StatPearls "Tracheoinnominate fistula" (statpearls.com, read 13 December 2026 through a summarising tool; authors and date not shown on the page); Glauser and Effron, "How to manage tracheo-innominate fistula", ACEP Now, March 2024 (page 2 of 5 only).
+
+1. **Anatomy.** The innominate artery usually crosses the trachea between the 6th and 9th rings; a tracheostomy below the 3rd ring raises the risk (StatPearls). The tube tip angulates, or a high-pressure cuff erodes, through the anterior wall into the artery (TSRA ch. 40). Keep cuff pressure below 20 mmHg (ACEP Now).
+2. **Call for help;** blood, and activate massive transfusion (StatPearls).
+3. **Cuff.** Overinflate the tracheostomy cuff, blind and without a set volume, until the bleeding stops, and aspirate the airway (ACEP Now; TSRA ch. 40).
+4. **Airway from above if the cuff fails.** Move the tube and re-inflate, or pass a cuffed oral tube with the balloon below the stoma and above the carina and withdraw the tracheostomy tube (ACEP Now). TSRA ch. 40: reintubate with a smaller tube through the stoma or orally.
+5. **Finger.** Finger through the stoma, alongside the tube, into the pretracheal space; press the artery forward against the back of the manubrium or sternum (TSRA ch. 40; ACEP Now; StatPearls, "Utley manoeuvre"). The stoma may need enlarging; keep the pressure on until the patient is in theatre (ACEP Now). Reported control: stoma pressure 80%, finger compression 90% (ACEP Now).
+6. **Theatre.** Median sternotomy, or collar incision with partial sternotomy; ligate and divide the artery (ligation without division can re-fistulise); buttress the stump; cover the tracheal defect with a muscle flap such as pectoralis major; grafts are not standard because of infection (StatPearls). TSRA ch. 40: resect and reconstruct by an anatomic or extra-anatomic route, with healthy tissue around the suture lines.
+7. **Too high-risk for surgery** (or previous sternotomy, thoracotomy or chest radiation): stent graft, or a temporary occlusion balloon or coils, as a bridge (StatPearls).
+
+- Numbers: under 1% of tracheostomies; about 70% within 3 weeks; a sentinel bleed in up to 30%, 24 to 48 hours before the massive bleed (StatPearls); onset 3 days to 6 weeks, sentinel bleed in 35 to 50% (ACEP Now). Perioperative mortality over 50%; neurological events in up to 10% after innominate ligation (StatPearls). This supplies the mortality figure the card above lacked.
+- Conflicts: bronchoscopy with temporary removal of the tube (TSRA ch. 40) against leaving the tube in if the patient is stable enough for bronchoscopy (ACEP Now); reconstruct (TSRA ch. 40) against ligate and divide (StatPearls).
+
+!fig d60_tif_anatomy | Why a low tracheostomy bleeds: the innominate artery crosses the lower trachea, and the tip or cuff erodes the front wall. Arrangement schematic drawn for these notes from StatPearls (ring levels) and TSRA ch. 40 (mechanism); numbers from StatPearls and ACEP Now 2024
+!fig d60_tif_steps | Tracheo-innominate bleeding: cuff, airway from above, finger, theatre, bridge. Drawn for these notes from TSRA ch. 40, ACEP Now 2024 and StatPearls
 
 ## Massive haemoptysis
 
@@ -125,6 +184,26 @@ Plan D, scalpel-bougie-tube (Thoracic 12; NHS Lanarkshire 2026):
 - After tracheostomy: tracheo-innominate fistula (card above).
 
 !fig em1_haemoptysis | Massive haemoptysis: the order of actions, and why surgery waits. Drawn for these notes from Thoracic 17 (TSRA ch. 22)
+
+### How to do it: lung isolation for massive haemoptysis
+
+Sources: TSRA ch. 22 (on disk, full text); Charya, Holden and Pickering, "Management of life-threatening hemoptysis in the ICU", J Thorac Dis 2021;13:5139-58 (PMC, first 100,000 of 155,072 characters read through a summarising tool); Son, Kim and Lee, Ann Transl Med 2019 (EZ-blocker case report, full text).
+
+1. **Position.** Lateral decubitus, bleeding side down; known pathology decides the side, because spill-over confuses the examination (TSRA ch. 22; Charya 2021).
+2. **Tube.** Large single-lumen tube, 8.5 to 9 mm for men and 8.0 to 8.5 mm for women (Charya 2021), so that a bronchoscope will pass (TSRA ch. 22).
+3. **Find the side.** Early flexible bronchoscopy while bleeding; clot may have migrated and does not always mark the source; rigid bronchoscopy for more suction or clot (TSRA ch. 22). Charya: flexible is more efficient in the emergency; rigid is harder and not a bedside tool.
+4. **Isolate the good lung, one of three ways** (Charya 2021):
+   - selective intubation: the tube advanced over the bronchoscope into the good main bronchus. On the right it risks blocking the right upper lobe, and it shuts off access to the bleeding lung;
+   - bronchial blocker (Arndt, Cohen, Rusch EZ, Fuji Uniblocker) into the bleeding bronchus, balloon inflated under vision. Blocker and scope must fit the tube with at least 1 mm, preferably 2 mm, to spare: with an 8.0 tube and a 7 Fr blocker the scope should be under 5 mm, ideally under 4 mm;
+   - double-lumen tube: ventilates the good lung, but its lumens are too small for therapeutic bronchoscopy and clot clearance, and it failed in 36% in less experienced hands; the authors prefer a single-lumen tube. TSRA ch. 22 allows "double lumen or single lung ventilation".
+5. **Temporise.** Iced saline at 4 °C in 50 mL aliquots (bleeding stopped after a mean of 500 mL in 12 patients); dilute adrenaline with a suggested maximum of 0.6 mg; tranexamic acid lacks Cochrane support (Charya 2021). Balloon blockade for 24 to 48 hours, then reassess (TSRA ch. 22).
+6. **Blocker safety.** Deflate at intervals to check haemostasis; a sudden fall in ventilation with a rising peak pressure means the balloon has migrated into the trachea: deflate and withdraw; staff should know the placement distances (Charya 2021).
+7. **Then** CT when stable and bronchial artery embolisation without delay (TSRA ch. 22).
+
+- Pitfall: a left blocker is hard to place because the left main bronchus is angled; a right one is hard to seat because the right upper lobe branches early (Son 2019, case report).
+
+!fig d60_isolation_options | Three ways to keep blood out of the good lung: selective intubation, bronchial blocker, double-lumen tube. Arrangement schematic drawn for these notes from Charya 2021 (J Thorac Dis) and TSRA ch. 22
+!fig d60_isolation_steps | Massive haemoptysis: the airway sequence from positioning to embolisation, and the blocker that slips. Drawn for these notes from TSRA ch. 22 and Charya 2021
 
 ## Airway fire in theatre
 
@@ -157,6 +236,23 @@ Prevention:
 - Argon plasma also risks gas embolism (Thoracic 12; TSRA ch. 3).
 
 !fig em1_fire | Airway fire: the limits that prevent it and the order of actions if it happens. Drawn for these notes from Thoracic 12 (TSRA ch. 3; de Lima 2018) and the Association of Anaesthetists QRH card 3-7 (2018)
+
+### How to do it: the airway fire drill
+
+Source: Association of Anaesthetists Quick Reference Handbook card 3-7 "Patient fire", v.1, 2018 (full card, read for this page on 3 December 2026 through a summarising tool; not re-opened for this block).
+
+1. Call for help and tell the team; fire alarm; CO2 extinguisher into theatre.
+2. Stop the laser or diathermy.
+3. Stop ventilation and the fresh gas flow.
+4. Remove the tracheal tube if it is on fire.
+5. Remove flammable material from the airway.
+6. Flood the airway with 0.9% saline.
+7. Re-establish ventilation, minimise the oxygen, avoid nitrous oxide.
+8. Check the airway for damage and debris; consider bronchoscopy; re-intubate. Plan ongoing care and consider intensive care; keep the materials and devices; report to the MHRA.
+
+- Prevention limits are in the table and figure above (TSRA ch. 3; de Lima 2018; TSRA Primer).
+
+!fig d60_fire_steps | Airway fire: the drill as pictures, in order. Drawn for these notes from the Association of Anaesthetists QRH card 3-7 (2018)
 
 ## Airway loss during tracheal or carinal surgery
 
@@ -300,6 +396,24 @@ Settings to think of (k20 "Stridor"; Thoracic 12, 15, 18): post-intubation or tr
 
 !fig f76_airway_stents | Airway stents: silicone, uncovered metal, covered metal and the Y-stent (existing figure; Thoracic 12)
 
+### How to do it: rigid bronchoscopy for central airway obstruction
+
+Sources: TSRA ch. 3 (on disk, full text); Tandon, "Rigid bronchoscopy: a general overview", Shanghai Chest 2020;4 (full text read through a summarising tool).
+
+1. **Set-up.** Theatre, general anaesthesia (total intravenous; de Lima 2018 above), a surgeon able to open the neck, tracheostomy set open (card above). Shoulders slightly above the break in the table so the neck extends; tooth guard on the upper teeth; the operator's thumb protects lips and teeth (Tandon 2020).
+2. **Scope.** Adults take the largest scope the airway allows, 6 to 9 mm (TSRA ch. 3); tracheal barrel 33 cm, bronchial barrel 43 cm with distal side holes to ventilate the other lung; the 0 degree telescope is a few centimetres longer than the barrel (Tandon 2020).
+3. **Insertion.** In at right angles to the mouth (vertical), bevel up, just past the tongue, avoiding the teeth; lower it towards parallel with the chest; lift the epiglottis with the tip to see the cords; rotate the barrel 90 degrees so the bevel parts the cords and pass between them; in the upper trachea return the scope to its original position and advance; connect the ventilator once the barrel is in place, usually in the distal trachea (TSRA ch. 3; Tandon 2020).
+4. **Steering.** For the left-sided airways the scope sits at the right corner of the mouth with the head turned to the right; the opposite for the right (TSRA ch. 3).
+5. **Ventilation.** Intermittent or continuous insufflation, jet, or spontaneous (TSRA ch. 3). Controlled ventilation needs mouth packing and caps to limit leaks; inhaled agents are avoided, and contraindicated with jet (Tandon 2020).
+6. **Core-out.** The bevelled barrel, rotated about 90 to 180 degrees, shears the tumour; lateral pressure on the stalk keeps haemostasis; large forceps remove the tissue (Tandon 2020).
+7. **Dilatation.** Serial balloons, smallest first, in 1 mm steps; at least 5 mm beyond the stenosis on each side; about 1 minute for malignant and 2 minutes for benign disease (Tandon 2020).
+
+- Conflict: after the cords, return to the original position (TSRA ch. 3) against a further 90 degrees in the same direction (Tandon 2020).
+- Pitfalls: coring can cause mucosal tears, haemoptysis and obstruction; an unstable cervical spine is the main absolute contraindication; complications about 18% with spontaneous assisted ventilation (Tandon 2020).
+
+!fig d60_rigid_insertion | Rigid bronchoscope from mouth to trachea: position, angles and the 90 degree turn at the cords. Arrangement schematic drawn for these notes from TSRA ch. 3 and Tandon 2020 (Shanghai Chest)
+!fig d60_rigid_work | Rigid bronchoscopy at work: core-out, dilatation and foreign body removal, with what goes wrong. Drawn for these notes from Tandon 2020, TSRA ch. 3 and Bajaj 2021 (J Thorac Dis)
+
 ## Inhaled foreign body
 
 **Recognise:** cough (64.9%), haemoptysis (40.3%), wheeze (35.1%), fever (28.1%); adults often have mild, non-specific symptoms, which delays diagnosis (Ma 2020, BMC Surgery, 57 adults, read through a summarising tool). Right bronchus in 45 of 57, left in 12 (Ma 2020). Chest film normal in 14 of 57; CT is more sensitive for radiolucent objects (Ma 2020).
@@ -324,6 +438,17 @@ Settings to think of (k20 "Stridor"; Thoracic 12, 15, 18): post-intubation or tr
 - Look again after removal: second fragments, granulation, stricture (no source found for a set follow-up interval).
 - Ma 2020 is one retrospective series; no guideline on adult foreign body aspiration was read.
 - Oesophageal foreign bodies are in Thoracic 15.
+
+### How to do it: rigid bronchoscopic removal of an inhaled foreign body
+
+Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021;13:5159-75 (PMC, first 100,000 of 113,173 characters read through a summarising tool). Insertion technique and pictures: rigid bronchoscopy figures in the central airway obstruction card above.
+
+1. **When rigid first.** Children; in adults, favoured with no comorbidity, a failed flexible attempt, a long dwell time or a hard object (Ng et al., cited by Bajaj 2021). Critically ill: rigid scope with the largest barrel; if rigid is not feasible, intubate with a large tube and pass the bronchoscope through it (Bajaj 2021).
+2. **Anaesthesia.** Deep sedation and sometimes neuromuscular block; keep spontaneous ventilation if a large object partly obstructs the trachea (Bajaj 2021).
+3. **Tools.** Forceps, baskets, Fogarty balloon (inflated with 1 to 3 mL saline beyond the object and pulled back to drag it into the central airway), cryoprobe (nitrous oxide, below minus 40 °C, or carbon dioxide) (Bajaj 2021).
+4. **Large objects** may come out en bloc with the tube (Bajaj 2021).
+5. **Afterwards** survey the airway for residual fragments (Bajaj 2021).
+6. **Complications:** bleeding, asphyxiation, trauma to the cords or airway wall (Bajaj 2021). Flexible bronchoscopy succeeded in a pooled 89.6% (range 61 to 100%) in a systematic review (Sehgal, cited by Bajaj 2021).
 
 ## Tracheobronchial injury: blunt and penetrating
 
@@ -413,6 +538,23 @@ Settings to think of (k20 "Stridor"; Thoracic 12, 15, 18): post-intubation or tr
 - Named malposition patterns (too deep, too shallow, wrong side) with their signs: no source read.
 
 !fig d17_olv_shunt | One-lung ventilation: where the shunt comes from, and the desaturation drill (existing figure; Thoracic 7, Atlas draft and ERAS/ESTS 2019)
+
+### How to do it: placing and checking a double-lumen tube
+
+Source: Ashok and Francis, "A practical approach to adult one-lung ventilation", BJA Education 2018;18:69-74 (PMC full text, re-read 13 December 2026 through a summarising tool).
+
+1. **Choose.** A left-sided tube for most cases; a right-sided tube for left-sided surgery (left pneumonectomy, left lung transplant) or a distorted left main bronchus (descending aortic aneurysm, tumour). The right main bronchus is shorter, straighter and wider, and the right upper lobe arises close to its origin.
+2. **Size.** 35, 37, 39 and 41 Fr (French = external diameter in mm x 3). Traditionally 37 for an average woman and 39 for an average man, one size up or down for larger or smaller patients; CT measurement of the left main bronchus is the most accurate.
+3. **Prepare.** Check both cuffs, lubricate; lubricated stylet in the endobronchial lumen.
+4. **Insert.** Direct laryngoscopy; advance until the endobronchial cuff is past the cords, then remove the stylet; rotate 90 degrees towards the side to be intubated; advance until resistance is felt. Depth at the teeth about 12 + height (cm)/10 (for 170 cm, about 29 cm: arithmetic from the formula).
+5. **Cuffs.** Tracheal cuff: the least volume that seals the glottic leak. Bronchial cuff: 1 to 3 mL.
+6. **Clamp test.** (a) Tracheal cuff up: ventilate, both sides heard, capnography. (b) Clamp and disconnect the tracheal limb, inflate the bronchial cuff, ventilate the bronchial lumen: one side only, no leak. (c) Release the clamp: both sides again.
+7. **Fibreoptic check.** Left tube: through the tracheal lumen, the carina with the blue bronchial cuff a thin crest in the left main bronchus, not herniating over the carina. Right tube: also through the bronchial lumen, the side opening (Murphy eye) lined up with the right upper lobe bronchus. Recheck after positioning.
+8. **Malposition** is the commonest problem: from an overinflated bronchial cuff, neck flexion or extension when positioning, and surgical manipulation of the bronchus. An oversized tube causes airway trauma; an undersized one migrates distally.
+9. **Blockers** sit inside a single-lumen tube (coaxial) or beside it (independent), displace more often than double-lumen tubes, and always need a fibreoptic scope.
+
+!fig d60_dlt_insertion | Left double-lumen tube: in, turn, advance, then the three-step clamp test. Drawn for these notes from Ashok and Francis 2018 (BJA Education)
+!fig d60_dlt_position | Where a left and a right double-lumen tube should sit, and the fibreoptic views that confirm it. Arrangement schematic drawn for these notes from Ashok and Francis 2018 (BJA Education)
 
 ## Post-extubation stridor
 
