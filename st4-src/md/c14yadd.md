@@ -823,3 +823,523 @@ Added 13 December 2026, summarising the five sections above (sources as given th
 - "Massive air on the pump?" Stop, clamp both lines, head-down, 100% oxygen, vent or stab the aorta to let air out backwards, retrograde SVC perfusion, de-air and refill, restart cold, raise pressure; steroids, barbiturates (Mills and Ochsner), hyperbaric oxygen if available; report and debrief.
 - "What causes it?" Reservoir run dry, reversed pump head, unexpected return of the heartbeat, poor de-airing, deep pulmonary artery suction, oxygenator failure or detachment, a pressurised reservoir; today add VAVD overpressure.
 - Pitfall: a CO2 blower at an off-pump anastomosis can itself embolise gas into a coronary artery or the LV.
+
+## Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison
+
+Added 13 December 2026. This section compares; it does not repeat the compositions, doses and mechanisms in "Cardioplegia in depth" parts 1 to 5, which it draws on (sources as read there: Custodiol UK SmPC 2024; Edelman 2013 full text; Matte and del Nido 2012; Kim 2014; Lindner 2012 abstract; James 2020; Francica 2021; the 2024 EACTS/EACTAIC/EBCP bypass guideline, ezae354, section 7.5, read in full; and the 2024 EACTS/EACTAIC/EBCP patient blood management guideline as already summarised in this tab, for haemofiltration). New sources for this section: Barbero C, et al. Single-dose St. Thomas versus Custodiol cardioplegia for right mini-thoracotomy mitral valve surgery. J Cardiovasc Transl Res 2023 (PMC9944000), abstract only. Hoyer A, et al. Comparison of del Nido and HTK cardioplegia: an animal study with prolonged ischaemia. Front Cardiovasc Med 2024;11:1457770 (PMC11686485), abstract only. Klaeske K, et al. Life 2025;15:451 and Dieterlen MT, et al. Renal Failure 2025 (same porcine model), abstracts only. Greve D, et al. Custodiol versus del Nido cardioplegia in minimally invasive mitral valve repair: a propensity score-matched study. ICVTS 2026 (PMC12998709), abstract only. Values are for comparison, not prescribing.
+
+### At a glance
+
+| | Custodiol (HTK, Bretschneider) | del Nido | Cold blood (Buckberg 4:1) | St Thomas' No. 2 crystalloid | Warm blood |
+|---|---|---|---|---|---|
+| How it arrests | Very low sodium and calcium; the guideline calls it hyperpolarising | High potassium (depolarising) plus lidocaine and magnesium: "modified depolarizing" (Matte) | High potassium (depolarising), cold | High potassium (16 mmol/L) and magnesium, cold | High potassium at 37°C |
+| Intracellular or extracellular | Intracellular (sodium 15 mmol/L) | Extracellular (Plasma-Lyte base, sodium 140) | Extracellular (blood) | Extracellular (sodium 120) | Extracellular (blood) |
+| Carrier | Crystalloid only | 1 part blood to 4 parts crystalloid | 4 parts blood to 1 part crystalloid | Crystalloid only | Blood; can be near-undiluted (Calafiore: blood from the oxygenator with potassium by syringe pump) |
+| First dose | 1 mL/min per gram of heart, 1.5 to 2 litres over at least 6 to 8 minutes at 6 to 10°C | 20 mL/kg, maximum about 1 litre, over 1 to 2 minutes (10 mL/kg if clamp under 30 min) | Induction potassium about 20 mmol/L; clinical mL/kg not found in a primary source | Dose volume not found in a primary source | Induction 20 to 25 mmol/L potassium at 300 mL/min (James 2020, a review) |
+| How long one dose lasts | "Claimed" up to 3 hours (Edelman); Barbero's abstract says 3 hours; the SmPC gives no single figure | Up to 90 minutes of ischaemia (guideline) | 20 to 30 minutes | Usually reinfused every 30 minutes (Barbero); guideline: cold intermittent every 20 to 30 minutes | Continuous, or interruptions kept under about 10 minutes (James) |
+| Redosing | 1 to 2 minutes (about 200 to 400 mL) if needed (SmPC) | Only for returning activity or a clamp over 3 hours (Matte); after 90 minutes at the surgeon's discretion (Cleveland Clinic) | Built in: every 20 to 30 minutes, then warm terminal reperfusion | Built in: every 20 to 30 minutes; single-shot use is under study (Barbero: "safety of single delivery is unknown") | Built in or continuous; repeat high-potassium dose if activity returns |
+| Haemodilution | Largest: 1.5 to 2 litres of crystalloid in one go; up to 3 litres may enter the circulation (SmPC) | About 1 litre of crystalloid | Least: guideline prefers blood cardioplegia in anaemia, low BSA, CKD and complex cases (IIa B) | Crystalloid with every dose; RCT of 100 patients: crystalloid gave more haemodilution, blood loss and transfusion (guideline) | Least |
+| Sodium | Isotonic hyponatraemia (sodium fell 15 mmol/L in 25 mini-AVRs, Lindner); do not correct it (guideline) | No fall: higher perioperative sodium than Custodiol (Greve 2026); stable in pigs (Hoyer 2024) | No effect stated | No effect stated | No effect stated |
+| Haemofiltration | 2024 blood management guideline (in this tab): high-volume crystalloid (Custodiol/HTK, del Nido) "is usually combined with haemofiltration"; if it is not possible, use a low-crystalloid cardioplegia in anaemia, low BSA, CKD or complex cases | Same guideline statement | Not needed for the cardioplegia itself | Not stated | Not needed for the cardioplegia itself |
+| Shines in | One long uninterrupted arrest: minimally invasive mitral and aortic surgery (Lindner series; MICS network meta-analysis), organ procurement and storage (SmPC indication) | One dose with little interruption in routine valve and CABG; less reperfusion VF (part 5) | Every adult case, including acute occlusion, long or second clamp, energy-depleted hearts and low LVEF (guideline, as the integrated strategy) | The most used extracellular crystalloid (guideline); one dose gave over an hour of protection in selected mini-mitral patients (Barbero) | Normothermic strategies; the Warm Heart trial reported less enzymatic infarction (12.3% v 17.3%) and low output (6.1% v 9.3%), without a mortality difference |
+| Weak spots | Volume, hyponatraemia, long infusion, more reperfusion VF in many series (below and part 5); calcium paradox warning with prolonged warm perfusion (SmPC) | Long clamps, poor RV, low LVEF, second clamp, haemodilution are open questions (guideline) | Interrupts the operation every 20 to 30 minutes; hyperglycaemia and more defibrillation than del Nido in the AVR RCT (part 5) | Multidose; crystalloid load | Warm ischaemia if interrupted or poorly distributed (guideline); 7.7% crossed to cold in the Warm Heart trial for difficulty keeping arrest or flooding of the field |
+
+!fig f93_htk_compare | Custodiol against del Nido in the comparative studies: spontaneous rhythm after declamping and cardioplegia volume, with the trend in clamps over 120 to 180 minutes (drawn for these notes from the abstracts of Kantathut 2023, Duan 2021, Sohn 2025, Yücel 2025 and Hoyer 2024; not a pooled analysis)
+
+### What the two single-dose solutions do differently in the same heart (animal data)
+
+A porcine randomised model (9 versus 9; 90 minutes of arrest, 120 minutes of reperfusion) gave a direct physiological comparison (Hoyer 2024, abstract):
+
+| Measure | HTK | del Nido |
+|---|---|---|
+| Defibrillation needed to restore sinus rhythm | 9 of 9 (100%) | 4 of 9 (44.4%), p 0.03 |
+| Haemoglobin fall after cardioplegia | Larger | Smaller (p under 0.01) |
+| Sodium and chloride | Fell after CPB began and stayed low after reperfusion | Stable |
+| LV systolic and diastolic performance (pressure-volume loops) | Worse | Better (p under 0.05) |
+| ICAM-1 (endothelial dysfunction) | Higher | Lower (p 0.02) |
+| Histology, oxidative stress, mitochondria, apoptosis | No difference | No difference |
+
+The same model found HTK also lowered calcium and raised IL-1β mRNA in the frontal cortex and brain stem (Klaeske 2025), but kidney injury markers did not differ (Dieterlen 2025). These are animal data by one group; they explain the clinical pattern rather than prove clinical harm.
+
+### Reading the comparison
+
+- Custodiol and del Nido are the two single-dose solutions. Both are crystalloid-heavy; Custodiol is roughly twice the volume (median 1800 versus 1000 mL in one valve series, Kantathut 2023, next section) and is the only one that lowers serum sodium.
+- The intracellular versus extracellular distinction explains the sodium fall: an almost sodium-free solution given in litres dilutes plasma sodium, but the solution itself is near-isotonic (275 to 305 mosmol/kg, SmPC), so osmolality is unchanged and the hyponatraemia is isotonic (Lindner; guideline).
+- Blood cardioplegia is the low-dilution choice, which is why the guideline's one specific IIa B is for blood in anaemia, low BSA, CKD and complex cases.
+- Warm blood must be continuous and homogeneous or warm ischaemia follows (guideline): it has no margin for interruption, the opposite end of the spectrum from Custodiol, whose selling point is one long dose.
+
+## Custodiol (HTK) head to head with the other cardioplegias (2): the comparative trials and a viva answer
+
+Added 13 December 2026 from the following, each read as stated. Meta-analyses: Reynolds AC, Asopa S, Modi A, King N. HTK versus multidose cardioplegias for myocardial protection in adult cardiac surgery: a meta-analysis. J Card Surg 2021;36:1334-43 (doi:10.1111/jocs.15397), abstract only (Plymouth repository record). Albadrani M. Histidine-tryptophan-ketoglutarate solution versus multidose cardioplegia: a systematic review and meta-analysis. J Cardiothorac Surg 2022 (doi:10.1186/s13019-022-01891-x; PMC9158226), PMC full text read through an extraction tool (results and discussion). Al-Hasan-Al-Saegh S, et al. Optimizing myocardial protection in minimally invasive cardiac surgeries: a network comparison of del Nido, HTK and blood cardioplegia. J Clin Med 2024;13:6977 (PMC11594564), full text read through an extraction tool, which flagged internal inconsistencies in the paper. Edelman 2013, Gambardella 2020 and Tan 2022 are summarised in "Cardioplegia in depth 5" and not repeated. Primary studies, all abstracts only: Kantathut N, et al. Braz J Cardiovasc Surg 2023 (PMC10550254); Duan L, et al. BMC Cardiovasc Disord 2021 (PMC8683821); Yücel M, et al. Medicina 2025;61:1420 (PMC12388088); Sohn B, et al. PLoS One 2025 (PMC12478951); Lee H, et al. Front Cardiovasc Med 2025 (PMC11893588); Greve 2026 (as above); Abdelhady MA, et al. Ann Card Anaesth 2025 (PMC12591294); Mork C, et al. Mediators Inflamm 2019 (PMC6914981); Barbero 2023 (as above); Aizawa H, et al. Ann Thorac Cardiovasc Surg 2026 (PMC12950296); Mercan I, et al. Braz J Cardiovasc Surg 2020 (PMC7598953); Sen O, et al. Braz J Cardiovasc Surg 2022 (PMC9670357); Si P, et al. Rev Cardiovasc Med 2025 (PMC12516746); Amanov L, et al. Medicina 2026 (PMC12942088); Lee JH, et al. Korean J Thorac Cardiovasc Surg 2015 (PMC4463236).
+
+### HTK against multidose cardioplegia (blood or crystalloid)
+
+| Study | Design | What it found | How to read it |
+|---|---|---|---|
+| Reynolds 2021 | Meta-analysis, 7 RCTs, 804 adults, HTK v multidose | Spontaneous return of rhythm after declamping favoured HTK (OR 2.81, 1.57 to 5.01; I² 0%); mortality OR 1.24 (0.39 to 3.98); bypass time no different; "no other notable" differences | Opposite direction to Edelman 2013 and Gambardella 2020, which found more reperfusion VF with HTK (part 5): the VF signal is inconsistent across syntheses |
+| Albadrani 2022 | Meta-analysis, 12 RCTs, 1327 patients (666 HTK); comparators blood in 7, crystalloid in 5; mainly CABG and mitral | ICU stay 0.09 days shorter and hospital stay 0.51 days shorter (2 trials); CK at 4 to 7 h lower; AF RR 0.82 (0.61 to 1.10), inotropes RR 0.94, troponin I at 4 to 48 h, clamp and bypass time: no difference. Mortality, MI, VF and sodium not pooled; no blood-versus-crystalloid subgroup possible | Small, mostly unblinded trials. Statistically shorter stays measured in hours or half a day; "equivalent" is the fair reading |
+| Mercan 2020 | RCT, 50 isolated CABG, HTK v cold blood | Endothelin-1 higher with cold blood (p under 0.001); flow-mediated dilation better preserved with HTK | Surrogate end points only |
+| Sen 2022 | RCT, 20 mitral or mitral-tricuspid, Custodiol v blood | No difference in clinical events or enzymes; some immunohistochemistry favoured Custodiol | Tiny |
+| Si 2025 | Retrospective, propensity matched; 504 HTK v 188 cold blood (1:4) in combined valve plus CABG | Less AKI and AF, lower troponin I and CK-MB at 48 to 72 h, shorter ventilation and ICU stay with HTK; MI no different | Observational; single centre |
+| Lee 2015 | Retrospective, 225 AVR for AS: ante-plus-retrograde cold blood v antegrade HTK v retrograde cold blood | No difference in early or late outcomes; groups differed at baseline | Observational |
+
+### HTK against del Nido (the real modern choice)
+
+| Study | Design | What it found |
+|---|---|---|
+| Abdelhady 2025 | Double-blind RCT, 58 adults, modified del Nido v Custodiol | Troponin I at 24 h lower with del Nido (median 2.9 v 3.6 µg/L), also CK-MB; faster arrest, less VF at declamping, fewer inotropes, shorter ventilation and stays |
+| Greve 2026 | Propensity matched, 778 minimally invasive mitral repairs (from 2490) | del Nido: lower CK and CK-MB (most in the first 24 h), lower inotrope score at 6 h, higher sodium, fewer cardioversions for ventricular arrhythmia (all p under 0.001); major complications similar; 30-day mortality 0% in both |
+| Kantathut 2023 | Retrospective, 71 valve operations, Ringer's lactate-based del Nido (37) v HTK (34) | VF after declamping 13.5% v 55.9%; volume 1000 v 1800 mL (medians); red cell transfusion 34.3% v 61.1%; hospital stay 6 v 7 days; peak troponin T, AF, mortality and 3-year survival no different |
+| Duan 2021 | Retrospective, propensity matched 73 pairs, complex valve surgery with expected ischaemia over 90 min | Enzymes no different; spontaneous rhythm 88% v 52%; severe arrhythmia 12% v 26%; higher stroke volume and output, fewer transfusions, shorter ICU stay with del Nido; the advantage weakened when the clamp exceeded 120 min |
+| Yücel 2025 | Retrospective, propensity matched 160 v 160, clamp 90 min or more | del Nido: less volume, fewer transfusions, less VF. HTK: lower sodium, but lower troponin I and less IABP use when the clamp exceeded 180 min, and lower injury markers at 120 to 150 min. Authors: del Nido for shorter operations, HTK may protect better in long clamps |
+| Sohn 2025 | Retrospective, inverse probability weighted, 370 isolated AVR, bloodless del Nido v HTK | Spontaneous sinus rhythm 75.2% v 40.0%; low output 1.7% v 9.4%; first lactate lower; in-hospital mortality 0.9% v 1.2% (no difference) |
+| Lee 2025 | Retrospective, 72 matched pairs, minimally invasive surgery, bloodless del Nido v HTK | No difference in early outcomes, lactate or 2-year survival (98.6% v 97.2%) |
+| Brzeska 2026 | RCT, 100 AVR | Summarised in part 5: similar enzymes, more defibrillation and acidosis with HTK |
+
+### HTK in minimally invasive surgery, where it is most used
+
+| Study | Design | What it found |
+|---|---|---|
+| Al-Hasan-Al-Saegh 2024 | Network meta-analysis, 15 studies, 2282 patients (2 RCTs, 11 retrospective) | No difference in in-hospital mortality (DN v HTK OR 1.42, 0.28 to 7.23; blood v HTK OR 3.21, 0.13 to 80.84). Re-exploration lower with HTK than blood (OR 10.84 for blood) and than del Nido (OR 3.20). del Nido ranked first for clamp and bypass time, IABP, low output, renal failure and stroke; defibrillation comparisons rested on single studies. The paper contradicts itself on the direction of the AF and hospital-stay differences |
+| Mork 2019 | Inverse probability weighted, 184 mitral repairs by right thoracotomy, Custodiol (123) v St Thomas' 2 (61) | Peak hs-troponin T higher with Custodiol (geometric mean 716 v 561, p 0.047), CK also higher; complications no different |
+| Barbero 2023 | Prospective observational, propensity weighted, single-shot St Thomas' (39) v Custodiol (25), all clamps over 45 min | Markers no different; VF on resumption of activity more frequent with Custodiol (p 0.01) |
+| Aizawa 2026 | Retrospective: Custodiol in minimally invasive mitral repair (98) v repeated cold blood at sternotomy (70) | CK-MB lower in the minimally invasive Custodiol group; LVEF the same. Approach and solution are confounded |
+| Amanov 2026 | Retrospective, inverse probability weighted, 543 mini-AVR: Buckberg, Calafiore, Custodiol, St Thomas' | New AF far lower with Custodiol and Calafiore than Buckberg and St Thomas'; mortality and stroke the same. The abstract gives two different sets of AF figures (2.0% v 31.2% in results; 3.8% v 28.5% in conclusions), so quote the direction, not the number |
+
+### What the evidence adds up to
+
+1. No study or synthesis shows a mortality difference between HTK and blood, crystalloid or del Nido.
+2. Against del Nido, HTK consistently uses more volume, lowers sodium and (in every del Nido comparison above) gives more VF at declamping. Biomarkers favour del Nido in routine-length clamps.
+3. The one signal for HTK is in very long clamps: Yücel (over 180 min) and Duan (del Nido's edge fading over 120 min). Both are retrospective.
+4. Against multidose blood, HTK is equivalent on hard outcomes; whether it causes more or less reperfusion VF depends on which synthesis you read.
+5. Most HTK-versus-del Nido data are retrospective, single-centre and from minimally invasive or valve practice.
+
+### Viva: "Which cardioplegia would you choose, and why?"
+
+Built only from the sourced points above and in parts 1 to 5.
+
+- Opening principle: "There is no single best solution. The 2024 EACTS/EACTAIC/EBCP guideline asks for protection tailored to the patient, pathology and complexity rather than a fixed house solution (I C)."
+- Anaemic, small, CKD or complex patient: "Blood cardioplegia, to limit haemodilution (IIa B). If I use a high-volume crystalloid such as Custodiol or del Nido, I plan haemofiltration."
+- Routine CABG or AVR with a clamp under about 90 minutes: "del Nido, one dose of 20 mL/kg up to a litre. Compared with Custodiol it gives less volume, keeps sodium normal, less VF at declamping and lower enzymes in the comparisons I know, with no mortality difference."
+- Minimally invasive mitral repair: "A single-dose solution so that I do not interrupt the operation through a small incision. Both Custodiol and del Nido are used; the largest matched series (778 patients) favoured del Nido on enzymes, sodium and ventricular arrhythmia, with identical clinical outcomes."
+- Expected very long single clamp (complex multivalve, root and arch work): "Custodiol is a reasonable choice: one dose is claimed to last up to three hours, and retrospective data suggest it holds up better than del Nido beyond 120 to 180 minutes. I would still redose if activity returns, and expect isotonic hyponatraemia, which I would not correct."
+- Acute occlusion, shock, energy-depleted or poor ventricle, or a second clamp: "The integrated Buckberg strategy (warm induction, cold multidose, warm reperfusion), which the guideline lists for these cases; the single-dose solutions are least tested here."
+- Heart procurement: "Custodiol is licensed for organ preservation; the transplant comparisons are retrospective (part 2)."
+- If asked about Custodiol's downsides: "Large volume over at least 6 to 8 minutes, haemodilution, sodium falls by about 15 mmol/L, more reperfusion VF than del Nido, and the SmPC itself says benefit over risk for procedures under 90 minutes is not confirmed."
+
+## Types of bypass and extracorporeal support (1): the family, open conventional bypass, partial versus total, and MiECC types I to IV
+
+Added 13 December 2026 from: Wahba A, Kunst G, De Somer F, et al. 2024 EACTS/EACTAIC/EBCP guidelines on cardiopulmonary bypass in adult cardiac surgery. Eur J Cardiothorac Surg 2025;67:ezae354, sections 4.1, 4.2, 5.3, 5.6, 9.1 and 9.8, read in full from the PDF text on disk. Anastasiadis K, Murkin J, Antonitsis P, et al. Use of minimal invasive extracorporeal circulation in cardiac surgery: principles, definitions and potential benefits. A position paper from the Minimal invasive Extra-Corporeal Technologies international Society (MiECTiS). Interact Cardiovasc Thorac Surg 2016;22:647-62 (doi:10.1093/icvts/ivv380; PMC4892134), PMC full text read through an extraction tool (first 100,000 of 152,000 characters, which hold the definitions, types, recommendations and anticoagulation sections); written by MiECC proponents. TSRA Review on disk, ch. 49 (bypass), 80 (thoracoabdominal aneurysm) and 92 (atrial septal defect). Mora-Mangano C, Chow JL, Kanevsky M. Cardiopulmonary bypass and the anesthesiologist, chapter 22 of a cardiac anaesthesia textbook (edition not shown), course PDF hosted by McGill University, read through an extraction tool (first 100,000 of 105,000 characters). Troncone MJ, Hong JC. Descending thoracic and thoracoabdominal aortic aneurysm repair using deep hypothermic circulatory arrest. Vessel Plus 2023;7:14, full text read through an extraction tool. What the tab already holds on the circuit, disposables, reservoirs, assisted drainage, MiECC evidence and recommendations (CPB guideline parts 1, 2 and 9.1, blood management sections) is not repeated.
+
+### The family at a glance
+
+!fig f93_bypass_family | The kinds of extracorporeal support used in cardiac and aortic surgery, sorted by what they drain, where they return blood and whether they contain an oxygenator and a reservoir (arrangement schematic drawn for these notes from the 2024 bypass guideline, the MiECTiS 2016 position paper, TSRA ch. 49 and 80, Mora-Mangano and Millar 2016; no single source gives this classification)
+
+| Type | Drains from | Returns to | Oxygenator | Venous reservoir and cardiotomy suction | Typical use |
+|---|---|---|---|---|---|
+| Conventional open CPB | Right atrium or cavae (or femoral vein) | Aorta (or femoral or axillary artery) | Yes | Yes: open hard-shell reservoir, blood-air contact | Almost all on-pump cardiac surgery |
+| MiECC (types I to IV) | As CPB | As CPB | Yes | No reservoir in types I and II; soft bag in III; open circuit on standby in IV; cell salvage instead of suction | CABG first, now all procedures (guideline) |
+| Left heart bypass | Left atrium or pulmonary vein | Femoral artery or distal aorta | Usually no | Usually no; cell saver | Descending and thoracoabdominal aorta |
+| Partial femoro-femoral bypass | Femoral vein | Femoral artery | Yes | Not stated in the source | Descending and thoracoabdominal aorta (TSRA ch. 80) |
+| Right heart bypass | Right atrium | Pulmonary artery | No | No | Beating-heart CABG; RV support |
+| VA ECMO | Vein | Artery | Yes | No | Heart and lung failure, post-cardiotomy shock |
+| VV ECMO | Vein | Vein | Yes | No | Lung failure only |
+
+### Conventional open bypass
+
+!fig f93_open_cpb | Conventional open bypass circuit: gravity (or vacuum-assisted) venous drainage into an open hard-shell reservoir that also takes cardiotomy suction and vent blood, arterial pump, membrane oxygenator with heat exchanger, arterial filter and aortic return, with the separate cardioplegia line (schematic drawn for these notes from TSRA ch. 49 and the 2024 bypass guideline, sections 4 and 5)
+
+- "Open" means the venous reservoir is open to air: venous blood falls by gravity into a hard-shell reservoir with a pressure relief valve, and shed blood and vent blood join it through cardiotomy suction (guideline 5.3; TSRA ch. 49). The guideline's reference definition of conventional CPB (CECC) is a roller pump, an uncoated open hard-shell reservoir, a prime of at least 1500 mL and no dedicated suction blood management.
+- The reservoir is the safety buffer: it lets the perfusionist see and manage volume, absorb sudden venous return or air, and take back shed blood. The price is blood-air contact and the shed-blood load that drive inflammation and coagulopathy (guideline 5.3 and 9.1; detail already in this tab).
+- Anticoagulation: full heparin, ACT over 480 s as the accepted threshold with uncoated equipment and cardiotomy suction (guideline 9.3, already in this tab).
+
+### Total versus partial bypass
+
+| | Total (complete) bypass | Partial bypass |
+|---|---|---|
+| Meaning | The systemic venous return is drained to the machine, which supplies the circulation: "full CPB" drains the right heart and returns to the aorta (Mora-Mangano); with caval snares this is "complete venous isolation" (TSRA ch. 92) | Only part of the venous return is drained (femoral cannula), or the machine takes part of the left-heart return (left heart bypass); the native heart and lungs carry the rest (Mora-Mangano; Troncone 2023) |
+| How it is set up | Bicaval cannulation with caval snares "for complete venous isolation" when the right atrium is opened, as for an atrial septal defect (TSRA ch. 92) | Single femoral venous cannula: femoral cannulas "do not permit complete drainage of systemic venous blood", so only partial CPB may be achieved (Mora-Mangano). Left heart bypass and partial femoro-femoral bypass for the descending aorta are partial by design (TSRA ch. 80; Mora-Mangano) |
+| Lungs | Not relied on for gas exchange; the oxygenator does it | Still needed for the blood the heart ejects: left heart bypass relies on the lungs, which single-lung ventilation may impair (Troncone 2023) |
+| Problems | Snares and purse strings must not obstruct the cavae (TSRA ch. 49) | Depends on the native heart and on lung gas exchange for the blood that is not drained (Troncone 2023) |
+| Weaning | Arterial flow is reduced while venous drainage is reduced, so the heart fills and ejects (TSRA ch. 49): every wean passes through a partial phase | Partial femoral bypass can be converted to full bypass (adding right axillary arterial cannulation) and cooled for circulatory arrest, at the cost of full heparin (Troncone 2023) |
+
+Cannula choice follows from this (TSRA ch. 49): a dual- or triple-stage cannula has its proximal holes in the right atrium and distal holes in the inferior cava; bicaval single-stage cannulation is the alternative, and it is snared when the right atrium is to be opened (ch. 92).
+
+### MiECC: the four types (MiECTiS 2016)
+
+MiECTiS defines MiECC as a combined surgical, anaesthetic and perfusion strategy, not just a circuit. Core parts: closed circuit, biologically inert coated surfaces, reduced prime, centrifugal pump, membrane oxygenator, heat exchanger, cardioplegia system, venous air removal and shed-blood management. The types are cumulative:
+
+| Type | Adds | What it made possible |
+|---|---|---|
+| I | Closed extracorporeal life support-type circuit that can deliver cardioplegia | Mainly CABG |
+| II | A venous bubble trap or venous air-removing device | Safer CABG; aortic valve surgery. Type II is the minimum for a system to count as MiECC |
+| III | A soft-bag (soft-shell) reservoir for volume management | Aortic valve and other intracardiac operations |
+| IV | Modular (hybrid): type III plus a second, open circuit (hard-shell venous reservoir and cardiotomy suction) on standby, used only when needed | Complex or unexpected cases; all procedures |
+
+!fig f93_miecc_types | MiECC types I to IV side by side: each adds one element to the closed core circuit (venous air trap, soft-bag reservoir, then a standby open circuit), with what each made possible (drawn for these notes from the MiECTiS 2016 position paper and the 2024 bypass guideline, section 9.1)
+
+Optional add-ons named by MiECTiS: pulmonary artery, pulmonary vein and aortic root vents, soft or hard reservoirs, "smart" suction and arterial line filtration. The 2024 guideline adds that modular type IV was endorsed separately in 2023 and that without a venous reservoir a venous filter or bubble trap with an arterial line filter is advisable (already in this tab).
+
+What changes for the team without a reservoir (MiECTiS):
+- Air: entrapment or an air lock in the venous line is why the bubble trap was added (type II); significant air entrainment blocking the circuit "could be resolved immediately by a skilled perfusionist". Fewer gaseous microemboli reach the arterial line than with conventional CPB.
+- Volume: the patient's own venous capacitance becomes the reservoir. Avoid excess fluid; use table tilt (Trendelenburg or reverse) and low-dose vasoactive drugs.
+- Venting: from type II onward vents are used, and ventricular dilatation from poor off-loading is anticipated.
+- Conversion: in one 50-patient modular series, 4% were converted from type III to type IV.
+- Concerns about safety, dilatation, loss of a bloodless field and air embolism are, in the authors' words, largely anecdotal, but they also call for high-volume data and a registry.
+
+MiECTiS recommendations against the 2024 guideline:
+
+| Claim | MiECTiS 2016 (consensus) | 2024 EACTS/EACTAIC/EBCP guideline |
+|---|---|---|
+| Less haemodilution, bleeding and transfusion | I A | MiECC-like optimisation I B; MiECC over CECC to reduce transfusion IIa B (blood management) |
+| Less postoperative AF | I A | IIa B (after CABG) |
+| Renal and myocardial protection | I A | Not recommended on these grounds; a 60-patient RCT found no kidney benefit |
+| Less inflammation, fewer cerebral microemboli, better neurocognition | IIa B | Not graded |
+| Lower heparin with shorter ACT | IIb B | Low-ACT strategy "can be considered" with closed coated circuits |
+| Mortality | IIb B (30-day benefit suggested in CABG) | 2021 meta-analysis of 42 RCTs: no benefit for mortality, stroke, MI or renal failure individually |
+
+- Evidence MiECTiS cites: a 24-RCT meta-analysis (2770 patients) with mortality 0.5% versus 1.7% (p 0.02); an RCT of 252 versus 248 favouring MiECC for transfusion, AF (p 0.03) and major adverse events (p 0.02); cost savings in every country studied, from €297 (Germany) to €1590 (Netherlands) per patient.
+- Anticoagulation (MiECTiS): low-dose unfractionated heparin with point-of-care monitoring; ACT targets 300 to 350 s for CABG and 400 to 450 s for valve and complex surgery; serial ACT during bypass is mandatory; reverse with protamine.
+- Read it this way: the society that promotes MiECC grades its benefits as I A; the guideline, weighing the larger and later trials (including COMICS, stopped at 1071 of 3500), keeps only I B for MiECC-like optimisation and IIa B for AF and transfusion.
+
+## Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants
+
+Added 13 December 2026 from: TSRA Review on disk, ch. 49, 68 (minimally invasive) and 80 (thoracoabdominal aneurysm), read in full for these passages. Troncone and Hong 2023 and Mora-Mangano (as in part 1). Papanikolaou D, Savio C, Zafar MA, et al. Left atrial to femoral artery full cardiopulmonary bypass: a novel technique for descending and thoracoabdominal aortic surgery. Int J Angiol 2020;29:19-26 (PMC7054066), PMC full text read through an extraction tool (methods, results, discussion). Abstracts only: Huang L, et al. Modular multifunctional left heart bypass circuit with ultrafiltration in thoracoabdominal aneurysm repair. Front Cardiovasc Med 2022 (PMC9534546); Cook V, et al. Modified circuit for left-sided heart bypass in thoracoabdominal surgery. Ann Thorac Surg Short Rep 2024 (PMC11708587); Murzi M, et al. Antegrade and retrograde arterial perfusion strategy in minimally invasive mitral-valve surgery: a propensity score analysis on 1280 patients. Eur J Cardiothorac Surg 2013 (PMID 23404687); Sromicki J, et al. Comparison of cannulation strategies for minimally invasive mitral valve surgery. ICVTS 2026 (PMC13390282); Petersen J, et al. Front Cardiovasc Med 2022 (PMC9561617); Elhassan H, et al. J Cardiovasc Dev Dis 2022 (PMC8879712); Kruse J, et al. FAMI trial protocol, J Clin Med 2023 (PMC10455070); Barbero C, et al. J Cardiovasc Dev Dis 2024 (PMC11594776); Toomasian JM, Aboul-Hosn W. Perfusion 2000 (PMID 11131216); Porat E, et al. Ann Thorac Surg 2000 (PMID 10800817); Edgerton JR, et al. On-pump beating heart surgery offers an alternative for unstable patients undergoing CABG. Heart Surg Forum 2004 (PMID 14980839). The 2024 bypass guideline text on peripheral cannulation (section 5.1), the step-by-step femoral cannulation for minimally invasive mitral surgery (Cardiac 1) and the aortic guideline recommendations on distal perfusion (Cardiac 6) are already in the notes and are linked, not repeated.
+
+### Left heart bypass (for descending and thoracoabdominal aortic surgery)
+
+!fig f93_left_heart_bypass | Left heart bypass for descending aortic repair: oxygenated blood drained from the left atrium or a pulmonary vein by a centrifugal pump (no oxygenator, no reservoir) and returned to the femoral artery or distal aorta, so the heart perfuses the upper body above the clamp and the pump perfuses the cord, viscera and legs below it; optional side lines for selective visceral and renal perfusion (schematic drawn for these notes from TSRA ch. 80, Troncone 2023, Papanikolaou 2020 and the operative notes already in Cardiac 6)
+
+What it is: blood already oxygenated by the patient's lungs is taken from the left heart and pumped beyond the aortic clamp. TSRA ch. 80 describes it as partial bypass "using the left atrium as the outflow and the femoral artery or descending aorta as the inflow" (outflow and inflow named from the patient's side).
+
+| Element | Detail | Source |
+|---|---|---|
+| Drainage | Left atrium or pulmonary vein (all 50 traditional cases in one series used a pulmonary vein; a 24 Fr right-angle cannula in the superior or inferior vein) | TSRA ch. 80; Papanikolaou 2020 |
+| Return | Femoral artery (72%), distal aorta (26%) or iliac artery in the same series | Papanikolaou 2020 |
+| Pump | Centrifugal; no oxygenator; shed blood through a cell saver | Papanikolaou 2020 |
+| Heparin | "Moderate heparinization (1 mg/kg)"; notes elsewhere call it low-dose | TSRA ch. 80; Cardiac 6 |
+| Pressure | Distal perfusion pressure of at least 60 mmHg is "widely reported" to protect the cord; centrifugal pumps reach it readily | Troncone 2023 |
+| Temperature | Permissive mild hypothermia 32 to 34°C | TSRA ch. 80 |
+| Organ lines | Selective catheters to the visceral and renal arteries from the same circuit | Troncone 2023; Cardiac 6 |
+| What it does | Decompresses the aorta above the clamp and perfuses beyond it | Troncone 2023 |
+
+Advantages: less heparin than full bypass; simple; perfusion of cord, viscera and kidneys during sequential clamping (TSRA ch. 80; Papanikolaou; Huang 2022 abstract: no oxygenator means less heparin and less bleeding).
+
+Disadvantages (Troncone 2023; Papanikolaou 2020):
+- No venous reservoir, so little buffer for sudden blood loss.
+- Limited ability to cool and rewarm.
+- Depends on the patient's lungs for gas exchange, which one-lung ventilation may impair.
+- Shed blood comes back only after cell-saver processing, which delays it and loses clotting factors.
+
+Variants and alternatives:
+
+| Option | Main points | Source |
+|---|---|---|
+| Left heart bypass with an oxygenator (left atrium to femoral artery "full CPB") | Full heparin, roller pump, pump suckers, venous reservoir, kinetic-assisted left atrial drainage. 14 patients against 50 historical left heart bypass: red cells 2.21 v 5.88 units (p 0.004); clamp 66.9 v 50.6 min; AF 50% v 20%; 30-day mortality 7.1% v 14% and paraplegia 0 v 6% (neither significant); re-exploration 21.4% v 6% (not significant); different eras and more coronary disease in the oxygenator group | Papanikolaou 2020 |
+| Modular left heart bypass circuit | Heat exchanger and ultrafilter built in, lines for visceral and renal perfusion and rapid infusion, and reserved lines for a quick switch to conventional bypass; 26 thoracoabdominal repairs: in-hospital and 30-day mortality 15.4%, paraparesis 4%, stroke 4%, dialysis 12% | Huang 2022 (abstract) |
+| ECMO-like left heart bypass circuit | Left heart bypass can be run with a full CPB circuit or a VA ECMO circuit, each with drawbacks; a modified ECMO-like circuit allowed lower ACT targets while keeping blood conservation and visceral perfusion | Cook 2024 (abstract) |
+| Partial femoro-femoral bypass with an oxygenator | Alternative to left heart bypass; can be converted to full bypass and cooled for circulatory arrest, at the cost of full heparin | TSRA ch. 80; Troncone 2023 |
+| Deep hypothermic circulatory arrest | When a proximal clamp site cannot be dissected safely; an LV vent through the left pulmonary veins helps, especially with aortic regurgitation | TSRA ch. 80 |
+| Clamp-and-sew | Quicker; paraplegia associated with clamp-and-sew and with clamp times of 30 minutes or more in the AAST study | Cardiac 6 |
+
+The 2024 EACTS/STS aortic guideline (in Cardiac 6) recommends left heart bypass or partial femoro-femoral bypass according to experience for open thoracoabdominal repair (IIa C).
+
+### Peripheral cannulation set-ups (femoro-femoral, axillary, jugular)
+
+!fig f93_peripheral | Peripheral set-up for minimally invasive mitral surgery: long multistage femoral venous cannula to the cavo-atrial junction (with an optional jugular cannula and vacuum-assisted drainage) and femoral arterial return with retrograde aortic flow, against right axillary return with antegrade flow; aortic occlusion by transthoracic clamp or endo-balloon (schematic drawn for these notes from TSRA ch. 68, the femoral cannulation steps in Cardiac 1 and the 2024 bypass guideline sections 5.1 and 9.8)
+
+- Venous: a single femoral cannula often gives incomplete drainage (Mora-Mangano), which is why vacuum- or kinetic-assisted drainage and an extra jugular cannula are used (guideline 9.8 and Cardiac 1, already in the notes).
+- Arterial: femoral return perfuses the aorta retrogradely, up the descending aorta and round the arch. Retrograde perfusion is associated with cerebral atheroembolism, particularly with atherosclerosis (Petersen 2022), which is the basis of the stroke debate.
+- Aortic occlusion: transthoracic clamp through a right axillary incision, or an endo-balloon that also delivers antegrade cardioplegia but must stay precisely placed; higher stroke in some series (TSRA ch. 68).
+
+Retrograde (femoral) against antegrade arterial perfusion in minimally invasive mitral surgery:
+
+| Study | Design | Result |
+|---|---|---|
+| Murzi 2013 | Retrospective, propensity adjusted, 1280 first-time right minithoracotomy mitral operations; 13% retrograde, 87% antegrade (central aortic) | Retrograde: stroke 5% v 1% (p 0.002), delirium 14% v 5%, aortic dissection 1.7% v 0%; retrograde an independent predictor of stroke (OR 4.28) |
+| Sromicki 2026 | Two centres, 823 patients: aortic 32%, open femoral 48%, percutaneous femoral 20% | 30-day death or stroke 2.3%, no difference aortic v femoral (OR 1.16, 0.41 to 3.16); aortic cannulation had fewer access-site complications (composite OR 0.46) and less delirium (OR 0.51); open and percutaneous femoral the same |
+| Petersen 2022 | 50 right axillary (severe aortic atherosclerosis, higher risk) v 50 femoral | No stroke in either group; one intraoperative aortic dissection with axillary |
+| Elhassan 2022 | 596 retrograde femoral perfusion, age 70 or over v under 70, matched | Older patients had no more neurological complications |
+| FAMI | Multicentre RCT protocol, 848 planned: axillary v femoral; CT screens out calcified iliofemoral vessels | Primary end point stroke within 7 days; results not reported in the protocol |
+| Barbero 2024 | 285 redo mitral operations with femoral perfusion and endo-aortic clamp | Mortality 3.9%, stroke 2.1%; avoids re-entry and adhesiolysis |
+
+How to read it: retrograde perfusion carries a stroke risk that CT screening of the aorta and iliofemoral vessels is meant to reduce (Cardiac 1 and the FAMI protocol); with screening, recent series find similar stroke rates and the difference shifts to access-site complications.
+
+### Right heart bypass
+
+- What it is: blood drained from the right atrium and pumped into the pulmonary artery, bypassing the right ventricle only; the lungs still oxygenate and the left heart still ejects. No oxygenator or reservoir.
+- Why: lifting the beating heart for lateral and posterior grafts obstructs right heart flow. In sheep, 90° displacement cut cardiac output by 46% and systemic pressure by 20% and raised central venous pressure by 137%; a right atrium to pulmonary artery cannula pump raised output by 67% and lowered venous pressure by 49% (Porat 2000, abstract).
+- A miniature system: coaxial atrial cannula, miniature centrifugal pump on the field, circuit volume about 30 mL, flow 1 to 6 L/min (Toomasian 2000, abstract).
+- Clinical use: in a 4733-patient CABG practice, 129 (2.7%) had right heart assist; on-pump patients stayed longer than off-pump or right-heart-assisted patients (Edgerton 2004, abstract).
+- The same right atrium to pulmonary artery configuration as a temporary RVAD is covered in Cardiac 15.
+
+### Bypass with circulatory arrest and selective cerebral perfusion (brief)
+
+Bypass with circulatory arrest is used for arch work and for a proximal descending aorta that cannot be clamped. Temperatures, safe times and selective antegrade or retrograde cerebral perfusion are in "CPB guideline 2024, section 10" in this tab and in Cardiac 6. For the descending aorta, circulatory arrest replaces left heart bypass when the proximal aorta cannot be clamped (TSRA ch. 80); partial femoral bypass can be converted to it (Troncone 2023).
+
+### Beating-heart variants (links)
+
+Off-pump surgery, on-pump beating heart and fibrillatory techniques are in "Myocardial protection without cardioplegia" in this tab. One added comparison: in Edgerton's practice (2000 to 2002), on-pump beating-heart patients (7.7%) were the sickest (shock, resuscitation, salvage, dialysis, preoperative balloon pump); mortality 4.4% against 3.5% arrested on-pump and 2.3% off-pump (p 0.04, unadjusted). The authors suggest normothermic on-pump beating-heart surgery for shock, resuscitation, redo, recent MI, low EF or unstable arrhythmias (abstract).
+
+## Types of bypass and extracorporeal support (3): bypass versus VA and VV ECMO, anticoagulation by circuit, and viva lines
+
+Added 13 December 2026 from: Millar JE, Fanning JP, McDonald CI, McAuley DF, Fraser JF. The inflammatory response to extracorporeal membrane oxygenation (ECMO): a review of the pathophysiology. Crit Care 2016;20:387 (doi:10.1186/s13054-016-1570-4; PMC5125043), PMC full text read through an extraction tool. Table 1 ("Differences between CPB and ECMO") of a review in J Thorac Dis 2018;10(Suppl 8):S931-46 (doi:10.21037/jtd.2018.03.116; PMC5934120), the table alone read (the page did not show the title or authors). Moser B, et al. Lung transplantation for idiopathic pulmonary arterial hypertension on intraoperative and postoperatively prolonged ECMO. Eur J Cardiothorac Surg 2018 (PMC5848802), abstract only. MiECTiS 2016, Troncone 2023, Papanikolaou 2020 and TSRA ch. 80 as in parts 1 and 2; the 2024 bypass and blood management guidelines as already summarised in this tab. Indications, cannulation, targets, troubleshooting and trials for ECMO are in Cardiac 15 ("ECMO: veno-venous or veno-arterial" and "VA ECMO management") and are not repeated.
+
+### The circuit difference in one line
+
+ECMO is a closed circuit with no venous reservoir and no cardiotomy suction, built to run for days to weeks on low-dose heparin; CPB is an open circuit with a reservoir and suction, built to run for minutes to hours on full heparin that is then reversed (Millar 2016; J Thorac Dis 2018 Table 1).
+
+!fig f93_cpb_ecmo | Conventional bypass, VA ECMO and VV ECMO side by side: where blood is drained and returned, which components each circuit has (reservoir, cardiotomy suction, oxygenator, heat exchanger) and the heparin and ACT ranges reported for each (drawn for these notes from Millar 2016, J Thorac Dis 2018 Table 1 and the bypass and ECMO sections already in Cardiac 14 and 15)
+
+| Feature | Conventional CPB | ECMO (VA or VV) | Source |
+|---|---|---|---|
+| Duration | Minutes to hours | Days to weeks | Millar |
+| Venous reservoir | Yes | No | Both |
+| Cardiotomy suction and vents into the circuit | Yes: an air-blood interface from suction, venting and reservoirs | No: closed circuit, which may lessen inflammation | Millar |
+| Prime | Large | Small | J Thorac Dis |
+| Pump | Roller or centrifugal | Centrifugal ("now ubiquitous") | Both |
+| Oxygenator | Short-term | Short- or long-term | J Thorac Dis |
+| Coating | Optional (coated circuits allow a lower ACT: Cardiac 14) | Heparin or heparin-like coatings common | Millar |
+| Temperature | Can cool the patient | Cooling capability limited | J Thorac Dis |
+| Heparin bolus | 300 to 400 U/kg (J Thorac Dis); 300 to 500 U/kg (Millar) | 50 to 100 U/kg (J Thorac Dis); 40 to 80 U/kg (Millar) | Both |
+| Target ACT | Over 480 s | 160 to 200 s | J Thorac Dis |
+| Reversal | Protamine at the end | Protamine avoided during and after ECMO | Millar |
+| Pulsatility | Non-pulsatile | Variable, depending on mode and native heart | Millar |
+| Haemodilution | Present | Present, to a lesser degree | Millar |
+| Ischaemia-reperfusion | Part of the operation (cross-clamp) | Not inherent | Millar |
+| Patients | Usually chronic disease, not acutely unwell | Usually critically ill | Millar |
+
+VA against VV is a difference of return site only: VA returns to an artery and supports heart and lungs; VV returns to a vein and supports the lungs only (Cardiac 15, with the figure there).
+
+### What "no reservoir" means in practice
+
+Three circuits in these notes run without a venous reservoir: MiECC types I and II, standard left heart bypass and ECMO. The sources make the same points about each:
+- Volume buffer: the patient's venous capacitance replaces the reservoir; avoid excess fluid and use positioning and vasoactive drugs (MiECTiS, for MiECC); left heart bypass has no venous reservoir to absorb losses (Troncone).
+- Shed blood cannot be sucked straight back: cell salvage replaces cardiotomy suction in MiECC (guideline 9.1); left heart bypass relies on a cell saver, with delayed return and loss of clotting factors (Papanikolaou).
+- Air: venous air must be trapped before the pump (MiECC type II onward: bubble trap or air-removal device).
+- In return, the closed circuit avoids the air-blood interface and allows less heparin (Millar; MiECTiS).
+
+### Heparin and ACT by circuit
+
+| Circuit | Heparin | ACT target | Source |
+|---|---|---|---|
+| Conventional CPB | 300 to 600 IU/kg | Over 480 s accepted, particularly with uncoated equipment and suction; 300 to 600 s depending on method | 2024 bypass and blood management guidelines (in this tab) |
+| MiECC (closed, coated) | Low-dose, point-of-care guided | 300 to 350 s for CABG; 400 to 450 s for valve and complex surgery (IIb B for lower dose) | MiECTiS 2016 |
+| Left heart bypass without oxygenator | "Moderate" 1 mg/kg | Not stated in the sources read | TSRA ch. 80 |
+| Left heart bypass with oxygenator, or partial femoro-femoral bypass | Full heparin | Not stated | Papanikolaou 2020; Troncone 2023 |
+| Right heart bypass (beating-heart CABG) | Not stated in the abstracts read | Not stated | None |
+| ECMO | 50 to 100 U/kg (40 to 80 U/kg in Millar); can be held for bleeding (Cardiac 15) | 160 to 200 s | J Thorac Dis 2018; Millar 2016 |
+
+### Intraoperative ECMO instead of bypass
+
+In lung transplantation for idiopathic pulmonary arterial hypertension, one centre used intraoperative VA ECMO instead of bypass in 41 patients and continued it after the operation (median 2.5 days): survival at 90 days, 1, 3 and 5 years was 92.7%, 90.2%, 87.4% and 87.4%, against 83.9%, 77.4%, 77.4% and 77.4% in 31 patients without the prolonged support (p 0.189; abstract). The lung transplant tab (Thoracic 14) has the wider discussion.
+
+### Choosing a circuit: pros and cons
+
+| Circuit | For | Against |
+|---|---|---|
+| Conventional open CPB | Full control of volume, temperature and shed blood; works for every operation | Blood-air contact, shed blood, large prime, full heparin: more inflammation, haemodilution and bleeding (guideline 9.1) |
+| MiECC | Less haemodilution and transfusion, less AF after CABG (guideline IIa B); lower heparin possible | Venous air, volume management and venting need a trained team; type IV needed for open-chamber and complex work |
+| Left heart bypass | Distal perfusion with less heparin; no oxygenator | No reservoir, little cooling, lungs must work; shed blood delayed |
+| Partial femoro-femoral bypass | Oxygenator and reservoir; convertible to full bypass and arrest | Full heparin |
+| Right heart bypass | Keeps output up when the heart is displaced off-pump | Evidence limited to animal work, a device report and one practice series (abstracts) |
+| VA ECMO | Days to weeks of heart and lung support on low heparin | Cannot cool much; no suction or reservoir; LV distension and limb ischaemia (Cardiac 15) |
+| VV ECMO | Lung support without arterial cannulation | No circulatory support |
+
+### Viva lines
+
+- "What is MiECC?" "A closed, coated, low-prime circuit with a centrifugal pump and no open venous reservoir; cell salvage replaces cardiotomy suction. MiECTiS types: I is the closed ECLS-type circuit for CABG; II adds a venous bubble trap and is the minimum to count as MiECC; III adds a soft-bag reservoir for intracardiac surgery; IV is modular, with an open circuit on standby. The 2024 guideline gives MiECC-like optimisation I B and MiECC for AF after CABG IIa B."
+- "How do ECMO and bypass circuits differ?" "ECMO is closed: no reservoir, no cardiotomy suction, centrifugal pump, coated circuit, small prime, limited cooling; heparin 50 to 100 U/kg with ACT 160 to 200 s and no protamine. Bypass has a reservoir and suction, can cool, and needs 300 to 400 U/kg with ACT over 480 s, reversed with protamine."
+- "What is left heart bypass and why use it?" "Left atrium or pulmonary vein to femoral artery or distal aorta through a centrifugal pump, usually without an oxygenator, with moderate heparin (1 mg/kg in TSRA). It decompresses the aorta above the clamp and keeps cord, viscera and legs perfused below it, ideally at a distal pressure of 60 mmHg or more. Its weaknesses are no reservoir, little cooling and dependence on the lungs."
+- "Partial versus total bypass?" "Total: all venous return to the machine, with caval snares when the right heart is opened. Partial: some blood still goes through the heart and lungs, as with a single femoral venous cannula, left heart bypass or femoro-femoral bypass for the descending aorta, and during every wean."
+- "Femoral or central arterial cannulation for a mini mitral?" "Retrograde femoral perfusion was linked to more stroke (5% v 1% in a 1280-patient series), so screen the aorta and iliofemoral vessels with CT and choose axillary or central cannulation if they are diseased. With screening, recent two-centre data show similar death or stroke, but more access-site complications with femoral cannulation; the FAMI RCT is testing axillary against femoral."
+
+## Deep hypothermic circulatory arrest in diagrams 1: why cold protects, the temperature names and the safe clock
+
+Added 13 December 2026 from: McCullough JN, Zhang N, Reich DL, et al. Cerebral metabolic suppression during hypothermic circulatory arrest in humans. Ann Thorac Surg 1999;67 (PMID 10391334; doi:10.1016/s0003-4975(99)00441-5), abstract only; full text not accessible. Ehrlich MP, McCullough JN, Zhang N, et al. Effect of hypothermia on cerebral blood flow and metabolism in the pig. Ann Thorac Surg 2002 (PMID 11834009; doi:10.1016/s0003-4975(01)03273-8), abstract only. Yan TD, Bannon PG, Bavaria J, et al. Consensus on hypothermia in aortic arch surgery. Ann Cardiothorac Surg 2013 (PMID 23977577; PMC3741830), PMC full text read through a web extraction tool (two passes: definitions, then every number with its reference). Englum BR, Andersen ND, Husain AM, Mathew JP, Hughes GC. Degree of hypothermia in aortic arch surgery. Ann Cardiothorac Surg 2013;2(2):184-93 (PMC3741845), PMC full text read through the extraction tool. Ziganshin BA, Elefteriades JA. Deep hypothermic circulatory arrest. Ann Cardiothorac Surg 2013;2(3):303-15, journal HTML full text read through the extraction tool (its metabolic figure is an image and was not read). Cui Y, Liu X, Xiong J, et al. Cardiopulmonary bypass for total aortic arch replacement surgery: a review of three techniques. Front Cardiovasc Med 2023;10:1109401 (PMC10098116), journal full text read in part (first 100,000 of 139,000 characters). Ergin MA, Uysal S, Reich DL, et al. Temporary neurological dysfunction after deep hypothermic circulatory arrest. Ann Thorac Surg 1999;67 (PMID 10391333), abstract only. The 2024 EACTS/EACTAIC/EBCP bypass guideline lines already in this tab (section 10) are built on, not repeated. Figures drawn for these notes.
+
+### Why cooling protects the brain
+
+- The brain is about 2% of body weight but uses about 20% of resting oxygen consumption (Ziganshin 2013). With no flow, injury follows two routes: energy failure with lactate and acidosis, and glutamate release driving calcium entry through NMDA channels; hypothermia damps both (Ziganshin 2013). The 2024 guideline's list (lower metabolic rate, less glutamate, less calcium influx, fewer reactive oxygen species) is in Cardiac 19.
+- Q10 is the ratio of metabolic rates at temperatures 10°C apart. McCullough measured it in 37 adults cooled for arrest (carotid flow probe plus jugular bulb and arterial saturations): human cerebral Q10 2.3. In pigs (brain probe, cooled to 8°C) Q10 was 2.46 (Ehrlich 2002).
+- The fall per degree: 5 to 7% per °C (Ziganshin 2013; Cui 2023); 6 to 7% per °C in the guideline. Both fit a Q10 of about 2 (see the viva arithmetic in Cardiac 19).
+
+### How much metabolism is left when cold
+
+| Temperature | Cerebral O2 use, % of 37°C | Source |
+|---|---|---|
+| 28°C | 50% (pigs) | Ehrlich 2002 |
+| 25°C | 37% (humans) | McCullough 1999, as quoted by Yan 2013 |
+| 20°C | 24% (humans) | as above |
+| 18°C | 19% (pigs); 34% (dogs, Mezrow model); 12 to 25% (review range) | Ehrlich 2002; Englum 2013; Ziganshin 2013 |
+| 15°C | 16% (Yan's quotation); 17% (McCullough abstract) | McCullough 1999 |
+| 10°C | 11% (humans) | McCullough via Yan 2013 |
+| 8°C | 11% (pigs) | Ehrlich 2002 |
+
+The point for the viva: the curve flattens. Going from 37 to 25°C removes almost two thirds of demand; going from 20 to 15°C removes only another 8 percentage points (Yan 2013). That is why the guideline says further cooling below 25 to 28°C gives less gain, and why "deep" does not mean "safe for long".
+
+!fig f94_cmro2 | Cerebral oxygen use against temperature in humans (McCullough 1999, values as quoted by Yan 2013) and pigs (Ehrlich 2002), beside the Yan 2013 consensus safe arrest windows for each temperature band; lines join reported points only (drawn for these notes)
+
+### The safe clock
+
+- McCullough's logic: if 5 minutes of arrest is safe at 37°C and protection is purely metabolic, the predicted safe arrest at 15°C is only 29 minutes. He concluded shorter arrests and lower temperatures than then used might be needed (abstract).
+- Yan 2013 consensus, citing McCullough, gives approximate safe arrest times without cerebral perfusion: profound (14°C or less) 30 to 40 min; deep (14.1 to 20°C) 20 to 30 min; moderate (20.1 to 28°C) 10 to 20 min; mild (28.1 to 34°C) under 10 min.
+- Cui 2023: safe window from about 5 min at 37°C to about 25 min at 18°C; beyond 25 min the risk of neurological dysfunction rises. TSRA ch. 75: 18°C nasopharyngeal for 30 to 45 min of cooling gives EEG quiescence and about 30 to 40 min of safe arrest. The guideline caps isolated deep arrest at 30 to 40 min.
+- Electrocerebral silence comes at very different temperatures in different people: Stecker found it between 12.5 and 27.2°C (mean 17.3°C) (Englum 2013). This is the case for EEG-guided cooling rather than a fixed number.
+
+### Stroke rises with arrest time (deep arrest alone)
+
+| Arrest duration | Stroke | Source |
+|---|---|---|
+| Up to 30 min | 4% | Cui 2023 (citing a DHCA series, its ref. 29) |
+| 30 to 44 min | 7.5% | as above |
+| 45 to 59 min | over 10% | as above |
+| 60 to 120 min or more | up to 14.6% | as above |
+| Yale, all ascending and arch (n = 394, mean 31 min, range 10 to 66) | 3.1% | Ziganshin 2013 |
+| Yale, arrest over 45 min | 13.1% | Ziganshin 2013 |
+
+Yale judged two thirds of its strokes embolic on CT and attributed part of the long-arrest excess to more complex disease. Its 21-item cognitive questionnaire showed no decline after DHCA. Its view: DHCA under 40 min (probably 60) is safe (Ziganshin 2013).
+
+!fig f94_stroke_clock | Stroke rate by duration of deep hypothermic arrest without cerebral perfusion (Cui 2023, citing a DHCA series) and the Yale series overall against arrests over 45 minutes (Ziganshin 2013); bars from zero (drawn for these notes)
+
+### Two kinds of brain injury
+
+- Stroke: focal, mostly embolic infarcts.
+- Temporary neurological dysfunction (TND): confusion, agitation or delirium that resolves, without focal signs. Ergin 1999 (71 elective thoracic aortic patients with full testing): TND in 28.1%. Patients with a greater than 50% decline in memory, motor and attention tests at one week had TND in 63% against 12% (P = 0.0006), and poor one-week scores predicted continued deficits at six weeks. TND is a marker of real, lasting injury, not a benign event (abstract).
+- Englum 2013 (review): major neurological morbidity after arch repair 3 to 5% elective and 9 to 13% non-elective.
+
+### Naming the temperature
+
+The tab already has the guideline categories (Table 3). The two schemes differ in site and in how "moderate" is split:
+
+| Band | Yan 2013 consensus (nasopharyngeal) | CPB guideline 2024 Table 3 and EACTS/STS 2023 Table 6 (core: rectal or bladder) |
+|---|---|---|
+| Profound | 14°C or less | not used |
+| Deep | 14.1 to 20°C | 14.1 to 20°C (EACTS/STS: 20°C or less) |
+| Low-moderate | (moderate 20.1 to 28°C, one band) | 20.1 to 24°C |
+| High-moderate | | 24.1 to 28°C |
+| Mild | 28.1 to 34°C | 28.1 to 34°C (EACTS/STS: over 28°C) |
+
+- Site matters. Yan 2013 recommends the nasopharynx as the practical stand-in for brain temperature in arch surgery; bladder lags behind it, slightly warmer while cooling and much cooler while rewarming, and, like rectal, is poorly suited to cases with circulatory arrest. The guidelines take core temperature as the reference for lower-body arrest and ask for both sites (I, C). Yale cools by bladder temperature alone (Ziganshin 2013): be ready to defend whichever your unit uses.
+- Griepp's first series (1975): four arch replacements cooled to a mean oesophageal 14°C with a mean 43 min of cerebral ischaemia; three of four survived to discharge (Englum 2013).
+
+!fig f94_ladder | The 2013 consensus temperature bands (nasopharyngeal) beside the 2023 and 2024 guideline bands (core), with where trials and named practices sit (drawn for these notes from Yan 2013, the CPB guideline 2024 Table 3, EACTS/STS 2023 Table 6, GOT ICE 2024, Kazui 2013, de la Cruz 2012, TSRA ch. 75 and Englum 2013)
+
+## Deep hypothermic circulatory arrest in diagrams 2: running the case, the circuit, cerebral perfusion and acid-base
+
+Added 13 December 2026 from: Ziganshin BA, Elefteriades JA. Ann Cardiothorac Surg 2013;2(3):303-15 (journal HTML full text, read through a web extraction tool). Kazui T. Total arch replacement with separated graft technique and selective antegrade cerebral perfusion. Ann Cardiothorac Surg 2013;2(3):353-7 (doi:10.3978/j.issn.2225-319X.2013.05.05), journal HTML full text read through the extraction tool. de la Cruz KI, Coselli JS, LeMaire SA. Open aortic arch replacement: a technical odyssey. J Extra Corpor Technol 2012;44(1):P42-7 (PMC4557447), PMC full text read through the extraction tool. Ueda Y. A reappraisal of retrograde cerebral perfusion. Ann Cardiothorac Surg 2013;2(3):316-25 (PMC3741850), PMC full text read through the extraction tool. Hughes GC, Chen EP, Browndyke JN, et al. GOT ICE. Circulation 2024;149(9):658-68 (PMC10922813), PMC full text read (main text; supplementary methods not available). Yan 2013, Englum 2013 and Cui 2023 as in part 1. Goldstein C, Richter E. pH-stat vs alpha-stat. OpenAnesthesia (updated 31 August 2026), read online. Chatzopoulou G, et al. Comparison of clinical outcomes between alpha-stat and pH-stat strategies during hypothermic circulatory arrest: a systematic review. Cureus 2025;17(7):e87279 (PMID 40755621), abstract only. StatPearls, Neuroanatomy, Circle of Willis (updated 24 July 2023), read online. TSRA ch. 49 and 75 (on disk). Guideline lines are in section 10 above.
+
+### The case, step by step
+
+| Step | What happens | Source |
+|---|---|---|
+| Cannulate | Antegrade arterial inflow preferred: right axillary via an 8 to 10 mm side graft (allows unilateral ACP by clamping the innominate), or direct aortic. Yale still uses femoral when the descending aorta is clean; Kazui used the ascending aorta unless epiaortic scanning showed atheroma | Guideline 10.1; TSRA ch. 75; Ziganshin 2013; Kazui 2013 |
+| Venous drainage | Two-stage right atrial cannula; bicaval if RCP is planned (the IVC cannula is clamped during RCP); LV vent through the right superior pulmonary vein (Kazui) | Ziganshin 2013; Kazui 2013; Ueda 2013 |
+| Monitor | Nasopharyngeal and core temperature (I, C); bilateral NIRS (I, C); EEG or BIS; Kazui adds optional jugular bulb saturation and transcranial Doppler | Guideline; Kazui 2013 |
+| Cool | Only once bypass is established; heat exchanger to arterial inflow gradient 10°C or less. Time: Yale 30 to 40 min to 18 to 19°C (bladder); TSRA 30 to 45 min to 18°C; Englum's series cooled to EEG silence where EEG was available, for at least 50 min, or to nasopharyngeal under 18°C; GOT ICE median 42 min (deep) against 31 (high-moderate), P < 0.001 | Guideline 10.2; Ziganshin 2013; TSRA ch. 75; Englum 2013; GOT ICE |
+| Proximal work while cooling | Root and proximal repair can be done during cooling, or finished during rewarming | TSRA ch. 75 |
+| Adjuncts | Yale packs the head in ice and gives steroids to all patients before bypass; drug evidence (steroids IIb C, thiopental IIb B) is in section 10.4 above | Ziganshin 2013; guideline 10.4 |
+| Arrest | At target temperature stop the pump and open the arch. Then: nothing (DHCA alone), ACP, or RCP. Draining the patient's circulating volume into the venous reservoir at this point is standard practice but was not found stated in a source read for these notes | TSRA ch. 75 |
+| Distal repair | Distal anastomosis as fast as possible; with ACP the ischaemia is confined to the lower body | TSRA ch. 75 |
+| Reperfuse | Restart body flow through a graft side branch (Kazui, Coselli) or the axillary line once the innominate is unclamped. GOT ICE gave 5 min of cold reperfusion before rewarming; EACTS/STS: hypothermic perfusion before rewarming (IIa, C) | Kazui 2013; de la Cruz 2012; GOT ICE; Cardiac 6 |
+| Rewarm | Only after the arch work is done; slowly; outlet under 37°C; avoid hyperthermia; emboli are commoner during rewarming. Yale about 60 min with a blood-to-bath gradient under 10°C to avoid protein denaturation; GOT ICE median rewarming 96 to 102 min | Guideline 10.2; Ziganshin 2013; GOT ICE |
+
+!fig f94_timeline | Temperature (nasopharyngeal and bladder) and pump flow through a circulatory arrest case: cool, arrest with or without cerebral perfusion, cold reperfusion, rewarm and wean, with the limits at each step; curve shapes illustrative (drawn for these notes from the CPB guideline 2024, EACTS/STS 2023, Yan 2013, TSRA ch. 75, Ziganshin 2013 and GOT ICE 2024)
+
+### What the circuit does
+
+- DHCA alone: pump off, lines clamped; the brain has only its temperature.
+- Antegrade (ACP): the arterial line keeps perfusing the brain. Coselli's group, at about 22 to 24°C nasopharyngeal, turn the systemic flow down to 10 mL/kg/min through the right axillary graft and put a bulldog clamp on the innominate (right-sided ACP); a balloon catheter in the left carotid adds left-sided flow. In their 55-patient series cerebral arrest time was zero, median systemic arrest 65 min and median lowest nasopharyngeal temperature 22.0°C (de la Cruz 2012). Kazui ran ACP from a separate roller pump at 10 mL/kg/min to a mean pressure of about 40 mmHg, cannulating the divided innominate and left carotid under vision and clamping the left subclavian, with rectal temperature 25°C and alpha-stat (Kazui 2013). The guideline range is 10 to 15 mL/kg/min with right radial 40 to 80 mmHg; GOT ICE used 5 to 15 mL/kg/min, inflow 12 to 14°C, right radial 50 to 70 mmHg.
+- Retrograde (RCP): the arterial and venous lines are reversed so oxygenated blood goes up the SVC cannula; the IVC cannula is clamped (guideline; Ueda 2013). Pressure: Ueda kept internal jugular pressure under 20 mmHg; dog work showed maximal return at 25 mmHg and oedema at 30; Estrera kept SVC pressure under 25 mmHg with flow often under 500 mL/min. The internal jugular veins have valves in about 90% of people (competent in 85% of cadavers), and much retrograde blood may run off through azygos and IVC collaterals (Ueda 2013). Only 3 to 5% returns through the arch vessels (guideline).
+- What each can and cannot do: ACP cannot wash out debris or air; RCP can flush debris and air and keeps the brain cold, but its metabolic support is uncertain (Cui 2023; Ueda 2013). Cui 2023: ACP reported safe up to about 80 min with deep hypothermia; little evidence supports RCP beyond 50 min.
+
+!fig f94_circuits | The circuit during arrest in deep arrest alone, unilateral antegrade cerebral perfusion and retrograde perfusion via the SVC, with targets for each; arrangement schematic (drawn for these notes from the CPB guideline 2024 section 10.1, Kazui 2013, de la Cruz 2012 and Ueda 2013)
+
+### Unilateral or bilateral ACP: the circle of Willis
+
+- The ring: one anterior communicating artery (ACoA) joins the two anterior cerebral arteries; each anterior cerebral runs back to its internal carotid; each posterior communicating artery (PCoA) joins the carotid termination to the posterior cerebral; the posterior cerebrals arise from the basilar, which is formed by the two vertebrals. It lets anterior and posterior circulations cross-fill when one inflow is lost (StatPearls 2023).
+- Unilateral ACP from the right axillary or innominate perfuses the right carotid and right vertebral directly; the left hemisphere must fill across the ACoA and through the basilar and left PCoA (Cui 2023: unilateral ACP perfuses the opposite hemisphere through the circle of Willis).
+- The ring is complete in only a minority. Hypoplasia, most often of a communicating artery, is the commonest variant; ACoA duplication up to 18%, fenestration up to 21% (StatPearls 2023). The figures for aortic patients (arch anomalies in 50%; possible hypoperfusion with unilateral ACP in 9% of these; left PCoA aplastic or hypoplastic in 35.6%) are in Cardiac 6.
+- Hence: image the circle before arch surgery; watch left NIRS or EEG on unilateral ACP; go bilateral (left carotid balloon catheter, left subclavian occluded against steal) or trilateral if the ring is incomplete (guideline 10.1 and 10.2.1; EACTS/STS IIa C, Cardiac 6). Cui 2023 adds contralateral tympanic temperature and transcranial Doppler as triggers to add the second side. GOT ICE needed to convert unilateral to bilateral in only 2 of 273 (0.7%).
+
+!fig f94_willis | Why unilateral antegrade perfusion usually reaches both hemispheres through a complete circle of Willis, and why an absent ACoA with a hypoplastic left PCoA leaves the left MCA territory under-perfused; schematic, patient's right on the left (drawn for these notes from StatPearls 2023, the CPB guideline 2024, EACTS/STS 2023 as in Cardiac 6 and Cui 2023)
+
+### Alpha-stat and pH-stat: the mechanism
+
+The guideline recommendation (alpha-stat, IIa B) and the f6 comparison cards are in Cardiac 14 and 19. The mechanism (OpenAnesthesia 2026 unless stated):
+
+- Cooling raises gas solubility, so in a closed system PaCO2 and PaO2 fall and pH rises.
+- Alpha-stat: gases measured at 37°C and not corrected for patient temperature; aim for normal values at 37°C, which means the cold patient is in relative respiratory alkalosis. "Alpha" is the fraction of histidine imidazole groups protonated (pKa about 6.8, so about 0.55 at pH 7.4), which this strategy keeps roughly constant. It preserves cerebral autoregulation and may reduce microemboli; the cost is less uniform brain cooling.
+- pH-stat: CO2 is added to the sweep gas (the guideline allows CO2 for this, section 4.4) so that the temperature-corrected pH is normal. The extra CO2 dilates cerebral vessels: more cerebral flow, faster and more even cooling, right shift of the oxygen curve. The cost: lost autoregulation, hyperaemia and more microemboli.
+- Who gets which: adults alpha-stat, including DHCA; neonates and infants (especially cyanotic, immature autoregulation) pH-stat. Chatzopoulou 2025 (7 studies, adult and paediatric) found pH-stat cooled faster with better cerebral oxygen delivery in children, alpha-stat kept autoregulation and had fewer neurological deficits in adults, and suggested pH-stat while cooling then alpha-stat while rewarming (abstract).
+
+!fig f94_alpha_ph | What happens to CO2 in cold blood and how alpha-stat and pH-stat each read it, with the chain of effects on cerebral flow, cooling and emboli and who each is used for (drawn for these notes from OpenAnesthesia 2026, the CPB guideline 2024 sections 4.4 and 10.3, and the Chatzopoulou 2025 abstract)
+
+## Deep hypothermic circulatory arrest in diagrams 3: risks, the evidence (GOT ICE) and choosing a strategy
+
+Added 13 December 2026 from: Hughes GC, Chen EP, Browndyke JN, et al. Cognitive Effects of Body Temperature During Hypothermic Circulatory Arrest Trial (GOT ICE): a randomized clinical trial comparing outcomes after aortic arch surgery. Circulation 2024;149(9):658-68 (doi:10.1161/circulationaha.123.067022; PMC10922813), PMC full text read (main text; the main numbers checked in a second pass). Abjigitova D, Notenboom ML, Veen KM, et al. Optimal temperature management in aortic arch surgery: a systematic review and network meta-analysis. J Card Surg 2022 (PMID 36378895; PMC10098497), abstract only. Tian DH, Wan B, Bannon PG, et al. A meta-analysis of deep hypothermic circulatory arrest versus moderate hypothermic circulatory arrest with selective antegrade cerebral perfusion. Ann Cardiothorac Surg 2013 (PMID 23977575; PMC3741839), abstract only. Ganapathi AM, Hanna JM, Schechter MA, et al. Antegrade versus retrograde cerebral perfusion for hemiarch replacement with DHCA. J Thorac Cardiovasc Surg 2014 (PMID 24908350; PMC4336168), abstract only. Ueda 2013, Cui 2023, Ziganshin 2013 and Englum 2013 as in parts 1 and 2. 2024 EACTS/EACTAIC/EBCP bypass guideline, section 10.2, re-read on disk (for the confidence intervals). Parissis H, et al. J Cardiothorac Surg 2011;6:153 (letter), abstract only.
+
+### What deep arrest costs
+
+| Risk | What the sources say |
+|---|---|
+| Stroke | Rises with arrest time (part 1); mostly embolic. Pooled ORs below |
+| Temporary neurological dysfunction | 28% in Ergin's elective series; a marker of lasting deficit (part 1). Okita 2001 (60 patients): TND 33.3% with RCP against 13.3% with ACP (Ueda 2013) |
+| Coagulopathy and bleeding | DHCA associated with coagulopathy, inflammation and organ dysfunction (guideline; TSRA ch. 75). GOT ICE: median blood products 2102 mL deep, 1744 low-moderate, 1442 high-moderate (P = 0.04), without more re-exploration |
+| Longer bypass | Cooling and rewarming add bypass time (TSRA ch. 75; Cui 2023); GOT ICE cooling 42 against 31 min |
+| Lower body: cord, kidneys, gut | ACP and RCP perfuse only the brain; the lower body is ischaemic in all three methods, so visceral complications are similar (Cui 2023). After arch surgery Cui quotes spinal ischaemia or paraplegia 4 to 25%, dialysis 6 to 18%, AKI 19 to 45% (ranges from series); GOT ICE paraplegia 1.1% deep, 0% in the warmer arms (P = 0.38). Less renal failure with moderate arrest when arrest is under 30 min (guideline) |
+| Brain structure | GOT ICE MRI (Duke patients): every group lost grey matter volume and cortical thickness after arrest, with no difference by temperature |
+
+### The evidence at a glance
+
+Pooled odds ratios (CPB guideline 2024, sections 10.1 and 10.2; confidence intervals read from the guideline text):
+
+| Comparison | Outcome | OR (95% CI) |
+|---|---|---|
+| ACP v DHCA alone | Stroke; operative death | 0.62 (0.51 to 0.75); 0.63 (0.51 to 0.76) |
+| RCP v DHCA alone | Stroke; operative death | 0.66 (0.54 to 0.82); 0.57 (0.45 to 0.71) |
+| ACP v RCP | Transient dysfunction | 0.85 (0.69 to 1.04) |
+| MHCA + ACP v DHCA (15 studies) | Death; stroke | 0.64 (0.49 to 0.83); 0.62 (0.49 to 0.79) |
+| DHCA v MHCA; DHCA v mild HCA (Abjigitova) | Stroke | 1.46 (1.19 to 1.78); 1.50 (1.14 to 1.98) |
+| Colder (mean 20.3°C) v warmer (26.5°C) arrest with ACP (18 studies, 1215 patients) | Death | 1.39 (1.04 to 1.86) |
+
+- The guideline quotes the Abjigitova meta-analysis as 24 studies; the paper's abstract says 34 studies (12,370 patients in both).
+- Tian 2013 (nine comparative studies): stroke significantly lower with moderate arrest plus selective ACP; no difference in TND, death, renal failure or bleeding (abstract).
+- RCP in practice: Ganapathi 2014 (single-centre hemiarch with DHCA, 80 propensity-matched pairs): no difference in early or late outcomes between RCP and ACP, with shorter operating time for RCP (abstract). Usui 2012 (2209 ACP, 583 RCP): propensity-matched TND 3.0% against 5.8% and dialysis 1.6% against 4.2%, ACP against RCP. Coselli: in-hospital death 3.9% with RCP against 17.2% without (Ueda 2013). Safi 2011 (1193 patients): with arrest over 40 min, stroke 1.7% with RCP against 30% without (Ueda 2013).
+- Most of this is observational: the tables show association, not proof.
+
+!fig f94_forest | Pooled odds ratios with 95% confidence intervals for ACP, RCP and warmer arrest against deep arrest alone, on a log scale (drawn for these notes from the meta-analyses quoted in the CPB guideline 2024, sections 10.1 and 10.2, including Abjigitova 2022)
+
+### GOT ICE: the randomised trial of temperature
+
+| Item | Detail |
+|---|---|
+| Design | Single-blind RCT, 4 US aortic centres, August 2016 to December 2021; 282 randomised, 273 operated, 251 with 4-week cognitive data |
+| Patients | Elective hemiarch (about 90 to 93%) or total arch via sternotomy, all with HCA plus ACP |
+| Arms | Deep 20.0°C or less; low-moderate 20.1 to 24.0°C; high-moderate 24.1 to 28.0°C |
+| Brain perfusion | Cold unilateral ACP via right axillary or innominate; 5 to 15 mL/kg/min; inflow 12 to 14°C; right radial 50 to 70 mmHg; switch to bilateral in 0.7% |
+| Times (median) | Lower-body arrest 16 to 17 min and ACP 15 to 17 min in all arms; cooling 42 (deep), 35 (low-moderate), 31 min (high-moderate) |
+| Primary end point | Global cognitive change, baseline to 4 weeks: low-moderate non-inferior to deep (lower bound -0.15 against margin -0.20); deep against high-moderate no difference (P = 0.32) |
+| Secondary | Verbal memory better kept with deep than high-moderate (P = 0.036); non-inferiority of low-moderate for verbal memory not shown |
+| Safety | Stroke 4.3, 3.4 and 3.3% (P = 0.93); 30-day death 1.1, 3.4 and 0% (P = 0.15); delirium, ventilation, renal failure and quality of life no different; blood products lowest with high-moderate (P = 0.04) |
+| Limits | Mostly short hemiarch arrests; 8% lost to follow-up; surgeon chose the cannulation site; MRI at one site |
+| Authors' conclusion | Low-moderate hypothermia may be preferred; the verbal memory signal and the MRI losses need more work |
+
+!fig f94_gotice | GOT ICE: stroke, 30-day death, blood products and cooling time in the deep, low-moderate and high-moderate arms, with the primary end point and protocol; bars from zero, each panel on its own scale (drawn for these notes from Hughes 2024)
+
+### Choosing a strategy
+
+!fig f94_decision | Choosing temperature and cerebral protection for arch surgery by extent and expected arrest time, with what applies to every case; arrangement schematic from the CPB guideline 2024 (sections 10.1 to 10.4) and the EACTS/STS 2023 guideline and Takagi meta-analysis as summarised in Cardiac 6, not a published algorithm (drawn for these notes)
+
+### Other uses of deep arrest (viva extras)
+
+- Besides arch surgery: pulmonary endarterectomy for chronic thromboembolic disease, massive air on the arterial line, caval extension of renal cell carcinoma (level IV) and difficult SVC or IVC trauma (Parissis 2011, abstract). Air embolism management is in the bypass emergencies section above.
+- Congenital: Norwood stage I under DHCA or ACP with moderate hypothermia by centre preference (TSRA ch. 106); truncus with interrupted arch cooled to 18°C with regional cerebral perfusion via an innominate graft (TSRA ch. 109). pH-stat is favoured in neonates (part 2).
+
+### Viva lines
+
+- "Why does cooling protect?" Lower cerebral metabolic rate (Q10 about 2.3 in humans), less glutamate and calcium entry. But metabolism is still about 16 to 24% of normal at 15 to 20°C, so the clock still runs.
+- "How long can you arrest at 18°C?" About 30 to 40 min by TSRA and the guideline; Yan's consensus says 20 to 30 min for deep; McCullough's model predicts 29 min even at 15°C. Over 45 min, Yale's stroke rate was 13.1%.
+- "Why not just go colder?" Diminishing metabolic return, longer bypass, coagulopathy, inflammation; meta-analyses link deep arrest to more stroke and death than moderate arrest with ACP, and GOT ICE found low-moderate non-inferior for cognition with less transfusion at high-moderate.
+- "Unilateral or bilateral?" Unilateral works through a complete circle of Willis; image the circle, watch bilateral NIRS, add the left carotid (and subclavian) if the ring is incomplete, desaturation occurs, or arrest is long.
+- "RCP: what limits it?" Pressure (keep internal jugular about 20 mmHg, no more than about 25), jugular valves and venous run-off; only 3 to 5% returns through the arch vessels. It flushes debris and air and keeps the brain cold.

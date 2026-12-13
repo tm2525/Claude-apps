@@ -11812,6 +11812,802 @@ def f92_massive_air():
     return svg(y + 70, b)
 
 
+# ---- figs_F93.py
+
+
+
+def _f93_f93_rect(x, y, w, h, cls, rx=6):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _f93_f93_pump(cx, cy, lab='Pump', r=20, cls='b0'):
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" class="f-{cls}"/>' + T(cx, cy + 4, lab, 'f-s')
+
+
+def _f93_f93_path(d, cls='f-l', arrow_end=True, dash=False):
+    m = ' marker-end="url(#ah)"' if arrow_end else ''
+    s = ' stroke-dasharray="5 4"' if dash else ''
+    return f'<path d="{d}" class="{cls}" style="fill:none"{m}{s}/>'
+
+
+def f93_bypass_family():
+    """Classification of extracorporeal support by drainage, return, oxygenator and reservoir."""
+    b = T(12, 22, 'Extracorporeal support: what it drains, where it returns, what it contains', 'f-h', 'start')
+    b += box(250, 34, 220, 36, 'Extracorporeal support', 'b1', 'f-h')
+    b += arrow(300, 70, 140, 96) + arrow(360, 70, 360, 96) + arrow(420, 70, 590, 96)
+    b += box(10, 98, 250, 36, 'Drains the right side (veins)', 'b0', 'f-h')
+    b += box(270, 98, 180, 36, 'Drains the left heart', 'b0', 'f-h')
+    b += box(460, 98, 250, 36, 'Right heart to pulmonary artery', 'b0', 'f-h')
+    # right-side family
+    b += arrow(70, 134, 70, 156) + arrow(200, 134, 200, 156)
+    b += box(10, 158, 120, 36, ['Returns to', 'an artery'], 'track', 'f-s')
+    b += box(140, 158, 120, 36, ['Returns to', 'a vein'], 'track', 'f-s')
+    b += arrow(70, 194, 70, 212) + arrow(200, 194, 200, 212)
+    b += box(10, 214, 120, 176, ['Open CPB', '(reservoir,', 'suction)', '', 'MiECC', '(closed, coated)', '', 'VA ECMO', '(closed, days)'], 'ok', 'f-s')
+    b += box(140, 214, 120, 176, ['VV ECMO', '', 'Lungs only;', 'native heart', 'pumps'], 'ok', 'f-s')
+    # left heart family
+    b += arrow(360, 134, 360, 156)
+    b += box(270, 158, 180, 36, ['Returns to femoral', 'artery or distal aorta'], 'track', 'f-s')
+    b += arrow(360, 194, 360, 212)
+    b += box(270, 214, 180, 176, ['Left heart bypass', 'usually no oxygenator,', 'no reservoir,', 'moderate heparin', '', 'Variant: with', 'oxygenator and', 'full heparin'], 'ok', 'f-s')
+    # right heart bypass
+    b += arrow(585, 134, 585, 212)
+    b += box(460, 214, 250, 176, ['Right heart bypass', 'RA to PA pump, no oxygenator;', 'lungs and left heart still work', '', 'Beating-heart CABG when', 'lifting the heart obstructs', 'right heart flow'], 'ok', 'f-s')
+    # bottom strip: total vs partial
+    b += box(10, 404, 340, 62, ['Total: all venous return to the machine', '(bicaval, snared when the right heart is', 'opened)'], 'b1', 'f-s')
+    b += box(370, 404, 340, 62, ['Partial: heart and lungs still carry part of', 'the output (single femoral cannula, left heart', 'or fem-fem bypass, every wean)'], 'b1', 'f-s')
+    b += T(12, 486, 'Arrangement schematic. Sources: 2024 bypass guideline; MiECTiS 2016; TSRA ch. 49, 80, 92; Mora-Mangano; Millar 2016.', 'f-s', 'start')
+    return svg(498, b)
+
+
+def f93_open_cpb():
+    """Conventional open bypass circuit with reservoir, suction, vents and cardioplegia."""
+    b = T(12, 22, 'Conventional open bypass: the reservoir and suction make it "open"', 'f-h', 'start')
+    b += f'<ellipse cx="110" cy="240" rx="78" ry="60" class="f-b1"/>' + T(110, 236, 'Heart', 'f-h') + T(110, 254, '(RA, cavae, aorta)', 'f-s')
+    # cardiotomy reservoir top left, suction from heart
+    b += _f93_f93_rect(40, 44, 130, 54, 'warn', 8) + T(105, 66, 'Cardiotomy', 'f-s') + T(105, 83, 'reservoir, filter', 'f-s')
+    b += _f93_f93_path('M96 180 L96 100', dash=True)
+    b += T(88, 134, 'suction and', 'f-s', 'end') + T(88, 151, 'vent lines', 'f-s', 'end')
+    b += arrow(170, 71, 288, 71)
+    # venous line
+    b += _f93_f93_path('M188 236 L250 236 L250 118 L288 118')
+    b += T(242, 136, 'Venous line:', 'f-s', 'end') + T(242, 153, 'gravity (CVP,', 'f-s', 'end') + T(242, 170, 'height, resistance)', 'f-s', 'end')
+    # venous reservoir
+    b += _f93_f93_rect(290, 52, 120, 90, 'b0', 8)
+    b += T(350, 76, 'Open hard-shell', 'f-s') + T(350, 93, 'venous reservoir', 'f-s')
+    b += line(298, 112, 402, 112, 'f-dash') + T(350, 130, 'level sensor', 'f-s')
+    b += T(350, 44, 'vacuum (VAVD) optional', 'f-s')
+    # pump
+    b += arrow(350, 142, 350, 178)
+    b += _f93_f93_pump(350, 200, 'Pump')
+    b += T(350, 240, 'roller or centrifugal', 'f-s')
+    # oxygenator
+    b += arrow(372, 200, 440, 200)
+    b += _f93_f93_rect(442, 170, 130, 60, 'b0', 8)
+    b += T(507, 194, 'Membrane oxygenator', 'f-s') + T(507, 211, '+ heat exchanger', 'f-s')
+    b += box(590, 174, 120, 52, ['Gas blender', '(sweep, FiO2)'], 'track', 'f-s')
+    b += line(572, 200, 590, 200, 'f-dash')
+    # arterial filter
+    b += arrow(507, 230, 507, 254)
+    b += _f93_f93_rect(452, 256, 110, 38, 'b0', 8) + T(507, 280, 'Arterial filter', 'f-s')
+    b += _f93_f93_path('M452 276 L190 262')
+    b += T(372, 306, 'Arterial line: 2 to 2.5 L/min/m², MAP about 60 mmHg', 'f-s')
+    # cardioplegia
+    b += _f93_f93_rect(590, 250, 120, 48, 'ok', 8) + T(650, 271, 'Cardioplegia', 'f-s') + T(650, 288, 'pump, own line', 'f-s')
+    b += _f93_f93_path('M650 298 C620 330 240 330 150 296', dash=True)
+    b += T(400, 344, 'to root, ostia or coronary sinus', 'f-s')
+    b += box(10, 360, 345, 78, ['Blood-air contact in the reservoir and shed', 'blood from suction drive inflammation and', 'coagulopathy. Reference CECC: roller pump,', 'uncoated open reservoir, prime 1500 mL or more'], 'b1', 'f-s')
+    b += box(365, 360, 345, 78, ['In exchange: a visible volume buffer, air', 'escapes, shed blood returns at once.', 'Full heparin; ACT over 480 s with uncoated', 'equipment and suction'], 'b1', 'f-s')
+    b += T(12, 458, 'Schematic, not to scale. Sources: TSRA ch. 49; 2024 EACTS/EACTAIC/EBCP bypass guideline, sections 4, 5, 9.1 and 9.3.', 'f-s', 'start')
+    return svg(470, b)
+
+
+def _f93_f93_core(x, y, w):
+    """MiECC core: venous line, pump, oxygenator, arterial line (closed loop)."""
+    out = _f93_f93_rect(x + 8, y, w - 16, 28, 'b1', 6) + T(x + w / 2, y + 18, 'Patient', 'f-s')
+    out += line(x + 20, y + 28, x + 20, y + 230, 'f-l')
+    out += _f93_f93_pump(x + 40, y + 248, 'CP', 16)
+    out += line(x + 56, y + 248, x + w - 74, y + 248, 'f-l')
+    out += _f93_f93_rect(x + w - 74, y + 234, 50, 28, 'b0', 5) + T(x + w - 49, y + 252, 'Oxy', 'f-s')
+    out += line(x + w - 24, y + 248, x + w - 16, y + 248, 'f-l') + line(x + w - 16, y + 248, x + w - 16, y + 28, 'f-l')
+    out += f'<line x1="{x + w - 16}" y1="{y + 60}" x2="{x + w - 16}" y2="{y + 30}" class="f-l" marker-end="url(#ah)"/>'
+    return out
+
+
+def f93_miecc_types():
+    """MiECC types I to IV, cumulative."""
+    b = T(12, 22, 'MiECC types I to IV: each adds one element to the closed, coated core', 'f-h', 'start')
+    w, gap, y0 = 168, 8, 40
+    titles = [('Type I', 'closed ECLS-type circuit', 'b0'), ('Type II', '+ venous air trap', 'ok'),
+              ('Type III', '+ soft-bag reservoir', 'ok'), ('Type IV (modular)', '+ open circuit on standby', 'warn')]
+    for i, (t, sub, cls) in enumerate(titles):
+        x = 10 + i * (w + gap)
+        b += _f93_f93_rect(x, y0, w, 300, 'track', 10)
+        b += _f93_f93_rect(x, y0, w, 44, cls, 10) + T(x + w / 2, y0 + 19, t, 'f-h') + T(x + w / 2, y0 + 36, sub, 'f-s')
+        b += _f93_f93_core(x, y0 + 54, w)
+        b += T(x + w / 2, y0 + 102, 'cardioplegia', 'f-s') + T(x + w / 2, y0 + 118, 'system (C)', 'f-s')
+        if i >= 1:
+            b += _f93_f93_rect(x + 8, y0 + 186, 46, 36, 'ok', 5) + T(x + 31, y0 + 202, 'air', 'f-s') + T(x + 31, y0 + 216, 'trap', 'f-s')
+        if i >= 2:
+            b += _f93_f93_rect(x + 64, y0 + 186, 52, 36, 'ok', 5) + T(x + 90, y0 + 202, 'soft', 'f-s') + T(x + 90, y0 + 216, 'bag', 'f-s')
+            b += line(x + 54, y0 + 204, x + 64, y0 + 204, 'f-dash')
+        if i == 3:
+            b += _f93_f93_rect(x + 36, y0 + 130, 96, 36, 'warn', 5) + T(x + 84, y0 + 146, 'hard-shell +', 'f-s') + T(x + 84, y0 + 160, 'suction (idle)', 'f-s')
+            b += line(x + 20, y0 + 148, x + 36, y0 + 148, 'f-dash')
+    uses = [['Mainly CABG'], ['Safer CABG;', 'aortic valve'], ['Aortic valve and', 'other intracardiac'], ['Complex or', 'unexpected cases:', 'all procedures']]
+    for i, u in enumerate(uses):
+        x = 10 + i * (w + gap)
+        b += box(x, 352, w, 62, u, 'b1', 'f-s')
+    b += T(12, 432, 'CP: centrifugal pump (mandatory). Oxy: oxygenator with heat exchanger. Left limb venous, right limb arterial.', 'f-s', 'start')
+    b += T(12, 449, 'Type II is the MiECC minimum. Cell salvage replaces suction. Vents (root, PA, pulmonary vein) are optional add-ons.', 'f-s', 'start')
+    b += T(12, 466, 'Drawn for these notes from MiECTiS 2016 (Anastasiadis et al.) and the 2024 bypass guideline, section 9.1. Schematic.', 'f-s', 'start')
+    return svg(478, b)
+
+
+def f93_left_heart_bypass():
+    """Left heart bypass: LA or pulmonary vein to femoral artery or distal aorta."""
+    b = T(12, 22, 'Left heart bypass for descending aortic repair (schematic)', 'f-h', 'start')
+    b += T(14, 48, 'Upper body perfused by', 'f-s', 'start') + T(14, 65, 'the beating heart', 'f-s', 'start')
+    b += f'<ellipse cx="170" cy="130" rx="70" ry="56" class="f-b1"/>' + T(150, 134, 'Heart', 'f-h')
+    b += f'<ellipse cx="222" cy="102" rx="26" ry="18" class="f-b0"/>' + T(222, 106, 'LA', 'f-s')
+    b += '<path d="M180 80 C180 50 300 50 330 80 L330 420" class="f-vessel" style="stroke-width:22px"/>'
+    b += T(255, 80, 'Arch', 'f-s')
+    b += line(304, 120, 356, 120, 'f-cut') + line(304, 126, 356, 126, 'f-cut')
+    b += line(304, 270, 356, 270, 'f-cut') + line(304, 276, 356, 276, 'f-cut')
+    b += T(362, 127, 'proximal clamp', 'f-s', 'start') + T(362, 277, 'distal clamp', 'f-s', 'start')
+    b += _f93_f93_rect(318, 140, 24, 120, 'warn', 4)
+    b += T(362, 186, ['Open segment:', 'graft sewn here;', 'sequential clamping'], 'f-s', 'start')
+    b += _f93_f93_path('M210 114 C160 200 120 250 120 300')
+    b += T(84, 218, ['Drain: left atrium', 'or pulmonary vein'], 'f-s')
+    b += _f93_f93_pump(120, 324, 'CP', 22)
+    b += T(120, 362, ['centrifugal pump', 'no oxygenator,', 'no reservoir'], 'f-s')
+    b += _f93_f93_path('M142 330 C220 340 260 400 316 400')
+    b += T(200, 444, 'Return: femoral artery or distal aorta', 'f-s')
+    b += T(362, 392, ['Below the clamp: cord,', 'viscera, kidneys, legs.', 'Distal pressure 60 mmHg', 'or more (Troncone)'], 'f-s', 'start')
+    b += _f93_f93_path('M140 316 C200 296 260 296 312 300', dash=True)
+    b += T(232, 290, 'selective visceral line', 'f-s')
+    b += box(520, 40, 190, 150, ['Heparin: moderate,', '1 mg/kg (TSRA ch. 80)', 'Temperature 32 to 34°C', 'Cell saver for shed blood', '', 'Alternative: partial', 'fem-fem with oxygenator'], 'b1', 'f-s')
+    b += box(520, 200, 190, 150, ['Weak points', 'no venous reservoir;', 'little cooling or', 'rewarming; relies on', 'the lungs during', 'one-lung ventilation'], 'warn', 'f-s')
+    b += T(12, 476, 'Sources: TSRA ch. 80; Troncone 2023; Papanikolaou 2020; Cardiac 6. Positions schematic, not anatomical.', 'f-s', 'start')
+    return svg(488, b)
+
+
+def f93_peripheral():
+    """Peripheral set-up for minimally invasive mitral surgery: femoral vs axillary return."""
+    b = T(12, 22, 'Peripheral bypass for minimally invasive mitral surgery (schematic)', 'f-h', 'start')
+    b += '<path d="M190 50 L190 400" class="f-vessel" style="stroke-width:14px;opacity:.35"/>'
+    b += T(160, 60, 'SVC', 'f-s', 'end') + T(160, 410, 'IVC to', 'f-s', 'end') + T(160, 426, 'femoral vein', 'f-s', 'end')
+    b += f'<ellipse cx="236" cy="170" rx="56" ry="44" class="f-b1"/>' + T(246, 174, 'Heart', 'f-h')
+    b += '<path d="M182 440 L182 92" class="f-l" style="stroke-width:3"/>'
+    for yy in (120, 160, 200):
+        b += f'<circle cx="182" cy="{yy}" r="3" class="f-b0"/>'
+    b += T(150, 260, ['Long multistage', 'femoral venous', 'cannula, tip at', 'cavo-atrial', 'junction / SVC'], 'f-s', 'end')
+    b += '<path d="M200 30 L200 80" class="f-l" style="stroke-width:3" stroke-dasharray="5 4"/>'
+    b += T(208, 40, 'optional jugular cannula', 'f-s', 'start')
+    b += '<path d="M262 130 C262 70 340 60 350 100 L350 420" class="f-vessel" style="stroke-width:20px"/>'
+    b += T(306, 56, 'Arch', 'f-s')
+    b += line(248, 112, 278, 104, 'f-cut') + line(250, 118, 280, 110, 'f-cut')
+    b += T(14, 100, ['Aortic clamp via right', 'axilla, or endo-balloon', '(which also gives', 'antegrade cardioplegia)'], 'f-s', 'start')
+    b += '<path d="M380 440 L360 420" class="f-l" style="stroke-width:3"/>'
+    b += f'<line x1="350" y1="380" x2="350" y2="220" class="f-cut" marker-end="url(#ah)"/>'
+    b += T(372, 300, ['Femoral return:', 'retrograde up the', 'descending aorta', 'and round the arch'], 'f-s', 'start')
+    b += _f93_f93_path('M500 80 C440 70 390 70 352 84', dash=True)
+    b += T(506, 78, ['Right axillary return:', 'antegrade (atheroma)'], 'f-s', 'start')
+    b += box(500, 130, 210, 120, ['Machine: venous drainage', 'usually vacuum- or', 'kinetic-assisted (VAVD to', '-60 mmHg judged safe;', 'haemolysis rose at -80)'], 'b0', 'f-s')
+    b += box(500, 262, 210, 142, ['Retrograde perfusion:', 'stroke 5% v 1% (1280-', 'patient series). CT the', 'aorta and iliofemoral', 'vessels first; with screening,', 'death or stroke similar to', 'central cannulation (823)'], 'warn', 'f-s')
+    b += T(12, 466, 'Sources: TSRA ch. 68; Cardiac 1 (femoral steps); 2024 bypass guideline 5.1, 9.8; Murzi 2013; Sromicki 2026; Petersen 2022.', 'f-s', 'start')
+    return svg(478, b)
+
+
+def _f93_f93_col(x, title, items, cls):
+    out = _f93_f93_rect(x, 40, 226, 40, cls, 10) + T(x + 113, 65, title, 'f-h')
+    y = 90
+    for lab, val, c in items:
+        out += _f93_f93_rect(x, y, 226, 34, c, 6)
+        out += T(x + 8, y + 22, lab, 'f-s', 'start') + T(x + 218, y + 22, val, 'f-n', 'end')
+        y += 40
+    return out
+
+
+def f93_cpb_ecmo():
+    """CPB vs VA ECMO vs VV ECMO."""
+    b = T(12, 22, 'Bypass, VA ECMO and VV ECMO: same parts, different circuit', 'f-h', 'start')
+    cpb = [('Drains', 'RA / cavae', 'b1'), ('Returns', 'aorta', 'b1'), ('Venous reservoir', 'yes', 'warn'),
+           ('Cardiotomy suction', 'yes', 'warn'), ('Pump', 'roller or centrif.', 'b1'), ('Cooling', 'yes', 'ok'),
+           ('Heparin bolus', '300-400 U/kg', 'warn'), ('Target ACT', 'over 480 s', 'warn'), ('Protamine', 'yes', 'b1'),
+           ('Runs for', 'minutes-hours', 'b1')]
+    va = [('Drains', 'vein', 'b1'), ('Returns', 'artery', 'b1'), ('Venous reservoir', 'no', 'ok'),
+          ('Cardiotomy suction', 'no', 'ok'), ('Pump', 'centrifugal', 'b1'), ('Cooling', 'limited', 'track'),
+          ('Heparin bolus', '50-100 U/kg', 'ok'), ('Target ACT', '160-200 s', 'ok'), ('Protamine', 'avoided', 'b1'),
+          ('Runs for', 'days-weeks', 'b1')]
+    vv = [('Drains', 'vein', 'b1'), ('Returns', 'vein', 'b1'), ('Venous reservoir', 'no', 'ok'),
+          ('Cardiotomy suction', 'no', 'ok'), ('Pump', 'centrifugal', 'b1'), ('Cooling', 'limited', 'track'),
+          ('Heparin bolus', '50-100 U/kg', 'ok'), ('Target ACT', '160-200 s', 'ok'), ('Protamine', 'avoided', 'b1'),
+          ('Runs for', 'days-weeks', 'b1')]
+    b += _f93_f93_col(10, 'Conventional CPB', cpb, 'b0')
+    b += _f93_f93_col(247, 'VA ECMO', va, 'b0')
+    b += _f93_f93_col(484, 'VV ECMO', vv, 'b0')
+    y = 494
+    b += box(10, y, 226, 62, ['Supports: heart and lungs,', 'whole output; open, so', 'blood meets air'], 'b1', 'f-s')
+    b += box(247, y, 226, 62, ['Supports: heart and lungs;', 'watch LV distension and', 'limb ischaemia'], 'b1', 'f-s')
+    b += box(484, y, 226, 62, ['Supports: lungs only;', 'native heart pumps;', 'recirculation is the issue'], 'b1', 'f-s')
+    b += T(12, 576, 'Heparin and ACT: J Thorac Dis 2018 Table 1 (Millar 2016 gives 300-500 and 40-80 U/kg). Other rows: Millar 2016;', 'f-s', 'start')
+    b += T(12, 593, 'supports and problems from the ECMO sections in Cardiac 15. Not a dosing guide.', 'f-s', 'start')
+    return svg(604, b)
+
+
+def f93_htk_compare():
+    """Custodiol vs del Nido: spontaneous rhythm, VF and volume in comparative studies."""
+    b = T(12, 22, 'Custodiol against del Nido: del Nido restarts the heart more often, with less volume', 'f-h', 'start')
+    h1, c1 = bars([('Duan 2021, complex valve: HTK', 52, 'warn'), ('Duan 2021: del Nido', 88, 'ok'),
+                   ('Sohn 2025, AVR: HTK', 40.0, 'warn'), ('Sohn 2025: del Nido', 75.2, 'ok')], '%', 100,
+                  'Spontaneous rhythm after declamping (higher is better)', lab_w=270)
+    b += f'<g transform="translate(0,30)">{c1}</g>'
+    y = 30 + h1
+    h2, c2 = bars([('Kantathut 2023, valve, VF: HTK', 55.9, 'warn'), ('Kantathut 2023, VF: del Nido', 13.5, 'ok'),
+                   ('Hoyer 2024, pigs, shocks: HTK', 100, 'warn'), ('Hoyer 2024, shocks: del Nido', 44.4, 'ok')], '%', 100,
+                  'VF after declamping, or defibrillation needed (lower is better)', lab_w=270)
+    b += f'<g transform="translate(0,{y})">{c2}</g>'
+    y += h2
+    h3, c3 = bars([('HTK (median)', 1800, 'warn'), ('del Nido (median)', 1000, 'ok')], ' mL', 2000,
+                  'Cardioplegia volume given (Kantathut 2023)', lab_w=270)
+    b += f'<g transform="translate(0,{y})">{c3}</g>'
+    y += h3
+    b += box(10, y + 4, 700, 64, ['But in long clamps the gap narrows: del Nido\'s advantage weakened over 120 min (Duan), and HTK had lower', 'troponin I and less balloon pump use over 180 min (Yücel 2025). No study found a mortality difference.',
+                                  'Retrospective human series and one animal RCT (abstracts); not pooled.'], 'b1', 'f-s')
+    return svg(y + 78, b)
+
+
+# ---- figs_F94.py
+
+import math
+
+
+def _f94_f94_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _f94_f94_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _f94_f94_clamp(x, y, s=7):
+    """A clamp drawn as a bold cross."""
+    return (f'<line x1="{x - s}" y1="{y - s}" x2="{x + s}" y2="{y + s}" class="f-cut" style="stroke-width:3"/>'
+            f'<line x1="{x - s}" y1="{y + s}" x2="{x + s}" y2="{y - s}" class="f-cut" style="stroke-width:3"/>')
+
+
+def _f94_f94_flow(d, w=5):
+    return f'<path d="{d}" class="f-duct" style="stroke-width:{w}"/>'
+
+
+def _f94_f94_arrowpath(d):
+    return f'<path d="{d}" class="f-l" marker-end="url(#ah)"/>'
+
+
+# ------------------------------------------------------------------ 1 metabolism and safe arrest time
+
+def f94_cmro2():
+    """Cerebral oxygen use against temperature (human and pig data) with the consensus safe arrest windows."""
+    b = T(12, 22, 'Cooling cuts brain oxygen use steeply at first, then less: 16 to 19% remains at 15 to 18°C', 'f-h', 'start')
+    x0, x1, y0, y1 = 70, 440, 54, 300
+    tmin, tmax = 5, 38
+
+    def sx(t):
+        return x0 + (x1 - x0) * (t - tmin) / (tmax - tmin)
+
+    def sy(p):
+        return y1 - (y1 - y0) * p / 100
+
+    for p in (0, 20, 40, 60, 80, 100):
+        b += line(x0, sy(p), x1, sy(p), 'f-grid') + T(x0 - 8, sy(p) + 4, f'{p}', 'f-s', 'end')
+    for t in (10, 15, 20, 25, 28, 30, 37):
+        b += line(sx(t), y1, sx(t), y1 + 5) + T(sx(t), y1 + 19, f'{t}', 'f-s')
+    b += line(x0, y0, x0, y1) + line(x0, y1, x1, y1)
+    b += T(x0 - 50, 46, 'O2 use, % of 37°C', 'f-s', 'start')
+    b += T((x0 + x1) / 2, y1 + 38, 'temperature (°C)', 'f-s')
+    # human (McCullough 1999 as quoted by Yan 2013)
+    hum = [(37, 100), (25, 37), (20, 24), (15, 16), (10, 11)]
+    pig = [(37, 100), (28, 50), (18, 19), (8, 11)]
+    d = 'M' + ' L'.join(f'{sx(t):.1f} {sy(p):.1f}' for t, p in hum)
+    b += _f94_f94_path(d, 'f-l', 'stroke-width:2')
+    d = 'M' + ' L'.join(f'{sx(t):.1f} {sy(p):.1f}' for t, p in pig)
+    b += _f94_f94_path(d, 'f-dash')
+    for t, p in hum:
+        b += f'<circle cx="{sx(t):.1f}" cy="{sy(p):.1f}" r="5" class="f-b1"/>'
+    for t, p in pig:
+        b += _f94_f94_rect(sx(t) - 4.5, sy(p) - 4.5, 9, 9, 'ok', 1)
+    b += T(sx(25) + 10, sy(37) + 16, '37%', 'f-n', 'start')
+    b += T(sx(20) - 8, sy(24) - 10, '24%', 'f-n', 'end')
+    b += T(sx(15) - 2, sy(16) - 12, '16%', 'f-n', 'end')
+    b += T(sx(10) - 4, sy(11) + 20, '11%', 'f-n', 'middle')
+    b += T(sx(28) + 8, sy(50) + 4, '50% (pig, 28°C)', 'f-s', 'start')
+    b += T(sx(18) + 6, sy(19) + 18, '19% (pig, 18°C)', 'f-s', 'start')
+    # legend
+    b += f'<circle cx="{x0 + 18}" cy="72" r="5" class="f-b1"/>' + T(x0 + 30, 76, 'Humans, Q10 2.3 (McCullough 1999)', 'f-s', 'start')
+    b += _f94_f94_rect(x0 + 13.5, 85.5, 9, 9, 'ok', 1) + T(x0 + 30, 94, 'Pigs, Q10 2.46 (Ehrlich 2002)', 'f-s', 'start')
+    # right panel: consensus safe arrest windows
+    xr = 470
+    b += T(xr, 50, 'Safe arrest without cerebral', 'f-h', 'start')
+    b += T(xr, 67, 'perfusion (Yan 2013 consensus)', 'f-h', 'start')
+    rows = [('Mild, 28.1 to 34°C: under 10 min', 0, 10, 'warn'), ('Moderate, 20.1 to 28°C: 10 to 20', 10, 20, 'b1'),
+            ('Deep, 14.1 to 20°C: 20 to 30 min', 20, 30, 'ok'), ('Profound, 14°C or less: 30 to 40', 30, 40, 'ok')]
+    bx0, bx1 = xr, 700
+
+    def bx(m):
+        return bx0 + (bx1 - bx0) * m / 40
+    yy = 82
+    for lab, lo, hi, cls in rows:
+        b += T(xr, yy + 12, lab, 'f-s', 'start')
+        b += _f94_f94_rect(bx(0), yy + 18, bx(40) - bx(0), 14, 'track', 3)
+        b += _f94_f94_rect(bx(lo), yy + 18, max(bx(hi) - bx(lo), 3), 14, cls, 3)
+        yy += 44
+    for m in (0, 10, 20, 30, 40):
+        b += T(bx(m), yy + 6, f'{m}', 'f-s')
+    b += T((bx0 + bx1) / 2, yy + 22, 'minutes', 'f-s')
+    b += box(xr - 6, yy + 30, 246, 74, ['McCullough: if 5 min is safe at 37°C', 'and protection is all metabolic,', 'safe arrest at 15°C is only 29 min'], 'warn', 'f-s')
+    b += T(12, y1 + 86, 'Human points: McCullough 1999 (37 adults; carotid flow probe and jugular bulb), values as quoted by Yan 2013;', 'f-s', 'start')
+    b += T(12, y1 + 103, 'the abstract gives 17% at 15°C. Pig points: Ehrlich 2002 (brain probe). Lines join reported points; not a fitted curve.', 'f-s', 'start')
+    return svg(y1 + 116, b)
+
+
+# ------------------------------------------------------------------ 2 nomenclature ladder
+
+def f94_ladder():
+    """Temperature bands: 2013 consensus (nasopharyngeal) against 2023/2024 guidelines (core), with practice markers."""
+    b = T(12, 22, 'Naming the temperature: two schemes, two measuring sites', 'f-h', 'start')
+    top, tmax, tmin, k = 66, 35, 10, 13.2
+
+    def y(t):
+        return top + (tmax - t) * k
+    # thermometer scale
+    xs = 64
+    b += _f94_f94_rect(xs - 7, y(35), 14, y(10) - y(35), 'track', 7)
+    b += f'<circle cx="{xs}" cy="{y(10) + 12:.1f}" r="13" class="f-warn"/>'
+    for t in range(10, 36, 2):
+        b += line(xs + 8, y(t), xs + 14, y(t)) + T(xs - 12, y(t) + 4, f'{t}', 'f-s', 'end')
+    b += T(xs, 54, '°C', 'f-s')
+
+    def band(x, w, hi, lo, lab, cls, sub=''):
+        out = _f94_f94_rect(x, y(hi), w, y(lo) - y(hi), cls, 3)
+        cy = (y(hi) + y(lo)) / 2
+        if sub:
+            out += T(x + w / 2, cy - 2, lab, 'f-h') + T(x + w / 2, cy + 14, sub, 'f-s')
+        else:
+            out += T(x + w / 2, cy + 5, lab, 'f-h')
+        return out
+    # column A: Yan 2013
+    xa, wa = 96, 150
+    b += T(xa + wa / 2, 42, 'Consensus 2013', 'f-h') + T(xa + wa / 2, 58, '(nasopharyngeal)', 'f-s')
+    b += band(xa, wa, 34, 28.1, 'Mild', 'warn', '28.1 to 34')
+    b += band(xa, wa, 28, 20.1, 'Moderate', 'b1', '20.1 to 28')
+    b += band(xa, wa, 20, 14.1, 'Deep', 'b0', '14.1 to 20')
+    b += band(xa, wa, 14, 10, 'Profound', 'ok', '14 or less')
+    # column B: CPB guideline 2024 / EACTS-STS 2023
+    xb, wb = 262, 170
+    b += T(xb + wb / 2, 42, 'Guidelines 2023 and 2024', 'f-h') + T(xb + wb / 2, 58, '(core: rectal or bladder)', 'f-s')
+    b += band(xb, wb, 34, 28.1, 'Mild', 'warn', '28.1 to 34 (over 28)')
+    b += band(xb, wb, 28, 24.1, 'High-moderate', 'b1', '24.1 to 28')
+    b += band(xb, wb, 24, 20.1, 'Low-moderate', 'b1', '20.1 to 24')
+    b += band(xb, wb, 20, 14.1, 'Deep', 'b0', '14.1 to 20 (20 or less)')
+    b += T(xb + wb / 2, y(12), ['no separate', 'profound band'], 'f-s')
+    # column C: markers from sources
+    xc = 450
+    b += T(xc, 42, 'Where practice and trials sit', 'f-h', 'start')
+    marks = [(28.0, 'GOT ICE high-moderate arm: 24.1 to 28'),
+             (25.0, 'Kazui: rectal 25 with selective ACP'),
+             (22.5, 'Coselli: about 22 to 24 nasopharyngeal, ACP'),
+             (21.0, 'GOT ICE low-moderate arm: 20.1 to 24'),
+             (18.0, 'TSRA: DHCA at 18 nasopharyngeal'),
+             (17.3, 'EEG silence: mean 17.3 (range 12.5 to 27.2)'),
+             (14.0, 'Griepp 1975: oesophageal 14 (4 patients)')]
+    used = []
+    for t, lab in marks:
+        ty = y(t)
+        while any(abs(ty - u) < 17 for u in used):
+            ty += 17
+        used.append(ty)
+        b += line(xb + wb + 2, y(t), xc - 6, ty + 0, 'f-dash')
+        b += f'<circle cx="{xb + wb + 2}" cy="{y(t):.1f}" r="3.5" class="f-warn"/>'
+        b += T(xc, ty + 4, lab, 'f-s', 'start')
+    yb = y(10) + 34
+    b += box(10, yb, 700, 62, ['Same names, different numbers: "deep" is 14.1 to 20 in both, but "moderate" (20.1 to 28) is split at 24 in the',
+                               'guidelines. The 2013 consensus read the nasopharynx (closest to brain); the guidelines take core temperature as the',
+                               'reference for lower-body arrest and ask for both sites (I, C). Bladder lags the nasopharynx on cooling and rewarming.'], 'b1', 'f-s')
+    b += T(12, yb + 80, 'Sources: Yan 2013 (Table 1); CPB guideline 2024 (Table 3); EACTS/STS 2023 (Table 6); GOT ICE 2024; Kazui 2013;', 'f-s', 'start')
+    b += T(12, yb + 97, 'de la Cruz 2012 (Coselli group); TSRA ch. 75; Englum 2013 (EEG silence, Griepp 1975).', 'f-s', 'start')
+    return svg(yb + 108, b)
+
+
+# ------------------------------------------------------------------ 3 case timeline
+
+def f94_timeline():
+    """Temperature and pump flow through a circulatory arrest case (schematic)."""
+    b = T(12, 22, 'A circulatory arrest case from start to finish (schematic, not to scale)', 'f-h', 'start')
+    x0, x1 = 70, 700
+    y0, y1 = 50, 250   # temperature panel
+
+    def ty(t):
+        return y1 - (y1 - y0) * (t - 14) / (38 - 14)
+    for t in (18, 22, 26, 30, 34, 37):
+        b += line(x0, ty(t), x1, ty(t), 'f-grid') + T(x0 - 8, ty(t) + 4, f'{t}', 'f-s', 'end')
+    b += T(x0 - 52, 44, '°C', 'f-s', 'start')
+    # phases (x positions)
+    P = [70, 140, 300, 420, 470, 640, 700]
+    names = ['On bypass', 'Cool', 'Arrest', 'Cold', 'Rewarm', 'Wean']
+    for i, n in enumerate(names):
+        cls = 'f-warn' if n == 'Arrest' else ''
+        b += T((P[i] + P[i + 1]) / 2, y0 - 2 if n != 'Cold' else y0 - 2, n, 'f-h ' + cls if cls else 'f-h')
+    for xx in P[1:-1]:
+        b += line(xx, y0 + 4, xx, y1, 'f-dash') + line(xx, 282, xx, 366, 'f-dash')
+    b += _f94_f94_rect(P[2], y0 + 4, P[3] - P[2], y1 - y0 - 4, 'warn', 0, ' style="opacity:.18"')
+    b += _f94_f94_rect(P[2], 282, P[3] - P[2], 84, 'warn', 0, ' style="opacity:.18"')
+    # nasopharyngeal curve
+    tn = (f'M{P[0]} {ty(36.5):.1f} L{P[1]} {ty(36.5):.1f} C{P[1] + 60} {ty(30):.1f} {P[2] - 70} {ty(19):.1f} {P[2]} {ty(18.5):.1f} '
+          f'L{P[3]} {ty(18.5):.1f} L{P[4]} {ty(19):.1f} C{P[4] + 60} {ty(24):.1f} {P[5] - 60} {ty(35):.1f} {P[5]} {ty(36.5):.1f} L{P[6]} {ty(36.5):.1f}')
+    b += _f94_f94_path(tn, 'f-l', 'stroke-width:2.2')
+    tc = (f'M{P[0]} {ty(36.6):.1f} L{P[1]} {ty(36.6):.1f} C{P[1] + 90} {ty(33):.1f} {P[2] - 50} {ty(22):.1f} {P[2]} {ty(21):.1f} '
+          f'C{P[2] + 50} {ty(20):.1f} {P[3] - 30} {ty(19.5):.1f} {P[3]} {ty(19.5):.1f} L{P[4]} {ty(19.5):.1f} C{P[4] + 90} {ty(21):.1f} {P[5] - 30} {ty(33):.1f} {P[5]} {ty(35.5):.1f} L{P[6]} {ty(36):.1f}')
+    b += _f94_f94_path(tc, 'f-dash', 'stroke-width:2')
+    b += line(78, 268, 104, 268, 'f-l').replace('/>', ' style="stroke-width:2.2"/>') + T(110, 272, 'nasopharyngeal', 'f-s', 'start')
+    b += line(210, 268, 236, 268, 'f-dash') + T(242, 272, 'bladder or rectal (lags: warmer on cooling, cooler on rewarming)', 'f-s', 'start')
+    # annotations on temperature panel
+    b += T(P[1] + 8, ty(17.6), ['heat exchanger to blood', 'gradient 10°C or less'], 'f-s', 'start')
+    b += T(P[2] + 60, ty(34), ['pump off: brain on', 'cold alone, ACP', 'or RCP'], 'f-s')
+    # flow panel
+    fy0, fy1 = 290, 360
+    b += T(x0 - 8, fy0 + 4, 'full', 'f-s', 'end') + T(x0 - 8, fy1 + 4, '0', 'f-s', 'end')
+    b += T(x0 - 52, 282, 'Pump flow', 'f-s', 'start')
+    b += line(x0, fy1, x1, fy1, 'f-grid')
+    fl = (f'M{P[0]} {fy0} L{P[2] - 4} {fy0} L{P[2]} {fy1} L{P[3]} {fy1} L{P[3] + 4} {fy0 + 30} L{P[4]} {fy0 + 30} '
+          f'L{P[4] + 6} {fy0} L{P[5] + 20} {fy0} L{P[6]} {fy1 - 10}')
+    b += _f94_f94_path(fl, 'f-l', 'stroke-width:2.2')
+    b += _f94_f94_rect(P[2] + 4, fy1 - 12, P[3] - P[2] - 8, 10, 'ok', 2)
+    b += T((P[2] + P[3]) / 2, fy0 + 6, ['ACP 10 to 15', 'mL/kg/min', '(or RCP)'], 'f-s')
+    b += T((P[3] + P[4]) / 2, fy0 + 22, 'cold', 'f-s')
+    # numbered steps
+    yb = 400
+    b += box(10, yb, 172, 112, ['1 Cool', 'Only once on bypass;', 'TSRA: 30 to 45 min to', '18°C; GOT ICE median', '42 min deep, 31 high-mod'], 'b0', 'f-s')
+    b += box(190, yb, 172, 112, ['2 Arrest', 'Stop the pump; ACP via', 'axillary graft with the', 'innominate clamped, or', 'RCP up the SVC'], 'warn', 'f-s')
+    b += box(370, yb, 160, 112, ['3 Reperfuse cold', 'Restart body flow', 'through the graft;', 'GOT ICE: 5 min cold', 'before rewarming'], 'b0', 'f-s')
+    b += box(538, yb, 172, 112, ['4 Rewarm', 'After arch work; gradient', 'under 10°C, outlet under', '37°C, no hyperthermia;', 'Yale 60 min, GOT ICE 100'], 'ok', 'f-s')
+    b += T(12, yb + 132, 'Sources: CPB guideline 2024 (10.2, 7.6); EACTS/STS 2023; Yan 2013; TSRA ch. 75; Ziganshin 2013; GOT ICE 2024.', 'f-s', 'start')
+    b += T(12, yb + 149, 'Curve shapes and phase lengths are illustrative, not measured.', 'f-s', 'start')
+    return svg(yb + 160, b)
+
+
+# ------------------------------------------------------------------ 4 circuits
+
+def _f94_f94_panel(x, title, mode):
+    w = 228
+    out = _f94_f94_rect(x, 40, w, 330, 'b0', 10)
+    out += T(x + w / 2, 62, title, 'f-h')
+    bx, bw = x + 30, 104
+    brain_y, arch_y, low_y = 78, 156, 236
+    bcls = {'dhca': ('track', 'track', 'track'), 'acp': ('ok', 'warn', 'track'), 'rcp': ('ok', 'warn', 'track')}[mode]
+    for yy, cls in ((brain_y, bcls[0]), (arch_y, bcls[1]), (low_y, bcls[2])):
+        out += _f94_f94_rect(bx, yy, bw, 40, cls, 8)
+        if cls == 'track':
+            out += _f94_f94_rect(bx, yy, bw, 40, 'track', 8, ' style="stroke:var(--line);stroke-dasharray:4 3"')
+    out += T(bx + bw / 2, brain_y + 25, 'Brain', 'f-h')
+    out += T(bx + bw / 2, arch_y + 18, 'Open arch', 'f-s') + T(bx + bw / 2, arch_y + 33, 'and heart', 'f-s')
+    out += T(bx + bw / 2, low_y + 18, 'Lower body', 'f-s') + T(bx + bw / 2, low_y + 33, 'no flow', 'f-s')
+    # circuit row
+    cy = 296
+    out += box(x + 8, cy, 66, 30, 'Reservoir', 'b1', 'f-s')
+    out += box(x + 84, cy, 50, 30, 'Pump', 'b1', 'f-s')
+    out += box(x + 144, cy, 76, 30, 'Oxy + HX', 'b1', 'f-s')
+    out += arrow(x + 74, cy + 15, x + 84, cy + 15) + arrow(x + 134, cy + 15, x + 144, cy + 15)
+    ax, vx = x + 204, x + 16
+    mid = brain_y + 20
+    if mode == 'dhca':
+        out += _f94_f94_path(f'M{ax} {cy} L{ax} {arch_y + 20} L{bx + bw} {arch_y + 20}', 'f-dash')
+        out += _f94_f94_clamp(ax, 222)
+        out += _f94_f94_path(f'M{bx} {arch_y + 20} L{vx} {arch_y + 20} L{vx} {cy}', 'f-dash')
+        out += _f94_f94_clamp(vx, 222)
+        out += T(x + 109, cy - 6, 'pump off', 'f-s')
+        out += T(x + w / 2, 350, 'Lines clamped; cold is the', 'f-s')
+        out += T(x + w / 2, 364, 'only protection', 'f-s')
+    elif mode == 'acp':
+        out += _f94_f94_flow(f'M{ax} {cy} L{ax} {mid} L{bx + bw + 2} {mid}')
+        out += arrow(bx + bw + 14, mid, bx + bw + 2, mid)
+        out += T(ax - 4, 214, ['axillary', 'graft'], 'f-s', 'end')
+        out += line(bx + bw / 2, brain_y + 40, bx + bw / 2, arch_y, 'f-l')
+        out += _f94_f94_clamp(bx + bw / 2, (brain_y + 40 + arch_y) / 2, 6)
+        out += T(bx + bw / 2 - 12, (brain_y + 40 + arch_y) / 2 - 4, ['innominate', 'clamped'], 'f-s', 'end')
+        out += _f94_f94_path(f'M{bx} {arch_y + 20} L{vx} {arch_y + 20} L{vx} {cy}', 'f-l')
+        out += arrow(vx, 270, vx, 286)
+        out += T(vx + 4, 216, 'RA suction', 'f-s', 'start')
+        out += T(x + 109, cy - 6, 'low flow', 'f-s')
+        out += T(x + w / 2, 350, '10 to 15 mL/kg/min;', 'f-s')
+        out += T(x + w / 2, 364, 'right radial 40 to 80 mmHg', 'f-s')
+    else:
+        out += _f94_f94_flow(f'M{ax} {cy} L{ax} {mid} L{bx + bw + 2} {mid}')
+        out += arrow(bx + bw + 14, mid, bx + bw + 2, mid)
+        out += T(ax - 4, 206, ['arterial line', 'to SVC cannula'], 'f-s', 'end')
+        out += T(bx + bw + 4, mid - 8, 'SVC', 'f-s', 'start')
+        out += f'<line x1="{bx + 30}" y1="{brain_y + 40}" x2="{bx + 30}" y2="{arch_y - 2}" class="f-l" marker-end="url(#ah)"/>'
+        out += T(bx + 36, brain_y + 56, ['3 to 5% back', 'via arch vessels'], 'f-s', 'start')
+        out += _f94_f94_path(f'M{bx} {arch_y + 20} L{vx} {arch_y + 20} L{vx} {cy}', 'f-dash')
+        out += _f94_f94_clamp(vx, 222)
+        out += T(vx + 12, 226, 'IVC clamped', 'f-s', 'start')
+        out += T(x + 109, cy - 6, 'lines reversed', 'f-s')
+        out += T(x + w / 2, 350, 'IJV 20 mmHg (25 at most);', 'f-s')
+        out += T(x + w / 2, 364, '100 to 500 mL/min', 'f-s')
+    return out
+
+
+def f94_circuits():
+    """The bypass circuit during arrest: DHCA alone, antegrade and retrograde cerebral perfusion."""
+    b = T(12, 22, 'What the circuit does during the arrest (arrangement schematic)', 'f-h', 'start')
+    b += _f94_f94_panel(8, 'A  Deep arrest alone', 'dhca')
+    b += _f94_f94_panel(246, 'B  Antegrade (unilateral)', 'acp')
+    b += _f94_f94_panel(484, 'C  Retrograde via SVC', 'rcp')
+    b += box(8, 380, 704, 64, ['B: Kazui used a separate roller pump at 10 mL/kg/min (mean about 40 mmHg); Coselli turns systemic flow down to',
+                               '10 mL/kg/min through the axillary graft and clamps the innominate. Bilateral: add a balloon catheter in the left carotid.',
+                               'C: arterial and venous lines reversed so oxygenated blood enters the SVC cannula; the brain is perfused backwards.'], 'b1', 'f-s')
+    b += T(12, 462, 'Green = flowing; dashed = no flow; red crosses = clamps. Sources: CPB guideline 2024 (10.1); Kazui 2013;', 'f-s', 'start')
+    b += T(12, 479, 'de la Cruz 2012 (Coselli group); Ueda 2013 (RCP pressure). Circuit simplified; vents and suckers omitted.', 'f-s', 'start')
+    return svg(490, b)
+
+
+# ------------------------------------------------------------------ 5 circle of Willis
+
+def _f94_f94_seg(p, q, cls='f-l', wd=4):
+    return f'<line x1="{p[0]}" y1="{p[1]}" x2="{q[0]}" y2="{q[1]}" class="{cls}" style="stroke-width:{wd}"/>'
+
+
+def _f94_f94_willis(ox, complete, title):
+    """Schematic circle of Willis; patient's right on the viewer's left."""
+    seg = _f94_f94_seg
+    out = T(ox + 170, 50, title, 'f-h')
+    aR, aL = (ox + 140, 100), (ox + 200, 100)
+    iR, iL = (ox + 105, 155), (ox + 235, 155)
+    pR, pL = (ox + 125, 235), (ox + 215, 235)
+    bas = (ox + 170, 255)
+    # anterior cerebral arteries
+    out += seg(aR, (ox + 135, 66)) + seg(aL, (ox + 205, 66))
+    out += T(ox + 128, 72, 'R ACA', 'f-s', 'end') + T(ox + 212, 72, 'L ACA', 'f-s', 'start')
+    if complete:
+        out += seg(aR, aL) + T(ox + 170, 92, 'ACoA', 'f-s')
+    else:
+        out += seg(aR, aL, 'f-dash', 2) + T(ox + 170, 92, 'no ACoA', 'f-s')
+    out += seg(aR, iR) + seg(aL, iL)
+    # middle cerebral arteries
+    out += seg(iR, (ox + 40, 135)) + seg(iL, (ox + 300, 135))
+    out += T(ox + 38, 127, 'R MCA', 'f-s', 'start')
+    out += T(ox + 302, 127, 'L MCA', 'f-s', 'end') if complete else T(ox + 332, 96, ['L MCA', 'under-perfused'], 'f-s', 'end')
+    # internal carotids entering from below and outside
+    out += seg((ox + 48, 222), iR, 'f-l', 6) + seg((ox + 292, 222), iL, 'f-l', 6)
+    out += T(ox + 8, 214, 'R ICA', 'f-s', 'start') + T(ox + 336, 240, 'L ICA', 'f-s', 'end')
+    # posterior communicating arteries
+    out += seg(iR, pR) + T(ox + 108, 202, 'PCoA', 'f-s', 'end')
+    if complete:
+        out += seg(iL, pL) + T(ox + 232, 202, 'PCoA', 'f-s', 'start')
+    else:
+        out += seg(iL, pL, 'f-dash', 1.5) + T(ox + 214, 186, ['PCoA', 'hypoplastic'], 'f-s', 'end')
+    # posterior cerebral arteries and basilar
+    out += seg(pR, bas) + seg(pL, bas)
+    out += seg(pR, (ox + 75, 275)) + seg(pL, (ox + 265, 275))
+    out += T(ox + 66, 294, 'R PCA', 'f-s', 'start') + T(ox + 274, 294, 'L PCA', 'f-s', 'end')
+    out += seg(bas, (ox + 170, 300), 'f-l', 5)
+    out += seg((ox + 170, 300), (ox + 150, 340)) + seg((ox + 170, 300), (ox + 190, 340))
+    out += T(ox + 178, 286, 'basilar', 'f-s', 'start')
+    out += T(ox + 136, 330, 'R vert', 'f-s', 'end') + T(ox + 194, 356, 'L vert', 'f-s', 'start')
+    # inflow (right side)
+    out += _f94_f94_flow(f'M{ox + 26} 242 L{ox + 92} 168', 5) + arrow(ox + 84, 177, ox + 96, 164)
+    out += _f94_f94_flow(f'M{ox + 140} 360 L{ox + 160} 320', 5) + arrow(ox + 156, 328, ox + 162, 316)
+    out += T(ox + 8, 262, 'ACP inflow', 'f-s', 'start')
+    # left carotid clamped at the arch
+    out += _f94_f94_clamp(ox + 286, 218, 6)
+    if complete:
+        out += _f94_f94_flow(f'M{aR[0] + 4} {aR[1]} L{aL[0] - 4} {aL[1]}', 4) + arrow(aL[0] - 14, 100, aL[0] - 2, 100)
+        out += _f94_f94_flow(f'M{bas[0] + 4} {bas[1] - 2} L{pL[0] - 4} {pL[1] + 2}', 4)
+        out += _f94_f94_flow(f'M{pL[0] + 2} {pL[1] - 6} L{iL[0] - 2} {iL[1] + 8}', 4) + arrow(iL[0] - 7, iL[1] + 26, iL[0] - 3, iL[1] + 12)
+        out += T(ox + 170, 384, 'Left hemisphere fills across the ring', 'f-s')
+    else:
+        out += f'<ellipse cx="{ox + 270}" cy="142" rx="44" ry="18" class="f-warn" style="opacity:.5"/>'
+        out += T(ox + 170, 384, 'No route to the left MCA territory', 'f-s')
+    return out
+
+
+def f94_willis():
+    """Why unilateral antegrade perfusion usually reaches both hemispheres, and when it does not."""
+    b = T(12, 22, "Unilateral ACP relies on the circle of Willis (schematic; patient's right on the left)", 'f-h', 'start')
+    b += _f94_f94_willis(10, True, 'Complete circle')
+    b += line(360, 40, 360, 392, 'f-grid')
+    b += _f94_f94_willis(370, False, 'Incomplete circle')
+    b += box(10, 400, 342, 80, ['Right axillary or innominate inflow perfuses the', 'right carotid and right vertebral. The ACoA and the', 'basilar to left PCoA carry flow to the left side.',
+                                'Left subclavian: clamp or balloon to stop steal.'], 'ok', 'f-s')
+    b += box(368, 400, 342, 80, ['A complete circle is present in only a minority.', 'Check the circle on CT or MR angiography; if poor', 'flow on left NIRS or EEG, add a left carotid',
+                                 'cannula (bilateral) or left subclavian (trilateral).'], 'warn', 'f-s')
+    b += T(12, 498, 'Sources: StatPearls, Neuroanatomy, Circle of Willis (2023); CPB guideline 2024 (10.1, 10.2.1);', 'f-s', 'start')
+    b += T(12, 515, 'EACTS/STS 2023 (as summarised in Cardiac 6); Cui 2023. Vessel layout schematic, not to scale.', 'f-s', 'start')
+    return svg(526, b)
+
+
+# ------------------------------------------------------------------ 6 alpha-stat and pH-stat mechanism
+
+def f94_alpha_ph():
+    """What alpha-stat and pH-stat each do to CO2 and cerebral blood flow when the patient is cold."""
+    b = T(12, 22, 'Alpha-stat and pH-stat: one cold blood sample, two ways to read it', 'f-h', 'start')
+    b += box(160, 36, 400, 58, ['Cool blood in a closed system: CO2 becomes more', 'soluble, so PaCO2 falls and pH rises'], 'b1', '')
+    b += arrow(300, 94, 190, 120) + arrow(420, 94, 530, 120)
+    # alpha column
+    xa, xp, cw = 10, 370, 340
+    b += box(xa, 122, cw, 50, ['Alpha-stat: read the gas at 37°C', '(no temperature correction), add no CO2'], 'ok', 'f-h')
+    b += box(xp, 122, cw, 50, ['pH-stat: correct to patient temperature', 'and add CO2 to the sweep gas'], 'warn', 'f-h')
+    chain_a = ['Normal at 37°C = alkalotic in the patient',
+               'Imidazole of histidine stays about 55% protonated',
+               'Cerebral autoregulation preserved: flow',
+               'stays matched to the (low) metabolic rate',
+               'Less cerebral flow, fewer microemboli;',
+               'cooling of the brain may be less even']
+    chain_p = ['pH 7.40 at patient temperature = more CO2',
+               'Relative hypercapnia dilates cerebral vessels',
+               'More cerebral flow; faster, more uniform',
+               'cooling; O2 curve shifts right',
+               'Cost: autoregulation lost; hyperaemia and',
+               'more microemboli']
+    for i in range(3):
+        y = 186 + i * 62
+        b += box(xa, y, cw, 46, chain_a[2 * i:2 * i + 2] if i else [chain_a[0], chain_a[1]], 'b0', 'f-s')
+        b += box(xp, y, cw, 46, chain_p[2 * i:2 * i + 2] if i else [chain_p[0], chain_p[1]], 'b0', 'f-s')
+        if i < 2:
+            b += arrow(xa + cw / 2, y + 46, xa + cw / 2, y + 62) + arrow(xp + cw / 2, y + 46, xp + cw / 2, y + 62)
+    b += arrow(xa + cw / 2, 172, xa + cw / 2, 186) + arrow(xp + cw / 2, 172, xp + cw / 2, 186)
+    y = 376
+    b += box(xa, y, cw, 76, ['Use: adults, including deep arrest. Three 1990s', 'RCTs: better neurological outcome than pH-stat.', 'Guideline 2024: alpha-stat in adults with',
+                             'high-moderate hypothermia, IIa B'], 'ok', 'f-s')
+    b += box(xp, y, cw, 76, ['Use: neonates and infants, especially cyanotic', '(immature autoregulation). Hybrid proposed:', 'pH-stat while cooling, alpha-stat while',
+                             'rewarming (Chatzopoulou 2025 review)'], 'warn', 'f-s')
+    b += T(12, 470, 'Sources: OpenAnesthesia, pH-stat vs alpha-stat (Goldstein and Richter, 2026); CPB guideline 2024 (4.4, 10.3);', 'f-s', 'start')
+    b += T(12, 487, 'Chatzopoulou 2025 systematic review (abstract).', 'f-s', 'start')
+    return svg(498, b)
+
+
+# ------------------------------------------------------------------ 7 stroke by arrest duration
+
+def f94_stroke_clock():
+    """Stroke rate against duration of deep hypothermic arrest alone."""
+    b = T(12, 22, 'The clock matters: stroke climbs with the length of deep arrest alone', 'f-h', 'start')
+    lab_w, span, vmax = 230, 400, 16
+    rows = [('Up to 30 min', 4, '4%', 'ok'), ('30 to 44 min', 7.5, '7.5%', 'b1'),
+            ('45 to 59 min', 10, 'over 10%', 'warn'), ('60 to 120 min or more', 14.6, 'up to 14.6%', 'warn')]
+    y = 48
+    b += T(12, y, 'Cui 2023 review (citing a DHCA series)', 'f-s', 'start')
+    y += 8
+    for lab, v, txt, cls in rows:
+        b += T(lab_w - 10, y + 19, lab, '', 'end')
+        b += _f94_f94_rect(lab_w, y + 4, span, 22, 'track', 4)
+        b += _f94_f94_rect(lab_w, y + 4, span * v / vmax, 22, cls, 4)
+        b += T(lab_w + span * v / vmax + 8, y + 20, txt, 'f-n', 'start')
+        y += 34
+    y += 16
+    b += T(12, y, 'Yale DHCA series (Ziganshin 2013; 394 patients, mean arrest 31 min)', 'f-s', 'start')
+    y += 8
+    for lab, v, txt, cls in [('All ascending and arch', 3.1, '3.1%', 'ok'), ('Arrest over 45 min', 13.1, '13.1%', 'warn')]:
+        b += T(lab_w - 10, y + 19, lab, '', 'end')
+        b += _f94_f94_rect(lab_w, y + 4, span, 22, 'track', 4)
+        b += _f94_f94_rect(lab_w, y + 4, span * v / vmax, 22, cls, 4)
+        b += T(lab_w + span * v / vmax + 8, y + 20, txt, 'f-n', 'start')
+        y += 34
+    b += box(10, y + 8, 700, 46, ['Guideline 2024: isolated deep arrest should not exceed 30 to 40 min. Yale held two thirds of its strokes to be embolic',
+                                  'on CT and put the longer-arrest excess down partly to more complex disease. Bars start at zero; scale 0 to 16%.'], 'b1', 'f-s')
+    return svg(y + 64, b)
+
+
+# ------------------------------------------------------------------ 8 evidence forest
+
+def f94_forest():
+    """Odds ratios from the meta-analyses quoted in the 2024 bypass guideline and Abjigitova 2022."""
+    b = T(12, 22, 'What the pooled data say (odds ratios, 95% CI, log scale; left of 1 favours the first strategy)', 'f-h', 'start')
+    lab_w, x0, x1 = 268, 284, 566
+    lo, hi = 0.4, 2.5
+
+    def sx(v):
+        return x0 + (x1 - x0) * (math.log(v) - math.log(lo)) / (math.log(hi) - math.log(lo))
+    rows = [('ACP v DHCA alone: stroke', 0.62, 0.51, 0.75, 'ok'),
+            ('ACP v DHCA alone: operative death', 0.63, 0.51, 0.76, 'ok'),
+            ('RCP v DHCA alone: stroke', 0.66, 0.54, 0.82, 'ok'),
+            ('RCP v DHCA alone: operative death', 0.57, 0.45, 0.71, 'ok'),
+            ('ACP v RCP: transient dysfunction', 0.85, 0.69, 1.04, 'b1'),
+            ('MHCA+ACP v DHCA: death (15 studies)', 0.64, 0.49, 0.83, 'ok'),
+            ('MHCA+ACP v DHCA: stroke (15 studies)', 0.62, 0.49, 0.79, 'ok'),
+            ('DHCA v MHCA: stroke (12 370 patients)', 1.46, 1.19, 1.78, 'warn'),
+            ('DHCA v mild HCA: stroke', 1.50, 1.14, 1.98, 'warn'),
+            ('Colder (20.3) v warmer (26.5°C): death', 1.39, 1.04, 1.86, 'warn')]
+    y0 = 48
+    n = len(rows)
+    for v in (0.5, 0.75, 1, 1.5, 2):
+        cls = 'f-l' if v == 1 else 'f-grid'
+        b += line(sx(v), y0 - 4, sx(v), y0 + n * 28 + 4, cls) + T(sx(v), y0 + n * 28 + 20, f'{v:g}', 'f-s')
+    for i, (lab, est, l, h, cls) in enumerate(rows):
+        y = y0 + i * 28 + 14
+        b += T(lab_w + 8, y + 4, lab, 'f-s', 'end')
+        if l is not None:
+            b += line(sx(l), y, sx(h), y, 'f-l')
+            b += line(sx(l), y - 5, sx(l), y + 5) + line(sx(h), y - 5, sx(h), y + 5)
+            txt = f'{est:.2f} ({l:.2f} to {h:.2f})'
+        else:
+            txt = f'{est:.2f} (CI not given)'
+        b += _f94_f94_rect(sx(est) - 6, y - 6, 12, 12, cls, 2)
+        b += T(x1 + 8, y + 4, txt, 'f-s', 'start')
+    yb = y0 + n * 28 + 34
+    b += box(10, yb, 700, 62, ['All rows: meta-analyses quoted in the CPB guideline 2024 (sections 10.1 and 10.2); rows 8 and 9 are Abjigitova 2022',
+                               '(DHCA 20°C or less, MHCA 20.1 to 25, mild 25.1 or more). Almost all observational, so these show association;',
+                               'the one multicentre RCT of temperature with ACP (GOT ICE) is in the next figure.'], 'b1', 'f-s')
+    return svg(yb + 72, b)
+
+
+# ------------------------------------------------------------------ 9 GOT ICE
+
+def f94_gotice():
+    """GOT ICE randomised trial: deep v low-moderate v high-moderate hypothermia with unilateral ACP."""
+    b = T(12, 22, 'GOT ICE (RCT, 4 US centres, n = 273 operated): warmer arrest with ACP, same brain and safety outcomes', 'f-h', 'start')
+    groups = [('Deep, 20°C or less', 'warn'), ('Low-moderate, 20.1 to 24°C', 'b1'), ('High-moderate, 24.1 to 28°C', 'ok')]
+    panels = [(['Stroke', '(%)'], [4.3, 3.4, 3.3], 6, '{:g}%'),
+              (['30-day death', '(%)'], [1.1, 3.4, 0.0], 6, '{:g}%'),
+              (['Blood products', '(mL, median)'], [2102, 1744, 1442], 2500, '{:g}'),
+              (['Cooling time', '(min, median)'], [42, 35, 31], 50, '{:g}')]
+    pw, ph = 170, 170
+    for j, (title, vals, vmax, fmt) in enumerate(panels):
+        x = 10 + j * (pw + 6)
+        b += _f94_f94_rect(x, 40, pw, ph + 40, 'b0', 8)
+        b += T(x + pw / 2, 58, title[0], 'f-h') + T(x + pw / 2, 74, title[1], 'f-s')
+        base = 40 + ph + 6
+        for i, v in enumerate(vals):
+            bw = 36
+            bx = x + 20 + i * (bw + 15)
+            hgt = (ph - 50) * v / vmax
+            b += _f94_f94_rect(bx, base - hgt, bw, max(hgt, 1.5), groups[i][1], 3)
+            b += T(bx + bw / 2, base - hgt - 6, fmt.format(v), 'f-n')
+        b += line(x + 12, base, x + pw - 12, base)
+        note = {0: 'P = 0.93', 1: 'P = 0.15', 2: 'P = 0.04', 3: 'deep longer, P < 0.001'}[j]
+        b += T(x + pw / 2, base + 20, note, 'f-s')
+    # legend
+    ly = 266
+    for i, (g, cls) in enumerate(groups):
+        lx = 30 + i * 230
+        b += _f94_f94_rect(lx, ly - 11, 14, 14, cls, 3) + T(lx + 20, ly, g, 'f-s', 'start')
+    b += box(10, 282, 700, 124, ['Primary end point, global cognitive change at 4 weeks: low-moderate non-inferior to deep',
+                                 '(lower bound -0.15 against a margin of -0.20); deep against high-moderate, no difference (P = 0.32).',
+                                 'Secondary: verbal memory better kept with deep than high-moderate (P = 0.036).',
+                                 'MRI: every group lost grey matter and cortical thickness after arrest, whatever the temperature.',
+                                 'Protocol: elective hemiarch (about 90%) or total arch; unilateral ACP, right axillary or innominate,',
+                                 '5 to 15 mL/kg/min, inflow 12 to 14°C, right radial 50 to 70 mmHg; median lower-body arrest 16 to 17 min.'], 'b1', 'f-s')
+    b += T(12, 426, 'Source: Hughes GC et al., Circulation 2024;149:658-668 (PMC full text). Bars start at zero; each panel has its own scale.', 'f-s', 'start')
+    return svg(438, b)
+
+
+# ------------------------------------------------------------------ 10 decision summary
+
+def f94_decision():
+    """Choosing temperature and cerebral protection for arch surgery (arrangement schematic)."""
+    b = T(12, 22, 'Choosing the strategy (arrangement schematic from the guidelines; not one published algorithm)', 'f-h', 'start')
+    b += box(210, 36, 300, 44, ['Arch work needing circulatory arrest', 'Image the circle of Willis first'], 'b1', 'f-h')
+    b += arrow(290, 80, 160, 104) + arrow(430, 80, 560, 104)
+    b += box(10, 106, 330, 132, ['Hemiarch, short arrest (about 20 to 30 min)', '', 'High-moderate lower-body arrest plus', 'cerebral perfusion (EACTS/STS I, C)',
+                                 'ACP or RCP: similar results in hemiarch', 'Deep arrest alone: keep under 30 to 40 min'], 'ok', 'f-s')
+    b += box(380, 106, 330, 132, ['Total or complex arch (about 60 min)', '', 'Moderate hypothermia 20.1 to 28°C with', 'ACP (CPB guideline IIa, B); complex arch:',
+                                  'high-moderate plus selective ACP (IIa, B)', 'Arrest over 40 min: bilateral may be better'], 'ok', 'f-s')
+    b += arrow(545, 238, 545, 262)
+    b += box(380, 264, 330, 54, ['Incomplete circle of Willis on CTA:', 'trilateral ACP (EACTS/STS IIa, C)'], 'warn', 'f-s')
+    b += box(10, 264, 330, 54, ['Antegrade arterial inflow, axillary', 'preferred (CPB guideline IIa, B)'], 'b0', 'f-s')
+    b += box(10, 330, 700, 26, 'In every case', 'b1', 'f-h')
+    items = [('Monitor', ['Nasopharyngeal and core', 'temperature (I, C);', 'bilateral NIRS (I, C)']),
+             ('Gases', ['Alpha-stat in adults', '(IIa, B)', 'Hb over 7.5 g/dL']),
+             ('Drugs', ['Steroids or thiopental', 'may be considered', '(IIb, C and IIb, B)']),
+             ('Rewarm', ['After the arch is done;', 'cold perfusion first (IIa, C);', 'outlet under 37°C (I, C)'])]
+    for i, (h, ls) in enumerate(items):
+        x = 10 + i * 178
+        b += box(x, 366, 166, 92, [h] + ls, 'b0', 'f-s')
+    b += T(12, 478, 'Sources: CPB guideline 2024 (sections 10.1 to 10.4); EACTS/STS 2023 aortic guideline and the Takagi', 'f-s', 'start')
+    b += T(12, 495, 'meta-analysis (both as summarised in Cardiac 6). Not a published algorithm.', 'f-s', 'start')
+    return svg(506, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 
