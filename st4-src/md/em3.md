@@ -34,6 +34,36 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 - No automated defibrillator and no mechanical compression device (III) (Cardiac 17; STS 2017).
 - Suspected tamponade: keep compressing while the lowest part of the wound is opened (Cardiac 10; Ann Thorac Surg Short Reports 2026).
 
+### How to do it: emergency resternotomy on the ICU
+
+1. **Kit and team.** Small resternotomy set kept apart from the full set: scalpel, wire cutter, heavy needle holder, single-piece sternal retractor, sucker; scissors and an all-in-one drape help; keep the full set closed until the chest is open (Cardiac 17; STS 2017, I C). Two or three staff gown and glove by the closed-sleeve method, no hand-wash, as the arrest is called (Cardiac 17; STS 2017, IIa C).
+2. **Drape.** Compressions continue until the drape is ready; the compressor steps aside when the dressing comes off; all-in-one drape (or prep and full drapes); sterile compressions resume within 10 seconds (Cardiac 17; STS 2017).
+3. **Skin and sutures.** When the kit is ready, stop compressions and cut the incision and all sutures down to the wires with a scalpel or scissors (Cardiac 17; STS 2017). Tamponade suspected: keep compressing while the inferior end of the wound is opened first; output often returns before all the wires are out (Cardiac 17; Bradshaw, Ann Thorac Surg Short Reports 2026).
+4. **Wires.** Cut every wire and pull each out with the heavy needle holder, one person cutting and one removing; tamponade may be relieved here (Cardiac 17; STS 2017). Plates across the sternotomy can be cut with standard wire cutters (Cardiac 17).
+5. **Clot.** Suck out blood and clot (Cardiac 17; STS 2017).
+6. **Open.** Retractor in and open. Output returns: stop and wait for expert help. Pericardium or fat closed over the heart: cut those sutures slowly and carefully (Cardiac 17; STS 2017).
+7. **No output.** Find the grafts, then two-handed internal massage and internal shocks (below) (Cardiac 17; STS 2017).
+8. **Back on bypass if needed.** Heparin 30,000 IU to the patient plus 10,000 IU into the reservoir, no ACT needed; aortic and right atrial cannulae may go in without purse-strings, held by assistants; connect the venous cannula first because right atrial pressure is high (Cardiac 17; STS 2017, IIa C).
+9. **Afterwards.** Antiseptic wash-out and further antibiotics (IIa B); infection in about 5% of survivors (Cardiac 17; STS 2017).
+10. **Pitfalls.** Minimal-access patients: full sternotomy by an experienced surgeon, or ECMO; internal massage through a right thoracotomy is hard (Cardiac 17; STS 2017). After day 10 a senior decides (IIa C).
+
+!fig d62_resternotomy_landmarks | Fresh sternotomy: the wound, the wires, the structures beneath and the layers opened in order, with the danger structures marked. Arrangement schematic drawn for these notes from the STS 2017 expert consensus (Dunning et al., Ann Thorac Surg 2017;103:1005, read in full as held in Cardiac 17) and Bradshaw, Ann Thorac Surg Short Reports 2026 (Cardiac 17).
+
+!fig d62_resternotomy_steps | Emergency resternotomy in six pictures: drape, knife to the wires (lowest part first if tamponade), wires out, suction, retractor, internal massage. Drawn for these notes from the STS 2017 step list (Cardiac 17); not to scale.
+
+### How to do it: internal massage and internal shocks
+
+1. **Train first.** Internal massage needs prior training; it beats external massage for coronary perfusion pressure and return of circulation (Cardiac 17; STS 2017, IIa C).
+2. **Clear and look.** Remove clot and identify the grafts before the hands go in (Cardiac 17; STS 2017).
+3. **Hands.** Right hand over the apex, where grafts are rarely placed, round to the back of the heart, palm up and flat; left hand flat on the front; squeeze with flat palms and straight fingers (Cardiac 17; STS 2017). CALS-ANZ calls this the two-handed technique (Karcher et al., Crit Care Resusc 2022;24:218, full text read through a summarising tool).
+4. **Rate and target.** 100 to 120 a minute; aim for an arterial systolic over 60 mmHg (Cardiac 17; STS 2017).
+5. **Internal shocks.** The defibrillator role puts the internal paddles on the sterile field (Cardiac 17; STS 2017). Energy: 10 to 20 J, rising if needed, with the paddles kept off the distal anastomoses (Cardiac 13; TSRA Primer); 20 J (CALS-ANZ 2022); 5 J if on bypass (LITFL, Nickson, secondary, page read). Where on the heart to place the paddles: no source found.
+6. **What goes wrong.** Graft avulsion, the mammary above all; one-handed massage can rupture a thin or distended right ventricle; lifting the apex after mitral repair or replacement can rupture the posterior left ventricle (Cardiac 17; STS 2017).
+
+!fig d62_internal_massage | Two-handed internal massage: the left hand flat on the front, the right hand in at the apex and round the back, palms flat; rate, target, errors, internal shock energies and going back on bypass in the ICU. Arrangement schematic drawn for these notes from STS 2017 (Cardiac 17), the TSRA Primer (Cardiac 13), CALS-ANZ 2022 (Karcher et al.) and LITFL (secondary). Paddle placement on the heart is not drawn: no source found.
+
+!fig f80_decompression_sites | Suspected tension pneumothorax during the arrest (step 3 above): needle decompression sites. Drawn for these notes from the secondary reports of ATLS 10th edition, RCEMLearning 2023 and NICE NG39 (existing figure).
+
 ## 2. Tamponade after cardiac surgery
 
 **Recognise:** Falling index and urine output, rising and equalising filling pressures, acidosis, rising inotropes, narrow pulse pressure; drains that stop suddenly (Cardiac 16, 17; TSRA ch. 86, 116). A clinical diagnosis: quiet drains and a limited echo do not exclude retained blood (Cardiac 17; FRCS Atlas notes, not a guideline).
@@ -51,6 +81,40 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 - Late tamponade follows pacing wire removal or over-anticoagulation (Cardiac 17; STS 2017).
 - Moderate to large postoperative effusions progress to tamponade in about 10%, within a month (Cardiac 16; ESC 2025).
 - Tamponade in type A dissection is different: card 6.
+
+### How to do it: opening from below (subxiphoid re-exploration)
+
+1. **Which route.** Early after cardiac surgery the drainage is resternotomy, not a needle (Cardiac 16; TSRA ch. 86). In an arrest with suspected tamponade, keep compressing while the inferior end of the sternotomy wound is opened first; output often returns before all the wires are out (Cardiac 17; Bradshaw, Ann Thorac Surg Short Reports 2026).
+2. **Incision (delayed tamponade, in theatre).** A 3 to 5 cm midline incision over the xiphoid (Rylski et al., Eur J Cardiothorac Surg 2010;37:490, full text read through a summarising tool).
+3. **Down to the pericardium.** Open the linea alba; resect or divide the xiphoid; finger dissection into the retrosternal space; lift the sternum up and forward to show the diaphragmatic pericardium (Cardiac 16; Langdon 2016, Muhammad 2011, window technique).
+4. **Open and empty.** Open the pericardium; suction removes fluid and clot (Rylski 2010).
+5. **Look.** Inspect the front and both lateral faces of the heart for active bleeding; Rylski used an endoscopic retractor (Rylski 2010).
+6. **Drain and close.** A tube drain into the pericardium on suction; close (Rylski 2010). Window technique: 28 or 32 F drain through a separate stab wound (Cardiac 16; Langdon 2016).
+7. **If it is not controlled.** Full resternotomy (Cardiac 16; TSRA ch. 86).
+
+!fig d62_subxiphoid_steps | Tamponade after cardiac surgery, opened from below: at arrest (lowest part of the wound first while compressing) and for delayed tamponade in theatre. Drawn for these notes from Bradshaw 2026 (Cardiac 17), Rylski et al. 2010 and the window technique of Langdon 2016 and Muhammad 2011 (Cardiac 16); schematic.
+
+!fig f26_subxiphoid_window | Landmarks and side view for the subxiphoid approach: surface marking, the window and the drain. Drawn for these notes from Langdon et al. 2016 and Muhammad 2011 (schematic, not to scale; existing figure).
+
+### How to do it: pericardiocentesis (late effusion or tamponade with free fluid)
+
+1. **Is it a needle case?** Not early after cardiac surgery (resternotomy), not in aortic dissection or free-wall rupture (surgery; small aspirations to a systolic near 90 mmHg only as a bridge), not for diagnosis in penetrating trauma (Cardiac 16; De Carlini 2017; TSRA ch. 114). Relative: uncorrected clotting, platelets under 50 (Cardiac 16; De Carlini 2017).
+2. **Equipment.** 16 to 18 G Teflon-sheathed needle, J-wire, 6 to 8 F dilator, pigtail or drainage set; probe-mounted guide and long needle for real-time echo (Cardiac 16; De Carlini 2017). ESC 2025 gives 16 to 20 G under echo, CT or fluoroscopy (Cardiac 16).
+3. **Position and monitoring.** Semi-reclined about 30°, turned slightly to the left; ECG, arterial and venous pressures; resuscitation ready; check clotting and platelets (Cardiac 16; De Carlini 2017).
+4. **Landmarks.** Subxiphoid: between the xiphisternum and the left costal margin, needle about 15 to 30° to the skin, aimed at the left shoulder (Cardiac 16; De Carlini 2017). The Mayo approach chooses the entry from echo: the point nearest the probe with the most fluid and no organ in between, often para-apical (Cardiac 16; Mayo Clin Proc 2002, abstract only).
+5. **Advance.** Plan the line on echo; advance while aspirating; on fluid, 2 mm further, pass the sheath, withdraw the needle; with real-time echo, watch the tip enter the fluid (Cardiac 16; De Carlini 2017).
+6. **Confirm.** Bloody fluid may be a ventricle: inject about 5 ml agitated saline and see bubbles in the pericardial space; with fluoroscopy, contrast and the wire in two projections (Cardiac 16; De Carlini 2017).
+7. **Catheter.** J-wire, small skin nick, dilate, pigtail over the wire; chest film for pneumothorax (Cardiac 16; De Carlini 2017).
+8. **Drain.** First drainage usually under 500 ml to avoid decompression syndrome; remove at under 30 ml a day (Cardiac 16; ESC 2025).
+9. **What goes wrong.** Too steep: peritoneum and liver; too medial: right atrium (Cardiac 16; De Carlini 2017). Major complications 0.3 to 3.9%; myocardial or coronary puncture can be silent and appear later as haemopericardium or clot (Cardiac 16; De Carlini 2017).
+
+!fig d62_pericardiocentesis_angle | Subxiphoid pericardiocentesis: the 15 to 30° angle to the skin, the aim at the left shoulder, and the two wrong paths (too steep into the peritoneum and liver, too medial into the right atrium). Arrangement schematic drawn for these notes from De Carlini and Maggiolini 2017 and the Mayo series abstract (Cardiac 16).
+
+!fig d62_pericardiocentesis_steps | Echo-guided pericardiocentesis in six steps: position, plan, needle, saline bubble check, Seldinger pigtail, drainage limits. Drawn for these notes from De Carlini 2017 and the ESC 2025 pericardial guideline (Cardiac 16); schematic.
+
+!fig f5_pericardiocentesis | Side view of the subxiphoid route and the drain rules (drawn for these notes from the ESC 2025 myocarditis and pericarditis guideline, sections 6.3.2.1 and 11.8.3; schematic, not to scale; existing figure).
+
+!fig d48_pericardiocentesis_sites | Front of the chest: subxiphoid, apical and parasternal entry sites. Sites and angles from De Carlini 2017 as quoted in Cardiac 16; arrangement schematic (existing figure).
 
 ## 3. Mediastinal bleeding and re-exploration
 
@@ -81,6 +145,14 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 - Re-operation under 4%, but over 50% of bleeding is surgically correctable; re-exploration mortality 15% (ACTACC audit 2018) (Cardiac 17; PBM 2024).
 - Do not persist with products for surgical bleeding; a drain that suddenly stops may be blocked (Cardiac 13; TSRA Primer).
 - PEEP can slow ooze but lowers venous return and stretches a mammary graft (Cardiac 13; TSRA Primer).
+
+### How to do it: where to look at re-exploration
+
+1. **Open** as for resternotomy (card 1), clear clot, and look at each surgical site in turn (Cardiac 13, 17; TSRA Primer, ch. 118).
+2. **The sites.** Mammary bed on the chest wall; side-branch clips on the mammary; aortotomy; anastomoses; cannulation sites; sternal wire holes (Cardiac 13, 17; TSRA Primer, ch. 118).
+3. **Pitfalls.** Over half of bleeding is surgically correctable, so do not keep giving products for it; early re-exploration beats delayed (IIa B) (Cardiac 17; EACTS/EACTAIC PBM 2024). A drain that suddenly stops may be blocked (Cardiac 13; TSRA Primer). An order in which to inspect the sites was not found in the sources read.
+
+!fig d62_reexplore_sites | Re-exploration for bleeding after coronary surgery: the six places to look. Arrangement schematic drawn for these notes from the TSRA Primer and TSRA ch. 118 (Cardiac 13, 17) with the EACTS/EACTAIC patient blood management guideline 2024.
 
 ## 4. Massive air embolism and other emergencies on bypass
 
@@ -117,6 +189,29 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 - Iatrogenic dissection: mortality about 30% if found early, higher if missed (Cardiac 14; EACTS/EACTAIC/EBCP 2024); 29.0% in-hospital in the Wu series (Cardiac 6).
 - Checklists, simulation and drills for bypass adverse events are class I B (Cardiac 14; EACTS/EACTAIC/EBCP 2024).
 
+### How to do it: massive arterial air on bypass
+
+1. **Stop** the pump; clamp the arterial and venous lines (Cardiac 14; TSRA ch. 49, read on disk).
+2. **Steep head-down** (Trendelenburg) (TSRA ch. 49).
+3. **100% oxygen** (TSRA ch. 49).
+4. **Vent the aortic root** (TSRA ch. 49). Air can also be let out of the cerebral vessels backwards by removing the aortic cannula or making a stab in the aorta (Agrawal et al., Interact CardioVasc Thorac Surg 2006;5:65, case report, read through a summarising tool).
+5. **Retrograde cerebral perfusion** through the superior vena cava, or carotid occlusion (TSRA ch. 49; Agrawal 2006). How the circuit is connected for it, and the flow, temperature and duration: no source found (the figure's route is an inferred arrangement).
+6. **De-air the circuit**, refill the reservoir, restart and finish the operation (TSRA ch. 49).
+7. **After.** Some give steroids and mannitol; hyperbaric oxygen where possible (TSRA ch. 49); the 2024 guideline adds hypothermia; neurological assessment afterwards (Cardiac 14; EACTS/EACTAIC/EBCP 2024). Mills and Harmon advised thiopental to EEG silence and opposed Brenner's early arousal; Hendriks found retrograde perfusion removed only 47% of a gas bolus (letters, J Extra Corpor Technol 1986;18(4), read through a summarising tool; historical).
+
+!fig d62_air_embolism_actions | Massive arterial air on bypass: where each action happens (clamps, head-down, root vent or cannula out, retrograde perfusion through the SVC, circuit de-airing), numbered in order. Arrangement schematic drawn for these notes from TSRA ch. 49, the EACTS/EACTAIC/EBCP 2024 guideline (Cardiac 14) and Agrawal et al. 2006.
+
+### How to do it: keeping air out (routine de-airing) and the venous airlock
+
+1. **Vent sites:** aortic root (side port of the cardioplegia cannula), right superior pulmonary vein, main pulmonary artery, or the left atrium or ventricle directly (TSRA ch. 49).
+2. **Carbon dioxide in the field:** more soluble than nitrogen and denser, so it displaces air; fewer gaseous microemboli in three meta-analyses, a neurocognitive benefit in one single-centre RCT (Cardiac 14; EACTS/EACTAIC/EBCP 2024).
+3. **TOE** shows residual air and guides de-airing (Cardiac 14; EACTS/EACTAIC/EBCP 2024).
+4. **Before separation:** bleeding, beating, breathing, temperature about 36°C (TSRA ch. 49).
+5. **Venous airlock** (drainage stops, air in the line): lift and refill the line, reseat or replace the cannula, repair a caval tear (Cardiac 14; TSRA ch. 49). Vacuum-assisted drainage adds risk of air (Cardiac 14; EACTS/EACTAIC/EBCP 2024).
+6. A step-by-step routine de-airing sequence (filling, ventilation, positioning, order of vent removal) was not found in a guideline in this session.
+
+!fig d62_deairing_routine | Keeping air out: the four vent sites, carbon dioxide in the field, TOE, the separation checklist and the venous airlock. Arrangement schematic drawn for these notes from TSRA ch. 49 and the EACTS/EACTAIC/EBCP 2024 guideline (Cardiac 14).
+
 ## 5. Injury at redo sternotomy
 
 **Recognise:** Sudden bleeding as the posterior table is divided. Structures at risk: right ventricle (commonest), innominate vein, aorta, grafts, conduits (Cardiac 11; ST4 course notes).
@@ -137,6 +232,22 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 - Prevention is the plan: gated CT (under 10 mm behind the sternum, or adherent, is high risk), graft angiography, peripheral vessels exposed or wired, pads on, blood in theatre, oscillating saw (Cardiac 11; ST4 course notes).
 - Very high risk: on bypass, cooled and decompressed before the posterior table is divided (Cardiac 11).
 - A patent mammary graft changes everything; stay off patent vein grafts (atheroembolism) (Cardiac 11).
+
+### How to do it: re-entry, and the rescue when a structure is entered
+
+1. **Before the saw.** Gated CT (under 10 mm behind the sternum, or adherent, is high risk), graft angiography, external pads on, blood in theatre, femoral or axillary vessels exposed or wired (Cardiac 11; ST4 course notes).
+2. **Re-entry.** Cut the old wires but leave them in as a depth guard; oscillating saw through the anterior table; lift the sternal edges and divide the posterior table under vision with ventilation held; very high risk: on bypass, cooled and decompressed first (Cardiac 11).
+3. **Entered: stop.** Do not spread the retractor (Cardiac 11).
+4. **Compress.** Push the sternal edges back together; pack and compress (Cardiac 11; ST4 course notes).
+5. **Bypass peripherally.** Full heparin; femoral or axillary artery and femoral vein (Cardiac 11).
+6. **Cool, decompress, repair.** Re-enter and repair with the heart decompressed; aorta entered: cool to 20 to 22°C, circulatory arrest with brain perfusion, then open the whole sternum (Cardiac 11).
+7. **Mammary divided:** bypass at once, perfuse the graft or its territory, regraft. **Air:** head down, carbon dioxide in the field, vent the aorta (Cardiac 11).
+
+!fig d62_redo_injury_steps | Structure entered at redo sternotomy: stop, compress, peripheral bypass, cool and decompress, repair, and the mammary and air rules, in six pictures. Drawn for these notes from Cardiac 11 and the ST4 course notes; schematic.
+
+!fig d23_redo_reentry | Landmarks and access: structures behind the sternum, the CT gap that marks high risk, and the re-entry sequence. Arrangement schematic drawn for these notes from Cardiac 11 (existing figure).
+
+!fig d1_arterial_cannulation | Arterial inflow sites for going on bypass: distal ascending aorta, right axillary, femoral. Drawn for these notes from TSRA ch. 49 and the EACTS 2024 bypass guideline (existing figure).
 
 ## 6. Acute type A dissection (first hour) and complicated type B
 
@@ -398,6 +509,34 @@ Escalating drug doses should be taken as an indication for support; no score cut
 - TSRA Primer gives atropine then pacing for unstable bradycardia; in arrest atropine is class III (Cardiac 13, 17; STS 2017).
 - Reversing polarity, a skin indifferent electrode and isoprenaline: no source found.
 
+### How to do it: epicardial pacing set-up and checks
+
+1. **Wires.** Atrial wires exit to the right of the sternum, ventricular to the left (f41; CTSNet, and the NHSGGC paediatric guideline 2011, page read). Bipolar: cathode and anode in one wire, a short insulated gap between them; unipolar: two separate wires complete the circuit for each paced chamber (Gillham and Barr, BJA Educ 2023;23:337, text read through a summarising tool; figures not readable).
+2. **Connect.** Wires to the bridging cable, cable to the box; the box receptacles are marked A for atrium and V for ventricle (NHSGGC 2011).
+3. **Settings at chest closure.** Often AOO or DOO, rate 70 to 90, AV interval 160 to 200 ms, output just above the capture threshold (Gillham and Barr 2023).
+4. **Arrest.** DDD 80 to 100 with maximum atrial and ventricular output, or the emergency button (Cardiac 17; STS 2017, I C).
+5. **Check, in order.** Use the pause button to look for an intrinsic rhythm; do not unplug the leads. With an intrinsic rhythm, measure the sensing threshold before the capture threshold. Capture threshold: lower the output gradually until capture is lost, ready to raise it at once. Set output and sensitivity from the two thresholds; check at least daily (Gillham and Barr 2023). Some units set outputs at twice the capture threshold (NHSGGC 2011, paediatric and out of date).
+6. **Thresholds.** Under 5 mA acceptable; 5 to 10 mA discuss with the surgeon; over 10 mA unacceptable (Gillham and Barr 2023).
+7. **Fails to capture.** Check every connection, raise the output, echo for an effusion; with atrial pacing ask whether AF has started; reverse a bipolar pair or make a unipolar circuit with a skin electrode (Cardiac 13; Gillham and Barr 2023; Nickson). Undersensing can pace on the T wave: pause, defibrillate, recheck sensing (Gillham and Barr 2023).
+
+!fig d62_epicardial_setup | Epicardial pacing from the wires to the box: atrial and ventricular pairs, bridging cables, A and V receptacles, bipolar and unipolar circuits, closure and arrest settings. Arrangement schematic drawn for these notes from Gillham and Barr, BJA Education 2023, STS 2017 (Cardiac 17) and the NHSGGC paediatric guideline 2011.
+
+!fig d62_pacing_threshold | Checking an epicardial system in order: note settings, pause, sensing, capture threshold, set, record and act on the threshold. Drawn for these notes from Gillham and Barr, BJA Education 2023 (text; their step diagram was not readable) and NHSGGC 2011.
+
+!fig f41_pacing_wires | Where the epicardial wires sit and exit. Drawn for these notes from the CTSNet Step-by-Step Series (Richards et al., 2018); schematic (existing figure).
+
+### How to do it: temporary transvenous pacing wire
+
+1. **First.** Compromise with no wires or no capture: transcutaneous pacing, then a temporary transvenous wire or new epicardial wires (Gillham and Barr 2023).
+2. **Vein.** Subclavian preferred (patient.info, Willacy, updated June 2024, page read); the British Cardiac Society recommends the right internal jugular for most patients (Chun et al., PLoS One 2020;15:e0233129, read through a summarising tool). Right-sided access is traditional (patient.info 2024).
+3. **Sheath** by Seldinger technique (patient.info 2024).
+4. **Position.** Mould the tip to a 20 to 30° curve; advance until it lies upright in the right atrium, tip to the free wall; rotate to the patient's left and advance through the tricuspid valve along the floor of the right ventricle to the apex. Fluoroscopy preferred; ultrasound acceptable (patient.info 2024).
+5. **Threshold.** Start at 3 V and lower until capture is lost, usually 0.7 to 1.0 V; output at least twice threshold (patient.info 2024).
+6. **Sensing and rate.** Sensitivity to maximum; rate 70 or 10 above the patient's; check sensing by setting the rate 10 to 20 below the intrinsic rate and seeing pacing inhibited (patient.info 2024).
+7. **After.** Chest film for position and pneumothorax; check thresholds, connections and battery at least daily. Risks: arterial, lung or myocardial puncture, arrhythmia, infection, thrombosis (patient.info 2024).
+
+!fig d62_transvenous_pacing | Temporary transvenous wire: right internal jugular or subclavian, SVC, right atrium, tricuspid, right ventricular apex, with the settings and checks. Arrangement schematic drawn for these notes from patient.info (Willacy, 2024), Chun et al. 2020 and Gillham and Barr 2023.
+
 ## 14. VA-ECMO emergencies
 
 **Recognise and act:**
@@ -424,6 +563,25 @@ Escalating drug doses should be taken as an indication for support; no score cut
 - Changing flow only moves the mixing point in differential hypoxia (Cardiac 15; TSRA ch. 122).
 - Keep the membrane lung below the patient; secure cannulae to the skin in at least two places (ELSO 2017).
 - Patient positioning and de-airing steps for circuit air, and arrest on VA-ECMO: no source found.
+
+### How to do it: femoral cannulation for VA-ECMO and ECPR
+
+1. **Landmarks.** Common femoral artery directly over the femoral head, about 1 to 2 cm below the inguinal ligament, below the inferior epigastric artery and above the bifurcation; the groin crease is unreliable. Nerve, artery and vein lie lateral to medial (SCAI, Kapoor and Medranda, 2024, page read through a summarising tool).
+2. **Danger.** Above the inferior epigastric: retroperitoneal bleeding; below the bifurcation: smaller vessel and pseudoaneurysm (SCAI 2024). Femoral anatomy varies, so blind puncture is unreliable; pitfalls are through-and-through and trans-venous arterial puncture (ELSO ultrasound guidance for VA-ECMO, 2015, read through a summarising tool).
+3. **Ultrasound** for every puncture: identify the common femoral above the bifurcation, find the vein, measure the artery to size the cannula; avoid calcified segments (ELSO 2015; SCAI 2024; tMCS 2025, ultrasound IIa C as held in Cardiac 15).
+4. **Start.** Heparin 5000 U IV once the decision is made; sterile field; one operator, or two on opposite groins, during CPR (Cardiac 15; TSRA ch. 120).
+5. **Wires.** Needle and 0.038 guidewire; see the arterial wire in the abdominal aorta (subcostal TTE) or descending aorta (TOE) before dilating (ELSO 2015; TSRA ch. 120); for femoral venous cannulation on bypass the wire is followed on the bicaval view (Cardiac 1; CTSNet).
+6. **Dilate and place.** Skin incision big enough for each cannula; serial dilation; arterial 15 to 18 Fr short (15 cm), venous 21 to 28 Fr long (55 to 60 cm); back-bleed and clamp each (Cardiac 15; TSRA ch. 120). Venous tip: multistage cannula to the distal SVC on a modified bicaval TOE view; other venous cannulae in the right atrium (ELSO 2015).
+7. **Connect and secure.** Wet-to-wet connection with no air; braided sutures at several points down the thigh; film for the venous cannula once stable (Cardiac 15; TSRA ch. 120).
+8. **Distal perfusion cannula.** 6 to 8 Fr wire-reinforced cannula into the superficial femoral artery (not the profunda, an end artery in the thigh) under ultrasound, antegrade, 100 to 200 ml/min; at cannulation or within 4 hours; posterior tibial cut-down is the alternative (Cardiac 15; TSRA ch. 120, 122; ELSO 2015). The 2025 tMCS guideline makes it class I (Cardiac 15).
+9. **Peri-arrest staging.** 5 to 7 Fr sheaths first, wire-exchanged later (Cardiac 15; TSRA ch. 120).
+10. **What goes wrong.** Limb ischaemia in 10 to 70%, doubling in-hospital death (TSRA ch. 122); dissection and retroperitoneal haematoma with rushed cannulation (TSRA ch. 120); differential hypoxia (card above).
+
+!fig d62_femoral_landmarks | Right groin, front view: inguinal ligament, femoral head, nerve-artery-vein order, inferior epigastric, bifurcation into superficial femoral and profunda, with the safe target and the too-high and too-low zones. Arrangement schematic drawn for these notes from SCAI best practices for large-bore femoral access (Kapoor and Medranda, 2024) and ELSO ultrasound guidance for VA-ECMO (2015).
+
+!fig d62_femoral_cannulation_steps | Femoral VA-ECMO and ECPR cannulation in six steps, ending with the distal perfusion cannula. Drawn for these notes from TSRA ch. 120 (Cardiac 15) and ELSO 2015; schematic.
+
+!fig d62_ecmo_cannula_course | Where femoral VA-ECMO cannulae lie, how retrograde and native flow meet, and what goes wrong. Arrangement schematic drawn for these notes from ELSO 2015 and TSRA ch. 120 and 122 (Cardiac 15).
 
 ## 15. LVAD emergencies
 
@@ -487,6 +645,22 @@ Correct timing: inflate at the dicrotic notch (mid T wave), deflate just before 
 - Absolute contraindications: moderate or severe AR, dissection, severe peripheral arterial disease (Cardiac 13; TSRA Primer).
 - No routine therapeutic anticoagulation for a balloon pump (k3; EACTS/EACTAIC PBM 2024).
 - Helium is used because it is absorbed if the balloon ruptures (Cardiac 15; TSRA ch. 71).
+
+### How to do it: balloon pump insertion and tip check
+
+1. **Check it is allowed.** Not with moderate or severe AR, aortic dissection or severe peripheral arterial disease (Cardiac 13; TSRA Primer).
+2. **Prepare the balloon.** Collapse it fully with a 60 ml syringe vacuum (LITFL, Nickson, secondary, page read through a summarising tool). Balloon 25 to 50 ml, sized by height; 8 to 9.5 Fr catheter (Cardiac 15; TSRA ch. 71).
+3. **Puncture.** Common femoral artery about 2 cm below the inguinal ligament (Cardiac 13; TSRA Primer), over the femoral head with ultrasound (SCAI 2024); needle at about 45° (LITFL).
+4. **Wire and sheath.** Guidewire to the thoracic aorta; it should pass very easily. A sheath is not always used (LITFL).
+5. **Advance.** Balloon over the wire, at least to the manufacturer's mark (LITFL); fluoroscopic or echo guidance (TSRA ch. 71).
+6. **Lumen.** Remove the wire; blood back from the central lumen confirms the tip is not subintimal; flush and connect the transducer (LITFL).
+7. **Start.** Helium on; ECG trigger (inflate mid T wave, deflate at the R wave) or pressure trigger (inflate at the dicrotic notch, deflate before the upstroke); 1:1 (TSRA ch. 121; Cardiac 13).
+8. **Tip check.** Tip 2 to 3 cm beyond the left subclavian origin (TSRA ch. 121); on the film below the aortic knuckle and above the left hilum (Cardiac 13; TSRA Primer). Placing the tip 2 cm above the carina put it 1.5 to 3.5 cm beyond the left subclavian in 95.3%, while placement at the knuckle was too close in 16% (Anesth Analg 2007;105:735, abstract only). LITFL gives about 1 cm beyond the subclavian, in the 2nd space just above the left main bronchus (secondary). Daily film (TSRA ch. 121).
+9. **What goes wrong at insertion.** Failure to pass the iliofemoral segment (common), dissection or perforation with retroperitoneal bleeding, femoral vein entered (LITFL). Never leave it in without regular inflation (Cardiac 13; TSRA Primer).
+
+!fig d62_iabp_insertion | Percutaneous balloon pump insertion in six steps: vacuum, puncture, wire, advance to the mark, blood back and transducer, helium and timing. Drawn for these notes from LITFL (secondary), TSRA ch. 71 and 121, the TSRA Primer (Cardiac 13, 15) and SCAI 2024; schematic.
+
+!fig d62_iabp_tip_check | Checking the balloon tip on the chest film: the carina and knuckle landmarks and how the sources word the target. Film schematic drawn for these notes from Anesth Analg 2007;105:735 (abstract), TSRA ch. 121, the TSRA Primer and LITFL.
 
 ## 17. Valve emergencies: prosthetic thrombosis, acute severe regurgitation, endocarditis with failure or block
 

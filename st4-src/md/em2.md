@@ -32,6 +32,36 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - ATLS 10th edition site advice: no source read in these notes or this round.
 - Blast lung or pneumothorax before general anaesthesia or air transfer: consider a prophylactic drain (Thoracic 15; CDC Primer).
 
+### How to do it: needle decompression, finger thoracostomy and the open wound
+
+**Needle decompression** (UK Defence CGO needle thoracocentesis, reviewed 7 February 2026, unless stated)
+1. Equipment: 8 cm needle decompression device (11 cm rescue device), or a 14G cannula if the device is not available.
+2. Site, adult primary: 2nd intercostal space, mid-clavicular line: find the angle of Louis, follow the 2nd rib out to the mid-clavicular line. Secondary: 5th space, anterior to the mid-axillary line, counting down from the 2nd rib, not by a hand in the armpit. Pregnancy or gross obesity: 3rd or 4th space, mid-axillary line.
+3. Insert at 90 degrees to the chest wall, directly above the rib below the space (above the 3rd rib for the 2nd space, above the 6th for the 5th). The bundle runs under the rib above (BTS 2010).
+4. Confirm by better SpO2, breathing rate and blood pressure; do not rely on a hiss. No better: second device lateral to the first, at another landmark.
+5. Then finger thoracostomy and a chest drain; watch for delayed tension, seen up to 6 hours later (CGO; NICE NG39 1.3.5, 1.3.6).
+6. Depth: mean chest wall thickness 4.3 cm at the 2nd space mid-clavicular line, 4.0 cm at the 4th/5th space mid-axillary, 3.4 cm at the 4th/5th space anterior axillary; predicted failure of a 5 cm catheter 38%, 31% and 13% (Laan 2016, Injury, meta-analysis, as summarised by REBEL EM).
+7. Pitfalls: never through a chest seal; anterior site: tamponade, lung or intercostal bleeding; lateral site: liver, spleen, bowel, heart; cold stiffens catheters (CGO).
+
+**Finger (open) thoracostomy** (UK Defence CGO thoracostomy, reviewed 9 December 2026)
+1. Equipment: skin preparation, scalpel, blunt forceps (for example Spencer Wells), sterile gloves; local anaesthetic only if there is time (none in arrest or severe compromise).
+2. Position: arm behind the head or abducted; move breast or fat forward and keep it clear.
+3. Site: safe triangle (lateral edge of pectoralis major, anterior edge of latissimus dorsi, upper border of the 6th rib): usually the 4th or 5th space just in front of the mid-axillary line.
+4. Skin incision 3 to 4 cm over and parallel to the 5th rib.
+5. Blunt dissection with the forceps over the upper border of the rib; controlled puncture of the parietal pleura ("pop").
+6. Spread the forceps to make room for a gloved finger; finger in beside the forceps, forceps out; leave the finger 10 to 15 seconds and note air, blood and whether the lung is down.
+7. Ventilated: leave the hole open. Breathing spontaneously: vented chest seal at once. Tension again: re-finger the tract. Repeated need, or transfer: surgical chest drain.
+8. Pitfalls: no bilateral open thoracostomies in a spontaneously breathing patient; keep above the rib; diaphragm and organ injury; infection. Traumatic arrest: bilateral thoracostomies before compressions (RCUK 2025).
+
+**Open (sucking) wound:** simple occlusive dressing, watch for tension (NICE NG39 1.3.7); drain through a separate site (TSRA ch. 115).
+
+!fig f80_decompression_sites | Decompression sites on the front of the chest (existing figure; NICE NG39; ATLS 10th edition as reported)
+!fig d61_needle_access | Needle decompression: both adult sites in section, layers crossed, depth and danger structures. Drawn for these notes; sites, angle and devices from UK Defence CGO needle thoracocentesis (2026); thickness and failure figures from Laan 2016 as summarised by REBEL EM; bundle rule from BTS 2010; layer proportions are an arrangement schematic
+!fig d61_finger_steps | Finger thoracostomy in six steps. Drawn for these notes from UK Defence CGO thoracostomy (reviewed December 2026) and RCUK 2025
+!fig d61_decomp_errors | Decompression and the open wound: what goes wrong. Drawn for these notes (UK Defence CGO 2026; NICE NG39; BTS 2010; TSRA ch. 115; Laan 2016 via REBEL EM)
+
+Sources for this block: UK Defence CGO needle thoracocentesis and thoracostomy pages (full pages read through a web extraction tool); Laan 2016 (secondary summary only, REBEL EM; the paper and abstract were not opened); BTS 2010 guideline (main text read through an extraction tool); NICE NG39 and TSRA ch. 115 as already in these notes.
+
 ## Massive haemothorax
 
 **Recognise:** Shock, dull chest, white-out (Thoracic 15; TSRA ch. 115).
@@ -59,6 +89,27 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - Physiology overrides the numbers; a blocked drain with low output does not exclude massive retained bleeding (Thoracic 15; Thoracic 7).
 - First or second rib fracture means high energy: look for great vessel and head injury (Thoracic 15; TSRA ch. 115).
 - NG39 has no recommendation on haemothorax or resuscitative thoracotomy (Thoracic 15).
+
+### How to do it: large-bore chest drain by blunt dissection
+
+1. Equipment and size: 28 to 32F tube for blood (Thoracic 15; RCEMLearning as reported in Thoracic 15); no trocar (BTS 2010).
+2. Position: supine and slightly rotated with the arm behind the head (or on the hip); confirm side and site on the patient and a recent image (BTS 2010, 2023).
+3. Landmarks: triangle of safety (lateral edge of latissimus dorsi, lateral border of pectoralis major, horizontal line at the 5th space; see the triangle figure above); not below the 5th space in trauma; avoid posterior sites, where the bundle may be uncovered by the rib (BTS 2010, 2023; Thoracic 11).
+4. Local anaesthetic: 1% lidocaine to skin, periosteum and pleura (up to 3 mg/kg; 2023 limits in Thoracic 11). Aspirate blood or air through the anaesthetic needle; if nothing comes back, stop and reassess (BTS 2010, 2023).
+5. Incision just above and parallel to the rib, a little larger than the operator's finger and the tube (BTS 2010).
+6. Blunt dissection: separate the muscle fibres with a clamp over the top of the rib and enter the pleura (BTS 2010; TSRA ch. 114 "over the top of the rib").
+7. Finger sweep for drains over 24F, essential after trauma, to check for organs underneath (BTS 2010; Thoracic 11).
+8. Tube in without force; up for air, down for fluid (BTS 2010).
+9. Secure: mattress or linear closure suture (not a purse-string); stout non-absorbable stay suture (0 or 1-0 silk) through skin and subcutaneous tissue; transparent dressing; tape tag against kinking (BTS 2010, 2023).
+10. Connect to an underwater seal (tube about 3 cm under water, bottle upright and below the patient); check the swing; record output on insertion and each hour against the theatre thresholds above (BTS 2010; TSRA ch. 115).
+11. Confirm with a chest film; CT for malposition (BTS 2010). Antibiotic prophylaxis: consider in trauma, especially penetrating (BTS 2010).
+12. Pitfalls: trocar injuries; dilator or instrument too deep; side holes outside the pleura (surgical emphysema); subcutaneous placement; a blocked drain under-reads retained blood (BTS 2010, 2023; Thoracic 7).
+
+!fig d61_drain_layers | Chest drain: layers crossed, local anaesthetic, the track over the rib, and where not to go. Drawn for these notes from BTS 2010 and BTS 2023 (Thoracic 11); arrangement schematic, not to scale
+!fig d61_blunt_steps | Large-bore drain by blunt dissection in eight steps. Drawn for these notes (BTS 2010; BTS 2023 statement; TSRA ch. 114, 115)
+!fig d61_drain_errors | Chest drain insertion: what goes wrong and how it shows. Drawn for these notes (BTS 2010; BTS 2023 Appendix 2; Thoracic 11)
+
+Sources for this block: BTS 2010 pleural procedures guideline (Havelock et al., Thorax 2010;65 Suppl 2; main text re-read through a web extraction tool, tables and figures not shown) and the BTS 2023 clinical statement (Asciak et al.) as summarised in Thoracic 11; TSRA ch. 114 and 115 (on disk, full text).
 
 ## Cardiac tamponade from penetrating injury, and resuscitative thoracotomy
 
@@ -93,6 +144,30 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - RCUK 2025: in traumatic arrest treat reversible causes (hypovolaemia, oxygenation, tension, tamponade) before chest compressions; resuscitative thoracotomy is the in-hospital option (RCUK 2025 algorithm; read through an extraction tool).
 - EAST 2015 emergency department thoracotomy guideline: not read (page would not open).
 
+### How to do it: resuscitative thoracotomy, clamshell, cardiac wound and aortic occlusion
+
+The left anterolateral incision, pericardial opening and order of steps are in the figure above (d17); what follows adds the clamshell, the wound repair and aortic occlusion.
+
+1. Position: supine, arms abducted on boards (crucifix) (CGO clamshell); left side bumped for a left thoracotomy (TSRA ch. 114).
+2. Equipment: scalpel, shears or bone cutters, aortic clamp, two Finochietto retractors, Foley catheter, scissors and sutures (CGO clamshell; QAS 2023).
+3. Prehospital clamshell: bilateral thoracostomies in the 4th or 5th space anterior to the mid-axillary line, injured side first; join them with a deep "swallow-shaped" incision along the space (QAS 2023). In hospital the left anterolateral incision runs in the 4th to 5th space in the inframammary fold from the sternum past the posterior axillary line, entering over the top of the rib (TSRA ch. 114).
+4. Cut intercostal muscles and pleura with shears towards the sternum; finger sweep under the sternum; cut it with shears or bone cutters (QAS 2023); Gigli saw or shears are alternatives (SESLHD summary of Tintinalli).
+5. Clear fat and thymus; open fully with rib spreaders (Finochietto handle towards the axilla); extend posteriorly if exposure is poor (QAS 2023; TSRA ch. 114).
+6. Pericardium: lift with forceps, make a small vertical hole, extend with scissors with fingers underneath (QAS 2023); 1 cm in front of and parallel to the phrenic nerve (TSRA ch. 114); CGO describes an inverted T.
+7. Evacuate clot; deliver the heart with as little lifting as possible (kinking of the superior mediastinal vessels); inspect every surface including the back (QAS 2023).
+8. Wound: finger first, without extending the hole; wounds of 1 cm or less with little bleeding may be left (QAS 2023); staples for temporary closure, and the low-pressure right heart can be stapled (QAS; TSRA ch. 114); pledgeted horizontal mattress, purse-string or running 4-0 polypropylene (TSRA ch. 114; CGO gives 2-0 or 3-0); beside a coronary pass the mattress beneath the vessel (TSRA ch. 114); inflow occlusion (Sauerbruch) helps approximate the edges (SESLHD summary). Foley: CGO uses it to control bleeding; QAS warns it may extend the wound.
+9. Massage: two hands, left cupped behind, right flat on the front; palmar surface of the fingers, about 100 a minute, full relaxation between compressions (QAS 2023). Adrenaline 1 mg every 3 to 5 minutes; internal paddles 30 J for a shockable rhythm (TSRA ch. 114).
+10. Aortic occlusion: divide the inferior pulmonary ligament and move the lung forward (CGO); press the aorta onto the spine with the fingers slid along the ribs (LITFL) or cross-clamp below the left hilum just above the diaphragm, about 30 minutes tolerated (TSRA ch. 114). A nasogastric tube helps tell the oesophagus from a collapsed aorta; release intermittently when able (SESLHD summary).
+11. Internal mammary arteries: find and tie both. TSRA ch. 114 says once perfusion is restored; CGO says before circulation returns; QAS notes they bleed after success.
+12. Closure in theatre (CGO): washout, apical and basal drains both sides, pericardial drain if needed.
+
+!fig d61_clamshell_steps | Clamshell thoracotomy in eight steps. Drawn for these notes (QAS clinical practice procedure, August 2023; UK Defence CGO clamshell thoracotomy, 2026; TSRA ch. 114)
+!fig d61_cardiac_wound | Cardiac wound control and two-handed internal massage. Drawn for these notes (TSRA ch. 114; QAS 2023; UK Defence CGO 2026); heart outline schematic
+!fig d61_aortic_clamp | Descending aortic occlusion: where to clamp and how to find the aorta. Arrangement schematic drawn for these notes (TSRA ch. 114; UK Defence CGO 2026; LITFL 2025; SESLHD summary of Tintinalli)
+!fig d61_rt_errors | Resuscitative thoracotomy and clamshell: what goes wrong. Drawn for these notes (TSRA ch. 114; QAS 2023; UK Defence CGO 2026; LITFL 2025; SESLHD summary)
+
+Sources for this block: TSRA ch. 114 (on disk, full text); UK Defence CGO clamshell thoracotomy (reviewed 25 August 2026; full page read through a web extraction tool, an outline only); Queensland Ambulance Service clinical practice procedure "Resuscitative clamshell thoracotomy" (August 2023; full PDF read through an extraction tool); LITFL "Procedure: Thoracotomy" (Groombridge and Miers, 2025; full page, outline); SESLHD emergency department summary of Tintinalli "Resuscitative thoracotomy" (undated, unattributed PDF, read through an extraction tool). Wise et al., Emerg Med J 2005 "how to do it": not read (only the abstract page opened). EAST 2015: still not read.
+
 ## Air embolism and hilar bleeding after penetrating lung injury
 
 **Recognise:** Penetrating hilar wound; air enters the pulmonary veins and reaches the coronaries and systemic circulation: haemodynamic lability, bradycardia or asystole, ventricular fibrillation, seizures (Thoracic 15; TSRA ch. 115). Classic timing: arrest just after intubation and positive pressure ventilation (AAST review, Melo and Margulies, undated; read through an extraction tool).
@@ -110,6 +185,20 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 **Pitfalls and viva points:**
 - Hilar injury survival 6 to 15%; trauma pneumonectomy mortality over 50%, mostly acute right heart failure (Thoracic 15; TSRA ch. 115).
 - Blast lung: positive pressure risks air embolism; position prone, semi-left lateral or left lateral; consider hyperbaric oxygen (Thoracic 15; CDC Primer).
+
+### How to do it: hilar compression, clamp, twist and tractotomy
+
+1. Access: anterolateral thoracotomy (TSRA ch. 115).
+2. Compress the hilum between two fingers; then place a hilar clamp across the whole hilum for transfer to theatre (TSRA ch. 115). Clamping stops further air entry (Thoracic 10; AAST review).
+3. Hilar twist (temporary): divide the inferior pulmonary ligament, deflate the lung and turn the lower lobe forward over the upper, 180 degrees; pack the chest (TSRA ch. 115; Am J Surg 2003;186:49-52, abstract).
+4. Air embolism: aspirate air from the ventricle with a needle; massage the ventricles if air is in the coronaries; Trendelenburg after return of circulation until the injury is controlled (AAST review).
+5. Parenchyma: superficial laceration, suture; larger peripheral injury, stapled non-anatomical wedge; deep through-and-through track, stapled tractotomy (TSRA ch. 115).
+6. Definitive hilar control in theatre: one-lung ventilation, wide pleural opening, divide the inferior ligament, open the pericardium in front of the hilum parallel to the phrenic nerve; vein tear usually means lobectomy (TSRA ch. 115).
+7. Pitfalls: clamp or twist occludes the whole lung; complications resemble pneumonectomy (right heart failure, arrhythmia, hypoxia), and persistent occlusion means pneumonectomy once physiology allows (Am J Surg 2003, abstract). Trauma pneumonectomy mortality over 50% (TSRA ch. 115).
+
+!fig d61_hilar_control | Bleeding hilum and deep lung track: finger compression, hilar clamp, hilar twist, stapled tractotomy. Drawn for these notes (TSRA ch. 115; Am J Surg 2003 hilum twist abstract; AAST review)
+
+Sources for this block: TSRA ch. 115 (on disk, full text); "The pulmonary hilum twist as a thoracic damage control procedure", Am J Surg 2003;186:49-52 (PubMed abstract only; authors not shown on the page read); Melo and Margulies AAST review as already in these notes.
 
 ## Pulmonary artery bleeding during VATS
 
@@ -130,6 +219,20 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - "Conversion for bleeding is not a complication, delay is" (Thoracic 9). Conversion 5 to 10% expected (Thoracic 9).
 - No clips or energy into a field that cannot be seen (Thoracic).
 - Sponge stick on the table for every VATS hilar dissection; drape for thoracotomy (Thoracic; Cheat sheet 21).
+
+### How to do it: press, control both ends, repair by size
+
+1. Press: sponge stick (most common), suction-compression, or close a stapler on the source; packing through the ports can buy time (Safdie 2017; Thoracic 9 adds "wait several minutes").
+2. Tell the anaesthetist and scrub team; blood, second sucker, vascular clamps, senior help (Thoracic 9; Thoracic 7).
+3. Proximal control around the main pulmonary artery, inside the pericardium for proximal or complex injuries; by suture, clamp or vessel loop depending on experience (Safdie 2017; Thoracic 9).
+4. Distal control: sometimes on the injured artery, usually at the level of the pulmonary veins, also possibly intrapericardial (Safdie 2017).
+5. Repair by circumference torn: under 30% primary repair; 30 to 50% patch (vein, pericardium or prosthetic); over 50% end-to-end anastomosis if length allows, conduit, or ligation (Safdie 2017). Suture 5-0 polypropylene (Thoracic 9; course tab 4-0 or 5-0).
+6. Conversion: posterolateral or anterolateral thoracotomy; keep the thoracoscopic view and the pressure on while opening (Safdie 2017; Thoracic 9).
+7. Prevention: read the CT for vessel variants; avoid traction at stapler firing, especially at branch points; guide the anvil with a catheter, Penrose drain, silk or vessel loop; no clips that block the stapler (Safdie 2017).
+
+!fig d61_pa_control | Pulmonary artery injury at VATS: press, proximal and distal control, repair by size. Arrangement schematic drawn for these notes (Safdie 2017; Thoracic 9; Thoracic course tab)
+
+Sources for this block: Safdie FM, Villa Sanchez M, Sarkaria IS. Prevention and management of intraoperative crisis in VATS and open chest surgery. J Vis Surg 2017;3:87 (full page read through a web extraction tool; it covers bleeding in general, not the pulmonary artery alone); Thoracic 7 and 9.
 
 ## Bleeding after lung resection and return to theatre
 
@@ -161,6 +264,19 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 
 !fig em2_postop_timeline | When emergencies present after lung resection, from the day ranges in the notes. Drawn for these notes (Thoracic 17; Thoracic 10; TSRA ch. 13)
 
+### How to do it: re-exploration, and where to look
+
+1. Decide: bloody drainage over 200 mL an hour for 3 hours, shock, failure of drug and coagulation therapy, or a progressive fall in haemoglobin (Xu 2023; Feng 2024 uses the same 200 mL for 3 hours); 100 mL an hour for 2 hours or haematoma on the film (Hasumi 2024).
+2. Image for retained clot (film, CT or ultrasound): the drain under-reads; haematoma exceeded drained volume in 46% (Hasumi 2024); clot and drain blockage hide loss (Feng 2024).
+3. Re-operate early: within 24 hours was associated with lower mortality, and late re-operation was the only risk factor for death (Xu 2023). After VATS or robotic surgery, 115 of 189 re-operations were minimally invasive (Xu 2023).
+4. Clear the clot, then check each common source in turn: bronchial artery 19.3%, adhesion surface 18.2%, intercostal vessels 17.6% (Xu 2023, 187 re-operations); trocar sites 29.6%, lymph node areas 22.2% (Feng 2024, 27 re-operations). No source is found in 18% (Hasumi) to 44% (Thoracic 17).
+5. "Inspect thoroughly before closing" at the first operation (Feng 2024).
+6. Not found in any source read: a step-by-step haemostasis method for re-exploration, and first-hour resuscitation steps (both still marked as standard practice above).
+
+!fig d61_reexplore_sites | Re-exploration for bleeding after lung resection: where the bleeding was found. Arrangement schematic drawn for these notes (Xu 2023; Feng 2024; Hasumi 2024; Thoracic 17)
+
+Sources for this block: Xu K et al. Heliyon 2023;9:e20538 (full text re-read through a web extraction tool); Feng H et al. Clin Respir J 2024;18:e13810 (full page read through an extraction tool; the bleeding-site breakdown is partial); Hasumi 2024 and Thoracic 17 as already in these notes.
+
 ## Cardiac herniation and lobar torsion
 
 **Recognise:**
@@ -189,6 +305,20 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - Left herniation: ventricle strangulates. Right: heart twists and the cavae obstruct. Close a right defect; on the left close it or enlarge it widely (Thoracic 17; TSRA ch. 13).
 - A normal bronchus at bronchoscopy does not exclude torsion (Thoracic 17).
 - Check the middle lobe after right upper lobectomy; pexy has no good evidence (Thoracic 10; Thoracic 17).
+
+### How to do it: re-exploration for lobar torsion
+
+1. Suspect: collapsed lobe after upper lobectomy that bronchoscopy does not clear; sudden stop of an air leak; haemoptysis (Thoracic 17; Wallwork and Belcher 2021).
+2. CT: poorly enhancing consolidation, bronchial cut-off, "antler" sign in about 40% (Thoracic 17).
+3. Re-explore on suspicion; conservative care is not recommended (Thoracic 17; Brouillette 2025).
+4. Clamp the vein, inside the pericardium if needed, before untwisting, to avoid embolism and release of mediators (Thoracic 17).
+5. Resect in most; detorsion and pexy only if the lobe is viable, ideally within hours (Thoracic 17).
+6. Risk factors: long or narrow pedicle, complete fissure, divided inferior ligament, air or fluid in the space, collapsed or congested remaining lobe, no adhesions; rotation usually about 180 degrees (Thoracic 17).
+7. Cardiac herniation reduction and patch: no step-by-step source beyond TSRA ch. 13 (see the existing figure above).
+
+!fig d61_torsion | Lobar torsion after right upper lobectomy and the order of the operation. Arrangement schematic drawn for these notes (Thoracic 17; Wallwork and Belcher 2021; Brouillette 2025)
+
+Sources for this block: Thoracic 17 (Wallwork and Belcher 2021; Brouillette 2025, read in earlier rounds).
 
 ## Bronchopleural fistula and post-pneumonectomy empyema
 
@@ -219,6 +349,27 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - Avoid an open window after left upper lobectomy: broncho-arterial fistula (Thoracic 17; Mazzella).
 - Drainage and irrigation alone succeeded in 31%; open strategies in 80 to 95%; immediate open window resolved in 3 against 38 months (Thoracic 17; Zahid 2011).
 - Pneumonectomy drain: no suction (Thoracic 10).
+
+### How to do it: stump dehiscence, early and late
+
+**Early (under 2 weeks, technical failure)** (TSRA ch. 13 unless stated)
+1. Operated side down, head up; high-flow oxygen; chest drain placed in that position; cultures and broad antibiotics.
+2. Bronchoscopy to confirm; if ventilated, lower airway pressures (Thoracic 17).
+3. Re-thoracotomy, pleural debridement and washout.
+4. Revise the stump: dissect to the carina and re-close (transthoracic principle in Bal 2018).
+5. Buttress with a muscle flap; serratus is advised; intercostal muscle, pericardium and omentum are also used.
+6. Leave the chest open as an open window (Eloesser flap or modified Clagett window); when the fistula has healed and the wound is clean, obliterate the space with muscle (serratus, trapezius or rectus), with or without antibiotic instillation and thoracoplasty.
+
+**Late, or an infected space**
+1. Do not re-dissect the scarred hilum: bronchial and arterial stumps cannot be told apart; recurrence is high (TSRA ch. 13).
+2. Open window thoracostomy: over the lowest part of the cavity (Filomeno 2009, for their prosthesis); classically a posterolateral lower rib (Radiopaedia). Rib segments: Eloesser 6 cm of three ribs; Clagett and Geraci 6 cm of two or three (as cited by Filomeno 2009). Eloesser: a U-shaped skin flap turned into the pleural space. Clagett: open drainage and irrigation; once granulating, fill with antibiotic solution and close; not with an open fistula (Radiopaedia). Packing and dressing changes, sometimes vacuum dressings (Kleeven 2023).
+3. Transsternal transpericardial closure (Bal 2018): sepsis controlled and drainage in place first (not an emergency); lung isolation; median sternotomy; open the anterior pericardium; retract the SVC and aorta apart with tapes; retract the pulmonary artery downward (re-staple it if needed); open the posterior pericardium; expose the carina by finger, then sharp dissection, protecting the oesophagus and recurrent laryngeal nerve; staple and divide the stump at the carina; cover with pericardium or thymus. Results: 57 patients, 96% success, 4% recurrence, 2% mortality.
+4. Pitfall: avoid an open window after left upper lobectomy (broncho-arterial fistula) (Thoracic 17; Mazzella).
+
+!fig d61_stump_revision | Early stump dehiscence: from the bedside to the open window, in six steps. Drawn for these notes (TSRA ch. 13; Bal 2018)
+!fig d61_late_bpf | Late fistula: open window thoracostomy, and the transsternal transpericardial route. Arrangement schematics drawn for these notes (TSRA ch. 13; Bal 2018; Filomeno 2009; Radiopaedia; Kleeven 2023)
+
+Sources for this block: TSRA ch. 13 (on disk, full text); Bal S et al. Management of post pneumonectomy bronchopleural fistula: the transpericardial approach. J Vis Surg 2018;4:237 (full page read through a web extraction tool); Filomeno LTB et al. Clinics 2009;64:203-8 (full page; rib lengths quoted from older papers); Radiopaedia "Clagett thoracotomy" (revised April 2022); Kleeven A et al. J Thorac Dis 2023;15:7063-76 (full page; no operative detail).
 
 ## Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention
 
@@ -279,6 +430,19 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - Large leak with fever after resection: exclude bronchial disruption and pleural infection first (Thoracic 7).
 - BTS 2023 guideline defers surgical emphysema to the clinical statement, whose figure could not be read (Thoracic 11).
 
+### How to do it: infraclavicular release incision and subcutaneous drain
+
+1. First the drain: swinging or bubbling, no kink, all holes in the pleura; lung not up: reposition or add a drain (20F or larger for a big leak, no 3-way tap); suction about -20 cmH2O (Lodhia and Tenconi 2021).
+2. Distress, hypoxia or instability: straight to theatre (Lodhia and Tenconi 2021).
+3. Lung up but emphysema spreading: 2 cm infraclavicular incision under local anaesthetic, left with a non-occlusive or negative-pressure (sealed) dressing; the sealed unit reduces contamination and wound infection (Lodhia and Tenconi 2021).
+4. Or a tunnelled drain in the subcutaneous space under local anaesthetic, on water seal, without suction (soft tissue collapses onto the holes) (Lodhia and Tenconi 2021).
+5. No better or worse at 24 to 48 hours, or a fistula suspected: VATS re-exploration (Lodhia and Tenconi 2021).
+6. Not in the source: the exact position of the incision along the clavicle, its depth, or bilateral incisions.
+
+!fig d61_blowhole | Surgical emphysema with the lung up: infraclavicular release incision or tunnelled subcutaneous drain. Arrangement schematic drawn for these notes (Lodhia and Tenconi 2021; BTS 2023 statement)
+
+Sources for this block: Lodhia JV, Tenconi S. Shanghai Chest 2021;5:17 (full page re-read through a web extraction tool; its algorithm figure is not in the text).
+
 ## The chest drain that stops swinging, falls out or is clamped
 
 **Recognise:** No swing, no drainage, new breathlessness, emphysema, or the drain on the bed.
@@ -305,6 +469,21 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - A quiet drain may be blocked or may leave a locule undrained (Thoracic 11; FRCS Atlas notes).
 - Bleeding thresholds after lung resection are in "Bleeding after lung resection" above.
 - Immediate wound care when a drain falls out (occlusive dressing): no source found.
+
+### How to do it: securing the drain and connecting the underwater seal
+
+1. Stay suture: stout non-absorbable (0 or 1-0 silk), taking enough skin and subcutaneous tissue, even with a commercial dressing (BTS 2010).
+2. Large-bore drains: mattress or linear closure suture at insertion; never a purse-string. Small drains usually need no closing suture (BTS 2010).
+3. Transparent dressing so the site can be seen; a tape "omental tag" lifts the tube off the skin against kinking (BTS 2010).
+4. Underwater seal: tube about 3 cm under water, closed bottle with a vent, upright and below the insertion site at all times (BTS 2010).
+5. Check: swinging with breathing means patent and in place; continuous bubbling means an air leak; never clamp a bubbling drain (BTS 2010).
+6. Suction only if needed: low pressure, high volume, 10 to 20 cmH2O; prescribe it; avoid early routine suction for pneumothorax (BTS 2010; BTS 2023).
+7. Effusion: no more than 1.5 L in the first hour; clamp at once for repeated coughing or chest pain (BTS 2010, 2023).
+8. Record the sutures, the length at the skin and the fluid colour; observations at once, at 15 minutes, every 30 minutes for an hour, then 4-hourly (BTS 2023).
+
+!fig d61_drain_system | Securing the drain and the underwater seal. Drawn for these notes (BTS 2010; BTS 2023 statement; Thoracic 11)
+
+Sources for this block: BTS 2010 guideline (main text read through a web extraction tool); BTS 2023 clinical statement as summarised in Thoracic 11. First aid for a drain that has fallen out (dressing): still no source found.
 
 ## Blunt aortic injury
 
@@ -443,6 +622,23 @@ Thoracic surgical and trauma emergencies: what to recognise, what to do in order
 - After pneumonectomy assume a fistula until bronchoscopy excludes it (Thoracic).
 - RAPID is prognostic, not an indication for surgery (Thoracic 11).
 - VATS against thoracotomy: stay 2.3 days shorter; mortality 35 against 47 per 1000 (Thoracic 11; BTS 2023).
+
+### How to do it: small-bore drain by the Seldinger technique
+
+1. Size: under 14F for most indications, empyema included (BTS 2023, Thoracic 11).
+2. Before: ultrasound before any procedure for fluid (BTS 2023); consent; anticoagulant plan (Thoracic 11).
+3. Position and site as for any drain: triangle of safety, just above the rib (BTS 2010).
+4. Needle into the pleural space; aspirate fluid; note the depth at which the pleura was entered (BTS 2010).
+5. Guidewire through the needle; remove the needle (BTS 2010).
+6. Small skin incision; dilate over the wire with a gentle twist and no force, never more than 1 cm beyond the pleural depth; serial dilators if needed (BTS 2010; 2023 adds guards on dilators).
+7. Drain over the wire towards the fluid; last side hole about 5 to 10 cm inside, not to the hilt (BTS 2010).
+8. Remove the wire, stopper, secure with a stay suture (closing suture usually not needed) and connect (BTS 2010).
+9. Flush with 30 mL saline every 6 to 8 hours (BTS 2023). Send pleural fluid for pH and culture as above.
+10. Pitfalls: organ puncture from the dilator going too deep; trocars (never) (BTS 2010, 2023).
+
+!fig d61_seldinger_steps | Small-bore drain by the Seldinger technique in six steps. Drawn for these notes (BTS 2010; BTS 2023 statement; Thoracic 11)
+
+Sources for this block: BTS 2010 guideline (main text read through a web extraction tool); BTS 2023 clinical statement as summarised in Thoracic 11.
 
 ## Chylothorax
 
