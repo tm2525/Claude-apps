@@ -319,7 +319,7 @@ Added 20 November 2026 from Wahba A, Kunst G, De Somer F et al. 2024 EACTS/EACTA
 | Other blood mixes | 1:1 to 5:1, microplegia, warm/tepid/cold | Many variants untested |
 
 ### Blood vs crystalloid evidence
-- Largest RCTs: no difference in outcomes (1140 CABG; 345 AVR).
+- Largest RCTs: no difference in outcomes (1140 CABG as printed in the guideline; the trial it cites, Øvrum 2004, randomised 1440; 345 AVR).
 - Meta-analysis of 34 RCTs (5044 patients): no difference in MI or death; less LCOS on reperfusion with blood.
 - Meta-analysis of 36 RCTs: death RR 0.96, MI RR 0.79, LCOS difference no longer significant (RR 0.69, CI 0.48 to 1.04).
 - RCT of 100 patients: crystalloid caused more haemodilution, blood loss and PRBC transfusion. Limiting haemodilution is class I B in the 2017 EACTS/EACTA patient blood management guideline.
@@ -1109,8 +1109,8 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (Master Update
 | Point | Source and status |
 |---|---|
 | Heparin 300 to 400 IU/kg before cannulation, ACT 480 s or more, rechecked every 30 minutes. Heparin resistance often follows antithrombin depletion from a preoperative heparin infusion | FRCS Atlas draft; not checked against a primary source (the guideline's 300 and 450 IU/kg trial is already in this tab) |
-| del Nido cardioplegia: 1 part blood to 4 parts crystalloid, containing lidocaine, magnesium and mannitol; one dose arrests for 60 to 90 minutes | Composition: FRCS Atlas draft; not checked against a primary source (1:4 and up to 90 min are already in this tab from the guideline) |
-| HTK (Custodiol): one dose protects for up to 120 to 180 minutes | FRCS Atlas draft; not checked against a primary source |
+| del Nido cardioplegia: 1 part blood to 4 parts crystalloid, containing lidocaine, magnesium and mannitol; one dose arrests for 60 to 90 minutes (check: Matte and del Nido 2012 redose only for returning activity or a clamp over 3 hours; the 2024 guideline says up to 90 min; see Cardiac 14 cardioplegia part 3) | Composition: FRCS Atlas draft; not checked against a primary source (1:4 and up to 90 min are already in this tab from the guideline) |
+| HTK (Custodiol): one dose protects for up to 120 to 180 minutes (only partly supported: Edelman 2013 says it is "claimed" to protect up to 3 h; the UK SmPC gives no single-dose duration; see Cardiac 14 cardioplegia part 2) | FRCS Atlas draft; not checked against a primary source |
 | Vasoplegia in figures: mean pressure under 60 to 65 mmHg, cardiac index over 2.2 L/min/m², SVR under 800 dyn·s·cm⁻⁵, not corrected by filling. Further risk factors: long bypass, low ejection fraction, LVAD implantation | FRCS Atlas draft; not checked against a primary source |
 | Methylene blue: avoid in G6PD deficiency (the SSRI interaction is already in the course, Cardiac 10) | FRCS Atlas draft; not checked against a primary source |
 | Retrograde cardioplegia may under-perfuse the posterior septum as well as the RV free wall | FRCS Atlas draft; not checked against a primary source |

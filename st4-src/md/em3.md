@@ -208,7 +208,7 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 3. **TOE** shows residual air and guides de-airing (Cardiac 14; EACTS/EACTAIC/EBCP 2024).
 4. **Before separation:** bleeding, beating, breathing, temperature about 36°C (TSRA ch. 49).
 5. **Venous airlock** (drainage stops, air in the line): lift and refill the line, reseat or replace the cannula, repair a caval tear (Cardiac 14; TSRA ch. 49). Vacuum-assisted drainage adds risk of air (Cardiac 14; EACTS/EACTAIC/EBCP 2024).
-6. A step-by-step routine de-airing sequence (filling, ventilation, positioning, order of vent removal) was not found in a guideline in this session.
+6. No guideline gives a step-by-step de-airing sequence; a sequence assembled from technique papers (Amabile 2023; Lund trials) is in Cardiac 14, de-airing part 3.
 
 !fig d62_deairing_routine | Keeping air out: the four vent sites, carbon dioxide in the field, TOE, the separation checklist and the venous airlock. Arrangement schematic drawn for these notes from TSRA ch. 49 and the EACTS/EACTAIC/EBCP 2024 guideline (Cardiac 14).
 

@@ -11347,6 +11347,471 @@ def f90_checklist():
     return svg(380, b)
 
 
+# ---- figs_F91.py
+
+
+
+def _f91_f91_rect(x, y, w, h, cls, rx=4):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def f91_arrest_mechanism():
+    """Membrane potential in depolarised (high potassium) versus polarised arrest."""
+    b = T(12, 22, 'Where each kind of arrest holds the membrane (schematic)', 'f-h', 'start')
+    # voltage axis: +20 mV at top (y=60) to -100 mV at bottom (y=300)
+    def vy(mv):
+        return 60 + (20 - mv) * 2.0
+    x0 = 70
+    b += line(x0, vy(20), x0, vy(-100))
+    for mv in (20, 0, -20, -40, -60, -80, -100):
+        b += line(x0 - 5, vy(mv), x0, vy(mv)) + T(x0 - 9, vy(mv) + 5, f'{mv}', 'f-s', 'end')
+        b += line(x0, vy(mv), 470, vy(mv), 'f-grid')
+    b += T(26, 50, 'mV', 'f-s', 'start')
+    # normal action potential, beating
+    ap = (f'M{x0} {vy(-85)} L100 {vy(-85)} L106 {vy(20)} L116 {vy(5)} '
+          f'C140 {vy(0)} 175 {vy(-5)} 190 {vy(-35)} L205 {vy(-85)} L230 {vy(-85)}')
+    b += f'<path d="{ap}" class="f-l" style="fill:none;stroke-width:2"/>'
+    b += T(150, vy(28), 'Beating: action potential', 'f-s')
+    # depolarised arrest band
+    b += _f91_f91_rect(250, vy(-45), 90, vy(-55) - vy(-45), 'warn', 3)
+    b += line(250, vy(-50), 340, vy(-50), 'f-l')
+    b += T(295, vy(-58) + 18, ['Depolarised', '(K+ about 16 mM)'], 'f-s')
+    b += T(295, vy(-30), 'about -50 mV', 'f-n')
+    # polarised arrest band
+    b += _f91_f91_rect(370, vy(-78), 90, vy(-86) - vy(-78), 'ok', 3)
+    b += line(370, vy(-82), 460, vy(-82), 'f-l')
+    b += T(415, vy(-92), ['Polarised', '(resting level)'], 'f-s')
+    b += T(415, vy(-66), '-80 to -85 mV', 'f-n')
+    # right-hand explanation boxes
+    xr = 488
+    b += box(xr, 44, 222, 150, ['Depolarised arrest', 'Fast Na+ channels inactivate:', 'no action potential, diastolic', 'arrest. Cost: a small Na+',
+                                '"window" current persists,', 'Na+ rises, the Na+/Ca2+', 'exchanger reverses, Ca2+ loads'], 'warn', 'f-s')
+    b += box(xr, 204, 222, 112, ['Polarised arrest', 'Membrane held near rest, so', 'Na+ and Ca2+ channels stay', 'closed. Agents: adenosine,',
+                                 'lidocaine, Mg2+ (ALM); HTK', 'low Na+ (hyperpolarising)'], 'ok', 'f-s')
+    b += box(10, 330, 700, 44, ['Hypothermia adds to either: metabolic rate halves for each 10°C fall (Q10). Raising extracellular K+',
+                                'from about 5 mM to 16 mM moves the resting potential from about -85 to -50 mV (Francica 2021; Dobson 2013).'], 'b1', 'f-s')
+    return svg(384, b)
+
+
+def f91_composition():
+    """Composition grid: K, Na, Ca, Mg, buffer per solution (mmol/L)."""
+    b = T(12, 22, 'What is in each solution (mmol/L; bar length scaled within each column)', 'f-h', 'start')
+    cols = [('K+', 100), ('Na+', 140), ('Ca2+', 2.4), ('Mg2+', 162)]
+    rows = [
+        ('St Thomas No. 1', [20, None, 2.4, 16], 'none stated'),
+        ('St Thomas No. 2 (Plegisol)', [16, 120, 1.2, 16], 'bicarbonate 10'),
+        ('HTK (Custodiol)', [9, 15, 0.015, 4], 'histidine 198'),
+        ('del Nido (crystalloid part)', [24, None, 'trace', '2 g/L'], 'bicarbonate 13 mEq'),
+        ('Buckberg 4:1 induction', [20, 140, 'CPD', None], 'THAM'),
+        ('Buckberg 4:1 maintenance', [10, 140, 'CPD', None], 'THAM'),
+        ('Cardioplexol (derived)', [100, None, None, 162], 'none stated'),
+    ]
+    lab_w, cw, gap, y0, rh = 200, 92, 8, 56, 34
+    for j, (c, _) in enumerate(cols):
+        b += T(lab_w + j * (cw + gap) + cw / 2, y0 - 8, c, 'f-h')
+    bx = lab_w + 4 * (cw + gap)
+    b += T(bx + 55, y0 - 8, 'Buffer', 'f-h')
+    for i, (lab, vals, buf) in enumerate(rows):
+        y = y0 + i * rh
+        b += T(lab_w - 10, y + 21, lab, 'f-s', 'end')
+        for j, v in enumerate(vals):
+            x = lab_w + j * (cw + gap)
+            b += _f91_f91_rect(x, y + 6, cw, 22, 'track', 4)
+            if isinstance(v, (int, float)):
+                frac = min(1.0, v / cols[j][1])
+                b += _f91_f91_rect(x, y + 6, max(3, cw * frac), 22, 'b0', 4)
+                txt = f'{v:g}'
+            elif v is None:
+                txt = 'n/f'
+            else:
+                txt = v
+            b += T(x + cw / 2, y + 22, txt, 'f-n')
+        b += T(bx + 4, y + 22, buf, 'f-s', 'start')
+    y = y0 + len(rows) * rh + 12
+    b += T(12, y, 'n/f: not found in a primary source read for these notes. del Nido K+ is the figure Matte 2012 states (24 mEq/L);', 'f-s', 'start')
+    b += T(12, y + 17, 'its Mg2+ is 2 g magnesium sulphate per litre. Cardioplexol values are derived from mmol per 100 mL (Tevaearai Stahel 2025).', 'f-s', 'start')
+    b += T(12, y + 34, 'CPD: citrate-phosphate-dextrose, a calcium chelator (Kim 2014). Buckberg K+ from the Habertheuer 2014', 'f-s', 'start')
+    b += T(12, y + 51, 'and Anesthesiology Clinics 2019 tables. HTK values from the Custodiol UK SmPC (histidine 180 + histidine HCl 18).', 'f-s', 'start')
+    return svg(y + 63, b)
+
+
+def _f91_f91_ventricles(cx, cy, fills, title, note):
+    """Short-axis ventricles: LV free wall, septum, RV free wall. fills: dict part->cls."""
+    out = T(cx, cy - 92, title, 'f-h')
+    # RV crescent (left of image = patient's right by convention, schematic)
+    out += (f'<path d="M{cx - 36} {cy - 50} C{cx - 110} {cy - 46} {cx - 110} {cy + 46} {cx - 36} {cy + 50} '
+            f'C{cx - 66} {cy + 24} {cx - 66} {cy - 24} {cx - 36} {cy - 50} Z" class="f-{fills["rv"]}"/>')
+    # LV ring as two halves: septal half and free wall half
+    r_o, r_i = 52, 30
+    out += (f'<path d="M{cx} {cy - r_o} A{r_o} {r_o} 0 0 0 {cx} {cy + r_o} L{cx} {cy + r_i} '
+            f'A{r_i} {r_i} 0 0 1 {cx} {cy - r_i} Z" class="f-{fills["septum"]}"/>')
+    out += (f'<path d="M{cx} {cy - r_o} A{r_o} {r_o} 0 0 1 {cx} {cy + r_o} L{cx} {cy + r_i} '
+            f'A{r_i} {r_i} 0 0 0 {cx} {cy - r_i} Z" class="f-{fills["lv"]}"/>')
+    out += T(cx - 78, cy + 5, 'RV', 'f-s') + T(cx - 40, cy + 70, 'septum', 'f-s') + T(cx + 40, cy + 5, 'LV', 'f-s')
+    out += T(cx, cy + 92, note, 'f-s')
+    return out
+
+
+def f91_route_territories():
+    """Which myocardium each route reaches."""
+    b = T(12, 22, 'Which myocardium each route reaches (schematic short-axis view)', 'f-h', 'start')
+    cy = 142
+    b += _f91_f91_ventricles(100, cy, {'rv': 'ok', 'septum': 'ok', 'lv': 'ok'}, ['Antegrade,', 'open arteries'],
+                         ['All regions, arrest', 'in 30 to 60 s'])
+    b += _f91_f91_ventricles(280, cy, {'rv': 'warn', 'septum': 'warn', 'lv': 'warn'}, ['Antegrade, AR or', 'tight LM/RCA'],
+                         ['Root leaks into LV, or', 'beyond stenoses: patchy'])
+    b += _f91_f91_ventricles(460, cy, {'rv': 'track', 'septum': 'warn', 'lv': 'ok'}, ['Retrograde', '(coronary sinus)'],
+                         ['RV nutrient flow minimal;', 'septum inconsistent'])
+    b += _f91_f91_ventricles(630, cy, {'rv': 'ok', 'septum': 'ok', 'lv': 'ok'}, ['Combined', 'ante + retro'],
+                         ['The only way to reach', 'all regions if antegrade', 'path is impaired'])
+    y = 264
+    b += _f91_f91_rect(12, y, 18, 14, 'ok') + T(36, y + 12, 'well perfused', 'f-s', 'start')
+    b += _f91_f91_rect(150, y, 18, 14, 'warn') + T(174, y + 12, 'inconsistent', 'f-s', 'start')
+    b += _f91_f91_rect(280, y, 18, 14, 'track') + T(304, y + 12, 'poor', 'f-s', 'start')
+    y = 290
+    h, bb = bars([('Through Thebesian veins (shunted)', 67.2, 'warn'), ('Through LV myocardium', 29.3, 'b0'),
+                  ('Through RV myocardium', 3.5, 'track')], '%', 100,
+                 'Retrograde effluent in explanted human hearts: two thirds bypassed the capillaries (Gates 1993)', lab_w=260)
+    b += f'<g transform="translate(0,{y})">{bb}</g>'
+    y += h
+    b += box(10, y + 4, 700, 62, ['Retrograde: flow 200 to 400 mL/min, CS pressure 30 to 50 mmHg; arrest takes 2 to 4 min. A catheter pushed too far',
+                                  'misses proximal veins that drain the RV. A persistent left SVC drains into the CS and defeats retrograde delivery.',
+                                  'Thebesian veins drain 15% of coronary flow straight into the chambers (TSRA ch. 45).'], 'b1', 'f-s')
+    return svg(y + 76, b)
+
+
+def f91_dosing_timeline():
+    """When each strategy is dosed over a cross-clamp period."""
+    b = T(12, 22, 'When each strategy is dosed during a cross-clamp (minutes; adult)', 'f-h', 'start')
+    x0, x1, tmax = 200, 690, 180
+
+    def sx(t):
+        return x0 + (x1 - x0) * t / tmax
+    y0 = 44
+    rows = 4
+    rh = 74
+    for t in range(0, 181, 30):
+        b += line(sx(t), y0, sx(t), y0 + rows * rh, 'f-grid') + T(sx(t), y0 + rows * rh + 16, f'{t}', 'f-s')
+    b += T((x0 + x1) / 2, y0 + rows * rh + 34, 'cross-clamp time (min)', 'f-s')
+    # row 1 multidose cold blood (Buckberg)
+    y = y0
+    b += T(x0 - 10, y + 22, 'Cold blood, multidose', '', 'end') + T(x0 - 10, y + 40, '(Buckberg 4:1)', 'f-s', 'end')
+    b += _f91_f91_rect(sx(0), y + 12, 12, 26, 'warn', 2)
+    for t in range(20, 121, 20):
+        b += _f91_f91_rect(sx(t), y + 16, 7, 18, 'b0', 2)
+    b += _f91_f91_rect(sx(126), y + 12, 12, 26, 'warn', 2)
+    b += T(sx(0), y + 58, 'induction (warm 5 min optional)', 'f-s', 'start')
+    b += T(sx(132), y + 58, 'warm "hot shot"', 'f-s', 'middle')
+    b += T(sx(70), y + 8, 'cold redose every 20 to 30 min', 'f-s')
+    # row 2 del Nido
+    y += rh
+    b += T(x0 - 10, y + 22, 'del Nido, single dose', '', 'end') + T(x0 - 10, y + 40, '20 mL/kg, max 1 L', 'f-s', 'end')
+    b += _f91_f91_rect(sx(0), y + 12, 12, 26, 'ok', 2)
+    b += _f91_f91_rect(sx(0) + 12, y + 22, sx(90) - sx(0) - 12, 6, 'track', 2)
+    b += f'<line x1="{sx(90):.1f}" y1="{y + 8}" x2="{sx(90):.1f}" y2="{y + 44}" class="f-dash"/>'
+    b += T(sx(90) + 6, y + 22, 'redose at surgeon\'s discretion after 90 min', 'f-s', 'start')
+    b += T(sx(90) + 6, y + 40, '(Kim 2014); Matte: only if activity or over 3 h', 'f-s', 'start')
+    b += T(sx(0), y + 58, '4 to 12°C over 1 to 4 min', 'f-s', 'start')
+    # row 3 HTK
+    y += rh
+    b += T(x0 - 10, y + 22, 'HTK (Custodiol)', '', 'end') + T(x0 - 10, y + 40, '1.5 to 2 L adult', 'f-s', 'end')
+    b += _f91_f91_rect(sx(0), y + 12, sx(8) - sx(0), 26, 'ok', 2)
+    b += _f91_f91_rect(sx(8), y + 22, sx(180) - sx(8), 6, 'track', 2)
+    b += T(sx(0), y + 58, '6 to 8 min infusion at 6 to 10°C (never shorter)', 'f-s', 'start')
+    b += T(sx(100), y + 16, 'repeat 1 to 2 min (200 to 400 mL) only if needed', 'f-s')
+    # row 4 Cardioplexol
+    y += rh
+    b += T(x0 - 10, y + 22, 'Cardioplexol', '', 'end') + T(x0 - 10, y + 40, '100 mL bolus', 'f-s', 'end')
+    b += _f91_f91_rect(sx(0), y + 12, 6, 26, 'b1', 2)
+    for lo, hi in ((45, 60), (75, 90), (105, 120)):
+        b += _f91_f91_rect(sx(lo), y + 18, sx(hi) - sx(lo), 14, 'b1', 2)
+    b += T(sx(0), y + 58, 'injected over 5 to 7 s; redoses in windows shown', 'f-s', 'start')
+    yb = y0 + rows * rh + 46
+    b += box(10, yb, 700, 44, ['Guideline 2024 (cold redose 20 to 30 min); Rosenkranz 1983 (warm induction 5 min); Matte 2012 and Kim 2014',
+                               '(del Nido); Custodiol UK SmPC 2024 (HTK); Tevaearai Stahel 2025 (Cardioplexol). Positions schematic.'], 'b1', 'f-s')
+    return svg(yb + 54, b)
+
+
+def f91_single_dose_charts():
+    """Reperfusion fibrillation needing a shock: single-dose vs Buckberg in RCTs."""
+    h, b = bars([('Buckberg (AVR RCT, n=311)', 49.7, 'warn'), ('del Nido (AVR RCT)', 23.6, 'ok'),
+                 ('Buckberg (Cardioplexol RCT, n=226)', 52, 'warn'), ('Cardioplexol', 10, 'ok')], '%', 60,
+                'Defibrillation after unclamping: about half with Buckberg, far less with single-dose solutions', lab_w=270)
+    h2, b2 = bars([('Buckberg', 0.78, 'warn'), ('Cardioplexol', 0.77, 'ok')], ' ng/mL', 1.0,
+                  'But peak troponin T was the same (primary end point, Cardioplexol RCT)', lab_w=270)
+    b += f'<g transform="translate(0,{h})">{b2}</g>'
+    y = h + h2
+    b += T(12, y + 10, 'Tauron-Ferrer 2025 (del Nido v Buckberg, isolated AVR) also found no difference in its primary end point,', 'f-s', 'start')
+    b += T(12, y + 27, 'peak CK and troponin T. Defibrillation figures: Tauron-Ferrer 2025; Tevaearai Stahel 2025 (per-protocol).', 'f-s', 'start')
+    return svg(y + 40, b)
+
+
+def f91_choice():
+    """Arrangement schematic for choosing a strategy, from the sources in this section."""
+    b = T(12, 22, 'Choosing a strategy (arrangement schematic; no source gives one algorithm)', 'f-h', 'start')
+    b += box(200, 34, 320, 44, ['Tailor to patient, pathology and complexity,', 'not one house solution (guideline I C)'], 'b1', 'f-s')
+    b += arrow(250, 78, 100, 104) + arrow(330, 78, 290, 104) + arrow(390, 78, 430, 104) + arrow(470, 78, 620, 104)
+    b += box(10, 106, 170, 112, ['Anaemia, low BSA,', 'CKD, complex case', '', 'Blood cardioplegia', 'to limit haemodilution', '(guideline IIa B)'], 'ok', 'f-s')
+    b += box(190, 106, 170, 112, ['Energy-depleted heart,', 'acute occlusion,', 'shock, low EF', '', 'Buckberg: warm induction,', 'cold multidose, hot shot'], 'ok', 'f-s')
+    b += box(370, 106, 170, 112, ['Want few interruptions', '(minimally invasive,', 'routine valve or CABG)', '', 'Single dose: del Nido', '(evidence best in low risk)'], 'b0', 'f-s')
+    b += box(550, 106, 160, 112, ['Long single-dose', 'arrest; procurement', '', 'HTK (Custodiol):', '1.5 to 2 L; expect', 'isotonic low Na+'], 'b0', 'f-s')
+    b += box(10, 232, 700, 26, 'Then choose the route', 'b1', 'f-h')
+    b += box(10, 268, 225, 96, ['Aortic regurgitation', 'Direct ostial and/or', 'retrograde; root dose', 'distends the LV'], 'warn', 'f-s')
+    b += box(245, 268, 225, 96, ['Tight LM/RCA, poor collaterals,', 'long clamp, acute occlusion', 'Combined antegrade', 'plus retrograde; via grafts'], 'warn', 'f-s')
+    b += box(480, 268, 230, 96, ['LV hypertrophy: extra volume.', 'Root surgery: retrograde plus', 'direct ostial. Persistent left', 'SVC: retrograde will not work'], 'warn', 'f-s')
+    b += box(10, 374, 700, 44, ['Open questions for single dose: long clamp, poor RV, low LVEF, second clamp, haemodilution (guideline). HTK: benefit for',
+                                'procedures under 90 min not confirmed (SmPC). Sources: guideline 2024; TSRA ch. 49, 51, 54, 57, 64, 77; Matte 2012.'], 'b1', 'f-s')
+    return svg(428, b)
+
+
+# ---- figs_F92.py
+
+
+
+def _f92_f92_num(x, y, n, cls='warn'):
+    return f'<circle cx="{x}" cy="{y}" r="10" class="f-{cls}"/>' + T(x, y + 4.5, str(n), 'f-n f-s')
+
+
+def _f92_f92_bub(x, y, r=4):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" class="f-lumen"/>'
+
+
+def _f92_f92_tube(x1, y1, x2, y2, w, cls='f-b1'):
+    """Straight tube as a rotated rounded rectangle."""
+    import math
+    L = math.hypot(x2 - x1, y2 - y1)
+    a = math.degrees(math.atan2(y2 - y1, x2 - x1))
+    return (f'<rect x="{x1:.1f}" y="{y1 - w / 2:.1f}" width="{L:.1f}" height="{w}" rx="{w / 2}" class="{cls}" '
+            f'transform="rotate({a:.1f} {x1:.1f} {y1:.1f})"/>')
+
+
+def f92_air_sites():
+    """Pooled-air sites on TOE (Orihashi 1993, abstract; Lund thesis 2017)."""
+    b = T(12, 22, 'Where retained air pools after open left-heart surgery', 'f-h', 'start')
+    b += T(12, 42, 'Arrangement schematic, patient supine, anterior at the top; not to scale', 'f-s', 'start')
+    # anterior arrow
+    b += arrow(24, 214, 24, 164) + T(34, 176, 'anterior', 'f-s', 'start') + T(34, 192, '(uppermost)', 'f-s', 'start')
+    # left ventricle
+    b += '<path d="M95 300 C70 250 120 200 190 196 C240 194 268 220 262 262 C256 304 200 330 150 330 C122 330 104 318 95 300 Z" class="f-b0"/>'
+    b += T(180, 300, 'LV', 'f-h')
+    # aorta rising from LV
+    b += '<path d="M200 200 C196 170 190 140 196 112 L232 112 C232 140 236 170 238 200 Z" class="f-b0"/>'
+    b += '<path d="M196 112 C190 92 206 74 214 74 C222 74 238 92 232 112" class="f-b0"/>'
+    b += T(214, 66, 'Aorta', 'f-s')
+    # left atrium behind and right
+    b += '<ellipse cx="300" cy="220" rx="52" ry="36" class="f-b1"/>' + T(304, 228, 'LA', 'f-h')
+    # LA appendage
+    b += '<path d="M262 198 C246 180 256 162 272 170 C282 176 280 192 272 200 Z" class="f-b1"/>'
+    # pulmonary veins
+    b += _f92_f92_tube(340, 206, 384, 172, 16) + _f92_f92_tube(340, 236, 384, 266, 16)
+    b += T(388, 172, 'RUPV', 'f-s', 'start') + T(388, 272, 'LUPV', 'f-s', 'start')
+    # pulmonary artery in front (dashed outline)
+    b += _f92_f92_tube(150, 196, 112, 104, 18, 'f-b0') + '<path d="M150 196 L112 104" class="f-dash"/>'
+    b += T(100, 98, 'PA', 'f-s', 'end')
+    # bubbles / pooled air at sites
+    pools = [(372, 182, 1), (110, 300, 2), (300, 192, 3), (206, 98, 4), (266, 178, 5), (372, 256, 6), (118, 112, 7)]
+    for x, y, n in pools:
+        b += f'<ellipse cx="{x}" cy="{y}" rx="9" ry="5" class="f-lumen"/>'
+    lab = [(398, 196, 1), (84, 318, 2), (300, 168, 3), (244, 92, 4), (250, 150, 5), (402, 248, 6), (140, 124, 7)]
+    for x, y, n in lab:
+        b += _f92_f92_num(x, y, n)
+    # bar chart on the right
+    x0, y0, span = 470, 70, 170
+    b += T(430, 62, 'Patients with pooled air (n=13)', 'f-h', 'start')
+    rows = [(1, 'Right upper pulm. vein', 100), (2, 'LV apex', 69.2), (3, 'Left atrium', 61.5),
+            (4, 'Right coronary sinus', 61.5), (5, 'LA appendage', 30.8), (6, 'Left upper pulm. vein', 23.1),
+            (7, 'Pulmonary artery*', 75)]
+    for i, (n, name, v) in enumerate(rows):
+        y = y0 + 12 + i * 38
+        b += _f92_f92_num(440, y + 12, n)
+        b += T(458, y + 4, name, 'f-s', 'start')
+        b += f'<rect x="{x0 - 12}" y="{y + 10}" width="{span}" height="12" rx="3" class="f-track"/>'
+        b += f'<rect x="{x0 - 12}" y="{y + 10}" width="{span * v / 100:.1f}" height="12" rx="3" class="f-warn"/>'
+        b += T(x0 - 12 + span + 8, y + 21, f'{v:g}%', 'f-n f-s', 'start')
+    b += T(430, 352, '*6 of 8 in whom the PA was seen', 'f-s', 'start')
+    b += box(10, 364, 700, 40, 'Air is buoyant: it collects at the highest points and moves along the walls (Orihashi 1993, 2024)', 'b0', 'f-s')
+    return svg(414, b)
+
+
+def f92_rca_air():
+    """Right coronary air: mechanism and response (Skidmore 2006 via Cardiac 1; Amabile 2023; Cardiac 15)."""
+    b = T(12, 22, 'Why air goes down the right coronary', 'f-h', 'start')
+    b += T(12, 42, 'Side view of the aortic root, patient supine; arrangement schematic (left coronary not shown)', 'f-s', 'start')
+    # table line
+    b += line(20, 330, 330, 330, 'f-grid') + T(30, 348, 'operating table (posterior)', 'f-s', 'start')
+    b += arrow(300, 90, 300, 60) + T(290, 76, 'anterior', 'f-s', 'end')
+    # LV outflow and aortic root and ascending aorta (sagittal)
+    b += '<path d="M60 300 C60 250 90 220 130 210 L170 210 C200 216 214 240 214 270 L214 300 Z" class="f-b0"/>'
+    b += T(130, 284, 'LV outflow', 'f-s')
+    b += '<path d="M120 212 C110 180 112 150 130 130 C150 108 190 100 230 104 L240 140 C206 138 184 146 176 168 C170 184 172 200 176 212 Z" class="f-b0"/>'
+    b += T(196, 92, 'ascending aorta', 'f-s')
+    # right coronary from the anterior root, running up then over
+    b += '<path d="M128 150 C100 132 80 120 60 126 C46 130 40 150 44 176" class="f-vessel" style="stroke-width:7"/>'
+    b += T(20, 200, 'right coronary:', 'f-s', 'start')
+    b += T(20, 216, 'ostium uppermost', 'f-s', 'start')
+    # bubbles rising into the ostium
+    for x, y, r in [(150, 190, 5), (142, 172, 4), (134, 158, 3.5), (112, 140, 3), (90, 128, 3), (66, 128, 3)]:
+        b += _f92_f92_bub(x, y, r)
+    b += arrow(160, 200, 146, 162) + T(170, 196, 'air floats up', 'f-s', 'start')
+    # chain on right
+    x = 350
+    b += box(x, 56, 360, 44, ['Air from the left heart enters the anterior', 'right coronary ostium (Skidmore 2006)'], 'b0', 'f-s')
+    b += arrow(x + 180, 100, x + 180, 112)
+    b += box(x, 114, 360, 44, ['Inferior wall and most of the RV become', 'ischaemic (70% of air-related new WMA)'], 'b0', 'f-s')
+    b += arrow(x + 180, 158, x + 180, 170)
+    b += box(x, 172, 360, 62, ['Signs: falling contractility, ischaemic ECG', 'change, ectopy (Amabile 2023); RV dilatation,', 'rising CVP, TR, poor filling (Cardiac 15)'], 'warn', 'f-s')
+    b += arrow(x + 180, 234, x + 180, 246)
+    b += box(x, 248, 360, 80, ['Stay on, or go back on, full bypass', 'Perfusion pressure 70 to 80 mmHg; fill gently', 'Keep the root vent on; de-air again', 'Usually recovers without an RVAD'], 'ok', 'f-s')
+    b += box(10, 362, 700, 40, 'Pacing is controversial; a wall-motion defect that persists suggests a real coronary problem (Amabile 2023)', 'b1', 'f-s')
+    return svg(412, b)
+
+
+def f92_co2_setup():
+    """CO2 field flooding (Persson and van der Linden 2003; Svenarud 2003; Lund thesis methods)."""
+    b = T(12, 22, 'CO2 field flooding: diffuser versus open tube', 'f-h', 'start')
+    b += T(12, 42, 'Cross-section of an open sternotomy wound; arrangement schematic', 'f-s', 'start')
+
+    def wound(cx):
+        o = f'<path d="M{cx - 150} 80 L{cx - 120} 80 C{cx - 110} 190 {cx + 110} 190 {cx + 120} 80 L{cx + 150} 80" class="f-l" style="stroke-width:3"/>'
+        o += f'<ellipse cx="{cx}" cy="150" rx="62" ry="30" class="f-b0"/>' + T(cx, 155, 'heart', 'f-s')
+        return o
+    # left: diffuser
+    cx = 180
+    b += '<path d="M66 108 C92 196 268 196 294 108 Z" class="f-ok" style="opacity:.55"/>'
+    b += wound(cx)
+    b += '<path d="M260 58 L250 150" class="f-l" style="stroke-width:3"/>'
+    b += '<rect x="238" y="148" width="24" height="18" rx="6" class="f-b1"/>'
+    for dx, dy in [(-14, 6), (-8, 18), (0, 22), (10, 18), (16, 6), (6, 2)]:
+        b += f'<circle cx="{250 + dx}" cy="{157 + dy}" r="2" class="f-l"/>'
+    b += T(252, 64, 'diffuser, low near the', 'f-s', 'end') + T(252, 80, 'diaphragm (about 5 cm in)', 'f-s', 'end')
+    b += T(180, 104, 'heavy CO2 layer', 'f-s')
+    b += box(20, 200, 320, 104, ['5 to 10 L/min; start at 10 L/min at least 1 min', 'before the heart is opened, then 5 L/min or', 'more until closure. Slow outflow (about', '0.1 m/s): air below 0.2% in the model'], 'ok', 'f-s')
+    # right: open tube
+    cx = 540
+    b += wound(cx)
+    b += '<path d="M600 46 L572 112" class="f-l" style="stroke-width:3"/>'
+    for d in ['M572 112 C556 100 540 100 522 98', 'M572 112 C588 104 604 104 620 110', 'M572 112 C566 96 556 90 546 84']:
+        b += f'<path d="{d}" class="f-cut" marker-end="url(#ah)"/>'
+    b += T(608, 52, 'open-ended tube:', 'f-s', 'start') + T(608, 68, 'jet, turbulence', 'f-s', 'start')
+    b += box(380, 200, 320, 104, ['Room air is drawn in and mixed:', '18 to 96% air left in the model', 'Suction faster than the CO2 inflow (for', 'example 25 L/min) also pulls air back in'], 'warn', 'f-s')
+    b += box(10, 316, 700, 58, ['Adjust sweep gas for hypercapnic acidosis (I C). An open pleura slows de-airing of the wound.',
+                               'Sources: Persson and van der Linden 2003; Svenarud et al. 2003 (two papers); Lund thesis methods'], 'b1', 'f-s')
+    return svg(384, b)
+
+
+def f92_deair_times():
+    """De-airing time in three RCTs (Chaudhuri 2012; Al-Rashidi 2011; Landenhed 2016 via Lund thesis)."""
+    h, b = bars([('Chaudhuri 2012: CO2', 9, 'ok'), ('no CO2 (placebo)', 12, 'warn'),
+                 ('Al-Rashidi 2011: Lund collapse', 9, 'ok'), ('CO2 insufflation', 15, 'warn'),
+                 ('Landenhed 2016: pleurae open', 8.5, 'ok'), ('pleurae intact', 14, 'warn')],
+                ' min', 16, 'De-airing time (median minutes): removing air at its source shortens it', lab_w=250)
+    b += T(12, h + 6, 'Each pair is one randomised trial (n = 125, 20 and 20). Landenhed times from the Lund thesis, paper III.', 'f-s', 'start')
+    return svg(h + 20, b)
+
+
+def _f92_f92_mini_heart(x, y, filled=False, clamp=True, vent=False, tilt=0):
+    g = f'<g transform="rotate({tilt} {x + 60} {y + 60})">'
+    g += f'<path d="M{x + 20} {y + 100} C{x} {y + 70} {x + 20} {y + 40} {x + 60} {y + 40} C{x + 90} {y + 40} {x + 104} {y + 62} {x + 98} {y + 86} C{x + 92} {y + 108} {x + 50} {y + 118} {x + 20} {y + 100} Z" class="f-{"b1" if filled else "b0"}"/>'
+    g += f'<path d="M{x + 56} {y + 42} L{x + 56} {y + 6} L{x + 76} {y + 6} L{x + 74} {y + 42}" class="f-b0"/>'
+    if clamp:
+        g += f'<rect x="{x + 44}" y="{y + 12}" width="44" height="6" rx="2" class="f-warn"/>'
+    if vent:
+        g += f'<path d="M{x + 66} {y + 28} L{x + 96} {y + 14}" class="f-l" style="stroke-width:3"/>'
+    g += '</g>'
+    return g
+
+
+def f92_deair_strip():
+    """Six-step de-airing at clamp removal (Amabile 2023 strategy 1; Lund thesis; Dalmas 1996)."""
+    b = T(12, 22, 'De-airing at clamp removal: six steps (atriotomy closed under a clamp)', 'f-h', 'start')
+    panels = [
+        ('1 Fill', ['Less venous drainage; loosen', 'the atrial suture line'], dict(filled=True)),
+        ('2 Ventilate', ['Inflate the lung to push air', 'out of the pulmonary veins'], dict(filled=True)),
+        ('3 Root vent on', ['Tie first layer; suction on', 'the root vent, clamp still on'], dict(filled=True, vent=True)),
+        ('4 Tilt, head down', ['Table about 20 degrees left;', 'ballot heart, needle pockets'], dict(filled=True, vent=True, tilt=-14)),
+        ('5 Clamp off', ['Heavy root suction; close', 'second layer under TOE'], dict(filled=True, vent=True, clamp=False)),
+        ('6 Vent out last', ['Only when fully off bypass', 'and TOE shows no air'], dict(filled=True, vent=False, clamp=False)),
+    ]
+    for i, (head, cap, kw) in enumerate(panels):
+        col, row = i % 3, i // 3
+        x0, y0 = 10 + col * 238, 36 + row * 214
+        b += f'<rect x="{x0}" y="{y0}" width="226" height="204" rx="10" class="f-b0" style="opacity:.6"/>'
+        b += T(x0 + 12, y0 + 22, head, 'f-h', 'start')
+        b += _f92_f92_mini_heart(x0 + 50, y0 + 34, **kw)
+        if i == 1:
+            b += f'<ellipse cx="{x0 + 186}" cy="{y0 + 100}" rx="26" ry="34" class="f-b1"/>' + arrow(x0 + 160, y0 + 104, x0 + 140, y0 + 110)
+            b += T(x0 + 186, y0 + 104, 'lung', 'f-s')
+        if i in (2, 3, 4):
+            b += f'<path d="M{x0 + 146} {y0 + 48} L{x0 + 176} {y0 + 40}" class="f-cut" marker-end="url(#ah)"/>'
+            b += T(x0 + 184, y0 + 36, 'air', 'f-s', 'start')
+        if i == 4:
+            b += f'<rect x="{x0 + 160}" y="{y0 + 70}" width="40" height="14" rx="5" class="f-b1"/>' + T(x0 + 180, y0 + 100, 'TOE', 'f-s')
+        if i == 5:
+            b += f'<rect x="{x0 + 160}" y="{y0 + 70}" width="40" height="14" rx="5" class="f-ok"/>' + T(x0 + 180, y0 + 100, 'clear', 'f-s')
+        b += T(x0 + 113, y0 + 172, cap, 'f-s')
+    b += T(12, 474, 'Drawn from Amabile et al. 2023 (strategy 1); balloting and needle aspiration from Dalmas 1996 and the Lund thesis.', 'f-s', 'start')
+    b += T(12, 492, 'Lund alternative: lungs collapsed with open pleurae, ventilate only once TOE is clear.', 'f-s', 'start')
+    return svg(502, b)
+
+
+def _f92_f92_three_ch(x, y, lit):
+    """Schematic three-chamber (LA, LV, aorta) outline; lit = chambers with gas."""
+    o = f'<path d="M{x + 10} {y + 120} C{x} {y + 80} {x + 30} {y + 50} {x + 70} {y + 50} C{x + 100} {y + 52} {x + 110} {y + 80} {x + 100} {y + 110} C{x + 90} {y + 134} {x + 40} {y + 140} {x + 10} {y + 120} Z" class="f-b0"/>'
+    o += f'<path d="M{x + 74} {y + 52} L{x + 80} {y + 10} L{x + 110} {y + 10} L{x + 104} {y + 60}" class="f-b0"/>'
+    o += f'<ellipse cx="{x + 132}" cy="{y + 70}" rx="28" ry="22" class="f-b1"/>'
+    o += T(x + 52, y + 100, 'LV', 'f-s') + T(x + 132, y + 74, 'LA', 'f-s') + T(x + 95, y + 6, 'Ao', 'f-s')
+    spots = {'LV': [(x + 40, y + 80), (x + 56, y + 116), (x + 70, y + 72)],
+             'LA': [(x + 113, y + 68), (x + 151, y + 72)],
+             'Ao': [(x + 90, y + 28), (x + 98, y + 40)]}
+    for k in lit:
+        for (px, py) in spots[k]:
+            o += _f92_f92_bub(px, py, 3.5)
+    return o
+
+
+def f92_toe_grades():
+    """Lund TOE grading of residual left-heart gas (Lund thesis methods)."""
+    b = T(12, 22, 'Residual gas on TOE: Lund trial grading (three-chamber view)', 'f-h', 'start')
+    b += T(12, 42, 'Schematic only; small circles = gas seen in that chamber in the same cardiac cycle', 'f-s', 'start')
+    grades = [('Grade 0', 'No residual gas', [], 'ok'), ('Grade I', 'One chamber', ['LV'], 'b1'),
+              ('Grade II', 'Two of three', ['LV', 'LA'], 'warn'), ('Grade III', 'LA, LV and aorta', ['LV', 'LA', 'Ao'], 'warn')]
+    for i, (g, d, lit, cls) in enumerate(grades):
+        x0 = 10 + i * 178
+        b += f'<rect x="{x0}" y="54" width="166" height="208" rx="10" class="f-{cls}" style="opacity:.55"/>'
+        b += _f92_f92_three_ch(x0 + 2, 64, lit)
+        b += T(x0 + 83, 228, g, 'f-h') + T(x0 + 83, 248, d, 'f-s')
+    b += box(10, 274, 700, 58, ['Look at the right upper pulmonary vein, apex, septum, papillary muscles and aortic root; watch for 10 min',
+                               'after weaning: air can keep coming from the pulmonary veins (Orihashi 1993; Amabile 2023; Tingleff 1995)'], 'b0', 'f-s')
+    return svg(342, b)
+
+
+def f92_massive_air():
+    """Causes and prevention of massive air embolism (Mills and Ochsner 1980; 2024 guideline section 12)."""
+    b = T(12, 22, 'Massive arterial air on bypass: causes and their prevention', 'f-h', 'start')
+    b += T(12, 42, 'Mills and Ochsner 1980: 8 cases in 3,620 operations (plus 5 referred); 4 of 13 died at once', 'f-s', 'start')
+    rows = [('Pump and reservoir', ['Reservoir allowed to run low', 'Pump-head tubing or rotation reversed', 'Pressurised cardiotomy reservoir'],
+             ['Level sensor on the reservoir (I C)', 'Check lines and suckers before bypass', 'Stop the pump at any abnormal noise']),
+            ('Oxygenator', ['Defective oxygenator', 'Oxygenator detached during bypass'],
+             ['Secure fixation; no traffic', 'around the pump']),
+            ('Heart', ['Heartbeat returns unexpectedly', 'Poor de-airing after cardiotomy'],
+             ['Standard de-airing manoeuvres', 'Carotid compression as the heart starts']),
+            ('Suction', ['High-flow suction deep in a', 'pulmonary artery'], ['Avoid deep high-flow suction']),
+            ('Modern addition', ['Vacuum-assisted drainage:', 'reservoir overpressure'], ['Monitor reservoir and negative', 'pressures (2024 guideline)'])]
+    y = 56
+    b += T(150, y + 8, 'Cause', 'f-h') + T(520, y + 8, 'Prevention', 'f-h')
+    y += 18
+    for name, cause, prev in rows:
+        hgt = 22 + 17 * max(len(cause), len(prev))
+        b += box(10, y, 110, hgt, ['Pump and', 'reservoir'] if name == 'Pump and reservoir' else name.split(' ', 1) if name == 'Modern addition' else name, 'b1', 'f-s')
+        b += box(130, y, 270, hgt, cause, 'warn', 'f-s')
+        b += arrow(402, y + hgt / 2, 418, y + hgt / 2)
+        b += box(420, y, 290, hgt, prev, 'ok', 'f-s')
+        y += hgt + 8
+    b += box(10, y + 2, 700, 58, ['Immediate: deep head-down; large stab in the ascending aorta to drain air backwards; retrograde SVC perfusion.',
+                                 'Then: restart bypass cold, raise pressure, steroids, 100% O2, deep barbiturate anaesthesia (Mills and Ochsner)'], 'b0', 'f-s')
+    return svg(y + 70, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 
