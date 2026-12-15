@@ -12778,6 +12778,597 @@ def f95_cfa_zones():
     return svg(h + 34, b)
 
 
+# ---- figs_F96.py
+
+import math
+
+
+# ------------------------------------------------------------------ helpers
+
+def _f96_f96_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _f96_f96_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _f96_f96_left(cx, ya, ys, yj, yt, a, s, j, t):
+    """Left wall from annulus (bottom) up to the top of the ascending aorta, without the leading M."""
+    return (f'{cx - a:.1f} {ya:.1f} C{cx - a:.1f} {ya - 0.4 * (ya - ys):.1f} {cx - s:.1f} {ys + 0.45 * (ya - ys):.1f} {cx - s:.1f} {ys:.1f} '
+            f'C{cx - s:.1f} {ys - 0.55 * (ys - yj):.1f} {cx - j:.1f} {yj + 0.3 * (ys - yj):.1f} {cx - j:.1f} {yj:.1f} L{cx - t:.1f} {yt:.1f}')
+
+
+def _f96_f96_right_down(cx, ya, ys, yj, yt, a, s, j, t):
+    """Right wall from the top down to the annulus, without the leading M."""
+    return (f'{cx + t:.1f} {yt:.1f} L{cx + j:.1f} {yj:.1f} C{cx + j:.1f} {yj + 0.3 * (ys - yj):.1f} {cx + s:.1f} {ys - 0.55 * (ys - yj):.1f} {cx + s:.1f} {ys:.1f} '
+            f'C{cx + s:.1f} {ys + 0.45 * (ya - ys):.1f} {cx + a:.1f} {ya - 0.4 * (ya - ys):.1f} {cx + a:.1f} {ya:.1f}')
+
+
+def _f96_f96_root(cx, ya, ys, yj, yt, a, s, j, t, fill='f-b0', walls=True):
+    """Closed root outline (lumen filled) plus the two walls drawn firmly."""
+    d = f'M{_f96_f96_left(cx, ya, ys, yj, yt, a, s, j, t)} L{_f96_f96_right_down(cx, ya, ys, yj, yt, a, s, j, t)} Z'
+    out = _f96_f96_path(d, fill)
+    if walls:
+        out += _f96_f96_path('M' + _f96_f96_left(cx, ya, ys, yj, yt, a, s, j, t), 'f-l', 'stroke-width:2.4')
+        out += _f96_f96_path('M' + _f96_f96_right_down(cx, ya, ys, yj, yt, a, s, j, t), 'f-l', 'stroke-width:2.4')
+    return out
+
+
+def _f96_f96_cusps(cx, ya, a, yc, sag=0.0, cls='f-l', w=2.2):
+    """Two cusps seen in long axis, hinged at the annulus and meeting at (cx, yc)."""
+    out = ''
+    for sg in (-1, 1):
+        d = f'M{cx + sg * a:.1f} {ya:.1f} Q{cx + sg * a * 0.25:.1f} {ya - 4 + sag:.1f} {cx + sg * 1.5:.1f} {yc:.1f}'
+        out += _f96_f96_path(d, cls, f'stroke-width:{w}')
+    return out
+
+
+def _f96_f96_button(x, y, side):
+    """Coronary button on a graft: a small ring with the coronary running outward."""
+    out = _f96_f96_path(f'M{x:.1f} {y:.1f} l{side * 22:.1f} 10', 'f-l', 'stroke-width:4;stroke-linecap:round')
+    out += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6.5" class="f-b1"/>'
+    return out
+
+
+def _f96_f96_valve(cx, y, half):
+    """Prosthetic valve sewn at the annulus: a short sewing ring block."""
+    return _f96_f96_rect(cx - half - 3, y - 6, 2 * half + 6, 12, 'warn', 3)
+
+
+def _f96_f96_caliper(x1, y1, x2, y2, cls='f-l'):
+    return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" class="{cls}" marker-start="url(#ah)" marker-end="url(#ah)"/>'
+
+
+# ------------------------------------------------------------------ 1 root anatomy
+
+def f96_root_anatomy():
+    """The root in long axis with its levels, and the root opened flat showing the crown, the rings and the triangles."""
+    b = T(12, 22, 'The aortic root: one crown-shaped hinge line between three rings', 'f-h', 'start')
+    # ---- left: long axis
+    cx, ya, ys, yj, yt = 112, 300, 218, 150, 64
+    a, s, j, t = 50, 76, 58, 60
+    b += _f96_f96_path(f'M{cx - a - 14} 372 L{cx - a} {ya} M{cx + a + 14} 372 L{cx + a} {ya}', 'f-l', 'stroke-width:2.4')
+    b += T(cx, 362, 'LV outflow', 'f-s')
+    b += _f96_f96_root(cx, ya, ys, yj, yt, a, s, j, t)
+    b += _f96_f96_cusps(cx, ya, a, ya - 30)
+    for sg in (-1, 1):  # coronary ostia in the sinus wall
+        b += f'<circle cx="{cx + sg * (s - 1):.1f}" cy="{ys - 18:.1f}" r="5" class="f-lumen"/>'
+    lv = [(yt + 18, 'Ascending aorta'), (yj, 'STJ: tops of the'), (yj + 16, 'commissures'),
+          (ys, 'Sinuses of Valsalva'), (ys + 16, 'two hold the ostia'), (ya, 'VBR: through the'), (ya + 16, 'cusp nadirs ("annulus")')]
+    for yy, lab in lv:
+        b += T(204, yy + 4, lab, 'f-s', 'start')
+    for yy, w in ((yj, j), (ys, s), (ya, a)):
+        b += line(cx + w + 4, yy, 200, yy, 'f-dash')
+    b += line(cx - a - 8, ya, cx + a + 8, ya, 'f-cut')
+    b += line(cx - j - 6, yj, cx + j + 6, yj, 'f-cut')
+    # ---- right: opened flat
+    x0, x1, ystj, yvbr = 372, 702, 96, 300
+    b += T((x0 + x1) / 2, 50, 'Root opened flat, seen from inside', 'f-h')
+    b += T((x0 + x1) / 2, 67, '(cut through one commissure; arrangement schematic)', 'f-s')
+    w3 = (x1 - x0) / 3
+    xs = [x0 + i * w3 for i in range(4)]
+    ctrl = (yvbr - 0.25 * ystj) / 0.75
+
+    def cub(p0, p1, p2, p3, u):
+        return ((1 - u) ** 3) * p0 + 3 * ((1 - u) ** 2) * u * p1 + 3 * (1 - u) * u * u * p2 + u ** 3 * p3
+
+    def scallop_pts(xl, xr, n=30):
+        dx = (xr - xl) * 0.2
+        return [(cub(xl, xl + dx, xr - dx, xr, k / n), cub(ystj, ctrl, ctrl, ystj, k / n)) for k in range(n + 1)]
+    # wall background (ventricular side below the hinge line) = interleaflet triangles
+    b += _f96_f96_rect(x0, ystj, x1 - x0, yvbr - ystj, 'b1', 0)
+    for i in range(3):
+        pts = scallop_pts(xs[i], xs[i + 1])
+        d = 'M' + ' L'.join(f'{px:.1f} {py:.1f}' for px, py in pts) + ' Z'
+        b += _f96_f96_path(d, 'f-b0')
+        b += _f96_f96_path('M' + ' L'.join(f'{px:.1f} {py:.1f}' for px, py in pts), 'f-l', 'stroke-width:2.6')
+        b += T((xs[i] + xs[i + 1]) / 2, 168, 'sinus', 'f-s')
+    b += line(x0, ystj, x1, ystj, 'f-cut') + line(x0, yvbr, x1, yvbr, 'f-cut')
+    b += T(x1, ystj - 6, 'STJ ring', 'f-h', 'end')
+    b += T(x0, ystj - 6, 'commissure', 'f-s', 'start')
+    b += T(x0, yvbr + 18, 'VBR: virtual ring through the nadirs', 'f-h', 'start')
+    # VAJ
+    yvaj = 262
+    b += line(x0, yvaj, x1, yvaj, 'f-dash')
+    b += T(x0, yvbr + 36, 'dashed: VAJ, where LV muscle meets the aortic wall', 'f-s', 'start')
+    b += T(x0, yvbr + 52, 'blue wedges: interleaflet triangles; heavy curve:', 'f-s', 'start')
+    b += T(x0, yvbr + 68, 'where each cusp hinges (the "crown")', 'f-s', 'start')
+    # notes
+    yb = 386
+    b += box(10, yb, 700, 92, ['Charitos and Sievers 2013: "annulus" is a misnomer. The cusp hinge line is a crown, not a ring. The triangles under',
+                               'the commissures are thinned aortic wall that works as LV outflow up to the STJ; the right/non-coronary triangle',
+                               'meets the membranous septum (His bundle). EACTS 2026: the VBR is not the VAJ. TSRA ch. 77: about 45% of the',
+                               'root attaches to ventricular muscle and 55% to the fibrous skeleton; each cusp base is 1.5 times its free margin.'], 'b0', 'f-s')
+    return svg(yb + 102, b)
+
+
+# ------------------------------------------------------------------ 2 normal values and the ratio
+
+def f96_ratio():
+    """ASE/EACVI 2015 normal root means by level and sex, from zero, with the STJ to annulus ratios."""
+    b = T(12, 22, 'Normal root (echo, ASE/EACVI 2015 means): the STJ is wider than the annulus', 'f-h', 'start')
+    data = [('Annulus (mid-systole, I-I)', 26, 23), ('Sinuses of Valsalva', 34, 30),
+            ('Sinotubular junction', 29, 26), ('Proximal ascending', 30, 27)]
+    lab_w, x0, span, vmax = 200, 210, 300, 40
+    y = 54
+    for m in (0, 10, 20, 30, 40):
+        xx = x0 + span * m / vmax
+        b += line(xx, y - 6, xx, y + 4 * 50 - 4, 'f-grid') + T(xx, y + 4 * 50 + 12, f'{m}', 'f-s')
+    b += T(x0 + span / 2, y + 4 * 50 + 30, 'mean diameter, mm (sinuses, STJ, ascending: end-diastole, L-L)', 'f-s')
+    for lab, mval, fval in data:
+        b += T(lab_w, y + 22, lab, '', 'end')
+        b += _f96_f96_rect(x0, y + 2, span * mval / vmax, 18, 'b1', 3)
+        b += T(x0 + span * mval / vmax + 6, y + 16, f'men {mval}', 'f-n', 'start')
+        b += _f96_f96_rect(x0, y + 22, span * fval / vmax, 18, 'ok', 3)
+        b += T(x0 + span * fval / vmax + 6, y + 36, f'women {fval}', 'f-s', 'start')
+        y += 50
+    # ratio panel
+    rx = 590
+    b += _f96_f96_rect(rx - 12, 44, 140, 214, 'b0', 8)
+    b += T(rx + 58, 66, 'STJ ÷ annulus', 'f-h')
+    b += T(rx + 58, 96, '1.12', 'f-big') + T(rx + 58, 116, 'men (29 ÷ 26)', 'f-s')
+    b += T(rx + 58, 150, '1.13', 'f-big') + T(rx + 58, 170, 'women (26 ÷ 23)', 'f-s')
+    b += T(rx + 58, 204, '1.2 to 1.3', 'f-big') + T(rx + 58, 224, 'EACTS 2026 normal', 'f-s')
+    b += T(rx + 58, 240, 'STJ/VBR on TOE', 'f-s')
+    yb = 290
+    b += box(10, yb, 700, 76, ['Ratios calculated for these notes from the ASE/EACVI Table 14 means. EACTS 2026: STJ/VBR 1.2 to 1.3 (end-systole),',
+                               'normal VBR 25 mm or less; after repair aim for annulus 21 to 23 mm with STJ 26 to 28 mm (1:1.2). Note the TSRA',
+                               'chapter states the opposite (STJ 10 to 20% narrower than the annulus when young); see the text for this conflict.'], 'warn', 'f-s')
+    return svg(yb + 86, b)
+
+
+# ------------------------------------------------------------------ 3 measuring: echo against CT
+
+def _f96_f96_trefoil(cx, cy, r0, r1, rot=-90):
+    pts = []
+    for k in range(121):
+        th = 2 * math.pi * k / 120
+        r = r0 + r1 * math.cos(3 * (th - math.radians(rot)))
+        pts.append((cx + r * math.cos(th), cy + r * math.sin(th)))
+    return 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts) + ' Z'
+
+
+def f96_measure():
+    """Echo leading-edge convention against CT inner and outer edge, and where the root is measured."""
+    b = T(12, 22, 'Where the calipers go: echo against CT (state which one you used)', 'f-h', 'start')
+    # ---- echo panel: PLAX, aorta horizontal, transducer at top
+    b += T(180, 48, 'Echo, parasternal long axis', 'f-h')
+    b += '<polygon points="170,56 190,56 180,70" class="f-b1"/>' + T(196, 66, 'transducer', 'f-s', 'start')
+    yA, yP = 128, 222   # inner edges of anterior and posterior wall at the tubular aorta
+    wt = 8
+    # anterior wall (outer above inner)
+
+    def wall(ycen, sign):
+        # simple profile: annulus at x=60, sinus bulge to x=170, STJ x=200, ascending to x=320
+        prof = [(40, 18), (60, 12), (95, 0), (130, -18), (165, -8), (200, 4), (240, 0), (330, 0)]
+        inner = [(x, ycen + sign * dy) for x, dy in prof]
+        outer = [(x, y - sign * wt) for x, y in inner]
+        di = 'M' + ' L'.join(f'{x} {y:.1f}' for x, y in inner)
+        do = 'M' + ' L'.join(f'{x} {y:.1f}' for x, y in outer)
+        poly = do + ' L' + ' L'.join(f'{x} {y:.1f}' for x, y in reversed(inner)) + ' Z'
+        return _f96_f96_path(poly, 'f-b1') + _f96_f96_path(di, 'f-l') + _f96_f96_path(do, 'f-l'), inner, outer
+    sa, ia, oa = wall(yA, 1)
+    sp, ip, op = wall(yP, -1)
+    b += sa + sp
+    # cusps (closed, diastole) from annulus hinge points
+    b += _f96_f96_path(f'M60 {yA + 12} Q92 {yA + 24} 112 {(yA + yP) / 2}', 'f-l', 'stroke-width:2') + _f96_f96_path(f'M60 {yP - 12} Q92 {yP - 24} 112 {(yA + yP) / 2}', 'f-l', 'stroke-width:2')
+    # annulus: inner to inner at hinge points (mid-systole)
+    b += _f96_f96_caliper(60, yA + 13, 60, yP - 13, 'f-cut')
+    b += T(30, yP + 40, ['Annulus (red): inner to inner,', 'hinge points, mid-systole'], 'f-s', 'start')
+    # sinuses L-L: anterior outer (leading) to posterior inner (leading)
+    xs_ = 130
+    b += _f96_f96_caliper(xs_, yA - 18 - wt, xs_, yP + 18, 'f-l')
+    b += T(xs_ - 4, 92, 'Sinuses', 'f-s', 'end')
+    xj = 200
+    b += _f96_f96_caliper(xj, yA + 4 - wt, xj, yP - 4, 'f-l')
+    b += T(xj, 112, 'STJ', 'f-s')
+    xt = 290
+    b += _f96_f96_caliper(xt, yA - wt, xt, yP, 'f-l')
+    b += T(xt, 108, 'Ascending', 'f-s')
+    b += T(180, yP + 76, 'Root, STJ, ascending: leading edge to leading', 'f-s')
+    b += T(180, yP + 92, 'edge (L-L), end-diastole, perpendicular to the axis', 'f-s')
+    # ---- CT panel
+    cx, cy = 540, 168
+    b += T(540, 48, 'Gated CT or CMR, double-oblique plane', 'f-h')
+    b += T(540, 64, 'at the sinuses (end-diastole)', 'f-s')
+    b += _f96_f96_path(_f96_f96_trefoil(cx, cy, 78, 12), 'f-b1')
+    b += _f96_f96_path(_f96_f96_trefoil(cx, cy, 70, 12), 'f-lumen')
+    # sinus maxima at -90, 30, 150 deg; commissures at 90, -30, 210
+    def pol(r, deg):
+        return cx + r * math.cos(math.radians(deg)), cy + r * math.sin(math.radians(deg))
+    p1, p2 = pol(82, 150), pol(82, 30)
+    b += _f96_f96_caliper(p1[0], p1[1], p2[0], p2[1], 'f-cut')
+    q1, q2 = pol(58, 90), pol(82, -90)
+    b += _f96_f96_caliper(q1[0], q1[1], q2[0], q2[1], 'f-l')
+    b += line(cx + 4, cy - 40, cx + 92, cy - 64, 'f-dash')
+    b += T(cx + 96, cy - 66, ['commissure to', 'opposite sinus'], 'f-s', 'start')
+    b += T(cx, cy + 86, 'red: sinus to sinus (ESC: "cusp to cusp")', 'f-s')
+    b += T(cx, cy + 104, 'calipers to the inner edge (ESC 2024), or the outer', 'f-s')
+    b += T(cx, cy + 120, 'edge if the wall is seen (EACTS/STS 2024)', 'f-s')
+    # bottom notes
+    yb = 340
+    b += box(10, yb, 700, 110, ['L-L reads about 2 to 4 mm larger than inner to inner; ASE kept L-L for the root because the',
+                                'thresholds were built on it, and kept inner to inner for the annulus (TAVI sizing) (ASE/EACVI 2015).',
+                                'Systole adds about 2 mm (ESC 2024). Use double-oblique, not axial, CT images; report asymmetry over 5 mm',
+                                '(ESC IIa C). Growth of 3 mm or more on echo must be confirmed on CT or CMR. Annulus on EACTS 2026 checklist:',
+                                'VBR mid-systole, STJ/VBR at end-systole, sinuses and cusp heights at end-diastole.'], 'b0', 'f-s')
+    return svg(yb + 120, b)
+
+
+# ------------------------------------------------------------------ 4 STJ and coaptation
+
+def _f96_f96_valve_panel(ox, title, stj, gap, ann=46, note=None, cls='b0'):
+    cx, ya, ys, yj, yt = ox + 112, 250, 186, 132, 70
+    s = max(70, stj + 10)
+    out = _f96_f96_rect(ox, 36, 224, 290, cls, 10)
+    out += T(cx, 58, title, 'f-h')
+    out += _f96_f96_root(cx, ya, ys, yj, yt, ann, s, stj, stj + 2)
+    # commissure posts at the STJ
+    for sg in (-1, 1):
+        out += f'<circle cx="{cx + sg * stj:.1f}" cy="{yj:.1f}" r="5" class="f-warn"/>'
+    # cusp bellies
+    yc = ya - 26
+    for sg in (-1, 1):
+        tip = cx + sg * (gap / 2 + 1.5)
+        out += _f96_f96_path(f'M{cx + sg * ann:.1f} {ya:.1f} Q{cx + sg * ann * 0.3:.1f} {ya - 2:.1f} {tip:.1f} {yc:.1f}', 'f-l', 'stroke-width:2.4')
+        # free margin, tethered to the commissure (dashed: behind)
+        out += _f96_f96_path(f'M{cx + sg * stj:.1f} {yj:.1f} Q{cx + sg * (stj * 0.35):.1f} {yc - 18:.1f} {tip:.1f} {yc - (0 if gap else 12):.1f}', 'f-dash')
+    if gap:
+        out += f'<line x1="{cx}" y1="{yc + 30}" x2="{cx}" y2="{yc - 50}" class="f-cut" marker-start="url(#ah)"/>'
+        out += T(cx + 8, yc + 50, 'central jet', 'f-s', 'start')
+    else:
+        out += _f96_f96_rect(cx - 3, yc - 12, 6, 12, 'ok', 1)
+    if note:
+        out += T(cx, 290, note[0], 'f-s') + T(cx, 306, note[1], 'f-s')
+    return out
+
+
+def f96_stj_coaptation():
+    """Normal STJ, dilated STJ pulling the commissures apart (type Ia), and the STJ restored by a graft."""
+    b = T(12, 22, 'Why the STJ matters: the commissures hang from it, and the cusps can only reach so far', 'f-h', 'start')
+    b += _f96_f96_valve_panel(10, 'Normal', 50, 0, note=('cusps meet with 4 to 5 mm of', 'coaptation (green), above the VBR'))
+    b += _f96_f96_valve_panel(248, 'STJ dilated (type Ia)', 74, 16, note=('commissures pulled outward;', 'normal cusps no longer meet'), cls='warn')
+    b += _f96_f96_valve_panel(486, 'STJ restored by graft', 50, 0, note=('supracommissural graft or STJ', 'ring brings the posts back in'), cls='ok')
+    b += arrow(332, 132, 300, 132) + arrow(396, 132, 428, 132)
+    b += arrow(558, 120, 574, 128) + arrow(680, 120, 664, 128)
+    yb = 340
+    b += box(10, yb, 700, 76, ['EACTS 2026: dilatation at the STJ displaces the commissures outward and causes central AR (type Ia). Lansac and',
+                               'de Kerchove 2018: reducing the root, especially the STJ, can itself induce prolapse, so recheck effective height',
+                               '(target about 9 mm) after any STJ or root reduction. Free margin dashed (behind); commissure posts amber.'], 'b0', 'f-s')
+    return svg(yb + 86, b)
+
+
+# ------------------------------------------------------------------ 5 functional classification
+
+def _f96_f96_mini(ox, oy, kind):
+    cx = ox + 70
+    ya, ys, yj, yt = oy + 116, oy + 82, oy + 54, oy + 18
+    a, s, j, t = 30, 44, 34, 35
+    if kind == 'Ia':
+        j, t = 46, 47
+    if kind == 'Ib':
+        s, j, t = 60, 46, 44
+    if kind == 'Ic':
+        a = 42
+    out = _f96_f96_root(cx, ya, ys, yj, yt, a, s, j, t)
+    yc = ya - 18
+    gap = 10 if kind in ('Ia', 'Ib', 'Ic') else 0
+    if kind == 'II':
+        out += _f96_f96_path(f'M{cx - a} {ya} Q{cx - a * 0.3} {ya - 2} {cx + 1} {yc}', 'f-l', 'stroke-width:2.2')
+        out += _f96_f96_path(f'M{cx + a} {ya} Q{cx + a * 0.4} {ya + 2} {cx - 3} {yc + 16}', 'f-cut', 'stroke-width:2.6')
+    elif kind == 'III':
+        out += _f96_f96_path(f'M{cx - a} {ya} Q{cx - a * 0.6} {ya - 6} {cx - 8} {yc - 4}', 'f-l', 'stroke-width:5')
+        out += _f96_f96_path(f'M{cx + a} {ya} Q{cx + a * 0.6} {ya - 6} {cx + 8} {yc - 4}', 'f-l', 'stroke-width:5')
+    else:
+        for sg in (-1, 1):
+            out += _f96_f96_path(f'M{cx + sg * a} {ya} Q{cx + sg * a * 0.3} {ya - 2} {cx + sg * (gap / 2 + 1)} {yc}', 'f-l', 'stroke-width:2.2')
+        if kind == 'Id':
+            out += f'<circle cx="{cx + a * 0.5:.1f}" cy="{ya - 7:.1f}" r="4" class="f-lumen"/>'
+    hl = {'Ia': (yj, j), 'Ib': (ys, s), 'Ic': (ya, a)}
+    if kind in hl:
+        yy, w = hl[kind]
+        out += line(cx - w - 8, yy, cx + w + 8, yy, 'f-cut')
+    if kind in ('Ia', 'Ib', 'Ic', 'Id'):   # regurgitant jet into the LV (downwards)
+        jx = cx + (a * 0.5 if kind == 'Id' else 0)
+        out += f'<line x1="{jx:.1f}" y1="{yc - 12:.1f}" x2="{jx:.1f}" y2="{ya + 18:.1f}" class="f-cut" marker-end="url(#ah)"/>'
+    if kind == 'II':
+        out += f'<line x1="{cx - 4:.1f}" y1="{yc + 6:.1f}" x2="{cx - 26:.1f}" y2="{ya + 18:.1f}" class="f-cut" marker-end="url(#ah)"/>'
+    return out
+
+
+def f96_elkhoury():
+    """Repair-oriented functional classification of AR, as used in the EACTS 2026 consensus."""
+    b = T(12, 22, 'Functional classification of AR: what is wrong decides the repair', 'f-h', 'start')
+    spec = [('Ia', 'STJ dilated', 'STJ remodelling or', 'supracommissural graft'),
+            ('Ib', 'Sinuses and STJ dilated', 'valve-sparing root', 'replacement'),
+            ('Ic', 'Basal ring (VBR) dilated', 'circumferential', 'annuloplasty'),
+            ('Id', 'Cusp perforation', 'patch; annuloplasty', ''),
+            ('II', 'Prolapse (excess motion)', 'central plication,', 'free-margin support'),
+            ('III', 'Restricted, thick, calcified', 'generally replace', '(recurrence)')]
+    for i, (k, lesion, r1, r2) in enumerate(spec):
+        col, row = i % 3, i // 3
+        ox, oy = 10 + col * 236, 36 + row * 214
+        cls = 'warn' if k == 'III' else ('ok' if k.startswith('I') and k != 'II' else 'b0')
+        cls = {'Ia': 'b0', 'Ib': 'b0', 'Ic': 'b0', 'Id': 'b0', 'II': 'b0', 'III': 'warn'}[k]
+        b += _f96_f96_rect(ox, oy, 226, 204, cls, 10)
+        b += _f96_f96_mini(ox, oy + 30, k)
+        b += T(ox + 182, oy + 54, k, 'f-big')
+        b += T(ox + 113, oy + 24, lesion, 'f-h')
+        b += T(ox + 113, oy + 182, r1, 'f-s') + T(ox + 113, oy + 197, r2, 'f-s')
+    yb = 36 + 2 * 214 + 14
+    b += T(12, yb, 'Type I: normal cusp motion with a lesion of the functional aortic annulus (Ia to Ic) or a perforation (Id).', 'f-s', 'start')
+    b += T(12, yb + 16, 'Red line: the dilated level; red cusp: prolapsing; red arrow: the jet (central in I, eccentric in II).', 'f-s', 'start')
+    b += T(12, yb + 32, 'Repairs from the EACTS 2026 consensus table; scheme of Boodhwani, El Khoury et al. 2009.', 'f-s', 'start')
+    return svg(yb + 44, b)
+
+
+# ------------------------------------------------------------------ 6 the operations side by side
+
+def _f96_f96_op_panel(ox, oy, w, title, sub):
+    out = _f96_f96_rect(ox, oy, w, 236, 'b0', 10)
+    out += T(ox + w / 2, oy + 20, title, 'f-h')
+    out += T(ox + w / 2, oy + 226, sub, 'f-s')
+    return out
+
+
+def _f96_f96_tube(cx, y0, y1, half, cls='f-ok'):
+    return _f96_f96_rect(cx - half, y1, 2 * half, y0 - y1, cls[2:], 2)
+
+
+def f96_operations():
+    """Seven operations on the root and ascending aorta. Green = graft; amber = prosthetic valve; blue ring = coronary button."""
+    b = T(12, 22, 'The operations side by side (green graft, amber prosthetic valve, ringed coronary buttons)', 'f-h', 'start')
+    pw = 168
+    geo = dict(a=26, s=40, j=30, t=31)
+
+    def base(cx, oy, **kw):
+        g = dict(geo)
+        g.update(kw)
+        ya, ys, yj, yt = oy + 186, oy + 140, oy + 108, oy + 40
+        return ya, ys, yj, yt, g
+
+    # row 1
+    oy = 36
+    # 1 supracoronary graft
+    ox = 10
+    cx = ox + pw / 2
+    ya, ys, yj, yt, g = base(cx, oy)
+    b += _f96_f96_op_panel(ox, oy, pw, 'Supracoronary graft', 'root and valve normal')
+    b += _f96_f96_root(cx, ya, ys, yj, yt, **g)
+    b += _f96_f96_cusps(cx, ya, g['a'], ya - 18)
+    b += _f96_f96_tube(cx, yj - 2, yt, g['j'])
+    b += line(cx - g['j'] - 4, yj - 2, cx + g['j'] + 4, yj - 2, 'f-cut')
+    # 2 separate AVR + supracoronary graft
+    ox = 10 + (pw + 8)
+    cx = ox + pw / 2
+    ya, ys, yj, yt, g = base(cx, oy)
+    b += _f96_f96_op_panel(ox, oy, pw, 'AVR + supracoronary', 'native sinuses stay')
+    b += _f96_f96_root(cx, ya, ys, yj, yt, **g)
+    b += _f96_f96_valve(cx, ya - 2, g['a'])
+    b += _f96_f96_tube(cx, yj - 2, yt, g['j'])
+    b += T(cx, ys + 4, 'can dilate', 'f-s')
+    b += T(cx, ys + 18, 'later', 'f-s')
+    # 3 STJ remodelling
+    ox = 10 + 2 * (pw + 8)
+    cx = ox + pw / 2
+    ya, ys, yj, yt, g = base(cx, oy)
+    b += _f96_f96_op_panel(ox, oy, pw, 'STJ remodelling (Ia)', 'dashed: STJ before')
+    gd = dict(g)
+    gd.update(j=44, t=44)
+    b += _f96_f96_path('M' + _f96_f96_left(cx, ya, ys, yj, yt, **gd), 'f-dash')
+    b += _f96_f96_path('M' + _f96_f96_right_down(cx, ya, ys, yj, yt, **gd), 'f-dash')
+    b += _f96_f96_root(cx, ya, ys, yj, yt, **g)
+    b += _f96_f96_cusps(cx, ya, g['a'], ya - 18)
+    b += _f96_f96_tube(cx, yj - 2, yt, g['j'])
+    b += line(cx - g['j'] - 4, yj - 2, cx + g['j'] + 4, yj - 2, 'f-cut')
+    b += arrow(cx - 64, yj - 14, cx - 36, yj - 14) + arrow(cx + 64, yj - 14, cx + 36, yj - 14)
+    # 4 David reimplantation
+    ox = 10 + 3 * (pw + 8)
+    cx = ox + pw / 2
+    ya, ys, yj, yt, g = base(cx, oy)
+    b += _f96_f96_op_panel(ox, oy, pw, 'David (reimplantation)', 'valve sewn inside the tube')
+    b += _f96_f96_tube(cx, ya + 14, yt, 36)
+    b += _f96_f96_cusps(cx, ya, 30, ya - 18)
+    b += line(cx - 44, ya + 10, cx + 44, ya + 10, 'f-dash')
+    b += _f96_f96_button(cx - 36, ys - 6, -1) + _f96_f96_button(cx + 36, ys - 6, 1)
+    # row 2
+    oy = 36 + 246
+    # 5 Yacoub remodelling
+    ox = 10
+    cx = ox + pw / 2
+    ya, ys, yj, yt, g = base(cx, oy)
+    b += _f96_f96_op_panel(ox, oy, pw, 'Yacoub (remodelling)', 'neosinuses ± ring')
+    d = f'M{_f96_f96_left(cx, ya, ys, yj, yt, **g)} L{_f96_f96_right_down(cx, ya, ys, yj, yt, **g)} Z'
+    b += _f96_f96_path(d, 'f-ok')
+    b += _f96_f96_cusps(cx, ya, g['a'], ya - 18)
+    b += f'<ellipse cx="{cx}" cy="{ya + 2}" rx="{g["a"] + 8}" ry="6" class="f-stent"/>'
+    b += _f96_f96_button(cx - g['s'] + 4, ys - 4, -1) + _f96_f96_button(cx + g['s'] - 4, ys - 4, 1)
+    b += T(cx, ya + 22, 'external ring (dashed)', 'f-s')
+    # 6 Bentall
+    ox = 10 + (pw + 8)
+    cx = ox + pw / 2
+    ya, ys, yj, yt, g = base(cx, oy)
+    b += _f96_f96_op_panel(ox, oy, pw, 'Button Bentall', 'composite valved conduit')
+    b += _f96_f96_tube(cx, ya, yt, 32)
+    b += _f96_f96_valve(cx, ya - 2, 30)
+    b += _f96_f96_button(cx - 32, ys - 6, -1) + _f96_f96_button(cx + 32, ys - 6, 1)
+    b += T(cx, ya + 22, 'mechanical or biological', 'f-s')
+    # 7 hemiarch (spans the rest)
+    ox = 10 + 2 * (pw + 8)
+    ww = 2 * pw + 8
+    b += _f96_f96_op_panel(ox, oy, ww, 'Ascending + hemiarch', 'bevelled line under the arch, in circulatory arrest')
+    xc, acy, rx, ry, hw = ox + 175, oy + 112, 95, 50, 15
+    cx0 = xc - rx
+    ybot = oy + 200
+    arch = f'M{cx0} {ybot} L{cx0} {acy} A{rx} {ry} 0 0 1 {xc + rx} {acy} L{xc + rx} {ybot}'
+    b += _f96_f96_path(arch, 'f-vessel')
+
+    def ell(r_x, r_y, deg):
+        return xc + r_x * math.cos(math.radians(deg)), acy - r_y * math.sin(math.radians(deg))
+    # head vessels from the outer (greater) curve
+    for deg in (108, 90, 72):
+        px, py = ell(rx + hw, ry + hw, deg)
+        b += _f96_f96_path(f'M{px:.1f} {py:.1f} L{px + (deg - 90) * -0.3:.1f} {oy + 30}', 'f-l', 'stroke-width:5;stroke-linecap:round')
+    outer = [ell(rx + hw, ry + hw, d) for d in range(180, 119, -6)]
+    inner = [ell(rx - hw, ry - hw, d) for d in range(60, 181, 6)]
+    pts = [(cx0 - hw, ybot - 24)] + outer + inner + [(cx0 + hw, ybot - 24)]
+    b += _f96_f96_path('M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts) + ' Z', 'f-ok')
+    b += line(outer[-1][0], outer[-1][1], inner[0][0], inner[0][1], 'f-cut')
+    b += T(xc + 8, acy + 22, 'head vessels stay', 'f-s')
+    b += T(xc + 8, acy + 38, 'on the native arch', 'f-s')
+    b += T(cx0 + 22, ybot - 6, 'graft', 'f-s', 'start')
+    b += T(xc + rx - 20, ybot - 6, 'descending', 'f-s', 'end')
+    yb = 36 + 2 * 246 + 6
+    b += T(12, yb + 4, 'Arrangement schematics drawn for these notes from ESC 2024 9.2.5.1, EACTS/STS 2024 Tables 22 and 23,', 'f-s', 'start')
+    b += T(12, yb + 20, 'ACC/AHA 2022 6.5.1.1, TSRA ch. 77 and 78 and EACTS 2026. Not to scale. Red line: proximal anastomosis', 'f-s', 'start')
+    b += T(12, yb + 36, 'of a supracoronary graft; red bevel: the hemiarch line.', 'f-s', 'start')
+    return svg(yb + 48, b)
+
+
+# ------------------------------------------------------------------ 7 thresholds by condition
+
+def f96_thresholds():
+    """Root and ascending thresholds by condition (ESC 2024, EACTS/STS 2024, ESC/EACTS 2025), as a dot plot."""
+    b = T(12, 22, 'When to replace the root or ascending aorta: the number falls with the risk of the wall', 'f-h', 'start')
+    x0, x1, lo, hi = 300, 690, 38, 57
+
+    def X(mm):
+        return x0 + (x1 - x0) * (mm - lo) / (hi - lo)
+    rows = [
+        ('Sporadic, tricuspid', [(55, 'I'), (52.5, 'IIa'), (50, 'IIb')], 'IIa >52 low risk; IIb 50 with risk factors'),
+        ('Bicuspid, ascending phenotype', [(55, 'I'), (52.5, 'IIa'), (50, 'IIa')], 'IIa >52 low risk; IIa 50 with risk factors'),
+        ('Bicuspid, root phenotype', [(50, 'I')], ''),
+        ('Tricuspid, root phenotype', [(55, 'I'), (50, 'IIa')], 'IIa 50 at low risk (EACTS/STS)'),
+        ('At aortic valve surgery', [(45, 'IIa')], 'low risk; 50 if higher risk (ESC 2024)'),
+        ('At non-aortic-valve surgery', [(50, 'IIa')], ''),
+        ('Marfan', [(50, 'I'), (45, 'IIa')], 'IIa 45 with risk factors'),
+        ('Loeys-Dietz TGFBR1/2', [(45, 'I'), (40, 'IIa')], 'I 45 (EACTS/STS; ESC IIa >45); 40 high risk'),
+    ]
+    y = 56
+    for mm in range(40, 57, 5):
+        b += line(X(mm), y - 8, X(mm), y + len(rows) * 40 - 6, 'f-grid') + T(X(mm), y + len(rows) * 40 + 10, f'{mm}', 'f-s')
+    b += T((x0 + x1) / 2, y + len(rows) * 40 + 28, 'maximum diameter, mm (axis starts at 38)', 'f-s')
+    for lab, pts, note in rows:
+        b += T(x0 - 12, y + 12, lab, '', 'end')
+        if note:
+            b += T(x0 - 12, y + 27, note, 'f-s', 'end')
+        b += line(X(lo), y + 8, X(hi), y + 8, 'f-grid')
+        for mm, cl in pts:
+            cls = {'I': 'f-warn', 'IIa': 'f-b1', 'IIb': 'f-b0'}[cl]
+            b += f'<circle cx="{X(mm):.1f}" cy="{y + 8}" r="9" class="{cls}"/>'
+            b += T(X(mm), y + 30, cl, 'f-s')
+        y += 40
+    yb = y + 44
+    b += f'<circle cx="22" cy="{yb}" r="7" class="f-warn"/>' + T(34, yb + 4, 'Class I', 'f-s', 'start')
+    b += f'<circle cx="102" cy="{yb}" r="7" class="f-b1"/>' + T(114, yb + 4, 'IIa', 'f-s', 'start')
+    b += f'<circle cx="162" cy="{yb}" r="7" class="f-b0"/>' + T(174, yb + 4, 'IIb', 'f-s', 'start')
+    b += T(230, yb + 4, '">52" is drawn at 52.5. Symptoms: operate almost regardless of size (IIa).', 'f-s', 'start')
+    b += T(12, yb + 24, 'Sources: EACTS/STS 2024 Tables 12 and 16; ESC 2024 Tables 38, 62, 66 and 68; ESC/EACTS 2025 valve', 'f-s', 'start')
+    b += T(12, yb + 40, 'guideline Table 3 (>45 mm, IIa C). Risk factors and high-risk features differ between documents.', 'f-s', 'start')
+    return svg(yb + 52, b)
+
+
+# ------------------------------------------------------------------ 8 evidence: valve-sparing against Bentall
+
+def f96_evidence():
+    """Forest-style chart of pooled ratios, valve-sparing root replacement against composite valve graft."""
+    b = T(12, 22, 'Valve-sparing against Bentall: fewer deaths and valve events, same reoperation (observational data)', 'f-h', 'start')
+    x0, x1 = 330, 650
+    lmin, lmax = math.log10(0.1), math.log10(3)
+
+    def X(v):
+        return x0 + (x1 - x0) * (math.log10(v) - lmin) / (lmax - lmin)
+    rows = [('2019 meta-analysis (34 studies, 7,313)', None, None, None),
+            ('Operative mortality, OR', 0.51, 0.37, 0.70),
+            ('5-year survival, OR (above 1 favours VSRR)', 1.93, 1.15, 3.23),
+            ('Cerebral thromboembolism, OR', 0.668, 0.477, 0.935),
+            ('Heart block, OR', 0.386, 0.195, 0.767),
+            ('Late reoperation, OR', 1.32, 0.75, 2.33),
+            ('CTAC 2020 meta-analysis (6,218 patients)', None, None, None),
+            ('Late mortality, RR', 0.68, 0.54, 0.87),
+            ('Late thromboembolism or stroke, IRR', 0.36, 0.22, 0.60),
+            ('Late bleeding, IRR', 0.21, 0.11, 0.42)]
+    y = 50
+    top = y
+    for lab, v, lo_, hi_ in rows:
+        if v is None:
+            b += T(12, y + 16, lab, 'f-h', 'start')
+            y += 26
+            continue
+        b += T(x0 - 12, y + 14, lab, '', 'end')
+        b += line(X(lo_), y + 9, X(min(hi_, 3)), y + 9, 'f-l')
+        b += _f96_f96_rect(X(v) - 6, y + 3, 12, 12, 'warn', 2)
+        b += T(x1 + 4, y + 14, f'{v:g}', 'f-s', 'start')
+        y += 26
+    b += line(X(1), top, X(1), y, 'f-dash')
+    for v in (0.1, 0.2, 0.5, 1, 2, 3):
+        b += line(X(v), y, X(v), y + 5) + T(X(v), y + 18, f'{v:g}', 'f-s')
+    b += line(x0, y, x1, y)
+    b += T(X(0.3), y + 36, '◀ favours valve-sparing', 'f-s') + T(X(2), y + 36, 'favours Bentall ▶', 'f-s')
+    b += T(12, y + 60, 'Both pools are non-randomised (retrospective series, some adjusted). Overview of 9 reviews (Wang 2023): GRADE low to', 'f-s', 'start')
+    b += T(12, y + 76, 'very low. Log scale; squares are point estimates, lines 95% CI. The 5-year survival OR runs the other way.', 'f-s', 'start')
+    return svg(y + 88, b)
+
+
+# ------------------------------------------------------------------ 9 the algorithm
+
+def f96_algorithm():
+    """One-screen decision algorithm for the root and ascending aorta."""
+    b = T(12, 22, 'Root and ascending aorta: one-screen algorithm (European thresholds)', 'f-h', 'start')
+    b += box(160, 34, 400, 52, ['Gated CT/CMR: which level is widest (VBR, sinuses, STJ,', 'tubular)? Valve: cusps, AR mechanism. Gene, family, height'], 'b1', 'f-s')
+    b += arrow(360, 86, 360, 104)
+    b += box(120, 106, 480, 46, ['Indication? Diameter threshold for the condition, symptoms, growth,', 'or valve surgery already indicated (then 45 mm, IIa)'], 'b0', 'f-s')
+    b += arrow(360, 152, 360, 170)
+    b += box(170, 172, 380, 40, 'Which segments are diseased?', 'b1', 'f-h')
+    # three branches
+    b += arrow(250, 212, 120, 240) + arrow(360, 212, 360, 240) + arrow(470, 212, 600, 240)
+    b += box(10, 242, 220, 58, ['Tubular only, sinuses', 'normal (root 45 or less)'], 'b0', 'f-s')
+    b += box(250, 242, 220, 58, ['STJ only dilated,', 'central AR (type Ia)'], 'b0', 'f-s')
+    b += box(490, 242, 220, 58, ['Sinuses dilated', '(root phenotype, HTAD)'], 'warn', 'f-s')
+    # tubular branch
+    b += arrow(120, 300, 120, 320)
+    b += box(10, 322, 220, 92, ['Valve normal: supracoronary', 'tube graft (I B)', 'Valve diseased: AVR plus', 'supracoronary graft'], 'ok', 'f-s')
+    b += T(120, 432, 'Replace the root too if young,', 'f-s') + T(120, 448, 'family ATAAD or HTAD (IIb)', 'f-s')
+    # STJ branch
+    b += arrow(360, 300, 360, 320)
+    b += box(250, 322, 220, 92, ['STJ remodelling: graft', 'sized to restore the STJ', '(STJ 1.2 to 1.3 x annulus);', 'then recheck the cusps'], 'ok', 'f-s')
+    # root branch
+    b += arrow(600, 300, 600, 320)
+    b += box(490, 322, 220, 44, 'Cusps pliable and repairable?', 'b1', 'f-h')
+    b += arrow(545, 366, 530, 386) + arrow(655, 366, 670, 386)
+    b += T(520, 380, 'yes', 'f-s', 'end') + T(680, 380, 'no', 'f-s', 'start')
+    b += box(440, 388, 150, 84, ['Valve-sparing:', 'reimplantation, or', 'remodelling + ring', '(I B ESC, young)'], 'ok', 'f-s')
+    b += box(600, 388, 110, 84, ['Bentall', '(mech or bio)', 'or Ross,', 'stentless root'], 'warn', 'f-s')
+    # distal
+    b += box(10, 482, 700, 58, ['Distal end: proximal arch over 45 mm, or no room to clamp: hemiarch (IIb B, EACTS/STS); keep the ascending graft long',
+                                '(7 cm or more, straight) for later endovascular work; do not add a hemiarch to a normal arch routinely.'], 'b0', 'f-s')
+    b += T(12, 560, 'Drawn for these notes from ESC 2024 (9.2.5.1, Tables 38 and 68), EACTS/STS 2024 (Tables 12, 22, 23),', 'f-s', 'start')
+    b += T(12, 576, 'ESC/EACTS 2025 valve Table 3 and the EACTS 2026 repair consensus. A teaching summary, not a guideline figure.', 'f-s', 'start')
+    return svg(588, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 

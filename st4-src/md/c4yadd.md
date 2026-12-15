@@ -189,7 +189,7 @@ Calcium limited to the raphe can be shaved; extensive or commissural calcium, mu
 | Effective height | 8 to 10 mm; target 9 to 10 mm | Under 9 mm = prolapse; under 0 = complete prolapse |
 | Coaptation length | 4 to 5 mm | Under 4 mm |
 | Annulus (basal ring) | 25 mm or less | Dilated over about 25 to 26 mm; 26 mm or more before surgery predicts failure |
-| Annulus to STJ ratio | 1.2 to 1.3 | |
+| STJ to annulus (basal ring) ratio | 1.2 to 1.3: the STJ is wider (EACTS 2026 Table 2; repair target annulus 21 to 23 mm, STJ 26 to 28 mm) | |
 
 Work-up: TOE (3D if possible) and gated CT for annulus, root, cusp heights, bicuspid angle, calcium and coronary anatomy (anomalous right from the left sinus, circumflex from the right sinus, short left main). Intraoperative TOE is mandatory. Inspect the valve under equal traction on commissural stay sutures placed 4 to 5 mm above each commissure.
 

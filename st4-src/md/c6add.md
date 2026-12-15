@@ -23,7 +23,7 @@ Acute is 14 days or less, subacute 15 to 90 days, chronic over 90 days.
 
 ### The aortic root
 
-The root runs from the aortoventricular junction to the sinotubular junction: annulus, cusps, sinuses, sinotubular junction. 45% of its circumference attaches to ventricular muscle and 55% to the fibrous skeleton. Each cusp base is 1.5 times its free margin. The sinotubular junction is 10 to 20% narrower than the annulus in the young. Dilatation starts in the sinuses and pulls the commissures apart, causing regurgitation. Histology is cystic medial degeneration.
+The root runs from the aortoventricular junction to the sinotubular junction: annulus, cusps, sinuses, sinotubular junction. 45% of its circumference attaches to ventricular muscle and 55% to the fibrous skeleton. Each cusp base is 1.5 times its free margin. The sinotubular junction is 10 to 20% narrower than the annulus in the young (TSRA ch. 77; but the EACTS 2026 consensus gives the STJ as 1.2 to 1.3 times the basal ring, i.e. wider; see "Functional aortic annulus" in this chapter). Dilatation starts in the sinuses and pulls the commissures apart, causing regurgitation. Histology is cystic medial degeneration.
 
 | Operation | What is done | When |
 |---|---|---|

@@ -384,3 +384,230 @@ EACTS/STS 2024 records the findings as TEM: type, entry site and malperfusion (C
 - A source giving CT density values for haemopericardium, or CT signs of mesenteric, spinal or limb ischaemia in dissection.
 - Any imaging paper that states how to assess the axillary artery for cannulation.
 - The RadioGraphics reviews (Batra 2000, Castañer 2003, tamponade 2007, McMahon 2010, and the 2021 "pearls and pitfalls" review) are behind a paywall and were read as abstracts or captions only.
+
+## Aortic root and ascending aorta in diagrams 1: the functional aortic annulus, how to measure it, and the STJ-to-annulus ratio
+
+Added 15 December 2026 from: De Paulis R, Folino G, Berrebi A, et al.; EACTS Scientific Document Group. EACTS Expert Consensus Document on aortic valve repair and valve-sparing aortic root replacement procedures. Eur J Cardiothorac Surg 2026;68(10):ezag182 (doi:10.1093/ejcts/ezag182), journal HTML full text read through a web extraction tool, characters 0 to 200,000 of 485,000 (sections 1 to 8.1, Table 2 read twice to confirm the ratio); the rest was read for the 21 November section in Cardiac 4. Charitos EI, Sievers HH. Anatomy of the aortic root: implications for valve-sparing surgery. Ann Cardiothorac Surg 2013;2(1):53-56 (doi:10.3978/j.issn.2225-319X.2012.11.18), journal HTML full text read through the extraction tool. Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults (ASE/EACVI). Eur Heart J Cardiovasc Imaging 2015;16:233-271 (doi:10.1093/ehjci/jev014), institutional PDF read through the extraction tool, section IV (aortic annulus and root) and Table 14. Lansac E, de Kerchove L. Aortic valve repair techniques: state of the art. Eur J Cardiothorac Surg 2018;53(6):1101-1107 (doi:10.1093/ejcts/ezy176), journal full text read through the extraction tool. Boodhwani M, de Kerchove L, Glineur D, et al., El Khoury G. Repair-oriented classification of aortic insufficiency: impact on surgical techniques and clinical outcomes. J Thorac Cardiovasc Surg 2009;137(2):286 (doi:10.1016/j.jtcvs.2008.08.054), abstract only. TSRA Review 3rd ed. ch. 77 (Clark, Kern) read in full from disk. The ESC 2024 and EACTS/STS 2024 measurement rules come from the guideline texts on disk (ESC 2024 section 5.4; EACTS/STS 2024 pages 17 to 22) and are already summarised in this tab under "Aortic imaging, measurement conventions and normal values": this section adds the root-specific detail and links to them. Kunzelman KS et al., J Thorac Cardiovasc Surg 1994;107:162-170, and the Swanson and Clark paper (Circ Res 1974;35(6):871, doi:10.1161/01.res.35.6.871), were found but their diameter data were not reachable (no abstract on the record, and the Circ Res abstract gives only angles), so nothing is quoted from them. Figures drawn for these notes.
+
+### The root as one functional unit
+
+- **Boundaries.** The root has two: the virtual basal ring (VBR) proximally and the sinotubular junction (STJ) distally (EACTS 2026).
+- **VBR.** A virtual plane through the nadirs of the three cusps. It is what echo calls the "annulus". There is no histological ring there (Charitos 2013).
+- **VAJ.** The ventriculo-aortic junction is where LV muscle meets the aortic wall. It is a separate structure from the VBR and should not be confused with it (EACTS 2026). Charitos calls it the anatomical ventriculo-arterial junction. Its haemodynamic counterpart is the crown-shaped line where the cusps insert.
+- **The crown.** The cusp attachments form a thick, crown-shaped fibrous line, which surgeons loosely call the "annulus". Each cusp hinges from its nadir at the VBR up to the commissures at the STJ (Charitos 2013).
+- **Interleaflet triangles.** They sit beneath each commissure. Histologically they are thinned aortic wall, but haemodynamically they extend the LV outflow tract up to the STJ. The right/non-coronary triangle is continuous with the membranous septum, which carries the His bundle, so injury there can cause heart block (Charitos 2013).
+- **Sinuses of Valsalva.** Three bulges bounded below by the cusp attachments and above by the STJ; two hold the coronary ostia. Their base includes some ventricular muscle and their wall is thinner than the ascending aorta. Vortices in the sinuses may reduce cusp stress and help coronary flow, but their exact function is not settled (Charitos 2013).
+- **Proportions.** About 45% of the root circumference attaches to ventricular muscle and 55% to the fibrous skeleton (membranous septum and aortomitral curtain). Each cusp base is 1.5 times the length of its free margin, which provides the coaptation length (TSRA ch. 77).
+- **Functional aortic annulus (FAA).** The repair classification treats the VBR, sinuses and STJ as one functional entity, the FAA (EACTS 2026). Whichever component dilates decides the repair (figure f96_elkhoury below).
+
+!fig f96_root_anatomy | The aortic root in long axis with its levels (ascending aorta, STJ, sinuses, VBR), beside the root opened flat to show the crown-shaped cusp hinge line, the interleaflet triangles and the three rings (STJ, VAJ, VBR). Arrangement schematic drawn for these notes from Charitos and Sievers 2013, the EACTS 2026 repair consensus and TSRA ch. 77
+
+### Where and how each level is measured
+
+| Level | Echo convention | CT or CMR convention | Source |
+|---|---|---|---|
+| Annulus (VBR) | Mid-systole, inner edge to inner edge, between the cusp hinge points (not the tips) | Double-oblique plane at the nadirs; systolic (TAVI sizing: 30 to 40% of R-R, see Cardiac 9) | ASE/EACVI 2015; EACTS 2026 Table 2 |
+| Sinuses of Valsalva | End-diastole, leading edge to leading edge (L-L), perpendicular to the axis, parasternal long axis | End-diastole, double oblique; sinus to sinus ("cusp to cusp", ESC IIa C) or commissure to opposite sinus; report asymmetry over 5 mm | ASE 2015; ESC 2024 Table 4; EACTS/STS 2024 |
+| STJ | End-diastole, L-L | End-diastole | ASE 2015; ESC 2024 |
+| Tubular ascending | End-diastole, L-L, probe moved up 1 to 2 spaces | End-diastole, inner to inner (ESC 2024), or outer to outer where the wall is visible (EACTS/STS 2024, IIa C) | ESC 2024; EACTS/STS 2024 |
+| Ascending length | n/a | Centreline, annulus to the innominate origin; over 11 cm is a risk factor | EACTS/STS 2024; ESC 2024 |
+
+Why the two conventions coexist: the ASE writers considered moving echo to inner-to-inner to match CT, but kept L-L for the root and aorta because the reference values and surgical thresholds were built on it. L-L reads about 2 to 4 mm larger than inner-to-inner, so switching could have moved patients below an operative threshold. They kept inner-to-inner for the annulus because TAVI sizing uses it (ASE/EACVI 2015). EACTS/STS 2024 adds that when no wall is visible, the outer-to-outer method is the same as inner-to-inner, and that commissure-to-sinus or sinus-to-sinus CT measurements of the root read slightly larger than echo. Either is acceptable if used consistently. Systole adds about 2 mm (ESC 2024).
+
+!fig f96_measure | Where the calipers go: echo parasternal long axis (annulus inner to inner at the hinge points in mid-systole; sinuses, STJ and ascending aorta leading edge to leading edge at end-diastole) against a gated double-oblique CT slice through the sinuses (sinus to sinus or commissure to opposite sinus; inner edge per ESC 2024, outer edge per EACTS/STS 2024). Drawn for these notes from ASE/EACVI 2015, ESC 2024 section 5.4, EACTS/STS 2024 and EACTS 2026 Table 2
+
+### Normal values (echo means) and the indexes
+
+| Level | Men, cm | Women, cm | Men, cm/m² | Women, cm/m² |
+|---|---|---|---|---|
+| Annulus | 2.6 ± 0.3 | 2.3 ± 0.2 | 1.3 ± 0.1 | 1.3 ± 0.1 |
+| Sinuses of Valsalva | 3.4 ± 0.3 | 3.0 ± 0.3 | 1.7 ± 0.2 | 1.8 ± 0.2 |
+| Sinotubular junction | 2.9 ± 0.3 | 2.6 ± 0.3 | 1.5 ± 0.2 | 1.5 ± 0.2 |
+| Proximal ascending aorta | 3.0 ± 0.4 | 2.7 ± 0.4 | 1.5 ± 0.2 | 1.6 ± 0.3 |
+
+Source: ASE/EACVI 2015 Table 14 (means ± SD). The upper limits of normal (ESC 2024 Figure 5: sinuses 40/34 mm, STJ 38/33 mm, ascending 40/36 mm, men/women) and the indexes are already in this tab. In brief, ESC 2024 counts an ascending aorta over 22 mm/m² (indexed to BSA) as dilated, and an aortic height index over 32.1 mm/m carries a 12% yearly event risk. ACC/AHA 2022 gives surgery "may be reasonable" (2b) at an aortic size index of 3.08 cm/m² or more, or an aortic height index of 3.21 cm/m or more. Cross-sectional area ÷ height of 10 cm²/m or more is used by both, and 13 cm²/m in short BAV patients. EACTS 2026 adds two cut-offs for repair: VBR 25 mm or less at mid-systole, and sinuses under 45 mm at end-diastole.
+
+### The STJ-to-annulus ratio: which way round, and why it matters
+
+- **EACTS 2026, Table 2 (the pre-repair TOE checklist).** Normal STJ/VBR is 1.2 to 1.3, measured in long axis at end-systole. The STJ is the numerator: in a normal root the STJ is about 20 to 30% wider than the VBR.
+- **Repair targets (EACTS 2026, 6.2.1).** Re-establish the physiological annulus-to-STJ ratio of 1:1.2. In practice that is an annulus of about 21 to 23 mm with the STJ at 26 to 28 mm, the STJ set by a second external ring or a Dacron graft. Section 6.3.2 repeats "the correct ratio (1.2-1.3) between the new annulus and the new STJ".
+- **Echo normals agree in direction.** From the ASE means, STJ ÷ annulus is 29 ÷ 26 = 1.12 in men and 26 ÷ 23 = 1.13 in women (calculated for these notes). Different phases are mixed here: annulus in mid-systole inner-to-inner, STJ at end-diastole L-L.
+- **Correction to the Cardiac 4 table (EACTS 2026 section of 21 November).** The row "Annulus to STJ ratio 1.2 to 1.3" should read "STJ to annulus (VBR) ratio 1.2 to 1.3". The value is right but the direction was ambiguous. This section's figure uses the consensus wording.
+- **A conflict to know about.** TSRA ch. 77 states the STJ is "10-20% smaller than" the annulus in young people and about equal in older people. The textbook account in this tab and flashcard deck 2 carry that line. It runs opposite to the EACTS 2026 checklist and the ASE normals. The sources read do not explain the difference. It may reflect older anatomical measurements against today's echo convention (VBR inner-to-inner in systole), but that is my inference, not a sourced statement. The two primary papers usually cited (Kunzelman 1994; Swanson and Clark 1974) could not be read for their diameters. For repair planning, use the consensus numbers.
+
+**Why the STJ governs coaptation.**
+
+- The commissures hang from the STJ. When the STJ dilates, it pulls them outward, the normal cusps are tethered apart and a central jet results: functional type Ia (EACTS 2026; TSRA ch. 77). A short tubular graft at the STJ can correct it (Charitos 2013).
+- When the sinuses dilate as well (type Ib), the cusps are tethered further by the displaced commissures (EACTS 2026). In TSRA's account, dilatation usually starts in the sinuses and spreads to the annulus and STJ.
+- The reverse error is just as real. Reducing the root, especially the STJ, can itself cause prolapse (Lansac and de Kerchove 2018), so effective height is rechecked after any root or STJ reduction (target about 9 mm, 8 to 10).
+
+!fig f96_stj_coaptation | Why the STJ matters: in the normal root the commissures sit on the STJ and the cusps meet with 4 to 5 mm of coaptation; a dilated STJ pulls the commissures outward and normal cusps no longer meet (central jet, type Ia); a supracommissural graft or STJ ring brings the commissures back in. Schematic drawn for these notes from the EACTS 2026 consensus, Charitos and Sievers 2013 and Lansac and de Kerchove 2018
+
+!fig f96_ratio | Normal echo root diameters by level and sex (ASE/EACVI 2015 Table 14 means, bars from zero), with the STJ ÷ annulus ratio calculated from them (1.12 men, 1.13 women) beside the EACTS 2026 normal STJ/VBR of 1.2 to 1.3 and its repair targets; the conflicting TSRA statement is noted. Drawn for these notes
+
+### How a mismatch changes the operation
+
+| Finding | What it means | Consequence for the operation | Source |
+|---|---|---|---|
+| STJ dilated, sinuses and VBR normal, cusps normal (Ia) | Central AR from commissural displacement | Supracommissural tube graft or STJ remodelling, sized to restore the STJ; no root replacement | EACTS 2026; ESC 2024 Figure 25 |
+| Sinuses and STJ dilated (Ib) | Root aneurysm with tethered cusps | Valve-sparing root replacement if the cusps are good | EACTS 2026; ESC 2024 |
+| VBR over 25 mm (Ic, alone or with Ib) | Annular dilatation | Circumferential subvalvular annuloplasty; reimplantation stabilises the annulus itself. Remodelling alone is limited when the annulus is over 25 to 28 mm. A dilated annulus over 25 to 28 mm predicts recurrence after remodelling. A preoperative annulus of 26 mm or more predicts repair failure | EACTS 2026; Lansac 2018 |
+| Subcommissural plication as the only annuloplasty | Does not hold | No longer acceptable as primary annuloplasty; not suitable for an annulus over 28 to 30 mm | EACTS 2026; Lansac 2018 |
+| Graft sizing in reimplantation | Graft sets the new STJ | Commonest adult graft 30 mm for reimplantation, 28 mm for remodelling; the new STJ is about graft size minus 4 to 5 mm of tissue, then set the annulus to keep the ratio. TSRA's method: Hegar size of the outflow tract plus 5 mm plus 6 mm, usually 32 to 38 mm | EACTS 2026 6.3.2; TSRA ch. 77 |
+| Bicuspid valve | Larger grafts often needed | Larger grafts reduce prolapse and the need for heavy plication; root replacement at 40 to 45 mm may help restore symmetry when the valve is repaired | EACTS 2026 |
+
+Outcomes by mechanism (Boodhwani, El Khoury et al. 2009; 264 elective repairs for AR, 1996 to 2007; abstract only):
+
+| Type | Freedom from AR over 2+ at 5 years | Freedom from valve reoperation at 5 years |
+|---|---|---|
+| I (aortic dilatation), 153 patients | 82 ± 9% | 93 ± 5% |
+| II (prolapse), 134 | 95 ± 5% | 94 ± 6% |
+| III (restriction), 40 | 76 ± 17% | 84 ± 13% |
+
+36% had more than one mechanism. In-hospital mortality was 1.1%. Restrictive cusp motion (type III) was the main predictor of recurrent AR.
+
+!fig f96_elkhoury | The repair-oriented functional classification of aortic regurgitation: Ia STJ dilated, Ib sinuses and STJ dilated, Ic basal ring dilated, Id cusp perforation, II prolapse, III restriction, each with the lesion marked and the repair named. Drawn for these notes from the EACTS 2026 consensus table and Boodhwani, El Khoury et al. 2009
+
+## Aortic root and ascending aorta in diagrams 2: which operation for which pattern, and the thresholds
+
+Added 15 December 2026 from the guideline texts on disk: ESC 2024 peripheral arterial and aortic diseases (Mazzolai L et al. Eur Heart J 2024;45:3538-3700; sections 9.2.5.1 and 10, Tables 38, 62, 66 and 68), EACTS/STS 2024 aortic guideline (Czerny M et al. Eur J Cardiothorac Surg 2024;65:ezad426; Tables 12, 16, 22 and 23 and the bicuspid section), and the 2025 ESC/EACTS valve guideline (Praz F, Borger MA et al. Eur J Cardiothorac Surg 2025;67:ezaf276; section 7 and Recommendation Table 3). The relevant passages were re-read from the text files today. The tables are already summarised in this tab; this section links them into one decision, and the next section gives the evidence comparing the operations. TSRA ch. 77 and 78 read in full from disk. Figures drawn for these notes.
+
+### The operations, and which pattern each fits
+
+| Operation | What is replaced | Fits | Points to know | Source |
+|---|---|---|---|---|
+| Supracoronary (supracommissural) tube graft | Tubular ascending aorta, from just above the STJ to just before the arch | Tubular aneurysm with a normal root and normal valve | Class I B when root and arch are not dilated (EACTS/STS Table 23); keep the graft long, see hemiarch below | ESC 2024 9.2.5.1; EACTS/STS 2024 |
+| Separate AVR plus supracoronary graft ("Wheat" in the brief; the guidelines describe it without the eponym) | Valve and tubular aorta; native sinuses and coronary ostia stay | Diseased valve with a tubular aneurysm and a root that is not dilated (EACTS/STS: root 45 mm or less, "ascending phenotype") | Class I B-NR in ACC/AHA 2022 ("separate valve procedure plus ascending graft"). Acceptable because the root dilates more slowly than the ascending aorta (ACC/AHA). Unreplaced roots grow 0.4 to 0.8 mm a year, slower in BAV, and rarely need reoperation (EACTS/STS). A single dilated sinus (e.g. non-coronary in right-left fused BAV) can be replaced selectively by tailoring the graft | ACC/AHA 2022 6.5.1.1; EACTS/STS 2024 |
+| STJ remodelling (reduction) | Ascending graft or external ring that brings the STJ back to size | Type Ia AR with normal cusps and sinuses | Target STJ about 1.2 to 1.3 times the annulus (26 to 28 mm when the annulus is 21 to 23); recheck effective height afterwards | EACTS 2026; ESC 2024 Figure 25 |
+| Valve-sparing reimplantation (David) | Whole root; native valve sewn inside a tube anchored below the VBR; coronary buttons | Root aneurysm with pliable cusps; favoured for Marfan, large annulus and poor root tissue including acute type A dissection | Stabilises the annulus. Horizontal subannular sutures 2 to 3 mm below each nadir; subcommissural sutures tied first over the Hegar (TSRA ch. 77) | EACTS 2026; TSRA ch. 77 |
+| Valve-sparing remodelling (Yacoub) | Sinuses replaced with a scalloped graft (neosinuses); annulus not supported | Root aneurysm with good cusps and a normal annulus | Add a circumferential annuloplasty (external ring or suture) if the annulus is enlarged. In HTAD, remodelling without annuloplasty should not be preferred (late annular dilatation and AR, EACTS/STS). With annuloplasty, equivalent to reimplantation (EACTS 2026) | EACTS/STS 2024; EACTS 2026 |
+| Composite valve graft (button Bentall) | Valve and root in one valved conduit, mechanical or biological; coronary buttons sewn to the graft | Root aneurysm with a structurally diseased or calcified valve | Class I B (EACTS/STS Table 22). Elective in-hospital mortality 1 to 2%; 10-year survival 78 to 93% (EACTS/STS). Lifelong VKA after a mechanical Bentall (ESC I B); aspirin or VKA for 3 months after a biological Bentall without another indication (ESC) | EACTS/STS 2024; ESC 2024 |
+| Stentless (Freestyle) root, homograft, Ross | Whole root with a biological root | Full-root biological replacement (stentless); endocarditis with root abscess (homograft, or stentless when no homograft); young adults with stenosis-dominant disease and annulus under 27 mm (Ross) | Covered in Cardiac 4: "Freestyle stentless aortic root bioprosthesis", "Ross procedure in adults: EACTS expert consensus", and the endocarditis tab (Cardiac 8) for homograft and stentless roots in root abscess. Avoid the Ross in Marfan, Loeys-Dietz and vascular Ehlers-Danlos syndromes | Cardiac 4 sections |
+| Hemiarch | Ascending aorta plus the underside of the proximal arch, with an open distal anastomosis | Proximal arch over 45 mm at ascending surgery (IIb B, EACTS/STS); disease extending into the proximal arch (2a, ACC/AHA); cannot clamp | Under circulatory arrest: a bevelled line from the greater curve just proximal to the innominate towards the lesser curve at the level of the left subclavian. Adding it to a normal arch may raise short-term mortality (EACTS/STS); its non-inferiority is lost when the proximal arch is normal, except in aortopathy (ACC/AHA). Graft straight and 7 cm or longer for later endovascular extension | EACTS/STS 2024 Table 23; ACC/AHA 2022 6.5.2 |
+
+!fig f96_operations | The seven operations side by side: supracoronary tube graft; separate AVR with supracoronary graft (native sinuses kept); STJ remodelling for type Ia; David reimplantation with the valve sewn inside the tube; Yacoub remodelling with neosinuses and an optional external ring; button Bentall with a composite valved conduit; ascending plus hemiarch with the bevelled distal line. Arrangement schematics drawn for these notes from ESC 2024 9.2.5.1, EACTS/STS 2024 Tables 22 and 23, ACC/AHA 2022 6.5.1.1, TSRA ch. 77 and 78 and the EACTS 2026 consensus; not to scale
+
+### Thresholds at the time of aortic valve surgery
+
+| Document | Recommendation | Class, level |
+|---|---|---|
+| ESC/EACTS 2025 valve, Recommendation Table 3 | When AV surgery is indicated and predicted risk is low, replace the root or ascending aorta if the maximal diameter is **over 45 mm**, considering age, BSA, aetiology, a bicuspid valve and the intraoperative shape and thickness of the aorta | IIa C |
+| ESC/EACTS 2025 valve, text and Figure 5 footnote | The same threshold written as **45 mm or more**; "more clearly demonstrated in patients with BAV" and should also take account of height | (text) |
+| ESC 2024, Table 38 | Tricuspid valve disease with root or ascending dilatation: replace at 45 mm or more if predicted risk is low, otherwise at 50 mm or more | IIa B |
+| ESC 2024, Table 68 | Bicuspid aortopathy in a patient having aortic valve surgery: surgery on the aorta at a root or ascending diameter of 45 mm or more | IIa C |
+| EACTS/STS 2024, Table 12 | Aortic valve surgery: replace root or ascending at 45 mm or more | IIa C |
+| EACTS/STS 2024, Table 12 | Ascending aneurysm surgery: replace the root as well at 45 mm or more; lower in the young, with a family history of type A dissection, or known HTAD | IIa C; IIb C |
+| ESC/EACTS 2025 valve, Table 3 | Valve-sparing root replacement in young patients with root dilatation, experienced centres, durable result expected | I B |
+| ACC/AHA 2022 | AV repair or replacement with root or ascending 4.5 cm or more: concomitant replacement reasonable | 2a B-NR |
+
+The 2025 valve guideline's table says "over 45 mm" while its own text and figure footnote say "45 mm or more". Quote the table in a viva and note the discrepancy. In practice everyone uses 45 mm.
+
+### Bicuspid aortopathy: the phenotype decides the operation
+
+| Phenotype | Share | Definition | What follows | Source |
+|---|---|---|---|---|
+| Ascending | 70 to 75% | Tubular diameter over sinus diameter | Threshold 55 mm (I), over 52 mm at low risk (IIa), 50 mm with risk factors (IIa). At valve surgery a supracoronary graft usually suffices; growth after AVR is "extremely slow" | ESC 2024 Table 68; EACTS/STS 2024 |
+| Root | 15 to 20% | Sinus diameter over tubular diameter | Threshold 50 mm (I B, ESC and EACTS/STS). Faster growth, more aortic events after isolated AVR, higher dissection risk; root replacement, valve-sparing if the valve allows (IIb B for BAV in EACTS/STS) | ESC 2024; EACTS/STS 2024 Tables 12 and 22 |
+| Extended | 5 to 10% | Equal sinus and tubular dilatation, or ascending dilatation into the proximal arch | "Ascending extended" goes with a stenotic right-non fused valve; root dilatation with a regurgitant BAV and effacement of the STJ progresses to "root extended" | EACTS/STS 2024 |
+
+The case against leaving the sinuses in a regurgitant bicuspid valve with a dilated root is in the ACC/AHA evidence already in this tab. In 1,286 isolated AVRs for BAV, 15-year freedom from aortic events was 85% with baseline dilatation against 93% without. Of 56 patients with AVR for AR and a root of 4.0 to 5.0 cm, 34% had adverse aortic events. The older TSRA ch. 78 typing (I ascending plus root with right-left fusion; II ascending only with right-non fusion; III isolated root) maps loosely onto these phenotypes.
+
+### Heritable thoracic aortic disease
+
+| Condition | Threshold for root or ascending surgery | Class, level | Source |
+|---|---|---|---|
+| Marfan | 50 mm or more at the sinuses | I B | ESC 2024 Table 62; EACTS/STS Table 16 |
+| Marfan with risk factors or high-risk features | 45 mm or more | IIa C (ESC); IIa B (EACTS/STS) | as above |
+| Marfan, no high-risk features, valve-sparing likely, very low risk, expert team | 45 mm or more | IIb C | EACTS/STS Table 16 |
+| Marfan or related HTAD, valve suitable, surgeon with expertise | Use the valve-sparing technique | I B | ESC 2024 Table 62 |
+| Loeys-Dietz (TGFBR1 or TGFBR2) | 45 mm or more (EACTS/STS); over 45 mm (ESC) | I C (EACTS/STS); IIa C (ESC) | EACTS/STS Table 16; ESC Table 66 |
+| Loeys-Dietz, TGFBR2 with high-risk features | 40 mm or more | IIa C | EACTS/STS Table 16 |
+| Loeys-Dietz, TGFBR1 with high-risk features | 40 mm or more | IIb C | EACTS/STS Table 16 |
+
+ESC 2024 Table 62 risk factors for Marfan: family history of dissection at under 50 mm, resistant hypertension (three or more drugs prescribed by a hypertension specialist), and growth of 3 mm a year or more. EACTS/STS high-risk features differ (family history of dissection, growth over 0.3 cm a year, diffuse root and ascending dilatation, marked vertebral artery tortuosity). The full gene-by-gene table (SMAD3, TGFB2, TGFB3, ACTA2 and the rest) is in "Thresholds: aortic root and ascending aorta" in this tab.
+
+!fig f96_thresholds | Thresholds for replacing the root or ascending aorta by condition (sporadic tricuspid, bicuspid ascending and root phenotypes, tricuspid root phenotype, at aortic valve or other cardiac surgery, Marfan, Loeys-Dietz TGFBR1/2), each marked with its class. Drawn for these notes from EACTS/STS 2024 Tables 12 and 16, ESC 2024 Tables 38, 62, 66 and 68 and ESC/EACTS 2025 valve Table 3; axis starts at 38 mm
+
+## Aortic root and ascending aorta in diagrams 3: the evidence comparing the operations
+
+Added 15 December 2026 from: a 2019 systematic review and meta-analysis, PubMed 31504555 (EACTS journal, 2019; the page read did not show the author list or journal name, so it is cited by PMID), abstract read through a web extraction tool. CTAC Investigators. Valve-sparing root replacement versus composite valve grafting in aortic root dilation: a meta-analysis. Ann Thorac Surg 2020;110(1):296-306, abstract only. Wang W, Zhang X, Shi Y, et al. Is valve-sparing aortic root replacement better than total aortic root replacement? An overview of reviews. Front Cardiovasc Med 2023;10:1115290 (doi:10.3389/fcvm.2023.1115290), full text read in part (first 100,000 of 115,000 characters). Haider Jeoffrey SM, Zafar MA, et al., Elefteriades JA. Midterm follow-up of composite graft replacement of the aortic root (30-year experience). JTCVS Open 2023;17:1-13 (doi:10.1016/j.xjon.2023.11.007), PMC full text read through the extraction tool. Vendramin I, Meneguzzi M, Sponga S, et al. Bicuspid aortic valve disease and ascending aortic aneurysm: should an aortic root replacement be mandatory? Eur J Cardiothorac Surg 2016;49(1):103-109 (doi:10.1093/ejcts/ezv069), journal full text read in part. Ius F, Koigeldiyev N, Roumieh M, et al. Impact of sinuses of Valsalva on prosthesis durability in patients undergoing ascending aorta and aortic valve replacement with Carpentier-Edwards bioprosthesis. Eur J Cardiothorac Surg 2016;49(6):1676-1684 (doi:10.1093/ejcts/ezv425), journal full text read in part. Ouzounian M et al., J Am Coll Cardiol 2016;68:1838-1847 (the Toronto propensity-matched comparison) was found but only its background was reachable, so no result is quoted. The 2025 ESC/EACTS valve guideline (section 7.4) and ACC/AHA 2022 (section 6.5.1.1) were re-read from the texts on disk. Figure drawn for these notes.
+
+**Valve-sparing against Bentall (all observational).**
+
+| Source | Design | Main findings |
+|---|---|---|
+| PubMed 31504555 (2019, EACTS journal) | 34 retrospective non-randomised studies; 7,313 patients (2,944 VSRR, 4,369 Bentall) | VSRR had lower operative mortality (OR 0.51, 0.37 to 0.70) despite longer bypass and clamp times. It also had better 5-year survival (OR 1.93, 1.15 to 3.23), less cerebral thromboembolism (OR 0.668, 0.477 to 0.935) and less heart block (OR 0.386, 0.195 to 0.767). Late reoperation did not differ (OR 1.32, 0.75 to 2.33). No publication bias was found, and meta-regression showed no covariate effect |
+| CTAC 2020, Ann Thorac Surg | 9 adjusted and 17 unadjusted studies; 3,794 composite grafts, 2,424 VSRR; mean follow-up 5.8 years | No early difference in mortality, bleeding reoperation, MI or stroke. Late mortality RR 0.68 (0.54 to 0.87), thromboembolism or stroke IRR 0.36 (0.22 to 0.60) and bleeding IRR 0.21 (0.11 to 0.42), all favouring VSRR. Late reintervention did not differ |
+| Wang 2023 overview of 9 systematic reviews | Descriptive (no pooling) | Benefit for VSRR in early and late mortality, but methodological quality low and GRADE low to very low |
+| ESC/EACTS 2025 valve guideline | Guideline reading of the same literature | In root enlargement with pliable, normally moving cusps, VSRR is superior to Bentall for long-term mortality and morbidity (thromboembolism, endocarditis), with similar reoperation. Favour it in experienced centres, especially with long life expectancy |
+
+The confounding to name in a viva: valve-sparing patients are younger, have better valves and are operated on in expert centres.
+
+**The benchmark Bentall.** Yale, one surgeon, 564 composite root replacements from 1990 to 2020 (76% mechanical):
+- Elective first-time mortality 1.3%; 0.6% in the last 10 years.
+- Root reoperation 1.1% at 15 years; distal aortic reoperation 4.9% at 15 years.
+- Survival 91.3%, 85.4%, 76.9% and 70.6% at 5, 10, 15 and 20 years, no different from age- and sex-matched controls.
+- Mechanical against biological conduit: 15-year survival 79.1% against 74.2%, not significant.
+
+The authors propose it as the benchmark for valve-sparing, Ross and PEARS (Haider Jeoffrey 2023). ACC/AHA 2022 likewise found long-term outcomes similar for mechanical and biological valved conduits, even under 70.
+
+**Separate AVR plus supracoronary graft against Bentall.**
+- Vendramin 2016: 166 BAV patients with ascending aneurysm (77 Bentall, 89 separate AVR plus supracoronary replacement). In-hospital mortality was 2.6% against 2.3%. Survival at 10 and 15 years was 84% and 81% against 89% and 88% (P = 0.36). The residual root measured 36.3 ± 4.4 mm after surgery, with no significant progressive dilatation, and one reoperation in each group (graft infection). The authors' view: an alternative to Bentall especially in older and higher-risk patients, tailored to root morphology, asymmetric sinus dilatation and wall thickness. The Bentall group had larger roots before surgery (44 against 38.5 mm), so the groups were not alike.
+- Ius 2016: 295 patients with a Carpentier-Edwards bioprosthesis, propensity matched 94 pairs, composite bioconduit against separate valve plus supracoronary graft. Over 12 years, losing the sinuses made no difference to structural valve deterioration, redo or mortality.
+
+**Reimplantation against remodelling.** The pooled comparison (late mortality 10% against 12%; 5-year reintervention 4% against 7%; postoperative AR grade 2 or more 5% against 8%) is in the Cardiac 4 EACTS 2026 section. Lansac and de Kerchove 2018 add 96% freedom from reoperation at almost 20 years for reimplantation (David's cohort). Remodelling with calibrated annuloplasty gave 99.1% ± 0.9% freedom from valve-related reoperation at 7 years.
+
+!fig f96_evidence | Valve-sparing root replacement against composite valve graft: pooled odds, risk and incidence-rate ratios with 95% confidence intervals from the 2019 meta-analysis (PubMed 31504555; 34 studies, 7,313 patients) and the CTAC 2020 meta-analysis (6,218 patients), log scale, all observational. Drawn for these notes from the two abstracts
+
+## Aortic root and ascending aorta in diagrams 4: viva lines and the one-screen algorithm
+
+Added 15 December 2026. A summary of the three sections above and the guideline sections already in this tab; every number is sourced there. Figure drawn for these notes.
+
+!fig f96_algorithm | One-screen decision algorithm for the root and ascending aorta: image and measure, confirm the indication, decide which segments are diseased (tubular only, STJ only, sinuses), then valve-sparing or composite root by cusp quality, and the distal extent (hemiarch). Drawn for these notes from ESC 2024 9.2.5.1 and Tables 38 and 68, EACTS/STS 2024 Tables 12, 22 and 23, ESC/EACTS 2025 valve Table 3 and the EACTS 2026 repair consensus; a teaching summary, not a guideline figure
+
+### The algorithm in words
+
+1. **Image.** Gated CT or CMR with double-oblique diameters at the VBR, sinuses, STJ and tubular aorta, plus the ascending length. Say which convention you used (echo L-L end-diastole; CT inner or outer edge). Define the valve (tricuspid or bicuspid, phenotype, symmetry), the AR mechanism by functional type, and the genetics, family history and height.
+2. **Is there an indication?** Use the diameter for the condition: 55 mm sporadic, over 52 mm at low risk, 50 mm for a bicuspid root phenotype or Marfan, 45 mm for Loeys-Dietz or for anyone already having valve surgery. Also operate for symptoms or for growth confirmed on comparable images.
+3. **Which segment?**
+   - Tubular only with sinuses 45 mm or less: supracoronary graft, plus a separate AVR if the valve is diseased.
+   - STJ only with central AR: STJ remodelling.
+   - Sinuses dilated: replace the root.
+4. **Root: can the valve be kept?** If the cusps are pliable and repairable, valve-sparing: reimplantation, or remodelling with annuloplasty, in an experienced centre (I B in the young). If not, a Bentall (mechanical or biological), or a Ross or stentless root in selected patients.
+5. **Distal end.** Hemiarch if the proximal arch is over 45 mm or you cannot clamp. Otherwise a long, straight supracoronary graft.
+6. **Before closing.** TOE: no more than mild residual AR, coaptation above the VBR, effective height about 9 mm. Then check the ventricle for new regional wall-motion abnormality, which suggests a coronary button problem.
+
+### Viva lines
+
+**Q: What is the aortic annulus?**
+"Strictly there isn't one. The surgical annulus is the crown-shaped line where the cusps hinge. Echo's 'annulus' is the virtual basal ring through the three nadirs. The ventriculo-aortic junction, where muscle meets the aortic wall, is a third, different ring. The repair literature treats the VBR, sinuses and STJ together as the functional aortic annulus."
+
+**Q: Where would you measure the root, and how?**
+"Echo: sinuses, STJ and ascending aorta at end-diastole, leading edge to leading edge, in the parasternal long axis. The annulus is the exception: mid-systole, inner edge to inner edge at the hinge points. CT: ECG-gated, double-oblique, end-diastole, inner to inner for ESC or outer to outer for EACTS/STS when the wall is visible. Report sinus to sinus and any asymmetry over 5 mm. L-L reads 2 to 4 mm bigger than inner to inner, so compare like with like before calling growth."
+
+**Q: What is the normal STJ-to-annulus relationship?**
+"In the EACTS 2026 consensus, the STJ is 1.2 to 1.3 times the basal ring. After repair I aim for an annulus of 21 to 23 mm and an STJ of 26 to 28 mm. Older textbook teaching says the STJ is narrower than the annulus in the young, so I would quote the consensus and its measuring convention."
+
+**Q: Why does a dilated STJ cause AR when the cusps are normal?**
+"The commissures sit on the STJ. Widen it and they move outward, the cusps are pulled apart and can't meet: central AR, type Ia. Bring the STJ back with a supracommissural graft or ring and they coapt again. Over-reduce it and you create prolapse, so recheck effective height."
+
+**Q: A 65-year-old has severe calcific bicuspid AS, a 47 mm tubular ascending aorta and 38 mm sinuses. What operation?**
+"AVR with a supracoronary ascending graft. The valve operation is already indicated and the tubular aorta is over 45 mm: IIa in ESC/EACTS 2025, ESC 2024 and EACTS/STS. The root is not dilated and this is an ascending phenotype, so I leave the sinuses. Unreplaced roots grow 0.4 to 0.8 mm a year and rarely need reoperation, and he will need lifelong imaging of the root."
+
+**Q: Same valve, but regurgitant, with 49 mm sinuses?**
+"That is a root phenotype, which is more malignant. The sinuses are over 45 mm at valve surgery, so I replace the root. If the cusps are repairable and the centre has bicuspid repair expertise, valve-sparing (IIb for BAV in EACTS/STS). Otherwise a Bentall. Leaving dilated sinuses behind a regurgitant bicuspid valve is where late root events occur."
+
+**Q: Marfan, 46 mm root, mild AR, good cusps?**
+"The threshold is 50 mm, or 45 mm with risk factors (ESC: family history of dissection under 50 mm, growth of 3 mm a year or more, or resistant hypertension). With those, or if valve-sparing is very likely at very low risk in an expert team (IIb), I would offer valve-sparing reimplantation, which is preferred in Marfan. In heritable disease I would not do remodelling without annuloplasty."
+
+**Q: Loeys-Dietz?**
+"Operate on the root at 45 mm (Class I in EACTS/STS for TGFBR1 or TGFBR2; IIa over 45 mm in ESC). Consider 40 mm with high-risk features, especially TGFBR2 (IIa). Image head to pelvis, because the arterial tree is involved."
+
+**Q: Valve-sparing or Bentall: what is the evidence?**
+"Observational only. Pooled data show lower late mortality, thromboembolism and bleeding with valve-sparing and the same reoperation rate. GRADE is low to very low, and the groups differ in age and valve quality. The guideline position (ESC/EACTS 2025) is to favour valve-sparing in suitable patients in experienced centres. The Yale Bentall series, with 1.3% elective mortality and 1.1% root reoperation at 15 years, is the benchmark valve-sparing must beat."
+
+**Q: When do you add a hemiarch?**
+"When the proximal arch is over 45 mm (IIb), when disease runs into the arch, or when I can't clamp. Not routinely to a normal arch, because it may add early mortality, except in aortopathy where a normal arch will predictably dilate. Either way I make the ascending graft long and straight for later endovascular work."
+
+**Q: Reimplantation or remodelling?**
+"With annuloplasty they are equivalent in the consensus. Reimplantation fixes the annulus and is preferred for Marfan, large annuli, thin tissue and dissection. Remodelling keeps sinus dynamics but alone is limited once the annulus is over about 25 to 28 mm, so it needs an annuloplasty. Pooled data: residual AR of grade 2 or more 5% against 8% favouring reimplantation; 5-year reintervention 4% against 7%, not significant."
