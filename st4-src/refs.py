@@ -64,20 +64,50 @@ def _sort_key(frag):
     return s.lower()
 
 
-def build(pages, titles, skip=()):
+PAREN = re.compile(r'\(([^()]{6,220})\)')
+TD = re.compile(r'<td\b[^>]*>(.*?)</td>', re.S)
+
+
+def _short_cites(html):
+    """For cheat-sheet cards: short citations in table Source cells and in brackets, e.g. (Cardiac 4; ESC/EACTS 2025)."""
+    texts = [unescape(TAG.sub('', m.group(1))).strip() for m in TD.finditer(html)]
+    texts += [m.group(1) for m in PAREN.finditer(unescape(TAG.sub(' ', html)))]
+    for t in texts:
+        t = re.sub(r'\s+', ' ', t).strip().strip('()')
+        for frag in re.split(r';\s*', t):
+            frag = frag.strip(' .,')
+            frag = re.sub(r'(?:,)?\s+(?:I{1,3}[ab]?\s+[ABC]|IIa|IIb|gave\b|in brackets|the same\b|as corrected|older wording|Table\b|Figure\b|full texts?\b|angles\b|for\b|: ).*$', '', frag).strip(' .,:')
+            frag = re.sub(r'^(?:I{1,3}[ab]?\s*[ABC]?|IIa\s*[ABC]?|IIb\s*[ABC]?)\s*,\s*', '', frag)
+            frag = re.sub(r'(?:,)?\s+(?:Fig\b|Rec\b|s\d|sections?\b|sec\b|still\b|new\b|adult\b|again\b|draft\b|worked\b|figure\b).*$', '', frag).strip(' .,:')
+            if frag in ('Guideline check', 'Atlas figure') or len(frag) < 8:
+                continue
+            if frag.count('(') != frag.count(')'):
+                continue
+            if (10 <= len(frag) <= 140 and re.match(r'[A-Z]', frag) and MARK.search(frag)
+                    and not re.search(r'[=%<>\u2264\u2265]|\d+\s*(mm|mg|ml|mL|kg|min|cm)\b', frag)
+                    and not INTERNAL.match(frag) and not NOTREF.match(frag)):
+                yield frag
+
+
+def build(pages, titles, skip=(), cards=()):
     """Return (pages_with_refs, master_html, n_refs). pages is slug -> html."""
     master = {}
     for slug in list(pages):
         if slug in skip or slug not in titles:
             continue
         seen, refs = set(), []
-        for line in _blocks(pages[slug]):
-            for frag in _split(line):
+        frags = [(f, True) for line in _blocks(pages[slug]) for f in _split(line)]
+        if slug in cards:
+            frags += [(f, False) for f in _short_cites(pages[slug])]
+        for frag, full in frags:
+            if True:
                 k = _key(frag)
                 if not k or k in seen:
                     continue
                 seen.add(k)
                 refs.append(frag)
+                if not full:
+                    continue
                 ent = master.setdefault(k, [frag, []])
                 if slug not in ent[1]:
                     ent[1].append(slug)
@@ -85,7 +115,8 @@ def build(pages, titles, skip=()):
             continue
         refs.sort(key=_sort_key)
         items = ''.join(f'<li>{escape(r)}</li>' for r in refs)
-        body = (f'<p>Every source named in this page\'s source lines, A to Z ({len(refs)}). '
+        short = ' Cheat-sheet cards cite in short form (author or body and year); the full reference is in the chapter the card points to.' if slug in cards else ''
+        body = (f'<p>Every source named in this page\'s source lines, A to Z ({len(refs)}).{short} '
                 f'Each section\'s own source line says how the source was read (full text, abstract or '
                 f'secondary) and which statements it supports.</p><ol class="reflist">{items}</ol>')
         pages[slug] += (f'<details class="sec"><summary><h2 id="{slug}--references">References</h2>'

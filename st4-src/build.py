@@ -349,7 +349,7 @@ def main():
             titles[slug] = title
             group[slug] = g
     import refs as _refs
-    pages, _refhtml, _nrefs = _refs.build(pages, titles, skip=('start', 'frcs', 'handbook', 'guidecheck', 'trials', 'viva', 'figures', 'flagged', 'refs'))
+    pages, _refhtml, _nrefs = _refs.build(pages, titles, skip=('start', 'frcs', 'handbook', 'guidecheck', 'trials', 'viva', 'figures', 'flagged', 'refs'), cards=[s for g, gn, it in SECTIONS for s, t, k in it if k == 'card'])
     pages['refs'] = _refhtml
     print('references', _nrefs)
     missing = [s for s in titles if s not in pages and s not in ('trials', 'viva', 'figures', 'flagged')]
