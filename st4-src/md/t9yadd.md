@@ -384,3 +384,11 @@ Other points from the 2026 consensus: a Delphi of 36 experts from several societ
 The 2025 survey that preceded it: of 37 non-N3 subsets, 9 were judged resectable or potentially resectable (T1 to T4-size with N0, N1 or single-station N2; only T3-size N1 was judged resectable outright, 83%). 17 were judged unresectable: T4 with multistation N2, and any bulky or invasive N2. N3 was unresectable (77%). There was no agreement for 11 subsets, including T4 by invasion with N0 or N1, and multistation N2 with T1 to T3 tumours.
 
 Course emphasis: once a central tumour is judged unresectable, the course pathway is concurrent chemoradiotherapy then durvalumab (figure in Thoracic 3).
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **STS 2026 expert consensus on sublobar resection in NSCLC** (Khullar et al. Ann Thorac Surg; 21 statements). New. Source: [STS news release](https://www.sts.org/node/8737); [CTSNet summary](https://www.ctsnet.org/jans/sts-expert-consensus-document-2026-on-addressing-definition-and-practices-of-sublobar-resection-in-non-small-cell-lung-cancer/). How read: STS release (17 June 2026) and CTSNet summary; the paper was not opened. No grades available.
+    - "Intentional: peripheral tumour of 2 cm or less, node negative at operation, with an achievable margin": agrees. STS adds that lobectomy remains the standard for 2 to 3 cm tumours and when margin or nodal assessment cannot be achieved in a lobectomy candidate.
+    - "at least 2 cm, or at least the tumour diameter": STS recommends a minimum 10 mm margin for solid tumours (as reported in the STS release). The rule in these notes (2 cm, or a margin-to-tumour ratio of 1) is stricter; cite both.

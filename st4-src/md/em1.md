@@ -720,3 +720,9 @@ Prevention: the cuff leak test (Thoracic 12; ATS/CHEST 2017):
 - Named double-lumen tube malposition patterns with their signs.
 - Perioperative anaphylaxis guidance (NAP6 recommendations, Association of Anaesthetists) beyond the RCUK 2021 guideline.
 - Bridging a ventilated tracheo-oesophageal fistula with ECMO or jet ventilation.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **Resuscitation Council UK Guidelines 2025, special circumstances** (published 27 October 2025). Affects "Anaphylaxis" (RCUK May 2021): adrenaline 500 micrograms IM, repeated at 5 minutes, is unchanged on the 2025 page. No edit is needed beyond adding the 2025 date. Whether the stand-alone May 2021 anaphylaxis document was reissued was not established. No class or level on the page. Source: [RCUK special circumstances](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines). How read: RCUK web page through a fetch tool that paraphrases.

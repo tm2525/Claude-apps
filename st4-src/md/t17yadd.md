@@ -820,3 +820,9 @@ No guideline on ECMO for this indication was found in this round. These small se
 ### Viva summary
 
 Quote the UK first: 90-day survival 98.4% after lung cancer surgery (NLCA 2026). Then by operation: lobectomy about 1 to 2% in-hospital mortality, pneumonectomy about 5 to 6%. Common problems after lobectomy: air leak over 5 days and AF about 10% each, pneumonia about 3%, return to theatre 2 to 3%, bleeding re-exploration about 1%. Fistula is about 0.3% after lobectomy and about 2% after pneumonectomy. Left recurrent nerve palsy after station 4L dissection can reach 1 in 7.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **GOLD 2027 report** (previewed 5 to 9 November 2026; publication stated for 18 November 2026). Updated. Affects the GOLD lines in this tab: label the edition quoted as superseded. Reported 2027 changes: group A initial therapy is now a LAMA (previously "a bronchodilator"); CT should be considered at least once in every COPD patient where available, with lung volume reduction evaluation and lung cancer screening listed as CT indications; the spirometry section says neither the fixed 0.7 ratio nor the lower limit of normal is intrinsically right; six pre-COPD groups are defined; the rehabilitation and cardiovascular chapters are rewritten. Source: [Healio, 9 November 2026](https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd); [HCPLive](https://www.hcplive.com/view/what-s-new-in-2027-gold-report-copd). How read: news reports of the GOLD conference presentation (secondary); the report itself was not opened. None of the reports mentions lung volume reduction, valves or transplant.

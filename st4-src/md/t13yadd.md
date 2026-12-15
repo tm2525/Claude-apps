@@ -423,3 +423,13 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 1
 Elliptical skin incision around the tumour with a wider dotted margin; the specimen removed en bloc with its skin ellipse; mesh with two titanium bars bridging the defect; a negative-pressure dressing; and thigh markings that appear to plan an anterolateral thigh free flap (my reading; the slide is unlabelled).
 
 !fig f74_chestwall_layers | Full-thickness chest wall resection and the layers of reconstruction, drawn for these notes from the goals on the ST4 course slides (186 and 187) and the reconstruction sections above.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **Pectus care guidelines, SCTS/MF/CWIG/BOA/BAPS** (Dunning et al. Eur J Cardiothorac Surg 2024;66(1):ezae166). New: a UK society guideline these notes do not cite. Source: [EJCTS full text](https://academic.oup.com/ejcts/article/7706289). How read: online full text, first 200,000 of 359,584 characters, through a summarising fetch tool.
+    - "3.25 or more is significant" and "Haller index: 3.25": agrees. Surgery benefits severe excavatum with a Haller index over 3.25 and objective cardiac compression (Class I). CT at end-expiration (Class I); CPET for severe excavatum with exercise intolerance (Class I), with VO₂ max under 85% predicted abnormal; echo and lung function (IIa).
+    - "Bar stays 2 years": the guideline text says Nuss bars are removed after 3 years (about 4 in Marfan syndrome); leaving a bar for life is Class III (harm), level B. The 2-year line is left as it stands until checked in the paper.
+    - Additions: cryoanalgesia should be considered (IIa, B); vacuum bell available to suitable patients (IIa, B); bracing for carinatum must be available (I, B); centre standards of at least 50 patients seen and 20 operations a year; national registry (IIa, C). The "best before about 14 years" line was not checked (no age recommendation in the part read).
+- **AATS 2026 expert consensus on surgical management of primary chest wall malignancies** (34 statements; 4 May 2026). New. Affects "Chondrosarcoma margins: 2 cm low grade, 4 cm high grade" and "Reconstruct at 5 cm or four ribs": not read, so the margins in the notes are unverified against it. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: secondary list page only.

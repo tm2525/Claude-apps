@@ -838,3 +838,10 @@ NG158 makes **no recommendation on surgical embolectomy or catheter-directed tre
 - Thrombophilia: do not test those continuing anticoagulation or after a provoked event. If stopping after an unprovoked event, consider antiphospholipid antibodies; consider hereditary testing only with an affected first-degree relative (1.9.1 to 1.9.4).
 
 Research recommendation of interest: whether lower-dose thrombolysis reduces major bleeding in acute PE with RV dysfunction.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **ACC 2025 concise clinical guidance on pericarditis** (Wang, Klein, Cremer et al. JACC, doi:10.1016/j.jacc.2025.05.023). New, American, minor. Affects the pericardial sections. Optional American cross-reference: radical pericardiectomy for medically refractory or constrictive pericarditis; colchicine with an NSAID or aspirin first line; anti-IL-1 agents for an inflammatory phenotype that does not respond; CT for calcification and preoperative planning. No conflict with the ESC 2025 lines was identified from the summary. No class or level given. Source: [ACC summary page](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/08/05/19/05/New-Concise-Clinical). How read: ACC summary page, through a summarising fetch tool.
+- **ERS 2026 update on drug treatment of pulmonary arterial hypertension.** New, minor. It covers sotatercept and follow-up right heart catheterisation in PAH only. It does not touch "CTEPH: ESC/ERS 2022 definitions and recommendations"; no change needed. Source: [ERS abstract](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01178-2026). How read: abstract.

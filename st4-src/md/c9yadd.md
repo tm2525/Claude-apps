@@ -193,3 +193,9 @@ Intraoperative complications (Hahn): overall 0.2%, mortality 0%, major morbidity
 - The screen positions of the papillary muscles in each view, and of the apex in the deep transgastric view, are inferred from the display rules.
 - The last 6% of Nicoara (2020) was not read, nor its CABG table (Table 8).
 - Orihashi 2024 and the BSE 2015 dataset were read as abstracts only.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **ASE 2026 guideline on imaging during mitral edge-to-edge repair** (ASE news page, 8 June 2026). New, minor. Recommends 3D multiplanar reconstruction for device positioning; 2D TOE is acceptable. Optional addition; no existing line conflicts. No class or level given. Source: [ASE news page](https://www.asecho.org/news/ase-publishes-new-guideline-to-standardize-imaging-for-m-teer-procedures/). How read: ASE news page; the guideline itself was not opened.

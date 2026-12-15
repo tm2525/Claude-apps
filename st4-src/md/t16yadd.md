@@ -199,3 +199,9 @@ Course emphasis (slide 280): the schedule taught matches ESMO 2025 in Thoracic 6
 !fig f76_nodal_recurrence | Five-year survival from recurrence after an isolated ipsilateral hilar or mediastinal nodal recurrence, by treatment (Yamanashi et al., J Thorac Dis 2025). Drawn for these notes. Groups were not randomised; chemotherapy against chemoradiotherapy P=0.13
 
 The course slide (280) labels these three figures as "local only", "distant" and "distant but EGFR positive". That is not what the paper reports: all 67 patients had isolated nodal recurrence, and the 55.0% belongs to chemoradiotherapy.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **STS 2026 expert consensus on sublobar resection in NSCLC** (Khullar et al. Ann Thorac Surg; 21 statements). New. Affects "an unexpected invasive feature or STAS on the frozen section does not by itself mandate completion lobectomy": agrees. STS finds insufficient evidence for routine conversion to lobectomy on STAS, lymphovascular or visceral pleural invasion alone; a positive node on frozen section should prompt consideration of anatomical (lobar) resection. Source: [STS news release](https://www.sts.org/node/8737); [CTSNet summary](https://www.ctsnet.org/jans/sts-expert-consensus-document-2026-on-addressing-definition-and-practices-of-sublobar-resection-in-non-small-cell-lung-cancer/). How read: STS release (17 June 2026) and CTSNet summary; the paper was not opened. No grades available.

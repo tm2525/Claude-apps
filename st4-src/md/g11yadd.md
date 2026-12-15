@@ -214,3 +214,9 @@ Added 24 November 2026 from (1) Venkatesh P, Evans AT, Maw AM, et al. Predictors
 - **Pacing**: transvenous leads cross the systemic venous baffle (73% transvenous in Chiriac) and risk baffle obstruction, thrombosis and infection; image the baffles for thrombus before cardioversion or ablation (all baffle thrombi in Chiriac were in patients with atrial arrhythmia).
 - **ICD**: in Krause, 45% had one but only 2 of 22 had an appropriate shock; in Chiriac 7 of 10 shocked patients had inappropriate shocks for atrial arrhythmia.
 - **Failing systemic RV**: medical heart failure therapy; tricuspid valve surgery; in the pooled data 24 PA bands, 9 conversions to arterial switch and 14 heart transplants among 433 reinterventions, so conversion is rare.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **AATS Ebstein anomaly consensus documents** (2024, neonates and infants; 2025, children and adults; both J Thorac Cardiovasc Surg; first author of the consensus presentation Konstantinov IE). New. Affects the Ebstein rows, which cite no AATS Ebstein document. Add as the surgical consensus to read (cone repair timing, neonatal strategy). Source: [AATS event page](https://www.aats.org/events/the-aats-2025-expert-consensus-document-management-of-ebstein-anomaly-in-children-and-adults). How read: AATS event page only. No recommendations were read.

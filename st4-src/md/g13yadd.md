@@ -172,3 +172,10 @@ Ionised calcium and blood gas reference ranges were not in either laboratory doc
 - A neonate's blood volume is about 85 ml/kg: a 3.5 kg baby has about 300 ml, so 30 ml is 10% of the circulation (arithmetic from the Canadian value).
 - Creatinine is higher in the first two weeks (27 to 81) than in the rest of infancy (14 to 34); potassium up to 6.0 is within range in the first month.
 - A fall in Hb to about 115 g/L at 2 to 3 months is physiological; the Canadian guide still transfuses neonates with congenital heart disease below 120 g/L.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **AATS 2026 expert consensus on antithrombotic management of neonates and infants undergoing cardiac interventions** (published 5 May 2026; 34 statements: neonatal haemostasis, bypass and catheter procedures, shunts, conduits and baffles, coronary procedures, bridging). New. Affects "Paediatric cardiac intensive care" and the shunt obstruction line (heparin 50 to 100 units/kg then infusion): the document to check shunt and post-palliation antithrombotic lines against. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: a secondary list page only. No statements were read.
+- **ISHLT 2025 paediatric heart failure guideline** (update from 2014; 21 August 2025). New, title only; not read. Source: [ISHLT list](https://www.ishlt.org/list-pages/standards-guidelines). How read: list page (titles and dates only).

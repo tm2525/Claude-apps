@@ -70,3 +70,12 @@ A score of 2 or more is recommended as the threshold for anticoagulation; a scor
 - Lenient rate control (resting rate under 110) is the initial target, reassessed by symptoms (RACE II: lenient non-inferior to strict, few HF patients).
 - Pharmacological cardioversion in HFrEF: amiodarone. Avoid propafenone, flecainide and dronedarone in HFrEF.
 - Gaps named: adequately powered RCTs of AF strategy in HF, and which HFrEF and HFpEF patients benefit from ablation.
+
+## Guideline updates to check (15 December 2026)
+
+Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
+
+- **STS 2026 guideline on new-onset postoperative AF after cardiac surgery** (Chatterjee S, Grant MC, Hui DS, et al. Ann Thorac Surg 2026;122(2):255-277, doi:10.1016/j.athoracsur.2026.04.002). New. Source: [STS news page](https://www.sts.org/node/8705); [news report](https://cardiovascularbusiness.com/topics/clinical/cardiac-surgery/new-sts-guideline-tackles-prevention-afib-after-cardiac-surgery). How read: STS news pages, an abstract on a repository page and a trade-press report that gives the classes (secondary). Full recommendation table and levels of evidence not read.
+    - "Amiodarone may be considered to prevent POAF in open-heart surgery" (IIb, A, EACTS 2024): add STS 2026, prophylactic amiodarone Class I (the news report quotes a cumulative dose of about 3 to 6 g). STS sides with ESC 2024, not EACTS 2024. Level not seen.
+    - "Continue BBs throughout the perioperative period" (I, A): STS 2026 gives beta-blockers Class IIa, as reported. Flag the difference; the EACTS row is not overwritten.
+    - "POAF in sinus rhythm at discharge: OAC for at least 4 weeks may be considered": STS 2026 gives anticoagulation individualised by stroke risk Class IIb, and does not support blanket anticoagulation. Routine electrophysiology referral is described as generally unnecessary (no class reported).
