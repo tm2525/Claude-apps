@@ -13369,6 +13369,1031 @@ def f96_algorithm():
     return svg(588, b)
 
 
+# ---- figs_F98.py
+
+
+
+# ------------------------------------------------------------------ helpers
+
+def _f98_f98_rect(x, y, w, h, cls, rx=6):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _f98_f98_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _f98_f98_ves(d, w=24, op=.5):
+    """A vessel drawn as a thick translucent stroke."""
+    return f'<path d="{d}" class="f-vessel" style="stroke-width:{w};opacity:{op}"/>'
+
+
+def _f98_f98_vein(d, w=18):
+    """A vein drawn as a thick pale stroke."""
+    return f'<path d="{d}" class="f-l" style="stroke-width:{w};opacity:.2;stroke-linecap:round"/>'
+
+
+def _f98_f98_tube(d, w=5):
+    """A cannula or line."""
+    return f'<path d="{d}" class="f-l" style="stroke-width:{w};stroke-linecap:round"/>'
+
+
+def _f98_f98_num(x, y, s, cls='b1', r=11):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" class="f-{cls}"/>' + T(x, y + 4.5, str(s), 'f-n')
+
+
+def _f98_f98_clamp(x, y, s=8):
+    return (f'<line x1="{x - s}" y1="{y - s}" x2="{x + s}" y2="{y + s}" class="f-cut" style="stroke-width:3"/>'
+            f'<line x1="{x - s}" y1="{y + s}" x2="{x + s}" y2="{y - s}" class="f-cut" style="stroke-width:3"/>')
+
+
+def _f98_f98_panel(x, y, w, h, n, title):
+    return (_f98_f98_rect(x, y, w, h, 'b0', 9) + _f98_f98_num(x + 18, y + 18, n, 'b1', 10)
+            + T(x + 34, y + 23, title, 'f-h', 'start'))
+
+
+# ------------------------------------------------------------------ 1 map of sites
+
+def f98_site_map():
+    """Every arterial and venous cannulation site on one schematic."""
+    b = T(12, 22, 'Where the cannulae can go: arterial inflow (A) and venous drainage (V)', 'f-h', 'start')
+    # ---- body schematic, patient's right on the viewer's left
+    # veins first (pale)
+    b += _f98_f98_vein('M318 96 L318 196', 18)          # SVC
+    b += _f98_f98_vein('M318 96 L318 50', 10)           # right internal jugular
+    b += _f98_f98_vein('M318 286 L318 432', 18)         # IVC
+    b += _f98_f98_vein('M318 432 L352 512', 10)         # right femoral vein
+    b += f'<ellipse cx="314" cy="240" rx="30" ry="46" class="f-b1"/>'      # right atrium
+    # heart
+    b += _f98_f98_path('M330 212 C320 268 346 318 398 330 C426 326 432 290 420 256 C408 226 372 208 330 212 Z', 'f-b0')
+    # aorta and branches
+    b += _f98_f98_ves('M356 214 L352 160 C350 112 414 112 414 160 L414 424', 22)
+    b += _f98_f98_ves('M414 424 L334 512', 11) + _f98_f98_ves('M414 424 L458 512', 11)
+    b += _f98_f98_ves('M360 128 L346 98 L224 98', 10)   # innominate to right subclavian and axillary
+    b += _f98_f98_ves('M346 98 L346 50', 8)             # right common carotid
+    b += _f98_f98_ves('M384 120 L384 50', 8)            # left common carotid
+    b += _f98_f98_ves('M404 126 L470 98', 9)            # left subclavian
+    b += T(266, 48, 'R int. jugular', 'f-s', 'end') + line(268, 52, 312, 62, 'f-dash')
+    b += T(436, 48, 'L carotid', 'f-s', 'start') + line(432, 52, 390, 62, 'f-dash')
+    b += T(474, 122, 'L subclavian', 'f-s', 'start')
+    b += T(470, 300, ['descending', 'aorta'], 'f-s', 'middle')
+    b += T(396, 286, 'LV', 'f-s') + T(310, 244, 'RA', 'f-s')
+    b += T(396, 536, 'groins', 'f-s')
+    # badges, arterial
+    b += _f98_f98_num(352, 166, 'A1', 'ok', 12)
+    b += _f98_f98_num(250, 98, 'A2', 'b1', 12)
+    b += _f98_f98_num(350, 112, 'A3', 'b1', 12)
+    b += _f98_f98_num(346, 66, 'A4', 'b1', 12)
+    b += _f98_f98_num(336, 508, 'A5', 'warn', 12)
+    b += _f98_f98_num(412, 322, 'A6', 'b0', 12)
+    b += _f98_f98_num(366, 248, 'A7', 'b0', 12)
+    # badges, venous
+    b += _f98_f98_num(296, 212, 'V1', 'ok', 12)
+    b += _f98_f98_num(318, 150, 'V2', 'b1', 12) + _f98_f98_num(318, 330, 'V2', 'b1', 12)
+    b += _f98_f98_num(356, 486, 'V3', 'warn', 12)
+    b += _f98_f98_num(318, 84, 'V4', 'b0', 12)
+    # ---- left legend: arterial
+    rows = [('A1', 'ok', 'Distal ascending aorta', ['preferred for most operations;', 'antegrade']),
+            ('A2', 'b1', 'Right axillary', ['8 mm side graft; arch work,', 'dissection, calcified aorta']),
+            ('A3', 'b1', 'Innominate', ['through the sternotomy;', 'graft or direct']),
+            ('A4', 'b1', 'Common carotid', ['side graft; fast; cerebral', 'malperfusion']),
+            ('A5', 'warn', 'Femoral', ['fastest; redo, emergency,', 'minimal access; RETROGRADE']),
+            ('A6', 'b0', 'LV apex', ['across the aortic valve;', 'bail-out in type A']),
+            ('A7', 'b0', 'Transatrial to LV', ['via right superior pulmonary', 'vein; rare'])]
+    y = 44
+    b += T(12, y, 'Arterial', 'f-h', 'start')
+    y += 12
+    for n, c, h, s in rows:
+        b += _f98_f98_num(26, y + 14, n, c, 12) + T(46, y + 12, h, 'f-h', 'start') + T(46, y + 28, s, 'f-s', 'start')
+        y += 66
+    # ---- right legend: venous
+    rows = [('V1', 'ok', 'Right atrial appendage', ['two-stage (cavo-atrial) cannula,', 'tip in the IVC: left-heart surgery']),
+            ('V2', 'b1', 'Bicaval: SVC and IVC', ['direct or through the atrium;', 'snared when the RA is opened']),
+            ('V3', 'warn', 'Femoral vein', ['long multistage cannula over a', 'wire; redo, emergency, minimal', 'access; needs vacuum or pump']),
+            ('V4', 'b0', 'Right internal jugular', ['percutaneous; added when', 'femoral drainage is not enough'])]
+    x = 510
+    y = 150
+    b += T(x, y, 'Venous', 'f-h', 'start')
+    y += 12
+    for n, c, h, s in rows:
+        b += _f98_f98_num(x + 14, y + 14, n, c, 12) + T(x + 34, y + 12, h, 'f-h', 'start') + T(x + 34, y + 28, s, 'f-s', 'start')
+        y += 50 + 16 * len(s)
+    b += box(8, 548, 704, 44, ['Antegrade flow: A1 to A4, A6, A7. Retrograde flow up the descending aorta: A5 (and the iliac artery).',
+                                'Patient\'s right is on the left of the drawing. Not to scale.'], 'b0', 'f-s')
+    return svg(600, b)
+
+
+# ------------------------------------------------------------------ 2 aortic cannulation step strip
+
+def _f98_f98_aorta(x, y, w=190):
+    """Horizontal band of ascending aorta; the arch is to the right."""
+    return _f98_f98_ves(f'M{x} {y} L{x + w} {y}', 38, .32)
+
+
+def f98_aortic_steps():
+    """Six steps of ascending aortic cannulation."""
+    b = T(12, 22, 'Ascending aortic cannulation in six steps (arterial first, then venous)', 'f-h', 'start')
+    pw, ph = 228, 214
+    xs = (8, 246, 484)
+    ys = (34, 256)
+    titles = ['Choose the site', 'Two purse-strings', 'Stab', 'Insert and snare', 'De-air and connect', 'Test before going on']
+    k = 0
+    for yy in ys:
+        for xx in xs:
+            b += _f98_f98_panel(xx, yy, pw, ph, k + 1, titles[k])
+            k += 1
+    # --- 1 choose the site
+    x, y = xs[0], ys[0]
+    ay = y + 84
+    b += _f98_f98_aorta(x + 20, ay) + T(x + 24, ay + 36, 'root', 'f-s', 'start') + T(x + pw - 20, ay + 36, 'arch', 'f-s', 'end')
+    b += _f98_f98_rect(x + 138, ay - 44, 30, 26, 'b1', 4) + line(x + 153, ay - 44, x + 153, ay - 58) + T(x + 132, ay - 34, 'probe', 'f-s', 'end')
+    b += f'<ellipse cx="{x + 153}" cy="{ay}" rx="16" ry="9" class="f-ok"/>'
+    b += f'<path d="M{x + 60} {ay + 15} l10 -8 l10 8 l10 -8 l10 8" class="f-cut"/>' + T(x + 80, ay - 26, 'plaque', 'f-s')
+    b += T(x + 12, y + 150, ['Distal ascending aorta, soft and', 'free of atheroma: palpate, or scan', 'epiaortically (IIa B). Leave room', 'for the clamp and root cannula.'], 'f-s', 'start')
+    # --- 2 purse-strings
+    x, y = xs[1], ys[0]
+    ay = y + 84
+    b += _f98_f98_aorta(x + 20, ay)
+    b += f'<ellipse cx="{x + 114}" cy="{ay}" rx="34" ry="15" class="f-dash"/><ellipse cx="{x + 114}" cy="{ay}" rx="21" ry="9" class="f-dash"/>'
+    b += _f98_f98_tube(f'M{x + 148} {ay} L{x + 186} {ay - 40}', 3) + _f98_f98_tube(f'M{x + 80} {ay} L{x + 44} {ay - 40}', 3)
+    b += T(x + 186, ay - 46, 'snare', 'f-s') + T(x + 44, ay - 46, 'snare', 'f-s')
+    b += T(x + 12, y + 150, ['Two concentric partial-thickness', '(adventitia and media) sutures,', 'each on a snare. Systolic under', '100 mmHg before the stab.'], 'f-s', 'start')
+    # --- 3 stab
+    x, y = xs[2], ys[0]
+    ay = y + 84
+    b += _f98_f98_aorta(x + 20, ay)
+    b += f'<ellipse cx="{x + 114}" cy="{ay}" rx="34" ry="15" class="f-dash"/><ellipse cx="{x + 114}" cy="{ay}" rx="21" ry="9" class="f-dash"/>'
+    b += f'<path d="M{x + 114} {ay - 2} L{x + 132} {ay - 46} L{x + 122} {ay - 48} Z" class="f-b1"/>'
+    b += line(x + 106, ay, x + 122, ay, 'f-cut') + T(x + 148, ay - 40, 'blade', 'f-s', 'start')
+    b += T(x + 12, y + 150, ['Clear adventitia inside the ring.', 'Full-thickness stab (11 or 15 blade)', 'sized to the cannula; do not hit the', 'back wall. Control with a fingertip.'], 'f-s', 'start')
+    # --- 4 insert and snare
+    x, y = xs[0], ys[1]
+    ay = y + 84
+    b += _f98_f98_aorta(x + 20, ay)
+    b += _f98_f98_tube(f'M{x + 70} {ay - 50} L{x + 110} {ay - 4} L{x + 136} {ay + 2}', 7)
+    b += arrow(x + 142, ay + 2, x + 196, ay + 2)
+    b += _f98_f98_rect(x + 86, ay - 30, 22, 7, 'warn', 3)
+    b += T(x + 112, ay - 36, 'snares tied to cannula', 'f-s', 'start')
+    b += T(x + 12, y + 150, ['Tip and bevel towards the arch.', 'Never force it. Tighten both snares', 'and tie them to the cannula, below', 'its depth marker.'], 'f-s', 'start')
+    # --- 5 de-air and connect
+    x, y = xs[1], ys[1]
+    ay = y + 84
+    b += _f98_f98_aorta(x + 20, ay)
+    b += _f98_f98_tube(f'M{x + 96} {ay - 46} L{x + 122} {ay - 4} L{x + 140} {ay + 2}', 7)
+    b += _f98_f98_tube(f'M{x + 26} {ay - 46} L{x + 74} {ay - 46}', 7)
+    b += f'<circle cx="{x + 84}" cy="{ay - 50}" r="3" class="f-lumen"/><circle cx="{x + 90}" cy="{ay - 40}" r="2.5" class="f-lumen"/>'
+    b += _f98_f98_clamp(x + 104, ay - 32, 6)
+    b += T(x + 26, ay - 56, 'arterial line', 'f-s', 'start') + T(x + 118, ay - 48, 'clamp', 'f-s', 'start')
+    b += T(x + 12, y + 150, ['Let the cannula back-fill with', 'blood; join it to the line fluid to', 'fluid while the perfusionist', 'advances the prime. No bubbles.'], 'f-s', 'start')
+    # --- 6 test
+    x, y = xs[2], ys[1]
+    ay = y + 60
+    b += _f98_f98_path(f'M{x + 18} {ay + 20} q10 -34 20 0 t20 0 t20 0 t20 0 t20 0', 'f-l', 'stroke-width:2')
+    b += T(x + 128, ay + 6, ['pulsatile', '"swing"'], 'f-s', 'start')
+    b += _f98_f98_rect(x + 14, ay + 40, 96, 26, 'ok', 5) + T(x + 62, ay + 58, 'easy test bolus', 'f-s')
+    b += _f98_f98_rect(x + 118, ay + 40, 96, 26, 'warn', 5) + T(x + 166, ay + 58, 'high pressure', 'f-s')
+    b += T(x + 12, y + 150, ['Line pressure pulsatile and equal', 'to arterial pressure; a test volume', 'runs in without resistance. If not:', 'kink, wall or dissection. Do not start.'], 'f-s', 'start')
+    return svg(480, b)
+
+
+# ------------------------------------------------------------------ 3 venous options
+
+def _f98_f98_atrium(cx, top):
+    """SVC, right atrium, IVC stacked; returns drawing. Centre line cx; top y."""
+    b = _f98_f98_rect(cx - 15, top, 30, 74, 'b0', 9)                    # SVC
+    b += _f98_f98_rect(cx - 17, top + 150, 34, 78, 'b0', 9)             # IVC
+    b += f'<ellipse cx="{cx}" cy="{top + 112}" rx="50" ry="46" class="f-b1"/>'
+    # appendage, pointing to the patient's left (viewer's right)
+    b += _f98_f98_path(f'M{cx + 30} {top + 78} C{cx + 60} {top + 60} {cx + 76} {top + 76} {cx + 46} {top + 100} Z', 'f-b1')
+    return b
+
+
+def f98_venous_options():
+    """Two-stage versus bicaval (through the atrium and direct) with snares and hazards."""
+    b = T(12, 22, 'Venous cannulation: one two-stage cannula, or two caval cannulae with snares', 'f-h', 'start')
+    cxs = (120, 360, 600)
+    top = 60
+    heads = ['Two-stage (cavo-atrial)', 'Bicaval through the atrium', 'Bicaval, direct caval']
+    for cx, h in zip(cxs, heads):
+        b += T(cx, 46, h, 'f-h') + _f98_f98_atrium(cx, top)
+    # --- two-stage through the appendage
+    cx = cxs[0]
+    b += _f98_f98_tube(f'M{cx + 96} {top + 40} C{cx + 70} {top + 60} {cx + 40} {top + 84} {cx + 10} {top + 112} C{cx} {top + 130} {cx} {top + 150} {cx} {top + 206}', 7)
+    for yy in (top + 104, top + 116):
+        b += f'<circle cx="{cx + 14}" cy="{yy}" r="3.2" class="f-lumen"/>'
+    for yy in (top + 192, top + 204):
+        b += f'<circle cx="{cx}" cy="{yy}" r="3.2" class="f-lumen"/>'
+    b += T(cx - 60, top + 108, ['atrial', 'holes'], 'f-s', 'end') + line(cx - 56, top + 108, cx + 6, top + 110, 'f-dash')
+    b += T(cx - 26, top + 196, ['tip in IVC,', 'not a', 'hepatic vein'], 'f-s', 'end')
+    b += T(cx + 62, top + 34, 'appendage', 'f-s', 'start')
+    b += T(cx - 22, top + 30, 'SVC', 'f-s', 'end')
+    # --- bicaval through atrium
+    cx = cxs[1]
+    b += _f98_f98_tube(f'M{cx + 96} {top + 44} C{cx + 70} {top + 60} {cx + 30} {top + 80} {cx + 2} {top + 60} L{cx} {top + 14}', 6)
+    b += _f98_f98_tube(f'M{cx + 100} {top + 150} C{cx + 70} {top + 150} {cx + 30} {top + 150} {cx + 2} {top + 170} L{cx} {top + 212}', 6)
+    b += _f98_f98_rect(cx - 22, top + 36, 44, 7, 'warn', 3) + _f98_f98_rect(cx - 24, top + 176, 48, 7, 'warn', 3)
+    b += T(cx - 28, top + 44, 'snare', 'f-s', 'end') + T(cx - 30, top + 184, 'snare', 'f-s', 'end')
+    b += T(cx - 58, top + 116, ['RA empty', 'and open'], 'f-s', 'end')
+    # --- direct caval
+    cx = cxs[2]
+    b += _f98_f98_tube(f'M{cx + 92} {top + 6} C{cx + 60} {top + 10} {cx + 24} {top + 26} {cx + 2} {top + 34} L{cx} {top + 10}', 6)
+    b += _f98_f98_tube(f'M{cx + 96} {top + 190} C{cx + 60} {top + 190} {cx + 30} {top + 160} {cx + 2} {top + 164} L{cx} {top + 214}', 6)
+    b += _f98_f98_rect(cx - 22, top + 52, 44, 7, 'warn', 3) + _f98_f98_rect(cx - 24, top + 176, 48, 7, 'warn', 3)
+    b += T(cx - 28, top + 60, 'snare', 'f-s', 'end')
+    # hazards on the third panel
+    b += f'<circle cx="{cx - 14}" cy="{top + 76}" r="6" class="f-warn"/>' + T(cx - 60, top + 86, ['sinus', 'node'], 'f-s', 'end') + line(cx - 56, top + 82, cx - 20, top + 77, 'f-dash')
+    b += _f98_f98_path(f'M{cx - 30} {top - 6} C{cx - 36} {top + 30} {cx - 70} {top + 130} {cx - 60} {top + 226}', 'f-nerve')
+    b += T(cx - 70, top + 150, ['phrenic', 'nerve'], 'f-s', 'end')
+    b += _f98_f98_path(f'M{cx + 54} {top + 96} C{cx + 66} {top + 130} {cx + 52} {top + 160} {cx + 30} {top + 170}', 'f-cut')
+    b += T(cx + 70, top + 130, ['right', 'coronary'], 'f-s', 'start')
+    # --- when boxes
+    yb = top + 244
+    b += box(8, yb, 228, 108, ['WHEN: right heart stays closed:', 'CABG, aortic valve, root,', 'ascending aorta. One hole to make', 'and close. Lifting the heart can', 'kink it and cut the drainage.'], 'ok', 'f-s')
+    b += box(246, yb, 228, 108, ['WHEN: right atrium opened or', 'retracted: tricuspid, septal defects,', 'transseptal or groove mitral,', 'transplant; retrograde cerebral', 'perfusion (IVC line clamped).'], 'b1', 'f-s')
+    b += box(484, yb, 228, 108, ['WHEN: as bicaval, with the whole', 'atrium free of cannulae. Risks:', 'caval narrowing from a wide', 'purse-string, sinus node, phrenic', 'nerve, a torn thin IVC.'], 'b1', 'f-s')
+    b += box(8, yb + 118, 704, 60, ['Snares (tapes round each cava, tightened on the cannula) make bypass TOTAL: no blood or air passes the cannulae.',
+                                     'Without them an open right atrium entrains air (airlock). Keep central lines and pulmonary artery catheters',
+                                     'out of the SVC snare. A persistent left SVC still drains to the coronary sinus (see the circuit section).'], 'warn', 'f-s')
+    return svg(yb + 188, b)
+
+
+# ------------------------------------------------------------------ 4 axillary side graft steps
+
+def f98_axillary_graft():
+    """Right axillary artery cannulation through an 8 mm side graft: six steps."""
+    b = T(12, 22, 'Right axillary artery with an 8 mm side graft: six steps', 'f-h', 'start')
+    pw, ph = 228, 222
+    xs = (8, 246, 484)
+    ys = (34, 264)
+    titles = ['Incision', 'Through the pectorals', 'Control the artery', 'Sew on the graft', 'Cannulate the graft', 'Cerebral perfusion; end']
+    k = 0
+    for yy in ys:
+        for xx in xs:
+            b += _f98_f98_panel(xx, yy, pw, ph, k + 1, titles[k])
+            k += 1
+    # --- 1 incision
+    x, y = xs[0], ys[0]
+    b += _f98_f98_path(f'M{x + 22} {y + 62} C{x + 80} {y + 46} {x + 150} {y + 70} {x + 208} {y + 56}', 'f-l', 'stroke-width:7;opacity:.35;stroke-linecap:round')
+    b += T(x + 204, y + 46, 'clavicle', 'f-s', 'end')
+    b += line(x + 40, y + 82, x + 118, y + 90, 'f-cut')
+    b += _f98_f98_path(f'M{x + 60} {y + 74} C{x + 52} {y + 100} {x + 50} {y + 120} {x + 56} {y + 136}', 'f-dash')
+    b += T(x + 66, y + 128, 'deltopectoral groove', 'f-s', 'start')
+    b += T(x + 204, y + 80, 'sternum', 'f-s', 'end')
+    b += T(x + 12, y + 160, ['5 to 7 cm, 1 cm below the middle', 'and lateral clavicle. Both radial', 'lines in; central line in the neck,', 'not the right subclavian.'], 'f-s', 'start')
+    # --- 2 pectorals
+    x, y = xs[1], ys[0]
+    b += _f98_f98_rect(x + 20, y + 44, 188, 20, 'b1', 4) + T(x + 114, y + 59, 'pectoralis major: split along fibres', 'f-s')
+    b += _f98_f98_rect(x + 20, y + 68, 188, 16, 'track', 4) + T(x + 114, y + 80, 'clavipectoral fascia: open', 'f-s')
+    b += _f98_f98_rect(x + 20, y + 88, 188, 20, 'b1', 4) + T(x + 114, y + 103, 'pectoralis minor: retract or divide', 'f-s')
+    b += _f98_f98_ves(f'M{x + 30} {y + 124} L{x + 198} {y + 124}', 12, .55)
+    b += T(x + 114, y + 142, 'artery lies above the vein', 'f-s')
+    b += T(x + 12, y + 166, ['Find the pulse by palpation.', 'Sharp dissection only: the cords', 'of the brachial plexus lie behind', 'and around the artery.'], 'f-s', 'start')
+    # --- 3 control
+    x, y = xs[2], ys[0]
+    ay = y + 84
+    b += _f98_f98_path(f'M{x + 22} {ay - 18} C{x + 90} {ay - 26} {x + 150} {ay - 12} {x + 208} {ay - 20}', 'f-nerve')
+    b += _f98_f98_path(f'M{x + 22} {ay + 16} C{x + 90} {ay + 22} {x + 150} {ay + 12} {x + 208} {ay + 18}', 'f-nerve')
+    b += _f98_f98_ves(f'M{x + 24} {ay} L{x + 206} {ay}', 16, .5)
+    b += _f98_f98_vein(f'M{x + 24} {ay + 36} L{x + 206} {ay + 36}', 14)
+    for xx in (x + 56, x + 172):
+        b += f'<ellipse cx="{xx}" cy="{ay}" rx="5" ry="14" class="f-stent"/>'
+    b += line(x + 96, ay, x + 134, ay, 'f-cut')
+    b += T(x + 56, ay - 34, 'loop', 'f-s') + T(x + 172, ay - 34, 'loop', 'f-s') + T(x + 204, ay + 54, 'vein', 'f-s', 'end')
+    b += T(x + 12, y + 160, ['Vessel loops proximal and distal.', 'Full heparin. Clamp. Short', 'longitudinal arteriotomy. Gentle:', 'the artery is thin and tears.'], 'f-s', 'start')
+    # --- 4 graft
+    x, y = xs[0], ys[1]
+    ay = y + 116
+    b += _f98_f98_ves(f'M{x + 24} {ay} L{x + 206} {ay}', 16, .5)
+    b += _f98_f98_path(f'M{x + 100} {ay - 8} L{x + 86} {ay - 62} L{x + 122} {ay - 62} L{x + 132} {ay - 8}', 'f-stent')
+    for i in range(5):
+        b += line(x + 89 + i * 2.6, ay - 52 + i * 10, x + 121 + i * 2.6, ay - 52 + i * 10, 'f-grid')
+    b += T(x + 140, ay - 40, ['8 mm Dacron,', 'end to side'], 'f-s', 'start')
+    b += T(x + 12, y + 160, ['Running 5-0 polypropylene (6-0 in', 'one series). Release the clamps,', 'check the suture line, de-air', 'through the graft.'], 'f-s', 'start')
+    # --- 5 cannulate
+    x, y = xs[1], ys[1]
+    ay = y + 116
+    b += _f98_f98_ves(f'M{x + 24} {ay} L{x + 206} {ay}', 16, .5)
+    b += _f98_f98_path(f'M{x + 100} {ay - 8} L{x + 86} {ay - 62} L{x + 122} {ay - 62} L{x + 132} {ay - 8}', 'f-stent')
+    b += _f98_f98_tube(f'M{x + 104} {y + 36} L{x + 106} {ay - 30}', 8)
+    b += _f98_f98_rect(x + 82, ay - 52, 44, 6, 'warn', 3)
+    b += arrow(x + 96, ay, x + 40, ay) + arrow(x + 136, ay, x + 196, ay)
+    b += T(x + 40, ay + 26, 'to arch', 'f-s') + T(x + 186, ay + 26, 'to arm', 'f-s')
+    b += T(x + 132, ay - 46, 'tie', 'f-s', 'start')
+    b += T(x + 12, y + 160, ['Cannula tied into the graft (24 Fr', 'in one series), connector on first.', 'Flow goes both ways. If the right', 'radial reads high, snare distally.'], 'f-s', 'start')
+    # --- 6 ACP and end
+    x, y = xs[2], ys[1]
+    ay = y + 120
+    b += _f98_f98_ves(f'M{x + 30} {ay} L{x + 120} {ay} L{x + 150} {ay + 26}', 12, .5)     # subclavian into innominate
+    b += _f98_f98_ves(f'M{x + 120} {ay} L{x + 120} {ay - 70}', 10, .5)                    # right carotid
+    b += _f98_f98_clamp(x + 142, ay + 20, 7)
+    b += arrow(x + 40, ay, x + 104, ay) + arrow(x + 120, ay - 14, x + 120, ay - 66)
+    b += T(x + 136, ay - 50, 'right carotid', 'f-s', 'start') + T(x + 158, ay + 8, ['innominate', 'clamped'], 'f-s', 'start')
+    b += T(x + 30, ay - 14, 'from graft', 'f-s', 'start')
+    b += T(x + 12, y + 166, ['10 to 15 mL/kg/min to a right radial', 'pressure of 40 to 80 mmHg. At the', 'end clamp the graft at the artery,', 'divide it and oversew the stump.'], 'f-s', 'start')
+    return svg(496, b)
+
+
+# ------------------------------------------------------------------ 5 vents and cardioplegia cannulae
+
+def f98_vents():
+    """Positions of the aortic cannula, clamp, cardioplegia cannulae and vents on the heart."""
+    b = T(12, 22, 'Cardioplegia cannulae and vents: where each one sits', 'f-h', 'start')
+    # veins and right atrium
+    b += _f98_f98_rect(150, 70, 32, 130, 'b1', 10)                # SVC
+    b += _f98_f98_rect(150, 300, 34, 90, 'b1', 10)                # IVC
+    b += f'<ellipse cx="170" cy="250" rx="44" ry="60" class="f-b1"/>'
+    b += _f98_f98_path('M196 204 C222 180 244 190 232 214 C224 226 208 226 198 222 Z', 'f-b1')     # appendage
+    # right superior pulmonary vein stub behind the atrium
+    b += _f98_f98_vein('M70 236 L132 236', 18)
+    b += T(64, 262, ['right superior', 'pulmonary vein'], 'f-s', 'start')
+    # ventricles
+    b += _f98_f98_path('M206 226 C196 300 240 372 336 404 C388 412 424 380 428 334 C430 286 388 226 336 214 C290 206 236 210 206 226 Z', 'f-b0')
+    b += _f98_f98_path('M300 218 C320 280 350 340 392 392', 'f-dash')        # anterior interventricular groove
+    b += T(258, 316, 'RV', 'f-s') + T(384, 316, 'LV', 'f-s') + T(160, 256, 'RA', 'f-s')
+    # pulmonary artery (pale) then aorta
+    b += _f98_f98_path('M310 214 C314 170 340 150 396 150', 'f-l', 'stroke-width:26;opacity:.2;stroke-linecap:round')
+    b += T(402, 146, 'PA', 'f-s', 'start')
+    b += _f98_f98_ves('M262 214 L254 130 C250 78 330 60 372 96', 30, .45)
+    b += T(388, 96, 'arch', 'f-s', 'start')
+    # coronary sinus (posterior, dashed) and retrograde cannula
+    b += _f98_f98_path('M206 300 C250 322 320 300 372 268', 'f-stent')
+    b += T(300, 290, 'coronary sinus (behind)', 'f-s')
+    b += _f98_f98_tube('M96 314 C120 310 150 296 176 290 L206 300', 4)
+    # LV vent through the RSPV, left atrium and mitral valve
+    b += _f98_f98_tube('M60 222 L110 234', 4)
+    b += _f98_f98_path('M110 234 C200 240 300 236 340 262 C356 280 366 320 372 350', 'f-l', 'stroke-width:3;stroke-dasharray:7 4')
+    # aortic cannula, clamp, root cannula
+    b += _f98_f98_tube('M300 30 L306 72', 7)
+    b += _f98_f98_clamp(252, 118, 10)
+    b += _f98_f98_tube('M214 150 L254 176', 4)
+    # two-stage venous cannula
+    b += _f98_f98_tube('M270 190 C250 196 232 200 214 210', 6)
+    b += _f98_f98_path('M214 210 C190 230 170 260 168 370', 'f-l', 'stroke-width:3;stroke-dasharray:7 4')
+    # PA vent
+    b += _f98_f98_tube('M372 196 L352 158', 4)
+    # badges
+    b += _f98_f98_num(300, 26, 1, 'ok') + _f98_f98_num(226, 118, 'X', 'warn') + _f98_f98_num(204, 146, 2, 'b1') + _f98_f98_num(282, 188, 3, 'ok')
+    b += _f98_f98_num(84, 316, 4, 'b1') + _f98_f98_num(48, 220, 5, 'b1') + _f98_f98_num(380, 204, 6, 'b0')
+    # legend
+    x = 448
+    rows = [(1, 'ok', 'Aortic cannula', ['distal ascending aorta, above', 'the clamp']),
+            ('X', 'warn', 'Cross-clamp', ['between 1 and 2']),
+            (2, 'b1', 'Root cannula', ['antegrade cardioplegia; its side', 'arm is the root vent. One', 'mattress suture; below the clamp']),
+            (3, 'ok', 'Venous cannula', ['appendage, tip in the IVC']),
+            (4, 'b1', 'Retrograde cannula', ['purse-string low on the atrial', 'wall; aimed at the IVC, then up', 'and left into the sinus; balloon']),
+            (5, 'b1', 'LV vent', ['purse-string on the right superior', 'pulmonary vein; across left', 'atrium and mitral valve']),
+            (6, 'b0', 'PA vent', ['main pulmonary artery; indirect;', 'cannot cope with aortic', 'regurgitation'])]
+    y = 40
+    for n, c, h, s in rows:
+        b += _f98_f98_num(x + 12, y + 12, n, c) + T(x + 30, y + 16, h, 'f-h', 'start') + T(x + 30, y + 32, s, 'f-s', 'start')
+        y += 26 + 16 * len(s) + 6
+    b += box(8, 432, 704, 60, ['Dashed lines run inside or behind the heart. Retrograde pressure check: about right ventricular pressure = in the sinus;',
+                                'left ventricular-like = wedged too deep; central venous pressure = back in the atrium. Put the LV vent in with',
+                                'the heart full (or after the clamp) so it does not suck air; take it out under fluid with the lungs inflated.'], 'b0', 'f-s')
+    return svg(500, b)
+
+
+# ------------------------------------------------------------------ 6 decision chart
+
+def f98_decision():
+    """Choosing the cannulation plan in five settings."""
+    b = T(12, 22, 'Choosing where to cannulate: five settings', 'f-h', 'start')
+    cols = [('Routine', 'ok',
+             ['Inflow: distal ascending', 'aorta', '', 'Drainage: two-stage right', 'atrial; bicaval with snares', 'if the right atrium is opened'],
+             ['Palpate or scan the aorta;', 'systolic under 100 mmHg;', 'agree cannula sizes with', 'the perfusionist (I C)']),
+            ('Calcified or', 'b1',
+             ['Inflow: right axillary side', 'graft; or innominate; femoral', 'only if CT shows a clean', 'descending aorta and iliacs', '', 'Then avoid the clamp'],
+             ['Off-pump no-touch grafts;', 'fibrillatory or circulatory', 'arrest; replace the aorta', 'under arrest; TAVI for', 'aortic stenosis']),
+            ('Acute type A', 'warn',
+             ['Stable: right axillary (IIa B)', 'or imaging-guided direct', 'true-lumen aortic (IIa B)', '', 'Unstable, tamponade:', 'femoral, fastest (IIb B)'],
+             ['Both radials, NIRS and TOE', 'as bypass starts. New', 'malperfusion: add or', 'change the site. Bail-outs:', 'carotid, apical, Samurai']),
+            ('Redo', 'b1',
+             ['CT first. Structure stuck to', 'the sternum: expose or', 'cannulate axillary or femoral', 'artery and femoral vein', 'before the saw; bypass first', 'if high risk'],
+             ['Low risk: standard entry,', 'vessels marked. Severe', 'aortic regurgitation: the', 'ventricle distends if it', 'fibrillates on bypass']),
+            ('Minimal access', 'b1',
+             ['CT of aorta and iliofemoral', 'vessels. Clean: femoral', 'artery (open or', 'percutaneous) and femoral', 'vein to the SVC on TOE,', 'with vacuum'],
+             ['Atheroma or small vessels:', 'axillary or central aortic', 'inflow. Add a jugular', 'cannula if drainage is', 'poor'])]
+    sub = ['operation', 'porcelain aorta', 'dissection', 'sternotomy', 'surgery']
+    w = 134
+    for i, (h, cls, plan, alt) in enumerate(cols):
+        x = 8 + i * (w + 8.5)
+        b += _f98_f98_rect(x, 34, w, 44, cls, 9) + T(x + w / 2, 53, h, 'f-h') + T(x + w / 2, 69, sub[i], 'f-h')
+        b += arrow(x + w / 2, 78, x + w / 2, 94)
+        b += _f98_f98_rect(x, 96, w, 128, 'b0', 9)
+        b += T(x + 6, 114, 'First plan', 'f-n', 'start')
+        for j, t in enumerate(plan):
+            b += T(x + 6, 131 + j * 15, t, 'f-s', 'start').replace('f-t f-s"', 'f-t f-s" style="font-size:10.4px"')
+        b += arrow(x + w / 2, 224, x + w / 2, 240)
+        b += _f98_f98_rect(x, 242, w, 112, 'b0', 9)
+        b += T(x + 6, 260, 'Checks, alternatives' if i else 'Checks', 'f-n', 'start')
+        for j, t in enumerate(alt):
+            b += T(x + 6, 277 + j * 15, t, 'f-s', 'start').replace('f-t f-s"', 'f-t f-s" style="font-size:10.4px"')
+    b += box(8, 366, 704, 60, ['Rule that runs through all five: prefer antegrade flow; keep retrograde femoral flow for speed (arrest, bleeding, shock),',
+                                'for minimal access with clean vessels, and for re-entry. With atheroma or a dissection flap downstream, retrograde',
+                                'flow risks embolic stroke and false-lumen malperfusion.'], 'warn', 'f-s')
+    return svg(436, b)
+
+
+# ------------------------------------------------------------------ 7 complications by site
+
+def f98_complications():
+    """Complications by cannulation site, with the numbers the sources give."""
+    b = T(12, 22, 'What goes wrong at each site, and how to avoid it', 'f-h', 'start')
+    cx = (8, 138, 398)
+    cw = (124, 254, 314)
+    b += _f98_f98_rect(cx[0], 32, cw[0], 26, 'b1', 6) + T(cx[0] + cw[0] / 2, 50, 'Site', 'f-h')
+    b += _f98_f98_rect(cx[1], 32, cw[1], 26, 'b1', 6) + T(cx[1] + cw[1] / 2, 50, 'Complications', 'f-h')
+    b += _f98_f98_rect(cx[2], 32, cw[2], 26, 'b1', 6) + T(cx[2] + cw[2] / 2, 50, 'Numbers given, and prevention', 'f-h')
+    rows = [('Ascending aorta', 'ok',
+             ['Dissection; atheroembolism; back-wall injury;', 'cannula in the wall or an arch vessel; jet'],
+             ['Dissection about 0.1% of aortic cannulations.', 'Scan, low pressure, test the line, dispersion tip']),
+            ('Axillary', 'b1',
+             ['Artery tear or dissection; brachial plexus injury;', 'arm ischaemia or hyperperfusion; seroma'],
+             ['Plexus 1.8%, artery 1.8%, dissection 0.8% (399 pts).', 'Side graft 1% v direct 8% (matched pairs)']),
+            ('Innominate, carotid', 'b1',
+             ['Embolism from a diseased artery; clamp cuts', 'right brain and arm flow; dissection in the vessel'],
+             ['Stroke 1.4% in 70 innominate grafts. CT the', 'artery; watch the right radial while clamped']),
+            ('Femoral artery', 'warn',
+             ['Retrograde dissection; embolic stroke; false-lumen', 'malperfusion; leg ischaemia; groin infection, lymph'],
+             ['Stroke 5% v 1% retrograde v antegrade (1280 pts).', 'CT, wire seen on TOE, distal perfusion, not too big']),
+            ('Direct true lumen, apex', 'b0',
+             ['False-lumen entry; rupture; clot into true lumen;', 'apical bleeding; aortic regurgitation (apical)'],
+             ['Not for aortic stenosis (apical). TOE or epiaortic', 'guidance; brief low-pressure period (Samurai)']),
+            ('Right atrium', 'ok',
+             ['Atrial tear; arrhythmia; poor drainage; airlock;', 'tip in a hepatic vein; right coronary injury'],
+             ['Small bites in a thin wall; depth marker;', 'do not force; check with the perfusionist']),
+            ('Cavae (bicaval)', 'b1',
+             ['Caval stenosis; sinus node; phrenic nerve;', 'torn IVC; snare catching a central line'],
+             ['Narrow purse-string; sharp dissection round', 'the SVC, no diathermy; patch a narrowed cava']),
+            ('Femoral vein', 'warn',
+             ['Iliac vein or IVC perforation; incomplete', 'drainage; air with too much vacuum'],
+             ['Always over a wire, seen in the SVC on TOE;', 'vacuum to about -60 mmHg; add a jugular line']),
+            ('Coronary sinus', 'b1',
+             ['Sinus perforation or rupture; cannula slips back;', 'poor right ventricular protection'],
+             ['Pressure 30 to 50 mmHg at 200 to 400 mL/min;', 'repair a tear with a pericardial patch']),
+            ('Vents', 'b0',
+             ['Air sucked into the left heart; LV perforation;', 'bleeding from the vein; vent in the wrong place'],
+             ['Insert with the heart full; gentle suction;', 'remove under fluid, lungs inflated, TOE clear'])]
+    y = 64
+    for site, cls, comp, num in rows:
+        b += _f98_f98_rect(cx[0], y, cw[0], 44, cls, 6) + T(cx[0] + cw[0] / 2, y + 26, site, 'f-n').replace('f-t f-n"', 'f-t f-n" style="font-size:11.6px"')
+        b += _f98_f98_rect(cx[1], y, cw[1], 44, 'b0', 6) + T(cx[1] + 8, y + 18, comp, 'f-s', 'start').replace('f-t f-s"', 'f-t f-s" style="font-size:10.8px"')
+        b += _f98_f98_rect(cx[2], y, cw[2], 44, 'b0', 6) + T(cx[2] + 8, y + 18, num, 'f-s', 'start').replace('f-t f-s"', 'f-t f-s" style="font-size:10.8px"')
+        y += 49
+    return svg(y + 4, b)
+
+
+# ------------------------------------------------------------------ 8 type A dissection sites
+
+def f98_typea_sites():
+    """Straightened dissected aorta with the cannulation options and the direction of flow from each."""
+    b = T(12, 22, 'Acute type A dissection: where the inflow can go, and which way the blood then runs', 'f-h', 'start')
+    y0 = 150            # top of true lumen
+    xl, xr = 120, 640
+    # true lumen (upper channel) and false lumen (lower channel)
+    b += _f98_f98_rect(xl, y0, xr - xl, 34, 'b0', 4)
+    b += _f98_f98_rect(xl + 70, y0 + 34, xr - xl - 70, 26, 'warn', 4)
+    b += T(xl + 300, y0 + 22, 'TRUE LUMEN', 'f-n') + T(xl + 300, y0 + 52, 'false lumen', 'f-s')
+    # entry tear
+    b += line(xl + 96, y0 + 28, xl + 122, y0 + 40, 'f-cut') + T(xl + 110, y0 + 78, 'entry tear', 'f-s')
+    # LV on the left
+    b += _f98_f98_path(f'M{xl} {y0 - 6} C{xl - 70} {y0 - 30} {xl - 96} {y0 + 60} {xl - 40} {y0 + 84} C{xl - 10} {y0 + 80} {xl} {y0 + 60} {xl} {y0 + 40} Z', 'f-b1')
+    b += T(xl - 46, y0 + 30, 'LV', 'f-n')
+    b += line(xl, y0 + 2, xl, y0 + 32, 'f-l') + T(xl + 4, y0 - 8, 'aortic valve', 'f-s', 'start')
+    # arch branches from the true lumen
+    for xx, lab in ((330, 'innominate'), (392, 'L carotid'), (450, 'L subclavian')):
+        b += _f98_f98_ves(f'M{xx} {y0} L{xx} {y0 - 56}', 12, .5)
+    b += _f98_f98_ves(f'M330 {y0 - 56} L250 {y0 - 78}', 10, .5)      # right subclavian / axillary
+    b += _f98_f98_ves(f'M330 {y0 - 56} L342 {y0 - 100}', 8, .5)      # right carotid
+    b += T(392, y0 - 64, 'L carotid', 'f-s') + T(470, y0 - 64, 'L subclavian', 'f-s', 'start')
+    b += T(352, y0 - 100, 'R carotid', 'f-s', 'start')
+    # region labels
+    b += T(xl + 60, y0 + 104, 'ascending', 'f-s') + T(392, y0 + 104, 'arch', 'f-s') + T(560, y0 + 104, 'descending, to the iliacs', 'f-s')
+    # 1 transapical
+    b += _f98_f98_tube(f'M{xl - 90} {y0 + 96} L{xl - 50} {y0 + 56} L{xl + 26} {y0 + 16}', 5)
+    b += _f98_f98_num(xl - 96, y0 + 102, 5, 'b0')
+    # 2 direct true lumen, Seldinger
+    b += _f98_f98_tube(f'M{xl + 180} {y0 - 60} L{xl + 190} {y0 + 12}', 5) + arrow(xl + 200, y0 + 16, xl + 250, y0 + 16)
+    b += _f98_f98_num(xl + 178, y0 - 70, 2, 'b1')
+    # 3 axillary graft
+    b += _f98_f98_path(f'M262 {y0 - 80} L250 {y0 - 110} L270 {y0 - 114} L276 {y0 - 78}', 'f-stent')
+    b += arrow(270, y0 - 72, 318, y0 - 60)
+    b += _f98_f98_num(246, y0 - 118, 1, 'ok')
+    b += T(226, y0 - 74, 'R axillary', 'f-s', 'end')
+    # 4 carotid
+    b += _f98_f98_num(344, y0 - 116, 4, 'b0')
+    # 5 femoral
+    b += _f98_f98_tube(f'M{xr + 50} {y0 + 16} L{xr - 6} {y0 + 16}', 5)
+    b += arrow(xr - 14, y0 + 16, xr - 70, y0 + 16) + arrow(xr - 14, y0 + 48, xr - 70, y0 + 48, True)
+    b += _f98_f98_num(xr + 60, y0 + 16, 3, 'warn')
+    b += T(xr + 10, y0 + 50, ['or into the', 'false lumen'], 'f-s', 'start')
+    # legend boxes
+    yb = y0 + 122
+    w = 228
+    items = [(1, 'ok', 'Right axillary, side graft', ['Antegrade; gives cerebral perfusion by', 'clamping the innominate. IIa B (EACTS/', 'STS 2024). Slower; not if the artery is', 'dissected or the right subclavian aberrant']),
+             (2, 'b1', 'Direct true-lumen aortic', ['Needle, wire, dilators and a long cannula,', 'tip confirmed in the true lumen on TOE or', 'epiaortic scan. IIa B. No extra incision;', 'risk of false-lumen entry or rupture']),
+             (3, 'warn', 'Femoral', ['Fastest in shock or tamponade. IIb B.', 'Retrograde: stroke, false-lumen', 'pressurisation. Side with the better true', 'lumen on CT; recannulate the graft later']),
+             (4, 'b0', 'Carotid (or innominate)', ['8 mm side graft; fast; chosen for cerebral', 'malperfusion. Not if that vessel is', 'dissected or diseased']),
+             (5, 'b0', 'Transapical', ['1 cm apical stab, long cannula across the', 'aortic valve on TOE to the sinotubular', 'junction. Not in aortic stenosis']),
+             ('S', 'b0', 'Samurai (open true lumen)', ['Drain to about 30 mmHg, open or transect', 'the aorta, cannula into the true lumen', 'under vision, snare. Under 2 minutes'])]
+    for i, (n, cls, h, s) in enumerate(items):
+        x = 8 + (i % 3) * (w + 10)
+        y = yb + (i // 3) * 116
+        b += _f98_f98_rect(x, y, w, 108, cls if cls != 'b0' else 'b0', 8)
+        b += _f98_f98_num(x + 16, y + 17, n, 'b1' if cls == 'b0' else cls, 10) + T(x + 32, y + 22, h, 'f-h', 'start')
+        for j, t in enumerate(s):
+            b += T(x + 8, y + 44 + j * 15, t, 'f-s', 'start').replace('f-t f-s"', 'f-t f-s" style="font-size:11px"')
+    b += T(12, yb + 246, 'Straightened schematic, not anatomical: the flap usually spirals and either lumen can supply a branch.', 'f-s', 'start')
+    return svg(yb + 256, b)
+
+
+# ------------------------------------------------------------------ 9 the comparative numbers
+
+def f98_evidence():
+    """Bars of the comparative figures confirmed in the sources read."""
+    items = [('Axillary: side graft, complications', 1, 'ok'),
+             ('Axillary: direct, complications', 8, 'warn'),
+             ('Type A death: central aortic', 11.8, 'ok'),
+             ('Type A death: femoral', 21.5, 'warn'),
+             ('Type A death: central aortic', 11.3, 'b1'),
+             ('Type A death: axillary', 10.7, 'b1'),
+             ('Redo entry injury: peripheral first', 1.8, 'ok'),
+             ('Redo entry injury: central', 8.3, 'warn'),
+             ('Mini-mitral stroke: antegrade', 1, 'ok'),
+             ('Mini-mitral stroke: retrograde femoral', 5, 'warn')]
+    h, b = bars(items, '%', 25, 'Graft beats direct; antegrade beats femoral in type A; peripheral first in a redo', 270)
+    b += T(12, h + 8, 'Pairs, top to bottom: Sabik (140 matched pairs, as cited by Osaka 2018); Ma 2024 meta-analysis, central v femoral', 'f-s', 'start')
+    b += T(12, h + 24, '(OR 0.66) and central v axillary (not significant); Ata 2020 (258 redo operations, p 0.038); Murzi 2013 (1280', 'f-s', 'start')
+    b += T(12, h + 40, 'minithoracotomy mitral operations, already in these notes). All observational; no randomised trial of site.', 'f-s', 'start')
+    return svg(h + 52, b)
+
+
+# ---- figs_F99.py
+
+import math
+
+
+def _f99_f99_p(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _f99_f99_c(x, y, r, cls='f-b1', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" class="{cls}"{st}/>'
+
+
+def _f99_f99_e(x, y, rx, ry, cls='f-b1', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" class="{cls}"{st}/>'
+
+
+def _f99_f99_r(x, y, w, h, cls='b1', rx=6, style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" class="f-{cls}"{st}/>'
+
+
+def _f99_f99_x(x, y, s=6):
+    """Compression point or clamp: a bold cross."""
+    return (f'<line x1="{x - s}" y1="{y - s}" x2="{x + s}" y2="{y + s}" class="f-cut" style="stroke-width:3"/>'
+            f'<line x1="{x - s}" y1="{y + s}" x2="{x + s}" y2="{y - s}" class="f-cut" style="stroke-width:3"/>')
+
+
+# ------------------------------------------------------------------ 1 forearm cross-section
+
+def f99_forearm_section():
+    """Mid-forearm cross-section: radial artery between brachioradialis and FCR, the two nerves at risk (Blitz 2013; Tatoulis 2020)."""
+    b = T(12, 22, 'Radial harvest at mid-forearm: the artery lies between two muscles, with a nerve on each side of the plane', 'f-h', 'start')
+    b += T(12, 42, 'Cross-section, arrangement schematic. Top: front (volar) of the forearm. Left: radial (thumb) side.', 'f-s', 'start')
+    # skin and fat
+    b += _f99_f99_e(210, 230, 180, 128, 'f-b0')
+    # deep compartment
+    b += _f99_f99_e(210, 240, 150, 96, 'f-track', 'opacity:.6')
+    b += T(210, 292, 'Deeper forearm muscles', 'f-s')
+    # muscles
+    b += _f99_f99_e(138, 190, 56, 26, 'f-b1')
+    b += T(138, 187, 'Brachio-', 'f-s') + T(138, 201, 'radialis', 'f-s')
+    b += _f99_f99_e(262, 182, 44, 22, 'f-b1')
+    b += T(262, 186, 'FCR', 'f-s')
+    # deep fascia over the muscles
+    b += _f99_f99_p('M72 196 C100 150 160 146 200 158 C240 146 300 144 330 186', 'f-dash')
+    # artery and venae comitantes
+    b += _f99_f99_c(202, 200, 9, 'f-warn')
+    b += _f99_f99_c(189, 205, 4.5, 'f-b0') + _f99_f99_c(215, 205, 4.5, 'f-b0')
+    # superficial radial nerve, under brachioradialis lateral to the artery
+    b += _f99_f99_c(170, 214, 5, 'f-nerve')
+    # lateral antebrachial cutaneous nerve and cephalic vein in the superficial fat
+    b += _f99_f99_c(112, 146, 5, 'f-nerve')
+    b += _f99_f99_c(92, 160, 7, 'f-b0')
+    # incision
+    b += _f99_f99_p('M214 100 L206 156', 'f-cut', 'stroke-width:3')
+    b += T(214, 92, 'Incision', 'f-n')
+    # leaders (labels left and below)
+    b += arrow(40, 96, 104, 140) + T(12, 78, ['Lateral antebrachial', 'cutaneous n.'], 'f-s', 'start')
+    b += arrow(30, 200, 82, 164) + T(12, 216, ['Cephalic', 'vein'], 'f-s', 'start')
+    b += arrow(330, 112, 290, 150) + T(322, 90, ['Deep fascia: opened', 'between the two muscles'], 'f-s', 'start')
+    b += arrow(118, 372, 166, 222) + T(60, 388, ['Superficial radial n.', '(under brachioradialis)'], 'f-s', 'start')
+    b += arrow(262, 372, 206, 212) + T(214, 388, ['Radial artery with its two', 'venae comitantes (the pedicle)'], 'f-s', 'start')
+    # right-hand column
+    x = 420
+    b += box(x, 56, 290, 92, ['Lateral antebrachial cutaneous nerve', 'In the superficial fascia over the muscle,', 'often beside the cephalic vein. Cut medial', 'to the artery line and it falls away laterally'], 'warn', 'f-s')
+    b += box(x, 156, 290, 76, ['Superficial radial nerve', 'Lateral to the artery, under brachioradialis.', 'Retract only enough to see the artery'], 'warn', 'f-s')
+    b += box(x, 240, 290, 92, ['If they are bruised', 'Sensory change in up to 30% early, usually', 'gone by 12 months (Tatoulis 2020). Beyond', '6 months: 1.22% of 3,977 (Meharwal 2001)'], 'b0', 'f-s')
+    b += box(x, 340, 290, 76, ['At the end', 'Leave the deep fascia open (Blitz); Tatoulis', 'adds a fasciotomy and a 24-hour drain'], 'ok', 'f-s')
+    return svg(428, b)
+
+
+# ------------------------------------------------------------------ 2 modified Allen test
+
+def _f99_f99_hand(ox, oy, state):
+    """Schematic palm, fingers up, thumb (radial side) on the left. state: fist, pale, flush."""
+    cls = {'fist': 'f-b1', 'pale': 'f-b0', 'flush': 'f-warn'}[state]
+    b = ''
+    # wrist and forearm
+    b += _f99_f99_r(ox + 14, oy + 118, 62, 62, 'b1', 8)
+    # arteries in the wrist: radial on the thumb side, ulnar on the other
+    b += _f99_f99_p(f'M{ox + 28} {oy + 178} L{ox + 28} {oy + 122}', 'f-vessel', 'stroke-width:6')
+    b += _f99_f99_p(f'M{ox + 62} {oy + 178} L{ox + 62} {oy + 122}', 'f-vessel', 'stroke-width:6')
+    if state == 'fist':
+        b += f'<rect x="{ox}" y="{oy + 44}" width="90" height="78" rx="22" class="{cls}"/>'
+        for i in range(4):
+            b += f'<rect x="{ox + 6 + i * 20}" y="{oy + 50}" width="18" height="30" rx="8" class="f-b0"/>'
+        b += f'<rect x="{ox - 8}" y="{oy + 78}" width="44" height="20" rx="10" class="f-b0"/>'
+    else:
+        b += f'<rect x="{ox}" y="{oy + 52}" width="90" height="70" rx="16" class="{cls}"/>'
+        for i, h in enumerate((44, 52, 48, 36)):
+            b += f'<rect x="{ox + 4 + i * 22}" y="{oy + 56 - h}" width="17" height="{h + 8}" rx="8" class="{cls}"/>'
+        b += f'<rect x="{ox - 30}" y="{oy + 60}" width="44" height="19" rx="9" class="{cls}" transform="rotate(38 {ox - 8} {oy + 70})"/>'
+    return b
+
+
+def f99_allen_steps():
+    """Modified Allen test in three steps and the cut-offs used in published series."""
+    b = T(12, 22, 'Modified Allen test: three steps, and no agreed cut-off (5 to 12 seconds in published series)', 'f-h', 'start')
+    b += T(12, 42, 'Schematic palm; the thumb marks the radial side. Crosses: the examiner\'s thumbs compressing an artery.', 'f-s', 'start')
+    cols = [(70, 'fist', '1  Compress both, pump the fist',
+             ['Press on the radial and ulnar', 'arteries at the wrist. The patient', 'clenches and opens the fist', '(5 times, Tatoulis)']),
+            (310, 'pale', '2  Open the hand: it is pale',
+             ['Fingers relaxed, not', 'hyperextended (that gives a', 'false positive). No blanching at', 'all: suspect an anomalous branch']),
+            (550, 'flush', '3  Release the ulnar, and time it',
+             ['Keep the radial compressed.', 'Time the flush of the thenar', 'eminence, thumb and adjacent', 'fingers'])]
+    for ox, st, head, txt in cols:
+        b += _f99_f99_hand(ox, 56, st)
+        rx, ux = ox + 28, ox + 62
+        b += _f99_f99_x(rx, 206)
+        if st != 'flush':
+            b += _f99_f99_x(ux, 206)
+        else:
+            b += arrow(ux + 26, 226, ux + 26, 170)
+            b += T(ux + 34, 204, 'ulnar', 'f-s', 'start')
+        b += T(ox + 45, 262, head, 'f-n')
+        b += T(ox + 45, 281, txt, 'f-s')
+    b += T(42, 212, 'radial', 'f-s', 'start')
+    # cut-off ladder
+    y0 = 392
+    x0, x1 = 60, 660
+
+    def sx(t):
+        return x0 + (x1 - x0) * t / 13
+
+    b += T(12, 362, 'Refill time counted as adequate, by source', 'f-h', 'start')
+    b += line(x0, y0, x1, y0)
+    for t in range(0, 14):
+        b += line(sx(t), y0 - 4, sx(t), y0 + 4) + T(sx(t), y0 + 20, f'{t}', 'f-s')
+    b += T(x1 + 8, y0 + 20, 's', 'f-s', 'start')
+    marks = [(5, 'ok', ['5 s: Blitz 2013;', 'Abu-Omar; best', 'accuracy (Jarvis)']),
+             (6, 'b1', ['6 s: Jarvis,', 'Sajja']),
+             (9, 'b1', ['9 s: Barbeau', '2004']),
+             (10, 'warn', ['10 s: Tatoulis', '(over 20,000', 'harvests)']),
+             (12, 'b0', ['12 s: Johnson', '1998'])]
+    for t, cls, lab in marks:
+        b += _f99_f99_c(sx(t), y0, 7, f'f-{cls}')
+    b += T(sx(5) - 6, y0 + 42, marks[0][2], 'f-s', 'end')
+    b += T(sx(6) + 2, y0 + 42, marks[1][2], 'f-s', 'start')
+    b += T(sx(9) - 6, y0 + 42, marks[2][2], 'f-s', 'end')
+    b += T(sx(10) + 2, y0 + 42, marks[3][2], 'f-s', 'start')
+    b += T(sx(12) + 12, y0 + 42, marks[4][2], 'f-s', 'start')
+    b += box(10, 492, 700, 44, ['Jarvis 2000 against Doppler (93 hands): 5 s gave 75.8% sensitivity and 81.7% specificity; 6 s gave 54.5% and 91.7%;',
+                               '3 s gave 100% and 27%. A slow test is a reason for a second test (oximetry, duplex), not an automatic refusal'], 'b0', 'f-s')
+    return svg(546, b)
+
+
+# ------------------------------------------------------------------ 3 Barbeau types
+
+def _f99_f99_wave(x, y, n, amp, step=14):
+    """n pulse-wave cycles starting at x, baseline y."""
+    d = f'M{x:.1f} {y:.1f}'
+    for i in range(n):
+        a = x + i * step
+        if amp < 0.6:
+            d += f' L{a + step:.1f} {y:.1f}'
+        else:
+            d += f' L{a + 3:.1f} {y - amp:.1f} L{a + 6:.1f} {y - amp * .35:.1f} L{a + 8:.1f} {y - amp * .5:.1f} L{a + step:.1f} {y:.1f}'
+    return d
+
+
+def f99_barbeau():
+    """Barbeau plethysmography types A to D during 2 minutes of radial compression (Barbeau 2004)."""
+    b = T(12, 22, 'Oximetry (Barbeau) test: the thumb trace during 2 minutes of radial compression', 'f-h', 'start')
+    b += T(12, 42, 'Probe on the thumb of the side tested. Traces are schematic.', 'f-s', 'start')
+    x0 = 150
+    b += T(x0 + 42, 66, 'before', 'f-s') + T(x0 + 150, 66, 'radial compressed', 'f-s') + T(x0 + 300, 66, 'at 2 minutes', 'f-s')
+    rows = [('A', 'No damping', [18] * 9 + [18] * 8, 'ok', ['Uninterrupted filling']),
+            ('B', 'Damped, then recovers', [7] * 5 + [10, 13, 16, 18] + [18] * 8, 'ok', ['Uninterrupted filling']),
+            ('C', 'Lost, then partly returns', [0] * 6 + [2, 4, 6] + [7] * 8, 'b1', ['Collaterals recruited;', 'low-amplitude trace']),
+            ('D', 'Lost, no recovery', [0] * 17, 'warn', ['No pulsatile collateral', 'flow: do not use this wrist'])]
+    for i, (lab, name, amps, cls, verdict) in enumerate(rows):
+        y = 112 + i * 62
+        b += box(10, y - 30, 36, 40, lab, cls, 'f-h')
+        b += T(54, y - 6, name, 'f-s', 'start') if len(name) < 14 else T(54, y - 14, name.split(', ') if ', ' in name else [name], 'f-s', 'start')
+        d = _f99_f99_wave(x0, y, 6, 18)
+        b += _f99_f99_p(d, 'f-l')
+        xx = x0 + 6 * 14
+        for a in amps:
+            b += _f99_f99_p(_f99_f99_wave(xx, y, 1, a), 'f-l')
+            xx += 14
+        b += line(x0 + 84, y - 34, x0 + 84, y + 8, 'f-cut')
+        b += box(492, y - 32, 218, 44, verdict, cls, 'f-s')
+    b += _f99_f99_x(x0 + 84, 72, 5)
+    y = 350
+    b += box(10, y, 344, 62, ['Barbeau 2004, 1,010 patients before catheterisation', 'Allen test (9 s or less) excluded 6.3%;', 'trace types A to C excluded only 1.5%'], 'b0', 'f-s')
+    b += box(366, y, 344, 62, ['For harvest', 'STS 2016: many surgeons add a second test', '(oximetry, Doppler or digital pressure on occlusion)'], 'b0', 'f-s')
+    return svg(422, b)
+
+
+# ------------------------------------------------------------------ 4 radial harvest strip
+
+def _f99_f99_panel(x, y, n, head, lines, w=226, h=206):
+    b = _f99_f99_r(x, y, w, h, 'b0', 9)
+    b += _f99_f99_c(x + 20, y + 20, 12, 'f-b1') + T(x + 20, y + 25, str(n), 'f-n')
+    b += T(x + 40, y + 25, head, 'f-n', 'start')
+    b += T(x + 12, y + 124, lines, 'f-s', 'start')
+    return b
+
+
+def f99_radial_strip():
+    """Open radial artery harvest in six drawn steps (Blitz 2013; Tatoulis 2020; ESC/EACTS 2024 consensus)."""
+    b = T(12, 22, 'Open radial artery harvest in six steps', 'f-h', 'start')
+    P = [(10, 34), (247, 34), (484, 34), (10, 248), (247, 248), (484, 248)]
+    # 1 incision
+    x, y = P[0]
+    b += _f99_f99_panel(x, y, 1, 'Position and incision', ['Arm board, no more than 90°.', 'Line: medial edge of brachioradialis,', '1 cm below the elbow crease to 1 cm', 'above the wrist crease. Tatoulis starts', 'with 3 cm distally to check the artery'])
+    b += _f99_f99_p(f'M{x + 16} {y + 52} C{x + 80} {y + 40} {x + 160} {y + 52} {x + 210} {y + 60} L{x + 210} {y + 92} C{x + 160} {y + 98} {x + 80} {y + 104} {x + 16} {y + 100} Z', 'f-b1')
+    b += _f99_f99_p(f'M{x + 34} {y + 68} C{x + 90} {y + 60} {x + 150} {y + 66} {x + 196} {y + 72}', 'f-cut', 'stroke-dasharray:8 5')
+    b += T(x + 22, y + 48, 'elbow', 'f-s', 'start') + T(x + 206, y + 54, 'wrist', 'f-s', 'end')
+    # 2 fascia
+    x, y = P[1]
+    b += _f99_f99_panel(x, y, 2, 'Open the deep fascia', ['Enter where the artery leaves the cover', 'of brachioradialis in mid-forearm.', 'Diathermy proximally; scissors distally,', 'where the artery is just under the', 'fascia. Retract the muscles gently'])
+    b += _f99_f99_p(f'M{x + 16} {y + 46} C{x + 80} {y + 40} {x + 150} {y + 52} {x + 210} {y + 60} L{x + 210} {y + 66} C{x + 150} {y + 62} {x + 80} {y + 64} {x + 16} {y + 66} Z', 'f-b1')
+    b += _f99_f99_p(f'M{x + 16} {y + 86} C{x + 80} {y + 84} {x + 150} {y + 84} {x + 210} {y + 82} L{x + 210} {y + 96} C{x + 150} {y + 100} {x + 80} {y + 104} {x + 16} {y + 104} Z', 'f-b1')
+    b += _f99_f99_p(f'M{x + 22} {y + 76} C{x + 90} {y + 73} {x + 150} {y + 73} {x + 206} {y + 74}', 'f-vessel', 'stroke-width:7')
+    b += T(x + 204, y + 50, 'brachioradialis', 'f-s', 'end') + T(x + 204, y + 112, 'FCR', 'f-s', 'end')
+    # 3 pedicle
+    x, y = P[2]
+    b += _f99_f99_panel(x, y, 3, 'Raise the pedicle', ['Take the artery with its two veins.', 'Never grasp the artery: hold a vein.', 'Clip each branch on the artery side,', 'divide well away (scissors, 20 W', 'diathermy or harmonic scalpel)'])
+    b += _f99_f99_p(f'M{x + 18} {y + 70} L{x + 208} {y + 70}', 'f-vessel', 'stroke-width:8')
+    b += _f99_f99_p(f'M{x + 18} {y + 62} L{x + 208} {y + 62}', 'f-l') + _f99_f99_p(f'M{x + 18} {y + 78} L{x + 208} {y + 78}', 'f-l')
+    for bx in (56, 96, 130, 156, 178):
+        b += _f99_f99_p(f'M{x + bx} {y + 74} L{x + bx + 4} {y + 100}', 'f-vessel', 'stroke-width:3')
+        b += line(x + bx - 5, y + 84, x + bx + 7, y + 83, 'f-l')
+        b += line(x + bx - 4, y + 94, x + bx + 9, y + 93, 'f-cut')
+    b += T(x + 18, y + 54, 'few, proximal', 'f-s', 'start') + T(x + 208, y + 54, 'many, distal', 'f-s', 'end')
+    # 4 clamp and test
+    x, y = P[3]
+    b += _f99_f99_panel(x, y, 4, 'Clamp and test', ['Stop below the recurrent radial origin', 'and above the superficial palmar branch.', 'Soft clamp distally: pulsation beyond', 'the clamp, from the ulnar side, shows', 'the hand does not need this artery'])
+    b += _f99_f99_p(f'M{x + 18} {y + 74} L{x + 208} {y + 74}', 'f-vessel', 'stroke-width:8')
+    b += _f99_f99_x(x + 150, y + 74, 8)
+    b += arrow(x + 204, y + 56, x + 164, y + 56) + T(x + 206, y + 48, 'from the ulnar', 'f-s', 'end')
+    b += arrow(x + 30, y + 56, x + 136, y + 56) + T(x + 30, y + 48, 'from the brachial', 'f-s', 'start')
+    b += T(x + 150, y + 104, 'clamp', 'f-s')
+    # 5 divide and dilate
+    x, y = P[4]
+    b += _f99_f99_panel(x, y, 5, 'Divide and dilate', ['Tie and divide distally. Inject 2 to 3 mL', 'of antispasm solution and let the artery', 'beat against the closed end (Tatoulis).', 'Then divide proximally; store in a', 'solution without blood (consensus)'])
+    b += _f99_f99_p(f'M{x + 18} {y + 74} L{x + 170} {y + 74}', 'f-vessel', 'stroke-width:11')
+    b += line(x + 170, y + 62, x + 170, y + 86, 'f-l') + line(x + 174, y + 62, x + 174, y + 86, 'f-l')
+    b += _f99_f99_p(f'M{x + 172} {y + 74} L{x + 214} {y + 52}', 'f-l', 'stroke-width:3')
+    b += T(x + 212, y + 46, 'cannula', 'f-s', 'end')
+    b += arrow(x + 30, y + 54, x + 80, y + 54) + T(x + 30, y + 46, 'inflow kept', 'f-s', 'start')
+    # 6 close
+    x, y = P[5]
+    b += _f99_f99_panel(x, y, 6, 'Close', ['Check the bed is dry. Leave the deep', 'fascia open (compartment syndrome,', 'nerve compression); close the', 'superficial layers. Tatoulis leaves', 'a drain for 24 hours'])
+    b += _f99_f99_p(f'M{x + 16} {y + 52} C{x + 80} {y + 40} {x + 160} {y + 52} {x + 210} {y + 60} L{x + 210} {y + 92} C{x + 160} {y + 98} {x + 80} {y + 104} {x + 16} {y + 100} Z', 'f-b1')
+    b += _f99_f99_p(f'M{x + 34} {y + 68} C{x + 90} {y + 60} {x + 150} {y + 66} {x + 196} {y + 72}', 'f-l')
+    for k in range(9):
+        sx_ = x + 44 + k * 18
+        sy_ = y + 66 + (2 if k > 5 else 0) - (2 if 1 < k < 4 else 0)
+        b += line(sx_, sy_ - 6, sx_, sy_ + 6, 'f-l')
+    b += _f99_f99_p(f'M{x + 60} {y + 84} C{x + 100} {y + 86} {x + 150} {y + 90} {x + 204} {y + 104}', 'f-dash')
+    b += T(x + 140, y + 104, 'drain', 'f-s')
+    b += box(10, 462, 700, 44, ['Throughout: papaverine-soaked gauze on the pedicle, no stretching. Skeletonise only the ends (2 to 4 cm).',
+                               'Verapamil with nitroglycerine is the favoured topical mix (ESC/EACTS 2024 consensus; no doses given there)'], 'ok', 'f-s')
+    return svg(516, b)
+
+
+# ------------------------------------------------------------------ 5 leg anatomy
+
+def f99_leg_vein():
+    """Medial view of the leg: long saphenous vein, saphenous nerve and the harvest incisions."""
+    b = T(12, 22, 'Long saphenous vein and saphenous nerve: they travel together below the knee', 'f-h', 'start')
+    b += T(12, 42, 'Medial side of the leg, groin on the left; arrangement schematic, not to scale.', 'f-s', 'start')
+    oy = 40
+    # leg outline
+    d = (f'M30 {oy + 92} C120 {oy + 78} 240 {oy + 96} 318 {oy + 116} C338 {oy + 108} 356 {oy + 112} 368 {oy + 126} '
+         f'C450 {oy + 140} 540 {oy + 160} 606 {oy + 172} C626 {oy + 150} 646 {oy + 118} 668 {oy + 92} '
+         f'C686 {oy + 84} 702 {oy + 100} 694 {oy + 120} C680 {oy + 170} 664 {oy + 226} 646 {oy + 246} '
+         f'C628 {oy + 256} 606 {oy + 250} 598 {oy + 232} C560 {oy + 236} 520 {oy + 252} 450 {oy + 262} '
+         f'C400 {oy + 266} 360 {oy + 250} 330 {oy + 240} C240 {oy + 262} 120 {oy + 280} 30 {oy + 276} Z')
+    b += _f99_f99_p(d, 'f-b0')
+    b += T(180, oy + 70, 'front of thigh', 'f-s') + T(480, oy + 132, 'shin', 'f-s') + T(440, oy + 284, 'calf', 'f-s')
+    # femoral vein stub and saphenous opening
+    b += _f99_f99_p(f'M40 {oy + 150} L92 {oy + 140}', 'f-vessel', 'stroke-width:12;opacity:.3')
+    # long saphenous vein
+    vein = (f'M662 {oy + 128} C650 {oy + 150} 632 {oy + 170} 612 {oy + 192} C560 {oy + 204} 480 {oy + 214} 420 {oy + 216} '
+            f'C380 {oy + 218} 350 {oy + 216} 326 {oy + 206} C260 {oy + 186} 160 {oy + 160} 84 {oy + 142}')
+    b += _f99_f99_p(vein, 'f-vessel', 'stroke-width:7')
+    # medial malleolus
+    b += _f99_f99_c(626, oy + 212, 10, 'f-b1')
+    # saphenous nerve: deep in the thigh (dashed), then with the vein
+    b += _f99_f99_p(f'M70 {oy + 172} C160 {oy + 186} 250 {oy + 206} 322 {oy + 224}', 'f-nerve', 'stroke-dasharray:3 5')
+    b += _f99_f99_p(f'M322 {oy + 224} C360 {oy + 230} 400 {oy + 228} 430 {oy + 226} C490 {oy + 224} 560 {oy + 214} 606 {oy + 202}', 'f-nerve')
+    b += _f99_f99_p(f'M322 {oy + 224} C330 {oy + 190} 346 {oy + 160} 362 {oy + 140}', 'f-nerve')
+    # incision marks
+    b += line(600, oy + 180, 580, oy + 186, 'f-cut')
+    b += line(336, oy + 198, 312, oy + 192, 'f-cut')
+    b += line(104, oy + 138, 92, oy + 134, 'f-cut')
+    # labels
+    b += arrow(110, oy + 44, 88, oy + 134) + T(60, oy + 22, ['Vein ends at the saphenous', 'opening, into the femoral vein'], 'f-s', 'start')
+    b += arrow(286, oy + 50, 322, oy + 190) + T(240, oy + 28, ['Passes the medial epicondyle', 'of the femur'], 'f-s', 'start')
+    b += arrow(424, oy + 80, 364, oy + 144) + T(400, oy + 62, ['Infrapatellar branch', '(front and inner knee)'], 'f-s', 'start')
+    b += arrow(686, oy + 268, 634, oy + 220) + T(712, oy + 286, 'Medial malleolus', 'f-s', 'end')
+    b += arrow(590, oy + 52, 652, oy + 140) + T(708, oy + 28, ['Starts from the dorsal', 'venous arch, runs in', 'front of the malleolus'], 'f-s', 'end')
+    b += arrow(190, oy + 312, 200, oy + 200) + T(40, oy + 328, ['Nerve deep in the thigh (adductor', 'canal): thigh vein is the safer part'], 'f-s', 'start')
+    b += arrow(330, oy + 312, 326, oy + 230) + T(280, oy + 328, ['Nerve surfaces between', 'sartorius and gracilis'], 'f-s', 'start')
+    b += arrow(520, oy + 312, 540, oy + 220) + T(450, oy + 328, ['Lower third: nerve and vein share', 'one fascia: neuralgia if rough here'], 'f-s', 'start')
+    y = oy + 362
+    b += box(10, y, 224, 62, ['Open harvest starts', 'about two fingers above the', 'medial malleolus'], 'warn', 'f-s')
+    b += box(248, y, 224, 62, ['Endoscopic harvest', '2 to 3 cm incision at the knee;', 'stab at the groin or ankle'], 'b0', 'f-s')
+    b += box(486, y, 224, 62, ['Saphenous nerve', 'Sensory only (femoral, L3 and L4):', 'medial leg and ankle'], 'b1', 'f-s')
+    return svg(y + 72, b)
+
+
+# ------------------------------------------------------------------ 6 open, bridged, endoscopic
+
+def _f99_f99_leg(cx, y, h=190):
+    """Vertical leg silhouette, groin at top."""
+    return _f99_f99_p(f'M{cx - 34} {y} C{cx - 36} {y + h * .3:.0f} {cx - 24} {y + h * .42:.0f} {cx - 20} {y + h * .5:.0f} '
+                  f'C{cx - 26} {y + h * .62:.0f} {cx - 22} {y + h * .8:.0f} {cx - 12} {y + h} L{cx + 12} {y + h} '
+                  f'C{cx + 20} {y + h * .8:.0f} {cx + 24} {y + h * .62:.0f} {cx + 18} {y + h * .5:.0f} '
+                  f'C{cx + 24} {y + h * .42:.0f} {cx + 34} {y + h * .3:.0f} {cx + 30} {y} Z', 'f-b0')
+
+
+def f99_harvest_compare():
+    """Open, bridged and endoscopic vein harvest: incisions and the Manchester randomised comparison (Krishnamoorthy 2012)."""
+    b = T(12, 22, 'Three ways to take the vein: smaller wounds cost more vein repairs and, for endoscopy, more haematoma', 'f-h', 'start')
+    b += T(12, 42, 'Incisions in red, vein dashed; knee at mid-height. Numbers: Krishnamoorthy 2012, 50 patients per group.', 'f-s', 'start')
+    cols = [(70, 'Open', ['One continuous incision', 'over the vein']),
+            (310, 'Bridged', ['2 to 3 cm incisions, 5 to 6 cm', 'apart; tunnel between them']),
+            (550, 'Endoscopic', ['2 to 3 cm at the knee, CO2', 'tunnel, 1 cm stab at the groin'])]
+    y = 60
+    for i, (cx, name, sub) in enumerate(cols):
+        b += _f99_f99_leg(cx, y)
+        b += _f99_f99_p(f'M{cx - 6} {y + 6} C{cx - 14} {y + 70} {cx - 12} {y + 120} {cx - 4} {y + 186}', 'f-dash')
+        if i == 0:
+            b += _f99_f99_p(f'M{cx - 6} {y + 6} C{cx - 14} {y + 70} {cx - 12} {y + 120} {cx - 4} {y + 182}', 'f-cut', 'stroke-width:3')
+        elif i == 1:
+            for t0 in (0.05, 0.28, 0.51, 0.74):
+                ya = y + 6 + t0 * 176
+                b += _f99_f99_p(f'M{cx - 9 - 3 * math.sin(t0 * 3.1):.1f} {ya:.0f} l0 22', 'f-cut', 'stroke-width:3')
+        else:
+            b += _f99_f99_p(f'M{cx - 13} {y + 84} l0 22', 'f-cut', 'stroke-width:3')
+            b += _f99_f99_p(f'M{cx - 7} {y + 6} l0 8', 'f-cut', 'stroke-width:3')
+        b += T(cx + 44, y + 40, name, 'f-n', 'start')
+        b += T(cx + 44, y + 60, sub, 'f-s', 'start')
+    b += T(36, y + 12, 'groin', 'f-s', 'end') + T(36, y + 186, 'ankle', 'f-s', 'end')
+    # table of numbers
+    y = 270
+    rows = [('Harvest time (minutes)', ['52', '68', '42']),
+            ('Veins needing a repair', ['0 of 50', '9 of 50', '18 of 50']),
+            ('Haematoma', ['1', '2', '12']),
+            ('Numbness at 6 weeks', ['10 of 40', '2 of 47', '1 of 48']),
+            ('Wound infection in hospital', ['1 of 49', '2 of 48', '0 of 50'])]
+    cls = ['b1', 'b1', 'b1']
+    for r, (lab, vals) in enumerate(rows):
+        yy = y + r * 34
+        b += T(12, yy + 20, lab, 'f-s', 'start')
+        for i, v in enumerate(vals):
+            best = {0: 2, 1: 0, 2: 1, 3: 2, 4: 2}[r]
+            worst = {0: 1, 1: 2, 2: 2, 3: 0, 4: 1}[r]
+            c = 'ok' if i == best else ('warn' if i == worst else 'b0')
+            if r == 4:
+                c = 'b0'
+            b += box(200 + i * 172, yy, 160, 28, v, c, 'f-n')
+    for i, nm in enumerate(('Open', 'Bridged', 'Endoscopic')):
+        b += T(280 + i * 172, y - 8, nm, 'f-s')
+    y2 = y + 5 * 34 + 8
+    b += box(10, y2, 700, 44, ['The harvester had done only 20 endoscopic cases before this trial; wound infection did not differ (P = 0.62).',
+                              'UK VICO (301 patients, expert harvester): endothelial integrity 95.8% open against 91.5 to 91.6% endoscopic; same MACE'], 'b0', 'f-s')
+    return svg(y2 + 54, b)
+
+
+# ------------------------------------------------------------------ 7 no-touch cross-section
+
+def f99_notouch_section():
+    """Conventional against no-touch vein in cross-section, with what each gains and costs."""
+    b = T(12, 22, 'No-touch vein: the fat pedicle stays on and the vein is never distended', 'f-h', 'start')
+    b += T(12, 42, 'Cross-sections, schematic. Technique as Souza\'s group describe it (Samano 2021; Papakonstantinou 2016).', 'f-s', 'start')
+    # conventional
+    cx, cy = 150, 170
+    b += T(cx, 70, 'Conventional', 'f-n')
+    b += _f99_f99_c(cx, cy, 62, 'f-b1') + _f99_f99_c(cx, cy, 54, 'f-lumen')
+    b += T(cx, cy + 4, 'round lumen', 'f-s')
+    for a in (20, 150, 260):
+        ax, ay = cx + 76 * math.cos(math.radians(a)), cy + 76 * math.sin(math.radians(a))
+        bx_, by_ = cx + 40 * math.cos(math.radians(a)), cy + 40 * math.sin(math.radians(a))
+        b += arrow(bx_, by_, cx + 51 * math.cos(math.radians(a)), cy + 51 * math.sin(math.radians(a)))
+    b += T(cx, 262, ['Stripped of its surrounding tissue,', 'then distended by syringe to break', 'spasm and find leaks'], 'f-s')
+    # no-touch
+    cx2 = 470
+    b += T(cx2, 70, 'No-touch', 'f-n')
+    b += _f99_f99_p(f'M{cx2 - 96} {cy - 8} C{cx2 - 100} {cy - 62} {cx2 - 30} {cy - 80} {cx2 + 20} {cy - 70} C{cx2 + 80} {cy - 76} {cx2 + 104} {cy - 20} {cx2 + 94} {cy + 24} '
+                f'C{cx2 + 90} {cy + 72} {cx2 + 20} {cy + 80} {cx2 - 30} {cy + 70} C{cx2 - 84} {cy + 70} {cx2 - 96} {cy + 30} {cx2 - 96} {cy - 8} Z', 'f-ok')
+    b += _f99_f99_c(cx2, cy, 40, 'f-b1')
+    # folded lumen
+    pts = []
+    for k in range(16):
+        r = 24 if k % 2 == 0 else 12
+        a = math.radians(k * 22.5)
+        pts.append(f'{cx2 + r * math.cos(a):.1f} {cy + r * math.sin(a):.1f}')
+    b += _f99_f99_p('M' + ' L'.join(pts) + ' Z', 'f-lumen')
+    # vasa vasorum dots in the pedicle
+    for a, r in ((30, 58), (75, 60), (130, 62), (200, 66), (250, 58), (310, 62), (345, 70)):
+        b += _f99_f99_c(cx2 + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a)), 2.5, 'f-warn')
+    b += line(cx2 - 96, cy + 92, cx2 - 40, cy + 92) + line(cx2 - 96, cy + 86, cx2 - 96, cy + 98) + line(cx2 - 40, cy + 86, cx2 - 40, cy + 98)
+    b += T(cx2 - 68, cy + 110, 'about 0.5 cm', 'f-s')
+    b += arrow(cx2 + 150, 96, cx2 + 62, cy - 44) + T(cx2 + 240, 84, ['Fat, adventitia and', 'vasa vasorum kept'], 'f-s', 'end')
+    b += arrow(cx2 + 150, cy + 6, cx2 + 22, cy + 4) + T(cx2 + 240, cy - 6, ['Lumen folded:', 'not distended'], 'f-s', 'end')
+    b += T(cx2 + 40, 262, ['Instruments touch only the fat. Branches tied at the', 'same distance from the vein. Kept in heparinised blood;', 'leaks are found at aortic pressure once it is connected'], 'f-s')
+    b += line(310, 60, 310, 300, 'f-grid')
+    y = 322
+    b += box(10, y, 224, 78, ['Souza trial, 16 years', 'Patent: 83% no-touch against', '64% conventional (P = 0.03);', 'mammary 88%'], 'ok', 'f-s')
+    b += box(248, y, 224, 78, ['PATENCY (China, 2,655)', 'Occlusion at 3 years: 5.7%', 'against 9.0%; fewer infarcts', 'and reinterventions'], 'ok', 'f-s')
+    b += box(486, y, 224, 78, ['SWEDEGRAFT (902)', 'Graft failure at 2 years 19.8% v 24.0%', '(P = 0.15); leg wound problems at', '3 months 24.7% against 13.8%'], 'warn', 'f-s')
+    return svg(y + 88, b)
+
+
+# ------------------------------------------------------------------ 8 conduit choice by target and stenosis
+
+def f99_conduit_choice():
+    """Which conduit for which target at which stenosis: ESC/EACTS 2018, STS 2016, RAPS entry criteria."""
+    b = T(12, 22, 'Conduit by target and stenosis: arteries need a tight lesion, and tighter still on the right', 'f-h', 'start')
+    x0, cw = 150, 184
+    heads = ['Under 70%', '70 to 89%', '90% or more, or occluded']
+    for i, h in enumerate(heads):
+        b += box(x0 + i * (cw + 6), 38, cw, 30, h, 'b1', 'f-n')
+    b += T(x0 + 280, 86, 'native stenosis of the target vessel', 'f-s')
+    y = 98
+    # LAD
+    b += box(10, y, 132, 70, ['LAD'], 'b1', 'f-h')
+    b += box(x0, y, 3 * cw + 12, 70, ['Internal mammary artery, whenever the LAD needs a graft',
+                                      'ESC/EACTS 2018: class I, level B.  STS 2016: class I, level B'], 'ok', '')
+    # left non-LAD
+    y += 80
+    b += box(10, y, 132, 104, ['Circumflex and', 'other left-sided', 'targets'], 'b1', 'f-h')
+    b += box(x0, y, cw, 104, ['Vein', 'Radial patency falls', 'sharply below 70%', '(ESC/EACTS 2018)'], 'warn', 'f-s')
+    b += box(x0 + cw + 6, y, cw, 104, ['Radial acceptable', 'The trials enrolled at 70%', 'or more; some series show', 'more failures than at 90%'], 'b0', 'f-s')
+    b += box(x0 + 2 * (cw + 6), y, cw, 104, ['Radial or second mammary', 'Radial over vein for high-grade', 'stenosis: I B (2018). Second', 'arterial graft: IIa B'], 'ok', 'f-s')
+    # right coronary
+    y += 114
+    b += box(10, y, 132, 104, ['Right coronary', 'and its branches'], 'b1', 'f-h')
+    b += box(x0, y, 2 * cw + 6, 104, ['Vein', 'No arterial graft to a right coronary stenosed under 90%', '(ACC/AHA 2011, class III, level C, as quoted by STS 2016):', 'competitive flow, string sign'], 'warn', 'f-s')
+    b += box(x0 + 2 * (cw + 6), y, cw, 104, ['Radial or mammary', 'Gastroepiploic only here, to a', 'severely stenosed vessel:', 'IIb B (STS 2016)'], 'ok', 'f-s')
+    y += 116
+    b += box(10, y, 700, 44, ['Before any radial: hand collaterals adequate, artery 2 mm or more and not calcified, not used for angiography',
+                             'in the last 3 months, no fistula in that arm and none likely to be needed'], 'b0', 'f-s')
+    return svg(y + 54, b)
+
+
+# ------------------------------------------------------------------ 9 evidence chart
+
+def f99_patency_evidence():
+    """Graft results by conduit from RAPS, the Souza no-touch trial, Suma's gastroepiploic series and the no-touch RCTs."""
+    h1, b1 = bars([('Radial artery, complete occlusion', 8.9, 'ok'), ('Saphenous vein, complete occlusion', 17.8, 'warn'),
+                   ('Radial artery, functional occlusion', 12.0, 'ok'), ('Saphenous vein, functional occlusion', 18.8, 'warn')],
+                  '%', 60, 'RAPS, late angiography (269 patients): half as many radial grafts were blocked', 280)
+    h2, b2 = bars([('Left internal mammary (Souza trial)', 88, 'ok'), ('No-touch vein (Souza trial)', 83, 'ok'),
+                   ('Conventional vein (Souza trial)', 64, 'warn'), ('Gastroepiploic at 10 years (Suma)', 70.2, 'b1')],
+                  '%', 100, 'Still patent at 16 years: no-touch vein close to the mammary in its home trial', 280)
+    h3, b3 = bars([('PATENCY, occluded at 3 years: no-touch', 5.7, 'ok'), ('PATENCY: conventional', 9.0, 'warn'),
+                   ('SUPERIOR SVG, occluded at 1 year: no-touch', 6.9, 'b1'), ('SUPERIOR SVG: conventional', 10.3, 'b1'),
+                   ('SWEDEGRAFT, failed at 2 years: no-touch', 19.8, 'b1'), ('SWEDEGRAFT: conventional', 24.0, 'b1')],
+                  '%', 60, 'No-touch against conventional vein in the multicentre trials: only PATENCY was significant', 310)
+    h4, b4 = bars([('Endoscopic harvest (1,753)', 46.7, 'warn'), ('Open harvest (1,247)', 38.0, 'b1')],
+                  '%', 60, 'PREVENT IV, not randomised: vein graft failure at 12 to 18 months', 280)
+    b = b1 + f'<g transform="translate(0 {h1})">{b2}</g>' + f'<g transform="translate(0 {h1 + h2})">{b3}</g>' + f'<g transform="translate(0 {h1 + h2 + h3})">{b4}</g>'
+    return svg(h1 + h2 + h3 + h4, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 
@@ -51833,6 +52858,233 @@ def k28_after():
     b += T(12, y + 16, 'The old 1 mg per 100 IU rule is superseded. Drawn for these notes from the 2024 EACTS/EACTAIC/EBCP', 'f-s', 'start')
     b += T(12, y + 32, 'CPB and PBM guidelines and the StatPearls CPB page.', 'f-s', 'start')
     return svg(y + 44, b)
+
+
+# ---- figs_K15.py
+
+
+
+def _k29_tile(x, y, w, h, head, lines_, cls):
+    b = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" class="f-{cls}"/>'
+    b += T(x + 12, y + 22, head, 'f-h', 'start')
+    b += T(x + 12, y + 42, lines_, 'f-s', 'start')
+    return b
+
+
+def _k29_num(x, y, h, n):
+    return f'<rect x="{x}" y="{y}" width="46" height="{h}" rx="9" class="f-b1"/>' + T(x + 23, y + h / 2 + 9, n, 'f-big')
+
+
+def k29_resistance_ladder():
+    """Heparin resistance: a step ladder from more heparin to antithrombin, plasma, a lower ACT and other routes."""
+    b = T(12, 22, 'Heparin resistance: the ladder when the ACT will not come up', 'f-h', 'start')
+    b += T(12, 41, 'Definitions differ: ACT under 400 s after 300 IU/kg (EACTS 2024); under 480 s after 500 U/kg (ISTH SSC 2024).', 'f-s', 'start')
+    steps = [
+        ('1', 'More heparin', ['Usual range 300 to 500 U/kg; up to 600 U/kg if antithrombin is normal (Chen 2022).',
+                               'Above about 4.1 U/mL more heparin adds little to the ACT. More heparin, more rebound risk.'], 'b0'),
+        ('2', 'Antithrombin concentrate', ['First treatment of antithrombin deficiency: I B (bypass guideline), I A (blood guideline).',
+                                           'Typical 500 to 1,000 IU (1 to 2 vials); one series averaged 1,029 IU, 14.1 IU/kg (Chen 2022).'], 'ok'),
+        ('3', 'Fresh frozen plasma', ['If concentrate is unavailable: IIa C. About 1 IU antithrombin per mL, so 2 units',
+                                      '(500 mL) gives about 500 IU; 500 to 1,000 mL may be needed (Chen 2022). Volume, TRALI, delay.'], 'b0'),
+        ('4', 'Accept a lower ACT?', ['Described, not a guideline recommendation: coated or minimally invasive circuits run at',
+                                      'about 250 to 300 s; fixed-dose heparin with heparin-level monitoring (Chen 2022). Senior decision.'], 'warn'),
+        ('5', 'Another route', ['All measures exhausted: operate off pump or with MiECC (bypass guideline 9.3.1).',
+                                'Bivalirudin is described for heparin resistance (systematic review cited by the guideline).'], 'warn'),
+    ]
+    y = 54
+    h = 62
+    for i, (n, head, ls, cls) in enumerate(steps):
+        b += _k29_num(10, y, h, n)
+        b += f'<rect x="64" y="{y}" width="646" height="{h}" rx="9" class="f-{cls}"/>'
+        b += T(76, y + 20, head, 'f-h', 'start') + T(76, y + 38, ls, 'f-s', 'start')
+        if i < len(steps) - 1:
+            b += arrow(33, y + h, 33, y + h + 12)
+        y += h + 14
+    b += T(12, y + 6, 'Causes: low antithrombin, heparin or LMWH before surgery (1 to 5 times the risk), endocarditis, high fibrinogen,', 'f-s', 'start')
+    b += T(12, y + 22, 'thrombocytosis, low albumin, paraprotein, andexanet alfa. Routine antithrombin to cut bleeding: III B', 'f-s', 'start')
+    b += T(12, y + 38, '(425-patient RCT, no benefit).', 'f-s', 'start')
+    b += T(12, y + 58, 'Drawn for these notes from the 2024 EACTS/EACTAIC/EBCP bypass and EACTS/EACTAIC blood management', 'f-s', 'start')
+    b += T(12, y + 74, 'guidelines (full text), Chen 2022 (J Cardiothorac Vasc Anesth, PMC full text) and the ISTH SSC 2024', 'f-s', 'start')
+    b += T(12, y + 90, 'definition (abstract only).', 'f-s', 'start')
+    return svg(y + 102, b)
+
+
+def k29_4ts():
+    """The 4Ts pretest score for HIT (Lo 2006): four rows, 2, 1 or 0 points each, with the score bands and Hamilton results."""
+    b = T(12, 22, 'The 4Ts score: a low score rules HIT out; a high score does not rule it in', 'f-h', 'start')
+    x0, xs, ws = 10, [150, 340, 530], 180
+    y = 36
+    for x, lab, cls in zip(xs, ['2 points', '1 point', '0 points'], ['warn', 'b0', 'b1']):
+        b += f'<rect x="{x}" y="{y}" width="{ws}" height="26" rx="7" class="f-{cls}"/>' + T(x + ws / 2, y + 18, lab, 'f-h')
+    rows = [
+        ('Thrombocytopenia', ['Fall over 50% and', 'nadir 20 or more'], ['Fall 30 to 50%, or', 'nadir 10 to 19'], ['Fall under 30%, or', 'nadir under 10']),
+        ('Timing of the fall', ['Clear onset day 5 to 10;', 'or within 1 day with heparin', 'in the last 30 days'],
+         ['Day 5 to 10 but unclear;', 'after day 10; or within 1 day', 'with heparin 30 to 100 days ago'], ['Before day 4 with no', 'recent heparin']),
+        ('Thrombosis or', ['New proven thrombosis,', 'skin necrosis, or systemic', 'reaction to an IV bolus'],
+         ['Progressive or recurrent', 'thrombosis, skin lesions,', 'suspected thrombosis'], ['None']),
+        ('oTher causes', ['None apparent'], ['Possible'], ['Definite']),
+    ]
+    y += 32
+    rh = 66
+    for name, c2, c1, c0 in rows:
+        b += f'<rect x="{x0}" y="{y}" width="700" height="{rh - 6}" rx="8" class="f-track"/>'
+        if name == 'Thrombosis or':
+            b += T(20, y + 28, ['Thrombosis or', 'other sequelae'], 'f-h', 'start')
+        else:
+            b += T(20, y + 35, name, 'f-h', 'start')
+        for x, cell in zip(xs, [c2, c1, c0]):
+            n = len(cell)
+            b += T(x + ws / 2, y + (rh - 6) / 2 - (n - 1) * 8.5 + 5, cell, 'f-s')
+        y += rh
+    # bands
+    y += 6
+    b += T(12, y + 8, 'Add the four rows (0 to 8). Platelet counts × 10⁹/L.', 'f-s', 'start')
+    y += 18
+    bands = [('0 to 3', 'Low', ['HIT antibodies in 1 of 64 (1.6%)', 'No test, no empirical treatment', '(ASH 2018, strong)'], 'ok'),
+             ('4 to 5', 'Intermediate', ['HIT antibodies in 8 of 28 (28.6%)', 'Stop heparin, non-heparin drug,', 'send an immunoassay'], 'b0'),
+             ('6 to 8', 'High', ['HIT antibodies in 8 of 8', 'Stop heparin, therapeutic', 'non-heparin drug, immunoassay'], 'warn')]
+    w = 226
+    for i, (rng, name, ls, cls) in enumerate(bands):
+        x = 10 + i * (w + 11)
+        b += f'<rect x="{x}" y="{y}" width="{w}" height="104" rx="9" class="f-{cls}"/>'
+        b += T(x + 14, y + 34, rng, 'f-big', 'start') + T(x + w - 14, y + 30, name, 'f-h', 'end')
+        b += T(x + 14, y + 56, ls, 'f-s', 'start')
+    y += 122
+    b += T(12, y, 'Proportions are the Hamilton series (100 patients); in Greifswald 0 of 55, 11 of 139 and 9 of 42. After cardiac surgery', 'f-s', 'start')
+    b += T(12, y + 16, 'the 2024 EACTS/EACTAIC guideline prefers the HIT Expert Probability or Lillo-Le Louët score (I B). Score redrawn for', 'f-s', 'start')
+    b += T(12, y + 32, 'these notes from Lo et al., J Thromb Haemost 2006;4:759-65 (full text); actions from the ASH 2018 guideline.', 'f-s', 'start')
+    return svg(y + 44, b)
+
+
+def k29_hit_phases():
+    """HIT phase (ASH 2018) and what to do when cardiac surgery is needed."""
+    b = T(12, 22, 'HIT and cardiac surgery: the phase decides the anticoagulant', 'f-h', 'start')
+    b += T(12, 41, 'Phases from ASH 2018, Table 1. Plt: platelet count. Func: functional assay (SRA, HIPA). Immuno: PF4/heparin immunoassay.', 'f-s', 'start')
+    cols = [('Acute', ['Plt low', 'Func +', 'Immuno +'], 'warn'), ('Subacute A', ['Plt recovered', 'Func +', 'Immuno +'], 'warn'),
+            ('Subacute B', ['Plt recovered', 'Func −', 'Immuno +'], 'ok'), ('Remote', ['Plt recovered', 'Func −', 'Immuno −'], 'ok')]
+    w = 166
+    y = 54
+    for i, (name, ls, cls) in enumerate(cols):
+        x = 10 + i * (w + 12)
+        b += f'<rect x="{x}" y="{y}" width="{w}" height="92" rx="9" class="f-{cls}"/>'
+        b += T(x + w / 2, y + 24, name, 'f-h') + T(x + w / 2, y + 44, ls, 'f-s')
+        if i < 3:
+            b += arrow(x + w + 1, y + 46, x + w + 11, y + 46)
+    # brackets
+    y2 = y + 92
+    b += arrow(176, y2, 176, y2 + 22) + arrow(544, y2, 544, y2 + 22)
+    # left: acute / subacute A
+    yl = y2 + 24
+    b += box(10, yl, 344, 46, ['Can it wait? Delay until subacute B or remote', '(ASH good practice statement)'], 'b0', 'f-s')
+    b += arrow(182, yl + 46, 182, yl + 66)
+    b += T(192, yl + 61, 'cannot wait', 'f-s', 'start')
+    yo = yl + 68
+    b += f'<rect x="10" y="{yo}" width="344" height="62" rx="9" class="f-ok"/>'
+    b += T(22, yo + 20, 'Bivalirudin', 'f-h', 'start')
+    b += T(22, yo + 38, ['First line: IIa B (EACTS 2024). 1 mg/kg, then 2.5 mg/kg/h,', '50 mg in the prime; ACT 2.5 × baseline'], 'f-s', 'start')
+    yo2 = yo + 70
+    b += f'<rect x="10" y="{yo2}" width="344" height="62" rx="9" class="f-b1"/>'
+    b += T(22, yo2 + 20, 'Heparin after plasma exchange', 'f-h', 'start')
+    b += T(22, yo2 + 38, ['ASH option (conditional, low certainty); 24 patients', 'described; mixed outcomes (EACTS 2024)'], 'f-s', 'start')
+    yo3 = yo2 + 70
+    b += f'<rect x="10" y="{yo3}" width="344" height="62" rx="9" class="f-b1"/>'
+    b += T(22, yo3 + 20, 'Heparin with a potent antiplatelet', 'f-h', 'start')
+    b += T(22, yo3 + 38, ['Prostacyclin analogue or tirofiban (ASH); cangrelor in', '3 patients. Less favoured: antibody effect returns'], 'f-s', 'start')
+    yo4 = yo3 + 70
+    b += f'<rect x="10" y="{yo4}" width="344" height="46" rx="9" class="f-b1"/>'
+    b += T(22, yo4 + 20, 'Argatroban', 'f-h', 'start')
+    b += T(22, yo4 + 37, 'With significant renal dysfunction: IIb C (EACTS 2024)', 'f-s', 'start')
+    # right: subacute B / remote
+    b += f'<rect x="366" y="{yl}" width="344" height="114" rx="9" class="f-ok"/>'
+    b += T(378, yl + 22, 'Heparin for the operation only', 'f-h', 'start')
+    b += T(378, yl + 42, ['ASH: intraoperative heparin rather than a non-heparin', 'drug, plasma exchange or an antiplatelet (conditional,',
+                          'very low certainty). 39 patients in 6 studies: no new', 'thrombosis, 1 recurrent HIT, 1 severe bleed'], 'f-s', 'start')
+    yr = yl + 124
+    b += f'<rect x="366" y="{yr}" width="344" height="80" rx="9" class="f-b0"/>'
+    b += T(378, yr + 22, 'No heparin before or after', 'f-h', 'start')
+    b += T(378, yr + 42, ['Heparin is limited to the operation itself; a', 'non-heparin anticoagulant before and after if one', 'is needed (ASH remarks; BSH 2012, 1B)'], 'f-s', 'start')
+    yr2 = yr + 90
+    b += f'<rect x="366" y="{yr2}" width="344" height="80" rx="9" class="f-warn"/>'
+    b += T(378, yr2 + 22, 'Keep counting platelets', 'f-h', 'start')
+    b += T(378, yr2 + 42, ['Delayed-onset HIT is reported 5 to 10 days after', 'intraoperative heparin (ASH). EACTS 2024 words the', 'wait as functional assays negative, typically 100 days'], 'f-s', 'start')
+    y = yo4 + 64
+    b += T(12, y, 'New layout drawn for these notes from Cuker et al., ASH 2018 HIT guideline (Blood Adv; full text, Table 1 and', 'f-s', 'start')
+    b += T(12, y + 16, 'section 4) and the 2024 EACTS/EACTAIC/EBCP bypass guideline, 9.3.3 and Recommendation Table 39 (full text).', 'f-s', 'start')
+    b += T(12, y + 32, 'No trial compares the options.', 'f-s', 'start')
+    return svg(y + 44, b)
+
+
+def k29_bivalirudin():
+    """Bivalirudin on bypass: dose, monitoring and the circuit rules that follow from no reversal and clotting in stagnant blood."""
+    b = T(12, 22, 'Bivalirudin on bypass: no antidote, and still blood clots', 'f-h', 'start')
+    tiles_ = [
+        ('Dose', ['Bolus 1 mg/kg; infusion 2.5 mg/kg/h', '50 mg in the pump prime', 'Target plasma level 12 to 15 µg/mL (not measurable)'], 'ok'),
+        ('Monitoring', ['Ecarin clotting time preferred, rarely available', 'ACT 2.5 × baseline, typically over 300 s', 'ACT follows the level only in the low range'], 'ok'),
+        ('Stasis', ['Stagnant blood clots: recirculate closed shunts', 'every 15 to 20 min (guideline)', 'Blood cardioplegia at least every 15 min (Veale)'], 'warn'),
+        ('Suction and salvage', ['Separate cardiotomy suction or process', 'stagnant reservoir blood (guideline)', 'Cell saver on citrate, not heparin (Veale)'], 'warn'),
+        ('Kidney and filters', ['Clearance down 20% at eGFR 30 to 59, 60% at', '10 to 29, 80% on dialysis: same bolus, lower rate', 'Ultrafiltration removes it'], 'b0'),
+        ('Stopping', ['No reversal agent; half-life about 25 min', 'One protocol stops about 15 min before the end', 'of bypass; closure about 1 h later (Veale)'], 'b0'),
+        ('Circuit after bypass', ['If kept recirculating: 50 mg into the circuit', 'then 50 mg/h (Veale)', 'No heparin-coated circuit in HIT (Veale)'], 'b1'),
+        ('Bleeding', ['Ultrafiltration, haemodialysis, factor VIIa', 'with blood products may be considered:', 'IIb C (STS/SCA/AmSECT 2018)'], 'b1'),
+    ]
+    w, h = 345, 96
+    for i, (head, ls, cls) in enumerate(tiles_):
+        x = 10 + (i % 2) * (w + 10)
+        y = 36 + (i // 2) * (h + 8)
+        b += _k29_tile(x, y, w, h, head, ls, cls)
+    y = 36 + 4 * (h + 8) + 6
+    # trials strip
+    b += T(12, y + 8, 'Trials (procedural success = no death, Q-wave MI, stroke or repeat revascularisation)', 'f-h', 'start')
+    b += box(10, y + 18, 345, 58, ['EVOLUTION-ON (no HIT): 101 bivalirudin v 49 heparin;', 'success no different; 2-h loss 238 v 160 mL,', '24-h loss 793 v 668 mL (p 0.15)'], 'b0', 'f-s')
+    b += box(365, y + 18, 345, 58, ['CHOOSE-ON (HIT or antibodies): 49 patients, one arm;', 'success 94% at day 7, 86% at day 30;', '24-h loss 998 mL; 84% transfused'], 'b0', 'f-s')
+    y += 96
+    b += T(12, y, 'Drawn for these notes from the 2024 EACTS/EACTAIC/EBCP bypass guideline 9.3.3 (full text), Veale et al., J Extra Corpor', 'f-s', 'start')
+    b += T(12, y + 16, 'Technol 2005 (PMC full text; a protocol paper), the STS/SCA/AmSECT 2018 guideline and the two trial abstracts.', 'f-s', 'start')
+    return svg(y + 28, b)
+
+
+def k29_protamine_drill():
+    """Protamine reactions: the three types side by side, then the drill."""
+    b = T(12, 22, 'Protamine reactions: three types, one drill', 'f-h', 'start')
+    b += T(12, 41, 'Classification after Horrow 1985 as given by Levy 2023, TSRA ch. 49 and Pannu 2016. Onset within minutes of the dose.', 'f-s', 'start')
+    types = [
+        ('Type I', 'Hypotension', ['Fast injection; histamine', '(TSRA ch. 49)', '', 'Mild, isolated fall in', 'blood pressure'], 'b0'),
+        ('Type II', 'Anaphylactic or anaphylactoid', ['IIA true anaphylaxis (IgE)', 'IIB early anaphylactoid', 'IIC delayed anaphylactoid',
+                                                      'May include non-cardiac', 'pulmonary oedema (Levy)'], 'b1'),
+        ('Type III', 'Catastrophic pulmonary', ['Complement, thromboxane;', 'IgG likely (Levy)', '', 'PA pressure up, RV dilates,',
+                                                'LV empty, pressure falls'], 'warn'),
+    ]
+    w = 226
+    y = 54
+    for i, (t, head, ls, cls) in enumerate(types):
+        x = 10 + i * (w + 11)
+        b += f'<rect x="{x}" y="{y}" width="{w}" height="150" rx="9" class="f-{cls}"/>'
+        b += T(x + 14, y + 26, t, 'f-n', 'start')
+        b += T(x + 14, y + 46, head if i != 2 else 'Pulmonary vasoconstriction', 'f-h', 'start')
+        b += T(x + 14, y + 66, ls, 'f-s', 'start')
+    y += 166
+    b += T(12, y + 4, 'The drill', 'f-h', 'start')
+    steps = [
+        ('1', 'Stop the protamine; say it aloud', 'Class I C (STS/SCA/AmSECT 2018): stopping and restarting bypass may be lifesaving', 'warn'),
+        ('2', 'Support the circulation', 'Fluid (the aortic cannula is still in), vasopressor, calcium; adrenaline for anaphylaxis or shock', 'b0'),
+        ('3', 'Type II', 'Treat as anaphylaxis: adrenaline; antihistamine and steroid (TSRA ch. 49); salbutamol for bronchospasm', 'b0'),
+        ('4', 'Type III', 'Inotrope (adrenaline, milrinone); inhaled nitric oxide (40 ppm start, case report) or prostacyclin', 'b0'),
+        ('5', 'Not recovering', 'Full-dose heparin and back on bypass; VA-ECMO if refractory (Levy 2023). Circuit kept ready (I C)', 'warn'),
+        ('6', 'Afterwards', 'Team decision on more protamine: no consensus. Next time consider an alternative such as bivalirudin', 'b1'),
+    ]
+    y += 14
+    h = 40
+    for n, head, txt, cls in steps:
+        b += f'<rect x="10" y="{y}" width="36" height="{h}" rx="8" class="f-b1"/>' + T(28, y + 26, n, 'f-n')
+        b += f'<rect x="52" y="{y}" width="658" height="{h}" rx="8" class="f-{cls}"/>'
+        b += T(62, y + 17, head, 'f-h', 'start') + T(62, y + 33, txt, 'f-s', 'start')
+        y += h + 6
+    y += 14
+    b += T(12, y, 'Risk: protamine (NPH) insulin, 10 to 30 times (best evidence). Fish allergy and vasectomy: on the UK label, but small', 'f-s', 'start')
+    b += T(12, y + 16, 'prospective series found no reactions (weak). Drugs and doses beyond those shown are local practice.', 'f-s', 'start')
+    b += T(12, y + 36, 'Drawn for these notes from Levy et al., J Thromb Haemost 2023 (author manuscript, full text), the STS/SCA/AmSECT 2018', 'f-s', 'start')
+    b += T(12, y + 52, 'guideline, TSRA ch. 49, Pannu 2016 and Guan 2018 (case reports) and the OpenAnesthesia summary (a teaching page).', 'f-s', 'start')
+    return svg(y + 64, b)
 
 
 # ---- figs_E1.py
