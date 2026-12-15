@@ -1017,3 +1017,485 @@ Added 12 December 2026. Sources as listed in part 1.
 - A peer-reviewed source for the spine rule in every view. Francis supports it only for LAO cranial, and the sources disagree on which side the spine is in RAO (Kesieme followed).
 - The Green, Frobisher and Ramcharitar trainee guide to views (abstract seen only, no full text found).
 - FitzGibbon's original paper; the grades are taken from Gaudino.
+
+## Conduit harvest in drawings 1: choosing a radial artery and testing the hand
+
+Added 15 December 2026 from: (1) Aldea GS, et al. The Society of Thoracic Surgeons clinical practice guidelines on arterial conduits for coronary artery bypass grafting. Ann Thorac Surg 2016 (volume and pages not confirmed from the copy read); read from the STS website PDF through a web extraction tool (recommendation list and the radial and gastroepiploic text; one pass, classes checked against the list). (2) Tatoulis J. The radial artery: an important component of multiarterial coronary surgery and considerations for its optimal harvest. JTCVS Tech 2020;5:46-55; doi:10.1016/j.xjtc.2020.10.042; PMC full text read through the extraction tool. (3) Nappi F, et al. The use of radial artery for CABG: an update. Biomed Res Int 2021;2021:5528006; PMC full text, first 100,000 of 136,000 characters. (4) Barbeau GR, et al. Evaluation of the ulnopalmar arterial arches with pulse oximetry and plethysmography: comparison with the Allen's test in 1010 patients. Am Heart J 2004;147:489-93; abstract only, with a secondary description of the four trace types (Francis J, cardiology teaching page). (5) BestBETs evidence table "Is the Allen's test adequate to safely confirm that a radial artery may be harvested for CABG?" (bestbets.org, search to March 2005), read online; the studies in it (Jarvis 2000, Abu-Omar, Meharwal 2001 and others) were not read themselves. (6) Abu-Omar Y, et al. Duplex ultrasonography predicts safety of radial artery harvest in the presence of an abnormal Allen test. Ann Thorac Surg 2004;77:116-9; abstract only (Oxford repository record, which shows no title or authors; BestBETs lists the same 287-patient study under 2000). (7) Desai ND, et al. (RAPS). N Engl J Med 2004;351:2302-9, and the 5-year report: read as the ACC trial summary, not the papers. The StatPearls "Allen test" chapter could not be opened. ESC/EACTS 2018 lines are those already in this tab.
+
+This adds to "Radial artery harvest: landmarks, operative steps, and the RAPCO, RADIAL and ROMA trials" and to "Conduit harvest and handling: the 2024 ESC/EACTS consensus" earlier in this tab. Landmarks, the Blitz steps, RAPCO, RADIAL and the consensus statements are there and are not repeated.
+
+### What the guidelines recommend
+
+| Recommendation | Class, level | Source |
+|---|---|---|
+| Radial artery rather than vein for a high-grade stenosis | I, B | ESC/EACTS 2018 (already in this tab) |
+| Radial as an adjunct to a mammary-to-LAD graft, or when the mammary is inadequate, for severe stenoses | IIa, B | STS 2016 |
+| A second arterial graft (right mammary or radial) in appropriate patients | IIa, B | STS 2016 |
+| Drugs against spasm when a radial is used | IIa, C | STS 2016 |
+| Arterial graft choice (targets, number, type) discussed by the heart team | I, C | STS 2016 |
+
+The ESC 2024 chronic coronary syndromes guideline makes no harvest or conduit-selection recommendation (full text on disk searched: it mentions the radial artery only as an access route).
+
+### How tight must the target be?
+
+- The randomised trials of radial against vein enrolled targets with more than 70% stenosis, to limit competitive flow (STS 2016). RAPS required a proximal narrowing of at least 70% in a circumflex or right coronary vessel at least 1.5 mm across.
+- Some series found more failures at 70 to 89% than above 90%; a later review found no clear cut-off (STS 2016).
+- Right coronary: the 2011 ACC/AHA guideline advised against an arterial graft to a right coronary stenosed under 90% (class III, level C), as STS 2016 quotes it.
+- ESC/EACTS 2018 (already here): radial patency falls sharply under 70%; use it above 70%, ideally above 90%.
+- String sign (diffuse narrowing of the graft): up to 7% of radial grafts (STS 2016); 7.0% radial against 0.9% vein at 1 year in RAPS.
+
+### Contraindications (Tatoulis 2020, with Nappi 2021)
+
+| Absolute | Relative |
+|---|---|
+| Ulnar supply inadequate on testing | Renal failure with a possible future fistula |
+| A dialysis fistula in that arm | Artery used for angiography, PCI or arterial monitoring |
+| Raynaud's phenomenon, collagen disease | Carpal tunnel syndrome |
+| Significant trauma to the arm | Left breast or axillary surgery, lymphoedema |
+| Severe calcification | Cold climate |
+| Lumen under 2 mm, or spasm under 2 mm that will not release | Skilled manual workers, for example musicians |
+
+- About 5 to 10% of radial arteries are unsuitable. Normal size is about 2 to 2.2 mm at the wrist and 3 to 3.5 mm proximally (Tatoulis).
+- Nappi adds proximal upper-limb obstruction, including left subclavian stenosis (up to 2%), and visible calcification (about 6% of coronary surgery patients).
+
+Renal patients. Two reasons to avoid the radial: the arm may be needed for a fistula, and medial calcification is common (27% of radial arteries in renal failure against 10% in diabetes; Tatoulis; Nappi). STS 2016 says nothing about kidney disease.
+
+After transradial angiography. The catheter and sheath cause spasm and intimal injury, and a large sheath can dissect (Nappi).
+
+- STS 2016: do not harvest a recently instrumented artery; a delay of about 3 months "may be reasonable", with too few data to set a safe interval.
+- Tatoulis: avoid it; if there is no choice, wait 3 months. Recently instrumented arteries had lower patency: 77% against 98% at 1 month and 59% against 78% at 12 months.
+- Nappi treats it as a contraindication and points to the other arm, which is usually untouched.
+
+### Modified Allen test
+
+1. Compress the radial and ulnar arteries at the wrist.
+2. The patient clenches and opens the fist (5 times in Tatoulis's method) and then relaxes the hand, which should be pale. Fingers must not be hyperextended: that gives a false positive (Blitz, already here).
+3. Release the ulnar artery, keep the radial compressed, and time the return of colour to the thenar eminence, thumb and adjacent fingers.
+
+If the hand never blanches, suspect a large anomalous lateral branch: the test is falsely reassuring (Tatoulis).
+
+!fig f99_allen_steps | The modified Allen test in three steps, and the refill time each published source accepted as adequate. Schematic drawn for these notes from Tatoulis 2020, Blitz 2013 and the BestBETs evidence table (Jarvis 2000, Barbeau 2004 and others as tabulated there)
+
+There is no agreed cut-off. Say which you use and why.
+
+| Cut-off counted as adequate | Who used it |
+|---|---|
+| 5 seconds | Blitz 2013; Abu-Omar (capillary refill under 5 s); best overall accuracy in Jarvis 2000 |
+| 6 seconds | Jarvis 2000 (pre-set); Sajja 2002, with oximetry and an intraoperative test |
+| 9 seconds | Barbeau 2004 |
+| 10 seconds | Tatoulis (over 20,000 harvests); Ruengsakulrach 2001; Meharwal 2001, with intraoperative oximetry |
+| 12 seconds | Johnson 1998 |
+
+- Accuracy against Doppler in 93 hands (Jarvis 2000, as tabulated by BestBETs): 5 s gave sensitivity 75.8% and specificity 81.7%; 6 s gave 54.5% and 91.7%; 3 s gave 100% and 27%.
+- Wording: BestBETs calls a normal test "negative"; Blitz and Tatoulis speak of false positives and false negatives without defining them. Safer to give the refill time and call it normal or slow (my note).
+- Safety record: Meharwal, 3,977 patients with a 10 s cut-off plus oximetry in theatre, no acute hand ischaemia. Sajja, 241 patients, false-negative rate 0.4%.
+- Dissent: Nappi calls the test unreliable, says it wrongly excluded 20 to 40% of patients, and prefers duplex for everyone. STS 2016 calls a properly done test a useful first screen that is neither perfectly sensitive nor specific.
+
+### Second-line tests
+
+Oximetry and plethysmography (Barbeau). Probe on the thumb; compress the radial artery for 2 minutes and watch the trace.
+
+| Type | Trace during compression | Meaning |
+|---|---|---|
+| A | No damping | Uninterrupted filling |
+| B | Damped, then recovers | Uninterrupted filling |
+| C | Lost, then partly returns | Collaterals recruited |
+| D | Lost, no recovery by 2 minutes | No pulsatile collateral flow: do not use |
+
+- In 1,010 patients before catheterisation, an Allen test of 9 s or less passed 93.7% (excluded 6.3%), whereas types A to C passed 98.5% (excluded 1.5%). Exclusion was commoner in men and with age.
+- Barbeau studied access for catheterisation, not harvest. Its use before harvest follows STS 2016, which notes that many surgeons add oximetry change on occlusion, dynamic Doppler or digital pressure as a second test.
+
+!fig f99_barbeau | Barbeau types A to D: the thumb plethysmography trace during 2 minutes of radial compression, with what each means. Traces are schematic; drawn for these notes from Barbeau 2004 (abstract) and a secondary description of the four types
+
+Duplex ultrasound.
+
+- What it adds: radial diameter, calcification, atheroma and earlier damage; flow in the forearm and digits (Tatoulis). Avoid a distal lumen under 2 mm (Tatoulis; Blitz).
+- Abu-Omar 2004: 287 patients for total arterial grafting. 244 (85%) had a normal Allen test on the left and went straight to harvest. Of 43 with an abnormal test, 5 also had an abnormal scan; 3 of those had a normal right arm, which was used. No hand ischaemia in the series.
+- Numerical duplex criteria (velocity change, flow reversal) were not found in a source read for these notes.
+- Digital pressure during radial compression: thresholds of 36 to 40 mmHg were tested by Starnes 1999 (BestBETs table), with half of abnormal Allen tests being false alarms.
+
+BestBETs bottom line: a normal Allen test safely selects patients, though the cut-off is disputed; an abnormal test should lead to a second test before refusing the artery.
+
+### Viva lines
+
+- "I use the radial for a left-sided target with a stenosis over 70%, and for the right coronary only if it is over 90% or occluded."
+- "I check the hand with a modified Allen test and, if refill is slow, oximetry or duplex. I look at the artery itself with duplex if there is renal disease, diabetes or an earlier radial puncture."
+- "I avoid an arm with a fistula, or one that may need a fistula, and an artery catheterised in the last 3 months."
+
+
+## Conduit harvest in drawings 2: radial artery harvest, endoscopic harvest, spasm and complications
+
+Added 15 December 2026 from: Tatoulis 2020 and STS 2016 (as in part 1); Blitz 2013 and the 2024 ESC/EACTS conduit consensus as already summarised in this tab; (1) Gaudino M, Benedetto U, Fremes SE, et al. Effect of calcium-channel blocker therapy on radial artery grafts after coronary bypass surgery. J Am Coll Cardiol 2019;73:2299-306; doi:10.1016/j.jacc.2019.02.054; full-text PDF (university repository copy) read through the extraction tool. (2) Huang TY, et al. Radial artery harvesting in CABG: endoscopic or open method? A meta-analysis. PLoS One 2020;15:e0236499; PMC full text, first 100,000 characters (its abstract and results give different study counts; the results text is used). (3) Ferdinand FD, et al. Endoscopic conduit harvest in CABG surgery: an ISMICS systematic review and consensus conference statements. Innovations 2017;12:301-19; the paper was not accessible: statements read from a manufacturer's one-page reprint of them (Getinge), checked twice. (4) RAPS as the ACC trial summary (papers not read).
+
+### The plane, in cross-section
+
+!fig f99_forearm_section | Mid-forearm cross-section: the radial artery and its venae comitantes between brachioradialis and flexor carpi radialis, the incision, and the two nerves at risk. Arrangement schematic drawn for these notes from Blitz 2013 and Tatoulis 2020; deeper muscles are not labelled because the sources do not describe them
+
+- Lateral antebrachial cutaneous nerve: in the superficial fascia over brachioradialis, often beside the cephalic vein. An incision medial to the artery avoids it (Tatoulis; Blitz).
+- Superficial radial nerve: lateral to the artery under brachioradialis. It is hurt by retraction, so retract little.
+- No major motor nerve runs with the artery, so weakness is rare (Tatoulis).
+
+### Steps
+
+!fig f99_radial_strip | Open radial artery harvest in six steps: incision, fascia, pedicle and branches, clamp test, division and dilatation, closure. Schematic drawn for these notes from Blitz 2013 (steps as already in this tab), Tatoulis 2020 and the 2024 ESC/EACTS conduit consensus
+
+What Tatoulis adds to the Blitz steps already in this tab:
+
+- Open 3 cm at the wrist first, to check size and calcification before committing.
+- Preserve the recurrent radial and interosseous branches.
+- Clip the distal end, inject 2 to 3 mL of antispasm solution into the lumen and let the artery beat against the closed end. Then secure the proximal stump with three medium clips, well clear of the ulnar artery.
+- Skeletonise only about 2 cm distally and 3 to 4 cm proximally. (The consensus says 2 to 3 cm at each end.)
+- Fasciotomy along the wound and a drain for 24 hours.
+
+Pedicled or skeletonised, clips or harmonic scalpel.
+
+| Choice | Point | Source |
+|---|---|---|
+| Pedicle with both veins | Standard; the veins are the handle | Blitz; Tatoulis |
+| Full skeletonisation | Little extra length, more endothelial injury | 2024 consensus (already here) |
+| Clips and scissors | No heat near the artery | Tatoulis |
+| Harmonic scalpel | Less thermal damage than diathermy; less spasm, larger lumen; no difference in flow or patency | Tatoulis; consensus |
+| Diathermy | Low power (about 20 W), far from the artery; bipolar more precise than monopolar | Blitz; consensus |
+
+### Endoscopic harvest
+
+The steps (3 cm wrist incision, tourniquet, CO2, sealed tunnel) are in the earlier radial section.
+
+| Outcome, endoscopic against open (Huang 2020; 24 studies, 4,033 patients, 9 randomised) | Relative risk (95% CI) |
+|---|---|
+| Wound infection | 0.29 (0.14 to 0.60) |
+| Any wound complication | 0.33 (0.18 to 0.62) |
+| Neurological complication at the harvest site | 0.41 (0.27 to 0.62) |
+| Graft patency | 0.91 (0.79 to 1.06), not significant |
+| Death in hospital or by 30 days | 0.63 (0.15 to 2.65) |
+| Long-term survival | 0.95 (0.78 to 1.16) |
+
+- Limits: mostly short follow-up, mixed designs, patency measured in different ways.
+- Tatoulis: patency similar (about 90% at 6 to 10 years), better cosmesis, fewer infections.
+- ISMICS 2017, as printed on the reprint: endoscopic radial harvest "should be the standard of care" (class I, level B); it reduces wound complications (I, B-R) and improves pain and satisfaction (I, B-NR). The non-inferiority statement on conduit quality is printed as class III, B-R, which does not fit the other three and could not be checked against the paper.
+- The 2024 ESC/EACTS consensus (already here) takes the opposite line: open harvest remains the standard because organ-bath studies show better endothelial function, and no adequately powered trial exists. Give both in a viva.
+
+### Preventing spasm
+
+Topical and intraluminal agents (Tatoulis 2020).
+
+| Agent | Recipe or note |
+|---|---|
+| Papaverine | 30 mg in 30 mL heparinised arterial blood at 37°C. Acidic (pH 4.4 to 4.8), so buffer it, for example in Ringer's lactate |
+| Nitroglycerine with verapamil | Topical; effect lasts about 8 hours. No doses in Tatoulis or in the consensus |
+| Milrinone | 5 mg in 50 mL heparinised arterial blood, topical |
+| Phenoxybenzamine | Topical, lasts up to 18 hours, best with verapamil; poorly soluble and not widely available |
+| Calcium-channel blockers | Verapamil preferred topically; nifedipine far more potent than diltiazem, which is weak |
+
+- Note the disagreement on the carrier: Tatoulis mixes in heparinised blood; the 2024 consensus prefers a solution without blood for the radial, because blood may add to spasm.
+- STS 2016: calcium-channel blockers with or without nitrates are the usual agents; give them locally where possible because systemic doses drop the pressure.
+- After the operation (Tatoulis's practice): intravenous nitroglycerine 10 to 100 micrograms/min for 24 hours, then oral or topical nitrate for 2 to 3 days; or a milrinone or diltiazem infusion for 24 to 48 hours.
+
+Oral calcium-channel blocker afterwards: the pooled analysis (Gaudino, JACC 2019).
+
+| Item | Detail |
+|---|---|
+| Design | Post hoc, observational, patient-level data from 6 randomised radial trials (RAPCO, RAPS, RSVP, Petrovic, Stand-in-Y, Yoo). RAPS used only in a sensitivity analysis |
+| Patients | 732: 502 on a blocker (amlodipine or diltiazem, by trial protocol), 230 not. Angiography in 443 |
+| Follow-up | Clinical median 60 months; angiographic median 55 months |
+| Death, MI or repeat revascularisation | HR 0.52 (0.31 to 0.89). Cumulative 3.7% against 9.3% at 3 years; 13.4% against 17.6% at 6 years |
+| Radial graft occlusion | HR 0.20 (0.08 to 0.49). Cumulative 0.9% against 8.6% at 3 years; 9.6% against 21.4% at 6 years; 14.3% against 38.9% at 9 years |
+| By drug | Diltiazem: events HR 0.29, occlusion 0.20. Amlodipine: events 0.42, occlusion 0.30 |
+| Duration | At least 1 year beat shorter courses; nothing proven beyond a year |
+| Weakness | Not randomised for the drug. Treated patients were younger, more often male and more often off-pump |
+
+- STS 2016 (written before this analysis): little support for long-term use; a systematic review found no definite benefit.
+- Tatoulis: about 6 months, for example amlodipine 2.5 to 5 mg daily. The 2024 consensus: consider 1 year.
+- No randomised trial of adequate size exists; the consensus lists it as a gap.
+
+### RAPS (Radial Artery Patency Study)
+
+| Item | Detail |
+|---|---|
+| Design | 561 patients; each was their own control. Radial to the circumflex and vein to the right coronary, or the reverse, chosen at random; mammary to the LAD |
+| Entry | Under 80, triple-vessel disease, ejection fraction over 35%; target at least 1.5 mm with a stenosis of at least 70% |
+| 1 year (440 with angiography) | Occlusion 8.2% radial against 13.6% vein (P = 0.009). String sign 7.0% against 0.9% |
+| Late (269 with angiography) | Complete occlusion 8.9% against 17.8%, OR 0.50 (0.32 to 0.80). Functional occlusion 12.0% against 18.8%, OR 0.64 (0.41 to 0.98) |
+
+Figures are from the ACC summary; check against the papers before quoting to a decimal place.
+
+### Complications of radial harvest
+
+| Complication | How often | Source |
+|---|---|---|
+| Hand ischaemia | Extremely rare. Tatoulis reports 2 early fingertip cases in his own series, both in scleroderma. None in Meharwal's 3,977 or Abu-Omar's 287 | Tatoulis; BestBETs |
+| Sensory disturbance | Up to 30% early, commoner after open harvest, usually gone by 12 months. STS 2016: transient pain, paraesthesia or weakness in up to about one-third | Tatoulis; STS |
+| Lasting numbness or paraesthesia | 1.22% beyond 6 months (Meharwal) | BestBETs |
+| Haematoma or seroma | Under 1% | Tatoulis |
+| Infection | Under 1%, slightly more after open harvest | Tatoulis |
+| Hand function at 12 months | No measurable difference | Tatoulis |
+| Compartment syndrome | The reason the deep fascia is left open; no rate found | Blitz |
+
+Hand ischaemia after harvest: no management algorithm was found in a source read for these notes. Tatoulis reports one later arterial reconstruction.
+
+### Viva lines
+
+- "Incision medial to the artery to spare the lateral cutaneous nerve; minimal retraction to spare the superficial radial nerve; never hold the artery; clamp and feel for pulsation beyond the clamp before I divide; leave the fascia open."
+- "Topical verapamil and nitroglycerine, storage without blood, and I would give amlodipine for a year on the strength of a pooled observational analysis, not a trial."
+
+
+## Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage
+
+Added 15 December 2026 from: (1) StatPearls. Anatomy, bony pelvis and lower limb: saphenous nerve, artery, and vein (statpearls.com point-of-care page; authors and update date not shown on the page read). (2) Krishnamoorthy B, Critchley WR, Glover AT, et al. A randomized study comparing three groups of vein harvesting methods for coronary artery bypass grafting: endoscopic harvest versus standard bridging and open techniques. Interact Cardiovasc Thorac Surg 2012;15:224-8; doi:10.1093/icvts/ivs164; PMC full text read through the extraction tool. (3) Akowuah E, Burns D, Zacharias J, Kirmani BH. Endoscopic vein harvesting. J Thorac Dis 2021;13:1899-908; doi:10.21037/jtd-20-1819; PMC full text, two passes. (4) Raja SG, Sarang Z. Endoscopic vein harvesting: technique, outcomes, concerns and controversies. J Thorac Dis 2013;5(Suppl 6):S630-7; journal full text. (5) Yatsuk S, Babliak D. Endoscopic vein harvesting for coronary artery bypass grafting. CTSNet, January 2026; doi:10.25373/ctsnet.31141195; text read, video not viewed. (6) Sampath HK, et al. J Clin Med 2024;13:3405 (technique paragraph and wound figures). (7) NICE IPG494, section 3 (the procedure) only; the recommendations page could not be opened. (8) Ran J, et al. The effect of endoscopic vein harvesting in coronary artery bypass surgery. J Thorac Dis 2020;12:1991-8 (one point only). (9) Samano N, Souza D, Dashwood MR. Saphenous veins in coronary artery bypass grafting need external support. Asian Cardiovasc Thorac Ann 2021;29:457-67; and Papakonstantinou NA, et al. Ann Card Anaesth 2016;19:481-8; both PMC full text. (10) DuraGraft: Perrault LP, et al. J Thorac Cardiovasc Surg 2021;161:96-106, abstract only; NICE Medtech innovation briefing MIB184, evidence chapter; Misfeld M, et al. Interdiscip Cardiovasc Thorac Surg 2024;38:ivae014 (European DuraGraft Registry), PMC full text. The StatPearls chapter on saphenous vein harvest (NBK537035) could not be opened.
+
+The starting point at the malleolus, "short skin bridges", gentle distension and reversal are in Cardiac 12 ("Mammary and vein harvest, and choosing targets") and Cheat sheet 21. Distension pressures, storage solutions and the consensus statements are in "Conduit harvest and handling" earlier in this tab.
+
+### Anatomy
+
+!fig f99_leg_vein | Medial view of the leg: course of the long saphenous vein from the dorsal venous arch to the saphenous opening, the saphenous nerve beside it below the knee, and where each harvest starts. Arrangement schematic, not to scale; drawn for these notes from the StatPearls anatomy chapter, Krishnamoorthy 2012 and Akowuah 2021
+
+| Structure | Course |
+|---|---|
+| Long saphenous vein | Begins at the dorsal venous arch of the foot; runs in front of the medial malleolus and up the medial leg; passes the medial epicondyle of the femur; enters the saphenous opening and joins the femoral vein |
+| Saphenous nerve | Largest cutaneous branch of the femoral nerve (L3, L4), sensory only. Lies in the adductor canal in the thigh. At the level of the medial femoral condyle it divides into an infrapatellar branch (front and inner knee) and a sartorial branch |
+| Sartorial branch | Becomes superficial between the sartorius and gracilis tendons, sometimes above or below the joint line, then runs with the vein to supply the medial leg and ankle |
+| Lower third of the leg | Nerve and vein share a common fascia. This is where harvest causes saphenous neuralgia: hyperaesthesia or numbness |
+
+- Finding the vein: feel it at the medial malleolus and follow it along the medial border of the tibia (Sampath 2024). Ultrasound mapping before the incision shows calibre, varicosities and branches (Akowuah).
+- The surface landmark for the saphenofemoral junction was not given in a source read for these notes.
+- So: the nerve is deep and away from the vein in the thigh, and bound to it in the calf. Numbness figures already in Cheat sheet 21 (Aziz 2006): paraesthesia at 3 months or later 32% conventional against 11% minimally invasive.
+
+### Three techniques
+
+!fig f99_harvest_compare | Open, bridged and endoscopic vein harvest: the incisions, and harvest time, vein repairs, haematoma, numbness and wound infection in the Manchester randomised comparison of 150 patients, with the UK VICO histology underneath. Drawn for these notes from Krishnamoorthy 2012 and Krishnamoorthy 2017
+
+Open harvest (Krishnamoorthy 2012; Sampath 2024; Cardiac 12).
+
+1. Start about two fingers above the medial malleolus (0.5 to 1 cm in front of and above it in the Cardiac 12 description).
+2. One continuous incision directly over the vein, so that no tissue flaps are raised (Samano 2021).
+3. Free the vein; tie each branch (absorbable ties) or clip it (titanium clips) and divide it.
+4. Cannulate the distal end, flush gently and look for leaks; repair avulsions with fine sutures. The vein is reversed for use (Cardiac 12).
+5. Close in layers; dressing and a pressure bandage for 24 to 48 hours.
+
+Bridged harvest ("standard bridging technique", Krishnamoorthy 2012).
+
+1. A 2 to 3 cm incision above the medial malleolus.
+2. Further 2 to 3 cm incisions 5 to 6 cm apart along the vein.
+3. Dissect the vein in the tunnels under the skin bridges with West and Langenbeck retractors, Metzenbaum scissors and a vein hook; clip branches with titanium clips.
+4. Preparation and closure are not described separately from open harvest in the paper.
+
+Endoscopic harvest (Akowuah 2021; Krishnamoorthy 2012; Raja 2013; Yatsuk 2026).
+
+1. Map the vein with ultrasound. Prepare the whole leg as for open harvest, which is the bail-out. Knee flexed (90° in Yatsuk).
+2. A 2 to 3 cm incision at the knee (transverse in Akowuah; just below the knee in Krishnamoorthy; 3 to 4 cm above the knee crease in Yatsuk). Find the vein by blunt dissection. A 3 cm incision above the knee yields about 35 cm of vein; more needs a second pass or incision (Raja).
+3. Heparin 5,000 units intravenously before the port goes in, to prevent clot in the vein.
+4. Port in, CO2 at 3 L/min; 12 mmHg in the sealed system used by Krishnamoorthy. "Closed" (sealed, pressurised) and "open" (unsealed) tunnel systems exist.
+5. Dissect with the conical tip under vision: front of the vein, then behind and to each side.
+6. Change to the cautery tool. Seal and divide each branch as far from the vein as possible.
+7. A stab incision at the groin (or ankle) to clamp, tie and divide the far end. Withdraw the vein through the knee incision by gentle traction.
+8. Prepare the vein: clip or tie branch stumps, repair tears with 7-0 polypropylene, flush gently. Yatsuk marks it with dye to prevent twisting.
+9. Close and bandage the leg. Drain or not varies: Raja drains the tunnel and wraps the leg for 48 hours; Krishnamoorthy and Yatsuk left no drain.
+
+NICE IPG494 describes the same procedure and adds that the tunnel may be packed with an antibiotic-soaked swab, removed before closure.
+
+### What goes wrong with endoscopic harvest
+
+| Problem | Detail | Source |
+|---|---|---|
+| Clot in the vein | From stasis in a pressurised tunnel. Prevent with heparin first (5,000 units, or full dose to an ACT over 300 s) or an open CO2 system | Raja |
+| Vein injury | Traction, perforation, heat. Visible injuries 3 to 5 times as common as with open harvest; over 4 injuries on a vein lowered 5-day patency (67% against 96%) | Raja |
+| Learning curve | Deep vessel injury more frequent under 100 cases than over 900. REGROUP required over 100 harvests, a programme at least 2 years old and under 5% conversion | Raja; Akowuah |
+| Haematoma | 12 of 50 against 1 of 50 with open harvest when no tunnel drain was used | Krishnamoorthy 2012 |
+| Unsuitable leg | Not appropriate when the vein is very superficial | Ran 2020, J Thorac Dis |
+| CO2 embolism | No rate found in the sources read | |
+
+UK position: under 20 to 30% of patients have endoscopic harvest, because of the patency concern (Akowuah 2021).
+
+### Preparing the vein
+
+- Conventional: strip the surrounding tissue, cannulate, distend to overcome spasm and show leaks, tie or clip branches, store. The pressure problem and the numbers (hand distension can exceed 600 mmHg; endothelial loss of 29%, 54% and 91% at 50, 100 and 300 mmHg) are in the consensus section earlier in this tab. Use a pressure-limiting syringe; store in a buffered solution, not saline.
+- No-touch: no stripping and no distension (next section).
+- Avoid over-distension after endoscopic harvest as well (Raja).
+
+### Storage solution: DuraGraft
+
+- What it is: an "endothelial damage inhibitor": a pH-balanced salt solution with glutathione, L-ascorbic acid and L-arginine, mixed from two containers in theatre. Veins and free arterial grafts are flushed and stored in it between harvest and anastomosis (Misfeld 2024).
+
+| Study | Design | Result |
+|---|---|---|
+| Perrault 2021 | Randomised within each patient: one vein graft in DuraGraft, one in heparinised saline; 125 grafts per arm; CT at 1, 3 and 12 months | Primary end point, wall thickness change at 3 months: no difference. At 12 months wall thickness 0.12 against 0.20 mm (P = 0.02). Occluded or thrombosed grafts 9 against 11 |
+| Haime 2018 (NICE MIB184) | Retrospective, sequential periods; 2,436 US veterans, 99% men | Non-fatal MI HR 0.55 (0.41 to 0.74); repeat revascularisation HR 0.65 (0.44 to 0.97); major events HR 0.81 (0.70 to 0.94) |
+| European DuraGraft Registry | Observational, 2,964 patients, 45 hospitals, no control arm; manufacturer-funded | One-year event rates only (5.5 to 7.9% by diabetes status) |
+
+- No trial has shown better patency or fewer clinical events. The 2024 consensus recommends a buffered solution over saline, without naming a product.
+
+### Viva lines
+
+- "Below the knee the saphenous nerve lies on the vein, so I stay on the vein, take branches flush with care, and warn the patient about numbness on the inner calf."
+- "Endoscopic harvest: knee incision, heparin 5,000 units first, CO2 tunnel, branches divided away from the vein, groin stab to finish. It reduces wound problems; the cost is a learning curve, haematoma and vein repairs."
+
+
+## Conduit harvest in drawings 4: the vein harvest evidence and the no-touch technique
+
+Added 15 December 2026 from: (1) Lopes RD, Hafley GE, Allen KB, et al. Endoscopic versus open vein-graft harvesting in coronary-artery bypass surgery. N Engl J Med 2009;361:235-44; abstract only (Duke repository record). (2) Zenati MA, Bhatt DL, Bakaeen FG, et al. Randomized trial of endoscopic or open vein-graft harvesting for coronary-artery bypass (REGROUP). N Engl J Med 2019;380:132-41; abstract only (Mount Sinai repository record) plus the ACC trial summary. (3) Krishnamoorthy B, Critchley WR, Thompson AJ, et al. Study comparing vein integrity and clinical outcomes in open vein harvesting and 2 types of endoscopic vein harvesting for coronary artery bypass grafting (the UK VICO trial). Circulation 2017; doi:10.1161/CIRCULATIONAHA.117.028261; PMC full text read through the extraction tool. (4) Deb S, Singh SK, de Souza D, et al. SUPERIOR SVG: no touch saphenous harvesting to improve patency following coronary bypass grafting. J Cardiothorac Surg 2019; doi:10.1186/s13019-019-0887-x; PMC full text. (5) PATENCY trial (the "Tian et al." trial of the 2024 consensus; NCT03126409), 12-month report: Circulation 2021; doi:10.1161/CIRCULATIONAHA.121.055525; read as the American Heart Association news release; the 3-year report (BMJ 2025; doi:10.1136/bmj-2024-082883) read as the BMJ Group press release. Neither paper was read. (6) SWEDEGRAFT: ESC Congress 2024 press release only. (7) Samano 2021 and Papakonstantinou 2016 (as in part 3); Samano N, Souza D, Pinheiro BB, Kopjar T, Dashwood M. Twenty-five years of no-touch saphenous vein harvesting for coronary artery bypass grafting. 2020; doi:10.21470/1678-9741-2019-0238, PMC full text; Vervoort D, Malik A, Fremes SE. JTCVS Tech 2021;10:102-9, PMC full text. (8) ISMICS 2017 statements from the manufacturer's reprint (see part 2).
+
+REGROUP's primary result, the pooled wound and patency figures and the 12-month PATENCY figures are already in "Conduit harvest and handling" earlier in this tab (there the PATENCY trial is "the Tian RCT", its name not then known). This section adds the trial detail that section said it lacked.
+
+### Endoscopic against open harvest
+
+| Study | Design | Result |
+|---|---|---|
+| PREVENT IV analysis (Lopes 2009) | Not randomised for harvest. 1,753 endoscopic, 1,247 open, within a trial of a vein graft drug | Vein graft failure (stenosis of 75% or more) at 12 to 18 months 46.7% against 38.0%, P < 0.001. At 3 years: death, MI or revascularisation 20.2% against 17.4%, adjusted HR 1.22 (1.01 to 1.47); death or MI HR 1.38 (1.07 to 1.77); death 7.4% against 5.8%, HR 1.52 (1.13 to 2.04) |
+| ROOBY analysis | Not randomised for harvest | Occlusion at 1 year 25.5% against 14.8% (as quoted by Akowuah 2021) |
+| REGROUP (Zenati 2019) | Randomised; 1,150 patients, 16 Veterans Affairs centres, expert harvesters only; on-pump CABG by sternotomy; 0.5% women | Median 2.78 years: death, MI or revascularisation 13.9% endoscopic against 15.5% open, HR 1.12 (0.83 to 1.51). Death 6.4% against 8.0%; MI 4.7% against 5.9%; revascularisation 5.4% against 6.1%. Leg wound infection 1.4% against 3.1%, RR 2.26 (0.99 to 5.15). No angiography |
+| UK VICO (Krishnamoorthy 2017) | Randomised; single centre (Manchester); 301 patients, 100 per arm; one harvester with over 250 endoscopic and over 2,000 open harvests | See below |
+| Meta-analyses (as tabulated by Akowuah 2021) | Mixed designs | Wound infection OR 0.27 (0.22 to 0.32) for endoscopic. Graft occlusion RR 1.39 (1.11 to 1.75) and stenosis OR 1.38 (1.01 to 1.88) against it. Mid-term mortality OR 0.90 (0.79 to 1.03). Stay 0.6 days shorter |
+
+Why PREVENT IV may mislead (as later authors note): harvest method was not randomised and the technique was not standardised (Raja 2013); every vein was pressurised ex vivo with study drug or placebo, and graft failure rates were higher than in other CABG trials (Williams et al., STS database study, PMC3699197, introduction only).
+
+UK VICO in detail.
+
+- Arms: closed-tunnel endoscopic (pressurised CO2), open-tunnel endoscopic (unpressurised CO2), and open harvest through a long incision.
+- Primary end points were histological: endothelial integrity (CD34), muscle damage and endothelial stretching.
+
+| Measure | Closed tunnel | Open tunnel | Open harvest |
+|---|---|---|---|
+| Endothelial integrity, proximal sample (median) | 91.5% | 91.6% | 95.8% (P < 0.001) |
+| Endothelial integrity, distal sample | 92.3% | 91.8% | 95.4% (P = 0.07) |
+| Proximal endothelial stretching | 61% | 66% | 46% |
+| Proximal circular muscle hypertrophy | 45% | 66% | 14% |
+| Major cardiac events by 24 months (per 100) | 11 | 12 | 10 |
+| Leg wound numbness | 3% | 10% | 52% |
+| Probability of being cost-effective at £20,000 per QALY | 75% | 19% | 6% |
+
+- Conclusion: open harvest keeps the vein slightly healthier, but the damage did not translate into clinical events up to 48 months (trial not powered for them). Both endoscopic methods improved quality of life; the closed-tunnel system was the likeliest to be cost-effective.
+- Harvest cost about £1,180 (closed) and £981 (open tunnel) more than open harvest, offset by about £814 and £598 of later savings.
+
+Guidance.
+
+| Body | Statement |
+|---|---|
+| ESC/EACTS 2018 (already here) | Endoscopic vein harvest by experienced surgeons to reduce wound complications: IIa, A |
+| ESC/EACTS 2024 consensus (already here) | Endoscopic for high leg-wound risk; open, preferably no-touch, for low risk |
+| ISMICS 2017 (manufacturer's reprint; paper not read) | Endoscopic vein harvest should be standard of care (I, B); reduces wound complications (I, A), stay and outpatient wound care (I, A), pain and dissatisfaction (I, A); non-inferior conduit quality (IIa, B-R) |
+
+### No-touch harvest (Souza technique)
+
+!fig f99_notouch_section | Conventional against no-touch vein in cross-section, with the 16-year Souza trial patency, the PATENCY 3-year occlusion rate and the SWEDEGRAFT result. Schematic drawn for these notes from Samano 2021, Papakonstantinou 2016, Vervoort 2021 and the trial reports listed above
+
+Steps, as Souza's group describe them:
+
+1. Mark the vein on the skin with ultrasound before surgery; this also checks size and quality.
+2. Incise directly over the vein, with no flaps. One long incision, or separate calf and thigh incisions that skip the many branches at the knee.
+3. With scissors and diathermy, take the vein with a cuff of fat about 0.5 cm wide on each side and a thin layer in front and behind. Instruments touch the fat, never the vein.
+4. Tie and divide each branch at that same distance from the vein.
+5. Do not distend it. Untouched, it does not go into spasm, so the lumen stays folded.
+6. Cover it with saline-soaked swabs in the leg; once out, store it in heparinised blood. Leaks are found at arterial pressure after it is connected (Vervoort).
+7. Close the leg with interrupted or continuous sutures.
+
+Why it should work is in the consensus section above (intact vasa vasorum, adventitial nitric oxide synthase, the fat as an external support).
+
+| Trial | Design | Graft result | Leg wound |
+|---|---|---|---|
+| Souza single-centre trial | Three groups at first (conventional, intermediate, no-touch); two followed long term, 27 patients each by 16 years | Patent at 1.5, 8.5 and 16 years: no-touch 95%, 91%, 83%; conventional 89%, 77%, 64% (P = 0.08, 0.01, 0.03). Mammary at 16 years 88% | 11.1% no-touch, 7.3% intermediate, 4.3% conventional (a three-group comparison quoted by Papakonstantinou, not named there as this trial) |
+| PATENT SVG (Verma) | 17-patient pilot, 12 months; vein wall morphometry and smooth muscle activation, not patency | Listed in Vervoort 2021, Table 1; paper not read | |
+| SUPERIOR SVG (Deb 2019) | 250 patients, 12 centres (Canada, Sweden, Israel); stopped short of target for lack of funding | Occlusion or cardiovascular death at 1 year 5.5% against 10.6%, OR 0.49 (0.19 to 1.28), P = 0.15. Occlusion alone 6.9% against 10.3% | Infection at 30 days 23.3% against 9.5% (P < 0.01); by 1 year 25.4% against 11.8% |
+| PATENCY (China; Circulation 2021, BMJ 2025) | 2,655 patients, 7 centres; CT angiography | Occlusion 2.8% against 4.8% at 3 months; 3.7% against 6.5% at 12 months; 5.7% against 9.0% at 3 years | Surgical treatment of the leg wound by 3 months 10.3% against 4.3% |
+| SWEDEGRAFT (ESC 2024) | Registry-based, 902 patients, 8 Swedish centres and 1 Danish | Graft failure (occlusion or over 50% stenosis on CT or angiogram, or death) at 2 years 19.8% against 24.0%; difference -4.3% (-10.1 to 1.6), P = 0.15 | 24.7% against 13.8% at 3 months; 49.6% against 25.2% at 2 years |
+
+- Clinical outcomes. PATENCY at 3 years: non-fatal MI 1.2% against 2.7%, repeat revascularisation 1.1% against 2.2%, recurrent angina 6.2% against 8.4%, cardiac readmission 7.1% against 10.2%, all lower with no-touch; no difference in death or the combined end point (press release; no hazard ratios given). SWEDEGRAFT: death, MI or revascularisation 12.6% against 9.9% at a mean of 52 months, HR 1.30 (0.87 to 1.93). SUPERIOR SVG: 18.1% against 15.4%.
+- A trial name to get right: the large Chinese trial is PATENCY. "PATENT SVG" is the small pilot.
+- Wound risk in PATENCY was higher in women, diabetics and hypertensives, and fell as the trial went on.
+- Mannion: harvest-site complications needing vacuum dressing or intravenous antibiotics 18% with no-touch against 2% with endoscopic harvest (as quoted by Papakonstantinou).
+- Reading: no-touch reliably lowers early occlusion in the largest trial and in its home centre; the Scandinavian pragmatic trial did not confirm it; every trial shows more leg wound trouble. The 2018 guideline's IIa B for no-touch with open harvest predates SWEDEGRAFT.
+
+!fig f99_patency_evidence | Graft results by conduit and harvest method: RAPS late angiography, 16-year patency in the Souza trial with Suma's gastroepiploic series for scale, graft failure in the three multicentre no-touch trials, and the PREVENT IV harvest analysis. Bars from zero; each panel has its own definition of failure, so compare within panels only. Drawn for these notes from the sources listed in parts 2, 4 and 5
+
+### Leg wound complications, in one table
+
+| Setting | Rate |
+|---|---|
+| Open harvest, infection (range across series) | 2 to 25% (Raja 2013) |
+| Endoscopic against open, infection | OR 0.27 (Akowuah); REGROUP 1.4% against 3.1% |
+| Singapore cohort (Sampath 2024) | Any leg wound complication 18.6% endoscopic against 32.0% open; infection 5.3% against 8.2%; haematoma 3.2% against 1.3% |
+| No-touch against conventional | SUPERIOR SVG 23.3% against 9.5% at 30 days; PATENCY 10.3% against 4.3% needing surgery; SWEDEGRAFT 24.7% against 13.8% at 3 months |
+| Numbness | VICO: 52% open, 3 to 10% endoscopic |
+
+Management of a leg wound that breaks down was not covered in the sources read for these notes.
+
+### Viva lines
+
+- "PREVENT IV raised the alarm but was not randomised for harvest. REGROUP, which was, found no difference in death, infarction or revascularisation at about 3 and 5 years with expert harvesters, and fewer leg infections. VICO shows open harvest keeps slightly more endothelium, with no difference in events."
+- "No-touch means a fat pedicle, no distension and storage in blood. It halves occlusion in PATENCY; SWEDEGRAFT was neutral; leg wound problems roughly double. I would use it in a thin, non-diabetic patient with a good leg and endoscopic harvest in an obese diabetic."
+
+
+## Conduit harvest in drawings 5: second mammary, gastroepiploic and short saphenous vein, and choosing by target
+
+Added 15 December 2026 from: (1) Taggart DP, Benedetto U, Gerry S, et al.; Arterial Revascularization Trial Investigators. Bilateral versus single internal-thoracic-artery grafts at 10 years. N Engl J Med 2019 (journal and year as already cited in these notes; the record read shows neither); abstract only (Oxford repository record). (2) Suma H. Gastroepiploic artery graft in coronary artery bypass grafting. Ann Cardiothorac Surg 2013;2:493-8; doi:10.3978/j.issn.2225-319X.2013.06.04; journal full text read through the extraction tool. (3) STS 2016 arterial conduit guideline (as in part 1). (4) Brandt CP, et al. Endoscopic vein harvest of the lesser saphenous vein in the supine position. Interact Cardiovasc Thorac Surg 2013;16:1-4; abstract only. TSRA Review ch. 50, re-read for the list of other conduits.
+
+### Where each conduit is covered
+
+| Conduit | Where |
+|---|---|
+| Left internal mammary: anatomy and harvest | Cardiac 12, "Mammary and vein harvest, and choosing targets"; Cheat sheet 21, section 1 (skeletonised takedown step by step). Not repeated here |
+| Skeletonised against pedicled mammary; harmonic against diathermy | This tab, "Conduit harvest and handling: the 2024 ESC/EACTS consensus" |
+| Composite, sequential and extension grafts | This tab, "Composite, sequential and extension arterial grafts" |
+| Bilateral mammary against mammary plus radial | This tab, "ICVTS best evidence topics" and the 2025 to 2026 evidence section |
+| Radial artery | This tab: landmarks and trials section, and parts 1 and 2 above |
+| Long saphenous vein | Parts 3 and 4 above |
+
+### Right and bilateral mammary: the ART trial
+
+| Item | Detail |
+|---|---|
+| Design | Randomised; 3,102 patients for CABG: 1,548 bilateral, 1,554 single mammary; other grafts as needed |
+| Primary outcome | Death from any cause at 10 years |
+| Result | 20.3% bilateral against 21.2% single; HR 0.96 (0.82 to 1.12), P = 0.62 |
+| Death, MI or stroke | 24.9% against 27.3%; HR 0.90 (0.79 to 1.03) |
+| Why it may be neutral | 13.9% of the bilateral group received only one mammary; 21.8% of the single group also had a radial artery, so many "single" patients had two arterial grafts |
+
+- Guideline position: bilateral mammary grafting is IIa B when sternal risk is not excessive (STS 2016; ESC/EACTS 2018), with skeletonised harvest (STS IIa B), smoking cessation (I C) and glycaemic control (IIa B) to protect the sternum. The sternal wound figures from ART are in the 2018 guideline section of this tab.
+- Harvest of the right mammary follows the left; a source describing right-sided differences step by step was not read for these notes.
+
+### Right gastroepiploic artery (Suma 2013)
+
+Anatomy.
+
+- Largest terminal branch of the gastroduodenal artery, which arises from the common hepatic artery in 75%.
+- Runs behind the first part of the duodenum, in front of the pancreatic head, then along the greater curvature of the stomach.
+- Reaches half of the greater curvature in 61% and two-thirds in 34%. At least 3 mm at its origin, 1.5 to 2 mm at mid-curvature.
+
+Harvest.
+
+1. Extend the sternotomy incision to midway between xiphoid and umbilicus and open the peritoneum.
+2. Deliver the stomach and feel the artery along the greater curvature. Handle it gently: it goes into spasm easily.
+3. Start at the lower border of the pylorus. Free one-half to two-thirds of the greater curvature, tying each gastric branch before dividing it. Tie the accompanying vein securely.
+4. Skeletonised option: harmonic scalpel through the front layer of the omentum, exposing the artery along its length.
+5. Divide the distal end and clip it. Inject 3 to 4 mL of papaverine (40 mg in 10 mL saline) into the lumen without clamping proximally; wrap in a papaverine swab.
+6. After bypass starts, open the diaphragm with diathermy by one to two fingers' width. Bring the artery in front of the pylorus, stomach and liver into the pericardium, without twisting.
+7. Anastomose with 7-0 or 8-0 polypropylene. Usual targets: posterior descending or distal right coronary; the LAD can be reached. As a free graft it can be joined to the aorta, a vein graft or a mammary.
+
+| Item | Figure |
+|---|---|
+| Patency (over 1,500 grafts; Suma) | 98.5% at 1 month, 93.7% at 1 year, 86.2% at 5 years, 70.2% at 10 years |
+| Patency (STS 2016 summary) | 90 to 95% at 1 year, 80 to 85% at 5 years, about 62% at 10 years: below the mammary, not clearly different from radial or vein |
+| Operative mortality (Suma) | 1.26% |
+| Recommendation | May be considered when conduits are short or to complete arterial grafting: IIb, B (STS 2016). Only to a severely stenosed vessel, preferably the right coronary |
+| Problems | Pedicle haematoma from an untied gastric branch; bleeding from artery-to-vein communications; kinking or twisting where it is fixed. No gastric ischaemia reported by Suma |
+
+- Pharmacology: the artery constricts more strongly than the mammary to potassium, serotonin and noradrenaline; flow rises after a meal (Suma).
+- Contraindications such as earlier gastric surgery are not listed in Suma's article and were not found elsewhere in the sources read.
+
+### Short saphenous vein
+
+- Used when the long saphenous veins are absent or unusable ("conduit-poor" patients).
+- Brandt 2013: endoscopic harvest with the patient supine, through one central incision, so the operation is not interrupted by turning. The vein could be followed under the gastrocnemius, further than open harvest usually reaches. Successful in 14 of 16 patients; no wound infection; nerve and vessels intact.
+- Landmarks, the relation to the sural nerve and open harvest steps were not found in a source that could be read for these notes (the one article found was behind a publisher block), so they are left out.
+
+### Other arterial conduits
+
+TSRA ch. 50 lists the inferior epigastric, ulnar, left gastric, splenic, thoracodorsal and lateral femoral circumflex arteries. None has a guideline recommendation in the documents read.
+
+### Choosing by target and stenosis
+
+!fig f99_conduit_choice | Conduit choice by target vessel and native stenosis, with the checks before any radial harvest. Chart drawn for these notes from ESC/EACTS 2018 (as already in this tab), the STS 2016 arterial conduit guideline, RAPS entry criteria and Tatoulis 2020
+
+- LAD: internal mammary artery (class I, level B in both guidelines).
+- Left-sided non-LAD target: radial or second mammary if the stenosis is over 70%, better over 90%; vein if under 70%.
+- Right coronary: an arterial graft only at 90% or more, or occluded; otherwise vein. The gastroepiploic artery belongs here if it is used at all.
+- Whatever the conduit, the heart team should settle the plan (STS 2016, I C), and the stenosis should be judged by physiology where it is borderline ("Is the stenosis tight enough for the conduit?" in the angiogram sections of this tab).

@@ -1433,3 +1433,831 @@ The safety limit Guy gives: keep retrograde perfusion to 1 to 2 minutes in a nor
 ### Viva line
 
 "Mills and Ochsner described retrograde SVC perfusion at about 1.2 L/min of blood at 20°C for 1 to 2 minutes, with the aorta vented, then cooling on bypass, a raised blood pressure, steroids and deep barbiturate anaesthesia. Limit warm retrograde flow to 1 to 2 minutes. Hyperbaric oxygen is reported to help even when delayed. The evidence is case reports only."
+
+## Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong
+
+Added 15 December 2026 from: Wahba A, Kunst G, De Somer F, et al. 2024 EACTS/EACTAIC/EBCP guidelines on cardiopulmonary bypass in adult cardiac surgery. Eur J Cardiothorac Surg 2025;67:ezae354, sections 4.1, 4.2 and 12 re-read in full from the PDF text on disk. TSRA Review ch. 49 (Phillip and London), re-read in full. Charrière JM, Pélissié J, Verd C, et al. Retrospective survey of monitoring/safety devices and incidents of cardiopulmonary bypass for cardiac surgery in France. J Extra Corpor Technol 2007;39(3):142-57 (PMC4680724), PMC full text read through a web extraction tool, asked twice. Mejak BL, et al. A retrospective study on perfusion incidents and safety devices. Perfusion 2000;15(1):51-61 (doi:10.1177/026765910001500108), abstract only (the page read did not list the authors). Stammers AH, Mejak BL. An update on perfusion safety: does the type of perfusion practice affect the rate of incidents related to cardiopulmonary bypass? Perfusion 2001 (doi:10.1177/026765910101600304), abstract only. Groenenberg I, Weerwind PW, Everts PA, Maessen JG. Dutch perfusion incident survey. Perfusion 2010;25(5):329-36, abstract only. Willcox TW. Accidents are inevitable (guest editorial). J Extra Corpor Technol 2012;44(1):P2-5 (PMC4557442), read through the tool. AmSECT Standards and Guidelines for Perfusion Practice, February 2023, read through the tool from a repository copy. SCPS/ACTA/SCTS Recommendations for standards of monitoring and safety during cardiopulmonary bypass, August 2016, read through the tool. Royal Melbourne Hospital perfusion protocol "Pump failure" (ANZCP site, undated), read through the tool. Kumar TKS. Practical conduct of open heart procedures for congenital heart lesions. J Thorac Dis 2020;12(3):1235-59 (PMC7139054), Tables 14 and 29 read through the tool. Other sources named in the tables (Kaplan ch. 22, Durukan 2016, Esper 1995, Matte 2024, the Queensland protocol, PIRS reports) are cited in full in parts 2 to 5. StatPearls (NBK482190) and the full text of the CTSNet Southampton chapter could not be opened. Massive arterial air embolism is not repeated here: see "De-airing the heart (5)".
+
+### Why this is a surgeon's topic
+
+The perfusionist runs the pump, but most of these emergencies begin or end in the field: a cannula, a clamp, a purse-string, a lifted heart, or the decision to cool, come off or keep going. The guideline's own point is that outcome depends on how fast the event is found, what equipment is to hand and how well the team has rehearsed (section 12).
+
+!fig f97_circuit_map | Where each pump emergency arises on the circuit, from the venous cannula round to the aortic cannula, with the section of these notes that deals with it; arrangement schematic (drawn for these notes from TSRA ch. 49, the CPB guideline 2024 sections 4.1 and 12, Charrière 2007 and the sources named in parts 2 to 6)
+
+### The drill common to all of them
+
+No single published algorithm covers every pump emergency. The steps below are the ones that recur across the sources read, with the source for each.
+
+| Step | What is said | Source |
+|---|---|---|
+| 1. Say it aloud | Closed-loop talk between surgeon and perfusionist; tell the anaesthetist; start a timer; send for the second perfusionist | Royal Melbourne protocol; perfusion.com quick reference; UK standard (N+1 staffing) |
+| 2. Protect against air and exsanguination | Slow or stop the pump before the reservoir empties; clamp the venous line if the arterial pump has stopped; clamp the arterial line as well with a centrifugal pump | Kaplan ch. 22; Royal Melbourne; Durukan 2016; Esper 1995 |
+| 3. Decide the patient's "safe state" | One of three: warm, ventilated and ejecting; filled enough for internal massage with ventilation; or cold, towards deep hypothermic arrest | Royal Melbourne; Kumar 2020 Table 29; Matte 2024 Table 1 |
+| 4. Find the cause from the patient outwards | Surgeon checks cannulae, clamps, kinks and the aorta; perfusionist checks the circuit, pressures and gas | Kumar Table 14; PIRS reports; Matte Table 1 |
+| 5. Fix or replace, de-air, restart on a checklist | Recirculate to clear air, confirm clamps and sensors, tell the surgeon the circuit is ready | Matte 2024 Table 2; Queensland protocol |
+| 6. Afterwards | Blood gas and correction; report the event | Guideline Table 57 (I C) |
+
+Kumar's rule for any loss of circuit integrity or equipment failure: if the heart can support the circulation, fill the patient and wean; if it cannot, cool towards deep hypothermia; then stop bypass, replace the part, remove air and go back on.
+
+### The safety net (what should already be there)
+
+| Device or rule | 2024 guideline | UK 2016 (SCPS/ACTA/SCTS) | AmSECT 2023 |
+|---|---|---|---|
+| Arterial line pressure, before and after the oxygenator | I C | Listed (pre- and post-membrane) | Standard 6.1, alarmed |
+| Bubble detector | I C on all lines to the patient | Minimum standard on the arterial line, with automatic pump cut-out | Standard 6.2 |
+| Level sensor on a hard-shell reservoir | I C | Minimum standard, with automatic cut-out | Standard 6.3 |
+| Backup for vital systems or a spare heart-lung machine | I C | Battery backup with power-failure alarm is a minimum standard | Standards 6.11, 14.3, 18.4 |
+| Hand cranks | Named as an agreed feature | "Must be instantly available" | Standard 6.9, "readily available" |
+| Protection against retrograde flow with centrifugal pumps | Pump reversal or "runaway" protection named | Not found in the extract read | Standard 6.7: one-way valve, hard-stop detents, electronic clamp or low-speed alarm |
+| Backup gas supply | I C (backup cylinders) | Oxygen analyser after the blender and vaporiser | Standard 6.10 |
+| One-way valve in the vent line | Named in section 4.2 | Not found in the extract read | Standard 6.6 |
+| Emergency protocols, drills, reporting | Checklists, SOPs, simulation, review I B; reporting I C | Torch by the machine; checklist with a second check | Standards 1.3, 18.3 and 5.1 |
+
+Uptake was far from complete in the French survey of 2005: reservoir level detector in 74% of centres (with pump shutdown 61%), arterial bubble detector 32%, arterial line pressure monitoring 21%, a pre-bypass checklist 79%, battery or UPS 96% (Charrière 2007). The US survey of 1996 to 1998 found arterial line filters in 98.5% (Mejak 2000).
+
+### How often: the incident surveys
+
+The notes already give the headline rates (1 per 138 perfusions in the USA, 1 per 198 in France, 1 per 15 in the Netherlands; serious events 1:1236 to 1:2500). What the surveys add:
+
+| Survey | Size | Any incident | Death or permanent injury | Commonest |
+|---|---|---|---|---|
+| USA, Mejak 2000 (July 1996 to July 1998) | 552 replies of 1,030 centres (54%); 653,621 procedures | 1 per 138 | 1 per 1,453 | Coagulation problems 1 in 771; protamine reactions 1 in 783; heater-cooler failure 1 in 1,809 |
+| USA by practice type, Stammers 2001 (same survey) | 524 replies: 407 adult, 17 paediatric, 100 combined | 1 per 120.9 (adult), 83.9 (paediatric), 220.2 (combined) | Mortality 2.7 times higher in adult-only and paediatric-only centres than combined | Dissection led deaths in paediatric and combined centres; coagulation in adult |
+| France, Charrière 2007 (year 2005) | 57 of 66 centres; 32,198 procedures analysed | 163 incidents, 1 per 198 | 10 events, 1 per 3,220 (7 deaths, 3 persistent) | See the chart below |
+| Netherlands, Groenenberg 2010 (2006 to 2007) | 72% response; 23,500 perfusions | 1 per 15.6 | 1 per 1,236 | ACT under 400 s despite treatment (184 reports); allergic reaction (114); clot in the circuit (74) |
+
+- The French abstract gives death 1:4,864 and permanent sequelae 1:11,349, the Results give 7 deaths in 32,198 (about 1:4,600); the two were reported as published by the extraction tool and the reason for the difference was not found. The guideline quotes death at 1 in 4,446 to 4,864.
+- Definitions differ, which is why the Dutch rate is ten times the others (guideline section 12). Prospective registries find more: 4.5 to 7.6% in a Swedish registry against 2.9% in the retrospective Australasian survey, and only 49% of incidents in one eight-centre database reached the voluntary system (Willcox 2012, quoting Svenmarker and the PDUC database).
+- Older surveys (Stoney 1972 to 1977, Wheeldon 1974 to 1979, Kurusz 1982 to 1985) listed air embolism, coagulopathy, electrical failure, mechanical failure and inadequate oxygenation at roughly 0.2 to 1.3 per 1,000 perfusions each (Kaplan ch. 22, Table 22-6, as summarised by the tool).
+- The Australian and New Zealand system (PIRS-2) is an open, anonymous online registry that the guideline recommends; oxygenator reports ran at about one a fortnight in 2023 (Willcox 2023). No UK national incident registry figure was found in a source read.
+
+!fig f97_incident_types | France 2005: incidents per 10,000 bypass procedures by type, calculated from the 1-in-N rates in Charrière 2007 (163 incidents in 32,198 procedures; the oxygenator resistance rate has a smaller denominator of 9,717); bars from zero (drawn for these notes)
+
+!fig f97_surveys | Three national surveys: any incident and death or permanent injury per 1,000 perfusions, calculated from the published 1-in-N rates (Mejak 2000; Charrière 2007; Groenenberg 2010, abstract); bars from zero, each panel on its own scale (drawn for these notes)
+
+## Pump emergencies on bypass (2): dark arterial blood, oxygenator failure and oxygenator change-out
+
+Added 15 December 2026 from: Matte GS, Regan WL, Gadille SI, Connor KR, Boyle SL, Fynn-Thompson FE. Failure to oxygenate during cardiopulmonary bypass; treatment options and intervention algorithm. J Extra Corpor Technol 2024;56(4):216-24 (doi:10.1051/ject/2024026), journal HTML full text and the separate pages for Tables 1 and 2 read through a web extraction tool (the tool paraphrased the tables; the algorithm in Figure 2 is an image and was not read). Willcox T. Oxygenator failure: are you prepared? J Extra Corpor Technol 2023;55:153-4 (letter), read through the tool. Cardiac Perfusion Unit Protocol, Queensland Children's Hospital (2016, revised June 2022; a paediatric unit's protocol on the ANZCP site), section 15, read through the tool. Charrière 2007, the 2024 bypass guideline sections 4.3, 5.4 and 12, Kumar 2020 and the Royal Melbourne protocol as in part 1. Perfusion.com quick reference "Centrifugal pump failure" (2013; a trade website, not peer reviewed), one threshold only. Groom 2002 (the PRONTO paper) was not read; it is described as quoted by Matte and Willcox.
+
+### How often
+
+| Figure | Source |
+|---|---|
+| Hypoxaemia from oxygenator failure 4 in about 29,000 (1 in 7,201), one change-out, no harm | Charrière 2007 |
+| Raised oxygenator resistance 23 cases (1 in 422 where it was looked for), one emergency change-out; only two centres measured the pressure, and they found 1 in 80 | Charrière 2007 |
+| USA 1996 to 1998: oxygenator failure 1 in 2,459, change-out 1 in 4,662; Australasia: failure 1 in 458, change-out 1 in 773 | Mejak and Jenkins, as quoted by Charrière |
+| High-pressure excursions 1.14% and 1.8% (37 of 2,024) | Guideline section 12 (already in the notes) |
+| Uncoated against coated oxygenators: failure 4.3% against 0.03% | Guideline section 5.4 (already in the notes) |
+| The authors' centre: seven suspected oxygenator problems in over 13,000 cases in 15 years, no emergency on-bypass change-out | Matte 2024 |
+| US device reports of oxygenator failure: 50, 101 and 133 in 2009, 2010 and 2011; about one death a month in the USA from change-out on ECMO or bypass (2006 estimate) | Soo and Da Broi, as quoted by Matte |
+
+There is no agreed definition of oxygenator failure, so every figure is an under-count (Matte 2024).
+
+### Dark arterial blood: prove it is the oxygenator first
+
+The Cambridge anaesthesia text reduces failure of tissue oxygenation on bypass to three causes: gas embolism, inadequate oxygenation and inadequate flow (Core Topics in Cardiac Anaesthesia, Cambridge 2020, ch. 27 "Cardiopulmonary bypass emergencies"; the chapter summary only was readable). Matte's confirmation list (Table 1), done with a second perfusionist:
+
+1. Compare the colour of the arterial and venous lines; check in-line values against a laboratory sample.
+2. Is sweep gas flowing, from the right source, with the blender set correctly?
+3. Is the gas-to-blood flow ratio appropriate?
+4. Trace the whole gas path to the exhaust port. Seal the vaporiser cap, or bypass or turn off the vaporiser. A disconnected sweep line should build pressure when briefly blocked.
+5. Check the gas flow meter.
+6. Check blood flow: pump pressure, patient pressure, the tubing size set on the pump controller, the flow probe, and that recirculation and prime lines are closed.
+7. Go to 100% oxygen; a free-standing cylinder with a flow meter rules out the piped system.
+8. Treat "wetting out" (condensation in the fibres) as the maker instructs, with a brief high sweep "sigh" (for example a maximum of 15 L/min for 10 seconds, once, for one adult device).
+9. Ask the anaesthetist about depth and muscle relaxation; if CO2 is very high with a low venous saturation, think of malignant hyperthermia, above all with isoflurane in the sweep gas.
+10. A second perfusionist primes a replacement oxygenator with quick connectors.
+11. Tell the surgeon, agree the plan and the lowest acceptable PaO2, and decide whether a change would be done warm, ventilated and ejecting, or cold under circulatory arrest.
+
+Non-device causes are the usual finding: a mis-seated vaporiser is commonly reported to the registry (Willcox 2023). Gas supply failure was 1 in 13,831 in France. In a total power failure the air compressor stops, so the gas line is moved from the blender to an oxygen outlet (Royal Melbourne). Leaks at the heat exchanger, blender or vaporiser also present this way, and monitoring the exhaust gas detects failure early (guideline section 12).
+
+!fig f97_dark_blood | Dark arterial blood on bypass: the order of checks from gas source to membrane before the oxygenator is blamed, and the three outcomes; arrangement of Matte 2024 Table 1, with the guideline's high-pressure algorithm (drawn for these notes)
+
+### High pressure across the membrane
+
+- Pre- and post-oxygenator pressures are I C in the guideline so that a rising gradient is seen. One trade quick-reference suggests considering replacement when the gradient passes 100 mmHg (perfusion.com; no peer-reviewed threshold was found).
+- Risk factors: large body surface area, high haematocrit on bypass, previous stroke, emergency surgery. The proposed algorithm (Hjärpe 2023, in the guideline) is more heparin, antithrombin, epoprostenol and haemodilution, aiming to avoid a change-out.
+
+### Buying time and avoiding a stop
+
+| Option | What it is | Source |
+|---|---|---|
+| Venous "piggyback" | A second oxygenator fed from the venous limb, the pre-oxygenator line or the cardiotomy outlet, adding oxygenated blood; now the authors' first-line step. In their case (a 7 kg child) PaO2 had fallen from 250 to 98 mmHg on 100% oxygen over 37 minutes and recovered to over 200 mmHg | Matte 2024 |
+| Arterial piggyback | A second oxygenator on the arterial recirculation limb | Matte 2024 |
+| PRONTO (parallel oxygenator replacement) | A second oxygenator spliced in parallel so that bypass never stops; needs extra connections, ideally a line built into the circuit | Groom 2002, as quoted by Matte and Willcox |
+| Managing a leaking oxygenator without change | Reported to the registry; no method given | Willcox 2023 |
+
+Willcox's argument is that stopping bypass is hard to justify when a parallel technique exists, and that because failure is rare the threshold to change is high, so teams must drill it.
+
+### The traditional change-out, step by step
+
+From Matte 2024 Table 2 (10 steps) and the Queensland protocol (25 steps); the surgeon's part is in bold.
+
+1. Kit: sterile scissors, clamps, connectors, tubing, alcohol swabs, cable ties, flush, and a primed replacement. The Queensland unit keeps a change-out box on the cart as a pre-bypass checklist item.
+2. **Agree the PaO2 trigger, the temperature and the timing.** Decide whether the oxygenator alone or oxygenator and reservoir are changed.
+3. Confirm there is enough volume in the reservoir.
+4. **Come off bypass: fill or drain the patient according to native heart and lung function; the anaesthetist ventilates.** Clamp the venous and arterial lines; close all shunts; isolate the arterial filter.
+5. Bubble alarm off; take the gas line (and water lines if time allows) off the failed device.
+6. Double-clamp as close to its inlet and outlet as possible, swab, and cut between the clamps.
+7. Fit the new oxygenator to the reservoir and to the cut ends with sterile technique; move the gas line across.
+8. Release the clamps and recirculate until no air remains; line back in the bubble detector, alarm on.
+9. Re-establishing checklist: connections, de-airing, sweep gas on, clamps off, recirculation and purge lines closed, pressure domes reconnected, **tell the surgeon the circuit is ready**.
+10. Back on bypass; then check blood colour and in-line values, reconnect water lines and temperature probes, cable-tie the joins.
+
+!fig f97_changeout | Oxygenator change-out as a strip of six stages, with the surgeon's and anaesthetist's actions under each and the parallel (PRONTO or piggyback) alternative that avoids stopping; arrangement schematic from Matte 2024 Table 2 and the Queensland Children's Hospital protocol (drawn for these notes)
+
+### What the surgeon does
+
+- Choose the patient's state for the gap (Matte Table 1; Kumar Table 29): if the clamp is off or can come off and the heart will eject, fill, ventilate and wean for the change; if the heart cannot support the circulation, cool first so that the stop is a short hypothermic arrest.
+- Stop operating while the lines are clamped (common sense; not stated in a source read).
+- Suspected clot rather than a failed membrane changes the plan: the reservoir or the whole circuit is replaced, at the cost of more foreign surface, possible transfusion and re-dosing of antibiotics and anaesthetic drugs (Matte 2024; see part 6).
+- How long a change-out takes was not stated in any source read.
+
+## Pump emergencies on bypass (3): pump failure, power failure and hand-cranking
+
+Added 15 December 2026 from: Royal Melbourne Hospital perfusion protocol "Pump failure" (ANZCP site; undated), read through a web extraction tool. Durukan AB, Gurbuz HA, Ozcelik G, Yorgancioglu C. Electrical failure during cardiopulmonary bypass: a critical moment. Kardiochir Torakochir Pol 2016;13(2):143-4, full text read through the tool. Skoletsky JS, White BT, Austin JW. Innovative design to prevent reversal of roller blood pump rotation in the event of electromechanical failure. J Extra Corpor Technol 2007;39(2):96-8 (PMC4680674), read through the tool. Kolff JC, Ankney RN, Wurzel D, Devineni R. Centrifugal pump failures. J Extra Corpor Technol 1996;28(3):118-22, abstract only. Esper E, Rigsby HM, Devineni R, Kolff J. Elimination of arterial line clamping when coming off bypass with centrifugal pumps with the Centri-Safe valve in-line. J Extra Corpor Technol 1995;27(2):93-6, abstract only (an author held the valve patent). Perfusion.com quick reference "Centrifugal pump failure" (2013; trade website). Charrière 2007, the 2024 guideline section 4.1, AmSECT 2023 and the UK 2016 standard as in part 1. Hargrove 2002 (Perfusion 17:369), the guideline's reference for electrical failure, was not read.
+
+### How often
+
+| Figure | Source |
+|---|---|
+| Electrical or mechanical pump failure 19 (1 in 1,695), none with harm; a hand crank was needed in 8 | Charrière 2007 |
+| Failure of the main electrical supply 1 (1 in 30,512) | Charrière 2007 |
+| Electrical failure during bypass about 1 per 1,000 cases; one in 2,000 at the authors' unit over 4 years | Durukan 2016 |
+| Centrifugal pumps: 68 malfunctions, 22 burning smells and 3 speed surges reported to the FDA in about 350,000 cases over 23 months (about 1 in 3,763), with 5 deaths and 3 serious injuries | Kolff 1996 |
+| 46 complete centrifugal pump failures recalled by 60 of 285 surgeons surveyed; 21% of surgeons using these pumps had seen backflow because the line was not clamped | Kolff 1996 |
+
+### The physics that decides the first move
+
+| | Roller pump | Centrifugal pump |
+|---|---|---|
+| Design | Occlusive: the rollers close the tubing | Non-occlusive: an open path through the head |
+| When it stops | Nothing flows through the head either way (follows from occlusion). The venous siphon keeps draining the patient into the reservoir | The patient's arterial pressure drives blood backwards through the head: retrograde flow, at a stop, at low speed or on weaning |
+| The danger | Exsanguination into the reservoir with no forward flow | The same, plus air drawn into the aortic cannula as arterial pressure falls (Kolff 1996; Esper 1995) |
+| First move | Clamp the venous line at once (Royal Melbourne; Durukan) | Clamp the arterial and venous lines (perfusion.com; Esper: the traditional teaching) |
+| Built-in defence | Unidirectional cranks on some consoles | One-way valve, electronic clamp, hard-stop detent or low-speed alarm (AmSECT 6.7) |
+| If it is turned the wrong way | Flow reverses. Reversed tubing or rotation is one of the Mills and Ochsner causes of massive air embolism; reversal by hand crank has killed (Skoletsky 2007) | Not described in a source read |
+
+### Which way to crank
+
+- The rule in every source read is "the correct direction", meaning the direction the head turns in normal forward flow (Royal Melbourne; Durukan: "correct rotation is also essential"). None of them says clockwise or anticlockwise, because that depends on the console and on how the tubing is loaded; know it for your own machine.
+- Cranks on Terumo/Sarns consoles turn one way only (a design dating from 1974). Cranks on Cobe, Stockert and Jostra consoles turned both ways, which is how reversal happens; Skoletsky's group built a ratchet crank to prevent it.
+- Reverse rotation of a roller head pumps from the arterial line back towards the reservoir (a mechanical inference; the sources state only that reversal is dangerous and can cause air embolism).
+
+### Roller arterial pump stops: the drill (Royal Melbourne)
+
+1. Clamp the venous line at once to stop the patient emptying into the reservoir. Tell the surgeon.
+2. Hand-crank in the correct direction at an appropriate rate, and only then ease the venous clamp, matching drainage to what is being pumped. Aim for venous saturation over 60%; watch a flow meter.
+3. Switch the pump off at the console, wait 60 seconds, switch on again.
+4. If it restarts, stop cranking and run the pump. If not, keep cranking and swap in the backup pump.
+5. Runaway pump (ignores the speed control or runs at maximum): switch off its power at once, crank, replace the pump.
+
+### Total power failure: the drill (Royal Melbourne; Durukan)
+
+1. The machine should move to its battery. Shed load: switch off whatever else shares the supply. One console's battery lasts up to 130 minutes, but 20 minutes at full load.
+2. No battery: clamp the venous line and hand-crank; a second person works the venous clamp to hold the reservoir level so that the perfusionist can concentrate on flow.
+3. Torch on the reservoir level.
+4. The air compressor is off: move the gas line from the blender to an oxygen outlet.
+5. The generator should start within 5 seconds; call the engineers. Keep trying to restore power while cranking.
+6. The heater-cooler is off too: warm the patient by other means.
+
+!fig f97_handcrank | Hand-cranking: what happens when a roller pump and a centrifugal pump stop, which line is clamped first and why, the direction rule, and the limits of cranking; arrangement schematic (drawn for these notes from the Royal Melbourne protocol, Durukan 2016, Skoletsky 2007, Kolff 1996, Esper 1995 and AmSECT 2023 standard 6.7)
+
+### What the surgeon does (Durukan 2016; Royal Melbourne)
+
+- Heart beating and warm: occluding the venous line fills the heart and may restore a native circulation, with inotropes if needed. Ask for ventilation.
+- Aorta clamped: hand-cranking is the only perfusion. Feel the aorta from time to time to confirm it is working.
+- If power will not come back quickly, take the cross-clamp off as soon as possible, even with the operation unfinished, so that the heart can take over.
+- If neither is possible, the alternatives named are enough volume for internal massage with ventilation, or deep hypothermic arrest.
+- In Durukan's case the clamp was already off, the temperature was 34°C, cranking lasted 10 minutes and the patient was weaned at 35°C on inotropes with surface warming.
+
+### How long can it go on
+
+- One person can crank an average pump for about 15 minutes before tiring (Skoletsky and Durukan, both quoting others). In a one-minute test the flow in the second half-minute was already under target (Tomizawa, quoted by Durukan). Plan to rotate crankers.
+- A 49-minute hospital-wide failure with 49 minutes of cranking is recorded from an informal poll (Skoletsky 2007). The same paper quotes a survey in which 267 of 4,882 cases needed hand-cranking over two years; that figure is second-hand and looks high beside the French rate of 8 in about 32,000.
+- A cranking rate in turns per minute was not given in any source read: flow per turn depends on tubing size and the head.
+
+### Prevention (Durukan 2016; guideline; standards)
+
+Dual electrical supply; a UPS kept ventilated and its batteries checked; battery backup on the console; a portable generator with extension leads near theatre; on-call electricians; hand cranks instantly available (UK 2016); a torch by the machine; a spare pump or whole machine (guideline, I C); a written protocol for complete failure that includes the cranking procedure (Skoletsky; AmSECT 18.3). Durukan's event was a UPS failure that followed the first use of a new neurosurgical navigation device.
+
+## Pump emergencies on bypass (4): poor venous return, venous airlock and a falling reservoir
+
+Added 15 December 2026 from: TSRA Review ch. 49, re-read in full. Mora-Mangano C, Chow JL, Kanevsky M. Cardiopulmonary bypass and the anesthesiologist, ch. 22 of a cardiac anaesthesia textbook (university teaching copy on mcgill.ca; book and edition not named in the file), pages 528 to 541 read through a web extraction tool, asked twice. Kumar 2020 (PMC7139054), Tables 14 and 29, read through the tool. ANZCP Perfusion Incident Reporting System reports: "Circuit disruption" 2016 (five reports), "Hypo/hyper perfusion" 2017 (two reports) and "Venous reservoir" 2021 (one report), read through the tool. Datt B, Pourmoghadam KK, Munro HM, DeCampli WM. Gravity venous drainage and the 3/8-inch venous line: what would Poiseuille do? J Extra Corpor Technol 2019;51(2):78-82 (PMC6586267), read through the tool. Durukan 2016 and the 2024 guideline as in parts 1 and 3. The existing Troubleshooting row gives one line on airlock; this adds the causes ladder and the drill.
+
+### What sets venous return
+
+Drainage is a passive siphon set by central venous pressure, the height difference between patient and reservoir, and the resistance of cannula and line (TSRA). A 30 cm drop gives only about 20 to 25 mmHg of negative pressure (Datt 2019), which is why small things stop it. Assisted drainage can mask a badly placed cannula and adds haemolysis and microemboli (Datt 2019; in the guideline haemolysis rose at -80 mmHg).
+
+### The first move is the perfusionist's and it is urgent
+
+Venous return falls, the reservoir level falls, and if the arterial pump keeps running the reservoir empties and air goes to the patient. So flow comes down to match return, or stops (Kaplan ch. 22; Kumar: an unexpected fall in return "should be matched by decreasing arterial flow"). Inattention to the reservoir level heads the Mills and Ochsner list of causes of massive air embolism, and the level sensor that slows or stops the pump is I C in the guideline. If air has reached the arterial side, go to "De-airing the heart (5)".
+
+### The causes ladder, from the field outwards
+
+| Rung | Cause | Clue | Fix | Source |
+|---|---|---|---|---|
+| 1. Heart position | Lifting the heart, above all with a single atrial cannula | Return falls as the heart is lifted | Let the heart down; reposition | Kaplan p. 528; Kumar Table 14 |
+| 2. Cannula position or size | Tip too deep (selective hepatic vein or azygos cannulation), too small, or out of the atrium | SVC obstruction: engorged face and neck, conjunctival oedema, high SVC pressure. IVC obstruction is silent: only lower filling pressures | Reposition or upsize; a second venous line | Kaplan; Kumar Table 29; PIRS 2021 |
+| 3. Snares and clamps | A caval tourniquet in the wrong place, or a badly placed purse-string tied down across the cava | Return falls as the snare is tightened (inferred) | Release and re-site | TSRA; Kumar Table 14 |
+| 4. Kink | Venous line kinked, or tubing kinked at the reservoir outlet | Roller pump inlet tubing sucks flat; level sensor does not see it | Trace the line by hand from field to pump | Kumar; PIRS 2017 |
+| 5. Airlock | Air in the line breaks the siphon | Visible air, drainage stops | See the drill below | TSRA; Kaplan p. 540 |
+| 6. Table height | Too small a drop to the reservoir | Marginal drainage throughout | Raise the table or lower the reservoir (follows from the siphon); vacuum assistance | TSRA; Datt 2019 |
+| 7. Volume and tone | Bleeding into the field or another body compartment; a hyperdynamic heart competing with the cannula | Level drifts down | Find the blood; return it; add volume | Kumar Table 14 |
+| 8. Anatomy | Persistent left SVC, interrupted IVC, anomalous venous return | Large coronary sinus with a small innominate vein on echo; poor drainage on bicaval cannulation | Cannulate or snare the extra vein | TSRA; Kumar Table 29 |
+| 9. The catastrophe | Aortic dissection: volume is lost into the false lumen | Falling return with a rising line pressure and low patient pressure | Part 5 | TSRA; Kaplan |
+
+Two reported traps: a pump controller set for the wrong tubing size (3/8 inch set, 1/2 inch fitted) gave a low reservoir with high pressures at the start of bypass, and the team was asked to check both cannulae before the setting was found (PIRS 2017); and a reservoir whose internal inlet tube was heat-deformed capped return at about half of full flow until a second venous line was run (PIRS 2021).
+
+!fig f97_venous_ladder | Poor venous return: the perfusionist's first move and the nine-rung causes ladder from the heart outwards, with the clue and the fix for each (drawn for these notes from TSRA ch. 49, Kaplan ch. 22, Kumar 2020 Tables 14 and 29 and the ANZCP PIRS reports of 2016, 2017 and 2021)
+
+### Venous airlock: the drill
+
+Causes: a loose atrial purse-string, an atrial or caval tear, a dislodged cannula, an open intravenous line (TSRA; Kaplan).
+
+1. Perfusionist: slow or stop the pump so that the reservoir does not empty (Kaplan).
+2. Surgeon: find the hole. Tighten or replace the purse-string; reseat or replace the cannula; repair a caval tear before going back to full flow (TSRA: a caval tear must be repaired to restore the circuit).
+3. Clear the air: elevate the venous line (TSRA: "elevation of the venous lines"), or refill the line from the pump end.
+4. Refilling the line (PIRS 2016): prime fluid pushed up the venous line through a luer near the reservoir, or retrograde from the arterial pump with the arterial line clamped. The reporting units now keep a prime line on the venous luer for this.
+5. Reconnect, confirm drainage, return to full flow; blood gas.
+
+Reported times: back on bypass within 60 seconds when the cannula fell out of the atrium during the check; up to 3 minutes with no flow and no pressure when an empty venous line was found at "pump off" (PIRS 2016). In MiECC, with no reservoir, an airlock stops the circuit at once, which is why the venous bubble trap exists (already in the notes).
+
+### A falling or empty reservoir
+
+- Causes are the ladder above plus loss from the circuit (part 5) and, at the start, a wrong pump setting.
+- While the cause is sought: reduce flow to hold a safe level, add volume (TSRA: "addition of the necessary volume" to the reservoir), and ask the surgeon to check the venous cannula and the arterial cannulation site (PIRS 2017).
+- During pump or power failure the venous clamp is used to hold the level (Durukan 2016).
+- If the reservoir has emptied and the pump has run on: treat as arterial air embolism, "De-airing the heart (5)".
+- A stated minimum safe reservoir volume was not found: the standards ask for a level sensor set at "a safe operational volume" (AmSECT 6.3).
+
+### Reversed cannulation (Kaplan pp. 540 to 541; Kumar Table 29)
+
+Lines connected the wrong way round: blood is drawn from the aorta and returned to the atrium at pressure. Signs: very low arterial pressure, high central venous pressure, engorged face, and the perfusionist has too much volume (the opposite of dissection). Stop bypass, head down, disconnect, look for air and treat it, reconnect correctly, restart. Prevented by the larger venous limb in adult circuits, by tracing the lines and by confirming a pulsatile arterial line before going on.
+
+## Pump emergencies on bypass (5): high line pressure, iatrogenic dissection, decannulation and circuit disruption
+
+Added 15 December 2026 from: TSRA Review ch. 49, re-read in full. Kaplan ch. 22 (as in part 4), pages 537 to 541, read through a web extraction tool, asked twice. von Aspern K, Leontyev S, Etz CD, et al. Iatrogenic type A aortic dissection: challenges and frontiers, contemporary single center data and clinical perspective. 2022 (doi:10.1055/s-0042-1756670; PMC9754867; journal name not shown on the page), PMC full text read through the tool. Ram H, Dwarakanath S, Green AE, Steyn J, Hessel EA. Iatrogenic aortic dissection associated with cardiac surgery: a narrative review. J Cardiothorac Vasc Anesth 2021;35(10):3050-66: not accessible; quoted only as cited by von Aspern and the guideline. The 2024 bypass guideline section 12; Charrière 2007; Stammers 2001 (abstract); Kumar 2020 Tables 14 and 29; ANZCP PIRS "Circuit disruption" 2016 and "Hypo/hyper perfusion" 2017; Queensland protocol section 15a; perfusion.com quick reference, all as in parts 1 to 4. The Cannulation section already gives the TSRA signs and survival; this adds the decision chart, the conflict between sources on stopping the pump, and the Leipzig series.
+
+### Normal and abnormal line pressure
+
+- Line pressure is always above the patient's pressure because of the gradient across the cannula; smaller cannulae and higher flows widen it. A typical adult (mean pressure about 60 mmHg, 2.4 L/min/m², 24 Fr cannula) runs at 150 to 250 mmHg; perfusionists avoid going over 300 mmHg because fittings can blow apart (Kaplan p. 541).
+- Test the line before bypass (TSRA: "imperative"). The checks listed by the Leipzig group: line pressure pulsatile and matching the arterial line, a test bolus that gives a prompt fall in pressure, and free return flow (von Aspern Table 5). Kumar: confirm pulsatility before starting.
+
+### High line pressure: where is the obstruction
+
+| Site | Cause | How to tell | Action |
+|---|---|---|---|
+| Circuit, before the oxygenator outlet | Oxygenator high-pressure excursion or clot | Pre-membrane pressure high, post-membrane not | Part 2 |
+| Pump setting | Wrong tubing size set on the controller | High pressures with a low reservoir from the start | Correct the setting (PIRS 2017) |
+| Arterial line | Clamp left on; kink under the drapes | Abrupt, at the start or after moving the line | Uncover the drapes, look for clamps, trace the line (perfusion.com; Kumar Table 14) |
+| Cannula | Too small for the flow; tip against the intima or back wall; tip in an arch vessel; aorta distorted by retraction | Patient pressure low, not improved by more flow; one-sided facial flushing or oedema, or a cold neck on one side with arch-vessel placement; a tip pointing down can cause aortic regurgitation | Surgeon reseats or turns the cannula; upsize (Kaplan p. 537; Kumar) |
+| Aortic wall | Dissection | High line pressure, low patient pressure, falling venous return, blue aorta | Below |
+
+Persistent mean pressure of 25 to 35 mmHg that does not respond to flow or vasoconstrictors suggests malposition or dissection; hypotension alone at the start is usually haemodilution (Kaplan). The anaesthetist should not assume a transducer fault.
+
+!fig f97_line_pressure | High arterial line pressure: normal values and a decision chart that places the obstruction in the circuit, the line, the cannula or the aortic wall, with the action for each (drawn for these notes from Kaplan ch. 22, TSRA ch. 49, Kumar 2020, von Aspern 2022 Table 5, the PIRS 2017 report and the CPB guideline 2024)
+
+### Iatrogenic dissection on bypass
+
+Numbers beyond those already in the notes (0.1% of cannulations; guideline 0.06 to 0.6):
+
+| Figure | Source |
+|---|---|
+| 92 emergency operations among 87,524 patients, 1995 to 2019 (0.1%); cardiac surgery 0.07% | von Aspern 2022 (Leipzig) |
+| Entry site in 53 intraoperative cases: arterial cannulation 42%, cardioplegia cannula 25%, clamp site 11%, other 11%, unknown 11% | von Aspern Table 2 (the text gives slightly different figures) |
+| Of arterial cannulation dissections, 83% ascending aorta, 17% femoral with retrograde spread | von Aspern |
+| About 0.06% with ascending aortic cannulation, roughly ten times that with femoral | Ram 2021, as quoted by von Aspern |
+| France 2005: aortic site 8 (1 in 3,103; 1 death); other arterial site 11 (1 in 2,229; 2 deaths) | Charrière 2007 |
+| Leading cause of perfusion death in paediatric and combined centres | Stammers 2001 |
+| Early mortality 44.6% overall; 43% (23 of 53) when it happened in theatre; coronary malperfusion the only independent predictor (OR 5.3) | von Aspern |
+| Survival about 85% if found in theatre, 50% if found later; guideline: about 30% mortality if found early | TSRA; guideline |
+
+Other sites: cross-clamp, side-biting clamp, proximal vein graft anastomosis (Kaplan).
+
+Recognition: blue discolouration under the adventitia on the anterior or lateral aorta (may be absent), a rise in line pressure, a sharp fall in venous return, persistently low patient pressure; later ECG ischaemia; flap on TOE or epiaortic scan; a fall in cerebral oximetry (TSRA; Kaplan; von Aspern).
+
+Response. The sources differ on the first step, and a viva answer should say so:
+
+| Step | TSRA | Kaplan ch. 22 | Leipzig (von Aspern) |
+|---|---|---|---|
+| The pump | Stop bypass promptly | Reduce flow and pressure to the lowest acceptable | Reduce flow and pressure; if found early consider stopping to limit spread, otherwise cool |
+| Inflow | Move to a peripheral artery or uninvolved aorta, in the true lumen | Femoral, or more distal true lumen on the arch | Femoral or arch, checked by TOE or wire; right axillary if found after the operation. Leave the cannula during cooling only if true-lumen perfusion is adequate |
+| Temperature | Start hypothermia | Cool fast to about 14 to 19°C | Deep hypothermia, head cooling |
+| Repair | Patch, direct suture or replace | Clamp below the innominate, cardioplegia, repair | Plication, excision with or without patch, tube graft, hemiarch or arch; retrograde cardioplegia if the ostia are involved |
+| Brain | Not stated | Not stated | Sudden fall in oximetry: arrest, open the arch, antegrade perfusion of innominate and left carotid at 10 mL/kg/min |
+
+Also: assess extent by inspection and TOE, check for aortic regurgitation and coronary or cerebral malperfusion, and convert a limited incision to full sternotomy (von Aspern). With femoral cannulation and retrograde dissection near the end of the operation, bypass may be stopped once the heart is filled; otherwise the arch is cannulated (Kaplan).
+
+!fig f97_dissection | Iatrogenic aortic dissection on bypass: where it starts, the four signs, and the response in order, marking where TSRA, Kaplan and the Leipzig group differ on stopping the pump; arrangement schematic (drawn for these notes from TSRA ch. 49, Kaplan ch. 22, von Aspern 2022 and the CPB guideline 2024 section 12)
+
+### Accidental decannulation
+
+| | Arterial | Venous |
+|---|---|---|
+| What happens | Blood loss from the aortotomy and no inflow; air can enter | Air enters the line: airlock, falling reservoir |
+| Drill | Stop bypass, control the aortotomy, steep head-down, re-insert, de-air and secure the cannula, restart (Kumar Table 29, "purse-string failure") | Perfusionist slows or stops; surgeon re-inserts; line refilled (part 4) |
+| Reported case | Cannula came out with grafts done and the heart warm and beating. The aortic line was joined to the venous cannula so that sucker blood could be returned to the right atrium while the aortotomy was repaired; blood was left in the pericardium as a water seal against air. Ventricular fibrillation, massage, 9 minutes off bypass, venous saturation about 26% on return; survived to separation | Cannula came out as the surgeon checked it for air; refilled and back on within 60 seconds |
+| Prevention | A well-placed purse-string and a secured cannula (Kumar) | The report blamed inexperience in placing the cannula; a prime line kept ready on the venous luer |
+
+Both cases are from the PIRS 2016 reports. TSRA lists unexpected decannulation among venous cannulation complications without a drill.
+
+### Arterial line or circuit disruption
+
+- Rate: disconnection or rupture of lines 7 in about 30,000 (1 in 4,294), none with harm (Charrière 2007). Circuit disruption, air entrainment and drug error are the commonest registry categories (Willcox 2012).
+- Causes named: over-occlusion of a roller pump (spallation and tubing rupture; guideline), line pressure over 300 mmHg (Kaplan), a connector not tied or loosened by warm blood and high flow (PIRS 2016), one tubing type with more disconnections (Newling, cited by the guideline).
+- Drill (Kumar Table 29; Queensland protocol for a split pump boot): tell the surgeon; if the heart can carry the circulation, fill and wean, if not, cool; come off; clamp the venous line and below the reservoir; isolate the damaged part between double clamps; swab, cut, fit new tubing with connectors; prime it from the reservoir; recirculate at 1.5 L/min or more to clear air (a paediatric figure); bubble alarm back on; cable-tie the joins; return to bypass.
+- A split on the arterial side beyond the pump loses blood at pump flow and admits no time: the only steps the sources support are pump off and both lines clamped, then the same repair. No source read gives a separate drill for the arterial line.
+
+## Pump emergencies on bypass (6): clot in the circuit, cold agglutinins and haemolysis, with viva lines
+
+Added 15 December 2026 from: the 2024 bypass guideline sections 9.3.1 and 12 and Table 45, re-read from the PDF text on disk. Charrière 2007 (PMC4680724), Groenenberg 2010 (abstract), Mejak 2000 (abstract), Stammers 2001 (abstract) and Matte 2024, as in parts 1 and 2. TSRA Review ch. 49. Ogawa T. Cold agglutinins in a patient undergoing normothermic cardiac operation with warm cardioplegia. BMJ Case Rep 2017:bcr2017221888 (PMC5652867). Kalra A, Singh K, Sahoo M, Mahant TS. Cold agglutinin disease detected during open heart surgery. Indian J Hematol Blood Transfus 2014;30(1):62-3 (PMC3921333). Tholpady A, Bracey AW, Baker KR, Reul RM, Chen AJ. Use of an intravascular warming catheter during off-pump coronary artery bypass surgery in a patient with severe cold hemagglutinin disease. Tex Heart Inst J 2016;43(4):363-6 (PMC4979402). Hasegawa T, Oshima Y, Maruo A, Matsuhisa H. Paediatric cardiac surgery in a patient with cold agglutinins. Interact CardioVasc Thorac Surg 2012;14(3):333-4 (PMC3290384). All four are case reports, read as PMC full text through a web extraction tool. Agarwal 1995 (Ann Thorac Surg), the series they cite, was not read.
+
+### Clot in the circuit and inadequate anticoagulation
+
+| Figure | Source |
+|---|---|
+| Coagulation problems 1 in 771, the commonest incident in the USA, and the leading cause of perfusion death in adult centres | Mejak 2000; Stammers 2001 |
+| Circuit coagulation 7 cases (1 in 4,472), 2 deaths; 5 were true thrombosis and 3 of those needed an oxygenator change-out | Charrière 2007 |
+| ACT that stayed under 400 s despite treatment: 184 reports; clot in the circuit: 74 reports, in 23,500 perfusions | Groenenberg 2010 |
+
+- Targets: ACT over 480 s on bypass with uncoated equipment and cardiotomy suction should be considered; heparin resistance is an ACT under 400 s after 300 IU/kg (guideline, already in the notes). The French survey linked circuit thrombosis to ACT checks more than 30 minutes apart and recommends intervals under 30 minutes; 25% of centres went longer.
+- A low ACT before or during bypass: more heparin; antithrombin concentrate (I B), fresh frozen plasma if there is none (IIa C); if an adequate ACT still cannot be reached, operate off-pump or with MiECC (guideline 9.3.1).
+- Recognising clot on bypass: a rising pre-membrane pressure, visible material beyond the oxygenator or in the arterial filter, falling gas transfer (Matte 2024; guideline section 12). In one case the "clot" was aggregated platelets, not fibrin (Matte).
+- Response: tell the surgeon; check the ACT and give heparin; for a pressure excursion the guideline's algorithm (heparin, antithrombin, epoprostenol, haemodilution); for visible clot, change the oxygenator and reservoir or the whole circuit, accepting a second prime, possible transfusion and re-dosing of drugs (Matte 2024). The patient's state for the change is chosen as in part 2.
+- Circumstances that set it up, from these notes: carbon dioxide flooding with hypercapnic acidosis, stagnant blood with bivalirudin, a type III protamine reaction needing heparin and a return to bypass (TSRA).
+- No stepwise published protocol for massive circuit thrombosis was found.
+
+### Cold agglutinins
+
+- What they are: autoantibodies, mostly IgM against the I or i red cell antigen, that clump red cells in the cold and fix complement, with haemolysis on rewarming (Hasegawa; Kalra; Tholpady). TSRA notes only that they can precipitate during cooling.
+- How common: found in about 0.8 to 4% of screened cardiac patients (Ogawa); under 1% (Tholpady). Most are harmless: titre under 1:64 and reacting below 22 to 25°C (Kalra; Tholpady).
+- What matters: thermal amplitude (the highest temperature at which they react) more than titre; there is no agreed threshold. Agglutination has been reported at titres as low as 1:32; amplitudes above 28°C bind in the cool periphery (Ogawa; Tholpady). Disease-type antibodies are often monoclonal with titres over 1:512.
+- What goes wrong on bypass: agglutination in the cold cardioplegia circuit or coronaries with poor distribution of cardioplegia and infarction, haemolysis, and renal, hepatic or cerebral injury (Kalra, citing Agarwal 1995). High pressure in a retrograde blood cardioplegia line is one reported presentation (title of a reference in Kalra; not read).
+- Known before surgery: titre and thermal amplitude at the planned temperatures, haematology advice; then normothermic bypass (core above 35°C) with warm blood cardioplegia, continuous retrograde with intermittent antegrade; or fibrillation or intermittent clamping; or off-pump with active warming (Ogawa; Hasegawa; Tholpady). Plasma exchange is an option that the Texas group avoided.
+- Found on the table (Kalra): blood was seen clumping as cardioplegia was prepared at 4°C; the team went to normothermic bypass and the patient did well. Their advice: watch the blood cardioplegia circuit for clumping before any systemic cooling; if it appears, warm the cardioplegia set to room temperature and flush the blood out of the set and catheters. A fuller stepwise protocol was not found.
+
+### Haemolysis on bypass, briefly
+
+Causes named in sources read: an over-occluded roller pump (also spallation and tubing rupture), vacuum-assisted drainage at -80 mmHg (not at -40 to -60), cardiotomy suction and shed blood, and cold agglutinins (2024 guideline, already in the notes; Datt 2019). How haemolysis on bypass is recognised and treated was not found in a source read for this section.
+
+### Viva lines
+
+- "Your perfusionist says the arterial blood is dark." "I stop operating and ask three things: is gas reaching the oxygenator (source, blender, vaporiser, tubing), is blood flow what we think it is, and is the patient consuming more (light anaesthesia, inadequate muscle relaxation, malignant hyperthermia). 100% oxygen from a separate cylinder. Meanwhile a second oxygenator is primed and we agree a PaO2 trigger and whether a change would be done warm and ejecting or cold. A parallel or piggyback oxygenator avoids stopping the pump."
+- "The pump has stopped." "Roller pump: venous line clamped first so that the patient does not drain into the reservoir, then hand-crank in the direction of normal flow and ease the venous clamp to match. Centrifugal: both lines clamped, because blood runs backwards through an open head and air can enter the aortic cannula. If the clamp is on, cranking is the only perfusion and I feel the aorta; if power will not return I take the clamp off. One person lasts about 15 minutes."
+- "Venous return has gone." "Flow comes down before the reservoir empties. Then from the heart outwards: have I lifted the heart, is the cannula too deep or out, a snare, a kink, air in the line, the table too low, blood lost into a pleura, an anomalous vein; and with a high line pressure, dissection."
+- "Line pressure is 350." "Normal is 150 to 250 and over 300 risks a blow-out. Circuit, line, cannula or aorta: pre- against post-membrane pressure, a clamp or kink, the cannula tip against the wall or in an arch vessel, and dissection if the patient's pressure is low, the return is falling and the aorta is blue."
+- "You see a blue aorta." "Tell the team, come down on flow and pressure or stop, TOE, new arterial inflow into the true lumen by femoral or axillary artery or the arch, cool, and repair under arrest if needed. Sources differ on stopping the pump outright: TSRA says stop; others reduce flow and cool unless it is caught at once."
+- "How common are pump accidents?" "About 1 in 140 to 200 perfusions in the US and French surveys, death or permanent injury about 1 in 1,500 to 3,000; coagulation problems, protamine reactions and heater-cooler faults lead, and dissection and clotting cause the deaths."
+
+## Cannulation for bypass 1: the map of sites and ascending aortic cannulation step by step
+
+Added 15 December 2026 from: Wahba A, Kunst G, De Somer F, et al. 2024 EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery. Eur J Cardiothorac Surg 2025;67(2):ezae354, sections 5.1, 5.2 and 10.1.1 re-read in full from the PDF text on disk. TSRA Review ch. 49 (Cardiopulmonary bypass), re-read in full from the text on disk. Sef D, Uppal R. Direct central cannulation technique: a stepwise guide. CTSNet, March 2022 (ctsnet.org/?p=225826). Spindel S, Du R, Su J, Stevenson A. Tips, tricks, and pitfalls for cardiopulmonary bypass. CTSNet, 16 January 2024. Yoong A, Jarral O, Jayakumar S, Varzaly J, Harling L, Edwards J. CTSNet step-by-step series: central cannulation. CTSNet, 7 August 2018. All three CTSNet articles were read online through a web extraction tool (page text; the videos were not seen). Glas KE, Swaminathan M, Reeves ST, et al. Guidelines for the performance of a comprehensive intraoperative epiaortic ultrasonographic examination. J Am Soc Echocardiogr 2007;20:1227-35 (doi:10.1016/j.echo.2007.09.001), society PDF read through the extraction tool (its grading table came through garbled; see below). This set of seven sections builds on "Cannulation" and "CPB guideline 2024 part 2" in this tab and does not repeat their tables. Figures drawn for these notes.
+
+### What a viva answer needs
+
+Say which vessel, why that one, how you put the cannula in, how you know it is in the right place, and what you do when it is not. The existing "Cannulation" section gives the options and the dissection drill; these sections give the steps and the choices.
+
+!fig f98_site_map | Every arterial and venous cannulation site on one schematic. Drawn for these notes from the 2024 bypass guideline section 5.1, TSRA ch. 49 and 75, and Choudhary and Reddy 2021 (transatrial route). Arrangement schematic, not to scale.
+
+### Before any cannula
+
+- Agree the size and type of the arterial and venous cannulae with the perfusionist before the operation (I C). Size follows body surface area, the flow wanted and the target vessel (guideline; Sef and Uppal). No source read gives a size chart for central cannulae; the sizes that sources do give are collected in part 7.
+- Heparin first. Doses in the sources: 300 to 500 units/kg (Sef and Uppal); 300 to 400 units/kg with an ACT of 480 s or more (this tab, guideline 9.3).
+- Arterial before venous, so that volume can be given through the arterial line if the patient deteriorates (Sef and Uppal; Yoong).
+
+### Choosing the spot on the aorta
+
+- Site: the distal ascending aorta (guideline: the site "of preference"). One CTSNet article allows the distal ascending aorta or arch (Spindel); TSRA ch. 55 puts the cannula in the proximal arch for aortic valve replacement.
+- Find a soft area free of atheroma by palpation or epiaortic scanning (TSRA ch. 49). Palpation misses disease: in coronary patients epiaortic scanning found ascending aortic atheroma in 58%, inspection and palpation in 24% (Marshall, quoted by Glas 2007).
+- Leave room for the clamp, the root cannula and any proximal anastomoses (operative cards tab, CABG block).
+
+### Epiaortic ultrasound (Glas 2007, ASE/SCA)
+
+| Point | Detail |
+|---|---|
+| Why TOE is not enough | The bronchus lies between the oesophagus and the distal ascending aorta, and the proximal arch is usually hidden too |
+| Who | Patients at raised risk of embolic stroke: cerebrovascular or peripheral vascular disease, or aortic atheroma or calcification on any earlier imaging |
+| Probe | High-frequency (about 7 MHz) linear, phased-array or matrix probe in a sterile sheath with saline or gel; a phased-array probe needs about 1 cm of standoff to see the anterior wall; warm saline in the pericardium |
+| Five views | Short axis of the proximal, mid (level of the right pulmonary artery) and distal ascending aorta; long axis of the ascending aorta; long axis of the proximal arch with the arch vessels |
+| What to record | Twelve areas (anterior, posterior, left and right lateral walls in each of three segments): greatest plaque thickness, where it is, and whether anything is mobile |
+| What matters | Plaque over 3 mm or any mobile part carries more neurological risk; plaque over 5 mm or mobile plaque should be discussed with the surgeon before the aorta is handled |
+
+- The guideline quotes Katz's five grades (grade IV protrudes 5 mm or more; grade V is any plaque with a mobile part). The lower grade boundaries were garbled in the copy read, so they are not given here.
+- Evidence: scan-guided changes of technique gave a stroke rate of 2.9% against 4.4% in historical controls (Hangler); minimising aortic handling was linked to about half the stroke rate in 7272 isolated CABG patients (Kapetanakis); there is no randomised trial showing that scan-led changes cut stroke (Glas 2007). The 2024 bypass guideline gives epiaortic scanning IIa B but notes that no difference in cerebral embolic load has been shown.
+
+### The six steps
+
+!fig f98_aortic_steps | Ascending aortic cannulation in six steps. Drawn for these notes from TSRA ch. 49, the 2024 bypass guideline section 5.1 and the three CTSNet articles (Sef and Uppal 2022; Spindel 2024; Yoong 2018).
+
+| Step | What to do | Source |
+|---|---|---|
+| 1. Purse-strings | Two concentric partial-thickness sutures in the aortic wall, each snared. One description: the first with forehand and backhand bites to make a square, the second its mirror image with all bites forehand | TSRA ch. 49; Sef; Spindel |
+| 2. Pressure | Lower the systolic pressure before the stab. The figure varies: under 100 mmHg (guideline; Sef), under 110 (Spindel), under 120 (Yoong). Quote under 100 | as shown |
+| 3. Aortotomy | Clear the adventitia inside the purse-string so the cannula passes smoothly; full-thickness stab with an 11 or 15 blade, sized to the cannula; control the hole with a finger or forceps | TSRA ch. 49 ("adequate-sized aortotomy"); Sef; Spindel |
+| 4. Insert | Cannula in with the bevel towards the arch; never force it against resistance; tighten the snares, keep them below the cannula's marker and tie them to the cannula | TSRA ch. 49; Yoong; Spindel |
+| 5. De-air and connect | Let the cannula fill backwards with blood, then join it to the arterial line while the perfusionist advances the prime, so that no air is trapped | Sef; Spindel; Yoong |
+| 6. Test | See below | TSRA ch. 49; Spindel |
+
+- No source read names the suture size for the aortic purse-strings.
+- Emergency variants: "stab and go" (no purse-strings, an assistant holds the cannula; it dislodges easily) for a crashing patient; a wire-guided (Seldinger) cannula for a dissected aorta (Spindel).
+
+### Checking the line before going on: pressure and swing
+
+- TSRA ch. 49 is blunt: the perfusionist must test the line pressure before bypass starts, and malposition usually shows in the arterial line pressure.
+- What a good line looks like: blood in the cannula pulses with each beat (the "swing"), the line pressure matches the patient's arterial pressure, and a test volume from the pump runs in without resistance (Spindel; Sef).
+- No pulsation, a high pressure or resistance to the test volume means a kink, a tip in the wall or against it, or a dissection (Sef; Spindel). Do not start bypass; reposition or re-site.
+- After starting, the first signs of dissection are bluish discolouration under the adventitia, a rising line pressure and a sharp fall in venous return (TSRA ch. 49; drill in "Cannulation").
+
+### Why the tip matters
+
+- A high-velocity jet from the tip "sand-blasts" the far wall: dissection, atheroembolism and disturbed flow in nearby arch vessels (TSRA ch. 49). Pressure-dispersion tips give more flow at a lower cannula pressure and are advised over a single end hole (guideline 5.1.1).
+- Thin-walled cannulae allow a smaller outside diameter without a higher pressure drop (guideline).
+
+### Taking the cannulae out
+
+- Venous first, arterial last (operative cards tab). In one account the arterial cannula comes out after a third to a half of the protamine has gone in without a reaction, and stays as a transfusion line if bleeding is brisk (Kumar 2020, a paediatric and congenital practice review; cited in part 5).
+- Remove the cannula, tighten the snares to close the purse-strings, then tie (Spindel).
+
+
+## Cannulation for bypass 2: venous cannulation (two-stage, bicaval, femoral) and caval snares
+
+Added 15 December 2026 from: TSRA Review ch. 49, and the cannulation passages of ch. 45, 54, 55, 64 to 67, 71, 74, 82 and 92 (text on disk; passages found by search and read in context). 2024 EACTS/EACTAIC/EBCP bypass guideline (citation in part 1), sections 5.1.2 and 9.8, PDF text on disk. Sef and Uppal 2022, Spindel 2024 and Yoong 2018 (CTSNet; citations in part 1), read online through a web extraction tool. Kumar TKS. Practical conduct of open heart procedures for congenital heart lesions. J Thorac Dis 2020;12(3):1235-59 (PMC7139054), PMC full text read in part through the extraction tool (first 100,000 of 177,000 characters); it is a congenital practice review, used here only for general points. Builds on the venous row of "Cannulation" and on "Types of bypass (1)" (partial versus total bypass) in this tab.
+
+### The three central options
+
+!fig f98_venous_options | Two-stage right atrial, bicaval through the atrium and direct bicaval cannulation, with snares and the structures at risk. Drawn for these notes from TSRA ch. 45, 49, 74 and 92 and the CTSNet articles (Spindel 2024; Sef and Uppal 2022). Arrangement schematic.
+
+| | Two-stage (cavo-atrial) | Bicaval |
+|---|---|---|
+| What it is | One cannula through the right atrium: side holes in the atrium, tip in the IVC (a three-stage version exists) | A single-stage cannula in each cava, placed through the atrial wall or straight into the cava |
+| Drains | Right atrium and IVC; SVC blood reaches the atrial holes | Each cava separately; with snares, nothing reaches the atrium |
+| Use it for | Operations that leave the right heart closed: coronary surgery, aortic valve, root and ascending aorta, type A dissection (TSRA ch. 54, 55, 75, 77) | Tricuspid and other right-sided work, septal defects, mitral surgery through the groove or the septum, transplant, pulmonary endarterectomy (TSRA ch. 64 to 67, 74, 82, 92); when retrograde cerebral perfusion is planned (this tab) |
+| Cost | Drainage falls if the heart is lifted or the tip is too deep | Two purse-strings; structures at risk around each cava |
+
+### Two-stage cannula: steps
+
+1. Purse-string on the right atrial appendage (or the free wall): full thickness, several small bites that follow the curve of the needle because the wall is thin, kept away from the right coronary artery in the groove just medial to the appendage; snare it (Yoong; Sef).
+2. Appendage or free wall? The appendage is easier to close, but its pectinate muscles can obstruct the cannula; the free wall takes the cannula more easily and bleeds more when it comes out (Spindel).
+3. Open the centre of the purse-string with an 11 blade and widen it with scissors or a clamp, surgeon and assistant holding the edges apart (Yoong; Spindel).
+4. Pass the cannula towards the feet into the IVC, to the depth mark. One article's rule of thumb is the first marker for women and the second for men (Spindel). The tip sits in the upper IVC, just past the hepatic veins; a tip in a hepatic vein drains poorly and congests the liver (Spindel).
+5. Tighten and tie the snare to the cannula, connect to the venous line with as little air as possible, and have the perfusionist confirm drainage (Sef).
+
+### Bicaval: steps
+
+- Through the atrium: two atrial purse-strings, one cannula steered up into the SVC and one down into the IVC.
+- Direct SVC: free the pericardial reflection sharply, not with diathermy, because the phrenic nerve runs on the lateral surface of the SVC (Spindel; TSRA ch. 45). One full-thickness purse-string; feel for and avoid the central line and pulmonary artery catheter; open with an 11 blade, dilate, insert and snare; watch the markers so that the tip does not flip back into the atrium (Spindel).
+- IVC: the same sequence low on the atrium or at the cavo-atrial junction; the tissue is thin and tears (Spindel).
+- Pitfalls (Spindel; Sef): a cannula that is too deep drains poorly; a wide purse-string narrows the cava and may need a patch; the sinus node at the SVC to atrium junction; the phrenic nerve.
+- Staged version for a sick heart: atrial and SVC cannulae first, go on bypass, then move the atrial cannula into the IVC (Kumar 2020).
+
+### Caval snares and total bypass
+
+- A tape is passed round each cava and tightened onto the cannula. With both snared, all systemic venous return goes to the machine and none enters the right atrium: total bypass, "complete venous isolation" for an open right atrium (TSRA ch. 92; "Types of bypass (1)").
+- In transplantation the tapes are placed outside the cannulation sites before the clamp goes on (TSRA ch. 74).
+- Snares themselves cause trouble: a cava obstructed by a tourniquet or by a badly placed purse-string is on the TSRA list of venous complications.
+- A persistent left SVC still drains into the coronary sinus when both cavae are snared (TSRA ch. 49; "Troubleshooting" in this tab).
+
+### Femoral venous cannulation (technique is in Cardiac 1; anatomy in the operative cards tab)
+
+Steps, wire position and cannula tip are in "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation" (Cardiac 1) and landmarks in "Femoral access: the femoral triangle" (operative cards tab). Points to add:
+
+- Always over a guidewire: the hazard is perforation of the iliac vein or IVC (Spindel; Ramchandani 2016, cited in part 4).
+- An IVC filter or an occluded IVC rules it out (Ramchandani 2016).
+- Sizing rule from the ECMO chapter (TSRA ch. 71): vessel diameter in mm on ultrasound multiplied by two-thirds of pi gives the largest French size that will not block the vessel; use the shortest, widest cannula.
+- Drainage down a long narrow cannula needs help: vacuum on a hard-shell reservoir, or a pump in the venous line (guideline 5.1.2). Too much negative pressure brings gas microemboli; the guideline's evidence section accepts up to about -60 mmHg (this tab, sections 9.8 to 9.13).
+- A single femoral cannula often gives only partial bypass ("Types of bypass (2)"); add an SVC or jugular cannula when the right atrium is opened or drainage is poor (Cardiac 1; Cardiac 11).
+
+### When venous return falls
+
+| Cause | Fix | Source |
+|---|---|---|
+| Cannula too deep, in a hepatic vein, or displaced | Reposition; TOE helps | Spindel |
+| Kinked line, or the heart lifted | Straighten; let the heart down | Yoong; Kumar |
+| Low volume or vasodilatation | Volume; discuss with the perfusionist | Yoong |
+| "Chattering" line (drainage faster than return) | Perfusionist partly occludes the venous line | Yoong |
+| Airlock | Find the leak (torn purse-string, displaced cannula), reseat, lift each loop of the line to chase air to the reservoir, refill the line | TSRA ch. 49; Yoong |
+| Misplaced snare | Release it | Kumar |
+
+- Atrial tear: close it carefully, with pledgets if needed (Yoong). A caval tear must be repaired before bypass can continue (TSRA ch. 49).
+- Cannula will not pass into the IVC: a prominent valve may be in the way; guide it gently from outside the heart (Yoong).
+
+
+## Cannulation for bypass 3: axillary, innominate and carotid inflow
+
+Added 15 December 2026 from: Fong LS, Bassin L, Mathur MN. Liberal use of axillary artery cannulation for aortic and complex cardiac surgery. Interact Cardiovasc Thorac Surg 2013;16(6):755-8 (PMC3653471). Yilik L, Emrecan B, Kestelli M, et al. Direct versus side-graft cannulation of the right axillary artery for antegrade cerebral perfusion. Tex Heart Inst J 2006;33(3):310-5 (PMC1592277). Schachner T, Nagiller J, Zimmer A, Laufer G, Bonatti J. Technical problems and complications of axillary artery cannulation. Eur J Cardiothorac Surg 2005;27(4):634-7 (journal full text). Mert B, Boyacioglu K, Sacli H, et al. Innominate artery cannulation for proximal aortic surgery. Braz J Cardiovasc Surg 2023 (doi:10.21470/1678-9741-2022-0045; PMC10069261). Choudhary SK, Reddy PR. Cannulation strategies in aortic surgery: techniques and decision making. Indian J Thorac Cardiovasc Surg 2022;38(Suppl 1):132-45 (PMC8980986; first 100,000 of 104,500 characters; step detail in its figure legends was not all captured). Osaka S, Tanaka M. Strategy for porcelain ascending aorta in cardiac surgery. Ann Thorac Cardiovasc Surg 2018;24(2):57-64 (PMC5930257). All read as online full texts through a web extraction tool. TSRA ch. 75 and 77 and the 2024 bypass guideline sections 5.1 and 10.1.1 (on disk). Sabik 2004 and Svensson 2004 are quoted from Osaka and the guideline, not read. Builds on the axillary lines already in "CPB guideline 2024 part 2" and section 10 in this tab and in Cardiac 6.
+
+### Why the right axillary artery
+
+- Antegrade flow into the arch, an artery that is seldom atheromatous, and enough collaterals to the arm (guideline 5.1).
+- It becomes the route for antegrade cerebral perfusion: clamp the innominate artery and the same line feeds the right carotid and vertebral (TSRA ch. 75).
+- Uses in one consecutive series of 184 (Fong): elective aortic surgery 54%, porcelain aorta 20%, type A dissection 17%, bypass before a redo sternotomy 8%.
+
+### Who should not have it
+
+| Source | Contraindications |
+|---|---|
+| TSRA ch. 75 | Absolute: aberrant right subclavian artery (under 2% of people). Relative: dissection of the artery (rare), severe atheroma or calcification, morbid obesity. It also takes time |
+| Fong 2013 | Absolute: atheromatous axillary artery, axillary or subclavian stenosis. Relative: dissected artery, morbid obesity, very small vessel, a patient too sick to wait |
+| Ramchandani 2016 (cited in part 4) | Subclavian or innominate stenosis |
+
+Look for these on the CT, compare the arm pressures, and put a line in both radial arteries (Fong; Yilik; Osaka). Use the neck, not the right subclavian vein, for the central line (Yilik).
+
+### Side graft, step by step
+
+!fig f98_axillary_graft | Right axillary cannulation through an 8 mm side graft in six steps. Drawn for these notes from Fong 2013, Yilik 2006, Schachner 2005 and the 2024 bypass guideline (perfusion figures). Arrangement schematic.
+
+1. Incision: 5 to 7 cm, 1 cm below the middle and lateral thirds of the clavicle, running into the deltopectoral groove (Fong). Others use 4 cm (Spindel) or a deltopectoral 5 cm incision (Choudhary).
+2. Split pectoralis major along its fibres, open the clavipectoral fascia, and retract or divide pectoralis minor (Fong; Yilik).
+3. The artery lies above the vein; find it by its pulse and free it by sharp dissection. The cords of the brachial plexus lie behind it (Fong; Yilik).
+4. Vessel loops proximally and distally; give the full bypass dose of heparin; clamp (Fong).
+5. Arteriotomy (longitudinal in Schachner) and an 8 mm Dacron graft sewn end to side with running 5-0 polypropylene (Fong; 6-0 in Yilik). TSRA ch. 75 accepts an 8 to 10 mm graft.
+6. Release the clamps, check the suture line, de-air, and tie the arterial cannula into the graft: 24 Fr (Fong) or 21 Fr (Yilik).
+7. On bypass, watch both radial pressures. The right radial often reads higher than the left; if the arm is being over-perfused, tighten the distal loop (Fong). Fong uses the left radial as the perfusion pressure.
+8. Cerebral perfusion: clamp the innominate (and, in Fong, the left carotid briefly; for bilateral perfusion a second cannula goes into the left carotid). Flow 10 to 15 mL/kg/min to a right radial pressure of 40 to 80 mmHg (guideline 10.1.1).
+9. At the end clamp the graft at the artery, divide it and oversew the stump (4-0 in Fong; 5-0, after protamine, in Yilik).
+
+The graft adds about 10 minutes and can bleed from the suture line (Fong).
+
+### Direct cannulation
+
+- Purse-string or arteriotomy and a 20 to 22 Fr straight cannula (Schachner; 21 Fr in Yilik). The distal clamp stays on, so the arm is not perfused and the right radial line no longer reads cerebral perfusion pressure. If an angled cannula is used it should go no more than about 2 cm into the artery (Choudhary).
+- The cannula can lie across the origin of the right vertebral artery if it goes in too far (Fong).
+- The artery has to be repaired before protamine (Yilik).
+
+### Direct against side graft
+
+| Study | Result |
+|---|---|
+| Sabik 2004, 399 patients (212 direct, 187 graft), quoted by Osaka | Whole series: brachial plexus injury 1.8%, axillary artery injury 1.8%, aortic dissection 0.8%. Matched pairs (140 each): complications 1% with a graft v 8% direct (p 0.02). Routine graft advised |
+| Yilik 2006, 68 patients (22 direct, 46 graft) | Direct: axillary dissection 2 (9%), arm ischaemia 1 (4.5%); graft: none (p 0.031). Transient neurological dysfunction 18.2% v 2.2% (p 0.035). No plexus injury |
+| Schachner 2005, 65 patients (45 direct, 20 graft) | Arterial damage or dissection 9% direct v 0% graft; low flow from a narrow vessel 4% v 0% (neither significant). Malperfusion in dissection cases 0 of 27 direct v 3 of 15 graft (p 0.016). 11% converted to femoral or aortic cannulation |
+| Fong 2013, 184 grafts | Local complications 3.3% (seroma, haematoma, pain, one case of pectoral atrophy); no arterial injury, arm ischaemia, plexus palsy or malperfusion. Abandoned in 10 (small artery in 8) |
+
+- Guidelines: the 2024 bypass guideline prefers the 8 mm graft because the right radial line keeps reading during cerebral perfusion; the EACTS/STS 2024 aortic guideline text calls the side graft superior to direct Seldinger cannulation.
+- Schachner's malperfusion finding is the counterweight: a graft does not guarantee true-lumen flow in a dissection. Check both radials, cerebral oximetry and TOE as bypass starts (Cardiac 6).
+
+### Innominate artery
+
+- Reached through the sternotomy with no second incision; easy in the obese; large calibre (Choudhary).
+- Steps (Mert 2023): pressure lines in both arms; tape and retract the innominate vein; free the artery to its bifurcation; heparin to an ACT over 480 s; side-biting clamp on the distal artery while watching the right radial pressure; 10 mm arteriotomy; 8 mm graft with running 5-0 polypropylene; de-air and connect. For cerebral perfusion a bulldog clamp goes on the proximal innominate and the left carotid is clamped; 10 to 15 mL/kg/min to a right radial pressure of 50 to 70 mmHg. Afterwards the graft is divided and oversewn.
+- Direct alternative: two purse-strings and a small (10 to 12 Fr) cannula for cerebral perfusion alone (Choudhary).
+- Not if the artery is atheromatous, aneurysmal or dissected (Mert).
+- Results: 70 patients, all cannulated; stroke 1.4%, 30-day mortality 7.1%, no local injury (Mert). Pooled comparison with axillary: 5 studies, 1338 patients, no difference in death, stroke or temporary dysfunction (Harky, quoted by Choudhary). The bypass guideline calls it non-inferior to axillary for neurological complications.
+
+### Common carotid artery
+
+- Quick, antegrade, larger and less fragile than the axillary (guideline 10.1.1); chosen for cerebral malperfusion in type A dissection (EACTS/STS 2024; Abe and Usui 2017).
+- Steps (Choudhary): about 5 cm along the front of sternocleidomastoid; 8 mm graft end to side (a 10 mm graft and flows of 0.8 to 1.0 L/min in Urbanski's series, quoted by Xia 2021); keep the mean pressure 80 to 90 mmHg while the artery is clamped for the anastomosis.
+- Concerns: embolism from a diseased artery and cerebral hyperperfusion (theoretical, unproven) (Choudhary). No controlled data (Abe and Usui).
+
+
+## Cannulation for bypass 4: femoral vessels, apical and transatrial routes
+
+Added 15 December 2026 from: Ramchandani M, Al Jabbari O, Abu Saleh WK, Ramlawi B. Cannulation strategies and pitfalls in minimally invasive cardiac surgery. Methodist DeBakey Cardiovasc J 2016;12(1):10-13 (PMC4847960). Kirov H, Caldonazo T, Runkel A, et al. Percutaneous versus surgical femoral cannulation in minimally invasive cardiac surgery: a systematic review and meta-analysis. Innovations 2024;19(3):247-53 (PMC11385621). Marasco SF, Tutungi E, Vallance SA, et al. A phase 1 study of a novel bidirectional perfusion cannula in patients undergoing femoral cannulation for cardiac surgery. Innovations 2018;13(2):97-103 (PMC5959202). Choudhary and Reddy 2022 (citation in part 3). Abe T, Usui A. The cannulation strategy in surgery for acute type A dissection. Gen Thorac Cardiovasc Surg 2017;65(1):1-9 (PMC5214928). Xia Q, Cao Y, Xie B, et al. Cannulation strategies in type A aortic dissection: a novel insight narrative review. J Thorac Dis 2021;13(4):2551-62 (PMC8107572). All PMC full texts read through a web extraction tool. Abdel-Sayed S, et al. Design optimization of bidirectional arterial perfusion cannula. J Cardiothorac Surg 2021;16:114 (PMC8077814), a bench study, used only for the limb ischaemia figure it quotes. TSRA ch. 49, 71, 75 and 120 and the 2024 bypass guideline section 5.1 (on disk).
+
+### Do not repeat: where the rest is
+
+| Topic | Where |
+|---|---|
+| Surface anatomy, borders and contents of the femoral triangle, puncture level | "Femoral access: the femoral triangle" (operative cards tab) |
+| Groin incision, purse-strings, wire seen in the SVC and in the descending aorta on TOE, cannula sizes, jugular cannula | "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation" (Cardiac 1) |
+| Femoro-femoral circuits, partial bypass, antegrade against retrograde perfusion trials (Murzi, Sromicki, Petersen, Elhassan) | "Types of bypass (2)" in this tab |
+| Redo set-up | Cardiac 11 |
+
+What follows is only what those sections lack.
+
+### When femoral is the right choice
+
+The guideline's list: situations that need bypass at once (cardiac arrest, aortic dissection, acute bleeding) and minimally invasive surgery. TSRA ch. 49 adds reoperation. It is the fastest site and is less often dissected than other arteries (Abe and Usui).
+
+### Open technique: details to add
+
+- Expose about 3 cm of the front of the common femoral artery below the inguinal ligament and do not dissect round it (Choudhary).
+- "Open Seldinger": a U-shaped (not circular) stitch, needle puncture through it, wire, then the cannula over the wire; close the hole transversely (Choudhary).
+- Small artery: sew an 8 mm graft end to side and cannulate the graft (6 or 8 mm in Ramchandani), which also keeps the leg perfused.
+- The wire must be seen in the true lumen of the descending aorta on TOE before the cannula is advanced (Ramchandani; Cardiac 1).
+- In dissection choose the side that is not dissected on CT; with no CT, the side with the weaker pulse is more likely to be fed by the true lumen (TSRA ch. 75).
+
+### Percutaneous or open?
+
+| Outcome, percutaneous as reference (Kirov 2024: 5 observational studies, 2038 patients) | Surgical cut-down |
+|---|---|
+| Any access-site complication | OR 3.09 (1.87 to 5.10) |
+| Groin wound complication | OR 10.10 (3.31 to 30.85) |
+| Lymphocele or lymph fistula | OR 9.37 (2.15 to 40.81) |
+| Any vascular complication | OR 0.75 (0.39 to 1.44), not significant |
+| Femoral or iliac stenosis | OR 0.52 (0.11 to 2.51), not significant |
+| Stroke; perioperative death | No difference |
+
+- So cut-down costs wound and lymphatic problems; percutaneous access with a closure device does not cost more vascular injury. The guideline agrees: ultrasound-guided percutaneous cannulation and a closure device reduce vascular complications. The two-centre Sromicki series already in this tab found open and percutaneous femoral access equivalent.
+
+### Keeping the leg alive
+
+- The cannula can fill the artery. Limb ischaemia after peripheral bypass was 11.5% in one series quoted by a cannula design paper (Hendrickson and Glower, quoted by Abdel-Sayed 2021; primary paper not read).
+- Options: a distal perfusion line into the superficial femoral artery (TSRA ch. 71; 100 to 200 mL/min in the ECPR chapter, ch. 120); a side graft; or a bidirectional cannula. The guideline says bi-flow cannulae improve distal perfusion.
+- Bidirectional cannula evidence read: a single-arm phase 1 study of a 19 Fr cannula in 15 patients; flow in the superficial femoral artery in all 12 scanned, stable calf oximetry in 14 of 15; the failure was a 7.5 mm artery (Marasco 2018). No comparative trial was read.
+- Monitor both calves with near-infrared oximetry (Cardiac 1).
+
+### Why retrograde flow is the weak point
+
+- Blood runs up the descending aorta against the normal direction. With atheroma it can carry debris to the brain; in a dissection it can pressurise the false lumen and cause malperfusion (EACTS/STS 2024; TSRA ch. 75).
+- It cannot give cerebral perfusion during circulatory arrest (Choudhary).
+- Do not use it when CT shows severe atheroma of the thoracoabdominal aorta, distal arch or iliofemoral arteries, or a flap reaching the femoral artery (Abe and Usui).
+- One study found femoral inflow worse only when the entry tear was distal; with a proximal tear it behaved like antegrade perfusion (Etz, quoted by Abe and Usui).
+- Other complications: retrograde dissection, groin infection, compartment syndrome (TSRA ch. 49; Spindel).
+
+### Left ventricular apex (transapical)
+
+- Steps: venous cannula first; a 1 cm stab at the apex (with or without a purse-string, depending on the account); a long flexible cannula passed across the aortic valve under TOE, no further than the sinotubular junction (Abe and Usui; Choudhary). One series used a 30.5 cm wire-reinforced cannula (Sosnowski, quoted by Xia).
+- For: antegrade flow that must be in the true lumen, quick, little bleeding at the site (Abe and Usui).
+- Against: unfamiliar; apical bleeding; aortic regurgitation while it lies across the valve; the ascending aorta cannot be clamped during cooling (Choudhary; Xia).
+- Not with aortic stenosis; avoid in reoperations and pericarditis (Xia).
+- Evidence: two comparisons with peripheral cannulation (111 and 80 patients) found no difference in death or stroke; time from incision to bypass was shorter than femoral (Abe and Usui).
+
+### Transatrial left ventricular cannulation
+
+- Purse-string at the junction of the right superior pulmonary vein and left atrium (the vent site); a long flexible cannula across the mitral valve into the ventricle under TOE. The cannula is taken out once deep hypothermic arrest is reached, and flow is restarted through the graft after the distal anastomosis (Choudhary).
+- Quick and avoids touching a dissected aorta; needs deep hypothermic arrest; risks mitral regurgitation and flooding the lungs (Choudhary). Rare: left atrial cannulation was 0.6% of one large type A series (El Beyrouti 2020, part 6).
+
+### Iliac artery
+
+Listed by the guideline as an uncommon site. No technique source was read.
+
+
+## Cannulation for bypass 5: cardioplegia cannulae and vents
+
+Added 15 December 2026 from: Spindel S, et al. Tips, tricks, and pitfalls for cardiopulmonary bypass. CTSNet, 2024 (read online through a web extraction tool; page text, video not seen). Kumar TKS. J Thorac Dis 2020;12(3):1235-59 (PMC7139054; congenital practice review, read in part, first 100,000 characters, Tables 2 and 17). TSRA ch. 45, 49, 54, 55, 68, 77 and 82 (on disk). 2024 bypass guideline section 5.2 and Recommendation Table 9 (on disk). Not obtained: Heart Surgery Forum review "Everything you need to know about venting during cardiac surgery" (doi:10.59958/hsf.6725; the journal page now shows only a transfer notice) and the StatPearls chapter on retrograde cardioplegia (NCBI page blocked). Flows, pressures and the physiology of each route are in "Cardioplegia in depth 4" and "De-airing the heart (2)" in this tab; this section adds where each cannula goes and how.
+
+!fig f98_vents | Positions of the aortic cannula, clamp, root cannula, venous cannula, retrograde coronary sinus cannula, left ventricular vent and pulmonary artery vent. Drawn for these notes from TSRA ch. 45 and 49, Spindel 2024 and Kumar 2020. Arrangement schematic.
+
+### Antegrade (root) cannula
+
+- Where: the aortic root or proximal ascending aorta, below the clamp. The fat pad on the front of the aorta is often cleared and used as the site (TSRA ch. 45).
+- How: one horizontal mattress stitch, then the needle-cannula through its centre. A Y-shaped cannula has a second limb that serves as the root vent (Spindel; TSRA ch. 49).
+- Check: the root should tense under the finger, the perfusionist sees the expected back-pressure, and the whole tip is inside the lumen (Spindel). Root pressure 60 to 100 mmHg ("Cardioplegia in depth 4").
+- Does not work as a vent while cardioplegia is running, and vents only while the clamp is on (Kumar).
+- With aortic regurgitation the root will not hold pressure: give it into the ostia after opening the aorta. A hand-held ostial cannula can pass beyond a short left main stem and supply only one branch (Spindel).
+
+### Retrograde (coronary sinus) cannula
+
+| Step | Detail | Source |
+|---|---|---|
+| Site | Simple purse-string on the right atrial free wall; 11 blade; dilate | Spindel |
+| Direction | Aim first down towards the IVC, then bring the tip up into the sinus, turning to the patient's left and up towards the left shoulder. The sinus opens into the atrium near the IVC | Spindel; TSRA ch. 45 |
+| Signs of entry | Blood fills the cannula; with the stylet out, very dark blood comes from the hub | Spindel |
+| Pressure check | Like right ventricular pressure: in the sinus. Like left ventricular pressure: too deep (wedged). Central venous pressure: back in the atrium | Spindel |
+| Open method | With bicaval cannulae and snares, open the atrium and place it under vision | Spindel |
+| Minimal access | The angle is steeper; confirm on TOE, or have it placed through the jugular vein before the operation | TSRA ch. 68 |
+
+- Running figures (200 to 400 mL/min, sinus pressure 30 to 50 mmHg) and its weak right ventricular protection are in "Cardioplegia in depth 4".
+- Complication: tear or rupture of the sinus; repair with a generous pericardial patch (Spindel; Kumar).
+- A large sinus should make you think of a persistent left SVC before putting the cannula in ("Troubleshooting").
+
+### Left ventricular vent through the right superior pulmonary vein
+
+- Why: blood still reaches the arrested left heart from incomplete right-sided drainage, aortic regurgitation, Thebesian veins, bronchial and aortopulmonary collateral return, and a patent foramen or duct; a distended ventricle is not perfused by cardioplegia (TSRA ch. 49).
+- Steps: purse-string on the right superior pulmonary vein at its junction with the left atrium; stab and dilate; pass the vent across the left atrium and mitral valve into the ventricle (Spindel; Kumar).
+- When: Kumar's table weighs it. Before the clamp: one step fewer later and no distension, but a beating, ejecting heart can draw air in through the hole. After the clamp: no air risk, but the heart may distend first if left-sided return is heavy.
+- It is the one vent that copes with every source of distension, aortic regurgitation included; it is hard to expose and to thread in a reoperation (Kumar).
+- Size: an 18 Fr vent in one aortic series (Yilik 2006, part 3). No other source read gives vent sizes or flows.
+- Removal: when the heart can take the pulmonary venous return, under a pool of fluid, during a held lung inflation, and once TOE shows no air (Kumar; "De-airing the heart (3)").
+
+### Other vent sites
+
+| Site | For | Against | Source |
+|---|---|---|---|
+| Aortic root (side arm of the cardioplegia cannula, or a wide-bore needle) | Simple; de-airs the root | Only with the clamp on; not during antegrade delivery | Kumar; Spindel |
+| Main pulmonary artery | Simple; works because the pulmonary circulation has no valves | Indirect; cannot deal with aortic regurgitation | TSRA ch. 49; Kumar |
+| Left ventricular apex, direct stab | Simple | Ventricular or coronary injury, bleeding | Kumar |
+| Left atrium or appendage directly; across a septal defect from the right atrium | Difficult reoperations | | Kumar |
+| Through the valve ("basket" vent) once the aorta is open | Reoperative aortic valve surgery | | TSRA ch. 57 |
+
+- Guideline (Table 9): limit cardiotomy suction and avoid air entrainment in the cardiotomy reservoir and vent lines, to limit blood trauma (IIa B). It gives no vent technique.
+- Typical sets in TSRA: aortic valve replacement, vent through the right superior pulmonary vein plus antegrade and retrograde cannulae (ch. 55); pulmonary endarterectomy, vents in the right superior pulmonary vein and the root (ch. 82); root surgery, retrograde plus ostial cardioplegia with a pulmonary vein vent (ch. 77).
+
+
+## Cannulation for bypass 6: choosing the site (calcified aorta, type A dissection, redo, minimal access)
+
+Added 15 December 2026 from: Osaka S, Tanaka M. Ann Thorac Cardiovasc Surg 2018;24(2):57-64 (PMC5930257), narrative review; every study figure below is as quoted by it, not from the primary papers. Abe and Usui 2017; Xia 2021; Choudhary and Reddy 2022 (citations in parts 3 and 4). El Beyrouti H, Dohle DS, Izzat MB, et al. Direct true lumen cannulation in type A acute aortic dissection: a review of an 11 years' experience. PLoS One 2020;15(10):e0240144 (PMC7549816). Ata EC, Erkanli K, Ulukan MO, et al. Peripheral vs. central cannulation in cardiac reoperations: technical considerations and outcomes. Braz J Cardiovasc Surg 2020;35(4):420-6 (journal full text). All read as online full texts through a web extraction tool. Leyh R, et al. "No touch" technique and hypothermic circulatory arrest for porcelain aorta. J Cardiothorac Surg 2015;10(Suppl 1):A173, meeting abstract only. Czerny M, et al. EACTS/STS guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ. Eur J Cardiothorac Surg 2024;65(2):ezad426, perfusion and cannulation text and recommendation tables re-read from the PDF text on disk. TSRA ch. 57, 62 and 75 (on disk). Guideline classes already tabulated in Cardiac 6 are cited, not repeated.
+
+!fig f98_decision | Choosing the cannulation plan in five settings. Drawn for these notes from the 2024 bypass guideline section 5.1, EACTS/STS 2024, the AATS 2021 consensus classes already in Cardiac 6, TSRA ch. 57, 62 and 75, Osaka and Tanaka 2018 and the redo and minimal access sections of Cardiac 11 and Cardiac 1.
+
+### The porcelain or heavily calcified aorta
+
+- Definition: severe calcification of all or nearly all of the circumference of the ascending aorta, such that it cannot safely be clamped or cannulated. There is no agreed definition (Osaka).
+- Amorim's types: I, circumferential calcification of the ascending aorta (IA, clamping impossible; IB, under 75% of the circumference with a soft strip about a finger wide, clamping possible at higher risk); II, descending aorta with or without the arch, sparing the ascending aorta (Osaka).
+- How common: 0.7 to 7.5% of cardiac surgical patients (Osaka); 1 to 4% in TSRA ch. 49.
+- Finding it: palpation under-calls it; plain films and angiography cannot show whether it goes all the way round; CT with three-dimensional reconstruction maps it without contrast; epiaortic scanning at operation (Osaka; EACTS/STS 2024 in Cardiac 6).
+
+| Step in the operation | Options | Figures quoted by Osaka |
+|---|---|---|
+| Arterial inflow | Right axillary side graft; innominate artery (central, no second incision, no retrograde flow); femoral only with clean iliacs and descending aorta; apical (benefit here unclear) | Axillary graft v femoral under circulatory arrest, 674 patients: stroke 4.0% v 6.7% (p 0.1), hospital death 7.0% v 11% (p 0.06) (Svensson) |
+| Coronary surgery | Off-pump, no-touch: both mammary arteries with composite radial or vein grafts; a proximal anastomosis device if a small soft patch exists | Less stroke than on-pump with femoral cannulation, but incomplete revascularisation in 24.3% (Lev-Ran) |
+| Coronary surgery on bypass | Hypothermic fibrillatory arrest with no clamp | Stroke 1.5% of 71 v 0.2% of 615 with a side clamp, not significant (Salenger) |
+| Mitral surgery | Right thoracotomy, hypothermia and a fibrillating heart with no clamp; or an endoaortic balloon with retrograde cardioplegia | |
+| Aortic valve surgery | Circulatory arrest and a "no-touch" aortotomy; replace the ascending aorta under a short arrest; endarterectomy; balloon occlusion | 62 patients: death 14%, stroke 10% overall; arrest alone (24) death 12%, stroke 17%; endarterectomy (16) 19% and 12%; aortic replacement (12) 25% and 0% (Gillinov). Endarterectomy stroke 34.9% in another series (Stern) |
+| Avoid the aorta altogether | TAVI | Porcelain aorta in 18% of 339: stroke 1.6%, 30-day death 11.5%, no different from the rest (Rodes-Cabau). German registry, 147 of 1374: stroke 5.5% v 2.8% (p 0.08) |
+
+- A small recent series: ascending aortic replacement (with or without hemiarch) under 11.9 minutes of arrest in 19 patients, 30-day death 10.5%, stroke 5.3% (Leyh 2015, abstract).
+- Note on Svensson's comparison: the 2024 bypass guideline words the comparator as direct cannulation; Osaka gives it as femoral perfusion. The primary paper was not read.
+- The 2025 valve guideline lists a porcelain aorta among the features that may favour a transcatheter option (Cardiac 10).
+
+### Acute type A dissection
+
+!fig f98_typea_sites | Inflow options in acute type A dissection on a straightened schematic of the dissected aorta, with the direction of flow from each. Drawn for these notes from TSRA ch. 75, EACTS/STS 2024, Abe and Usui 2017, Choudhary and Reddy 2022 and El Beyrouti 2020. Arrangement schematic, not anatomical.
+
+Classes are in Cardiac 6: EACTS/STS 2024, antegrade perfusion through the axillary artery or the aorta itself IIa B; AATS 2021, axillary IIa B, imaging-guided direct aortic IIa B, femoral IIb B; ACC/AHA 2022, axillary over femoral 2a, direct aortic or innominate with imaging 2a. What the technique papers add:
+
+| Site | How | For | Against |
+|---|---|---|---|
+| Right axillary graft | Part 3 | Antegrade; cerebral perfusion from the same line | Slow in shock or obesity; malperfusion still seen in 8.5% of a routine axillary series (Abe and Usui) |
+| Femoral | Part 4 | Fastest; right choice in shock, tamponade or CPR | Retrograde: stroke, false-lumen flow |
+| Direct aortic, Seldinger | Needle into the true lumen under TOE or epiaortic view, wire, dilators, long one-piece cannula; confirm the tip in the true lumen before connecting (TSRA ch. 75; Choudhary) | No extra incision; quick; antegrade | False-lumen entry, rupture at the site; a second route is needed for cerebral perfusion. Signs of false-lumen flow: sudden rise in pump pressure, cerebral oximetry falling over 10%, radial pressures differing by over 20 mmHg (Xia) |
+| Open true-lumen ("Samurai") | Tapes round the aorta; venous cannula in; head down; drain into the reservoir until the pressure is about 30 mmHg; open or transect the aorta; cannula into the true lumen under vision; snare the tapes on it; flow (El Beyrouti; Choudhary) | Certain true-lumen entry even with a circumferential flap or a collapsed lumen | A normothermic low-flow period of 40 to 120 s; clot can fall into the true lumen |
+| Transapical | Part 4 | True-lumen antegrade flow | Not with aortic stenosis |
+| Carotid | Part 3 | Cerebral malperfusion | Uncontrolled data |
+
+- El Beyrouti 2020: 277 open true-lumen cannulations (24 Fr straight cannula) against 251 other sites. The true-lumen group was sicker (shock 26% v 13%, tamponade 20% v 12%) yet 30-day mortality was 11.6% v 12.0% and new neurological events 8.5% v 8.0%; no rupture or cannulation complication was reported. Single centre, retrospective.
+- About 90% of preoperative malperfusion resolves once bypass is running; new malperfusion can appear from dynamic obstruction, and adding or changing a site does not reliably fix it (Abe and Usui).
+- One protocol for new malperfusion: on femoral inflow, add a central aortic cannula; on central or neck inflow with lower-body malperfusion, add a femoral cannula ("double cannulation") (Choudhary; Xia).
+- After a femoral start, move the inflow to the graft once the distal anastomosis is done (Cardiac 6).
+- Venous: right atrium; femoral vein in the unstable or ruptured patient (TSRA ch. 75).
+
+### Redo sternotomy: peripheral first
+
+- Rule from this tab and Cardiac 11: CT in every case; when the aorta, a graft or the right ventricle lies against the sternum, expose or cannulate peripheral vessels before the saw and go on bypass first if the risk is high. The guideline text recommends peripheral cannulation in reoperations.
+- The study behind the guideline (Ata 2020; 258 reoperations, central in 2013 to 2016, peripheral in 2016 to 2018, not randomised): bypass through femoral artery, femoral vein and jugular vein was started before sternotomy. Entry injury 1.8% v 8.3% with central cannulation (p 0.038; injuries were to the right ventricle, right atrium, grafts and coronaries, aorta, innominate vein and IVC). Red cell use 2.6 v 2.9 units. Bypass time 5 minutes longer. Hospital death 2.7% v 4.3%, stroke 3.5% v 4.8%, one-year survival 94.7% v 90.3%, none significant. Patients with severe peripheral vascular disease or aortic disease were kept out of the peripheral group.
+- Which artery: axillary graft when the arch or arrest is planned or the descending aorta is diseased; femoral for speed (Cardiac 11).
+- Before starting bypass with the chest closed, think of aortic regurgitation: a ventricle that fibrillates cannot empty (Cardiac 11).
+
+### Minimal access
+
+- CT of the aorta and iliofemoral vessels first (Ramchandani; Cardiac 1). Femoral artery and vein if clean; axillary graft or central aortic cannulation through the incision if not ("Types of bypass (2)").
+- Upper hemisternotomy for the aortic valve: aorta and right atrial appendage are usually reachable; femoral vein if not (TSRA ch. 68).
+
+
+## Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines
+
+Added 15 December 2026 from: the sources of parts 1 to 6, plus Ma J, Wang H, Wang X, Hou X. Central (aortic) cannulation versus peripheral (axillary or femoral) cannulation in acute type A aortic dissections: a meta-analysis of comparative studies. Rev Cardiovasc Med 2024;25(5):156 (doi:10.31083/j.rcm2505156; PMC11267197), PMC full text read through a web extraction tool. Abe and Usui 2017 for the earlier meta-analyses (Ren 2015; Benedetto 2015), which were not read themselves. Nothing here is from a randomised trial of cannulation site: none exists (Abe and Usui; Choudhary).
+
+!fig f98_complications | Complications of each cannulation site with the figures the sources give and the main way to avoid each. Drawn for these notes from TSRA ch. 49, the 2024 bypass guideline, Spindel 2024, Osaka and Tanaka 2018 (Sabik), Mert 2023, Kumar 2020 and Murzi 2013 (already in this tab).
+
+### Complications in one table
+
+| Site | Complications | Numbers in the sources |
+|---|---|---|
+| Ascending aorta | Dissection; atheroembolism; malposition (wall, back wall, arch vessel); jet injury | Dissection about 0.1% (TSRA); 0.01 to 0.09% (Ramchandani); 0.06 to 0.23% of operations (Cardiac 6) |
+| Axillary | Arterial tear or dissection, plexus injury, arm ischaemia or over-perfusion, seroma, low flow from a small artery | Plexus 1.8%, artery 1.8%, dissection 0.8% (Sabik); abandoned in 10 patients against 184 completed (Fong); converted in 11% (Schachner) |
+| Innominate, carotid | Embolism, local dissection, reduced right-sided flow while clamped | Stroke 1.4% (Mert) |
+| Femoral artery | Retrograde dissection, embolic stroke, malperfusion, leg ischaemia, compartment syndrome, groin infection and lymph leak | Stroke 5% v 1% and dissection 1.7% v 0% against antegrade (Murzi); limb ischaemia 11.5% in one series |
+| Right atrium, cavae | Tear, arrhythmia, poor drainage, airlock, caval stenosis, sinus node, phrenic nerve | No rates in the sources read |
+| Femoral vein | Iliac or caval perforation, incomplete drainage, gas emboli with high vacuum | No rates |
+| Coronary sinus | Perforation or rupture | No rate |
+| Vents | Air entry, ventricular or coronary injury with an apical stab, bleeding | No rates |
+
+### Evidence between arterial sites
+
+!fig f98_evidence | Comparative figures between cannulation strategies confirmed in the sources read (Sabik as quoted by Osaka 2018; Ma 2024; Ata 2020; Murzi 2013). Chart drawn for these notes; all observational.
+
+| Comparison | Evidence | Result |
+|---|---|---|
+| Axillary v femoral, type A | Two meta-analyses of 2015 (9 and 8 studies), as reported by Abe and Usui | In-hospital death RR 0.41 (0.29 to 0.58) and permanent neurological deficit RR 0.59 (0.37 to 0.93), favouring axillary; malperfusion no different (OR 0.64, not significant) |
+| Central aortic v femoral, type A | Ma 2024: 10 retrospective studies, 3022 patients | Short-term death 11.8% v 21.5%, OR 0.66 (0.48 to 0.89); stroke 7.8% v 7.8%; temporary dysfunction OR 0.56 (0.37 to 0.84) |
+| Central aortic v axillary, type A | Ma 2024 | Death 11.3% v 10.7%, OR 1.17 (0.62 to 2.20); stroke 8.2% v 7.3%; neither significant. One matched study found worse long-term survival with central cannulation (Sabashnikov, quoted by Abe and Usui) |
+| Innominate v axillary | Harky, 5 studies, 1338 patients (quoted by Choudhary) | No difference in death, stroke or temporary dysfunction |
+| Axillary graft v direct | Sabik; Yilik; Schachner (part 3) | Fewer local complications with a graft |
+| Femoral v antegrade, minimal access mitral | "Types of bypass (2)" | More stroke with retrograde flow in the unscreened series; none in screened ones |
+| Peripheral v central, redo | Ata 2020 (part 6) | Fewer entry injuries; survival the same |
+| Antegrade v retrograde, 401 type A patients | Etz (quoted by Choudhary) | Early outcomes similar; 10-year survival 71% v 51% (p 0.025) |
+
+- The summary lines on axillary use in Europe and in the international dissection registry are in section 10 of the guideline notes in this tab.
+- Caution on all of it: surgeons choose femoral cannulation for the sickest patients, so the femoral groups start worse (EACTS/STS 2024 notes the possible selection bias).
+
+### Sizes and flows as the sources give them
+
+| Cannula | Size or flow | Source |
+|---|---|---|
+| Central aortic and two-stage or caval venous cannulae | No size given in any source read; chosen with the perfusionist from body surface area and target flow | Guideline; Sef |
+| Pump flow | 2 to 2.5 L/min/m2; pump-to-cannula pressure gradient under 100 mmHg | TSRA ch. 49; operative cards tab |
+| Axillary, direct | 20 to 22 Fr straight | Schachner; Yilik (21 Fr) |
+| Axillary side graft | 8 mm (8 to 10 mm) Dacron; 21 to 24 Fr cannula tied in | Fong; Yilik; TSRA ch. 75 |
+| Innominate | 8 mm graft to a 24 Fr line; 10 to 12 Fr direct cannula for cerebral perfusion alone; 8 to 10 mm graft with 20 to 24 Fr cannula | Mert; Choudhary; Xia |
+| Open true lumen | 24 Fr straight-tip | El Beyrouti |
+| Femoral artery | 16 to 20 Fr cut-down, 17 to 21 Fr percutaneous; 17 to 21 Fr in redo; 19 Fr bidirectional | Cardiac 1; Ata; Marasco |
+| Femoral vein | 18 to 28 Fr; largest French size = vessel diameter (mm) x 2/3 x pi | Ata; TSRA ch. 71 |
+| Left ventricular vent | 18 Fr | Yilik |
+| Distal leg perfusion line | 100 to 200 mL/min | TSRA ch. 120 |
+| Antegrade cerebral perfusion | 10 to 15 mL/kg/min; right radial 40 to 80 mmHg | Guideline 10.1.1 |
+| Retrograde cardioplegia | 200 to 400 mL/min at 30 to 50 mmHg | Guideline (this tab) |
+
+### Viva lines
+
+- "Talk me through aortic cannulation." "Heparin and a checked ACT. I choose a soft spot on the distal ascending aorta by palpation or epiaortic scan, place two partial-thickness purse-strings with snares, ask for a systolic under 100, clear the adventitia, stab, pass the cannula with the bevel to the arch, snare and tie, let it back-fill and connect without air. Then the perfusionist confirms a pulsatile line pressure and an easy test transfusion before I cannulate the atrium."
+- "The line pressure is high and there is no swing." "I do not go on. The tip is against or in the wall, the line is kinked, or I have dissected. I look at the aorta, check TOE, and reposition or re-site."
+- "Two-stage or bicaval?" "Two-stage when the right heart stays closed. Bicaval with snares when I open or retract the right atrium, need a dry field or plan retrograde cerebral perfusion."
+- "Why a side graft on the axillary artery?" "Fewer arterial injuries than direct cannulation, 1% against 8% in matched pairs, the arm stays perfused, and the right radial line reads cerebral perfusion pressure. I watch for arm over-perfusion and for malperfusion in a dissection."
+- "Where do you cannulate an acute type A?" "Antegrade if I can: right axillary graft in a stable patient, or a TOE-guided wire into the true lumen of the aorta. Femoral if the patient is in shock, on the undissected side, accepting retrograde flow, and I move the inflow to the graft afterwards. Whatever I choose, I check both radials, oximetry and TOE as bypass starts and change site if there is malperfusion."
+- "Porcelain aorta found at sternotomy for AVR and grafts?" "Stop and scan. I do not clamp or cannulate it. Options are axillary inflow with the ascending aorta replaced under a short circulatory arrest, off-pump no-touch grafting, or stopping and referring for transcatheter treatment; if time allows the choice goes back to the heart team."
+- "Redo with a graft on the back of the sternum?" "CT-planned. Expose the axillary or femoral artery and femoral vein, wires or cannulae in, and go on bypass before the saw if the risk is high, having thought about aortic regurgitation and ventricular distension."
+- "How do you place a retrograde cannula and know it is in?" "Purse-string on the right atrial wall, aim towards the IVC and then up and to the left into the sinus, feel it behind the heart, see dark blood, and read a pressure like the right ventricle. A flat venous pressure means it has fallen back; a high, ventricular-looking pressure means it is wedged."
