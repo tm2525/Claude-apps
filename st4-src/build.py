@@ -82,7 +82,7 @@ SECTIONS = [
         ('em1', 'Airway emergencies', 'card'), ('em2', 'Chest emergencies', 'card'), ('em3', 'Cardiothoracic emergencies', 'card')]),
     ('ref', 'Reference', [
         ('start', 'Start here', 'ref'), ('frcs', 'FRCS syllabus map', 'ref'), ('handbook', 'Society handbook', 'ref'), ('guidecheck', 'Guideline check', 'ref'), ('trials', 'Trials index', 'ref'),
-        ('viva', 'Viva points', 'ref'), ('figures', 'Figure gallery', 'ref'), ('flagged', 'Flagged sections', 'ref')]),
+        ('viva', 'Viva points', 'ref'), ('figures', 'Figure gallery', 'ref'), ('refs', 'References A to Z', 'ref'), ('flagged', 'Flagged sections', 'ref')]),
 ]
 CRITICAL = [('Aortic dissection', 'c6'), ('Stridor', 't12'), ('Tension pneumothorax', 't11'),
             ('Cardiac tamponade', 'c16'), ('Acute haemothorax', 't15'), ('Low cardiac output', 'c17'),
@@ -348,6 +348,10 @@ def main():
         for slug, title, kind in items:
             titles[slug] = title
             group[slug] = g
+    import refs as _refs
+    pages, _refhtml, _nrefs = _refs.build(pages, titles, skip=('start', 'frcs', 'handbook', 'guidecheck', 'trials', 'viva', 'figures', 'flagged', 'refs'))
+    pages['refs'] = _refhtml
+    print('references', _nrefs)
     missing = [s for s in titles if s not in pages and s not in ('trials', 'viva', 'figures', 'flagged')]
     assert not missing, missing
     # tidy every page: lazy images, section counts
