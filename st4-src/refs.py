@@ -39,11 +39,19 @@ def _split(line):
         m = re.search(r'\bagainst\b\s*(.*)', line)
         body = m.group(1) if m else ''
     out = []
-    for frag in SPLIT.split(body):
+    parts, buf = [], ''
+    for piece in SPLIT.split(body):
+        buf = piece if not buf else buf + '; ' + piece
+        if buf.count('(') <= buf.count(')'):
+            parts.append(buf)
+            buf = ''
+    if buf:
+        parts.append(buf)
+    for frag in parts:
         frag = frag.strip(' .;,')
         frag = re.sub(r'^\(\d+\)\s*', '', frag)
         frag = re.sub(r'^(?:and|also|plus|with)\s+', '', frag, flags=re.I)
-        if len(frag) < 12 or INTERNAL.match(frag) or NOTREF.match(frag) or not MARK.search(frag):
+        if len(frag) < 12 or 'in this tab' in frag or INTERNAL.match(frag) or NOTREF.match(frag) or not MARK.search(frag):
             continue
         if not re.search(r'[A-Z]', frag):
             continue
