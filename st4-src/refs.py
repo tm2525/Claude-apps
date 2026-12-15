@@ -51,7 +51,7 @@ def _split(line):
         frag = frag.strip(' .;,')
         frag = re.sub(r'^\(\d+\)\s*', '', frag)
         frag = re.sub(r'^(?:and|also|plus|with)\s+', '', frag, flags=re.I)
-        if len(frag) < 12 or 'in this tab' in frag or INTERNAL.match(frag) or NOTREF.match(frag) or not MARK.search(frag):
+        if len(frag) < 12 or (frag.lower().startswith('the ') and 'in this tab' in frag and not MARK.search(frag.split('in this tab')[0][:0] or 'x')) or INTERNAL.match(frag) or NOTREF.match(frag) or not MARK.search(frag):
             continue
         if not re.search(r'[A-Z]', frag):
             continue
