@@ -2268,3 +2268,24 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 
 - **AATS 2026 expert consensus on diagnosis and management of HIT in cardiac surgery patients** (Chatterjee S, Girardi NI, Crow J, et al. J Thorac Cardiovasc Surg, online 4 May 2026, doi:10.1016/j.jtcvs.2026.03.619; 32 recommendations in five domains). New. Affects "Patient blood management 2024: heparin, protamine, HIT". It is now the only cardiac-surgery-specific HIT document and should be read in full and set beside ASH 2018 and EACTS 2024. Reported by the news article only (not class-graded; do not quote as recommendations): HIT in about 1% of cardiac operations; a biphasic platelet fall (recovery by about day 4, second fall on days 5 to 7) should prompt a 4Ts score, stopping heparin and antibody testing; immunoassay false-positive rates of 60 to 80% after cardiac surgery, so testing and alternative anticoagulation should be more selective than "treat when you send the test". Source: [abstract, repository page](https://anesthesiology.weill.cornell.edu/publications/2026-american-association-for-thoracic-surgery-aats-expert-consensus-document-diagnosis); [news article](https://cardiovascularbusiness.com/topics/clinical/cardiac-surgery/aats-offers-guidance-heart-surgeons-treating-heparin-induced-thrombocytopenia). How read: abstract and one news article. The individual recommendations and classes were not readable.
 - **EACTS 2026 expert consensus on iatrogenic aortic dissection** (Eur J Cardiothorac Surg 2026, doi:10.1093/ejcts/ezag221; EACTS page dated 25 November 2026). New. Affects "Pump emergencies on bypass (5): ... iatrogenic dissection" (TSRA ch. 49): no line can be changed until the paper is read. Source: [EACTS page](https://www.eacts.org/clinical-practice-guideline/eacts-expert-consensus-document-on-iatrogenic-aortic-dissection/). How read: abstract on the EACTS page only. No statements, classes or numbers were visible; the full text could not be opened.
+
+## Gaps filled (16 December 2026): Mills and Ochsner 1980 and McCullough 1999, what the abstracts add
+
+Added 16 December 2026. The PubMed connector was not available, so the original abstracts were read on index pages through web search. Neither full text could be opened.
+
+**Mills and Ochsner 1980 (massive air embolism on bypass), abstract.**
+
+| Point | Detail |
+| --- | --- |
+| Series | 8 cases in 3,620 bypass operations (July 1971 to July 1979), plus 5 accidents from other institutions: 13 patients |
+| Outcomes | 4 died at once; 3 had cerebral injury that resolved within 2 months; the rest had no neurological sequelae. Embolism of debris or clot carried a worse outlook than air |
+| First actions | Stop the pump; deep Trendelenburg; a large stab wound in the ascending aorta so the cerebral vessels drain backwards; temporary retrograde perfusion through the superior vena cava "may be used" |
+| Then | Resume bypass with hypothermia; raise the blood pressure; steroids; ventilate with 100% oxygen; deep barbiturate anaesthesia |
+| Prevention added by the abstract | Carotid compression when the heartbeat resumes; stop the pump at once and inspect if there is an abnormal noise |
+
+- The abstract gives no flow, temperature or duration for the retrograde perfusion and no drug doses. The 1.2 L/min at 20°C for 1 to 2 minutes quoted in "Massive air embolism: retrograde cerebral perfusion" remains second-hand (Mora-Mangano chapter).
+- Barbiturate dose: a 1986 letter by Mills and Harmon cites Nussmeier's thiopental average of 39.5 mg/kg, enough for an isoelectric EEG on bypass, and still "strongly recommends" retrograde perfusion. The letter answers Brenner's 1985 "battle plan" paper, which was not read. No numeric blood pressure target was found in either.
+
+**McCullough 1999 (cerebral metabolic suppression), abstract.** 37 adults; Q10 2.3; cerebral metabolic rate 17% of baseline at 15°C; predicted safe arrest 29 minutes at 15°C, assuming 5 minutes is safe at 37°C. The abstract gives no other temperature pairs, so the per-temperature values in "Deep hypothermic circulatory arrest in diagrams 1" stay as quoted from Yan 2013.
+
+Source: Mills NL, Ochsner JL. Massive air embolism during cardiopulmonary bypass: causes, prevention, and management. J Thorac Cardiovasc Surg 1980;80:708-717 (abstract on an index page; the page did not show the authors); Mills NL, Harmon DE. Letter, J Extra Corpor Technol 1986;18(4) (full text of the letter, read through a text-extraction tool); McCullough JN, Zhang N, Reich DL, et al. Ann Thorac Surg 1999;67:1895-1899 (abstract on a library index page).

@@ -622,3 +622,25 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - Additions available for the same section: TEVAR first line for descending aneurysm (Rec 64, I); fenestrated or branched repair first line for thoracoabdominal aneurysm (Rec 65, IIa); uncomplicated type B: conservative (Rec 38, IIa), routine TEVAR not indicated outside trials (Rec 37, III), TEVAR may be considered with early expansion or diameter over 4.0 cm (Rec 39, IIb); complicated type B: immediate TEVAR covering the entry tear (Rec 40, I); prophylactic CSF drainage for open repair (Rec 25, I), rescue drainage may be preferable in extensive TEVAR (Rec 26, IIb); left subclavian revascularisation when covered (Rec 21, IIa).
     - "ESVS 2026 graft infection guideline as quoted by the Atlas": not checked. The part of the PDF read did not reach it, and it may be a separate ESVS document.
 - **EuroSCORE 3** (presented at EACTS, 8 October 2026; not published). New, not yet usable. Affects "EuroSCORE III in progress". As presented: 143,652 patients, 107 centres, 16 countries, 2022 to 2025; AUC 0.857 against 0.836 for EuroSCORE II; EuroSCORE II overestimated mortality by about 26%; adds BMI, continuous eGFR, weighting by procedure type and emergency thoracic aortic surgery. It was still under regulatory review with no calculator, so EuroSCORE II remains the tool to quote. Source: [news report](https://www.tctmd.com/news/upcoming-euroscore-update-highlights-current-models-drawbacks). How read: news report of the EACTS presentation (secondary).
+
+## Gaps filled (16 December 2026): LePage 2001, true and false lumen on CT in numbers
+
+Added 16 December 2026. This fills the gap noted in "How to pick out type A dissection on CT": the percentages from LePage et al. The journal site would not open in full, so the figures below are from excerpts of the paper's own Results text and Table 1 returned by a web search of the AJR full-text page; the whole table was not seen, and rows not listed here were not recovered.
+
+The study read 35 CT scans of acute dissection and 24 of chronic dissection, and scored each lumen of the descending aorta.
+
+| CT finding | Acute (35 scans) | Chronic (24 scans) | What it means |
+| --- | --- | --- | --- |
+| Beak sign | False lumen 35 of 35 (100%); true lumen 0 | False lumen 24 of 24 (100%); true lumen 0 | Seen only in the false lumen and on every scan: the best single sign |
+| Larger lumen | The larger lumen was the false lumen in 94% | 96% | With the beak sign, the most useful indicator |
+| Cobwebs | False lumen only, 9% of scans | False lumen only, 17% of scans | Specific but uncommon (p over 0.05) |
+| Intraluminal thrombus | False lumen 46%; true lumen 6% | False lumen 83%; true lumen 4% | Favours the false lumen, more so when chronic (p under 0.05) |
+| Outer wall calcification | Always the true lumen | Can be in the false lumen | Reliable only in acute dissection |
+| Eccentric flap calcification | On the true lumen side in all but one case (acute and chronic together) | | Favours the true lumen |
+| Flap curvature | Curved toward the false lumen in 91%; toward the true lumen in one case | More variable (flat, or curved either way); exact chronic percentages not recovered cleanly | Curvature helps only when acute |
+| One lumen wrapping round the other in the arch | The inner lumen was always the true lumen | | Uncommon; count not recovered |
+
+- Chronic dissections were more likely than acute ones to show eccentric flap calcification of the true lumen, outer wall calcification of the false lumen, and thrombus in the false lumen.
+- The authors' own ranking: beak sign and larger area first; calcification pattern, thrombus, cobwebs and the arch wrap-around are less common and less reliable.
+
+Source: LePage MA, Quint LE, Sonnad SS, Deeb GM, Williams DM. Aortic dissection: CT features that distinguish true lumen from false lumen. AJR Am J Roentgenol 2001;177:207-211, doi:10.2214/ajr.177.1.1770207 (read as search-engine excerpts of the journal's full-text page on 16 December 2026; the page itself and the full Table 1 could not be opened; abstract conclusion confirmed on a second index page).
