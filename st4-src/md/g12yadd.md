@@ -193,6 +193,9 @@ Added 18 December 2026. Tests resuscitation, the stages, shunt choice, hybrid an
 - Antegrade cerebral perfusion flow: chapter 40 mL/kg/min; g10 Norwood section 50 mL/kg/min. Both stated.
 - Prevalence: chapter gives 3 to 4% in its text and 5% in its pearls (internal inconsistency, as printed).
 
+**Current position (checked 18 December 2026).**
+- BT shunt against RV-PA conduit, long term (the notes carry the 6-year SVR results): SVR trial to 12 years (Goldberg CS, Trachtenberg F, Gaynor JW, et al., Circulation 2023;148(17):1330-1339, doi 10.1161/CIRCULATIONAHA.123.065192; PMC full text read through a summarising tool): transplant-free survival 59% with RV-PA against 54% with BT shunt (P = 0.11). Hazard by period: RV-PA better before stage 2 (HR 0.64, P = 0.008), worse between stage 2 and Fontan (HR 1.57, P = 0.048), no difference after Fontan (HR 0.72, P = 0.26). RV-PA had more catheter interventions (13.7 against 10.6 per 100 patient-years, P = 0.01) and more protein-losing enteropathy (5% against 2%); shunt type was barely related to RV ejection fraction, peak VO2 or complications. Book said: early survival favours RV-PA, no mortality difference over years, more reinterventions with RV-PA (consistent; now with 12-year numbers).
+
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 79, "Hypoplastic Left Heart Syndrome", by Garrett Coyan and Victor Morell, pp. 613 to 621 (Tobin's uploaded copy, read in full).
 
 !fig s8_hlhs_pathway | HLHS from presentation to Fontan: stabilise, risk, Norwood or hybrid, Glenn and Fontan, with timings and survival. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 79.

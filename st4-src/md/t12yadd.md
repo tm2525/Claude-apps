@@ -563,4 +563,8 @@ Added 18 December 2026. Tests work-up and resectability of a tracheal tumour, th
 - Anaesthesia: chapter TIVA or slow inhalational; "Tracheal resection and reconstruction", inhalational.
 - Laryngeal oedema: chapter keeps a small tube 48 hours; the notes re-intubate with a small uncuffed tube and retry extubation in theatre after a few days. Otherwise consistent with "Tracheal tumours" and "Tracheal resection and reconstruction".
 
+**Current position (checked 18 December 2026).**
+- Adjuvant radiotherapy after resection: no society guideline was found. A National Cancer Database study of 132 resected tracheal adenoid cystic carcinomas (1998 to 2014; 59.8% positive margins; 72% irradiated) found 5-year survival 82.2% with positive and 82.0% with negative margins, and no survival difference with radiotherapy after a positive margin (82.0% against 82.4%; adjusted HR 1.04, 95% CI 0.21 to 5.25); retrospective (Yang et al., Ann Thorac Surg 2020;109:1026-1032, https://scholars.duke.edu/publication/1415379; abstract only). Book said: 54 to 60 Gy for most resected tumours.
+- Adjuvant radiotherapy after R0 resection of squamous carcinoma (FRCS Atlas draft): not confirmed; one search found no guideline or comparative study, and the database study above covers adenoid cystic carcinoma only.
+
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 29, "Malignant lesions of the trachea", by Timothy J. Pirolli and William D. Ogden, pp. 245 to 251 (Tobin's uploaded copy, read in full). The chapter attributes the 4.5 cm limit to "MGH data" without a specific reference; Gaissert 2009 and the other suggested readings were not read.

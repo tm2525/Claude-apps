@@ -714,6 +714,9 @@ Added 18 December 2026. Tests an effusion from bedside to theatre: what the tap 
 - Malignant effusion first line: the chapter prefers pleurodesis where the lung apposes; BTS 2023 (D4) offers a choice of IPC or pleurodesis, and defines non-expandable lung as more than 25% not apposed.
 - Hepatic hydrothorax is not covered in the notes beyond cirrhosis as a cause of transudate (BTS 2023 effusion section); the chapter's advice is new here.
 
+**Current position (checked 18 December 2026).**
+- Hepatic hydrothorax: the BSG guideline on ascites in cirrhosis (Aithal et al., Gut 2021;70:9-29, doi:10.1136/gutjnl-2020-321790; https://pmc.ncbi.nlm.nih.gov/articles/PMC7788190; online full text, first 100,000 of 317,000 characters, read through a summarising fetch) makes two graded recommendations: TIPSS should be considered after multidisciplinary discussion (strong; low-quality evidence); in patients not having TIPSS or liver transplant assessment, alternative palliative interventions should be considered (strong; low quality). Thoracentesis and an indwelling pleural catheter appear only in its discussion text in the part read; no graded statement on chest drains was found there. Book said: serial taps, diuretics, consider TIPS, avoid chest tubes.
+
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 9, "Pleural effusions and empyema", by Nakul Vakil and Daniel Raymond, pp. 85 to 91 (Tobin's uploaded copy, read in full). Suggested reading: BTS pleural disease guideline 2010 quick reference guide (cited by the chapter; not read).
 
 ## Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)
@@ -752,6 +755,9 @@ Added 18 December 2026. Tests the resectability work-up, pleurectomy decorticati
 - First-line systemic therapy: the chapter uses platinum with pemetrexed or gemcitabine; the notes' "Mesothelioma first-line systemic trials" section adds nivolumab plus ipilimumab (CheckMate 743, NICE TA818).
 - Staging: the chapter predates TNM 9; use "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging" for current T categories.
 - IHC: consistent with "Pleura: additions from the FRCS Atlas HTML builds". The litre-based ppo FEV1 limits and EPP steps are new here but now of historical value in the UK.
+
+**Current position (checked 18 December 2026).**
+- Surgery, the US view: the STS 2026 expert consensus on multimodal treatment of pleural mesothelioma (Velotta et al., Ann Thorac Surg, 15 May 2026; https://www.sts.org/node/8721; read from the STS news release only by the 15 December 2026 guideline currency check; no grades seen) still supports surgery within multimodal therapy for selected patients (epithelioid, localised disease, good performance status, high-volume centre), prefers pleurectomy/decortication or extended P/D to EPP, accepts neoadjuvant or adjuvant chemotherapy, and questions MARS 2 on design and surgical expertise. BTS 2018 remains the current BTS edition and ESMO 2021 has no newer edition, so UK guidance (with MARS 2) and US consensus now diverge openly: give both in the viva. Book said: EPD or EPP for fit, node-negative patients as the best chance of cure.
 
 !fig s2_epp_volumes | Original chart for these notes of the air volumes the chapter aspirates to centre the mediastinum after EPP, from TSRA Clinical Scenarios ch. 12.
 

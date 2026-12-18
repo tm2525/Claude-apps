@@ -211,7 +211,7 @@ Added 18 December 2026. Tests indications in primary MR, the repair repertoire m
 6. Post-bypass checklist: ECG; residual MR (trivial, sometimes mild); mean gradient under 5 mmHg; no SAM; no lateral or inferior wall motion defect; no new eccentric AR; de-air. Re-repair or replace for 2 to 3+; be aggressive in the young; accept mild MR in the frail.
 
 **Curveballs.**
-- If asymptomatic at 60 and very active: operate for LVEF under 60%, PA pressure over 50 mmHg, new AF, LVESD 40 mm or more, or with over 95% likelihood of durable repair.
+- If asymptomatic at 60 and very active: operate for LVEF under 60%, PA pressure over 50 mmHg, new AF, LVESD 40 mm or more, or with over 95% likelihood of durable repair (book, 2020; current: see below).
 - If acute breathlessness, haemoptysis and effusions four days after hard exercise: acute chordal rupture; urgent repair. Distinguish it from ischaemic papillary rupture.
 - If "pneumonia" of the right lung with a flail posterior leaflet: unilateral right-sided oedema from MR (systolic flow reversal into the right veins); urgent surgery.
 - If the previous AVR wound needed a flap: right anterolateral thoracotomy (4th space), femoral cannulation; fibrillatory arrest or endoballoon (both need a competent aortic valve).

@@ -187,8 +187,8 @@ Added 18 December 2026. Tests TAVI work-up and valve choice, the steps, what a s
 5. Steps: confirm size and access; access; RV pacing wire; delivery sheath; pigtail in the non-coronary cusp (self-expanding) or right coronary cusp (balloon); coplanar view, cross, measure; position; self-expanding valve checked at two-thirds deployment (still recapturable); deploy under rapid pacing; haemodynamics, TOE, aortogram; remove and close.
 
 **Curveballs.**
-- If the valve is bicuspid: elliptical annulus, more leak, pacing and stroke; no randomised data; surgery with or without root replacement remains the standard.
-- If AS is mixed with 3+ AR: pure AR is a contraindication (no calcium to anchor the frame); mixed disease is acceptable if the leaflets are calcified.
+- If the valve is bicuspid: elliptical annulus, more leak, pacing and stroke; no randomised data; surgery with or without root replacement remains the standard (book, 2020; current: see below).
+- If AS is mixed with 3+ AR: pure AR is a contraindication (no calcium to anchor the frame) (book, 2020; current: see below); mixed disease is acceptable if the leaflets are calcified.
 - If vascular injury: angiography (pigtail moved above the bifurcation, or a catheter from the other groin); balloon, stent or open repair.
 - If coronary obstruction (hypotension, arrhythmia, ST elevation, arrest): predicted by CT (coronary height under 10 mm, small STJ, sinus under 30 mm, valve-in-valve); prevent by not oversizing, a recapturable valve or a protective coronary wire. Angiography; stent if a wire is in place; mechanical support first if unstable; otherwise sternotomy to remove calcium or bypass.
 - If significant paravalvular leak: post-dilate, then valve-in-valve, then surgery.
@@ -199,7 +199,7 @@ Added 18 December 2026. Tests TAVI work-up and valve choice, the steps, what a s
 - If a failing surgical bioprosthesis in a poor surgical candidate: valve-in-valve (VIVID: up to 90% one-year survival). Size by the true internal diameter, not the label; watch coronary obstruction, under-expansion and malposition.
 - If a 92-year-old is in cardiogenic shock with critical AS: balloon valvotomy as a bridge (restenosis in 6 to 12 months, 10 to 20% major complications).
 - If a 40-year-old has rheumatic mitral stenosis: balloon valvotomy over surgery when valve area is 1.5 cm² or less, morphology suits, no atrial thrombus and no more than mild MR; Wilkins score 8 or less predicts success.
-- If an 82-year-old has severe MR and prohibitive risk: MitraClip (transseptal edge-to-edge) for primary MR (IIb, from EVEREST II); in secondary MR COAPT was positive and MITRA-FR neutral. TMVR risks LVOT obstruction (small aorto-mitral angle, long anterior leaflet, thick septum).
+- If an 82-year-old has severe MR and prohibitive risk: MitraClip (transseptal edge-to-edge) for primary MR (IIb, from EVEREST II) (book, 2020; current: see below); in secondary MR COAPT was positive and MITRA-FR neutral. TMVR risks LVOT obstruction (small aorto-mitral angle, long anterior leaflet, thick septum).
 - If a 55-year-old has a cortical stroke with a large PFO and no other cause: TOE (rims, septal aneurysm, other defects); device approved for ages 18 to 60 (2016); left disc then right, device about twice the balloon-sized diameter; AF the commonest complication; dual antiplatelet therapy.
 
 **Pearls and pitfalls.**
@@ -215,5 +215,9 @@ Added 18 December 2026. Tests TAVI work-up and valve choice, the steps, what a s
 - Wilkins: chapter grades items 0 to 4; the Mitral tab 1 to 4 (total 4 to 16).
 - Pacing: consistent with ESC 2021 (Cardiac 18), which advises no prophylactic pacemaker for RBBB before TAVI; the chapter's temporary-permanent wire is not a permanent device.
 - PFO closure for stroke is not yet in the notes.
+
+**Current position (checked 18 December 2026).**
+- TAVI for aortic stenosis in UK practice: NICE NG208 (2021) remains the NICE guideline: where surgery is an option it should be offered to people with severe AS at low or intermediate surgical risk; TAVI is recommended, if suitable, when surgery is unsuitable; no age threshold; trial evidence was not extrapolated to TAVI for bicuspid AS. NICE states it will update its TAVI recommendations (no date; page last reviewed 24 October 2025), and NHS England holds a separate position on low and intermediate risk (NICE NG208 overview and "Rationale and impact" pages, read through a summarising tool; recommendation wording 1.5.3 to 1.5.5 not shown). NICE HTG446 (2017, migrated January 2026, unchanged) requires MDT selection, specialist centres with cardiac and vascular surgical support, and UK TAVI registry entry (NICE PDF, read through a summarising tool). This 88-year-old at high surgical risk qualifies under NICE and ESC/EACTS 2025 alike.
+- TAVI for native AR, UK: NICE HTG752 (published June 2025, migrated January 2026, unchanged): when SAVR is unsuitable or high risk, only with special arrangements for governance, consent and audit or research; when SAVR is suitable and not high risk, only in formal research (NICE guidance PDF, https://www.nice.org.uk/guidance/htg752/resources/transcatheter-aortic-valve-implantation-tavi-for-native-aortic-valve-regurgitation-pdf-1809600820425925, read through a summarising tool). Book said: US surgical-risk bands from the 2017 AHA/ACC update; pure AR a contraindication.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 69, "Catheter-based approaches to structural heart disease", by Jatin Anand and Adam Williams, pp. 549 to 559 (Tobin's uploaded copy, read in full). Guideline classes are the chapter's quotations of the 2017 AHA/ACC update (cited by the chapter; not read).

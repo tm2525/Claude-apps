@@ -265,9 +265,9 @@ Added 18 December 2026. Tests the Pancoast work-up and trimodality pathway, then
 - If ribs 4 and 5 are invaded (not sulcus), nodes negative: resect first, then adjuvant chemotherapy; radiotherapy for N2 or R1/R2.
 
 - If N2 with chest wall invasion: no gain from surgery; chemoradiotherapy then durvalumab (PACIFIC; cited by the chapter; not read).
-- If a 1.7 cm lower lobe tumour has 4L positive: T1bN2, IIIA (TNM 8). INT 0139 and van Meerbeeck 2007 found no overall gain from surgery after induction (cited by the chapter; not read), but lobectomy patients did better. Restage, because persistent N2 does badly. Fit, single-station, non-bulky N2: induction then resection; otherwise chemoradiotherapy and durvalumab.
-- If 4R is positive with a left tumour: N3, IIIB, no surgery. If N2 appears only on final pathology: adjuvant chemotherapy and radiotherapy.
-- If 4L frozen section is positive mid-operation: finish the lobectomy if R0 is possible, full node dissection, adjuvant chemoradiotherapy.
+- If a 1.7 cm lower lobe tumour has 4L positive: T1bN2, IIIA (TNM 8) (book, 2020; current: see below). INT 0139 and van Meerbeeck 2007 found no overall gain from surgery after induction (cited by the chapter; not read), but lobectomy patients did better. Restage, because persistent N2 does badly. Fit, single-station, non-bulky N2: induction then resection; otherwise chemoradiotherapy and durvalumab.
+- If 4R is positive with a left tumour: N3, IIIB, no surgery. If N2 appears only on final pathology: adjuvant chemotherapy and radiotherapy (book, 2020; current: see below).
+- If 4L frozen section is positive mid-operation: finish the lobectomy if R0 is possible, full node dissection, adjuvant chemoradiotherapy (book, 2020; current: see below).
 - If the pericardium is invaded at lobectomy: resect it en bloc (T3) if heart and great vessels are free; diaphragm, carina, great vessels, oesophagus, spine or over 7 cm make it T4.
 - If a 1 cm nodule is felt in another lobe: wedge or segment it; if cancer it is T4, and an unplanned pneumonectomy is wrong.
 - If T4N0-1: resection is possible for vertebral (after induction), carinal (if N0), limited mediastinal invasion, or size alone.
