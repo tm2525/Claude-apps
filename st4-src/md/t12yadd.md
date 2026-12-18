@@ -471,3 +471,96 @@ Source: Flieder DB, Koss MN, Nicholson A, Travis WD et al. Solitary pulmonary pa
 | Mimic | Fibroepithelial polyp, which has a ciliated lining (TSRA ch. 18) |
 
 How it differs from RRP: single lesion, older adult, often a smoker, central bronchus, no laryngeal disease, and higher-risk HPV types when HPV is present.
+
+## Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)
+
+Added 18 December 2026. Tests three tracheostomy complications in one case: an acquired TOF in a ventilated patient, a tracheo-innominate fistula, and a stomal or cuff stenosis, including the airway emergency and the T-tube.
+
+**The case.** A 77-year-old diabetic woman in the MICU with pneumonia, a month after you placed her tracheostomy, now has bile in the tracheal secretions and is losing tidal volume; the film shows a moderate gastric bubble.
+
+**What the examiner wants, in order.**
+1. Differential: reflux and aspiration, or a tracheo-oesophageal fistula. Risks: diabetes, steroids, immunosuppression, infection, hypotension, long intubation, trauma, ingestions, previous airway or oesophageal surgery, granulomatous infection. Cuff pressure around 30 cmH2O (22 mmHg) impairs mucosal flow; an NG tube behind the cuff adds to it. Ventilated: bile or feed in the tube, gastric distension, lost volumes; otherwise cough, fever, breathlessness, recurrent pneumonia.
+2. Tests: films; contrast swallow with iso-osmolar, not hyperosmolar water-soluble, contrast if the airway may be involved; CT; bronchoscopy makes the diagnosis, from above the tracheostomy with the tube withdrawn to see the cuff site; oesophagoscopy may show the cuff bulging through.
+3. First, stop the soiling. It rarely heals alone. Head up over 30°; cuff below the fistula but above the carina at minimal pressure (adjustable-flange or extra-long distal tracheostomy, or an oral tube if needed); wean from the ventilator because positive pressure holds the tract open; remove the NG tube; gastrostomy to vent and feed; build nutrition. If she cannot wait, a covered tracheal or oesophageal stent can bridge, but a stent in each lumen tends to enlarge the fistula.
+4. Plan ventilation before repair: a small fistula can be repaired with the tube passed beyond it; resection needs low tidal volumes from above, jet ventilation from below, distal isolation, or bypass. Exclusion is the last resort.
+5. Repair without resection: low collar incision extended left, subplatysmal flaps; divide the left inferior thyroid artery; dissect in the groove on the oesophageal wall (keeps the trachea's lateral supply and the recurrent nerves). Excise the fistula (send for histology), debride, close the membranous trachea with interrupted 3-0 or 4-0 absorbable sutures knotted outside, close the oesophagus in two layers, and swing a sternocleidomastoid flap between the repairs.
+6. With tracheal resection: collar incision; dissect the trachea only at the fistula level; open the trachea below the fistula and ventilate across the field; divide above it; repair the oesophagus in two layers with a muscle flap; end-to-end tracheal anastomosis with interrupted 4-0 absorbable; new tube beyond the repair; extubate early.
+
+**Curveballs.**
+- If the fistula is too big to close: take it with a cuff of oesophageal wall and use that to rebuild the membranous trachea; biologic patch, pericardium or aortic homograft are reported alternatives.
+- If it is a left broncho-oesophageal fistula: right thoracotomy or sternotomy reaches the distal trachea, carina and both main bronchi; gain length by dividing the pulmonary ligament and a U-shaped pericardial release round the hilum, or do a sleeve resection; flap the repair.
+- If a TOF at the anastomosis a year after oesophagectomy is recurrent cancer: palliation; survival under 10% at 12 months. Covered airway and/or oesophageal stents; exclusion with cervical oesophagostomy, gastrostomy and jejunostomy only if nothing else works; chemoradiotherapy may help.
+- If a patient 4 weeks after tracheostomy bleeds massively from it: tracheo-innominate fistula until proved otherwise. Peak 2 to 4 weeks, 75% in the first month, often after a sentinel bleed; near-universal mortality. Risks: high cuff pressure, a stoma below the 4th ring, a high innominate artery, sepsis, steroids, radiotherapy. Over-inflate the cuff (reported to work in 85%); then withdraw the tube slowly while pressing forward; then intubate orally, remove the tracheostomy and press the artery against the sternum through the stoma on the way to theatre. Full or upper partial sternotomy, proximal and distal control, ligate the artery (preferred in a contaminated emergency). CT angiogram only if bleeding has stopped, with caution.
+- If stridor weeks after decannulation, with an A-shaped anterior stenosis at the old stoma: stomal stenosis (oversized stoma, leverage, infection, contracting granulation). Symptoms at rest usually mean under 30% of normal diameter. Laryngoscopy, dynamic CT, flow-volume loop, then bronchoscopy in theatre: IV anaesthesia without relaxant, rigid scope; under 5 mm dilate with graded rigid dilators, over 5 mm the scope dilates. Laser, balloon, stent and bougie only bridge (full-thickness injury; FiO2 30% or less with energy). Resection is definitive.
+- If unfit for resection or the stricture is long: redo tracheostomy below it, later a silicone T-tube (see figure).
+- If a patient with known stenosis cannot be intubated: keep him breathing, no relaxants, to theatre; rigid bronchoscopy to dilate, jet, tube exchanger, small tube; plan later.
+- If a ventilated, frail patient has a circumferential cuff stenosis 3.5 cm above the carina: resection is definitive but he is unfit. A longer tracheostomy across it, balloon dilatation (stepwise, checking for injury; topical mitomycin C may slow restenosis), or a stent (granulation at both ends can make two strictures; then laser, dilate, or swap to a T-tube). Do not balloon a stenosis limited to the cartilaginous wall (membranous tear risk, as the chapter states).
+- If the anastomosis is tight during a mid-tracheal resection: neck flexion (chin-to-chest stitch), anterior and posterior mobilisation, suprahyoid laryngeal release (1 to 1.5 cm, with dysphagia).
+- If massive haemoptysis kills a patient 6 weeks after tracheal resection: the mobilised innominate artery eroded into the anastomosis; an interposed muscle flap at the first operation reduces the risk.
+
+!fig s3_t_tube | A silicone tracheal T-tube across a stricture: the limbs, the measurements, and why it cannot be used for ventilation. Original drawing for these notes, after TSRA Clinical Scenarios ch. 28.
+
+**Pearls and pitfalls.**
+- Optimise lungs and nutrition before TOF repair; extubate early; check the cords.
+- Any significant bleed through a tracheostomy needs investigation; ligation may be the quickest way to save life.
+- Acute stricture: rigid bronchoscopy and jet ventilation ready; get beyond the stricture first, plan later.
+- Short focal stricture: resect. Long, multiple or unfit: dilatation, debridement, tracheostomy or T-tube.
+
+**Where the notes differ.**
+- Tracheo-innominate fistula operation: chapter, ligation of the innominate artery; "Post-intubation injuries" (TSRA ch. 40) says resect and reconstruct, anatomic or extra-anatomic, with healthy tissue over the suture lines; the FRCS Atlas additions note the drafts' division and oversewing.
+- Timing of TIF: chapter peak 2 to 4 weeks, 75% in the first month; FRCS Atlas additions 1 to 3 weeks (draft, not checked).
+- Cuff pressure: the chapter gives 30 cmH2O (22 mmHg); the FRCS Atlas additions record the drafts disagreeing on the unit. This is a printed figure from the chapter, not a guideline.
+- Anaesthesia for stenosis: chapter, intravenous without relaxant; "Tracheal resection and reconstruction" (TSRA ch. 41), inhalational without relaxant. Ch. 29 (next case) allows either.
+- Suture: chapter 4-0 absorbable (Vicryl or PDS), interrupted or running; notes single-layer PDS. Suprahyoid gain: chapter 1 to 1.5 cm; ch. 29 1 to 2 cm; Atlas draft 1.5 to 2 cm.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 28, "Tracheal strictures and fistulae", by Michael P. Robich and Daniel Raymond, pp. 236 to 244 (Tobin's uploaded copy, read in full). The 85% cuff-tamponade success figure is the chapter's, source not named. Cooper and Grillo 1969, Wright 1996 and Wain 2009 are cited by the chapter; not read.
+
+## Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)
+
+Added 18 December 2026. Tests work-up and resectability of a tracheal tumour, the conduct of a tracheal resection with cross-field ventilation, release manoeuvres, and the emergency and postoperative airway.
+
+**The case.** A 61-year-old man, 80 pack-years, hypertensive, with months of worsening cough and wheeze unresponsive to bronchodilators. CT: a 2 cm mid-tracheal mass; PET: no metastases.
+
+**What the examiner wants, in order.**
+1. Differential: primary malignant or benign tracheal tumour, secondary tumour, stricture, extrinsic compression by a mediastinal mass, foreign body, late-onset asthma.
+2. History: hoarseness, cough, wheeze, stridor, breathlessness, haemoptysis, dysphagia; function, smoking.
+3. Tests: films; CT of neck and chest (invasion, metastases, and above all tumour length); rigid or flexible bronchoscopy with biopsy, measuring length and distance from cords and carina; EBUS (intrinsic against extrinsic, depth); PFTs (flattened loops); PET, brain MRI and abdominal CT for another primary or metastases; OGD and EUS if the oesophagus may be involved; cardiac work-up as needed.
+4. Pathology and prognosis: most primaries are squamous carcinoma or adenoid cystic carcinoma (ACC). Squamous tends to bleed; ACC tends to obstruct. ACC and mucoepidermoid do best. Resected patients do better in both main types; nodes worsen survival but do not bar resection. No formal staging system.
+5. Who to resect: any resectable, non-metastatic tumour in a fit patient. Resectable usually means under 4.5 cm long (MGH experience as the chapter quotes it), little mediastinal invasion and a clear margin achievable (ACC may be left with a positive margin and irradiated). No neoadjuvant treatment. Subglottic or laryngeal involvement means laryngotracheal resection in a high-volume unit or with ENT. Secondary tumours rarely qualify (selected thyroid or T4 lung cancers, only for a curative en bloc resection after full staging).
+6. The operation:
+   - Good venous access, radial line. TIVA or slow inhalational induction, no relaxant until the airway is secured; rigid scope and jet ready; bypass on standby for intrathoracic tumours.
+   - Bronchoscopy first; a 25 G needle through the wall can mark the tumour's limits.
+   - Collar incision for upper and mid tumours (right thoracotomy or sternotomy for lower); pretracheal plane from cricoid to sternal notch; divide the thyroid isthmus; part-split the manubrium if needed.
+   - Dissect round the trachea only at the tumour, close to its wall (lateral blood supply; recurrent nerves in the grooves); sling it; take nodes.
+   - Sterile circuit to the field. Lateral traction sutures 1 cm below the planned cut; divide just below the tumour through healthy cartilage; suction constantly; withdraw the oral tube and intubate the distal trachea across the field (jet ventilation is an option).
+   - At most 1 cm of further circumferential dissection; proximal traction sutures; divide above the tumour; frozen sections (ACC margins may be accepted). Maximum about 4.5 cm, roughly 8 rings.
+   - Flex the neck and draw the ends together. Interrupted 4-0 absorbable sutures (some use polypropylene), knots outside, starting posteriorly in the midline, about 4 mm apart and 4 mm from the edge, all placed before any is tied; advance the oral tube past the anastomosis; tie anterior then posterior.
+   - Tension: Montgomery suprahyoid release first (1 to 2 cm), then suprathyroid laryngeal, hilar or pericardial, and pulmonary ligament releases.
+   - Chin-to-chest guardian stitch; bronchoscopy at the end; extubate in theatre; ICU; bronchoscopy at a week. Adjuvant radiotherapy 54 to 60 Gy at about 2 months for most.
+
+**Curveballs.**
+- If asked about blood supply: segmental lateral vessels from the inferior and superior thyroid arteries (cervical trachea), internal thoracic and bronchial arteries (lower trachea).
+- If she arrives in extremis before histology: theatre, IV sedation not general anaesthesia, rigid bronchoscopy (sizes from 3.5 to 14 mm should be at hand). Slide the bevel past a non-circumferential tumour, ventilate (jet), then core out; tamponade bleeding with the scope or use cautery, laser or argon plasma (low FiO2, so rarely tolerated acutely). Tube exchanger, then an endotracheal tube. Circumferential tumour: core out until the scope passes. Extrinsic compression: the rigid scope stents it, and a stent can be placed acutely, but not for intraluminal tumour; no emergency tracheostomy or radiotherapy.
+- If asked which type does better after resection and with radiotherapy: ACC for both.
+- If 79, renal failure, EF 30% and PET-avid right upper lobe masses: not a surgical candidate and not curable; confirm histology; squamous: radiotherapy at least 60 Gy in 1.8 to 2 Gy fractions, debulk if needed; no trial defines chemotherapy.
+- If squamous tumour 2 cm above the carina: sternotomy, open the anterior and posterior pericardium, reach the bifurcation between SVC and aorta (neck access for releases); or right thoracotomy if lung must come too. Carinal resection has higher morbidity and mortality.
+- If 6 cm long: the trachea is about 11 cm; length is the commonest reason resection fails; over 4.5 cm risks tension. Absolute contraindications: over half the trachea, multiple positive nodes, invasion of unresectable organs, mediastinal irradiation over 60 Gy, distant metastases (squamous). Prove nodal or distant disease by tissue.
+- If asked about stents: palliation for recurrent unresectable tumour or extrinsic compression, always with debulking; T-tubes or metal stents.
+- If laryngeal oedema prevents extubation: small tube for 48 hours, steroids, fluid restriction, head up; extubate in theatre at 48 hours; if that fails, tracheostomy two rings below the anastomosis; consider a strap muscle flap.
+- If day 6 brings fever, surgical emphysema and stridor: dehiscence until proved otherwise; flexible bronchoscopy with a tube railroaded over it; then in theatre a tracheostomy below the anastomosis, debridement, drainage, strap or sternocleidomastoid flap; revise later. A covered stent can bridge an unstable patient once a tracheostomy and drainage are in. If the anastomosis is intact, look for an oesophageal injury.
+
+**Pearls and pitfalls.**
+- Rare, usually locally advanced; selection makes the result.
+- Tissue and full extent before deciding.
+- Induce gently, intubate at once, talk to the anaesthetist.
+- Releases relieve tension; tension beats margin: accept a positive margin rather than a tight anastomosis.
+- Never take both recurrent nerves.
+- Unresectable: radiotherapy or debulking and stenting. Most resected tumours get radiotherapy, especially with a positive margin; ACC responds well.
+
+**Where the notes differ.**
+- Resectable length: chapter under 4.5 cm (about 8 rings), absolute limit over half the trachea; "Viva points" in this tab says half the trachea.
+- Adjuvant radiotherapy: chapter 54 to 60 Gy for most resected tumours; "Tracheal tumours" gives radiotherapy for a positive margin; FRCS Atlas additions, adjuvant radiotherapy after R0 squamous resection (draft, not checked).
+- Anaesthesia: chapter TIVA or slow inhalational; "Tracheal resection and reconstruction", inhalational.
+- Laryngeal oedema: chapter keeps a small tube 48 hours; the notes re-intubate with a small uncuffed tube and retry extubation in theatre after a few days. Otherwise consistent with "Tracheal tumours" and "Tracheal resection and reconstruction".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 29, "Malignant lesions of the trachea", by Timothy J. Pirolli and William D. Ogden, pp. 245 to 251 (Tobin's uploaded copy, read in full). The chapter attributes the 4.5 cm limit to "MGH data" without a specific reference; Gaissert 2009 and the other suggested readings were not read.

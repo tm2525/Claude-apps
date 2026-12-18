@@ -644,3 +644,282 @@ The study read 35 CT scans of acute dissection and 24 of chronic dissection, and
 - The authors' own ranking: beak sign and larger area first; calcification pattern, thrombus, cobwebs and the arch wrap-around are less common and less reliable.
 
 Source: LePage MA, Quint LE, Sonnad SS, Deeb GM, Williams DM. Aortic dissection: CT features that distinguish true lumen from false lumen. AJR Am J Roentgenol 2001;177:207-211, doi:10.2214/ajr.177.1.1770207 (read as search-engine excerpts of the journal's full-text page on 16 December 2026; the page itself and the full Table 1 could not be opened; abstract conclusion confirmed on a second index page).
+
+## Viva case: acute type A aortic dissection (TSRA Clinical Scenarios ch. 53)
+
+Added 18 December 2026. Tests diagnosis, anti-impulse control, cannulation choices and the standard open-distal hemiarch repair, then the root, malperfusion and neurological variants.
+
+**The case.** A 63-year-old man has sudden severe tearing chest and back pain under 24 hours old. CT angiography shows a type A dissection with neither root nor arch involved.
+
+**What the examiner wants, in order.**
+1. Differential: acute aortic syndromes (dissection, intramural haematoma, penetrating ulcer), acute coronary syndrome, aneurysm, acute AR, PE, pericarditis, musculoskeletal pain. Up to 30% are first labelled as something else; two-thirds of dissections involve the ascending aorta.
+2. History and examination: pain character and timing; malperfusion (stroke, paraplegia, abdominal pain, oliguria, claudication); family history; pulse deficit, AR murmur, tamponade. Document neurology, abdomen and pulses before theatre.
+3. Natural history: about 40% die at once, then 1 to 2% per hour for 48 hours, up to 90% at 30 days untreated; repair gives 70 to 80% survival. Early deaths: rupture, acute AR, coronary occlusion (RCA more often), stroke.
+4. Tests: no blood test excludes it (D-dimer under 500 ng/mL is unreliable in short or subacute dissections). ECG ischaemia, often inferior, leads to misdiagnosis. Over 20% have a normal chest film. ECG-gated CT angiography from neck to groins is the test of choice; TOE for unstable patients, in theatre. If suspicion stays high after a negative scan, do a second modality.
+5. Decision: operate now; only a short delay for CT in a stable patient is acceptable. Meanwhile short-acting beta-blocker to heart rate 60 or less, then vasodilator to systolic 90 to 120 mmHg, plus analgesia. Focal neurology needs a head CT. Relative contraindications: coma or dense deficit, age over 80, major comorbidity.
+6. Operation (supracoronary ascending plus hemiarch is the commonest): radial and femoral lines, PA catheter, TOE, bladder and oesophageal temperatures, EEG and cerebral oximetry; prep neck to legs. Inflow must be in the true lumen: right axillary via an 8 to 10 mm side graft (not if the axillary is dissected); direct ascending cannulation by Seldinger under TOE (debated); femoral if the CT shows a true-lumen-perfused femoral, quick in the unstable patient but risks pressurising the false lumen. High line pressure means false-lumen cannulation: stop and move. Bicaval or two-stage venous drainage depending on whether retrograde cerebral perfusion is planned; retrograde cardioplegia cannula and LV vent.
+7. Cool (ice to the head); dissect proximally; clamp the mid-ascending aorta when the heart fibrillates, open, retrograde with or without ostial cardioplegia, inspect root and valve. Cool below 20°C to electrocerebral silence (or 45 minutes empirically), head down, arrest, with antegrade or retrograde cerebral perfusion; 30 to 45 minutes of deep hypothermic arrest is regarded as safe. Open distal anastomosis: confirms true-lumen flow, shows arch tears and removes the clamp site. Resect the tear and the whole ascending aorta at minimum; felt both sides with pledgeted sutures to obliterate the false lumen. Restart bypass through the graft sidearm, de-air, clamp the graft. Check root and coronaries; if the STJ is dissected, sandwich the layers between felt strips; sew the proximal anastomosis. Correct coagulopathy hard.
+
+**Curveballs.**
+- If the arch vessels are involved, then a hemiarch tongue along the lesser curve usually removes the tear and restores branch flow; oversew arch tears. Go further for arch rupture or an arch over 5.5 cm: total arch with a frozen elephant trunk, branches by trifurcated graft or Carrel patch.
+- If the root is dilated with severe AR and a connective tissue disorder is suspected (always consider one under 40: Marfan, Loeys-Dietz, Turner, non-syndromic), then replace the whole root: mechanical or hand-made biological Bentall, or a David in experienced hands; avoid Yacoub remodelling. Late reoperation comes from leaving root or ascending aorta, or from aneurysm at a coronary button.
+- If AR is from commissural detachment with normal cusps and no connective tissue disorder, then resuspend the commissures with pledgeted sutures and close the proximal false lumen, keeping the sinuses.
+- If CT shows ascending IMH, then treat as dissection; the chapter allows observation only with a diameter under 5 cm, IMH under 1 cm thick and no effusion, re-imaged within 48 hours (about 10% resolve).
+- If both coronary ostia are dissected, then rely on retrograde cardioplegia; repair the layers around a mobilised button if only the ostium is involved; bypass or vein interposition if the coronary itself is torn.
+- If femoral pressure falls on starting bypass, then check the radial: normal means the femoral trace is misleading or a regional event through a re-entry; damped means the arterial cannula is in the false lumen, so stop and recannulate elsewhere.
+- If the SMA is occluded with abdominal pain, then restoring true-lumen flow usually fixes it; laparotomy at the same sitting if bowel viability is doubtful; percutaneous fenestration or stenting as needed; iliofemoral malperfusion needs extra-anatomic bypass and early fasciotomy.
+- If there is a hemiparesis or paraplegia, then operate unless comatose or densely deficient.
+- If a chronic type A with a 5.6 cm ascending aneurysm is found by chance, then operate for symptoms, size, eccentric or fast growth (over 1 cm a year) or AR; leave the distal false lumen open (branches may depend on it); mortality 4 to 17%.
+
+**Pearls and pitfalls.**
+- Know two alternative cannulation routes and how to recognise false-lumen perfusion.
+- Open distal anastomosis under arrest; hemiarch is the usual extent.
+- Resuspend when you can; replace the root in connective tissue disease.
+- After repair most have a patent distal false lumen: strict systolic control under 120 mmHg, imaging before discharge and at 1, 3, 6 and 12 months, then yearly; reoperation-free at 10 years 60 to 70%, much lower in the young and in connective tissue disease.
+
+**Where the notes differ.**
+- Anti-impulse targets: heart rate 60 or less and systolic 90 to 120 in the chapter; ESC 2024 and EACTS/STS 2024 give systolic 100 to 120 and rate 60 to 80; AATS 2021 systolic 100 to 120 and rate under 60 ("Acute aortic syndromes"; "AATS 2021 expert consensus ... part 1").
+- Cannulation: AATS 2021 grades right axillary (IIa B) and image-guided direct aortic (IIa B) above femoral (IIb B), and ACC/AHA 2022 prefers axillary to femoral (2a) ("Acute aortic syndromes", four-guideline table); the chapter treats femoral as the quick option for the unstable.
+- Temperature: the chapter cools below 20°C to EEG silence; EACTS/STS 2024 recommends high-moderate lower-body arrest (24.1 to 28°C) plus cerebral perfusion for hemiarch (I C) ("EACTS/STS 2024 aortic guideline part 2"; see also the GOT ICE section in Cardiac 14).
+- Type A IMH: the notes' guidelines all favour surgery and allow observation only as a IIb (2b) option for uncomplicated IMH without high-risk features, ESC 2024 and ACC/AHA 2022 only at high or raised operative risk; the chapter's size rule (under 5 cm, under 1 cm thick, no effusion) is not theirs ("Acute aortic syndromes"; "ESC 2024 aortic guidelines: acute aortic syndromes part 3").
+- Mesenteric malperfusion: chapter repairs the aorta first; AATS 2021 calls delaying proximal repair for reperfusion first reasonable (IIa B) and ACC/AHA 2022 allows either order (2a) (four-guideline table).
+- Follow-up: chapter 1, 3, 6, 12 months then yearly; ESC 2024 every 6 months in year one (echo within a month), yearly to year three, then every 2 to 3 years ("ESC 2024 aortic guidelines: acute aortic syndromes part 3").
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 53, "Type A Aortic Dissection", by Heidi Reich and Dominic Emerson (adapted from the 1st edition chapter by Armin Kiankhooy and Ravi Ghanta), pp. 421 to 427 (Tobin's uploaded copy, read in full). The 2010 ACCF/AHA thoracic aortic guideline is cited by the chapter; not read.
+
+## Viva case: acute type B aortic dissection (TSRA Clinical Scenarios ch. 54)
+
+Added 18 December 2026. Tests classification, the complication-specific approach, open repair of a short descending segment, malperfusion mechanisms and paraplegia rescue. The chapter predates the TEVAR-first guidelines now in the notes: say both.
+
+**The case.** A 56-year-old man has sharp tearing back pain since this morning; CT shows a dissection from just beyond the left subclavian to the aortic bifurcation. Pain persists despite blood pressure control and large doses of opiates.
+
+**What the examiner wants, in order.**
+1. Classify three ways: Stanford A or B (ascending involved or not); DeBakey I (ascending to arch and beyond), II (ascending only), IIIa (descending thoracic) and IIIb (into the abdomen); acute (first 14 days) or chronic; complicated (persistent pain, malperfusion of cord, gut or limbs, impending rupture) or uncomplicated, the usual form.
+2. History and examination: abrupt severe pain, marked hypertension, long-standing hypertension, cocaine or amphetamines, connective tissue features in the young, a thorough documented vascular examination (pulse deficits in about 10%).
+3. Tests: chest film abnormal in 56%; creatinine, liver tests and lactate for organ malperfusion; CT angiography (or TOE or MR) reporting class, extent, primary entry tear, malperfusion, and the stent-graft data: descending diameters, true and false lumens, arch branches, landing zones, iliofemoral size.
+4. Medical therapy at once and throughout: intravenous beta-blocker (esmolol, labetalol) plus vasodilator (nitroprusside), or a parenteral calcium antagonist. Registries put medical 30-day mortality at 9 to 16% against 27 to 32% after surgery (biased by sicker patients), with similar matched long-term survival.
+5. Decision: complication-specific. Persistent pain despite control makes this complicated, so intervene. Also consider early intervention for extensive arch involvement, likely poor compliance, or connective tissue disease. Endograft for older, high-risk patients (renal failure, COPD, poor heart, malperfusion acidosis) with suitable anatomy; open central repair for the young, fit, connective tissue patients and unfavourable anatomy.
+6. Open repair aims to replace a short segment containing the entry tear, restoring true-lumen flow and closing the false lumen. Double-lumen tube, often a spinal drain; left posterolateral thoracotomy in the 3rd or 4th space (a second entry in the 7th for the distal aorta). Full bypass with antegrade perfusion (arch, subclavian or carotid, right subclavian, LV apex across the valve, or a true-lumen femoral); venous via femoral or pulmonary artery. Vent the LV (left superior pulmonary vein or apex) if it distends on cooling. Free the phrenic and vagus; protect the recurrent laryngeal nerve at the ligamentum and the back of the proximal neck. Cool to 18 to 22°C core and arrest; open proximal anastomosis to undissected aorta, excising the tear, taking intima and adventitia together; reimplant the subclavian if the tear is at or behind it. Restart head and heart flow slowly through the axillary or a graft cannula, de-air, clamp the graft. Staying above T7 avoids intercostal reimplantation; oversew intercostals above T7. Open distal anastomosis taking both layers (felt bolster if needed). Wait about 10 minutes before rewarming; wean at 35 to 36°C; check true-lumen flow at the diaphragm on TOE.
+
+**Curveballs.**
+- If lactate and creatinine rise after surgery, then think malperfusion (about 21%). Dynamic (about 80%): a compressed true lumen, relieved by the repair. Static: the flap runs into a branch ostium; treat with balloon fenestration and bare stents with radiology.
+- If he wakes paraplegic, then insert a drain if none, drain to a pressure under 10 (no more than about 20 mL per hour, for fear of subdural bleeding) and raise MAP above 80 to 90 mmHg with phenylephrine or vasopressin; naloxone is unproven and steroids do not help. Risk is higher in dissection and after previous AAA repair; short replacement lowers it.
+- If there is haematoma in the wall without a flap, then IMH (vasa vasorum bleed) or PAU (an atherosclerotic ulcer through the media): no false-lumen flow; treat like dissection with anti-impulse therapy.
+- If an old uncomplicated type B now measures 7 cm with pain, then operate for symptoms or for asymptomatic growth or size over 6 cm, replacing all the enlarged aorta; before the distal anastomosis excise a tongue of flap (septectomy) so both lumens fill branches; below T7 reimplant large intercostals. Surveillance CT at 3 and 6 months then yearly.
+
+**Pearls and pitfalls.**
+- Acute type B is medical first: beta-blocker plus vasodilator.
+- Intervention is for complications: pain, refractory hypertension, malperfusion, impending rupture.
+- Open repair replaces a short segment with the entry tear.
+- Axillary inflow plus circulatory arrest makes both open anastomoses simplest.
+
+!fig s6_typeb_then_now | Original drawing for these notes, comparing the decision points in TSRA Clinical Scenarios ch. 54 with the ESC 2024 pathway already in this tab.
+
+**Where the notes differ.**
+- Time phases: acute under 14 days in the chapter; ESC 2024 uses hyperacute (under 24 h), acute (1 to 14 days), subacute (15 to 90 days), chronic (over 90 days) ("ESC 2024 aortic guideline: acute aortic syndromes, classification and epidemiology").
+- Open or endovascular: the chapter reserves TEVAR for the old and unfit; ESC 2024 makes TEVAR first line for complicated acute TBAD (I B) except known or suspected HTAD, with open surgery for unsuitable anatomy (I) ("ESC 2024 aortic guidelines: acute aortic syndromes part 2").
+- Uncomplicated with high-risk imaging or clinical features: medical in the chapter; ESC 2024 suggests TEVAR in the subacute phase (14 to 90 days) with suitable anatomy and life expectancy over 5 years (IIa B), same section.
+- Complicated definition: ESC 2024 adds refractory pain over 12 h and hypertension uncontrolled on more than three drug classes, same section.
+- Chronic thresholds: over 6 cm in the chapter; ESC 2024 60 mm at reasonable risk (I B) and 55 mm at low procedural risk (IIa C), open surgery first line in low-risk and HTAD patients, same section.
+- Surveillance: chapter 3 and 6 months then yearly; ESC 2024 1, 6 and 12 months then yearly, with an extra scan within 3 months ("... part 3").
+- Cord rescue: the notes give MAP above 100 and haemoglobin above 10 (ACC/AHA 2022 Table 20, "American guideline (2022 ACC/AHA): thoracoabdominal aortic aneurysm") and MAP 80 to 90 after repair (EACTS/STS 2024, "part 6"); the chapter's MAP is 80 to 90.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 54, "Type B aortic dissection", by Katherine B. Harrington and Michael P. Fischbein, pp. 428 to 433 (Tobin's uploaded copy, read in full). The registry mortality figures come from IRAD reports (Hagan 2000, Suzuki 2003) cited by the chapter; not read.
+
+## Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)
+
+Added 18 December 2026. Tests calm recognition of a cannulation dissection in theatre, the switch of arterial inflow, and its later presentations (ICU, years after, minimal-access surgery, balloon pump).
+
+**The case.** A 68-year-old man having CABG (normal aorta on CT) develops high arterial line pressure on the test infusion just after ascending cannulation; a purple haematoma spreads over the whole ascending aorta, MAP falls to 50, the ECG is unchanged and TOE shows a flap.
+
+**What the examiner wants, in order.**
+1. Differential: cannulation dissection (top of the list); adventitial haematoma (does not explain the high line pressure); a malpositioned or blocked cannula (a diagnosis of exclusion). Look at the cannulation site and the blood pressure; get TOE at once whatever you suspect.
+2. Context: 0.01 to 0.09% of ascending cannulations. Risk factors: dilated ascending aorta, atheroma, age, hypertension at the time. Most occur at the start, some hours or days later. Recognised early, survival is 66 to 85%; recognised late, about 50%.
+3. Decision: stop perfusing through that cannula; resuscitate through the central line with volume and pressors. The pericardium is open (no tamponade) and rupture is unlikely; serious hypotension suggests a dissected coronary or acute AR. Find new inflow: right axillary if there is time, femoral second, TOE-guided Seldinger cannulation of the true lumen in the ascending aorta third.
+4. Steps: remove the cannula and tie the purse-strings; axillary graft; TOE for extent, AR and LV function (distension signals retrograde extension and new AR). If you were already on bypass, stop, take the cannula out and use the venous line to give volume. Venous drainage by single atrial or bicaval cannula depending on the planned cerebral perfusion. Retrograde cardioplegia catheter; clear the AP window for a clamp. Cool to 18°C; be ready to clamp and arrest if the heart distends or fibrillates (an LV vent only helps when you cannot clamp, as in a porcelain aorta). No root vent: arrest with retrograde and vent by the aortotomy above the STJ; antegrade only if the coronaries are clearly intact; if retrograde is inadequate, snare the cavae, open the atrium and give it directly into the sinus. Then a standard dissection repair: valve resuspension or replacement, arrest with cerebral perfusion, hemiarch (or ascending alone if the tear is local and the distal ascending normal), de-air, full flow, proximal anastomosis, root vent. Then the planned grafts: distals, then proximals from the tube graft. If a coronary was dissected, graft its territory (LAD and OM for the left main, PDA for the right).
+
+**Curveballs.**
+- If the heart distends while cooling, then expect it (AR): have clamp space and arrest access ready before going on; an aortotomy is the easiest vent; an LV vent mainly improves exposure.
+- If routine TOE at the end shows a dissection (clamp release under pressure, proximal anastomosis, cardioplegia or cannula site), then re-heparinise, cannulate the axillary and repair as above.
+- If there is new 3+ AR with intact cusps, then resuspend the commissures if that recentres coaptation; 1 to 2+ afterwards may be acceptable; be ready for worse.
+- If ischaemia and instability appear in ICU after CABG, then consider graft failure, reperfusion injury, coronary embolus and dissection: chest film, ECG, TTE, then TOE; return for repair if dissected.
+- If a CT three years later shows a chronic ascending dissection, then it is probably from the operation; operate for AR, pain, dilatation or rupture, otherwise echo and CT surveillance.
+- If a wire meets resistance during a minimal-access mitral case and angiography shows a dissection running towards the infrarenal aorta, then abort, TOE to exclude ascending involvement, CT after, treat as type B for at least 4 to 6 weeks, and return with central cannulation.
+- If the leg pulse goes after CABG with a balloon pump, then remove the pump if it is no longer needed and watch; duplex, then CT with run-off if ischaemia persists; for a type B dissection with a threatened limb, femoro-femoral bypass from the undissected side.
+
+**Pearls and pitfalls.**
+- Dilated aorta, atheroma, age and hypertension predispose.
+- Most present at the start of the operation, some later.
+- Stop the offending cannula; anaesthesia resuscitates while you move to the axillary.
+- Know a dissection repair: it turns up in many operations.
+
+!fig s6_iatro_rescue | Original drawing for these notes, after the operative steps in TSRA Clinical Scenarios ch. 55.
+
+**Where the notes differ.**
+- Incidence: chapter 0.01 to 0.09% of ascending cannulations; "Intraoperative iatrogenic aortic dissection: recognition and rescue" gives 0.06 to 0.23% of cardiac operations (Wu 2026) and 0.058% in the STS database.
+- Outcome: chapter 66 to 85% survival with early recognition; the Wu series reports 29% in-hospital mortality (90% recognised in theatre) and ESC 2024 says GERAADA mortality is now similar to spontaneous dissection ("ESC 2024 aortic guidelines: acute aortic syndromes part 3").
+- Non-operative care: the chapter repairs every theatre dissection; ESC 2024 notes conservative management can work in small iatrogenic type A dissection with preserved coronary flow (Dunning types 1 and 2) and the four-guideline table in "Acute aortic syndromes" rates non-operative care reasonable (IIa B) for catheter dissection confined to the root.
+- Minimal-access dissection: the chapter's case is found before bypass and is treated as type B; Wu describes dissection during retrograde perfusion: stop, convert to sternotomy and perfuse centrally. Different situations.
+- Otherwise consistent with Wu (stop flow through the aortic cannula, move inflow peripherally under TOE).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 55, "Iatrogenic aortic dissection", by Vakhtang Tchantchaleishvili and Peter A. Knight, pp. 434 to 438 (Tobin's uploaded copy, read in full). Incidence and survival figures are from Januzzi 2002 and Fleck 2006, cited by the chapter; not read.
+
+## Viva case: aortic root aneurysm and root replacement (TSRA Clinical Scenarios ch. 56)
+
+Added 18 December 2026. Tests work-up, thresholds by aetiology, choice of root operation and conduit, the technique of each, and the classic bail-outs (coronary kinking, residual AR after valve-sparing, bleeding behind the root, the hostile redo root).
+
+**The case.** A tall, thin 44-year-old smoker has a month of breathlessness and cough. He has a diastolic murmur, a prominent right heart border on the film, a trileaflet non-stenotic valve with severe AR, a moderately dilated LV and a 7.2 cm mid-sinus root tapering to normal by the mid ascending aorta.
+
+**What the examiner wants, in order.**
+1. Differential: root aneurysms are usually silent; breathlessness may be AR masquerading as lung disease; consider pneumonia, dissection, PE, MI.
+2. History and examination: chest or back pain, dyspnoea, bleeding tendency and dental sepsis (relevant to a prosthesis), family history and features of Marfan (tall, lax joints, lens dislocation, high palate) or Loeys-Dietz (blue sclerae, widely spaced eyes, bifid uvula, flat cheeks, small jaw, translucent skin, long fingers); collapsing pulse and wide pulse pressure. 10 to 20% of atherosclerotic ascending aneurysms have an AAA.
+3. Tests: chest film; ECG (LV voltage, lateral Q waves from volume overload); TOE to measure the root at its widest (usually mid-sinus), count cusps and judge repairability; gated CT angiography of the whole aorta with diameters at annulus, sinuses, STJ and ascending aorta; MR for repeated surveillance; coronary angiography over 40, noting anomalous or separate ostia.
+4. Thresholds (as the chapter gives them): 5.5 to 6.0 cm if sporadic, 5.0 to 5.5 cm with a bicuspid valve, 4.5 to 5.0 cm with a connective tissue disorder. In heritable disease generally 4.0 to 5.0 cm: Marfan over 5.0, or less with family history of dissection under 5.0, growth over 0.5 cm a year, or over 4.0 cm before pregnancy; Loeys-Dietz at 4.2 cm internal (TOE) or 4.4 to 4.6 cm external (CT or MR); bicuspid over 5.0, or over 4.5 when the valve is being operated on. At 7.2 cm with severe AR he needs a root replacement.
+5. Choice of operation: normal cusps, experienced centre: valve-sparing reimplantation (David), possible in about 30% of root replacements. Under 60 with no bar to warfarin, or already anticoagulated: mechanical composite graft. Over 65, or anyone who should avoid warfarin: biological composite (stented valve sewn into a tube 3 to 5 mm larger) or a stentless porcine root (Freestyle and similar) with better haemodynamics and less mismatch. Homograft for endocarditis; Ross under 40 for those refusing anticoagulation.
+6. Conduct: wide prep for femoral and axillary access. Distal ascending cannulation if free of disease, otherwise axillary or femoral; two-stage venous unless the aneurysm blocks the atrium (then femoral vein). Go on bypass peripherally before sternotomy for an aneurysm under the sternum, a redo or contained rupture. With severe AR the heart may fibrillate on bypass: have clamp and retrograde access ready; vent through the right superior pulmonary vein; ostial plus retrograde cardioplegia. Transect 3 to 4 cm above the STJ; inspect or excise the cusps; note coronary heights; mobilise buttons with a rim of wall.
+7. Composite graft: pledgeted mattress sutures from aorta to LVOT through the sewing ring, valve intra-annular; holes burned in the graft; buttons sewn with running 5-0, left first, then right, no tension or kink; felt ring if friable. Valve-sparing: dissect to the lowest point of the annulus, excise the sinuses leaving a 5 mm rim, a single horizontal row of interrupted sutures below the cusps along the fibrous outflow (few near the membranous septum, to spare conduction), graft diameter twice the mean leaflet height (about 26 to 28 mm women, 28 to 30 mm men), tie outside, space sutures so the graft reduces the fibrous annulus; pull up and fix the commissures, sew the valve inside with running 4-0, reimplant buttons, correct prolapse, plicate to form neo-sinuses (or use a graft with sinuses); test by pressurising the clamped graft with cardioplegia. Stentless root: same or 2 mm above annular size; rotate about 120° because porcine ostia are closer together, using the porcine non-coronary sinus for one coronary; never kink the left. Final warm cardioplegia shows leaks and valve competence; de-air on TOE.
+
+!fig s6_cabrol | Original drawing for these notes, after the bail-out options in TSRA Clinical Scenarios ch. 56 (arrangement schematic).
+
+**Curveballs.**
+- If there is inferior ST elevation while de-airing, then suspect a kinked or rotated RCA (also air, poor protection, protamine or transfusion reaction); prevent by sizing with the heart full; graft early with vein.
+- If a valve-sparing root leaves 3+ AR, then go back on, arrest, excise the valve and replace it.
+- If blood wells from behind the proximal suture line, then do not stitch blindly: pack, wait, withhold protamine until reasonably dry; if it persists, back on bypass, re-arrest and repair or redo the root (homograft or xenograft for friable tissue); or pack, keep heparinised, leave the chest open and return after correcting clotting.
+- If asked about follow-up, then blood pressure and anticoagulation; CT or MR at 1, 3, 6 and 12 months then yearly.
+- If the root is 3.5 cm and he is well, then no drug treats the wall: control blood pressure, lipids, stop smoking.
+- If the redo root is too stuck to mobilise the coronaries, then Cabrol (8 to 10 mm tube from each ostium, side-to-side to the main graft) or hemi-Cabrol (right button direct, left by an interposition graft).
+
+**Pearls and pitfalls.**
+- Know the thresholds by cause; decide first whether to operate at all.
+- Choose one root operation you can describe step by step.
+- Complete work-up: whole-aorta imaging and coronaries.
+- Know how to prevent and rescue coronary malperfusion.
+
+**Where the notes differ.**
+- Thresholds: the chapter follows the 2010 American guideline. ESC 2024 tricuspid valve: 55 mm (I B), over 52 mm tubular at low risk (IIa B), 50 mm with risk factors (IIb B), 45 mm during aortic valve surgery at low risk (IIa B); Marfan 50 mm (I) or 45 mm with risk factors (IIa), over 45 mm before pregnancy (I C), 40 to 45 mm IIb C; Loeys-Dietz 45 mm, 40 mm with high-risk features; bicuspid 55 mm, root phenotype 50 mm, 45 mm at valve surgery ("ESC 2024 aortic guideline: surgical thresholds ..."; "heritable thoracic aortic disease part 2"; "bicuspid aortopathy ...").
+- Valve-sparing graft size: twice mean leaflet height (26 to 30 mm) here; the TSRA Review method in the notes uses a Hegar plus 5 and 6 mm, usually 32 to 38 mm, and 30 mm as the commonest reimplantation graft ("Type B dissection, root, ascending ... textbook account"; "Aortic root and ascending aorta in diagrams 1").
+- Follow-up: chapter cross-sectional imaging at 1, 3, 6 and 12 months; ESC 2024 Figure 25 TTE before discharge and at 1 month, then CCT or CMR at 2 years and every 5 years if fully repaired (thresholds section above).
+- Valve choice ages (mechanical under 60, biological over 65): consistent with the European thresholds in Cardiac 4.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 56, "Aortic root aneurysm", by Muhammad Aftab, Ismael de Armas and Faisal G. Bakaeen, pp. 439 to 446 (Tobin's uploaded copy, read in full). The Marfan, Loeys-Dietz and bicuspid thresholds with classes are the chapter's quotation of the 2010 ACCF/AHA guideline (cited by the chapter; not read).
+
+## Viva case: ascending aortic aneurysm with aortic stenosis (TSRA Clinical Scenarios ch. 57)
+
+Added 18 December 2026. Tests indications by cause, a supracoronary tube graft with AVR, and three emergencies: no room to clamp, LV distension on bypass, and rupture at sternotomy.
+
+**The case.** A 58-year-old man has an incidental 5.8 cm ascending aneurysm and aortic stenosis (mean gradient 45 mmHg). It sits in the mid ascending aorta, spares the STJ and tapers to 4 cm before the innominate; no family history; no symptoms.
+
+**What the examiner wants, in order.**
+1. Differential is narrow: review the images yourself, confirm diameters and extent (root to arch), get old scans for growth, exclude chronic dissection.
+2. History: chest pain, breathlessness, emboli; atheroma, bicuspid valve, family history, connective tissue disease, inflammation. Full cardiovascular, chest and neurological examination.
+3. Pathophysiology: Laplace (wall tension rises with pressure and radius), so aneurysms keep enlarging (degenerative ones about 0.1 cm a year) and rupture or dissection risk climbs steeply over 6 cm. Connective tissue aneurysms present young and rupture smaller. Marfan: dominant, about 1 in 5,000, fibrillin-1 on chromosome 15, untreated death in the third decade; beta-blocker and ARB may slow growth. Loeys-Dietz: TGF-beta receptor; consider surgery at a root over 4.4 cm on CT or descending over 5 cm, in children at z over 3 or growth over 0.5 cm a year. Vascular Ehlers-Danlos (type III collagen): any surgery is high risk, no formal thresholds. Syphilis is now rare. Post-dissection aneurysms grow and rupture faster.
+4. Tests: contrast CT or MRA including the carotids (root or arch work needed? aneurysm against the sternum?) and abdomen and pelvis if femoral access is planned; echo for valve and function (not enough alone for planning); coronary angiography; lung function in smokers; bloods and crossmatch.
+5. Decision: he needs AVR plus supracoronary ascending replacement; keep systolic 90 to 110 mmHg meanwhile. Thresholds in the chapter: degenerative over 5.5 cm or growth over 1 cm a year (the pearls say 0.5 cm), bicuspid over 5 cm (4.5 cm if the valve is being replaced), connective tissue disease 4.5 to 5.0 cm.
+6. Operation (normal valve, no root or arch disease): PA catheter, cerebral oximetry, temperature catheter, TOE, arterial line. Cannulate high on the arch with secure, pledgeted purse-strings, or the axillary. Antegrade and retrograde lines and an LV vent (omit the vent without AR, but know how to decompress a fibrillating ventricle). Cool to 34°C. Open the aneurysm at its middle, trim proximally to leave a safe rim above the ostia and distally a cuff below the clamp. Collagen-sealed Dacron and 4-0 polypropylene, felt for poor tissue; distal anastomosis first, then clamp the graft and check its back wall; proximal next; root vent in the graft before removing the clamp, turning the vents off during the distal suture line to help de-airing. Do not leave the graft long: it kinks when the heart fills.
+7. Afterwards: strict blood pressure control; beta-blocker, ARB and statin. Risks: reoperation for bleeding 2.4 to 11%, neurological injury 1.9 to 5%, mortality 1.7 to 17.1%.
+
+**Curveballs.**
+- If there is no room to cannulate and clamp, then axillary or femoral; if still no cuff below the clamp, an open distal anastomosis under arrest.
+- If the graft kinks when the heart fills, then plicate along the lesser curve, or re-clamp, re-arrest and shorten it graft to graft.
+- If the cannulation dissects, then follow the dissection pathway (alternative cannulation, cooling, repair).
+- If the LV distends on bypass, then AR: clamp and give retrograde, or transect the aorta to decompress and give ostial cardioplegia, or use the LV vent; replace an incompetent valve.
+- If it is a bicuspid valve (1 to 2% of people, 4:1 male, usually right-left fusion, often left-dominant coronaries) with a 4.7 cm aorta and symptomatic AS, then replace the aorta with the valve because it is over 4.5 cm.
+- If the aorta ruptures at sternotomy, then do not explore the tear: towel-clip the sternum to tamponade, call for help, blood and perfusion; expose the femoral artery, heparinise, open the retractor with manual pressure on the tear, cannulate the atrium directly, sucker to the reservoir, start cooling; on bypass, clamp above the rupture, arrest and repair. For an aneurysm under the sternum, go on bypass by axillary and femoral routes before opening, even cooling to 18°C.
+
+!fig s6_resternotomy_risk | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 56 and 57: planning for an aorta at risk at sternotomy, and the rescue if it tears.
+
+**Pearls and pitfalls.**
+- Operate over 5.5 cm; consider 5 cm for bicuspid valves and 4.5 cm for connective tissue disease.
+- Fast growth is an indication in itself.
+- Look for root and arch involvement before you plan.
+
+**Where the notes differ.**
+- Thresholds: ESC 2024 operates at 55 mm (I B), over 52 mm tubular at low risk (IIa B), 50 mm with growth of 3 mm a year or more, short stature, root phenotype or long ascending aorta (IIb B), and at 50 mm during non-aortic-valve cardiac surgery (IIa C); bicuspid ascending phenotype over 52 mm at low risk, 50 mm with risk factors ("ESC 2024 aortic guideline: surgical thresholds ..."; "ESC 2024 aortic guidelines: bicuspid aortopathy ...").
+- Growth: the chapter gives both 1 cm and 0.5 cm a year; the notes' ESC 2024 risk factor is 3 mm a year confirmed on side-by-side images (same sections).
+- Bicuspid aorta at valve surgery: 4.5 cm in the chapter, 45 mm in ESC 2024: consistent.
+- Mortality: the chapter's range reaches 17.1%; ESC 2024 reports under 1% for elective root and ascending surgery in experienced centres (thresholds section).
+- Medical therapy: consistent with "American guideline (2022 ACC/AHA): AAA screening, aneurysm growth and medical therapy" (ARB equal to beta-blocker in Marfan; combination slower).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 57, "Ascending aortic aneurysm", by Leora Yarboro and John A. Kern, pp. 447 to 451 (Tobin's uploaded copy, read in full). Elefteriades 2002 (natural history) is cited by the chapter; not read.
+
+## Viva case: aortic arch aneurysm (TSRA Clinical Scenarios ch. 58)
+
+Added 18 December 2026. Tests choosing hemiarch, total arch or elephant trunk by distal extent, running circulatory arrest and brain perfusion, and variants (chronic dissection, aberrant vertebral, contained rupture, the very old).
+
+**The case.** A 57-year-old man with a known diastolic murmur is now breathless; he has moderate (on later echo 3+) AR, a normal root and a 5.5 cm ascending aneurysm running into the proximal arch and tapering by the mid to distal arch. Ex-smoker; his father died suddenly in his fifties of a ruptured aneurysm.
+
+**What the examiner wants, in order.**
+1. Differential: AR with ascending and arch aneurysm, dissection, coronary disease. Most are silent; 25 to 75% of symptomatic patients have anterior chest pain; acute pain suggests impending rupture or dissection; hoarseness means recurrent nerve stretch.
+2. Examination: full vascular (carotid and peripheral disease, emboli) and neurological baseline. 10 to 20% of atherosclerotic ascending aneurysms have an AAA.
+3. Tests: ECG; chest film (convex right upper mediastinum); CT angiography of the whole aorta, measured perpendicular to flow (calcium, thrombus, dissection); MR if contrast is a problem; TTE for valve and ascending aorta (little arch information); coronary angiography (may be omitted in risk-free women under 35 and men under 40); spirometry and blood gases if lungs are poor; carotid duplex over 65 or with TIA or bruit; abdominal imaging; head imaging for an intact circle of Willis.
+4. Decision: symptomatic AR plus a 5.5 cm ascending-arch aneurysm needs operation. Arch thresholds in the chapter: 5.5 cm generally, 5 cm for Marfan, Ehlers-Danlos or bicuspid valve, 4.5 cm for Loeys-Dietz, any size if symptomatic, 4.5 cm when already doing valve surgery, growth over 0.5 cm a year.
+5. Choose by distal extent: proximal arch, hemiarch; into the mid arch, total arch; distal arch or isthmus, elephant trunk. All need circulatory arrest; right axillary cannulation suits all; retrograde perfusion is acceptable for a simple hemiarch, antegrade is needed as complexity rises.
+6. Set-up: left radial and leg arterial lines, PA catheter, bladder, nasopharyngeal and venous perfusate temperatures, EEG or BIS, TOE. Axillary (or femoral) cannulation, heparin, two-stage venous (bicaval if retrograde perfusion), retrograde cardioplegia, vent through the right superior pulmonary vein. Mobilise the arch and branches while cooling; clamp and arrest the heart. At 18 to 20°C with a silent EEG: cardioplegia top-up, head down, ice, with or without pentobarbital and mannitol; pump off.
+7. Hemiarch: open along the aneurysm; cut a lesser-curve cuff from the innominate to about mid arch (stay 1 cm short of the ligamentum and recurrent nerve). Clamp the innominate and give antegrade perfusion at about 500 mL/min (10 to 15 mL/kg/min), 40 to 60 mmHg; if there is no back-bleeding from the left carotid, cannulate it as well. Bevelled graft, running 3-0 or 4-0 polypropylene, external felt or pericardium if friable. Release the innominate, restart flow while de-airing, clamp the graft, check the back wall. Rewarm at about 1°C every 5 minutes to 36°C.
+8. Total arch: decide whether the head vessels are aneurysmal (separate grafts, about 12 mm innominate and 8 mm left carotid and subclavian, or a trifurcated graft) or not (island). Usually sew the bifurcated limb to innominate and left carotid first, clamp it and perfuse; then the subclavian; then the distal aorta; then graft-to-graft. A deep subclavian can be tied and bypassed later or at the end. Elephant trunk: invaginate 5 to 10 cm of graft into the descending aorta, sew the circumferential line, evert, sew the head vessels as an island; the trunk is the landing for later open or endovascular completion.
+
+**Curveballs.**
+- If it is a chronic type I dissection with a 5.7 cm ascending-arch aneurysm and pain, then repair as for type A with open distal anastomosis, extent by the aneurysm; dissected head vessels are sewn end to end to graft limbs, not as an island; fenestrate or excise the flap as far as possible.
+- If the left vertebral arises from the arch, then duplex the right vertebral; if normal, occlude the left during perfusion and reimplant it on rewarming (into the left carotid, by vein graft, or onto the graft or its subclavian limb); a tiny one (under 2 mm) may be tied.
+- If an arch-descending aneurysm has a contained rupture, then a staged elephant trunk leaves no distal seal: do both now through a hemi-clamshell (sternotomy into the left 4th space), with an elephant-trunk-like graft sewn distally.
+- If an 86-year-old has a 6.5 cm ascending aneurysm tapering to 4.5 cm in the proximal arch, then avoid arrest: cannulate high on the arch (or axillary), bevel the clamp along the lesser curve, ascending replacement only.
+
+!fig s6_brain_perfusion | Original drawing for these notes, setting the chapter's antegrade and retrograde cerebral perfusion numbers side by side (TSRA Clinical Scenarios ch. 58).
+
+**Pearls and pitfalls.**
+- Is there an indication? Then: extent decides hemiarch, total arch or elephant trunk.
+- Hemi-clamshell only when arch and descending must be done together (usually rupture).
+- Know your cannulation and brain-protection plan, the anastomotic order and the de-airing and clamp sequence.
+- At 18°C cerebral oxygen use is 17 to 40% of normal; most report harm after 40 to 65 minutes of arrest; aim under 40, and use antegrade perfusion beyond about 30.
+
+**Where the notes differ.**
+- Thresholds: ESC 2024 gives isolated asymptomatic arch 55 mm (IIa B), open repair for unexplained recurrent chest pain (I C), hemiarch with ascending repair when the proximal arch is over 50 mm (IIa C) or over 45 mm in experienced centres (IIb C), elephant trunk or frozen elephant trunk if disease reaches the descending aorta (IIa C), hybrid or endovascular for high risk (IIb C) ("ESC 2024 aortic guideline: surgical thresholds ...").
+- Temperature: the chapter uses 18 to 20°C with a silent EEG for all; EACTS/STS 2024 recommends high-moderate (24.1 to 28°C) lower-body arrest with cerebral perfusion for hemiarch (I C) and with selective antegrade perfusion for complex arch (IIa B) ("EACTS/STS 2024 aortic guideline part 2"; GOT ICE in Cardiac 14 "Deep hypothermic circulatory arrest in diagrams 3").
+- Monitoring: EEG or BIS in the chapter; bilateral NIRS with a desaturation algorithm (I C) in EACTS/STS 2024, same section.
+- Circle of Willis: consistent with ESC 2024; EACTS/STS 2024 adds trilateral antegrade perfusion when it is incomplete (IIa C), same section.
+- Safe arrest times: consistent with Cardiac 14 "Deep hypothermic circulatory arrest in diagrams 1".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 58, "Arch aneurysms", by John F. Lazar and Peter A. Knight, pp. 452 to 458 (Tobin's uploaded copy, read in full). The cerebral metabolism figures are given without a citation; the textbook chapters in its reading list are cited by the chapter; not read.
+
+## Viva case: descending thoracic and thoracoabdominal aneurysm (TSRA Clinical Scenarios ch. 59)
+
+Added 18 December 2026. Tests indications, open against endovascular choice, open repair on left heart bypass, TEVAR planning, Crawford types, staged mega-aorta, and the complications (cord, gut, kidney, nerves, subclavian).
+
+**The case.** A 75-year-old woman with hypertension, COPD and Marfan syndrome has an enlarged descending aorta on a film taken during an exacerbation. She has no pain or malperfusion, stopped smoking years ago (60 pack-years), has mildly obstructive spirometry with preserved DLCO, and takes an ACE inhibitor. CT: 6.5 cm fusiform aneurysm from 3 cm beyond the left subclavian, tapering to 4 cm above the hiatus.
+
+**What the examiner wants, in order.**
+1. Differential: isolated descending aneurysm, extent I or III thoracoabdominal aneurysm, type B dissection with aneurysm, mediastinal mass. Half are incidental; interscapular pain; acute pain means dissection or rupture; compression gives hoarseness, dyspnoea or dysphagia; emboli a trash foot.
+2. Examination and tests: Marfan stigmata, radial and femoral pulses, baseline neurology; CT angiography chest to pelvis, carotid duplex, ECG, echo, coronary angiography, lung function.
+4. Medical management (2010 AHA, as quoted): blood pressure under 140/90 (130/80 with diabetes or renal disease), beta-blocker with ACE inhibitor or ARB (ARB preferred in Marfan), statin to LDL under 70 mg/dL with coronary disease, stop smoking.
+5. Thresholds (as quoted): repair over 5.5 cm or growth of 0.5 cm a year; 5 cm with Marfan, other connective tissue disease, bicuspid valve or familial aneurysm; endograft at 5.5 cm for degenerative, saccular or post-operative false aneurysms; open at 6 cm when endograft options are limited and surgical risk is high. Revascularise unstable coronary disease first; stable disease is debated.
+6. Decision: she qualifies. TEVAR would spare her lungs, but Marfan favours open repair for durability. Open repair suits unfavourable endograft anatomy, connective tissue disease and chronic dissection when operative risk is acceptable.
+7. Open repair: spinal drain the day before or on the day; right lateral position with hips rolled back for groin access; double-lumen tube, right lung ventilation; radial and femoral lines (radial reflects the heart, femoral the pump: high radial, raise pump flow; low radial, lower it). Posterolateral thoracotomy, 4th to 6th space by level; divide the inferior pulmonary ligament. Proximal control at the distal arch and subclavian, protecting vagus, recurrent and phrenic nerves. Distal control avoiding duct and oesophagus. Left heart bypass from the left inferior pulmonary vein (or atrial appendage) to the descending aorta (or femoral artery), heparin 150 U/kg, 32°C. Clamp beyond the subclavian and a second clamp below, open between, sew the proximal anastomosis (separating the back wall from the oesophagus), move the clamp onto the graft. Clamp distally, open the aneurysm, oversew intercostals above T8 (steal); reimplant a T8 to L1 patch; move the clamp below it. Distal anastomosis, de-air, off bypass, reverse heparin. Alternative: clamp both ends, bevel the distal cut to keep lower intercostals, distal anastomosis first. Afterwards MAP over 80 (over 100 if cord risk), correct clotting, hourly urine.
+
+**Curveballs.**
+- If she is 75, frail and the aneurysm is 6 cm without dissection or connective tissue disease, then TEVAR: plan on CT (80% of the job): access, tortuosity, calcium, landing zones, device sizes. Lumbar drain if over 180 mm is covered or after previous aortic repair. Femoral access, or a 10 mm iliac conduit. Stiff wire to the root; at least 20 mm of healthy, parallel aorta at each end (16 to 42 mm diameter); oversize 10 to 20%. Zone 2 cover of the subclavian is acceptable, with carotid-subclavian bypass for cord risk or a dominant left vertebral. Completion angiogram: intercostal type II leaks are left; subclavian type II leaks need occlusion; type I leaks need ballooning or extension.
+- If it is a 7 cm Crawford II (subclavian to infrarenal), then thoracoabdominal incision through the 5th space, costal margin divided, diaphragm cut circumferentially leaving a 2 cm rim, retroperitoneal approach; left heart bypass; proximal anastomosis and intercostals as above; then visceral patch (coeliac, SMA, right renal) with perfused balloon catheters or cold renal solution, left renal separately; lumbars usually oversewn; distal at the bifurcation or to both iliacs. (Crawford I: proximal descending to upper abdomen; II: to infrarenal; III: below T6 to infrarenal; IV: below the diaphragm; V: distal thoracic to suprarenal.)
+- If it is ruptured, then systolic under 100, no drain beforehand, femoral full bypass, fast clamps, replace only what is needed (supracoeliac clamp first for abdominal rupture).
+- If she cannot move her legs, then consider ischaemia, emboli, spinal haematoma, stroke or cord swelling: drain to 10 cmH2O or less, MAP over 100 without dips, haemoglobin 10, optimise output; MRI or CT if haematoma or stroke suspected. Paraplegia risk climbs after 30 minutes of simple clamping; left heart bypass, hypothermia and T8 to L1 reimplantation lower it.
+- If there is bloody stool or anuria, then gut or renal ischaemia (30 to 60 minutes of visceral ischaemia is tolerated with bypass support): surgical review, antibiotics, endoscopy or laparotomy; optimise output, then diuretics or renal support.
+- If the left diaphragm stays high, then phrenic injury: sniff test, plication if she cannot wean. If hoarse, then recurrent nerve: laryngoscopy, voice therapy, medialise after 6 months.
+- If the left hand is cold after partial subclavian cover, then revascularise at once (carotid-subclavian bypass or transposition).
+- If arch and descending are both aneurysmal with severe pain, then stage when possible (arch with surgical or frozen elephant trunk, descending 2 to 3 months later; lower paraplegia risk); single stage needs arrest with femoral bypass, apical vent, or a clamshell.
+- If it is a chronic type B with a 7 cm Crawford I, then perfuse the true lumen from an undissected femoral, sew the proximal end to undissected aorta (often clamping between left carotid and subclavian), fenestrate the distal flap, check intercostals from either lumen.
+
+!fig s6_dta_choice | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 59: open repair or TEVAR for a descending aneurysm, and what each needs.
+
+**Pearls and pitfalls.**
+- The chapter's pearl puts surgery at 6 cm for thoracoabdominal aneurysm.
+- Endograft needs 20 mm landing zones; oversize no more than 20% (under 10% in trauma).
+- Open repair: exposure, distal perfusion, oesophagus off the back wall, intercostal strategy, sequential clamping.
+- Mega-aorta: symptomatic segment first; if silent, proximal first.
+
+**Where the notes differ.**
+- Thresholds: ESC 2024 repairs a descending aneurysm without heritable disease at 55 mm (I B), prefers TEVAR when anatomy suits (I B), allows repair under 55 mm with high-risk features (IIb B), sets thoracoabdominal repair at 60 mm (I B) or 55 mm in selected cases (IIa B), and counts growth of 10 mm a year or 5 mm in 6 months ("ESC 2024 aortic guideline: surgical thresholds ...").
+- Subclavian: the chapter revascularises when cord or vertebral risk is high; ESC 2024 recommends revascularising before planned coverage (I B), same section.
+- CSF drainage: the chapter drains for TEVAR over 180 mm or prior aortic repair; EACTS/STS 2024 recommends drainage in open thoracoabdominal repair (I B) and prophylactically for endovascular repair at increased risk (IIa C) ("EACTS/STS 2024 aortic guideline part 2").
+- Blood pressure: chapter under 140/90 (130/80 with diabetes or renal disease); ESC 2024 under 140/90 with 120/80 if tolerated ("ESC 2024 aortic guideline: aortic atheroma, aneurysm definitions ...").
+- TEVAR oversizing: consistent with "Type B dissection, root, ascending, arch and thoracoabdominal aneurysms: textbook account" (10 to 20% for aneurysm, no more than 10% for dissection).
+- Cord rescue: consistent with ACC/AHA 2022 Table 20 (MAP over 100, haemoglobin over 10).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 59, "Descending aortic aneurysms", by Patrick Vining and Joel Corvera (adapted from the 1st edition chapter by David Griffin and Stephen Bailey), pp. 459 to 469 (Tobin's uploaded copy, read in full). The class-graded recommendations are the chapter's quotation of American guidance (Coady 2010 AHA statement and the 2010 ACCF/AHA guideline), cited by the chapter; not read.

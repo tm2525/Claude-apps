@@ -248,3 +248,154 @@ Slide 333 places "9.3% risk of acute exacerbation" and "43.9% mortality" under t
 !fig f76_jacs_score | Japanese risk score for acute exacerbation of ILD after lung cancer resection: points per factor, maximum 22. Drawn for these notes; factors from Sato et al. 2014 (abstract) and the ST4 course slides (slide 334); point values as tabulated by Miyamura et al., Respir Res 2019, citing Sato et al. 2015. Risk bands were not available in the sources read
 
 Course emphasis (slide 335): fibrosis shortens life; radiotherapy in fibrotic lungs is often riskier than the cancer; surgery is a valid option if the patient is expected to live more than 18 months.
+
+## Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)
+
+Added 18 December 2026. Tests fluid diagnosis, conservative care, when to stop waiting (and why oesophagectomy differs), duct anatomy, right-sided mass ligation, embolisation, and why lymphoma chylothorax is not surgical. Main notes: Thoracic 11 "Chylothorax", Thoracic 17 "Chylothorax after lung resection".
+
+**The case.** A fit 45-year-old man is four days after redo coarctation repair through a left thoracotomy. The left drain has put out more than 1 L a day; once he eats, the fluid turns from serous to milky. He is afebrile and stable.
+
+**What the examiner wants, in order.**
+1. Differential: sympathetic effusion, chylothorax, empyema, oesophageal perforation. Causes: congenital; traumatic (commonest: oesophagectomy, aortic surgery, left pneumonectomy, posterior mediastinal masses, neck surgery, lines; spinal hyperextension or violent vomiting); neoplastic (lymphoma, lung cancer, metastases); rarer: filariasis, venous obstruction, cirrhosis, TB, LAM.
+2. Confirm. Milky, non-clotting drainage; if fasting, provoke with cream or olive oil (or enteral methylene blue). Triglyceride over 110 mg/dL is diagnostic in 99%; under 50 mg/dL makes it under 5% likely; in between, any chylomicrons confirm. Sudan III staining also confirms. Lymphangiography is for hard cases (failed ligation, left-sided leaks) and can proceed to embolisation.
+3. Conservative care: reduce flow, drain, replace fluid, feed. Long-chain fats travel as chylomicrons in the duct; medium-chain fats go to the portal vein. So a low-fat medium-chain diet, or bowel rest with parenteral nutrition, cuts flow; intravenous lipid does not add to chyle. Octreotide is of unproven benefit. Ongoing loss causes malnutrition and immunosuppression and can kill.
+4. Decision. About half seal with conservative care, best when output is under 500 mL a day. Morbidity rises if not settled within a week. Stop waiting after about 2 weeks without sealing, or with output over 1 L a day; earlier if immunosuppressed or malnourished.
+5. Approach by side: right-sided leak from the right. Left-sided leak: localise first (lymphangiography or VATS look, cream down the NG tube) to avoid a pointless redo thoracotomy; if not found, mass-ligate from the right, which treats the left too (some always do this). Bilateral: right mass ligation.
+6. Operations.
+   - Direct: VATS or through the old thoracotomy; cream down the NG tube to show the leak; ligate the duct above and below with non-absorbable suture, or clip leaking tributaries; sealant optional; drains near the repair. Do not dig through the periductal fat hunting for an invisible leak; convert to mass ligation.
+   - Mass ligation (right chest): sixth or seventh space thoracotomy (a high one does not reach the hiatus), or VATS (camera seventh or eighth space posterior axillary line, working ports eighth or ninth near the scapular tip, retraction port fifth space). Stitch on the central tendon pulls the diaphragm down. Develop a plane in front of the azygos to the aorta and doubly ligate everything between azygos and oesophagus just above the diaphragm. Add pleurectomy or pleurodesis if the lung expands.
+7. Afterwards: watch drain output and triglycerides; surgical ligation succeeds in over 90%.
+
+!fig s2_chyle_timing | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 13 (when to stop waiting, which side, embolisation for failures).
+
+**Curveballs.**
+- If asked for the anatomy, then: cisterna chyli (T10 to L3 in the chapter); aortic hiatus; up on the right between aorta and azygos behind the oesophagus; crosses left at T5 to T6; arches in the neck in front of scalenus anterior and the phrenic, behind the carotid sheath, into the left jugulosubclavian confluence. Drains all but the right upper body, heart and liver dome. Only about half have this pattern; under 40% end exactly at the confluence.
+- If chyle appears on day 3 after Ivor Lewis once jejunal feeds start, in a malnourished patient, then be aggressive: operate if not sealed after 3 to 5 days or over 1 L a day (some use 400 mL), or at diagnosis; early re-entry has soft adhesions, while late hiatal dissection endangers the conduit pedicle. Routine prophylactic ligation lacks strong evidence; ligate any injury seen (rare, as fasting chyle is clear).
+- If chyle persists after mass ligation, then intranodal lymphangiography, transabdominal cisterna access and embolisation (near 90% once cannulated; cannulation fails in up to 60%); otherwise needle disruption of the cisterna (up to 72%) so chyle drains to the peritoneum. Low output with an expanded lung: pleurodesis or pleurectomy.
+- If chylothorax follows a mediastinoscopy that diagnosed lymphoma, then the tumour is obstructing the duct (lymphoma causes over half of malignant chylothoraces). Treat the lymphoma; drain if symptomatic; pleurodesis via the tube if it drains well; embolisation or a pleuroperitoneal shunt (not with ascites); avoid ligation and pleurectomy, which delay systemic treatment.
+
+**Pearls and pitfalls.**
+- High serous output after surgery or trauma may be chyle in a fasting patient: test it.
+- Have a failure threshold ready before the examiner asks.
+- Expect not to find the leak in theatre; mass ligation from the right is the safe default for right, left or bilateral leaks.
+- Variant duct anatomy is almost as common as the textbook pattern.
+
+**Where the notes differ.**
+- When to operate: Thoracic 11 "Chylothorax" (from TSRA Review ch. 25) operates when a post-operative leak stays at 1 L a day or more for 3 to 5 days; this chapter uses 2 weeks or over 1 L a day in general, and 3 to 5 days only after oesophagectomy.
+- Left-sided leaks: Thoracic 11 says approach from the left if imaging or the index operation places the leak there; the chapter prefers right-sided mass ligation unless the leak is localised beforehand.
+- Embolisation: Thoracic 11 gives 50 to 70% success; the chapter gives about 90% once cannulated, with cannulation failing in up to 60%; Thoracic 17 "Chylothorax after lung resection" (Jeon 2021) gives 83% after lung surgery and 56% after oesophagectomy.
+- Cisterna chyli: Thoracic 11 places it in front of L2; the chapter gives a range of T10 to L3.
+- Oesophagectomy incidence: 1 to 5% here; 0.5 to 3.4% and 1 to 4% in Thoracic 11 and 18.
+- New to the notes: intravenous lipid does not raise chyle flow; cisterna chyli disruption; pleuroperitoneal shunt for malignant chylothorax.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 13, "Chylothorax", by Jenalee N. Coster and Shawn S. Groth (adapted from the 1st edition chapter by Ryan A. Macke and Benny Weksler), pp. 112 to 120 (Tobin's uploaded copy, read in full). Suggested readings (Johnstone 2009; Merigliano 2000; Reisenauer 2018; Schenker and Baum 2015; Shah 2012; Itkin 2010): cited by the chapter; not read.
+
+## Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)
+
+Added 18 December 2026. Tests whether you can tell primary from secondary sweating, exhaust non-operative care, consent honestly for compensatory sweating, find the right rib, and know the newer use of left-sided denervation for refractory ventricular arrhythmia.
+
+**The case.** A 20-year-old male student has heavy palmar sweating through the day: he carries a handkerchief, smudges his lab notebook and avoids handshakes and dating. He is thinking of leaving university and will try anything.
+
+**What the examiner wants, in order.**
+1. Primary or secondary. Primary: starts in childhood, worse at puberty, focal (face, palms, axillae, soles), stops in sleep, familial in 25 to 50%, triggered by emotion and heat, 1 to 3% of people, both sexes equally. Secondary: generalised, adult onset, continues in sleep; infection, lymphoma, phaeochromocytoma, hyperthyroidism, menopause, diabetes, autonomic dysreflexia after cord injury. Ask about tachycardia, weight loss and neurological symptoms.
+2. Physiology to quote: eccrine glands cause it; sympathetic but cholinergic; levels by ganglion (as this chapter numbers them) T2 face and blushing, T3 palms, T4 axillae.
+3. Tests: mainly clinical. Gravimetry (filter paper weighed before and after) and the Minor starch-iodine test (purple where sweat appears) quantify or map it. Diagnostic criteria (International Hyperhidrosis Society): six months of visible focal sweating without cause, plus two of: bilateral and symmetrical, affects daily life, weekly episodes, onset before 25, stops in sleep, family history. HDSS 3 or 4 is severe; a 1-point fall is about 50% less sweat, 2 points about 80%.
+4. Non-operative first (some would offer surgery first for severe palmar disease): aluminium chloride hexahydrate at night (up to 12% over the counter, 35% on prescription; irritation stops over 20%; recurs within a week of stopping; best for axillae; caution in renal failure with aluminium binders); tap-water iontophoresis 3 to 4 times a week then maintenance (palms and soles); botulinum toxin (works in about 4 days, lasts 6 to 19 months by dose; hand weakness with palmar use); oral glycopyrrolate or oxybutynin (side effects limit them).
+5. Before surgery: a trial of low-dose beta-blocker to mimic the effect of sympathectomy; intolerable bradycardia, exercise limitation or lethargy is a relative contraindication.
+6. Operation choices: sympathectomy (ganglion removed or ablated with chain above and below), sympathicotomy (chain divided over the rib head), clipping (reversible only if clips come off within about two weeks), and ramicotomy (rami divided, chain kept). Thoracoscopic: single- or double-lumen tube, supine, arms out, beach-chair or steep reverse Trendelenburg; one 10 mm axillary port through the second or third space, or two 5 mm ports (fourth or fifth space mid-clavicular plus axillary hairline). Find the level by three landmarks: palpate and see the first rib, the supreme intercostal vein in the first space, and the fat pad over the first rib head. Open the pleura lateral to the chain, isolate it and divide it completely at the target level by diathermy or sharply; look laterally (usually at the second rib) for Kuntz fibres and divide them.
+7. After: re-expand, evacuate air through a port or a tube under water with Valsalva (no drain), extubate, film, home the same day. Compensatory sweating (trunk, thighs, legs) occurs in essentially everyone; most tolerate it but a few regret surgery. Risks for severe compensatory sweating: multilevel division, division above T2, axillary symptoms before surgery. Horner syndrome if T1 is damaged.
+
+**Curveballs.**
+- If asked for other indications, then Raynaud's and complex regional pain (T1 to T3), long QT syndrome, and refractory electrical storm.
+- If an adult has electrical storm (three or more shocks in 24 hours despite correcting causes and maximal drugs), then multidisciplinary care; cardiac sympathetic denervation is an option when ablation has failed or cannot be done (mechanical aortic valve, no access), when arrhythmias track adrenergic surges, or when they block weaning from mechanical support. A sympathetic chain block can test it first (a temporary Horner shows the block worked). Published series are small (10 to 20 patients), mostly bilateral T1 division and beyond. The authors' centre divides the lower half of the left T1 ganglion through one port, adding the right side only if needed (left is the more excitatory chain), including low-EF and VA ECMO patients: all had fewer shocks and about 70% none, with no Horner syndrome. Warn about Horner: T1 itself is the target.
+
+**Pearls and pitfalls.**
+- Compensatory sweating is a side effect to promise, not a complication to mention.
+- Count ribs carefully: wrong level means failure or Horner syndrome.
+- Divide Kuntz fibres or risk failure.
+- Severe palmar disease in the young does best; axillary symptoms and multilevel cuts predict regret.
+
+**Where the notes differ.**
+- Level nomenclature: this chapter numbers by ganglion (T2 face, T3 palm, T4 axilla); this tab's "Thoracic sympathectomy (TSRA ch. 44)" uses the rib-based STS scheme (R2 blushing, R3 palmar and craniofacial, R4 plus R5 axillary). Do not mix them in the viva: say which convention you use.
+- Botulinum toxin: the chapter gives 6 to 19 months' effect; the notes say repeat every 3 to 4 months.
+- Aluminium chloride: the notes give 20% preparations; the chapter quotes up to 35% on prescription.
+- Electrical storm: Cardiac 18 "ESC 2022 ventricular arrhythmias" lists autonomic modulation, including surgical stellate resection, as IIb C when drugs and ablation fail; the chapter's left-sided lower-T1 procedure is one centre's experience and is new to the notes.
+- New to the notes: the pre-operative beta-blocker trial, the two-week window for reversing clips, the three landmarks for the first rib, and the IHS diagnostic criteria and HDSS.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 18, "Thoracic sympathectomy", by Eric Krause and Whitney Burrows, pp. 147 to 153 (Tobin's uploaded copy, read in full). The storm results are the authors' own series as reported in the chapter; suggested readings (Grondin 2008; Wehman 2018; Okajima 2016; Hofferberth 2014; STS expert consensus, Cerfolio 2011): cited by the chapter; not read.
+
+
+## Viva case: thoracic outlet syndrome, neurogenic, arterial and venous (TSRA Clinical Scenarios ch. 17)
+
+Added 18 December 2026. Tests outlet anatomy, a credible diagnosis of exclusion, when physiotherapy is enough, first rib resection, and the arterial, venous and recurrent variants. Other TOS notes are in Thoracic 19.
+
+**The case.** A 29-year-old librarian has months of right neck and shoulder pain, occipital headache and arm weakness (drops things, cannot reach high shelves); she seeks disability benefit and an opioid refill. Medial hand and forearm numbness, hypothenar wasting, supraclavicular tenderness, positive EAST and Elvey tests; films, MRI and EMG normal; ulnar conduction across the supraclavicular fossa 65 m/s.
+
+**What the examiner wants, in order.**
+1. Differential: carpal tunnel, ulnar entrapment, cervical disc disease, plexus injury, fibromyalgia, syringomyelia, shoulder pathology, Pancoast tumour. TOS is compression of plexus or subclavian vessels at the outlet, almost always involving the first rib; neurogenic about 95%, venous 5%, arterial 1%.
+2. Anatomy. Scalene triangle: scalenus anterior in front, scalenus medius behind, first rib as base; plexus trunks and subclavian artery pass through it; the vein lies in front of scalenus anterior, outside the triangle, and is squeezed in the costoclavicular space (with subclavius and clavicle). Phrenic nerve on scalenus anterior; long thoracic nerve through scalenus medius. Third site: beneath pectoralis minor. The textbook pattern is present in under half; bands and cervical ribs are common but of uncertain causal role.
+3. History: neck hyperextension injury (possibly years before), repetitive work, bodybuilding, posture, cervical rib. Pain, paraesthesia and weakness, usually ulnar, spreading to shoulder, neck and occiput; grip weakness and intrinsic wasting are late and worrying.
+4. Examination: wasting, sensory loss, scalene tenderness; elevated arm stress test (hands up, repeatedly open and close the fists) and Elvey plexus tension test (arms out, wrists extended, head tilted away gives contralateral symptoms). Adson and Wright tests are not useful. Arterial: supraclavicular bruit or mass, digital emboli. Venous: swelling, collaterals (Urschel sign).
+5. Tests mainly exclude other diagnoses: films, CT and MRI; EMG (usually normal); ulnar conduction velocity across the supraclavicular fossa in every suspected case (normal over 85 m/s, under 55 m/s clearly abnormal; distal values do not help); scalene block with local anaesthetic or botulinum toxin is highly sensitive, moderately specific and predicts surgical success.
+6. Decision. Physiotherapy first for neurogenic TOS (scalene stretching, posture, shoulder girdle strengthening, non-opioid analgesia), reassessed at 4 to 6 weeks; two thirds avoid surgery. Most with velocity under 60 m/s end up needing surgery but still start with physiotherapy. Straight to surgery for motor deficit, mixed neurovascular symptoms or vascular TOS. This patient (wasting, weakness) qualifies.
+7. Transaxillary first rib resection (neurogenic and venous): arm raised; axillary hairline incision between pectoralis major and latissimus (spare the intercostobrachial nerve); divide scalenus anterior at the rib (spare the phrenic); strip the rib subperiosteally (spare pleura and the long thoracic nerve); take a wedge with the scalene tubercle; free the vein, divide the costoclavicular ligament and detach the anterior part from the sternum; sweep artery and plexus off the posterior part and disarticulate it, staying on bone to spare T1; divide bands and any cervical rib; drain.
+8. Supraclavicular (arterial; full scalenectomy and neurolysis, but plexus traction): incision two finger-breadths above the clavicle; divide omohyoid, reflect the scalene fat pad; divide scalenus anterior from the tubercle and excise it to its origin; neurolysis; detach scalenus medius; divide the rib behind (finger on the plexus) and in front, medial to the tubercle and behind the vein.
+
+!fig s2_uncv_scale | Original chart for these notes of the ulnar conduction thresholds in TSRA Clinical Scenarios ch. 17, case value marked.
+
+**Curveballs.**
+- If a mechanic has an acutely dusky hand, absent pulse, digital petechiae, a similar episode last month and arm claudication, then arterial TOS with an embolising post-stenotic aneurysm: CT angiography; thrombolysis or thrombectomy first, anticoagulate, then decompress and resect the aneurysm with a bypass or interposition graft.
+- If a young pitcher has acute arm swelling and axillosubclavian clot, then Paget-Schroetter syndrome: venogram, thrombophilia screen, catheter-directed tPA via the basilic vein, heparin then warfarin, and decompression after 3 months of warfarin if compression persists; failed lysis means open thrombectomy and decompression in the same admission, or lifelong anticoagulation if he declines.
+- If symptoms return six months after transaxillary resection, then separate true recurrence (relief, then scar) from false (never better: wrong diagnosis or operation, such as the second rib removed); image; physiotherapy first; if reoperating, the chapter prefers a high posterior thoracoplasty approach (incision between spine and scapula through trapezius, rhomboids and serratus posterior; rib removed to its head; neurolysis; T1 to T3 sympathectomy, watching the stellate ganglion).
+
+**Pearls and pitfalls.**
+- A clinical diagnosis; no test confirms it.
+- Physiotherapy first for neurogenic TOS.
+- Excise a segment of scalenus anterior rather than just detaching it.
+- Arterial and venous TOS mean early surgery.
+- Most patients improve and return to work; do not dismiss them as drug-seeking.
+
+**Where the notes differ.**
+- Shares: 95, 5 and 1% here; over 95, 3 and 1% in Thoracic 19 "Thoracic outlet syndrome (TSRA ch. 28)".
+- Venous timing: the chapter decompresses after 3 months of warfarin; Thoracic 19 "First rib resection for thoracic outlet syndrome: the approaches compared" (Teijink 2023) favours early decompression after thrombolysis.
+- Physiotherapy: 4 to 6 weeks here; 3 to 6 months in the Thoracic 19 FRCS Atlas additions (not checked).
+- Choice of approach: the chapter's split (transaxillary for neurogenic and venous, supraclavicular for arterial) is the one Thoracic 19 corrected after Teijink 2023 (any approach for any type).
+- Redo: the chapter prefers the posterior approach; Teijink notes a transaxillary first operation leaves the neck free for a supraclavicular redo.
+- New to the notes: the ulnar conduction thresholds and the stepwise transaxillary and posterior operations.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 17, "Thoracic outlet syndrome", by Roman V. Petrov and Kaj H. Johansen, pp. 140 to 146 (Tobin's uploaded copy, read in full). Thresholds and shares carry no specific reference; suggested readings (Osgood and Lum; Humphries and Freischlag, Rutherford's Vascular Surgery 9th ed.): cited by the chapter; not read.
+
+## Viva case: symptomatic neonatal CPAM of the left lower lobe (TSRA Clinical Scenarios ch. 90)
+
+Added 18 December 2026. Tests CPAM types, antenatal risk, resection timing, and look-alikes.
+
+**The case.** A 2-day-old, 3.4 kg boy in respiratory failure and cyanosed; antenatal scans showed multiple left lower lobe cysts; CXR a gas-filled shadow with a slightly flattened left diaphragm. CT: 7 cm multicystic LLL lesion, no systemic artery, no other anomalies.
+
+**What the examiner wants, in order.**
+1. Differential: CPAM (commonest), bronchogenic cyst, lobar emphysema, sequestration, bronchiectasis, pneumatocele, foregut cyst, CDH.
+2. History: hydrops or polyhydramnios antenatally mark severity; after birth tachypnoea, hypoxaemia, hypercarbia, poor feeding, ventilation; later, recurrent chest infections. Look for chest asymmetry and hyperresonance; check for cardiac, gut and renal anomalies; microarray if suspicious.
+3. Types (re-sorted by cyst size): 0 (1 to 3%) tiny cysts under 0.5 cm from trachea or bronchi, diffuse, usually lethal; 1 (50 to 70%) one or more cysts 3 to 10 cm from distal bronchi, mass effect, malignant potential; 2 (15 to 20%) cysts 0.5 to 2 cm with solid parts from terminal bronchioles, anomalies in 60% (heart, intestinal atresia, renal agenesis, CDH, pectus) that set the prognosis; 3 (5 to 10%) solid with cysts under 0.5 cm from acini, whole lobes, distress or neonatal death; 4 (5 to 10%) large 5 to 10 cm alveolar cysts, tension pneumothorax or infection, linked to pleuropulmonary blastoma.
+4. Antenatal scan (second trimester): macrocystic (over 5 mm, anechoic) or microcystic (hyperechoic); mass over half the chest is ominous. CVR (lesion volume divided by head circumference) over 1.6 predicts hydrops, respiratory failure and early intervention. About half regress before birth but most persist.
+5. Postnatal: CXR for every antenatally diagnosed baby; CT confirms and separates from other lesions; CT angiography shows the systemic artery of a sequestration; MRI less studied.
+6. Decision: symptomatic means early resection, curative. Lobectomy rather than lung-sparing resection (margins are unclear; residual disease risks infection and malignancy); compensatory growth follows. Multilobar: segmentectomies or pneumonectomy.
+7. Operation: single-lung ventilation (mainstem intubation in a neonate); posterolateral thoracotomy, 5th or 6th space (VATS for small peripheral lesions); complete fissures; divide arteries, veins, then bronchus.
+
+**Curveballs.**
+- If hydrops at 22 weeks (IVC compression, cardiac displacement; usually CVR over 1.6): high mortality. Maternal betamethasone first; then thoracocentesis, thoracoamniotic shunt or fetal thoracotomy; early delivery in a centre with ECMO; fetal echo.
+- If asymptomatic at birth: 40 to 60% regress; early surgery is debated. Observe with CT and operate at about 6 months; resect in infancy if large, bilateral or multifocal, infected, or with pneumothorax. Overall consensus leans to resection for infection and malignancy risk.
+- If a 3-year-old has weight loss, tension pneumothorax and a 6 cm solid RUL mass that proves malignant: pleuropulmonary blastoma; up to 30% are purely cystic and can be indistinguishable from type 4 CPAM; pneumothorax may be the first sign. Type 1 has a weak link with adenocarcinoma in situ.
+- If a 10-year-old has recurrent LLL pneumonia and a mass fed from the aorta below the diaphragm: sequestration (older, subtler); systemic supply (abdominal or thoracic aorta, even subclavian or coronary), intralobar or extralobar; resect after 3 to 4 weeks of antibiotics if infected.
+
+**Pearls and pitfalls.**
+- Lobectomy is standard when symptomatic.
+- Fetal echo in hydrops and type 2 lesions.
+- Malignant potential of the unresected asymptomatic lesion remains disputed.
+
+**Where the notes differ.**
+- Type figures: chapter type 1 cysts 3 to 10 cm, type 4 5 to 10%, anomalies 60% in type 2; t19, "Congenital lung disease (TSRA ch. 16)", gives type I cysts over 2 cm, type IV 10 to 15%, anomalies 18% overall. Both stated.
+- Fetal treatment: chapter starts with maternal betamethasone, then drainage or shunts, then fetal thoracotomy; t19 mentions only fetal lobectomy if hydrops is a risk. Both stated.
+- Asymptomatic timing: chapter about 6 months; t19 about 3 to 12 months, noting more infection after 7 months and 2 to 4% malignant transformation. Compatible.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 90, "Congenital Pulmonary Airway Malformation (CPAM)", by Stephanie N. Nguyen and Jennifer C. Romano, pp. 687 to 691 (Tobin's uploaded copy, read in full). Baird 2014 and David 2016 are cited by the chapter; not read.
+
+!fig s8_cpam_types | CPAM types 0 to 4 by cyst size and origin, with frequency and the feature that matters for each, plus the antenatal CVR threshold and the resection timing. Original drawing for these notes, after the classification and decision points in TSRA Clinical Scenarios ch. 90.

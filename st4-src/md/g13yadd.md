@@ -179,3 +179,40 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 
 - **AATS 2026 expert consensus on antithrombotic management of neonates and infants undergoing cardiac interventions** (published 5 May 2026; 34 statements: neonatal haemostasis, bypass and catheter procedures, shunts, conduits and baffles, coronary procedures, bridging). New. Affects "Paediatric cardiac intensive care" and the shunt obstruction line (heparin 50 to 100 units/kg then infusion): the document to check shunt and post-palliation antithrombotic lines against. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: a secondary list page only. No statements were read.
 - **ISHLT 2025 paediatric heart failure guideline** (update from 2014; 21 August 2025). New, title only; not read. Source: [ISHLT list](https://www.ishlt.org/list-pages/standards-guidelines). How read: list page (titles and dates only).
+
+## Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)
+
+Added 18 December 2026. Tests ECMO rescue, moving to a VAD, device choice by size, and cannulation pitfalls.
+
+**The case.** A 4-year-old, 19 kg boy with Kawasaki disease and giant coronary aneurysms (on enoxaparin and aspirin) has a STEMI from aneurysm thrombosis, is recanalised in the catheter lab, improves, then re-thromboses: EF 20% and ventricular arrhythmia resistant to amiodarone.
+
+**What the examiner wants, in order.**
+1. Shock type: cardiogenic here (exclude hypovolaemic, septic, mixed). Cool, tachycardic, hypoxic; may be on CPR or high-dose drugs.
+2. Rescue: VA ECMO, the commonest paediatric MCS: any size, central or peripheral, and the only option when hypoxaemia adds to pump failure. Indications include post-cardiotomy failure, ECPR, myocarditis, cardiomyopathy, arrhythmia, failure after congenital repair, bridge to transplant.
+3. Cannulation: neck (carotid and jugular) or, above about 15 kg, groin with a femoral "chimney" graft or distal perfusion catheter for the leg; central via an open sternotomy. Here: femoral VA with a chimney graft; organs recovered.
+4. Decompress the LA (septostomy, transseptal drain, or allow ejection); watch echo for a distended LV and pulmonary oedema.
+5. Next step with a good RV: move to a VAD. ECMO beyond about two weeks raises complications; as a bridge it brings more waiting-list deaths and worse post-transplant survival. A VAD unloads better (more recovery and explant), has fewer complications and improves bridging, and lowers the PEDIMACS profile before a durable device.
+6. Device by size and time: short-term (weeks) PediMag (under 10 kg, 0.4 to 1.7 L/min), CentriMag (2 to 10 L/min), Rotaflow (BSA under 1.3 m²), Impella 2.5 (BSA 0.6 to 1.3) and 5.0 (over 1.2), TandemHeart (over 1.3, up to 5 L/min; LA inflow via transseptal femoral cannula, better unloading than Impella). Right side: ECMO, Impella RP, TandemHeart. Durable for chronic failure at PEDIMACS worse than 3: Berlin Heart EXCOR (all sizes; pneumatic paracorporeal pumps 10 to 80 mL; LV apex or LA inflow, aortic outflow; allows extubation and walking); in bigger children intracorporeal pumps or the SynCardia TAH after CT "fit-testing" (HVAD used down to BSA 0.6 m²).
+7. Implant: EXCOR on bypass with arrest, cannulas tunnelled out (some run them on a CentriMag for a few days first); intracorporeal pumps: apical ring, core, pump, outflow to ascending aorta.
+
+**Curveballs.**
+- If asked PEDIMACS: 1 critical shock, 2 progressive decline, 3 stable on inotropes, 4 resting symptoms, 5 exertion intolerant, 6 exertion limited, 7 advanced NYHA III.
+- If the child has a single ventricle: failure can occur at any stage; after Fontan it may be ventricular (systemic) or "Fontan" (pulmonary-side) failure; Fontan patients are the likeliest VAD candidates.
+- If asked about anticoagulation: heparin (or bivalirudin) for ECMO and centrifugal pumps; EXCOR needs more, with two or more antiplatelet drugs (heparin replaceable by bivalirudin, enoxaparin or warfarin); intracorporeal pumps need warfarin plus antiplatelet.
+- If asked about destination therapy or complications: muscular dystrophy, incurable cancer, some graft failures; bleeding, thrombosis, stroke, infection.
+- If asked about new devices: the Infant Jarvik 2015 (NHLBI programme) got an FDA IDE for PumpKIN against EXCOR, being redesigned as single-arm when the chapter was written.
+
+**Pearls and pitfalls.**
+- Size the carotid cannula to the artery.
+- An arterial cannula pushed too far can block the arch, injure the wall or turn retrograde onto the aortic valve (AR).
+- After an LVAD, prevent RV failure: nitric oxide, inotropes, careful fluids, early RVAD.
+- Point the apical inflow away from the septum to prevent suction events.
+
+**Where the notes differ.**
+- Outcomes: chapter gives 40 to 50% survival to discharge on cardiac ECMO (about 90% after discharge); g13, "Paediatric mechanical circulatory support", gives EXCOR IDE (90% to transplant or explant against 67 to 75% for ECMO controls). Different end points.
+- HVAD: the chapter lists it as a current device; c15 notes carry an unchecked memory flag that it was withdrawn from sale in 2021 (c15, "Memory, not from this source" line). Not resolved here; check before quoting it.
+- The printed page itself (PDF p. 666, checked) gives no end-organ examples after "include:".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 86, "Pediatric mechanical circulatory support", by Aditya Sengupta and Raghav A. Murthy, pp. 664 to 671 (Tobin's uploaded copy, read in full). Adachi 2018 (PumpKIN status) is cited by the chapter; not read.
+
+!fig s8_pmcs_ladder | Paediatric MCS: ECMO to rescue, short-term VAD to unload and down-grade PEDIMACS, durable device by size. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 86.

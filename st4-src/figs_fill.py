@@ -14802,6 +14802,2498 @@ def f99_patency_evidence():
     return svg(h1 + h2 + h3 + h4, b)
 
 
+# ---- figs_S1.py
+
+
+
+def _s1_s1_rect(x, y, w, h, cls, rx=9):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _s1_s1_card(x, y, w, h, title, lines, cls='b0', lh=16):
+    """Box with a bold left-aligned title and small left-aligned lines."""
+    out = _s1_s1_rect(x, y, w, h, cls)
+    ty = y + 20
+    if title:
+        out += T(x + 10, ty, title, 'f-h', 'start')
+        ty += lh + 3
+    for i, s in enumerate(lines):
+        out += T(x + 10, ty + i * lh, s, 'f-s', 'start')
+    return out
+
+
+def _s1_s1_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+# ------------------------------------------------------------------ 1 N2 found at four moments (ch. 1, 2, 7)
+
+def s1_n2_found():
+    """When N2 disease turns up, and what TSRA Clinical Scenarios ch. 1, 2 and 7 advise at each point."""
+    b = T(12, 22, 'N2 disease: what to do depends on when you find it', 'f-h', 'start')
+    # timeline strip
+    y0 = 46
+    b += line(30, y0, 690, y0) + f'<line x1="680" y1="{y0}" x2="694" y2="{y0}" class="f-l" marker-end="url(#ah)"/>'
+    marks = [(95, '1 before operating'), (270, '2 frozen, hilum untouched'), (455, '3 hilum dissected'), (620, '4 final pathology')]
+    for x, lab in marks:
+        b += f'<circle cx="{x}" cy="{y0}" r="6" class="f-b1"/>' + T(x, y0 + 22, lab, 'f-s')
+    b += T(30, y0 - 8, 'earlier is better', 'f-s', 'start') + T(690, y0 - 8, 'fewer options', 'f-s', 'end')
+    w, h1, h2 = 345, 128, 108
+    ya, yb = 86, 86 + h1 + 12
+    b += _s1_s1_card(10, ya, w, h1, '1  Proven before the operation',
+                  ['Single station, not bulky, fit: induction therapy,',
+                   'restage the mediastinum, resect if it has cleared',
+                   'Persistent N2 after induction: resection does not help',
+                   'Bulky or several stations, N3, sulcus tumour, or',
+                   'chest wall T3 with N2: chemoradiotherapy, durvalumab'], 'b1')
+    b += _s1_s1_card(365, ya, w, h1, '2  Frozen section positive, hilum untouched',
+                  ['The time to find it: stop before the hilum, give',
+                   'induction therapy, come back to clean planes (ch. 1)',
+                   'Left upper lobe with stations 5 and 6 only: some',
+                   'resect anyway, as survival is close to N1 (ch. 1, 7)',
+                   'Right-sided tumour with 5 or 6 nodes: possible N3'], 'ok')
+    b += _s1_s1_card(10, yb, w, h2, '3  Found after the hilum is dissected',
+                  ['Self-inflicted: nodes should have gone first',
+                   'Finish the lobectomy if R0 is possible, with a',
+                   'complete node dissection (ch. 1 and 2)',
+                   'Adjuvant chemotherapy; ch. 2 adds radiotherapy'], 'warn')
+    b += _s1_s1_card(365, yb, w, h2, '4  Found only on final pathology',
+                  ['Clinical stage I upstaged to N2 (occult N2 is',
+                   '8 to 15% in ch. 1): adjuvant chemotherapy, plus',
+                   'mediastinal radiotherapy if not already',
+                   'irradiated (ch. 2)'], 'b0')
+    yc = yb + h2 + 14
+    b += _s1_s1_card(10, yc, 700, 104, 'What these notes add since the 2020 chapters',
+                  ['TNM 9: N2a is one station, N2b more than one; T1 N2a is stage IIB, T3 N2a IIIA (Thoracic 16)',
+                   'ESMO 2025: perioperative chemo-immunotherapy for EGFR- and ALK-negative stage II to III; the MDT',
+                   'chooses surgery or chemoradiotherapy for N2 (Thoracic 4 and Thoracic 9)',
+                   'Lung ART: postoperative radiotherapy gave no disease-free survival gain (Thoracic 6)'], 'track')
+    return svg(yc + 114, b)
+
+
+# ------------------------------------------------------------------ 2 superior sulcus pathway (ch. 2)
+
+def s1_sulcus_pathway():
+    """Superior sulcus tumour: work-up, limits, induction, resection and incision by site."""
+    b = T(12, 22, 'Superior sulcus tumour: induction chemoradiotherapy, then en bloc resection', 'f-h', 'start')
+    cx, bw = 210, 400
+    x0 = cx - bw / 2
+    steps = [
+        (['Apical mass with shoulder and arm pain'], 'b1', 36),
+        (['Examine: Horner syndrome, C8 and T1 sensation and power,', 'arm pulses and swelling, supraclavicular nodes'], 'b0', 50),
+        (['PET-CT skull base to knees, brain MRI;', 'MRI of plexus, foramina and cord; contrast CT if vessels'], 'b0', 50),
+        (['Tissue and nodes: CT-guided biopsy, bronchoscopy,', 'mediastinoscopy (Chamberlain if 5 or 6 suspicious)'], 'b0', 50),
+        (['N0 to N1: concurrent platinum doublet', 'with 45 to 50 Gy (cisplatin and etoposide preferred)'], 'ok', 50),
+        (['Repeat PET-CT: response, no new disease'], 'b0', 36),
+        (['En bloc lobectomy with ribs, one beyond each side;', '2 cm margins; frozen section of bronchus and wall;', 'node dissection; intercostal flap to the stump'], 'ok', 66),
+        (['Adjuvant cisplatin doublet'], 'b1', 36),
+    ]
+    y = 40
+    for i, (lines, cls, h) in enumerate(steps):
+        b += box(x0, y, bw, h, lines, cls, 'f-s' if len(lines) > 1 else 'f-h')
+        if i < len(steps) - 1:
+            b += arrow(cx, y + h, cx, y + h + 16)
+        y += h + 16
+    ybot = y - 16
+    # stop box beside the staging step
+    xs, sw = 430, 280
+    b += _s1_s1_card(xs, 40, sw, 112, 'No resection if',
+                  ['roots above C8, or the cord, involved',
+                   'more than two vertebral bodies invaded',
+                   'N2 or N3: chemoradiotherapy instead',
+                   '(and no induction without tissue)'], 'warn')
+    b += arrow(x0 + bw, 249, xs, 130, dash=True)
+    b += _s1_s1_card(xs, 170, sw, 92, 'Cost of the roots',
+                  ['T1: numb inner arm, acceptable',
+                   'C8: forearm and hand weakness,',
+                   'claw hand (Klumpke); often refused'], 'b1')
+    b += _s1_s1_card(xs, 280, sw, 172, 'Incision by site',
+                  ['Posterior (Shaw-Paulson): posterolateral,',
+                   'carried up between scapula and spine;',
+                   'posterior wall, roots, and vertebra with',
+                   'a spinal surgeon',
+                   'Anterior (Dartevelle, or Grunenwald which',
+                   'keeps the clavicle): subclavian vessels;',
+                   'ligate the vein, rejoin or graft the artery,',
+                   'anticoagulate for 6 months'], 'b0')
+    b += _s1_s1_card(xs, 470, sw, 72, 'Reconstruct the wall if',
+                  ['anterior, over 5 cm, or the', 'scapula tip could catch'], 'track')
+    hh = max(ybot, 542) + 12
+    return svg(hh, b)
+
+
+# ------------------------------------------------------------------ 3 second tumour nodule (ch. 2)
+
+def _s1_s1_lungs(x, y, gap=282):
+    """Two schematic lungs seen from the front, patient's right on the left."""
+    out = ''
+    r = (f'M{x + 118} {y + 14} C{x + 70} {y + 10} {x + 22} {y + 70} {x + 14} {y + 150} '
+         f'C{x + 10} {y + 196} {x + 40} {y + 214} {x + 80} {y + 204} C{x + 108} {y + 198} {x + 126} {y + 196} {x + 132} {y + 190} '
+         f'L{x + 132} {y + 30} C{x + 132} {y + 20} {x + 126} {y + 14} {x + 118} {y + 14} Z')
+    out += _s1_s1_path(r, 'f-b0')
+    lx = x + gap
+    l_ = (f'M{lx - 118} {y + 14} C{lx - 70} {y + 10} {lx - 22} {y + 70} {lx - 14} {y + 150} '
+          f'C{lx - 10} {y + 196} {lx - 40} {y + 214} {lx - 80} {y + 204} C{lx - 108} {y + 198} {lx - 126} {y + 196} {lx - 132} {y + 190} '
+          f'L{lx - 132} {y + 30} C{lx - 132} {y + 20} {lx - 126} {y + 14} {lx - 118} {y + 14} Z')
+    out += _s1_s1_path(l_, 'f-b0')
+    # fissures (schematic): right oblique and horizontal, left oblique
+    out += _s1_s1_path(f'M{x + 120} {y + 60} L{x + 30} {y + 190}', 'f-dash')
+    out += _s1_s1_path(f'M{x + 18} {y + 110} L{x + 85} {y + 110}', 'f-dash')
+    out += _s1_s1_path(f'M{lx - 120} {y + 60} L{lx - 30} {y + 190}', 'f-dash')
+    out += T(x + 40, y + 70, 'upper', 'f-s') + T(x + 36, y + 140, 'middle', 'f-s') + T(x + 124, y + 186, 'lower', 'f-s', 'end')
+    out += T(lx - 40, y + 70, 'upper', 'f-s') + T(lx - 108, y + 168, 'lower', 'f-s')
+    out += T(x + 70, y + 236, 'Right lung', 'f-s') + T(lx - 70, y + 236, 'Left lung', 'f-s')
+    return out
+
+
+def s1_second_nodule():
+    """A second tumour nodule: site, category as the chapter gives it, and the plan (N0 to N1 assumed)."""
+    b = T(12, 22, 'A second tumour nodule: where it lies sets the T or M category and the plan', 'f-h', 'start')
+    lx, ly = 10, 44
+    b += _s1_s1_lungs(lx, ly)
+    # primary in the right lower lobe (schematic: medial to the oblique line); second nodules
+    px, py = lx + 104, ly + 150
+    b += f'<circle cx="{px}" cy="{py}" r="11" class="f-warn"/>' + T(px, py + 4, 'P', 'f-n')
+    pts = [('A', lx + 112, ly + 118), ('B', lx + 58, ly + 46), ('C', lx + 230, ly + 120)]
+    for lab, x, y in pts:
+        b += f'<circle cx="{x}" cy="{y}" r="9" class="f-b1"/>' + T(x, y + 4, lab, 'f-n')
+    b += T(lx, ly + 260, 'P: primary (right lower lobe).', 'f-s', 'start')
+    b += T(lx, ly + 276, 'A: same lobe. B: other lobe, same lung.', 'f-s', 'start')
+    b += T(lx, ly + 292, 'C: other lung. Lobes schematic only.', 'f-s', 'start')
+    # table
+    x0, y = 296, 42
+    cw = [88, 100, 226]
+    b += T(x0 + 6, y + 14, 'Site', 'f-h', 'start') + T(x0 + cw[0] + 6, y + 14, 'Category', 'f-h', 'start') + T(x0 + cw[0] + cw[1] + 6, y + 14, 'Plan in the chapter', 'f-h', 'start')
+    rows = [
+        ('A', ['T3'], ['Lobectomy, then adjuvant', 'chemotherapy'], 'ok', 44),
+        ('B', ['T4'], ['Lobectomy for the larger, wedge or', 'segment for the smaller if lung', 'function allows; never an', 'unplanned pneumonectomy'], 'b0', 78),
+        ('C, one', ['Second primary', 'or M1a'], ['Mediastinoscopy first. Negative:', 'two primaries; resect the smaller,', 'then the larger. Positive: treat', 'as metastatic, chemotherapy'], 'b1', 78),
+        ('C, several', ['Metastatic'], ['Non-surgical (the chapter writes', 'M1c; see the text)'], 'warn', 44),
+        ('Other type', ['Separate', 'primaries'], ['Stage and treat each tumour', 'on its own'], 'track', 44),
+    ]
+    y += 24
+    for site, cat, plan, cls, h in rows:
+        b += _s1_s1_rect(x0, y, sum(cw), h, cls, 6)
+        b += T(x0 + 6, y + 18, site, 'f-h', 'start')
+        b += T(x0 + cw[0] + 6, y + 18, cat, 'f-s', 'start')
+        b += T(x0 + cw[0] + cw[1] + 6, y + 18, plan, 'f-s', 'start')
+        y += h + 6
+    y = max(y, ly + 300)
+    b += T(12, y + 18, 'Assumes N0 to N1 on mediastinal staging. TNM 8 categories as the chapter gives them; TNM 9 keeps them (Thoracic 16).', 'f-s', 'start')
+    return svg(y + 30, b)
+
+
+# ------------------------------------------------------------------ 4 sleeve failure (ch. 4)
+
+def s1_sleeve_failure():
+    """After sleeve lobectomy: breakdown, bronchovascular fistula and stricture, as the chapter manages them."""
+    b = T(12, 22, 'After a sleeve lobectomy: what fails, when, and what the chapter does', 'f-h', 'start')
+    b += box(230, 36, 260, 36, 'Sleeve lobectomy', 'b1', 'f-h')
+    b += arrow(290, 72, 130, 96) + arrow(360, 72, 360, 96) + arrow(430, 72, 590, 96)
+    b += _s1_s1_card(10, 98, 240, 70, 'Early: breakdown (about 1%)', ['fever, respiratory failure, necrosis', 'at bronchoscopy, bigger space'], 'warn')
+    b += _s1_s1_card(260, 98, 200, 70, 'Weeks: haemoptysis', ['bronchovascular fistula', 'until proved otherwise'], 'warn')
+    b += _s1_s1_card(470, 98, 240, 70, 'Late: stricture', ['narrowing at the', 'anastomosis'], 'b1')
+    b += arrow(130, 168, 130, 186)
+    b += _s1_s1_card(10, 188, 240, 96, 'First', ['big leak: tube into the other', 'main bronchus; small leak: both', 'lungs ventilated; chest drain,', 'broad-spectrum antibiotics'], 'b0')
+    b += arrow(360, 168, 360, 186)
+    b += _s1_s1_card(260, 188, 200, 136, 'Theatre now', ['left DLT placed by', 'bronchoscope (spare the', 'anastomosis); sternotomy', 'for proximal artery control;', 'completion pneumonectomy;', 'no embolisation'], 'warn')
+    b += arrow(590, 168, 590, 186)
+    b += _s1_s1_card(470, 188, 240, 70, 'Dilate', ['balloon dilatation; rarely', 'debridement or laser'], 'ok')
+    b += arrow(130, 284, 130, 302)
+    rows = [('Dehiscence 5 mm or less, covered,', 'little leak: drain alone', 'ok'),
+            ('Early, healthy tissue: debride,', 'mobilise, rejoin and cover', 'b0'),
+            ('Larger, or ongoing leak or soiled', 'space: completion pneumonectomy', 'warn')]
+    y = 304
+    for a, c, cls in rows:
+        b += box(10, y, 240, 44, [a, c], cls, 'f-s')
+        y += 50
+    b += _s1_s1_card(270, 354, 440, 100, 'Prevention in the chapter',
+                  ['release the ligament and pericardium for tension',
+                   'interrupted absorbable sutures, knots outside, on cartilage',
+                   'test to 25 cmH2O; flap between anastomosis and artery,',
+                   'not a full wrap (a calcified wrap strictures)'], 'track')
+    return svg(y + 4, b)
+
+
+# ------------------------------------------------------------------ 5 carcinoid (ch. 5)
+
+def s1_carcinoid_choice():
+    """Bronchial carcinoid decision points from the chapter, with the ENETS 2025 grades in these notes."""
+    b = T(12, 22, 'Bronchial carcinoid: resection is the treatment, even with nodes', 'f-h', 'start')
+    b += box(160, 36, 400, 50, ['Smooth, homogeneous, well-defined lesion; FDG-cold;', 'younger patient (peaks 30s and 50s)'], 'b1', 'f-s')
+    b += arrow(360, 86, 360, 102)
+    b += box(160, 104, 400, 50, ['Contrast CT, bronchoscopy, lung function; biopsy optional', 'if fit and typical (frozen section cannot grade it)'], 'b0', 'f-s')
+    xs = [10, 190, 370, 550]
+    for x in xs:
+        b += arrow(360, 154, x + 80, 180)
+    cw = 160
+    heads = [('Any site, N0', 'ok'), ('Hilar nodes, or over', 'b1'), ('Polypoid, purely', 'b1'), ('Flushing, diarrhoea', 'warn')]
+    heads2 = ['', '50 with central lesion', 'endobronchial, typical', 'or Cushing features']
+    for i, x in enumerate(xs):
+        b += _s1_s1_rect(x, 182, cw, 46, heads[i][1])
+        b += T(x + cw / 2, 201, heads[i][0], 'f-h') + (T(x + cw / 2, 218, heads2[i], 'f-h') if heads2[i] else '')
+    bodies = [
+        ['Anatomical resection with', 'node sampling: lobectomy,', 'sleeve to save lung', '', 'ENETS 2025: anatomical', 'for most [3, A]; wedge or', 'segment only in stage I', 'typical [5, C]'],
+        ['Likely atypical: EBUS', 'If N2: brain MRI, abdominal', 'CT, somatostatin imaging', 'No distant disease:', 'resect anyway', '', 'ENETS: adjuvant only to', 'consider for pN2 atypical'],
+        ['Bronchoscopic resection', 'with lifelong bronchoscopy,', 'CT and EBUS; risk of', 'stricture; not for', 'atypical. Or a bronchial', 'sleeve for a lasting cure', 'Notes: intraluminal under', '20 mm did well (Reuling)'],
+        ['Carcinoid syndrome', 'nearly always means', 'liver metastases:', '24-hour urine 5-HIAA', 'Cushing: serum ACTH;', 'bronchial carcinoid is the', 'commonest ectopic ACTH', 'source'],
+    ]
+    for i, x in enumerate(xs):
+        b += arrow(x + cw / 2, 228, x + cw / 2, 244)
+        b += _s1_s1_rect(x, 246, cw, 156, 'track')
+        b += T(x + 8, 264, bodies[i], 'f-s', 'start')
+    b += _s1_s1_card(10, 414, 700, 62, 'Grade on the resection, not the biopsy (WHO, per 2 mm², Thoracic 5)',
+                  ['Typical: under 2 mitoses, no necrosis.  Atypical: 2 to 10 mitoses and/or necrosis.  Small biopsy: "carcinoid, NOS".'], 'b0')
+    b += T(12, 496, 'Chemotherapy, if needed, follows small-cell regimens; radiotherapy rarely helps (chapter). ENETS grades from Thoracic 5.', 'f-s', 'start')
+    return svg(506, b)
+
+
+# ------------------------------------------------------------------ 6 chest wall spot diagnoses (ch. 6)
+
+def s1_chest_wall_signs():
+    """Chest wall tumours by age, clue and imaging sign, with treatment, as the chapter presents them."""
+    b = T(12, 22, 'Chest wall tumours: the clue in the stem usually gives the diagnosis', 'f-h', 'start')
+    items = [
+        ('Fibrous dysplasia', 'ok', ['20s to 30s, posterolateral rib', 'ground-glass centre, thin cortex', 'excise only if painful']),
+        ('Osteochondroma', 'ok', ['20s, men 3:1, costochondral', 'capped stalk, stippled calcium', 'excise if growing or unsure']),
+        ('Chondroma', 'ok', ['20 to 40, lytic, sclerotic rim', 'cannot be told from sarcoma', 'excise 2 cm; 4 cm if malignant']),
+        ('Desmoid', 'b1', ['teens to 30s; Gardner, trauma,', 'thoracotomy; often painful', '4 cm margin, radiotherapy']),
+        ('Haemangioma, child', 'ok', ['bright on T2 MRI', 'do not biopsy (bleeds)', 'operate only if complicated']),
+        ('Plasmacytoma', 'b1', ['men 60 to 70, pain, no mass', 'calcium up, Bence-Jones', 'biopsy, marrow, radiotherapy']),
+        ('Chondrosarcoma', 'warn', ['30 to 60, old trauma, hard,', 'fixed; lytic and sclerotic', 'wide excision; radio-resistant']),
+        ('Osteosarcoma', 'warn', ['after radiotherapy or Paget;', 'sunburst, Codman, ALP up', 'chemotherapy, then excision']),
+        ('Ewing sarcoma', 'warn', ['boys 10 to 15, painful, fast', 'onion-skin periosteum', 'chemotherapy, then excision']),
+        ('Askin tumour', 'warn', ['adolescent, pleural mass;', 'NSE-positive small round cells', 'as Ewing; 16% at 5 years']),
+        ('MFH', 'warn', ['50s to 70s, painless, grows', 'along fascial planes', 'wide excision; 38% at 5 years']),
+        ('Rhabdomyosarcoma', 'warn', ['children and adolescents', 'chemotherapy first: 75% against', '25% with surgery alone']),
+    ]
+    cols, w, h, gx, gy = 3, 226, 84, 11, 10
+    y0 = 36
+    for i, (name, cls, lines) in enumerate(items):
+        r, c = divmod(i, cols)
+        x = 10 + c * (w + gx)
+        y = y0 + r * (h + gy)
+        b += _s1_s1_rect(x, y, w, h, cls)
+        b += T(x + 10, y + 20, name, 'f-h', 'start')
+        b += T(x + 10, y + 38, lines, 'f-s', 'start')
+    yl = y0 + 4 * (h + gy) + 6
+    b += _s1_s1_rect(10, yl, 16, 14, 'ok', 3) + T(32, yl + 12, 'benign', 'f-s', 'start')
+    b += _s1_s1_rect(100, yl, 16, 14, 'b1', 3) + T(122, yl + 12, 'benign but recurs, or systemic', 'f-s', 'start')
+    b += _s1_s1_rect(330, yl, 16, 14, 'warn', 3) + T(352, yl + 12, 'malignant: 2 to 4 cm margins', 'f-s', 'start')
+    b += T(12, yl + 36, 'Biopsy in the line of the later resection. MFH is the older name; these notes use pleomorphic sarcoma.', 'f-s', 'start')
+    return svg(yl + 48, b)
+
+
+# ------------------------------------------------------------------ 7 metastasectomy route (ch. 8)
+
+def s1_metastasectomy_route():
+    """Bilateral lung and liver metastases: selection, order of operations, approaches, and repeat resection."""
+    b = T(12, 22, 'Lung and liver metastases: select, do the liver first, then clear both lungs', 'f-h', 'start')
+    # left flow
+    fx, fw = 10, 330
+    flow = [
+        (['Selection: primary controlled (R0, no local', 'recurrence); every lesion resectable; reserve'], 'b1', 50),
+        (['Suspicious nodes: EBUS or mediastinoscopy;', 'positive nodes weaken the case for surgery'], 'b0', 50),
+        (['Chemotherapy; lung nodules stable,', 'liver lesion smaller and necrotic'], 'b0', 50),
+        (['Liver first (right hepatectomy);', 'CT again at one month'], 'b0', 50),
+        (['Both lungs at one sitting: VATS wedges with', '1 cm margins, bagged, frozen section; nodes'], 'ok', 50),
+    ]
+    y = 40
+    for i, (lines, cls, h) in enumerate(flow):
+        b += box(fx, y, fw, h, lines, cls, 'f-s')
+        if i < len(flow) - 1:
+            b += arrow(fx + fw / 2, y + h, fx + fw / 2, y + h + 14)
+        y += h + 14
+    yflow = y - 14
+    # right: approaches
+    ax, aw = 360, 350
+    b += T(ax, 52, 'Approach to both lungs', 'f-h', 'start')
+    rows = [
+        ('Sternotomy', 'both lungs at once', 'left lower lobe and back hard;', 'wound after radiotherapy'),
+        ('Staged thoracotomies', 'recovery between sides', 're-CT before the second;', 'two operations'),
+        ('Clamshell', 'both sides, one sitting', 'both internal mammaries lost;', 'more morbidity'),
+        ('VATS', 'less pain, similar survival', 'no bimanual palpation;', 'may miss small nodules'),
+    ]
+    yy = 62
+    for name, pro, con1, con2 in rows:
+        b += _s1_s1_rect(ax, yy, aw, 54, 'track', 6)
+        b += T(ax + 8, yy + 20, name, 'f-h', 'start')
+        b += T(ax + 8, yy + 38, pro, 'f-s', 'start')
+        b += T(ax + 176, yy + 20, con1, 'f-s', 'start') + T(ax + 176, yy + 38, con2, 'f-s', 'start')
+        yy += 60
+    # bottom: repeat resection bars (from zero)
+    yb = max(yflow, yy) + 26
+    b += T(12, yb, 'After repeat metastasectomy: 5-year survival by number of operations (series figures)', 'f-h', 'start')
+    bx0, span = 230, 380
+    data = [('two metastasectomies', 60, 'ok'), ('three', 33, 'b1'), ('four or more', 38, 'b1'),
+            ('2-year survival once unresectable', 19, 'warn')]
+    yr = yb + 14
+    for lab, v, cls in data:
+        b += T(bx0 - 10, yr + 17, lab, 'f-s', 'end')
+        b += f'<rect x="{bx0}" y="{yr + 4}" width="{span}" height="18" rx="4" class="f-track"/>'
+        b += f'<rect x="{bx0}" y="{yr + 4}" width="{span * v / 100:.1f}" height="18" rx="4" class="f-{cls}"/>'
+        b += T(bx0 + span * v / 100 + 8, yr + 18, f'{v}%', 'f-n', 'start')
+        yr += 28
+    for v in (0, 50, 100):
+        b += T(bx0 + span * v / 100, yr + 12, f'{v}%', 'f-s')
+    b += T(12, yr + 34, 'All primaries; the chapter\'s series figures reflect selection, not the effect of surgery (PulMiCC: Thoracic 7).', 'f-s', 'start')
+    return svg(yr + 44, b)
+
+
+# ---- figs_S2.py
+
+
+
+def _s2_s2_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _s2_s2_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _s2_s2_num(x, y, n):
+    """A numbered step marker."""
+    return f'<circle cx="{x}" cy="{y}" r="11" class="f-b1"/>' + T(x, y + 5, str(n), 'f-n')
+
+
+# ------------------------------------------------------------------ 1 effusion triage (ch. 9)
+
+def s2_effusion_path():
+    """TSRA Clinical Scenarios ch. 9: from the diagnostic tap to the three management paths."""
+    b = T(12, 22, 'Effusion: the tap sorts it into three paths', 'f-h', 'start')
+    b += box(110, 34, 500, 52, ['Ultrasound-guided tap (stop at about 1.5 L): look, then protein, LDH,',
+                               'glucose, pH, cells, Gram stain, culture, cytology; Light\u2019s criteria'], 'b1')
+    b += arrow(250, 86, 125, 112) + arrow(360, 86, 360, 112) + arrow(470, 86, 595, 112)
+    xs = [(10, 230), (245, 230), (490, 220)]
+    heads = ['Transudate', 'Parapneumonic exudate', 'Malignant (cytology +)']
+    for (x, w), h in zip(xs, heads):
+        b += box(x, 114, w, 34, h, 'b0', 'f-h')
+    # transudate column
+    b += box(10, 162, 230, 52, ['Treat the cause: heart, renal', 'failure, nephrotic syndrome'], 'ok')
+    b += box(10, 226, 230, 88, ['Hepatic hydrothorax: serial', 'taps, diuretics, consider TIPS;', 'no chest tube (high output,', 'pleurocutaneous fistula)'], 'warn')
+    # parapneumonic column
+    para = [
+        (['Uncomplicated: antibiotics;', 'drain only if breathless'], 'ok', 52),
+        (['Pus or organisms: tube or', 'image-guided small drain'], 'b1', 52),
+        (['Incomplete drainage or lung', 'down: intrapleural fibrinolysis'], 'b1', 52),
+        (['Fails, trapped lung, or over', '2 to 3 weeks: VATS or open', 'decortication'], 'b0', 62),
+        (['Too sick to decorticate:', 'Eloesser flap'], 'warn', 44),
+    ]
+    y = 162
+    for i, (lines, cls, h) in enumerate(para):
+        b += box(245, y, 230, h, lines, cls)
+        if i < len(para) - 1:
+            b += arrow(360, y + h, 360, y + h + 12)
+        y += h + 12
+    # malignant column
+    b += box(490, 162, 220, 70, ['Lung re-expands after tap:', 'pleurodesis (talc, doxycycline,', 'bleomycin); drain 48 to 72 h'], 'ok')
+    b += box(490, 246, 220, 70, ['Trapped lung ("hydro-', 'pneumothorax"), or too frail:', 'indwelling pleural catheter'], 'b1')
+    b += box(490, 330, 220, 52, ['Pleurodesis fails:', 'indwelling catheter'], 'b1')
+    b += T(12, y + 18, ['UK practice (BTS 2023, Thoracic 11): pH and LDH decide drainage; fibrinolysis is tPA plus DNase;', 'indwelling catheter or pleurodesis is offered as a choice.'], 'f-s', 'start')
+    return svg(y + 46, b)
+
+
+# ------------------------------------------------------------------ 2 EPP air volumes (ch. 12)
+
+def s2_epp_volumes():
+    """TSRA Clinical Scenarios ch. 12: air aspirated after EPP to centre the mediastinum."""
+    items = [('Right EPP, men', 1000, 'b0'), ('Right EPP, women', 750, 'b0'),
+             ('Left EPP, men', 750, 'b1'), ('Left EPP, women', 500, 'b1')]
+    y, out = bars(items, ' mL', 1100, 'After EPP, air is aspirated to centre the mediastinum: more on the right, more in men', 220)
+    out += T(12, y + 8, 'Through a 14F catheter before closure (Sugarbaker technique, as given in the chapter). Not current UK practice: see MARS 2.', 'f-s', 'start')
+    return svg(y + 20, out)
+
+
+# ------------------------------------------------------------------ 3 thermal ablation depth (ch. 14)
+
+def s2_ablation_depth():
+    """TSRA Clinical Scenarios ch. 14: penetration depth of endobronchial thermal tools, schematic."""
+    b = T(12, 22, 'Endobronchial thermal tools for a bleeding airway: how deep each one reaches', 'f-h', 'start')
+    top = 70
+    px = 40  # pixels per mm, schematic
+    # airway wall band
+    b += _s2_s2_rect(10, top - 22, 700, 22, 'track', 2)
+    b += T(16, top - 7, 'airway lumen', 'f-s', 'start')
+    b += line(10, top, 710, top, 'f-l')
+    b += T(704, top + 16, 'mucosa surface', 'f-s', 'end')
+    for mm in (1, 2, 3, 4):
+        yy = top + mm * px
+        b += line(10, yy, 710, yy, 'f-grid') + T(704, yy - 4, f'{mm} mm', 'f-s', 'end')
+    cols = [(110, 'CO2 laser'), (330, 'Argon plasma'), (550, 'Nd:YAG / Nd:YAP laser')]
+    # CO2: 0.23 mm
+    x = cols[0][0]
+    d = 0.23 * px
+    b += _s2_s2_path(f'M{x - 40} {top} L{x + 40} {top} L{x} {top + d:.1f} Z', 'f-warn')
+    b += T(x, top + 34, '0.23 mm', 'f-n')
+    # APC: 1 to 2 mm
+    x = cols[1][0]
+    b += _s2_s2_path(f'M{x - 50} {top} L{x + 50} {top} L{x} {top + 2 * px} Z', 'f-b1')
+    b += _s2_s2_path(f'M{x - 45} {top} L{x + 45} {top} L{x} {top + 1 * px} Z', 'f-warn')
+    b += T(x + 58, top + 1 * px + 4, '1 mm', 'f-n', 'start') + T(x + 58, top + 2 * px + 4, '2 mm', 'f-n', 'start')
+    # Nd:YAG: variable, deeper
+    x = cols[2][0]
+    b += _s2_s2_path(f'M{x - 50} {top} L{x + 50} {top} L{x} {top + 3.6 * px} Z', 'f-dash')
+    b += _s2_s2_path(f'M{x - 40} {top} L{x + 40} {top} L{x} {top + 1.6 * px} Z', 'f-warn')
+    b += T(x + 30, top + 2.5 * px, 'variable depth', 'f-n', 'start')
+    for x, lab in cols:
+        b += T(x, top + 4.4 * px, lab, 'f-h')
+    yy = top + 4.4 * px + 20
+    notes = [['Long wavelength; shallow;', 'weak haemostasis'],
+             ['Good for oozing mucosa;', 'poor for a bleeding vessel'],
+             ['Flexible quartz fibre; best for', 'bleeding masses; can perforate']]
+    for (x, _), n in zip(cols, notes):
+        b += T(x, yy, n, 'f-s')
+    b += box(10, yy + 46, 700, 34, 'All thermal tools: inspired oxygen below 0.34 to prevent an airway fire (as given in the chapter)', 'warn')
+    b += T(12, yy + 98, ['Depths as stated in TSRA Clinical Scenarios ch. 14; Nd:YAG is drawn without a number because the', 'chapter gives none. Schematic.'], 'f-s', 'start')
+    return svg(yy + 124, b)
+
+
+# ------------------------------------------------------------------ 4 chylothorax timing and side (ch. 13)
+
+def s2_chyle_timing():
+    """TSRA Clinical Scenarios ch. 13: how long to wait, and which side to operate from."""
+    b = T(12, 22, 'Post-operative chylothorax: how long to wait, then which side', 'f-h', 'start')
+    x0, x1 = 210, 690
+    dmax = 16
+
+    def dx(d):
+        return x0 + (x1 - x0) * d / dmax
+    ya = 140
+    b += line(x0, ya, x1, ya)
+    for d in (0, 3, 5, 7, 14):
+        b += line(dx(d), ya, dx(d), ya + 5) + T(dx(d), ya + 19, f'day {d}', 'f-s')
+    # rows
+    b += T(200, 58, ['Most operations', '(redo coarctation)'], '', 'end')
+    b += _s2_s2_rect(dx(0), 44, dx(14) - dx(0), 26, 'b1', 4)
+    b += T((dx(0) + dx(14)) / 2, 62, 'conservative: drain, diet or TPN, fluids', 'f-s')
+    b += _s2_s2_rect(dx(14), 44, dx(16) - dx(14), 26, 'warn', 4)
+    b += T(dx(15), 62, 'act', 'f-n')
+    b += T(200, 100, ['After oesophagectomy', '(often malnourished)'], '', 'end')
+    b += _s2_s2_rect(dx(0), 86, dx(3) - dx(0), 26, 'b1', 4)
+    b += T(dx(1.5), 104, 'trial', 'f-s')
+    b += _s2_s2_rect(dx(3), 86, dx(16) - dx(3), 26, 'warn', 4)
+    b += T((dx(3) + dx(16)) / 2, 104, 'not sealed by day 3 to 5: operate early', 'f-s')
+    b += T(dx(7), ya + 34, 'risk rises after 1 week', 'f-s')
+    b += box(10, 178, 700, 34, 'At any time: over 1 L a day, immunosuppression or malnutrition lowers the threshold to intervene', 'warn')
+    # side decision
+    y = 228
+    b += box(10, y, 220, 44, ['Right-sided leak:', 'right chest, direct or mass'], 'ok')
+    b += box(250, y, 220, 44, ['Left-sided leak: localise first', '(lymphangiogram, VATS, cream)'], 'b1')
+    b += box(490, y, 220, 44, ['Bilateral, or leak', 'not found: right chest'], 'ok')
+    b += arrow(360, y + 44, 360, y + 64)
+    b += box(250, y + 66, 220, 44, ['Found: ligate or clip there;', 'not found: right mass ligation'], 'b1')
+    b += box(10, y + 66, 220, 96, ['Mass ligation: just above the', 'hiatus, all tissue between', 'azygos and oesophagus, on', 'the aorta; success over 90%'], 'b0')
+    b += box(490, y + 66, 220, 96, ['Still leaking: lymphangiogram', 'and embolisation (about 90%', 'once cannulated; cannulation', 'fails in up to 60%) or cisterna', 'disruption (up to 72%)'], 'b1')
+    b += T(12, y + 182, 'Malignant (lymphoma) chylothorax: treat the tumour; drain, pleurodesis, embolisation or shunt; no ligation.', 'f-s', 'start')
+    return svg(y + 194, b)
+
+
+# ------------------------------------------------------------------ 5 transmediastinal GSW sequence (ch. 16)
+
+def s2_gsw_sequence():
+    """TSRA Clinical Scenarios ch. 16: order of work in a bleeding, leaking transmediastinal gunshot wound."""
+    b = T(12, 22, 'Transmediastinal gunshot wound: the order of work', 'f-h', 'start')
+    steps = [
+        ('ATLS primary survey; drains on both sides; repeat film and FAST', 'b1'),
+        ('Heavy drain output, instability or massive leak: theatre (stable, low output: CT angiogram)', 'warn'),
+        ('Supine, prepped chin to toes; isolate with an endobronchial tube or blocker', 'b1'),
+        ('Clamshell; tie both internal mammary arteries; right atrial line if access is poor', 'b0'),
+        ('Stop the bleeding: stapled tractotomy of the lung track; great vessels controlled and repaired', 'b0'),
+        ('Airway: bronchoscopy; repair the trachea from the right chest (resect if near-circumferential)', 'b0'),
+        ('Oesophagus: oesophagoscopy, explore near the track; repair, buttress, drain widely', 'b0'),
+        ('Wash out; several drains; close', 'ok'),
+    ]
+    y = 40
+    for i, (s, cls) in enumerate(steps):
+        b += _s2_s2_rect(44, y, 666, 34, cls, 8)
+        b += _s2_s2_num(24, y + 17, i + 1)
+        b += T(56, y + 22, s, '', 'start')
+        if i < len(steps) - 1:
+            b += arrow(377, y + 34, 377, y + 44)
+        y += 44
+    b += box(44, y + 4, 666, 38, 'Green fluid from the left drain: diaphragm and viscus injury; repair through a low left thoracotomy', 'warn')
+    return svg(y + 52, b)
+
+
+# ------------------------------------------------------------------ 6 ulnar conduction (ch. 17)
+
+def s2_uncv_scale():
+    """TSRA Clinical Scenarios ch. 17: ulnar conduction velocity across the supraclavicular fossa."""
+    b = T(12, 22, 'Ulnar conduction across the supraclavicular fossa: the slower it is, the likelier surgery', 'f-h', 'start')
+    x0, x1, v0, v1 = 40, 690, 40, 100
+
+    def sx(v):
+        return x0 + (x1 - x0) * (v - v0) / (v1 - v0)
+    y = 84
+    b += _s2_s2_rect(sx(40), y, sx(55) - sx(40), 30, 'warn', 3)
+    b += _s2_s2_rect(sx(55), y, sx(85) - sx(55), 30, 'b1', 3)
+    b += _s2_s2_rect(sx(85), y, sx(100) - sx(85), 30, 'ok', 3)
+    b += T((sx(40) + sx(55)) / 2, y + 20, 'under 55: abnormal', 'f-s')
+    b += T((sx(55) + sx(85)) / 2, y + 20, 'slowed', 'f-s')
+    b += T((sx(85) + sx(100)) / 2, y + 20, 'over 85: normal', 'f-s')
+    for v in range(40, 101, 10):
+        b += line(sx(v), y + 30, sx(v), y + 36) + T(sx(v), y + 50, f'{v}', 'f-s')
+    b += T((x0 + x1) / 2, y + 70, 'metres per second', 'f-s')
+    b += line(sx(60), y - 34, sx(60), y + 30, 'f-dash')
+    b += T(sx(60) + 6, y - 26, 'under 60: most end up needing surgery (physiotherapy first)', 'f-s', 'start')
+    b += _s2_s2_path(f'M{sx(65)} {y - 4} l-7 -12 l14 0 Z', 'f-warn')
+    b += T(sx(65) + 10, y - 8, 'the case: 65', 'f-n', 'start')
+    b += T(12, y + 96, 'Distal velocities do not help. Scalene block relief and motor signs also push towards surgery.', 'f-s', 'start')
+    return svg(y + 106, b)
+
+
+# ------------------------------------------------------------------ 7 procurement sequence (ch. 19)
+
+def s2_procurement_order():
+    """TSRA Clinical Scenarios ch. 19: the shared heart-lung sequence around the cross-clamp."""
+    b = T(12, 22, 'Heart and lungs from one donor: the order around the cross-clamp', 'f-h', 'start')
+    b += _s2_s2_rect(12, 34, 14, 14, 'b0', 3) + T(32, 46, 'heart team', 'f-s', 'start')
+    b += _s2_s2_rect(112, 34, 14, 14, 'ok', 3) + T(132, 46, 'lung team', 'f-s', 'start')
+    b += _s2_s2_rect(212, 34, 14, 14, 'warn', 3) + T(232, 46, 'check before moving on', 'f-s', 'start')
+    left = [
+        ('Heparin (30,000 units in the chapter); wait', 'b0'),
+        ('Cannulas: aorta, and main PA with tip to the valve', 'b0'),
+        ('Prostaglandin E1 into the PA; warn of hypotension', 'ok'),
+        ('Tie SVC; hemi-transect IVC; open the appendage tip', 'b0'),
+        ('LV empty? Only then cross-clamp the aorta', 'warn'),
+    ]
+    right = [
+        ('Cardioplegia: root 60 to 80 mmHg, 2 L then 1 L more', 'b0'),
+        ('After arrest: Perfadex by gravity from about 1 m', 'ok'),
+        ('Half tidal volumes, FiO2 0.4, ice to both chests', 'ok'),
+        ('Clear return from all 4 veins; both lungs blanch', 'warn'),
+        ('Excise heart, then lungs; retrograde flush on table', 'ok'),
+    ]
+    y0 = 62
+    for col, (x, items) in enumerate(((10, left), (370, right))):
+        y = y0
+        for i, (s, cls) in enumerate(items):
+            n = i + 1 + col * 5
+            b += _s2_s2_rect(x + 30, y, 310, 40, cls, 8)
+            b += _s2_s2_num(x + 14, y + 20, n)
+            b += T(x + 40, y + 25, s, 'f-s', 'start')
+            if i < len(items) - 1:
+                b += arrow(x + 185, y + 40, x + 185, y + 52)
+            y += 52
+    b += arrow(350, y0 + 4 * 52 + 20, 364, y0 + 30, True)
+    b += T(12, y0 + 5 * 52 + 14, ['LV distends after the clamp: sucker into the left heart; if it persists, stop cardioplegia, release the clamp,', 'decompress by hand, re-clamp and add a vent.'], 'f-s', 'start')
+    return svg(y0 + 5 * 52 + 42, b)
+
+
+# ---- figs_S3.py
+
+
+
+def _s3_s3_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _s3_s3_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _s3_s3_elbow(x1, y1, x2, y2):
+    """Arrow that drops from (x1, y1), runs across, then drops into (x2, y2)."""
+    ym = (y1 + y2) / 2
+    return (line(x1, y1, x1, ym) + line(x1, ym, x2, ym) + arrow(x2, ym, x2, y2))
+
+
+# ------------------------------------------------------------------ 1 oesophageal cancer case (ch. 21)
+
+def s3_oes_case_flow():
+    """The oesophageal cancer viva case: stage group to first treatment, then the surprises at operation."""
+    b = T(12, 22, 'Oesophageal cancer case: stage decides the first move; be ready to stop at operation', 'f-h', 'start')
+    b += box(110, 36, 500, 58, ['Stage first: OGD and 6 to 8 biopsies, PET-CT, EUS with FNA of suspicious nodes;',
+                                'bronchoscopy for upper or mid tumours and SCC; laparoscopy for T3 or N+'], 'b1', 'f-s')
+    cols = [(10, ['HGD or T1a', '(selected superficial', 'T1b), N0'], ['EMR: staging and', 'treatment; ablate', 'residual Barrett\'s'], 'ok'),
+            (188, ['cT1b to T2 N0,', 'low risk (under 2 cm,', 'well differentiated)'], ['Oesophagectomy', 'first'], 'b0'),
+            (366, ['cT1b to T2 N+,', 'or cT3 to T4a', '(resectable)'], ['Neoadjuvant therapy;', 'PET-CT 4 to 6 weeks', 'after; then resect'], 'b0'),
+            (544, ['T4b, M1, cervical SCC', 'within 5 cm of the', 'cricopharyngeus, or unfit'], ['Definitive', 'chemoradiotherapy;', 'palliate dysphagia'], 'warn')]
+    for x, top, bot, cls in cols:
+        b += _s3_s3_elbow(360, 94, x + 83, 118)
+        b += box(x, 118, 166, 62, top, 'b1', 'f-s')
+        b += arrow(x + 83, 180, x + 83, 196)
+        b += box(x, 196, 166, 62, bot, cls, 'f-s')
+    y = 284
+    b += T(12, y, 'At operation: look for unresectability before committing', 'f-h', 'start')
+    rows = [(['Liver or peritoneal deposit,', 'frozen section positive'], ['Stop. Palliative chemoradiotherapy', '(laparoscopy first avoids a laparotomy)'], 'warn'),
+            (['Tumour stuck to the', 'membranous trachea'], ['Unresectable (T4b): stop; consider', 'dysphagia relief and a port'], 'warn'),
+            (['Stuck to the right inferior pulmonary', 'vein after the abdomen is done'], ['Committed: leave that segment (R2) with substernal', 'pull-up, or exclude, or shave and clip for radiotherapy'], 'b1')]
+    yy = y + 14
+    for left, right, cls in rows:
+        b += box(10, yy, 250, 48, left, 'b1', 'f-s')
+        b += arrow(260, yy + 24, 290, yy + 24)
+        b += box(290, yy, 420, 48, right, cls, 'f-s')
+        yy += 58
+    y = yy + 14
+    b += T(12, y, 'After operation', 'f-h', 'start')
+    b += box(10, y + 12, 340, 76, ['Day 4, neck red, saliva at the drain:', 'cervical leak. Open the wound at the bedside,', 'antibiotics and antifungal, keep feeding;', 'swallow once settled'], 'b0', 'f-s')
+    b += box(370, y + 12, 340, 76, ['Day 4, ventilated, septic, on fluids:', 'endoscopy now (not a scan). Black conduit:', 'resect it, cervical oesophagostomy, gastrostomy,', 'jejunostomy, close hiatus; rebuild months later'], 'warn', 'f-s')
+    b += T(12, y + 108, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 21 (2020). The chapter', 'f-s', 'start')
+    b += T(12, y + 125, 'favours neoadjuvant chemoradiotherapy; NICE NG83 and ESOPEC (in this tab) also support perioperative chemotherapy.', 'f-s', 'start')
+    return svg(y + 136, b)
+
+
+# ------------------------------------------------------------------ 2 perforation: side and stent (ch. 25)
+
+def s3_perf_side_stent():
+    """Oesophageal perforation: which incision for which level, and the stent suitability checks."""
+    b = T(12, 22, 'Perforation: the level picks the incision; four checks decide whether a stent can seal it', 'f-h', 'start')
+    # oesophagus column (schematic)
+    x0, w = 60, 34
+    tops = [(52, 132, 'Cervical'), (132, 252, 'Mid'), (252, 372, 'Distal')]
+    for y0, y1, lab in tops:
+        b += _s3_s3_rect(x0, y0, w, y1 - y0, 'track', 3)
+        b += T(x0 - 8, (y0 + y1) / 2 + 4, lab, 'f-s', 'end')
+    b += _s3_s3_path(f'M{x0 + w / 2} 52 L{x0 + w / 2} 372', 'f-lumen')
+    b += line(x0 - 20, 132, x0 + w + 20, 132, 'f-dash') + T(x0 + w + 4, 146, 'thoracic inlet', 'f-s', 'start')
+    b += f'<ellipse cx="{x0 + w + 40}" cy="172" rx="30" ry="14" class="f-b1"/>' + T(x0 + w + 40, 176, 'arch', 'f-s')
+    b += line(x0 - 20, 372, x0 + w + 20, 372, 'f-l') + T(x0 + w + 24, 386, 'diaphragm', 'f-s', 'start')
+    b += box(200, 56, 250, 72, ['Left neck, anterior to SCM;', 'finger dissection, drain the', 'prevertebral space; repair often', 'unnecessary'], 'ok', 'f-s')
+    b += box(200, 176, 250, 72, ['Right thoracotomy: the aortic', 'arch blocks the mid oesophagus', 'from the left'], 'b0', 'f-s')
+    b += box(200, 262, 250, 92, ['Left thoracotomy, 7th space', '(lower: poor reach up; higher:', 'hard repair). Use the right side if', 'the contrast or effusion is', 'on the right'], 'b0', 'f-s')
+    for yy in (92, 212, 308):
+        b += arrow(x0 + w + 4, yy, 196, yy)
+    # stent checklist
+    xs = 470
+    b += T(xs, 54, 'Stent plus VATS drainage: all four', 'f-h', 'start')
+    checks = ['Tissue firm enough for radial force', 'Defect under half the circumference',
+              'At least 2 cm landing zone above', 'At least 2 cm landing zone below']
+    yy = 66
+    for c in checks:
+        b += _s3_s3_rect(xs, yy, 240, 30, 'ok', 6) + T(xs + 120, yy + 20, c, 'f-s')
+        yy += 36
+    b += box(xs, yy + 4, 240, 112, ['Caveats', 'Across the GOJ: severe reflux', 'At or above 25 cm: throat discomfort', 'Partly uncovered: migrates less,', 'seals less; more readmissions', 'over the next 6 months'], 'warn', 'f-s')
+    yb = 400
+    b += box(10, yb, 700, 76, ['Order of preference to stop soiling: primary repair (buttressed), then stent with drainage, then drainage (T-tube fistula);',
+                               'exclusion only if the oesophagus is not viable. Within 24 hours is best; after 24 hours still try repair or stent.',
+                               'Relieve any distal obstruction at the same sitting (hernia, stricture, achalasia) or the repair fails.',
+                               'Every route: antibiotics with antifungal cover, debride and drain, decorticate, feed.'], 'b1', 'f-s')
+    b += T(12, yb + 96, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 25 (2020). Oesophagus drawn', 'f-s', 'start')
+    b += T(12, yb + 113, 'as a column, not to scale; incision levels as the chapter states them.', 'f-s', 'start')
+    return svg(yb + 124, b)
+
+
+# ------------------------------------------------------------------ 3 Zenker's (ch. 26)
+
+def s3_zenker_choice():
+    """Zenker's diverticulum: open or transoral, and the cricopharyngeal myotomy."""
+    b = T(12, 22, "Zenker's: the cricopharyngeal myotomy is the operation; size and the neck pick the route", 'f-h', 'start')
+    b += box(10, 38, 420, 44, ['Symptomatic Zenker\'s, fit (half are over 70: check heart,', 'lungs, nutrition; treat the worse of Zenker\'s and GORD first)'], 'b1', 'f-s')
+    b += _s3_s3_elbow(220, 82, 75, 108) + _s3_s3_elbow(220, 82, 220, 108) + _s3_s3_elbow(220, 82, 365, 108)
+    b += box(10, 108, 130, 72, ['Under 2 cm', '', 'Myotomy alone'], 'ok', 'f-s')
+    b += box(150, 108, 140, 72, ['3 to 8 or 9 cm,', 'narrow neck,', 'mouth opens, neck', 'extends'], 'b0', 'f-s')
+    b += box(300, 108, 130, 72, ['Under 3 cm, over 8', 'to 9 cm, stiff jaw', 'or kyphotic neck'], 'warn', 'f-s')
+    b += arrow(220, 180, 220, 196) + arrow(365, 180, 365, 196)
+    b += box(150, 196, 140, 98, ['Transoral stapling:', 'Weerda blades in', 'lumen and pouch;', 'stapler divides the', 'common wall'], 'b0', 'f-s')
+    b += box(300, 196, 130, 98, ['Open, left neck:', 'myotomy plus', 'resection (fistula', 'up to 25%) or pexy', '(lower risk)'], 'warn', 'f-s')
+    b += T(220, 312, 'Under 3 cm the stapler does not fit; over 8 to 9 cm stapling leaves a cloaca', 'f-s')
+    # schematic of the myotomy, lateral view (anterior to the left)
+    ox = 470
+    b += T(ox, 48, 'Open myotomy (schematic)', 'f-h', 'start')
+    tx0, tx1 = 520, 580
+    b += _s3_s3_path(f'M{tx0} 70 L{tx0} 330', 'f-l', 'stroke-width:2') + _s3_s3_path(f'M{tx1} 70 L{tx1} 140 M{tx1} 186 L{tx1} 330', 'f-l', 'stroke-width:2')
+    b += _s3_s3_path(f'M{tx1} 140 C{tx1 + 60} 132 {tx1 + 74} 210 {tx1 + 40} 232 C{tx1 + 20} 244 {tx1 + 2} 214 {tx1} 186', 'f-l', 'stroke-width:2')
+    b += T(tx1 + 68, 190, 'pouch', 'f-s', 'start')
+    b += _s3_s3_rect(tx0 - 4, 182, tx1 - tx0 + 8, 14, 'warn', 3, ' style="opacity:.7"')
+    b += T(tx0 - 8, 194, 'CP', 'f-s', 'end')
+    b += _s3_s3_path(f'M{tx0 + 30} 150 L{tx0 + 30} 262', 'f-cut', 'stroke-width:3')
+    b += line(tx0 - 40, 150, tx0 - 40, 189, 'f-l') + line(tx0 - 46, 150, tx0 - 34, 150) + line(tx0 - 40, 189, tx0 - 40, 262, 'f-dash')
+    b += line(tx0 - 46, 262, tx0 - 34, 262)
+    b += T(tx0 - 44, 170, '2 cm', 'f-n', 'end') + T(tx0 - 44, 232, '4 cm', 'f-n', 'end')
+    b += T(tx0 + 30, 66, 'pharynx', 'f-s') + T(tx0 + 30, 346, 'oesophagus', 'f-s')
+    b += box(ox, 352, 240, 70, ['At least 2 cm up onto striated', 'muscle and 4 cm down; about 135°', 'round from the front; spread edges'], 'b1', 'f-s')
+    b += box(10, 330, 420, 92, ['Open steps: tube in (retained debris), left oblique neck incision,', 'SCM and carotid sheath out, larynx and thyroid in; divide omohyoid', 'and middle thyroid vein; no medial retractors (recurrent nerve);', 'bougie 36 to 44 Fr over a wire; drain behind the pharynx.', 'Hoarse beforehand: document the cords first.'], 'b1', 'f-s')
+    b += T(12, 444, "Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 26 (2020). CP = cricopharyngeus;", 'f-s', 'start')
+    b += T(12, 461, 'red line = myotomy. Lateral view with the front to the left; not to scale.', 'f-s', 'start')
+    return svg(472, b)
+
+
+# ------------------------------------------------------------------ 4 acute paraoesophageal hernia (ch. 27)
+
+def s3_peh_emergency():
+    """Acute paraoesophageal hernia: when to go straight to theatre and what to do with the stomach."""
+    b = T(12, 22, 'Acute paraoesophageal hernia: decompress, look, then match the operation to the stomach', 'f-h', 'start')
+    b += box(160, 36, 400, 44, ['Chest or epigastric pain, retching without vomiting;', 'NG tube coils in the chest'], 'b1', 'f-s')
+    b += arrow(360, 80, 360, 96)
+    b += box(160, 96, 400, 44, ['Pass an NG tube and scope if possible to decompress', 'and to see the mucosa'], 'b0', 'f-s')
+    b += _s3_s3_elbow(360, 140, 180, 166) + _s3_s3_elbow(360, 140, 540, 166)
+    b += box(20, 166, 320, 60, ['Stable, decompressed, no ischaemia:', 'fluids, electrolytes, contrast study; repair', 'in the same admission'], 'ok', 'f-s')
+    b += box(380, 166, 320, 60, ['Sepsis, pain that will not settle, NG will', 'not pass, or ischaemia at endoscopy:', 'theatre now, no more imaging'], 'warn', 'f-s')
+    b += line(540, 226, 540, 256)
+    b += T(12, 246, 'At operation, what the stomach looks like', 'f-h', 'start')
+    opts = [(10, ['Viable', '(patchy ischaemia,', 'no necrosis)'], ['Reduce; gastropexy to', 'anterior diaphragm or', 'abdominal wall; ICU;', 'scope again later'], 'ok'),
+            (188, ['Necrosis of', 'part of the', 'stomach'], ['Reduce; resect the dead', 'part; gastrojejunostomy', '(Billroth II or Roux)', 'if needed, staged'], 'b0'),
+            (366, ['Most of the', 'stomach', 'necrotic'], ['Resect; Roux-en-Y', 'reconstruction', '(staged if unstable)', ''], 'b0'),
+            (544, ['Distal', 'oesophagus', 'necrotic too'], ['Bipolar exclusion: drain', 'the stump, jejunostomy if', 'time allows; substernal', 'colon later'], 'warn')]
+    for x, top, bot, cls in opts:
+        b += _s3_s3_elbow(540, 256, x + 83, 268)
+        b += box(x, 268, 166, 62, top, 'b1', 'f-s')
+        b += arrow(x + 83, 330, x + 83, 344)
+        b += box(x, 344, 166, 80, bot, cls, 'f-s')
+    b += box(10, 440, 700, 58, ['Why not wait: results are clearly worse when repair is done for acute symptoms, so a chronic symptomatic hernia',
+                                'is repaired electively within weeks. Elective steps: excise the sac, at least 2 cm of tension-free abdominal',
+                                'oesophagus (Collis if not), close the crura over a 54 to 56 Fr bougie, partial or floppy wrap, consider gastropexy.'], 'b1', 'f-s')
+    b += T(12, 518, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 27 (2020).', 'f-s', 'start')
+    return svg(528, b)
+
+
+# ------------------------------------------------------------------ 5 tracheal T-tube (ch. 28)
+
+def s3_t_tube():
+    """A silicone tracheal T-tube in place across a stricture, with the rules that go with it."""
+    b = T(12, 22, 'The tracheal T-tube: a stent with a handle (lateral view, front to the left; arrangement schematic)', 'f-h', 'start')
+    xl, xr = 230, 300
+    ytop, ybot = 70, 420
+    # cords
+    b += _s3_s3_path(f'M{xl - 10} {ytop} L{xl + 26} {ytop + 10} M{xr + 10} {ytop} L{xr - 26} {ytop + 10}', 'f-l', 'stroke-width:3')
+    b += T(xr + 18, ytop + 8, 'vocal cords', 'f-s', 'start')
+    # walls with stoma gap and stricture
+    stoma0, stoma1 = 184, 206
+    s0, s1 = 236, 286
+    b += _s3_s3_path(f'M{xl} {ytop + 12} L{xl} {stoma0} M{xl} {stoma1} L{xl} {s0} C{xl} {s0 + 10} {xl + 14} {s0 + 14} {xl + 14} {(s0 + s1) / 2} '
+                  f'C{xl + 14} {s1 - 14} {xl} {s1 - 10} {xl} {s1} L{xl} {ybot - 30} L{xl - 40} {ybot}', 'f-l', 'stroke-width:2.5')
+    b += _s3_s3_path(f'M{xr} {ytop + 12} L{xr} {s0} C{xr} {s0 + 10} {xr - 14} {s0 + 14} {xr - 14} {(s0 + s1) / 2} '
+                  f'C{xr - 14} {s1 - 14} {xr} {s1 - 10} {xr} {s1} L{xr} {ybot - 30} L{xr + 40} {ybot}', 'f-l', 'stroke-width:2.5')
+    b += T((xl + xr) / 2, ybot + 16, 'carina', 'f-s')
+    b += _s3_s3_rect(xr + 4, s0 + 4, 10, s1 - s0 - 8, 'warn', 2)
+    b += T(xr + 20, (s0 + s1) / 2 + 4, 'stricture', 'f-s', 'start')
+    # T-tube
+    tx0, tx1 = xl + 20, xr - 20
+    yt0, yt1 = 120, 340
+    b += _s3_s3_rect(tx0, yt0, tx1 - tx0, yt1 - yt0, 'b0', 6, ' style="opacity:.85"')
+    b += _s3_s3_rect(110, stoma0 + 1, tx0 - 110 + 2, stoma1 - stoma0 - 2, 'b0', 3, ' style="opacity:.85"')
+    b += _s3_s3_rect(96, stoma0 - 4, 16, stoma1 - stoma0 + 8, 'b1', 3)
+    b += T(104, stoma0 - 10, 'cap', 'f-s')
+    b += T(66, stoma1 + 28, ['external limb', 'through the stoma'], 'f-s')
+    b += T(xl - 8, yt0 + 10, 'short limb', 'f-s', 'end')
+    b += T(xl - 8, yt1 - 4, 'long limb', 'f-s', 'end')
+    # measurements
+    b += line(340, ytop + 22, 340, s0, 'f-dash') + line(334, ytop + 22, 346, ytop + 22) + line(334, s0, 346, s0)
+    b += T(348, 140, ['cords to', 'stricture'], 'f-s', 'start')
+    b += line(360, s1, 360, ybot - 30, 'f-dash') + line(354, s1, 366, s1) + line(354, ybot - 30, 366, ybot - 30)
+    b += T(368, 350, ['stricture', 'to carina'], 'f-s', 'start')
+    # rules panel
+    xp = 450
+    b += box(xp, 50, 260, 74, ['Measure both distances with', 'flexible bronchoscopy; choose', 'or order limb lengths to fit'], 'b1', 'f-s')
+    b += box(xp, 134, 260, 74, ['Limb too long: constant cough', '(upper limb on the cords, lower', 'limb on the carina)'], 'warn', 'f-s')
+    b += box(xp, 218, 260, 74, ['Capped: breathes and speaks', 'normally through the larynx.', 'Uncapped: breathes via the tube'], 'ok', 'f-s')
+    b += box(xp, 302, 260, 92, ['Cannot be ventilated: gas escapes', 'up through the larynx. Pull it out', 'at the bedside and put a cuffed', 'tracheostomy through the stoma,', 'tip below the stricture'], 'warn', 'f-s')
+    b += box(10, 440, 700, 42, ['For the unfit or the long or multiple stricture: better tolerated than a tracheostomy, rarely strictures, rarely migrates,',
+                                'and the airway can be suctioned or scoped through it. Also covers stent-end granulation if a stent is swapped for it.'], 'b1', 'f-s')
+    b += T(12, 502, 'Original drawing for these notes, after TSRA Clinical Scenarios ch. 28 (2020). Not to scale.', 'f-s', 'start')
+    return svg(512, b)
+
+
+# ------------------------------------------------------------------ 6 mediastinal mass by age and sex (ch. 30)
+
+def _s3_s3_rangebars(x0, y0, title, items, vmax=60, lab_w=130, span=160):
+    out = T(x0, y0, title, 'f-h', 'start')
+    y = y0 + 12
+    for lab, v, cls in items:
+        out += T(x0 + lab_w - 8, y + 18, lab, 'f-s', 'end')
+        bx = x0 + lab_w
+        out += _s3_s3_rect(bx, y + 4, span, 20, 'track', 4)
+        if isinstance(v, tuple):
+            lo, hi = v
+            out += _s3_s3_rect(bx, y + 4, span * hi / vmax, 20, cls, 4, ' style="opacity:.6"')
+            out += _s3_s3_rect(bx, y + 4, span * lo / vmax, 20, cls, 4)
+            txt = f'{lo} to {hi}%'
+            end = span * hi / vmax
+        else:
+            out += _s3_s3_rect(bx, y + 4, span * v / vmax, 20, cls, 4)
+            txt = f'{v}%'
+            end = span * v / vmax
+        out += T(bx + end + 6, y + 19, txt, 'f-n', 'start')
+        y += 30
+    for t in (0, 20, 40, 60):
+        xx = x0 + lab_w + span * t / vmax
+        out += line(xx, y + 4, xx, y + 9) + T(xx, y + 22, f'{t}', 'f-s')
+    return y + 30, out
+
+
+def s3_mediastinal_by_group():
+    """How age and sex shift the likely diagnosis of an anterior mediastinal mass (chapter's figures)."""
+    b = T(12, 22, 'Anterior mediastinal mass: thymoma leads after 40; lymphoma leads in women aged 10 to 39', 'f-h', 'start')
+    ya, oa = _s3_s3_rangebars(10, 54, 'Over 40, men and women', [('Thymoma', 50, 'ok'), ('Substernal goitre', (10, 30), 'ok'), ('Lymphoma', (2, 10), 'ok')])
+    yb, ob = _s3_s3_rangebars(370, 54, 'Women aged 10 to 39', [('Hodgkin or NHL', (30, 50), 'ok'), ('Teratoma', (10, 25), 'ok'),
+                                                           ('Thymoma', (5, 10), 'ok'), ('Non-seminoma', (2, 5), 'ok')])
+    b += oa + ob
+    y = max(ya, yb) + 10
+    b += T(12, y, 'Bars: % of masses in that group as the chapter gives them; pale part spans a quoted range. Scale 0 to 60%.', 'f-s', 'start')
+    y += 18
+    b += box(10, y, 340, 112, ['Men aged 10 to 39: germ cell tumours', '(no percentages given). Send AFP,', 'beta-hCG and LDH before any knife:', 'raised in non-seminoma; seminoma has', 'normal AFP, hCG at most mildly up'], 'b1', 'f-s')
+    b += box(370, y, 340, 112, ['Then by the answer:', 'thymoma picture and myasthenia: resect', 'lymphoma or germ cell possible: core biopsy', 'first, surgical biopsy if non-diagnostic', 'non-seminoma: chemotherapy first'], 'b0', 'f-s')
+    y += 134
+    b += T(12, y, 'All ages (chapter): thymic malignancy 35%, lymphoma 25%, teratoma 10%, malignant germ cell 10%.', 'f-s', 'start')
+    b += T(12, y + 17, 'Figures are the chapter\'s, not re-checked. Original drawing for these notes, after TSRA Clinical Scenarios ch. 30 (2020).', 'f-s', 'start')
+    return svg(y + 28, b)
+
+
+# ---- figs_S4.py
+
+
+
+def _s4_s4_rect(x, y, w, h, cls, rx=8):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _s4_s4_list(x, y, w, lines, cls='b1', head=None, pad=10):
+    """Left-aligned text panel; returns (svg, height)."""
+    n = len(lines)
+    h = pad * 2 + 17 * n + (19 if head else 0) - 4
+    out = _s4_s4_rect(x, y, w, h, cls)
+    ty = y + pad + 12
+    if head:
+        out += T(x + pad, ty, head, 'f-h', 'start')
+        ty += 19
+    out += T(x + pad, ty, lines, 'f-s', 'start')
+    return out, h
+
+
+# ------------------------------------------------------------------ 1 bypass phases (ch. 31)
+
+def s4_cpb_phases():
+    """Five phases of bypass with the checks and the usual failure at each (TSRA Clinical Scenarios ch. 31)."""
+    b = T(12, 22, 'Bypass in five phases: what to check, and what goes wrong, at each', 'f-h', 'start')
+    b += T(132, 46, 'Checks (chapter\'s numbers)', 'f-h', 'start') + T(516, 46, 'What usually goes wrong', 'f-h', 'start')
+    rows = [
+        ('Cannulate', ['Heparin 400 U/kg; feel for calcium; sit high', 'enough for every proximal; pressure down',
+                       '(about 70) to stab; 21 to 24 Fr; test transfusion:', 'swing, line pressure, look at the root']),
+        ('Go on', ['ACT over 480 s; forward flow first, then drain;', 'stop ventilating; heart empty, CVP and PA',
+                   'pressure low; plegia flushed; name the temperature']),
+        ('Maintain', ['Asystole after clamp and plegia; root vent on;', 'MAP 50 to 80 (about the age in the elderly);',
+                      'flow 2.1 to 2.5; lactate, venous saturation,', 'urine, gases; 32 to 34 C lets flow come down']),
+        ('Clamp off', ['De-air left atrium and root; optional warm shot;', 'flow down, vent on, head down, release,', 'flow back up']),
+        ('Wean', ['Warm (36 C), rhythm or pacing, ventilated;', 'fill and eject; TOE for valves, air, function;',
+                  'electrolytes, gases; flows down in steps;', 'vasodilator or inotrope; urine all along']),
+    ]
+    probs = [['Calcified aorta', 'Dissection at the cannula'],
+             ['High arterial line pressure', 'Poor venous return', 'ACT will not rise'],
+             ['Vasoplegia (ACE inhibitor)', 'Activity persists', 'Reservoir dry: massive air'],
+             ['Distension, no ejection', 'VF that will not convert', 'Right coronary air'],
+             ['Failure to wean', 'Iatrogenic type A on TOE']]
+    y = 58
+    for i, ((ph, chk), pr) in enumerate(zip(rows, probs)):
+        s, h = _s4_s4_list(122, y, 372, chk, 'b1')
+        s2, h2 = _s4_s4_list(506, y, 204, pr, 'warn')
+        hh = max(h, h2)
+        b += box(10, y, 96, hh, [f'{i + 1}. {ph}'], 'b0', 'f-h')
+        b += s + s2
+        b += arrow(106, y + hh / 2, 120, y + hh / 2)
+        if i < 4:
+            b += arrow(58, y + hh, 58, y + hh + 12)
+        y += hh + 12
+    b += T(12, y + 10, 'Original drawing for these notes, after TSRA Clinical Scenarios ch. 31. The 2024 bypass guideline targets', 'f-s', 'start')
+    b += T(12, y + 27, '(MAP 50 to 80, flow 2.2 to 2.8 L/min/m2, DO2 at least 280) are in this tab\'s guideline sections.', 'f-s', 'start')
+    return svg(y + 38, b)
+
+
+# ------------------------------------------------------------------ 2 failed arrest (ch. 32)
+
+def s4_arrest_fail():
+    """Why the heart is not arresting: access, collateral flow, myocardial mass (TSRA Clinical Scenarios ch. 32)."""
+    b = T(12, 22, 'The heart will not arrest, or will not stay arrested: three places to look', 'f-h', 'start')
+    b += box(190, 36, 340, 44, ['Electrical or mechanical activity', 'after the clamp and cardioplegia'], 'b1', 'f-h')
+    b += arrow(250, 80, 120, 104) + arrow(360, 80, 360, 104) + arrow(470, 80, 600, 104)
+    cols = [
+        (10, 'Access', ['Cannulas in and connected?', 'Root not filling and LV', 'distending: the valve leaks', 'Retrograde in the right', 'atrium, too deep (RV', 'missed), sinus torn,', 'balloon burst, LSVC']),
+        (250, 'Collateral flow', ['Cross-clamp occlusive?', 'Patent LIMA still open?', 'Right drainage: extra', 'cannula? left SVC?', 'Left drainage: root vent,', 'suckers, LV vent', 'Then cool to 28 to 32 C']),
+        (490, 'Myocardial mass', ['Hypertrophied ventricle', 'takes up plegia poorly', 'Fix access and collateral', 'flow first', 'More volume, retrograde', 'Topical cold saline']),
+    ]
+    hmax = 0
+    for x, h, ls in cols:
+        s, hh = _s4_s4_list(x, 106, 220, ls, 'b0', h)
+        b += s
+        hmax = max(hmax, hh)
+    y = 106 + hmax + 16
+    b += T(12, y + 4, 'In the index case (AVR for AS with moderate AI, previous LIMA-LAD and two vein grafts)', 'f-h', 'start')
+    y += 14
+    steps = [
+        ('Root flat, LV distends', ['Switch to retrograde, root vent', 'on; open the aorta; LV vent']),
+        ('Retrograde not in sinus', ['Open aorta, plegia down vein', 'grafts, cool; direct retrograde']),
+        ('LAD territory unreached', ['Cool to 20 C and leave the', 'LIMA open (chapter fallback)']),
+    ]
+    for i, (hd, ls) in enumerate(steps):
+        x = 10 + i * 240
+        s, hh = _s4_s4_list(x, y, 222, ls, 'warn', hd)
+        b += s
+        if i < 2:
+            b += arrow(x + 222, y + hh / 2, x + 238, y + hh / 2)
+    y += hh + 14
+    s, hh = _s4_s4_list(10, y, 700, ['Arrest and silence on ECG and to the eye; line pressure and flow right; coronary sinus pressure no higher than about',
+                                  '40 mmHg (chapter: about 50 to 100 mL/min; the 2024 guideline gives 30 to 50 mmHg at 200 to 400 mL/min); dark return',
+                                  'from both coronary ostia once the aorta is open; septal or myocardial temperature falling.'], 'ok', 'Is retrograde working?')
+    b += s
+    y += hh + 8
+    b += T(12, y + 10, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 32 (its "access, collateral', 'f-s', 'start')
+    b += T(12, y + 27, 'flow, myocardial mass" grouping). Guideline numbers as in Cardioplegia in depth 4 in this tab.', 'f-s', 'start')
+    return svg(y + 38, b)
+
+
+# ------------------------------------------------------------------ 3 venous injury (ch. 33)
+
+def s4_venous_injury():
+    """Control, decompress, expose, repair: the sequence for a venous injury (TSRA Clinical Scenarios ch. 33)."""
+    b = T(12, 22, 'A torn vein in cardiac surgery: control, decompress, expose, repair', 'f-h', 'start')
+    steps = [
+        ('1. Control', ['Finger or swab on it;', 'pack, bring the sternal', 'halves back together;', 'suckers, blood ready']),
+        ('2. Decompress', ['Bypass by a route that', 'avoids the tear; vacuum', 'assist (no airlock);', 'empty heart bleeds less']),
+        ('3. Expose', ['Length for a repair', 'without tension; tapes', 'or Rummel above and', 'below; azygos sucker']),
+        ('4. Repair', ['Small: primary, cross-', 'wise, no narrowing.', 'Larger: pericardial', 'patch, 5-0 or 6-0']),
+    ]
+    y0 = 38
+    hmax = 0
+    for i, (hd, ls) in enumerate(steps):
+        x = 10 + i * 180
+        s, hh = _s4_s4_list(x, y0, 160, ls, 'b1' if i else 'warn', hd)
+        b += s
+        hmax = max(hmax, hh)
+        if i < 3:
+            b += arrow(x + 160, y0 + 50, x + 178, y0 + 50)
+    y = y0 + hmax + 18
+    b += T(12, y, 'Choosing the decompression route', 'f-h', 'start')
+    y += 10
+    routes = [
+        ('Chest closed', ['Cath lab, lead extraction, re-entry:', 'femoral bypass, then open; or open', 'at once to relieve tamponade and', 'cannulate centrally']),
+        ('Chest open, caval tear', ['Aorta plus the other cava; sucker', 'through the hole; cannulate through', 'the tear if visible and repair it', 'at the end']),
+        ('Iliac tear, femoral cannula', ['Other femoral vein, stiff wire, tip', 'beyond the tear; or wire across and', 'stent with the cannula; else go', 'central']),
+    ]
+    for i, (hd, ls) in enumerate(routes):
+        x = 10 + i * 238
+        s, hh = _s4_s4_list(x, y, 226, ls, 'b0', hd)
+        b += s
+    y += hh + 18
+    b += T(12, y, 'Exposure when the tear runs out of view', 'f-h', 'start')
+    y += 10
+    ext = [
+        ('Lateral innominate vein', ['Divide the vein in the middle to', 'take tension off; trapdoor (neck', 'incision plus third-space anterior', 'thoracotomy) if still unreachable;', 'irreparable: tie both ends']),
+        ('IVC below the diaphragm', ['Tape below the tear if room;', 'femoral wire and cannula across', 'it; incise the diaphragm; extend', 'into the abdomen along the right', 'costal margin, roll the liver']),
+        ('Other sites in the chapter', ['Coronary sinus: horizontal stitches,', 'patch at the end. RV puncture:', 'wide patch. PA: decompress on', 'bypass, mobilise, patch. Aortic', 'back wall: short arrest, repair']),
+    ]
+    for i, (hd, ls) in enumerate(ext):
+        x = 10 + i * 238
+        s, hh = _s4_s4_list(x, y, 226, ls, 'ok' if i < 2 else 'b1', hd)
+        b += s
+    y += hh + 8
+    b += T(12, y + 10, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 33.', 'f-s', 'start')
+    return svg(y + 20, b)
+
+
+# ------------------------------------------------------------------ 4 porcelain aorta (ch. 36)
+
+def s4_porcelain():
+    """Decision pathway for coronary and aortic valve surgery with a porcelain ascending aorta (TSRA Clinical Scenarios ch. 36)."""
+    b = T(12, 22, 'Porcelain ascending aorta: what you can do depends on whether the valve needs replacing', 'f-h', 'start')
+    b += box(160, 36, 400, 46, ['Risk factors or calcium on film or echo: CT;', 'confirm in theatre by gentle palpation and epiaortic scan'], 'b1', 'f-s')
+    b += arrow(280, 82, 180, 104) + arrow(440, 82, 540, 104)
+    b += box(10, 106, 340, 34, 'Aortic valve needs replacing', 'b0', 'f-h')
+    b += box(370, 106, 340, 34, 'Coronary surgery only', 'b0', 'f-h')
+    # left branch
+    s, h1 = _s4_s4_list(10, 154, 340, ['Right axillary inflow (side graft), bicaval drainage,', 'retrograde catheter, LV vent via the right superior',
+                                    'pulmonary vein; cool to 20 C; arrest when the EEG', 'is silent; distal tube graft anastomosis (local',
+                                    'endarterectomy, felt); clamp the graft and resume;', 'AVR, proximal graft anastomosis, vein proximals', 'taken off the new tube'], 'ok',
+                     'Ascending can be replaced (chapter default)')
+    b += arrow(180, 140, 180, 152) + s
+    y2 = 154 + h1 + 12
+    s, h2 = _s4_s4_list(10, y2, 340, ['LIMA to LAD plus PCI, with or without TAVI'], 'warn', 'Ascending cannot be replaced: hybrid')
+    b += arrow(180, y2 - 12, 180, y2) + s
+    # right branch
+    s, h3 = _s4_s4_list(370, 154, 340, ['No-touch off-pump: LIMA to LAD with stabiliser,', 'loops, shunt if needed; volume and pressors'], 'ok',
+                     'Heart tolerates handling')
+    b += arrow(540, 140, 540, 152) + s
+    y3 = 154 + h3 + 12
+    s, h4 = _s4_s4_list(370, y3, 340, ['Axillary (or left axillary) inflow plus venous', 'cannula; on bypass, heart empty, still beating;', 'stabilisers on the targets'], 'b1',
+                     'Distal targets, EF 40%: on-pump beating')
+    b += arrow(540, y3 - 12, 540, y3) + s
+    y4 = max(y2 + h2, y3 + h4) + 16
+    s, h5 = _s4_s4_list(10, y4, 700, ['Arterial, no proximal needed: radial or free RIMA as a Y off the LIMA; in situ RIMA through the transverse sinus to a high',
+                                   'marginal or to the right coronary (length limits it for a distal PDA); in situ gastroepiploic if you know it.',
+                                   'Vein with a proximal elsewhere: innominate, carotid, subclavian, axillary or mammary artery, or the descending',
+                                   'aorta through the posterior pericardium behind the left phrenic nerve; a proximal device on a small soft patch.',
+                                   'Or a stent. Do not build a creative graft to a small, poor-runoff, non-dominant vessel.'], 'b0',
+                     'Grafts to the circumflex and PDA without an aortic proximal')
+    b += s
+    y = y4 + h5 + 8
+    b += T(12, y + 10, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 36. The 2025 valve guideline', 'f-s', 'start')
+    b += T(12, y + 27, 'lists a porcelain aorta among features favouring TAVI (see Where the notes differ).', 'f-s', 'start')
+    return svg(y + 38, b)
+
+
+# ------------------------------------------------------------------ 5 post-infarct VSD closure (ch. 38)
+
+def _s4_s4_layer(x, y, w, h, cls, lab):
+    return _s4_s4_rect(x, y, w, h, cls, 2) + T(x + w / 2, y + h + 16, lab, 'f-s')
+
+
+def _s4_s4_stitch(x, y1, y2):
+    """A horizontal mattress stitch drawn as a loop crossing the layers."""
+    return (f'<path d="M{x - 6} {y1 - 6} L{x - 6} {y2 + 6} M{x + 6} {y1 - 6} L{x + 6} {y2 + 6} '
+            f'M{x - 6} {y1 - 6} Q{x} {y1 - 14} {x + 6} {y1 - 6}" class="f-l"/>')
+
+
+def s4_vsd_layers():
+    """Layer order of the sutures in anterior patch repair and in apical closure (TSRA Clinical Scenarios ch. 38). Arrangement schematic."""
+    b = T(12, 22, 'Post-infarct septal rupture: what each suture passes through (arrangement schematic, not to scale)', 'f-h', 'start')
+    # panel A: anterior defect, patch
+    b += T(12, 50, 'A. Anterior defect: patch on the left side of the septum', 'f-h', 'start')
+    ya, h = 82, 150
+    # layers drawn left (RV side) to right (LV side), horizontal stack
+    x = 30
+    b += _s4_s4_layer(x, ya, 14, h, 'warn', 'felt')
+    b += _s4_s4_layer(x + 22, ya, 70, h, 'b1', 'septum')
+    b += _s4_s4_rect(x + 22, ya + 55, 70, 40, 'track', 0)
+    b += T(x + 57, ya + 80, 'defect', 'f-s')
+    b += _s4_s4_layer(x + 100, ya, 12, h, 'ok', 'Dacron')
+    b += _s4_s4_layer(x + 120, ya, 12, 34, 'warn', '')
+    b += _s4_s4_layer(x + 120, ya + 116, 12, 34, 'warn', '')
+    for yy in (ya + 18, ya + 132):
+        b += f'<path d="M{x - 8} {yy} L{x + 140} {yy}" class="f-l"/>'
+        b += f'<path d="M{x + 140} {yy} L{x + 132} {yy - 5} M{x + 140} {yy} L{x + 132} {yy + 5}" class="f-l"/>'
+    b += T(x - 6, ya - 6, 'RV side', 'f-s', 'start') + T(x + 150, ya - 6, 'LV side', 'f-s', 'end')
+    b += T(x + 130, ya + h + 34, 'pledget', 'f-s', 'end')
+    s, hh = _s4_s4_list(210, ya - 6, 150, ['Interrupted pledgeted', 'mattress sutures: felt,', 'then septum from right', 'to left; posterior rim',
+                                        'first; anterior rim from', 'epicardium inwards; all', 'through the patch, then', 'a second pledget, tie'], 'b0')
+    b += s
+    # panel B: apical
+    xb = 380
+    b += T(xb, 50, 'B. Apical defect: no patch, a four-felt sandwich', 'f-h', 'start')
+    lay = [('warn', 'felt'), ('b1', 'LV'), ('warn', 'felt'), ('b1', 'septum'), ('warn', 'felt'), ('b1', 'RV'), ('warn', 'felt')]
+    xx = xb + 4
+    for cls, lab in lay:
+        w = 12 if cls == 'warn' else 40
+        b += _s4_s4_layer(xx, ya, w, h, cls, lab if cls != 'warn' else '')
+        xx += w + 6
+    b += T(xb + 4, ya + h + 34, 'felt at each end and between each layer', 'f-s', 'start')
+    for yy in (ya + 30, ya + 75, ya + 120):
+        b += f'<path d="M{xb - 4} {yy} L{xx + 4} {yy}" class="f-l"/>'
+    b += T(xx + 10, ya + 50, ['1-0 Tevdek', 'mattress', 'sutures,', 'tied, then', 'an over-', 'and-over', 'running', 'layer'], 'f-s', 'start')
+    y = ya + h + 52
+    s, hh = _s4_s4_list(10, y, 700, ['Bypass, arrest (antegrade then retrograde, cold blood retrograde during the repair), grafts first. Incise the LV through',
+                                  'the infarct; debride necrotic septum even if the hole gets bigger. Close the ventriculotomy in two layers buttressed',
+                                  'with felt or bovine pericardium. Posterior defect: open 1 cm lateral to the PDA, check the papillary muscle, sutures',
+                                  'from the right septal side and the epicardial RV wall, often a second patch for the free wall.'], 'b1',
+                     'Around it (TSRA Clinical Scenarios ch. 38)')
+    b += s
+    y += hh + 8
+    b += T(12, y + 10, 'Original drawing for these notes from the operative description in TSRA Clinical Scenarios ch. 38. Layer order as', 'f-s', 'start')
+    b += T(12, y + 27, 'the chapter states it; thicknesses and spacing are schematic.', 'f-s', 'start')
+    return svg(y + 38, b)
+
+
+# ---- figs_S5.py
+
+
+
+def _s5_s5_bx(x, y, w, lines, cls='b0', tcls='f-s', h=None):
+    """Box sized to its lines (17 px a line)."""
+    if isinstance(lines, str):
+        lines = [lines]
+    if h is None:
+        h = 17 * len(lines) + 14
+    return box(x, y, w, h, lines, cls, tcls), h
+
+
+def _s5_s5_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _s5_s5_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _s5_s5_num(x, y, n):
+    return f'<circle cx="{x}" cy="{y}" r="10" class="f-warn"/>' + T(x, y + 5, str(n), 'f-n')
+
+
+def _s5_s5_table(x0, y0, cols, rows, head_cls='b1'):
+    """cols: list of (title, width); rows: list of (cells, cls_per_cell or single cls). Returns (svg, bottom y)."""
+    out = ''
+    x = x0
+    for title, w in cols:
+        out += box(x, y0, w - 4, 30, title, head_cls, 'f-h')
+        x += w
+    y = y0 + 36
+    for cells, cls in rows:
+        n = max(len(c) if isinstance(c, list) else 1 for c in cells)
+        h = 17 * n + 12
+        x = x0
+        for i, (c, (title, w)) in enumerate(zip(cells, cols)):
+            cc = cls[i] if isinstance(cls, (list, tuple)) else cls
+            out += _s5_s5_rect(x, y, w - 4, h, cc, 7)
+            lines = c if isinstance(c, list) else [c]
+            ty = y + h / 2 - (len(lines) - 1) * 8.5 + 4
+            out += T(x + 8, ty, lines, 'f-s', 'start')
+            x += w
+        y += h + 4
+    return out, y
+
+
+# ------------------------------------------------------------------ ch 39: small root
+
+def s5_small_root():
+    """Only a small aortic valve fits: predicted EOAi and the chapter's options (TSRA Clinical Scenarios ch. 39)."""
+    b = T(12, 22, 'Only a small valve fits: work out the predicted EOAi, then choose', 'f-h', 'start')
+    b += box(10, 36, 700, 44, ['Size the annulus  →  read that valve\'s EOA from the maker\'s chart  →  divide by BSA',
+                                'Chapter example: 19 mm stented tissue valve, BSA 2.2 m², predicted EOAi 0.59 cm²/m²'], 'b1', 'f-s')
+    # bands
+    y = 92
+    b += T(12, y + 14, 'Predicted EOAi (cm²/m²)', 'f-s', 'start')
+    xs, xe = 170, 710
+    vmin, vmax = 0.45, 1.05
+
+    def sx(v):
+        return xs + (xe - xs) * (v - vmin) / (vmax - vmin)
+    b += _s5_s5_rect(sx(0.45), y, sx(0.65) - sx(0.45), 26, 'warn', 3)
+    b += _s5_s5_rect(sx(0.65), y, sx(0.85) - sx(0.65), 26, 'b1', 3)
+    b += _s5_s5_rect(sx(0.85), y, sx(1.05) - sx(0.85), 26, 'ok', 3)
+    b += T((sx(0.45) + sx(0.65)) / 2, y + 18, 'Severe: under 0.65', 'f-s')
+    b += T((sx(0.65) + sx(0.85)) / 2, y + 18, 'Moderate: 0.65 to 0.85', 'f-s')
+    b += T((sx(0.85) + sx(1.05)) / 2, y + 18, 'Over 0.85: implant', 'f-s')
+    for v in (0.65, 0.85):
+        b += T(sx(v), y + 42, f'{v:.2f}', 'f-s')
+    b += f'<polygon points="{sx(0.59) - 7},{y - 9} {sx(0.59) + 7},{y - 9} {sx(0.59)},{y}" class="f-ah"/>'
+    b += T(sx(0.59) + 10, y - 2, '0.59', 'f-n', 'start')
+    # two routes
+    y = 150
+    b += box(10, y, 340, 30, 'Accept mismatch: best-EOA valve', 'b0', 'f-h')
+    b += box(370, y, 340, 30, 'Gain size: longer clamp, more risk', 'b0', 'f-h')
+    bx, h = _s5_s5_bx(10, y + 38, 340, ['Elderly, poor LVEF, calcified root, many', 'comorbidities: moderate mismatch beats a', 'long, difficult root operation.',
+                                     'If anatomy allows, TAVI: less mismatch than', 'SAVR in the randomised trials.'], 'b1')
+    b += bx
+    bx2, h2 = _s5_s5_bx(370, y + 38, 340, ['Good tissue, few comorbidities: the extra', 'clamp time buys a larger orifice.'], 'ok')
+    b += bx2
+    y2 = y + 38 + h2 + 8
+    opts = [(['Stentless valve, upsized', '(if you know the technique)'], 'b0'),
+            (['Nicks: aortotomy into the nadir of the non-', 'coronary sinus and base of the anterior mitral', 'leaflet; patch; aim 1 or 2 sizes up'], 'b0'),
+            (['Manouguian: through the left to non-coronary', 'commissure into the interleaflet triangle and', 'anterior leaflet; the left atrium is opened'], 'b0'),
+            (['Root replacement: homograft or stentless root', '(larger, better flow); mechanical conduit if', 'young; stented tissue root eases a later ViV'], 'b0')]
+    for lines, cls in opts:
+        bx3, h3 = _s5_s5_bx(370, y2, 340, lines, cls)
+        b += bx3
+        y2 += h3 + 6
+    b += arrow(180, y + 30, 180, y + 38) + arrow(540, y + 30, 540, y + 38)
+    yw = y + 38 + h + 14
+    b += box(10, yw, 340, 112, ['Pitfall: Nicks incision carried too far into', 'the anterior mitral leaflet leaves MR on TOE.', 'Re-clamp, re-arrest, reach the mitral through', 'the left atrium or transseptally and repair it.',
+                                'Unfamiliar with enlargement, or a very small', 'EOAi: root replacement may be safer.'], 'warn', 'f-s')
+    yb = max(y2, yw + 112) + 18
+    b += T(12, yb, 'Bands: moderate mismatch 0.65 to 0.85, severe under 0.65 (as given in the chapter). Positions schematic, not measured.', 'f-s', 'start')
+    b += T(12, yb + 17, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 39.', 'f-s', 'start')
+    return svg(yb + 28, b)
+
+
+# ------------------------------------------------------------------ ch 39: asymptomatic AS
+
+def s5_as_asymptomatic():
+    """Asymptomatic severe AS: the chapter's triggers beside ESC/EACTS 2025 (as recorded in the notes)."""
+    b = T(12, 22, 'Asymptomatic severe aortic stenosis: when to operate', 'f-h', 'start')
+    b += T(12, 40, 'Chapter (American practice, 2020) beside ESC/EACTS 2025 as recorded in Cardiac 4', 'f-s', 'start')
+    cols = [('Trigger', 150), ('TSRA ch. 39', 250), ('ESC/EACTS 2025 (class, level)', 300)]
+    rows = [
+        (['LV function', ['Low gradient with LVEF under', '50% and contractile reserve'], ['LVEF under 50%, no other cause: I B', 'LVEF under 55% from AS: IIa B']], ['b1', 'b0', 'ok']),
+        (['Very severe AS', ['Vmax over 5 m/s', 'or mean over 50 mmHg'], ['Vmax over 5.0 m/s', 'or mean 60 mmHg or more: IIa B']], ['b1', 'b0', 'ok']),
+        (['Exercise test', ['Abnormal BP response, dizziness or', 'chest discomfort: grounds for AVR'], ['Symptoms on testing: treat as symptomatic;', 'sustained BP fall over 20 mmHg: IIa C']], ['b1', 'b0', 'ok']),
+        (['Calcium, progression', ['Rapid progression;', 'severe calcification'], ['Severe calcium (CT) with Vmax rise of', '0.3 m/s a year or more: IIa B']], ['b1', 'b0', 'ok']),
+        (['Natriuretic peptide', 'Not listed', ['BNP or NT-proBNP over 3 times normal', 'for age and sex, confirmed: IIa B']], ['b1', 'track', 'ok']),
+        (['Hypertrophy', ['Severe LVH (printed as', 'wall over 1.6 mm)'], 'Not listed'], ['b1', 'b0', 'track']),
+        (['Other heart surgery', 'Replace at the same operation', ['Severe AS at CABG or ascending', 'aortic surgery: I C']], ['b1', 'b0', 'ok']),
+        ([['High gradient,', 'low risk, nothing else'], ['Watchful waiting with statin and', 'risk-factor control for most'], ['Early intervention as an alternative', 'to close surveillance: IIa A']], ['b1', 'warn', 'ok']),
+    ]
+    out, y = _s5_s5_table(10, 52, cols, rows)
+    b += out
+    b += T(12, y + 14, 'IIa A rests on EARLY TAVR, RECOVERY and AVATAR (Cardiac 4, "Aortic stenosis part 1"). LVH figure as printed.', 'f-s', 'start')
+    b += T(12, y + 31, 'Original drawing for these notes, after TSRA Clinical Scenarios ch. 39 and ESC/EACTS 2025 Recommendation', 'f-s', 'start')
+    b += T(12, y + 48, 'Table 4 as summarised in the notes.', 'f-s', 'start')
+    return svg(y + 58, b)
+
+
+# ------------------------------------------------------------------ ch 40: AR bypass plan
+
+def s5_ar_bypass_plan():
+    """Aortic regurgitation: preparations before bypass and bail-outs (TSRA Clinical Scenarios ch. 40)."""
+    b = T(12, 22, 'Aortic regurgitation: the heart distends the moment it fibrillates, so prepare first', 'f-h', 'start')
+    b += T(180, 46, 'Before bypass, in this order', 'f-h')
+    b += T(540, 46, 'If it goes wrong', 'f-h')
+    steps = [['1  Free the aorta: room for the clamp;', 'choose the aortotomy site'],
+             ['2  Retrograde cannula in the coronary', 'sinus, position confirmed'],
+             ['3  Vent ready (RSPV LV vent, PA vent or a', 'sucker across the valve); ostial cannulae out'],
+             ['4  Start bypass; do not cool yet'],
+             ['5  Clamp; retrograde induction; decompress', 'via a root vent or by opening the aorta'],
+             ['6  Ostial induction down both coronaries;', 'then retrograde every 15 to 20 min,', 'or alternate with ostial doses']]
+    y = 58
+    for i, s in enumerate(steps):
+        cls = 'ok' if i == 5 else ('b1' if i == 3 else 'b0')
+        bx, h = _s5_s5_bx(10, y, 340, s, cls)
+        b += bx
+        if i < len(steps) - 1:
+            b += arrow(180, y + h, 180, y + h + 10)
+        y += h + 10
+    yl = y
+    probs = [(['Heart ejects and distends just after', 'bypass starts'], ['Arrest at once: clamp, retrograde', 'induction, open the aorta to vent']),
+             (['Retrograde will not go in, or its', 'position is doubtful'], ['Bicaval cannulae; clamp, vent, aortotomy,', 'ostial plegia; then snare the cavae,', 'open the RA, place it under vision']),
+             (['Dark blood behind the heart:', 'coronary sinus perforated'], ['Retrograde unreliable: ostial plegia', 'throughout; patch the sinus']),
+             (['VF and dilatation while cannulating;', 'shocks fail'], ['Bypass, empty, shock. Cannot empty:', 'clamp, open the aorta, sucker across', 'the valve, ostial plegia'])]
+    y = 58
+    for p, a in probs:
+        bx, h = _s5_s5_bx(370, y, 340, p, 'warn')
+        b += bx
+        bx2, h2 = _s5_s5_bx(390, y + h + 4, 320, a, 'b0')
+        b += bx2
+        b += line(380, y + h, 380, y + h + 4 + h2 / 2) + arrow(380, y + h + 4 + h2 / 2, 390, y + h + 4 + h2 / 2)
+        y += h + h2 + 14
+    yb = max(yl, y) + 10
+    b += box(10, yb, 700, 48, ['Antegrade root plegia rarely arrests a heart with AR. Placing the retrograde directly before the clamp', 'is the better opening if LV function is poor or the catheter position is in doubt.'], 'b1', 'f-s')
+    b += T(12, yb + 68, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 40.', 'f-s', 'start')
+    return svg(yb + 80, b)
+
+
+# ------------------------------------------------------------------ ch 49: second valve
+
+def s5_second_valve():
+    """In theatre for one valve: what to do with the other (TSRA Clinical Scenarios ch. 49; ESC/EACTS 2025 Table 11 from the notes)."""
+    b = T(12, 22, 'Already operating on one valve: what about the other?', 'f-h', 'start')
+    cols = [('Other valve', 150), ('TSRA ch. 49', 290), ('ESC/EACTS 2025 (Cardiac 4)', 260)]
+    rows = [
+        (['Severe AS', 'Replace every severely stenotic valve', 'SAVR: I C'], ['b1', 'ok', 'ok']),
+        (['Moderate AS', ['Bar lowered when the mitral is', 'operated on: replace'], ['SAVR should be considered: IIa C', '(AVA 1.0 to 1.5 cm² or mean 25 to 40)']], ['b1', 'ok', 'ok']),
+        (['AR 3 to 4+', 'Repair or replace', 'AV surgery: I C'], ['b1', 'ok', 'ok']),
+        (['AR 2+ at MVR', ['Not automatically: confirm on TOE,', 'inspect if needed; usually leave'], 'Not addressed in Table 11'], ['b1', 'b0', 'track']),
+        (['MR 3 to 4+', 'Repair or replace', 'MV surgery: I C'], ['b1', 'ok', 'ok']),
+        (['MR 2+ at AVR', ['TOE, explore if needed; repair a', 'structural lesion; rarely replace'], 'Not addressed in Table 11'], ['b1', 'b0', 'track']),
+        ([['Functional MR', 'with severe AS'], ['Elderly with severe AS: AVR alone,', 'expect the MR to fall'], 'Not addressed'], ['b1', 'b0', 'track']),
+        (['Moderate MS', ['Replace if it contributes: raised', 'PAP, NYHA III to IV, AF'], ['Area 1.5 cm² or less: isolated MS rules;', 'over 1.5 with moderate MR: weigh', 'symptoms, gradient, cardiac damage']], ['b1', 'b1', 'b1']),
+    ]
+    out, y = _s5_s5_table(10, 36, cols, rows)
+    b += out
+    b += box(10, y + 6, 700, 48, ['Chapter rule for regurgitation: treat the dominant lesion, and both if both clearly contribute. Mixed MS', 'with moderate MR in the index case (area 1.5 cm²) falls on the significant side of the ESC threshold.'], 'b0', 'f-s')
+    b += T(12, y + 74, 'Green: operate on the second valve. Grey: judgement, usually leave. Blue: depends on contribution.', 'f-s', 'start')
+    b += T(12, y + 91, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 49;', 'f-s', 'start')
+    b += T(12, y + 108, 'right column from the notes\' ESC/EACTS 2025 multiple valve section.', 'f-s', 'start')
+    return svg(y + 118, b)
+
+
+# ------------------------------------------------------------------ ch 42: MR at CABG
+
+def s5_imr_cabg():
+    """Mitral regurgitation found at CABG: decisions by mechanism and grade (TSRA Clinical Scenarios ch. 42)."""
+    b = T(12, 22, 'Mitral regurgitation in a CABG patient: mechanism first, then grade', 'f-h', 'start')
+    b += box(110, 34, 500, 46, ['Mechanism on TOE (type I annular, type IIIb tethering, type II rupture);',
+                                'grade from the preoperative TTE (anaesthesia lowers it)'], 'b1', 'f-s')
+    xs = [10, 190, 370, 550]
+    w = 170
+    for x in xs:
+        b += arrow(360, 80, x + w / 2, 104)
+    heads = [['Chronic ischaemic', 'MR, severe (3 to 4+)'], ['Chronic ischaemic', 'MR, moderate (2+)'], ['Global dilated LV,', 'LVEF about 15%'], ['Papillary muscle', 'rupture (2 to 7 days)']]
+    for x, hd in zip(xs, heads):
+        b += box(x, 106, w, 46, hd, 'b0', 'f-h')
+    bodies = [
+        (['CABG plus chordal-', 'sparing MVR, tissue', 'valve', '', 'CTSN severe MR: no', 'difference in survival', 'or remodelling; far', 'more recurrence', 'after repair'], 'ok'),
+        (['Comorbid, high risk:', 'CABG alone; TEER', 'later if it worsens', '', 'Fit, scar on viability:', 'add a ring or an', 'Alfieri stitch', '', 'CTSN moderate MR:', 'less MR, more AF and', 'stroke, no remodelling'], 'b1'),
+        (['LV disease, poor', 'targets: consider', 'LVAD (or transplant)', '', 'At LVAD, if treating', 'the MR at all: Alfieri', 'stitch through the', 'apical core'], 'b1'),
+        (['Stabilise: milrinone,', 'nitroprusside or nitric', 'oxide, ventilation,', 'IABP; ECMO if organs', 'fail', '', 'Emergency chordal-', 'sparing MVR (repair', 'rarely possible),', 'plus CABG if needed'], 'warn')]
+    ymax = 0
+    for x, (lines, cls) in zip(xs, bodies):
+        bx, h = _s5_s5_bx(x, 160, w, lines, cls)
+        b += bx
+        ymax = max(ymax, 160 + h)
+    y = ymax + 14
+    b += box(10, y, 700, 64, ['Rule of thumb in the chapter: 3 to 4+ gets replacement unless bypass time must be short and the MR is barely 3+.',
+                              'Recurrent severe MR later: re-image the coronaries, TOE for mechanism. Secondary: maximise drugs, CRT if QRS wide,',
+                              'then edge-to-edge repair. Primary: redo (right thoracotomy if grafts patent) or edge-to-edge repair if prohibitive risk.'], 'b0', 'f-s')
+    b += T(12, y + 84, 'Operative order for CABG plus MVR: all distal anastomoses (RCA early for RV protection), then the valve, then proximals.', 'f-s', 'start')
+    b += T(12, y + 101, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 42', 'f-s', 'start')
+    b += T(12, y + 118, '(trial results as the chapter summarises them).', 'f-s', 'start')
+    return svg(y + 128, b)
+
+
+# ------------------------------------------------------------------ ch 45: MS route
+
+def s5_ms_route():
+    """Mitral stenosis: balloon valvotomy, open commissurotomy or replacement (TSRA Clinical Scenarios ch. 45)."""
+    b = T(12, 22, 'Mitral stenosis: which valve suits which treatment', 'f-h', 'start')
+    b += box(60, 34, 600, 46, ['Indication (2006 ACC/AHA as the chapter quotes): area under 1.5 cm² with NYHA III to IV,',
+                               'or NYHA II with severe MS and PA pressure over 50 mmHg at rest (60 on exercise)'], 'b1', 'f-s')
+    b += arrow(360, 80, 360, 96)
+    b += box(150, 98, 420, 30, 'Is the valve suitable for a balloon?', 'b0', 'f-h')
+    b += arrow(250, 128, 185, 148) + arrow(470, 128, 535, 148)
+    b += T(196, 142, 'Yes', 'f-s', 'end') + T(526, 142, 'No', 'f-s', 'start')
+    bx, h1 = _s5_s5_bx(10, 150, 340, ['Pliable, little calcium, none at the commissures,', 'little subvalvular fusion, MR less than 3+,',
+                                   'no LA thrombus; Wilkins score 8 or less'], 'ok')
+    b += bx
+    bx, h2 = _s5_s5_bx(370, 150, 340, ['Rigid or heavily calcified, Wilkins over 8,', 'LA thrombus despite anticoagulation,', 'MR 3 to 4+'], 'warn')
+    b += bx
+    y = 150 + max(h1, h2) + 8
+    bx, h3 = _s5_s5_bx(10, y, 340, ['Balloon valvotomy first; also for patients too', 'high-risk for MVR, and in pregnancy after', 'medical treatment fails.',
+                                 'Open commissurotomy and repair when soft', 'disease suits surgery better than a balloon.'], 'ok')
+    b += bx
+    bx, h4 = _s5_s5_bx(370, y, 340, ['Mitral valve replacement. Mechanical if under', 'about 65, especially with long-standing AF;',
+                                  'tissue if elderly, unable to take warfarin', 'or unlikely to adhere.'], 'b0')
+    b += bx
+    y2 = y + max(h3, h4) + 12
+    b += T(370, y2 + 4, 'Mitral annular calcium (e.g. on dialysis)', 'f-h', 'start')
+    mac = [('Mild', ['Inverted sutures (ventricle to atrium)', 'around, or through soft, calcium']),
+           ('Moderate', ['Debride to a smooth ring; posterior', 'sutures through pericardium or felt']),
+           ('Severe', ['Radical debridement, pericardial patch', 'sandwiching the annulus; or intra-atrial', 'seating on a Dacron collar'])]
+    yy = y2 + 14
+    for lab, lines in mac:
+        bx, h = _s5_s5_bx(440, yy, 270, lines, 'b1')
+        b += bx + T(430, yy + h / 2 + 4, lab, 'f-s', 'end')
+        yy += h + 6
+    bx, h5 = _s5_s5_bx(10, y2 - 6, 340, ['Severe pulmonary hypertension (70 mmHg in', 'the index case) is a warning, not a bar:',
+                                      'reversibility is uncertain. After MVR, run', 'the patient "high and dry": inotropes,',
+                                      'pulmonary vasodilators, firm diuresis.'], 'warn')
+    b += bx
+    yb = max(yy, y2 - 6 + h5) + 18
+    b += T(12, yb, 'The notes\' ESC/EACTS 2025 section makes percutaneous commissurotomy first line for suitable anatomy (I B) and', 'f-s', 'start')
+    b += T(12, yb + 17, 'surgery for symptomatic patients unsuitable for it (I C). Original drawing for these notes, after TSRA Clinical Scenarios ch. 45.', 'f-s', 'start')
+    return svg(yb + 28, b)
+
+
+# ------------------------------------------------------------------ ch 46: maze pitfalls
+
+def s5_maze_pitfalls():
+    """Cox-Maze IV: where failures and injuries occur, left atrium from behind (TSRA Clinical Scenarios ch. 46)."""
+    b = T(12, 22, 'Cox-Maze IV: where it fails and what it can injure', 'f-h', 'start')
+    b += T(12, 40, "Left atrium from behind; patient's left on the viewer's left. Arrangement schematic, not to scale.", 'f-s', 'start')
+    # right pulmonary artery in the transverse sinus
+    b += _s5_s5_path('M110 74 L380 74', 'f-vessel', 'opacity:.3;stroke-width:22')
+    b += T(250, 79, 'right pulmonary artery (transverse sinus)', 'f-s')
+    # left atrium body
+    b += '<ellipse cx="220" cy="225" rx="150" ry="108" class="f-b0"/>'
+    b += T(220, 220, 'Left atrium', 'f-h')
+    # pulmonary veins
+    veins = [(92, 165, 'LSPV'), (92, 288, 'LIPV'), (348, 165, 'RSPV'), (348, 288, 'RIPV')]
+    for x, y, lab in veins:
+        b += f'<ellipse cx="{x}" cy="{y}" rx="26" ry="18" class="f-b1"/>' + T(x, y + 4, lab, 'f-s')
+    # isolation around each pair (lesions)
+    b += '<ellipse cx="92" cy="226" rx="46" ry="96" class="f-cut" style="stroke-dasharray:6 3"/>'
+    b += '<ellipse cx="348" cy="226" rx="46" ry="96" class="f-cut" style="stroke-dasharray:6 3"/>'
+    # roof and floor of box
+    b += line(130, 160, 310, 160, 'f-cut') + line(130, 292, 310, 292, 'f-cut')
+    b += T(220, 154, 'roof line', 'f-s') + T(220, 308, 'floor line', 'f-s')
+    # left atrial appendage
+    b += _s5_s5_path('M60 120 C20 104 18 70 46 64 C70 60 84 84 80 112 Z', 'f-b1')
+    b += T(42, 94, 'LAA', 'f-s')
+    b += line(52, 126, 92, 106, 'f-cut')  # clip at base
+    # ligament of Marshall
+    b += _s5_s5_path('M78 118 C84 132 88 140 90 147', 'f-dash')
+    # mitral annulus and coronary sinus
+    b += _s5_s5_path('M86 340 C150 368 290 368 354 340', 'f-l', 'stroke-width:2')
+    b += T(240, 386, 'mitral annulus (beyond the atrial wall)', 'f-s')
+    b += _s5_s5_path('M70 402 C150 430 300 430 380 402', 'f-vessel', 'opacity:.35;stroke-width:16')
+    b += T(250, 450, 'coronary sinus in the AV groove', 'f-s')
+    # circumflex rising near LAA base
+    b += _s5_s5_path('M30 402 C40 360 46 220 64 134', 'f-vessel', 'opacity:.6;stroke-width:5')
+    b += T(22, 300, ['circum-', 'flex'], 'f-s')
+    # mitral line and CS lesion in one plane
+    b += line(110, 316, 118, 358, 'f-cut') + line(121, 408, 124, 432, 'f-cut')
+    # right phrenic nerve
+    b += _s5_s5_path('M420 60 C432 150 432 300 420 420', 'f-nerve')
+    b += T(414, 470, 'right phrenic nerve', 'f-s', 'end')
+    # numbers
+    nums = [(380, 74, 1), (142, 400, 2), (250, 292, 3), (100, 108, 4), (34, 164, 5), (430, 250, 6), (118, 128, 7)]
+    for x, y, n in nums:
+        b += _s5_s5_num(x, y, n)
+    # legend
+    items = [['Transverse sinus: dark blood while', 'dissecting = right pulmonary artery'],
+             ['Mitral line and coronary sinus lesion', 'not in one plane: peri-mitral flutter'],
+             ['A gap from a tissue fold or char on', 'the clamp: AF persists'],
+             ['Clip short of the appendage base:', 'a pouch that holds clot'],
+             ['Low appendage, high circumflex: an', 'endocardial closure stitch catches it'],
+             ['Cryoprobe handle on the phrenic', 'nerve: diaphragm palsy'],
+             ['Ligament of Marshall divided to pass', 'behind the left veins; vent can move']]
+    y = 58
+    for i, it in enumerate(items):
+        b += _s5_s5_num(466, y + 14, i + 1)
+        b += T(484, y + 10, it, 'f-s', 'start')
+        y += 46
+    b += box(458, y + 2, 252, 64, ['Right atrium (not drawn): an', 'appendage line placed too far', 'posteriorly can cause heart block'], 'warn', 'f-s')
+    yb = max(y + 66, 476) + 18
+    b += T(12, yb, 'Red dashed and solid lines: ablation lines. The right atrial lesions and the left appendage-to-vein line are omitted for clarity.', 'f-s', 'start')
+    b += T(12, yb + 17, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 46.', 'f-s', 'start')
+    return svg(yb + 28, b)
+
+
+# ------------------------------------------------------------------ ch 47: TR decision
+
+def s5_tr_decision():
+    """Tricuspid regurgitation at left-sided surgery: chapter against the notes (TSRA Clinical Scenarios ch. 47; Cardiac 2)."""
+    b = T(12, 22, 'Tricuspid regurgitation at mitral surgery: repair or leave?', 'f-h', 'start')
+    cols = [('TR before surgery', 170), ('TSRA ch. 47 (classes it quotes)', 270), ('Notes now (Cardiac 2)', 260)]
+    rows = [
+        (['Severe', 'Repair at mitral surgery: I B', 'Concomitant surgery: I B'], ['warn', 'ok', 'ok']),
+        ([['Moderate to severe,', 'or any structural TR'], 'Address with the left-sided lesion', ['Repair moderate TR too', '(ESC/EACTS 2025 key message)']], ['b1', 'ok', 'ok']),
+        ([['Less than severe, with', 'PH or annulus dilated'], ['Annuloplasty may be considered: IIb C;', 'annulus over 40 mm (end-systole) or', 'over 70 mm at operation (Dreyfus)'],
+          ['Mild TR with annulus 40 mm or', '21 mm/m²: IIb. CTSN 2022: less', 'progression, pacemaker 14.1% v 2.5%']], ['b1', 'b1', 'b1']),
+        ([['Mild, normal annulus,', 'good LV and RV, low PVR'], ['Progression unlikely: leave', '(some advocate repairing even mild TR)'], 'Leave'], ['b0', 'b0', 'b0']),
+        ([['TR still there coming', 'off bypass'], ['Repair if RA pressure exceeds LA with an', 'underfilled, vigorous LV; leave 2+ in a', 'frail patient with poor LVEF'], 'Not addressed'], ['b0', 'b1', 'track']),
+    ]
+    out, y = _s5_s5_table(10, 36, cols, rows)
+    b += out
+    b += box(10, y + 6, 700, 48, ['Technique: incomplete ring, sutures stopping short of Koch\'s triangle (about 1 cm from the anteroseptal commissure', 'to mid septal leaflet); shallow bites near the anteroposterior commissure (RCA). Notes: tenting over 8 mm, ring alone fails.'], 'b0', 'f-s')
+    b += T(12, y + 74, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 47', 'f-s', 'start')
+    b += T(12, y + 91, 'and the notes\' Cardiac 2 overview (ESC/EACTS 2025, CTSN 2022).', 'f-s', 'start')
+    return svg(y + 102, b)
+
+
+# ------------------------------------------------------------------ ch 48: protection plan
+
+def s5_combined_protection():
+    """CABG plus valve: the protection plan by problem (TSRA Clinical Scenarios ch. 48)."""
+    b = T(12, 22, 'CABG plus valve: longer than either operation, so plan the protection first', 'f-h', 'start')
+    b += T(100, 46, 'Problem', 'f-h') + T(460, 46, 'What the chapter does', 'f-h')
+    rows = [(['Moderate to severe AR'], ['Retrograde induction, catheter perfectly placed; LV vent;', 'antegrade only if the heart does not distend']),
+            (['Tight proximal', 'coronary lesions'], ['Antegrade alone will not reach: antegrade, retrograde', 'and plegia down each vein graft']),
+            (['RCA disease'], ['Do the right distal first, then the circumflex, and give', 'plegia down the grafts: the RV is poorly covered by retrograde']),
+            (['LAD'], ['LIMA to LAD early and leave the pedicle clamped,', 'or do it after the valve']),
+            (['Significant LVH'], ['Retrograde catheter ideal']),
+            (['Every case'], ['Full dose every 15 to 20 minutes; size the proximals', 'with the heart full; proximals last'])]
+    y = 56
+    for p, a in rows:
+        n = max(len(p), len(a))
+        h = 17 * n + 14
+        b += box(10, y, 180, h, p, 'b1', 'f-s')
+        b += arrow(190, y + h / 2, 210, y + h / 2)
+        b += box(210, y, 500, h, a, 'b0', 'f-s')
+        y += h + 8
+    b += box(10, y + 4, 700, 64, ['Low output (CI 1.7) after a two-hour clamp, valve and grafts fine on TOE and flow probe, retrograde position',
+                                  'troublesome throughout: poor protection. Rest on full flow, heart empty, 10 to 15 min; expect an IABP;',
+                                  'angiogram if shock persists or worsens over 12 hours. Transseptal mitral: place the retrograde directly.'], 'warn', 'f-s')
+    b += T(12, y + 90, 'Sequences: CABG + AVR, distals > AVR > proximals; CABG + mitral, distals > mitral > proximals;', 'f-s', 'start')
+    b += T(12, y + 107, 'all three, distals > debride aortic valve > mitral > AVR > proximals.', 'f-s', 'start')
+    b += T(12, y + 124, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 48.', 'f-s', 'start')
+    return svg(y + 134, b)
+
+
+# ------------------------------------------------------------------ ch 50: carotid order
+
+def s5_carotid_order():
+    """Carotid and coronary disease: order of operations by symptoms (TSRA Clinical Scenarios ch. 50)."""
+    b = T(12, 22, 'Carotid and coronary disease together: treat the more symptomatic territory first', 'f-h', 'start')
+    x0, y0, cw, ch = 170, 70, 266, 136
+    b += T(x0 + cw / 2, 58, 'Coronary disease pressing', 'f-h') + T(x0 + cw * 1.5 + 8, 58, 'Coronary disease stable', 'f-h')
+    b += T(x0 - 12, y0 + ch / 2 - 4, ['Carotid', 'symptomatic', '(TIA or stroke)'], 'f-h', 'end')
+    b += T(x0 - 12, y0 + ch * 1.5 + 4, ['Carotid', 'asymptomatic'], 'f-h', 'end')
+    cells = [
+        (0, 0, ['Synchronous CEA then CABG', 'under one anaesthetic', '(the chapter\'s choice for the', 'index case); carotid 50% or', 'more on duplex'], 'warn'),
+        (1, 0, ['CEA first, CABG 4 to 6', 'weeks later', '(no recent angina, plaques', 'mostly under 70%)', 'Risk in the gap: MI'], 'b1'),
+        (0, 1, ['CABG; add CEA at the same', 'sitting if over 60% on angio-', 'gram or over 80% on duplex,', 'or 60 to 80% with a', 'contralateral occlusion'], 'b1'),
+        (1, 1, ['CABG first, CEA 4 to 6 weeks', 'later. Under 80% on duplex', 'without stroke or TIA: CEA', 'can wait', 'Risk in the gap: stroke'], 'b0')]
+    for cx, cy, lines, cls in cells:
+        x = x0 + cx * (cw + 8)
+        y = y0 + cy * (ch + 8)
+        b += box(x, y, cw, ch, lines, cls, 'f-s')
+    y = y0 + 2 * ch + 24
+    h1, bb = bars([('Death, synchronous', 5, 'warn'), ('Death, comparison group', 3, 'b1'), ('Stroke, synchronous', 6, 'warn'), ('Stroke, comparison group', 3, 'b1')], '%', 8,
+                  'Meta-analysis quoted by the chapter: synchronous carries more risk', lab_w=200)
+    b += f'<g transform="translate(0,{y})">{bb}</g>'
+    yb = y + h1 + 4
+    b += T(12, yb, 'Bars from zero, scale 0 to 8%. The text names neither the meta-analysis nor its comparison group (staged, by implication).', 'f-s', 'start')
+    b += T(12, yb + 17, 'The notes\' ESC 2024 reading: adding CEA to CABG is unlikely to reduce stroke.', 'f-s', 'start')
+    b += T(12, yb + 34, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 50.', 'f-s', 'start')
+    return svg(yb + 44, b)
+
+
+# ---- figs_S6.py
+
+
+
+def _s6_s6_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _s6_s6_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _s6_s6_pair(x, y, w1, w2, h, left, right, lcls='b1', rcls='b0'):
+    """A finding box joined by an arrow to the action box beside it."""
+    out = box(x, y, w1, h, left, lcls, 'f-s')
+    out += arrow(x + w1 + 2, y + h / 2, x + w1 + 16, y + h / 2)
+    out += box(x + w1 + 18, y, w2, h, right, rcls, 'f-s')
+    return out
+
+
+def _s6_s6_titled(x, y, w, h, title, lines, cls='b1'):
+    """Box with a bold title line and small lines beneath."""
+    out = _s6_s6_rect(x, y, w, h, cls, 9)
+    out += T(x + w / 2, y + 22, title, 'f-h')
+    out += T(x + w / 2, y + 42, lines, 'f-s')
+    return out
+
+
+# ------------------------------------------------------------------ 1 endocarditis: what you find
+
+def s6_ie_findings():
+    """Endocarditis: intraoperative findings and the reconstruction each calls for."""
+    b = T(12, 22, 'Endocarditis: open the valve, debride everything, then let the defect choose the repair', 'f-h', 'start')
+    b += box(160, 36, 400, 40, ['Excise all infected tissue; send it for culture and histology'], 'warn', 'f-h')
+    b += arrow(260, 76, 180, 98) + arrow(460, 76, 540, 98)
+    b += T(180, 112, 'Aortic side', 'f-h') + T(540, 112, 'Mitral side', 'f-h')
+    w1, w2, h = 126, 201, 58
+    xa, xm = 8, 367
+    ya = [124, 190, 256, 322]
+    aort = [(['Vegetation on cusps,', 'annulus intact'], ['Replace the valve (repair', 'only if the cusp is', 'undamaged after vegectomy)']),
+            (['Small annular', 'abscess (R/NC', 'commissure)'], ['Unroof, debride, exclude the', 'cavity with pericardium;', 'risk of VSD and heart block']),
+            (['Much of the annulus', 'destroyed'], ['Homograft or xenograft root;', 'muscle skirt fills the defect;', 'reimplant coronary buttons']),
+            (['Aorto-mitral', 'curtain destroyed'], ['Commando: both valves and a', 'folded pericardial patch (or', "a homograft's mitral leaflet)"])]
+    mit = [(['Vegetation, valve', 'apparatus intact'], ['Remove it and repair;', 'avoid a ring if you can']),
+           (['Disease confined', 'to P2'], ['Triangular or quadrangular', 'resection and repair']),
+           (['Small hole in', 'a leaflet'], ['Debride; patch with', 'autologous or bovine', 'pericardium']),
+           (['Abscess in the', 'posterior annulus'], ['Rebuild the annulus (LA-to-LV', 'sutures or pericardial crescent),', 'replace; graft Cx if at risk'])]
+    for (l, r), y in zip(aort, ya):
+        b += _s6_s6_pair(xa, y, w1, w2, h, l, r, 'b1', 'ok' if y == 124 else 'b0')
+    for (l, r), y in zip(mit, ya):
+        b += _s6_s6_pair(xm, y, w1, w2, h, l, r, 'b1', 'ok' if y < 256 else 'b0')
+    b += line(360, 104, 360, 380, 'f-grid')
+    b += box(8, 396, 704, 58, ['After bypass: expect septic plus cardiogenic shock (pressors and inotropes) and heart block; persistent block',
+                              'after root work: permanent epicardial atrial and ventricular leads, not transvenous. At least six weeks of antibiotics.'], 'warn', 'f-s')
+    b += T(12, 472, 'Green: the usual first choice. Original drawing after the decision points in TSRA Clinical Scenarios ch. 51; not to scale.', 'f-s', 'start')
+    return svg(482, b)
+
+
+# ------------------------------------------------------------------ 2 penetrating cardiac trauma
+
+def s6_trauma_path():
+    """Penetrating cardiac trauma: route by physiology, then whether to use bypass."""
+    b = T(12, 22, 'Penetrating chest wound with pericardial fluid: physiology picks the route', 'f-h', 'start')
+    b += box(200, 34, 320, 42, ['Assume a cardiac injury; ATLS primary survey,', 'airway, large-bore access, blood'], 'b1', 'f-s')
+    b += arrow(280, 76, 124, 100) + arrow(360, 76, 360, 100) + arrow(440, 76, 596, 100)
+    cw = 230
+    xs = [8, 245, 482]
+    heads = [('Stable (or nearly)', 'ok'), ('Unstable, transient responder', 'warn'), ('Pulseless in the department or', 'warn')]
+    b += box(xs[0], 102, cw, 40, 'Stable (or nearly)', 'ok', 'f-h')
+    b += box(xs[1], 102, cw, 40, ['Unstable, or only a', 'transient response to fluid'], 'warn', 'f-h')
+    b += box(xs[2], 102, cw, 40, ['Arrest in the department or', 'within about 20 min of arrival'], 'warn', 'f-h')
+    b += box(xs[0], 150, cw, 112, ['Chest film, echo, bloods,', 'chest drain if needed.', 'Effusion = cardiac injury:', 'theatre, median sternotomy,', 'with or without bypass'], 'b0', 'f-s')
+    b += box(xs[1], 150, cw, 112, ['Straight to theatre.', 'Subxiphoid pericardiocentesis', 'only as a bridge (for example', 'to allow a head CT).', 'Sternotomy or clamshell'], 'b0', 'f-s')
+    b += box(xs[2], 150, cw, 112, ['Left anterolateral thoracotomy,', '5th space: open pericardium in', 'front of the phrenic, release', 'tamponade, massage, clamp the', 'descending aorta; finger or Foley'], 'b0', 'f-s')
+    b += arrow(xs[2] + cw / 2, 262, xs[2] + cw / 2, 284)
+    b += box(xs[2], 286, cw, 40, ['Output back: to theatre', 'for definitive repair'], 'ok', 'f-s')
+    b += line(8, 344, 712, 344, 'f-grid')
+    b += T(12, 366, 'Then: bypass or not? Weigh the repair against heparin and the other injuries', 'f-h', 'start')
+    b += _s6_s6_titled(8, 378, 345, 142, 'Without bypass', ['Right atrial or SVC wound: side-biting clamp(s),',
+                                'pledgeted suture beneath; do not pull and tear.', 'Epicardial laceration: polypropylene.',
+                                'Wound beside a coronary: mattress sutures', 'passed under the vessel. Favoured when head,', 'abdominal or limb injuries make heparin unsafe'])
+    b += _s6_s6_titled(367, 378, 345, 142, 'Bypass and cardioplegic arrest', ['Through-and-through or multichamber wounds',
+                                  '(check septum and valves on TOE), posterior wounds,', 'coronary injury needing a vein graft, isolated',
+                                  'chest trauma. Coronary sinus: ligate. Distal-third', 'coronary: may be tied. Large defect: pericardium.',
+                                  'Coagulopathic: pack, leave the chest open'])
+    b += T(12, 542, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 52. Prep chin to ankles for vein.', 'f-s', 'start')
+    return svg(552, b)
+
+
+# ------------------------------------------------------------------ 3 HOCM: breathless after myectomy
+
+def s6_hocm_postop():
+    """Day 2 after myectomy: recurrent SAM against iatrogenic VSD."""
+    b = T(12, 22, 'Breathless after myectomy with a new systolic murmur: SAM or a VSD?', 'f-h', 'start')
+    b += box(150, 34, 420, 58, ['Day 2: rising oxygen need, new systolic murmur,', 'PA systolic up (35 to 55 mmHg). First: echo (TTE or TOE)'], 'b1', 'f-s')
+    b += arrow(290, 92, 182, 118) + arrow(430, 92, 538, 118)
+    cw = 345
+    b += box(8, 120, cw, 40, 'Recurrent SAM with MR', 'ok', 'f-h')
+    b += box(367, 120, cw, 40, 'Iatrogenic VSD', 'warn', 'f-h')
+    left = [['Why: preload has fallen. Diuretics,', 'vasodilators or AF (lost atrial kick)'],
+            ['Clues: murmur from SAM and MR;', 'look at what was given and the rhythm'],
+            ['Treat: fill the ventricle, restore sinus', 'rhythm, stop the offending drugs'],
+            ['Keep full and slow; vasoconstrictor', 'for hypotension; no inotropes or diuretics']]
+    right = [['Clues: harsh holosystolic murmur,', 'precordial heave, raised JVP'],
+             ['Confirm: echo, or an oxygen saturation', 'step-up between PA catheter ports'],
+             ['Define site and size; a mid-muscular', 'defect needs a different approach'],
+             ['Theatre with TOE: bicaval, right atriotomy,', 'septum under the septal tricuspid leaflet;', 'pericardium or PTFE patch, no direct suture']]
+    y = 172
+    for i, l in enumerate(left):
+        b += box(8, y + i * 60, cw, 48, l, 'b0', 'f-s')
+        if i < len(left) - 1:
+            b += arrow(8 + cw / 2, y + i * 60 + 48, 8 + cw / 2, y + i * 60 + 60)
+    for i, r in enumerate(right):
+        b += box(367, y + i * 60, cw, 48 if len(r) < 3 else 62, r, 'warn' if i == 3 else 'b0', 'f-s')
+        if i < len(right) - 1:
+            b += arrow(367 + cw / 2, y + i * 60 + 48, 367 + cw / 2, y + i * 60 + 60)
+    b += T(12, 438, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 60.', 'f-s', 'start')
+    return svg(448, b)
+
+
+# ------------------------------------------------------------------ 4 type B: then and now
+
+def s6_typeb_then_now():
+    """Acute type B dissection: TSRA 2020 against ESC 2024 at each decision."""
+    b = T(12, 22, 'Acute type B dissection: the 2020 chapter against ESC 2024 at each decision', 'f-h', 'start')
+    x0, w0, w1 = 8, 150, 272
+    xa, xb = x0 + w0 + 8, x0 + w0 + 8 + w1 + 8
+    b += box(xa, 36, w1, 34, 'TSRA ch. 54 (2020)', 'b1', 'f-h')
+    b += box(xb, 36, w1, 34, 'ESC 2024 (this tab)', 'b0', 'f-h')
+    rows = [(['Time phases'], ['Acute: first 14 days;', 'chronic after'], ['Hyperacute under 24 h; acute 1 to 14 d;', 'subacute 15 to 90 d; chronic over 90 d'], True),
+            (['All patients'], ['IV beta-blocker plus vasodilator', '(anti-impulse), analgesia'], ['Pain relief and BP control (I B);', 'beta-blocker first line (IIa B)'], False),
+            (['Uncomplicated,', 'no risk features'], ['Medical therapy', 'and surveillance'], ['Medical therapy', 'and surveillance'], False),
+            (['Uncomplicated with', 'high-risk features'], ['Medical; consider early repair for', 'arch extension, poor compliance, CTD'], ['TEVAR in the subacute phase if anatomy', 'suits and life expectancy over 5 y (IIa B)'], True),
+            (['Complicated'], ['Repair: TEVAR if older or high risk;', 'open if young, fit, CTD or poor anatomy'], ['Emergency repair (I B); TEVAR first', 'line (I B) unless HTAD; open if unsuitable'], True),
+            (['Chronic, enlarging'], ['Operate for symptoms, fast growth', 'or over 6 cm'], ['60 mm at reasonable risk (I B); 55 mm', 'at low risk (IIa C); open first in HTAD'], True),
+            (['Imaging after', 'discharge'], ['CT at 3 and 6 months,', 'then yearly'], ['1, 6 and 12 months, then yearly;', 'extra scan within 3 months'], True)]
+    y = 78
+    h = 46
+    for lab, a, c, diff in rows:
+        b += box(x0, y, w0, h, lab, 'track', 'f-s')
+        b += box(xa, y, w1, h, a, 'b1', 'f-s')
+        b += box(xb, y, w1, h, c, 'warn' if diff else 'ok', 'f-s')
+        y += h + 8
+    b += _s6_s6_rect(x0, y + 6, 14, 14, 'warn', 3) + T(x0 + 22, y + 18, 'differs from the chapter', 'f-s', 'start')
+    b += _s6_s6_rect(x0 + 220, y + 6, 14, 14, 'ok', 3) + T(x0 + 242, y + 18, 'agrees', 'f-s', 'start')
+    b += T(12, y + 44, 'Original drawing for these notes, comparing TSRA Clinical Scenarios ch. 54 with the ESC 2024 rows already', 'f-s', 'start')
+    b += T(12, y + 61, 'in this tab ("ESC 2024 aortic guidelines: acute aortic syndromes part 2 and part 3").', 'f-s', 'start')
+    b += T(12, y + 78, 'CTD = connective tissue disease; HTAD = heritable thoracic aortic disease.', 'f-s', 'start')
+    return svg(y + 90, b)
+
+
+# ------------------------------------------------------------------ 5 iatrogenic dissection rescue
+
+def s6_iatro_rescue():
+    """Cannulation dissection during CABG: the rescue sequence."""
+    b = T(12, 22, 'Cannulation dissection in theatre: the rescue in order', 'f-h', 'start')
+    steps = [(['High line pressure, spreading haematoma:', 'TOE now'], 'warn'),
+             (['Stop flow through that cannula; resuscitate through', 'the central line (volume, pressors)'], 'b0'),
+             (['New inflow: right axillary graft, else femoral,', 'else TOE-guided Seldinger into the true lumen'], 'b0'),
+             (['Venous cannula (single or bicaval, by brain plan);', 'retrograde catheter; room for a clamp'], 'b0'),
+             (['Cool to 18°C; distends or fibrillates: clamp,', 'arrest with retrograde, vent by the aortotomy'], 'b0'),
+             (['Dissection repair: valve, arrest with brain', 'perfusion, hemiarch, proximal, then root vent'], 'b0'),
+             (['Then the grafts: distals, then proximals', 'from the tube graft'], 'ok')]
+    x, w, h = 8, 400, 46
+    y = 36
+    for i, (lab, cls) in enumerate(steps):
+        b += box(x, y, w, h, lab, cls, 'f-s')
+        b += T(x + 14, y + 28, str(i + 1), 'f-n')
+        if i < len(steps) - 1:
+            b += arrow(x + w / 2, y + h, x + w / 2, y + h + 12)
+        y += h + 12
+    xs, ws = 430, 282
+    side = [(36, ['Already on bypass?', 'Stop, remove the arterial cannula,', 'give volume down the venous line'], 'b1', 1),
+            (152, ['Why hypotensive? Not tamponade', '(pericardium open), rarely rupture:', 'think dissected coronary or acute AR'], 'b1', 2),
+            (268, ['No root vent. Antegrade only if the', 'coronaries are clearly intact; poor', 'retrograde: snare cavae, open atrium,', 'cannulate the sinus directly'], 'b1', 5),
+            (384, ['Coronary dissected? Its distal map', 'may have changed: left main, graft', 'LAD and OM; right, graft the PDA'], 'warn', 7)]
+    for yy, lab, cls, k in side:
+        hh = 76 if len(lab) == 4 else 66
+        b += box(xs, yy, ws, hh, lab, cls, 'f-s')
+        ty = 36 + (k - 1) * 58 + 23
+        b += line(x + w, ty, xs, yy + hh / 2, 'f-dash')
+    b += T(12, 476, 'Original drawing for these notes, after the operative steps in TSRA Clinical Scenarios ch. 55.', 'f-s', 'start')
+    return svg(486, b)
+
+
+# ------------------------------------------------------------------ 6 Cabrol and hemi-Cabrol
+
+def _s6_s6_root(ox, hemi):
+    out = ''
+    cx = ox + 170
+    # main tube graft (vertical), valve ring at its base
+    out += _s6_s6_rect(cx - 34, 70, 68, 230, 'track', 8)
+    out += _s6_s6_path(f'M{cx - 34} 70 L{cx - 34} 300 M{cx + 34} 70 L{cx + 34} 300', 'f-l', 'stroke-width:2')
+    out += _s6_s6_rect(cx - 44, 292, 88, 14, 'b1', 7)
+    out += T(cx, 330, 'valve (or valved conduit) at the annulus', 'f-s')
+    out += T(cx, 62, 'tube graft to distal aorta', 'f-s')
+    for yy in range(84, 290, 18):
+        out += line(cx - 30, yy, cx + 30, yy, 'f-grid')
+    # native coronary ostia low on either side
+    lo, ro = (ox + 52, 266), (ox + 288, 250)
+    out += f'<circle cx="{lo[0]}" cy="{lo[1]}" r="9" class="f-b0"/><circle cx="{ro[0]}" cy="{ro[1]}" r="9" class="f-b0"/>'
+    out += _s6_s6_path(f'M{lo[0] - 8} {lo[1] + 4} C{lo[0] - 30} {lo[1] + 30} {lo[0] - 26} {lo[1] + 50} {lo[0] - 36} {lo[1] + 70}', 'f-vessel', 'stroke-width:4')
+    out += _s6_s6_path(f'M{ro[0] + 8} {ro[1] + 4} C{ro[0] + 30} {ro[1] + 30} {ro[0] + 26} {ro[1] + 50} {ro[0] + 34} {ro[1] + 80}', 'f-vessel', 'stroke-width:4')
+    out += T(lo[0] - 12, lo[1] - 16, 'left ostium', 'f-s')
+    out += T(ro[0] - 6, ro[1] + 30, 'right ostium', 'f-s', 'end')
+    # left: interposition graft from left ostium to side of main graft
+    out += _s6_s6_path(f'M{lo[0] + 8} {lo[1]} C{lo[0] + 40} {lo[1] - 10} {cx - 70} 200 {cx - 34} 196', 'f-duct', 'stroke-width:9')
+    out += T(ox + 70, 190, ['8 to 10 mm', 'interposition'], 'f-s')
+    if hemi:
+        out += _s6_s6_path(f'M{ro[0] - 8} {ro[1]} C{ro[0] - 22} {ro[1] - 4} {cx + 44} {ro[1] - 4} {cx + 34} {ro[1] - 2}', 'f-vessel', 'stroke-width:5')
+        out += T(ox + 300, 206, ['button sewn', 'direct'], 'f-s')
+    else:
+        out += _s6_s6_path(f'M{ro[0] - 8} {ro[1]} C{ro[0] - 40} {ro[1] - 30} {cx + 70} 160 {cx + 34} 156', 'f-duct', 'stroke-width:9')
+        out += T(ox + 286, 150, ['second', 'interposition'], 'f-s')
+    out += f'<circle cx="{cx - 34}" cy="196" r="5" class="f-warn"/>'
+    if not hemi:
+        out += f'<circle cx="{cx + 34}" cy="156" r="5" class="f-warn"/>'
+    return out
+
+
+def s6_cabrol():
+    """Cabrol and hemi-Cabrol coronary reconstruction for a hostile redo root."""
+    b = T(12, 22, 'When the coronaries cannot be mobilised (hostile redo root): Cabrol and hemi-Cabrol', 'f-h', 'start')
+    b += T(180, 44, 'Cabrol', 'f-h') + T(540, 44, 'Hemi-Cabrol', 'f-h')
+    b += _s6_s6_root(10, False)
+    b += line(360, 36, 360, 350, 'f-grid')
+    b += _s6_s6_root(370, True)
+    b += box(8, 362, 345, 62, ['A small tube from each ostium, each joined', 'side to side to the main root graft (dots)'], 'b1', 'f-s')
+    b += box(367, 362, 345, 62, ['Right button (usually easier to free) sewn', 'direct; left by an interposition graft'], 'b1', 'f-s')
+    b += T(12, 444, 'Arrangement schematic, not to scale. Original drawing for these notes, after the bail-out options', 'f-s', 'start')
+    b += T(12, 461, 'in TSRA Clinical Scenarios ch. 56.', 'f-s', 'start')
+    return svg(472, b)
+
+
+# ------------------------------------------------------------------ 7 aorta at risk at sternotomy
+
+def s6_resternotomy_risk():
+    """Planning for an aorta at risk at sternotomy, and the rescue if it tears."""
+    b = T(12, 22, 'An aorta at risk at sternotomy: plan so you never need the rescue', 'f-h', 'start')
+    b += box(8, 36, 345, 40, 'Before opening', 'ok', 'f-h')
+    b += box(367, 36, 345, 40, 'If it tears on opening', 'warn', 'f-h')
+    plan = [['Who: aneurysm abutting the sternum on CT,', 'redo surgery, contained rupture'],
+            ['Wide prep; expose the axillary artery and', 'femoral vessels first'],
+            ['Go on bypass (axillary or femoral artery,', 'femoral vein) before the saw'],
+            ['Very likely to enter it: cool to 18°C first,', 'so circulatory arrest is available']]
+    resc = [['Do not explore the tear. Towel-clip the', 'sternum shut: it tamponades the bleeding'],
+            ['Call for help, blood in the room, warn the', 'perfusionist; expose the femoral artery'],
+            ['Heparin, femoral cannula; open, press on the', 'tear; cannulate the atrium directly'],
+            ['Basket sucker to the reservoir; start cooling', 'in case arrest is needed'],
+            ['Stable on bypass: clamp above the tear, arrest,', 'then resect and repair (retrograde, vent)']]
+    y = 88
+    for i, t in enumerate(plan):
+        b += box(8, y + i * 62, 345, 50, t, 'b0', 'f-s')
+        if i < len(plan) - 1:
+            b += arrow(180, y + i * 62 + 50, 180, y + i * 62 + 62)
+    for i, t in enumerate(resc):
+        b += box(367, y + i * 62, 345, 50, t, 'b0', 'f-s')
+        if i < len(resc) - 1:
+            b += arrow(540, y + i * 62 + 50, 540, y + i * 62 + 62)
+    b += T(12, 420, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 56 and 57.', 'f-s', 'start')
+    return svg(430, b)
+
+
+# ------------------------------------------------------------------ 8 antegrade against retrograde cerebral perfusion
+
+def s6_brain_perfusion():
+    """Antegrade and retrograde cerebral perfusion settings as the arch chapter gives them."""
+    b = T(12, 22, 'Brain perfusion during arch arrest: the numbers the chapter quotes', 'f-h', 'start')
+    x0, w0, w1 = 8, 150, 272
+    xa, xb = x0 + w0 + 8, x0 + w0 + 8 + w1 + 8
+    b += box(xa, 36, w1, 34, 'Antegrade (ACP)', 'ok', 'f-h')
+    b += box(xb, 36, w1, 34, 'Retrograde (RCP)', 'b0', 'f-h')
+    rows = [(['Route'], ['Right axillary inflow, innominate', 'clamped; add left carotid if no backflow'], ['Snared SVC perfused', 'backwards (bicaval set-up)']),
+            (['Flow'], ['10 to 15 mL/kg/min, or a flat', 'rate of about 500 mL/min'], ['250 to 400 mL/min']),
+            (['Pressure'], ['40 to 60 mmHg (left radial', 'line helps to monitor)'], ['Not over 25 to 30 mmHg', '(read on the CVP line)']),
+            (['Perfusate'], ['Cold blood, 10 to 18°C'], ['8 to 18°C']),
+            (['Best for'], ['Longer or more complex arch', 'work (total arch, elephant trunk)'], ['Uncomplicated hemiarch; in theory', 'flushes debris and air from branches'])]
+    y = 78
+    h = 46
+    for lab, a, c in rows:
+        b += box(x0, y, w0, h, lab, 'track', 'f-s')
+        b += box(xa, y, w1, h, a, 'b1', 'f-s')
+        b += box(xb, y, w1, h, c, 'b1', 'f-s')
+        y += h + 8
+    b += box(8, y + 4, 704, 46, ['Arrest clock: harm reported after 40 to 65 min; aim under 40 min; antegrade perfusion if over about 30 min.',
+                                 'Monitoring in the chapter: EEG or BIS; temperatures at bladder, nasopharynx and venous perfusate.'], 'warn', 'f-s')
+    b += T(12, y + 72, 'Original drawing for these notes, setting side by side the settings in TSRA Clinical Scenarios ch. 58. EACTS/STS 2024 now', 'f-s', 'start')
+    b += T(12, y + 89, 'favours high-moderate lower-body hypothermia with cerebral perfusion and NIRS monitoring (see the guideline sections).', 'f-s', 'start')
+    return svg(y + 100, b)
+
+
+# ------------------------------------------------------------------ 9 descending aneurysm: open or TEVAR
+
+def s6_dta_choice():
+    """Descending thoracic aneurysm: open repair or TEVAR, and what each needs."""
+    b = T(12, 22, 'Descending aneurysm that meets a threshold: open repair or TEVAR?', 'f-h', 'start')
+    b += _s6_s6_titled(8, 36, 345, 98, 'Favours open repair', ['Connective tissue disease (durability),', 'chronic dissection, anatomy unsuitable for',
+                              'an endograft, reasonable operative risk'])
+    b += _s6_s6_titled(367, 36, 345, 98, 'Favours TEVAR', ['Older, comorbid (lungs, kidneys, heart),', 'healthy landing zones of at least 20 mm,',
+                                'aortic diameter 16 to 42 mm, usable access'])
+    b += arrow(180, 134, 180, 152) + arrow(540, 134, 540, 152)
+    op = [['Spinal drain beforehand; double-lumen tube;', 'radial and femoral arterial lines'],
+          ['Left heart bypass: left inferior pulmonary', 'vein to distal aorta, heparin 150 U/kg, 32°C'],
+          ['Balance: high radial, raise pump flow;', 'low radial, lower it'],
+          ['Proximal anastomosis off the oesophagus;', 'oversew intercostals above T8 (steal)'],
+          ['Reimplant a T8 to L1 patch; clamp moved down', 'the graft; distal anastomosis'],
+          ['After: MAP over 80 (over 100 if cord risk),', 'correct clotting, hourly urine']]
+    tv = [['Plan on CT: access, tortuosity, calcium,', 'landing zones, device sizes'],
+          ['Lumbar drain if over 180 mm covered or', 'previous aortic repair'],
+          ['Femoral access, or a 10 mm iliac conduit;', 'stiff wire into the root'],
+          ['Oversize 10 to 20% (under 10% in trauma);', 'zone 2 cover of the subclavian allowed'],
+          ['Carotid-subclavian bypass if cord risk or', 'dominant left vertebral (or cold hand after)'],
+          ['Completion angiogram: type I leak, balloon', 'or extend; intercostal type II, leave']]
+    y = 154
+    for i, (a, c) in enumerate(zip(op, tv)):
+        b += box(8, y + i * 56, 345, 46, a, 'b0', 'f-s')
+        b += box(367, y + i * 56, 345, 46, c, 'b0', 'f-s')
+        if i < len(op) - 1:
+            b += arrow(180, y + i * 56 + 46, 180, y + i * 56 + 56) + arrow(540, y + i * 56 + 46, 540, y + i * 56 + 56)
+    yb = y + 6 * 56 + 4
+    b += box(8, yb, 704, 46, ['Paraplegia after either: drain to 10 cmH2O or less, MAP over 100 without dips, haemoglobin 10,',
+                              'optimise cardiac output; image for spinal haematoma or stroke.'], 'warn', 'f-s')
+    b += T(12, yb + 68, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 59. ESC 2024 now prefers TEVAR', 'f-s', 'start')
+    b += T(12, yb + 85, 'when anatomy suits and there is no heritable disease (I B), and subclavian revascularisation before planned cover (I B).', 'f-s', 'start')
+    return svg(yb + 96, b)
+
+
+# ---- figs_S7.py
+
+from html import escape as _E
+
+
+def _s7_s7_rect(x, y, w, h, cls, rx=8, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _s7_s7_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _s7_s7_txt(x, y, lines, cls='f-s', size=11, step=15, anchor='start'):
+    """Left-aligned small text block with tighter line spacing than T()."""
+    if isinstance(lines, str):
+        lines = [lines]
+    out = ''
+    for i, s in enumerate(lines):
+        xx = x + 10 if s.startswith('  ') else x
+        s = s.strip()
+        out += (f'<text x="{xx}" y="{y + i * step}" text-anchor="{anchor}" class="f-t {cls}" '
+                f'style="font-size:{size}px">{_E(s)}</text>')
+    return out
+
+
+def _s7_s7_card(x, y, w, h, head, lines, cls='b0', size=11):
+    """Box with a bold heading and left-aligned lines."""
+    out = _s7_s7_rect(x, y, w, h, cls)
+    out += T(x + 8, y + 18, head, 'f-h', 'start')
+    out += _s7_s7_txt(x + 8, y + 36, lines, size=size)
+    return out
+
+
+def _s7_s7_num(x, y, n, cls='b1'):
+    return (f'<circle cx="{x}" cy="{y}" r="10" class="f-{cls}"/>'
+            + T(x, y + 4.5, str(n), 'f-n'))
+
+
+# ------------------------------------------------------------------ 1 cardiac tumour: cannulation by site (ch. 61)
+
+def s7_tumour_cannulation():
+    """Cannulation, venting and approach for three tumour sites in TSRA Clinical Scenarios ch. 61."""
+    b = T(12, 22, 'Atrial tumours: plan the cannulae and vent around where the tumour is', 'f-h', 'start')
+    b += box(10, 34, 700, 44, ['Every case: TOE in theatre; no handling of the heart until the cross-clamp is on; outside suction while excising;',
+                               'wash out the chamber; look in every chamber for fragments; TOE again off bypass (ASD, VSD, new MR or TR); wires.'], 'b1', 'f-s')
+    cols = [
+        ('Left atrial myxoma (index)', 'ok', [
+            'Arterial: ascending aorta',
+            'Venous: bicaval, cavae snared',
+            'Vent: aortic root only;',
+            '  no right superior PV vent',
+            'Plegia: antegrade alone; no',
+            '  retrograde before the clamp',
+            'Cooling: usually not needed',
+            'Route: right atrium, then open',
+            '  the septum away from the stalk',
+            '  (biatrial for complex tumours)',
+            'Excise: stalk plus 5 mm of',
+            '  septum all round, en bloc',
+            'Close: patch (pericardium or',
+            '  PTFE), not direct suture']),
+        ('Right atrium, into the cavae', 'b0', [
+            'Map first: TOE, CT or MRI,',
+            '  venography for caval extent',
+            'Venous: placed under TOE;',
+            '  SVC cannula high, IVC low',
+            'Caval extension: right IJ',
+            '  plus femoral venous drainage',
+            'Route: right atriotomy; extend',
+            '  laterally onto the SVC (SA',
+            '  node) or onto the IVC',
+            'Rarely: short hypothermic',
+            '  circulatory arrest',
+            'Protect the tricuspid valve;',
+            '  keep out of Koch\'s triangle',
+            '  (AV node)']),
+        ('High SVC, embolus in the PA', 'warn', [
+            'Arterial: central aorta',
+            'Venous: femoral multistage',
+            '  21 or 25 F, tip just short of',
+            '  the IVC-right atrial junction',
+            'Upper drainage: left IJ or',
+            '  subclavian, clear of tumour',
+            'Central line: opposite subclavian',
+            'Mobilise SVC above the azygos;',
+            '  snare it',
+            'Vent: small right superior PV',
+            '  vent if left heart is clear',
+            'Route: RA onto SVC laterally;',
+            '  look into RV and RVOT; open',
+            '  the PA for the embolus'])]
+    y0, h = 90, 246
+    for i, (head, cls, ls) in enumerate(cols):
+        x = 10 + i * 238
+        b += _s7_s7_card(x, y0, 226, h, head, ls, cls)
+    yb = y0 + h + 10
+    b += box(10, yb, 700, 62, ['Arrest at induction: vascular tone falls, left atrial filling drops and the tumour plugs the mitral orifice.',
+                               'ALS; if no response, crash sternotomy, heparin, aortic and right atrial cannulae (isolated left atrial tumour),',
+                               'bypass, then convert to bicaval. Known biatrial tumour: aorta plus SVC or peripheral venous drainage first.'], 'warn', 'f-s')
+    b += T(12, yb + 82, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 61. PV, pulmonary vein;', 'f-s', 'start')
+    b += T(12, yb + 99, 'IJ, internal jugular; RVOT, right ventricular outflow tract; PA, pulmonary artery.', 'f-s', 'start')
+    return svg(yb + 110, b)
+
+
+# ------------------------------------------------------------------ 2 pericardiectomy: bail-outs (ch. 63)
+
+def s7_pericardiectomy_bailout():
+    """What to do when a pericardiectomy goes wrong: the chapter's three intraoperative scenarios."""
+    b = T(12, 22, 'Pericardiectomy: have the bail-out ready before the first cut', 'f-h', 'start')
+    b += box(10, 34, 700, 44, ['Before starting: cannulation plan decided, blood in theatre, groins prepped and marked;',
+                               'expose the femoral vessels first if the dissection looks hazardous. Bypass must be available.'], 'b1', 'f-s')
+    # left: atrial tear tree
+    b += T(180, 102, 'Right atrial tear, bleeding, hypotension', 'f-h')
+    b += box(60, 112, 240, 34, 'Hand pressure on the tear', 'warn', 'f-s')
+    b += arrow(180, 146, 180, 162)
+    b += box(90, 164, 180, 34, 'Can you expose the aorta?', 'b1', 'f-h')
+    b += arrow(130, 198, 80, 222) + arrow(230, 198, 280, 222)
+    b += T(92, 214, 'yes', 'f-s', 'end') + T(262, 206, 'no, or pressure fails', 'f-s', 'start')
+    b += _s7_s7_card(10, 224, 170, 124, 'Central', ['Heparin', 'Aortic cannula', 'Venous cannula', '  through the tear', 'Finish, then bicaval;', '  patch the tear'], 'ok')
+    b += _s7_s7_card(190, 224, 170, 124, 'Femoral', ['Heparin', 'Cut down on the', '  groin', 'Femoral artery and', '  vein cannulae', 'Then as for central'], 'warn')
+    # right: two other scenarios
+    xr = 384
+    b += T(xr + 163, 102, 'Bypass graft entered (previous CABG)', 'f-h')
+    b += box(xr, 112, 326, 50, ['Go on bypass; know the territory the graft', 'feeds; watch ECG and haemodynamics'], 'warn', 'f-s')
+    b += arrow(xr + 163, 162, xr + 163, 176)
+    opts = [('Partial heparin,', 'clamp, repair'), ('Vein', 'interposition'), ('Arrest and', 'regraft')]
+    for i, (a, c) in enumerate(opts):
+        b += box(xr + i * 111, 178, 104, 44, [a, c], 'b0', 'f-s')
+    b += T(xr + 163, 250, 'Unexpected implants (past lymphoma)', 'f-h')
+    b += box(xr, 260, 150, 44, ['Biopsy for', 'frozen section'], 'b1', 'f-s')
+    b += arrow(xr + 150, 282, xr + 172, 282)
+    b += box(xr + 174, 260, 152, 44, ['Malignant: abort;', 'refer to oncology'], 'warn', 'f-s')
+    b += box(xr, 316, 326, 48, ['Constriction with few symptoms and serious', 'comorbidity: defer until symptoms warrant it'], 'b1', 'f-s')
+    b += T(12, 388, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 63 (alternative scenarios).', 'f-s', 'start')
+    return svg(398, b)
+
+
+# ------------------------------------------------------------------ 3 shock: which device, then what (ch. 64)
+
+def s7_shock_device_choice():
+    """Temporary support in the two shock cases of ch. 64: VA-ECMO, LV distension, weaning; small femoral vessels."""
+    b = T(12, 22, 'The chapter\'s two shock cases: from first device to weaning', 'f-h', 'start')
+    # Case A
+    b += T(12, 46, 'Case A: anterolateral STEMI, VF in the lab, refractory hypotension, left main disease, lactate 6', 'f-h', 'start')
+    b += _s7_s7_card(10, 56, 226, 168, 'Femoral VA-ECMO with PCI', [
+        'Ultrasound; mark the inguinal', '  ligament (no high stick)',
+        'Arterial 15 F or more, venous', '  25 F or more; smallest that',
+        '  gives the flow for the BSA',
+        '6 F antegrade SFA reperfusion', '  line, Y-ed to the arterial limb',
+        'ACT over 250; MAP 65 to 75'], 'b0')
+    b += arrow(236, 140, 250, 140)
+    b += _s7_s7_card(252, 56, 226, 168, 'LV distended, EF about 5%', [
+        '1 Maximise ECMO drainage',
+        '2 Look for pulmonary oedema', '  and severe MR',
+        '3 Inotropes',
+        '4 Vent the LV: Impella across', '  the valve (watch haemolysis),',
+        '  transseptal LA cannula, or', '  8 F transapical sucker'], 'warn')
+    b += arrow(478, 140, 492, 140)
+    b += _s7_s7_card(494, 56, 216, 168, 'Recovered (day 4, EF 50%)', [
+        'Warm, pulsatile, steady', '  rhythm, ventilating',
+        'Echo: LVEF over 25%, aortic', '  VTI over 10 cm, S\' over 6 cm/s',
+        'Flow down 0.5 L/min every', '  30 min to 2 L/min',
+        'Pulsatile over 24 h; MAP over', '  65 off drugs; PaO2 over 100',
+        '  on air'], 'ok')
+    b += box(494, 232, 216, 44, ['Decannulate soon, in theatre,', 'with TOE; inotropes as needed'], 'ok', 'f-s')
+    # flow tiles
+    b += T(12, 248, 'Flow the cannula gives (chapter figures)', 'f-h', 'start')
+    for i, (lab, val, v) in enumerate([('15 F arterial', '4.4 to 4.5 L/min, CI about 2', 4.45), ('17 F arterial', '5.8 L/min', 5.8)]):
+        y = 258 + i * 26
+        b += T(102, y + 15, lab, 'f-s', 'end')
+        b += _s7_s7_rect(110, y + 2, v * 40, 18, 'b0', 4)
+        b += T(110 + v * 40 + 6, y + 16, val, 'f-n', 'start')
+    # Case B
+    yb = 324
+    b += T(12, yb, 'Case B: non-ischaemic shock, CI 1.2, SvO2 40%, rising LFTs, femoral arteries 4 mm, BSA 2.1', 'f-h', 'start')
+    nots = [('No IABP', ['raises coronary perfusion', 'but gives no output']),
+            ('No femoral CP', ['Impella CP needs a', '14 F sheath']),
+            ('No femoral ECMO', ['needs 15 to 17 F; a 15 F', 'cannula is 5 mm across'])]
+    for i, (h, ls) in enumerate(nots):
+        b += _s7_s7_card(10 + i * 160, yb + 10, 152, 72, h, ls, 'b1')
+    b += arrow(490, yb + 46, 508, yb + 46)
+    b += _s7_s7_card(510, yb + 10, 200, 72, 'Right axillary Impella', ['5.0 or 5.5 by cut-down and', 'graft; unloads the LV and', 'lets her walk'], 'ok')
+    b += T(12, yb + 106, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 64. SFA, superficial', 'f-s', 'start')
+    b += T(12, yb + 123, 'femoral artery; VTI, velocity-time integral; S\', tissue Doppler systolic annular velocity. Bars from zero, in proportion to flow.', 'f-s', 'start')
+    return svg(yb + 134, b)
+
+
+# ------------------------------------------------------------------ 4 LVAD exchange: outflow graft entered at re-entry (ch. 65)
+
+def s7_lvad_reentry():
+    """Ordered response when the LVAD outflow graft is entered at redo sternotomy."""
+    b = T(12, 22, 'Redo for pump exchange: massive bleeding at the xiphoid means the outflow graft is open', 'f-h', 'start')
+    steps = [
+        ('Pack and close', ['Pack the chest; pull the sternum', 'together with towel clips']),
+        ('Pump off', ['The graft has no valve: blood', 'now leaks from both directions']),
+        ('Inotropes and volume', ['MAP rises, but so does LVEDP:', 'pulmonary congestion follows']),
+        ('Femoral bypass', ['Groin cannulation; pump suckers', 'into the wound']),
+        ('Cool', ['About 20 minutes, towards 18°C']),
+        ('Circulatory arrest', ['Find the graft; clamp it on both', 'sides of the hole (two-way flow)']),
+        ('Repair, then rewarm', ['Restart bypass once the graft', 'is controlled'])]
+    y = 40
+    for i, (h, ls) in enumerate(steps):
+        x = 10 + (i % 2) * 0
+        cls = 'warn' if i in (0, 5) else 'b0'
+        b += _s7_s7_rect(40, y, 380, 46, cls)
+        b += _s7_s7_num(22, y + 23, i + 1)
+        b += T(50, y + 19, h, 'f-h', 'start')
+        b += _s7_s7_txt(228, y + 18, ls, size=11, step=14)
+        if i < len(steps) - 1:
+            b += arrow(230, y + 46, 230, y + 54)
+        y += 54
+    # right column: why and prevention
+    xr = 432
+    b += _s7_s7_card(xr, 40, 278, 120, 'Do not chase the graft', ['Going for the hole through a part-', 'divided sternum without arrest', 'can widen the tear and the patient', 'exsanguinates before control.', 'A short arrest is well tolerated.'], 'warn')
+    b += _s7_s7_card(xr, 172, 278, 104, 'Trade-off', ['Pump off plus inotropes buys', 'pressure only for a short time;', 'the left heart fills and the', 'lungs congest until bypass runs.'], 'b1')
+    b += _s7_s7_card(xr, 288, 278, 128, 'Before any LVAD re-entry', ['Expose the femoral vessels or', 'place sheaths before the saw', '(ch. 66). At transplant, clamp', 'the outflow graft as bypass starts:', 'an unclamped graft shunts aortic', 'blood back into the heart.'], 'ok')
+    b += T(12, y + 14, 'Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 65 (pump exchange scenario)', 'f-s', 'start')
+    b += T(12, y + 31, 'and ch. 66 (redo explant and the unclamped outflow graft).', 'f-s', 'start')
+    return svg(y + 42, b)
+
+
+# ------------------------------------------------------------------ 5 minimally invasive incisions (ch. 68)
+
+def _s7_s7_torso(cx, top):
+    """Simple front torso outline with sternum and ribs; patient's right on the viewer's left."""
+    out = ''
+    w = 150
+    d = (f'M{cx - 34} {top} L{cx - 34} {top + 22} C{cx - 90} {top + 30} {cx - w} {top + 40} {cx - w + 4} {top + 90} '
+         f'L{cx - w + 14} {top + 300} C{cx - w + 20} {top + 360} {cx - w + 30} {top + 400} {cx - w + 46} {top + 430} '
+         f'L{cx + w - 46} {top + 430} C{cx + w - 30} {top + 400} {cx + w - 20} {top + 360} {cx + w - 14} {top + 300} '
+         f'L{cx + w - 4} {top + 90} C{cx + w} {top + 40} {cx + 90} {top + 30} {cx + 34} {top + 22} L{cx + 34} {top}')
+    out += _s7_s7_path(d, 'f-l', 'fill:none')
+    # clavicles
+    out += _s7_s7_path(f'M{cx - 12} {top + 40} C{cx - 50} {top + 34} {cx - 90} {top + 44} {cx - 122} {top + 40}', 'f-l')
+    out += _s7_s7_path(f'M{cx + 12} {top + 40} C{cx + 50} {top + 34} {cx + 90} {top + 44} {cx + 122} {top + 40}', 'f-l')
+    # sternum
+    out += _s7_s7_rect(cx - 13, top + 40, 26, 170, 'track', 6)
+    out += _s7_s7_path(f'M{cx - 8} {top + 210} L{cx} {top + 230} L{cx + 8} {top + 210}', 'f-l', 'fill:none')
+    # ribs: interspace k lies below rib k
+    for k in range(1, 8):
+        yy = top + 40 + k * 24
+        for s in (-1, 1):
+            out += _s7_s7_path(f'M{cx + s * 14} {yy} C{cx + s * 60} {yy + 8} {cx + s * 110} {yy + 20} {cx + s * 136} {yy + 40}', 'f-grid', 'fill:none')
+    # costal margins
+    out += _s7_s7_path(f'M{cx - 8} {top + 228} C{cx - 50} {top + 250} {cx - 100} {top + 262} {cx - 134} {top + 250}', 'f-l', 'fill:none')
+    out += _s7_s7_path(f'M{cx + 8} {top + 228} C{cx + 50} {top + 250} {cx + 100} {top + 262} {cx + 134} {top + 250}', 'f-l', 'fill:none')
+    # groin creases
+    out += _s7_s7_path(f'M{cx - 120} {top + 360} L{cx - 50} {top + 420}', 'f-dash')
+    out += _s7_s7_path(f'M{cx + 120} {top + 360} L{cx + 50} {top + 420}', 'f-dash')
+    return out
+
+
+def _s7_s7_ics_y(top, k):
+    """y of the k-th intercostal space near the sternum."""
+    return top + 40 + k * 24 + 12
+
+
+def s7_mini_incisions():
+    """Where the minimally invasive operations of ch. 68 are done from (arrangement schematic)."""
+    b = T(12, 22, 'Small incisions: which operation goes through which space', 'f-h', 'start')
+    b += T(12, 40, "Front view, patient's right on the viewer's left; grey curves are ribs. Arrangement schematic, not to scale.", 'f-s', 'start')
+    cx, top = 200, 56
+    b += _s7_s7_torso(cx, top)
+    b += T(cx - 120, top + 6, 'R', 'f-h') + T(cx + 120, top + 6, 'L', 'f-h')
+
+    def cut(x1, y1, x2, y2):
+        return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="f-cut" style="stroke-width:5;stroke-linecap:round"/>'
+
+    def port(x, y):
+        return f'<circle cx="{x}" cy="{y}" r="4.5" class="f-warn"/>'
+    y2 = _s7_s7_ics_y(top, 2)
+    y4 = _s7_s7_ics_y(top, 4)
+    y5 = _s7_s7_ics_y(top, 5)
+    # 1 right anterior 2nd ICS mini-thoracotomy (AVR, Bentall, LVAD outflow)
+    b += cut(cx - 70, y2 + 4, cx - 22, y2 + 1) + port(cx - 92, y2 + 8)
+    b += _s7_s7_num(cx - 46, y2 - 14, 1, 'ok')
+    # 2 upper hemisternotomy
+    b += f'<line x1="{cx}" y1="{top + 34}" x2="{cx}" y2="{_s7_s7_ics_y(top, 3) + 2}" class="f-cut" style="stroke-width:4"/>'
+    b += cut(cx, _s7_s7_ics_y(top, 3) + 2, cx - 24, _s7_s7_ics_y(top, 3) + 6)
+    b += _s7_s7_num(cx + 22, top + 52, 2, 'b0')
+    # 3 right lateral 4th ICS (mitral, tricuspid, ASD, myxoma, maze)
+    b += cut(cx - 132, y4 + 26, cx - 104, y4 + 16) + port(cx - 120, y4 + 52) + port(cx - 98, y4 - 2)
+    b += _s7_s7_num(cx - 160, y4 + 2, 3, 'ok')
+    # 4 left anterior 4th ICS (MIDCAB)
+    b += cut(cx + 40, y4 + 4, cx + 96, y4 + 14)
+    b += _s7_s7_num(cx + 70, y4 - 12, 4, 'b0')
+    # 5 left 5th/6th ICS inframammary (LVAD inflow)
+    b += cut(cx + 72, y5 + 30, cx + 124, y5 + 42)
+    b += _s7_s7_num(cx + 140, y5 + 18, 5, 'warn')
+    # 6 robotic CABG ports (left)
+    for (dx, dy) in ((112, _s7_s7_ics_y(top, 2) + 22), (124, y4 + 34), (130, _s7_s7_ics_y(top, 6) + 44)):
+        b += port(cx + dx, dy)
+    b += _s7_s7_num(cx + 156, _s7_s7_ics_y(top, 6) + 64, 6, 'b1')
+    # 7 groins
+    b += cut(cx - 104, top + 388, cx - 82, top + 406) + cut(cx + 104, top + 388, cx + 82, top + 406)
+    b += _s7_s7_num(cx - 128, top + 404, 7, 'b1')
+    # 8 right IJ
+    b += port(cx - 24, top + 14)
+    b += _s7_s7_num(cx - 52, top + 12, 8, 'b1')
+    # legend
+    xl, yl = 392, 60
+    items = [
+        (1, 'ok', 'Right anterior 2nd space, about 5 cm', ['AVR; mini Bentall (enter the pleura lateral to', 'the right ITA, which is tied); LVAD outflow.', 'Camera port (dot) lateral in the same space.']),
+        (2, 'b0', 'Upper hemisternotomy, J or T to space 3 or 4', ['AVR; Bentall alternative.']),
+        (3, 'ok', 'Right lateral 4th space, anterior axillary line', ['Mitral, tricuspid, ASD, myxoma, maze. Dots:', 'camera port with CO2, clamp stab incision.']),
+        (4, 'b0', 'Left anterior 4th space', ['MIDCAB: IMA grafts for 1 or 2 vessel disease,', 'or hybrid with PCI; can be off pump.']),
+        (5, 'warn', 'Left 5th or 6th space, inframammary', ['LVAD inflow at the apex (sternal sparing,', 'with incision 1 for the outflow graft).']),
+        (6, 'b1', 'Robotic CABG ports', ['Camera in space 4 or 5; arms in spaces 2 or 3', 'and 6 or 7, a palm\'s width apart (side', 'not stated in the chapter; drawn left).']),
+        (7, 'b1', 'Femoral artery and vein', ['Cut-down with purse-strings, or percutaneous;', 'venous tip at the SVC-RA junction on TOE.']),
+        (8, 'b1', 'Right internal jugular', ['Extra SVC drainage; bicaval for right heart.'])]
+    for n, cls, h, ls in items:
+        b += _s7_s7_num(xl, yl, n, cls)
+        b += T(xl + 16, yl + 4, h, 'f-h', 'start')
+        b += _s7_s7_txt(xl + 16, yl + 21, ls, size=11, step=14)
+        yl += 30 + 14 * len(ls)
+    yb = max(yl, top + 440) + 6
+    b += T(12, yb, 'Original drawing for these notes, after the approaches described in TSRA Clinical Scenarios ch. 68. Rib and port positions', 'f-s', 'start')
+    b += T(12, yb + 17, 'are schematic; the chapter gives the interspace for each, not exact skin points.', 'f-s', 'start')
+    return svg(yb + 28, b)
+
+
+# ---- figs_S8.py
+
+
+
+def _s8_s8_rect(x, y, w, h, cls, rx=4, extra=''):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"{extra}/>'
+
+
+def _s8_s8_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _s8_s8_clamp(x1, y1, x2, y2):
+    """A vascular clamp drawn as a heavy bar with a small handle mark."""
+    return (f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" class="f-l" style="stroke-width:5;opacity:.8"/>'
+            f'<circle cx="{x2}" cy="{y2}" r="5" class="f-b0"/>')
+
+
+def _s8_s8_flow(nodes, cls='b0'):
+    """nodes: list of (x, y, w, h, lines, cls). Returns boxes only."""
+    out = ''
+    for x, y, w, h, lab, c in nodes:
+        out += box(x, y, w, h, lab, c or cls, 'f-s')
+    return out
+
+
+# ------------------------------------------------------------------ 1 PDA ligation through a left thoracotomy
+
+def s8_pda_ligation():
+    """Left thoracotomy view of the duct and neighbours; test occlusion and bail-out (TSRA Clinical Scenarios ch. 70)."""
+    b = T(12, 22, 'Preterm duct ligation: name every structure before the test clamp', 'f-h', 'start')
+    # arch and descending aorta
+    b += _s8_s8_path('M70 110 C150 70 290 70 340 110 C362 128 372 160 372 200 L372 338', 'f-vessel', 'stroke-width:30')
+    # left subclavian
+    b += _s8_s8_path('M300 84 C302 66 306 52 312 38', 'f-vessel', 'stroke-width:16')
+    # main and left PA, lower and anterior
+    b += _s8_s8_path('M60 268 C140 262 200 262 250 270', 'f-vessel', 'stroke-width:24;opacity:.35')
+    # duct from under the arch opposite the subclavian down to the LPA
+    b += _s8_s8_path('M318 128 C300 178 270 218 246 262', 'f-duct', 'stroke-width:12;opacity:.8')
+    # vagus and recurrent laryngeal
+    b += _s8_s8_path('M268 36 C272 90 290 150 300 220 C302 250 306 280 310 330', 'f-nerve')
+    b += _s8_s8_path('M296 196 C278 230 258 246 252 226 C246 200 268 160 262 120', 'f-nerve', 'stroke-dasharray:3 3')
+    # phrenic, anterior
+    b += _s8_s8_path('M150 40 C146 130 140 220 136 340', 'f-nerve')
+    # labels
+    b += T(150, 66, 'Aortic arch', 'f-s')
+    b += T(390, 300, ['Descending', 'aorta'], 'f-s', 'start')
+    b += T(322, 42, 'Left subclavian', 'f-s', 'start')
+    b += T(66, 298, 'Main and left PA', 'f-s', 'start')
+    b += arrow(212, 196, 268, 210) + T(206, 186, 'Duct, opposite', 'f-s', 'end') + T(206, 202, 'the subclavian', 'f-s', 'end')
+    b += T(240, 352, 'Vagus', 'f-s', 'start')
+    b += arrow(228, 150, 255, 176) + T(222, 140, 'Recurrent laryngeal', 'f-s', 'end') + T(222, 156, 'loops under duct', 'f-s', 'end')
+    b += T(130, 356, 'Phrenic', 'f-s', 'end')
+    b += _s8_s8_clamp(270, 224, 300, 196)
+    b += T(12, 378, 'Patient right side down; lung retracted forward; 3rd or 4th space. Arrangement schematic.', 'f-s', 'start')
+    # right panel
+    x = 472
+    b += box(x, 50, 238, 78, ['Test-occlude with forceps:', 'diastolic pressure rises,', 'aorta keeps pulsing: proceed'], 'ok', 'f-s')
+    b += box(x, 146, 238, 96, ['Pressure, heart rate and SpO2 fall:', 'release; is it the aorta or LPA?', 'If truly the duct, suspect duct-', 'dependent systemic flow: stop'], 'warn', 'f-s')
+    b += box(x, 260, 238, 62, ['Clip if under 10 mm, or silk tie;', 'no diathermy near the nerve'], 'b0', 'f-s')
+    b += box(x, 336, 238, 34, 'LPA tear: finger, heparin, bypass', 'b1', 'f-s')
+    return svg(392, b)
+
+
+# ------------------------------------------------------------------ 2 secundum ASD rims
+
+def s8_asd_rims():
+    """Secundum ASD: what each deficient rim endangers, device limits and closure thresholds (ch. 71)."""
+    b = T(12, 22, 'Secundum ASD: each rim under 5 mm threatens a different neighbour', 'f-h', 'start')
+    cx, cy = 210, 200
+    b += f'<ellipse cx="{cx}" cy="{cy}" rx="150" ry="120" class="f-b1"/>'
+    b += f'<ellipse cx="{cx + 6}" cy="{cy + 4}" rx="58" ry="44" class="f-lumen"/>'
+    b += T(cx + 6, cy + 2, 'Defect', 'f-h') + T(cx + 6, cy + 18, 'up to 38 mm', 'f-s')
+    b += T(cx, 66, 'superior', 'f-s') + T(cx, 344, 'inferior', 'f-s')
+    b += T(54, cy + 4, 'anterior', 'f-s', 'end') + T(366, cy - 14, 'posterior', 'f-s', 'start')
+    rims = [
+        (150, 140, 96, 88, 'Anterosuperior', 'aorta: erosion'),
+        (262, 138, 330, 82, 'Posterosuperior', 'SVC obstruction'),
+        (290, 206, 420, 206, 'Posterior', 'right upper vein'),
+        (258, 252, 330, 318, 'Posteroinferior', 'IVC obstruction'),
+        (150, 258, 96, 318, 'Anteroinferior', 'AV valves'),
+    ]
+    for x1, y1, x2, y2, a, c in rims:
+        b += f'<circle cx="{x1}" cy="{y1}" r="5" class="f-warn"/>' + line(x1, y1, x2, y2, 'f-dash')
+    b += T(96, 74, 'Anterosuperior: aorta', 'f-s', 'middle') + T(96, 88, '(erosion)', 'f-s', 'middle')
+    b += T(330, 66, 'Posterosuperior:', 'f-s', 'middle') + T(330, 80, 'SVC obstruction', 'f-s', 'middle')
+    b += T(424, 194, 'Posterior:', 'f-s', 'start') + T(424, 208, 'right upper vein', 'f-s', 'start')
+    b += T(330, 334, 'Posteroinferior: IVC', 'f-s', 'middle')
+    b += T(96, 334, 'Anteroinferior: AV valves', 'f-s', 'middle')
+    x = 520
+    b += box(x, 50, 190, 112, ['Device suits if', 'long axis 38 mm or less', '(end-systole), rims 5 mm,', 'single defect, no R-L', 'shunt from PH'], 'ok', 'f-s')
+    b += box(x, 176, 190, 78, ['Observe at 3 to 5 y:', 'under 8 mm and', 'Qp:Qs under 1.5'], 'b0', 'f-s')
+    b += box(x, 268, 190, 78, ['Close: still open at 5 y', 'with Qp:Qs over 1.2,', 'or symptoms'], 'warn', 'f-s')
+    b += T(12, 372, 'Septum seen from the right atrium; arrangement schematic. Thresholds as given in TSRA ch. 71.', 'f-s', 'start')
+    return svg(384, b)
+
+
+# ------------------------------------------------------------------ 3 coarctation extended end-to-end
+
+def _s8_s8_arch(ox, oy, pinch=True):
+    """Outline of transverse arch and descending aorta with a coarctation waist, origin top-left."""
+    x0, x1 = ox + 20, ox + 220
+    top, bot = oy + 60, oy + 92
+    dl, dr = ox + 190, ox + 222
+    w = 11 if pinch else 0
+    d = (f'M{x0} {bot} L{x0} {top} L{dr} {top} L{dr} {oy + 150} L{dr - w} {oy + 166} L{dr} {oy + 182} '
+         f'L{dr} {oy + 300} L{dl} {oy + 300} L{dl} {oy + 182} L{dl + w} {oy + 166} L{dl} {oy + 150} L{dl} {bot} Z')
+    out = f'<path d="{d}" class="f-lumen"/>'
+    for hx, lab in ((ox + 50, 'Inn'), (ox + 105, 'LCCA'), (ox + 160, 'LSCA')):
+        out += _s8_s8_rect(hx - 8, oy + 28, 16, 32, 'b0', 3) + T(hx, oy + 22, lab, 'f-s')
+    return out
+
+
+def s8_coarct_eea():
+    """Extended end-to-end repair and the radical variant for arch hypoplasia (ch. 73)."""
+    b = T(12, 22, 'Coarctation: excise all ductal tissue and join without tension', 'f-h', 'start')
+    # panel A
+    ox, oy = 10, 44
+    b += T(ox + 120, oy + 2, 'A  Simple: extended end-to-end', 'f-h')
+    b += _s8_s8_arch(ox, oy)
+    b += _s8_s8_rect(ox + 190, oy + 122, 32, 66, 'warn', 2, ' style="opacity:.55"')
+    b += line(ox + 176, oy + 120, ox + 236, oy + 120, 'f-cut') + line(ox + 176, oy + 190, ox + 236, oy + 190, 'f-cut')
+    b += _s8_s8_path(f'M{ox + 190} {oy + 166} C{ox + 160} {oy + 180} {ox + 130} {oy + 200} {ox + 112} {oy + 222}', 'f-duct')
+    b += T(ox + 104, oy + 240, 'Duct (ligated)', 'f-s')
+    b += _s8_s8_clamp(ox + 92, oy + 112, ox + 176, oy + 50)
+    b += T(ox + 70, oy + 128, ['C-clamp: arch,', 'part of LCCA', 'and LSCA'], 'f-s')
+    b += _s8_s8_clamp(ox + 176, oy + 262, ox + 238, oy + 262)
+    b += T(ox + 242, oy + 290, 'distal clamp', 'f-s', 'start')
+    b += T(ox + 246, oy + 150, ['Excise', 'en bloc'], 'f-s', 'start')
+    b += T(ox + 10, oy + 330, ['Back wall first, running 6-0 or 7-0;', 'clamp time under 20 to 30 min'], 'f-s', 'start')
+    # panel B
+    ox = 372
+    b += T(ox + 120, oy + 2, 'B  Hypoplastic arch: radical', 'f-h')
+    b += _s8_s8_arch(ox, oy, pinch=True)
+    b += _s8_s8_clamp(ox + 70, oy + 112, ox + 150, oy + 46)
+    b += T(ox + 26, oy + 128, ['Clamp just', 'beyond the', 'innominate'], 'f-s', 'start')
+    b += _s8_s8_path(f'M{ox + 92} {oy + 92} L{ox + 192} {oy + 92}', 'f-cut', 'stroke-dasharray:6 4;stroke-width:3')
+    b += T(ox + 182, oy + 34, ['dashed: open', 'the lesser curve'], 'f-s', 'start')
+    b += _s8_s8_path(f'M{ox + 236} {oy + 230} C{ox + 280} {oy + 180} {ox + 260} {oy + 120} {ox + 200} {oy + 100}', 'f-l', 'marker-end:url(#ah)')
+    b += T(ox + 250, oy + 252, ['bring the', 'descending', 'aorta up'], 'f-s', 'start')
+    b += box(ox + 6, oy + 318, 330, 42, ['Innominate must stay open:', 'it carries all brain flow'], 'warn', 'f-s')
+    b += T(12, 418, 'Left thoracotomy view, schematic; head vessels labelled Inn, LCCA, LSCA. Shaded: coarctation and ductal tissue removed.', 'f-s', 'start')
+    return svg(430, b)
+
+
+# ------------------------------------------------------------------ 4 critical aortic stenosis pathway
+
+def s8_las_pathway():
+    """Critical neonatal AS: stabilise, balloon, routes after balloon-induced AR; later thresholds (ch. 76)."""
+    b = T(12, 22, 'Critical neonatal aortic stenosis: balloon first, with surgery standing by', 'f-h', 'start')
+    b += box(20, 40, 300, 48, ['Neonate with heart failure or', 'duct-dependent systemic flow'], 'warn', 'f-s')
+    b += arrow(170, 88, 170, 104)
+    b += box(20, 106, 300, 48, ['Intubate, inotropes,', 'PGE1 if duct-dependent'], 'b0', 'f-s')
+    b += arrow(170, 154, 170, 170)
+    b += box(20, 172, 300, 48, ['Balloon valvotomy (not with', 'significant AR or tiny annulus)'], 'b1', 'f-s')
+    b += arrow(110, 220, 90, 244) + arrow(230, 220, 250, 244)
+    b += box(10, 246, 160, 64, ['Good result:', 'about half need', 'repeat within 5 y'], 'ok', 'f-s')
+    b += box(180, 246, 150, 64, ['Severe AR', '(about 18%)', '± residual AS'], 'warn', 'f-s')
+    b += arrow(255, 310, 255, 326)
+    b += box(180, 328, 150, 40, 'Ross-Konno', 'b1', 'f-h')
+    x = 360
+    b += T(x, 52, 'Beyond the neonate, intervene for', 'f-h', 'start')
+    b += T(x, 70, 'symptoms or a gradient over:', 'f-s', 'start')
+    b += box(x, 80, 168, 54, ['Catheter peak-to-peak', '20 to 30 mmHg'], 'b0', 'f-s')
+    b += box(x + 182, 80, 168, 54, ['Doppler peak', '30 to 40 mmHg'], 'b0', 'f-s')
+    b += T(x, 160, 'Options with growth potential', 'f-h', 'start')
+    b += T(x, 178, ['Surgical valvotomy (not with AR); Ozaki', 'pericardial reconstruction; homograft root; Ross'], 'f-s', 'start')
+    b += T(x, 226, 'Older children and adults', 'f-h', 'start')
+    b += T(x, 244, ['AVR ± annular enlargement; root replacement;', 'repair ± annular stabilisation. Weigh warfarin,', 'pregnancy, adherence and lifestyle.'], 'f-s', 'start')
+    b += T(x, 312, 'Subaortic stenosis: operate at', 'f-h', 'start')
+    b += T(x, 330, ['Discrete membrane: symptoms, peak 40 to 50, new AR', 'Diffuse tunnel: peak 50 to 60 (modified Konno)', 'HOCM: by symptoms, rare in children'], 'f-s', 'start')
+    return svg(386, b)
+
+
+# ------------------------------------------------------------------ 5 MAPCA strategy
+
+def s8_mapca_strategy():
+    """PA-VSD with MAPCAs: four strategies and the flow study for VSD closure (ch. 75)."""
+    b = T(12, 22, 'Pulmonary atresia, VSD, MAPCAs: anatomy chooses the operation', 'f-h', 'start')
+    b += box(130, 36, 460, 64, ['Catheter: pressure in each MAPCA, flow to each segment,', 'true PAs (absent in 10 to 30%), dual supply,', 'neopulmonary artery index (over 200 mm²/m² suits VSD closure)'], 'b1', 'f-s')
+    cols = [
+        (10, ['One-stage', 'unifocalisation', '+ intracardiac', 'repair'], ['Good-size MAPCAs,', 'healthy distal bed,', 'stenoses reachable', 'from the front'], 'ok'),
+        (188, ['One-stage', 'unifocalisation', '+ aorta to', 'neo-PA shunt'], ['Small MAPCAs and', 'distal bed (some', 'fenestrate the', 'VSD instead)'], 'b0'),
+        (366, ['Aorto-', 'pulmonary', 'window'], ['Small true PAs', 'supplying most', 'segments; ligate', 'their collaterals'], 'b0'),
+        (544, ['Staged', 'unifocalisation', 'via thoracotomy'], ['Distal stenoses', 'out of reach of', 'a sternotomy;', 'worse side first'], 'b0'),
+    ]
+    for x, head, sub, cls in cols:
+        b += arrow(360, 100, x + 83, 118)
+        b += box(x, 120, 166, 82, head, cls, 'f-h')
+        b += box(x, 210, 166, 82, sub, 'b0', 'f-s')
+    b += T(12, 318, 'Deciding on the VSD at a one-stage repair: flow study', 'f-h', 'start')
+    b += box(10, 344, 230, 62, ['Perfuse the neo-PA at', '1 cardiac index or more;', 'measure mean PA pressure'], 'b1', 'f-s')
+    b += arrow(240, 362, 290, 354) + arrow(240, 388, 290, 396)
+    b += box(292, 332, 200, 42, '25 mmHg or less: close VSD', 'ok', 'f-s')
+    b += box(292, 380, 200, 42, 'Higher: leave VSD open', 'warn', 'f-s')
+    b += box(506, 344, 204, 62, ['Later catheter: close the', 'VSD if Qp:Qs over 2;', 'else look for stenoses'], 'b0', 'f-s')
+    return svg(434, b)
+
+
+# ------------------------------------------------------------------ 6 TGA pathway
+
+def s8_tga_pathway():
+    """Neonatal TGA by subtype to switch, retraining or Rastelli, REV, Bex-Nikaidoh (ch. 80, ch. 82)."""
+    b = T(12, 22, 'Transposition: mixing first, then the operation the anatomy allows', 'f-h', 'start')
+    b += box(170, 34, 380, 52, ['PGE1 at once; balloon atrial septostomy within', 'hours if mixing is inadequate; stabilise for days'], 'warn', 'f-s')
+    xs = [10, 250, 490]
+    heads = ['Intact septum (50%)', 'VSD (25%)', 'VSD with PS (25%)']
+    for x, h in zip(xs, heads):
+        b += arrow(360, 86, x + 110, 104)
+        b += box(x, 106, 220, 34, h, 'b1', 'f-h')
+    b += box(10, 150, 220, 56, ['Arterial switch in the', 'early neonatal period'], 'ok', 'f-s')
+    b += box(10, 214, 220, 96, ['Late (over 4 to 6 weeks):', 'LV mass adequate: switch;', 'marginal: PA band ± shunt', 'then switch, or switch', 'with ECMO or VAD backup'], 'b0', 'f-s')
+    b += box(250, 150, 220, 74, ['Switch with VSD closure', 'as a neonate, unless fixed', 'pulmonary vascular disease'], 'ok', 'f-s')
+    b += box(250, 232, 220, 78, ['Arch obstruction (IAA,', 'hypoplasia, coarctation):', 'repair at the same', 'operation'], 'b0', 'f-s')
+    b += box(490, 150, 220, 40, 'Focal valvar PS: resect + switch', 'ok', 'f-s')
+    b += box(490, 198, 220, 56, ['Moderate pulmonary hypoplasia,', 'non-committed VSD: Bex-Nikaidoh'], 'b0', 'f-s')
+    b += box(490, 262, 220, 48, ['Atresia or severe PS: REV or', 'Rastelli after the neonatal period'], 'b0', 'f-s')
+    b += T(12, 340, 'Results as quoted in the chapters', 'f-h', 'start')
+    rows = [('Switch, 30-day mortality', (0, 1.6), 'ok', '1.6%'), ('REV, ch. 80', (0, 5), 'b1', 'under 5%'),
+            ('REV, ch. 82 series', (0, 18), 'b1', '18%'), ('Rastelli', (10, 29), 'warn', '10 to 29%')]
+    y = 352
+    lab_w, span, vmax = 250, 360, 30
+    for lab, (lo, hi), cls, txt in rows:
+        b += T(lab_w - 10, y + 17, lab, 'f-s', 'end')
+        b += _s8_s8_rect(lab_w, y + 4, span, 18, 'track', 4)
+        b += _s8_s8_rect(lab_w + span * lo / vmax, y + 4, max(2, span * (hi - lo) / vmax), 18, cls, 4)
+        b += T(lab_w + span * hi / vmax + 8, y + 18, txt, 'f-n', 'start')
+        y += 26
+    b += T(12, y + 14, 'Operative or hospital mortality, axis from zero; series differ (TSRA ch. 80 and ch. 82).', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+# ------------------------------------------------------------------ 7 HLHS pathway
+
+def s8_hlhs_pathway():
+    """HLHS: stabilise, risk, Norwood or hybrid, Glenn, Fontan with timings and survival (ch. 79)."""
+    b = T(12, 22, 'Hypoplastic left heart: three stages, two ways to start', 'f-h', 'start')
+    b += box(10, 36, 330, 64, ['PGE1 0.01 to 0.05 microgram/kg/min;', 'septostomy now if the septum is', 'restrictive (10%); balance Qp:Qs'], 'warn', 'f-s')
+    b += box(380, 36, 330, 64, ['Transplant: anatomy unfit for', 'palliation, or failed Fontan;', 'over 20% die waiting'], 'b0', 'f-s')
+    b += arrow(110, 100, 100, 120) + arrow(240, 100, 470, 120)
+    b += box(10, 122, 300, 70, ['Standard risk: Norwood', '(modified BT 3.5 mm or RV-PA)', 'survival about 90%'], 'ok', 'f-s')
+    b += box(330, 122, 380, 70, ['High risk (premature, under 2.5 kg, RV dysfunction,', 'moderate or worse TR, shock, syndromes): hybrid,', 'ductal stent + bilateral PA bands ± septostomy'], 'b1', 'f-s')
+    b += arrow(160, 192, 160, 212) + arrow(520, 192, 520, 212)
+    b += box(10, 214, 300, 62, ['Glenn (or hemi-Fontan) at', '3 to 6 months: survival 95%'], 'ok', 'f-s')
+    b += box(330, 214, 380, 62, ['Comprehensive stage II: Glenn plus', 'arch reconstruction (more PA stenosis)'], 'b1', 'f-s')
+    b += arrow(160, 276, 300, 300) + arrow(520, 276, 420, 300)
+    b += box(190, 302, 340, 62, ['Fontan at 2 to 4 years: extracardiac 18 to 22 mm', 'tube with 4 mm fenestration; survival over 98%'], 'ok', 'f-s')
+    b += T(12, 392, 'Over 80% reach stage II; 10-year survival over 65 to 70%. Late: effusions, arrhythmia, PLE, plastic bronchitis.', 'f-s', 'start')
+    b += T(12, 409, 'Survival figures are the chapter\'s for standard-risk patients; the notes quote STS and SVR trial figures that are lower.', 'f-s', 'start')
+    return svg(420, b)
+
+
+# ------------------------------------------------------------------ 8 paediatric MCS ladder
+
+def s8_pmcs_ladder():
+    """ECMO to short-term VAD to durable device, with size limits (ch. 86)."""
+    b = T(12, 22, 'Paediatric MCS: rescue on ECMO, then unload with a VAD', 'f-h', 'start')
+    cols = [
+        (10, 'VA ECMO', ['Any size; neck, groin', '(over 15 kg) or central', 'Only option with', 'hypoxaemia', 'Beyond about 2 weeks:', 'more complications'], 'warn'),
+        (250, 'Short-term VAD (weeks)', ['PediMag under 10 kg', '(0.4 to 1.7 L/min)', 'CentriMag 2 to 10 L/min', 'Rotaflow BSA under 1.3', 'Impella 2.5: BSA 0.6 to 1.3', 'Impella 5.0: BSA over 1.2', 'TandemHeart: BSA over 1.3'], 'b1'),
+        (490, 'Durable device', ['Berlin EXCOR: any size,', 'paracorporeal, pneumatic', 'Larger children:', 'intracorporeal pumps or', 'TAH after CT fit-testing'], 'ok'),
+    ]
+    for x, h, lines_, cls in cols:
+        b += box(x, 40, 220, 38, h, cls, 'f-h')
+        b += _s8_s8_rect(x, 86, 220, 140, 'b0', 9)
+        b += T(x + 12, 106, lines_, 'f-s', 'start')
+    b += arrow(230, 59, 248, 59) + arrow(470, 59, 488, 59)
+    b += box(10, 240, 700, 58, ['Why move off ECMO: a VAD unloads better (more recovery and explant), has fewer complications,', 'gives better waiting-list and post-transplant survival, and lowers the PEDIMACS profile'], 'b1', 'f-s')
+    b += T(12, 326, 'PEDIMACS profile at implant (durable VAD when worse than 3 in chronic failure)', 'f-h', 'start')
+    labs = [['1 critical', 'shock'], ['2 progressive', 'decline'], ['3 stable on', 'inotropes'], ['4 resting', 'symptoms'], ['5 exertion', 'intolerant'], ['6 exertion', 'limited'], ['7 advanced', 'NYHA III']]
+    w = 96
+    for i, lab in enumerate(labs):
+        x = 10 + i * (w + 5)
+        cls = 'warn' if i < 2 else ('b1' if i == 2 else 'b0')
+        b += _s8_s8_rect(x, 338, w, 42, cls, 5)
+        b += T(x + w / 2, 355, lab, 'f-s')
+    b += T(12, 402, ['Anticoagulation: heparin or bivalirudin on ECMO and centrifugal pumps; EXCOR needs more,', 'with 2 or more antiplatelet drugs; intracorporeal pumps: warfarin plus an antiplatelet drug.'], 'f-s', 'start')
+    return svg(432, b)
+
+
+# ------------------------------------------------------------------ 9 CDH pathway
+
+def s8_cdh_pathway():
+    """CDH: resuscitate, gentle ventilation, PH treatment, ECMO criteria, delayed repair (ch. 88)."""
+    b = T(12, 22, 'Congenital diaphragmatic hernia: a physiological emergency, repaired later', 'f-h', 'start')
+    steps = [
+        ['Intubate at once (never bag-mask), paralyse,', 'Salem sump on suction, pre- and post-ductal SpO2'],
+        ['Gentle ventilation: pressure mode, fast rate, low peaks;', 'permissive PaCO2 under 60; HFOV if PIP would exceed 25'],
+        ['Echo for heart defects and function; nitric oxide,', 'sildenafil, careful fluids and inotropes'],
+    ]
+    y = 36
+    for s in steps:
+        b += box(10, y, 400, 52, s, 'b0', 'f-s')
+        b += arrow(210, y + 52, 210, y + 66)
+        y += 68
+    b += box(10, y, 400, 52, ['Stable, acidosis resolved, pulmonary hypertension', 'improved: repair (timing varies by unit)'], 'ok', 'f-s')
+    b += arrow(210, y + 52, 210, y + 66)
+    y += 68
+    b += box(10, y, 400, 70, ['Subcostal; reduce; excise sac (10%); sutures', 'for small defects, PTFE patch for large or absent', 'hemidiaphragm; skin-only closure or silo if tight'], 'b1', 'f-s')
+    x = 440
+    b += arrow(410, 196, 438, 196)
+    b += box(x, 36, 270, 24, 'Refractory: consider ECMO', 'warn', 'f-h')
+    b += _s8_s8_rect(x, 66, 270, 136, 'b0', 9)
+    b += T(x + 12, 86, ['A-a gradient over 600 mmHg for 4 h', 'Oxygenation index over 40', '(MAP x FiO2 x 100 / PaO2)', 'PaO2 under 40 or pH under 7.15', 'for 2 h or more', 'Failing conventional therapy'], 'f-s', 'start')
+    b += box(x, 212, 270, 24, 'Not for ECMO', 'b1', 'f-h')
+    b += _s8_s8_rect(x, 242, 270, 86, 'b0', 9)
+    b += T(x + 12, 262, ['Under 2 kg (cannula size)', 'Under 34 weeks', 'Lethal associated anomalies', 'Intracranial haemorrhage'], 'f-s', 'start')
+    b += T(x, 352, ['Selected babies: over 75% survive', 'on ECMO; VV if reversible.'], 'f-s', 'start')
+    b += T(12, y + 92, 'Criteria table in the chapter is garbled in the text layer; sorted here by its two column headings.', 'f-s', 'start')
+    return svg(y + 104, b)
+
+
+# ------------------------------------------------------------------ 10 CPAM types
+
+def s8_cpam_types():
+    """CPAM types 0 to 4: frequency range, cyst size, key feature; antenatal CVR and timing (ch. 90)."""
+    b = T(12, 22, 'CPAM: type 1 is commonest; types 2 and 4 carry the hidden risks', 'f-h', 'start')
+    rows = [
+        ('Type 0', (1, 3), 'cysts under 0.5 cm, airway origin', 'diffuse, usually lethal', 'warn'),
+        ('Type 1', (50, 70), 'one or more cysts 3 to 10 cm', 'mass effect; malignant potential', 'b1'),
+        ('Type 2', (15, 20), 'cysts 0.5 to 2 cm, solid parts', 'other anomalies in 60%', 'b1'),
+        ('Type 3', (5, 10), 'solid, cysts under 0.5 cm', 'whole lobes; distress or death', 'ok'),
+        ('Type 4', (5, 10), 'cysts 5 to 10 cm, alveolar', 'pneumothorax; pleuropulmonary blastoma', 'warn'),
+    ]
+    x0, span, vmax = 80, 190, 70
+    b += T(x0, 44, '% of CPAM (range, from zero)', 'f-s', 'start')
+    y = 54
+    for lab, (lo, hi), size, feat, cls in rows:
+        b += T(12, y + 19, lab, 'f-h', 'start')
+        b += _s8_s8_rect(x0, y + 6, span, 18, 'track', 4)
+        b += _s8_s8_rect(x0, y + 6, span * hi / vmax, 18, cls, 4, ' style="opacity:.45"')
+        b += _s8_s8_rect(x0 + span * lo / vmax, y + 6, max(span * (hi - lo) / vmax, 3), 18, cls, 4)
+        b += T(x0 + span * hi / vmax + 6, y + 20, f'{lo} to {hi}', 'f-n', 'start')
+        b += T(362, y + 13, size, 'f-s', 'start') + T(362, y + 29, feat, 'f-s', 'start')
+        y += 44
+    y += 8
+    b += box(10, y, 228, 76, ['Antenatal: CVR (volume ÷ head', 'circumference) over 1.6', 'predicts hydrops'], 'warn', 'f-s')
+    b += box(246, y, 228, 76, ['Symptomatic: early', 'lobectomy (margins unclear,', 'residual risks infection)'], 'ok', 'f-s')
+    b += box(482, y, 228, 76, ['Asymptomatic: 40 to 60%', 'regress; CT follow-up,', 'resect at about 6 months'], 'b0', 'f-s')
+    b += T(12, y + 100, 'Systemic feeding artery on CT angiography means sequestration, not CPAM.', 'f-s', 'start')
+    return svg(y + 112, b)
+
+
 # ---- figs_D1.py
 """Drawing pass D1: coronary anatomy, grafting, cannulation, cardioplegia and venting (23 November 2026)."""
 

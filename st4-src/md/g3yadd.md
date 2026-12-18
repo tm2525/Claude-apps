@@ -297,3 +297,36 @@ High-risk anatomy: intramural course, slit-like orifice, acute-angle take-off, o
 Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
 
 - **AATS Ebstein anomaly consensus documents** (2024, neonates and infants; 2025, children and adults; both J Thorac Cardiovasc Surg; first author of the consensus presentation Konstantinov IE). New. Affects "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly": this tab cites no AATS Ebstein document. Add as the surgical consensus to read (cone repair timing, neonatal strategy). Source: [AATS event page](https://www.aats.org/events/the-aats-2025-expert-consensus-document-management-of-ebstein-anomaly-in-children-and-adults). How read: AATS event page only. No recommendations were read.
+
+## Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)
+
+Added 18 December 2026. Tests work-up of late failure after tetralogy repair, PVR criteria, redo sternotomy and surgical or transcatheter PVR.
+
+**The case.** A 36-year-old man with fatigue and exertional breathlessness; neonatal BT shunt, tetralogy repair at 4 months. Old notes: right BT shunt, PTFE transannular patch, no coronary across the RVOT. Echo: severe PR, no residual ASD or VSD (bubble negative). CMR: RVEDV:LVEDV 2.6, anatomy unsuitable for a transcatheter valve.
+
+**What the examiner wants, in order.**
+1. Differential: PR, residual VSD, RVOT obstruction, arrhythmia.
+2. Natural history: 87% survival at 20 years; half reintervened by 30 years. PR is the commonest late problem (transannular patch or conduit). Late arrhythmia drives sudden death.
+3. Examination: thoracotomy scar (shunt), ejection murmur (stenosis), early diastolic murmur (PR), signs of RV failure.
+4. Tests that change management: old operation notes (coronaries, conduits); CXR; ECG (RBBB; QRS over 180 ms means VT and sudden death risk, Holter and consider ablation before or during surgery); TTE (RV and RA size, PR, TR, LV function, shunts); CMR (volumes, function, PAs, fibrosis; RVEDVi over 150 mL/m² and RVEDV:LVEDV over 2 are common triggers; RVOT size for a transcatheter valve; distance of RV from sternum); CT for re-entry planning; catheter only if over 40 or ischaemia, coronary anomalies, or transcatheter planning.
+5. Decision (2018 AHA/ACC as quoted): replace the valve, surgically or by catheter, for symptomatic moderate or greater PR after tetralogy repair (I, B-NR); also for asymptomatic RV enlargement (IIa as printed "COR II", B-NR). Pulmonary stenosis grades: under 36, 36 to 64, over 64 mmHg; balloon first for symptomatic moderate or severe stenosis. This man: symptoms, severe PR, ratio 2.6, no catheter option: surgical PVR.
+6. Set-up: arterial line away from the shunt side; no PA catheter; groins prepped for femoral bypass; careful re-entry (RV, conduit or patch may be stuck to the sternum).
+7. Bypass: if there is no atrial communication, beating heart on bypass (bicaval helps drainage); arrest with antegrade cardioplegia if there is an ASD, a VSD to close or a right-sided maze (then bicaval snares); no retrograde needed; 32 to 34°C.
+8. Repair: inspect branch PAs; open through the old patch; resect infundibular muscle bundles; excise native leaflets; stented or stentless valve; bovine pericardial hood to the proximal anastomosis if needed to avoid compression; in a very dilated RVOT a stented valve can sit inside it without a patch; patch branch PA stenoses; pacing wires only with arrhythmia surgery.
+
+**Curveballs.**
+- If asked about valve choice: under 18, bovine jugular vein (heterotopic) or homograft; adults, stented bioprosthesis, stentless porcine root or homograft; no durability difference shown; mechanical rarely. With stentless conduits avoid purse-stringing the distal join and shorten the MPA for laminar flow.
+- If bright red blood appears posterolateral to the pulmonary root: the LA appendage; repair it (on a beating heart, air can reach the left side).
+- If moderate TR: usually improves with a competent pulmonary valve, observe; severe TR: annuloplasty (De Vega or ring) at the same operation.
+- If asked about transcatheter PVR: increasingly first-line in suitable anatomy (RVOT under 28 mm); no long-term data; decide in an MDT.
+
+**Pearls and pitfalls.**
+- Late PR is the commonest reason adults with repaired tetralogy come back.
+- Augment the annulus and patch branch PAs as needed.
+- At redo, the outflow patch or conduit may be fused to the sternum.
+
+**Where the notes differ.**
+- Guideline edition: the chapter quotes the 2018 AHA/ACC guideline and an RVEDVi trigger of 150 mL/m² with RVEDV:LVEDV over 2. The notes carry the 2025 ACC/AHA guideline, which drops indexed RVEDV thresholds and makes PVR reasonable in asymptomatic moderate or greater dysfunction with at least 2 of RVESVi over 80 mL/m², RVEDV 2 or more times LVEDV, RVEF 46% or less, LVEF 50% or less, or falling exercise capacity (g3, "American ACHD guideline 2025: tetralogy of Fallot, part 1"); and ESC 2020, which uses RVESVi 80 or more or RVEDVi 160 or more mL/m² (g3, "ESC 2020 adult congenital guideline, from the guideline itself, part 2"). Use the notes' current criteria; the chapter's ratio over 2 survives in 2025.
+- Transcatheter: chapter gives RVOT under 28 mm; g11 tetralogy section's TSRA cross-reference gives outflow tracts about 16 to 30 mm. Both stated.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 87, "Adult Congenital Heart Disease: Pulmonary Valve Replacement", by Michael Kasten and Jeremy Herrmann, pp. 672 to 676 (Tobin's uploaded copy, read in full). Stout 2018 (AHA/ACC ACHD guideline) and Bhagara 2017 (as printed) are cited by the chapter; not read here (the notes carry the 2025 successor).

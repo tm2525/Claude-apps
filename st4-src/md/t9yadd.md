@@ -392,3 +392,90 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **STS 2026 expert consensus on sublobar resection in NSCLC** (Khullar et al. Ann Thorac Surg; 21 statements). New. Source: [STS news release](https://www.sts.org/node/8737); [CTSNet summary](https://www.ctsnet.org/jans/sts-expert-consensus-document-2026-on-addressing-definition-and-practices-of-sublobar-resection-in-non-small-cell-lung-cancer/). How read: STS release (17 June 2026) and CTSNet summary; the paper was not opened. No grades available.
     - "Intentional: peripheral tumour of 2 cm or less, node negative at operation, with an achievable margin": agrees. STS adds that lobectomy remains the standard for 2 to 3 cm tumours and when margin or nodal assessment cannot be achieved in a lobectomy candidate.
     - "at least 2 cm, or at least the tumour diameter": STS recommends a minimum 10 mm margin for solid tumours (as reported in the STS release). The rule in these notes (2 cm, or a margin-to-tumour ratio of 1) is stricter; cite both.
+
+## Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)
+
+Added 18 December 2026. Tests selection and conduct of pneumonectomy, the test clamp, the space, the sleeve alternative, and the fistulas after both.
+
+**The case.** A 60-year-old man (60 pack-years) with cough has a 4 cm left hilar mass reaching the distal left main pulmonary artery, SUVmax 11, no distant disease. FEV1 2.6 L (73%), DLCO 71%; perfusion 58% right, 42% left; stress echo normal. Bronchoscopy: squamous carcinoma at the left secondary carina, main bronchus clear. Brain MRI clear; avid left hilar nodes; mediastinal EBUS negative.
+
+**What the examiner wants, in order.**
+1. Differential: NSCLC, small-cell, metastasis, lymphoma, nodes. Hoarseness, pain, neck nodes, effusion or a raised hemidiaphragm suggest advanced disease.
+2. Tissue first: central lesions cannot be wedged, so EBUS or endobronchial biopsy (CT-guided or navigational as alternatives). Small-cell, lymphoma and some metastases are not operated on. No diagnostic pneumonectomy.
+3. Stage: PET-CT, brain imaging, and tissue staging of the mediastinum before any extensive resection; consider more EBUS, mediastinoscopy, or VATS biopsy of 5/6 if the AP window looks suspicious.
+4. Fitness: quantitative perfusion scan is required before pneumonectomy. Old rules: FEV1 over 2 L or ppoFEV1 over 800 mL; the chapter's working rule is ppoFEV1 and ppoDLCO each 40% or more (here, my arithmetic: 73% x 0.58 = 42% for FEV1 and 71% x 0.58 = 41% for DLCO, just above the line). Borderline: gases, 6-minute walk, CPET. Echo for right heart function and pulmonary hypertension; stress testing or cardiology by history.
+5. Decision: cT2N1M0, IIB (the chapter's label): pneumonectomy, unless a sleeve resection can clear it, which is the last question asked before committing.
+6. Anaesthesia: right DLT, left DLT or blocker (withdraw anything in the left main bronchus before dividing it); fluid restriction; block or epidural.
+7. Operation: 5th-space posterolateral thoracotomy (thoracoscopy first can exclude pleural spread). Pleural or pericardial spread, or aortic, oesophageal or cardiac invasion, stops it; chest wall, pericardium, diaphragm or limited cava go en bloc. Open the hilar pleura, phrenic forward, ligament down; isolate both veins, then the main artery (no cautery under the arch). Clamp the artery for about a minute: tachycardia or hypotension means check the clamp position, then TEE, and abort if the right ventricle fails. More length: divide the ligamentum or open the pericardium. Staple the artery (or clamp, divide, oversew with 5-0 polypropylene), staple the veins, clear 4L and 7, divide the bronchus flush with the carina, checking airway pressures with the stapler closed. Leak test, cover the stump, finish the node dissection.
+8. Right side: more taxing; lift the azygos; stump cover is mandatory.
+9. The space: balanced drain (never suction), a small catheter with a tap, or no drain; centre the mediastinum on the film by adding or removing air; out at day 1 or 2.
+
+**Curveballs.**
+- If hypotensive the next morning: bleeding, hypovolaemia, ischaemia, arrhythmia, epidural, hypoxia or mediastinal shift. Drain, urgent film (filling space or shift), ECG and enzymes, cautious fluid, pause the epidural.
+- If day 3 after right pneumonectomy brings a left lower lobe infiltrate, frothy sputum and respiratory failure: the chapter reads this as an early fistula soiling the remaining lung. Operated side down, head up, drain, antibiotics, then re-closure with a vascularised flap and washout. Fistula 1 to 10%, mortality 30 to 50%.
+- If 6 weeks out with fever, bloody sputum and a falling fluid level: late fistula. Drain, antibiotics, stabilise, then bronchoscopy and exploration; debride and drain a dirty space, Clagett window after 3 to 4 weeks of closed drainage; close a persisting fistula later with muscle or omentum.
+- If the artery is hard to control: go intrapericardially, or by sternotomy.
+- If aortic adventitia or oesophageal muscle is involved: most stop; focal SVC or vertebra can go en bloc; clip close margins. Left vagus involved: take it, then early cord medialisation.
+- If a 19 mm carcinoid sits at the right upper lobe orifice: sleeve lobectomy. For: tumours at or near the main bronchus, low-grade tumours, bulky peribronchial nodes. Against: T4, N2/N3 (carcinoid excepted), no clear margin.
+- If the sleeve breaks down at day 8 (fever, necrosis, partial dehiscence): see the figure.
+- If haemoptysis at day 14: bronchovascular fistula until proven otherwise; theatre, left DLT placed by bronchoscope, sternotomy for proximal artery control, completion pneumonectomy; no role for embolisation.
+- If the bronchi differ in size: wider bites on the larger side, a tapering wedge, or telescoping.
+
+!fig s1_sleeve_failure | After sleeve lobectomy: breakdown, haemoptysis and stricture, and what the chapter does for each. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 4
+
+**Sleeve technique in brief.** Left DLT; intercostal muscle harvested on entry; minimal node stripping from the bronchi; square cuts with frozen section (margin 5 mm high grade, 3 mm low grade); release for tension; interrupted absorbable sutures with knots outside on cartilage; test to 25 cmH2O; flap between anastomosis and artery, never a full wrap (it can calcify and stricture).
+
+**Pearls and pitfalls.**
+- Test-clamp the artery before dividing any vein.
+- Always ask whether a lesser resection will do.
+- Sleeve against pneumonectomy: 30-day mortality 3 to 5% against about 10%, survival similar or better, more early chest complications. Pneumonectomy mortality 3 to 12%.
+
+**Where the notes differ.**
+- Fitness: notes (Thoracic 2 "ESMO 2025: fitness") use ppo 60% or more to proceed and CPET under 30%; Thoracic 17 "V/Q and perfusion scintigraphy" covers the split calculation.
+- Fistula timing: chapter, early is within one month. Notes (Thoracic 17 "After pneumonectomy"): early is under 2 weeks; rate 1 to 5% for cancer, up to 10% for infection.
+- The day-3 stem: notes (Thoracic 17 "Respiratory failure after lung resection") use a similar day-2 picture with an intact stump as post-pneumonectomy oedema. Bronchoscopy decides.
+- Local recurrence after sleeve: chapter, about 30% (8 to 17% after pneumonectomy). Notes (Thoracic 9 "Sleeve resection: complications"): under 5 to 10%; Epithor favoured sleeve for survival (Thoracic 9 "Sleeve resection").
+- Stage: a 4 cm tumour is T2a in the notes' TNM table; the chapter writes T2b. T2N1 stays IIB in TNM 9 (Thoracic 16).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 4, "Pneumonectomy and sleeve resection", by Ian C. Bostock MD and Mara B. Antonoff MD (adapted from the 1st edition chapter by Michael P. Robich and Daniel Raymond), pp. 47 to 56 (Tobin's uploaded copy, read in full). Rates are the chapter's, from series it does not cite individually.
+
+
+## Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)
+
+Added 18 December 2026. Tests the selection criteria for pulmonary metastasectomy, the order of liver and lung surgery, the approach to bilateral disease, the place of node dissection, and the alternatives to surgery.
+
+**The case.** A 41-year-old former smoker (20 pack-years), ECOG 0, had resection and adjuvant chemotherapy for locally advanced colon cancer 3 years ago. CT now shows bilateral lung nodules, an enlarged subcarinal node and a posterior right liver lesion.
+
+**What the examiner wants, in order.**
+1. Differential: colorectal metastases to liver and lung; a new lung primary with liver spread; separate lung and liver primaries; liver primary with lung spread; colorectal metastases plus a lung primary; benign nodules. The chapter's colorectal figures: 5 to 15% have metastases at diagnosis; untreated metastatic disease 5 to 10% at 5 years; after lung metastasectomy 78% at 3 years and 30 to 50% at 5.
+2. History: 75 to 90% are found on surveillance without symptoms; ask about haemoptysis (central lesion), cough (endobronchial), pain (pleura or wall), breathlessness (airway or effusion), and symptoms of local colonic recurrence. Cardiorespiratory reserve, previous thoracic surgery, smoking (advise stopping).
+3. Tests: CT is the gold standard (thin-section helical CT finds 20% more nodules), ideally within 4 weeks of surgery; PET-CT is poor for small lung metastases (positive in about two-thirds) but better than CT for the mediastinum; bronchoscopy for central lesions; EBUS or mediastinoscopy only for suspicious nodes (positive mediastinal nodes cut the benefit sharply and question resection); lung function.
+4. Selection: primary controlled (R0, no local recurrence), all metastatic disease resectable, enough reserve. Synchronous disease can be done together or staged. Ablation (SBRT, radiofrequency) if unfit or refusing.
+5. Course: no biopsy (typical CT); chemotherapy; lung nodules stable, liver lesion shrinking and necrotic, so liver first (right hepatectomy). One month later a new 1.5 cm node beside the SVC and pulmonary vein appears; plan bilateral VATS wedges with mediastinal node dissection at one sitting.
+6. Operation: DLT, lateral, table broken; VATS inspection; find nodules by sight and touch; stapled wedges with 1 cm margins without taking more lung than needed; bag every specimen; frozen section to exclude a primary lung cancer in a smoker; node dissection; drain, re-expand under vision; turn and repeat.
+
+!fig s1_metastasectomy_route | Bilateral lung and liver metastases: the chapter's selection test, the order of operations in its case, and the approaches it compares. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 8
+
+**Curveballs.**
+- If one node is positive on final histology: nodal metastases at metastasectomy occur in 5 to 28.6% and worsen prognosis (3-year survival 69% node-negative against 38% node-positive). Routine dissection is debated, but enlarged (over 1 cm) or avid nodes must be dissected if you still operate.
+- If asked about approaches for bilateral disease: sternotomy (both lungs at once, poor access to the left lower lobe and back, wound problems after radiotherapy); staged thoracotomies (recovery between, re-CT before the second); clamshell (both sides, both internal mammaries lost, more morbidity); VATS (less pain and shorter stay, similar 5-year survival, no bimanual palpation, possibly more missed nodules).
+- If the nodules are deep or central: segmentectomy or lobectomy; pneumonectomy rarely.
+- If new right-sided nodules appear a year later: repeat metastasectomy can be justified in selected patients, with diminishing returns. All-comer 5-year survival after a second operation 60%, after a third 33%, after four or more 38%; once unresectable, 19% at 2 years (median 8 months).
+- If unfit, heavily operated or refusing: SBRT; radiofrequency ablation (under 5 cm, no more than four lesions in both lungs, needs an access window away from the hilum; uncorrectable coagulopathy forbids it; risks pneumothorax, effusion, fever, infection, bleeding); Nd:YAG laser resection, lobe-sparing for multiple central lesions; isolated lung perfusion with high-dose chemotherapy.
+- If asked for other primaries: the chapter lists series figures for sarcoma (soft tissue 3-year 23% with resection against 2% without), osteosarcoma (better with fewer than two lesions and disease-free interval over 24 months), breast, head and neck, kidney (42 to 45% after complete, 8 to 22% after incomplete resection), germ cell (68%), melanoma, gastric, endocrine, gynaecological and hepatocellular tumours.
+
+**Pearls and pitfalls.**
+- No metastasectomy without control of the primary, and only if every lesion can be removed.
+- Good prognostic features: complete resection, disease-free interval over 36 months, a solitary metastasis.
+- Mediastinal staging identifies those who are not disease-free.
+- Concurrent, sequential or staged resection gives similar survival; VATS is acceptable in selected patients.
+- Discuss ablation as an alternative at MDT.
+
+**Where the notes differ.**
+- Evidence of benefit: the chapter compares operated series with unoperated or historical groups. Notes (Thoracic parent tab "Pulmonary metastasectomy"; Thoracic 7 "Metastasectomy and oligometastatic disease"): PulMiCC, the only randomised trial (colorectal, 93 patients), gave 36.4% against 29.6% 5-year survival, hazard ratio 0.93 (0.56 to 1.56), neither proving nor excluding benefit; controls lived far longer than the near-zero historical assumption.
+- Number of lesions: chapter gives no limit. Notes (Thoracic parent tab, STS 2019 consensus): selection is best with three or fewer metastases; SABR or ablation is reasonable for high-risk patients.
+- Sarcoma: notes (Thoracic 13 "Soft tissue sarcoma: UK guidelines 2024, part 2") say benefit is unproven, with 20 to 40% long-term survivors in selected series; the chapter's 23% against 2% is a non-randomised comparison.
+- Approach, margins, disease-free interval and nodal sampling: consistent with Thoracic 9 "Pulmonary metastasectomy (TSRA ch. 15)" and its best-evidence topic on VATS against open surgery.
+- The chapter lists "inoperable non-small cell lung cancer" among radiofrequency criteria for metastases, which reads as carried over from a primary lung cancer source.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 8, "Pulmonary Metastasectomy", by Fatuma Kromah MD and Dennis Wigle MD, pp. 79 to 84 (Tobin's uploaded copy, read in full). Survival figures are the chapter's; it lists Pastorino 1997 (International Registry), Ercan 2004 and Jaklitsch 2001 among its readings (cited by the chapter; not read).

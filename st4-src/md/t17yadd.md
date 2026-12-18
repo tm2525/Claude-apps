@@ -826,3 +826,120 @@ Quote the UK first: 90-day survival 98.4% after lung cancer surgery (NLCA 2026).
 Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
 
 - **GOLD 2027 report** (previewed 5 to 9 November 2026; publication stated for 18 November 2026). Updated. Affects the GOLD lines in this tab: label the edition quoted as superseded. Reported 2027 changes: group A initial therapy is now a LAMA (previously "a bronchodilator"); CT should be considered at least once in every COPD patient where available, with lung volume reduction evaluation and lung cancer screening listed as CT indications; the spirometry section says neither the fixed 0.7 ratio nor the lower limit of normal is intrinsically right; six pre-COPD groups are defined; the rehabilitation and cardiovascular chapters are rewritten. Source: [Healio, 9 November 2026](https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd); [HCPLive](https://www.hcplive.com/view/what-s-new-in-2027-gold-report-copd). How read: news reports of the GOLD conference presentation (secondary); the report itself was not opened. None of the reports mentions lung volume reduction, valves or transplant.
+
+## Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)
+
+Added 18 December 2026. Tests the first-hour safety moves for a post-resection fistula, then the three surgical principles, timing by nutrition, and how to reach a retracted left stump.
+
+**The case.** A 65-year-old man with COPD, two weeks after right pneumonectomy, returns with fever, anorexia, breathlessness and copious thin salmon-coloured sputum that has turned thick and foul. Film: more air in the right space than at discharge; CT: surgical emphysema. White count 25, pre-renal biochemistry.
+
+**What the examiner wants, in order.**
+1. Differential: fistula, effusion, pneumonia in the remaining lung. Know the context: commoner after pneumonectomy (the chapter quotes 4.5 to 20%) than lobectomy (0.5 to 1%); risks are chemotherapy or radiotherapy before or after, a long stump, poor nutrition, prolonged ventilation, tumour at the bronchial margin, heavy smoking, COPD, steroids and technique.
+2. Presentation varies with timing: fever, copious sputum (space fluid draining up the airway), malaise; pneumonia-like spill into the remaining lung; a new or larger air leak if a drain is still in; late missed cases can discharge through the chest wall.
+3. Tests that change management. Compare the film with the discharge film (a pneumonectomy space takes weeks to fill, so the trend is what matters). CT shows a changing fluid level, failure to fill, gas round the stump or the fistula itself. Bloods, blood and sputum cultures, group and coagulation for theatre; space fluid for culture and cytology once drained. Bronchoscopy makes the diagnosis: see the stump; instil fluid and look for bubbles if small.
+4. Immediate management: operated side down to stop infected fluid spilling into the good lung, resuscitate, broad-spectrum antibiotics, then a chest drain on the fistula side. Pus and a persistent leak confirm it; no leak does not exclude it. Put the drain a space or two higher than usual: the diaphragm rises after resection and a low tube can enter the abdomen.
+5. Decision on timing. Under 14 days and fit: early repair. Over 14 days: keep the space well drained and delay surgery while nutrition and strength are rebuilt.
+6. The operation rests on three principles: debride and wash out the infected space; revise the stump; obliterate the space.
+   - Washout: VATS can wash out and drain when the fistula is small enough for endoscopic control; a thoracotomy is usually needed if the stump must be revised. Afterwards drain with well-placed tubes, continuous or repeated antibiotic irrigation, or open packing; proceed to closure when irrigation cultures or pleural Gram stain show the space is clean.
+   - Stump: re-resect and re-close, leaving no more than about 1 cm from the carina after pneumonectomy; buttress with vascularised tissue, muscle first (latissimus often already divided; serratus, intercostal, pectoralis major, trapezius, rectus abdominis; involve plastics), or pericardial fat or omentum when muscles are wasted.
+   - Space: Clagett (fill the clean cavity with antibiotic solution and close watertight), muscle transposition, or thoracoplasty (now rarely used: disfiguring and impairs the remaining lung's mechanics).
+7. Afterwards: watch the remaining lung for aspiration pneumonia, nutrition, irrigation cultures, and tension-free chest wall closure (rib resection and muscle mobilisation may be needed).
+
+**Curveballs.**
+- If asked where to put the first drain, then higher than the usual space, because the hemidiaphragm is elevated after resection.
+- If asked how to make an open window, then a U-shaped incision over the dependent space; raise a skin flap; resect two or three rib segments; turn the flap in and sew it to the parietal pleura so the tract epithelialises; pack or VAC.
+- If asked when bronchoscopic closure works, then size decides: over about 8 mm rarely closes endoscopically. Options are stents, glues and sealants, coils, expanders and Amplatzer occluders; results vary by centre; use as a bridge in high-risk patients, and as possibly the only palliation when the fistula is malignant.
+- If the left main stump has retracted under the aortic arch, then reach it through a right posterolateral thoracotomy (retract the right lung, open the mediastinal pleura below the carina), or a median sternotomy through fresh planes (open the pericardium, develop the space between SVC and aorta, open the posterior pericardium at the carina); central ECMO if exposure is poor or the patient unstable.
+- If the patient is too malnourished for major surgery, then an open window (Eloesser) as a last resort, with a VAC; revise the stump and close once sterile and built up.
+
+**Pearls and pitfalls.**
+- Prevent it at the first operation: cover a pneumonectomy stump with vascularised tissue.
+- Non-surgical causes of a fistula: tumour, infection (TB, abscess) and trauma.
+- Drainage first protects the other lung; everything else can wait for resuscitation.
+- The principles are drainage, infection control (including stump revision) and obliteration of the space.
+- Nutrition and physical condition set the timing of surgery.
+- The open window is not the preferred route; use it when washout and debridement have not controlled the source.
+
+**Where the notes differ.**
+- Incidence: the chapter gives 4.5 to 20% after pneumonectomy and 0.5 to 1% after lobectomy; this tab's "After pneumonectomy" table gives 1 to 5% for cancer (up to 10% for infection) and the "Air leak, bronchopleural fistula after lobectomy" section gives 3 to 5% (Wallwork and Belcher) and 4.19% (series of 4,794).
+- Endoscopic size limit: the chapter's 8 mm matches Wallwork and Belcher in the "Air leak, bronchopleural fistula after lobectomy" section; Mazzella (2024) in the same section uses 5 mm.
+- Late fistula: "After pneumonectomy: Bronchopleural fistula: the drill" says do not re-dissect the scarred hilum and make an open window; the chapter instead keeps the space drained, builds the patient up and then revises the stump, keeping the open window as a last resort. The "Best evidence topics: post-pneumonectomy empyema" section (Zahid 2011) found open strategies succeeded in 80 to 95% of series; give both.
+- New to the notes: the 1 cm maximum stump length, the higher drain site, and the right-thoracotomy route to a retracted left stump.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 10, "Bronchopleural fistula" (printed "Brochopleural Fistula"), by Yogesh Patel and DuyKhanh P. Ceppa, pp. 92 to 97 (Tobin's uploaded copy, read in full). Suggested readings named by the chapter (Berry and Harpole 2014; Liberman and Cassivi 2007; Lois and Noppen 2005; Sarkar 2010; AATS empyema consensus, Shen 2017): cited by the chapter; not read.
+
+## Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)
+
+Added 18 December 2026. Tests when an infected lung needs a surgeon (rarely), how to exclude cancer, and the specific surgical rules for fungus and resistant tuberculosis.
+
+**The case.** A previously well 75-year-old woman admitted with presumed pneumonia has a week of cough, fever and malaise, new haemoptysis, and a month of choking on food. White count 25. CT: a 5 by 6 cm cavity with an air-fluid level in the superior segment of the right lower lobe, with surrounding consolidation.
+
+**What the examiner wants, in order.**
+1. Differential: community-acquired pneumonia, TB, invasive fungus, abscess, bronchiectasis, and a cancer causing post-obstructive infection or cavitating itself. Ask about duration (abscess short, bronchiectasis recurrent), immune status (transplant, chemotherapy, steroids point to invasive Aspergillus), and structural lung disease (bullae, fibrosis, old TB cavities, sarcoid bullae point to a mycetoma); look at the teeth (anaerobes aspirated from oral sepsis).
+2. Tests. Film then CT if the film is not conclusive. Bloods with renal, liver and clotting, blood and urine cultures if febrile, sputum culture (negative in about half of proven infections and often contaminated by mouth flora). Better samples: bronchoscopic lavage of the affected segment, EBUS needle aspirate in rare cases, transthoracic aspiration (useful for an abscess cavity or pleural fluid). If resection is possible: spirometry and gas transfer, group and save or crossmatch.
+3. Diagnosis here: aspiration abscess (dysphagia and choking; dependent site, the lower-lobe superior segments and posterior upper-lobe segments).
+4. Treatment is medical first: broad antibiotics narrowed to cultures with anaerobic cover after aspiration or dental work, for 6 to 8 weeks; physiotherapy and postural drainage; nutrition. Organisms listed: Peptostreptococcus, Bacteroides, Staph aureus, Strep pneumoniae, Haemophilus, Klebsiella, mycobacteria.
+5. Exclude cancer: bronchoscopy for an obstructing tumour or foreign body, with extra cultures; if still suspicious, a transthoracic biopsy of the thickest part of the wall.
+6. Not draining internally, still febrile or not shrinking: radiological catheter drainage, ideally through an area where the pleura is already fused to avoid soiling the space. This has largely replaced surgery.
+7. Surgery (about 10% or fewer). Indications: obstruction by tumour or foreign body, a multidrug-resistant organism, abscess over 6 cm, massive haemoptysis, rupture with empyema or fistula, and cancer that cannot be excluded. Resect only the involved lung (segment or lobe); VATS is feasible but adhesions are dense, so convert early. Double-lumen tube to stop pus spilling across. Buttress the stump only for difficult (resistant) infections; latissimus or omentum for a residual space; decorticate too if it has ruptured. Cavernostomy (drain, debride, fill with a vascularised flap and close, or marsupialise through a limited rib resection) for the unstable patient whose drainage and antibiotics have failed, or when the alternative is a pneumonectomy, which carries high fistula and empyema rates in this setting.
+
+**Curveballs.**
+- If a renal transplant recipient has fever, cough and a 4 cm right upper lobe cavity, then think fungus, most likely aspergilloma (a ball of hyphae, fibrin, mucus and debris giving an air crescent); confirm with sputum culture or Aspergillus-specific serology. Operate for any haemoptysis, and also for enlargement, immunosuppression, rising Aspergillus IgG or HIV. Embolising the bronchial arteries buys time, but resect because the ball recruits new vessels. Lobectomy usually, sublobar for small lesions; expect dense vascular adhesions.
+- If a man in diabetic ketoacidosis has rapidly rising oxygen needs and a dense right upper and middle lobe infiltrate crossing into the chest wall, then suspect zygomycosis (mucormycosis): it crosses tissue planes into chest wall and pericardium. Three parts: reverse the cause (ketoacidosis, neutropenia), high-dose amphotericin B (the chapter gives 1 to 1.5 mg/kg/day) until all signs resolve, and aggressive debridement of all involved lung and chest wall when disease is confined to one lung; surgery improves survival but prognosis stays poor.
+- If an MDR-TB patient (resistant to at least isoniazid and rifampicin) is still culture positive after months of treatment with an enlarging 9 by 13 cm upper lobe cavity, then resect: the cavity is a reservoir shielded from blood-borne drugs. Surgery is otherwise mostly for complications (massive haemoptysis, fistula, empyema, destroyed lung or bronchiectasis, broncholiths, aspergilloma). Build nutrition up (tube feeding if needed); cardiac and lung function testing, a V/Q scan if borderline (a destroyed lobe adds little function). Posterolateral thoracotomy usually; extrapleural dissection if the pleura is involved; intrapericardial vessel control for a frozen hilum; keep an intercostal flap and cover the stump if smear positive, highly resistant or polymicrobial; after a soiled pneumonectomy, leave a planned Eloesser window and close weeks later with antibiotic solution (Clagett).
+
+**Pearls and pitfalls.**
+- Infected lung rarely needs resection; when it does, take only the diseased part.
+- Rule out cavitating cancer in any abscess that does not respond.
+- Aspergilloma and other fungal balls are rare without structural lung disease or immunosuppression.
+- Low threshold to convert VATS to open because of vascular adhesions.
+- Cover the stump with a vascularised pedicle after resection for a resistant organism.
+- Avoid pneumonectomy for abscess where cavernostomy will do.
+
+**Where the notes differ.**
+- Aspergilloma: this tab's "Lung abscess and fungal disease" table says leave a silent aspergilloma alone; the chapter adds enlargement, immunosuppression, rising Aspergillus IgG and HIV as reasons to operate even without bleeding. Give both.
+- MDR-TB timing: "Tuberculosis and other mycobacteria" uses sputum still positive after 6 months and operating after culture conversion where possible; the chapter's case operates on a patient who is still culture positive after "several months". Otherwise consistent.
+- New here: antibiotic duration of 6 to 8 weeks for abscess, catheter through fused pleura, cavernostomy instead of pneumonectomy, the planned Eloesser after a soiled TB pneumonectomy, and the amphotericin dose for mucormycosis.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 11, "Infectious lung disease", by David Mauchley and Scott Mitchell, pp. 98 to 103 (Tobin's uploaded copy, read in full). Suggested readings (Passera 2012; Jaroszewski 2012; Merritt 2012; Weyant 2012, all Thorac Surg Clin): cited by the chapter; not read.
+
+## Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)
+
+Added 18 December 2026. Tests the sequence airway, isolation, localisation, temporary control, embolisation, resection, and three special cases: aspergilloma, tracheo-innominate fistula and a bleeding tracheal tumour.
+
+**The case.** A 67-year-old man in medical ICU with respiratory distress and "airway bleeding" is coughing up clotted blood by the cupful as you arrive: saturation 86% on 10 L, tachypnoeic, haematocrit 19, no tracheostomy.
+
+**What the examiner wants, in order.**
+1. Differential: chronic inflammation is commonest (bronchiectasis, CF, aspergillosis, TB); necrotising pneumonia; tracheo-innominate fistula (1 to 2 weeks after tracheostomy); tumour; vasculitis; trauma including PA catheter rupture; PE; AV malformation (about 2% of massive bleeds); mitral stenosis; and oropharyngeal or upper GI mimics.
+2. Numbers: "massive" is defined anywhere from 200 to 1000 mL a day and is about 1.5% of episodes; about 400 mL in the airways impairs gas exchange; 90 to 95% of massive bleeds are bronchial (systemic pressure). The chapter quotes mortality of 71% with over 600 mL in 4 hours and 58% with over 1 L in 24 hours (cited by the chapter; not read).
+3. Primary survey before history. A: rapid-sequence intubation with a single-lumen tube large enough for a bronchoscope. B: confirm ventilation (auscultation, end-tidal CO2, gas), then bronchoscope to clear clot and find the side; if bleeding swamps ventilation, advance the tube into the good main bronchus or place a blocker, and lie the bleeding side down. C: large-bore access, blood products, reverse coagulopathy.
+4. Secondary survey: oropharynx, liver stigmata, NG lavage for an upper GI source; anticoagulants and bleeding history.
+5. Tests: bronchoscopy first, with dilute adrenaline lavage ready; film, bloods, clotting; only once stable, contrast CT (mass, cavity, blush to target), lung function and cardiac work-up.
+6. Decision once stable with persistent right lower lobe bleeding: a stable, easily ventilated patient with minor or moderate bleeding can be managed more slowly (sedation, antitussives, control blood pressure, avoid bronchodilators because they dilate pulmonary vessels, CT angiography). Ongoing bleeding that a bedside flexible scope cannot control means theatre for rigid bronchoscopy.
+7. Rigid bronchoscopy with jet ventilation: clear the airway, extubate, pass the rigid scope (tooth guard, left hand as fulcrum on the upper teeth, bevel anterior, rotate 90 degrees through the cords). Suction to the carina; intubate the good main bronchus and ventilate until saturation recovers; then lavage the culprit orifice with 1 L iced saline containing 1 mg adrenaline; alternate sides. A flexible scope through the rigid one reaches the upper lobes and places a Fogarty balloon; a blocker occludes a lobe or main bronchus. The rigid scope wedges for lavage anywhere but the right upper lobe.
+8. Afterwards: single-lung ventilation through a tube in the good side (railroaded over an exchanger; double-lumen if the good side is left) for transfer to embolisation.
+
+!fig s2_ablation_depth | Original drawing for these notes of the penetration depths and fire precaution given in TSRA Clinical Scenarios ch. 14 (schematic).
+
+**Curveballs.**
+- If bleeding continues after lavage from an endobronchial tumour, then thermal ablation with FiO2 below 0.34 (fire). CO2 laser: 0.23 mm penetration, poor haemostasis. Argon plasma: 1 to 2 mm, good for oozing mucosa, not a vessel. Nd:YAG or Nd:YAP: flexible fibre, variable depth (perforation risk on mucosa), best for bleeding masses.
+- If nothing endobronchial works, then balloon or blocker tamponade, secure the good side, and go to bronchial artery embolisation (successful in about 90%, good for multiple sources, and a bridge to surgery).
+- If embolisation fails, then resect the bleeding lobe through a standard incision; expect inflamed, friable tissue; lymph nodes only if cancer is suspected; operative mortality for lobectomy for haemoptysis is about 10%. Pneumonectomy only if the source cannot be localised beyond one lung and death is imminent.
+- If the source after successful embolisation is an aspergilloma, then IV amphotericin for at least a week and reassess; work up for resection meanwhile; if it re-bleeds or fails to improve over 2 to 3 weeks, percutaneous drainage with intracavitary amphotericin; resect electively rather than in an emergency, after excluding cancer. If unfit, CT-guided intracavitary amphotericin paste.
+- If a week-old tracheostomy bleeds profusely, then tracheo-innominate fistula: overinflate the cuff; if that fails, remove the tube, intubate from above and press the artery against the sternum with a finger through the stoma; sternotomy, ligate the innominate at its origin and before its bifurcation, repair the trachea with a muscle or thymus buttress; ligation, not grafting.
+- If a friable mid-tracheal tumour bleeds, then keep a tube beyond it if it passes; if not, go straight to rigid bronchoscopy rather than pulling back to look; biopsy, then laser or argon plasma and debulking; stage later.
+
+**Pearls and pitfalls.**
+- Airway first; patients die of asphyxia, not blood loss.
+- Isolate the good lung: blocker, endobronchial intubation, bleeding side down.
+- Embolisation buys time and often settles it; surgery is for failure of the rest.
+
+**Where the notes differ.**
+- Definition: this tab's "Life-threatening haemoptysis" uses about 150 mL in 24 hours or over 100 mL an hour (TSRA Review ch. 22); this chapter gives 200 to 1000 mL a day.
+- First step: the notes call bronchial artery embolisation the most effective first treatment, even when the source is unseen; the chapter makes bronchoscopy first and sends to embolisation after bronchoscopic measures fail.
+- Surgical mortality: the notes give about 34% for emergency and 4% for planned surgery; the chapter gives about 10% for lobectomy for haemoptysis.
+- Embolisation success: the chapter's 90% supports the FRCS Atlas figure marked "not checked" in "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds" (still a secondary source).
+- Aspergilloma: this chapter treats a bled-and-embolised aspergilloma with antifungals first; the same book's ch. 11 (above) and the notes' "Lung abscess and fungal disease" favour resection if fit because re-bleeding is common.
+- Tracheo-innominate fistula: consistent with Thoracic 12 "Tracheo-innominate fistula: the sequence"; the chapter adds ligation without grafting and a thymus or muscle buttress.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 14, "Hemoptysis", by Jenalee N. Coster and Shawn S. Groth (adapted from the 1st edition chapter by Matthew D. Taylor and Christine L. Lau), pp. 121 to 127 (Tobin's uploaded copy, read in full). Mortality figures for blood loss and embolisation success are given without a specific reference in the chapter; suggested readings (Khemasuwan 2015; McNamee and Conlan 2009; Radchenko 2017; Wigle and Waddell 2008): cited by the chapter; not read.

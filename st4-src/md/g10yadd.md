@@ -112,3 +112,105 @@ Multilevel LVOT obstruction with valvar stenosis and a small annulus; critical n
 | Neonates and infants under 3 months (EJCTS 2018, 44 patients: 35 neonates, 2008 to 2017) | Hospital mortality 7% (3 of 44), late 2%; no deaths with VSD (9); critical AS without arch repair 1 of 24 died, **with arch repair 3 of 11 (27%)**, p=0.012; 19 of 40 survivors reoperated over 5.9 years, none at the autograft or LVOT level. (The abstract's subgroup deaths add to 4, not 3: an inconsistency in the source) |
 
 The notes already record nearly 30% mortality for emergency Ross or Ross-Konno after balloon-induced AR in critical AS (TSRA). Conduit life is shorter with aortic homografts and small sizes, so oversize (Said).
+
+## Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)
+
+Added 18 December 2026. Tests resuscitation, the end-to-end repair, catheter treatment by age, and one-stage IAA repair.
+
+**The case.** A 2-day-old girl becomes tachypnoeic, pale and floppy. Right arm systolic 70, leg 40 then unrecordable, absent femorals, lower-body cyanosis, pH 7.2, lactate 5. Echo: left arch, normal branching, narrowing beyond the left subclavian, duct closed, no intracardiac lesion.
+
+**What the examiner wants, in order.**
+1. Resuscitate: PGE1 to reopen the duct, ventilate, inotropes, diuretics, nil by mouth, serial echo, septic screen.
+2. Echo: Z-scores of arch, isthmus and descending aorta (−2 or less usually means intervene); 30% simple, 30% with VSD, 40% complex; bicuspid valve in half; exclude arch hypoplasia and small ventricles. MRI or CT if needed; rib notching after about 5 years.
+3. Simple coarctation: extended end-to-end via left thoracotomy (3rd or 4th space); right radial line, leg cuff and probe; passive cooling to 34 to 35°C; accept proximal hypertension on the clamp.
+4. Steps: mobilise arch and subclavian, then duct (guard nerves and lymphatics), then descending aorta (few intercostals). Heparin 100 U/kg (optional). Divide the duct; C-clamp across the arch taking part of subclavian and carotid; distal clamp; excise coarctation and ductal tissue en bloc; running 6-0 or 7-0 polypropylene, back wall first; flush before tying. Clamp under 20 to 30 min or use distal perfusion.
+5. Post-op: paradoxical hypertension (baroreceptors in the first 24 h, renin-angiotensin at 48 to 72 h); if untreated, mesenteric arteritis that can need laparotomy. Chyle: usually tributaries; nil by mouth, somatostatin, TPN, then ligation if it persists.
+
+**Curveballs.**
+- If the arch is severely hypoplastic: radical extended end-to-end. Clamp just beyond the innominate (which must stay open), open the lesser curve and bring the descending aorta up to it. Subclavian flap variants recur more (ductal tissue left).
+- If there is a large perimembranous VSD: one stage through a sternotomy (arch on bypass, VSD on rewarming) for defects unlikely to close; two stage (arch plus or minus band, VSD at 2 to 3 months) is falling out of use.
+- If a 14-year-old has hypertension and rib notching: echo and CTA, then the same repair (collaterals hamper mobilisation).
+- If a 10-year-old has recoarctation after infant repair: balloon with or without stent (90% success, 2.5% mortality as stated). Recurrence after surgery 5 to 10%; after catheter treatment of native coarctation 11 to 15%. A 20-year-old with discrete native coarctation: stent is reasonable.
+- If asked about paraplegia: about 0.5%; short clamp, passive cooling, no hypotension on the clamp.
+- If it is IAA (right arm 70, left arm unrecordable): Celoria-Patton A beyond the subclavian, B between carotid and subclavian (commonest, often aberrant right subclavian), C between innominate and carotid. About half have DiGeorge: test genetically.
+
+**IAA repair.** Right radial plus umbilical lines; sternotomy; aortic and MPA (ductal) cannulas on a Y with branch PAs snared (or a graft on the innominate); bicaval for the VSD. Cool to 18°C (20 to 24°C if arrest is short); mobilise head vessels and descending aorta. Arrest (or antegrade cerebral perfusion via the innominate); excise ductal tissue; descending aorta up to the distal arch, sometimes including the carotid. Resume bypass, release snares, close the VSD on rewarming, wean at 35°C.
+
+**Pearls and pitfalls.**
+- Extended end-to-end has the lowest recurrence; balloon or stent has almost no role in neonates and infants.
+- Ballooning tears the media (later aneurysm); stents can erode the wall (pseudoaneurysm).
+- In IAA, know the whole anatomy before you start: associated lesions are the rule.
+
+**Where the notes differ.**
+- Catheter by age: chapter allows balloon or stent as first-line from adolescence; g10, "Coarctation of the aorta (TSRA ch. 96)", gives stents for children over 6 years, and its ch. 90 cross-reference prefers stents above 25 kg (trigger: peak-to-peak 20 mmHg or more with hypertension); ESC 2020 in g3 counts an arm-leg difference of 20 mmHg as significant. Both stated.
+- The printed page (PDF p. 580, checked) breaks off after "most commonly a single VSD. However, patients"; nothing inferred.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 73, "Coarctation of the aorta/Interrupted Aortic Arch", by W. Clinton Erwin and Damien LaPar, pp. 575 to 582 (Tobin's uploaded copy, read in full). Backer 1998 (extended end-to-end) and Fiore 2005 (angioplasty against surgery in neonates) are cited by the chapter; not read.
+
+!fig s8_coarct_eea | Extended end-to-end coarctation repair: clamps, the segment excised, and the radical variant for a hypoplastic arch. Original drawing for these notes, after the operative steps in TSRA Clinical Scenarios ch. 73; arrangement schematic.
+
+## Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)
+
+Added 18 December 2026. Tests the first intervention for critical AS, what to do when the balloon causes severe AR, and the Ross-Konno steps.
+
+**The case.** A newborn transferred with a systolic murmur to the carotids and a thrill: thickened unicuspid valve, severe stenosis, mild AR, normal pulmonary valve. He then develops heart failure; catheter balloon valvuloplasty leaves severe AR and moderate residual AS.
+
+**What the examiner wants, in order.**
+1. Differential: valvar, subvalvar or supravalvar LVOTO; VSD, ASD, AVSD, coarctation, Ebstein.
+2. Context: 3 to 6% of congenital heart disease, male predominance; associated duct, small LV, VSD, mitral stenosis, coarctation.
+3. Tests: echo (cusp number, annulus and LVOT size, gradient, AR, LV function, other lesions) is the key one; catheter gives peak-to-peak gradient; ECG and CXR often unhelpful.
+4. Indications: in neonates, heart failure or duct-dependent systemic flow means urgent intervention. Later, symptoms or a catheter peak-to-peak gradient over 20 to 30 mmHg, or Doppler peak over 30 to 40 mmHg.
+5. Critical neonate: intubate, inotropes, prostaglandin if duct-dependent; balloon valvotomy is the chapter's first choice (lower gradients than surgical valvotomy but more AR; similar survival and reintervention). Avoid with significant AR or a tiny annulus. Severe AR follows in about 18%, so have surgical backup. About half need another procedure within 5 years.
+6. Growing child options: surgical valvotomy (not with significant AR), Ozaki pericardial reconstruction, homograft root, Ross. For this baby (severe AR plus residual AS, small root): Ross-Konno.
+7. Ross-Konno steps: sternotomy, bicaval, 25°C; clamp; transverse aortotomy, excise leaflets, mobilise coronary buttons; snare branch PAs and transect the MPA; harvest the autograft with a cuff of infundibular muscle; Konno incision just left of the right coronary ostium, down into the septum; strip endocardial fibroelastosis if present; sew the autograft into the annulus and septal incision; left button then right; distal autograft to aorta; de-air and unclamp; pulmonary homograft distal then proximal, keeping clear of the LAD on the left; TOE.
+
+**Curveballs.**
+- If asked what to check before Ross-Konno: pulmonary valve function, mitral stenosis, coarctation, arch hypoplasia; after it on TOE: ventricles, residual VSD, neoaortic valve, homograft, coronary flow.
+- If a 10-day-old with critical AS is in failure: emergency; stabilise, prostaglandin if duct-dependent, balloon valvotomy.
+- If a 14-year-old girl has severe AS 8 years after balloon: weigh growth, pregnancy and warfarin, INR adherence and risky hobbies; counsel on mechanical or tissue AVR, Ross, Ozaki and repair.
+- If a 6-year-old with syncope has subaortic stenosis: discrete membrane (mitral leaflet to annulus) is excised through the aortic valve; diffuse fibromuscular tunnel needs a modified Konno-Rastan.
+
+**Pearls and pitfalls.**
+- Surgery thresholds as given: discrete membrane at symptoms, Doppler peak 40 to 50 mmHg or new AR; diffuse tunnel at 50 to 60 mmHg or symptoms; HOCM by symptoms, rarely operated in children.
+- Take a generous anterior lip of RV free wall on the autograft to fill the septal incision; reinforce that suture line against residual VSD.
+- Direct the Konno incision leftward, not toward the apex (conduction tissue).
+- Repair any septal perforator injury at once (steal).
+- Posterior enlargements for comparison: Nicks (through the non-coronary sinus across the annulus) and Manouguian (on into the anterior mitral leaflet and LA roof).
+
+**Where the notes differ.**
+- First intervention for critical AS: the chapter makes balloon valvuloplasty the treatment of choice. g10, "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)", reserves the balloon for temporising doubtful LVs or symmetric bicuspid valves and prefers surgical repair for biventricular candidates with tricuspid or asymmetric valves, with 10-year reintervention 54% after balloon against 27% after surgery. Both stated; not resolved here.
+- Emergency Ross or Ross-Konno for severe AR after balloon: g10 gives nearly 30% mortality; the chapter gives no figure.
+- Technique consistent with g10, "Ross-Konno: operative steps and results".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 76, "Congenital aortic stenosis/ROSS", by Reilly D. Hobbs and Ming-Sing Si, pp. 596 to 601 (Tobin's uploaded copy, read in full). Nelson 2015 (Ross across paediatric ages), Maeda 2012 (modified Ross-Konno) and Ozaki 2014 (404 reconstructions) are cited by the chapter; not read.
+
+!fig s8_las_pathway | Critical neonatal AS: stabilise, balloon, and the routes if the balloon leaves severe AR, with the options by age. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 76.
+
+## Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)
+
+Added 18 December 2026. Tests sling against ring on imaging, LPA reimplantation, and tracheal reconstruction.
+
+**The case.** A 7-month-old boy with stridor and chest infections since birth, intubated for 48 hours for pneumonia two months ago. Feeds normally; no other anomalies. CT: LPA from the back of the RPA, running behind the trachea and compressing it.
+
+**What the examiner wants, in order.**
+1. Differential: tracheal stenosis, complete ring (double arch), incomplete rings (sling, aberrant right subclavian, innominate compression), tumour, foreign body.
+2. History: slings mostly give airway symptoms only; rings give airway and feeding symptoms. A double arch (usually right-dominant, posterior arch higher and larger) causes stridor, apnoea, dysphagia and a brassy cough. Aberrant right subclavian is asymptomatic in about 90% (dysphagia lusoria). Innominate compression matters when it narrows the lumen by 70%.
+3. Tests, each with its sign: CXR (right lung hyperinflated in a sling; LPA seen end-on between trachea and oesophagus on the lateral). Echo (heart defects in up to 50% of slings: ASD, left SVC, VSD, duct; LPA origin usually seen). Contrast swallow (anterior oesophageal indent in a sling, posterior in rings; bilateral indents in a double arch; high oblique posterior "bayonet" indent with aberrant subclavian). CT or MRI (airway and vessels; four-vessel sign for a double arch; Kommerell diverticulum; MRI needs time and sedation, risky in a distressed child). Bronchoscopy (complete rings in 50 to 65% of slings, the ring-sling complex; can provoke oedema of a narrow airway).
+4. Embryology: the left lung bud joins the right sixth-arch derivatives through capillaries below rather than above the airway, so the LPA arises from the RPA, hooks round the right main bronchus and passes between trachea and oesophagus; the ligamentum from the MPA to the descending aorta closes the sling.
+5. Decision: every PA sling is repaired, through a sternotomy. Reimplant the LPA; treat significant tracheal stenosis: resection and end-to-end if the stenosis is under 30% of tracheal length or under 4 rings; otherwise slide tracheoplasty (preferred at most centres).
+6. Operation: sternotomy (add a collar incision for the cervical trachea); mobilise aorta and both PAs, carefully behind the trachea (the LPA may be stuck to the membranous wall). Bypass with aortic and single venous cannula (bicaval for intracardiac repairs). No airway work: divide the LPA at the RPA, repair the RPA, withdraw the LPA from behind the trachea and sew it end-to-side to a longitudinal MPA incision with running 6-0 polypropylene, slightly posterior and just above the valve (ligamentum origin is a guide). Airway work: expose the trachea between aorta and SVC, keep its lateral blood supply, guard the recurrent nerves; divide the trachea mid-stenosis, divide the LPA, then resect and join (5-0 or 6-0 PDS or Maxon) or slide (posterior incision on the upper segment, anterior on the lower, bevel, parachute from the top). Wrap with a pedicled pericardial flap; reimplant the LPA; fix intracardiac lesions; bronchoscope and test the join to 35 cmH2O.
+
+**Curveballs.**
+- If bronchoscopy shows complete rings 3 mm across over 5 rings: rings alone do not force tracheoplasty and LPA reimplantation alone can do well, but under 50% of expected diameter (infant 5 to 6 mm) usually means operate; 5 or more rings means slide tracheoplasty.
+- If granulation tissue narrows the join: balloon dilatation at rigid bronchoscopy first, laser if available, stent only if needed (with nebulised saline and mucolytics). Most deaths come from repeated airway collapse and retained secretions with infection.
+- If an asymptomatic 14-year-old has a sling on a trauma CT: natural history unknown; most centres still operate; echo first.
+
+**Pearls and pitfalls.**
+- Place the LPA slightly posterior on the proximal MPA and avoid kinking (it arises more distally than normal).
+- Post-op oedema at the carina, beyond the tube tip, can make ventilation hard; extubate early when stable.
+- Look for heart defects (up to 50%).
+
+**Where the notes differ.**
+- Consistent with g10, "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)" (repair all slings; slide tracheoplasty preferred; anterior versus posterior oesophageal indentation). The chapter adds the resection limits (under 30% of length or under 4 rings) and the 50%-of-expected-diameter rule.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 85, "Pulmonary artery sling and vascular rings", by Laura Seese and Harma Turbendian, pp. 657 to 663 (Tobin's uploaded copy, read in full; the chapter's two tables were read in the layout text and re-sorted here, not copied). Backer 2012, Huang 2012, Stephens 2019 and Yong 2012 and 2019 are cited by the chapter; not read.

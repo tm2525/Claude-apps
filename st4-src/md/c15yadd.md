@@ -2716,3 +2716,118 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - ELSO 2025 consensus on nutrition during ECMO (ASAIO J 2026;72:99-110): 25 kcal/kg/day when calorimetry is unavailable, under 70% of target for the first 3 days, protein not above 1.3 g/kg/day. Source: [ELSO PDF](https://www.elso.org/Portals/0/Files/Guideline/2025_elso_consensus_statement_for_the_provision.pdf). How read: ELSO PDF, summarised by a fetch tool.
     - Second Universal Definition of Heart Failure (AHA/ACC/ESC/WHF, announced 29 to 30 June 2026): exists; content not read. Source: [ACC press release](https://www.acc.org/About-ACC/Press-Releases/2026/06/30/17/59/Global-experts-update-heart-failure-definition-to-improve-prevention-diagnosis-and-care). How read: search results only.
     - ISHLT 2026 cardiac xenotransplantation consensus (20 February 2026): title only. Source: [ISHLT list](https://www.ishlt.org/list-pages/standards-guidelines). How read: list page (titles and dates only).
+
+## Viva case: infarct-related cardiogenic shock and emergency VA-ECMO (TSRA Clinical Scenarios ch. 64)
+
+Added 18 December 2026. Tests whether you can put a patient on peripheral VA-ECMO safely in the cath lab, run it, recognise and vent a distended left ventricle, wean, and choose a different device when the vessels are too small.
+
+**The case.** A 56-year-old man with an anterolateral STEMI deteriorates on the way to the cath lab, has VF during access (defibrillated) and stays hypotensive on noradrenaline. Neurologically normal before the lab. Angiography (radial): critical left main stenosis running into the LAD and circumflex bifurcation. Arterial lactate 6. You are asked for emergency VA-ECMO.
+
+**What the examiner wants, in order.**
+1. Diagnosis: cardiogenic shock. Echo excludes tamponade, free wall rupture and a septal defect, and gives the EF.
+2. History, even if brief: stroke, renal disease, bleeding disorder, lung disease, peripheral arterial disease; above all the neurological state or time last seen well. Tests: full chemistry and liver tests, blood count, troponin, CK, LDH, gas with base deficit, serial lactate, BNP, echo, chest film, angiography, ECG, PA catheter.
+3. Decision: he needs mechanical support now, as a bridge to revascularisation. Femoral access for ECMO goes in while the cardiologists do the PCI; if he arrests, compressions continue while anaesthesia holds the airway. An Impella is an alternative. A balloon pump lowers afterload and helps coronary perfusion but delivers no flow to the organs, and his stunned or infarcted myocardium cannot. Relative contraindications: DNR status, a major neurological event, and for the groin, aortic thrombus or severe aorto-iliac disease.
+4. Cannulation: ultrasound if at hand; with no pulse, mark the inguinal ligament so the puncture is not too high; open cut-down with purse-strings is an option. Wires into artery and vein; an antegrade superficial femoral puncture for a 6 F reperfusion catheter; heparin; serial dilatation; arterial cannula at least 15 F and venous at least 25 F, the smallest that will carry the flow for his size. Fill and clamp, join the circuit without air (blood can de-air it if saline runs out), Y the reperfusion line to the arterial limb, check for bubbles, release.
+5. Running it: ACT over 250, circuit unobstructed, temperature set. Full flow first, aiming for CI 2.2 to 2.4 and MAP in the upper normal range (65 to 75). With a 15 F arterial cannula flow is about 4.4 to 4.5 L/min (CI near 2); 17 F gives about 5.8 L/min. Volume for "chugging"; sweep for CO2; mild hypothermia (32 to 34°C) lowers the flow and pressure needed. Watch pulsatility, lactate, venous saturation, urine, a bright red return line without clot, foot Doppler on the cannulated side; with axillary cannulation, a right radial line and oximeter. Echo: the heart should be reasonably full, CVP and PA pressures normal or a little high. Centrifugal pumps preferred (less haemolysis).
+6. Early issues: a ventricle that does not empty, limb ischaemia, and getting him off.
+
+!fig s7_shock_device_choice | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 64: femoral VA-ECMO, the steps for a distended LV, the weaning criteria, and why the small-vessel patient gets an axillary Impella.
+
+**Curveballs.**
+- If the lactate improves but the LV is distended with an EF of about 5%: the ventricle is not decompressing. Maximise ECMO drainage, look for pulmonary oedema and severe MR, try inotropes, then vent: an Impella across the aortic valve (watch for haemolysis), a transseptal left atrial cannula from the femoral vein (TandemHeart type), or an 8 F sucker passed through the apex across the valve.
+- If by day 4 the EF is 50%, the trace pulsatile and MAP over 65: wean. Warm, pulsatile, in a stable rhythm and ventilating; echo LVEF over 25%, aortic VTI over 10 cm, lateral annular S' over 6 cm/s; turn flow down by 0.5 L/min every 30 minutes to about 2 L/min; afebrile and euvolaemic; pulsatile for over 24 hours; MAP over 65 without drugs; clear film and PaO2 over 100 mmHg on air. No single number decides. Decannulate soon (complications grow with each day), in theatre by cut-down or closure device, with TOE; inotropes and serial gases afterwards.
+- If a 40-year-old woman has EF 15%, CVP 17, CI 1.2, SvO2 40%, falling urine and rising liver tests, with 4 mm femoral arteries and BSA 2.1: drugs alone will not do. Not a balloon pump (augmenting coronary perfusion will not fix this); not a femoral Impella CP (14 F sheath); not femoral VA-ECMO (she needs 15 to 17 F and a 15 F cannula is 5 mm across; small, constricted vessels risk the leg). Surgical right axillary Impella 5.0 or 5.5 through a tunnelled graft, which also lets her mobilise.
+
+The chapter also sets out the INTERMACS profiles: 1 crashing despite escalating inotropes; 2 sliding on inotropes; 3 stable but inotrope (or temporary device) dependent; 4 symptoms at rest; 5 housebound, comfortable at rest; 6 limited after a few minutes of activity; 7 advanced NYHA III. It sketches early devices: the Abiomed BVS 5000 (first FDA-approved shock device, pneumatic pulsatile, 5 to 6 L/min), the Thoratec pVAD, the magnetically levitated CentriMag (left, right or both, oxygenator can be added), and the TandemHeart (left atrium to femoral artery via a transseptal cannula; left or right, not both).
+
+**Pearls and pitfalls.**
+- Ultrasound whenever possible: a vessel injury is devastating in shock.
+- Always a distal reperfusion catheter in the superficial femoral artery; limb loss pushes mortality towards 100% in some series.
+- Artery and vein on opposite legs if possible; in an emergency, use what you can get.
+- 15 F arterial and 25 F venous suit nearly every adult.
+
+**Where the notes differ.**
+- VA-ECMO for infarct shock: the chapter's index answer is femoral VA-ECMO. Cardiogenic shock and ECPR trials (this tab): ECLS-SHOCK found no 30-day survival benefit from early VA-ECLS (47.8% against 49.0%), and DanGer Shock found lower 180-day mortality with a microaxial pump in selected STEMI shock (45.8% against 58.5%). The ESC 2026 heart failure section gives the microaxial pump IIa, B1 in selected STEMI shock and no temporary MCS in unselected infarct shock (III, B1), as printed there.
+- Staging: the chapter uses INTERMACS; the notes use SCAI stages A to E for acute shock (SCAI sections).
+- Weaning: chapter aortic VTI over 10 cm; the 2025 temporary MCS guideline (part 3) gives LVOT VTI 12 cm or more, weaning considered at MAP 65 or more on VIS under 10, and stops weaning if a ventricle dilates.
+- Distal perfusion: consistent with the 2025 guideline (a distal perfusion cannula with every femoral arterial cannula).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 64, "Acute shock – mechanical circulatory support", by Daniel Ryan Ziazadeh, Clauden Louis and Sunil Prasad, pp. 494 to 501 (Tobin's uploaded copy, read in full). The concept list names the MOMENTUM and ENDURANCE trials, but the chapter body does not discuss them.
+
+## Viva case: durable LVAD from work-up to pump exchange (TSRA Clinical Scenarios ch. 65)
+
+Added 18 December 2026. Tests LVAD work-up and implant, the RV at weaning, outpatient blood pressure, GI bleeding, haemolysis, pump thrombosis and the outflow graft at redo.
+
+**The case.** A 55-year-old man with non-ischaemic cardiomyopathy, NYHA IV, stage D, INTERMACS 4, is accepted for an LVAD as destination therapy. The stem then runs through his whole course.
+
+**What the examiner wants, in order.**
+1. Work-up as for transplant: left and right catheter; TTE (TOE if windows are poor); non-contrast chest CT; CT coronary angiography with 3D reconstruction if more than 6 months after CABG; blood cultures and MRSA screen within 72 hours; replace old central lines; previous operation notes; psychosocial assessment.
+2. Drugs: stop subcutaneous heparin 48 hours and intravenous anticoagulants 6 hours before; consider stopping amiodarone; INR under 2.0 (first sternotomy) or under 1.5 (redo); clopidogrel off 5 days, ticagrelor 7 days; hold ACE inhibitors, ARBs and long-acting beta-blockers for 72 hours (vasoplegia).
+3. Implant: no umbilical towel (driveline site); arterial line, PA catheter, TOE. Sternotomy, or a left 5th space inframammary plus right 2nd space parasternal thoracotomy. Full heparin to ACT over 480; aorta and right atrium cannulated; normothermic, no cardioplegia. Circular apical core; look for thrombus; trim obstructing trabeculae; sewing ring with interrupted pledgeted sutures (core then sew, or sew then core). Outflow graft onto the pump with the anti-rotation clip; pump locked into the ring; bend relief; check the graft is not twisted. Tunnel the driveline to the marked site. Cut the graft to length with a 60° bevel; side-biting clamp on the right side of the ascending aorta; longitudinal aortotomy; polypropylene anastomosis; de-air the graft with a fine needle, steep head-down. Bring the pump up as bypass comes down; TOE for RV function, a PFO and a midline septum.
+4. After surgery: heparin once the chest is closed and drainage is under 50 mL/h, without a bolus at about 10 units/kg/h; warfarin to INR 2 to 3; clopidogrel back at 48 hours if a stent needs it. Drains can come out on heparin or warfarin; pacing wires only with INR under 1.9 and heparin paused 2 hours before and after (some units place none).
+5. Index finding of moderate to severe AR: the pump recirculates the regurgitant volume and survival is worse (Topkara 2018, cited by the chapter; not read). Correct anything more than mild at implant; severe MR or TR is decided case by case.
+
+**Curveballs.**
+- If he cannot be weaned with CVP 24, PCWP 14, PA 40/17, SvO2 45%: RV failure (20 to 50% after LVAD). TOE for RV, PFO and septal position. Risk factors: female sex, non-ischaemic cause, preoperative ventilation, balloon pump or temporary MCS, and paradoxically no pulmonary hypertension (an unconditioned RV). Inhaled nitric oxide or epoprostenol, milrinone; then ECMO or an RVAD.
+- If MAP is 120 to 130 at six weeks: set speed for a pulse pressure of 10 to 20 mmHg and treat afterload. Measure by Doppler (cuffs fail without pulsatility): MAP 70 to 80, under 90 acceptable; with a palpable pulse, systolic about 120 (110 if asymptomatic).
+- If at a year (aspirin 325 mg, warfarin) he has melaena, MAP 60, suction events and haematocrit 18: GI bleeding from angiodysplasia (lost pulsatility, distended submucosal veins, acquired von Willebrand deficiency). Interrogate the pump, check INR; hold anticoagulation, IV proton pump inhibitor, endoscopy if it persists (many settle once coagulopathy is corrected). Reversal: FFP for urgent procedures, let the INR drift for elective ones, prothrombin complex for life-threatening bleeding. Recurrence: resume both drugs once stable; second bleed, add low-dose danazol; third, more danazol, stop antiplatelet, consider a lower INR. The chapter adds that stopping anticoagulation for bleeding with a HeartMate 3 appears safe.
+- If jaundice, high indirect bilirubin, raised LDH and anaemia follow: haemolysis. INTERMACS: LDH over 2.5 times normal after 72 hours; major if with haemoglobinuria, anaemia, bilirubin over 2 or pump malfunction. LDH monthly. Minor: optimise speed, pressure, volume and INR control (target 3 to 3.5 considered). Major: interrogate (alarms, PI events, power spikes), echo ramp study, CT angiography if echo is unhelpful, cultures; add heparin if haemolysis occurs on a therapeutic INR. Unresolved: urgent listing, pump exchange, explant if a wean study is positive, thrombolysis if not a surgical candidate.
+- If at 3 years flow falls and power rises over 72 hours with dark urine: pump thrombosis (5 to 12% in the first year with axial pumps). Echo: dilated LV, aortic valve opening every beat, more MR; CT: unfilled outflow graft. Heparin or bivalirudin with IV antiplatelet, intraventricular lysis; exchange if these fail.
+- If massive bleeding at the xiphoid on redo for exchange: the outflow graft is open. Pack, pump off, inotropes and volume, femoral bypass, cool about 20 minutes towards 18°C, arrest, clamp both sides of the hole, repair, rewarm.
+
+!fig s7_lvad_reentry | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 65 and 66: the ordered response when the LVAD outflow graft is entered at redo, and how to prevent it.
+
+**Pearls and pitfalls.**
+- The device history: REMATCH (pulsatile HeartMate XVE, 53% against 25% one-year survival over drugs); HeartMate II (axial, approved as a bridge); MOMENTUM 3 (HeartMate 3 against HeartMate II: 14.6% less pump thrombosis, 15.4% fewer reoperations at 2 years).
+- Without valves, a stopped pump lets blood run backwards: clamp the outflow graft whenever the pump is off.
+
+**Where the notes differ.**
+- HVAD: the chapter discusses it (ADVANCE, ENDURANCE) as current; the ISHLT 2023 sections note sales stopped in June 2021.
+- Generations: one chapter paragraph calls the axial pump first generation and the centrifugal second; the Durable ventricular assist devices table here has pulsatile, axial, centrifugal as first to third.
+- Blood pressure: chapter Doppler MAP 70 to 80; ISHLT 2023 gives a target MAP under 80 if tolerated (Task Force 7 part 1) and 75 to 90 with under 75 avoided (Task Force 4 part 3, stroke). Give both.
+- GI bleeding: chapter escalates with danazol; ISHLT 2023 (inpatient part 2) cites octreotide prophylaxis and ACE inhibitors; danazol is not in the notes.
+- Haemolysis: chapter LDH over 2.5 times normal for all; ISHLT 2023 says that threshold suits HeartMate II and centrifugal pumps need lower ones.
+- Pump thrombosis: chapter includes intraventricular lysis; ISHLT 2023 keeps lysis for selected hydrodynamic centrifugal pumps before exchange.
+- Redo: the chapter gives the salvage; ISHLT 2023 (part 6) advises whole-aorta CT and peripheral bypass before re-entry when the graft is at risk.
+- RV failure: chapter 20 to 50%; base section about 20%.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 65, "Durable Support – Mechanical Circulatory Support", by Clauden Louis, Daniel Ryan Ziazadeh and Igor Gosev, pp. 502 to 512 (Tobin's uploaded copy, read in full). The definitions of bridge to transplant and bridge to decision are blank in the text.
+
+## Viva case: heart transplantation, from listing to late graft failure (TSRA Clinical Scenarios ch. 66)
+
+Added 18 December 2026. Tests selection, donor acceptance, DBD and DCD procurement, explant over an LVAD, bicaval implantation and the classic post-transplant problems.
+
+**The case.** A 59-year-old man with end-stage heart failure is referred. Index version: a 47-year-old with ischaemic cardiomyopathy (EF 10%) on an LVAD as bridge to transplant is admitted with haematuria, high pump power and a low pulsatility index: pump thrombosis. He is upgraded from status 4 to status 2 and a DBD heart is offered within days.
+
+**What the examiner wants, in order.**
+1. Selection: heart failure refractory to guideline therapy with expected annual mortality of about 15 to 20% or more, alternatives exhausted or unsuitable. Prognostic markers: EF under 20% and peak VO2 under 14 mL/kg/min or under 50% predicted (the two strongest), ventricular arrhythmia, PCWP over 25, sodium under 130, BNP over 5000. Absolute contraindications in the chapter: age over 65 to 75 by centre, fixed pulmonary hypertension (PVR over 4 to 6 Wood units), cancer, uncontrolled HIV, active SLE or sarcoid, and other irreversible organ failure not suited to combined transplant. Relative: recent cancer, FEV1 under 50%, recent PE, complicated diabetes or HbA1c over 7 to 8, symptomatic PAD, BMI over 38 to 40, osteoporosis, non-adherence, poor support, substance misuse.
+2. Work-up: psychosocial review, Holter, echo, CPET (the prognostic cornerstone), right heart catheter, coronary imaging, biopsy if the cause is unknown.
+3. Donor: normal ventricles and valves; septum under 1.2 cm; donor at least 0.7 of recipient weight; age under 50 to 60, with angiography at 40 or over, with 3 or more risk factors, or after cocaine; no prolonged arrest or hypotension, chest trauma, sepsis, cancer or HIV, hepatitis B or C (hepatitis C donors are now used with antivirals). Extended criteria match marginal donors to marginal recipients.
+4. Combined organs: heart-kidney (commonest; worth considering even with moderate renal impairment, given calcineurin toxicity; may reduce rejection and vasculopathy); heart-lung (Eisenmenger, IPAH, CF); heart-liver (amyloid, hepatitis C cirrhosis, haemochromatosis, congestive cirrhosis).
+5. DBD procurement: inspect; free aorta and cavae; tie or clamp SVC above the azygos; heparin 250 to 300 units/kg; cardioplegia cannula; occlude SVC, vent the left heart, open the IVC, clamp, cold flush and ice; watch root pressure and distension; divide IVC, SVC, arch vessels, PA at the bifurcation and pulmonary veins (left atrial cuff if lungs go). Back table: cuff, close a PFO and any appendage used to vent. DCD: quick but controlled sternotomy; drain 1.5 L of blood from the right atrium to prime the normothermic device before any flush; clamp and flush; amputate the appendage to vent; preserve and assess on the device (or use in situ normothermic regional perfusion).
+6. Recipient: redo means groin exposure or sheaths before re-entry. With an LVAD, free the outflow graft and clamp it just before bypass, then free apex and pump without rough handling (air, clot). Nothing irreversible until the donor heart is in the room. Transect aorta and PA above the valves and the cavae at the atrium; keep the PA catheter; divide pacing leads under tension; leave a left atrial cuff. The driveline tract is removed after chest closure (contaminated).
+7. Bicaval implant: cardioplegia, steroids. Left atrium first (long 3-0 polypropylene, recipient left superior pulmonary vein to donor appendage base), LV vent through the right superior pulmonary vein; then usually PA, aorta, IVC, SVC; PA catheter back before the PA is closed. With a long ischaemic time, finish left atrium and aorta and release the clamp. Match sizes, avoid kinks; sew the SVC with small bites or triangulated. De-air, reperfuse, keep rate 100 to 120 with atrial pacing or isoprenaline; remove old generators. Biatrial (Shumway-Lower): septal suture lines for both atria, donor right atrium opened from IVC towards the appendage to spare the SA node.
+8. Early care: catecholamine-depleted donor heart and post-LVAD vasoplegia need high-dose support; PGD may need MCS; RV failure is the leading early killer (pulmonary vasodilators); arrhythmia prompts a search for ischaemia, rejection or infection.
+
+**Curveballs.**
+- If within hours inotropes soar and echo shows EF 5% with an oedematous graft: hyperacute rejection (rare with ABO and PRA screening). Plasmapheresis, IVIG, VA-ECMO; retransplantation is the only salvage but carries high mortality.
+- If at 6 months fevers, palpitations, poor exercise tolerance and oedema: acute rejection until proven otherwise; RV endomyocardial biopsy (ISHLT grades 0R to 3R); steroids for most.
+- If after a year exertional breathlessness, positive stress test, diffuse stenoses with pruning: allograft vasculopathy (diffuse intimal proliferation, silent ischaemia from denervation). Everolimus or sirolimus may slow it; the chapter says only retransplantation treats it.
+- If bradycardia in the 30s on day 5 ignores atropine: the heart is denervated; pace or use catecholamines.
+- If the first jugular biopsy catheter will not pass despite a full neck vein: a narrowed SVC anastomosis; severe cases need revision.
+- If the heart stays full and MAP low once the LVAD is off on bypass: the outflow graft is unclamped and aortic blood runs back into the left heart.
+
+**Pearls and pitfalls.**
+- Align the cavae when sewing the left atrium; trim vessels so nothing kinks.
+- Vent the LV so pulmonary venous return does not warm the graft.
+- Retransplantation is 2 to 3% of transplants; early retransplants and ECMO-bridged patients do worse.
+
+**Where the notes differ.**
+- Allocation: the chapter gives the 2018 UNOS six-tier system; UK practice is the NHSBT super-urgent, urgent and non-urgent schemes (UK heart allocation sections).
+- PVR and age: chapter fixed PVR over 4 to 6 WU and age over 65 to 75 are absolute; the base section says age over 70 is no longer absolute, and the ISHLT 2016 listing criteria (Heart transplant candidate assessment section) use a vasodilator challenge when PASP is 50 or more with TPG 15 or more or PVR 3 WU or more.
+- Vasculopathy: chapter says stenting is ineffective and only retransplantation helps, with 40 to 50% affected by 5 years; ISHLT 2022 (part 3) gives drug-eluting stents for discrete lesions IIa, B, selected CABG, and a PSI to slow progression I, A; the ISHLT 2019 registry gives 29% at 5 years. The chapter also calls vasculopathy the leading cause of death both after and within the first year.
+- Implant order: chapter LA, PA, aorta, IVC, SVC; the base section LA, IVC, aorta, PA, SVC.
+- Donor angiography: chapter at 40 or over; base section men over 45, women over 50, or risk factors.
+- Biopsy timing: chapter gives every 7 to 10 days early and, in a later scenario, every 3 to 6 months after the first two weeks; follow ISHLT 2022 in this tab.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 66, "Cardiac Transplantation", by Taylor Kantor, John M. Trahanas and Francis D. Pagani, pp. 513 to 523 (Tobin's uploaded copy, read in full). The donor bullet reads "<50% lesion in two or more coronary arteries is a contraindication", which looks like a misprint for over 50%; left out.

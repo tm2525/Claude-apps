@@ -159,3 +159,117 @@ Prevention: do not over-decalcify, do not lift the heart after the prosthesis is
 Replacements were 34.4% of isolated mitral operations; the bioprosthetic share of replacements rose from 65.4% to 75.8% over the period. Mortality for degenerative prolapse was 1.60% at lower-volume centres against 0.61% at higher-volume centres. UK national (NACSA) mortality for isolated mitral replacement was not found in this round; the NACSA activity figures already in Cardiac 10 give 1,759 isolated mitral operations in the latest report.
 
 Viva line: "I would keep the posterior leaflet and its chordae in every case and preserve the anterior chordae where the outflow tract allows, using pledgeted sutures from the ventricular side, a prosthesis that is not oversized, minimal decalcification, and no lifting of the heart afterwards. Expected operative mortality is about 3 to 4% in the STS database, against about 1% for repair."
+
+## Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)
+
+Added 18 December 2026. Tests whether you can classify secondary MR by mechanism, decide what to do with the mitral valve at CABG (severe against moderate MR), and manage the acute variant, papillary muscle rupture.
+
+**The case.** A 60-year-old woman with hypertension, dyslipidaemia and an NSTEMI treated medically three years ago has progressive exertional breathlessness and fatigue, no recent angina. Catheter: left main about 70%, proximal LAD stenosis, occluded RCA; LAD and OM targets acceptable. MRI: viable anterior wall, probable scar inferiorly. TTE: LVEF 30 to 35%, pulmonary hypertension, severe MR, inferior wall motion defect. TOE: restricted, tethered posterior leaflet, severe MR.
+
+**What the examiner wants, in order.**
+1. Differential: ACS, HFrEF, structural valve disease, COPD; papillary muscle rupture; CAD with MR of another cause.
+2. Classify the mechanism (Carpentier): type I normal leaflet motion (annular dilatation, dilated cardiomyopathy, usually LVEF under 35%: "functional"); type II prolapse; type IIIa restriction in systole and diastole (rheumatic); type IIIb restriction in systole (chronic ischaemic: posteromedial papillary muscle displaced apically and laterally after inferolateral infarction, tethering the posterior leaflet). Both are diseases of the ventricle, and MR plus LV dysfunction carries a far worse prognosis than either alone.
+3. Tests: chest film, ECG (old inferior MI); TTE (tethering sends the jet towards the restricted leaflet; annular dilatation gives a central jet); TOE for mechanism, but anaesthesia lowers the grade, so act on the preoperative TTE grade; angiography (dominance matters: a left-dominant circumflex injured at mitral surgery is worse); viability testing (MR with inferior scar and a tethered posterior leaflet will not improve with CABG alone).
+4. Decision: CABG is clearly indicated (good targets, proximal lesions, viable territory). Severe MR is corrected at the same operation. Which operation: the CTSN severe ischaemic MR trial found no difference in LV remodelling or survival between repair and chordal-sparing replacement at 1 and 2 years, but much more recurrent MR after repair (with failure, AF, readmission and reintervention); two-year mortality was 20 to 25% in both arms. So most surgeons now do chordal-sparing replacement with a tissue valve (patients rarely outlive it). Undersized complete rings (e.g. 28 to 30 mm) were the old standard and fail more in type IIIb; subvalvular papillary muscle procedures have largely been abandoned. An Alfieri stitch through an apical incision (LVAD, Dor) is an option for type I MR.
+5. Operation: PA catheter; TOE for mechanism and result, not for grade. Sternotomy, bicaval cannulation (or femoral for the IVC). Antegrade induction then intermittent retrograde; consider grafting the RCA first so antegrade can reach the RV. Do all distal anastomoses before the valve, because handling the heart after MVR risks AV groove disruption. Left atriotomy through Sondergaard's groove (the atrium is usually big enough). Everting pledgeted horizontal mattress sutures, anterior annulus last, closely spaced; size on intertrigonal distance and anterior leaflet; hand ties or automated fasteners. Close the atrium (temporary vent optional), then proximals.
+
+!fig s5_imr_cabg | Mitral regurgitation found at CABG: the chapter's decisions by mechanism and severity. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 42.
+
+**Curveballs.**
+- If diffuse disease with poor targets and a globally dilated ventricle (LVEF 15%): this is LV disease; think LVAD. Addressing the mitral at LVAD is debated; replacing it needs arrest, so many use an Alfieri stitch through the apical core, if anything.
+- If 70 with 2+ MR, three-vessel disease, poorly controlled diabetes, COPD and dialysis: CABG alone. The CTSN moderate MR trial found repair gave less MR at 1 to 2 years but longer operations and stays, more AF and more stroke, and no better remodelling. In a fitter patient a ring or Alfieri stitch may prevent progression; scar on viability testing tips towards adding it. Rule of thumb: 3 to 4+ gets replacement unless bypass time must be short and the MR is barely 3+.
+- If severe MR recurs a year later: re-image the coronaries; TOE for mechanism. Secondary: maximise heart failure drugs, CRT if QRS wide (MIRACLE: less MR at 12 months), then edge-to-edge repair (COAPT positive; MITRA-FR, with less severe MR and less optimised drugs, negative). Primary: redo by right thoracotomy if grafts are patent, or TEER.
+- If a 68-year-old in shock (adrenaline and noradrenaline, CI 2.0, BP 80/40) has a ruptured posteromedial papillary muscle 2 days after an inferior MI (left dominant): the posteromedial muscle has a single supply. Acute MR appears 2 to 7 days (mean 4) after MI; mortality 50 to 75% without surgery, 20 to 25% with. Unlike a VSD the murmur is apical and has no thrill. Stabilise: inotrope (milrinone), vasodilators (nitroprusside, nitric oxide), ventilation, careful diuresis, IABP; ECMO if organs are failing. CABG plus MVR if the coronaries are untreated, MVR alone if stented (re-catheterise if stent thrombosis is suspected). Operate now; repair is rarely possible, so chordal-sparing replacement.
+
+**Pearls and pitfalls.**
+- Grade from the preoperative TTE; TOE under anaesthesia underestimates.
+- Distals before the valve; RCA early for RV protection.
+- Severe MR with symptomatic CAD: CABG plus replacement. Moderate: decide on risk, viability and symptoms.
+- Severe MR with dilated cardiomyopathy: medical therapy, percutaneous repair, LVAD or transplant.
+- The chapter calls annular dilatation "type II" in its opening lines and type I later; type I is correct in its own classification.
+
+**Where the notes differ.**
+- Guideline frame: ESC/EACTS 2025 (Cardiac 1, "mitral regurgitation part 2 (secondary MR)") recommends MV surgery in severe ventricular SMR at CABG (I B) and allows it in moderate SMR at CABG (IIb B), in line with the chapter. It defines severe SMR at lower thresholds (EROA 30 mm² or more, RVol 45 mL or more), which the chapter does not give.
+- Transcatheter: the chapter treats TEER as a later option; ESC/EACTS 2025 makes TEER Class I (A) for persistent severe ventricular SMR without CAD meeting the Table 7 criteria, and the notes add RESHAPE-HF2 and MATTERHORN.
+- Replacement against ring: consistent with the notes' point that undersized annuloplasty recurs, especially with tenting area over 1.35 cm²/m², where replacement is usually needed.
+- Papillary muscle rupture: the notes' fuller account is Cardiac 5, "Free-wall rupture, pseudoaneurysm and papillary muscle rupture: the ESC/EACTS 2026 clinical consensus statement".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 42, "Functional Mitral Regurgitation", by J Hunter Mehaffey and Kenan W Yount (adapted from the 1st edition chapter "Ischemic Mitral Regurgitation" by Kenan W. Yount and Gorav Ailawadi), pp. 340 to 347 (Tobin's uploaded copy, read in full). The CTSN severe MR (Goldstein et al., N Engl J Med 2016), CTSN moderate MR (Michler et al., printed as N Engl J Med 2014;371:2178) and COAPT (Stone et al., N Engl J Med 2018) results are as summarised by the chapter; cited by the chapter; not read here (the notes check CTSN separately in Cardiac 1).
+
+## Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)
+
+Added 18 December 2026. Tests indications in primary MR, the repair repertoire matched to the lesion, the exposures, and the classic complications: SAM, AV groove disruption and circumflex injury.
+
+**The case.** A 68-year-old woman, not diabetic, has four months of breathlessness on moderate exertion. Echo: P2 prolapse, MR 3 to 4+, vena contracta 0.6 cm, LVEF 55 to 60%, mild LA dilatation.
+
+**What the examiner wants, in order.**
+1. Differential: primary MR (fibroelastic deficiency to Barlow's, congenital, inflammatory, endocarditis, calcification, trauma, tumour) against secondary MR (ischaemic or dilated cardiomyopathy, HOCM, sarcoid, endomyocardial fibrosis). A posterior flail sends the murmur towards the aortic area; an anterior flail towards the axilla and spine.
+2. Tests: ECG (infarcts, LA enlargement, AF), chest film. Severe MR on echo: vena contracta 0.7 cm or more, EROA 0.4 cm² or more, RVol 60 mL or more, RF 50% or more, jet over 40% of the LA. TOE for mechanism (Carpentier class) and for endocarditis involving the aorto-mitral curtain; 3D helps planning. Catheter (dominance; MAC can be seen) or gated CT coronary angiography in low-risk patients, which also shows MAC near the circumflex.
+3. Decision: symptomatic moderate-to-severe primary MR is Class I. Repair is the standard and gives the best survival; high-risk patients may suit TEER or transcatheter replacement. Repair favoured by limited posterior chordal rupture with a normal anterior leaflet, simple posterior prolapse, and also anterior chordal rupture, myxomatous disease, or endocarditic perforation. If repair fails: mechanical under 60, tissue over 60, in women planning pregnancy, or if warfarin is contraindicated (discuss before surgery).
+4. Operation: TOE (anterior jet means posterior prolapse and vice versa; judge feasibility and your tolerance of a second pump run). Sternotomy, epiaortic scan if needed, aortobicaval cannulation, antegrade and retrograde catheters, 34°C (28 to 32°C for long cases). Sondergaard's groove atriotomy away from the veins and the RA, sucker in the left inferior vein. Analyse annulus (atrial or ventricular calcium), leaflets (which segment, flail, excess or deficient tissue), chordae (primary, secondary, tertiary), and posterior leaflet height (ideally under 1.5 cm).
+5. Repair by Carpentier's principles: full leaflet motion, a large coaptation surface, a stable annulus. Fibroelastic deficiency: neochordae or a small triangular resection. Barlow's: quadrangular resection with sliding plasty. Tall, wide single scallop: limited quadrangular with sliding, or triangular with height reduction (butterfly). Neochordae: CV-4 or CV-5 PTFE through the papillary head, both ends twice through the free edge (ventricle to atrium), placed before the ring is tied, length set on saline test; usually two or more sets for a wide prolapse. Anterior prolapse: neochordae, chordal transfer from the posterior leaflet, or secondary chord transfer. Commissural prolapse: commissuroplasty with the largest acceptable ring. Restricted leaflets (IIIa): pericardial leaflet extension. Ring or band always: start at the posteromedial trigone; bites shallow at the posteromedial commissure (conduction), along the anterior base (aortic cusps), at P1 (angle away, circumflex) and at P3 (coronary sinus). Size to anterior leaflet height, upsizing if possible; a larger ring lowers SAM risk and gradient. Ink test: the coaptation line at the clear-rough zone junction.
+6. Post-bypass checklist: ECG; residual MR (trivial, sometimes mild); mean gradient under 5 mmHg; no SAM; no lateral or inferior wall motion defect; no new eccentric AR; de-air. Re-repair or replace for 2 to 3+; be aggressive in the young; accept mild MR in the frail.
+
+**Curveballs.**
+- If asymptomatic at 60 and very active: operate for LVEF under 60%, PA pressure over 50 mmHg, new AF, LVESD 40 mm or more, or with over 95% likelihood of durable repair.
+- If acute breathlessness, haemoptysis and effusions four days after hard exercise: acute chordal rupture; urgent repair. Distinguish it from ischaemic papillary rupture.
+- If "pneumonia" of the right lung with a flail posterior leaflet: unilateral right-sided oedema from MR (systolic flow reversal into the right veins); urgent surgery.
+- If the previous AVR wound needed a flap: right anterolateral thoracotomy (4th space), femoral cannulation; fibrillatory arrest or endoballoon (both need a competent aortic valve).
+- If hypotension and 3+ MR with the anterior leaflet in the LVOT after nitroprusside: SAM from underfilling; give volume, then beta-blockade; inotropes and vasodilators worsen it. If it persists: shorten the posterior leaflet (folding plasty, convert triangular to quadrangular with sliding), upsize the ring, replace, or an Alfieri stitch in a frail patient.
+- If bright red blood wells up behind the heart after MVR: AV groove disruption (women with small ventricles; traction, deep bites, papillary or calcium excision). Back on bypass, re-arrest, explant, pericardial patch, reimplant; after a repair the valve must be replaced.
+- If lateral ST change and high-dose pressors: circumflex injury; back on bypass, vein graft to an OM.
+- If the atrium floods despite a sucker: check the clamp, then look for an ASD.
+
+**Pearls and pitfalls.**
+- SAM risk factors: posterior leaflet over 15 mm, anterior-to-posterior leaflet ratio around 1.3 (comparison symbol not printed), aorto-mitral angle under 120°, coaptation-septum distance under 25 mm, septum over 15 mm, small hyperdynamic LV, anteriorly displaced papillary muscles, small ring.
+- Mechanical mitral valves usually go anti-anatomic; tissue valves with posts clear of the outflow. If a leaflet sticks, re-arrest and rotate 45°.
+- In MAC, use non-everting sutures (pledgets on the ventricular side); deep ventricular debridement needs a patch.
+
+**Where the notes differ.**
+- Asymptomatic indications: ESC/EACTS 2025 (Cardiac 1, "mitral regurgitation part 1 (primary MR)") uses LVEF 60% or less (not "under 60%"), adds LVESDi 20 mm/m² (I B), makes repair Class I in low-risk patients with three or more of AF, PASP over 50, LA dilatation (LAVI 60 mL/m² or 55 mm) and moderate TR, and IIa B for AF or pulmonary hypertension alone or LA dilatation. The chapter's "over 95% likelihood of repair" rule is American.
+- Severity: consistent, though ESC/EACTS 2025 accepts EROA 30 mm² or more for an elliptical orifice and vena contracta 8 mm biplane.
+- Ring sizing: the chapter sizes to anterior leaflet height, not intertrigonal distance; the notes (Cardiac 1, "Mitral repair techniques in detail") use leaflet height and area and the intertrigonal distance.
+- TEER: the chapter reserves it for high risk; ESC/EACTS 2025 gives IIa B. Minimally invasive surgery IIb B.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 43, "Non-ischemic mitral valve regurgitation", by Jordan P. Bloom and Serguei Melnitchouk (adapted from the 1st edition chapter by Jennifer M. Worth and Chittoor B. Sai-Sudhakar), pp. 348 to 359 (Tobin's uploaded copy, read in full; the comparison symbol in the SAM risk item for the leaflet ratio is not printed in the PDF, and the heparin dose is printed as mg/kg).
+
+## Viva case: calcified rheumatic mitral stenosis with pulmonary hypertension (TSRA Clinical Scenarios ch. 45)
+
+Added 18 December 2026. Tests the indications for intervention in MS, the choice between balloon valvotomy, commissurotomy and replacement, the steps of an MVR, and its complications.
+
+**The case.** A 53-year-old man who emigrated from a country where rheumatic fever is common has an apical diastolic murmur. He had rheumatic fever as a child. Echo: heavily calcified severe MS, valve area 0.8 cm², pulmonary pressure 70 mmHg. He is mildly symptomatic.
+
+**What the examiner wants, in order.**
+1. Differential: rheumatic (most), congenital, endocarditis, MAC, rheumatological disease, endomyocardial fibrosis, obstruction (atrial myxoma, cor triatriatum), prosthetic thrombosis or calcification.
+2. History: breathlessness, haemoptysis, less often chest pain and hoarseness. Anything that raises the gradient (exercise, tachycardia, fever, AF, pregnancy) brings on symptoms; slow progression means patients quietly reduce activity. Complications: AF, pulmonary oedema, emboli, endocarditis, right heart failure. Signs: low-pitched apical rumble, opening snap, mitral facies, right heart failure.
+3. Tests: ECG (AF, P mitrale); echo for leaflet and subvalvular morphology, area, gradient, MR, pulmonary pressure, LA thrombus and chamber sizes (TOE preferred); catheter for coronaries, gradient and pulmonary pressures; chest film (LA enlargement, annular calcium; CT if the aorta looks calcified); stress echo to provoke symptoms and measure exercise PA pressure.
+4. Decision (2006 ACC/AHA as quoted): surgery for area under 1.5 cm² with NYHA III to IV when the valve is unsuitable for balloon valvotomy, and for NYHA II with severe MS and PA pressure over 50 at rest (60 on exercise) if not a valvotomy candidate. Severe pulmonary hypertension is a warning: reversibility is uncertain, but surgery is worth it with careful aftercare. Balloon valvotomy is excluded by persistent LA thrombus, a rigid or heavily calcified valve, or moderate-to-severe MR; a Wilkins score over 8 (mobility, thickening, calcium, subvalvular) predicts failure. So MVR, mechanical here (young, and especially with long-standing AF); tissue for the elderly, those who cannot take warfarin, or the non-adherent.
+5. Operation: PA catheter, TOE; sternotomy, check the aorta; aortic and bicaval (or three-stage venous) cannulation, retrograde; cool to 28 to 32°C if wanted; cold blood antegrade then retrograde. Vertical left atriotomy in Sondergaard's groove; sump in the atrium. Do AF work (appendage, maze) now, before the prosthesis. Excise calcified leaflets leaving a 1 to 2 mm rim; keep chordal attachments where possible (usually the posterior leaflet), but not at the cost of LVOT obstruction in a small ventricle. Pledgeted mattress sutures 8 to 10 mm apart: everting for mechanical, non-everting for tissue or a calcified annulus. Mechanical valve anti-anatomic; tissue valve with posts clear of the LVOT (check with a mirror). Close with 3-0 or 4-0 polypropylene leaving a vent; warm reperfusion dose ("hot shot"), de-air, TOE, wires.
+6. Postoperative: high pulmonary pressures and RV dysfunction: inotropes, pulmonary vasodilators, aggressive diuresis ("high and dry"); warfarin with INR 2.5 to 3.5 for a mechanical valve.
+
+!fig s5_ms_route | Mitral stenosis: which patients the chapter sends for balloon valvotomy, open commissurotomy or replacement. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 45.
+
+**Curveballs.**
+- If pregnant: drugs first, then balloon valvotomy if anatomy suits; surgery in pregnancy carries maternal and fetal risk; treat MS before conception.
+- If the valve is pliable and uncalcified with little subvalvular fusion, no commissural calcium, no 3 to 4+ MR and no LA thrombus: balloon valvotomy first; open commissurotomy and repair if anatomy dictates; valvotomy also for high-risk patients.
+- If AVR, TVR or CABG is added: distal grafts first (no lifting after the mitral; grafts carry plegia), excise the aortic valve, MVR, AVR, then TVR (can be after the clamp is off).
+- If severe MAC (dialysis, age 64): mild, inverted sutures around or through soft calcium; moderate, debride to a smooth surface and reinforce posteriorly with pericardium or felt; extensive, radical debridement and a pericardial patch sandwiching the annulus (or a Dacron collar for intra-atrial seating). Only describe what you know.
+- If AV groove rupture: re-arrest and patch the full tear into healthy muscle, tension-free, clear of the coronaries.
+- If lateral ECG change and wall motion defect: circumflex injury; vein graft.
+- If the LV distends after the clamp comes off: an anterior bite has caught the non- or left coronary cusp; re-arrest, inspect through the aorta, remove the stitch or the prosthesis, repair or replace the cusp.
+- If heart block persists for several days: permanent pacing (deep bites near the posteromedial commissure and right trigone).
+- If a new LVOT gradient: high-profile valve or a strut in the outflow (re-replace with a lower profile) or SAM of retained anterior tissue (stop inotropes, fill, beta-blocker, vasopressor; occasionally transaortic excision and myectomy).
+- If a paravalvular leak: small ones often close after protamine; a significant leak means back on bypass.
+
+**Pearls and pitfalls.**
+- Overly aggressive debridement or lifting the heart risks AV groove rupture.
+- Deep sutures injure three neighbours: circumflex, aortic cusps, conduction tissue.
+- New AF in severe MS is also a reason to intervene.
+
+**Where the notes differ.**
+- Indications: ESC/EACTS 2025 (Cardiac 1, "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis") defines clinically significant MS as area 1.5 cm² or less with clinical factors, makes balloon (percutaneous mitral) commissurotomy first line for suitable anatomy (I B), surgery for symptomatic patients unsuitable for it (I C), and allows commissurotomy in asymptomatic patients with SPAP over 50 or high embolic risk (IIa C). The chapter's surgical thresholds come from the 2006 American guideline.
+- Wilkins over 8 as unfavourable: consistent (ESC Table 8). The notes add contraindications the chapter omits (severe bicommissural calcium, no commissural fusion, CAD needing CABG).
+- Degenerative MS with MAC: ESC/EACTS 2025 adds transcatheter valve implantation (IIb C) and warns of 10 to 30% one-year mortality; the chapter gives only surgical options.
+- Pregnancy: consistent with Cardiac 4 ("Valve disease in pregnancy"), which adds the 50 mmHg PA pressure trigger.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 45, "Mitral stenosis", by Marek Polomsky and Robert A. Guyton, pp. 366 to 371 (Tobin's uploaded copy, read in full). Indications are those of Bonow et al., ACC/AHA 2006 guideline, as quoted by the chapter; cited by the chapter; not read.

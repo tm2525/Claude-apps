@@ -803,3 +803,84 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **Lung-RADS v2026** (ACR; ACR Bulletin article dated 30 November 2026). Updated: it follows v2022. Affects "Lung-RADS 2022 does. From memory: ...": a v2026 exists. Reported changes: probability-based descriptors, tighter measurement and growth thresholds, and a clarified category 0 for infectious or inflammatory findings. The Bulletin says nothing about the atypical cyst categories, so the "from memory" cyst line stays unverified against either version. Source: [ACR Bulletin](https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/lung-rads-v2026-what-to-expect). How read: Bulletin article only; the v2026 document itself was not opened.
 - **STS (2025) expert consensus on interventions for screen-detected lung nodules** (Servais et al. Ann Thorac Surg 2026; 23 statements). New. Affects the lines on surgery without tissue diagnosis ("Yes, if the risk is over 70% (Herder)") and the Atlas line marked "not checked against a primary source": resection without a diagnosis is supported for selected patients with parenchyma-sparing minimally invasive resection; pneumonectomy without a diagnosis was rejected unanimously; programmes should track benign resection rates. New numbers not in the notes: resection within 12 weeks of the triggering scan; benchmark complication rates (bronchoscopic biopsy pneumothorax under 5%, haemoptysis under 2%; surgery morbidity under 10%, 30-day mortality under 1%). No grades given. Source: [abstract record](https://research.bidmc.org/oscar/publications/society-thoracic-surgeons-2025-expert-consensus-document-interventions-screen-detected). How read: abstract record only.
 - **EACTS/ESTS European guidelines for the surgical management of pure ground-glass opacities and part-solid nodules** (Eur J Cardiothorac Surg 2023;64(4):ezad222; EACTS page dated 27 May 2023). Citation correction. Affects every "EACTS/ESTS 2022" and "EACTS 2022" label in this tab: the year is 2023. Abstract only read: MDT decision using radiology, evolution, solid component and fitness; sublobar against lobar judged case by case with JCOG0802 and CALGB 140503. No thresholds were read. Source: [EACTS abstract page](https://www.eacts.org/?p=6298); [EJCTS guideline list](https://academic.oup.com/ejcts/pages/guidelines). How read: EACTS abstract page and the EJCTS guideline list.
+
+## Viva case: early-stage lung cancer, from incidental nodule to adjuvant advice (TSRA Clinical Scenarios ch. 1)
+
+Added 18 December 2026. Tests whether you can take an incidental solid nodule through staging, fitness, choice of resection and the pathology that follows, and keep control when the pulmonary artery tears.
+
+**The case.** A 57-year-old man has a 1.1 cm irregular right upper lobe nodule on a CT pulmonary angiogram done after a knee replacement. After work-up it is FDG-avid (SUVmax 7.1) with no nodal or distant uptake; FEV1 97% and DLCO 110% predicted.
+
+**What the examiner wants, in order.**
+1. Differential: NSCLC, SCLC, in situ disease, carcinoid, hamartoma, granuloma (TB, fungal, sarcoid), pneumonia, metastasis, infarct, atelectasis.
+2. History: smoking, asbestos, personal and family cancer history; local and metastatic symptoms (over 80% have none from the primary).
+3. Tests that change the plan: CT within about 6 weeks of operation; PET-CT (good negative, poor positive value; 43% false positives in ACOSOG Z0050, cited by the chapter; not read); bronchoscopy before every resection; MRI only for chest wall, spine or plexus. Fitness: ppoFEV1 and ppoDLCO by segments (19 in all), floor 40% each (roughly FEV1 2 L for pneumonectomy, 1 L lobectomy, 0.6 L segment); quantitative V/Q if obstruction, central tumour, collapse or earlier resection; if borderline, exercise testing (two flights of stairs reassures; VO2 max under 15 mL/kg/min is high risk). ECG for all, cardiology if risk factors.
+4. Decision: stage I and fit, so anatomical resection with nodes. Lobectomy is the chapter's standard (Lung Cancer Study Group: local recurrence 6.4% against 17.2%, survival advantage about 30%, p = 0.088; cited by the chapter; not read). Sublobar for those unfit for lobectomy or selected peripheral low-grade tumours under 2 cm; segment beats wedge; margin wider than the tumour; positive N1 means lobectomy. Unfit or declines: SABR.
+5. Operation: double-lumen tube checked by bronchoscopy before and after turning; lateral, table broken; 5th-space thoracotomy, VATS (4th-space utility incision, 7th and 9th space ports) or robot (8th/9th space). Inspect the pleura; suspected N2: nodes to frozen section before the hilum. Ligament, posterior and anterior pleura (spare the phrenic). Vein (see the upper/middle confluence or you do a bilobectomy), truncus, posterior ascending artery, fissure stapled along the artery, peribronchial nodes, then clamp the bronchus and inflate to prove the remaining lobes aerate before firing. Leak test; buttress the stump after induction chemoradiotherapy.
+6. After: the pathology decides adjuvant treatment.
+
+!fig s1_n2_found | When N2 turns up (before, during or after the operation) and the chapters' advice at each point, with TNM 9 and ESMO 2025 points from these notes. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 1, 2 and 7
+
+**Curveballs.**
+- If the nodule is ground glass over 6 mm: CT every 6 to 12 months; growth means biopsy or resection. Solid: under 6, 6 to 8, over 8 mm bands (over 8 mm: PET-CT or biopsy).
+- If asked about screening: NLST gave 20% fewer lung cancer deaths, against false positives and overdiagnosis.
+- If asked about brain imaging: MRI only for neurological symptoms or stage II and above.
+- If asked who needs invasive staging: tumour over 3 cm, nodes over 1 cm or PET-avid (SUV over 2.5 to 4), central tumour (some add adenocarcinoma, large cell); mediastinoscopy if EBUS is negative but suspicion stays high.
+- If a left upper lobe tumour has avid 5/6 nodes: VATS node biopsy and frozen section; positive, neoadjuvant chemotherapy and return; negative, lobectomy. Some resect regardless (survival like N1) but still sample 5 and 6.
+- If there is no tissue diagnosis: wedge and frozen section if peripheral, core needle if central, lobectomy if inseparable from vessels; never a diagnostic pneumonectomy.
+- If 4R is reported positive mid-dissection: self-made (occult N2 8 to 15%; nodes go first). Once committed, finish the lobectomy and node dissection; adjuvant chemotherapy.
+- If the artery tears: sponge stick pressure (robot: rolled sponge in an arm), senior help, blood, perfusion for proximal injuries, wide thoracotomy; snare the artery inside the pericardium, loops or clamps distally; staple a branch being removed, suture or patch the main artery. In a hard right hilum, control the main artery early.
+- If a 2.5 cm RLL adenocarcinoma has 2 of 7 hilar nodes positive: T1cN1, IIB (TNM 8); platinum adjuvant chemotherapy. High-risk stage I: poor differentiation, vascular or visceral pleural invasion, over 4 cm. 1995 meta-analysis: hazard of death 13% lower, 5% absolute gain (cited by the chapter; not read).
+
+**Pearls and pitfalls.**
+- Nodes before hilum if N2 is possible: it keeps induction treatment and clean planes open.
+- Inflate before you fire on any bronchus; the middle lobe bronchus is the usual casualty in lower lobectomy.
+- Traction tears the middle lobe artery (right lower lobectomy) and posterior ascending artery (right upper); the lingular artery can arise at the fissure (left lower).
+- Left upper lobe: aortic side branches and the left recurrent nerve at the AP window.
+
+**Where the notes differ.**
+- Extent of resection: chapter, lobectomy standard and sublobar mainly for the unfit. Notes (Thoracic 2 "JCOG0802 and CALGB 140503 side by side"; Thoracic 9 "ESMO 2025: surgical recommendations"): sublobar resection non-inferior for peripheral node-negative tumours of 2 cm or less, with more local recurrence.
+- Nodules and screening: chapter, US size bands and NLST entry (55 to 74, 30 pack-years). Notes: BTS 5 mm or 80 mm³ with Brock (Thoracic 1 "Pulmonary nodules"); NHS programme with risk-model selection (Thoracic 1 "The NHS Lung Cancer Screening Programme").
+- Brain imaging: chapter, MRI from stage II. Notes (Thoracic 1 "NICE NG122 diagnosis and staging, numbered"): none in stage I, contrast CT in stage II, MRI in stage III.
+- Fitness: chapter, ppo 40%, VO2 max 15. Notes (Thoracic 2 "ESMO 2025: fitness"): ppo 60% or more proceed, under 30% CPET, VO2 max under 10 discuss sublobar or non-surgical.
+- Negative EBUS: chapter, mediastinoscopy if suspicion remains. Notes (Thoracic 1 "ERS/ESGE/ESTS 2026 endosonography guideline"): add-on mediastinoscopy after negative systematic endosonography is not recommended (strong, low certainty).
+- Stage and adjuvant therapy: T1N1 is IIA in TNM 9 (Thoracic 16 "TNM 9 stage groups"). ESMO 2025 adds adjuvant atezolizumab, pembrolizumab, osimertinib or alectinib by biomarker (Thoracic 4 "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy").
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 1, "Early stage lung cancer (Ia-IIb)", by Anthony B. Mozer MD, MBA and David D. Odell MD, MSc (adapted from the 1st edition chapter by David D. Odell and Matthew J. Schuchert), pp. 20 to 31 (Tobin's uploaded copy, read in full).
+
+## Viva case: mediastinal staging and bleeding at mediastinoscopy (TSRA Clinical Scenarios ch. 7)
+
+Added 18 December 2026. Tests who needs invasive staging, which test reaches which station, the left upper lobe station 5/6 problem, and the drill for major bleeding at mediastinoscopy.
+
+**The case.** A 54-year-old man, 30 pack-years, has a 4.3 cm right upper lobe adenocarcinoma (CT-guided biopsy) found while investigating a slow-to-resolve pneumonia. PET-CT: avid 1.4 cm nodes at 4R and 7, contralateral side normal.
+
+**What the examiner wants, in order.**
+1. History: smoking (stop 2 to 3 weeks before surgery), exposures, recent infection (reactive nodes), previous neck or chest surgery or radiotherapy (a harder mediastinoscopy), neck extension, palpable cervical or supraclavicular nodes.
+2. Differential for big mediastinal nodes: N2 or N3 metastasis, reactive nodes (infection, heart failure), old granulomatous disease (TB, histoplasmosis, coccidioidomycosis), sarcoidosis, lymphoma. A normal-looking mediastinum still hides nodal disease in 20 to 42% of central or cN1 tumours.
+3. Work-up: PET-CT, mediastinal staging when indicated, brain MRI when indicated, lung function and cardiac risk.
+4. Who needs tissue: everyone except a small (3 cm or less) peripheral tumour with clean CT and PET. The chapter's list: nodes over 1 cm short axis, PET-positive hilar or mediastinal nodes, bilateral nodules, planned sleeve or pneumonectomy, Pancoast tumour, a solitary metastasis, central tumour, small-cell histology.
+5. Which test: EBUS first (stations 2, 3, 4, 7, 10, 11; similar accuracy, fewer complications); EUS adds 5, 7, 8 and 9; cervical mediastinoscopy reaches 2, 4 and 7 and should sample at least 4R, 4L and 7. Stations 5 and 6 need VATS (with the chance to resect in the same sitting) or a Chamberlain anterior mediastinotomy.
+6. Mediastinoscopy technique: general anaesthetic in a hospital theatre; shoulder roll, head at the top of the table, neck extended; prep the neck and whole chest for sternotomy. Transverse incision 1 to 2 cm above the notch, platysma, straps split in the midline, pretracheal fascia opened sharply, finger along the trachea to the carina and both main bronchi, palpate innominate artery, arch and right pulmonary artery. Scope along the tunnel, keep airway in view, dissect with the sucker. Upper paratracheal first, lower paratracheal next, subcarinal last because it bleeds most. Station 2 lies above the innominate vein, 4 below it, 7 under the carina.
+7. Resect at the same sitting if frozen section is negative, or stage first in high-risk patients (a test of anaesthesia), accepting a scarred field later.
+
+**Curveballs.**
+- If a dark structure at 4R might not be a node: do not bite it. The azygos and right pulmonary artery mimic nodes; dissect more, and aspirate with a long 21G needle through the scope if still unsure.
+- If a subcarinal node bleeds and hides the view: pack a gauze strip through the scope, add sponges for pressure, wait 2 to 10 minutes; cautery under vision for nodal vessels, never near 4L (left recurrent nerve).
+- If the scope fills with blood at 4R and the patient drops the pressure: pack, tell anaesthesia, perfusion and the team, blood and access, second surgeon. Suspect azygos or right pulmonary artery. Sternotomy gives the most options (bypass available; arch, innominate, main PA, SVC and even azygos reachable); lobectomy may be better than repair if the tumour is in the upper lobe. Assume it is worse than it looks.
+- If the right pulmonary artery cannot be controlled even inside the pericardium: hold pressure, full heparin, aortic and two-stage right atrial cannulae, bypass when ACT is above about 480; no need to arrest the heart for venous or pulmonary arterial repair.
+- If the innominate artery is hit: sternotomy, 10,000 units of heparin, proximal and distal control, direct repair or interposition graft.
+- If the arch is injured (usually its underside): pack or digital pressure, sternotomy, TEE to exclude dissection; pledgeted repair if focal; otherwise bypass, and if you cannot clamp beyond the injury, cool to 20°C and repair under circulatory arrest.
+- If a left upper lobe tumour has suspicious 5/6 nodes: confirm and induct, or induct without biopsy and restage, or resect with node dissection then adjuvant chemoradiotherapy. Abnormal 5/6 nodes with a right-sided tumour must be sampled (possible N3).
+
+**Pearls and pitfalls.**
+- Up to 10% have mediastinal metastases despite a negative PET-CT.
+- Left recurrent nerve injury is usually from traction, not the biopsy; 5 to 10% are hoarse afterwards.
+- Other complications: airway or oesophageal tear, pneumothorax, chyle leak, mediastinitis, air embolism, stroke, tumour seeding.
+- Relative contraindications: tracheostomy or laryngectomy, large calcified goitre, aneurysmal or heavily calcified arch or innominate, previous mediastinitis, SVC obstruction.
+
+**Where the notes differ.**
+- Negative EBUS: chapter, confirmatory mediastinoscopy if suspicion stays high. Notes (Thoracic 1 "ERS/ESGE/ESTS 2026 endosonography guideline"; Thoracic 6 MEDIASTrial row): add-on mediastinoscopy after negative systematic endosonography is not recommended (strong, low certainty); MEDIASTrial unforeseen N2 8.8% against 7.7%.
+- Indications: the 2026 guideline gives suspicious nodes, or a primary that is central, over 3 cm or not FDG-avid; ESTS 2014 adds suspected N1 (Thoracic 1 "ESTS 2014 revised guidelines"). The chapter's list is wider.
+- Station access: chapter, EBUS 2, 3, 4, 7, 10, 11. Notes (Thoracic 1 "Mediastinal staging of lung cancer (TSRA ch. 5)") already record that the TSRA Review chapters list different stations.
+- Single-station 5/6 disease is N2a in TNM 9, so a T1 tumour with it is stage IIB (Thoracic 16 "TNM 9 stage groups"); the chapter uses TNM 8. The chapter's "level 5 and 6 are level 2 nodes" is a misprint for N2.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 7, "Mediastinal staging", by Sarah Yousef MD and Matthew Schuchert MD (adapted from the 1st edition chapter by David D. Odell and Jonathan D'Cuhna), pp. 72 to 78 (Tobin's uploaded copy, read in full).

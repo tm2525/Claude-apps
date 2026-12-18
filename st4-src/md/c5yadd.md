@@ -1499,3 +1499,221 @@ TSRA ch. 50 lists the inferior epigastric, ulnar, left gastric, splenic, thoraco
 - Left-sided non-LAD target: radial or second mammary if the stenosis is over 70%, better over 90%; vein if under 70%.
 - Right coronary: an arterial graft only at 90% or more, or occluded; otherwise vein. The gastroepiploic artery belongs here if it is used at all.
 - Whatever the conduit, the heart team should settle the plan (STS 2016, I C), and the stenosis should be judged by physiology where it is borderline ("Is the stenosis tight enough for the conduit?" in the angiogram sections of this tab).
+
+## Viva case: stable ischaemic heart disease and CABG (TSRA Clinical Scenarios ch. 34)
+
+Added 18 December 2026. Tests the work-up and indication for CABG in stable multivessel disease, conduit choice with its evidence, a standard operation and its intraoperative emergencies.
+
+**The case.** A 78-year-old man with new exertional angina, a strongly positive exercise test and three-vessel disease. Then: insulin-treated type 2 diabetes (HbA1c 8.5%), hypertension, ex-smoker; RCA chronic total occlusion, focal 80% proximal LAD, 75% large OM1; EF 45% with anterolateral hypokinesis; SYNTAX score 26; STS predicted mortality 1.5%.
+
+**What the examiner wants, in order.**
+1. Stable or not: rest pain, pain not relieved by rest or new-onset pain is unstable and not an outpatient problem. Guideline medical therapy for everyone: lifestyle, statin, beta-blocker, aspirin, ACE inhibitor if LV dysfunction, diabetes or CKD. Heart Team for diabetes or complex multivessel disease.
+2. History and examination: diabetes, PAD, cerebrovascular disease; previous surgery or radiation (conduit); stent details and antiplatelets; baseline neurology; modified Allen test with oximetry (duplex if equivocal); vein mapping after leg surgery.
+3. Tests: bloods with HbA1c; baseline ECG; chest film (aortic calcium, wide mediastinum, effusions); angiography (significant: left main 50% or more, others 70% or more); FFR 0.80 or less or iFR 0.89 or less for intermediate lesions (class I from the PCI trials DEFER, FAME and FAME 2; untested for CABG); CT coronary angiography can replace catheter angiography in some. SYNTAX score: 23 to 32 intermediate, 33 or more high. Echo for all. Viability if EF 35% or less or dysfunction out of proportion to the disease, but in the STICH viability analysis (601 patients) viability predicted EF recovery, not survival benefit (interaction p 0.34). CT chest for film abnormalities (porcelain aorta: no-touch, off-pump). Carotid duplex in higher-risk patients (over 65, left main, PAD, cerebrovascular disease, hypertension, smoking, diabetes). Lung function rarely changes the plan. STS calculator for counselling.
+4. The decision (2011 ACCF/AHA CABG and 2012/2014 stable ischaemic heart disease guidelines, as the chapter gives them):
+
+| Anatomy | CABG for survival over medical therapy with or without PCI (I) | PCI non-inferior, either preferred to medical therapy (IIa) |
+|---|---|---|
+| Left main 50% or more | SYNTAX 33 or more | SYNTAX 32 or less |
+| Three-vessel, 70% or more | SYNTAX 23 or more | SYNTAX 22 or less |
+| Two-vessel including LAD | SYNTAX 23 or more | SYNTAX 22 or less |
+| Diabetes with multivessel disease | I, especially if LIMA to LAD is possible | |
+
+Also class I: refractory angina despite medical therapy and PCI; survivors of ischaemic sudden death; 50% or more in a vessel at other cardiac surgery. This patient: class I (diabetic three-vessel disease, SYNTAX 26, EF 45%). At 78 the Heart Team chose LIMA to LAD and veins to OM1 and PDA.
+5. The operation, as the chapter's sample note runs: TOE; sternotomy; pedicled LIMA; heparin to ACT over 480; 18 Fr aortic and two-stage atrial cannulae; bypass, drift to 32 °C; a window in the left pericardium for the LIMA, phrenic preserved; mark targets; antegrade cannula; clamp; 1200 mL del Nido antegrade plus topical slush; distals PDA, then OM1 (7-0 running), then LIMA to LAD; proximals with 6-0 on punch holes under the same clamp; de-air, unclamp, wires, wean, test dose then protamine, TOE for new wall motion defects; two mediastinal and one left pleural drain; VVI backup at 50. Clamp 62, bypass 84 minutes.
+6. After surgery: aspirin before (I B) or within 6 hours after (I A), indefinitely; beta-blocker as soon as possible (I B) and at discharge; statin for all (I A), LDL under 100 mg/dL with at least 30% reduction (I C); ACE inhibitor or ARB for EF 40% or less, hypertension, diabetes or CKD (I A); insulin infusion to glucose 180 mg/dL or less (I B). Stopping before elective CABG: clopidogrel and ticagrelor 5 days (I B), prasugrel 7 (I C); urgent: clopidogrel and ticagrelor 24 hours; eptifibatide or tirofiban 2 to 4 hours, abciximab 12.
+
+**The evidence the chapter quotes.**
+
+| Question | Trial and result as the chapter gives it |
+|---|---|
+| CABG or PCI, three-vessel or left main | SYNTAX: 5-year MACCE 26.9% against 37.3%; 10-year death in three-vessel disease 21.9% against 29.2%, mostly with high scores |
+| Diabetes | FREEDOM (1900): 5-year death, MI or stroke 18.7% against 26.6% with PCI (p 0.005), across all SYNTAX tertiles |
+| EF 35% or less | STICH: death at 56 months 36% against 41% (p 0.12); STICHES at about 10 years 58.9% against 66.1% (p 0.02) |
+| Off- or on-pump | CORONARY and ROOBY no 30-day difference; ROOBY at 5 years more deaths off-pump (15.2% against 11.9%); off-pump may suit selected high-risk patients (Gaudino review) |
+| Two mammaries | ART (3102): 10-year death HR 0.96 (0.82 to 1.12); heavy crossover (13.9% and 21.8%); sternal complications 2 to 3 times higher with both |
+| Vein harvest | REGROUP (1150): endoscopic and open similar, MACE HR 1.12 (0.83 to 1.51) |
+| Radial as second conduit | RADIAL pooled (1305): death, MI or repeat revascularisation HR 0.67 (0.49 to 0.90); occlusion HR 0.44 |
+| Graft flow | TTFM meta-analysis: sensitivity 0.25 to 0.46, specificity 0.94 to 0.98; abnormal if mean flow under 15 (arterial) or 20 (vein) mL/min, pulsatility index about 5 or more, diastolic filling under 50% |
+
+Patency the chapter gives: LIMA to LAD over 95% at 10 years and over 90% at 20; RIMA 83 to 96% at 10; radial 80 to 90% at 7 to 10 years (left targets over 70%, right over 90% stenosis); gastroepiploic 66% at 10 (same thresholds; class III to non-critical lesions); vein 50 to 60% at 10 years with 15 to 20% failing in the first year.
+
+**Curveballs.**
+- If asked who gets total arterial grafting, then those 60 or under with few comorbidities (IIb C); LIMA to LAD always; second arterial grafts only where the stenosis criteria are met.
+- If there is asymptomatic moderate AS (mean 28 mmHg), then replace the valve at CABG (I C); mild AS with heavy calcification may be considered (IIb C).
+- If a previous stroke and an 80% carotid stenosis are found, then carotid revascularisation with CABG is reasonable (IIb C), timing by relative severity; without symptoms, consider it only for bilateral severe or severe with contralateral occlusion (IIb C); team decision (I C).
+- If the pressure falls to 60/40 with ST change during LIMA harvest, then full heparin, swap the mammary retractor for a sternal one, open the pericardium, cannulate distal ascending aorta and atrium, go on bypass, then finish the harvest.
+
+**Pearls and pitfalls.**
+- Know where PCI is equivalent, and each conduit's patency and the stenosis it needs.
+- The LIMA goes to the LAD.
+
+**Where the notes differ.**
+- Indications: the notes use the 2024 ESC chronic coronary syndromes guideline ("ESC 2024 chronic coronary syndromes: revascularisation part 3"): left main at low surgical risk, CABG preferred (I A); PCI an alternative for SYNTAX 22 or less (I A) and should be considered for 23 to 32 (IIa A); three-vessel disease without diabetes at low to intermediate complexity, PCI recommended if it can match CABG's completeness (I A); multivessel disease with diabetes, CABG over PCI (I A).
+- Lipids: chapter LDL 70 to 100 mg/dL; notes (ESC 2024 lipid section and PAAD) under 1.4 mmol/L (55 mg/dL) with at least 50% reduction.
+- P2Y12 stopping: chapter ticagrelor 5 days; notes ("Antithrombotic therapy after CABG: the 2025 ESC/EACTS consensus") ticagrelor 3, clopidogrel 5, prasugrel 7, with cangrelor bridging in urgent cases.
+- TTFM: chapter flags a pulsatility index of about 5 or more (the symbol is garbled in the text); notes ("Composite, sequential and extension arterial grafts") give Ramponi's 3.0 or less as acceptable for left-sided grafts, and the Atlas under 3 to 5.
+- Carotid screening: chapter screens a broad high-risk group; notes (Cardiac 10, 2024 ESC PAAD) give duplex IIa B only after TIA or stroke within 6 months, IIb C otherwise.
+- Off-pump, ART, REGROUP, RADIAL: consistent with this tab's trial and conduit sections.
+- Several comparison signs print as boxes in the text; read from context.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 34, "Stable Ischemic Heart Disease", by Charles M. Wojnarski and Peter K. Smith (adapted from the 1st edition chapter by Mark Kearns and Richard C. Cook), pp. 280 to 293 (Tobin's uploaded copy, read in full). Cited by the chapter; not read: Mohr 2013 (SYNTAX 5-year), Panza 2019 (STICH viability), Farkouh 2012 (FREEDOM), Velazquez 2011 and 2016 (STICH, STICHES), Gaudino 2018 (off-pump review, quoting Lamy 2012 and Shroyer 2009), Taggart 2019 (ART), Zenati 2019 (REGROUP), Gaudino 2018 (RADIAL), Gaudino 2019 (network meta-analysis), Thuijs 2019 (TTFM), Hillis 2011 and Fihn 2012 (ACCF/AHA guidelines), Aldea 2016 (STS arterial conduits).
+
+## Viva case: acute myocardial infarction and unstable angina (TSRA Clinical Scenarios ch. 35)
+
+Added 18 December 2026. Tests when CABG has a place in acute coronary syndromes and cardiogenic shock, how to support the patient to theatre, and how to run the operation and the antiplatelet problem.
+
+**The case.** A 63-year-old woman with insulin-treated diabetes, hypertension and hyperlipidaemia has an hour of crushing central chest pain and breathlessness at rest. Earlier shorter episodes. She is sweaty and cold, HR 120, BP 80/40; troponin 10.2 µg/L; ST elevation over 1 mm in V2 to V5; clear chest film. Diagnosis: cardiogenic shock from anterior STEMI.
+
+**What the examiner wants, in order.**
+1. Differential: stable angina against acute coronary syndrome (unstable angina or NSTEMI, grouped for management, against STEMI), by ECG and markers; rest symptoms exclude stable angina. Exclude dissection and PE; then lung and gut causes.
+2. ECG localisation: inferior leads with reciprocal V1 to V2 change, right coronary (or a dominant circumflex PDA); V1 to V6, I and aVL, LAD and circumflex. STEMI in the chapter: pain over 20 minutes with ST elevation over 1 mm in two contiguous leads or new LBBB. NSTEMI: rest pain of at least 10 minutes with raised markers or lesser ST or T changes; mainly subendocardial.
+3. Other tests: bloods with lactate, liver and renal function; chest film; echo (global and regional function, valves, septum, pericardium; hypokinesis suggests recent, akinesis old, dyskinesis either); CT to exclude PE or dissection; angiography (70% or more significant, left main 50% or more, FFR 0.8 or less).
+4. Resuscitation: aspirin, nitrate, morphine, oxygen, heparin; clopidogrel if PCI is likely (wait 5 days before elective CABG when possible); ask about glycoprotein IIb/IIIa drugs; no beta-blocker in shock. Arterial line, central and PA catheters; wedge pressure 16 to 22 mmHg; then milrinone, dobutamine or adrenaline; pressors with care. Balloon pump for refractory shock, mechanical complications, or unstable angina awaiting surgery: femoral, tip just beyond the left subclavian (angle of Louis as a guide), inflates at the dicrotic notch, deflates at the R wave; contraindicated by severe AI and severe PVD.
+5. Reperfusion: primary PCI for STEMI, door to balloon 90 minutes or less; lysis if PCI is not available. Emergency CABG when PCI has failed or cannot be done, the anatomy suits grafting and ischaemia or instability persists; or for a mechanical complication (papillary muscle rupture, VSD, free wall rupture, typically 5 to 7 days after infarction). Surgery may also beat PCI in STEMI for left main or left main equivalent disease that does not suit PCI, and for severe three-vessel disease (diabetes, EF under 50%, SYNTAX over 32).
+6. Timing: gauge end-organ damage first (lactate, liver tests, creatinine); with severe damage, stabilise on IABP, ECMO or VAD before surgery. Some data favour waiting 24 hours unless grafting within 6 hours; the 2011 ACCF/AHA guideline supports emergency surgery whatever the interval.
+7. The operation: full monitoring; balloon pump before induction (placed in the catheter laboratory if coming straight from there); TOE for ischaemic MR or rupture; sternotomy. LIMA to LAD is reasonable even urgently; vein only if salvage. Have the pericardium open and lines ready before taking the LIMA. Heparin 400 U/kg; ascending aortic and two-stage atrial cannulation; antegrade and retrograde catheters (de-air the lines); bypass at normothermia or mild hypothermia; find targets before the clamp. Flow down, clamp, back to 2.0 to 2.5 L/min/m²; antegrade then retrograde arrest. Right-sided distals first, cardioplegia down each vein graft, 7-0 or 8-0; LIMA bulldogged while arrested; proximals 5-0 with slack for a filling heart; warm terminal dose for poor ventricles; wean, protamine, wires, drains.
+
+**Curveballs.**
+- If a stable NSTEMI patient meets criteria for CABG, then heparin, aspirin, oxygen, balloon pump for refractory angina or low EF, and urgent CABG; a 24-hour wait is acceptable if very stable, and outcomes may be better.
+- If resuscitated from a witnessed arrest with three-vessel disease, then urgent CABG.
+- If the infarct is inferior with RV involvement, then outcomes are poor in severe RV failure despite good grafting: consider delaying until the RV improves on inotropes, diuretics or support.
+- If a recent drug-eluting stent is widely patent, then do not graft beyond it (competitive flow); graft beyond it if it is compromised.
+- If the patient is on clopidogrel 2 days after NSTEMI with a DES under 1 year old, then stopping for 7 days risks stent thrombosis (30 days for a bare-metal stent); stop 5 days electively or at least 24 hours urgently; stop eptifibatide or tirofiban 2 to 4 hours and abciximab 12 hours before; restart clopidogrel the next day, or graft beyond the stent if it cannot be restarted. Operating on clopidogrel: antifibrinolytic, platelet transfusion even with a normal count.
+- If an akinetic segment follows an old infarct, then dobutamine echo, thallium or PET: hibernating muscle benefits, scar does not.
+- If fever and pleuritic pain with lymphocytosis appear a week after CABG, then post-pericardiotomy (or after infarction, Dressler) syndrome: exclude infection; NSAIDs for 1 to 3 months, steroids if they fail, colchicine for persistent symptoms.
+
+**Pearls and pitfalls.**
+- Separate STEMI (almost always PCI) from NSTEMI and unstable angina (CABG if left main or three-vessel anatomy).
+- CABG in STEMI: failed PCI, mechanical complications, or shock with anatomy unsuited to PCI.
+- If the patient can be stabilised, a delay of 1 to 3 days may help.
+- Put the balloon pump in before induction for emergency CABG.
+- Stop clopidogrel 24 hours before surgery at least, 5 days if possible.
+
+**Where the notes differ.**
+- Balloon pump: the chapter recommends a pre-induction IABP for emergency CABG and in shock; the notes ("ESC 2023 acute coronary syndromes guideline: CABG and mechanical complications") make routine IABP in shock without a mechanical complication class III B (IABP-SHOCK II), keeping IIa C for mechanical complications.
+- Timing and indication: chapter, 24-hour wait or 1 to 3 days if stable, ACCF/AHA 2011 "irrespective of time"; ESC 2023 (same section) gives no time window, makes emergency CABG I B in shock when PCI of the culprit is not feasible or fails, and calls CABG after failed STEMI PCI rare (IIa C for an occluded artery with a large area at risk).
+- Antiplatelets: chapter, clopidogrel resumed the next day; notes ("Antithrombotic therapy after CABG") resume DAPT for at least 12 months after ACS (I C), with ticagrelor 3, clopidogrel 5, prasugrel 7 days stopping and cangrelor bridging when thrombotic risk is high.
+- Post-pericardiotomy syndrome: chapter NSAIDs, then steroids, colchicine late; Cardiac 16 (ESC 2025 pericardial guideline) anti-inflammatory treatment I B, high-dose aspirin first choice after infarction or on antiplatelets (I C), IL-1 antagonist when refractory (I B), and colchicine before surgery to prevent it (IIa A).
+- Viability: the chapter assumes viable muscle will benefit; the STICH viability analysis in the ESC 2024 sections of this tab found no survival interaction.
+- Mechanical complication timing: chapter 5 to 7 days; the table near the top of this tab gives septal rupture about day 5, free wall within 14 days, papillary muscle median 13 hours.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 35, "Acute myocardial infarction/unstable angina", by Basil S. Nasir and James E. Davies, Jr., pp. 294 to 301 (Tobin's uploaded copy, read in full). Cited by the chapter; not read: Hillis 2011 ACCF/AHA CABG guideline; Antman 2004 STEMI guideline; Jneid 2012 UA/NSTEMI focused update.
+
+
+## Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)
+
+Added 18 December 2026. Tests recognition of a septal rupture after infarction, support to theatre, repair technique by site (anterior, apical, posterior) and the difficult wean. The fuller notes on this lesion, with the 2025 support guideline, are in Cardiac 5, "Post-infarction septal rupture: repair technique and temporary support"; this case sits here with the left ventricular aneurysm material, as the chapter's title page lists both (its text covers only the septal defect).
+
+**The case.** A 65-year-old man had PCI for an acute anteroseptal infarction. On day 4, recovering on the ward, he develops new chest pain and breathlessness. He is hypotensive with a new harsh holosystolic murmur and thrill at the left sternal edge, radiating to the axilla; coarse breath sounds; no raised JVP or oedema; ECG unchanged. Bedside echo: a large new anterior VSD.
+
+**What the examiner wants, in order.**
+1. Differential: septal rupture, free wall rupture with tamponade, papillary muscle rupture, PE, aortic dissection or rupture, and further ischaemia.
+2. Focused history and examination if he can give it: pain, breathlessness, calf symptoms; vital signs, neurology, the new murmur, chest, legs, and signs of right heart failure.
+3. Tests that change management. ECG for new ischaemia or arrhythmia. Echo is the diagnostic test: size and site of the defect, LV function, MR, PA and right-sided pressures, and it excludes free wall rupture and tamponade. Right heart catheter: an oxygen step-up from right atrium to PA of more than 9% is diagnostic; Qp:Qs runs from 1.4 to 8:1 and tracks defect size. Left heart catheter: usually done at the index infarct; in a stable patient without recent angiography it guides grafting; skip it if unstable.
+4. Decision: untreated, about a quarter die within 24 hours, half within a week, 80% within a month and 97% within a year, so the chapter treats it as an indication for urgent surgery. Mortality rises with the time spent in shock and organ failure before surgery, hence its emphasis on operating early. The few in established multi-organ failure may be bridged on biventricular support or ECMO first.
+5. Before theatre: lower the afterload to cut the left-to-right shunt, keep cardiac output and organ perfusion, raise coronary perfusion pressure: balloon pump plus inotropes.
+6. Anterior repair. Arterial line, central line with large-bore access (no PA catheter, the chapter says), urinary catheter, TOE. Sternotomy; vein, and LIMA if stable and grafting is planned; heparin; aortic and bicaval cannulation; antegrade and retrograde catheters; LV vent through the right superior pulmonary vein; cooling to 25 °C if wanted; CO2 in the field; bypass at ACT 480. Antegrade induction then retrograde; run cold blood retrograde during the repair. Grafts first, with cardioplegia down them before the proximals. Open the LV through the infarct; infarctectomy; debride necrotic septum even if the hole grows. Pledgeted interrupted horizontal mattress sutures round the defect: through a felt strip, then the septum from right to left, along the posterior rim; on the anterior rim, from epicardium to endocardium. Pass them all through a Dacron patch, add a second pledget and tie. Close the ventriculotomy in two layers buttressed with felt or glutaraldehyde-treated bovine pericardium. Any glue goes on dry muscle in the arrested, decompressed heart, before the clamp comes off.
+7. After the repair: de-air, wean, TOE for residual shunt, LV function and MR; a balloon pump if not already in.
+
+!fig s4_vsd_layers | Original drawing for these notes from the operative description in TSRA Clinical Scenarios ch. 38: the order of layers each suture passes through in anterior patch repair and in apical closure (arrangement schematic, not to scale).
+
+**Curveballs.**
+- If TOE shows an apical defect, then same set-up; open through the infarcted apex; debride necrotic LV, RV and septum; bring the apical LV, septum and RV together with interrupted 1-0 Tevdek mattress sutures passed through four felt strips (felt, LV, felt, septum, felt, RV, felt); tie, then add a running over-and-over layer for haemostasis.
+- If it is posteroinferior, then arrest and lift the heart as for a PDA graft; incise the LV 1 cm lateral to the PDA; debride the septum; inspect the mitral apparatus for papillary muscle infarction; debride the RV only as far as needed to see. A septum separated from the free wall can be rejoined with a buttressed double layer; larger defects need a patch, with sutures from the right side of the septum and the epicardial side of the RV free wall, then either a separate Dacron patch or a buttressed primary closure for the free wall. Primary closure of a large tissue loss has historically done badly.
+- If asked whether preoperative angiography is needed, then it is debated: grafts may improve early and late survival with multivessel disease, but many patients are too unstable; decide case by case, and if you graft, do it before the septal repair to improve protection.
+- If asked about other techniques, then infarct exclusion: an endocardial patch inside the LV that walls off the infarct and the defect from LV pressure rather than closing the hole, keeping ventricular geometry, which its proponents argue preserves function.
+- If asked when delay is acceptable, then for patients too sick for repair because of end-organ damage: an LVAD may let organs recover and the infarct mature, but biventricular support may be needed if the LVAD worsens shunting from right to left.
+- If weaning is difficult, then a balloon pump if none is in; adrenaline and milrinone (milrinone also helps relaxation and lowers afterload); other afterload reducers; for RV failure, inhaled prostacyclin or nitric oxide; a few need a temporary VAD.
+
+**Pearls and pitfalls.**
+- A new post-infarct VSD needs urgent surgery.
+- Time in cardiogenic shock before surgery is the strongest predictor of death.
+- Echo makes the diagnosis and plans the approach.
+- Quick institution of bypass and careful protection improve the chance of weaning.
+- Go through the infarct and debride all necrotic muscle, or it ruptures later.
+- Check the mitral apparatus and papillary muscles.
+- Closure must be tension-free: patch anything large.
+
+**Where the notes differ.**
+- Timing: the chapter emphasises early operation; the 2025 EACTS/STS/AATS temporary circulatory support guideline in Cardiac 5 ("Post-infarction septal rupture: repair technique and temporary support") now describes delayed repair as preferred, with VA-ECLS before closure in shock (I B), a microaxial pump only as IIb C and not for a large VSD (III C). The FRCS Atlas line in Cardiac 5 (a 7 to 14 day delay when stable on support) is marked there as not checked.
+- Interim support: the chapter suggests an LVAD and accepts biventricular support if the shunt reverses; Cardiac 5 notes that LV unloading alone can reverse the shunt (46% mortality in one microaxial-pump series; 25% survival in the Delmas registry).
+- Natural history: chapter 25% at 24 hours, 50% at 1 week, 80% at 1 month, 97% at 1 year; the table in Cardiac 5 ("Coronary surgery: indications, conduits, complications...") gives 24% at 24 hours, 46% at 1 month, 80% at 2 months.
+- Balloon pump: consistent with ESC 2023 (IIa C for mechanical complications) in Cardiac 5.
+- Technique (graft first, transinfarct incision, debridement or exclusion, felt-buttressed closure, posterior defects worse): consistent with Cardiac 5; suture sizes differ by source (Cardiac 5 cites 3-0 polypropylene for the patch and 2-0 for the ventriculotomy).
+- The chapter prints heparin as "400 mg/kg"; read as units/kg.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 38, "Post-infarction ventricular septal defect", by Aaron J. Weiss and Joanna Chikwe, pp. 311 to 315 (Tobin's uploaded copy, read in full). The chapter lists Arnaoutakis 2012 (STS database outcomes of post-infarct VSD repair) among its readings (cited by the chapter; not read); it gives no reference for its natural-history figures.
+
+## Viva case: moderate aortic stenosis found before CABG, and the order of combined operations (TSRA Clinical Scenarios ch. 48)
+
+Added 18 December 2026. Tests when to add a valve to a CABG (and grafts to a valve operation), how to protect the heart through a long combined operation, and the sequence for CABG with AVR, MVR or both.
+
+**The case.** A 64-year-old man with long-standing chest pain on exertion is sent with moderate AS on TTE. Angiography: RCA 60%, LAD 80%, circumflex 70%. Exercise testing gives a mean gradient of 45 mmHg on effort; the valve is heavily calcified; no breathlessness or syncope.
+
+**What the examiner wants, in order.**
+1. Differential: either the coronaries or the valve could explain the symptoms.
+2. History: syncope, angina, failure, breathlessness, comorbidities that bear on adding a valve. Tests: review angiogram, echo, chest film, ECG, bloods; catheter or exercise testing to clarify the AS.
+3. Adding a valve at CABG (the chapter's list): all moderate-to-severe AS; all moderately severe to severe AR; consider in mild AS with moderate or heavy calcium or rapid progression (AVA falling 0.3 cm² a year or gradient rising 15 to 20 mmHg a year); consider in moderate AR.
+4. Adding grafts at valve surgery: any lesion over 70%; left main over 50%; reasonable to graft lesions over 50% (LIMA to LAD).
+5. Decision here: the coronaries probably cause the symptoms, but replace the valve at the same operation. Expect fewer reinterventions, not better survival. Leave moderate AS in a frail, old, comorbid patient who needs a quick operation; replace it in a younger, fitter one; factor in progression. Moderate AS with low cardiac output: replace, to cut afterload.
+6. Protection: CABG plus AVR has higher mortality and takes longer than either alone, so plan it before you start. Retrograde ideal (tight proximal lesions, LVH or AR). With moderate to severe AR: retrograde induction, LV vent, retrograde positioned perfectly; antegrade only if it does not distend the heart. With tight proximal lesions: antegrade, retrograde and plegia down each vein graft. Do the right coronary distal (and the circumflex) early so plegia reaches the RV and lateral wall; LIMA to LAD early (left clamped) or after the AVR. Full dose every 15 to 20 minutes.
+7. Sequences: CABG plus AVR: distals, AVR, proximals (size the proximals with the heart full). CABG plus mitral: bicaval cannulation, root vent, antegrade and retrograde; distals; atrial or transseptal approach; AF ablation and appendage before the valve; mitral; proximals. CABG plus AVR plus mitral: mild hypothermia 32 to 34°C; distals; aortotomy and debridement of the aortic valve; mitral (AF work first); AVR; close the aorta; proximals.
+8. Postoperative: if low output, think protection first.
+
+**Curveballs.**
+- If a 58-year-old woman with moderate rheumatic MS needs CABG (LAD 80%, RCA 70%, OM2 60%, unsuitable for PCI): there is no uniform rule. Replace the mitral valve if she meets isolated MVR criteria (moderate-to-severe MS with NYHA III to IV, asymptomatic with PAP over 60 mmHg, recurrent emboli, new AF, RV dysfunction); replace for severe MS even without them. Moderate MS: measure right heart pressures (over 50 at rest or 60 on exercise: replace); otherwise ask whether the MS explains her symptoms (exertional chest pain points to the coronaries), weigh the extra clamp time, and leave it in the frail. If echo and clinical picture disagree, calculate area at catheter with the Gorlin formula.
+- If structural MR (ruptured chord, prolapse) at CABG: repair or replace if moderately severe or severe; without a structural lesion, assume ischaemic MR.
+- If ischaemic MR at CABG: severe, ring or replacement (repair when feasible; replacement acceptable, especially for complex jets or sicker patients); moderate, controversial (ring, replacement or nothing), depending on symptoms and tolerance of extra clamp time.
+- If CI is 1.7 after a two-hour clamp with good valve function, open grafts on flow probe, no regional defect, and a retrograde that kept slipping: poor protection. Rest on full flow, heart empty, for 10 to 15 minutes; probably an IABP; angiography if shock persists or worsens over 12 hours. With a transseptal mitral, place the retrograde directly into the coronary sinus.
+
+!fig s5_combined_protection | Protection plan for CABG plus valve: which route covers which problem, and when to graft first. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 48.
+
+**Pearls and pitfalls.**
+- Combine operations when each meets its own indication; once one is indicated, the bar for the other (e.g. moderate AS at CABG) falls, judged on the patient as a whole.
+- Plan retrograde, antegrade and graft plegia from the start.
+- General sequence: distals, aortotomy, mitral, aortic, proximals; never lift the heart after the mitral is in.
+- Graft left main over 50% and other good targets over 70% at valve surgery; grafting over 50% is reasonable.
+
+**Where the notes differ.**
+- AVR at CABG: the chapter replaces "all moderate-to-severe AS"; ESC/EACTS 2025 (Cardiac 4, "Aortic stenosis part 2", Recommendation Table 5) gives SAVR for severe AS at CABG I C and says it should be considered for moderate AS (AVA 1.0 to 1.5 cm² or mean 25 to 40 mmHg) (IIa C).
+- CABG at valve surgery: ESC/EACTS 2025 (Cardiac 4, Table 13) gives CABG for stenosis of 70% or more at valve surgery I C, matching the chapter; the notes' TSRA Review section (Cardiac 5, "Combined valve and coronary artery bypass grafting (TSRA)") is the same.
+- Ischaemic MR: this chapter prefers repair when feasible; ch. 42 of the same book prefers chordal-sparing replacement after the CTSN trial. The chapter calls the moderate MR trial "ongoing"; the notes (Cardiac 1) have the published CTSN results and ESC/EACTS 2025 (I B severe, IIb B moderate SMR at CABG).
+- Moderate MS at CABG: the notes' ESC/EACTS 2025 mitral stenosis section treats an area of 1.5 cm² or less with clinical factors as significant; the chapter uses PA pressures and symptoms.
+- Sequences: consistent with Cardiac 5, "Combined valve and coronary artery bypass grafting (TSRA)".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 48, "Combined CABG/Valve", by Mark Roeser and Ravi Ghanta, pp. 390 to 395 (Tobin's uploaded copy, read in full). The chapter gives no reference list.
+
+## Viva case: symptomatic carotid stenosis in a patient needing CABG (TSRA Clinical Scenarios ch. 50)
+
+Added 18 December 2026. Tests who needs carotid screening before CABG, how to sequence carotid and coronary revascularisation (staged, reverse-staged or synchronous), and the steps and complications of a combined CEA and CABG.
+
+**The case.** A 70-year-old man has two months of chest pain and a positive stress test. Angiography: mid RCA 70%, mid circumflex 80%, proximal LAD 60%. A TIA one month ago left no deficit. He has hypertension and non-insulin-treated diabetes and a right carotid bruit; duplex shows a 70% right ICA stenosis; head CT shows no old stroke.
+
+**What the examiner wants, in order.**
+1. Differential for the neurological event: emboli from an arrhythmia, or small or large vessel atheroma.
+2. History: risk factors for carotid disease (stroke, PAD, CAD, age, previous CEA, smoking, diabetes, hypertension, family history); examination for deficits, bruits, arrhythmias, murmurs. Document a full preoperative neurological examination.
+3. Tests: carotid duplex and head CT here (age, CAD, TIA). The chapter quotes the 2011 ACCF/AHA advice (IIa) to scan high-risk patients (over 65, left main disease, PAD, stroke or TIA, hypertension, smoking, diabetes) and the 2011 European PAD guideline (I C) for those over 70 or younger with stroke, bruit, multivessel CAD or PAD. MRA or angiography for equivocal lesions.
+4. Decision: guidelines are weak (retrospective series, consensus). Quoted: carotid revascularisation reasonable in CAD patients with symptoms from stenosis over 80% (IIa C); in asymptomatic severe stenosis it is safe whatever the order (IIb C). Most experts treat symptomatic or bilateral disease. A meta-analysis found synchronous surgery had higher death (5% against 3%) and stroke (6% against 3%), so avoid it where possible; CEA first raises MI risk, CABG first raises stroke risk. Treat the most symptomatic territory first, and both together if equally severe. This man has symptomatic disease in both territories, so the chapter chooses a synchronous operation.
+5. Other combinations: symptomatic carotid with less pressing coronary disease (no recent symptoms, mostly under 70%): CEA, then CABG 4 to 6 weeks later. Asymptomatic carotid: CABG, then CEA 4 to 6 weeks later. A severe asymptomatic lesion (over 60% on angiography or over 80% on duplex), or 60 to 80% with a contralateral occlusion, still justifies CEA first or combined depending on the coronary picture.
+6. Operation: arterial line, PA catheter, cerebral oximetry (or EEG, evoked potentials, transcranial Doppler). Prep and drape for both. CEA first while the vein is harvested; decide conduit and patch beforehand (vein patches may dilate; many use bovine or Dacron; eversion needs none). Incision along the anterior border of sternocleidomastoid, divide the facial vein, expose common, internal and external carotids, spare the vagus, loops for control. Heparin 5000 to 10,000 units, clamp; shunt if oximetry falls or the EEG changes. Arteriotomy from common into internal carotid beyond the plaque; endarterectomy; close primarily or with a patch; flush external, then internal, then common. Pack the neck. Then sternotomy, LIMA, palpate or scan the aorta (axillary cannulation if calcified). Stroke prevention: MAP over 70 mmHg on bypass, minimal aortic handling, a single clamp, short clamp time; consider off-pump. After protamine, check the neck and close over a drain.
+
+!fig s5_carotid_order | Carotid and coronary disease: the chapter's order of operations by which territory is symptomatic, with its quoted risks. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 50.
+
+**Curveballs.**
+- If left arm weakness after the combined operation: examine early; head CT, neurology and duplex; low threshold to re-explore the patch if a structural problem is possible.
+- If a large neck haematoma deviates the trachea: open it at once (bedside if the airway is threatened, theatre if time allows), secure the airway with a tube if extubated, then haemostasis, washout and a drain.
+
+**Pearls and pitfalls.**
+- Unstable coronary disease (worsening angina, NSTEMI, STEMI) needs urgent revascularisation; add CEA at the same sitting if the carotid is symptomatic with at least 50% stenosis on duplex. Carotid stenting before CABG in the same admission is possible but poorly studied.
+- Combine CEA with urgent CABG for an asymptomatic lesion over 60% on angiography or 80% on duplex, or 60 to 80% with contralateral occlusion.
+- Mild or moderate asymptomatic stenosis (under 80% on duplex) without previous stroke or TIA: delay the CEA.
+- The chapter recommends avoiding synchronous surgery, then chooses it for the index case; be ready to defend your sequence either way.
+
+**Where the notes differ.**
+- Screening: ESC 2024 (Cardiac 10, "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients", and Cardiac 5, "Carotid and subclavian disease ... 2024 ESC PAAD guidelines") recommends duplex before CABG with TIA or stroke in the past 6 months (IIa B) and allows it otherwise (IIb C); the chapter quotes the 2011 American and European advice.
+- Benefit: ESC 2024 in the notes says adding CEA to CABG is unlikely to reduce stroke; the notes' Atlas-derived line on CABACS (Cardiac 5, marked not checked against a primary source) agrees. The chapter treats combined or staged CEA as standard for the groups above.
+- Thresholds: the chapter quotes symptomatic stenosis over 80% (IIa C) in one place and at least 50% on duplex in its pearls; the notes' TSRA Review section (Cardiac 5, "Combined carotid and coronary artery surgery (TSRA)") uses 50% or more in men and 70% or more in women for symptomatic disease, and bilateral 50% or unilateral 50% with contralateral occlusion for asymptomatic disease.
+- Pressure on bypass: the chapter says MAP over 70 mmHg; the notes record the 2024 EACTS bypass guideline as 50 to 80 mmHg (I A) without vasopressors to exceed 80 (Cardiac 5, FRCS Atlas section).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 50, "Combined coronary and carotid procedures", by Adnan Al Ayoubi and Sharon Beth Larson (adapted from the 1st edition chapter by Gabriel Loor and Douglas R. Johnston), pp. 404 to 407 (Tobin's uploaded copy, read in full). The synchronous against staged figures are from the chapter's readings (likely Naylor and Bown, Eur J Vasc Endovasc Surg 2011, or Burger et al., Ann Thorac Surg 1999; the text does not say which); cited by the chapter; not read. The 2011 ACCF/AHA multisociety carotid guideline (Brott et al.) is cited by the chapter; not read.

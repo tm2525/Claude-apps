@@ -433,3 +433,112 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - "Bar stays 2 years": the guideline text says Nuss bars are removed after 3 years (about 4 in Marfan syndrome); leaving a bar for life is Class III (harm), level B. The 2-year line is left as it stands until checked in the paper.
     - Additions: cryoanalgesia should be considered (IIa, B); vacuum bell available to suitable patients (IIa, B); bracing for carinatum must be available (I, B); centre standards of at least 50 patients seen and 20 operations a year; national registry (IIa, C). The "best before about 14 years" line was not checked (no age recommendation in the part read).
 - **AATS 2026 expert consensus on surgical management of primary chest wall malignancies** (34 statements; 4 May 2026). New. Affects "Chondrosarcoma margins: 2 cm low grade, 4 cm high grade" and "Reconstruct at 5 cm or four ribs": not read, so the margins in the notes are unverified against it. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: secondary list page only.
+
+## Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)
+
+Added 18 December 2026. Tests a structured differential, biopsy planning, recognising the classic tumours from age and imaging, the margins, and when and how to reconstruct.
+
+**The case.** A 30-year-old man has a painless right chest wall mass that has grown slowly over 5 years; CT looks like a lipoma. The examiner then changes age, history and imaging one tumour at a time.
+
+**What the examiner wants, in order.**
+1. Differential by tissue, then benign or malignant: bone and cartilage (fibrous dysplasia, osteochondroma, chondroma, plasmacytoma; chondrosarcoma, Ewing, osteosarcoma, Askin); soft tissue (desmoid, lipoma, haemangioma, lymphangioma; malignant fibrous histiocytoma, the chapter's commonest primary, rhabdomyosarcoma, liposarcoma); invasion from neighbours (24%), metastases (32%), infection, cysts.
+2. History: age, pain (malignancy or bone; 75% of primaries are painless), trauma, previous cancer or radiotherapy, growth rate; examine for fixity, consistency, scars.
+3. Imaging: chest film (classic appearances), CT (site, bone, lung metastases), MRI (relation to vessels and nerves), PET (benign or malignant, grade).
+4. Tissue: core needle, excisional (under 5 cm) or incisional (over 5 cm), always in the line of the later resection so the tract can be excised. Frozen section rarely helps with bone and cartilage.
+5. Decision: benign and silent lesions can be watched; malignant lesions are resected with 2 to 4 cm margins, and reconstructed where needed.
+6. Index answer: probably benign; core biopsy if large, excision if small, through an oblique incision that could later be re-excised, with oriented specimen and wide (2 to 4 cm) margins for recurring lesions or chondromas.
+
+**Curveballs (the spot diagnoses).**
+- If a child has a haemangioma (bright on T2): no surgery unless bleeding, ulceration or cosmesis; do not biopsy. Lymphangioma: excise, or sclerotherapy.
+- If Gardner syndrome, old trauma or thoracotomy and a painful mass: desmoid; 4 cm margins, adjuvant radiotherapy common; 5-year recurrence 89% with positive and 18% with negative margins.
+- Fibrous dysplasia (ground-glass rib, posterolateral): excise only if painful. Osteochondroma (capped stalk, costochondral): excise if symptomatic, growing or uncertain. Chondroma (lytic, sclerotic rim): always excise with 2 cm, re-excise to 4 cm if chondrosarcoma.
+- If pain without a mass, hypercalcaemia and Bence-Jones protein: plasmacytoma; biopsy only, marrow, radiotherapy; treat as systemic (35 to 55% become myeloma).
+- MFH (along fascial planes, 50s to 70s): wide excision, radiotherapy for margins or grade; 38% at 5 years. Rhabdomyosarcoma (adolescents): chemotherapy then excision, 75% against 25% with surgery alone.
+- If a hard, fixed, painful costochondral mass with mixed lytic-sclerotic medulla: chondrosarcoma (80% costal); wide excision, radiotherapy only for positive margins; low grade 96% at 10 years, high grade 20 to 30% at 5.
+- Osteosarcoma (sunburst, Codman triangle, alkaline phosphatase, previous radiotherapy) and Ewing sarcoma (onion skin, teenage boys; RT-PCR on core): neoadjuvant chemotherapy then wide excision. Askin tumour (NSE-positive small round cells, dense-core granules): treat as Ewing; 16% at 5 years.
+- If the tumour cannot be felt in an obese patient: CT-guided skin marking, ultrasound, or a quick VATS look with a spinal needle.
+
+!fig s1_chest_wall_signs | Chest wall tumours as the chapter presents them: age, clue and imaging sign beside the diagnosis and its treatment. Original drawing for these notes, after the scenarios in TSRA Clinical Scenarios ch. 6
+
+**Resection (anterolateral bone tumour).** DLT and epidural; 2 to 4 cm margins with a normal rib above and below, skin, biopsy tract and involved pleura; circumscribe to bone, enter through a clear space, cut the ribs, send an extra 1 cm of each rib end separately, ligate the bundles, frozen section of doubtful soft tissue. Adherent lung, thymus, pericardium or diaphragm come en bloc. Sternum: keep the manubrium if the lower sternum is involved, the top 2 cm of manubrium and the clavicles for the body, the lower half if only the manubrium; reconstruct rigidly. Primary lung cancer into the wall: explore first, then lobectomy and wall resection in either order. The chapter quotes 56% 5-year freedom from recurrence with 4 cm margins against 25% with 2 cm.
+
+**Reconstruction.** Not needed: high posterior defects above the 5th rib under 10 cm (scapula covers; resecting the 5th rib risks scapular entrapment), anterior defects under 5 cm, one sternoclavicular joint. Needed: three or more ribs, two ribs with poor lung function, both sternoclavicular joints, whole sternum, upper manubrium. Rigid: mesh-methylmethacrylate sandwich (mesh twice the defect, 2 to 3 mm cement, folded), titanium or absorbable bars. Non-rigid: PTFE, mesh, bovine pericardium, sewn taut with heavy non-absorbable sutures; muscle over. Infected or irradiated field: no prosthetic; biological material, muscle or omentum, or reconstruct later. Flaps: latissimus, pectoralis, serratus, rectus, external oblique.
+
+**Pearls and pitfalls.**
+- Diagnosis drives everything; fine-needle aspiration is not enough.
+- Biopsy along the long axis, inside the future resection.
+- Complete resection is the strongest prognostic factor; most chest wall tumours respond poorly to chemotherapy and radiotherapy.
+- Malignancy suspected: 4 cm margins checked by frozen section.
+
+**Where the notes differ.**
+- Desmoid: chapter, wide excision with 4 cm margins and adjuvant radiotherapy. Notes (Thoracic 13 "Soft tissue sarcoma: UK guidelines 2024, part 2"): active surveillance with MRI first [III, B], stepwise systemic therapy for symptomatic progression, radiotherapy or ablation at critical sites; consider FAP/Gardner. Recurrence: notes' "Chest wall tumours" gives 25 to 50%.
+- Margins: chapter, 4 cm for any suspected malignancy. Notes: chondrosarcoma 2 cm low grade, 4 cm high grade; UK 2024 guidance sets margins by subtype and fascial barriers and accepts a planned close margin with radiotherapy (Thoracic 13 "ST4 course slides: goals of chest wall resection" and "Soft tissue sarcoma ... part 1").
+- Reconstruction thresholds: chapter, three or more ribs. Notes (Thoracic 13 "Chest wall tumours"): four or more ribs or over 5 cm; the posterior below-4th-rib rule agrees. The chapter's own pearls say "posterior defects below 4th rib" while its text speaks of the 5th rib.
+- Names and shares: the notes use pleomorphic sarcoma, not MFH; they give chondrosarcoma 35% of primary malignancies against the chapter's 30%.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 6, "Primary chest wall tumors", by Christian C. Shults MD and Seth Force MD, pp. 62 to 71 (Tobin's uploaded copy, read in full). Survival and recurrence figures are the chapter's, without individual citations.
+
+## Viva case: left Bochdalek hernia in a newborn in respiratory failure (TSRA Clinical Scenarios ch. 88)
+
+Added 18 December 2026. Tests that CDH is a physiological rather than surgical emergency: resuscitation, gentle ventilation, ECMO selection, then delayed repair.
+
+**The case.** A 2.2 kg baby, no antenatal scans, becomes breathless and cyanosed soon after birth: scaphoid abdomen, barrel chest, absent breath sounds on the left; film shows bowel in the left chest compressing the lung. Arrives acidotic and hard to oxygenate.
+
+**What the examiner wants, in order.**
+1. Differential for neonatal distress: meconium aspiration, pneumonia, heart disease; lung compression from CPAM, sequestration or teratoma.
+2. Diagnosis: the clinical triad plus bowel in the hemithorax, mediastinal shift and an NG tube coiling in the left chest. Antenatally (usually by the second trimester): stomach or bowel in the chest; a right-sided defect with liver up carries a worse outlook; a left defect pushes the heart right. Screen for cardiac (VSD, ASD, tetralogy, HLHS), renal, CNS and GI anomalies: about 60% of later non-survivors have one, and isolated CDH does better. Antenatal diagnosis means delivery in a tertiary centre.
+3. Resuscitate: intubate at once, ventilate and paralyse; never bag-mask (gut distends in the chest); Salem sump on low continuous suction; pre-ductal (right hand) and post-ductal (left hand or foot) saturation probes.
+4. Ventilate gently: pressure-cycled, higher rate, low peak pressure; aim for adequate post-ductal saturation, avoid respiratory acidosis but accept permissive hypercapnia with PaCO2 under 60 mmHg; the chapter titrates FiO2 to a pre-ductal PaO2 target it prints as "<60 mmHg". Move to HFOV when peak pressure on conventional ventilation would exceed 25 cmH2O.
+5. Pulmonary hypertension and circulation: echo for heart defects and ventricular function; inhaled nitric oxide, sildenafil; careful fluids and inotropes; ECMO if refractory.
+6. Timing: repair once the heart and lungs are stable, acidosis has resolved and pulmonary hypertension has improved; exact timing varies by unit.
+7. Repair: subcostal incision; reduce viscera; excise a sac if present (about 10%); small defect: interrupted non-absorbable sutures; large or absent hemidiaphragm (commoner): PTFE patch fixed to ribs front and back, medial edge to the other hemidiaphragm (muscle flaps from latissimus, internal oblique or transversus are alternatives, but avoid extensive dissection in a child who may need ECMO). Chest drain only for bleeding or air leak. If closing the abdomen would raise pressure, close skin over open fascia, or a silo in unstable babies.
+
+**Curveballs.**
+- If saturation stays 75% with PaCO2 70 on HFOV: consider ECMO if there is salvageable lung. Consider when the A-a gradient is over 600 mmHg for 4 h, oxygenation index (mean airway pressure x FiO2 x 100 / PaO2) is over 40, PaO2 under 40 or pH under 7.15 for 2 h or more, or conventional therapy fails. Not for babies under 2 kg (cannula size), under 34 weeks, with lethal anomalies or intracranial haemorrhage. Selected babies on ECMO: over 75% survive. VV ECMO if the problem is reversible. ECMO use has fallen over two decades.
+- If asked about types: Bochdalek posterolateral, left 90%, right 10%; Morgagni anterior retrosternal, under 2%, usually silent until later gut symptoms.
+
+**Pearls and pitfalls.**
+- The distress comes from pulmonary hypoplasia, hypercarbia and acidosis, not from the bowel itself.
+- Protect the lungs from barotrauma; algorithms vary by unit.
+- Timing of repair depends on lung adequacy and associated anomalies.
+
+**Where the notes differ.**
+- Morgagni frequency: chapter under 2%; t13, "Diaphragmatic hernia and rupture", gives under 4% (Morgagni and Larrey). Bochdalek left 90% in the chapter against "over 90% left" in t13. Both stated.
+- t13 adds a fetal lung-to-head ratio below 1.4 at 22 to 27 weeks as a poor sign; the chapter gives no antenatal ratio. No conflict.
+- ECMO criteria, ventilation targets and the HFOV threshold are not yet in t13: new.
+- The pre-ductal PaO2 "<60 mmHg" target is as printed and reads oddly beside the aim of adequate oxygenation; check against a neonatal CDH protocol before quoting.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 88, "Congenital diaphragmatic Hernia", by Amir A. Sarkeshik and Gary Raff, pp. 677 to 680 (Tobin's uploaded copy, read in full; the ECMO criteria table was garbled in the layout text and is re-sorted here into "consider" and "not for" lists as the column headings indicate).
+
+!fig s8_cdh_pathway | Neonatal CDH: resuscitate, ventilate gently, treat pulmonary hypertension, ECMO by criteria, then delayed repair. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 88.
+
+## Viva case: pectus excavatum with palpitations in a 16-year-old (TSRA Clinical Scenarios ch. 91)
+
+Added 18 December 2026. Tests assessment of pectus severity and cardiac effect, timing, and the Ravitch and Nuss operations step by step.
+
+**The case.** A tall, thin 16-year-old with asthma, two weeks of palpitations and months of reduced exercise tolerance; lifelong funnel chest he now notices more; mother has aortic regurgitation. Normal heart and lungs on examination. MRI Haller index 3.2; resting PFTs normal; ECG frequent PACs and RSR' in V1; Holter PACs, PVCs and runs of SVT; echo RV compression with mildly reduced RV function, normal LV and valves.
+
+**What the examiner wants, in order.**
+1. Differential: pectus excavatum (commonest), carinatum, thoracic scoliosis, Poland syndrome.
+2. Facts: over 90% of chest wall deformities; up to 1 in 300 births; male 4:1; depression starts below the second costal cartilage. Family history in 25 to 40%; links with scoliosis and Marfan (ask about the mother's AR). Symptoms appear in late childhood and adolescence: palpitations, exercise chest pain, reduced tolerance; cosmesis often dominates.
+3. Tests: Haller index on CT or MRI (transverse diameter over sternum-to-vertebra distance: under 2.5 normal, over 3.1 severe). PFTs often normal or restrictive. ECG changes are common and often resolve after repair (S1S3 or S1Q3, negative P in V1, RSR' in V1). Echo, often TOE because the heart is displaced: RV compression or dysfunction, mitral or tricuspid prolapse, aortic root dilatation, septal defects.
+4. Decision: symptomatic, severe index, RV compression: repair. Time it to the end of the axial growth spurt to limit recurrence.
+5. Pre-op for Nuss: ask about nickel or metal allergy (test; titanium bar if allergic, costly); size the bar from imaging, about 1 inch shorter than the mid-axillary to mid-axillary distance at the deepest point; plan analgesia (epidural or PCA).
+6. Nuss: supine, arms out; confirm the measurement and bend the bar, leaving 2 to 4 cm flat centrally; bilateral mid-axillary incisions; thoracoscope through a separate port; introducer through the tunnel into the chest at the deepest point, swept gently past the pericardium under vision, out at the opposite pectoral ridge (assistant lifts, or subxiphoid elevation with a towel clip); pull the bar through, rotate 180°, attach stabilisers sutured round bar and rib. Bar stays 2 to 4 years.
+7. Ravitch: inframammary transverse incision; raise flaps; reflect pectorals (and rectus if needed) in the avascular plane; subperichondrial resection of deformed cartilages (usually 3 to 7) keeping the posterior perichondrium intact; anterior wedge osteotomy above the deformity, fracture the posterior table and lift; retrosternal strut fixed to the ribs, removed at 6 to 12 months. Modified Ravitch takes only short parasternal and costochondral pieces.
+
+**Curveballs.**
+- If it is pectus carinatum and Ravitch is chosen: after cartilage resection, transverse anterior osteotomy with a cartilage wedge placed to push the sternum down.
+- If asked about complications: bar displacement needing reoperation in about 4% before stabilisers, now nearly gone; pneumothorax up to two-thirds (rarely treated); wound infection 1%; haemothorax 0.5%.
+
+**Pearls and pitfalls.**
+- Keep the introducer tip in view at all times as it crosses the mediastinum.
+- Look for Marfan features and aortic root dilatation.
+- Both operations are well tolerated with low complication rates.
+
+**Where the notes differ.**
+- Haller threshold: chapter calls over 3.1 severe; t13, "Pectus excavatum", calls 3.25 or more significant. Both stated.
+- Bar duration: chapter 2 to 4 years; t13 says the bar stays 2 years and Nuss is best before about 14. Both stated.
+- Carinatum: t13 says bracing first; the chapter goes straight to a modified Ravitch for its 17-year-old. Compatible (different case).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 91, "Chest Wall Deformities", by Mallory Hunt and J. William Gaynor, pp. 692 to 697 (Tobin's uploaded copy, read in full). Kelly 2010 (Nuss, 1,215 patients) and Davis 2004 (Ravitch) are cited by the chapter; not read.

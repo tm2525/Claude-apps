@@ -798,3 +798,132 @@ Text points: gradients can rise by up to 50% in pregnancy; measure mitral valve 
 | Therapeutic LMWH, lower risk: neuraxial block and delivery 24 hours after the last dose | I C |
 | Planned delivery at about 39 weeks on therapeutic LMWH should be considered | IIa C |
 | Antibiotic prophylaxis at delivery may be considered with a prosthetic valve, previous endocarditis or a transplant with a valve defect (III C in 2018) | IIb C |
+
+## Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)
+
+Added 18 December 2026. Tests whether you can confirm severe AS, choose between SAVR and TAVI and between valve types, and get out of the classic intraoperative problems of an AVR, above all a root too small for an adequate valve.
+
+**The case.** A 62-year-old diabetic man has three months of exertional breathlessness and chest tightness, no syncope. Echo: AVA 0.8 cm², mean gradient 45 mmHg, LVEF 60%. Angiography: no obstructive coronary disease. TAVI-protocol CT: tricuspid valve, anatomy suitable for TAVI, no aneurysm, no ascending calcium.
+
+**What the examiner wants, in order.**
+1. Differential: confirm the diagnosis and look for what travels with it: coronary disease, aortic aneurysm, mitral disease, a subvalvular gradient with septal hypertrophy (myectomy).
+2. History: angina, syncope, failure, and earlier fatigue; symptoms are the trigger. Comorbidities feed an STS score.
+3. Echo: severe if any one of mean 40 mmHg or more, Vmax 4 m/s or more, AVA 1.0 cm² or less (0.6 cm²/m²), dimensionless index 0.25 or less. Peak gradient is 4v²; AVA by continuity; velocity falls with low flow. Low gradient with LVEF 50% or more: an SVi of 35 or less confirms low flow. LVEF under 50%: dobutamine echo; gradient rises with a fixed AVA means true AS, while an AVA rise of 0.3 cm² or more (or to 1.0 cm²) with a flat gradient means pseudo-AS. A poor echo is repeated.
+4. Coronaries: angiography in nearly all (CT coronary angiography if risk is low). Every possible TAVI candidate gets TAVI-protocol CT: morphology (TTE is unreliable for it), annulus and LVOT size, coronary heights, sinuses.
+5. Decision: Class I (American). Choose SAVR or TAVI on anatomy, age and life expectancy, and preference; surgical risk alone no longer bars TAVI. The chapter's bands: prohibitive (STS over 15%) TAVI, not SAVR; high (8 to 15%) TAVI better at 3 years in CoreValve and non-inferior at 5; intermediate (4 to 8%) and low (under 4%) non-inferior at 2 years. TAVI brings more pacemakers; SAVR more bleeding, AF and readmission. At 62 the real topic is lifetime: any tissue valve means a redo or valve-in-valve in about 8 to 15 years.
+6. Valve: mechanical under 60 (up to 98% free of reoperation at 25 years) at about 1 to 2% a year each of embolism and bleeding; tissue over 70. For a later valve-in-valve, avoid mismatch and stentless or externally mounted leaflet valves now.
+7. Operation: TOE (watch for VF on induction); check the aorta by palpation or epiaortic scan; aortic and two-stage venous cannulae; antegrade induction, then retrograde with occasional RCA doses; vent (RSPV, LA, PA or a sucker across the valve). Aortotomy about 1 cm above the RCA, turned obliquely into the non-coronary sinus. Excise, remove all annular calcium, patch defects, irrigate, size, and work out predicted EOAi from the maker's chart. Pledgeted 2-0 mattress sutures; tie under the left ostium first; see both ostia before the last knot.
+
+**Curveballs.**
+- If three-vessel CAD with a proximal LAD lesion: CABG plus SAVR (SYNTAX over 22); gated aortic CT.
+- If CT shows a Sievers type 1 bicuspid valve: low risk, surgery (TAVI not approved); aneurysm over 4.5 cm favours surgery; under 65, quote about 57% chance of a second procedure, 18% a third, 2% a fourth.
+- If 82, frail, STS 12%, two-vessel disease: staged PCI then TAVI (SYNTAX under 33), or tissue SAVR plus CABG if the patient prefers.
+- If 78 on dialysis, EF 30%, calcified small root (EOAi 0.8): TAVI if anatomy allows (less mismatch); at intermediate risk, mechanical SAVR (tissue calcifies early on dialysis), accepting moderate mismatch over a long root operation.
+- If moderate AS at CABG in a 70-year-old: IIa; replace if fit, calcified, progressing fast or under 70.
+- If asymptomatic severe AS at 75: surveillance; a monitored exercise test unmasks symptoms. Operate for low-gradient AS with LVEF under 50% and contractile reserve, Vmax over 5 m/s or mean over 50, severe LVH, other cardiac surgery, rapid progression or heavy calcium.
+- If the heart will not arrest: check the clamp and drainage; suspect unrecognised AR, open the aorta and give ostial plegia; ice; cool to about 30°C.
+- If TOE shows a moderate paravalvular leak: re-clamp and look; pledgeted stitch for a gap, or re-replace; leave a trivial leak in an 85-year-old.
+- If the heart distends after clamp release: usually a leak (or a mechanical valve's washing jets in a fibrillating heart); lower flow, compress, vent, defibrillate, pace; then think hyperkalaemia or poor protection.
+- If only a 19 mm valve fits (BSA 2.2, EOAi 0.59): stentless upsizing, enlargement, root replacement, or the best-EOA valve with accepted mismatch. Good tissue and few comorbidities favour enlargement (see figure).
+- If moderate MR follows a Nicks incision carried too far into the anterior leaflet: re-arrest, reach the mitral through the left atrium or transseptally and repair it.
+
+!fig s5_small_root | When the valve that fits is too small: the chapter's options and who suits each. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 39.
+
+**Pearls and pitfalls.**
+- Predicted EOAi under 0.85 is moderate mismatch, under 0.65 severe: calculate it before tying, not after.
+- A pre-clamp RSPV vent prevents both failure to arrest and distension after clamp release.
+- Retained annular calcium causes leaks.
+- In a young patient the first valve is the first step of a lifetime plan.
+
+!fig s5_as_asymptomatic | Asymptomatic severe aortic stenosis: the chapter's triggers for surgery beside the ESC/EACTS 2025 list in the notes. Original drawing for these notes, after TSRA Clinical Scenarios ch. 39 and the notes' ESC/EACTS 2025 Recommendation Table 4.
+
+**Where the notes differ.**
+- SAVR or TAVI: the chapter uses STS bands. The notes (Cardiac 4, "Aortic stenosis part 2", ESC/EACTS 2025) use age and anatomy: TAVI at 70 or over with a tricuspid valve and suitable anatomy (I A); SAVR under 70 at low risk (I B); either for the rest (I B).
+- Asymptomatic AS: the chapter's very severe cut-off is mean over 50 mmHg; ESC/EACTS 2025 uses mean 60 or more or Vmax over 5.0 (IIa B), adds LVEF under 55%, BNP, calcium with progression and exercise BP fall, and allows early intervention in low-risk high-gradient AS (IIa A) (see figure).
+- Low-flow, low-gradient AS with low LVEF: the chapter needs contractile reserve; ESC/EACTS 2025 no longer requires flow reserve and confirms severity by CT calcium score or stress echo ("Aortic stenosis part 1").
+- Bicuspid TAVI: the chapter says not approved at low risk; ESC/EACTS 2025 says TAVI may be considered at increased surgical risk (IIb B) and SAVR remains first choice.
+- Valve type: tissue over 70 in the chapter, over 65 in ESC/EACTS 2025.
+- Moderate AS at CABG (IIa C) and mismatch bands: consistent with Recommendation Table 5 and "Aortic root surgery and root enlargement: course notes" (which adds lower cut-offs at BMI 30 or more).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 39, "Aortic stenosis", by Alexander A. Brescia and G. Michael Deeb (adapted from the 1st edition chapter by Gabriel Loor and Douglas R. Johnston), pp. 316 to 324 (Tobin's uploaded copy, read in full). The 15-year survival advantage of mechanical valves at 50 to 70 years is from Diaz et al., J Thorac Cardiovasc Surg 2019, cited by the chapter; not read. The 57%, 18% and 2% figures carry no reference in the text.
+
+## Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)
+
+Added 18 December 2026. Tests when to operate on asymptomatic AR, how AR changes cannulation and myocardial protection, when repair is reasonable, and how to rescue a distending heart.
+
+**The case.** A 64-year-old man under cardiology follow-up for five years now has severe AR with LVEF 45%, LVESD 50 mm, LVEDD 65 mm. He denies symptoms (one faint 40 years ago); hypertension and COPD; displaced apex, loud diastolic murmur, wide pulse pressure. Regurgitant volume 77 mL; root 40 mm, ascending aorta 38 mm; no vegetation, abscess or dissection. No CT because the creatinine is 1.8.
+
+**What the examiner wants, in order.**
+1. Differential: other valve disease and coronary disease. Aetiology from the history: endocarditis, rheumatic fever, dissection, trauma, bicuspid valve. Name the peripheral signs (collapsing pulse, Quincke, Duroziez).
+2. Tests: ECG and chest film; echo for severity, mechanism, cusp morphology, LV size and function, and root size (a bicuspid valve with a normal root is often repairable; note jet direction). Coronary angiography if over 40 or at risk, and to find anomalies that change plegia or root plans. Catheter with root angiography if echo and examination disagree. CT for aortopathy in the young, bicuspid or connective tissue patient, to find a safe clamp site in a calcified aorta, before a minimally invasive approach, and always before redo sternotomy. CMR if echo is poor; exercise test for equivocal symptoms.
+3. Severity: jet 65% or more of LVOT width, vena contracta over 0.6 cm, holodiastolic reversal in the abdominal aorta, RVol 60 mL or more, RF 50% or more, EROA 0.3 cm² or more, angiographic 3+ to 4+, plus LV dilatation for chronic disease.
+4. Decision (2014 AHA/ACC as quoted): Class I for symptoms, LVEF under 50%, or other cardiac surgery; IIa for normal LVEF with LVESD over 50 mm, or progressive AR at other surgery; IIb for LVEDD over 65 mm at low risk. With LVEF 45% he has a Class I indication despite no symptoms. The chapter notes a move to lower LVESD cut-offs and to strain.
+5. Valve: as for AS; repair only in selected patients at high-volume centres.
+6. Operation, what differs from AS: any AR risks distension once the heart fibrillates, so do not cool until the aorta is free for the clamp and retrograde access is secured. Antegrade alone rarely arrests. Vent (LV vent, PA vent, or a sucker across the valve); give ostial plegia after the aortotomy. An oblique aortotomy into the non-coronary sinus allows enlargement; transect above the STJ if the ascending aorta is replaced; use a transverse aortotomy that keeps the STJ if you plan repair.
+
+!fig s5_ar_bypass_plan | Aortic regurgitation: what must be ready before bypass starts, and the bail-outs when retrograde fails. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 40.
+
+**Curveballs.**
+- If the heart ejects and distends just after bypass starts: arrest now. Clamp, give retrograde induction, vent through a root vent or by opening the aorta, then ostial doses; thereafter retrograde every 15 to 20 minutes or alternating with ostial.
+- If the retrograde cannot be placed or its position is uncertain: bicaval cannulation; clamp, vent, open the aorta, give ostial plegia; then snare the cavae, open the right atrium and place the retrograde under vision. Do this before the clamp if the ventricle is poor.
+- If dark blood appears behind the heart (coronary sinus perforation): retrograde is now unreliable; ostial plegia throughout (small coronary catheters in a long case); patch the sinus.
+- If the right cusp prolapses in a tricuspid valve: replacement is the safe answer. Repair menu: commissural figure-of-eight suspension, commissuroplasty, free-edge plication or resection, annular resuspension, cusp tailoring or pericardial cusp replacement, reimplantation or remodelling for annuloaortic ectasia, pericardial patch for a perforation. Assess by commissure, cusps, annulus, sinuses, STJ. Calcified cusps repair poorly; about 10% need reoperation by 10 years.
+- If the heart fibrillates and dilates while the atrium is cannulated: go on bypass, empty, shock; if it will not empty because of AR, clamp, open the aorta, sucker across the valve, ostial plegia.
+- If the aortotomy will not close without tension over a large prosthesis: patch it.
+- If the ventricle dilates after clamp release with a wide pulse pressure and a severe leak from the non-coronary sinus: deal with it in theatre; tell transvalvular from paravalvular; a non-coronary leak may take an everting mattress stitch from outside the aorta into the cuff; elsewhere, explant.
+- If a colleague's mitral repair leaves new severe AR from the left cusp: an annuloplasty stitch has caught a cusp; re-arrest, inspect through the aorta, reopen the atrium, cut and replace the stitch.
+- If 77, on home oxygen and dialysis, calcified aorta, turned down for surgery: TAVI off-label with a self-expanding valve (large uncalcified annulus); it helps symptoms short term, with 30-day mortality of 10 to 13%.
+
+**Pearls and pitfalls.**
+- Operate for symptoms, LV dysfunction or dilatation; waiting costs ventricle.
+- Before bypass: retrograde in, room to clamp, aortotomy site chosen, vent and ostial catheters ready.
+- Address a root of 4.5 to 5 cm or more in a good candidate.
+- Acute AR decompensates fast: operate promptly.
+
+**Where the notes differ.**
+- LVESD over 50 mm with normal LVEF is IIa in the chapter; ESC/EACTS 2025 makes LVESD over 50 mm, LVESDi over 25 mm/m² or LVEF 50% or less Class I (B), and adds a IIb B group (LVESDi over 22, LVESVi over 45, LVEF 55% or less) (Cardiac 4, "Aortic regurgitation: 2025 ESC/EACTS", Recommendation Table 3). LVEDD over 65 mm appears there only as a text point.
+- Severity: the chapter uses RF 50% or more; ESC/EACTS 2025 uses RF over 50% on echo and over 40% on CMR.
+- Repair: ESC/EACTS 2025 upgraded repair at experienced centres to IIa B, in line with the chapter's caution.
+- TAVI for AR: off-label in the chapter; ESC/EACTS 2025 adds IIb B for patients ineligible for surgery, with a 24% pacemaker rate for dedicated devices; newer trials are in "Aortic valve trials 2025 to 2026".
+- Concomitant root or ascending replacement at 45 mm or more: consistent (IIa C).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 40, "Aortic valve regurgitation", by Bogdan A. Kindzelski and Douglas R. Johnston (adapted from the 1st edition chapter by Juan G. Penaranda and Harold M. Burkhart), pp. 325 to 331 (Tobin's uploaded copy, read in full). The 30-day mortality for TAVI in AR is from the STS/ACC TVT registry (Anwaruddin et al., Am J Cardiol 2019), cited by the chapter; not read.
+
+## Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)
+
+Added 18 December 2026. Tests when to treat the second valve, the order of a double valve operation, and the conduction, circumflex and sizing hazards that are worse when both valves are replaced.
+
+**The case.** A 75-year-old man who had rheumatic fever as a teenager is now NYHA III with exertional light-headedness. LVEF 50%. Aortic valve: AVA 0.7 cm², mean 45 mmHg. Mitral valve: area 1.5 cm², thick, immobile leaflets, moderate MR, TOE mean gradient 8 mmHg. Echo PASP in the 40s; right heart catheter PAP 55 mmHg at rest.
+
+**What the examiner wants, in order.**
+1. Differential: AS by age, mitral disease, both, endocarditis; exclude ischaemia and lung disease.
+2. Tests: ECG, with prolonged monitoring if paroxysmal AF is suspected (it would add PVI or a maze); an excellent echo, or TOE, including septal thickness and annular sizes; coronary angiography; right heart catheter for pulmonary hypertension; CT if the aorta is calcified, the valve bicuspid or vascular risk high.
+3. Decision: severe symptomatic AS is a clear indication; the moderate MS arguably is too (NYHA III, pulmonary hypertension). Rheumatic mitral disease is replaced, so double valve replacement. Tissue valves at 75 (about 85 to 90% free of structural deterioration at 10 to 15 years); under 60, mechanical (about 90% free of reintervention at 20 years). Severe MS with moderate AS: still replace the aortic valve. Moderate MS that is not contributing (normal PAP, little breathlessness) may be left, especially in a high-risk patient.
+4. Operation: PA catheter, TOE; check the aorta; aortic and bicaval cannulation, retrograde cannula, bypass. Dissect Sondergaard's groove. Antegrade induction, then intermittent retrograde; no return from the left ostia means the retrograde is misplaced: use handheld ostial plegia, or direct retrograde if going transseptal. Oblique aortotomy about 1 cm above the RCA. Excise the aortic cusps and debride now, because doing it later can cut the mitral sutures. To test the mitral, temporarily close the aorta or inflate a Foley balloon in the LVOT. Reach the mitral through Sondergaard's groove or transseptally (the assistant sees more; useful when the cavae are fixed). Size both annuli together. Chordal-sparing MVR (rheumatic chords are thick; the anterior leaflet is usually divided); care at the posteromedial commissure. Pledgeted 2-0 mattress sutures (ventricle to atrium if calcified), tie from the struts, saline-test for leak, close the atrium. Reopen the aorta, size, commissural stays, pledgeted sutures, seat, check both ostia, tie, close. Atrial and ventricular wires.
+5. Postoperative: transient heart block is common; permanent pacing about 5% after single valve surgery and about three times that after multiple valves.
+
+!fig s5_second_valve | In theatre for one valve: what the chapter does with the other. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 49; right-hand column from the notes' ESC/EACTS 2025 multiple valve section.
+
+**Curveballs.**
+- If junctional bradycardia in the 30s comes off bypass: deep mitral bites near A3 and the posteromedial commissure, aortic bites at the membranous septum (right–non-coronary commissure), or oversized valves squeezing the conduction tissue between them; most recover; wires in everyone.
+- If the heart is hard to defibrillate and TOE shows a lateral wall motion defect: circumflex injury or kinking; re-heparinise, back on bypass, vein graft to the circumflex, and lift the heart gently (AV groove).
+- If blood wells up behind the heart after a 33 mm mechanical mitral in a 60 kg man: the arrested annulus took too big a valve; suspect LV or AV groove rupture.
+- If a new LVOT gradient follows bioprosthetic DVR in a young woman: a mitral strut sits in the outflow; re-orient or re-replace (a mechanical valve removes the problem).
+- If arrest occurs on induction with severe AS and severe MR: SVR falls, venous return and coronary flow fall; CPR, crash sternotomy, bypass.
+- If severe MR with AVA about 0.9 cm² but mean 28 mmHg: suspect low-gradient AS or an LVOT measurement error; repeat echo or TOE, then stress testing; even moderate AS is replaced when the mitral is operated on.
+- If 85 with severe calcific AS and 2+ MR with normal leaflets: functional MR; do the quickest operation (AVR) and expect the MR to fall.
+- If 3+ AR with severe MR and LVEF 45%: treat both. With moderate MR and severe AR, rarely replace the mitral; with moderate AR and severe MR, treat only the mitral. Confirm "moderate" on TOE and look at the valve.
+
+**Pearls and pitfalls.**
+- Order: open the aorta, excise and debride the aortic valve, then the mitral, then the aortic prosthesis.
+- Do not oversize the mitral: it narrows the aortic annulus (mismatch) and can rupture the ventricle.
+- After the mitral is in, avoid lifting the heart; bright red blood behind it means back on bypass before looking.
+- Right mini-thoracotomy double valve surgery is feasible at experienced centres.
+
+**Where the notes differ.**
+- Second-valve rules agree with ESC/EACTS 2025 Recommendation Table 11 (Cardiac 4, "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease"): SAVR for severe AS (I C) and for moderate AS (IIa C, AVA 1.0 to 1.5 cm² or mean 25 to 40 mmHg) at other valve surgery; surgery for severe AR or severe MR at other valve surgery (I C).
+- Mixed mitral disease: the chapter calls an area of 1.5 cm² moderate MS; ESC/EACTS 2025 treats an area of 1.5 cm² or less as clinically significant and follows the isolated MS rules, and above 1.5 cm² with moderate MR weighs symptoms, gradient and cardiac damage.
+- Assessment: the notes (ESC/EACTS 2025 Table 9) warn that continuity and pressure half-time are unreliable when lesions coexist; the chapter only says to get a good echo.
+- Tissue valve age: this chapter says over 60, ch. 39 says over 70, ESC/EACTS 2025 says over 65 for the aortic position. Sequence: consistent with Cardiac 4, "Combined aortic and mitral valve disease (TSRA)".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 49, "Combined aortic and mitral valve disease", by Travis Abicht and Edwin McGee (adapted from the 1st edition chapter by Alejandro E. Murillo-Berlioz and Carmelo A. Milano), pp. 396 to 403 (Tobin's uploaded copy, read in full). The chapter lists Gillinov et al., J Thorac Cardiovasc Surg 2003 (mitral repair with AVR against double replacement) among its readings; cited by the chapter; not read.

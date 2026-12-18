@@ -126,3 +126,138 @@ Viva line: symptoms or aborted sudden death mean surgery whichever coronary is a
 Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
 
 - **AATS 2026 expert consensus on antithrombotic management of neonates and infants undergoing cardiac interventions** (published 5 May 2026; 34 statements: neonatal haemostasis, bypass and catheter procedures, shunts, conduits and baffles, coronary procedures, bridging). New. Affects the Fontan anticoagulation lines: the document to check them against. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: a secondary list page only. No statements were read.
+
+## Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)
+
+Added 18 December 2026. Tests recognition and stabilisation of obstructed TAPVC, repair by site of confluence, and when PAPVR is still operable.
+
+**The case.** A 4-day-old boy, cyanosed and in respiratory distress; echo shows TAPVC with a supracardiac confluence and obstruction.
+
+**What the examiner wants, in order.**
+1. Differential: other cyanotic lesions (TGA, tetralogy, truncus, DORV, pulmonary atresia, single ventricles, HLHS, heterotaxy, left SVC to LA). With mixed TAPVC, CT clarifies the veins.
+2. Presentation: unobstructed cases present later with heart failure and poor growth; obstructed ones in extremis with oedema and profound cyanosis.
+3. Echo makes the diagnosis: no veins to the LA; ascending vertical vein with big innominate and SVC (supracardiac), descending vein to portal or hepatic veins with big IVC (infracardiac), or veins to coronary sinus or RA (cardiac); RV overload; right-to-left flow across the atrial septum; Doppler turbulence in the pathway. Check arch and left heart size (HLHS can coexist). Angiography only for haemodynamics or catheter palliation; CT shows anatomy, MRI shows flow.
+4. Decision: every TAPVC is repaired once stable. Obstructed: oxygen, ventilation, inotropes, prostaglandin as needed, ECMO if needed; septostomy for a restrictive septum or stenting of an obstructed vertical vein to buy time. Unobstructed: diuretics.
+5. Repair (bypass, often DHCA; single or bicaval venous cannula; ligate the duct): supra- and infracardiac: confluence to back of LA, ligate and divide the vertical vein. Cardiac: unroof the coronary sinus into the ASD and patch over both so pulmonary and coronary venous blood reaches the LA. Veins to the SVC: intra-atrial baffle across the septum. Small veins or confluence stenosis: sutureless repair (open LA and veins past the narrowing, sew the LA to the pericardium round them, a controlled bleed into the atrium). Close the ASD.
+
+**Curveballs.**
+- If the baby cannot be weaned from the ventilator with a right effusion and congestion after repair: suspect obstruction of the right veins; TTE, then CT, MRI or catheter; revise, often sutureless.
+- If a 4-month-old has a murmur with the right upper vein to the SVC and an ASD: PAPVR, usually with sinus venosus ASD. Other forms: to the SVC without ASD, and scimitar (right veins to IVC, systemic arterial supply from the abdominal aorta, often sequestration). Look for heart failure, arrhythmia, paradoxical embolism.
+- If PAPVR with signs of pulmonary hypertension: catheter for PVR. Normal or falling with 100% oxygen or nitric oxide: repair. Fixed: ASD closure with lung transplant or heart-lung transplant.
+- If PAPVR with sinus venosus ASD: sternotomy, bicaval with tapes, superior atriotomy; pericardial patch baffling the veins to the LA; often a second patch over the cavoatrial junction.
+- If the veins enter too high on the SVC: Warden: divide the SVC, join the upper end to the RA appendage, baffle the venous orifice to the LA through the ASD.
+
+**Pearls and pitfalls.**
+- Obstructed TAPVC is a surgical emergency; medicine does little beyond ventilation and inotropes.
+- Avoid prostaglandin and pulmonary vasodilators in unobstructed TAPVC.
+- Anastomotic stricture is the main fear: consider sutureless repair for small veins.
+
+**Where the notes differ.**
+- Commonest PAPVR: the chapter names the left upper vein to the innominate vein; g12, "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared", gives right upper and middle veins to the SVC or cavoatrial junction, with sinus venosus ASD in 90%. Both stated.
+- Level of SVC division in the Warden: this chapter says at the cavoatrial junction; ch. 71 and g9 say above the anomalous veins. Different descriptions; not resolved here.
+- Prostaglandin: the chapter allows it "as needed" in obstructed TAPVC but says avoid in unobstructed; g12, "Anomalous pulmonary venous connection (TAPVR and PAPVR)", stresses that medical measures achieve little and surgery is required. Compatible.
+- Sutureless evidence: g12, "TAPVC: primary sutureless repair, pooled evidence", has the meta-analysis; the chapter gives none.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 77, "Anomalous pulmonary venous connection", by Trung Tran and Michiaki Imamura, pp. 602 to 606 (Tobin's uploaded copy, read in full).
+
+## Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)
+
+Added 18 December 2026. Tests resuscitation, the stages, shunt choice, hybrid and Fontan failure.
+
+**The case.** A 3 kg term boy with no antenatal scan collapses with shock and cyanosis at 48 hours; started on prostaglandin and transferred. Echo: mitral and aortic atresia, tiny ascending aorta, large ASD, open duct. Now stable.
+
+**What the examiner wants, in order.**
+1. Differential: other duct-dependent and cyanotic lesions (TGA, Ebstein, tetralogy, truncus, atresias, TAPVC).
+2. Facts: 3 to 4% of congenital heart disease (2.5 per 10,000 US births) but over a quarter of neonatal cardiac deaths. Needs a duct for systemic flow and an ASD for mixing. 10% have a restrictive or absent atrial communication and collapse at birth. Signs: cyanosis, no murmur, single loud S2, hepatomegaly, cold peripheries.
+3. Tests: TTE (small LV, atretic or stenotic valves, tiny aorta, bidirectional ductal flow); CXR congestion (white-out with a restrictive septum); ECG RVH; catheter only for septostomy.
+4. Stabilise: PGE1 0.01 to 0.05 microgram/kg/min; emergency balloon septostomy (surgical septectomy if it fails) for a restrictive septum; ventilation, inotropes, correct acidosis; balance Qp:Qs with inspired oxygen and CO2 (PVR) and alpha agents (SVR).
+5. Decision: staged palliation (most centres) or primary transplant (donor scarcity, over 20% die waiting, lifelong immunosuppression); comfort care is still chosen with major syndromes or extreme prematurity.
+6. Norwood: cannulate MPA near the duct and RA appendage, snare branch PAs, cool to 18°C; mobilise arch, head vessels and PAs, loose tie round the duct. Transect MPA below the bifurcation, patch the confluence. Arrest; ligate and oversew the duct; septectomy. Open the aorta from beyond the ductal insertion (excised) along the lesser curve down to the level of the MPA; join MPA to ascending aorta without distorting coronaries; homograft patch to the arch, distal to proximal (bleeding at the junction). Recannulate the neoaorta, rewarm, 3.5 mm modified BT shunt; close chest now or later.
+7. Glenn at 3 to 6 months (once PVR has fallen): neoaortic and RA plus SVC cannulas; ligate shunt and azygos; divide SVC at the RA, oversew the atrial end, SVC to RPA. Fontan at 2 to 4 years: extracardiac 18 to 22 mm PTFE from divided IVC to RPA offset from the Glenn, 4 mm fenestration to the RA.
+
+**Curveballs.**
+- If asked the subtypes: AA/MA about 40%, AA/MS 30%, AS/MS 25% (some reach biventricular repair), AS/MA 5% (highest risk).
+- If asked about stage I recovery: labile; target saturation low to mid 80s; aspirin; about 21 days in hospital (feeding). Interstage, oxygen to push saturation higher drops PVR and steals systemic flow.
+- If asked BT against RV-PA (Sano): SVR trial: early survival favoured RV-PA, no mortality difference over years, more reinterventions (PA stenosis) with RV-PA.
+- If asked about avoiding DHCA: antegrade cerebral perfusion at 40 mL/kg/min with 26 to 28°C; observational support only.
+- If Hemi-Fontan and lateral tunnel: same mortality, more atrial arrhythmia and nodal problems; Hemi-Fontan allows RPA augmentation.
+- If a 2 kg, 32-week baby after CPR has lactate 7, moderate TR and RV EF 40%: high risk (prematurity, under 2.5 kg, RV dysfunction, TR, shock, syndromes). Hybrid: ductal stent, bilateral PA bands, septostomy if needed; then comprehensive stage II (Glenn plus arch). More PA stenosis; no adequately powered randomised comparison.
+
+**Pearls and pitfalls.**
+- Standard-risk stage I survival about 90%; over 80% reach stage II; 95% survive stage II and over 98% the Fontan; 10-year survival over 65 to 70%.
+- Monitor saturation and weight interstage.
+- Late Fontan problems: effusions, atrial arrhythmia, AV valve failure, ventricular failure, sudden death, PLE and plastic bronchitis (lymphatic; some centres embolise abnormal lymphatics). Failing Fontan: revise or transplant.
+
+**Where the notes differ.**
+- Stage I survival: the chapter's "about 90%" (it prints "mortality", evidently meaning survival) is for standard-risk patients; g10, "Norwood stage I: arch reconstruction step by step and patch choice", quotes STS operative mortality 15 to 20% and only 60% transplant-free survival at 6 years in the SVR trial. Both stated.
+- Antegrade cerebral perfusion flow: chapter 40 mL/kg/min; g10 Norwood section 50 mL/kg/min. Both stated.
+- Prevalence: chapter gives 3 to 4% in its text and 5% in its pearls (internal inconsistency, as printed).
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 79, "Hypoplastic Left Heart Syndrome", by Garrett Coyan and Victor Morell, pp. 613 to 621 (Tobin's uploaded copy, read in full).
+
+!fig s8_hlhs_pathway | HLHS from presentation to Fontan: stabilise, risk, Norwood or hybrid, Glenn and Fontan, with timings and survival. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 79.
+
+## Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)
+
+Added 18 December 2026. Tests suspecting ALCAPA in any infant with a failing LV, proving or excluding it, direct reimplantation, and what to do with the mitral valve and a failing ventricle.
+
+**The case.** A 2-month-old with sweating, tachypnoea and failure to thrive. Apical pansystolic murmur; ECG left axis with Q waves and ST elevation in I, aVL and V4 to V6; cardiomegaly; echo dilated, poorly contracting LV, severe MR with calcified papillary muscles, coronaries not seen.
+
+**What the examiner wants, in order.**
+1. Differential for infant heart failure: dilated cardiomyopathy, myocarditis, Kawasaki, Ebstein, big VSD, primum ASD, AVSD, coarctation, duct, AS and LVOT obstruction, aortic or mitral regurgitation, ALCAPA.
+2. Mechanism: while the duct is open and PA pressure high the anomalous artery is perfused; as PVR falls, flow reverses into the PA (steal) and the LV becomes ischaemic, so most present at 4 to 6 weeks. Feeding brings on angina. Signs: precordial heave, MR murmur, gallop, crepitations, hepatomegaly.
+3. Tests: CXR big heart and oedema; ECG anterolateral Q waves and ST elevation; echo dilated poor LV, big RCA, reversed flow into the PA on colour Doppler, MR, bright endocardial fibroelastosis. Echo can find ALCAPA but cannot exclude it: with this picture, catheter (single big RCA, contrast blush into the PA, PA step-up) or MR angiography; CT is limited by tachycardia. Take care catheterising a failing infant.
+4. Decision: proven ALCAPA means surgery within days, to let the LV recover. Goal: a two-coronary system by direct aortic reimplantation.
+5. Steps: TOE; sternotomy; harvest pericardium; handle the heart as little as possible before bypass (VF). Aortic cannula high near the innominate; bicaval (keeps warm blood out); cardioplegia cannula in the root; LV vent via the right superior pulmonary vein. Mobilise branch PAs, divide the ligamentum, snare both PAs on bypass so cardioplegia is not lost into the PA. Clamp, cardioplegia, transect the MPA, cut a large button and free the left main. Open the left posterolateral ascending aorta (30 to 40% smaller than the button, clear of the valve); use the extra PA wall or an aortic flap to avoid tension; 7-0 polypropylene. De-air, unclamp; fresh pericardial patch to the PA sinus (6-0); rejoin the PA (6-0); LA line through the vent site; wean slowly and expect the LV to look no better yet.
+
+**Curveballs.**
+- If MR is severe and the LV poor: leave the valve; MR from annular dilatation or ischaemic papillary muscles improves as the LV recovers (usually to near normal within 1 to 2 years); extra clamp time would harm the ventricle.
+- If hypotensive with high atrial pressure off bypass: support aggressively since recovery is expected; ECMO for persistent hypotension or arrhythmia; most recover in 48 to 72 h. Ongoing ischaemic signs on support: catheter to check the reimplanted artery.
+- If the artery arises from the non-facing PA sinus: still reimplant, making a tube of PA wall to lengthen it; or Takeuchi (AP window plus intrapulmonary tunnel; risks supravalvar PS and baffle leak).
+- If a 30-year-old woman has ALCAPA on CT: adult type, right dominance or restrictive ostium, big collaterals; may have angina, syncope or MR with preserved LV. Operate electively for sudden death risk.
+
+**Pearls and pitfalls.**
+- Classic symptoms with an inconclusive echo still need catheter exclusion.
+- Do not repair the mitral valve at the first operation in most cases.
+- Go to ECMO early if the baby cannot come off bypass.
+
+**Where the notes differ.**
+- Confirmatory imaging: chapter says only catheter can exclude ALCAPA (MR angiography comparable; CT limited); g12, "Coronary artery anomalies", says CT or MRI to confirm. Both stated.
+- Presentation 4 to 6 weeks consistent with g12 (the Atlas drafts' 2 to 4 months is already flagged there).
+- Takeuchi and reimplantation consistent with g12, "Coronary artery anomalies".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 83, "Anomalous Origin of the Left Coronary Artery from the Pulmonary Artery", by Syed Faaz Ashraf and Mario Castro-Medina, pp. 646 to 650 (Tobin's uploaded copy, read in full).
+
+
+## Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)
+
+Added 18 December 2026. Tests who needs AAOCA repair, unroofing and its variants, and fistula closure.
+
+**The case.** A 10-year-old boy with chest discomfort and dizziness just after exercise, gone after a minute's rest. ECG and CXR normal. TTE: RCA from the right sinus, left coronary also from the right sinus running between aorta and PA, with diastolic flow inside the aortic wall (intramural). Exercise ECG negative.
+
+**What the examiner wants, in order.**
+1. Differential: HOCM, AS, LVOT obstruction, AAOCA.
+2. Facts: AAOCA is about a third of coronary anomalies and the second commonest cause of sudden death in young athletes; anomalous right 3 to 6 times commoner, anomalous left more lethal. Most are asymptomatic; symptoms are exertional chest pain, dizziness, palpitations or syncope; sudden death may be the first event. Examination normal.
+3. Tests: TTE with colour mapping of the proximal coronaries finds most (acute angulation of origin and intramural diastolic flow); CT or MRI if TTE is inconclusive; catheter is the gold standard but used mainly in adults (atheroma). Stress tests are often falsely negative.
+4. Decision: operate on symptoms or ischaemia whatever the artery. High-risk anatomy (long intramural segment, abnormal ostium, compression) is operated on by some even without symptoms. Asymptomatic anomalous right with no ischaemia: no agreement. This boy (anomalous left, intramural, symptomatic): operate.
+5. Choice of operation: interarterial plus intramural: unroofing. Interarterial without intramural, separate ostium: reimplant the button into the correct sinus (as for ALCAPA), or PA translocation (divide the MPA at the confluence, patch, reconnect it to a longitudinal LPA incision toward the left hilum, widening the gap).
+6. Unroofing: TOE; high aortic cannula, two-stage venous cannula, moderate hypothermia, LV vent; clamp, root cardioplegia; transverse aortotomy; find the slit-like ostium, pass a coronary probe along the intramural tunnel to the correct sinus; open the common wall along the whole intramural course to the exit; tack intima to intima with 8-0 polypropylene (prevents dissection and thrombosis); close the aorta; watch the ECG for ischaemia.
+
+**Curveballs.**
+- If the slit ostium is near a commissure: take the commissure down, unroof, then resuspend with a pledgeted stitch (risk of AR); or make a neo-ostium where the artery leaves the aorta in the correct sinus and leave the commissure alone.
+- If a 23-year-old has exertional breathlessness, a continuous murmur lower on the left sternal edge, a dilated tortuous RCA draining into the RV: coronary fistula (commonest from RCA or LAD, commonest into the RV; right-sided drainage gives a left-to-right shunt, left-sided drainage AR-like physiology). Close if symptomatic or large; small to moderate asymptomatic ones lack consensus.
+- If closing on bypass: bicaval, clamp, cardioplegia (beating heart also possible); open the RA, find the opening through the tricuspid (root cardioplegia shows it), purse-string it from inside, give more cardioplegia to look for missed openings; TOE for residual shunt.
+- If the fistula is at the distal LAD with no viable muscle beyond: off bypass, snug a 3-0 tie just proximal to the fistula, watch the ECG, then tie; check with TOE. Mid-vessel lateral fistulas: pledgeted 3-0 sutures under the artery (risk of hitting a perforator or leaving a residual).
+- If cardioplegia will not arrest the heart: it is running off through the fistula; compress the fistula while giving it, or use retrograde.
+
+**Pearls and pitfalls.**
+- Symptoms or ischaemia mean surgery for any AAOCA.
+- Test-occlude before tying any fistula off bypass.
+- Examination and ECG are usually normal; the first event may be sudden death.
+
+**Where the notes differ.**
+- Stress testing: chapter calls it unreliable (false negatives); AATS 2017 in g12, "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations", recommends exercise testing with nuclear perfusion or stress echo (I, B) in those without ischaemic pain or aborted sudden death.
+- Asymptomatic anomalous left with interarterial course: chapter reports "some teams" operate for high-risk anatomy; AATS 2017 in the notes says offer surgery (I, B), and no competitive sport while unrepaired. The 2025 ACC/AHA adult approach is compared in the same g12 section.
+- PA translocation: chapter offers it as a stand-alone procedure for interarterial course without an intramural segment; AATS 2017 lists moving the PA confluence as an adjunct only (IIb, C). Both stated.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 84, "Coronary artery anomalies", by Syed Faaz Ashraf and Mario Castro-Medina, pp. 651 to 656 (Tobin's uploaded copy, read in full). Mery 2018 and Poynter 2014 (AAOCA outcomes) are cited by the chapter; not read.

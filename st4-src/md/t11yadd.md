@@ -668,3 +668,91 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 
 - **STS 2026 expert consensus on the multimodal treatment of pleural mesothelioma** (Velotta; Ann Thorac Surg, 15 May 2026). New. Affects the mesothelioma sections (MARS 2, BTS 2018). STS 2026 still supports surgery within multimodal treatment for selected patients (epithelioid, localised disease, good performance status, high-volume centre), favours pleurectomy/decortication or extended P/D over EPP, and questions MARS 2 on trial design and surgical expertise. Neoadjuvant and adjuvant chemotherapy are both considered reasonable. US consensus (STS 2026, ASCO 2025) and UK guidance (BTS 2018, MARS 2) now diverge explicitly. No grades available. Source: [STS news release](https://www.sts.org/node/8721). How read: STS release only; the paper was not opened.
 - **ERS consensus statement on chylothorax** (Eur Respir J 2024;64(5):2400470). New, existence only. The page would not open, so it could not be compared with the "1 litre for 5 days" rule. Source: [ERS journal page](https://publications.ersnet.org/content/erj/64/5/2400470). How read: not read (fetch failed); surfaced by search.
+
+## Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)
+
+Added 18 December 2026. Tests an effusion from bedside to theatre: what the tap tells you, when a drain is enough, when to operate, and what to do when the lung will not come up.
+
+**The case.** A 70-year-old man on a medical ward, recovering from urosepsis on antibiotics, has a growing right effusion with low-grade fever and a rising oxygen requirement. Chest film: moderate right effusion.
+
+**What the examiner wants, in order.**
+1. Differential: is the breathlessness from the fluid (or heart, PE)? Causes: cardiac, parapneumonic or empyema, malignant, hepatic hydrothorax; look for sepsis, raised JVP, ascites, a known cancer, asbestos.
+2. Imaging. About 200 mL blunts the costophrenic angle; ultrasound (loculation, depth) and contrast CT (thickening, nodularity, loculi, entrapment, nodes, lung versus pleural mass) have replaced the decubitus film.
+3. Tap first (diagnostic, sometimes therapeutic), ideally under ultrasound. Stop at about 1.5 L or with cough or chest tightness (re-expansion oedema). In a ventilated patient put in a tube instead (pneumothorax risk, positioning).
+4. Fluid: blood (trauma, malignancy), pus, milk (chyle). Send culture, Gram stain, cytology, cell count, protein, LDH, glucose, pH; amylase if oesophagus or pancreas is suspected. Light's criteria (sensitive, less specific) separate exudate from transudate.
+5. Decide by category.
+   - Transudate (heart or renal failure, usually bilateral; nephrotic syndrome; hepatic hydrothorax): treat the cause; repeat taps for symptoms.
+   - Parapneumonic exudate: the stages run exudative (sterile, free-flowing), fibropurulent (organisms, loculi), organised (rind). Uncomplicated effusions need antibiotics only unless they make the patient breathless. Pus or positive Gram stain or culture means drain (tube or image-guided small-bore catheter); if drainage is incomplete or the lung does not re-expand, intrapleural fibrinolysis; if that fails, or the lung is trapped, or the effusion has been there more than two to three weeks, VATS or open decortication.
+   - Post-cardiotomy exudates almost always settle with medical treatment or a tap; operate only for entrapment.
+   - Malignant: tap (diagnosis and relief), then pleurodesis if the lung apposes, an indwelling catheter if it does not or if surgery would cost more than it gives.
+6. Decortication. Aims: wide drainage (break loculi, well-placed drains) and full re-expansion (peel the whole visceral surface including the diaphragmatic face). Double-lumen tube; lateral decubitus; fifth-space posterolateral thoracotomy, or VATS with the first port higher than usual (the diaphragm rides up); enter carefully (lung may be stuck). Culture the fluid; peel the rind without tearing lung; irrigate; inflate and re-peel any segment that stays down; several drains.
+7. After surgery: surface ooze usually stops once the lung apposes, but correct clotting first; extubate early to limit air leak; drains out when the leak stops and output is small.
+
+!fig s2_effusion_path | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 9; the UK footnote is from this tab's BTS 2023 sections.
+
+**Curveballs.**
+- If the tap is pus and post-tap imaging shows incomplete drainage after three weeks of effusion, then tailor IV antibiotics to culture; if the patient is stable get CT: few loculi and no rind, one or two tubes; many loculi, tubes plus fibrinolysis or image-guided drains for one or two pockets, or go straight to theatre to break loculi, ready for a thicker rind than expected. Sepsis or persistent fever means operate earlier. Start with VATS; open may succeed more often.
+- If a culture-negative effusion persists after a pneumonia, recurs within days of a tap and the lung does not re-expand without loculi on CT, then think fibrothorax: bronchoscope first to exclude a mucus plug, then decorticate, with a low threshold to convert from VATS.
+- If a septic patient with recent stents on clopidogrel, EF 30% and renal failure has a gas-containing empyema with a thick peel, then an Eloesser flap: confirm the lung is fixed (over three weeks, thick rind, no collapse on drainage), resect two or three dependent rib segments, sew skin to rind or rib, pack daily, VAC once stable; muscle or omentum later to fill the clean space.
+- If a malignant breast cancer effusion is tapped and the lung comes fully up, then pleurodesis (talc via a tube or VATS, doxycycline or bleomycin), drained 48 to 72 hours, with good analgesia; indwelling catheter if it fails.
+- If a debilitated patient with oesophageal cancer has a "hydropneumothorax" after repeated taps, then it is a trapped lung, not an air leak; pleurodesis will fail; place a tunnelled indwelling catheter.
+- If a Child B cirrhotic re-accumulates a right transudate in two days, then hepatic hydrothorax: serial taps, treat portal hypertension (diuretics, consider TIPS); avoid chest tubes (persistent high output, pleurocutaneous fistula).
+
+**Pearls and pitfalls.**
+- Pleurodesis needs apposition; without it, choose an indwelling catheter or decortication.
+- Most parapneumonic effusions need no tube; drain for breathlessness, pus or a positive culture.
+- An established, organised collection is a surgical problem from the start; do not waste days on more tubes.
+- Full re-expansion is the measure of a successful decortication.
+- Never put a chest tube into a hepatic hydrothorax.
+- Pleurodesis rather than repeated taps if the lung apposes and life expectancy is more than one to two months.
+
+**Where the notes differ.**
+- Fibrinolysis: the chapter speaks of tPA alone; this tab's "BTS pleural disease guideline 2023: pleural infection and empyema" says single-agent tPA or DNase should not be used and recommends tPA plus DNase (MIST-2).
+- Thresholds for drainage: the chapter drains for pus or positive microbiology; the BTS 2023 section adds the pH and LDH tree (pH ≤7.20 drain; 7.21 to 7.39 decide on LDH ≥900).
+- Drain: the chapter uses "tube thoracostomy"; BTS 2023 starts with a 12 to 14F small-bore drain.
+- Talc: the chapter says talc cannot go down a small pleural catheter; the BTS 2023 malignant effusion section (D10) offers talc via an indwelling catheter when the lung is expandable.
+- Malignant effusion first line: the chapter prefers pleurodesis where the lung apposes; BTS 2023 (D4) offers a choice of IPC or pleurodesis, and defines non-expandable lung as more than 25% not apposed.
+- Hepatic hydrothorax is not covered in the notes beyond cirrhosis as a cause of transudate (BTS 2023 effusion section); the chapter's advice is new here.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 9, "Pleural effusions and empyema", by Nakul Vakil and Daniel Raymond, pp. 85 to 91 (Tobin's uploaded copy, read in full). Suggested reading: BTS pleural disease guideline 2010 quick reference guide (cited by the chapter; not read).
+
+## Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)
+
+Added 18 December 2026. Tests the resectability work-up, pleurectomy decortication and extrapleural pneumonectomy as the Sugarbaker school taught them, and the early catastrophes after EPP. Read it with MARS 2: the UK answer to "should he have surgery" has changed.
+
+**The case.** A 65-year-old man with a cytology-negative right effusion has diffuse pleural thickening and nodularity on CT. Pleuroscopic biopsy: epithelioid mesothelioma. PET uptake confined to the right pleura; MRI shows no invasion; mediastinoscopy negative.
+
+**What the examiner wants, in order.**
+1. Differential of pleural thickening: benign (hyperplasia, plaque, solitary fibrous tumour, lipoma, cyst, schwannoma), malignant primary (mesothelioma, malignant SFT, thymoma, sarcoma, desmoid) and secondary (lung, other carcinomas, melanoma, germ cell).
+2. History and examination: asbestos, family history, chest irradiation, performance status, nutrition; a contracted hemithorax suggests chest wall invasion; old biopsy sites, nodes, ascites.
+3. Tissue. Cytology diagnoses only 30 to 50%; thoracoscopic parietal biopsy is accurate and usually a day case. Biphasic needs at least 10% of each element; sarcomatoid and biphasic do worse. Calretinin and WT1 support epithelioid mesothelioma, CEA and TTF1 lung adenocarcinoma; sarcomatoid stains strongly for keratin.
+4. Staging: CT, PET-CT (nodes, subtle chest wall disease, distant spread; baseline SUVmax is prognostic), gadolinium MRI for invasion, and invasive N2 staging (EBUS, EUS or mediastinoscopy) in every surgical candidate; imaging under 4 weeks old at operation.
+5. Fitness (the chapter's limits): Karnofsky 70 or more, creatinine clearance over 60 mL/min, normal liver function; walk-test oximetry; ppo FEV1 or DLCO under 40% excludes; quantitative V/Q with ppo FEV1 at least about 1.0 L for EPD or left EPP and 1.2 to 1.4 L for right EPP; echo; stress testing by the usual rules.
+6. Decision (the chapter's 2020 US plan): N2, chest wall or contralateral disease, induction platinum with pemetrexed or gemcitabine; inoperable or advanced, definitive chemotherapy; otherwise cytoreduction to macroscopic clearance, EPD or EPP chosen by reserve, age and bulk. Adjuvant chemotherapy after EPD, and after EPP if biphasic or node positive. Radiotherapy after EPP (not EPD) for local control.
+7. Shared steps: double-lumen tube, PA catheter, NG tube (finds the oesophagus); extended posterolateral thoracotomy resecting the sixth rib; extrapleural plane round the wound, over the apex off the subclavian vessels, along the SVC to the azygos recess (right), down along azygos or aorta to the retrocrural space.
+   - EPD: strip tumour off the pericardium to the hilum, incise the shell in line with the wound, peel each half off the lung to the hilar reflection; resect and patch diaphragm or pericardium as needed; node dissection.
+   - EPP: feel the pericardium for invasion; avulse the diaphragm from the chest wall and peel it off the peritoneum; open the pericardium anteromedially; divide the PA (inside the pericardium on the right, outside on the left) and the veins inside the pericardium; divide the bronchus under bronchoscopic view leaving under 1 cm; nodes; omental tongue over the stump; dynamic diaphragm patch of two layers of 2 mm PTFE; fenestrated PTFE pericardial patch on both sides; 14F catheter and aspirate air to centre the mediastinum (right: 1000 mL men, 750 mL women; left: 750 and 500 mL).
+8. After surgery: extubate in theatre after EPP (protect the stump); keep EPD patients ventilated for 24 hours to tamponade raw-surface bleeding; PA catheter-guided fluids; open jejunostomy if long-term feeding is likely after a diaphragm patch.
+
+**Curveballs.**
+- If CVP and PA pressure rise and BP falls on turning supine after right EPP, then the pericardial patch is too tight: reopen and replace it looser.
+- If the patient arrests on day 2 after right EPP, then reopen the chest, take the pericardial patch off and do internal massage, looking for herniation, a constricting patch, an IVC kinked by the diaphragm patch or an effusion; closed compressions do not work after pneumonectomy; washout and close in theatre afterwards.
+- If the space fills by day 3 with contralateral shift, then a small second-space catheter to drain slowly; send culture, triglyceride and cell count (triglyceride 900 with lymphocytes: chylothorax).
+- If five weeks after left EPP there is fever and a falling fluid level, then fistula and empyema: drain above the thoracotomy if toxic, bronchoscopy, open drainage (Clagett window or Eloesser), and remove all PTFE.
+- If post-induction PET shows contralateral uptake, then thoracoscopic biopsy (contralateral disease is unresectable); if peritoneal spread is possible, staging laparoscopy (insufflation can cause tension pneumothorax).
+
+**Pearls and pitfalls.**
+- Never biopsy visceral pleura or lung-surface nodules: chronic fistulae follow and block definitive treatment.
+- Excise old biopsy and port scars (tract seeding).
+- Left EPP: start on the arch and stay in front of the aorta, or the intercostals tear.
+- Leave a 1 to 2 cm cuff of left crus to anchor the patch and stop the stomach herniating.
+
+**Where the notes differ.**
+- Whether to operate: the chapter offers EPD or EPP to fit, node-negative patients as the best chance of cure. This tab's "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed" gives BTS 2018 as no EPP (grade B) and no EPD outside a trial (grade D); "MARS 2: the full paper" shows EPD plus chemotherapy gave worse 2-year survival and more serious harm than chemotherapy alone; "Mesothelioma surgical trials: MARS 1 and MesoVATS read" gives EPP no benefit. ESMO 2021 still allows macroscopic complete resection in selected patients in expert centres.
+- First-line systemic therapy: the chapter uses platinum with pemetrexed or gemcitabine; the notes' "Mesothelioma first-line systemic trials" section adds nivolumab plus ipilimumab (CheckMate 743, NICE TA818).
+- Staging: the chapter predates TNM 9; use "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging" for current T categories.
+- IHC: consistent with "Pleura: additions from the FRCS Atlas HTML builds". The litre-based ppo FEV1 limits and EPP steps are new here but now of historical value in the UK.
+
+!fig s2_epp_volumes | Original chart for these notes of the air volumes the chapter aspirates to centre the mediastinum after EPP, from TSRA Clinical Scenarios ch. 12.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 12, "Malignant pleural mesothelioma", by Shawn S. Groth, Marcelo C. DaSilva and David J. Sugarbaker, pp. 104 to 111 (Tobin's uploaded copy, read in full). One sentence on immunohistochemistry in the chapter is garbled (it links AE1/AE3 keratin to the WT1 gene) and was not used. Suggested readings (Sugarbaker Adult Chest Surgery 2015; Wolf 2009; DaSilva 2010; Kaufman and Flores 2010; Rusch 2017; Maat 2019 MMCTS): cited by the chapter; not read.

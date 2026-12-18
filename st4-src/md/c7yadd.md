@@ -79,3 +79,48 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - "Amiodarone may be considered to prevent POAF in open-heart surgery" (IIb, A, EACTS 2024): add STS 2026, prophylactic amiodarone Class I (the news report quotes a cumulative dose of about 3 to 6 g). STS sides with ESC 2024, not EACTS 2024. Level not seen.
     - "Continue BBs throughout the perioperative period" (I, A): STS 2026 gives beta-blockers Class IIa, as reported. Flag the difference; the EACTS row is not overwritten.
     - "POAF in sinus rhythm at discharge: OAC for at least 4 weeks may be considered": STS 2026 gives anticoagulation individualised by stroke risk Class IIb, and does not support blanket anticoagulation. Routine electrophysiology referral is described as generally unnecessary (no class reported).
+
+## Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)
+
+Added 18 December 2026. Tests whether you can match the lesion set to the type of AF, describe the Cox-Maze IV, and explain why a maze fails or harms (gaps, char, the mitral isthmus, the appendage base, the circumflex, the phrenic nerve and the nodes).
+
+**The case.** A 61-year-old woman with long-standing AF despite failed catheter ablations is referred for a definitive treatment. Echo also shows severe MR.
+
+**What the examiner wants, in order.**
+1. Classify: paroxysmal (episodes under a week) against non-paroxysmal: persistent (over a week), long-standing persistent (continuous over a year), permanent (the chapter's definition: cannot be cardioverted). Differential: flutter, atrial or ventricular ectopy.
+2. Work-up: systems history; bloods, ECG; TTE or TOE (a very large atrium lowers the chance of sinus rhythm); angiography (left dominance brings the circumflex nearer the sinus lesions); after failed catheter ablation, CT or MR of the pulmonary veins for stenosis.
+3. Principle: paroxysmal AF, isolate the triggers (the pulmonary veins); non-paroxysmal AF, interrupt the drivers (macro-reentry). Here, with mitral surgery and long-standing AF: biatrial Cox-Maze IV with appendage exclusion. Left-only sets leave right atrial drivers and do not prevent flutter. Indications: drug failure or intolerance, six months of AF with a big atrium, high embolic risk, no anticoagulation possible, stroke on warfarin.
+4. Energy: bipolar RF clamp (outside or inside) and cryoprobes, nitrous oxide (printed as reaching −60) or argon (printed as −150), both with 10 cm malleable probes.
+5. Steps (order varies with the other surgery): aortobicaval cannulation; right then left vein isolation, dividing the ligament of Marshall (the vestigial left SVC across the appendage base) to pass behind the left veins; snare the cavae; arrest (optional); open the appendage and run a line to the left superior vein; exclude the appendage (clip or ligation); left atriotomy; floor and roof lines of the box; coronary sinus lesion; mitral line; then vertical right atriotomy with tricuspid, SVC and IVC lesions.
+6. Why the box: roof and floor lines isolate about 80% of paroxysmal triggers and cut some reentry circuits, which occasionally cures persistent AF alone (the chapter's reason for the 20 to 45% five-year success of catheter ablation in persistent AF).
+7. Mitral surgery with a maze: do the appendage and left lesions before the valve, because lifting the heart after MVR risks AV groove rupture.
+
+!fig s5_maze_pitfalls | Cox-Maze IV: where the chapter's failures and injuries happen, viewed from behind the left atrium. Arrangement schematic, not to scale. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 46.
+
+**Curveballs.**
+- If dark blood pools while dissecting the transverse sinus: right pulmonary artery injury.
+- If atrial flutter at 160 two weeks after mitral repair and maze: peri-mitral flutter, the commonest failure, from an incomplete mitral isthmus line or conduction through the coronary sinus. Prevent it by placing the endocardial mitral line and the coronary sinus lesion (sinus collapsed so the cryo is circumferential; the ice ball is seen on both surfaces) in one plane. Electrophysiologists can complete the line.
+- If a cryo burn appears on the pericardial surface of the right atrium: the probe handle rested on the right phrenic nerve; expect temporary right hemidiaphragm palsy.
+- If still in AF after accepting a line across a tissue fold: one gap preserves a circuit; folds leave unablated segments.
+- If still in AF after a bipolar clamp gathered char: char insulates; clean the jaws about every three applications.
+- If the LV vent appears through the appendage after the ligament of Marshall is divided: the exposure displaced it.
+- If TOE shows clot in a pouch after an appendage clip: the clip was not at the base. Place it under direct vision; if amputating, anchor the base line to the left vein isolation (amputation can bleed from the suture line or AV groove tributaries).
+- If lateral T-wave inversion after appendage closure: circumflex injury; a low appendage orifice near the annulus and a high-lying circumflex put it in reach of an endocardial stitch, which cannot see the artery.
+- If complete heart block after the right atrial appendage line: placed too far posteriorly, it can damage the node; keep it as far anterior as possible (the SA node is at risk too). The modified line runs from the IVC lesion to the appendage tip.
+- If persistent AF has failed drugs and two catheter ablations: standalone Cox-Maze IV. After one recent ablation: a second catheter attempt, then wait 3 months.
+- If paroxysmal AF at AVR: PVI (right veins on bypass before arrest, left after; clamp on atrial tissue to avoid vein stenosis; keep clear of the circumflex) plus appendage exclusion.
+- If paroxysmal AF at mitral repair: PVI from inside the open atrium with a cryoprobe; bipolar devices for connecting lines (oesophagus). Persistent: full Cox-Maze IV; an extended transseptal approach risks the SA nodal artery.
+- If intracranial bleed on warfarin: catheter ablation and medical therapy may be better than bypass. If LA thrombus is found before minimally invasive PVI: convert to open.
+
+**Pearls and pitfalls.**
+- Lines must be transmural and continuous; both mitral and coronary sinus lesions, in one plane.
+- Keep lines away from the sinus node region (the Maze I left about 30% unable to exceed 100 to 110 beats a minute) and do not cut Bachmann's bundle.
+- Exclude or amputate the appendage at its base; protect the circumflex and the phrenic nerve.
+
+**Where the notes differ.**
+- Guidelines: the chapter quotes 2017 STS and AATS statements about operative risk. The notes (Cardiac 7, "STS 2023 guideline: the recommendation table" and "AF surgery: 2024 ESC/EACTS guideline") give concomitant ablation at mitral surgery I A (STS 2023; ESC/EACTS 2024 class I), at non-mitral surgery I B-NR (STS) or IIa (ESC/EACTS), standalone surgery IIa, PVI alone not recommended with LA 4.5 cm or more or more than moderate MR (III C), and appendage occlusion at surgery in AF (STS I A; ESC/EACTS I B, as an adjunct to anticoagulation, after LAAOS III, which the chapter predates).
+- Cavotricuspid isthmus: the chapter says to avoid a cavotricuspid isthmus "flutter line"; the notes' Cox-Maze IV lesion list ("AF surgery: 2024 ESC/EACTS guideline", as taught on the course slides) includes a cavotricuspid isthmus cryolesion. Unresolved; ask which lesion set your unit uses.
+- Permanent AF: the chapter defines it as not cardiovertible; the notes' TSRA Review table ("The Cox-Maze operation") uses at least 6 months despite cardioversion.
+- Success: the chapter quotes about 70% overall; the notes give 70 to 80% for PVI in paroxysmal AF, 56% or less in persistent.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 46, "Arrhythmia Surgery", by Clauden Louis, Daniel Ryan Ziazadeh and Peter Knight, pp. 372 to 381 (Tobin's uploaded copy, read in full). Text problems in the PDF: the cryoprobe temperatures are printed as "–600C" and "–1500C" (degree signs lost; read here as −60 and −150 °C, unconfirmed); the index scenario paragraph is printed twice; the meta-analysis is cited as Barrett in the text and Barnett in the readings; the 2017 guideline statements are printed in an unusual form. Biatrial superiority is from Barnett and Ad, J Thorac Cardiovasc Surg 2006, cited by the chapter; not read.

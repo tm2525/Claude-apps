@@ -1505,3 +1505,87 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - "Long-term suppression only for patients at excessive risk from removal": now graded. Debridement plus chronic suppression may be considered when risk is prohibitive or removal is declined (2b, C-LD).
     - Surgical back-up paragraph ("a cardiac surgeon and team immediately available"): 2026 adds graded items. Rescue balloon for vascular injury until surgical repair (1, C-LD); emergency sternotomy and bypass for uncontrolled bleeding (1, B-NR); complex extraction team of electrophysiologist, cardiac surgeon and anaesthetist (1, C-LD); written institutional protocol (1, C-LD).
     - New rows needed. Lead vegetation: transvenous removal reasonable even with larger vegetations (2a, C-LD); percutaneous aspiration for vegetations over 1 to 2 cm (2b, C-LD); surgical extraction may be considered at very high transvenous risk (very large vegetation, more than 4 leads, long dwell, low BMI, female sex, no previous cardiac surgery) (2b, C-LD). Pacing-dependent patient after infected removal: leadless pacemaker (1, C-LD). Antibacterial envelope in high-risk patients (2a, B-R). Device plus LVAD infection: removing the device and leaving the LVAD may be considered (2b, C-LD). Leadless device infection: removal (1, B-NR).
+
+## Viva case: hypertrophic obstructive cardiomyopathy and septal myectomy (TSRA Clinical Scenarios ch. 60)
+
+Added 18 December 2026. Tests the diagnosis of outflow obstruction, the ladder from drugs to myectomy, the conduct of a transaortic myectomy, what to do with the mitral valve, and the post-operative murmur.
+
+**The case.** A 30-year-old runner has six months of worsening exertional breathlessness and chest pain relieved by rest; his older brother died suddenly at 35. He has a heave and a systolic murmur, paroxysmal atrial flutter, a peak instantaneous LVOT gradient of 60 mmHg, a 27 mm septum with SAM, and normal coronaries.
+
+**What the examiner wants, in order.**
+1. Differential for sudden death in the young athlete: HOCM, arrhythmogenic RV cardiomyopathy, WPW, long QT, Brugada. Progressive exertional symptoms without syncope point to HOCM. Diuretics or vasodilators given for presumed heart failure make it worse. The murmur louder on Valsalva and a bisferiens pulse favour HOCM over aortic stenosis.
+2. Tests: ECG (strain, large precordial T waves, ectopy). Echo defines the level and size of the gradient, SAM and whether the hypertrophy is diffuse or focal (focal suggests AS or hypertension). Use peak instantaneous, not mean, gradient: over 30 mmHg at rest or on provocation (Valsalva, amyl nitrite) is obstruction; intervention is considered above 50. A septum over 15 mm supports the diagnosis once hypertension and AS are excluded; over 30 mm tracks with sudden death. SAM may involve the leaflet body or only the chords ("chordal SAM"). An athlete's heart has a 13 to 15 mm wall with normal relaxation and a dilated cavity; HOCM has a supranormal EF, and dilatation means advanced failure. Exercise echo if the resting gradient is under 50. At catheter, the Brockenbrough-Braunwald-Morrow sign: after an ectopic beat the longer filling period gives a much higher LV pressure than the beat before. CMR in experienced centres.
+3. Decision: he meets criteria for treatment. Drugs first: beta-blocker for rate and filling; verapamil if beta-blockers fail; disopyramide if symptoms persist; restore rhythm (flutter is cutting filling); diuretics only for clear overload. When drugs fail or are not tolerated (his bradycardia on beta-blockers, then anticholinergic effects of disopyramide), relieve the obstruction mechanically: myectomy first line, alcohol ablation, pacing or transplantation as alternatives. The chapter quotes 5- and 10-year survival of 96% and 83% and under 1% operative mortality.
+4. Transaortic extended myectomy: arterial, central and PA lines; intraoperative TOE to re-measure the septum and gradient and define the mitral valve (body versus chordal SAM, MR severity, leaflet calcification, excess posterior leaflet height, myxomatous change). Aortic and bicaval cannulation (so the mitral valve or septum can be reached later), antegrade plus retrograde cardioplegia (thick ventricle), LV vent through the right superior pulmonary vein, septal temperature probe if available. Low transverse aortotomy into the non-coronary sinus; expose with stay sutures or a retractor, pushing on the RV free wall to bring the septum up. Long-handled 11 blade: one incision below the nadir of the right cusp, a parallel one below the left-right commissure, joined about 3 mm under the annulus, then a trough cut towards the base of the anterior papillary muscle. Keep fragments out of the ventricle (a pledgeted traction stitch helps). Protect the anterior mitral leaflet, the membranous septum and the aortic cusps.
+5. Off bypass: expect ectopy. Fill the heart, stop the vent and re-measure: LVOT velocity and gradient, VSD, SAM, MR. If in doubt, stay cannulated, volume load and provoke (a vasodilator with tachycardia brings out SAM). The chapter re-resects if the gradient stays above 10 to 15 mmHg.
+6. Afterwards: keep him full and slow; treat AF hard; pure vasoconstrictors (phenylephrine, vasopressin) for hypotension; avoid inotropes, vasodilators and diuretics.
+
+!fig s6_hocm_postop | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 60: the breathless patient after myectomy, recurrent SAM against iatrogenic VSD.
+
+**Curveballs.**
+- If he wants a catheter option, then alcohol septal ablation (a controlled infarct through a septal perforator) is for those at high or prohibitive surgical risk; the chapter quotes 1.5% mortality (against 1% for surgery), 11% pacemakers, coronary dissection, VF and stroke, 6% repeat ablation and 2% later myectomy, and it cannot treat the mitral valve or coronaries. Pacing to pre-excite the septum has disputed benefit.
+- If pre-bypass TOE shows mild to moderate MR, then decide how much is SAM and how much primary disease. Excess posterior leaflet height, ruptured chords, myxomatous change or annular dilatation need adjunctive mitral work (sliding plasty to lower the posterior leaflet, a large ring, or a low-profile replacement with or without myectomy). Pure SAM-related MR resolves with myectomy alone in over 85%.
+- If on day 2 he is more hypoxic with a new harsh pansystolic murmur and PA pressure up from 35 to 55, then separate recurrent SAM (low preload from diuretics, vasodilators or AF: fill, cardiovert, stop the offending drug) from an iatrogenic VSD. Confirm the VSD with echo or an oxygen step-up on the PA catheter, define its site and size, and repair through a right atriotomy below the septal tricuspid leaflet with pericardium or PTFE, not direct sutures; a mid-muscular defect needs a different approach.
+- If AS is the stated diagnosis but the cusps look normal, then suspect asymmetric septal hypertrophy; routine myectomy at AVR is not universally accepted but helps when a subvalvular gradient is documented.
+
+**Pearls and pitfalls.**
+- Myectomy is the proven way to change the course of obstructive HCM.
+- The extended myectomy goes deeper towards the papillary muscles than the classic 3 cm Morrow trough.
+- Primary MVR is no longer first-line surgery for HOCM.
+- Genetic testing is for screening relatives, not making the diagnosis.
+
+**Where the notes differ.**
+- Resection length: the chapter quotes about 7 cm for the extended resection; Toronto (in "Transaortic septal myectomy: where the incisions go") gives 35 to 50 mm, guided by echo, at least 1 cm beyond the septal contact scar.
+- When to re-resect: residual gradient over 10 to 15 mmHg in the chapter; over 20 mmHg at rest or after an ectopic beat in the same section.
+- Alcohol ablation: the chapter has higher mortality than myectomy (1.5% against 1%) and 11% pacemakers; ESC 2023 in "Hypertrophic obstructive cardiomyopathy, part 5" gives lower procedural mortality than isolated myectomy, AV block 7 to 20%, and repeat procedures 7 to 20%.
+- Drugs: the chapter stops at disopyramide; the notes add mavacamten (ESC 2023 IIa A; AHA/ACC 2024 1 B-R) and VALOR-HCM ("part 2").
+- Exercise echo: the chapter uses it in asymptomatic patients with gradients under 50; the notes' ESC wording is symptomatic patients with a resting or provoked gradient under 50 ("part 1").
+- Mitral replacement: the chapter calls low-profile MVR safe for severe mitral disease; AHA/ACC 2024 rates replacement solely to relieve obstruction when septal reduction is possible as harmful (3: Harm), and ESC 2023 grades MVR for persisting MR after myectomy IIb C, repair IIa C ("part 4").
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 60, "Hypertrophic obstructive cardiomyopathy", by Muhammad F. Masood and Vinay Badhwar, pp. 470 to 476 (Tobin's uploaded copy, read in full). The 96% and 83% survival figures and the alcohol ablation complication rates are given without a specific citation; the 2011 ACCF/AHA HCM guideline and Brown and Schaff 2008 are cited by the chapter; not read.
+
+## Viva case: pacing after cardiac surgery, troubleshooting and lead perforation (TSRA Clinical Scenarios ch. 67)
+
+Added 18 December 2026. Tests a systematic answer to "the pacing isn't working", temporary and permanent pacing, and the emergencies: perforation, arrest after surgery, diathermy and MRI.
+
+**The case.** The chapter has no single stem; it is a run of ward and theatre questions. An illustrative stem (not from the chapter): the day after aortic valve replacement a patient in complete heart block is paced through epicardial wires. The monitor now shows pacing spikes with no QRS after them, and the pressure is falling.
+
+**What the examiner wants, in order.**
+1. Anatomy: SA node high in the right atrium by the SVC; AV node in Koch's triangle (coronary sinus, tendon of Todaro, septal tricuspid leaflet); then His bundle and branches. Atriotomy scar can carry flutter.
+2. See the patient (stable?), then a fixed sequence: rhythm strip and 12-lead ECG; the circuit from patient to box (wires, polarity, connections into the right atrial or ventricular port, battery, settings); mode; rate; capture threshold; sensing. Fixes: move the patient, reverse the bipolar leads, go unipolar, change box or cable, high output, new wires. Back-up: transcutaneous or transvenous pacing, atropine, adrenaline, isoprenaline, ephedrine; correct potassium and acidosis.
+3. Name the fault from the strip.
+   - Failure to pace: no spikes while the rate is below the set minimum. Causes, easiest first: output too low, faulty contacts or cable (swap ports, change cable), flat battery, wire off the myocardium, short circuit.
+   - Failure to capture (this patient): spikes without depolarisation; confirm on the arterial or oximeter trace. Turn the output up; the wire may be displaced or in high-threshold tissue (ischaemia, high potassium or acidosis, after defibrillation, beta-blockers, calcium blockers, antiarrhythmics).
+   - High threshold (displacement, scar, haematoma, oedema, metabolic): transvenous wire if over 10 mA in a dependent patient.
+   - Oversensing: T waves or double-counted QRS inhibit pacing, dangerous in the dependent; raise the sensitivity value or change mode.
+   - Diaphragmatic pacing (phrenic nearby, displaced lead, high output): turn down, pace the ventricle not the atrium, reposition.
+   - Unstable with any of these: external pads, then transvenous wire.
+4. Checks on a temporary box: sensitivity (rate below the native rate, demand mode, raise the mV value until the sense light stops, confirm asynchronous pacing); capture (pace above the native rate, lower the output until capture is lost, then set it 2 to 5 times above threshold; the troubleshooting list says double). Typical settings: output 10 to 20 mA; AV delay 150 ms; rate 40 as back-up, 60 to 100 when pacing; atrial sensitivity 0.5 mV, ventricular 2.5 mV; PVARP 250 ms.
+5. Mode: NBG code in five positions (paced, sensed, response, rate modulation, multisite). Asynchronous AOO, VOO or DOO for diathermy or no underlying rhythm; AAI for sinus or junctional bradycardia; VVI or DDD for block; DDDR for sinus node disease plus block.
+
+**Curveballs.**
+- If the wires are to come out: usually by day 3, in daylight, INR under 2.0, heparin off 3 hours, platelets over 100, not hypertensive, lying flat. Gentle traction; if a wire resists, cut it flush. Observations every 15 minutes for 45 minutes; hypotension or arrhythmia means tamponade until proven otherwise (pericardiocentesis, subxiphoid window or resternotomy).
+- If an effusion follows a transvenous lead: echo for tamponade; if stable, ECG, film, contrast CT (lead position, extravasation) and a device check (normal function makes perforation unlikely). Never pull the lead at the bedside: it may plug the hole. Tamponade: drain or theatre. Small effusion, normal device: microperforation, watch. Otherwise drain, correct clotting, wait 3 to 4 days, reposition in theatre.
+- If a new right bundle branch pattern (tall R in V1) appears after a permanent RV lead: the lead is pacing the left ventricle, via the coronary sinus or across a PFO or ASD (stroke risk); reposition.
+- If asked about paced rhythm against LBBB: paced QRS is almost always negative in V5 and V6. For infarction, Sgarbossa criteria are borrowed (not validated for pacing); concordant ST elevation over 1 mm is most specific; absence excludes nothing.
+- If a patient arrests within 10 days of cardiac surgery (STS protocol; after day 10 a senior decides on resternotomy): VF or VT, three shocks, then CPR, amiodarone 300 mg centrally, shocks every 2 minutes until resternotomy. Asystole or severe bradycardia: pace through the wires; if that fails, CPR to resternotomy. PEA: turn pacing off to unmask VF. No adrenaline unless a senior advises; balloon pump to pressure trigger; work through reversible causes.
+- If a pacing-dependent patient needs surgery: diathermy can inhibit the device. Programme AOO, VOO or DOO or use a magnet, restore afterwards; bipolar preferred; monopolar bursts under 5 s with 5 s gaps; plate placed so current avoids the device; pads ready.
+- If asked about endocarditis prophylaxis: devices are negligible risk; none needed.
+- If an MRI is needed: MRI-conditional system in MRI mode, checked before and after; non-conditional (including mismatched lead and generator) only with monitoring and radiology agreement; not within 4 to 6 weeks of implant.
+
+**Pearls and pitfalls.**
+- Wires for bradycardia, low output, block or valve surgery (at least ventricular). Atrial wire away from the SA node, ventricular on bare RV muscle; test in theatre; exit beside the xiphisternum without crossing the sternal line.
+- Balloon-tipped temporary wires need no fluoroscopy: inflate 10 cm beyond the sheath, advance to capture, deflate, film.
+- Permanent leads: cephalic cut-down has the fewest complications and best longevity (per the chapter); active fixation usual. Complications: pneumothorax, arterial injury, haematoma, effusion, lead-related TR, venous thrombosis, infection.
+- Epicardial permanent leads: for CRT (basal LV between obtuse marginals) or when the venous route is barred (thrombosis, prosthetic tricuspid valve, failed attempts, bacteraemia); steroid-eluting bipolar buttons last best.
+- Risk factors for permanent pacing after surgery: age, pre-existing conduction disease, valve surgery, long bypass, TAVI, poor myocardial protection.
+
+**Where the notes differ.**
+- Output: chapter sets 2 to 5 times threshold (double in its checklist) and 10 to 20 mA; the Temporary epicardial pacing wires section (LITFL) says twice threshold and starts at 10 mA.
+- Wire removal: chapter gives INR under 2.0, heparin off 3 hours, platelets over 100 and 45 minutes of observation; the notes' CTSNet source says only to observe for a few hours; the LVAD chapter (ch. 65 viva case in Cardiac 15) uses INR under 1.9 with heparin paused 2 hours either side.
+- Endocarditis prophylaxis: chapter calls devices negligible risk; ESC 2023 (Cardiac 8) puts devices at intermediate risk, with prophylaxis not routine and decided individually.
+- Diathermy: consistent with the ESC 2021 device section; the chapter adds the 5-second rule.
+- NBG code: the Pacing basics table has four positions; the chapter adds the fifth (multisite).
+- Arrest: consistent with the STS consensus (Cardiac 17). Sgarbossa and perforation management are not yet in the notes.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 67, "Pacemakers – Managing and Troubleshooting", by Jessica G.Y. Luc, Christopher C. Cheung and Jamil Bashir, pp. 524 to 536 (Tobin's uploaded copy, read in full). The chapter's Figure 1 (a decision tree for choosing the mode) is not in the text layer, and two rows of the mode table (DVI, DDDR) are scrambled; they were read from their surviving words.

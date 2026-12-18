@@ -238,3 +238,57 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 1
 - Slide 176 says EGFR under-expression is associated with Alzheimer's disease and that long-term blockade might in theory cause dementia, adding that no study has shown this. Not checked; not for the viva.
 - ADAURA "79% risk reduction" (slide 179): the curves on the slide give HR 0.20 for stage IB–IIIA and 0.17 for II–IIIA, that is 80% and 83%.
 - Other targets listed (slide 180): ALK, ROS1, RET fusion, KRAS G12C, MET exon 14 skipping, BRAF V600, with the NICE ALK pathway chart (the NICE pathways are in the sections above).
+
+## Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)
+
+Added 18 December 2026. Tests the Pancoast work-up and trimodality pathway, then staging and treatment as the examiner changes T, N and M.
+
+**The case.** A former heavy smoker has a 6 cm right apical mass, shoulder and arm pain, ulnar-side numbness, no weakness or Horner syndrome. PET-CT: SUVmax 15, invading ribs 1 and 2; nodes over 1 cm but SUV under 2.5. FEV1 65%, DLCO 70%; brain MRI clear.
+
+**What the examiner wants, in order.**
+1. Differential: NSCLC, small-cell, carcinoid, metastasis, infection (aspergilloma, mycobacteria, abscess).
+2. Examination: Horner syndrome; arm pain, paraesthesia, hand weakness and wasting (Pancoast syndrome); arm pulses and swelling; supraclavicular nodes.
+3. MRI (or contrast CT) for plexus, cord, foramen and subclavian vessels: here it abuts T1 only.
+4. Resectability: T1 can be sacrificed (medial arm numbness); above C8 or the cord rules out surgery; taking C8 risks a Klumpke claw hand.
+5. Before treatment: CT-guided biopsy (histology for oncology), bronchoscopy, mediastinoscopy (PET-CT unreliable; N2 or N3 removes surgery), Chamberlain if 5/6 suspicious.
+6. Stage: squamous carcinoma, nodes negative at 2R, 4R, 4L and 7: cT3N0, IIB (T3 for size 5 to 7 cm and chest wall).
+7. Treatment: concurrent induction chemoradiotherapy (cisplatin and etoposide preferred, 45 to 50 Gy), PET-CT restaging, then surgery if no progression (SWOG 9416 / Intergroup 0160; cited by the chapter; not read).
+8. Operation: thoracoscopy first for pleural spread; posterior Shaw-Paulson incision; intercostal flap for the irradiated stump; en bloc upper lobectomy with ribs 1 to 3 (one rib beyond each side), 2 cm margins, vessels taken separately, frozen section of bronchial and soft tissue margins, node dissection. A wedge can free lung from wall first.
+9. Reconstruct if anterior, over 5 cm, or the scapula tip could catch: dermal matrix, 2 mm PTFE, mesh, or mesh-methylmethacrylate sandwich; flaps for large or irradiated defects.
+10. After ypT3N0 R0: adjuvant cisplatin doublet; mediastinal radiotherapy only for unexpected N2 if not already irradiated.
+
+!fig s1_sulcus_pathway | Superior sulcus tumour: the chapter's sequence, its anatomical limits, and the incision by site. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 2
+
+**Curveballs.**
+- If the subclavian vessels are invaded: induction then an anterior approach (Dartevelle, or clavicle-sparing Grunenwald). Ligate the vein; resect and rejoin the artery or use PTFE, keep the vertebral, anticoagulate 6 months.
+- If the T2 vertebral body is invaded: T4; MRI for the cord; partial vertebrectomy with a spinal surgeon after induction; more than two bodies is unresectable.
+- If ribs 4 and 5 are invaded (not sulcus), nodes negative: resect first, then adjuvant chemotherapy; radiotherapy for N2 or R1/R2.
+
+- If N2 with chest wall invasion: no gain from surgery; chemoradiotherapy then durvalumab (PACIFIC; cited by the chapter; not read).
+- If a 1.7 cm lower lobe tumour has 4L positive: T1bN2, IIIA (TNM 8). INT 0139 and van Meerbeeck 2007 found no overall gain from surgery after induction (cited by the chapter; not read), but lobectomy patients did better. Restage, because persistent N2 does badly. Fit, single-station, non-bulky N2: induction then resection; otherwise chemoradiotherapy and durvalumab.
+- If 4R is positive with a left tumour: N3, IIIB, no surgery. If N2 appears only on final pathology: adjuvant chemotherapy and radiotherapy.
+- If 4L frozen section is positive mid-operation: finish the lobectomy if R0 is possible, full node dissection, adjuvant chemoradiotherapy.
+- If the pericardium is invaded at lobectomy: resect it en bloc (T3) if heart and great vessels are free; diaphragm, carina, great vessels, oesophagus, spine or over 7 cm make it T4.
+- If a 1 cm nodule is felt in another lobe: wedge or segment it; if cancer it is T4, and an unplanned pneumonectomy is wrong.
+- If T4N0-1: resection is possible for vertebral (after induction), carinal (if N0), limited mediastinal invasion, or size alone.
+- If a solitary brain or adrenal metastasis: treat the brain lesion then resect a T1-2 N0 primary; adrenalectomy does best ipsilateral, synchronous, N0-1 (Billing 2001, Raz 2011; cited by the chapter; not read).
+- If it recurs after lobectomy: PET-CT; re-resection or SBRT if parenchymal, chemoradiotherapy if nodal, endobronchial therapy for obstruction.
+
+!fig s1_second_nodule | A second tumour nodule: where it lies, its TNM 8 category as the chapter gives it, and the chapter's plan (patients N0 to N1). Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 2
+
+**Pearls and pitfalls.**
+- No surgery for N3 (including supraclavicular) or for sulcus tumours with N2.
+- No sulcus resection without induction chemoradiotherapy.
+- Bronchial margin to frozen section every time.
+- Contrast CT for vessels, MRI for plexus or cord, tissue before induction.
+
+**Where the notes differ.**
+- Staging: T1bN2 single-station (4L) is N2a, stage IIB in TNM 9; T3N2a is IIIA (Thoracic 16 "TNM 9 stage groups"). Multiple extrathoracic metastases split into M1c1 and M1c2, both IVB.
+- Resectable N2: chapter, induction chemotherapy or chemoradiotherapy, induction immunotherapy experimental. Notes (Thoracic 4 "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy"): neoadjuvant or perioperative chemo-immunotherapy for EGFR/ALK wild-type stage II to III [I, A]; MDT chooses surgery or chemoradiotherapy for N2 [V, A].
+- Postoperative radiotherapy: chapter, give it for N2 found after surgery. Notes (Thoracic 6, Lung ART row): no disease-free survival gain (HR 0.86), half the mediastinal relapse, more late cardiopulmonary toxicity; ESMO keeps PORT as an MDT option after R1/R2.
+- Mediastinoscopy as gold standard: notes (Thoracic 1 "ERS/ESGE/ESTS 2026 endosonography guideline") put endosonography first and advise against add-on mediastinoscopy after negative systematic endosonography.
+- Oligometastases: chapter, chemotherapy. Notes: STS 2025 consensus supports resecting the primary in selected stage IV (Thoracic 6); SABR-COMET (Thoracic 3).
+- Sulcus pathway itself: consistent with ESMO 2025 [III, B] and Thoracic 9 "Superior sulcus approaches". The chapter's 2019 drug list is replaced by Thoracic 4 "NICE treatment pathways".
+- Chapter slips: "Intergroup 1060" in the text, 0160 in its reading list; multiple contralateral nodules called M1c and given chemoradiotherapy with durvalumab, though its own list puts contralateral nodules in M1a.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 2, "Advanced non-small cell lung cancer", by Miguel M. Leiva-Juarez MD and Frank D'Ovidio MD, PhD (adapted from the 1st edition chapter by Benjamin Wei and Betty Tong), pp. 32 to 43 (Tobin's uploaded copy, read in full; two arrows print as empty boxes).

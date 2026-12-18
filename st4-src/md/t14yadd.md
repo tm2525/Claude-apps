@@ -701,3 +701,119 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - Candidate selection (ISHLT 2021): frailty in candidates consensus, 20 August 2026; short telomere syndrome, 8 January 2026; paediatric referral and selection, 8 October 2025. The 2021 adult document is not replaced.
     - ECMO lines: ISHLT consensus on perioperative ECLS in lung transplantation, 1 January 2026. Not read.
 - **AATS 2026 expert consensus on donor/recipient size matching in lung transplantation** (20 recommendations; 3 May 2026). New. Affects "Size matching" (ISHLT registry 2019). Not read. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: secondary list page only.
+
+## Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)
+
+Added 18 December 2026. Tests surgical indications and technique for recurrent pneumothorax in a smoker with blebs, then the step from bleb surgery to lung volume reduction and transplant selection. Pneumothorax guidelines are in Thoracic 11; LVRS and transplant selection are in this tab.
+
+**The case.** A 51-year-old smoker with COPD has sudden breathlessness and pleuritic pain; the film shows a right pneumothorax. He had a right drain for the same six months ago and has exertional breathlessness. After drainage, CT shows the lung up, several large apical blebs (right more than left) and fairly normal parenchyma otherwise. There is a large continuous air leak.
+
+**What the examiner wants, in order.**
+1. Differential of cause: trauma, iatrogenic, primary spontaneous, or secondary (bullous COPD, connective tissue disease, tumour, cystic lung disease, catamenial, infection).
+2. A large pneumothorax gets a drain early, before a long history. Then a focused history to exclude trauma or procedures and to gauge underlying lung disease and fitness; examination for breath sounds returning, expansion, work of breathing and clubbing.
+3. Tests: chest film in all; CT for blebs and surgical anatomy, especially with lung disease, previous surgery or loculation; FEV1 and DLCO.
+4. Decision: operate for recurrence, persistent leak after drainage, failure to re-expand, extensive underlying lung disease (high recurrence risk), or limited access to care at the time of a recurrence (pilots). The chapter quotes recurrence of 16 to 52% after primary and 40 to 56% after secondary pneumothorax, much reduced by bleb resection. This man qualifies three ways: second episode, secondary pneumothorax, persistent leak.
+5. Choosing the symphysis method (the chapter's figures): bleb resection with pleurectomy 1 to 5% recurrence; abrasion about 2% and technically easier; both bleed more than chemical pleurodesis; talc slurry through a drain 8 to 25%; VATS talc poudrage 5 to 9%. Chemical pleurodesis needs a fully expanded lung. Be cautious with talc in the young or in anyone who may need later chest surgery (transplant candidates): prefer mechanical.
+6. Operation (VATS unless contraindicated): double-lumen tube, lateral decubitus; enter carefully and divide all adhesions; find the leaking bleb (brief low-volume ventilation of the operated lung helps); resect it with sequential stapler firings (buttressed loads and spray sealant are options with little evidence); if no bleb is seen, some take an apical wedge anyway. Re-inflate under vision, with toilet bronchoscopy if it will not expand. Apical pleurectomy: score along a rib with diathermy and peel downwards; abrasion with a folded scratch pad; talc spray, one or two 4 g bottles. Keep away from the recurrent laryngeal nerve, phrenic nerve and sympathetic chain throughout.
+7. After surgery: drain on minus 20 cmH2O in theatre to exclude bleeding, then water seal (the chapter says this gives better early results); remove after 48 to 72 hours for symphysis, once any leak has stopped.
+
+**Curveballs.**
+- If he presents to clinic with disabling emphysema and no pneumothorax, then consider LVRS (NETT): pulmonary rehabilitation first (some improve enough not to need surgery, others are optimised, and the unfit declare themselves), oxygen and bronchodilators as needed, spirometry with DLCO and gas trapping, non-contrast CT. The best candidates have severe, heterogeneous, upper-lobe disease; with low exercise capacity after rehabilitation they also live longer than with medical treatment. Exclude current smokers (or under 6 months stopped), concurrent cancer, advanced age and prohibitive comorbidity; previous chest surgery is a relative contraindication.
+- If the emphysema is homogeneous, then LVRS is not advised; consider transplant. Pointers towards transplant rather than LVRS: resting oxygen need over 6 L/min, FEV1 or DLCO under 20% predicted, PaCO2 over 55 mmHg, pulmonary hypertension. Survival after transplant for COPD is lower than for CF, alpha-1 antitrypsin deficiency or pulmonary hypertension, but comparable to LVRS.
+
+**Pearls and pitfalls.**
+- Secondary pneumothorax leaks longer and recurs more: lean towards surgery.
+- The effective VATS operation combines bleb resection, apical pleurectomy and abrasion and/or talc.
+- A good LVRS result is predicted by heterogeneous (apical) disease in a symptomatic patient.
+- Homogeneous disease, high resting oxygen need, FEV1 under 20%, PaCO2 over 55 mmHg or pulmonary hypertension point away from LVRS.
+
+**Where the notes differ.**
+- Recurrence: the chapter gives 16 to 52% after a first primary pneumothorax; Thoracic 11 "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation" says only about 25% of primary pneumothoraces recur, so surgery for all would overtreat.
+- Persistent leak: the chapter gives no time; Thoracic 11 "Pneumothorax" uses 3 days (TSRA Review), and the BTS 2023 part 2 section uses 5 to 7 days of drainage.
+- Pleurodesis method: the chapter rates pleurectomy and abrasion above talc; Thoracic 11 "Best evidence topics: pleurodesis method for pneumothorax" found mechanical and chemical pleurodesis similar, with less recurrence after talc in the two largest comparisons.
+- Suction: the chapter puts the drain on minus 20 cmH2O in theatre then water seal; Thoracic 11 "Chest drain insertion" (BTS) gives no evidence for routine suction and, if used, low pressure 10 to 20 cmH2O.
+- Homogeneous emphysema: the chapter rules out volume reduction; this tab's "Endobronchial valves: the 2026 consensus recommendations" assesses homogeneous as well as heterogeneous disease for valves, and "Lung volume reduction in the UK: NICE NG115" sets the UK referral pathway.
+- Transplant selection: the chapter's pointers predate ISHLT 2021; use this tab's "Lung transplant referral and listing by disease (ISHLT 2021)" (BODE 7 to 10 and its supporting factors) and the NHSBT section.
+- Smoking 6 months and the NETT selection markers (FEV1 or DLCO under 20%, PaCO2 over 55 mmHg): consistent with "Selection for lung volume reduction surgery".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 15, "COPD, emphysema, and spontaneous pneumothorax", by Mara B. Antonoff and Traves D. Crabtree, pp. 128 to 132 (Tobin's uploaded copy, read in full). Recurrence percentages are given without a specific reference; suggested readings (Chambers and Scarci 2009; Criner et al., NETT parts I and II, 2011): cited by the chapter; not read.
+
+## Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)
+
+Added 18 December 2026. Tests donor acceptance, the shared heart-lung sequence and the problems at retrieval. The lung steps are also in "Lung procurement and recipient preparation (TSRA ch. 20)" in this tab.
+
+**The case.** Recipients: a 65-year-old with ischaemic cardiomyopathy after CABG on milrinone, and a 28-year-old with CF on 6 L oxygen. Heart donor: a 38-year-old woman, brain dead after an overdose and 48 minutes of CPR, on noradrenaline and adrenaline, BMI 35. Lung donor: a 48-year-old non-smoker, brain dead after hanging with about 16 minutes of CPR.
+
+**What the examiner wants, in order.**
+1. Acceptance (US criteria). Heart: age under about 50 to 60; no prolonged arrest or hypotension; dopamine under 20 µg/kg/min; no cardiac trauma, coronary, hypertensive, diabetic, cardiomyopathic or inherited arrhythmic disease; no extracerebral cancer or glioblastoma, sepsis, HIV or HBV (HCV in high-acuity recipients); no intracardiac or heavy drug use. Lungs: age 55 or under, under 20 pack-years, PaO2 over 300 mmHg on FiO2 1.0 and PEEP 5, clear film, clean sputum stains, no pus or aspiration at bronchoscopy, no chest trauma or previous cardiothoracic surgery, dopamine under 15 µg/kg/min, peak pressure under 30 cmH2O.
+2. On arrival: review ECG, echo (septum over 1.5 cm is a concern), angiogram, imaging, gases, inotropes; brain death and ABO each from two sources; sign; report home; internal paddles ready.
+3. Inspection: sternotomy, pericardial well; palpate left main, LAD and RCA gently; look at contractility and venous anatomy. Open both pleurae bluntly (no diathermy). Bronchoscope; examine lungs in the chest without delivering or over-inflating them; recruit gently (30 cmH2O hold); pulmonary vein gases on FiO2 1.0, PEEP 5.
+4. Dissection: tape the aorta off the PA; free the SVC; tie (do not yet divide) the azygos, sparing the right upper lobe arterial branch; loop the IVC and agree its level with the liver team; open the posterior pericardium between SVC and aorta to feel the trachea (not if the heart is irritable). Purse-strings in the mid ascending aorta and the main PA 1 to 2 cm above the valve.
+5. Preservation: heparin (30,000 units in the chapter) and wait; cannulate aorta and PA (tip aimed back at the pulmonary valve); prostaglandin E1 into the PA minutes before the clamp (warn all teams of hypotension); ventilate on FiO2 0.4, PEEP 3 to 5. Tie the SVC, hemi-transect the IVC, open the left atrial appendage tip (clamped well clear of its base and the circumflex), confirm an empty LV, cross-clamp. Cardioplegia at 60 to 80 mmHg root pressure (2 L, then 1 L more so pulmoplegia cannot enter the coronaries); pulmoplegia only after arrest, by gravity from about 1 m with half tidal volumes, ice to both chests; check clear return from all four veins and even blanching.
+6. Excision. Heart: IVC (spare the right inferior vein), SVC, aorta at the innominate (higher for an LVAD outflow graft or aneurysm), PA below the bifurcation; open the left atrium midway between the left inferior vein and the coronary sinus, leaving cuff for both teams. Lungs: inferior ligaments, pericardium above the phrenics, azygos; dissect the block off the oesophagus (NG tube in) from below; recruit at 60% tidal volume, withdraw the tube, staple twice two finger-breadths above the carina and cut between. Back table: about 250 mL Perfadex retrograde into each vein, split cuffs in the midline, staple the left main bronchus.
+7. Packing: triple bags, ice outside the first; close a PFO.
+
+!fig s2_procurement_order | Original drawing for these notes of the shared heart-lung sequence and timings in TSRA Clinical Scenarios ch. 19.
+
+**Curveballs.**
+- If AF at 142 drops the systolic to 80, then synchronised cardioversion with internal paddles rather than drugs; short-acting beta-blocker for troublesome sinus tachycardia; no digoxin; VF needs immediate internal defibrillation; new AF may mean missed heart disease.
+- If the LV distends after the clamp, then check the vent and put a sucker in; if it persists, stop cardioplegia, release the clamp, decompress by hand, re-clamp and add a vent.
+- If PaO2 is 102 on FiO2 0.4, then bronchoscope (tube in the right main bronchus), withdraw it, re-test on FiO2 1.0 (318: proceed).
+- If the left lung blanches more, then the PA cannula is too near the bifurcation: turn it or aim it at the valve; add ice.
+- If pus re-pools in the right lower lobe, then acceptable for a bilateral transplant if gases and lungs look good; not for a single or unstable recipient; decline for poor compliance or consolidation.
+- If the right upper lobe bronchus arises above the carina (pig bronchus), then check the tube and call the implanting team.
+- If the abdominal team finds a pancreatic neuroendocrine tumour, then decline the lungs. Extended criteria: age over 60, treated low-risk cancers, over 20 pack-years, previous cardiothoracic surgery, treatable infection such as HCV, drowning or hanging with good gases.
+- If asked about venting, then appendage (easy, but thin and near the circumflex; must be repaired; the only option for heart-lung blocks), interatrial groove (no repair; needs dissection), posterior atrial wall, right superior vein or right pleura (heart-only retrieval).
+- If asked about DCD, then death after 2 to 5 minutes of absent circulation; withdrawal to cardioplegia under 30 minutes; easiest with a shared site or extracorporeal support; EVLP for assessment.
+
+**Pearls and pitfalls.**
+- Agree vents, cuffs and IVC level with every team; heparinise; never clamp before venting.
+- Do not back-wall the aorta; aim for a firm root and a soft LV.
+- Bronchoscope every lung donor; leave the trachea-oesophagus plane alone until excision.
+
+**Where the notes differ.**
+- DCD: 2 to 5 minutes here; Cardiac 15 (AoMRC Code of Practice 2025) requires at least 5 minutes, and "DCD hearts, normothermic regional perfusion and ex situ perfusion" describes the UK routes (NRP or Organ Care System).
+- Heparin 30,000 units here; 250 to 300 units/kg in this tab's TSRA ch. 20 section. Prostaglandin minutes before the clamp here; under 1 minute there.
+- Flush: about 4.6 L antegrade and 250 mL per vein retrograde here; 3 to 4 L and 500 mL per vein there. Final recruitment 60% tidal volume here; gentle Valsalva there.
+- UK selection and allocation: "UK lung transplant selection and allocation (NHSBT)" and Cardiac 15.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 19, "Thoracic organ procurement", by Rebecca Phillip, Rajasekhar Malyala and Suresh Keshavamurthy, pp. 154 to 173 (Tobin's uploaded copy, read in full). The lung donor is printed as 163 cm and 153 kg with a BMI of 26, which do not agree. Suggested readings (Pasque 2010; Powner 2006; Dorent 2018; ISHLT curricula 2017; Loor 2016; Cohn and Adams 2018; Orens 2003; de Perrot 2005; Shigemura 2009; Tane 2017): cited by the chapter; not read.
+
+## Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)
+
+Added 18 December 2026. Tests selection, single against bilateral, the implant sequence, support strategy, and the classic early problems: poorly procured grafts, size mismatch, primary graft dysfunction and acute rejection.
+
+**The case.** A 58-year-old woman with severe COPD and a remote 50 pack-year history: FEV1 25% predicted, PaCO2 55 mmHg, no other organ failure, recent negative lung cancer screening. Listed; two months later a suitable brain-dead donor is offered for a bilateral transplant.
+
+**What the examiner wants, in order.**
+1. Selection: life-limiting disease beyond medical help, no active infection or cancer, adequate nutrition, motivation and support. Indications (the chapter's shares): obstructive disease (COPD, alpha-1 antitrypsin) 37%, ILD 30%, bronchiectasis mostly CF 19%, PAH 4%. Referral triggers in the chapter: COPD with marked hypoxia or hypercapnia, FEV1 under 25% or secondary pulmonary hypertension; ILD with exertional hypoxia, FVC or DLCO under 60%, or a 10% fall in 6 months; bronchiectasis with hypercapnia, oxygen dependence, FEV1 under 30% or frequent admissions; PAH with RA pressure over 15 mmHg, failed vasodilators or falling exercise capacity. Contraindications: irrecoverable other organ failure, active cancer, active addiction, chronic active HBV, HCV or HIV.
+2. Work-up: full history (exposures, sensitisation, substances), transplant pulmonology, psychosocial assessment; US listing order by the Lung Allocation Score.
+3. Donor: DBD and DCD give similar results; PaO2 over 300 on FiO2 1.0 and PEEP 5, clear film, size match, bronchoscopy with culture. EVLP for marginal (especially DCD) lungs: Steen perfusate at up to 40% of cardiac output, warmed to 32 °C, protective ventilation, serial perfusate gases; the Organ Care System is the portable alternative.
+4. Single or bilateral: bilateral is the majority and appears to give better long-term survival (no RCT); single is shorter and serves two recipients from one donor; best for older ILD patients, especially with asymmetric lungs; never for suppurative disease (CF, bronchiectasis).
+5. Implant: double-lumen tube, TOE. Bilateral anterolateral thoracotomies in the fourth space (third for a small ILD chest), tying both internal mammaries; clamshell for concomitant cardiac surgery, cardiomegaly or a small chest. Remove the worse lung first: careful adhesiolysis; protect phrenic, vagus and recurrent laryngeal nerves; staple the PA beyond the truncus anterior (right) or first upper lobe branch (left) and the veins at their secondary branches; cut the bronchus above the upper lobe. Trim the donor bronchus to one ring above the upper lobe take-off (it then relies on PA collaterals).
+6. Anastomoses: bronchus with running 4-0 PDS (one suture membranous, one cartilaginous), covered by peribronchial tissue, pericardium or omentum; PA with running 5-0 Prolene; atrial cuff from the recipient vein stumps, 4-0 Prolene intima to intima; de-air by partial inflation and brief PA release before tying. Repeat; drains; close; single-lumen tube and bronchoscopy of the anastomoses.
+7. Support: some centres use routine intraoperative ECMO (heparin about 50 U/kg, ACT 180 to 200 s), others selective bypass for intolerance of one-lung ventilation, refractory hypoxaemia, pulmonary hypertension or poor exposure; data are equivocal.
+8. ICU: protective weaning, diuresis for 48 hours; induction with antithymocyte globulin or a monoclonal antibody; maintenance calcineurin inhibitor, antiproliferative and steroid.
+
+**Curveballs.**
+- If the donor's best PaO2 is 290 with a right infiltrate and secretions, then marginal lungs (only 15 to 20% of donor lungs are used): ECMO from before implantation, continued if needed; EVLP or OCS for DCD lungs.
+- If the donor is HCV positive, then transplant and start a four-week antiviral course within hours; the chapter reports cure in essentially all.
+- If a pig bronchus is found, then oversew it if segmental; if lobar, donor lobectomy or a modified anastomosis including it.
+- If the left veins come with no atrial cuff, then rebuild one with donor pericardium (or patch a short cuff); a small right PA tear near the cut end is usually trimmed away; proximal defects need primary or pericardial patch repair.
+- If the grafts are too big for an ILD chest, then expect low output after closure; back-table lobectomy, or staple off the lingula or middle lobe.
+- If at 36 hours a CF recipient has bilateral infiltrates and P/F 250, then PGD grade 2 (about 25% of recipients; ischaemia-reperfusion): diuresis, lung-protective ventilation, inhaled vasodilators.
+- If at two months there is fever, hypoxia, leucocytosis and infiltrates with negative cultures, then acute rejection until proven otherwise: transbronchial biopsy (peribronchial lymphocytes and macrophages), pulsed steroids and taper; seldom fatal but predicts bronchiolitis obliterans. Antibody-mediated rejection: biopsy plus rising donor-specific antibodies (Luminex), treat with rituximab and plasma exchange.
+
+**Pearls and pitfalls.**
+- Psychosocial assessment is part of candidacy.
+- Good atrial cuff at retrieval; short bronchus at implant; cover it.
+- Start with the worse lung.
+
+**Where the notes differ.**
+- PGD grading: the chapter prints grade 0 as P/F over 300 without infiltrates and gives no time points; this tab's "Primary graft dysfunction after lung transplant: ISHLT 2016 definition" grades by oedema plus P/F at T0 to T72, counts ECLS for hypoxaemia as grade 3, and the notes elsewhere give PGD in about 30% ("Donor, operation and aftercare") against the chapter's 25%.
+- Referral thresholds: the chapter's ILD triggers (FVC or DLCO under 60%) and COPD trigger (FEV1 under 25%) differ from "Lung transplant referral and listing by disease (ISHLT 2021)" (ILD: FVC under 80% or DLCO under 40%; COPD: BODE and related criteria).
+- Allocation: the chapter uses the US Lung Allocation Score; the UK uses NHSBT super-urgent, urgent and non-urgent tiers ("UK lung transplant selection and allocation (NHSBT)").
+- HCV-positive donors are new to the notes.
+- Bronchial length one ring above the upper lobe take-off: consistent with "Lung implantation technique, part 1"; the TSRA Review ch. 20 section says about two rings.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 20, "Lung transplantation" (printed "Lung Tranplantation"), by Nathan Haywood, J. Hunter Mehaffey and Alexander S. Krupnick, pp. 174 to 180 (Tobin's uploaded copy, read in full). Shares and PGD incidence carry no specific reference; suggested readings (Brown, Puri and Patterson 2016; Camp and Mentzer 2015; Bharat and Patterson 2015; Hayanga and D'Cunha 2014; Puri 2015; Woolley 2019, NEJM): cited by the chapter; not read.

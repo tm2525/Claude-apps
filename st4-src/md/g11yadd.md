@@ -220,3 +220,174 @@ Added 24 November 2026 from (1) Venkatesh P, Evans AT, Maw AM, et al. Predictors
 Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
 
 - **AATS Ebstein anomaly consensus documents** (2024, neonates and infants; 2025, children and adults; both J Thorac Cardiovasc Surg; first author of the consensus presentation Konstantinov IE). New. Affects the Ebstein rows, which cite no AATS Ebstein document. Add as the surgical consensus to read (cone repair timing, neonatal strategy). Source: [AATS event page](https://www.aats.org/events/the-aats-2025-expert-consensus-document-management-of-ebstein-anomaly-in-children-and-adults). How read: AATS event page only. No recommendations were read.
+
+## Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)
+
+Added 18 December 2026. Tests spell management, timing of repair, the steps of repair and the classic intraoperative problems (coronary across the RVOT, residual VSD, TR).
+
+**The case.** A 6-month-old with recurrent cyanotic episodes; after the spell settles, room-air saturation is 75%. Echo shows tetralogy.
+
+**What the examiner wants, in order.**
+1. Differential for cyanosis with right-to-left shunting: TGA, truncus, TAPVC, tricuspid atresia; less often Ebstein or pulmonary atresia; non-cardiac (lung disease, hypoventilation, methaemoglobinaemia). Today almost all are diagnosed before or just after birth.
+2. Signs: ejection murmur at the left upper sternal edge, single S2, RV heave; look for syndromic features.
+3. Tests: CXR (boot shape, oligaemia), ECG (right axis, RVH). Echo: anterior malalignment VSD, override, RVOT obstruction, RVH; right arch (25%), coronary course and big conal branches, ASD or PFO, extra VSDs, PA sizes. Catheter or CT only for collaterals or unclear PAs. Genetics: 22q11, trisomy 21.
+4. Spell: oxygen, fluid bolus, morphine or sedation, knee-chest position, IV beta-blocker, phenylephrine (raise SVR).
+5. Timing: a spell or saturation under 80% means operate now; at 6 months, complete repair. Stable neonates at 80% or more can wait; elective repair at 4 to 6 months (before 1 year). Neonatal complete repair against shunt or ductal stent first is institution-dependent.
+6. Repair: sternotomy, bicaval, 25 to 28°C. Take down shunts, ligate the duct; look for coronaries crossing the RVOT; vent through the right superior pulmonary vein. Transatrial: retract the tricuspid leaflets, divide obstructing muscle bundles, patch the VSD (treated pericardium, PTFE or Dacron). The inferior muscle bar usually protects the conduction tissue, but with perimembranous extension the posteroinferior rim is exposed. Close the ASD or leave a PFO as a pop-off if RV dysfunction is expected. Commissurotomy (valve is often bicuspid and small); if the annulus is too small, divide the anterior leaflet and place a transannular patch from MPA onto the infundibulum, kept as small as possible. RV pressure up to two-thirds systemic is generally tolerated.
+
+**Curveballs.**
+- If the LAD (from the RCA) or a big conal branch crosses where the transannular incision should go (3 to 5%): transatrial route, a ventriculotomy above or below the vessel, or a double outflow: native RVOT plus an RV-PA conduit (homograft or bovine jugular) arising below the coronary.
+- If TOE after bypass shows a residual VSD: leave under 2 mm; close over 3 mm (many close over 2 mm), weighing another clamp; tolerated less well after tetralogy repair. Look posteroinferiorly, around big chordae, and at the anterior septum-to-aorta junction; TOE separates a patch leak from a muscular defect.
+- If TOE shows severe TR: usually trapped chordae or a distorted anteroseptal commissure; a stitch closing the commissure often fixes it; severe TR should be addressed.
+- If low output with good systolic function: restrictive RV; inotropes, diuretics; settles within 72 h.
+- If JET: cool to 35°C, correct electrolytes, sedation and analgesia, amiodarone, atrial overdrive pacing; dexmedetomidine may prevent it. Check pacing wires before closing.
+- If a 2-week-old has tetralogy and biliary atresia: think Alagille (JAG1 or NOTCH2). Shunt or ductal stent (some repair); expect repeated PA interventions.
+- If a newborn with absent pulmonary valve is in respiratory failure with huge PAs compressing the airways: repair aimed at the airway: plicate the branch PAs, Lecompte to bring them in front of the aorta, usually a competent valve; expect residual tracheobronchomalacia. Mild cases: elective repair at 3 to 6 months.
+
+**Pearls and pitfalls.**
+- Commonest cyanotic lesion. Operative mortality should be under 2%; late survival over 90% at 25 to 35 years.
+- Trend toward valve preservation even at the cost of some residual gradient; transatrial-transpulmonary avoids ventriculotomy, though short-term benefit over a limited ventriculotomy is unproven.
+- Free PR is the main late problem (RV failure, VT, sudden death); most eventually need PVR (ch. 87 case in g3).
+
+**Where the notes differ.**
+- Transannular patch threshold: the chapter gives no Z-score; g11, "Tetralogy of Fallot (TSRA ch. 98)" and its later additions, give Z below −2 traditionally, valve-sparing to about −2 to −2.5 (or −3) and patch below −3. No conflict, the notes add detail.
+- Timing (4 to 6 months, operate for spells or saturation under 80%) consistent with g11, "Tetralogy of Fallot (TSRA ch. 98)".
+- Spell treatment: chapter adds morphine, knee-chest and beta-blocker to the notes' list. Additive.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 74, "Tetralogy of Fallot", by Heidi Reich and Richard Kim, pp. 583 to 588 (Tobin's uploaded copy, read in full).
+
+## Viva case: pulmonary atresia, VSD and MAPCAs (TSRA Clinical Scenarios ch. 75)
+
+Added 18 December 2026. Tests work-up of MAPCAs, the four strategies, and the flow study for VSD closure.
+
+**The case.** A 6-month-old, 5 kg boy with repeated chest infections and failure to thrive after pneumonia needing ventilation; tachypnoeic, loud P2 and a continuous murmur. CXR cardiomegaly; echo dilated RA, RV and PAs, suprasystemic PA pressure by TR jet (111 mmHg); multiple MAPCAs on CT.
+
+**What the examiner wants, in order.**
+1. Differential for cyanotic disease with RVOT obstruction: tricuspid atresia, PA with intact septum, DORV or double-inlet LV with atresia, congenitally corrected TGA with VSD and atresia.
+2. Background: PA-VSD is 1 to 2% of congenital heart disease; flow is duct-only in 35 to 70%, MAPCAs in 30 to 65%. Associations: 22q11 (DiGeorge), VATER, Alagille; ASD, coronary anomalies, left SVC, retroaortic innominate vein. MAPCAs come from failed fusion of the sixth arches with the lung-bud plexus.
+3. Tests: CXR may show over- and under-perfused areas in the same patient. Echo diagnoses PA-VSD (even prenatally) but not the sources of flow; no duct suggests MAPCAs. Catheter is central: pressure in each collateral, flow to each segment, pulmonary vein wedge angiography to find true PAs (absent in 10 to 30%), dual-supply segments, and the neopulmonary artery index (sum of indexed areas of the vessels to be unifocalised; over 200 mm²/m² suits VSD closure). CT or MRI to plan.
+4. Medical: prostaglandin if duct-dependent; vasopressors to drive flow through stenotic MAPCAs; digoxin and diuretics if unrestricted MAPCAs flood the lungs. Catheter: coil duplicate supply, balloon stenoses.
+5. Strategy: early single-stage unifocalisation is preferred (less RVH, no spells); goal is low RV afterload by maximising pulmonary cross-section. Four routes: (a) one-stage unifocalisation plus intracardiac repair (good-size MAPCAs, healthy distal bed, reachable stenoses); (b) one-stage unifocalisation plus aorta-to-neo-PA shunt (small MAPCAs and distal bed; some fenestrate the VSD); (c) aortopulmonary window (small true PAs supplying most segments; ligate the collaterals to the true PAs); (d) staged unifocalisation through thoracotomies when distal stenoses cannot be reached from the front.
+6. Operation (a): sternotomy; open both pleurae anterior to the phrenics; find upper descending aortic MAPCAs between SVC and aorta and through the transverse sinus; ligate and unifocalise off bypass, checking saturation after each, then partial bypass and cool to 25°C when cyanosis is no longer tolerated. Valved aortic homograft RV-PA conduit, distal end first. Clamp, cardioplegia, intracardiac repair. Flow study if doubtful: perfuse the neo-PA at at least one cardiac index; mean PA pressure 25 mmHg or less predicts that infants will tolerate VSD closure. Unclamp, proximal conduit, wean, monitor aortic, PA and atrial pressures.
+
+**Curveballs.**
+- If a shunt is chosen: PTFE from ascending aorta to neo-PA, erring larger for growth but watching for flooding.
+- If an aortopulmonary window: clamp branch PAs, divide the MPA close to the infundibulum, anastomose to the ascending aorta without kinking the RPA; watch diastolic pressure and saturation.
+- If staged: thoracotomy in the 4th or 5th space, worse side first; place the neo-PA as centrally as possible and shunt it from aorta or subclavian.
+- If post-op lungs are stiff or bleed: reperfusion injury and bronchospasm; permissive hypercapnia, avoid high peak pressures, prolonged ventilation or VV ECMO; bronchoscopy for airway bleeding.
+- If the VSD was left open: catheter later; Qp:Qs over 2 suggests closure will be tolerated; if lower, look for unrelieved stenoses.
+
+**Pearls and pitfalls.**
+- Lung perfusion scan before discharge, then echo and scans; catheter at 3 to 6 months; many need further PA arterioplasty or ballooning.
+- Spectrum: duct-fed confluent PAs (treat like tetralogy) through to MAPCA-only lungs.
+- Early single-stage repair limits RVH and spells.
+
+**Where the notes differ.**
+- VSD closure threshold: chapter gives mean PA 25 mmHg or less on the flow study and an index over 200 mm²/m²; g11, "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)", gives under 25 mmHg; the notes' FRCS Atlas line gives an RV/LV pressure ratio below 0.7 (marked unchecked). Both stated.
+- Timing: g11 gives 3 to 6 months after stabilisation; chapter says early single-stage. Consistent.
+- Strategy-by-anatomy table consistent with g11.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 75, "Major Aortopulmonary Collateral Arteries (MAPCAs)", by David Blitzer and Damien LaPar, pp. 589 to 595 (Tobin's uploaded copy, read in full).
+
+!fig s8_mapca_strategy | PA-VSD with MAPCAs: from catheter findings to the four surgical strategies and the flow-study test for VSD closure. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 75.
+
+## Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)
+
+Added 18 December 2026. Tests the neonatal pathway, the switch, repairs for LVOT obstruction, and coronary ischaemia after the switch.
+
+**The case.** A 3.2 kg term boy, deeply cyanosed at birth (no antenatal care), started on PGE1 and transferred. Echo: posterior bifurcating vessel from the LV, anterior aorta from the RV, open duct, small restrictive ASD, intact septum.
+
+**What the examiner wants, in order.**
+1. Differential at birth: TGA, tetralogy, truncus, Ebstein, TAPVC, single ventricles (HLHS, tricuspid atresia), DORV, pulmonary atresia or stenosis.
+2. Echo: great arteries parallel on long axis, both semilunar valves in one short-axis cut ("double barrel"), early-branching vessel from the LV; VSDs, relative valve sizes, coronary origins. CXR "egg on a string"; ECG often normal at birth. Catheter only for septostomy or other intervention.
+3. Physiology: parallel circulations; survival depends on mixing at atrial, ventricular or ductal level (usually two levels needed). IVS 50%, VSD 25%, VSD with PS 25%.
+4. Medical: PGE1 at once; balloon atrial septostomy within hours when mixing is inadequate (deliver antenatally diagnosed babies where it can be done). Stabilise for a few days in ICU, then switch.
+5. Indications by type: TGA/IVS: switch in the early neonatal period; after 4 to 6 weeks, check LV mass and posterior wall thickness; if marginal, band (with or without shunt) to retrain, or switch with ECMO or VAD backup (now more common). TGA/VSD: switch with VSD closure in the neonatal period unless fixed pulmonary vascular disease. TGA/VSD/PS: resectable focal PS allows a switch; otherwise Bex-Nikaidoh, REV or Rastelli. Arch obstruction: repair at the same operation.
+6. Switch steps: inspect coronaries first (normal commonest; next commonest circumflex from RCA); harvest pericardium; distal aortic cannula, bicaval; mild or no hypothermia (no DHCA for simple or VSD types); doubly ligate and divide the duct; LA vent; mobilise PAs to the hila; clamp, antegrade cardioplegia; close VSD through the tricuspid (avoid the transarterial route, which risks neoaortic AR); partly close the ASD; transect both great arteries above the valves; Lecompte; excise buttons and transfer to the neoaortic root without twist, kink or tension (or a closed technique after the neoaortic anastomosis); neoaorta to ascending aorta; pericardium into the button defects; neopulmonary root to the PA bifurcation (can be done off clamp); de-air on TOE.
+
+**Curveballs.**
+- If ST changes, instability and poor LV function after bypass: coronary insufficiency (twist, tension, stenosis or dissection) unless protection was poor. Options: redo the button (usually needs the PA anastomosis taken down and re-arrest), proximal pericardial patch arterioplasty, CABG with an internal thoracic artery, or a stent in bigger patients. Prevention is the treatment.
+- If asked Rastelli against REV: Rastelli baffles LV to aorta through the VSD plus a valved RV-PA conduit (mortality 10 to 29%; conduit and subaortic reoperations; LV dysfunction). REV resects the conal septum for a short, straight tunnel and joins the PA directly to the RV after Lecompte (mortality under 5%, preserved LV, little subaortic stenosis).
+- If asked the Bex-Nikaidoh: translocate the harvested aortic root posteriorly over the opened LVOT, reimplant coronaries, rebuild the RVOT from PA or homograft; for moderate pulmonary hypoplasia with a non-committed VSD.
+- If functional LVOTO with IVS: septum bowing into the low-pressure LV outflow; usually settles after the switch, occasionally becomes fixed.
+
+**Pearls and pitfalls.**
+- Switch 30-day mortality 1.6%; long-term survival over 95% with normal LV. Follow for proximal coronary stenosis, supravalvar PS, neoaortic root dilatation and AR.
+- Mixing usually needs two levels.
+- Coronaries: usual pattern about 60%; about a third loop in front of or behind the great arteries; single-sinus and intramural variants are hardest.
+
+**Where the notes differ.**
+- Prevalence: chapter 9.9% of all congenital heart disease; g11, "Transposition of the great arteries", gives 3 to 5% (and 15 to 20% of neonatal cyanotic disease). Both stated.
+- REV mortality: this chapter gives under 5%; ch. 82 of the same book gives 18% (for DORV-TGA type). Different series; not resolved.
+- Otherwise consistent with g11, "Transposition of the great arteries".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 80, "Transposition of the great arteries", by Mallory Hunt and J. William Gaynor, pp. 622 to 630 (Tobin's uploaded copy, read in full).
+
+!fig s8_tga_pathway | Neonatal TGA by subtype: PGE1 and septostomy, then switch, retraining, or Rastelli, REV and Bex-Nikaidoh when there is LVOT obstruction. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 80 (REV figure from ch. 82).
+
+## Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)
+
+Added 18 December 2026. Tests when to operate, how to grade the anatomy, the cone repair step by step, and options when two-ventricle repair will fail.
+
+**The case.** A 10-year-old boy, diagnosed as a neonate and managed medically, now more cyanosed, with palpitations and faints. ECG pre-excitation; severe cardiomegaly; echo large atrialised RV, severe TR, displaced valve with a long anterior leaflet, rudimentary septal leaflet, secundum ASD.
+
+**What the examiner wants, in order.**
+1. Symptoms mean the valve has progressed. Cyanosis comes from right-to-left flow across a PFO or ASD. Neonatal differential: the other cyanotic lesions.
+2. Tests: polycythaemia; ECG RBBB, right axis, pre-excitation 15% (AVNRT 1 to 2%); CTR over 0.65. Echo is the key: LV function, RA and RV size, annulus, atrialisation, TR and RVOT obstruction, atrial shunt, leaflet tethering, septal leaflet displacement, anterior leaflet mobility, fenestrations. Catheter rarely (provokes arrhythmia; only to exclude high PVR). MRI for volumes and complex or redo cases.
+3. Grade it. Carpentier A (small atrialised chamber, normal anterior leaflet) to D (nearly the whole RV atrialised, adherent anterior leaflet, severe RVOTO). GOSE (Celermajer) ratio of RA plus atrialised RV to functional RV plus left heart in diastole: grade 1 under 0.5, 2 0.5 to 0.99, 3 1.0 to 1.49, 4 over 1.5; grades 3 and 4 predict high mortality (44 to 100%).
+4. Indications: NYHA III or IV; progressive RV dilatation with severe TR or CTR 0.65 or more; cyanosis; paradoxical embolism; atrial or ventricular arrhythmia. Operate before either ventricle fails.
+5. Plan: preoperative EP mapping and ablation of pathways; close the ASD (fenestrated); correct other lesions; arrhythmia surgery (cryoablation, right or biatrial maze); repair rather than replace; plicate the atrialised RV; reduce the RA; avoid coronary sinus, RCA and conduction tissue.
+6. Cone: sternotomy, bicaval, 32 to 34°C, clamp. Oblique atriotomy; vent via the ASD. Incise the anterior leaflet at 12 o'clock a few mm from the true annulus and continue clockwise; delaminate anterior and posterior leaflets off the RV, keeping leading-edge chords. Fenestrate any linear muscular attachment of the leading edge. Mobilise the septal leaflet if there is tissue. Rotate the complex clockwise and sew its septal edge to the septal leaflet (interrupted 5-0 or 6-0) to make a 360° cone. Plicate the atrialised RV internally (watch RCA branches). Posterior annuloplasty with or without a ring; attach the cone to the true annulus with shallow bites near the AV node. Test with the PA occluded; fenestrated ASD closure; reduce the RA. Support with dopamine, milrinone, nitric oxide.
+
+**Curveballs.**
+- If a neonate is in right heart failure with CTR over 0.80: intubate, paralyse, inotropes, PGE, lower PVR (hyperventilation, alkalosis, nitric oxide); wean PGE as PVR falls and delay surgery unless the ventricle deteriorates or there is anatomical or functional pulmonary atresia. Neonatal indications: refractory failure, severe cyanosis, GOSE 3 or 4 with mild cyanosis, CTR over 0.80, severe TR with persistent failure.
+- If two ventricles cannot do it: 1.5-ventricle repair (add a bidirectional Glenn) for RV dysfunction or a small effective orifice; in neonates Starnes (fenestrated RV exclusion, enlarged atrial septum, shunt) toward Fontan; transplant rarely.
+- If the repair fails: re-repair; in children moderate TR beats replacement. If replacing, use a bioprosthesis; leave the coronary sinus draining to the RV if there is no room above the AV node; move the suture line above the annulus posterolaterally to protect the RCA.
+- If arrhythmias: ablate pathways and AVNRT at surgery when not treatable by catheter; right or biatrial maze for AF or flutter.
+
+**Pearls and pitfalls.**
+- Present with cyanosis, palpitations and arrhythmia; CTR over 0.65 is the classic film.
+- Leaflet morphology, RVOT obstruction and atrialisation guide the operation; the cone is the standard two-ventricle repair.
+- Late operation after ventricular decline carries much higher mortality.
+
+**Where the notes differ.**
+- Pre-excitation frequency: chapter 15%; g11, "Ebstein anomaly: pre-excitation figure", gives 15 to 25%. Compatible.
+- GOSE grades and CTR thresholds (0.65 adults and older children, 0.80 in neonates) consistent with g11, "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair" (grade 3 44%, grade 4 50% early mortality there; chapter 44 to 100%).
+- Adult indications (2025 ACC/AHA) are in g3, "American guideline (ACC/AHA ACHD 2025), part 6".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 81, "Ebstein's anomaly", by Stephanie Nguyen and Damien J. LaPar, pp. 631 to 636 (Tobin's uploaded copy, read in full). Dearani 2008 and Da Silva 2007 and 2012 (cone repair) are cited by the chapter; not read.
+
+## Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)
+
+Added 18 December 2026. Tests DORV classification by VSD position, the tunnel repair, which repair suits each type, and Taussig-Bing with or without pulmonary stenosis.
+
+**The case.** A 36-week, 3 kg girl, saturation low 80s at birth, antenatal DORV of tetralogy type; needed prostaglandin for two weeks, then went home. At 5 months (4.3 kg): side-by-side great arteries, large subaortic anteriorly malaligned VSD, anterior conal deviation with multilevel RVOTO, pulmonary annulus about 5 mm (Z −2.9), clear LV-to-aorta path.
+
+**What the examiner wants, in order.**
+1. DORV is a description, not one lesion: both arteries arise wholly or mostly from the RV; arterial and AV valves are usually discontinuous; AV concordance in 85 to 90%; LAD from RCA in 5 to 25%. Differential spans TGA, tetralogy, VSD with override, truncus, pulmonary atresia or stenosis.
+2. Classify by the VSD: subaortic about 50%; subpulmonary (Taussig-Bing) 30%, coarctation in about 80%; doubly committed about 10%; non-committed 10 to 20%. The VSD is unrestrictive in about 90%. STS-EACTS types: VSD, TOF, TGA, remote VSD, AVSD.
+3. Physiology: VSD and remote types flood the lungs (heart failure, little cyanosis); TOF type is cyanosed; TGA type streams LV blood to the PA (cyanosis plus failure).
+4. Tests: ECG right axis, RVH; CXR plethora or clear fields; TTE for VSD size, number, site and commitment, great artery relations, valve continuity, AV valves; catheter for coronaries, peripheral PA stenosis or pulmonary vascular disease.
+5. Decision: diagnosis is an indication for complete repair, as early as anatomy allows. Contraindications to two-ventricle repair: significant ventricular hypoplasia, severe AV valve disease or straddling, very remote or multiple VSDs, fixed pulmonary vascular disease.
+6. TOF type (this case), by about 6 months (shunt first if very cyanosed): through the tricuspid, ventriculotomy as needed; resect the infundibular os and obstructing muscle; valvotomy only if annulus and PAs are normal, otherwise transannular patch; valved conduit if a coronary crosses just below the annulus; close the VSD as a tunnel to the aorta.
+7. Tunnel technique: enlarge a restrictive VSD anterosuperiorly or by wedge resection; resect bundles for a straight path; PTFE patch or tailored tube, about two-thirds of the aortic circumference, from the lower VSD edge to the top of the aortic annulus, sewn posteriorly to the septal tricuspid leaflet base (away from conduction tissue); patch the ventriculotomy so the tunnel does not obstruct the RVOT. Risks: heart block, tunnel obstruction, residual VSD, subaortic stenosis, RVOTO.
+
+**Curveballs.**
+- If DORV-VSD type: tunnel repair in early infancy before pulmonary vascular disease; 15-year survival about 95%.
+- If Taussig-Bing without PS: neonatal switch (first week) with the VSD tunnelled to the PA (neoaorta); high aortic and low PA transection for Lecompte. With arch obstruction: divide duct and isthmus, excise coarctation and ductal tissue, direct partial anastomosis plus homograft patch to arch and ascending aorta. Mortality 3 to 15% (higher with arch disease); 10-year survival about 85%, 10% reoperation.
+- If Taussig-Bing with PS: no switch (the neoaortic valve would be stenotic). Rastelli (20-year survival only 50 to 60%), REV (hospital mortality 18% in the series quoted; RV normal in 83% beyond a year) or Nikaidoh (0 to 10%; for coronaries crossing the RVOT, inlet VSD, straddling or small RV).
+- If remote VSD: tunnel to aorta if the tricuspid-pulmonary distance allows, otherwise switch with tunnel to the PA; early infancy; mortality about 6 to 7%. Single ventricle route (shunt or band, Glenn at 6 months, TCPC by 3 to 4 years) for hypoplasia or straddling.
+- If side-by-side arteries with subpulmonary VSD: Kawashima tunnel from LV to aorta behind the PA (not if the arteries lie front-to-back).
+
+**Pearls and pitfalls.**
+- Sew along the aortic annulus, not onto muscle bars.
+- Low threshold for a ventriculotomy; malaligned VSDs are hard transatrially.
+- In TGA-type switches the RCA button often carries the LAD or circumflex: place it high and interdigitate it into the aortic suture line.
+- RV-PA heterograft conduits: about 50% free from reoperation at 10 years.
+
+**Where the notes differ.**
+- Consistent with g11, "Double outlet right ventricle"; the chapter adds STS-EACTS types and tunnel dimensions.
+- REV hospital mortality here 18% against under 5% in ch. 80; see that case.
+- Note that g12's "Kawashima operation" section is the cavopulmonary (interrupted IVC) Kawashima; this chapter's Kawashima is the DORV intraventricular tunnel. Same name, different operations.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 82, "Double outlet right ventricle", by Aditya Sengupta and Raghav A. Murthy, pp. 637 to 645 (Tobin's uploaded copy, read in full).

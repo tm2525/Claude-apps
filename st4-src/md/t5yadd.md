@@ -250,3 +250,119 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **TNM 9th edition for thymic epithelial tumours** (IASLC proposal: Ruffini et al. J Thorac Oncol 2023;18:1655-1671; UICC states the 9th edition includes thymus and takes effect 1 January 2026). Updated. The lines quoting ESMO 2015 (Masaoka-Koga routine, TNM optional [V, C]) are accurate as quotations of ESMO 2015 but predate UICC adoption. 9th edition changes: T1a is 5 cm or less and T1b over 5 cm; mediastinal pleura is dropped as a T descriptor; lung and phrenic nerve move to T2 (with pericardium); T3 is brachiocephalic vein, SVC, chest wall and extrapericardial pulmonary vessels; T4, N, M and the stage groups are unchanged, and stage II now includes tumours invading lung or phrenic nerve. Source: [IASLC proposal, repository PDF](https://iris.unimore.it/retrieve/4dfd3f37-d12f-4513-88ff-238c6198c467/1-s2.0-S1556086423008043-main.pdf); [UICC announcement](https://www.uicc.org/news-and-updates/25-7-announcements/9th-edition-uicc-tnm-classification-malignant-tumours-now-available). How read: the IASLC proposal paper in full text (through a summarising tool) and the UICC announcement page. The UICC book itself was not read.
 - **STS 2024 expert consensus on surgical management of thymomas.** New, title only. Listed on the STS guideline page; not read. Source: [STS guideline list](https://www.sts.org/node/8174). How read: list page (title only).
 - **ASCO SCLC systemic therapy guideline, rapid update.** New, minor. This tab says ESMO 2021 predates ADRIATIC; ASCO can be cited as the guideline that includes it: consolidation durvalumab for up to 2 years after chemoradiotherapy in limited-stage disease (strong recommendation, moderate evidence). NICE TA1099 is already in this tab. Source: [ASCO guideline page](https://ace.asco.org/guidelines/189544). How read: ASCO guideline page, stored copy.
+
+## Viva case: small-cell lung cancer found on a wedge resection (TSRA Clinical Scenarios ch. 3)
+
+Added 18 December 2026. Tests when surgery has a place in small-cell lung cancer, what staging must come first, and what to do when it does not.
+
+**The case.** A 65-year-old woman (40 pack-years, hypertension, coronary disease) had a 9 mm right lower lobe nodule; CT-guided biopsy was non-diagnostic, a VATS wedge showed small-cell carcinoma, and she was sent straight to chemoradiotherapy. She wants a second opinion three weeks later. No paraneoplastic features; PET shows mild uptake along the staple line only; sub-centimetre non-avid mediastinal nodes; brain MRI clear.
+
+**What the examiner wants, in order.**
+1. Differential before the wedge: NSCLC, small-cell, carcinoid.
+2. History: smoking (also radon and uranium mining); paraneoplastic syndromes (Cushing, SIADH, Lambert-Eaton); neurological symptoms, because brain spread is common.
+3. Staging that must be complete before surgery: whole-body PET-CT, brain MRI or CT, invasive mediastinal staging (the chapter uses cervical mediastinoscopy), lung function, bronchoscopy for endobronchial disease that would change the operation (for example a sleeve), and paraneoplastic tests if suspected.
+4. Decision: clinical stage I (T1-2a N0) small-cell in a fit patient is the exception where resection is offered. Mediastinoscopy first; if negative, completion lobectomy with lymphadenectomy; then platinum-based adjuvant chemotherapy and radiotherapy (the chapter's plan).
+5. Everyone else: platinum (cisplatin or carboplatin) with thoracic radiotherapy (45 to 50 Gy in the chapter).
+6. Prophylactic cranial irradiation for those who respond, in limited and extensive disease (the chapter cites a survival gain and fewer symptomatic brain metastases; cited by the chapter; not read).
+
+**Curveballs.**
+- If mediastinoscopy shows N2: stop; definitive platinum chemotherapy with radiotherapy.
+- If the diagnosis came from a needle biopsy: have a second pathologist review it. Small biopsies over-call small-cell: some are carcinoids, some mixed tumours with a non-small-cell component (treat mixed tumours as NSCLC and resect). A fit patient with an early, non-metastatic lesion deserves the chance of resection.
+- If unresectable (3 cm lower lobe tumour, N2, no brain metastases): platinum chemotherapy with concurrent radiotherapy; the ACCP guideline makes this first line and keeps surgery for node-negative clinical stage I (Jett 2013; cited by the chapter; not read).
+
+**Pearls and pitfalls.**
+- Always look for paraneoplastic syndromes.
+- Medical treatment is platinum chemotherapy and radiotherapy.
+- Percutaneous and endobronchial biopsies misclassify; ask for a re-read before denying surgery.
+- Surgery only for clinical stage I, proven N0, followed by adjuvant therapy.
+
+**Where the notes differ.**
+- Adjuvant treatment: chapter, chemotherapy and radiotherapy for every resected patient. Notes (Thoracic 5 "Small-cell lung cancer: treatment by stage", ESMO 2021): adjuvant chemotherapy [IV, A]; chemotherapy with radiotherapy for R1-R2 or N2 [IV, A].
+- Cranial irradiation: chapter, PCI for responders. Notes (same section): after resected stage I to II the role of PCI is not well defined and is a shared decision [V, C].
+- Limited-stage chemoradiotherapy: chapter, 45 to 50 Gy. Notes (same section): 45 Gy twice daily in 30 fractions preferred, 66 Gy daily if twice daily is not feasible, then durvalumab consolidation.
+- Mediastinal staging: chapter, mediastinoscopy. Notes: ESMO asks for pathological mediastinal staging [IV, A] without naming the test; the 2026 European endosonography guideline puts EBUS/EUS first (Thoracic 1).
+- Extent: consistent with ESMO (sublobar resection not recommended [V, E]); hence completion lobectomy after the wedge.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 3, "Small cell lung cancer", by Shair Ahmed MD and Allan Pickens MD, pp. 44 to 46 (Tobin's uploaded copy, read in full).
+
+## Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)
+
+Added 18 December 2026. Tests recognition of carcinoid from history and imaging, whether tissue is needed before operating, the extent of resection, and when nodal disease or endobronchial treatment changes the plan.
+
+**The case.** A 38-year-old woman has an incidental 1.2 cm smooth, homogeneous, well-defined central right lower lobe lesion on a trauma CT. No symptoms or comorbidity; no hilar or mediastinal nodes; nothing endobronchial at bronchoscopy; FEV1 82%, DLCO 60%.
+
+**What the examiner wants, in order.**
+1. Differential: carcinoid, mucoepidermoid tumour, large-cell neuroendocrine carcinoma, NSCLC, small-cell, metastasis.
+2. History: peripheral tumours are silent; central ones cause cough, positional wheeze, recurrent pneumonia, haemoptysis. Carcinoid syndrome (flushing, diarrhoea) nearly always means liver metastases. Bronchial carcinoid is the commonest ectopic ACTH source (Cushing syndrome). Patients are about 20 years younger than NSCLC patients.
+3. Tests: contrast CT (homogeneous, well-defined, relation to vessels, nodes). FDG PET is usually cold, which itself points to carcinoid before biopsy. Octreotide or gallium DOTATATE scanning where distant disease is a concern (central, N2, syndrome). 24-hour urinary 5-HIAA if syndrome; ACTH if Cushingoid. Lung function, because central tumours may need a sleeve or pneumonectomy. Bronchoscopy: a red-brown, mucosa-covered round lesion; biopsy is safer than once taught but be ready for bleeding. EBUS for suspicious nodes, though nodes do not stop surgery.
+4. Decision: a fit young patient with a typical picture can go to resection without a tissue diagnosis, consented for the differential. Frozen section cannot separate typical from atypical.
+5. Operation (right lower lobectomy): DLT, arterial line; VATS or open by comfort and likelihood of a sleeve; divide the ligament and send 9R; find and protect the middle lobe vein, divide the inferior vein; divide the lower lobe arterial branches; dissect the lower lobe bronchus distal to the middle lobe orifice; bronchoscopy at start and before airway division for endobronchial tumours; check the middle lobe inflates; complete the fissure; nodes; drain.
+
+**Curveballs.**
+- If the central tumour has hilar nodes: more likely atypical; EBUS to stage the mediastinum. If N2: brain MRI, abdominal CT, PET or octreotide imaging for metastases. Induction treatment can be discussed, but chemotherapy and radiotherapy work poorly; without distant disease, resection is still the best curative option.
+- If 70 years old with a central carcinoid-like lesion and mediastinal nodes: age over 50 and central site favour atypical; EBUS (final histology, not frozen, gives the grade); metastatic work-up; many resect first, then consider adjuvant platinum-based (small-cell type) chemotherapy.
+- If a 65-year-old has a pedunculated endobronchial typical carcinoid with no extraluminal extension or nodes: bronchoscopic resection is an option, with lifelong bronchoscopy, CT and EBUS surveillance and a risk of stricture; not for atypical tumours. Cryotherapy or laser help, also for palliation. A parenchyma-sparing bronchial sleeve gives a clear margin and a durable cure.
+- If a 19 mm carcinoid sits at the right upper lobe orifice (ch. 4): sleeve lobectomy; nodal disease does not stop resection.
+
+!fig s1_carcinoid_choice | Bronchial carcinoid: the chapter's decision points (site, nodes, age, endobronchial shape) with the ENETS 2025 grades already in these notes beside them. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 5
+
+**Pearls and pitfalls.**
+- Typical: neuroendocrine morphology, under 2 mitoses per 10 HPF, no necrosis; atypical: 2 to 10 mitoses with necrosis or disrupted architecture (the chapter's wording).
+- PET-negative, well-demarcated, homogeneous lesions in younger patients suggest carcinoid; peaks at 30 to 39 and 50 to 59.
+- No carcinoid syndrome from a bronchial primary unless it has spread.
+- Surgery is the treatment even with N2; long-term results are good, and some series find nodes and size do not shorten survival.
+- If chemotherapy is needed, use small-cell regimens; radiotherapy is rarely useful.
+
+**Where the notes differ.**
+- Grading: chapter, mitoses per 10 HPF, atypical needing 2 to 10 mitoses together with necrosis or disrupted architecture. Notes (Thoracic 5 "Typical and atypical carcinoid: mitotic count, Ki-67 and the small biopsy"): WHO counts per 2 mm²; atypical is 2 to 10 mitoses and/or necrosis; a small biopsy should be reported as "carcinoid, NOS".
+- Extent: chapter, typical carcinoid can have a sublobar resection. Notes (Thoracic 5 "ST4 course slides: typical carcinoid in the airway", ENETS 2025): anatomical resection with standard node dissection for most [3, A]; wedge or segment only considered in stage I typical carcinoid and special groups [5, C].
+- Imaging: chapter, somatostatin imaging selectively. ENETS 2025: multiphase CT plus somatostatin receptor PET for staging [2, B], FDG PET when receptor uptake is low [3, B].
+- Endobronchial treatment: notes (same section, Reuling 2022) found that purely intraluminal tumours under 20 mm did well and that histological grade did not predict outcome; TSRA Review ch. 14 in the notes keeps bronchoscopic treatment for the inoperable. The chapter sits between these.
+- Adjuvant: chapter, small-cell regimen if needed. ENETS: not for most R0 disease; consider for pN2 atypical [4, C].
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 5, "Pulmonary carcinoid", by Ian C. Bostock MD and Mara B. Antonoff MD (adapted from the 1st edition chapter by Shair Ahmed and Allan Pickens), pp. 57 to 61 (Tobin's uploaded copy, read in full).
+
+## Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)
+
+Added 18 December 2026. Tests a compartment-and-age approach, who needs tissue first, thymectomy and postoperative crisis, then germ cell tumour, lymphoma, cysts and a neurogenic tumour as alternative stems.
+
+**The case.** A 61-year-old man with exertional chest pain, dry cough, malaise and over 4.5 kg weight loss has a 4.5 by 5 cm anterior mediastinal mass on CT. On questioning: weakness worse at the end of the day, ocular symptoms and increasing breathlessness; no B symptoms. The mass is lobulated, not calcified, centred on the left upper pole of the thymus. LDH, beta-hCG and AFP are normal.
+
+**What the examiner wants, in order.**
+1. Name the compartment (ITMIG; boundaries in "ITMIG mediastinal compartments" in this tab). Prevascular: thymic cyst, hyperplasia, thymoma, thymic carcinoma and neuroendocrine tumours, germ cell tumours, lymphoma, nodal metastases, parathyroid, goitre. Visceral (back to 1 cm behind the front of the vertebral bodies): lymphadenopathy, duplication, bronchogenic, oesophageal and pericardial cysts, tracheal lesions. Paravertebral: nerve tumours from the dorsal root ganglia.
+2. History and examination: fatigable weakness, diplopia, dysphonia, dysphagia; B symptoms (lymphoma, germ cell); neck nodes, stridor (dynamic compression), effusion or rub; previous cancer or radiotherapy. Other thymoma associations include SLE, red cell aplasia, polymyositis, pernicious anaemia, thyroid disease and hypogammaglobulinaemia.
+3. Overall frequencies the chapter quotes: thymic malignancy 35%, lymphoma 25%, teratoma 10%, malignant germ cell 10% (about 40% seminoma, 60% non-seminoma). Most mediastinal tumours are asymptomatic; age, sex and CT give a working diagnosis in most.
+4. Tests: AFP, beta-hCG and LDH (raised in non-seminoma; usually normal in seminoma, thymoma and lymphoma; a third of seminomas make hCG, none make AFP). Contrast CT first; MRI for cyst against solid or if contrast is contraindicated; PET for staging and lymphoma response. CT-guided core biopsy when treatment would be non-surgical (lymphoma, malignant germ cell); its negative predictive value is poor, so then Chamberlain, VATS or mediastinoscopy. With a clear clinical diagnosis, excision is the diagnostic test.
+5. Decision: this is a thymoma with myasthenia; resect. In adults over 40, thymoma is about 50% of anterior masses, goitre 10 to 30% (obvious on CT), lymphoma 2 to 10%. Thymoma is the commonest anterior mass in adults, equal sex ratio; half are found incidentally. Small round well-defined tumours behave better; larger irregular invasive ones worse. About 30% of thymoma patients have myasthenia; 10 to 15% of myasthenics have a thymoma.
+6. Myasthenia (anti-AChR antibodies): grade I ocular, II mild to moderate generalised, III severe, IV respiratory failure. AChR antibodies (or the edrophonium test the chapter still lists). Pyridostigmine, steroids; plasma exchange or IVIG for crisis, before surgery or for poor control. Thymectomy for thymoma or hyperplasia, and for early generalised moderate to severe disease, especially if refractory; never as an emergency in crisis.
+7. Thymectomy (explore, stage, remove all thymus and fat, keep the phrenics): single-lumen tube; full sternotomy (or VATS from the side of the bulk). Open both pleurae (deposits, phrenics). Right inferior then superior horn (divide the thyrothymic ligament); ligate internal mammary branches; take pleura and fat from 1 cm in front of the phrenic; repeat on the left; divide thymic veins to the innominate; draw the upper horns out of the neck. Invaded pleura, pericardium, innominate vein, SVC or lung come en bloc. Both phrenics apparently involved: take one, shave the other (frozen section helps). Clip R1 areas.
+8. Masaoka with the chapter's 5-year survival: I encapsulated 95%; II through the capsule into fat or pleura 85%; III adjacent organ 70%; IVa pleural or pericardial, IVb lymphatic or blood-borne, 50%. Radiotherapy and cisplatin chemotherapy around surgery are reported to help stages III to IV.
+
+**Curveballs.**
+- If weak and breathless 5 hours after extubation: myasthenic crisis; most patients, myasthenics included, are extubated within 6 hours. Distress means reintubate now, then plasma exchange.
+- If a 38-year-old woman with night sweats and normal markers: CT-guided core biopsy. In women aged 10 to 39, lymphoma is 30 to 50%, teratoma 10 to 25% (calcified or bone-like), thymoma 5 to 10%, non-seminoma 2 to 5%. Surgical biopsy gives better tissue than a needle (Reed-Sternberg cells; flow cytometry for NHL). Chemotherapy and radiotherapy; surgery only for diagnosis.
+- If a 36-year-old man with fever, chest pain and a large mass has germ cell tumour on core biopsy: 10 to 15% of mediastinal masses, mostly men. Mature teratoma (60%): markers negative, often calcified, may rupture into pleura or airway (hair coughed up); resect. Seminoma: men in their 30s, large homogeneous mass, AFP normal, hCG mildly up; cisplatin chemotherapy (cure about 80%) has replaced radiotherapy; resect or re-treat residual PET-avid disease. Non-seminoma: men aged 20 to 30, fast-growing; hCG and AFP each raised in about half, LDH raised; yolk sac (AFP), embryonal, choriocarcinoma (hCG). Tissue, then etoposide, ifosfamide and cisplatin; resect residual disease once markers normalise (increasingly regardless of markers).
+- If a 58-year-old woman with recurrent cough has a 4 by 6 cm cyst by the right main bronchus: bronchogenic cyst, the commonest mediastinal cyst (60%), usually behind the carina, often symptomatic: complete transthoracic resection. Pericardial cyst: right cardiophrenic angle, thin wall, water density, no enhancement; resect if symptomatic (some resect all).
+- If asymptomatic: resect in children and young adults; small, well-characterised cysts in adults can be followed by CT or MRI, resecting for change, infection or symptoms.
+- If a 55-year-old with back pain has a 4 by 5 cm mass at T8 by the left costovertebral junction: neurogenic tumour (15 to 20% of mediastinal tumours): nerve sheath (40 to 70%; schwannoma, neurofibroma), ganglion cell (ganglioneuroma; ganglioneuroblastoma and neuroblastoma in children) or paraganglionic (phaeochromocytoma, chemodectoma). CT; FNA shows spindle cells; excise with the capsule intact, usually by posterolateral thoracotomy.
+
+!fig s3_mediastinal_by_group | How age and sex shift the likely diagnosis of an anterior mediastinal mass, using the chapter's percentages (bars from zero; pale part spans a quoted range). Original drawing for these notes, after TSRA Clinical Scenarios ch. 30.
+
+**Pearls and pitfalls.**
+- Resect involved structures en bloc with a thymic tumour; clip R1 areas.
+- Always try to keep the phrenic nerves; losing both is devastating.
+- Optimise myasthenia first (pyridostigmine, steroids, immunosuppression; plasma exchange or IVIG around surgery).
+- Know seminoma from non-seminoma by markers and first treatment.
+- Lymphoma is treated medically; the surgeon supplies tissue.
+
+**Where the notes differ.**
+- Staging: the chapter uses Masaoka only. The notes stage by TNM 9th edition with WHO histology and keep Masaoka-Koga from ESMO 2015 ("Myasthenia gravis and thymoma"; "Thymic epithelial tumours: ESMO 2015 guideline, part 1").
+- Survival: chapter 5-year 95, 85, 70 and 50% for stages I to IV; the TSRA ch. 42/43 table in "Mediastinum: compartments ..." gives 10-year or overall 90, 70, 55 and 35%.
+- "Benign" thymoma: the chapter uses the term; the ESMO 2015 section says to avoid it.
+- Non-seminoma chemotherapy: chapter etoposide, ifosfamide and cisplatin; the FRCS Atlas additions say BEP (draft, not checked).
+- Seminoma markers: chapter, a third make hCG; notes, hCG slightly raised in about 10%.
+- Lymphoma type: chapter says T-cell NHL is the commonest primary mediastinal lymphoma; the ST4 course section names Hodgkin and primary mediastinal large B-cell lymphoma as the two to think of.
+- Myasthenia with thymoma: the chapter gives 15 to 20% in one place and 10 to 15% in another; the notes use 10 to 15%.
+- Pericardial cyst: chapter visceral; Carter in "ITMIG mediastinal compartments" lists it as prevascular.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 30, "Mediastinal masses", by Nakul Valsangkar and Allan Pickens (adapted from the 1st edition chapter by Gabriel Loor and Daniel Raymond), pp. 252 to 261 (Tobin's uploaded copy, read in full). Carter 2017 (ITMIG compartments) is cited by the chapter; not read for this section (the notes already summarise it).

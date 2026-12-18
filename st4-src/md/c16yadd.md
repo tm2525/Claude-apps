@@ -845,3 +845,116 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 
 - **ACC 2025 concise clinical guidance on pericarditis** (Wang, Klein, Cremer et al. JACC, doi:10.1016/j.jacc.2025.05.023). New, American, minor. Affects the pericardial sections. Optional American cross-reference: radical pericardiectomy for medically refractory or constrictive pericarditis; colchicine with an NSAID or aspirin first line; anti-IL-1 agents for an inflammatory phenotype that does not respond; CT for calcification and preoperative planning. No conflict with the ESC 2025 lines was identified from the summary. No class or level given. Source: [ACC summary page](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/08/05/19/05/New-Concise-Clinical). How read: ACC summary page, through a summarising fetch tool.
 - **ERS 2026 update on drug treatment of pulmonary arterial hypertension.** New, minor. It covers sotatercept and follow-up right heart catheterisation in PAH only. It does not touch "CTEPH: ESC/ERS 2022 definitions and recommendations"; no change needed. Source: [ERS abstract](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01178-2026). How read: abstract.
+
+## Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)
+
+Added 18 December 2026. Tests whether you can recognise an obstructing, embolising atrial mass, plan cannulation and venting so that you do not scatter tumour, and excise it with a margin and a patch.
+
+**The case.** A 45-year-old woman has felt unwell for three weeks, fainted once, and is now breathless both lying flat and on effort, on 4 L of oxygen. The tips of her left fingers are necrotic. TOE: a 4 cm mobile mass on the left atrial face of the septum, intermittently plugging the mitral orifice; EF 50%; pulmonary pressure half systemic. Head CT clear.
+
+**What the examiner wants, in order.**
+1. Differential: endocarditis of the mitral or several valves, cardiomyopathy with arrhythmia, aortic valve disease, lung disease. New breathlessness that ignores posture and activity suggests something obstructing flow, and a myxoma first.
+2. Targeted history and examination: dental work, viral illness, pregnancy, alcohol, coronary disease, family sudden death; for myxoma, a previous myxoma, fever, weight loss, haemoptysis. Left-sided signs: pulmonary oedema, murmurs, a diastolic "plop", arrhythmia, emboli to limbs, kidneys, brain or gut. Right-sided disease gives pulmonary emboli, raised JVP, oedema and ascites. 
+3. Tests that change the plan: chest film (big heart, congestion), ECG (usually non-specific; bundle branch or complete block possible), bloods (anaemia, raised CRP and ESR). TOE is diagnostic and sets the plan: size, stalk, mobility, degree of obstruction, wall involvement, nearness to valves and conduction tissue. Coronary angiography only if the catheter is unlikely to dislodge tumour; it also shows the vascular blush of malignant ventricular tumours. CT or CMR for wall penetration, spread outside the heart and tissue type (fat, blood, solid). Image embolic territories by symptoms.
+4. Decision: obstruction plus embolism means early excision. Check every chamber for more tumour first.
+5. Operation. Arterial and central lines (be wary of jugular lines and PA catheters with right-sided tumour). TOE in theatre. Sternotomy; do not handle the heart until the cross-clamp is on. Aortic and bicaval cannulation, cavae snared; no retrograde cannula before the clamp. Vent through the aortic root, never the right superior pulmonary vein. Antegrade cardioplegia alone usually suffices (young, no coronary disease, no hypertrophy) and cooling is rarely needed. Open the right atrium; the stalk often shows as septal thickening. Nick the septum to one side with an 11 blade and extend only once the tumour is seen. Remove the stalk with at least 5 mm of septum all round, in one piece, with suction outside the field. Inspect the left atrium, appendage, mitral valve and ventricle for fragments or leaflet damage, and wash out. Close the septum with a patch (autologous pericardium or PTFE). For complex tumours a biatrial exposure (two atriotomies, or one incision from the right superior pulmonary vein area across to the right atrium) gives more room at a small cost in later arrhythmia. Close the right atrium with 4-0 or 5-0 polypropylene; de-air through the root vent.
+6. After bypass: TOE for residual ASD or VSD and new mitral or tricuspid regurgitation. Block is uncommon, but leave atrial and ventricular wires.
+
+!fig s7_tumour_cannulation | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 61: cannulation, vent and approach for three tumour sites, and arrest at induction.
+
+**Curveballs.**
+- If she arrests on induction: lost vascular tone empties the left atrium and the tumour blocks the mitral valve. Run ALS; if catecholamines and CPR fail, crash sternotomy, heparin, aortic and right atrial cannulae (isolated left atrial tumour), then convert to bicaval. Known biatrial tumour: aorta plus SVC or peripheral venous drainage first.
+- If TOE shows an ASD after bypass: measure it. Only a trivial leak can be left. Otherwise return to bicaval bypass, reopen, and patch if sutures have torn out (typical after direct closure); a small defect in good tissue may take reinforcing stitches.
+- If the tumour is in the right atrium with ascites and a big liver: map caval extension (TOE, CT or MRI, sometimes venography), cannulate under TOE, and for extensive caval disease use right jugular plus femoral venous drainage. Extend the atriotomy laterally onto the SVC (to spare the SA node) or onto the intrapericardial IVC; rarely, a short hypothermic arrest. Guard the tricuspid valve and keep out of Koch's triangle (tendon of Todaro, septal leaflet, coronary sinus).
+- If the tumour sits high in the SVC and has embolised to the PA: central aortic plus femoral multistage venous cannula (21 or 25 F) to just below the right atrium; upper drainage by the left jugular or subclavian; central line in the opposite subclavian. Mobilise the SVC above the azygos and snare it. A small right superior pulmonary vein vent is acceptable when the left heart is clear. Open the right atrium onto the SVC laterally, look into the RV and outflow tract, and open the PA separately for the embolus; brief arrest if fragments are distal.
+- If the myxoma is ventricular: usually atrial tumour reaching through the AV valve. Go through the valve or outflow tract, not a ventriculotomy; a papillary or chordal origin may mean valve repair or replacement.
+- If a small mobile density on the aortic valve is found before CABG, with no infective features: a papillary fibroelastoma. Remove it at the same operation through a transverse aortotomy, shaving the stalk flush and sparing the leaflet, then complete the proximals.
+
+**Pearls and pitfalls.**
+- Benign tumours make up about 80% (myxoma, then lipoma, then fibroelastoma, which is spread evenly across the four valves). Up to 20% are malignant, mostly sarcomas, often before 50, with poor survival.
+- Recurrence is rare when the stalk and a cuff of septum go. The chapter cites Bireta 2011 on repeated resection for recurrent myxoma in Carney complex (cited by the chapter; not read).
+- Direct closure of the septal defect is the usual source of a residual ASD: patch it.
+
+**Where the notes differ.**
+- Proportion benign: chapter about 80% of primary tumours; the Cardiac tumours section of this tab gives 75% (TSRA Review). Give both.
+- Septal defect: the Cardiac tumours section says to patch a large defect so the tricuspid annulus is not distorted; the chapter advises against direct closure of any defect.
+- Margin: the notes say "with a margin"; the chapter gives at least 5 mm of septum around the stalk.
+- Venting: both forbid a pulmonary vein vent for left-sided tumour; the chapter allows one for an isolated right-sided (SVC) tumour.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 61, "Cardiac tumors", by Muhammad F. Masood and Vinay Badhwar, pp. 477 to 482 (Tobin's uploaded copy, read in full).
+
+## Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)
+
+Added 18 December 2026. Tests PE risk class, the choice between lysis, catheter, ECMO and surgery in a collapsing patient, the embolectomy, and the step to CTEPH.
+
+**The case.** A 47-year-old woman recently diagnosed with localised pancreatic cancer has a week of fatigue and exertional breathlessness: HR 116, BP 100/66, SpO2 88% on air. CTPA: a large embolus almost occluding the right pulmonary artery. On heparin, echo shows a moderately dilated RV and a mobile thrombus in the right atrium; she then drops to BP 78/52, HR 132, SpO2 84% on a non-rebreather.
+
+**What the examiner wants, in order.**
+1. Diagnosis: suspicion plus CTPA in the pulmonary arterial phase. History by Virchow: stasis (travel, illness, surgery, bed rest), endothelial injury (surgery, trauma, lines), hypercoagulability (cancer, inherited thrombophilia, oral contraceptive, previous clot). Ask about stroke, brain tumour, recent trauma or surgery (lysis).
+2. Tests: ECG (tachycardia above all; T-wave changes, right bundle branch block, atrial arrhythmia; S1Q3T3 uncommon but specific). Bedside TTE shows RV dilatation, septal flattening and right heart clot, not the pulmonary arteries; TOE sees the main arteries and atria.
+3. Risk class (chapter's three tiers): low (no shock, no RV dysfunction, troponin normal), anticoagulate; intermediate (RV dysfunction and/or troponin rise, normotensive), anticoagulate; high (shock or hypotension with RV dysfunction), heparin plus lysis or embolectomy, with about 10% risk of imminent death and about 30% at 30 days. Needing CPR changes the outlook: 57% against 12% mortality in one series.
+4. Decision: her collapse makes this high risk. Systemic lysis cuts death in shock but bleeds; the chapter's absolute bars are any haemorrhagic or unexplained stroke, ischaemic stroke within six months, a CNS tumour, and major trauma, surgery or head injury within three weeks. About 8% fail lysis. Contraindication or failure points to surgery. Alternatives: catheter embolectomy where the skill exists (it may break up proximal clot and shower it distally); peripheral VA-ECMO to buy time while heparin works, for poor surgical candidates or as back-up to a catheter procedure, though it does not fully off-load the RV. Some would operate on intermediate-risk patients with RV dysfunction and heavy clot when lysis is barred.
+5. Operation (goals: clear the main and branch arteries, the right atrial clot in transit, and as much distal clot as is safe). Large-bore access, arterial line, GA, TOE. TOE for clot extent, clot in transit and a PFO (clot has been seen squeezing through one during embolectomy); epicardial echo is an option. Sternotomy, heparin, cannulae placed with the clot positions in mind. Normothermia if clot is confined to the trunk; cool if distal work and circulatory arrest may be needed. Beating heart unless a PFO or ASD is to be closed. Longitudinal main PA arteriotomy, extended onto either branch; a separate right PA incision between aorta and SVC if clot lies there. Gallbladder stone forceps and suction; turning the pump flow down briefly helps vision; circulatory arrest for extensive distal clot, planned in advance. Distal clot: a choledochoscope, or opening the pleura and gently squeezing the lung, which risks pulmonary haemorrhage and is not done everywhere.
+6. Afterwards: an IVC filter within 24 hours if not placed in theatre (some pass it through the atrial purse-string).
+
+The chapter's comparison, reorganised: systemic lysis suits poor operative candidates without contraindication (mortality 7 to 30%; bleeding, 8% failure); catheter treatment suits poor operative candidates with catheter-reachable proximal clot and barred lysis (10 to 20%; distal showering, vessel injury); surgery suits high-risk patients with heavy proximal clot and barred lysis (14 to 27%; bypass risks, residual distal clot). Massive PE carries about 30% one-month mortality whatever is chosen. Leacche (47 operations): 6% operative mortality, 86% alive at a year (cited by the chapter; not read).
+
+**Curveballs.**
+- If a 58-year-old man is breathless three years after a post-operative PE treated with lysis, echo PA pressure 64 mmHg: CTEPH, after 1 to 5% of acute PE. Pulmonary angiography to place the disease; right heart catheter (the wedge can be hard to get); lung function tests, since severe obstructive or restrictive disease argues against surgery.
+- If operable: pulmonary endarterectomy, not embolectomy. The organised intimal layer is removed with the clot, under hypothermia with intermittent circulatory arrest; 4 to 7% mortality in high-volume centres.
+- If TOE before endarterectomy shows moderate to severe TR: it usually regresses as the PA pressure falls. Reassess after weaning; repair only for structural leaflet damage or an annulus over 40 mm.
+- If a diffuse right middle and lower lobe opacity appears at 72 hours: reperfusion injury (8 to 10%). Ventilate, pressors, diurese, wean oxygen; rarely nitric oxide or ECMO; settles in 7 to 10 days.
+
+**Pearls and pitfalls.**
+- Shock or RV failure with barred or failed lysis: think of surgery early; outcome falls sharply once CPR is needed.
+- In CTEPH a complete endarterectomy relieves pressure and symptoms; TR rarely needs surgery.
+
+**Where the notes differ.**
+- Filters: chapter places an IVC filter after every embolectomy; ESC 2019 (Acute pulmonary embolism: ESC 2019 treatment recommendations) gives routine filters III, A, keeping them for absolute contraindication to anticoagulation or recurrence on treatment (IIa, C), and NICE NG158 (this tab) is similar.
+- Place of surgery: chapter pairs lysis or embolectomy in high-risk PE; ESC 2019 gives lysis I, B, surgery I, C only when lysis is barred or has failed, catheter treatment IIa, C and ECMO IIb, C. The 2026 AHA/ACC categories in this tab rank options differently again.
+- Risk tiers: chapter uses three; ESC 2019 splits intermediate risk into high and low (RV dysfunction plus troponin) and adds PESI and sPESI.
+- Lysis contraindications: the chapter lists three absolute groups; the ESC 2019 table in this tab also lists bleeding disorder and active bleeding as absolute.
+- Surgical mortality: chapter 14 to 27% (and 6% in Leacche); this tab's meta-analyses give 26.3% (Kalra 2017) and 22% (Rahouma 2024).
+- CTEPH: chapter 1 to 5% after PE; this tab gives 0.5 to 5% (TSRA Review) and a cumulative 0.1 to 9.1% at 2 years (ESC 2019). Endarterectomy mortality: chapter 4 to 7%; ESC/ERS 2022 in this tab gives under 2.5% in CTEPH centres.
+- Lung massage: the notes describe compressing the lungs through opened pleurae; the chapter warns of haemorrhage.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 62, "Operative management of pulmonary embolism", by Emily Downs and Gorav Ailawadi, pp. 483 to 488 (Tobin's uploaded copy, read in full). The chapter's summary table is labelled "Table 57-1" in the text.
+
+## Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)
+
+Added 18 December 2026. Tests whether you can prove constriction, separate it from restrictive cardiomyopathy, decide who should be operated on, and get out of trouble during the stripping.
+
+**The case.** A 67-year-old man whose stage II thymoma you resected two years ago, with radiotherapy afterwards, has months of fatigue and exertional breathlessness and now leg oedema. Raised JVP, systolic retraction and a pericardial knock. Chest film: pericardial calcification. ECG: non-specific ST-T changes. Catheter: square root sign, high RV end-diastolic pressure, right and left atrial pressures equal in diastole.
+
+**What the examiner wants, in order.**
+1. Differential: radiation constriction, heart failure, restrictive cardiomyopathy, recurrent tumour.
+2. History: tempo and severity, orthopnoea; causes (previous pericarditis, infection, renal failure, lupus, rheumatoid disease, radiotherapy, infarction, trauma, cardiac surgery). Signs of high right-sided filling pressure: JVP, liver, oedema, ascites, effusions, and the knock of abrupt early filling.
+3. Tests whose job is to prove constriction and exclude restriction (restriction leads to transplant, not stripping). Chest film: calcification in about 40%. CT or MRI: thick or calcified pericardium (about 90% sensitive), the most useful single discriminator. Echo: septum swings left on inspiration. Catheter: square root sign; RV end-diastolic pressure more than one third of systolic; atrial pressures equal in diastole; ventricular end-diastolic pressures equal except in inspiration; discordant pressures with respiration. Restriction instead: small or normal heart, poor LV function, lung and liver congestion, prominent x and y descents; BNP high in restriction but not in constriction. Still unsure: endomyocardial biopsy or a small thoracotomy to look.
+4. Decision: symptomatic constriction is the indication, and stripping is curative. After radiation, constriction and restriction can coexist, and long-term survival is worse even when symptoms improve. Little disability plus serious comorbidity: wait.
+5. Operation: remove pericardium between the phrenic nerves in front, off the diaphragm, and behind along the AV groove and around the caval and pulmonary vein entries. Sternotomy usually (thoracotomy for some). Start on the right; bypass is often needed for the left side. Once the left side and diaphragm are free, roll the heart right to reach the left pulmonary veins, and release the posterior AV groove without damaging the oesophagus or the TOE probe. With no plane, bleeding comes from raw surfaces, coronaries and veins; leave small islands over coronaries, especially after radiotherapy.
+6. Early issue: bleeding. Have bypass in the room and the cannulation plan decided before starting.
+
+!fig s7_pericardiectomy_bailout | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 63: preparation, the right atrial tear, an injured bypass graft, unexpected pericardial implants and the minimally symptomatic patient.
+
+**Curveballs.**
+- If the right atrium tears repeatedly, 500 mL is lost and pressure falls before the left side is done: hand pressure on the tear, expose the aorta, heparin, aortic cannula, venous cannula through the tear; convert to bicaval and patch the tear later. If the aorta cannot be reached and pressure fails, heparinise and cannulate the femoral vessels. Mark the groins and have blood ready; exposing the femorals first is reasonable when the dissection looks dangerous.
+- If constriction is mild in a man with advanced COPD, renal impairment and a disabling stroke: defer until symptoms justify the risk.
+- If a patient six weeks after CABG improved then deteriorated: examine, ECG, chest film, echo.
+- If a bypass graft is entered during pericardiectomy: go on bypass, know its territory, watch ECG and haemodynamics; then partial heparin, clamp and repair, a vein interposition, or arrest and regraft.
+- If large pericardial implants appear in a man with past lymphoma: frozen section; if malignant, abandon and refer to oncology.
+
+**Pearls and pitfalls.**
+- Early symptoms are breathlessness, fatigue and poor exercise tolerance; oedema, liver congestion and ascites come later.
+- Imaging shows the pericardium; the catheter shows the physiology; BNP helps separate restriction.
+- Bypass is not always needed but cannot be predicted: operate where it is ready.
+- Radiation constriction has the worst long-term survival.
+
+**Where the notes differ.**
+- Extent: chapter describes phrenic to phrenic in front plus diaphragmatic and posterior release; the ESC 2025 constriction section of this tab asks for complete (radical) pericardiectomy and warns against partial anterior or phrenic-to-phrenic resection. The base section (Constriction and pericardiectomy) describes anterior, inferior and left lateral pericardium to behind the left phrenic nerve.
+- Bypass: chapter says it is often needed for the left side; ESC 2025 says most pericardiectomies are done without it, keeping it for dense posterior adhesions, instability, invasive calcification or concomitant surgery.
+- Tricuspid valve: chapter silent; ESC 2025 adds tricuspid repair for severe TR at pericardiectomy (I, C, new).
+- Diagnosis and timing: chapter leans on catheterisation; ESC 2025 asks for multimodality imaging in all (I, C), catheter only when imaging is inconclusive (IIa, C), an anti-inflammatory trial for transient or inflamed constriction (I, C), and surgery within 6 months of symptom onset where needed.
+- BNP: the chapter's BNP point (Leya 2005, cited by the chapter; not read) is not in the notes.
+- Consistent with the base section on calcification (40%) and RV end-diastolic pressure over one third of systolic.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 63, "Pericardial disease/pericardiectomy", by Vakhtang Tchantchaleishvili and Peter A. Knight, pp. 489 to 493 (Tobin's uploaded copy, read in full).

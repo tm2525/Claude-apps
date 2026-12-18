@@ -2289,3 +2289,90 @@ Added 16 December 2026. The PubMed connector was not available, so the original 
 **McCullough 1999 (cerebral metabolic suppression), abstract.** 37 adults; Q10 2.3; cerebral metabolic rate 17% of baseline at 15°C; predicted safe arrest 29 minutes at 15°C, assuming 5 minutes is safe at 37°C. The abstract gives no other temperature pairs, so the per-temperature values in "Deep hypothermic circulatory arrest in diagrams 1" stay as quoted from Yan 2013.
 
 Source: Mills NL, Ochsner JL. Massive air embolism during cardiopulmonary bypass: causes, prevention, and management. J Thorac Cardiovasc Surg 1980;80:708-717 (abstract on an index page; the page did not show the authors); Mills NL, Harmon DE. Letter, J Extra Corpor Technol 1986;18(4) (full text of the letter, read through a text-extraction tool); McCullough JN, Zhang N, Reich DL, et al. Ann Thorac Surg 1999;67:1895-1899 (abstract on a library index page).
+
+## Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)
+
+Added 18 December 2026. Tests whether you can run bypass phase by phase (cannulate, go on, maintain, take the clamp off, wean) and fix what interrupts each phase, up to massive arterial air.
+
+**The case.** A 77-year-old diabetic man is listed for CABG and AVR. Creatinine 1.7 mg/dL (about 150 µmol/L), an asymptomatic 60% left carotid stenosis on duplex, and a CT showing a clean, uncalcified ascending aorta. "What work-up matters for bypass, and how will you run it?"
+
+**What the examiner wants, in order.**
+1. Work-up aimed at end organs. History: stroke, kidneys, gut angina, lungs, bleeding, peripheral vessels. Bloods with clotting and liver tests; carotid duplex for stroke or bruit, head CT after a recent stroke; mesenteric duplex if there are symptoms of gut ischaemia; ankle-brachial indices (femoral access, balloon pump); angiography; lung function if there is lung history; chest CT whenever the film shows aortic calcium. The point: stratify risk, find lesions to treat first, and decide the lowest pump pressure this patient will tolerate.
+2. Pressure plan here: run at the top of the range for kidneys and carotid. The chapter's rule of thumb is a target MAP close to the age in years (77, so 70 to 80 mmHg), with mild cooling to 32 to 34 °C to cut oxygen demand.
+3. Cannulation, with the chapter's "ABC": anticoagulate, cannulate high enough to leave room for every proximal, and feel for calcium. Heparin 400 U/kg; purse-strings; bring the pressure down (ideally under about 70) before the stab; 21 to 24 Fr arterial cannula, secured; a test transfusion to see line swing and pressure while watching the proximal aorta. Venous: two-stage right atrial cannula; alternatives are right-angled caval cannulae, a three-stage cannula or a long femoral cannula.
+4. Going on: ACT over 480 s; start forward flow first to prove the arterial side is free, then drain; stop ventilating; flush the cardioplegia line, name the temperature, finish dissecting before the clamp. Heart empty, CVP and PA pressure low.
+5. Maintenance: asystole after clamp and cardioplegia (antegrade, retrograde); root vent on; MAP usually 50 to 80 mmHg, higher in the old or heavily atheromatous; flow 2.1 to 2.5 (printed without the per-m² index); judge perfusion by lactate, venous saturation, urine, blood gases and bright red arterial blood. Cooling lets you lower flow and pressure if needed.
+6. Clamp off: de-air left atrium and root; an optional warm "hot shot"; drop flow, vent on, head down, release, restore flow.
+7. Weaning: warm, in rhythm, ventilated. The chapter's A to J list: anastomoses dry; beat (pacing wires) and breathing; circulation, fill and eject, judge contractility; degrees, 36 °C; echo (function, valves, air) and electrolytes; flows down in steps; gases; hypertension treated with vasodilators; inotropes; juices (urine throughout).
+
+!fig s4_cpb_phases | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 31: the five phases of bypass with the chapter's checks and the usual failure at each.
+
+**Curveballs.**
+- If five minutes after clamp release the heart distends and will not contract, then think a leaking valve plus no ejection: squeeze it empty from apex towards outflow, watch the PA pressure, pace or tap; if that fails, re-clamp.
+- If pacing will not capture, the anaesthetist reports 1+ central AI, potassium has sat at 7 and there is no urine, then re-clamp, vent the root and empty the heart; bring potassium down (haemoconcentration, insulin and glucose, furosemide, bicarbonate), venting while you wait. Open the aorta to look at the valve only if more than mild AI was reported; otherwise judge the valve once the heart ejects.
+- If VF after mitral repair will not convert, then internal paddles from 10 to 20 J upwards; lidocaine and/or amiodarone 150 mg IV; treat distension (squeeze, PA or LV vent), air (root vent, perfusion pressure over 75 mmHg), electrolytes, oxygenation and temperature; on TOE look for AI over 1+ (a mitral annular stitch through the non-coronary cusp is on the differential: arrest and inspect) and for ischaemia (ST change, new wall motion defect: vein graft). Last resort: re-clamp, re-arrest, try again.
+- If the ACT sits at 200 s after a standard heparin dose, then think antithrombin deficiency: give more heparin first; if that fails, fresh frozen plasma or antithrombin concentrate.
+- If arterial line pressure is high on going on, then check for a kink or clamp, a malpositioned tip (here angled against the innominate wall), a cannula too small for full flow, and dissection (low systemic pressure, abnormal-looking aorta). Reposition.
+- If venous return falls after the caval snares go on (RA not full, PA pressure low, CVP high), then check for an airlock, cannula position (a rotated right-angled IVC cannula, an SVC cannula in the azygos), table height against the reservoir, add vacuum, upsize the cannula, lower flow and cool if the MAP allows; exclude extra blood returning to the heart (AI: vent; azygos: adjust snare; left SVC: snare or cannulate) and hidden loss (retroperitoneal or peritoneal bleeding: abdomen, haemoglobin).
+- If the MAP will not rise above 40 mmHg in a patient on a high-dose ACE inhibitor, then treat vasoplegia: phenylephrine, noradrenaline, vasopressin, or methylene blue.
+- If retrograde cardioplegia runs at low pressure and the heart will not arrest, then the catheter is in the atrium, the sinus is torn, the balloon has burst, or there is a persistent left SVC: snare it if the innominate vein is a good size, otherwise cannulate it.
+- If after weaning the pressure falls, the ST segments rise and the RV distends, then suspect air down the anterior right coronary: back on bypass at high perfusion pressure to drive it through, root vent on, needle the apex if air has pooled there.
+- If the ascending aorta turns blue with a flap on TOE, then iatrogenic type A: inflow into the true lumen (axillary), cool, arrest, replace the ascending aorta.
+- If the reservoir runs dry and air is pumped into the aorta (under 0.2% of cases but lethal or disabling), then split the jobs. Perfusionist: stop, clamp both lines, de-air and refill. Anaesthetist: steep head-down, 100% oxygen, steroids, barbiturates, mannitol, pressors. Surgeon: aspirate the root and give retrograde cerebral perfusion through the SVC. Then restart cold for brain protection, massage air out of the coronaries, finish and de-air, and consider hyperbaric oxygen and deep sedation. Worked case: 300 mL/min up the SVC for about 2 minutes brought bubbles out of the root vent; then 28 °C, two days' deep sedation, intact recovery.
+
+**Pearls and pitfalls.**
+- The pre-bypass work-up sets the lowest pressure you will accept on the pump.
+- Have a short checklist for each phase and say it aloud.
+- Air, dissection and venous tears are the catastrophic events: rehearse the response before you need it.
+- An empty heart with poor drainage means blood is being lost somewhere.
+
+**Where the notes differ.**
+- Pump pressure: the chapter aims for a MAP near the patient's age, and over 75 mmHg when fighting VF or air; the 2024 EACTS/EACTAIC/EBCP guideline in "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 9.3 to 9.7" keeps MAP at 50 to 80 mmHg and does not recommend vasopressors to push it above 80.
+- Flow: chapter 2.1 to 2.5; same guideline section, 2.2 to 2.8 L/min/m² with a minimum oxygen delivery of 280 mL/min/m² (I A).
+- Heparin resistance: the chapter offers FFP or antithrombin as alternatives; the notes ("Pump emergencies on bypass (6)"; guideline 9.3.1) rank antithrombin concentrate first (I B) and FFP only where none is available (IIa C), then off-pump or MiECC. The chapter's 400 U/kg sits inside the notes' 300 to 400 U/kg.
+- Vasoplegia: the notes (guideline section above) add an order: alpha-agonist and/or vasopressin, then methylene blue or terlipressin when refractory, hydroxocobalamin or angiotensin II as IIb.
+- Retrograde cerebral perfusion for air: the chapter's 300 mL/min for about 2 minutes then 28 °C is another data point beside the table in "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism" (Mills and Ochsner 1.2 L/min at 20 °C; Guy about 200 mL/min). Otherwise consistent with "De-airing the heart (3)" and "(5)" and "Pump emergencies on bypass (1) to (5)".
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 31, "Cardiopulmonary bypass pitfalls", by Juan G. Penaranda and Harold M. Burkhart, pp. 262 to 269 (Tobin's uploaded copy, read in full). The air embolism protocol follows Mills NL, Ochsner JL, J Thorac Cardiovasc Surg 1980;80:708-17, listed by the chapter as suggested reading (cited by the chapter; not read). The creatinine conversion to µmol/L is mine.
+
+## Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)
+
+Added 18 December 2026. Tests whether you can plan protection when the aortic valve leaks and a patent mammary graft feeds part of the heart, and diagnose why a heart will not arrest.
+
+**The case.** A 65-year-old man with severe aortic stenosis and moderate regurgitation needs AVR; he had CABG before (LIMA to LAD, vein grafts to PDA and OM). "Talk me through your myocardial protection."
+
+**What the examiner wants, in order.**
+1. The menu: antegrade or retrograde, intermittent or continuous; blood or crystalloid, cold or warm. The chapter's commonest regimen is cold (4 °C) blood cardioplegia repeated every 15 to 20 minutes (on its ratio, see "Where the notes differ").
+2. Redo set-up: external pads; both groins prepared for emergency peripheral cannulation.
+3. Four things you must secure: (a) drainage good enough to keep the heart empty (atrial, bicaval or femoral cannulae, plus an LV vent if needed); (b) room on the ascending aorta to clamp, which may mean axillary inflow if patent proximals sit high; (c) the LIMA found and clamped before arrest, so it does not perfuse and rewarm the LAD territory (or leave it and rely on cold systemic flow); (d) access for both antegrade and retrograde delivery.
+4. Map territory to route. Root cardioplegia reaches the OM and PDA through the vein grafts but not the LIMA-fed LAD; retrograde reaches the LAD territory. Moderate hypothermia (28 to 32 °C) and doses down the vein grafts help but still miss the LAD.
+5. With AI, place a retrograde catheter. Its limits: a tip pushed beyond the middle cardiac vein leaves the RV under-protected (direct retrograde avoids this); a sinus perforated in a redo, with the back of the heart stuck down, is hard to repair; and dissecting to help placement risks the grafts. Show you have weighed both sides.
+6. Index event: after 500 mL antegrade the root does not fill, the heart is still active and TOE shows the LV distending. Switch to retrograde and turn the root vent on; opening the aorta decompresses it; an LV vent works but is harder to place in a redo.
+7. Next: LV vented, activity persists, retrograde line pressure is low, the catheter cannot be felt and TOE says it is not in the sinus. Open the aorta if not already, give cardioplegia down the vein grafts, cool moderately, then get round the cavae and place the retrograde directly through the atrium. The fallback for the LAD territory is cooling to 20 °C and leaving the LIMA open.
+8. Confirming retrograde: arrest and electrical silence; line pressure and flow agreed with the perfusionist; coronary sinus pressure no higher than about 40 mmHg, which the chapter equates to 50 to 100 mL/min; dark effluent from coronary veins and arteries, and from both ostia once the aorta is open; falling myocardial temperature.
+
+Technique points. Antegrade cannula on the anterior ascending aorta, with room above for the clamp and below for proximals or aortotomy; palpate or scan for plaque; snare it, de-air it; after the clamp watch the root for dissection and the LV for distension (a fast arrest is reassuring). Indirect retrograde: purse-string low on the lateral right atrium, gentle L-shaped curve, steered into the sinus by the other hand behind the heart, confirmed by feel or TOE and by pressure. Balloons (self- or manually inflated) rarely seal completely, which limits oedema when retrograde and vein-graft doses run together. Direct retrograde, usually with the clamp on: bicaval cannulation, snares, small atriotomy, purse-string round the ostium; a soft catheter is less traumatic; the sinus is fully occluded, so simultaneous graft doses could cause oedema; the tip stays proximal to the middle cardiac vein and so feeds both ventricles.
+
+!fig s4_arrest_fail | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 32 and its grouping of causes into access, collateral flow and myocardial mass.
+
+**Curveballs.**
+- If there is a persistent left SVC, then warm blood returns to the right heart (directly or through the sinus), fills the left heart and warms the myocardium, and retrograde fails if it drains into the sinus: occlude it, or cannulate it into the venous line (advisable if large, mandatory without a bridging innominate vein).
+- If antegrade line pressure is high, then stop, check for kinks, clamps and the right path, and that the pressure line is connected; look for a distended or bruised root and ask for TOE of the ascending and descending aorta. Confirmed dissection: cool through the arterial cannula (distal to the clamp, assuming the tear is confined to the root) and prepare to repair it.
+- If electrical activity is slow to return after unclamping, then check the retrograde catheter is out or its balloon is down, so the sinus can drain.
+- If a coronary arteriotomy bleeds briskly during a distal, then the arrested heart is being perfused: check the clamp is occlusive and the root vent is on; collaterals explain mild bleeding; otherwise topical cold saline, systemic 32 °C, lower flow and more frequent doses, watching for activity.
+- If asked the principles, then fast diastolic arrest after the clamp cuts oxygen demand; potassium is the arresting agent; sodium, citrate and magnesium (fewer ventricular arrhythmias, better function in some studies) are common additions; HTK is an alternative; 4 °C lowers demand further; dextrose gives substrate and limits oedema; no blood-to-crystalloid ratio has been shown superior.
+- If dark blood appears behind the heart after retrograde placement, then the sinus is perforated: go on bypass, clamp, arrest antegrade, and repair with polypropylene or a pericardial patch.
+
+**Pearls and pitfalls.**
+- Persistent activity: think access, collateral flow, myocardial mass, in that order.
+- In a redo with a patent LIMA, decide before the clamp how the LAD territory will be protected.
+- Retrograde protects the left ventricle; it may miss the right.
+- A hypertrophied heart needs everything above plus topical cooling.
+- Decompress the LV before you diagnose anything else.
+
+**Where the notes differ.**
+- Retrograde limits: chapter, a ceiling of about 40 mmHg at 50 to 100 mL/min; the notes ("Cardioplegia in depth 4"; "Cannulation for bypass 7") give the 2024 guideline's 30 to 50 mmHg at 200 to 400 mL/min.
+- Ratio: the chapter calls 1:4 blood to crystalloid, given every 15 to 20 minutes, the usual practice; "Cardioplegia in depth 3" gives Buckberg as 4:1 blood to crystalloid every 20 to 30 minutes (guideline; 15 to 20 per Kim 2014) and 1:4 as the del Nido single-dose ratio. Both kept; the chapter may mean the del Nido mix.
+- Redo with a patent LIMA, left SVC, HTK and magnesium: consistent with "Cardioplegia in depth 1, 2 and 4" in this tab and "Myocardial protection with patent grafts" in Cardiac 11.
+
+Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 32, "Myocardial protection pitfalls", by Robert C. Neely, Linda Mongero, James Beck and Michael Argenziano, pp. 270 to 274 (Tobin's uploaded copy, read in full). The chapter cites no primary paper for a specific number.
