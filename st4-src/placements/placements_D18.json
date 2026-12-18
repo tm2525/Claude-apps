@@ -39,7 +39,7 @@
   "fig": "d18_kco_patterns",
   "slug": "t2",
   "anchor": "A normal KCO with a low VA is not reassuring",
-  "caption": "TLCO = KCO × VA and the three patterns of low gas transfer, with the rule to use haemoglobin-corrected TLCO for predicted postoperative values. Drawn for these notes from the text of this section."
+  "caption": "TLCO = KCO \u00d7 VA and the three patterns of low gas transfer, with the rule to use haemoglobin-corrected TLCO for predicted postoperative values. Drawn for these notes from the text of this section."
  },
  {
   "fig": "d18_diverticula",
@@ -95,7 +95,7 @@
   "anchor": "More than one metastasis does not consistently predict worse survival"
  },
  {
-  "md": "### Surgery for mycobacterial disease at a glance\n\n| | Tuberculosis | Non-tuberculous mycobacteria |\n|---|---|---|\n| Resistance terms | Multidrug resistant: isoniazid and rifampicin. Extensively resistant: those two, a fluoroquinolone and an injectable agent | Not stated |\n| When to operate | Localised resistant disease with adequate reserve and: sputum positive after 6 months of treatment; extensively resistant disease unlikely to be cured by drugs; or a complication (bronchopleural fistula, life-threatening haemoptysis) | Failure to convert at 6 months, macrolide resistance, or localised cavitary disease |\n| Before the operation | Operate after culture conversion where possible | Raise albumin above 3 g/dL |\n| At operation | Lobectomy gives better results than pneumonectomy | Dense adhesions and an extrapleural dissection; cover the stump |\n| After | Complete the drug course | Fistula rates are high |\n\nSource: summarised from \"Tuberculosis and other mycobacteria\" in this tab.",
+  "md": "### Surgery for mycobacterial disease at a glance\n\n| | Tuberculosis | Non-tuberculous mycobacteria |\n|---|---|---|\n| Resistance terms | Multidrug resistant: isoniazid and rifampicin. Extensively resistant (old 2006 definition): those two, a fluoroquinolone and an injectable agent; since January 2021 WHO defines XDR-TB as MDR/RR-TB plus resistance to any fluoroquinolone and at least one more Group A drug (bedaquiline or linezolid), and fluoroquinolone resistance alone as pre-XDR (WHO 2021) | Not stated |\n| When to operate | Localised resistant disease with adequate reserve and: sputum positive after 6 months of treatment; extensively resistant disease unlikely to be cured by drugs; or a complication (bronchopleural fistula, life-threatening haemoptysis) | Failure to convert at 6 months, macrolide resistance, or localised cavitary disease |\n| Before the operation | Operate after culture conversion where possible | Raise albumin above 3 g/dL |\n| At operation | Lobectomy gives better results than pneumonectomy | Dense adhesions and an extrapleural dissection; cover the stump |\n| After | Complete the drug course | Fistula rates are high |\n\nSource: summarised from \"Tuberculosis and other mycobacteria\" in this tab.",
   "slug": "t17",
   "anchor": "Raise albumin above 3 g/dL first"
  },
