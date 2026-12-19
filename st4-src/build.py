@@ -22,7 +22,7 @@ OUT = os.path.join(ROOT, 'st4')
 sys.path.insert(0, HERE)
 import figs  # noqa: E402
 
-BUILD_DATE = '18 December 2026'
+BUILD_DATE = '19 December 2026'
 
 # slug, title, kind   (kind: topic | course | digest | ref | new)
 SECTIONS = [
@@ -413,6 +413,9 @@ def main():
         secs += (f'<section id="tab-{slug}" data-slug="{slug}" data-title="{escape(titles[slug])}" data-g="{gk}" hidden>'
                  f'{head}{pages[slug]}</section>')
 
+    import xlinks
+    secs, _xc = xlinks.link_all(secs, set(titles))
+    print('cross-references linked:', _xc[0], 'exact sections:', _xc[1], 'guessed sections:', _xc[2])
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     tpl = tpl.replace('{{CALCS}}', json.dumps(CALCS, ensure_ascii=False).replace('</', '<\\/'))
     page = tpl.replace('{{NAV}}', nav).replace('{{SECTIONS}}', secs).replace('{{BUILD}}', BUILD_DATE)
