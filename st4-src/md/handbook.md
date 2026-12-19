@@ -70,7 +70,7 @@ This doc also covers topics the handbook does not: TB and sarcoid, flow-volume l
 | EVOLVED size | 224 patients | 224 patients | Agree |
 | JCOG0802 | HR 0.663; local relapse 10.5% against 5.4% | HR 0.663, with the ten-year caveat | Agree |
 
-Not checked by me: every handbook source dated 2026 (AATS N2 consensus, EACTS aortic repair document, PROGRESS, EACTS robotic standards, iatrogenic dissection consensus, ESC/EACTS post-infarction rupture statement). They are reproduced below as the handbook gives them.
+Not checked by me: every handbook source dated 2026 (AATS N2 consensus, EACTS aortic repair document, PROGRESS, EACTS robotic standards, iatrogenic dissection consensus (full text since read, 19 December 2026; Cardiac 6), ESC/EACTS post-infarction rupture statement). They are reproduced below as the handbook gives them.
 
 ## Part 3: where the handbook additions now live
 

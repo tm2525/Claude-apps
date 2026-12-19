@@ -14802,6 +14802,262 @@ def f99_patency_evidence():
     return svg(h1 + h2 + h3 + h4, b)
 
 
+# ---- figs_F102.py
+
+
+
+def _f102_f102_rect(x, y, w, h, cls, rx=4):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{h:.1f}" rx="{rx}" class="f-{cls}"/>'
+
+
+def _f102_f102_path(d, cls='f-l', style=''):
+    st = f' style="{style}"' if style else ''
+    return f'<path d="{d}" class="{cls}"{st}/>'
+
+
+def _f102_f102_lab(x, y, w, h, title, sub, cls):
+    """Box with a bold first line and small lines under it."""
+    if isinstance(sub, str):
+        sub = [sub]
+    out = _f102_f102_rect(x, y, w, h, cls, 9)
+    out += T(x + 10, y + 19, title, 'f-h', 'start')
+    out += T(x + 10, y + 36, sub, 'f-s', 'start')
+    return out
+
+
+def _f102_f102_dot(x, y, k, cls='warn'):
+    return f'<circle cx="{x}" cy="{y}" r="10" class="f-{cls}"/>' + T(x, y + 4.5, k, 'f-n f-s')
+
+
+def _f102_f102_hbars(y, items, vmax, lab_w=300, unit='%'):
+    """items: (label, value or (lo, hi), cls, text or None). Bars from zero."""
+    span = W - lab_w - 110
+    out = ''
+    for lab, v, cls, txt in items:
+        out += T(lab_w - 10, y + 19, lab, '', 'end')
+        out += _f102_f102_rect(lab_w, y + 4, span, 22, 'track', 4)
+        if isinstance(v, tuple):
+            lo, hi = v
+            out += _f102_f102_rect(lab_w + span * lo / vmax, y + 4, max(3, span * (hi - lo) / vmax), 22, cls, 4)
+            end = hi
+            s = txt or f'{lo:g} to {hi:g}{unit}'
+        else:
+            out += _f102_f102_rect(lab_w, y + 4, max(3, span * v / vmax), 22, cls, 4)
+            end = v
+            s = txt or f'{v:g}{unit}'
+        out += T(lab_w + span * end / vmax + 8, y + 20, s, 'f-n', 'start')
+        y += 32
+    return y, out
+
+
+def _f102_f102_axis(y, vmax, step, lab_w=300, unit='%'):
+    span = W - lab_w - 110
+    out = line(lab_w, y, lab_w + span, y, 'f-l')
+    v = 0
+    while v <= vmax + 1e-9:
+        x = lab_w + span * v / vmax
+        out += line(x, y, x, y + 5) + T(x, y + 19, f'{v:g}{unit}', 'f-s')
+        v += step
+    return out
+
+
+# ------------------------------------------------------------------ 1 incidence and mortality
+
+def f102_numbers():
+    """Reported incidence by procedure and early mortality, as quoted by the EACTS 2026 consensus."""
+    b = T(12, 22, 'Iatrogenic dissection is rare (mostly under 2%), but early mortality runs from 16% to over 60%', 'f-h', 'start')
+    b += T(12, 48, 'Reported incidence (range where the consensus gives one)', 'f-h', 'start')
+    inc = [('Cardiac operations', (0.04, 0.97), 'b1', None),
+           ('PCI, type A', (0.01, 1.89), 'b1', None),
+           ('TAVI', 0.15, 'b1', None),
+           ('Minimally invasive mitral, femoral bypass', 0.75, 'b1', '0.75% (1065 patients)'),
+           ('Endovascular procedures, type B', (1.2, 1.9), 'b1', None),
+           ('RTAD after TEVAR (2017 meta-analysis)', 2.5, 'warn', None)]
+    y, s = _f102_f102_hbars(58, inc, 3.0)
+    b += s + _f102_f102_axis(y + 4, 3.0, 0.5)
+    b += T(12, y + 44, 'Off this scale: RTAD in small series of hybrid arch repair or TEVAR, 1.3 to 22.0%;', 'f-s', 'start')
+    b += T(12, y + 61, 'all iatrogenic dissection in larger series and registries, 0.1 to 5.0%.', 'f-s', 'start')
+    y2 = y + 92
+    b += T(12, y2, 'Early mortality', 'f-h', 'start')
+    mort = [('GERAADA type A: iatrogenic, 30 days', 16, 'b1', None),
+            ('GERAADA type A: spontaneous, 30 days', 17, 'b0', None),
+            ('RTAD after TEVAR (meta-analysis)', 37, 'warn', None),
+            ('Minimally invasive mitral, 30 days', 38, 'warn', None),
+            ('Recognised late (registries)', 40, 'warn', 'over 40%'),
+            ('Recognition delayed (Biancari)', 60, 'warn', 'over 60%'),
+            ('After TAVI, 30 days', 67, 'warn', 'up to 67%')]
+    y3, s = _f102_f102_hbars(y2 + 10, mort, 80)
+    b += s + _f102_f102_axis(y3 + 4, 80, 20)
+    b += T(12, y3 + 44, 'Grey track = scale. Figures as quoted by the EACTS 2026 consensus (sections 3, 4, 5.3 and 6), from different series;', 'f-s', 'start')
+    b += T(12, y3 + 61, 'not comparable with each other. "Over" and "up to" values are drawn at the number given.', 'f-s', 'start')
+    return svg(y3 + 74, b)
+
+
+# ------------------------------------------------------------------ 2 entry sites
+
+def f102_entry_sites():
+    """Schematic aorta with surgical entry sites (left) and catheter entry sites (right)."""
+    b = T(12, 22, 'Where iatrogenic dissections start: surgical sites (left), catheter sites (right)', 'f-h', 'start')
+    ax, dx = 300, 440
+    # arch vessels
+    for x in (345, 372, 399):
+        b += _f102_f102_path(f'M{x} 104 L{x} 54', 'f-vessel', 'stroke-width:11')
+    # aorta
+    b += _f102_f102_path(f'M{ax} 420 L{ax} 200 C{ax} 120 {ax + 20} 100 {(ax + dx) / 2} 100 C{dx - 20} 100 {dx} 120 {dx} 200 '
+                    f'L{dx} 440', 'f-vessel', 'stroke-width:36')
+    b += _f102_f102_path(f'M{dx} 440 L{dx - 28} 500 M{dx} 440 L{dx + 28} 500', 'f-vessel', 'stroke-width:18')
+    # root and valve
+    b += f'<ellipse cx="{ax}" cy="428" rx="34" ry="20" class="f-b1"/>'
+    b += line(ax - 20, 444, ax + 20, 444, 'f-l')
+    b += T(ax, 468, 'aortic valve', 'f-s')
+    # coronary ostia
+    b += _f102_f102_path(f'M{ax - 30} 424 C{ax - 50} 430 {ax - 56} 446 {ax - 66} 462', 'f-vessel', 'stroke-width:7')
+    b += _f102_f102_path(f'M{ax + 30} 420 C{ax + 50} 424 {ax + 58} 440 {ax + 70} 452', 'f-vessel', 'stroke-width:7')
+    # arterial cannula from left into distal ascending
+    b += _f102_f102_path(f'M{ax - 70} 176 L{ax - 10} 196', 'f-l', 'stroke-width:4')
+    # clamp
+    b += f'<line x1="{ax - 30}" y1="250" x2="{ax + 30}" y2="250" class="f-cut" style="stroke-width:4"/>'
+    # proximal anastomosis / aortotomy
+    b += f'<circle cx="{ax + 6}" cy="300" r="6" class="f-b0"/>'
+    # cardioplegia needle
+    b += _f102_f102_path(f'M{ax - 60} 350 L{ax - 8} 352', 'f-l', 'stroke-width:2.5')
+    # femoral cannula
+    b += _f102_f102_path(f'M{dx - 70} 520 L{dx - 32} 498', 'f-l', 'stroke-width:4')
+    # TEVAR stent graft in proximal descending and retrograde tear arrow
+    b += _f102_f102_path(f'M{dx - 12} 140 L{dx - 12} 260 M{dx + 12} 140 L{dx + 12} 260', 'f-stent')
+    b += f'<path d="M{dx - 6} 132 C{dx - 30} 96 {ax + 40} 92 {ax + 6} 150" class="f-cut" marker-end="url(#ah)" stroke-dasharray="6 4"/>'
+    # dots
+    left = [(ax - 10, 196, '1'), (ax - 30, 250, '2'), (ax + 6, 300, '3'), (ax - 8, 352, '4'), (dx - 32, 498, '5')]
+    right = [(ax + 62, 444, 'A'), (ax + 34, 432, 'B'), (dx + 12, 150, 'C'), (ax + 26, 400, 'D')]
+    # label boxes
+    ll = [(40, '1 Arterial cannula, in and out', ['jet or tip in the media; also', 'at decannulation']),
+          (104, '2 Cross-clamp, side clamp', ['repeated or side clamping;', 'clamp at MAP 65 to 70']),
+          (168, '3 Aortotomy, proximal', ['anastomosis, punch, suture', 'line: delaminated intima']),
+          (232, '4 Cardioplegia needle,', ['root vent: failed arrest,', 'new AR, coronary malperfusion']),
+          (434, '5 Femoral cannula,', ['retrograde flow: independent', 'risk factor'])]
+    lw = 205
+    lyc = {}
+    for yy, t1, t2 in ll:
+        b += _f102_f102_lab(8, yy, lw, 58, t1, t2, 'b0')
+        lyc[t1[0]] = yy + 29
+    rl = [(300, 'A PCI: coronary ostium', ['type A 0.01 to 1.89%;', 'Dunning I to III']),
+          (364, 'B TAVI: annulus, root', ['0.15%; 30-day mortality', 'up to 67%']),
+          (60, 'C TEVAR: proximal landing', ['zone, tear runs back (RTAD):', '1 to 2%; deaths over 40%']),
+          (428, 'D Ablation, septal occluder', ['transseptal puncture, root', 'trauma (rare)'])]
+    rx = 507
+    ryc = {}
+    for yy, t1, t2 in rl:
+        b += _f102_f102_lab(rx, yy, 205, 58, t1, t2, 'b1')
+        ryc[t1[0]] = yy + 29
+    for x, y, k in left:
+        b += line(8 + lw, lyc[k], x - 10, y, 'f-dash')
+    for x, y, k in right:
+        b += line(rx, ryc[k], x + 10, y, 'f-dash')
+    for x, y, k in left:
+        b += _f102_f102_dot(x, y, k)
+    for x, y, k in right:
+        b += _f102_f102_dot(x, y, k, 'b1')
+    b += T(dx + 22, 236, 'stent graft', 'f-s', 'start')
+    b += T(12, 546, 'Arrangement schematic, not to scale. Drawn for these notes from the EACTS 2026 consensus (Table 2, sections 3 to 6);', 'f-s', 'start')
+    b += T(12, 563, 'cardiac operations overall 0.04 to 0.97%. Numbers are as the consensus quotes them.', 'f-s', 'start')
+    return svg(574, b)
+
+
+# ------------------------------------------------------------------ 3 recognition to action
+
+def f102_triage():
+    """Signs, first test and first action by setting, then the extent-based choice."""
+    b = T(12, 22, 'Suspected iatrogenic dissection: from the sign to the first move', 'f-h', 'start')
+    cols = [(118, 238, 'Warning signs'), (364, 150, 'Confirm with'), (522, 190, 'First action')]
+    for x, w, t in cols:
+        b += T(x + w / 2, 48, t, 'f-h')
+    rows = [('Theatre', ['Blue or swollen aorta; line pressure', 'out of step with radial; poor venous', 'return; NIRS asymmetry; failed arrest'],
+             ['TOE (routine) +', 'epiaortic scan +', 'look at the aorta'],
+             ['Stop the culprit cannula;', 'move inflow to axillary or', 'innominate; aorta first'], 'warn'),
+            ('PCI', ['Contrast staining, flap, lost', 'coronary flow; damped or lost', 'diastolic pressure in the guide'],
+             ['Angiography,', 'IVUS'],
+             ['Stop contrast; ostial stent;', 'stable: finish angiogram;', 'spreading: call surgeons'], 'b1'),
+            ('TAVI, TEVAR, ablation', ['Contrast outside the root; sudden', 'hypotension; tamponade; new AR', 'or malperfusion after deployment'],
+             ['TOE or TTE,', 'aortogram (IVUS),', 'intracardiac echo'],
+             ['Pericardiocentesis for', 'tamponade; surgical backup;', 'early CTA (RTAD)'], 'b1'),
+            ('Afterwards', ['Instability, chest pain or', 'stroke, even days later'],
+             ['ECG-gated CTA', 'within 1 h'],
+             ['Aortic team; transfer if', 'no team on site'], 'b0')]
+    y = 58
+    for name, signs, test, act, cls in rows:
+        h = 64
+        b += box(8, y, 102, h, name.split(', ') if ',' in name else name, cls, 'f-h')
+        b += box(118, y, 238, h, signs, 'b0', 'f-s')
+        b += box(364, y, 150, h, test, 'b0', 'f-s')
+        b += box(522, y, 190, h, act, cls, 'f-s')
+        b += arrow(356, y + h / 2, 362, y + h / 2) + arrow(514, y + h / 2, 520, y + h / 2)
+        y += h + 10
+    # extent decision
+    b += line(360, y + 2, 360, y + 18) + line(120, y + 18, 600, y + 18)
+    for x in (120, 360, 600):
+        b += arrow(x, y + 18, x, y + 34)
+    yb = y + 36
+    b += _f102_f102_lab(8, yb, 230, 132, 'Limited and stable', ['No tamponade, no significant AR,', 'no malperfusion (mostly type B).',
+                                                          'Watch in ICU 48 to 72 h:', 'systolic 100 to 120, HR 60 to 80;',
+                                                          'CTA within 12 h, again by 48 h;', 'progression: repair'], 'ok')
+    b += _f102_f102_lab(246, yb, 228, 132, 'Extensive or unstable', ['Effusion, rupture, bleeding,', 'acute AR, instability.',
+                                                               'Emergency repair by site:', 'type A open (ascending and', 'hemiarch usually enough);',
+                                                               'complicated type B: TEVAR'], 'warn')
+    b += _f102_f102_lab(482, yb, 230, 132, 'Malperfusion or shock', ['Restore coronary, brain or gut', 'flow; refractory shock: consider',
+                                                               'temporary MCS before repair', '(microaxial pump; add VA-ECLS', 'for biventricular failure or',
+                                                               'lactate 8 mmol/L or more)'], 'warn')
+    b += T(12, yb + 154, 'Original layout drawn for these notes from the EACTS 2026 consensus (sections 6 to 8, Tables 2, 8, 9 and 12,', 'f-s', 'start')
+    b += T(12, yb + 171, 'Figures 3 and 6). Not a copy of the published algorithms.', 'f-s', 'start')
+    return svg(yb + 182, b)
+
+
+# ------------------------------------------------------------------ 4 statements at a glance
+
+def f102_recs():
+    """Statements at a glance plus the imaging clock."""
+    b = T(12, 22, 'EACTS 2026 statements at a glance (none graded; 75% agreement needed to pass)', 'f-h', 'start')
+    # imaging clock
+    b += T(12, 50, 'The imaging clock', 'f-h', 'start')
+    pts = [('suspected', 'CTA by 1 h', 'warn'), ('confirmed,', 'stable: ECG', 'warn'), ('repeat', 'by 48 h', 'b1'),
+           ('before', 'discharge', 'b1'), ('3 months', '', 'ok'), ('12 months', '', 'ok'), ('then', 'yearly', 'ok')]
+    sub3 = {1: 'CTA by 12 h'}
+    x0, x1, yl = 50, 680, 98
+    b += line(x0, yl, x1, yl, 'f-l')
+    step = (x1 - x0) / (len(pts) - 1)
+    for i, (a, c, cls) in enumerate(pts):
+        x = x0 + i * step
+        b += f'<circle cx="{x:.1f}" cy="{yl}" r="8" class="f-{cls}"/>'
+        b += T(x, yl + 26, a, 'f-s')
+        if c:
+            b += T(x, yl + 42, c, 'f-s')
+        if i in sub3:
+            b += T(x, yl + 58, sub3[i], 'f-s')
+    b += T(x0 + 1 * step, yl - 18, 'conservative care, Table 8', 'f-s')
+    b += line(x0, yl - 13, x0 + 2 * step, yl - 13, 'f-l')
+    b += T(x0 + 3 * step, yl - 18, 'after repair', 'f-s')
+    b += T(x0 + 5 * step, yl - 18, 'all patients, Table 13', 'f-s')
+    b += line(x0 + 4 * step, yl - 13, x1, yl - 13, 'f-l')
+    # tiles
+    tl = [('Define (T1)', ['Extent: A, B, non-A non-B', 'Mechanism: surgical or', 'interventional; record TEM'], 'b0'),
+          ('Prevent: surgery (T2)', ['CTA if aortic disease;', 'avoid aorta and CPB if high', 'risk; healthy site on imaging;', 'wire seen in true lumen'], 'b0'),
+          ('Catheters (T3-5)', ['TEVAR oversize 10% max,', '5% in dissection; zones', 'no wider than 38 mm; TAVI', 'limit oversizing; PCI soft tips'], 'b0'),
+          ('Detect (T6)', ['ECG-gated CTA is the gold', 'standard; routine TOE in', 'surgery; angiogram after', 'TAVI or TEVAR'], 'b1'),
+          ('Team (T7)', ['Aortic team for every case;', 'no team: transfer; local', 'SOPs and transfer', 'agreements'], 'b1'),
+          ('Watch (T8)', ['Limited, stable, no', 'malperfusion: ICU; avoid', 'systolic over 120 and', 'heart rate over 80'], 'ok'),
+          ('Treat (T9-11)', ['Unstable or complicated:', 'emergency repair; type B:', 'TEVAR (recommended);', 're-site inflow in theatre'], 'warn'),
+          ('Support (T12-13)', ['Restore coronary, brain, gut', 'flow; tMCS if unstable after', 'repair; aortic centre for', 'later aortic work'], 'warn')]
+    w, h = 171, 104
+    for i, (t, s, cls) in enumerate(tl):
+        x = 8 + (i % 4) * (w + 7)
+        y = 176 + (i // 4) * (h + 10)
+        b += _f102_f102_lab(x, y, w, h, t, s, cls)
+    yb = 176 + 2 * (h + 10)
+    b += T(12, yb + 12, 'Drawn for these notes from Consensus Statements Tables 1 to 13 of the EACTS 2026 consensus (T = table).', 'f-s', 'start')
+    b += T(12, yb + 29, 'Verbs: "recommended" only for soft-tip guide catheters in PCI and emergency TEVAR for high-risk type B;', 'f-s', 'start')
+    b += T(12, yb + 46, 'most others "should"; preoperative CTA, transfer and extensive root or arch repair are "should be considered" or "may".', 'f-s', 'start')
+    return svg(yb + 58, b)
+
+
 # ---- figs_S1.py
 
 

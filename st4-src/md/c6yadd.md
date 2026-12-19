@@ -1,11 +1,11 @@
 ## Intraoperative iatrogenic aortic dissection: recognition and rescue
 
-Added 21 November 2026 from Wu J, Sun T, Lin P, Wang S. Intraoperative Iatrogenic Aortic Dissection in Cardiovascular Surgery: Case Series and Literature Review. J Cardiovasc Dev Dis 2026;13(1):5. doi:10.3390/jcdd13010005. Read from the online full text (case series results and discussion). No EACTS consensus document on iatrogenic dissection was found (corrected 15 December 2026: one now exists, the EACTS expert consensus document on iatrogenic aortic dissection, Eur J Cardiothorac Surg 2026, doi:10.1093/ejcts/ezag221, EACTS page dated 25 November 2026. Only the abstract on the [EACTS page](https://www.eacts.org/clinical-practice-guideline/eacts-expert-consensus-document-on-iatrogenic-aortic-dissection/) was read, so nothing in this section comes from it). At the time of writing: the EACTS 2026 annual meeting publications guide lists a session and three papers on the subject (including Bauer et al., Eur J Cardiothorac Surg 2025, doi:10.1093/ejcts/ezaf135, on minimally invasive atrioventricular valve surgery), but no consensus. Those papers and the STS and GERAADA reports below could not be opened; their figures are as quoted by Wu et al. The ESC 2024 material on iatrogenic injury and the Dunning classification is earlier in this tab.
+Added 21 November 2026 from Wu J, Sun T, Lin P, Wang S. Intraoperative Iatrogenic Aortic Dissection in Cardiovascular Surgery: Case Series and Literature Review. J Cardiovasc Dev Dis 2026;13(1):5. doi:10.3390/jcdd13010005. Read from the online full text (case series results and discussion). No EACTS consensus document on iatrogenic dissection was found (corrected 15 December 2026: one now exists, the EACTS expert consensus document on iatrogenic aortic dissection, Eur J Cardiothorac Surg 2026, doi:10.1093/ejcts/ezag221, EACTS page dated 25 November 2026. At that point only the abstract on the [EACTS page](https://www.eacts.org/clinical-practice-guideline/eacts-expert-consensus-document-on-iatrogenic-aortic-dissection/) had been read (previously abstract only). Corrected 19 December 2026: the full text has now been read from Tobin's uploaded copy and is summarised in "EACTS 2026 iatrogenic aortic dissection consensus (1)" to "(3)" later in this tab. Its statements have no class or level. It agrees with the rescue steps below and adds routine intraoperative TOE ("should") and repair of the proximal aorta before the planned operation when there is malperfusion ("should")). At the time of writing: the EACTS 2026 annual meeting publications guide lists a session and three papers on the subject (including Bauer et al., Eur J Cardiothorac Surg 2025, doi:10.1093/ejcts/ezaf135, on minimally invasive atrioventricular valve surgery), but no consensus. Those papers and the STS and GERAADA reports below could not be opened; their figures are as quoted by Wu et al. The ESC 2024 material on iatrogenic injury and the Dunning classification is earlier in this tab.
 
 ### Size of the problem
-- Incidence 0.06 to 0.23% of cardiac operations, depending on operation and cannulation.
+- Incidence 0.06 to 0.23% of cardiac operations, depending on operation and cannulation (Wu). The EACTS 2026 consensus quotes 0.04 to 0.97% of cardiac operations ("EACTS 2026 iatrogenic aortic dissection consensus (1)").
 - STS database (over 2 million operations, Williams 2010): 0.058%, with almost half of these patients dying.
-- Minimally invasive surgery, single centre (quoted by Wu): 8 dissections in 1,070 operations (0.75%); all converted to sternotomy; in-hospital mortality 37.5%. Risk was linked to incomplete aortic imaging before surgery, heavy calcification and difficult peripheral access.
+- Minimally invasive surgery, single centre (quoted by Wu): 8 dissections in 1,070 operations (0.75%); all converted to sternotomy; in-hospital mortality 37.5%. (The EACTS 2026 consensus quotes a single-centre series, Bauer 2025, as 1065 patients, 0.75%, 30-day mortality 38%; probably the same series.) Risk was linked to incomplete aortic imaging before surgery, heavy calcification and difficult peripheral access.
 
 ### Wu series: 31 patients
 | Feature | Finding |
@@ -616,7 +616,7 @@ Added 15 December 2026. A summary of the three sections above and the guideline 
 
 Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
 
-- **EACTS 2026 expert consensus on iatrogenic aortic dissection** (Eur J Cardiothorac Surg 2026, doi:10.1093/ejcts/ezag221; EACTS page dated 25 November 2026). New. Affects "Intraoperative iatrogenic aortic dissection: recognition and rescue", phrase "No EACTS consensus document on iatrogenic dissection was found" (corrected in place: the document exists and was not read). The abstract covers open surgery and catheter procedures, definitions and classification, and surgical, endovascular and conservative management. No content change can be made until the paper is read. Source: [EACTS page](https://www.eacts.org/clinical-practice-guideline/eacts-expert-consensus-document-on-iatrogenic-aortic-dissection/). How read: abstract on the EACTS page only. No statements, classes or numbers were visible; the full text could not be opened.
+- **EACTS 2026 expert consensus on iatrogenic aortic dissection** (Eur J Cardiothorac Surg 2026, doi:10.1093/ejcts/ezag221; EACTS page dated 25 November 2026). New. Affects "Intraoperative iatrogenic aortic dissection: recognition and rescue", phrase "No EACTS consensus document on iatrogenic dissection was found" (corrected in place: the document exists and was not read). The abstract covers open surgery and catheter procedures, definitions and classification, and surgical, endovascular and conservative management. No content change can be made until the paper is read. Source: [EACTS page](https://www.eacts.org/clinical-practice-guideline/eacts-expert-consensus-document-on-iatrogenic-aortic-dissection/). How read on 15 December: abstract on the EACTS page only (previously abstract only; no statements, classes or numbers were visible). Updated 19 December 2026: full text read (Tobin's uploaded copy, 25 pages; Luehr et al., Eur J Cardiothorac Surg 2026;68(11-12):ezag221). Summarised in "EACTS 2026 iatrogenic aortic dissection consensus (1)" to "(3)" in this tab; the rescue section's source line and incidence line have been corrected to point there. The document prints 13 tables of consensus statements with no class or level.
 - **ESVS 2026 guideline on the descending thoracic and thoracoabdominal aorta** (Wanhainen et al. Eur J Vasc Endovasc Surg 2026, doi:10.1016/j.ejvs.2025.12.050). Current; now verified in part. Source: [journal pre-proof PDF](https://orbi.uliege.be/bitstream/2268/340873/1/A.%20Wanhalhen_Eur%20society%20for%20Vasc%20Surgery%20%282026%29.pdf). How read: journal pre-proof PDF, first 100,000 of 576,000 characters (the recommendation summary), through a summarising fetch tool.
     - "quote the 2026 ESVS descending and thoracoabdominal guideline as using ≥60 mm ... (FRCS Atlas draft; not checked against a primary source...)": now checked (marked in place). Recommendation 61: repair should be considered at 6.0 cm or more (IIa). Recommendation 62: 5.5 cm may be considered in selected patients (IIb). Recommendation 63: earlier for non-infected saccular aneurysms (IIb). All apply to thoracoabdominal aneurysms too.
     - Additions available for the same section: TEVAR first line for descending aneurysm (Rec 64, I); fenestrated or branched repair first line for thoracoabdominal aneurysm (Rec 65, IIa); uncomplicated type B: conservative (Rec 38, IIa), routine TEVAR not indicated outside trials (Rec 37, III), TEVAR may be considered with early expansion or diameter over 4.0 cm (Rec 39, IIb); complicated type B: immediate TEVAR covering the entry tear (Rec 40, I); prophylactic CSF drainage for open repair (Rec 25, I), rescue drainage may be preferable in extensive TEVAR (Rec 26, IIb); left subclavian revascularisation when covered (Rec 21, IIa).
@@ -644,6 +644,224 @@ The study read 35 CT scans of acute dissection and 24 of chronic dissection, and
 - The authors' own ranking: beak sign and larger area first; calcification pattern, thrombus, cobwebs and the arch wrap-around are less common and less reliable.
 
 Source: LePage MA, Quint LE, Sonnad SS, Deeb GM, Williams DM. Aortic dissection: CT features that distinguish true lumen from false lumen. AJR Am J Roentgenol 2001;177:207-211, doi:10.2214/ajr.177.1.1770207 (read as search-engine excerpts of the journal's full-text page on 16 December 2026; the page itself and the full Table 1 could not be opened; abstract conclusion confirmed on a second index page).
+
+## EACTS 2026 iatrogenic aortic dissection consensus (1)
+
+Added 19 December 2026 from Luehr M, Nersesian G, Pitts L, Di Marco L, Dumfarth J, Nienaber CA, et al. EACTS Expert Consensus Document on Iatrogenic Aortic Dissection. Eur J Cardiothorac Surg 2026;68(11-12):ezag221. doi:10.1093/ejcts/ezag221. Full text read (Tobin's uploaded copy, 25 pages), with the figures on pages 2, 5, 10, 12, 14 and 19 viewed. The online-only supplement (search strategy) was not available. Until now the notes had only the abstract.
+
+**How to quote it.** The document gives 13 "Consensus Statements" tables (about 40 statements). **None has a class of recommendation or level of evidence.** Statements needed at least 75% agreement in an anonymous vote, with at least 80% of members voting. Strength shows only in the verb ("is recommended", "should", "should be considered"), and the tables below give that verb as printed. The evidence is mostly registries, meta-analyses and case series (series of fewer than 3 patients were left out). It is the first EACTS document on iatrogenic aortic dissection (IAD).
+
+### Definition and classification
+- IAD: an acute aortic dissection that starts during or immediately after an invasive cardiovascular procedure (cardiac surgery, catheter intervention, endovascular procedure), from passage through or handling within the aorta. Hiratzka's intimal tear classes I to V put IAD in class V.
+- Mechanism: direct intimal injury from a cannula or dilator tip, a cross-clamp, or a device (catheter, balloon, introducer, stent, valve). Catheter dissections are often local. Dissections from cannulation or clamping can spread widely and look like spontaneous dissection.
+- Describe it by **extent** (type A, type B, non-A non-B), **mechanism** (surgical or interventional), **TEM** (type, entry, malperfusion) and **timing** (intraoperative, early postoperative or delayed). There is no dedicated classification.
+- For catheter dissection at a coronary ostium the document uses **Dunning** (see "EACTS 2026 iatrogenic aortic dissection consensus (3)").
+
+| Consensus Statements Table 1: definition | As printed |
+|---|---|
+| Classify IAD by extent (A, B, non-A non-B) and by mechanism (surgical or interventional) | should |
+| Use TEM to record the entry-tear site and any malperfusion | should |
+
+### Incidence
+!fig f102_numbers | Iatrogenic aortic dissection: reported incidence by procedure and early mortality, bars from zero. Drawn for these notes from the EACTS 2026 consensus, sections 3, 4, 5.3 and 6 (figures as the consensus quotes them).
+
+| Setting | Figure (source the consensus cites) |
+|---|---|
+| All procedures, larger studies and registries | 0.1 to 5.0% |
+| Cardiac operations | 0.04 to 0.97% |
+| PCI, type A IAD | 0.01 to 1.89% |
+| Type B IAD, endovascular procedures | about 1.2 to 1.9% |
+| Retrograde type A (RTAD) after hybrid arch repair or TEVAR | 1.3 to 22.0% (small series); 2.5% in a 2017 meta-analysis, mortality 37%; section 5.3 says 1 to 2%, with deaths often over 40% |
+| TAVI | 0.15%; 30-day mortality up to 67% |
+| Minimally invasive mitral repair, femoral bypass (1065 patients, single centre) | 0.75%; 30-day mortality 38% |
+| Transcatheter procedures as the cause | up to 41.2% of all IADs |
+| Catheter ablation, septal occluders | rare case reports (transseptal puncture, root trauma, large ASD devices) |
+
+- No incidence is given for IAD caused by ECMO, a balloon pump or other mechanical support. Peripheral (axillary or femoral) cannulation, "especially in an emergency setting", is listed as a procedural risk factor (Figure 2).
+- **IRAD 2002:** 5% of dissections were iatrogenic: 76% type A, 24% type B. Type A causes: open cardiac surgery 69%, angiography or endovascular work 27%. Type B: endovascular 87%, open surgery 12%. Previous CABG in 28% (4% in spontaneous dissection). Type A deaths the same as spontaneous; type B IAD deaths higher than spontaneous type B.
+- **GERAADA:** up to 5% of type A were iatrogenic. There was less supra-aortic branch involvement, tamponade and neurological deficit before surgery. 30-day mortality was the same (16% vs 17%).
+- **IAD during PCI, 168 patients:** long-term death predicted by critical preoperative state (HR 3.5) and coronary occlusion during PCI (HR 2.6). Freedom from major adverse cardiac and cerebrovascular events was 60 ± 4% at 5 years and 42 ± 5% at 10 years.
+- The true incidence is probably under-reported, because small dissections are treated conservatively and focal ones are missed.
+
+### Risk factors
+| Patient | Procedure |
+|---|---|
+| Atherosclerosis and calcification (seems the main substrate) | Aortic cannulation and cross-clamping (including repeated or side clamping) |
+| Ascending aneurysm (TAVI: ascending over 45 mm) | Handling the coronary ostia; forceful handling of the aorta |
+| Complex aortic anatomy | Stiff wires |
+| Connective tissue disease (HTAD: a risk with older age, female sex and atherosclerosis, but not the main one) | Peripheral cannulation (axillary, femoral), especially in an emergency |
+| Advanced age; inflammatory aortic disease | Previous cardiac or aortic surgery |
+
+- **Cardiac surgery:** femoral cannulation with retrograde aortic flow is an independent risk factor. In one meta-analysis an endoaortic balloon had more IAD than a transthoracic clamp, but that result is confounded.
+- **TEVAR (RTAD):** commoner after TEVAR for acute type B dissection than for aneurysm. Other risks: more proximal landing, proximal bare stents, oversizing, post-ballooning, arch manipulation, and a short distance from the aortic valve to the proximal landing zone. HTAD raises late stent-graft problems.
+- **TAVI:** annular rupture or root injury from aggressive pre-ballooning, oversizing, bulky asymmetric calcium or LVOT calcium. Retrograde spread can happen while devices cross the arch.
+- **PCI (Table 1 of the document):** anomalous or ectopic origin, shepherd's crook RCA, tortuous or calcified coronaries, ostial vessel under 3.0 mm, atheromatous ostial lesion, spasm; difficult access (tortuous iliac or subclavian, high innominate origin, arteria lusoria, brachial or subclavian loops, radial spasm); older age, female sex; diabetes, hypertension, smoking; acute MI; chronic total occlusion; HTAD.
+
+### Prevention
+Three pillars: imaging before the procedure, technique, and monitoring during it.
+- **CTA** from the carotids to the femorals, resolution 1 mm or finer, ECG-gated at the root and ascending aorta, read in 2D and 3D. Assess diameters, wall quality, hard and soft plaque, and iliofemoral tortuosity.
+- **Epiaortic scanning** finds atheroma better than palpation. Confirm the guidewire position with ultrasound during Seldinger cannulation.
+- **Cannulation:** a healthy segment confirmed by imaging, centrally if possible. Use the smallest cannula the flow allows. Check backflow, line pressure and pulsatility. With atheroma, use a flexible femoral cannula whose tip sits in the abdominal aorta.
+- **Clamping:** clamp a non-calcified segment with the least force. Lower the MAP markedly when you clamp and unclamp. Avoid repeated and side clamping. Off pump, keep the MAP at 65 to 70 mmHg. Consider off-pump CABG, and LVAD implant or explant off pump or on temporary support.
+- **TEVAR:** landing zones under 38 mm wide and over 25 mm long, healthy and straight, not in a "gothic" arch. Oversize no more than 10% in fragile proximal zones, no more than 5% in dissection, and never over 20%. Use tapered grafts and fluoroscopy for every device. Avoid high-pressure ballooning. Keep systolic 100 to 120 mmHg and deploy under rapid pacing. In elective uncomplicated HTAD, prefer open surgery.
+- **TAVI:** size from the CTA annulus (area and perimeter). With high-risk calcium, prefer self-expanding repositionable valves and accept some paravalvular leak.
+- **PCI:** cardiac CTA if pre-test probability is low or revascularisation would not change surgery. Echo screen of the root and ascending aorta before every PCI, emergencies included ("strongly recommended" in the text). Use soft-tip wires. Avoid deep ostial seating, oversized or Amplatz catheters, and excess torque. Stop contrast at the first pressure damping. Keep covered stents on the shelf.
+
+## EACTS 2026 iatrogenic aortic dissection consensus (2)
+
+Added 19 December 2026 from the EACTS 2026 consensus on iatrogenic aortic dissection (Luehr et al., Eur J Cardiothorac Surg 2026;68(11-12):ezag221). Full text read (Tobin's uploaded copy, 25 pages). Statements carry no class or level; the verb is given as printed.
+
+### Prevention statements
+The measures behind these are in "EACTS 2026 iatrogenic aortic dissection consensus (1)".
+
+| Statement (Consensus Statements Tables 2 to 5) | As printed |
+|---|---|
+| Cardiac surgery: preoperative CTA if known or suspected aortic disease (atheroma, aneurysm, HTAD, previous aortic work), complex vascular anatomy or other IAD risk | should be considered |
+| High risk (severe atherosclerosis, calcified or porcelain aorta, HTAD, aneurysm): avoid direct aortic cannulation, CPB and clamping where feasible | should be applied |
+| Arterial cannulation in a healthy aortic segment or artery (axillary or femoral), confirmed by TOE or epiaortic scan where feasible | should |
+| Seldinger: TOE, fluoroscopy or ultrasound to show the wire in the true lumen | should |
+| TEVAR: avoid oversizing over 10%; in dissection, no more than 5% | should |
+| TEVAR: proximal and distal landing zones no wider than 38 mm | should |
+| TAVI with a dilated root or ascending aorta: allow for the higher IAD risk when planning | should be considered |
+| TAVI with subannular or LVOT calcium: minimise oversizing; consider self-expanding repositionable valves | should; should be considered |
+| PCI with a dilated or calcified root at high risk: coronary CTA as the first test | should be considered |
+| Before elective PCI: echo or CTA of the root and ascending aorta | should be considered |
+| During PCI: soft-tip guide catheters with little torque | recommended |
+| During PCI: low-stiffness wires; minimal post-dilatation after ostial stenting (IVUS to avoid oversizing); ostial calcium modification only in selected cases by very experienced operators | wording as advice, no verb grade |
+
+!fig f102_entry_sites | Where iatrogenic dissections start: surgical entry sites (cannula, cardioplegia needle or root vent, clamp, aortotomy and proximal anastomoses, decannulation, femoral cannula with retrograde flow) and catheter entry sites (coronary ostium in PCI, annulus and root in TAVI, proximal landing zone in TEVAR, septum and root in ablation). Arrangement schematic drawn for these notes from the EACTS 2026 consensus, Table 2 and sections 4 to 6.
+
+### Recognition
+| Setting | Warning signs | First test |
+|---|---|---|
+| Theatre | Haematoma under the adventitia; change in wall colour or size; arterial line pressure out of step with the radial; resistance to the test volume; poor venous return once on bypass; pulse deficit; asymmetric NIRS; unexpected mediastinal bleeding or effusion; failed cardioplegic arrest; new AR | TOE (routine), plus epiaortic scan and direct look; repeat after cannulation and clamping |
+| Catheter lab (PCI) | Contrast staining, visible flap, loss of coronary flow; pressure damping or loss of diastolic pressure in the guide (false-lumen engagement) | Angiography; IVUS. Stop contrast and stent the ostium |
+| TAVI | Contrast outside the annulus or ascending aorta; sudden hypotension; loss of diastolic pressure; tamponade | TOE or TTE; CTA if unstable afterwards |
+| TEVAR | Hypotension, tamponade or new malperfusion after deployment; new AR or proximal tear on TOE | Aortography with IVUS; early CTA, as many RTADs appear within hours to days |
+| Ablation | Abrupt hypotension; new or growing effusion | Intracardiac echo |
+| After any procedure | Instability, chest pain or stroke, even days later | ECG-gated CTA |
+
+- **Timing matters.** Late recognition carries over 40% mortality, and delayed recognition over 60% (Biancari). No "most vulnerable" time window after a procedure can be defined.
+- Before bypass starts, routinely check the arterial line pressure against a peripheral arterial line ("mandatory"). With peripheral cannulation, look at the descending aorta on TOE.
+
+!fig f102_triage | Suspected iatrogenic dissection: signs, first test and first action in theatre, the catheter laboratory and after the procedure, ending in the extent-based choice between watchful waiting, repair and support. Original layout drawn for these notes from the EACTS 2026 consensus, sections 6 to 8 and Figures 3 and 6.
+
+| Consensus Statements Table 6: diagnostics | As printed |
+|---|---|
+| ECG-triggered CTA is the gold standard for diagnosis and assessment | statement |
+| Investigate IAD at once for: subadventitial haematoma, sudden hypotension, loss of diastolic pressure, acute AR, effusion, loss of coronary flow, unexplained arrhythmia, or any suspicion | should |
+| Use TOE and epiaortic scanning during operations to detect aortic injury | should |
+| IAD during angiography, patient stable: finish the coronary angiogram | should |
+| Routine intraoperative TOE in cardiac surgery to detect or exclude IAD | should |
+| After TAVI or TEVAR: an intraprocedural angiogram to exclude suspected IAD | should |
+
+### Response in theatre, by entry site (from the document's Table 2)
+Common signs at every site: a haematoma under the adventitia, a change in wall colour, size or shape, and sudden changes in arterial line pressure or NIRS. The first step is always TOE of the arch and descending aorta.
+
+| Entry | Immediate response | Prevention |
+|---|---|---|
+| Aortic cannula | Stop bypass if applicable; remove the cannula; change cannulation site | Healthy segment (palpation or imaging); Seldinger; no large bore or force; cannulate at MAP 65 to 70; avoid bypass if possible |
+| Cardioplegia needle or root vent (may cause failed arrest, new AR, coronary malperfusion) | Stop cardioplegia or venting; fibrillate; give cardioplegia directly into the ostia or retrogradely; remove an ascending arterial cannula and re-site | Healthy segment; insert at MAP 65 to 70 |
+| Cross-clamp or side clamp | Change strategy if needed | Clamp a healthy segment distally; apply and release at MAP 65 to 70 or on low flow |
+| Aortotomy, proximal anastomosis, punch, suture line | Change strategy (for example local repair) | Image to avoid atheroma; full-thickness bites; avoid central anastomoses in high-risk cases |
+| Peripheral cannula, retrograde flow (retroperitoneal haematoma, swollen vessel) | Stop bypass if applicable; remove the cannula; re-site | Healthy vessel; Seldinger; cannulate at MAP 65 to 70 |
+| Decannulation | Cannulate a healthy branch if repair is likely | Remove at MAP 65 to 70; avoid bypass where possible |
+
+**Then (section 8):**
+1. Change strategy at once.
+2. Re-establish bypass through an uninvolved artery: right axillary, innominate or direct aortic. That gives antegrade body flow and selective cerebral perfusion.
+3. Add a femoral pressure line to see distal perfusion, and use NIRS and TOE.
+4. Cool to low-to-moderate or high-to-moderate hypothermia.
+5. Resect the entry tear with the aorta inspected during circulatory arrest. Most need ascending and hemiarch replacement only. Root or total arch replacement is less common.
+6. **With malperfusion, repair the proximal aorta first, then finish the planned operation.**
+7. If the coronaries are involved, the root may need CABG as well. Frozen elephant trunk is for dissection into or beyond the arch, weighed against the extra ischaemic time.
+
+- **Minimal access:** the mortality does not seem to differ from sternotomy, but most patients need conversion to sternotomy for the repair.
+- **Missed in theatre:** the dissection may be found later on ICU.
+
+| Consensus Statements Table 11: surgery | As printed |
+|---|---|
+| IAD confirmed in theatre: rethink the strategy at once to prevent rupture and spread and to keep organs perfused | should |
+| Cannulation IAD: restart bypass through an artery not involved. With malperfusion, finish the index operation after the proximal aortic repair | should |
+| Extensive IAD: root and/or arch repair, weighed against the extra cumulative ischaemic time | may be considered |
+
+## EACTS 2026 iatrogenic aortic dissection consensus (3)
+
+Added 19 December 2026 from the EACTS 2026 consensus on iatrogenic aortic dissection (Luehr et al., Eur J Cardiothorac Surg 2026;68(11-12):ezag221). Full text read (Tobin's uploaded copy, 25 pages). Statements carry no class or level; the verb is given as printed.
+
+### Who can be watched
+- **Criteria:** localised, limited extent; no tamponade or significant AR; no malperfusion (limb, brain, heart or gut); stable haemodynamics. This mostly means type B. Type A is usually operated on, as in spontaneous dissection.
+- **Care:** intermediate or intensive care for the first 48 to 72 h. Keep systolic 100 to 120 mmHg and heart rate 60 to 80. Give an IV beta-blocker first (esmolol, labetalol), then nicardipine or nitroprusside only after beta-blockade. Give analgesia. Repeat CTA or TOE; the first CTA is usually at 24 to 48 h. Keep surgical backup.
+
+!fig f102_recs | The EACTS 2026 consensus statements at a glance, with the clock for imaging after a suspected iatrogenic dissection (CTA within 1 h, first ECG-gated CTA within 12 h, repeat within 48 h, CTA before discharge, then 3 and 12 months and yearly). Drawn for these notes from Consensus Statements Tables 1 to 13; the document grades none of them.
+
+| Consensus Statements Tables 7 to 10 | As printed |
+|---|---|
+| Involve an interdisciplinary aortic team in every suspected or confirmed IAD | should |
+| No aortic team: consider transfer to a specialist centre | should be considered |
+| No team or no capacity: write local SOPs with set transfer pathways and agreements | should |
+| Localised, limited IAD, stable, no malperfusion: start with watchful waiting and close imaging in intensive care | should be considered |
+| Conservative care: BP and heart rate control (avoid systolic over 120 and heart rate over 80), enough analgesia, short-interval imaging | should |
+| Suspected IAD: CTA as soon as possible and **no later than 1 h** | should |
+| Confirmed, asymptomatic and stable: first ECG-triggered CTA **within 12 h** | should |
+| Follow-up imaging tailored, but **within 48 h at the latest** | should |
+| Instability, significant effusion, rupture, bleeding or malperfusion: emergency surgery or endovascular repair, chosen by site and extent | should |
+| Type B IAD with malperfusion on imaging, impending or actual rupture, or other high-risk features: emergency TEVAR | recommended |
+
+High-risk type B features, as in EACTS/STS 2024: entry over 10 mm, on the inner curve or under 20 mm from the left subclavian; false lumen over 22 mm; descending aorta over 40 mm; adverse false-lumen flow on MRI; persistent pain; uncontrolled hypertension.
+
+### Catheter dissection at a coronary ostium (Dunning)
+| Dunning class (extent into the ascending aorta) | Management in the consensus |
+|---|---|
+| I: confined to the coronary cusp | Stent the coronary, or watch if there is no malperfusion |
+| II: under 40 mm | Controversial. Options: watch, ostial stent, or ascending replacement with or without CABG. With malperfusion (ECG change, arrhythmia, wall-motion loss, instability), restore coronary flow fast. If PCI fails, do emergency CABG without pulling the wire hard out of the dissected coronary. Without malperfusion or tamponade, conservative care may be considered |
+| III: 40 mm or more | Transfer to a tertiary aortic centre if feasible. Ascending replacement, with or without hemiarch, if localised; root or arch work by age and comorbidity |
+
+### Other settings
+- **Type B IAD:** treat as spontaneous type B, with TEVAR if complicated. TEVAR can also be a bail-out before open or hybrid repair. Extension into the root or ascending aorta favours open repair.
+- **IAD during or after TEVAR:** open surgery with a frozen elephant trunk, or endovascular repair. The entry is often at the proximal landing zone, so remove the proximal bare springs at open repair. RTAD can appear days to months later, with the highest risk after TEVAR for type B dissection.
+- **Delay costs extent:** IAD found after an intervention has progressed further and needs a bigger repair than one found in theatre.
+- **Type A IAD:** coronary malperfusion is commoner, and a risk factor for 30-day death. Neurological deficit, tamponade and AR are less common. Medical management is used more often than in spontaneous type A (older, frailer patients).
+
+### Low output and support
+- First rule out reversible causes: ventilation, drug delivery, monitoring artefact, tension pneumothorax, bleeding, coronary or graft occlusion, tamponade and pulmonary embolism.
+- Then use a full-support microaxial pump for isolated LV failure. Add VA-ECLS for biventricular failure, lung failure, lactate 8 mmol/L or more, or after CPR. After CPR, VA-ECLS first, then unload the LV. VA-ECLS with dissection surgery has very high mortality but is "not futile in general".
+- Residual dissection, a mechanical aortic valve, branch stents, bleeding and coagulopathy all limit access and device choice.
+
+| Consensus Statements Table 12 | As printed |
+|---|---|
+| Coronary malperfusion (ECG change, arrhythmia, wall-motion loss, instability): try to restore coronary flow | should |
+| Cerebral malperfusion: try to restore cerebral flow | should |
+| Visceral malperfusion: restore visceral flow rapidly | should |
+| Instability after IAD repair: start temporary MCS promptly, allowing for dissection extent, access and stents on the route | should |
+
+### After repair and follow-up
+- **Endovascular repair:** after extensive coverage, MAP 80 to 90 mmHg early for the spinal cord. Haemoglobin 10 g/dL or more. Pause ACE inhibitors for 48 h and restart within 1 to 2 weeks. New paraplegia: immediate CSF drainage.
+- **Open repair:** femoral arterial pressure monitoring, serial lactate, point-of-care coagulation for the first 24 h, and echo at 24 to 48 h. CTA before discharge after any repair.
+- **Medicines:** lifelong BP control. ACE inhibitors and ARBs reduce readmission and death. In Marfan syndrome, maximum beta-blocker or ARB, and consider both. Calcium-channel blockers help medically treated type B but need care in Marfan.
+- **Imaging:** the text adds a 6-month visit, 1- and 3-month visits after endovascular repair, and MRA for younger stable patients. Section 9 also says CTA at 3 to 6 months, which does not match Table 13.
+
+| Consensus Statements Table 13 | As printed |
+|---|---|
+| Asymptomatic IAD, any treatment: imaging at 3 and 12 months, then yearly | should |
+| Previous IAD needing catheterisation: utmost caution and a tailored approach | should |
+| Previous IAD needing aortic assessment or treatment: refer to and manage in a specialist aortic centre | should |
+
+### Where it differs from other guidance in this tab
+- **Incidence and prognosis:** ESC 2024 gives 0.01 to 0.02% for catheterisation and 0.06 to 0.23% for surgery, with a "favourable" outlook. The consensus gives 0.01 to 1.89% (PCI, type A) and 0.04 to 0.97% (surgery), and stresses a high early death rate.
+- **Heart rate:** the consensus target of 60 to 80 matches EACTS/STS 2024; ESC 2024 and AATS 2021 say 60 or below.
+- **TEVAR oversizing in dissection:** the consensus says no more than 5%; EACTS/STS 2024 says under 10% (I, C); TSRA says no more than 10%.
+- **Catheter dissection beyond the root:** AATS 2021 calls for immediate surgery (non-operative care IIa B only when confined to the root). The consensus leaves Dunning II open, including watching. ESC 2024 measures Dunning from the annulus and advises conservative care for types 1 and 2.
+- **Surveillance:** the consensus says 3 and 12 months, then yearly. ESC 2024 after TEVAR says 1, 6 and 12 months, then yearly to 5 years.
+
+### Viva lines
+- "IAD is an acute dissection during or straight after a procedure. I describe it by extent (A, B, non-A non-B), mechanism (surgical or interventional), TEM and timing (EACTS 2026)."
+- "It is rare: 0.04 to 0.97% of cardiac operations and up to 1.89% of PCIs. But it kills: over 40% if recognised late, over 60% if delayed. The aim is to see it in theatre."
+- "Signs in theatre: a blue aorta, line pressure out of step with the radial, poor venous return, asymmetric NIRS, failed arrest, new AR. I confirm on TOE."
+- "Cannulation dissection: stop flow through that cannula and move to the right axillary or innominate. Cool, find the tear, and repair the ascending aorta and hemiarch. With malperfusion, the aorta comes before the planned operation."
+- "Watch only if it is limited, with no tamponade, AR or malperfusion and the patient stable. Systolic 100 to 120, heart rate 60 to 80, CTA within 12 h and again within 48 h."
+- "Prevention: CTA, epiaortic scan, a healthy cannulation site, clamping at MAP 65 to 70, and TEVAR oversizing of no more than 5% in dissection."
+- "The consensus has no classes or levels. I quote it as expert consensus."
 
 ## Viva case: acute type A aortic dissection (TSRA Clinical Scenarios ch. 53)
 
@@ -759,14 +977,14 @@ Added 18 December 2026. Tests calm recognition of a cannulation dissection in th
 !fig s6_iatro_rescue | Original drawing for these notes, after the operative steps in TSRA Clinical Scenarios ch. 55.
 
 **Where the notes differ.**
-- Incidence: chapter 0.01 to 0.09% of ascending cannulations; "Intraoperative iatrogenic aortic dissection: recognition and rescue" gives 0.06 to 0.23% of cardiac operations (Wu 2026) and 0.058% in the STS database.
-- Outcome: chapter 66 to 85% survival with early recognition; the Wu series reports 29% in-hospital mortality (90% recognised in theatre) and ESC 2024 says GERAADA mortality is now similar to spontaneous dissection ("ESC 2024 aortic guidelines: acute aortic syndromes part 3").
-- Non-operative care: the chapter repairs every theatre dissection; ESC 2024 notes conservative management can work in small iatrogenic type A dissection with preserved coronary flow (Dunning types 1 and 2) and the four-guideline table in "Acute aortic syndromes" rates non-operative care reasonable (IIa B) for catheter dissection confined to the root.
-- Minimal-access dissection: the chapter's case is found before bypass and is treated as type B; Wu describes dissection during retrograde perfusion: stop, convert to sternotomy and perfuse centrally. Different situations.
+- Incidence: chapter 0.01 to 0.09% of ascending cannulations; "Intraoperative iatrogenic aortic dissection: recognition and rescue" gives 0.06 to 0.23% of cardiac operations (Wu 2026) and 0.058% in the STS database. The EACTS 2026 consensus (full text) quotes 0.04 to 0.97% of cardiac operations and 0.01 to 1.89% of PCIs for type A ("EACTS 2026 iatrogenic aortic dissection consensus (1)").
+- Outcome: chapter 66 to 85% survival with early recognition; the Wu series reports 29% in-hospital mortality (90% recognised in theatre) and ESC 2024 says GERAADA mortality is now similar to spontaneous dissection ("ESC 2024 aortic guidelines: acute aortic syndromes part 3"). The EACTS 2026 consensus gives GERAADA 30-day mortality as 16% iatrogenic against 17% spontaneous, over 40% when recognition is late and over 60% when it is delayed (Biancari) ("EACTS 2026 iatrogenic aortic dissection consensus (1)" and "(2)").
+- Non-operative care: the chapter repairs every theatre dissection; ESC 2024 notes conservative management can work in small iatrogenic type A dissection with preserved coronary flow (Dunning types 1 and 2) and the four-guideline table in "Acute aortic syndromes" rates non-operative care reasonable (IIa B) for catheter dissection confined to the root. The EACTS 2026 consensus (statements without class or level) agrees that a theatre dissection means an immediate change of strategy ("should"). It allows watchful waiting only for a localised, limited dissection with no tamponade, significant AR or malperfusion and stable haemodynamics ("should be considered"); that is mostly type B, and type A is usually operated on. For Dunning II it lists watching, ostial stenting or ascending replacement as options ("EACTS 2026 iatrogenic aortic dissection consensus (3)").
+- Minimal-access dissection: the chapter's case is found before bypass and is treated as type B; Wu describes dissection during retrograde perfusion: stop, convert to sternotomy and perfuse centrally. Different situations. The EACTS 2026 consensus: mortality after minimal-access IAD seems no different from sternotomy, but most need conversion to sternotomy for repair ("EACTS 2026 iatrogenic aortic dissection consensus (2)").
 - Otherwise consistent with Wu (stop flow through the aortic cannula, move inflow peripherally under TOE).
 
-**Current position (checked 18 December 2026).**
-- EACTS expert consensus on iatrogenic aortic dissection: not confirmed. The document exists (Eur J Cardiothorac Surg 2026, doi 10.1093/ejcts/ezag221, listed on the EACTS site in November 2026, per the 15 December guideline currency check), but one search today found neither its abstract nor its full text, so its definitions, classification and management statements could not be compared with the chapter or with Wu.
+**Current position (checked 18 December 2026; updated 19 December 2026).**
+- EACTS expert consensus on iatrogenic aortic dissection (Luehr et al., Eur J Cardiothorac Surg 2026;68(11-12):ezag221). Previously not confirmed (on 18 December neither abstract nor full text was found). Full text now read (Tobin's uploaded copy, 25 pages); see "EACTS 2026 iatrogenic aortic dissection consensus (1)" to "(3)" in this tab. Its statements carry no class or level. It supports the chapter's core moves: stop the culprit cannula and re-establish bypass through an uninvolved artery (right axillary, innominate or direct aortic) ("should"), then a standard dissection repair, usually ascending and hemiarch. It differs in detail: cooling is to low-to-moderate or high-to-moderate hypothermia rather than the chapter's 18°C, intraoperative TOE should be routine, and with malperfusion the proximal aorta is repaired before the planned operation is finished.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 55, "Iatrogenic aortic dissection", by Vakhtang Tchantchaleishvili and Peter A. Knight, pp. 434 to 438 (Tobin's uploaded copy, read in full). Incidence and survival figures are from Januzzi 2002 and Fleck 2006, cited by the chapter; not read.
 
