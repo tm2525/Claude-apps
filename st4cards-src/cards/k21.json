@@ -1,0 +1,793 @@
+[
+ {
+  "q": "What are the eight index procedures in the JCST 2026 curriculum and their target PBA levels?",
+  "a": "Cardiac: **isolated first-time CABG, isolated AVR, AVR + CABG** (4a/b); **isolated MVR 3a/b – the only one below 4**\nThoracic: **anatomical lung resection, empyema decortication/washout, pneumothorax surgery, mediastinal lesion resection** (all 4a/b)",
+  "sec": "The list and the standard",
+  "src": "Syllabus map; JCST curriculum 2026, appendix 4",
+  "tag": "classification"
+ },
+ {
+  "q": "What do PBA levels 4a and 4b mean, and how are index procedures evidenced?",
+  "a": "- **4a**: fluent without guidance\n- **4b**: also anticipates and deals with common problems\n- Indicative **250 major cases** including index procedures\n- Evidenced by **PBA, DOPS and logbook**; not mapped to either ISB section",
+  "sec": "The list and the standard",
+  "src": "Syllabus map; JCST curriculum 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC 2024 recommendations for CABG in left main disease?",
+  "a": "Low surgical risk:\n- **CABG over medical therapy (I A)** and **preferred over PCI (I A)**\n- **PCI alternative if SYNTAX 22 or less (I A)**; consider at **23 to 32 (IIa A)**\n- Significant stenosis: **70%**; **50% for left main**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5; ESC 2024 CCS Table 23; TSRA ch. 50",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC 2024 recommendations for CABG in multivessel disease, diabetes and LV dysfunction?",
+  "a": "- Multivessel **with diabetes**: CABG over medical therapy and PCI (**I A**)\n- **Three-vessel, no diabetes**: CABG (**I A**); PCI if low-intermediate complexity and can match completeness (I A)\n- **LVEF 35% or less**, multivessel, surgically eligible: CABG over medical therapy (**I B**)",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the left internal mammary artery harvested?",
+  "a": "- Runs **0.5–1 cm lateral to the sternal edge**; divides at the 6th space\n- Start **mid-vessel at the 3rd rib** (or 4th space, Hosono)\n- Clip artery side, cauterise chest-wall side; **low cautery; never grasp the artery**\n- Proximally to the subclavian vein (**phrenic nerve behind**); distally to the bifurcation\n- After heparin: divide, **check flow, papaverine**, bulldog",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12 (Layton); TSRA ch. 45; Kreso 2022; Hosono 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "When should the mammary be skeletonised, and what are the trade-offs?",
+  "a": "- When **sternal wound risk is high**, particularly **diabetics and bilateral harvest**\n- Adds **about 3 cm** and **15–20 minutes**\n- Recent reports of **worse patency**; **no randomised comparison**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the long saphenous vein harvested, and what nerve is at risk?",
+  "a": "- Start **0.5–1 cm in front of and above the medial malleolus**; distend gently; **reverse**\n- Endoscopic: 2–3 cm incision at or above the knee\n- **Saphenous nerve** at risk: paraesthesia ≥3 months **32% conventional vs 11%** minimally invasive; leg infection **13% vs 3%**\n- Endoscopic: **71% fewer wound complications** (REGROUP)",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12 (Layton); Aziz 2006 EJCTS; ESC/EACTS 2024 conduit consensus",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the 2024 ESC/EACTS conduit consensus advise on vein harvest technique and storage?",
+  "a": "- **Open, preferably no-touch**, for low leg-wound risk\n- **Endoscopic** for high risk\n- **Buffered storage, not saline**; **no high-pressure distension**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5; 2024 ESC/EACTS conduit consensus",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the radial artery harvested?",
+  "a": "- **Allen test first**\n- Incision along **medial edge of brachioradialis**, ~1 cm below elbow crease to 1 cm above wrist crease\n- Protect **lateral antebrachial cutaneous and superficial radial nerves**\n- Stop below the **recurrent radial** origin and above the **superficial palmar branch**\n- Never grasp the artery; leave deep fascia open",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5; Blitz 2013 as summarised",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a distal coronary anastomosis performed?",
+  "a": "- **Disease-free segment beyond the lesion**, root vent on; open to ~**1.5× vessel diameter**, probe first\n- Bevel graft ~**30°**, slit heel\n- **Double-armed 7-0 polypropylene**, **parachuted, heel to toe**\n- **Flush before tying**; tack mammary fascia with 6-0",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12; TSRA Primer (Layton, Shah)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you judge graft length and perform a proximal anastomosis?",
+  "a": "- **Fill the heart**, lay the graft, **add 1–2 cm** with the heart empty; mark veins against twisting\n- Palpate aorta; **3–4 mm aortotomy and punch**, remove the disc\n- **Hood 20% larger**; **6-0 polypropylene**, full-thickness bites",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12 (Shah)",
+  "tag": "technique"
+ },
+ {
+  "q": "What transit-time flow values suggest a satisfactory graft?",
+  "a": "- Mean flow **over 15–20 mL/min**\n- **PI under 3–5**\n- **Diastolic filling over 50–70%** in left grafts\n(FRCS Atlas draft, not checked)",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How do you manage haemodynamic instability during off-pump CABG?",
+  "a": "Causes: RV compression, stabiliser pressure, ischaemia\n- **Head-down**, **alpha agonist**\n- **LIMA-LAD first**\n- **Deep pericardial sutures**\n- **Open the right pleura**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 5; TSRA Review ch. 50",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the technical pitfalls in CABG?",
+  "a": "- **Intimal injury from grasping**; heat through clips\n- **Deep intramyocardial dissection**\n- **Root vent off during arteriotomy**\n- **Kinks, twists, tension**\n- **Calcified aorta** (palpate)\n- **Retained punch disc**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12 (Layton, Shah)",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe a safe median sternotomy.",
+  "a": "- Mark notch to xiphoid; one stroke no. 10 blade; cautery to periosteum along the **decussation** (cutting muscle = off midline)\n- Free xiphoid and band above notch – **innominate vein just beneath** (high innominate artery in elderly women)\n- Test saw, hook at notch, blade slightly up, **ventilation held**, cut slowly\n- Wax to marrow; check strap-muscle and subxiphoid bleeders",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "TSRA Primer 'Setting up'; Davis and Bishop 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the cannulation steps and ACT target for on-pump CABG?",
+  "a": "- **Heparin 400 units/kg**; ACT **over 480 s** (TSRA Primer; TSRA ch. 55 says over 420 s)\n- Arterial first: **distal ascending aorta** near innominate (CT for calcium); **double purse-string in the media**; **systolic under 100 mmHg**; de-air, wet-to-wet\n- **Two-stage venous** cannula via RA appendage into IVC",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12; TSRA Primer (Strobel); TSRA ch. 55",
+  "tag": "technique"
+ },
+ {
+  "q": "What bypass flow, pressure and cardioplegia parameters are used for CABG?",
+  "a": "- Flow **2.1–2.5 L/min/m²**; MAP **50–80 mmHg**; pump-cannula gradient **under 100 mmHg**\n- **Antegrade 60–100 mmHg**, arrest in **30–60 s** (root cannula doubles as vent)\n- **Retrograde ≤40 mmHg** for tight proximal coronaries or marked hypertrophy\n- Redose about **every 20 minutes**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12; Strobel; TSRA ch. 54",
+  "tag": "number"
+ },
+ {
+  "q": "How do you de-air and wean from bypass after CABG?",
+  "a": "- Fill heart, gentle ventilation, **head down**, root vent on suction; clamp off with flow lowered\n- Rewarm to ~**36°C**; check breathing, beating, bleeding, warm, working, wires\n- **Venous cannula out first, arterial last**; don't tie venous purse-string until arterial is out; protamine\n- Low output: inotropes/vasopressors; **don't force the wean with high-dose drugs**",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Strobel; Cardiac 14, 10; EACTS/EACTAIC/EBCP 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the danger structures in CABG?",
+  "a": "- **Innominate vein** (and high innominate artery) at the notch\n- Pericardium, pleura and **RV under the saw**\n- **Phrenic nerve** behind the proximal mammary\n- **Coronary back wall** at arteriotomy\n- **Saphenous nerve** in the leg\n- **Calcified aorta** at cannulation, clamp and proximals",
+  "sec": "1. Isolated first-time CABG: indications and steps",
+  "src": "Cardiac 12; TSRA ch. 45; Aziz 2006",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the mortality of isolated CABG in the UK?",
+  "a": "- Textbook: **1 to 3%**\n- UK (NACSA 2025): **1.2%** overall; **elective 0.49%, urgent 1.4%**",
+  "sec": "1. Isolated first-time CABG: complications and outcomes",
+  "src": "Cardiac 5, 10; TSRA ch. 50; NACSA 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What bleeding thresholds trigger re-exploration after cardiac surgery?",
+  "a": "- TSRA ch. 50: **over 400 ml in 1 h, over 300 ml/h for 2 h, over 200 ml/h for 4 h**, or tamponade\n- TSRA ch. 118: **500 ml first hour, 400 ml/h for 2 h, 300 ml/h for 3 h, 1 litre in 4 h**\n- Severe bleeding **3–5%**; UK reopening after CABG **2.2%** (0.5–7% by centre)",
+  "sec": "1. Isolated first-time CABG: complications and outcomes",
+  "src": "Cardiac 5, 17, 10; TSRA ch. 50, 118; NACSA 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What are the rates of the main complications after CABG?",
+  "a": "- Perioperative MI **2%**; low cardiac output **5–10%**\n- AF **20–40%**\n- Stroke: type 1 **1–3%**, type 2 ~**3%**\n- AKI ~**30%**; dialysis **1–5%**\n- DSWI **1–3%**, mortality **15%**\n- Early vein graft occlusion **5–10%**",
+  "sec": "1. Isolated first-time CABG: complications and outcomes",
+  "src": "Cardiac 5; TSRA Review ch. 50",
+  "tag": "number"
+ },
+ {
+  "q": "What are the patency rates of LIMA, radial and vein grafts?",
+  "a": "- **LIMA 95% at 5 years, 90% at 10**\n- **Radial 83–95% at 5 years**\n- **Vein ~50% at 10 years**; up to 10% fail in 30 days",
+  "sec": "1. Isolated first-time CABG: complications and outcomes",
+  "src": "Cardiac 5; TSRA Review ch. 50",
+  "tag": "number"
+ },
+ {
+  "q": "What did REGROUP show for endoscopic vein harvest?",
+  "a": "- Vein graft failure **17.7% open vs 24.9% endoscopic (OR 0.61)**\n- Primary end point **15.5% vs 13.9%, NS**\n- Endoscopic: **71% fewer wound complications**",
+  "sec": "1. Isolated first-time CABG: complications and outcomes",
+  "src": "Cardiac 5; ESC/EACTS 2024 conduit consensus",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ROOBY and GOPCABE show about off-pump CABG?",
+  "a": "- **ROOBY**: **lower patency at 1 year**; **28% higher 5-year death** off-pump\n- **GOPCABE** (75 or over): **no difference**",
+  "sec": "1. Isolated first-time CABG: complications and outcomes",
+  "src": "Cardiac 5; TSRA Review ch. 50",
+  "tag": "trial"
+ },
+ {
+  "q": "How is severe aortic stenosis defined (ESC/EACTS 2025)?",
+  "a": "- **Mean gradient 40 mmHg or more**\n- **Vmax 4.0 m/s or more**\n- **AVA 1.0 cm² or less (0.6 cm²/m²)**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the class I indications for intervention in aortic stenosis (ESC/EACTS 2025)?",
+  "a": "- **Symptomatic severe high-gradient** (I B)\n- **Low-flow low-gradient with LVEF under 50%** (I B)\n- **Asymptomatic with LVEF under 50%** (I B)",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is intervention reasonable (IIa) in asymptomatic severe AS (ESC/EACTS 2025)?",
+  "a": "- **Low risk, normal exercise test (IIa A, new)**\n- **Vmax over 5.0 m/s** or **mean 60+**; **progression 0.3 m/s/year** with calcium; **BNP over 3× normal**; **LVEF under 55%** (IIa B)\n- **BP fall over 20 mmHg on exercise** (IIa C)",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 choose between SAVR and TAVI, and mechanical or biological valves?",
+  "a": "- **SAVR under 70** if STS-PROM and EuroSCORE II **under 4%** (I B)\n- **TAVI 70 or over**, tricuspid valve, suitable anatomy (I A) – **2021 used 75**\n- **Mechanical generally under 60; biological over 65**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the cannulation and protection steps for isolated AVR?",
+  "a": "- **Heparin 400 units/kg, ACT over 420 s** (TSRA Primer: over 480)\n- Aortic cannula **proximal arch**; two-stage venous; **LV vent via right superior pulmonary vein**\n- **Antegrade and retrograde** cold blood cardioplegia; cool to **32°C**\n- Severe AR: antegrade root fails – give **retrograde or direct ostial** (ostial injury risk)",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; TSRA ch. 55; TSRA Primer; Cardiac 14",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the aortotomy made for AVR?",
+  "a": "- **Transverse, 1–2 cm above the ostia**; **oblique if the root may need enlarging** (TSRA)\n- Yang 2024: complete transverse ~**2–2.5 cm above STJ in front, 1 cm behind**\n- Hirota 2011: J-shaped (oblique) into the non-coronary sinus",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "TSRA ch. 55; Yang 2024; Hirota 2011",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you excise, debride and size in AVR?",
+  "a": "- Excise leaflets sharply; debride annulus sharply or crushing clamp\n- **Quarter gauze in the LV** catches debris; then **irrigate with cold saline**\n- Size to avoid PPM; **largest sizer touching all three nadirs**\n- **Downsize one** if a coronary ostium is **5 mm or less** from its nadir (Yang)",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "TSRA ch. 55; Hirota 2011; Yang 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "How are the annular sutures placed for a supra-annular AVR?",
+  "a": "- **Interrupted horizontal mattress from the ventricular side** → supra-annular\n- About **15 braided 2-0** non-everting: **one per commissure, four per cusp** (Hirota)\n- Pledgets on ventricular side; pledget data conflict – **even, solid bites matter most**\n- **No deep bites below the non-coronary to right commissure**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "TSRA ch. 55; Hirota 2011; TSRA Primer",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the valve seated and the aortotomy closed in AVR?",
+  "a": "- Tie by thirds: **non-coronary, then left, then right** (Yang); confirm **no gap and both ostia open**\n- **Two-layer** closure e.g. continuous **5-0 polypropylene**; fragile wall: mattress + over-and-over; calcified wall: felt strip",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Yang 2024; TSRA ch. 55; Hirota 2011",
+  "tag": "technique"
+ },
+ {
+  "q": "Which structures are at risk during AVR?",
+  "a": "- **Conduction tissue below non-coronary to right commissure** → heart block\n- **Anterior mitral leaflet below left to non-coronary commissure** (don't extend an enlargement patch onto it)\n- **Coronary ostia** – sewing ring and struts clear; ostial cannula injury",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "TSRA ch. 55; Erwin 2024; Yang 2024; Cardiac 14",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the aortic root enlargement techniques.",
+  "a": "- **Nicks**: through the **non-coronary sinus**\n- **Manouguian**: through the **left to non-coronary commissure**\n- **Konno**: **right sinus into the septum**\n- **Y incision**: gains **2 to 3 sizes**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; TSRA Review ch. 55",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the thresholds for aortic patient-prosthesis mismatch?",
+  "a": "- **Moderate: EOAi 0.85 cm²/m² or less**\n- **Severe: 0.65 or less**\n- If **BMI 30+**: **0.70 and 0.55**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 8; prosthetic valve thresholds table",
+  "tag": "number"
+ },
+ {
+  "q": "What haemodynamic management does the hypertrophied LV need after AVR?",
+  "a": "- Needs preload: **CVP 15–18 mmHg** often required\n- **Tolerates AF poorly**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; TSRA ch. 55",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the outcomes of isolated AVR in the UK and mechanical versus biological valves?",
+  "a": "- UK isolated AVR (non-emergency) **1.2%**; by EuroSCORE II **0.7% low, 2.5% medium, 9.4% high**\n- Mechanical survival advantage at about **12.5 years**\n- 10-year freedom from SVD **85–99%**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 10; NACSA 2025; Cardiac 4; TSRA ch. 55",
+  "tag": "number"
+ },
+ {
+  "q": "What did DEDICATE show, and how do SAVR and TAVI complications differ?",
+  "a": "- **DEDICATE** (low risk): death or stroke at 1 year **5.4% TAVI vs 10.0% SAVR**\n- SAVR: more **bleeding, AKI, new AF**\n- TAVI: more **vascular injury, PVL, pacemaker**",
+  "sec": "2. Isolated uncomplicated AVR",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What work-up is needed before combined valve and coronary surgery?",
+  "a": "- **Echo in every coronary patient**\n- **Coronary angiography in valve patients over 40, post-menopausal or moderate-high CAD risk**\n- Decide whether LV dysfunction is **ischaemic or valvular**",
+  "sec": "3. Combined AVR + CABG",
+  "src": "Cardiac 5; TSRA Review ch. 54",
+  "tag": "decision"
+ },
+ {
+  "q": "When should AVR be added at CABG, and CABG at AVR?",
+  "a": "- AVR at CABG: **severe AS (I C)**; **moderate AS** (AVA 1.0–1.5 cm² or mean 25–40 mmHg) **IIa C**\n- TSRA: moderate–severe AS or AI; mild AS with gradient rising **15–20 mmHg** a year or area falling 0.3 cm²\n- CABG at AVR: lesions **70%+** in major coronaries; consider **50%+** with good targets",
+  "sec": "3. Combined AVR + CABG",
+  "src": "Cardiac 4, 5; ESC/EACTS 2025; TSRA Review ch. 54",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the operative sequence for AVR + CABG?",
+  "a": "1. TOE; aortic + two-stage venous cannulation\n2. Clamp, antegrade + retrograde cardioplegia; LV vent\n3. **Vein distals first** → **cardioplegia down the grafts**\n4. **Oblique aortotomy into non-coronary sinus**; AVR; close\n5. **Mammary distal and proximals last**",
+  "sec": "3. Combined AVR + CABG",
+  "src": "Cardiac 5; TSRA Review ch. 54",
+  "tag": "technique"
+ },
+ {
+  "q": "When is retrograde cardioplegia used in AVR + CABG, and how is antegrade given with AI?",
+  "a": "- Retrograde: **tight proximal coronaries, marked LVH, or AI**\n- With AI: give antegrade **into the coronary ostia after the aortotomy**",
+  "sec": "3. Combined AVR + CABG",
+  "src": "Cardiac 5; TSRA Review ch. 54",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the weaning pitfall after AVR + CABG for severe AS?",
+  "a": "Severe AS with a hypertrophied LV: **keep the LV filled** to avoid **systolic LVOT obstruction** and maintain preload.\n- Obstructive HCM needing other surgery: **myectomy** (ESC I C; AHA 1 B-NR)",
+  "sec": "3. Combined AVR + CABG",
+  "src": "Cardiac 5; TSRA Review ch. 54; ESC 2023, AHA 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the mortality of AVR + CABG and what alternative did TCW test?",
+  "a": "- Higher early and late mortality than either alone; UK **AVR + CABG 2.5%** (isolated AVR 1.2%)\n- 1-year risk: **advanced age, cardiogenic shock, HF**\n- **TCW** (FFR-guided PCI + TAVI vs SAVR + CABG): fewer deaths and major bleeds at 12 months but **stopped early, small**; complex CAD favours CABG",
+  "sec": "3. Combined AVR + CABG",
+  "src": "Cardiac 5, 10, 4; TSRA ch. 54; NACSA 2025; ESC/EACTS 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "When is mitral valve replacement rather than repair indicated?",
+  "a": "- Primary MR: **repair preferred**; replace when not durably repairable\n- **Severe ischaemic MR with marked tethering: chord-sparing MVR** (CTSN recurrence **58.8% repair vs 3.8% MVR**)\n- MS: surgery when balloon **unsuitable, failed, MR over 2+ or persistent LA thrombus**\n- Do not replace for disease of **less than half the posterior leaflet** unless repair failed (III)",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1, 12; ESC/EACTS 2025; CTSN 2016; ACC/AHA 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the left atriotomy, transseptal and superior septal approaches to the mitral valve.",
+  "a": "- **Left atriotomy via Sondergaard's groove**: default\n- **Transseptal**: small LA, redo, tricuspid work; needs **bicaval** cannulation, two suture lines\n- **Superior septal**: widest view but divides the **sinus node artery** – pacemaker **10.6% vs 4.5%** (Aydin; ~12% TSRA ch. 45)",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1; Aydin 2014; Texas Heart Inst J 2024; TSRA ch. 45, 64",
+  "tag": "technique"
+ },
+ {
+  "q": "Which structures are at risk during mitral valve replacement and where?",
+  "a": "- **Circumflex**: anterolateral commissure and P1 (**6–8 o'clock**); injury **0.3–1.8%**\n- **Coronary sinus**: behind **P2/P3** (4–6 o'clock)\n- **AV node and His**: posteromedial trigone\n- **Aortic cusps**: via the aortomitral curtain\n- Deep sutures cause circumflex and conduction injury",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1; Dumps 2023; TSRA ch. 45, 59, 62",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Classify AV groove disruption after MVR and describe its management.",
+  "a": "- **Type 1**: AV groove (**commonest**: over-decalcification, oversizing, deep sutures, lifting the heart)\n- **Type 2**: papillary muscle base (over-resection)\n- **Type 3**: between\n- Management: **back on bypass, explant, patch from inside (pericardium), smaller low-profile valve**",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1; TSRA ch. 59, 60; David 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you prevent AV groove rupture during MVR?",
+  "a": "- **Keep the posterior leaflet** and chords\n- **Limit decalcification**\n- **Do not oversize**; avoid deep bites\n- **Do not lift the heart** once the valve is in\n- With CABG: **distals first**",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1; TSRA Review ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a chordal-sparing mitral excision performed?",
+  "a": "- Transverse incision in AML **~1 cm from the annulus, trigone to trigone**\n- Second incision along the free edge leaving **8–10 mm**\n- Remove the **D-shaped piece**; the rim keeps primary chordae; excise secondary chordae\n- Alternative: detach and translocate the AML (Nappi)\n- **Keep posterior leaflet and chords** – protects LV function, helps prevent AV rupture",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "García-Villarreal 2021; Nappi 2025; TSRA ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "How are the sutures placed and the valve seated in MVR?",
+  "a": "- Interrupted **2-0 braided** polyester or polypropylene with **Teflon pledgets**, ventricle to atrium, exiting **1–2 mm outside the annulus** (non-everting); Nappi **24–28** sutures\n- Calcified annulus: **non-everted U-sutures** (everted can tear out)\n- Split retained anterior band; parachute; tie **6, 12, 3, 9 o'clock**",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "García-Villarreal; Nappi; Misfeld and Yan 2025; TSRA ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "How should a mechanical or bioprosthetic mitral valve be oriented, and what is checked before closing?",
+  "a": "- Bileaflet mechanical: a preprint favours **anti-anatomic** orientation (anatomic: lazy posterior leaflet, more thrombosis) – not peer reviewed\n- Bioprosthesis: **struts out of the LVOT**\n- Check nothing touches subvalvular structures and **LVOT not obstructed**\n- Close atriotomy 4-0; RV wire before clamp off; de-air in CO2 field",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Authorea preprint (not peer reviewed); Cardiac 8; Ozdemir 2014",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key steps of a right minithoracotomy for mitral surgery?",
+  "a": "- **4–5 cm incision in the 4th space** just in front of the AAL; 10 mm camera one space above\n- Retraction stitch in the tendinous diaphragm\n- Open pericardium **at least 2 cm (preferably >3 cm) in front of the phrenic**\n- Transthoracic clamp or endoaortic balloon, **femoral bypass**, long root needle\n- Atriotomy in the groove, atrial lift retractor",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1",
+  "tag": "technique"
+ },
+ {
+  "q": "What does air in the right coronary cause after mitral surgery, and how is it treated?",
+  "a": "- **Inferior ST change, RV dysfunction**\n- **Vents on, raise perfusion pressure**\n(RV dysfunction checked against TSRA ch. 116; ECG pattern and treatment unconfirmed)",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 1; TSRA ch. 116 (ECG/treatment unconfirmed)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the mitral PPM thresholds and the echo criteria for prosthetic mitral obstruction?",
+  "a": "PPM: moderate **EOAi 1.2 or less**; severe **0.9 or less** (1.0 and 0.75 if BMI 30+)\nObstruction: **peak E 2.5 m/s+**, **mean gradient over 10 mmHg**, **PHT over 200 ms**, **VTI ratio over 2.5**",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 8; prosthetic valve thresholds table",
+  "tag": "number"
+ },
+ {
+  "q": "What is UK mitral activity and repair rate?",
+  "a": "- Isolated mitral **1,759** (2023/24)\n- Mitral repair rate **60%** (**26 to 86%** by hospital)",
+  "sec": "4. Isolated uncomplicated MVR",
+  "src": "Cardiac 10; NACSA 2025, 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How is fitness for lung resection assessed using ppoFEV1, ppoDLCO and VO2 max?",
+  "a": "- **ppoFEV1 and ppoDLCO both over 60%**: low risk\n- Either **30–60%**: stair climb or shuttle\n- Either **under 30%** or failed test: **VO2 max**\n- VO2 max **10–15 ml/kg/min**: high risk; **under 10: do not resect**\n- ppo = preop × **segments remaining ÷ 19**",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 17; ACCP 2013 via TSRA ch. 2",
+  "tag": "number"
+ },
+ {
+  "q": "How do you set up for a VATS lobectomy?",
+  "a": "- **Lateral decubitus**, table broken at the 5th space; roll under dependent chest\n- **DLT or blocker**, lung isolated before first port; ventilated tidal volume ~300 mL\n- Anterior multiport: **camera 8th space, utility 5th space AAL**\n- Pad axilla, protect ulnar nerve, confirm side; **drape for thoracotomy**",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 10; TSRA Primer; Martin-Ucar 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the port positions for anterior, Edinburgh posterior, Copenhagen and uniportal VATS.",
+  "a": "- **Anterior**: camera 8th space; utility 5th space AAL\n- **Edinburgh posterior**: 5 cm utility 6th/7th space in front of latissimus; camera in auscultatory triangle; MAL port\n- **Copenhagen**: ~5 cm 4th space; 1 cm camera low and anterior\n- **Uniportal**: 4–5 cm 5th space anteriorly; no rib spreading",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "TSRA Primer; Richards 2012; Gonzalez-Rivas via Thoracic 9",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the principles of safe VATS lobectomy?",
+  "a": "- **Explore first**: pleura, fissures, N1, N2\n- **See the vein and artery of the lobe that stays**\n- **Reinflate before firing across a bronchus** if in doubt\n- **Perivascular plane**; **no traction on vessels**\n- Conversion **5–10%** expected",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the order of division for a right upper lobectomy and a left upper lobectomy?",
+  "a": "**RUL**: superior vein (upper branches only), **truncus anterior**, bronchus, **posterior ascending artery**, fissure – keep middle lobe vein; check ML for torsion\n**LUL**: **confirm the inferior vein first**; superior vein, first arterial branches, bronchus, remaining 3–7 arteries, fissure – watch main PA and **recurrent nerve at station 5**",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 10; TSRA Primer",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the order of division for middle and lower lobectomies?",
+  "a": "- **Middle**: ML vein, bronchus, one or two ML arteries, fissures\n- **Right lower**: inferior ligament and vein, basal and superior segmental arteries, bronchus – keep ML bronchus and artery\n- **Left lower**: ligament and vein, arteries, bronchus – keep lingular artery and vein\n- TSRA Primer: lower lobes vein, bronchus, then artery",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 10; TSRA Primer",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the bronchus divided and tested in a lobectomy?",
+  "a": "- **Clamp and ventilate** to confirm the remaining lobe inflates\n- Divide **close to its origin** without narrowing; don't strip\n- Thicker load (**4.8 mm, green**) for upper lobe bronchus\n- Test under saline to **20–25 cmH2O** (Demmy 20; Thoracic day 20–30)",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9; Demmy 2012; Thoracic day",
+  "tag": "technique"
+ },
+ {
+  "q": "What lymph node dissection is required at lung resection (ESTS)?",
+  "a": "- At least **three mediastinal stations, always including 7**, plus hilar and intrapulmonary nodes\n- Anything less: **uncertain resection, R(un)** (IASLC, Edwards 2020)",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 6, 9; ESTS Lardinois 2006; IASLC 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you dissect stations 2R/4R, 7 and 5/6 at VATS?",
+  "a": "- **2R/4R**: open pleura **below the azygos**, hold the SVC aside (Copenhagen: en bloc)\n- **Right 7**: head down, roll forward, free oesophagus from the intermediate bronchus\n- **Left 5/6**: **no diathermy near the recurrent nerve**\n- **Left 7**: endo-peanuts hold aorta, oesophagus, lung; dividing the ligament opens subcarinal space",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Gonzalez-Rivas via Thoracic 9; Thoracic 10",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key hilar anatomical relationships for lobectomy?",
+  "a": "- Superior veins most anterior; **phrenic 1.5 cm in front** of hilum\n- **Common venous trunk 25% left, 3% right**\n- Right: azygos over main bronchus; **eparterial** upper lobe bronchus; posterior ascending branch behind superior vein\n- Left: artery wraps behind the bronchus (**hypoarterial**); **2–7** upper lobe arterial branches",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "TSRA ch. 1, 12; Richards 2012",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the common pitfalls in VATS lobectomy?",
+  "a": "- **Common pulmonary vein** mistaken for one lobe's\n- **Missed superior segmental artery**\n- **Left recurrent nerve at station 5**\n- **Middle lobe torsion after RUL**\n- Phrenic caught stapling the horizontal fissure or at left station 6",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 10, 13",
+  "tag": "complication"
+ },
+ {
+  "q": "How is the fissure handled to minimise air leak?",
+  "a": "- **Fissure-last**: divide hilar structures first, staple fused fissure last – less air leak\n- Fissures **incomplete in about half**\n- **Tunnel technique** (Decaluwé): anvil tip on the artery, pull parenchyma into the jaws, fire\n- Edinburgh: reflect lung forward, drape fissure over a clamp",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 1; Decaluwé 2017; Richards 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a posterolateral thoracotomy performed?",
+  "a": "- Curve **2–3 cm below the scapular tip** (figure: 1–2 cm), to AAL\n- Divide latissimus; preserve or divide serratus\n- 4th–7th space; harvest intercostal flap first; **enter along the top of the lower rib** (bundle: vein, artery, nerve under rib above)\n- Spread slowly; divide costotransverse ligament or transect/shingle a rib\n- Muscle-sparing: seromas up to **26%**",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Martin-Ucar 2017; TSRA Primer (Klapper); Thoracic 9",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage air leak, residual space and drainage at the end of lobectomy?",
+  "a": "- Re-close leaking stump; cover high-risk stump with **intercostal muscle, pericardial fat or pleura**; sealant in emphysema\n- Upper lobectomy: **divide inferior ligament** if apex not filled; or pleural tent\n- **One drain** (Edinburgh 32 Fr, often out day 1)\n- Thoracotomy: **intracostal sutures less pain than pericostal** (Cerfolio 2003, non-randomised)",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 17; Thoracic day; Richards 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the rates of air leak, BPF and torsion after lung resection?",
+  "a": "- Any air leak **28–60%**; prolonged **over 5 days**; intraoperative severe **over 400 ml/min**\n- BPF: lobectomy **0.5%**; bilobectomy 2.2%; sleeve 2.8%; pneumonectomy **3–5%**\n- Torsion **0.09–0.4%**, median day 4\n- Pulmonary complications ~**7.6%**; ALI: lobectomy 2.96%, pneumonectomy 7.9%",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 17; Delphi 2022; Jain 2026; Wallwork and Belcher; Dulu 2006",
+  "tag": "number"
+ },
+ {
+  "q": "What did VIOLET, JCOG0802 and CALGB 140503 show?",
+  "a": "- **VIOLET**: better physical recovery with VATS, **no oncological penalty**\n- **JCOG0802**: no deaths at 30 or 90 days\n- **CALGB 140503**: 90-day mortality **1.2% vs 1.1%**\n- England 90-day survival after surgery **98.4%**",
+  "sec": "5. Anatomical lung resection (VATS, open, robotic)",
+  "src": "Thoracic 9, 2; Cardiac 10; NLCA 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the stages of empyema and the treatment for each.",
+  "a": "- **I exudative** (1–2 weeks): **drain**\n- **II fibrinopurulent** (2–4 weeks): **lysis or VATS**\n- **III organising** (4–6 weeks): **decortication**",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Thoracic 11; TSRA Review ch. 23",
+  "tag": "classification"
+ },
+ {
+  "q": "When should decortication be done, and when not?",
+  "a": "Do: significant symptoms; drainage gives little improvement; **50%+ lung compression**; **6 weeks** conservative care failed\nDon't: **ipsilateral bronchus obstructed**; **pleural malignancy**; uncontrolled infection; significant contralateral disease or prohibitive risk",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Thoracic 11; TSRA Review ch. 23",
+  "tag": "decision"
+ },
+ {
+  "q": "What does BTS 2023 recommend on first-line treatment, surgical approach and intrapleural therapy for empyema?",
+  "a": "- First line: **small-bore drain 14F or less + antibiotics**; early VATS should not replace drainage\n- **VATS over thoracotomy** (conditional)\n- **TPA 10 mg + DNase 5 mg bd for 3 days** (or TPA 5 mg); not either alone; **no streptokinase**",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare VATS and thoracotomy, and decortication versus none, for empyema (BTS 2023).",
+  "a": "- VATS: stay **2.3 days shorter**; complications **152 vs 197 per 1000**; mortality 35 vs 47 per 1000 (similar)\n- Decortication vs not: **longer stay and higher mortality, less breathlessness** (very limited evidence)\n- RAPID: **0–2 low, 3–4 medium, 5–7 high** (prognostic only)",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What preparation is needed before VATS decortication?",
+  "a": "- Drain + antibiotics first; **biopsy first** if malignancy possible\n- **Bronchoscopy before and after** (plugs, foreign body)\n- **Lung isolation**; must tolerate one-lung ventilation – **large bilateral consolidation rules out immediate surgery**\n- Position and drape for posterolateral thoracotomy\n- Camera 6th/7th space; working incision 5th space (three fingers)",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Komanapalli 2011; Scarci and Raveglia 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the key steps of VATS decortication.",
+  "a": "- Make a working space blind (CT-guided); suck out fluid, break loculi\n- Clear fibrin with ring forceps, apex to diaphragm\n- Lung inflated: **incise cortex with No. 11 blade** until lung shows; **start on the upper lung**, work down\n- Swipe along the lung; **free each fissure, treat each lobe as a cube**\n- Free lower lobe from the diaphragm; partial parietal pleurectomy",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Komanapalli 2011; Scarci and Raveglia 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "How is an open decortication performed and finished?",
+  "a": "- Posterolateral thoracotomy through the **bed of the 6th rib**; extrapleural only 2–3 cm to seat the spreader\n- Leave 4–5 cm above the spine for a paravertebral catheter\n- Drains: **anterior + posterior** (± right-angle over diaphragm), on suction; out at **under 200 ml/24 h**\n- **Don't close with a troublesome air leak and loss of capnography**",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Scarci and Raveglia 2017; Komanapalli 2011",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pitfalls of decortication?",
+  "a": "- **Ripping the peel with fingers**: bleeding, lung damage\n- Biggest mistake: **taking parietal pleura for cortex** → oesophagus, perispinal vessels, **hemiazygos** (NG tube helps; hemiazygos: tamponade, control above and below)\n- Apex: stay intrapleural (**subclavian vessels**); thin diaphragm\n- Empyema after oesophageal perforation: **not thoracoscopic**",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Scarci and Raveglia 2017; Komanapalli 2011",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the modified Eloesser flap (Symbas).",
+  "a": "- **Inverted U** skin incision at the base of the thorax; rib resection\n- Pleura debrided, cultured, washed\n- Skin tongue turned in against the diaphragm at the **most dependent point** – drains by gravity sitting up\n- 2–3 rounds of dressings; 28 windows closed spontaneously at mean **7 months**\n- Original Eloesser: U-shaped, based above",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Vishnu 2021 J Chest Surg",
+  "tag": "technique"
+ },
+ {
+  "q": "When should a large open-window thoracostomy be reconstructed?",
+  "a": "- Defects **over 5 cm or spanning more than four ribs**\n- Commonest pedicled flaps: **latissimus dorsi and serratus anterior**\n- Clagett: staged; not with a coexisting BPF",
+  "sec": "6. Decortication or washout of empyema",
+  "src": "Kleeven 2023; Radiopaedia 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the TSRA and BTS 2023 indications for pneumothorax surgery?",
+  "a": "- TSRA: **air leak 3+ days**; second ipsilateral; first contralateral; spontaneous haemothorax; high-risk job; remote from care\n- BTS 2023: tension or SSP with compromise at first episode; second ipsilateral; first contralateral; **synchronous bilateral**; leak despite **5–7 days** or non-expansion; haemothorax; at-risk professions; **pregnancy**",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ERS/EACTS/ESTS 2024 say about first-episode surgery and pleurodesis for pneumothorax?",
+  "a": "- First-episode surgery: **conditional**, when the patient puts **recurrence first**\n- **No recommendation** on adding pleurodesis or its type\n- BTS: surgical pleurodesis and/or bullectomy (conditional); VATS for general management; **thoracotomy with pleurodesis** for lowest recurrence (high-risk jobs)",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Thoracic 11; ERS/EACTS/ESTS 2024; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare recurrence after VATS and thoracotomy for pneumothorax (BTS 2023).",
+  "a": "- Recurrence **31 vs 15 per 1000**\n- Further treatment 59 vs 31\n- Complications **99 vs 138**\n- Stay **3.66 days shorter** with VATS; mortality no difference\n- Atlas figures (3–5% vs ~1%) **differ – do not quote**",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What does surgery at first presentation achieve, and what is recurrence without surgery?",
+  "a": "- First-presentation surgery: recurrence **54 vs 298 per 1000 (RR 0.18)**; complications **153 vs 39 (RR 3.95)**; persistent leak after open surgery **29% SSP, 3% PSP**\n- Without surgery: after first PSP **32%**; first SSP **13–39%**",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What is catamenial pneumothorax and what advice applies to flying and diving after surgery?",
+  "a": "- Catamenial: **24 h before to 72 h after menses**; ~**30%** of operated pneumothoraces in women; **inspect and repair the diaphragm**\n- Fly **7 days after CXR shows resolution**\n- Diving only after a **secure procedure such as surgical pleurectomy**",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How is a VATS bullectomy performed?",
+  "a": "- Camera **7th space MAL**; working incision **4th/5th space**\n- Grasp apex with a ring clamp; blebs mostly **apex of upper lobe (70%)** and posterior lower lobe (22%)\n- Inspect superior segment of lower lobe\n- Staple **just below the clamp** with a margin (blue or green; 45/60 mm); **no buttress** usually\n- Anatomical resection rarely indicated",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Komanapalli 2022; Dzeljilji 2019; Beauchamp and Ouellette",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a VATS parietal pleurectomy performed and what are its limits?",
+  "a": "- Divide pleura posteriorly next to the spine; develop extrapleural plane with a peanut; strip with a sponge stick up to the apex\n- Limits (one report): apex to **5th rib**; posterior border **2 cm from the sympathetic chain**; anterior a few cm lateral to IMA\n- Abrasion of remaining pleura: **diathermy scratch pad** to punctate bleeding",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Komanapalli 2022; van Brakel 2013",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the rules on talc for pneumothorax surgery?",
+  "a": "- At most **5 g**, as **2–5 g slurry or poudrage**\n- **Controversial in primary pneumothorax**\n- **Do not combine talc with pleurectomy or abrasion** (systemic absorption)",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Beauchamp and Ouellette; Komanapalli 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "How are drains managed after VATS pneumothorax surgery?",
+  "a": "- **Two 28F drains** (anterior + posterior); suction day of surgery then water seal\n- Leak **beyond 3 days**: one drain, home with **flutter valve** (or mini bag if >30 ml/day)\n- Beauchamp: single 28F, often out within 48 h",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "Komanapalli 2022; Beauchamp and Ouellette",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of pleurectomy and abrasion for pneumothorax?",
+  "a": "- **Sympathetic chain** (T2–T4, nerve of Kuntz 40–80%): anhidrosis – keep **2 cm** away\n- Apical pleura supplied by **subclavian branches** – bleeds\n- Near-complete pleurectomy: haemothorax **12%**, reoperation **9.6%**\n- Abrasion: re-exploration **0.9% vs 7.4%** (pleurectomy)\n- Recurrence 0–5%, prolonged leak 1–8%, chronic pain ~**20%**",
+  "sec": "7. Pneumothorax surgery (VATS or open)",
+  "src": "van Brakel 2013; Dzeljilji 2019; Sepehripour 2012; Komanapalli 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "What work-up is needed for an anterior mediastinal mass?",
+  "a": "- **Contrast CT**; MRI for invasion or posterior masses\n- **AFP, beta-hCG, LDH** (and scrotal US) for germ cell\n- **AChR antibody before any thymectomy**",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; TSRA ch. 43; course notes",
+  "tag": "decision"
+ },
+ {
+  "q": "When can a mediastinal mass be resected without biopsy, and which should not go to surgery first?",
+  "a": "- Resect without biopsy: mass the only abnormality, **lymphoma unlikely**, clearly resectable; ESMO: thymic tumour highly probable and upfront resection achievable\n- **Not surgery first**: NSGCT (AFP raised, **beta-hCG over 100** in a young man) → **platinum chemo**, resect residual once markers normal; **lymphoma** → biopsy, chemoradiotherapy",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; TSRA ch. 43; ESMO 2015",
+  "tag": "decision"
+ },
+ {
+  "q": "What approach and extent of resection does ESMO 2015 recommend for thymoma?",
+  "a": "- **Median sternotomy standard [IV, A]**; minimally invasive for **presumed stage I** (possibly II) [IV, C], **not stage III** [IV, D]\n- **Complete thymectomy** (tumour, residual thymus, perithymic fat) [IV, B]; **phrenic to phrenic, thyroid to diaphragm**; capsule unbreached; en bloc with involved structures",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; ESMO 2015; TSRA ch. 43",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are phrenic nerves, margins and nodes handled in thymoma resection?",
+  "a": "- Take **one phrenic** if involved; **never both**; preservation doesn't affect OS but raises local recurrence\n- **Clip uncertain margins**; **frozen section not recommended [V, D]** (Mayo text does take frozen sections)\n- Remove **anterior mediastinal and anterior cervical nodes** [IV, A]\n- Thymic carcinoma: systematic **N1 + N2** (nodal spread **20% vs 3%**)",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; ESMO 2015; TSRA ch. 43",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are myasthenic patients prepared for thymectomy, and what predicts myasthenic crisis?",
+  "a": "- Operate when **controlled**; **IVIG or plasma exchange** first if bulbar or respiratory weakness; continue anticholinesterase until morning of surgery\n- Crisis risk: **bulbar symptoms**, **VC under ~2 to 2.9 L**, **previous crisis**, **pyridostigmine over ~750 mg/day**",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; course notes; Du 2021 (checked in part)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which drugs worsen myasthenia, and where is ectopic thymus found?",
+  "a": "- Drugs: **aminoglycosides, quinolones, macrolides, magnesium, beta-blockers**\n- Ectopic thymus: **AP window, cardiophrenic angles, behind the innominate vein**\n- Sternotomy retractor too high: **brachial plexus** injury",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; TSRA ch. 42, 43; course notes",
+  "tag": "drug"
+ },
+ {
+  "q": "What is survival by Masaoka stage, and what are recurrence and follow-up after thymoma resection?",
+  "a": "- Masaoka: **I 90%; II 70%; III 55%; IVA 35%**\n- Recurrence ~**10–15%**, mean **5 years** after complete resection\n- CT follow-up **10–15 years** [V, C]\n- Stage II complete resection: **no PORT** (10-year recurrence 8%)",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; TSRA ch. 43; ESMO 2015",
+  "tag": "number"
+ },
+ {
+  "q": "What did MGTX show?",
+  "a": "Non-thymomatous MG, **extended transsternal thymectomy + prednisone**:\n- QMG **2.85 points lower** at 3 years\n- Minimal manifestation **88% vs 58%** at 5 years",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; NEJM 2016; Lancet Neurol 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe a transsternal thymectomy (Mayo technique).",
+  "a": "- Partial upper split to 3rd/4th space (full sternotomy for thymoma)\n- **Open both pleurae, identify both phrenics**\n- Right inferior horn off the pericardium; superior horn to the **thyrothymic ligament** (3-0 silk)\n- Ligate lateral IMA branches; left side harder (phrenic closer)\n- **Thymic veins to innominate: tie 3-0 silk; clips not recommended**\n- One transmediastinal drain",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Sternal thymectomy technique, CTSNet (Mayo)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe a right VATS thymectomy.",
+  "a": "- 30° semi-supine; DLT; **no CO2** (other pleura opened); three ports around the breast\n- Find **right phrenic**; free thymus in front of it; open pleura along right IMA to SVC/innominate junction\n- **Upper poles: most dangerous part**; clip IMA branches and thymic veins\n- Thymoma: handle normal thymus, **tumour last, no-touch**; endobag",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Kaba 2017 Video-assist Thorac Surg",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe a left robotic and a subxiphoid thymectomy.",
+  "a": "- **Left robotic**: left up 30°; camera 5th space AAL; CO2 **8–12 mmHg** (Cerfolio 7); start in left pericardiophrenic fat between mammary vessels and phrenic; right phrenic found near diaphragm (ICG helps)\n- **Subxiphoid**: 3 cm incision 1 cm below xiphoid; CO2 8 mmHg; both phrenics seen from midline; thymic vein last; 20F drain",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Rea 2015; Ferrari-Light and Cerfolio 2019; Suda 2016; Zielinski 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you avoid phrenic nerve injury during thymectomy?",
+  "a": "- **Open both pleurae and identify both nerves first**; avoid cautery nearby\n- Preserve its blood supply; incise pleura beside the nerve\n- **Stay medial to the right internal mammary vein**\n- Right nerve partly protected by SVC; **lift the left gently at the AP window**\n- Bilateral VATS: stay above the anterior tracheal plane (recurrent laryngeal nerves)",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Mayo CTSNet; Kaba 2017; Singh 2016; Rea 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How should posterior mediastinal nerve sheath tumours be resected?",
+  "a": "- **Excise with capsule intact**\n- **Spinal MRI first**",
+  "sec": "8. Resection of a mediastinal lesion",
+  "src": "Thoracic 5; TSRA ch. 43",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the borders of the femoral triangle?",
+  "a": "- **Superior**: inguinal ligament (ASIS to pubis)\n- **Lateral**: medial border of sartorius\n- **Medial**: adductor longus\n- **Floor**: iliopsoas laterally; pectineus and adductor longus medially\n- **Roof**: skin, superficial fascia, fascia lata",
+  "sec": "Gaps filled (13 December 2026): Femoral access: the femoral triangle",
+  "src": "StatPearls femoral triangle (online)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the contents of the femoral triangle and the femoral sheath?",
+  "a": "Lateral to medial (**NAVEL**): **N**erve, **A**rtery, **V**ein, **E**mpty canal, **L**ymphatics\n- **Femoral sheath** (from transversalis fascia) holds artery, vein and canal in separate compartments – **not the nerve**\n- Canal = site of femoral hernia",
+  "sec": "Gaps filled (13 December 2026): Femoral access: the femoral triangle",
+  "src": "StatPearls femoral triangle (online)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where should the common femoral artery be punctured, and what are the limits?",
+  "a": "- CFA begins below the inguinal ligament, just medial to its midpoint; ~**4 cm** long over the **femoral head**\n- **Upper limit: inferior epigastric artery** (above → retroperitoneal bleeding)\n- **Lower limit: bifurcation** (SFA punctures: more complications)\n- Inguinal crease a poor guide; **ultrasound** better; femoral head the fluoroscopic landmark",
+  "sec": "Gaps filled (13 December 2026): Femoral access: the femoral triangle",
+  "src": "StatPearls; Khalil 2021 Vasc Dis Manag",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where does the femoral bifurcation lie relative to the femoral head, and what is the safest puncture zone?",
+  "a": "- **Below the head 66.3%**; lower third ~23%; middle ~8%; upper ~2%; **above: never**\n- Safest single zone: **lower third of the femoral head**\n- Adding 'above the pubic tubercle' avoided a low puncture in **84.7%**\n- CFA diameter ~**8.4 mm** (CTA)",
+  "sec": "Gaps filled (13 December 2026): Femoral access: the femoral triangle",
+  "src": "Khalil 2021 (380 arteries, CTA)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the 2024 EACTS CPB guideline say about femoral cannulation?",
+  "a": "- When: **immediate need** (arrest, dissection, bleeding), minimally invasive surgery; **peripheral cannulation recommended in reoperations**\n- **Bi-flow femoral cannulas** improve limb perfusion\n- **Ultrasound check + closure device** cut vascular complications\n- Long narrow venous cannulas: more resistance; vacuum assist adds microemboli if excessive",
+  "sec": "Gaps filled (13 December 2026): Femoral access: the femoral triangle",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.1; TSRA ch. 49",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the complications of femoral arterial puncture?",
+  "a": "- **Haematoma**\n- **False aneurysm**\n- **Femoral nerve injury**\n- **Retroperitoneal bleeding**\n- **Arteriovenous fistula**\n- **Distal embolisation**",
+  "sec": "Gaps filled (13 December 2026): Femoral access: the femoral triangle",
+  "src": "StatPearls",
+  "tag": "complication"
+ }
+]

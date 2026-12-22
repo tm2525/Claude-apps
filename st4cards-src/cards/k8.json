@@ -1,0 +1,366 @@
+[
+ {
+  "q": "Give the AJCC 8th edition T categories for oesophageal cancer.",
+  "a": "- Tis: high-grade dysplasia\n- T1a: lamina propria or muscularis mucosae\n- T1b: submucosa\n- T2: muscularis propria\n- T3: adventitia\n- T4a: pleura, pericardium, azygos, diaphragm or peritoneum\n- T4b: aorta, vertebral body, airway",
+  "sec": "Oesophageal cancer: TNM (AJCC 8th edition) and the GOJ",
+  "src": "Thoracic 18; TSRA ch. 31 (AJCC 8)",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the N categories for oesophageal cancer (AJCC 8), and the nodal risk of a T1b tumour.",
+  "a": "- N1: **1 to 2** regional nodes\n- N2: **3 to 6**\n- N3: **7 or more**\n- G1/G2/G3: well/moderately/poorly differentiated\n- T1b nodal risk about **20%** (Atlas draft, not checked)",
+  "sec": "Oesophageal cancer: TNM (AJCC 8th edition) and the GOJ",
+  "src": "Thoracic 18; TSRA ch. 31; T1b risk from FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "How does AJCC 8 decide whether a GOJ tumour is staged as oesophageal or gastric?",
+  "a": "- Epicentre **more than 2 cm** into proximal stomach (old Siewert III): staged as **gastric**, even if GOJ involved\n- **2 cm or less** (old Siewert I and II): staged and treated as **oesophageal**\n- The notes do not give Siewert definitions by distance",
+  "sec": "Oesophageal cancer: TNM (AJCC 8th edition) and the GOJ",
+  "src": "Thoracic 18; TSRA ch. 31",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the clinical (cTNM) stage groups for oesophageal SCC.",
+  "a": "- 0: Tis N0\n- I: T1 N0-1\n- II: T2 N0-1; T3 N0\n- III: T3 N1; T1-3 N2\n- IVA: T4 N0-2; any T N3\n- IVB: M1",
+  "sec": "Oesophageal cancer: clinical stage groups and ypTNM",
+  "src": "Thoracic 18; AJCC 8 via TSRA ch. 31",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the clinical (cTNM) stage groups for oesophageal adenocarcinoma.",
+  "a": "- 0: Tis N0\n- I: T1 N0\n- IIA: T1 N1; IIB: T2 N0\n- III: T2 N1; T3 N0-1; T4a N0-1\n- IVA: T1-4a N2; T4b N0-2; any T N3\n- IVB: M1",
+  "sec": "Oesophageal cancer: clinical stage groups and ypTNM",
+  "src": "Thoracic 18; AJCC 8 via TSRA ch. 31",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the ypTNM stage groups for oesophageal cancer and 5-year survival by stage.",
+  "a": "- I: T0-2 N0; II: T3 N0; IIIA: T0-2 N1\n- IIIB: T3 N1; T0-3 N2; T4a N0\n- IVA: T4a N1-2; T4a NX; T4b N0-2; any T N3; IVB: M1\n- 5-year OS: I **70 to 80%**; II **45%**; III **20%**; IV **under 5%**",
+  "sec": "Oesophageal cancer: clinical stage groups and ypTNM",
+  "src": "Thoracic 18; TSRA ch. 31",
+  "tag": "classification"
+ },
+ {
+  "q": "What does NICE NG83 recommend for staging oesophageal cancer (PET, EUS, laparoscopy, EMR)?",
+  "a": "- Specialist OG MDT for localised disease\n- Offer FDG PET-CT if suitable for radical treatment, **except T1a**\n- **Do not** offer EUS only to distinguish T2 from T3; offer EUS only if it guides management\n- Consider staging laparoscopy if it guides management\n- Offer **EMR** for staging suspected T1N0; HER2 testing in advanced adenocarcinoma",
+  "sec": "Oesophageal cancer: staging tests and NICE NG83",
+  "src": "Thoracic 18; NICE NG83 [2018]",
+  "tag": "guideline"
+ },
+ {
+  "q": "What treatment options does NICE NG83 give for oesophageal SCC and localised adenocarcinoma?",
+  "a": "- T1bN0 SCC: definitive CRT **or** surgery\n- Resectable SCC: definitive CRT **or** CRT then surgery\n- Localised adenocarcinoma (not T1N0): chemo before, chemo before and after, or CRT before surgery [2018; unchanged June 2025]\n- Residual disease after neoadjuvant CRT and complete resection: **nivolumab** (TA746)",
+  "sec": "Oesophageal cancer: staging tests and NICE NG83",
+  "src": "Thoracic 18; NICE NG83",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG83 say about surgery, nutrition, follow-up and palliation in oesophageal cancer?",
+  "a": "- Surgery in specialist unit; open or minimally invasive; consider **two-field** lymphadenectomy\n- Enteral or parenteral nutrition **immediately** after radical surgery\n- **No routine** surveillance solely to detect recurrence\n- Self-expanding stent for dysphagia needing immediate relief; **no routine EBRT** after stent [2023]",
+  "sec": "Oesophageal cancer: staging tests and NICE NG83",
+  "src": "Thoracic 18; NICE NG83",
+  "tag": "guideline"
+ },
+ {
+  "q": "What other staging figures are given for oesophageal cancer (EUS FNA, laparoscopy yield, dysphagia age)?",
+  "a": "- EUS FNA of nodes over **1 cm** short axis\n- Staging laparoscopy finds occult peritoneal disease in **15 to 20%** (Atlas draft, not checked)\n- Exclude cancer in anyone **over 40** with dysphagia",
+  "sec": "Oesophageal cancer: staging tests and NICE NG83",
+  "src": "Thoracic 18; TSRA ch. 31; laparoscopy yield FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Give the CROSS and FLOT regimens.",
+  "a": "- CROSS: carboplatin **AUC 2** + paclitaxel **50 mg/m²** weekly for 5 weeks with **41.4 Gy in 23 fractions**, then surgery\n- FLOT: **4 two-weekly cycles before and 4 after**: 5-FU 2600 mg/m², leucovorin 200 mg/m², oxaliplatin 85 mg/m², docetaxel 50 mg/m²\n- TSRA (older): platinum chemo with concurrent 40 to 50 Gy",
+  "sec": "CROSS against FLOT, and the newer trials",
+  "src": "Thoracic 18; ESOPEC; TSRA ch. 31",
+  "tag": "drug"
+ },
+ {
+  "q": "What did ESOPEC show?",
+  "a": "- n=438, **adenocarcinoma only**, FLOT vs CROSS\n- 3-year OS **57.4% vs 50.7%**; HR **0.70** (0.53 to 0.92)\n- Median 66 vs 37 months; 5-year 50.6% vs 38.7%\n- pCR 16.8% vs 10.0%; 90-day mortality 3.1% vs 5.6%\n- Full neoadjuvant dose 87.3% vs 67.7%",
+  "sec": "CROSS against FLOT, and the newer trials",
+  "src": "Thoracic 18; Hoeppner NEJM 2025; ESOPEC/ASCO 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the UK position on FLOT versus CROSS after ESOPEC, and what about SCC?",
+  "a": "- NICE (June 2025) **could not prefer one**; both remain options\n- Corrects the Atlas claim that FLOT is \"the first-line standard\"\n- SCC: CROSS remains standard (Atlas draft); ESOPEC says **nothing** about SCC\n- ESMO 2026 (secondary summary only): durvalumab + perioperative FLOT then durvalumab where available [I, A]",
+  "sec": "CROSS against FLOT, and the newer trials",
+  "src": "Thoracic 18; NICE NG83 surveillance 2025; ESMO 2026 via secondary summary, not checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did CheckMate 577 show?",
+  "a": "- n=794; adjuvant **nivolumab** for residual disease after CRT and R0\n- DFS **22.4 vs 11.0 months**, HR 0.69\n- Final OS 51.7 vs 35.3 months; HR 0.85 (0.70 to 1.04), p=0.11, **not significant**",
+  "sec": "CROSS against FLOT, and the newer trials",
+  "src": "Thoracic 18; Kelly NEJM 2021; ASCO 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did SANO and RAMIE show?",
+  "a": "- SANO (n=309 with cCR): 2-year OS **74% surveillance vs 71% surgery** (mITT), non-inferior; median DFS 35 vs 49 months; not in NICE\n- RAMIE (n=362 SCC): robot vs thoracoscopic MIE 5-year OS **69.4% vs 56.2%**, HR 0.71; non-inferior (superiority exploratory)",
+  "sec": "CROSS against FLOT, and the newer trials",
+  "src": "Thoracic 18; Lancet Oncol 2025; RAMIE 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "Compare Ivor Lewis, McKeown and transhiatal oesophagectomy in use and trade-offs.",
+  "a": "- Ivor Lewis: commonest worldwide (**60%**); lower and middle third; intrathoracic leak harder to control\n- McKeown: high thoracic and low cervical tumours; most complete lymphadenectomy; more leak and RLN injury\n- Transhiatal: **25%** of surgeons; distal third and GOJ; no thoracotomy; less node clearance; more RLN injury\n- Conduit: stomach on right gastroepiploic; posterior mediastinal route shortest; left colon backup",
+  "sec": "Oesophagectomy: approaches and complications",
+  "src": "Thoracic 18; TSRA ch. 31",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the mortality and anastomotic leak rates after oesophagectomy?",
+  "a": "- 30-day mortality **3 to 11%**; STS benchmark **3.45%**\n- Leak: intrathoracic **11% ± 6%** vs cervical **19% ± 15%**; intrathoracic leak mortality **three times** higher\n- Atlas draft: 5 to 12% or 8 to 15%; suspect **days 4 to 8** (not checked)",
+  "sec": "Oesophagectomy: approaches and complications",
+  "src": "Thoracic 18; TSRA ch. 31; Atlas figures FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Give the rates of arrhythmia, stricture, chyle leak and delayed emptying after oesophagectomy.",
+  "a": "- Tachyarrhythmia **13%**; median onset about **72 h**\n- Stricture **5 to 44%**\n- Chyle leak **0.4 to 2.7%**; triglyceride over **110 mg/dL** gives 99% likelihood\n- Delayed emptying **10 to 50%**\n- Pulmonary: **commonest** complication",
+  "sec": "Oesophagectomy: approaches and complications",
+  "src": "Thoracic 18; TSRA ch. 31; Thoracic 10",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the mortality of oesophageal perforation and where does Boerhaave rupture occur?",
+  "a": "- Mortality **14%** if treated within 24 h; **27%** after\n- Commonest cause: iatrogenic (instrumentation)\n- Boerhaave: **left posterolateral** wall, **2 to 6 cm** above the diaphragm (Atlas draft: 2 to 3 cm above GOJ)\n- Mackler triad (vomiting, lower chest pain, surgical emphysema) present in **under half** (Atlas, not checked)",
+  "sec": "Oesophageal perforation",
+  "src": "Thoracic 15; TSRA ch. 36; Mackler from FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How sensitive are contrast swallow and CT for oesophageal perforation, and when is endoscopy mandatory?",
+  "a": "- Water-soluble swallow first: misses **10 to 20%** (TSRA ch. 36) or \"at least 20%\" (Thoracic 10); then thin barium\n- CT with oral contrast: **over 95%** sensitive\n- Endoscopy **mandatory in theatre before repair**, to exclude distal obstruction",
+  "sec": "Oesophageal perforation",
+  "src": "Thoracic 15; TSRA ch. 36; Thoracic 10",
+  "tag": "number"
+ },
+ {
+  "q": "What approach do you use for a perforation by level, and when is non-operative care acceptable?",
+  "a": "- Cervical: incision along anterior SCM; drain retrovisceral space; close if seen\n- Upper and middle thoracic: **right** thoracotomy; two-layer repair with flap\n- Lower thoracic: **left** thoracotomy\n- Non-operative: contained, draining back into lumen, no sepsis, no obstruction or cancer; re-image every **48 to 72 h**\n- Pittsburgh score **2 or less**, contained, stable: non-operative or endoscopic (Atlas, not checked)",
+  "sec": "Oesophageal perforation",
+  "src": "Thoracic 15; TSRA ch. 36; Thoracic 10; Pittsburgh from FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "When is a stent used for oesophageal perforation, and how does late presentation affect primary repair?",
+  "a": "- Stent: contained, early (usually within **24 h**), no sepsis, **with drainage**; leave **4 to 6 weeks**; an adjunct to drainage\n- Late presentation is **no longer** a reason to avoid primary repair; repair can succeed at **24 to 48 h**",
+  "sec": "Oesophageal perforation",
+  "src": "Thoracic 18; TSRA ch. 37; Thoracic 15; Thoracic 10",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the three Chicago subtypes of achalasia.",
+  "a": "- I (classic): LES over **15 mmHg**, aperistalsis\n- II: as I plus **panoesophageal pressurisation**; best response to treatment\n- III: very high LES pressure, spastic or premature contractions; hardest to treat; **POEM** preferred (Atlas draft)",
+  "sec": "Achalasia and manometry",
+  "src": "Thoracic 18; TSRA ch. 35; Chicago name from Atlas draft",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the manometric definitions of hypertensive LES, diffuse spasm and nutcracker oesophagus, and normal LES values.",
+  "a": "- Hypertensive LES: resting over **45 mmHg**\n- Diffuse spasm: simultaneous contractions over 30 mmHg in **20% or more** of swallows\n- Nutcracker: distal pressure over **180 mmHg**\n- Normal LES **8 to 25 mmHg**; length 2.6 to 5.4 cm; intra-abdominal 1 to 4 cm\n- IRP over 15 mmHg abnormal; DCI 500 to 5000 normal",
+  "sec": "Achalasia and manometry",
+  "src": "Thoracic 18; TSRA ch. 34, 35; Thoracic 10",
+  "tag": "number"
+ },
+ {
+  "q": "Compare the results of pneumatic dilation, botulinum toxin, Heller myotomy and POEM for achalasia.",
+  "a": "- Pneumatic dilation to **3 cm**: over 50% success; perforation **1 to 2%**\n- Botulinum: median relief **6 months**\n- Heller: **5 to 6 cm** on oesophagus, **3 cm** on stomach; relief over 80% (93% type II)\n- POEM: tunnel from 10 cm above GOJ, myotomy 2 cm onto stomach; success about **90%**; GORD in **44%**\n- Cancer: SCC 15 to 20 years after onset",
+  "sec": "Achalasia and manometry",
+  "src": "Thoracic 18; TSRA ch. 31, 35",
+  "tag": "number"
+ },
+ {
+  "q": "Classify hiatus hernias (types I to IV and giant).",
+  "a": "- I (sliding): GOJ in chest; **95%**; repair only for symptoms\n- II: GOJ normal, fundus herniates; least common PEH\n- III: I plus II: GOJ in chest with at least **30%** of stomach above diaphragm\n- IV: other organs (colon, pancreas, omentum)\n- Giant: at least **one third to one half** of stomach in chest",
+  "sec": "Hiatus hernia",
+  "src": "Thoracic 18; TSRA ch. 34, 39; Thoracic 10",
+  "tag": "classification"
+ },
+ {
+  "q": "What length of tension-free intra-abdominal oesophagus is needed in hiatus hernia repair? (several sources)",
+  "a": "- At least **2 to 4 cm** (TSRA ch. 39); over 2 cm (ch. 39 complications)\n- At least **2.5 cm** (Thoracic 10)\n- GOJ **3 to 4 cm** below hiatus (TSRA ch. 34)\n- **2 to 3 cm** at fundoplication (Thoracic 10)\n- If short: Collis = wedge fundectomy over a **48 Fr** bougie",
+  "sec": "Hiatus hernia",
+  "src": "Thoracic 18; TSRA ch. 34, 39; Thoracic 10",
+  "tag": "number"
+ },
+ {
+  "q": "What are the recurrence rates after hiatus hernia repair, and what other key figures apply?",
+  "a": "- Recurrence under **15%** in most studies; radiological about **16%**, reoperation under **5%**\n- BMI over **35**: consider bariatric surgery\n- Gastric volvulus with rotation over **180°**: emergency\n- Nissen 360°, 2 cm, 54 to 60 Fr; Toupet 270 posterior; Dor 180 anterior; Belsey 240 transthoracic",
+  "sec": "Hiatus hernia",
+  "src": "Thoracic 18; TSRA ch. 39; Thoracic 10",
+  "tag": "number"
+ },
+ {
+  "q": "What are the mediastinal compartments (ITMIG) and their usual masses?",
+  "a": "- Anterior (prevascular): thymus, nodes, IMA vessels. Four Ts make **95%**: thymoma (thymic 40%), teratoma/germ cell (20%), lymphoma (25%), thyroid\n- Middle (visceral): heart, great vessels, trachea, oesophagus, vagus, phrenic: lymphadenopathy (commonest), bronchogenic, pericardial, enteric cysts\n- Posterior (paravertebral): sympathetic chain: neurogenic tumours",
+  "sec": "Mediastinal compartments and masses",
+  "src": "Thoracic 5; TSRA ch. 43",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the anterior mediastinal mass mix in ESMO 2015, and key facts about mediastinal cysts and neurogenic tumours?",
+  "a": "- ESMO: thymic epithelial tumour **35%**, lymphoma about **25%**, germ cell about **20%**\n- Bronchogenic cyst: **60%** of mediastinal cysts; resect\n- Pericardial cyst: **right cardiophrenic angle**; resect only if symptomatic\n- Nerve sheath tumours: **40 to 70%** of neurogenic tumours",
+  "sec": "Mediastinal compartments and masses",
+  "src": "Thoracic 5; ESMO 2015; TSRA ch. 43",
+  "tag": "number"
+ },
+ {
+  "q": "How do tumour markers distinguish non-seminomatous germ cell tumour from seminoma?",
+  "a": "- NSGCT: **any AFP rise** with beta-hCG over **100 mIU/mL** in a young man is diagnostic; **chemotherapy first**\n- Seminoma: beta-hCG slightly raised in **10%**; **AFP normal**\n- Transcervical approach: goitre and thymic masses under **4 cm**",
+  "sec": "Mediastinal compartments and masses",
+  "src": "Thoracic 5; TSRA ch. 42, 43",
+  "tag": "number"
+ },
+ {
+  "q": "What blood tests and imaging are needed for an anterior mediastinal mass?",
+  "a": "- AFP, beta-hCG, LDH in young men; **AChR antibody** in every suspected thymoma\n- ESMO: FBC with reticulocytes, protein electrophoresis, anti-AChR, ANA [V, A]\n- CT: contrast **portal venous or delayed phase (65 s)**; not low-dose or CTPA arterial phase alone\n- MRI chemical shift when hyperplasia vs tumour unclear; lesion over **2 cm**",
+  "sec": "Anterior mediastinal mass: work-up",
+  "src": "Thoracic 5; BTOG 2024; ESMO 2015",
+  "tag": "decision"
+ },
+ {
+  "q": "How does BTOG 2024 manage a thymic cyst, suspected low-grade and suspected high-grade thymoma?",
+  "a": "- Thymic cyst: MRI at **1 and 2 years**; discharge at 2 years if stable\n- Suspected low-grade thymoma: **minimally invasive thymectomy without biopsy**; if declined, CT at 1, 2 and 4 years\n- Suspected high-grade: **PET-CT and biopsy**",
+  "sec": "Anterior mediastinal mass: work-up",
+  "src": "Thoracic 5; BTOG 2024 (label check pending)",
+  "tag": "decision"
+ },
+ {
+  "q": "When does ESMO 2015 advise no intervention or no biopsy for a thymic lesion?",
+  "a": "- No intervention usually: lesion under **30 mm** [III, D]\n- No biopsy: thymic tumour highly probable and resectable [IV, E]\n- FNA **not recommended** [IV, D]",
+  "sec": "Anterior mediastinal mass: work-up",
+  "src": "Thoracic 5; ESMO 2015",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the Masaoka-Koga stages for thymoma.",
+  "a": "- I: completely encapsulated\n- IIA: microscopic transcapsular invasion (under **3 mm**)\n- IIB: macroscopic invasion into thymic or perithymic fat, or adherent to pleura or pericardium\n- III: invades pericardium, great vessel, lung\n- IVA: pleural or pericardial deposits\n- IVB: lymphogenous or haematogenous metastasis",
+  "sec": "Thymoma: Masaoka-Koga and WHO",
+  "src": "Thoracic 5; ESMO 2015; TSRA ch. 43",
+  "tag": "classification"
+ },
+ {
+  "q": "Give survival by Masaoka-Koga stage (ESMO and TSRA).",
+  "a": "10-year OS (ESMO) / survival (TSRA):\n- I: **84%** / 90%\n- IIA: 83% / 70% (stage II)\n- III: **70%** / 55%\n- IVA: **42%** / 35%\n- IVB: 53% (ESMO)",
+  "sec": "Thymoma: Masaoka-Koga and WHO",
+  "src": "Thoracic 5; ESMO 2015; TSRA ch. 43",
+  "tag": "number"
+ },
+ {
+  "q": "What are the recurrence and nodal spread rates of thymoma versus thymic carcinoma?",
+  "a": "- 10-year recurrence thymoma/carcinoma: II **8%/25%**; III **29%/59%**; IVA **71%/76%**\n- TSRA: stage I 3%, stage III 26%, mostly **pleural**\n- Nodal spread: carcinoma **20%** vs thymoma **3%**\n- WHO types: A, AB, B1, B2, B3, thymic carcinoma (rising aggressiveness)",
+  "sec": "Thymoma: Masaoka-Koga and WHO",
+  "src": "Thoracic 5; ESMO 2015; TSRA ch. 43",
+  "tag": "number"
+ },
+ {
+  "q": "What surgical approach does ESMO 2015 recommend for thymoma, and what size suits minimally invasive resection?",
+  "a": "- Sternotomy standard [IV, A]\n- Minimally invasive for presumed stage I (possibly II) [IV, C]; **not for stage III** [IV, D]\n- Size: under about **5 cm** without invasion (Thoracic summary); Atlas draft up to 4 to 5 cm\n- Phrenic: take one if needed; **never both**, especially with myasthenia",
+  "sec": "Thymoma: Masaoka-Koga and WHO",
+  "src": "Thoracic 5; ESMO 2015; Thoracic summary",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is postoperative radiotherapy given for thymoma, at what dose, and how long is follow-up?",
+  "a": "- PORT not for stage II (consider B2/B3 or IIB); **recommended stage III or IVA**\n- R1: **50 to 54 Gy**; R2: **60 Gy** (10 Gy boost)\n- CT follow-up for at least **10 years** (memory, unchecked)\n- ESMO 2015 keeps Masaoka-Koga; Atlas says TNM 9 has replaced it: name the system you use",
+  "sec": "Thymoma: Masaoka-Koga and WHO",
+  "src": "Thoracic 5; ESMO 2015; follow-up from memory, unchecked",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the T categories of the IASLC/ITMIG TNM for thymic tumours, and the 9th edition changes.",
+  "a": "8th (ESMO 2015):\n- T1a: encapsulated or not, ± mediastinal fat; T1b: mediastinal pleura\n- T2: pericardium; T3: lung, BCV, SVC, chest wall, phrenic, hilar vessels; T4: aorta, arch vessels, main PA, myocardium, trachea, oesophagus\n9th (from 1 Jan 2026): T1a **≤5 cm**, T1b **>5 cm**; pleura dropped; **lung and phrenic move to T2**",
+  "sec": "Thymic tumours: IASLC/ITMIG TNM",
+  "src": "Thoracic 5; ESMO 2015 Table 4; Ruffini JTO 2023 (IASLC proposal)",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the N, M and stage groups of the thymic TNM and their Masaoka-Koga equivalents.",
+  "a": "- N1 anterior (perithymic); N2 deep intrathoracic or cervical\n- M1a pleural/pericardial nodules; M1b lung nodule or distant organ\n- I: T1 N0 M0 (MK I, IIA, IIB, III)\n- II: T2 N0; IIIA: T3 N0; IIIB: T4 N0 (MK III)\n- IVA: any T, N0-1, M0-1a; IVB: any T, N0-2, M0-1b",
+  "sec": "Thymic tumours: IASLC/ITMIG TNM",
+  "src": "Thoracic 5; ESMO 2015",
+  "tag": "classification"
+ },
+ {
+  "q": "How often do thymoma and myasthenia coexist, and what are the other paraneoplastic syndromes?",
+  "a": "- Thymoma in myasthenia about **10 to 15%**; hyperplasia about **65%** (memory)\n- Myasthenia in thymoma **30 to 40%** (memory); 30% (TSRA); one third to a half (summary)\n- Pure red cell aplasia 5 to 15% (TSRA) or 5% (ESMO); hypogammaglobulinaemia under 5% (TSRA) or 5% (ESMO)\n- Anti-AChR about **85%**; anti-MuSK 5 to 8% (Atlas, not checked)",
+  "sec": "Myasthenia gravis and thymectomy",
+  "src": "Thoracic 5; some figures from memory; antibodies FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Who should have thymectomy for myasthenia, and what did MGTX show?",
+  "a": "- AChR+ generalised, age **18 to 50**: consider early (consensus 2020)\n- MuSK, LRP4, agrin positive: **not recommended** (memory)\n- MGTX entry: AChR+, MGFA 2 to 4, disease under 5 years, 18 to 65, no thymoma\n- 3 years: QMG **2.85** points lower; prednisone **32 vs 54 mg** alternate days\n- 5 years: minimal manifestation status **88% vs 58%**",
+  "sec": "Myasthenia gravis and thymectomy",
+  "src": "Thoracic 5; MGTX NEJM 2016; Lancet Neurol 2019; consensus 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the risk factors for myasthenic crisis after thymectomy, and the intubation trigger?",
+  "a": "- Bulbar symptoms; VC under about **2 to 2.9 L**; previous crisis; pyridostigmine over about **750 mg/day**; high titre (memory)\n- Postoperative intubation: FVC under **15 mL/kg** (Atlas, not checked)\n- Avoid: aminoglycosides, fluoroquinolones, macrolides, magnesium, beta-blockers\n- Elective only; never to treat a crisis; **IVIG or plasma exchange first** for bulbar or respiratory weakness",
+  "sec": "Myasthenia gravis and thymectomy",
+  "src": "Thoracic 5; risk factors from memory; FVC trigger FRCS Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "Give the dimensions of the adult trachea and the lumen at which symptoms occur.",
+  "a": "- Length **10 to 13 cm**, **18 to 22 rings**, about 2 rings per cm\n- Internal diameter about **2.3 cm**\n- Symptoms at a lumen of about **5 mm**\n- Stridor at rest: lumen under 5 to 6 mm, roughly over 70% obstruction (Atlas, not checked)",
+  "sec": "Tracheal resection: limits and releases",
+  "src": "Thoracic 12; TSRA ch. 40, 41",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How much trachea can be resected, and when do complications rise?",
+  "a": "- Up to **half (about 6 cm)** with all releases\n- Complications rise sharply beyond **4 cm** in adults; beyond **30%** of length in children\n- Circumferential dissection: 1 to 1.5 cm at the stricture (TSRA); about 1 cm beyond each cut (Tapias); Atlas 1 to 2 cm\n- Carinal resection up to about 4 cm; carinal pneumonectomy mortality 7 to 15% (memory)",
+  "sec": "Tracheal resection: limits and releases",
+  "src": "Thoracic 12; Thoracic 9; Tapias and Mathisen 2018; TSRA ch. 41",
+  "tag": "number"
+ },
+ {
+  "q": "When should tracheal resection be deferred, how is the anastomosis sutured, and what were the MGH results?",
+  "a": "- Defer: prednisolone above **10 mg/day**; stop steroids **2 to 4 weeks** before\n- Sutures: interrupted **4-0 polyglactin**, 2 to 3 mm apart, knots outside (Tapias); single-layer PDS (TSRA)\n- MGH (901): mortality **1.2%**; anastomotic complication **9%**; mortality 7.4% with vs 0.6% without",
+  "sec": "Tracheal resection: limits and releases",
+  "src": "Thoracic 12; Thoracic 9; Wright 2004",
+  "tag": "technique"
+ },
+ {
+  "q": "List the tracheal release manoeuvres in order and what each gains.",
+  "a": "1. Pretracheal dissection\n2. Neck flexion to 30°, chin stitch (kept 5 to 7 or 7 days)\n3. **Suprahyoid** laryngeal release (preferred to infrahyoid): about 1.5 to 2 cm\n4. Divide inferior pulmonary ligament\n5. Right hilar release (U-shaped pericardial incision below inferior vein): about 1.5 to 2 cm\n(Gains from Atlas draft)",
+  "sec": "Tracheal resection: limits and releases",
+  "src": "Thoracic 12; Thoracic 9; TSRA ch. 41; gains from Atlas draft",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you size an airway stent, and what are its complication rates?",
+  "a": "- Diameter **1 to 2 mm larger** than the largest balloon used\n- Length: **5 to 10 mm** beyond disease (metal) or **10 to 15 mm** (silicone)\n- Mucus plugging **4 to 27%**; granulation 4 to 10%; migration 3 to 10%",
+  "sec": "Airway and oesophageal stents",
+  "src": "Thoracic 12; Tandon 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Compare silicone and metal airway stents, and what rule applies to benign operable stenosis?",
+  "a": "- Silicone: removable, needs rigid scope, migrates\n- Metal: granulation, hard to remove\n- Benign operable stenosis: **no permanent metal stent**\n- Balloon dilatation: steps of about 1 mm; about 1 min per inflation malignant, 2 min benign\n- Adult rigid scopes **6 to 9 mm**; AQuIRE: airway opened in **93%**",
+  "sec": "Airway and oesophageal stents",
+  "src": "Thoracic 12; TSRA ch. 3; Atlas draft",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an oesophageal SEMS placed, and what are its outcomes?",
+  "a": "- Sizes: **6 to 15 cm** long, **10 to 23 mm** wide\n- Dilate to at least **6 mm**; extend **2 to 4 cm** above and below; do not cross UES (about **15 cm** from incisors)\n- Liquids over **90%**; TOF control about **70%**; reintervention up to 50%; migration 6.8%\n- Malignant aerodigestive fistula: stenting **both** airway and oesophagus can enlarge it",
+  "sec": "Airway and oesophageal stents",
+  "src": "Thoracic 18; TSRA ch. 37; Thoracic 12; TSRA ch. 41",
+  "tag": "technique"
+ },
+ {
+  "q": "What guideline updates were flagged on 15 December 2026 for the oesophagus and mediastinum card?",
+  "a": "- TNM 9th edition for thymic tumours (effective **1 Jan 2026**): T1a ≤5 cm, T1b >5 cm; lung and phrenic now T2; stage II includes lung/phrenic invasion\n- STS 2024 thymoma consensus: title only, not read\n- ESMO 2026 gastric/oesophageal: durvalumab + perioperative FLOT [I, A]; FLOT alone if unavailable (secondary summary only)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline check 15 Dec 2026; Ruffini JTO 2023; ESMO 2026 via secondary summary, not checked",
+  "tag": "guideline"
+ }
+]

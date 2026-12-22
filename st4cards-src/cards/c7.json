@@ -1,0 +1,695 @@
+[
+ {
+  "q": "How does ESC/EACTS 2024 view AF in patients referred for cardiac surgery?",
+  "a": "AF is a significant risk factor for **early mortality, late mortality and stroke**. With the chest open and on bypass, **ablation and appendage management can be added**.",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the four surgical AF lesion sets and their typical fit?",
+  "a": "- **Full biatrial Cox-Maze IV**: open LA surgery, **persistent AF**\n- **Left-sided maze**: open LA cases where biatrial isn't feasible\n- **PVI ± box**: **paroxysmal AF**; CABG or AVR\n- **Hybrid/thoracoscopic (convergent)**: epicardial box + clip, then endocardial touch-up; **stand-alone refractory persistent AF**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the difference between pulmonary vein isolation and a box lesion?",
+  "a": "- **PVI**: left and right vein pairs encircled **separately** with bipolar RF\n- **Box**: **roof and floor lines** join the two circles and **isolate the posterior wall**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "tag": "technique"
+ },
+ {
+  "q": "List the left atrial lesions of the Cox-Maze IV as taught, with energy source.",
+  "a": "1. Right and left PV encircling: bipolar RF\n2. Roof and floor lines (box): bipolar RF\n3. Mitral isthmus line to annulus: bipolar RF\n4. Coronary sinus lesion in line with 3: **cryo**\n5. LAA excision with line to left PVs: bipolar RF",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides (faculty numbering, not found in consensus)",
+  "tag": "technique"
+ },
+ {
+  "q": "List the right atrial lesions of the Cox-Maze IV as taught, with energy source.",
+  "a": "6. SVC to IVC intercaval line: bipolar RF\n7. RA free wall line to tricuspid annulus: RF then **cryo at the annulus**\n8. RA appendage line to tricuspid annulus: bipolar RF\n9. **Cavotricuspid isthmus**: cryo",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides (faculty numbering, not found in consensus)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key pitfalls of each component of the Cox-Maze IV?",
+  "a": "- **Left atrium**: gaps in box or mitral line (→ **atrial flutter**); **circumflex injury**\n- **Right atrium**: **sinus node** and **phrenic nerve** injury\n- **Energy/testing**: unconfirmed block; failed posterior isolation",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "tag": "complication"
+ },
+ {
+  "q": "What results does biatrial Cox-Maze IV achieve?",
+  "a": "- Freedom from AF **92% at 1 year**, **84% at 5 years**, **77% at 10 years**\n- **61% off antiarrhythmics** at 10 years\n- n=853; stand-alone equal to concomitant",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slide; Khiabani JTCVS 2022 (not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "How important is the box lesion, and how does biatrial compare with left-sided maze?",
+  "a": "- Box vs no box: **78% vs 45%** free of AF at 5 years (Henn, n=576): **posterior wall isolation matters**\n- Biatrial vs left-sided: **77.8% vs 71.1%** at 12 months; gap **not sustained** after 1 year (Phan meta-analysis, n=2,225)",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slide; Henn JTCVS 2015, Phan Europace 2015 (not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "What was the design and result of the CTSN mitral surgery ablation trial?",
+  "a": "- **260** with persistent or long-standing persistent AF at mitral surgery; all had **appendage closure**\n- Ablation vs none; ablation arm randomised to PVI or biatrial maze\n- Freedom from AF at 12 months **63% vs 29%**\n- PVI **61%** vs biatrial maze **66%** (P=0.60)\n- Pacemakers **21.5 vs 8.1 per 100 patient-years**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "CTSN, Gillinov NEJM 2015; checked v ACC trial summary and STS 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "How effective is an appendage clip alone for rhythm?",
+  "a": "- Sinus rhythm **21% at 3 months**, **16% at 12 months**\n- Only **15%** in SR at every visit\n- **A clip treats stroke risk, not rhythm**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slide; Perclip trial J Cardiothorac Surg 2026 (not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you read the evidence on surgical AF lesion sets?",
+  "a": "- Within CTSN: **the lesion set did not matter, but ablating did**\n- Across cohort data: the **posterior wall (box)** separates good from poor results\n- A clip treats **stroke risk, not rhythm**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare the techniques of left atrial appendage closure and their reliability.",
+  "a": "- **Amputation and double-layer oversew**: standard in Cox-Maze; watch circumflex and bleeding; **high** reliability at base\n- **Stapled excision**: fast, off-pump; tearing, residual stump; **good**, check stump\n- **Epicardial clip** (AtriClip): base, beating heart; electrically isolates; **high**\n- **Internal suture ligation**: **poor**, incomplete closure or recanalisation",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides; ACC/AHA 2023, EHRA 2024, ICVTS 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Which appendage closure methods were not permitted in LAAOS III?",
+  "a": "- **Percutaneous closure** and **purse-string closure** were not permitted\n- Permitted: amputation and closure (preferred), stapler, devices only with steering-committee approval; double-layer internal suture and clip used",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "LAAOS III design paper; Moss, Relias Media (secondary, 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do ESC/EACTS 2024, ACC/AHA 2023 and STS 2023 grade concomitant AF ablation?",
+  "a": "- **Mitral surgery**: ESC **I A**; ACC/AHA **2a B-R** (all cardiac surgery); STS **I A**\n- **Non-mitral (CABG/AVR)**: ESC **IIa B**; ACC/AHA 2a B-R; STS **I B-NR**\n- **Stand-alone/hybrid persistent**: ESC **IIa A**; ACC/AHA **2b B-R** (hybrid); STS **IIa B-NR** (corrected from B-R)",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides; checked v STS 2023 table and ESC summaries",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does each guideline handle anticoagulation after surgical ablation?",
+  "a": "- ESC/EACTS 2024: **continue by stroke risk**\n- ACC/AHA 2023: **2a, at least 3 months**\n- STS 2023: **Heart Team follow-up, Class I**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the AF-CARE framework in ESC 2024?",
+  "a": "- **C**: comorbidity and risk factor management\n- **A**: avoid stroke and thromboembolism\n- **R**: reduce symptoms by rate and rhythm control\n- **E**: evaluation and dynamic reassessment",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "ESC 2024 press release",
+  "tag": "guideline"
+ },
+ {
+  "q": "What stroke score does ESC 2024 use and what are its anticoagulation thresholds?",
+  "a": "- **CHA2DS2-VA** (sex removed)\n- Anticoagulation **Class I at ≥2**, **IIa at 1**\n- Anticoagulate all with AF and **HCM or cardiac amyloidosis** regardless of score",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "ESC 2024 congress report; ACC key points",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changes did ESC 2024 make to cardioversion and catheter ablation?",
+  "a": "- Early cardioversion duration threshold cut from **48 to 24 hours**; wait-and-see advised\n- Catheter ablation **Class I first-line** in paroxysmal AF, and after failed drugs in paroxysmal and persistent\n- Anticoagulate **≥2 months** after ablation\n- Weight loss target **≥10%**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Europace spotlight; congress report; ACC key points",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2024 surgical recommendations for AF ablation?",
+  "a": "- Concomitant ablation at **mitral surgery**, AF suitable for rhythm control: **I A**\n- Concomitant ablation at **non-mitral surgery**, shared decision: **IIa B**\n- **Endoscopic/hybrid** ablation, symptomatic persistent AF refractory to drugs, in a team: **IIa**",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "ESC/EACTS 2024 (levels from published summary, checked 21 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2024 recommendations on surgical appendage closure?",
+  "a": "- At cardiac surgery with AF, **as an adjunct to anticoagulation**: **I B**\n- During endoscopic/hybrid ablation: **IIa C**\n- Stand-alone endoscopic closure with contraindication to anticoagulation: **IIb**\n- Rests on **LAAOS III**; closure **does not replace** anticoagulation",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "ESC/EACTS 2024 guideline and slide set",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the EHRA 2024 consensus advise on concomitant surgical ablation?",
+  "a": "- Open LA surgery, paroxysmal or persistent: **to do** (META)\n- Closed LA surgery, drug-refractory: **to do** (META); before any drug: **may be appropriate**\n- Open LA lesion set: **biatrial Cox maze, or at least PVI + posterior wall isolation**: to do (RAND)\n- Document **block** and line completeness: to do (OPN)\n- **LAA exclusion** with any surgical ablation: to do (RAND)",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "EHRA/HRS/APHRS/LAHRS 2024 consensus section 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the EHRA 2024 consensus say about stand-alone surgical or hybrid ablation?",
+  "a": "- Symptomatic **persistent** AF after failed catheter ablation or drugs, if patient prefers: **may be appropriate** (META)\n- Symptomatic **paroxysmal** AF after failed catheter ablation: **area of uncertainty** (RAND)",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "EHRA/HRS/APHRS/LAHRS 2024 consensus section 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "What supporting figures does the EHRA 2024 consensus give on posterior wall isolation and stand-alone maze?",
+  "a": "- Not isolating whole posterior LA: **33% vs 66%** freedom off drugs at 5 years; in mitral surgery **6.7×** recurrence risk\n- PVI alone: **37.8%** single-procedure success at 5 years (one MIS series)\n- Stand-alone Cox maze: **89%** at 5 years, **77%** at 10, no 30-day deaths\n- Pacemaker after Cox maze: up to **10%** of non-paroxysmal",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "EHRA/HRS/APHRS/LAHRS 2024 consensus section 12",
+  "tag": "number"
+ },
+ {
+  "q": "What are the EHRA 2024 indications for catheter ablation of AF?",
+  "a": "- Failed/intolerant of one class I or III drug: **to do**\n- First-line in symptomatic recurrent **paroxysmal**: **to do**\n- First-line in **persistent**: area of uncertainty\n- Arrhythmia-mediated LV dysfunction: **to do**\n- Selected HFrEF: may be appropriate\n- Anticoagulation **≥2 months** after: to do",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "EHRA/HRS/APHRS/LAHRS 2024 consensus section 4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do ESC/EACTS 2024 and the 2024 consensus line up for the surgeon?",
+  "a": "- **Mitral + AF**: ESC I / to do → biatrial Cox-Maze IV (left-sided if not feasible)\n- **CABG/AVR + AF**: ESC IIa / to do if drugs failed → **PVI, ideally with box**\n- **Any surgery + AF**: close appendage, ESC I → clip or excision and suture\n- **Stand-alone persistent**: ESC IIa / may be appropriate → epicardial box and clip, endocardial touch-up",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the technique points for the mitral isthmus line and circumflex in a maze?",
+  "a": "- Bipolar RF clamp for vein pairs and box; **cryoprobe** for mitral isthmus and annular ends\n- Mitral isthmus line must **reach the annulus** and be **matched by a coronary sinus lesion**; incomplete line → **LA flutter**\n- **Dominant circumflex** lies under the isthmus line: choose site on the angiogram",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Cardiac 7, partly checked v TSRA ch. 84 (Mozer and Cox)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the aftercare after surgical AF ablation?",
+  "a": "- **Pacing wires**\n- **Amiodarone 2–3 months**\n- Anticoagulation continued **by stroke risk**, not by rhythm (not confirmed in TSRA, which says 3 months)\n- Rhythm monitoring at **6 and 12 months**\n- Appendage stump **<1 cm** on TOE (not confirmed in TSRA)",
+  "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
+  "src": "Cardiac 7, partly checked v TSRA ch. 84",
+  "tag": "decision"
+ },
+ {
+  "q": "What does STS 2023 recommend for surgical ablation at concomitant surgery?",
+  "a": "- First-time, non-emergency **mitral** operation: **I, A**\n- First-time, non-emergency **non-mitral** operation: **I, B-NR**",
+  "sec": "STS 2023 guideline: the recommendation table",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (Table 1)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does STS 2023 recommend for stand-alone surgical AF ablation?",
+  "a": "- Symptomatic AF without structural disease, failed class I/III drugs and/or catheter ablation: **IIa, B-NR**\n- Persistent or long-standing persistent: reasonable, **Cox maze III or IV preferred**: **IIa, B-NR**\n- **PVI alone not recommended** if LA **≥4.5 cm** or MR **more than moderate**: **III, C**",
+  "sec": "STS 2023 guideline: the recommendation table",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (Table 1)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does STS 2023 recommend on the left atrial appendage?",
+  "a": "- Obliteration in **all first-time non-emergency cardiac surgery** in AF, with or without ablation: **I, A**\n- **Appendage alone**: long-standing persistent AF, high stroke risk, anticoagulation contraindicated or failed: **IIb, B-NR**",
+  "sec": "STS 2023 guideline: the recommendation table",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (Table 1)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does STS 2023 say when a transcatheter valve is being considered in a patient with AF?",
+  "a": "At low to intermediate surgical risk, **surgical valve treatment with ablation and appendage occlusion** is reasonable over an isolated transcatheter valve: **IIa, B-NR**.\n- Everyone: Heart Team planning and long-term rhythm follow-up with periodic continuous ECG: **I, C**",
+  "sec": "STS 2023 guideline: the recommendation table",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (Table 1)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What should every patient with AF having a first-time elective cardiac operation be offered?",
+  "a": "- **Appendage occluded**\n- **Considered for ablation**\n- The randomised evidence is **strongest for the appendage**",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Cardiac 7 summary; STS 2023, ESC 2024 confirmed 17 Nov 2026; ACC/AHA from secondary summary",
+  "tag": "decision"
+ },
+ {
+  "q": "How do STS 2023, ESC 2024 and ACC/AHA 2023 grade appendage occlusion and stand-alone ablation?",
+  "a": "Appendage occlusion at surgery:\n- STS **I A**; ESC **I** (adjunct to anticoagulation); ACC/AHA **1**\nStand-alone/hybrid after failed drugs or catheter ablation:\n- STS **IIa**; ESC **IIa** (endoscopic/hybrid, persistent); ACC/AHA **2b**",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Cardiac 7 summary; STS 2023, ESC 2024 confirmed 17 Nov 2026; ACC/AHA from secondary summary",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the correct lesion set for paroxysmal versus persistent AF, and which energy for which line?",
+  "a": "- **PVI for paroxysmal AF only**\n- **Left atrial or biatrial Cox-Maze** for persistent AF; every line **transmural** and **anchored** to an annulus or another line\n- Bipolar RF clamps for vein and box lesions; **cryo for lines ending on the mitral or tricuspid annulus**\n- Biatrial: best rhythm results and **highest pacemaker rate**",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Cardiac 7 summary; STS 2023, ESC 2024 confirmed 17 Nov 2026; ACC/AHA from secondary summary",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you confirm adequate appendage closure, and what is the follow-up after surgical ablation?",
+  "a": "- TOE: **no flow** and stump **<1 cm**\n- After surgery: anticoagulate, antiarrhythmic **2–3 months**, document rhythm on a monitor at **6–12 months**\n- Don't stop anticoagulation because the appendage is closed",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Cardiac 7 summary; STS 2023, ESC 2024 confirmed 17 Nov 2026; ACC/AHA from secondary summary",
+  "tag": "technique"
+ },
+ {
+  "q": "What was the design of LAAOS III?",
+  "a": "- Multicentre RCT; surgery **with or without appendage occlusion**\n- **Usual care incl. oral anticoagulation in both arms**\n- **4,811** patients with AF and **CHA2DS2-VASc ≥2** having cardiac surgery for another reason; 105 centres, 27 countries\n- ~2/3 valve, 1/5 isolated CABG, 1/3 concomitant ablation",
+  "sec": "LAAOS III: left atrial appendage occlusion during cardiac surgery",
+  "src": "LAAOS III, Whitlock NEJM 2021 (abstract, ACC slides, reports; not full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the primary result of LAAOS III?",
+  "a": "- Ischaemic stroke or systemic embolism **4.8% vs 7.0%**\n- HR **0.67** (0.53–0.85), p=0.001\n- Mean follow-up **3.8 years**; stopped early for efficacy\n- NNT about **45** over 3.8 years (own arithmetic)",
+  "sec": "LAAOS III: left atrial appendage occlusion during cardiac surgery",
+  "src": "LAAOS III, Whitlock NEJM 2021 (abstract, ACC slides, reports; not full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "When did the benefit of appendage occlusion appear in LAAOS III?",
+  "a": "- First 30 days: **2.2% vs 2.7%** (HR 0.82, NS)\n- After 30 days: **2.7% vs 4.6%** (HR **0.58**)\n- A **long-term gain** for a few minutes of clamp time",
+  "sec": "LAAOS III: left atrial appendage occlusion during cardiac surgery",
+  "src": "LAAOS III, Whitlock NEJM 2021 (abstract, ACC slides, reports; not full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did appendage occlusion cost in LAAOS III, and was it safe?",
+  "a": "- Bypass **119 vs 113 min**; clamp **86 vs 82 min**\n- **No increase** in drain output, reoperation for bleeding, HF admission or 30-day mortality\n- ~**3/4** still anticoagulated at 2 and 3 years in both arms\n- Fear of HF from loss of natriuretic peptide **not borne out**",
+  "sec": "LAAOS III: left atrial appendage occlusion during cardiac surgery",
+  "src": "LAAOS III, Whitlock NEJM 2021 (abstract, ACC slides, reports; not full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the key limitations in interpreting LAAOS III?",
+  "a": "- Tests occlusion **added to anticoagulation**, not instead (hence \"adjunct to OAC\")\n- Applies only to patients **already having cardiac surgery**; nothing on percutaneous or stand-alone closure\n- Not powered to compare **techniques**; confirm closure on TOE\n- Stopping anticoagulation afterwards **not tested**: continue by stroke risk",
+  "sec": "LAAOS III: left atrial appendage occlusion during cardiac surgery",
+  "src": "LAAOS III, Whitlock NEJM 2021 (abstract, ACC slides, reports; not full paper)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the LeAAPS trial?",
+  "a": "- Clip exclusion of LAA at cardiac surgery in patients **without AF but at risk**\n- Randomised 1:1, blinded, superiority; primary: ischaemic stroke or systemic embolism\n- **~6,500** at 137 centres; enrolment complete **July 2025**; **5 years** follow-up; not reported\n- AtriCure-sponsored; McMaster (Whitlock) group",
+  "sec": "Ongoing trials in patients without AF: LeAAPS and BoxX-NoAF",
+  "src": "Trial registries, LeAAPS design paper, sponsor (AtriCure) announcements",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the BoxX-NoAF trial?",
+  "a": "- **Prophylactic box lesion + LAA exclusion** at cardiac surgery in patients **not yet in AF**\n- Endpoint: **post-operative AF** and later clinical AF (rhythm, not stroke)\n- Age **≥65**, CHA2DS2-VASc **≥3**, on bypass\n- Up to **960** patients; started Oct 2025; industry-sponsored\n- Harms to watch: time, bleeding, pacemaker need",
+  "sec": "Ongoing trials in patients without AF: LeAAPS and BoxX-NoAF",
+  "src": "Trial registries, LeAAPS design paper, sponsor (AtriCure) announcements",
+  "tag": "trial"
+ },
+ {
+  "q": "What did LAACS-2 show?",
+  "a": "- **1,500** first-time open-heart surgery patients; only **4.1%** known AF\n- Stroke or TIA **4.28% vs 5.04%** at median 4.0 years; HR **0.85** (0.53–1.37), p=0.52: **not significant**\n- Above-median CHA2DS2-VASc subgroup: **56% reduction** (p=0.018), subgroup finding only",
+  "sec": "Ongoing trials in patients without AF: LeAAPS and BoxX-NoAF",
+  "src": "ESC Congress 2026 press release (paper not seen)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence today for closing the appendage in patients without AF?",
+  "a": "- Proven only in **known AF** (LAAOS III)\n- In patients without AF: **not yet supported** (LAACS-2 negative; LeAAPS pending)\n- Both LeAAPS and BoxX-NoAF are **industry-sponsored device trials**: say so",
+  "sec": "Ongoing trials in patients without AF: LeAAPS and BoxX-NoAF",
+  "src": "Trial registries, LeAAPS design paper, sponsor (AtriCure) announcements",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the rationale for surgical treatment of AF?",
+  "a": "- Stroke risk about **5%/year**, **5×** baseline; ~**20%** of all strokes\n- Up to **90%** of thrombi form in the **LA appendage**\n- Drugs restore SR in ~**50%**, keep it in ~**30%**",
+  "sec": "The Cox-Maze operation: rationale, lesion sets and aftercare",
+  "src": "TSRA Review 3rd ed. ch. 84 (Mozer, Cox); STS 2017 as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "How does TSRA ch. 84 define paroxysmal, persistent and permanent AF, with substrate implications?",
+  "a": "- **Paroxysmal**: self-terminating, recurrent; triggers in the **pulmonary veins**; little remodelling\n- **Persistent**: **>7 days**; can be cardioverted; substrate **beyond the veins**\n- **Permanent**: **≥6 months** despite cardioversion; established substrate",
+  "sec": "The Cox-Maze operation: rationale, lesion sets and aftercare",
+  "src": "TSRA Review 3rd ed. ch. 84 (Mozer, Cox); STS 2017 as quoted",
+  "tag": "classification"
+ },
+ {
+  "q": "How effective is PVI alone, and what are the left and right atrial sets?",
+  "a": "- PVI (box around four veins): **70–80%** in intermittent AF; **≤56%** persistent; **10–15%** develop **peri-mitral flutter**\n- LA set: box + lines to mitral isthmus, coronary sinus (endo + epi), appendage orifice\n- RA set: SVC–IVC line + RA appendage line; can be done **after clamp off**",
+  "sec": "The Cox-Maze operation: rationale, lesion sets and aftercare",
+  "src": "TSRA Review 3rd ed. ch. 84 (Mozer, Cox); STS 2017 as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "How do Cox-Maze III and IV differ, and what are the pros and cons of RF and cryo?",
+  "a": "- **III**: cut-and-sew; **IV**: bipolar RF + cryo, little or no added clamp time\n- **Bipolar RF**: shielded from blood pool, fast; but several applications, **gaps and char**\n- **Cryo**: safe, **spares the fibrous skeleton**; but up to **3 min** per lesion; blood warms tissue on a beating heart",
+  "sec": "The Cox-Maze operation: rationale, lesion sets and aftercare",
+  "src": "TSRA Review 3rd ed. ch. 84 (Mozer, Cox); STS 2017 as quoted",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the STS 2017 indications for surgical AF ablation?",
+  "a": "- With mitral surgery: **I, A**\n- With AVR/CABG: **I, B**\n- Stand-alone refractory: **IIa, B**; stand-alone Cox-Maze III/IV for persistent: **IIa, B**\n- LAA treatment: **IIa, C**\n- PVI alone with LA >4.5 cm or >moderate MR: **III, C**",
+  "sec": "The Cox-Maze operation: rationale, lesion sets and aftercare",
+  "src": "STS 2017 as quoted in TSRA ch. 84",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the aftercare and what are the risks after a Cox-Maze?",
+  "a": "- Structures at risk: **oesophagus** and **circumflex**\n- Early AF common, **not failure**\n- **Amiodarone + anticoagulation 3 months**, then monitoring; stop antiarrhythmic if in SR\n- Lesions reduce **ANP**: add **spironolactone** to the loop diuretic early\n- AV block: wait **4–5 days** before permanent pacemaker",
+  "sec": "The Cox-Maze operation: rationale, lesion sets and aftercare",
+  "src": "TSRA Review 3rd ed. ch. 84 (Mozer, Cox); STS 2017 as quoted",
+  "tag": "complication"
+ },
+ {
+  "q": "What did the 2010 ICVTS BET conclude about LAA exclusion, and why is it outdated?",
+  "a": "- \"**Not proven, possibly harmful if incomplete**\": occlusion successful in only **55–66%** in most studies (best 93%)\n- Katz 2000: all 4 incompletely ligated patients had thromboembolic events\n- **LAAOS III reversed it in 2021**; the BET remains useful for the failure mechanism: **incomplete closure**",
+  "sec": "ICVTS best evidence topics: surgical AF ablation and the left atrial appendage",
+  "src": "Dawson, Asopa, Dunning ICVTS 2010 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the ICVTS BET show about bipolar RF ablation at concomitant surgery?",
+  "a": "- Higher SR than no ablation for **≥1 year**\n- Favoured over **microwave** (RCT 85.7% vs 72.2% at 3 months) and limited evidence over unipolar\n- Von Oppell 2009: SR at 1 year **75% vs 39%**\n- Failure predicted by **larger atrium, permanent AF, longer duration**",
+  "sec": "ICVTS best evidence topics: surgical AF ablation and the left atrial appendage",
+  "src": "Basu, Nagendran, Maruthappu ICVTS 2012 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the ICVTS BET show about cryoablation at concomitant surgery?",
+  "a": "- SR **60–82%** at 12 months\n- Better in **paroxysmal** than permanent (Gammie: 85% vs 47% at 3 years)\n- Blomström-Lundqvist 2007: **73.3% vs 42.9%** at 12 months\n- **7 of 9** studies lacked 24-h monitoring",
+  "sec": "ICVTS best evidence topics: surgical AF ablation and the left atrial appendage",
+  "src": "Camm et al ICVTS 2011 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What left atrial size predicts failure of the maze procedure?",
+  "a": "- Failure groups mean diameter **>60 mm**\n- >60 mm **100% sensitive** for failure; volume index **>135 ml/m² 100% specific**\n- **>70 mm**: recurrence 20.9% vs 5.9%; HR 2.6\n- **<43 mm** associated with complete success\n- Still offer the maze unless strong contraindications",
+  "sec": "ICVTS best evidence topics: surgical AF ablation and the left atrial appendage",
+  "src": "Sunderland et al ICVTS 2011 (part read)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the 2025 Chinese RCT of biatrial vs left atrial ablation at rheumatic mitral surgery show?",
+  "a": "- **323** with persistent AF, rheumatic mitral surgery, 20 hospitals\n- Freedom from AT >30 s off drugs at 12 months: **78.7% vs 68.6%** (diff 10.7%, p=0.01)\n- Pacemaker freedom **non-inferior** with biatrial\n- Supports **full biatrial Cox-Maze IV** when the operation allows",
+  "sec": "Biatrial against left atrial ablation at rheumatic mitral surgery: randomised trial (AHA 2025)",
+  "src": "AHA Scientific Sessions Nov 2025 meeting report only (acronym/journal not given)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ESC 2026 HF guideline recommend for anticoagulation in AF with HF?",
+  "a": "- OAC at raised risk by **CHA2DS2-VA**: **I A**\n- **DOACs over VKAs**: **I B** (except moderate–severe MS and mechanical valves → VKA)",
+  "sec": "ESC 2026 heart failure guideline (full text): atrial fibrillation in heart failure",
+  "src": "ESC 2026 HF guideline, Eur Heart J 2026 (full text), Rec Table 15",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2026 HF guideline recommend for rate control in HFrEF with AF?",
+  "a": "- **Beta-blockers first line**: **I C** (2021: IIa B)\n- **Digoxin** if rate stays high or BB not possible: **IIa C**\n- AV node ablation + CRT, severe symptoms, permanent AF, ≥1 HF admission: **IIa B**\n- IV amiodarone or digoxin for acute rate control if unstable: **IIb C**\n- Lenient target: resting rate **<110**",
+  "sec": "ESC 2026 heart failure guideline (full text): atrial fibrillation in heart failure",
+  "src": "ESC 2026 HF guideline, Eur Heart J 2026 (full text), Rec Table 15",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is catheter ablation recommended in AF with HFrEF in ESC 2026?",
+  "a": "**IIa C** (2021: IIa B), all three criteria required:\n- **High AF burden**\n- Continuous persistent AF **<1 year**\n- **Clear cause–effect link** between AF and HF\nUrgent cardioversion if decompensated and unstable: **I C**",
+  "sec": "ESC 2026 heart failure guideline (full text): atrial fibrillation in heart failure",
+  "src": "ESC 2026 HF guideline, Eur Heart J 2026 (full text), Rec Table 15",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is CHA2DS2-VA scored?",
+  "a": "- **C**: chronic HF stage B–D: 1\n- **H**: hypertension: 1\n- **A**: age ≥75: **2**\n- **D**: diabetes: 1\n- **S**: stroke/TIA/thromboembolism: **2**\n- **V**: vascular disease: 1\n- **A**: age 65–74: 1\nThreshold ≥2 recommended, 1 considered; **sex no longer scored**",
+  "sec": "ESC 2026 heart failure guideline (full text): atrial fibrillation in heart failure",
+  "src": "ESC 2026 HF guideline Table 18",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the key practice points on AF in HF from ESC 2026?",
+  "a": "- AF in >half of HF; HF caused by AF **does better** than HF causing AF\n- No strategy (rate or rhythm) proven superior\n- Pharmacological cardioversion in HFrEF: **amiodarone**\n- **Avoid propafenone, flecainide, dronedarone** in HFrEF",
+  "sec": "ESC 2026 heart failure guideline (full text): atrial fibrillation in heart failure",
+  "src": "ESC 2026 HF guideline, Eur Heart J 2026 (full text), Rec Table 15",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the STS 2026 POAF guideline differ from EACTS 2024 on prophylaxis?",
+  "a": "- Prophylactic **amiodarone Class I** (STS 2026; ~3–6 g cumulative) vs **IIb A** (EACTS 2024)\n- Beta-blockers **IIa** (STS 2026) vs continue BBs **I A** (EACTS)\n- STS sides with **ESC 2024**, not EACTS 2024",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 POAF guideline (news reports, secondary; table not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does STS 2026 say about anticoagulation for POAF?",
+  "a": "- Individualised by stroke risk: **Class IIb**\n- **Does not support blanket anticoagulation**\n- Routine EP referral generally unnecessary\n- (EACTS 2024: POAF in SR at discharge, OAC ≥4 weeks may be considered, IIb B)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 POAF guideline (news reports, secondary; table not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 61-year-old with long-standing AF after failed catheter ablations has severe MR. How do you classify the AF and work her up?",
+  "a": "- Paroxysmal (<1 week) vs persistent (>1 week), long-standing persistent (>1 year), permanent (not cardiovertible)\n- Differential: flutter, ectopy\n- TTE/TOE (very large atrium lowers SR chance); **angiography** (left dominance brings circumflex near lesions)\n- After failed catheter ablation: **CT/MR for PV stenosis**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the principle of lesion choice for paroxysmal vs non-paroxysmal AF, and what would you do here?",
+  "a": "- Paroxysmal: **isolate the triggers** (pulmonary veins)\n- Non-paroxysmal: **interrupt the drivers** (macro-reentry)\n- Here: **biatrial Cox-Maze IV + appendage exclusion**\n- Left-only sets leave RA drivers and don't prevent flutter",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the operative steps of a Cox-Maze IV with mitral surgery.",
+  "a": "- Aortobicaval cannulation; right then left PVI, **dividing the ligament of Marshall**\n- Snare cavae; arrest (optional); appendage line to left superior vein; exclude appendage\n- Left atriotomy: floor and roof lines, **coronary sinus lesion**, mitral line\n- Right atriotomy: tricuspid, SVC and IVC lesions\n- Do appendage and left lesions **before the valve**: lifting after MVR risks **AV groove rupture**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why does the box lesion work, and what cryo agents are used?",
+  "a": "- Roof and floor lines isolate ~**80%** of paroxysmal triggers and cut some reentry circuits\n- Explains **20–45%** 5-year success of catheter ablation in persistent AF\n- Cryo: **nitrous oxide** (~−60°C) or **argon** (~−150°C), 10 cm malleable probes",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios ch. 46 (cryo temperatures garbled in PDF, unconfirmed)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Atrial flutter at 160 two weeks after mitral repair and maze. Cause and prevention?",
+  "a": "- **Peri-mitral flutter**, commonest failure\n- From an incomplete mitral isthmus line or **conduction through the coronary sinus**\n- Prevent: endocardial mitral line and CS lesion **in one plane**; sinus collapsed so cryo is circumferential, ice ball seen on both surfaces\n- EPs can complete the line",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What causes a cryo burn on the RA surface, failure after a tissue fold, and failure after char?",
+  "a": "- Cryo burn on RA pericardial surface: probe handle on **right phrenic** → temporary hemidiaphragm palsy\n- Line across a tissue fold: **one gap preserves a circuit**\n- Char on bipolar clamp: **char insulates**; clean jaws every ~**3 applications**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What appendage complications can occur in a maze and how are they prevented?",
+  "a": "- Clot in a pouch after clip: clip **not at the base**; place under direct vision\n- Amputation can bleed from suture line or AV groove tributaries; anchor base line to left PVI\n- Lateral T-wave inversion after closure: **circumflex injury** (low orifice, high-lying circumflex, endocardial stitch)\n- Dark blood dissecting transverse sinus: **right PA injury**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "Complete heart block after the right atrial appendage line. Why?",
+  "a": "- Line placed **too far posteriorly** damages the node\n- Keep it **as far anterior as possible** (SA node at risk too)\n- Modified line runs from the **IVC lesion to the appendage tip**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What lesion set do you use for paroxysmal AF at AVR and at mitral repair?",
+  "a": "- **At AVR**: PVI (right veins on bypass before arrest, left after; clamp on **atrial tissue** to avoid vein stenosis; clear of circumflex) + appendage exclusion\n- **At mitral repair**: PVI from inside with cryoprobe; bipolar for connecting lines (oesophagus)\n- Persistent: full Cox-Maze IV; extended transseptal risks **SA nodal artery**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "When is stand-alone Cox-Maze IV chosen after catheter ablation, and what other curveballs apply?",
+  "a": "- Persistent AF failed drugs and **two catheter ablations**: stand-alone Cox-Maze IV\n- After one recent ablation: second catheter attempt, then wait **3 months**\n- Intracranial bleed on warfarin: catheter + medical may beat bypass\n- LA thrombus before MIS PVI: **convert to open**",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pearls and pitfalls of maze surgery?",
+  "a": "- Lines **transmural and continuous**; mitral and CS lesions **in one plane**\n- Keep away from the **sinus node** (Maze I left ~30% unable to exceed 100–110/min)\n- Don't cut **Bachmann's bundle**\n- Exclude appendage **at its base**; protect circumflex and phrenic",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "Where do the TSRA scenario chapter and the notes differ on AF surgery?",
+  "a": "- CTI line: chapter says **avoid** a CTI flutter line; course slides include a **CTI cryolesion**: unresolved, ask your unit\n- Permanent AF: chapter \"not cardiovertible\" vs TSRA Review \"**≥6 months** despite cardioversion\"\n- Success: chapter ~70% overall; notes PVI 70–80% paroxysmal, ≤56% persistent\n- Chapter predates LAAOS III",
+  "sec": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 46 Arrhythmia Surgery (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the incidence, timing and mechanism of post-operative AF?",
+  "a": "- **15–50%** (up to 50% after open-heart surgery)\n- ~**90%** within **6 days**\n- Mechanisms: atrial injury, inflammation, ischaemia–reperfusion, sympathetic activation",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "number"
+ },
+ {
+  "q": "What are the consequences of post-operative AF?",
+  "a": "- Longer stay, perioperative death, stroke, MI, AKI\n- Meta-analysis >150,000: 10-year mortality **29% vs 23%** (OR 1.51); stroke **4% vs 1%** (OR 4.09)\n- AF recurrence **8×** higher over median 6 years\n- **Causal link unproven**",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "number"
+ },
+ {
+  "q": "What are the EACTS 2024 recommendations for POAF prophylaxis?",
+  "a": "- **Continue beta-blockers** perioperatively: **I A**\n- Short-term low-dose BBs in BB-naive: **IIb B**\n- **Amiodarone** to prevent POAF: **IIb A** (more effective than BBs, more complications)\n- Steroids or statins: **III A** (not recommended)\n- Magnesium, fish oil, omega-3: no recommendation",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did TIGHT K show?",
+  "a": "- **1,690** post-CABG patients in SR\n- Potassium supplementation below **4.5** vs below **3.6 mEq/L**\n- **No difference** in new POAF, flutter or tachyarrhythmia",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "How is POAF managed: rate or rhythm control?",
+  "a": "- Unstable: antiarrhythmics and cardioversion: **I B**\n- Stable: **rhythm control I B**\n- Stable and asymptomatic: rate control **IIa B**\n- RCT of 523: no benefit of rhythm control in mildly symptomatic, but **25% crossed over** each way",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which drugs are used for rate and rhythm control of POAF by LVEF?",
+  "a": "- Rate, preserved EF: **BB**, or diltiazem/verapamil if BB contraindicated; digoxin\n- Rate, reduced EF: **BB**; digoxin\n- Rhythm, either: **amiodarone**",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "drug"
+ },
+ {
+  "q": "How is POAF anticoagulated according to EACTS 2024?",
+  "a": "- Therapeutic **UFH or LMWH within 24 h** of onset: **IIa C**\n- OAC from **48 h**; persisting at discharge: OAC **≥4 weeks** then re-evaluate: **I B**\n- SR at discharge: OAC ≥4 weeks may be considered: **IIb B**\n- Mechanical valve or mod–severe MS: **VKA**; otherwise DOACs reasonable (less stroke RR 0.63, bleeding RR 0.74)",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do registry data show about anticoagulating POAF after CABG?",
+  "a": "- Danish: OAC less stroke (HR **0.55**)\n- Swedish >24,000: early OAC **did not reduce stroke**, more bleeding (HR **1.40**)\n- STS ~39,000: OAC at discharge **higher mortality** (HR 1.16), no stroke difference\n- Decision is **individual**",
+  "sec": "EACTS 2024 perioperative medication guideline: postoperative AF prophylaxis and management",
+  "src": "EACTS 2024 perioperative medication guideline (full text), sections 3.2 and 5",
+  "tag": "number"
+ },
+ {
+  "q": "What changed between STS 2017 and STS 2023 AF surgery guidelines?",
+  "a": "- Ablation now for **any** first-time non-emergent concomitant operation (2017: named AVR, CABG, AVR+CABG)\n- LAA obliteration upgraded to **I A** (2017: **IIa C**)\n- New: isolated surgical LAA obliteration **IIb B-NR**\n- New: surgery + ablation + LAAO over transcatheter alone **IIa B-NR**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 1 (recommendations, uptake, lesion sets)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How often is AF treated at cardiac surgery in the STS database?",
+  "a": "- 2022: only **43%** with documented AF got ablation + LAAO; **30%** neither\n- Isolated mitral repair **72%**; mitral replacement **56%**\n- Isolated AVR **31%**; isolated CABG **31%**\n- AF in **30–50%** of SAVR/TAVR, **20–42%** at mitral surgery",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 1 (recommendations, uptake, lesion sets)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Why do surgeons not ablate, and is that justified?",
+  "a": "- Reasons: **high baseline risk, reoperation, longer ischaemic time**\n- STS: worse risk profile is **not a contraindication**; current techniques safe in open LA procedures even at high risk",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 1 (recommendations, uptake, lesion sets)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "What predicts lower conversion to sinus rhythm after surgical ablation?",
+  "a": "- **Large LA**, older age, cumulative AF burden\n- Less extensive ablation, especially **omitted posterior wall isolation** and **coronary sinus lesion**\n- PVI alone **50–80%** in CABG/AVR vs **>90%** with full biatrial maze\n- Incomplete sets can be **proarrhythmic** (atypical flutter)",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 1 (recommendations, uptake, lesion sets)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What does STS 2023 say about ganglionic plexus ablation?",
+  "a": "- **Minimal efficacy**; no longer recommended as an add-on\n- RCT: no improved success, but **more morbidity, bleeding, sinus node dysfunction and pacemakers**\n- Cox maze is only complete **with LAA occlusion**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 1 (recommendations, uptake, lesion sets)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the evidence for survival benefit from concomitant ablation at mitral surgery?",
+  "a": "- CTSN: mortality **6.8% vs 8.7%** (NS)\n- Polish registry 3,568, median 5 years: mortality HR **0.82**\n- Rheumatic series (Kim, 1,229): survival benefit\n- Ablation cuts early POAF by **>50%**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the risks of concomitant ablation in the STS database?",
+  "a": "- No increase in major morbidity or mortality\n- Pacemaker **7.8% vs 5.9%** (adjusted OR **1.33**)\n- Institutional AKI OR **1.89**, but **no increase in dialysis**\n- Early pacemaker rate **1.6–14%**, partly practice-driven",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the evidence for ablation at non-mitral (closed atrial) surgery?",
+  "a": "- RCT 35 paroxysmal: CABG+PVI vs CABG alone AF-free 18 months **89% vs 47%**\n- Meta-analysis 16 RCTs: more SR at 1 year, no difference in mortality, pacemaker, stroke\n- Network MA (2,031): LA or biatrial maze **> PVI**; **biatrial added nothing** over LA maze\n- Pooled >2 years: mortality HR **0.77**, stroke HR **0.69**; pacemaker HR **1.38**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the results of stand-alone surgical ablation?",
+  "a": "- Indication: symptomatic AF refractory to ≥1 class I/III drug (most also failed catheter)\n- Thoracoscopic RF PVI + LAA amputation: **60–80%**\n- MIS cryo maze high-volume: **>90%** at 1 year, **80%** at 5\n- Safety: Krul review mortality **0.4%**; STS mortality **0.74%**, complications **16.43%**, stroke **0.72%**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the hybrid ablation trials show?",
+  "a": "Hybrid vs catheter:\n- **CEASE-AF** (persistent): **71% vs 39%**\n- **HARTCAP-AF**: **89% vs 41%** at 12 months\n- **CONVERGE**: **65% vs 37%** at 12 months\n- Comparable adverse events\n- Exception: small RCT (52 paroxysmal) favoured catheter, 56% vs 29% (NS)",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What observational and trial evidence supports surgical LAA management?",
+  "a": "- Observational: **>50%** fall in thromboembolism\n- Medicare 10,524: thromboembolism HR **0.67**\n- Meta-analysis 40,107: stroke RR **0.68**\n- In patients **without AF**: no benefit, more AF readmissions\n- LAACS RCT (87% no AF): stroke RR 0.62, **NS**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does STS 2023 describe LAA techniques and stand-alone occlusion results?",
+  "a": "- Resection, epicardial stapling, clip, endoatrial double-layer suture\n- **Stapling alone performs poorly** (stump, recanalisation)\n- Epicardial clip: **95%** complete occlusion on CT\n- Percutaneous peridevice leak **26.1%** on TOE, **57.3%** on CT; leak associated with thromboembolism",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What does STS 2023 say about AF in patients considered for transcatheter valves?",
+  "a": "- AF in **1/3–1/2** of TAVR trial patients; mostly untreated\n- Persistent AF can cause a **type I dilated annulus** (atrial functional MR/TR)\n- AF after TAVR predicts late bleeding, CV events and death\n- Medicare: SAVR + ablation vs TAVR alone: mortality HR **0.65**; HF readmission HR **0.49**",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What follow-up does STS 2023 recommend after surgical ablation?",
+  "a": "- Class I/III antiarrhythmic **2–3 months**\n- At least periodic **24-h Holter** routinely; recurrence → catheter assessment\n- Anticoagulation often early (endothelial damage); decide on documented freedom, LAA completeness, bleeding risk, CHA2DS2-VASc\n- Surgeon follow-up **≥1 year**; success = free of AF and antiarrhythmics at 1 year; surveillance to 5 years",
+  "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
+  "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What was the precise primary endpoint of the CTSN ablation trial?",
+  "a": "- Freedom from AF at **both 6 and 12 months** on **3-day Holter**: **63.2% vs 29.4%**\n- **Not** continuous freedom from AF over a year",
+  "sec": "AF surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft (decimals and Holter definition not checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should the CTSN pacemaker and mortality figures be quoted?",
+  "a": "- Pacemakers **21.5 vs 8.1 per 100 patient-years** (p=0.01): **incidence rates, not percentages**\n- 1-year mortality HR **0.76** (0.32–1.84), NS: neither shows equivalence **nor permits stopping anticoagulation**",
+  "sec": "AF surgery: additions from the FRCS Atlas HTML builds",
+  "src": "ACC trial summary of CTSN (pacemaker); FRCS Atlas draft, not checked (mortality)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do the FRCS Atlas and STS 2023 differ on appendage closure technique failure?",
+  "a": "- Atlas: internal suture closure leaves stump/recanalises in **30–40%**; clip **>95%** complete\n- STS 2023: names **stapling alone** as the poor technique; lists endoatrial double-layer suture among studied methods",
+  "sec": "AF surgery: additions from the FRCS Atlas HTML builds",
+  "src": "STS 2023 AF guideline p. 11 v FRCS Atlas draft",
+  "tag": "technique"
+ }
+]

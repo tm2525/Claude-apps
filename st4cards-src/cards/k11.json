@@ -1,0 +1,527 @@
+[
+ {
+  "q": "Describe the Carpentier functional classification of mitral regurgitation.",
+  "a": "- **I** normal leaflet motion (annular dilatation, perforation)\n- **II** excess motion (prolapse or flail: chordal elongation/rupture, papillary muscle rupture)\n- **IIIa** restricted in systole and diastole (rheumatic, calcification)\n- **IIIb** restricted in systole (ischaemic tethering, dilated ventricle)",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 1; TSRA ch. 59",
+  "tag": "classification"
+ },
+ {
+  "q": "Which causes are listed for Carpentier IIIa mitral disease, and how well sourced are they?",
+  "a": "- **Rheumatic**: checked against TSRA ch. 59\n- **Carcinoid**: marked memory; fits the restrictive pathology but no source places it in IIIa, so **unconfirmed**",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 2; rheumatic checked vs TSRA ch. 59; carcinoid from memory, unconfirmed",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Carpentier classification of tricuspid valve disease.",
+  "a": "- **I** normal motion with annular dilatation\n- **II** increased motion (prolapse, chordal rupture or elongation)\n- **III** reduced motion (thickening, commissural fusion, tethering)\n- Tricuspid stenosis is **type III**",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 2; textbook section",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the basis of the Carpentier classification of Ebstein anomaly?",
+  "a": "Types **A to D** by increasing **atrialisation** and **tethering of the anterior leaflet**",
+  "sec": "Cardiac: valve classifications",
+  "src": "Congenital 6; schematic notes, source not named",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Sievers classification of bicuspid aortic valve.",
+  "a": "- **Type 0**: no raphe (congenitally bicuspid)\n- **Type 1**: one raphe (**L/R fusion commonest**)\n- **Type 2**: two raphes",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 20; TSRA ch. 58",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the components of the Wilkins score and what totals favour balloon commissurotomy or surgery?",
+  "a": "- Mobility, thickening, calcification, subvalvular thickening, each **1 to 4**; total **4 to 16**\n- **8 or less** favours balloon commissurotomy\n- **12 or more** favours surgery (not sourced)",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 1; components checked vs TSRA ch. 61; \"12 or more\" not sourced",
+  "tag": "classification"
+ },
+ {
+  "q": "The notes give two Wilkins cut-offs for balloon valvotomy. What are they and which matches the newest guideline?",
+  "a": "- Cardiac 1: **8 or less** favourable\n- Cardiac 9 (TSRA ch. 48): does well with score **under 8** and **no commissural calcium**\n- ESC/EACTS 2025 uses **>8 as unfavourable**, matching \"8 or less\" as favourable",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 1 (ESC/EACTS 2025) vs Cardiac 9 (TSRA ch. 48)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which echo and fluoroscopy findings are unfavourable for percutaneous mitral commissurotomy (ESC/EACTS 2025)?",
+  "a": "- Echo (Wilkins) score **>8**\n- or **Cormier group 3**: calcification of any extent on fluoroscopy",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ACC/AHA stages of mitral valve disease (MR and MS)?",
+  "a": "- **A** at risk\n- **B** progressive\n- **C** asymptomatic severe\n- **D** symptomatic severe",
+  "sec": "Cardiac: valve classifications",
+  "src": "Cardiac 1; Korean position paper table",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the CCS angina classification.",
+  "a": "- **I** strenuous, rapid or prolonged exertion only\n- **II** moderate exertion, slight limitation (rapid walking, after meals, cold, wind, stress, uphill, more than one flight)\n- **III** mild exertion: difficulty walking 1 to 2 blocks or one flight at normal pace\n- **IV** at rest",
+  "sec": "Cardiac: symptoms, heart failure and shock",
+  "src": "Cardiac 9; ESC 2024 CCS",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the INTERMACS profiles and which is the best elective window for MCS.",
+  "a": "- **1** critical cardiogenic shock (\"crash and burn\"): temporary support first, bridge to decision\n- **2** progressive decline on inotropes\n- **3** stable but inotrope-dependent: **best elective window**\n- **4 to 7** resting symptoms through to exertion-limited (\"walking wounded\")",
+  "sec": "Cardiac: symptoms, heart failure and shock",
+  "src": "Cardiac 15; profiles 1-2 checked vs ISHLT 2023; rest FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "Which INTERMACS profiles gain survival from LVAD according to ISHLT 2023?",
+  "a": "- Profiles **1 to 3** gain survival from LVAD (**A**)\n- Profile **4 may** (**B**)",
+  "sec": "Cardiac: symptoms, heart failure and shock",
+  "src": "Cardiac 10; ISHLT 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the SCAI shock stages with their lactate and pH thresholds.",
+  "a": "- **A** at risk\n- **B** beginning: hypotension or tachycardia, **no hypoperfusion**\n- **C** classic: hypoperfusion needing one intervention beyond fluid; lactate **2 mmol/L or more**\n- **D** deteriorating despite initial therapy\n- **E** extremis: lactate **8 mmol/L or more**, pH **under 7.2**",
+  "sec": "Cardiac: symptoms, heart failure and shock",
+  "src": "Cardiac 15; Baran 2019 and SCAI 2022 update",
+  "tag": "classification"
+ },
+ {
+  "q": "When is the SCAI cardiac arrest modifier applied since the 2022 update?",
+  "a": "Only with **coma (GCS under 9)**",
+  "sec": "Cardiac: symptoms, heart failure and shock",
+  "src": "Cardiac 15; Baran 2019 and SCAI 2022 update",
+  "tag": "classification"
+ },
+ {
+  "q": "Define Stanford A and B dissection and relate them to DeBakey.",
+  "a": "- **A**: involves the ascending aorta (DeBakey I and II)\n- **B**: does not (DeBakey IIIa and IIIb), **whatever the entry tear site**",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; ESC 2024, ACC/AHA 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the DeBakey classification and the relative frequency of each type.",
+  "a": "- **I** ascending, arch and usually descending: **60%**\n- **II** ascending only: **10 to 15%**\n- **IIIa** descending thoracic; **IIIb** extends below diaphragm: III **25 to 30%**",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; ESC 2024, ACC/AHA 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "What is a non-A non-B dissection, and what is an arch entry tear with retrograde ascending extension called?",
+  "a": "- Arch involved, **ascending spared**; entry often between brachiocephalic and left subclavian\n- **3 to 10%** of AAS\n- Arch entry with retrograde extension into the ascending aorta = **type A**",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the TEM classification of aortic dissection.",
+  "a": "- **T**ype: A, B, non-A non-B\n- **E**ntry: E0 not visible, E1 ascending, E2 arch, E3 descending\n- **M**alperfusion: M0 none, M1 coronary, M2 supra-aortic, M3 visceral, renal or limb; \"+\" clinical, \"−\" imaging only\n- Recommended for any AAS (**IIa, C**)",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the SVS/STS 2020 dissection classification.",
+  "a": "- **A_D**: entry tear in **zone 0**\n- **B_PD**: entry in **zone 1 or beyond** (P and D = proximal and distal extent zones)\n- **I_D**: zone 0 involved, entry not found",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; ACC/AHA 2022, ESC 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Penn classification of type A dissection and its odds of death.",
+  "a": "- **Aa** no ischaemia (about **5%** mortality)\n- **Ab** branch malperfusion: OR **2.4**\n- **Ac** circulatory collapse: OR **3.4**\n- **Abc** both: OR **13.1**\n(odds of death against Aa)",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the time phases of aortic dissection (ESC 2024)?",
+  "a": "- Hyperacute **<24 h**\n- Acute **1 to 14 days**\n- Subacute **15 to 90 days**\n- Chronic **>90 days**",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; ESC 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "How do guidelines classify a dissection involving the arch but sparing the ascending aorta?",
+  "a": "- Unchecked older row: B \"confined to aorta distal to left subclavian\"\n- **ESC 2024, ACC/AHA 2022**: B = any dissection sparing the ascending aorta, **whatever the entry**, so arch involvement included\n- **EACTS/STS 2024**: arch without ascending = **non-A non-B**",
+  "sec": "Aorta: dissection classifications",
+  "src": "Cardiac 6; ESC 2024, ACC/AHA 2022, EACTS/STS 2024; checked 25 Nov 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Crawford classification of thoracoabdominal aneurysm as modified by Safi (ACC/AHA 2022).",
+  "a": "- **I** below LSA to above coeliac, or opposite SMA and above renals\n- **II** below LSA to infrarenal aorta at bifurcation\n- **III** below T6 to infrarenal aorta or iliac bifurcation\n- **IV** below T12 to above iliac bifurcation\n- **V** (Safi) below T6 to just above renals",
+  "sec": "Aorta: extent, zones and endoleaks",
+  "src": "Cardiac 6; ACC/AHA 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "How does TSRA tabulate the Crawford extents, and which wording should you use?",
+  "a": "- I proximal descending to above renals; II proximal descending to bifurcation (**most extensive**); III distal descending (T6) to bifurcation; IV abdominal aorta to bifurcation; V distal descending (T6) to above renals\n- ACC/AHA 2022 is newer than TSRA 3rd ed. and is the guideline",
+  "sec": "Aorta: extent, zones and endoleaks",
+  "src": "Cardiac 6; TSRA ch. 80 (ACC/AHA 2022 is the guideline)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Ishimaru aortic zones.",
+  "a": "- **0** ascending (STJ to innominate); **1, 2** arch\n- **3** first 2 cm beyond LSA; **4** to T6; **5** T6 to diaphragm\n- **6 to 8** visceral and renal; **9** infrarenal; **10, 11** iliacs\n- Use to report extent and landing zones (**I, C**)",
+  "sec": "Aorta: extent, zones and endoleaks",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is zone 0 subdivided, and which subzone carries highest mortality?",
+  "a": "- **0A** annulus to coronaries (**highest mortality**)\n- **0B** to right PA\n- **0C** to innominate",
+  "sec": "Aorta: extent, zones and endoleaks",
+  "src": "Cardiac 6; TSRA ch. 76 to 81",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the arch types I to III.",
+  "a": "- **I** all branch origins level\n- **II** innominate between outer and inner curvature planes\n- **III** innominate below inner curvature plane",
+  "sec": "Aorta: extent, zones and endoleaks",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Classify endoleaks (EACTS/STS 2024).",
+  "a": "- **Ia** proximal, **Ib** distal, **Ic** target vessel after F/BEVAR\n- **II** branch backflow (IIa one vessel, IIb two or more)\n- **IIIa** component separation, **IIIb** fabric tear, **IIIc** bridging stent detachment\n- **IV** porosity\n- **V** sac growth **≥10 mm** without visible leak\n(Sources differ on III letters; use EACTS/STS 2024)",
+  "sec": "Aorta: extent, zones and endoleaks",
+  "src": "Cardiac 9; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What changed in the Duke-ISCVID 2023 endocarditis criteria?",
+  "a": "- **Molecular tests** (PCR, metagenomics) added to pathological criteria\n- **E. faecalis** now typical\n- Blood culture timing and separate sites no longer needed\n- **Cardiac CT and FDG-PET/CT** major imaging criteria\n- Echo minor criteria removed\n- **Operative inspection** a new major criterion\n- **CIED** a minor criterion",
+  "sec": "Infection: endocarditis and sternal wound",
+  "src": "Cardiac 8; AHA 2026 statement",
+  "tag": "classification"
+ },
+ {
+  "q": "How does Duke-ISCVID 2023 perform against modified Duke 2000 and ESC 2023 criteria?",
+  "a": "- Higher sensitivity than modified Duke 2000\n- Against ESC 2023: **similar sensitivity, higher specificity**",
+  "sec": "Infection: endocarditis and sternal wound",
+  "src": "Cardiac 8; AHA 2026 statement",
+  "tag": "number"
+ },
+ {
+  "q": "How is endocarditis classed as definite or possible under the ESC 2023 modified criteria?",
+  "a": "- **Definite**: 2 major, or 1 major + ≥3 minor, or 5 minor\n- **Possible**: 1 major + 1 or 2 minor, or 3 to 4 minor\n- Otherwise rejected",
+  "sec": "Infection: endocarditis and sternal wound",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC 2023 major criteria for endocarditis?",
+  "a": "Microbiology:\n- typical organisms in **two cultures**, or ≥2 positive **>12 h apart**, or **3 of 3** / most of ≥4 (first and last ≥1 h apart)\n- **C. burnetii** or phase I IgG **>1:800**\nImaging: echo, CT, FDG-PET/CT, WBC SPECT/CT",
+  "sec": "Infection: endocarditis and sternal wound",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC 2023 minor criteria for endocarditis?",
+  "a": "- Predisposition or PWID\n- Fever **>38°C**\n- Embolic phenomena\n- Immunological (GN, Osler, Roth, RF)\n- Culture not meeting major criteria",
+  "sec": "Infection: endocarditis and sternal wound",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the El Oakley and Wright classification of sternal wound infection.",
+  "a": "- **I** within 2 weeks, no risk factors\n- **II** 2 to 6 weeks, no risk factors\n- **IIIA** I with risk factor(s); **IIIB** II with risk factor(s)\n- **IVA** I to III after one failed treatment; **IVB** after more than one\n- **V** first presents after 6 weeks\n- Risk factors: **diabetes, obesity, immunosuppression**",
+  "sec": "Infection: endocarditis and sternal wound",
+  "src": "Cardiac 17; El Oakley 1996 as reproduced by Ennker 2009",
+  "tag": "classification"
+ },
+ {
+  "q": "Distinguish partial, transitional and complete AVSD.",
+  "a": "- **Partial**: primum ASD with left AVV cleft\n- **Transitional**: partial plus **pressure-restrictive VSD**\n- **Complete**: primum ASD, **unrestrictive inlet VSD**, common AVV",
+  "sec": "Congenital: septal defects and venous drainage",
+  "src": "Congenital 9; TSRA ch. 94",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Rastelli classification of complete AVSD and associated lesions.",
+  "a": "- **A (75%)**: chords from each component to its own side of the crest\n- **B (rare)**: straddling chords\n- **C (25%)**: free-floating superior bridging leaflet; associated with **TOF and DORV**",
+  "sec": "Congenital: septal defects and venous drainage",
+  "src": "Congenital 9; TSRA ch. 94",
+  "tag": "classification"
+ },
+ {
+  "q": "Classify ventricular septal defects.",
+  "a": "- **Outlet** (type 1)\n- **Perimembranous** (type 2)\n- **Inlet** (type 3)\n- **Muscular** (type 4)\n- Also conoventricular (malalignment)",
+  "sec": "Congenital: septal defects and venous drainage",
+  "src": "Congenital 8; TSRA ch. 87",
+  "tag": "classification"
+ },
+ {
+  "q": "Classify TAPVC with frequencies, and say which type is most often obstructed.",
+  "a": "- **Supracardiac 50%** (vertical vein to innominate)\n- **Cardiac 20%** (coronary sinus)\n- **Infracardiac 25%** (portal vein, ductus venosus or IVC): **most often obstructed**\n- **Mixed 5%**",
+  "sec": "Congenital: septal defects and venous drainage",
+  "src": "Congenital 12; TSRA ch. 100",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Collett-Edwards classification of truncus arteriosus.",
+  "a": "- **I** (commonest): branch PAs from a main PA off the trunk\n- **II** close together from posterior trunk\n- **III** separate widely spaced origins\n- **IV** no branch PAs; collaterals (really pulmonary atresia)",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 11; TSRA ch. 109",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Van Praagh classification of truncus arteriosus (TSRA version).",
+  "a": "- **A** with VSD, **B** without\n- **1** main PA off trunk\n- **2** branch PAs separately from trunk\n- **3** unilateral pulmonary atresia, collateral supply\n- **4** interrupted or hypoplastic arch, or coarctation\n(Congenital 5 memory version gave A3 as one branch from trunk, other from duct or collateral; use TSRA)",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 11; TSRA ch. 109",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Russell 2011 classification of truncus arteriosus?",
+  "a": "- **Aortic dominant (90%)** or pulmonary dominant\n- Truncus with **interrupted arch is always pulmonary dominant**",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 11; TSRA ch. 109",
+  "tag": "classification"
+ },
+ {
+  "q": "Explain the Leiden convention for coronary origins, and the commonest pattern in TGA.",
+  "a": "- Stand in the **non-facing sinus looking at the PA**\n- Sinus **1** on the right hand, sinus **2** on the left\n- Commonest in TGA: **1LCx2R**",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 11; TSRA ch. 104",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the Sakakibara and Konno classification of sinus of Valsalva aneurysm.",
+  "a": "- **I** right sinus to RVOT below pulmonary valve\n- **II** right sinus to RV at crista\n- **IIIa** right sinus to RA; **IIIv** posterior right sinus to RV inlet; **IIIa+v** both\n- **IV** non-coronary sinus to RA",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 2; Arcario 2021",
+  "tag": "classification"
+ },
+ {
+  "q": "What septal leaflet displacement diagnoses Ebstein anomaly, and which severity index is named?",
+  "a": "- Septal leaflet displaced at least **0.8 cm/m²** (Congenital 6: \"more than 8 mm/m²\")\n- **Celermajer index (GOSE score)** named; grades not given",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 11; TSRA ch. 101",
+  "tag": "number"
+ },
+ {
+  "q": "How is the right ventricle classified in pulmonary atresia with intact septum?",
+  "a": "**Tripartite, bipartite, unipartite**",
+  "sec": "Congenital: truncus, coronaries, sinus aneurysm, Ebstein",
+  "src": "Congenital 6; schematic notes",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Masaoka-Koga staging of thymoma (ITMIG 2011).",
+  "a": "- **I** encapsulated, or into but not through capsule\n- **IIA** microscopic transcapsular (**<3 mm**)\n- **IIB** macroscopic into thymus or perithymic fat, or adherent to but not through pleura/pericardium\n- **III** macroscopic into neighbouring organ\n- **IVA** pleural or pericardial nodules\n- **IVB** lymphogenous or haematogenous",
+  "sec": "Thoracic: thymic tumours",
+  "src": "Thoracic 5; ESMO 2015",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the survival by Masaoka-Koga stage from ESMO 2015 and TSRA.",
+  "a": "- **ESMO 2015 (10-yr OS)**: I 84%, IIA 83%, III 70%, IVA 42%, IVB 53% (IVB printed above IVA)\n- **TSRA**: I 90%, II 70%, III 55%, IVA 35%\n- ESMO is the guideline",
+  "sec": "Thoracic: thymic tumours",
+  "src": "Thoracic 5; ESMO 2015 Table 3 vs TSRA ch. 42/43",
+  "tag": "number"
+ },
+ {
+  "q": "How does TNM thymic staging map to Masaoka-Koga?",
+  "a": "- TNM **I (T1 N0)** = Masaoka I, IIA, IIB, III\n- TNM **II (T2)** = III\n- TNM **IIIA (T3)** = III",
+  "sec": "Thoracic: thymic tumours",
+  "src": "Thoracic 5; ESMO 2015, IASLC/ITMIG",
+  "tag": "classification"
+ },
+ {
+  "q": "Which staging system should be used for thymoma: Masaoka-Koga or TNM?",
+  "a": "- **ESMO 2015**: Masaoka-Koga remains routine, TNM optional [III, A; V, C]\n- FRCS Atlas draft (not checked): IASLC/ITMIG **TNM 9th edition has replaced it**\n- Quote both and name the one you use",
+  "sec": "Thoracic: thymic tumours",
+  "src": "Thoracic 5; ESMO 2015; Atlas claim is draft, not checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "List the WHO histological types of thymic epithelial tumour in order of aggressiveness.",
+  "a": "**A, AB, B1, B2, B3, thymic carcinoma** (rising aggressiveness)",
+  "sec": "Thoracic: thymic tumours",
+  "src": "Thoracic summary",
+  "tag": "classification"
+ },
+ {
+  "q": "How does AJCC 8 handle junctional tumours formerly classed by Siewert?",
+  "a": "- Tumour **>2 cm into proximal stomach** (old Siewert III): staged as **gastric**\n- **≤2 cm** (old Siewert I and II): staged and treated as **oesophageal**",
+  "sec": "Thoracic: oesophagus and hiatus",
+  "src": "Thoracic 18; TSRA ch. 31, AJCC 8th ed.",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Chicago subtypes of achalasia and their response to treatment.",
+  "a": "- **I** classic: LES **>15 mmHg**, aperistalsis\n- **II** as I plus panoesophageal pressurisation: **best response**\n- **III** very high LES pressure, spastic or premature contractions: **hardest to treat**",
+  "sec": "Thoracic: oesophagus and hiatus",
+  "src": "Thoracic 18; TSRA ch. 35; Chicago name from FRCS Atlas",
+  "tag": "classification"
+ },
+ {
+  "q": "What treatment is preferred for type III achalasia, and what is its downside?",
+  "a": "**POEM** (tailored long myotomy), at the cost of **more reflux**",
+  "sec": "Thoracic: oesophagus and hiatus",
+  "src": "Thoracic 18; FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Classify hiatus hernia and say which types need elective repair.",
+  "a": "- **I** sliding (**95%**)\n- **II** para-oesophageal (LES fixed at hiatus)\n- **III** sliding plus para-oesophageal\n- **IV** stomach plus other organs\n- \"Giant\": loosely one third to one half of stomach in chest\n- Repair: **I only for symptoms**; **II to IV electively**",
+  "sec": "Thoracic: oesophagus and hiatus",
+  "src": "Thoracic 18; TSRA ch. 34; Thoracic 10 textbook section",
+  "tag": "classification"
+ },
+ {
+  "q": "Where are Morgagni and Bochdalek hernias found?",
+  "a": "- **Morgagni**: anterior, usually **right**\n- **Bochdalek**: posterolateral, usually **left**",
+  "sec": "Thoracic: oesophagus and hiatus",
+  "src": "Thoracic 10",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the Endo classification of descending necrotising mediastinitis and the drainage for each type.",
+  "a": "- **I** above the carina (44%): transcervical\n- **IIA** lower anterior (9%): transcervical + subxiphoid\n- **IIB** lower anterior and posterior (28%): thoracotomy\n- **Neck drained in every case**",
+  "sec": "Thoracic: infection and mediastinum",
+  "src": "Thoracic 7; Kamada 2026; Endo as quoted by Kang 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Sugio-Okamoto 2021 extension to the Endo classification?",
+  "a": "- **IIC**: lower **posterior** mediastinum alone (**19%**)\n- Spreads via the **retrovisceral space in 88%**",
+  "sec": "Thoracic: infection and mediastinum",
+  "src": "Thoracic 7; Kamada 2026; Endo as quoted by Kang 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the Estrera criteria (1983) for descending necrotising mediastinitis?",
+  "a": "All four:\n- severe oropharyngeal infection\n- radiology of mediastinitis\n- necrotising infection at operation\n- a link between the two",
+  "sec": "Thoracic: infection and mediastinum",
+  "src": "Thoracic 7; Kamada 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the stages of empyema with their timing and treatment.",
+  "a": "- **I exudative** (1 to 2 weeks, free fluid): chest drain\n- **II fibrinopurulent** (2 to 4 weeks, loculi): fibrinolytics or VATS\n- **III organising** (4 to 6 weeks, peel, trapped lung): decortication",
+  "sec": "Thoracic: infection and mediastinum",
+  "src": "Thoracic 11; TSRA ch. 23",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Huins classification of retrosternal goitre and the approach for each grade.",
+  "a": "- **1** above aortic arch: transcervical\n- **2** arch to pericardium: manubriotomy\n- **3** down to right atrium: full sternotomy",
+  "sec": "Thoracic: infection and mediastinum",
+  "src": "Thoracic 19; Huins 2008 as given in StatPearls",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ITMIG mediastinal compartments?",
+  "a": "**Prevascular, visceral, paravertebral**",
+  "sec": "Thoracic: infection and mediastinum",
+  "src": "Thoracic summary",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is the Haller index calculated and what values are normal and significant?",
+  "a": "- Transverse internal diameter ÷ shortest sternum-to-vertebra distance\n- Normal **2.5 or less**; **3.25 or more** significant",
+  "sec": "Thoracic: chest wall, apex and transplant",
+  "src": "Thoracic 13; TSRA ch. 26",
+  "tag": "number"
+ },
+ {
+  "q": "How long does a Nuss bar stay in, and what is the best age for the operation?",
+  "a": "- **2 years** (FRCS Atlas: 2 to 3 years)\n- Best **before about 14 years**\n- Selection criteria beyond Haller index not in the notes",
+  "sec": "Thoracic: chest wall, apex and transplant",
+  "src": "Thoracic 13; TSRA ch. 26",
+  "tag": "number"
+ },
+ {
+  "q": "What are the two types of pectus carinatum?",
+  "a": "- **Type 1**: lower sternum protrudes\n- **Type 2 (Currarino-Silverman)**: premature sterno-manubrial fusion",
+  "sec": "Thoracic: chest wall, apex and transplant",
+  "src": "Thoracic 13",
+  "tag": "classification"
+ },
+ {
+  "q": "What structures lie in the anterior, middle and posterior thoracic inlet compartments?",
+  "a": "- **Anterior**: platysma, SCM, subclavian vein\n- **Middle**: phrenic, anterior scalene, subclavian artery, brachial plexus\n- **Posterior**: sympathetic ganglia, long thoracic nerve, subscapular artery, accessory nerve branch",
+  "sec": "Thoracic: chest wall, apex and transplant",
+  "src": "Thoracic 9; TSRA ch. 9",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which approaches are used for Pancoast tumours and when?",
+  "a": "- **Dartevelle (anterior)**: inlet tumours with vascular or plexus involvement\n- **Shaw-Paulson (posterior)**: vertebral body or posterior tumours\n- **Grunenwald transmanubrial**: alternative for subclavian vessels",
+  "sec": "Thoracic: chest wall, apex and transplant",
+  "src": "Thoracic 9; TSRA ch. 9",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the ISHLT 2016 grading of primary graft dysfunction after lung transplant.",
+  "a": "- **0** no oedema on film (any P/F)\n- **1** oedema, P/F **>300**\n- **2** oedema, P/F **200 to 300**\n- **3** oedema, P/F **<200** or ECMO for hypoxaemia\n- Graded at **T0, T24, T48, T72**",
+  "sec": "Thoracic: chest wall, apex and transplant",
+  "src": "Thoracic 14; Snell 2017",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the SVS grading of blunt thoracic aortic injury.",
+  "a": "- **I** intimal tear\n- **II** intramural haematoma\n- **III** pseudoaneurysm\n- **IV** rupture\n- I and II = **minimal aortic injury**",
+  "sec": "Trauma",
+  "src": "Thoracic 15; SVS 2026 summaries",
+  "tag": "classification"
+ },
+ {
+  "q": "How is each SVS grade of blunt aortic injury managed (SVS 2026)?",
+  "a": "- **I**: non-operative, no routine imaging\n- **II**: non-operative, one CTA at **1 to 3 months**\n- **III** stable: TEVAR **after 24 h**; unstable: **under 24 h**\n- **IV**: emergent repair",
+  "sec": "Trauma",
+  "src": "Thoracic 15; SVS 2026 summaries",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the ESVS 2026 grading of blunt aortic injury and how it maps to SVS.",
+  "a": "- **1** partial wall injury, normal contour (SVS I and II)\n- **2** complete wall injury, contained (SVS III)\n- **3** uncontained haemorrhage (SVS IV)",
+  "sec": "Trauma",
+  "src": "Thoracic 15; ESVS 2026 Table 9",
+  "tag": "classification"
+ },
+ {
+  "q": "Which high-risk features move an ESVS grade 2 aortic injury to urgent repair?",
+  "a": "- Left haemothorax\n- Large mediastinal haematoma\n- Pseudocoarctation\n- Large pseudoaneurysm\n- SBP **<90 mmHg**\n- Traumatic brain injury",
+  "sec": "Trauma",
+  "src": "Thoracic 15; ESVS 2026 Table 9",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the AAST grading of blunt cardiac injury.",
+  "a": "- **1** minor ECG change\n- **2** heart block or ischaemic change without failure\n- **3** sustained arrhythmia, or structural injury without failure\n- **4** structural injury with failure; aortic or mitral dysfunction\n- **5** LV rupture; stellate injury with <50% tissue loss of RV or atrium (single printed cell)\n- **6** avulsion",
+  "sec": "Trauma",
+  "src": "Thoracic 15; TSRA ch. 114 Table 114-1",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the AAST grading of penetrating cardiac injury.",
+  "a": "- **1** pericardial wound only\n- **2** tangential to endocardium, no tamponade\n- **3** same with tamponade\n- **4** RV or atrial rupture; proximal coronary occlusion\n- **6** **>50%** tissue loss of a chamber\n- **Up one grade** for multiple wounds to one chamber or more than one chamber",
+  "sec": "Trauma",
+  "src": "Thoracic 15; TSRA ch. 114 Table 114-1",
+  "tag": "classification"
+ },
+ {
+  "q": "Classify blast injury mechanisms.",
+  "a": "- **Primary**: overpressure, gas-filled organs (blast lung)\n- **Secondary**: fragments\n- **Tertiary**: body thrown\n- **Quaternary**: burns, crush, inhalation\n- **Quinary**: absorbed material, hyperinflammation",
+  "sec": "Trauma",
+  "src": "Thoracic 15; CDC Primer, StatPearls 2026, MSD",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the clinical triad of blast lung, how late can it appear, and what is the film appearance?",
+  "a": "- Triad: **apnoea, bradycardia, hypotension**\n- Signs up to **48 hours**\n- **\"Butterfly\"** film",
+  "sec": "Trauma",
+  "src": "Thoracic 15; CDC Primer",
+  "tag": "complication"
+ }
+]

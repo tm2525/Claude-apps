@@ -1,0 +1,849 @@
+[
+ {
+  "q": "How is tension pneumothorax recognised, and what is the role of imaging and eFAST?",
+  "a": "- **Distended neck veins, absent breath sounds, tracheal shift, distress**\n- Clinical tension is an emergency, **not a size threshold**\n- Diagnose **clinically**; a **negative eFAST does not exclude** pneumothorax (NICE NG39)\n- On a ventilator, **up to 20%** of occult pneumothoraces progress to tension",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Thoracic 15, 11; TSRA ch. 115; NICE NG39 1.3.1, 1.3.3",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NICE NG39 first steps for a trauma tension pneumothorax?",
+  "a": "1. **Decompress before imaging** – but only with **haemodynamic instability or severe respiratory compromise**\n2. **Open (finger) thoracostomy in preference to a needle** where skilled, then a chest drain\n3. Watch for **recurrence** after decompression\n4. Open wound: simple occlusive dressing; drain through a **separate site**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Thoracic 15; NICE NG39 1.3.4-1.3.7, 1.4.1-1.4.2; TSRA ch. 115",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do TSRA and NICE differ on decompressing a tension pneumothorax?",
+  "a": "- **TSRA**: \"chest drain at once; needle only if a drain is not to hand\"\n- **NICE NG39**: **open thoracostomy then drain**\n- **Both put the needle last**\n- ATLS 10th edition site advice: no source read",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Thoracic 15; TSRA ch. 115; NICE NG39",
+  "tag": "viva"
+ },
+ {
+  "q": "Where is the triangle of safety for a chest drain, and what rules apply for a trauma drain?",
+  "a": "- **Lateral edge of latissimus dorsi, lateral border of pectoralis major, line at the 5th space**; just above the rib\n- Trauma: **not below the 5th space**; large tube for blood; **finger sweep for drains over 24F**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Thoracic 10, 11; BTS 2010",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the needle decompression sites in the ward (TSRA Primer) and in the UK military guideline?",
+  "a": "- Ward: **14 or 16 gauge, 2nd space, mid-clavicular line**, then drain\n- UK Defence: primary **2nd space MCL**; secondary **5th space anterior to the mid-axillary line**; **8 cm device or 14G** cannula; do not rely on a hiss; then finger thoracostomy and drain\n- Pregnancy/gross obesity: **3rd or 4th space MAL**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Cardiac 13; TSRA Primer; UK Defence CGO, reviewed Feb 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "How is needle decompression performed, and how is success confirmed?",
+  "a": "- Insert at **90°**, directly **above the rib below** (above 3rd rib for 2nd space, above 6th for 5th) – bundle runs under the rib above\n- Confirm by **better SpO2, RR and BP** – not a hiss\n- No better: **second device lateral** to the first\n- Then finger thoracostomy and drain; watch for **delayed tension up to 6 hours**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "UK Defence CGO 2026; BTS 2010; NICE NG39 1.3.5-6",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the mean chest wall thickness at the decompression sites, and the predicted failure of a 5 cm catheter?",
+  "a": "- **2nd space MCL: 4.3 cm** → failure **38%**\n- **4th/5th space MAL: 4.0 cm** → **31%**\n- **4th/5th space AAL: 3.4 cm** → **13%**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Laan 2016 meta-analysis, secondary (REBEL EM) only",
+  "tag": "number"
+ },
+ {
+  "q": "What are the pitfalls of needle decompression?",
+  "a": "- **Never through a chest seal**\n- Anterior site: **tamponade, lung or intercostal bleeding**\n- Lateral site: **liver, spleen, bowel, heart**\n- **Cold stiffens catheters**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "UK Defence CGO needle thoracocentesis 2026",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the steps of a finger (open) thoracostomy.",
+  "a": "- Arm behind head; safe triangle, usually **4th or 5th space just in front of MAL**\n- **3–4 cm skin incision** over and parallel to the 5th rib\n- Blunt dissection over the **upper border of the rib**; controlled pleural puncture\n- Spread forceps, **gloved finger in**, hold **10–15 s**: note air, blood, lung down\n- LA only if time (none in arrest)",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "UK Defence CGO thoracostomy, reviewed 9 Dec 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "After a finger thoracostomy, how do you manage the hole in ventilated and spontaneously breathing patients?",
+  "a": "- **Ventilated**: leave the hole **open**\n- **Spontaneously breathing**: **vented chest seal** at once\n- Tension again: **re-finger the tract**\n- Repeated need or transfer: **surgical chest drain**\n- **No bilateral open thoracostomies** in a spontaneously breathing patient",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "UK Defence CGO thoracostomy, reviewed 9 Dec 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What is done for the chest in traumatic cardiac arrest (RCUK 2025)?",
+  "a": "**Bilateral chest decompression (thoracostomies) before compressions**.",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "RCUK 2025 traumatic arrest algorithm (PDF partly garbled)",
+  "tag": "guideline"
+ },
+ {
+  "q": "After draining a traumatic pneumothorax, what suggests tracheobronchial injury, and when is VATS indicated?",
+  "a": "- **Lung that will not re-expand, large continuous leak, or stridor** = tracheobronchial injury until bronchoscopy shows otherwise\n- **Air leak beyond 3 days after trauma: VATS** (level II)\n- Blast lung or pneumothorax before GA or air transfer: consider **prophylactic drain**",
+  "sec": "Tension pneumothorax and the open chest wound",
+  "src": "Thoracic 15; TSRA ch. 115; CDC Primer",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the first-minute steps for a massive haemothorax?",
+  "a": "1. Treat life-threatening bleeding **without waiting for CT**\n2. **MHP** on physiological criteria; **TXA within 3 h**; **1:1 plasma:red cells**; restrictive volume until controlled\n3. Large-bore drain **28 to 32F**, 5th space between anterior and mid-axillary lines; **cell salvage** ready\n4. Record output on insertion and **each hour**",
+  "sec": "Massive haemothorax",
+  "src": "Thoracic 15; NICE NG39 1.5.x; TSRA ch. 115; Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What chest drain outputs trigger thoracotomy for haemothorax?",
+  "a": "- Initial **more than 1,500 mL** at once\n- Ongoing **more than 250 mL/h for 2 to 4 h** (TSRA ch. 115) – other sources **200 mL/h** for 2–4 h (TSRA ch. 114, Thoracic 10)\n- **More than 1,500 mL in 24 h**\n- Primer variant: 1000–1500 mL on insertion; continuing transfusion need",
+  "sec": "Massive haemothorax",
+  "src": "Thoracic 15; TSRA ch. 114, 115; Thoracic 10",
+  "tag": "number"
+ },
+ {
+  "q": "What extra haemothorax thresholds does the Atlas give, and what overrides the numbers?",
+  "a": "- Atlas: **over 150 mL/h in elderly or frail**; immediate output **over 20 mL/kg** (Atlas draft, not checked)\n- **Physiology overrides the numbers**; a **blocked drain with low output** does not exclude massive retained bleeding",
+  "sec": "Massive haemothorax",
+  "src": "Thoracic 15, 7; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Which incision do you use for traumatic thoracic bleeding by injury?",
+  "a": "- **Left thoracotomy**: lung, hilum, descending aorta\n- **Sternotomy**: heart and great vessels\n- **Clamshell**: both sides\n- Unstable and not responding: **damage control surgery** (NICE NG39 1.5.37)",
+  "sec": "Massive haemothorax",
+  "src": "Thoracic 15; TSRA ch. 115; NICE NG39",
+  "tag": "decision"
+ },
+ {
+  "q": "How and when should a retained haemothorax be managed?",
+  "a": "- **VATS within 72 hours** (level II) in preference to another drain (level I)\n- **Empyema follows in up to 25%**\n- Other timings: **3 to 7 days** (Thoracic); 3 to 5 days, over 300–500 mL clot (Atlas draft, not checked)",
+  "sec": "Massive haemothorax",
+  "src": "Thoracic 15; TSRA ch. 115; Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What does a first or second rib fracture imply in chest trauma?",
+  "a": "**High energy**: look for **great vessel and head injury**.\n(NG39 has no recommendation on haemothorax or resuscitative thoracotomy.)",
+  "sec": "Massive haemothorax",
+  "src": "Thoracic 15; TSRA ch. 115",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe insertion of a large-bore chest drain by blunt dissection.",
+  "a": "- **28–32F**, **no trocar**\n- Supine, slightly rotated, arm behind head; confirm side on patient and image\n- 1% lidocaine to skin, periosteum, pleura (up to 3 mg/kg); **aspirate air/blood – if nothing, stop**\n- Incision above, parallel to the rib; blunt dissection **over the top of the rib**\n- **Finger sweep** for drains over 24F; tube in without force – **up for air, down for fluid**",
+  "sec": "Massive haemothorax",
+  "src": "BTS 2010, 2023; TSRA ch. 114; Thoracic 11",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a large-bore chest drain secured and connected?",
+  "a": "- **Mattress or linear closure suture (not a purse-string)**\n- Stay suture **0 or 1-0 silk** through skin and subcutaneous tissue\n- Transparent dressing; tape tag against kinking\n- Underwater seal: tube **~3 cm under water**, bottle **upright and below** the patient\n- Confirm with film; CT for malposition; consider antibiotics in penetrating trauma",
+  "sec": "Massive haemothorax",
+  "src": "BTS 2010, 2023; TSRA ch. 115",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pitfalls of chest drain insertion?",
+  "a": "- **Trocar injuries**\n- Dilator or instrument **too deep**\n- **Side holes outside the pleura** (surgical emphysema)\n- **Subcutaneous placement**\n- A **blocked drain under-reads** retained blood\n- Avoid posterior sites (bundle may be uncovered by the rib)",
+  "sec": "Massive haemothorax",
+  "src": "BTS 2010, 2023; Thoracic 7, 11",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the cardiac box, and how reliable is FAST for penetrating cardiac injury?",
+  "a": "- Cardiac box: **right MCL to left MAL, clavicles to epigastrium**\n- FAST sensitivity **about 100%**, specificity **97.3%**\n- A **lacerated left pleura** can give a **false-negative FAST** (Atlas draft, not checked)",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114; Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What are the first steps in penetrating cardiac tamponade?",
+  "a": "1. **Theatre**, or **resuscitative thoracotomy** if signs of life lost – **not pericardiocentesis**\n2. **Leave an impaled object** until the chest is open\n3. Still alive in theatre: **median sternotomy**",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the CPR time limits for resuscitative thoracotomy by mechanism?",
+  "a": "Lost signs of life with:\n- **Penetrating chest**: CPR **under 15 min**\n- **Blunt**: CPR **under 10 min** (survival without signs of life under 1–2%, Atlas)\n- **Penetrating neck or limb**: CPR **under 5 min**\n- Signs of life present: **systolic under 60 mmHg**\n(TSRA list partly garbled: check against EAST)",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114 (partly garbled); Atlas draft",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the steps of a left anterolateral resuscitative thoracotomy.",
+  "a": "1. Supine, left side bumped; **4th or 5th space** from sternum past the posterior axillary line\n2. Enter over the top of the rib; **Finochietto handle to the axilla**\n3. Open pericardium **1 cm in front of and parallel to the phrenic nerve**\n4. Control wound; internal massage; **adrenaline 1 mg every 3–5 min**; internal defibrillation **30 J**\n5. Cross-clamp descending aorta **below the left hilum** (~**30 min** tolerated)",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a penetrating cardiac wound repaired?",
+  "a": "- Finger first, without extending the hole; ≤1 cm with little bleeding may be left (QAS)\n- **Pledgeted 4-0 polypropylene mattress** (CGO 2-0/3-0); staples for temporary closure\n- Beside a coronary: **pass the suture under the vessel**\n- Major coronary injury: **close and bypass with vein**\n- Large wounds: pressure or side-biting clamp until bypass\n- Foley: CGO uses; QAS warns it may extend the wound",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114; QAS 2023; UK Defence CGO",
+  "tag": "technique"
+ },
+ {
+  "q": "What chamber order do the notes give for penetrating cardiac injury, and what is checked before discharge?",
+  "a": "- **RV > LV > RA > LA**\n- **Echo before discharge** for a missed **VSD or valve injury** (Atlas draft, not checked)",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114; Atlas draft, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does RCUK 2025 say about traumatic arrest priorities?",
+  "a": "- Treat **reversible causes** (hypovolaemia, oxygenation, tension, tamponade) **before chest compressions**\n- **Resuscitative thoracotomy** is the in-hospital option\n- EAST 2015 ED thoracotomy guideline: not read",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "RCUK 2025 algorithm (extraction tool)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a clamshell thoracotomy performed?",
+  "a": "- Supine, arms abducted (crucifix)\n- Prehospital: **bilateral thoracostomies 4th/5th space** anterior to MAL, injured side first, joined by a **\"swallow-shaped\"** incision\n- Cut intercostals and pleura towards the sternum; finger under the sternum; **shears or bone cutters** (Gigli alternative)\n- Two Finochiettos; extend posteriorly if poor exposure",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "QAS 2023; UK Defence CGO clamshell; SESLHD/Tintinalli",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the pericardium opened and the heart inspected in a resuscitative thoracotomy?",
+  "a": "- Lift with forceps, **small vertical hole**, extend with scissors over fingers (QAS); **1 cm anterior and parallel to phrenic** (TSRA); CGO: inverted T\n- Evacuate clot; **deliver the heart with minimal lifting** (kinks superior mediastinal vessels)\n- Inspect **every surface including the back**",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "QAS 2023; TSRA ch. 114; UK Defence CGO",
+  "tag": "technique"
+ },
+ {
+  "q": "How is internal cardiac massage performed?",
+  "a": "- **Two hands**: left cupped behind, right flat on the front\n- Palmar surface of fingers, **about 100 a minute**, full relaxation\n- Adrenaline **1 mg every 3–5 min**; internal paddles **30 J** for shockable rhythm",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "QAS 2023; TSRA ch. 114",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you occlude the descending aorta at resuscitative thoracotomy?",
+  "a": "- **Divide the inferior pulmonary ligament**, move lung forward (CGO)\n- Press aorta onto the spine with fingers along the ribs (LITFL), or **cross-clamp below the left hilum just above the diaphragm**, ~**30 min** tolerated\n- **NG tube** helps tell oesophagus from collapsed aorta; release intermittently",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "TSRA ch. 114; UK Defence CGO; LITFL 2025; SESLHD",
+  "tag": "technique"
+ },
+ {
+  "q": "When should the internal mammary arteries be tied after clamshell thoracotomy?",
+  "a": "Find and tie **both**:\n- TSRA ch. 114: **once perfusion is restored**\n- CGO: **before circulation returns**\n- QAS: they **bleed after success**\n- Closure in theatre: washout, apical and basal drains both sides, pericardial drain if needed",
+  "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
+  "src": "TSRA ch. 114; UK Defence CGO; QAS 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "How does systemic air embolism after penetrating lung injury present?",
+  "a": "- Penetrating hilar wound; air enters pulmonary veins → coronaries and systemic circulation\n- **Haemodynamic lability, bradycardia or asystole, VF, seizures**\n- Classic timing: **arrest just after intubation and positive pressure ventilation**",
+  "sec": "Air embolism and hilar bleeding after penetrating lung injury",
+  "src": "Thoracic 15; TSRA ch. 115; AAST review (Melo, Margulies)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the first steps for air embolism or hilar bleeding after penetrating lung injury?",
+  "a": "1. **Anterolateral thoracotomy**\n2. **Compress the hilum between two fingers**, then **hilar clamp**; or deflate, **twist 180°** and pack – clamping stops further air entry\n3. **Needle-aspirate air from the ventricle**; massage if air in coronaries\n4. After ROSC: **Trendelenburg** until injury controlled",
+  "sec": "Air embolism and hilar bleeding after penetrating lung injury",
+  "src": "Thoracic 15, 10; TSRA ch. 115; AAST review",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the hilar twist performed and what are its pitfalls?",
+  "a": "- **Divide the inferior pulmonary ligament**, deflate lung, turn the **lower lobe forward over the upper, 180°**; pack\n- Pitfall: occludes **the whole lung** – complications like pneumonectomy (RV failure, arrhythmia, hypoxia); persistent occlusion → **pneumonectomy** once physiology allows",
+  "sec": "Air embolism and hilar bleeding after penetrating lung injury",
+  "src": "TSRA ch. 115; Am J Surg 2003 (abstract only)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are parenchymal and hilar lung injuries managed definitively?",
+  "a": "- Superficial laceration: **suture**\n- Larger peripheral: **stapled non-anatomical wedge**\n- Deep through-and-through: **stapled tractotomy**\n- Hilum: one-lung ventilation, wide pleural opening, divide inferior ligament, open pericardium anterior to hilum\n- Artery or bronchus: repair; **vein tear usually needs lobectomy**",
+  "sec": "Air embolism and hilar bleeding after penetrating lung injury",
+  "src": "Thoracic 15; TSRA ch. 115",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the survival figures for hilar lung injury and trauma pneumonectomy?",
+  "a": "- Hilar injury survival **6 to 15%**\n- Trauma pneumonectomy mortality **over 50%**, mostly **acute right heart failure**",
+  "sec": "Air embolism and hilar bleeding after penetrating lung injury",
+  "src": "Thoracic 15; TSRA ch. 115",
+  "tag": "number"
+ },
+ {
+  "q": "How should blast lung be managed to reduce air embolism?",
+  "a": "- **Positive pressure risks air embolism**\n- Position **prone, semi-left lateral or left lateral**\n- Consider **hyperbaric oxygen**",
+  "sec": "Air embolism and hilar bleeding after penetrating lung injury",
+  "src": "Thoracic 15; CDC Primer",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the risk factors for pulmonary artery bleeding during VATS?",
+  "a": "- **Dense hilar nodes**\n- **Traction on arterial branches**\n- **After induction therapy**",
+  "sec": "Pulmonary artery bleeding during VATS",
+  "src": "Thoracic 7, 10",
+  "tag": "complication"
+ },
+ {
+  "q": "What are your first actions for pulmonary artery bleeding during VATS lobectomy?",
+  "a": "1. **Do not clamp blindly**; compress with **sponge stick or the lung**; **wait several minutes**\n2. Tell anaesthetist and scrub team; blood, second sucker, vascular clamps, senior help\n3. **Proximal control** (open pericardium if needed), then **distal control**\n4. Repair **5-0 polypropylene** (course tab 4-0 or 5-0), or divide and oversew\n5. **Convert without delay** if control uncertain – sponge stick on while opening",
+  "sec": "Pulmonary artery bleeding during VATS",
+  "src": "Thoracic 9, 7, 10; Safdie 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a pulmonary artery tear during VATS repaired according to the size of the tear?",
+  "a": "By circumference torn:\n- **Under 30%**: primary repair\n- **30 to 50%**: patch (vein, pericardium or prosthetic)\n- **Over 50%**: end-to-end anastomosis if length allows, conduit, or ligation",
+  "sec": "Pulmonary artery bleeding during VATS",
+  "src": "Safdie 2017 J Vis Surg",
+  "tag": "technique"
+ },
+ {
+  "q": "Where is proximal and distal control obtained for a VATS pulmonary artery injury?",
+  "a": "- **Proximal**: around the main PA, **inside the pericardium** for proximal or complex injuries; suture, clamp or vessel loop\n- **Distal**: sometimes on the injured artery, **usually at the level of the pulmonary veins**, possibly intrapericardial\n- Other press options: suction-compression, closing a stapler on the source, packing",
+  "sec": "Pulmonary artery bleeding during VATS",
+  "src": "Safdie 2017; Thoracic 9",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the conversion rate in VATS lobectomy and the key viva principle on conversion for bleeding?",
+  "a": "- **\"Conversion for bleeding is not a complication, delay is\"**\n- Conversion **5 to 10%** expected\n- No clips or energy into a field that cannot be seen\n- Sponge stick on the table for every hilar dissection; **drape for thoracotomy**",
+  "sec": "Pulmonary artery bleeding during VATS",
+  "src": "Thoracic 9; Thoracic course tab; Cheat sheet 21",
+  "tag": "viva"
+ },
+ {
+  "q": "How can pulmonary artery injury during VATS be prevented?",
+  "a": "- **Read the CT for vessel variants**\n- **Avoid traction at stapler firing**, especially at branch points\n- Guide the anvil with a catheter, Penrose, silk or vessel loop\n- **No clips that block the stapler**",
+  "sec": "Pulmonary artery bleeding during VATS",
+  "src": "Safdie 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "When does bleeding requiring re-exploration after lung resection typically present?",
+  "a": "- Bloody drain, tachycardia, hypotension, falling Hb, haematoma on film\n- Reoperation at median **17 hours** (Thoracic 17)\n- **77% within 24 h**, median **9.8 h** (Hasumi 2024)",
+  "sec": "Bleeding after lung resection and return to theatre",
+  "src": "Thoracic 17; Hasumi 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What thresholds trigger re-exploration for bleeding after lung resection?",
+  "a": "- **Xu 2023**: bloody drainage **over 200 mL/h for 3 h** (90,263 resections); shock; failure of drug therapy; progressive Hb fall\n- **Hasumi 2024**: **100 mL/h or more for 2 h+**; systolic under 90; haematoma on film – any one\n- **No guideline threshold** found; both single-centre\n- Trauma contrast: 1,500 mL at once; 250 mL/h for 2–4 h",
+  "sec": "Bleeding after lung resection and return to theatre",
+  "src": "Xu 2023 Heliyon; Hasumi 2024; Thoracic 15",
+  "tag": "number"
+ },
+ {
+  "q": "Why re-explore early for bleeding after lung resection, and where is the bleeding usually from?",
+  "a": "- **Late reoperation (beyond 24 h)** was the **only risk factor for death** (Xu 2023)\n- Sources: **bronchial artery 19.3%**, adhesion surface **18.2%**, intercostal vessels **17.6%** (Xu)\n- Feng 2024: trocar sites 29.6%, lymph node areas 22.2%\n- **None found** in 18% (Hasumi) to 44% (Thoracic 17)",
+  "sec": "Bleeding after lung resection and return to theatre",
+  "src": "Xu 2023; Feng 2024; Hasumi 2024; Thoracic 17",
+  "tag": "number"
+ },
+ {
+  "q": "What are the rates and outcomes of re-exploration for bleeding after lung resection?",
+  "a": "- Re-exploration **1.2%** nationally (Sweden); **0.9 to 2.6%** across series\n- Early mortality after re-exploration **8 to 17%**\n- 90-day mortality **9.4% with bleeding vs 1.0%** without\n- Drain under-reads: haematoma exceeded drained volume in **46%**",
+  "sec": "Bleeding after lung resection and return to theatre",
+  "src": "Thoracic 17; Hasumi 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What is bronchovascular fistula after sleeve resection and how does it present?",
+  "a": "- About **2% after sleeve**, mean **4 weeks**\n- **Sentinel bleed**\n- Mortality **near 100%**",
+  "sec": "Bleeding after lung resection and return to theatre",
+  "src": "Thoracic 17; Wallwork and Belcher 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the epidural rule with heparin after lung resection?",
+  "a": "**No epidural insertion or removal within 12 hours of heparin**.",
+  "sec": "Bleeding after lung resection and return to theatre",
+  "src": "Thoracic 16; ERAS/ESTS 2019",
+  "tag": "drug"
+ },
+ {
+  "q": "Compare cardiac herniation and lobar torsion: setting, timing and mortality.",
+  "a": "**Herniation**: after **intrapericardial pneumonectomy**, often **on turning**; within **72 h** (Atlas: 24 h); mortality **50%**\n**Torsion**: **0.09–0.4%** of resections, mostly **middle lobe after RUL**; median **day 4**; mortality ~**8.3%**",
+  "sec": "Cardiac herniation and lobar torsion",
+  "src": "Thoracic 17; TSRA ch. 13; Wallwork and Belcher 2021",
+  "tag": "number"
+ },
+ {
+  "q": "How does cardiac herniation present and how is it managed?",
+  "a": "- **Sudden collapse, cyanosis, raised CVP, hypotension, displaced apex**\n1. Lie **operated side up**\n2. **Stop drain suction** (Atlas draft)\n3. **Straight to theatre: reduce and patch**; if arrest, consider reopening and repositioning the heart before theatre",
+  "sec": "Cardiac herniation and lobar torsion",
+  "src": "Thoracic 17; TSRA ch. 13; Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "How does cardiac herniation differ between left and right sides, and how is the defect managed?",
+  "a": "- **Left**: ventricle **strangulates**\n- **Right**: heart **twists** and the **cavae obstruct**\n- **Close a right defect**; on the left **close it or enlarge it widely**",
+  "sec": "Cardiac herniation and lobar torsion",
+  "src": "Thoracic 17; TSRA ch. 13",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How does lobar torsion present, and what does CT show?",
+  "a": "- Mimics retention or pneumonia; **air leak stops suddenly**, lobar white-out, haemoptysis, hypoxaemia not corrected by O2\n- Collapsed lobe after upper lobectomy **not cleared by bronchoscopy**\n- CT: poorly enhancing consolidation, bronchial cut-off, **\"antler\" sign in ~40%**\n- **Normal bronchoscopy does not exclude** torsion",
+  "sec": "Cardiac herniation and lobar torsion",
+  "src": "Thoracic 17; Wallwork and Belcher 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "How is lobar torsion managed at re-exploration?",
+  "a": "- **Re-explore on suspicion**; conservative care not recommended\n- **Clamp the vein before untwisting** (intrapericardial if needed) – avoids embolism and mediator release\n- **Resect in most**; detorsion and pexy only if viable, ideally within hours",
+  "sec": "Cardiac herniation and lobar torsion",
+  "src": "Thoracic 17; Brouillette 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the risk factors for lobar torsion?",
+  "a": "- Long or narrow pedicle, **complete fissure**, **divided inferior ligament**\n- Air or fluid in the space, collapsed or congested remaining lobe, **no adhesions**\n- Rotation usually ~**180°**\n- Check middle lobe after RUL; **pexy has no good evidence**",
+  "sec": "Cardiac herniation and lobar torsion",
+  "src": "Thoracic 17; Thoracic 10",
+  "tag": "complication"
+ },
+ {
+  "q": "How does bronchopleural fistula after pneumonectomy present, and how common is empyema?",
+  "a": "- Early: **sudden large air leak, progressive surgical emphysema, cough with thin pink or brown fluid**, respiratory failure\n- Late: fever, purulent sputum, **falling fluid level**\n- Typically **days 8 to 12**\n- Empyema **2 to 13%**; fistula present in **80%**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17, 10; TSRA ch. 13",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the immediate steps for a suspected post-pneumonectomy bronchopleural fistula?",
+  "a": "1. **Operated side down, head up** (protect remaining lung); high-flow O2\n2. **Chest drain in that position**; cultures; broad antibiotics\n3. **Bronchoscopy** to confirm\n4. If ventilated: **lower airway pressures**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17; TSRA ch. 13",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an early (technical) post-pneumonectomy BPF managed?",
+  "a": "Early (**under 2 weeks**):\n- **Re-thoracotomy, debride, washout**\n- Revise stump: **dissect to the carina and re-close**\n- **Buttress** with muscle (serratus advised), intercostal, pericardium or omentum\n- Usually left as **open window** (Eloesser or modified Clagett); later obliterate the space",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17; TSRA ch. 13; Bal 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a late post-pneumonectomy BPF with an infected space managed?",
+  "a": "- **Do not re-dissect the scarred hilum** (stumps indistinguishable, high recurrence)\n- **Open window** (Eloesser or Clagett)\n- **Trans-sternal transpericardial** approach to the stump\n- When clean: obliterate space – muscle, omentum or thoracoplasty",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17; TSRA ch. 13",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a BPF after lobectomy managed by size and fitness?",
+  "a": "- Fit, defect **over 5 mm**: re-close with flap; else sleeve or completion pneumonectomy – mortality **3.8–5.1%**, cure **88–90%**\n- **Under 5 mm or unfit**: bronchoscopic closure (glue, coils, valves, occluders) – success **33 to 100%**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17; Mazzella; Wallwork and Belcher; Jain 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the incidence and mortality of BPF by resection type?",
+  "a": "- Lobectomy **0.5%**; bilobectomy **2.2%**; sleeve **2.8%**; pneumonectomy **3 to 5%**\n- Mortality **30 to 50%** after pneumonectomy\n- Pneumonectomy drain: **no suction**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17, 10; TSRA ch. 13; Wallwork and Belcher 2021",
+  "tag": "number"
+ },
+ {
+  "q": "How is BPF timing classified in different schemes?",
+  "a": "- Wallwork and Belcher: **early under 7 days, intermediate 7–30, late over 30**\n- Mazzella / TSRA ch. 13: **early under 14 days**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17",
+  "tag": "classification"
+ },
+ {
+  "q": "Why avoid an open window after left upper lobectomy, and how effective are open strategies?",
+  "a": "- Left upper lobectomy: risk of **broncho-arterial fistula**\n- Drainage and irrigation alone succeeded in **31%**; open strategies **80–95%**\n- Immediate open window resolved in **3 vs 38 months** (Zahid 2011)",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Thoracic 17; Mazzella; Zahid 2011",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the Eloesser flap and Clagett window.",
+  "a": "- Over the **lowest part of the cavity**; classically posterolateral lower rib\n- **Eloesser**: **6 cm of three ribs**; **U-shaped skin flap** turned into the pleural space\n- **Clagett** (and Geraci): 6 cm of two or three ribs; open drainage and irrigation; once granulating fill with **antibiotic solution and close** – **not with an open fistula**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Filomeno 2009; Radiopaedia; Kleeven 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the transsternal transpericardial closure of a post-pneumonectomy stump fistula.",
+  "a": "- Sepsis controlled and drained first (not an emergency); lung isolation; **median sternotomy**\n- Open anterior pericardium; **tape SVC and aorta apart**; retract PA down\n- Open posterior pericardium; expose carina (protect oesophagus, RLN)\n- **Staple and divide the stump at the carina**; cover with pericardium or thymus\n- 57 patients: **96% success**, 4% recurrence, **2% mortality**",
+  "sec": "Bronchopleural fistula and post-pneumonectomy empyema",
+  "src": "Bal 2018 J Vis Surg",
+  "tag": "technique"
+ },
+ {
+  "q": "How is respiratory failure defined after lung resection, and what are the features of post-pneumonectomy oedema?",
+  "a": "- Failure: **PaO2 under 8 kPa**, or **PaCO2 over 6.7 kPa with pH under 7.3**\n- PPPE: refractory hypoxaemia **within 72 h**, film lags; **2 to 5%**; mortality **60 to 90%** (TSRA)\n- Atlas: days 2–4, mortality 30–50% or over 50% (not checked)",
+  "sec": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "src": "Thoracic 17; TSRA ch. 117, 13; Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What treatable causes and investigations do you consider in respiratory failure after lung resection?",
+  "a": "Causes first: **sputum retention/collapse, pneumonia/aspiration, fistula, torsion, PE, cardiac, fluid**\nTests: gases, film, **CTPA**, echo, cultures, **bronchoscopy (stump, lavage)**\nLung injury is a **diagnosis of exclusion**: restrict fluid, early diuretics",
+  "sec": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "src": "Thoracic 17; TSRA ch. 117, 13; ATS case",
+  "tag": "decision"
+ },
+ {
+  "q": "How is sputum retention after lung resection managed?",
+  "a": "- **Analgesia, physiotherapy, toilet bronchoscopy**\n- **Minitracheostomy** in high-risk patients (weak, low evidence)\n- Mini-trach complications **5.6 to 57%**; **1% life-threatening**\n- After sleeve, the **reimplanted lobe has no cough reflex**",
+  "sec": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "src": "Thoracic 17, 7; ERAS/ESTS 2019; Abdelaziz 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "What ventilation and prone positioning targets apply to ARDS after lung resection?",
+  "a": "- **6–8 mL/kg** predicted weight, **plateau under 30 cmH2O**, PEEP, **SaO2 88–95%**, pH down to **7.25**\n- Prone **16 h a day**, started within **12–24 h**, moderate to severe ARDS\n- Steroids: DEXA-ARDS benefit; **debated after pneumonectomy** (stump healing)",
+  "sec": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "src": "Thoracic 17; TSRA ch. 117, 13",
+  "tag": "number"
+ },
+ {
+  "q": "What is the role of NIV and ECMO in respiratory failure after lung resection?",
+  "a": "- **NIV straight after extubation** if over 65 or cardiorespiratory disease; **not** to treat established post-extubation failure\n- VV ECMO: 40 runs, **30-day survival 62.5%**, major bleeding in 7; no guideline found",
+  "sec": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "src": "Thoracic 17; TSRA ch. 117",
+  "tag": "decision"
+ },
+ {
+  "q": "What fluid regimen is used after pneumonectomy, and what modifiable risks for lung injury exist?",
+  "a": "- About **10 mL/kg in theatre, 1.5 L in first 24 h**\n- Modifiable: **tidal volume, fluid (balance under ~1.5 L)**, pneumonectomy where a sleeve would do\n- ALI needing ventilation: sublobar **0.88%**, lobectomy **2.96%**, pneumonectomy **7.9%**; hospital mortality **40%**",
+  "sec": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "src": "Thoracic 10, 17; Dulu 2006; Licker 2009",
+  "tag": "number"
+ },
+ {
+  "q": "How common is surgical emphysema, what causes it, and what are its dangers?",
+  "a": "- ~**5%** after any chest drain (BTS 2023); ~**6%** after thoracic surgery\n- Causes: **blocked drain, side holes outside pleura, large air leak**; early progressive emphysema can be a **stump fistula**\n- Danger: **airway compromise, tension, high airway pressures**, eyes closed by swelling",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Thoracic 11, 17; BTS 2023; Lodhia and Tenconi 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the stepwise management of surgical emphysema after thoracic surgery?",
+  "a": "1. Distress, instability, hypoxia → **theatre**\n2. Film/CT: is the lung up?\n3. Check drain: swinging/bubbling, no kink, holes in pleura; **never clamp a bubbling drain**\n4. Lung not up: reposition/add drain (**20F+**, no 3-way taps); low suction ~**−20 cmH2O**\n5. Lung up but spreading: **2 cm infraclavicular blow-hole** or **tunnelled subcutaneous drain on water seal**\n6. Bronchoscopy if fistula not excluded",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Lodhia and Tenconi 2021; Thoracic 11; BTS 2010",
+  "tag": "decision"
+ },
+ {
+  "q": "When is VATS re-exploration indicated for surgical emphysema or air leak?",
+  "a": "- **No better or worse at 24–48 h**, suspected fistula, or persistent leak – about **1%** need it\n- Sudden new large leak **over 400 mL/min**: early aggressive approach including reoperation",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Lodhia and Tenconi 2021; Thoracic 17; Delphi 2022",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the infraclavicular release incision for surgical emphysema done?",
+  "a": "- **2 cm infraclavicular incision under local anaesthetic**\n- Left with a **non-occlusive or negative-pressure (sealed)** dressing – sealed reduces contamination and infection\n- Or a **tunnelled subcutaneous drain on water seal, no suction**\n- Not in source: exact position, depth, bilateral incisions",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Lodhia and Tenconi 2021 Shanghai Chest",
+  "tag": "technique"
+ },
+ {
+  "q": "How is prolonged air leak defined, and what are the suction recommendations?",
+  "a": "- Prolonged air leak: **more than 5 days**; ~**10% of lobectomies**\n- **Water seal once lung up**; suction for large leak or pneumothorax\n- BTS: if used, **10 to 20 cmH2O**, low pressure high volume; **prescribe it**",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Thoracic 17, 7, 11; Delphi 2022; BTS 2010, 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What digital drainage thresholds guide chest drain removal and management of prolonged leak?",
+  "a": "- Removal: **under 40 mL/min for 6–8 h** (portable pump); **under 5 mL/min over 6 h** (flow-sensor) (Brunelli 2011)\n- Prolonged leak: clamp after **6 h stable at 60–80 mL/min** – non-inferior (Li 2024)\n- Suction −5 vs −10 vs −20: shortest leak at **−5** (retrospective, abstract only)\n- NICE MTG37: consider Thopaz+; no settings given",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Brunelli 2011; Li 2024; J Cardiothorac Surg 2021 abstract; NICE MTG37",
+  "tag": "number"
+ },
+ {
+  "q": "What are the options for a persistent air leak?",
+  "a": "- **Ambulatory valve**\n- **Blood patch** (stopped **70–81% within 12 h**)\n- **Endobronchial valves**\n- **Reoperation**\n- Large leak with fever after resection: exclude **bronchial disruption and pleural infection** first",
+  "sec": "Surgical emphysema and persistent air leak",
+  "src": "Thoracic; Thoracic 17, 7",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you do when a chest drain stops swinging?",
+  "a": "- Usually **blockage**: check whole length for kinks; **flush with saline** (small drains **30 mL every 6–8 h**)\n- Bottle **upright, below the chest**, tube ~**3 cm under water**\n- Film; CT for malposition\n- A quiet drain may be blocked or leave a **locule undrained**",
+  "sec": "The chest drain that stops swinging, falls out or is clamped",
+  "src": "Thoracic 11; BTS 2010; BTS 2023 statement",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the rules when a chest drain falls out, is bubbling, or is draining an effusion?",
+  "a": "- Fallen out/pulled back: **never push it back**; **never re-site through the old hole**; new site if needed\n- Bubbling: **never clamp**\n- Effusion: **no more than 1.5 L in the first hour**; clamp at once for repeated coughing or chest pain\n- Don't reposition a working drain for an imperfect film; **withdraw** one too far in",
+  "sec": "The chest drain that stops swinging, falls out or is clamped",
+  "src": "Thoracic 11; BTS 2010; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the blockage and displacement rates of chest drains, and is a clamp trial routine?",
+  "a": "- Blockage ~**8%**; displacement **5% (1.3–9.2%)**\n- Clamp trial **not routine**; leak in **2 of 214**",
+  "sec": "The chest drain that stops swinging, falls out or is clamped",
+  "src": "Thoracic 11; BTS 2023 Appendix 2",
+  "tag": "number"
+ },
+ {
+  "q": "What drain strategy is used after lobectomy and pneumonectomy?",
+  "a": "- Lobectomy: **single 19 to 24F drain**; out at **450 mL or less in 24 h**, non-bloody, non-chylous (STS 2024)\n- Pneumonectomy: **no suction**; Atlas: balanced or clamped drainage, out ~24 h (not checked)",
+  "sec": "The chest drain that stops swinging, falls out or is clamped",
+  "src": "Thoracic 7, 10, 17; STS 2024; Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What should be recorded and observed after chest drain insertion?",
+  "a": "- Record **sutures, length at the skin, fluid colour**\n- Observations **at once, 15 min, every 30 min for an hour, then 4-hourly**\n- Swinging = patent; continuous bubbling = air leak\n- Avoid early routine suction for pneumothorax",
+  "sec": "The chest drain that stops swinging, falls out or is clamped",
+  "src": "BTS 2010; BTS 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the CXR signs of blunt aortic injury, and how accurate is CT?",
+  "a": "- Wide mediastinum, **lost aortic knuckle, depressed left main bronchus, apical cap**, large left haemothorax; **film can be normal**\n- CT sensitivity **over 96%**, specificity **over 98%**\n- **Isthmus in 80–90%** of hospital survivors",
+  "sec": "Blunt aortic injury",
+  "src": "Thoracic 15; TSRA ch. 115; ESVS 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What are the first steps in blunt aortic injury?",
+  "a": "1. Arterial line, **anti-impulse therapy: systolic 90–110 mmHg, HR under 100**\n2. Baseline neurology and **CT head**\n3. **Emergency laparotomy first** if needed; TOE in theatre\n- With brain injury, anti-impulse therapy **not recommended for grades I–II** (SVS 2026)",
+  "sec": "Blunt aortic injury",
+  "src": "Thoracic 15; TSRA ch. 115; ESVS 2026; SVS 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How is blunt aortic injury managed by grade (ESVS 2026)?",
+  "a": "- **Intimal tear / IMH** (SVS I–II; ESVS 1): **non-operative**, BP control, imaging (**I C**)\n- **Pseudoaneurysm** (SVS III; ESVS 2): **delayed TEVAR over 24 h (IIa C)**; urgent under 24 h with high-risk features (I C)\n- **Rupture** (SVS IV; ESVS 3): **immediate TEVAR (I C)**",
+  "sec": "Blunt aortic injury",
+  "src": "Thoracic 15; ESVS 2026 ch. 8; SVS 2026 secondary",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the high-risk features in blunt aortic injury?",
+  "a": "- **Left haemothorax**\n- **Large mediastinal haematoma**\n- **Pseudocoarctation**\n- **Large pseudoaneurysm**\n- **Systolic under 90 mmHg**\n- **Brain injury**",
+  "sec": "Blunt aortic injury",
+  "src": "Thoracic 15; ESVS 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the role of TEVAR versus open repair in blunt aortic injury, and what are the outcomes?",
+  "a": "- **TEVAR first line** (ESVS I C; NICE NG39)\n- Open only if anatomy unsuitable: left thoracotomy, **distal perfusion**; clamp-and-sew discouraged\n- Ascending injury: like type A dissection\n- **Left subclavian covered in 39.6%** (TSRA older: over half); stroke **2.0% vs 1.3%**\n- Overall mortality ~**85%**; **79% die at scene** or in transit",
+  "sec": "Blunt aortic injury",
+  "src": "Thoracic 15; ESVS 2026; NICE NG39; TSRA ch. 115",
+  "tag": "number"
+ },
+ {
+  "q": "How is flail chest defined, and what is its mortality?",
+  "a": "- **3 or more adjacent ribs each broken in 2 or more places**; paradox\n- The **contusion beneath does the damage**\n- Mortality **10 to 20%**",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15, 7; EAST 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the initial management principles in flail chest (EAST 2012)?",
+  "a": "- O2; analgesia: **epidural preferred** in severe flail; paravertebral may equal it\n- Physio; restrained crystalloid, but avoid excess restriction\n- **No obligatory ventilation** solely for instability; **no steroids** for contusion\n- Massive unilateral contusion: **DLT and differential ventilation**",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15, 7; EAST 2012; TSRA ch. 115",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does EAST 2017 recommend for rib fixation in flail chest, and what effect sizes support it?",
+  "a": "- **Conditional recommendation** in adult flail (very low quality; vote **6 to 4**)\n- Mortality **OR 0.30**; pneumonia **OR 0.24**; tracheostomy **OR 0.24**; ventilation **−6.1 days**; ICU **−4.2 days**\n- EAST 2012: level 3 – severe flail failing to wean, or thoracotomy needed anyway",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15, 7; EAST 2017, 2012",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the TSRA indications and timing for rib fixation, and when is it not indicated?",
+  "a": "- TSRA: **pain preventing pulmonary toilet; failure to wean; chest open for another reason** (LoE III)\n- Timing: **within 72 h** (Thoracic); Atlas 48–72 h\n- Not indicated (Atlas, not checked): severe contusion without instability; unrecovered head injury; ribs 1–2 and 11–12 rarely plated",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15; TSRA ch. 115; Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the evidence for rib fixation in non-flail fractures?",
+  "a": "- EAST 2017: **no recommendation**\n- Marasco 2022, Meyer 2023: **no benefit**\n- **Dehghan 2022** (207): ventilator-free days **22.7 vs 20.6 (p = 0.09)**; gain only in those ventilated\n- Sternal fracture: work up for blunt cardiac injury; fix only severely displaced unstable fragments",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15",
+  "tag": "trial"
+ },
+ {
+  "q": "How does Boerhaave rupture present and where is the tear?",
+  "a": "- Vomiting, lower chest pain, surgical emphysema (**Mackler triad**, in under half – Atlas)\n- **Iatrogenic injury is the commonest cause** of perforation\n- Boerhaave: **longitudinal tear, left posterolateral wall, 2 to 6 cm above the diaphragm** (TSRA); Atlas 2–3 cm (not checked)",
+  "sec": "Oesophageal perforation and Boerhaave rupture",
+  "src": "Thoracic 15; TSRA ch. 36; Atlas draft, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the first steps in oesophageal perforation?",
+  "a": "1. **NBM; broad antibiotics with antifungal cover**; resuscitate\n2. **Water-soluble contrast swallow** (misses **10–20%**; repeat with thin barium) or **CT with oral contrast** (**over 95%** sensitive)\n3. **Drain the chest**\n4. **Endoscopy in theatre before repair** to exclude distal obstruction",
+  "sec": "Oesophageal perforation and Boerhaave rupture",
+  "src": "Thoracic 15; TSRA ch. 36",
+  "tag": "decision"
+ },
+ {
+  "q": "Which approach is used for oesophageal perforation by level?",
+  "a": "- **Cervical**: neck incision along SCM; drain retrovisceral space; close if seen\n- **Upper and middle thoracic**: **right thoracotomy**\n- **Lower thoracic**: **left thoracotomy**; feeding tube",
+  "sec": "Oesophageal perforation and Boerhaave rupture",
+  "src": "Thoracic 15; TSRA ch. 36",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a thoracic oesophageal perforation repaired, and what if primary repair is not possible?",
+  "a": "- **Open the muscle to show the whole mucosal tear**; **two layers**; **buttress** (intercostal, pleura, pericardium, omentum); wide drainage; **jejunostomy**\n- Not possible: **T-tube, exclusion and diversion, resection, or stent with drainage**\n- Perforated cancer: **oesophagectomy**; unresectable: stent and drain",
+  "sec": "Oesophageal perforation and Boerhaave rupture",
+  "src": "Thoracic 15, 10; TSRA ch. 36",
+  "tag": "technique"
+ },
+ {
+  "q": "When can oesophageal perforation be managed non-operatively, and how does delay affect mortality?",
+  "a": "- Non-op: **contained leak draining back, no sepsis, no obstruction or cancer**; re-image every **48–72 h**\n- Mortality **14% within 24 h, 27% after**\n- Late presentation alone no longer a reason to avoid primary repair; can succeed at **24–48 h**\n- **Stent is an adjunct to drainage**; not advised in trauma",
+  "sec": "Oesophageal perforation and Boerhaave rupture",
+  "src": "Thoracic 15, 10; TSRA ch. 36, 115",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the STS 2026 consensus say on oesophageal perforation?",
+  "a": "- **Endoscopic therapy for stable patients** with confirmed perforation, matched to anatomy and expertise\n- **Surgery essential for unstable or complex** cases\n- **CT oesophagram** supported\n- Delay **beyond 24 h** raises mortality and morbidity\n- Spontaneous pneumomediastinum may not need work-up\n(News release only)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 consensus via news release only, paper not opened",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does an oesophagectomy anastomotic leak present?",
+  "a": "- **New sepsis after oesophagectomy is a leak or conduit compromise until shown otherwise**\n- Chest: bile in drain, effusion, fever; neck: redness, swelling, discharge\n- Necrosis: foul drainage, pain, sepsis\n- Atlas: days **4 to 8**, tachycardia, **new AF**, rising CRP (not checked)",
+  "sec": "Anastomotic leak and conduit necrosis after oesophagectomy",
+  "src": "Thoracic 18, 10; Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the first steps for a suspected anastomotic leak after oesophagectomy?",
+  "a": "1. NBM, antibiotics, resuscitate; **avoid vasopressors on the conduit**\n2. **CT with oral contrast plus endoscopy** (endoscopy judges conduit viability); suspected necrosis: urgent endoscopy\n3. Neck leak: **open and pack**\n4. Chest leak: **drain and wash out**",
+  "sec": "Anastomotic leak and conduit necrosis after oesophagectomy",
+  "src": "Thoracic 10, 18; Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "How are oesophagectomy leaks and conduit necrosis managed?",
+  "a": "- Contained leak, viable conduit: **endoscopic vacuum or covered stent**, percutaneous drainage, jejunal feeding\n- Small chest defect: repair or endoscopic\n- **Necrosis or uncontrolled sepsis**: **take down conduit, cervical oesophagostomy, feeding access; reconstruct at 3–6 months**\n- Bridging a defect is **not source control** if still septic",
+  "sec": "Anastomotic leak and conduit necrosis after oesophagectomy",
+  "src": "Thoracic 10, 18; Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the leak rates after intrathoracic and cervical oesophageal anastomoses?",
+  "a": "- **Intrathoracic 11% ± 6%** vs **cervical 19% ± 15%**\n- **Intrathoracic leak mortality three times higher**\n- Atlas: 5–12% or 8–15% (not checked)\n- Late airway fistula to conduit: **coughing on swallowing**",
+  "sec": "Anastomotic leak and conduit necrosis after oesophagectomy",
+  "src": "Thoracic 18, 10; TSRA ch. 31",
+  "tag": "number"
+ },
+ {
+  "q": "What pleural fluid results decide drainage in parapneumonic effusion (BTS 2023)?",
+  "a": "- **Pus: drain**\n- **pH 7.2 or less: drain**\n- **pH 7.21–7.39 with LDH 900 IU/L+**: consider drain\n- No pH: **glucose under 3.3 mmol/L**\n- Drain **14F or smaller**; flush; RAPID score\n- Up to **20% die within 12 months**; ~**15% need surgery**",
+  "sec": "Empyema with sepsis",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "When should empyema be referred directly to surgery, and when is fibrinolytic therapy used?",
+  "a": "- Direct referral: **clinically unstable**, or **profound thickening or solid collection**\n- Review at **~48 h**; poor progress → CT → surgery (VATS first)\n- **TPA 10 mg + DNase 5 mg twice daily for 3 days**; not either alone; if surgery delayed **over 48 h**",
+  "sec": "Empyema with sepsis",
+  "src": "Thoracic 11; BTS 2023 Appendix 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the indications for decortication, and what do you offer the unfit?",
+  "a": "- Decortication: **symptoms, 50%+ lung compression, 6 weeks of conservative care failed**\n- Unfit: **rib resection or open-window drainage**\n- VATS vs thoracotomy: stay **2.3 days shorter**; mortality **35 vs 47 per 1000**",
+  "sec": "Empyema with sepsis",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How do BTS 2023 and AATS 2017 differ on early VATS for empyema?",
+  "a": "- **BTS**: early VATS should **not replace chest tube drainage** as first treatment\n- **AATS 2017**: **VATS first line for stage II (IIa)**; advises **against routine fibrinolytics**\n- RAPID is **prognostic**, not an indication for surgery\n- After pneumonectomy: assume a fistula until bronchoscopy excludes it",
+  "sec": "Empyema with sepsis",
+  "src": "Thoracic; Thoracic 11; BTS 2023; AATS 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a Seldinger small-bore chest drain inserted?",
+  "a": "- **Under 14F**; ultrasound first\n- Needle in, aspirate, **note pleural depth**\n- Wire through needle; small incision\n- Dilate with gentle twist, **never more than 1 cm beyond pleural depth**\n- Drain towards fluid; last side hole **5–10 cm inside**, not to the hilt\n- Stay suture; flush **30 mL every 6–8 h**",
+  "sec": "Empyema with sepsis",
+  "src": "BTS 2010; BTS 2023 via Thoracic 11",
+  "tag": "technique"
+ },
+ {
+  "q": "How is chylothorax diagnosed on pleural fluid?",
+  "a": "- Triglyceride **110 mg/dL or more (1.24 mmol/L)**: **99% diagnostic**\n- **50 mg/dL or less (0.56 mmol/L)**: excludes (95%)\n- Between: look for **chylomicrons**\n- Clear fluid when fasting does not exclude chyle",
+  "sec": "Chylothorax",
+  "src": "Thoracic 11; TSRA ch. 25 (mmol/L note-writer conversion)",
+  "tag": "number"
+ },
+ {
+  "q": "How common is chylothorax after oesophagectomy and lung cancer surgery, and what side follows duct injury?",
+  "a": "- After oesophagectomy **0.5 to 3.4%**; after lung cancer surgery **2.2%**\n- Injury **below T5 → right** chylothorax; **above → left**\n- After lung resection usually **branch lymphatics** at node dissection, not the main duct",
+  "sec": "Chylothorax",
+  "src": "Thoracic 11, 17; Jeon 2021",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the conservative management of chylothorax?",
+  "a": "1. **Drain and re-expand** the lung\n2. **Stop enteral intake**; **TPN** (or MCT feed); octreotide/somatostatin **unproven**\n3. Watch nutrition – loss causes malnutrition and immunosuppression\n- Morbidity and mortality rise once a leak lasts **beyond a week**",
+  "sec": "Chylothorax",
+  "src": "Thoracic 11; TSRA ch. 25",
+  "tag": "decision"
+ },
+ {
+  "q": "What output thresholds trigger intervention for chylothorax?",
+  "a": "Four versions:\n- **1 L/day or more for 3–5 days** despite enteral rest (TSRA ch. 25)\n- **Over 1 L/day for 5 days, or over 1.5 L/day**; under 20% close without surgery (Thoracic 10)\n- **Over 1,000 mL/day** despite measures (Jeon 2021)\n- Under 500: trial; over 1,000 mL or 10 mL/kg/day for 3–5 days (Atlas, not checked)",
+  "sec": "Chylothorax",
+  "src": "Thoracic 11, 10, 17, 18; TSRA ch. 25; Jeon 2021; Atlas",
+  "tag": "number"
+ },
+ {
+  "q": "What are the results of embolisation and thoracic duct ligation for chylothorax?",
+  "a": "- Embolisation **50–70%** (TSRA); **83% after lung surgery, 56% after oesophagectomy** (Jeon)\n- Ligation: **right VATS or thoracotomy, 7th space**; **cream or olive oil 2–3 h before**; low in the right chest; **mass ligation** if no leak seen\n- Success **over 90%**; mortality **2.1%**, morbidity **38.8%**",
+  "sec": "Chylothorax",
+  "src": "Thoracic 11; TSRA ch. 25; Jeon 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the features of traumatic diaphragmatic rupture?",
+  "a": "- Often **silent**; NG tube curled in the left chest (Atlas)\n- ~**5%** of thoraco-abdominal trauma; **two thirds penetrating**\n- Blunt rupture **75% left, posterolateral**; **stomach** herniates most often\n- **CT has limited sensitivity**",
+  "sec": "Diaphragmatic rupture",
+  "src": "Thoracic 15, 13; TSRA ch. 115, 29; Atlas draft, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the first steps in suspected traumatic diaphragmatic rupture?",
+  "a": "1. NG tube to decompress (no source for the acute traumatic case)\n2. Drain haemo/pneumothorax with a **finger sweep first** (herniated organs)\n3. Left thoraco-abdominal stab, stable: **diagnostic laparoscopy**\n4. **Inspect the whole diaphragm at every laparotomy** for blunt thoraco-abdominal trauma",
+  "sec": "Diaphragmatic rupture",
+  "src": "Thoracic 15, 11, 13; TSRA ch. 115; BTS 2010",
+  "tag": "decision"
+ },
+ {
+  "q": "How is diaphragmatic rupture repaired acutely and late?",
+  "a": "- **Acute: via abdomen** (up to **53%** have an abdominal injury needing repair); **pledgeted polypropylene**; mesh for large clean defect only\n- **Chronic**: either approach – the **chest avoids adhesions** (Atlas: thoracotomy)\n- Delayed: breathlessness or obstruction; CT with oral and IV contrast\n- **Right-sided stab may be observed** (liver); goes with caval/hepatic vein injury",
+  "sec": "Diaphragmatic rupture",
+  "src": "Thoracic 15; TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How does gastric volvulus in a diaphragmatic hernia present?",
+  "a": "- **Pain, retching without vomiting, a tube that will not pass**\n- Repair hernias to prevent **strangulation**\n- Avoid **non-invasive positive pressure** with gut in the chest (stated for congenital hernia)",
+  "sec": "Diaphragmatic rupture",
+  "src": "Thoracic 10, 13",
+  "tag": "complication"
+ },
+ {
+  "q": "Which key numbers conflict between sources in the chest emergencies notes?",
+  "a": "- Haemothorax ongoing loss: **250 mL/h** (TSRA ch. 115) vs **200 mL/h** (ch. 114)\n- Retained haemothorax: 72 h vs 3–7 days vs 3–5 days\n- Bleeding after resection: 200 mL/h × 3 h (Xu) vs 100 mL/h × 2 h (Hasumi)\n- Boerhaave: 2–6 cm (TSRA) vs 2–3 cm (Atlas)\n- BTAI subclavian coverage: over half vs **39.6%** (ESVS 2026)",
+  "sec": "Sources and what was not found",
+  "src": "Chest emergencies source summary",
+  "tag": "viva"
+ },
+ {
+  "q": "What does ATLS 11th edition reportedly change, and what remains unknown for chest trauma?",
+  "a": "- **Supersedes the 10th** (Sept 2025)\n- **xABCDE** (exsanguinating haemorrhage first); **TXA within 3 h, 1 g bolus then 1 g infusion**; balanced **1:1:1** or whole blood; video laryngoscopy first\n- **Unknown**: changes to decompression site, haemothorax thresholds, drain size\n(Secondary sources only)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ACS news; JournalFeed summary (secondary only)",
+  "tag": "guideline"
+ }
+]

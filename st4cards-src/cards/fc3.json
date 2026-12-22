@@ -1,0 +1,583 @@
+[
+ {
+  "q": "Name the three indications for surgery in active left-sided infective endocarditis.",
+  "a": "- Heart failure (commonest)\n- Uncontrolled infection (second commonest)\n- Prevention of septic embolism, especially to the CNS",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 section 8; TSRA ch. 67",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC 2023 define emergency, urgent and non-urgent surgery in IE?",
+  "a": "- Emergency: within 24 h, irrespective of how long antibiotics have been given\n- Urgent: within 3 to 5 days\n- Non-urgent: within the same hospital admission\nIf antibiotics alone cure the infection, residual valve disease follows the ordinary valve guidelines.",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 section 8",
+  "tag": "decision"
+ },
+ {
+  "q": "Pitfall: what does 'urgent' mean in the ESC 2023 algorithm for surgery after stroke (Figure 11)?",
+  "a": "Within 48 to 72 h, not the 3 to 5 days of the main timing definitions. Say which definition you are using.",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 Figure 11",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is early surgery most useful for preventing embolism?",
+  "a": "Embolic risk is highest the day after antibiotics start: 10 to 20 times higher around the start than at 2 weeks, then it falls steadily over the first 2 weeks.\n- Embolic events in 20 to 50%\n- Up to 50% of emboli are clinically silent",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What does surgery gain, and which patients do worst?",
+  "a": "- Survival advantage of up to 20% in the first year; in-hospital mortality after IE surgery 10 to 20%, higher over 75\n- Worst prognosis: a clear indication that is not operated on (in PVE, withholding indicated surgery is the biggest risk factor for recurrence and death)",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How do AHA 2026 and AATS 2016 put timing once surgery is indicated?",
+  "a": "- AHA 2026: early surgery within 48 to 72 h unless there has been a major stroke or cerebral haemorrhage. Antibiotics need not be completed first (EASE)\n- AATS 2016: operate within days (I). The patient should be on appropriate antibiotics at surgery (I), and further delay after that is unlikely to help (IIa)\n- ESC 2023 for comparison: emergency within 24 h, urgent 3 to 5 days, non-urgent in the same admission",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; AHA 2026; AATS 2016",
+  "tag": "decision"
+ },
+ {
+  "q": "TSRA: what are the indications for emergent surgery and for early surgery (within 48 to 72 h)?",
+  "a": "- Emergent: severe acute AI with early mitral valve closure; rupture into the pericardium or a heart chamber\n- Early (48 to 72 h): left-sided vegetation >10 mm (higher stroke risk)\n- Conflict: TSRA lists fungal IE and recurrent emboli as 'elective'. ESC 2023 makes fungi urgent or non-urgent by haemodynamic state (I C), and vegetation ≥10 mm with embolism urgent (I B)",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); TSRA ch. 67; Cardiac 8",
+  "tag": "decision"
+ },
+ {
+  "q": "Who is under-offered IE surgery, and who decides not to operate?",
+  "a": "- The elderly are under-offered surgery (EURO-ENDO, over 80 v under 80: operated when indicated 35% v 68%, matched surgical mortality 19.7% v 20.0%)\n- A decision not to operate belongs to the Endocarditis Team, with experienced surgical input",
+  "sec": "1. Principles and timing",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the ESC 2023 emergency indication for surgery in left-sided IE, with its class and level.",
+  "a": "Aortic or mitral NVE or PVE with severe acute regurgitation, obstruction or fistula causing refractory pulmonary oedema or cardiogenic shock: emergency surgery (within 24 h), I B.",
+  "sec": "2. Heart failure",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the ESC 2023 urgent heart-failure indication, and the echo signs of poor haemodynamic tolerance.",
+  "a": "Severe acute regurgitation or obstruction causing HF symptoms or echo signs of poor haemodynamic tolerance: urgent, I B.\nEcho signs: raised LVEDP, high LA pressure, moderate to severe pulmonary hypertension, new raised filling pressures, pericardial effusion.\nWithout haemodynamic compromise: antibiotics and close surveillance. Early surgery is still a good option if surgical risk is low.",
+  "sec": "2. Heart failure",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 Rec Table 12",
+  "tag": "viva"
+ },
+ {
+  "q": "Heart failure in IE: how common is it, and what are the mechanisms?",
+  "a": "- The most frequent complication and the main indication for emergency and urgent surgery; 19 to 73% of left-sided IE\n- Cardiogenic shock is the first presentation in up to 5%\n- Mechanisms: leaflet perforation or rupture, mitral chordal rupture; less often fistula, vegetation obstructing a leaflet, coronary embolism\n- Surgery is the only treatment shown to improve survival; the benefit is greatest in NYHA III to IV",
+  "sec": "2. Heart failure",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Pitfall: what should not delay emergency surgery in IE?",
+  "a": "No. Operate for new NYHA IV, pulmonary oedema or shock regardless of infection status or how long antibiotics have run, unless it would be futile. Team discussion must not delay emergency surgery. In an emergency, operate without coronary assessment (IIa C).",
+  "sec": "2. Heart failure",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 Rec Table 16",
+  "tag": "decision"
+ },
+ {
+  "q": "What counts as locally uncontrolled infection, and what does ESC 2023 recommend?",
+  "a": "Abscess, false aneurysm, fistula, enlarging vegetation, prosthetic dehiscence, new AV block: urgent surgery, I B.\nRarely, a small abscess or pseudoaneurysm can be treated medically if there is no other indication and the fever is easily controlled.",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Persistent bacteraemia: what is the definition, what is the ESC 2023 class, and what must you exclude first?",
+  "a": "- Definition: fever and positive cultures after 7 days of appropriate treatment\n- Cultures positive >1 week, or persistent sepsis despite antibiotics and control of metastatic foci: urgent surgery should be considered, IIa B\n- Pitfall: the Atlas draft lists this as Class I, which is wrong",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; TSRA ch. 67",
+  "tag": "decision"
+ },
+ {
+  "q": "ESC 2023: when should IE due to fungi or multiresistant organisms be operated on?",
+  "a": "Urgent or non-urgent according to the haemodynamic state, I C.\nFigure 10: urgent for S. aureus (MR or MS); non-urgent for other resistant bacteria (VRE, non-HACEK Gram-negatives) and fungi.\nPitfall: the Atlas draft says 'always urgent', which is wrong.",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Staphylococcal and Gram-negative PVE: what is the ESC 2023 position, and why is S. aureus treated as a resistant organism?",
+  "a": "- PVE due to S. aureus or non-HACEK Gram-negatives: urgent surgery should be considered, IIa C\n- S. aureus destroys tissue quickly, especially when the early response is poor: discuss in the team and operate urgently\n- Caution: early surgery in S. aureus IE has been linked to prosthetic dehiscence\n- AATS 2016 and AHA 2022: left-sided S. aureus is itself an indication for early surgery",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AATS 2016",
+  "tag": "decision"
+ },
+ {
+  "q": "Septic shock in IE: how is it defined, how common is it, and how is it managed?",
+  "a": "- Vasopressor needed to keep MAP ≥65 mmHg, with lactate >2 mmol/L, without hypovolaemia; about 5 to 10%\n- Urgent surgery is recommended when not futile, because surgery lowers early and 1-year mortality\n- Vasoplegia on bypass: noradrenaline first, then vasopressin or terlipressin, with methylene blue as rescue\n- Haemoadsorption: no benefit in an RCT",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the key viva facts on fungal endocarditis.",
+  "a": "- Mostly PVE, PWID and the immunocompromised; Candida and Aspergillus (Aspergillus gives culture-negative IE)\n- Mortality >50%; combination antifungals and a low threshold for surgery (ESC 2023)\n- TSRA: the only proven cure is surgical excision of the valve with amphotericin B\n- AHA 2026: fungal PVE relapses in up to 36%; oral azole suppression, sometimes lifelong\n- PWID using brown heroin in lemon juice with very large vegetations: think non-albicans Candida",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; TSRA ch. 67",
+  "tag": "viva"
+ },
+ {
+  "q": "Persistent bacteraemia in IE: what must be excluded first, and what thresholds do older and American sources use?",
+  "a": "- First exclude extracardiac abscess (splenic, vertebral, cerebral, renal), infected lines, other foci and drug fever\n- Older and American thresholds: AHA 2022 says 5 to 7 days; AATS 2016 says >5 to 7 days (I B); TSRA says sepsis persisting 72 h",
+  "sec": "3. Uncontrolled infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; TSRA ch. 67",
+  "tag": "decision"
+ },
+ {
+  "q": "Perivalvular extension: how common is it, and where does it spread?",
+  "a": "- 10 to 30% of NVE, more in PVE; commoner in aortic than mitral IE (possibly more with bicuspid valves)\n- Aortic IE extends most often into the mitral-aortic intervalvular fibrosa\n- Mitral abscesses are usually posterior or lateral; mitral annular calcification can hide them\n- Clues: persistent fever, new AV block, chest pain, new murmur, recurrent embolism, HF",
+  "sec": "4. Perivalvular extension",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Why does new AV block matter in IE?",
+  "a": "- The AV node and His bundle lie by the septal tricuspid leaflet, below the non-coronary and right coronary cusps, and near the mitral annulus. New block suggests paravalvular extension, especially aortic\n- New AV block from an abscess means urgent surgery (I B, locally uncontrolled infection)\n- EURO-ENDO: a conduction abnormality at diagnosis in 11.5% (complete block 2.8%)\n- TSRA: ECG conduction changes are an urgent indication",
+  "sec": "4. Perivalvular extension",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; TSRA ch. 67",
+  "tag": "number"
+ },
+ {
+  "q": "How is a pseudoaneurysm told apart from an abscess on echo, and where can it rupture?",
+  "a": "An echo-free perivalvular cavity that communicates with the bloodstream: it expands in systole and collapses in diastole. It is usually a root abscess that has progressed.\nIt can rupture into the LA, aorta, LV or pericardium (fistula). 3D TOE shows the rupture site and its relation to the coronary origins.",
+  "sec": "4. Perivalvular extension",
+  "src": "fc3 key (st4-src md); Cardiac 8",
+  "tag": "viva"
+ },
+ {
+  "q": "How well do TTE, TOE and cardiac CT detect a perivalvular abscess?",
+  "a": "- TTE: sensitivity 28%, specificity 98%\n- 2D TOE: 87% and 95%\n- AHA 2026, TOE v CT sensitivity: abscess or pseudoaneurysm 69% v 78% (CT better); vegetation 94% v 64% (TOE better)\n- ESC 2023: cardiac CTA for paravalvular complications when echo is inconclusive, I B",
+  "sec": "4. Perivalvular extension",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "When should an epicardial pacemaker be placed at IE surgery?",
+  "a": "Should be considered (IIa C) for complete AV block at surgery with any predictor that it will persist:\n- Pre-operative conduction abnormality\n- S. aureus\n- Aortic root abscess\n- Tricuspid involvement\n- Previous valve surgery\n12.8% of 444 survivors needed a pacemaker.",
+  "sec": "4. Perivalvular extension",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the three ESC 2023 indications for surgery to prevent embolism, with class and level.",
+  "a": "All urgent:\n- Aortic or mitral NVE or PVE with a persistent vegetation ≥10 mm after one or more embolic episodes despite appropriate antibiotics: I B\n- Vegetation ≥10 mm with another indication for surgery: I C\n- Aortic or mitral vegetation ≥10 mm without severe valve dysfunction or clinical embolism, at low surgical risk: IIb B",
+  "sec": "5. Embolism and vegetation size",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How did the vegetation-size indications change from ESC 2015 to ESC 2023?",
+  "a": "- Isolated vegetation: >15 mm, IIb C (2015) became ≥10 mm at low risk, IIb B (2023)\n- Vegetation >10 mm with severe valve dysfunction at low risk: IIa B (2015) became ≥10 mm with any other indication, I C (2023)\n- 2015 had isolated very large vegetation >30 mm as urgent IIa B. In 2023, >30 mm is described as very high neurological risk",
+  "sec": "5. Embolism and vegetation size",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; ESC 2015",
+  "tag": "number"
+ },
+ {
+  "q": "Which factors predict embolism in IE?",
+  "a": "- Vegetation size and mobility (the most important)\n- Mitral site, especially the anterior leaflet\n- Growth on treatment\n- Organism: S. aureus, S. gallolyticus, Candida\n- Previous embolism, multivalvular IE\nSize >10 mm v <10 mm: embolism OR 2.28, mortality OR 1.63 (meta-analysis of 21 studies).",
+  "sec": "5. Embolism and vegetation size",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How should vegetation size be measured?",
+  "a": "By maximal length, on multiplanar reconstruction, not on volume rendering (its spatial resolution is lower). 3D lengths are longer: in one study the best embolism cut-off was 17 mm on 3D against 15 mm on 2D (accuracy 78% v 65%), so 3D would send more patients to surgery.",
+  "sec": "5. Embolism and vegetation size",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the EASE trial and its limitations.",
+  "a": "Kang, NEJM 2012: 76 patients with left-sided NVE, severe valve disease and vegetation >10 mm, randomised to surgery within 48 h or conventional care.\n- In-hospital death or embolism at 6 weeks: 3% v 23%; 6-month composite 3% v 28%\n- No difference in 6-month all-cause mortality\n- Limits: small, single country, young, low risk, mostly streptococcal. It supports early surgery for a large vegetation with severe valve disease, not for every vegetation >10 mm",
+  "sec": "5. Embolism and vegetation size",
+  "src": "fc3 key (st4-src md); Cardiac 8; archcardiac; ESC 2023 section 8.4",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the significance of a vegetation >30 mm, and how does AHA 2026 define high re-embolism risk?",
+  "a": "- >30 mm: neurological risk particularly high (ESC 2023). ESC 2015 made it urgent IIa B\n- AHA 2026 high re-embolism risk: large or mobile vegetation >10 mm, mitral involvement (especially the anterior leaflet), staphylococcal IE\n- AHA 2026 indication: vegetation >1 cm threatening embolism",
+  "sec": "5. Embolism and vegetation size",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "number"
+ },
+ {
+  "q": "ESC 2023: when should you operate after a TIA or an ischaemic stroke?",
+  "a": "- TIA: operate without delay, I B\n- Stroke: operate without delay if there is HF, uncontrolled infection, abscess or persistent high embolic risk, provided there is no coma and haemorrhage is excluded on CT or MRI, I B\n- Why: haemorrhagic conversion of an uncomplicated ischaemic lesion is less likely than recurrent embolism\n- Post-operative haemorrhagic conversion after prior stroke: 2 to 7%, with mortality about 40%",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "ESC 2023: what is the timing of surgery after an intracranial haemorrhage?",
+  "a": "- Delay surgery >1 month if possible, with frequent clinical and imaging reassessment: IIa C\n- With instability (HF, uncontrolled infection, persistent high embolic risk): consider urgent or emergency surgery, weighing the chance of a meaningful neurological outcome: IIa C (new in 2023)\n- If surgery is delayed, repeat CT or MRI 1 to 2 weeks after the haemorrhage",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "ESC 2023 Figure 11: which features favour urgent surgery after a haemorrhagic stroke, and which point to palliation?",
+  "a": "- Favourable: haemorrhage volume 18, or no prospect of meaningful recovery\n- Cardiogenic shock: emergency surgery (I)\n- Step 1 is always neurology or neurosurgery assessment plus Endocarditis Team discussion (I)",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the guidelines on delaying surgery after an intracranial haemorrhage or a major stroke.",
+  "a": "Newest first:\n- AHA 2026: haemorrhagic or major ischaemic stroke, at least 2 weeks, preferably 4. Small infarct with no deficit, no delay. Coma, surgery not appropriate\n- ESC 2023: ICH >1 month (IIa C); no delay for ischaemic stroke\n- AATS 2016: ≥3 weeks after ICH (IIa)\n- TSRA: extensive damage or ICH, wait ≥4 weeks (IIb)\n- Sidik 2025: major ischaemic stroke or any ICH, ≥4 weeks",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac; TSRA ch. 67",
+  "tag": "decision"
+ },
+ {
+  "q": "AHA 2026: how should an embolic stroke be handled in an unstable patient or one at high re-embolism risk?",
+  "a": "- Embolic stroke without haemorrhage, with instability (acute HF, uncontrolled sepsis, abscess) or high re-embolism risk: consider urgent (<72 h) or emergency surgery\n- Embolic stroke with intracranial haemorrhage: early surgery in selected high-risk or unstable cases, otherwise defer 3 to 4 weeks\n- Exclude a mycotic aneurysm (CTA or MRA) before cardiac surgery",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; AHA 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How do cerebral microbleeds or silent emboli affect the timing of surgery?",
+  "a": "No.\n- Microbleeds (on MRI in 50 to 60% of IE) are not linked to parenchymal haemorrhage or post-operative neurological complications. They should not postpone surgery and are not a minor criterion\n- Silent emboli on DWI count as a minor criterion but are no reason to delay (AHA 2026)\n- Silent cerebral lesions in up to 80%; symptomatic in up to 35%",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of thrombolysis or thrombectomy for a stroke in IE?",
+  "a": "- Thrombolysis: not recommended, III C (AHA 2026: 20% higher mortality from haemorrhage)\n- Mechanical thrombectomy: may be considered if the expertise is available in time, IIb C. Send the retrieved material for pathology and microbiology",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Infective (mycotic) aneurysm: how is it imaged, and how is treatment sequenced with valve surgery?",
+  "a": "- CT or MR angiography if suspected (I B); invasive angiography if those are negative and suspicion remains (IIa B); DSA is the gold standard\n- CTA sensitivity: 57% for aneurysms <5 mm, 94% for ≥5 mm\n- Treat large, growing or ruptured aneurysms (I C)\n- Cardiac surgery can follow endovascular treatment on the same day; clipping usually needs ≥2 weeks before cardiac surgery",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Which features favour a non-mechanical valve in surgery for acute IE (ESC 2023 Table 12)?",
+  "a": "- Early surgery after a recent ischaemic stroke\n- Intracranial bleeding\n- Woman of childbearing age; advanced age or frailty\n- Likely prolonged mechanical circulatory support or a complicated post-operative course\n- Poor or unknown compliance; patient preference\nAATS 2016: avoiding a mechanical valve after stroke or intracranial bleeding is reasonable (IIa).",
+  "sec": "6. Neurological complications",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AATS 2016",
+  "tag": "decision"
+ },
+ {
+  "q": "What is early PVE, and what does ESC 2023 recommend for it?",
+  "a": "PVE within 6 months of valve surgery: repeat surgery with a new valve replacement and complete debridement, I C (new in 2023).\nAntibiotics alone rarely cure it. Usual organisms are staphylococci and Cutibacterium.\nThe empirical antibiotic tables use <12 months instead.",
+  "sec": "7. Prosthetic valve endocarditis",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "PVE: what are the incidence and in-hospital mortality, and how often is it operated on when indicated?",
+  "a": "- 1 to 6% of prosthesis recipients; 0.3 to 1.2% per patient-year; 20 to 30% of all IE (31% in EURO-ENDO)\n- In-hospital mortality 20 to 40%\n- Only 73% of patients with a clear indication had surgery (EURO-ENDO)\n- TSRA: PVE in 1 to 4% in the first year; risk about 1% in year 1 after SAVR, 0.6 to 3.4% after TAVI",
+  "sec": "7. Prosthetic valve endocarditis",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; TSRA ch. 67",
+  "tag": "number"
+ },
+ {
+  "q": "Which PVE can be treated without surgery, and which needs surgery?",
+  "a": "- Conservative: uncomplicated, non-staphylococcal late PVE, with close follow-up\n- Surgery: HF, severe prosthetic dysfunction, abscess, persistent fever; early PVE (I C); S. aureus or non-HACEK Gram-negative PVE (IIa C)\n- TSRA: PVE relapsing after a completed course, surgery Class I\n- At operation remove the prosthesis, sutures and pledgets",
+  "sec": "7. Prosthetic valve endocarditis",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; TSRA ch. 67",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is PVE harder to diagnose, and what does imaging add?",
+  "a": "- Echo and blood cultures are each only about 60% sensitive; persistent post-operative fever should raise suspicion\n- A new periprosthetic leak is a major criterion\n- FDG-PET/CT and cardiac CTA in possible PVE: I B (PET sensitivity 86%, specificity 84%)\n- Pitfall: abnormal periprosthetic uptake is major whatever the time since surgery. The Atlas draft's 'over 3 months' is wrong",
+  "sec": "7. Prosthetic valve endocarditis",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the key numbers for TAVI endocarditis?",
+  "a": "- 0.3 to 1.9 per 100 patient-years; enterococci are the leading cause (AHA 2026)\n- No fever in 13 to 20%; no vegetation on TOE in 38 to 60%\n- 30-day mortality 16 to 36%; 1-year 41 to 59%\n- Surgery in only about 20%; benefit shown mainly with local extension (abscess, fistula)\n- Valve-in-valve for healed IE: at least 1 to 3 months after the episode, with a negative TOE",
+  "sec": "7. Prosthetic valve endocarditis",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "number"
+ },
+ {
+  "q": "ESC 2023 Table 21: what are the indications for surgery in right-sided IE, with class and level?",
+  "a": "On appropriate antibiotics:\n- RV dysfunction from acute severe TR not responding to diuretics: I B\n- Persistent vegetation with respiratory failure needing ventilation after recurrent PE: I B\n- Residual tricuspid vegetation >20 mm after recurrent septic PE: I C\n- Simultaneous left-heart involvement: I C\n- Persistent bacteraemia or sepsis after ≥1 week of antibiotics: IIa C",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Pitfall: how should the right-sided surgical indications be applied, and what about a large vegetation alone?",
+  "a": "- They are separate indications, and any one is enough (course pack correction)\n- An isolated vegetation is not an indication\n- About 90% of right-sided IE is cured medically; only 5 to 40% of non-complex cases are operated on (AHA 2022)",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the AHA 2026 indications for right-sided surgery, and how do they compare with ESC?",
+  "a": "AHA 2026:\n- Persistent bacteraemia\n- Ongoing septic pulmonary emboli\n- Lung abscess after 7 days of antibiotics\n- Right-sided vegetation >2 cm\nRepair is preferred. The >2 cm threshold is the same as ESC 2023 (>20 mm) and de Waha 2026.",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac 2; AHA 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the technique recommendations for tricuspid IE?",
+  "a": "- Repair rather than replace when possible: IIa B\n- If replaced: usually a bioprosthesis\n- Prophylactic epicardial pacing lead at tricuspid surgery: IIa C\n- Aspiration debulking of right-sided septic masses at high surgical risk: IIb C\n- TSRA: De Vega annuloplasty and leaflet patching; some centres excise and replace later",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; TSRA ch. 67",
+  "tag": "technique"
+ },
+ {
+  "q": "What do the sources say about valvectomy for tricuspid IE?",
+  "a": "- AHA 2022: not recommended (significant morbidity)\n- ESC 2023, de Waha 2026, Luc 2019: for selected patients, as a staged first operation\n- Luc (752 patients), valvectomy v replacement: 30-day mortality 13% v 7%, right HF 27% v 11%, reoperation 56% v 14%, recurrent IE 7% v 19%. Only prolonged ventilation differed significantly\n- In a viva, state both positions and which one you follow",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac 2",
+  "tag": "technique"
+ },
+ {
+  "q": "When is a 2-week antibiotic regimen acceptable in right-sided IE?",
+  "a": "Oxacillin or cloxacillin without gentamicin, if all of these apply:\n- MSSA, with good clinical and microbiological response (>96 h)\n- Vegetation ≤20 mm\n- No metastatic infection, empyema or complications\n- No prosthetic or left-sided valve infection, no severe immunosuppression\nNo glycopeptides. AHA 2022 does not advocate routine use.",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "PWID: what else must the management plan include?",
+  "a": "- Addiction treatment after PWID-related IE: I C (start buprenorphine or methadone during the admission)\n- OPAT not recommended: III C\n- Recurrence is much higher, especially in the first 6 months after surgery; continued injecting in up to 70%\n- A repeat operation is a team decision and needs an addiction plan (AHA 2022)\n- Redo 30-day mortality 8.1% v 4.8% first time (Mori 2020, OR 2.22)",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the role of percutaneous aspiration (AngioVac), and what are its limits?",
+  "a": "- Debulking for source control of right-sided or lead vegetations in high surgical risk patients (ESC IIb C); used mostly in PWID and lead infection with S. aureus\n- It does not treat valve dysfunction, and TR can get worse\n- The evidence is observational, and the Endocarditis Team decides",
+  "sec": "8. Right-sided IE and people who inject drugs",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac 2",
+  "tag": "technique"
+ },
+ {
+  "q": "ESC 2023: how is definite CIED-related IE managed?",
+  "a": "- Complete system extraction without delay, on initial empirical antibiotics: I B\n- At least 3 blood culture sets, then cover MRSA and Gram-negatives: I C\n- Percutaneous extraction is preferred, in an expert centre with surgical back-up\n- Surgical extraction for large vegetations (e.g. >20 mm) if aspiration is unavailable or fails, and preferred if valve surgery is indicated",
+  "sec": "9. Device infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Valve IE in a patient with a pacemaker but no lead involvement: what should happen to the device?",
+  "a": "- ESC 2023: complete extraction should be considered (IIa C), depending on the pathogen and the need for valve surgery\n- AHA 2026: extraction is preferred even without lead vegetation. At valve surgery remove the generator and leads; place an epicardial system then, or a new device later\n- AATS 2016: remove the whole system when device infection is likely (I); reasonable for S. aureus or fungi even without proof (IIa)",
+  "sec": "9. Device infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AHA 2026; AATS 2016",
+  "tag": "decision"
+ },
+ {
+  "q": "CIED: what should be done after a single positive blood culture, or with occult bacteraemia?",
+  "a": "- Single positive culture with no other evidence of infection: do not remove, III C\n- Occult Gram-positive bacteraemia or fungaemia persisting after a course of antibiotics: removal IIa C\n- Occult Gram-negative bacteraemia, persistent or relapsing: removal IIb C",
+  "sec": "9. Device infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "CIED: how long are antibiotics given after extraction, and when can a device be reimplanted?",
+  "a": "- No vegetation, not S. aureus: 2 weeks (IIb C)\n- Vegetation or S. aureus: 4 weeks (IIa)\n- Septic emboli or a prosthetic valve: 4 to 6 weeks (IIa C)\n- Reimplant at a distant site once cultures are negative ≥72 h (no vegetations or ghosts), or after ≥2 weeks if vegetations were seen (I C)\n- Pacing-dependent: active-fixation lead via the internal jugular to an external box, for up to 4 to 6 weeks",
+  "sec": "9. Device infection",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "ESC 2023 modified criteria: what defines definite and possible IE?",
+  "a": "- Definite: 2 major; or 1 major + 3 or more minor; or 5 minor\n- Possible: 1 major + 1 or 2 minor; or 3 or 4 minor\n- Major: microbiology (typical organisms in 2 cultures, persistent bacteraemia, Coxiella) and imaging (echo, cardiac CT, FDG-PET/CT, WBC SPECT/CT)\n- The old modified Duke criteria had 80% sensitivity",
+  "sec": "10. Diagnosis: ESC 2023 and Duke-ISCVID",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 Table 10; TSRA ch. 67",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does Duke-ISCVID 2023 add or change compared with ESC 2023?",
+  "a": "- Molecular diagnostics (PCR, metagenomics) added to the pathological criteria\n- New major surgical criterion: inspection of the infected valve at operation\n- Blood culture timing and separate venepuncture sites no longer required; atypical organisms count if found in 3 or more cultures\n- Echo minor criteria removed; a CIED is a minor criterion; WBC SPECT is not a criterion\n- Similar sensitivity to ESC 2023, higher specificity",
+  "sec": "10. Diagnosis: ESC 2023 and Duke-ISCVID",
+  "src": "fc3 key (st4-src md); Cardiac 8; AHA 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "ESC 2023: where should complicated IE be managed, and at what class?",
+  "a": "- Complicated IE: diagnosed and managed early in a Heart Valve Centre with immediate surgical facilities and an Endocarditis Team, I B (2015: IIa B)\n- Uncomplicated IE in a Referring Centre: early, regular communication with the Heart Valve Centre, I B\n- Any IE patient needing ICU: urgent Endocarditis Team discussion",
+  "sec": "11. Endocarditis Team",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who are the core members of the Endocarditis Team, and who makes the final decision to operate?",
+  "a": "- ESC 2023 core: cardiologists, cardiac imaging experts, cardiovascular surgeons, infectious disease specialist, microbiologist, OPAT specialist. A weekly meeting is suggested\n- Adjunct: neurology and neurosurgery, radiology and nuclear medicine, anaesthesia, ICU, nephrology, addiction medicine, CIED extraction, pathology\n- AHA 2026: the team agrees indication and timing; the final decision to operate rests with the surgeon. Addiction medicine is essential for PWID",
+  "sec": "11. Endocarditis Team",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you present an endocarditis case at the MDT?",
+  "a": "- Organism, source, days of effective antibiotics, and whether cultures are now negative\n- Valve, native or prosthetic, and severity of dysfunction; haemodynamic state\n- Local extension (abscess, pseudoaneurysm, fistula, new AV block); vegetation size and emboli\n- Neurological status and brain imaging; operative risk, frailty, plan for injecting drug use\n- Proposal: surgery and its timing, or medical therapy with a review date",
+  "sec": "11. Endocarditis Team",
+  "src": "fc3 key (st4-src md); Cardiac 8",
+  "tag": "decision"
+ },
+ {
+  "q": "ESC 2023: how are the coronaries assessed before IE surgery?",
+  "a": "- Stable, aortic vegetation, high CAD risk: coronary CTA, I B\n- High CAD risk without aortic vegetation: invasive angiography, I C\n- Emergency: no pre-operative coronary assessment, IIa C\n- Invasive angiography despite an aortic vegetation in selected known CAD: IIb C\nHigh risk: men >40, post-menopausal women, 1 or more risk factors, or known CAD.",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the operative principles of surgery for IE?",
+  "a": "- Median sternotomy (AATS I); intra-operative TOE (ESC I C, AATS I)\n- Minimal handling of the heart before the cross-clamp, to avoid embolising\n- Radical debridement of all infected and necrotic tissue and foreign material (AATS I), never compromised\n- Reconstruction sized to what is left; repair mitral and tricuspid disease limited to the leaflets (AATS I)\n- Tissue for culture, histology and 16S PCR. TSRA: good exposure and 6 weeks of post-operative antibiotics",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; TSRA ch. 67; AATS 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "ESC 2023: how is an aortic root abscess managed?",
+  "a": "- Shallow annular defect (very limited abscess, small pseudoaneurysm): conventional valve replacement\n- Extensive root abscess or periannular destruction: aortic root replacement. Allograft preferred in experienced centres, though no substitute is proven superior",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AATS 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "Conflict: how do TSRA and the course notes treat a root abscess, compared with ESC 2023?",
+  "a": "- TSRA: bovine patch repair of the annulus or sinus if up to one-third is involved; root replacement (homograft or biological Bentall) if more\n- Course notes and Ikonomidis 2011: unroof and debride the cavity, close or patch it with pericardium, then replace the valve or root\n- ESC 2023 and Sidik 2025: patching cavities instead of radical resection is discouraged\n- Reconcile: a patch to rebuild the annulus after radical debridement is acceptable, never one that replaces the debridement",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); TSRA ch. 67; Cardiac; Cardiac 8",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is a homograft favoured for the destroyed aortic root?",
+  "a": "- It conforms to irregular surfaces, is haemostatic and has good haemodynamics\n- Low thromboembolic and reinfection risk\n- Its anterior mitral leaflet can rebuild an infected anterior mitral leaflet or the curtain\n- Limits: availability and structural degeneration. Alternatives: a stentless root; Ross in very selected patients (children)",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac 4; ESC 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "Ikonomidis 2011: what is the operative ladder for aortic valve endocarditis?",
+  "a": "- Cusps only, annulus intact: valve replacement\n- Abscess cavity found: debride, then close it with pledgeted sandwich sutures or a small bovine patch, then replace the valve\n- More than one-third of the annulus or adjacent structures involved (usual in PVE): homograft root\n- Posterior bleeding that cannot be reached: bovine pericardial baffle to the right atrium",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8",
+  "tag": "technique"
+ },
+ {
+  "q": "What is a Commando operation, and when is it used?",
+  "a": "Used when infection destroys the intervalvular fibrosa with both aortic and mitral involvement.\n- Bicaval cannulation; aortotomy through the non-coronary sinus and annulus, the anterior mitral leaflet and onto the LA dome\n- Radical debridement; mitral prosthesis sewn to the posterior annulus",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); TSRA ch. 67; Cardiac 8",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of the Commando operation?",
+  "a": "- David (182 patients, 1985 to 2020): operative mortality 13.2%; 10-year survival 51.1%\n- For endocarditis: mortality 24 to 28%, cross-clamp 184 to 202 min (80 to 90 min for calcific disease)\n- Hemi-Commando (Elgharably, 37 patients): hospital death 8%\n- ESC 2023: intervalvular fibrosa reconstruction, pooled perioperative survival 84%",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac 4",
+  "tag": "number"
+ },
+ {
+  "q": "Mitral endocarditis: when should the valve be repaired rather than replaced?",
+  "a": "- Repair when infection is limited to the leaflets (AATS I): a perforation with an intact free margin and chordae can be patched\n- ESC 2023: attempt repair only if it will be durable and all infected tissue can be removed. Repair cannot be called superior (confounded registry)\n- Feringa 2007: in-hospital mortality 2.3% v 14.4%, late recurrence 1.8% v 7.3%. All observational; repaired valves were less destroyed\n- TSRA: replacement is often needed if the chordae or annulus are involved",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; TSRA ch. 67; AATS 2016",
+  "tag": "decision"
+ },
+ {
+  "q": "Mechanical or biological valve in IE?",
+  "a": "- No difference: Flynn meta-analysis, survival HR 0.94, reinfection HR 0.95, reoperation HR 0.82 (all non-significant)\n- Choose by the usual criteria and patient preference; avoid a mechanical valve after stroke or intracranial bleeding\n- The Danish registry found higher recurrence with bioprostheses\n- AHA 2026: eradicating infection matters more than the choice of substitute",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac 4",
+  "tag": "decision"
+ },
+ {
+  "q": "How are extracardiac foci handled around valve surgery?",
+  "a": "- They must be eradicated before antibiotics finish; deal with them before, during or after surgery depending on urgency\n- Splenectomy usually before valve surgery; vaccinate afterwards\n- Spondylodiscitis and acute renal failure do not delay urgent cardiac surgery\n- Dental, line and device sources are dealt with or planned for",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "ESC 2023: why is patching of root abscess cavities discouraged, and what does AATS 2016 prefer?",
+  "a": "- Patching abscess cavities to avoid radical resection is discouraged (recurrence, leak, pseudoaneurysm). Excluded cavities drain into the pericardium\n- AATS 2016: allograft or biological root preferred to a prosthetic conduit when destruction goes beyond the annulus (IIa)",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AATS 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the intervalvular fibrosa rebuilt in a Commando, and what is a hemi-Commando?",
+  "a": "- Bovine pericardial patch rebuilds the curtain and LA roof; the aortic valve is sewn to the annulus and patch\n- Hemi-Commando: a homograft root with its anterior mitral leaflet rebuilds the curtain, and the native mitral valve is kept",
+  "sec": "12. Surgical principles",
+  "src": "fc3 key (st4-src md); TSRA ch. 67; Cardiac 8",
+  "tag": "technique"
+ },
+ {
+  "q": "When a patient is operated on mid-course, from when is the antibiotic duration counted?",
+  "a": "From the first day of effective therapy (the first negative culture), not the day of surgery (ESC 2023).\n- NVE replaced by a prosthesis during treatment: continue the NVE regimen\n- AHA 2026: staphylococcal NVE that goes to surgery stays on native-valve monotherapy (the combination regimen had more relapse and death)",
+  "sec": "13. Antibiotics after surgery",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "Conflict: if the valve culture is positive, what happens to the antibiotic course?",
+  "a": "Newest first:\n- AHA 2026: no. Finish the planned 4 to 6 weeks, counting pre-operative days, with at least 14 days after surgery. A positive culture or PCR does not change the duration (Kim, Rao, Johansson data)\n- [ESC 2023: start a new full course if valve cultures are positive]\n- [Course notes: restart the full course from the day of operation; AHA 2015: full course]\nSay which guideline you are following.",
+  "sec": "13. Antibiotics after surgery",
+  "src": "fc3 key (st4-src md); Cardiac 8; Cardiac; AHA 2026; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Post-operative duration in other cases: course already complete, and NVE against PVE?",
+  "a": "- AHA 2026: course complete before surgery, no active infection, negative valve culture: no further antibiotics. Metastatic foci: longer, as the team decides\n- ESC 2023: NVE 2 to 6 weeks, PVE ≥6 weeks\n- Oral step-down: ≥10 days IV and ≥7 days after surgery, with TOE first (IIa A)\n- Older sources: TSRA and Sidik 2025 give 6 weeks after surgery",
+  "sec": "13. Antibiotics after surgery",
+  "src": "fc3 key (st4-src md); Cardiac 8; TSRA ch. 67; Sidik 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Name the IE-specific surgical risk scores. What does PALSUSE stand for?",
+  "a": "AEPEI, STS IE score, PALSUSE, de Feo, ANCLA.\n- PALSUSE: Prosthetic valve, Age ≥70, Large intracardiac destruction, Staphylococcus, Urgent surgery, Sex (female), EuroSCORE ≥10\n- ANCLA: Anaemia, NYHA IV, Critical state, Large destruction, surgery of the thoracic Aorta\nAll are retrospective and none is in routine use. No single factor (such as age) should decide.",
+  "sec": "14. Risk scores and outcomes",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the operative mortality, long-term survival and recurrence after IE surgery?",
+  "a": "- TSRA: operative mortality 3 to 20%, highest with extension beyond the valve and with PVE; 10-year survival 50 to 60%; recurrence about 10% (5 to 12%)\n- ESC 2023: recurrence 2 to 9%. Relapse is the same organism, usually 6 months\n- Survival after completed treatment: 85 to 90% at 1 year, 70 to 80% at 5 years",
+  "sec": "14. Risk scores and outcomes",
+  "src": "fc3 key (st4-src md); TSRA ch. 67; Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Which three Atlas-draft errors on ESC 2023 should you avoid?",
+  "a": "- Persistent bacteraemia >1 week is IIa B, not Class I\n- Fungi or multiresistant organisms: urgent or non-urgent by haemodynamics (I C), not always urgent\n- PET uptake in PVE is major whatever the time since surgery, not only after 3 months",
+  "sec": "15. Viva pitfalls",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "A 12 mm mobile mitral vegetation, no embolism, valve working well: what does ESC 2023 recommend?",
+  "a": "No. ESC 2023: urgent surgery may be considered (IIb B) if surgical risk is low. It becomes Class I only after an embolus despite antibiotics (I B) or with another indication (I C). EASE does not justify operating on every vegetation >10 mm.",
+  "sec": "15. Viva pitfalls",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "Worked case: mechanical AVR 4 years ago, S. aureus, 14 mm vegetation, rocking dehiscence, root abscess, PR 240 ms, small non-haemorrhagic infarct (NIHSS 3). What is the timing and the plan?",
+  "a": "- Urgent surgery (I B, locally uncontrolled infection), plus S. aureus PVE and a ≥10 mm vegetation; emergency if he becomes unstable\n- Do not delay for the stroke: no coma and no haemorrhage, so I B\n- Coronary CTA, not a catheter across the vegetation\n- Radical debridement and root replacement (homograft or valved conduit); epicardial pacing if complete AV block",
+  "sec": "15. Viva pitfalls",
+  "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "Which single brain finding warrants delaying indicated surgery by about 4 weeks?",
+  "a": "A significant intracranial haemorrhage (ESC 2023: >1 month, IIa C), unless the patient is unstable.\nNot a TIA, a non-haemorrhagic ischaemic stroke without coma, microbleeds or silent emboli. (AHA 2026 also delays for a major ischaemic stroke: 2 weeks, preferably 4.)",
+  "sec": "15. Viva pitfalls",
+  "src": "fc3 key (st4-src md); Cardiac 8",
+  "tag": "viva"
+ }
+]

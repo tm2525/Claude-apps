@@ -1,0 +1,1059 @@
+[
+ {
+  "q": "What are the length and segments of the oesophagus?",
+  "a": "- About **25 cm (men), 23 cm (women)**\n- **Cervical ~5 cm**: lower border of cricoid to suprasternal notch\n- **Thoracic ~20 cm**: inlet to diaphragm\n- **Abdominal ~3 cm**: hiatus to GOJ, in a groove on the back of the left liver\n- Sigmoid course: left, right, then left before the hiatus",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the course and relations of the thoracic oesophagus.",
+  "a": "- Behind the trachea to the angle of Louis, then behind **left main bronchus and carina**\n- Descends **right of the aorta**; at the inferior pulmonary vein returns left and passes **anterior to the aorta** through the hiatus\n- **Supradiaphragmatic segment lacks support** – prone to injury",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the relations of the cervical oesophagus, and how is it approached surgically?",
+  "a": "- Anterior: **membranous trachea**; lateral: carotid sheaths, **RLN**, posterior thyroid; posterior: buccopharyngeal fascia\n- Retropharyngeal and para-oesophageal spaces carry infection to the mediastinum\n- Access: **left neck, medial to anterior SCM**, retract SCM and carotid sheath laterally; **RLN in the tracheo-oesophageal groove**",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the phrenoesophageal membrane and the crura.",
+  "a": "- **Phrenoesophageal membrane**: continuation of **transversalis fascia**; lets oesophagus and stomach move independently; weakness → GORD, hiatus hernia\n- **Right crus larger**: superficial limb (right of hiatus) and deep limb (left of hiatus)\n- Crura join below as the **median arcuate ligament** above the coeliac artery",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the upper oesophageal sphincter.",
+  "a": "- **1–2 cm** high-pressure zone; **narrowest point**\n- **Commonest site of iatrogenic perforation** (usually at endoscopy)\n- Anterior: posterior cricoid; posterior: **cricopharyngeus**\n- About **15 cm** from the incisors\n- After a swallow pressure rises to **twice resting**",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee); TSRA ch. 37",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the lower oesophageal sphincter and what maintains its pressure.",
+  "a": "- Not anatomically distinct; **thickened circular fibres**; ~**40 cm** from incisors; **2–3 cm** long; tonically contracted\n- With crura, phrenoesophageal ligament, intra-abdominal oesophagus, **angle of His**: resting **14–34 mmHg**\n- Relaxes ~**5 seconds** as bolus enters (physiological reflux)\n- Neurohormonally regulated (unlike UES)",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which hormones relax and contract the lower oesophageal sphincter?",
+  "a": "- **Relax**: secretin, CCK, glucagon, GIP, VIP, neurotensin\n- **Contract**: **gastrin**",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Where are the anatomical narrowings of the oesophagus?",
+  "a": "- **UES** (narrowest)\n- **Aorta and left main bronchus** (average diameter **16 mm**)\n- **Hiatus**",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the layers of the oesophageal wall and their surgical significance.",
+  "a": "- Mucosa, submucosa, muscularis propria (inner circular, outer longitudinal), adventitia\n- **No serosa** (only part of GI tract without one)\n- **Submucosa is the strength layer**: every suture must include it\n- Muscle: **striated upper third, mixed middle, smooth distal**; inner circular stronger, does most propulsion",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are Killian's and Laimer-Hackermann's triangles?",
+  "a": "- **Killian's**: between **inferior constrictor and cricopharyngeus** – site of **Zenker's**\n- **Laimer-Hackermann's**: between **cricopharyngeus and longitudinal muscle**",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the arterial supply and venous drainage of the oesophagus by segment?",
+  "a": "- **Cervical**: inferior thyroid artery/veins\n- **Thoracic**: bronchial arteries, direct aortic branches; bronchial veins, azygos\n- **Abdominal**: left gastric, inferior phrenic; gastric and coronary veins (**portosystemic link, varices**)\n- Longitudinal **submucosal network** allows mobilisation and blunt dissection without devascularisation",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the vagal and intrinsic nerve supply of the oesophagus.",
+  "a": "- Vagi form plexuses at the hila, reform as **left (anterior)** and **right (posterior)** ~**3 cm above the diaphragm**\n- **Auerbach's** (myenteric, muscularis propria): contraction\n- **Meissner's** (submucosa): secretion and peristalsis\n- Sympathetic: vasoconstriction, UES contraction, smooth muscle relaxation",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why do oesophageal cancers reaching the submucosa spread widely?",
+  "a": "- Mucosal arcade plus a **larger submucosal lymphatic network along the full length**\n- Tumours reaching submucosa spread **widely and quickly** to pharyngeal, mediastinal or abdominal nodes",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Compare primary, secondary and tertiary oesophageal peristalsis.",
+  "a": "- **Primary**: started by swallowing; whole reflex incl. UES and LES relaxation; Auerbach's; **3–6 cm/s**, lasts **10–15 s**\n- **Secondary**: triggered by **distension**; oesophageal only; clears residue\n- **Tertiary**: non-propagating, uncoordinated, **not normal**\n- **Deglutitive inhibition** keeps oesophagus relaxed during rapid repeated swallows",
+  "sec": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "src": "TSRA ch. 30 (Bryan, Wee)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the epidemiology and the high-incidence belt for oesophageal cancer?",
+  "a": "- US 2020: **18,440** cases, **16,170** deaths; lifetime risk **1 in 125 men, 1 in 417 women**\n- Worldwide **7th commonest**, **6th cause of cancer death**\n- **\"Oesophageal cancer belt\"**: northern Iran, Central Asia, northern China\n- Adeno commonest in white patients; SCC in African American patients",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang)",
+  "tag": "number"
+ },
+ {
+  "q": "Compare the risk factors for oesophageal SCC and adenocarcinoma.",
+  "a": "**SCC**: tobacco, alcohol, low SES, nitrosamines, **achalasia** (15–20 years after onset), **tylosis**, Bloom, Fanconi, **Plummer-Vinson**, HIV, EBV; upper/middle; earlier lymphatic spread\n**Adeno**: **Barrett's (30–60× risk)**, obesity, male, hiatus hernia, TP53, familial Barrett's; age (<15% under 55)",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are GOJ tumours staged in AJCC 8th edition?",
+  "a": "- Epicentre **>2 cm into proximal stomach** (old Siewert III): staged as **gastric** even if GOJ involved\n- **≤2 cm** (old Siewert I and II): staged and treated as **oesophageal**",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the role of each staging investigation in oesophageal cancer?",
+  "a": "- **Endoscopy + biopsy**: first test; distance from incisors, length, relation to GOJ\n- **EUS**: best **T-stage**; only test showing wall layers; FNA of nodes >1 cm\n- **CT** chest/abdomen: primary, distant nodes, metastases\n- **PET/CT**: distant metastases\n- **Bronchoscopy**: membranous trachea/left main bronchus invasion\n- Locoregional: **CT + EUS**; distant: **PET/CT**",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang)",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the AJCC 8th T categories for oesophageal cancer.",
+  "a": "- **Tis**: high-grade dysplasia\n- **T1a**: lamina propria or muscularis mucosae\n- **T1b**: submucosa\n- **T2**: muscularis propria\n- **T3**: adventitia\n- **T4a**: pleura, pericardium, azygos, diaphragm, peritoneum\n- **T4b**: aorta, vertebral body, airway",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the AJCC 8th N categories for oesophageal cancer.",
+  "a": "- **N1**: 1–2 regional nodes\n- **N2**: 3–6\n- **N3**: **7 or more**\n- G1/G2/G3: well/moderately/poorly differentiated",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the clinical (cTNM) stage groups for oesophageal SCC.",
+  "a": "- 0: Tis N0\n- **I**: T1 N0-1\n- **II**: T2 N0-1; T3 N0\n- **III**: T3 N1; T1-3 N2\n- **IVA**: T4 N0-2; any T N3\n- **IVB**: M1",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the clinical (cTNM) stage groups for oesophageal adenocarcinoma.",
+  "a": "- 0: Tis N0\n- **I**: T1 N0\n- **IIA**: T1 N1\n- **IIB**: T2 N0\n- **III**: T2 N1; T3 N0-1; T4a N0-1\n- **IVA**: T1-4a N2; T4b N0-2; any T N3\n- **IVB**: M1",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the pathological stage groups for oesophageal adenocarcinoma (early stages).",
+  "a": "- **IA**: T1a N0 G1/GX\n- **IB**: T1a N0 G2; T1b N0 G1-2/GX\n- **IC**: T1 N0 G3; T2 N0 G1-2\n- **IIA**: T2 N0 G3/GX\n- **IIB**: T1 N1; T3 N0\n- **IIIA**: T1 N2; T2 N1\n- **IIIB**: T2 N2; T3 N1-2; T4a N0-1",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "How does pathological SCC staging use grade and location?",
+  "a": "- **IA**: T1a N0 G1/GX; **IB**: T1a N0 G2-3, T1b N0\n- **IIA**: T2 N0 G2-3; **T3 N0 lower** G1-3; T3 N0 upper/middle G1\n- **IIB**: T3 N0 upper/middle G2-3; T1 N1\n- IIIA: T1 N2; T2 N1; IIIB: T2 N2; T3 N1-2; T4a N0-1",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the post-neoadjuvant (ypTNM) stage groups for oesophageal cancer.",
+  "a": "Same for SCC and adeno:\n- **I**: T0-2 N0\n- **II**: T3 N0\n- **IIIA**: T0-2 N1\n- **IIIB**: T3 N1; T0-3 N2; T4a N0\n- **IVA**: T4a N1-2; T4b; any T N3\n- **IVB**: M1\n- NCCN: survival correlates best with **pathological stage**",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang); AJCC 8th",
+  "tag": "classification"
+ },
+ {
+  "q": "Who needs investigation for oesophageal cancer, and what is the classic presentation?",
+  "a": "- **Dysphagia to solids** (gradual or sudden) and **weight loss**; SCC may add odynophagia, haemoptysis, hoarseness\n- **Exclude cancer in anyone over 40 with dysphagia**\n- Survey GORD and Barrett's patients",
+  "sec": "Oesophageal cancer part 1: epidemiology, risk factors and staging (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (Halub, Yang)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a patient with severe dysphagia be fed before oesophagectomy?",
+  "a": "- **Preoperative enteral feeding; jejunostomy preferred**\n- **Avoid PEG**: may not pass the tumour and **may spoil the stomach as conduit**\n- MDT plus dietetics; most tumours trimodality",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (NCCN v4 2020 summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is early (Tis/T1) oesophageal cancer treated in fit patients (NCCN 2020 via TSRA)?",
+  "a": "- **SCC pTis/pT1a**: endoscopic resection ± ablation\n- **Adeno pTis/T1a/superficial T1b**: ER then ablation\n- **pT1b N0 SCC; cT1b-T2 N0 low risk** (<3 cm, well differentiated): **oesophagectomy**\n- Unfit with Tis/T1 N0: endoscopic therapy ± ablation",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (NCCN v4 2020 summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is locally advanced oesophageal cancer treated (NCCN 2020 via TSRA)?",
+  "a": "- High-risk cT2 N0 (LVI, ≥3 cm, poorly diff); cT1b-T2 N+; cT3-T4a: **preoperative chemoradiation** then restaging PET/CT (SCC); adeno also periop chemo\n- **Cervical SCC**: **definitive chemoradiation**\n- **cT4b**: definitive chemoradiation\n- Induction: platinum + **40–50 Gy**",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31 (NCCN v4 2020 summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the current position on adjuvant therapy for residual disease after neoadjuvant chemoradiation?",
+  "a": "- Book (2020): investigational\n- **Corrected (Nov 2026)**: **adjuvant nivolumab** for residual disease now recommended – **CheckMate 577, NICE TA746**\n- Adjuvant chemo for node-positive patients without induction",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31 corrected per NICE NG83/TA746",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare transhiatal, Ivor Lewis and McKeown oesophagectomy.",
+  "a": "- **Transhiatal** (25%; distal third): no thoracotomy, cervical leak easier; but poorer thoracic nodes, **higher leak, more RLN injury**, blind dissection\n- **Ivor Lewis** (**commonest, 60%**; lower/middle; 1946): better nodes, **lower leak**; but thoracotomy, intrathoracic leak more lethal\n- **McKeown** (high thoracic/low cervical): **most complete nodes**; higher leak, RLN injury",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31",
+  "tag": "technique"
+ },
+ {
+  "q": "What conduits and routes are used after oesophagectomy?",
+  "a": "- Route: **posterior mediastinum** (shortest) → retrosternal → subcutaneous\n- **Stomach**: on **right gastroepiploic** (± right gastric); **tip most vulnerable**; pyloromyotomy/pyloroplasty/botox; previous gastrostomy → CTA\n- **Colon**: backup; **left colon preferred**\n- **Jejunum**: Roux-en-Y, pedicled, free flap, supercharged",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the mortality and major complication rates after oesophagectomy?",
+  "a": "- Mortality **inversely related to volume**; 30-day **3–11%**; **STS benchmark 3.45%**\n- STS 2017: **24%** major morbidity or death\n- Tachyarrhythmia **13%**, MI 1% (onset ~72 h)\n- DVT up to 1/3; PE up to 2%\n- Stricture **5–44%** (late = recurrence or reflux)",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31",
+  "tag": "number"
+ },
+ {
+  "q": "How do chyle leak and airway injury present after oesophagectomy and how are they managed?",
+  "a": "- **Chyle leak 0.4–2.7%**; TG **>110 mg/dL** = 99%; TPN, low-fat diet; lymphangiography and embolisation; duct ligation\n- **Airway thermal injury**: membranous trachea or bronchus (usually **left main**) during subcarinal dissection – **repair immediately**\n- **RLN palsy** mainly transhiatal: hoarseness, aspiration",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31",
+  "tag": "complication"
+ },
+ {
+  "q": "What is 5-year survival after oesophageal cancer by stage?",
+  "a": "- **I: 70–80%**\n- **II: 45%**\n- **III: 20%**\n- **IV: <5%**\n- Prognosis: stage, response to induction, completeness of resection",
+  "sec": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "src": "TSRA ch. 31",
+  "tag": "number"
+ },
+ {
+  "q": "What are the features and treatment of oesophageal small cell carcinoma and carcinosarcoma?",
+  "a": "- **Small cell**: ~1%; oesophagus commonest **extrapulmonary site**; ~50% metastatic; <10% survive a year; local: **neoadjuvant chemoradiation then surgery**\n- **Carcinosarcoma**: carcinoma + sarcoma; bulky polypoid lower two thirds; treat as high-risk carcinoma",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32 (Sherazee, Godoy)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the features of primary oesophageal melanoma and leiomyosarcoma?",
+  "a": "- **Melanoma**: 0.1–0.3%; 80% lower two thirds; pigmented polypoid with satellites; median survival ~**13 months**, 5-year ~**4%**; nodes main prognostic factor\n- **Leiomyosarcoma**: 0.1–0.5%; **radical oesophagectomy** standard; 5-year **35–80%**",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32",
+  "tag": "classification"
+ },
+ {
+  "q": "How is oesophageal GIST managed?",
+  "a": "- Cajal cells; **c-KIT**; >80% distal; FNA usually avoided\n- **R0 resection without routine lymphadenectomy**; enucleation possible **<5 cm**; don't breach capsule\n- **Adjuvant imatinib** for intermediate/high risk (**>5 mitoses/50 HPF** any size, or **>5 cm**)\n- Neoadjuvant imatinib for bulky resectable disease",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the general principles for benign oesophageal tumours?",
+  "a": "- Incidence 0.2–0.5%; symptoms once **4–5 cm**\n- **Don't biopsy intramural tumours endoscopically** (perforation; scarring hampers enucleation)\n- Operate if symptomatic, enlarging or uncertain; **frozen section** to confirm benign",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe oesophageal leiomyoma and its management.",
+  "a": "- Commonest benign (**>70%**); intramural, from **inner circular muscle**; middle and lower thirds\n- Barium: **smooth filling defect**\n- Excise if **>4 cm**, irregular margin, mixed echo, nodes\n- **Myotomy and enucleation**, usually right-sided\n- Asymptomatic typical: **EUS surveillance**",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the criteria for oesophageal cysts and how are they treated?",
+  "a": "- ~20% of benign tumours; criteria: **attached to oesophagus, GI-type epithelium, two muscle layers**\n- Mostly right lateral; duplication cysts linked to **vertebral/cord anomalies**; 80% found in childhood\n- **Treat all, even asymptomatic**: enucleate simple, excise duplication cysts",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe fibrovascular polyp, granular cell tumour and haemangioma of the oesophagus.",
+  "a": "- **Fibrovascular polyp**: commonest **intraluminal** benign; upper; regurgitation and aspiration – **resect** (endoscopic <2–3 cm)\n- **Granular cell**: Schwann cell, yellow nodule, lower third; positive margins recur 20%\n- **Haemangioma**: blue nodule; mimics varices; **biopsy contraindicated**",
+  "sec": "Other oesophageal tumours (TSRA ch. 32)",
+  "src": "TSRA ch. 32",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the types and frequencies of oesophageal atresia and TEF.",
+  "a": "- **EA with distal TEF 85%**\n- Pure EA **8%**\n- **H-type 4%** (usually in neck)\n- Proximal TEF ~1%; proximal + distal ~1.4%\n- Up to ~1 in 4000 births; ~**50%** other anomalies (CHARGE, VACTERL)",
+  "sec": "Congenital diseases of the oesophagus (TSRA ch. 33)",
+  "src": "TSRA ch. 33 (Kuckelman, Marshall)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is oesophageal atresia diagnosed?",
+  "a": "- **Polyhydramnios**; newborn respiratory distress\n- Babygram: no abdominal gas (pure EA) or excess gas with distal TEF\n- **Failure to pass a catheter** is diagnostic (under fluoroscopy)\n- Treat life-threatening anomalies first",
+  "sec": "Congenital diseases of the oesophagus (TSRA ch. 33)",
+  "src": "TSRA ch. 33",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the repair of oesophageal atresia with distal TEF.",
+  "a": "- **Right muscle-sparing thoracotomy, 4th space**; **extrapleural** (contains a leak)\n- Mobilise/divide azygos; find distal oesophagus and vagi\n- **Ligate fistula flush with posterior trachea** (diverticulum risk)\n- **Single-layer tension-free anastomosis**, back wall first; drain lateral\n- GORD after repair **25%**",
+  "sec": "Congenital diseases of the oesophagus (TSRA ch. 33)",
+  "src": "TSRA ch. 33",
+  "tag": "technique"
+ },
+ {
+  "q": "How is long-gap oesophageal atresia defined and managed?",
+  "a": "- Gap **>3 cm (or two vertebral bodies)**; usually no distal TEF\n- Staged: **gastrostomy**, ligate TEF, **elongation over 4–6 weeks**\n- **Colon interposition** if ends cannot meet",
+  "sec": "Congenital diseases of the oesophagus (TSRA ch. 33)",
+  "src": "TSRA ch. 33",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the types of congenital oesophageal stenosis, and how is a tracheo-oesophageal cleft repaired?",
+  "a": "Stenosis (1 in 25,000): **membranous web** (rarest, middle), **fibromuscular** (middle), **tracheobronchial remnants** (distal); dilate, resect if refractory\nCleft: lateral neck approach; **leave a cuff of oesophagus on the trachea**; strap muscle between suture lines",
+  "sec": "Congenital diseases of the oesophagus (TSRA ch. 33)",
+  "src": "TSRA ch. 33",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the normal LES parameters, and why must the LES be intra-abdominal?",
+  "a": "- Resting **8–25 mmHg**; total length **2.6–5.4 cm**; intra-abdominal **1–4 cm**\n- Must be intra-abdominal to work with the crura; **hiatus hernia breaks this**\n- GORD prevalence **14–20%** in the West",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34 (Coster, Groth)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Classify hiatus hernias.",
+  "a": "- **I (sliding)**: LES in chest; **95%**\n- **II (paraoesophageal)**: LES fixed, stomach herniates\n- **III**: sliding + paraoesophageal\n- **IV**: stomach plus other organs\n- **Giant**: ≥1/3 to 1/2 of stomach in chest",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the cancer risk and surveillance for Barrett's oesophagus by grade?",
+  "a": "- **Non-dysplastic**: **0.1–0.3%**/yr → endoscopy every **3–5 years**\n- **LGD**: **0.5%** → repeat after PPI bd 8–12 weeks; consider ablation\n- **HGD**: **6–12%** → **ablation; EMR/ESD for nodules**\n- Prague (CxMx); **Seattle** biopsies (4 quadrants every 1–2 cm)\n- **BE alone is not an indication for surgery**",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "number"
+ },
+ {
+  "q": "Compare EMR, RFA and cryoablation for Barrett's.",
+  "a": "- **EMR**: visible lesions and HGD; diagnostic + therapeutic; commonest complication **stricture**\n- **RFA**: commonest ablation; circumferential; **0.5 mm burn**; re-scope 2 months\n- **Cryo**: 3–4 sessions 6–8 weeks apart",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the role of each investigation before anti-reflux surgery?",
+  "a": "- **Barium**: anatomy; not specific or sensitive\n- **OGD**: routine; oesophagitis only 40–60%; **LA C/D highly specific**\n- **pH study: gold standard**; stop PPI 7 days; **DeMeester >14.7**\n- **Manometry**: plans operation, excludes achalasia/absent peristalsis; **mandatory if dysphagia**",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications for anti-reflux surgery?",
+  "a": "Both required:\n- **Failure of medical therapy** (breakthrough, intolerance or dissatisfaction)\n- **Objective evidence of pathological GORD**",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the operative principles of fundoplication?",
+  "a": "- **GOJ 3–4 cm below the hiatus without tension**; restore angle of His\n- **Preserve both vagi**\n- Mobilise to the inferior pulmonary veins; still short → **Collis gastroplasty** (wedge fundectomy over **48 Fr** bougie)\n- Close crura non-absorbable\n- **Nissen 360°** or **Toupet 270°** posterior; magnetic augmentation alternative",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results and side effects of anti-reflux surgery?",
+  "a": "- Typical symptoms **80–90%** success; atypical ~**50%**\n- Best with **incomplete medical response**\n- Nissen: **bloating, inability to belch, dysphagia**; dilation for scar dysphagia; reoperation for recurrent hernia",
+  "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
+  "src": "TSRA ch. 34",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the HRM criteria for achalasia, hypertensive LES and diffuse oesophageal spasm?",
+  "a": "- **Achalasia**: resting LES **>15 mmHg**, failed LES relaxation, **aperistalsis**\n- **Hypertensive LES**: resting **>45 mmHg**\n- **DES**: simultaneous contractions **>30 mmHg in ≥20%** of swallows\n- HRM is the **gold standard**; primary disease is a diagnosis of exclusion",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the HRM criteria for nutcracker oesophagus and ineffective motility?",
+  "a": "- **Nutcracker**: distal pressure **>180 mmHg** with coordinated peristalsis; DCI >5000 (as printed)\n- **Ineffective motility**: distal amplitude **<30 mmHg**, failed distal peristalsis **30%**\n- Connective tissue disease: aperistalsis, absent LES pressure",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the three achalasia subtypes (Chicago classification).",
+  "a": "- **I (classic)**: LES >15, aperistalsis\n- **II**: plus **panoesophageal pressurisation** – **best response**\n- **III**: very high LES, **spastic** premature contractions – **hardest to treat**; ganglion cells preserved\n- Atlas: POEM preferred in type III (tailored long myotomy)",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall); Chicago name and POEM point FRCS Atlas draft",
+  "tag": "classification"
+ },
+ {
+  "q": "How is achalasia diagnosed, and what must be excluded?",
+  "a": "- 1 in 100,000; often misdiagnosed as GORD (**PPI failure**)\n- Dysphagia to **solids and liquids**; regurgitation lying flat\n- **HRM** diagnoses and subtypes\n- OGD/contrast to exclude **cancer and pseudoachalasia** (GOJ cancer)\n- Barium: **bird's beak**; dilatation, sigmoid oesophagus\n- Secondary: **Chagas** (Trypanosoma cruzi)",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare pneumatic dilation, botulinum toxin and Heller myotomy for achalasia.",
+  "a": "- **Pneumatic dilation** (to 3 cm): **>50%**, often repeated; **perforation 1–2%**; durable if relief >3 months\n- **Botox**: median relief **6 months**\n- **Heller**: definitive; **5–6 cm on oesophagus, 3 cm on stomach**; relief **>80% (93% type II)**\n- Dilation and botox **scar the GOJ** → harder myotomy, more perforation",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the technical points of Heller myotomy and POEM?",
+  "a": "- **Heller**: clear fluids 48 h before; OGD at start; **preserve the left vagus**; partial fundoplication cuts vagal injury risk **40% → ~15%** (as printed)\n- **POEM**: submucosal tunnel from **10 cm above GOJ**, myotomy **2 cm onto stomach**; success ~**90%**; **GORD 44%**\n- Oesophagectomy: massive sigmoid, end-stage, failed myotomy",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is diffuse oesophageal spasm diagnosed and treated?",
+  "a": "- **<10%** of primary dysmotility; low local nitric oxide\n- Barium: **corkscrew or rosary bead**\n- Nitrites/PDE inhibitors, CCBs, SSRIs, TCAs; botox (<1 year)\n- **POEM with long myotomy >80%**; historically open left long myotomy to azygos + **Belsey** partial fundoplication",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is nutcracker oesophagus and how is it managed?",
+  "a": "- High-amplitude distal contractions, **preserved peristalsis**; women; IBS\n- **Commonest cause of non-cardiac chest pain**\n- Medical as for DES; **surgery generally not indicated** (myotomy may help dysphagia but not pain)",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are secondary motility disorders managed surgically?",
+  "a": "- **Connective tissue disease**: partial fundoplication ± Collis, or **Roux-en-Y**; dysphagia persists **30–70%**\n- **Ineffective motility**: partial fundoplication if GORD; Roux-en-Y if gastroparesis; **avoid 360° wrap**",
+  "sec": "Oesophageal motility disorders (TSRA ch. 35)",
+  "src": "TSRA ch. 35 (Kuckelman, Marshall)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications and types of oesophageal stents?",
+  "a": "- **Malignant obstruction**; **recalcitrant benign stricture**; **perforation and fistula**\n- SEMS usually **nitinol**, **6–15 cm** long, **10–23 mm** wide\n- Covered: less ingrowth, removable, but **migrate more**",
+  "sec": "Oesophageal stenting (TSRA ch. 37)",
+  "src": "TSRA ch. 37 (Bostock, Hofstetter)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the technical rules for oesophageal stent placement?",
+  "a": "- Dilate stricture to **≥6 mm** first\n- Stent **2–4 cm above and below** the lesion\n- **Must not cross the UES** (~15 cm from incisors)\n- Across GOJ: limit gastric length\n- Mid-oesophagus: **tracheal compression** risk – be ready to intubate and remove",
+  "sec": "Oesophageal stenting (TSRA ch. 37)",
+  "src": "TSRA ch. 37",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes and complications of oesophageal stenting?",
+  "a": "- Tolerate liquids **>90%**; TOF control ~**70%**\n- Reintervention **up to 50%**\n- Periprocedural death **0.5–2%**\n- Chest pain **12.2%**; ingrowth **11.3%**; migration **6.8%**; perforation 0.6%",
+  "sec": "Oesophageal stenting (TSRA ch. 37)",
+  "src": "TSRA ch. 37",
+  "tag": "number"
+ },
+ {
+  "q": "When is a stent used for oesophageal perforation, and what are the results?",
+  "a": "- **Contained**, diagnosed early (usually **within 24 h**), **no sepsis or instability**, with **drainage** of collections\n- Leave **4–6 weeks**\n- Technical success >90%, clinical ~80%, **mortality 13%**",
+  "sec": "Oesophageal stenting (TSRA ch. 37)",
+  "src": "TSRA ch. 37",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare pulsion and traction oesophageal diverticula.",
+  "a": "- **Pulsion**: raised luminal pressure; **false** (mucosa + submucosa); **Zenker's, epiphrenic**\n- **Traction**: external inflammation (TB, histo, lymphadenitis); **true** (all layers); **mid-oesophageal**\n- Epiphrenic linked to **motility disorders**",
+  "sec": "Oesophageal diverticula (TSRA ch. 38)",
+  "src": "TSRA ch. 38 (Purrman, Lada)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does Zenker's diverticulum arise and present?",
+  "a": "- Commonest; 5th–8th decades\n- **Hypertonic cricopharyngeus** → outpouching through **Killian's triangle**\n- **Halitosis, noisy swallowing, regurgitation of undigested food**, aspiration\n- Killian-Jamieson: lateral wall below cricopharyngeus – distinct",
+  "sec": "Oesophageal diverticula (TSRA ch. 38)",
+  "src": "TSRA ch. 38",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is Zenker's diverticulum treated?",
+  "a": "- All considered for surgery; principle: **adequate cricopharyngeal myotomy**\n- **Open**: left oblique cervical incision; myotomy **≥3 cm** distal; diverticulectomy or **diverticulopexy**; best chance of complete myotomy\n- **Endoscopic stapling**: high-risk; needs neck extension; diverticula **>3 cm**; Weerda laryngoscope; divides common wall",
+  "sec": "Oesophageal diverticula (TSRA ch. 38)",
+  "src": "TSRA ch. 38",
+  "tag": "technique"
+ },
+ {
+  "q": "How are mid-thoracic and epiphrenic diverticula treated?",
+  "a": "- Both: observe if asymptomatic/mild; operate if symptomatic\n- **Mid-thoracic**: right thoracoscopy/thoracotomy; excise, layered closure, **myotomy on opposite wall**\n- **Epiphrenic**: **<5 cm from hiatus: laparoscopic**; **>5 cm: left chest**; diverticulectomy + **long myotomy** ± anti-reflux if crossing LES; manometry first",
+  "sec": "Oesophageal diverticula (TSRA ch. 38)",
+  "src": "TSRA ch. 38",
+  "tag": "technique"
+ },
+ {
+  "q": "Classify paraoesophageal hernias.",
+  "a": "- **I sliding**: not a true PEH; 95%\n- **II**: GOJ normal, fundus herniates – **least common**\n- **III**: GOJ in chest + **≥30% of stomach** above diaphragm\n- **IV**: other organs\n- Risk: age, **female (75%)**, raised intra-abdominal pressure",
+  "sec": "Paraoesophageal hernia (TSRA ch. 39)",
+  "src": "TSRA ch. 39 (Bostock, Hofstetter)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do paraoesophageal hernias present acutely and chronically, and how are they investigated?",
+  "a": "- Chronic: **dysphagia** commonest; reflux, dyspnoea; **anaemia (Cameron ulcer)**\n- Acute: severe pain and vomiting → **gastric volvulus (>180°)**: **emergency surgery**\n- **Contrast swallow first**; endoscopy if strangulation suspected; CT for planning (type IV); redo: gastric emptying study",
+  "sec": "Paraoesophageal hernia (TSRA ch. 39)",
+  "src": "TSRA ch. 39",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the steps of elective paraoesophageal hernia repair?",
+  "a": "1. **Reduce** hernia\n2. **Excise the sac**\n3. Mobilise for **2–4 cm tension-free intra-abdominal oesophagus**; **Collis** if not\n4. **Close hiatus** ± absorbable mesh\n5. **Anti-reflux** (Nissen, Toupet, Dor)\n- Bail-out (>70, friable, dysmotility): **gastropexy**\n- BMI >35: consider bariatric surgery",
+  "sec": "Paraoesophageal hernia (TSRA ch. 39)",
+  "src": "TSRA ch. 39",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the recurrence after paraoesophageal hernia repair, and what is the evidence for mesh?",
+  "a": "- Recurrence **<15%** in most studies, similar for all approaches; laparoscopy shortens stay, less pain\n- **Tension-free intra-abdominal length (>2 cm) most important** against recurrence\n- Mesh may reduce **early** recurrence; one RCT: **no benefit for late recurrence**, morbidity, revision or QoL",
+  "sec": "Paraoesophageal hernia (TSRA ch. 39)",
+  "src": "TSRA ch. 39",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an acute strangulated paraoesophageal hernia managed?",
+  "a": "- **Endoscopy first** (mucosa; NG may decompress); ischaemia → don't delay\n- **Necrosis**: subtotal gastrectomy; if unstable, **discontinuity**, ICU, second look at **24–48 h** (authors prefer Roux-en-Y)\n- No ischaemia, stable: definitive repair\n- No ischaemia, unstable: **reduce and gastropexy**",
+  "sec": "Paraoesophageal hernia (TSRA ch. 39)",
+  "src": "TSRA ch. 39",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the FRCS Atlas teaching notes emphasise about oesophageal perforation and ESOPEC?",
+  "a": "- Endoscopy, contrast and manometry **answer different questions**\n- Exclude obstruction in an achalasia-like pattern\n- **Bridging a defect does not establish source control** if still septic\n- **ESOPEC is an adenocarcinoma trial** (FLOT vs CROSS), **not squamous**\n- New postop sepsis = leak or conduit compromise",
+  "sec": "FRCS Atlas teaching notes: oesophageal function, perforation and adenocarcinoma",
+  "src": "FRCS Atlas single-PDF compilation, teaching notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What did ESOPEC show?",
+  "a": "438 resectable oesophageal/GOJ **adenocarcinoma**: **perioperative FLOT vs CROSS**\n- 3-year OS **57.4% vs 50.7%**, **HR 0.70**\n- Median **66 vs 37 months** (ASCO Post)\n- NICE June 2025 surveillance kept **both CROSS and FLOT** as options\n(NEJM 2025;392:323)",
+  "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
+  "src": "ESOPEC; checked vs PubMed abstract 3 Dec 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the CROSS regimen, and what does CheckMate 577 add?",
+  "a": "- **CROSS**: weekly **carboplatin + paclitaxel with 41.4 Gy**, then surgery; standard for **squamous** (high pCR) (Atlas)\n- **CheckMate 577**: **adjuvant nivolumab** improves DFS with **residual disease** after neoadjuvant CRT and R0 resection",
+  "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; CheckMate 577 later confirmed via NICE",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the Atlas add on staging laparoscopy and T1b nodal risk?",
+  "a": "- **Staging laparoscopy** for GOJ/distal adeno: occult peritoneal mets in **15–20%**\n- **T1b**: ~**20% nodal risk** → oesophagectomy rather than ER\n(TSRA: superficial pT1b adeno may have ER)",
+  "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What does the Atlas teach about anastomotic leak and chylothorax after oesophagectomy?",
+  "a": "- Leak **5–12%** or **8–15%** (builds differ); TSRA 11% intrathoracic vs 19% cervical\n- Suspect days **4–8**: tachycardia, **new AF**, CRP, turbid drain\n- Chyle: **1–4%**; under 500 mL/day trial; **>1,000 mL/day or >10 mL/kg/day >3–5 days** → **duct ligation just above the hiatus (between aorta and azygos)** or embolisation",
+  "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA ch. 25, 31",
+  "tag": "number"
+ },
+ {
+  "q": "What does the Atlas say about the Ivor Lewis anastomosis level and McKeown trade-offs?",
+  "a": "- Ivor Lewis: intrathoracic anastomosis **above the azygos arch**; less RLN injury and stricture than neck\n- McKeown: for **mid/upper tumours**; neck leak drains locally, lower mortality; more RLN palsy and stricture\n- **Two-field** lymphadenectomy; **narrow gastric tube** on right gastroepiploic",
+  "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA ch. 31",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the UK position on FLOT versus CROSS for resectable oesophageal adenocarcinoma?",
+  "a": "- NICE NG83: offer **chemotherapy before surgery, before and after, or chemoradiotherapy before surgery**\n- **June 2025 surveillance** (after ESOPEC): NICE \"could not recommend one in preference\" → **both remain alternatives**\n- Corrects the Atlas line calling FLOT \"the first-line standard\"",
+  "sec": "Oesophageal and junctional cancer: NICE NG83, current recommendations",
+  "src": "NICE NG83 (2018, reviewed May 2026); June 2025 surveillance",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does NICE NG83 use PET-CT, EUS, staging laparoscopy and EMR in staging?",
+  "a": "- **PET-CT** for tumours suitable for radical treatment, **except T1a** (offer)\n- **EUS**: **do not offer only to distinguish T2 from T3**; offer only if it guides management\n- **Staging laparoscopy**: consider for oesophageal/GOJ if it guides management; **offer for all curable gastric**\n- **EMR for staging** in suspected T1N0\n- HER2 testing in advanced adenocarcinoma",
+  "sec": "Oesophageal and junctional cancer: NICE NG83, current recommendations",
+  "src": "NICE NG83 (2018, reviewed May 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What radical treatment does NICE NG83 offer for oesophageal SCC?",
+  "a": "- **T1bN0 SCC**: choice of **definitive chemoradiotherapy or surgery** (after surgeon and oncologist each discuss)\n- **Resectable non-metastatic SCC**: choice of **definitive chemoradiotherapy or chemoradiotherapy then surgery**\n- After neoadjuvant: **reassess** whether surgery still an option",
+  "sec": "Oesophageal and junctional cancer: NICE NG83, current recommendations",
+  "src": "NICE NG83 (2018, reviewed May 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG83 say about the conduct of oesophagectomy?",
+  "a": "- Curative resection **only in a specialist unit** by specialist OG surgeons\n- **Open or minimally invasive (incl. hybrid)**: consider either\n- **Two-field lymphadenectomy**: consider (D2 for gastrectomy)\n- Does **not choose** between Ivor Lewis, McKeown, transhiatal\n- Start **enteral or parenteral nutrition immediately** after surgery",
+  "sec": "Oesophageal and junctional cancer: NICE NG83, current recommendations",
+  "src": "NICE NG83 (2018, reviewed May 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG83 recommend for follow-up and palliation of dysphagia?",
+  "a": "- **No routine clinical or radiological surveillance solely to detect recurrence**; rapid MDT access instead\n- Immediate dysphagia relief: **self-expanding stent**\n- **No routine EBRT after a stent** (consider for bleeding) [2023]\n- Gastric outlet obstruction: uncovered SEMS or palliative surgery\n- First-line chemo: doublet ± epirubicin",
+  "sec": "Oesophageal and junctional cancer: NICE NG83, current recommendations",
+  "src": "NICE NG83 (2018, reviewed May 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which immunotherapy appraisals does NICE link for oesophageal cancer?",
+  "a": "- **Nivolumab adjuvant** for residual disease after neoadjuvant CRT + resection (**TA746**)\n- **Pembrolizumab + chemo**, PD-L1 **CPS ≥10** (TA737)\n- **Nivolumab + chemo**, SCC with **PD-L1 ≥1%** if pembrolizumab unsuitable (TA865)\n- **Nivolumab + chemo**, HER2-negative adeno **CPS ≥5** (TA857)\n- Second line nivolumab for SCC (TA707)",
+  "sec": "Oesophageal and junctional cancer: NICE NG83, current recommendations",
+  "src": "NICE NG83 (2018, reviewed May 2026)",
+  "tag": "drug"
+ },
+ {
+  "q": "Describe the ESOPEC trial design and regimens.",
+  "a": "- German phase 3, open-label; **438** resectable oesophageal/GOJ **adenocarcinoma** (cT1 N+ or cT2-4a)\n- **FLOT**: 4 cycles before + 4 after: 5-FU 2600, leucovorin 200, oxaliplatin 85, docetaxel 50 mg/m²\n- **CROSS**: carboplatin **AUC 2** + paclitaxel **50 mg/m²** weekly ×5 with **41.4 Gy in 23 fractions**\n- Primary: overall survival",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "Hoeppner NEJM 2025 (abstract; ASCO Post)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the ESOPEC results?",
+  "a": "- 3-year OS **57.4% vs 50.7%**, **HR 0.70**; median **66 vs 37 months**; 5-year **50.6% vs 38.7%**\n- 3-year PFS 51.6% vs 35.0%\n- pCR **16.8% vs 10.0%**; 90-day mortality **3.1% vs 5.6%**\n- Grade ≥3 AEs 58.0% vs 50.0%\n- Full dose completed **87.3% vs 67.7%**",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "Hoeppner NEJM 2025; checked vs PubMed abstract 3 Dec 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the limitations of ESOPEC to quote in a viva?",
+  "a": "- **Open label**\n- **CROSS arm underperformed** (lower completion and pCR than earlier trials)\n- **No adjuvant nivolumab** after CROSS (CheckMate 577 reported after design)\n- **Adenocarcinoma only** – says nothing about SCC\n- NICE June 2025 kept both options",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "ESOPEC reports; NICE surveillance 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe CheckMate 577 and its results.",
+  "a": "- 794 stage II/III oesophageal/GOJ (SCC or adeno), neoadjuvant CRT, **R0 with residual disease**; 2:1 nivolumab vs placebo up to 1 year\n- DFS median **22.4 vs 11.0 months**, **HR 0.69**\n- Final OS: **51.7 vs 35.3 months, HR 0.85, p=0.11 – not significant**\n- Grade 3–4 TRAEs 13% vs 6%\n- UK: **NICE TA746** recommends",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "Kelly NEJM 2021 (abstract); JCO 2025 conf abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "Which subgroups appeared to benefit from adjuvant nivolumab in CheckMate 577?",
+  "a": "Exploratory OS HRs:\n- **Oesophageal 0.69** vs **GOJ 1.14**\n- **PD-L1 CPS ≥1: 0.79** vs **CPS <1: 1.40**\n- Viva: **DFS doubled, OS improvement not significant**",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "CancerNetwork report (secondary)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the SANO trial and its 2-year results.",
+  "a": "- **Stepped-wedge cluster-randomised non-inferiority**, 12 Dutch hospitals\n- **309** with **clinical complete response** after neoadjuvant CRT: 198 surveillance, 111 surgery; ~3/4 adeno\n- 2-year OS (mITT) **74% vs 71%** – **non-inferior**\n- Median DFS **35 vs 49 months**; better short-term QoL\n- Caveats: not individually randomised; short follow-up",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "van der Wilk Lancet Oncol 2025 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the RAMIE trial.",
+  "a": "- **Robot vs thoracoscopic MIE** for **SCC**; 362; six high-volume Chinese centres\n- 5-year OS **69.4% vs 56.2%**, **HR 0.71** – non-inferior (superiority exploratory)\n- Early: shorter operation; more thoracic nodes; **left RLN node dissection 79.5% vs 67.6%**; leak 12.2% vs 11.3%\n- **Not robot vs open**; generalising to Western adeno uncertain",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "RAMIE Lancet Gastroenterol Hepatol 2026; Yang Ann Surg 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What is known about the 2025 AATS expert consensus on oesophageal and GOJ cancer surgery?",
+  "a": "- International panel; modified Delphi; **23 recommendations** with ACC/AHA-style class and level\n- Areas: early adeno, locally advanced adeno, SCC\n- Key questions: **endoscopic vs oesophagectomy for pT1bN0 adeno**; **periop chemo vs CRT**; **observation vs surgery after CRT for SCC**; biomarkers\n- **Full text not read** – no statements given",
+  "sec": "2025 AATS expert consensus on surgery for oesophageal and GOJ cancer: what could be confirmed",
+  "src": "Molena JTCVS 2025, abstract only",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did SANO show at five years?",
+  "a": "- Median follow-up **76 months**\n- 5-year OS **50% surveillance vs 54% surgery**, HR 1.17, p=0.46\n- **Distant spread 46% vs 29%** (sHR 2.04, p<0.01)\n- Surveillance arm: 51% regrowth; 32% sustained cCR; **43% never had oesophagectomy**\n- Delayed surgery: similar complications and mortality",
+  "sec": "SANO at five years (ESMO 2026) and the case for surgery from a decision model",
+  "src": "ESMO 2026 LBA78 via OncLive/OncoDaily (secondary)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the JAMA Surgery 2026 Markov model conclude about surveillance versus surgery after cCR?",
+  "a": "- Fit 60-year-old, cT3 N1, cCR\n- 5 years: surgery **1.74 vs 1.34 QALYs** (+0.40, ~4.8 months)\n- 2 years: surveillance ahead by ~15 quality-adjusted days\n- Surveillance favoured only if recurrence risk **<43%**, **>94%** of recurrences local and resectable, or large QoL cost of surgery",
+  "sec": "SANO at five years (ESMO 2026) and the case for surgery from a decision model",
+  "src": "JAMA Surg 2026 Markov model, abstract via INCa",
+  "tag": "trial"
+ },
+ {
+  "q": "How would you answer a viva question on active surveillance after a clinical complete response?",
+  "a": "- **Option** for a patient with cCR after CROSS who accepts a **higher risk of distant spread**\n- **Oesophagectomy remains standard for fit patients** wanting best long-term survival\n- Surveillance suits **high surgical risk** or those valuing avoiding surgery\n- Caveats: 5-year analyses secondary; more PET-CT in surveillance arm\n- Next: SANO-3 (nivolumab), TNT-OES-2",
+  "sec": "SANO at five years (ESMO 2026) and the case for surgery from a decision model",
+  "src": "SANO 5-year reports; JAMA Surg 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "How do H2 antagonists and PPIs act on the parietal cell?",
+  "a": "- Gastrin → ECL cells release **histamine** → **H2 receptor** → cAMP → protein kinase A moves **H+/K+ ATPase** to the membrane\n- **H2 antagonist**: reversible competitive block; reduces basal and stimulated secretion\n- **PPI**: blocks the **proton pump**, the final common step – **most potent**",
+  "sec": "Acid suppression: H2 receptor antagonists and proton pump inhibitors, NICE CG184, and stress ulcer prophylaxis (SUP-ICU and REVISE)",
+  "src": "StatPearls PPI, omeprazole, H2 blockers (secondary)",
+  "tag": "drug"
+ },
+ {
+  "q": "Compare the pharmacology of PPIs and H2 antagonists.",
+  "a": "- **PPI**: **prodrug activated by acid**; omeprazole binds **irreversibly**; t½ 0.5–1 h but effect ~**72 h**; take **before food**; rebound hypersecretion on stopping; CYP2C19\n- **H2RA**: relief within ~60 min, lasts 4–10 h; **tachyphylaxis within 7–14 days**; reduce dose if CrCl <50 (cimetidine <30); **cimetidine potent CYP450 inhibitor**",
+  "sec": "Acid suppression: H2 receptor antagonists and proton pump inhibitors, NICE CG184, and stress ulcer prophylaxis (SUP-ICU and REVISE)",
+  "src": "StatPearls (secondary)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the adverse effects of PPIs and H2 antagonists?",
+  "a": "- **PPI**: **hypomagnesaemia**, **C. difficile**, possibly pneumonia, B12 and iron deficiency, fundic gland polyps; dementia/kidney links unconfirmed\n- **H2RA**: headache, **delirium** (renal/hepatic/elderly, cimetidine), QT rarely; **cimetidine: gynaecomastia, impotence**\n- Ranitidine withdrawn (carcinogen contamination)",
+  "sec": "Acid suppression: H2 receptor antagonists and proton pump inhibitors, NICE CG184, and stress ulcer prophylaxis (SUP-ICU and REVISE)",
+  "src": "StatPearls (secondary)",
+  "tag": "complication"
+ },
+ {
+  "q": "What does NICE CG184 recommend for GORD treatment and fundoplication?",
+  "a": "- GORD: **full-dose PPI 4 or 8 weeks**; then lowest effective dose\n- H2RA if PPI response inadequate\n- After stricture dilatation: **long-term full-dose PPI**\n- Severe oesophagitis: full-dose PPI 8 weeks\n- **1.10.1**: consider **laparoscopic fundoplication** for **proven acid reflux** responding to acid suppression when the patient doesn't want or can't tolerate long-term treatment",
+  "sec": "Acid suppression: H2 receptor antagonists and proton pump inhibitors, NICE CG184, and stress ulcer prophylaxis (SUP-ICU and REVISE)",
+  "src": "NICE CG184 (summarising tool)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe SUP-ICU and its results.",
+  "a": "- 3,298 acute ICU patients with ≥1 bleeding risk; **pantoprazole 40 mg IV** vs placebo\n- 90-day mortality **31.1% vs 30.4%** (RR 1.02) – no difference\n- Clinically important GI bleeding **2.5% vs 4.2%**\n- Pneumonia or C. diff **16.8% vs 16.9%**",
+  "sec": "Acid suppression: H2 receptor antagonists and proton pump inhibitors, NICE CG184, and stress ulcer prophylaxis (SUP-ICU and REVISE)",
+  "src": "Krag NEJM 2018; checked vs PubMed abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe REVISE and its results.",
+  "a": "- 4,821 **invasively ventilated** patients; pantoprazole 40 mg IV vs placebo\n- Important upper GI bleeding **1.0% vs 3.5%**, **HR 0.30**; **NNT 40**\n- Mortality **29.1% vs 30.9%**, HR 0.94 – no difference\n- VAP 23.2% vs 23.8%; C. diff 1.2% vs 0.7% (NS)\n- Cardiac surgery: EACTS 2024 **PPI over H2 blocker (I B)**",
+  "sec": "Acid suppression: H2 receptor antagonists and proton pump inhibitors, NICE CG184, and stress ulcer prophylaxis (SUP-ICU and REVISE)",
+  "src": "Cook NEJM 2024; checked vs PubMed abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ESMO 2026 recommend for perioperative treatment of locally advanced oesophagogastric adenocarcinoma?",
+  "a": "- Prefers **durvalumab + perioperative FLOT, then durvalumab** [I, A] (**MATTERHORN**: 2-year EFS **67.4% vs 58.5%**, HR 0.71; pCR **19.2% vs 7.2%**)\n- FLOT alone if durvalumab unavailable [I, A]\n- CROSS-type CRT if FLOT unsuitable\n- NICE **TA1160** (June 2026): durvalumab + FLOT an option for gastric/GOJ adeno",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ESMO 2026 via OncoDaily (secondary); NICE TA1160",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2026 say about adjuvant nivolumab, surgery after cCR in SCC, and follow-up?",
+  "a": "- Adjuvant nivolumab after R0 with residual disease: **squamous [I, A]**; PD-L1+ adeno after CRT [I, B]\n- **SCC: surgery after CROSS even with apparent cCR [I, A]**; definitive CRT only if unresectable or declined [III, B]\n- Follow-up: **3-monthly for 2 years**, then 6-monthly to ≥5 years [IV, B]",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ESMO 2026 via OncoDaily (secondary only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "In the oesophageal cancer viva, what tests change management and what do they show?",
+  "a": "- **Barium first** (maps stricture)\n- **OGD** with 6–8 biopsies: distance (cricopharyngeus 15, arch 25, LOS 40 cm), length, Barrett's\n- **PET-CT >90% accurate for distant disease**, weak for T, peritumoral nodes, brain\n- **EUS**: best T and N; FNA node >1 cm, round, hypoechoic\n- **Staging laparoscopy** for T3 or N+ with feeding jejunostomy – **no gastrostomy**",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the stage-directed treatment of oesophageal adenocarcinoma in the TSRA viva, and the current position?",
+  "a": "- HGD/T1a/selected superficial T1b: **EMR then ablate** (NICE NG231: **T1b fit → oesophagectomy**, esp. LVI or SM >500 µm)\n- cT1b–T2 N0 low risk (**<2 cm**, well diff): **oesophagectomy first**\n- cT1b–T2 N+ or cT3–T4a: neoadjuvant, restage PET-CT **4–6 weeks**, resect\n- Book prefers CRT; current: NICE both; ESMO durvalumab + FLOT",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell); NICE NG231, TA1160",
+  "tag": "viva"
+ },
+ {
+  "q": "What nodal risk does each T stage carry in oesophageal cancer, per the TSRA viva?",
+  "a": "- **T1a: under 3%**\n- **T1b: about 25%** (Atlas ~20%)\n- **T2: 25–50%**\n- **T3: 75–80%**\n- Positive deep EMR margin = at least T1b → complete staging",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell); FRCS Atlas draft",
+  "tag": "number"
+ },
+ {
+  "q": "How do you choose conduit, route and margin for oesophagectomy in the viva?",
+  "a": "- Conduit: **stomach on right gastroepiploic** (one anastomosis); **left colon on ascending left colic** (CTA, colonoscopy; three anastomoses); **jejunum** Roux after gastrectomy\n- Route: **posterior mediastinum** immediate; **substernal** delayed\n- Margin: ideally **5 cm**, above all clear of Barrett's\n- No approach has a survival advantage – **name the one you do**",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the key operative steps and hazards of transhiatal and Ivor Lewis oesophagectomy in the viva?",
+  "a": "- **Transhiatal**: keep a **replaced left hepatic** (divide left gastric beyond it); Kocher until pylorus reaches hiatus; blunt dissection on wall (behind can bleed >1 L; front: trachea, left atrium); left neck\n- **Ivor Lewis**: right thoracotomy **6th/7th space**; clip aorto-oesophageal branches; ligate duct en masse if injured; divide azygos",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell)",
+  "tag": "viva"
+ },
+ {
+  "q": "What do you do when a tumour is found unresectable at oesophagectomy?",
+  "a": "- On **membranous trachea** at thoracotomy, or **liver deposit** on frozen section: **stop; palliate**\n- Fixed to **right inferior pulmonary vein after abdomen done**: committed – substernal pull-up, exclusion, or shave and clip; all **R2**\n- Resectable T4a: pleura, pericardium, azygos, diaphragm, peritoneum\n- Coeliac nodes are **regional, not M1**",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage a septic ventilated patient on day 4 after Ivor Lewis oesophagectomy?",
+  "a": "- **Leak or necrosis until proved otherwise**\n- **Scope at the bedside or in theatre, not CT**\n- **Black conduit**: resect via chest, remnant back to abdomen, **cervical oesophagostomy, gastrostomy, jejunostomy**, close hiatus (staged if unstable)\n- Neck leak day 4 after transhiatal: **open wound at bedside**, antibiotics/antifungal, keep feeding",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell)",
+  "tag": "viva"
+ },
+ {
+  "q": "How are high or upper oesophageal SCCs managed, and how is malignant dysphagia relieved?",
+  "a": "- SCC at **23 cm**: above 25 cm needs a neck anastomosis → **McKeown**; bronchoscopy first\n- Within **5 cm of cricopharyngeus (~20 cm)**: **definitive CRT**\n- Can't swallow saliva: dilatation, laser, PDT, brachytherapy or **stent** (migrates as tumour shrinks); jejunostomy\n- **Don't stent airway and oesophagus together** for fistula",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the pearls from the oesophageal cancer viva and where do the notes differ?",
+  "a": "- **Stage completely**; look for unresectability first\n- Tumour extent picks conduit and operation\n- Most aren't resectable: know palliation, leak, necrosis, stricture\n- Differences: chapter prefers CRT (NICE both; ESMO FLOT+durva); chapter resects all adeno cCR (SANO); EUS selective (NICE); no routine imaging follow-up (NICE); ESMO 2026 still recommends surgery for SCC cCR",
+  "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
+  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell); NICE NG83; ESMO 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "In the reflux viva, what does each pre-fundoplication test decide?",
+  "a": "- **OGD**: normal in up to **70%** of GORD; biopsy anything abnormal\n- **Barium** if dysphagia: hernia, stricture, **short oesophagus** (hernia >5 cm or stricture)\n- **pH: gold standard**; DeMeester **>14.7**; heartburn or hernia alone doesn't prove GORD\n- **Manometry**: peristalsis must be normal before a full wrap (amplitude <30 mmHg low) → **partial vs complete**",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios ch. 22 (Ellis, Reddy)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the indications for antireflux surgery in the TSRA reflux viva?",
+  "a": "- **Symptoms despite high-dose twice-daily PPI** (commonest)\n- Cost or not wanting lifelong tablets\n- **Severe/ulcerative oesophagitis** persisting after 6–8 weeks bd PPI\n- Complications: **peptic stricture, Barrett's, recurrent aspiration, unexplained ILD**\n- NICE CG184: proven reflux **responding** to PPI but patient doesn't want long-term treatment",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clin Scen ch. 22; NICE CG184",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the key steps of a laparoscopic Nissen fundoplication from the viva.",
+  "a": "- Keep peritoneum on both crura (sutures through bare muscle tear out)\n- Mobilise until **2–3 cm** lies in the abdomen without tension; else **Collis**; keep both vagi\n- Divide upper short gastrics; close crura posteriorly\n- **Shoe-shine** the fundus; wrap over **51–60 Fr bougie**, 3 sutures (2 cm) or 4 (3 cm)\n- **Wrap the oesophagus, not the cardia**",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clin Scen ch. 22",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage dysphagia on day 1, a splenic tear, or recurrent heartburn after fundoplication?",
+  "a": "- **Splenic tear**: pressure + haemostat; persistent → convert, suture, splenectomy if needed\n- **Tight wrap** over adequate bougie: oedema – liquids and wait (up to 3 months), then dilate; no/small bougie → early redo\n- Day 3 fever and peritonism after energy division: **re-explore** (thermal injury)\n- **Recurrence at 2 years**: repeat work-up; slipped wrap from **short oesophagus** needed a Collis",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clin Scen ch. 22",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the current NICE NG231 guidance on Barrett's surveillance and dysplasia?",
+  "a": "- Non-dysplastic: **long-segment (≥3 cm) every 2–3 years**; **short-segment with IM every 3–5 years**; none for short-segment without IM at 2 endoscopies\n- **LGD** at 2 endoscopies, confirmed by two pathologists: **offer RFA**\n- **HGD**: endoscopic resection of visible lesions, then ablation\n- Surveillance **continues after a wrap**\n- Book: 3–5 years for all; LGD 6–12 months",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "NICE NG231 (checked 18 Dec 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are benign oesophageal lesions classified by layer on EUS?",
+  "a": "- **Mucosa**: web, Schatzki ring, papilloma, adenoma\n- **Submucosa**: granular cell (pale), fibrovascular polyp, lymphangioma (yellow), haemangioma (red-blue)\n- **Muscularis (layer 4)**: **leiomyoma**\n- **Extraluminal**: inclusion cyst near carina; duplication cyst\n- Heterogeneous echo, especially >4 cm: suspicious",
+  "sec": "Viva case: oesophageal leiomyoma and other benign tumours (TSRA Clinical Scenarios ch. 23)",
+  "src": "TSRA Clinical Scenarios ch. 23 (Al Ayoubi, Parekh)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the book and current position on biopsy of a suspected oesophageal leiomyoma?",
+  "a": "- **Book**: **no forceps biopsy or FNA** – too little tissue to separate from leiomyosarcoma; scar hampers enucleation; haemangiomas bleed\n- **ESGE 2022**: tissue diagnosis if GIST features and **>20 mm**, high-risk stigmata or treatment planned; EUS-FNB or mucosal incision biopsy\n- No surveillance for clear-cut asymptomatic leiomyoma",
+  "sec": "Viva case: oesophageal leiomyoma and other benign tumours (TSRA Clinical Scenarios ch. 23)",
+  "src": "TSRA Clin Scen ch. 23; ESGE 2022",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a distal oesophageal leiomyoma enucleated?",
+  "a": "- **Left VATS or thoracotomy** (mid: right; cervical: left neck)\n- Sling oesophagus; find tumour by palpation or **endoscopic transillumination**\n- Split longitudinal muscle; tumour grey-white, smooth, encapsulated\n- **Intraoperative OGD** protects mucosa, leak test under saline\n- Close muscle loosely; **buttress** if long myotomy; mucosal tear: two layers + flap\n- ESGE: STER for lesions up to ~35 mm",
+  "sec": "Viva case: oesophageal leiomyoma and other benign tumours (TSRA Clinical Scenarios ch. 23)",
+  "src": "TSRA Clin Scen ch. 23; ESGE 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pearls of the benign oesophageal tumour viva?",
+  "a": "- Leiomyoma ~**75%** of benign tumours; muscularis propria, distal two thirds; malignant change rare\n- Swallow: **smooth concave defect**; OGD normal mucosa; EUS homogeneous\n- **Difficult enucleation may mean sarcoma**; leiomyosarcoma needs oesophagectomy\n- Small (<2 cm) mucosal/submucosal polypoid: endoscopic resection\n- Cyst compressing airway: needle decompression then enucleation",
+  "sec": "Viva case: oesophageal leiomyoma and other benign tumours (TSRA Clinical Scenarios ch. 23)",
+  "src": "TSRA Clin Scen ch. 23",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the key diagnostic findings in achalasia, and what is the cancer trap?",
+  "a": "- CXR: fluid-filled oesophagus, **no gastric bubble**\n- **Always scope first**: pseudoachalasia and candida\n- Barium: bird's beak, air-fluid level\n- Manometry: **absent LES relaxation is essential**\n- 72-year-old with bird's beak and weight loss = **cancer until proved otherwise**; long-standing achalasia → squamous cancer",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios ch. 24 (Polomsky, Force)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the laparoscopic Heller myotomy with Dor fundoplication from the viva.",
+  "a": "- Accessory/replaced left hepatic: **clip, wait 15–30 min**; divide only if lobe doesn't discolour\n- Keep anterior vagus; **no posterior dissection for a Dor**\n- Over **45–50 Fr bougie**: myotomy **4–5 cm up oesophagus, 2–3 cm onto stomach**; peel 40–50% of circumference\n- **OGD**: completeness and leak test\n- Dor: fundus to left then right muscle edges, top stitches through each crus",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clin Scen ch. 24",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage a mucosal hole during Heller myotomy, and recurrent dysphagia afterwards?",
+  "a": "- Mucosal hole (~**7%**): absorbable suture, **Dor over it**, check with OGD; NBM 3–5 days then contrast; leak → NG, stent or reoperation\n- Recurrent dysphagia: OGD, barium, manometry; incomplete/scarred myotomy → toxin, dilation, **redo myotomy** or oesophagectomy\n- Botox in surgical candidates: avoid (fibrosis raises perforation risk)",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clin Scen ch. 24",
+  "tag": "viva"
+ },
+ {
+  "q": "What does Chicago Classification v4.0 change about motility diagnoses?",
+  "a": "- Achalasia: raised median **IRP** + **100% failed peristalsis** (I); + ≥20% panoesophageal pressurisation (II); + ≥20% spastic swallows (III)\n- DES: normal IRP, **≥20% premature** swallows\n- Hypercontractile: ≥20% hypercontractile swallows\n- IEM: **>70% ineffective** or ≥50% failed\n- **'Nutcracker' and 'hypertensive LES' dropped**",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "Chicago v4.0 (Yadlapati 2021), checked 18 Dec 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What do UEG/ESNM 2020 and ESGE 2020 say about achalasia treatment and POEM?",
+  "a": "- **Pneumatic dilation, Heller + antireflux, and POEM comparable** – choose by patient, preference, expertise (strong)\n- Botox for unfit; oesophagectomy last resort; no routine cancer surveillance\n- POEM vs Heller **83% vs 81.7%**, oesophagitis **44% vs 29%**; POEM vs dilation **92% vs 54%**\n- Book: Heller best, dilation rarely durable",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "UEG/ESNM 2020; ESGE 2020 (Weusten)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the four principles of managing Boerhaave perforation?",
+  "a": "1. **Stop further soiling** (primary repair > stent > drainage)\n2. **Debride and drain** pleura and mediastinum\n3. **Broad antibiotics + antifungal** at once\n4. **Feeding**\n- Operate **within 24 h**; mortality **10–20%** even with prompt care\n- Pleural amylase or food in the drain is diagnostic",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios ch. 25 (Krause, Carr)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe primary repair of a distal Boerhaave tear.",
+  "a": "- DLT; **OGD first** (site, distal obstruction, tissue)\n- **Left posterolateral thoracotomy, 7th space**; harvest intercostal flap on entry\n- Extend myotomy until **whole mucosal tear seen**; debride\n- Mucosa interrupted absorbable over **≥45 Fr** bougie/scope; muscle non-absorbable\n- Fix distal obstruction; **buttress**; leak test; drains incl. beside repair",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clin Scen ch. 25",
+  "tag": "viva"
+ },
+ {
+  "q": "When is a stent with VATS drainage suitable for Boerhaave, and what are the trade-offs?",
+  "a": "- Tissue will take radial force; hole **under half the circumference**; **≥2 cm landing zone** above and below\n- Then VATS debridement on the appropriate side\n- Similar morbidity/mortality to open, shorter stay, but **many more readmissions** over 6 months\n- Across GOJ: reflux; at/above 25 cm: throat sensation",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clin Scen ch. 25",
+  "tag": "viva"
+ },
+ {
+  "q": "How does management of oesophageal perforation change with late diagnosis, distal obstruction or level?",
+  "a": "- **48 h late**: still repair or stent if feasible; otherwise **T-tube** controlled fistula + decortication; exclusion only if non-viable\n- **Distal obstruction**: must be relieved (repair hernia; myotomy on opposite wall)\n- **Cervical**: left neck, drain prevertebral space; often no repair\n- **Mid**: right thoracotomy; side of leak or effusion otherwise",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clin Scen ch. 25",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the STS 2026 consensus change for Boerhaave diagnosis and treatment?",
+  "a": "- **CT oesophagram** supported by \"strong data\" (book: water-soluble swallow the test of choice)\n- Delay **beyond 24 h** raises morbidity and mortality\n- **Endoscopic therapy for stable** patients; surgery for unstable or complex\n(News release only; statements not read)",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "STS 2026 consensus, news release only",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who should have open rather than transoral treatment of Zenker's diverticulum (book), and what does ESGE 2020 now suggest?",
+  "a": "- Book: **open** for stiff jaw, cervical kyphosis, prominent orbital arch, pouch **<3 cm** or **>8–9 cm**; narrow neck + large pouch suits stapling\n- **ESGE 2020**: **flexible endoscopic treatment** over open for any size (weak, low); complete cricopharyngeal myotomy (strong); Z-POEM research only\n- Success 82–87% endoscopic vs 94–96% open",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clin Scen ch. 26 (Anciano, Shende); ESGE 2020",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the open operation for Zenker's diverticulum.",
+  "a": "- **Left oblique incision** hyoid to above clavicle; SCM and carotid lateral; divide omohyoid, middle thyroid vein\n- **No medial retractors** (RLN in groove)\n- Pouch freed over **36–44 Fr** bougie\n- Myotomy **≥4 cm down, 2 cm up**\n- <2 cm: myotomy alone; larger: staple/excise (fistula up to 25%) or **suspend to prevertebral fascia**",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clin Scen ch. 26",
+  "tag": "viva"
+ },
+ {
+  "q": "How is an epiphrenic diverticulum managed in the viva?",
+  "a": "- Pulsion pouch over a **motility disorder**: manometry, pH, OGD, CT\n- Myotomy **90–180° from the neck**, from above the pouch to beyond non-relaxing segment\n- >1 cm onto stomach: **partial wrap**\n- Right-sided/high: **right chest**; low/small/left: left chest or abdomen\n- Big or narrow-necked: staple over **50–54 Fr**, cover, myotomy ≥90° away",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clin Scen ch. 26",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a mid-oesophageal traction diverticulum with bleeding managed?",
+  "a": "- **True** diverticulum from **histoplasmosis or TB**\n- Bleeding: erosion or fistula → **CT angiogram**; airway fistula/bronchiectasis → plan lung resection\n- **Right thoracotomy 5th/6th space** (VATS if uncomplicated); intercostal flap\n- Myotomy **≥1 cm beyond the neck**, 90–180° away; live tissue between airway repair and oesophagus",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clin Scen ch. 26",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the features of a giant paraoesophageal hernia and its work-up?",
+  "a": "- **Giant: >50%** of stomach in chest (chapter)\n- **Cameron lesions** → occult anaemia; breathlessness wrongly blamed on age\n- **Contrast study** main test; **OGD before every repair**; manometry/pH optional\n- Fit and symptomatic → repair **within weeks** (acute results clearly worse)",
+  "sec": "Viva case: giant paraoesophageal hernia, elective and strangulated (TSRA Clinical Scenarios ch. 27)",
+  "src": "TSRA Clinical Scenarios ch. 27 (Carrott, Kozower)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe laparoscopic giant paraoesophageal hernia repair from the viva.",
+  "a": "- Incise sac on right crus leaving peritoneum; **evert and dissect sac**, keep vagi, avoid pleura (capnothorax → pigtail)\n- **Excise the sac**\n- Close crura from behind over **54–56 Fr**, 0 braided non-absorbable\n- **<2 cm** tension-free abdominal oesophagus → **Collis**\n- **Dor** with neo-fundus; consider gastropexy",
+  "sec": "Viva case: giant paraoesophageal hernia, elective and strangulated (TSRA Clinical Scenarios ch. 27)",
+  "src": "TSRA Clin Scen ch. 27",
+  "tag": "viva"
+ },
+ {
+  "q": "What if the hiatus will not close at paraoesophageal hernia repair, and what is current mesh guidance?",
+  "a": "- Book: **biologic or absorbable mesh** (not polypropylene – erosion); close anteriorly; open a pleura; lower pneumoperitoneum\n- **SAGES**: **no recommendation for or against mesh** in types II–IV – shared decision\n- SAGES: fundoplication with repair (conditional); watch truly asymptomatic hernias",
+  "sec": "Viva case: giant paraoesophageal hernia, elective and strangulated (TSRA Clinical Scenarios ch. 27)",
+  "src": "TSRA Clin Scen ch. 27; SAGES guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you manage an acute gastric volvulus with ischaemia?",
+  "a": "- Can't vomit, NG coils in chest, febrile, hypotensive; OGD patchy ischaemia → **operate now**\n- No necrosis: **reduce and gastropexy**, ICU, scope later\n- Partial necrosis: resect, Billroth II or Roux\n- Most of stomach: **Roux-en-Y**\n- Distal oesophagus too: **bipolar exclusion**, drain stump, jejunostomy, delayed substernal colon",
+  "sec": "Viva case: giant paraoesophageal hernia, elective and strangulated (TSRA Clinical Scenarios ch. 27)",
+  "src": "TSRA Clin Scen ch. 27",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the recurrence rates and options after failed paraoesophageal hernia repair?",
+  "a": "- Recurrence **15–50%** (chapter), more after laparoscopic than transthoracic; ch. 39: <15%, similar by approach\n- Fourth recurrence: offer **oesophagectomy** or **Roux-en-Y near-oesophagojejunostomy**\n- BMI 39 + diabetes: **repair + Roux-en-Y gastric bypass**\n- Bochdalek/Morgagni defect: close primarily or PTFE",
+  "sec": "Viva case: giant paraoesophageal hernia, elective and strangulated (TSRA Clinical Scenarios ch. 27)",
+  "src": "TSRA Clin Scen ch. 27; TSRA ch. 39",
+  "tag": "viva"
+ },
+ {
+  "q": "How is oesophageal atresia with distal fistula diagnosed, and what work-up is needed?",
+  "a": "- Choking, coughing, cyanosis at first feed; **NG stops at 10 cm** and curls\n- **Air in stomach = distal fistula**; gasless abdomen + polyhydramnios = pure atresia\n- **Echo in all** (heart lesion and **arch side**), renal US, karyotype (trisomy 13/18: no surgery)\n- Half have other anomalies (VACTERL)",
+  "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "src": "TSRA Clinical Scenarios ch. 89 (Sarkeshik, Rahm)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the Spitz groups and the pre-operative management of OA/TEF?",
+  "a": "- **I**: >1,500 g, no major heart disease; **II**: <1,500 g **or** major heart disease; **III**: both\n- Head up 30–45°; sump tube in pouch; antibiotics\n- Distended stomach with ventilation failure: **emergency gastrostomy**, then emergency fistula ligation if still unstable\n- Early repair now if **>~1,200 g**, no pneumonia or major anomaly",
+  "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "src": "TSRA Clin Scen ch. 89",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the repair of OA with distal TEF in the viva.",
+  "a": "- Bronchoscope; **right posterolateral thoracotomy 4th/5th space** (left arch); **extrapleural**\n- Divide azygos; keep vagus; sling distal oesophagus\n- Divide fistula; close trachea with interrupted absorbable (chapter: **small cuff**; TSRA ch. 33: **flush**)\n- Single-layer **5-0 Vicryl** end-to-end; NG passed before completion; drain away from join",
+  "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "src": "TSRA Clin Scen ch. 89; TSRA ch. 33",
+  "tag": "viva"
+ },
+ {
+  "q": "What does ERNICA say about arch side, fistula and long-gap oesophageal atresia?",
+  "a": "- Right descending aorta: **right-sided approach still first option** (76.9%) – book said left thoracotomy\n- Transfixing suture of fistula; routine transanastomotic tube; no routine drain or contrast study\n- **Long gap**: no intra-abdominal air presumed long gap; **≥3 vertebral bodies**; delayed primary anastomosis at **2–3 months**; **avoid bougienage** and cervical oesophagostomy",
+  "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "src": "ERNICA consensus (Dingemann), checked 18 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you sequence cardiac and oesophageal surgery in a baby with OA and congenital heart disease?",
+  "a": "- Duct-dependent lesion on prostaglandin, stable: **repair oesophagus first**\n- Hypoperfused: resuscitate on prostaglandin then repair\n- Cardiac first only if stability can't be reached (rarely)\n- High pulmonary flow lesions: early oesophageal repair while PVR still high",
+  "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "src": "TSRA Clin Scen ch. 89",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the leak and late complications after OA repair?",
+  "a": "- Minor leak (**15–20%**): drainage, antibiotics, TPN, PPI\n- Major disruption: drain, gastrostomy, take down, oesophagostomy\n- Late: **stricture ~30%**, **reflux ~40%** (TSRA ch. 33: 25%), universal distal dysmotility, tracheomalacia\n- **Nissen fails often** – consider jejunal feeding and decide later",
+  "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "src": "TSRA Clin Scen ch. 89",
+  "tag": "viva"
+ }
+]

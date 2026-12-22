@@ -1,0 +1,604 @@
+[
+{
+"q": "What is the epidemiology of patent ductus arteriosus?",
+"a": "- **5–10%** of congenital heart defects; female:male **2:1**\n- Term: ~1% open at 1 month, 0.05% at 2 months; most open at 2 months will not close\n- Up to **50%** in ELBW (<1000 g) preterm infants\n- Associations: prenatal ACE inhibitors, congenital rubella, neonatal sepsis in preterms",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91 (read in full)",
+"tag": "number"
+},
+{
+"q": "What is the embryological origin of a left-arch ductus and how does it relate to the recurrent laryngeal nerves?",
+"a": "- Persistent **left 6th arch**: aortic end distal to left subclavian, pulmonary end at MPA/LPA junction\n- **Left RLN loops round the duct**\n- Right 6th arch disappears and there is no 5th, so the **right RLN loops round the right 4th arch (subclavian)**",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "anatomy"
+},
+{
+"q": "What keeps the ductus open in utero and what closes it after birth?",
+"a": "- **In utero:** low O2 saturation and placental prostaglandins (mainly **PGE2**)\n- **After birth:** PVR falls, SVR rises, shunt becomes L→R; smooth muscle contracts with higher O2 and lower prostaglandins (placenta gone, lung degradation)\n- Preterm: lung disease lowers O2; ducts more prostaglandin-responsive (different COX enzymes)",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "physiology"
+},
+{
+"q": "What are the consequences of a PDA in a preterm infant, and the untreated mortality?",
+"a": "- Prolonged ventilation, pulmonary haemorrhage, BPD\n- **Diastolic steal:** renal hypoperfusion, intestinal ischaemia, **NEC**, reduced cerebral perfusion, more IVH\n- Untreated: ~**30%** mortality in first year (significant PDA); ~**60%** by age 60 (less significant)\n- Long term: endocarditis, HF, pulmonary vascular disease",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "complication"
+},
+{
+"q": "How does a PDA present and what are the signs and echo findings?",
+"a": "- Shunt in systole and diastole → early HF, faster PH\n- **Continuous machinery murmur** at LUSE; wide pulse pressure; hyperdynamic precordium\n- TTE: **retrograde descending aortic diastolic flow**; R→L or bidirectional suggests PH\n- Before surgery define arch anatomy (sets approach), associated defects, LV function",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "decision"
+},
+{
+"q": "How is PDA shunt size graded by Qp:Qs?",
+"a": "- **Small:** <1.5:1\n- **Moderate:** 1.5–2.2:1\n- **Large:** >2.2:1",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "classification"
+},
+{
+"q": "What is the medical treatment of a PDA in a preterm infant?",
+"a": "- HF: diuretics, inotropes, afterload reduction; limit PVR fall (spontaneous ventilation, avoid extra O2, more PEEP, permissive hypercapnia)\n- COX inhibitors (indomethacin = ibuprofen); often ineffective at term; IV paracetamol full 7-day course\n- **Indomethacin 0.1–0.2 mg/kg 12-hourly, up to 3 doses**: closure **60–80%**; 40% chance a later course works\n- Side effects: renal injury, NEC; contraindicated in renal impairment or ICH",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "drug"
+},
+{
+"q": "What are the indications for PDA closure in preterm and term infants, and when is it contraindicated?",
+"a": "- **Preterm:** surgery if medical closure fails/contraindicated; NICU bedside, left thoracotomy, external clip\n- **Term:** symptomatic → prompt; asymptomatic → elective at **1–2 years**\n- Indicated for moderate/large ducts with symptoms, LV overload or reversible PH; also to reduce endocarditis and PH\n- Catheter PVR study if cyanosis or bidirectional shunt; **contraindicated if PVR does not fall with O2 or NO**",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "decision"
+},
+{
+"q": "What are the surgical and endovascular techniques for PDA closure?",
+"a": "- **Surgical:** thoracotomy, sternotomy or VATS; clip, ligation, or double ligation and division; protect phrenic and left RLN\n- **Endovascular:** coils for ducts **<3 mm**; occluders **>3 mm**; approved **>6 months and 6 kg**; closure 85–98% at 1 y; short wide ducts embolise\n- Adults: calcified duct bleeds; sternotomy may be needed for possible DHCA",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "technique"
+},
+{
+"q": "What are the complications and outcomes of PDA closure?",
+"a": "- Left RLN injury (**up to 25%** of preterm infants on laryngoscopy), bleeding, chylothorax, coarctation\n- Antibiotic prophylaxis after **transcatheter** closure, not after surgical ligation\n- Mortality rare except low-birthweight very preterm (~**20%** hospital mortality)",
+"sec": "Patent ductus arteriosus (TSRA ch. 91)",
+"src": "TSRA Review 3rd ed., ch. 91",
+"tag": "complication"
+},
+{
+"q": "What are the types of atrial septal defect and their frequencies?",
+"a": "- **PFO:** up to 30% of normal hearts; not a true ASD\n- **Secundum 80%:** in fossa ovalis\n- **Primum 10%:** AV canal spectrum, anterior mitral cleft, abnormal conduction axis\n- **Sinus venosus 4–11%:** posterior, with PAPVR\n- **Coronary sinus 1–2%:** unroofing; with left SVC = **Raghib syndrome**\n- **Common atrium:** heterotaxy",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92 (read in full)",
+"tag": "classification"
+},
+{
+"q": "Which syndromes are associated with secundum ASD?",
+"a": "- **Holt-Oram** (NKX2-5, hand and arm defects)\n- Jarcho-Levin\n- Ellis-van Creveld\n- Noonan\n- Budd-Chiari\n- Down\n\nRisk factors: fetal alcohol, first-trimester smoking, some antidepressants, maternal diabetes, maternal age ?35 (inequality symbol missing in source PDF).",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "classification"
+},
+{
+"q": "Describe superior and inferior sinus venosus defects.",
+"a": "Posterior defects with PAPVR.\n- **Superior:** upper lobe veins; usually right PV(s) to RA or SVC, often at SVC–RA junction forming the lateral edge of the defect\n- **Inferior:** middle/lower lobe veins; at IVC–RA junction (scimitar)",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "anatomy"
+},
+{
+"q": "What is the natural history of an ASD by defect size?",
+"a": "- **?4 mm** (symbol missing in PDF): 70% decrease, 12% unchanged, 18% increase – tend to close in year 1\n- **>8–10 mm:** 9% decrease, 15% unchanged, **76% increase**\n- Up to **50%** untreated have PH by 40; late Eisenmenger\n- Symptoms when Qp:Qs **>2:1**",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "number"
+},
+{
+"q": "What is the Campbell annual mortality of unrepaired ASD by decade?",
+"a": "- **0.6–0.7%/year** in first two decades\n- **4.5%/year** in fourth\n- **7.5%/year** in sixth\n\nRepair gives normal life expectancy.",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "number"
+},
+{
+"q": "What are the clinical signs and ECG findings of an ASD?",
+"a": "- Acyanotic, hyperdynamic precordium, **wide fixed split S2**, pulmonary flow murmur LUSE, tricuspid diastolic rumble LLSE\n- Apical holosystolic murmur = MR (primum or mitral prolapse)\n- ECG: tall P, dominant R right chest leads, RAD, complete/incomplete RBBB, atrial arrhythmia\n- **Left (superior) axis suggests primum**",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "decision"
+},
+{
+"q": "How is a coronary sinus ASD with left SVC diagnosed?",
+"a": "Agitated saline injected into a **left arm vein**: contrast reaches the **LA before the RA**.\n\nMRI/CT for complex defects (especially anomalous veins); catheter for PH.",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "technique"
+},
+{
+"q": "What are the indications and contraindications for ASD closure?",
+"a": "- Significant shunt with right heart enlargement ± symptoms: **Class I, level B**\n- Suspected paradoxical embolism: **IIa C**\n- PAPVR; mitral cleft with MR; Qp:Qs **>1.5:1**; divers; large ASD with transvenous pacing/ICD\n- Children: elective at **2–5 years**\n- **Contraindications:** fixed PH (PVR **8–12 WU/m²**) despite vasodilator challenge; another defect depending on the ASD",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "decision"
+},
+{
+"q": "What are the landmarks in the history of ASD closure?",
+"a": "- **Murray 1948:** closed, blind\n- **Lewis and Taufic 1952:** hypothermia and inflow occlusion\n- **Gibbon 1953:** first successful heart-lung machine operation (ASD, 18-year-old woman)\n- **King 1976:** first transcatheter secundum closure",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "viva"
+},
+{
+"q": "Which ASDs are suitable for device closure, and how are the rest closed surgically?",
+"a": "- Devices for secundum up to **3.8 cm**; complication rate **1.5%** (malposition/embolisation)\n- Surgery for primum, sinus venosus, coronary sinus, small-rim secundum\n- Sternotomy, bicaval cannulation, snares, right atriotomy; direct closure if tension-free, else patch (pericardium, PTFE)\n- Unroofed CS: patch the CS orifice or rebuild the roof",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "technique"
+},
+{
+"q": "Describe the Warden procedure.",
+"a": "For sinus venosus ASD where the anomalous vein enters **high on the SVC**:\n- Divide the SVC above the anomalous vein\n- Re-anastomose it to the **RA appendage**\n- Baffle the anomalous vein (the source says \"into the right atrium\")\n\nOtherwise patch baffles veins to LA ± second patch to enlarge SVC.",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "technique"
+},
+{
+"q": "What are the complications of ASD repair, and what pitfall applies to inferior defects?",
+"a": "- Patch dehiscence, heart block, **SND (up to ~55%** after sinus venosus + PAPVR repair), atrial arrhythmia, thromboembolism, residual shunt\n- Mortality near zero\n- **Inferior defects:** do not include the Eustachian valve in the patch, or the IVC is baffled to the LA (cyanosis after bypass)",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "complication"
+},
+{
+"q": "What is the survival after ASD repair by age, and what are the pregnancy implications?",
+"a": "Repair before 25 matches population:\n- <12 y: **98% vs 99%**\n- 12–24 y: **93% vs 97%**\n\nUnrepaired ASD raises pre-eclampsia, fetal loss and low birthweight; repaired = general population. Avoid pregnancy with ASD + severe PH.",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "number"
+},
+{
+"q": "What is cor triatriatum sinister and how is it treated?",
+"a": "- Fibromuscular membrane divides LA into a common pulmonary venous chamber and a chamber with appendage + mitral valve; **0.1–0.4%** of CHD\n- Presents with pulmonary venous obstruction: poor growth, oedema, PH, RHF; **pulmonary vasodilators dangerous** before repair\n- **Complete membrane excision** regardless of age, usually transseptal via right atriotomy\n- Dexter (divided RA): much rarer; excise membrane",
+"sec": "Atrial septal defects and cor triatriatum (TSRA ch. 92)",
+"src": "TSRA Review 3rd ed., ch. 92",
+"tag": "decision"
+},
+{
+"q": "What are the four types of VSD with frequencies and locations?",
+"a": "- **I Outlet** (conal, subarterial, supracristal) **8%**: beneath pulmonary annulus\n- **II Perimembranous** **80%**: next to anteroseptal tricuspid commissure\n- **III Inlet** (AV canal) **6%**: below septal tricuspid leaflet\n- **IV Muscular** **10%**\n\nMost common CHD after bicuspid AV.",
+"sec": "Ventricular septal defects (TSRA ch. 93)",
+"src": "TSRA Review 3rd ed., ch. 93 (ISNPCHD; STS database)",
+"tag": "classification"
+},
+{
+"q": "Why do VSD shunt and murmur increase after birth, and what does murmur loudness indicate?",
+"a": "- PVR falls over first days and keeps falling for **4–6 weeks**\n- Large shunt → HF (failure to thrive, tachypnoea with feeds, sweating), pansystolic murmur, hepatomegaly\n- **The louder the murmur, the smaller the VSD** (higher velocity)",
+"sec": "Ventricular septal defects (TSRA ch. 93)",
+"src": "TSRA Review 3rd ed., ch. 93",
+"tag": "physiology"
+},
+{
+"q": "What PVR contraindicates VSD repair, and when do VSDs close spontaneously?",
+"a": "- PVR **>8 WU/m²** not falling with iNO or 100% O2 contraindicates repair\n- Large non-restrictive VSDs rarely close after **6 months**\n- Small restrictive ones may close up to **12–18 months**",
+"sec": "Ventricular septal defects (TSRA ch. 93)",
+"src": "TSRA Review 3rd ed., ch. 93",
+"tag": "number"
+},
+{
+"q": "What are the indications for surgical VSD closure (TSRA)?",
+"a": "- Persistent symptoms despite maximal medical therapy\n- Asymptomatic but **PA pressure >50% systemic** by end of year 1\n- Recurrent bacterial endocarditis, any age\n- VSD causing aortic/pulmonary valve pathology: repair soon after diagnosis\n- Persisting defect after **1–2 years**",
+"sec": "Ventricular septal defects (TSRA ch. 93)",
+"src": "TSRA Review 3rd ed., ch. 93",
+"tag": "decision"
+},
+{
+"q": "How is a VSD closed surgically, and what are the outcomes?",
+"a": "- Sternotomy; usually **via RA through tricuspid valve**, or via RV; Dacron, PTFE or pericardial patch\n- His bundle below membranous septum: care with perimembranous and inlet\n- **Outlet (supracristal): through the PA**\n- Multiple muscular: close largest ± PA band\n- Outcomes: residual shunt **<5%**; CHB **<1%**; mortality **<1%**\n- Device complications: embolisation, heart block, residual defect",
+"sec": "Ventricular septal defects (TSRA ch. 93)",
+"src": "TSRA Review 3rd ed., ch. 93",
+"tag": "technique"
+},
+{
+"q": "What is the embryology of AVSD and why should the AV valves not be called mitral and tricuspid?",
+"a": "- Cushion tissue forms the atrial AV septum: failure → primum ASD\n- Growth towards apex forms ventricular AV septum: failure → inlet VSD\n- Every AV canal defect has **superior and inferior bridging leaflets** plus lateral leaflets forming **left and right AV valves** – not mitral/tricuspid, even with separate annuli",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94 (read in full)",
+"tag": "anatomy"
+},
+{
+"q": "What distinguishes partial, transitional and complete AVSD?",
+"a": "- **Partial:** primum ASD + (usually complete) anterior cleft of left AVV; isolated cleft without ASD is not a canal defect; gooseneck LVOT\n- **Transitional:** partial + pressure-restrictive VSD; may have LVOTO from chords\n- **Complete (CAVC):** primum ASD, unrestrictive inlet VSD, common AVV",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "classification"
+},
+{
+"q": "What is the Rastelli classification of complete AVSD?",
+"a": "By superior bridging leaflet:\n- **A (75%):** chords attach to own side of septal crest\n- **B (rare):** straddling chords; almost never balanced\n- **C (25%):** free-floating, usually no chords to crest; associated with **TOF and DORV**\n\nUnbalanced 10–25%.",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "classification"
+},
+{
+"q": "Where is the conduction tissue in AVSD and what does the ECG show?",
+"a": "- CS and AV node displaced **inferiorly**; His runs along the inferior leftward crest for ~**50%** of its length\n- ECG: **counter-clockwise axis shift** (clockwise in secundum ASD)",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "anatomy"
+},
+{
+"q": "What is the relationship between AVSD and Down syndrome, and why repair Down patients early?",
+"a": "- ~**50%** of Down children have a canal defect (usually CAVC); **75%** of CAVC children have Down\n- Partial AVSD rarely Down; CAVC with Down seldom has LVOTO\n- Fewer peripheral bronchi/vessels, secretions, floppy airways, hypoventilation → accelerated PVD: **repair before 6 months**\n- Other associations: TOF 10%, PDA 10%",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "number"
+},
+{
+"q": "How does complete AVSD present and what worsens it?",
+"a": "- L→R shunt + AVV regurgitation (moderate 20%, severe 15%)\n- HF at **4–6 weeks**\n- Earlier and worse with left AVV regurgitation, LV underdevelopment, or left obstruction (LVOTO, coarctation, hypoplastic arch)\n- PVD if not repaired in infancy\n- Catheter only in late CAVC (>9 months) with signs of PVD (small heart, cyanosis, good weight gain)",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "physiology"
+},
+{
+"q": "What is the optimal timing of AVSD repair?",
+"a": "- **<3 months:** fragile tissue, harder repair\n- **>6 months:** rising PVD and reoperation\n- Complete repair ideally at **3–6 months**\n- Symptomatic <2 months: PA banding commonly used\n- Partial/transitional: by symptoms or significant left AVV regurgitation; most asymptomatic at **1–3 years**",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "decision"
+},
+{
+"q": "How is partial AVSD repaired and how is the conduction system protected?",
+"a": "- Pericardial patch to primum ASD, sewn to zone of right–left AVV continuity, plus **cleft closure**\n- Conduction: run patch **inferior to and around the CS** (small, well-tolerated R→L shunt; common), or in front with very shallow bites\n- Transitional: VSD closed with one horizontal pledgeted mattress through the ASD patch",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "technique"
+},
+{
+"q": "Compare two-patch, traditional one-patch and modified one-patch (Australian) CAVC repair.",
+"a": "- **Two-patch:** separate VSD and ASD patches; favoured for large VSDs to prevent LVOTO\n- **Traditional one-patch:** divide bridging leaflets, reattach to single pericardial patch on crest\n- **Modified one-patch:** pledgeted sutures right side of crest, through leaflets and ASD patch; possibly better outcomes; may accentuate gooseneck/LVOTO if VSD large\n- Close the left AVV cleft unless it causes stenosis",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "technique"
+},
+{
+"q": "What are the outcomes after AVSD repair?",
+"a": "- Perioperative mortality ~**2%**\n- Heart block needing PPM **1–5%**\n- Mortality with TOF/DORV **7% / 6%**\n- Single ventricle palliation early mortality **11%**\n- Left AVV reoperation (commonest) ~**5–10%** over ~5 years",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "number"
+},
+{
+"q": "What are the risk factors for left AV valve reoperation after AVSD repair?",
+"a": "- Significant pre- or postoperative left AVV regurgitation\n- Younger age\n- **Non-trisomy 21**\n- Partial/transitional defect\n- **Open cleft**\n\nDown patients may do better (more leaflet tissue) but have more perioperative complications.",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "complication"
+},
+{
+"q": "When is single ventricle palliation needed in AVSD, and how is pulmonary hypertensive crisis managed?",
+"a": "- Single ventricle: unbalanced defect (esp. LV hypoplasia), DORV; unbalanced CAVC (esp. trisomy 21/heterotaxy) may later convert to biventricular repair\n- PH crisis: uncommon, after late repair; suspect with small heart on CXR or bidirectional shunt; repair and treat with **iNO or prostacyclin**",
+"sec": "Atrioventricular septal defects (TSRA ch. 94)",
+"src": "TSRA Review 3rd ed., ch. 94",
+"tag": "decision"
+},
+{
+"q": "What is an aortopulmonary window and how is it distinguished from truncus arteriosus?",
+"a": "- Communication between ascending aorta and main PA from failed fusion/malalignment of truncal cushions\n- **Two separate semilunar valves** (unlike truncus)\n- **0.2%** of CHD",
+"sec": "Aortopulmonary window",
+"src": "TSRA Review 3rd ed., ch. 110 (read in full)",
+"tag": "anatomy"
+},
+{
+"q": "What is the classification of aortopulmonary window?",
+"a": "- **Type I (proximal):** medial aortic wall just above sinus of Valsalva\n- **Type II (distal):** posterior ascending aorta near RPA origin\n- **Type III (total):** complete absence of the AP septum",
+"sec": "Aortopulmonary window",
+"src": "TSRA Review 3rd ed., ch. 110",
+"tag": "classification"
+},
+{
+"q": "What lesions are associated with aortopulmonary window?",
+"a": "- One third to one half have associated lesions: PDA, **interrupted arch**, VSD, ASD, TOF\n- **Anomalous coronary origin from PA in 5%**, usually within a few mm of the window\n- TOF + APW: window shunt can palliate TOF until PVD develops",
+"sec": "Aortopulmonary window",
+"src": "TSRA Review 3rd ed., ch. 110",
+"tag": "anatomy"
+},
+{
+"q": "Why does pulmonary vascular disease develop early with an aortopulmonary window, and how does it present?",
+"a": "- Arterial-level shunt flows in **systole and diastole**\n- Large: early HF, overcirculation; untreated → irreversible PH, death in infancy\n- Murmur usually **absent**; bounding pulses; cyanosis rare",
+"sec": "Aortopulmonary window",
+"src": "TSRA Review 3rd ed., ch. 110",
+"tag": "physiology"
+},
+{
+"q": "When and how is an aortopulmonary window repaired, and what contraindicates repair?",
+"a": "- Repair **all before 6 months** regardless of symptoms\n- Contraindicated: PVR **>8–10 WU** or PVR/SVR **>0.7**\n- Sternotomy, high aortic + bicaval cannulation; open anterior wall avoiding coronaries; patch; close aortotomy incorporating patch line\n- Alternative: divide fully and patch both arteries\n- Transcatheter: small defects away from valves with normal coronaries\n- Mortality approaches zero if isolated",
+"sec": "Aortopulmonary window",
+"src": "TSRA Review 3rd ed., ch. 110",
+"tag": "technique"
+},
+{
+"q": "What are the types and frequencies of ASD according to the Mussa 2024 teaching slides?",
+"a": "8% of all CHD; incomplete septation weeks 4–6.\n- **Secundum 70%:** breakdown of septum primum or deficient overlap of septum secundum\n- **Primum 20%:** failure of septum primum to fuse with cushions\n- **Sinus venosus 10%:** abnormal right PV attachment to SVC/IVC\n- **Coronary sinus:** very rare; left SVC with unroofing\n\n(TSRA ch. 92 gives secundum 80%, primum 10%.)",
+"sec": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
+"src": "Mussa 2024 London Deanery slides 35–48 (read in full)",
+"tag": "classification"
+},
+{
+"q": "Why is pulmonary hypertension not seen with isolated ASD in childhood?",
+"a": "PH develops **very slowly** with ASD. Most children are asymptomatic; may predispose to chest infections and failure to thrive; very large shunts cause effort intolerance.",
+"sec": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
+"src": "Mussa 2024 London Deanery slides",
+"tag": "physiology"
+},
+{
+"q": "What defines an unrestrictive VSD, and when is pulmonary hypertension reversible after closure?",
+"a": "- Unrestrictive: **no gradient** on echo, RV pressure systemic, very large defect, high Qp:Qs\n- PH reversible if closed **before 6 months**\n- Moderate VSD failing to close with Qp:Qs **>1.5** is significant\n- Perimembranous VSDs unlikely to close spontaneously\n- Heart block risk **1–2%** (His near inferior margin of perimembranous defect)",
+"sec": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
+"src": "Mussa 2024 London Deanery slides",
+"tag": "decision"
+},
+{
+"q": "What are the key features of AVSD and PDA in the Mussa teaching slides?",
+"a": "- **AVSD:** 3–5% of CHD; M=F; trisomy 21; shunt at three levels (atrial, ventricular, duct); PH by **6 months**; AV node displaced inferiorly towards CS; too small for repair → **PA band**\n- **PDA:** 10% of CHD; F:M 2:1; low diastolic BP impairs renal and mesenteric flow → renal failure, NEC",
+"sec": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
+"src": "Mussa 2024 London Deanery slides",
+"tag": "physiology"
+},
+{
+"q": "What are the steps of surgical PDA ligation via left thoracotomy?",
+"a": "1. Left thoracotomy\n2. Retract left lung to expose duct\n3. Gentle dissection; identify aortic arch\n4. Avoid vagus and its **recurrent laryngeal** branch\n5. Ligate with tie or non-ferromagnetic ligaclip\n6. Close",
+"sec": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
+"src": "Mussa 2024 London Deanery slides",
+"tag": "technique"
+},
+{
+"q": "Who performed the first complete AVSD repair, and who described the single- and two-patch techniques?",
+"a": "- **Lillehei, 6 August 1954**: 17-month-old, single patch, controlled cross-circulation\n- Mortality >20–25% for two decades\n- Single patch: **Mayo Clinic**; two-patch: **Trusler 1971**\n- Equivalent results; surgeon's skill with chosen method matters most",
+"sec": "Complete AVSD: single-patch repair technique",
+"src": "Crawford 2004, Oper Tech Thorac Cardiovasc Surg (read in full)",
+"tag": "viva"
+},
+{
+"q": "What is the set-up for single-patch complete AVSD repair (Crawford)?",
+"a": "- Elective repair at about **3 months** (youngest 5 weeks, 2.1 kg)\n- Full sternotomy; SVC via RA appendage, IVC low at RA–IVC junction; vacuum-assisted drainage\n- **Moderate hypothermia 30–32°C**, no circulatory arrest\n- Multidose 4°C blood cardioplegia\n- Ligate PDA as bypass starts; **TOE before and after essential**",
+"sec": "Complete AVSD: single-patch repair technique",
+"src": "Crawford 2004, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "Describe the first steps of the single-patch AVSD repair up to VSD closure.",
+"a": "1. Right atriotomy; assess with saline distension\n2. Mark bridging leaflet apposition points with stay sutures\n3. Divide bridging leaflets into left and right parts back to the annulus\n4. Divide chordae to the septal crest (esp. RV side); preserve free-edge chordae\n5. VSD: interrupted **5-0 pledgeted sutures on RV side**; care posteriorly (conduction); bovine pericardial patch cut **slightly smaller** than defect",
+"sec": "Complete AVSD: single-patch repair technique",
+"src": "Crawford 2004, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "How are the leaflets resuspended and the left AV valve made competent in single-patch AVSD repair?",
+"a": "6. Mattress sutures: left leaflet → patch → right leaflet, attaching leaflets **5–10 mm above** the septal patch attachment (reduces LVOTO)\n7. Close the cleft completely, not with excessive sutures\n8. Saline test; adjust cleft sutures\n9. Annuloplasty (Capouya, Laks) to slightly reduce left annulus; avoid stenosis\n\n**Steps 7–9 are the most important.**",
+"sec": "Complete AVSD: single-patch repair technique",
+"src": "Crawford 2004, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "How is the ASD component closed in single-patch AVSD repair and what is done before leaving theatre?",
+"a": "- Continuous polypropylene from same patch to atrial septum\n- **Coronary sinus left on the RA side** routinely (unless distorts suture line)\n- Superficial bites posteriorly and around CS mouth\n- TOE: significant residual AV valve regurgitation → **back on bypass**\n- Atrial and ventricular pacing wires in all; LA/RA/PA lines now omitted (delayed extubation)",
+"sec": "Complete AVSD: single-patch repair technique",
+"src": "Crawford 2004, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "What were the results of single-patch AVSD repair in the MUSC series?",
+"a": "- Operative mortality **3/119 (2.5%)**; none in 72 since July 1995; literature 3–6%\n- Reoperation for LVOTO 0.8%\n- CHB needing PPM ~**2%**\n- Reoperation for left AVV regurgitation **7.02%** – usually incomplete cleft closure or dehiscence\n- Abstract: mortality **2–4%**; persistent/recurrent MR **5–10%**",
+"sec": "Complete AVSD: single-patch repair technique",
+"src": "Crawford 2004, Oper Tech Thorac Cardiovasc Surg",
+"tag": "number"
+},
+{
+"q": "How do you choose the operation for a sinus venosus ASD according to where the anomalous veins enter?",
+"a": "- **No anomalous veins:** simple patch\n- **Low in RA, adequate SVC rim:** simple patch oriented to send PVs to LA\n- **At/just above cavoatrial junction:** **intra-SVC baffle** via incision across SVC–RA junction + patch enlargement\n- **High in SVC (at/above azygos):** **Warden**\n- **Retrocaval/encircling SA node artery:** alternative approach",
+"sec": "Sinus venosus ASD: repair with an intra-SVC baffle",
+"src": "Duncan 2006, Oper Tech Thorac Cardiovasc Surg (read in full)",
+"tag": "decision"
+},
+{
+"q": "How does the SA node artery course at the cavoatrial junction and why does it matter?",
+"a": "- Usually from **RCA**, occasionally circumflex\n- **Precaval** (anterior, commonest), **retrocaval**, or bifurcating and **encircling**\n- Inspect before incising: a caval incision may divide a retrocaval or encircling artery",
+"sec": "Sinus venosus ASD: repair with an intra-SVC baffle",
+"src": "Duncan 2006, Oper Tech Thorac Cardiovasc Surg",
+"tag": "anatomy"
+},
+{
+"q": "What are the technical points of the intra-SVC baffle repair of sinus venosus ASD?",
+"a": "- Cannulate high in a long SVC or via innominate vein\n- Incision in SVC just anterior to PVs, into RA\n- Baffle of **untreated autologous pericardium**, 6-0/7-0 monofilament\n- **Bigger travel on patch than SVC wall** so baffle not narrowed at upper vein branches\n- Build in redundancy but not enough to obstruct SVC\n- Close cavoatrial junction with pericardial patch to enlarge it",
+"sec": "Sinus venosus ASD: repair with an intra-SVC baffle",
+"src": "Duncan 2006, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "What is the incidence of SA node dysfunction after sinus venosus ASD repair?",
+"a": "- **Walker:** 9% early, all recovered, none at ~4 years\n- **Jost et al.:** **6%** over median >10 years\n- Long-term conduction problems relatively rare\n- (TSRA ch. 92: up to ~55% after sinus venosus + PAPVR repair)",
+"sec": "Sinus venosus ASD: repair with an intra-SVC baffle",
+"src": "Duncan 2006; TSRA ch. 92",
+"tag": "complication"
+},
+{
+"q": "What are the indications and contraindications for VATS PDA closure?",
+"a": "- Any size, including unstable patients; avoids rib retraction\n- Premature neonates on an **oscillator**: open ligation in NICU; not on oscillator: theatre for VATS\n- **Contraindications:** calcified ductus; ductus **>1 cm**; dense pleural adhesions\n- Conversion to thoracotomy always the fallback",
+"sec": "Thoracoscopic (VATS) closure of patent ductus arteriosus",
+"src": "Burke 2007, Oper Tech Thorac Cardiovasc Surg (read in full)",
+"tag": "decision"
+},
+{
+"q": "What is the port set-up for VATS PDA clipping?",
+"a": "Right lateral decubitus, single-lumen tube, TOE. Four ports, anterior to posterior:\n1. **2 mm grasper**\n2. Expanding lung retractor\n3. Videoscope: **4 mm 30°** (infants) / **2.7 mm 30°** (preterm)\n4. Cautery, scissors, **clip applier**",
+"sec": "Thoracoscopic (VATS) closure of patent ductus arteriosus",
+"src": "Burke 2007, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "Describe the dissection and clipping in VATS PDA closure.",
+"a": "- Retract LUL medially and inferiorly; **left subclavian** is the landmark for ductal origin\n- Pleural flap up to subclavian; seal lymphatics\n- Lower angle blunt + cautery avoiding RLN; upper angle sharp between duct and arch\n- Clip via posterior port; resistance → free back wall from oesophagus\n- Confirm closure on **TOE**; check LPA and aorta patent\n- 12 F drain, removed in theatre",
+"sec": "Thoracoscopic (VATS) closure of patent ductus arteriosus",
+"src": "Burke 2007, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "What is the aftercare following VATS PDA closure?",
+"a": "- Premature neonates return to NICU intubated\n- Elective: extubated in theatre, normal diet by evening, **home next morning**\n- CXR before discharge (pneumothorax, chylothorax)\n- **Echo at 1 month**\n- Conversion: join incisions, 4th interspace",
+"sec": "Thoracoscopic (VATS) closure of patent ductus arteriosus",
+"src": "Burke 2007, Oper Tech Thorac Cardiovasc Surg",
+"tag": "technique"
+},
+{
+"q": "What are the FRCS Atlas teaching points for ASD/anomalous veins, VSD and AVSD?",
+"a": "- **ASD:** distinguish secundum, sinus venosus, primum; map PV return; rerouting can obstruct systemic or pulmonary venous side; in adults consider PVR and LV filling\n- **VSD:** describe borders; **a gradient is not shunt volume**; small defect matters if aortic cusp prolapse\n- **AVSD:** septation must leave adequate valve orifices and outflow; reassess shunt, both valves, LVOT, rhythm",
+"sec": "FRCS Atlas teaching notes: ASD, anomalous veins, VSD and AVSD",
+"src": "FRCS Atlas study compilation, 19 Nov 2026 (teaching notes, not a guideline)",
+"tag": "viva"
+},
+{
+"q": "Where is the conduction tissue relative to each VSD type, and why does a small doubly committed VSD need early closure?",
+"a": "- Perimembranous and inlet: bundle along **posteroinferior rim**; outlet: **remote** (Atlas draft; TSRA warns only for perimembranous/inlet)\n- Doubly committed: **Venturi effect** draws unsupported right coronary cusp into defect → prolapse and AR even with Qp:Qs <1.5",
+"sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
+"src": "FRCS Atlas draft, not checked against a primary source",
+"tag": "anatomy"
+},
+{
+"q": "A 32-year-old with unrepaired secundum ASD, SpO2 84%, PVR 11.4 WU unresponsive to NO and Qp:Qs 0.7. What do you do?",
+"a": "**Do not close by either route.** PAH therapy and pregnancy counselling.\n\nEisenmenger = irreversible arteriolar remodelling, **Heath-Edwards IV–VI**.",
+"sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
+"src": "FRCS Atlas draft worked case, not checked against a primary source",
+"tag": "viva"
+},
+{
+"q": "What is the classic error at PDA ligation and the structure at greatest risk?",
+"a": "- Ligating the **left pulmonary artery or descending aorta** instead of the duct\n- Positively identify arch, descending aorta, LPA and left RLN looping under the duct before tying\n- Structure at greatest risk via left thoracotomy: **left recurrent laryngeal nerve**",
+"sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
+"src": "FRCS Atlas draft, not checked against a primary source",
+"tag": "complication"
+},
+{
+"q": "A 28-week, 1.1 kg ventilated infant has a large left-to-right PDA and cannot be weaned. What is your differential and decision?",
+"a": "- Differential for continuous murmur: AP window, truncus, ASD, VSD, tetralogy, PS\n- Echo must **exclude duct-dependent circulation**\n- **Failure to wean is the indication**\n- Never close with fixed PAH or R→L flow\n- Book: medical closure first; if fails/contraindicated, **bedside ligation in NICU** (transfer is the danger)",
+"sec": "Viva case: patent ductus arteriosus in a ventilated preterm infant (TSRA Clinical Scenarios ch. 70)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 70 (read in full)",
+"tag": "viva"
+},
+{
+"q": "What is the medical regimen for preterm PDA in TSRA Clinical Scenarios, and how has current evidence changed it?",
+"a": "Book (2020): indomethacin **0.2 mg/kg** at 0, 12, 24 h, or ibuprofen 10–20 mg/kg then 2 × 7.5–10 mg/kg; up to **80%** close.\n\nCurrent (checked 18 Dec 2026):\n- **BeNeDuctus:** expectant management non-inferior to early ibuprofen (death/NEC/BPD **46.3% vs 63.5%**)\n- **Baby-OSCAR:** death or BPD **69.2% vs 64.1%** placebo; no 2-year benefit\n- Both tested early routine treatment, not failure to wean",
+"sec": "Viva case: patent ductus arteriosus in a ventilated preterm infant (TSRA Clinical Scenarios ch. 70)",
+"src": "TSRA Clin Scen ch. 70; BeNeDuctus NEJM abstract; Baby-OSCAR NPEU page",
+"tag": "trial"
+},
+{
+"q": "Describe the technique of PDA ligation in a preterm infant.",
+"a": "- Single-lumen tube; left posterolateral thoracotomy, **3rd or 4th space**; lung forward\n- Divide superior intercostal vein if needed; duct opposite left subclavian\n- Identify LPA, arch, descending aorta, subclavian, RLN first; no diathermy near nerve\n- **Test-occlude:** diastolic pressure should rise, aorta keep pulsing\n- Clip (duct <10 mm) or silk tie\n- VATS not for ducts **>9 mm**, calcified/aneurysmal, infection, previous thoracotomy",
+"sec": "Viva case: patent ductus arteriosus in a ventilated preterm infant (TSRA Clinical Scenarios ch. 70)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 70",
+"tag": "technique"
+},
+{
+"q": "During PDA ligation, the test clamp drops pressure, heart rate and saturation. What do you do?",
+"a": "- **Release**\n- Check it is not the aorta or LPA\n- If truly the duct: suspect **duct-dependent systemic flow** and stop for imaging",
+"sec": "Viva case: patent ductus arteriosus in a ventilated preterm infant (TSRA Clinical Scenarios ch. 70)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 70",
+"tag": "viva"
+},
+{
+"q": "How do you manage a calcified adult duct, an LPA tear at ligation, and persistent chyle?",
+"a": "- **Calcified:** ideally device; surgery via sternotomy + bypass, cool **28–32°C**, press MPA onto ductal orifice, low flow, open MPA and PTFE patch; brief arrest may be needed\n- **LPA tear:** finger pressure, heparin, cannulate descending aorta + LA, repair on bypass\n- **Chyle at day 5:** low-fat feeds, NBM, octreotide; re-explore early or right thoracotomy mass ligation",
+"sec": "Viva case: patent ductus arteriosus in a ventilated preterm infant (TSRA Clinical Scenarios ch. 70)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 70",
+"tag": "viva"
+},
+{
+"q": "What device options exist for very small preterm babies with PDA, and how do adult PDA guidelines differ from the chapter?",
+"a": "- Book: devices below 5 kg need transport; FDA ADO II 6 kg, Nit-Occlud 5 kg\n- Current: **Amplatzer Piccolo** FDA approved Jan 2019 from **700 g** and >3 days old\n- Adult: chapter closes all ducts; ACC/AHA 2025: no benefit closing asymptomatic duct without LH enlargement; by PVR (≤2 WU close; 5–8 only if <5 on therapy; >10 or Eisenmenger harm)\n- Incidence 1 in 1,200 to 1 in 5,000 births",
+"sec": "Viva case: patent ductus arteriosus in a ventilated preterm infant (TSRA Clinical Scenarios ch. 70)",
+"src": "TSRA Clin Scen ch. 70; Piccolo from news report; ACC/AHA 2025 via g3",
+"tag": "decision"
+},
+{
+"q": "A 4-year-old has a 22 mm secundum ASD, Qp:Qs 2:1 and a deficient inferior rim. Who needs closure?",
+"a": "- Symptoms in uncomplicated ASD should prompt a search for another lesion\n- Observe small (**<8 mm**), asymptomatic, Qp:Qs **<1.5** at 3–5 y; intervene if not closed by 5 with Qp:Qs **>1.2** (TSRA ch. 92: 2–5 y, Qp:Qs >1.5)\n- This child qualifies on symptoms, size and shunt\n- TTE is the first and usually only test",
+"sec": "Viva case: secundum ASD with a deficient inferior rim (TSRA Clinical Scenarios ch. 71)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 71 (read in full)",
+"tag": "viva"
+},
+{
+"q": "What contraindicates device closure of a secundum ASD, and what is the hazard of each deficient rim?",
+"a": "Against device: **>38 mm**, rim **<5 mm**, multiple/fenestrated, R→L shunt from PH. >90% of secundum suit a device.\n\nRims:\n- Anterosuperior: **aortic erosion**\n- Posterosuperior: SVC\n- Posterior: right upper vein\n- Posteroinferior: IVC\n- Anteroinferior: AV valves",
+"sec": "Viva case: secundum ASD with a deficient inferior rim (TSRA Clinical Scenarios ch. 71)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 71; consistent with ESC 2020",
+"tag": "decision"
+},
+{
+"q": "After ASD patch closure the saturation is 88% on 100% oxygen with normal lungs and ventilation. What has happened?",
+"a": "Think **IVC baffled to the LA** (or, subtler, coronary sinus).\n- Bubble from a **leg vein** appearing only in LA confirms\n- Confirm on TOE and **redo the patch**\n- Prevention: find Eustachian valve and IVC orifice before stitching the inferior edge",
+"sec": "Viva case: secundum ASD with a deficient inferior rim (TSRA Clinical Scenarios ch. 71)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 71",
+"tag": "viva"
+},
+{
+"q": "When should a PFO be closed in a child, and how is a superior sinus venosus defect handled in the ASD viva?",
+"a": "- 4-year-old, 2 mm PFO, Qp:Qs 1.2, asymptomatic: **no closure**; close PFO only for R→L shunt, cryptogenic stroke or another cardiac operation\n- Superior sinus venosus: define veins (TOE/MRI); baffle veins to LA, enlarge SVC; if veins high on SVC → **Warden**",
+"sec": "Viva case: secundum ASD with a deficient inferior rim (TSRA Clinical Scenarios ch. 71)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 71",
+"tag": "viva"
+},
+{
+"q": "How is a secundum ASD closed surgically in the TSRA viva?",
+"a": "- Full or partial sternotomy; aortic + bicaval cannulation with snares; antegrade cardioplegia\n- Right atriotomy; identify CS, IVC orifice, both AV valves, PVs\n- Pericardial or PTFE patch, polypropylene\n- **De-air the LA before the last tie**; vent root\n- TOE before closing the chest",
+"sec": "Viva case: secundum ASD with a deficient inferior rim (TSRA Clinical Scenarios ch. 71)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 71",
+"tag": "technique"
+},
+{
+"q": "A 4-month-old has a 10 mm perimembranous VSD with failure to thrive. How is it diagnosed and when do you operate?",
+"a": "- Colour Doppler TTE finds ~**95%** (near 100% inlet/outlet; 80–90% perimembranous; ~50% muscular)\n- Moderate/large defects symptomatic by ~**2 months** as PVR falls\n- Mild–moderate failure: diuretics and feeding; persisting/severe: **surgery after stabilisation**\n- Catheter only if PVD suspected",
+"sec": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 72 (read in full)",
+"tag": "viva"
+},
+{
+"q": "What are the indications for VSD closure listed in TSRA Clinical Scenarios?",
+"a": "- Symptoms despite maximal therapy\n- PAH (PVR **4–8**, or PA pressure >half systemic)\n- Asymptomatic Qp:Qs **>2**\n- Previous endocarditis\n- Aortic cusp prolapse with AR\n- LV dilatation\n- **Every inlet and outlet defect**\n\nDevice only for isolated (usually muscular) defects away from TV and AV.",
+"sec": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 72",
+"tag": "decision"
+},
+{
+"q": "Describe transatrial closure of a perimembranous VSD.",
+"a": "- Sternotomy; check for duct (ligate on bypass)\n- Aortic + bicaval, LV vent, snares, antegrade cardioplegia\n- Oblique atriotomy parallel to AV groove; stays on septal and anterior TV leaflets\n- Patch (Dacron, PTFE, bovine pericardium); **detach septal leaflet** if exposure poor and resuspend\n- Let LV fill to de-air; test TV; TOE for residual VSD, AR, TR",
+"sec": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 72",
+"tag": "technique"
+},
+{
+"q": "How do you manage Swiss cheese VSDs and an outlet VSD with aortic regurgitation?",
+"a": "- **Multiple muscular, Qp:Qs >2:** PA band first; many close with time\n- **Outlet (supracristal):** via longitudinal MPA incision almost to annulus; patch avoiding aortic valve distortion\n- **Outlet + AR at 1 year:** operate before cusp damaged; VSD closure alone usually stops progression",
+"sec": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 72",
+"tag": "viva"
+},
+{
+"q": "A 2-year-old with a large VSD is cyanosed. How do you test operability?",
+"a": "- Catheter\n- PVR **>8 U/m²** and Qp:Qs **<1.3**: test with O2 or NO\n- **Reversible** if Qp:Qs rises **>1.5** and PVR falls **<8**\n- **Fixed: do not close**\n- Restrictive (Qp:Qs <1.5) flow set by hole size; non-restrictive by PVR vs SVR",
+"sec": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 72 (paediatric indexed values)",
+"tag": "viva"
+},
+{
+"q": "What are the VSD type frequencies and malalignment associations in TSRA Clinical Scenarios, and how do VSDs close?",
+"a": "- Perimembranous ~**80%**, muscular **10%**, outlet **5%**, inlet **5%**\n- **Anterior malalignment → tetralogy**; **posterior → interrupted arch**\n- Perimembranous close by tricuspid tissue adhering; muscular by muscle growth\n- Adults use non-indexed WU (ESC 2020: consider at 3–5 WU with Qp:Qs >1.5)",
+"sec": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 72; ESC 2020 via g3",
+"tag": "classification"
+}
+]

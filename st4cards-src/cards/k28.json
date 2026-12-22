@@ -1,0 +1,261 @@
+[
+ {
+  "q": "What does the 2024 CPB guideline recommend about a checklist before weaning from bypass, and what is the evidence?",
+  "a": "- Checklist before CPB weaning: **I C**\n- No study of perfusionist weaning checklists\n- Simulation: 9-task Delphi checklist; residents completed **5 of 9** tasks significantly more often with it (Petrik 2014)",
+  "sec": "Before separation: the checklist",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline (ezae354) 11.1, Table 54; Petrik 2014 abstract",
+  "tag": "guideline"
+ },
+ {
+  "q": "Name the published pre-weaning checklists and their sizes.",
+  "a": "- **4-item** (Licker 2012)\n- **7-item** (Vakamudi 2004)\n- **10-item** Delphi list from 90 SCA members (Ogden 2016)\n- Also described: electronic alarm if ventilator not on before coming off (Rance 2019)",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline 11.1; Ogden 2016 abstract",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the mnemonics used for checks before coming off bypass.",
+  "a": "- Bleeding, beating, breathing, temperature (TSRA ch. 49)\n- Breathing, beating, bleeding, warm, working, wires (k21)\n- **MARS**: Metabolic, Airway, Resuscitation, Surgical (EACTS 2025 protected surgery consensus)",
+  "sec": "Before separation: the checklist",
+  "src": "TSRA ch. 49; k21; EACTS 2025 consensus",
+  "tag": "viva"
+ },
+ {
+  "q": "What temperature targets apply before separation from CPB?",
+  "a": "- Nasopharyngeal about **36°C** (35 to 37°C)\n- Oxygenator outlet **no higher than 37°C**, I A\n- Rewarm slowly, **0.3 to 0.5°C/min** (slow rewarming: less cognitive decline in 4 RCTs)",
+  "sec": "Before separation: the checklist",
+  "src": "TSRA ch. 49; StatPearls CPB; CPB guideline 7.6",
+  "tag": "number"
+ },
+ {
+  "q": "What rate, rhythm and MAP targets are used before coming off bypass?",
+  "a": "- Optimise rate and rhythm (step 1 of the guideline algorithm)\n- Pace at **90 to 100**\n- Rate **80 to 90** and MAP **over 70** for myocardial supply",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline Fig. 2; TSRA ch. 47",
+  "tag": "number"
+ },
+ {
+  "q": "Where are epicardial pacing wires placed and what thresholds are acceptable?",
+  "a": "- Atrial near the right appendage; ventricular on bare inferior epicardium; check capture first\n- Threshold ideally **<0.7 V** (Kramer)\n- **<5 mA** acceptable; **5 to 10 mA** discuss rewiring; **>10 mA** unacceptable (Gillham, checked warm and normokalaemic)",
+  "sec": "Before separation: the checklist",
+  "src": "Cardiac 13 (TSRA Primer; Gillham BJA Educ 2023)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the CPB guideline say about ventilation during the cross-clamp and before separation?",
+  "a": "- Ventilation off during the clamp: ventilation or CPAP during clamp is **III A**\n- On before separation and **confirmed aloud**\n- Lung re-expansion technique: local practice",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline 7.8.2; TSRA ch. 49",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the heart de-aired before separation?",
+  "a": "- Fill, gentle ventilation, head down\n- Root vent on suction until **TOE shows no air**\n- Then vent off",
+  "sec": "Before separation: the checklist",
+  "src": "k21 (Strobel; Kumar 2020); CPB guideline 6.3.3",
+  "tag": "technique"
+ },
+ {
+  "q": "How is potassium managed before coming off bypass?",
+  "a": "- High after cardioplegia\n- Over **6.5 to 7 mmol/L**: consider **MUF, calcium or insulin**\n- Lower limit: not found",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline 10.3.2",
+  "tag": "number"
+ },
+ {
+  "q": "When and how is calcium given at separation, and what are the risks?",
+  "a": "- Low from haemodilution and citrated products: treat if bleeding, arrhythmia or hypotension\n- CaCl2 **5 to 15 mg/kg** briefly raises MAP, SVR and CI\n- Risks: \"stone heart\", pancreatic injury, temporary fall in mammary graft flow, blunted catecholamine effect",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline 9.11.6, 10.3.1 (Lomivorotov 2020)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the intraoperative glucose and on-bypass haematocrit transfusion thresholds?",
+  "a": "- Glucose **<10 mmol/L** (IV insulin), I B\n- HCT **<18%**: transfuse, I C\n- **18 to 24%**: only if DO2 **<273** or poor NIRS, IIb B\n- **>24%** with good DO2: do not, III C\n- No separate weaning threshold found",
+  "sec": "Before separation: the checklist",
+  "src": "EACTS 2024 medication guideline; CPB guideline 9.9, Table 45",
+  "tag": "guideline"
+ },
+ {
+  "q": "What lactate values predict worse outcome after cardiac surgery on bypass?",
+  "a": "- Correct pH before weaning (MARS)\n- Lactate **>4 mmol/L** with pH 7.35: more 12-h drainage (**576 v 406 ml**)\n- Lactate **>3 mmol/L at 6 h**: OR **3.28** for major complications",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline 10.3; EACTS 2025 consensus",
+  "tag": "number"
+ },
+ {
+  "q": "What is the risk of post-CPB hypotension for the kidneys, and what MAP target is used?",
+  "a": "- MAP **<65 mmHg for ≥10 min** after CPB: more new dialysis (adjusted OR **1.12**, 6,532 patients)\n- Post-op target **over 65**",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline 7.7.1; TSRA ch. 116",
+  "tag": "number"
+ },
+ {
+  "q": "What filling pressures are targeted at separation, including after AVR for a hypertrophied LV?",
+  "a": "- Venous or wedge **18 to 20** (TSRA ch. 47)\n- Hypertrophied LV after AVR: CVP **15 to 18** (TSRA ch. 55)",
+  "sec": "Before separation: the checklist",
+  "src": "TSRA ch. 47, ch. 55",
+  "tag": "number"
+ },
+ {
+  "q": "What does the CPB guideline recommend about TOE in cardiac surgery?",
+  "a": "- TOE in every case unless contraindicated, **I B**\n- LV and RV function before and after CPB, **I B**\n- Confirm adequate de-airing; cannula position, LV decompression, look for iatrogenic dissection",
+  "sec": "Before separation: the checklist",
+  "src": "CPB guideline Tables 20 and 26; 6.3.3, 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "After mitral repair, what TOE findings send you back on bypass?",
+  "a": "- More than **mild MR**\n- Mean gradient **over 5 mmHg**\n- Short coaptation\n- **SAM**",
+  "sec": "Before separation: the checklist",
+  "src": "Cardiac 1; Cardiac 9 (practice-based, from memory in the notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "After valve replacement, what TOE findings suggest a prosthesis problem needing revision?",
+  "a": "- More than mild **paravalvular leak**\n- Rocking\n- A fixed leaflet\n- A gradient that does not fit the size",
+  "sec": "Before separation: the checklist",
+  "src": "Cardiac 1; Cardiac 9 (practice-based, from memory in the notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "A new regional wall motion abnormality appears after bypass. How do you interpret it by operation?",
+  "a": "- **Graft until proven otherwise**\n- Circumflex after mitral\n- Right coronary after tricuspid\n- The button after a root\n- Air goes to the **right coronary**",
+  "sec": "Before separation: the checklist",
+  "src": "Cardiac 13; Cardiac 1 (Skidmore 2006)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the steps of separation from bypass.",
+  "a": "1. **Announce**: team ready, ventilation on, checklist done\n2. **Fill**: perfusionist partly clamps venous line to top of Starling curve\n3. **Flow down**: lower arterial flow with venous drainage until venous line clamped and pump off\n4. **Watch**: arterial trace, CVP, PA/wedge, ECG/ST, TOE\n5. **Off**: volume from reservoir to optimum",
+  "sec": "Separation",
+  "src": "CPB guideline 11.1, 6.3.3; StatPearls; TSRA ch. 49",
+  "tag": "technique"
+ },
+ {
+  "q": "Why does the post-bypass ventricle need careful preload?",
+  "a": "- The stiff post-bypass ventricle needs a **higher preload** in a **narrow range**",
+  "sec": "Separation",
+  "src": "Cardiac 17 (TSRA ch. 116)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What drug recommendations does the CPB guideline make for LCOS at separation?",
+  "a": "- Inotropes or vasopressors first line for LCOS, **I A**\n- Pre-emptive milrinone cut extra inotropes (RCT, 49)\n- Levosimendan to reduce LCOS with low EF in isolated CABG, **IIa A**\n- Do **not** force the wean with high-dose inotropes and vasoconstrictors, **III B**",
+  "sec": "Separation",
+  "src": "CPB guideline 9.11.6, Table 48, Table 55",
+  "tag": "guideline"
+ },
+ {
+  "q": "In what order are cannulas removed after separation?",
+  "a": "- **Venous cannula out first** (purse-string untied until aortic cannula out)\n- Root vent out\n- Protamine\n- Check filling\n- **Aortic cannula out last**\n- Stop cardiotomy suction when protamine starts, IIa C",
+  "sec": "After separation",
+  "src": "StatPearls; k21 (Strobel); CPB guideline Table 38",
+  "tag": "technique"
+ },
+ {
+  "q": "What protamine to heparin ratio is recommended?",
+  "a": "- Protamine:heparin **<1.0** of the initial heparin dose, **I B**\n- **0.6:1** and **0.8:1** gave less bleeding\n- Old **1 mg per 100 IU** rule superseded\n- Slow infusion; aspirin or antihistamine prophylaxis may be used; test dose: local practice",
+  "sec": "After separation",
+  "src": "CPB guideline Table 38; PBM guideline 4.3.2",
+  "tag": "drug"
+ },
+ {
+  "q": "Classify protamine reactions and how to manage each.",
+  "a": "- **Type I**: fast-injection hypotension: stop, support\n- **Type II**: anaphylaxis: steroid, antihistamine\n- **Type III**: pulmonary vasoconstriction and RV failure: stop, **re-heparinise fully, back on bypass**",
+  "sec": "After separation",
+  "src": "PBM 4.3.2; Cardiac 14 (TSRA ch. 49)",
+  "tag": "complication"
+ },
+ {
+  "q": "When is more protamine given on ICU?",
+  "a": "- ACT **>130 s** or aPTT **>1.5 × normal**\n- ACT target after reversal in theatre: not found (local practice)",
+  "sec": "After separation",
+  "src": "Cardiac 13 (TSRA Primer)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the CPB guideline recommend about modified ultrafiltration?",
+  "a": "- MUF, or CUF with MUF, in **high-risk or anaemic** patients, **I A** (less drainage and transfusion)\n- MUF runs aortic cannula → ultrafilter → right atrium after weaning",
+  "sec": "After separation",
+  "src": "CPB guideline 7.4, Table 24",
+  "tag": "guideline"
+ },
+ {
+  "q": "What should happen to the circuit and residual blood after separation?",
+  "a": "- Return residual volume, **I C**; processed return, **IIa B**\n- Keep circuit working, sterile lines on the table, until the chest is closed, **I C**\n- Heparinise at once if you go back on\n- ECLS available at all times, **I C**\n- Correct temperature, acid-base, coagulopathy and ionised calcium, I C",
+  "sec": "After separation",
+  "src": "CPB guideline 11.5, 9.13, Table 50; PBM",
+  "tag": "guideline"
+ },
+ {
+  "q": "Define difficult weaning from CPB and list its predictors.",
+  "a": "**Definition:** rising vasoactive/inotrope doses, a failed first attempt, or a device needed to separate\n**Predictors:** low LVEF; MR, AR or TR; urgent/emergency surgery; long CPB (Denault); female sex, diastolic dysfunction, total CPB time (Bernard)",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "CPB guideline 11.2",
+  "tag": "classification"
+ },
+ {
+  "q": "Outline the guideline's stepwise approach to difficult weaning.",
+  "a": "1. Preload and afterload for output and MAP; rate and rhythm\n2. Still failing: **structural** (shunt, regurgitation, PVL, occluded graft): revise; **dynamic** (LV, RV, diastolic dysfunction): drugs\n3. Still failing with all optimised: **mechanical support**\n- Multidisciplinary approach I B; no forced wean III B; short-term MCS IIa B",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "CPB guideline 11.2, Fig. 2, Table 55",
+  "tag": "decision"
+ },
+ {
+  "q": "What criteria suggest moving to mechanical support when weaning fails?",
+  "a": "- Cannot wean; or **VIS >30**, or **>20 with CI ≤2.2**\n- **PCWP >16** and/or **CVP >20** when euvolaemic\n- Lactate up **50% in 30 min** or **> about 8 mmol/L**\n- **SvO2 <50%** twice",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "Lorusso 2026 consensus (EACTS 2025), Table 3 footnote",
+  "tag": "number"
+ },
+ {
+  "q": "How do you recognise and treat LV failure coming off bypass?",
+  "a": "**Clues:** low MAP and CI, high wedge and CVP, high SVR; poor LV on TOE\n**Action:** rate, rhythm, filling; look for cause (graft, valve); inotrope by SVR (**milrinone if high, adrenaline if low**); IABP; then MCS",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "Cardiac 17 (TSRA ch. 116); k20; CPB guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you recognise and treat RV failure coming off bypass?",
+  "a": "**Clues:** high CVP, normal wedge, low CI; dilated RV, septum to the left, small LV; TAPSE **<1.7 cm**\n**Action:** small boluses only if empty; correct hypoxia, hypercapnia, acidosis; inhaled NO or prostacyclin; milrinone/dobutamine with vasopressor; lower PEEP; RV support or VA-ECMO",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "Cardiac 13 (TSRA Primer)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is vasoplegia after bypass defined and treated?",
+  "a": "- Low MAP, normal/high CI, **SVR <800**, not corrected by filling (Atlas, unchecked); **5 to 25%**\n- Alpha-1 agonist and/or vasopressin, **I C**\n- Refractory: methylene blue or terlipressin, **IIa B**\n- Hydroxocobalamin or angiotensin II, **IIb C**\n- Watch for gut ischaemia",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "Cardiac 14 (CPB guideline 9.4); Cardiac 17; Atlas unchecked",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you manage SAM after mitral repair?",
+  "a": "- LVOT obstruction with MR; **1 to 2%** of repairs\n- Fill, stop inotropes, raise afterload, slow the heart\n- Persists: back on: **lower posterior height, larger ring** (edge-to-edge stitch: from memory)",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "Cardiac 1 (TSRA ch. 59); edge-to-edge from memory",
+  "tag": "complication"
+ },
+ {
+  "q": "How does air in the right coronary present after bypass and how is it managed?",
+  "a": "- Inferior and RV dysfunction; **70%** of air-related new wall motion defects are in RCA territory\n- Back on full bypass, higher perfusion pressure, vents on, more de-airing; usually recovers",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "Cardiac 1 (Skidmore 2006); Cardiac 15",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the approach to bleeding after protamine?",
+  "a": "- Surgical sites first\n- Correct temperature, pH, calcium\n- Viscoelastic-guided products, **I A**\n- Fibrinogen threshold **<1.5 g/L**",
+  "sec": "Difficult weaning: the guideline approach",
+  "src": "k4 (PBM guideline)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which separation-related items were not found in any source read, and are local practice?",
+  "a": "- Protamine test dose\n- ACT target after protamine\n- Flow step sizes when coming off\n- Transducer and alarm checks\n- The guideline's own Supplementary Appendix weaning checklist was not read",
+  "sec": "Sources and what was not found",
+  "src": "Page source register",
+  "tag": "viva"
+ }
+]

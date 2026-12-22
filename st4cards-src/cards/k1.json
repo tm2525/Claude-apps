@@ -1,0 +1,443 @@
+[
+ {
+  "q": "Grade aortic stenosis by peak velocity and mean gradient (ESC/EACTS 2025).",
+  "a": "- Peak velocity: mild **2.6–2.9**; moderate **3.0–3.9**; severe **≥4.0**; very severe **>5.0 m/s**\n- Mean gradient: mild <20; moderate 20–39; severe **≥40**; very severe **≥60 mmHg**",
+  "sec": "Aortic stenosis: severity grading",
+  "src": "Cardiac 4; ESC/EACTS 2025 thresholds sheet",
+  "tag": "number"
+ },
+ {
+  "q": "Grade aortic stenosis by AVA, indexed AVA and dimensionless index.",
+  "a": "- AVA: mild >1.5; moderate 1.0–1.5; severe **≤1.0 cm²**\n- Indexed AVA: mild >0.85; moderate 0.60–0.85; severe **≤0.6 cm²/m²**\n- DVI (LVOT VTI ÷ AV VTI): mild >0.50; moderate 0.25–0.50; severe **<0.25**",
+  "sec": "Aortic stenosis: severity grading",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is moderate AS defined for concomitant AVR, and how do the sources differ?",
+  "a": "- ESC/EACTS 2025: AVA **1.0–1.5 cm²** or mean gradient **25–40 mmHg** in normal flow\n- TSRA ch. 48 also gives 25–40 mmHg\n- Grading sheet says **20–39 mmHg**",
+  "sec": "Aortic stenosis: severity grading",
+  "src": "Cardiac 4; ESC/EACTS 2025 Rec Table 5; Cardiac 9; TSRA ch. 48",
+  "tag": "number"
+ },
+ {
+  "q": "Which AS parameter is most reliable and which most reproducible, and what is normal flow and typical progression?",
+  "a": "- Mean gradient: **most reliable** (ESC/EACTS 2025)\n- Peak velocity: strongest single predictor and **most reproducible**\n- Progression about **0.3 m/s per year**\n- Upper limit of normal flow: CI **4.3 L/min/m²**, SVi **58 mL/m²**",
+  "sec": "Aortic stenosis: severity grading",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "Define the low-flow, low-gradient AS categories (ESC/EACTS 2025).",
+  "a": "All have mean <40 mmHg and AVA ≤1 cm²:\n- LFLG reduced EF: SVi **≤35 mL/m²**, LVEF **<50%**\n- LFLG preserved EF (paradoxical): SVi ≤35, LVEF **≥50%**\n- Normal-flow low-gradient: SVi **>35**, LVEF ≥50%: usually **moderate**\n- Discordant high-gradient (≥40, AVA >1): severe unless high flow reversible",
+  "sec": "Low-flow, low-gradient AS, DSE and CT calcium",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "How is dobutamine stress echo interpreted in low-flow, low-gradient AS?",
+  "a": "- Flow reserve: stroke volume rises **≥20%** (10–20%: calculate projected AVA)\n- True severe: reserve present and AVA stays **≤1 cm²**: intervene\n- Pseudo-severe: AVA rises **>1 cm²**: treat the ventricle (GDMT)",
+  "sec": "Low-flow, low-gradient AS, DSE and CT calcium",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "Give the CT aortic valve calcium score thresholds for severe AS by sex.",
+  "a": "- Men: <**1600** unlikely; >**2000** likely; >**3000** very specific\n- Women: <**800** unlikely; >**1200** likely; >**1600** very specific\n- Unreliable in BAV, amyloid, fibrotic (rheumatic, radiation) stenosis\n- US figure: >**1,650 AU** suggests severe in paradoxical low flow (ACC/AHA 2020)",
+  "sec": "Low-flow, low-gradient AS, DSE and CT calcium",
+  "src": "Cardiac 4; ESC/EACTS 2025; TSRA ch. 55, ACC/AHA 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What other thresholds help in equivocal AS work-up (planimetry, GLS), and what is the low-flow SVi cut-off?",
+  "a": "- CT or MRI planimetry: **1.2 cm²** cut-off when equivocal\n- GLS **−15%**: higher risk in asymptomatic severe AS\n- Low flow: ESC/EACTS 2025 uses SVi **≤35 mL/m²** (course pack corrected 18 Nov 2026); Cardiac 9 table and Echo archive still say <35",
+  "sec": "Low-flow, low-gradient AS, DSE and CT calcium",
+  "src": "Cardiac 4; ESC/EACTS 2025 Rec Table 4; Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "What are the Class I indications for intervention in aortic stenosis (ESC/EACTS 2025)?",
+  "a": "- Symptomatic severe high-gradient AS (mean ≥40, Vmax ≥4.0, AVA ≤1.0): **I B**\n- Symptomatic LFLG AS, LVEF <50%, severity confirmed (DSE or CT calcium): **I B**\n- Asymptomatic, LVEF **<50%** with no other cause: **I B**\n- Severe AS at CABG, aortic or other valve surgery: **I C**",
+  "sec": "Aortic stenosis: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "In asymptomatic severe AS with LVEF ≥50% and low risk, which findings support intervention (ESC/EACTS 2025)?",
+  "a": "IIa B, any one of:\n- Mean **≥60 mmHg** or Vmax **>5.0 m/s**\n- Severe calcium with Vmax rise **≥0.3 m/s/year**\n- BNP or NT-proBNP **>3× normal**\n- LVEF **<55%**\nAlso: exercise SBP fall >20 mmHg (IIa C); normal exercise test, low risk: intervene instead of surveillance (**IIa A**, new)",
+  "sec": "Aortic stenosis: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 classes for symptomatic paradoxical LFLG AS, moderate AS at other surgery, and mixed AS/AR?",
+  "a": "- Symptomatic LFLG AS, LVEF ≥50%, confirmed (exclude measurement error, uncontrolled BP): **IIa B**\n- Moderate AS at other cardiac surgery: concomitant SAVR **IIa C**\n- Mixed moderate AS (AVA >1) + moderate AR, symptomatic, mean ≥40 or Vmax ≥4.0: **I B**\n- Mixed, asymptomatic, Vmax ≥4.0 and LVEF <50%: **I C**",
+  "sec": "Aortic stenosis: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 choose between TAVI and SAVR, and how did ACC/AHA 2020 differ?",
+  "a": "- ESC/EACTS 2025: TAVI at **≥70** with tricuspid valve and suitable anatomy (I A); SAVR **under 70** at low risk (STS and EuroSCORE II <4%) (I B)\n- ACC/AHA 2020: SAVR under 65; either 65 to 80; TAVI over 80",
+  "sec": "Aortic stenosis: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025; TSRA ch. 55, ACC/AHA 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed in 2025 for LFLG AS with reduced EF, and what are the other ACC/AHA 2020 differences?",
+  "a": "- ESC/EACTS 2025 **dropped the flow-reserve requirement** (Cardiac 4 summary still says \"and flow reserve\")\n- ACC/AHA 2020: exercise BP fall **≥10 mmHg** (IIa); Vmax ≥5 m/s (IIa); LVEF falling below **60%** on three studies (IIb)\n- Follow-up: asymptomatic severe AS at least **6-monthly**; moderate at least yearly",
+  "sec": "Aortic stenosis: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025 Table 4; TSRA ch. 55",
+  "tag": "guideline"
+ },
+ {
+  "q": "Grade aortic regurgitation by vena contracta, jet width and pressure half-time.",
+  "a": "- Vena contracta: mild <3; moderate 3–6; severe **>6 mm**\n- Jet width ÷ LVOT: <25%; 25–64%; **≥65%**\n- PHT: >500; 200–500; **<200 ms** (TSRA ch. 56 uses <300 ms; BSE says <300 more sensitive)\n- Descending aorta: holodiastolic reversal, EDV **≥20 cm/s**",
+  "sec": "Aortic regurgitation: severity grading",
+  "src": "Cardiac 4; ESC/EACTS 2025 Fig 4, BSE 2024; TSRA ch. 56",
+  "tag": "number"
+ },
+ {
+  "q": "Grade aortic regurgitation by EROA, regurgitant volume and fraction, and CMR.",
+  "a": "- EROA: <10; 10–29; severe **≥30 mm²**\n- RVol: <30; 30–59; severe **≥60 mL**/beat\n- RF: <30%; 30–49%; severe **≥50%** (2025 Fig 4: **>50%**, the newer figure)\n- CMR RF **>40%**; CMR LVESVi **≥43 mL/m²** proposed surgical cut-off",
+  "sec": "Aortic regurgitation: severity grading",
+  "src": "Cardiac 4; Cardiac 9; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "In a viva, how do you present the echo signs of severe AR, and what can cause overestimation?",
+  "a": "- Three specific signs first: VC **>6 mm**, **holodiastolic reversal**, EROA **≥30 mm²** with RVol **≥60 mL**\n- Then the supportive ones\n- High BP at the time of the scan **overestimates** regurgitant volume",
+  "sec": "Aortic regurgitation: severity grading",
+  "src": "Cardiac 4; ESC/EACTS 2025 s7.2",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 triggers for surgery in severe AR?",
+  "a": "- Symptomatic: any LVEF unless prohibitive risk: **I B**\n- Asymptomatic: LVESD **>50 mm**, LVESDi **>25 mm/m²** (esp. BSA <1.68), or LVEF **≤50%**: **I B**\n- At CABG or ascending surgery: **I C**\n- Low risk: LVESDi **>22 mm/m²**, LVESVi **>45 mL/m²**, or LVEF **≤55%**: **IIb B**\n- Text only: LVEDD >65 mm with progression",
+  "sec": "Aortic regurgitation: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed in the AR low-risk trigger from 2021 to 2025, and how does ACC/AHA 2020 grade AR triggers?",
+  "a": "- 2021: LVESDi **>20 mm/m²** (IIb C); 2025: **>22 mm/m²** (IIb B). Atlas drafts quoting 20–22 are out of date\n- ACC/AHA 2020: LVEF ≤55% **Class I**; LVESD >50 mm **IIa**; LVEDD >65 mm **IIb**",
+  "sec": "Aortic regurgitation: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025 Table 4; TSRA ch. 56",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about AV repair, TAVI for AR, aortic replacement and follow-up?",
+  "a": "- AV repair at experienced centres if durable: **IIa B**\n- TAVI if inoperable with suitable anatomy: **IIb B**\n- AV surgery, low risk: replace root or ascending if **≥45 mm** (IIa C)\n- Follow-up: severe asymptomatic yearly; 3–6-monthly near thresholds; moderate AR echo every 2 years",
+  "sec": "Aortic regurgitation: intervention triggers",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Grade primary mitral regurgitation by vena contracta, EROA, RVol and RF.",
+  "a": "- VC: <3; 3–6.9; severe **≥7 mm** (≥8 mm biplane)\n- EROA primary: <20; 20–39; **≥40 mm²**\n- RVol: <30; 30–59; **≥60 mL** (≥45 in low flow)\n- RF: <30%; 30–49%; **≥50%** (TSRA moderate 30–50%)\n- Pulmonary veins: systolic **reversal** in severe",
+  "sec": "Mitral regurgitation: severity grading",
+  "src": "Cardiac 1; Cardiac 9; ASE 2017; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is secondary MR graded and what defines atrial secondary MR?",
+  "a": "- Grade after GDMT, euvolaemic, normotensive\n- EROA **≥30 mm²** and/or RVol **≥45 mL** affect outcome\n- Atrial SMR (all needed): LVEF **≥50%**; LVEDD <56 mm women, <63 mm men; annulus AP **>35 mm**; LAVI **>34 mL/m²**",
+  "sec": "Mitral regurgitation: severity grading",
+  "src": "Cardiac 1; ESC/EACTS 2025 Fig 12",
+  "tag": "classification"
+ },
+ {
+  "q": "What supportive echo signs indicate severe MR, and how is prolapse defined?",
+  "a": "- Mitral inflow E-wave dominant, **>1.2 m/s**\n- VTI mitral ÷ VTI LVOT **>1.4**\n- Morphology: flail, large coaptation defect, severe tenting, large convergence zone\n- Prolapse: more than **2 mm** systolic displacement beyond the annular plane in long-axis view",
+  "sec": "Mitral regurgitation: severity grading",
+  "src": "Cardiac 1; Cardiac 9; TSRA ch. 48",
+  "tag": "number"
+ },
+ {
+  "q": "What are the triggers for surgery in asymptomatic severe primary MR (ESC/EACTS 2025)?",
+  "a": "- LV dysfunction: LVESD **≥40 mm**, LVESDi **≥20 mm/m²**, or LVEF **≤60%**: I B\n- Normal LV, low risk, durable repair likely, **3 of 4**: AF; SPAP >50 mmHg; LAVI ≥60 mL/m² or LA ≥55 mm; secondary TR ≥moderate: **I B (new)**\n- AF or SPAP >50: IIa B\n- LAVI ≥60 or LA ≥55 mm at a Heart Valve Centre: IIa B",
+  "sec": "Mitral regurgitation: intervention triggers",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the COAPT-type (Table 7) criteria for TEER in ventricular secondary MR?",
+  "a": "I A, if persistent on GDMT and CRT, no CAD, LVEF <50%:\n- NYHA **≥II**\n- LVEF **20–50%**\n- LVESD **≤70 mm**\n- SPAP **≤70 mmHg**\n- BNP ≥300 or NT-proBNP ≥1000 pg/mL, or HF admission in past year\n- No severe RV dysfunction",
+  "sec": "Mitral regurgitation: intervention triggers",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 recommendations for MR at CABG, atrial SMR and high-risk primary MR?",
+  "a": "- Symptomatic severe primary MR: surgery, repair if durable **I B**\n- High risk, suitable anatomy: TEER **IIa B**\n- Severe ventricular SMR at CABG: **I B**; moderate SMR at CABG: **IIb B**\n- Severe atrial SMR, symptomatic: MV surgery + AF ablation + LAAO **IIa B**\n- Severe MR at other valve surgery: **I C**",
+  "sec": "Mitral regurgitation: intervention triggers",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which anatomical features predict annuloplasty failure in secondary MR?",
+  "a": "- Coaptation depth (tenting height) **≥10 mm** (approximate)\n- Tenting area **>2.5 cm²** (2025 text: >1.35 cm²/m²)\n- Posterior leaflet angle **>45°**\n- LVEDD **>65 mm**: consider replacement\n- ACC/AHA 2020: asymptomatic repair IIa if repair chance >95% and mortality <1%",
+  "sec": "Mitral regurgitation: intervention triggers",
+  "src": "Cardiac 1; ESC/EACTS 2025; thresholds sheet; TSRA ch. 59",
+  "tag": "number"
+ },
+ {
+  "q": "Grade mitral stenosis by area, PHT and gradient.",
+  "a": "- MVA **≤1.5 cm²**: clinically significant or severe (planimetry preferred)\n- MVA **≤1.0 cm²**: very severe (ACC/AHA)\n- PHT **≥150 ms** supports severe (≥220 very severe)\n- Mean gradient **>10 mmHg** at 60–80 bpm supports severe\n- MVA = 220 ÷ PHT: unreliable after PMC, with AR, or a stiff LV",
+  "sec": "Mitral stenosis: grading and intervention",
+  "src": "Cardiac 1; Cardiac 9; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How do the mitral stenosis grading schemes differ (EAE/ASE 2009, TSRA, ESC 2025)?",
+  "a": "- 2009 EAE/ASE: severe **<1.0 cm²** with gradient >10; moderate 1.0–1.5 with 5–10 mmHg\n- TSRA: severe **1.0–1.5 cm²** with 5–10 mmHg and PHT >150 ms\n- ESC 2025 intervenes at **≤1.5 cm²**\n- Say which scheme you quote",
+  "sec": "Mitral stenosis: grading and intervention",
+  "src": "Cardiac 9 (checked 25 Nov 2026 vs EAE/ASE 2009 Table 9); TSRA ch. 48",
+  "tag": "classification"
+ },
+ {
+  "q": "When is PMC or surgery indicated in mitral stenosis (ESC/EACTS 2025)?",
+  "a": "- Symptomatic, no unfavourable features: **PMC I B**\n- Symptomatic, unsuitable for PMC: surgery **I C**\n- Asymptomatic, high embolic risk, SPAP >50, pregnancy or major NCS: PMC **IIa C**\n- Extensive MAC, symptomatic, expert centre: TMVI **IIb C**\n- Wilkins **≤8** favours PMC; >8 or Cormier 3 unfavourable; exercise mean gradient >15 mmHg significant",
+  "sec": "Mitral stenosis: grading and intervention",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the contraindications to PMC, and what anticoagulation is used in AF with rheumatic MS?",
+  "a": "- MVA **>1.5 cm²**; LA thrombus; more than mild MR\n- Severe or bicommissural calcium; no commissural fusion\n- Severe aortic or tricuspid disease needing surgery; CAD needing CABG\n- AF with rheumatic MS and MVA **≤2.0 cm²**: **no DOAC** (VKA, INR 2–3) **III B**",
+  "sec": "Mitral stenosis: grading and intervention",
+  "src": "Cardiac 1; ESC/EACTS 2025 Table 8",
+  "tag": "decision"
+ },
+ {
+  "q": "Grade tricuspid regurgitation into severe, massive and torrential.",
+  "a": "- VC (biplane): severe **≥7 mm**; massive **14–20**; torrential **≥21**\n- EROA (PISA): severe **≥40 mm²**; massive 60–79; torrential **≥80**\n- RVol ≥45 mL; RF ≥50%; PISA radius ≥9 mm; 3D VCA ≥75 mm²\n- Hepatic vein systolic reversal; dense triangular early-peaking CW jet",
+  "sec": "Tricuspid regurgitation: grading, and RV size and function",
+  "src": "Cardiac 2; ESC/EACTS 2025 Fig 15; Echo archive",
+  "tag": "number"
+ },
+ {
+  "q": "Give the ESC/EACTS 2025 thresholds for RV dysfunction and severe dysfunction.",
+  "a": "- TAPSE: **<17 mm** / <10 mm\n- TDI s′: **<10 cm/s** / <6 (sheet: <9.5)\n- FAC: **≤35%** / ≤22%\n- Free wall strain / GLS: <23% / <21%; severe <11% / <9%\n- 3D RVEF: <50% / <35%\n- TAPSE/SPAP **<0.31 mm/mmHg**: uncoupling",
+  "sec": "Tricuspid regurgitation: grading, and RV size and function",
+  "src": "Cardiac 2; ESC/EACTS 2025 Fig 15; thresholds sheet",
+  "tag": "number"
+ },
+ {
+  "q": "Give the ESC/EACTS 2025 thresholds for RV dilatation, and why must RHC precede TR intervention?",
+  "a": "- RV basal diameter index **>24 mm/m²** (sheet: basal >41 mm)\n- Mid-diameter and tricuspid annulus index **>21 mm/m²**\n- RVEDVi **>95 mL/m²**; RVESVi **>37 mL/m²**\n- In severe TR echo **underestimates PA pressure** and **overestimates RV function**: RHC for every candidate\n- High PH probability: TR velocity >3.4 m/s",
+  "sec": "Tricuspid regurgitation: grading, and RV size and function",
+  "src": "Cardiac 2; ESC/EACTS 2025; Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "When should TR be addressed at left-sided valve surgery (ESC/EACTS 2025)?",
+  "a": "- Severe TR: concomitant TV surgery, repair if possible: **I B**\n- Moderate TR: repair; **no annulus criterion**: **IIa B**\n- Mild secondary TR with annulus **≥40 mm** or **>21 mm/m²**: **IIb B** (was IIa B in 2021)\n- Guideline check and Start list still carry \"moderate with annulus ≥40 mm IIa\": use Rec Table 9",
+  "sec": "Tricuspid: intervention triggers",
+  "src": "Cardiac 2; ESC/EACTS 2025 Rec Table 9",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is isolated tricuspid intervention indicated (ESC/EACTS 2025)?",
+  "a": "- Severe primary TR, symptomatic, no severe RV dysfunction or PH: **I C**\n- Severe primary TR, asymptomatic, RV dilating or falling: **IIa C**\n- Severe secondary TR, symptomatic or RV dilating, no severe LV/RV dysfunction or PH: **IIa B**\n- High-risk symptomatic: transcatheter **IIa A**\n- Severe TS (mean >5 mmHg): surgery **I C**",
+  "sec": "Tricuspid: intervention triggers",
+  "src": "Cardiac 2; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is TRI-SCORE used for, and which tenting measures predict ring failure in TR?",
+  "a": "- TRI-SCORE **≤3**: isolated surgery improves 10-year survival; **≥6**: no benefit over conservative care\n- Tenting height **>8 mm** or area **>1.6 cm²**: ring alone likely to fail: augment or replace\n- Concomitant repair raises pacemaker rate (CTSN **14.1% vs 2.5%**)\n- TS sheet: gradient ≥5, PHT ≥190 ms, area ≤1.0 cm²",
+  "sec": "Tricuspid: intervention triggers",
+  "src": "Cardiac 2; ESC/EACTS 2025; CTSN NEJM 2022; Echo archive",
+  "tag": "number"
+ },
+ {
+  "q": "Grade pulmonary stenosis and pulmonary regurgitation (ACC/AHA ACHD 2025).",
+  "a": "- PS peak gradient: mild <36 (<3 m/s); moderate 36–64; severe **>64 mmHg (>4 m/s)**, mean >35–40\n- PR CMR RF: <20%; 20–40%; severe **>40%**\n- PR CMR RVol: <30; 30–59; **60 mL** (as printed)\n- Echo: PHT <100 ms; PR index <0.77; branch PA reversal\n- PS: balloon first; surgery for dysplastic valve or annular hypoplasia",
+  "sec": "Pulmonary valve: grading and replacement triggers",
+  "src": "Congenital 3; ACC/AHA ACHD 2025; Echo archive",
+  "tag": "number"
+ },
+ {
+  "q": "When is pulmonary valve replacement indicated after Fallot repair (ACC/AHA ACHD 2025 versus ESC 2020)?",
+  "a": "- Symptomatic, ≥moderate (RF ≥25% or RVSP >2/3 systemic): **1 B-NR**\n- Asymptomatic, ≥2 of: RVESVi **>80 mL/m²**; RVEDV ≥2× LVEDV; RVEF ≤46%; LVEF ≤50%; falling exercise capacity: **2a B-NR**\n- ESC 2020: RVESVi >80 or RVEDVi **≥160**, falling function, progressive TR, QRS >180 ms (IIa)\n- RVEDVi 160 no longer stand-alone in 2025",
+  "sec": "Pulmonary valve: grading and replacement triggers",
+  "src": "Cardiac 3; ACC/AHA ACHD 2025; ESC 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "Summarise the asymptomatic Class I LV triggers for AS, AR and primary MR.",
+  "a": "- AS: LVEF **<50%** (earlier <55% IIa)\n- AR: LVEF **≤50%**; LVESD **>50 mm**; LVESDi **>25 mm/m²** (earlier IIb: ≤55%, >22, LVESVi >45)\n- Primary MR: LVEF **≤60%**; LVESD **≥40 mm**; LVESDi **≥20 mm/m²**\n- Ventricular SMR (TEER): LVEF 20–50%; LVESD ≤70 mm\n- TR: operate before RV failure",
+  "sec": "LV and RV thresholds at a glance",
+  "src": "Cardiac 9; Cardiac 1; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "Give the key general thresholds: BSA for indexing, LAVI, SPAP, HF phenotypes and PH haemodynamics.",
+  "a": "- BSA **<1.68 m²**: use indexed dimensions\n- LAVI ≥60 mL/m²; SPAP >50 mmHg\n- HF (ESC 2026): reduced <50%, preserved ≥50%; mildly reduced group **removed**\n- Pre-capillary PH: mPAP **>20**, PAWP **≤15**, PVR **>2 WU**; post-capillary: PAWP >15, PVR ≤2; severe: mPAP >35 or PVR >5",
+  "sec": "LV and RV thresholds at a glance",
+  "src": "Cardiac 9; Cardiac 18; Cardiac 2; ESC/EACTS 2025; ESC 2026 HF",
+  "tag": "number"
+ },
+ {
+  "q": "Describe normal washing jets and their volume for each mechanical valve type.",
+  "a": "- Bileaflet (St Jude, On-X, Carbomedics): two jets per pivot, symmetrical, converging: **5–10 mL**\n- Single tilting disc: small peripheral jets; Medtronic Hall adds central jet: **5–9 mL**\n- Caged ball: closing volume only: **2–6 mL**\n- Bioprosthesis: little or none",
+  "sec": "Prosthetic valves: normal regurgitation, obstruction and deterioration",
+  "src": "Cardiac 9; ASE 2009/2024",
+  "tag": "number"
+ },
+ {
+  "q": "What echo thresholds suggest aortic and mitral prosthetic obstruction?",
+  "a": "- Aortic: peak **>4 m/s**, mean **≥35 mmHg**, or rise ≥20 from baseline; DVI **<0.25**; AT **>100 ms** (AT/ET >0.37): obstruction rather than high flow/PPM\n- Mitral: peak E **≥2.5 m/s**; mean **>10 mmHg**; PHT **>200 ms**; VTI ratio **>2.5**\n- CT: <145 HU thrombus, ≥145 HU pannus (supportive)",
+  "sec": "Prosthetic valves: normal regurgitation, obstruction and deterioration",
+  "src": "Cardiac 8; Cardiac 9; thresholds sheet, approximate",
+  "tag": "number"
+ },
+ {
+  "q": "Define moderate and severe bioprosthetic valve deterioration (VARC-3).",
+  "a": "- Moderate (stage 2): mean rises **≥10 to ≥20 mmHg**, with EOA down ≥0.3 cm² or ≥25%, or DVI down 0.1 or 20%\n- Severe (stage 3): rise **≥20 to ≥30 mmHg**, with EOA down ≥0.6 cm² or ≥50%, or DVI down 0.2 or 40%, or new severe regurgitation",
+  "sec": "Prosthetic valves: normal regurgitation, obstruction and deterioration",
+  "src": "Cardiac 8; Cardiac 4; handbook, as taught",
+  "tag": "classification"
+ },
+ {
+  "q": "When is reoperation indicated for prosthetic valve dysfunction (ESC/EACTS 2025)?",
+  "a": "- Symptomatic, significant gradient rise (thrombosis excluded) or severe regurgitation: **I**\n- Obstructive mechanical thrombosis, critically ill: urgent replacement **I**\n- Thrombus **>10 mm** with embolism: **IIa**\n- Asymptomatic severe bioprosthetic dysfunction, low risk: **IIa**",
+  "sec": "Prosthetic valves: normal regurgitation, obstruction and deterioration",
+  "src": "Cardiac 4; Cardiac 8; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Define patient-prosthesis mismatch for aortic and mitral prostheses.",
+  "a": "Indexed EOA (cm²/m²):\n- Aortic: none >0.85; moderate **≤0.85**; severe **≤0.65** (BMI ≥30: ≤0.70, ≤0.55)\n- Mitral: none >1.2; moderate **≤1.2**; severe **≤0.9** (BMI ≥30: ≤1.0, ≤0.75)\n- TSRA: aortic moderate 0.66–0.85; mitral 0.91–1.2",
+  "sec": "Patient-prosthesis mismatch and paravalvular leak",
+  "src": "Cardiac 8; Cardiac 9; TSRA ch. 48",
+  "tag": "number"
+ },
+ {
+  "q": "What defines a small aortic annulus and how do you avoid PPM?",
+  "a": "- Surgical sizer **≤21 mm**, or CT annulus area **≤430 mm²**\n- Enlarge the root or change the prosthesis if predicted EOAi **≤0.85**\n- In the young, aim for a bioprosthesis **≥23 mm** so valve-in-valve stays possible",
+  "sec": "Patient-prosthesis mismatch and paravalvular leak",
+  "src": "Cardiac 4; Cardiac 9",
+  "tag": "decision"
+ },
+ {
+  "q": "How is paravalvular leak graded and distinguished from a washing jet?",
+  "a": "- Surgical aortic: jet neck <10% mild; **10–29%** moderate; **≥30%** severe of circumference (some TAVI protocols: 10–19, ≥20)\n- Washing jet: inside ring at hinges; multiple, symmetrical, low momentum; can look up to **5 cm** long\n- PVL: outside ring; single, eccentric, crescentic neck, mosaic, convergence beyond valve\n- Rocking: usually **>40%** of ring dehisced",
+  "sec": "Patient-prosthesis mismatch and paravalvular leak",
+  "src": "Cardiac 9; ASE 2009/2024, EACVI 2016 (corrected 25 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "When is a paravalvular leak reoperated, and what must a new PVL be assumed to be?",
+  "a": "- Reoperate (I) if due to **endocarditis**, or causing **haemolysis** needing repeated transfusion, or **heart failure**\n- Transcatheter closure for suitable leaks\n- A new PVL is **endocarditis until proved otherwise**\n- Circumferential extent over-calls multiple small jets, under-calls one wide jet",
+  "sec": "Patient-prosthesis mismatch and paravalvular leak",
+  "src": "Cardiac 4; Cardiac 9; ESC/EACTS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Which echo findings in left-sided endocarditis trigger emergency or urgent surgery (ESC 2023)?",
+  "a": "- Emergency (**<24 h**): severe acute regurgitation, obstruction or fistula with refractory pulmonary oedema or shock: I B\n- Urgent (**3–5 days**): severe regurgitation/obstruction with HF or poor tolerance: I B\n- Urgent: abscess, false aneurysm, fistula, enlarging vegetation, dehiscence, new AV block: I B",
+  "sec": "Endocarditis: echo findings that trigger surgery",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What vegetation and infection criteria trigger surgery in left-sided IE (ESC 2023)?",
+  "a": "- Vegetation **≥10 mm** after ≥1 embolic episode despite antibiotics: **I B**\n- ≥10 mm with another indication: **I C**\n- ≥10 mm, no severe dysfunction or embolism, low risk: **IIb B**\n- Persistent positive cultures **>1 week**: **IIa B**\n- PVE due to S. aureus or non-HACEK Gram-negatives: **IIa C**\n- Vegetation >30 mm: particularly high neurological risk",
+  "sec": "Endocarditis: echo findings that trigger surgery",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is surgery indicated for right-sided endocarditis (ESC 2023)?",
+  "a": "- RV dysfunction from acute severe TR unresponsive to diuretics: **I B**\n- Residual tricuspid vegetation **>20 mm** after recurrent septic emboli: **I C** (archive says ≥20 mm and combined criteria; course pack: any one)\n- Respiratory failure needing ventilation after recurrent emboli: **I B**\n- Left-sided involvement: **I C**\n- Persistent bacteraemia after ≥1 week: **IIa C**\n- Isolated right-sided vegetation alone is not an indication",
+  "sec": "Endocarditis: echo findings that trigger surgery",
+  "src": "Cardiac 8; ESC 2023 Rec Table 21",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the IE surgery timing bands, and when is cardiac CT used?",
+  "a": "- Emergency **<24 h**; urgent **3–5 days** (48–72 h in the Figure 11 stroke pathway); non-urgent during the same admission\n- Cardiac CT for perivalvular extension when echo is inconclusive\n- MAC can hide posterior mitral extension",
+  "sec": "Endocarditis: echo findings that trigger surgery",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Give the angles and uses of the ME four-chamber, commissural, two-chamber and long-axis TOE views.",
+  "a": "- ME 4C: about **10–20°**: both ventricles; A2/P2 (A1/P1 withdrawn, A3/P3 advanced)\n- ME commissural **50–70°**: P3, A2, P1 left to right\n- ME 2C **80–100°**: inferior and anterior walls; appendage; coronary sinus\n- ME LAX **120–140°**: P2/A2; LVOT, annulus, sinuses, STJ; vena contracta",
+  "sec": "TOE: key views",
+  "src": "Cardiac 9; ASE/SCA 2013 (angles checked 25 Nov 2026)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Give the angles and uses of the ME AV short-axis, bicaval, RV inflow-outflow and transgastric TOE views.",
+  "a": "- ME AV SAX **25–45°**: cusps (non-coronary beside septum, right anterior); planimetry; ostia\n- ME bicaval **90–110°**: septum, PFO, venous cannula and wire\n- ME RV inflow-outflow **50–70°**: TV, RVOT, PV; TR velocity\n- TG mid-papillary SAX **0–20°**: three coronary territories; monitoring view\n- Deep TG 5C 0–20°: AV and LVOT gradients, PVL",
+  "sec": "TOE: key views",
+  "src": "Cardiac 9; ASE/SCA 2013 (corrected 25 Nov 2026)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How many views are in a focused and full TOE, what can TOE not see, and what does a dilated coronary sinus imply?",
+  "a": "- Focused intraoperative study **11 views**; full **28 views** (ASE/SCA 2013)\n- Blind spot: **distal ascending aorta and proximal arch** (trachea): scan epiaortically\n- Descending aorta views: atheroma, dissection, IABP tip just beyond left subclavian\n- Dilated coronary sinus: **persistent left SVC**: retrograde cardioplegia unreliable",
+  "sec": "TOE: key views",
+  "src": "Cardiac 9; ASE/SCA 2013; Cardiac day summary",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the TOE acceptance criteria after mitral repair?",
+  "a": "- No more than **mild** MR\n- Mean gradient **<5 mmHg**\n- Coaptation length **5–8 mm** (Carpentier rule: A2–P2 coaptation height **≥8 mm**)\n- **No SAM**\n- Otherwise go back on bypass",
+  "sec": "TOE in theatre: measurements and acceptance criteria",
+  "src": "Cardiac 1; Cardiac day summary; Dreyfus",
+  "tag": "number"
+ },
+ {
+  "q": "What are the TOE acceptance criteria after aortic valve repair or valve-sparing root (EACTS 2026)?",
+  "a": "Accept:\n- AR grade **≤1** and central\n- Coaptation length **≥4 mm**; effective height **≥9 mm**\n- Gradient ≤15/30 mmHg; annulus 21–24 mm\nGo back: AR >1 or eccentric; coaptation <4; eH <9; annulus 26–27 mm\n(Atlas draft, not checked: eH 8–9 mm)",
+  "sec": "TOE in theatre: measurements and acceptance criteria",
+  "src": "Cardiac 4; EACTS 2026 repair consensus",
+  "tag": "number"
+ },
+ {
+  "q": "Which pre-repair echo measurements predict SAM after mitral repair?",
+  "a": "- AL:PL **<1.3** (Cardiac 9 ≤1.3; TSRA <1.4)\n- C-sept distance **<25 mm**\n- PL height **>15 mm**\n- Basal septum **≥15 mm**\n- Aortomitral angle **<120°**\n- Treatment: fill, slow the heart, stop inotropes, raise afterload; revise if persists",
+  "sec": "TOE in theatre: measurements and acceptance criteria",
+  "src": "Cardiac 1; Cardiac 9; TSRA ch. 60",
+  "tag": "number"
+ },
+ {
+  "q": "What aortic valve measurements guide repair (geometric height, effective height, basal ring)?",
+  "a": "- Cusp geometric height retracted if **≤16 mm** tricuspid, **≤19 mm** bicuspid\n- Effective height target **9–10 mm**; <9 mm = prolapse\n- Basal ring **≥26 mm** predicts failure without annuloplasty (sheet: about 27)",
+  "sec": "TOE in theatre: measurements and acceptance criteria",
+  "src": "Cardiac 4; EACTS 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What intraoperative TOE pitfalls apply to atheroma, anaesthesia and new wall motion abnormalities?",
+  "a": "- Atheroma mobile or **>4–5 mm**: change cannulation and clamp plan (ESC 2024: severe ≥4 mm)\n- Anaesthesia **under-grades** regurgitation, often by a full grade: decide on the awake study or restore BP\n- New lateral abnormality after mitral surgery: **circumflex injury** until proved otherwise\n- New inferior abnormality: usually **air in the RCA**",
+  "sec": "TOE in theatre: measurements and acceptance criteria",
+  "src": "Cardiac 9; ESC 2024 Table 14; Cardiac day summary",
+  "tag": "complication"
+ },
+ {
+  "q": "Which echo features distinguish constriction from restriction?",
+  "a": "- Medial e′: constriction preserved, Mayo **>8 cm/s**; restriction **≤6 cm/s**\n- Annulus reversus: medial > lateral e′ in 75%\n- Septal bounce or respiratory shift\n- Hepatic vein expiratory diastolic reversal ratio **>0.78**\n- Respiratory variation: mitral E **>25%**, tricuspid E **>40%**",
+  "sec": "Constriction against restriction",
+  "src": "Cardiac 16; ESC 2025 pericardial; TSRA ch. 48",
+  "tag": "number"
+ },
+ {
+  "q": "What catheter findings and Mayo criteria accuracy apply to constriction?",
+  "a": "- Equal end-diastolic pressures; RVEDP **>1/3 RVSP** (95% sensitive); square root sign\n- Discordant RV/LV systolic pressures with respiration (Atlas, not checked)\n- Mayo (bounce + e′ >8 or HV ratio >0.78): sens **87%**, spec **91%**; all criteria: sens 64%, spec 97%\n- Pericardium normal thickness in up to **20%**",
+  "sec": "Constriction against restriction",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 86",
+  "tag": "number"
+ },
+ {
+  "q": "How is effusive-constrictive pericarditis defined, and what are the tamponade echo signs and IVC-based RA pressures?",
+  "a": "- Effusive-constrictive: RA pressure fails to fall by **50%** or below **10 mmHg** after pericardiocentesis\n- Tamponade: RV diastolic collapse **> one third** of cycle; fixed IVC\n- IVC <2.1 cm collapsing >50%: **3–5 mmHg**; <2.1 not collapsing: **8**; >2.1 not collapsing: **15**\n- Multimodality imaging in all (I C); catheter if inconclusive (IIa C)",
+  "sec": "Constriction against restriction",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 48, 86; Cardiac 9",
+  "tag": "number"
+ }
+]

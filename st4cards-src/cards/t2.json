@@ -1,0 +1,485 @@
+[
+ {
+  "q": "How do TLCO, KCO and VA relate, and what do low and high KCO patterns mean?",
+  "a": "- TLCO = KCO × VA\n- Low TLCO, low KCO: emphysema, pulmonary vascular disease, anaemia\n- Low TLCO, low VA, low or normal KCO: ILD\n- Low TLCO, **high KCO**, low VA: extrapulmonary restriction or previous resection\n- Normal KCO with low VA is **not reassuring**: should be high for that volume",
+  "sec": "KCO",
+  "src": "Thoracic 2 notes",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which gas transfer value is used for predicted postoperative calculations?",
+  "a": "- **TLCO, corrected for haemoglobin**\n- Used for ppo calculations and the **60%** and **40%** tiers\n- Repeat after induction treatment",
+  "sec": "KCO",
+  "src": "Thoracic 2 notes",
+  "tag": "number"
+ },
+ {
+  "q": "How is a flow-volume loop read, and which parts are effort-dependent?",
+  "a": "- Expiration above axis from TLC (left) to RV (right); inspiration below\n- First quarter of expiration effort-dependent (peak flow); rest effort-independent (small airways)\n- Whole inspiratory limb effort-dependent\n- Quality: sharp early peak, no cough, **three reproducible** loops; rounded low peak = poor effort",
+  "sec": "Flow-volume loops",
+  "src": "Thoracic 2, from memory; partly checked vs Stoller 1992",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the flow-volume loop patterns of the three central airway obstructions.",
+  "a": "- Variable extrathoracic: **inspiratory** plateau; MEF/MIF **>1, often >2**: cord palsy, goitre, cervical malacia\n- Variable intrathoracic: **expiratory** plateau; ratio **well under 1**: lower tracheal or carinal tumour or malacia\n- Fixed: both limbs flattened (box); ratio about **1**: post-intubation stenosis, circumferential tumour",
+  "sec": "Flow-volume loops",
+  "src": "Thoracic 2; checked vs Stoller, Cleve Clin J Med 1992",
+  "tag": "classification"
+ },
+ {
+  "q": "Why does a floppy airway segment give opposite loops above and below the thoracic inlet?",
+  "a": "- Outside chest: surrounded by **atmospheric** pressure; on inspiration intraluminal pressure falls, segment narrows; splinted open on expiration\n- Inside chest: surrounded by **pleural** pressure; on forced expiration pleural > airway pressure, segment narrows; inspiration pulls it open\n- Rigid lesion: limits flow equally both ways",
+  "sec": "Flow-volume loops",
+  "src": "Thoracic 2; checked vs Stoller 1992",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe obstructive, restrictive, single-bronchus and sawtooth flow-volume loops.",
+  "a": "- Obstructive: reduced peak, **scooped** descending limb; emphysema: abrupt fall then long low tail\n- Restrictive: tall, narrow; flows normal or high for volume\n- One main bronchus: **biphasic** expiratory limb (tumour, sleeve or transplant stricture)\n- Sawtooth: oscillation: sleep apnoea, neuromuscular or extrapyramidal disease",
+  "sec": "Flow-volume loops",
+  "src": "Thoracic 2, from memory, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "How sensitive is the flow-volume loop for tracheal stenosis, and what numbers suggest central obstruction?",
+  "a": "- Insensitive: trachea usually narrowed to about **8 mm** or less before a plateau appears\n- Normal loop does not exclude stenosis: CT and bronchoscopy do\n- Empey index: FEV1 (mL) ÷ PEF (L/min)\n- PEF reduced out of proportion to FEV1\n(from memory)",
+  "sec": "Flow-volume loops",
+  "src": "Thoracic 2, from memory, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Where does the flow-volume loop help in thoracic surgical practice?",
+  "a": "- Stridor after intubation or tracheostomy: fixed pattern = stenosis; follows dilatation, stenting, resection\n- Goitre and anterior mediastinal mass: inspiratory or fixed plateau = compression (CT has replaced erect/supine loops)\n- Non-responding asthma/COPD with preserved gas transfer: look for tracheal tumour\n- After sleeve or transplant: biphasic limb = stricture",
+  "sec": "Flow-volume loops",
+  "src": "Thoracic 2, from memory, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the design of JCOG0802 and CALGB 140503.",
+  "a": "- JCOG0802 (Saji, Lancet 2022): **1,106**, Japan; ≤2 cm, CTR >0.5; **segmentectomy** vs lobectomy, no wedge; endpoint **OS**\n- CALGB 140503 (Altorki, NEJM 2023): **697**, N America/Australia; ≤2 cm, **node negative by frozen section** before randomisation; sublobar (wedge 59%) vs lobectomy; endpoint **DFS**",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Saji Lancet 2022; Altorki NEJM 2023 (checked 17 and 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the main results of JCOG0802.",
+  "a": "- 5-year OS **94.3% vs 91.1%** (segmentectomy vs lobectomy), HR 0.663: non-inferior **and superior**\n- 5-year RFS 88.0% vs 87.9%\n- Local recurrence **10.5% vs 5.4%**\n- FEV1 fall at 1 year 8.5% vs 12.0% (3.5 points, short of the 10 set as meaningful)\n- No 30- or 90-day deaths",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Saji, Lancet 2022 (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the main results of CALGB 140503.",
+  "a": "- 5-year DFS **63.6% vs 64.1%**, HR 1.01: non-inferior (margin **1.306**)\n- 5-year OS **80.3% vs 78.9%**, HR 0.95\n- Locoregional recurrence **13.4% vs 10.0%**\n- FEV1 difference about 2 points at 6 months\n- 90-day mortality 1.2% vs 1.7% (pooled 1.4%)",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Altorki, NEJM 2023 (checked vs full text 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why is JCOG0802's survival advantage not a cancer advantage?",
+  "a": "- RFS identical; **local relapse doubled**\n- Difference came from more **non-cancer deaths** (incl. second cancers) after lobectomy\n- Hypothesis: more lung kept lets patients tolerate later treatment\n- Local relapses often salvaged by completion lobectomy",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Thoracic 2 commentary on JCOG0802",
+  "tag": "viva"
+ },
+ {
+  "q": "What caveats apply to applying CALGB 140503 in practice?",
+  "a": "- Applies only when hilar and mediastinal nodes **sampled and negative** at operation (697 of 1,080 preregistered randomised)\n- Not powered to compare wedge with segmentectomy\n- Absolute survival (80% vs 91–94% in Japan) reflects different populations: do not pool\n- Neither trial showed the lung function benefit",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Altorki NEJM 2023 (full text checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What margin is needed for sublobar resection, and when does lobectomy remain the operation?",
+  "a": "- Margin at least **2 cm** or at least the tumour diameter (margin:tumour ratio **≥1**)\n- Lobectomy if: tumour **>2 cm**, central, pure solid with adverse features (STAS, high SUV, micropapillary or solid on frozen section), margin not achievable, or **nodes positive** at operation\n- Viva: state size, solid component, location, nodal status, margin, then name the operation",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Thoracic 2; ESTS, NCCN, EACTS/ESTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare JCOG1211 and JCOG0804 with the randomised sublobar trials.",
+  "a": "- JCOG1211: single arm segmentectomy, **≤3 cm, CTR ≤0.5**, n=357; local recurrence 4%; 5-year OS **98%**\n- JCOG0804: single arm sublobar (wedge first), **≤2 cm, CTR ≤0.25**, n=333; local recurrence **0**; 5-year OS **99.4%**\n- Survival tracks the ground-glass component, not the operation",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "JCOG review, Jpn J Clin Oncol 2024 (table via search)",
+  "tag": "trial"
+ },
+ {
+  "q": "What selection rule for sublobar resection follows from the four JCOG/CALGB trials?",
+  "a": "- CTR **≤0.25** and **≤2 cm**: wedge\n- CTR **≤0.5** and up to **3 cm**: segmentectomy\n- CTR **>0.5** and ≤2 cm: segmentectomy or lobectomy\n- Larger or central: **lobectomy**\n- FEV1 saved is small: 2 to 3.5 points",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "JCOG review, Jpn J Clin Oncol 2024; Thoracic 2",
+  "tag": "decision"
+ },
+ {
+  "q": "How well does the JCOG0802 survival benefit generalise outside Japan (Potter NCDB, Tohmasi and Puri 2024)?",
+  "a": "- NCDB propensity analysis (stage IA, 2004–2017): **no survival difference** segmentectomy vs lobectomy\n- Reasons: 47% of JCOG tumours well differentiated; US disease more aggressive; NCDB has no recurrence data\n- Position: similar survival in selected patients; adequate nodal assessment always; segmentectomy learning curve\n- Viva: **equivalence, not superiority**, outside Japan",
+  "sec": "JCOG0802 and CALGB 140503 side by side",
+  "src": "Tohmasi and Puri, JTCVS 2024;167:365",
+  "tag": "viva"
+ },
+ {
+  "q": "How did real-world surgery after neoadjuvant chemo-immunotherapy in England compare with CheckMate 816?",
+  "a": "- England (Brunelli 2025, n=130): reached surgery **93.1%** vs 83%\n- Surgery >6 weeks after last cycle **62%**\n- Started MIS 75.2% vs 30%; conversion **18.7%** vs 11%\n- 90-day mortality **5.8%** (Europe 2.5%)\n- pCR **31.4%** vs 24%, no difference by stage",
+  "sec": "Surgery after chemo-immunotherapy: the real-world series",
+  "src": "Brunelli, Clin Lung Cancer 2025; EJCTS 2025; CheckMate 816 surgical report (checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What surgical lessons follow from the real-world chemo-immunotherapy series?",
+  "a": "- Timing slips: book theatre and restaging at **start** of neoadjuvant treatment\n- One in five MIS cases convert: expect hilar fibrosis; plan proximal arterial control\n- 90-day mortality 5.8%: include in consent; select carefully in stage III\n- UK abstract: any-grade complications **72% vs 41%** in trial\n- pCR in three in ten regardless of stage: offer pathway in stage II too",
+  "sec": "Surgery after chemo-immunotherapy: the real-world series",
+  "src": "Thoracic 2; Brunelli 2025; UK multicentre abstract",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe cross-field ventilation during carinal resection, step by step.",
+  "a": "- Long single-lumen tube at induction (course allows DLT at start)\n- Sterile armoured tube and circuit on the table\n- Traction sutures, divide distal bronchus; pull oral tube back\n- Intubate left main across the field; clamp RPA if shunt causes hypoxia\n- Sutures around the tube; tie back wall, remove it, advance oral tube across anastomosis\n- Test under saline, wrap, extubate in theatre",
+  "sec": "Carinal resection: cross-field ventilation and reconstruction",
+  "src": "Thoracic 2; Tapias and Lanuti 2018; TSRA ch. 40, 41",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the alternatives to cross-field intubation during carinal resection?",
+  "a": "- **HFJV** through a catheter: clear field; blood blown distally, CO2 retention, barotrauma\n- Intermittent apnoea: limited time\n- **VV-ECMO**: removes all tubes; for complex reconstructions, single lung, poor reserve\n- CPB: rare, tumour involving heart or great vessels; full heparin and lung injury",
+  "sec": "Carinal resection: cross-field ventilation and reconstruction",
+  "src": "Thoracic 2; CTSNet technique article; ECMO review (confirmed 17 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the carinal reconstruction chosen by length of tracheal resection?",
+  "a": "- Confined to carina: **neocarina** (bronchi sutured medially then to trachea); short gaps only\n- **<4 cm** trachea: trachea to **left main** end to end; right main end to side into trachea ≥1 cm above\n- **>4 cm**: trachea to **right main** end to end; left main into bronchus intermedius (Barclay)\n- Into bronchus or lung: carinal pneumonectomy, usually right\n- Left main tethered by the arch",
+  "sec": "Carinal resection: cross-field ventilation and reconstruction",
+  "src": "Tapias and Lanuti, Ann Cardiothorac Surg 2018 (checked 3 Dec 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "What approach and releases are used for carinal resection?",
+  "a": "- Right posterolateral thoracotomy, 4th/5th space, for most\n- Sternotomy (posterior pericardium between SVC and aorta) for carina-confined or bilateral hilar release\n- **Left** carinal pneumonectomy hardest: arch covers carina\n- Releases: pretracheal, neck flexion, inferior ligament, U-shaped pericardial hilar release; laryngeal adds little\n- Circumferential dissection ≤1–2 cm (TSRA 1–1.5 cm)",
+  "sec": "Carinal resection: cross-field ventilation and reconstruction",
+  "src": "Thoracic 2; TSRA ch. 40, 41; Tapias and Lanuti 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the anastomotic principles and selection rules for carinal resection?",
+  "a": "- Interrupted **4-0** absorbable, knots outside, tied with neck flexed\n- Correct size mismatch; cover with fat, pleura or intercostal flap; omentum after RT\n- Guardian stitch about a week; bronchoscopy before discharge\n- **N2 or N3** generally contraindicates; mediastinoscopy at same sitting\n- Not resectable usually if >4 cm distal trachea or >1.5 cm proximal bronchus needed",
+  "sec": "Carinal resection: cross-field ventilation and reconstruction",
+  "src": "Thoracic 2; Tapias and Lanuti 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the mortality of carinal resection and what did the Shanghai series show?",
+  "a": "- Carinal pneumonectomy about 7–15% (memory); corrected: **3% to 20%** after carinal resection, complications 11–50% (Weder and Inci 2016)\n- Causes: post-pneumonectomy oedema, anastomotic failure: restrict fluid, avoid high airway pressure\n- Shanghai (36 isolated resections): right thoracotomy 92%, cross-field 86%; complications **39%** (stenosis 22%, fistula 8%)",
+  "sec": "Carinal resection: cross-field ventilation and reconstruction",
+  "src": "Weder and Inci, J Thorac Dis 2016; Shanghai series 2006-2020",
+  "tag": "number"
+ },
+ {
+  "q": "How common are pulmonary vein variants on CT (Altinkaynak 2019)?",
+  "a": "- 550 CT scans\n- Typical two veins each side: **43.5%**\n- Any variant: **56.5%**\n- Left common vein: **32.2%**\n- Accessory right middle lobe vein(s): 20.4%\n- (Pictorial review: four veins 60–70%; accessory RML vein up to 26%: difference is definition)",
+  "sec": "Pulmonary vein variants before lung resection",
+  "src": "Altinkaynak and Koktener, Wien Klin Wochenschr 2019 (abstract only)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the risk of an unrecognised left common pulmonary vein trunk in lobectomy, and how is it avoided?",
+  "a": "- Stapling the trunk takes **all venous drainage** of the left lung: remaining lobe infarcts\n- Dissect to the bifurcation; see the vein of the lobe that stays before firing; divide the lobar branch\n- Case: left superior vein divided in error at VATS LLL with extrapericardial common trunk, reimplanted via thoracotomy",
+  "sec": "Pulmonary vein variants before lung resection",
+  "src": "Thoracic 2 (memory); Seok and Lee, J Cardiothorac Surg 2016 (abstract)",
+  "tag": "complication"
+ },
+ {
+  "q": "Which other pulmonary vein variants matter at lobectomy and what do you do?",
+  "a": "- RML vein to inferior vein or atrium: divided in lower lobectomy: trace on CT\n- Right posterior segment vein behind bronchus intermedius: bleeding at subcarinal dissection\n- Lingular vein to inferior vein: identify before dividing inferior vein\n- PAPVD of a remaining lobe: right heart failure after resection: count four veins\n- Short intrapericardial trunk: open pericardium\n(from memory)",
+  "sec": "Pulmonary vein variants before lung resection",
+  "src": "Thoracic 2, from memory, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the pre-resection CT checklist for pulmonary veins?",
+  "a": "- Count veins entering LA each side\n- Left common trunk? How long before it divides?\n- Where does the middle lobe vein go?\n- Vessel behind the bronchus intermedius?\n- Any vein draining to SVC, brachiocephalic, azygos or IVC?",
+  "sec": "Pulmonary vein variants before lung resection",
+  "src": "Thoracic 2, from memory",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does NICE NG122 say about mediastinal staging?",
+  "a": "- Nodes **≥10 mm** on CT: PET-CT then EBUS-TBNA and/or EUS-FNA if curative treatment possible (1.2.20)\n- Negative endosonography: consider surgical staging if suspicion high and would change treatment (1.2.22)\n- Chest wall or mediastinal invasion: CT may be unreliable; consider ultrasound (1.2.3)",
+  "sec": "NICE NG122 checked against the PDF",
+  "src": "NICE NG122 (read from PDF)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG122 say about fitness for lung resection (smoking, cardiac, lung, exercise)?",
+  "a": "- Smoking: raises complications but **do not postpone** surgery\n- Consider Thoracoscore\n- No surgery within **30 days of MI**; ≤2 risk factors with good capacity: no further tests\n- Spirometry and TLCO for all; ppo below **30%**: still offer if risk accepted\n- Good function: shuttle walk **>400 m** or VO2 max **>15 mL/kg/min**",
+  "sec": "NICE NG122 checked against the PDF",
+  "src": "NICE NG122 1.3-1.4 (read from PDF)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What operations does NICE NG122 recommend, and how is stage IIIA N2 managed?",
+  "a": "- Lobectomy, open or thoracoscopic; more extensive only for clear margins; node sampling in all\n- Stage 1–2a declining lobectomy: SABR or sublobar; no surgery: SABR\n- IIIA N2 operable: consider chemoradiotherapy with surgery; operate **3 to 5 weeks** after; seen by oncologist and surgeon\n- NG122 predates CALGB 140503 and neoadjuvant IO trials",
+  "sec": "NICE NG122 checked against the PDF",
+  "src": "NICE NG122 1.5-1.6 (read from PDF)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the shelf life of pre-resection investigations (ERS/ESTS 2025 slide deck)?",
+  "a": "- Contrast CT: **4 weeks** central/endobronchial, rapid growth, nodes; **6 weeks** stable peripheral\n- PET-CT: **8 weeks**\n- MRI brain: 4 weeks (stage II–III)\n- Spirometry, TLCO, ECG: **3 months**\n- Bloods: 4 weeks; bronchoscopy for central: 2 weeks",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck; ERS/ESTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "Give the ERS/ESTS 2025 tiers of predicted postoperative function.",
+  "a": "- **>60%**: normal risk: surgery, no further testing\n- **40–59%**: moderate: stair climb or shuttle; MDT\n- **<40%**: high: CPET and V/Q SPECT; explicit consent; consider sublobar or SABR\n- **<30%**: very high: not absolute contraindication\n- Stratify on the **lower** of ppoFEV1 and ppoTLCO; TLCO discriminates better in COPD",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck; ERS/ESTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How are predicted postoperative values calculated by segment counting?",
+  "a": "- Preop value × (1 − functional segments resected ÷ unobstructed segments)\n- Right pneumonectomy removes **10**, left **9**\n- In heterogeneous emphysema segment counting **overestimates** loss: V/Q SPECT can move unfit to fit",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck; ERS/ESTS 2025",
+  "tag": "physiology"
+ },
+ {
+  "q": "Give the VO2 max bands for lung resection risk and their implications.",
+  "a": "- **>20 mL/kg/min**: low: any resection incl. pneumonectomy\n- **15–20**: low to intermediate: lobectomy generally appropriate\n- **10–15**: intermediate: sublobar preferred\n- **<10**: high: SABR or ablation; surgery only with MDT consensus and consent\n- VE/VCO2 slope >35 caution; >41–42 high (2024 three-tier)",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck; ERS/ESTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What low-technology exercise tests are used and their cut-offs?",
+  "a": "- Stair climb: increased risk below **12 m** vertical (3–4 storeys)\n- Incremental shuttle walk: below **400 m**\n- 6-minute walk: below 400 m (distance-desaturation product adds discrimination)\n- Satisfactory low-tech test allows surgery without CPET; inadequate requires it",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck; ERS/ESTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What strategies are used for the high-risk lung resection patient?",
+  "a": "- VO2 max <10: SABR for peripheral stage I\n- ppoFEV1 and ppoTLCO both <30%: SABR or ablation\n- Severe COPD with cancer in destroyed lobe: resection + LVR\n- Fibrosis: sublobar with ILD team; acute exacerbation 10–30% (corrected: Sato 2014, 1,763 patients: **9.3%**, **43.9%** mortality when it occurs)\n- Frailty: prehabilitation **2–6 weeks**",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck; Sato 2014 (correction 29 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "Match lung cancer operations to indications as taught in the ST4 slide deck.",
+  "a": "- VATS or robotic lobectomy: stage I–II standard\n- Segmentectomy: **≤2 cm**, peripheral, solid component over half (wedge not equivalent)\n- Wedge: high risk, diagnostic, GGO-dominant\n- Sleeve: central tumour at lobar orifice; preferred to pneumonectomy\n- Pneumonectomy: mortality **5–8%**; last resort",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the 10-year JCOG0802 result and how does it affect practice?",
+  "a": "- 10-year OS **83.6% vs 79.8%**: no longer statistically significant\n- Local recurrence 11.2% vs 5.8% (slide figures)\n- Lobectomy remains standard above 2 cm; NICE still recommends lobectomy\n- Segmentectomy is an option to discuss, not a settled new standard",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck",
+  "tag": "trial"
+ },
+ {
+  "q": "Give adjuvant therapy for resected NSCLC by stage and molecular status (ST4 slides).",
+  "a": "- IA: none\n- IB EGFR (ex19del/L858R): **osimertinib 3 years**; IB ALK: **alectinib 2 years**; IB neither: chemo only for high-risk (>4 cm, pleural/vascular invasion, poor differentiation)\n- II–IIIA EGFR: cisplatin doublet ×4 then osimertinib; ALK: then alectinib (ALINA gave alectinib instead of chemo)\n- II–IIIA PD-L1 ≥1%: chemo then atezolizumab or pembrolizumab; <1%: chemo",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck",
+  "tag": "drug"
+ },
+ {
+  "q": "Describe surveillance after lung cancer resection, and the status of ctDNA.",
+  "a": "- 6 weeks: clinic and CXR\n- 3 months: baseline non-contrast CT\n- 6 and 12 months: CT (PET if suspicious)\n- Years 2–5: annual CT; after 5 years annual for second primaries\n- ctDNA detected recurrence median **4.7 months** before imaging (ADAURA); not yet standard\n- No neoadjuvant for stage I <4 cm N0, EGFR/ALK tumours",
+  "sec": "From the slide deck: fitness, operation and after",
+  "src": "ST4 slide deck",
+  "tag": "decision"
+ },
+ {
+  "q": "What exercise testing bands are in the archived course slide, and what is the source of the 12 m stair climb figure?",
+  "a": "- Stair climb **<12 m**; shuttle **<400 m**; 6MWT <400 m\n- VO2 bands as ERS/ESTS: >20, 15–20, 10–15, <10\n- VE/VCO2: <35 proceed; >35 caution; >41 or 42 high (Kristenson 2024)\n- Both stair figures from **Brunelli 2008**: <12 m high risk, **>22 m** low risk",
+  "sec": "Interactive course pack, 18 November 2026: exercise testing bands from the archive slide",
+  "src": "ST4 Interactive Course Pack archive slide (as taught); Brunelli Ann Thorac Surg 2008",
+  "tag": "number"
+ },
+ {
+  "q": "What is the consolidation-to-tumour ratio and what did JCOG0201 establish?",
+  "a": "- CTR = max diameter of solid part ÷ max diameter of whole tumour, thin-section CT, lung windows\n- 0 = pure GGO; 1.0 = pure solid; **0.5** separates GGO-dominant from solid-dominant\n- JCOG0201: radiologically non-invasive cancer = **≤2 cm with CTR ≤0.25** (specificity 98.7%)",
+  "sec": "JCOG trials",
+  "src": "Suzuki, J Thorac Oncol 2011 (abstract checked 3 Dec 2026)",
+  "tag": "classification"
+ },
+ {
+  "q": "What did JCOG0804 and JCOG1211 show?",
+  "a": "- JCOG0804 (JTCVS 2022): ≤2 cm, CTR ≤0.25; 314 analysed: 258 wide wedge, 56 segmentectomy; median margin 15 mm; 5-year RFS **99.7%**, **no local relapse**\n- JCOG1211 (Lancet Respir Med 2023): ≤3 cm, CTR ≤0.5; 357 segmentectomies with hilar and interlobar dissection; 5-year RFS **98.0%**",
+  "sec": "JCOG trials",
+  "src": "JCOG0804; JCOG1211; Nakagawa, Jpn J Clin Oncol 2024 (confirmed 17 and 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which ongoing JCOG trials test node dissection, segmentectomy vs wedge, and resection in IPF?",
+  "a": "- **JCOG1413**: lobe-specific vs systematic mediastinal node dissection, stage I–II; 1,507 accrued, follow-up maturing\n- **JCOG1909 (ANSWER)**: segmentectomy vs wedge in high-risk stage IA; ongoing\n- **JCOG1708 (SURPRISE)**: sublobar vs lobectomy in IPF with stage I; ongoing",
+  "sec": "JCOG trials",
+  "src": "Nakagawa, Jpn J Clin Oncol 2024;54:1237 (checked 25 Nov and 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should the JCOG sublobar trials be read critically?",
+  "a": "- Two of three practice-changing results are **single-arm** trials\n- JCOG0802 survival advantage from fewer non-cancer deaths; **faded by 10 years** (3.8%, p=0.268)\n- Local relapse about twice after segmentectomy; 2026 commentary: JCOG0802 and CALGB agree: absolute **5%** more local recurrence\n- Required node-negative and adequate margin; Japanese, mostly adenocarcinoma, never-smokers",
+  "sec": "JCOG trials",
+  "src": "JCOG trials; Lancet Respir Med commentary 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What did JCOG0403, JCOG9502 and JCOG1205/1206 show?",
+  "a": "- JCOG0403: SABR **48 Gy in 4** for T1N0: 3-year OS **76.5%** operable, **59.9%** inoperable\n- JCOG9502: left thoracoabdominal vs transhiatal for junctional cancer: no benefit, more morbidity; 5-year 37.9% vs 52.3%\n- JCOG1205/1206: adjuvant irinotecan-cisplatin vs etoposide-cisplatin for high-grade NEC: no difference (3-year RFS 69.0% vs 65.4%); EP remains standard",
+  "sec": "JCOG trials",
+  "src": "Nagata IJROBP 2015; Sasako Lancet Oncol 2006; Kenmotsu JCO 2020 (abstracts checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How are ppoFEV1 values calculated by the segment and perfusion methods, and when are they calculated?",
+  "a": "- Segment: FEV1 × (1 − unobstructed segments removed ÷ total unobstructed); TLCO or VO2 max can use the same equation\n- Perfusion: FEV1 × (1 − fraction of perfusion to the lung removed)\n- American guideline: calculate for **everyone**; BTS/SCTS and ERS/ESTS: only when FEV1 or TLCO abnormal",
+  "sec": "Lung function testing before resection (BJA Education 2019)",
+  "src": "BJA Educ 2019;19:206 (thresholds only read)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What risk thresholds does the BJA Education 2019 review give (ppoFEV1, stairs, NETT)?",
+  "a": "- Perioperative risk up to **60%** when ppoFEV1 <30%\n- Stair climb **<22 m**: formal exercise testing strongly advised\n- NETT: FEV1 or TLCO **<20%** predicted carried unacceptable mortality for volume reduction",
+  "sec": "Lung function testing before resection (BJA Education 2019)",
+  "src": "BJA Educ 2019;19:206",
+  "tag": "number"
+ },
+ {
+  "q": "Which N2 disease is resectable, and what did Intergroup 0139 show?",
+  "a": "- Likely resectable: **single-station**, discrete, non-bulky N2 (<about 3 cm) removable by lobectomy\n- Not: multi-station bulky, N3, or needing pneumonectomy after induction: CRT + durvalumab\n- IG 0139 (n=396): PFS 12.8 vs 10.5 months (HR 0.77); OS **23.6 vs 22.2**, NS; treatment deaths 8% vs 2%; lobectomy subset better\n- Pneumonectomy after CRT mortality **26%** (TSRA: 25%; not in abstract)",
+  "sec": "Points for the MDT and viva",
+  "src": "Albain, Lancet 2009 (abstract checked 3 Dec 2026); TSRA ch. 9",
+  "tag": "trial"
+ },
+ {
+  "q": "What other evidence and rules apply to N2 disease and surgery after chemo-immunotherapy?",
+  "a": "- EORTC 08941 and ESPATUE: surgery and definitive RT similar survival after induction in stage III\n- TNM 9 separates **N2a from N2b**: record at MDT\n- After chemo-IO, operate on the **original plan**; nodal clearance on imaging does not make pneumonectomy safer",
+  "sec": "Points for the MDT and viva",
+  "src": "Thoracic 2 MDT notes",
+  "tag": "decision"
+ },
+ {
+  "q": "When should a planned sublobar resection be converted to lobectomy?",
+  "a": "- **Positive nodes** at operation\n- **Inadequate margin**\n- High-risk histology: STAS, micropapillary or solid pattern\n- Both JCOG0802 and CALGB required peripheral and confirmed node-negative: intraoperative nodal assessment is part of the operation",
+  "sec": "Points for the MDT and viva",
+  "src": "Thoracic 2 MDT notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the unresolved questions in perioperative immunotherapy for lung cancer?",
+  "a": "- Adjuvant IO after complete response?\n- Neoadjuvant-only vs perioperative\n- Benefit when PD-L1 **<1%**\n- ctDNA to direct escalation or de-escalation\n- SABR vs surgery in the operable patient\n- Surgery after chemo-IO for disease first judged unresectable",
+  "sec": "Points for the MDT and viva",
+  "src": "Thoracic 2 MDT notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What evidence compares VATS with thoracotomy in patients with limited lung function (Oparka BET 2013)?",
+  "a": "- Ceppa 2012 (STS, 12,970): pulmonary complications **17.8% vs 21.7%**; with ppoFEV1 <60% complications rose faster after thoracotomy\n- Kachare 2011 (ppoFEV1 <40%): pneumonia **4.3% vs 21.7%**\n- Lau 2010: 5-year survival 42% vs 18%\n- All retrospective (level 3–4): selection bias likely\n- Approach is part of the risk calculation",
+  "sec": "Best evidence topic: VATS in patients with limited lung function",
+  "src": "Oparka et al., ICVTS 2013;17:159 (abstract and Table 1 read)",
+  "tag": "trial"
+ },
+ {
+  "q": "How much FEV1 is preserved after VATS versus open surgery?",
+  "a": "- Endoh 2009: day 7 FEV1 **94.7%** of baseline after VATS vs 87.6% posterolateral, 90.4% anterolateral\n- Kaseda 2000: FEV1 fell **15%** after VATS vs **29%** open\n- Linden 2005 (FEV1 <35%): prolonged air leak 22%, new O2 11%, respiratory failure 4%",
+  "sec": "Best evidence topic: VATS in patients with limited lung function",
+  "src": "Oparka et al., ICVTS 2013 Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What does ESMO 2025 recommend for fitness assessment before curative lung cancer treatment?",
+  "a": "- MDT assesses tolerance [IV, A]; cardiac incl. **ThRCRI** and pulmonary function [IV, A]\n- ppoFEV1 and ppoDLCO both **≥60%**: operate without further tests [IV, A]\n- Either **<30%**: measure VO2 max [IV, A]\n- VO2 max **<10**: discuss sublobar or non-surgical [IV, A]\n- 30–59% steps only in online algorithm (not read)",
+  "sec": "ESMO 2025: fitness for curative treatment and interstitial lung disease",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 say about ILD and SBRT, and how does it compare with NICE?",
+  "a": "- ILD: involve ILD experts [III, B]; no figure for exacerbation risk\n- SBRT for severe COPD, elderly or frail [III, A]; selected IPF after MDT [III, B]\n- NICE allows curative treatment below 30% if risk accepted; NICE good function: shuttle >400 m or VO2 >15\n- Readmission for a complication raises 90-day mortality; most complications in first 30 days",
+  "sec": "ESMO 2025: fitness for curative treatment and interstitial lung disease",
+  "src": "Zer et al., ESMO 2025 (read in full); NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the nine Thoracoscore variables, and how well does it perform in the UK?",
+  "a": "- Age, sex, ASA, performance status, dyspnoea, priority, procedure (pneumonectomy), diagnosis (benign/malignant), comorbidities\n- Bradley 2012 (703): did not predict in-hospital death (AUC **0.68**)\n- Sharkey 2015 (2,245): c-index 0.705; **overestimated** mortality\n- Use it to open the consent discussion, not to decide",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 9; Bradley ERJ 2012; Sharkey WJO 2015 (abstracts)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which NICE NG122 cardiac recommendations were added from the ST4 course?",
+  "a": "- 1.4.3: cardiology review for active cardiac condition, **≥3 risk factors**, or poor functional capacity\n- 1.4.5: optimise treatment, start secondary prophylaxis\n- 1.4.6: continue aspirin, statins, beta-blockers perioperatively\n- 1.4.7: stents: discuss antiplatelets with a cardiologist",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 10; NICE NG122 [2011]",
+  "tag": "guideline"
+ },
+ {
+  "q": "Work through the ST4 course segment-counting example (FEV1 54%, DLCO 62%, RUL).",
+  "a": "- RUL removes 3 of 19: × 16/19\n- ppoFEV1 **45%**, ppoDLCO **52%**\n- Right pneumonectomy (9/19 left): **26%** and **29%** (below 30%: NICE 1.4.12 still allows with consent)\n- If the RUL is **completely obstructed**, its 3 segments contribute nothing: lobectomy removes 0 functional segments, predicted function does not fall (NICE 1.4.11)",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 11 (arithmetic rechecked)",
+  "tag": "number"
+ },
+ {
+  "q": "What do the papers behind the low-tech exercise tests actually show?",
+  "a": "- 6MWT (Wesolowski 2020, 947 lobectomies): with ppo <60%, **≥400 m** gave fewer cardiopulmonary complications (OR 0.53)\n- Shuttle (Win): >400 m means VO2 peak **≥15**; <250 m still had VO2 >15 in 9 of 17: needs CPET, not refusal\n- Stair (Brunelli 2008, 640): <12 m vs >22 m: **2×** complications, **13×** mortality, 2.5× costs\n- ACCP 2013: 22 m PPV 86% for VO2 ≥15",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "Wesolowski ICVTS 2020; Win Thorax; Brunelli ATS 2008 (abstracts)",
+  "tag": "number"
+ },
+ {
+  "q": "What did Brunelli 2009 show about CPET before lung resection?",
+  "a": "- 204 lobectomies or pneumonectomies, all CPET\n- Peak VO2 independently predicted pulmonary complications\n- All six deaths had peak VO2 **<20 mL/kg/min**\n- <12 vs >20: **5×** cardiopulmonary, 8× pulmonary complications, **13×** mortality\n- Smartwatch VO2 estimates not interchangeable with CPET",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "Brunelli, Chest 2009 (abstract only); ST4 course slide 14",
+  "tag": "trial"
+ },
+ {
+  "q": "Which three fitness guidelines does the ST4 course name?",
+  "a": "- **BTS/SCTS 2010** (Lim, Thorax): introduced tripartite assessment\n- **NICE NG122** (2019, updated March 2024): the one to follow\n- **ERS/ESTS 2025** (Brunelli, ERJ): mainly an evidence update",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the ST4 course interpret ppoDLCO bands, and what is special about the restrictive chest wall?",
+  "a": "- ≥60% lower risk; 40–59% intermediate; **30–40% high** (ERS/ESTS: <40% high); <30% NICE allows with consent\n- Small volumes, low DLCO, **raised KCO**: healthy lung, chest wall defect (scoliosis)\n- ppo calculations **not accurate** in restrictive chest wall disease: lean on perfusion scan and exercise testing\n- Patient with a stick: cycle CPET",
+  "sec": "Gas transfer and the restrictive chest: ST4 course points",
+  "src": "ST4 MDT course slides 94-97",
+  "tag": "decision"
+ },
+ {
+  "q": "What fitness teaching points does the FRCS Atlas compilation give?",
+  "a": "- FEV1 and DLCO answer different questions\n- DLCO 70% with 5 of 19 segments removed: 70 × 14/19 = **51.6%**\n- Combine exercise capacity, cardiac risk and frailty\n- Agree lung isolation, analgesia, conversion and mobilisation plans in advance",
+  "sec": "FRCS Atlas teaching notes: fitness, access and enhanced recovery",
+  "src": "FRCS Atlas PDF compilation, thoracic notes p. 6 (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does TSRA ch. 4 say about the 22 m stair climb and DLCO?",
+  "a": "- 22 m (about 6–7 flights) = VO2max **>15 mL/kg/min**\n- >15: no increased risk; **<10**: very high risk\n- Three sources (Atlas, TSRA, BJA 2019) use 22 m; 12 m from slide archive (both from Brunelli 2008)\n- DLCO correlates **better** with postoperative death than FEV1\n- ppoFEV1 or DLCO <40%: very high risk",
+  "sec": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA Review 3rd ed. ch. 4 p. 64; BJA Educ 2019 Fig. 1",
+  "tag": "number"
+ },
+ {
+  "q": "Give the ThRCRI weights as in the FRCS Atlas.",
+  "a": "- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine >2 mg/dL **1.0**\n- Planned pneumonectomy **1.5**\n- Score **≥2**: cardiology work-up\n- NICE instead: ≤2 risk factors with good capacity: no further tests",
+  "sec": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas 42-chapter draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "Work through the Atlas case: 68-year-old, 2.8 cm RUL adenocarcinoma, FEV1 65%, DLCO 52%.",
+  "a": "- RUL: × 16/19 (0.842): ppoFEV1 **54.7%**, ppoDLCO **43.8%**\n- 43.8% = moderate (40–59%): stair climb or shuttle\n- CPET VO2 **15.5**: low to intermediate: lobectomy appropriate\n- Answer: VATS or robotic RUL lobectomy with prehabilitation, smoking cessation, ERAS\n- Note: ERS/ESTS tiers are risk strata, not eligibility cut-offs (Atlas, not checked)",
+  "sec": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas 53-chapter build worked case (arithmetic rechecked)",
+  "tag": "viva"
+ }
+]

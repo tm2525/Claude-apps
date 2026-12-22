@@ -1,0 +1,373 @@
+[
+ {
+  "q": "What ACT is required before going on bypass, and what heparin dose do the sources give?",
+  "a": "- ACT **over 480 s** accepted (Australian survey 480, range 400 to 500)\n- PBM 2024: **300 to 600 IU/kg**, ACT 300 to 600 s by method\n- TSRA Primer: **400 units/kg**, ACT over 480\n- TSRA ch. 55/56: 400 units/kg, ACT over **420**\n- Atlas (not checked): 300 to 400 IU/kg, ACT ≥480, recheck every 30 min",
+  "sec": "Heparin and ACT",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; TSRA Primer; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What did heparin dose trials and coated-circuit data show for bypass anticoagulation?",
+  "a": "- 450 vs 300 IU/kg vs HMS-guided: **no difference** in bleeding\n- 600 vs 300 IU/kg: **no advantage**\n- Coated circuits: lower ACT possible, about **356 vs 560 s** with less bleeding; cohort at ACT **250 s** without excess deaths",
+  "sec": "Heparin and ACT",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the guideline classes for ACT monitoring and individualised heparin/protamine dosing?",
+  "a": "- ACT at regular intervals: **I C**\n- ACT- or heparin-level-guided: **I A** (PBM)\n- Individualised heparin and protamine: **IIa B**",
+  "sec": "Heparin and ACT",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14); PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does heparin work, and which heparin dose in the TSRA Primer is treated as an error?",
+  "a": "- Binds **antithrombin**; speeds thrombin and Xa inactivation up to **1000-fold**\n- Primer troubleshooting page gave **100 units/kg**: the notes treat this as an error",
+  "sec": "Heparin and ACT",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14); Cardiac 12 TSRA Primer",
+  "tag": "drug"
+ },
+ {
+  "q": "How is heparin resistance defined, and what are its causes?",
+  "a": "- ACT **under 400 s** after **300 IU/kg** heparin\nCauses:\n- Low antithrombin\n- Preop heparin or LMWH (**1 to 5 times** risk)\n- Endocarditis, high fibrinogen, thrombocytosis, hypoalbuminaemia",
+  "sec": "Heparin resistance and HIT on bypass",
+  "src": "Cardiac 14; EACTS/EACTAIC PBM 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How is heparin resistance due to AT deficiency managed on bypass?",
+  "a": "- **AT concentrate**: I B (bypass guideline); I A (PBM)\n- **FFP** if AT unavailable: IIa C\n- Routine AT to reduce bleeding: **III B**\n- Still no ACT: consider **off-pump or MiECC**",
+  "sec": "Heparin resistance and HIT on bypass",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which anticoagulant is used for bypass in acute HIT, and at what doses?",
+  "a": "- **Bivalirudin** first line, **IIa B**\n- Bolus **1 mg/kg**; infusion **2.5 mg/kg/h**; prime **50 mg**\n- ACT **2.5 × baseline**, typically over 300 s\n- Argatroban instead with renal dysfunction, IIb C",
+  "sec": "Heparin resistance and HIT on bypass",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "drug"
+ },
+ {
+  "q": "What argatroban dosing is used for bypass in HIT?",
+  "a": "- Bolus **0.1 mg/kg**\n- Infusion **5 to 25 µg/kg/min**, up to 40\n- Prime **4 mg**\n- ACT over **450 to 500 s** reported\n- Used with renal dysfunction, IIb C",
+  "sec": "Heparin resistance and HIT on bypass",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "drug"
+ },
+ {
+  "q": "In a patient with HIT, how long should non-urgent cardiac surgery be deferred?",
+  "a": "- Until **functional assays are negative**\n- Typically after **100 days**",
+  "sec": "Heparin resistance and HIT on bypass",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key figures for HIT after cardiac surgery?",
+  "a": "- Antibodies form **7 to 14 days**, persist up to **3 months**\n- Incidence **2 to 3%**, mortality **20%**\n- Platelets fall **over 50%**, days **5 to 10**\n- **No platelet transfusion**\n- Use HEP or Lillo-Le Louët score over 4Ts, I B",
+  "sec": "Heparin resistance and HIT on bypass",
+  "src": "Cardiac 17; PBM 2024; TSRA ch. 118",
+  "tag": "complication"
+ },
+ {
+  "q": "What protamine:heparin ratio is recommended in 2024, and what rule did it supersede?",
+  "a": "- **Protamine:heparin under 1.0** (of the initial heparin dose), **I B**\n- Older rule: **1 mg per 100 IU (1:1)** (TSRA ch. 49, Atlas): superseded\n- About **0.6:1** gives less blood loss than ≥1:1; RCT of **0.8:1** less bleeding",
+  "sec": "Protamine",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What protamine dose is used at LVAD implant, and what is protamine's half-life?",
+  "a": "- LVAD: **0.6 to 1.0** of initial heparin, not above 1 mg per 100 IU\n- Half-life about **5 min**",
+  "sec": "Protamine",
+  "src": "Cardiac 15; ISHLT 2023; Cardiac 14",
+  "tag": "number"
+ },
+ {
+  "q": "What practical rules apply around protamine: suction, temperature and residual heparin after surgery?",
+  "a": "- Stop cardiotomy suction when protamine starts, **IIa C**\n- Below **26°C** protamine reverses heparin less well\n- Post-op: give protamine if ACT **over 130 s** or aPTT **over 1.5 × normal**",
+  "sec": "Protamine",
+  "src": "Cardiac 14/19/13; EACTS 2024; PBM 2024; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "What are the three types of protamine reaction, and how is type III managed?",
+  "a": "- Type I: **hypotension** (fast injection)\n- Type II: **anaphylaxis**\n- Type III: **pulmonary vasoconstriction and RV failure**: re-heparinise, back on bypass",
+  "sec": "Protamine",
+  "src": "Cardiac 14; TSRA ch. 49",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe HTK (Custodiol) and St Thomas' No. 2 cardioplegia.",
+  "a": "HTK:\n- **Intracellular** crystalloid, **single dose**\n- Do not correct the hyponatraemia\n- One dose **120 to 180 min** (Atlas; only partly supported)\nSt Thomas' No. 2:\n- **Extracellular** crystalloid, **multidose**",
+  "sec": "Cardioplegia",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft, not checked",
+  "tag": "drug"
+ },
+ {
+  "q": "Describe Buckberg and del Nido cardioplegia.",
+  "a": "Buckberg:\n- Blood:crystalloid **4:1**; cold induction, cold multidose, warm terminal reperfusion\ndel Nido:\n- Blood:crystalloid **1:4**\n- Single dose up to **90 min** (guideline); 60 to 90 min with lidocaine, magnesium, mannitol (Atlas, unchecked)",
+  "sec": "Cardioplegia",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft",
+  "tag": "drug"
+ },
+ {
+  "q": "What volumes and potassium concentrations apply to del Nido, HTK, St Thomas' No. 2 and Buckberg?",
+  "a": "- del Nido **20 mL/kg** (max 1 L), K+ **24 mEq/L**\n- HTK **1 mL/min per g** heart, 1.5 to 2 L over 6 to 8 min; K+ **9**, Na+ **15** mmol/L\n- St Thomas' 2: K+ **16**, Mg2+ 16, Ca2+ 1.2 mmol/L\n- Buckberg: K+ about **20** induction, **10** maintenance (institutional)",
+  "sec": "Cardioplegia",
+  "src": "Cardiac 14 (Matte 2012; Custodiol SmPC; Plegisol label; Kim 2014)",
+  "tag": "number"
+ },
+ {
+  "q": "What pressures and flows are used for antegrade and retrograde cardioplegia delivery?",
+  "a": "- Antegrade root: **60 to 100 mmHg**; arrest in **30 to 60 s**\n- Retrograde CS: flow **200 to 400 mL/min**, CS pressure **30 to 50 mmHg** (guideline); **40 mmHg or less** (Primer); arrest **2 to 4 min**\n- Cold intermittent redosing every **20 to 30 min** (guideline); about every 20 min (Primer)",
+  "sec": "Cardioplegia",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; Cardiac 12 TSRA Primer",
+  "tag": "technique"
+ },
+ {
+  "q": "How should cardioplegia be chosen according to EACTS/EACTAIC/EBCP 2024?",
+  "a": "- Tailored to the patient, not a fixed house solution: **I C**\n- **Blood** cardioplegia in anaemia, low BSA, CKD, complex cases: **IIa B**",
+  "sec": "Cardioplegia",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What pump flow index is recommended on bypass, by source?",
+  "a": "- **2.2 to 2.8 L/min/m²** (2024, newer)\n- 2 to 2.5 (TSRA ch. 49)\n- 2.1 to 2.5 (Primer)\n- Set from BSA and planned temperature, I C; lean body mass as lower value in obesity, IIb B",
+  "sec": "Pump flow and pressure on bypass",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; TSRA ch. 49; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "What MAP target is recommended on bypass?",
+  "a": "- **50 to 80 mmHg**, **I A**\n- Vasopressors to exceed 80: not recommended, **III B**\n- Individual autoregulation-based: **IIa A**\n- Textbook: about 60 (TSRA ch. 49); at least 50 (Primer)",
+  "sec": "Pump flow and pressure on bypass",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; TSRA ch. 49; Primer",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the bypass numbers for cannulation BP, venous drainage, prime pH and circuit storage.",
+  "a": "- Cannulation: systolic **under 100**; pump-to-cannula gradient **under 100 mmHg**\n- Assisted venous drainage up to **−60 mmHg** safe; haemolysis at **−80**\n- Pulsatile flow for the kidney: IIa B\n- Prime pH **7.35 to 7.45**\n- Circuit: primed **72 h**, dry **30 days**",
+  "sec": "Pump flow and pressure on bypass",
+  "src": "Cardiac 12 TSRA Primer; Cardiac 14 EACTS/EACTAIC/EBCP 2024; Cardiac 10",
+  "tag": "number"
+ },
+ {
+  "q": "What is the minimum DO2i on bypass, and its guideline class?",
+  "a": "- **280 mL/min/m²** to reduce stage 1 AKI, **I A**\n- Normothermic bypass: **280 to 300**, IIa B\n- Limit nadir and time below: **I B**",
+  "sec": "DO2 nadir and goal-directed perfusion",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did Newland 2019 and Mukaida 2019 show about DO2i and AKI?",
+  "a": "- Newland registry optimum **270**; AKI odds up **7% per 10 mL/min/m²** fall\n- Mukaida: DO2i **below 300 for over 15 min** with bypass **over 121 min**: AKI **50%**",
+  "sec": "DO2 nadir and goal-directed perfusion",
+  "src": "Cardiac 14 Newland 2019; Cardiac 19 Mukaida 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What SvO2 and O2ER values guide goal-directed perfusion and transfusion on bypass?",
+  "a": "- SvO2 **above 75%** lowered stage 1 AKI\n- Transfusion effective if SvO2 **under 68%** and/or O2ER **over 39%** (Ranucci 2011)\n- 1 g/dL Hb ≈ **32 mL/min/m²** DO2i at 2.4 L/min/m² (notes' arithmetic)",
+  "sec": "DO2 nadir and goal-directed perfusion",
+  "src": "Cardiac 14; EACTS 2024; Ranucci 2011; Cardiac 19",
+  "tag": "number"
+ },
+ {
+  "q": "What are the haematocrit transfusion triggers on bypass (EACTS/EACTAIC/EBCP 2024)?",
+  "a": "- HCT **under 18%** (Hb 6.0 g/dL): transfuse, **I C**\n- HCT **18 to 24%**: only if DO2 under **273** or poor cerebral oximetry, IIb B\n- HCT **over 24%** with acceptable DO2: do not, **III C**\n- Arch surgery: Hb over 7.5 g/dL, HCT over 22%",
+  "sec": "Haemodilution and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the transfusion and anaemia thresholds after cardiac surgery?",
+  "a": "- After surgery: restrictive **75 g/L** over liberal 90 g/L, **I A**\n- Older textbook: HCT 26% (TSRA ch. 47); Hb ≥7 g/dL (ch. 116)\n- Temporary MCS: Hb **70 to 90 g/L**\n- Preop anaemia (WHO): Hb under **120** women, **130** men\n- Platelets: bleeding with count **under 50**, or on antiplatelets, IIa C",
+  "sec": "Haemodilution and transfusion triggers",
+  "src": "Cardiac 17/10/19; PBM 2024; TSRA ch. 47, 116",
+  "tag": "guideline"
+ },
+ {
+  "q": "Summarise TITRe2, TRICS III and TRACS.",
+  "a": "- **TITRe2**: Hb <90 vs <75 g/L; 90-day death **2.6% vs 4.2%**, higher with restrictive\n- **TRICS III**: <95 vs <75 g/L; restrictive **non-inferior**\n- **TRACS**: HCT ≥30% vs ≥24%; **no difference**",
+  "sec": "Haemodilution and transfusion triggers",
+  "src": "Cardiac 17; EACTS/EACTAIC PBM 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the hypothermia categories used for circulatory arrest?",
+  "a": "- Deep: **14.1 to 20°C** (bypass guideline); **20°C or less** (aortic guideline)\n- Low-moderate: **20.1 to 24°C**\n- High-moderate: **24.1 to 28°C**\n- Mild: **28.1 to 34°C** (bypass); over 28°C (aortic)",
+  "sec": "Temperature categories and arrest times",
+  "src": "Cardiac 14 EACTS/EACTAIC/EBCP 2024; Cardiac 6 EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the safe durations of isolated DHCA and typical arch arrest times?",
+  "a": "- Isolated DHCA: not over **30 to 40 min** (bypass guideline); about **30 min** (aortic)\n- TSRA: cool to **18°C** for 30 to 45 min, then 30 to 40 min\n- Textbook DHCA **18 to 22°C**; no cerebral strategy shown better\n- Typical arrest: complex arch about **60 min**; hemiarch **20 to 30 min**",
+  "sec": "Temperature categories and arrest times",
+  "src": "Cardiac 14, 6, 19; TSRA ch. 79; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What flows and pressures are used for antegrade and retrograde cerebral perfusion?",
+  "a": "- ACP: **10 to 15 mL/kg/min**; right radial **40 to 80 mmHg**\n- Bilateral ACP safe **86 to over 164 min**; unilateral **30 to 50 min**\n- Moderate hypothermia 20.1 to 28°C with ACP: IIa B\n- RCP: IJ venous pressure **20 mmHg**; flow **100 to 500 mL/min**; **3 to 5%** returns via arch vessels",
+  "sec": "Temperature categories and arrest times",
+  "src": "EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does temperature affect metabolic and cerebral oxygen consumption?",
+  "a": "- Metabolism **halves per 10°C** (Q10)\n- Cerebral metabolism falls **6 to 7% per °C**\n- Cerebral O2 use **50 to 60%** at 25 to 28°C",
+  "sec": "Temperature categories and arrest times",
+  "src": "Cardiac 19; TSRA ch. 49; EACTS/EACTAIC/EBCP 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What temperature limits apply during cooling and rewarming on bypass?",
+  "a": "- Heat exchanger to arterial inflow gradient **10°C or less**\n- Oxygenator outlet **no higher than 37°C**, I (I A in Cardiac 19)\n- Hyperthermia on rewarming **above 37.9°C**: III (harm), ERAS 2019\n- PBM: if cooling, stay **above 28°C**; below 32°C more coagulopathy\n- Come off about **36°C**",
+  "sec": "Cooling, rewarming and acid-base",
+  "src": "Cardiac 14/10/19; EACTS/EACTAIC/EBCP 2024; ERAS 2019",
+  "tag": "number"
+ },
+ {
+  "q": "Compare alpha-stat and pH-stat blood gas management.",
+  "a": "- **Alpha-stat**: gases not temperature-corrected; adults with high-moderate hypothermia, **IIa B**\n- **pH-stat**: corrected to patient temperature, CO2 added to sweep; worse adult outcome in three 1990s RCTs; not adult standard\n- Monitoring: nasopharyngeal and core temp I C; bilateral NIRS I C",
+  "sec": "Cooling, rewarming and acid-base",
+  "src": "Cardiac 14/19; EACTS/EACTAIC/EBCP 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the perioperative glucose targets in cardiac surgery?",
+  "a": "- 24 h before: **6.7 to 10 mmol/L**, IIa C\n- Intraop with diabetes: **under 10** by IV insulin, I B\n- Intraop no diabetes: IV insulin if persistently **over 10**, I B\n- ICU: **under 10**, I B\n- ERAS: infusion for over 8.9 to 10, IIa; ADQI 20: 7 to 10 preferred",
+  "sec": "Glucose",
+  "src": "Cardiac 17; EACTS medication 2024; ERAS 2019; ADQI 20",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should diabetic medications be stopped before cardiac surgery?",
+  "a": "- **SGLT2 inhibitor**: at least **72 h**, IIa B\n- Other oral agents, long-acting insulin: at least **24 h**, I C\n- **GLP-1 agonist**: withhold last dose the day or week before, by drug",
+  "sec": "Glucose",
+  "src": "Cardiac 17; EACTS medication 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the evidence on tranexamic acid dose in cardiac surgery?",
+  "a": "- Antifibrinolytics: **I A**\n- TXA total **no more than 100 mg/kg** (ERAS, I A)\n- ATACAS: re-exploration **1.4% vs 2.8%**; seizures 0.7% at 50 vs 0.6% at 100 mg/kg\n- High vs low dose RCT: transfusion 21.6% vs 26.0%; seizures **1.0% vs 0.4%**\n- Optimal dose **not defined**",
+  "sec": "Tranexamic acid and other haemostatic drugs",
+  "src": "Cardiac 17/10; PBM 2024; ERAS 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the status of aprotinin and DDAVP in cardiac surgical bleeding?",
+  "a": "- Aprotinin: **re-approved in Europe** for on-pump CABG\n- DDAVP: for bleeding with **platelet dysfunction**, IIa C; prophylactic **III A**",
+  "sec": "Tranexamic acid and other haemostatic drugs",
+  "src": "Cardiac 17; EACTS/EACTAIC PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the guideline position on viscoelastic testing in cardiac surgery?",
+  "a": "- Viscoelastic POC algorithms for the bleeding patient: **I A**\n- Routine testing to **predict** bleeding: **III C**\n- Guided algorithms: mortality **7.3% vs 12.1%**, RR 0.64 (Santos, 21 RCTs)\n- Turnaround **10 to 30 min**; NPV up to 82%",
+  "sec": "Viscoelastic testing (TEG/ROTEM)",
+  "src": "Cardiac 17/10; EACTS/EACTAIC PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What fibrinogen levels matter in the bleeding cardiac surgical patient?",
+  "a": "- Trigger: **under 1.5 g/L** (or viscoelastic equivalent) with bleeding\n- Ceiling: above **2.87 g/L** or FIBTEM MCF **14 mm** gave no further benefit\n- Preop fibrinogen <2.5 g/L: PPV only **19%** for >1000 ml/12 h\n- EXTEM/INTEM/TEG cut-offs are not in the notes",
+  "sec": "Viscoelastic testing (TEG/ROTEM)",
+  "src": "Cardiac 17/10; EACTS/EACTAIC PBM 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How are fibrinogen concentrate and PCC used for coagulopathic bleeding after cardiac surgery?",
+  "a": "- Fibrinogen concentrate: bleeding with fibrinogen **<1.5 g/L**, IIa B; prophylactic III A; **4 g** non-inferior to 10 units cryo\n- PCC instead of FFP: **IIa B**; consensus **25 U/kg**; RCT 15 U/kg vs FFP 10 to 15 ml/kg\n- Prophylactic FFP: III B",
+  "sec": "Factor concentrates and products",
+  "src": "Cardiac 17; EACTS/EACTAIC PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are VKA and DOAC effects reversed for emergency cardiac surgery?",
+  "a": "- VKA: PCC over FFP, **IIa A**; low start **12.5 IU/kg** 6 to 8 h preop; INR >1.8 day before: **vitamin K 1 to 2.5 mg**\n- Anti-Xa DOAC: off-label 4F-PCC **50 U/kg**\n- Dabigatran: **idarucizumab 5 g** IV (2 × 2.5 g), IIa B\n- Andexanet: **not** before emergency bypass, III C",
+  "sec": "Factor concentrates and products",
+  "src": "Cardiac 10/17; EACTS medication 2024; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the indications for factor XIII and rFVIIa, and the andexanet doses?",
+  "a": "- Factor XIII: bleeding with activity **under 70%** after bypass, IIb B\n- rFVIIa: refractory non-surgical bleeding **IIb B**; very low doses <20 mcg/kg; prophylactic III B\n- Andexanet low: 400 mg then 4 mg/min 2 h; high: 800 mg then 8 mg/min 2 h",
+  "sec": "Factor concentrates and products",
+  "src": "Cardiac 17/10; PBM 2024; EACTS medication 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What drain losses should prompt re-exploration after cardiac surgery?",
+  "a": "- TSRA ch. 118: **500 ml** first hour; **400 ml/h** for 2 h; **300 ml/h** for 3 h; **1 litre** in first 4 h\n- TSRA ch. 50: 400, 300 and 200 ml an hour\n- Primer: over **200 mL/h** generally; trend matters more",
+  "sec": "Post-op bleeding and re-exploration",
+  "src": "Cardiac 17/13; TSRA ch. 118, ch. 50; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "What does PBM 2024 recommend about re-exploration for bleeding?",
+  "a": "- Instability or tamponade: re-explore, **I B**\n- No coagulopathy: by rate or total volume, IIa C\n- Early over delayed **IIa B**; within **4 h** may improve outcome\n- Correct temperature, acid-base, coagulopathy, ionised calcium: I C\n- Viscoelastic testing must not delay indicated re-exploration",
+  "sec": "Post-op bleeding and re-exploration",
+  "src": "Cardiac 17; EACTS/EACTAIC PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the rates and outcomes of re-exploration for bleeding, and the drain removal threshold?",
+  "a": "- Re-operation **under 4%**; **over 50%** surgically correctable\n- ACTACC 2018 mortality **15%**\n- Drain removal RCT: output **under 200 ml over last 4 h**\n- BP for medical bleeding: systolic 120 to 130 or less (Atlas, not checked)",
+  "sec": "Post-op bleeding and re-exploration",
+  "src": "Cardiac 17; PBM 2024; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What is the guidance for aspirin before CABG?",
+  "a": "- **Continue**, I B; restart within **24 h** (ideally <6 h), I B\n- High bleeding risk or refuses transfusion: stop **4 days or more** (PBM, IIa C); at least **3 days** (medication guideline)\n- Non-coronary surgery: may stop 3 days before",
+  "sec": "Antiplatelet stopping times",
+  "src": "Cardiac 10; PBM 2024; EACTS medication 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "How long before elective cardiac surgery should P2Y12 and GP IIb/IIIa inhibitors be stopped?",
+  "a": "- Ticagrelor **≥3 days**\n- Clopidogrel **≥5 days**\n- Prasugrel **≥7 days**\n- Eptifibatide, tirofiban **≥4 h**, I C\n- Abciximab **≥12 h**, I C\n- Class differs: PBM **I B**, medication guideline **IIa B**",
+  "sec": "Antiplatelet stopping times",
+  "src": "Cardiac 10; PBM I B; medication IIa B",
+  "tag": "number"
+ },
+ {
+  "q": "What role do platelet function testing and cangrelor bridging play before cardiac surgery?",
+  "a": "- Platelet function test if P2Y12 taken **under 7 days** before, IIb B; clopidogrel wait **50% shorter**\n- **Cangrelor** bridging for high ischaemic risk, IIb C",
+  "sec": "Antiplatelet stopping times",
+  "src": "Cardiac 10; EACTS/EACTAIC PBM 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "When should DOACs be stopped before elective cardiac surgery, by renal function?",
+  "a": "Apixaban, edoxaban, rivaroxaban:\n- CrCl >50: **48 h**; 30 to 50: **72 h**; 15 to 30: **96 h**\nDabigatran:\n- CrCl ≥50: **48 h**; 30 to 49: **96 h**; <30 contraindicated\nResidual: anti-Xa **<30 ng/ml** safe; dTT <21 s",
+  "sec": "Anticoagulant stopping times and bridging",
+  "src": "Cardiac 10; EACTS medication 2024 Table 5",
+  "tag": "number"
+ },
+ {
+  "q": "When should VKA, UFH, LMWH and fondaparinux be stopped before surgery?",
+  "a": "- VKA **≥4 days**, INR **≤1.5** on the day, I B (4 to 5 days in PBM text)\n- IV UFH **2 to 4 h**, check aPTT, I C\n- LMWH last therapeutic dose **12 to 24 h** before, I B\n- Fondaparinux **≥24 h**; not for bridging",
+  "sec": "Anticoagulant stopping times and bridging",
+  "src": "Cardiac 10; EACTS medication 2024; PBM 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Which patients need bridging anticoagulation, and what did BRIDGE show?",
+  "a": "Bridge only (I C):\n- Mechanical valve\n- AF with rheumatic disease\n- Thrombosis within **12 weeks**\n- Thrombophilia, LV thrombus\nBRIDGE: major bleeding **3.2% vs 1.3%** with bridging, no fewer thromboembolisms",
+  "sec": "Anticoagulant stopping times and bridging",
+  "src": "Cardiac 10; EACTS medication 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How are VKA and DOAC restarted after cardiac surgery?",
+  "a": "- VKA: day **1** with heparin bridge; stop heparin once INR in range on **2 tests**\n- Stop bridge at INR **>2.0 aortic**, **>2.5 mitral**\n- DOAC: day **+2** (medication), day **+3** (PBM); 2 to 3 days",
+  "sec": "Anticoagulant stopping times and bridging",
+  "src": "Cardiac 10; EACTS medication 2024; PBM 2024 Fig. 2",
+  "tag": "number"
+ }
+]

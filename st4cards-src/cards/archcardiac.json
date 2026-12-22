@@ -1,0 +1,380 @@
+[
+ {
+  "q": "What are the 2025 ESC/EACTS indications for surgery in asymptomatic severe primary MR?",
+  "a": "- LVEF **60% or less**, LVESD **40 mm or more**, or LVESDi **20 mm/m² or more**: surgery (I)\n- No LV dysfunction, low risk, durable repair likely, with **three of**: AF, SPAP **over 50 mmHg**, LAVI **60 mL/m² or more** (or diameter 55 mm), TR at least moderate: repair (I)\n- Symptomatic, operable: surgery, repair preferred (I)",
+  "sec": "Mitral valve",
+  "src": "Archive: 2025 ESC/EACTS valve guideline (confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the 2025 ESC/EACTS recommendations for TEER and for secondary MR?",
+  "a": "- Severe primary MR, symptomatic, high surgical risk, suitable anatomy: **TEER IIa**\n- Ventricular secondary MR, symptomatic on optimal therapy, LVEF **under 50%**, meeting criteria: **TEER I**\n- Severe secondary MR with CABG planned: concomitant mitral surgery (I)\n- Atrial secondary MR, symptomatic: mitral surgery with AF ablation and LAA occlusion (IIa)",
+  "sec": "Mitral valve",
+  "src": "Archive: 2025 ESC/EACTS valve guideline (confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the CTSN severe ischaemic MR trial show?",
+  "a": "- Restrictive annuloplasty vs **chord-sparing replacement**, 251 patients (NEJM 2014, 2016)\n- 2-year mortality **19.0% vs 23.2%** (NS); no difference in LVESVI\n- Recurrent moderate/severe MR **58.8% after repair vs 3.8%** after replacement\n- More HF events and readmissions after repair\n- Message: with marked tethering, **replace**",
+  "sec": "Mitral valve",
+  "src": "Archive Mitral trials (CTSN severe ischaemic MR confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN moderate ischaemic MR trial show?",
+  "a": "- CABG with or without mitral repair\n- **No difference** in LV remodelling or survival\n- Less residual moderate/severe MR (**11.2% vs 31.0%**), but longer bypass, longer stay and **more neurological events** with repair\n- Message: revascularise and reassess",
+  "sec": "Mitral valve",
+  "src": "Archive; checked 25 Nov 2026 vs Smith et al. NEJM 2014 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the UK Mini Mitral trial show?",
+  "a": "- JAMA 2023; minithoracotomy vs sternotomy for degenerative MR; **330 patients, 10 UK centres**, expert surgeons\n- **No difference** in physical function at 12 weeks (difference 0.68, 95% CI -1.89 to 3.26)\n- Safety events at 1 year 5.4% vs 6.1%; shorter stay with minithoracotomy; repair quality equal\n- A recovery and patient-preference decision, not a quality one",
+  "sec": "Mitral valve",
+  "src": "Archive Mitral trials (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MATTERHORN show, and what are its limits?",
+  "a": "- NEJM 2024; TEER vs surgery for **secondary MR**, 210 patients\n- 1-year composite (death, HF admission, reintervention, assist device, stroke) **16.7% vs 22.5%**, non-inferior\n- Fewer early safety events with TEER; **72%** of surgical patients had repair\n- Limits: one-year data, largely single-country; no durability; surgery allows concomitant ablation, TV repair, revascularisation",
+  "sec": "Mitral valve",
+  "src": "Archive Mitral trials (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do COAPT, MITRA-FR and RESHAPE-HF2 differ, and what explains it?",
+  "a": "- **COAPT**: TEER vs medical therapy; fewer HF admissions and deaths; at 5 years death **57.3% vs 67.2%**, HF admissions 33.1% vs 57.2% a year\n- **MITRA-FR**: more dilated ventricles, less severe MR: **no benefit**\n- **RESHAPE-HF2** (505 pts, LVEF 20-50%, moderate-severe MR): fewer HF events, better health status\n- Concept: **proportionate MR**",
+  "sec": "Mitral valve",
+  "src": "Archive; COAPT checked 25 Nov 2026 vs Cardiac 1; MITRA-FR from memory",
+  "tag": "trial"
+ },
+ {
+  "q": "How do you analyse and repair the posterior and anterior mitral leaflets?",
+  "a": "- Use **P1 as the reference** and compare each segment with nerve hooks; then annulus, leaflets, chords, papillary muscles\n- Posterior: resect when excess tissue and height; otherwise **respect** with PTFE neochordae\n- Reduce posterior height to about **15 mm or less** to avoid SAM\n- Anterior: neochordae or chordal transfer; never resect more than a small triangle",
+  "sec": "Mitral valve",
+  "src": "Archive technique points, from memory, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you size the mitral ring, test the repair and avoid injury with annular sutures?",
+  "a": "- Size ring to anterior leaflet surface and intertrigonal distance; **true-size for degenerative**, undersize only for ischaemic dilatation\n- Saline test: symmetrical closure line in the **posterior third** of the orifice\n- TOE: no more than mild MR, coaptation **5-8 mm**, mean gradient **under 5 mmHg**\n- Shallow bites at anterolateral commissure and P1 (**circumflex**) and posteromedial commissure (**conduction tissue**)",
+  "sec": "Mitral valve",
+  "src": "Archive technique points, from memory, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the 2025 ESC/EACTS indications for concomitant tricuspid repair at left-sided surgery?",
+  "a": "- Severe TR: **I**\n- Moderate TR: **IIa** (annular dilatation no longer required in 2025)\n- Mild TR with annular dilatation (**40 mm or 21 mm/m²**): **IIb** (was IIa in 2021)",
+  "sec": "Tricuspid valve",
+  "src": "Archive: 2025 ESC/EACTS valve guideline (confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the 2025 ESC/EACTS indications for isolated tricuspid intervention?",
+  "a": "- Severe primary TR, symptomatic, no severe RV dysfunction: surgery **I**\n- Severe secondary TR, symptomatic or RV dilating, no severe RV/LV dysfunction or severe PH: surgery **IIa**\n- Severe symptomatic TR, high surgical risk: transcatheter **IIa**",
+  "sec": "Tricuspid valve",
+  "src": "Archive: 2025 ESC/EACTS valve guideline (confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the CTSN concomitant tricuspid repair trial show?",
+  "a": "- NEJM 2022; 401 patients at degenerative MR surgery with moderate TR, or less with annulus 40 mm or 21 mm/m²\n- 2-year death, reoperation or TR progression **3.9% vs 10.2%** (RR 0.37), driven **entirely by TR progression**\n- Severe TR 0.6% vs 5.6%\n- **Pacemaker 14.1% vs 2.5%**; bypass 34 min longer\n- No clinical benefit shown yet",
+  "sec": "Tricuspid valve",
+  "src": "Archive tricuspid trials (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TRILUMINATE Pivotal and TRISCEND II show?",
+  "a": "- **TRILUMINATE** (NEJM 2023, 350 pts): T-TEER vs medical; win ratio **1.48**, driven by quality of life; no difference in death or HF admission at 1 year\n- **TRISCEND II** (NEJM 2024, 400 pts): TTVR vs medical; better at 1 year, mainly quality of life\n- Transcatheter TV therapy is for **high surgical risk**",
+  "sec": "Tricuspid valve",
+  "src": "Archive tricuspid trials (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What items make up TRI-SCORE, and what mortality does isolated tricuspid surgery carry?",
+  "a": "- Age **70+**, NYHA III-IV, right HF signs, furosemide **125 mg/day+**, eGFR **under 30**, raised bilirubin, LVEF **under 60%**, RV dysfunction\n- **6 or more** = high risk\n- Mortality near 8-10% (not found); TSRA ch. 65: **10-25%** for reoperation for isolated TR after left-sided surgery; ESC/EACTS up to 18% in some series",
+  "sec": "Tricuspid valve",
+  "src": "Archive; checked 25 Nov 2026 vs Dreyfus EHJ 2022; TSRA ch. 65",
+  "tag": "classification"
+ },
+ {
+  "q": "How is a tricuspid annuloplasty placed to avoid heart block and RCA injury?",
+  "a": "- Identify three commissures and the **triangle of Koch** first\n- Start at the **anteroseptal commissure**, run clockwise round anterior and posterior annulus to **mid-septal leaflet**; leave the gap over conduction tissue\n- Use an **incomplete ring**\n- **Shallow bites** on anterior and posterior annulus (**RCA**)\n- Ring size follows septal leaflet length and anterior leaflet area",
+  "sec": "Tricuspid valve",
+  "src": "Archive technique points, from memory, not checked; Archive reading of CTSN",
+  "tag": "technique"
+ },
+ {
+  "q": "When will a tricuspid ring alone fail, and how should a tricuspid replacement be done?",
+  "a": "- Tethering height **over 8 mm**: ring alone fails; augment anterior leaflet or replace\n- Replacement: **keep the leaflets**, septal sutures through leaflet tissue\n- Leave **permanent epicardial pacing leads**",
+  "sec": "Tricuspid valve",
+  "src": "Archive technique points, from memory, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the guideline classes for surgical AF ablation at mitral and non-mitral surgery?",
+  "a": "- At mitral surgery: STS 2023 **I, A**; ESC 2024 **I**; ACC/AHA 2023 2a (any cardiac surgery)\n- At non-mitral surgery (AVR, CABG): STS **I, B**; ESC **IIa**; ACC/AHA 2a\n- Stand-alone or hybrid after failed drugs/catheter: STS IIa; ESC IIa (endoscopic/hybrid, persistent AF); ACC/AHA 2b",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Archive; STS and ESC classes confirmed; ACC/AHA from secondary summary and memory",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the guideline positions on LAA occlusion at cardiac surgery, and when is PVI alone not recommended?",
+  "a": "- LAA occlusion: STS 2023 **I, A**; ESC 2024 **I as adjunct to anticoagulation**; ACC/AHA 1\n- **PVI alone not recommended** when LA **4.5 cm or more**, or MR more than moderate",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Archive; STS and ESC classes confirmed",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did LAAOS III show?",
+  "a": "- NEJM 2021; **4,811** patients with AF and CHA₂DS₂-VASc **2+** having cardiac surgery, 105 centres\n- Occlusion or not, **both continuing anticoagulation**\n- Stroke or systemic embolism **4.8% vs 7.0%** (HR **0.67**) over mean 3.8 years\n- Benefit mainly **after 30 days**; no excess bleeding, HF or death\n- Do not stop anticoagulation because the appendage is closed",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Archive AF trials (LAAOS III confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN surgical ablation trial at mitral surgery show?",
+  "a": "- 260 patients, persistent AF, ablation or not at mitral surgery\n- Freedom from AF at 12 months **63% vs 29%**\n- Permanent pacemaker **21.5 vs 8.1 per 100 patient-years** (not percentages)",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Archive; corrected 25 Nov 2026 vs ACC summary of Gillinov NEJM 2015",
+  "tag": "trial"
+ },
+ {
+  "q": "How should the left atrial appendage be closed at surgery, and how is closure confirmed?",
+  "a": "- LAAOS III: **amputation and closure** in over half; stapler or double-layer internal suture in the rest\n- **Purse-string or simple ligation alone not allowed**: incomplete closure is common\n- Confirm on TOE: **no flow** and a stump **under 1 cm**",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Archive practice points (LAAOS III technique; TOE stump from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which lesion sets and energy sources are used in surgical AF ablation, and what follow-up is needed?",
+  "a": "- **PVI for paroxysmal AF only**; left atrial or **biatrial Cox-Maze** for persistent AF; every line transmural and anchored to an annulus or another line\n- **Bipolar RF clamps** for vein and box lesions; **cryoablation** for lines ending on mitral or tricuspid annulus\n- Biatrial: best rhythm results, highest pacemaker rate\n- After: anticoagulate, antiarrhythmic **2-3 months**, rhythm monitor at **6-12 months**",
+  "sec": "Surgical treatment of atrial fibrillation",
+  "src": "Archive practice points, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "How does ESC 2023 time IE surgery after stroke, and what does AATS 2016 add?",
+  "a": "- Significant preoperative **haemorrhagic stroke**: delay **4 weeks or more** (IIa)\n- **Ischaemic stroke without coma or haemorrhage**: do not delay indicated surgery (I)\n- AATS 2016: operate **within days** once indicated (I); delay **3 weeks or more** after ICH (IIa); recurrent emboli with persistent vegetations (IIa)",
+  "sec": "Endocarditis",
+  "src": "Archive: ESC 2023 endocarditis key points (confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did EASE show, and what are its limits?",
+  "a": "- NEJM 2012, **76 patients**, left-sided NVE, severe valve disease, large vegetations\n- Surgery within **48 h** vs conventional\n- Death or embolism at 6 weeks **3% vs 23%**; no emboli after early surgery vs 8; 6-month composite **3% vs 28%**\n- Small, single-country, young, mostly streptococcal: supports early surgery for large vegetations **with severe valve disease**, not every vegetation >10 mm",
+  "sec": "Endocarditis",
+  "src": "Archive endocarditis trials (EASE confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did POET show?",
+  "a": "- NEJM 2019; stable left-sided IE after initial IV treatment\n- 400 patients; switch to oral vs continue IV\n- Oral step-down **non-inferior** for death, unplanned surgery, embolism or relapse; 6-month composite less common with oral",
+  "sec": "Endocarditis",
+  "src": "Archive; POET checked 25 Nov 2026 vs AHA 2026 via Cardiac 8",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the 2023 Duke-ISCVID update change in IE diagnosis?",
+  "a": "- **Cardiac CT and PET-CT** findings count as imaging criteria\n- **Intraoperative inspection** is a major criterion\n- Molecular microbiology (PCR, including valve tissue) and **Bartonella serology** added\n- Blood culture timing rules relaxed",
+  "sec": "Endocarditis",
+  "src": "Archive: Duke-ISCVID 2023 summary",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the operative strategy for endocarditis surgery?",
+  "a": "- **Radical debridement**, then reconstruction; tissue for culture and 16S PCR\n- Repair native mitral disease limited to leaflets (AATS **I**)\n- Root abscess beyond annulus: **allograft or biological root** over prosthetic conduit (AATS IIa)\n- Intervalvular fibrous body: **double valve replacement** with fibrous body reconstruction\n- Avoid mechanical valves after ICH or major stroke (AATS IIa)\n- Image brain pre-op; coronary CT with aortic vegetation",
+  "sec": "Endocarditis",
+  "src": "Archive operative strategy; AATS 2016; technique points not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the 2025 ESC/EACTS guideline say on TAVI vs SAVR and on asymptomatic severe AS?",
+  "a": "- TAVI for tricuspid valves at age **70 or over** with suitable anatomy\n- **SAVR under 70** at low surgical risk\n- Intervention in asymptomatic severe high-gradient AS with LVEF **50% or more**: **IIa** as an alternative to surveillance",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "Archive: 2025 ESC/EACTS valve guideline (confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did PARTNER 3 show at five years?",
+  "a": "- NEJM 2023; **1,000** low-risk patients, mean age **73**; balloon-expandable TAVI vs surgery\n- Death, stroke or rehospitalisation **22.8% vs 27.2%**\n- Mortality **10.0% vs 8.2%** (HR 1.23, 0.79-1.90)\n- Early TAVI advantage attenuated; mortality curves **crossed at about 3 years**\n- Shows equivalence, not superiority: why ten-year data matter",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "Archive aortic valve trials (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Evolut Low Risk (five-year) and DEDICATE-DZHK6 show?",
+  "a": "- **Evolut Low Risk** 5-year (2025): self-expanding TAVI vs surgery; death or disabling stroke **15.5% vs 16.4%**\n- **DEDICATE** (NEJM 2024): 1,414 patients aged **65-85**, low/intermediate risk, 38 German centres\n- Death or stroke at 1 year **5.4% vs 10.0%** (HR 0.53); death 2.6% vs 6.2%; new AF 12.4% vs 30.8%\n- Bicuspid excluded; surgical arm mortality higher than registry benchmarks",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "Archive aortic valve trials (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did EARLY TAVR and EVOLVED show for asymptomatic severe AS?",
+  "a": "- **EARLY TAVR** (NEJM 2024): 901 asymptomatic severe high-gradient AS; early TAVI vs surveillance; death, stroke or unplanned CV hospitalisation **26.8% vs 45.3%** at median 3.8 years\n- **EVOLVED** (JAMA 2024): 224 with myocardial fibrosis on MRI; early AVR vs conservative; **18% vs 23%** (HR 0.79, **not significant**)",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "Archive aortic valve trials (EARLY TAVR, EVOLVED confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RECOVERY and AVATAR show?",
+  "a": "- **RECOVERY** (NEJM 2020): very severe asymptomatic AS, 145 patients; operative or CV death **1 with early surgery vs 11 of 72** conservative; all-cause death 5 vs 15\n- **AVATAR** (2022, extended): 157 asymptomatic patients; **fewer events** with early surgery\n- Early-intervention trials positive largely via hospitalisation and conversion to AVR in surveillance arms",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "Archive; RECOVERY checked 25 Nov 2026 vs ACC report of Kang NEJM 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the limits of the low-risk TAVI trials, and what is the surgical lifetime-management argument?",
+  "a": "- Trials enrolled patients in their **seventies**, tricuspid valves, transfemoral access\n- Not covered: **bicuspid**, small or heavily calcified roots, concomitant disease, **under 65**\n- Lifetime management: first valve choice, **root enlargement** for later ViV, **coronary access** after TAVI, pacemaker rate, paravalvular leak",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "Archive reading of the evidence",
+  "tag": "viva"
+ },
+ {
+  "q": "What was the controversy over the 2021 ACC/AHA/SCAI revascularisation guideline, and how did ESC 2024 respond?",
+  "a": "- 2021 US guideline **downgraded CABG** for 3-vessel disease with normal LV and no left main; **AATS and STS declined to endorse**\n- Objection: ISCHEMIA cannot compare CABG with medical therapy\n- ESC 2024 CCS (endorsed by EACTS and surgical societies): indications largely as 2018; choose modality by anatomy, LV function, patient factors (I)",
+  "sec": "Coronary surgery",
+  "src": "Archive coronary guidelines (multisociety endorsement confirmed; ESC 2024 seen in summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the guideline recommendations for arterial conduits in CABG?",
+  "a": "- ACC/AHA 2021: **radial in preference to SVG** for the second most important target (Class 1)\n- STS 2016: **ITA to LAD (I)**; second arterial graft (RITA or radial) in appropriate patients (**IIa**)",
+  "sec": "Coronary surgery",
+  "src": "Archive coronary guidelines",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did FAME 3 show at five years?",
+  "a": "- Lancet 2025; **1,500** patients, 3-vessel disease, no left main; FFR-guided PCI vs CABG\n- Death, stroke or MI **16% vs 14%** (HR 1.16, 0.89-1.52)\n- MI higher with PCI (HR **1.57**); repeat revascularisation **16% vs 8%**\n- PCI missed non-inferiority at one year\n- Diabetes and higher complexity still favour CABG",
+  "sec": "Coronary surgery",
+  "src": "Archive coronary trials (FAME 3 confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did STICH (ten-year) and REVIVED-BCIS2 show in ischaemic cardiomyopathy?",
+  "a": "- **STICH** (NEJM 2016): CABG vs medical, LVEF **35% or less**, 1,212 pts; at median 9.8 years death **58.9% vs 66.1%** (HR 0.84); not significant at 4 years\n- **REVIVED** (NEJM 2022): PCI vs medical, 700 pts, LVEF 35% or less; death or HF admission not reduced at 3.4 years (HR **0.99**)\n- Together: prognostic revascularisation evidence **belongs to surgery**",
+  "sec": "Coronary surgery",
+  "src": "Archive; checked 25 Nov 2026 vs ESC 2024 CCS (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ISCHEMIA show, and why can it not be used against CABG?",
+  "a": "- NEJM 2020; invasive vs conservative in stable disease with ischaemia\n- **No difference** in primary outcome\n- **Left main excluded**; mostly PCI (**74%** of revascularisations, 26% CABG; secondary summary)\n- So it cannot compare CABG with medical therapy",
+  "sec": "Coronary surgery",
+  "src": "Archive; checked 25 Nov 2026 (ESC 2024; TSRA ch. 50; WikiJournalClub for PCI share)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ART and the RADIAL pooled analysis show?",
+  "a": "- **ART** (NEJM 2019): BITA vs SITA, 3,102 pts; 10-year death **20.3% vs 21.2%** (HR 0.96), no ITT difference; **13.9%** of BITA got single graft, **21.8%** of SITA had a radial\n- **RADIAL** (JAMA 2020): radial vs SVG; death, MI or repeat revascularisation **HR 0.73** at 10 years\n- ROMA (multiple vs single arterial): results awaited when last checked",
+  "sec": "Coronary surgery",
+  "src": "Archive; ART checked vs Taggart NEJM 2019 abstract; RADIAL corrected 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the practice points on conduit choice and antiplatelet therapy after CABG?",
+  "a": "- **ITA to LAD always**\n- Radial to a tightly stenosed non-LAD target (**over 70%, ideally 90%**) is the best-supported second arterial graft\n- BITA **skeletonised**; avoid in obese, diabetic or COPD patients at sternal risk\n- **DAPT** after CABG for ACS; consider for vein graft patency after off-pump",
+  "sec": "Coronary surgery",
+  "src": "Archive practice points, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What does EACTS/STS 2024 introduce for aortic disease, and what does STS/AATS 2022 say on type B dissection?",
+  "a": "EACTS/STS 2024:\n- **TEM classification** (type, entry, malperfusion) and **GERAADA** risk score\n- Endovascular first-line for almost all distal arch and descending disease\n- PETTICOAT **IIa** when malperfusion persists\nSTS/AATS 2022:\n- TEVAR for complicated type B with rupture or malperfusion (**I**); open if anatomy unsuitable (IIa); CSF drainage for paraparesis (IIa)",
+  "sec": "Aortic surgery",
+  "src": "Archive aortic guidelines (STS/AATS type B confirmed 17 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the operative principles for acute type A dissection?",
+  "a": "- Emergency: mortality rises roughly **1-2% per hour** early\n- Aim: resect primary entry tear, restore true-lumen flow, deal with valve and coronaries\n- Root: **resuspend** if sinuses intact; **replace** for sinus tear, root aneurysm or heritable disease\n- Arch: **hemiarch** standard; total arch with FET for arch tear, aneurysm or distal malperfusion\n- Axillary or direct true-lumen cannulation; ACP with moderate hypothermia",
+  "sec": "Aortic surgery",
+  "src": "Archive type A operative principles, from memory, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "How does malperfusion change management of type A dissection, and what is non-A non-B dissection?",
+  "a": "- **Mesenteric malperfusion** has the worst outcome; may justify reperfusion **before central repair** in selected patients\n- Non-A non-B: arch involved without ascending aorta; recognised in TEM; **higher complication rate than type B**",
+  "sec": "Aortic surgery",
+  "src": "Archive, from memory, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "Which type B dissections warrant early TEVAR, and when is elective TEVAR best timed?",
+  "a": "- Uncomplicated: BP and HR control with imaging surveillance\n- High-risk: aorta **over 40 mm**, false lumen **over 22 mm**, entry tear **over 10 mm** (lesser curve), refractory pain or hypertension, bloody effusion (first three checked)\n- Timing: **subacute phase** (after 2 weeks, before 3 months)\n- INSTEAD-XL: TEVAR + medical improved **5-year aorta-specific survival** and delayed progression",
+  "sec": "Aortic surgery",
+  "src": "Archive; checked 25 Nov 2026 vs EACTS/STS 2024 (Cardiac 6); other features not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the surgeon need from TOE before and after bypass in every case?",
+  "a": "Before bypass:\n- LV/RV function; **AR** (cardioplegia and venting); aortic atheroma; PFO; appendage thrombus; position of coronary sinus cannula, venous cannula/wire, IABP tip\nAfter bypass:\n- De-airing; new RWMA; filling and function; cannulation site and descending aorta for dissection",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; TOE checklists from memory (partly checked 25 Nov 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "What TOE findings matter before and after aortic valve repair or valve-sparing root?",
+  "a": "- Before: mechanism of AR, cusp prolapse, annulus and root dimensions\n- After: effective height about **9 mm or more**; coaptation length **4-5 mm** above the annular plane (checked; archive said 5 mm or more)\n- No more than mild central AR; **any eccentric jet means residual prolapse**",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; checked 25 Nov 2026 vs EACTS 2026 (Cardiac 4)",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the surgeon need from TOE in type A dissection, myectomy and endocarditis?",
+  "a": "- Type A: entry tear, true/false lumen, AR mechanism, effusion, coronary ostia; after: wire and cannula in **true lumen**, valve competence after resuspension, residual false lumen flow\n- Myectomy: septal thickness, contact point, mitral/subvalvar anatomy; after: residual gradient, SAM, **iatrogenic VSD**, AR\n- IE: vegetation, perforation, abscess, fistula, fibrous body; after: residual shunt or leak",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; TOE checklists from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the mitral valve oriented in the surgical and 3D en face TOE view?",
+  "a": "- Aortic valve at the **top**, appendage on the **left**\n- So **A1 and P1 on the left**, A3 and P3 on the right\n- Long-axis plane cuts **A2 and P2**; commissural plane cuts **P3, A2 and P1**",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; checked 25 Nov 2026 vs ASE/SCA 2013 and Cardiac 1",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What predicts SAM after mitral repair, and how do you manage it?",
+  "a": "- A:P leaflet length ratio **1.3 or less**\n- Coaptation point to septum **under 2.5 cm**\n- Posterior leaflet **over 1.5 cm**; basal septum **over 1.5 cm**\n- Small hyperdynamic ventricle; narrow aorto-mitral angle\nManage: fill, slow the heart, stop inotropes, raise afterload before going back on",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; checked 25 Nov 2026 vs Cardiac 1 (Varghese; aorto-mitral angle <120°)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the contraindications to TOE, and its blind spot for aortic atheroma?",
+  "a": "- Absolute: oesophageal **stricture, tumour, perforation**\n- Relative: previous GI surgery, **varices**\n- Standard: ASE/SCA comprehensive exam of **28 views** (2013)\n- Mobile or **over 4-5 mm** atheroma changes cannulation and clamp (not confirmed)\n- **Epiaortic scanning** sees distal ascending aorta and arch (EACTS 2024 CPB, IIa)",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; ASE/SCA 2013 checked 25 Nov 2026; 4-5 mm atheroma not confirmed",
+  "tag": "technique"
+ },
+ {
+  "q": "What should a surgeon look for on CT before redo sternotomy, and what are the consequences?",
+  "a": "- Distance sternum to **RV, aorta, innominate vein**, conduits; patent ITA graft crossing the midline; retrosternal conduit or aneurysm\n- Consequences: **peripheral cannulation or bypass before sternotomy**, oscillating saw, alternative incision\n- Request contrast scan if grafts present",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive CT checklist, from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "What does CT show that decides aortic clamping and suitability for minimally invasive surgery?",
+  "a": "- Clamp/cannulate: ascending/arch calcification and atheroma; **porcelain aorta** → no-touch or off-pump, axillary or femoral cannulation, circulatory arrest, or transcatheter\n- Minimally invasive: aorto-iliac atheroma and tortuosity, femoral size, chest wall shape, MAC\n- **Avoid retrograde perfusion** with significant atheroma: sternotomy or antegrade perfusion",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive CT checklist, from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "What does CT need to show for a transcatheter valve, and how is it acquired?",
+  "a": "- Annulus area and perimeter; LVOT calcium; coronary heights; sinus width; STJ; bicuspid morphology; iliofemoral lumen about **5-5.5 mm or more**\n- ECG-gated, root reconstructed in **systole (30-40% R-R)**; non-gated run to the femoral heads for access\n- Discordant AS: calcium about **2,000 men, 1,200 women**",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive; checked 25 Nov 2026 (ESC/EACTS 2025; TSRA ch. 58; ESCR 2019); 30-40% not confirmed",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the CT pitfalls in measuring the aorta and identifying appendage thrombus?",
+  "a": "- Measure **perpendicular to the centreline**; axial diameters **overestimate** a tortuous aorta\n- Compare like with like over time\n- **Delayed phase** separates appendage thrombus from slow flow\n- MAC/TMVR: calcium extent and predicted neo-LVOT (AV groove disruption, LVOT obstruction)",
+  "sec": "TOE and CT for cardiac surgery",
+  "src": "Archive CT checklist, from memory",
+  "tag": "technique"
+ }
+]

@@ -1,0 +1,716 @@
+[
+ {
+  "q": "Why is a redo sternotomy more dangerous than a first operation?",
+  "a": "- **Structures stuck to the sternum**: RV, aorta or aortic graft, innominate vein, conduit, patent grafts\n- **Patent LIMA** crossing the midline: the injury that kills; ischaemia and arrest follow at once\n- Adhesions: longer dissection, more bleeding, harder protection\n- Old atheromatous vein grafts embolise when handled\n- Older patient, worse ventricle, more comorbidity",
+  "sec": "Why a redo is different",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "What must the preoperative CT show before a redo sternotomy?",
+  "a": "Contrast CT chest in every redo:\n- Distance from sternum to **RV, aorta and grafts**\n- Course of the mammary graft relative to the midline\n- Aortic calcification\n- Femoral and axillary vessels for cannulation",
+  "sec": "Before theatre",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you plan a redo re-entry by risk, and what must be ready in theatre?",
+  "a": "- **Low risk** (nothing adherent): standard re-entry\n- **High risk** (aorta, graft or ventricle on the sternum): expose or cannulate peripheral vessels first; consider **bypass before the saw**\n- Ready: cross-matched blood, **external defib pads**, oscillating saw, cell salvage, perfusionist primed\n- Old operation note and graft angiography",
+  "sec": "Before theatre",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "The right ventricle or aorta is entered at redo sternotomy. What do you do?",
+  "a": "- **Do not spread** the retractor\n- Pack and compress\n- Heparinise, go on bypass **peripherally**, cool\n- Then open and repair with the heart **decompressed**",
+  "sec": "If it goes wrong",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage a divided mammary graft or air at redo surgery?",
+  "a": "- **Mammary divided**: bypass at once; perfuse the graft or its territory if possible; regraft\n- **Air**: head down, CO2 in the field, vent the aorta",
+  "sec": "If it goes wrong",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is myocardial protection managed with a patent mammary graft or diseased vein grafts at redo?",
+  "a": "- **Patent LIMA**: dissect and clamp it during arrest, or leave it open with **systemic cooling** so its flow does not rewarm and wash out cardioplegia\n- **Diseased vein grafts**: no-touch; antegrade then retrograde; divide and replace diseased grafts\n- **Retrograde** useful when natives occluded and grafts diseased",
+  "sec": "Myocardial protection with patent grafts",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the alternatives to full resternotomy, and when are they used?",
+  "a": "- **Right mini-thoracotomy**: redo mitral or tricuspid with patent grafts, fibrillating or beating heart\n- **Transcatheter valve-in-valve**: failed bioprosthesis at high surgical risk\n- **Left thoracotomy, off-pump**: isolated circumflex regrafting",
+  "sec": "Alternatives to full resternotomy",
+  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What sternum-to-structure distance defines high risk at redo, and who needs bypass before sternotomy?",
+  "a": "- Aorta to sternum **under 10 mm**: bypass before sternotomy (no figure for RV or grafts)\n- Bypass first for: structures stuck on CT, aneurysm against sternum, functional TR, instability, **EF under 25%**, previous mediastinitis\n- Cost: early heparin, longer bypass, more bleeding; can suspend once chest safely open",
+  "sec": "Checked against published sources",
+  "src": "Slisatkorn, Indian J Thorac Cardiovasc Surg 2022 (via web reader notes)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you cannulate for a high-risk redo?",
+  "a": "- **Arterial**: axillary with an **8 mm side graft** first choice when arch work or arrest planned; femoral for the young, a clean descending aorta or emergency; avoid retrograde femoral flow with descending thrombus or atheroma; prep both groins\n- **Venous**: right femoral vein, tip mid RA on TOE; add SVC cannula for mitral/tricuspid or poor drainage",
+  "sec": "Checked against published sources",
+  "src": "Slisatkorn, Indian J Thorac Cardiovasc Surg 2022 (via web reader notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "What special problem does severe aortic regurgitation pose if bypass is started before a redo sternotomy?",
+  "a": "Bypass before sternotomy risks **LV distension**: vent the LV through the **apex** via a small left anterior thoracotomy.",
+  "sec": "Checked against published sources",
+  "src": "Slisatkorn, Indian J Thorac Cardiovasc Surg 2022 (via web reader notes)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you open the chest and protect the heart in a redo (published sources)?",
+  "a": "- Oscillating saw; leave wires in while sawing if high risk; sharp dissection from below the xiphoid\n- Heparin only after dissection if bypass not started first\n- Coronary angiography if over 40, known CAD or previous CABG\n- Systemic cooling and regular cardioplegia; **retrograde** for AR, previous CABG or uncontrollable aorta",
+  "sec": "Checked against published sources",
+  "src": "Slisatkorn, Indian J Thorac Cardiovasc Surg 2022 (via web reader notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "The aorta or an aneurysm is entered by the saw at redo. What do you do?",
+  "a": "- **Aorta**: pack tightly, compress, full heparin, femoral artery and vein, bypass, cool to **25 °C** and lower flow before opening the sternum\n- **Aneurysm**: cool to **20 to 22 °C**, circulatory arrest with brain perfusion, then open the whole sternum\n- **RA or RV**: local suture control; if that fails, clamp and arrest",
+  "sec": "Checked against published sources",
+  "src": "Slisatkorn, Indian J Thorac Cardiovasc Surg 2022 (via web reader notes)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the safe limits of circulatory arrest quoted for redo aortic surgery?",
+  "a": "- Stroke rises after **40 minutes** of DHCA alone\n- ACP at about **15 mL/kg/min**, 20 to 25 °C, reported safe beyond **90 minutes**\n- Circle of Willis incomplete in **20 to 30%**",
+  "sec": "Checked against published sources",
+  "src": "Slisatkorn, Indian J Thorac Cardiovasc Surg 2022 (via web reader notes)",
+  "tag": "number"
+ },
+ {
+  "q": "How often does re-entry injury happen and what does it cost?",
+  "a": "- Incidence **2.7%** (Hamid) to **9.0%** (Park)\n- Mortality with injury **26% v 9%** (Hamid), **18.6% v 6.5%** (Park); up to nearly **50%** with exsanguination\n- Risk factors: more previous operations, previous chest radiotherapy; CT before surgery associated with fewer injuries\n- Redo aortic surgery mortality 1.2 to 16.4%",
+  "sec": "Checked against published sources",
+  "src": "J Clin Med 2025 two-stage series (intro only); Slisatkorn 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What did the Cleveland Clinic series of 6,627 redo operations show about early bypass?",
+  "a": "- 563 high risk on CT; bypass before sternotomy in 755\n- Major re-entry or dissection injury **2.8%**\n- Mortality **3.5%** overall; **4.1%** early bypass v **3.5%** late, not significantly different\n- Advice: early bypass or endovascular adjunct for high-risk imaging and isolated aortic valve/aortic surgery; late bypass for low-risk CABG and mitral",
+  "sec": "Checked against published sources",
+  "src": "Bakaeen, Svensson, JTCVS 2021 (Cleveland Clinic news summary; paper not opened)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the technique of redo sternal re-entry.",
+  "a": "- Peripheral access (femoral/axillary exposed or wires) **before skin** in a high-risk chest\n- Cut but leave old wires as a **depth guard**, remove after anterior table divided\n- Oscillating saw through anterior table, then posterior table **under vision** with edges lifted; ventilation held\n- Very high risk: bypass, cool, decompress before the posterior table",
+  "sec": "Re-entry",
+  "src": "Cardiac 11 notes (wire-by-wire steps from memory, not checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "In what order do you dissect after redo re-entry?",
+  "a": "- Start at the **diaphragm** and work up the **right side**\n- Right atrium and aorta first for cannulation\n- Leave the left side and the grafts until on bypass",
+  "sec": "Re-entry",
+  "src": "Cardiac 11 notes (wire-by-wire steps from memory, not checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "Where is the risk in a redo concentrated, and what makes it safe?",
+  "a": "- The risk is concentrated in the **re-entry**\n- The **CT** and a plan for going on bypass before the saw make it safe\n- Under **10 mm**, or adherent, is high risk\n- A patent IMA graft changes everything\n- Decide the alternative before theatre (right thoracotomy for mitral/tricuspid; ViV for failed bioprosthesis)",
+  "sec": "Course notes: redo cardiac surgery (ST4 course, 19 November 2026)",
+  "src": "ST4 course notes, 19 Nov 2026 (from standard references)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which structure is most commonly injured at redo re-entry, and how do you handle catastrophic bleeding?",
+  "a": "- Injured: **RV (commonest)**, innominate vein, aorta, grafts, conduits\n- Catastrophic bleeding: stop, **push the sternal edges back together**, pressure, peripheral bypass, cool, then re-enter under control",
+  "sec": "Course notes: redo cardiac surgery (ST4 course, 19 November 2026)",
+  "src": "ST4 course notes, 19 Nov 2026 (from standard references)",
+  "tag": "complication"
+ },
+ {
+  "q": "How can a patent mammary graft be handled if it cannot be clamped, and what helps the next surgeon at the first operation?",
+  "a": "- Find and control it, or cool with systemic hyperkalaemia if it cannot be clamped\n- Dissect only what the operation needs; stay off patent vein grafts (atheroembolism)\n- At the first operation: **closing the pericardium** or leaving a membrane makes the next surgeon's day easier",
+  "sec": "Course notes: redo cardiac surgery (ST4 course, 19 November 2026)",
+  "src": "ST4 course notes, 19 Nov 2026 (from standard references)",
+  "tag": "technique"
+ },
+ {
+  "q": "Worked case: a conduit behind the sternum with a small aortic root. What is the model answer?",
+  "a": "- Retrieve old notes and cross-sectional imaging; identify structures at risk\n- Explain trade-off between prosthesis size and complexity\n- Agree access and rescue plan (peripheral cannulation, bypass before re-entry, oscillating saw, pads, blood)\n- Root options: Nicks, Manouguian, Konno, Y-incision, or Ross/Ross-Konno in the young\n- Lifelong follow-up",
+  "sec": "Course notes: redo cardiac surgery (ST4 course, 19 November 2026)",
+  "src": "ST4 course notes, 19 Nov 2026 (from standard references)",
+  "tag": "viva"
+ },
+ {
+  "q": "An 82-year-old needs redo mitral replacement. Which vascular injuries does the operation risk?",
+  "a": "- **Innominate vein, atrium or ventricle** at re-entry\n- **Caval tears** during cannulation\n- **Coronary sinus tear** from the retrograde catheter\n- **AV groove disruption** from the mitral work\nTests: CT for what lies behind the posterior table; films for MAC and crossing grafts",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the general sequence for repairing a torn vessel in cardiac surgery?",
+  "a": "- **Control** by pressure or packing\n- **Decompress** the venous side with bypass from a route avoiding the injury\n- **Expose** enough length for a tension-free repair\n- **Repair** primarily (transversely, without narrowing) or with bovine/autologous pericardial patch, 5-0 or 6-0 polypropylene",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Dark blood wells up at the manubrium during redo sternotomy. What is it and what do you do?",
+  "a": "**Innominate vein.**\n- Pack and bring the sternal halves together to tamponade\n- Cannulate the groin, go on bypass (empties heart)\n- Reopen, mobilise enough length; patch or close transversely\n- Irreparable: divide and oversew both ends\n- Lateral tear: divide in the middle to release tension; poor exposure: trapdoor incision",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "You make a large hole in the SVC while dissecting for cannulation. What do you do?",
+  "a": "- Tamponade with a **finger**\n- Cannulate IVC and aorta; bypass with **vacuum drainage**; suck through the hole\n- If visible: cannulate through the tear, repair at the end\n- If not: Rummel tourniquet proximally, sucker in (or tie) the azygos; repair primarily or patch; re-site SVC cannula away",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "Bright red blood pools during the first retrograde cardioplegia dose. What has happened and what do you do?",
+  "a": "**Coronary sinus tear** (catheter tip visible behind the heart):\n- Pull the catheter; protect with **antegrade only**\n- Control with a few horizontal stitches\n- Patch with running 5-0 or 6-0 polypropylene at the end if it still bleeds or is friable",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "A patient arrests during lead extraction in the catheter lab. What do you assume and do?",
+  "a": "Assume an **SVC tear** (leads grow into the intima).\n- Chapter: with chest closed, cannulate the groin, bypass with vacuum, open, control above and below, repair or patch; or open immediately to relieve tamponade, compress, cannulate aorta and atrium\n- Notes add: femoral sheath and stiff wire in place from the start so an **SVC occlusion balloon** can go up at once; surgeon able to open within **5 to 10 min**; about two-thirds of tears are in the SVC",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the 2026 lead management consensus recommend about surgical back-up for extraction?",
+  "a": "- Written institutional protocol (1, C-LD)\n- Room equipped for immediate surgical rescue (1, B-NR)\n- Complex extraction planned by EP, cardiac surgeon and anaesthetist (1, C-LD)\n- **Rescue balloon** for vascular injury until repair (1, C-LD); support wire beyond SVC with balloon kit ready (2a, B-NR)\n- Emergency sternotomy and bypass for uncontrolled bleeding (1, B-NR)\n(Book: no occlusion balloon)",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "HRS/AHA/EHRA et al. lead extraction consensus 2026 (abstract + secondary summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "During crash femoral cannulation, the venous cannula passes stiffly and return is poor with worsening hypotension. What is it?",
+  "a": "Suspect an **iliac vein tear**.\n- Locate it (venogram if available), get beyond it and repair\n- Other femoral vein, stiff wire, tip beyond the tear; or wire across and use the cannula as a stent\n- Infrahepatic IVC tear: wire across and stent, repair through abdomen later; if uncrossable, cannulate centrally and explore with sucker bypass",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33",
+  "tag": "complication"
+ },
+ {
+  "q": "The SVC ruptures during balloon dilatation for SVC syndrome. What do you do?",
+  "a": "- Airway, access, blood; heparin\n- **Emergency sternotomy** (tamponading)\n- Aortic and bicaval cannulation, SVC cannula through the atrium across the tear; bypass\n- Patch (**autologous pericardium preferred** in SVC syndrome) or close primarily if no narrowing; alternatives: clamp SVC and drain head, Dacron tube",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33",
+  "tag": "viva"
+ },
+ {
+  "q": "The IVC purse-string tears below the diaphragm in a frail patient. What do you do?",
+  "a": "- Get on bypass fast: IVC cannula beyond the tear if visible, or tape below it\n- Otherwise drain SVC, sucker bypass inferiorly while assistant holds the tear; femoral venous cannula, stent across or drain below\n- Incise diaphragm; if needed extend along right costal margin and roll the liver to reach retrohepatic IVC",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you manage an RV puncture during ablation and a 3 mm right PA hole after ascending aortic replacement?",
+  "a": "- **RV puncture**: theatre, sternotomy, bypass, arrest, **wide patch** even over a small hole; graft any coronary lesions\n- **PA hole**: pump ready; fine figure-of-eight or purse-string; if it tears: pressure, heparin, inflow via old axillary graft, bypass to decompress PA, mobilise off aorta, close with adventitial support or patch, tack to the aorta",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33",
+  "tag": "complication"
+ },
+ {
+  "q": "After clamping for AVR, blood wells up under the arch opposite the arterial cannula. What has happened?",
+  "a": "The cannula has **holed the back wall**: needs **circulatory arrest**.\n- Cool through existing cannula if controlled; otherwise wean and move to axillary\n- Worked case: 20 °C after 20 min, arrest, clamp off, transverse aortotomy, pledgeted mattress stitch, re-clamp distal, resume; 6 min arrest",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the pearls for venous injury repair in cardiac surgery?",
+  "a": "- **Decompress** the venous system before repair\n- Go peripheral when central cannulation would worsen the injury\n- **Never repair a vein under tension**; mobilise or divide first\n- Pericardial patch early if primary closure would narrow\n- Irreparable innominate vein: divide and oversew\n- Peripheral bypass before high-risk re-entry: injury 1.8% v 8.3% (Ata 2020)",
+  "sec": "Viva case: venous and other vascular injuries in cardiac surgery (TSRA Clinical Scenarios ch. 33)",
+  "src": "TSRA Clinical Scenarios ch. 33",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the risk factors for a porcelain aorta, and how is it confirmed?",
+  "a": "- Atherosclerotic set (diabetes, smoking, hypertension, family history), **mediastinal radiotherapy**, renal failure/dialysis, aortic stenosis\n- Examine peripheral pulses (inflow options)\n- CT for strong risk factors or calcium on film/echo\n- Final call in theatre: gentle palpation and **epiaortic scanning**",
+  "sec": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "src": "TSRA Clinical Scenarios ch. 36 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "A patient with a porcelain aorta needs CABG and AVR. What is the safest plan in the chapter?",
+  "a": "- No clamp or cannulation site, no room for vein proximals\n- **Right axillary cannulation, circulatory arrest, replace the ascending aorta**, AVR and CABG with vein proximals off the new tube\n- If the aorta cannot be replaced: LIMA-LAD with PCI, and TAVI for the valve",
+  "sec": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "src": "TSRA Clinical Scenarios ch. 36 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline the operation for AVR, CABG and ascending replacement in a porcelain aorta.",
+  "a": "- Right axillary via side graft; bicaval; retrograde catheter; bypass once ACT over **480**; cool to **20 °C**; LV vent via RSPV\n- Distals with stabiliser while cooling\n- At EEG silence: arrest; distal tube anastomosis (local endarterectomy, felt); de-air, clamp graft, restart flow\n- AVR, finish distals, proximal tube anastomosis, vein proximals onto the tube",
+  "sec": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "src": "TSRA Clinical Scenarios ch. 36 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "The heart fibrillates as you cool for a porcelain aorta case. What do you do?",
+  "a": "- Expect it with **AI and no clamp site**\n- An **LV vent placed beforehand** prevents distension\n- Defibrillation usually fails; a lidocaine load may help\n- Aim: keep the ventricle from distending until arrest",
+  "sec": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "src": "TSRA Clinical Scenarios ch. 36 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "In a porcelain aorta, how do you graft the circumflex and PDA without an aortic proximal?",
+  "a": "- Radial or free RIMA as a **Y off the LIMA**\n- In situ RIMA through the transverse sinus to a high marginal, or to the PDA\n- Vein off the innominate, carotid, subclavian, axillary, mammary or descending aorta\n- In situ gastroepiploic (only if you know it)\n- If heart intolerant of off-pump: axillary bypass, beating heart, stabilisers",
+  "sec": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "src": "TSRA Clinical Scenarios ch. 36 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is axillary inflow chosen over femoral for a porcelain aorta, and where do the notes differ on the valve route?",
+  "a": "- Axillary, like retrograde plegia, avoids **blasting debris** towards coronary ostia and brain\n- Chapter default: open ascending replacement, TAVI only when that cannot be done\n- Notes: ESC/EACTS 2025 lists porcelain aorta among features **favouring transcatheter**; open strategies carry high mortality in small series\n- Notes add hypothermic fibrillatory arrest without a clamp; Lev-Ran 24.3% incomplete revascularisation off-pump",
+  "sec": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "src": "TSRA Clinical Scenarios ch. 36 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "When is redo CABG indicated, and what tests are needed?",
+  "a": "- For **symptomatic ischaemia with viable myocardium**, or a large territory at risk\n- Tests: ECG, echo, angiography (old films, inject both IMAs), **viability** (thallium, DSE, FDG PET or MRI: grafting scar does not help), chest CT, abdomino-pelvic CT for femoral access, conduit studies",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is redo CABG mortality, and what causes it?",
+  "a": "- Chapter: **6.9 to 11%**; Cardiac 5: 3 to 8%\n- Mostly perioperative infarction: incomplete grafting, atheroembolism from old grafts or aorta, graft injury, hypoperfusion through new grafts, early occlusion",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How do the chapter and ESC 2024 differ on PCI versus redo CABG for late graft failure?",
+  "a": "- Chapter: redo CABG (occluded vein graft to viable muscle, hard for PCI)\n- ESC 2024 CCS: **PCI first choice** over redo CABG for late graft failure; native-vessel PCI preferred to graft PCI (**IIa B**); redo CABG IIa B for patients **without a patent LIMA to LAD**\n- This patient has a patent LIMA, so the guideline would lean to native PCI",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is myocardial protection delivered at redo CABG with a patent LIMA?",
+  "a": "- **Antegrade plus retrograde**: antegrade misses LIMA-fed muscle and may flush debris; retrograde washes debris out but may miss the RV\n- Clamp LIMA if safe, in tissue between left aorta and medial left lung (check course on CT)\n- If hard: leave open, frequent combined doses, cool to **28 to 30 °C**",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the grafting principles at redo CABG?",
+  "a": "- Replace old (over 5 years) diseased vein grafts case by case\n- If an arterial graft replaces a stenosed vein graft, **leave the old graft in** (avoid hypoperfusion)\n- LIMA to LAD if not used before\n- Few proximal sites: sequential, free arterial onto vein hood, Y grafts; RIMA in situ\n- Radial only for stenoses **over 70%** with good run-off",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "The patient fails to wean after redo CABG. How do you work it through?",
+  "a": "- Gases, potassium, inotropes, filling, rate\n- TOE: new wall motion defects, valve lesion, root air (air in vein graft: clamp, de-air with 27 G needle)\n- Every graft without kinks and Doppler flow; poor flow plus matching defect: **redo that graft now**\n- Persisting low output: IABP, then MCS",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "Bright red blood and ECG changes before the sternum is open, or LIMA damaged near the lung. What do you do?",
+  "a": "- **Coronary or graft injury**: heparin, femoral bypass, open; repair or put a perfusion catheter in (warm blood); replace injured vein graft\n- **LIMA damaged** with deterioration: bypass, clamp, arrest, repair or replace\n- Be ready to clamp and arrest before dissecting a patent mammary",
+  "sec": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "src": "TSRA Clinical Scenarios ch. 37 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do different aortic prostheses fail?",
+  "a": "- **Stented pericardial**: late, by stenosis\n- **Stentless** (e.g. Toronto): by regurgitation\n- Small valve (under 23 mm or EOAi under 0.85) restenoses earlier and limits ViV\n- **Mechanical**: endocarditis, pannus, stroke, anticoagulation problems",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is redo AVR mortality, and how does redo surgery compare with TAVI?",
+  "a": "- Mean 30-day redo mortality approaching **7.1%**\n- Redo surgery: **fewer vascular complications and leaks**\n- But **more early stroke, AF, AKI and bleeding**",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the flags against aortic valve-in-valve?",
+  "a": "- **Endocarditis** (rules out TAVI); **mechanical valve**\n- Gradients high from the start (mismatch: redo with enlargement)\n- Effaced sinuses; coronary height under about **10 mm**; leaflets outside the frame (Trifecta)\n- Labelled size **under 23 mm**; narrow STJ; failure by regurgitation\n- Aneurysm over **5.5 cm**; multivessel disease better grafted",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What favours aortic valve-in-valve, and why choose a self-expanding valve?",
+  "a": "- Favouring ViV: age over about **75 to 80**, patent LIMA near sternum, HFrEF, poor conditioning, calcified aorta, renal failure\n- Self-expanding: lower gradients, conduction protected by old frame, gentler on calcified root, no rapid pacing; but tall frame can **block later coronary access**\n- Labelled size is outside of sewing ring; ViV depends on **internal diameter** (CT or TOE)",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the tiered re-entry plan for redo AVR based on CT.",
+  "a": "- Structures well clear: expose or wire the groin\n- Structures close: wires in or a graft sewn on (small heparin dose)\n- Critical grafts, aorta on sternum, or RV against it with high PA pressure: **bypass before re-entry**\n- Cooling risks VF at about **28 to 32 °C** in an undissected heart",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the conduct of a redo AVR once on bypass.",
+  "a": "- Antegrade, retrograde and ostial plegia; AR needs retrograde and an LV vent; cool to **32 to 34 °C**\n- Open just above or below a calcified old aortotomy\n- Excise sharply with a Kocher; remove every suture and pledget; debride pannus; size\n- Patch or enlarge if needed; atrial wires too if heart block\n- Expect vasoplegia, low output, heart block",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "The heart fibrillates during dissection at redo AVR. What do you do?",
+  "a": "- Cause: diathermy, and bypass with an incompetent valve\n- Shock through external pads (**100 to 200 J**); diathermy low near the LV\n- Avoid bypass until the heart is free; if unstable, cannulate and go on\n- If it distends: vent via RSPV or apex, or clamp, open the aorta and give handheld plegia",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "The RV is poor coming off bypass after redo AVR. What do you assume?",
+  "a": "- Assume a **coronary cause**\n- Once air excluded: the new larger valve has **blocked the RCA**: graft it rather than re-replace the valve\n- Retrograde plegia with return from both ostia is a useful check before closing\n- RCA ostial injury: vein graft distal to native disease; root cannot be seen: transect the aorta; tear: pericardium or homograft",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the key pearls before aortic valve-in-valve or redo AVR?",
+  "a": "- Exclude **mismatch** as the cause of high gradients, and **endocarditis**\n- No contrast CT (renal failure): non-contrast CT with TOE\n- Groin exposed or wired and blood (typically **4 units**) before the saw\n- 77 years, failed mechanical AVR, functional 2+ MR: quickest redo AVR, reassess, TEER later\n- ESC/EACTS 2025: transfemoral ViV at intermediate/high risk **IIa B**",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do the chapter and notes differ on endocarditis and size thresholds for aortic valve-in-valve?",
+  "a": "- Endocarditis: chapter calls it an **absolute** contraindication to TAVI; ESC/EACTS 2025 lists IE among **relative** contraindications (native AS)\n- Size: chapter flags labelled size **under 23 mm**; TSRA Review flags internal diameter **under 20 mm**; different measures, both point to redo with enlargement",
+  "sec": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "src": "TSRA Clinical Scenarios ch. 41 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the work-up for redo mitral surgery include?",
+  "a": "- History: every previous procedure incl. stents and pacemakers; right chest trauma if thoracotomy planned; frailty\n- ECG (AF); CXR (wire count); non-contrast CT for RV-sternum distance and calcium; CTA if grafts patent; abdominopelvic CTA\n- **TOE** for failure mechanism and LAA thrombus; coronary angiography; right heart cath if severe dysfunction or NYHA III–IV",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the chapter's thresholds for redo mitral surgery, and how do they compare with ESC/EACTS 2025?",
+  "a": "- Chapter: symptomatic 3–4+ MR; asymptomatic severe MR with LVEF under 60%, LVESD over **40 to 45 mm**, PASP over **50 to 60 mmHg**, or new AF\n- ESC/EACTS 2025: LVESD **40 mm** or more, LVESDi 20 mm/m² or LVEF 60% or less (**I B**); PASP over 50 or AF (**IIa B**)",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Re-repair or replacement for a failed mitral repair?",
+  "a": "- Re-repair (chapter: lower mortality; TSRA Review: similar outcomes) unless leaflets/annulus/subvalvar apparatus heavily calcified or infected\n- **Replacing is never wrong in a redo**\n- Failure under **2 years** usually technical; later is disease progression\n- Most first reoperations end in replacement: **keep the subvalvular apparatus**",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the durability of mitral repair and the mortality of redo MVR?",
+  "a": "- Freedom from reoperation at 10 years: **95%** degenerative, **53%** rheumatic\n- Time to reoperation after primary MVR similar (mean **11.5 years**): tissue for deterioration, mechanical for paravalvular leak\n- Redo MVR mortality about **4.7%** (5% tissue, 4.4% mechanical)\n- About 80% free of reoperation at 15 years with tissue mitral",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the target INR for a mechanical mitral valve (ESC/EACTS 2025)?",
+  "a": "- Mitral or tricuspid mechanical: **3.0 (2.5 to 3.5)**\n- With a prothrombotic factor (hypercoagulable state, LVEF under 35%, AF with significant MS, major thrombotic event in 12 months): **3.5 (3.0 to 4.0)**, or low-dose aspirin added in very high risk\n- Bileaflet aortic: 2.5 (2.0 to 3.0); 3.0 with a factor\n(Book: 2.5 to 3.5, same range)",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "ESC/EACTS 2025 valve guideline, Table 10 (via summarising tool)",
+  "tag": "number"
+ },
+ {
+  "q": "How is a redo mitral operation conducted?",
+  "a": "- Peripheral cannulation before re-entry if RV stuck\n- Right thoracotomy alternative for isolated mitral/tricuspid, **not with CABG or AVR**\n- Cold blood antegrade + retrograde; fibrillatory arrest or deep hypothermia for isolated mitral if no significant AR\n- Left atriotomy extended inferiorly, or transseptal if adhesions dense\n- Too much annulus excised disrupts the AV junction\n- Residual MR **over 1+** predicts recurrence",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "After redo MVR, pressors stay high with a lateral wall motion defect, or complete heart block appears. Why?",
+  "a": "- **Circumflex injury**: lies **2 to 4 mm** from the posterolateral annulus, within reach of a wide or deep bite\n- **Heart block**: AV node lies deep to the **posteromedial commissure**; deep bites there",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is a paravalvular leak after previous MVR managed, and what are the features of prosthetic endocarditis?",
+  "a": "- PVL: percutaneous closure, or pledgeted sutures/patch; most still need redo MVR\n- PVE risk highest in **first 3 months**, under 1% a year after year 1\n- Early: staphylococcal, deadlier; late: streptococcal\n- Mechanical: ring abscess and dehiscence; tissue: leaflet vegetations and perforation",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What lies behind the sternum at a congenital redo, and how do you prepare?",
+  "a": "- A **conduit**, a dilated RV, or the aorta directly behind the sternum, particularly after an arterial switch with the **Lecompte** manoeuvre\n- **CT before every reoperation**, peripheral cannulation ready, a plan for controlled entry",
+  "sec": "Redo in congenital patients",
+  "src": "Cardiac 11 notes",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What three things should you say in a redo sternotomy viva?",
+  "a": "- **CT first**, then name the structures at risk and where the mammary graft lies\n- What is ready before the saw: peripheral access, blood, pads, perfusionist\n- If you enter the heart: **do not spread, compress, bypass, cool, repair decompressed**",
+  "sec": "For the viva",
+  "src": "Cardiac 11 notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the prosthesis considerations at redo mitral replacement?",
+  "a": "- Tissue valves deteriorate faster the younger the patient; mitral tissue wears faster than aortic\n- Mechanical mitral: haemorrhagic stroke **2 to 4% a year**\n- Thromboembolism (**1 to 3%** a year) and endocarditis similar for both\n- Transvenous mitral ViV at intermediate/high risk: **IIa B** (ESC/EACTS 2025); **SURViV** small RCT favoured ViV at 1 year",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44; ESC/EACTS 2025 (Cardiac 20); SURViV (Cardiac 1)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the three things to plan in every redo mitral operation, and the key anatomical pitfalls?",
+  "a": "- Plan **cannulation, approach, protection**\n- Chordal sparing helps the ventricle, but not at the cost of the outflow tract\n- Annulus is millimetres from the **circumflex** laterally and the **AV node** medially\n- Each reoperation adds to cumulative mortality",
+  "sec": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "src": "TSRA Clinical Scenarios ch. 44; ESC/EACTS 2025 (Cardiac 20); SURViV (Cardiac 1)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the indications for redo SAVR, and why is reoperation rising?",
+  "a": "- Indications: **SVD**, prosthetic endocarditis, prosthetic thrombosis, severe PPM, paravalvular leak\n- Rising: bioprostheses and TAVR replacing mechanical valves, including in the young (no anticoagulation, better durability, availability of TViV)",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the 2020 AHA/ACC Class I recommendations for prosthetic valve reintervention?",
+  "a": "- Repeat surgery for **symptomatic severe stenosis** of a bioprosthetic or mechanical valve, unless risk high or prohibitive: **I**\n- Surgery for **intractable haemolysis or heart failure** from transvalvular or paravalvular leak, unless risk high: **I**",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the 2020 AHA/ACC Class IIa recommendations for prosthetic valve reintervention?",
+  "a": "- Surgery for asymptomatic severe prosthetic regurgitation at low risk: **IIa**\n- Percutaneous PVL repair (intractable haemolysis or NYHA III–IV, high risk, suitable anatomy): **IIa**\n- TViV for severely symptomatic bioprosthetic AS, or severe HF from bioprosthetic regurgitation, at high/prohibitive risk at a Comprehensive Valve Center: **IIa**",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "guideline"
+ },
+ {
+  "q": "What drives risk in redo SAVR?",
+  "a": "- Outcomes worsen with each step up in **NYHA class**\n- **Concomitant CAD and pulmonary hypertension** are strong independent risk factors\n- Refer before significant myocardial depression or worsening PH\n- Risk-adjusted redo SAVR outcomes approach primary AVR\n- LV global longitudinal strain predicts longer-term events",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "decision"
+ },
+ {
+  "q": "What defines severe prosthetic aortic stenosis (AHA)?",
+  "a": "- Valve area **<0.8 cm²**, or\n- Mean gradient **≥40 mmHg**, or\n- Dimensionless index **<0.25**",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "number"
+ },
+ {
+  "q": "What is on the echo checklist for a failing prosthesis?",
+  "a": "- EOA and PPM\n- Obstruction: thrombus, pannus, leaflet thickening, calcium\n- Endocarditis: vegetation, abscess\n- Regurgitation: PVL, vegetation, leaflet tear\n- Dehiscence with **ring rocking**\n- Mechanical failure (strut)",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "decision"
+ },
+ {
+  "q": "What does CT add before redo SAVR, and what adjuncts exist for high-risk re-entry?",
+  "a": "- High-risk re-entry features: grafts crossing midline adherent to sternum, ascending aorta adherent, pseudoaneurysm near sternum, porcelain aorta: plan alternative cannulation (femoral, right axillary)\n- Coronary height (occlusion risk with TViV), annular size (enlargement), aortopathy\n- Coronary angiography in every patient\n- Adjuncts: endovascular aortic balloon occlusion, percutaneous cardioplegic arrest before re-sternotomy",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the key technical steps of redo SAVR (TSRA Review).",
+  "a": "- Pads, blood, pump primed, bail-out plan before incision\n- Full redo sternotomy preferred (hemi-sternotomy to 4th ICS an option)\n- Frequent redosing and **retrograde** plegia, especially AI or previous CABG\n- Patent LITA: clamp, or leave unclamped with **deep hypothermic cardioplegic arrest**\n- Basket vent, sharp excision, remove pledgets, debride; annular injury: pledgeted sutures or bovine patch",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "technique"
+ },
+ {
+  "q": "When should root enlargement be considered at redo AVR, and what makes some prostheses hard to remove?",
+  "a": "- Size for the largest valve; enlarge if the valve that fits gives **EOA/BSA below 0.85 cm²/m²**\n- Sutureless valves and previous TAVR are hard to remove (neo-endothelialisation); may need aortic endarterectomy or replacement\n- SAVR after TAVR: longer operations, higher morbidity and mortality",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "number"
+ },
+ {
+  "q": "How is a failed, heavily calcified homograft replaced?",
+  "a": "- Another **homograft**\n- **Bentall** (biological or mechanical conduit)\n- **Open valve-in-homograft**: excise degenerated or infected leaflets and seat a new valve in the homograft annulus",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the surgical approach to prosthetic aortic endocarditis with root abscess or IVF involvement?",
+  "a": "- Root abscess: root and valve replacement, usually **homograft**; permanent pacing wires if complete heart block\n- **Commando**: double valve replacement with IVF reconstruction using a pericardial patch\n- **Hemi-Commando**: AVR + mitral repair + IVF reconstruction, usually with the anterior mitral leaflet extension of the aortic allograft\n- Exposure: incise LA roof into the aortic root",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "technique"
+ },
+ {
+  "q": "What must be planned for aortic valve-in-valve TAVR?",
+  "a": "- Stented or stentless bioprostheses; transfemoral or transaxillary, rarely transapical\n- CT, echo, old notes: true **internal diameter**, radiopaque markers, leaflet configuration, strut height\n- Internal diameter **<20 mm**: high gradients, worse outcomes: consider redo SAVR ± enlargement",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes coronary obstruction after valve-in-valve TAVR, and what are its risk factors?",
+  "a": "- Old leaflet pushed toward sinus, blocking diastolic filling; **left** coronary more often\n- Risk: low coronary height, narrow sinuses, narrow/low STJ, tall bulky leaflets, **externally mounted leaflets** or stentless valves\n- High risk: redo SAVR better; if TViV, **wire the coronaries** before deployment",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "complication"
+ },
+ {
+  "q": "How do redo SAVR and aortic valve-in-valve compare?",
+  "a": "- Similar major morbidity and mortality\n- TViV: more **paravalvular leak**\n- Redo SAVR: longer ICU and hospital stay, more AF",
+  "sec": "Reoperative aortic valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 57 (read in full); 2020 AHA/ACC",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the causes and rates of mitral reoperation?",
+  "a": "- Recurrent MR after repair: wrong ring size or no ring; reoperation **0.5–1.5%**\n- Bioprosthetic SVD: MR from tear or calcification in **60% at 15 years**\n- Prosthetic thrombosis: **0.3–1.3%** per patient-year\n- Periprosthetic leak: about **1%** of operations",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How is mitral prosthetic thrombosis and periprosthetic leak managed?",
+  "a": "- **Thrombosis**: thrombus **<3 mm**: anticoagulation ± thrombolysis; larger: thrombectomy or replacement\n- **PVL**: competent valve: direct repair; significant dehiscence or dysfunction: excise and reconstruct",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the surgical indications in mitral endocarditis (TSRA Review ch. 62)?",
+  "a": "- Severe MR ± heart failure\n- Refractory sepsis; resistant organism; **S. aureus, Gram-negative or fungal**\n- Mitral annular abscess; new conduction abnormality\n- Vegetation **>1 cm**; embolism",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What raises the risk of re-entry injury at redo mitral surgery, and what does a LIMA injury cost?",
+  "a": "- More frequent after **previous CABG or radiotherapy**; previous mitral surgery itself does not specifically raise it\n- Axial imaging, peripheral cannulation and CPB before sternotomy help\n- Patent LIMA injury: mortality near **50%**\n- Commonest scenario: technical failure (inadequate resection, annuloplasty sutures not in true annulus)",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "Compare redo sternotomy and right thoracotomy approaches for redo mitral surgery.",
+  "a": "- **Redo sternotomy**: approach of choice with concomitant procedures; risks graft injury, dehiscence, cardiac injury\n- **Right thoracotomy**: bicaval; femoral arterial if re-entry high risk; shorter CPB, fewer transfusions, **less LIMA injury**\n- **Mini-thoracotomy**: reduced mortality and transfusion\n- **Left thoracotomy**: right chest unsuitable (radiation, pleurodesis)",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of transcatheter mitral replacement in reoperation?",
+  "a": "- Native MR, **valve-in-valve**, **valve-in-ring**\n- Sizing simpler inside a prosthesis; harder with ring or calcification (intra-procedural 3D echo)\n- Transapical or transvenous transseptal\n- Data on design, selection and anticoagulation lacking",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What complications and postoperative problems are specific to redo mitral surgery?",
+  "a": "- As primary: circumflex or conduction injury, SAM, aortic valve injury\n- Redo: **over-debridement causes AV disruption**; damage to subvalvular apparatus reduces contractility\n- Restored competence may **unmask LV dysfunction**: inotropes, volume reduction\n- RV dysfunction: volume optimisation, inotropes, pulmonary vasodilators",
+  "sec": "Reoperative mitral valve surgery (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What was the design of the Mori 2020 study of reoperative valve surgery for drug-use endocarditis?",
+  "a": "- Multicenter Surgical Endocarditis Collaborative: STS data, **8 US academic centres, 2011 to 2017**\n- Drug use and valve surgery for active or treated IE\n- First-time (FVS) v reoperative (RVS: prior valve operation, prosthesis explanted)\n- Primary outcome **30-day mortality**\n- 925 patients, 273 RVS; median age **37**",
+  "sec": "Reoperative valve surgery for drug-use-associated infective endocarditis (Mori, J Thorac Cardiovasc Surg 2020)",
+  "src": "Mori, JTCVS 2020 (author manuscript, read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did the organisms differ between first-time and reoperative surgery for drug-use endocarditis (Mori 2020)?",
+  "a": "- **S. aureus**: FVS 42.8% v RVS **19.8%**\n- Streptococcus 22.4% v 26.4%\n- Enterococcus 13.0% v 9.5%\n- **Fungal** 3.4% v **11.0%**\n- CoNS 1.7% v 4.0%; other/multi 10.4% v 23.1%; culture negative 4.9% v 6.2%",
+  "sec": "Reoperative valve surgery for drug-use-associated infective endocarditis (Mori, J Thorac Cardiovasc Surg 2020)",
+  "src": "Mori, JTCVS 2020 (author manuscript, read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How did the operations differ between first-time and reoperative surgery in Mori 2020?",
+  "a": "- Aortic surgery 45.7% v **64.1%** (P < 0.001)\n- Mitral 44.8% v 41.8%; tricuspid 37.6% v 28.2%\n- Median CPB **112 v 172.5 min** (P < 0.001)\n- Tricuspid valvectomy in only **3 of 319** tricuspid operations\n- Recent drug use (<30 days) 78% FVS, 56% RVS",
+  "sec": "Reoperative valve surgery for drug-use-associated infective endocarditis (Mori, J Thorac Cardiovasc Surg 2020)",
+  "src": "Mori, JTCVS 2020 (author manuscript, read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What were the main outcomes of Mori 2020 for redo valve surgery in drug-use endocarditis?",
+  "a": "- 30-day mortality **4.8% v 8.1%** (P = 0.049); overall 5.7%\n- Composite adverse events 39.0% v 38.5% (P = 0.94)\n- Dialysis 4.6% v 7.7% (0.062); pacemaker 12.1% v 16.1% (0.10)\n- By prior operations: 0 = 4.8%; 1 = 7.5%; 2 = 7.3%; ≥3 = **11.8%**",
+  "sec": "Reoperative valve surgery for drug-use-associated infective endocarditis (Mori, J Thorac Cardiovasc Surg 2020)",
+  "src": "Mori, JTCVS 2020 (author manuscript, read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What predicted 30-day mortality in Mori 2020?",
+  "a": "(C-statistic 0.777)\n- Redo surgery **OR 2.22**\n- Active IE (v treated) **OR 6.72**\n- Preoperative dialysis OR 2.91\n- **Shock OR 5.04**\n- Per valve operated OR 1.96\n- Organism type did not predict mortality; redo did not predict composite events (OR 1.06)",
+  "sec": "Reoperative valve surgery for drug-use-associated infective endocarditis (Mori, J Thorac Cardiovasc Surg 2020)",
+  "src": "Mori, JTCVS 2020 (author manuscript, read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How should the Mori 2020 findings be interpreted for practice?",
+  "a": "- Redo **doubles** 30-day mortality, but 8.1% is still lower than the **>20%** for conventional PVE (young, few comorbidities)\n- Multidisciplinary review before redo\n- **Treat substance use disorder** before discharge (methadone, buprenorphine, naltrexone)\n- Tricuspid valvectomy avoids a prosthesis; long-term consequences unclear\n- Volume rose 108 (2012) to 229 (2017); RVS share 19% to 28%",
+  "sec": "Reoperative valve surgery for drug-use-associated infective endocarditis (Mori, J Thorac Cardiovasc Surg 2020)",
+  "src": "Mori, JTCVS 2020 (author manuscript, read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the principles of assessing prosthetic valve dysfunction before redo?",
+  "a": "- Compare Doppler with the **original haemodynamic baseline**\n- Pannus, thrombus, SVD, infection, PVL and mismatch are **different problems**\n- Assess redo access, grafts, residual orifice and coronary obstruction risk of valve-in-valve",
+  "sec": "FRCS Atlas teaching notes: prosthetic dysfunction and redo valve surgery",
+  "src": "FRCS Atlas compilation, teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you tell thrombus from pannus when a mechanical valve gradient rises?",
+  "a": "- **Thrombus**: acute/subacute, often subtherapeutic INR; inflow surface, may be mobile; CT **under about 145 HU**; shrinks on anticoagulation\n- **Pannus**: gradual, usually over 1 to 2 years after implant; fibrous ring at sewing ring, subvalvular; **145 HU or more**; no response, needs surgery\n- D-dimer alone does not distinguish; 145 HU supports but does not decide",
+  "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TOE and CT tab",
+  "tag": "decision"
+ },
+ {
+  "q": "Which paravalvular leaks suit transcatheter plug closure versus redo surgery?",
+  "a": "- **Plug**: focal, crescent-shaped leak, under about **one-third** of the circumference, no rocking\n- **Redo surgery**: rocking dehiscence, large or circumferential leaks, endocarditis\n(FRCS Atlas draft, not checked; guideline wording only \"suitable\" size and location)",
+  "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TOE and CT tab",
+  "tag": "decision"
+ },
+ {
+  "q": "How should obstructive mechanical valve thrombosis with acute heart failure be managed under ESC/EACTS 2025?",
+  "a": "- **Heart Team evaluation (I B)** to choose between redo replacement and **low-dose, slow-infusion fibrinolysis**\n- Surgery favoured: recurrent event, possible pannus, cardiogenic shock, large thrombus\n- Atlas draft (2021 wording): emergency surgery unless high risk; fibrinolysis for high-risk, inoperable or right-sided",
+  "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "ESC/EACTS 2025 valve guideline (Perioperative tab); FRCS Atlas draft",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 21 mm aortic bioprosthesis now has a mean gradient of 48 mmHg (14 at baseline). Degeneration or mismatch?",
+  "a": "**Degeneration** (VARC-3 stage 3 SVD):\n- Mismatch is present from the first echo and stays stable\n- Severe haemodynamic deterioration: rise of **20 mmHg or more to 30 mmHg or more** v the echo at 1 to 3 months\n- Here a 34 mmHg rise with calcified leaflets",
+  "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked case (checked); ESC/EACTS 2025 Table 12",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is valve-in-valve unsuitable for a degenerated valve with 18.5 mm internal diameter and 2.8 mm valve-to-coronary distance?",
+  "a": "- Virtual valve-to-coronary distance **under 4 mm**: high risk of left main obstruction\n- 18.5 mm internal diameter: severe residual mismatch\n- Favour **redo SAVR with root enlargement** in a fit 69-year-old (EuroSCORE II 3.2%)\n- Contrast CT chest and aorta before re-entry",
+  "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked case (checked); ESC/EACTS 2025 Table 12",
+  "tag": "viva"
+ }
+]

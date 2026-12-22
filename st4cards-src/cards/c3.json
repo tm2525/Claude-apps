@@ -1,0 +1,93 @@
+[
+ {
+  "q": "When is pulmonary stenosis severe, and how is it treated?",
+  "a": "- Peak velocity **>4 m/s**, peak gradient **>64 mmHg**\n- **Balloon valvuloplasty first**\n- Surgery for **dysplastic valves** or associated lesions",
+  "sec": "Thresholds",
+  "src": "Cardiac 3 thresholds table (not re-checked against 2025 guideline)",
+  "tag": "number"
+ },
+ {
+  "q": "What thresholds for pulmonary valve replacement after Fallot repair are carried over in the older Cardiac 3 table?",
+  "a": "- **Symptomatic**: severe PR or RVOT obstruction: replace (**I**)\n- **Asymptomatic**: CMR RVEDVi **≥160 mL/m²** or RVESVi **≥80 mL/m²**, progressive RV dysfunction or TR, RV systolic pressure **>80 mmHg**: replace (**IIa**)\n- Not re-checked against 2025; the 2025 US guideline drops RVEDVi 160 as a stand-alone trigger",
+  "sec": "Thresholds",
+  "src": "Cardiac 3 thresholds table (not re-checked against 2025 guideline)",
+  "tag": "guideline"
+ },
+ {
+  "q": "In the 2025 US adult congenital guideline, how is \"pulmonary valve dysfunction\" defined after Fallot repair?",
+  "a": "- **Moderate PR**: CMR regurgitant fraction **25% or more** (guideline prints both \">25%\" and \"≥25%\")\n- or **RVSP over two-thirds systemic** from RVOT obstruction",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2025 US ACHD guideline recommend for a symptomatic repaired-Fallot patient with at least moderate pulmonary valve dysfunction?",
+  "a": "Pulmonary valve replacement (surgical or transcatheter) for symptom relief: **Class 1, B-NR**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which criteria make PVR reasonable in an asymptomatic repaired-Fallot patient with at least moderate valve dysfunction (2025 US ACHD guideline)?",
+  "a": "Needs **at least two** of:\n- RVESVi **over 80 mL/m²**\n- RVEDV **2 or more times** LVEDV\n- RVEF **46% or less**\n- LVEF **50% or less**\n- progressive fall in exercise capacity\nReplacement reasonable to lower risk of ventricular arrhythmia and death: **2a, B-NR**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "In the 2025 US ACHD guideline, what class is pulmonary valve intervention for progressive ventricular dysfunction or progressive functional TR in repaired Fallot?",
+  "a": "- At least moderate valve dysfunction + **progressive ventricular systolic dysfunction**: replacement reasonable to preserve function, **2a, C-LD**\n- At least moderate valve dysfunction + **progressive functional TR (moderate or worse) and RV dilatation**: intervention may be reasonable, **2b, C-LD**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What must be assessed before conduit stenting or a balloon-expandable transcatheter pulmonary valve, and with what imaging for a native RVOT?",
+  "a": "- Before conduit stenting or balloon-expandable valve: assess risk of **coronary artery compression** (1, B-NR)\n- Native RVOT considered for transcatheter valve: **cardiac CT** for anatomical suitability (1, B-NR)",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What EP assessment does the 2025 US ACHD guideline suggest before any planned pulmonary valve replacement in Fallot?",
+  "a": "Pre-procedural **EP study with programmed stimulation and 3D mapping** may be considered to find and treat latent monomorphic VT substrate: **2b, C-LD**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do the 2025 US PVR criteria after Fallot repair differ from the ESC 2020 adult congenital criteria?",
+  "a": "- ESC 2020: RVESVi **80** or RVEDVi **160 mL/m²**, TR progressing to moderate\n- US 2025: RVEDVi 160 is **no longer a stand-alone trigger**; uses RVESVi, RV:LV volume ratio and biventricular function, and needs **two criteria**\n- RV pressure criterion is relative (**over two-thirds systemic**), not an absolute 80 mmHg\n- In a viva, say which guideline you are quoting",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why map and ablate VT substrate before implanting a pulmonary valve in repaired Fallot?",
+  "a": "- Slow-conducting **RVOT VT isthmuses** lie under the future valve frame or ring\n- Once the valve is in, it **blocks catheter access**\n- So map and ablate first (catheter or intraoperative cryoablation)",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against primary source",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is a wide native transannular-patch RVOT a problem for transcatheter PVR, and what has helped?",
+  "a": "- Often **no rigid landing zone** for a balloon-expandable valve\n- **Self-expanding platforms** (Harmony, Venus-P) have widened candidacy\n- Surgical replacement still allows tricuspid annuloplasty, RVOT plication and cryoablation at the same operation",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the rate of sudden death after Fallot repair, and which ECG features mark arrhythmic risk?",
+  "a": "- About **1.5 per 1,000 patient-years**\n- **QRS 180 ms or more** and **fragmented QRS**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against primary source",
+  "tag": "number"
+ },
+ {
+  "q": "A 27-year-old asymptomatic man with transannular patch repair has PR fraction 42%, RVESVi 88, RVEDV:LVEDV 2.3, RVEF 44%, LVEF 56%. What is your recommendation on PVR and what do you check first?",
+  "a": "- Meets **three criteria** (RVESVi, volume ratio, RVEF), so replacement is **reasonable (2a)**\n- Before procedure: map coronary course (exclude **LAD crossing the RVOT**; compression testing before balloon-expandable valve)\n- Consider EP study with ablation of any VT isthmus (QRS 184 ms, fragmented)",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against primary source",
+  "tag": "viva"
+ }
+]

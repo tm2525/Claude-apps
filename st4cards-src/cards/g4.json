@@ -1,0 +1,79 @@
+[
+ {
+  "q": "How is neonatal or infant coarctation repaired, and when is sternotomy preferred over thoracotomy?",
+  "a": "- Surgery is standard\n- No significant arch hypoplasia: repair through a **thoracotomy**\n- Hypoplasia that cannot be dealt with from that side: **sternotomy** preferred",
+  "sec": "Neonatal and infant coarctation",
+  "src": "STS 2024 guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "How should low weight influence the decision to operate on an infant with coarctation?",
+  "a": "- **No**: low weight alone is not a reason never to operate\n- Selected higher-risk infants may be managed medically first",
+  "sec": "Neonatal and infant coarctation",
+  "src": "STS 2024 guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "In pulmonary atresia with intact ventricular septum, what is the critical question before decompressing the RV?",
+  "a": "- Is coronary perfusion **dependent on RV pressure** (RV-dependent coronary circulation)?\n- Catheter assessment where needed\n- If RV-dependent: **do not decompress** the RV; single ventricle or transplant strategies",
+  "sec": "Pulmonary atresia with intact ventricular septum",
+  "src": "AATS 2025 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the pathway chosen in pulmonary atresia with intact septum according to RV anatomy?",
+  "a": "- Favourable RV, no RV-dependent coronary circulation: decompression may allow a **biventricular** pathway\n- Borderline RV: **one-and-a-half ventricle** or staged approach, reassessing growth\n- RV-dependent coronary circulation: single ventricle or transplant\n- Pulmonary blood flow: ductal stent or surgical shunt according to anatomy",
+  "sec": "Pulmonary atresia with intact ventricular septum",
+  "src": "AATS 2025 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "What anatomy must be defined in pulmonary atresia with intact ventricular septum?",
+  "a": "- RV size and morphology\n- Tricuspid size and function\n- Atrial communication\n- Pulmonary arteries and duct\n- **Coronary pattern**",
+  "sec": "Pulmonary atresia with intact ventricular septum",
+  "src": "AATS 2025 consensus",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the high-risk features of Ebstein anomaly in the neonate?",
+  "a": "- Severe cardiomegaly\n- Prematurity, growth restriction\n- Pulmonary atresia\n- **Circular shunt**\n- LV dysfunction\n- Shock",
+  "sec": "Ebstein anomaly in neonates and infants",
+  "src": "AATS 2024 consensus",
+  "tag": "classification"
+ },
+ {
+  "q": "What is a circular shunt in neonatal Ebstein anomaly and why does it matter?",
+  "a": "- Ductal flow passes back through **pulmonary and tricuspid regurgitation**\n- Instability can require **emergency interruption** of the duct\n- Hence \"keep every duct open\" is unsafe shorthand\n- Different problem from inadequate pulmonary flow (which needs ductal stent or shunt)",
+  "sec": "Ebstein anomaly in neonates and infants",
+  "src": "AATS 2024 consensus",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is the neonate with Ebstein anomaly managed according to physiology?",
+  "a": "- Refractory shock: **Starnes palliation** in selected neonates\n- Stable without high-risk physiology: may improve as the duct closes, under specialist monitoring\n- Inadequate pulmonary flow: ductal stent or shunt\n- After palliation: reassess for biventricular or single ventricle progression",
+  "sec": "Ebstein anomaly in neonates and infants",
+  "src": "AATS 2024 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "What triggers intervention for Ebstein anomaly in older children and adults, and how is it assessed?",
+  "a": "- Triggers: fatigue, objective fall in exercise capacity, cyanosis, exertional breathlessness\n- Use **exercise testing and MRI**, not symptoms alone\n- MRI: both ventricles, regurgitant fraction, RV stroke volume",
+  "sec": "Ebstein anomaly in older children and adults",
+  "src": "AATS 2025 consensus (over 1 year of age)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the surgical plan for Ebstein anomaly in an adult, including rhythm and the role of a Glenn?",
+  "a": "- Rhythm: look for accessory pathways and atrial arrhythmia; plan EP or surgical treatment; concomitant **Maze** reasonable with AF\n- Valve: repair, usually **cone reconstruction**, or replacement by anatomy and expertise\n- Bidirectional cavopulmonary shunt: adjunct in severe RV compromise, **not routinely**",
+  "sec": "Ebstein anomaly in older children and adults",
+  "src": "AATS 2025 consensus (over 1 year of age)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which AATS documents on Ebstein anomaly were flagged in the December 2026 guideline check?",
+  "a": "- AATS Ebstein consensus documents: **2024** (neonates and infants) and **2025** (children and adults), J Thorac Cardiovasc Surg\n- To read for cone repair timing and neonatal strategy\n- Only the AATS event page was read; no recommendations read",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline check 15 Dec 2026; AATS event page only, not checked",
+  "tag": "guideline"
+ }
+]

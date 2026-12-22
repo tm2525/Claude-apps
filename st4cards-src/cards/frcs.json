@@ -1,0 +1,1080 @@
+[
+ {
+  "q": "What is the format of the FRCS (C-Th) examination and the attempt rules?",
+  "a": "- **Section 1**: computer-based; **two single-best-answer papers** on the same day\n- **Section 2**: clinical; structured interviews, scenario- and patient-based\n- **Up to four attempts** at each section\n- Section 1 must be passed **within two years** of the first attempt",
+  "sec": "The examination",
+  "src": "Curriculum document",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the nine critical conditions in the cardiothoracic curriculum?",
+  "a": "1. **Aortic dissection**\n2. **Stridor**\n3. **Secondary or tension pneumothorax**\n4. **Cardiac tamponade**\n5. **Acute haemothorax**\n6. **Low cardiac output after cardiac surgery**\n7. **Endocarditis** (native or prosthetic)\n8. **Respiratory failure after thoracic surgery**\n9. **Myocardial ischaemia or infarction**",
+  "sec": "Critical conditions",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026, Appendix 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the eight index procedures in the cardiothoracic curriculum?",
+  "a": "Cardiac: **isolated first-time CABG**; **isolated uncomplicated AVR**; **AVR + CABG**; **isolated uncomplicated MVR**\nThoracic: **anatomical lung resection** (open, VATS, robotic); **decortication or washout of empyema**; **pneumothorax surgery**; **resection of a mediastinal lesion**",
+  "sec": "Index procedures",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026, Appendix 4",
+  "tag": "classification"
+ },
+ {
+  "q": "At what standard is the FRCS (C-Th) set, and when should it be passed?",
+  "a": "- Level of a **day-one consultant in the generality of the specialty** – cardiac and thoracic both\n- ISB examination expected to be passed **by the end of phase 2**\n- Indicative **250 major cases**, most in area of special interest\n- One mandated course: **trauma (e.g. ATLS)**",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the curriculum knowledge and skill levels?",
+  "a": "**Knowledge**: 1 knows of; 2 basic concepts; 3 knows generally; 4 **knows specifically and broadly**\n**Skill**: 1 observed; 2 with assistance; 3 whole but may need assistance; 4 **competent without assistance, including complications**\n- Critical conditions: level 4 by certification; MVR index at **3a/b**, the rest 4a/b",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the syllabus handle the oesophagus and robotic surgery?",
+  "a": "- **No stand-alone oesophagus topic**: appears as anatomy, function tests and contrast studies (general thoracic), aerodigestive fistulae (airway), oesophageal injury (trauma)\n- **Robotic** surgery named under thoracic incisions, mediastinal exploration, anatomical lung resection and LVRS",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Which cardiac items does the syllabus flag as critical (level 4)?",
+  "a": "- **Complications of coronary surgery**\n- **Endocarditis** (native and prosthetic) and its **non-operative management**\n- **Complications of valve surgery**\n- **Acute aortic syndromes**: type A/B, IMH, PAU\n- Tamponade and constriction pathophysiology",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Which thoracic, critical care and trauma items does the syllabus flag as critical?",
+  "a": "- Recovery from thoracic operations; pain, respiratory failure, sputum retention, instability, low urine output\n- Pneumothorax; haemothorax; **airway obstruction**\n- Critical care: post-op haemorrhage, **ALS**, **re-exploration for bleeding or tamponade** (3 for thoracic at phase 2)\n- Trauma: immediately and potentially life-threatening injuries; penetrating chest/abdomen; **widened mediastinum**",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Which syllabus items were missed before direct reading of the syllabus (cardiac)?",
+  "a": "- IHD: angiography incl. **FFR/IVUS**, catheter data, stress echo, nuclear; cardiac rehab; minimal access vein harvest\n- Valve: **valve design and biomechanics**; catheter data; anticoagulation; **sutureless AVR**\n- Aorta: **hypothermia physiology**; non-A non-B dissection; debranching; axillary cannulation\n- Misc: device complications, infected systems; stand-alone AF surgery",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "Which syllabus items were missed before direct reading (thoracic, transplant, congenital, critical care, trauma)?",
+  "a": "- Thoracic: positioning; **H2RA and PPIs**; V/Q scans; soft-tissue transfer; **diaphragm pacing**; pericardial herniation\n- Transplant: **ex-vivo organ management; histocompatibility**; CRT; remodelling\n- Congenital: **shunt and resistance calculations**; immature myocardium; ccTGA; sinus of Valsalva aneurysm\n- Critical care: Swan-Ganz; temperature; neuropsychological\n- Trauma: **blast**; thoracolaparotomy; retained haemothorax",
+  "sec": "What the syllabus itself says (read directly)",
+  "src": "ISCP Cardiothoracic curriculum and syllabus, Aug 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the two legal stages of a consent claim in UK law?",
+  "a": "1. **Which options are reasonable?** – **professional practice test** (Bolam / Hunter v Hanley), applied in **McCulloch 2023**\n2. **What must the patient be told?** – **material risks** of the recommended option and reasonable alternatives incl. no treatment – **Montgomery 2015**",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "Montgomery [2015] UKSC 11; McCulloch [2023] UKSC 26",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Montgomery test of materiality?",
+  "a": "A risk is **material** if a **reasonable person in the patient's position** would likely attach significance to it, **or** the doctor is or should be aware **this particular patient** would (para 87)\n- **Cannot be reduced to percentages** (para 89)\n- Met by **dialogue**, not bombarding or a signature (para 90)\n- Facts: 9–10% shoulder dystocia risk not disclosed",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "Montgomery [2015] UKSC 11 paras 82-91",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the exceptions to the Montgomery duty of disclosure?",
+  "a": "- Patient **chooses not to hear** about risks (para 85)\n- **Necessity**, e.g. unconscious patient needing urgent treatment (para 88)\n- **Therapeutic exception**: disclosure would seriously harm health – **narrow**; must not be used to stop a choice the doctor thinks unwise (para 91)",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "Montgomery [2015] UKSC 11",
+  "tag": "viva"
+ },
+ {
+  "q": "What did McCulloch v Forth Valley (2023) decide?",
+  "a": "- **Unanimous**: whether an option is a **reasonable alternative** is decided by the **professional practice test**\n- A doctor supported by a responsible body of opinion that an option is not reasonable **need not mention it**\n- Once reasonable options identified, **Montgomery** requires disclosure of each incl. no treatment\n- Facts: NSAIDs not mentioned for possible pericarditis",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "McCulloch [2023] UKSC 26 press summary",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the Bolam and Bolitho tests?",
+  "a": "- **Bolam (1957)**: not negligent if acting in accordance with a practice accepted as proper by a **responsible body** of skilled practitioners\n- **Bolitho (1997)**: the supporting opinion must be **reasonable and have a logical basis**; one that can't withstand logical analysis can be rejected\n- Bolam **no longer governs risk disclosure**",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "MDDUS summary (secondary)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does GMC Decision making and consent (2020) require about which risks to share?",
+  "a": "- **Any risk of serious harm, however unlikely** (23d)\n- **Expected harms**, incl. common side effects (23e)\n- Risks specific to the patient or that they'd think significant (23a–c)\n- No need to list every possible risk (22)\n- Consider **visual aids** comparing individual vs population risk (24)",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "GMC Decision making and consent 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the GMC say about delegating consent, timing and recording?",
+  "a": "- May **delegate** to someone suitably trained who knows the benefits, harms, alternatives; **responsibility is not transferred** (42–45); say if you lack knowledge (47)\n- Discuss in advance where serious harm possible; **re-check immediately before** treatment (33, 34)\n- Record decisions incl. to take no action; **a form supports dialogue but doesn't replace it** (51–55)",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "GMC Decision making and consent 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What should you do if a patient does not want information, or in an emergency?",
+  "a": "- Doesn't want info: they **cannot hand over the decision entirely**; give basic info (options, aims); explore why; judge validity; seek defence body advice (65–68)\n- Emergency: presume conscious patient has capacity; unconscious with unknown wishes → treatment **immediately necessary**, **least restrictive**; explain afterwards (62–64)",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "GMC Decision making and consent 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "How would you frame a cardiothoracic consent discussion in a viva?",
+  "a": "- **Stage 1**: name reasonable options (e.g. SAVR, TAVI, surveillance; lobectomy, segmentectomy, SABR) and why each is/isn't reasonable\n- **Stage 2**: material risks of each – rare serious (death, stroke, pacemaker, phrenic/RLN injury, air leak) and common (pain, AF) – framed to the patient (e.g. **singer and RLN**)\n- **Document the dialogue**; reconfirm on the day",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "Application in notes (not from a source)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is capacity assessed in young people, and what is the position at 16 and 17?",
+  "a": "- Same functional elements as adults; **decision-specific**; ability more than age\n- **16–17**: **presumed capacity**; **MCA applies from 16** (s2(5)); if lacking, parent consents or treat in best interests\n- Scotland: treated as adults (AWI 2000)\n- Lacks capacity under 18: person with **parental responsibility** (one parent usually enough)",
+  "sec": "Professional practice: consent for children and young people (Gillick, Fraser, 16 and 17)",
+  "src": "GMC 0-18 years; MCA 2005 s2(5)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is Gillick competence, and what are the Fraser guidelines?",
+  "a": "- **Gillick** (Lord Scarman, 1985): under-16 can consent with **sufficient maturity and understanding**; used for all treatment\n- **Fraser**: contraception without parental knowledge – can't be persuaded to tell parents; understands; health likely to suffer without; **best interests**; likely to continue sex regardless\n- **Axon 2006** extended Fraser to STI advice and termination",
+  "sec": "Professional practice: consent for children and young people (Gillick, Fraser, 16 and 17)",
+  "src": "NSPCC Learning 2022; GMC 0-18",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the position when a competent young person refuses treatment that parents want?",
+  "a": "- Parents **cannot simply override** a competent refusal by consenting themselves\n- **Scotland**: parents cannot authorise treatment a competent young person refused\n- England/Wales/NI: law complex – **seek legal advice about applying to court**\n- Emergency: treat to save life or prevent serious deterioration",
+  "sec": "Professional practice: consent for children and young people (Gillick, Fraser, 16 and 17)",
+  "src": "GMC 0-18 years",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the five principles of the Mental Capacity Act 2005?",
+  "a": "1. **Assume capacity** unless established otherwise\n2. **All practicable steps** to help before deciding they can't\n3. **Unwise decision ≠ lack of capacity**\n4. Act in **best interests**\n5. **Least restrictive** option",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 s1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the two-stage test of capacity under the MCA?",
+  "a": "- **Diagnostic** (s2(1)): impairment of or disturbance in the functioning of mind or brain (permanent or temporary, e.g. delirium)\n- **Functional** (s3(1)): unable to **understand, retain, use or weigh, or communicate** – failing any one is enough\n- Brief retention still counts; balance of probabilities; not judged by age, appearance or condition",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 ss2-3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What must be considered in a best-interests decision, and what protection does s5 give?",
+  "a": "- s4(6): past and present **wishes and feelings**, beliefs and values\n- s4(7): consult anyone named, carers, LPA donee, deputy\n- **s5**: reasonable steps + reasonable belief in best interests → protected **as if consented**; **not** for negligence; doesn't override a valid advance decision",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 ss4-5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the rules for a lasting power of attorney for health and welfare?",
+  "a": "- Donor **18+ with capacity**; valid only once **registered**\n- Acts only when donor **lacks capacity** for the decision; subject to any advance decision\n- Can consent/refuse **life-sustaining treatment only if the LPA expressly says so** (s11)",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 ss9-11",
+  "tag": "guideline"
+ },
+ {
+  "q": "What makes an advance decision to refuse life-sustaining treatment valid and applicable?",
+  "a": "- Adult 18+ with capacity; specified treatment and circumstances\n- Life-sustaining: **in writing, signed, witnessed**, with a statement it applies **even if life is at risk** (s25)\n- Invalid if withdrawn, overtaken by later LPA, or acted inconsistently\n- Not applicable if capacity now, circumstances differ, or unforeseen change\n- Life-sustaining treatment may continue while court decides",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 ss24-26",
+  "tag": "guideline"
+ },
+ {
+  "q": "When must an IMCA be instructed?",
+  "a": "- NHS body proposing **serious medical treatment** for a person lacking capacity with **no one appropriate to consult** other than paid carers (s37)\n- **Urgent** treatment may proceed first\n- IMCA may meet privately and see records (s35)",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 ss35-37",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the Supreme Court decide in 2026 about deprivation of liberty, and what is the status of LPS?",
+  "a": "- **AG for NI reference [2026] UKSC 16**: unanimously **overruled Cheshire West 'acid test'**; restored **multifactorial assessment** (type, duration, effects, manner); a person lacking capacity may still validly accept arrangements; **no transition period**\n- **DoLS** remains operative; **LPS never brought into force** (2026 consultation)",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "Secondary reports (judgment not read); legal briefings",
+  "tag": "guideline"
+ },
+ {
+  "q": "What conditions apply to research in adults who lack capacity?",
+  "a": "- Approved project; concerns the person's **impairing condition**; can't be done as well with capacitous people; benefit not disproportionate to burden, or negligible risk if knowledge only\n- Consult a **personal consultee**; if they object, don't enter\n- Emergency: independent doctor's agreement\n- Stop if the person appears to object\n- Drug trials fall under clinical trials regulations",
+  "sec": "Professional practice: Mental Capacity Act 2005, best interests and deprivation of liberty",
+  "src": "MCA 2005 ss30-33",
+  "tag": "guideline"
+ },
+ {
+  "q": "What safeguarding training levels apply to cardiothoracic surgeons?",
+  "a": "- Children: **level 2** (most adult surgeons) – **4 h per 3 years**; **congenital surgeons level 3** – 8 h (core) or 12 h, ~half participatory\n- Adults: medical staff level 2 or 3; level 3 ~8 h per 3 years\n- Level 1: all staff, ~2 h per 3 years",
+  "sec": "Professional practice: safeguarding, the professional duty of candour and Good Medical Practice 2024",
+  "src": "Intercollegiate documents 2019 (children), 2024 (adults)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the adult safeguarding principles and categories of abuse?",
+  "a": "Principles: **empowerment, prevention, proportionality, protection, partnership, accountability**\nCategories: physical, sexual, psychological, financial, neglect, self-neglect, domestic, discriminatory, organisational, modern slavery, FGM\n- **Prevent**: Counter-Terrorism and Security Act 2015 duty",
+  "sec": "Professional practice: safeguarding, the professional duty of candour and Good Medical Practice 2024",
+  "src": "Adult safeguarding ICD 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the professional duty of candour require?",
+  "a": "- Owed by **each registrant**; **no harm threshold**\n- Tell the patient (or family), **apologise**, offer remedy/support, explain effects\n- **As soon as possible** – don't wait for the investigation\n- Usually the lead clinician\n- **Apology is not an admission of liability**; make it personal; record it\n- Near misses: judgement; always disclose if harm still possible",
+  "sec": "Professional practice: safeguarding, the professional duty of candour and Good Medical Practice 2024",
+  "src": "GMC and NMC joint candour guidance",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the four domains of Good Medical Practice 2024 and the main changes from 2013?",
+  "a": "Domains: **knowledge, skills and development; patients, partnership and communication; colleagues, culture and safety; trust and professionalism**\nChanges: all options incl. doing nothing; **act on bullying, harassment, sexual misconduct** (leaders must); leadership competence; **unconscious bias**; remote consultations; **sustainability**\n- In force **30 January 2024**",
+  "sec": "Professional practice: safeguarding, the professional duty of candour and Good Medical Practice 2024",
+  "src": "DAC Beachcroft briefing 2024 (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed in CONSORT 2025 compared with 2010?",
+  "a": "- **30 items**, flow diagram, expanded checklist\n- New **open science** section: registration, protocol/SAP, **data sharing**, funding and conflicts\n- Seven new items incl. **patient and public involvement**, **site and interventionist eligibility**, how **harms** assessed, **analysis populations and missing data**, intervention delivery\n- Generalisability merged into limitations; TIDieR content merged in",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the difference between allocation concealment and blinding?",
+  "a": "- **Concealment**: those enrolling can't know the next assignment **before enrolment** → prevents **selection bias**\n- **Blinding**: after assignment → prevents **ascertainment bias**\n- Inadequate concealment gives **larger treatment effects**; only **18%** of trials reported a concealment mechanism\n- Central/third-party allocation preferred; sealed opaque envelopes if monitored",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare simple, block and stratified randomisation and minimisation.",
+  "a": "- **Simple**: no restriction; fine for several hundred\n- **Block**: balances group sizes; useful **under ~200**; known block size lets allocations be guessed (esp. unblinded surgical trials) – vary block sizes\n- **Stratification**: balances prognostic factors; needs blocks within strata\n- **Minimisation**: not random but acceptable, preferably with a random element\n- Alternation, hospital number, DOB are **not random**",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "viva"
+ },
+ {
+  "q": "How should blinding be handled in surgical trials?",
+  "a": "- State **who** was blinded (participants, care providers, outcome assessors, analysts) and **how** (placebo, sham surgery, double dummy)\n- If surgeon and patient can't be blinded: **blind outcome assessors and adjudicators**\n- Use participant-specific codes (fixed group code reveals many)\n- Asking participants to guess allocation is of little value",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare ITT, modified ITT and per-protocol analysis.",
+  "a": "- **ITT**: all randomised analysed as assigned – **preserves randomisation**; preferred\n- **Modified ITT**: must be defined by the minimum intervention received\n- **Per protocol**: excludes non-adherers – can **break randomisation**; reported alongside ITT in **non-inferiority** trials\n- 'Protocol deviation' doesn't justify dropping a patient",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "viva"
+ },
+ {
+  "q": "How should missing outcome data be handled in a trial?",
+  "a": "- Many trials lose **>10%**\n- Complete case discards them; **multiple imputation** needs strong assumptions\n- Mixed models valid if **missing at random**\n- **LOCF heavily criticised**\n- Report amount and reasons **by arm**; run **sensitivity analyses**",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does a sample size calculation contain, and what are type I and II errors?",
+  "a": "- Primary outcome and time; expected result each group; **α** (two-sided?); **power**; number per group; attrition inflation\n- **Type I** (false positive) = α; **Type II** (false negative) = β; **power = 1 − β**\n- Smaller differences need far larger trials (non-linear)\n- **No post hoc power** calculations",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "number"
+ },
+ {
+  "q": "Why do interim analyses need adjustment?",
+  "a": "- **Five unadjusted looks at P = 0.05** raise overall false-positive rate to about **19%**\n- **Group sequential stopping rules must be prespecified**\n- Report who decided to stop and whether blinded",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "number"
+ },
+ {
+  "q": "How should P values, confidence intervals and subgroups be reported (CONSORT 2025)?",
+  "a": "- Effect estimate with **95% CI** and **exact P** (P = 0.001, not <0.05)\n- **CI for the difference** between groups, not separate CIs per group\n- Don't choose covariates by baseline significance tests\n- Subgroups: report the **interaction** with CI; **one significant and one non-significant subgroup is not evidence of interaction**",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "viva"
+ },
+ {
+  "q": "Why does CONSORT 2025 require both relative and absolute effect measures, and when does the odds ratio diverge from the risk ratio?",
+  "a": "- **Relative alone overestimates benefit**; absolute depends on baseline risk\n- NNT = 1 ÷ ARR (e.g. RD 6.3% → ~16)\n- Worked: control 2%, treated 1%: RR 0.50, **OR 0.49**, NNT 100; control 40%, treated 20%: RR 0.50, **OR 0.38**, NNT 5\n- **OR ≈ RR only when outcome is rare**; logistic OR overstates RR for common outcomes",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025); worked arithmetic in notes",
+  "tag": "number"
+ },
+ {
+  "q": "What surgical trial points does CONSORT 2025 add?",
+  "a": "- **Site and surgeon eligibility** (12b): 71% of reviews found hospital volume–outcome links, but only **3%** of trials reported site volume, **41%** surgeon criteria\n- Intervention detail to replicate; **fidelity vs adherence**\n- **One primary outcome** drives sample size; composite components reported as secondaries\n- State superiority, equivalence, non-inferiority",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 statement and E&E (Hopewell 2025)",
+  "tag": "viva"
+ },
+ {
+  "q": "Give the formulas for sensitivity, specificity, PPV, NPV and likelihood ratios, and which depend on prevalence.",
+  "a": "- **Sensitivity** TP/(TP+FN); **specificity** TN/(TN+FP) – **independent** of prevalence\n- **PPV** TP/(TP+FP) – **falls** as prevalence falls; **NPV** TN/(TN+FN) – **rises**\n- **LR+** = sens/(1 − spec); **LR−** = (1 − sens)/spec – independent",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "Deeks and Altman BMJ 2004",
+  "tag": "number"
+ },
+ {
+  "q": "How do you convert pre-test to post-test probability with a likelihood ratio?",
+  "a": "- Odds = p/(1 − p); **post-test odds = pre-test odds × LR**; probability = odds/(1 + odds)\n- **LR >10 or <0.1**: strong evidence to rule in/out\n- Example: 40+ pack-years: sens 28.4%, spec 98.6%, **LR+ ~20**; pre-test 0.1 → post-test **~0.69**\n- Very specific test rules in (**SpPin**)",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "Deeks and Altman BMJ 2004",
+  "tag": "number"
+ },
+ {
+  "q": "What is the C-statistic?",
+  "a": "- **Area under the ROC curve**\n- Proportion of pairs (one with event, one without) in which the patient with the event had the **higher predicted risk**\n- **0.5 = chance; 1 = perfect**",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "California CABG Technical Note 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Compare fixed-effect and random-effects meta-analysis.",
+  "a": "- **Fixed**: one true effect; inverse-variance weights – **large studies dominate**\n- **Random**: true effects vary; adds **τ²** → weights more equal, **small studies count more**, **CI wider**; equals fixed when τ² = 0\n- DerSimonian-Laird CIs too narrow with few studies (**Hartung-Knapp**)\n- **Prediction interval**: range expected in a new study",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "Haghnejad 2025 methods review",
+  "tag": "classification"
+ },
+ {
+  "q": "What do Cochran's Q and I² measure in meta-analysis?",
+  "a": "- **Q** tests heterogeneity; **low power** with few studies (non-significant ≠ homogeneous)\n- **I² = 100% × (Q − df)/Q**: % of variation due to heterogeneity not chance\n- Tentatively **25/50/75% = low/moderate/high** (Higgins warns against fixed categories)\n- I² is **not** between-study variance (τ² is)\n- Don't choose fixed vs random by heterogeneity test",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "Higgins BMJ 2003",
+  "tag": "number"
+ },
+ {
+  "q": "What does a funnel plot show in meta-analysis, and what is Egger's test?",
+  "a": "- Each study's effect vs **precision**; symmetry expected without bias\n- **Asymmetry** suggests **publication bias or small-study effects** (other causes possible)\n- **Egger's test**: regresses standardised effect on precision; tests whether **intercept is zero**\n- Different from the institutional audit funnel plot",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "Haghnejad 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "How would you appraise a propensity-matched study? Use the UK off-pump renal study as an example.",
+  "a": "- Fudulu 2024 (NACSA): 8,628 → **1,141 matched pairs**, 1:1 nearest neighbour\n- Check covariates, **caliper**, **standardised mean differences <0.1** (Love plot), how many lost\n- Mortality OR 1.05 (NS); **return to theatre for bleeding OR 1.53**, more with on-pump\n- **Balances measured confounders only**; applies to the matched population",
+  "sec": "Diagnostic tests, meta-analysis and propensity matching: worked examples",
+  "src": "Fudulu Front Cardiovasc Med 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "What is NOTSS and how should it be used?",
+  "a": "- Behavioural rating system for an operating surgeon's non-technical skills (RCSEd + Aberdeen psychology)\n- **Structured debrief** tool, rated straight after the case (**under 5 minutes**)\n- **Formative** assessment, training needs, reflection – **not recommended for summative** assessment\n- v2.0 (2019) fits team brief, checklist and debrief\n- Rating: **4 good, 3 acceptable, 2 marginal, 1 poor**, N/A",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NOTSS handbook v1.2 (2012), v2.0 (2019)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the four NOTSS categories and their elements?",
+  "a": "- **Situation awareness**: gathering, understanding, projecting/anticipating\n- **Decision making**: considering options; selecting and communicating; implementing and reviewing\n- **Communication and teamwork**: exchanging info; shared understanding; co-ordinating\n- **Leadership**: setting standards; supporting others; **coping with pressure**",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NOTSS handbook v1.2",
+  "tag": "classification"
+ },
+ {
+  "q": "How would you use NOTSS to frame a crisis answer in the viva?",
+  "a": "E.g. massive haemorrhage on bypass, airway fire, PA injury:\n- **Gather and interpret**\n- **Say the plan aloud**\n- **Allocate roles**\n- **Review** (plan A failing → plan B)\n- **Stay calm**\nExaminers hear this as leadership",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "Application in notes (not from source)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is NatSSIPs 2 and what changed from 2015?",
+  "a": "- CPOC, **January 2023**; all NHS invasive procedure providers (private expected)\n- **People, processes, performance**\n- \"Must\" = integral; \"should\" = justified deviation\n- LocSSIP for every procedure no longer required\n- Changes: named leadership; **proportionate count**; new steps (consent verification, implant verification, reconciliation); **fixed 500 mL blood loss threshold removed**",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NatSSIPs 2 (CPOC 2023)",
+  "tag": "guideline"
+ },
+ {
+  "q": "List the eight sequential NatSSIPs 2 standards.",
+  "a": "1. **Consent and procedural verification** incl. site marking\n2. **Team brief**\n3. **Sign In**\n4. **Time Out**\n5. **Implant use and verification**\n6. **Reconciliation of items**\n7. **Sign Out**\n8. **Handover and debrief**",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NatSSIPs 2 (CPOC 2023)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the NatSSIPs 2 rules for site marking and the Time Out?",
+  "a": "- Mark by operator or deputy, patient awake and agreeing; **arrow, never an X**; never mark the non-operative side; laterality wristbands not recommended\n- **Time Out = most critical check**; close to incision; lead operator and anaesthetist present\n- Discrepancy in anaesthetised patient: **STOP**, senior advice from someone not involved, **wake the patient** if doubt; don't seek relatives' consent",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NatSSIPs 2 (CPOC 2023)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the NatSSIPs 2 rules for counts and implants?",
+  "a": "- Full count for major/cavity procedures; **two trained staff**, ≥1 registered\n- Counts: baseline; before packing; **before closing cavity, first muscle layer or wound**; final at skin\n- Swabs in fives; radio-opaque only in cavities; discrepancy → stop closure, recount, **don't move the patient**, X-ray\n- Implants: **type, side, size, expiry, sterility**; fetched by named staff, not company rep",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NatSSIPs 2 (CPOC 2023)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the nine dimensions of the NHS Healthcare Leadership Model?",
+  "a": "Inspiring shared purpose; leading with care; evaluating information; connecting our service; sharing the vision; engaging the team; holding to account; developing capability; influencing for results",
+  "sec": "Professional practice: leadership, research governance and confidentiality",
+  "src": "NHS Leadership Academy Healthcare Leadership Model 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "When does research need NHS REC review?",
+  "a": "- NHS research needs a **sponsor, NHS REC review and HRA/HCRW Approval** via **IRAS**\n- REC needed: participants identified via **NHS/social care use**, or relatives/carers; previously collected identifiable data\n- **Not needed**: staff recruited by professional role (still needs permission and independent review)\n- HRA decision tool separates research from audit/service evaluation",
+  "sec": "Professional practice: leadership, research governance and confidentiality",
+  "src": "HRA; MRC Regulatory Support Centre",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed in UK clinical trials law on 28 April 2026?",
+  "a": "- **Combined MHRA + REC review** in law\n- 'Amendment' → **modification**; 'subject' → participant\n- First UK participant within **2 years** of approval\n- **Transparency duty**: register; results summary **within 12 months**; plain-language summary to participants\n- **ICH E6(R3) GCP compliance** a legal requirement – **risk-proportionate** approach",
+  "sec": "Professional practice: leadership, research governance and confidentiality",
+  "src": "Clinical Trials (Amendment) Regs 2025; MHRA 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "List the eight Caldicott principles.",
+  "a": "1. **Justify** the purpose\n2. Use **only when necessary**\n3. Use the **minimum necessary**\n4. **Need-to-know** access\n5. Everyone understands responsibilities\n6. **Comply with the law**\n7. **Duty to share for individual care is as important as confidentiality**\n8. **Inform patients – no surprises** (added Dec 2020)",
+  "sec": "Professional practice: leadership, research governance and confidentiality",
+  "src": "National Data Guardian, Dec 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG209 recommend about smoking before surgery?",
+  "a": "- Tell people stopping before surgery has **no ill effects**; encourage stopping before elective surgery and refer\n- Offer **exhaled CO** at each contact\n- Inpatients: support **within 24 h**; weekly for **≥4 weeks** after discharge\n- **Remove nicotine patches 24 h before microvascular surgery** or vasopressin injections\n- ≥1 week of medication at discharge",
+  "sec": "Smoking cessation before surgery: NICE NG209 (secondary care points)",
+  "src": "NICE NG209 (first 100k chars read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which smoking cessation treatments work best according to NICE NG209?",
+  "a": "- More likely to succeed (with behavioural support): **varenicline, combination NRT, nicotine e-cigarettes**\n- Less likely: bupropion, short-acting or long-acting NRT alone\n- **No varenicline or bupropion under 18**\n- E-cigarettes: unlicensed, likely far less harmful; aim to stop tobacco",
+  "sec": "Smoking cessation before surgery: NICE NG209 (secondary care points)",
+  "src": "NICE NG209 1.12",
+  "tag": "drug"
+ },
+ {
+  "q": "What is censoring in survival analysis, and what assumption do standard methods make?",
+  "a": "- Event time unknown: no event by study end, lost to follow-up, other event\n- **Right censoring** usual\n- Assume **non-informative censoring**: censored patients have same prognosis as those followed\n- Withdrawal for toxicity or deterioration **breaks** this",
+  "sec": "Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)",
+  "src": "Clark et al. Br J Cancer 2003",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is the Kaplan-Meier estimate calculated and presented?",
+  "a": "- At each event time: **S(tj) = S(tj−1) × (1 − dj/nj)**; censored contribute until they leave\n- Step function dropping only at events\n- CIs widen in the tail – cut time axis, **don't truncate y axis**\n- Show **numbers at risk**\n- **Median survival** = time at S(t) = 0.5\n- Median follow-up: **reverse KM** preferred (1.7 vs 3.2 vs 5.3 years example)",
+  "sec": "Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)",
+  "src": "Clark et al. Br J Cancer 2003",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the log-rank test do, and what are its limits?",
+  "a": "- Compares **whole survival curves**: observed vs expected events, chi-squared (groups − 1 df)\n- For two groups tests **HR = 1**\n- Gives a **P value but no effect size** – use Cox for HR\n- Example: RT vs RT + CAP: O/E 1.31 vs 0.76; χ² 9.1; **HR ≈ 0.58**",
+  "sec": "Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)",
+  "src": "Clark et al. 2003 (LCSG 1988 example)",
+  "tag": "number"
+ },
+ {
+  "q": "What is Cox proportional hazards regression and its key assumption?",
+  "a": "- **h(t) = h0(t) × exp(β1x1 + …)**; baseline hazard unspecified (**semi-parametric**)\n- **exp(β) = adjusted hazard ratio** per unit change\n- HR >1 = higher hazard, shorter survival\n- Assumes **proportional hazards** – hazard curves shouldn't cross\n- If curves cross, a single HR misleads",
+  "sec": "Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)",
+  "src": "Bradburn et al. Br J Cancer 2003",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the alternatives to Cox regression in survival analysis?",
+  "a": "- **Parametric PH** (exponential, Weibull, Gompertz): same HR; more precise if distribution right\n- **Accelerated failure time**: exp(β) = **time ratio** (e.g. chemo doubled relapse-free time, TR 2.05)\n- Stratified log-rank; **Aalen additive** for time-varying effects",
+  "sec": "Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)",
+  "src": "Bradburn et al. 2003",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the four GRADE certainty levels and where do RCTs and observational studies start?",
+  "a": "- **High, moderate, low, very low** (per outcome, across studies)\n- **RCTs start high; observational start low**; case series usually very low\n- **Expert opinion is not a category** of evidence\n- Rating is judgement with footnotes, not arithmetic",
+  "sec": "Evidence: OCEBM levels, GRADE certainty, and the STROBE and PRISMA 2020 reporting guidelines",
+  "src": "GRADE Handbook 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "What factors rate GRADE certainty down and up?",
+  "a": "**Down** (1–2 levels each): **risk of bias, inconsistency, indirectness, imprecision, publication bias**\n**Up**: **large effect** (RR >2 or <0.5 up one; >5 or <0.2 up two), **dose-response**, plausible confounding would reduce the effect\n- Imprecision: CI crosses threshold or below **optimal information size**; default RRR 25%",
+  "sec": "Evidence: OCEBM levels, GRADE certainty, and the STROBE and PRISMA 2020 reporting guidelines",
+  "src": "GRADE Handbook 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "What determines a strong versus weak GRADE recommendation?",
+  "a": "- Balance of **benefits and harms**, certainty, **values and preferences**, resources (also equity, acceptability, feasibility)\n- **Strong can rest on low certainty**; high certainty can still give weak\n- Strong: most patients would want it; can be policy\n- Weak: many wouldn't; use **decision aids**",
+  "sec": "Evidence: OCEBM levels, GRADE certainty, and the STROBE and PRISMA 2020 reporting guidelines",
+  "src": "GRADE Handbook 2013",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the OCEBM 2011 levels for treatment benefit?",
+  "a": "- **Level 1**: systematic review of RCTs (or n-of-1)\n- **Level 2**: an RCT or observational study with **dramatic effect**\n- **Level 5**: mechanism-based reasoning\n- Seven question types (prevalence, diagnosis, prognosis, benefit, common harms, rare harms, screening)\n- A **search shortcut**, not a verdict on certainty",
+  "sec": "Evidence: OCEBM levels, GRADE certainty, and the STROBE and PRISMA 2020 reporting guidelines",
+  "src": "OCEBM 2011 via CASRAI (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are STROBE and PRISMA 2020, and what are they not?",
+  "a": "- **STROBE (2007)**: **22 items** for cohort, case-control, cross-sectional reporting\n- **PRISMA 2020**: **27 items** in 7 sections + 12-item abstract checklist + flow diagram; adds full search strategies, certainty of evidence, data/code sharing\n- Both are **reporting guidelines, not quality tools** – use **AMSTAR 2 or ROBIS** for reviews",
+  "sec": "Evidence: OCEBM levels, GRADE certainty, and the STROBE and PRISMA 2020 reporting guidelines",
+  "src": "von Elm BMJ 2007; Page PLoS Med 2021",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is CUSUM risk-adjusted, and how is each patient scored?",
+  "a": "- Unadjusted CUSUM is moved by case mix (false 'improvement' for trainees, false 'deterioration' for experienced surgeon)\n- R0 = 1 vs **RA = 2** (odds of death doubled)\n- Death: W = log[2/(1 + p)]; survival: W = log[1/(1 + p)]\n- Xt = max(0, Xt−1 + Wt); signal at **h**\n- **Low-risk death costs more**: p 2.5% → +0.67; p 54% → +0.26",
+  "sec": "Risk-adjusted CUSUM for monitoring surgical outcomes",
+  "src": "Steiner et al. Biostatistics 2000",
+  "tag": "number"
+ },
+ {
+  "q": "How is the CUSUM control limit chosen, and what should happen after a signal?",
+  "a": "- Set by **average run length (ARL)** when in control: **h = 4.5** → ARL ~**9,600** (one false alarm ~9 years); at OR 2, ARL ~**215** vs ~485 for O−E chart\n- After signal: **independent clinically informed review**; may be model, pathway (anaesthesia, ICU) or surgeon\n- **Shows that something changed, not why**; reset after change in practice",
+  "sec": "Risk-adjusted CUSUM for monitoring surgical outcomes",
+  "src": "Steiner et al. Biostatistics 2000",
+  "tag": "decision"
+ },
+ {
+  "q": "How do CUSUM, VLAD and funnel plots differ?",
+  "a": "- **VLAD** (expected − observed deaths): easy to explain; repeated O−E testing has **no formal false-alarm rate**\n- **CUSUM**: limit set from ARL – use for **alarms**\n- **Funnel plots**: compare units over a fixed period\n- Steiner model: Parsonnet only; logit(p) = −3.68 + 0.077 × Parsonnet",
+  "sec": "Risk-adjusted CUSUM for monitoring surgical outcomes",
+  "src": "Steiner 2000; application in notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the format of FRCS (C-Th) Section 1 and the eligibility criteria?",
+  "a": "- Eligibility: GMC/MCI-recognised qualification, **≥6 years qualified**, **three structured references**\n- Section 1: **two papers of 120 SBAs**, each **2 h 15 min** (Pearson VUE) – ~**67 s per question**\n- Within 2 years of first attempt, max 4; Section 2 max 4; whole process within **7 years**; JSCFE attempts count",
+  "sec": "FRCS (C-Th) examination 2026: JCIE regulations, recent results and the August 2026 curriculum update",
+  "src": "JCIE regulations SR4 v8.0",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the format of FRCS (C-Th) Section 2 (since August 2022)?",
+  "a": "- **Cardiac intermediate case**: 45 min, 3 patients; **thoracic** the same\n- **Cardiac instruments + imaging**: 30 min, 6 scenarios; **thoracic** the same\n- **Orals**: cardiac critical conditions/ICU/trauma; thoracic critical conditions/ICU/trauma; **sub-specialty oral** (3 × 30 min)\n- McCormack Medal: highest first-attempt mark",
+  "sec": "FRCS (C-Th) examination 2026: JCIE regulations, recent results and the August 2026 curriculum update",
+  "src": "JCIE regulations SR4 v8.0",
+  "tag": "classification"
+ },
+ {
+  "q": "What were the recent FRCS (C-Th) pass rates?",
+  "a": "- Section 1 July 2025: **45%** (Type 1 69%; not in training 19%); Jan 2026: **65%**\n- Section 2 May 2025: **83%** (Type 1 100%); Oct 2025: **63%** (Type 1 92%; not in training 45%)\n- Type 1 pass Section 1 ~3 in 4, Section 2 almost always",
+  "sec": "FRCS (C-Th) examination 2026: JCIE regulations, recent results and the August 2026 curriculum update",
+  "src": "JCIE report to SCTS, June 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What changed for the FRCS and curriculum in 2025–2026?",
+  "a": "- **50 sample SBAs** online (was 5); **JSCFE ends** Nov 2026\n- Curriculum Aug 2026: **run-through** (ST3 entry removed); Ireland added; genomics, informatics, **sustainability**\n- **Minimal access** incisions and vein harvest added; mitral repair and sutureless AVR levels lowered\n- Aorta: non-A non-B, FET, debranching added; **type A raised**\n- Thoracic: robotic incisions, robotic LVRS",
+  "sec": "FRCS (C-Th) examination 2026: JCIE regulations, recent results and the August 2026 curriculum update",
+  "src": "ISCP change map Aug 2026; SCTS June 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What is special category data, and who are the controller and processor?",
+  "a": "- Personal data identifies a **living** person\n- Special category: **health**, genetic, biometric (ID), racial/ethnic origin, political, religious, trade union, sex life, sexual orientation\n- **Controller** decides how and why (usually the **trust**); **processor** acts on its behalf (e.g. IT supplier)\n- UK GDPR + DPA 2018 (Schedule 1); amended by Data (Use and Access) Act 2025",
+  "sec": "UK GDPR and the Data Protection Act 2018 for clinicians, with the Data (Use and Access) Act 2025 changes",
+  "src": "ICO guidance (online, 2026)",
+  "tag": "classification"
+ },
+ {
+  "q": "List the seven UK GDPR principles.",
+  "a": "1. **Lawfulness, fairness, transparency**\n2. **Purpose limitation**\n3. **Data minimisation**\n4. **Accuracy**\n5. **Storage limitation**\n6. **Integrity and confidentiality**\n7. **Accountability**",
+  "sec": "UK GDPR and the Data Protection Act 2018 for clinicians, with the Data (Use and Access) Act 2025 changes",
+  "src": "ICO guidance (online, 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What two legal keys are needed to process health data, and which apply to direct care?",
+  "a": "- **Article 6 lawful basis** + **Article 9 condition** (+ Schedule 1 where required)\n- Direct care: Art 6 **public task**; Art 9 **(h) health or social care** + Schedule 1 condition 2 (professional with **duty of secrecy**); no right to erasure\n- Research: Art 9 **(j)** with safeguards; medico-legal: **(f) legal claims**; vital interests only if person can't consent",
+  "sec": "UK GDPR and the Data Protection Act 2018 for clinicians, with the Data (Use and Access) Act 2025 changes",
+  "src": "ICO guidance (online, 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the seven Article 6 lawful bases after the 2025 Act?",
+  "a": "Consent; contract; legal obligation; vital interests; public task; **recognised legitimate interest** (new fixed list: safeguarding, emergencies, crime, disclosure to public body – **no balancing test**); legitimate interests\n- Public authorities can't use legitimate interests for official tasks\n- Choose before processing; switching away from consent generally not allowed",
+  "sec": "UK GDPR and the Data Protection Act 2018 for clinicians, with the Data (Use and Access) Act 2025 changes",
+  "src": "ICO guidance (online, 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the rules for reporting a personal data breach?",
+  "a": "- Tell the **ICO within 72 hours** of awareness if risk to rights and freedoms likely\n- Tell **patients without undue delay if risk high**\n- **Record every breach**, reported or not\n- Failure to notify: up to **£8.7 million or 2%** of turnover\n- Lost unencrypted list: report internally at once; trust decides on ICO",
+  "sec": "UK GDPR and the Data Protection Act 2018 for clinicians, with the Data (Use and Access) Act 2025 changes",
+  "src": "ICO guidance (online, 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What individual rights exist under UK GDPR, and what changed with the 2025 Act?",
+  "a": "- Informed; **access (SAR within one month**; now reasonable and proportionate searches); rectification; erasure (not with (h)/(i)); restriction; portability; objection; automated decisions\n- 2025 Act: **broad consent** to research area; reuse without new notice if disproportionate; complaints acknowledged **within 30 days**\n- Confidentiality and data protection are **separate duties**",
+  "sec": "UK GDPR and the Data Protection Act 2018 for clinicians, with the Data (Use and Access) Act 2025 changes",
+  "src": "ICO guidance (online, 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the four domains of the FMLM Leadership and Management Standards.",
+  "a": "- **Self**: self-awareness and development; resilience, drive, energy\n- **Team**: effective teamwork; cross-team collaboration\n- **Organisation**: governance, culture, improvement and innovation\n- **System**: influence policy, work without direct authority\n- 58 behaviours; 3rd edition (2020) adds inclusion, unconscious bias, population health",
+  "sec": "FMLM Leadership and Management Standards for Medical Professionals (3rd edition, 2020)",
+  "src": "FMLM Standards 3rd ed 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How do the FMLM standards and Fellowship relate to the curriculum?",
+  "a": "- Map activities: **rota = team + organisation**; national committee = **system**\n- **FMLM Fellowship** (2016): Associate Fellow, Fellow, Senior Fellow\n- FMLM (doctors, 4 domains) and **Healthcare Leadership Model** (all staff, 9 dimensions) are complementary",
+  "sec": "FMLM Leadership and Management Standards for Medical Professionals (3rd edition, 2020)",
+  "src": "FMLM Standards 2020; notes",
+  "tag": "viva"
+ },
+ {
+  "q": "Give the OCEBM 2011 levels for treatment benefit and prognosis.",
+  "a": "**Treatment benefit**: 1 SR of RCTs/n-of-1; **2 RCT or dramatic observational**; **3 non-randomised controlled cohort**; 4 case series, case-control, historical controls; 5 mechanism-based reasoning\n**Prognosis**: 1 SR of inception cohorts; 2 inception cohort; 3 cohort or RCT control arm; 4 case series/poor cohort",
+  "sec": "OCEBM 2011 Levels of Evidence: the full table",
+  "src": "OCEBM 2011 via Crit Care 2019 Table 2",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the OCEBM 2011 levels for diagnostic accuracy.",
+  "a": "- **1**: SR of cross-sectional studies with consistent reference standard and blinding\n- **2**: individual such studies\n- **3**: non-consecutive or inconsistent reference standard\n- **4**: case-control, or poor/non-independent reference\n- **5**: mechanism-based reasoning",
+  "sec": "OCEBM 2011 Levels of Evidence: the full table",
+  "src": "OCEBM 2011 via Crit Care 2019 Table 2",
+  "tag": "classification"
+ },
+ {
+  "q": "How does OCEBM 2011 differ from the original levels and from GRADE?",
+  "a": "- vs 1998–2000: **rows and columns swapped**; **sub-levels 1a/1b/1c removed**; harms split into **common (>20%) and rare**; screening added; economics dropped\n- vs GRADE: OCEBM rates **study type for a question** (1–5, quick search ladder); GRADE rates **body of evidence per outcome**\n- Grade down for quality, imprecision, indirectness, inconsistency, small effect; up for large effect",
+  "sec": "OCEBM 2011 Levels of Evidence: the full table",
+  "src": "Howick et al. CEBM background",
+  "tag": "classification"
+ },
+ {
+  "q": "What OCEBM level are STICH and a propensity-matched registry study?",
+  "a": "- **STICH**: single RCT for treatment benefit → **level 2** (level 1 only as an SR)\n- **Propensity-matched registry**: non-randomised controlled cohort → **level 3**, unless dramatic effect\n- Mechanism-based reasoning = level 5; **expert opinion not listed**",
+  "sec": "OCEBM 2011 Levels of Evidence: the full table",
+  "src": "Application in notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the rationale for special-interest training in cardiothoracic surgery?",
+  "a": "- **Better outcomes** when surgeons train in a special interest (cardiac or thoracic) rather than general cardiothoracic\n- Most service need is for cardiac or thoracic surgeons (Workforce Report 2025)\n- Certification: manage **all acute cardiothoracic conditions up to the point of operation**, and the full range in the special interest **including the operation**",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the three phases of cardiothoracic training and their durations.",
+  "a": "- **Phase 1**: run-through **3 years** (uncoupled 2): both cardiac and thoracic; choose special interest by end\n- **Phase 2**: **2 years**: predominantly special interest; **day-one consultant knowledge (ISB standard)** by end\n- **Phase 3**: **2 years**: continued development\n- Total **7 years** run-through / 6 uncoupled; outcome-based\n- Congenital: sub-specialty after phase 2, ~2 years, after passing ISB",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the seven Capabilities in Practice (CiPs)?",
+  "a": "1. Out-patient clinic\n2. **Unselected emergency take** (ATLS)\n3. Ward rounds and in-patient care\n4. **Operating list** (index procedures; **250 major cases**)\n5. Multidisciplinary working\n6. **Critical care** (cardiothoracic-specific)\n7. **Surgical outcomes**, personal and unit (cardiothoracic-specific)",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What does CiP 7 (assessing surgical outcomes) require?",
+  "a": "- Collect risk factors pre-op and data at surgery; enter **local and national datasets**\n- Analyse and present at audit; describe **personal and unit risk-adjusted outcomes**\n- Recognise acceptable variation vs poor performance\n- Know **EuroSCORE, Thoracoscore**; national audits (SCTS, NICOR, cancer registries)",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the nine GPC domains?",
+  "a": "1. Professional values and behaviours\n2. Professional skills\n3. Professional knowledge\n4. Health promotion and illness prevention\n5. Leadership and team working\n6. **Patient safety and QI**\n7. **Safeguarding vulnerable groups**\n8. Education and training\n9. **Research and scholarship**\n- GPCs carry **equal weight** to CiPs",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Define the CiP supervision levels.",
+  "a": "- **I**: observe only\n- **IIa**: direct, supervisor present throughout\n- **IIb**: direct, present for part\n- **III**: **indirect** supervision\n- **IV**: trusted at **day-one consultant** level (MDT advice normal)\n- **V**: beyond day-one consultant\n- IV and V = certification standard",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What supervision levels are required at the end of each phase?",
+  "a": "End phase 1 / phase 2 / certification:\n- Clinic **II / III / IV**\n- Emergency take **III / III / IV**\n- Ward rounds **III / IV / IV**\n- **Operating list II / II / IV**\n- MDT II / III / IV; critical care III / III / IV; outcomes II / III / IV",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026, table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What are the critical progression points in cardiothoracic training?",
+  "a": "- **End of phase 1**: entry to phase 2 at ARCP\n- **End of phase 2**: eligible to sit the **ISB examination**\n- **Certification**: **level IV in every CiP**, all GPCs, section 5.4 requirements\n- Excellence: level V, exceeding or reaching levels early",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What emerging areas did the 2026 curriculum add, and how are critical conditions and index procedures assessed?",
+  "a": "- New: **genomics, clinical informatics, sustainability** (not yet fully evidenced by all)\n- Critical conditions: assessed by **CBD and CEX**\n- Index procedures: assessed by **PBA**; meeting numbers ≠ competence\n- Logbook mandatory; simulation can't replace supervised practice\n- AES time ~**0.25 PA per trainee**",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "How are placements and assessments structured in cardiothoracic training?",
+  "a": "- Placements **6–12 months**; three learning agreement meetings with AES (objectives, mid-point, final)\n- **Only critical conditions and index procedures require mandatory WBAs**\n- Assessment is **holistic**; missing a level need not block progression if other evidence\n- MCR: ≥2 consultant CSs, mid-point and end; feedback mandatory for any CiP below IV",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Which workplace-based assessment is the mandatory route for critical conditions and for index procedures?",
+  "a": "- **Critical conditions**: **CBD and CEX** (no minimum number; level 4 by certification)\n- **Index procedures**: **PBA** (no minimum number)\n- DOPS: basic procedures; MSF: team behaviour; AoA: audit/QI; OoT: teaching",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the logbook supervision codes?",
+  "a": "- **O**: observed\n- **A**: assisted\n- **S-TS**: supervised, trainer scrubbed\n- **S-TU**: supervised, trainer unscrubbed\n- **P**: performed\n- **T**: training a more junior trainee",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the FRCS (C-Th) Section 1 standard-set and what is the eligibility in the curriculum?",
+  "a": "- Eligibility: **ARCP outcome 1 at the end of phase 2**\n- Section 1: **modified Angoff**; computer marked; anomalous questions removed\n- Section 2: stations calibrated; **marked independently by examiner pairs**\n- Unsuccessful Section 2 candidates get each station's pass mark and their mark",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the certification requirements for cardiothoracic surgery (outcome 6)?",
+  "a": "- Full GMC registration; **passed ISB**; **level IV/V in all CiPs**; all nine GPCs; **ARCP outcome 6**\n- QI: **three audit/QI projects**, ≥1 cycle completed\n- Education: trained in training; feedback on own teaching\n- Management: training + an activity (rota, rep)\n- Course: **ATLS/ETC/DSTS** or equivalent\n- **250 major cases**",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026, table 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What oesophageal requirements did the 2026 curriculum add for certification?",
+  "a": "Appendix 2a:\n- Oesophageal **anatomy and physiology**\n- **Function tests and contrast studies**\n- **Oesophageal injury** and its repair\n- Prevention, evaluation and treatment of **aerodigestive fistulae** (benign, malignant, iatrogenic) – surgical and endoscopic",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026, appendix 2a",
+  "tag": "classification"
+ },
+ {
+  "q": "Which parts of the curriculum does each ISB section map to?",
+  "a": "- **Section 1 (SBA)**: syllabus knowledge and **GPC domains 3 to 7**\n- **Section 2**: syllabus knowledge, clinical skills, **critical conditions**, **CiPs 1, 2, 3 and 6**, GPC 1–3\n- **Technical skills and index procedures are not mapped to either** – evidenced by PBA, DOPS, logbook",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026, appendix 9",
+  "tag": "classification"
+ },
+ {
+  "q": "Give examples of major cases counting towards the 250 indicative number.",
+  "a": "Cardiac: CABG, valve repair/replacement, thoracic aortic surgery, post-infarct VSD, myxoma, pericardiectomy, transplantation, heart-lung retrieval, congenital procedures\nThoracic: anatomical lung resection, **pectus correction**, decortication, **thoracotomy for trauma**, chest wall resection, **tracheal resection**, pneumothorax surgery, mediastinal resection, diaphragmatic surgery, LVRS",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026, appendix 4",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the roles of the TPD, AES and CS, and what does ARCP decide?",
+  "a": "- **TPD**: runs programme, appoints AES/CS, **chairs ARCP**\n- **AES**: educational progress, learning agreement, MCR sign-off, end-of-placement report\n- **CS**: delivers training, WBAs, MCR contribution\n- **ARCP**: annual; final summative decision; **8 outcomes**; **outcome 6** = completion recommended\n- SAC reviews curriculum ~every 3 years",
+  "sec": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Define the syllabus technical skill levels 1 to 4.",
+  "a": "- **1 Has observed**: knows steps; handles instruments safely\n- **2 Can do with assistance**: straightforward case under **direct supervision**\n- **3 Can do whole but may need assistance**: adapts to variations; needs advice rather than a scrubbed trainer\n- **4 Competent without assistance incl. complications**: **day-one UK consultant**; can supervise",
+  "sec": "Syllabus map part 1: levels and cardiac surgery (bypass, protection, support, ischaemic heart disease)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What knowledge topics does the syllabus list for cardiopulmonary bypass?",
+  "a": "Physiology and haemodynamics; haemostasis; CPB pharmacology; equipment and monitoring; **inflammatory response**; **pulsatile vs non-pulsatile flow**; pharmacokinetics; **priming and haemodilution**; **pH- and alpha-stat**; neuropsychological consequences; **cell salvage**; minimal access incisions (2/3/2)",
+  "sec": "Syllabus map part 1: levels and cardiac surgery (bypass, protection, support, ischaemic heart disease)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for bypass skills?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- Median sternotomy **3 / 4 / 4**\n- Cannulation and institution of CPB **3 / 4 / 3**\n- Safe conduct and troubleshooting **2 / 4 / 3**\n- Weaning and decannulation **3 / 4 / 3**\n- Femoral cannulation **2 / 4 / 2**\n- **Redo sternotomy 1 / 4 / 1**\n- Minimal access incisions 1 / 2 / 1 (new 2026)",
+  "sec": "Syllabus map part 1: levels and cardiac surgery (bypass, protection, support, ischaemic heart disease)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What does the syllabus require for myocardial protection and circulatory support?",
+  "a": "- Protection knowledge: scientific foundations, cardioplegia solutions and delivery, **non-cardioplegic techniques**; adapt technique to situation\n- Cardioplegia cannulation and delivery **2 / 4 / 2**\n- Support: IABP physiology, indications, complications; VAD indications; patient selection; balloon timing\n- **IABP insertion 3 / 4 / 4**",
+  "sec": "Syllabus map part 1: levels and cardiac surgery (bypass, protection, support, ischaemic heart disease)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026; Levels shown as P1 / P3 cardiac / P3 thoracic",
+  "tag": "classification"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for coronary surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- **Saphenous vein harvest 4 / 4 / 4**\n- IMA and radial harvest **3 / 4 / 3**\n- Proximal anastomosis 3 / 4 / 3; **distal 2 / 4 / 2**\n- **Isolated on-pump CABG (index) 2 / 4 / NA**\n- OPCAB 1 / 3; MIDCAB 1 / 2; redo 1 / 3\n- Acute/chronic IHD complications 1 / 2\n- Management of complications of coronary surgery: **CC, 3 / 4 / 4**",
+  "sec": "Syllabus map part 1: levels and cardiac surgery (bypass, protection, support, ischaemic heart disease)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "Which clinical interpretation skills does the IHD syllabus list?",
+  "a": "- Coronary angiography incl. **FFR and IVUS**\n- Cardiac catheterisation data\n- **Echo** (TTE, TOE, 2D, Doppler, 3D, **stress echo**)\n- **Nuclear cardiology**\n- Also knowledge: coronary anomalies, risk stratification, conduits, arterial revascularisation, PCI role, **cardiac rehabilitation**",
+  "sec": "Syllabus map part 1: levels and cardiac surgery (bypass, protection, support, ischaemic heart disease)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for valve surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- **Isolated AVR (index) 2 / 4 / 2**\n- **AVR + CABG (index) 1 / 4 / 1**\n- **Isolated MVR (index) 1 / 3 / 2**\n- Mitral repair 1 / 3; sutureless AVR 1 / 3; small root 1 / 3; redo 1 / 3; endocarditis 1 / 3\n- **Surgical AF ablation 2 / 4 / 1**\n- Transfemoral TAVI 1 / 1",
+  "sec": "Syllabus map part 2: cardiac surgery (valve disease, aorta, miscellaneous cardiac conditions)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "Which valve-related items are flagged as critical conditions in the syllabus?",
+  "a": "- **Endocarditis**, native and prosthetic (knowledge) – 3 / 4 / 4\n- **Non-operative management of endocarditis** – 2 / 4 / 4\n- **Management of the complications of valve surgery** – 3 / 4 / 4\n- Also listed: valve design, materials and biomechanics; anticoagulation management",
+  "sec": "Syllabus map part 2: cardiac surgery (valve disease, aorta, miscellaneous cardiac conditions)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026; Levels shown as P1 / P3 cardiac / P3 thoracic",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the syllabus expect for aortic surgery?",
+  "a": "- **Acute aortic syndromes: CC**, 3 / 4 / 4\n- Knowledge: hypothermia physiology; spinal cord blood supply; **non-A non-B** 2 / 4; **FET** 2 / 3; debranching 1 / 2 (new 2026)\n- Technical (P1 / P3 cardiac): HCA/RCP/SACP 1 / 3; **axillary cannulation 1 / 3**; **acute type A 1 / 3**; root replacement 1 / 3; valve-sparing 1 / 2; arch/TAAA 1 / 2",
+  "sec": "Syllabus map part 2: cardiac surgery (valve disease, aorta, miscellaneous cardiac conditions)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What does the syllabus expect for miscellaneous cardiac conditions?",
+  "a": "Knowledge: cardiac tumours, acute PE, **CTEPH**, pacing alternatives and complications, **HOCM**, AF (2 / 4)\nTechnical (P1 / P3 cardiac): **myxoma 1 / 3**; pulmonary embolectomy 1 / 2; **epicardial lead 1 / 3**; infected system removal 1 / 2; **myectomy 1 / 2**; standalone AF surgery 1 / 2",
+  "sec": "Syllabus map part 2: cardiac surgery (valve disease, aorta, miscellaneous cardiac conditions)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "Which general thoracic items are flagged as critical, and what knowledge areas are listed?",
+  "a": "CC (3 / 4 / 4): **recovery from thoracic operations**; **post-op pain, respiratory failure, sputum retention, haemodynamic instability, low urine output**\nKnowledge: pulmonary physiology, metabolic response, anatomy, ARDS, **H2RA and PPIs**, TB, incisions (incl. robotic), epidural/paravertebral, rigid and flexible bronchoscopy, mediastinal exploration, **V/Q scan**, oesophageal function tests",
+  "sec": "Syllabus map part 3: thoracic surgery (general management, lung neoplasms, pleura)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for lung cancer surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- Bronchoscopy with biopsy **3 / 3 / 4**\n- Mediastinal assessment 2 / 2 / 4; lung biopsy 2 / 2 / 4\n- **Lung resection (index) 2 / 2 / 4**; **minimally invasive anatomical (index) 1 / 1 / 4**\n- Segmentectomy/lobectomy 2 / 2 / 4\n- **Sleeve, pneumonectomy, extended 1 / 1 / 3**\n- Laser and stenting 1 / 1 / 4; BPF/empyema 2 / 2 / 4",
+  "sec": "Syllabus map part 3: thoracic surgery (general management, lung neoplasms, pleura)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for pleural surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- **Pneumothorax and haemothorax: CC**, 3 / 4 / 4\n- VATS non-complex pleural (index) **3 / 3 / 4**\n- Open non-complex (index) 2 / 2 / 4\n- **Empyema/decortication (index) 2 / 2 / 4**\n- Complex cases 1 / 1 / 3; space obliteration 1 / 1 / 3",
+  "sec": "Syllabus map part 3: thoracic surgery (general management, lung neoplasms, pleura)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for chest wall, diaphragm and emphysema surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- Chest wall biopsy 3 / 3 / 4; resection 2 / 2 / 4; with lung 1 / 1 / 3\n- Prosthetic materials 2 / 2 / 4; **pectus 1 / 1 / 3**; complex reconstruction 1 / 1 / 3\n- Diaphragm resection/repair 1 / 1 / 4; **diaphragm trauma 2 / 2 / 4**\n- Pneumothorax/bullae open or VATS (index) **2 / 2 / 4**; **LVRS incl. robotic 1 / 1 / 4**",
+  "sec": "Syllabus map part 4: thoracic surgery (chest wall, diaphragm, emphysema, pericardium, mediastinum, airway)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What does the syllabus expect for pericardial and mediastinal surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- **Tamponade and constriction: CC**, 3 / 4 / 4\n- Non-complex pericardial window **3 / 4 / 4**; complex 1 / 4 / 4\n- **Pericardiectomy 1 / 3 / 1**; prosthetic replacement 1 / 2 / 4\n- Mediastinal biopsy 3 / 3 / 4\n- **Thymectomy (index) 2 / 3 / 4**; isolated cyst/tumour (index) 2 / 2 / 4; extended 2 / 2 / 4",
+  "sec": "Syllabus map part 4: thoracic surgery (chest wall, diaphragm, emphysema, pericardium, mediastinum, airway)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What does the syllabus expect for airway surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- **Airway obstruction recognition: CC**, 3 / 4 / 4\n- Endoscopic assessment 2 / 2 / 4\n- **Tracheal sleeve for simple benign 1 / 1 / 3**\n- Bronchial sleeve for malignancy 1 / 1 / 4\n- Relief of obstruction incl. stenting 1 / 1 / 4\n- Complex airway reconstruction 1 / 1 / 3; aerodigestive fistulae 1 / 1 / 3",
+  "sec": "Syllabus map part 4: thoracic surgery (chest wall, diaphragm, emphysema, pericardium, mediastinum, airway)",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What knowledge does the transplant and heart failure syllabus require?",
+  "a": "- Pathophysiology of heart and respiratory failure\n- **Transplant immunology**: histocompatibility antigens, immune activation\n- Immunosuppression and rejection\n- Indications/contraindications for heart, lung, heart-lung transplant; ECMO; VAD\n- **Brain stem death**, donor management, matching\n- **Resynchronisation therapy**\n- No item is a CC or index procedure",
+  "sec": "Syllabus map part 5: transplantation, surgery for heart failure and congenital heart disease",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What technical levels does the syllabus expect for transplant and heart failure surgery?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- Myocardial biopsy 1 / 2 / 2; **donor retrieval 1 / 2 / 2** (corrected 2026)\n- Ex-vivo organ management 2 / 2 / 2\n- Heart/lung implantation 1 / 2 / 2\n- **Revascularisation for ischaemic cardiomyopathy 2 / 4 / 2**\n- **ECMO cannulation 2 / 4 / 3**\n- CRT epicardial leads 1 / 4 / 2; VADs 1 / 2 / 2",
+  "sec": "Syllabus map part 5: transplantation, surgery for heart failure and congenital heart disease",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What congenital technical levels does the syllabus expect (cardiac pathway)?",
+  "a": "(P1 / P2 / P3 cardiac; thoracic NA)\n- Sternotomy, thoracotomy **2 / 3 / 4**\n- **PDA, ASD, coarctation, PA banding/shunts 1 / 2 / 3**\n- VSD, AP window 1 / 1 / 2; vascular ring 1 / 1 / 3\n- Open aortic/pulmonary valvotomy 1 / 1 / 3\n- **Tetralogy, Fontan, complete AVSD, switch, Norwood, TAPVD: 1 / 1 / 1**",
+  "sec": "Syllabus map part 5: transplantation, surgery for heart failure and congenital heart disease",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What critical care procedures must all trainees perform at level 4 from phase 1?",
+  "a": "**Level 4 throughout**: arterial cannulation, central venous cannulation, **Swan-Ganz insertion and cardiac output**, chest aspiration, **chest drain insertion and management**\n- IABP insertion and timing 3 / 4 / 4\n- **Endocarditis (K): 4 throughout (CC)**",
+  "sec": "Syllabus map part 6: critical care and post-operative management, and cardiothoracic trauma",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026; Levels shown as P1 / P3 cardiac / P3 thoracic",
+  "tag": "number"
+ },
+ {
+  "q": "What levels are expected for tracheostomy, bronchoscopy, airway, internal massage and re-exploration?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- Tracheostomy **1 / 3 / 4**\n- Fibreoptic bronchoscopy 2 / 4 / 4\n- Establish an airway 2 / 4 / 4\n- **Internal cardiac massage 2 / 4 / 4**\n- **Re-exploration for bleeding or tamponade 2 / 4 / 4 (CC)**; P2 thoracic 3\n- Post-op haemorrhage, ALS, complications: CC, 3 / 4 / 4",
+  "sec": "Syllabus map part 6: critical care and post-operative management, and cardiothoracic trauma",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "Which trauma items are critical conditions in the syllabus, and at what level?",
+  "a": "- **Immediately life-threatening** (obstructed airway, tension, massive haemothorax, open wound, flail, tamponade): **4 from phase 1**\n- **Potentially life-threatening** (contusion, bronchial rupture, BCI, bleeding, oesophageal injury, simple pneumothorax, major vascular)\n- Penetrating chest/abdomen 3 / 4 / 4\n- **Widened mediastinum 2 / 4 / 4**\n- Mandated course: ATLS, ETC, DSTS or equivalent",
+  "sec": "Syllabus map part 6: critical care and post-operative management, and cardiothoracic trauma",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What operative trauma levels does the syllabus expect?",
+  "a": "(Levels shown as P1 / P3 cardiac / P3 thoracic)\n- Posterolateral/anterolateral thoracotomy, **thoracolaparotomy 2 / 4 / 4**\n- **Bilateral anterior thoracotomy 2 / 4 / 4**\n- Sternotomy 3 / 4 / 4\n- Cardiac injury repair 2 / 3 / 3\n- Pulmonary/bronchial repair 1 / 3 / 4; **rib fixation 1 / 2 / 4**\n- Retained haemothorax/empyema 1 / 3 / 4\n- **Oesophageal injury 1 / 1 / 2**; **aortic transection 1 / 2 / 1**",
+  "sec": "Syllabus map part 6: critical care and post-operative management, and cardiothoracic trauma",
+  "src": "ISCP Appendix 2 syllabus, Aug 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What are the steps for appraising a trial in the viva, per the Atlas checklist?",
+  "a": "1. **State the randomised comparison exactly** (PICO, primary end point)\n2. **Quote the CI level as published** (don't relabel 90% as 95%)\n3. **Keep end points apart**\n4. **Keep the units** (per 100 patient-years ≠ %)\n5. **Non-significant ≠ equivalent**\n6. Keep publication versions apart\n7. Record what you read",
+  "sec": "Exam preparation, trial appraisal and sources: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas app evidence lessons; examples checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What did CALGB 140503 actually randomise, and how were its intervals reported?",
+  "a": "- **Sublobar resection vs lobectomy**; sublobar type surgeon's choice: **wedge 59.1%**, segmentectomy 37.9% – **not wedge vs segment**\n- DFS **HR 1.01, 90% CI** 0.83–1.24 (matching one-sided 5% non-inferiority)\n- OS HR 0.95, 95% CI 0.72–1.26\n- JCOG0802 randomised **segmentectomy vs lobectomy** only",
+  "sec": "Exam preparation, trial appraisal and sources: additions from the FRCS Atlas HTML builds",
+  "src": "Altorki NEJM 2023 (checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN trial of AF ablation at mitral surgery show?",
+  "a": "- 260 persistent/long-standing AF at mitral surgery; all had **LAA closure**\n- Freedom from AF at 6 and 12 months (3-day Holter): **63.2% vs 29.4%**\n- **Pacemaker 21.5 vs 8.1 per 100 patient-years** (not %)\n- 1-year mortality HR 0.76 (0.32–1.84) – **not equivalence**\n- Does **not** show ablation allows stopping anticoagulation",
+  "sec": "Exam preparation, trial appraisal and sources: additions from the FRCS Atlas HTML builds",
+  "src": "Gillinov NEJM 2015; STS 2023 AF guideline (checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do JCOG0802 results illustrate keeping end points apart?",
+  "a": "- Segmentectomy had **better 5-year overall survival**\n- But **local relapse 10.5% vs 5.4%**\n- Better survival does not mean better local control",
+  "sec": "Exam preparation, trial appraisal and sources: additions from the FRCS Atlas HTML builds",
+  "src": "Thoracic 6 via Atlas checklist",
+  "tag": "trial"
+ },
+ {
+  "q": "How are national cardiac surgical outcomes monitored and outliers defined?",
+  "a": "- **NACSA** (NICOR) risk-adjusts with **logistic EuroSCORE recalibrated annually**; thoracic: SCTS audit, **NLCA**\n- Funnel plots: **alert >2 SD** (~95%); **alarm >3 SD** (99.8%) → data validation, notify trust, review\n- **VLAD**: expected − observed deaths (rises when better)\n- **CUSUM**: signals at a boundary",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "HQIP outlier guidance Nov 2025; notes",
+  "tag": "number"
+ },
+ {
+  "q": "What did the WHO Surgical Safety Checklist study show, and what are the ARR, RRR and NNT?",
+  "a": "- Haynes NEJM 2009: 7,688 patients, 8 hospitals\n- Deaths **1.5% → 0.8%**; complications **11.0% → 7.0%**\n- ARR 0.7 points; **RRR ~47%**; **NNT ~143**",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "Haynes NEJM 2009 (PubMed abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are Never Events and PSIRF?",
+  "a": "- **Never Events**: wholly preventable serious incidents – wrong-site surgery, wrong implant, **retained foreign object**, misplaced NG tube; framework (2018, list 2021) remains until replaced (2025 consultation: unfit for purpose)\n- **PSIRF** (Aug 2022) replaced the 2015 Serious Incident Framework: proportionate, **systems-based learning** (PSII, after-action review, swarm huddles), compassionate engagement – not routine RCA",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "NHS England (via search extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the statutory duty of candour (Regulation 20)?",
+  "a": "- Owed by the **organisation**\n- Notifiable incident: unintended/unexpected; caused or could cause **death, severe harm, moderate harm or prolonged psychological harm (≥28 days)**\n- Tell **in person** ASAP, account, support, **apologise**, then **written notification**, keep records\n- **Apology is not admission of liability** (Compensation Act 2006 s2)\n- Separate from the individual professional duty",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "CQC Regulation 20 guidance",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is ITT not conservative in a non-inferiority trial?",
+  "a": "- **Crossover and non-adherence pull the arms together** → favour a non-inferiority conclusion\n- Check that the **per-protocol analysis agrees**\n- Prespecified margin; one-sided test\n- SnNout / SpPin; predictive values change with prevalence",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "CONSORT non-inferiority extension (standard methodology)",
+  "tag": "viva"
+ },
+ {
+  "q": "How are genetic variants classified, and what should a VUS change?",
+  "a": "- ACMG/AMP: **pathogenic, likely pathogenic, uncertain significance (VUS), likely benign, benign**\n- **A VUS should not by itself change surgical thresholds or trigger cascade testing**\n- NHS Genomic Medicine Service; consent covers incidental findings and relatives",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "Standard practice (no single primary source)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the NHS sustainability measures relevant to theatres?",
+  "a": "- **Desflurane** restricted to exceptional cases from **1 April 2024** (England); Scotland stopped March 2023\n- Net zero: **2040** direct emissions; **2045** influenced\n- **Green Theatre Checklist** (2022): reduce, **reuse**, recycle, repair; rationalise packs; **power off** when empty",
+  "sec": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "src": "NHS England 2024; RCSEd Green Theatre Checklist",
+  "tag": "guideline"
+ },
+ {
+  "q": "Where do the FRCS Atlas drafts conflict with primary guidelines on endoleak and left main PCI?",
+  "a": "- Endoleak sac growth: Atlas **5 mm** vs EACTS/STS and ESC **10 mm**\n- Left main PCI at **SYNTAX 33 or more**: Atlas calls it **Class III (2018)**; **ESC 2024 gives IIb B**\n- Atlas also uses 2021 rather than 2025 ESC/EACTS valve thresholds for asymptomatic AR and early mitral repair\n- Rule: give the **primary version**, show the Atlas claim beside it",
+  "sec": "FRCS Atlas HTML builds compared, 20 November 2026",
+  "src": "Comparison log of Atlas HTML builds vs primary sources",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the seven principles of GMC Decision making and consent (2020)?",
+  "a": "1. All patients have the **right to be involved** in decisions\n2. Decision making is an **ongoing dialogue**\n3. Listen, give information, time and support\n4. Find out **what matters to the patient**; share benefits and harms of options incl. **no action**\n5. **Presume capacity**; decision- and time-specific\n6. Lacks capacity: choice of **overall benefit**, after consulting others\n7. Support those whose right to consent is affected by law",
+  "sec": "Professional practice: consent in UK law and GMC guidance",
+  "src": "GMC Decision making and consent 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the 2024 adult safeguarding ICD map MCA competence to training levels?",
+  "a": "- **Level 1**: knows MCA principles\n- **Level 2**: day-to-day best-interests decisions\n- **Level 3**: **assesses capacity**, co-ordinates best-interests decisions\n- **Level 4**: chairs best-interests meetings, **Court of Protection referrals**\n- (Still cites Cheshire West, now overruled)",
+  "sec": "Professional practice: safeguarding, the professional duty of candour and Good Medical Practice 2024",
+  "src": "Adult safeguarding ICD 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the professional duty of candour apply to patients who do not want details or who have died?",
+  "a": "- Don't want details: offer choice, explore why, respect, **record**, tell them they can ask later; they still need enough to consent to further treatment\n- Died or lacks capacity: duty is to **those close to them** – named contact, bereavement/chaplaincy support, respect earlier wishes\n- You need not take personal blame for a system error, but the patient is owed an apology",
+  "sec": "Professional practice: safeguarding, the professional duty of candour and Good Medical Practice 2024",
+  "src": "GMC and NMC joint candour guidance",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which CONSORT extensions still apply on top of CONSORT 2025, and how common are trial designs?",
+  "a": "- Extensions: **non-inferiority and equivalence** (Piaggio 2012), **non-pharmacological** (Boutron 2017), **cluster** (Campbell 2012)\n- 2012 sample of 1,122 trials: **85% parallel group, 13% crossover, 3% cluster**\n- State framework: superiority, equivalence, non-inferiority or exploratory",
+  "sec": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "src": "CONSORT 2025 (reference list; extensions not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "When is cardiothoracic surgery (rather than cardiac or thoracic) allowed as the special interest, and what if a programme can't support an interest?",
+  "a": "- **General cardiothoracic special interest is exceptional only**: needs TPD and Deanery support, counselling, likely extra time; SAC and SCTS monitor\n- Choice depends on service need, preference, skills, capacity\n- Programme can't support interest: **Out of Programme Training (OOPT)**\n- **Professionalised Training**: one session per week per trainee early on",
+  "sec": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "src": "JCST/ISCP Cardiothoracic Curriculum v2, Aug 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Give NOTSS examples of good and poor behaviour for situation awareness and decision making.",
+  "a": "- **Gathering information**: good – checks notes, investigations, consent; poor – doesn't ask for results\n- **Projecting**: good – says what equipment may be needed; poor – waits for predicted problem\n- **Implementing and reviewing**: good – sees plan A failing, moves to plan B; poor – doesn't review\n- **Coping with pressure**: good – calm; poor – freezes",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NOTSS handbook v1.2",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the NatSSIPs 2 Sign Out and Handover standards?",
+  "a": "- **Sign Out**: after the count, before patient leaves; operator, assistant, anaesthetist, handover person; procedure, side, blood loss, **specimen labels**, count correct, implants, recovery and **VTE plan**; waits until reconciliation complete\n- **Handover**: structured (e.g. **SBAR**) with read-back\n- **Debrief** at end of every elective major session; action log",
+  "sec": "Professional practice: non-technical skills (NOTSS) and the NatSSIPs 2 safety standards",
+  "src": "NatSSIPs 2 (CPOC 2023)",
+  "tag": "guideline"
+ }
+]

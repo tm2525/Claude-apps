@@ -1,0 +1,1003 @@
+[
+ {
+  "q": "What was the design of CheckMate 816?",
+  "a": "- Phase III, open-label, **358** patients 1:1\n- **Nivolumab 360 mg + platinum doublet** vs doublet alone, q3w × **3 cycles**, surgery within **6 weeks**\n- Stage **IB (≥4 cm) to IIIA** (7th edition); EGFR/ALK excluded; ~2/3 stage IIIA\n- Primary: **pCR and EFS** (blinded review); OS key secondary\n- No adjuvant immunotherapy",
+  "sec": "CheckMate 816 in depth",
+  "src": "CheckMate 816, Forde NEJM 2022 and 5-year update; checked v ASCO Post/ASCO 2021 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the pathological response results of CheckMate 816?",
+  "a": "- pCR **24.0% vs 2.2%** (OR ~14)\n- MPR **36.9% vs 8.9%**\n- Median residual viable tumour **10% vs 74%**\n- Complete responders: 5-year survival about **95%**\n- ctDNA clearance tracked complete response",
+  "sec": "CheckMate 816 in depth",
+  "src": "CheckMate 816, Forde NEJM 2022 and 5-year update; checked v ASCO Post/ASCO 2021 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the survival results of CheckMate 816?",
+  "a": "- EFS first analysis: **31.6 vs 20.8 months** (HR **0.63**)\n- 5-year EFS **49% vs 34%**; median **59.6 vs 21.1** months\n- 5-year OS **65.4% vs 55.0%**; HR **0.72** (0.523–0.998), P=0.048",
+  "sec": "CheckMate 816 in depth",
+  "src": "CheckMate 816, Forde NEJM 2022 and 5-year update; checked v ASCO Post/ASCO 2021 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "Which subgroups benefited most in CheckMate 816?",
+  "a": "EFS HR at first analysis:\n- Stage IIIA **0.54** vs IB–II **0.87**\n- PD-L1 ≥1% **0.41** vs <1% **0.85**\n- Non-squamous **0.50** vs squamous **0.77**",
+  "sec": "CheckMate 816 in depth",
+  "src": "CheckMate 816, Forde NEJM 2022 and 5-year update; checked v ASCO Post/ASCO 2021 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "How did neoadjuvant nivolumab-chemotherapy affect surgery in CheckMate 816?",
+  "a": "It did not make surgery harder; if anything easier:\n- Reached surgery **83% vs 75%**\n- MIS **30% vs 22%**; conversion **11% vs 16%**\n- Lobectomy **77% vs 61%**; pneumonectomy **17% vs 25%**\n- R0 **83% vs 78%**\n- Op time **184 vs 217 min**; grade 3–4 TRAEs ~34% vs 37%",
+  "sec": "CheckMate 816 in depth",
+  "src": "CheckMate 816, Forde NEJM 2022 and 5-year update; checked v ASCO Post/ASCO 2021 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the criticisms of CheckMate 816?",
+  "a": "- **Open-label** (endpoints blind-reviewed)\n- OS significant only at final analysis, CI **just excludes 1**\n- 7th edition, few IB: evidence is for **stage II–IIIA**\n- Smaller benefit in **PD-L1 <1%** and IB–II (CIs cross 1)\n- ~**1 in 6** nivolumab patients didn't have surgery\n- Limited later IO for controls; can't say if adjuvant IO adds benefit",
+  "sec": "CheckMate 816 in depth",
+  "src": "CheckMate 816, Forde NEJM 2022 and 5-year update; checked v ASCO Post/ASCO 2021 abstract",
+  "tag": "viva"
+ },
+ {
+  "q": "What was the design of KEYNOTE-671?",
+  "a": "- Phase III, **double-blind, placebo-controlled**, **797** patients\n- Resectable stage **II, IIIA or IIIB (N2)**, 8th edition\n- **4 cycles** neoadjuvant pembrolizumab 200 mg + **cisplatin**-based chemo, surgery, then up to **13 cycles** adjuvant pembrolizumab\n- Dual primary: **EFS and OS**",
+  "sec": "KEYNOTE-671 in depth",
+  "src": "KEYNOTE-671, Wakelee NEJM 2023; 5-year data from secondary report",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the results of KEYNOTE-671?",
+  "a": "- pCR **18.1% vs 4.0%**; MPR **30% vs 11%**\n- Reached surgery **82.1% vs 79.4%**\n- Median EFS **47.2 vs 18.3 months** (HR **0.59**)\n- 36-month OS **71% vs 64%** (HR **0.72**)\n- 5-year OS **64.6% vs 53.6%** (HR 0.74) (secondary report)\n- Treatment-related deaths **1%** each arm",
+  "sec": "KEYNOTE-671 in depth",
+  "src": "KEYNOTE-671, Wakelee NEJM 2023; 5-year data from secondary report",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the significance of KEYNOTE-671?",
+  "a": "First **perioperative** regimen to show an **overall survival** benefit, in the only **double-blind** trial with survival as a primary endpoint.",
+  "sec": "KEYNOTE-671 in depth",
+  "src": "KEYNOTE-671, Wakelee NEJM 2023; 5-year data from secondary report",
+  "tag": "trial"
+ },
+ {
+  "q": "How does KEYNOTE-671 differ from CheckMate 816?",
+  "a": "- **Blinded with placebo** (816 open-label)\n- Includes **IIIB (N2)**, 8th edition\n- **Cisplatin only, 4 cycles** (816: 3 cycles, carboplatin allowed)\n- Adds **a year of adjuvant** immunotherapy",
+  "sec": "KEYNOTE-671 in depth",
+  "src": "KEYNOTE-671, Wakelee NEJM 2023; 5-year data from secondary report",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the criticisms of KEYNOTE-671?",
+  "a": "- Cannot separate **adjuvant** from **neoadjuvant** contribution\n- **Cisplatin-only** limits use in older and renally impaired patients\n- A year of adjuvant adds toxicity, visits, cost; many don't complete it\n- Benefit in complete responders at 5 years supports adjuvant phase but is a **subgroup** observation",
+  "sec": "KEYNOTE-671 in depth",
+  "src": "KEYNOTE-671, Wakelee NEJM 2023; 5-year data from secondary report",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the sensitising EGFR mutations and who has them?",
+  "a": "- **Exon 19 deletion** and **exon 21 L858R**\n- ~**10–15%** of adenocarcinoma in Europeans; up to **half** in East Asians\n- Commoner in **never-smokers and women**\n- Respond **poorly to immunotherapy**",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What is osimertinib and what are its toxicities?",
+  "a": "- **Third-generation irreversible EGFR TKI**, **80 mg once daily**\n- Inhibits **T790M**; penetrates the **brain**\n- Toxicities: **diarrhoea, rash, paronychia**; rarely ILD, **QT prolongation**, fall in EF",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What did ADAURA show?",
+  "a": "- **682** completely resected stage **IB–IIIA** (7th ed), exon 19 del or L858R, ± adjuvant chemo\n- Osimertinib **3 years** vs placebo\n- DFS HR **0.17** in II–IIIA (0.23 with longer follow-up)\n- 5-year OS **85% vs 73%** in II–IIIA (HR **0.49**); **88% vs 78%** in IB–IIIA\n- Fewer brain relapses",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did NeoADAURA show?",
+  "a": "- Resectable stage **II–IIIB**: osimertinib + chemo, osimertinib alone, or chemo alone pre-surgery\n- MPR **26%, 25%** vs **2%**\n- pCR **4%, 9%** vs **0%**\n- EFS immature",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "NeoADAURA; checked v OncLive report of ASCO 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did LAURA show?",
+  "a": "- **216** unresectable stage III EGFR-mutant, no progression after **chemoradiotherapy**\n- Osimertinib until progression vs placebo\n- Median PFS **39.1 vs 5.6 months** (HR **0.16**)",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did FLAURA and FLAURA2 show?",
+  "a": "- **FLAURA**: osimertinib vs gefitinib/erlotinib: PFS **18.9 vs 10.2** months (HR 0.46); OS **38.6 vs 31.8**\n- **FLAURA2** (557): osimertinib + platinum-pemetrexed vs osimertinib: OS **47.5 vs 37.6** months (HR **0.77**); PFS HR 0.62",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "FLAURA NEJM 2018/2020 (checked); FLAURA2 NEJM 2023/2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MARIPOSA and AURA3 show?",
+  "a": "- **MARIPOSA**: amivantamab + lazertinib vs osimertinib: PFS **23.7 vs 16.6** (HR 0.70); OS HR **0.75**; rash 64% vs 32%, infusion reactions 65%\n- **AURA3**: osimertinib vs platinum-pemetrexed after earlier TKI with T790M: PFS **10.1 vs 4.4** months",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Healio report (MARIPOSA); JNCCN 360 summary (AURA3)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does osimertinib evidence mean for the thoracic surgeon?",
+  "a": "- **Test EGFR before treating**: a resectable EGFR-mutant tumour should **not** go down neoadjuvant chemo-IO\n- Options: surgery then osimertinib, or neoadjuvant osimertinib where available\n- After resection IB–IIIA: adjuvant chemo where indicated, then **osimertinib 3 years** (NICE **TA761**)",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the debates around ADAURA?",
+  "a": "- Control arm had limited osimertinib at relapse, **inflating OS** difference\n- Staging didn't require PET-CT or brain MRI in everyone\n- DFS curves **converge after the drug stops** at 3 years: cure or delay?\n- Stage IB benefit smaller; IB definition changed between editions",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the place of neoadjuvant osimertinib, and what is the advice on holding osimertinib before surgery?",
+  "a": "- MPR ~**25%** is far below chemo-IO in wild-type: **not yet a reason to delay** resection\n- No source for a routine hold; NeoADAURA allowed osimertinib **until just before surgery**, surgery within **3 weeks**; follow local advice\n- At relapse: re-biopsy or plasma for resistance (**MET amplification, C797S, small-cell transformation**)",
+  "sec": "EGFR-mutant NSCLC and osimertinib",
+  "src": "NeoADAURA protocol, Tsuboi Future Oncol 2021 (corrected 3 Dec 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the main classes of systemic anti-cancer therapy in lung cancer and their toxicities?",
+  "a": "- **Cytotoxic**: platinum + pemetrexed/vinorelbine/gemcitabine/paclitaxel; myelosuppression, nausea, renal and hearing damage (cisplatin), neuropathy\n- **Immunotherapy**: PD-1, PD-L1, CTLA-4; pneumonitis, colitis, hepatitis, thyroiditis, hypophysitis, adrenal insufficiency, myocarditis\n- **Targeted**: rash, diarrhoea, ILD, QT, LFTs\n- **ADCs** (trastuzumab deruxtecan): ILD, myelosuppression",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "drug"
+ },
+ {
+  "q": "Name the immunotherapy agents by target.",
+  "a": "- **PD-1**: nivolumab, pembrolizumab\n- **PD-L1**: atezolizumab, durvalumab\n- **CTLA-4**: ipilimumab",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "drug"
+ },
+ {
+  "q": "Name the targeted drugs for each driver mutation in NSCLC.",
+  "a": "- EGFR: **osimertinib**\n- ALK: **alectinib, lorlatinib**\n- ROS1: **entrectinib**\n- BRAF: **dabrafenib + trametinib**\n- MET exon 14: **tepotinib**\n- RET: **selpercatinib**\n- KRAS G12C: **sotorasib, adagrasib**",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "drug"
+ },
+ {
+  "q": "What systemic treatment is given by stage in resectable NSCLC?",
+  "a": "- **IA**: none\n- **IB**: adjuvant osimertinib (EGFR) or alectinib (ALK, ≥4 cm); otherwise chemo only for high-risk features\n- **II–III, no EGFR/ALK**: neoadjuvant or perioperative chemo-IO; or surgery then adjuvant chemo ± IO\n- **II–III, EGFR/ALK**: surgery, then **osimertinib 3 years** or **alectinib 2 years**",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What systemic treatment is given in unresectable stage III, stage IV and small cell lung cancer?",
+  "a": "- **III unresectable**: concurrent CRT then **durvalumab 12 months**; osimertinib if EGFR\n- **IV driver**: matched targeted drug first\n- **IV, PD-L1 ≥50%**: pembrolizumab alone or chemo-IO\n- **IV, PD-L1 <50%**: platinum doublet + IO\n- **SCLC limited**: CRT then durvalumab; **extensive**: platinum-etoposide + atezolizumab or durvalumab",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the surgeon need to do about systemic therapy before and after resection?",
+  "a": "- Get **enough tissue** at first biopsy for PD-L1 and sequencing (EBUS cytology often insufficient)\n- Know EGFR/ALK **before the MDT decides**\n- Operate **4–6 weeks** after last neoadjuvant cycle\n- Refer every resected **IB–III** to oncology with molecular results",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What checks are needed before operating after immunotherapy, and when should bevacizumab stop?",
+  "a": "- Check for **pneumonitis** (repeat transfer factor), **thyroid and adrenal function**, liver tests\n- **Steroid cover** if adrenal axis suppressed\n- Stop **bevacizumab ~6 weeks** before surgery\n- Discuss holding targeted drugs with oncology",
+  "sec": "Systemic anti-cancer therapy: overview for the surgeon",
+  "src": "General knowledge, not checked (17 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "When is neoadjuvant chemoimmunotherapy indicated, according to the course slide?",
+  "a": "- Resectable NSCLC **stage IB–IIIA** (tumour **≥4 cm or node positive**)\n- **No EGFR or ALK** alteration\n- Nivolumab 360 mg + platinum doublet × **3 cycles**, then surgery",
+  "sec": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
+  "src": "Course pack archive slide (as taught, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "When should neoadjuvant treatment not be given?",
+  "a": "- **Stage I** (<4 cm, N0): surgery first\n- **EGFR or ALK positive**: surgery then adjuvant targeted therapy\n- **Unfit for chemotherapy**\n- **Emergency or urgent** resection needed",
+  "sec": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
+  "src": "Course pack archive slide (as taught, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the CheckMate 816 5-year update show by PD-L1, and which perioperative trials also showed EFS benefit?",
+  "a": "- PD-L1 ≥1%: HR **0.51**; <1%: **0.89**\n- EFS **59.6 vs 21.1** months (HR 0.68)\n- Perioperative EFS benefit: **AEGEAN** (durvalumab), **CheckMate 77T** (nivolumab)\n- Slide cites LACE (adjuvant meta-analysis) for **5.4%** benefit with cisplatin",
+  "sec": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
+  "src": "Course pack archive slide (as taught, not checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is NICE first-line treatment for advanced NSCLC with no target, by PD-L1?",
+  "a": "- **PD-L1 ≥50%**: pembrolizumab or atezolizumab alone (squamous: chemo-IO only if urgent response needed; non-squamous: or pembrolizumab + pemetrexed + platinum)\n- **PD-L1 <50% squamous**: pembrolizumab + carboplatin + paclitaxel, or platinum doublet\n- **PD-L1 <50% non-squamous**: pembrolizumab + pemetrexed + platinum; or atezolizumab + bevacizumab + carbo + paclitaxel; or pemetrexed-platinum",
+  "sec": "NICE pathways for advanced NSCLC",
+  "src": "NICE interactive treatment pathways, Feb 2026 (lines may not have extracted cleanly)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE offer for EGFR and ALK advanced NSCLC?",
+  "a": "- **EGFR**: osimertinib ± pemetrexed-platinum; older afatinib, dacomitinib, erlotinib, gefitinib; osimertinib for **T790M** after an older drug\n- **ALK**: alectinib, brigatinib or lorlatinib; older crizotinib, ceritinib; lorlatinib/brigatinib/ceritinib after a previous inhibitor",
+  "sec": "NICE pathways for advanced NSCLC",
+  "src": "NICE interactive treatment pathways, Feb 2026 (lines may not have extracted cleanly)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE list for ROS1, RET, KRAS G12C, MET and BRAF advanced NSCLC?",
+  "a": "- ROS1: **entrectinib or crizotinib**\n- RET: **selpercatinib**\n- KRAS G12C: **sotorasib**\n- MET exon 14: **tepotinib**\n- BRAF V600: **dabrafenib + trametinib**\n- Targeted groups apply to squamous too; consider a trial at each step",
+  "sec": "NICE pathways for advanced NSCLC",
+  "src": "NICE interactive treatment pathways, Feb 2026 (lines may not have extracted cleanly)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why do NICE advanced NSCLC pathways matter to the surgeon?",
+  "a": "- They show what the patient is offered if **resection is not possible or disease recurs**\n- They show why the **molecular panel must be complete at diagnosis**",
+  "sec": "NICE pathways for advanced NSCLC",
+  "src": "NICE interactive treatment pathways, Feb 2026 (lines may not have extracted cleanly)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the main NICE guidelines and quality standards for lung cancer?",
+  "a": "- **NG122**: lung cancer diagnosis and management (March 2019)\n- **NG12**: suspected cancer recognition and referral (June 2015)\n- **QS17**: lung cancer in adults (March 2012)\n- **QS124**: suspected cancer (June 2016)",
+  "sec": "NICE lung cancer products: the full list",
+  "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE technology appraisals changed surgical practice in lung cancer?",
+  "a": "- **TA876**: nivolumab + chemo, **neoadjuvant**, resectable NSCLC (March 2023)\n- **TA823**: atezolizumab, **adjuvant** (Sept 2022)\n- **TA761**: osimertinib, adjuvant, EGFR-mutant after complete resection (Jan 2022)\n- **TA798**: durvalumab after chemoradiation, unresectable (June 2022)",
+  "sec": "NICE lung cancer products: the full list",
+  "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE interventional procedure guidance covers lung ablation and EBUS?",
+  "a": "- **IPG716**: microwave ablation (Feb 2022)\n- **IPG372**: percutaneous RFA (Dec 2010)\n- **IPG441**: irreversible electroporation (Feb 2013)\n- **IPG337**: EBUS-guided TBB peripheral lesions; **IPG254**: EBUS-TBNA mediastinal masses\n- Others: cryotherapy (IPG142), PDT (IPG137, 87), SVC stent (IPG79), living-donor lung transplant (IPG170)",
+  "sec": "NICE lung cancer products: the full list",
+  "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE diagnostics guidance and briefings relate to lung nodules and testing?",
+  "a": "- **DG55**: AI CAD for nodules on CT (July 2023)\n- **HTE12**: AI for CXR in suspected lung cancer (Sept 2023)\n- **DG46**: EarlyCDT Lung for solid nodules (Feb 2022)\n- **DG9**: EGFR testing (Aug 2013)\n- **MIB307**: Signatera MRD; MIB137 plasma EGFR; MIB194 superDimension; MIB211 Archimedes",
+  "sec": "NICE lung cancer products: the full list",
+  "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does a terminated NICE appraisal mean, and which lung drugs had one?",
+  "a": "- Company made **no submission**: **no recommendation**, not routinely funded for that use\n- e.g. **TA976 trastuzumab deruxtecan** (HER2), TA884 capmatinib, TA848 cemiplimab, TA662 durvalumab in extensive SCLC, bevacizumab (TA436, TA148)",
+  "sec": "NICE lung cancer products: the full list",
+  "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE appraisals cover small cell lung cancer and EGFR exon 20 / NTRK?",
+  "a": "- SCLC: **TA638** atezolizumab + carboplatin + etoposide (extensive); **TA184** topotecan at relapse\n- EGFR exon 20 insertion: **TA850** amivantamab after platinum\n- NTRK: **TA630** larotrectinib\n- Supportive: TA265 denosumab for bone metastases",
+  "sec": "NICE lung cancer products: the full list",
+  "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are NICE medtech innovation briefings, and which concern lung cancer diagnosis?",
+  "a": "Describe a technology and evidence **without making a recommendation**.\n- **MIB137**: plasma EGFR tests; most useful at **resistance** to an EGFR inhibitor\n- **MIB194**: superDimension navigation, biopsy without crossing pleura\n- **MIB209**: EarlyCDT-Lung, 7 autoantibodies; replaced by **HTG 611**\n- **MIB211**: Archimedes, transparenchymal access",
+  "sec": "NICE advice products for lung cancer",
+  "src": "NICE medtech innovation briefings (descriptive, no recommendation)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What newer first-line options appear in the November 2026 NICE pathway for advanced NSCLC without a target?",
+  "a": "- **Cemiplimab + platinum chemo** (TA1165): squamous if PD-L1 ≥1%; non-squamous\n- PD-L1 ≥50%: pembrolizumab (TA531) or atezolizumab (TA705) single agent; chemo-IO only if urgent",
+  "sec": "NICE pathways: systemic therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC pathways PDF, Nov 2026 (order within branches to check)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What EGFR options appear in the November 2026 NICE pathway?",
+  "a": "- Osimertinib (TA654); **osimertinib + pemetrexed + platinum (TA1060)**; **amivantamab + lazertinib (TA1122)**\n- Afatinib, dacomitinib, erlotinib, gefitinib\n- T790M: osimertinib (TA653)\n- **Exon 20 insertion**: amivantamab + carboplatin + pemetrexed (**TA1158**)",
+  "sec": "NICE pathways: systemic therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC pathways PDF, Nov 2026 (order within branches to check)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What ALK, ROS1 and BRAF options appear in the November 2026 NICE pathway?",
+  "a": "- ALK first line: **lorlatinib (TA1103)**, brigatinib, alectinib, ceritinib, crizotinib\n- ROS1: entrectinib (TA643), **crizotinib (TA1021)**\n- BRAF V600: dabrafenib + trametinib (TA898); **encorafenib + binimetinib (TA1150)**\n- RET: selpercatinib (TA911; TA1042 previously treated)",
+  "sec": "NICE pathways: systemic therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC pathways PDF, Nov 2026 (order within branches to check)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the surgeon need from the NICE advanced NSCLC pathway?",
+  "a": "- Biomarkers (**PD-L1, EGFR, ALK, ROS1, RET, BRAF, MET ex14, KRAS G12C**) decide the pathway: adequate tissue matters\n- PD-L1 ≥50%, no driver: **single-agent IO** default; chemo added for rapid response\n- Driver alteration: **targeted drug first**, IO not first choice",
+  "sec": "NICE pathways: systemic therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC pathways PDF, Nov 2026 (order within branches to check)",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare AEGEAN and CheckMate 77T.",
+  "a": "- **AEGEAN**: durvalumab + platinum × 4, then 12 adjuvant cycles; II–IIIB (N2), double-blind; pCR **17% vs 4%**; EFS HR ~**0.68**; OS not yet significant\n- **CheckMate 77T**: nivolumab + chemo × 4, then 1 year adjuvant; IIA–IIIB, n=461, double-blind; pCR **25% vs 5%**; EFS HR ~**0.58**; OS immature",
+  "sec": "Perioperative systemic therapy",
+  "src": "Thoracic 4 notes; trial figures confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What is known about neoadjuvant-only versus perioperative immunotherapy?",
+  "a": "- **No randomised comparison**; cross-trial comparisons confounded by staging edition, blinding, stage mix\n- Complete responders do very well either way\n- Patients with **residual tumour** most likely to gain from adjuvant\n- Adjuvant year adds toxicity, cost, visits; many don't complete",
+  "sec": "Perioperative systemic therapy",
+  "src": "Thoracic 4 notes; trial figures confirmed 17 Nov 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What did IMpower010 and PEARLS (KEYNOTE-091) show?",
+  "a": "- **IMpower010**: atezolizumab 1 year after chemo, resected IB–IIIA; DFS HR ~**0.66** in II–IIIA with PD-L1 ≥1%; largest at ≥50%\n- **PEARLS**: pembrolizumab 1 year, resected IB–IIIA; DFS HR ~**0.76** overall",
+  "sec": "Perioperative systemic therapy",
+  "src": "Thoracic 4 notes; trial figures confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ALINA, LACE and Lung ART show?",
+  "a": "- **ALINA**: alectinib 2 years vs chemo, ALK+ IB–IIIA; DFS HR ~**0.24**\n- **LACE**: adjuvant cisplatin doublet, resected II–III; absolute survival gain **5.4%** at 5 years\n- **Lung ART**: PORT for completely resected **pN2**: **no DFS gain**, more cardiopulmonary toxicity",
+  "sec": "Perioperative systemic therapy",
+  "src": "Thoracic 4 notes; trial figures confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PACIFIC show?",
+  "a": "Durvalumab after chemoradiotherapy in **unresectable stage III**: 5-year survival **43% vs 33%**.",
+  "sec": "Perioperative systemic therapy",
+  "src": "Thoracic 4 notes; trial figures confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the selection points for perioperative immunotherapy?",
+  "a": "- Know **EGFR, ALK, PD-L1** from the diagnostic biopsy\n- Benefit largest with **PD-L1 ≥1%** and **stage III**; smaller in PD-L1 <1% and IB\n- Declare resectability and intended operation at **first MDT**\n- About **1 in 5** starting neoadjuvant don't reach surgery\n- Screen for immune toxicity; steroid cover for hypophysitis/adrenal insufficiency",
+  "sec": "Perioperative systemic therapy",
+  "src": "Thoracic 4 notes; trial figures confirmed 17 Nov 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "Which immunotherapy drugs block PD-1 versus PD-L1, and what slide errors need correcting?",
+  "a": "- **PD-1**: nivolumab, pembrolizumab, cemiplimab\n- **PD-L1**: durvalumab, atezolizumab, avelumab\n- Slide 28: pembrolizumab binds **PD-1 only**\n- Slide 3: the PD-L1 drugs used in lung cancer are **durvalumab and atezolizumab**, not avelumab alone",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Tobin's 35-slide deck, checked v publications 17 and 25 Nov 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What were the ADAURA disease-free survival results?",
+  "a": "Stage II–IIIA:\n- 2-year DFS **90% vs 44%** (HR 0.17; 0.23 later)\n- 4-year **70% vs 29%**; median **65.8 vs 21.9** months\nIB–IIIA: 2-year **89% vs 52%** (HR 0.20, then 0.27); 4-year 73% vs 38%\n4-year DFS by stage: IB **80 vs 60%**, II **75 vs 43%**, IIIA **66 vs 16%**: gain rises with stage",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "ADAURA NEJM 2020/2023 (via deck, checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the ADAURA 5- and 8-year overall survival results?",
+  "a": "- 5-year II–IIIA **85% vs 73%** (HR **0.49**); IB–IIIA **88% vs 78%**\n- 8-year II–IIIA **74% vs 58%** (HR **0.53**); IB–IIIA **79% vs 64%** (HR 0.52)\n- 8-year: follow-up for ~77%; crossover not quantified\n- ILD **3%** vs none; lower CNS recurrence",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "ADAURA NEJM abstract; 8-year exploratory analysis, WCLC 2026/J Thorac Oncol",
+  "tag": "trial"
+ },
+ {
+  "q": "How does adjuvant osimertinib relate to adjuvant chemotherapy?",
+  "a": "Not a substitute: benefit held with and without chemo; osimertinib is given **after** chemotherapy where chemotherapy is indicated.\n- Scenario: lower lobectomy, T2N1M0, R0, EGFR-mutant = **stage IIB** → adjuvant platinum doublet then **3 years osimertinib**",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Tobin's 35-slide deck, checked v publications 17 and 25 Nov 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What is ADAURA2?",
+  "a": "- Phase 3, double-blind: osimertinib 3 years vs placebo after resection of **stage IA2–IA3** (8th ed) EGFR-mutant\n- Lobectomy, bilobectomy, segmentectomy or sleeve\n- Primary: DFS in **high-risk** stratum; ~380–390 patients\n- Asks whether 1–3 cm tumours gain enough to justify 3 years of a drug with **3% ILD**",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "ADAURA2 trial report and registry (NCT05120349); no results Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the 2026 Lin meta-analysis of third-generation EGFR inhibitors show, and how should it be used?",
+  "a": "- 9 RCTs (~1,880): response OR **2.99**; grade ≥3 AEs OR **0.26**; diarrhoea OR 1.97; paronychia OR 3.42; ILD and QT NS\n- Caveats: 7 of 9 small Chinese mostly T790M studies; incoherent PFS estimate; OS/CNS not pooled\n- In the viva cite **FLAURA, FLAURA2, AURA3**; use this only for **toxicity pattern**",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Lin et al, Discover Oncology 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the PACIFIC trial details and why is durvalumab restricted to PD-L1 ≥1% in Europe?",
+  "a": "- **713** randomised 2:1 within **42 days** of CRT; durvalumab **10 mg/kg q2w up to 12 months**\n- PFS **16.8 vs 5.6** months; 5-year OS **43% vs 33%**; median OS **47.5 vs 29.1**\n- 18-month PFS **44%** (slide 11 wrongly 35%)\n- Post-hoc: **no OS benefit with PD-L1 <1%** → EU/NICE restrict to ≥1%; US label doesn't",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "PACIFIC (via deck; corrected v ESMO 2025 full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What corrections does the deck need on CheckMate 816 subgroups?",
+  "a": "- Benefit was larger with PD-L1 **≥1%** (HR **0.41**), not <1% (HR **0.85**)\n- Larger in stage IIIA and non-squamous\n- PD-L1 was a **stratification factor**, not entry requirement\n- \"Untestable\" should read **unresectable**; trial doesn't address unresectable disease\n- 2-year EFS **64% vs 45%**",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "ASCO Post report of Forde NEJM 2022 (checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the details of IMpower010?",
+  "a": "- Adjuvant **atezolizumab 16 cycles (1 year)** vs BSC after resection + platinum chemo; IB (≥4 cm)–IIIA; 1,005 randomised\n- DFS II–IIIA PD-L1 ≥1%: HR **0.66**\n- All II–IIIA: HR 0.79; ITT incl IB didn't cross boundary\n- Benefit concentrated in **PD-L1 ≥50%** (HR ~0.43): the group EU licence and NICE cover",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Tobin's 35-slide deck, checked v publications 17 and 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the details of PEARLS/KEYNOTE-091, and what is paradoxical about it?",
+  "a": "- Adjuvant pembrolizumab up to **18 doses** vs placebo; IB (≥4 cm)–IIIA; 1,177 patients\n- DFS median **53.6 vs 42.0** months, HR **0.76**\n- PD-L1 ≥50%: HR 0.82, **NS**: opposite of IMpower010 (good placebo arm usual explanation)\n- Benefit in those who had **adjuvant chemo**; licence restricted to them",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Tobin's 35-slide deck, checked v publications 17 and 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What update is needed to the deck on KEYNOTE-671 survival?",
+  "a": "Slide 31 says OS did not differ: that was the **first** interim. The **second interim** (Lancet 2024) showed significant benefit: HR **0.72**; 36-month **71% vs 64%**.",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Tobin's 35-slide deck, checked v publications 17 and 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "How often do patients fail to reach surgery after neoadjuvant chemo-immunotherapy, and why is surgery harder?",
+  "a": "- Progression preventing surgery (CheckMate 816): IB–II **5%** vs 2%; III **8%** vs 14% (nivo vs chemo)\n- Similar in AEGEAN, KEYNOTE-671; no higher than historical induction chemo\n- Difficulty: **hilar and nodal fibrosis**, loss of planes, hypervascularity → **conversion from VATS**",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Slide notes; CheckMate 816",
+  "tag": "complication"
+ },
+ {
+  "q": "What is Triple M after checkpoint inhibition and how is it managed?",
+  "a": "- Concurrent **myocarditis, myositis, myasthenia**, usually within **1–2 months**, high mortality\n- Tests: troponin, CK, LFTs, **AChR antibodies**; ECG, echo, cardiac MRI; EMG\n- Stop drug; **high-dose methylprednisolone** early; IVIg or plasma exchange; escalate to mycophenolate, abatacept, tocilizumab, rituximab\n- New ptosis, proximal weakness or troponin rise: **don't go to theatre** until excluded",
+  "sec": "Your presentation: targeted therapy and immunotherapy trials",
+  "src": "Thoracic 4 notes (management from memory, not checked)",
+  "tag": "complication"
+ },
+ {
+  "q": "Which NICE appraisals cover neoadjuvant and perioperative immunotherapy for resectable NSCLC?",
+  "a": "- **TA876**: neoadjuvant nivolumab + chemo; ≥4 cm or node-positive; no continuation implied\n- **TA1017**: perioperative **pembrolizumab** (Nov 2024)\n- **TA1030**: perioperative **durvalumab**; ≥4 cm or N+, no EGFR/ALK (Jan 2025)\n- **TA1127**: perioperative **nivolumab** (published 4 Feb 2026)",
+  "sec": "NHS England systemic therapy map (course pack, 18 November 2026)",
+  "src": "Course pack 18 Nov 2026; NICE products page (dates checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE appraisals cover adjuvant therapy after resection of NSCLC?",
+  "a": "- **TA1043** (replaces TA761): osimertinib, IB–IIIA EGFR (Feb 2025)\n- **TA1014**: alectinib, ALK+ IB (≥4 cm)–IIIA (ALINA compared alectinib **with** chemo, not after it)\n- **TA1037**: pembrolizumab after chemo, high risk (Feb 2025)\n- **TA1071** (replaces TA823): atezolizumab after chemo, **PD-L1 ≥50%** (June 2025)\n- Don't carry one PD-L1 cut-off across TA1037 and TA1071",
+  "sec": "NHS England systemic therapy map (course pack, 18 November 2026)",
+  "src": "Course pack 18 Nov 2026; NICE products page (dates checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE appraisals cover consolidation after chemoradiotherapy in lung cancer?",
+  "a": "- **TA798**: durvalumab, unresectable stage III, **PD-L1 ≥1%**\n- **TA1156**: osimertinib, EGFR, after CRT (LAURA; May 2026)\n- **TA1099**: durvalumab, **limited-stage SCLC** (Oct 2025)\n- Extensive SCLC: TA638, **TA1041** (durvalumab + etoposide + platinum)",
+  "sec": "NHS England systemic therapy map (course pack, 18 November 2026)",
+  "src": "Course pack 18 Nov 2026; NICE products page (dates checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is LACE evidence for, and what is it not evidence for?",
+  "a": "Supports discussion of **postoperative cisplatin-based chemotherapy**. It is **not** evidence for neoadjuvant chemotherapy.",
+  "sec": "NHS England systemic therapy map (course pack, 18 November 2026)",
+  "src": "Course pack 18 Nov 2026; NICE products page (dates checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which perioperative immunotherapy regimens now have a significant overall survival benefit?",
+  "a": "Four:\n- Neoadjuvant **nivolumab** (CheckMate 816)\n- Perioperative **pembrolizumab** (KEYNOTE-671)\n- Perioperative **tislelizumab** (RATIONALE-315)\n- Perioperative **toripalimab** (Neotorch)\nNot yet significant: **AEGEAN**, **CheckMate 77T**",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "Conference/journal news reports (abstract-level; papers not opened)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the 2026 AEGEAN update show?",
+  "a": "- mITT 740, median follow-up 25.9 months\n- EFS HR **0.69**\n- OS HR **0.89**, not formally tested\n- DFS HR 0.66, didn't cross interim boundary; LCSS HR 0.70 (exploratory)",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "Heymach JCO 2026 (via news reports)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CheckMate 77T update show?",
+  "a": "- 229 vs 232; median follow-up 41 months\n- EFS **46.6 vs 16.9** months, HR **0.61**; 30-month 61% vs 43%\n- OS first interim HR **0.85**, boundary not crossed\n- LCSS HR 0.60",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "ASCO 2025 report",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RATIONALE-315 and Neotorch show?",
+  "a": "- **RATIONALE-315** (tislelizumab, II–IIIA): EFS HR **0.58**; OS HR **0.65**, 48-month 72.3% vs 62.2%; EU approval Aug 2025\n- **Neotorch** (toripalimab, 501, II–III): EFS HR **0.52**; OS HR **0.66**; MPR 47% vs 9%, pCR 26% vs 1%; all Chinese, age 18–70",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "WCLC 2025 abstract; ESMO 2026 LBA64 and sponsor release",
+  "tag": "trial"
+ },
+ {
+  "q": "What lesson does IMpower030 teach?",
+  "a": "- Perioperative atezolizumab, II–IIIB: EFS **62.8 vs 34.9** months, **not significant**: primary endpoint missed\n- pCR ~30% vs 8.5%; MPR ~54% vs 24%\n- **A high pCR rate alone does not guarantee an EFS benefit**",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "WCLC 2026 abstract OA04.03 (via reports)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CheckMate 77T ctDNA analysis show?",
+  "a": "- Pre-op ctDNA cleared in **66%** nivolumab vs **38%** placebo\n- Half of nivolumab clearers had pCR; **none** of 25 non-clearers\n- Clearance + pCR: EFS HR **0.23** vs neither\n- All **13** whose residual disease test turned positive during adjuvant treatment **relapsed**",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "Cascone et al, Nature 2026 (exploratory, 190 of 461)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the KEYNOTE-671 exploratory analysis and crossover data show?",
+  "a": "- EFS benefit held at low and high TMB (HR 0.63, 0.49) and KRAS-mutant and wild-type\n- pCR patients: **11%** died by 5 years; LCSS **93%**\n- Control-arm anti-PD-(L)1 after relapse: **51%** (816) vs **65%** (671): may have narrowed 671's OS difference",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "ESMO 2026 2519O (via symposium report)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the final results of PEARLS and IMpower010 for overall survival?",
+  "a": "- **PEARLS**: DFS HR 0.85; 6-year OS **68.5% vs 66.4%**, HR **0.98**: **no survival benefit**\n- **IMpower010**: ITT OS HR **0.97**; PD-L1 ≥1% DFS HR 0.70 but OS HR **0.77 (NS)**\n- Supports giving IO **before** surgery rather than after",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "ESMO 2026 2511O; 2026 IMpower010 report (via reports)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did LIBRETTO-432 show?",
+  "a": "Adjuvant **selpercatinib** for **RET fusion**: EFS HR **0.172**; 24-month EFS **91.5% vs 61.1%**.",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "LIBRETTO-432, NEJM 2026 (via report)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence that the adjuvant phase of perioperative immunotherapy adds benefit?",
+  "a": "- **No randomised comparison** of neoadjuvant-only vs perioperative\n- Forde (2026): survival curves \"look remarkably similar\"\n- Can't tell if adjuvant phase adds benefit or recipients were simply fitter\n- **Viva answer: benefit of the adjuvant phase is unproven**\n- ctDNA clearance and pCR identify excellent prognosis but don't yet guide treatment outside trials",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "Conference/journal news reports (abstract-level; papers not opened)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does ESMO 2025 require before systemic therapy for resectable NSCLC starts?",
+  "a": "- **MDT decides the order** (neoadjuvant, perioperative or adjuvant) **before treatment starts**\n- **EGFR, ALK and PD-L1** known at minimum\n- **V, A**",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which neoadjuvant/perioperative chemo-immunotherapy regimens does ESMO 2025 recommend?",
+  "a": "EGFR/ALK wild-type stage II–III: **I, A**; all MCBS **A**:\n- CheckMate 816 (nivolumab; EMA PD-L1 ≥1%)\n- KEYNOTE-671 (pembrolizumab)\n- AEGEAN (durvalumab)\n- CheckMate 77T (nivolumab; EMA PD-L1 ≥1%)\n- RATIONALE-315 (tislelizumab; EMA not FDA)",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What adjuvant chemotherapy does ESMO 2025 recommend for patients not eligible for chemo-immunotherapy?",
+  "a": "- Complete resection, stage II–III: **adjuvant cisplatin-based** chemo, **I, A**\n- **Carboplatin** if cisplatin unsuitable (renal, neurological): **II, B**",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What adjuvant immunotherapy does ESMO 2025 recommend?",
+  "a": "- **Atezolizumab** 1 year after cisplatin chemo: II–IIIA (T ≥5 cm), PD-L1 ≥1%, no EGFR/ALK: **I, A** (FDA ≥1%, EMA ≥50%)\n- **Pembrolizumab** 1 year: II–IIIA (T ≥4 cm), no EGFR/ALK, **any PD-L1**: **I, A**",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 recommend for resected EGFR- and ALK-positive NSCLC?",
+  "a": "- **EGFR**: osimertinib **3 years** (after chemo where appropriate), IB–IIIA: **I, A**; cisplatin chemo before osimertinib for II–III if eligible (I, A)\n- **ALK**: alectinib **2 years**, II–IIIA (T ≥4 cm): **I, A**; chemo before alectinib may be considered (**II, C**)",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the key points of the ESMO 2025 pathway figure for resectable NSCLC?",
+  "a": "- **EGFR or ALK positive**: surgery **first**, not neoadjuvant chemo-IO\n- Stage I **3–4 cm** EGFR-mutant: osimertinib 3 years after R0\n- Stage I **<3 cm**, or EGFR wild-type: **surveillance**\n- Any **R1 or R2** resection: back to MDT",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did CALGB 9633 and CCTG BR.31 show, according to ESMO 2025?",
+  "a": "- **CALGB 9633**: adjuvant carboplatin-paclitaxel, stage IB (TNM7): survival benefit **only in tumours ≥4 cm**\n- **CCTG BR.31**: adjuvant durvalumab, IB–IIIA: **no DFS gain** over placebo\n- LACE: 5-year benefit; **possible harm in stage IA**",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What further ADAURA and ALINA figures does ESMO 2025 report?",
+  "a": "- **ADAURA**: OS HR 0.49; DFS HR 0.27; **CNS DFS HR 0.24** (II–IIIA); OS HR **0.47 without prior chemo**\n- **ALINA**: alectinib 2 years vs 4 cycles platinum: DFS HR **0.24**; CNS DFS HR **0.22**; OS not reported",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What points does ESMO 2025 draw from the perioperative and adjuvant trials?",
+  "a": "- Neoadjuvant chemo alone ≈ adjuvant chemo survival benefit (2014 IPD meta-analysis)\n- **Adjuvant-only IO has not improved OS** in any trial; CheckMate 816 and KEYNOTE-671 have\n- No trial compares neoadjuvant-only vs perioperative\n- Residual viable tumour or persistent ctDNA → poor EFS/OS\n- Stage I high-risk adjuvant chemo benefit unknown; other driver adjuvant therapy unproven",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do ESMO 2025 recommendations compare with NICE NG122 (Feb 2026)?",
+  "a": "- NG122 links TA876, TA1030, TA1017, TA1043, TA1014, TA1071, TA1037\n- **Tislelizumab** is ESMO **I, A** but not in NG122 or UK appraisals\n- ESMO EFS HRs for KEYNOTE-671 (0.58) and 77T (0.59) differ slightly from Thoracic 6: different data cuts, quote source\n- **Check staging edition** before quoting eligible stage",
+  "sec": "ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC",
+  "src": "ESMO 2025 early/locally advanced NSCLC guideline, Ann Oncol 2025 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the perioperative chemo-immunotherapy pathway as taught on the ST4 course?",
+  "a": "1. **Initial MDT**: stage, resectability, fitness, molecular profile\n2. **Neoadjuvant** platinum + IO\n3. **Restaging**: CT ± PET-CT; response, toxicity\n4. **MDT reassessment**: still resectable and fit? (most often forgotten in viva)\n5. **Surgery**: anatomical resection, nodes, R0\n6. **Histopathology**: ypTNM, margins, response\n7. **Adjuvant** IO, regimen-specific",
+  "sec": "Perioperative chemo-immunotherapy: ST4 course pathway and trial slides checked",
+  "src": "SCTS ST4 course slides 78-83 (Derby, 17 Nov 2026), checked v notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the English real-world series of surgery after neoadjuvant nivolumab-chemotherapy show?",
+  "a": "- 130 started; **93.1%** reached surgery; 62% operated >6 weeks after last cycle\n- **75.2%** started MIS; **18.7% converted**; lobectomy 85%\n- 30-day **3.3%**, 90-day **5.8%** mortality\n- pCR **31.4%**; **41.9%** with PD-L1 ≥50%; higher in squamous",
+  "sec": "Perioperative chemo-immunotherapy: ST4 course pathway and trial slides checked",
+  "src": "Brunelli et al, Clin Lung Cancer 2025 (via course slide 82)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 77T show at its primary analysis, and what is the course slide error on cycles?",
+  "a": "- 18-month EFS **70.2% vs 50.0%**, HR **0.58**; pCR **25.3% vs 4.7%**\n- Course pathway slide says \"**4 cycles**\": that's KEYNOTE-671, AEGEAN, 77T; **CheckMate 816 gave 3**",
+  "sec": "Perioperative chemo-immunotherapy: ST4 course pathway and trial slides checked",
+  "src": "CheckMate 77T NEJM 2024 (via course slide 80)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of KEYNOTE-407?",
+  "a": "- Phase III, double-blind; **559** untreated **metastatic squamous** NSCLC\n- Carboplatin + paclitaxel/nab-paclitaxel × 4 + **pembrolizumab 200 mg** or placebo, up to 35 cycles\n- Primary: OS and PFS\n- Underpins NICE **TA770**",
+  "sec": "KEYNOTE-407 and the squamous, no-driver, PD-L1 under 50% pathway",
+  "src": "KEYNOTE-407, Paz-Ares NEJM 2018 (accepted manuscript)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the results of KEYNOTE-407?",
+  "a": "- OS **15.9 vs 11.3 months** (HR **0.64**)\n- PFS **6.4 vs 4.8** (HR 0.56)\n- Grade ≥3 AEs 69.8% vs 68.2%; stopped for AEs 13.3% vs 6.4%\n- Benefit at every PD-L1 level incl **<1%** (HR 0.61)\n- Gain despite **31.7%** crossover",
+  "sec": "KEYNOTE-407 and the squamous, no-driver, PD-L1 under 50% pathway",
+  "src": "KEYNOTE-407, Paz-Ares NEJM 2018 (accepted manuscript)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why is chemo-immunotherapy the default first line for squamous NSCLC without a target?",
+  "a": "- KEYNOTE-407 showed benefit at **every PD-L1 level, including <1%**\n- Histology, driver status and PD-L1 all change the regimen: inadequate sample may bring a request for **surgical tissue**",
+  "sec": "KEYNOTE-407 and the squamous, no-driver, PD-L1 under 50% pathway",
+  "src": "KEYNOTE-407, Paz-Ares NEJM 2018 (accepted manuscript)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do checkpoint inhibitors work?",
+  "a": "- Tumour PD-L1 binds **PD-1 on the T cell** and switches off its response\n- Pembrolizumab, nivolumab, cemiplimab bind **PD-1**; atezolizumab, durvalumab bind **PD-L1**\n- Blocking it lets the T cell attack the tumour\n- Also activates immunity against **the patient's own tissues**",
+  "sec": "KEYNOTE-407 and the squamous, no-driver, PD-L1 under 50% pathway",
+  "src": "Course slide 116",
+  "tag": "physiology"
+ },
+ {
+  "q": "How common are brain metastases in NSCLC, and what is survival without treatment?",
+  "a": "- ~**10%** of advanced NSCLC at presentation; ~**20%** develop them\n- Lung cancer accounts for up to **half** of brain metastasis patients\n- Untreated median survival **1–2 months**; WBRT extends to ~**4–6 months**",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "Moravan, Cancer 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What does NICE NG99 recommend for a single brain metastasis?",
+  "a": "- Consider **maximal local treatment**: surgery, SRS or SRT, by comorbidity, oedema, site, size, preference\n- **No adjuvant WBRT** after surgery, SRS or SRT for a single metastasis\n- Consider **systemic therapy first** for likely responders (e.g. SCLC)",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "NICE NG99 1.7.3-1.7.5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG99 recommend for multiple brain metastases?",
+  "a": "- **SRS or SRT** if extracranial disease controlled/controllable and **Karnofsky ≥70**\n- **No WBRT** in NSCLC unsuitable for focal treatment with **Karnofsky <70**\n- WBRT is a shared decision; no memantine or concurrent systemic therapy outside trials",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "NICE NG99 1.7.7-1.7.11",
+  "tag": "guideline"
+ },
+ {
+  "q": "What MRI follow-up does NICE NG99 recommend after brain metastasis treatment?",
+  "a": "- Every **3 months** in year 1\n- Every **4–6 months** in year 2\n- Then **yearly**\n- Surgery allows **earlier steroid reduction** than SRS (NG99 Table 8)",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "NICE NG99 (2018, updated 2021); Moravan Cancer 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the roles of surgery and radiosurgery for brain metastases (Moravan)?",
+  "a": "- **Surgery**: large (**>3 cm**) symptomatic; relieves mass effect, gives tissue; single metastasis resection + WBRT improved survival over WBRT alone; multiple is relative CI\n- **SRS**: trials 1–4 metastases **<4 cm**; JLGK0901 supports up to **10**\n- Adding WBRT doesn't improve survival and **worsens cognition**",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "Moravan, Cancer 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "How are steroids used for brain metastases?",
+  "a": "- Dexamethasone **for symptoms only**: e.g. **10 mg load, then 4–6 mg 6-hourly**; **4–8 mg/day** often suffices\n- Not for asymptomatic metastases\n- May **blunt immunotherapy** but not a reason to exclude it",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "Moravan, Cancer 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "What CNS response rates do systemic therapies achieve in NSCLC brain metastases?",
+  "a": "- **ALK**: alectinib **54.2%** vs 0% chemo after crizotinib\n- **EGFR**: osimertinib **66%** vs 43% earlier TKIs\n- **PD-L1+**: pembrolizumab ~**33%**\n- No driver: platinum chemo **30–50%**",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "Moravan, Cancer 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "What does a brain metastasis mean for the lung MDT and surgeon?",
+  "a": "- Stage IV (single metastasis **M1b, IVA**) but MDT work continues\n- Still needs **histology, driver status, PD-L1**\n- ALK and EGFR have best intracranial drug responses: another reason for adequate tissue\n- Steroids for oedema may blunt immunotherapy",
+  "sec": "Brain metastases in NSCLC: what the lung MDT needs",
+  "src": "NICE NG99 (2018, updated 2021); Moravan Cancer 2020",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the three generations of EGFR tyrosine kinase inhibitors.",
+  "a": "- **First** (gefitinib, erlotinib): competitive, **reversible**, ATP site; exon 19 del, L858R; PFS 9–15 months\n- **Second** (afatinib, dacomitinib): **irreversible covalent** binding to all ErbB; inactive on T790M; more skin/gut toxicity\n- **Third** (osimertinib): selective, irreversible, activating + **T790M**, spares wild-type",
+  "sec": "ST4 course slides: EGFR inhibitors, ADAURA and other drivers (what the course adds)",
+  "src": "SCTS ST4 course slides 175-182; Tan et al, Mol Cancer 2018",
+  "tag": "drug"
+ },
+ {
+  "q": "What causes resistance to first-generation and third-generation EGFR TKIs?",
+  "a": "- First/second generation: progression after ~**12 months**; **T790M** causes **50–60%** of acquired resistance\n- Osimertinib: **C797S** (abolishes the covalent bond) is the commonest EGFR-dependent mechanism",
+  "sec": "ST4 course slides: EGFR inhibitors, ADAURA and other drivers (what the course adds)",
+  "src": "Tan et al, Mol Cancer 2018",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does \"EGFR positive\" mean, and what is the exon distribution of EGFR mutations?",
+  "a": "- EGFR is a normal receptor; \"positive\" = a **sensitising mutation** leaving signal switched on\n- 40–50% in Asians; UK average **16%** (not confirmed; notes say 10–15% in Europeans)\n- Exon 19 del **48.2%**, L858R **47.2%**, exon 20 ins **3.7%** (resistant), G719X 3.2%",
+  "sec": "ST4 course slides: EGFR inhibitors, ADAURA and other drivers (what the course adds)",
+  "src": "Course slides 175-178 (exon distribution and UK rate not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the correct relative risk reduction quoted for ADAURA?",
+  "a": "Slide says \"79%\", but curves give HR **0.20** (IB–IIIA) and **0.17** (II–IIIA): i.e. **80% and 83%**.",
+  "sec": "ST4 course slides: EGFR inhibitors, ADAURA and other drivers (what the course adds)",
+  "src": "Course slide 179",
+  "tag": "trial"
+ },
+ {
+  "q": "A heavy smoker has a 6 cm right apical mass with arm pain and ulnar numbness. What is the differential and examination?",
+  "a": "- Differential: NSCLC, SCLC, carcinoid, metastasis, infection (aspergilloma, mycobacteria, abscess)\n- Examine: **Horner syndrome**; arm pain, paraesthesia, hand weakness/wasting (**Pancoast**); arm pulses, swelling; supraclavicular nodes",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "What imaging decides resectability of a superior sulcus tumour, and what are the limits?",
+  "a": "- **MRI** (or contrast CT) for plexus, cord, foramen, subclavian vessels\n- **T1 root** can be sacrificed (medial arm numbness)\n- **Above C8 or cord** involvement: no surgery\n- Taking **C8** risks a **Klumpke claw hand**",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a superior sulcus tumour staged before treatment?",
+  "a": "- CT-guided biopsy (histology for oncology), bronchoscopy\n- **Mediastinoscopy**: PET-CT unreliable; **N2 or N3 removes surgery**\n- Chamberlain if 5/6 suspicious\n- Example: squamous, nodes negative → **cT3N0, IIB** (T3 for 5–7 cm and chest wall)",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the treatment pathway for a resectable superior sulcus tumour?",
+  "a": "- **Concurrent induction chemoradiotherapy** (cisplatin-etoposide, **45–50 Gy**)\n- PET-CT restaging\n- Surgery if no progression (SWOG 9416 / Intergroup 0160)\n- After ypT3N0 R0: adjuvant cisplatin doublet; mediastinal RT only for unexpected N2 if not already irradiated",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the operation for a superior sulcus tumour.",
+  "a": "- **Thoracoscopy first** for pleural spread\n- Posterior **Shaw-Paulson** incision\n- **Intercostal flap** for irradiated stump\n- En bloc upper lobectomy with **ribs 1–3** (one rib beyond each side), **2 cm margins**\n- Frozen section of bronchial and soft tissue margins; node dissection",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "When and how is the chest wall reconstructed after sulcus resection?",
+  "a": "- If **anterior**, **>5 cm**, or **scapula tip** could catch\n- Dermal matrix, **2 mm PTFE**, mesh, or **mesh-methylmethacrylate sandwich**\n- Flaps for large or irradiated defects",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "How are subclavian or vertebral invasion managed in superior sulcus tumours?",
+  "a": "- **Subclavian**: induction then **anterior approach** (Dartevelle, or clavicle-sparing Grunenwald); ligate vein; resect and rejoin artery or PTFE, keep vertebral, anticoagulate 6 months\n- **T2 vertebral body**: T4; MRI cord; partial vertebrectomy with spinal surgeon after induction; **>2 bodies unresectable**\n- Ribs 4–5 (not sulcus), N0: resect first then adjuvant chemo",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is single-station N2 disease managed (book 2020 v current notes)?",
+  "a": "- Book (2020): T1bN2 4L = IIIA; INT 0139 no overall gain from surgery after induction, but lobectomy did better; fit, single-station, non-bulky → induction then resection\n- Current: **N2a, stage IIB in TNM 9**; ESMO 2025 neoadjuvant/perioperative chemo-IO **I, A**; MDT chooses surgery or CRT [V, A]\n- N2 with chest wall invasion: **CRT then durvalumab**",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you do with N3 disease, N2 found at pathology and a positive 4L frozen section?",
+  "a": "- 4R positive with left tumour: **N3, IIIB, no surgery**\n- N2 only on final pathology: book: adjuvant chemo + RT; current: Lung ART **no DFS gain** (HR 0.86), PORT an MDT option after R1/R2\n- 4L positive mid-operation: **finish lobectomy if R0 possible**, full node dissection, adjuvant therapy",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How are pericardial invasion and a nodule in another lobe handled at lobectomy?",
+  "a": "- Pericardium: resect **en bloc (T3)** if heart and great vessels free\n- Diaphragm, carina, great vessels, oesophagus, spine or **>7 cm**: **T4**\n- 1 cm nodule in another lobe: **wedge or segment** it; if cancer it's T4; **unplanned pneumonectomy is wrong**",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "When is resection possible for T4 and for oligometastatic disease?",
+  "a": "- **T4N0–1**: vertebral (after induction), carinal (if N0), limited mediastinal, or size alone\n- **Solitary brain**: treat brain then resect T1–2 N0 primary\n- **Adrenal**: best ipsilateral, synchronous, N0–1\n- Recurrence: PET-CT; re-resection or SBRT if parenchymal; CRT if nodal",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pearls of the locally advanced NSCLC viva?",
+  "a": "- **No surgery for N3** (incl supraclavicular) or sulcus with N2\n- **No sulcus resection without induction CRT**\n- **Bronchial margin to frozen section** every time\n- Contrast CT for vessels, MRI for plexus/cord, tissue before induction\n- Current guidance: endosonography first, no add-on mediastinoscopy after negative systematic EBUS",
+  "sec": "Viva case: superior sulcus tumour and the locally advanced NSCLC branches (TSRA Clinical Scenarios ch. 2)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 2 (Leiva-Juarez, D'Ovidio), read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "How are the NICE advanced NSCLC pathways structured?",
+  "a": "- Start: **shared decision making**; consider **trials** at each step\n- Grey boxes = **Managed Access (CDF)**; blue dotted arrows = NHSE policy, not a TA\n- Squamous and non-squamous trees split by **PD-L1 <50% or ≥50%**; ROS1, EGFR, ALK not split by PD-L1",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the second-line immunotherapy options after chemotherapy, and their PD-L1 rules?",
+  "a": "- **Pembrolizumab** (TA428): PD-L1 **>1%**\n- **Atezolizumab** (TA520): **any** PD-L1\n- **Nivolumab**: squamous any PD-L1 (TA655); non-squamous PD-L1 **>1%** (TA713)\n- Cemiplimab + chemo (TA1165) also needs PD-L1 >1%",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which treatments appear only in non-squamous NICE trees?",
+  "a": "- **Docetaxel + nintedanib** (TA347)\n- **Pemetrexed-based** regimens and maintenance (TA181, TA190, TA402)\n- **ABCP** (atezolizumab + bevacizumab + carboplatin + paclitaxel, TA584)",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the NICE position for KRAS G12C, METex14 and BRAF V600 disease?",
+  "a": "- **KRAS G12C**: sotorasib (TA781), **Managed Access**, only **after prior therapy**; no first-line targeted option\n- **METex14**: tepotinib (TA789) first-line and later\n- **BRAF V600**: dabrafenib + trametinib (TA898) or encorafenib + binimetinib (TA1150), **first-line only**",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which NICE lung drugs are on Managed Access (Cancer Drugs Fund)?",
+  "a": "- **Sotorasib** (KRAS G12C)\n- **Amivantamab + carboplatin + pemetrexed** (EGFR exon 20, TA1158)",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the NICE ALK pathway sequence?",
+  "a": "- **Lorlatinib** (TA1103) first line → chemo → IO or docetaxel\n- **Alectinib** (TA536) or **ceritinib** (TA500) → lorlatinib (TA628) → chemo\n- **Brigatinib** (TA670) → lorlatinib by NHSE policy → chemo\n- Crizotinib (TA406) → brigatinib (TA571) or ceritinib (TA395) → lorlatinib",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why do some lung cancer drugs have two NICE TA numbers?",
+  "a": "Different line of therapy:\n- Selpercatinib **TA911** (1st) vs TA1042 (later)\n- Lorlatinib **TA1103** (1st) vs TA628 (after ALK TKI)\n- Osimertinib **TA654** (1st) vs TA653 (T790M)\n- Brigatinib TA670 vs TA571; crizotinib TA406 vs TA422; erlotinib TA258 vs TA374",
+  "sec": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "src": "NICE SACT advanced NSCLC treatment options PDF, Nov 2026 (all 24 pages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the histological distribution of lung cancer, and the prognosis of stage III NSCLC?",
+  "a": "- Adenocarcinoma ~**40%** (incl MIA, AIS)\n- Squamous ~**25–30%** (proximal bronchi)\n- Small cell ~**10–15%**; large cell ~10–15%\n- Up to **half** of NSCLC presents locally advanced; stage III 5-year survival **12–41%**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "number"
+ },
+ {
+  "q": "How do durvalumab and nivolumab work, as described in the teaching presentation?",
+  "a": "- **Durvalumab**: human **IgG1 anti-PD-L1**; blocks PD-L1 binding to **PD-1 and CD80**; IV **every 2 weeks for 1 year** after CRT\n- **Nivolumab**: anti-PD-1; **reactivates existing anti-tumour T cells**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "drug"
+ },
+ {
+  "q": "What was the recurrence or death rate at 2 years in ADAURA?",
+  "a": "- Stage II–IIIA: **11% vs 55%**\n- IB–IIIA: **11% vs 46%**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "How did ADAURA results vary by stage?",
+  "a": "4-year DFS / 5-year OS (OS HR):\n- **IB**: 80 vs 60% / 94 vs 88% (0.44, NS)\n- **II**: 75 vs 43% / 85 vs 78% (0.63, NS)\n- **IIIA**: 66 vs 16% / 85 vs 67% (**0.37**)\n- OS with prior chemo HR 0.49; without 0.47\n- Time to next treatment or death HR **0.28**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the PACIFIC population and teaching scenario?",
+  "a": "- Unresectable stage III after **≥2 cycles platinum** with definitive RT; durvalumab within **42 days**\n- **PD-L1 not required**; 53% non-squamous IIIA; 26% induction chemo\n- Scenario: 60-year-old, stage III, good CRT response, PD-L1 >25%: **approve durvalumab**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the PACIFIC primary analysis results?",
+  "a": "- PFS **16.8 vs 5.6** months (HR **0.52**)\n- 12-month PFS 56% vs 35%; 18-month **44%** vs 27%\n- Time to death or distant metastasis **28.3 vs 16.2** months\n- 24-month OS **66.3% vs 55.6%** (HR 0.68)\n- PFS benefit larger in non-smokers (HR 0.29), <65, non-squamous; EGFR+ HR 0.76 (NS)",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the PACIFIC 5-year update show by PD-L1?",
+  "a": "- All: OS HR **0.72**; 5-year **42.9% vs 33.4%**; PFS HR 0.55\n- PD-L1 **≥25%**: OS HR 0.52; 5-year 53.6% vs 35.3%\n- PD-L1 **≥1%**: OS HR 0.61; 5-year 50.1% vs 36.9%\n- **No OS benefit** with PD-L1 <1%",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the CheckMate 816 interim OS and downstaging results in the teaching deck?",
+  "a": "- EFS 1/2 years **76.1%/63.8%** vs 63.4%/45.3%\n- Interim OS 2 years **82.7% vs 70.6%** (HR 0.57, NS at interim)\n- Radiological downstaging **31% vs 24%**\n- Approved in the USA as neoadjuvant on this trial",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the IMpower010 overall survival results by PD-L1 in the teaching deck?",
+  "a": "- II–IIIA PD-L1 ≥1%: 4-year OS **79.3% vs 70.9%**, HR 0.71 (NS)\n- PD-L1 **≥50%** incl EGFR/ALK: **85.2% vs 70.9%**, HR **0.43**\n- PD-L1 ≥50% excl EGFR/ALK: HR 0.42\n- By surgery: lobectomy HR **0.63**; pneumonectomy HR **1.02**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What did KEYNOTE-671 show by PD-L1, stage and EGFR status?",
+  "a": "EFS HR overall **0.58**:\n- PD-L1 <1% **0.77** (NS); 1–49% **0.51**; ≥50% **0.42**\n- Stage II 0.65 (NS); III **0.54**\n- EGFR mutation **0.09** (1/14 vs 10/19 events)\n- MPR 120/397 vs 44/400; pCR 72/397 vs 16/400\n- Did not increase surgical complications or prevent surgery",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the features and figures of Triple M syndrome in the teaching deck?",
+  "a": "- Incidence **<0.1%**; early (median after **1 dose**); mortality **57%**\n- Myasthenic: fatigable weakness, **ptosis**, ophthalmoparesis, bulbar, respiratory failure\n- Myositis: myalgia without fatigability, **proximal limb-girdle** weakness\n- Treat: steroids, IVIG, plasmapheresis, mycophenolate, rituximab, tocilizumab",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "complication"
+ },
+ {
+  "q": "How did EMA and FDA approvals for perioperative immunotherapy differ (January 2024)?",
+  "a": "- **Adjuvant atezolizumab**: EMA PD-L1 **≥50%**, EGFR/ALK neg; FDA PD-L1 **≥1%**\n- **Adjuvant pembrolizumab**: both any PD-L1 after platinum\n- **Neoadjuvant nivolumab**: EMA PD-L1 **≥1%**; FDA any PD-L1\n- **Perioperative pembrolizumab**: FDA only\n- \"Select IIIB\" (8th ed) = **T3N2 and T4 (size) N2**",
+  "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What cautions does the FRCS Atlas give about interpreting perioperative and adjuvant trials?",
+  "a": "- CheckMate 816 did **not test adding postoperative** treatment\n- NeoCOAST-2 pathological response is **not a survival result**\n- ADAURA: **OS benefit**; ALINA: **DFS only**, not proven mortality benefit\n- **Neither** addresses a positive margin\n- A later lesion may be relapse, second primary or benign: reassess",
+  "sec": "FRCS Atlas teaching notes: perioperative and molecularly selected NSCLC therapy",
+  "src": "FRCS Atlas single-PDF study compilation, thoracic notes p. 6 (teaching notes)",
+  "tag": "viva"
+ },
+ {
+  "q": "What denominator issue arises with MDT-BRIDGE?",
+  "a": "- **74.6%** of the enrolled cohort (incl borderline resectable) went to resection\n- **96.2% R0** refers only to those operated, **not all enrolled**\n- Quote the denominator",
+  "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "trial"
+ },
+ {
+  "q": "Why do EGFR- or ALK-driven tumours skip neoadjuvant immunotherapy?",
+  "a": "- **Poor response** to IO\n- **More toxicity, especially pneumonitis**, when a TKI follows IO\n- Known EGFR/ALK excluded from CheckMate 816",
+  "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
+  "src": "Forde NEJM 2022 (exclusion checked); FRCS Atlas draft (toxicity, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should you respond in the viva to a phase II platform reporting a high pCR rate?",
+  "a": "Ask for:\n- An **adequately controlled comparison**\n- **Patient-important outcomes**\n- **Toxicity**\n- **UK approval**\nbefore calling it a new standard. (A 2024 JAMA Netw Open review supports response/EFS signals but can't replace the missing head-to-head trial.)",
+  "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "viva"
+ }
+]

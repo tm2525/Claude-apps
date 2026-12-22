@@ -1,0 +1,1381 @@
+[
+ {
+  "q": "What are normal and target cardiac index values, and how is low cardiac output syndrome defined after cardiac surgery?",
+  "a": "- CO = SV × HR; CI = CO ÷ BSA; normal **2.5-4.0 L/min/m²**, target **>2.2**\n- LCOS: low index with raised left-sided filling pressures, raised resistance and poor perfusion (oliguria, congestion, confusion, rising lactate)\n- Commoner with age, poor LV, long bypass/clamp, **mitral surgery**, kidney disease\n- Function dips at **6-8 h**, recovers in **24-48 h**",
+  "sec": "Low cardiac output: definitions and causes",
+  "src": "TSRA Review ch. 116 (Cardiac 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do the haemodynamic patterns of failing, hypovolaemic, cardiogenic shock and vasoplegic states differ, and how is each treated?",
+  "a": "- **Failing, congested**: normal BP, high CVP, low CO, high wedge → venodilator, diuretic, inotrope\n- **Hypertensive**: high BP, high SVR → vasodilator\n- **Hypovolaemic**: low BP, CVP, CO, wedge → volume\n- **Cardiogenic shock**: low BP and CO, high CVP, wedge, SVR → inotrope, IABP, vasodilator\n- **Vasoplegic**: low BP, normal/high CO, **low SVR** → alpha agonist",
+  "sec": "Low cardiac output: definitions and causes",
+  "src": "TSRA Review ch. 116 (Cardiac 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is cardiac output measured, and what does mixed venous saturation tell you?",
+  "a": "- **Thermodilution**: small area under the temperature curve = **high** output\n- **Fick**: VO2 ÷ arteriovenous O2 content difference\n- **Cardiac power output** (CO × MAP) predicts outcome in shock\n- SvO2 **>60%** suggests adequate output; **>80%** with hypothermia, sepsis or L-to-R shunt\n- Targets: MAP >65, CVP 10-12, urine 0.5-1 ml/kg/h, falling lactate, CI >2.0-2.2, Hb ≥7",
+  "sec": "Low cardiac output: definitions and causes",
+  "src": "TSRA Review ch. 116 (Cardiac 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the haemodynamic effects and uses of dobutamine, milrinone and adrenaline after cardiac surgery?",
+  "a": "- **Dobutamine**: HR up, CO up, SVR down; inotrope with mild vasodilatation\n- **Milrinone**: HR slightly up, CO up, **SVR markedly down**, BP down; high SVR, **RV failure**, diastolic dysfunction (lusitropy)\n- **Adrenaline**: all up; low SVR with poor contractility; RV support",
+  "sec": "Drugs",
+  "src": "TSRA Review ch. 116",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the effects and uses of noradrenaline, phenylephrine/vasopressin, the vasoplegia rescue drugs and the vasodilators?",
+  "a": "- **Noradrenaline**: SVR and BP up markedly; hypotension\n- **Phenylephrine, vasopressin**: no HR/CO change; SVR and BP up; vasoplegia\n- **Methylene blue, hydroxocobalamin, angiotensin II**: refractory vasoplegia; watch **splanchnic ischaemia**\n- **GTN, nitroprusside, nicardipine**: afterload reduction, cautiously early\n- Lowest inotrope dose that restores perfusion; levosimendan is a calcium sensitiser (not licensed in US)",
+  "sec": "Drugs",
+  "src": "TSRA Review ch. 116",
+  "tag": "drug"
+ },
+ {
+  "q": "How much flow do the mechanical support devices add?",
+  "a": "- IABP about **0.5 L/min**\n- Impella, TandemHeart or VA-ECMO up to **5-7 L/min**",
+  "sec": "Drugs",
+  "src": "TSRA Review ch. 116",
+  "tag": "number"
+ },
+ {
+  "q": "What clues and treatment distinguish hypovolaemia, LV dysfunction, RV dysfunction and diastolic dysfunction as causes of low output?",
+  "a": "- **Hypovolaemia**: low filling pressures; stiff post-bypass ventricle needs higher preload, narrow optimum\n- **LV**: poor protection, long arrest, incomplete revascularisation, graft failure → inotrope by SVR, MCS\n- **RV**: low output despite volume, normal LV; air down RCA, graft failure, embolism, PH → adrenaline or milrinone, **iNO or epoprostenol**\n- **Diastolic**: low output, normal EF, optimised preload → sinus rhythm, careful diuresis, milrinone",
+  "sec": "By cause",
+  "src": "TSRA Review ch. 116",
+  "tag": "decision"
+ },
+ {
+  "q": "How do tamponade, arrhythmia and acute graft failure present as causes of low output, and how are they managed?",
+  "a": "- **Tamponade**: drains stop suddenly with instability; **equal pressures** on the catheter → reopen (bedside if unstable)\n- **Arrhythmia**: AF in **30-40%**; atrial kick 10-20% of output; transient AV block **25%** → amiodarone; pace\n- **Graft failure**: new ST change/Q waves, malignant arrhythmia, enzymes, new RWMA → **emergency angiography preferred to re-operation**",
+  "sec": "By cause",
+  "src": "TSRA Review ch. 116",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the surgical and non-surgical sources of bleeding after cardiac surgery and the general management?",
+  "a": "- Surgical: anastomoses, cannulation sites, small mediastinal or chest wall vessels\n- Non-surgical: **residual heparin**, low or dysfunctional platelets, coagulopathy, fibrinolysis, **hypertension, hypothermia**\n- Give protamine and products, control pressure, rewarm\n- Ch. 50 re-exploration volumes: **400, 300 and 200 ml/h**",
+  "sec": "Bleeding",
+  "src": "TSRA Review ch. 116, ch. 50",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the extubation criteria and early ICU rules for fluids, temperature, glucose and analgesia after cardiac surgery?",
+  "a": "- Extubate within **6 h** once warm, stable, dry; **RSBI <105**; NIF better than **−30**; VT >5 ml/kg\n- Fluids: early capillary leak needs volume; later forced diuresis\n- Rewarm to **36°C** (hypothermia: arrhythmia, platelet dysfunction, shivering)\n- Insulin to **140-180 mg/dL (7.8-10 mmol/L)**; new hyperglycaemia may be first sign of sepsis\n- Multimodal opioid-sparing analgesia",
+  "sec": "The first hours",
+  "src": "TSRA Review ch. 116",
+  "tag": "number"
+ },
+ {
+  "q": "What are the frequencies and key points of stroke, AKI and liver dysfunction after cardiac surgery?",
+  "a": "- **Stroke 1-4%**: mostly embolic from aorta; epiaortic scanning, single clamp, CO2 flooding, de-airing; 5-year survival after major stroke **50-60%**\n- **AKI up to 30%**: optimise output and volume, stop nephrotoxins, continuous filtration if unstable\n- **Bilirubin rises in ~25%**; enzymes peak day 3; shock liver after long bypass or RV failure",
+  "sec": "Complications",
+  "src": "TSRA Review ch. 116/118",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the key points about HIT and deep sternal wound infection in the TSRA complications table, and what is the STS major morbidity list?",
+  "a": "- **HIT 2-3%**, mortality 20%; platelets fall >50% days 5-10; stop all heparin, alternative anticoagulant, warfarin 3-6 months; **no platelets**\n- **DSWI 0.5-5%**: S. aureus; CT, debride, NPWT, then pectoral or omental flap\n- STS major morbidity after CABG: **reoperation, renal failure, DSWI, prolonged ventilation, stroke**",
+  "sec": "Complications",
+  "src": "TSRA Review ch. 116/118",
+  "tag": "complication"
+ },
+ {
+  "q": "How is respiratory failure defined, and when should NIV be used after extubation?",
+  "a": "- Hypoxaemic: PaO2 **<60 mmHg**; hypercapnic: PaCO2 **>50** with pH <7.3\n- NIV **straight after extubation** prevents failure in patients >65 or with heart/lung disease\n- Not to treat established post-extubation failure (delays intubation)\n- Daily SBT on PS **5-8 cmH2O** paired with sedation hold",
+  "sec": "Respiratory failure and ARDS",
+  "src": "TSRA Review ch. 116 (chapter as given)",
+  "tag": "decision"
+ },
+ {
+  "q": "What evidence supports lung-protective ventilation, proning, paralysis and steroids in ARDS?",
+  "a": "- Low VT **6-8 ml/kg PBW**, plateau **<30**: ARDSNet mortality reduced by nearly **22%**\n- Targets: PaO2 ≥55, sat 88-95%, permissive hypercapnia to pH 7.25\n- **Proning 16 h/day**, started within 12-24 h: mortality benefit at 28 and 90 days (moderate-severe)\n- NMB 48 h: ACURASYS benefit, **not reproduced in ROSE** (2019)\n- **Dexamethasone 10 days** (DEXA-ARDS 2020): more ventilator-free days, lower 60-day mortality",
+  "sec": "Respiratory failure and ARDS",
+  "src": "TSRA Review ch. 116 (chapter as given)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the mortality of VAP and the risk factors for resistant organisms?",
+  "a": "- VAP mortality **13%**\n- Resistant organism risks: antibiotics within **90 days**, septic shock, preceding ARDS, **≥5 days** in hospital, renal replacement",
+  "sec": "Respiratory failure and ARDS",
+  "src": "TSRA Review ch. 116 (chapter as given)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is pulmonary hypertension defined, comparing the chapter with ESC/ERS 2022?",
+  "a": "- Current **ESC/ERS 2022**: mPAP **>20 mmHg** at rest; pre-capillary = wedge **≤15** with PVR **>2 WU**\n- Chapter (older): mPAP **≥25** (upper normal 20); group 1 wedge <15, PVR >3 WU\n- Groups: 1 PAH; 2 left heart; 3 lung disease; 4 thromboembolic; 5 other\n- TR jet **>3.4 m/s** makes it likely",
+  "sec": "Respiratory failure and ARDS",
+  "src": "TSRA chapter; ESC/ERS 2022 (correction in notes)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the four one-line viva answers for postoperative cardiac ICU problems?",
+  "a": "- Low output: **rate and rhythm, preload, contractility, afterload**, then exclude tamponade and graft failure\n- Sudden silence from drains with rising pressures = **tamponade**\n- Platelets halve on day 7: **stop heparin, no platelets**\n- Graft failure goes to the **catheter laboratory**",
+  "sec": "Viva points",
+  "src": "Cardiac 17 viva points",
+  "tag": "viva"
+ },
+ {
+  "q": "Why do definitions of perioperative MI after cardiac surgery give such different incidences?",
+  "a": "- Every definition uses troponin or CK-MB as a multiple of the **URL (99th centile)**, usually with a supporting ischaemia sign\n- Troponin rises after **every** cardiac operation\n- CORONARY trial (>4,700 CABG): **>46%** had troponin >10 × URL\n- PMI incidence ranged **0.6% to 19%** depending on definition\n- PMI is FRCS critical condition 9",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus (Gaudino); Fourth UDMI 2018",
+  "tag": "number"
+ },
+ {
+  "q": "What are the Fourth Universal Definition (2018) criteria for type 5 (CABG-related) MI?",
+  "a": "- Within **48 h** of CABG\n- Troponin **>10 × URL** (normal baseline); if raised stable baseline, rise >20% and still >10 ×\n- Plus one of: new pathological **Q waves**; new graft or native occlusion on angiography; imaging new loss of viable myocardium or new RWMA\n- Isolated new Q waves count if troponin raised and rising even below 10 ×\n- Type 4a (PCI): >5 × URL plus support",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus (Gaudino); Fourth UDMI 2018",
+  "tag": "classification"
+ },
+ {
+  "q": "What is procedural myocardial injury after CABG under the Fourth Definition, and how reliable is the ECG?",
+  "a": "- Troponin >URL (or >20% rise over raised stable baseline) **without infarction criteria**\n- LGE on CMR shows procedural injury in **32-44%** of CABG (on vs off pump)\n- ST/T changes common from epicardial injury; poor ischaemia markers\n- **ST elevation with reciprocal depression** more reliable",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus (Gaudino); Fourth UDMI 2018",
+  "tag": "physiology"
+ },
+ {
+  "q": "What did the Fifth Universal Definition of MI (2026) change in classification and procedure-related MI?",
+  "a": "- **Numbered types dropped**: primary (old 1), secondary (old 2), procedure-related (old 4 and 5); type 3 removed\n- Procedure-related: coronary complication of PCI or surgery with acute injury **within 30 days**; PCI and surgery use **same criteria**\n- Evidence: angiographic complication and/or new RWMA or loss of viability; **both** if during procedure or done for acute MI\n- Written by ESC/ACC/AHA/WHF; endorsed by EACTS and STS",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "Fifth UDMI 2026 (confirmed against full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is troponin used under the Fifth Universal Definition after surgery, and what about late graft failure and sex?",
+  "a": "- Troponin **no longer diagnostic by itself**\n- Still rising and **>35 × URL at 24 h** after surgery (or >5 × at 6 h after PCI) makes procedure-related MI \"likely\" and **prompts imaging**; thresholds arbitrary\n- Graft failure after 30 days = **primary MI**\n- **Sex-specific** 99th centile URLs required\n- Criticism (Kirtane): side-branch occlusion with troponin and ECG change but no echo might not qualify",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "Fifth UDMI 2026 (confirmed against full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Compare the ARC-2, SCAI and trial definitions of MI after CABG.",
+  "a": "- **ARC-2 2018**: troponin >35 × with supporting criteria; **>70 × alone** = \"significant periprocedural myocardial injury\"\n- **SCAI 2013**: CK-MB >10 × (or troponin >70 ×) alone; or CK-MB >5 × (troponin >35 ×) with new Q waves or LBBB\n- **EXCEL** (72 h): CK-MB >10 × alone, or >5 × with support\n- **SYNTAX** (7 days): CK-MB >5 × with new Q waves in 2 leads",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus, Tables 2 and 3",
+  "tag": "classification"
+ },
+ {
+  "q": "How is MI defined after valve surgery, and why can't CABG thresholds be transferred?",
+  "a": "- **VARC-3**: CK-MB >10 × (troponin >70 ×) alone; or >5 × (troponin >35 ×) with Q waves/LBBB, flow-limiting complication in vessel >1.5 mm, or new loss of viability\n- **MVARC**: CK-MB >10 × with ST change ≥1 mm, or >15 × with Q waves/LBBB\n- Biomarker release highest after **combined valve+CABG and isolated mitral**; lowest after isolated AVR and CABG",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus, Tables 2 and 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the four statements of the EACTS 2024 PMI consensus?",
+  "a": "- Task force ~20 centres; 75% agreement; **no classes, no management recommendations**\n1. Cardiac-surgery-specific PMI definition is an urgent priority\n2. Should be part of the primary composite end point of trials\n3. Troponin linked to mortality is **far above** current thresholds: revise them\n4. Large biomarker rises matter for prognosis even without ischaemia",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus, Tables 2 and 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What troponin levels are linked to mortality after cardiac surgery (VISION Cardiac Surgery and Domanski)?",
+  "a": "- VISION (13,862): troponin I >10, 35, 70 × URL on day 1 in **97.5%, 89.4%, 74.7%**\n- Level linked to 30-day mortality after CABG/AVR: **5,670 ng/L (~218 × URL) day 1**; 1,522 ng/L (~59 ×) days 2-3\n- Other operations: 12,981 ng/L (499 ×) day 1\n- Domanski (18,908): CK-MB RR to 27 at >40 ×; troponin I significant only at 40-100 × (3.61) and >100 × (10.91)",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus, Tables 2 and 3",
+  "tag": "trial"
+ },
+ {
+  "q": "Which PMI definitions best predict mortality after CABG?",
+  "a": "- **Biomarker-only** definitions give highest incidence but weakest link with death\n- SYNTAXES: only definitions requiring ischaemia signs (**SYNTAX, Fourth UDMI**) predicted 10-year mortality\n- Cohort of 2,829: troponin-alone 70 × (ARC-2 injury, SCAI) **not** linked with 5-year mortality\n- EACTS algorithm: CK-MB 10 × plus a >20 × band; needs validation",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
+  "src": "EACTS 2024 PMI consensus, Tables 2 and 3",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the causes of perioperative MI after cardiac surgery?",
+  "a": "- **Graft failure**: ~**two thirds** (thrombosis, kinking, overstretch, competitive flow, anastomotic error, spasm)\n- Incomplete revascularisation (6% of restudied)\n- New native lesion; poor protection (I-R injury, cardioplegia, long clamp)\n- Inflammation/supply-demand; embolism (air, particles)\n- Direct injury: **circumflex in mitral repair, RCA in tricuspid repair**; ostial problems after root replacement\n- Review of 5,275: new native occlusion 20%, spasm 13%",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: causes, diagnosis and management",
+  "src": "EACTS 2024 PMI consensus; ESC/EACTS 2018 revascularisation guideline; TSRA ch. 118",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the roles and limits of troponin, ECG and echo in diagnosing PMI?",
+  "a": "- Biomarkers rise after every operation; size and trend matter; **peak late – don't wait** if deteriorating\n- ECG: ST/conduction changes in **3.4-55.8%**, often transient; EACTS: isolated new Q waves not diagnostic (Fourth UDMI still counts them)\n- TTE most used; TOE if poor; new RWMA supports, but **echo misses subendocardial** infarcts",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: causes, diagnosis and management",
+  "src": "EACTS 2024 PMI consensus; ESC/EACTS 2018 revascularisation guideline; TSRA ch. 118",
+  "tag": "decision"
+ },
+ {
+  "q": "What do CT coronary angiography, cardiac MRI and invasive angiography add in suspected PMI?",
+  "a": "- **CTCA**: graft assessment comparable to invasive, but occluded graft ≠ PMI; CT perfusion not validated\n- **CMR**: new loss of viability sensitivity **100%**, specificity **98%**; limited by transport/cost\n- Nuclear: inconclusive cases only\n- **Invasive angiography**: reference test, allows treatment; not for routine graft checks",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: causes, diagnosis and management",
+  "src": "EACTS 2024 PMI consensus; ESC/EACTS 2018 revascularisation guideline; TSRA ch. 118",
+  "tag": "decision"
+ },
+ {
+  "q": "How often does early graft failure occur and what does angiography find in symptomatic patients?",
+  "a": "- Intraoperative angiography: failure in up to **12%** of grafts; only ~**3%** clinically apparent\n- Causes: conduit defects, anastomotic errors, poor run-off, competitive flow\n- Severe ischaemia suspected: angiography finds graft failure in **40-80%**\n- About **a third** of angiograms for suspected PMI show no culprit",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: causes, diagnosis and management",
+  "src": "EACTS 2024 PMI consensus; ESC/EACTS 2018 revascularisation guideline; TSRA ch. 118",
+  "tag": "number"
+ },
+ {
+  "q": "What does ESC/EACTS 2018 recommend for suspected early graft failure after CABG?",
+  "a": "- Angiography for ischaemic symptoms/biomarkers, ECG change with large area at risk, new RWMA or instability (**I, C**)\n- Emergency reoperation or PCI by **ad hoc Heart Team** (I, C)\n- PCI to **native vessel or IMA**; avoid acutely occluded vein graft and anastomosis (embolisation, perforation)\n- Redo surgery: anatomy unsuitable, several grafts occluded, clear anastomotic error\n- Asymptomatic early occlusion: revascularise if good-size artery, large territory",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: causes, diagnosis and management",
+  "src": "EACTS 2024 PMI consensus; ESC/EACTS 2018 revascularisation guideline; TSRA ch. 118",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the recommendations for late graft failure, and what correction applies to the Cardiac 10 note?",
+  "a": "- Late failure: repeat revascularisation for large ischaemic area or severe symptoms (I, B); **PCI first choice over redo CABG** if safe (IIa, C)\n- ESC 2024 CCS: PCI over redo CABG; **native-vessel PCI over graft PCI**\n- Correction: EACTS 2024 PMI statement makes **no management recommendations**; angiography/Heart Team advice comes from ESC/EACTS 2018",
+  "sec": "Perioperative myocardial infarction after cardiac surgery: causes, diagnosis and management",
+  "src": "EACTS 2024 PMI consensus; ESC/EACTS 2018 revascularisation guideline; TSRA ch. 118",
+  "tag": "guideline"
+ },
+ {
+  "q": "How common are deep sternal wound complications, how lethal is mediastinitis, and when does it present?",
+  "a": "- Deep sternal complications **0.8-1.5%**; ~**8% with bilateral mammary** grafting (Kaul)\n- DSWI 0.5-5% (TSRA); single centre 1.5% (Ennker)\n- Mediastinitis mortality **6-70%**; earlier treatment, lower mortality\n- Median time to diagnosis **19 days** (5-155)\n- Kaul: DSWI, dehiscence and mediastinitis one condition; sterile dehiscence soon infected unless rewired",
+  "sec": "Deep sternal wound infection and mediastinitis: definitions, classification and risk",
+  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118",
+  "tag": "number"
+ },
+ {
+  "q": "What is the El Oakley and Wright classification of mediastinitis?",
+  "a": "- **I**: within 2 weeks, no risk factors\n- **II**: 2-6 weeks, no risk factors\n- **IIIA**: type I + ≥1 risk factor; **IIIB**: type II + risk factor\n- **IVA**: after one failed therapeutic trial; **IVB**: after more than one\n- **V**: first presentation **>6 weeks**\n- Risk factors: diabetes, obesity, immunosuppression",
+  "sec": "Deep sternal wound infection and mediastinitis: definitions, classification and risk",
+  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118",
+  "tag": "classification"
+ },
+ {
+  "q": "What other classifications of sternal wound infection exist (time and depth)?",
+  "a": "- By time: I first week (instability without osteomyelitis); II weeks 2-6 (cellulitis, osteomyelitis, mediastinitis); III after 6 weeks (chronic sinus/osteomyelitis)\n- By depth: I skin and fat; II sternum/ribs exposed; III sternum/rib lost; IV mediastinum exposed\n- Treatment by El Oakley type (guide): I debride and lavage; II early plastic closure; IV delayed flap; V debride, resect, remove material",
+  "sec": "Deep sternal wound infection and mediastinitis: definitions, classification and risk",
+  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the patient, operative and postoperative risk factors for deep sternal wound infection?",
+  "a": "- Patient: **obesity**, age, **diabetes**, COPD, dialysis, previous CABG, smoking, malnutrition, PVD\n- Operation: asepsis breaches, long operation, **bilateral mammary harvest**, emergency sternotomy, wiring technique\n- After: **re-exploration for bleeding**, undrained haematoma, **prolonged ventilation**, pneumonia, hyperglycaemia\n- Kaul prevention: skeletonised IMA, early extubation, early line removal",
+  "sec": "Deep sternal wound infection and mediastinitis: definitions, classification and risk",
+  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118",
+  "tag": "complication"
+ },
+ {
+  "q": "What organisms cause sternal infection, and how is it diagnosed?",
+  "a": "- TSRA: **S. aureus**, then S. epidermidis and MRSA\n- Kaul: CoNS in obesity/dehiscence; S. aureus after contamination; Gram-negatives seeded from elsewhere\n- Ennker: S. epidermidis 38%, E. faecalis 19%, S. aureus 14%\n- Clinical: pain on coughing, discharge, **mobile sternum**, fever\n- CT: sternal disruption with retrosternal fluid and air (but gas/fluid normal for 2-3 weeks); instability or exposed wires → open exploration",
+  "sec": "Deep sternal wound infection and mediastinitis: definitions, classification and risk",
+  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118",
+  "tag": "decision"
+ },
+ {
+  "q": "How should deep sternal wound infection be approached according to presentation (Kaul)?",
+  "a": "- Principles: drainage, debridement, antibiotics, and a **closure plan from the start**\n- Avoid routine dilute povidone-iodine irrigation (absorption, toxicity)\n- Wire removal and debridement **in theatre with bypass available**\n- Deep infection or limited dehiscence without instability: **NPWT first line**\n- Early unstable dehiscence, healthy bone: prompt rewiring ± pectoral advancement\n- Infected dehiscence with bone loss: debride, NPWT until clean, reconstruct weeks later",
+  "sec": "Deep sternal wound infection: debridement, negative-pressure therapy and flap closure",
+  "src": "Kaul 2017; Ennker 2009; Yu BET ICVTS 2013; Petzina 2010; Deniz 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "How is negative pressure wound therapy applied for mediastinitis, and what are its dangers?",
+  "a": "- Petzina: **−125 mmHg**, polyurethane foam, changes every 2-4 days in theatre; closure after mean 3.5 changes\n- Deniz: 75-125 mmHg intermittent; changes 48-72 h with culture; rewire after **three negative cultures**\n- Ennker: <120 mmHg seal fails\n- **RV rupture** under suction from sharp unstable sternal edges: restabilise, protect heart (Atlas: non-adherent layer over RV, aorta, grafts – unchecked)",
+  "sec": "Deep sternal wound infection: debridement, negative-pressure therapy and flap closure",
+  "src": "Kaul 2017; Ennker 2009; Yu BET ICVTS 2013; Petzina 2010; Deniz 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the evidence for NPWT in post-sternotomy mediastinitis?",
+  "a": "- No RCT\n- Damiani meta-analysis (321): mortality OR 0.61 (NS); stay 7.2 days shorter\n- **Petzina**: in-hospital mortality **5.8% vs 24.5%**; reinfection 2/69 vs 9/49\n- **Deniz**: 90-day 8.5% vs 23.2%; 5-year survival 87% vs 70%\n- Matched (Kaul): 5% vs 36%\n- BET: shorter stay, faster healing, fewer reinfections; mortality benefit inconsistent; era comparisons",
+  "sec": "Deep sternal wound infection: debridement, negative-pressure therapy and flap closure",
+  "src": "Kaul 2017; Ennker 2009; Yu BET ICVTS 2013; Petzina 2010; Deniz 2012",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the flap options for sternal reconstruction and their best uses?",
+  "a": "- **Pectoralis major** (advancement/turnover): upper and middle sternum, workhorse; lower third may need humeral insertion divided; ~a third long-term disability\n- **Rectus abdominis**: lower third; usually opposite the LIMA side\n- **Omentum**: any level, dead space, infected prosthetic material; opens peritoneum\n- **Latissimus dorsi**: massive tissue loss\n- Kaul: omentum better early results, non-significant survival advantage",
+  "sec": "Deep sternal wound infection: debridement, negative-pressure therapy and flap closure",
+  "src": "Kaul 2017; Ennker 2009; Yu BET ICVTS 2013; Petzina 2010; Deniz 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "What was the design of the rigid plate fixation trial (Allen 2017)?",
+  "a": "- Randomised, single-blinded, **12 US centres**, industry sponsored\n- **236** elective sternotomies: 116 plates, 120 wires (mean 7.8)\n- Excluded BMI ≥40, severe COPD, dialysis, steroids, NYHA IV, poor bone\n- Primary: **CT sternal healing score** (union = mean ≥3)",
+  "sec": "Sternal dehiscence and rigid plate fixation",
+  "src": "Allen et al., Ann Cardiothorac Surg 2018 (review of plate RCT)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the results of the rigid plate fixation trial?",
+  "a": "- Healing score 3 months **2.6 vs 1.8**; union **41% vs 16%**\n- 6 months: union **80% vs 67%**\n- Sternal complications **0% vs 5%** (p=0.03); wound infection 0% vs 4.2%\n- Cost $32,439 vs $34,085: **cost neutral**\n- Wire closure only independent predictor of complications (OR 11.5)\n- Less early pain with plates; one manufacturer, no class effect assumed",
+  "sec": "Sternal dehiscence and rigid plate fixation",
+  "src": "Allen et al., Ann Cardiothorac Surg 2018 (review of plate RCT)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why does sternal fixation matter, and who should be considered for enhanced fixation?",
+  "a": "- Sterile dehiscence becomes infected unless rewired early\n- Complication rates 0.7-11.1%; median time to DSWI **day 40** (many present after 30-day window)\n- STS consensus (not read): enhanced stabilisation **IIb** in high-risk patients\n- Cardiac 10: plating for obesity, chest radiation, severe lung disease, steroids; TSRA: plating or Robicsek weave\n- Emergency re-entry: plates can be cut with standard wire cutters",
+  "sec": "Sternal dehiscence and rigid plate fixation",
+  "src": "Allen et al., Ann Cardiothorac Surg 2018 (review of plate RCT)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the KDIGO stages of AKI?",
+  "a": "- **Stage 1**: creatinine 1.5-1.9 × baseline or rise **≥26.5 µmol/L (0.3 mg/dL) in 48 h**; urine <0.5 ml/kg/h for 6-12 h\n- **Stage 2**: 2.0-2.9 ×; urine <0.5 for ≥12 h\n- **Stage 3**: ≥3 ×, or ≥354 µmol/L, or RRT; urine <0.3 for ≥24 h or anuria ≥12 h\n- ADQI: use both creatinine and urine output (creatinine alone misses ~**30%**)",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "What pitfalls affect AKI diagnosis after cardiac surgery, and how is AKD defined?",
+  "a": "- **Haemodilution** leaves creatinine below baseline, delaying diagnosis: measure preop in all\n- AKI within **7 days**; persisting beyond = **acute kidney disease**\n- TSRA uses RIFLE; STS database uses stage 3 (3 × baseline or RRT)\n- KDIGO 2026 draft (combining structural biomarkers) not final: 2012 staging stands",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is AKI after cardiac surgery and what are its consequences?",
+  "a": "- **20-70%** depending on definition (TSRA up to 30%; EACTS 5-40%)\n- RRT in **1-2%**\n- Mortality on RRT **40-70%**\n- ESKD **>3 ×** more likely after RRT for AKI",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "number"
+ },
+ {
+  "q": "What are the risk factors for AKI after cardiac surgery (ADQI 20)?",
+  "a": "- Patient: **CKD (strongest)**, age, frailty, sarcopenia, anaemia, proteinuria (+ diabetes, HTN, HF, female, PVD per TSRA)\n- Presentation: urgency, shock, recent contrast, ACEI/ARB, NSAIDs\n- Operation: bypass duration, clamping, **haematocrit <24%**, hyperthermic perfusion, transfusion, high-dose vasopressors, emboli, IABP\n- After: **venous congestion**/high CVP, low output, nephrotoxins\n- Biomarkers (TIMP-2 × IGFBP7, NGAL) in high-risk (2A)",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "complication"
+ },
+ {
+  "q": "Which AKI prevention measures does ADQI 20 recommend with grade 1?",
+  "a": "- Limit transfusion (**1A**)\n- Balanced crystalloid over saline (1B)\n- Avoid glucose swings (1B); glucose 7-10 mmol/L preferred over tight\n- **KDIGO bundle** in biomarker-positive high-risk (1B)\n- Stop ACEI/ARB before surgery (1C)\n- Low tidal volume ventilation (1C)",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which AKI prevention measures does ADQI 20 recommend against, and which have weaker support?",
+  "a": "- Avoid **HES** (1A)\n- Not recommended: statins, NAC, bicarbonate, levosimendan, dopamine (1A); **off-pump for kidney** (1A); **loop diuretics** (1B)\n- Weaker for: RIPC (2B), delay 24-72 h after contrast, volatile over propofol (RR 0.65), dexmedetomidine, preop IABP (2C), pulsatile bypass (2D)\n- Fenoldopam RCT (667) stopped for futility\n- EACTS 2024 (newer): NAC in CKD **IIb B** vs ADQI 1A against",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the PrevAKI trials of the KDIGO bundle show?",
+  "a": "- Bundle: avoid nephrotoxins, hold ACEI/ARB 48 h, monitor creatinine and UO, avoid hyperglycaemia 72 h, avoid contrast, PiCCO-guided optimisation\n- **PrevAKI** (276, TIMP-2 × IGFBP7 >0.3): AKI **55.1% vs 71.7%**; moderate/severe 29.7% vs 44.9%; no difference in RRT or MAKE\n- **Multicentre** (278): any AKI NS; moderate/severe **14.0% vs 23.9%**\n- Reduces milder AKI; **no trial shows fewer dialysis episodes or deaths**",
+  "sec": "Acute kidney injury after cardiac surgery: definition, risk and prevention",
+  "src": "ADQI 20 (Nadim, JAHA 2018); KDIGO 2012",
+  "tag": "trial"
+ },
+ {
+  "q": "How is established AKI managed after cardiac surgery?",
+  "a": "- Goals: stop progression, promote recovery, prevent recurrence\n- **Do not use** natriuretic peptides, fenoldopam, diuretics, dopamine or mannitol to treat AKI (**1C**)\n- TSRA: early oliguria usually low volume (fluid responsive) or low output (inotropes); persistent oliguria/anuria suggests ATN\n- Indications for RRT: fluid overload, hyperkalaemia, acidosis, uraemia\n- Continuous therapy if unstable (**1B**)",
+  "sec": "Acute kidney injury after cardiac surgery: management and timing of renal replacement therapy",
+  "src": "ADQI 20; TSRA ch. 118",
+  "tag": "decision"
+ },
+ {
+  "q": "What did ELAIN, AKIKI and STARRT-AKI show about timing of RRT?",
+  "a": "- **ELAIN** (231, ~47% cardiac surgery): early (8 h of stage 2) lower mortality; only 10% of delayed avoided RRT\n- **AKIKI** (620): mortality ~50% both; half of delayed never needed RRT\n- **STARRT-AKI** (3,019): 90-day death **43.9% vs 43.7%**; RRT 96.8% vs 61.8%\n- STARRT: dialysis-dependent at 90 days **10.4% vs 6.0%**; more adverse events\n- No survival gain from pre-emptive RRT; start for indication or persistent AKI, then promptly",
+  "sec": "Acute kidney injury after cardiac surgery: management and timing of renal replacement therapy",
+  "src": "ADQI 20 (ELAIN, AKIKI as reported); STARRT-AKI NEJM 2020 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "How common are serious GI complications after cardiac surgery and how lethal?",
+  "a": "- Elgharably (29,909): **3.5%**; mortality **14% vs 1.6%**\n- Marsoner (4,883): 2.9%, median day 8; 30-day mortality 23% vs 5.4%\n- Mesenteric ischaemia 0.33%, mortality **75%**\n- Pancreatitis 0.84% (0 deaths); acalculous cholecystitis 0.37% (17%); ileus 0.39% (26%); GI bleed 0.18% (22%)\n- Management: 51% conservative, 19% endoscopic/radiological, 30% operation",
+  "sec": "Gastrointestinal complications after cardiac surgery, including mesenteric ischaemia",
+  "src": "Elgharably 2021 (abstract); Marsoner 2019",
+  "tag": "number"
+ },
+ {
+  "q": "What predicts GI complications and death after cardiac surgery?",
+  "a": "- Marsoner: longer bypass (121 vs 109 min); after surgery MOF, AKI, pneumonia\n- Elgharably, mesenteric ischaemia death: CAD (OR 4.6), CABG (6.5), **re-exploration (12.1)**, **vasopressin (11.3)**\n- GI bleeding death: liver-pancreas-biliary disease (11.0), **bivalirudin (12.8)**\n- Pancreatitis: lipase >300 U/L; cholecystostomy as bridge",
+  "sec": "Gastrointestinal complications after cardiac surgery, including mesenteric ischaemia",
+  "src": "Elgharably 2021 (abstract); Marsoner 2019",
+  "tag": "complication"
+ },
+ {
+  "q": "What is non-occlusive mesenteric ischaemia and how common and lethal is it after cardiac surgery?",
+  "a": "- Severe intestinal hypoperfusion with **patent** mesenteric arteries: vasoconstriction (low output, vasoconstrictors, hypovolaemia) or raised IAP; ~15% of AMI\n- **0.4%** (Lim) to 1.7% after cardiac surgery\n- Mortality **70-75%** (Lim 1-year survival 27.5%)\n- Onset mean **day 8** (Lim); median day 14 (JCTS); often sedated/ventilated, pain masked",
+  "sec": "Gastrointestinal complications after cardiac surgery, including mesenteric ischaemia",
+  "src": "ESVS 2025 mesenteric guideline; Lim 2017; JCTS 2018 case-control",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the risk factors for NOMI after cardiac surgery?",
+  "a": "- Age (OR 1.16/year)\n- **VIS day 0**: OR 1.3 per 100; cut-off **400**\n- **Peak lactate** first 24 h: cut-off **5 mmol/L**\n- **Noradrenaline >0.1 µg/kg/min** (OR 130); prolonged ventilation (OR 18)\n- Also emergency/aortic surgery, ECMO, IABP, re-exploration, dialysis, PVD, IAP >12\n- Lactate that **won't clear** is the trigger; single lactate/D-dimer neither confirms nor excludes (ESVS IIIb C)",
+  "sec": "Gastrointestinal complications after cardiac surgery, including mesenteric ischaemia",
+  "src": "ESVS 2025 mesenteric guideline; Lim 2017; JCTS 2018 case-control",
+  "tag": "number"
+ },
+ {
+  "q": "What does ESVS 2025 recommend for diagnosis of mesenteric ischaemia?",
+  "a": "- Urgent **CT angiography**, arterial and venous phases, ≤1 mm slices, **whatever renal function** (**I, B**)\n- State suspicion on request (I, C)\n- Don't rely on single lactate or D-dimer (IIIb, C)\n- 24/7 open and endovascular centre (I, C)\n- Suspect NOMI in shock with poor bowel enhancement, wall thickening, pneumatosis, portal gas without SMA stenosis (IIa, C)",
+  "sec": "Gastrointestinal complications after cardiac surgery, including mesenteric ischaemia",
+  "src": "ESVS 2025 mesenteric guideline; Lim 2017; JCTS 2018 case-control",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is mesenteric ischaemia treated according to ESVS 2025?",
+  "a": "- Occlusive: **revascularise before resecting** (IIa, C); endovascular first for SMA occlusion (IIa, B)\n- After resection: no primary anastomosis, planned second look (IIa, C); antibiotics (I, C)\n- NOMI with abdominal compartment syndrome: **decompression laparotomy** (I, C)\n- Intra-arterial **papaverine** into SMA under heparin (IIb, C): 80 mg bolus then 30-60 mg/h for 24-72 h\n- Peritonism: don't delay laparotomy; ICG may help viability (IIb C)",
+  "sec": "Gastrointestinal complications after cardiac surgery, including mesenteric ischaemia",
+  "src": "ESVS 2025 mesenteric guideline; Lim 2017; JCTS 2018 case-control",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should feeding start in the ICU according to ESPEN 2023?",
+  "a": "- Every ICU patient >48 h at risk of malnutrition\n- Oral first if safe (GPP)\n- **EN within 48 h** if oral not possible (B)\n- **Early EN over early PN** (A)\n- No early full feeding: reach target over **3-7 days** (A)\n- Early EN also on ECMO, prone, diarrhoea (B)\n- PN within 3-7 days if EN contraindicated (B)",
+  "sec": "Nutrition and feeding in the cardiac ICU: ESPEN 2023",
+  "src": "Singer et al., ESPEN ICU nutrition guideline 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should enteral feeding be delayed or reduced in the ICU (ESPEN 2023)?",
+  "a": "- Delay: **uncontrolled shock**, unstable hypoxaemia/acidosis, active upper GI bleed, **bowel ischaemia**, gastric aspirate **>500 ml in 6 h** (B)\n- Shock controlled on pressors/inotropes: low-dose EN, watch for ischaemia (B)\n- No vasopressor dose threshold given\n- Cardiac ICU: intolerance, distension, rising lactate on high support → stop feed, look for NOMI",
+  "sec": "Nutrition and feeding in the cardiac ICU: ESPEN 2023",
+  "src": "Singer et al., ESPEN ICU nutrition guideline 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What route and prokinetic strategy does ESPEN 2023 recommend?",
+  "a": "- **Gastric** tube standard start (GPP); **continuous** not bolus (B)\n- **IV erythromycin** first-line prokinetic (B): 100-250 mg tds, stop after 3 days\n- Metoclopramide alternative (0)\n- **Post-pyloric** if intolerance persists (B) or high aspiration risk (GPP)",
+  "sec": "Nutrition and feeding in the cardiac ICU: ESPEN 2023",
+  "src": "Singer et al., ESPEN ICU nutrition guideline 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How much energy and protein does ESPEN 2023 recommend in the ICU?",
+  "a": "- Indirect calorimetry in ventilated (B)\n- Early: hypocaloric, **≤70%** of expenditure (B)\n- After day 3: **80-100%** (0)\n- Protein up to **1.3 g/kg/day**, built up (0)\n- Glucose ≤5 mg/kg/min; IV lipid ≤1.5 g/kg/day (GPP)\n- ELSO 2025 ECMO: 25 kcal/kg/day without calorimetry, <70% first 3 days, protein ≤1.3 g/kg/day",
+  "sec": "Nutrition and feeding in the cardiac ICU: ESPEN 2023",
+  "src": "Singer et al., ESPEN ICU nutrition guideline 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What does ESPEN 2023 recommend on glucose, electrolytes, refeeding and supplements?",
+  "a": "- **Insulin when glucose >10 mmol/L** (A)\n- Glucose 4-hourly for 2 days; K, Mg, PO4 daily in week 1\n- **Refeeding**: electrolytes 2-3 × daily; restrict energy 48 h then increase (B)\n- No routine enteral glutamine (B); **no parenteral glutamine** if unstable or liver/renal failure (A)\n- No high-dose antioxidants (A); daily trace elements with PN (B)",
+  "sec": "Nutrition and feeding in the cardiac ICU: ESPEN 2023",
+  "src": "Singer et al., ESPEN ICU nutrition guideline 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE TA49 recommend on ultrasound for central venous catheters, and what evidence supports it?",
+  "a": "- 2D US **preferred** for IJ insertion in adults and children, elective (1.1); considered in most circumstances (1.2); train to competence; **audio Doppler not recommended**\n- Adult IJ (7 RCTs): failed placement down **86%**; complications down **57%**; first-attempt failure down 41%; 1.5 fewer attempts\n- Landmark failure up to 35%; ~90 fewer arterial punctures/1,000\n- Landmark technique kept in training",
+  "sec": "Arterial and central venous cannulation: technique, ultrasound guidance and complications",
+  "src": "NICE TA49 (2002)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare internal jugular, subclavian and femoral central lines and their anatomy.",
+  "a": "- **IJ** (right preferred): US-friendly, compressible, low complications; anterolateral to carotid between SCM heads and clavicle\n- **Subclavian**: lower infection and thrombosis; pneumothorax, non-compressible; behind clavicle, anterior/superior to artery\n- **Femoral**: compressible, no pneumothorax; more thrombosis; CVP inaccurate; vein medial to artery (**NAVEL**)\n- Severe coagulopathy: INR >3 or platelets <20",
+  "sec": "Arterial and central venous cannulation: technique, ultrasound guidance and complications",
+  "src": "StatPearls Central venous catheter",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe ultrasound-guided Seldinger CVC insertion and its key safety checks.",
+  "a": "- Full sterile barrier; scan: vein compressible, carotid not\n- Head-down for neck/subclavian\n- Needle 45-90° under real-time view\n- Wire: resistance = out of vessel/looping; **ectopy = in RA**, withdraw; ~15 cm; **never let go**\n- **Confirm wire in vein (short and long axis) before dilating**\n- CXR for all IJ/subclavian; tip in SVC\n- Complications: arterial puncture, pneumothorax, arrhythmia, air embolism, haematoma, lost wire, CRBSI",
+  "sec": "Arterial and central venous cannulation: technique, ultrasound guidance and complications",
+  "src": "StatPearls Central venous catheter",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a radial arterial line placed, and how reliable is the Allen test?",
+  "a": "- Palpate 1-2 cm above wrist crease; needle **30-45°** until flashback, drop to ~10°, thread wire then cannula; US raises first-pass success\n- **Allen test**: colour back ≤5 s reassuring, but poor predictive value and observer disagreement; **colour Doppler more reliable**\n- Contraindications: infection, absent pulse/poor collaterals",
+  "sec": "Arterial and central venous cannulation: technique, ultrasound guidance and complications",
+  "src": "StatPearls Arterial lines; OpenAnesthesia arterial line complications",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of arterial lines and how are they prevented?",
+  "a": "- Temporary occlusion/spasm ~**57%**\n- CRBSI ~1.7/1,000 catheter days (central 2.7)\n- Dissection ~1%; radial pseudoaneurysm <0.1%\n- Axillary nerve injury 3.2%; brachial after cardiac surgery ~0.15%\n- Catheter failure 26% (reduced by US)\n- Prevention: chlorhexidine; dynamic US; no routine 7-day change; flush small volumes slowly",
+  "sec": "Arterial and central venous cannulation: technique, ultrasound guidance and complications",
+  "src": "StatPearls Arterial lines; OpenAnesthesia arterial line complications",
+  "tag": "complication"
+ },
+ {
+  "q": "What does the 2024 European VTE update recommend after cardiac surgery?",
+  "a": "- No significant bleeding risk: pharmacological prophylaxis between **6 and 24 h** (**1C**)\n- High-risk vascular (TAAA, AAA, TEVAR): consider within 24 h (2C)\n- **LMWH over UFH** (HIT commoner) (2B)\n- EACTS PBM 2024: LMWH as soon as safe (IIa B)",
+  "sec": "Venous thromboembolism prophylaxis after cardiac surgery: European 2024 update",
+  "src": "Samama et al., European peri-operative VTE guidelines 2024 (executive summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What ICU and mechanical VTE prophylaxis recommendations does the European 2024 update make?",
+  "a": "- Mechanical over none (1C); pharmacological over mechanical (1C); LMWH over UFH (1B)\n- **IPC over stockings** (2B); combined in selected (2B)\n- No routine anti-Xa monitoring (2C)\n- High thrombosis + high bleeding risk (first night): **IPC** (1C); very high: IPC + drug (1C)\n- Synthesis: IPC from ICU, LMWH from 6-24 h once drains quiet, continue to full mobilisation; watch platelets",
+  "sec": "Venous thromboembolism prophylaxis after cardiac surgery: European 2024 update",
+  "src": "Samama et al., European peri-operative VTE guidelines 2024 (executive summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does return to theatre for bleeding after cardiac surgery affect outcomes, and how much does delay matter?",
+  "a": "- More deaths, neurological, respiratory, kidney complications; longer stays\n- Biancari meta-analysis (557,923): 30-day death RR **3.27**\n- Death **5.1% if re-explored within 12 h vs 21.5% after 12 h**\n- Vivacqua: 8.5% vs 1.8%; Ruel: 12% vs 2.8%\n- Only Tambe found no excess (OR 1.08)\n- **Do not delay** the decision",
+  "sec": "ICVTS best evidence topics: bleeding, re-exploration and sternal closure",
+  "src": "Ali, Wallwork, Moorjani, ICVTS 2019 (BET)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do the BETs say about infection after emergency resternotomy and figure-of-eight sternal wires?",
+  "a": "- ICU resternotomy infection ~**5%**; extra antibiotics and iodine washout common but only uncontrolled series; full asepsis best practice\n- Survival to discharge **30% to 79%**\n- Figure-of-eight **not superior** to simple wires; peristernal simple wires resisted cutting through best (sheep)\n- DiMarco (978): major complications 0.9% with peristernal figure-of-eight",
+  "sec": "ICVTS best evidence topics: bleeding, re-exploration and sternal closure",
+  "src": "Yap et al., ICVTS 2008; Khasati et al., ICVTS 2004 (BETs)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does ESC 2026 define decompensated heart failure, and what is its prognosis?",
+  "a": "- **DHF replaces \"acute heart failure\"**: symptoms/signs severe enough to need urgent attention and new or more treatment (unplanned admission, emergency or clinic visit)\n- De novo or worsening known HF\n- Mortality **3-10% in hospital**, 20-30% at 1 year, >50% at 5 years\n- Readmission 35-44% within a year",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline (Køber, Adamo), section 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What natriuretic peptide thresholds does ESC 2026 use in suspected decompensated heart failure?",
+  "a": "- Rule-out: **NT-proBNP <300 pg/mL**, BNP <100, MR-proANP <120\n- Likely (age-related NT-proBNP): **>450** (<50 y), **>900** (50-74), **>1800** (>74)\n- NT-proBNP **>5000**: very high risk, admit\n- Echo for high NT-proBNP; lung US for congestion",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline (Køber, Adamo), section 7",
+  "tag": "number"
+ },
+ {
+  "q": "What are the four presentations of decompensated heart failure in ESC 2026?",
+  "a": "- **Left-sided**: gradual congestion; diuretics\n- **Right-sided**: high RV/RA pressures, systemic congestion, TR; exclude PE and RV infarct; fluid optimisation, diuretics, inotropes/MCS\n- **Acute pulmonary oedema**: distress, RR >25, mainly fluid **redistribution**; ventilatory support, vasodilators if SBP >110, modest diuretics\n- **Cardiogenic shock**: critical hypoperfusion; inotropes, vasopressors, MCS; Shock Team\n- Hypoperfusion ≠ hypotension",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline (Køber, Adamo), section 7",
+  "tag": "classification"
+ },
+ {
+  "q": "How does ESC 2026 define and stage cardiogenic shock?",
+  "a": "- SHARC: cardiac disorder causing sustained clinical and biochemical tissue hypoperfusion; **no BP cut-off** (normotensive shock exists, better prognosis)\n- Biochemical: lactate **>2 mmol/L**, supported by AKI or liver injury\n- SCAI: A at risk; B pre-shock (relative hypotension/tachycardia, no hypoperfusion); C classic (needs inotrope/pressor/MCS); D deteriorating; E extremis (incl. CPR)",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline (Køber, Adamo), section 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the three phases of in-hospital DHF care and the acute causes to look for?",
+  "a": "- 1 Initial: treat life threats, find cause, stabilise, decongest\n- 2 Stabilisation: full decongestion, oral diuretics, start/optimise FMT\n- 3 Pre-discharge: exclude residual congestion, optimise FMT, devices, iron (AFFIRM-AHF)\n- **CHAMPIT**: ACS, Hypertensive emergency, Arrhythmia, Mechanical cause, PE, Infection, Tamponade\n- Shock Team early if MCS possible (**I C**); intensive FMT uptitration (STRONG-HF) **I, B2**",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline (Køber, Adamo), section 7",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC 2026 recommend on oxygen, ventilation and diuretics in decompensated HF?",
+  "a": "- O2 for SpO2 **<90%** or PaO2 <60, not routinely (I, C)\n- Intubation for persistent failure despite O2/NIV (I, C)\n- **NIV** early for distress (IIa, B2)\n- **IV loop diuretic** for all with fluid overload (**I, A**)\n- Add **acetazolamide or HCTZ** (IIa, B1), replacing 2021 loop+thiazide\n- Urinary sodium-guided diuretics (IIb, B1); **in-hospital SGLT2i** (I, B1)",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 2 (treatment)",
+  "src": "ESC 2026 heart failure guideline, Recommendation Table 9",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2026 recommend on vasodilators, inotropes, vasopressors and opiates in DHF and shock?",
+  "a": "- IV vasodilator if SBP **>110** (IIb, C)\n- Inotrope if SBP **<90** with hypoperfusion despite fluid (IIb, C)\n- **Noradrenaline** preferred vasopressor in shock (IIb, C)\n- **No routine opiates** (III, C)\n- Intubation criteria: arrest, falling consciousness, PaO2 <60, PaCO2 >50, pH <7.35 despite NIV, instability, airway protection",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 2 (treatment)",
+  "src": "ESC 2026 heart failure guideline, Recommendation Table 9",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is decongestion dosed and assessed in ESC 2026?",
+  "a": "- Furosemide **40 mg IV** if naive; **twice usual oral dose** if on loop\n- Adequate response: urinary sodium **≥70 mmol/L at 2 h** or UO **≥100 mL/h** over 6 h\n- Inadequate: double dose or add non-loop; max ~**600 mg/day** (1000 in severe CKD)\n- <3 L at 24 h still congested: escalate day 2\n- Acetazolamide 500 mg IV (ADVOR); HCTZ by eGFR (CLOROTIC); neither improved hard outcomes",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 2 (treatment)",
+  "src": "ESC 2026 heart failure guideline, Recommendation Table 9",
+  "tag": "drug"
+ },
+ {
+  "q": "What does the evidence say about inotropes and vasopressors in cardiogenic shock (ESC 2026)?",
+  "a": "- **No inotrope has proven mortality benefit** (Cochrane); milrinone ≈ dobutamine (RCT)\n- Levosimendan or PDE-III may suit patients on beta-blockers\n- Noradrenaline first: dopamine caused more arrhythmias; lower mortality with noradrenaline in cardiogenic subgroup\n- Adrenaline vs noradrenaline in infarct shock: **more refractory shock with adrenaline**\n- Vasopressin unstudied; target MAP undefined",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 2 (treatment)",
+  "src": "ESC 2026 heart failure guideline, Recommendation Table 9",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ESC 2026 recommend on temporary MCS in shock?",
+  "a": "- Shock Team **I C**\n- **Microaxial pump in selected STEMI shock IIa B1**\n- Any temporary MCS in **unselected** infarct shock **III B1**\n- **IABP in unselected shock III B1**\n- Post-MI mechanical complications as bridge IIa C; HF instability as bridge IIa C",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 2 (treatment)",
+  "src": "ESC 2026 heart failure guideline, Recommendation Table 9",
+  "tag": "guideline"
+ },
+ {
+  "q": "What haemodynamic management does the EACTS 2025 protected cardiac surgery consensus advise?",
+  "a": "- Vasoplegia: **noradrenaline or vasopressin** first; refractory angiotensin II, methylene blue, hydroxocobalamin\n- Low output: **inodilators** (dobutamine, milrinone); levosimendan named\n- Fluids: euvolaemia; **negative balance from 24-36 h** after bypass; albumin preferred; avoid HES and gelatin\n- PPV helps weak LV, harms weak RV; inhaled vasodilators for RV",
+  "sec": "Temporary support on the ICU after protected cardiac surgery: EACTS 2025 consensus (haemodynamics, anticoagulation, weaning)",
+  "src": "Lorusso et al., EACTS protected cardiac surgery consensus, EJCTS 2026 (no classes)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is LV unloading and RV failure handled on VA-ECLS after cardiac surgery?",
+  "a": "- Poor unloading → LV pressure up, lung congestion\n- First **low-dose inotrope and antihypertensive** to restore ejection and AV opening\n- Then **IABP, microaxial pump or surgical LV vent**\n- Echo for LV size, AV opening, congestion\n- RV or biventricular failure: dual-lumen cannula or RV-mAFP",
+  "sec": "Temporary support on the ICU after protected cardiac surgery: EACTS 2025 consensus (haemodynamics, anticoagulation, weaning)",
+  "src": "Lorusso et al., EACTS protected cardiac surgery consensus, EJCTS 2026 (no classes)",
+  "tag": "decision"
+ },
+ {
+  "q": "What anticoagulation targets does the EACTS 2025 consensus give for VA-ECLS after cardiac surgery?",
+  "a": "- Start only once **bleeding controlled**, volume stable, transfusion stopped\n- Early VA-ECLS: low intensity **ACT 140-160 s or aPTT 40-50 s**\n- During weaning: **aPTT 50-70 s or anti-Xa 0.3-0.6**\n- Direct thrombin inhibitor as alternative\n- Keep flow and washout through LV and atrium (thrombus prevention)",
+  "sec": "Temporary support on the ICU after protected cardiac surgery: EACTS 2025 consensus (haemodynamics, anticoagulation, weaning)",
+  "src": "Lorusso et al., EACTS protected cardiac surgery consensus, EJCTS 2026 (no classes)",
+  "tag": "number"
+ },
+ {
+  "q": "How is temporary MCS weaned after cardiac surgery?",
+  "a": "- Reduce flow gradually; watch haemodynamics, organ function, echo\n- Echo goals: **LVEF ≥25-30%**, **LVOT VTI ≥12 cm**, no worse MR/TR/AR\n- EACTS/STS/AATS also: MAP ≥65 on VIS <10, **PAPi >0.9**\n- Cannot wean: durable MCS, transplant or palliation",
+  "sec": "Temporary support on the ICU after protected cardiac surgery: EACTS 2025 consensus (haemodynamics, anticoagulation, weaning)",
+  "src": "Lorusso et al., EACTS protected cardiac surgery consensus, EJCTS 2026 (no classes)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications and contraindications for a pulmonary artery catheter?",
+  "a": "- Indications: PH assessment; **shock of unclear cause**; volume in severe shock; tamponade/constriction; right-sided valve disease, shunts; low output after cardiac surgery\n- Absolute: infected site; **RVAD**; no consent\n- Relative: **LBBB** (catheter can cause RBBB → CHB; pacing ready)\n- No Swan-Ganz in paediatric cardiac surgery",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the PA catheter's ports and the preferred insertion route.",
+  "a": "- 110 cm, marks every 10 cm, 4-8 F\n- Proximal (RA/CVP) port ~**30 cm**; distal PA port at tip; thermistor ~**4 cm** from tip; balloon **1.5 ml** air\n- **Right IJ** preferred (straightest route); LITFL order: R IJ, L subclavian, R subclavian, L IJ\n- Zero and level at phlebostatic axis (~5 cm below sternal angle): too high reads low",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "anatomy"
+ },
+ {
+  "q": "At what depths and with what traces does a PA catheter pass from the right IJ?",
+  "a": "- Advance to 20 cm before inflating; **balloon up going forward, down coming back**\n- **RA ~20 cm**: low a and v waves, 0-10 mmHg\n- **RV 30-35 cm**: tall square systolic, diastolic near 0; 15-28 systolic\n- **PA 40-45 cm**: **diastolic steps up**, systolic unchanged, dicrotic notch\n- **Wedge ~50 cm**: damped a and v, 5-12 mmHg; add ~5 cm from left IJ",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you troubleshoot PA catheter passage and read the wedge correctly?",
+  "a": "- No RV trace by 40-45 cm or PA by 50-55 cm: deflate, pull to 20 cm, retry\n- Tricuspid: anticlockwise rotation, head-down; pulmonary valve: head-up 15-20°, rotate right\n- Wedge at **end-expiration**, always below mean PA\n- Reflects LAP only in **West zone 3**; absent waves, big swings, PA diastolic above wedge suggest zone 1-2\n- Inflate ≤4 breaths; wedged catheter gives falsely high SvO2",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of PA catheterisation (PAC-Man data)?",
+  "a": "- PAC-Man: 46 of 486 insertions, none fatal: haematoma 17, arterial puncture 16, arrhythmia 16, pneumothorax 2\n- Ectopy; **RBBB** (6%, dangerous with LBBB)\n- Knotting; pulmonary infarction (prolonged inflation, distal migration)\n- PA rupture\n- Late: thrombosis, infection, endocarditis\n- RVOT obstruction (gradient ≥25) in up to 4% of cardiac surgical patients",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "complication"
+ },
+ {
+  "q": "How common is PA rupture from a PA catheter, who is at risk and how does it present?",
+  "a": "- **0.1-0.8%**; mortality **45-60%** (StatPearls 30-70%)\n- Risks: **age >60, female, PH, anticoagulation, steroids, hypothermia**, over-insertion\n- Mechanisms: overinflation, eccentric inflation, peripheral wedging, distal migration; don't re-inflate after migration\n- **Haemoptysis/blood in ETT in 86%**; in cardiac surgery often after bypass at protamine; false aneurysms right-sided 90%",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the management drill for PA catheter-induced pulmonary artery rupture?",
+  "a": "1. Ventilation first; minor: suction\n2. Major: **isolate the bleeding lung** (DLT or blocker; bronchoscopy for side)\n3. PEEP and recruitment for good lung\n4. Reduce pulmonary flow; **back on bypass** in theatre\n5. Partial reversal: small protamine to ACT 150-200 s, platelets, plasma\n6. Definitive: **coil embolisation** (48%)\n7. Rebleeding 45%: image for false aneurysm\n- Prevent: **pull back 3-5 cm before bypass**",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "StatPearls PA catheterisation; J Clin Monit Comput 2021; TSRA ch. 47, 116",
+  "tag": "decision"
+ },
+ {
+  "q": "What did PAC-Man show and what is the current role of the PA catheter?",
+  "a": "- 1,041 adults, 65 UK ICUs, no protocol: hospital mortality **68% vs 66%** (HR 1.09); no difference in stay\n- \"No clear evidence of benefit or harm\"; criticisms: no protocol, late complications not counted\n- ESC 2026: no recommendation for/against in shock; RHC I C in advanced HF work-up\n- SCAI: recommended in shock; EACTS bypass: selected cases IIa\n- Value is diagnostic: RV failure, PH, unclear shock, MCS",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "Harvey et al., Lancet 2005 (PAC-Man); ESC 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the key renal blood flow and filtration numbers?",
+  "a": "- RBF ~**20% of CO** (~1 L/min); Evans: about a quarter\n- RPF by PAH clearance; RBF = RPF ÷ (1 − Hct)\n- **Filtration fraction = GFR ÷ RPF ≈ 20%**\n- Autoregulation **MAP 80-180 mmHg**\n- Renal O2 use mostly for **sodium reabsorption**; basal only ~15%",
+  "sec": "Renal physiology for the surgical and critical-care patient: blood flow, autoregulation, GFR and the kidney on bypass",
+  "src": "StatPearls Renal blood flow; Evans et al., Acta Physiol",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does the kidney autoregulate, and what forces govern GFR?",
+  "a": "- **Myogenic**: afferent stretch → constriction\n- **Tubuloglomerular feedback**: macula densa senses flow/sodium; more delivery → ATP, afferent constriction, less renin\n- Outside 80-180 mmHg, flow follows pressure\n- GFR = Kf × [(Pgc − Pbs) − (πgc − πbs)]\n- Barrier: fenestrated endothelium, basement membrane, podocytes; size and **charge** selective",
+  "sec": "Renal physiology for the surgical and critical-care patient: blood flow, autoregulation, GFR and the kidney on bypass",
+  "src": "StatPearls Renal blood flow; Evans et al., Acta Physiol",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do afferent and efferent arteriolar changes and drugs affect GFR and filtration fraction?",
+  "a": "- Afferent constriction: GFR and RPF fall, FF unchanged\n- **Efferent constriction (angiotensin II)**: GFR rises, FF rises\n- **ACEI/ARB** remove efferent support → GFR falls in low flow (hence hold 48 h in KDIGO bundle)\n- **NSAIDs** remove prostaglandin afferent dilatation → GFR falls\n- Dehydration: GFR falls, FF rises; obstruction: both fall",
+  "sec": "Renal physiology for the surgical and critical-care patient: blood flow, autoregulation, GFR and the kidney on bypass",
+  "src": "StatPearls Renal blood flow; Evans et al., Acta Physiol",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why is the renal medulla most vulnerable to hypoxia?",
+  "a": "- Vasa recta from juxtamedullary efferents: **low flow**, sparse capillaries, arteriovenous O2 shunting\n- **Medullary thick ascending limbs** reabsorb much sodium: high O2 demand at edge of vascular bundles\n- Human AKI damage commonest in **outer medulla**\n- Proposed spiral: hypoxic TAL → more sodium to macula densa → TGF lowers GFR and medullary O2 further",
+  "sec": "Renal physiology for the surgical and critical-care patient: blood flow, autoregulation, GFR and the kidney on bypass",
+  "src": "StatPearls Renal blood flow; Evans et al., Acta Physiol",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does cardiopulmonary bypass do to renal oxygenation?",
+  "a": "- **Haemodilution** blunts autoregulation; renal O2 delivery fell ~20% despite maintained flow\n- **Low pump flow**: RBF fell ~40%, no autoregulation; consistently linked to AKI\n- Raising pump flow helped more than raising MAP with vasopressor (animals)\n- **Rewarming**: worst medullary hypoxia (PO2 <5 mmHg)\n- **Noradrenaline** dropped cortical and medullary PO2 with little RBF change (sheep); vasopressin preserved tissue PO2",
+  "sec": "Renal physiology for the surgical and critical-care patient: blood flow, autoregulation, GFR and the kidney on bypass",
+  "src": "StatPearls Renal blood flow; Evans et al., Acta Physiol",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the viva line on the kidney and bypass, and what interventions have been tested?",
+  "a": "- Autoregulates 80-180 mmHg but medulla lives near hypoxia even with normal total flow\n- On bypass: haemodilution and low flow cut delivery; rewarming raises demand; noradrenaline drops medullary PO2\n- **A normal MAP does not guarantee a well-oxygenated kidney**\n- Off-pump: less early AKI, no benefit at 1 year; hypothermia no benefit; RIPC inconsistent",
+  "sec": "Renal physiology for the surgical and critical-care patient: blood flow, autoregulation, GFR and the kidney on bypass",
+  "src": "StatPearls Renal blood flow; Evans et al., Acta Physiol",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare the hepatic artery and portal vein contributions to liver blood flow and oxygen.",
+  "a": "- **Hepatic artery**: ~30% of flow, **40-50% of O2**, sat 98%; high pressure; **autoregulates**; alpha, beta, dopaminergic receptors\n- **Portal vein**: ~70% of flow, 50-60% of O2, sat ~85% (75% when gut active); low pressure, valveless; **cannot autoregulate**; alpha only\n- Total ~**1.5 L/min**, 20-25% of CO\n- Liver holds ~30 mL/100 g; up to half mobilised in hypovolaemia",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Katawala (WFSA); OpenAnesthesia; LITFL; Patel BJA Educ 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the hepatic arterial buffer response, and what reduces hepatic blood flow?",
+  "a": "- Portal flow falls → **hepatic artery dilates** (adenosine); buffers up to **60%** fall\n- Reduce portal flow: adrenaline, angiotensin II, vasopressin, raised PCO2\n- Venous outflow dependence: **PPV, tamponade, haemorrhage, right heart failure** reduce flow\n- Sinusoids ~2 mmHg; NO keeps portal pressure low\n- Splanchnic bed holds 20-30% of blood volume",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Katawala (WFSA); OpenAnesthesia; LITFL; Patel BJA Educ 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "What liver synthetic and metabolic functions matter perioperatively?",
+  "a": "- Nearly all clotting factors; **II, VII, IX, X need vitamin K**; cholestasis reduces vitamin K absorption\n- Albumin (oncotic pressure)\n- Gluconeogenesis; **hypoglycaemia** in acute liver failure\n- **Lactate clearance**\n- Bilirubin conjugation by glucuronidation\n- Bile ~1 L/day (vitamins A, D, E, K)",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Katawala (WFSA); OpenAnesthesia; LITFL; Patel BJA Educ 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does the liver handle drugs relevant to cardiac anaesthesia?",
+  "a": "- Phase I (P450 oxidation, reduction, hydrolysis); Phase II (glucuronidation, sulphation, acetylation)\n- Volatile metabolism: halothane 25%, sevoflurane 3%, isoflurane 0.2%, desflurane 0.02%\n- Morphine, pethidine, fentanyl: sphincter of Oddi spasm\n- Amide local anaesthetics accumulate in liver failure or low flow",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Katawala (WFSA); OpenAnesthesia; LITFL; Patel BJA Educ 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "How does the liver behave after cardiac surgery, and how is dysfunction worked up?",
+  "a": "- Mild enzyme rise common, peak **day 3**; hyperbilirubinaemia ~**25%** (haemolysis, impaired function)\n- **Shock liver**: long bypass, RV dysfunction, pre-existing disease\n- Acute liver failure: lactic acidosis, coagulopathy, instability, hypothermia, **hypoglycaemia**\n- Work-up: haemolysis screen, echo for RV, RUQ US with hepatic Doppler, hepatitis serology; supportive",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Katawala (WFSA); OpenAnesthesia; LITFL; Patel BJA Educ 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "How does the splanchnic circulation behave in low-output states?",
+  "a": "- Flow 10-20% of CO at rest, up to 35% after a meal\n- O2 extraction 5-10% at rest; up to **80%** when MAP lowered (dogs)\n- **Weak autoregulation**: gut defends by extracting more O2\n- Alpha-1 sharply cuts flow\n- **Villus countercurrent**: tip most vulnerable\n- Ischaemia usually needs **two of three** main arteries occluded\n- Viva: splanchnic bed given up early; portal vein can't autoregulate",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Katawala (WFSA); OpenAnesthesia; LITFL; Patel BJA Educ 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does the Fifth Universal Definition define procedure-related MI, and which procedures does it cover?",
+  "a": "- MI caused by a **coronary complication of a cardiac procedure within 30 days** (30 days arbitrary)\n- Covers angiography ± PCI, structural interventions, ablation, open or minimally invasive surgery incl. CABG and valve\n- Same criteria for percutaneous and surgical\n- Unrelated MI within 30 days = primary or secondary\n- After 30 days (late graft failure, restenosis) = **primary MI**",
+  "sec": "Procedure-related MI after cardiac surgery: the Fifth Universal Definition (2026) read in full",
+  "src": "Mills et al., Fifth UDMI 2026, Eur Heart J (full text, section 7.2.3, Box 5)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the three steps of Box 5 for procedure-related MI?",
+  "a": "- **Considered**: suspected complication within 30 days + acute injury + ≥1 of ischaemic symptoms, ischaemic ECG change, new Q waves, unexplained deterioration under sedation\n- **Likely**: troponin still rising, **>5 × URL at 6 h** after intervention or **>35 × URL at 24 h** after surgery\n- **Confirmed**: angiographic complication (after surgery: graft failure or coronary impingement) or new RWMA/viability loss in that territory; **both** if intraprocedural or for acute MI",
+  "sec": "Procedure-related MI after cardiac surgery: the Fifth Universal Definition (2026) read in full",
+  "src": "Mills et al., Fifth UDMI 2026, Eur Heart J (full text, section 7.2.3, Box 5)",
+  "tag": "classification"
+ },
+ {
+  "q": "How should troponin be interpreted after cardiac surgery under the Fifth Definition?",
+  "a": "- Injury \"ubiquitous\"; size depends on length and complexity; **no single threshold**: imaging decides\n- 5 × and 35 × thresholds tell you **when to image**, not diagnose; sensitivity/NPV unknown\n- Pre-procedure troponin useful\n- Rise between **6 and 24 h** more likely with new loss of viability on CMR\n- 97.5% exceed 10 × URL; ~218 × linked to death",
+  "sec": "Procedure-related MI after cardiac surgery: the Fifth Universal Definition (2026) read in full",
+  "src": "Mills et al., Fifth UDMI 2026, Eur Heart J (full text, section 7.2.3, Box 5)",
+  "tag": "number"
+ },
+ {
+  "q": "How did type 5 MI (2018) change to procedure-related MI (2026)?",
+  "a": "- Window **48 h → 30 days**\n- Troponin **>10 × diagnostic → >35 × at 24 h only prompts imaging**\n- Supporting evidence: Q waves/occlusion/viability → angiographic complication and/or new RWMA/viability loss\n- **Q waves alone with rising troponin: could count → not sufficient**\n- PCI and surgery: different thresholds → same criteria\n- Under sedation, sudden pulmonary oedema, hypotension, tachycardia or VA may be the only signs",
+  "sec": "Procedure-related MI after cardiac surgery: the Fifth Universal Definition (2026) read in full",
+  "src": "Mills et al., Fifth UDMI 2026, Eur Heart J (full text, section 7.2.3, Box 5)",
+  "tag": "viva"
+ },
+ {
+  "q": "How does the Fifth Universal Definition define MI and myocardial injury?",
+  "a": "- MI: **acute myocardial injury** plus ≥1 of ischaemic symptoms/ECG change/Q waves; imaging acute coronary pathology; new loss of viability or RWMA\n- Acute injury: rise/fall of troponin with ≥1 value above **sex-specific 99th centile URL**\n- Chronic injury: ≥2 values above URL in stable setting; serial change **<20%** suggests chronic\n- Halving eGFR roughly doubles baseline troponin; chronic injury up to 5 × commoner with troponin T",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 1: injury, the three clinical types and how the old types map",
+  "src": "Fifth UDMI 2026 (Global Heart co-publication, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do the Fourth Definition types map onto the Fifth?",
+  "a": "- **Type 1 → Primary MI**: any acute coronary pathology (atherothrombosis, SCAD, embolism, spasm) + restenosis/stent thrombosis/graft failure >30 days\n- **Type 2 → split**: dissection, embolism, spasm to primary; **secondary MI** = supply-demand from another illness, needs objective confirmation\n- **Type 3 removed**\n- **Types 4a-c and 5 → procedure-related MI**, one set of criteria\n- Why: type 2 mixed diseases; 5 × and 10 × arbitrary; URLs differ between assays",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 1: injury, the three clinical types and how the old types map",
+  "src": "Fifth UDMI 2026 (Global Heart co-publication, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are primary and secondary MI confirmed in the Fifth Definition?",
+  "a": "- **Primary** likely: injury + symptoms, ischaemic ECG or Q waves; confirmed by imaging acute coronary pathology or new RWMA; think SCAD in women <50 and pregnancy; CMR with unobstructed arteries\n- **Secondary**: injury + another acute condition + ischaemia signs; confirmed by obstructive disease **≥70%** (or ≥50% flow-limiting) without acute pathology, or new RWMA\n- Tachyarrhythmia commonest trigger; unconfirmed → acute myocardial injury",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 1: injury, the three clinical types and how the old types map",
+  "src": "Fifth UDMI 2026 (Global Heart co-publication, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the Fifth Definition handle sudden death, silent MI, unstable angina and MINOCA?",
+  "a": "- **Sudden death**: no longer type 3; unspecified MI; autopsy encouraged (graft occlusion within 30 days confirms procedure-related)\n- **Silent MI**: confirm with LGE on CMR; ~1 in 5 over 70\n- **Unstable angina**: CCS 3-4 with serial troponin negative\n- **MINOCA**: now \"myocardial injury\" with non-obstructive arteries; CMR within 2 weeks; MI in 22-27%\n- ICD-11: BA41.0 STEMI, BA41.1 NSTEMI; sixth character C = complication of open cardiac surgery within 30 days",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 1: injury, the three clinical types and how the old types map",
+  "src": "Fifth UDMI 2026 (Global Heart co-publication, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ECG criteria for STEMI, ST depression, T inversion and pathological Q waves in the Fifth Definition?",
+  "a": "- New J-point elevation in 2 contiguous leads: V2-V3 **≥2.5 mm men <40**, **≥2 mm men ≥40**, **≥1.5 mm women**; ≥1 mm other leads\n- ST depression ≥0.5 mm horizontal/downsloping\n- T inversion ≥1 mm\n- Q wave ≥40 ms and/or ≥25% of R in 2 contiguous leads\n- After cardiac surgery ST/T change common (pericarditis, air, electrolytes): compare with preop ECG and image",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 2: ECG criteria, troponin after cardiac surgery, imaging and special situations",
+  "src": "Fifth UDMI 2026 (Global Heart, sections 12-20)",
+  "tag": "number"
+ },
+ {
+  "q": "What ECG patterns indicate MI with LBBB, posterior, RV infarction and occlusion without classic ST elevation?",
+  "a": "- **Sgarbossa**: concordant STE ≥1 mm; ST depression ≥1 mm V1-V3; discordant STE ≥5 mm (modified: ST/S ratio 0.25)\n- **Posterior**: ST depression ≥1 mm V1-V3, confirmed by elevation V7-V9\n- **RV**: ST elevation V3R-V6R\n- Occlusion equivalents: hyperacute T, **de Winter**, **Wellens**, diffuse ST depression with aVR elevation\n- Up to **1 in 4** NSTEMI have an occluded culprit",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 2: ECG criteria, troponin after cardiac surgery, imaging and special situations",
+  "src": "Fifth UDMI 2026 (Global Heart, sections 12-20)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the Fifth Definition say about troponin kinetics and troponin after cardiac surgery?",
+  "a": "- Sex-specific URL; female hs-TnT limit ~half male\n- Rises in 2-3 h, peaks 12-24 h; URL ~90% sensitive overall, ~70% within 3 h\n- After surgery: raised in all; usual peak **3-12 h**; **later peak (12-24 h) suggests complication**\n- After PCI for stable disease ~half exceed URL\n- Interference: haemolysis and biotin lower; clots, heterophile antibodies, macrotroponin raise",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 2: ECG criteria, troponin after cardiac surgery, imaging and special situations",
+  "src": "Fifth UDMI 2026 (Global Heart, sections 12-20)",
+  "tag": "number"
+ },
+ {
+  "q": "What imaging does the Fifth Definition recommend in suspected MI, including after surgery?",
+  "a": "- Invasive angiography reference; OCT/IVUS when no culprit (~14% NSTEMI)\n- Echo: windows poor after surgery → contrast echo or CMR\n- CMR early after surgery limited by drains and wires\n- **CTCA assesses graft patency** in suspected procedure-related MI\n- CMR stages: oedema; necrosis; microvascular obstruction; haemorrhage",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 2: ECG criteria, troponin after cardiac surgery, imaging and special situations",
+  "src": "Fifth UDMI 2026 (Global Heart, sections 12-20)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the Fifth Definition say about troponin in heart failure, CKD, critical illness, non-cardiac surgery and TAVI?",
+  "a": "- Acute HF: up to **90%** troponin T above URL, mostly injury\n- CKD: troponin T raised 70% vs 24%; MI 24% vs 11%\n- Critical illness: ~40% injury with ischaemic ECG; Takotsubo ~1.5%\n- Non-cardiac surgery: injury ~1 in 8; MINS ~**8-fold** 30-day mortality; take preop troponin\n- TAVI: injury 66-100%; MI up to 5.6%; biomarkers alone must not define procedure-related MI",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 2: ECG criteria, troponin after cardiac surgery, imaging and special situations",
+  "src": "Fifth UDMI 2026 (Global Heart, sections 12-20)",
+  "tag": "number"
+ },
+ {
+  "q": "What does ERC/RCUK 2025 say about arrest after cardiac surgery, and how does it update the older ERC wording?",
+  "a": "- Confirm arrest by signs and pulseless waveforms; consider **ultrasound** for reversible causes\n- Up to **3 consecutive shocks** for VF/pVT\n- Pause pacing to look for VF; pace at max output for asystole/bradycardia\n- **Resternotomy within 5 min, up to 10 days**; internal massage once open\n- IV adrenaline reduced to **0.05-0.1 mg** (older ERC 2015: \"caution against 1 mg\")\n- Consider **ECPR** for prolonged resuscitation or after minimally invasive surgery",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ERC/RCUK 2025 (RCUK pages, paraphrased; no classes); older ERC 2015 via TSRA ch. 124",
+  "tag": "guideline"
+ },
+ {
+  "q": "What new HIT, postoperative AF and AKI guidance should be checked against the critical care notes?",
+  "a": "- **AATS 2026 HIT**: HIT ~1% of cardiac operations; **biphasic** platelet fall (recovery ~day 4, second fall days 5-7) → 4Ts, stop heparin, test; immunoassay false positives **60-80%** after cardiac surgery (not graded)\n- **STS 2026 POAF**: anticoagulation **IIb**, individualised, not routine\n- **KDIGO 2026 draft**: biomarker-based definitions and AKD framework; not final, 2012 stands",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "AATS 2026 HIT consensus (abstract/news); STS 2026 POAF (secondary); KDIGO 2026 draft",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do PADIS 2025, Surviving Sepsis 2026 and RCUK 2025 LVAD guidance add for the cardiac ICU?",
+  "a": "- PADIS 2025: **dexmedetomidine over propofol** where light sedation/less delirium the priority (conditional); melatonin suggested; no recommendation on antipsychotics\n- SSC 2026: NEWS/MEWS/SIRS over qSOFA alone; antimicrobials within **1 h** in septic shock; prolonged beta-lactam infusion strong; MAP ~65 (60-65 if ≥65 y)\n- RCUK 2025 LVAD: troubleshoot device first; single rescuer may delay CPR up to 2 min",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "SCCM PADIS 2025; ELSO 2025 nutrition; Surviving Sepsis 2026 (secondary); RCUK/AHA 2025 LVAD",
+  "tag": "guideline"
+ },
+ {
+  "q": "How common is arrest after cardiac surgery, what are the commonest reversible causes, and what does protocolised practice achieve?",
+  "a": "- Postoperative arrest **0.7-8%** with a trained team\n- **VF (25-50%) and tamponade**\n- Protocolised team practice **halves time to chest reopening** and reduces resternotomy complications\n- CSU-ALS should replace ACLS for the **first 10 days**; after that consultant decides resternotomy",
+  "sec": "Cardiac surgical unit advanced life support (CSU-ALS) and resuscitation after cardiotomy (TSRA ch. 124)",
+  "src": "TSRA Review 3rd ed. ch. 124 (Morton, Dunning)",
+  "tag": "number"
+ },
+ {
+  "q": "How is arrest recognised after cardiac surgery according to CSU-ALS?",
+  "a": "- Multimodal: loss of pulsatility on arterial line, PA catheter and CVP together: **don't feel for a pulse, call the arrest**\n- PEA: rapid fall in **ETCO2** and waveforms with continuing ECG activity\n- Without multiple waveforms: central pulse check **≤10 s** while reading ECG",
+  "sec": "Cardiac surgical unit advanced life support (CSU-ALS) and resuscitation after cardiotomy (TSRA ch. 124)",
+  "src": "TSRA Review 3rd ed. ch. 124 (Morton, Dunning)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the rates of CPR injuries that justify delaying compressions after cardiac surgery?",
+  "a": "- Pericardial injury **8.9%**\n- Conduction system injury **10%**\n- Sternal fracture **15%**\n- Rib fracture **32%**\n- Also myocardial laceration, prosthetic valve dehiscence, chamber rupture\n- Hence electricity first; up to **1 min** before CPR",
+  "sec": "Cardiac surgical unit advanced life support (CSU-ALS) and resuscitation after cardiotomy (TSRA ch. 124)",
+  "src": "TSRA Review 3rd ed. ch. 124 (Morton, Dunning)",
+  "tag": "number"
+ },
+ {
+  "q": "What drug recommendations does CSU-ALS make for arrest after cardiac surgery, and why?",
+  "a": "- Stop all infusions early (errors cause arrests; sedatives vasodilate)\n- **Adrenaline**: only very low boluses **100-300 micrograms** by experienced clinician (O2 demand, thrombosis, hypertension and bleeding after ROSC)\n- **Atropine** not recommended (pacing better)\n- **Amiodarone 300 mg** after 3 failed shocks; further **150 mg**\n- **Lidocaine 1 mg/kg**\n- Effective CPR: systolic 60 on arterial line; can't achieve → open immediately",
+  "sec": "Cardiac surgical unit advanced life support (CSU-ALS) and resuscitation after cardiotomy (TSRA ch. 124)",
+  "src": "TSRA Review 3rd ed. ch. 124 (Morton, Dunning)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ISHLT 2023 monitoring and haemodynamic targets early after durable LVAD?",
+  "a": "- Continuous invasive monitoring of filling, arterial pressure, CO (**I, C**)\n- Swan-Ganz for CO, SvO2, PAP, PVR (I, C)\n- Drugs to keep **CI >2.2** and **MAP 75-90 mmHg** (I, C)\n- Low CI early: evaluate volume, tamponade, RV dysfunction (I, C)\n- Controller data adjunct only (IIa, C); echo in selected (IIa, C)\n- **Aortic valve opening no longer an early target**",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you interpret CI and MAP combinations early after LVAD (ISHLT Figure 1)?",
+  "a": "- **Low CI, low/normal MAP**: low LV preload or suction (tamponade, bleeding, hypovolaemia, RV failure, speed too low); dilated LV: speed too low, cannula obstruction\n- Low CI, high MAP (≥90): hypertension, excess vasopressors\n- Normal/high CI, low MAP (<75): **vasoplegia, sepsis**\n- Normal/high CI, MAP 75-90: goal\n- Normal/high CI, high MAP: hypertension, speed too high, hypervolaemia",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "decision"
+ },
+ {
+  "q": "How do CVP, PAP, wedge and pulsatility distinguish causes of low output after LVAD (ISHLT Figure 2)?",
+  "a": "- LV decompressed: **tamponade** (CVP up, PAP and wedge down, PI down); **RV failure** (CVP up, wedge down); **hypovolaemia** (all down)\n- LV not decompressed: **low speed** (PAP, wedge, PI up); **cannula obstruction** (PAP, wedge up, PI variable); **hypertension** (PAP, wedge, PI up)\n- Falling PI and flow or suction without speed change = reduced preload, tamponade or RV dysfunction",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "decision"
+ },
+ {
+  "q": "How are bleeding, pump settings and the RV managed in the early period after LVAD?",
+  "a": "- Correct coagulopathy with **TEG/ROTEM** algorithms (IIa, C): fewer re-explorations and AKI\n- Only **minor pump adjustments** early (major changes harm RV)\n- Higher systemic pressure may be needed for RV perfusion when CVP high\n- Early diuresis, then **CVVH** to avoid RV dilatation\n- Implant in critical shock: more coagulopathy, transfusion, RV failure",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "decision"
+ },
+ {
+  "q": "What ventilation recommendations does ISHLT 2023 make after LVAD?",
+  "a": "- Prolonged ventilation linked to lower 180-day survival\n- Minimise ventilation (**I, B**)\n- Avoid hypoxia and hypercapnia (I, C)\n- Reduce RV afterload: avoid high PEEP, plateau, extreme VT; **6-8 mL/kg PBW** (I, C)\n- Optimise lungs pre-LVAD (I, C); fast-track in selected INTERMACS 3-4 (IIb, C)\n- Wean iNO before extubation",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What transfusion threshold does ISHLT 2023 recommend after LVAD, and what trials underpin it?",
+  "a": "- **TRICS III**: restrictive (<7.5) noninferior to liberal\n- **TITRe2**: 90-day mortality higher with restrictive (**4.2% vs 2.6%**)\n- Threshold **≥8 g/dL** early after implant, with haemodynamics and perfusion; higher if hypovolaemic, critically ill or ischaemic (**IIa, B**)\n- Transfuse for ischaemia, hypovolaemia, poor SvO2, not a single Hb\n- Limit products (raise CVP and PVR)",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "trial"
+ },
+ {
+  "q": "How is early antithrombotic therapy started after durable LVAD?",
+  "a": "- **Heparin within 24 h** once haemostasis secure and drains **<50 mL/h** for several hours (≥8 h post-op); aPTT **40-60 s**, moving up\n- **Warfarin from day 2-3**, INR **2-3**\n- **Aspirin 81-325 mg** from day 1-3; platelet-guided titration hasn't reduced thrombosis\n- PREVENT (HMII): pump thrombosis 2.9% at 3 months with strict protocol\n- Start in ICU to programme targets (I, C)",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "drug"
+ },
+ {
+  "q": "How is early right heart failure after LVAD defined?",
+  "a": "- Failure to wean CPB, or low/falling output and BP with high/rising CVP and escalating inotropes, without tamponade\n- Trial: need for RVAD/VA-ECMO or inotropes **>1-2 weeks**\n- Criteria used: CI **<2.0**, MAP **≤55**, CVP **>15**, SvO2 **≤55%**, dobutamine **>10 mcg/kg/min**\n- **PAPi** = (PAs − PAd) ÷ RA; no single threshold; 1.3-1.8 in severe post-LVAD RHF",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "classification"
+ },
+ {
+  "q": "How is early RV failure after LVAD managed medically?",
+  "a": "- Exclude **tamponade or sternal compression** (I, C); delayed closure reasonable with bleeding, oedema, RV distension\n- Early inotropes (dobutamine, low-dose dopamine) or milrinone\n- **CVP/PAOP ratio <1**\n- Lower PVR: LV unloading, fluid removal, iNO or prostacyclin (Potapov iNO RCT no clinical benefit)\n- **Avoid LV over-decompression** (septal shift reduces RV contraction)",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "decision"
+ },
+ {
+  "q": "When should mechanical RV support be used after LVAD, and how do planned and unplanned RVADs compare?",
+  "a": "- Persistent RVF after optimisation: RVAD, ECMO or TAH **before end-organ malperfusion**\n- **Early surgical or percutaneous RVAD** for refractory RVF (**I, C**)\n- Planned RVAD in high-risk patients before shock worsens (IIb, C)\n- **Unplanned RVAD 50% in-hospital mortality** (Takeda); planned 88.2% survival (Lazar)\n- Percutaneous RVADs: comparable unloading, less morbidity",
+  "sec": "Early ICU management after durable LVAD: ISHLT 2023 guidelines (Task Force 3, topic 5)",
+  "src": "ISHLT 2023 MCS guidelines (Saeed et al.), Task Force 3",
+  "tag": "decision"
+ },
+ {
+  "q": "How common are ventricular arrhythmias after LVAD and how are they prevented and tolerated?",
+  "a": "- VAs in **20-50%**, highest early; pre-LVAD VA predicts\n- Prevention: electrolytes, wean inopressors, diuresis, analgesia, adjust speed (avoid **suction**)\n- Interrogate LVAD and echo for suction (I, C)\n- If CI/flow >2, MAP >65-70 and organs preserved, cardioversion can be deferred\n- **Malignant VT**: >3 sustained bouts in 24 h",
+  "sec": "ISHLT 2023 MCS guidelines: arrhythmias and cardiac arrest in LVAD inpatients (Task Force 4)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 4",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ISHLT 2023 recommend for ventricular and atrial arrhythmias in LVAD inpatients?",
+  "a": "- Unstable VA (AKI, low flows, RV failure, hypotension): **urgent cardioversion/defibrillation** ± ATP (I, C)\n- Stable: electrolytes, IV antiarrhythmic first; **avoid VT/VF >30 min** on isolated LVAD (IIa, C)\n- Refractory: catheter ablation (IIa, C)\n- New AF unstable: synchronised cardioversion (I, C); stable: optimise first (IIa, C)\n- MOMENTUM 3: 42% pre-op AF",
+  "sec": "ISHLT 2023 MCS guidelines: arrhythmias and cardiac arrest in LVAD inpatients (Task Force 4)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is cardiac arrest recognised and managed in an LVAD patient (ISHLT 2023)?",
+  "a": "- Arrest in 14% of LVAD inpatients; CPR often delayed\n- Assess perfusion (mentation, colour, cap refill); listen for hum\n- **MAP ≥75 mmHg** usually adequate (I, C; text 70)\n- **PETCO2 <20** and/or Doppler <50: low flow, likely benefits from compressions\n- Compressions for unconscious isolated LVAD without perfusion (**IIa, B**); defibrillation safe (**I, B**)\n- **TAH: no CPR, defibrillation or pacing (III, C)**",
+  "sec": "ISHLT 2023 MCS guidelines: arrhythmias and cardiac arrest in LVAD inpatients (Task Force 4)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is anticoagulation started after TAH or BiVAD (ISHLT 2023)?",
+  "a": "- **No anticoagulation first 24 h**\n- 24-48 h: IV heparin, aspirin 81 mg, aPTT **50-70**\n- >48 h: aPTT **60-75**\n- >72 h or drains out: warfarin, **INR 2.5-3.5** (SynCardia; typical 2.5-3.0)\n- **DOACs not indicated (III, C)**\n- Aspirin low dose, sparingly in BiVAD (limited effect on shear-induced activation)",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8",
+  "tag": "drug"
+ },
+ {
+  "q": "How is the Aeson (Carmat) TAH anticoagulated, and how is a supratherapeutic INR >8 managed early after TAH/BiVAD?",
+  "a": "- Aeson: switch UFH to therapeutic LMWH once CrCl **>30** (tinzaparin 175 IU/kg or enoxaparin 150 IU/kg/24 h); halve when markers stabilise; aspirin 75-100 mg from 4 days after drains out\n- Early (<6 weeks) INR >8, no bleeding: vitamin K **1-2 mg IV**, INR in 2 h\n- Major bleeding: IV vitamin K 5-10 mg or **PCC/FFP**\n- Emergency procedures: reverse with FFP/PCC (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8",
+  "tag": "drug"
+ },
+ {
+  "q": "How is haemodynamic monitoring different after BiVAD and TAH?",
+  "a": "- BiVAD: thermodilution **inaccurate** (blood bypasses thermistor); PA catheter may be reasonable for SvO2 (IIb, C), not for flow (III, C)\n- MAP goal **65-80 mmHg**\n- **TAH: PA catheter cannot be placed**; LA line, LAP 8-16, CVP 12-15; Swan-Ganz contraindicated after LA line removal; central line tip not in RA\n- Device flow for **CI >2.2 (I, A)**; left flow **5-10% above right**",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8",
+  "tag": "decision"
+ },
+ {
+  "q": "How are renal and hepatic dysfunction managed after BiVAD or TAH?",
+  "a": "- Volume overload common: IV diuretics and **early CRRT** for euvolaemia (**I, B**)\n- Liver abnormalities frequent when CI **<1.5**; portal vein pulsatility index only significant echo predictor of bilirubin\n- Monitor LFTs and bilirubin with CVP (I, C)\n- Avoid hepatotoxic drugs (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare early ICU care after isolated LVAD with BiVAD/TAH.",
+  "a": "- Heparin: LVAD within 24 h, aPTT 40-60 | BiVAD/TAH not first 24 h, aPTT 50-70 then 60-75\n- Warfarin: LVAD day 2-3, INR 2-3 | after drains out, 2.5-3.5 SynCardia\n- MAP: LVAD **75-90** | BiVAD **65-80**\n- PA catheter: LVAD I, C | BiVAD unreliable; TAH can't place\n- Arrest: LVAD defibrillation safe, compressions IIa B | TAH no CPR/shock/pacing",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the evidence for tranexamic acid in cardiac surgery, including dose and seizures?",
+  "a": "- **ATACAS** (CABG): re-exploration **1.4% vs 2.8%**; any product 37.9% vs 54.7%\n- Main side effect: **seizures**; ATACAS 50 vs 100 mg/kg: 0.7% vs 0.6%\n- Later RCT high vs low dose: transfusion 21.6% vs 26.0%; seizures **1.0% vs 0.4%** (p=0.05)\n- Optimal dose and renal adjustment undefined\n- Antifibrinolytics **I, A**",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the current status and evidence for aprotinin?",
+  "a": "- Withdrawn 2007; now approved in Europe for **on-pump CABG**\n- Reoperation RR **0.46**; transfusion RR 0.68; slightly more effective than TXA/EACA\n- ART PSM subgroup: hospital death 1.7% vs 0.2%, ARF 19.0% vs 14.2%, 5-year death 10.6% vs 7.3%",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "drug"
+ },
+ {
+  "q": "What does PBM 2024 recommend on FFP and fibrinogen?",
+  "a": "- **Prophylactic FFP: III, B** (doesn't reduce bleeding)\n- **Prophylactic fibrinogen: III, A**\n- Bleeding with fibrinogen **<1.5 g/L** (or viscoelastic equivalent): supplement (**IIa, B**)\n- No further benefit above 2.87 g/L or FIBTEM MCF 14 mm\n- Fibrinogen concentrate **4 g non-inferior to 10 units cryo** (735 patients)",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does PBM 2024 recommend on PCC, DDAVP, factor XIII and rFVIIa?",
+  "a": "- **PCC over FFP for VKA reversal (IIa, A)** and for factor deficiency bleeding (IIa, B); consensus dose **25 U/kg**; correct fibrinogen first\n- **Prophylactic DDAVP III, A**; DDAVP for platelet dysfunction IIa, C (hypotension RR 2.81)\n- FXIII if activity **<70%** after CPB (IIb, B)\n- **Prophylactic rFVIIa III, B**; off-label for refractory bleeding IIb, B (<20 mcg/kg)",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does PBM 2024 say about blood product quality and point-of-care testing?",
+  "a": "- PRBC of **any storage age (I, A)** (RECESS, ABLE)\n- **Leucocyte-depleted** PRBC (I, B): infection 21.6% vs 31.6%\n- FFP/platelets from men or never-pregnant/HLA-negative women (TRALI)\n- **Viscoelastic POC algorithms (I, A)**: less transfusion, AKI, cost; NPV up to 82% for diffuse coagulopathy\n- Cardiac surgery uses 20% of US blood; significant bleeding 5-10%",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did TRACS, TITRe2 and TRICS III show about transfusion thresholds in cardiac surgery?",
+  "a": "- **TRACS**: Hct 30% vs 24%; 10% vs 11% NS; >60 y more cardiogenic shock with restrictive\n- **TITRe2** (UK): Hb <90 vs <75; transfused 94.9% vs 63.7%; 90-day mortality **2.6% vs 4.2%** higher with restrictive (criticised)\n- **TRICS III**: <95 vs <75; restrictive **non-inferior** (OR 0.90); ≥75 y favoured restrictive",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "trial"
+ },
+ {
+  "q": "What transfusion triggers does PBM 2024 recommend for red cells and platelets?",
+  "a": "- **Restrictive ≤75 g/L over liberal ≤90 g/L** if clinical condition allows (**I, A**)\n- On CPB with Hct 18-24%: PRBC if tissue oxygenation not maintained (IIb, B)\n- Platelets for bleeding with count **<50** or on antiplatelets (IIa, C)\n- PBM protocol for bleeding patient (I, B)\n- MINT and REALITY (acute MI) did not settle a single number: tailor to patient",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does PBM 2024 recommend for re-exploration after cardiac surgery?",
+  "a": "- **Instability and/or tamponade** as trigger (**I, B**)\n- Prompt correction of hypothermia, acid-base, coagulopathy, ionised Ca (I, C)\n- Without coagulopathy: by rate or total drain loss (IIa, C)\n- **Early rather than delayed** (IIa, B); within 4 h may improve outcome\n- Active drainage systems (IIb, B); cell salvage for excessive bleeding (IIa, B)",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): postoperative bleeding, re-exploration, VTE prophylaxis and HIT",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline, Table 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the outcomes of re-exploration for bleeding (PBM 2024 evidence)?",
+  "a": "- Reoperation **<4%**, but **>50%** surgically correctable\n- Off-pump CABG series: re-exploration mortality **28%**\n- ACTACC 2018: ICU median 5 days, PRBC 89%, RRT **23%**, mortality **15%**\n- Delayed re-exploration increases morbidity and mortality\n- Chest drains >24 h raise analgesia without changing effusions",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): postoperative bleeding, re-exploration, VTE prophylaxis and HIT",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline, Table 12",
+  "tag": "number"
+ },
+ {
+  "q": "How does PBM 2024 approach VTE prophylaxis and HIT after cardiac surgery?",
+  "a": "- In-hospital VTE after CABG **1.3%**, doubles mortality\n- **LMWH as soon as safe (IIa, B)**, to full mobilisation; UFH if high bleeding risk\n- HIT antibodies form **7-14 days** after exposure, persist 3 months; risk up to 10 × with preop heparin infusion\n- **HEP or Lillo-Le Louët score over 4Ts (I, B)**; stop heparin (I, B); **IgG-specific immunoassays** (I, B)\n- Alternatives: bivalirudin, argatroban",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): postoperative bleeding, re-exploration, VTE prophylaxis and HIT",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline, Table 12",
+  "tag": "decision"
+ },
+ {
+  "q": "How does PBM 2024 advise on Jehovah's Witness and haemophilia patients?",
+  "a": "- JW: most accept factor concentrates and cell salvage; discuss individually\n- Meta-analysis (780 JW): no difference in mortality or complications; severe acute anaemia raised 30-day and 1-year deaths\n- Refusal of transfusion **not an absolute contraindication** in selected cases\n- Haemophilia: recombinant factors, MDT with haematology, centralise",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): postoperative bleeding, re-exploration, VTE prophylaxis and HIT",
+  "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline, Table 12",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is hyperglycaemia in cardiac surgery and why does it matter?",
+  "a": "- Up to **30%** of CABG have undiagnosed diabetes\n- Preop fasting glucose **>6.6 mmol/L** predicts perioperative hyperglycaemia and complications (more than treated diabetes)\n- ICU hyperglycaemia (>10) in **30-40%**: stay, arrhythmia, AKI, infection, death\n- U-shaped 30-day mortality: 4.5% at 100 mg/dl, **1.5% at 140**, 6.9% at 200",
+  "sec": "EACTS 2024 perioperative medication guideline: blood glucose management, SGLT2 inhibitors and GLP-1 receptor agonists",
+  "src": "EACTS 2024 perioperative medication guideline (Jeppsson), section 11",
+  "tag": "number"
+ },
+ {
+  "q": "What glucose targets does EACTS 2024 recommend perioperatively?",
+  "a": "- 24 h before: **6.7-10 mmol/L** with short-acting insulin (IIa, C)\n- Intraoperative: diabetes, keep **<10** by continuous IV insulin (I, B); non-diabetic, IV insulin if persistently >10 (I, B)\n- ICU: **<10 mmol/L** (I, B)\n- Post-ICU: SC insulin at **50%** of previous 24-h dose (IIa, C); check 4-hourly\n- GLUCO-CABG: 100-140 vs 141-180 mg/dl similar; tight control more hypoglycaemia (RR 3.36)",
+  "sec": "EACTS 2024 perioperative medication guideline: blood glucose management, SGLT2 inhibitors and GLP-1 receptor agonists",
+  "src": "EACTS 2024 perioperative medication guideline (Jeppsson), section 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should SGLT2 inhibitors and GLP-1 agonists be managed around cardiac surgery?",
+  "a": "- **Stop SGLT2i ≥72 h before open-heart surgery** (euglycaemic ketoacidosis) (**IIa, B**)\n- Emergency on SGLT2i: monitor ketones, pH, bicarbonate, anion gap; **acidosis with normoglycaemia** = suspect\n- Restart SGLT2i when haemodynamically stable (IIb, C); EMPA-REG CABG benefit\n- **GLP-1 RA**: aspiration risk (gastroparesis); withhold last dose day or week before\n- Thiazolidinediones not with diabetes and HF (III, A)",
+  "sec": "EACTS 2024 perioperative medication guideline: blood glucose management, SGLT2 inhibitors and GLP-1 receptor agonists",
+  "src": "EACTS 2024 perioperative medication guideline (Jeppsson), section 11",
+  "tag": "drug"
+ },
+ {
+  "q": "What other perioperative drug points does EACTS 2024 make for the cardiac ICU?",
+  "a": "- Stop non-insulin agents and long-acting insulins ≥24 h before (I, C)\n- Stress ulcer prophylaxis: **PPI over H2 blocker (I, B)**\n- Antibiotic prophylaxis **24 h, not over 48 h** (IIa, A)\n- Restart ACEI/ARB low dose when stable (IIa, C); postoperative BP 110-140/60-90\n- **Methylene blue with SSRIs: serotonin syndrome**; minimise benzodiazepines in elderly\n- Discharge HbA1c target **<7%** (I, B)",
+  "sec": "EACTS 2024 perioperative medication guideline: blood glucose management, SGLT2 inhibitors and GLP-1 receptor agonists",
+  "src": "EACTS 2024 perioperative medication guideline (Jeppsson), section 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the rationale for a separate resuscitation protocol after cardiac surgery (STS 2017)?",
+  "a": "- External massage ineffective in **tamponade or hypovolaemia**, both common; internal massage better\n- Arrest **0.7-8%**; about half survive to discharge; VF 25-50%\n- Applies to all ICU patients incl. paediatric, minimal access, LVAD, transplant; not pulmonary surgery\n- Resternotomy part of protocol to **day 10**\n- Modified Delphi, 75% agreement",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "When should arrest be called after cardiac surgery, and when not (STS 2017)?",
+  "a": "- Flat arterial trace with flattened CVP, SpO2, PA, sudden ETCO2 fall\n- VF or asystole: call immediately (I, C)\n- QRS without pulsatile waveforms or ETCO2 = PEA: call (I, C)\n- No 10-second assessment; pulse only if real doubt (I, C)\n- Organised rhythm with gradually falling pressure: get help but don't call until waveforms flat",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the airway checks during arrest after cardiac surgery (STS 2017)?",
+  "a": "- FiO2 100%, **remove PEEP**; bag-valve\n- Check tube position, cuff, misting, trachea, chest expansion, breath sounds (axillae and epigastrium), capnography\n- Tension: large-bore cannula **2nd space MCL** (2nd rib at angle of Louis), then drain or open pleura at resternotomy\n- Can't ventilate and suction won't pass: remove tube, BVM\n- Reconnect ventilator without PEEP",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "What second-line drugs are used by rhythm in the STS algorithm?",
+  "a": "- VF/VT: **amiodarone 300 mg** after 3 failed shocks (IIa, A); further **150 mg**, then **900 mg over 24 h**; lidocaine 1 mg/kg alternative\n- Asystole/bradycardia: consider transcutaneous pacing (after ECM)\n- PEA: pause pacing to exclude VF (IIa, C)\n- No adrenaline/vasopressin unless experienced clinician (**III harm**); peri-arrest **50-300 micrograms**\n- Atropine not routine (III no benefit)",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "drug"
+ },
+ {
+  "q": "When must resternotomy happen in non-VF/VT arrest, and when can it be deferred (STS 2017)?",
+  "a": "- Prepare from the moment arrest is called\n- VF/VT: CPR with single shock every 2 min until resternotomy\n- Non-VF/VT not resolved by pacing and reversible causes: **resternotomy within 5 min** (I, C), mandatory if systolic <60\n- **Rapid ECMO** acceptable in expert centres in same time frame\n- If systolic consistently **>60**, deferral beyond 5 min acceptable with gowned team waiting",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "What evidence underlies the STS departures from ACLS?",
+  "a": "- No benefit of CPR before immediate defibrillation in IHCA (ILCOR)\n- ECM harm: 4 cases of massive haemorrhage; general injuries (rib 32%, sternum 15%)\n- Shock success **78%, 35%, 14%**\n- Shockable rhythms 30-50% of arrests\n- **AEDs** deliver three shocks too slowly; mechanical devices untested (both III harm)\n- IABP: PEA or paced asystole can keep triggering and mimic output; pause IABP to confirm",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the six roles in the STS cardiac surgery arrest team?",
+  "a": "1. **External cardiac massage** (100-120, watch arterial trace)\n2. **Airway and breathing**\n3. **Defibrillation** (also pacing; internal paddles on field)\n4. **Team leader**\n5. **Drugs and syringe drivers** (stops infusions, amiodarone)\n6. **ICU coordinator** (prepares resternotomy, calls help)\n- Plus separate resternotomy team gowning immediately",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the STS graded suggestions on shocks, pacing and IABP during arrest?",
+  "a": "- May delay ECM up to **1 min** for shocks (IIa, B) or pacing (IIa, C)\n- **Three sequential shocks without ECM (I, B)**\n- After three failed shocks: resternotomy, ECM as bridge (I, B)\n- Asystole: **DDD 80-100**, max output (I, C)\n- IABP **pressure trigger** (IIa, C); internal trigger **100/min** if no massage (IIa, C)\n- No AED when manual defibrillator available (III harm)",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 1 (algorithm, roles, drugs)",
+  "src": "Dunning et al., STS expert consensus, Ann Thorac Surg 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why reopen in non-VF/VT arrest after cardiac surgery – how do the Hs and Ts apply?",
+  "a": "- Likely: **tamponade (commonest)**, severe hypovolaemia, tension pneumothorax; none should delay resternotomy\n- Hypoxia: airway check; hypovolaemia: needs resternotomy for bleeding\n- K and pH rarely the cause; hypothermia: rewarm on bypass; toxins: stop infusions\n- PE, coronary thrombosis, obstructed valve: need bypass\n- Internal massage: better CPP, more ROSC; abdominal-only compression not routine",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "How often is resternotomy needed and what kit is essential?",
+  "a": "- Resternotomy in **20-50%** of post-cardiac surgery arrests; **0.8-2.7%** of all cardiac surgical patients\n- Full sets have >30 items; only **five essential**: scalpel, wire cutter, heavy needle holder, single-piece retractor, sucker\n- Scissors and all-in-one drape useful; full set unopened until chest open\n- Train non-surgeons where surgeon cover has gaps\n- Rousou: refractory VF placed on bypass in ICU, **56%** survived",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "number"
+ },
+ {
+  "q": "How should arrest be managed outside ICU, late, after transplant, in children and with an open chest (STS 2017)?",
+  "a": "- **Ward**: reopening has poor survival, not routine; shocks/pacing/adrenaline advice still applies\n- **Late**: most tamponades and graft occlusions in first hours; adhesions unlikely before day 10\n- **Transplant**: clamshell may be reopened; experienced surgeon\n- **Paediatric**: arrest 4%; adult drug doses must be weight-adjusted\n- **Open chest**: compress over packs with less force; packs may cause tamponade",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "How should arrest be managed in LVAD and minimally invasive cardiac surgery patients (STS 2017)?",
+  "a": "- **LVAD**: same algorithm; arrest if arterial = CVP; resternotomy <10 days, then resternotomy or ECMO; **turn LVAD off if ECMO started**; VF with flow and consciousness allows time\n- **Non-sternotomy** (port access, MIDCAB, TECAB): written surgeon preferences; **full sternotomy by experienced surgeon** or ECMO (IIa, C); sternal saw on ICU\n- MIDCAB: sternotomy rather than extending incision; LIMA may be attached to chest wall",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is arrest after cardiac surgery, and how does survival compare with other arrests (Bradshaw 2026)?",
+  "a": "- **0.56-1.2%** of patients\n- Survival **30-80%** (treatable causes, immediate help)\n- General in-hospital arrest survival to discharge **20-25%**",
+  "sec": "Cardiac arrest after cardiac surgery: CALS versus ACLS and the surgeon's role (Bradshaw, Ann Thorac Surg Short Reports 2026)",
+  "src": "Bradshaw et al., Ann Thorac Surg Short Reports 2026 (mini review)",
+  "tag": "number"
+ },
+ {
+  "q": "How does CALS differ from ACLS?",
+  "a": "- Philosophy: fix reversible cause fast; **early defibrillation or pacing**; early resternotomy; cautious compressions and adrenaline\n- Compressions delayed if defibrillation within **1 min**; bridge to resternotomy; stop once internal massage starts\n- **1 mg adrenaline discouraged**\n- Usually already ventilated: check ventilator, FiO2, circuit\n- Resternotomy within ≤5 min up to ~day 10\n- **Calcium, magnesium, bicarbonate not routine** (except hyperkalaemia, torsades)",
+  "sec": "Cardiac arrest after cardiac surgery: CALS versus ACLS and the surgeon's role (Bradshaw, Ann Thorac Surg Short Reports 2026)",
+  "src": "Bradshaw et al., Ann Thorac Surg Short Reports 2026 (mini review)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which post-cardiac surgery rhythms need synchronised cardioversion, defibrillation or no shock (Bradshaw Table 2)?",
+  "a": "- **Synchronised**: unstable AF, flutter (or rapid atrial pacing), AVNRT/AVRT, atrial tachycardia, monomorphic VT with pulse\n- **Defibrillation**: VF, pulseless VT, polymorphic VT/torsades with collapse, wide irregular tachycardia with collapse\n- **No shock**: asystole, PEA, escape rhythms, stable SVTs, AV block (pacing)",
+  "sec": "Cardiac arrest after cardiac surgery: CALS versus ACLS and the surgeon's role (Bradshaw, Ann Thorac Surg Short Reports 2026)",
+  "src": "Bradshaw et al., Ann Thorac Surg Short Reports 2026 (mini review)",
+  "tag": "decision"
+ },
+ {
+  "q": "What reversible causes does the CALS algorithm screen for in parallel, and how is each treated?",
+  "a": "- **Tamponade**: echo, CVP → resternotomy (inferior wound first if CPR ongoing)\n- **Pneumothorax**: suspect if drains blocked or sites unsealed → needle/finger thoracostomy\n- **Pacing failure** → check box, capture, output; transcutaneous\n- Bleeding → volume, theatre; ischaemia → cath lab\n- Electrolytes; respiratory failure\n- No ROSC or >5 min: resternotomy, internal massage; consider ECMO",
+  "sec": "Cardiac arrest after cardiac surgery: CALS versus ACLS and the surgeon's role (Bradshaw, Ann Thorac Surg Short Reports 2026)",
+  "src": "Bradshaw et al., Ann Thorac Surg Short Reports 2026 (mini review)",
+  "tag": "decision"
+ },
+ {
+  "q": "A patient has VF with torsades on day 2 after CABG and mechanical AVR, an hour after wires and drains were removed. What happened and what is the surgeon's role in such an arrest?",
+  "a": "- Defibrillated promptly (no compressions needed) → ROSC; no ST elevation, no tamponade\n- Cause: **hypomagnesaemia** from diuresis; magnesium stopped arrhythmias\n- Surgeon co-leads with intensivist; knows operation; performs resternotomy, thoracostomy, ECMO cannulation\n- On the way: vitals, rhythm, wire status, recent changes, labs; request echo, ECG, kit\n- Debrief afterwards; prepare by simulation and mental rehearsal",
+  "sec": "Cardiac arrest after cardiac surgery: CALS versus ACLS and the surgeon's role (Bradshaw, Ann Thorac Surg Short Reports 2026)",
+  "src": "Bradshaw et al., Ann Thorac Surg Short Reports 2026 (mini review)",
+  "tag": "viva"
+ },
+ {
+  "q": "How should you approach a patient deteriorating after cardiac surgery, according to the Atlas teaching notes?",
+  "a": "- Start with **what operation was done and when**\n- Separate bleeding or compression, pump failure, vasoplegia and residual technical problems\n- **Quiet drains and a limited echo do not exclude retained blood**\n- Escalate through the approved pathway; reassess perfusion and organ function",
+  "sec": "FRCS Atlas teaching notes: postcardiotomy deterioration",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What extra practical points does the Atlas add on NPWT, sternal closure, medical bleeding and postoperative stroke?",
+  "a": "- NPWT: **non-adherent protective layer** (paraffin gauze, silicone) over RV, aorta and grafts before foam (prevents RV rupture)\n- DSWI risks: re-exploration, prolonged ventilation; closure options include rewiring, plating, rectus flap\n- Medical bleeding: control systolic to **120-130 mmHg or less**\n- New focal deficit: **immediate CT and CT angiography** so thrombectomy can be considered",
+  "sec": "Critical care after cardiac surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "When should renal replacement therapy be started after cardiac surgery, and which modality is preferred?",
+  "a": "- ADQI 20: **individualise**; don't start on creatinine or stage alone; once decided, start **promptly** (not graded)\n- Conventional indications: worsening function with fluid overload, hyperkalaemia, metabolic acidosis, uraemia\n- **Continuous RRT** when haemodynamically unstable or fluid shifts poorly tolerated (**1B**)\n- Trials show no modality better; observational data link IHD to less renal recovery\n- Patients needing RRT >3 × likely to reach ESKD: follow up after discharge",
+  "sec": "Acute kidney injury after cardiac surgery: management and timing of renal replacement therapy",
+  "src": "ADQI 20 (Nadim, JAHA 2018); TSRA ch. 118",
+  "tag": "decision"
+ },
+ {
+  "q": "How would you use the bleeding, resternotomy and sternal wire BETs in a viva?",
+  "a": "- \"When do you take a bleeding patient back?\": return is itself linked to worse outcome, **delay beyond 12 h worst** (5.1% vs 21.5%); pair with drain thresholds\n- Emergency resternotomy: infection ~5%; extra antibiotics/iodine washout untested; **full asepsis** suggested\n- Wire configuration: figure-of-eight not superior; **peristernal** wires resisted cutting through better than trans-sternal (sheep)\n- Wires vs plates: separate question (rigid plate trial)",
+  "sec": "ICVTS best evidence topics: bleeding, re-exploration and sternal closure",
+  "src": "Ali et al. ICVTS 2019; Yap et al. ICVTS 2008; Khasati et al. ICVTS 2004",
+  "tag": "viva"
+ },
+ {
+  "q": "What clinical and laboratory features define left congestion, right congestion and hypoperfusion (ESC 2026 Table 12)?",
+  "a": "- **Left congestion**: dyspnoea, orthopnoea, cough, tachypnoea, crackles, S3, effusion, raised peptides\n- **Right congestion**: oedema, abdominal distension, hepatomegaly, raised JVP, hepatojugular reflux; raised creatinine, bilirubin, ALP, GGT\n- **Hypoperfusion**: cold sweaty peripheries, pallor, dizziness, confusion, oliguria, **narrow pulse pressure**; raised lactate, creatinine, transaminases\n- Hypoperfusion is not the same as hypotension",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline, Table 12 and section 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What does ESC 2026 advise about foundational medical therapy during a DHF admission?",
+  "a": "- **Keep or quickly restart FMT**; stop only for clear hypoperfusion or a specific reason\n- In phase 2, starting **MRA, SGLT2i or ARNI** is feasible and safe\n- Starting drug classes **together** preferred to slow sequential addition (no RCT, no class)\n- More caution with low eGFR, hypotension, previous hyperkalaemia\n- De novo DHF: higher in-hospital but lower later mortality than decompensated chronic HF",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 1 (definitions, diagnosis, phases)",
+  "src": "ESC 2026 heart failure guideline, Table 12 and section 7",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC 2026 say about in-hospital SGLT2 inhibitors, IV vasodilators, ultrafiltration and ambulatory worsening?",
+  "a": "- **SGLT2i in hospital** after stabilisation (I, B1): EMPULSE, SOLOIST-WHF; help decongestion\n- **IV nitrates/nitroprusside**: pulmonary oedema with high BP and little fluid gain; fewer intubations; no hard outcome benefit\n- **Ultrafiltration**: may be considered when diuretic escalation fails; uncertain role\n- Ambulatory worsening: 3-6 h IV diuretic sessions, SC furosemide, **metolazone 2.5-5 mg**\n- Thromboprophylaxis: no RCT, generally indicated with immobility",
+  "sec": "Decompensated heart failure and cardiogenic shock: ESC 2026, part 2 (treatment)",
+  "src": "ESC 2026 heart failure guideline, sections 7.5.1-7.5.12",
+  "tag": "drug"
+ },
+ {
+  "q": "Walk through the ISHLT Figure 5 algorithm for CPR in an LVAD patient.",
+  "a": "1. **Conscious**: check controller and batteries; call coordinator\n2. **Not conscious**: VF/VT? Shock per ACLS\n3. No VF/VT: carotid pulse? If no (or no Doppler BP with malperfusion): begin **\"VAD arrest\"** – compressions, shocks, intubation; reassess BP and flows every 2 min\n4. Pulse present/unsure: Doppler or arterial BP; **MAP <50 with PETCO2 <20** → VAD arrest; MAP ≥50 and PETCO2 >20 → ICU/ED, call coordinator",
+  "sec": "ISHLT 2023 MCS guidelines: arrhythmias and cardiac arrest in LVAD inpatients (Task Force 4)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 4, Figure 5",
+  "tag": "decision"
+ },
+ {
+  "q": "How should perfusion be assessed in a collapsed LVAD or TAH patient, and what does capnography tell you?",
+  "a": "- CF-LVAD/BiVAD often **no palpable pulse**, unreliable oximetry; **TAH should have pulse and reliable oximetry**\n- Listen for LVAD hum or TAH pulsation; if absent check device and power\n- Normal PETCO2 35-40; **PETCO2 <20** in a correctly intubated pulseless LVAD patient = flow **<1.5 L/min** (animals)\n- ABGs (oximetry unreliable); waveform capnography (I, C); hypothermic protocol after ROSC if GCS <8 (IIb, C)",
+  "sec": "ISHLT 2023 MCS guidelines: arrhythmias and cardiac arrest in LVAD inpatients (Task Force 4)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 4, Figure 5",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is a supratherapeutic INR managed early (<6 weeks) after TAH or BiVAD without and with major bleeding?",
+  "a": "- **3.5-3.9**: reduce warfarin, INR 12 h; major bleed: IV vit K 2.5 mg or PCC/FFP\n- **4-5.9**: oral vit K 1.25 mg; major: IV 2.5-5 mg or PCC/FFP\n- **6-7.9**: oral vit K 2.5 mg; major: IV 5-10 mg or PCC/FFP\n- **>8**: IV vit K 1-2 mg, INR 2 h; major: IV 5-10 mg or PCC/FFP\n- Outpatient >6 weeks: INR 5-6.5 oral vit K 1 mg ambulatory; ≥6.6 admit",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8, Tables 3 and 4",
+  "tag": "drug"
+ },
+ {
+  "q": "Why is antiplatelet therapy used sparingly after BiVAD, and how is aspirin managed with TAH and BiVAD?",
+  "a": "- TAH therapy aimed mainly at its **4 mechanical valves**; TAH shear stress >10 × lower than BiVAD\n- Aspirin has **limited effect on shear-induced platelet activation** in rotary pumps: use sparingly in BiVAD to limit chronic bleeding\n- Aspirin 81-325 mg with warfarin once platelet function improves (I, C)\n- Monitor aspirin clinically and/or with platelet function testing (IIa, C)\n- Warfarin with heparin bridging (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "src": "ISHLT 2023 MCS guidelines, Task Force 8, Tables 3 and 4",
+  "tag": "drug"
+ },
+ {
+  "q": "What graded STS 2017 suggestions apply to resternotomy preparation and aftercare?",
+  "a": "- Resternotomy for internal massage if resuscitation likely >5 min (IIa, C)\n- **Small resternotomy set in every ICU**, marked and checked (I, C)\n- 2-3 staff gown and glove when arrest called (IIa, C); **no hand-washing** before closed-sleeve gloving (IIa, C)\n- Integral until **day 10**; beyond, senior decides (IIa, C)\n- Heparin 30,000 + 10,000 IU (IIa, C); washout and antibiotics (IIa, B)\n- TTM 32-36°C ≥24 h if comatose after ROSC",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the steps of the STS/EACTS cardiac arrest algorithm by rhythm (TSRA ch. 124)?",
+  "a": "- **VF/VT**: 3 shocks → BLS → amiodarone 300 mg → prepare resternotomy; single shock every 2 min until reopened\n- **Asystole/bradycardia**: pace if wires → BLS → consider external pacing → CPR until resternotomy\n- **PEA**: turn off pacing to exclude VF → BLS → CPR until resternotomy\n- Don't delay BLS for defibrillation or pacing **>1 min**; IABP to pressure trigger; no adrenaline unless senior advises",
+  "sec": "Cardiac surgical unit advanced life support (CSU-ALS) and resuscitation after cardiotomy (TSRA ch. 124)",
+  "src": "TSRA Review 3rd ed. ch. 124 (STS/EACTS algorithm figure)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is hand-bagging part of the airway check in an arrest after cardiac surgery?",
+  "a": "- Hypoxia triggers arrhythmias\n- Non-intubated: BVM **12-15 breaths/min**; ventilated: disconnect and hand-bag\n- Assesses compliance; detects **tension pneumothorax, ETT obstruction/misplacement, ventilator failure**\n- The **last chance** to find a cause not treated by resternotomy",
+  "sec": "Cardiac surgical unit advanced life support (CSU-ALS) and resuscitation after cardiotomy (TSRA ch. 124)",
+  "src": "TSRA Review 3rd ed. ch. 124 (STS/EACTS algorithm figure)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the causes of acute and chronic myocardial injury listed in the Fifth Definition?",
+  "a": "- **Acute**: ischaemia (MI); inflammation (myocarditis, rejection, sepsis); haemodynamic stress (arrhythmia, acute HF, PE, malignant hypertension); exercise; catecholamines (Takotsubo, SAH, stroke, phaeo); toxins (anthracyclines, checkpoint inhibitors); trauma (cardioversion, PCI, ablation, **cardiac surgery**, contusion)\n- **Chronic**: chronic CAD, cardiomyopathies, chronic HF, hypertension, PH, valve and congenital disease, tumour",
+  "sec": "Fifth Universal Definition of MI (2026), read in full, part 1: injury, the three clinical types and how the old types map",
+  "src": "Fifth UDMI 2026 (Global Heart), Tables 2 and 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What do the FDA and EMA advise about stopping SGLT2 inhibitors, and what is the EACTS glucose pathway?",
+  "a": "- **FDA**: stop at least **3 or 4 days** before elective major surgery depending on agent\n- **EMA**: stop temporarily, restart once stable\n- Pathway: fasting glucose as risk factor for all (I); pause glucose-lowering drugs 1-3 days by drug; insulin infusion <10 mmol/L, avoid hypoglycaemia, check ketoacidosis (I)\n- Insulin through transition to enteral feed (IIa); restart CV-protective agents (I); endocrinology for new diabetes (I)",
+  "sec": "EACTS 2024 perioperative medication guideline: blood glucose management, SGLT2 inhibitors and GLP-1 receptor agonists",
+  "src": "EACTS 2024 perioperative medication guideline, section 11 and Figure 5",
+  "tag": "drug"
+ },
+ {
+  "q": "How do arrhythmias and conduction problems alter CVP and wedge traces?",
+  "a": "- Read CVP at the base of the **c wave** after the R wave (or a-wave base)\n- **Cannon a waves** in AV dissociation (also in wedge trace)\n- **No a waves in AF**\n- **RBBB** delays PA upstroke behind arterial: one cause of a wedge that underestimates LVEDP\n- After bypass, myocardial oedema changes compliance: wedge less accurate early\n- LITFL: don't wedge routinely (PA diastolic estimates it); remove after 72 h",
+  "sec": "Pulmonary artery catheter: insertion, waveforms, complications and evidence",
+  "src": "J Clin Monit Comput 2021; TSRA ch. 47; LITFL",
+  "tag": "physiology"
+ },
+ {
+  "q": "What did the NICE TA49 evidence show for ultrasound in infants and subclavian lines, and what are CVC indications?",
+  "a": "- Infants (IJ, 3 trials): failure down **85%**, complications down 73%\n- Subclavian (1 RCT, inexperienced): failure down 86%, complications down 90%\n- Femoral: 2.7 fewer attempts\n- NCEPOD: one death from pneumothorax in >3,000 NHS insertions\n- Indications: vasopressors/inotropes, PN, irritants, no peripheral access, RRT, CVP, transvenous pacing",
+  "sec": "Arterial and central venous cannulation: technique, ultrasound guidance and complications",
+  "src": "NICE TA49 evidence; StatPearls",
+  "tag": "number"
+ },
+ {
+  "q": "What do the liver resection data say about low CVP, splanchnic vasoconstriction and paracetamol?",
+  "a": "- Low CVP during liver resection reduces bleeding but can reduce renal and hepatosplanchnic flow\n- No evidence that vasoconstrictor-related splanchnic hypoperfusion causes secondary hepatic ischaemia in that setting\n- Paracetamol safe after all but the largest resections; toxicity risks: liver disease, age, malnutrition, intraoperative ischaemia\n- Sympathetic venoconstriction can mobilise up to **250 mL** from the liver",
+  "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
+  "src": "Patel et al., BJA Educ 2022; LITFL",
+  "tag": "physiology"
+ }
+]

@@ -1,0 +1,646 @@
+[
+ {
+  "q": "What are the key dimensions of the adult trachea, and how much can be resected?",
+  "a": "- Length **10-13 cm**, **18-22 rings**, about **2 rings per cm**\n- Internal diameter about **2.3 cm**; symptoms late, at lumen about **5 mm**\n- Up to **half (about 6 cm)** resectable in expert centres with every release manoeuvre\n- Half the trachea rises into the neck with extension: collar incision reaches most benign strictures",
+  "sec": "Anatomy that decides the operation",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the blood supply of the trachea and how does it shape the dissection?",
+  "a": "- **Inferior thyroid arteries above**, **bronchial arteries below**\n- Enters **laterally and segmentally**\n- Limit circumferential dissection to **1-1.5 cm** at the stricture; **avoid lateral dissection**",
+  "sec": "Anatomy that decides the operation",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why must the posterior cricoid plate be preserved, and where are the recurrent nerves at risk?",
+  "a": "- Cricoid is the **only complete ring**\n- Subglottic resection must keep the **posterior cricoid plate** (protects RLNs entering the larynx)\n- RLNs lie in the **tracheo-oesophageal groove**; the left runs along most of the trachea\n- Stay on the tracheal wall; little diathermy on the left at mediastinoscopy",
+  "sec": "Anatomy that decides the operation",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How should suspected tracheal stenosis be investigated?",
+  "a": "- **CT with coronal and sagittal reconstructions**: start/end, subglottic space; inspiratory/expiratory scans for malacia\n- **Flexible bronchoscopy**: diameter, extent, distance from cords, inflammation\n- **Rigid bronchoscopy at the same sitting**: dilates/cores, secures airway; tracheostomy ready\n- Flow-volume loop: fixed obstruction, adds little\n- Buy time: steroids, nebulised adrenaline, heliox",
+  "sec": "Stridor and airway obstruction: assessment",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the causes of tracheal stenosis and their features?",
+  "a": "- **Post-intubation** (commonest): cuff pressure above mucosal perfusion, high stoma, prolonged/traumatic intubation, steroids, age, prior RT\n- **Idiopathic laryngotracheal**: circumferential subglottic scar **2-3 cm**, lumen 5-7 mm; exclusion (check **ANCA** for GPA)\n- **Congenital**: web, funnel, complete rings (tracheal bronchus, vascular rings)\n- **Infective**: TB (long distal fibrosis), histoplasmosis",
+  "sec": "Causes of tracheal stenosis",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do stomal and cuff stenoses differ in mechanism, shape and timing?",
+  "a": "- **Stomal**: oversized stoma, leverage, infection; anterior and lateral walls fall in: **A-shaped**\n- **Cuff**: circumferential pressure necrosis of all layers; **O-shaped** scar, **3-6 weeks** after extubation\n- **Tracheomalacia**: segment between stoma and cuff, thinned cartilage, dynamic collapse",
+  "sec": "Post-intubation injuries",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the sequence for a sentinel bleed from a tracheostomy?",
+  "a": "- Treat as tracheo-innominate fistula until bronchoscopy shows otherwise\n1. **Overinflate the cuff**\n2. **Finger through the stoma**, press artery forward against sternum\n3. Intubate from above or smaller tube through stoma\n4. Theatre: resect artery and reconstruct, anatomic or extra-anatomic, healthy tissue over suture lines\n- Viva: **cuff, finger, tube, theatre**",
+  "sec": "Post-intubation injuries",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "technique"
+ },
+ {
+  "q": "When should tracheal resection be deferred, and where should a tracheostomy go meanwhile?",
+  "a": "- Defer with **acute airway inflammation**, **pneumonia**, or **prednisolone above 10 mg/day**\n- If tracheostomy unavoidable: place it **through the stenosis** so no extra trachea is lost",
+  "sec": "Tracheal resection and reconstruction",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the steps of tracheal resection and reconstruction?",
+  "a": "1. Bronchoscopy on table\n2. **Inhalational, no relaxant**; intubate directly\n3. Low collar incision (upper sternal split; right thoracotomy for lower third/carina)\n4. Anterior dissection; circumferential only at stricture\n5. Traction sutures distally; divide; **cross-field ventilation**\n6. Lift proximal segment off oesophagus, resect\n7. End-to-end, tension-free, **single-layer PDS**; cover with strap muscle\n8. **Extubate in theatre**, chin-to-sternum stitch",
+  "sec": "Tracheal resection and reconstruction",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the tracheal release manoeuvres in order?",
+  "a": "1. **Pretracheal dissection**\n2. **Neck flexion to 30°** with chin stitch\n3. **Suprahyoid laryngeal release** (preferred to infrahyoid: less dysphagia and aspiration)\n4. Division of **inferior pulmonary ligament**\n5. **Right hilar release** by opening the pericardium",
+  "sec": "Tracheal resection and reconstruction",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are glottic oedema and anastomotic dehiscence managed after tracheal resection?",
+  "a": "- Glottic oedema: re-intubate with **small uncuffed tube**, steroids, fluid restriction; retry in theatre after a few days; fails: **tracheostomy two rings below** the anastomosis\n- Dehiscence (most serious, days-weeks): wound infection, surgical emphysema, voice change, stridor\n- Secure airway with tracheostomy, drain, **cover with muscle**, reconstruct later",
+  "sec": "Tracheal resection and reconstruction",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "complication"
+ },
+ {
+  "q": "Compare squamous cell carcinoma and adenoid cystic carcinoma of the trachea.",
+  "a": "- Incidence **2.6 per million**; most tracheal tumours are direct extension (thyroid, larynx, lung, oesophagus)\n- **SCC**: smokers, 60-70, men; nodes and mediastinum; PET-CT; worse outlook\n- **ACC**: non-smokers, **40-50**, equal sex; slow, **submucosal and perineural**, nodes uncommon; biopsy above and below to map; better outlook",
+  "sec": "Tracheal tumours",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the principles of tracheal tumour resection, including margins?",
+  "a": "- **Histology and R0 margin** are the main prognostic factors\n- If margin positive and more length would put anastomosis under tension: **accept the margin and give radiotherapy**\n- Involved RLN may have to be sacrificed\n- Cross-field ventilation usual; ECMO in complex cases",
+  "sec": "Tracheal tumours",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are unresectable tracheal tumours and malignant aerodigestive fistulae palliated?",
+  "a": "- Rigid core-out and dilatation; laser for distal or bleeding tumour; cryotherapy, PDT, brachytherapy\n- Stents for **extrinsic compression** in trachea and main bronchi only, with mucolytics (migrate, block)\n- Malignant fistula: **always incurable**; death from pulmonary sepsis\n- NG tube + **cuff below fistula**, then stent; **stenting both lumens can enlarge it**",
+  "sec": "Tracheal tumours",
+  "src": "Thoracic 12 (TSRA ch. 40/41)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the four one-line viva points for airway surgery?",
+  "a": "- Stridor: **CT, then flexible and rigid bronchoscopy together**, tracheostomy set open\n- Resectable length: **half the trachea**, five release manoeuvres in fixed order\n- **A-shaped is stomal, O-shaped is cuff**\n- Sentinel bleed: **cuff, finger, tube, theatre**",
+  "sec": "Viva points",
+  "src": "Thoracic 12 viva points",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare flexible and rigid bronchoscopy in reach, strengths, uses and contraindications.",
+  "a": "- Flexible: subsegmental (ultrathin ≤3 mm reach 9th-12th generation); sedation; diagnosis, toilet, tube placement; absolute contraindication **refractory hypoxaemia**\n- Rigid: trachea and proximal bronchi; **secures airway and ventilates**; massive haemoptysis, obstruction, foreign body, debulking, silicone stents, children; relative: coagulopathy, high ventilatory demand\n- **Benzocaine** → methaemoglobinaemia: methylene blue",
+  "sec": "Bronchoscopy, airway intervention and mediastinal staging procedures",
+  "src": "TSRA ch. 3 (Hameed, Detterbeck)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the features of each tool for opening an obstructed airway (TSRA ch. 3)?",
+  "a": "- **Nd:YAG**: most used, penetrates **up to 10 mm**; FiO2 **<30%**\n- Electrocautery: snare/forceps/knife\n- **Argon plasma**: non-contact, vascular lesions; **gas embolism**\n- **Microdebrider**: rigid only, no fire, not beyond bronchus intermedius\n- Balloon: 30 s-2 min, adjunct\n- **Cryotherapy**: no fire/perforation, weeks\n- PDT: sensitiser 24-48 h before, sunburn; not with fistula\n- Brachytherapy: delayed",
+  "sec": "Bronchoscopy, airway intervention and mediastinal staging procedures",
+  "src": "TSRA ch. 3 (Hameed, Detterbeck)",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare silicone, self-expanding metal and hybrid airway stents.",
+  "a": "- **Silicone**: cheap, durable, **removable**, little granulation; needs rigid scope, migrates, narrower lumen plugs\n- **SEMS**: flexible placement, strong radial force, wide lumen, rarely migrates; suits tight/distorted stenoses and **fistulae**; granulation, perforation, **hard to remove**\n- **Hybrid (covered)**: easier to reposition, little ingrowth; dearest, migrates more",
+  "sec": "Bronchoscopy, airway intervention and mediastinal staging procedures",
+  "src": "TSRA ch. 3 (Hameed, Detterbeck)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications for airway stents (TSRA ch. 3), and what is navigational bronchoscopy?",
+  "a": "Stents: extrinsic compression, inoperable malignant obstruction, **benign stricture only when surgery not possible or delayed**, malacia, TOF, transplant anastomotic complications\nNavigational bronchoscopy: CT airway map + electromagnetic field guides a catheter for biopsy, marking or fiducials; low pneumothorax risk",
+  "sec": "Bronchoscopy, airway intervention and mediastinal staging procedures",
+  "src": "TSRA ch. 3 (Hameed, Detterbeck)",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare cervical mediastinoscopy and EBUS for mediastinal staging.",
+  "a": "- Mediastinoscopy: pretracheal, paratracheal, anterior subcarinal; GA in theatre; video accuracy **about 95%**, FN **<1.5%**; morbidity **1.5-3%**, mortality **<0.1%**\n- EBUS: **2, 4, 7, 10, 11** (EUS adds para-oesophageal, coeliac); sedation, day case; more FN, less tissue; 22 G needle",
+  "sec": "Bronchoscopy, airway intervention and mediastinal staging procedures",
+  "src": "TSRA ch. 3 (Hameed, Detterbeck)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are cervical mediastinoscopy and anterior mediastinotomy performed?",
+  "a": "- Mediastinoscopy: neck extended; **3 cm incision 2 cm above the notch**; open pretracheal fascia, blunt plane on front of trachea behind great vessels; **avoid diathermy on the left** (RLN)\n- Chamberlain: **1.5-2 cm** incision over **2nd-4th space** for AP nodes; ITA often divided\n- Before biopsy of large anterior mass: **upright and supine flow-volume loops** (fixed vs variable)",
+  "sec": "Bronchoscopy, airway intervention and mediastinal staging procedures",
+  "src": "TSRA ch. 3 (Hameed, Detterbeck)",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare apnoeic, spontaneous assisted and controlled ventilation during rigid bronchoscopy.",
+  "a": "- **Apnoeic**: preoxygenate, pause at SpO2 ~92% to reoxygenate; hypoxaemia, hypercapnia; largely abandoned\n- **Spontaneous assisted**: TIVA, assisted breaths 10-20/min; traditional for children's foreign bodies; more **laryngospasm** and coughing; complications ~18%\n- **Controlled**: paralysed, ports capped, pharynx packed; leak makes volumes unreliable; **gauze is a fire risk**",
+  "sec": "Ventilation during rigid bronchoscopy: apnoeic, spontaneous, controlled and jet",
+  "src": "de Lima Can J Anesth 2018; Tandon Shanghai Chest 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the settings and hazards of jet ventilation through a rigid bronchoscope?",
+  "a": "- Low-frequency **10-30/min**; high-frequency **120-600/min**; superimposed for laryngotracheal stenosis\n- VT **1-3 mL/kg**\n- Driving pressure about **1.5 bar (20 psi)**; inspiration **30-40%** of cycle; PEEP **≤10 cmH2O**; keep expiratory path open\n- Hazards: barotrauma, air trapping, hypercapnia, mucosal drying\n- Unsuitable: pneumonia, acute asthma, severe obesity, poor oxygenation\n- No inhalational agents (open system)",
+  "sec": "Ventilation during rigid bronchoscopy: apnoeic, spontaneous, controlled and jet",
+  "src": "de Lima Can J Anesth 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What anaesthetic technique is used for rigid bronchoscopy?",
+  "a": "- **TIVA** (propofol ± remifentanil): leak makes volatiles unreliable and pollutes; sevoflurane induction in children for spontaneous breathing\n- BIS **40-60**\n- Suxamethonium about **0.5 mg/kg** (spontaneous breathing returns, assess dynamic collapse), or low-dose rocuronium + sugammadex\n- **Full reversal** matters\n- Absolute contraindication: **unstable cervical spine**",
+  "sec": "Ventilation during rigid bronchoscopy: apnoeic, spontaneous, controlled and jet",
+  "src": "de Lima Can J Anesth 2018; Tandon 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the complications of rigid bronchoscopy and jet ventilation?",
+  "a": "- Mechanical: teeth, oropharynx, cord trauma, laryngospasm, pneumothorax, haemorrhage, death\n- Systemic: vasovagal, hypoxaemia, hypercapnia, arrhythmia, respiratory failure\n- Jet barotrauma: **pneumothorax (incl. tension)**, pneumomediastinum, surgical emphysema",
+  "sec": "Ventilation during rigid bronchoscopy: apnoeic, spontaneous, controlled and jet",
+  "src": "Tandon 2020; de Lima 2018",
+  "tag": "complication"
+ },
+ {
+  "q": "What numbers does Tandon give for cryotherapy, balloons and stents in therapeutic bronchoscopy?",
+  "a": "- Cryotherapy: about **-89°C** with N2O, **3-5 freeze-thaw cycles of 30-60 s**; repeat bronchoscopy **2-4 days** later\n- Balloon: **1 mm** steps; ~1 min malignant, 2 min benign\n- Stent 1-2 mm > largest balloon; 5-10 mm (metal) or 10-15 mm (silicone) beyond disease\n- AQuIRE: airway opened **93%**, dyspnoea better 48%, QoL better **42%**",
+  "sec": "Ventilation during rigid bronchoscopy: apnoeic, spontaneous, controlled and jet",
+  "src": "Tandon 2020",
+  "tag": "number"
+ },
+ {
+  "q": "How should central airway obstruction be described, and what classifications exist?",
+  "a": "- Site: subglottis, trachea, main bronchi, bronchus intermedius\n- Nature: malignant/benign; intraluminal, extrinsic or mixed; **fixed or dynamic** (can coexist)\n- **Freitag (ERS 2007)**: type, degree, location; not clinically validated, no histology\n- **Myer-Cotton**: subglottic stenosis by % lumen obstructed\n- No classification widely adopted",
+  "sec": "Endoscopic appearances of central airway disease",
+  "src": "Hattab AME Med J 2024; Guedes BMC Pulm Med 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "How do simple and complex post-intubation stenoses differ, and how is each treated?",
+  "a": "- **Simple**: web-like concentric membrane **<1 cm**, cartilage intact → **radial incisions** (diathermy/laser) then balloon\n- **Complex**: **>1 cm** and/or cartilage destroyed (malacia) → stabilise endoscopically, then **resection** if fit; silicone stent, T-tube or tracheostomy if not\n- Metal stents in benign disease: **last resort**\n- Steroid injection, mitomycin C: mixed evidence",
+  "sec": "Endoscopic appearances of central airway disease",
+  "src": "Hattab AME Med J 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What do idiopathic subglottic stenosis, GPA and relapsing polychondritis look like bronchoscopically?",
+  "a": "- **Idiopathic subglottic stenosis**: short circumferential narrowing at the cricoid; **women in their 40s-50s**\n- **GPA**: scarred subglottic and bronchial stenoses; distal disease common, recurs; treat with steroids, cyclophosphamide or rituximab\n- **Relapsing polychondritis**: inflamed cartilage, **posterior membrane spared**; oedema then malacia",
+  "sec": "Endoscopic appearances of central airway disease",
+  "src": "Hattab AME Med J 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the endoscopic features of TBPO, amyloid, sarcoid, TB, aspergillosis and RRP?",
+  "a": "- **TBPO**: hard bony nodules on rings, **posterior membrane spared**; usually harmless\n- **Amyloid**: irregular white deposits, often **posterior wall**\n- Sarcoid: node compression, granulomas, fibrosis\n- **TB**: endobronchial, often lobar, 7 subtypes; mostly conservative (intervention linked to recurrence)\n- Aspergillosis: pseudomembranous, ulcerative, obstructive, invasive\n- **RRP (HPV 6/11)**: white polypoid recurrent lesions",
+  "sec": "Endoscopic appearances of central airway disease",
+  "src": "Hattab AME Med J 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "How are dynamic airway collapse and transplant airway complications managed?",
+  "a": "- **EDAC**: posterior membrane bows in on expiration; **TBM**: cartilage softens, expiratory CT very sensitive\n- Dynamic collapse: treat comorbidity, **CPAP** titrated at bronchoscopy; **avoid stents**; tracheoplasty\n- Transplant: necrosis, dehiscence, granulation, stenosis (central within 2 cm of anastomosis), malacia, vanishing bronchus\n- ISHLT: observe partial dehiscence; balloon stenosis; stent if frequent; surgery last\n- Observe <50% narrowing or symptom-free",
+  "sec": "Endoscopic appearances of central airway disease",
+  "src": "Hattab AME Med J 2024; ISHLT 2018 as cited",
+  "tag": "decision"
+ },
+ {
+  "q": "Which algorithm applies to each acute airway emergency setting?",
+  "a": "- Anaesthetised, cannot intubate: **DAS 2025** Plans A-D\n- Post-extubation stridor: **cuff leak test and steroids** (ATS/CHEST 2017); reintubate if failing\n- Tracheostomy in distress: **NTSP green**\n- Laryngectomy: **NTSP red**\n- Central obstruction: temporise, rigid bronchoscopy in theatre\n- After tracheal resection: small uncuffed tube, steroids, fluid restriction",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "Thoracic 12 algorithm table (DAS 2025, ATS/CHEST 2017, NTSP, TSRA ch. 3/40)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key features of the DAS 2025 unanticipated difficult intubation guideline?",
+  "a": "- **65 recommendations** (1,241 papers, three-round Delphi)\n- Linear algorithm kept: A intubation, B SGA, C facemask, D eFONA\n- Priorities: continuous oxygen, **first-attempt success**, waveform capnography\n- Shifts: **videolaryngoscopy first line**, **earlier neuromuscular blockade**, revised rescue, **standardised vertical-incision eFONA**\n- Philosophy: maximise success rather than manage failure",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "DAS 2025 abstract and BJA editorial; NYSORA",
+  "tag": "guideline"
+ },
+ {
+  "q": "What manoeuvres improve a poor view at Plan A, and when can an SGA be kept at Plan B?",
+  "a": "- Plan A: video or direct laryngoscopy, bougie/stylet; **external laryngeal manipulation, release cricoid, rotate the tube**; max 3 + 1 expert\n- Plan B: second-generation SGA, max 3; if ventilation easy and **aspiration risk low** it can be kept, otherwise consider waking",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NHS Lanarkshire 2026 (local, based on DAS 2025; check vs full DAS)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the likelihood ratios of the cuff leak test, and what did test-guided care do in simulation?",
+  "a": "- Sensitivity 0.56, specificity 0.92; **LR+ 5.9, LR- 0.48**\n- Failed test raises likelihood of obstruction about **sixfold**; passed test misses almost half\n- Simulated test-guided care: reintubation 4.2% → 2.4%, stridor 6.7% → 4.0%, but **delayed extubation in a further 9.2%**\n- Do oral care before the test",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "ATS/CHEST 2017 (Girard), recommendation pages",
+  "tag": "number"
+ },
+ {
+  "q": "What is the viva order for a stridulous patient?",
+  "a": "- **Oxygen and senior help**\n- Decide which of the **six settings** applies\n- **Temporise** (steroids, racemic adrenaline, heliox)\n- Secure the airway in the right place (theatre for central obstruction)\n- Know how front-of-neck access differs with a **tracheostomy, laryngectomy and intact larynx**",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "TSRA ch. 3 and 40",
+  "tag": "viva"
+ },
+ {
+  "q": "How did the ST4 course teach cross-field ventilation, and how does it differ from Thoracic 2?",
+  "a": "- Standard ETT or **DLT** at the start; airway opened, oral tube withdrawn; sterile tube into distal airway across field\n- After posterior suture line, oral tube advanced through the anastomosis\n- Thoracic 2 (Tapias and Lanuti 2018) prefers an **extra-long single-lumen tube**: DLT stiff at carina\n- Same sequence in both",
+  "sec": "ST4 course slides: cross-field ventilation and carinal reconstruction (course emphasis)",
+  "src": "SCTS ST4 course slides 144-151; Tapias and Lanuti 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What carinal reconstruction types were taught, and what did the course say about flow-volume loops?",
+  "a": "- **True neocarina**; **proximal (tracheal) reimplantation** of a bronchus; **distal (bronchial) reimplantation**\n- Choice depends on length resected, anatomy, experience\n- Flow-volume loops: eight standard patterns plus variable intrathoracic (TBM): **'common exam question, rarely helpful clinically'**",
+  "sec": "ST4 course slides: cross-field ventilation and carinal reconstruction (course emphasis)",
+  "src": "SCTS ST4 course slides 144-148",
+  "tag": "classification"
+ },
+ {
+  "q": "How do argon plasma coagulation, cryotherapy and Nd:YAG laser work in malignant airway obstruction (course teaching)?",
+  "a": "- **APC**: non-contact; ionised argon carries current; superficial haemostasis, ablation; up to 4000 V (unchecked)\n- **Cryotherapy**: freeze-thaw → vasoconstriction, microthrombi, necrosis; ~10 s applications (slides) vs 3-5 cycles of 30-60 s (Tandon, unresolved); delayed, repeat bronchoscopy\n- **Nd:YAG**: penetration 5-10 mm, coagulates/vaporises; **fire parallel to the airway**; smoke evacuator, eye protection",
+  "sec": "Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline",
+  "src": "ST4 course slides 292-295; TSRA ch. 3",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare covered metal, uncovered metal and silicone stents as taught on the ST4 course.",
+  "a": "- **Covered metal**: stops ingrowth, fewer fractures, spreads radial force\n- **Uncovered metal**: incorporated and epithelialised in **3-4 months**; ingrowth makes removal extremely hard: **permanent**\n- **Silicone**: cheap, inert, no ingrowth, easily removed; migrates more (10% taught; 3-10% elsewhere); thick wall, secretions; rigid scope needed\n- Balloon steps e.g. 6, 8, 10 mm",
+  "sec": "Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline",
+  "src": "ST4 course slides 295-301 (3-4 months and 10% not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "Name examples of each airway stent family taught on the ST4 course.",
+  "a": "- Balloon-expandable metal: **Palmaz, Strecker**\n- Self-expanding metal: **Gianturco-Z, Wallstent, Ultraflex** (nitinol)\n- Silicone: **Dumon, Hood, Montgomery T-tube**\n- Hybrid: Reynder, Dynamic, **Polyflex**, Novastent, AERO\n- Y-stent (metal or silicone) for carinal disease",
+  "sec": "Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline",
+  "src": "ST4 course slide 297",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the CHEST 2025 central airway obstruction guideline recommend?",
+  "a": "- Shared decision-making, MDT: good practice statement\n- Therapeutic bronchoscopy as **adjunct** to systemic therapy/RT\n- **Rigid rather than flexible** for therapeutic work\n- **GA or deep sedation** rather than moderate\n- Stent only if other treatments failed\n- Non-malignant: surgery or bronchoscopy; malignant endobronchial: either for initial relief\n- All **conditional, very low certainty**",
+  "sec": "Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline",
+  "src": "Mahmood Chest 2025 (abstract and press release only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the remaining CHEST 2025 central airway obstruction recommendations (secondary report)?",
+  "a": "- Ventilation during rigid bronchoscopy: **jet or controlled or spontaneous assisted**\n- Symptomatic endobronchial disease: excise or ablate\n- Non-malignant stenosis: **dilatation**, alone or combined\n- Stented patients: surveillance bronchoscopy (routine or symptom-prompted)\n- Non-ablative local treatment: may be used or withheld\n- Surgery for localised primary tumours incl. **carcinoid**\n- All conditional, very low",
+  "sec": "CHEST 2025 central airway obstruction guideline: the remaining recommendations (secondary report)",
+  "src": "Secondary reports of CHEST 2025 (chestnet.org, CHEST Physician, ICU Management); not verified",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is central airway obstruction defined in CHEST 2025, and where do the reports disagree?",
+  "a": "- CAO = **50% or more narrowing** of trachea or main bronchi; lung cancer commonest malignant cause\n- Rigid preferred for proximal and critical obstruction; 11 PICO questions\n- Disagreement: abstract 1 GPS + 10 graded; news summary and press release 12 items\n- GPS: shared decision-making (press release) vs full assessment incl. CT and bloods (news summary)",
+  "sec": "CHEST 2025 central airway obstruction guideline: the remaining recommendations (secondary report)",
+  "src": "Secondary reports of CHEST 2025; not verified",
+  "tag": "viva"
+ },
+ {
+  "q": "What is recurrent respiratory papillomatosis, and why does it recur after apparently complete removal?",
+  "a": "- Benign squamous papillomas caused by **HPV**, recurring and spreading along the airway; **no cure**\n- Histology: stratified squamous epithelium over fibrovascular core; koilocytic atypia\n- HPV is present in **normal-looking mucosa** next to papillomas; virus infects basal cells and may stay **latent**",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "StatPearls 2023; Welschmeyer 2021",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which HPV types cause RRP, and how do they relate to severity?",
+  "a": "- **HPV 6 and 11** cause most cases (low malignant potential); 6 or 11 in **91%** typed (HPV 6 56%, HPV 11 45%)\n- **HPV 11** linked to more aggressive disease, but evidence conflicts\n- HPV 16, 18 (31, 33, 39) uncommon causes\n- Solitary adult squamous papilloma: HPV 16, 18, 31, 33, 35, more dysplasia",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "StatPearls; Welschmeyer; Sechi 2024; Ovcinnikova 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How do juvenile-onset and adult-onset RRP differ?",
+  "a": "- **JoRRP**: 4.3/100,000 children; mean age ~5 (median 3.4); **vertical** at delivery (maternal warts, vaginal delivery, first-born, teenage mother); more aggressive; onset <5 years marks severity\n- **AoRRP**: 1.8/100,000; mean ~37; thought sexual (mixed evidence); milder; **dysplasia 50% vs 10%**\n- Burden: ~4 operations a year; 7% of JoRRP >100 lifetime",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "Welschmeyer; StatPearls; Meites 2021; Benedict and Derkay; Ovcinnikova",
+  "tag": "classification"
+ },
+ {
+  "q": "Where does RRP occur in the airway, and why does injury to normal mucosa matter?",
+  "a": "- Larynx commonest, especially **true vocal folds**; then supraglottis, anterior commissure, subglottis, trachea\n- Favours **squamociliary junctions** (transition zones)\n- Injury creates **new iatrogenic junctions** and new foci; new lesions next to old in **66-83%**\n- Distal spread to trachea/bronchi = more severe disease",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "Welschmeyer; StatPearls; Ivancic",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How common is lung involvement in RRP, and who gets it?",
+  "a": "- Pooled prevalence **8%** (range 1-35%); 'up to 8.9%' (Pai)\n- French cohort with lower-tract disease: lung in **85% juvenile** vs 15% adult onset\n- Linked to juvenile onset, **repeated debulking**, malignant transformation, **tracheostomy**, tracheal disease",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "Sechi 2024; Pai 2022 (abstract); Ratsihorimanana 2025 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "How does RRP present, and what is the classic misdiagnosis?",
+  "a": "- Hoarseness, voice loss, stridor, distress; lower airway: chronic cough, wheeze, dyspnoea, infections\n- Second commonest cause of **hoarseness in children**\n- Misdiagnosed as **refractory asthma** (6-year-old with tracheobronchial and lung disease, no laryngeal disease)\n- Unexplained chronic cough deserves bronchoscopy\n- Bronchoscopy: grape-like clusters with central vascular cores (blue dots on NBI)",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "StatPearls; Fortes 2017 (abstract); Cuestas 2019; Ling 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What does CT show in lower-airway and lung RRP?",
+  "a": "- Tracheal nodules **87.5%**; solid lung nodules 87.5%; **cavitating nodules 81%**; masses 37.5%\n- **Bilateral** in every case; malignant change in 5 of 16\n- Pattern: many multilobulated, often cavitated nodules through both lungs\n- **New solid mass** among cavitating nodules: think carcinoma\n- CT not needed for laryngeal disease alone",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "Fortes 2017 J Bras Pneumol (abstract); StatPearls",
+  "tag": "number"
+ },
+ {
+  "q": "How is RRP staged with the Derkay score?",
+  "a": "- **Anatomical**: each subsite scored **0 none, 1 surface, 2 raised, 3 bulky**, summed\n- **Clinical**: voice, stridor (none/activity/rest), urgency, respiratory distress (points not found in primary source)\n- NIH avelumab trial entry: anatomical **≥10**; partial response = fall ≥30%; progression = rise ≥50%\n- Stridor at rest and distress are the top bands",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "Ivancic 2018; NIH NCT02859454 protocol; medicalalgorithms.com (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "How often does RRP transform to squamous carcinoma, and what is the strongest risk factor?",
+  "a": "- Overall **1-4%** (2-4%; spontaneous 2-3%)\n- Adult onset: 4.5%\n- **Pulmonary RRP: 32 times** the lifetime risk\n- Lung tumour among lung-involved: pooled **4%**\n- French lower-tract cohort: 34% transformed; mortality 16%\n- Strongest: **lung involvement**; smoking and HPV 11 uncertain; can occur >10 years later",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "StatPearls; Welschmeyer; Ivancic; Ovcinnikova; Pai 2022; Sechi 2024; Ratsihorimanana 2025",
+  "tag": "number"
+ },
+ {
+  "q": "Give the four RRP viva one-liners.",
+  "a": "- Which HPV types? **6 and 11**, low risk; 16/18 uncommon; 11 may be more aggressive\n- Why does it recur? **Latent virus in normal-looking mucosa**\n- Who gets lung disease? Juvenile onset, many operations, tracheal disease, tracheostomy; about **8%**\n- Why does lung disease matter? **32 times** the risk of squamous carcinoma",
+  "sec": "Recurrent respiratory papillomatosis, part 1: the disease, staging and malignant change",
+  "src": "RRP part 1 viva lines",
+  "tag": "viva"
+ },
+ {
+  "q": "What surgical tools are used for RRP debulking, and their pros and cons?",
+  "a": "- Aim: remove papilloma, **keep normal mucosa**, accept residual disease\n- **CO2 laser (10,600 nm)**: traditional gold standard\n- **KTP (532 nm)**: photoangiolytic, can be done awake in adults\n- Pulsed dye (585 nm): less coagulation than KTP\n- **Microdebrider**: bulky disease, no thermal injury, fold scarring risk\n- Cold steel: worse voice\n- Coblation (60-65°C): small series only",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "StatPearls; Ivancic; Welschmeyer; NICE IP 992",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is tracheostomy avoided in RRP?",
+  "a": "- Creates a **new squamociliary transition zone**, promotes **distal spread**\n- Stoma colonised rapidly\n- Try flexible bronchoscope or VL intubation first; if unavoidable, **decannulate early**\n- Suspect lung papillomatosis in any RRP patient with a tracheostomy\n- Laser drawbacks: fire, deep injury, TOF, anterior commissure web, subglottic stenosis",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "StatPearls; Ivancic; Padvi 2024; Xiao 2015; Pai 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "When should adjuvant therapy be added in RRP, and what does the RRP Foundation 2026 recommend?",
+  "a": "- **>4 procedures a year**, rapid regrowth, airway compromise, distal spread\n- Cidofovir: extralaryngeal spread or **>6 operations a year**\n- About **20%** need adjuvant\n- RRP Foundation 2026: **HPV vaccination for all**; type virus, image lungs; **HPV-specific immunotherapy first line**; systemic **bevacizumab second line** (must be continued)",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "StatPearls; Welschmeyer; Ivancic; RRP Foundation 2026 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is bevacizumab used in RRP, and what are its risks?",
+  "a": "- Intralesional with KTP: control in 19 of 20 adults; Derkay fell 58% in children; risk pyogenic granuloma\n- Systemic: **5-10 mg/kg every 2-4 weeks**; all 8 responded; practice 10 mg/kg every 2-3 months\n- Pulmonary RRP: lung response in **75%**, laryngotracheal 83%\n- Risks: **haemoptysis**, hypertension, thrombosis, proteinuria; check renal function and echo; **regrowth after stopping**",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "US survey 2017; Benedict and Derkay; Laryngoscope 2024 (abstracts); Ivancic",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the evidence and concern with intralesional cidofovir in RRP?",
+  "a": "- Off-label antiviral; complete remission 75% (juvenile) and 89% (adult) in small series\n- Main worry: **carcinogenicity**: dysplasia in 5 of 188 (**2.7%**), no higher than spontaneous 2-3%\n- Hepatotoxicity 2 of 32; new lesions at injection sites\n- **No clinical trial has proven efficacy**",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Ivancic; Broekema 2008; Wierzbicka 2011; StatPearls",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the evidence for HPV vaccination in RRP, as adjuvant and as prevention?",
+  "a": "- Adjuvant meta-analysis (63 pts): interval **7.0 → 34.5 months**; uncontrolled\n- Australia (quadrivalent from 2007): JoRRP **0.16 → 0.02 per 100,000** (2012-2016); no mother of 15 new cases vaccinated\n- US: 2.0 → 0.5 per 100,000 births (RR 0.2)\n- Gardasil 9: two doses if started 9-14, three later\n- Interferon: historical, not sustained",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Welschmeyer; Ivancic; Benedict and Derkay; Novakovic 2018; Meites 2021",
+  "tag": "trial"
+ },
+ {
+  "q": "What is PRGN-2012, and what did its pivotal trial show?",
+  "a": "- **Papzimeos** (zopapogene imadenovec): gorilla adenovirus vector with HPV 6/11 fusion antigen → HPV-specific T cells\n- FDA **full approval 14 Aug 2025**, adults\n- **5x10^11 PU SC** on days 1, 15, 43, 85, first after debulking\n- Single-arm phase 1/2 (≥3 interventions/yr): complete response **18 of 35 (51%)**; 43% at 24 months\n- AEs ≤grade 2; thrombosis a potential risk; not studied in children",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "FDA SBRA and press release Aug 2025; Norberg Lancet Respir Med 2025 (abstract)",
+  "tag": "drug"
+ },
+ {
+  "q": "What immunotherapies other than PRGN-2012 have been tried in RRP?",
+  "a": "- **Avelumab** (anti-PD-L1, 12 adults): all laryngeal improved, 5 of 9 partial response; **none of 4 with lung disease** responded\n- **Bintrafusp alfa**: failed; operations rose in 4 of 8; **TGF-beta restrains papillomas** → avoid blocking it\n- Pembrolizumab: phase II encouraging; one malignant RRP case (CPS 100) responded",
+  "sec": "Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma",
+  "src": "Allen 2019; Robbins 2021; Mizuno 2024 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the airway management options for RRP surgery and their trade-offs?",
+  "a": "- Spontaneous ventilation (TIVA), small tube, intermittent apnoea, jet\n- Stridulous child: **no relaxant** until airway secured\n- Intubation limits access, may spread disease\n- Jet (1,093-procedure review): laryngospasm, barotrauma, pneumothorax; 'blows papilloma distally' **not found in primary source**\n- THRIVE in 122 children: fewer extubations (1 vs 3), lowest SpO2 98% vs 85%; **no CO2 clearance**; used microdebrider, not CO2 laser",
+  "sec": "Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma",
+  "src": "Padvi 2024; Lei 2025; Harshad 2015; NICE IP 992",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the evidence that surgical smoke transmits HPV to staff, and what precautions apply?",
+  "a": "- Laser surgeon with laryngeal papillomatosis (HPV 6/11) after treating warts\n- Two gynaecologists with HPV 16 oropharyngeal cancer\n- Mouse model: plume and filter material **highly infectious**\n- Against: no HPV 16 in TORS electrocautery fumes\n- Precautions: **smoke evacuation, N95/FFP or laser masks** (surgical masks inadequate), eye and skin protection, **HPV vaccination** for exposed staff",
+  "sec": "Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma",
+  "src": "Hallmo 1991; Rioux 2013; Best 2020; Subbarayan 2020; ELS/UEP 2026 (abstracts)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the thoracic surgeon's role in tracheobronchial and pulmonary RRP?",
+  "a": "- Tissue-sparing bronchoscopic debulking (microdebrider, lasers, cryotherapy, APC)\n- Pulmonary: MDT, HPV typing, **CT follow-up**, biopsy of suspicious lesions, consider systemic therapy\n- **Growing solid mass**, invasion or CT change: needs tissue; carcinoma treated as primary lung SCC\n- Lobectomy may show atypia only: papilloma/carcinoma line hard to draw\n- Follow-up lifelong: Derkay, VHI, CT",
+  "sec": "Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma",
+  "src": "Tran 2018; Yang 2026; Kohli 2025; Pai 2022; Nainani 2025 (case reports/abstracts)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does a solitary bronchial squamous papilloma differ from RRP, and how is it treated?",
+  "a": "- Adults, median **57**, **76% men**; squamous type often smokers\n- Types: squamous (27/41), glandular (rarest), mixed\n- HPV in 5 of 7 squamous; did not predict recurrence\n- Atypia 29%; 3 of 18 recurred; hard to separate from papillary SCC\n- Treat: **complete excision**, endoscopic/laser then surveillance; sleeve if invasive; lobectomy if carcinoma not excluded\n- Mimic: fibroepithelial polyp (ciliated lining)",
+  "sec": "Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma",
+  "src": "Flieder Am J Surg Pathol 1998 (abstract); TSRA ch. 18",
+  "tag": "classification"
+ },
+ {
+  "q": "A ventilated patient a month after tracheostomy has bile in the tracheal secretions: what is the differential and how do you confirm a TOF?",
+  "a": "- Reflux/aspiration vs **tracheo-oesophageal fistula**\n- Risks: diabetes, steroids, infection, hypotension, long intubation; cuff ~**30 cmH2O (22 mmHg)** impairs mucosal flow; NG tube behind cuff\n- Signs: bile/feed in tube, gastric distension, lost volumes\n- Tests: contrast swallow with **iso-osmolar** contrast; CT; **bronchoscopy** with tube withdrawn to see cuff site; oesophagoscopy",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you stop the soiling from an acquired TOF before repair?",
+  "a": "- Rarely heals alone\n- Head up **>30°**\n- **Cuff below fistula, above carina**, minimal pressure (adjustable-flange or extra-long tube)\n- **Wean** (PPV holds tract open)\n- **Remove NG tube**; gastrostomy to vent and feed; nutrition\n- Bridge if cannot wait: covered tracheal or oesophageal stent; **a stent in each lumen enlarges the fistula**",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is an acquired TOF repaired, with and without tracheal resection?",
+  "a": "- Without resection: low collar extended left; divide **left inferior thyroid artery**; dissect in groove on oesophageal wall; excise fistula; trachea **interrupted 3-0/4-0 absorbable**, knots outside; oesophagus **two layers**; **SCM flap** between\n- With resection: open trachea below fistula, cross-field; divide above; oesophagus two layers + flap; end-to-end **4-0 absorbable**; new tube beyond repair; extubate early",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the TOF curveballs: too big to close, left broncho-oesophageal fistula, and recurrent cancer after oesophagectomy?",
+  "a": "- Too big: take it with a cuff of oesophageal wall to rebuild membranous trachea; biologic patch, pericardium, aortic homograft\n- Left broncho-oesophageal: **right thoracotomy or sternotomy**; pulmonary ligament and U-shaped pericardial release, or sleeve; flap\n- Recurrent cancer at anastomosis: palliation, survival **<10% at 12 months**; covered stents; exclusion last; CRT may help",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "viva"
+ },
+ {
+  "q": "How does TSRA ch. 28 describe tracheo-innominate fistula timing, risks and operation?",
+  "a": "- Peak **2-4 weeks**, **75% in first month**, often after sentinel bleed; near-universal mortality\n- Risks: high cuff pressure, stoma **below 4th ring**, high innominate, sepsis, steroids, RT\n- Over-inflate cuff (**85%**); withdraw tube slowly pressing forward; oral intubation; finger compression to theatre\n- Sternotomy, proximal and distal control, **ligate** (preferred in contaminated emergency)\n- CTA only if bleeding stopped",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you assess and treat a post-decannulation stomal stenosis (TSRA ch. 28)?",
+  "a": "- A-shaped anterior stenosis at old stoma; rest symptoms usually **<30% of normal diameter**\n- Laryngoscopy, dynamic CT, loops, then rigid bronchoscopy: **IV anaesthesia, no relaxant**\n- **<5 mm**: graded rigid dilators; >5 mm: scope dilates\n- Laser, balloon, stent, bougie only bridge; FiO2 **≤30%** with energy\n- **Resection is definitive**; unfit/long: redo tracheostomy below, later silicone **T-tube**",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage a frail ventilated patient with a circumferential cuff stenosis, and a known stenosis that cannot be intubated?",
+  "a": "- Frail: longer tracheostomy across it; stepwise **balloon** (topical **mitomycin C** may slow restenosis); or stent (granulation at both ends → T-tube)\n- **Do not balloon a stenosis limited to the cartilaginous wall** (membranous tear)\n- Cannot intubate: **keep breathing, no relaxants**, theatre, rigid dilatation, jet, tube exchanger, small tube",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "viva"
+ },
+ {
+  "q": "What causes death from massive haemoptysis 6 weeks after tracheal resection, and how is a tight mid-tracheal anastomosis relieved?",
+  "a": "- Mobilised **innominate artery eroded into the anastomosis**: interpose a **muscle flap** at the first operation\n- Tight anastomosis: neck flexion (chin-to-chest), anterior and posterior mobilisation, **suprahyoid release** (1-1.5 cm, dysphagia)\n- Pearl: short focal stricture resect; long, multiple or unfit: dilate, tracheostomy or T-tube",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond)",
+  "tag": "viva"
+ },
+ {
+  "q": "Where do the notes disagree on tracheo-innominate fistula and tracheal surgery details (ch. 28)?",
+  "a": "- TIF operation: ch. 28 **ligation**; TSRA ch. 40 resect and reconstruct; Atlas division and oversewing\n- TIF timing: ch. 28 2-4 weeks; Atlas 1-3 weeks (unchecked)\n- Anaesthesia for stenosis: ch. 28 IV; TSRA ch. 41 inhalational\n- Suture: ch. 28 4-0 absorbable; notes single-layer PDS\n- Suprahyoid gain: 1-1.5 (ch. 28), 1-2 (ch. 29), 1.5-2 cm (Atlas)",
+  "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
+  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond); TSRA ch. 40/41; Atlas drafts",
+  "tag": "viva"
+ },
+ {
+  "q": "A smoker has a 2 cm mid-tracheal mass on CT: what is the differential and work-up?",
+  "a": "- Primary malignant/benign tumour, secondary tumour, stricture, extrinsic compression, foreign body, late asthma\n- CT neck and chest (**tumour length**); rigid/flexible bronchoscopy with biopsy, length and distance from cords and carina\n- EBUS (intrinsic vs extrinsic, depth); PFTs (flattened loops)\n- PET, brain MRI, abdominal CT; OGD/EUS if oesophagus involved",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which tracheal tumours are resectable (TSRA ch. 29)?",
+  "a": "- Any resectable, non-metastatic tumour in a fit patient\n- Usually **<4.5 cm long** (MGH, ~8 rings), little mediastinal invasion, clear margin achievable (ACC may be left positive and irradiated)\n- **No neoadjuvant**\n- Subglottic/laryngeal: laryngotracheal resection with ENT\n- Secondary tumours rarely (selected thyroid or T4 lung, en bloc)\n- SCC bleeds, **ACC obstructs**; ACC and mucoepidermoid do best",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the conduct of tracheal resection for tumour (TSRA ch. 29).",
+  "a": "- TIVA or slow inhalational, **no relaxant until airway secured**; rigid scope and jet ready; bypass standby\n- 25 G needle marks tumour limits\n- Collar incision; divide thyroid isthmus; dissect only at tumour, close to wall\n- Traction sutures **1 cm below** cut; divide below tumour; cross-field; ≤1 cm further dissection; frozen sections\n- Interrupted **4-0 absorbable**, knots outside, **4 mm apart and 4 mm from edge**, all placed before tying\n- Guardian stitch; extubate in theatre",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "technique"
+ },
+ {
+  "q": "What releases and adjuvant treatment does TSRA ch. 29 give for tracheal tumour resection?",
+  "a": "- Tension: **Montgomery suprahyoid release first (1-2 cm)**, then suprathyroid laryngeal, hilar/pericardial, pulmonary ligament\n- Bronchoscopy at end and at a week\n- Adjuvant RT **54-60 Gy** at about 2 months for most\n- Blood supply: segmental lateral vessels from inferior/superior thyroid (cervical), internal thoracic and bronchial (lower)",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage a patient in extremis from a tracheal tumour before histology?",
+  "a": "- Theatre, **IV sedation not GA**, rigid bronchoscopy (3.5-14 mm sizes)\n- Slide bevel past non-circumferential tumour, ventilate (jet), **core out**\n- Bleeding: tamponade with scope, cautery, laser, APC (low FiO2)\n- Circumferential: core out until scope passes\n- Extrinsic: rigid scope stents it; acute stent OK, but **not for intraluminal tumour**\n- **No emergency tracheostomy or radiotherapy**",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the absolute contraindications to tracheal resection for tumour?",
+  "a": "- **Over half the trachea** (trachea ~11 cm; >4.5 cm risks tension)\n- **Multiple positive nodes**\n- Invasion of unresectable organs\n- Mediastinal irradiation **over 60 Gy**\n- Distant metastases (squamous)\n- Prove nodal/distant disease by tissue\n- Length is the commonest reason resection fails",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you approach a tumour 2 cm above the carina, and an unfit patient with tracheal SCC?",
+  "a": "- Near carina: **sternotomy**, open anterior and posterior pericardium, reach bifurcation **between SVC and aorta**; or right thoracotomy if lung too; carinal resection higher risk\n- Unfit (79, renal failure, EF 30%): confirm histology; SCC: RT **≥60 Gy** in 1.8-2 Gy fractions, debulk if needed\n- Stents: palliation for recurrent unresectable or extrinsic, with debulking",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage laryngeal oedema and day-6 dehiscence after tracheal resection (ch. 29)?",
+  "a": "- Oedema: **small tube 48 h**, steroids, fluid restriction, head up; extubate in theatre at 48 h; fails: tracheostomy **two rings below**; consider strap flap\n- Day 6 fever, emphysema, stridor: **dehiscence** until proved otherwise\n- Flexible bronchoscopy with tube railroaded; theatre: tracheostomy below anastomosis, debride, drain, strap or SCM flap\n- Covered stent can bridge; anastomosis intact → look for oesophageal injury",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the pearls of tracheal tumour surgery (ch. 29)?",
+  "a": "- Rare, usually locally advanced; **selection makes the result**\n- Tissue and full extent before deciding\n- Induce gently, intubate at once, talk to the anaesthetist\n- **Tension beats margin**: accept a positive margin rather than a tight anastomosis\n- **Never take both recurrent nerves**\n- ACC: best after resection and with RT",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "TSRA Clinical Scenarios ch. 29 (Pirolli, Ogden)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the current evidence on adjuvant radiotherapy after resection of tracheal ACC?",
+  "a": "- No society guideline found\n- NCDB, **132 resected tracheal ACCs** (59.8% positive margins, 72% irradiated)\n- 5-yr survival **82.2% positive vs 82.0% negative margins**\n- No survival difference with RT after positive margin (82.0% vs 82.4%; HR 1.04)\n- Book said 54-60 Gy for most; Atlas RT after R0 SCC: **not confirmed**",
+  "sec": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "src": "Yang Ann Thorac Surg 2020 (abstract), checked 18 Dec 2026; book 54-60 Gy",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the FRCS Atlas teaching principles for airway reconstruction?",
+  "a": "- Map stenosis **length, level and distal airway**\n- Distinguish **fixed narrowing, malacia, extrinsic compression**\n- Plan ventilation **jointly with anaesthesia**\n- **Viable tissue and acceptable tension** are central\n- Postoperative stridor may be anastomotic change or **disease in another segment**",
+  "sec": "FRCS Atlas teaching notes: airway reconstruction",
+  "src": "FRCS Atlas teaching notes (private study, not guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "Where do the FRCS Atlas drafts disagree with TSRA on airway surgery?",
+  "a": "- TIF operation: TSRA resect and reconstruct; Atlas: divide/resect innominate, oversew stumps with muscle, **no synthetic graft in infected field**\n- Circumferential dissection: notes **1-1.5 cm** vs Atlas 1-2 cm beyond margins\n- Cuff pressure causing stenosis: TSRA above mucosal perfusion (no number); Atlas **>25-30 cmH2O** (builds disagree on unit)",
+  "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA ch. 40",
+  "tag": "viva"
+ },
+ {
+  "q": "What anatomical and assessment points do the FRCS Atlas drafts add for the trachea?",
+  "a": "- Cricoid at **C6**, carina at **T4-T5**\n- RLN enters larynx posteriorly at **cricothyroid joint** (why posterior cricoid plate kept)\n- Stridor at rest: lumen **<5-6 mm**, roughly **>70%** obstruction\n- Idiopathic subglottic stenosis: middle-aged women\n- Stomal stenosis = **A-frame deformity**",
+  "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why should a permanent metal stent not be placed in an operable benign tracheal stenosis?",
+  "a": "- Causes **granulation and erosion of healthy rings**\n- Can turn a resectable **2-3 cm** stricture into an **unresectable long** one\n- Use rigid dilatation, laser, cryotherapy or a **temporary silicone stent** only as a bridge or in truly inoperable disease",
+  "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; consistent with TSRA ch. 3",
+  "tag": "decision"
+ },
+ {
+  "q": "What resection technique details do the FRCS Atlas drafts add (release lengths, guardian stitch, approach)?",
+  "a": "- Suprahyoid release **1.5-2 cm**; right hilar/pericardial release 1.5-2 cm\n- Hilar release: divide inferior pulmonary ligament, **U-shaped pericardial incision** round inferior PV\n- Guardian stitch **5-7 days** (or 7); avoid hyperextension\n- Interrupted **4-0 absorbable**, knots outside\n- Distal trachea/carina: right posterolateral thoracotomy, **4th space**\n- Single-stage resection of 2.5 cm stenosis succeeds **>90%**",
+  "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What do the FRCS Atlas drafts say about anastomotic dehiscence and tracheo-innominate timing?",
+  "a": "- Dehiscence usually **days 5-10** (TSRA: days to weeks)\n- Minor: conservative, stent or tracheostomy through/below anastomosis\n- Major: urgent re-operation with **muscle flap** or T-tube\n- TIF sentinel bleed **1-3 weeks** after low tracheostomy\n- Finger manoeuvre = **Utley**; if cuff fails intubate orally past stoma, remove trach tube, compress",
+  "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "What proportions and outcomes do the FRCS Atlas drafts give for primary tracheal tumours?",
+  "a": "- About **80%** of adult primary tracheal tumours malignant\n- **SCC ~50%**, **ACC ~35%** (TSRA names both without %)\n- ACC after R1 with PORT: 5-yr survival **>70%**\n- SCC: R0 resection plus adjuvant RT (not confirmed by later check)",
+  "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "number"
+ }
+]

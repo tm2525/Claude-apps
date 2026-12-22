@@ -1,0 +1,422 @@
+[
+ {
+  "q": "How does congenital absence of the pericardium arise embryologically?",
+  "a": "- Pericardium forms in the **5th embryonic week** by fusion of the pleuropericardial membranes\n- Failure (possibly early atrophy of the left or right **duct of Cuvier**) leaves a complete or partial defect",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the incidence of congenital pericardial absence and what are its associations?",
+  "a": "- Incidence **under 1 in 10,000**, commoner in males; probably underestimated (mostly asymptomatic)\n- Often found by chance at surgery or on imaging\n- Associations: ASD, tricuspid atresia, bronchogenic cyst, pectus excavatum, VATER association",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What are the types of congenital pericardial absence and their relative frequency?",
+  "a": "- Complete left: **70%**\n- Complete right: **17%**\n- Complete bilateral: **9%**\n- Partial (left or right): **3 to 4%**\nComplete types are rarely complicated; partial defects are frequently complicated.",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "Why is a partial pericardial defect more dangerous than a complete one?",
+  "a": "- The **left atrial appendage or a ventricle can herniate** through it and strangulate\n- The rim can **compress a coronary artery**\n- Sudden death reported anecdotally\nA complete defect is generally free of complications.",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "How do complete and partial pericardial absence present clinically?",
+  "a": "- **Complete**: usually silent; atypical chest pain, breathlessness, palpitations, dizziness. Apex displaced back and lateral (beyond mid-axillary line), shifts with position; sometimes ejection murmur\n- **Partial**: more often symptomatic; **trepopnoea** (usually lying on the left) and chest pain from coronary compression",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the ECG and chest film findings in complete left pericardial absence?",
+  "a": "- ECG: right axis deviation, incomplete RBBB, poor R wave progression; electrical alternans described (partial: usually normal ECG)\n- CXR: **\"Snoopy sign\"** (straight, elongated left heart border), right border lost behind spine, lung between aorta and PA and between heart base and left hemidiaphragm\n- Partial left: may show bulge on upper left border (appendage herniation)",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the echo and cardiac MRI findings in congenital pericardial absence?",
+  "a": "- Echo: poor windows; apparent RV dilatation (can mimic ARVC or a shunt); paradoxical septal motion; \"teardrop\" heart; exaggerated posterior LV wall motion; \"pendulum\" motion on stress echo\n- CMR: leftward rotation, apex back and lateral; lung interposed; apical excursion up to **15 mm** (normal 1.5 to 2 mm); \"vertical cardiac flop\" prone. Best for high-risk partial features (LV creases, coronary compression, perfusion defects, herniated chamber)",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the role of gated CT in suspected pericardial absence?",
+  "a": "- **Most sensitive** for small or incomplete defects\n- Normal pericardium is **1 to 2 mm**, best seen in systole against epicardial fat\n- Direct sign: absence of both pericardium and fat\n- Drawbacks: radiation, no cine function (especially in children)",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "number"
+ },
+ {
+  "q": "How is congenital pericardial absence managed?",
+  "a": "- Complete or left-sided, asymptomatic: **no intervention**\n- Symptomatic or complicated partial (ischaemia, herniation): **surgery** – patch closure, total pericardiectomy, or enlarging the defect so nothing can be trapped\n- Asymptomatic uncomplicated partial: debated\nSame logic after intrapericardial pneumonectomy: close or deliberately enlarge the defect to prevent cardiac herniation.",
+  "sec": "Congenital absence of the pericardium",
+  "src": "Cipriani et al., ACC Expert Analysis 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What is a sinus of Valsalva aneurysm and how does it differ from a root aneurysm?",
+  "a": "- Dilatation of **one sinus** from weakness where the aortic media meets the aortic valve annulus; keeps enlarging by Laplace's law\n- Symmetrical root dilatation in Marfan, Loeys-Dietz or Ehlers-Danlos counts as **root aneurysm**, not SoV aneurysm",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario et al., J Cardiothorac Vasc Anesth 2021",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How common is sinus of Valsalva aneurysm?",
+  "a": "- Autopsy prevalence **below 0.1%**\n- About **0.2%** of Western cardiac surgical patients (StatPearls 0.2 to 0.9%; Garg 2016 0.14 to 0.96%)\n- Up to **5 times** commoner in Asian populations\n- Congenital cases about 4 times commoner in men",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; StatPearls 2025; Garg 2016",
+  "tag": "number"
+ },
+ {
+  "q": "Which sinus is involved in sinus of Valsalva aneurysm, and what are the associations?",
+  "a": "- Right **65 to 85%**, non-coronary 10 to 30%, left rare (1 to 5%)\n- **VSD in about 60%** of congenital cases (perimembranous in Western, supracristal/outlet in Asian series)\n- AR 20 to 30%; bicuspid valve up to 10%\n- Less often ASD, coarctation, PS or subaortic stenosis, PDA",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario et al., J Cardiothorac Vasc Anesth 2021",
+  "tag": "number"
+ },
+ {
+  "q": "What are the acquired causes of sinus of Valsalva aneurysm?",
+  "a": "- Endocarditis\n- Syphilis, tuberculosis\n- Atherosclerosis, cystic medial necrosis\n- Takayasu or Behçet aortitis\n- Trauma\n- Injury at valve replacement or VSD closure",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario et al., J Cardiothorac Vasc Anesth 2021",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the Sakakibara and Konno classification of sinus of Valsalva aneurysm.",
+  "a": "Congenital right and non-coronary sinus aneurysms rupturing into the right heart:\n- **I**: right sinus → RVOT just below pulmonary valve\n- **II**: right sinus → RV at crista supraventricularis\n- **IIIa**: right sinus → RA\n- **IIIv**: posterior right sinus → RV inlet\n- **IIIa+v**: right sinus → RA and RV\n- **IV**: non-coronary sinus → RA",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Sakakibara and Konno 1962, via Cirugía Cardiaca en México 2026 Table 1 (paper not opened)",
+  "tag": "classification"
+ },
+ {
+  "q": "Where does a sinus of Valsalva aneurysm rupture, and how does it present?",
+  "a": "- Sites: **RV about 60%, RA about 30%**; rarer LA, LV, pericardium, septum, PA. Left-sinus aneurysms reach LVOT or LA\n- Sudden breathlessness, chest pain or palpitations (mild to collapse)\n- New **continuous \"machinery\" murmur with thrill** at left sternal edge, then right heart failure from L-to-R shunt\n- Untreated ruptured right sinus aneurysm: mean survival about **4 years**",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; StatPearls 2025; Garg 2016",
+  "tag": "complication"
+ },
+ {
+  "q": "What problems can an unruptured sinus of Valsalva aneurysm cause as it grows?",
+  "a": "Usually found by chance. As it grows:\n- Coronary ischaemia (ostial distortion or compression)\n- RV or LV outflow obstruction\n- Aortic or tricuspid regurgitation\n- Conduction block or ventricular arrhythmia",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario et al., J Cardiothorac Vasc Anesth 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "How is a sinus of Valsalva aneurysm imaged?",
+  "a": "- **TTE first**: sensitivity 94 to 96%, specificity 99.9%; continuous turbulent flow with diastolic accentuation, aortic diastolic flow reversal; windsock sac\n- **TOE** intraoperative standard (before bypass: size, site, shunt, AR, coronaries, RV; after: residual shunt, new AR)\n- **CT angiography** for planning (test of choice per StatPearls)\n- CMR for Qp:Qs and AR; coronary angiography if CAD in question",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; StatPearls 2025; Canadian 2014 guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "When should a sinus of Valsalva aneurysm be operated on?",
+  "a": "- **Every ruptured** aneurysm and **every symptomatic** one\n- Asymptomatic unruptured: aortic root thresholds (Arcario): **5.5 cm** degenerative; 5.0 to 5.5 cm bicuspid; 4.0 to 5.0 cm Marfan/syndromic; 4.5 cm at other cardiac surgery; growth 0.3 to 0.5 cm/year\n- These come from 2010 to 2014 guidelines; current UK reference is ESC 2024 aortic guideline",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario et al. 2021 (older guideline thresholds)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the surgical approach for repair of a ruptured sinus of Valsalva aneurysm.",
+  "a": "- Sternotomy, aortic and bicaval cannulation, cardioplegic arrest (Joshi: del Nido directly into ostia)\n- Unruptured, or rupture into a ventricle without VSD: **aortotomy alone**\n- Rupture into a chamber: **dual approach** (aortotomy plus receiving chamber – RA, or RV/PA for types I and II); excise the windsock\n- Direct suture only for small defects; otherwise **patch on the aortic side** (Dacron or pericardium)",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; Joshi et al., Kardiochir Torakochir Pol 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is direct suture closure avoided for a large sinus of Valsalva aneurysm, and what else is done at the same operation?",
+  "a": "- Direct suture on a large aneurysm **distorts the root and the valve**\n- Same operation: close VSD (often outlet), deal with AR (repair or AVR), reimplant an involved coronary after excising and patching the sinus\n- Check the aortic valve on TOE before coming off bypass: **residual AR progresses to heart failure**",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; Joshi 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results and complications of sinus of Valsalva aneurysm repair?",
+  "a": "- Operative mortality **1 to 7%** (Arcario); StatPearls 1.9 to 3.6%, survival close to 90% at 15 years; Garg cites 95% at 20 years\n- Recurrence rare\n- Complications: residual or late AR, residual VSD, AV block (usually recovers), patch dehiscence",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; StatPearls 2025; Garg 2016",
+  "tag": "number"
+ },
+ {
+  "q": "What did Joshi 2021 show in their series of ruptured sinus of Valsalva aneurysms?",
+  "a": "- 21 ruptures, India, mean age 28; right sinus 16, non-coronary 5\n- VSD in **11 (52%)**, all patched\n- No 30-day deaths\n- 2 needed redo AVR for late severe AR; 1 died after redo for patch dehiscence\n- Lesson: **follow up for late AR**",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Joshi et al., Kardiochir Torakochir Pol 2021",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the role of transcatheter closure of a ruptured sinus of Valsalva aneurysm?",
+  "a": "- Usually transvenous with an AV wire loop; mostly duct occluders\n- Success **90 to 100%**, mortality 0 to 7% (StatPearls: 256 cases, 95.6% success, new/worse AR ~5%)\n- **Not suitable**: moderate/severe AR, defect >10 to 12 mm, more than one rupture site, large VSD, active endocarditis, other lesions needing surgery, large Qp:Qs\n- Complications: tamponade, worse AR, embolisation, residual shunt",
+  "sec": "Sinus of Valsalva aneurysm: classification, rupture sites and repair",
+  "src": "Arcario 2021; StatPearls 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Where does the conduction system lie in congenitally corrected TGA, and what is the surgical implication?",
+  "a": "- Situs solitus: AV node **anterior**, at junction of right-sided mitral annulus and limbus; bundle runs across front of LVOT just below pulmonary valve, then down right side of septum\n- Situs inversus (~10%): node posterior\n- High risk of **complete heart block** with any surgery: Kumar advises placing permanent pacing electrodes at operation",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What lesions are associated with congenitally corrected TGA?",
+  "a": "- Under 1% of CHD; AV and VA discordance (systemic morphological RV and tricuspid valve)\n- VSD **70 to 80%** (often malaligned)\n- LV (pulmonary) outflow obstruction 25 to 50%\n- Ebstein-like left-sided tricuspid valve with regurgitation ~1/3\n- Dextrocardia ~25%",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "number"
+ },
+ {
+  "q": "When should a patient with congenitally corrected TGA be operated on?",
+  "a": "- For **symptoms**\n- Without symptoms when **systemic RV function or tricuspid regurgitation is worsening**\n- Operating with a good RV and valve is debated",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What is a physiological ('classic') repair of ccTGA and its drawback?",
+  "a": "- Close VSD (through the mitral valve, sutures on the **RV side** of the septum), LV-to-PA conduit (deliberately undersized) for outflow obstruction, deal with tricuspid valve\n- Leaves the **RV systemic**: attrition from RV failure and TR\n- Still an option in older patients with a good RV",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What does a double switch for ccTGA involve and what does it require?",
+  "a": "- **Senning** (or Mustard if RA small) **plus arterial switch**\n- Needs a good-sized pulmonary root, a **\"conditioned\" LV** and normal PVR\n- Coronary ostia often deep with early branching: buttons may need pericardial augmentation",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the alternatives to the arterial double switch in ccTGA, and their indications?",
+  "a": "- **Atrial switch + Rastelli**: fixed LVOTO with routable VSD (VSD baffled LV→aorta via vertical RV incision; RV-PA conduit beside aorta)\n- **Hemi-Mustard + bidirectional Glenn** (Hanley): small RA or RV; less sinus node dysfunction, baffle obstruction, TR\n- **Nikaidoh**: VSD and LVOTO unsuitable for Rastelli\n- **Fontan**: dextrocardia, multiple/remote VSDs, straddling valves, hypoplastic ventricle\n- **Transplant**: too old to retrain or failed repair",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the commonest complications after anatomical repair of ccTGA?",
+  "a": "- **Heart block**\n- **SVC pathway obstruction**\n- **Conduit stenosis**",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar, J Thorac Dis 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "Why does the LV need retraining in ccTGA, and how is it done?",
+  "a": "- About **a third have an intact septum**, so the subpulmonary LV deconditions after birth (low pressure)\n- A large VSD or real PS keeps it trained\n- Otherwise a **PA band** pressure-loads it first\n- With a large VSD, elective double switch at about **6 months**",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar 2020; Lee et al., ACC Expert Analysis 2025",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the readiness criteria for a retrained LV before anatomical repair in ccTGA?",
+  "a": "No formal guideline; criteria used:\n- LV:RV pressure ratio **above 0.9**\n- EF **above 50 to 55%**\n- LVEDP **under 12 mmHg**\n- LV mass or wall thickness normal for age",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Lee et al., ACC Expert Analysis 2025, Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "How successful is LV retraining in ccTGA, and what is the catch?",
+  "a": "- **Over 90%** can be retrained\n- But those who needed retraining had more death, transplant and LV dysfunction later than those who did not\n- Works better young; higher mortality in older patients, in whom a band may be left as **\"destination\" palliation**",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Kumar 2020; Lee 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How do physiological and anatomical repair of ccTGA compare in the Jacob 2024 meta-analysis?",
+  "a": "535 vs 1,322 patients, 10 years (physiological vs anatomical):\n- Post-discharge mortality **9.7% vs 6.1%**\n- Reoperation 20.6% vs 17.9%\n- Ventricular dysfunction **43% vs 16%**\n- True arterial double switch did better than Rastelli type",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Jacob JACC 2024 via Lee 2025 (meta-analysis not opened)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Anzai 2023 meta-analysis show for physiological vs anatomical ccTGA repair?",
+  "a": "1,222 vs 1,622 patients, 20 years:\n- Mortality **17.4% vs 11.7%**\n- Reintervention at 10 years 30.3% vs 24.5%\n- Operative/in-hospital mortality similar\n- No mortality difference by anatomical type, but fewer reoperations after arterial type\n- Better survival with repair **before age 5** and a **preoperative PA band**",
+  "sec": "Congenitally corrected transposition: physiological repair, double switch and LV retraining",
+  "src": "Anzai 2023 via Lee 2025 (meta-analysis not opened)",
+  "tag": "trial"
+ },
+ {
+  "q": "What foundation principles underpin the timing of congenital heart surgery?",
+  "a": "- Sequential segmental analysis: situs, AV connection, VA connection, then associated lesions\n- **Qp:Qs over 1.5** = significant L→R shunt; PVR decides operability\n- Duct-dependent circulation: prostaglandin until palliation or repair\n- Neonatal bypass: higher flows/kg, haemodilution, modified ultrafiltration, selective cerebral perfusion instead of circulatory arrest for arch work",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "physiology"
+ },
+ {
+  "q": "When and how are ASDs closed?",
+  "a": "- **Secundum**: RV volume overload; usually at **3–5 years** or when found in adults; device if rims adequate, otherwise patch\n- **Sinus venosus**: same timing; patch baffle of anomalous veins, or **Warden**",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications for VSD closure, and where is the conduction tissue?",
+  "a": "- Heart failure or failure to thrive in infancy; **pulmonary hypertension by 6 months**; aortic cusp prolapse; endocarditis\n- Patch through the right atrium\n- Conduction tissue runs on the **postero-inferior rim** of a perimembranous defect",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "When and how are partial and complete AVSD repaired?",
+  "a": "- **Partial (primum)**: elective at **1–3 years**; patch and close the left AV valve cleft\n- **Complete**: **3–6 months**, before pulmonary vascular disease; one-patch, two-patch or modified single-patch\n- Left AV valve regurgitation is the main cause of reoperation",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "When are a PDA, coarctation and vascular ring treated, and how?",
+  "a": "- **PDA**: symptoms or left heart volume load; device; surgical ligation in preterm infants\n- **Coarctation**: neonate at presentation; older if gradient **>20 mmHg** with hypertension; resection with extended end-to-end anastomosis in infants, stent in adults\n- **Vascular ring**: stridor or dysphagia; divide ring and ligamentum; treat a Kommerell diverticulum",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "When are tetralogy of Fallot and TGA with intact septum repaired, and what are their late problems?",
+  "a": "- **TOF**: elective at **3–6 months**; VSD patch and relief of RVOTO, valve-sparing where possible. Late: PR, arrhythmia, aortic root dilatation\n- **TGA/IVS**: first **2–3 weeks**, before LV deconditions; arterial switch with Lecompte and coronary transfer. Late: neoaortic root dilatation, branch PA stenosis, coronary ostial stenosis",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes (TOF row follows consensus documents)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are TGA with VSD and PS, truncus arteriosus and interrupted arch managed?",
+  "a": "- **TGA/VSD/PS**: later in infancy or childhood; **Rastelli, Nikaidoh or REV**; conduit replacement later\n- **Truncus**: neonatal; VSD closure and RV-PA conduit; truncal valve regurgitation, repeated conduit change\n- **Interrupted arch**: neonatal single-stage arch repair with VSD closure; watch for **subaortic obstruction**",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "How are Ebstein anomaly, ALCAPA and congenital AS managed according to the lesion table?",
+  "a": "- **Ebstein**: neonate by risk group; older for symptoms, cyanosis, RV dilatation or arrhythmia; **cone repair**, + bidirectional Glenn if RV poor; **Starnes** in unstable neonate\n- **ALCAPA**: at diagnosis; reimplantation into aorta; MR usually improves\n- **Critical AS** in neonate: immediate balloon or surgical valvotomy; Ross or Ross-Konno later",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes (Ebstein and coronary rows follow consensus)",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline the three stages of the single ventricle pathway.",
+  "a": "- **Stage 1** (first week): Norwood with BTT or RV-PA shunt, or hybrid, or shunt/band alone – unobstructed systemic outflow, balanced pulmonary flow, unrestricted atrial mixing\n- **Stage 2** (3–6 months): bidirectional Glenn or hemi-Fontan – unload ventricle; needs low PVR\n- **Stage 3** (2–4 years): Fontan (extracardiac or lateral tunnel ± fenestration) – low PA pressure and PVR, good ventricle, competent AV valve, unobstructed PAs",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes (own diagram; ages typical)",
+  "tag": "decision"
+ },
+ {
+  "q": "When is attrition highest in the single ventricle pathway, and how does late Fontan failure present?",
+  "a": "- **Interstage period between stages 1 and 2** carries the highest attrition; home monitoring reduces it\n- Late Fontan failure: arrhythmia, protein-losing enteropathy, plastic bronchitis, liver fibrosis and, rarely, **hepatocellular carcinoma**",
+  "sec": "Lesions: timing and operation",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the three components of the Norwood procedure?",
+  "a": "- **Neoaorta**: divide MPA, join proximal end to hypoplastic ascending aorta and arch (DKS-type), homograft arch augmentation, resect all ductal and coarctation tissue – native ascending aorta becomes coronary supply\n- **Atrial septectomy**: excise septum primum so pulmonary venous blood crosses freely\n- **Pulmonary blood flow**: modified BTT shunt (**3.5 mm**, innominate to RPA) or **Sano** RV-PA shunt (**5–6 mm**)",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the Norwood conducted in terms of timing, perfusion and chest closure?",
+  "a": "- First week of life, on prostaglandin until then\n- Bypass with deep hypothermia; **selective antegrade cerebral perfusion** through a graft on the innominate artery instead of circulatory arrest in most units\n- Chest often left open **24–72 hours**",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare the BTT shunt and the Sano shunt physiologically.",
+  "a": "- **BTT**: continuous flow incl. diastole; lower diastolic pressure with run-off and **coronary steal**; early instability and sudden interstage death\n- **Sano**: systolic flow only; higher, more stable diastolic pressure and coronary flow; cost is a **ventriculotomy in the systemic ventricle** and more shunt/PA reintervention",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes",
+  "tag": "physiology"
+ },
+ {
+  "q": "What did the SVR trial show?",
+  "a": "- NEJM 2010, **549 infants**, 15 centres\n- Transplant-free survival at 1 year **74% Sano vs 64% BTT** (p=0.01) (confirmed from abstract)\n- By 6 and 12 years the difference had gone (**59% vs 54%**), similar RV function\n- Practical: Sano for the smallest, highest-risk neonates; neither shunt changes long-term outlook",
+  "sec": "Norwood procedure",
+  "src": "SVR trial NEJM 2010 (abstract); later figures from notes",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the haemodynamic targets after a Norwood, and what does high saturation with low BP mean?",
+  "a": "- Target Qp:Qs near 1: arterial sat **75–85%**, mixed venous **>50%**\n- High sat + low BP, acidosis, rising lactate = **pulmonary overcirculation**: lower FiO₂, allow mild hypercapnia, reduce afterload (milrinone; phenoxybenzamine in some units), consider narrowing shunt\n- Monitor NIRS, lactate and SvO₂, not arterial sat alone",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you manage low saturation or sudden collapse after a Norwood?",
+  "a": "- **Low saturation**: exclude shunt thrombosis or kinking, pulmonary venous desaturation, restrictive atrial septum and low output **before** raising pulmonary flow\n- **Sudden collapse**: shunt occlusion or coronary ischaemia – **heparin bolus, raise the pressure, ECMO early**",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the early and late complications of the Norwood?",
+  "a": "- **Early**: low output, shunt thrombosis, coronary insufficiency from kinked native aorta, recurrent laryngeal and phrenic injury, chylothorax, NEC\n- **Later**: recoarctation at distal arch (~**10–20%**, usually ballooned), TR, RV dysfunction, branch PA distortion",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the risk factors for the Norwood, and what are the alternatives and results?",
+  "a": "- Risk: birth weight **<2.5 kg**, prematurity, aortic atresia with tiny ascending aorta, restrictive/intact atrial septum, significant TR, genetic/extracardiac anomalies\n- Alternatives: **hybrid** (bilateral PA bands, duct stent, septostomy; arch moves to comprehensive stage 2); primary transplant (donor-limited)\n- Hospital survival ~**85–90%**; interstage mortality ~10–15%, falling with home monitoring",
+  "sec": "Norwood procedure",
+  "src": "Congenital 2 notes, from memory",
+  "tag": "number"
+ },
+ {
+  "q": "How do the pulmonary veins develop, and what is normal pulmonary venous anatomy?",
+  "a": "- Venous plexus first drains to systemic veins; at **days 27–29** a posterior LA outpouching joins it and systemic connections regress\n- Failed separation → anomalous drainage; failed incorporation → **cor triatriatum**\n- Four separate veins in **60–70%**; conjoined commoner on left; accessory vein ~30%, usually separate right middle lobe vein (up to 26%)",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Lyen et al. J Congenit Heart Dis 2017 (pictorial review)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe partial anomalous pulmonary venous drainage on CT and its physiology.",
+  "a": "- Prevalence **0.4–0.7%**\n- Right-sided majority: RSPV to SVC at cavoatrial junction, with superior sinus venosus ASD\n- Left-sided (up to 18%): LSPV to left brachiocephalic via vertical vein\n- Single vein: Qp:Qs **~1.3–1.6**, mild RV dilatation; treatable cause of adult PH\n- CT clue: fewer than four veins entering LA; unexplained right heart enlargement",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Lyen et al. J Congenit Heart Dis 2017",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you tell an anomalous left upper pulmonary vein from a persistent left SVC on CT?",
+  "a": "- **Anomalous vein (vertical vein)**: only **one** vessel anterior to the left main bronchus; left brachiocephalic vein normal or large\n- **Persistent LSVC**: **two** vessels; brachiocephalic vein small or absent",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Lyen et al. J Congenit Heart Dis 2017",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why must a thoracic surgeon check all four pulmonary veins before lung resection?",
+  "a": "- An unrecognised anomalous vein from the lobe that **remains** after lobectomy or pneumonectomy leaves the whole remaining pulmonary venous return going to the right heart\n- Check all four veins on the staging CT before sparing a LUL or RUL\n(Notes' own point, not the review's)",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Congenital 2 notes (own point)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is scimitar syndrome, and what is pseudoscimitar?",
+  "a": "- Anomalous right pulmonary venous drainage, usually to **IVC below the diaphragm**\n- Hypoplastic right lung and PA, dextroposition, systemic arterial supply to right lower lobe\n- **Pseudoscimitar**: meandering vein reaching the LA – same radiographic sign without the shunt",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Lyen et al. J Congenit Heart Dis 2017",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the key facts on TAPVD and cor triatriatum from the Lyen review?",
+  "a": "- TAPVD ~**2%** of CHD; supracardiac gives **snowman** CXR; obstructed is a surgical emergency; echo is the mainstay\n- Seale (422 patients): 14% associated lesions; **PV obstruction before or after repair independent risk factor for death**\n- **Cor triatriatum**: fenestrated membrane divides LA, veins enter posterior chamber; up to 0.1% of CHD; behaves as MS; excise membrane",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Lyen 2017; Seale (as quoted); repair points from memory",
+  "tag": "number"
+ },
+ {
+  "q": "Why are the pulmonary veins the target of AF ablation, and what does CT add?",
+  "a": "- Up to **96%** of foci triggering paroxysmal AF arise in pulmonary veins, from myocardial sleeves extending **2–17 mm** into them; **left superior** vein commonest\n- CT before ablation: LAA thrombus, small accessory veins, ostial size and branching, oesophagus and circumflex position\n- CT afterwards detects **PV stenosis**",
+  "sec": "Anomalous pulmonary venous drainage",
+  "src": "Lyen et al. J Congenit Heart Dis 2017",
+  "tag": "anatomy"
+ }
+]

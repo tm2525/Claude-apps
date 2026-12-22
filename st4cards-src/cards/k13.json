@@ -1,0 +1,583 @@
+[
+ {
+  "q": "When should warfarin be stopped before elective cardiac surgery, and what if the INR is high the day before?",
+  "a": "- Stop **at least 4 days** before; **INR ≤1.5** on the day (**I B**)\n- INR **>1.8 the day before**: **vitamin K 1 to 2.5 mg** IV or oral",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "How long should DOACs be stopped before cardiac surgery (EACTS 2024)?",
+  "a": "- **48 to 96 h** by half-life and renal function, **no routine bridging** (**I B**) – quote this one\n- PBM 2024 older wording: ≥48 h if eGFR >80",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the EACTS 2024 stopping intervals for anti-Xa DOACs and dabigatran by renal function.",
+  "a": "**Apixaban, edoxaban, rivaroxaban**: CrCl >50: **48 h**; 30–50: **72 h**; 15–30: **96 h**; <15 not recommended\n**Dabigatran**: CrCl ≥50: **48 h**; 30–49: **96 h**; <30 contraindicated",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 Table 5",
+  "tag": "number"
+ },
+ {
+  "q": "What residual DOAC levels are considered safe for cardiac surgery?",
+  "a": "- Anti-FXa **<30 ng/ml**\n- Dilute thrombin time **<21 s**\n- Delay **12 h** for 30–200 ng/ml, **24 h** for 200–400",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "number"
+ },
+ {
+  "q": "When do you stop IV UFH, LMWH and fondaparinux before cardiac surgery?",
+  "a": "- **IV UFH**: 2 to 4 h before, check aPTT (**I C**)\n- **LMWH**: last dose **12 to 24 h** before by type (**I B**); twice-daily enoxaparin 14 h before can leave high anti-Xa\n- **Fondaparinux**: half-life 17–21 h, no antidote; stop **≥24 h** before; not for bridging except HIT history",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "Who needs bridging anticoagulation before cardiac surgery, and when do you restart VKA and DOACs?",
+  "a": "Bridge only if high risk: **mechanical valve; AF with rheumatic valve disease; thrombosis within 12 weeks; severe thrombophilia; LV apical thrombus**\nRestart: **VKA with heparin bridge day 1** or when safe; **DOAC at 2 to 3 days**",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the BRIDGE trial show?",
+  "a": "Bridging with dalteparin: major bleeding **3.2% vs 1.3%**, **no fewer emboli**.",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the AF doses, half-lives and renal clearance of the four DOACs.",
+  "a": "- **Apixaban** 5 (2.5) mg bd; t½ 8–14 h; renal **27–30%**\n- **Edoxaban** 60 (30) mg od; 10–14 h; **50%**\n- **Rivaroxaban** 20 (15) mg od; 7–11 h; **60%**\n- **Dabigatran** 150 (110) mg bd; 12–17 h; **85–90%**",
+  "sec": "Anticoagulants: stopping before cardiac surgery",
+  "src": "Cardiac 10; EACTS 2024 Table 5",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you reverse warfarin quickly before surgery and in major bleeding?",
+  "a": "- Fast pre-op: **4-factor PCC 6 to 8 h before**, starting **12.5 IU/kg** (thrombotic risk)\n- Major bleeding: stop VKA; **non-activated 4F-PCC over FFP**; **12.5 IU/kg instead of 25** with thrombogenic MHV; plus **vitamin K1** (IV about 4 h faster than oral)\n- Trauma: PCC at once, **no plasma** (NICE NG39)",
+  "sec": "Anticoagulant reversal",
+  "src": "Cardiac 10; EACTS 2024; ESC/EACTS 2025; NICE NG39",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you manage a high INR in a patient on warfarin who is not bleeding (ESC/EACTS 2025)?",
+  "a": "- INR **4.5 to 10**: withhold; **oral vitamin K adds nothing**\n- INR **>10**: **oral vitamin K1 2.0 to 3.0 mg**",
+  "sec": "Anticoagulant reversal",
+  "src": "Cardiac 10; ESC/EACTS 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you reverse dabigatran and anti-Xa DOACs in an emergency?",
+  "a": "- **Dabigatran**: **idarucizumab 5 g IV** (two 2.5 g doses within 5–10 min) (**IIa B**); restart dabigatran 24 h later if stable\n- **Anti-FXa**: off-label **4F-PCC typically 50 U/kg**\n- LMWH: protamine only **partly** reverses",
+  "sec": "Anticoagulant reversal",
+  "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "Give the andexanet alfa doses, and why it is not used before bypass.",
+  "a": "- Low: **400 mg bolus then 4 mg/min for 2 h**\n- High: **800 mg then 8 mg/min for 2 h** (last dose <8 h and rivaroxaban >10 mg, apixaban >5 mg or edoxaban ≥30 mg)\n- **Not before CPB (III C)**: causes **heparin resistance**",
+  "sec": "Anticoagulant reversal",
+  "src": "Cardiac 10; EACTS 2024 Table 6",
+  "tag": "drug"
+ },
+ {
+  "q": "How does oritavancin interfere with anticoagulation?",
+  "a": "- Falsely prolongs **aPTT up to 120 h**\n- **IV UFH contraindicated for 120 h** after a dose",
+  "sec": "Anticoagulant reversal",
+  "src": "Cardiac 8; AHA 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 INR targets for mechanical valves?",
+  "a": "- Ball-in-cage/tilting disc, or **any mitral or tricuspid MHV**: **3 (2.5–3.5)**; with risk factor **3.5 (3–4)**\n- **Bileaflet or single tilting aortic**: **2.5 (2–3)**; 2 (1.5–2.5) if high bleeding risk; with risk factor **3 (2.5–3.5)**",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 10; ESC/EACTS 2025 Table 10",
+  "tag": "number"
+ },
+ {
+  "q": "What patient risk factors raise the INR target for a mechanical valve?",
+  "a": "- **Hypercoagulable state**\n- **LVEF <35%**\n- **AF with significant MS**\n- **Major thrombosis within 12 months**",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 10; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is anticoagulation started after mechanical valve surgery, and when is bridging stopped?",
+  "a": "- **UFH or LMWH bridge plus VKA within 24 h** (**I B**); lifelong VKA (**I A**); **DOAC or DAPT III A**\n- With atherosclerosis: add **aspirin 75–100 mg** (**IIa B**)\n- Stop bridging: INR in range on **2 consecutive tests**; PBM: INR **>2.0 aortic, >2.5 mitral**",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 10; ESC/EACTS 2025; PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What antithrombotic therapy follows bioprosthetic valve replacement and TAVI?",
+  "a": "- **Aortic bioprosthesis**: aspirin 75–100 mg **or VKA for 3 months**\n- **Mitral/tricuspid bioprosthesis**: **VKA 3 months**, then long-term aspirin\n- **TAVI**, no OAC indication: **low-dose aspirin 12 months**",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "What antithrombotic therapy follows mitral repair, and how has the guidance changed?",
+  "a": "- **ESC/EACTS 2025 (newer)**: mitral or tricuspid repair → **OAC (VKA or DOAC) 3 months (IIa B)**; aspirin 3 months if high bleeding risk (IIb)\n- EACTS 2024 (older): aspirin 75–100 mg for 3 months (IIa)",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 10; ESC/EACTS 2025; EACTS 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is postoperative AF anticoagulated?",
+  "a": "- **UFH or LMWH within 24 h of onset**\n- **OAC at least 4 weeks** if still in AF at discharge",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 7; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you manage anticoagulation for a mechanical valve with intracranial haemorrhage in endocarditis, and PE on warfarin?",
+  "a": "- MHV + ICH in IE: **restart UFH as soon as possible after MDT** (**IIa C**, ESC 2023)\n- PE on VKA: overlap parenteral drug until **INR 2.5 (2.0–3.0)** (**I A**, ESC 2019)",
+  "sec": "Anticoagulation after valve surgery and for postoperative AF",
+  "src": "Cardiac 8; ESC 2023; Cardiac 16; ESC 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the EACTS 2024 rule for aspirin before CABG?",
+  "a": "- **Continue** (**I B**)\n- Stop **≥4 days** only if high bleeding risk or transfusion refused (**IIa C**)\n- **ASA >100 mg/day bleeds more**\n- Non-coronary surgery: may stop **3 days** before",
+  "sec": "Antiplatelets: stopping and restarting",
+  "src": "Cardiac 10; EACTS 2024; PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should aspirin be restarted after CABG, and what did ATACAS show?",
+  "a": "- Restart **within 24 h, ideally <6 h** (**I B**); **100–325 mg within 6 h improved patency**\n- **ATACAS**: aspirin 100 mg 1–2 h pre-op: no difference; **300 mg pre-op: more bleeding**",
+  "sec": "Antiplatelets: stopping and restarting",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "trial"
+ },
+ {
+  "q": "How long should P2Y12 inhibitors and GP IIb/IIIa inhibitors be stopped before cardiac surgery?",
+  "a": "- **Ticagrelor ≥3 days** (IIa B)\n- **Clopidogrel ≥5 days**\n- **Prasugrel 7 days**\n- **Eptifibatide, tirofiban ≥4 h** (I C)\n- **Abciximab ≥12 h** (PBM)",
+  "sec": "Antiplatelets: stopping and restarting",
+  "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What is the role of cangrelor and platelet function testing before cardiac surgery?",
+  "a": "- **Cangrelor**: reduced-dose IV bridge in high thrombotic risk (**IIb C**)\n- **Platelet function testing** if P2Y12 inhibitor taken <7 days before (**IIb B**); **50% shorter wait with clopidogrel**",
+  "sec": "Antiplatelets: stopping and restarting",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should DAPT be resumed after CABG, and what if a mechanical valve patient needs DAPT?",
+  "a": "- Recent ACS or PCI: **resume (I B)**; chronic disease: may be considered (**IIb B**); trials restart at **48 h**\n- MHV needing DAPT: **VKA + aspirin + clopidogrel up to 1 month**\n- Bleeding on antiplatelets: platelets (IIa C); **DDAVP** for platelet dysfunction (IIa C)",
+  "sec": "Antiplatelets: stopping and restarting",
+  "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What heparin dose and ACT are used for cardiopulmonary bypass?",
+  "a": "- PBM 2024: **300 to 600 IU/kg**; ACT **300 to 600 s** by method\n- CPB 2024: ACT **>480 s** accepted\n- Atlas: 300–400 IU/kg, ACT ≥480 s, recheck every 30 min (Atlas draft, not checked)",
+  "sec": "Heparin and protamine (see bypass card)",
+  "src": "Cardiac 14; PBM 2024; CPB 2024; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How is heparin resistance defined and treated?",
+  "a": "- **ACT <400 s after 300 IU/kg**\n- **Antithrombin for deficiency (I A)**; not routinely (**III B**)",
+  "sec": "Heparin and protamine (see bypass card)",
+  "src": "Cardiac 14; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What protamine:heparin ratio is now recommended, and what was old teaching?",
+  "a": "- **Protamine:heparin <1.0** by initial heparin dose (**I B**); 0.6:1 and 0.8:1 studied\n- Old teaching: **1 mg per 100 IU (1:1)** (TSRA ch. 49, Atlas) – **superseded**\n- Extra protamine for post-bypass bleeding if **ACT >130 s or aPTT >1.5 × normal**",
+  "sec": "Heparin and protamine (see bypass card)",
+  "src": "Cardiac 14; PBM 2024; CPB 2024; Cardiac 13 Minasyan",
+  "tag": "drug"
+ },
+ {
+  "q": "Describe the three types of protamine reaction and their management.",
+  "a": "- **Type I** hypotension: stop, support\n- **Type II** anaphylaxis: stop, steroids, antihistamine\n- **Type III** pulmonary vasoconstriction: stop, **re-heparinise fully, back on bypass**",
+  "sec": "Heparin and protamine (see bypass card)",
+  "src": "Cardiac 14",
+  "tag": "complication"
+ },
+ {
+  "q": "What heparin dose is given to go back on bypass after an arrest, and for paediatric shunt obstruction?",
+  "a": "- Arrest, back on bypass: **30,000 IU to the patient plus 10,000 IU in the reservoir** (STS 2017)\n- Shunt obstruction (child): **50 to 100 units/kg then infusion** (RCUK 2025)",
+  "sec": "Heparin and protamine (see bypass card)",
+  "src": "Cardiac 17; STS 2017; Congenital 13; RCUK 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What anticoagulant is used for HIT on bypass, and what VTE prophylaxis after cardiac surgery?",
+  "a": "- HIT on CPB: **bivalirudin rather than argatroban** (**IIa B**)\n- VTE: **LMWH as soon as safe** (**IIa B**); UFH if bleeding risk higher",
+  "sec": "Heparin and protamine (see bypass card)",
+  "src": "Cardiac 14; Cardiac 17; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the recommendation and maximum dose for tranexamic acid in cardiac surgery and trauma?",
+  "a": "- Cardiac: antifibrinolytic **I A**; total **≤100 mg/kg** (ERAS 2019)\n- ATACAS 50 vs 100 mg/kg: seizures **0.7% vs 0.6%**\n- Trauma: IV ASAP, **not more than 3 hours** after injury (NICE NG39)",
+  "sec": "Haemostatic drugs and products",
+  "src": "Cardiac 10, 17; ERAS 2019; PBM 2024; NICE NG39",
+  "tag": "drug"
+ },
+ {
+  "q": "When is fibrinogen given in bleeding after cardiac surgery, and how much?",
+  "a": "- If **<1.5 g/L with bleeding** (**IIa B**)\n- **4 g concentrate = 10 units cryoprecipitate**\n- Intra-op doses **2 to 8 g**",
+  "sec": "Haemostatic drugs and products",
+  "src": "Cardiac 17; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What doses and classes apply to PCC, factor XIII and rFVIIa in cardiac surgical bleeding?",
+  "a": "- **PCC**: consensus **25 U/kg**; RCT 15 U/kg vs FFP 10–15 ml/kg\n- **Factor XIII**: if activity **<70%** after CPB (**IIb B**)\n- **rFVIIa**: refractory non-surgical bleeding (**IIb B**); **<20 mcg/kg** used\n- **Aprotinin**: re-approved in Europe for on-pump CABG",
+  "sec": "Haemostatic drugs and products",
+  "src": "Cardiac 17; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the amiodarone dose in cardiac arrest after cardiac surgery and for new AF?",
+  "a": "- Arrest: **300 mg IV central after 3 failed shocks**; **150 mg** more; then **900 mg over 24 h** (STS 2017)\n- New AF: **150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h** (Boyd)",
+  "sec": "Antiarrhythmics",
+  "src": "Cardiac 17; STS 2017; Cardiac 13; Boyd",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC 2022 oral and IV amiodarone regimens, and when should it be stopped?",
+  "a": "- Oral **200–400 mg/day** after loading **600–1200 mg/day for 8–10 days**\n- IV load **5 mg/kg**\n- Stop if **QTc >500 ms**\n- POAF prevention: may be considered (**IIb A**)",
+  "sec": "Antiarrhythmics",
+  "src": "Cardiac 18; ESC 2022 Table 8; Cardiac 7",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the EACTS 2024 guidance on beta-blockers and rate/rhythm control for postoperative AF?",
+  "a": "- **Continue beta-blockers perioperatively (I A)**; short-term low dose in naive patients (**IIb B**)\n- Rate control: **BB** (or diltiazem/verapamil if preserved LVEF); digoxin either\n- Rhythm control: **amiodarone**",
+  "sec": "Antiarrhythmics",
+  "src": "Cardiac 7; EACTS 2024 medication",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the doses of lidocaine, adenosine and procainamide for arrhythmias.",
+  "a": "- **Lidocaine**: IV 50–200 mg bolus then 2–4 mg/min; arrest **1 mg/kg**\n- **Adenosine**: **6 mg**, repeated to a total of **18 mg**; avoid in pre-excitation\n- **Procainamide**: IV 100 mg bolus, repeat to 500–750 mg",
+  "sec": "Antiarrhythmics",
+  "src": "Cardiac 18; ESC 2022; Cardiac 17; Cardiac 13; Boyd",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the doses and cautions for verapamil, sotalol and flecainide (ESC 2022)?",
+  "a": "- **Verapamil** IV 5–10 mg; **not in HFrEF or unexplained wide-complex tachycardia (III B)**\n- **Sotalol** oral 160–640 mg/day; **torsades >2%**\n- **Flecainide** oral 200–400 mg/day; **not after MI or structural disease**; stop if QRS widens **>25%**",
+  "sec": "Antiarrhythmics",
+  "src": "Cardiac 18; ESC 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "What potassium and magnesium targets are used after cardiac surgery, and what did TIGHT K show?",
+  "a": "- K: keep **4.0**; **10 mmol IV raises ~0.1**; **≤10 mmol/h peripherally**\n- **TIGHT K**: supplementation at <4.5 vs <3.6 mEq/L – **no difference in POAF**\n- Mg: aim **2.0 mEq/L (~1.0 mmol/L)**; 1 g MgSO4 raises ~0.1; routine Mg for POAF **not supported**",
+  "sec": "Antiarrhythmics",
+  "src": "Cardiac 13; Cardiac 7; Cardiac 10",
+  "tag": "number"
+ },
+ {
+  "q": "What are the TSRA Primer (US) doses for noradrenaline, adrenaline, phenylephrine and vasopressin?",
+  "a": "- **Noradrenaline** start 0.05, up to **3.3 mcg/kg/min** (far above UK practice)\n- **Adrenaline** 0.01–0.2, up to 2 mcg/kg/min\n- **Phenylephrine** 40–160, up to 730 mcg/min\n- **Vasopressin** **0.01–0.04 units/min**, usual start 0.03; add to noradrenaline",
+  "sec": "Inotropes, vasopressors and vasodilators",
+  "src": "Cardiac 13; TSRA Primer (US doses)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the TSRA Primer doses for dopamine, dobutamine and milrinone?",
+  "a": "- **Dopamine**: start 2–5, up to **20 mcg/kg/min**\n- **Dobutamine**: start 2–5, up to **20 mcg/kg/min**\n- **Milrinone**: **0.125–0.25**, max **0.75 mcg/kg/min**\n- Donor vasopressin: 0.48–4 units/h",
+  "sec": "Inotropes, vasopressors and vasodilators",
+  "src": "Cardiac 13; TSRA Primer (US doses); Cardiac 15",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you manage vasoplegia on bypass (CPB 2024)?",
+  "a": "- **Alpha-1 agonist and/or vasopressin (I)**\n- Refractory: **methylene blue or terlipressin (IIa)**\n- **Hydroxocobalamin or angiotensin II (IIb)**\n- Methylene blue with **SSRIs → serotonin syndrome**",
+  "sec": "Inotropes, vasopressors and vasodilators",
+  "src": "Cardiac 10, 14; CPB 2024; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "What MAP and blood pressure targets apply on bypass and after cardiac surgery?",
+  "a": "- On CPB: **50 to 80 mmHg (I)**; not above 80 with vasopressors (**III**)\n- TSRA Primer: MAP **60–65**\n- Post-op: systolic **110–140**, diastolic **60–90** (consensus)\n- LVAD: **CI >2.2, MAP 75–90** (ISHLT 2023)",
+  "sec": "Inotropes, vasopressors and vasodilators",
+  "src": "Cardiac 10, 13, 17; CPB 2024; EACTS 2024; ISHLT 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How do you treat postoperative hypertension in a patient who is nil by mouth?",
+  "a": "- **Hydralazine 10 mg**, **labetalol 10 mg** or **metoprolol 5 mg IV**\n- Treat systolic over about **170 to 180 mmHg**\n- Pulmonary hypertensive crisis (congenital): **inhaled NO or prostacyclin first** (1 B-R, AHA 2025)",
+  "sec": "Inotropes, vasopressors and vasodilators",
+  "src": "Cardiac 13; TSRA Primer; Congenital 13; AHA 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What antibiotic prophylaxis is first line for cardiac surgery and in beta-lactam allergy or MRSA?",
+  "a": "- First line: **cefazolin or cefuroxime** (**IIa A**)\n- Beta-lactam allergy: **vancomycin or clindamycin** (IIa B)\n- MRSA carriers: **vancomycin** (IIa B)",
+  "sec": "Antibiotic prophylaxis and redosing",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "When should prophylactic antibiotics be given and redosed in cardiac surgery?",
+  "a": "- First dose complete **30 to 60 min before incision** (**I B**); text: cefuroxime best 0–30 min\n- Redose if surgery exceeds **2 half-lives**, or blood loss/haemodilution (**IIa B**); ERAS 2019: again if surgery passes **4 hours**\n- Duration **24 h, not over 48 h** (**IIa A**)",
+  "sec": "Antibiotic prophylaxis and redosing",
+  "src": "Cardiac 10; EACTS 2024; ERAS 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the half-lives of the common prophylactic antibiotics, and how does bypass affect dosing?",
+  "a": "- Cefazolin **1.5 h**; cefuroxime **1–2 h**; vancomycin **4–6 h**; clindamycin **2.5–3 h**; gentamicin **2–3 h**\n- CPB: volume of distribution up to **58% higher**; **double cefazolin** before incision and after CPB is an option\n- Adjust especially eGFR **<50**",
+  "sec": "Antibiotic prophylaxis and redosing",
+  "src": "Cardiac 10; EACTS 2024 Table 8",
+  "tag": "number"
+ },
+ {
+  "q": "What decolonisation and topical measures reduce sternal infection (EACTS 2024)?",
+  "a": "- **Mupirocin nasal twice daily from 4 days before** (**I B**); text says 5 days\n- Topical **vancomycin or gentamicin-collagen sponge** (**IIb B**)",
+  "sec": "Antibiotic prophylaxis and redosing",
+  "src": "Cardiac 10; EACTS 2024 medication",
+  "tag": "guideline"
+ },
+ {
+  "q": "What antibiotic prophylaxis is recommended for lung resection?",
+  "a": "- **Single pre-incision dose = 48 h cover**; cephalosporin\n- Repeat if long or **blood loss >1500 ml**; raise dose if **BMI >35** (ERAS/ESTS 2019)\n- NICE NG125: single IV dose at induction; repeat if operation outlasts the half-life",
+  "sec": "Antibiotic prophylaxis and redosing",
+  "src": "Thoracic 16, 17; ERAS/ESTS 2019; NICE NG125",
+  "tag": "drug"
+ },
+ {
+  "q": "What antibiotic prophylaxis is given for CIED implant and heart transplant?",
+  "a": "- **CIED**: within 1 h, **flucloxacillin 1–2 g or cefazolin 1–2 g IV**; vancomycin 1–2 g over 60–90 min if allergic; **no post-op antibiotics (PADIT)**\n- **Heart transplant**: **piperacillin-tazobactam and vancomycin 2–4 days**; **valganciclovir 3 months**\n- IE dental prophylaxis: amoxicillin **2 g** (child 50 mg/kg)",
+  "sec": "Antibiotic prophylaxis and redosing",
+  "src": "Cardiac 8; ESC 2023; Cardiac 15; TSRA ch. 74; SDCEP",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the maximum doses of lidocaine and prilocaine, plain and with adrenaline?",
+  "a": "- **Lidocaine** plain: **3** (BJA Ed 2020), 4.5 (StatPearls), 5 (CMAJ 2022) mg/kg; with adrenaline **7** (9 for airway topicalisation)\n- **Prilocaine**: **6** plain; **8** with adrenaline\n- Exam answer: **the lower figure**",
+  "sec": "Local anaesthetic maximum doses and lipid rescue",
+  "src": "Thoracic 17; BJA Ed 2020; StatPearls; CMAJ 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What are the maximum doses of bupivacaine, levobupivacaine and ropivacaine?",
+  "a": "- **Bupivacaine**: **2 mg/kg** plain; with adrenaline 2 (BJA Ed 2020) or 3 (CMAJ 2022)\n- **Levobupivacaine**: **2 / 2**\n- **Ropivacaine**: **3 / 3**\n- Adrenaline raises the limit **only for lidocaine and prilocaine**; doses **add across agents**",
+  "sec": "Local anaesthetic maximum doses and lipid rescue",
+  "src": "Thoracic 17; BJA Ed 2020; CMAJ 2022",
+  "tag": "number"
+ },
+ {
+  "q": "Which regional technique gives the highest plasma level of local anaesthetic?",
+  "a": "**Intrapleural > intercostal > epidural**",
+  "sec": "Local anaesthetic maximum doses and lipid rescue",
+  "src": "Thoracic 17; BJA Ed 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the lipid emulsion regimen for local anaesthetic toxicity (AoA QRH 2023)?",
+  "a": "20% lipid:\n- Bolus **1.5 ml/kg over 2–3 min** (~100 ml at 70 kg)\n- Infusion **15 ml/kg/h**; double to **30 ml/kg/h** after 5 min if needed\n- Repeat bolus at **5 and 10 min** (three at most)\n- Ceiling **12 ml/kg** (~840 ml at 70 kg)",
+  "sec": "Local anaesthetic maximum doses and lipid rescue",
+  "src": "Thoracic 17; AoA QRH 3-10, 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you manage cardiac arrest and seizures from local anaesthetic toxicity?",
+  "a": "- Arrest: **CPR with lipid**; adrenaline **≤1 microgram/kg**; **avoid vasopressin**; consider bypass; recovery may take **over an hour**\n- Seizures: **small doses of benzodiazepine**; **propofol is not a substitute for lipid**\n- Prilocaine methaemoglobinaemia: **methylene blue**",
+  "sec": "Local anaesthetic maximum doses and lipid rescue",
+  "src": "Thoracic 17; AoA QRH 2023; TSRA ch. 3",
+  "tag": "complication"
+ },
+ {
+  "q": "What does PROSPECT 2021 recommend for analgesia after VATS?",
+  "a": "- First: **paravertebral block**, single shot or continuous (A, A)\n- Alternative: **erector spinae plane** (A, B); second choice **serratus anterior** (A, D)\n- Basic: **paracetamol + NSAID or COX-2** (D); IV dexmedetomidine (B); opioids rescue only",
+  "sec": "Analgesia and antiemetics",
+  "src": "Thoracic 17; PROSPECT 2021",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does PROSPECT 2021 not recommend for VATS analgesia?",
+  "a": "- **Thoracic epidural**\n- Intercostal, intrapleural, infiltration\n- **Gabapentinoids**\n- Steroids, magnesium, IV lidocaine",
+  "sec": "Analgesia and antiemetics",
+  "src": "Thoracic 17; PROSPECT 2021",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 recommend for analgesia and antiemesis after lung resection?",
+  "a": "- **Paravertebral equals epidural**\n- **Paracetamol cuts morphine 20%**\n- **Gabapentin not recommended**\n- Antiemetic: **dexamethasone 8 mg** before surgery (PROSPECT does not recommend it for analgesia)",
+  "sec": "Analgesia and antiemetics",
+  "src": "Thoracic 16, 17; ERAS/ESTS 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What analgesia does ERAS Cardiac 2019 recommend?",
+  "a": "- **Paracetamol 1 g every 6 h**\n- Adjuncts: tramadol, dexmedetomidine, pregabalin or gabapentin\n- **Avoid NSAIDs and COX-2 inhibitors**\n- Trauma (NICE NG39): IV morphine first; intranasal diamorphine or ketamine if no access",
+  "sec": "Analgesia and antiemetics",
+  "src": "Cardiac 10; ERAS Cardiac 2019; NICE NG39",
+  "tag": "guideline"
+ },
+ {
+  "q": "What analgesic and BP regimen protects the homograft after a Ross procedure?",
+  "a": "- **Ibuprofen 5 mg/kg three times daily for 3 to 6 months** (regimen quoted)\n- Systolic **under 110 to 115 mmHg** in the first year",
+  "sec": "Analgesia and antiemetics",
+  "src": "Cardiac 4",
+  "tag": "drug"
+ },
+ {
+  "q": "What did DECS and SIRS show about steroids in cardiac surgery?",
+  "a": "- **DECS**: dexamethasone **1 mg/kg IV (max 100 mg)** once before bypass; composite **7.0% vs 8.5%, P = 0.07**\n- **SIRS**: methylprednisolone **250 mg at induction + 250 mg at start of bypass**; **no benefit, more myocardial injury**\n- Routine prophylaxis not recommended (lung protection **III A**, POAF **III A**)",
+  "sec": "Steroids",
+  "src": "Cardiac 14; DECS 2012; Cardiac 10; Cardiac 7",
+  "tag": "trial"
+ },
+ {
+  "q": "What steroid doses are used for donor management and for cardiac rejection with haemodynamic compromise?",
+  "a": "- Donor: **methylprednisolone 15 mg/kg (max 1 g)** within 1 h of consent\n- Rejection with compromise: **methylprednisolone 1 g IV daily for 3 days**; **ATG if severe**\n- Long-term steroids: continue usual dose including day of surgery",
+  "sec": "Steroids",
+  "src": "Cardiac 15; TSRA ch. 74; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the role of steroids in ARDS and before tracheal surgery?",
+  "a": "- ARDS: **dexamethasone for 10 days (DEXA-ARDS)**; debated after pneumonectomy\n- Tracheal surgery: **delay if prednisolone above 10 mg a day**",
+  "sec": "Steroids",
+  "src": "Cardiac 17; Thoracic 17; Thoracic 12",
+  "tag": "drug"
+ },
+ {
+  "q": "What induction and maintenance immunosuppression is used in heart transplantation?",
+  "a": "- Induction: **basiliximab (anti-CD25) or ATG**; lung transplant: induction in about half of centres\n- Maintenance: **tacrolimus** (preferred to ciclosporin) + **mycophenolate** (replaced azathioprine) + tapering steroid\n- Adjuncts: aspirin, H2 antagonist, **statin within 2 weeks**",
+  "sec": "Immunosuppression (heart and lung transplant)",
+  "src": "Cardiac 15; Thoracic 14; TSRA ch. 74",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the toxicities of calcineurin inhibitors, and what slows allograft vasculopathy?",
+  "a": "- CNI toxicity: **nephro-, neuro-, hepatotoxicity, hyperkalaemia, gum hyperplasia**\n- Allograft vasculopathy: slowed by **everolimus or sirolimus**\n- (No maintenance doses or target levels in the notes)",
+  "sec": "Immunosuppression (heart and lung transplant)",
+  "src": "Cardiac 15; TSRA ch. 74",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the ESC 2023 regimens for streptococcal endocarditis?",
+  "a": "- **Penicillin-susceptible**: penicillin G 12–18 MU/day, or amoxicillin **12 g/day**, or ceftriaxone **2 g/day** once; 2-week option adds gentamicin **3 mg/kg/day**\n- **Resistant**: penicillin G 24 MU/day or amoxicillin 12 g/day or ceftriaxone 2 g/day **+ gentamicin 2 weeks**\n- Allergy: vancomycin **30 mg/kg/day** in 2 doses; or teicoplanin",
+  "sec": "Endocarditis antibiotic doses (adult, ESC 2023)",
+  "src": "Cardiac 8; ESC 2023 Table 7",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC 2023 regimens for MSSA and MRSA endocarditis?",
+  "a": "- **MSSA**: (flu)cloxacillin **12 g/day** in 4–6 doses or cefazolin **6 g/day**; PVE add **rifampicin 900 mg/day + gentamicin 3 mg/kg/day**\n- **MRSA**: vancomycin **30–60 mg/kg/day**; PVE add rifampicin 900–1200 mg/day + gentamicin; alternative **daptomycin 10 mg/kg/day** with a second agent\n- AHA 2026: **gentamicin dropped from staph PVE**",
+  "sec": "Endocarditis antibiotic doses (adult, ESC 2023)",
+  "src": "Cardiac 8; ESC 2023 Table 8; AHA 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC 2023 regimens for enterococcal and HACEK endocarditis?",
+  "a": "- **Enterococci**: ampicillin/amoxicillin **12 g/day + ceftriaxone 4 g/day** in 2 doses; or + gentamicin 3 mg/kg/day (non-HLAR)\n- **VRE**: daptomycin **10–12 mg/kg/day** + beta-lactam or fosfomycin\n- **HACEK**: **ceftriaxone 2 g/day**",
+  "sec": "Endocarditis antibiotic doses (adult, ESC 2023)",
+  "src": "Cardiac 8; ESC 2023 Table 9",
+  "tag": "drug"
+ },
+ {
+  "q": "What empirical antibiotics does ESC 2023 recommend for endocarditis?",
+  "a": "- **Community NVE or late PVE**: ampicillin 12 g/day + ceftriaxone 4 g/day, or ampicillin + (flu)cloxacillin 12 g/day + gentamicin 3 mg/kg/day (**IIa C**)\n- **Early PVE or healthcare**: **vancomycin 30 mg/kg/day or daptomycin 10 mg/kg/day + gentamicin + rifampicin 900–1200 mg/day** (**IIb C**)",
+  "sec": "Endocarditis antibiotic doses (adult, ESC 2023)",
+  "src": "Cardiac 8; ESC 2023 Table 10",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the monitoring targets for gentamicin and vancomycin in endocarditis?",
+  "a": "- **Gentamicin**: max **240 mg/day**; trough **<1 mg/L**; 1-h peak about **10–12 mg/L**\n- **Vancomycin**: trough **10–15 mg/L** (**15–20** in staph IE); **AUC/MIC 400–600**; ≤2 g/day unless levels monitored",
+  "sec": "Endocarditis antibiotic doses (adult, ESC 2023)",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "When is rifampicin started in endocarditis, and what are the dalbavancin and oral PWID regimens?",
+  "a": "- **Rifampicin**: only with foreign material, after **3–5 days** once bacteraemia clears (AHA 2026: **5–7 days**)\n- **Dalbavancin**: 1.5 g load then 0.5–1 g weekly (ESC); 1500 mg day 1 and 8 (AHA 2026)\n- Oral right-sided MSSA in PWID: **ciprofloxacin 750 mg bd + rifampicin 300 mg bd**",
+  "sec": "Endocarditis antibiotic doses (adult, ESC 2023)",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the doses of thrombolytics for PE (ESC 2019)?",
+  "a": "- **Alteplase 100 mg over 2 h**; accelerated (unlicensed) **0.6 mg/kg over 15 min, max 50 mg**\n- Streptokinase 250,000 IU over 30 min then 100,000 IU/h 12–24 h; accelerated 1.5 MIU over 2 h\n- Urokinase 4,400 IU/kg over 10 min then 4,400 IU/kg/h 12–24 h; accelerated 3 MIU over 2 h",
+  "sec": "Thrombolysis",
+  "src": "Cardiac 16; ESC 2019 Table 10",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the indications and absolute contraindications for thrombolysis in PE?",
+  "a": "- High-risk PE: **I B**; rescue for deterioration on anticoagulation **I B**; routine in intermediate risk **III B**; ICH **up to 5%**\n- Absolute CI: haemorrhagic or unknown stroke ever; **ischaemic stroke <6 months**; CNS neoplasm; major trauma, surgery or head injury **<3 weeks**; bleeding diathesis; active bleeding",
+  "sec": "Thrombolysis",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the thrombolysis regimen for obstructive mechanical valve thrombosis, and when is it used?",
+  "a": "- **rtPA 10 mg bolus + 90 mg over 90 min with UFH**, or **streptokinase 1,500,000 U over 60 min without UFH**\n- If **surgery unavailable or very high risk or right-sided** (**IIa B**, 2021)\n- Endocarditis stroke: thrombolysis **not recommended (III C)**",
+  "sec": "Thrombolysis",
+  "src": "Cardiac 10; ESC/EACTS 2021; Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the intrapleural fibrinolytic regimen for pleural infection?",
+  "a": "- **tPA 10 mg + DNase 5 mg twice daily for 3 days**\n- 5 mg tPA may suffice\n- **Never a single agent** (MIST-2)",
+  "sec": "Thrombolysis",
+  "src": "Thoracic 7; BTS 2023; MIST-2",
+  "tag": "drug"
+ },
+ {
+  "q": "How is acute BT shunt thrombosis treated with thrombolysis?",
+  "a": "- **IV streptokinase 10,000 IU/kg over 45 min**\n- Local rtPA\n- IV urokinase **4400 units/kg** with **heparin 75 units/kg**",
+  "sec": "Thrombolysis",
+  "src": "Congenital 8",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the licensed and UK network starting doses of alprostadil in duct-dependent neonates?",
+  "a": "- Licensed: **0.05 to 0.1 micrograms/kg/min** (50–100 ng/kg/min), then lowest effective dose\n- UK network: antenatal, well **5 ng/kg/min**; cyanosed, normal pH **5–10**; poor pulses, normal pH **10–15**; acidotic or unwell **50**",
+  "sec": "Prostaglandin for duct-dependent neonates",
+  "src": "Congenital 5; SmPC; UK network",
+  "tag": "drug"
+ },
+ {
+  "q": "What does Aggarwal 2011 give for reopening the duct with prostaglandin, and how is it prepared?",
+  "a": "- Range **0.001–0.4 mcg/kg/min**; reopen at ~**0.1**, increase by 0.05 every 5–10 min to **0.4** (above licensed); maintain ~**0.01**\n- 500 microgram vial in 50 ml 5% dextrose; rate (ml/h) = 3 × weight × dose ÷ mg in 50 ml\n- Side effects: **apnoea** (ventilator ready), fever, flushing, hypotension",
+  "sec": "Prostaglandin for duct-dependent neonates",
+  "src": "Congenital 13; Congenital 5",
+  "tag": "drug"
+ },
+ {
+  "q": "When should SGLT2 inhibitors and GLP-1 agonists be stopped before cardiac surgery, and what glucose targets apply?",
+  "a": "- **SGLT2i**: stop **≥72 h** before open-heart surgery (**IIa B**) – euglycaemic ketoacidosis; restart when stable\n- **GLP-1**: withhold last dose the day or week before, by drug\n- Glucose **<10 mmol/L** in theatre and ICU (**I B**); 6.7–10 in the 24 h before",
+  "sec": "Other perioperative drugs",
+  "src": "Cardiac 17; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "What does EACTS 2024 say about gastroprotection, lipids, antihypertensives and SSRIs around cardiac surgery?",
+  "a": "- **PPI over H2 blocker (I B)**\n- LDL **<1.4 mmol/L**: high-intensity statin → ezetimibe → PCSK9 inhibitor\n- Continue CCBs, diuretics, beta-blockers; ACEI/ARB individualise; restart low dose\n- **SSRIs**: continue with gastroprotection; **no NSAIDs**",
+  "sec": "Other perioperative drugs",
+  "src": "Cardiac 10, 17; EACTS 2024 medication",
+  "tag": "drug"
+ },
+ {
+  "q": "What opioid substitution doses are given for opioid use disorder in endocarditis?",
+  "a": "- **Methadone 10–30 mg** first dose, **≤40 mg day 1**\n- **Buprenorphine 2–4 mg**\n- **Naltrexone 380 mg IM monthly**",
+  "sec": "Other perioperative drugs",
+  "src": "Cardiac 8; AHA 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "What new 2026 guidance may change DOAC stopping and paediatric shunt antithrombotic lines?",
+  "a": "- **SCA/STS 2026 consensus on DOACs in cardiac surgery** (Ann Thorac Surg, Jan 2026): may change EACTS 2024 DOAC stop/restart lines – nothing changed yet (abstract only)\n- **AATS 2026 neonatal/infant antithrombotic consensus** (34 statements): check shunt line against it (not read)\n- Current lines stay until primary documents read",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline check 15 Dec 2026; abstract/secondary only",
+  "tag": "guideline"
+ }
+]

@@ -1,0 +1,632 @@
+[
+ {
+  "q": "How is aortic dilatation defined, and when should root dilatation be suspected?",
+  "a": "- Dilatation: **z-score >2** (diameter >2 SD above predicted for age, sex, body size)\n- Suspect root dilatation: men **>40 mm**, women **>36 mm**, or ASI (diameter ÷ BSA) **>22 mm/m²**",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ESC 2024 aortic guideline (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "How is an aortic aneurysm defined (ESC 2024 and textbook)?",
+  "a": "- ESC 2024: **>1.5 times predicted**; AAA generally **≥30 mm**\n- Textbook root/ascending: dilated **4.0–4.4 cm**; aneurysm **≥4.5 cm**",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ESC 2024; TSRA (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What indexed measures are used at extremes of height?",
+  "a": "- CSA ÷ height **≥10 cm²/m** (**IIa**)\n- ASI **≥3.08 cm/m²** or AHI **≥3.21 cm/m** (**IIb**)\n- Turner ASI: **>2.0 cm/m²** abnormal; **≥2.5 cm/m²** raised dissection risk",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "Why does ascending aortic length matter?",
+  "a": "Annulus to innominate, along the centreline:\n- **>11 cm** is a risk factor\n- **≥13 cm** carries nearly **5×** the yearly event rate of **<9 cm**",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "At what diameter does ascending aortic rupture/dissection risk rise, and what proportion of type A dissections arise in undilated aortas?",
+  "a": "- Rises above **1%** at **50–54 mm**, critical point **52–53 mm**\n- **>60%** of non-Marfan, non-BAV type A dissections arise in an **undilated** aorta",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ESC 2024 aortic guideline (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "How is aortic atheroma graded?",
+  "a": "- 1: **<2 mm**\n- 2: **2–<3 mm**\n- 3: **≥3–<4 mm**\n- 4: **≥4 mm**\n- 5: **complex** (mobile or ulcerated)",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ESC 2024 aortic guideline (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the aortic root measured on echo and CT?",
+  "a": "- Echo: **sinus to sinus**, **leading edge to leading edge**, **end-diastole**, perpendicular to long axis\n- CT: **ECG-gated, double-oblique**, perpendicular to centreline\n- ESC 2024: **inner to inner** at end-diastole; EACTS/STS: **outer to outer**. State which you used",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "Cardiac 6; Cardiac 9",
+  "tag": "technique"
+ },
+ {
+  "q": "How should apparent aortic growth be confirmed?",
+  "a": "- Inter-study variability is **2–3 mm**\n- Confirm a TTE–CT difference **≥3 mm**, or growth **>3 mm**, by **CT or CMR against the baseline**",
+  "sec": "Definitions, normal values and how to measure",
+  "src": "ESC 2024 aortic guideline (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the Class I threshold for surgery on a root or ascending aneurysm?",
+  "a": "- Any valve: **≥55 mm**, **I B**\n- BAV with **root phenotype** (sinus > tubular): **≥50 mm**, **I B** (ESC 2024)",
+  "sec": "Root and ascending aorta: sporadic aneurysm (TAV or BAV)",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What thresholds apply to the TAV root phenotype and the low-risk tubular ascending aorta?",
+  "a": "- TAV root phenotype, low risk: **≥50 mm**, **IIa** (EACTS/STS); **IIb** (ESC 2024 figure)\n- Tubular ascending, low risk (<3%): **>52 mm**, **IIa B**",
+  "sec": "Root and ascending aorta: sporadic aneurysm (TAV or BAV)",
+  "src": "ESC 2024; EACTS/STS 2024; ESC 2024 Fig 24 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What thresholds apply to ascending-phenotype aneurysms with a risk factor?",
+  "a": "- BAV, low risk + risk factor: **≥50 mm**, **IIa C**\n- TAV, low risk + risk factor: **≥50 mm**, **IIb** (ESC IIb B)\n- Symptomatic aneurysm: almost any size, **IIa** (EACTS/STS)\n- ACC/AHA 2022: **≥50 mm** reasonable in an experienced aortic team (IIa); BAV ≥5.0–5.5 cm with risk factor",
+  "sec": "Root and ascending aorta: sporadic aneurysm (TAV or BAV)",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the EACTS/STS 2024 risk factors that lower the ascending aortic threshold?",
+  "a": "- Age **<50**; height **<1.69 m**\n- Ascending length **>11 cm**; growth **>3 mm/yr**\n- Family history of AAS; coarctation; refractory hypertension; patient preference\n- ESC 2024 adds **root phenotype (TAV)** and **CSA/h >13 cm²/m** for short stature",
+  "sec": "Root and ascending aorta: sporadic aneurysm (TAV or BAV)",
+  "src": "EACTS/STS 2024; ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surveillance does ESC 2024 Fig 24 recommend for a 40–49 mm root/ascending aorta?",
+  "a": "- **40–44 mm** (36–44 women): baseline CT/CMR, TTE at 1 year, then every **2–3 years** if growth <3 mm/yr\n- **45–49 mm**: TTE **yearly** (**6-monthly** if growth ≥3 mm/yr)",
+  "sec": "Root and ascending aorta: sporadic aneurysm (TAV or BAV)",
+  "src": "ESC 2024 Fig 24 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2024 Fig 24 recommend at 50–52, 53–54 and ≥55 mm of ascending aorta?",
+  "a": "- **50–52 mm**: high-risk features → surgery if low risk (**IIb**); otherwise CT/CMR at **6 months**\n- **53–54 mm**: surgery if low risk (**IIa**)\n- **≥55 mm**: surgery (**I**)",
+  "sec": "Root and ascending aorta: sporadic aneurysm (TAV or BAV)",
+  "src": "ESC 2024 Fig 24 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "At what aortic diameter should the aorta be replaced at the time of other cardiac surgery?",
+  "a": "- Aortic valve surgery, low risk: root/ascending **≥45 mm**, **IIa** (ESC/EACTS 2025 IIa C; ESC 2024 IIa B)\n- Aortic valve surgery, higher risk: **≥50 mm**, IIa\n- Non-aortic-valve surgery: **≥50 mm**, **IIa C**",
+  "sec": "Concomitant replacement and the arch",
+  "src": "ESC 2024, EACTS/STS 2024, ESC/EACTS 2025 (via Cardiac 6, Cardiac 4)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should the root be replaced at ascending replacement?",
+  "a": "Root **≥45 mm**: replace the root as well, **IIa** (EACTS/STS 2024).",
+  "sec": "Concomitant replacement and the arch",
+  "src": "ESC 2024, EACTS/STS 2024, ESC/EACTS 2025 (via Cardiac 6, Cardiac 4)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should a hemiarch be added to ascending repair?",
+  "a": "- EACTS/STS 2024: proximal arch **>45 mm**, **IIb**\n- ESC 2024: **>50 mm**, **IIa C**; **>45 mm**, **IIb C**",
+  "sec": "Concomitant replacement and the arch",
+  "src": "ESC 2024, EACTS/STS 2024, ESC/EACTS 2025 (via Cardiac 6, Cardiac 4)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the indications for arch surgery?",
+  "a": "- Isolated asymptomatic arch aneurysm, low risk: **≥55 mm**, **IIa B**\n- Arch aneurysm with **unexplained recurrent chest pain**: open arch replacement, **I C**\n- Disease extending into proximal descending: **elephant trunk or FET**, **IIa C**",
+  "sec": "Concomitant replacement and the arch",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should an asymptomatic Kommerell diverticulum be treated?",
+  "a": "May be considered if:\n- Orifice **≥30 mm**, or\n- Diverticulum plus adjacent aorta **≥50 mm**, or\n- Aberrant artery **≥30 mm**",
+  "sec": "Concomitant replacement and the arch",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the aortic surgery thresholds in Marfan syndrome?",
+  "a": "- **≥50 mm**: **I** (ACC/AHA 1 B-NR)\n- High-risk features: **≥45 mm**, **IIa**\n- No high-risk features, very low risk, valve-sparing likely: **≥45 mm**, **IIb**\n- Pregnancy planned: **>45 mm**, **I** (ESC 2024)",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/STS 2024, ESC 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What other Marfan thresholds apply beyond the root diameter?",
+  "a": "- Root CSA ÷ height **≥10 cm²/m**: **2a** (ACC/AHA 2022)\n- Arch, descending or abdominal: **≥50 mm**, **IIa** (EACTS/STS 2024)\n- At root replacement, **replace the whole ascending aorta** (ACC/AHA 2022)",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/STS 2024, ESC 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the Loeys-Dietz (TGFBR1/2) surgical thresholds?",
+  "a": "- TGFBR1 or TGFBR2: **≥45 mm**, **I** (EACTS/STS; ACC/AHA 1); **IIa** (ESC 2024)\n- TGFBR2 with high-risk features: **≥40 mm**, **IIa**\n- TGFBR1 with high-risk features: **≥40 mm**, **IIb**",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/STS 2024, ESC 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the thresholds for SMAD and TGFB variants?",
+  "a": "- **SMAD3**: **≥45 mm**, IIa\n- **SMAD2 or TGFB2**: **≥45 mm**, IIb\n- **TGFB3**: **≥50 mm**, IIb",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/STS 2024, ESC 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the thresholds for ACTA2, PRKG1, MYLK and MYH11?",
+  "a": "- **ACTA2**: **≥45 mm**, IIa (**≥42 mm** with high-risk features, IIb)\n- **PRKG1**: **≥42 mm**, IIb (**≥40 mm** with high-risk features)\n- **MYLK or MYH11**: **≥45 mm**, IIb",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the Marfan high-risk features in the EACTS/STS 2024 footnote?",
+  "a": "- **Family history of aortic dissection**\n- Growth **>0.3 cm a year**\n- **Diffuse root and ascending dilatation**\n- **Marked vertebral artery tortuosity**\n(Severe AR/MR, resistant hypertension, planned pregnancy are **not** in that footnote; earlier note listed them)",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/STS 2024 Rec Table 16 footnote (corrected 24 Nov 2026, Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the advice on TEVAR and open repair in connective tissue disease?",
+  "a": "- **Avoid zone 0–2 TEVAR landing in native aorta**\n- **Open repair preferred** for intact TAAA in Marfan, LDS and vEDS",
+  "sec": "Heritable disease: Marfan and Loeys-Dietz",
+  "src": "EACTS/ESVS 2018 as quoted; ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the aortic surgery thresholds in Turner syndrome?",
+  "a": "- Age ≥15 with risk factors or pregnancy: ASI **>23 mm/m²**, or AHI **>23 mm/m**, or z **>3.5**: **IIa**\n- No risk factors: ASI **>25 mm/m²**, AHI **>25 mm/m**, or z **>4**: **IIb**\n- ACC/AHA: ASI **≥2.5 cm/m²** with risk factors reasonable; ASI **>2.3**: image at least yearly",
+  "sec": "Turner, vascular Ehlers-Danlos and bicuspid aortopathy",
+  "src": "EACTS/STS 2024, ESC 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the associations and imaging intervals in Turner syndrome (ACC/AHA)?",
+  "a": "- BAV **15–30%**, coarctation **7–18%**, ascending dilatation **33%**\n- Imaging every **5 years in children**, **10 in adults** without risk factors",
+  "sec": "Turner, vascular Ehlers-Danlos and bicuspid aortopathy",
+  "src": "ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "How is the aorta managed in vascular Ehlers-Danlos (COL3A1)?",
+  "a": "- **No diameter thresholds**: case by case; **rapid growth or dissection** are the indications\n- Dissection/rupture without significant dilatation; life expectancy **51 years**\n- Avoid invasive procedures\n- Regular imaging of aorta and peripheral arteries (**I C**); **celiprolol** (**IIa B**)",
+  "sec": "Turner, vascular Ehlers-Danlos and bicuspid aortopathy",
+  "src": "ESC 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "decision"
+ },
+ {
+  "q": "What imaging does ACC/AHA recommend in vEDS?",
+  "a": "- Baseline **head-to-pelvis MRI or CT**\n- **Annual** imaging of affected segments\n- **Every 2 years** if normal",
+  "sec": "Turner, vascular Ehlers-Danlos and bicuspid aortopathy",
+  "src": "ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should the aorta be imaged in bicuspid aortic valve, and what are the BAV phenotypes?",
+  "a": "- At diagnosis image the **whole thoracic aorta**; TTE surveillance once **>40 mm**; CT/CMR above **45 mm**\n- Phenotypes: ascending **70–75%**; root **15–20%**; extended **5–10%**",
+  "sec": "Turner, vascular Ehlers-Danlos and bicuspid aortopathy",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the intervention thresholds for a descending thoracic aneurysm?",
+  "a": "- No HTAD: **≥55 mm**, **I B**\n- Suitable anatomy: **TEVAR over open**, **I B**\n- High-risk features: **<55 mm**, **IIb**",
+  "sec": "Descending, thoracoabdominal and chronic dissection",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the intervention thresholds for a degenerative TAAA (ESC v EACTS/STS)?",
+  "a": "- ESC 2024: **≥60 mm** (**I B**); **≥55 mm** with high-risk features at low risk (**IIa B**)\n- EACTS/STS 2024: **≥55 mm** (**I**); below 55 mm with high-risk features (**IIa**)",
+  "sec": "Descending, thoracoabdominal and chronic dissection",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the thresholds for intervention in chronic descending dissection?",
+  "a": "- EACTS/STS: **≥55 mm** (**I B**)\n- ESC 2024: **≥60 mm** (I), or **≥55 mm** at low risk (IIa)\n- Multistep repair (FET then TEVAR): **>50 mm**, **IIa C**\n- HTAD: **<55 mm** by aortic team decision, **IIa C**",
+  "sec": "Descending, thoracoabdominal and chronic dissection",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the natural history of descending thoracic aneurysms?",
+  "a": "- At **60 mm**: annual rupture risk about **10%**\n- At **57.5 mm**: yearly rupture **3.6%**, dissection **3.7%**, death **10.8%** (ESC); TSRA attributes these rates to **7 cm**\n- DTA/TAAA growth **1.9–3.4 mm/yr**",
+  "sec": "Descending, thoracoabdominal and chronic dissection",
+  "src": "ESC 2024; TSRA (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the rupture risk in chronic type B dissection and the distal landing limit?",
+  "a": "- Chronic TBAD rupture risk reaches **20% above 55 mm** → elective threshold **50–55 mm** (ESC)\n- Distal descending aorta should be **≤40 mm** for landing with current devices (EACTS/STS)\n- TAAA extent: Crawford **I to V**",
+  "sec": "Descending, thoracoabdominal and chronic dissection",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What growth rate is a trigger for root or ascending aortic surgery?",
+  "a": "- Risk factor (EACTS/STS, ESC): **>3 mm/yr**\n- ACC/AHA Class I (<55 mm): **≥3 mm/yr in 2 consecutive years**, or **≥5 mm in 1 year**\n- Marfan, LDS, nsHTAD high-risk feature: **>0.3 cm/yr**",
+  "sec": "Growth-rate triggers",
+  "src": "ESC 2024, EACTS/STS 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What growth rates are triggers in the descending aorta and AAA?",
+  "a": "- DTA and AAA: **≥10 mm/yr**, or **≥5 mm in 6 months** (ESC)\n- AAA: **>10 mm/yr** → repair should be considered (EACTS/STS)",
+  "sec": "Growth-rate triggers",
+  "src": "ESC 2024, EACTS/STS 2024, ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What growth triggers apply to type B IMH, type B dissection and chronic dissection?",
+  "a": "- Type B IMH: **≥5 mm/yr** (high-risk)\n- Type B dissection, serial imaging: total increase **>5 mm** = high-risk\n- Chronic dissection (textbook): **>1 cm in a year**, **>5 mm in 6 months**, or total **>60 mm**",
+  "sec": "Growth-rate triggers",
+  "src": "EACTS/STS 2024; ESC 2024; TSRA (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "How fast do thoracic aortic aneurysms typically grow?",
+  "a": "- Faster in **women**: **0.96 vs 0.45 mm/yr**\n- A dissected aorta grows about **1 mm/yr** after surgery",
+  "sec": "Growth-rate triggers",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "How do the Stanford and DeBakey classifications of aortic dissection differ?",
+  "a": "- **Stanford**: A involves the ascending aorta; B does not, whatever the entry site\n- **DeBakey**: I ascending and beyond (**60%**); II ascending only (**10–15%**); IIIa descending thoracic; IIIb below the diaphragm (III **25–30%**)",
+  "sec": "Dissection: classification and timing bands",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is a non-A non-B dissection?",
+  "a": "**Arch involved without the ascending aorta** (arch entry, or retrograde from the descending aorta).",
+  "sec": "Dissection: classification and timing bands",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the TEM classification of aortic dissection?",
+  "a": "Recommended **IIa C**\n- **T**ype: A, B, non-A non-B\n- **E**ntry: E0 none seen, E1 ascending, E2 arch, E3 descending\n- **M**alperfusion: M0 none, M1 coronary, M2 supra-aortic, M3 visceral, renal or limb (ESC: spinal, visceral or iliac); + clinical, − imaging only",
+  "sec": "Dissection: classification and timing bands",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the SVS/STS 2020 classification label dissections?",
+  "a": "- **A_D**: entry in **zone 0**\n- **B_PD**: entry zone **≥1** (P/D = proximal/distal zones)\n- **I_D**: entry not found, involves zone 0",
+  "sec": "Dissection: classification and timing bands",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Penn classification of type A dissection?",
+  "a": "- **Aa**: no ischaemia (about **5%** mortality)\n- **Ab**: branch malperfusion (odds of death **2.4**)\n- **Ac**: circulatory collapse (**3.4**)\n- **Abc**: both (**13.1**)",
+  "sec": "Dissection: classification and timing bands",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does GERAADA predict, and how are its risk bands defined?",
+  "a": "**30-day mortality after type A repair** (IIa C)\n- Low **<15%**\n- Intermediate **15–30%**\n- High **>30%**",
+  "sec": "Dissection: classification and timing bands",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the timing bands for aortic dissection in ESC 2024 and IRAD?",
+  "a": "- **ESC 2024 / SVS/STS 2020**: hyperacute **<24 h**; acute **1–14 d**; subacute **15–90 d**; chronic **>90 d**\n- **IRAD**: <24 h; **2–7 d**; **8–30 d**; **>30 d**\n- EACTS/STS 2024: acute ≤14 d; subacute 15–90 d; chronic ≥91 d\n- Traditional: acute ≤2 weeks; chronic >2 weeks",
+  "sec": "Dissection: classification and timing bands",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the early mortality of untreated acute type A dissection, and how does ADD-RS guide imaging?",
+  "a": "- Untreated: **1–2% per hour** early on\n- ADD-RS **≥2**: CT neck to pelvis without delay\n- ADD-RS **<2**: **D-dimer (500 ng/mL)** and chest film pathway",
+  "sec": "Dissection: classification and timing bands",
+  "src": "EACTS/STS 2024; ESC 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the BP and heart rate targets in acute aortic syndrome?",
+  "a": "- Systolic **100–120 mmHg**, HR **60–80**\n- **IV beta-blocker before vasodilator**\n- Hypotension: volume to systolic **90 mmHg** (**IIa C**, AATS 2021)",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "EACTS/STS 2024, ESC 2024, AATS 2021 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the key operative recommendations for acute type A dissection?",
+  "a": "- Emergency surgery: **I B** (all four guidelines)\n- **Open distal anastomosis under circulatory arrest**: **I B**\n- **Antegrade inflow** (axillary or direct aortic) over femoral: **IIa B**\n- **Bilateral NIRS**: **I C**\n- Rewarming: arterial outlet **<37°C** (**I C**)",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should the root be replaced in acute type A dissection?",
+  "a": "- **Tear in the sinuses**, root over about **45 mm**, or **heritable disease**\n- EACTS/STS: root tear or aneurysm **I B**; heritable **IIa C**\n- TSRA: direct repair only if no root tear, no CTD, root **<4.5 cm**",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "Cardiac 6, checked v TSRA ch. 75 and EACTS/STS 2024 (25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the high-risk features of type A intramural haematoma?",
+  "a": "- Age **>70**\n- Diameter **>45 mm**\n- Growth **≥5 mm/yr**\n- Wall **≥10 mm**\n- Haemorrhagic effusion\n- **Ulcer-like projection**",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is type A IMH without high-risk features managed, and what is its natural history?",
+  "a": "- Medical therapy may be considered (**IIb C**)\n- Progresses to dissection in **33–40%**\n- Ruptures in **up to 18%**",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is malperfusion in type A dissection, and what does coronary malperfusion look like?",
+  "a": "- Malperfusion syndrome in about **30%**; mortality **30.5% vs 6.2%** without\n- Coronary (M1): usually **RCA** (inferior STE); mortality **up to 40%**",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "ESC 2024; ACC/AHA 2022; EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "How are cerebral and mesenteric malperfusion managed in type A dissection?",
+  "a": "- Cerebral (M2): **operate anyway** (**IIa B**); surgery **25–27%** mortality vs **76%** medical\n- Mesenteric (M3): mortality **65–95%**; **reperfuse first**: IIb C (EACTS/STS), IIa B (AATS), 2a (ACC/AHA)",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "EACTS/STS 2024, ESC 2024, AATS 2021 (via Cardiac 6)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is spinal malperfusion managed, and what distinguishes dynamic from static malperfusion?",
+  "a": "- Spinal: **raise perfusion pressure**; CSF drainage for symptomatic cord injury (**IIb C**)\n- **Dynamic**: flap over the ostium, fixed by **true-lumen flow**\n- **Static**: dissection extends into the branch, so **stent it**",
+  "sec": "Acute type A: targets, operation and malperfusion",
+  "src": "EACTS/STS 2024; checked v TSRA ch. 76 (Cardiac 6)",
+  "tag": "decision"
+ },
+ {
+  "q": "What defines complicated type B aortic dissection?",
+  "a": "- **Rupture**\n- **Malperfusion**\n- Extension or enlargement on serial imaging\n- Refractory hypertension (**>3 drug classes**)\n- Refractory pain **>12 h**",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the high-risk imaging features in uncomplicated type B dissection?",
+  "a": "ESC 2024:\n- Aortic diameter **>40 mm**; false lumen **>20–22 mm**\n- Entry tear **>10 mm**; entry on the **lesser (inner) curve**\n- Diameter increase **>5 mm**; haemorrhagic effusion\nEACTS/STS adds: entry **<20 mm from LSA**; false lumen **>22 mm**; adverse false-lumen flow on MRI",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the high-risk features of a penetrating aortic ulcer?",
+  "a": "- Depth **>10 mm** and width **>20 mm**, or rapid growth\n- IMH\n- Haemorrhagic effusion\n- Pain",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is complicated acute type B dissection treated?",
+  "a": "- **Emergency TEVAR**, **I** (not in suspected HTAD)\n- Unsuitable for TEVAR: **FET**, **IIa B**\n- Non-A non-B with arch entry, complicated: **FET**, **IIa C**",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is uncomplicated type B dissection managed?",
+  "a": "- **No high-risk features**: medical therapy and surveillance, **I B**\n- **High-risk features**: TEVAR in the **subacute phase (14–90 days)**, **IIa**; ESC requires life expectancy **>5 years**",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What adjuncts are recommended for a collapsed true lumen after TEVAR and high-risk PAU?",
+  "a": "- True lumen collapsed after TEVAR: **distal bare stent (PETTICOAT)**, **IIa B**\n- High-risk PAU, distal arch or descending: **TEVAR**, **IIa B**",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the mortality of acute type B dissection?",
+  "a": "- Uncomplicated: 30-day mortality **10%**\n- Complicated: **20% by day 2**, **25% by day 30**",
+  "sec": "Type B dissection, IMH and PAU",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the Ishimaru landing zones 0–4?",
+  "a": "- **0**: ascending to distal end of innominate origin (0A annulus to highest coronary; 0B to right PA; 0C to innominate)\n- **1**: innominate to left common carotid\n- **2**: left carotid to left subclavian (involves LSA origin)\n- **3**: proximal descending to **T4** (first 2 cm beyond LSA)\n- **4**: T4 to mid-descending (**T6**)",
+  "sec": "TEVAR zones and sizing",
+  "src": "ACC/AHA 2022, Roselli (via Cardiac 6)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the Ishimaru landing zones 5–11?",
+  "a": "- **5**: mid-descending to coeliac\n- **6**: coeliac to SMA\n- **7**: SMA to renals\n- **8**: renals to infrarenal\n- **9/10/11**: infrarenal to bifurcation / common iliac / external iliac origins\nTSRA zones 0–11; SVS/STS 2020 uses **0–12**",
+  "sec": "TEVAR zones and sizing",
+  "src": "ACC/AHA 2022 (via Cardiac 6)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What proximal and distal landing zone lengths are needed for TEVAR, and what do sources say?",
+  "a": "- EACTS/STS 2024 and handbook: proximal **≥25 mm** (**IIa C**)\n- Device instructions, 2012 EACTS statement, TSRA: **20 mm**\n- Echo archive: 25 mm \"could not be confirmed\"; EACTS/STS 2024 is newer\n- Distal: **25 mm** native aorta; **50 mm** into a previous prosthesis",
+  "sec": "TEVAR zones and sizing",
+  "src": "EACTS/STS 2024 (Cardiac 6, 9); TSRA, device IFU, EACTS 2012",
+  "tag": "number"
+ },
+ {
+  "q": "What are the TEVAR sizing rules for landing zone diameter and oversizing?",
+  "a": "- Landing zone no wider than **38 mm** (**IIa B**)\n- Oversizing in **dissection <10%** (**I C**)\n- Oversizing in **aneurysm 10–20%** (TSRA)\n- Zone 2 coverage: **revascularise the LSA** before TEVAR (**I B**, ESC)",
+  "sec": "TEVAR zones and sizing",
+  "src": "ACC/AHA 2022; EACTS/STS 2024 (via Cardiac 6, Cardiac 9)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the risk of retrograde type A dissection after TEVAR?",
+  "a": "- **1.7%** (mortality **33.6%**)\n- Rises **14% for each 1%** of oversizing beyond **9%**",
+  "sec": "TEVAR zones and sizing",
+  "src": "TSRA (via Cardiac 6)",
+  "tag": "complication"
+ },
+ {
+  "q": "When is a CSF drain recommended in aortic surgery?",
+  "a": "- Open TAAA: **I B**\n- Endovascular thoracic or TAAA at raised SCI risk: prophylactic, **IIa C**\n- Total arch at SCI risk: **IIa C**\n- Routine drain in FET with limited intercostal coverage: **not recommended, III C**",
+  "sec": "Spinal cord protection",
+  "src": "EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is new paraplegia after TEVAR or open TAAA managed?",
+  "a": "- **Immediate CSF drainage**: **I C**\n- MAP **80–90 mmHg** until a deficit is excluded (may be considered)\n- ACC/AHA delayed cord dysfunction: drain, **MAP >100**, **Hb >10 g/dL**, treat tachyarrhythmia, give volume (EACTS/STS prints Hb as \"10 mg/dl\")",
+  "sec": "Spinal cord protection",
+  "src": "EACTS/STS 2024; ACC/AHA 2022 Table 20 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is cord perfusion pressure calculated and how long does a CSF drain stay?",
+  "a": "- Cord perfusion pressure = **MAP minus CSF pressure**\n- Wean drain from **day 2 or 3**; at least **5 days if SCI**; patient flat",
+  "sec": "Spinal cord protection",
+  "src": "ACC/AHA 2022; EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What operative measures protect the cord in open DTA/TAAA repair?",
+  "a": "- Reattach segmental arteries between **T8 and L1**\n- Mild hypothermia **32–34°C**",
+  "sec": "Spinal cord protection",
+  "src": "TSRA (via Cardiac 6)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the spinal cord injury rates after TEVAR and open TAAA?",
+  "a": "- TEVAR **1–10%** depending on length covered (ESC: **3%**)\n- Open TAAA **2.5–15%**",
+  "sec": "Spinal cord protection",
+  "src": "ESC 2024, TSRA (via Cardiac 6)",
+  "tag": "complication"
+ },
+ {
+  "q": "What should new weakness after a CSF drain make you think of?",
+  "a": "A **neuraxial haematoma**.",
+  "sec": "Spinal cord protection",
+  "src": "FRCS Atlas draft, not checked (via Cardiac 6)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are type I and type III endoleaks and how are they treated?",
+  "a": "- **Type Ia/Ib/Ic**: proximal / distal seal failure / target-artery leak after F/BEVAR → treatment failure, **reintervene (I)**\n- **Type IIIa/IIIb/IIIc**: component separation / fabric tear / bridging stent detachment → **reintervene, mainly endovascular (I)**\n- IIIa/IIIb letters vary between sources",
+  "sec": "Endoleaks",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6, Cardiac 9)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is a type II endoleak and when is it treated?",
+  "a": "- **Retrograde branch flow** (intercostal, LSA, lumbar, IMA); IIa one vessel, IIb two or more\n- About **25%** of patients; **half seal spontaneously**\n- Treat if sac grows **≥10 mm** (**IIa**)",
+  "sec": "Endoleaks",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6, Cardiac 9)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are type IV and type V endoleaks?",
+  "a": "- **IV**: graft porosity; no intervention; rare with current grafts\n- **V (endotension)**: sac growth **≥10 mm**, no visible leak → **reline or explant (IIa)**",
+  "sec": "Endoleaks",
+  "src": "ESC 2024, EACTS/STS 2024 (via Cardiac 6, Cardiac 9)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which endoleaks are commonest after TEVAR and EVAR, and what is their rupture risk?",
+  "a": "- **Type I** commonest after **TEVAR**; **type II** after **EVAR**\n- Rupture risk: about **0.5%** for type II vs **3.4%** for types I and III",
+  "sec": "Endoleaks",
+  "src": "Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "What CT protocol detects endoleaks, and how is false-lumen backflow treated in dissection?",
+  "a": "- Non-contrast, then **arterial phase** (types I and III), then **delayed phase** (type II)\n- In dissection, false-lumen backflow is **not an endoleak**\n- A distal stent-graft-induced new entry (**dSINE**) should be treated (**I C**)",
+  "sec": "Endoleaks",
+  "src": "Cardiac 9; EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the surveillance intervals for an unoperated thoracic aorta?",
+  "a": "- Root/ascending: re-image at **6–12 months**, then yearly if stable; **every 6 months** if growth ≥3 mm/yr or near threshold\n- Arch or DTA **50–55 mm**: every **6 months** by CT/CMR (TTE not accurate, **III**)\n- Use **CMR instead of CT** after the first year when frequent imaging needed (**IIa C**)",
+  "sec": "Imaging surveillance intervals",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surveillance follows open TAA repair and root surgery?",
+  "a": "- Open TAA repair: CT within **1 month**, yearly for **2 years**, then every **5 years** (**I B**)\n- Root surgery: TTE before discharge and at **1 month**; fully repaired aorta: CT/CMR at **2 years**, then every **5 years**",
+  "sec": "Imaging surveillance intervals",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What imaging surveillance follows TEVAR (elective and for AAS)?",
+  "a": "- After TEVAR: **1 and 12 months**, then yearly to **5 years** (**I B**), then CT every **5 years** (**IIa B**)\n- After TEVAR for AAS: **1, 6 and 12 months**, then yearly to 5 years (**I B**); every **3–6 months** if abnormal",
+  "sec": "Imaging surveillance intervals",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surveillance is recommended for medically treated TBAD, IMH and PAU?",
+  "a": "- TBAD or IMH: **1, 3, 6 and 12 months**, then yearly (**I C**)\n- PAU: **1 month**, then **6-monthly** (**I C**); longer after 2 stable years",
+  "sec": "Imaging surveillance intervals",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surveillance follows open surgery for acute aortic syndrome (ESC v EACTS/STS)?",
+  "a": "- ESC: CT and TTE within **6 months**, CT at **12 months**, then yearly (**IIa B**); every **2 years** after 5 complication-free years\n- EACTS/STS after dissection, IMH or any endovascular repair: CT at **6 and 12 months**, then yearly for **5 years**",
+  "sec": "Imaging surveillance intervals",
+  "src": "ESC 2024; EACTS/STS 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surveillance applies in Marfan after root replacement, ACTA2 and coarctation?",
+  "a": "- Marfan after root replacement: MRI or CT of the remaining aorta, **yearly at first**\n- ACTA2: echo **yearly**; CT/MRI every **3–5 years**\n- Coarctation (repaired or not): CMR/CT every **3–5 years for life**",
+  "sec": "Imaging surveillance intervals",
+  "src": "ACC/AHA 2022; ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What tests define a significant coarctation?",
+  "a": "- Arm–leg systolic BP **>20 mmHg**\n- Invasive peak-to-peak gradient **≥20 mmHg** (ESC); **>20** (ACC/AHA)\n- Doppler mean gradient **>20 mmHg** (ESC figure: >35 mmHg peak)\n- Narrowing **>50%** relative to the aorta at the diaphragm",
+  "sec": "Coarctation repair thresholds",
+  "src": "ESC 2024, ACC/AHA ACHD 2025 (via Cardiac 6, Congenital 3)",
+  "tag": "number"
+ },
+ {
+  "q": "What imaging findings support significant coarctation?",
+  "a": "- Isthmus ratio (MRA/CTA) **<0.5–0.7** (ACC/AHA ACHD 2025)\n- CMR collateral flow **>30%** (ESC)\n- Doppler: **diastolic tail** in the DTA; **antegrade diastolic flow** in the abdominal aorta",
+  "sec": "Coarctation repair thresholds",
+  "src": "ESC 2024, ACC/AHA ACHD 2025 (via Cardiac 6, Congenital 3)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC 2024 indications for coarctation intervention?",
+  "a": "- Invasive gradient **≥20 mmHg with hypertension**: **I**\n- Gradient **≥20 mmHg, no hypertension**: **IIa**\n- Gradient **<20 mmHg**, hypertension and **≥50% narrowing**: **IIa**\n- Adults, native or recoarctation: **covered stent first**; interposition graft if stenting unsuitable",
+  "sec": "Coarctation repair thresholds",
+  "src": "ESC 2024 (via Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the EACTS/STS, ACC/AHA and 2018 AHA/ACC indications for coarctation repair?",
+  "a": "- EACTS/STS: gradient **>20 mmHg**, or arm–leg **>10 mmHg** with HF or upper-body hypertension (should be considered)\n- ACC/AHA ACHD 2025: significant coarctation → surgery or stent, **1 B-NR**\n- 2018 AHA/ACC: >20 mmHg, or >10 mmHg with reduced LV function, AR or collaterals",
+  "sec": "Coarctation repair thresholds",
+  "src": "EACTS/STS 2024; ACC/AHA ACHD 2025; 2018 AHA/ACC as quoted (Cardiac 9)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the associations of coarctation and the approach in neonates?",
+  "a": "- BAV in **50–85%** (ESC) or **>60%** (ACC/AHA); intracranial aneurysm **10%**\n- Neonates: **surgery** is standard\n- **Thoracotomy** without significant arch hypoplasia; **sternotomy** if hypoplasia can't be dealt with from the side",
+  "sec": "Coarctation repair thresholds",
+  "src": "ESC 2024; ACC/AHA; STS 2024 (via Cardiac 6, Congenital 3, 4)",
+  "tag": "decision"
+ }
+]

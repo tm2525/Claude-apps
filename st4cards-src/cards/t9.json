@@ -1,0 +1,996 @@
+[
+ {
+  "q": "What are the set-up and exploration principles for lobectomy?",
+  "a": "- Lateral decubitus, table broken at the **5th space**, DLT or blocker, lung isolated before first port\n- Explore first: pleura, fissures, tumour, N1 and N2 stations\n- Unexpected pleural disease or **bulky N2 changes the plan** before anything is divided",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the principles for safe division of vessels and bronchus at lobectomy?",
+  "a": "- Identify before dividing: see the vein and artery of the lobe that **stays**; reinflate before firing across a bronchus if in doubt\n- Vessels: perivascular (adventitial) plane; **pass, do not push**, around the artery; no traction when stapling\n- Bronchus: divide close to origin without narrowing remaining airway; avoid stripping; test under water to **20-25 cmH2O**",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "What nodal dissection and finishing steps are standard at lobectomy?",
+  "a": "- At least **three mediastinal stations including station 7**, with hilar and interlobar nodes (ESTS standard)\n- Check haemostasis and aerostasis\n- Divide inferior pulmonary ligament for upper lobectomy if lung won't fill the apex\n- One drain; intercostal block",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the usual order of division for a right upper lobectomy by anterior VATS, and what must be protected?",
+  "a": "- Superior vein (upper lobe branches only), **truncus anterior**, upper lobe bronchus, posterior ascending artery, fissures\n- Protect: the **middle lobe vein** (joins the superior vein); the posterior ascending artery behind the bronchus",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the order of division for middle and right lower lobectomy (anterior VATS), and what is at risk?",
+  "a": "- **Middle**: middle lobe vein, bronchus, one or two middle lobe arteries, fissures; protect upper lobe vein branches and the lower lobe artery\n- **Right lower**: inferior ligament and vein, basal and superior segmental arteries in the fissure, bronchus; protect middle lobe bronchus and artery (arise **opposite the superior segmental branches**)",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the order of division for left upper and left lower lobectomy (anterior VATS), and what is at risk?",
+  "a": "- **Left upper**: superior vein, first arterial branches, upper lobe bronchus, remaining arteries (**3-7**, variable), fissure; protect main PA behind bronchus, **RLN at station 5**, common venous trunk\n- **Left lower**: ligament and vein, arteries in fissure, bronchus; protect lingular artery and vein, common venous trunk\n- Fissure-last technique reduces air leak when fissure fused",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you control bleeding from the pulmonary artery at lobectomy?",
+  "a": "- **Do not clamp blindly**; compress with sponge stick or the lung and wait several minutes\n- Tell anaesthetist and scrub team; blood, second sucker, vascular clamps\n- Proximal control (open pericardium if needed), then distal\n- Repair with **5-0 polypropylene**, or divide and oversew\n- Convert without delay if control uncertain: **conversion for bleeding is not a complication, delay is**",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "technique"
+ },
+ {
+  "q": "What conversion rate is expected for VATS lobectomy and for what reasons?",
+  "a": "- **5-10%** expected\n- Common reasons: bleeding, **adherent nodes**, failure to progress\n- Robotic: similar outcomes to VATS with longer operating time and higher cost in most series",
+  "sec": "Lobectomy",
+  "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
+  "tag": "number"
+ },
+ {
+  "q": "What defines an anatomical segmentectomy and who is it for?",
+  "a": "- Divides segment's bronchus, artery and **intrasegmental vein** individually; separates along the intersegmental plane, keeping the **intersegmental vein** as landmark; not a large wedge\n- Intentional: peripheral **≤2 cm**, node negative at operation, achievable margin (JCOG0802, CALGB 140503); GGO-dominant up to **3 cm** (JCOG1211)\n- Compromise: cannot tolerate lobectomy; also metastases and benign disease too deep for wedge",
+  "sec": "Segmentectomy",
+  "src": "Thoracic 9 operative notes (from memory); JCOG0802, CALGB 140503, JCOG1211",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the planning and nodal steps for segmentectomy?",
+  "a": "- Thin-slice CT with **3D reconstruction** for anything other than a simple segment: bronchus, arteries, intersegmental veins, distance tumour to plane\n- Sample segmental (**station 13**), lobar and hilar nodes for frozen section\n- A **positive node converts to lobectomy** in a fit patient",
+  "sec": "Segmentectomy",
+  "src": "Thoracic 9 operative notes (from memory); JCOG0802, CALGB 140503, JCOG1211",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the intersegmental plane defined and the margin checked at segmentectomy?",
+  "a": "- Divide segmental artery and bronchus (clamp and reinflate first); divide intrasegmental vein, keep intersegmental vein\n- **Inflation-deflation**: target segment stays inflated\n- **IV ICG with near-infrared** after artery divided: target segment stays dark\n- Divide with staplers, or energy along the vein for complex segments\n- Margin **≥2 cm, or ≥ tumour diameter** (margin:tumour ≥1); if short take more or convert",
+  "sec": "Segmentectomy",
+  "src": "Thoracic 9 operative notes (from memory); JCOG0802, CALGB 140503, JCOG1211",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pitfalls of segmentectomy?",
+  "a": "- **Wrong bronchus or artery**: commonest serious error; prevented by reinflation test and reconstruction\n- Short margin near intersegmental plane: take adjacent segment or lobectomy\n- More air leak than lobectomy (**6.5% vs 3.8%** in JCOG0802) and more local recurrence\n- Kinking or torsion of remaining segments (lingula, middle lobe)",
+  "sec": "Segmentectomy",
+  "src": "Thoracic 9 operative notes (from memory); JCOG0802, CALGB 140503, JCOG1211",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the indications for sleeve lobectomy?",
+  "a": "- Central tumour (usually squamous or **carcinoid**) at or involving a lobar orifice, where lobectomy would leave a positive bronchial margin\n- N1 nodes invading the lobar bronchus from outside\n- Benign stricture and low-grade tumours of main bronchus (sleeve without lung)\n- **Right upper** commonest; then left upper, left lower, extended right sleeves\n- Preferred over pneumonectomy whenever a clear margin can be had",
+  "sec": "Sleeve resection",
+  "src": "Thoracic 9 (from memory; partly checked vs TSRA ch. 12)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the key operative steps of a sleeve lobectomy before the anastomosis.",
+  "a": "- **Bronchoscopy yourself** beforehand: extent and length of normal airway\n- Complete vascular part and nodal dissection first\n- Divide bronchus with knife at right angles through cartilage; both margins to **frozen section**\n- Ventilate the other lung (jet rarely needed)\n- Reduce tension: divide inferior pulmonary ligament; open pericardium around inferior vein",
+  "sec": "Sleeve resection",
+  "src": "Thoracic 9 (from memory; partly checked vs TSRA ch. 12)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the bronchial anastomosis of a sleeve lobectomy constructed and protected?",
+  "a": "- **3-0 or 4-0 absorbable monofilament** (PDS), interrupted, or continuous back wall + interrupted front; knots outside\n- Size mismatch: space sutures or **telescope** smaller distal into proximal\n- Test under water; wrap with pedicled flap (intercostal, pericardial fat, pleura, pericardium)\n- Always place flap **between anastomosis and PA**\n- Bronchoscopy at end",
+  "sec": "Sleeve resection",
+  "src": "Thoracic 9 (from memory; partly checked vs TSRA ch. 12)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a combined arterial and bronchial (double) sleeve performed?",
+  "a": "- Clamp artery after **3,000-5,000 units heparin** (from memory; see PA reconstruction card)\n- Tangential resection with patch, sleeve end-to-end, or conduit\n- **Bronchial anastomosis first**\n- Flap between the two suture lines prevents **bronchovascular fistula**",
+  "sec": "Sleeve resection",
+  "src": "Thoracic 9 (from memory; partly checked vs TSRA ch. 12)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the main early and late problems after sleeve lobectomy?",
+  "a": "- **Secretion retention**: reimplanted lobe has no cough reflex or lymphatic drainage for weeks; physio, mobilisation, mini-trach, repeat bronchoscopy\n- Bronchoscopy before discharge and at about **six weeks**\n- Dehiscence (early, often completion pneumonectomy), stricture (late; dilatation/stent), **bronchovascular fistula** (sentinel haemoptysis; fatal if missed)\n- Induction chemo doesn't preclude sleeve; **high-dose radiotherapy** raises risk – stronger reason to wrap",
+  "sec": "Sleeve resection",
+  "src": "Thoracic 9 (from memory; partly checked vs TSRA ch. 12)",
+  "tag": "complication"
+ },
+ {
+  "q": "What evidence compares sleeve lobectomy with pneumonectomy?",
+  "a": "- **Epithor** (941 sleeve, 5,318 pneumonectomy): propensity-matched favoured sleeve for OS and DFS; more pulmonary complications, fewer fistulae and empyemas\n- Single centre: 30-day mortality **3.2% vs 9.6%**; 5-year survival **63% vs 39%**\n- Extended sleeve meta-analysis (431): fistula 4.6%, stricture 3.1%, mortality 1.2%\n- No RCT; partly selection; lower mortality and preserved lung make sleeve first choice when margin clear",
+  "sec": "Sleeve resection",
+  "src": "Epithor; single-centre series; meta-analysis (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How much trachea can be resected, and what is the largest cause of anastomotic complications?",
+  "a": "- **Tension** is the largest single cause\n- Up to **half** of the adult trachea can be resected\n- Complications rise sharply beyond **4 cm**\n- Children: beyond **30%** of length\n- Microscopically positive margin acceptable in **adenoid cystic carcinoma** rather than risk tension",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What dissection principles protect the trachea during resection?",
+  "a": "- Decide resectability before dividing; use frozen section freely\n- Protect **lateral blood supply**: circumferential dissection only at diseased segment, **≤1 cm** beyond each line of division\n- Stay on the trachea; **do not look for the recurrent laryngeal nerves**, keep out of TO groove",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the tracheal anastomosis performed and the patient managed after?",
+  "a": "- Interrupted **4-0 polyglactin**, **2-3 mm apart**\n- Lateral full-thickness traction sutures take the tension\n- Knots outside lumen, tied after all placed\n- **Extubate at the end** (PPV stresses suture line)\n- Bronchoscopy at about **one week**",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the tracheal release manoeuvres in increasing order?",
+  "a": "1. Neck flexion\n2. Pretracheal mobilisation (mediastinoscope for distal resections, same sitting)\n3. **Suprahyoid laryngeal release** for high resections (costs some swallowing)\n4. Division of inferior pulmonary ligament\n5. Inferior hilar release via U-shaped pericardial incision below the inferior vein\n6. Complete hilar release",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Who is at risk with tracheal resection and how should they be prepared?",
+  "a": "- Absolute contraindications: unfit, or not enough healthy trachea for primary anastomosis\n- **Stop steroids 2-4 weeks** before if possible (do not prevent airway oedema)\n- Previous radiotherapy: selected, with vascularised flap; **don't irradiate a resectable tumour first**\n- Likely to need ventilation afterwards: not yet\n- GPA: bronchoscopic treatment first",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the MGH tracheal resection series figures?",
+  "a": "- **901** resections over 28 years: post-intubation stenosis 65.4%, tumour 23.1%, idiopathic 9.2%, TOF 2.3%\n- Mortality **1.2%**; any complication 18.2%; anastomotic complication **9%**\n- Mortality **7.4%** with an anastomotic complication vs **0.6%** without (about **twelvefold**)",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "number"
+ },
+ {
+  "q": "How do anastomotic separation and restenosis after tracheal resection present and how are they managed?",
+  "a": "- **Separation** (4.1%): first two weeks; stridor, cough, haemoptysis, surgical emphysema, wound infection; usually anterior\n- First response: **secure the airway in theatre with a bronchoscope**, not CT\n- Failed anastomosis: **T-tube or tracheostomy and time**, not immediate re-anastomosis\n- **Restenosis** (4.1%): months later; dilatation; re-resection if dilatation needed more than every 3-6 months, but wait **6-12 months**; silicone stent or T-tube",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "How are granulation tissue, tracheo-innominate fistula and tracheo-oesophageal fistula after tracheal resection managed?",
+  "a": "- **Granulation** (0.7%): debridement, local triamcinolone; T-tube if recurrent; rare since absorbable sutures\n- **Tracheo-innominate** (0.2%): sentinel bleed then massive; cuffed tube to tamponade; collar + sternotomy; resect artery, vein graft only if EEG changes; buttress trachea. A sentinel bleed is TIF until shown otherwise\n- **TOF** (0.3%): late; contrast and endoscopy of both tubes; T-tube, venting gastrostomy, feeding jejunostomy; repair when inflammation settles",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "How are laryngeal oedema, recurrent nerve palsy and swallowing dysfunction after tracheal resection managed?",
+  "a": "- **Laryngeal oedema**: head up, voice rest, steroids 24-48 h, diuresis, nebulised adrenaline, heliox; small uncuffed tube if severe; tracheostomy if persists\n- **RLN palsy** (0.8% after laryngotracheal): laryngoscopy; no permanent medialisation for **6 months**; temporary injection if aspirating; bilateral: tracheostomy\n- **Swallowing**: after suprahyoid release, long resections, elderly; NBM early, SALT assessment\n- Guardian chin-to-chest stitch: duration ~7 days from memory, unconfirmed",
+  "sec": "Tracheal resection: preventing and managing complications",
+  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What did the Juntendo series (Watanabe 2022) show about PA reconstruction without heparin?",
+  "a": "- 130 of 3,537 resections (**3.7%**) had PA reconstructed to avoid pneumonectomy, **none with systemic heparin**\n- Median follow-up 37 months; stage III in 55\n- Very low risk of thrombosis and bleeding\n- Single-centre retrospective, no heparin comparison group",
+  "sec": "Pulmonary artery reconstruction",
+  "src": "Watanabe, JTCVS 2022 (abstract only); Poggi, Shanghai Chest 2018 (read online)",
+  "tag": "trial"
+ },
+ {
+  "q": "What heparin dose is usually given before clamping the pulmonary artery in Western practice?",
+  "a": "- Low-dose heparin before clamping, about **25 units/kg (1,500-2,000 units)**, **not reversed** (Poggi 2018; corrected from a memory figure of 1,500-3,000)\n- Argument against: bleeding from extensive nodal dissection after induction treatment\n- Kahya and Yüksel: 1,500 units IV not reversed, then LMWH daily for 7 days",
+  "sec": "Pulmonary artery reconstruction",
+  "src": "Watanabe, JTCVS 2022 (abstract only); Poggi, Shanghai Chest 2018 (read online)",
+  "tag": "drug"
+ },
+ {
+  "q": "How common is thrombosis after PA reconstruction, and what increases it?",
+  "a": "- Venuta: 1 thrombosis in **105** (completion pneumonectomy); mortality 0.95%; 5-year survival 44% (60% stage I-II, 28% III)\n- Ma: 1 in 118; no hospital deaths; 5-year 50.2%\n- More often after **tangential resection with direct suture** than patch or end-to-end\n- **A narrowed lumen matters more than anticoagulation**",
+  "sec": "Pulmonary artery reconstruction",
+  "src": "Watanabe, JTCVS 2022 (abstract only); Poggi, Shanghai Chest 2018 (read online)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the technical points of pulmonary artery reconstruction?",
+  "a": "- Proximal control intra- or extrapericardial case by case, usually **intrapericardial on the left**\n- Distal clamp on artery beyond tumour\n- **5-0 or 6-0** non-absorbable monofilament, running\n- Bronchial anastomosis first for end-to-end; **patch first** when combined with bronchial sleeve (shortens clamp time)\n- Intercostal flap around bronchial anastomosis\n- Lower lobe vein clamping and flushing/de-airing: unconfirmed",
+  "sec": "Pulmonary artery reconstruction",
+  "src": "Poggi, Shanghai Chest 2018 (checked); remainder from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "What are mortality and morbidity after bronchial sleeve resection, and what kills early and late?",
+  "a": "- Mortality **1.5-11%**; morbidity **11-51%**\n- Early deaths: pneumonia and respiratory failure\n- Late deaths: almost all from the **anastomosis**",
+  "sec": "Sleeve resection: complications and their management",
+  "src": "Kahya and Yüksel, Turk J Thorac Cardiovasc Surg 2023 (narrative review, full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the risk factors for bronchial anastomotic failure after sleeve resection?",
+  "a": "- Long-term steroids, active smoking, active TB or pneumonia\n- Diabetes, malnutrition/low albumin, anaemia, age over 60\n- Poor lung function, induction or adjuvant treatment, expected postoperative ventilation\n- **Positive bronchial margin**, **devascularised bronchus**",
+  "sec": "Sleeve resection: complications and their management",
+  "src": "Kahya and Yüksel, Turk J Thorac Cardiovasc Surg 2023 (narrative review, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "How are anastomotic dehiscence and bronchopleural fistula after sleeve resection managed?",
+  "a": "- **Dehiscence/necrosis** (early): surgery; completion pneumonectomy; if not tolerated, repair wrapped in omentum or muscle\n- **BPF** (0-8.1%): small – antibiotics, drainage, irrigation, many close; otherwise debride, close with absorbable sutures, buttress; completion pneumonectomy if repair impossible",
+  "sec": "Sleeve resection: complications and their management",
+  "src": "Kahya and Yüksel, Turk J Thorac Cardiovasc Surg 2023 (narrative review, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the rates and management of bronchovascular fistula, PA thrombosis, stricture and local recurrence after sleeve?",
+  "a": "- **Bronchovascular fistula** (0-2.5%, within weeks): sentinel bleed then massive; mortality near **100%**; immediate completion pneumonectomy\n- **PA thrombosis/embolism** (1.9%): CT and echo; can present as **PEA arrest**\n- **Stricture** (0-15.1%, late): debridement, repeated dilatation; stents limited role\n- **Local recurrence** (<5-10%): bronchoscopy twice a year; re-resection or radiotherapy",
+  "sec": "Sleeve resection: complications and their management",
+  "src": "Kahya and Yüksel, Turk J Thorac Cardiovasc Surg 2023 (narrative review, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What other points does Kahya and Yüksel make about sutures and post-pneumonectomy oedema?",
+  "a": "- **Absorbable monofilament** gives fewer airway complications than non-absorbable; no single technique standard\n- Bronchoscopy before discharge\n- Post-pneumonectomy pulmonary oedema: day **2-3**, **4-14%** after carinal resection; treat as ARDS (fluid restriction, diuretics, ventilation, sometimes ECMO)\n- Positive bronchial margin is also a risk factor for anastomotic failure",
+  "sec": "Sleeve resection: complications and their management",
+  "src": "Kahya and Yüksel, Turk J Thorac Cardiovasc Surg 2023 (narrative review, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What was the design of the VIOLET trial?",
+  "a": "- UK (Royal Brompton with Bristol); **503 patients**, nine centres, 2015-2019\n- Known/suspected lung cancer cT1-3 N0-1 M0\n- VATS (247) vs open (256) lobectomy\n- Primary outcome: self-reported physical function (**EORTC QLQ-C30**) at **five weeks**",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Lim, NEJM Evidence 2022; NIHR HTA report 2022;26(48)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were VIOLET's results for physical function, complications and oncology?",
+  "a": "- Physical function **73 vs 67**; mean difference 4.65 (1.69-7.61); p = 0.002 (NEJM Evidence) vs **p = 0.0089** (HTA report, corrected)\n- In-hospital complications **32.8% vs 44.3%**; median stay **4 vs 5 days**\n- Post-discharge SAEs 30.7% vs 37.8%\n- PFS at 52 weeks HR 0.74 (0.43-1.27), no difference; complete resection 97.7% overall; upstaging similar",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Lim, NEJM Evidence 2022; NIHR HTA report 2022;26(48)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the 2026 individual patient data meta-analysis of VATS versus open lobectomy show?",
+  "a": "- Bendixen (Denmark), Long (China), VIOLET (UK): **1,185** patients\n- Overall survival favoured VATS: HR **0.79** (0.65-0.96)\n- DFS similar: HR 0.91\n- Reading: fewer **non-cancer deaths** (less trauma, better recovery), not better clearance\n- Strongest argument that minimal access is standard for early disease; postdates most guidelines",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Harris, Lim et al., Lancet 2026;407:1182 (IPD meta-analysis)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the RVlob and RAVAL trials of robotic versus VATS lobectomy show?",
+  "a": "- **RVlob** (China, 157/163): blood loss 100 vs 150 mL; nodes 11 vs 10; complications 14.6% vs 18.4% (NS); cost **$12,821 vs $8,009**; 3-year survival 94.6% vs 91.5%, non-inferior\n- **RAVAL** (blinded, 81/83): blood loss 50 vs 150 mL; nodes 10 vs 8; conversion 7.4% vs 15.6% (p=0.10); slightly higher utility at 7-12 weeks; **$14,926 per QALY**",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Ren, J Thorac Dis 2026 (pooled 5 RCTs); individual trials",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ROMAN, BRAVO and Catelli show, and what did the pooled robotic vs VATS meta-analysis find?",
+  "a": "- **ROMAN** (Italy): stopped early for futility; complications 34% vs 23% (NS)\n- **BRAVO** (Brazil): readmission **2.7% vs 20.5%**; no QoL difference\n- **Catelli**: VATS 20 min quicker; no survival difference\n- Pooled (712): conversion RR 0.67 (NS); complications 0.91; **62 mL** less blood; **2.6 more nodes**; no difference in time, stay, upstaging, 3-year survival\n- Meta-analysis has internal inconsistencies: trust individual trials",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Ren, J Thorac Dis 2026 (pooled 5 RCTs); individual trials",
+  "tag": "trial"
+ },
+ {
+  "q": "What should you say in a viva about robotic versus VATS lobectomy?",
+  "a": "- Safe alternative with equivalent complications and 3-year survival\n- Slightly higher node count that has **not produced more upstaging**\n- Higher cost, driven by equipment\n- **No RCT compares robotic with open**\n- Claimed advantages (ergonomics, training, complex resections, lower conversion) rest on registry data",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Ren, J Thorac Dis 2026 (pooled 5 RCTs); individual trials",
+  "tag": "viva"
+ },
+ {
+  "q": "What does NICE HTG742 (2025) say about robot-assisted soft tissue surgery?",
+  "a": "- Early value assessment; five systems usable in NHS while evidence generated: **Da Vinci SP, X/Xi, Hugo, Senhance, Versius**\n- **Conditional** for three years, then reassessed\n- Generally comparable with standard minimal access surgery; possible gains in access, stay and training\n- Prostatectomy excluded (established); no thoracic-specific wording confirmed",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "NICE HTG742 (April 2025), from search extracts",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surface landmarks matter for thoracic incisions? (note the conflicting sources)",
+  "a": "- Sternal angle: 2nd costal cartilage, T4-5, carina, start and end of arch\n- This section (from memory): lung lower border **6th rib MCL, 8th MAL, 10th posteriorly**; pleura two ribs lower (8th, 10th, 12th)\n- TSRA ch. 1: lung to **6th, 8th, 11th spaces**; pleura to **7th, 9th, 12th**",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Thoracic 9; partly checked vs TSRA ch. 1 and 42 (rest from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the posterolateral and muscle-sparing lateral thoracotomies.",
+  "a": "- **Posterolateral**: lateral decubitus, 5th space; latissimus divided, serratus divided or spared; standard for lung, oesophagus, descending aorta, posterior mediastinum; most pain and shoulder dysfunction\n- **Muscle-sparing lateral**: 4th or 5th space; latissimus retracted, serratus split; most open lobectomies and VATS conversion; smaller exposure, seroma\n(unchecked rows)",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Thoracic 9; partly checked vs TSRA ch. 1 and 42 (rest from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the axillary, anterolateral and thoracoabdominal incisions and their uses.",
+  "a": "- **Axillary**: arm abducted, 3rd-4th space, between pec major and latissimus; apical procedures, first rib, sympathectomy; long thoracic and intercostobrachial nerves at risk\n- **Anterolateral**: supine, side raised 30-45°, 4th-5th space; emergency/trauma, lung transplant, MICS\n- **Thoracoabdominal**: 6th-8th space across costal margin; TAAA, OG junction; costal margin instability\n(unchecked rows)",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Thoracic 9; partly checked vs TSRA ch. 1 and 42 (rest from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the clamshell, hemi-clamshell and sternotomy used for in thoracic surgery?",
+  "a": "- **Clamshell**: 4th space, transverse sternum, **both IMAs ligated**; bilateral lung transplant, trauma, large anterior mediastinal masses; sternal override/non-union\n- **Hemi-clamshell**: partial upper sternotomy + 4th-space anterior thoracotomy; anterior **Pancoast**, inlet, proximal subclavian control\n- **Sternotomy**: anterior mediastinum, bilateral metastasectomy; poor reach to left lower lobe and posterior hilum",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Thoracic 9; partly checked vs TSRA ch. 1 and 42 (rest from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "What thoracotomy technical points might an examiner ask about?",
+  "a": "- Count ribs from inside or from scapular tip; **5th space lies on oblique fissure and hilum**\n- Enter on **upper border of the lower rib**; bundle runs under the rib above: **vein, artery, nerve**\n- Reduce pain: muscle sparing, gradual spreading or cutting rib neck/costotransverse ligament, intracostal sutures, paravertebral/ESP block\n- Auscultatory triangle: trapezius, latissimus, medial scapular border\n- Emergency left anterolateral: 5th space below nipple, extend to clamshell",
+  "sec": "Surgical access: open, VATS and robotic",
+  "src": "Thoracic 9; partly checked vs TSRA ch. 1 and 42 (rest from memory)",
+  "tag": "viva"
+ },
+ {
+  "q": "Define R0, R(un), R1 and R2 under the IASLC proposal.",
+  "a": "- **R0**: clear margins, systematic or lobe-specific nodal dissection, **highest mediastinal node removed negative**\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, **CIS at bronchial margin**, or **positive pleural lavage**\n- **R1**: microscopic residual (positive margin, extracapsular extension at margin of resected node, malignant effusion)\n- **R2**: macroscopic residual",
+  "sec": "Resection margin: the R classification and the positive bronchial margin",
+  "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "What did the IASLC analysis of margin status (Edwards 2020) show?",
+  "a": "- 14,712 cases: conventionally 14,293 R0, 263 R1, 156 R2\n- ≥3 N2 stations explored in only **63%**; highest station positive 6.4%; lavage positive 3.5%\n- Uncertain category moved **56% out of R0** (mostly inadequate nodal assessment): 6,070 R0, **8,185 R(un)**\n- Node-positive: median survival **70 months R0, 50 R(un), 30 R1**; node-negative R0 and R(un) did not differ",
+  "sec": "Resection margin: the R classification and the positive bronchial margin",
+  "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the practical implications of the R(un) category?",
+  "a": "- More than half of \"complete\" resections don't meet the nodal standard\n- In node-positive disease that costs survival (under-staging or disease left)\n- **Systematic nodal dissection with a named highest station** is what makes an R0\n- R(un) with positive nodes: discuss adjuvant treatment as for incompletely staged disease",
+  "sec": "Resection margin: the R classification and the positive bronchial margin",
+  "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the series show about a microscopically positive bronchial margin after sleeve resection?",
+  "a": "- **Hong** (536 sleeves, 40 R1): 5-year survival **61.8% R1 vs 61.5% R0** (p=0.55); RFS 53.7% vs 59.0%; margin not independent predictor\n- **Ren** (propensity-matched): no significant OS (p=0.053) or RFS difference; N stage and age predicted survival in R1\n- **Lee** (1,800 resections): stump recurrence **3.1% R0, 5.6% CIS, 12.2% extramucosal**",
+  "sec": "Resection margin: the R classification and the positive bronchial margin",
+  "src": "Hong, JTCVS 2021; Ren, Thorac Cancer 2022; Lee 2016 (abstracts only)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should a positive bronchial margin after a sleeve resection be handled?",
+  "a": "- Does **not by itself mandate completion pneumonectomy**\n- **Type** of involvement matters: CIS/mucosal ≈ R0; extramucosal/peribronchial (lymphatic) recurs several times more\n- Small retrospective series: cannot exclude moderate harm\n- At operation: frozen section both margins; resect further if tension-free\n- After R1: bronchoscopic surveillance; MDT re adjuvant stump RT for extramucosal disease (RT on fresh anastomosis has risk)",
+  "sec": "Resection margin: the R classification and the positive bronchial margin",
+  "src": "Hong, JTCVS 2021; Ren, Thorac Cancer 2022; Lee 2016 (abstracts only)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key chest wall anatomy facts (ribs, first rib, sternal angle)?",
+  "a": "- Ribs 1-7 true, 8-10 false, 11-12 floating\n- First rib: **subclavian vein in front of scalenus anterior**; artery and brachial plexus behind\n- Sternal angle: 2nd space, aortic arch, carina, T4\n- Neurovascular bundle runs under each rib",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the nerve and blood supplies of pectoralis major, latissimus dorsi and serratus anterior?",
+  "a": "- **Pectoralis major**: medial and lateral pectoral nerves; pectoral branch of thoracoacromial trunk\n- **Latissimus dorsi**: thoracodorsal nerve (C6-8); thoracodorsal artery\n- **Serratus anterior**: long thoracic nerve (C5-7); lateral thoracic artery\n- Auscultatory triangle: trapezius, latissimus, scapula",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the key anatomical points about the diaphragm and pleura?",
+  "a": "- Diaphragm periphery supplied by intercostals: **circumferential incision spares phrenic supply**\n- Foramen of Morgagni behind sternum: transmits **superior epigastric vessels**\n- Pleural apex rises above clavicle under **Sibson's fascia**\n- Endothoracic fascia gives an avascular extrapleural plane",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Name the bronchopulmonary segments of each lobe.",
+  "a": "- RUL: apical, anterior, posterior\n- RML: medial, lateral\n- RLL: superior, anterior/posterior/medial/lateral basal\n- LUL: apicoposterior, anterior, superior and inferior lingular\n- LLL: superior, anteromedial, posterior, lateral basal\n- **10 right, 8 left**; bronchi most constant; arteries central with them; **veins run between segments**",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the key dimensions and relations of the airway and hilum?",
+  "a": "- Trachea about **11 cm**, 17-21 rings, divides at T4/5\n- RUL bronchus within **2.5 cm** of carina; left main bronchus **5-6 cm**\n- Right main bronchus **eparterial**; left **hyparterial**\n- Right PA: truncus anterior first; posterior ascending may enter behind superior vein\n- LUL: **2-7 arterial branches**; short anterior branches hidden by superior vein are the ones torn",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the key venous, bronchial artery and nerve relations at the hilum?",
+  "a": "- Superior veins are the **most anterior** hilar structures\n- Common pulmonary vein: **25% left**, 3% right\n- Bronchial arteries: usually **two left, one right**\n- Phrenic **1.5 cm in front of hilum**; vagus behind\n- Left RLN (round the ligamentum) at more risk: avoid diathermy on left of airway at mediastinoscopy",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the course of the thoracic duct.",
+  "a": "- Through the **aortic hiatus**\n- Up between aorta and azygos, behind the oesophagus\n- Crosses to the left at **T4/5**\n- Ends at the **left subclavian-jugular junction**",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "List the IASLC lymph node stations and their N designation.",
+  "a": "- 1 low cervical/supraclavicular/sternal notch; 2R/L upper paratracheal; 3a prevascular, 3p retrotracheal\n- 4R/L lower paratracheal; 5 AP window (lateral to ligamentum); 6 para-aortic\n- 7 subcarinal; 8 para-oesophageal; 9 pulmonary ligament\n- 10-14 hilar, interlobar, lobar, segmental, subsegmental\n- Ipsilateral 10-14 = N1; ipsilateral mediastinal = N2; contralateral/supraclavicular = N3",
+  "sec": "Thoracic anatomy for the operating surgeon",
+  "src": "TSRA Review 3rd ed. ch. 1 (Chen, Godoy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the place of each type of lung resection according to TSRA ch. 12?",
+  "a": "- **Wedge**: diagnosis, metastases, cancer in unfit; wide margins, node sampling\n- **Segmentectomy**: small peripheral, multiple tumours, limited reserve\n- **Lobectomy**: standard; convert if R0/node dissection not safe\n- **Sleeve**: tumour at lobar orifice, to avoid pneumonectomy\n- **Pneumonectomy**: only when sleeve won't do\n- CALGB 140503: sublobar non-inferior for DFS, HR **1.01**",
+  "sec": "Lung resection: technique and pitfalls",
+  "src": "TSRA Review 3rd ed. ch. 12 (Bryan, Swanson); Altorki NEJM 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the right-sided pitfalls at lung resection?",
+  "a": "- RUL lobectomy: find and keep the **middle lobe vein** (shares superior vein)\n- **Middle lobe torsion** after upper lobectomy: check orientation (some fix)\n- Azygos crosses right main bronchus; upper lobe bronchus just inferomedial\n- Superior segmental artery may arise from middle or lower lobe artery",
+  "sec": "Lung resection: technique and pitfalls",
+  "src": "TSRA Review 3rd ed. ch. 12 (Bryan, Swanson); Altorki NEJM 2023",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the left-sided pitfalls at lung resection?",
+  "a": "- See the **lower vein before dividing the upper** (common trunk)\n- **Avulsion of the apicoposterior branch** is the classic injury; consider proximal control of main PA\n- RLN at risk during node dissection\n- Longer left main bronchus suits sleeve resection",
+  "sec": "Lung resection: technique and pitfalls",
+  "src": "TSRA Review 3rd ed. ch. 12 (Bryan, Swanson); Altorki NEJM 2023",
+  "tag": "anatomy"
+ },
+ {
+  "q": "When is pneumonectomy tolerated, why is the right side more dangerous, and how is the stump managed?",
+  "a": "- Tolerated when ppoFEV1 and ppoDLCO both **>60%** (chapter's figure)\n- Right more dangerous: poorer bronchial blood supply, larger lung removed\n- Stump: little diathermy at carina, divide **flush**, cover with pleura, fat or muscle\n- **Close any right pericardial defect** (cardiac herniation and rotation); left herniation rare\n- Sleeve stricture can be dilated from 3-4 weeks",
+  "sec": "Lung resection: technique and pitfalls",
+  "src": "TSRA Review 3rd ed. ch. 12 (Bryan, Swanson); Altorki NEJM 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a uniportal VATS lobectomy set up (Gonzalez-Rivas)?",
+  "a": "- DLT, lateral; no routine epidural; intercostal bupivacaine at end\n- Surgeon and assistant **both in front**, one monitor\n- One anterior **4-5 cm incision, 5th space**; no rib spreading (too big to remove = contraindication)\n- **30° scope** without trocar at posterior end of wound; instruments below and in front\n- Articulated instruments and curved-tip staplers; one drain at posterior end\n- UVIG Delphi: incision **≤4 cm**",
+  "sec": "Uniportal VATS lobectomy: incision, set-up and order of division",
+  "src": "Gonzalez-Rivas, J Thorac Dis 2013 (full text); ESTS UVIG consensus 2019 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the uniportal order of division for right upper and middle lobectomy?",
+  "a": "- **RUL**: apico-anterior arterial trunk, then superior vein, then bronchus, **fissure last** (anterior to posterior)\n- **Middle**: caudal to cranial – anterior major fissure, vein, bronchus, medial segmental artery, anterior minor fissure, posterior fissure",
+  "sec": "Uniportal VATS lobectomy: incision, set-up and order of division",
+  "src": "Gonzalez-Rivas, J Thorac Dis 2013 (full text); ESTS UVIG consensus 2019 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the uniportal order of division for lower lobectomies and left upper lobectomy?",
+  "a": "- **Right lower**: ligament, inferior vein; find superior segmental artery at posterosuperior fissure; clear interbronchial nodes; arteries, bronchus, fissure\n- **Left lower**: ligament, vein, artery, bronchus, fissure last (fissureless caudal-to-cranial if poor fissure)\n- **Left upper**: anterior trunk, superior vein, bronchus, fissure last, protecting lingular artery",
+  "sec": "Uniportal VATS lobectomy: incision, set-up and order of division",
+  "src": "Gonzalez-Rivas, J Thorac Dis 2013 (full text); ESTS UVIG consensus 2019 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are mediastinal nodes cleared through a single port?",
+  "a": "- Divide **pulmonary ligament first** (opens subcarinal space)\n- Right paratracheal: reverse Trendelenburg; open pleura below azygos, hold SVC aside\n- Subcarinal: Trendelenburg, roll forward; on left, two 10 mm endo-peanuts hold aorta, oesophagus, lung\n- Hilar: roll back, both hands",
+  "sec": "Uniportal VATS lobectomy: incision, set-up and order of division",
+  "src": "Gonzalez-Rivas, J Thorac Dis 2013 (full text); ESTS UVIG consensus 2019 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the Gonzalez-Rivas uniportal results (222 major resections)?",
+  "a": "- Conversion **3.6%**\n- Commonest: RUL lobectomy (29.4%)\n- Mean operating time 152 min\n- 4.4 stations; 14.6 nodes\n- Median drain **2 days**, stay **3 days**\n- Single-centre; no RCT vs multiport",
+  "sec": "Uniportal VATS lobectomy: incision, set-up and order of division",
+  "src": "Gonzalez-Rivas, J Thorac Dis 2013 (full text); ESTS UVIG consensus 2019 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "How do the completely portal (Cerfolio) and robotic-assisted (Veronesi) four-arm approaches differ?",
+  "a": "- **Completely portal**: robotic ports + assistant port, no utility incision; warm humidified **CO2**; diaphragm down, more space; fourth arm retracts; no palpation (use dye marking or ICG)\n- **Robotic-assisted**: ports + **3-4 cm anterior utility incision**; immediate conversion route for bleeding; palpation; specimen exit; utility incision morbidity",
+  "sec": "Robotic lobectomy: four-arm port layouts and docking",
+  "src": "Ramadan, Wei, Cerfolio, J Vis Surg 2017; Pardolesi, Veronesi, J Vis Surg 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Cerfolio completely portal port line for a right lobectomy.",
+  "a": "- **7th space** for upper/middle, **8th** for lower; ports along same rib\n- Arm 3 (fourth arm): most posterior, 2-3 cm from spinous processes\n- Arm 2 10 cm anterior; camera 9 cm anterior to arm 2 (0° scope); arm 1 9 cm anterior to camera\n- Assistant 12 mm just above diaphragm, isosceles triangle with camera and arm 1",
+  "sec": "Robotic lobectomy: four-arm port layouts and docking",
+  "src": "Ramadan, Wei, Cerfolio, J Vis Surg 2017; Pardolesi, Veronesi, J Vis Surg 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "In the Cerfolio robotic technique, how are ports placed in order and the robot docked?",
+  "a": "- Camera port first\n- Subpleural paravertebral block of ribs 3-11 with **0.25% bupivacaine** and adrenaline\n- Then arm 3, look, then arms 2 and 1 under vision\n- Si cart in at about **15° over the shoulder**; Xi from the side, perpendicular, boom rotated\n- 100 robotic segmentectomies: complications 10%, major morbidity 2%, 90-day mortality 0%",
+  "sec": "Robotic lobectomy: four-arm port layouts and docking",
+  "src": "Ramadan, Wei, Cerfolio, J Vis Surg 2017; Pardolesi, Veronesi, J Vis Surg 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a Veronesi four-arm robotic-assisted left upper lobectomy performed?",
+  "a": "- Right lateral; Xi cart at patient's back\n- Utility 3-4 cm, **5th space** anteriorly\n- Camera 8 mm 30°, MAL **7th space** (more lateral on left to keep heart out)\n- Ports: 8th space, auscultatory triangle, posterior tip-up grasper; stapler always via posterior port\n- Order: superior vein, anterior trunk, bronchus, lingular then posterior branches (clipped), fissure last\n- Nodes 5, 7, 8, 9 (5 and 6 along phrenic); no undocking protocol found",
+  "sec": "Robotic lobectomy: four-arm port layouts and docking",
+  "src": "Ramadan, Wei, Cerfolio, J Vis Surg 2017; Pardolesi, Veronesi, J Vis Surg 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the Lung Cancer Study Group RCT (Ginsberg 1995) show for limited resection?",
+  "a": "- 247 patients (125 lobectomy, 122 limited)\n- Locoregional recurrence **0.020 vs 0.060** per person-year: **threefold** (P=0.008)\n- Overall death rate up 30% (P=0.08); cancer death rate up 50% (P=0.09)",
+  "sec": "Best evidence topics: limited resection against lobectomy, and VATS against open metastasectomy",
+  "src": "De Zoysa et al., ICVTS 2012 (BET, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the other studies in the De Zoysa BET show on limited resection vs lobectomy?",
+  "a": "- Nakamura 2005 meta-analysis: no significant survival difference\n- El-Sherif 2006: 5-year **54% vs 40%** favouring lobectomy\n- Nakamura 2011: lobectomy 82.1%, segmentectomy 87.2%, **wedge 55.4%** (wedge worse)\n- Mery 2005 (SEER): lobectomy benefit in younger patients, not oldest (cut-off 71 or 75)\n- Bottom line: lobectomy for young/fit; limited resection fewer complications, more locoregional recurrence; **wedge worse than segment**",
+  "sec": "Best evidence topics: limited resection against lobectomy, and VATS against open metastasectomy",
+  "src": "De Zoysa et al., ICVTS 2012 (BET, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do survival and recovery compare between thoracotomy and VATS for pulmonary metastasectomy (Greenwood and West BET)?",
+  "a": "- 7 studies, none above level 3\n- Gossot (sarcoma): 5-year 52.5% vs 34% (NS); shorter stay and drain with VATS\n- Chao (colorectal): closest staple margin **0.44 vs 0.89 cm** (P=0.01), survival NS\n- Nakajima 2008: approach not prognostic; **wedge** predicted worse survival (OR 4.24)\n- Bottom line: shorter stay/drain with VATS, closer margins, **no survival difference**",
+  "sec": "Best evidence topics: limited resection against lobectomy, and VATS against open metastasectomy",
+  "src": "Greenwood and West, ICVTS 2013 (BET, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ESMO 2025 recommend about the extent of resection for early NSCLC?",
+  "a": "- Offer surgery for operable stage I-II who accept the risk (**III, A**)\n- Anatomical resection preferred over wedge (**I, A**)\n- Sublobar for peripheral **≤2 cm**, N0 on CT and PET (**I, A**)\n- Sublobar for pure GGO (III, B)\n- Lobectomy standard for **>2 cm solid** tumours (II, B)",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 recommend on nodal dissection and minimally invasive surgery?",
+  "a": "- **Three mediastinal and three hilar** stations (III, A); text: at least six stations, three mediastinal including subcarinal\n- **VATS or RATS for stage I-II (I, A)**\n- MIS may be considered for stage III by experience (V, C)\n- Best strategy (sampling vs lymphadenectomy; lobe-specific vs systematic) unknown",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 recommend for multifocal cancer, N2, salvage surgery, superior sulcus and R1/R2?",
+  "a": "- Multifocal: complete resection whenever possible (III, B); tumour board for all (III, A)\n- N2: experienced MDT decides surgery after neoadjuvant/perioperative therapy vs definitive CRT (**V, A**)\n- Salvage after SBRT on same indications (IV, B)\n- Superior sulcus T3-4 N0-1: **neoadjuvant CRT then surgery** (III, B)\n- R1/R2: MDT considers re-resection, adjuvant chemo, PORT or CRT (ungraded)",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 take from CALGB 140503 and JCOG0802?",
+  "a": "- Sublobar non-inferior for DFS and OS in peripheral ≤2 cm (IA1-IA2)\n- Locoregional recurrence higher: **13.4% vs 10.0%** (CALGB) and **10.5% vs 5.4%** (JCOG)\n- No clinically relevant lung function difference\n- Confirm N0 intraoperatively; if N1 found, **do a lobectomy**\n- AIS/MIA: sublobar (preferably wedge) or observation per Fleischner\n- Inconsistency: anatomical preferred [I,A] yet sublobar [I,A] includes wedge; viva: segmentectomy as anatomical sublobar option",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does ESMO 2025 approach resectability in stage III NSCLC?",
+  "a": "- Neoadjuvant chemo-IO then surgery for examples **cT3 N1, cT3 N2a, cT1 N2b**\n- EORTC/STS: surgery for IIIA cT3 N1, cT1-2 N2 single-station, cT4 N0-1 (size/nodules); IIIB cT3 N2, cT4 N2 (size/nodules)\n- **N3 unresectable**; cT4 by invasion depends on structure\n- No consensus on multistation or bulky N2 (>2.5-3 cm)\n- CheckMate 77T: resected multistation N2 did as well as single-station",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESMO 2025 differ from NICE NG122 on sublobar resection?",
+  "a": "- ESMO 2025 replaces 2017; sublobar for small peripheral N0 tumours now **[I, A]**\n- **NICE NG122** (2019, unamended 2026): **lobectomy is standard**; sublobar or SABR only if lobectomy declined or contraindicated\n- Superior sulcus trial (SWOG 9416/Intergroup 0160) not cited in ESMO text: attribution unchecked",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does UK audit data (2024-25, provisional) show about the mix of lung cancer resections?",
+  "a": "- **12,054** resections: lobectomy **66.2%**, wedge 16.1%, segmentectomy 15.1%, pneumonectomy 1.1%, sleeve 1.0%\n- Sublobar **31%** (up from 26%)\n- Segmentectomy fastest-growing: 979 to 1,822 in two years (**+86%**)\n- Segmentectomy share: open 6.4%, VATS 14.1%, **robotic 23.4%**\n- Real-world approach comparisons confounded by selection",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "ST4 course slides 2026 (national audit, not yet in public domain; provisional)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the Edinburgh posterior VATS lobectomy approach.",
+  "a": "- Utility incision **5 cm, 6th or 7th space**, in front of latissimus\n- Camera 1.5 cm **posterior in the auscultatory triangle**\n- Third port 2 cm mid-axillary\n- Surgeon and assistant **behind** the patient\n- **Fissure-based**: find artery in oblique fissure first; fissure-last for difficult fissures\n- >800 cases, conversion <7%; drawback: narrow space at camera port, working \"against yourself\"",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "Richards 2012; Hansen and Petersen 2012; Onaitis 2006 (abstract); ST4 course slides",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Copenhagen anterior three-port VATS approach.",
+  "a": "- Utility ~5 cm, **4th space**, in front of latissimus; wound protector\n- Camera 1 cm low and anterior at diaphragm dome level; 30° scope\n- Working port 1.5 cm same level as camera, more posterior\n- Surgeon and assistant **in front**, one screen\n- Anterior to posterior: veins and arteries first, **fissure stapled late**; lung never grasped; vessels looped, not clamped\n- ~1,000 cases; conversion 2%; 30-day mortality <1%",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "Richards 2012; Hansen and Petersen 2012; Onaitis 2006 (abstract); ST4 course slides",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Duke two-port VATS approach and its results.",
+  "a": "- Utility 4-5 cm, 5th space; camera 1.5 cm 8th space; no third port\n- Surgeon in front, assistant behind; anterior hilar dissection\n- 500 patients: conversion **1.6%**, 30-day mortality 1%, 2-year survival 85% for stage I (abstract)\n- As taught (unchecked): AF 10%, pneumonia 5%, air leak >5 days 4%\n- McKenna 2006: 1,100 cases, conversion 2.5%, mortality 0.8% (as taught)",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "Richards 2012; Hansen and Petersen 2012; Onaitis 2006 (abstract); ST4 course slides",
+  "tag": "technique"
+ },
+ {
+  "q": "How did early pain, operating time and stay compare between uniportal and three-port VATS lobectomy (Tosi 2019)?",
+  "a": "- 49 Italian units, 1,980 lobectomies (172 uniportal)\n- Matched: uniportal had about **twice the odds** of moderate/severe pain on **days 2 and 3** (OR 2.36, 2.26)\n- Longer operation (195 vs 170 min); shorter drain (3 vs 4) and stay (4 vs 5 days)\n- Uniportal **does not by itself guarantee less pain**\n- Subxiphoid uniportal: 153 major resections avoiding the intercostal space",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "Tosi, ICVTS 2019 (full text); Hernandez-Arenas 2016 (as taught, not checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does a muscle-sparing thoracotomy compare with posterolateral thoracotomy?",
+  "a": "- Shoulder flexion, abduction, rotation better at **one week** (flexion 139° vs 128°), no difference by one month\n- Blood loss 387 vs 514 mL; drainage 536 vs 647 mL lower with muscle sparing\n- Operating time similar; pain slightly lower early\n- Meta-analysis: Uzzaman 2014",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "Athanassiadi, EJCTS 2007 (as taught, not checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What VIOLET figures does the HTA report confirm for stay, complications, completeness, upstaging and cost?",
+  "a": "- Stay 4 vs 5 days (p=0.006); complications 32.8% vs 44.3% (RR 0.74)\n- Post-discharge SAEs RR 0.81 (p=0.053)\n- R0 97.7% overall (p=0.94); median 5 nodal / 3 mediastinal stations each\n- Upstaging cN0-pN1 RR 1.18, to pN2 RR 1.31 (NS)\n- Deaths at 1 year 13 vs 18 (HR 0.67); conversion ~**5.7%**\n- Cost-effective at **£20,000/QALY** with probability 1",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "VIOLET HTA report 2022 (checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What extra did the RVlob abstract show about robotic versus VATS?",
+  "a": "- 320 patients, single centre (Shanghai)\n- Similar stay and complications, no deaths\n- Robotic: more drain output (830 vs 685 mL), more nodes (11 vs 10), more N1 nodes and stations\n- Cost $12,821 vs $8,009; upstaging no different\n- Course view: **no evidence robotic is better than VATS**",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "Jin, Ann Surg 2022 (RVlob abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the Shaw-Paulson posterior approach to a superior sulcus tumour.",
+  "a": "- (1961) Posterolateral thoracotomy extended up between medial scapula and spine to **C7**\n- Divide latissimus, trapezius, serratus, rhomboids, levator scapulae; ribs disarticulated from transverse processes\n- Access: posterior chest wall, vertebral bodies, lower plexus (C8, T1), stellate\n- Best for **posterior apical tumours**; first 2-3 ribs usually resected\n- Limits: poor subclavian exposure",
+  "sec": "Superior sulcus approaches: Shaw-Paulson, Dartevelle, Grunenwald and others",
+  "src": "Petrella et al., J Pers Med 2023 (narrative review, full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Dartevelle anterior transclavicular approach.",
+  "a": "- (1993) Supine, neck extended; **L-shaped** incision along anterior SCM then lower border of medial clavicle\n- **Medial half of clavicle resected**\n- Access: subclavian vein and artery, innominate vein, C8/T1 roots, stellate\n- Best for anterior inlet tumours with vessel involvement (add posterior thoracotomy for larger)\n- Limits: shoulder dysfunction and deformity; poor view of vertebrae",
+  "sec": "Superior sulcus approaches: Shaw-Paulson, Dartevelle, Grunenwald and others",
+  "src": "Petrella et al., J Pers Med 2023 (narrative review, full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Grunenwald transmanubrial approach and how it differs from Dartevelle.",
+  "a": "- (1997) L-shaped cervico-manubriotomy, resect **first costal cartilage**\n- Osteomuscular flap of manubrium and clavicle turned out\n- Access: whole subclavicular region, subclavian vein and artery\n- Advantage: **whole clavicle and muscle attachments kept** → shoulder function and appearance preserved\n- Limit: poor view of vertebral bodies",
+  "sec": "Superior sulcus approaches: Shaw-Paulson, Dartevelle, Grunenwald and others",
+  "src": "Petrella et al., J Pers Med 2023 (narrative review, full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the trap-door and hemiclamshell approaches for apical tumours, and what is the rule of thumb for choosing?",
+  "a": "- **Trap-door (Masaoka 1979)**: partial sternotomy into 4th space and up to neck; wide upper exposure; deep posterior wall poorly seen\n- **Hemiclamshell**: 4th-space anterior thoracotomy + upper sternotomy; proximal great vessels\n- Rule: **anterior with vessels → anterior** (Dartevelle/Grunenwald ± posterior); **posterior with root/vertebra → posterior** (Shaw-Paulson)",
+  "sec": "Superior sulcus approaches: Shaw-Paulson, Dartevelle, Grunenwald and others",
+  "src": "Petrella et al., J Pers Med 2023 (narrative review, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What should you do at operation if the proximal bronchial margin is positive on frozen section during a sleeve?",
+  "a": "1. Resect more bronchus if feasible and still tension-free\n2. Reconsider the extent of resection\n3. Convert to pneumonectomy **only if necessary and physiologically appropriate**\n- Don't knowingly leave R1 where more can be safely taken, but don't risk the patient: evidence on R1 after sleeve is conflicting",
+  "sec": "Sleeve resection: points from the ST4 course",
+  "src": "ST4 course slides 239-251; TSRA ch. 12",
+  "tag": "decision"
+ },
+ {
+  "q": "What suture should be used for a bronchial anastomosis, according to the different sources?",
+  "a": "- Course: **braided absorbable (Vicryl)**; polypropylene gives more stenosis and granulation – \"this isn't a coronary anastomosis\"\n- MGH: interrupted 4-0 polyglactin\n- TSRA ch. 12: absorbable for bronchus, **non-absorbable for artery**; muscle flap between\n- Kahya: absorbable monofilament fewer complications\n- Notes (from memory): 3-0/4-0 PDS\n- All agree absorbable over non-absorbable; no direct comparison of braided vs monofilament",
+  "sec": "Sleeve resection: points from the ST4 course",
+  "src": "ST4 course slides 239-251; TSRA ch. 12",
+  "tag": "technique"
+ },
+ {
+  "q": "What complications after sleeve resection were taught on the course, including one not in the review table?",
+  "a": "- Early dehiscence; stenosis; BPF; anastomotic ischaemia → stricture; LRTI; atelectasis/retained secretions\n- **Pulmonary artery kinking**: after RUL sleeve the lower lobe rises and the remaining artery can kink; check its lie after reinflation (mechanism is interpretation)\n- UK: virtually all sleeves open, about 1% of resections",
+  "sec": "Sleeve resection: points from the ST4 course",
+  "src": "ST4 course slides 239-251; TSRA ch. 12",
+  "tag": "complication"
+ },
+ {
+  "q": "How common is partial anomalous pulmonary venous connection, which lobes and where does it drain?",
+  "a": "- Prevalence **0.1-0.7%** (course: about 0.5%)\n- Lobe: **LUL 47%**, RUL 38%, RLL 13%, LLL 2%\n- Drainage: **SVC 35.8%**, left brachiocephalic 20.6%, RA 19.6%, persistent LSVC 7.6%, IVC 4.3%, azygos 3.3%\n- Often asymptomatic; missed if CT not read for it",
+  "sec": "Anomalous pulmonary venous connection found before or during lung resection",
+  "src": "Kaku et al., Surg Case Rep 2025 (case report with literature)",
+  "tag": "number"
+ },
+ {
+  "q": "Why does PAPVC matter at lung resection, and how is the decision made?",
+  "a": "- Anomalous vein drains the lobe removed: divide with the lobe (**removes the shunt**)\n- Drains lung that remains: more flow through shunt → **right heart failure**, highest with pneumonectomy; potentially lethal\n- Singhal framework: Qp/Qs ~**1.0** resect as usual; **1.0-1.5** consider correction; **>1.5** or symptoms correct before/with cancer operation\n- Measure by echo and RHC (may differ)",
+  "sec": "Anomalous pulmonary venous connection found before or during lung resection",
+  "src": "Kaku et al., Surg Case Rep 2025 (case report with literature)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you avoid missing anomalous venous drainage at lobectomy?",
+  "a": "- **Trace each pulmonary vein to the LA** on contrast CT; study scans yourself, not the report\n- Before dividing an upper lobe vein confirm middle lobe (right) or lingular/lower lobe (left) drainage is normal\n- A vein to SVC, azygos or brachiocephalic is anomalous until proved otherwise\n- Unexpected anatomy: stop and re-read CT; **don't divide a structure you cannot name**",
+  "sec": "Anomalous pulmonary venous connection found before or during lung resection",
+  "src": "Kaku et al., Surg Case Rep 2025 (case report with literature)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which local tumour involvement favours resectability in stage III NSCLC, and which is concerning (course table)?",
+  "a": "- **PA**: contact reconstructable by sleeve/patch vs extensive proximal involvement\n- **Pulmonary veins**: divisible or atrial cuff vs through pericardium/within atrium\n- **Bronchus**: lobar (sleeve) vs contralateral airway contact\n- **Chest wall/diaphragm**: localised en bloc vs abdominal invasion\n- **Vertebra/aorta**: transverse process OK vs cord or canal invasion",
+  "sec": "Technical resectability in stage III: the course table and the EORTC definitions of bulky and invasive N2",
+  "src": "ST4 course slide 285 (course teaching)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are bulky and invasive N2 defined, and how do definitions differ between sources?",
+  "a": "- **Bulky N2**: node **over 3 cm** short axis (EORTC working definition)\n- **Invasive N2**: extranodal infiltration, whatever size\n- N2 single: one station, non-bulky, discrete; N2 multi: several, non-bulky, discrete\n- Elsewhere: ACCP bulky = infiltrative or nodes **>25 mm**; ESMO \"over 2.5 to 3 cm\" – say which you mean",
+  "sec": "Technical resectability in stage III: the course table and the EORTC definitions of bulky and invasive N2",
+  "src": "ST4 course slide 286; EORTC survey 2025 (full text); Dingemans, Lancet Respir Med 2026 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which N categories are considered resectable in stage III by the course and the EORTC 2026 consensus?",
+  "a": "- N2 single, non-bulky, non-invasive: **generally/mostly resectable**\n- N2 multistation: generally/mostly **unresectable** (individual cases)\n- N2 bulky: unresectable (generally/mostly)\n- N2 invasive and **N3: unresectable**\n- Consensus: 36 experts, 34 statements; surgeons decide within MDT; PET-CT, brain MRI, invasive staging; IIIA generally resectable, IIIB depends on N, **IIIC unresectable**\n- Unresectable central: concurrent CRT then durvalumab",
+  "sec": "Technical resectability in stage III: the course table and the EORTC definitions of bulky and invasive N2",
+  "src": "ST4 course slide 286; EORTC survey 2025 (full text); Dingemans, Lancet Respir Med 2026 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the 2025 EORTC survey on stage III resectability find?",
+  "a": "- 37 non-N3 subsets: **9 resectable or potentially** (T1-T4 size with N0, N1 or single-station N2); only T3 N1 outright (83%)\n- **17 unresectable**: T4 with multistation N2, any bulky or invasive N2\n- N3 unresectable (77%)\n- No agreement for 11, incl. T4 by invasion N0-1 and multistation N2 with T1-3",
+  "sec": "Technical resectability in stage III: the course table and the EORTC definitions of bulky and invasive N2",
+  "src": "ST4 course slide 286; EORTC survey 2025 (full text); Dingemans, Lancet Respir Med 2026 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the STS 2026 expert consensus on sublobar resection add, and how does its margin rule compare?",
+  "a": "- 21 statements; agrees with sublobar for peripheral ≤2 cm, N0 at operation, achievable margin\n- **Lobectomy remains standard for 2-3 cm tumours** and when margin or nodal assessment cannot be achieved\n- Margin: STS minimum **10 mm** for solid tumours\n- Notes' rule: **2 cm, or margin:tumour ratio ≥1** (stricter) – cite both",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 sublobar resection consensus (Khullar), STS release and CTSNet summary only",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 60-year-old has a 4 cm left hilar squamous carcinoma at the secondary carina, avid hilar nodes, negative EBUS. How do you work him up before pneumonectomy?",
+  "a": "- **Tissue first** (EBUS/endobronchial): no diagnostic pneumonectomy; SCLC/lymphoma not operated\n- PET-CT, brain imaging, **tissue staging of mediastinum** before extensive resection (more EBUS, mediastinoscopy, VATS biopsy 5/6 if AP window suspicious)\n- **Quantitative perfusion scan** required before pneumonectomy\n- Echo for RV function and PH",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is fitness for pneumonectomy assessed in this case (FEV1 73%, DLCO 71%, left perfusion 42%)?",
+  "a": "- Old rules: FEV1 **>2 L** or ppoFEV1 **>800 mL**\n- Chapter rule: ppoFEV1 and ppoDLCO each **≥40%**\n- Here: 73 × 0.58 = **42%** and 71 × 0.58 = **41%**: just above the line\n- Borderline: gases, 6MWT, CPET\n- Notes differ: ppo ≥60% to proceed, CPET under 30%",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the conduct of a left pneumonectomy, including the test clamp.",
+  "a": "- 5th-space posterolateral (thoracoscopy first may exclude pleural spread)\n- Stop for pleural/pericardial spread or aortic/oesophageal/cardiac invasion\n- Isolate both veins, then main artery (no cautery under arch)\n- **Clamp the artery ~1 min**: tachycardia/hypotension → check clamp, TEE, abort if RV fails\n- **Test-clamp before dividing any vein**\n- Staple artery and veins; clear 4L and 7; divide bronchus **flush with carina**; leak test; cover stump",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the post-pneumonectomy space managed?",
+  "a": "- **Balanced drain (never suction)**, a small catheter with a tap, or no drain\n- Centre the mediastinum on the film by adding or removing air\n- Out at day 1 or 2\n- Right side: lift the azygos; **stump cover mandatory**",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage early and late bronchopleural fistula after pneumonectomy?",
+  "a": "- **Early** (day 3 contralateral infiltrate, frothy sputum, respiratory failure): operated side down, head up, drain, antibiotics, re-closure with vascularised flap and washout\n- Fistula **1-10%**, mortality **30-50%**\n- **Late** (6 weeks: fever, bloody sputum, falling fluid level): drain, antibiotics, bronchoscopy, exploration; **Clagett window** after 3-4 weeks closed drainage; close later with muscle or omentum\n- Notes differ: early = under 2 weeks; 1-5% cancer, up to 10% infection",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the causes of hypotension the morning after pneumonectomy and how do you assess it?",
+  "a": "- Bleeding, hypovolaemia, ischaemia, arrhythmia, epidural, hypoxia, **mediastinal shift**\n- Check drain; urgent film (filling space or shift)\n- ECG and enzymes; cautious fluid; pause epidural\n- Hard-to-control artery: intrapericardial or sternotomy",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "complication"
+ },
+ {
+  "q": "A 19 mm carcinoid sits at the RUL orifice. What do you do, and what are the indications and contraindications for sleeve?",
+  "a": "- **Sleeve lobectomy**\n- For: tumours at/near main bronchus, low-grade tumours, bulky peribronchial nodes\n- Against: T4, **N2/N3 (carcinoid excepted)**, no clear margin\n- Size mismatch: wider bites on larger side, tapering wedge, or telescoping\n- Sleeve vs pneumonectomy: 30-day mortality **3-5% vs ~10%**; pneumonectomy mortality 3-12%",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the chapter's sleeve technique points, including margins and flap?",
+  "a": "- Left DLT; harvest intercostal muscle on entry\n- Minimal node stripping from bronchi\n- Square cuts; frozen section margin **5 mm high grade, 3 mm low grade**\n- Interrupted absorbable sutures, knots outside on cartilage; test to **25 cmH2O**\n- Flap between anastomosis and artery, **never a full wrap** (can calcify and stricture)",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "technique"
+ },
+ {
+  "q": "Haemoptysis at day 14 after a sleeve lobectomy: what is it and how do you manage it?",
+  "a": "- **Bronchovascular fistula** until proven otherwise\n- Theatre; left DLT placed by bronchoscope\n- **Sternotomy for proximal artery control**\n- Completion pneumonectomy\n- **No role for embolisation**\n- Local recurrence after sleeve: chapter ~30% vs notes <5-10%",
+  "sec": "Viva case: left pneumonectomy, then sleeve lobectomy and their complications (TSRA Clinical Scenarios ch. 4)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 4 (Bostock, Antonoff)",
+  "tag": "complication"
+ },
+ {
+  "q": "A 41-year-old, 3 years after colon cancer, has bilateral lung nodules, an enlarged subcarinal node and a liver lesion. What is your differential and what survival figures frame the discussion?",
+  "a": "- Colorectal mets to liver and lung; new lung primary with liver spread; separate primaries; benign nodules\n- 5-15% of colorectal cancers have metastases at diagnosis\n- Untreated metastatic disease **5-10%** at 5 years\n- After lung metastasectomy **78% at 3 years, 30-50% at 5**\n- 75-90% found on surveillance without symptoms",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "viva"
+ },
+ {
+  "q": "What investigations are used before pulmonary metastasectomy, and how good is each?",
+  "a": "- CT gold standard; thin-section helical finds **20% more** nodules; ideally within **4 weeks** of surgery\n- PET-CT poor for small lung mets (positive in ~two-thirds), better for mediastinum\n- Bronchoscopy for central lesions\n- EBUS/mediastinoscopy only for suspicious nodes: **positive mediastinal nodes cut benefit sharply**",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "decision"
+ },
+ {
+  "q": "In the colorectal case, which organ is treated first, and how are bilateral nodules resected?",
+  "a": "- After chemo: lung nodules stable, liver lesion shrinking → **liver first** (right hepatectomy)\n- Then **bilateral VATS wedges** with mediastinal node dissection at one sitting\n- Stapled wedges with **1 cm margins**; bag every specimen\n- Frozen section to exclude a primary lung cancer in a smoker",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "decision"
+ },
+ {
+  "q": "How common are nodal metastases at metastasectomy and how do they affect prognosis?",
+  "a": "- Nodal metastases in **5-28.6%**\n- 3-year survival **69% node-negative vs 38% node-positive**\n- Routine dissection debated, but enlarged (**>1 cm**) or avid nodes must be dissected if operating",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "number"
+ },
+ {
+  "q": "Compare the approaches for bilateral pulmonary metastases.",
+  "a": "- **Sternotomy**: both lungs at once; poor access to left lower lobe and back\n- **Staged thoracotomies**: recovery between, re-CT before second\n- **Clamshell**: both sides, both IMAs lost, more morbidity\n- **VATS**: less pain, shorter stay, similar 5-year survival; no bimanual palpation, may miss nodules",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "decision"
+ },
+ {
+  "q": "What survival follows repeat metastasectomy?",
+  "a": "- Second operation **60%** at 5 years\n- Third **33%**; four or more 38%\n- Once unresectable: **19%** at 2 years (median 8 months)\n- Repeat justified in selected patients, diminishing returns",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "number"
+ },
+ {
+  "q": "What alternatives to surgery exist for pulmonary metastases, with the limits of RFA?",
+  "a": "- **SBRT**\n- **RFA**: under **5 cm**, **no more than four** lesions in both lungs, needs access window away from hilum; uncorrectable coagulopathy forbids; risks pneumothorax, effusion, fever, infection, bleeding\n- Nd:YAG laser, lobe-sparing for multiple central lesions\n- Isolated lung perfusion with high-dose chemo",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "decision"
+ },
+ {
+  "q": "What metastasectomy survival does the TSRA chapter give for non-colorectal primaries?",
+  "a": "- Soft tissue sarcoma 3-year **23% with resection vs 2% without** (non-randomised; notes say benefit unproven)\n- Osteosarcoma: better with fewer than two lesions and DFI >24 months\n- Kidney **42-45%** complete vs 8-22% incomplete\n- Germ cell **68%**",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "number"
+ },
+ {
+  "q": "How does the TSRA ch. 8 metastasectomy evidence compare with what the notes say?",
+  "a": "- Chapter: operated series vs unoperated or historical groups\n- Notes: **PulMiCC** (colorectal, 93): 36.4% vs 29.6%, HR 0.93 – neither proves nor excludes benefit\n- Chapter gives no lesion limit; STS 2019: best with **≤3**\n- Pearls: no metastasectomy without primary control; good features complete resection, DFI >36 months, solitary",
+  "sec": "Viva case: bilateral colorectal lung metastases with liver disease (TSRA Clinical Scenarios ch. 8)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 8 (Kromah, Wigle)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is Pancoast syndrome and what are the thoracic inlet compartments?",
+  "a": "- Shoulder pain, **Horner's** (ptosis, miosis, anhidrosis), wasting of intrinsic hand muscles (C8-T1)\n- Anterior: platysma, SCM, **subclavian vein**\n- Middle: phrenic, anterior scalene, **subclavian artery**, brachial plexus, middle/posterior scalenes\n- Posterior: sympathetic ganglia, long thoracic nerve, subscapular artery, spinal accessory branch\n- IASLC R0: clear margins, systematic MLND, no extracapsular spread",
+  "sec": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "src": "TSRA Review 3rd ed. ch. 9 (Rotar, Martin)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which structures can be sacrificed at Pancoast resection and which cannot?",
+  "a": "- **T1 root**: sacrifice well tolerated (mild hand weakness)\n- **C8 root**: Klumpke's paralysis; poorly tolerated\n- Subclavian **vein**: resect and ligate\n- Subclavian **artery**: resect but **must reconstruct**\n- Phrenic: preserve\n- Spinal cord or extensive plexus: **contraindication**\n- Induction CRT then en bloc R0; Dartevelle anterior, Shaw-Paulson posterior",
+  "sec": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "src": "TSRA Review 3rd ed. ch. 9 (Rotar, Martin)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the principles of chest wall resection and reconstruction for T3 lung cancer?",
+  "a": "- Margins ideally **2 cm**; enter one space above/below; take involved skin en bloc\n- Defect **<5 cm, or posterior under the scapula**: no skeletal reconstruction\n- Large anterior: stabilise – autologous (TFL) or synthetic (ADM, PTFE)\n- Soft tissue usually primary closure; flaps: latissimus, serratus, rectus, pec major\n- Atlas: margin 3-4 cm with rib above and below – contradicts TSRA; that rule is for primary chest wall tumours",
+  "sec": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "src": "TSRA Review 3rd ed. ch. 9 (Rotar, Martin)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of spinal and diaphragm involvement in lung cancer resection?",
+  "a": "- Spine: partial/complete vertebrectomy; major morbidity ~**a third** (half spine-related); 5-year **25%** after R0\n- Diaphragm: **<0.5%** of lung cancers; poor prognosis; en bloc with **5 cm** margins\n- Repair with **2 mm PTFE** or acellular dermal matrix if not primary",
+  "sec": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "src": "TSRA Review 3rd ed. ch. 9 (Rotar, Martin)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you approach a carinal (sleeve) pneumonectomy, and what release manoeuvres are used?",
+  "a": "- Right: posterolateral thoracotomy\n- Left: harder (aorta); left thoracotomy, bilateral, sternotomy or clamshell; **CPB** can help exposure and oxygenation\n- Confirm margins; tension-free\n- Releases: hilar (pericardial), inferior ligament, **preoperative mediastinoscopy** (frees proximal trachea), laryngeal (not for distal trachea/carina)\n- Wrap; most feared: dehiscence and bronchovascular fistula",
+  "sec": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "src": "TSRA Review 3rd ed. ch. 9 (Rotar, Martin)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are separate tumour nodules in the same or another ipsilateral lobe managed?",
+  "a": "- Same lobe: **lobectomy with the primary**\n- Different ipsilateral lobe: surgery possible within multimodality treatment; check function (bilobectomy or pneumonectomy)\n- Mediastinal nodal status strongly prognostic\n- More than 50% present inoperable",
+  "sec": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "src": "TSRA Review 3rd ed. ch. 9 (Rotar, Martin)",
+  "tag": "decision"
+ },
+ {
+  "q": "How common are lung metastases, which primaries are resected, and what does the IRLM show?",
+  "a": "- **25-30%** of patients with cancer elsewhere develop lung metastases\n- Colorectal, breast, renal, head and neck, sarcoma, melanoma, NSGCT, gynaecological\n- Alexander and Haight 1947: first improved survival\n- IRLM (1991; 1997 report >5,200): prognostic – **DFI, number of mets, histology**\n- 5-year **36% complete vs 13% incomplete**; >1 metastasis not consistently worse",
+  "sec": "Pulmonary metastasectomy (TSRA ch. 15)",
+  "src": "TSRA Review 3rd ed. ch. 15 (Jones-Ungerleider, Wakeam)",
+  "tag": "number"
+ },
+ {
+  "q": "What imaging and work-up does TSRA ch. 15 describe before metastasectomy?",
+  "a": "- Usually asymptomatic on surveillance\n- HRCT detects down to **3 mm**; CT 100% sensitive for **≥10 mm**\n- A few mm nodules watched; as they approach **1 cm**, refer if isolated and primary controlled\n- PET low sensitivity <10 mm (less useful for sarcoma); main value excluding extrathoracic disease\n- PFTs: chemo (especially **bleomycin**) may reduce function",
+  "sec": "Pulmonary metastasectomy (TSRA ch. 15)",
+  "src": "TSRA Review 3rd ed. ch. 15 (Jones-Ungerleider, Wakeam)",
+  "tag": "decision"
+ },
+ {
+  "q": "What operative approach and extent does TSRA ch. 15 recommend for metastasectomy, and what are the alternatives?",
+  "a": "- R0 with maximal lung preservation; usually VATS or robotic\n- Open palpation finds more lesions but **has not improved survival**\n- Usually wedge; lobectomy for central; pneumonectomy rarely\n- Assess nodes before and during\n- RFA: small, away from mediastinum; SABR: small lesions, difficult with many; isolated lung perfusion investigational",
+  "sec": "Pulmonary metastasectomy (TSRA ch. 15)",
+  "src": "TSRA Review 3rd ed. ch. 15 (Jones-Ungerleider, Wakeam)",
+  "tag": "technique"
+ },
+ {
+  "q": "What teaching points does the Atlas make on sublobar resection, sleeve and pneumonectomy?",
+  "a": "- CALGB 140503 did **not compare wedge with segmentectomy**\n- Judge margins and nodes on their own merits, separate from lung preservation\n- Sleeve: viable blood supply, alignment, tension, oncological margin; positive margin doesn't automatically justify pneumonectomy\n- New collapse or haemoptysis after sleeve: airway and vascular reassessment",
+  "sec": "FRCS Atlas teaching notes: lobectomy, segmentectomy, sleeve and pneumonectomy",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the Atlas teach about pneumonectomy reserve and bronchopleural fistula?",
+  "a": "- **Fitness for lobectomy does not establish reserve for pneumonectomy**: assess single-lung physiology separately\n- Plan bronchial stump viability\n- Changing fluid level in the space with sepsis suggests a fistula\n- Drainage alone does not close the fistula or remove aspiration risk",
+  "sec": "FRCS Atlas teaching notes: lobectomy, segmentectomy, sleeve and pneumonectomy",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which trial does the Atlas name for induction chemoradiotherapy in Pancoast tumours, and how are chest wall margins and reconstruction resolved?",
+  "a": "- **SWOG 9416 / Intergroup 0160** (Atlas, not checked); sequence confirmed in TSRA ch. 9\n- Atlas: 3-4 cm margin with a rib above and below; TSRA: **ideally 2 cm** – use TSRA\n- Reconstruct for defect **>5 cm** (Atlas adds 3-4 or more ribs, unchecked), especially anterior/lateral; posterior under scapula excepted",
+  "sec": "Superior sulcus tumours and chest wall invasion: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA ch. 9",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Landreneau 1997 and Warren 1994 show about wedge and segmentectomy versus lobectomy?",
+  "a": "- **Landreneau** (219): 5-year survival lobectomy **70%**, open wedge 58%, VATS wedge 65% (lobectomy better)\n- **Warren** (169): survival 65% vs 45%; recurrence **4.9% vs 22.7%** after segmentectomy\n- Okada, Koike, Keenan: no significant difference\n- These predate JCOG0802/CALGB 140503: use for \"what did we know before the trials?\"",
+  "sec": "Best evidence topics: limited resection against lobectomy, and VATS against open metastasectomy",
+  "src": "De Zoysa et al., ICVTS 2012; Greenwood and West, ICVTS 2013 (BETs)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the viva line on VATS versus open metastasectomy?",
+  "a": "- BET: **no survival difference** between approaches; shorter stay and drain time with VATS; closer margins\n- Hornbeck (256): no difference by approach for colorectal, sarcoma, melanoma, renal; 30-day mortality 1.9%\n- Mutsaerts: complications 14% vs 0%\n- UK bone sarcoma guideline: no clear advantage for thoracotomy\n- PulMiCC asks the separate question of whether metastasectomy helps at all",
+  "sec": "Best evidence topics: limited resection against lobectomy, and VATS against open metastasectomy",
+  "src": "De Zoysa et al., ICVTS 2012; Greenwood and West, ICVTS 2013 (BETs)",
+  "tag": "viva"
+ },
+ {
+  "q": "What technical points were taught on the course for constructing a sleeve resection?",
+  "a": "- Right upper sleeve: divide across right main bronchus and bronchus intermedius; **stay sutures at the corners**\n- Interrupted (place all, then tie) or continuous running back wall\n- Vascular sleeve: tangential excision closed directly or with a patch (\"cheaters\"), circumferential sleeve, conduit\n- **Pedicled intercostal muscle flap** wrapped around the bronchial suture line, vessels preserved\n- Learning points: spare parenchyma, aim for R0, buttress, absorbable braided sutures",
+  "sec": "Sleeve resection: points from the ST4 course",
+  "src": "ST4 course slides 242-251",
+  "tag": "technique"
+ },
+ {
+  "q": "What does ESMO 2025 require for an R0 resection, and what does it say about minimally invasive surgery?",
+  "a": "- R0 needs: **clear margins, negative highest node removed, no extracapsular nodal extension**\n- At least **six stations**, three mediastinal incl. subcarinal\n- Nodal status one of the most reliable prognostic factors\n- VATS: same oncology as thoracotomy with less morbidity (VIOLET); less pain, better function at 5 weeks, shorter stay, fewer readmissions\n- RATS ≈ VATS for R0, upstaging, complications",
+  "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
+  "src": "ESMO 2025 (Zer et al.)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What history and real-world caveats about VATS lobectomy were taught on the course?",
+  "a": "- First UK VATS lobectomy: Edinburgh, **William Walker, April 1992** (as taught, unconfirmed)\n- Audit bar chart \"Lobectomy approaches\": open 1.51%, robotic 0.62%, VATS 0.39% (probably mortality; unlabelled)\n- Real-world comparisons **confounded by case selection**: only RCTs can compare approaches\n- Edinburgh drawback: narrow space at camera port, working \"against yourself\"",
+  "sec": "Surgical approach: points from the ST4 course (VATS strategies, thoracotomy, trials)",
+  "src": "ST4 course slides (as taught; date not confirmed); provisional audit",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the goals and selection criteria for pulmonary metastasectomy in TSRA ch. 15?",
+  "a": "- Primary controlled\n- Usually no extrathoracic metastases\n- Adequate surgical candidate; **complete resection anticipated**\n- Goals: longer DFS and OS; **palliation** of pain, bleeding or infection\n- Biopsy if primary lung cancer or benign cause possible\n- No RCT exists (chapter)",
+  "sec": "Pulmonary metastasectomy (TSRA ch. 15)",
+  "src": "TSRA Review 3rd ed. ch. 15",
+  "tag": "decision"
+ }
+]

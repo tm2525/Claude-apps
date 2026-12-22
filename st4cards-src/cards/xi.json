@@ -1,0 +1,163 @@
+[
+ {
+  "q": "How is sepsis defined using the SOFA score (Sepsis-3), and what mortality does it carry?",
+  "a": "- Infection with an acute rise in SOFA of **2 or more**\n- In-hospital mortality **over 10%**\n- Score the worst value in each system; baseline 0 unless known prior dysfunction",
+  "sec": "SOFA score",
+  "src": "Singer 2016 JAMA (Sepsis-3), Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What defines septic shock in Sepsis-3, and what is its mortality?",
+  "a": "- Vasopressor needed to keep **MAP 65 or more**\n- **and** lactate **over 2 mmol/L**\n- despite adequate filling\n- Mortality **over 40%**",
+  "sec": "SOFA score",
+  "src": "Singer 2016 JAMA (Sepsis-3), Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What is the role of qSOFA, and how does it perform in and outside ICU?",
+  "a": "- A bedside **prompt** for sepsis risk outside ICU, not a diagnosis of sepsis\n- AUROC **0.81** outside ICU\n- Poorer in ICU: **0.66**, against SOFA **0.74**",
+  "sec": "qSOFA",
+  "src": "Seymour 2016 JAMA (abstract); Singer 2016",
+  "tag": "number"
+ },
+ {
+  "q": "When should NEWS2 SpO2 Scale 2 be used?",
+  "a": "- Only for **confirmed hypercapnic respiratory failure**\n- With a target saturation of **88 to 92%**\n- Under clinical direction",
+  "sec": "NEWS2",
+  "src": "RCP NEWS2 Chart 1 reproductions (secondary; point columns reconstructed)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which NEWS2 trigger is not captured by the aggregate total, and when does confusion score?",
+  "a": "- The **'3 in one parameter'** trigger is not captured by the total\n- Confusion scores **only if new**\n- Note: point positions were read from flattened text reproductions; check against the printed RCP chart",
+  "sec": "NEWS2",
+  "src": "RCP NEWS2 Chart 1 reproductions (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "How should the Glasgow Coma Scale be reported, and what is the problem in intubated patients?",
+  "a": "- Report the **components (E, V, M)**, not just the total\n- In intubated patients the **verbal** component cannot be scored",
+  "sec": "Glasgow Coma Scale",
+  "src": "MSD Manual TBI (secondary, after Teasdale 1974)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the Berlin ARDS severity bands by P/F ratio (mmHg) and their mortality?",
+  "a": "- Mild: **200 < P/F ≤ 300**, mortality **27%**\n- Moderate: **100 < P/F ≤ 200**, mortality **32%**\n- Severe: **P/F ≤ 100**, mortality **45%**",
+  "sec": "P/F ratio (Berlin ARDS) and oxygenation index",
+  "src": "ARDS Definition Task Force JAMA 2012 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the oxygenation index calculated, and what ECMO thresholds are quoted in the notes?",
+  "a": "- **OI = mean airway pressure × FiO2 × 100 / PaO2**\n- ECMO criteria in the notes: **P/F under 100** or **OI over 40**\n- Conversion: 1 kPa = 7.50062 mmHg (SOFA pairs 400 mmHg with 53.3 kPa)",
+  "sec": "P/F ratio (Berlin ARDS) and oxygenation index",
+  "src": "Yehya 2018 CCM (abstract); ECMO thresholds from notes (Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the two-level Wells score for PE already, before anything else, after thoracic surgery with tachycardia?",
+  "a": "- Already **3**\n- Two-level Wells per **NICE NG158**",
+  "sec": "Wells score for PE (two-level)",
+  "src": "NICE NG158 rec 1.1.17 (via the notes)",
+  "tag": "number"
+ },
+ {
+  "q": "Where do PESI classes III to V sit in the ESC 2019 risk scheme, and what splits them further?",
+  "a": "- Class **III to V** = **intermediate risk**\n- **RV imaging and troponin** then split intermediate-low from intermediate-high\n- PESI is not for haemodynamically unstable PE (high risk by definition)",
+  "sec": "PESI",
+  "src": "ESC 2019 acute PE guideline, Table 7 (via the notes)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is a patient with sPESI 0 but RV dysfunction or raised troponin classified (ESC 2019)?",
+  "a": "- Still **intermediate-low** risk",
+  "sec": "sPESI (simplified PESI)",
+  "src": "ESC 2019 acute PE guideline, Table 7 (via the notes)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the value of a low 4Ts score for HIT, per Lo 2006?",
+  "a": "- High **negative predictive value**\n- HIT positive in only **1.6%** and **0%** in Lo's two centres",
+  "sec": "4Ts score for HIT",
+  "src": "MSD Manual 4Ts calculator (citing Lo 2006); EACTS 2024 via notes",
+  "tag": "number"
+ },
+ {
+  "q": "After cardiac surgery, which HIT pretest score does EACTS 2024 prefer over 4Ts, and how is HIT confirmed?",
+  "a": "- **HIT Expert Probability (HEP)** or **Lillo-Le Louët** score, **I B**\n- Confirm with an **IgG immunoassay**",
+  "sec": "4Ts score for HIT",
+  "src": "EACTS 2024 (via notes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the Caprini score used after lobectomy, and what was the median score in lung cancer series?",
+  "a": "- ESTS/AATS 2022: **extended LMWH** after lobectomy if **moderate or high** Caprini\n- Lung cancer series median **8**\n- Bands vary by specialty: very high = general surgery **5 or more**, arthroplasty **10 or more**",
+  "sec": "Caprini VTE risk score (2005)",
+  "src": "MDCalc Caprini 2005 (secondary); ESTS/AATS 2022 via notes",
+  "tag": "number"
+ },
+ {
+  "q": "How many points does each thrombophilia score in the 2005 Caprini form?",
+  "a": "- **3** points each\n- (Female-specific items were not on the page read and are omitted from the calculator)",
+  "sec": "Caprini VTE risk score (2005)",
+  "src": "MDCalc Caprini 2005 (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What cardiac surgery mortality is associated with Child-Pugh classes A, B and C?",
+  "a": "Reviews:\n- A **0 to 3%**\n- B **42 to 50%**\n- C **100%**\nPetursson 2023, 30-day:\n- A **5.9%**, early B **5.9%**, advanced B **18.8%**",
+  "sec": "Child-Pugh score",
+  "src": "Petursson 2023 JTCVS Open; Friedman 2010 (via notes)",
+  "tag": "number"
+ },
+ {
+  "q": "Which patients with cirrhosis may be offered cardiac surgery?",
+  "a": "- Child-Pugh **class A**\n- and **selected class B** with **MELD under 12.7**",
+  "sec": "Child-Pugh score",
+  "src": "Petursson 2023; Friedman 2010 (via notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which MELD values matter in cardiac surgery and after MCS?",
+  "a": "- **MELD under 12.7** favourable for cardiac surgery (AUC **0.65**)\n- **Over 13 to 17**: inflection for poor outcome after MCS (ISHLT 2023)",
+  "sec": "MELD and MELD-Na",
+  "src": "OPTN 2017 Policy 9.1.D; Kim 2008 NEJM (abstract); ISHLT 2023 via notes",
+  "tag": "number"
+ },
+ {
+  "q": "Over what sodium range does the MELD-Na correction act, and how are SI units converted?",
+  "a": "- Sodium effect between **125 and 140** (Kim 2008), interacting with MELD\n- Creatinine µmol/L ÷ **88.4**; bilirubin µmol/L ÷ **17.1**\n- MELD 3.0 not read",
+  "sec": "MELD and MELD-Na",
+  "src": "OPTN 2017 Policy 9.1.D; Kim 2008 NEJM (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "How is age adjusted in the Charlson comorbidity index, and where do its mortality bands come from?",
+  "a": "- Age adjustment: **1 point per decade over 50**\n- Mortality bands from **559 medical patients**, apply to the unadjusted index\n- Quan weights differ from the classical weights",
+  "sec": "Charlson comorbidity index",
+  "src": "Charlson 1987 (abstract); review tables PMC7522557, PMC11084328",
+  "tag": "classification"
+ },
+ {
+  "q": "How should the Clinical Frailty Scale be scored?",
+  "a": "- Score the usual state about **2 weeks before** the acute illness\n- If two levels fit, take the **higher**\n- Not for single-system disability",
+  "sec": "Clinical Frailty Scale",
+  "src": "Dalhousie CFS chart and guidance 2020; Rockwood 2005 abstract",
+  "tag": "classification"
+ },
+ {
+  "q": "What CFS level defines frailty, and how does each step affect mortality?",
+  "a": "- Frail if **4 or more** (quoted from EACTS/EAPC 2023, **not checked**)\n- Each step raised medium-term death by **21.2%** (Rockwood 2005)",
+  "sec": "Clinical Frailty Scale",
+  "src": "Rockwood 2005 abstract; EACTS/EAPC 2023 (not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the DuBois BSA formula, and when does it underestimate compared with Mosteller?",
+  "a": "- **BSA = 0.007184 × height^0.725 × weight^0.425**\n- Agrees closely with Mosteller at normal build\n- Underestimates in **obesity** and **young children**",
+  "sec": "Body surface area and BMI",
+  "src": "Aorta 2016 Table 1; MSD Manual BSA calculator (secondary)",
+  "tag": "number"
+ }
+]

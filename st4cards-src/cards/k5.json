@@ -1,0 +1,352 @@
+[
+ {
+  "q": "How recent must the staging CT be before lung resection?",
+  "a": "- **Within 4 weeks**: central or endobronchial tumour, rapid growth, nodes, effusion or post-obstructive change\n- **Within 6 weeks**: stable peripheral lesion",
+  "sec": "Work-up and shelf life of tests",
+  "src": "ERS/ESTS 2025 as taught on slides (Thoracic 2)",
+  "tag": "number"
+ },
+ {
+  "q": "Give the shelf life of PET-CT, MRI brain, lung function, ECG, bloods and bronchoscopy before lung resection.",
+  "a": "- PET-CT: **8 weeks**\n- MRI brain (stage II–III): **4 weeks**\n- Spirometry and transfer factor (both mandatory): **3 months**\n- ECG: **3 months**\n- Bloods: **4 weeks**\n- Bronchoscopy for central lesion: **2 weeks**",
+  "sec": "Work-up and shelf life of tests",
+  "src": "ERS/ESTS 2025 as taught on slides (Thoracic 2)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the modern principle of fitness assessment for lung resection, and how common are pulmonary complications?",
+  "a": "- Not fit vs unfit, but **what the risk profile is and whether the patient accepts it**\n- Pulmonary complications after about **7.6%** of lung resections\n- GA lowers lung volumes by **10 to 30%** for up to 2 weeks\n- Echo, coronary CT/stress test or RHC if cardiac disease or PH suspected",
+  "sec": "Work-up and shelf life of tests",
+  "src": "ERS/ESTS 2025 as taught on slides (Thoracic 2); Thoracic 17 (TSRA)",
+  "tag": "decision"
+ },
+ {
+  "q": "What FEV1 and ppoFEV1 values predict complications after lung resection?",
+  "a": "- Preop FEV1 **<60%** predicted: significant complications\n- ppoFEV1 **<30%**: perioperative risk up to **60%**\n- \"FEV1 over a litre is fine\" is no longer tenable",
+  "sec": "Spirometry and gas transfer",
+  "src": "BJA Educ 2019 (Thoracic 17)",
+  "tag": "number"
+ },
+ {
+  "q": "Why does transfer factor matter more than FEV1 in lung resection assessment?",
+  "a": "- DLCO correlates better with postoperative death than FEV1 (TSRA ch. 4)\n- In COPD, transfer factor discriminates better; ppoDLCO weighs more than ppoFEV1\n- TLCO and % ppo TLCO independently predict long-term survival\n- Use Hb-corrected TLCO; repeat after induction treatment",
+  "sec": "Spirometry and gas transfer",
+  "src": "Thoracic 1 (TSRA ch. 4); BJA Educ 2019; ERS/ESTS 2025 as taught",
+  "tag": "physiology"
+ },
+ {
+  "q": "Define reversibility, the GOLD COPD grades and the LLN.",
+  "a": "- Reversibility: FEV1 or FVC rise of **12% and 200 ml**\n- COPD: post-bronchodilator FEV1/FVC **<70%**; FEV1 ≥80%, 50 to <80%, 30 to <50%, <30%\n- LLN: lower **5th percentile**; z = **−1.64**",
+  "sec": "Spirometry and gas transfer",
+  "src": "BJA Educ 2019 (Thoracic 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "Interpret TLCO and KCO patterns.",
+  "a": "- TLCO ↓, KCO preserved: reduced ventilated volume (chest wall defect, restriction)\n- TLCO ↓, KCO ↓: emphysema, ILD, pulmonary vascular disease\n- TLCO normal, KCO ↓: large alveolar volume masking impaired transfer\n- Normal KCO with low VA is **not reassuring**: it should be high for that volume",
+  "sec": "Spirometry and gas transfer",
+  "src": "Thoracic 8; Thoracic 2",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is ppo lung function calculated by the segment method?",
+  "a": "- ppo = preop × (1 − unobstructed segments resected ÷ total unobstructed segments)\n- Simplified: ppoFEV1 = FEV1 × (19 − segments resected) ÷ 19\n- Exclude obstructed segments\n- TLCO or VO2max can be substituted",
+  "sec": "Predicted postoperative (ppo) values",
+  "src": "Thoracic 17 (BJA Educ 2019, erratum); Thoracic 1 course deck",
+  "tag": "technique"
+ },
+ {
+  "q": "How many segments are in each lobe for ppo calculation?",
+  "a": "- RUL **3**, RML **2**, RLL **5** (right **10**)\n- LUL **3** + lingula **2**, LLL **4** (left **9**)\n- Total **19**",
+  "sec": "Predicted postoperative (ppo) values",
+  "src": "Thoracic 1; Thoracic 17",
+  "tag": "anatomy"
+ },
+ {
+  "q": "When is the perfusion method used for ppo, and how is it calculated?",
+  "a": "- ppo = preop × (1 − fraction of total perfusion to the lung to be resected)\n- Usually for possible **pneumonectomy**: use a quantitative perfusion scan\n- Heterogeneous emphysema: segment counting overestimates loss; V/Q SPECT can move a patient from unfit to fit",
+  "sec": "Predicted postoperative (ppo) values",
+  "src": "BJA Educ 2019; ERS/ESTS 2025 as taught",
+  "tag": "technique"
+ },
+ {
+  "q": "Which ppo method is most accurate for ppoFEV1 and ppoDLCO?",
+  "a": "- Methods mostly **underestimate** true ppo\n- Segment counting best for ppoFEV1 (**R 0.76**)\n- SPECT/CT best for ppoDLCO (**R 0.64**)",
+  "sec": "Predicted postoperative (ppo) values",
+  "src": "Thoracic 17; Arnon-Sheleg 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Who needs ppo values calculated, according to different guidelines?",
+  "a": "- **ACCP**: everyone\n- **BTS/SCTS** and **ERS/ESTS**: only when preop FEV1 or TLCO abnormal\n- **NICE**: normal FEV1 and good exercise tolerance → offer surgery; otherwise segment counting\n- Rule: calculate **both** ppoFEV1 and ppoDLCO and stratify on the **lower**",
+  "sec": "Predicted postoperative (ppo) values",
+  "src": "BJA Educ 2019; NICE NG122 1.4.9–1.4.11; ERS/ESTS 2025 as taught",
+  "tag": "guideline"
+ },
+ {
+  "q": "Worked example: RUL lobectomy, FEV1 65%, DLCO 52%. What are the ppo values?",
+  "a": "- Multiply by **16/19**\n- ppoFEV1 **54.7%**\n- ppoDLCO **43.8%**\n(RLL lobectomy, DLCO 70% × 14/19 = **51.6%**)",
+  "sec": "Predicted postoperative (ppo) values",
+  "src": "Thoracic 2; FRCS Atlas draft, arithmetic rechecked",
+  "tag": "number"
+ },
+ {
+  "q": "Give the ERS/ESTS 2025 ppo risk tiers and the action at each.",
+  "a": "Lower of ppoFEV1/ppoDLCO:\n- **>60%** normal: surgery, no further testing\n- **40–59%** moderate: stair climb or shuttle; MDT\n- **<40%** high: CPET and V/Q SPECT; explicit consent; consider sublobar or SABR\n- **<30%** very high: not absolute contraindication; exercise test, MDT, consider SABR/ablation",
+  "sec": "ppo risk tiers: 2025 tiers against the older scheme",
+  "src": "ERS/ESTS 2025 as taught on slides; exact cut-offs not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "What was the older ACCP 2013 ppo scheme?",
+  "a": "- Both **>60%**: low risk\n- Either **30–60%**: stair climb or 6MWT; a pass is intermediate risk\n- Either **<30%** or failed exercise test: high risk, measure VO2 max\n- Replaced in teaching by 2025 tiers",
+  "sec": "ppo risk tiers: 2025 tiers against the older scheme",
+  "src": "ACCP 2013, from TSRA ch. 2 (Thoracic 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "What do the different sources say about operating when ppo is below 30%?",
+  "a": "- NICE: below 30% **still offer curative treatment** if patient accepts risk (NG122 1.4.12)\n- Bands are risk strata, not eligibility cut-offs (Atlas draft, not checked)\n- TSRA ch. 4: ppo <40% very high risk, consider non-operative\n- 2019 survey: nearly 2/3 of surgeons used **40%** rather than 30%\n- Course deck: pneumonectomy needs ppoFEV1 >40% (conflicts with its own <30% slide)",
+  "sec": "ppo risk tiers: 2025 tiers against the older scheme",
+  "src": "NICE NG122 1.4.12; Thoracic 1, 8, 17; Atlas draft not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline the ERS/ESTS 2009 algorithm up to the exercise test.",
+  "a": "- Cardiac assessment: low risk or treated → FEV1 and DLCO\n- Both **>80%**: resection up to pneumonectomy\n- Either **<80%**: exercise test (peak VO2)\n- No CPET available: stair climb **<22 m** → CPET highly recommended",
+  "sec": "ERS/ESTS 2009 algorithm (as reproduced in BJA Education 2019)",
+  "src": "ERS/ESTS 2009 via BJA Educ 2019 Fig. 1",
+  "tag": "decision"
+ },
+ {
+  "q": "In the ERS/ESTS 2009 algorithm, what do peak VO2 results mean?",
+  "a": "- **>75% or >20 ml/kg/min**: resection up to pneumonectomy\n- **35–75% or 10–20**: split function (ppoFEV1, ppoDLCO)\n- **<35% or <10**: lobectomy/pneumonectomy usually not recommended\n(Figure misprints the top band as \"<75% or <20\")",
+  "sec": "ERS/ESTS 2009 algorithm (as reproduced in BJA Education 2019)",
+  "src": "ERS/ESTS 2009 via BJA Educ 2019 Fig. 1",
+  "tag": "number"
+ },
+ {
+  "q": "In the ERS/ESTS 2009 algorithm, what follows split function testing?",
+  "a": "- ppoFEV1 and ppoDLCO both **>30%**: resect up to calculated extent\n- At least one **<30%**: calculate **ppo peak VO2**\n- ppo VO2 **>35% or >10 ml/kg/min**: resect up to calculated extent\n- **<35% or <10**: lobectomy/pneumonectomy usually not recommended",
+  "sec": "ERS/ESTS 2009 algorithm (as reproduced in BJA Education 2019)",
+  "src": "ERS/ESTS 2009 via BJA Educ 2019 Fig. 1",
+  "tag": "number"
+ },
+ {
+  "q": "What stair climb thresholds are used, and where do 12 m and 22 m come from?",
+  "a": "- Both from **Brunelli 2008**\n- **<12 m**: about **2×** complications, **13×** mortality, **2.5×** costs vs >22 m\n- **22 m** (6–7 flights) predicts VO2max **>15 mL/kg/min**; guidelines use 22 m as the level above which CPET not needed\n- Older conflict: 12 m (slides, ERS/ESTS 2025, unchecked) vs 22 m (ERS/ESTS 2009, TSRA, Atlas)",
+  "sec": "Field exercise tests",
+  "src": "Thoracic 2 (corrected 29 Nov 2026); TSRA ch. 4; BJA Educ 2019",
+  "tag": "number"
+ },
+ {
+  "q": "What shuttle walk and six-minute walk thresholds indicate risk before lung resection?",
+  "a": "- Incremental shuttle walk: increased risk **<400 m**; **>400 m** good function (NICE 1.4.13)\n- Six-minute walk: increased risk **<400 m**; distance-desaturation product adds discrimination",
+  "sec": "Field exercise tests",
+  "src": "ERS/ESTS 2025 as taught; NICE NG122 1.4.13; archive slide",
+  "tag": "number"
+ },
+ {
+  "q": "What bedside signs mark high risk for lung resection, and what is the status of PaCO2?",
+  "a": "- Cannot climb **one flight**\n- Resting saturation **<90%**\n- Desaturation **>4%** on exercise\n- PaCO2 **>45 mmHg**: traditional marker, **not** an independent predictor",
+  "sec": "Field exercise tests",
+  "src": "ACCP 2013, from TSRA ch. 2 (Thoracic 17)",
+  "tag": "number"
+ },
+ {
+  "q": "Give the taught peak VO2 risk bands for lung resection with the implication of each.",
+  "a": "- **>20**: low; any resection including pneumonectomy\n- **15–20**: low-intermediate; lobectomy generally appropriate\n- **10–15**: intermediate; sublobar preferred, lobectomy with caution\n- **<10**: high; SABR or ablation; surgery only with MDT consensus and consent\n(mL/kg/min)",
+  "sec": "CPET: peak VO2 and VE/VCO2 slope",
+  "src": "ERS/ESTS 2025 as taught on slides (Thoracic 2)",
+  "tag": "number"
+ },
+ {
+  "q": "What VE/VCO2 slope thresholds indicate risk?",
+  "a": "- **>35**: caution / intermediate-high; independent predictor of perioperative death\n- **>41–42**: high (three-tier model, Kristenson 2024)\n- Slide inconsistency: >41 (footnote) vs >42 (table)\n- Course pack: VO2 <12 or VE/VCO2 >40 suggests high risk; neither dictates the operation",
+  "sec": "CPET: peak VO2 and VE/VCO2 slope",
+  "src": "ERS/ESTS 2025 as taught; Thoracic 1 course deck; course pack unresolved",
+  "tag": "number"
+ },
+ {
+  "q": "Compare the VO2max cut-offs quoted by NICE, ACCP, ERS/ESTS, TSRA and faculty.",
+  "a": "- ERS/ESTS & ACCP: **<10** or **<35%** predicted = high risk\n- ACCP 2013: **10–15** high risk, may proceed; **<10** do not resect\n- NICE: **>15** good function (lower than ERS/ESTS 20)\n- TSRA: >15 no increased risk; <10 very high\n- Faculty: <12 not safe, >15 acceptable, between grey",
+  "sec": "CPET: peak VO2 and VE/VCO2 slope",
+  "src": "BJA Educ 2019; TSRA ch. 2, ch. 4; NICE NG122 1.4.14; course notes",
+  "tag": "number"
+ },
+ {
+  "q": "What cardiac rules apply before lung resection under NICE?",
+  "a": "- **No surgery within 30 days** of infarction (1.4.2)\n- ≤2 risk factors with good functional capacity: no further tests\n- Cardiology referral: active cardiac condition, **≥3** risk factors, or poor functional capacity\n- Stable angina: consider revascularisation first if conventional indications (1.4.8)",
+  "sec": "Cardiac risk",
+  "src": "NICE NG122 (Thoracic 2, 6, 16)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the components of the ThRCRI and when does it trigger cardiology work-up?",
+  "a": "- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine **>2 mg/dL**: **1.0**\n- Planned pneumonectomy **1.5**\n- Score **≥2**: cardiology work-up\n(RCRI ≥3 or new symptoms: cardiology review first)",
+  "sec": "Cardiac risk",
+  "src": "Thoracic 2; FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "Contrast BTS/SCTS 2010 and ERS/ESTS approaches to fitness for lung resection.",
+  "a": "- **BTS/SCTS 2010**: tripartite risk: operative death (Thoracoscore, STS), perioperative cardiac event, postoperative breathlessness (ppo values); surgery possible <30% ppo if patient accepts\n- **ERS/ESTS**: physiological algorithm built on DLCO, ppo values and exercise testing\n- Quote both in the viva",
+  "sec": "Guideline algorithms compared",
+  "src": "Thoracic 6; Thoracic 8; Thoracic 1 course notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the ERS/ESTS 2025 guideline add compared with 2009?",
+  "a": "- DLCO-led tiers: **60%, 40–59%, <40%** (<30% very high)\n- One field test (6MWT, shuttle, stair or BODE)\n- VE/VCO2 added\n- Frailty, nutrition, prehabilitation\n- Re-measure after induction\n- Risk-stratified consent\n(categories confirmed, exact cut-offs not checked)",
+  "sec": "Guideline algorithms compared",
+  "src": "Thoracic 2, 6, 8; ERS/ESTS 2025, cut-offs not checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG122 recommend for overall risk assessment before lung resection?",
+  "a": "- Consider a global score such as **Thoracoscore** (1.4.1)\n- Spirometry and TLCO for all; segment count\n- ppo <30% still offered; shuttle **>400 m**; VO2 **>15**\n- Thoracoscore variables are not in the notes",
+  "sec": "Guideline algorithms compared",
+  "src": "NICE NG122 1.4.1, 1.4.12–1.4.14 (Thoracic 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the options for a high-risk patient with stage I lung cancer and VO2max under 10 or both ppo values under 30%?",
+  "a": "- **SABR** for peripheral stage I: **54 Gy in 3 fractions** (or 5 fractions)\n- Or thermal ablation (RFA, MWA, cryoablation)",
+  "sec": "High-risk patient, frailty and prehabilitation",
+  "src": "Thoracic 1, 2 course slides citing NICE NG122 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you approach lung resection in severe COPD, pulmonary fibrosis or frailty?",
+  "a": "- Severe COPD (GOLD III/IV), cancer in a destroyed lobe: resection **with lung volume reduction**\n- Pulmonary fibrosis: sublobar with ILD team; acute exacerbation **10–30%** after resection\n- Frailty: prehabilitation **2–6 weeks**, reassess; SABR if no better\n- No frailty score/threshold given in notes",
+  "sec": "High-risk patient, frailty and prehabilitation",
+  "src": "Thoracic 1, 2 course slides",
+  "tag": "decision"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 recommend about prehabilitation, nutrition and anaemia?",
+  "a": "- Prehab for borderline function (Low, Strong); median **4 weeks, 5 sessions/week**\n- Delay for feeding if weight loss **>10–15% in 6 months**, BMI **<18.5**, or albumin **<30 g/l**; 5–7 days supplements if at risk\n- Anaemia: find and correct (High, Strong); iron first, avoid transfusion and EPO\n- COPD in about **70%** of lung cancer patients",
+  "sec": "High-risk patient, frailty and prehabilitation",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG122 say about smoking cessation before lung cancer surgery?",
+  "a": "- Warn of higher risk of lung complications (1.3.1)\n- Advise stopping as soon as cancer is suspected (1.3.2)\n- **Do not delay surgery** to allow stopping (1.3.3)",
+  "sec": "Smoking cessation",
+  "src": "NICE NG122 (Thoracic 6), unchanged in 2026 text",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 and NG209 say about smoking before surgery?",
+  "a": "- ERAS/ESTS: stop smoking **4 weeks** before (High, Strong); stop alcohol misuse 4 weeks before (Moderate, Strong)\n- Physiology notes: 4 to 6 weeks or more\n- NG209 1.14.1: stopping before surgery has **no ill effects**\n- NG209 1.14.3: encourage stopping, refer to support",
+  "sec": "Smoking cessation",
+  "src": "ERAS/ESTS 2019; Thoracic 17; NICE NG209 via Syllabus map",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG209 say about inpatient smoking support, nicotine patches and the most effective interventions?",
+  "a": "- Inpatients: support within **24 hours** of admission; weekly for at least **4 weeks** after discharge or quit date\n- Remove nicotine patches **24 hours** before microvascular reconstructive surgery\n- Most effective with behavioural support: **varenicline, combination NRT, nicotine e-cigarettes**",
+  "sec": "Smoking cessation",
+  "src": "NICE NG209 1.14.13–16, 1.12.7–8 via Syllabus map",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the ERAS/ESTS 2019 targets for fasting, antibiotics and skin prep in lung resection.",
+  "a": "- Clear fluids to **2 h**, solids to **6 h** (High, Strong); carbohydrate loading (Low, Strong)\n- No routine sedative premedication\n- Antibiotic within **60 min** before incision; repeat in long cases or blood loss **>1500 ml**; raise dose if BMI **>35**\n- Chlorhexidine-alcohol cuts wound infection by **40%** vs povidone-iodine",
+  "sec": "ERAS/ESTS 2019: key targets",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the ERAS/ESTS 2019 intraoperative targets for temperature, one-lung ventilation, PONV and fluids.",
+  "a": "- Hypothermia (**<36°C**) in 35–50%: active warming, continuous core temperature\n- OLV: tidal volume **4–6 ml/kg**, PEEP **5–10 cmH2O**\n- Dexamethasone **8 mg**; two drug classes if moderate/high Apfel risk\n- Fluids: euvolaemia, balanced crystalloid; **1–2 ml/kg/h**, balance <1500 ml; 2–3 ml/kg/h does not cause AKI",
+  "sec": "ERAS/ESTS 2019: key targets",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "number"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 recommend for analgesia after lung resection?",
+  "a": "- Regional block; **paravertebral equals epidural**\n- Regular paracetamol and NSAID\n- Gabapentin and cryoanalgesia **not recommended**",
+  "sec": "ERAS/ESTS 2019: key targets",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "drug"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 say about VTE, AF, catheters and mobilisation after lung resection?",
+  "a": "- VTE: mechanical + drug; extended heparin to **4 weeks** if high risk (Low, Weak); no epidural insertion/removal within **12 h** of heparin\n- AF about **12%**: continue beta-blockers; magnesium if depleted; diltiazem or amiodarone if high risk\n- Catheter not just to measure urine (retention **26%** with epidural vs **11.6%**)\n- Mobilise within **24 h**",
+  "sec": "ERAS/ESTS 2019: key targets",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 say about surgical approach and which interventions are not recommended?",
+  "a": "- **VATS** for early lung cancer (High, Strong)\n- Not recommended: non-intubated surgery\n- Incentive spirometry and NIV: no proven benefit",
+  "sec": "ERAS/ESTS 2019: key targets",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do ERAS/ESTS 2019 recommend for chest drains after anatomical lung resection?",
+  "a": "- **One drain**, not two\n- No routine suction; digital system\n- Remove at up to **450 ml** serous output in 24 h (Moderate, Strong)\n- 450 ml/day: **0.55%** readmission for effusion; 500 ml after VATS: 2.8% needed drainage",
+  "sec": "Chest drains: removal thresholds",
+  "src": "ERAS/ESTS 2019 (Thoracic 16)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the STS 2024 consensus recommend for drains after lobectomy?",
+  "a": "- Single drain, **19–24 F**\n- Early water seal\n- Remove at **≤450 mL in 24 h** of non-bloody, non-chylous fluid\n- No universal digital flow cut-off; imaging by indication",
+  "sec": "Chest drains: removal thresholds",
+  "src": "STS 2024 consensus (Thoracic 7)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What digital air-flow thresholds allow drain removal?",
+  "a": "- Flow-sensor: **<5 ml/min** averaged over **6 hours**\n- Portable pump: **<40 ml/min** over **6–8 hours**, flat or falling trend\n- Fluid: traditional 200–300 ml/day; **400–450 ml/day** or less now safe",
+  "sec": "Chest drains: removal thresholds",
+  "src": "Brunelli 2011 (Thoracic 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What evidence supports early drain removal and digital drains?",
+  "a": "- Removal: pain scores down about **40%**; lung function up **13%**\n- Digital drains: cut drain time **1.1 days** and stay **1 day** in one trial; later trials no difference\n- Delphi 2022: single drain (87%), usually 24 Fr; digital preferred (61%)",
+  "sec": "Chest drains: removal thresholds",
+  "src": "ERAS/ESTS 2019; Delphi 2022",
+  "tag": "number"
+ },
+ {
+  "q": "Define prolonged air leak, alveolar-pleural fistula, bronchopleural fistula and momentum leak.",
+  "a": "- Prolonged air leak: **>5 days** (87% agreement); some use 5–7 days\n- APF: leak from lung distal to segmental bronchi; usual cause of prolonged leak\n- BPF: bronchus (usually stump) to pleura\n- Momentum leak: bubbles only with first 2–3 coughs, not tidal breathing",
+  "sec": "Air leak: definitions and grading",
+  "src": "Delphi 2022; Jain 2026; Brunelli 2011",
+  "tag": "classification"
+ },
+ {
+  "q": "How common is air leak after resection, and after segmentectomy vs lobectomy?",
+  "a": "- Any air leak after elective resection about **28 to 60%**\n- Segmentectomy **6.5%** vs lobectomy **3.8%** (JCOG0802)\n- Preferred term: \"no external suction\" rather than \"water seal\"",
+  "sec": "Air leak: definitions and grading",
+  "src": "Jain 2026; JCOG0802 (Thoracic 9); Brunelli 2011",
+  "tag": "number"
+ },
+ {
+  "q": "Grade intraoperative air leak and give the consensus management.",
+  "a": "- **Mild <100 ml/min**: lasts hours; do not treat\n- **Moderate 100–400**: mean about 5 days; treat in high-risk (90%)\n- **Severe >400**: ≥15 days; treat (90%)\n- Sudden new large leak (>400) after absent/minimal leak: early aggressive approach incl. **reoperation** (65%)",
+  "sec": "Air leak: definitions and grading",
+  "src": "Delphi 2022 (Thoracic 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the incidence of bronchopleural fistula by type of resection?",
+  "a": "- Lobectomy **0.5%**\n- Bilobectomy **2.2%**\n- Sleeve **2.8%**\n- Pneumonectomy **3 to 5%**",
+  "sec": "Air leak: definitions and grading",
+  "src": "Wallwork and Belcher (Thoracic 17)",
+  "tag": "number"
+ },
+ {
+  "q": "When does BTS accept surgery for persistent air leak in pneumothorax?",
+  "a": "- BTS 2023: surgery for leak despite **5 to 7 days** of drainage\n- BTS 2010: advised a surgical opinion at **3 to 5 days**",
+  "sec": "Air leak: definitions and grading",
+  "src": "BTS 2023 (Thoracic 11)",
+  "tag": "guideline"
+ }
+]

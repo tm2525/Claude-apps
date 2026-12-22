@@ -1,0 +1,380 @@
+[
+ {
+  "q": "What does the December 2025 ACC/AHA adult congenital guideline replace, and what are its headline themes?",
+  "a": "- Replaces the **2018** guideline (evidence 2017 to 2024)\n- Care at specialist centres\n- Updated advice on pregnancy, heart failure therapy, arrhythmia and reintervention timing",
+  "sec": "Guidelines",
+  "src": "ACC/AHA ACHD guideline Dec 2025 (confirmed)",
+  "tag": "guideline"
+ },
+ {
+  "q": "In repaired tetralogy of Fallot, what RV volume triggers referral for pulmonary valve replacement in ACC/AHA 2025?",
+  "a": "RV end-systolic volume index over **80 mL/m²**, together with other measures.",
+  "sec": "Guidelines",
+  "src": "ACC/AHA ACHD guideline Dec 2025 (confirmed)",
+  "tag": "number"
+ },
+ {
+  "q": "What other points does the ACC/AHA 2025 adult congenital guideline make beyond Fallot?",
+  "a": "- Consider **endocarditis** in any acute or subacute bioprosthetic pulmonary valve failure\n- Updated strategy for secundum ASD with pulmonary hypertension\n- **Liver surveillance** after Fontan\n- Pulmonary vasodilators in Eisenmenger syndrome",
+  "sec": "Guidelines",
+  "src": "ACC/AHA ACHD guideline Dec 2025 (confirmed)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should pulmonary valve replacement be considered in asymptomatic patients in ESC 2020?",
+  "a": "Severe regurgitation or outflow obstruction with:\n- RV end-systolic volume index **80 mL/m² or more**, or\n- End-diastolic **160 mL/m² or more**, or\n- TR progressing to **moderate**\nCatheter pulmonary valve preferred where there is no native outflow tract.",
+  "sec": "Guidelines",
+  "src": "ESC ACHD 2020 (confirmed)",
+  "tag": "number"
+ },
+ {
+  "q": "How is ASD closure graded by pulmonary vascular resistance in ESC 2020?",
+  "a": "- Applies when **Qp:Qs exceeds 1.5**\n- Closure needs PVR under **5 Wood units**\n- At 5 or more: **Class III** despite targeted therapy; closure only if PVR falls below 5 on targeted therapy (**IIb**, fenestrated)\n- Older note's split (recommended under 3 WU, considered 3 to 5) was from memory and not confirmed",
+  "sec": "Guidelines",
+  "src": "ESC 2020; Rev Esp Cardiol 2021 commentary (3 WU split not confirmed)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is systemic tricuspid valve replacement Class I in congenitally corrected transposition (ESC 2020)?",
+  "a": "Symptomatic patient with **severe regurgitation** and systemic RV ejection fraction **over 40%**.",
+  "sec": "Guidelines",
+  "src": "ESC ACHD 2020 (confirmed)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC 2020 indications for treating coarctation, and the preferred method?",
+  "a": "- Gradient **over 20 mmHg with hypertension** (TSRA ch. 90 agrees)\n- Catheter treatment preferred; **stenting (IIa)** should be considered even in normotensive patients with an invasive peak-to-peak gradient of **20 mmHg or more**\n- No routine screening for cerebral aneurysm in coarctation",
+  "sec": "Guidelines",
+  "src": "ESC 2020; Rev Esp Cardiol 2021 commentary; TSRA ch. 90",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the AATS 2022 Fallot consensus say about timing and technique of repair?",
+  "a": "- Elective repair at **3 to 6 months** in asymptomatic infants\n- Symptomatic neonates: palliation or primary repair both acceptable\n- Smallest possible ventriculotomy\n- Preserve the pulmonary valve where feasible",
+  "sec": "Guidelines",
+  "src": "AATS tetralogy of Fallot consensus 2022 (confirmed)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the AATS 2024 consensus manage Ebstein anomaly in neonates?",
+  "a": "- **Risk stratification first**\n- Low-risk neonates observed for ductal closure\n- Stable, inadequate forward pulmonary flow, no PR: ductal stent or shunt\n- Biventricular repair can be reassessed after a **Starnes** procedure\n- 2025 companion covers patients over one year (recommendations not opened)",
+  "sec": "Guidelines",
+  "src": "AATS Ebstein neonates/infants 2024 (confirmed); 2025 companion (not opened)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does AATS 2017 recommend for an anomalous left coronary from the right sinus with an interarterial course?",
+  "a": "- Offer surgery **even without symptoms (I-B)**\n- Restrict from competitive sport until repaired\n- Return to sport no sooner than **3 months** after repair\n- (Adult anomalous coronary Delphi consensus 2023 exists; not opened)",
+  "sec": "Guidelines",
+  "src": "AATS anomalous aortic origin of a coronary artery 2017 (confirmed)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the AHA 2019 Fontan statement recommend for surveillance and transition?",
+  "a": "- Scheduled surveillance for **liver disease, protein-losing enteropathy, plastic bronchitis** and circulatory failure\n- Plan transition to adult care between **12 and 18 years**",
+  "sec": "Guidelines",
+  "src": "AHA Fontan scientific statement 2019 (confirmed in summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the optimal timing of the arterial switch for transposition with intact septum?",
+  "a": "- EACTS/AEPC 2017: from the **first few days to 3 weeks** of life\n- TSRA ch. 104: typically within the **first two weeks**",
+  "sec": "Guidelines",
+  "src": "EACTS/AEPC TGA guideline 2017 (Sarris, checked 25 Nov 2026); TSRA ch. 104",
+  "tag": "number"
+ },
+ {
+  "q": "What did the SVR trial show at one year?",
+  "a": "- Norwood shunt trial, **549** infants\n- One-year transplant-free survival **74%** with the RV to PA shunt v **64%** with the BTT shunt (p=0.01)\n- No difference by 6 years",
+  "sec": "Trials and long-term studies",
+  "src": "SVR, NEJM 2010; SVR III, Circulation 2023 (confirmed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did SVR III show at 12 years?",
+  "a": "- Transplant-free survival **59%** (RV-PA) v **54%** (BTT): not significantly different\n- RV ejection fraction 51% and 52%\n- More protein-losing enteropathy (**5% v 2%**) and more catheter interventions with the RV-PA shunt",
+  "sec": "Trials and long-term studies",
+  "src": "SVR, NEJM 2010; SVR III, Circulation 2023 (confirmed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did STRESS, NITRIC and TRICC show in infant bypass?",
+  "a": "- **STRESS**: methylprednisolone 30 mg/kg in prime, 1,200 infants: no significant reduction in worse outcome (aOR 0.86, 0.71–1.05); possible benefit in lower-complexity operations\n- **NITRIC**: NO 20 ppm into oxygenator, 1,371 under 2 years: ventilator-free days 26.6 v 26.4, no benefit\n- **TRICC**: T3 after infant bypass, 220 infants: no difference",
+  "sec": "Trials and long-term studies",
+  "src": "STRESS, NEJM 2022; NITRIC, JAMA 2022; TRICC 2023 (review) (confirmed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the FUEL trial show?",
+  "a": "- **Udenafil** in adolescents after Fontan, 30 centres\n- Peak VO2 rose **2.8%** v 0.2% fall with placebo (**p=0.071**)\n- Measures at the anaerobic threshold improved\n- Post hoc: benefit in those starting below 80% predicted",
+  "sec": "Trials and long-term studies",
+  "src": "FUEL, Circulation 2020 (confirmed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do the long-term Ross studies show in adults?",
+  "a": "- **JACC 2022** (18–50 years, propensity matched, 434 per group): 15-year survival **93.1%**, similar to general population; more reoperation but less stroke and major bleeding than mechanical valves\n- **JAMA Cardiol 2023** (autograft arm of RCT, ~25 years): survival **83%**, comparable to matched population; single-surgeon series",
+  "sec": "Trials and long-term studies",
+  "src": "JACC 2022; JAMA Cardiology 2023 (confirmed)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should the single-ventricle shunt evidence be read?",
+  "a": "- Shunt choice at Norwood does **not** determine long-term survival or ventricular function; nearly half have died or been transplanted by age 12 with either\n- RV-PA shunt buys early stability at the cost of a ventriculotomy and more reintervention\n- Late outcome is driven by Fontan liver disease, PLE and arrhythmia, not the shunt",
+  "sec": "Trials and long-term studies",
+  "src": "JACC 2022; JAMA Cardiology 2023 (confirmed)",
+  "tag": "viva"
+ },
+ {
+  "q": "What triggers pulmonary valve replacement after Fallot repair, and what must be checked at operation?",
+  "a": "Triggers: symptoms; RVESVi over 80 mL/m², EDVi 160 mL/m² or more, falling RV or LV function, progressive TR, **QRS over 180 ms**, sustained arrhythmia\nOperation: surgical or transcatheter PVR; **check coronary course** before RVOT work; treat arrhythmia substrate at the same time",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the thresholds for bicuspid aortopathy surgery listed in the adult congenital table?",
+  "a": "- Valve thresholds as for any aortic valve\n- Root phenotype **50 mm**; ascending **55 mm**, or **50 mm** with risk factors\n- Repair in selected valves; Ross in young adults at expert centres",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "How are coarctation and recoarctation managed in adults?",
+  "a": "- Trigger: gradient over **20 mmHg** with hypertension; **50% narrowing**\n- **Covered stent** in adults; surgery for complex arch or aneurysm\n- Lifelong imaging for aneurysm at the repair site",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are adult secundum and sinus venosus ASDs managed?",
+  "a": "- Secundum: RV volume overload with acceptable PVR; **device if rims allow**; surgery for sinus venosus and primum defects\n- Sinus venosus with anomalous vein: **patch baffle or Warden**; protect the sinus node and avoid SVC obstruction",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the triggers and operations for subaortic stenosis and anomalous aortic origin of a coronary in adults?",
+  "a": "- **Subaortic stenosis**: gradient **50 mmHg** or more, or progressive AR; membrane resection with myectomy; recurrence common\n- **AAOCA**: interarterial or intramural course with ischaemia, syncope or aborted sudden death; **unroofing or reimplantation**",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are a systemic right ventricle and a failing Fontan managed in adults?",
+  "a": "- **Systemic RV**: progressive systemic TR before RV failure; early tricuspid replacement; advanced heart failure pathway\n- **Failing Fontan** (arrhythmia, PLE, liver disease, ventricular failure): conversion with arrhythmia surgery in selected cases; transplant assessment",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What should you expect and prepare for at redo sternotomy in a congenital patient?",
+  "a": "- A **conduit, dilated RV or the aorta** directly behind the sternum, particularly after arterial switch with **Lecompte**\n- **CT before every reoperation**\n- Peripheral cannulation ready; a plan for controlled entry",
+  "sec": "What the adult cardiac surgeon meets",
+  "src": "Archive adult problems table (from memory, not checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "Who is the ideal Ross candidate according to the EACTS 2026 consensus?",
+  "a": "- **Stenosis or stenosis-dominant** disease with a **non-dilated annulus under 27 mm**\n- Avoid in **Marfan, Loeys-Dietz and Ehlers-Danlos**\n- Consider under 60, strongly under 50\n- Support the annulus and sinotubular junction\n- Benefit is from expert centres; does not transfer to occasional operators",
+  "sec": "Root enlargement and the Ross: evidence notes",
+  "src": "Archive notes; EACTS 2026 Ross consensus (confirmed 25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the 2024 meta-analysis show for aortic annular enlargement at AVR?",
+  "a": "- 15 observational studies, **216,654** patients\n- Mortality higher in unadjusted studies (**RR 1.34**) but not in matched/adjusted studies (**RR 1.06**, 0.69–1.61)\n- Severe mismatch less common (**RR 0.61**)",
+  "sec": "Root enlargement and the Ross: evidence notes",
+  "src": "Tanaka, Ann Cardiothorac Surg 2024 meta-analysis; TSRA ch. 55",
+  "tag": "trial"
+ },
+ {
+  "q": "How do you choose a root enlargement technique by the size gain needed?",
+  "a": "- **Nicks or Manouguian**: one size\n- **Y-incision**: largest gain, three or more sizes (TSRA: 2 to 3 sizes; Cardiac 4 course notes: 3 to 4)\n- **Konno**: subvalvar tunnel obstruction",
+  "sec": "Root enlargement and the Ross: evidence notes",
+  "src": "Archive notes; TSRA ch. 55; Cardiac 4 course notes",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the foundations of congenital assessment: segmental analysis, shunt significance and operability?",
+  "a": "- Sequential segmental analysis: **situs, AV connection, VA connection**, then associated lesions\n- **Qp:Qs over 1.5** = significant left-to-right shunt\n- **PVR** decides operability\n- Duct-dependent circulation: prostaglandin until palliation or repair",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does neonatal bypass differ from adult bypass?",
+  "a": "- Higher flows per kilogram\n- Haemodilution\n- Modified ultrafiltration\n- Selective cerebral perfusion in place of circulatory arrest for arch work\n(Neonatal bypass line not confirmed against TSRA)",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "When and how is a secundum ASD closed in children?",
+  "a": "- RV volume overload; usually at **2 to 5 years** (corrected from 3 to 5, TSRA ch. 92), or when found in adults\n- Device if rims adequate; patch otherwise\n- Sinus venosus: patch baffle of anomalous veins, or Warden",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications for VSD repair, and where is the conduction tissue?",
+  "a": "- Large defect unlikely to close after 6 months\n- Repair for **failure of medical treatment**, PA pressure **over half systemic** by end of first year, endocarditis, or valve (aortic cusp) involvement (TSRA ch. 93, corrected)\n- Patch through the right atrium; conduction tissue on the **postero-inferior rim** of a perimembranous defect",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the timing and repair of partial and complete AVSD?",
+  "a": "- **Partial (primum)**: elective at **1 to 3 years**; patch and close the left AV valve cleft\n- **Complete**: **3 to 6 months**, before pulmonary vascular disease; one-patch, two-patch or modified single-patch\n- Left AV valve regurgitation is the main cause of reoperation",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are patent duct, coarctation and vascular ring managed in children?",
+  "a": "- **Duct**: symptoms or LH volume load; device; ligation in preterm infants failing medical closure\n- **Coarctation**: neonate at presentation; resection with extended end-to-end anastomosis in infants; stent in older children/adults\n- **Vascular ring**: stridor or dysphagia; divide ring and ligamentum; Kommerell resection optional (\"not necessarily required\")",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the timing and late problems of tetralogy repair and the arterial switch?",
+  "a": "- **Fallot**: elective 3–6 months; VSD patch, relieve RVOTO, valve-sparing where possible; late PR, arrhythmia, aortic root dilatation\n- **TGA/IVS**: first 2–3 weeks, before LV deconditions; switch with Lecompte and coronary transfer; late neoaortic root dilatation, branch PA stenosis, coronary ostial stenosis",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are TGA with VSD and PS, truncus arteriosus and interrupted arch repaired?",
+  "a": "- **TGA/VSD/PS**: Rastelli, Nikaidoh or REV, generally at about **6 months**; conduit replacement later\n- **Truncus**: neonatal VSD closure and RV-PA conduit; truncal valve regurgitation, repeated conduit change\n- **Interrupted arch**: neonatal single-stage arch repair with VSD closure; subaortic stenosis commonest reoperation (~**20%**)",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are obstructed TAPVD and Ebstein anomaly treated surgically?",
+  "a": "- **TAPVD**: emergency if obstructed; anastomose confluence to left atrium; **sutureless** repair for recurrent vein stenosis\n- **Ebstein**: neonate by risk group; older for symptoms, cyanosis, RV dilatation or arrhythmia; **cone repair**, plus bidirectional Glenn if RV poor; **Starnes** in the unstable neonate",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are ALCAPA and critical congenital aortic stenosis treated?",
+  "a": "- **ALCAPA**: at diagnosis; **reimplantation** into the aorta (standard). MR improving afterwards: not confirmed\n- **Critical neonatal AS**: immediate balloon or surgical valvotomy; Ross or Ross-Konno later",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "Outline the three stages of the single ventricle pathway with timing.",
+  "a": "- **1, first week**: Norwood with BTT or RV-PA shunt; or hybrid; or shunt/band alone\n- **2, 3–6 months** (TSRA 2–6): bidirectional Glenn or hemi-Fontan; unloads ventricle, needs low PVR\n- **3, 2–4 years**: Fontan, extracardiac conduit or lateral tunnel, ± fenestration",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the requirements for a Fontan?",
+  "a": "- Mean PA pressure **under 15 mmHg**\n- PVR **under 4 Wood units·m²**\n- Good ventricular function\n- **Competent AV valve**\n- Unobstructed pulmonary arteries\n(TSRA ch. 105 to 107)",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "Where is the highest attrition in the single ventricle pathway, and how does late Fontan failure present?",
+  "a": "- **Interstage** period between stages 1 and 2; home monitoring reduces it\n- Late failure: arrhythmia, PLE, plastic bronchitis, **liver fibrosis (about half)** and rarely hepatocellular carcinoma (HCC not confirmed)",
+  "sec": "Programme lesions: timing and operation",
+  "src": "Archive tables, checked against TSRA chs 91–111 (25 Nov 2026)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the Norwood procedure and what are its three components?",
+  "a": "Stage 1 for HLHS: RV becomes systemic pump; lungs fed by restrictive shunt.\n- **Neoaorta**: divide MPA, join proximal end to hypoplastic aorta and arch (DKS type), homograft patch, resect ductal/coarctation tissue\n- **Atrial septectomy**: excise septum primum\n- **Shunt**: controlled restrictive pulmonary flow",
+  "sec": "Norwood procedure",
+  "src": "Archive notes, checked against TSRA ch. 106",
+  "tag": "technique"
+ },
+ {
+  "q": "What shunt options are used in the Norwood, with graft sizes?",
+  "a": "- **Modified BTT shunt**: **3.5 mm** graft, innominate to right PA\n- **RV-PA (Sano)**: **5–6 mm** graft through small ventriculotomy (Mashadi: 5 mm)\nNative tiny ascending aorta becomes the coronary supply.",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; John and McKenzie 2020; Mashadi (Congenital 10)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the Norwood conducted in terms of timing and perfusion?",
+  "a": "- First week of life, on **prostaglandin** until then\n- Bypass with deep hypothermia\n- Selective antegrade cerebral perfusion via graft on the innominate in place of circulatory arrest in most units (centre preference)\n- Chest often left open 24–72 h (not confirmed)",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 106 (open chest 24–72 h not confirmed)",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare the BTT and Sano shunts after Norwood.",
+  "a": "- **BTT**: continuous flow incl. diastole; lower diastolic pressure, diastolic run-off and **coronary steal**; cost: early instability, sudden interstage death\n- **Sano**: systolic only; higher, stable diastolic pressure and coronary flow; cost: **ventriculotomy** in systemic ventricle, more shunt/PA reintervention",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 106 (open chest 24–72 h not confirmed)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do the SVR results translate into practical shunt choice?",
+  "a": "- 1-year transplant-free survival 74% Sano v 64% BTT (p=0.01); gone by 6 and 12 years (59% v 54%); TSRA says gone by 3 years\n- Practical reading: Sano for the smallest, highest-risk neonates (reading not confirmed)\n- Neither shunt changes long-term outlook",
+  "sec": "Norwood procedure",
+  "src": "SVR NEJM 2010 abstract (confirmed 17 Nov 2026); TSRA ch. 106",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the target physiology after Norwood?",
+  "a": "- One ventricle feeds two parallel circulations: target **Qp:Qs near 1**\n- Arterial saturation **75–85%**, mixed venous over 50% (not confirmed)\n- Monitor NIRS, lactate and mixed venous saturation, not arterial saturation alone",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 119 (SvO2 >50% not confirmed)",
+  "tag": "physiology"
+ },
+ {
+  "q": "After Norwood: high saturation, low blood pressure, rising lactate. What is happening and what do you do?",
+  "a": "**Pulmonary overcirculation**:\n- Lower FiO2, allow mild hypercapnia\n- Reduce afterload (milrinone; phenoxybenzamine in some units)\n- Consider narrowing the shunt",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 119 (phenoxybenzamine not confirmed)",
+  "tag": "viva"
+ },
+ {
+  "q": "After Norwood: low saturation or sudden collapse. What do you consider and do?",
+  "a": "- **Low sat**: exclude shunt thrombosis/kinking, pulmonary venous desaturation, restrictive atrial septum, low cardiac output before raising pulmonary flow\n- **Sudden collapse**: shunt occlusion or coronary ischaemia: heparin bolus, raise pressure, **ECMO early**",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 119 (phenoxybenzamine not confirmed)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the early and late complications of the Norwood?",
+  "a": "- **Early**: low output, shunt thrombosis, coronary insufficiency from kinked native aorta, RLN and phrenic injury, chylothorax, NEC\n- **Later**: recoarctation at distal arch (~10–20%, usually ballooned), TR, RV dysfunction, branch PA distortion",
+  "sec": "Norwood procedure",
+  "src": "Archive notes (complication list and recoarctation rate not confirmed)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the high-risk features for the Norwood?",
+  "a": "- Birth weight **under 2.5 kg**; prematurity (under **34 weeks**)\n- Aortic atresia with very small ascending aorta\n- Restrictive or intact atrial septum\n- At least moderate AV valve regurgitation or RV dysfunction\n- Genetic or extracardiac anomalies",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 90",
+  "tag": "number"
+ },
+ {
+  "q": "What are the alternatives to a Norwood stage 1?",
+  "a": "- **Hybrid**: bilateral PA bands + ductal stent + atrial septostomy; avoids neonatal bypass, moves arch reconstruction to a comprehensive stage 2\n- **Primary transplantation**: limited by donor supply\n- Fetal diagnosis with delivery near the surgical centre improves the preoperative state",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 106",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the results after Norwood?",
+  "a": "- Hospital survival around **85–90%** in experienced centres (TSRA: approaching 90%), lower with risk factors\n- Survival to stage II about **80%** (TSRA)\n- Interstage mortality before stage 2 was about **10–15%**, falling with home saturation and weight monitoring",
+  "sec": "Norwood procedure",
+  "src": "Archive notes; TSRA ch. 106",
+  "tag": "number"
+ },
+ {
+  "q": "Which congenital patients are at highest risk of endocarditis, and how is it imaged and treated?",
+  "a": "- Highest risk: prosthetic valves and conduits (**bovine jugular vein** conduits in particular), residual shunts next to prosthetic material, cyanotic disease\n- TTE often misses conduit vegetations: use **PET-CT** and intracardiac or TOE\n- Replace infected conduits with a **homograft** where possible; combined congenital and endocarditis team",
+  "sec": "Endocarditis in congenital patients",
+  "src": "Archive notes; ACC/AHA 2025",
+  "tag": "decision"
+ }
+]

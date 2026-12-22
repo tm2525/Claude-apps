@@ -1,0 +1,653 @@
+[
+ {
+  "q": "What angiographic, FFR and iFR values define a significant coronary stenosis?",
+  "a": "- Angiography: **70%** diameter; **50%** for left main\n- FFR (adenosine hyperaemia): **0.80 or less**\n- iFR (resting, no drug): **0.89 or less**",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; TSRA ch. 50, 52; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What is the ESC 2024 CCS position on QFR and FFR/iFR for intermediate stenoses?",
+  "a": "- QFR (angiography-derived) significant at **0.8 or less** (I, B)\n- FFR/iFR for intermediate stenoses: **I, A**\n- Routine wire in all vessels: **III, A**",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What range counts as an intermediate stenosis (ESC 2024 CCS), and what tools are recommended for left main?",
+  "a": "- **40 to 90%** (non-LM)\n- **40 to 70%** for left main: FFR/iFR **IIa, A**; IVUS **IIa, B**",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What IMR value indicates microvascular dysfunction, and how often is there residual ischaemia after PCI?",
+  "a": "- IMR **25 U or more** = microvascular dysfunction\n- Residual ischaemia after PCI (FFR under 0.80 or iFR 0.89 or less) in **about a quarter**",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "How is event risk stratified in chronic coronary syndrome (ESC 2024)?",
+  "a": "- **High**: cardiac mortality **over 3%/year**\n- **Intermediate**: 1 to 3%\n- **Low**: under 1%\n- **LVEF under 50%** is already high risk",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "Which non-invasive test results are high risk in chronic coronary syndrome (ESC 2024)?",
+  "a": "Any one:\n- Exercise ECG: Duke Treadmill Score **under −10**\n- SPECT/PET: ischaemia **10% or more** of LV\n- Stress echo: **3 or more of 16** segments hypo/akinetic\n- Stress CMR: **2 or more of 16** perfusion defects, or 3 or more dobutamine-induced dysfunctional segments",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "Which CCTA findings are high risk in chronic coronary syndrome (ESC 2024)?",
+  "a": "- LM **50% or more**\n- 3-vessel **70% or more**\n- 2-vessel 70% or more including **proximal LAD**\n- Proximal LAD 70% or more with **FFR-CT 0.8 or less**",
+  "sec": "Coronary: which lesion is significant",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC 2024 CCS classes for Heart Team discussion, SYNTAX score and STS score?",
+  "a": "- **Heart Team** for complex cases, especially when CABG and PCI have the same class: **I, C**\n- **SYNTAX** score in multivessel obstructive CAD: **I, B**\n- **STS** score for in-hospital morbidity and 30-day mortality after CABG: **I, B**",
+  "sec": "Coronary: SYNTAX and Heart Team triggers",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does SYNTAX score guide left main PCI in ESC 2024 CCS?",
+  "a": "- **22 or less**: PCI as alternative if it matches CABG completeness, **I, A**\n- **23 to 32**: PCI should be considered, **IIa, A**\n- **33 or more**: 2018 made PCI **III, B**; **removed in 2024**, replaced by high surgical risk PCI **IIb, B**\n- Atlas draft saying ESC 2024 keeps III is wrong (that was 2018)",
+  "sec": "Coronary: SYNTAX and Heart Team triggers",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How did the recommendations for PCI in diabetes with 3-vessel disease change from 2018 to 2024?",
+  "a": "- 2018: SYNTAX 0 to 22 PCI **IIb, A**; over 22 PCI **III, A**\n- 2024: very high surgical risk PCI **IIa, B**\n- Older 2011 ACCF/AHA (via TSRA): complex 3VD (SYNTAX over 22) CABG class **IIa**",
+  "sec": "Coronary: SYNTAX and Heart Team triggers",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did SYNTAXES at 10 years, the diabetic MVD data and FAME 3 show?",
+  "a": "- **SYNTAXES**: death higher with PCI if SYNTAX **33 or more** (HR **1.41**)\n- **Complex MVD + diabetes**: 5-year mortality **15.7%** PCI v **10.7%** CABG\n- **FAME 3**: 3-year MACCE **18.6%** FFR-PCI v **12.5%** CABG",
+  "sec": "Coronary: SYNTAX and Heart Team triggers",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "trial"
+ },
+ {
+  "q": "Which anatomies with LVEF over 35% have a class I, A indication to revascularise for survival (ESC 2024)?",
+  "a": "- Significant **left main**\n- Significant **3-vessel disease**\n- Revascularise + GDMT: **I, A**\n- 1 or 2 vessel including **proximal LAD**: revascularise to reduce CV death and MI, **I, B**",
+  "sec": "Coronary: revascularisation class I (ESC 2024 CCS)",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2024 recommend for multivessel CAD with LVEF 35% or less?",
+  "a": "- Surgical candidate: **CABG over medical therapy, I, B**\n- High risk or inoperable: PCI may be considered, **IIb, B**",
+  "sec": "Coronary: revascularisation class I (ESC 2024 CCS)",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is CABG preferred over PCI in ESC 2024 CCS?",
+  "a": "- **LM, low surgical risk**: CABG over medical therapy and preferred over PCI, **I, A**\n- **Multivessel + diabetes**: CABG over medical therapy and PCI, **I, A**\n- **Complex proximal LAD**: CABG, **I, B**",
+  "sec": "Coronary: revascularisation class I (ESC 2024 CCS)",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2024 recommend for 3VD without diabetes and preserved LVEF?",
+  "a": "- CABG over medical therapy: **I, A**\n- PCI if **low-to-intermediate complexity** and complete revascularisation achievable: **I, A**",
+  "sec": "Coronary: revascularisation class I (ESC 2024 CCS)",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should 1 or 2 vessel disease not involving the proximal LAD, and persistent angina, be managed (ESC 2024)?",
+  "a": "- 1 or 2 vessel, not proximal LAD: PCI for symptoms **I, B**; CABG if not amenable **IIb, C**\n- Persistent angina despite GDMT: revascularise significant CAD **I, A**\n- IVUS/OCT for complex PCI (LM, true bifurcations, long lesions): **I, A**",
+  "sec": "Coronary: revascularisation class I (ESC 2024 CCS)",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What were the older (2011 ACCF/AHA) class I indications for CABG?",
+  "a": "- LM **50% or more**\n- 3-vessel disease\n- Proximal LAD with extensive ischaemia\n- Disabling angina",
+  "sec": "Coronary: revascularisation class I (ESC 2024 CCS)",
+  "src": "Cardiac 5; TSRA ch. 50 (2011 ACCF/AHA)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is emergency CABG indicated in ACS according to ESC 2023?",
+  "a": "- Shock where PCI of culprit **not feasible or failed**: **I, B**\n- STEMI: CABG only when primary PCI not feasible\n- Occluded IRA with large area at risk: CABG **IIa, C**\n- ESC 2023 gives **no window in days or hours** for CABG after MI; framed by urgency and PCI feasibility",
+  "sec": "Coronary: ACS (ESC 2023) and antiplatelet timing",
+  "src": "Cardiac 5; ESC 2023 ACS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC 2023 recommendations for PCI in STEMI presenting late?",
+  "a": "- **Over 12 h** with ongoing ischaemia or instability: primary PCI **I, C**\n- **12 to 48 h**: routine primary PCI considered **IIa, B**\n- **Over 48 h**, no symptoms: no routine PCI of occluded IRA **III, A**",
+  "sec": "Coronary: ACS (ESC 2023) and antiplatelet timing",
+  "src": "Cardiac 5; ESC 2023 ACS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What should happen to DAPT after CABG for ACS?",
+  "a": "Resume for **at least 12 months**: **I, C**",
+  "sec": "Coronary: ACS (ESC 2023) and antiplatelet timing",
+  "src": "Cardiac 5; ESC 2023 ACS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How long before CABG should P2Y12 inhibitors be stopped, and what did TSRA say?",
+  "a": "- **Ticagrelor 3 days, clopidogrel 5, prasugrel 7** (postpone non-emergency surgery): **IIa, B**\n- Older TSRA: clopidogrel **5 to 7 days**\n- Platelet function testing if P2Y12 taken **under 7 days** before surgery: **IIb**\n- Urgent, high thrombotic risk: **cangrelor bridging**",
+  "sec": "Coronary: ACS (ESC 2023) and antiplatelet timing",
+  "src": "Cardiac 10; EACTS 2024 periop medication, PBM 2024; ESC/EACTS 2025 consensus",
+  "tag": "drug"
+ },
+ {
+  "q": "How should aspirin be managed around CABG?",
+  "a": "- **Continue 75 to 100 mg**\n- Stop at least **4 days** only if high bleeding risk or transfusion refused\n- Restart within **24 h** (ideally under 6 h): **I, B**\n- Lifelong 75 to 100 mg: **I, A**",
+  "sec": "Coronary: ACS (ESC 2023) and antiplatelet timing",
+  "src": "Cardiac 10; EACTS 2024 periop medication, PBM 2024; ESC/EACTS 2025 consensus",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the patency rates of LIMA, radial and saphenous vein grafts?",
+  "a": "- **LIMA**: over **95% at 5 years**, about **90% at 10**\n- **Radial**: **83 to 95%** at 5 years; competitive flow matters\n- **Vein**: about **50% at 10 years**; up to **10% fail in 30 days** (Atlas draft: 50 to 60%)",
+  "sec": "Coronary: conduit patency and graft flow",
+  "src": "Cardiac 5; TSRA ch. 50; FRCS Atlas draft",
+  "tag": "number"
+ },
+ {
+  "q": "What did RAPCO and the RADIAL pooled analysis show?",
+  "a": "- **RAPCO-RITA** (under 70): 10-yr patency radial **89%** v free RITA **80%**\n- **RAPCO-SV** (70 or over): radial **85%** v vein **71%**\n- **RADIAL pooled**: death, MI or repeat revasc at 10 yrs **31.0% v 41.6%** (HR **0.73**)",
+  "sec": "Coronary: conduit patency and graft flow",
+  "src": "Cardiac 5; Buxton Circulation 2020; Gaudino JAMA 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the trade-offs of no-touch vein harvest and endoscopic vein harvest?",
+  "a": "- **No-touch**: occlusion at 12 months **3.7% v 6.5%**; but leg wound surgery **10.3% v 4.3%**\n- **Endoscopic v open**: graft failure **24.9% v 17.7%** (observational)",
+  "sec": "Coronary: conduit patency and graft flow",
+  "src": "Cardiac 5; ESC/EACTS 2024 conduit consensus",
+  "tag": "number"
+ },
+ {
+  "q": "What medication is given after radial artery grafting, and how is ulnar flow tested?",
+  "a": "- **Calcium-channel blocker for 1 year** (ESC/EACTS 2024 conduit consensus)\n- **Allen test**: colour return within **5 seconds** = adequate ulnar flow (Blitz 2013)",
+  "sec": "Coronary: conduit patency and graft flow",
+  "src": "Cardiac 5; ESC/EACTS 2024 conduit consensus",
+  "tag": "drug"
+ },
+ {
+  "q": "What transit-time flow values suggest a satisfactory left-sided graft?",
+  "a": "- Mean flow **over 15 to 20 ml/min**\n- PI **under 3 to 5**\n- Diastolic filling **over 50 to 70%**",
+  "sec": "Coronary: conduit patency and graft flow",
+  "src": "Cardiac 5; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What drain losses trigger re-exploration for bleeding after cardiac surgery (TSRA)?",
+  "a": "- **Over 400 ml in 1 h**\n- **Over 300 ml/h for 2 h**\n- **Over 200 ml/h for 4 h**",
+  "sec": "Coronary: conduit patency and graft flow",
+  "src": "Cardiac 5; TSRA ch. 50",
+  "tag": "number"
+ },
+ {
+  "q": "What are the incidence, timing and mortality of post-infarct free wall rupture?",
+  "a": "- **TSRA**: 0.5 to 1.5%, within 14 days; without surgery **63%** at 90 days; operative **12 to 30%**\n- **ESC/EACTS 2026**: 0.01 to 0.5%, mostly within **24 to 48 h**; in-hospital death **30 to 35%** after surgery, about **90%** without\n- Pseudoaneurysm 0.1 to 0.3% (text), 0.5% (Table 4)",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA ch. 51; ESC/EACTS 2026 consensus",
+  "tag": "number"
+ },
+ {
+  "q": "What are the incidence, timing and mortality of post-infarct septal rupture?",
+  "a": "- About **0.2%** (1 to 2% pre-reperfusion), about **day 5**\n- 30-day mortality **41%** (anterior **30%**, inferior **73%**)\n- Untreated: **24%** at 24 h, **46%** at 1 month, **80%** at 2 months",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA ch. 51",
+  "tag": "number"
+ },
+ {
+  "q": "How is post-infarct septal rupture confirmed haemodynamically?",
+  "a": "- Shunt ratio **over 2**\n- O2 step-up **over 9%** from RA to PA",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA ch. 51",
+  "tag": "number"
+ },
+ {
+  "q": "What are the incidence, timing and mortality of papillary muscle rupture after MI?",
+  "a": "- **TSRA**: about **0.25%**; median 13 h, diagnosed 2 to 7 days; **posteromedial 75%**; operative **27%**, untreated **70 to 80%**\n- **ESC/EACTS 2026**: 0.01 to 0.05%; about 80% within 5 to 7 days; posteromedial 77%; in-hospital death 20 to 40% after surgery, up to 80% without",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA ch. 51; ESC/EACTS 2026 consensus",
+  "tag": "number"
+ },
+ {
+  "q": "How common and lethal are mechanical complications overall (ESC 2023), and post-MI VSD (2025 tMCS)?",
+  "a": "- All mechanical (9 million ACS): **0.27% STEMI, 0.06% NSTEMI**; in-hospital death **42.4%** and **18%**\n- Post-MI VSD: **over 80% in shock**; mortality **19 to 60%**",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC 2023 ACS; EACTS/STS/AATS tMCS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the guideline recommendations for managing post-MI mechanical complications?",
+  "a": "- Emergency echo if suspected: **I, C**\n- Unstable: emergency surgical or catheter repair after Heart Team: **I, C**\n- IABP for instability from mechanical complication: **IIa, C** (routine IABP in shock **III, B**)",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC 2023 ACS; EACTS/STS/AATS tMCS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2025 tMCS consensus recommend for post-MI VSD and papillary rupture with shock?",
+  "a": "- Post-MI VSD in shock: **VA-ECLS before closure**, **I, B**\n- Large VSD: **microaxial pump alone III, C**\n- Papillary rupture with shock: tMCS with **LV unloading**, **IIa, C**",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC 2023 ACS; EACTS/STS/AATS tMCS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does timing affect mortality of post-MI VSD repair according to the Atlas draft?",
+  "a": "- Repair in **fresh necrosis**: **45 to 60%** mortality\n- After **7 to 14 days**: **15 to 20%**\n- Atlas \"posteromedial PMR 6 to 12 times commoner\" conflicts with TSRA **75% v 25%**",
+  "sec": "Coronary: post-infarct mechanical complications",
+  "src": "Cardiac 5; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal heart rate, blood pressure and respiratory rate for a premature infant and an infant aged 0 to 3 months?",
+  "a": "- **Premature**: HR 120 to 170; BP 55 to 75 / 35 to 45; RR 40 to 70\n- **0 to 3 months**: HR 100 to 150; BP 65 to 85 / 45 to 55; RR 35 to 55",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; TSRA ch. 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal HR, BP and RR at 3 to 6 months and 6 to 12 months?",
+  "a": "- **3 to 6 months**: HR 90 to 120; BP 70 to 90 / 50 to 65; RR 30 to 45\n- **6 to 12 months**: HR 80 to 120; BP 80 to 100 / 55 to 65; RR 25 to 40",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; TSRA ch. 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal HR, BP and RR at 1 to 3 years and 3 to 6 years?",
+  "a": "- **1 to 3 years**: HR 70 to 110; BP 90 to 105 / 55 to 70; RR 20 to 30\n- **3 to 6 years**: HR 65 to 110; BP 95 to 110 / 60 to 75; RR 20 to 25",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; TSRA ch. 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal HR, BP and RR at 6 to 12 years and over 12 years?",
+  "a": "- **6 to 12 years**: HR 60 to 95; BP 100 to 120 / 60 to 75; RR 14 to 22\n- **Over 12 years**: HR 55 to 85; BP 110 to 135 / 65 to 85; RR 12 to 18",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; TSRA ch. 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are normal adult intracardiac pressures and saturations?",
+  "a": "- RA **2 to 6**, RV **25/3**, PA **25/10**, LA **6 to 12**, LV **120/5** mmHg\n- Venous sat **70%**, arterial **100%**",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Cardiac 19; TSRA ch. 47",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does PVR fall after birth, and when does the duct close?",
+  "a": "- PVR falls from about **8 to 2 WU/m² at 8 weeks**; adult levels by about **6 weeks**\n- Duct: **90% closed at 48 h**; functional closure **2 to 4 days**",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 8; TSRA ch. 88; Congenital 5 course slides",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are normal neonatal PaO2 values, and how is the hyperoxia test interpreted?",
+  "a": "- Normal neonate: PaO2 **over 70** (SpO2 over 95) in air; **over 300 mmHg** on 100% O2\n- Hyperoxia test: right-arm PaO2 **over 250 mmHg** on 100% O2 for 10 min **excludes** cyanotic CHD; **over 150** makes it unlikely",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; Aggarwal 2011",
+  "tag": "number"
+ },
+ {
+  "q": "What level of deoxygenated haemoglobin produces cyanosis?",
+  "a": "- **Over 5 g/dl** deoxygenated Hb\n- May not be visible above **85%** saturation",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 5 course slides; Congenital 13 Aggarwal 2011",
+  "tag": "physiology"
+ },
+ {
+  "q": "What PA pressure and oxygen step-up after congenital repair suggest a problem?",
+  "a": "- Target PA pressure **under 25 mmHg**; want **under 50% of systemic**\n- RA to PA step-up **10%** = significant residual VSD\n- PA sat **over 80% on FiO2 0.5** after ToF repair = residual VSD (Qp:Qs over 1.5)",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; TSRA ch. 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the target atrial pressures and haematocrit after paediatric cardiac surgery?",
+  "a": "- RA and LA **6 to 8 mmHg**; LA **1 to 2 above RA**; LA **over 20** = pulmonary oedema\n- Haematocrit: single ventricle **over 40%**; other complex neonates **over 30 to 35%**",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 13; TSRA ch. 119",
+  "tag": "number"
+ },
+ {
+  "q": "What paediatric chest drain losses should prompt consideration of re-exploration?",
+  "a": "- **Over 5 ml/kg in 1 h**\n- or **over 2 to 3 ml/kg/h for 3 h**",
+  "sec": "Congenital: normal values by age and after surgery",
+  "src": "Congenital 5; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "How is Qp:Qs calculated, and how is mixed venous saturation estimated with an atrial step-up?",
+  "a": "- Qp:Qs = (SaO2 − mixed venous) / (pulmonary venous − PA sat); use **100%** for PV if not given\n- Mixed venous = **(3 × SVC + 1 × IVC) / 4** (memory; not on slides)",
+  "sec": "Congenital: Qp:Qs and PVR for operability",
+  "src": "Congenital 5 course slides; Congenital 8 TSRA ch. 88",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is shunt size graded by Qp:Qs, and what is a significant adult shunt?",
+  "a": "- **Under 1.5** small; **1.5 to 2.0** moderate; **over 2** large\n- Adult significant: Qp:Qs **1.5 or more with chamber enlargement**",
+  "sec": "Congenital: Qp:Qs and PVR for operability",
+  "src": "Congenital 5 course slides; Congenital 3 ACC/AHA ACHD 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is pulmonary arterial hypertension defined in the ACHD 2025 guideline?",
+  "a": "- mPAP **over 20 mmHg**\n- PVR **over 2 WU**\n- Wedge **15 or less**",
+  "sec": "Congenital: Qp:Qs and PVR for operability",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What PVR values make a child's shunt lesion inoperable?",
+  "a": "- Irreversible: PVR above **8 to 10 WU/m²** (TSRA ch. 88)\n- VSD repair contraindicated: PVR above **8 WU/m²** not falling with NO or 100% O2\n- ASD contraindication: fixed PVR **8 to 12 WU/m²** despite vasodilator challenge\n- Memory rule (not checked): operable under about **4**, 4 to 8 grey, over about **8** inoperable",
+  "sec": "Congenital: Qp:Qs and PVR for operability",
+  "src": "Congenital 8, 9; TSRA ch. 88, 92, 93; Congenital 5 memory, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC 2020 PVR bands for closing a shunt in adults?",
+  "a": "- **PVR under 3 WU** with volume overload: close (ASD **I B**; VSD, PDA **I C**)\n- **3 to 5 WU** with Qp:Qs over 1.5: **IIa C**\n- **5 WU or more**: ASD fenestrated closure only if PVR falls below 5 on PAH therapy (IIb C); VSD, PDA IIb C in expert centre\n- Eisenmenger or exercise desaturation: **III C**",
+  "sec": "Congenital: Qp:Qs and PVR for operability",
+  "src": "Congenital 3; ESC ACHD 2020, corrected 3 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ACHD 2025 PVR bands for shunt closure?",
+  "a": "- PVR **2 WU or less**: close (**1**)\n- **Over 2 to under 5**: reasonable (**2a**)\n- **5 to 8**: only if under 5 on PAH therapy (treat-and-repair)\n- Eisenmenger: never (**3: Harm**)",
+  "sec": "Congenital: Qp:Qs and PVR for operability",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "When and how should an ASD be closed in a child?",
+  "a": "- Qp:Qs **over 1.5**\n- Elective closure at **2 to 5 years** (Primer: 3 to 5)\n- **Device** unless rims **under 5 mm**",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 9; TSRA ch. 92; Congenital 5 TSRA Primer",
+  "tag": "decision"
+ },
+ {
+  "q": "Which ASDs tend to close spontaneously?",
+  "a": "- **Under 4 mm** tend to close in year 1\n- **Over 8 mm** persist or grow",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 9; TSRA ch. 92; Congenital 5 TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "When should an adult ASD be closed (ACHD 2025)?",
+  "a": "- Qp:Qs **1.5 or more**, RV dilation, PVR **2 WU or less**: close (**1, B-R**)\n- PVR **2 to under 5**: reasonable (**2a**)\n- LV disease defined as LA pressure **15 mmHg or more**",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the indications to close a VSD in a child?",
+  "a": "TSRA: symptoms despite treatment; PA pressure **over 50% systemic by end of year 1**; endocarditis; valve prolapse or AR; persisting after 1 to 2 years\nPrimer: Qp:Qs **over 2** without symptoms; **all inlet and outlet** defects; large defect unlikely to close after **6 months**",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 9; TSRA ch. 93; Congenital 5 TSRA Primer",
+  "tag": "decision"
+ },
+ {
+  "q": "By what age should a VSD be closed for PH to remain reversible, and what is the heart block risk?",
+  "a": "- Reversible if closed **before 6 months**\n- Heart block **1 to 2%**",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 5; course slides; Mussa 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How are adult VSDs graded and when are they closed (ACHD 2025)?",
+  "a": "- Restrictive: LV–RV gradient **over 64 mmHg**; moderate: Qp:Qs 1.5 to under 2\n- Close Qp:Qs **1.5 or more** with LV dilation and PVR **2 WU or less** (1)\n- Non-restrictive with PVR **over 10**: contraindicated",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is complete AVSD repaired, and when should an adult AVSD not be closed?",
+  "a": "- Elective repair at about **3 months**; PH can develop by **6 months**\n- Adult: Eisenmenger or PVR **over 10 WU**: do not close",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 5 Crawford 2004; Congenital 3 ACC/AHA ACHD 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What indomethacin regimen is used for preterm PDA and how effective is it?",
+  "a": "- **0.1 to 0.2 mg/kg 12-hourly, up to 3 doses**\n- **60 to 80%** closure",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 9; TSRA ch. 91",
+  "tag": "drug"
+ },
+ {
+  "q": "How is a PDA in a term infant managed?",
+  "a": "- Asymptomatic: elective closure at **1 to 2 years**\n- **Coils under 3 mm**, occluders above 3 mm\n- Devices approved above **6 months and 6 kg** (Primer: traditionally over 5 kg)\n- Thoracoscopy contraindicated if **calcified or over 1 cm** (Burke 2007)\n- Adult: left heart enlargement, PVR 2 WU or less: close (1); over 10 WU or Eisenmenger: do not close",
+  "sec": "Congenital: ASD, VSD, AVSD and PDA closure",
+  "src": "Congenital 9; TSRA ch. 91",
+  "tag": "decision"
+ },
+ {
+  "q": "What defines a significant coarctation (ACHD 2025)?",
+  "a": "- Arm–leg systolic gradient **over 20 mmHg**\n- Doppler mean **over 20**\n- Catheter peak-to-peak **over 20**\n- Isthmus ratio **under 0.5** (recent data under 0.7)",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "number"
+ },
+ {
+  "q": "When is intervention indicated for coarctation in children, and when is stenting used?",
+  "a": "- Asymptomatic child: arm BP **over 2 SD** above normal and/or diameter **under 50%** of rest of aorta\n- Hypertension with peak-to-peak **20 mmHg or more**\n- Stent above **25 kg** (TSRA ch. 90) or **over 6 years** (TSRA ch. 96)",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 10; TSRA ch. 90, 96; Congenital 5 TSRA Primer",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the exercise hypertension and target BP thresholds after coarctation repair, and recoarctation rates?",
+  "a": "- Exercise hypertension: peak systolic **over 210** (male), **over 190 mmHg** (female)\n- Target systolic **under 130 mmHg**\n- Recoarctation: **3 to 15%** after neonatal surgery (Atlas draft: about 5%); adults about **10%** after surgery, **8%** after balloon",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 3; ACC/AHA ACHD 2025; Congenital 10 TSRA ch. 90; FRCS Atlas draft",
+  "tag": "number"
+ },
+ {
+  "q": "How is paediatric aortic stenosis graded as moderate?",
+  "a": "- Peak catheter **30 to 50**\n- Mean Doppler **25 to 40**\n- Peak Doppler **40 to 70 mmHg**\n- Severe above these",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 10; TSRA ch. 103",
+  "tag": "number"
+ },
+ {
+  "q": "What measurements favour biventricular repair, and when should a subaortic membrane be operated on?",
+  "a": "- Biventricular favourable: aortic annulus **over 3 cm/m²**, root **over 3.5 cm/m²**, LV area **over 2 cm²**\n- Subaortic membrane: operate if mean gradient **above 30 mmHg** (asymptomatic)",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 10; TSRA ch. 103",
+  "tag": "number"
+ },
+ {
+  "q": "How is pulmonary stenosis graded in adults (ACHD 2025)?",
+  "a": "- **Mild**: peak under 36 mmHg (under 3 m/s)\n- **Moderate**: 36 to 64 (3 to 4 m/s)\n- **Severe**: over 64 (over 4 m/s), mean over 35 to 40",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is pulmonary regurgitation graded by CMR, and what defines significant branch PA stenosis?",
+  "a": "- PR RF: mild **under 20%**, moderate **20 to 40%**, severe **over 40%**\n- Branch PA stenosis: gradient **over 20 to 30 mmHg**; **under 35%** flow to affected lung",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the targets for a PA band, including the Trusler formula?",
+  "a": "- Distal PA **30 to 50% systemic**; sat about **90% on 50% O2**; band velocity **3 to 4 m/s**\n- Trusler: **20 mm + 1 mm/kg** (non-mixing), **22** (Fontan), **24** (mixing)",
+  "sec": "Congenital: coarctation, LVOT and RVOT thresholds",
+  "src": "Congenital 5; StatPearls, TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "When is tetralogy repaired, and what is the risk of a neonatal shunt?",
+  "a": "- Repair at **3 to 9 months**\n- Neonatal shunt: 30-day mortality about **10%**",
+  "sec": "Congenital: tetralogy and pulmonary valve replacement",
+  "src": "Congenital 5; course slides",
+  "tag": "number"
+ },
+ {
+  "q": "How common is an anomalous LAD from the RCA in tetralogy?",
+  "a": "- **2 to 4%** (course)\n- **At least 5%** (ACHD 2025)",
+  "sec": "Congenital: tetralogy and pulmonary valve replacement",
+  "src": "Congenital 5 course slides; Congenital 3 ACC/AHA ACHD 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ACHD 2025 PVR criteria after tetralogy repair?",
+  "a": "- Dysfunction: moderate PR (CMR RF **25% or more**) or RVSP **over 2/3 systemic**\n- Symptomatic + moderate or worse: PVR **1, B-NR**\n- Asymptomatic, **2 or more** of: RVESVi over 80 ml/m², RVEDV 2 or more × LVEDV, RVEF 46% or less, LVEF 50% or less, falling exercise capacity: **2a, B-NR**\n- SCD risk marker: QRS **180 ms or more**",
+  "sec": "Congenital: tetralogy and pulmonary valve replacement",
+  "src": "Congenital 3; ACC/AHA ACHD 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is wrong with the 42-chapter Atlas statement that 2025 PVR thresholds are RVEDVi 160 or RVESVi 80?",
+  "a": "- **160 ml/m²** is the **ESC 2020** figure\n- ACHD 2025 has **no RVEDVi threshold**",
+  "sec": "Congenital: tetralogy and pulmonary valve replacement",
+  "src": "Congenital 3; Atlas comparison",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the timing and target saturations of the Norwood/shunt and Glenn stages?",
+  "a": "- **Norwood/shunt**: 4 to 5 days; sats **75 to 85%**\n- **Glenn**: 4 to 5 months when sats under 75% (course); 2 to 6 (Primer, ch. 119); 4 to 6 (ch. 105); 3 to 6 (ch. 107); sats **85 to 90%** (course), **80 to 85%** (ch. 119)",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 5, 12, 13; course slides, TSRA Primer, TSRA ch. 105, 107, 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the quoted ages and target saturations for the Fontan?",
+  "a": "- Course: **4 to 5 years**; Primer: 18 months to 4 years\n- TSRA ch. 105: 2 to 4 years LT, 3 to 4 years or about **15 kg** ECC; ch. 107: 24 to 48 months\n- Sats **90 to 95%** (course), 90 to 100% (ch. 119)",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 5, 12, 13; course slides, TSRA Primer, TSRA ch. 105, 107, 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the targets for a single-ventricle neonate and after Norwood?",
+  "a": "- Neonate, no systemic obstruction: sats **75 to 85%**; **band if above 80 to 85%**\n- After Norwood: PaO2 **35 to 45 mmHg**, SaO2 **75 to 85%**",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 12, 13; TSRA ch. 105, 119",
+  "tag": "number"
+ },
+ {
+  "q": "What are the target pCO2 and Glenn pressure after a Glenn, and what contraindicates it?",
+  "a": "- pCO2 about **50** (48 to 55)\n- Glenn pressure **12 to 15**\n- Contraindication: **more than moderate pulmonary hypertension**",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 5; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "What criteria make a patient eligible for Fontan completion?",
+  "a": "- Mean PA pressure **under 15 mmHg**; PVR **under 4 WU/m²** (TSRA ch. 107, checked; Choussat 1977 same)\n- Adequate PAs, competent AV valve, good ventricle\n- Recalled textbook figures (unchecked): TPG 6 to 8 or less, PVR under 2 to 3",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 12 TSRA ch. 107; Congenital 8 Atlas audit, TPG and 2-3 figure recalled",
+  "tag": "number"
+ },
+ {
+  "q": "What conduit size and fenestration are used for an extracardiac Fontan?",
+  "a": "- Conduit: **18 to 22 mm** (Primer); 18 or 20 (ch. 105); 16 to 20 (ch. 107)\n- Fenestration: **4 to 5 mm** (course); **3 mm punch** (ch. 105)",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 5, 12; TSRA Primer, TSRA ch. 105, 107",
+  "tag": "number"
+ },
+ {
+  "q": "What is the normal Fontan CVP, operative mortality and late PLE risk?",
+  "a": "- CVP **10 to 15 mmHg** (checked); failing over about 15 to 18 (recalled, unsourced)\n- Operative mortality about **1 to 2%** (ch. 105); about **5%** (ch. 107)\n- PLE up to **15%** (**50% dead at 5 years**); liver screen by **10 years**",
+  "sec": "Congenital: single ventricle, Glenn and Fontan",
+  "src": "Congenital 12 TSRA ch. 105; Congenital 8 Atlas audit",
+  "tag": "number"
+ },
+ {
+  "q": "What PGE1 doses are used to open and maintain the duct?",
+  "a": "- Range **0.001 to 0.4 microgram/kg/min**\n- Closed duct, severe cyanosis or shock: **0.1**\n- Fails to open: increase by **0.05 every 5 to 10 min up to 0.4**\n- Once open: about **0.01**, down to 0.001 with monitoring",
+  "sec": "Congenital: duct, prostaglandin and shunts",
+  "src": "Congenital 13; Aggarwal 2011",
+  "tag": "drug"
+ },
+ {
+  "q": "How is a PGE1 infusion prepared, and what are the target sats and side effects?",
+  "a": "- **500 microgram in 50 ml 5% dextrose**\n- Rate (ml/h) = 3 × kg × dose / mg in 50 ml (3 kg at 0.1 = **1.8 ml/h**)\n- Target sats **75 to 80%**\n- Side effects: **apnoea**, fever, hypotension",
+  "sec": "Congenital: duct, prostaglandin and shunts",
+  "src": "Congenital 13; Aggarwal 2011",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the pre-operative saturation and oxygen targets in HLHS?",
+  "a": "- Sats **75 to 85%**\n- **No added oxygen**",
+  "sec": "Congenital: duct, prostaglandin and shunts",
+  "src": "Congenital 5; course slides",
+  "tag": "number"
+ },
+ {
+  "q": "What modified BT shunt size and heparin dose are used in a neonate, and what predicts shunt failure?",
+  "a": "- Size about **3.5 to 4 mm** (memory); **5 mm** performed better than 4 and 3 mm (Yuan 2009)\n- Heparin **50 to 100 units/kg** off bypass (Primer); about **1 mg/kg** (Yuan)\n- Failure risk: weight **under 3 to 3.6 kg**, pulmonary atresia, small graft",
+  "sec": "Congenital: duct, prostaglandin and shunts",
+  "src": "Congenital 5; memory; Yuan 2009; TSRA Primer",
+  "tag": "technique"
+ },
+ {
+  "q": "What heparin, ACT, flow and protamine values are used for paediatric bypass?",
+  "a": "- Heparin **300 to 400 units/kg**, ACT **400 to 600 s**\n- Flow **75 to 150 ml/kg/min**\n- Protamine **3 to 4 mg/kg**",
+  "sec": "Congenital: duct, prostaglandin and shunts",
+  "src": "Congenital 5; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "What Z-score cut-offs are given for the mitral valve, transverse arch and tricuspid valve in PA-IVS?",
+  "a": "- Mitral valve area Z below **2.5 to 3.0** (as printed): very unlikely to be competent\n- Transverse arch Z below **−2**: sternotomy and extended arch repair (Atlas draft, not checked)\n- Tricuspid in PA-IVS: studies used minimum Z **−5 to −1** for \"favourable\"; **no agreed cut-off**",
+  "sec": "Congenital: Z-score cut-offs",
+  "src": "Congenital 10 TSRA ch. 102; FRCS Atlas draft; Congenital 11 Manhem review",
+  "tag": "number"
+ },
+ {
+  "q": "What aortic Z-score and ASI thresholds apply in Turner syndrome and HTAD (ESC 2024)?",
+  "a": "- Dilatation: Z **over 2**\n- HTAD referral: root/ascending Z **3 or more**\n- Turner (15 or over): ASI **over 23 mm/m²** or Z **over 3.5** with risk factors: surgery considered; Z **over 4** without",
+  "sec": "Congenital: Z-score cut-offs",
+  "src": "Cardiac 6; ESC 2024 aorta",
+  "tag": "number"
+ },
+ {
+  "q": "What are the mortality ranges of STAT categories 1 to 5?",
+  "a": "- **1**: 0.2 to 1.3%\n- **2**: 1.4 to 2.9%\n- **3**: 3.0 to 6.8%\n- **4**: 6.9 to 13.0%\n- **5**: 13.5 to 38.7%",
+  "sec": "Congenital: STAT and PRAiS",
+  "src": "Congenital 5; STAT 2020, STS list 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "Give example operations in STAT categories 1 to 3 with their scores.",
+  "a": "- **STAT 1**: ASD patch 0.1; VSD 0.2; coarctation end-to-end 0.2; ToF no ventriculotomy 0.3\n- **STAT 2**: Ross 0.4; Glenn 0.5; ToF transannular patch 0.5; extracardiac Fontan 0.6\n- **STAT 3**: arterial switch 0.8; complete AVSD 0.8; Rastelli 0.9",
+  "sec": "Congenital: STAT and PRAiS",
+  "src": "Congenital 5; STAT 2020, STS list 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "Give example operations in STAT categories 4 and 5 with their scores.",
+  "a": "- **STAT 4**: heart transplant 1.4; switch + VSD 1.4; modified BT 1.5; PA band 1.7; TAPVC 1.9; truncus 2.4\n- **STAT 5**: Norwood **4.0**; truncus + IAA **5.0**",
+  "sec": "Congenital: STAT and PRAiS",
+  "src": "Congenital 5; STAT 2020, STS list 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How do STAT 2009, STAT 2020 and RACHS-1 differ?",
+  "a": "- **STAT 2009**: score 0.1 to 5.0; 148 procedures; C-index about 0.78\n- **STAT 2020**: 235 operations; C-statistic 0.791 (score), 0.779 (category)\n- **RACHS-1**: 6 levels\n- STS list does not say whether example scores are 2009 or 2020 calibration",
+  "sec": "Congenital: STAT and PRAiS",
+  "src": "Congenital 5; O'Brien 2009; Jacobs 2021; Kansy 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the UK PRAiS2 model include and how well does it perform?",
+  "a": "- Predicts **30-day death**\n- Procedure, diagnosis, age, weight, univentricular heart, bypass, **4 comorbidity flags**\n- AUC **0.86** in test set\n- Comorbidity ORs: additional cardiac risk 2.20; acquired 1.99; severity of illness 1.75; congenital 1.52",
+  "sec": "Congenital: STAT and PRAiS",
+  "src": "Congenital 5; Rogers 2017; Brown 2017",
+  "tag": "classification"
+ }
+]

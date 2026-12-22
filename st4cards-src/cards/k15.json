@@ -1,0 +1,366 @@
+[
+ {
+  "q": "What are the microbiological major criteria for IE in the 2023 ESC modified criteria?",
+  "a": "- **1a**: typical organisms in **2 separate cultures** (oral streptococci, S. gallolyticus, HACEK, S. aureus, E. faecalis)\n- **1b**: organisms consistent with IE, continuously positive: **≥2 cultures >12 h apart**, or all of 3 or majority of ≥4 (first and last ≥1 h apart)\n- **1c**: single positive culture for **C. burnetii** or phase I IgG **>1:800**",
+  "sec": "Diagnostic criteria: 2023 ESC modified criteria and Duke-ISCVID 2023",
+  "src": "Cardiac 8; ESC 2023 Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "What counts as the imaging major criterion in ESC 2023 IE criteria, including for prosthetic valves?",
+  "a": "- Echo, cardiac CT, FDG-PET/CT(A) or WBC SPECT/CT lesions characteristic of IE\n- PVE: abnormal periprosthetic PET uptake is major **irrespective of time since surgery** (Atlas draft 'over 3 months' is wrong)\n- **New periprosthetic leak** is a major criterion",
+  "sec": "Diagnostic criteria: 2023 ESC modified criteria and Duke-ISCVID 2023",
+  "src": "Cardiac 8; ESC 2023 Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the minor criteria for IE in ESC 2023, and what is explicitly not minor?",
+  "a": "- Predisposition (incl. PWID)\n- Fever **>38°C**\n- Embolic/vascular (incl. imaging-only lesions, spondylodiscitis)\n- Immunological (GN, Osler, Roth, RF)\n- Microbiology not meeting major\nNot minor: **cerebral microbleeds** (50-60% of IE)",
+  "sec": "Diagnostic criteria: 2023 ESC modified criteria and Duke-ISCVID 2023",
+  "src": "Cardiac 8; ESC 2023 Table 10; AHA 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "How many criteria make definite and possible IE (ESC 2023), and how did the old modified Duke perform?",
+  "a": "- Definite: **2 major**; or **1 major + ≥3 minor**; or **5 minor**\n- Possible: **1 major + 1-2 minor**; or **3-4 minor**\n- Old modified Duke: sensitivity **80%**; missed **30%** of definite E. faecalis IE",
+  "sec": "Diagnostic criteria: 2023 ESC modified criteria and Duke-ISCVID 2023",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How does Duke-ISCVID 2023 differ from ESC 2023 criteria?",
+  "a": "- Molecular diagnostics (PCR, metagenomics) added to pathology\n- New major **surgical criterion**: operative inspection of the infected valve\n- Culture timing and separate venepuncture sites **no longer required**\n- 'Atypical' organisms count if in **≥3** cultures\n- Echo minor criteria removed; CIED is minor; WBC SPECT not a criterion",
+  "sec": "Diagnostic criteria: 2023 ESC modified criteria and Duke-ISCVID 2023",
+  "src": "Cardiac 8; AHA 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the performance of Duke-ISCVID 2023 compare with ESC 2023?",
+  "a": "- Similar sensitivity, **higher specificity** overall\n- Enterococcal bacteraemia: sensitivity **79% vs 74%**, specificity **55% vs 69%**",
+  "sec": "Diagnostic criteria: 2023 ESC modified criteria and Duke-ISCVID 2023",
+  "src": "Cardiac 8; AHA 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How should blood cultures be taken in suspected IE, and what if they are negative at 48 h?",
+  "a": "- At least **3 sets at 30-minute intervals** before antibiotics, **10 mL** each, peripheral vein\n- Culture negative at 48 h: consult microbiology; **serology, then PCR**",
+  "sec": "Work-up and imaging",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the ESC 2023 recommendations on TTE and TOE in suspected IE?",
+  "a": "- **TTE first** (I B)\n- TOE if TTE negative with suspicion, prosthetic valve or device (I B)\n- TOE **even if TTE positive** except isolated right-sided NVE with good TTE (I C)\n- Repeat within **5-7 days** if negative/inconclusive and suspicion high (I C); AHA 2026: within 1 week\n- Before oral switch: TOE when stable (I B); AHA 2026 within 2 days",
+  "sec": "Work-up and imaging",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "When are cardiac CTA and FDG-PET/CT recommended in IE (ESC 2023)?",
+  "a": "- Cardiac CTA: possible NVE (I B); paravalvular complications if echo inconclusive (I B); coronary assessment with aortic vegetation\n- FDG-PET/CT: possible **PVE (I B)**; possible CIED IE (IIb B)\n- PET in PVE: sensitivity **86%**, specificity **84%**; NVE sensitivity about **31%**",
+  "sec": "Work-up and imaging",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How sensitive are TTE and TOE for IE abscess, and what other imaging and tissue rules apply?",
+  "a": "- Abscess: TTE sensitivity **28%**, specificity 98%; 2D TOE **87%** and 95%\n- Brain/whole-body imaging: symptomatic (I B); screening asymptomatic (IIb B)\n- Intra-operative echo in **all IE surgery** (I C)\n- Valve tissue: sterile container, **no fixative**; pathology and microbiology (culture, histology, 16S/18S)",
+  "sec": "Work-up and imaging",
+  "src": "Cardiac 8; ESC 2023; Baltodano-Arellano 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How are emergency, urgent and non-urgent IE surgery defined (ESC 2023)?",
+  "a": "- Emergency: within **24 h**\n- Urgent: within **3-5 days** (Figure 11, after stroke: **48-72 h**)\n- Non-urgent: same admission",
+  "sec": "Indications and timing of surgery (left-sided, NVE and PVE)",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the heart failure indications for surgery in left-sided IE (ESC 2023)?",
+  "a": "- Severe acute regurgitation, obstruction or fistula with **refractory pulmonary oedema or cardiogenic shock**: **emergency, I B**\n- Severe regurgitation or obstruction with HF symptoms or poor haemodynamic tolerance: **urgent, I B**",
+  "sec": "Indications and timing of surgery (left-sided, NVE and PVE)",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the uncontrolled infection indications for IE surgery in ESC 2023, with classes?",
+  "a": "- Locally uncontrolled: abscess, false aneurysm, fistula, enlarging vegetation, prosthetic dehiscence, new AV block: **urgent, I B**\n- Fungi or multiresistant organisms: urgent or non-urgent by haemodynamics, **I C** (Atlas draft 'urgent' wrong)\n- Cultures positive **>1 week** or persistent sepsis: urgent, **IIa B** (Atlas draft 'I' wrong)\n- PVE with S. aureus or non-HACEK Gram-negatives: urgent, **IIa C**",
+  "sec": "Indications and timing of surgery (left-sided, NVE and PVE)",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the embolic (vegetation) indications for IE surgery in ESC 2023?",
+  "a": "All urgent:\n- Vegetation **≥10 mm after ≥1 embolic episode** despite antibiotics: **I B**\n- Vegetation ≥10 mm with another indication: **I C**\n- Aortic or mitral vegetation ≥10 mm, no severe dysfunction or embolism, low surgical risk: **IIb B**",
+  "sec": "Indications and timing of surgery (left-sided, NVE and PVE)",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What definitions and outcome figures does ESC 2023 give for septic shock, persistent infection and IE surgery?",
+  "a": "- Septic shock: vasopressor for MAP ≥65 mmHg and lactate **>2 mmol/L** without hypovolaemia; **5-10%**\n- Persistent infection: fever and positive cultures after **7 days** of appropriate treatment\n- Surgery survival advantage up to **20%** in first year; in-hospital mortality **10-20%**\n- Early PVE (≤6 months): new replacement, complete debridement (I C); complicated IE: Heart Valve Centre (I B)",
+  "sec": "Indications and timing of surgery (left-sided, NVE and PVE)",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What vegetation size thresholds matter in left-sided IE across ESC and AHA?",
+  "a": "- **≥10 mm**: ESC 2023 threshold for urgent surgery (with emboli I B; other indication I C; alone IIb B)\n- **>10 mm mobile**: AHA 2022 early surgery reasonable; AHA 2026 high re-embolism risk\n- **>15 mm** aortic/mitral alone: ESC 2015 urgent IIb C (older)\n- **>30 mm**: very high neurological risk; ESC 2015 IIa B (older)",
+  "sec": "Vegetation size thresholds",
+  "src": "Cardiac 8; ESC 2023; AHA 2022/2026; Sidik 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What vegetation sizes matter in right-sided and lead IE?",
+  "a": "- Tricuspid **>20 mm** residual after recurrent septic PE: surgery I C (ESC 2023); AHA 2026 and de Waha 2026: >2 cm\n- **≤20 mm** allows the 2-week right-sided MSSA regimen\n- Lead vegetation **>20 mm**: surgical extraction if aspiration unavailable or fails",
+  "sec": "Vegetation size thresholds",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How should vegetations be measured, and when is embolic risk highest?",
+  "a": "- Size = **maximal length**, on multiplanar reconstruction, not volume rendering\n- Best cut-off in one study: **17 mm (3D)** vs 15 mm (2D), accuracy 78% vs 65%\n- Risk highest **the day after starting antibiotics**; 10-20 times higher than at 2 weeks\n- Up to **50%** of emboli silent; embolic events 20-50%",
+  "sec": "Vegetation size thresholds",
+  "src": "Cardiac 8; ESC 2023; Baltodano-Arellano 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What did the EASE trial show?",
+  "a": "- NEJM 2012, **n=76**\n- Surgery **within 48 h** vs conventional\n- Death or embolism at 6 weeks **3% vs 23%**",
+  "sec": "Vegetation size thresholds",
+  "src": "Cardiac 8",
+  "tag": "trial"
+ },
+ {
+  "q": "What do AATS 2016 and AHA 2026 say about timing of IE surgery?",
+  "a": "- AATS 2016: operate within days once indicated (I); delay **≥3 weeks after intracranial haemorrhage** (IIa); recurrent emboli with persistent vegetation (IIa)\n- AHA 2026: early surgery within **48-72 h** unless major stroke or cerebral haemorrhage\n- AHA 2026: completing antibiotics before surgery **not required**; perioperative mortality **7-20%**",
+  "sec": "Other guidelines on indications and timing",
+  "src": "Cardiac 8; AATS 2016; AHA 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the AHA 2022 early surgery indications in PWID with IE, and what did ESC 2015 say on persistent bacteraemia?",
+  "a": "AHA 2022: HF, heart block, bacteraemia **5-7 days** on effective antibiotics, annular/aortic abscess, destructive lesions, recurrent emboli, mobile vegetation **>10 mm**, left-sided S. aureus, MDR or fungal\nPersistent bacteraemia beyond 5-7 days as I B is AATS 2016, not ESC 2015; ESC 2015 gave persistent positive cultures as urgent **IIa B**",
+  "sec": "Other guidelines on indications and timing",
+  "src": "Cardiac 8; AHA 2022; Sidik 2025 (corrected 24 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "After an ischaemic stroke or TIA in IE, when should you operate (ESC 2023 vs AHA 2026)?",
+  "a": "- TIA: **without delay** (I B)\n- Stroke, no coma, haemorrhage excluded, with HF/uncontrolled infection/abscess/high embolic risk: **without delay** (I B)\n- AHA 2026: embolic, unstable or high re-embolism risk urgent (<72 h); small infarct no deficit without delay; **major ischaemic stroke: delay ≥2 weeks, preferably 4**",
+  "sec": "Neurological complications and timing of surgery",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How long should IE surgery be delayed after intracranial haemorrhage?",
+  "a": "- ESC 2023: **>1 month** if possible (IIa C); with instability, urgent/emergency surgery considered (IIa C)\n- Favourable haemorrhage (volume **<30 mL** or NIHSS **<12**): urgent surgery (Fig 11)\n- AHA 2026: at least **2 weeks, preferably 4**\n- AATS 2016: **≥3 weeks**; course notes 3 (AATS) to 4 weeks (ESC)\n- Repeat CT/MRI 1-2 weeks after haemorrhage",
+  "sec": "Neurological complications and timing of surgery",
+  "src": "Cardiac 8; ESC 2023 Fig 11; AATS 2016",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is IE surgery inappropriate on neurological grounds, and what is the stance on thrombolysis?",
+  "a": "- Palliative: **GCS ≤4 or NIHSS >18**; AHA 2026: coma - surgery not appropriate\n- Thrombolysis **not recommended** (III C); AHA 2026: 20% higher mortality from haemorrhage\n- Thrombectomy may be considered (IIb C)",
+  "sec": "Neurological complications and timing of surgery",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the rates of cerebral complications in IE, and how are mycotic aneurysms handled?",
+  "a": "- Haemorrhagic conversion after surgery with prior stroke **2-7%**, mortality about **40%**\n- Symptomatic cerebrovascular complications up to **35%**, silent up to **80%**; microbleeds **do not postpone** surgery\n- Mycotic aneurysm: CTA sensitivity <5 mm **57%**, ≥5 mm 94%; **DSA gold standard**\n- Cardiac surgery same day as endovascular treatment; **≥2 weeks after clipping**",
+  "sec": "Neurological complications and timing of surgery",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "When should epicardial pacing wires be placed at IE surgery, and how is coronary anatomy assessed?",
+  "a": "- Epicardial pacing (IIa C): pre-op conduction abnormality, **S. aureus**, **root abscess**, tricuspid involvement or previous valve surgery; pacemaker in **12.8%** of 444 survivors\n- Aortic vegetation: **coronary CTA** (I B)\n- No aortic vegetation, high risk: invasive angiography (I C); emergency: none (IIa C)\n- High risk = men >40, post-menopausal women, ≥1 risk factor or known CAD",
+  "sec": "Other complications and operative points",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are splenic, spinal and renal complications of IE handled?",
+  "a": "- Spleen: infarcts about **20%**, abscess up to **5%**; splenectomy usually **before valve surgery**; vaccinate after\n- Spondylodiscitis **2-10%**: MRI or PET (I C); **>6 weeks** antibiotics for S. aureus, Candida or abscess; does not contraindicate urgent surgery\n- AKI almost **18%**; dialysis 6% (~40% mortality); does not delay surgery",
+  "sec": "Other complications and operative points",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "How should an extensive aortic root abscess in IE be reconstructed?",
+  "a": "- **Root replacement**; **allograft preferred** in experienced centres\n- **Patching cavities discouraged** (ESC 2023)\n- AATS: allograft or biological root preferred to prosthetic conduit (IIa)\n- Intervalvular fibrosa: complex reconstruction; pooled perioperative survival **84%**\n- Vasoplegia on CPB: noradrenaline, then vasopressin/terlipressin, **methylene blue** rescue",
+  "sec": "Other complications and operative points",
+  "src": "Cardiac 8; ESC 2023; AATS 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "When should a non-mechanical valve be chosen in IE surgery (ESC 2023)?",
+  "a": "- Recent **ischaemic stroke** or **intracranial bleeding**\n- Woman of childbearing age\n- Prolonged MCS likely\n- Age or frailty\n- Poor compliance",
+  "sec": "Other complications and operative points",
+  "src": "Cardiac 8; ESC 2023 Table 12",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the incidence and outcome figures for prosthetic valve endocarditis?",
+  "a": "- **1-6%** of recipients; 0.3-1.2% per patient-year; **20-30%** of all IE (31% EURO-ENDO)\n- Echo and cultures each about **60%** sensitive\n- In-hospital mortality **20-40%**\n- Only **73%** operated when indicated (EURO-ENDO)",
+  "sec": "Prosthetic valve and transcatheter valve endocarditis",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How is PVE managed by timing, and which cases can be treated conservatively?",
+  "a": "- Early PVE (**within 6 months**): repeat surgery, replacement and complete debridement (I C)\n- Empirical antibiotic tables: early <12 months, late ≥12 months\n- Conservative: **uncomplicated non-staphylococcal late PVE**\n- M. chimaera: heater-cooler units; presents months after surgery\n- Dehiscence >40% of annulus: severe regurgitation",
+  "sec": "Prosthetic valve and transcatheter valve endocarditis",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key figures for TAVI and TPVI endocarditis?",
+  "a": "TAVI IE:\n- **0.3-1.9 per 100 pt-years**; no vegetation on TOE in **38-60%**; no fever 13-20%\n- 30-day mortality 16-36%, 1-year 41-59%; surgery in about **20%**; enterococci lead\nTPVI IE:\n- 1.6-4.0 per 100 pt-years; new stenosis in a third to a half; surgical replacement 26-56%\nViV for healed IE: at least **1-3 months** and a negative TOE",
+  "sec": "Prosthetic valve and transcatheter valve endocarditis",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "number"
+ },
+ {
+  "q": "When should a cardiac device system be extracted in suspected infection (ESC 2023)?",
+  "a": "- Definite CIED IE: **complete extraction without delay** under empirical antibiotics (I B)\n- Valvular IE without lead involvement: consider (IIa C); AHA 2026: extraction preferred\n- Occult persisting Gram-positive bacteraemia or fungaemia: IIa C; Gram-negative IIb C\n- **Single positive culture only: do not remove** (III C)",
+  "sec": "Cardiac device (CIED) infection",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "How long are antibiotics given after CIED extraction?",
+  "a": "- No vegetation, non-S. aureus: **2 weeks** (IIb)\n- Vegetation or S. aureus: **4 weeks** (IIa)\n- Septic emboli or prosthetic valve: **6 weeks** (IIa)\n- Empirical cover: MRSA and Gram-negatives after ≥3 culture sets (I C)",
+  "sec": "Cardiac device (CIED) infection",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "When and how is a device reimplanted after CIED infection, and how are pacing-dependent patients bridged?",
+  "a": "- **Distant site**\n- Cultures negative **≥72 h** without vegetations or ghosts, or **≥2 weeks** if vegetations (I C)\n- Bridge: active-fixation lead via **internal jugular** to external box, up to **4-6 weeks**\n- WRAP-IT envelope: IIb B at reimplantation in high risk\n- FDG-PET caution if implanted <6 weeks ago",
+  "sec": "Cardiac device (CIED) infection",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What antibiotic prophylaxis is recommended at device implantation (ESC 2023)?",
+  "a": "- Cover **S. aureus** (I A), within **1 h** of incision\n- Flucloxacillin **1-2 g** or cefazolin **1-2 g** IV\n- Penicillin allergy: vancomycin **1-2 g** over 60-90 min",
+  "sec": "Cardiac device (CIED) infection",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC 2023 indications for surgery in right-sided IE?",
+  "a": "- **I B**: RV dysfunction from acute severe TR unresponsive to diuretics; persistent vegetation with respiratory failure needing ventilation after recurrent PE\n- **I C**: residual tricuspid vegetation **>20 mm** after recurrent septic PE; simultaneous left-heart involvement\n- **IIa C**: persistent bacteraemia/sepsis after **≥1 week** of antibiotics\n- Indications are separate: **any one is enough**; isolated vegetation is not an indication",
+  "sec": "Right-sided IE and people who inject drugs",
+  "src": "Cardiac 8; ESC 2023 Table 21",
+  "tag": "guideline"
+ },
+ {
+  "q": "How often is right-sided IE managed medically, and what are AHA 2026 surgical triggers?",
+  "a": "- About **90%** of right-sided IE managed medically; AHA 2022: only **5-40%** of non-complex cases operated\n- AHA 2026: persistent bacteraemia, septic emboli, lung abscess after **7 days**, vegetation **>2 cm**",
+  "sec": "Right-sided IE and people who inject drugs",
+  "src": "Cardiac 8; ESC 2023; AHA 2022/2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What surgical technique is preferred for tricuspid IE, and what is the debate over valvectomy?",
+  "a": "- **Repair over replacement** (IIa B); bioprosthesis usually\n- Prophylactic epicardial lead (IIa C); aspiration debulking in high risk (IIb C)\n- Valvectomy: **AHA 2022 not recommended**; ESC 2023, de Waha 2026, Luc 2019: **selected patients as first stage** - state both in a viva",
+  "sec": "Right-sided IE and people who inject drugs",
+  "src": "Cardiac 8; ESC 2023; Cardiac 2",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the ESC 2023 positions on recurrence, OPAT and addiction care in PWID with IE?",
+  "a": "- Recurrence markedly raised, especially **first 6 months** after surgery\n- Repeat operation: team decision with addiction treatment plan (AHA 2022)\n- OPAT **not recommended** (III C)\n- Addiction treatment after PWID-related IE: **I C**",
+  "sec": "Right-sided IE and people who inject drugs",
+  "src": "Cardiac 8; ESC 2023; AHA 2022",
+  "tag": "decision"
+ },
+ {
+  "q": "How long is antibiotic therapy for streptococcal IE (native vs prosthetic)?",
+  "a": "- General rule: NVE **2-6 weeks**; PVE **≥6 weeks**\n- Penicillin-susceptible oral strep/S. gallolyticus: NVE **4 weeks** (2 weeks + gentamicin if uncomplicated, normal renal function); PVE 6 weeks\n- Resistant strep: NVE 4 weeks + gentamicin 2; PVE 6 weeks + gentamicin 2",
+  "sec": "Antibiotic durations",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "How long is antibiotic therapy for staphylococcal IE (ESC 2023)?",
+  "a": "- MSSA NVE: **4-6 weeks, no aminoglycoside**\n- MRSA NVE: vancomycin 4-6 weeks\n- PVE (MSSA or MRSA): **≥6 weeks + rifampicin**, gentamicin 2 weeks\n- Uncomplicated right-sided MSSA: **2 weeks** oxacillin/cloxacillin, no gentamicin, no glycopeptide",
+  "sec": "Antibiotic durations",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "How long are antibiotics for enterococcal, HACEK, Gram-negative and Q fever IE?",
+  "a": "- Enterococci: **6 weeks** (ampicillin + ceftriaxone), or gentamicin 2 weeks if non-HLAR\n- HACEK: NVE 4, PVE 6 weeks\n- Non-HACEK Gram-negatives: **early surgery + 6 weeks**\n- Q fever **>18 months**; Brucella ≥3-6 months\n- AHA 2026: staph and enterococci 6 weeks; viridans strep native 4, prosthetic 6; AHA 2022 PWID: 6 weeks IV for all",
+  "sec": "Antibiotic durations",
+  "src": "Cardiac 8; ESC 2023; AHA 2022/2026",
+  "tag": "drug"
+ },
+ {
+  "q": "If the excised valve culture is positive, how is the antibiotic course counted?",
+  "a": "- Day 1 = first day of effective therapy (first negative culture), not day of surgery\n- **ESC 2023**: start a **new full course**\n- Course notes: restart full course from day of operation\n- **AHA 2026 (newer)**: does not change duration; finish 4-6 weeks counting pre-op days with **≥14 days after surgery**\n- Sidik 2025: six weeks after surgery",
+  "sec": "Antibiotic durations",
+  "src": "Cardiac 8; ESC 2023; AHA 2026; course notes; Sidik 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How are antibiotics handled for NVE replaced mid-treatment, a negative valve culture, and relapse?",
+  "a": "- NVE replaced during treatment: **continue the NVE regimen**\n- Course complete pre-op, valve culture negative: **no further antibiotics** (AHA 2026)\n- Staphylococcal NVE operated: stay on native monotherapy (AHA 2026)\n- Relapse: further 4-6 weeks IV, consider surgery; relapse **<6 months** same organism, reinfection usually >6 months",
+  "sec": "Antibiotic durations",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What criteria allow oral step-down in left-sided IE (ESC 2023)?",
+  "a": "- Organisms: streptococci, E. faecalis, S. aureus, CoNS\n- **≥10 days IV** and **≥7 days after surgery**\n- No fever >2 days; CRP **<25% of peak or <20 mg/L**; leucocytes **<15 x 10⁹/L**\n- BMI ≤40, normal GI absorption, TOE with no new surgical indication\n- OPAT or oral in left-sided IE: **IIa A**",
+  "sec": "Oral step-down and OPAT",
+  "src": "Cardiac 8; ESC 2023 Fig 9",
+  "tag": "decision"
+ },
+ {
+  "q": "Which patients are not suitable for OPAT in IE, and what did POET show?",
+  "a": "Not for OPAT (III C): highly difficult organisms, Child-Pugh B/C, severe CNS emboli, untreated large abscesses, valve complications needing surgery, **PWID**\nPOET: **400** patients; oral **non-inferior**; **80% of screened** were ineligible",
+  "sec": "Oral step-down and OPAT",
+  "src": "Cardiac 8; ESC 2023; AHA 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "Which patients are recommended IE prophylaxis before dental procedures (ESC 2023, adopted by SDCEP)?",
+  "a": "- Previous IE: **I B**\n- Surgical prosthetic valve or any repair material: I C\n- Transcatheter aortic or pulmonary valve: I C\n- Untreated cyanotic CHD; shunts, conduits; complete repair first 6 months (lifelong if residual shunt): I C\n- VAD: I C\n- Transcatheter mitral or tricuspid repair: **IIa C**",
+  "sec": "Prophylaxis",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which patients and procedures do not warrant IE prophylaxis, and how does ESC differ from NICE?",
+  "a": "- Moderate risk (rheumatic, degenerative, bicuspid, CIED, HCM): **not recommended**\n- Procedures: extractions, oral surgery, gingival or periapical manipulation (I B)\n- Non-dental invasive: may be considered (ESC); **NICE CG64: not routinely**\n- Chlorhexidine mouthwash: not as prophylaxis\n- CIED: not before dental, respiratory, GI or GU procedures",
+  "sec": "Prophylaxis",
+  "src": "Cardiac 8; ESC 2023; NICE CG64",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the single-dose dental prophylaxis regimen for adults (SDCEP)?",
+  "a": "- Oral, 30-60 min before: **amoxicillin 2 g** (or 3 g sachet); child 50 mg/kg max 2 g\n- Penicillin allergy oral: **clarithromycin 500 mg** or azithromycin 500 mg\n- IV at induction: amoxicillin 2 g\n- IV penicillin allergy: cefazolin 1 g, ceftriaxone 1 g, or clarithromycin 500 mg",
+  "sec": "Prophylaxis",
+  "src": "Cardiac 8; SDCEP, checked",
+  "tag": "drug"
+ },
+ {
+  "q": "Why was clindamycin dropped from IE prophylaxis, and what prophylaxis applies around valve surgery?",
+  "a": "- Clindamycin dropped (ESC 2023, AHA 2021): **adverse events, mainly C. difficile**\n- Eliminate dental sepsis **≥2 weeks** before (IIa C)\n- **S. aureus screening and decolonisation** of carriers (I A); systematic decolonisation without screening not recommended (III C)\n- Prophylaxis **24 h, no longer than 48 h** (IIa A, EACTS 2024)",
+  "sec": "Prophylaxis",
+  "src": "Cardiac 8; ESC 2023 (checked 25 Nov 2026); Cardiac 10; EACTS 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "What new consensus on tricuspid IE in PWID is flagged for checking?",
+  "a": "- **STS 2026 consensus** (Goldberg et al., Ann Thorac Surg, July 2026)\n- 75% agreement threshold; topics: vegetation size, organism, persistent bacteraemia, prosthetic infection, repair vs replacement vs removal, transcatheter debulking, ethics of recurrence\n- Statements not readable: **no numbers changed**",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS news page and index record only (statements not read)",
+  "tag": "guideline"
+ }
+]

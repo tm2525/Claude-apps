@@ -1,0 +1,730 @@
+[
+{
+"q": "What are the key epidemiological and anatomical features of pectus excavatum?",
+"a": "- Commonest chest wall deformity; **4:1 male**; costal cartilage overgrowth\n- Lower sternum depressed, often **rotated to the right**; manubrium and first two ribs spared\n- Worsens at puberty; **half** have scoliosis/kyphosis\n- Marfan, Noonan\n- Body image is the commonest reason for repair",
+"sec": "Pectus excavatum",
+"src": "ST4 notes, Thoracic 13 (no source line)",
+"tag": "anatomy"
+},
+{
+"q": "How is the Haller index calculated and what values are significant?",
+"a": "Transverse internal chest diameter ÷ shortest sternum-to-vertebra distance (CT).\n- Normal **≤2.5**\n- **≥3.25** significant",
+"sec": "Pectus excavatum",
+"src": "ST4 notes, Thoracic 13",
+"tag": "number"
+},
+{
+"q": "What do lung function and echo show in pectus excavatum?",
+"a": "- **Lung function:** mild–moderate restriction; reduced FVC with normal or high FEV1/FVC\n- **Echo:** RV compression and reduced filling; more mitral prolapse and arrhythmia",
+"sec": "Pectus excavatum",
+"src": "ST4 notes, Thoracic 13",
+"tag": "physiology"
+},
+{
+"q": "Compare the Nuss and modified Ravitch operations for pectus excavatum.",
+"a": "- **Nuss:** thoracoscopic retrosternal tunnel; convex bar passed and **rotated 180°**; fixed laterally; bar stays **2 years**; second bar in older patients; best before ~**14 years**\n- **Modified Ravitch:** subperichondrial resection of deformed cartilages, sternal wedge osteotomy, retrosternal bar; better for a **rotated sternum** and mixed excavatum/carinatum",
+"sec": "Pectus excavatum",
+"src": "ST4 notes, Thoracic 13",
+"tag": "technique"
+},
+{
+"q": "How do type 1 and type 2 pectus carinatum differ, and how is type 1 treated?",
+"a": "- **Type 1:** 10% of deformities; 4:1 male; lower sternum protrudes, often asymmetric. **Bracing first**; Ravitch-type repair **without a bar** if bracing fails\n- **Type 2 (Currarino-Silverman, pouter pigeon):** premature sterno-manubrial fusion, short sternum; linked to CHD and coarctation",
+"sec": "Pectus carinatum and other deformities",
+"src": "ST4 notes, Thoracic 13",
+"tag": "classification"
+},
+{
+"q": "What is Poland syndrome?",
+"a": "- Unilateral absence of pectoral muscles ± ribs, breast, syndactyly\n- **1 in 30,000**; subclavian vascular disruption\n- Repair mostly cosmetic; **rib aplasia** may need reconstruction to stop lung herniation",
+"sec": "Pectus carinatum and other deformities",
+"src": "ST4 notes, Thoracic 13",
+"tag": "classification"
+},
+{
+"q": "Describe cleft sternum, ectopia cordis and pentalogy of Cantrell.",
+"a": "- **Cleft sternum:** failed midline fusion; **>70%** other anomalies; repair in first months\n- **Ectopia cordis:** heart outside chest with intracardiac defects; staged repair\n- **Cantrell:** lower sternal defect, anterior diaphragm defect, pericardial defect, supra-umbilical wall defect, intracardiac anomaly",
+"sec": "Pectus carinatum and other deformities",
+"src": "ST4 notes, Thoracic 13",
+"tag": "classification"
+},
+{
+"q": "What are Jeune and Jarcho-Levin syndromes?",
+"a": "- **Jeune:** narrow bell-shaped chest, short horizontal ribs – thoracic insufficiency\n- **Jarcho-Levin:** short vertebral bodies, crowded ribs, crab-like chest",
+"sec": "Pectus carinatum and other deformities",
+"src": "ST4 notes, Thoracic 13",
+"tag": "classification"
+},
+{
+"q": "How should a chest wall tumour be worked up and biopsied?",
+"a": "- <1% of thoracic tumours; pain and rapid growth suggest malignancy; mean age ~40 for malignant\n- CT or MRI for extent; **PET-CT** for sarcoma staging; bloods incl. ALP\n- Biopsy the **most PET-avid site** (core or incision), placed so the **tract can be excised** with the tumour\n- **Repeat a negative core biopsy**",
+"sec": "Chest wall tumours",
+"src": "ST4 notes, Thoracic 13",
+"tag": "decision"
+},
+{
+"q": "What are the features and treatment of chest wall chondrosarcoma?",
+"a": "- **Commonest primary malignancy (35%)**; 80% ribs, 20% sternum\n- Lobulated medullary mass with cortical destruction\n- Biopsy cannot reliably separate from chondroma\n- Wide excision: **2 cm margin low grade, 4 cm high grade**; chemo for high grade",
+"sec": "Chest wall tumours",
+"src": "ST4 notes, Thoracic 13",
+"tag": "number"
+},
+{
+"q": "Compare osteosarcoma and Ewing sarcoma of the chest wall.",
+"a": "- **Osteosarcoma:** peaks 10–25 and >40; raised ALP; **sunburst, Codman triangle**; post-RT after ~10 y. **Neoadjuvant chemo then resection**; RT ineffective\n- **Ewing:** age 5–30; fever, raised ESR; **onion-peel**; needs marrow aspirate. Neoadjuvant chemo, then wide excision of **whole rib with rib above and below** ± RT",
+"sec": "Chest wall tumours",
+"src": "ST4 notes, Thoracic 13",
+"tag": "classification"
+},
+{
+"q": "How are plasmacytoma, lymphoma and soft tissue sarcoma of the chest wall managed?",
+"a": "- **Plasmacytoma (3%):** older men; lytic; marrow + Bence Jones; **radiotherapy**, surgery only if refractory\n- **Lymphoma** (DLBCL, immunosuppressed): chemo + RT; surgery for diagnosis only\n- **Soft tissue sarcoma:** wide excision **with biopsy site**; RT for positive margins or **>5 cm**",
+"sec": "Chest wall tumours",
+"src": "ST4 notes, Thoracic 13",
+"tag": "decision"
+},
+{
+"q": "What are the benign chest wall tumours and how are they treated?",
+"a": "- **Chondroma:** commonest benign; anterior costochondral junction; wide excision **2 cm** (cannot be told from chondrosarcoma)\n- **Fibrous dysplasia:** young adults, posterior ribs; simple excision\n- **Desmoid:** women 4th–5th decade; Gardner/FAP; **2–4 cm margins**; recurs **25–50%**; RT for positive margins\n- **Osteochondroma:** young, metaphysis; resection",
+"sec": "Chest wall tumours",
+"src": "ST4 notes, Thoracic 13",
+"tag": "classification"
+},
+{
+"q": "When does a chest wall defect need skeletal reconstruction, and with what?",
+"a": "- **None:** defect **<5 cm**, or under the scapula\n- **Reconstruct:** **>5 cm**, **four or more ribs**, or sternum\n- Synthetic mesh on heavy non-absorbable sutures ± metal struts; avoid synthetic in contaminated field\n- Cover: latissimus, pectoralis major or rectus flap (esp. irradiated)\n- MD Anderson >1,000: rigid = flexible pulmonary complications; rate rose with each rib",
+"sec": "Chest wall tumours",
+"src": "ST4 notes, Thoracic 13",
+"tag": "decision"
+},
+{
+"q": "What are the levels of the diaphragmatic openings, its nerve and blood supply, and the crura?",
+"a": "- Caval **T8**; oesophageal **T10**; aortic **T12** (azygos, thoracic duct)\n- Phrenic C3–C5 (motor and sensory)\n- Inferior phrenic arteries on abdominal surface (at risk in thoracic approaches)\n- Crura: right L1–L4, left L1–L2; most of inspiratory work and external oesophageal sphincter",
+"sec": "Diaphragm: anatomy",
+"src": "ST4 notes, Thoracic 13",
+"tag": "anatomy"
+},
+{
+"q": "How is a congenital Bochdalek hernia managed, and what predicts poor survival?",
+"a": "- Posterolateral; **90%** of congenital hernias; **>90% left**; lung hypoplasia + PH\n- Decompress gut, support ventilation, **avoid NIV**; repair through the abdomen **after stabilisation**, primary or patch\n- Fetal **lung-to-head ratio <1.4** at 22–27 weeks predicts poor survival",
+"sec": "Diaphragmatic hernia and rupture",
+"src": "ST4 notes, Thoracic 13",
+"tag": "decision"
+},
+{
+"q": "How are Morgagni hernias and blunt diaphragmatic rupture managed?",
+"a": "- **Morgagni (R)/Larrey (L):** retrosternal, <4%, usually silent; repair when found: reduce, excise sac, mesh\n- **Blunt rupture:** **1–8%** of blunt trauma admissions; **75% left**; posterolateral radial tear; stomach herniates most; CT limited sensitivity; repair\n- Penetrating left thoraco-abdominal: **laparoscopy**\n- Chronic: laparoscopic/thoracoscopic tension-free repair",
+"sec": "Diaphragmatic hernia and rupture",
+"src": "ST4 notes, Thoracic 13",
+"tag": "decision"
+},
+{
+"q": "What causes diaphragmatic paralysis and how does it present?",
+"a": "- Causes: trauma/traction; iatrogenic (cardiac surgery, atrial ablation); compression by tumour/aneurysm; neurological disease; neuralgic amyotrophy; often idiopathic if unilateral\n- **Half** of unilateral cases asymptomatic\n- **Bilateral:** orthopnoea, often mistaken for heart failure",
+"sec": "Paralysis, eventration and plication",
+"src": "ST4 notes, Thoracic 13",
+"tag": "complication"
+},
+{
+"q": "How is diaphragmatic paralysis diagnosed?",
+"a": "- **Sniff test** (fluoroscopy/US): paradoxical upward movement\n- **Supine spirometry:** VC falls **>10%** lying down\n- **Phrenic EMG:** most specific; detects bilateral disease",
+"sec": "Paralysis, eventration and plication",
+"src": "ST4 notes, Thoracic 13",
+"tag": "decision"
+},
+{
+"q": "How is symptomatic diaphragmatic paralysis or eventration treated?",
+"a": "- Observe **1–2 years** for recovery if symptoms allow\n- **Thoracoscopic plication** of the central tendon with pledgeted non-absorbable sutures\n- Raises resting lung volume and compliance; helps ventilator weaning in bilateral disease\n- Eventration investigated and plicated the same way",
+"sec": "Paralysis, eventration and plication",
+"src": "ST4 notes, Thoracic 13",
+"tag": "technique"
+},
+{
+"q": "What are the commonest diaphragmatic tumours and how are defects reconstructed?",
+"a": "- Most benign cysts; **lipoma** commonest solid; **rhabdomyosarcoma** commonest primary malignancy\n- Wide margin excision\n- Small defects: pledgeted horizontal mattress\n- Large: **PTFE or muscle flap**, keeping the **left crus** to anchor the patch",
+"sec": "Diaphragm tumours and reconstruction",
+"src": "ST4 notes, Thoracic 13",
+"tag": "technique"
+},
+{
+"q": "What is a porous diaphragm and what does it cause?",
+"a": "Pores in the tendinous part pass fluid or air into the chest:\n- **Meigs syndrome**\n- Tension pneumothorax during laparoscopy\n- **Catamenial pneumothorax**\n\nClose them when found.",
+"sec": "Diaphragm tumours and reconstruction",
+"src": "ST4 notes, Thoracic 13",
+"tag": "anatomy"
+},
+{
+"q": "What are the five quick viva numbers for chest wall and diaphragm?",
+"a": "- Haller index **3.25**\n- Chondrosarcoma margins **2 cm low grade, 4 cm high grade**\n- Reconstruct at **5 cm or four ribs**\n- Openings **T8, T10, T12**\n- Paralysis: sniff test, supine VC, plication",
+"sec": "Viva points",
+"src": "ST4 notes, Thoracic 13",
+"tag": "viva"
+},
+{
+"q": "What is the physiological prerequisite for diaphragm pacing?",
+"a": "- Intact **phrenic nerve and muscle** (diaphragm has individual motor innervation, no syncytium)\n- Lesion must be **above the phrenic motor neurones (C3–C5)** – lower motor neurone integrity matters\n- Restores inspiration only, **no cough**: most keep a tracheostomy and back-up ventilator",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes, J Thorac Dis 2016; TSRA ch. 29; SCIRE 2025",
+"tag": "physiology"
+},
+{
+"q": "What are the indications for diaphragm pacing and who should not have it?",
+"a": "- **Validated:** high cervical injury **C2 or above**, ventilator-dependent, phrenics intact; central hypoventilation (congenital Ondine's or acquired; often sleep only)\n- **C3–C5 injury:** usually not (motor neurones lost); consider nerve transfer\n- One phrenic only: unilateral + intercostal stimulation\n- **MND/ALS: do not use** (two RCTs showed shorter survival)",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes 2016; SCIRE; NICE IPG593",
+"tag": "decision"
+},
+{
+"q": "How are patients assessed before diaphragm pacing?",
+"a": "- Confirm definitive loss of breathing and persistent phrenic function (cervical/transcranial magnetic stimulation)\n- Don't implant early in temporarily ventilated patients\n- Phrenic conduction + **fluoroscopy/US**; aim **≥4 cm descent** in an adult\n- Implant about **12 months** after injury (Paris: ≥1 year, neurologically stable)\n- MDT selection (NICE IPG762)",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes 2016; Jarosz 2012; NICE IPG762",
+"tag": "decision"
+},
+{
+"q": "What are the contraindications to diaphragm pacing?",
+"a": "- Non-functional phrenic nerves\n- No diaphragm contraction despite conducting nerve (irreversible amyotrophy)\n- Significant lung, chest wall or primary muscle disease\n- Major malnutrition\n- Unrealistic expectations",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes 2016; Jarosz 2012",
+"tag": "decision"
+},
+{
+"q": "Compare thoracic phrenic nerve pacing with laparoscopic intramuscular diaphragm pacing.",
+"a": "- **Phrenic (thoracic):** electrode around each phrenic mid-mediastinum via bilateral ~4 cm mini-thoracotomy/VATS, DLT, **no neuromuscular block**; RF receiver under chest skin; fully implanted; nerve handling risks injury, costlier\n- **Intramuscular (laparoscopic):** hook electrodes at motor points by mapping; often day case; wires to external 4-channel stimulator (5–20 mA); ~**38% cheaper**; shoulder (C4) pain\n- Cervical approach abandoned",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes 2016; Jarosz 2012",
+"tag": "technique"
+},
+{
+"q": "How is the diaphragm conditioned after pacer implantation?",
+"a": "- Start **≥2 weeks** after surgery, supervised\n- ~**5 min per waking hour** in week 1, build to continuous daytime, then sleep\n- Reduce ventilator acidosis first\n- Tidal volume ~15% above basal (5–7 ml/kg); more stimulation sitting\n- 4 h continuous: <1 week in young short-term ventilated; up to 4 weeks older; >65 up to 21 weeks\n- Continuous low-frequency patterns limit fatigue",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Jarosz 2012; SCIRE; Le Pimpec-Barthes 2016",
+"tag": "technique"
+},
+{
+"q": "What are the outcomes of diaphragm pacing?",
+"a": "- Thoracic pooled: effective stimulation **82–90%**; weaning **72–96%**\n- Paris 20 pts: 16 fully, 2 partly weaned\n- Laparoscopic FDA SCI trial: **96%** weaned\n- Phrenic pacing vs ventilation: survival **74% vs 44%** over 10 y (Romero 2012; non-randomised)\n- Congenital hypoventilation: 73% decannulated\n- Better speech, smell, mobility; device cost recovered <1 year",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes 2016; SCIRE; NICE IPG792 overview",
+"tag": "number"
+},
+{
+"q": "What are the complications of diaphragm pacing?",
+"a": "- Phrenic injury **7.2%** (1988; irreversible 4.9%), now near zero; <0.2% in device database\n- Revision **27%** within 5 y (Hirschfeld 2022); mean implant life 6.5 y\n- Electrode/receiver failure ~3–5.9%; infection ~**3%** (usually remove system)\n- Capnothorax **42%** after laparoscopic implant (benign)\n- **Upper airway obstruction in sleep:** keep trache open at night",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "Le Pimpec-Barthes 2016; Jarosz 2012; SCIRE",
+"tag": "complication"
+},
+{
+"q": "What did DiPALS and RespiStimALS show about diaphragm pacing in motor neurone disease?",
+"a": "- **DiPALS** (UK, 74, NIV + NeuRx vs NIV): median survival **11.0 vs 22.5 months**, HR **2.27**, p=0.009; AEs 5.9 vs 2.5/person-year; no QoL gain\n- **RespiStimALS** (France, sham-controlled, 74): NIV-free survival **6.0 vs 8.8 months**, HR **1.96**; stopped early; deaths 18/37 vs 7/37\n- **NICE IPG593: do not use** in MND",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "DiPALS Lancet Neurol 2015; RespiStimALS 2016 (abstracts only); NICE IPG593",
+"tag": "trial"
+},
+{
+"q": "What is the UK NICE position on diaphragm pacing for high cord injury?",
+"a": "- **IPG762** (intramuscular, May 2023): **special arrangements** for governance, consent, audit; MDT selection; experienced surgeons; MHRA Yellow Card; limited evidence, may improve QoL; concerns: electrode site infection, pneumonia\n- **IPG792** (phrenic nerve pacing): evidence four small non-randomised comparisons + device database\n- **IPG593** (MND): do not use",
+"sec": "Diaphragm pacing: indications, assessment, technique and outcomes",
+"src": "NICE IPG762, IPG593; IPG792 overview (final recs not read)",
+"tag": "guideline"
+},
+{
+"q": "What are the features of primary diaphragm tumours, and how common is secondary involvement?",
+"a": "- Rare; **90% mesenchymal, 10% neurogenic**; benign cysts commonest; lipoma commonest solid; rhabdomyosarcoma commonest primary malignancy\n- Surgical series (18 pts): median age 58, mostly asymptomatic, at diaphragm angle, all benign, 12/18 direct suture\n- **Secondary involvement far commoner**: lung cancer, mesothelioma, chest wall tumours, sarcoma, metastases; endometrial/ovarian deposits",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "TSRA ch. 29; Thorac Cancer 2021 (abstract only); Solli 2017",
+"tag": "classification"
+},
+{
+"q": "What anatomy of the phrenic nerve and diaphragmatic blood supply matters at resection?",
+"a": "- Each phrenic (C3–5, mostly **C4**) is the only motor supply to its hemidiaphragm; right enters via caval opening, left pierces the dome\n- Branches radiate across the **inferior (abdominal) surface**\n- Arteries: inferior phrenics on abdominal surface; lower 5 intercostals and subcostal at margins; superior phrenic, musculophrenic, pericardiophrenic\n- Easily injured from the chest; central pleura phrenic (shoulder-tip pain), periphery intercostal",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Radiopaedia; Hamada 2025; TSRA ch. 29",
+"tag": "anatomy"
+},
+{
+"q": "How is the diaphragm approached and divided at resection?",
+"a": "- Mostly from the chest; **right-sided lesions via right thoracotomy** (liver blocks abdomen)\n- Thoracotomy 6th/7th space; hemi-clamshell for large; scopes to inspect both cavities\n- Diathermy or staplers; protect phrenic artery and nerve branches\n- Tailor phrenotomy to margin\n- **Stay sutures on the edges** as you cut so they don't retract\n- Tension looks less than it is under paralysis",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Solli 2017; TSRA ch. 29",
+"tag": "technique"
+},
+{
+"q": "How do you choose between primary closure, prosthesis and autologous repair after diaphragm resection?",
+"a": "- **Small, tension-free:** interrupted pledgeted horizontal mattress, non-absorbable (No. 0–2)\n- **Anything more:** prosthesis – \"even a small prosthesis\" remodels better than a tight repair\n- **Total hemidiaphragm:** fix to ribs laterally, crus posteriorly, pericardium medially\n- **Infected/irradiated/very large:** reversed latissimus, TRAM, external oblique or rectus flap",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Solli 2017; TSRA ch. 29",
+"tag": "decision"
+},
+{
+"q": "What are the side-specific risks of diaphragm patch repair and how are they avoided?",
+"a": "- **Left:** dehiscence and herniation **5–7.6%**, usually technical; keep a **1–2 cm crural rim** over the gastric incisura; or L-shaped titanium plate to T9–T10 and costal arch (~15 min extra)\n- **Right:** liver supports patch, herniation very rare; **notch the mesh at the IVC**\n- Position: lower and tauter than native dome; some set at native level for adjuvant RT",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Solli 2017 (citing Sugarbaker, Rea, Schiavon); TSRA ch. 29",
+"tag": "technique"
+},
+{
+"q": "What materials are used for diaphragm replacement?",
+"a": "- **PTFE / dual-surface PTFE (DualMesh):** usual after EPP; strong, impermeable; one side ingrowth, other limits adhesion\n- Polyester, polypropylene: now rarely used\n- Knitted 3D polyester: permeable\n- **Biological:** bovine pericardium, porcine/human acellular dermis – less experience\n- **Autologous:** latissimus, TRAM, external oblique, rectus – for infected/irradiated fields",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Solli 2017",
+"tag": "technique"
+},
+{
+"q": "What is the pedicled diaphragmatic flap used for?",
+"a": "Buttress for oesophageal perforations and anastomotic leaks, **bronchial stumps** after pneumonectomy, early BPF and pericardial defects.\n\nThick, well vascularised, resists infection, reaches any part of the chest without torsion, no change of position.",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Solli 2017",
+"tag": "technique"
+},
+{
+"q": "What happens when the phrenic nerve is sacrificed with a tumour, and how can it be reconstructed?",
+"a": "- Unilateral loss cuts sitting FVC ~**30%**; may worsen myasthenia after thymectomy\n- Plication (irreversible, may fade) or **immediate reconstruction** (distal nerve atrophies within ~1 year)\n- Direct suture under magnification or interposition graft (**7th/8th intercostal nerve** or sural)\n- Only **10** immediate reconstructions published; recovery weeks to a year",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Hamada, Mediastinum 2025",
+"tag": "technique"
+},
+{
+"q": "What does the evidence show about diaphragmatic stripping versus full-thickness resection?",
+"a": "Cytoreductive surgery meta-analysis (10 studies, 1,325):\n- Stripping: fewer effusions (**OR 0.47**), pneumothoraces (OR 0.52), Clavien ≥3 (OR 0.43)\n- No difference in 90-day mortality or subphrenic abscess\n- Very low to moderate certainty",
+"sec": "Diaphragm tumours, resection and replacement",
+"src": "Stylianidi, Langenbecks Arch Surg 2025",
+"tag": "trial"
+},
+{
+"q": "What does TSRA ch. 27 and 118 add to the chest wall reconstruction pathway?",
+"a": "- **Sternal involvement alone** is an indication for reconstruction, whatever the size\n- Irradiated beds/osteoradionecrosis: plan flaps with plastics\n- **Infected sternum:** debride, NPWT, delayed closure with myocutaneous/omental flap; omentum if prosthetic graft infected\n- Prevent: exact midline sternotomy, haemostasis, glucose control, plating or **Robicsek weave** in high risk",
+"sec": "Chest wall reconstruction: decision pathway, and gaps still to fill",
+"src": "TSRA ch. 27 (Schumer, Blackmon); TSRA ch. 118",
+"tag": "decision"
+},
+{
+"q": "When should the chest wall skeleton be reconstructed, by defect size and site?",
+"a": "- **<5 cm:** soft tissue only\n- **>5 cm or >4 ribs**, esp. anterolateral: skeletal (herniation, paradox)\n- Anterior/lateral >4–5 cm: rigid \"usually mandatory\"; lateral ≤5–6 cm can use flap or soft mesh\n- **Apicoposterior under scapula up to ~10 cm:** often none\n- **Posterior below 4th rib:** reconstruct (scapular tip catches)\n- Partial sternum <1/3: rigid may not be needed\n- No agreed guideline",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Sanna 2017; Colella 2022; Girotti 2023",
+"tag": "decision"
+},
+{
+"q": "What are the pros and cons of mesh, PTFE and biological materials for chest wall reconstruction?",
+"a": "- **Polypropylene/polyester:** infection **10–25%**, removal ~10%\n- **PTFE (2 mm):** watertight, flexible; **absolutely contraindicated if infected**; if infected but not septic, removal can wait **6–8 weeks**\n- **Vicryl:** for infection; no lasting support\n- **Biological:** can lie on viscera, resists infection; not rigid; costly (porcine series infection 27%)",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Sanna 2017; Girotti 2023",
+"tag": "technique"
+},
+{
+"q": "What are the characteristics of methyl methacrylate sandwich and titanium systems in chest wall reconstruction?",
+"a": "- **MMA sandwich:** MMA between two mesh layers; impermeable (seroma, infection), too rigid, can fracture; wound complications **10–20%** at 90 d, removal ~5%; \"somewhat outdated\" for sternum; Girotti rib-like modification cut wound complications ~30% → 10%\n- **Titanium** (STRATOS, MatrixRIB): bicortical screws ≥3 each side; bar fracture **0–11%**; MRI-compatible\n- Allograft: revascularises, resists infection",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Sanna 2017; Girotti 2023; Aranda 2024",
+"tag": "technique"
+},
+{
+"q": "What does the evidence show about rigid versus non-rigid chest wall reconstruction?",
+"a": "- **Weyant 2006** (262): mortality 3.8%; **defect size** strongest predictor of complications\n- **MD Anderson** >1,000: no difference; odds rose with each rib\n- **Spicer 2016** (427): no difference; complications tracked extent of resection\n- **Kilic 2006:** more paradox with PTFE than MMA\n- Viva: **no material proven better**; extent of resection drives pulmonary complications; overall 24–46%",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Weyant 2006 (abstract); TSRA ch. 27; Colella 2022; Girotti 2023",
+"tag": "trial"
+},
+{
+"q": "What are the blood supply and best uses of the pectoralis major and latissimus dorsi flaps?",
+"a": "- **Pectoralis major:** thoracoacromial (dominant) + 6th IC perforators from IMA; **sternal and anterosuperior** defects; reaches xiphoid; keep the other side for future resection\n- **Latissimus dorsi:** thoracodorsal; \"workhorse\" for anterolateral, lateral, posterior and intrathoracic (via 2nd/3rd rib window); up to 195 cm² (men); seroma up to **79%**",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Sanna 2017; Girotti 2023",
+"tag": "anatomy"
+},
+{
+"q": "When are rectus abdominis, omentum and free flaps used for chest wall cover?",
+"a": "- **VRAM:** long vertical defects, total sternectomy\n- **TRAM:** anterolateral up to ~40 cm; abdominal hernia ~13%\n- **Omentum:** fallback for anterior defects when other flaps fail; skin graft on top\n- **Free flaps:** local muscles resected/irradiated; IMA recipients anteriorly, thoracodorsal laterally",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Sanna 2017; Girotti 2023",
+"tag": "technique"
+},
+{
+"q": "What did Arnold and Pairolero's 500 chest wall reconstructions show?",
+"a": "- Indications: 275 tumours, 142 infected sternotomies, 119 radiation necrosis\n- Flaps: pectoralis major 355, latissimus 141, omentum 51\n- Skeletal: PTFE 116, polypropylene 55\n- Average **2.3 operations**, 21 days\n- **83.1%** healed and symptom-free",
+"sec": "Chest wall reconstruction: materials, rigid against non-rigid evidence, and flap choice by site",
+"src": "Arnold and Pairolero, Plast Reconstr Surg 1996 (abstract only)",
+"tag": "trial"
+},
+{
+"q": "What are the indications for sternal resection?",
+"a": "- Primary malignancy: chondrosarcoma (RT/chemo-insensitive, resection only cure), osteosarcoma\n- Metastases ~**15%** of sternal tumours; **breast** commonest\n- Radiation necrosis: debride, vascularised flaps, **avoid mesh**\n- Sternoclavicular joint infection failing conservative treatment\n- Work-up: frailty ≥4 is high risk; CT unreliable for depth; PET blooming",
+"sec": "Sternal resection and reconstruction, and reoperation on the chest wall",
+"src": "Aranda, J Thorac Dis 2024",
+"tag": "decision"
+},
+{
+"q": "What margin is needed in sternal resection and how is the sternum reconstructed?",
+"a": "- R0 with margin **≥3 cm**; **do not spare the posterior cortex**; R1 acceptable next to vital structures + RT\n- Elliptical incision taking tumour, biopsy track, skin\n- **Partial (<1/3):** pectoralis advancement, rigid not essential\n- **Subtotal/total:** rigid in most (85%): titanium (Stratos, Sternalock, MatrixRIB), MMA sandwich, allograft\n- Mesh needs muscle cover",
+"sec": "Sternal resection and reconstruction, and reoperation on the chest wall",
+"src": "Aranda, J Thorac Dis 2024",
+"tag": "technique"
+},
+{
+"q": "How is a sternoclavicular joint infection resected?",
+"a": "- **Inverted L incision**; debride ± NPWT\n- Extensive: resect half the manubrium with costal cartilage and medial first rib (± 2nd/3rd)\n- **Ipsilateral pectoralis flap**\n- Shoulder may destabilise; one author reported full mobility at 3 months without clavicle reconstruction",
+"sec": "Sternal resection and reconstruction, and reoperation on the chest wall",
+"src": "Aranda, J Thorac Dis 2024",
+"tag": "technique"
+},
+{
+"q": "What are the outcomes after sternal resection?",
+"a": "- Respiratory complications **1.1–24.4%**; paradox in **100%** unreconstructed vs **5.7%** reconstructed\n- Mortality 0–7%\n- Primary tumours (Marulli 89): OS **67% at 5 y, 58% at 10 y**; **R0** main prognostic factor\n- Breast metastases: 20–50% at 5 y with R0; others <40% at 36 months, none at 5 y",
+"sec": "Sternal resection and reconstruction, and reoperation on the chest wall",
+"src": "Aranda, J Thorac Dis 2024",
+"tag": "number"
+},
+{
+"q": "Why are peripheral circumferential diaphragm incisions preferred to radial ones?",
+"a": "- Phrenic branches (anterior, lateral, posterior) **radiate outwards** on the inferior surface\n- **Circumferential** a few cm in from costal attachment runs parallel to branch ends (inference); TAAA repair leaves **3–4 cm rim**\n- **Radial** to the hiatus crosses branches → paralysis, respiratory failure\n- Accessory phrenic nerves in **20–30%**",
+"sec": "Opening the diaphragm: circumferential against radial incisions and the phrenic branches",
+"src": "Chiesa 2009; de la Cruz/Coselli 2012; Radiopaedia; Whiteley 2021",
+"tag": "anatomy"
+},
+{
+"q": "What did Gambardella 2021 show about diaphragm preservation in extent I TAAA repair?",
+"a": "325 patients, propensity matched: tracheostomy **4.0% vs 13.1%** with thoracophrenolaparotomy (p=0.035); thoracophrenolaparotomy independent predictor (**OR 3.66**).\n\nCoselli closure: continuous No. 1 polypropylene crus to costal margin, tied to the fascia suture.",
+"sec": "Opening the diaphragm: circumferential against radial incisions and the phrenic branches",
+"src": "Gambardella, Ann Thorac Surg 2021 (abstract only); Coselli 2012",
+"tag": "trial"
+},
+{
+"q": "Where is the phrenic nerve at risk in thoracic surgery and when should a phrenic palsy be treated?",
+"a": "- At risk: stapling the **horizontal fissure**, left **station 6** dissection, thymectomy (high BMI)\n- In thoracic surgery prefer a peripheral cut parallel to the chest wall\n- Whiteley: **no intervention within 18 months** of the first radiological sign (recovery possible); plication for symptoms",
+"sec": "Opening the diaphragm: circumferential against radial incisions and the phrenic branches",
+"src": "Whiteley, Shanghai Chest 2021",
+"tag": "complication"
+},
+{
+"q": "What did Ozaniak's series show about primary versus recurrent chest wall sarcoma resection?",
+"a": "- R0: primary 10/10; recurrent 11/12\n- Stay **13.4 vs 23.9 days**; later relapse 40% vs 58%\n- **54.6%** of STS needed re-resection – blamed on poor guideline adherence outside reference centres\n- Commonest serious complication: deep wound infection; prolonged antibiotics did not help",
+"sec": "Repeat chest wall resection: what the open literature adds",
+"src": "Ozaniak, J Thorac Dis 2024 (full text via extraction tool)",
+"tag": "trial"
+},
+{
+"q": "What lessons does the De Iaco staged resection case teach about recurrent chondrosarcoma?",
+"a": "- Seven operations over 22 years; alive, disease-free, FEV1 77%\n- Staged resections stabilising the cage probably lower acute respiratory risk\n- Late relapse after wide margins suggests **intramedullary spread**: take a recurrent rib back to its **vertebral joint**\n- **The first operation decides survival**\n- First-rib histology initially misread as benign",
+"sec": "Repeat chest wall resection: what the open literature adds",
+"src": "De Iaco, Curr Chall Thorac Surg 2020 (single case)",
+"tag": "viva"
+},
+{
+"q": "What is the viva summary for redo chest wall sarcoma surgery?",
+"a": "- **Refer to a sarcoma centre before the first cut**; non-radical first excision → re-resection with more complications\n- At redo, aim again for **R0** (biopsy track and skin)\n- Expect implant infection: remove infected material; biological/absorbable mesh + vascularised muscle\n- Consider **staging** very large anterior resections\n- Evidence: 38-patient series and one case report",
+"sec": "Repeat chest wall resection: what the open literature adds",
+"src": "Ozaniak 2024; De Iaco 2020",
+"tag": "viva"
+},
+{
+"q": "How is a dual-surface PTFE diaphragm patch placed and fixed after total resection or EPP?",
+"a": "- 2 mm DualMesh, **smooth side to the chest**, rough to abdomen; interrupted non-absorbable 1-0 to 2\n- Fixed to ~6th rib anteriorly, 9th posteriorly (Sano: 7 pts, no complications)\n- EPP (Collaud): stitches **above the rim** (rim doesn't hold) into intercostal spaces, pericardium, vertebral periosteum/disc; posterior stitch ~T8–9\n- ePTFE: fibroblast ingrowth by 4 months, full integration by 7",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "Sano 2021; Collaud 2012; Solli 2018; TSRA ch. 29",
+"tag": "technique"
+},
+{
+"q": "How should the pericardium be reconstructed after EPP or P/D?",
+"a": "Always reconstruct a **left** pericardial defect:\n- Three-dimensional, **tension-free, fenestrated**, sutured only to pericardial edges\n- Risks: tamponade (tight/unfenestrated), constriction (Marlex), **late cardiac herniation (~6 months)**",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "Solli 2018; Collaud 2012",
+"tag": "technique"
+},
+{
+"q": "What is the early postoperative care after diaphragm resection?",
+"a": "- **Early extubation**; CXR before extubation and on day 1 to check patch\n- Coughing, PPV and abdominal pressure load the repair once paralysis wears off\n- Phrenic taken: sitting FVC falls ~30%\n- VTE prophylaxis in hospital and **4–6 weeks** after discharge after EPP\n- No specific drain protocol; chylothorax 2–8% after EPP",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "Collaud 2012; Solli 2017; Hamada 2025",
+"tag": "decision"
+},
+{
+"q": "What causes paradoxical diaphragm movement after resection and how is it managed?",
+"a": "- Native muscle left but phrenic nerve or underside branches cut → upward movement on inspiration (sniff test); VC falls >10% supine\n- Prevent: peripheral incisions, protect branches\n- Nerve injured: wait 1–2 years (Whiteley: not within 18 months)\n- Symptoms: **VATS plication**\n- Nerve resected: **immediate reconstruction** before distal atrophy (~1 year)",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "TSRA ch. 29; Hamada 2025; Whiteley 2021",
+"tag": "complication"
+},
+{
+"q": "How does diaphragmatic patch dehiscence present and how is it managed?",
+"a": "- **2–8%** in EPP series; up to 7%; left patches 5–7.6%; usually technical; left posteromedial recess\n- May show as low convex opacity on first film; then hypotension, hypoxaemia, abdominal pain, weak cough\n- Can **strangulate liver, stomach or bowel** (Collaud case: AST 1,981)\n- Unexplained low opacity: CT or re-explore; **reoperate early**",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "Collaud 2012; Solli 2017, 2018",
+"tag": "complication"
+},
+{
+"q": "What other complications follow diaphragm resection or EPP?",
+"a": "- **AF:** \"by far the most common\" after EPP\n- BPF/empyema: usually right after EPP\n- Mesh infection (use autologous in infected/irradiated field)\n- Late erosion or bleeding (synthetic)\n- Caval/hepatic vein narrowing (right patch too tight)\n- Pericardial patch: tamponade, constriction, herniation\n- EPP mortality **<5%** in experienced centres",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "Collaud 2012; Solli 2018; Sano 2021",
+"tag": "complication"
+},
+{
+"q": "Summarise diaphragm reconstruction for a viva.",
+"a": "- Small: close without tension\n- Larger: **dual-surface PTFE**, fixed above the rim to ribs, pericardium, spine; lower and tauter on left; notched at cava on right\n- Infected: autologous flap\n- Early extubation; film before extubation and day 1\n- Name first: **patch dehiscence with herniation (2–8%)**, left posteromedial; reoperate early",
+"sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+"src": "TSRA ch. 29; Collaud; Solli; Sano",
+"tag": "viva"
+},
+{
+"q": "What principles of chest wall resection did the ST4 course teach, and how do they compare with the evidence?",
+"a": "- **R0 required**; if not achievable, do not operate\n- 5 cm margin ideal but rare; intact fascial plane may be a margin (UK 2024: margin by subtype and barriers)\n- En bloc incl. biopsy tract; frozen section if in doubt\n- RT not a substitute for R0 (UK 2024 accepts planned close margin + RT)\n- Rigid reconstruction for **>5 cm**\n- \"Metal reduces ventilation\" – **not supported** by MD Anderson/Spicer",
+"sec": "ST4 course slides: goals of chest wall resection and reconstruction (course emphasis)",
+"src": "SCTS ST4 course slides 183–193, Derby 17 Nov 2026",
+"tag": "viva"
+},
+{
+"q": "What does the 2024 UK pectus care guideline recommend?",
+"a": "Dunning et al., EJCTS 2024:\n- Surgery for severe excavatum with **Haller >3.25** and objective cardiac compression (**I**)\n- CT at end-expiration (I); CPET if exercise intolerance (I), VO₂ max **<85%** predicted abnormal\n- **Nuss bars removed after 3 years** (~4 in Marfan); bar for life **III B** (notes said 2 years)\n- Cryoanalgesia IIa B; vacuum bell IIa B; bracing for carinatum must be available (I B)\n- Centres ≥50 seen, 20 operations/year",
+"sec": "Guideline updates to check (15 December 2026)",
+"src": "Dunning, EJCTS 2024;66:ezae166 (first 200k chars via summarising tool)",
+"tag": "guideline"
+},
+{
+"q": "What is the status of the AATS 2026 chest wall malignancy consensus?",
+"a": "34 statements (4 May 2026) on diagnosis, staging, resection, induction, technique, aftercare. **Not read** – margins (2 cm/4 cm chondrosarcoma) and reconstruction thresholds (5 cm/4 ribs) remain **unverified** against it. UK sarcoma guidance stands.",
+"sec": "Guideline updates to check (15 December 2026)",
+"src": "Guideline Central rundown (listing only)",
+"tag": "guideline"
+},
+{
+"q": "How do you build a differential for a chest wall mass in the viva?",
+"a": "By tissue, then benign/malignant:\n- **Bone/cartilage:** fibrous dysplasia, osteochondroma, chondroma, plasmacytoma; chondrosarcoma, Ewing, osteosarcoma, Askin\n- **Soft tissue:** desmoid, lipoma, haemangioma, lymphangioma; MFH (chapter's commonest primary), rhabdo, liposarcoma\n- Invasion from neighbours **24%**; metastases **32%**; infection; cysts\n- **75%** of primaries painless",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 6 (read in full)",
+"tag": "viva"
+},
+{
+"q": "How should a chest wall mass be biopsied in the TSRA viva?",
+"a": "- Core needle; **excisional if <5 cm**, incisional if >5 cm\n- Always in the line of the later resection so the tract can be excised\n- Frozen section rarely helps for bone/cartilage\n- FNA not enough\n- Index (30-year-old, slow, lipoma-like): probably benign; core if large, excise if small via re-excisable oblique incision, oriented specimen, 2–4 cm margins for chondroma",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 6",
+"tag": "viva"
+},
+{
+"q": "How do you manage desmoid and plasmacytoma of the chest wall, and how do the notes differ?",
+"a": "- **Desmoid** (Gardner, trauma, thoracotomy): book – **4 cm** margins, adjuvant RT common; 5-y recurrence **89%** positive vs **18%** negative margins. UK 2024: **active MRI surveillance first [III, B]**, stepwise systemic therapy\n- **Plasmacytoma** (hypercalcaemia, Bence-Jones): biopsy only, marrow, **RT**; **35–55%** become myeloma",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clin Scen ch. 6; UK STS guideline 2024",
+"tag": "decision"
+},
+{
+"q": "What are the spot diagnoses and outcomes for chondrosarcoma, MFH, rhabdomyosarcoma and Askin tumour?",
+"a": "- **Chondrosarcoma** (hard, fixed, costochondral, 80% costal): wide excision; RT for positive margins; low grade **96% at 10 y**, high grade **20–30% at 5 y**\n- **MFH:** wide excision ± RT; 38% at 5 y\n- **Rhabdo** (adolescents): chemo then excision, **75% vs 25%** surgery alone\n- **Askin** (NSE+ small round cells): treat as Ewing; 16% at 5 y",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 6",
+"tag": "viva"
+},
+{
+"q": "How are haemangioma, fibrous dysplasia, osteochondroma and chondroma of the chest wall managed?",
+"a": "- **Haemangioma** (child, bright T2): no surgery unless bleeding/ulceration/cosmesis; **do not biopsy**\n- **Fibrous dysplasia** (ground-glass rib): excise only if painful\n- **Osteochondroma:** excise if symptomatic, growing, uncertain\n- **Chondroma:** **always excise** with 2 cm; re-excise to 4 cm if chondrosarcoma\n- Impalpable in obese: CT skin marking, US, or VATS with spinal needle",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 6",
+"tag": "decision"
+},
+{
+"q": "Describe resection of an anterolateral chest wall bone tumour.",
+"a": "- DLT and epidural\n- **2–4 cm** margins with a **normal rib above and below**, skin, biopsy tract, involved pleura\n- Enter through a clear space; send extra **1 cm of each rib end** separately\n- Adherent lung, thymus, pericardium, diaphragm en bloc\n- 5-y freedom from recurrence **56% with 4 cm vs 25% with 2 cm** margins\n- Lung cancer into wall: explore first",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 6",
+"tag": "technique"
+},
+{
+"q": "When does TSRA Clinical Scenarios say chest wall reconstruction is or is not needed, and how does it differ from the notes?",
+"a": "- **Not needed:** high posterior above 5th rib <10 cm; anterior <5 cm; one SC joint\n- **Needed:** **≥3 ribs** (notes: ≥4 or >5 cm); 2 ribs with poor lung function; both SC joints; whole sternum; upper manubrium\n- MMA sandwich: mesh twice the defect, 2–3 mm cement\n- Infected/irradiated: no prosthetic",
+"sec": "Viva case: a chest wall mass, from spot diagnosis to resection and reconstruction (TSRA Clinical Scenarios ch. 6)",
+"src": "TSRA Clin Scen ch. 6; AATS 2026 not read, unconfirmed",
+"tag": "decision"
+},
+{
+"q": "A newborn has a left Bochdalek hernia in respiratory failure. How do you resuscitate?",
+"a": "- CDH is a **physiological, not surgical, emergency**\n- Intubate at once; **never bag-mask**\n- Gastric sump on suction\n- Pre-ductal (right hand) and post-ductal probes\n- Book: paralyse; CDH EURO 2015: **avoid neuromuscular blockade** in delivery room, premedicate\n- Screen for anomalies (~**60%** of non-survivors have one)",
+"sec": "Viva case: left Bochdalek hernia in a newborn in respiratory failure (TSRA Clinical Scenarios ch. 88)",
+"src": "TSRA Clin Scen ch. 88; CDH EURO 2015 (Snoek, Neonatology 2016)",
+"tag": "viva"
+},
+{
+"q": "What are the ventilation targets in congenital diaphragmatic hernia (CDH EURO 2015)?",
+"a": "- Pre-ductal sat **80–95%** (down to 70% first 2 h if improving); post-ductal **>70%**\n- PaCO2 **50–70 mmHg**\n- Conventional first: PIP **<25**, PEEP 3–5, rate 40–60\n- HFOV or ECMO if PIP **>28** needed\n- iNO 10–20 ppm if R→L shunt with OI ≥20 or pre/post gap ≥10%\n- Book: PaCO2 <60; HFOV when PIP >25",
+"sec": "Viva case: left Bochdalek hernia in a newborn in respiratory failure (TSRA Clinical Scenarios ch. 88)",
+"src": "CDH EURO 2015 (Snoek 2016, via summarising tool); TSRA Clin Scen ch. 88",
+"tag": "number"
+},
+{
+"q": "What are the ECMO criteria in congenital diaphragmatic hernia?",
+"a": "CDH EURO 2015:\n- Pre-ductal sat not >85% or post-ductal not >70%\n- pH <7.15 with rising PaCO2\n- PIP >28 or MAP >17\n- Lactate ≥5 with pH <7.15\n- Refractory hypotension, urine <0.5 ml/kg/h 12–24 h\n- **OI ≥40 for ≥3 h**\n\nBook: A-a >600, OI >40, PaO2 <40. Not for <2 kg, <34 weeks, lethal anomalies, ICH. >75% survive.",
+"sec": "Viva case: left Bochdalek hernia in a newborn in respiratory failure (TSRA Clinical Scenarios ch. 88)",
+"src": "CDH EURO 2015; TSRA Clin Scen ch. 88",
+"tag": "decision"
+},
+{
+"q": "When and how is a congenital diaphragmatic hernia repaired?",
+"a": "- After stabilisation: normal MAP, pre-ductal sat 85–95% on FiO2 <50%, lactate <3, urine >1 ml/kg/h; repair on ECMO possible\n- **Subcostal** incision; reduce viscera; excise sac (~10%)\n- Small: interrupted non-absorbable; large/absent: **PTFE patch**\n- Drain only for bleeding/air leak\n- Tight abdomen: close skin over open fascia or silo",
+"sec": "Viva case: left Bochdalek hernia in a newborn in respiratory failure (TSRA Clinical Scenarios ch. 88)",
+"src": "TSRA Clin Scen ch. 88; CDH EURO 2015",
+"tag": "technique"
+},
+{
+"q": "What did the TOTAL trial show for fetal therapy in severe CDH?",
+"a": "Isolated left CDH, O/E LHR **<25%**; balloon at 27–29+6 weeks, removed at 34:\n- Survival to discharge **40% vs 15%** (RR 2.67)\n- PPROM 47% vs 11%; preterm birth 75% vs 29%\n- (Book: no fetal therapy)",
+"sec": "Viva case: left Bochdalek hernia in a newborn in respiratory failure (TSRA Clinical Scenarios ch. 88)",
+"src": "Deprest, NEJM 2021 (PMC full text via summarising tool)",
+"tag": "trial"
+},
+{
+"q": "A 16-year-old has pectus excavatum with palpitations, Haller 3.2 and RV compression. What are the key facts and investigations?",
+"a": "- >90% of chest wall deformities; up to 1 in 300; male 4:1; family history 25–40%; Marfan link (ask about mother's AR)\n- Haller: book >3.1 severe; notes/UK 2024 **>3.25**\n- ECG: S1Q3, negative P V1, **RSR' V1** – often resolve after repair\n- Echo (often TOE): RV compression, MVP/TVP, aortic root dilatation\n- Repair at end of **axial growth spurt**",
+"sec": "Viva case: pectus excavatum with palpitations in a 16-year-old (TSRA Clinical Scenarios ch. 91)",
+"src": "TSRA Clin Scen ch. 91; UK pectus guideline 2024",
+"tag": "viva"
+},
+{
+"q": "Describe the Nuss procedure step by step.",
+"a": "- Check **nickel allergy** (titanium bar if allergic)\n- Bar ~**1 inch shorter** than MAL-to-MAL at deepest point; bend leaving 2–4 cm flat\n- Bilateral MAL incisions; thoracoscope via separate port\n- Introducer across at deepest point, past pericardium **under vision**, out at opposite pectoral ridge\n- Pull bar through, **rotate 180°**, stabilisers\n- Removal: book 2–4 y; UK 2024 **3 years**",
+"sec": "Viva case: pectus excavatum with palpitations in a 16-year-old (TSRA Clinical Scenarios ch. 91)",
+"src": "TSRA Clin Scen ch. 91; UK pectus guideline 2024",
+"tag": "technique"
+},
+{
+"q": "Describe the Ravitch procedure and the complications of pectus repair.",
+"a": "- Inframammary incision; reflect pectorals\n- **Subperichondrial** resection of cartilages 3–7, posterior perichondrium intact\n- Anterior wedge osteotomy, fracture posterior table, lift; retrosternal strut removed at **6–12 months**\n- Carinatum: transverse osteotomy with wedge to push sternum down\n- Complications: bar displacement ~4% (pre-stabilisers); pneumothorax up to 2/3; infection 1%; haemothorax 0.5%",
+"sec": "Viva case: pectus excavatum with palpitations in a 16-year-old (TSRA Clinical Scenarios ch. 91)",
+"src": "TSRA Clinical Scenarios 2nd ed. ch. 91",
+"tag": "technique"
+},
+{
+"q": "What grading scheme does the UK 2024 soft tissue sarcoma guideline use?",
+"a": "- Levels **I–V**: I large RCT/meta-analysis; II small/biased RCTs; III prospective cohort; IV retrospective; V expert opinion\n- Grades **A–E**: A strongly recommended → E never recommended\n- Excludes Ewing and rhabdomyosarcoma; bone sarcoma and GIST separate",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025;132:11 (read in full)",
+"tag": "classification"
+},
+{
+"q": "What are the epidemiology and predisposing factors for soft tissue sarcoma?",
+"a": "- ~80 entities; UK ~5,300 sarcomas/year (1.4% of cancers); 5-y OS all sarcomas **55%**\n- **NF1** (10% lifetime MPNST), hereditary RB, **Li-Fraumeni (TP53)**\n- **Therapeutic irradiation** most important environmental cause (angiosarcoma after breast RT); worse than sporadic\n- Lymphoedema: **Stewart-Treves**",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "number"
+},
+{
+"q": "How should a suspected soft tissue sarcoma be imaged and staged?",
+"a": "- NICE 2015: direct-access **US within 2 weeks** for unexplained enlarging lump\n- MRI for extremity/trunk; **CT for intrathoracic**\n- CT chest for most, all intermediate/high grade\n- Subtype extras: nodes (synovial, clear cell, epithelioid, angiosarcoma); CT abdo-pelvis (myxoid liposarcoma); brain MRI (alveolar soft part, clear cell)\n- PET not routine (NF1 for MPNST)",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "guideline"
+},
+{
+"q": "What are the biopsy and pathology principles for soft tissue sarcoma?",
+"a": "- **Multiple-core percutaneous biopsy**, tract planned for excision; seeding risk very small\n- Incision biopsy exceptional; excision only for subcutaneous **<2 cm**; **no FNA** for primary diagnosis\n- Specialist review: major discordance **8–11%**\n- **FNCLCC** grade (differentiation, necrosis, mitoses); core may under-grade\n- AJCC 8: four T groups; nodal disease now **stage IV**",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "classification"
+},
+{
+"q": "What are the UK 2024 graded recommendations for surgery in localised soft tissue sarcoma?",
+"a": "- Surgery standard (**IV, A**)\n- Wide excision through normal tissue; with RT a close R0 margin may suffice (**II, A**)\n- Planned marginal/R1 against a critical structure + RT; occasionally amputation (**IV, B**)\n- Borderline: preop chemo and/or RT by histology (IV, A)\n- Unplanned excision: stage, MRI bed, re-excise if feasible",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "guideline"
+},
+{
+"q": "What are the UK 2024 radiotherapy doses and choices for soft tissue sarcoma?",
+"a": "- RT for most intermediate/high grade (**I, A**)\n- **Postop 60–66 Gy; preop 50 Gy** (I, A); surgery 4–8 weeks after\n- Preop: better long-term function, equal control, **more acute wound complications**\n- Hypofractionated preop 25–30 Gy/5 appears equivalent\n- IMRiS: grade ≥2 fibrosis **11.8% vs 30%**\n- Definitive 66 Gy/33 fractions",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "number"
+},
+{
+"q": "When is chemotherapy used for localised soft tissue sarcoma?",
+"a": "- Not routine (**II, B**); consider for chemo-sensitive types (myxoid round cell liposarcoma, synovial, uterine LMS, DSRCT) or where RT impossible (heart, cord)\n- EORTC 62931: no benefit; Sarculator re-analysis: predicted 10-y OS <51% benefited (HR 0.46)\n- Neoadjuvant: 3 cycles AI gave 5-y OS 0.66 vs 0.55 tailored in high risk\n- Sarculator 5-y predicted survival **<60%** most likely to benefit",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "guideline"
+},
+{
+"q": "What is the UK 2024 follow-up schedule after soft tissue sarcoma treatment, and what late effects are monitored?",
+"a": "- **Intermediate/high grade:** 3–4-monthly for 2–3 y, 6-monthly to 5 y, yearly to 8–10 y\n- **Low grade:** 6-monthly for 5 y, then yearly; some PIFU\n- Symptoms, local exam, **routine CXR**; omit chest imaging if unfit for metastasectomy/systemic therapy\n- Late effects: second malignancy and atherosclerosis in RT fields; renal/cardiac toxicity, reduced fertility after chemo",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025 (not graded)",
+"tag": "guideline"
+},
+{
+"q": "What is the systemic therapy for advanced soft tissue sarcoma?",
+"a": "- ~50% of high-grade metastasise; median survival 12–18 months; not curative (I, B)\n- First line: **single-agent doxorubicin (I, A)**; + ifosfamide if response would relieve symptoms (II, B); + dacarbazine for LMS\n- Ifosfamide first line if anthracyclines contraindicated; standard second line (I, B)\n- Other second line: trabectedin, gem/docetaxel, gem/dacarbazine (II, B)\n- Chemo-resistant (e.g. ASPS): targeted first (III, A)",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "drug"
+},
+{
+"q": "Which sarcoma subtypes are chemo-insensitive and what targeted therapies are suggested?",
+"a": "- Insensitive: ASPS, extraskeletal myxoid chondrosarcoma, solitary fibrous tumour\n- More sensitive: synovial, LMS, myxoid liposarcoma\n- Targeted: desmoid – sorafenib, pazopanib, nirogacestat; epithelioid sarcoma – tazemetostat; IMT – ALK inhibitor; PEComa – sirolimus; UPS/radiation angiosarcoma – checkpoint inhibitor; DFSP – imatinib\n- Liposomal doxorubicin for cardiac sarcomas/angiosarcoma",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025, Table 2",
+"tag": "drug"
+},
+{
+"q": "How are patients with sarcoma lung metastases selected for metastasectomy?",
+"a": "- Factors: disease-free interval, no other metastases, number per lung, growth, evolution\n- **Short DFI: repeat CT at 3 months**; if no new lesions and still operable, operate\n- Alternatives: RFA/MWA, SABR\n- Benefit unproven, but **20–40%** long-term survivors in selected series\n- Oligometastases: surgery/RT/ablation, limited data (**III, B**)",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "decision"
+},
+{
+"q": "How are breast and chest wall sarcomas including radiation-induced angiosarcoma managed?",
+"a": "- No sentinel node biopsy; no routine chemo\n- Wide excision; large high grade → **delayed reconstruction** (likely postop RT, early recurrence) (III, B)\n- Adjuvant RT improves local control, not survival; no neoadjuvant RT here\n- **Radiation-induced:** widely clear margins (no further RT); completion mastectomy incl. pectoralis if abutting\n- Cutaneous RT angiosarcoma: resurfacing reconstruction, induction chemo if surgery futile (IV, C)",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "decision"
+},
+{
+"q": "How is an atypical lipomatous tumour diagnosed and treated?",
+"a": "- MRI separates deep lipoma from ALT in only up to **69%**\n- Diagnosis by **MDM2 amplification on FISH** (core biopsy) (IV, B)\n- **En bloc marginal resection**, preserving neurovascular structures, without seeking wide margins (IV, B); control even if R1\n- Indolent, little metastatic capacity",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "decision"
+},
+{
+"q": "How does UK 2024 guidance manage desmoid fibromatosis, DFSP and pleomorphic dermal sarcoma?",
+"a": "- **Desmoid:** test CTNNB1; consider FAP/Gardner; **active MRI surveillance first (III, B)**; stepwise systemic therapy for symptomatic progression (III, B); RT/cryo at critical sites (IV, C)\n- **DFSP:** t(17;22); wide excision (IV, C); adjuvant RT if margins involved (IV, A); imatinib if unresectable\n- **PDS:** metastasises ~16% (lung, within 3 y); AFX <1%",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "guideline"
+},
+{
+"q": "What are the key points of retroperitoneal sarcoma management?",
+"a": "- Liposarcoma **70%**, LMS 15%\n- Multiple 14/16 G core biopsy; avoid open/laparoscopic biopsy\n- **En bloc complete resection at first presentation** in high-volume centres (III, A); compartmental for liposarcoma, organ-preserving for LMS\n- Preop RT no overall benefit; benefit in low-intermediate grade liposarcoma",
+"sec": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "guideline"
+},
+{
+"q": "What are the FRCS Atlas teaching points for chest wall tumours, pectus and the diaphragm?",
+"a": "- Plan biopsy with the team doing the resection\n- Keep margins, skeletal stability and soft-tissue cover as **separate goals**\n- Pectus: indices alone don't establish functional impact\n- Diaphragm: distinguish paresis, eventration, herniation, adjacent volume loss\n- **Plication changes mechanics, not nerve function**; show symptoms attributable to the diaphragm first",
+"sec": "FRCS Atlas teaching notes: chest-wall tumours, pectus and the diaphragm",
+"src": "FRCS Atlas study compilation, 19 Nov 2026 (teaching notes, not guideline)",
+"tag": "viva"
+},
+{
+"q": "Where do the FRCS Atlas drafts disagree with TSRA on chest wall and diaphragm facts?",
+"a": "- **Chondrosarcoma chemo:** TSRA ch. 27 adjuvant chemo for high grade; Atlas: chemo/radio-resistant, R0 only cure\n- **Margin:** TSRA 2/4 cm; Atlas 4 cm + rib above and below\n- **Frequency:** TSRA <1%; Atlas ~5%\n- **Reconstruction:** TSRA >5 cm/≥4 ribs; Atlas 3–4 ribs\n- **Bochdalek left:** TSRA >90%; Atlas 85%\n- **Nuss bar:** TSRA 2 y; Atlas 2–3 y",
+"sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
+"src": "FRCS Atlas drafts vs TSRA ch. 26, 27, 29",
+"tag": "viva"
+},
+{
+"q": "What additional pectus points do the FRCS Atlas drafts make?",
+"a": "Unchecked Atlas draft:\n- Excavatum ~90% of congenital chest wall deformities\n- Haller at deepest point, end-expiration\n- Nuss: thoracoscopy from the right; **sternal elevation (crane)** in severe cases\n- Intercostal **cryoablation** cuts opioids and stay\n- Ravitch for severe asymmetric, rigid adult, mixed, failed Nuss\n- Carinatum dynamic bracing **>80%** success; Ravitch or Abramson if rigid",
+"sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
+"src": "FRCS Atlas draft, not checked",
+"tag": "technique"
+},
+{
+"q": "What does the Atlas worked case of a 6 cm grade 2 costochondral chondrosarcoma recommend?",
+"a": "54-year-old, anterior 4th–6th costochondral junctions, no metastases:\n- **No neoadjuvant therapy**\n- Wide en bloc resection (ribs 3–7)\n- Rigid reconstruction (titanium + mesh) and muscle flap for 12 × 10 cm defect\n- Atlas also: consider plication at same operation if one phrenic resected for R0 thymoma; beware scapular tip entrapment with posterior ribs 5–6",
+"sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
+"src": "FRCS Atlas draft worked case, not checked",
+"tag": "viva"
+}
+]

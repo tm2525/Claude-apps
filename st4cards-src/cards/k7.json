@@ -1,0 +1,408 @@
+[
+ {
+  "q": "How are primary and secondary spontaneous pneumothorax defined?",
+  "a": "PSP:\n- No suspected lung disease; apical subpleural blebs\n- Tall thin young men (**6:1**); under 10% bilateral; smoking raises risk about **20-fold**\nSSP:\n- Established lung disease, most often **COPD**\n- BTS also counts **over 50 with a smoking history** as SSP",
+  "sec": "Pneumothorax: types and size",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What is catamenial pneumothorax, according to TSRA and BTS?",
+  "a": "- TSRA: within **24 h before to 72 h after** menses; about **30%** of operated pneumothoraces in women\n- BTS: within **72 h before or after** menstruation; up to **25%** of women having surgery for recurrence; usually **right-sided**",
+  "sec": "Pneumothorax: types and size",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How is a 'large' pneumothorax defined by TSRA, and what size does BTS 2023 use?",
+  "a": "- TSRA large: apex-to-cupola **3 cm or more** on erect film (~35% collapse)\n- BTS 'sufficient size' to intervene: usually **2 cm or more** laterally or apically, or any size on CT safely reachable\n- BTS change from 2010: size **no longer an indication** for invasive management; it only decides whether intervention is **safe**",
+  "sec": "Pneumothorax: types and size",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What is the recurrence rate after a first pneumothorax, and how is pneumothorax in pregnancy managed?",
+  "a": "- Recurrence: PSP **32%**; SSP **13 to 39%**\n- Pregnancy: observe if not dyspnoeic, no fetal distress and **under 2 cm**; otherwise aspiration or drain\n- Tension: clinical diagnosis, decompress at once, no film",
+  "sec": "Pneumothorax: types and size",
+  "src": "Thoracic 11; BTS 2023; TSRA ch. 23",
+  "tag": "number"
+ },
+ {
+  "q": "Which high-risk features mandate a chest drain in the BTS 2023 pneumothorax pathway?",
+  "a": "Any one:\n- Haemodynamic compromise (tension)\n- Significant hypoxia\n- **Bilateral**\n- Underlying lung disease\n- **50 or over** with significant smoking history\n- **Haemopneumothorax**\n(Asymptomatic: conservative care)",
+  "sec": "Pneumothorax: BTS 2023 pathway",
+  "src": "Thoracic 11; Thoracic 7; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "In the BTS 2023 pathway, how is a symptomatic pneumothorax without high-risk features managed?",
+  "a": "- Ask the patient's priority\n- Avoid procedure: **conservative**\n- Rapid relief: **ambulatory device** (if local pathway), **needle aspiration** or short-term drain\n- Aspiration success = symptom improvement plus sustained CXR improvement; otherwise chest drain\n- Ambulatory care in **SSP should not** be considered",
+  "sec": "Pneumothorax: BTS 2023 pathway",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What follow-up intervals does BTS 2023 give for each pneumothorax management route?",
+  "a": "- Conservative PSP: outpatient every **2 to 4 days**\n- Conservative SSP: **inpatient**\n- Ambulatory device: outpatient every **2 to 3 days**\n- Chest drain: inpatient, daily\n- After resolution: clinic and CXR at **2 to 4 weeks**\n- Talc at first episode: consider in high-risk (e.g. severe COPD)",
+  "sec": "Pneumothorax: BTS 2023 pathway",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How do BTS 2023 and ERS/EACTS/ESTS 2024 differ on PSP needing intervention and ambulatory care?",
+  "a": "- PSP needing intervention: BTS aspiration or drain (conditional); ERS 2024 **needle aspiration rather than drain (strong, low)**\n- Ambulatory PSP: both conditional for\n- Ambulatory 8 Fr device in SSP: BTS not to be considered; ERS **conditional against, very low**\n- Minimal symptoms, stable PSP: both conservative",
+  "sec": "Pneumothorax: BTS 2023 against ERS/EACTS/ESTS 2024",
+  "src": "Thoracic 11; ERS/EACTS/ESTS 2024; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do BTS 2023 and ERS/EACTS/ESTS 2024 say about surgery at first PSP and choice of operation?",
+  "a": "- Surgery at first PSP: BTS conditional when recurrence prevention matters (tension, high-risk jobs); ERS conditional, low, when the patient puts recurrence prevention first\n- Operation: BTS surgical pleurodesis and/or bullectomy; **thoracotomy pleurodesis** for lowest recurrence in high-risk jobs\n- ERS: no recommendation on adding pleurodesis or method",
+  "sec": "Pneumothorax: BTS 2023 against ERS/EACTS/ESTS 2024",
+  "src": "Thoracic 11; ERS/EACTS/ESTS 2024; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is persistent air leak in SSP managed in a patient unfit for surgery, and how is PAL defined?",
+  "a": "- BTS: blood patch shortens stay (ungraded); GPP blood patch or endobronchial therapy\n- ERS 2024: autologous blood patch **1 to 2 mL/kg** (conditional, very low)\n- PAL not formally defined; ERS text uses leak beyond **7 days** after drain insertion\n- Suction: no evidence it helps",
+  "sec": "Pneumothorax: BTS 2023 against ERS/EACTS/ESTS 2024",
+  "src": "Thoracic 11; ERS/EACTS/ESTS 2024; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What advice is given about flying and diving after pneumothorax?",
+  "a": "- Flying: not until **complete radiological resolution**, then **7 days** after the CXR shows resolution\n- Diving: discourage **for life** unless surgical **pleurectomy**\n- Both guidelines agree",
+  "sec": "Pneumothorax: BTS 2023 against ERS/EACTS/ESTS 2024",
+  "src": "Thoracic 11; BTS 2023; ERS/EACTS/ESTS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications for surgery in spontaneous pneumothorax?",
+  "a": "- Air leak **≥3 days** (TSRA); despite **5 to 7 days** drainage or failure to re-expand (BTS 2023; BTS 2010 said opinion at 3 to 5)\n- Second ipsilateral; first contralateral; synchronous bilateral\n- First with tension; first SSP with significant compromise\n- Spontaneous haemothorax\n- High-risk job (pilots, divers); living far from care; pregnancy",
+  "sec": "Pneumothorax: indications for surgery and results",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the recurrence results of VATS vs thoracotomy, and of surgery at first presentation vs drain?",
+  "a": "- VATS vs thoracotomy: **31 vs 15 per 1000**; stay **3.66 days** shorter with VATS\n- Surgery at first presentation vs drain: recurrence **54 vs 298 per 1000** (RR 0.18); complications 153 vs 39 per 1000\n- Early surgery RCTs, first PSP: RR **0.24** (0.05 to 1.13); only ~25% of PSP recur",
+  "sec": "Pneumothorax: indications for surgery and results",
+  "src": "Thoracic 11; BTS 2023; ERS/EACTS/ESTS 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What recurrence figures after VATS are quoted, and how do blebs and bullae differ?",
+  "a": "- Smokers vs non-smokers after VATS: **4.2% vs 0.2%** (one cohort, ERS 2024)\n- Atlas draft (do not quote): 3 to 5% VATS vs ~1% open\n- Thoracic 7 (memory, unchecked): VATS 1 to 5%; drain alone ~30%\n- Blebs usually **<1 to 2 cm**, bullae **>1 to 2 cm**; bullae >2 cm may predict recurrence but do not justify routine CT",
+  "sec": "Pneumothorax: indications for surgery and results",
+  "src": "Thoracic 11; ERS 2024; BTS 2023; FRCS Atlas draft, not checked; Thoracic 7 memory, unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "State Light's criteria for an exudate.",
+  "a": "Any one of:\n- Pleural fluid/serum protein **over 0.5**\n- Pleural fluid/serum LDH **over 0.6**\n- Pleural fluid LDH **over 2/3** the upper limit of normal serum LDH",
+  "sec": "Pleural fluid analysis",
+  "src": "Thoracic 11; BTS 2023 Appendix 1",
+  "tag": "classification"
+ },
+ {
+  "q": "How does BTS 2023 use pleural fluid pH and LDH to decide on drainage in pleural infection?",
+  "a": "- pH **≤7.2**: high risk; drain if US shows safe accessible volume\n- pH **>7.2 and <7.4**: measure LDH; LDH **>900 IU/L**: consider drain (esp. fever, large volume, glucose ≤4.0 mmol/L, CT enhancement, septation)\n- pH **≥7.4**: low risk, but septated effusions still considered\n- No pH: glucose **<3.3 mmol/L** = high probability of CPPE",
+  "sec": "Pleural fluid analysis",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How do the AATS 2017 drainage thresholds for parapneumonic effusion differ from BTS, and what is the pH evidence?",
+  "a": "- AATS 2017: drain at **pH <7.2** (I); **LDH >1,000 IU/L** or **glucose <2.2 mmol/L** (IIa)\n- pH evidence behind BTS: **>7.38** very low risk; **≤7.15** high risk\n- Do not apply the pH algorithm to blood or chyle (Atlas draft, not checked)",
+  "sec": "Pleural fluid analysis",
+  "src": "Thoracic summary; AATS 2017; Thoracic 11 BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What practical points apply to pleural fluid pH, cytology, microbiology and ADA sampling?",
+  "a": "- pH: local anaesthetic or heparin **lower** it; delay or residual air **raises** it; clean syringe, measure at once\n- Cytology: at least **25 mL**, ideally **50 mL**; sensitivity 0.46\n- Micro: **5 to 10 mL** into blood culture bottles plus plain tube (plain-tube sensitivity 50 to 60%)\n- ADA for TB: sens **0.91**, spec **0.88**; exclusion test in low prevalence",
+  "sec": "Pleural fluid analysis",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What pleural triglyceride levels diagnose or exclude chylothorax?",
+  "a": "- **≥110 mg/dL (1.24 mmol/L)**: 99% diagnostic\n- **≤50 mg/dL (0.56 mmol/L)**: excludes with 95% probability\n- **50 to 110**: look for **chylomicrons**",
+  "sec": "Chylothorax and pseudochylothorax",
+  "src": "Thoracic 11; TSRA ch. 25; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How is pseudochylothorax distinguished from chylothorax?",
+  "a": "- Cholesterol **>200 mg/dL (5.2 mmol/L)** (BTS >5.18) with **crystals**\n- **No chylomicrons**\n- Causes: **TB**, **rheumatoid**",
+  "sec": "Chylothorax and pseudochylothorax",
+  "src": "Thoracic 11; TSRA ch. 25; BTS 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What is normal thoracic duct flow, and how does the level of injury determine the side of chylothorax?",
+  "a": "- Flow **700 to 1,200 mL/day**, up to 2.4 L\n- Injury **below T5**: **right** chylothorax\n- Injury **above T5**: **left**",
+  "sec": "Chylothorax and pseudochylothorax",
+  "src": "Thoracic 11; TSRA ch. 25",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the incidence of chylothorax after oesophagectomy and lung surgery, and how successful is embolisation?",
+  "a": "- After oesophagectomy: 0.5 to 3.4% (ch. 25); 0.4 to 2.7% (ch. 31); Atlas draft 1 to 4%\n- Jeon 2021: **2.2%** after lung cancer surgery; **4.3%** after oesophagectomy\n- Embolisation: **50 to 70%** (TSRA); Jeon **83%** after lung surgery, **56%** after oesophagectomy",
+  "sec": "Chylothorax and pseudochylothorax",
+  "src": "Thoracic 11; Thoracic 17; Thoracic 18; Jeon 2021",
+  "tag": "number"
+ },
+ {
+  "q": "When should a chylothorax be treated by surgery, according to the different sources?",
+  "a": "- TSRA: leak **≥1 L/day for 3 to 5 days** despite enteral rest\n- Thoracic 11 viva list: 1 L for 5 days\n- Thoracic 10: >1 L/day for 5 days or >1.5 L/day\n- Jeon: >1,000 mL/day despite measures\n- Atlas draft: conservative if <500 mL/day; >1,000 mL or >10 mL/kg/day for >3 to 5 days → ligation or embolisation",
+  "sec": "Chylothorax and pseudochylothorax",
+  "src": "Thoracic 11; Thoracic 10; Thoracic 17; Thoracic 18 FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "How is thoracic duct ligation performed and what are its results?",
+  "a": "- **Right** VATS or thoracotomy, **7th space**\n- Cream or olive oil **2 to 3 h** before\n- Success **over 90%**\n- Mortality **2.1%**, morbidity **38.8%**",
+  "sec": "Chylothorax and pseudochylothorax",
+  "src": "Thoracic 11; TSRA ch. 25",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the three stages of empyema, with timing and treatment?",
+  "a": "- **I Exudative** (1 to 2 wk): free fluid, no growth → chest drain\n- **II Fibrinopurulent** (2 to 4 wk): fibrin, pus, loculations → fibrinolytics or VATS drainage\n- **III Organising** (4 to 6 wk): pleural cast, trapped lung → decortication",
+  "sec": "Empyema: stages and RAPID score",
+  "src": "Thoracic 11; TSRA ch. 23",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the components of the RAPID score?",
+  "a": "- **R**enal: urea <5.0 (0), 5.0 to 8.0 (1), >8.0 (2)\n- **A**ge: <50 (0), 50 to 70 (1), >70 (2)\n- **P**urulence: purulent 0, non-purulent 1\n- **I**nfection source: community 0, hospital 1\n- **D**ietary: albumin >27 (0), <27 g/L (1)",
+  "sec": "Empyema: stages and RAPID score",
+  "src": "Thoracic 11; BTS 2023 table 18",
+  "tag": "classification"
+ },
+ {
+  "q": "What 3-month mortality corresponds to each RAPID band, and what is RAPID used for?",
+  "a": "- **0 to 2** low: ~25 per 1000 (~2%)\n- **3 to 4** medium: ~110 per 1000 (~10%)\n- **5 to 7** high: ~300 per 1000 (~30%)\n- **Prognostic**, not an indication for surgery\n- Burden: up to **20%** die within 12 months; ~**15%** need surgery",
+  "sec": "Empyema: stages and RAPID score",
+  "src": "Thoracic 11; BTS 2023 (approx); Thoracic summary",
+  "tag": "number"
+ },
+ {
+  "q": "What drain size and review timing are used in pleural infection, and when is direct surgical referral made?",
+  "a": "- Small-bore **14F or smaller** (pathway 12 to 14F); >14F may increase pain\n- Review clinical progress at **48 h**\n- Direct surgical referral: **clinically unstable**, or profound pleural thickening or solid collection\n- Early surgery as first treatment not preferred over drain",
+  "sec": "Empyema: drainage, intrapleural therapy and surgery",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What intrapleural therapy is used for pleural infection, and what should not be used?",
+  "a": "- **MIST-2**: tPA **10 mg** BD + DNase **5 mg** BD for **3 days**\n- Lower dose tPA 5 mg may be as effective (retrospective)\n- Not: single-agent tPA or DNase; **streptokinase** (MIST-1 no help)\n- Saline irrigation **250 mL TDS** if tPA/DNase or surgery unsuitable\n- Surgery delayed >48 h: consider intrapleural treatment",
+  "sec": "Empyema: drainage, intrapleural therapy and surgery",
+  "src": "Thoracic 11; BTS 2023; MIST-2; Thoracic summary",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the indications and contraindications for decortication in empyema?",
+  "a": "Decorticate when:\n- Significant symptoms; little gain from drainage\n- **≥50%** lung compression; **6 weeks** conservative care failed\nDo not when:\n- Ipsilateral bronchus obstructed; pleural malignancy\n- Uncontrolled infection; significant contralateral disease or prohibitive risk\n(VATS over thoracotomy: stay 2.3 days shorter)",
+  "sec": "Empyema: drainage, intrapleural therapy and surgery",
+  "src": "Thoracic 11; BTS 2023; TSRA ch. 23",
+  "tag": "decision"
+ },
+ {
+  "q": "What antibiotics are suggested for pleural infection, and for how long?",
+  "a": "- Community: e.g. **cefuroxime + metronidazole**\n- Hospital: e.g. **vancomycin + meropenem**\n- **2 to 6 weeks**\n- Atlas (unchecked): tPA/DNase bleeding ~4 to 5%; blood culture bottles raise yield ~20%",
+  "sec": "Empyema: drainage, intrapleural therapy and surgery",
+  "src": "Thoracic 11; BTS 2023; FRCS Atlas draft, not checked",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the causes, survival and safe drainage rate in malignant pleural effusion?",
+  "a": "- Lung **40%**, breast **25%**, lymphoma **10%**, ovarian 5%, gastric 5%\n- Survival **4 to 10 months**\n- Drain max **1.5 L in first hour**, then **1 L/h** (re-expansion oedema)\n- Thoracentesis complications <1%; caution above 2 L",
+  "sec": "Malignant pleural effusion",
+  "src": "Thoracic 11; TSRA ch. 24; BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How does non-expandable lung change management of malignant effusion (BTS 2023)?",
+  "a": "- NEL = **over 25%** of lung not apposed to chest wall on CXR\n- NEL **>25%**: **IPC** rather than talc\n- NEL **<25%**: talc slurry may improve QoL, pain, breathlessness and pleurodesis\n- Expandable lung first line: offer choice of **IPC or pleurodesis**",
+  "sec": "Malignant pleural effusion",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the data show for IPC vs talc, poudrage vs slurry, and daily IPC drainage?",
+  "a": "- Re-intervention IPC vs talc: **77 vs 251 per 1000**; complications 20 to 25% either\n- Poudrage vs slurry: 138 vs 206 per 1000; either may be offered; biopsy at thoracoscopy → poudrage same sitting\n- Daily IPC drainage: pleurodesis **431 vs 190 per 1000**\n- VATS pleurodesis >90%; suction up to 48 h",
+  "sec": "Malignant pleural effusion",
+  "src": "Thoracic 11; BTS 2023; TSRA ch. 24",
+  "tag": "trial"
+ },
+ {
+  "q": "What other BTS 2023 points apply to malignant pleural effusion?",
+  "a": "- Talc via IPC: expandable lung (**>75%** of hemithorax) when pleurodesis and removal matter\n- **Do not defer** definitive pleural intervention until after SACT\n- Prognostic scores: **LENT** (pf LDH, ECOG, NLR, tumour type); **PROMISE**",
+  "sec": "Malignant pleural effusion",
+  "src": "Thoracic 11; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What drain sizes and removal thresholds apply in thoracic surgery?",
+  "a": "- Pleural infection: **14F or smaller**\n- Massive haemothorax: **28 to 32F**, 5th space (Atlas, not checked); trauma not below 5th space\n- After lobectomy: single **19 to 24F**, early water seal\n- Remove at **≤450 mL/24 h** non-bloody, non-chylous\n- Oesophagectomy: out at <100 to 150 mL/day\n- Pneumonectomy: **no suction**",
+  "sec": "Chest drains: size, removal and after lung resection",
+  "src": "Thoracic 7, 10, 11, 15; STS 2024; ERAS/ESTS 2019; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How is massive haemoptysis defined, and where does the bleeding come from?",
+  "a": "- About **150 mL in 24 h** or **>100 mL/h**; asphyxia risk matters more\n- Atlas draft: 100 to 600 mL in 24 h or any volume threatening asphyxia\n- Source: **bronchial arteries 90%**; pulmonary artery 5%; non-bronchial systemic 5%",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Outline the stepwise management of massive haemoptysis.",
+  "a": "1. **Bleeding side down**\n2. Large single-lumen tube that takes a bronchoscope; blocker or DLT if continuing\n3. Resuscitate; reverse anticoagulants and antiplatelets\n4. Early flexible bronchoscopy for side; rigid for suction and clot\n5. Temporary: iced saline, adrenaline, balloon 24 to 48 h, APC or laser\n6. CT when stable\n7. **Bronchial artery embolisation**\n8. Planned resection",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the mortality of surgery for massive haemoptysis, and when should you operate during active bleeding?",
+  "a": "- Emergency surgery during bleeding **~34%**; planned after control **4%**\n- Operate during bleeding only for **trauma**, **pulmonary artery rupture**, **tracheo-innominate fistula**\n- BAE most effective first treatment; Atlas draft controls >80 to 90% (unchecked)",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22",
+  "tag": "number"
+ },
+ {
+  "q": "What chest drain outputs indicate thoracotomy for haemothorax?",
+  "a": "- Initial **>1,500 mL** at once\n- Ongoing **>250 mL/h for 2 to 4 h** (ch. 115); **200 mL/h** for 2 to 4 h (ch. 114, summary)\n- **>1,500 mL in 24 h**\n- Thoracic 10: 1000 to 1500 on insertion; continuing transfusion\n- Atlas (unchecked): >150 mL/h elderly; >20 mL/kg\n- **Physiology overrides the numbers**; blocked drain doesn't exclude bleeding",
+  "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 115, 114; Thoracic 10; Thoracic summary",
+  "tag": "number"
+ },
+ {
+  "q": "How and when is retained haemothorax managed?",
+  "a": "- **VATS within 72 h** (level II); empyema follows in up to **25%**\n- Summary: ideally within 3 to 7 days; Atlas 3 to 5 days, >300 to 500 mL clot (unchecked)\n- Subacute (7 to 14 days), high risk: intrapleural thrombolysis (level III)\n- Air leak >3 days: VATS (level II)",
+  "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 115; Thoracic summary; FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "How is tension pneumothorax decompressed in trauma, and what is the concern with occult pneumothorax on a ventilator?",
+  "a": "- Decompress only with haemodynamic instability or severe respiratory compromise\n- **Open thoracostomy then chest drain** rather than needle (NICE NG39)\n- Occult pneumothorax on ventilator: no consensus; up to **20%** progress to tension",
+  "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
+  "src": "Thoracic 15; NICE NG39; TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the CPR time limits for resuscitative thoracotomy?",
+  "a": "- **Blunt**: CPR **<10 min**\n- **Penetrating chest**: CPR **<15 min**\n- **Penetrating neck or limb**: CPR **<5 min**\n- Signs of life: systolic **<60 mmHg**",
+  "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114 (list partly garbled); Thoracic summary",
+  "tag": "number"
+ },
+ {
+  "q": "Give the key technical numbers for resuscitative thoracotomy and trauma airway injury.",
+  "a": "- Open pericardium **1 cm anterior** to phrenic\n- Adrenaline 1 mg every 3 to 5 min; internal defib **30 J**\n- Aortic cross-clamp tolerated ~**30 min**\n- Trauma pneumonectomy mortality **>50%** (RV failure)\n- Tracheobronchial injury within **2 cm** of carina (TSRA); 2.5 cm (summary)",
+  "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
+  "src": "Thoracic 15; TSRA ch. 114, 115; Thoracic summary",
+  "tag": "technique"
+ },
+ {
+  "q": "How is flail chest defined, and what are the associated mortality figures?",
+  "a": "- **3 or more adjacent ribs** each broken in **2 or more places**; paradox\n- Flail mortality **10 to 20%**; thoracic injury up to 25% of blunt trauma deaths\n- Rib fractures in nearly 40% of blunt trauma; 1st/2nd rib: **>50%** major head injury",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15; TSRA ch. 115; Thoracic 7; EAST 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "What did EAST 2012 recommend for flail chest management?",
+  "a": "Level 2:\n- No obligatory ventilation solely for instability\n- Avoid excess fluid restriction\n- **Epidural** preferred in severe flail\n- No steroids for contusion\nLevel 3:\n- Paravertebral may equal epidural\n- Fixation may be considered failing to wean or if thoracotomy anyway",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15; Thoracic 7; EAST 2012",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does EAST 2017 recommend about rib fixation in flail chest, and what effect did it find?",
+  "a": "- **Conditional for** fixation in adult flail (very low quality; 986 flail, 334 fixed; vote 6 to 4)\n- Mortality OR **0.30**; pneumonia OR 0.24; tracheostomy OR 0.24\n- Ventilation **−6.1 days**; ICU −4.2; stay −7.6",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15; EAST 2017",
+  "tag": "trial"
+ },
+ {
+  "q": "What do trials show about fixation of non-flail rib fractures?",
+  "a": "- EAST 2017: **no recommendation**\n- Marasco 2022, Meyer 2023 RCTs: **no benefit**\n- Dehghan 2022 RCT (207): ventilator-free days 22.7 vs 20.6 (p = 0.09, missed); deaths 0% vs 6%; gain only in those ventilated",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the TSRA indications for rib plating, its timing and when is it not indicated?",
+  "a": "- Pulmonary toilet failing from pain; failure to wean; chest already open (LoE III)\n- Timing **within 72 h** (Atlas 48 to 72 h)\n- Not indicated (Atlas, unchecked): severe contusion without instability; head injury preventing extubation; ribs 1 to 2 and 11 to 12 rarely plated",
+  "sec": "Flail chest and rib fixation",
+  "src": "Thoracic 15; TSRA ch. 115; Thoracic summary; FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline the emergency management of a tracheo-innominate fistula.",
+  "a": "- Suspect with any **sentinel bleed** after low tracheostomy or tracheal surgery (Atlas: 1 to 3 weeks, unchecked)\n1. **Overinflate the tracheostomy cuff**\n2. Finger through the stoma, press artery forward against sternum (**Utley manoeuvre**, Atlas name)\n3. Intubate from above or smaller tube via stoma\n4. Theatre: **sternotomy**, resect artery, reconstruct, healthy tissue over suture lines",
+  "sec": "Tracheo-innominate fistula",
+  "src": "Thoracic 12; TSRA ch. 40; Thoracic 9; Cardiac 13",
+  "tag": "technique"
+ },
+ {
+  "q": "How common is tracheo-innominate fistula after tracheal resection, and when is a graft used?",
+  "a": "- **2 of 901** tracheal resections (**0.2%**, MGH)\n- Vein graft only if **EEG changes** on clamping\n- Atlas draft: no synthetic graft in infected field",
+  "sec": "Tracheo-innominate fistula",
+  "src": "Thoracic 9; Tapias and Mathisen 2018; MGH series; Thoracic 12",
+  "tag": "number"
+ },
+ {
+  "q": "What oxygen limits and precautions reduce the risk of airway fire?",
+  "a": "- Nd:YAG laser: inspired O2 **under 30%**\n- Laser, diathermy or APC: FiO2 and end-tidal O2 **under 40%**\n- **No nitrous oxide**\n- Fresh gas flow **>5 L/min** to lower FiO2 quickly\n- No gauze in oropharynx\n- No fire risk: microdebrider, cryotherapy",
+  "sec": "Airway fire",
+  "src": "Thoracic 12; TSRA ch. 3; de Lima 2018 / Tandon 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What are the maximum doses of lidocaine and prilocaine, plain and with adrenaline?",
+  "a": "BJA Educ 2020:\n- Lidocaine **3 mg/kg** plain, **7** with adrenaline (9 for airway topicalisation)\n- Prilocaine **6** plain, **8** with adrenaline\nCMAJ 2022: lidocaine 5/7\nStatPearls: lidocaine ~4.5 plain, 7 with 1:200,000\n- Safe exam answer: the **lower** figure; doses of different agents **add**",
+  "sec": "Local anaesthetics: maximum doses",
+  "src": "Thoracic 17; BJA Educ 2020; CMAJ 2022; StatPearls",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the maximum doses of bupivacaine, levobupivacaine and ropivacaine?",
+  "a": "- Bupivacaine **2 mg/kg** plain and with adrenaline (CMAJ 2/3)\n- Levobupivacaine **2** / **2**\n- Ropivacaine **3** / **3**",
+  "sec": "Local anaesthetics: maximum doses",
+  "src": "Thoracic 17; BJA Educ 2020; CMAJ 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "Rank block sites by peak plasma local anaesthetic level, and list risk factors for toxicity.",
+  "a": "- **Intrapleural > intercostal** > lumbar epidural > brachial plexus > subcutaneous\n- Risk factors: extremes of age, pregnancy, renal, cardiac or liver disease: reduce dose by **10 to 20%**",
+  "sec": "Local anaesthetics: maximum doses",
+  "src": "Thoracic 17; BJA Educ 2020; CMAJ; StatPearls",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the incidence and timing of local anaesthetic systemic toxicity, and how is it prevented?",
+  "a": "- ~**1 in 1,000** administrations; severe ~1 in 10,000 epidurals, up to 1 in 2,000 peripheral blocks\n- Usually **1 to 5 min** after injection; any time with infusions\n- Prevention: inject **<1 mL/s** with frequent aspiration; ultrasound",
+  "sec": "LAST and lipid rescue",
+  "src": "Thoracic 17; CMAJ; StatPearls; QRH 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Give the lipid emulsion regimen for LAST.",
+  "a": "- Stop injection, call help, 100% O2, avoid hypercarbia; benzodiazepine for seizures\n- 20% lipid bolus **1.5 mL/kg** over 2 to 3 min (~100 mL at 70 kg)\n- Infusion **15 mL/kg/h**\n- At 5 and 10 min: repeat bolus (max **three**)\n- After 5 min: double to **30 mL/kg/h**\n- Ceiling **12 mL/kg** total (~840 mL)",
+  "sec": "LAST and lipid rescue",
+  "src": "Thoracic 17; QRH 3-10, 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "How is cardiac arrest from LAST managed, and what follow-up is needed?",
+  "a": "- Standard CPR with lipid\n- Adrenaline **≤1 microgram/kg**; avoid vasopressin\n- Recovery may take **over an hour**; consider bypass\n- **Propofol is not a substitute**\n- Afterwards: amylase or lipase daily\n- Older: AAGBI 2010 1 L lipid available; StatPearls ceiling ~10 mL/kg in first 30 min",
+  "sec": "LAST and lipid rescue",
+  "src": "Thoracic 17; QRH 3-10, 2023",
+  "tag": "technique"
+ }
+]

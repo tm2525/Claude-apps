@@ -1,0 +1,170 @@
+[
+ {
+  "q": "What degree of TR should be repaired at the time of left-sided valve surgery?",
+  "a": "- **Severe TR**: repair\n- **Moderate TR**: repair as well\n- **Mild TR with dilated annulus**: now only a **may-consider**, at the cost of a higher pacemaker rate",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 tricuspid overview",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the key condition for isolated tricuspid surgery to work?",
+  "a": "It works when done **before the right ventricle fails**.\n- Isolated tricuspid surgery has carried mortality near **8–10%** because of **late referral**.",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 tricuspid overview",
+  "tag": "decision"
+ },
+ {
+  "q": "What was the design of the CTSN concomitant tricuspid repair trial (NEJM 2022)?",
+  "a": "- Annuloplasty or not at mitral surgery for **degenerative MR**\n- **401 patients** with **moderate TR**, or less than moderate TR with annulus **≥40 mm or 21 mm/m²**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; CTSN NEJM 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the results of the CTSN concomitant tricuspid repair trial?",
+  "a": "- 2-year death, reoperation or TR progression: **3.9% vs 10.2%** (RR **0.37**)\n- Driven entirely by **TR progression**\n- Severe TR **0.6% vs 5.6%**\n- Permanent pacemaker **14.1% vs 2.5%**\n- Bypass **34 min longer**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; CTSN NEJM 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "How should the CTSN tricuspid trial result be interpreted?",
+  "a": "- Annuloplasty **prevents TR progression** but has **not yet shown clinical benefit**\n- Price is a **fivefold pacemaker rate**\n- Most surgeons now repair **moderate TR** and are **more selective** for annular dilatation alone",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; CTSN NEJM 2022",
+  "tag": "viva"
+ },
+ {
+  "q": "What technical lesson does the pacemaker excess in CTSN teach about tricuspid annuloplasty?",
+  "a": "- Use an **incomplete ring**\n- Keep sutures **out of the septal segment** near the **anteroseptal commissure**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; CTSN NEJM 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What did TRILUMINATE Pivotal (NEJM 2023) show?",
+  "a": "- Tricuspid **edge-to-edge repair vs medical therapy**, **350 patients**\n- Hierarchical endpoint favoured device (**win ratio 1.48**), driven by **quality of life**\n- **No difference** in death or HF admission at 1 year",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; TRILUMINATE NEJM 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TRISCEND II (NEJM 2024) show?",
+  "a": "- **Transcatheter tricuspid valve replacement vs medical therapy**, **400 patients**\n- Better outcomes at 1 year, again **mainly quality of life**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; TRISCEND II NEJM 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "Which patients are transcatheter tricuspid therapies (TRILUMINATE, TRISCEND II) aimed at?",
+  "a": "- They improved **symptoms** without reducing death or admission\n- They are for patients at **high surgical risk**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 tricuspid overview",
+  "tag": "decision"
+ },
+ {
+  "q": "Which items make up TRI-SCORE and what score is high risk?",
+  "a": "Items: age **≥70**, NYHA **III–IV**, right heart failure signs, **high-dose diuretic**, **renal** dysfunction, **liver** dysfunction, **LVEF <60%**, **RV dysfunction**\n- Range **0–12**\n- **6 or more** = high risk; at this level early intervention gave **no benefit** over conservative care (ESC/EACTS 2025 summary)",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; items from memory, checked v Dreyfus 2022 abstract",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the first two steps of a tricuspid annuloplasty in the wet lab?",
+  "a": "- Identify the **three commissures** and the **triangle of Koch** before placing a suture\n- Start at the **anteroseptal commissure**, run **clockwise** round the anterior and posterior annulus to the **middle of the septal leaflet**\n- Leave the **gap over the conduction tissue**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 wet lab technique points",
+  "tag": "technique"
+ },
+ {
+  "q": "Where should tricuspid annuloplasty bites be shallow, and why?",
+  "a": "Shallow along the **anterior and posterior annulus**, where the **right coronary artery** runs.",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 wet lab technique points",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a tricuspid annuloplasty ring sized?",
+  "a": "By **septal leaflet length** and **anterior leaflet area**.",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 wet lab technique points",
+  "tag": "technique"
+ },
+ {
+  "q": "At what tethering height will a tricuspid ring alone fail, and what then?",
+  "a": "Tethering height **>8 mm**: ring alone will fail.\n- **Augment the anterior leaflet** or **replace**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 wet lab technique points",
+  "tag": "number"
+ },
+ {
+  "q": "What are the technical points for tricuspid valve replacement?",
+  "a": "- **Keep the leaflets**\n- Place **septal sutures through leaflet tissue**\n- Leave **permanent epicardial pacing leads**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 wet lab technique points",
+  "tag": "technique"
+ },
+ {
+  "q": "What was the design of TRIC-I-HF (NEJM 2026)?",
+  "a": "- **360 patients**, **29 German centres**, randomised **2:1**\n- Transcatheter repair + medical therapy (237) vs medical therapy alone (123)\n- Mean age **80**; **98%** edge-to-edge repair\n- Open label, investigator-initiated",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; TRIC-I-HF ESC/NEJM Aug 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the entry criteria for TRIC-I-HF?",
+  "a": "Severe TR with **right heart failure** plus a higher-risk marker:\n- **HF admission in the past year**, or\n- **Cardiorenal syndrome**, or\n- **Cardiohepatic syndrome**\nA sicker group than TRILUMINATE or TRISCEND II.",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; TRIC-I-HF ESC/NEJM Aug 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the results of TRIC-I-HF?",
+  "a": "- First RCT where transcatheter tricuspid intervention reduced **death and HF admission**\n- Win ratio **2.42** (1.76–3.33)\n- Freedom from death/HF admission at 3 years **52.4% vs 21.0%** (HR **0.40**)\n- **NNT 4** at 1 year\n- Consistent subgroups except small **torrential TR** group",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; TRIC-I-HF ESC/NEJM Aug 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What does TRIC-I-HF mean for the surgeon?",
+  "a": "- Strengthens transcatheter option for the **elderly** patient with **isolated secondary TR** at **high surgical risk**\n- Says **nothing about concomitant repair** at left-sided surgery: CTSN and the **2025 guideline** still apply",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2; TRIC-I-HF ESC/NEJM Aug 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "Which tenting measurements predict failure of tricuspid annuloplasty alone?",
+  "a": "- Tenting height **>8 mm**\n- Tenting area **>1.6 cm²**\nConsider **replacement or leaflet augmentation**.",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 echo thresholds table",
+  "tag": "number"
+ },
+ {
+  "q": "What echo thresholds define RV dysfunction in tricuspid assessment?",
+  "a": "- TAPSE **<17 mm**\n- Tricuspid annular S′ **<9.5 cm/s**\n- RV fractional area change **<35%**\n- (RV dilatation: basal diameter **>41 mm**)",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 echo thresholds table",
+  "tag": "number"
+ },
+ {
+  "q": "What TAPSE/SPAP ratio indicates RV–PA uncoupling, and what does it imply?",
+  "a": "TAPSE ÷ SPAP **<0.31 mm/mmHg**\n- RV to pulmonary artery uncoupling\n- **High risk for isolated tricuspid surgery**",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 echo thresholds table",
+  "tag": "number"
+ },
+ {
+  "q": "How is a dilated tricuspid annulus defined, and what is its implication?",
+  "a": "- 2D echo, **four-chamber**, **end-diastole**\n- **≥40 mm or >21 mm/m²**\n- **IIb** for repair with **mild TR** at left-sided surgery",
+  "sec": "Overview",
+  "src": "ST4 notes, Cardiac 2 echo thresholds table",
+  "tag": "number"
+ },
+ {
+  "q": "What does TRI-SCORE predict?",
+  "a": "**In-hospital mortality** after **isolated tricuspid valve surgery** (Dreyfus, Eur Heart J 2022).\n- Official calculator at tri-score.com; use it for clinical decisions",
+  "sec": "TRI-SCORE calculator",
+  "src": "Dreyfus J et al, Eur Heart J 2022;43:654-662",
+  "tag": "classification"
+ }
+]

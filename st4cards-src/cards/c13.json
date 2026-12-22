@@ -1,0 +1,737 @@
+[
+ {
+  "q": "What should you do in the first minute of an arrest after cardiac surgery (TSRA Primer)?",
+  "a": "- Confirm no pulse\n- Reconnect pacing wires; **pause a pacemaker briefly to unmask VF**\n- **Hand-ventilate** to exclude the ventilator\n- Check drains and the chest film",
+  "sec": "Arrest after cardiac surgery",
+  "src": "TSRA Primer ch. (Luc, revising Weide); atropine corrected vs STS 2017, TSRA ch. 124",
+  "tag": "technique"
+ },
+ {
+  "q": "How is VF or pulseless VT managed after cardiac surgery?",
+  "a": "- Up to **three stacked shocks** (200 J biphasic)\n- Then **amiodarone 300 mg**\n- Compressions and a shock every **2 minutes** until the chest is open",
+  "sec": "Arrest after cardiac surgery",
+  "src": "TSRA Primer ch. (Luc, revising Weide); atropine corrected vs STS 2017, TSRA ch. 124",
+  "tag": "technique"
+ },
+ {
+  "q": "How is asystole or severe bradycardia managed after cardiac surgery, and what about atropine?",
+  "a": "- Pace through epicardial wires: **DDD at 80 to 100, maximum output**\n- Chapter gives atropine 1 mg, but **corrected 24 Nov 2026**: atropine is **not recommended** in arrest after cardiac surgery (**class III**, STS 2017, TSRA ch. 124)",
+  "sec": "Arrest after cardiac surgery",
+  "src": "TSRA Primer ch. (Luc, revising Weide); atropine corrected vs STS 2017, TSRA ch. 124",
+  "tag": "technique"
+ },
+ {
+  "q": "What causes of PEA arrest should you think of after cardiac surgery, and what do you do?",
+  "a": "- **Tamponade**, **tension pneumothorax**, **graft occlusion**, **hypovolaemia**\n- Compressions while the chest is opened",
+  "sec": "Arrest after cardiac surgery",
+  "src": "TSRA Primer ch. (Luc, revising Weide); atropine corrected vs STS 2017, TSRA ch. 124",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the rules on resternotomy and internal massage in post-cardiac surgery arrest?",
+  "a": "- Ready within **5 minutes**\n- Routine within **10 days** of surgery; senior decision later\n- Small set: scalpel, wire cutters, heavy needle holder, retractor, sucker\n- Internal massage: protect grafts; **do not lift the heart after mitral replacement**",
+  "sec": "Arrest after cardiac surgery",
+  "src": "TSRA Primer ch. (Luc, revising Weide); atropine corrected vs STS 2017, TSRA ch. 124",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the general approach to any arrhythmia after cardiac surgery, and how are unstable tachy- and bradycardias treated?",
+  "a": "- Oxygen, volume, **potassium and magnesium**, 12-lead ECG\n- Unstable tachycardia with pulse: **synchronised cardioversion 120 to 200 J**\n- Unstable bradycardia: atropine then pacing",
+  "sec": "Arrhythmias",
+  "src": "TSRA Primer ch. (Boyd)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is new-onset AF after cardiac surgery managed according to the TSRA Primer, including the amiodarone regimen?",
+  "a": "- Unstable: **cardiovert**\n- Stable new onset: amiodarone **150 mg over 10 min**, then **1 mg/min for 6 h**, then **0.5 mg/min for 18 h**\n- Unknown duration without anticoagulation: **rate control, not cardioversion**",
+  "sec": "Arrhythmias",
+  "src": "TSRA Primer ch. (Boyd)",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you recognise and manage atrial flutter and multifocal atrial tachycardia?",
+  "a": "- **Flutter**: often 2:1 at about **150**; **adenosine 6 mg** unmasks it; cardiovert if unstable; ablation definitive\n- **MAT**: **three or more P-wave shapes**; treat hypoxia; beta-blocker or rate-limiting calcium blocker",
+  "sec": "Arrhythmias",
+  "src": "TSRA Primer ch. (Boyd)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is AV nodal re-entry tachycardia treated, and what should be avoided in pre-excitation?",
+  "a": "- AVNRT: vagal manoeuvres, then **adenosine 6 mg**, repeated to total **18 mg**\n- Antidromic tachycardia or pre-excited AF: **procainamide**; **avoid adenosine, verapamil and beta-blockers**",
+  "sec": "Arrhythmias",
+  "src": "TSRA Primer ch. (Boyd)",
+  "tag": "drug"
+ },
+ {
+  "q": "Which degrees of AV block need pacing, and how is VT with a pulse treated?",
+  "a": "- First degree and **Mobitz I benign**\n- **Mobitz II and complete block** need pacing\n- VT with pulse: cardiovert if unstable; amiodarone, procainamide or sotalol",
+  "sec": "Arrhythmias",
+  "src": "TSRA Primer ch. (Boyd)",
+  "tag": "decision"
+ },
+ {
+  "q": "Where are epicardial pacing wires placed, and which mode is used for complete heart block?",
+  "a": "- **Atrial** near the right appendage\n- **Ventricular** on bare epicardium of the **inferior wall**, away from coronaries\n- **DDD** for complete heart block\n- Code: chamber paced, chamber sensed, response, rate modulation, multisite (AOO, VOO, DOO, AAI, VVI, DDD)",
+  "sec": "Temporary pacing",
+  "src": "TSRA Primer ch. (Kramer)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the ideal capture threshold and sensing values for temporary epicardial wires?",
+  "a": "- Capture threshold ideally **under 0.7 V**\n- Sensing **0.4 to 10 mV atrial**, **0.8 to 20 mV ventricular**",
+  "sec": "Temporary pacing",
+  "src": "TSRA Primer ch. (Kramer)",
+  "tag": "number"
+ },
+ {
+  "q": "What do paced complexes look like, what does a magnet do, and how are wires removed?",
+  "a": "- Atrial spike before the P wave; ventricular spike before a **wide, LBBB-like QRS**\n- Magnet makes a permanent device pace **asynchronously** (for diathermy)\n- Removal: watch for bleeding; pull wires **before the last mediastinal drain** where possible",
+  "sec": "Temporary pacing",
+  "src": "TSRA Primer ch. (Kramer)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does an IABP work and by how much does it reduce myocardial oxygen demand?",
+  "a": "- Helium balloon in descending aorta\n- **Inflates in diastole**: raises coronary perfusion\n- **Deflates just before systole**: lowers afterload\n- Cuts myocardial O2 demand by **up to 30%**",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA Primer ch. (Layton)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the indications and contraindications for an IABP?",
+  "a": "Indications: cardiogenic shock; low output after CABG; ongoing ischaemia as a bridge; cover for high-risk intervention\nAbsolute CI: **moderate/severe AR**, **aortic dissection**, severe PAD, uncontrolled bleeding\nRelative: mild AR, sepsis",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA Primer ch. (Layton)",
+  "tag": "decision"
+ },
+ {
+  "q": "Where should the IABP tip lie, and how is it timed?",
+  "a": "- Tip just beyond left subclavian: on CXR **below aortic knuckle, above left hilum**\n- Femoral puncture **2 cm below inguinal ligament**\n- ECG trigger: inflate **mid T wave**, deflate at **R wave**\n- Pressure trigger: inflate at **dicrotic notch**, deflate before upstroke; ratios 1:1, 1:2, 1:3",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA Primer ch. (Layton)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications and rules of IABP use, and how is it removed?",
+  "a": "- Never leave in without regular inflation (**thrombus**); fast/irregular rhythm reduces benefit\n- Complications: limb ischaemia, bleeding, rupture with **helium embolism**, dissection, visceral ischaemia if too low\n- Removal: press **at least 10 min (20 on antithrombotics)**; **2 hours flat**; recheck Hb and platelets",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA Primer ch. (Layton)",
+  "tag": "complication"
+ },
+ {
+  "q": "Why is the right ventricle vulnerable, and how does a dilated RV affect the left?",
+  "a": "- Thin wall, longitudinal contraction, **very sensitive to afterload**\n- Coronary flow continues in systole until pressure rises\n- Distended RV pushes septum left and **underfills the LV**",
+  "sec": "Acute right heart failure",
+  "src": "TSRA Primer ch. (Nguyen, Miltiades)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the causes of acute right heart failure after cardiac surgery?",
+  "a": "- Ischaemia, pulmonary hypertensive crisis, **protamine reaction**, PE, tamponade, post-cardiotomy state\n- After LVAD (**at least 20%**)",
+  "sec": "Acute right heart failure",
+  "src": "TSRA Primer ch. (Nguyen, Miltiades)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which echo and pressure findings suggest RV failure?",
+  "a": "- **TAPSE under 1.7 cm**, **S' under 10 cm/s**, **FAC under 35%** (both can fall after surgery without true dysfunction)\n- **High CVP with normal wedge** suggests isolated right-sided failure",
+  "sec": "Acute right heart failure",
+  "src": "TSRA Primer ch. (Nguyen, Miltiades)",
+  "tag": "number"
+ },
+ {
+  "q": "How is acute right heart failure managed?",
+  "a": "- **Preload**: small boluses only if empty; otherwise offload (diuresis, filtration); lower PEEP\n- **Afterload**: correct hypoxia, hypercapnia, acidosis; inhaled NO or prostacyclin\n- **Inotropes**: exclude ischaemia first; milrinone or dobutamine + vasopressor for coronary perfusion\n- **Mechanical**: RV support; VA-ECMO if left side failing too",
+  "sec": "Acute right heart failure",
+  "src": "TSRA Primer ch. (Nguyen, Miltiades)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why and when is a tracheostomy performed in the ICU?",
+  "a": "- Why: prolonged ventilation, airway obstruction, secretion clearance; less sedation, easier weaning\n- About **day 7** if long support expected; about **day 14** if recovery likely\n- High O2 or PEEP need is a relative contraindication",
+  "sec": "Tracheostomy",
+  "src": "TSRA Primer ch. (Kosztowski)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the key steps of an open surgical tracheostomy.",
+  "a": "- Neck extended; incision at about **third ring below the cricoid**\n- Split strap muscles in midline; divide isthmus if in the way\n- **Oxygen under 50%** before diathermy near the airway\n- Withdraw the tube under vision; confirm with bronchoscope\n- Percutaneous: bronchoscope in, needle below third ring, wire, dilate, tube over wire, confirm",
+  "sec": "Tracheostomy",
+  "src": "TSRA Primer ch. (Kosztowski)",
+  "tag": "technique"
+ },
+ {
+  "q": "What should you do if a tracheostomy tube falls out early?",
+  "a": "- Under **14 days** or unstable: **reintubate through the mouth**\n- Do not push blindly into a fresh tract",
+  "sec": "Tracheostomy",
+  "src": "TSRA Primer ch. (Kosztowski)",
+  "tag": "complication"
+ },
+ {
+  "q": "How should you manage a major bleed from a mature tracheostomy?",
+  "a": "- Assume **tracheo-innominate fistula** until proved otherwise\n- **Oral intubation**\n- **Finger through the stoma** compressing the artery forwards against the sternum\n- Theatre with **bypass on standby**\n- (Small early bleeds: pressure; late problems: subglottic stenosis, persistent fistula)",
+  "sec": "Tracheostomy",
+  "src": "TSRA Primer ch. (Kosztowski)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the common causes and surgical sites of bleeding after cardiac surgery, and when should you reopen?",
+  "a": "- Residual heparin, platelet dysfunction, surgical sites: **mammary bed, side-branch clips, aortotomy, sternal wire holes**\n- Reopen: **over 200 mL/h** generally; trend and look of blood matter more than one reading; more tolerated after long bypass or deep arrest",
+  "sec": "Bleeding after cardiac surgery",
+  "src": "TSRA Primer ch. (Minasyan, revising Kaiser and Brewer)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the first steps, in order, for bleeding after cardiac surgery?",
+  "a": "- Warm to **37 C**\n- Control BP, agitation and shivering\n- Check drains patent\n- **Protamine** if ACT **over 130 s** or aPTT **over 1.5 × normal**\n- Then products for what is abnormal: plasma, platelets, cryoprecipitate",
+  "sec": "Bleeding after cardiac surgery",
+  "src": "TSRA Primer ch. (Minasyan, revising Kaiser and Brewer)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pitfalls in managing post-cardiac surgery bleeding, including PEEP?",
+  "a": "- PEEP: cautious rise can slow ooze but **lowers venous return** and **stretches a mammary graft**\n- Treating numbers without bleeding\n- Persisting with products for **surgical bleeding**\n- A drain that suddenly stops may be **blocked, with tamponade to follow**",
+  "sec": "Bleeding after cardiac surgery",
+  "src": "TSRA Primer ch. (Minasyan, revising Kaiser and Brewer)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the difference between defibrillation and cardioversion?",
+  "a": "- **Defibrillation**: unsynchronised, for VF\n- **Cardioversion**: synchronised to the R wave, for AF, flutter, re-entry tachycardias, VT with pulse\n- An unsynchronised shock can cause VF\n- Pads: front and back, or right of sternum and apex; move them after a failed shock",
+  "sec": "Defibrillation and cardioversion",
+  "src": "TSRA Primer ch. (West)",
+  "tag": "technique"
+ },
+ {
+  "q": "What biphasic energies are used externally and internally?",
+  "a": "- **AF 120 to 200 J**; **flutter 50 to 100 J**; **VT with pulse 100 J**; **VF/pulseless VT 120 to 200 J**\n- Internal paddles **10 to 20 J**, increasing; keep off distal anastomoses\n- Failure: poor contact, high K or electrolyte problem, cold heart",
+  "sec": "Defibrillation and cardioversion",
+  "src": "TSRA Primer ch. (West)",
+  "tag": "number"
+ },
+ {
+  "q": "How is total body water distributed, and what is the hourly maintenance fluid rule?",
+  "a": "- Body water **two-thirds** of weight; two-thirds intracellular; of extracellular third, **one third plasma**, two-thirds interstitial\n- **4-2-1 rule**: 4 mL/kg first 10 kg, 2 mL/kg next 10 kg, then 1 mL/kg: **110 mL/h at 70 kg**",
+  "sec": "Ward calls: fluids, electrolytes and high blood pressure (intern guide)",
+  "src": "TSRA Primer intern guide (McMullen; Deitz), US units",
+  "tag": "physiology"
+ },
+ {
+  "q": "What potassium and magnesium targets are used in cardiac patients, and how much does replacement raise them?",
+  "a": "- **K 4.0**; 10 mmol IV raises by about **0.1**; no more than **10 mmol/h peripherally**\n- **Mg 2.0 mEq/L** (about 1.0 mmol/L); **1 g MgSO4** raises by about **0.1**",
+  "sec": "Ward calls: fluids, electrolytes and high blood pressure (intern guide)",
+  "src": "TSRA Primer intern guide (McMullen; Deitz), US units",
+  "tag": "number"
+ },
+ {
+  "q": "How should calcium and phosphate be replaced?",
+  "a": "- Calcium: correct for albumin; **chloride only centrally**, gluconate peripherally\n- Phosphate: **15 mmol IV** raises by about **0.5 mg/dL**",
+  "sec": "Ward calls: fluids, electrolytes and high blood pressure (intern guide)",
+  "src": "TSRA Primer intern guide (McMullen; Deitz), US units",
+  "tag": "number"
+ },
+ {
+  "q": "How should postoperative high blood pressure be assessed and treated?",
+  "a": "- Look for pain, agitation, withdrawal, missed tablets, hypoxia, fluid overload, infarction\n- Treat systolic **over about 170 to 180**; avoid big drops in severe valve disease or poor ventricles; some run higher deliberately (aortic stent, oesophagectomy, stroke)\n- Nil by mouth: **hydralazine 10 mg, labetalol 10 mg or metoprolol 5 mg IV**",
+  "sec": "Ward calls: fluids, electrolytes and high blood pressure (intern guide)",
+  "src": "TSRA Primer intern guide (McMullen; Deitz), US units",
+  "tag": "decision"
+ },
+ {
+  "q": "How is mean arterial pressure calculated, and what target is used?",
+  "a": "- MAP = **(2 × diastolic + systolic) / 3** = diastolic + one third of pulse pressure\n- Target **60 to 65 mmHg**: best single predictor of organ perfusion",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management, web reader notes",
+  "tag": "physiology"
+ },
+ {
+  "q": "What cuff size is correct for BP measurement, and what errors arise?",
+  "a": "- Width about **40%** of arm circumference, bladder about **80%**\n- **Too small reads high**, too large reads low\n- Error up to **40 mmHg**: check the cuff before treating a number",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management, web reader notes",
+  "tag": "number"
+ },
+ {
+  "q": "How is a pulmonary artery catheter inserted and zeroed, and what are the two golden rules?",
+  "a": "- Via introducer sheath in IJ or subclavian\n- Zero at **4th intercostal space, mid-axillary line**; test balloon first, discard an eccentric one\n- **Never advance with balloon down** (perforation)\n- **Never withdraw with balloon up**",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management, web reader notes",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you wedge a PA catheter and check its position?",
+  "a": "- Watch trace through RA, RV, PA and wedge; **deflate once wedged**\n- Persistent wedge trace = too far in: **pull back 1 to 2 cm**\n- Check PA waveform and CXR (tip should not lie below middle third of lung field; wording uncertain)\n- Ports: proximal RA pressure; distal mixed venous sat; extra port drugs",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management, web reader notes",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the normal RA, RV, PA and wedge pressures from a PA catheter?",
+  "a": "- **RA** 2 to 6 (8 to 10 may be wanted after surgery; high in RV failure and tamponade, not a volume gauge alone)\n- **RV** 20 to 30 / 3 to 7\n- **PA** systolic 18 to 25, mean 12 to 16\n- **Wedge** 4 to 12 (stands in for LA/LVEDP; high in LV failure and MS)",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management, web reader notes",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal cardiac output, cardiac index and stroke volume variation?",
+  "a": "- Output **4 to 8 L/min**\n- Index **2.5 to 4 L/min/m²**\n- SVV **below about 10 to 13%** when filled; higher predicts fluid response; **only valid on a ventilator**",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management, web reader notes",
+  "tag": "number"
+ },
+ {
+  "q": "How is pulmonary hypertension defined in the TSRA chapter compared with ESC/ERS 2022?",
+  "a": "- Chapter (older): mean PAP **above 25**\n- **ESC/ERS 2022**: mean PAP **over 20 mmHg** at rest; pre-capillary also needs wedge **15 or less** and PVR **over 2 WU**",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer (mean >25) vs ESC/ERS 2022, checked 25 Nov 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What are the receptor actions and doses of noradrenaline and adrenaline in the TSRA chapter?",
+  "a": "- **Noradrenaline**: strong alpha-1, some beta-1; start **0.05**, up to 3.3 mcg/kg/min; **first-line pressor** in most shock including cardiogenic\n- **Adrenaline**: alpha-1, beta-1, beta-2 about equally; **0.01 to 0.2**, up to 2 mcg/kg/min; inotrope, raises rate, constricts",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management (US chapter doses, ceilings above UK practice)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the actions and doses of phenylephrine and vasopressin?",
+  "a": "- **Phenylephrine**: pure alpha-1; **40 to 160**, up to 730 mcg/min; arterial constriction only; **reflex bradycardia**\n- **Vasopressin**: V1; **0.01 to 0.04 units/min**, usual start 0.03; pure constrictor, **added to noradrenaline**, not used alone first",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management (US chapter doses, ceilings above UK practice)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the actions and doses of dopamine, milrinone and dobutamine?",
+  "a": "- **Dopamine**: alpha + beta at 5 to 15, mainly alpha above 15; start 2 to 5, up to 20 mcg/kg/min\n- **Milrinone**: PDE inhibitor; **0.125 to 0.25**, max 0.75; inotrope and dilator for RV failure, cardiogenic shock\n- **Dobutamine**: mainly beta-1; 2 to 5, up to 20; raises output, little BP change; can dilate, **avoid in refractory hypotension**",
+  "sec": "Haemodynamic management",
+  "src": "TSRA Primer haemodynamic management (US chapter doses, ceilings above UK practice)",
+  "tag": "drug"
+ },
+ {
+  "q": "How is postoperative hypotension defined and what are its causes?",
+  "a": "- **Systolic below 100 mmHg**\n- Hypovolaemia, bleeding, sepsis, MI, drugs (sedatives, antihypertensives, **opioids**, diuretics, nitrates), arrhythmia, tamponade, tension pneumothorax, cardiomyopathy, vasoplegia, PE",
+  "sec": "Ward call: hypotension",
+  "src": "TSRA Primer intern guide: hypotension (Shah)",
+  "tag": "viva"
+ },
+ {
+  "q": "What bedside assessment and quick test are used for hypotension?",
+  "a": "- Rate, lying and standing BP, urine output (expect **0.5 mL/kg/h**), sats, skin and cap refill, CVP; compare with baseline\n- **Passive leg raise** (worth **150 to 300 mL** bolus): watch heart rate\n- Tests: gas, lactate, BNP, U&E, ECG, CXR, echo, IVC ultrasound",
+  "sec": "Ward call: hypotension",
+  "src": "TSRA Primer intern guide: hypotension (Shah)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the first fluid treatment for hypotension, and what if heart failure, valve or liver disease is present?",
+  "a": "- **1 L isotonic crystalloid**, only if no heart failure, severe valve or liver disease\n- If present: **250 mL 5% albumin** or **100 mL 25% albumin**; diuretic only after speaking to a senior\n- No response: senior aware, ICU, pressor/inotrope chosen at consultant level",
+  "sec": "Ward call: hypotension",
+  "src": "TSRA Primer intern guide: hypotension (Shah)",
+  "tag": "decision"
+ },
+ {
+  "q": "What patterns in a hypotensive patient point to bleeding, sepsis or infarction?",
+  "a": "- Falling urine output **not answering fluid**: bleeding, check FBC\n- Falling urine output + **tachycardia and fever**: sepsis (fluid, antibiotics, senior)\n- **Chest pain** + tachycardia: infarction\n- Urine output is a better guide to filling than pulse; in asymptomatic patients **review opioids first**",
+  "sec": "Ward call: hypotension",
+  "src": "TSRA Primer intern guide: hypotension (Shah)",
+  "tag": "decision"
+ },
+ {
+  "q": "You are called to a postoperative patient in respiratory distress. What is the differential, most feared first?",
+  "a": "- Pneumothorax or haemothorax\n- Aspiration\n- Pulmonary embolism\n- Infarction\n- Fluid overload\n- Mucus plugging, bronchospasm, pneumonia, COPD flare, anaphylaxis",
+  "sec": "Ward call: respiratory distress",
+  "src": "TSRA Primer intern guide: respiratory distress (Boyd)",
+  "tag": "viva"
+ },
+ {
+  "q": "What should you look for on examining a breathless postoperative patient, and which tests do you send?",
+  "a": "- Can they speak, sweating, neck veins, stridor, wheeze, equal air entry, rhythm, murmur, **pulsus paradoxus**, leg swelling\n- Tests: oximetry, gas, ECG, portable CXR; CT after senior discussion; leg vein ultrasound if PE suspected\n- First treatment: high-flow O2 by non-rebreathing mask (care in COPD)",
+  "sec": "Ward call: respiratory distress",
+  "src": "TSRA Primer intern guide: respiratory distress (Boyd)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which breathless ward patients must leave the ward, and what is the blood gas trap?",
+  "a": "- Anyone needing a **non-rebreathing mask** to hold sats\n- Anyone **confused** with respiratory distress\n- Trap: a **normal gas does not reassure** if using accessory muscles, breathing fast or confused; ask how long the effort can last\n- Cannot intubate, unresponsive: oral airway and bag-mask until help arrives",
+  "sec": "Ward call: respiratory distress",
+  "src": "TSRA Primer intern guide: respiratory distress (Boyd)",
+  "tag": "decision"
+ },
+ {
+  "q": "Where should a tension pneumothorax be decompressed? Give the chapter and UK/ATLS positions.",
+  "a": "- Chapter: **14 or 16 G** needle, **2nd ICS mid-clavicular**, then a drain\n- **NICE NG39**: prefers **open thoracostomy** when the skill is available\n- Defence guidelines: 2nd ICS MCL primary; 5th space anterior to mid-axillary if that fails\n- ATLS 10 (secondary reports, manual not seen): **4th to 5th ICS anterior axillary line** in adults",
+  "sec": "Ward call: respiratory distress",
+  "src": "TSRA Primer (2nd ICS MCL); NICE NG39; Defence guidelines; ATLS 10 secondary reports, checked 3 Dec 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe rapid sequence induction as the TSRA Primer lists it.",
+  "a": "- Pre-oxygenate **100% for 3 to 5 min**\n- Induction: **etomidate 0.3 mg/kg** (about 30 mg); some use ketamine\n- Severe HF, cardiogenic shock or RV failure: induction can cause collapse; **noradrenaline ready in the room**",
+  "sec": "Ward call: respiratory distress",
+  "src": "TSRA Primer intern guide: RSI; vecuronium dose to check",
+  "tag": "drug"
+ },
+ {
+  "q": "What muscle relaxants are used for RSI, and how is tube position confirmed?",
+  "a": "- **Suxamethonium 1 mg/kg**: onset 30 to 60 s, lasts 6 to 10 min; avoid in **renal failure, high K, crush**\n- Otherwise rocuronium or vecuronium **0.6 to 1.2 mg/kg** (check vecuronium dose)\n- Confirm: through the cords, **CO2 detector turns yellow**, misting, equal breath sounds, silent stomach, sats, CXR",
+  "sec": "Ward call: respiratory distress",
+  "src": "TSRA Primer intern guide: RSI; vecuronium dose to check",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the causes of postoperative tachycardia, grouped by mechanism?",
+  "a": "- **Reactive**: waking, pain, sepsis, fever, loss of vagal tone (after hiatal surgery or vagotomy), trauma, MI, drugs\n- **Compensatory**: bleeding, hypovolaemia, pump failure, PE, shunt, hypoxia\n- **Organic**: primary arrhythmia (accessory pathways unmasked), thyroid dysfunction",
+  "sec": "Ward call: tachycardia",
+  "src": "TSRA Primer intern guide: tachycardia (Birjiniuk)",
+  "tag": "viva"
+ },
+ {
+  "q": "When should postoperative tachycardia be slowed with drugs, and how do you think about the cause?",
+  "a": "- Treat the cause; beta or calcium blocker only if **prolonged or impairing the heart**\n- Find which part of O2 delivery is short: low stroke volume (poor filling, weak ventricle, obstruction) or low O2 carriage (blood loss, hypoxia, shunt)",
+  "sec": "Ward call: tachycardia",
+  "src": "TSRA Primer intern guide: tachycardia (Birjiniuk)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the oxygen delivery equation?",
+  "a": "DO2 = cardiac output × (**1.34 × Hb × SaO2 + 0.003 × PaO2**)\nMultiply by **10** to convert per decilitre to per litre",
+  "sec": "Ward call: tachycardia",
+  "src": "Formula from memory; checked 25 Nov 2026 vs TSRA ch. 122",
+  "tag": "physiology"
+ },
+ {
+  "q": "What fixed order is recommended for reading the ECG after cardiac surgery, and why start with output?",
+  "a": "- **Output first**: look at the arterial line; organised ECG with flat arterial, CVP and PA traces = **arrest** (STS 2017, I C); spikes can make QRS-like shapes with no output\n- Rate and regularity; atrial activity; P–QRS relation and PR\n- QRS width; ST/T/Q by territory against pre-op ECG\n- QT, J point, voltage; pacing capture and sensing; atrial electrogram if P waves unclear",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "STS 2017 (via notes); ECG part 1 order",
+  "tag": "technique"
+ },
+ {
+  "q": "Which ECG leads correspond to which walls and coronary arteries?",
+  "a": "- **Anterior** V1 to V4: LAD (anteroseptal change highly specific)\n- **Inferior** II, III, aVF: RCA or distal circumflex\n- **Lateral** I, aVL, V5, V6: proximal circumflex; isolated lateral: D1, OM or ramus\n- **Posterior**: ST depression with tall broad R in V1 to V3; confirm V7 to V9\n- **RV**: V4R most useful; proximal RCA; RV infarct in about **40%** of inferior infarcts",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Morris BMJ 2002; Burns LITFL 2018; Fifth UDMI (notes)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you tell an RCA from a circumflex inferior infarct, and how useful is reciprocal depression?",
+  "a": "- ST elevation **III > II**: RCA (sens **0.94**, spec 0.32, PPV 0.85)\n- **II > III**: circumflex (spec 0.94, PPV 0.55)\n- Reciprocal depression in up to **70% inferior**, **30% anterior** infarcts; sens and PPV **over 90%**, but absence does not exclude",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Farhat-Sabet Open Heart 2023; Morris BMJ 2002",
+  "tag": "number"
+ },
+ {
+  "q": "Which coronary is at risk after mitral repair, tricuspid repair and root replacement?",
+  "a": "- Mitral repair: **circumflex**\n- Tricuspid repair: **right coronary**\n- Root: **the button**\n- After CABG the territory leads to the graft",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Emergencies card 12 (notes)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you distinguish ST elevation from ischaemia, pericarditis and early repolarisation?",
+  "a": "- **Ischaemia**: one territory, straight then convex, reciprocal depression, Q waves\n- **Pericarditis**: widespread, concave \"saddle\", ST depression in aVR, **PR depression** (elevated in aVR ~60%), no reciprocal change, four stages over weeks\n- **Early repol**: mainly V3 to V6, concave, notched J point, unchanged on old ECG",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Marinella AFP 1998; Alraies CCJM 2013",
+  "tag": "decision"
+ },
+ {
+  "q": "What ST/T ratio helps separate pericarditis from early repolarisation, and what points to infarction instead?",
+  "a": "- ST/T ratio in V6 **over 0.25** = pericarditis; **under 0.25** = early repolarisation (Alraies: in I, V4 to V6)\n- Pericarditis ST elevation rarely **over 5 mm**\n- Q waves or high-grade block point to infarction",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Marinella AFP 1998; Alraies CCJM 2013",
+  "tag": "number"
+ },
+ {
+  "q": "What weight do EACTS 2024 and the Fourth UDMI give a new Q wave after CABG?",
+  "a": "- ST and conduction changes common after CABG (**3.4 to 55.8%**), often transient\n- **EACTS 2024**: isolated new Q wave **not diagnostic**\n- **Fourth UDMI** still lists it as a supporting criterion",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Notes: EACTS 2024, Fourth and Fifth UDMI (Cardiac 17), not re-read",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the Fifth Universal Definition (2026) diagnose procedure-related MI after cardiac surgery?",
+  "a": "- Within 30 days: needs **coronary complication on angiography** and/or **new wall motion abnormality or loss of viable myocardium** on imaging\n- ECG change prompts imaging but **does not make the diagnosis**\n- Troponin **over 35 × URL at 24 h** makes MI \"likely\"\n- Graft failure after 30 days = **primary MI**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Notes: EACTS 2024, Fourth and Fifth UDMI (Cardiac 17), not re-read",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the significance of new LBBB and new RBBB after cardiac surgery?",
+  "a": "- New LBBB: supporting criterion for type 5 MI under 3rd and 4th UDMI and VARC-3; in paced rhythm or LBBB use **Sgarbossa**\n- New RBBB after CABG: **13 of 169 (8%)**, 9 transient (under 48 h); no new LBBB; higher peak CK-MB with RBBB",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Notes; Seitelberger EJCTS 2000 (tables unread)",
+  "tag": "number"
+ },
+ {
+  "q": "What should you do with suspected graft ischaemia after cardiac surgery?",
+  "a": "- Triggers: regional ST elevation with reciprocal change, new wall motion abnormality, VT or sudden instability\n- **Echo, then urgent angiography (I C)**\n- **Do not wait for the troponin peak**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 1: a fixed order, and new ischaemia",
+  "src": "Emergencies card 12 (notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is AF after CABG and when does it peak?",
+  "a": "- Commonest arrhythmia\n- About **a third** after CABG\n- Peaks on **days 2 to 3**; look for a trigger",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Notes; ESC SVT 2019; Batra 2008",
+  "tag": "number"
+ },
+ {
+  "q": "What does typical atrial flutter look like on the ECG, and what caution applies after cardiac surgery?",
+  "a": "- Regular atrial activity **250 to 330/min**\n- **Negative sawtooth** in II, III, aVF; **positive in V1**\n- Regular ventricular rate about **150** suggests 2:1\n- After atrial incisions, cannulation or AF surgery may be atypical; atypical ECG **does not exclude** isthmus-dependent flutter",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Notes; ESC SVT 2019; Batra 2008",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you recognise junctional rhythm, and what is its haemodynamic cost and fix?",
+  "a": "- Regular, narrow; no P wave or inverted P just after QRS; short RP or AV dissociation\n- Loses atrial kick (**up to 20%** of output)\n- **Atrial pacing faster than the junctional rate** restores AV synchrony",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Notes; ESC SVT 2019; Batra 2008",
+  "tag": "classification"
+ },
+ {
+  "q": "How does adenosine help sort a regular narrow complex tachycardia?",
+  "a": "- **Flutter** persists with transient high-grade AV block\n- **AVNRT and AVRT** stop abruptly\n- **Sinus or junctional** tachycardia slows gradually then speeds up again",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "ESC SVT 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the acute treatment of atrial flutter (ESC SVT 2019)?",
+  "a": "- Synchronised cardioversion if unstable: **I B**\n- Low-energy cardioversion, **100 J biphasic or less**: **I B**\n- **High-rate atrial pacing** with pacemaker/ICD in place: **I B**\n- IV beta-blocker, diltiazem or verapamil for rate: **IIa B**\n- Amiodarone if nothing else: **IIb C**\n- Ibutilide and dofetilide contraindicated with long QTc",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "ESC SVT 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you overdrive pace atrial flutter after cardiac surgery?",
+  "a": "Through the atrial wires, pace **20 to 30/min above the flutter rate** for up to about **20 seconds**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Gillham BJA Educ 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "In whom does junctional ectopic tachycardia occur, and what is the drug of choice?",
+  "a": "- Mostly after **infant heart surgery**: **amiodarone** is drug of choice\n- Adult case after mechanical AVR: narrow tachycardia **173/min** with one retrograde P to every two QRS = accelerated junctional tachycardia",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "ESC SVT 2019; Arshi 2010 case report",
+  "tag": "drug"
+ },
+ {
+  "q": "Why does aortic valve surgery cause heart block, and how often?",
+  "a": "- His bundle lies below the commissure between the **non-coronary and right cusps**\n- Persistent high-grade block up to **5.7%** of AVRs\n- Pacemaker in **3 to 7%** of isolated SAVR; new LBBB **4 to 8%**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Notes (TSRA ch. 85, 45); Chen ACS 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where is the conduction tissue at risk in mitral, tricuspid and myectomy surgery, and how often does block occur?",
+  "a": "- **Mitral**: His near **posteromedial commissure**; block up to **1.8%** of MVRs\n- **Tricuspid**: AV node in **triangle of Koch** by septal leaflet; rings left open over it\n- **Myectomy/subaortic membrane**: complete block if resection too far right under membranous septum; **4 to 5%** after membrane resection\n- **CABG**: about **1%**; new RBBB 8%, mostly transient",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Notes (TSRA, Cardiac 2, ESC 2021); Seitelberger",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the pacemaker rate after TAVI and its strongest predictor?",
+  "a": "- **3.4 to 25.9%**\n- **Pre-existing RBBB** is the strongest predictor",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Notes (TSRA, Cardiac 2, ESC 2021); Seitelberger",
+  "tag": "number"
+ },
+ {
+  "q": "What AV block and pacemaker rates does Gillham quote by operation, and what predicts pacing in Al-Ghamdi's series?",
+  "a": "- Gillham (US review, >77,000 ops): AV block **2.4%** CABG, **23.5%** MVR, **10.3%** mechanical AVR; PPM **11.3%** AVR+MVR, **8.6%** MVR, **5.2%** AVR (higher than TSRA)\n- Al-Ghamdi (1,234 pts): **1.6%** paced within 90 days; complete block 65%; predictors **PH, reoperation, pre-op LBBB**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "Gillham BJA Educ 2023 (primaries not read); Al-Ghamdi Cardiol Res 2016",
+  "tag": "number"
+ },
+ {
+  "q": "How long should you wait before a permanent pacemaker for heart block after cardiac surgery (ESC 2021)?",
+  "a": "- High-degree or complete block: observe **at least 5 days** (3 to 7 usual): **I C**; shorten if escape rhythm low/absent and recovery unlikely\n- Complete block within 24 h of valve surgery persisting 48 h: earlier implant may be considered\n- Endocarditis surgery with complete block in theatre + predictor: **immediate epicardial pacemaker IIa C**\n- Sinus node dysfunction: observe **up to 6 weeks IIa C**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "ESC 2021 pacing (from tab k16, notes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is permanent pacing indicated after TAVI (ESC 2021)?",
+  "a": "- Complete or high-degree block lasting **24 to 48 h**: **I B**\n- New **alternating BBB**: **I C**\n- Pre-existing **RBBB plus any new disturbance**: consider early pacing **IIa B**\n- New LBBB with QRS **over 150 ms** or PR **over 240 ms**, stable over 48 h: ambulatory ECG or EP study **IIa C**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "ESC 2021 pacing (from tab k16, notes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why wait before implanting a permanent pacemaker after surgery?",
+  "a": "Up to **25%** of patients paced for AV block are **not pacemaker dependent** at follow-up",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 2: AF, flutter, junctional rhythm and heart block",
+  "src": "ESC 2021 pacing (from tab k16, notes)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you record an atrial electrogram from epicardial wires?",
+  "a": "- Connect atrial wires to the **right and left arm leads**: lead I shows a **bipolar** AEG, other limb leads unipolar\n- Or 12-lead with the **V1 electrode clipped to an atrial wire**\n- Adaptor can feed a V channel for continuous display\n- Find QRS on surface lead, match the V on AEG; the **A is a separate sharp spike**; label every A and V",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Batra 2008; Peotter 2021; UW AEG pages",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the atrial electrogram show in sinus tachycardia, flutter, AF and junctional rhythm?",
+  "a": "- **Sinus tachy**: one A before each V; rate changes gradually\n- **Flutter**: fixed A rate about **200 to 350/min**; 2:1 or 3:1 to V\n- **AF**: rapid A **over 350/min**; irregular V\n- **Junctional**: A falls on or just after each V (closely follows QRS end in JET)",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Batra 2008; Peotter 2021; UW AEG pages",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the atrial electrogram show in heart block, sinus node dysfunction and VT?",
+  "a": "- **Heart block**: more A than V\n- **Sinus node dysfunction**: more V than A\n- **VT**: more V than A, or 1:1\n- No source gave an accuracy figure against the surface ECG",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Batra 2008; Peotter 2021; UW AEG pages",
+  "tag": "decision"
+ },
+ {
+  "q": "How do AAI, VVI and DDD pacing appear on the strip?",
+  "a": "- **AAI**: spike, P wave, own narrow QRS; needs intact AV conduction; without native beats cannot be told from AOO\n- **VVI**: spike, broad QRS, no P; no atrial kick\n- **DDD**: atrial spike + P, AV delay (**160 to 200 ms**), ventricular spike; lengthening AV delay lets conducted QRS inhibit V pacing",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "When are DDI and asynchronous (AOO, VOO, DOO) modes used?",
+  "a": "- **DDI**: does not track atrium; for **paroxysmal AF or flutter**, or after pacemaker-mediated tachycardia in DDD\n- **AOO/VOO/DOO**: no sensing; **emergencies and diathermy only** (R-on-T risk)\n- Turn **pacing detection on** at the monitor for every paced patient",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What is failure to capture, what causes it, and what are the first steps?",
+  "a": "- Spikes on time, **no complex (no pressure wave)** after some\n- Causes: wire off heart, loose connection, low output, fibrosis, MI, electrolytes, drugs, after a shock\n- Check connections, **raise output**, echo for effusion; atrial wire: has AF started? Reverse bipolar pair or unipolar circuit with skin electrode",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023; Nickson LITFL 2019",
+  "tag": "complication"
+ },
+ {
+  "q": "What is failure to pace, and how is it managed?",
+  "a": "- A **pause with no spikes**\n- Connections, battery, cross-talk; usually **oversensing** (muscle, shivering, diathermy, T waves)\n- **Raise the sensitivity value** (less sensitive) or go asynchronous",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023; Nickson LITFL 2019",
+  "tag": "complication"
+ },
+ {
+  "q": "What are undersensing, cross-talk and pacemaker-mediated tachycardia, and how is each fixed?",
+  "a": "- **Undersensing**: spikes march through native beats, can hit T wave; sensitivity value too high: **lower it**; after R-on-T VF: pause, defibrillate, recheck\n- **Cross-talk**: ventricular standstill in dual-chamber; atrial spike sensed on V channel: reduce sensitivity or output\n- **PMT**: paced tachycardia just under upper rate; retrograde P tracked in DDD: pause, **lengthen PVARP**, DDI or VVI",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023; Nickson LITFL 2019",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you check the underlying rhythm and the sensing threshold of temporary wires?",
+  "a": "- Check at least **daily**, patient **warm (over 36 °C)**, K normal\n- Underlying rhythm: pause button or turn rate down slowly; **never turn down output or unplug**\n- Sensing (native rhythm only): rate below native; lower sensitivity value until sense light flashes each beat; LITFL then sets **half that value**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023; Nickson LITFL 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you check the capture threshold, what values are acceptable, and what safety margin is used?",
+  "a": "- Pace above native rate, reduce output until capture lost, then turn straight back up\n- **Under 5 mA** acceptable; **5 to 10 mA** discuss rewiring; **over 10 mA** unacceptable\n- Margin: LITFL and Batra **twice threshold**; Gillham just above threshold at closure so a displaced wire shows early\n- Thresholds rise after about **day 4**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 3: the atrial electrogram and the temporary pacing strip",
+  "src": "Gillham BJA Educ 2023; Nickson LITFL 2019",
+  "tag": "number"
+ },
+ {
+  "q": "In what order do ECG changes of hyperkalaemia appear?",
+  "a": "- Tall peaked T\n- Flat P and long PR\n- Wide QRS, bundle or fascicular block\n- Sine wave, VF, PEA or asystole\n- Also bradycardia, high-grade block, slow junctional escape",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "LITFL 2018; Teymouri 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "How reliable is the ECG for hyperkalaemia, and how does high potassium affect pacing and shocks?",
+  "a": "- Poor test: sensitivity **0.50**, specificity **0.90 to 0.92**\n- Deaths at **7.4 to 8.0 mmol/L** with no obvious change; can mimic infarction or Brugada\n- High K causes **failed shocks** and **failure to capture**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "LITFL 2018; Teymouri 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What is an Osborn wave and how does it relate to temperature?",
+  "a": "- Positive hump **at least 1 mm** at end of QRS, in two beats\n- Present in **over 80%** of moderate hypothermia (below **35 °C**); in **all leads below 30 °C**\n- Height rises as temperature falls\n- Other J-wave causes: **hypercalcaemia, Brugada**, after resuscitation",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Kanna 2003; LITFL 2018",
+  "tag": "classification"
+ },
+ {
+  "q": "What other ECG signs does hypothermia produce?",
+  "a": "- Sinus bradycardia\n- Long PR, QRS and QT (QTc **640 ms** at about 28 °C in Kanna's case)\n- AF and junctional rhythm; shivering artefact\n- VF or asystole when severe",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Kanna 2003; LITFL 2018",
+  "tag": "complication"
+ },
+ {
+  "q": "What ECG signs suggest pericardial effusion, and why are they unreliable after cardiac surgery?",
+  "a": "- Sinus tachycardia and **low voltage**: QRS **5 mm or less** in every limb lead and **10 mm or less** in V1 to V6\n- **Electrical alternans**: specific but not sensitive\n- After surgery the collection is often **local**; ECG may show neither; diagnosis is **clinical and echo-led**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Alraies 2013; k14 Tamponade; Emergencies card 2",
+  "tag": "number"
+ },
+ {
+  "q": "How should the QT be measured in the ICU?",
+  "a": "- QRS onset to end of T in one lead with clear T end; **same lead each time**\n- **Bazett overcorrects above about 85/min**: Fridericia is an alternative\n- With new BBB, **subtract the extra QRS width**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Drew JACC 2010 (first 100,000 chars)",
+  "tag": "technique"
+ },
+ {
+  "q": "What QT values are abnormal and need action (AHA/ACCF 2010)?",
+  "a": "- Upper normal (99th centile): **470 ms men**, **480 ms women**\n- Act if **over 500 ms** or a rise of **60 ms or more** after starting a drug\n- Torsades runs at **160 to 240/min**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Drew JACC 2010 (first 100,000 chars)",
+  "tag": "number"
+ },
+ {
+  "q": "What ECG warning signs and risk factors precede torsades de pointes?",
+  "a": "Warning signs: distorted T and U waves; QT longest after a pause; **short-long-short** sequences; T-wave alternans\nRisk factors: low K or Mg, diuretics, bradycardia and pauses, HF, **female**, age **over 65**, several QT drugs, rapid IV infusion",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Drew JACC 2010 (first 100,000 chars)",
+  "tag": "complication"
+ },
+ {
+  "q": "Which ICU drugs prolong the QT according to Drew, and what about amiodarone?",
+  "a": "- Sotalol, procainamide, ibutilide, haloperidol, droperidol, chlorpromazine, erythromycin, clarithromycin, methadone\n- Drew excluded **amiodarone as low risk**; notes stop amiodarone at QTc **over 500 ms**\n- Ondansetron not in the part read",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Drew JACC 2010 (first 100,000 chars)",
+  "tag": "drug"
+ },
+ {
+  "q": "How is QT prolongation or torsades treated?",
+  "a": "- Stop the drug\n- **Magnesium 2 g IV** whatever the serum level (**IIa B**)\n- Potassium **4.5 to 5** may be considered (**IIb C**)\n- **Pace above 70/min** to prevent pauses (wires after surgery)\n- Cardiovert if sustained",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Drew JACC 2010 (first 100,000 chars)",
+  "tag": "drug"
+ },
+ {
+  "q": "What proportion of broad complex tachycardias are VT, and how should they be treated by default?",
+  "a": "- QRS over 120 ms: **VT ~80%**, SVT with aberrancy ~15%, pre-excited ~5%\n- **Treat as VT until proved otherwise**\n- After surgery the atrial electrogram shows AV dissociation directly",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Katritsis 2020; ESC SVT 2019",
+  "tag": "number"
+ },
+ {
+  "q": "Which ECG criteria favour VT over SVT with aberrancy?",
+  "a": "- **AV dissociation**; fusion or capture beats\n- All chest leads negative (concordance)\n- No RS in any chest lead, or RS **over 100 ms**\n- Initial R wave in **aVR**\n- R-wave peak time in II **50 ms or more**\n- QRS **over 140 ms** with RBBB shape or **over 160 ms** with LBBB shape",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Katritsis 2020; ESC SVT 2019",
+  "tag": "classification"
+ },
+ {
+  "q": "How is an undiagnosed broad complex tachycardia treated (ESC SVT 2019)?",
+  "a": "- Unstable: synchronised cardioversion **I B**\n- Adenosine only **without pre-excitation**: **IIa C**\n- If vagal and adenosine fail: procainamide **IIa B** or amiodarone **IIb B**\n- **Verapamil not recommended (III B)**",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "Katritsis 2020; ESC SVT 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the key ECG traps and viva points after cardiac surgery?",
+  "a": "- Diffuse saddle ST elevation with PR depression = **pericarditis** until regional; one territory with reciprocal change = **graft** until proved otherwise\n- A spike + QRS-like shape is **not capture unless the arterial line moves**\n- Never test underlying rhythm by turning output down\n- Regular narrow rhythm about **150** = **flutter 2:1** until shown otherwise; AEG settles it, atrial wires can pace it out",
+  "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
+  "src": "ECG part 4 traps and viva points (from cited sources)",
+  "tag": "viva"
+ }
+]

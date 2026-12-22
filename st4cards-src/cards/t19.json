@@ -1,0 +1,870 @@
+[
+ {
+  "q": "What are the five phases of lung development and their timing?",
+  "a": "- **Embryonic** <5 weeks: diverticulum, lung buds, mainstem bronchi by week 5\n- **Pseudoglandular** 5–16 weeks: bronchial branching; no alveoli\n- **Canalicular** 16–25 weeks: alveoli and capillaries begin; type I pneumocytes by 20 w; surfactant (L:S ratio)\n- **Terminal sac** 26 w to birth\n- **Alveolar** birth to 8 years: number rises to 8, size to 21",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the incidence of oesophageal atresia with TEF and what are its associations?",
+  "a": "- **1 in 3500** live births (ch. 33: about 1 in 4000)\n- VACTERL, CHARGE, Down syndrome, DiGeorge, polysplenia, Pierre Robin, Feingold, Fanconi\n- Antenatal: small or absent stomach, polyhydramnios\n- Drooling, choking or cyanosis with first feed; NG tube won't pass",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "Give the Gross classification of oesophageal atresia and TEF with frequencies.",
+  "a": "- **A** EA without fistula: 8%\n- **B** EA with proximal fistula: 1%\n- **C** EA with distal TEF: **85%**\n- **D** proximal and distal fistulas: 2%\n- **E** H-type TEF without atresia: 4%",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "How is oesophageal atresia with TEF repaired, and what are the long-term problems?",
+  "a": "- **Right thoracotomy**, extrapleural dissection, primary anastomosis\n- Preoperative echo for **right-sided aortic arch**\n- Long-gap: gastrostomy + proximal pouch decompression ± dilation\n- Long term: tracheomalacia, GORD, reactive airway disease\n- 6% have a laryngeal cleft: consider with persistent aspiration after repair",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare intralobar and extralobar pulmonary sequestration.",
+  "a": "- Intralobar (**75%**): shares visceral pleura; medial posterior LLL; drains to **pulmonary veins**; infection up to 91%; resect generally\n- Extralobar (**25%**): own pleura; up to 15% in or below diaphragm; **systemic** venous drainage (only 20% pulmonary); other anomalies **40%**; resect if symptomatic",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the arterial supply of a sequestration and what is the key surgical point?",
+  "a": "- Systemic arterial supply, most often directly off the **aorta**; from below the diaphragm in **20%**\n- Antenatal US: homogeneous echogenic mass with systemic artery\n- Excise (VATS or thoracotomy), lobectomy in most\n- **Identify and control the systemic artery early** to avoid bleeding",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the Stocker classification of CPAM (CCAM).",
+  "a": "- **0** (1–3%): small solid lungs, incompatible with life\n- **I** (60–70%, commonest): large cysts **>2 cm** in one lobe\n- **II** (15–20%): multiple cysts <2 cm\n- **III** (5–10%): microcysts <0.5 cm, grossly solid\n- **IV** (10–15%): large cysts, flattened epithelium; **strongly associated with malignancy**",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the management of CPAM antenatally and after birth?",
+  "a": "- Commonest congenital cystic lesion; connects to airway (air trapping); anomalies in **18%**\n- Large lesions: polyhydramnios or **hydrops**; fetal lobectomy if hydrops risk\n- Symptomatic: urgent resection\n- Asymptomatic: elective at about **3 to 12 months**, usually lobectomy\n- Infection rises after **7 months**; malignancy **2–4%**",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What is a bronchogenic cyst and how is it treated?",
+  "a": "- Abnormal budding of tracheal diverticulum; ciliated columnar lining; **mediastinal (two thirds)** or parenchymal; usually no airway communication\n- Airway compromise (infants), infection, or incidental\n- **Remove all**: infection, expansion, airway compromise, rare malignancy\n- Fulgurate residual epithelium if complete excision impossible",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes congenital lobar emphysema, and how does it present?",
+  "a": "- Ball-valve air trapping from lobar bronchial obstruction\n- Intrinsic: dysplastic cartilage, endobronchial obstruction; extrinsic: cyst, mass, nodes, vascular (Fallot, PS); **half no cause**\n- Upper lobes; diagnosed at birth 25%, by 1 month 50%\n- Echo: congenital heart disease in **14%**",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is congenital lobar emphysema managed, and how is acquired lobar emphysema distinguished?",
+  "a": "- Asymptomatic may regress; resect symptomatic (lobectomy)\n- Selective intubation or endoscopic decompression; **avoid positive pressure ventilation** (air trapping, collapse)\n- Acquired: preterm with barotrauma and BPD; **right lower lobe** involvement distinguishes it",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe congenital tracheal stenosis, its classification and treatment.",
+  "a": "- Complete cartilaginous rings; **PA sling in 24%**\n- Cantrell and Guild: type 1 long-segment hypoplasia (22%), type 2 funnel (37%), type 3 segmental (41%)\n- Exertional wheeze, biphasic stridor; endoscopy diagnostic\n- Up to **50%** length: resection and anastomosis\n- Long segment: anterior tracheoplasty, **slide tracheoplasty**, homograft",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe congenital bronchial atresia, pulmonary lymphangiectasia and laryngeal atresia.",
+  "a": "- Bronchial atresia: interrupted segmental bronchus, distal hyperinflation; **LUL** commonest; males; incidental in young adults\n- Lymphangiectasia: congenital chylothorax, **soap bubble** CXR, poor prognosis; supportive (MCT, octreotide)\n- Laryngeal atresia/webs: **22q11.2**; intubation may rupture a thin web; surgical airway\n- Capillary haemangiomatosis: PH, consumptive coagulopathy; PDGF, imatinib",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16 (Perri, Jablons), read in full",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is a solitary pulmonary nodule, and which features suggest malignancy?",
+  "a": "- Rounded intraparenchymal lesion **<3 cm** found incidentally\n- Benign calcification: central, laminar, **popcorn**; punctate or eccentric suggests malignancy\n- **Upper lobe** location is an independent risk factor\n- Doubling time **<10 days** suggests infection",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What does Fleischner 2017 recommend for incidental solid nodules?",
+  "a": "- **<6 mm** (<100 mm³): low risk no follow-up; high risk optional CT at 12 months\n- **6–8 mm**: CT at 6–12 months, then 18–24 months\n- **>8 mm** (>250 mm³): consider CT, PET-CT or sampling at **3 months**\n- Fleischner and ACCP are for incidental, not screen-detected nodules",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ACCP guidance manage an 8–30 mm nodule by pretest probability?",
+  "a": "- Low **<5%**: serial LDCT\n- Moderate **5–65%**: PET; moderate-intense uptake → biopsy or resection; otherwise serial LDCT or biopsy\n- High **>65%**: staging ± PET; no metastasis → resection; N2/N3 → biopsy then chemo or chemoradiation",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the NCCN 2020 follow-up for screen-detected nodules, and who is in the high-risk screening group?",
+  "a": "- ≤5 mm: annual LDCT\n- 6–7 mm: LDCT at 6 months\n- 8–14 mm: LDCT or PET-CT at 3 months\n- ≥15 mm: CT ± contrast and/or PET-CT\n- High-risk (as stated): **≥30 pack-years** (quit within 15 years), age **55 to 80**",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the Lung-RADS 1.1 categories with follow-up and malignancy risk.",
+  "a": "- **1–2**: annual LDCT, <1%\n- **3** (new solid 4 to <6 mm): LDCT at 6 months, **1–3%**\n- **4A** (new solid 6 to <8 mm): LDCT at 3 months or PET-CT if ≥8 mm, **5–15%**\n- **4B** (new solid ≥8 mm): CT and/or PET-CT, **>15%**\n- **4X**: cat 3 or 4 with suspicious features, as 4B",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "How well does FDG-PET/CT characterise lung nodules, and which tumours have low or high SUV?",
+  "a": "- 92% accurate; sensitivity **95%**, specificity **82%**; reduces non-therapeutic resections by **20%**\n- Positive: SUV **>2.5**\n- Carcinoid: **low** SUV; squamous, LCNEC, small cell: high\n- Dual time-point: falling SUV on delayed image favours benign\n- NLST: LDCT reduces mortality 15–20% vs CXR; low specificity",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are the features of a pulmonary hamartoma?",
+  "a": "- Commonest benign lung tumour (**75%** of benign); benign tumours <5% of primaries\n- Men, 6th decade; peripheral, lower zones; 1–3 cm; grows 3–5 mm/year\n- CT: **fat** plus soft tissue (fat in only 50%); **popcorn calcification** in 30%\n- Two or more mesenchymal tissue types\n- Observe small stable; resect larger or growing",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the intrapulmonary fibrous tumour, chondroma and leiomyoma of the lung.",
+  "a": "- Fibrous tumour: from visceral pleura; obtuse angle with chest wall; not asbestos-related; **3–4%** glucose disturbance (insulin-like substances)\n- Chondroma: suspect **Carney's triad** (chondroma, gastric smooth muscle tumour, extra-adrenal paraganglioma), mostly female\n- Leiomyoma with uterine leiomyomas: **benign metastasising leiomyoma**\n- Multiple cavernous haemangiomas: think HHT",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "How are bronchial papillomas managed?",
+  "a": "- Mostly central endobronchial; adults solitary (men 6th–7th decade); children multiple with laryngotracheal involvement\n- Squamous commonest (**HPV 16, 18, 31, 33, 35**; more dysplasia and invasion)\n- Laser ablation or endoscopic removal, then regular bronchoscopic biopsy; **sleeve resection** for invasive malignant cases",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are sclerosing haemangioma, inflammatory pseudotumour and rounded atelectasis?",
+  "a": "- Sclerosing haemangioma: not vascular; from **type II pneumocytes**; women 5th decade; 3–5 cm\n- Inflammatory pseudotumour: reactive; <5 cm; **25% follow a respiratory infection**\n- Rounded atelectasis: lung folded into pleural adhesion; usually **asbestos** with plaques\n- Nodular amyloid: apple-green birefringence; follow for macroglobulinaemia, lymphoma",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the surgeon's role in interstitial lung disease, and what is the yield of biopsy?",
+  "a": "- Diagnostic surgical lung biopsy; pneumothorax and effusions; transplantation\n- Biopsy if history and imaging discordant\n- SLB yield about **95%**; cryobiopsy **80–90%**\n- SLB: CT-directed, **at least two separate sites**\n- Avoid in acute exacerbation with respiratory failure: mortality **20–70%**",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is IPF diagnosed, and what is the HRCT UIP pattern?",
+  "a": "- Chronic progressive fibrosing IIP, mostly over 50; risk: age, male, GORD, sleep apnoea\n- UIP: heterogeneous paraseptal fibrosis; bilateral **peripheral basal reticulation and honeycombing**; traction bronchiectasis\n- Typical history over 50 + UIP on HRCT = **diagnosis without biopsy**\n- Median survival **3.8 years**",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is IPF treated?",
+  "a": "- Oxygen if saturation **<88%** at rest or exertion; pulmonary rehabilitation\n- **Refer for transplant at diagnosis** (worst waiting-list survival, ISHLT)\n- Nintedanib or pirfenidone: slow FVC decline by about **50%** over a year; pooled mortality benefit\n- **Strong recommendation against steroids** (prednisone raised mortality)",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "Compare NSIP, DIP and COP.",
+  "a": "- **NSIP** (second commonest): uniform alveolar wall inflammation/fibrosis; biopsy essential to exclude UIP; steroids; 5-y survival ~**80%**\n- **DIP**: smokers (>90%); macrophage filling; stop smoking, steroids; 10-y survival 70–88%\n- **COP**: non-smokers 50–60; intra-alveolar granulation buds; steroids 4–6 weeks; **quarter to half relapse** on taper",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What is lymphoid interstitial pneumonia and how is it distinguished from lymphoma?",
+  "a": "- Women 40–80; children with HIV (**AIDS-defining <13 years**); Sjögren, SLE\n- Dysgammaglobulinaemia up to 80%\n- **Polyclonal** lymphocyte and plasma cell infiltrate distinguishes from lymphoma\n- Steroids help 50–60%; 5-y mortality 33–50%",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the epidemiology and organ involvement of sarcoidosis?",
+  "a": "- Incidence 10–20/100,000; women, African ancestry, Northern Europe; age 20–40\n- Incidental CXR in 50%; **Löfgren** (arthritis, erythema nodosum, BHL) 9–34%\n- Lung ~65%; PH ~20% at rest, 40% exertion\n- Cardiac granulomas ~**25%** at autopsy, **5%** symptomatic; cardiac MRI\n- ACE raised ~60%, not diagnostic",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "Give the radiographic staging of sarcoidosis.",
+  "a": "- **0** (8%): normal\n- **1** (50%): bilateral hilar lymphadenopathy\n- **2** (30%): nodes plus upper-zone infiltrates\n- **3** (12%): infiltrates alone\n- **4** (rare): fibrosis\n- Patterns only: do not indicate progression or match lung function\n- 5-y mortality 4%",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "How is sarcoidosis diagnosed and treated (TSRA ch. 19)?",
+  "a": "- Clinical and radiology plus **non-caseating granulomas**; stain for AFB and fungi\n- Nodal tissue via EBUS, cryobiopsy, mediastinoscopy or VATS; PET for a target\n- Often self-limiting; treat only for disabling symptoms or organ dysfunction: steroids, methotrexate, others\n- Transplant for progressive fibrosis or cardiac disease",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is hypersensitivity pneumonitis diagnosed, and what predicts a worse outcome?",
+  "a": "- Antigens: bacteria (mouldy hay), fungi, MAI (pools), bird proteins, diisocyanates\n- HRCT: ground glass, ill-defined nodules <5 mm, low attenuation\n- BAL: lymphocytes **>20%**, often >50%\n- Remove antigen; steroids relieve symptoms, don't change outcome\n- Worse: long exposure, fibrosis/UIP, clubbing, older age; no antigen → median survival **<5 years**",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19 (Morgan, Stringham), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the three types of thoracic outlet syndrome and their relative frequencies?",
+  "a": "- **Neurogenic >95%**: plexus compression; pain, numbness, paraesthesia\n- **Venous 3%**: may progress to Paget-Schroetter (effort thrombosis) in pitchers, swimmers\n- **Arterial 1%**: embolism, thrombosis, aneurysm, claudication\n- Age 20–40; **4× commoner in women**\n- FRCS Atlas draft: >90%, ~5%, <2%",
+  "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
+  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full; Atlas shares not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "What causes thoracic outlet syndrome?",
+  "a": "- Anterior scalene hypertrophy (plexus or subclavian artery)\n- Costoclavicular narrowing (subclavius or scalene hypertrophy)\n- **Cervical rib**\n- Repetitive movement (venous)\n- Trauma with chronic inflammation",
+  "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
+  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the provocative tests for thoracic outlet syndrome and their reliability.",
+  "a": "- Costoclavicular: shoulders down and back\n- **Elvey**: arms out, wrists dorsiflexed, head tilt; contralateral symptoms\n- **Roos**: 90° abduction, external rotation; open/close hands **3 minutes**\n- **Adson**: neck extended and turned, deep breath; pulse falls; false positives common\n- Wright: hyperabduction; low sensitivity and specificity\n- Examination often unreliable",
+  "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
+  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "How is thoracic outlet syndrome investigated?",
+  "a": "- Electrophysiology for neurogenic: specific when positive, poor sensitivity; EMG separates from other entrapments\n- **Interscalene block**: diagnostic and predicts benefit from decompression\n- C-spine and CXR: cervical rib\n- **Ultrasound first** for vascular TOS; CT/MRI neutral and arms-up\n- Angiography/venography not routine",
+  "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
+  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is thoracic outlet syndrome treated, and what are the outcomes?",
+  "a": "- First line: **physiotherapy**\n- Surgery: vascular symptoms, or neurogenic failing conservative care\n- First rib resection + scalenectomy, transaxillary or supraclavicular\n- Venous with thrombosis: **thrombolysis first**, then decompression ± venous angioplasty\n- Arterial: reconstruction + first rib resection\n- Success: neurogenic **90%** initially; vascular **>90–95%**",
+  "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
+  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What is primary hyperhidrosis and how is it distinguished from secondary?",
+  "a": "- Sympathetic overactivity to eccrine glands; **bilateral, symmetric, focal** (palms, soles, axillae, craniofacial); **1–3%** of population\n- Secondary: generalised, late onset needs work-up; commonest excess heat and obesity; exclude thyroid and neuroendocrine disease",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What non-operative treatments are used for primary hyperhidrosis?",
+  "a": "- Topical: **20% aluminium chloride** in ethanol\n- Tap water iontophoresis (palmoplantar; 85% success)\n- **Botulinum toxin** (axillary; repeat every 3–4 months)\n- Anticholinergics: glycopyrrolate, oxybutynin\n- Beta-blockers, benzodiazepines short-term (rebound)\n- ETS is the treatment of choice",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ETS target levels for each type of hyperhidrosis?",
+  "a": "- Facial blushing: **R2**\n- Craniofacial: **R3**\n- Palmar: **R3**\n- Axillary: **R4 + R5**\n- Palmar + axillary (± plantar): **R4 + R5**\n- \"Rx\" = chain divided over the top of rib x",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "Who is the ideal patient for sympathectomy, and how is ETS performed?",
+  "a": "- Ideal: onset early (**≤25 years** at surgery), no nocturnal sweating, **BMI <28**\n- Isolated palmar or palmar-axillary most satisfied\n- Double-lumen tube, semi-Fowler; ganglia over rib necks\n- Divide whole chain incl. **nerve of Kuntz**; confirm separation\n- Palmar R3, away from stellate (**Horner**)",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the commonest complication of sympathectomy and its risk factors?",
+  "a": "- **Compensatory hyperhidrosis** (trunk, thighs, legs)\n- Risk: multilevel, axillary hyperhidrosis, BMI **>28**, age **≥25**\n- Division at or above R2: CH **>40%**\n- Others: Horner, bradycardia, chylothorax, excessive hand dryness",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "Compare CRPS type I and type II and state the surgical options.",
+  "a": "- Type I: soft tissue or bone injury; not dermatomal; bone atrophy yes\n- Type II (**causalgia**): nerve injury; starts in nerve territory; no bone atrophy\n- Multimodal treatment; **sympathectomy for refractory**\n- Severe: first rib resection, transaxillary preferred",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the three sites of compression in thoracic outlet syndrome?",
+  "a": "- **Scalene (interscalene) triangle**: anterior and middle scalene and first rib\n- **Costoclavicular** space\n- **Subcoracoid** (pectoralis minor) space\n- TSRA names only scalene and costoclavicular",
+  "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do neurogenic and venous TOS present and how are they managed (FRCS Atlas additions)?",
+  "a": "- Neurogenic: lower plexus **C8–T1**, medial forearm and ulnar hand, weakness, positive Roos; structured physio **3 to 6 months** first\n- Venous (Paget-Schroetter): anticoagulation; catheter-directed thrombolysis **within 14 days**; then early first rib resection, scalenectomy, venolysis",
+  "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; physio-first and lysis-then-decompression checked (TSRA ch. 28)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the usual cause of arterial TOS and which approach suits each TOS type?",
+  "a": "- Arterial: almost always **cervical rib** or anomalous first rib; stenosis, post-stenotic aneurysm, digital emboli; urgent rib resection + reconstruction\n- Atlas: transaxillary for venous/neurogenic; **supraclavicular for arterial**, cervical rib, neurolysis\n- Corrected (Teijink 2023): any approach for any type; paraclavicular mainly venous",
+  "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; corrected 24 Nov 2026 per Teijink 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Which nerves are at risk in supraclavicular thoracic outlet decompression?",
+  "a": "- **Phrenic nerve** on the front of anterior scalene, running lateral to medial: identify before scalenectomy\n- **Long thoracic nerve** pierces middle scalene: injury gives a **winged scapula**",
+  "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a retrosternal goitre defined?",
+  "a": "At least six definitions:\n- **Over 50%** of the gland below the thoracic inlet (deSouza and Smith; StatPearls)\n- Any extension below the inlet (Nankee)\n- CT: **>3 cm** below inlet with neck extended, or below **T4** (Leivaditis)\n- Primary (ectopic) goitre **<1%** of excised goitres",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "StatPearls (summarising tool); Nankee 2015; Leivaditis 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "Where do retrosternal goitres descend, and how often are they malignant?",
+  "a": "- **85–90%** anterior to the great vessels; **10–15%** behind the trachea; a few behind the oesophagus\n- Malignancy: 3–21% (Leivaditis), 4–20% (Simo 2019), up to 25% (StatPearls)\n- 20–40% symptom-free",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Leivaditis 2025; StatPearls; Simo 2019 abstract",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the Huins classification of retrosternal goitre.",
+  "a": "- Grade **1**: above the aortic arch → transcervical\n- Grade **2**: arch to pericardium → manubriotomy\n- Grade **3**: down to the right atrium → full sternotomy\n- Review of 2,426: ~84% via neck; complications and chest approach rose **>10-fold** once goitre reached the arch",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Huins Int J Surg 2008 (abstract); grades as quoted in StatPearls, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "How often does a retrosternal goitre need a sternal approach?",
+  "a": "- Most series **1–11%**; meta-analysis (3,441) pooled **6.12%**\n- Simo 2019: 1–15%; cervical delivery possible in about **95%**\n- Nankee 5.5%; Riffat 17/97; Sahlgrenska 13.3%\n- Huins: manubriotomy 3.1%, sternotomy 6.6%, thoracotomy 4%",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Leivaditis 2025; Open Atlas; Nankee 2015; Riffat and Sahlgrenska abstracts",
+  "tag": "number"
+ },
+ {
+  "q": "Which CT features predict the need for sternotomy in retrosternal goitre?",
+  "a": "- Below the **concavity of the aortic arch** (Sahlgrenska: sens 81%, spec 89%, NPV 97%, OR 36.6)\n- Right of midline (OR 4.9); behind trachea (OR 4.8)\n- Posterior mediastinal, below the **carina**, conical goitre with constricting inlet (Riffat)\n- **≥5 cm** below notch (sens 94%); craniocaudal ≥66 mm or volume ≥162 cm³ (NPV 100%)\n- Ectopic, recurrent, invasive cancer, iceberg, dumbbell",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Sahlgrenska, Riffat abstracts; Linhares, Sormaz via Leivaditis",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a patient with a retrosternal goitre worked up, and what are the indications for surgery?",
+  "a": "- TFTs and calcium; make euthyroid\n- **Awake laryngoscopy** for cord function\n- Contrast CT neck and chest; US/FNA cervical part only\n- Joint surgeon-anaesthetist review; MDT with thoracic surgery\n- Indications: **compression**, suspected cancer, growth; **Pemberton's sign**\n- Frail: radioiodine (~30% volume reduction)",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Open Atlas; Leivaditis 2025 (summarising tool)",
+  "tag": "decision"
+ },
+ {
+  "q": "What airway issues arise in retrosternal goitre surgery?",
+  "a": "- Neck extension can worsen obstruction; awake fibreoptic intubation may be needed\n- Compression usually soft: smaller tube, stiff introducer\n- Double-lumen tube if mediastinal dissection planned\n- Post-extubation obstruction: exclude bilateral cord palsy; re-intubate **48–72 h** until leak; low threshold for tracheostomy",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Simo, Open Access Atlas ch. 1.24 (summarising tool)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the cervical delivery of a retrosternal goitre.",
+  "a": "- Extended Kocher collar incision; divide isthmus early; divide sternothyroid\n- Ligate middle thyroid vein; upper pole vessels close to gland (**external branch of SLN**)\n- Find RLN at cricothyroid junction or **Beahr's triangle**, follow down\n- Free lobe to inlet and deliver retrosternal part **upwards**\n- Re-implant any parathyroids found on specimen",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Simo, Open Access Atlas ch. 1.24 (summarising tool)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the combined neck and sternotomy, and neck and thoracotomy, approaches for retrosternal goitre.",
+  "a": "- Sternotomy: T-shaped incision; slings round brachiocephalic vessels; extracapsular dissection; **inlet dissected last** (narrowest point, RLN); one or two 28 FG drains\n- Posterior mediastinal goitre: free from neck, amputate cervical part; high right posterolateral thoracotomy **4th space**; protect phrenic and right RLN; divide **Sibson's fascia**\n- Sternotomy: more blood (600 vs 190 mL), longer stay, no more long-term complications (Nankee)",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Open Access Atlas; Nankee 2015 (PMC)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complication rates after retrosternal goitre surgery?",
+  "a": "- RLN palsy: transient **2–5.4%**, permanent **1–2%**\n- Hypocalcaemia: transient **33.9%**, permanent 2.1%; check Ca at 6 and 12 h; IV gluconate if **<1.9 mmol/L**\n- Neck haematoma ~**4.2%**; re-explore for >100 mL/h or expanding\n- Tracheomalacia 1% (Huins), 1.6–3% (StatPearls)\n- Extracervical mortality 0–15.3% (older series)",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "StatPearls; Open Atlas; Huins",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the viva line for deciding the approach to a retrosternal goitre?",
+  "a": "- **CT decides**\n- Plan sternal or thoracic approach (cardiothoracic surgeon present, consent) for: below the **aortic arch**, behind the trachea or posterior mediastinum, conical goitre wider than the inlet, ectopic or recurrent, suspected invasive cancer\n- Above the arch: the neck nearly always suffices",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Synthesis of tab sources (StatPearls, Leivaditis, Open Atlas)",
+  "tag": "viva"
+ },
+ {
+  "q": "What causes failure after thoracic outlet decompression, and what defines a positive scalene block?",
+  "a": "- Three spaces: interscalene, costoclavicular, subpectoral (confirms Atlas)\n- **Inadequate release** is the main cause of failure or recurrence\n- Pectoralis minor found in up to **69%** of recurrent neurogenic TOS\n- Positive anterior scalene block: **≥50%** improvement in EAST duration",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Teijink J Thorac Dis 2023; Suzuki 2022 (extraction tool)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the transaxillary first rib resection.",
+  "a": "- Lateral, arm at 90° in holder; ~5 cm incision at axillary hairline\n- Pectoralis minor tenectomy through same incision; keep intercostobrachial nerve\n- Divide costoclavicular ligament; take 1.5–3 cm of lower scalenes\n- Resect rib from sternocostal cartilage to beyond costovertebral joint\n- For: easiest complete rib removal, best cosmesis, neck unscarred for redo; against: can't fully remove scalenes, BMI >40",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Teijink J Thorac Dis 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the supraclavicular thoracic outlet decompression.",
+  "a": "- Semi-Fowler, head turned 45°; transverse 5–7 cm, 2 cm above clavicle\n- Mobilise scalene fat pad, divide omohyoid\n- Divide anterior scalene, free phrenic (**phrenic flip**), excise to C6; excise middle scalene\n- Divide rib posteriorly then anteriorly; remove cervical rib; full five-root neurolysis\n- For: best scalene view, vascular control; against: scars field for redo",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Teijink J Thorac Dis 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the paraclavicular and infraclavicular approaches to the thoracic outlet used for?",
+  "a": "- **Paraclavicular**: supra- plus infraclavicular incisions; complete rib removal with **venous reconstruction** (venolysis, patch, axillo-innominate bypass); mainly venous TOS\n- **Infraclavicular**: anterior rib and costoclavicular space; venous only; does not remove the whole rib; \"no role\" in neurogenic or arterial\n- VATS/robotic: partial rib, scalene divided; midterm results unvalidated",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Teijink J Thorac Dis 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pooled success and complication rates of transaxillary and supraclavicular TOS surgery?",
+  "a": "- Transaxillary (2,326): success **76%**, pleura 14%, nerve 5%, vascular 0.1%\n- Supraclavicular with rib (683): **77%**, pleura 19%, nerve 3%\n- Scalenectomy only (674): 85%, but recurs more (satisfaction **57% vs 99%**)\n- Infraclavicular venous: patency 95%\n- Overall complications **13–26%**",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Suzuki J Hand Surg Glob Online 2022, pooled case series",
+  "tag": "number"
+ },
+ {
+  "q": "Which approach do you choose for each type of thoracic outlet syndrome, and for a redo?",
+  "a": "- Neurogenic: physio first; supraclavicular for most complete scalenectomy, transaxillary for easiest rib removal and best scar\n- Venous: thrombolysis then early decompression; **paraclavicular** if vein needs reconstruction\n- Arterial: supraclavicular or paraclavicular\n- Redo: transaxillary first leaves neck unscarred; combined or **posterior** approach for recurrence\n- No approach proven superior",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Teijink 2023; Suzuki 2022",
+  "tag": "viva"
+ },
+ {
+  "q": "When a nodule looks like early lung cancer, what features make you think of TB or granulomatous disease?",
+  "a": "- Upper-lobe or apical site\n- Calcification, satellite nodules\n- Tree-in-bud change or cavitation\n- History: high-incidence country, known contact, HIV or immunosuppression\n- **PET does not separate them** (active TB is avid)",
+  "sec": "Tuberculosis and the pulmonary nodule: tests, latent against active, and the surgeon's part",
+  "src": "ST4 course slides 122-124; NICE NG33 (PDF)",
+  "tag": "decision"
+ },
+ {
+  "q": "What tests are used for TB and what does each show (NICE NG33)?",
+  "a": "- Sputum AFB and culture: **3 samples** (one early morning); induced sputum or BAL if none\n- TB PCR: M. tuberculosis complex and **rifampicin resistance**\n- IGRA or Mantoux: infection at some time; **does not separate latent from active**\n- Histology: caseating granulomas, Langhans cells; **do not put TB culture samples in formalin**",
+  "sec": "Tuberculosis and the pulmonary nodule: tests, latent against active, and the surgeon's part",
+  "src": "ST4 course slides 122-124; NICE NG33 (PDF)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a positive IGRA be interpreted beside an indeterminate nodule?",
+  "a": "- **Investigate the nodule; do not assume TB**\n- IGRA does not diagnose active disease\n- Positive test → assess for active disease, then latent treatment if active excluded\n- A solitary nodule goes through the standard cancer pathway",
+  "sec": "Tuberculosis and the pulmonary nodule: tests, latent against active, and the surgeon's part",
+  "src": "ST4 course slides 122-124; NICE NG33 (PDF)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NICE NG33 regimens for latent and active TB?",
+  "a": "- Latent (<65): **3 months isoniazid + rifampicin** or **6 months isoniazid** (with pyridoxine); 6 months isoniazid if rifamycin interactions (HIV, transplant)\n- Active: **HRZE 2 months then HR 4 months**; 10-month continuation for CNS TB\n- MDR = resistance to isoniazid and rifampicin; at least **six** active drugs",
+  "sec": "Tuberculosis and the pulmonary nodule: tests, latent against active, and the surgeon's part",
+  "src": "ST4 course slides 122-124; NICE NG33 (PDF); TSRA ch. 22",
+  "tag": "drug"
+ },
+ {
+  "q": "What should the surgeon do at a diagnostic resection where TB is possible?",
+  "a": "- Send fresh tissue for **AFB smear, culture and PCR** as well as histology\n- Frozen section shows necrotising granulomas: **stop at the diagnostic resection**, refer to the TB service, notify\n- Operate on TB itself only for complications or localised resistant disease",
+  "sec": "Tuberculosis and the pulmonary nodule: tests, latent against active, and the surgeon's part",
+  "src": "ST4 course slides 122-124; NICE NG33 (PDF); Thoracic 1",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the ERS 2021 guideline recommend for treating pulmonary sarcoidosis?",
+  "a": "- Glucocorticoids for untreated major pulmonary involvement at higher risk of death or disability (low FVC/DLCO, fibrosis, precapillary PH): **strong, low quality**\n- Add **methotrexate** if continued disease or steroid side effects: conditional\n- Add **infliximab** if still progressing: conditional; small FVC gains\n- Low-risk without QoL loss: usually not treated",
+  "sec": "Sarcoidosis: ERS 2021 treatment recommendations, and points from the ST4 course",
+  "src": "ERS 2021 sarcoidosis guideline (accepted MS); ST4 course slides 215-220",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is cardiac sarcoidosis treated, and what starting steroid dose is suggested?",
+  "a": "- Glucocorticoids ± other immunosuppressants for heart block, arrhythmia or cardiomyopathy: **strong, very low quality**\n- Dose inconsistent in guideline: table gives prednisone **20 mg** daily reducing to 5–10 mg; text suggests 5–10 mg when QoL is the reason",
+  "sec": "Sarcoidosis: ERS 2021 treatment recommendations, and points from the ST4 course",
+  "src": "ERS 2021 sarcoidosis guideline (accepted MS); ST4 course slides 215-220",
+  "tag": "drug"
+ },
+ {
+  "q": "What three things are needed to diagnose sarcoidosis, and what is the surgical trap at lobectomy?",
+  "a": "- Compatible clinical/radiological picture + **non-necrotising granulomas** + exclusion of other causes; ACE \"may be helpful but often not\"\n- Least harmful test: **EBUS before mediastinoscopy**; exclude lymphoma and cancer\n- Sticky granulomatous hilar nodes adhere to PA branches: get **proximal arterial control early**",
+  "sec": "Sarcoidosis: ERS 2021 treatment recommendations, and points from the ST4 course",
+  "src": "ERS 2021 sarcoidosis guideline (accepted MS); ST4 course slides 215-220",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the difference between an interstitial lung abnormality and ILD, and what does 'pneumonia' mean in the IIP names?",
+  "a": "- ILA: **incidental radiological** finding; ILD: recognised disease with symptoms\n- Over 100 causes; idiopathic two thirds; IPF over 30% of ILD (not checked)\n- \"Pneumonia\" in DIP, AIP, NSIP, COP, LIP = **macrophage infiltration**, not infection\n- IPF: men, ex-smokers, onset 60–80, reflux; TGF-β drives fibrosis",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "ST4 course slides 324-330 (some not checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "What prognosis figures for IPF do the course slides and sources give?",
+  "a": "- Slides: 5-y survival **20–30%**, median **2–3 years**; TSRA: median **3.8 years** (quote your source)\n- Acute exacerbation 4.1/100 patient-years (not found in a source read)\n- Median survival after acute exacerbation **3–4 months** (Yamazoe 2018)\n- Low FVC most consistent risk factor",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "ST4 course slide 332; TSRA ch. 19; Yamazoe 2018 (PMC)",
+  "tag": "number"
+ },
+ {
+  "q": "How is an acute exacerbation of IPF defined (2016 working group)?",
+  "a": "- Known or concurrent IPF\n- Acute worsening or new breathlessness, typically **within a month**\n- New bilateral **ground glass and/or consolidation** on a UIP background\n- Not fully explained by heart failure or fluid overload\n- Triggered or idiopathic; resection can trigger it",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "Yamazoe 2018 summary; Collard 2016 not opened",
+  "tag": "classification"
+ },
+ {
+  "q": "What is NICE's position on nintedanib and pirfenidone in IPF by FVC?",
+  "a": "- Nintedanib: recommended at FVC **50–80%** (TA379) and **above 80%** (TA864, Feb 2023)\n- Pirfenidone: recommended at 50–80%; **not** above 80%\n- Slide's \"nintedanib >80%, pirfenidone 50–80%\" is wrong\n- TA379 stopping rule: FVC fall **≥10%** in 12 months; TA864 none\n- Refer for transplant within 3 months (slide); TSRA: at diagnosis",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "NICE TA864 PDF; TA379 as cross-referenced; slide 333",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does Axtell 2023 show about lung cancer resection in ILD?",
+  "a": "- STS database: 128,723 resections, **1.5%** with ILD\n- Operative mortality **5.1% vs 1.2%** (OR 3.94)\n- Composite morbidity/mortality 13.2% vs 7.4%\n- ILD patients: more PH, DLCO <40%, sublobar resection",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "Axtell Ann Thorac Surg 2023, partial abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Sato 2014 show about acute exacerbation of ILD after lung cancer resection?",
+  "a": "- 1,763 patients with ILD; acute exacerbation within 30 days **9.3%**; mortality **43.9%** when it occurred; leading cause of 30-day death (71.7%)\n- Extent strongest risk: lobectomy/segmentectomy OR **3.83**, bilobectomy/pneumonectomy **5.70** vs wedge\n- Also male, previous AE, steroids, high KL-6, UIP, low VC\n- Prophylactic steroids or sivelestat did not help",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "Sato JTCVS 2014, abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Garner 2022 show, and what does the course conclude about resection in ILD?",
+  "a": "- Garner (UK, 5,029 resections, 0.7% fibrosis): 90-day mortality **18.2% vs 3.6%**; 1-year 36.4% vs 10.7%; consider segmentectomy\n- Earlier notes quoted AE risk 10–30%; large Japanese series 9.3%\n- ESMO 2025 still allows SBRT in selected fibrosis [III, B]\n- Course: surgery valid if expected to live **>18 months**",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "Garner Respir Med 2022 abstract; slide 335",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a chylothorax confirmed biochemically?",
+  "a": "- Milky, non-clotting; if fasting provoke with cream or olive oil\n- Triglyceride **>110 mg/dL** diagnostic in 99%\n- **<50 mg/dL**: under 5% likely\n- In between: any **chylomicrons** confirm; Sudan III staining\n- Lymphangiography for hard cases, can proceed to embolisation",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 13, read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How is a postoperative chylothorax managed conservatively and why does diet work?",
+  "a": "- Long-chain fats travel as chylomicrons in the duct; **medium-chain** fats go to the portal vein\n- Low-fat MCT diet or bowel rest with TPN; IV lipid doesn't add to chyle\n- Octreotide unproven\n- About half seal, best when output **<500 mL/day**\n- Stop waiting after ~**2 weeks** or output **>1 L/day** (book)",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 13, read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe thoracic duct mass ligation from the right chest.",
+  "a": "- 6th or 7th space thoracotomy, or VATS (camera 7th–8th PAL)\n- Stitch on central tendon pulls diaphragm down\n- Plane in front of azygos to aorta; **doubly ligate everything between azygos and oesophagus** just above the diaphragm\n- Treats right, left or bilateral leaks; don't hunt through periductal fat for an invisible leak\n- Ligation succeeds **>90%**",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 13, read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the course of the thoracic duct.",
+  "a": "- Cisterna chyli (**T10 to L3** in chapter; Thoracic 11 says L2)\n- Through aortic hiatus; up on the right between **aorta and azygos** behind oesophagus\n- Crosses left at **T5–T6**\n- Arches in neck in front of scalenus anterior and phrenic, behind carotid sheath, into left jugulosubclavian confluence\n- Textbook pattern in only about half",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 13, read in full",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How does chylothorax after oesophagectomy differ in management?",
+  "a": "- Be aggressive: patient malnourished\n- Operate if not sealed after **3–5 days** or over 1 L/day (some 400 mL), or at diagnosis\n- Early re-entry has soft adhesions; late hiatal dissection endangers conduit pedicle\n- Routine prophylactic ligation lacks strong evidence",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 13, read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "What if chyle persists after ligation, or follows a mediastinoscopy that diagnosed lymphoma?",
+  "a": "- Persistent: lymphangiography and embolisation (book ~90% once cannulated, cannulation fails up to 60%); cisterna needle disruption (up to 72%)\n- Lymphoma (over half of malignant chylothoraces): treat the lymphoma; drain; pleurodesis; embolisation or pleuroperitoneal shunt\n- **Avoid ligation and pleurectomy** (delay systemic treatment)",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 13, read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the ERS 2024 chylothorax consensus recommend, and how does it update the book?",
+  "a": "- MCT diet; TPN for refractory high-volume; **octreotide not routine**; 14F drain\n- **Ligation first line** for high-volume postoperative leaks; embolisation case by case\n- Non-traumatic persistent: lymphangiography + embolisation first\n- No routine pleurodesis with ligation unless leak not found\n- High output **>500 mL/day**; persistent **>2 weeks**\n- Embolisation ~60% overall (Bhatnagar 2024) vs book ~90%",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "ERS 2024 consensus (summarising fetch); Bhatnagar 2024; checked 18 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you distinguish primary from secondary hyperhidrosis?",
+  "a": "- Primary: childhood onset, worse at puberty, focal, **stops in sleep**, familial 25–50%, 1–3%\n- Secondary: generalised, adult onset, **continues in sleep**; infection, lymphoma, phaeochromocytoma, hyperthyroidism, menopause, diabetes\n- Eccrine glands: sympathetic but **cholinergic**",
+  "sec": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 18, read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the IHS diagnostic criteria for primary focal hyperhidrosis and the HDSS?",
+  "a": "- **6 months** visible focal sweating without cause, plus two of: bilateral and symmetrical, affects daily life, weekly episodes, onset before 25, stops in sleep, family history\n- HDSS **3 or 4** = severe; 1-point fall ≈ 50% less sweat, 2 points ≈ 80%\n- Gravimetry and Minor starch-iodine test quantify or map",
+  "sec": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 18, read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What should be tried before sympathectomy for palmar hyperhidrosis?",
+  "a": "- Aluminium chloride at night (up to 12% OTC, 35% prescription)\n- Iontophoresis 3–4×/week\n- Botulinum toxin (works in ~4 days, lasts 6–19 months; chapter)\n- Glycopyrrolate or oxybutynin\n- **Trial of low-dose beta-blocker** to mimic sympathectomy; intolerance is a relative contraindication",
+  "sec": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 18, read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you find the right level at thoracoscopic sympathectomy, and what procedures are possible?",
+  "a": "- Three landmarks for the first rib: palpate/see it, **supreme intercostal vein** in 1st space, **fat pad over first rib head**\n- Options: sympathectomy, sympathicotomy, clipping (reversible only within ~**2 weeks**), ramicotomy\n- Divide chain completely; look laterally (2nd rib) for **Kuntz** fibres\n- Chapter numbers by ganglion (T2 face, T3 palm, T4 axilla); say which convention",
+  "sec": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 18, read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "What do you promise the patient about compensatory sweating after sympathectomy?",
+  "a": "- Occurs in **essentially everyone** (trunk, thighs, legs); most tolerate it; a few regret surgery\n- A side effect to promise, not a complication to mention\n- Severe risk: multilevel, **above T2**, axillary symptoms\n- Horner if T1 damaged\n- No drain; home same day",
+  "sec": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 18, read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the role of cardiac sympathetic denervation in electrical storm?",
+  "a": "- Storm: **≥3 shocks in 24 h** despite correction and maximal drugs\n- Option when ablation failed or impossible, adrenergic-driven arrhythmia, or blocking weaning from support\n- Test with chain block (temporary Horner)\n- Authors: lower half of **left T1** ganglion through one port; ~70% no shocks; warn about Horner\n- ESC 2022: stellate resection **IIb C**",
+  "sec": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 18, read in full; ESC 2022 (Cardiac 18)",
+  "tag": "viva"
+ },
+ {
+  "q": "A 29-year-old with neck pain, ulnar paraesthesia and hypothenar wasting: describe the outlet anatomy relevant to TOS.",
+  "a": "- Scalene triangle: scalenus anterior, medius, first rib base; plexus and **subclavian artery** pass through\n- **Vein** in front of scalenus anterior, squeezed in costoclavicular space\n- Phrenic on scalenus anterior; long thoracic through medius\n- Third site beneath pectoralis minor\n- Textbook pattern in under half",
+  "sec": "Viva case: thoracic outlet syndrome, neurogenic, arterial and venous (TSRA Clinical Scenarios ch. 17)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 17, read in full",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is neurogenic TOS diagnosed now, and how does it differ from the book?",
+  "a": "- SVS 2016: **three of four**: scalene triangle pain/tenderness; signs of nerve compression in arm/hand; no other likely diagnosis; **positive scalene block**\n- Nerve conduction is not a criterion\n- Book: ulnar conduction across supraclavicular fossa in every case (normal **>85 m/s**, **<55** abnormal)\n- Adson and Wright not useful",
+  "sec": "Viva case: thoracic outlet syndrome, neurogenic, arterial and venous (TSRA Clinical Scenarios ch. 17)",
+  "src": "SVS reporting standards 2016 (via news report); book 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "When does neurogenic TOS go straight to surgery, and how is the transaxillary rib resection done?",
+  "a": "- Physio first, reassess **4–6 weeks**; two thirds avoid surgery\n- Straight to surgery: **motor deficit**, mixed neurovascular, vascular TOS\n- Transaxillary: hairline incision; spare intercostobrachial; divide scalenus anterior at rib (spare phrenic); subperiosteal strip; divide costoclavicular ligament; disarticulate posteriorly on bone to spare T1; divide bands",
+  "sec": "Viva case: thoracic outlet syndrome, neurogenic, arterial and venous (TSRA Clinical Scenarios ch. 17)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 17, read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage arterial TOS with digital emboli and Paget-Schroetter syndrome (TSRA ch. 17)?",
+  "a": "- Arterial (post-stenotic aneurysm embolising): CTA; thrombolysis/thrombectomy; anticoagulate; decompress, resect aneurysm with bypass\n- Paget-Schroetter: venogram, thrombophilia screen, catheter-directed tPA via basilic, heparin then warfarin; decompress after **3 months** if compression persists (Teijink favours early)\n- Failed lysis: open thrombectomy and decompression same admission",
+  "sec": "Viva case: thoracic outlet syndrome, neurogenic, arterial and venous (TSRA Clinical Scenarios ch. 17)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 17, read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you assess recurrent symptoms after first rib resection?",
+  "a": "- True recurrence: relief, then scar\n- False: never better (wrong diagnosis or operation, e.g. second rib removed)\n- Image; physio first\n- Chapter: **high posterior thoracoplasty** approach; rib to its head, neurolysis, T1–T3 sympathectomy\n- Teijink: transaxillary first leaves neck free for supraclavicular redo",
+  "sec": "Viva case: thoracic outlet syndrome, neurogenic, arterial and venous (TSRA Clinical Scenarios ch. 17)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 17, read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "A 2-day-old is cyanosed with a 7 cm multicystic LLL lesion. Give the differential and CPAM types (TSRA ch. 90).",
+  "a": "- Differential: CPAM, bronchogenic cyst, lobar emphysema, sequestration, pneumatocele, foregut cyst, **CDH**\n- Type 0 (1–3%) lethal; type 1 (50–70%) cysts **3–10 cm**; type 2 (15–20%) 0.5–2 cm, **anomalies 60%**; type 3 solid, cysts <0.5 cm; type 4 (5–10%) large alveolar cysts, **pleuropulmonary blastoma**\n- ch. 16 differs: type I >2 cm, type IV 10–15%",
+  "sec": "Viva case: symptomatic neonatal CPAM of the left lower lobe (TSRA Clinical Scenarios ch. 90)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 90, read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What antenatal findings predict a poor outcome in CPAM?",
+  "a": "- Macrocystic (>5 mm) or microcystic (hyperechoic)\n- Mass over half the chest is ominous\n- **CVR >1.6** predicts hydrops, respiratory failure, early intervention\n- About half regress before birth\n- Hydrops: maternal **betamethasone**, then thoracocentesis, thoracoamniotic shunt, fetal thoracotomy; deliver where ECMO available",
+  "sec": "Viva case: symptomatic neonatal CPAM of the left lower lobe (TSRA Clinical Scenarios ch. 90)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 90, read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How is a symptomatic neonatal CPAM resected, and what about asymptomatic lesions?",
+  "a": "- Symptomatic: early **lobectomy** (margins unclear; residual risks infection and malignancy)\n- Single-lung ventilation; posterolateral thoracotomy 5th/6th space; arteries, veins, then bronchus\n- Asymptomatic: 40–60% regress; operate ~**6 months** (ch. 16: 3–12 months); resect in infancy if large, bilateral, infected or pneumothorax",
+  "sec": "Viva case: symptomatic neonatal CPAM of the left lower lobe (TSRA Clinical Scenarios ch. 90)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 90, read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "How do pleuropulmonary blastoma and late-presenting sequestration mimic CPAM?",
+  "a": "- PPB: weight loss, tension pneumothorax; up to **30% purely cystic**, indistinguishable from type 4\n- Type 1 weakly linked to adenocarcinoma in situ\n- Sequestration in an older child: recurrent pneumonia, systemic feeder (even subclavian or coronary); resect after **3–4 weeks of antibiotics** if infected",
+  "sec": "Viva case: symptomatic neonatal CPAM of the left lower lobe (TSRA Clinical Scenarios ch. 90)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 90, read in full",
+  "tag": "viva"
+ },
+ {
+  "q": "What percentage of oesophageal atresia cases are type C (EA with distal TEF)?",
+  "a": "- **85%** (Gross type C)",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16",
+  "tag": "number"
+ },
+ {
+  "q": "What proportion of pulmonary sequestrations are intralobar?",
+  "a": "- Intralobar **75%**; extralobar **25%**",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16",
+  "tag": "number"
+ },
+ {
+  "q": "Which CPAM type is strongly associated with malignancy?",
+  "a": "- **Stocker type IV** (10–15%): large cysts with flattened epithelium",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the malignant transformation risk of CPAM?",
+  "a": "- **2–4%**\n- Infection rate rises after 7 months",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16",
+  "tag": "number"
+ },
+ {
+  "q": "How often is congenital lobar emphysema associated with congenital heart disease?",
+  "a": "- **14%** on echo",
+  "sec": "Congenital lung disease (TSRA ch. 16)",
+  "src": "TSRA Review 3rd ed. ch. 16",
+  "tag": "number"
+ },
+ {
+  "q": "What SUV threshold defines a positive FDG-PET in a lung nodule?",
+  "a": "- SUV **>2.5**\n- Carcinoid low SUV",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18",
+  "tag": "number"
+ },
+ {
+  "q": "What doubling time in a lung nodule suggests infection?",
+  "a": "- **Less than 10 days**",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18",
+  "tag": "number"
+ },
+ {
+  "q": "What proportion of hamartomas show fat and popcorn calcification on CT?",
+  "a": "- Fat in **50%**\n- Popcorn calcification in **30%**",
+  "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
+  "src": "TSRA Review 3rd ed. ch. 18",
+  "tag": "number"
+ },
+ {
+  "q": "What is the median survival of idiopathic pulmonary fibrosis in TSRA ch. 19?",
+  "a": "- **3.8 years**",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19",
+  "tag": "number"
+ },
+ {
+  "q": "What is the mortality of surgical lung biopsy during an acute ILD exacerbation with respiratory failure?",
+  "a": "- **20–70%**, highest if ventilated",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19",
+  "tag": "number"
+ },
+ {
+  "q": "How common is cardiac involvement in sarcoidosis?",
+  "a": "- Granulomas in about **25%** at autopsy\n- About **5%** symptomatic",
+  "sec": "Interstitial lung disease (TSRA ch. 19)",
+  "src": "TSRA Review 3rd ed. ch. 19",
+  "tag": "number"
+ },
+ {
+  "q": "What is the success rate of decompression for neurogenic and vascular TOS?",
+  "a": "- Neurogenic: **90%** initial success, falling over time\n- Arterial and venous: **>90–95%**",
+  "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
+  "src": "TSRA Review 3rd ed. ch. 28",
+  "tag": "number"
+ },
+ {
+  "q": "What is the ETS target level for isolated palmar hyperhidrosis?",
+  "a": "- **R3**, keeping away from the stellate ganglion (Horner)",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44",
+  "tag": "technique"
+ },
+ {
+  "q": "How common is compensatory hyperhidrosis after division at or above R2?",
+  "a": "- **Over 40%**",
+  "sec": "Thoracic sympathectomy (TSRA ch. 44)",
+  "src": "TSRA Review 3rd ed. ch. 44",
+  "tag": "number"
+ },
+ {
+  "q": "What proportion of retrosternal goitres can be delivered through the neck?",
+  "a": "- About **95%** (Open Atlas)\n- Pooled sternal approach 6.12% (Leivaditis)",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Open Access Atlas; Leivaditis 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What is the most predictive CT sign for needing sternotomy in retrosternal goitre (Sahlgrenska)?",
+  "a": "- Extension below the **concavity of the aortic arch**\n- Sens 81%, spec 89%, NPV 97%, OR 36.6",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Sahlgrenska series abstract",
+  "tag": "decision"
+ },
+ {
+  "q": "What calcium level after thyroidectomy prompts IV calcium gluconate?",
+  "a": "- Adjusted calcium **<1.9 mmol/L**\n- Check at 6 and 12 hours",
+  "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
+  "src": "Open Access Atlas ch. 1.24",
+  "tag": "number"
+ },
+ {
+  "q": "What proportion of recurrent or persistent neurogenic TOS involves pectoralis minor?",
+  "a": "- Up to **69%**",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Teijink J Thorac Dis 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What is the overall complication rate of TOS decompression surgery?",
+  "a": "- **13 to 26%** (pooled, mostly case series)",
+  "sec": "First rib resection for thoracic outlet syndrome: the approaches compared",
+  "src": "Suzuki 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What chylothorax triglyceride level is diagnostic?",
+  "a": "- **>110 mg/dL** diagnostic in 99%\n- <50 mg/dL: under 5% likely",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios ch. 13",
+  "tag": "number"
+ },
+ {
+  "q": "At what level does the thoracic duct cross from right to left?",
+  "a": "- **T5 to T6**",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios ch. 13",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the success rate of thoracic duct ligation for chylothorax?",
+  "a": "- **Over 90%** (surgical ligation)\n- Embolisation ~60% overall, 74% non-traumatic (Bhatnagar 2024)",
+  "sec": "Viva case: chylothorax after surgery, and the malignant chylothorax (TSRA Clinical Scenarios ch. 13)",
+  "src": "TSRA Clinical Scenarios ch. 13; Bhatnagar 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What was the rate of acute ILD exacerbation after lung cancer resection in Sato's series, and its mortality?",
+  "a": "- **9.3%** within 30 days\n- Mortality **43.9%** when it occurred",
+  "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
+  "src": "Sato JTCVS 2014 abstract",
+  "tag": "number"
+ }
+]

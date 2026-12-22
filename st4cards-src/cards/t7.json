@@ -1,0 +1,940 @@
+[
+ {
+  "q": "What framework does the AATS 2026 consensus give for potentially resectable N2 NSCLC?",
+  "a": "- **Confirm extent**: tissue-proven nodes when it changes treatment; stations, burden, invasion, distant disease\n- **Technical resectability is not the same as a favourable multimodality strategy**\n- Assess reserve, frailty and goals\n- MDT chooses the sequence (oncology, RT, molecular); **N2 is not one regimen**\n- **Restage** after induction: disease and patient\n- Before resection agree clearance, extent, pneumonectomy risk, adjuvant therapy",
+  "sec": "N2-positive and locally advanced NSCLC",
+  "src": "AATS 2026 consensus (13 statements, abstract only); STS 2025 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "What did CALGB 140503 show?",
+  "a": "**Sublobar resection** (wedge or segmentectomy) was **non-inferior for disease-free survival** in peripheral tumours **2 cm or less** with nodes confirmed negative at operation",
+  "sec": "Additions",
+  "src": "CALGB 140503 NEJM 2023; VIOLET NEJM Evid 2022; MARS 2 Lancet Resp Med 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What did VIOLET and MARS 2 show?",
+  "a": "- **VIOLET**: VATS gave better early physical function and recovery than thoracotomy; says **nothing about robotic superiority**\n- **MARS 2**: extended pleurectomy decortication with chemotherapy was **worse** than chemotherapy alone in mesothelioma\n- Perioperative trials (CheckMate 816, ADAURA, ALINA) are **not interchangeable** regimens",
+  "sec": "Additions",
+  "src": "CALGB 140503 NEJM 2023; VIOLET NEJM Evid 2022; MARS 2 Lancet Resp Med 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "How should you choose between open, VATS and robotic access, and how should conversion be viewed?",
+  "a": "- Choose access allowing an **oncologically adequate operation safely**\n- Open: complex reconstruction and control; VATS: recovery benefit, limited by adhesions and hilar disease; robotic: rehearse docking and **emergency undocking**; superiority cannot be inferred from the platform\n- Conversion: agree trigger, roles, compression and communication beforehand; **a safety action, not a failure**",
+  "sec": "Open, VATS and robotic access",
+  "src": "ST4 notes, practical; STS 2025 robotic curriculum consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "What should a thoracic MDT presentation include?",
+  "a": "- **Patient**: symptoms, reserve, frailty, values\n- **Disease**: histology or probability, full cTNM with edition, imaging dates\n- **Stage confidence**: PET, brain imaging, nodal stations and adequacy\n- **Biology and sequence**\n- **Operation**: extent, access, margin, nodes, rescue\n- **Decision**: alternatives, remaining tests, owner, review date",
+  "sec": "MDT presentation template",
+  "src": "ST4 notes, MDT template",
+  "tag": "viva"
+ },
+ {
+  "q": "What should you consider before pulmonary metastasectomy, and what did PulMiCC show?",
+  "a": "- Is it a metastasis, new primary or benign? Primary control, disease-free interval, disease elsewhere, systemic options, achievable clearance\n- Long survival in series reflects **selection, not proven benefit**\n- **PulMiCC** (small RCT, colorectal): no clear survival advantage; controls did **not** have near-zero survival\n- Consent: describe uncertainty, not quote survival as the effect of surgery",
+  "sec": "Metastasectomy and oligometastatic disease",
+  "src": "ST4 notes (consensus and research); PulMiCC; STS 2019, 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "How does pleural fluid pH and LDH guide drainage in pleural infection (BTS)?",
+  "a": "- pH **7.2 or less**: drain accessible fluid\n- pH **over 7.2 and under 7.4**: look at LDH and clinical picture; LDH **over 900 IU/L** with adverse features supports drainage\n- pH **7.4 or more**: no indication to drain from pH alone\n- Initial drain: small bore **14 F or less**",
+  "sec": "Pleural infection and empyema",
+  "src": "BTS guideline (as summarised in notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the BTS approach to a residual infected pleural collection, failure of treatment, and the RAPID score?",
+  "a": "- Combined **tPA and DNase** after bleeding-risk review; **neither drug alone**\n- Failure: recheck tube position/patency, loculation, antibiotics, abscess, fistula; early thoracic surgical input\n- No routine immediate surgery in place of drainage\n- **RAPID** predicts prognosis; **not an indication to operate**",
+  "sec": "Pleural infection and empyema",
+  "src": "BTS guideline (as summarised in notes)",
+  "tag": "drug"
+ },
+ {
+  "q": "What does the STS 2024 consensus recommend on chest drains after lobectomy?",
+  "a": "- **Single drain**, **19–24 F**\n- Early move to **water seal** rather than routine prolonged suction\n- Remove with **450 mL or less in 24 h** of non-bloody, non-chylous fluid\n- Also consider air leak, expansion, symptoms, fluid type\n- Digital systems: trends and local criteria, no universal flow cut-off\n- Imaging by indication, not daily CXR by habit",
+  "sec": "Pleural drains and prolonged air leak",
+  "src": "STS 2024 consensus (13 statements, after lobectomy only)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a persistent air leak after lung resection be approached?",
+  "a": "- Separate **parenchymal leak from bronchial disruption**\n- Follow the trend; assess the space and infection\n- Options by mechanism: ambulatory drainage, pleurodesis, bronchoscopic valves, reoperation",
+  "sec": "Pleural drains and prolonged air leak",
+  "src": "STS 2024 consensus (13 statements, after lobectomy only)",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise ESTS/AATS 2022 VTE prophylaxis advice for thoracic surgery.",
+  "a": "- **Parenteral pharmacological + mechanical** prophylaxis in preference to none\n- **Extended 28–35 days** at moderate or high risk, not after every minor procedure\n- Parenteral agents favoured; **DOACs only within trials**\n- Screening applies to **pneumonectomy and oesophagectomy**, not every lobectomy\n- At discharge document risk, bleeding, agent, duration, reviewer",
+  "sec": "Thoracic VTE prevention",
+  "src": "ESTS/AATS 2022 (mostly conditional, low certainty)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the key principles of managing thoracic trauma and airway emergencies?",
+  "a": "- Treat tension and life-threatening bleeding **without waiting for CT**\n- Drain thresholds support but don't replace assessment; a **blocked drain with low output** does not exclude massive retained bleeding\n- Large leak with non-expansion: check system, think **major bronchial injury**, bronchoscope\n- Clear retained haemothorax in good time\n- No blind repeated airway instrumentation; **no clamps into an injury you cannot see**",
+  "sec": "Thoracic trauma and airway emergencies",
+  "src": "ST4 notes (guideline)",
+  "tag": "decision"
+ },
+ {
+  "q": "How would you approach a large air leak with fever after resection, an empyema not improving, or unexpected pleural deposits?",
+  "a": "- **Leak + fever**: exclude **bronchial disruption and pleural infection** first\n- **Empyema not improving**: reassess drainage, source control, microbiology, fistula, fitness for surgery\n- **Unexpected pleural deposits**: diagnose and stage, then reconsider the curative operation\n- Small peripheral tumour, low DLCO: compare margin, nodes and functional cost of sublobar v lobar v non-surgical",
+  "sec": "Thoracic case prompts",
+  "src": "ST4 notes, case prompts",
+  "tag": "viva"
+ },
+ {
+  "q": "What should a thoracic surgical discharge plan include?",
+  "a": "Drain plan, VTE plan, analgesia, mobilisation, warning symptoms, pathology and MDT follow-up, **named contact**",
+  "sec": "Thoracic case prompts",
+  "src": "ST4 notes, case prompts",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the ground rules for any suspected sarcoma the thoracic surgeon meets?",
+  "a": "- Three routes: lung metastases, chest wall primary, intrathoracic primary\n- **Refer to regional sarcoma service before biopsy** (first UK recommendation)\n- **Image-guided core biopsy**, track placed for excision with specimen\n- Unplanned \"whoops\" excision contaminates planes and worsens local control\n- Grade (**FNCLCC 1 to 3**), size, depth and subtype matter more than TNM",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "UK STS guideline (BJC 2025); ST4 notes",
+  "tag": "decision"
+ },
+ {
+  "q": "How is sarcoma staged, and which subtypes need nodal or abdominal staging?",
+  "a": "- **CT chest** for most; CXR enough for very low-risk (atypical lipomatous tumour)\n- Add abdomen and pelvis: **myxoid liposarcoma, leiomyosarcoma, retroperitoneal**\n- Nodes matter for **synovial, clear cell, epithelioid, angiosarcoma, rhabdomyosarcoma**\n- Spreads by blood to lung first; no routine nodal dissection",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "UK STS guideline (BJC 2025); ST4 notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What factors favour pulmonary metastasectomy for sarcoma, and what are Thomford's criteria?",
+  "a": "Favourable: **R0** (incomplete resection is strongest adverse factor), DFI **over 12 months**, one or few, largest **2 cm or less**, low grade, osteosarcoma responding to chemo, no extrathoracic disease\nThomford: primary controlled, no untreatable extrathoracic disease, all lung disease resectable, enough lung left",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "decision"
+ },
+ {
+  "q": "What survival follows complete resection of sarcoma lung metastases, by number and after repeat surgery?",
+  "a": "- 5-yr survival **30 to 45%**; International Registry **32%**\n- **43%** one, **34%** two or three, **27%** four or more\n- Repeat metastasectomy: **30 to 40%** (up to 60% selected)\n- No RCT in sarcoma; PulMiCC (colorectal) does not transfer",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "number"
+ },
+ {
+  "q": "What technique and access are used for sarcoma metastasectomy?",
+  "a": "- **Parenchyma-sparing** wedge or precision excision (likely re-operation); lobectomy only for central lesions; lymphadenectomy adds little\n- Thin-slice CT **within four weeks** mandatory\n- VATS for few peripheral lesions; many prefer **open palpation** for osteosarcoma and multiple lesions (no trial shows benefit of extra palpable nodules)\n- Bilateral: staged, or clamshell/sternotomy in the young",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the role of metastasectomy in osteosarcoma and Ewing sarcoma, and what are the alternatives in poor candidates?",
+  "a": "- Osteosarcoma and Ewing: metastasectomy is **part of curative-intent treatment** with chemo, including synchronous disease; resect persistent nodules after chemo\n- Alternatives: **SABR, thermal ablation**, local control **over 85 to 90%**; no comparison with surgery\n- Spontaneous pneumothorax in sarcoma (osteosarcoma, angiosarcoma, synovial) = **cavitating subpleural metastases** until shown otherwise",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "decision"
+ },
+ {
+  "q": "How should indeterminate lung nodules on staging CT of a new sarcoma be handled?",
+  "a": "- Common, mostly benign\n- Favour metastasis: **over 5 mm**, multiple, round, peripheral and lower-zone, calcified/ossified in osteo- or chondrosarcoma\n- Treat the primary and **repeat CT at three months**; do not delay limb surgery for lung biopsy",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the main primary chest wall sarcomas and their treatment.",
+  "a": "- **Chondrosarcoma**: commonest primary malignant chest wall bone tumour; adults; costochondral junction, sternum; **surgery alone** (chemo- and radioresistant)\n- **Ewing (Askin)**: young; rib + soft tissue mass ± effusion; **chemo first**, then surgery/RT\n- **Osteosarcoma**: young, or after RT or Paget; chemo-surgery-chemo\n- **Soft tissue sarcoma**: wide excision + RT for high grade, deep or over 5 cm",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "classification"
+ },
+ {
+  "q": "How are radiation-associated sarcoma and desmoid fibromatosis of the chest wall managed?",
+  "a": "- **Radiation-associated** (including angiosarcoma after breast RT): wide excision; poor prognosis\n- **Desmoid**: not a sarcoma, locally aggressive, no metastasis; **active surveillance first**, surgery no longer first line",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "decision"
+ },
+ {
+  "q": "What rules apply to cartilaginous rib and sternal lesions?",
+  "a": "- **Never enucleate** a rib cartilage tumour\n- Cartilaginous rib lesion **over 4 cm**, or **any in the sternum**: treat as **chondrosarcoma**\n- Core biopsy **under-grades** them\n- Chondrosarcoma: intralesional/marginal excision gives recurrence in most; wide excision gives 10-yr survival **over 90%** for grade 1",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Published series (confirmed); Thomford criteria",
+  "tag": "decision"
+ },
+ {
+  "q": "What resection margin and extent are used for chest wall sarcoma?",
+  "a": "- Textbook **4 cm** for high grade, **2 cm or more** for low grade (4 cm rests on one retrospective series)\n- Full-thickness en bloc with **one uninvolved rib above and below**\n- **Whole rib** for Ewing or osteosarcoma (marrow spread)\n- Include biopsy track and adherent lung, pericardium, diaphragm\n- Units now aim for **wide R0** without a fixed number",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "Chest wall tumour review (4 cm margin); ST4 notes",
+  "tag": "technique"
+ },
+ {
+  "q": "When does a chest wall defect need skeletal reconstruction, and what materials and flaps are used?",
+  "a": "- Stabilise anterior or lateral defects **over 5 cm or more than three ribs**\n- Posterior defects under scapula **up to 10 cm** can be left, unless scapular tip (below **4th rib**) would catch\n- Mesh (polypropylene, PTFE), **methyl methacrylate sandwich**, titanium bars; biological mesh if contaminated or irradiated\n- Flaps: latissimus, pectoralis, serratus, rectus, omentum + skin graft; plan with plastics beforehand",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "TSRA ch. 27; Sanna and Girotti reviews (Thoracic 13), checked 25 Nov 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complication rates of chest wall resection and reconstruction?",
+  "a": "- Respiratory in about **a quarter** (Girotti 2023, confirmed)\n- Corrected: synthetic mesh infection **10 to 25%**; methyl methacrylate wound complications **10 to 20%**; prosthesis removal about **5 to 10%**\n- \"Removal does not cause flail once scar has set\": **not confirmed**",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "TSRA ch. 27; Sanna and Girotti reviews (Thoracic 13), checked 25 Nov 2026",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you recognise and treat pulmonary artery intimal sarcoma?",
+  "a": "- Mimics **chronic thromboembolic disease**\n- Suspect if filling defect **expands the artery**, enhances, **PET-avid**, extends **against flow** into valve or RV, or **no response to anticoagulation**\n- PEA or pneumonectomy at a PH surgical centre\n- Median survival about **one to two years**",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "ST4 notes; intrathoracic sarcoma section from memory, unconfirmed",
+  "tag": "decision"
+ },
+ {
+  "q": "How are primary pulmonary sarcoma, mediastinal MPNST and solitary fibrous tumour of the pleura managed?",
+  "a": "- **Primary pulmonary sarcoma**: exclude metastasis and **sarcomatoid carcinoma** first; anatomical resection without routine nodal dissection\n- **MPNST in NF1**: complete resection where possible\n- **SFT of pleura**: mostly benign; clear margin; follow for years (**late recurrence**); Doege-Potter hypoglycaemia\n- Cardiac: RA angiosarcoma commonest, tamponade or obstruction, usually metastatic",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "ST4 notes; intrathoracic sarcoma section from memory, unconfirmed",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise systemic treatment of advanced soft tissue sarcoma.",
+  "a": "- First line **doxorubicin**, ± **ifosfamide** when response needed for symptoms or surgery\n- Later: **trabectedin** (leiomyo-, liposarcoma), **gemcitabine + docetaxel**, **pazopanib** (non-adipocytic); eribulin for liposarcoma but **not funded in England**\n- Checkpoint inhibitors limited (UPS, alveolar soft part); GIST: imatinib (unconfirmed)\n- Perioperative chemo for localised adult STS **not standard**, selective only",
+  "sec": "Sarcoma for the thoracic surgeon",
+  "src": "UK STS guideline 2025 (confirms first lines; checkpoint and GIST points unconfirmed)",
+  "tag": "drug"
+ },
+ {
+  "q": "What referral pathway does the UK 2025 soft tissue sarcoma guideline give for an unexplained lump?",
+  "a": "- Lump increasing in size: **direct-access ultrasound within 2 weeks**\n- Suspicious or uncertain ultrasound: **suspected cancer pathway**\n- All suspected sarcoma managed through a **specialist sarcoma MDT**\n- Imaging: **MRI** for limb, trunk, pelvis; **CT** for retroperitoneal and intrathoracic",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "guideline"
+ },
+ {
+  "q": "What biopsy technique does the UK 2025 STS guideline recommend?",
+  "a": "- **Percutaneous core**, several cores, specialist pathology review\n- **FNA not recommended**\n- Excision biopsy only for **subcutaneous lesions under 2 cm** indeterminate on imaging\n- Grade by **FNCLCC** (three grades); core can under-grade",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "guideline"
+ },
+ {
+  "q": "What staging does the UK 2025 STS guideline recommend beyond the chest?",
+  "a": "- CT chest for most and all intermediate/high grade; CXR for very low-risk or frail\n- CT abdomen/pelvis: **myxoid liposarcoma, leiomyosarcoma, high-grade lower limb**\n- Nodal imaging: synovial, clear cell, epithelioid, angiosarcoma\n- **Brain imaging**: alveolar soft part and clear cell\n- **PET-CT not routine**",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "guideline"
+ },
+ {
+  "q": "What surgical margin standard does the UK 2025 STS guideline set?",
+  "a": "- **En bloc excision with tumour-free margins** by a sarcoma surgeon (**II, A**)\n- Close R0 may be adequate with RT\n- Planned marginal or R1 against a critical structure acceptable with RT for intermediate/high grade (**IV, B**)\n- **No fixed distance**; the 4 cm chest wall figure is from thoracic literature, not this guideline\n- Unplanned excision: stage fully, MRI the bed, re-excise if feasible",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "guideline"
+ },
+ {
+  "q": "What radiotherapy doses and timing are recommended for soft tissue sarcoma?",
+  "a": "- Standard for most intermediate/high grade (**I, A**)\n- Pre-op **50 Gy** in 1.8 to 2 Gy fractions, surgery **4 to 8 weeks** later\n- Post-op **60 to 66 Gy**\n- Pre-op: better long-term function, **more acute wound complications**\n- Five-fraction pre-op (25 to 30 Gy) emerging; post-op boost for positive margin **not supported**",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "number"
+ },
+ {
+  "q": "When is perioperative chemotherapy considered for localised soft tissue sarcoma?",
+  "a": "- **Not routine (II, B)**\n- Consider in high risk using **Sarculator**: predicted 5-yr survival **under 60%** most likely to benefit\n- 3 cycles neoadjuvant **doxorubicin + ifosfamide**: 5-yr survival **66% v 55%** for histotype-tailored",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "drug"
+ },
+ {
+  "q": "What is first and later line systemic treatment for advanced soft tissue sarcoma (UK 2025)?",
+  "a": "- First: **single-agent doxorubicin (I, A)**; + ifosfamide raises response and PFS, **not OS** (II, B), use when response matters (incl. making metastases resectable); doxorubicin + dacarbazine for leiomyosarcoma\n- Later: ifosfamide (I, B); trabectedin, gemcitabine + docetaxel or dacarbazine (II, B); pazopanib; paclitaxel or liposomal doxorubicin for angiosarcoma; NTRK inhibitors\n- Eribulin not funded in England; median survival **12 to 18 months**",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "drug"
+ },
+ {
+  "q": "How should soft tissue sarcoma be followed up (UK 2025)?",
+  "a": "- Intermediate/high grade: every **3 to 4 months for 2 to 3 years**, six-monthly to year 5, then yearly; **8 to 10 years** in all\n- Low grade: six-monthly for 5 years then yearly\n- Examination and **routine chest X-ray**; CT chest to investigate an abnormality (many thoracic units use CT: say which)",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the UK 2025 STS guideline say about sarcoma lung metastases?",
+  "a": "- Decision rests on **DFI**, no other metastases, number in each lung, growth rate, evolution\n- No significant DFI: **repeat CT (or PET-CT) at three months**; if no new lesions and operable, surgery usually recommended (**\"test of time\"**)\n- RFA/microwave ablation and SABR accepted; oligometastatic case by case (**III, B**)\n- Long-term survivors **20 to 40%**; benefit **not shown prospectively**\n- No number limit; no stance on open v VATS",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the UK 2025 guideline say about radiation-induced sarcoma and angiosarcoma of the breast or chest wall?",
+  "a": "- Usually **UPS, angiosarcoma or leiomyosarcoma**; worse than matched sporadic sarcoma\n- After breast RT, wide clear margins matter more (further RT difficult); completion mastectomy may be needed\n- Radiation-induced angiosarcoma: aggressive; experienced surgeon, resurfacing plastics; **induction chemo** if surgery excessively morbid or futile (**IV, C**)",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "complication"
+ },
+ {
+  "q": "How are breast sarcoma, malignant phyllodes and solitary fibrous tumour managed (UK 2025)?",
+  "a": "- Breast sarcoma/malignant phyllodes: **no axillary staging**; wide excision; delayed reconstruction; post-op RT for **over 5 cm** or close/positive margins (**III, B**)\n- Sarcomatous change in metaplastic carcinoma = breast cancer\n- SFT: complete resection with negative margins; RT and anti-angiogenic TKIs active",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "decision"
+ },
+ {
+  "q": "How is desmoid fibromatosis managed in the UK 2025 guideline?",
+  "a": "- **Surveillance first (III, B)**\n- Test **CTNNB1**; think of **FAP**\n- Systemic for symptomatic progression (III, B): **sorafenib, pazopanib, nirogacestat**, liposomal doxorubicin, low-dose vinorelbine\n- RT or ablation at critical sites (IV, C)\n- Chest wall desmoids follow this: **resection no longer first**",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "decision"
+ },
+ {
+  "q": "How are retroperitoneal sarcoma and lipomatous tumours managed (UK 2025)?",
+  "a": "- **Retroperitoneal**: high-volume centres (about **24 primary resections/yr**); pre-op RT did not improve survival overall (**STRASS**)\n- **Lipoma v atypical lipomatous tumour**: MRI cannot reliably separate; core biopsy for **MDM2 amplification** (IV, B); complete marginal excision without wide margins",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "decision"
+ },
+ {
+  "q": "How are dermatofibrosarcoma protuberans, atypical fibroxanthoma and tenosynovial giant cell tumour managed?",
+  "a": "- **DFSP**: wide excision; Mohs at critical sites; RT for unre-excisable involved margins; **imatinib** for borderline resectable or palliation\n- **Atypical fibroxanthoma**: cured by excision, metastasises **under 1%**; **pleomorphic dermal sarcoma** ~**16%**, mainly lung within 3 yrs: baseline CXR\n- **TGCT**: surgery localised; **CSF-1 inhibitors** diffuse (I, B)",
+  "sec": "UK soft tissue sarcoma guidelines 2025: what they say",
+  "src": "Hayes et al., UK STS guidelines, Br J Cancer 2025;132:11-31",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a suspected primary bone tumour be referred and investigated (UK 2025)?",
+  "a": "- Night pain or mass: **X-ray in two planes**; normal X-ray does not exclude; persistent pain needs MRI/referral\n- **Under 40**: urgent referral to bone sarcoma centre\n- **Over 40**: work up for metastatic carcinoma and **myeloma** first (CT CAP, whole skeleton, myeloma screen); solitary lesion still referred",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the rules on biopsy and spinal surgery for suspected bone sarcoma?",
+  "a": "- **Refer before biopsy**; done at centre after cross-sectional imaging with operating surgeon; mark the track\n- Core less accurate for grading cartilage tumours; **frozen section unreliable**\n- **No laminectomy/decompression** for suspected primary spinal tumour unless emergency cord compression (intralesional surgery prevents later complete removal)\n- MRI whole bone; staging chest CT all; whole-body MRI or PET-CT for osteo- and Ewing; **no marrow biopsy in Ewing**",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "technique"
+ },
+ {
+  "q": "How is chondrosarcoma managed under the UK 2025 bone guideline?",
+  "a": "- **Commonest primary malignant bone tumour**, age 30 to 60\n- Atypical cartilaginous tumour **in a limb**: observe or curette if progresses\n- **All pelvic and axial** (ribs, sternum, spine) and higher-grade: **wide-margin excision**\n- Dedifferentiated: complete excision; high metastatic risk; osteosarcoma-type chemo may be considered\n- RT for unresectable, close/positive margins, palliation; oligometastatic lung: surgery or ablation",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "decision"
+ },
+ {
+  "q": "How is osteosarcoma treated, and what chemotherapy is used?",
+  "a": "- Neoadjuvant chemo, resection, adjuvant over **6 to 9 months**; chemo raised survival from **10–20% to ~60%**\n- **MAP** (high-dose methotrexate, doxorubicin, cisplatin) up to age **40**; doxorubicin + cisplatin older\n- Echo and audiogram first; **do not change** adjuvant by histological response\n- **Mifamurtide** may be offered under 30 with resected localised disease",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the outlook for metastatic and relapsed osteosarcoma, and what is the role of surgery?",
+  "a": "- Metastatic at presentation: same chemo if all sites resectable; **~30%** long-term survivors, **over 40%** if complete surgical remission\n- Relapse: **under a third** survive long term; resect if complete clearance possible; **repeated thoracotomies** often warranted\n- Over a third reaching second surgical remission survive beyond 5 yrs; inoperable usually fatal\n- **Ifosfamide and etoposide** highest response",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "number"
+ },
+ {
+  "q": "What is first-line chemotherapy for Ewing sarcoma, and what survival does it give?",
+  "a": "- Local treatment alone: **under 10%** 5-yr survival\n- With chemo: almost **80%** localised, **20 to 40%** metastatic\n- **Interval-compressed VDC/IE (two-weekly)** first line, superior to VIDE\n- Local treatment covers whole **pre-chemotherapy volume**, decided via National Ewing MDT",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "drug"
+ },
+ {
+  "q": "When is post-operative radiotherapy indicated in Ewing sarcoma?",
+  "a": "- R1 or R2 margins\n- Incomplete removal of pre-chemotherapy volume\n- Necrosis **90% or less**\n- Difficult sites: spine, pelvis, sacrum, and **rib with malignant pleural effusion**",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "decision"
+ },
+ {
+  "q": "How do Ewing sarcoma lung metastases fare and how are they treated?",
+  "a": "- ~**26%** metastatic at presentation\n- Lung/pleural metastases: 5-yr RFS **55%** v **under 21%** for bone/marrow\n- **Whole lung irradiation** after VDC/IE if not progressing; high-dose busulfan-melphalan adds nothing\n- Indeterminate lung lesions: curative intent\n- Relapse: median survival ~1 yr; **high-dose ifosfamide** best in rEECur",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "number"
+ },
+ {
+  "q": "What does the UK 2025 bone sarcoma guideline say about pulmonary metastasectomy?",
+  "a": "- For oligometastatic disease: remove every lesion seen on HRCT while preserving lung\n- Thoracotomy traditionally preferred but **no clear advantage over thoracoscopic**\n- Resect suspicious lesions after primary treatment for diagnosis, prognosis and treatment\n- Favourable: longer DFI, fewer lesions, favourable histology\n- GCT of bone: lung metastases usually not resected; chordoma oligomets: surgery, ablation or SABR",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the UK 2025 bone guideline say about chest wall resection, and what margin figure does it give?",
+  "a": "- May take ribs, sternum, vertebrae, muscle, skin: **thoracic, spinal and plastic surgeons together**\n- Mesh, cement or titanium + soft tissue cover; prehab, ERAS, intensive physio\n- **No chest wall margin distance**; only figure is pelvis (**2 mm** margin lowers local recurrence)\n- Neither guideline gives **4 cm**: quote it as the traditional thoracic figure",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "technique"
+ },
+ {
+  "q": "How are chordoma and giant cell tumour of bone managed (UK 2025)?",
+  "a": "- **Chordoma**: en bloc with margin **1 mm or more**; high-dose RT, protons or carbon ions for close/positive margins or high sacral; no standard systemic; MRI 6, 12 months then yearly to 10 yrs\n- **GCT**: exclude **brown tumour** (serum calcium); en bloc recurs less than curettage; **denosumab** for unresectable or up to 6 months pre-op; most recur ~9 months after stopping; curettage after denosumab recurs more\n- UPS/spindle cell of bone: treat as osteosarcoma; adamantinoma: complete excision",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of radiotherapy and protons in bone sarcoma outside Ewing?",
+  "a": "- RT when surgery not possible or for selected high-risk cases after surgery\n- **Proton or carbon ion**: dose escalation near cord, lower late toxicity\n- NHS proton centres: **The Christie and UCLH**",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "decision"
+ },
+ {
+  "q": "How are bone sarcomas followed up (UK 2025)?",
+  "a": "- Clinical review + CXR + X-ray of primary: every **2 to 4 months for 3 years**, six-monthly years 4–5, then yearly\n- Chest by grade: high three-monthly 2 yrs, six-monthly to 5, yearly to 10; intermediate three-monthly 2 yrs then yearly to 10; low yearly to 5\n- Trial showed **no benefit from more frequent cross-sectional imaging** (so CXR default)\n- Late effects; secondary leukaemia **2 to 5 years** after chemo; Li-Fraumeni surveillance",
+  "sec": "UK bone sarcoma guidelines 2025: what they say",
+  "src": "Gerrand et al., UK bone sarcoma guidelines, Br J Cancer 2025;132:32-48",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is flail chest defined, and what is its mortality?",
+  "a": "- **Three or more adjacent ribs** each fractured in **two or more places** (or costochondral separation), segment moves paradoxically (memory)\n- Thoracic injury up to **25%** of blunt trauma deaths; flail chest mortality **10 to 20%** (checked)",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012 (Simon, J Trauma Acute Care Surg); definition and contusion course from memory",
+  "tag": "classification"
+ },
+ {
+  "q": "What causes respiratory failure in flail chest, and how does pulmonary contusion evolve?",
+  "a": "- The **underlying contusion and pain**, not the paradoxical movement\n- Ventilating to \"splint\" until bony union is **obsolete**\n- Contusion: hypoxia worsens over **24 to 48 hours**, usually clears within a week; CT more sensitive than film (memory)",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012 (Simon, J Trauma Acute Care Surg); definition and contusion course from memory",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the EAST level 2 recommendations on fluids and ventilation in pulmonary contusion and flail chest?",
+  "a": "- **Do not fluid-restrict excessively**: resuscitate to adequate perfusion, then avoid unnecessary fluid\n- PA catheter may help avoid overload\n- **No obligatory ventilation** without respiratory failure solely for chest wall instability\n- If ventilated: **PEEP or CPAP**, wean early",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012, level 2 recommendations",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do EAST level 2 recommendations say about analgesia and steroids in flail chest?",
+  "a": "- Optimal analgesia and **aggressive chest physiotherapy**\n- **Epidural** preferred in severe flail chest\n- **Steroids should not be used** for pulmonary contusion\n- (No level 1 recommendations)",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012, level 2 recommendations",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the EAST level 3 options for flail chest and contusion?",
+  "a": "- Mask **CPAP** trial in alert compliant patients with marginal status + regional anaesthesia\n- **Paravertebral** may equal epidural; use when epidural contraindicated\n- **Independent lung ventilation** for severe unilateral contusion with uncorrectable shunt or crossover bleeding\n- HFOV improves oxygenation in some; no survival benefit\n- Diuretics for hydrostatic overload or known HF",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012, level 3 recommendations",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did EAST 2012 say about surgical rib fixation?",
+  "a": "- May be considered in **severe flail failing to wean**, or when thoracotomy needed anyway\n- Who benefits from early fixation **not defined**\n- No proprietary implant; **plates or wrapping** probably better than intramedullary wires\n- Multidisciplinary chest wall injury protocols may improve outcome",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012, level 3 recommendations",
+  "tag": "guideline"
+ },
+ {
+  "q": "What has changed in rib fixation since 2012, and what are typical indications?",
+  "a": "- **EAST 2017** conditionally recommends fixation for flail to reduce ventilator days, pneumonia, LOS\n- UK: NICE IPG and BOAST; usually **within 72 hours**\n- Indications: flail with respiratory compromise or failure to wean; **three or more displaced fractures** with uncontrolled pain; deformity or lung herniation; \"on the way out\" after thoracotomy",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "Memory, to be checked (EAST 2017, NICE IPG, BOAST)",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise your viva answer on flail chest management.",
+  "a": "- **Major trauma first**: airway, tension pneumothorax, massive haemothorax, tamponade\n- Three pillars: **regional analgesia**, physio + humidified O2 or NIV, **careful fluids**\n- **Ventilate for respiratory failure, not for the paradox**\n- Fixation for failure to wean, severe deformity or pain, or chest open anyway",
+  "sec": "Flail chest and pulmonary contusion: EAST guideline",
+  "src": "EAST 2012 viva summary",
+  "tag": "viva"
+ },
+ {
+  "q": "What changed in the BTS 2023 approach to spontaneous pneumothorax compared with 2010?",
+  "a": "- Treatment driven by **symptoms and high-risk characteristics, not size**\n- Size only decides whether it is **safe to intervene**: usually **2 cm or more** laterally or apically, or any size on CT reachable with radiology support\n- Conservative care can be considered for minimally symptomatic/asymptomatic primary pneumothorax **regardless of size**\n- **Ambulatory device** should be considered where expertise and follow-up exist",
+  "sec": "Spontaneous pneumothorax: BTS 2023",
+  "src": "BTS pleural guideline 2023 (Roberts, Thorax 2023), summary recs and Appendix 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which high-risk characteristics send a pneumothorax patient to a chest drain (BTS 2023)?",
+  "a": "- Haemodynamic compromise (**tension**)\n- Significant **hypoxia**\n- **Bilateral** pneumothorax\n- **Underlying lung disease** (secondary)\n- Age **50 or over** with significant smoking history\n- **Haemopneumothorax**",
+  "sec": "Spontaneous pneumothorax: BTS 2023",
+  "src": "BTS pleural guideline 2023 (Roberts, Thorax 2023), summary recs and Appendix 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "When does BTS 2023 suggest surgery or pleurodesis for pneumothorax recurrence prevention?",
+  "a": "- First episode where recurrence matters (tension, high-risk occupation: divers, pilots, military): surgery **can be considered**\n- **Second ipsilateral or first contralateral**: elective surgery **should be considered**\n- Secondary pneumothorax that decompensated (e.g. severe COPD), even at first episode: **chemical pleurodesis** can be considered\n- Adequate analgesia around pleurodesis; discharge and activity advice for all",
+  "sec": "Spontaneous pneumothorax: BTS 2023",
+  "src": "BTS pleural guideline 2023 (Roberts, Thorax 2023), summary recs and Appendix 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What operation is done for recurrent pneumothorax, when is surgery triggered, and what are recurrence rates?",
+  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after about **3 to 5 days**\n- Recurrence after VATS pleurectomy **1 to 5%**; after drainage alone about **30%** (first primary)\n- Flying: not until radiological resolution, commonly **a further week**; diving barred unless **bilateral pleurectomy**",
+  "sec": "Spontaneous pneumothorax: BTS 2023",
+  "src": "Surgical points from memory (not checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "How should pleural fluid be sampled in suspected infection, and what pH thresholds guide drainage?",
+  "a": "- Plain container + **5 to 10 mL in aerobic and anaerobic blood culture bottles**\n- Do not contaminate pH sample with **local anaesthetic or heparin** (lower it)\n- pH **7.2 or less**: high risk, drain if safe\n- pH **7.4 or more**: low risk, no immediate drain\n- Consider **RAPID** score (renal, age, purulence, infection source, dietary factors)",
+  "sec": "Pleural infection and malignant effusion: BTS 2023",
+  "src": "BTS pleural guideline summary (Roberts, Thorax 2023;78:1143)",
+  "tag": "technique"
+ },
+ {
+  "q": "What intrapleural fibrinolytic regimen does BTS 2023 recommend?",
+  "a": "- **tPA + DNase** when drainage has stopped and a collection remains\n- **10 mg tPA + 5 mg DNase twice daily for 3 days**\n- **5 mg tPA** may be as effective; reduce if high bleeding risk\n- **Never a single agent**",
+  "sec": "Pleural infection and malignant effusion: BTS 2023",
+  "src": "BTS pleural guideline summary (Roberts, Thorax 2023;78:1143)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the role of surgery in pleural infection (BTS 2023)?",
+  "a": "- Early VATS or thoracotomy **should not be preferred** over tube drainage initially\n- First drain small-bore **14 F or smaller**\n- Operation: **VATS over thoracotomy**; tailor to patient and stage; decortication individual decision when lung trapped",
+  "sec": "Pleural infection and malignant effusion: BTS 2023",
+  "src": "BTS pleural guideline summary (Roberts, Thorax 2023;78:1143)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should malignant pleural effusion be managed (BTS 2023)?",
+  "a": "- **Do not defer** definitive intervention until after systemic therapy\n- Expandable lung: choice of **IPC or talc pleurodesis**, both preferred to repeated aspiration\n- Slurry or poudrage; if thoracoscopy for biopsy, **poudrage at same procedure**\n- **Decortication** may help selected non-expandable lung (weigh against IPC)\n- IPC: **daily drainage** if removal a priority; talc via IPC when lung expands",
+  "sec": "Pleural infection and malignant effusion: BTS 2023",
+  "src": "BTS pleural guideline summary (Roberts, Thorax 2023;78:1143)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the pre-admission ERAS/ESTS recommendations for lung surgery, and what does NICE say about smoking?",
+  "a": "- Dedicated counselling; nutritional screening and support\n- Avoid alcohol **at least 4 weeks** in those who misuse it\n- Prehabilitation for borderline lung function or exercise capacity\n- Smoking: NG209 encourages stopping before elective surgery; **NICE NG122 1.3.3: do not delay lung cancer surgery to allow stopping**",
+  "sec": "Enhanced recovery after lung surgery: ERAS/ESTS 2019",
+  "src": "Batchelor, ERAS/ESTS, EJCTS 2019 (extracted statements); NICE NG122 1.3.3; NG209",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the day-of-surgery and anaesthetic ERAS/ESTS 2019 recommendations?",
+  "a": "- **Carbohydrate loading** routinely; avoid routine sedative premedication\n- Antibiotics within **60 minutes** before incision; active warming\n- **Regional + general** for early extubation; lung-protective OLV; multimodal anti-emetics",
+  "sec": "Enhanced recovery after lung surgery: ERAS/ESTS 2019",
+  "src": "Batchelor, ERAS/ESTS, EJCTS 2019 (extracted statements); NICE NG122 1.3.3; NG209",
+  "tag": "technique"
+ },
+ {
+  "q": "What analgesia and fluid strategy does ERAS/ESTS 2019 recommend after lung surgery?",
+  "a": "- Multimodal with regional block; **paravertebral equivalent to epidural**\n- Regular paracetamol and NSAID; **ketamine** for long-term opioid users\n- **Euvolaemia**: avoid very restrictive and liberal; stop IV fluids early\n- AF: **continue beta-blockers**",
+  "sec": "Enhanced recovery after lung surgery: ERAS/ESTS 2019",
+  "src": "Batchelor, ERAS/ESTS, EJCTS 2019 (extracted statements); NICE NG122 1.3.3; NG209",
+  "tag": "drug"
+ },
+ {
+  "q": "What surgical, drain and postoperative recommendations does ERAS/ESTS 2019 make?",
+  "a": "- **VATS** for early-stage cancer; if open, muscle- and nerve-sparing, closure sparing lower intercostal nerve\n- **One drain**, no routine suction, digital systems; remove with serous output **up to 450 mL/24 h**\n- Mobilise **within 24 hours** (low evidence, strong)\n- No urinary catheter solely to monitor output (moderate, strong); reasonable with thoracic epidural",
+  "sec": "Enhanced recovery after lung surgery: ERAS/ESTS 2019",
+  "src": "Batchelor, ERAS/ESTS, EJCTS 2019 (extracted statements); NICE NG122 1.3.3; NG209",
+  "tag": "technique"
+ },
+ {
+  "q": "In the BTS 2023 pneumothorax pathway, how is a patient without high-risk features managed?",
+  "a": "- Not symptomatic: **conservative care**\n- Ask the patient's priority: **avoiding a procedure** = conservative; **rapid relief** = ambulatory device if available, or needle aspiration or short-term drain\n- Not safe to intervene on CXR: CT and reassess",
+  "sec": "BTS 2023 clinical pathways (Appendix 1)",
+  "src": "BTS 2023 Appendix 1 pneumothorax pathway",
+  "tag": "decision"
+ },
+ {
+  "q": "What review intervals does the BTS 2023 pneumothorax pathway set?",
+  "a": "- Conservative primary: outpatient every **2 to 4 days**\n- Ambulatory device: every **2 to 3 days**\n- Secondary managed conservatively: **inpatient**\n- Chest drain: **daily**\n- Enlarging or symptomatic: consider drain and admission\n- After resolution: clinic at **2 to 4 weeks**",
+  "sec": "BTS 2023 clinical pathways (Appendix 1)",
+  "src": "BTS 2023 Appendix 1 pneumothorax pathway",
+  "tag": "number"
+ },
+ {
+  "q": "How does the BTS 2023 pathway investigate a unilateral pleural effusion?",
+  "a": "- History, exam, **CXR and thoracic ultrasound**\n- Malignancy suspected: **contrast CT CAP**; US-guided aspiration ± **cutting-needle biopsy** same sitting if good target\n- Asbestos/mesothelioma suspected: consider **straight to thoracoscopy**\n- Not suspected: US-guided aspiration; cytology, protein, LDH, glucose, pH, culture; bloods\n- Contrast CT chest adds value in most unless infection is the cause",
+  "sec": "BTS 2023 clinical pathways (Appendix 1)",
+  "src": "BTS 2023 Appendix 1 unilateral effusion pathway (first half)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ppoDLCO risk bands and how is it calculated?",
+  "a": "- **60% or more** normal risk; **40–59%** moderate; **under 40%** high\n- Predicted = baseline × (1 − functioning segments removed ÷ total functioning segments)\n- e.g. DLCO 70%, 3 of 19 segments: about **59%**\n- A single low value is **not an absolute exclusion**; CPET not compulsory for every value under 60%",
+  "sec": "PpoDLCO bands",
+  "src": "ST4 notes (guideline)",
+  "tag": "number"
+ },
+ {
+  "q": "How should you respond to vascular bleeding and air leak during lung resection?",
+  "a": "- **Bleeding**: say so, controlled compression, senior help, timely conversion; **no blind clamping**\n- **Air leak**: parenchymal or bronchial? Inspect expansion and staple line; test under controlled conditions\n- Bronchial concern: define injury, margin, viability; **reconstruct** rather than unplanned escalation",
+  "sec": "Resection planning and intraoperative problems",
+  "src": "ST4 notes (practical)",
+  "tag": "technique"
+ },
+ {
+  "q": "You find a dense hilar node with an arterial injury, or unexpected pleural disease. What do you do?",
+  "a": "- Arterial injury: state **who compresses, who opens, who gets control, who tells the anaesthetist**\n- Unexpected pleural or nodal disease: get pathology and stage, then **revisit the intent**\n- After induction therapy: reassess anatomy, reserve and toxicity; pre-treatment plan may not hold",
+  "sec": "Resection planning and intraoperative problems",
+  "src": "ST4 notes (practical)",
+  "tag": "viva"
+ },
+ {
+  "q": "What did MEDIASTrial show about mediastinoscopy after systematic EBUS?",
+  "a": "- Unforeseen N2: **8.8%** immediate surgery v **7.7%** mediastinoscopy first\n- Mediastinoscopy found disease in **8.0%**\n- Patients had **systematic endosonography**: does not apply after inadequate EBUS",
+  "sec": "MEDIASTrial",
+  "src": "MEDIASTrial (research); IASLC 9th ed.",
+  "tag": "trial"
+ },
+ {
+  "q": "How are N2 and M1c subdivided in the 9th TNM edition?",
+  "a": "- **N2a** single-station; **N2b** multistation\n- **M1c1** multiple metastases in one organ system; **M1c2** in several",
+  "sec": "MEDIASTrial",
+  "src": "MEDIASTrial (research); IASLC 9th ed.",
+  "tag": "classification"
+ },
+ {
+  "q": "How is postoperative AF defined, and what is its natural history after thoracic surgery (AATS 2014)?",
+  "a": "- POAF: ECG AF for **at least 30 seconds** (or whole recording if shorter) (I C)\n- Clinically significant: needs treatment/anticoagulation or prolongs stay\n- Peaks **days 2 to 4**; **90 to 98%** resolve within 4 to 6 weeks\n- Stroke/neuro events **1.3 to 1.7%**; mortality up to **5.6 to 7.5%**; **2 to 4** more hospital days\n- ERAS/ESTS: about **12%** after lung resection",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014); ESC 2024 AF s9.6",
+  "tag": "classification"
+ },
+ {
+  "q": "What does ESC 2024 say about the incidence and significance of POAF after non-cardiac surgery?",
+  "a": "- About **5 to 30%** after non-cardiac (**30 to 50%** after cardiac)\n- **4 to 5 times** higher risk of recurrent AF over 5 years\n- Risk factor for stroke, MI, heart failure, death",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014); ESC 2024 AF s9.6",
+  "tag": "number"
+ },
+ {
+  "q": "How does AATS 2014 classify thoracic operations by AF risk?",
+  "a": "- **Low (<5%)**: bronchoscopy, pleural procedures, tracheostomy, mediastinoscopy, VATS wedge, oesophagoscopy, stenting\n- **Intermediate (5–15%)**: segmentectomy, VATS sympathectomy, laparoscopic Nissen/myotomy, Zenker's\n- **High (>15%)**: lobectomy, pneumonectomy, tracheal/carinal resection, anterior mediastinal mass, pleurectomy, LVRS/bullectomy, transplant, oesophagectomy, pericardial window",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014); ESC 2024 AF s9.6",
+  "tag": "classification"
+ },
+ {
+  "q": "Which patients need telemetry after thoracic surgery for AF detection (AATS 2014)?",
+  "a": "- **48 to 72 hours** (or the stay if shorter) after intermediate/high-risk operations with CHA2DS2-VASc **2 or more** or previous AF: **I C**\n- Can be omitted after low-risk surgery with no previous AF, low stroke risk, no comorbidity: **IIa**\n- Patient risk factors: older age, male, previous arrhythmia, HTN, MI, HF, obesity, OSA, smoking, alcohol, hyperthyroidism, MR, LVH",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014); ESC 2024 AF s9.6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the AATS 2014 recommendations for preventing AF with beta-blockers, magnesium, digoxin and PV isolation?",
+  "a": "- **Continue beta-blockers** already taken: **I A**\n- IV magnesium if low or depleted: **IIb C**\n- **Digoxin not for prophylaxis: III A**\n- PV isolation to prevent AF in patients without AF: **III** (C/B)",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the AATS 2014 recommendations for amiodarone, diltiazem, atorvastatin and LAA excision in thoracic surgery?",
+  "a": "- **Diltiazem** for intermediate/high risk, preserved function, not on beta-blocker: **IIa B**\n- **Postoperative amiodarone** after intermediate/high-risk pulmonary resection: **IIa A**\n- IV amiodarone after oesophagectomy: **IIb B**\n- Atorvastatin in statin-naive: **IIb C**\n- LAA excision at extensive left lung surgery with previous AF, too high risk for anticoagulation: **IIb C**",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why must amiodarone be used carefully after lung resection, and what did the amiodarone trials show?",
+  "a": "- **ARDS after pneumonectomy** with cumulative IV dose **above 2,150 mg**; 3 of 11 right pneumonectomies v 0 of 21 lobectomies\n- Take care over dose, route, cumulative IV dose: **IIa C**\n- Trials: AF **14% v 32%** after pulmonary resection; **15% v 40%** after oesophagectomy\n- No class for starting a new beta-blocker pre-op (hypotension, bradycardia)",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline (Frendl, JTCVS 2014)",
+  "tag": "complication"
+ },
+ {
+  "q": "What does ESC 2024 change about preventing POAF in non-cardiac surgery?",
+  "a": "- Routine beta-blockers to prevent POAF in non-cardiac surgery: **not recommended (III B)** (reduced MI but increased death and stroke)\n- Amiodarone and beta-blockers equally effective; combination better; amiodarone loading **under 3,000 mg** may work with fewer side effects\n- **Avoid stopping a beta-blocker**\n- Steroids, magnesium, sotalol, atrial pacing lack evidence\n- Amiodarone I A and posterior pericardiotomy IIa B apply to **cardiac surgery only**",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "ESC 2024 AF guideline s9.6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the COP-AF trial show?",
+  "a": "- Colchicine **0.5 mg twice daily** from within 4 h pre-op for 10 days v placebo; **3,209** patients ≥55 having major non-cardiac thoracic surgery\n- Clinically important AF **6.4% v 7.5%** (HR 0.85, P = 0.22): **not significant**\n- Myocardial injury 18.3% v 20.3% (NS)\n- Non-infectious diarrhoea **8.3% v 2.4%**; sepsis/infection 6.4% v 5.2%",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "COP-AF (Lancet 2023), ACC trial summary only",
+  "tag": "trial"
+ },
+ {
+  "q": "What should be done for all patients with new POAF after thoracic surgery (AATS 2014)?",
+  "a": "- Reduce or stop **catecholamine inotropes** (I C)\n- Optimise fluids and electrolytes (I C)\n- Treat triggers: **bleeding, PE, pneumothorax, pericardial, airway, ischaemia, infection** (I C)\n- Cardiology opinion for recurrent/refractory, unstable, high stroke risk, second-line drugs, AKI (IIb C)",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is unstable POAF managed after thoracic surgery (AATS 2014)?",
+  "a": "- **Emergency synchronised DC cardioversion** for instability or acute ischaemia (I C)\n- **Under 48 h**: cardiovert before anticoagulation (I C)\n- **Over 48 h**: anticoagulate promptly, continue **at least 4 weeks** unless bleeding forbids (I C)\n- Failed/recurrent: IV esmolol, diltiazem, digoxin or amiodarone, repeat cardioversion (IIa C)",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should stable POAF be rate-controlled (AATS 2014)?",
+  "a": "- Rate control for well-tolerated AF (IIa C)\n- **IV beta-blocker or non-DHP CCB**, target **110/min or less**: **I B**; care with hypotension, LV dysfunction, HF (I B)\n- Combine AV nodal agents if one fails (IIa B)\n- IV amiodarone when others fail (IIa B); IV digoxin in HF/hypotension (IIb B)\n- **No AV nodal blockers or IV amiodarone with pre-excitation (III C)**",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is rhythm control chosen for POAF, and which drugs are avoided (AATS 2014)?",
+  "a": "- Rhythm control: recurrent/refractory, symptomatic, rate drugs not tolerated, uncontrolled rate; near 48 h in high bleeding risk to avoid anticoagulation (IIa C)\n- Maintenance: amiodarone, sotalol, flecainide, propafenone, dofetilide by heart disease and renal function (IIa B)\n- **Flecainide/propafenone with MI, CAD or structural disease: III B**\n- **Dronedarone in HF: III B**\n- DC cardioversion if drugs fail (I C); **ablation for POAF: III C**",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is anticoagulation decided for POAF after thoracic surgery?",
+  "a": "- POAF **over 48 h**: antithrombotic as for non-surgical AF (**I A**)\n- First 48 h: by CHA2DS2-VASc v bleeding (0 none; 1 consider; **2 or more strongly consider**) (I C)\n- Elective cardioversion after 48 h: **3 weeks before, 4 weeks after**, or TOE then cardiovert\n- DOAC reasonable alternative to warfarin (IIa B); continue **at least 4 weeks** after sinus rhythm (I C)",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2024 recommend about long-term anticoagulation after POAF, and how does it differ from 2020?",
+  "a": "- Long-term OAC **should be considered (IIa B)** in POAF after **cardiac and non-cardiac** surgery at raised thromboembolic risk, once bleeding risk settled\n- ESC 2020: \"may be considered\" (**IIb B**) and only after cardiac surgery\n- Evidence observational; RCTs ongoing",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should patients with POAF be followed up after discharge (AATS 2014)?",
+  "a": "- Cardiology follow-up for complicated POAF, structural disease, MI or low EF (I C); well-controlled can stay with surgeons (IIb C)\n- Stop antiarrhythmics about **4 weeks** after documented sinus rhythm (IIa C)\n- Refer if AF persists or recurs after **4 to 6 weeks** (IIa C)",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "guideline"
+ },
+ {
+  "q": "Day 3 after right upper lobectomy, AF at 140, BP 110/70, on bisoprolol pre-op. How do you manage it?",
+  "a": "- Check triggers: bleeding, pneumothorax, sepsis, PE, **K and Mg**\n- Rate control: **IV beta-blocker or diltiazem to 110 or less (I B)**; care with amiodarone dose after major resection\n- Anticoagulate by CHA2DS2-VASc if under 48 h; anticoagulate if over 48 h\n- Discharge: consider long-term OAC if stroke risk raised (ESC 2024 IIa B)\n- Next time: continue beta-blocker (I A); amiodarone (IIa A) or diltiazem (IIa B); not digoxin (III A) or colchicine",
+  "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
+  "src": "AATS 2014 POAF guideline, treatment",
+  "tag": "viva"
+ },
+ {
+  "q": "What is descending necrotising mediastinitis, and what are the Estrera criteria?",
+  "a": "- Acute infection spreading from oropharyngeal or cervical source into mediastinum along **deep cervical fascial planes** (Pearse 1938)\n- Estrera (all four): severe oropharyngeal infection; radiological mediastinitis; necrotising mediastinal infection at operation (or post mortem); link between the two",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada, Mediastinum 2026; Kang KJTCS 2012; Estrera 1983 as quoted",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the sources of and predisposing factors for DNM?",
+  "a": "- Pooled 2020–25 (n=1,058): **odontogenic 40%**, **pharyngeal/laryngeal/tonsillar 40%**, cervical 11%, oesophageal under 1%, unknown 8%\n- Predisposing: poor dental hygiene, **diabetes** (poor control linked to fatal course), IVDU, alcohol, AIDS, recent steroids",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada, Mediastinum 2026; Kang KJTCS 2012; Estrera 1983 as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "Which features predict mediastinal extension of a deep neck infection (Kang)?",
+  "a": "- Older age, comorbidity\n- **Two or more neck spaces** involved\n- Especially the **retropharyngeal space**: involved in all 12 who needed mediastinal drainage (56 patients)",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada, Mediastinum 2026; Kang KJTCS 2012; Estrera 1983 as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the routes of spread in descending necrotising mediastinitis.",
+  "a": "- **Pretracheal**: in front of trachea from thyroid to superior mediastinum; commonest anterior route (types I, IIA)\n- **Visceral-vascular** (carotid sheath): to middle mediastinum\n- **Retrovisceral**: between alar and prevertebral fascia, skull base to mediastinum; **main posterior route** (type IIC)\n- Japanese cohort: retrovisceral 61%, visceral-vascular 52%, pretracheal 49%\n- Abscesses can **skip segments**; veins and phrenic nerves are partial barriers",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026; Yano J Thorac Dis 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How has the distribution of Endo types changed, and why is type IIC important?",
+  "a": "- Type I rose from **28% (2000s) to 53% (2020s)**, attributed to earlier contrast CT\n- **IIC** (lower posterior alone) spreads via retrovisceral space in **88%**, easily **missed by anterior or transcervical** approaches\n- Yano proposed a **nine-zone map** with a drainage route for each zone",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "number"
+ },
+ {
+  "q": "How should DNM be imaged and what antibiotics are used?",
+  "a": "- **Contrast CT neck and chest**; Kang repeated on days 3, 7, 14 (suggests every **48 h** until improving)\n- Empirical IV with anaerobic cover: **piperacillin-tazobactam**, or 2nd/3rd gen cephalosporin + **metronidazole or clindamycin**; narrow to cultures",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "drug"
+ },
+ {
+  "q": "How is DNM drained, and what is the evidence for thoracic drainage?",
+  "a": "- **Cervical drainage mandatory in every case**\n- Endo (via Kang): I transcervical; IIA + subxiphoid; IIB thoracotomy\n- **Corsten 1997**: mortality **47%** transcervical alone v **19%** with added thoracic drainage: drain chest when below carina\n- Options: transcervical, VATS, thoracotomy, transsternal, subxiphoid; clamshell rarely",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does VATS compare with thoracotomy for DNM?",
+  "a": "- **Tanaka (141)**: 90-day mortality **4.8% v 8.6%** (p=0.87); reoperation 24% v 16%\n- **Leonardi (6 v 15)**: no difference in complications/death; shorter operation and ICU stay with VATS\n- Kang: thoracotomy, multiple 32 Fr drains, warm saline irrigation; **VATS for stable**, not septic patients",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "trial"
+ },
+ {
+  "q": "How common is reoperation in DNM, and what is the debate about tracheostomy?",
+  "a": "- Reoperation **37%** in pooled 2020s series; Yano's 7 patients needed 14 cervical and 11 thoracic procedures\n- Tracheostomy: some advise for all at first operation (prolonged ventilation, pharyngeal oedema); Kang only for prolonged ventilation; Yano in all",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the mortality of DNM and what predicts death?",
+  "a": "- Pooled: **25% (2000s), 18% (2010s), 14% (2020–25)**\n- Japanese registry (1,677): 30-day **4.6%**, hospital **7.7%**\n- Spread below carina: 90-day mortality **OR 4.63**\n- Chen (181): age **55 or more**, **Endo IIB**, septic shock, high admission CRP",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "number"
+ },
+ {
+  "q": "Give a viva summary for descending necrotising mediastinitis.",
+  "a": "- Think of it in any deep neck infection with chest pain or sepsis\n- **CT neck and chest**\n- **Drain the neck always**; mediastinum by extent (VATS increasingly; thoracotomy for IIB or when sick)\n- Look specifically for **posterior lower disease**\n- **Re-image and re-drain early**",
+  "sec": "Descending necrotising mediastinitis",
+  "src": "Kamada 2026 (Endo 1999, Sugio-Okamoto 2021)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the nature of the ESTS/AATS 2022 thoracic VTE guideline?",
+  "a": "- **24 GRADE recommendations** for lobectomy, segmentectomy, pneumonectomy, extended resection, oesophagectomy\n- **Every one conditional** (\"the panel suggests\"); certainty mostly low or very low\n- Thoracic cancer patients, especially **after induction therapy**, are among the highest-risk surgical groups\n- Gaps: whether to start pre-op; how to stratify for extended prophylaxis",
+  "sec": "Thoracic VTE prophylaxis: graded recommendations (ESTS/AATS 2022, adopted in the European 2024 update)",
+  "src": "ESTS/AATS 2022 via Samama, Eur J Anaesthesiol 2024 ch. 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESTS/AATS 2022 suggest for VTE prophylaxis after lobectomy or segmentectomy?",
+  "a": "- Parenteral anticoagulation over none (conditional, low)\n- **LMWH over UFH** (conditional, **moderate**)\n- Non-DOAC over DOAC; **DOACs only within trials**\n- Combined pharmacological + mechanical (very low); mechanical if no drug\n- **Extended 28 to 35 days only at moderate/high risk**; low risk in-hospital only\n- Timing pre v post: no recommendation; **against routine screening**",
+  "sec": "Thoracic VTE prophylaxis: graded recommendations (ESTS/AATS 2022, adopted in the European 2024 update)",
+  "src": "ESTS/AATS 2022 via Samama, Eur J Anaesthesiol 2024 ch. 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do VTE recommendations differ for pneumonectomy, extended resection and oesophagectomy versus lobectomy?",
+  "a": "- Extended **28 to 35 days suggested for all** (not risk-selected)\n- **Routine postoperative VTE screening suggested** (conditional, very low)\n- Otherwise same: parenteral, LMWH over UFH, combined with mechanical, no DOACs outside trials",
+  "sec": "Thoracic VTE prophylaxis: graded recommendations (ESTS/AATS 2022, adopted in the European 2024 update)",
+  "src": "ESTS/AATS 2022 via Samama, Eur J Anaesthesiol 2024 ch. 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the viva line for thoracic VTE prophylaxis.",
+  "a": "- **LMWH plus IPC for all**\n- Extend to **four to five weeks** after pneumonectomy, extended resection, oesophagectomy; after lobectomy if **moderate/high Caprini risk**\n- Screen after pneumonectomy and oesophagectomy only\n- **No DOACs outside trials**; every recommendation conditional",
+  "sec": "Thoracic VTE prophylaxis: graded recommendations (ESTS/AATS 2022, adopted in the European 2024 update)",
+  "src": "ESTS/AATS 2022 via Samama, Eur J Anaesthesiol 2024 ch. 2",
+  "tag": "viva"
+ },
+ {
+  "q": "What general European 2024 VTE recommendations apply to thoracic patients?",
+  "a": "- Assess VTE risk pre-op (**1B**); institution-wide protocol with early ambulation (**1B**)\n- High thrombosis + high bleeding risk: **IPC** over none (**1C**)\n- Very high thrombosis risk: **IPC + pharmacological** (**1C**)\n- High thrombosis, low bleeding: pharmacological, mechanical optional (**2B**)\n- ICU: pharmacological over mechanical (1C); LMWH over UFH (1B); IPC over stockings (2B)",
+  "sec": "Thoracic VTE prophylaxis: graded recommendations (ESTS/AATS 2022, adopted in the European 2024 update)",
+  "src": "European periop VTE guideline 2024, chapters 4 and 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did Rubio 2025 find about VTE prophylaxis in practice after lung cancer resection?",
+  "a": "- 405 resections; median **Caprini 8**: almost all high or very high risk\n- LMWH in **97.3%**, median **6 days**; only 1.2% over 3 weeks\n- VTE **1.5%**, median **day 17.5**, beyond median stay of 8 days\n- Epidural linked to less VTE; bleeding not recorded\n- Point: extended prophylaxis would apply to nearly all, yet stopped at 6 days",
+  "sec": "Thoracic VTE prophylaxis: graded recommendations (ESTS/AATS 2022, adopted in the European 2024 update)",
+  "src": "Rubio, Cir Esp 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What is a best evidence topic (BET), and how does it differ from a meta-analysis?",
+  "a": "- Three-part question (patient group, intervention v comparator, outcome)\n- Medline search by fixed protocol; best papers tabulated with level of evidence\n- Ends with a **clinical bottom line**\n- Structured search and appraisal: **no pooling, no formal risk-of-bias scoring**",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "BET methodology (as described in notes)",
+  "tag": "viva"
+ },
+ {
+  "q": "What evidence supports one rather than two chest drains after lobectomy?",
+  "a": "- Six papers (three RCTs): one drain = less pain/analgesia, same drain time and stay in most\n- **Pawelczyk 2007** (RCT 187): stay **7.6 v 9.0 days**; fewer opioid days\n- **Okur 2009** (RCT 100): less pain and less drainage (600 v 896 mL)\n- Single-drain series: median drain time 5 days; 4.3 days with one 19 F\n- Bottom line: two drains **not better**, may hurt more and cost more",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "Dawson and Hosmane, ICVTS 2010 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the evidence show about suction versus water seal after pulmonary resection?",
+  "a": "- No study found suction reduced air leak; **four favoured water seal**, two no difference\n- **Cerfolio 2001**: leak over 3 days **33% v 93%**; 13 of 14 leaks stopped on switching to water seal\n- **Alphonso 2005** (only trial randomised immediately post-op, 239): 10.1% v 7.8%, P=0.62\n- **Brunelli 2004**: complications 31.9% v 17.8% (P=0.056)\n- Exceptions: large air leak or large pneumothorax",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "Sanni and Critchley, BestBETs 2006 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Coughlin 2012 meta-analysis add about drain suction?",
+  "a": "- Seven RCTs; air leak duration, prolonged leak, drain time and stay: **no significant difference**\n- **More pneumothorax with water seal**: ARR −0.14; **NNT with suction about 7**\n- Suction's supported use: a pneumothorax, or a leak too big for water seal to keep the lung up",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "Coughlin, Can J Surg 2012 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What drain output threshold is safe for removal after pulmonary resection (ICVTS 2017 BET)?",
+  "a": "- Thresholds studied **250 to 500 mL/day**\n- Higher threshold: no rise in re-intervention (both RCTs), no significant rise in complications, same or shorter stay; mortality 0 to 0.01%\n- Bottom line: removal at **250 to 500 mL/day** appears safe and may shorten stay",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "ICVTS 2017 ivx161 (abstract only)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the evidence for digital over analogue chest drainage?",
+  "a": "- **Wang 2019** (8 studies, 1,487): prolonged air leak **RR 0.54**; drain duration and stay SMD −0.35\n- **McGuire 2015** (RCT 172): fewer clamping trials (with leak 23% v 50%); drain time and stay NS\n- **De Waele 2017** (RCT 103): prolonged leak 2 v 9 patients (P=0.025); stay 4.8 v 4.9 days\n- Objective leak reading, fewer clamping trials, probably fewer prolonged leaks; stay benefit small and inconsistent",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "Wang 2019 meta-analysis; McGuire 2015 (abstract); De Waele 2017",
+  "tag": "trial"
+ },
+ {
+  "q": "What air-flow threshold allowed drain removal in prolonged air leak in Li 2024?",
+  "a": "- Non-inferiority RCT, 94 with leak beyond 5 days, digital drains\n- Clamping after 6 h stable at **60 to 80 mL/min** v **0 to 20 mL/min**\n- Reopening **6.5% v 2.1%** (within 15% margin)\n- Stay **13.5 v 16.5 days**; drain time 10 v 12 days\n- Small, short follow-up; needs multicentre confirmation",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "Li, EJCTS 2024 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the evidence-based viva line on chest drain management after lobectomy.",
+  "a": "- **\"One drain, on water seal, out when serous output is below about 450 mL a day and the leak has stopped\"**\n- RCTs for one drain and no suction; BET + RCTs for volume threshold\n- Digital: prolonged air leak **roughly halved**; stay benefit inconsistent",
+  "sec": "Best evidence topics: chest drains after lung resection",
+  "src": "Li, EJCTS 2024 (full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "How does paravertebral block compare with epidural after thoracic surgery (Scarci 2010 BET)?",
+  "a": "- **Davies 2006** meta-analysis (10 trials, 520): pain same; PVB fewer pulmonary complications (**OR 0.36**), less urinary retention (OR 0.23), less nausea (OR 0.47), less hypotension, fewer failed blocks\n- **Detterbeck 2005**: pain as good or better; FEV1 better kept; epidural retention 42%, nausea 22%, itch 22%\n- **Casati 2006**: hypotension 19% epidural v 0 PVB\n- Bottom line: PVB **at least as effective**, fewer side effects; epidural failure/displacement about **8%**",
+  "sec": "Best evidence topics: paravertebral block and prophylactic minitracheostomy",
+  "src": "Scarci, ICVTS 2010 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What benefits and risks of prophylactic minitracheostomy after lung resection does the 2011 BET report?",
+  "a": "- Three RCTs (161) + one series: less **sputum retention and atelectasis**, fewer toilet bronchoscopies, some less pneumonia (Bonde 2002 RCT 102: not significant)\n- **No difference in mortality, ICU or hospital stay**\n- Insertion complications **5.6% to 57%**; 1% life-threatening (haemorrhage, tube migration, oesophageal perforation); no deaths\n- Matches weak ERAS/ESTS recommendation",
+  "sec": "Best evidence topics: paravertebral block and prophylactic minitracheostomy",
+  "src": "Abdelaziz, ICVTS 2011 (abstract only); Cafarotti reply letter",
+  "tag": "trial"
+ },
+ {
+  "q": "How does hypoxic pulmonary vasoconstriction affect shunt during one-lung ventilation?",
+  "a": "- OLV in lateral position creates a **right-to-left shunt** through the collapsed operative lung\n- HPV diverts about **40 to 50%** of that lung's blood flow to the ventilated dependent lung",
+  "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do anaesthetic agents affect hypoxic pulmonary vasoconstriction?",
+  "a": "- Older volatiles (ether, halothane): **strongly inhibit** HPV, frequent hypoxaemia\n- **Isoflurane, sevoflurane, desflurane**: weak inhibitors; at **1 MAC or less**, oxygenation does not differ meaningfully from TIVA\n- Above 1 MAC and vasodilators blunt the response (Atlas)\n- Volatile and IV techniques equivalent (evidence low)",
+  "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
+  "src": "ERAS/ESTS 2019 (Batchelor, EJCTS 2019) p. 100, checked",
+  "tag": "drug"
+ },
+ {
+  "q": "When is a double-lumen tube or bronchial blocker preferred for lung isolation?",
+  "a": "- **DLT** for most: more stable, fewer repositionings; more airway injury and sore throat\n- **Bronchial blocker**: difficult airway where a large DLT is a problem\n- Either: position with **fibreoptic bronchoscope** to avoid lobar obstruction",
+  "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
+  "src": "ERAS/ESTS 2019 pp. 99-100, checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the evidence show about protective ventilation during one-lung ventilation?",
+  "a": "- Concern has moved from hypoxaemia to **lung injury** (ventilated and collapsed lungs)\n- Small tidal volumes **without PEEP** have not clearly reduced injury; **with PEEP** small volumes give equivalent oxygenation\n- Recruitment improves oxygenation but can drop BP briefly\n- **CPAP to collapsed lung** reduces its inflammatory response\n- Dexmedetomidine improves oxygenation (no outcome trials); non-intubated surgery not routine",
+  "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
+  "src": "ERAS/ESTS 2019 pp. 99-100, checked",
+  "tag": "physiology"
+ },
+ {
+  "q": "SpO2 falls to 86% during one-lung ventilation for right upper lobectomy. What is your drill?",
+  "a": "1. **FiO2 1.0**\n2. Check DLT/blocker position with **fibreoptic bronchoscope**; suction\n3. **PEEP to the ventilated** (dependent) lung\n4. **CPAP about 5 cmH2O** to the operative lung\n5. Tell the surgeon: if resection under way, **clamping the PA** of the operated lung removes the shunt",
+  "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "viva"
+ }
+]

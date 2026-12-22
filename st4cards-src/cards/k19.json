@@ -1,0 +1,464 @@
+[
+ {
+  "q": "What LVEF phenotypes does the ESC 2026 heart failure guideline use?",
+  "a": "Two only:\n- **Reduced EF: under 50%**\n- **Preserved EF: 50% or more**\n- The mildly reduced category (**41 to 49%**) is **removed**\n- Older ESC documents (e.g. 2021 pacing) used **HFrEF = LVEF under 40%**",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; ESC 2026 HF (full text); ESC 2021 pacing",
+  "tag": "classification"
+ },
+ {
+  "q": "What terminology and staging changes does ESC 2026 introduce for heart failure?",
+  "a": "- Stages **A (at risk) to D (advanced)**\n- **\"Decompensated\"** replaces \"acute\" HF\n- \"GDMT\" replaced by **foundational medical therapy, additional medical therapy and guideline-directed interventional therapy**",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; ESC 2026 HF guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is foundational medical therapy for HF with reduced and preserved EF (ESC 2026)?",
+  "a": "- Reduced EF: **beta-blocker, ACE-I or ARNI (or ARB), MRA, SGLT2 inhibitor**\n- **SGLT2i I A and MRA I A at any LVEF**\n- Preserved EF: **MRA plus SGLT2 inhibitor**\n- ESC 2024: four pillars I A; **diltiazem and verapamil contraindicated** in HFrEF",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; ESC 2026 HF; ESC 2024 CCS",
+  "tag": "drug"
+ },
+ {
+  "q": "How does the chapter define advanced heart failure?",
+  "a": "- **EF under 30%**, raised filling pressures, pulmonary hypertension or **peak VO2 under 14 ml/kg/min**\n- With **class III or IV** symptoms despite full medical and device therapy",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; TSRA Review",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the chapter criteria for a durable device, and who should be referred early for MCS or transplant?",
+  "a": "Durable device: refractory symptoms, end-organ dysfunction, inotrope dependence, **peak VO2 under 14**, or **6MWT under 300 m** (TSRA)\nRefer early even at **NYHA II** if: **LVEF under 20%**, recurrent HF events, hypotension, drug intolerance, worsening organ failure, VA or ICD shocks (ESC 2024)",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; TSRA Review; ESC 2024 CCS",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the INTERMACS profiles.",
+  "a": "- **1**: critical cardiogenic shock (\"crash and burn\")\n- **2**: progressive decline on inotropes\n- **3**: stable but inotrope-dependent\n- **4 to 7**: resting symptoms to exertion-limited",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 15; 1-2 vs ISHLT 2023; rest FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the ESC 2026 classes for ICD, CRT and MCS in heart failure.",
+  "a": "- Primary ICD: **I B1 ischaemic / IIa B1 non-ischaemic**\n- CRT **I A only for LBBB with QRS 150 ms+**\n- Microaxial pump in selected STEMI shock **IIa B1**\n- Routine IABP in unselected shock **III B1**\n- Durable LVAD **I C**; transplant **I C**; early advanced HF centre referral **I A**",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; ESC 2026 HF guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the ESC 2026 HF classes for surgery: revascularisation, CABG, AS and secondary MR.",
+  "a": "- Revascularisation for persistent angina **I C**\n- CABG preferred (LVEF 35% or less, multivessel) **IIa B1**\n- SAVR or TAVI in severe AS with HF **I B1**\n- TEER for secondary MR meeting criteria **I B1** (**IIb C** outside criteria)",
+  "sec": "Heart failure: definitions and classes",
+  "src": "Cardiac 18; ESC 2026 HF guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC 2024 class I CRT criteria, and when should CRT replace RV pacing?",
+  "a": "- CRT **I A**: sinus rhythm, **LVEF 35% or less** despite GDMT, **QRS 150 ms+**, **LBBB**\n- CRT rather than RV pacing (**I A**): HFrEF needing ventricular pacing for high-degree AV block, any NYHA class or QRS, including AF\n- Chapter: class II–IV, LBBB, **QRS 130 ms+**, EF under 35% (ch. 70)",
+  "sec": "Devices in heart failure",
+  "src": "Cardiac 18; ESC 2024 CCS; TSRA Review",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC 2022 primary prevention ICD criteria in ischaemic and dilated cardiomyopathy?",
+  "a": "- Ischaemic, NYHA II–III, **LVEF 35% or less** after **3 months** optimal therapy: **I A**\n- Ischaemic, NYHA I, **LVEF 30% or less**: **IIa B**\n- DCM, NYHA II–III, LVEF 35% or less: **IIa A** (downgraded from I in 2015)\n- Any ICD only if good-quality survival **over 1 year** expected (I C)",
+  "sec": "Devices in heart failure",
+  "src": "Cardiac 18; ESC 2022 VA/SCD",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is there no routine ICD in the first 40 days after MI?",
+  "a": "- **No routine ICD in first 40 days after MI** (**III**) – DINAMIT, IRIS\n- **Re-measure LVEF at 6 to 12 weeks** if **40% or less** at discharge (**I C**)",
+  "sec": "Devices in heart failure",
+  "src": "Cardiac 18; ESC 2022 VA/SCD",
+  "tag": "trial"
+ },
+ {
+  "q": "What are durable LVAD outcomes (MOMENTUM 3 era)?",
+  "a": "- Survival **over 80% at 1 year, 70% at 2 years**\n- First-year **GI bleeding 15 to 20%**; **infection about 40%**\n- **RV failure 20 to 35%**\n- **Disabling stroke 5%** with HeartMate 3",
+  "sec": "Devices in heart failure",
+  "src": "Cardiac 18; TSRA Review",
+  "tag": "number"
+ },
+ {
+  "q": "How is HCM diagnosed in adults, first-degree relatives and children (ESC 2023 vs AHA/ACC 2024)?",
+  "a": "- Adults: wall **15 mm or more** not explained by loading; **13–14 mm**: use family history, genetics, ECG\n- Relatives: ESC **13 mm+**; AHA 13–14 mm or with pathogenic variant\n- Children: ESC **z over 2**; AHA **over 2.5** without family history, over 2 with family history or positive gene",
+  "sec": "HOCM: diagnosis and gradients",
+  "src": "Cardiac 18; ESC 2023 cardiomyopathy; AHA/ACC 2024 HCM",
+  "tag": "number"
+ },
+ {
+  "q": "What LVOT gradient defines obstruction in HOCM, and what gradient is the threshold for invasive treatment?",
+  "a": "- Obstruction: peak LVOT gradient **30 mmHg or more**\n- Invasive treatment: **50 mmHg or more** (AHA: at rest or on provocation, **with refractory symptoms**)\n- \"About 70% have obstruction\": not found in ESC text (Atlas draft, not checked)",
+  "sec": "HOCM: diagnosis and gradients",
+  "src": "Cardiac 18; ESC 2023, AHA/ACC 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What echo protocol does ESC 2023 recommend in HCM?",
+  "a": "- TTE **at rest and with Valsalva** (sitting, semi-supine, then standing): **I B**\n- **Exercise echo** if gradient under 50 mmHg and symptomatic: **I B**\n- **TOE before septal reduction**: IIa C\n- AHA: **intraoperative TOE at myectomy 1 B-NR**",
+  "sec": "HOCM: diagnosis and gradients",
+  "src": "Cardiac 18; ESC Table 16, AHA 6.2",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the MR jet direction help in HOCM, and what worsens obstruction?",
+  "a": "- SAM-related MR: **mid to late systolic, posterior or lateral**\n- **Central or anterior jet** → intrinsic mitral disease (**myectomy alone will not cure it**)\n- Worsens obstruction: **less preload or afterload, more contractility** – vasodilators, dehydration, high-dose diuretics, inotropes",
+  "sec": "HOCM: diagnosis and gradients",
+  "src": "Cardiac 18; ESC Table 17, AHA 3.3",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the stepwise drug therapy for obstructive HCM before septal reduction?",
+  "a": "1. **Non-vasodilating beta-blocker** first line (ESC I B)\n2. **Verapamil or diltiazem** if beta-blocker fails (I B)\n3. Add **disopyramide** (with AV nodal blocker) (I B; AHA 1 B-R)\n4. Add **mavacamten** (ESC IIa A, max **15 mg**, echo monitoring; AHA 1 B-R adults only; stop if LVEF stays **below 50%**)",
+  "sec": "HOCM: drugs before septal reduction",
+  "src": "Cardiac 18; ESC Table 19, AHA 8.1.1",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you treat hypotension not responding to fluid in HOCM?",
+  "a": "**Phenylephrine or a pure vasoconstrictor** (ESC IIa C; AHA 1 C-LD).",
+  "sec": "HOCM: drugs before septal reduction",
+  "src": "Cardiac 18; ESC Table 19, AHA 8.1.1",
+  "tag": "drug"
+ },
+ {
+  "q": "What did EXPLORER-HCM and VALOR-HCM show?",
+  "a": "- **EXPLORER-HCM** (n=251, 30 weeks): primary functional end point **37% mavacamten vs 17% placebo**\n- **VALOR-HCM** (n=112): still eligible for septal reduction at 16 weeks **17.9% vs 76.8%**; does **not** compare with myectomy",
+  "sec": "HOCM: drugs before septal reduction",
+  "src": "Cardiac 18; Autore et al. 2023 review",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the class I indications for septal reduction in HOCM?",
+  "a": "- Gradient **50 mmHg+** (rest or provoked), **NYHA III to IV despite max drugs**: ESC **I B**, AHA 1 B-NR\n- By **experienced operators / HCM team**: I C\n- **Myectomy rather than ablation** in children or when other surgery needed: ESC I C, AHA 1 B-NR",
+  "sec": "HOCM: who needs septal reduction",
+  "src": "Cardiac 18; ESC Table 20, AHA 8.1.2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What class does recurrent exertional syncope with a gradient of 50 mmHg or more carry for septal reduction?",
+  "a": "- ESC 2023: **IIa C** (the Atlas said class I – **corrected**)\n- AHA: a clinical criterion",
+  "sec": "HOCM: who needs septal reduction",
+  "src": "Cardiac 18; ESC Table 20 (Atlas corrected)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When can septal reduction be considered in NYHA II HOCM?",
+  "a": "- Gradient **50+** plus **SAM-related MR, AF or atrial dilatation**, expert centres: ESC **IIb C**; AHA **2b B-NR**\n- AHA also: **resting gradient over 100 mmHg in the young**",
+  "sec": "HOCM: who needs septal reduction",
+  "src": "Cardiac 18; ESC Table 20, AHA 8.1.2",
+  "tag": "guideline"
+ },
+ {
+  "q": "In HOCM, when is mitral surgery indicated, and what is class 3: Harm?",
+  "a": "- Mitral repair or replacement: gradient 50+ and **moderate to severe MR not corrected by septal reduction**: ESC **IIa C**\n- AHA **3: Harm**: septal reduction when **asymptomatic with normal exercise capacity**; **MVR solely to relieve obstruction**\n- Concomitant AF ablation/LAAO in symptomatic AF: ESC IIb C, AHA 2a B-NR",
+  "sec": "HOCM: who needs septal reduction",
+  "src": "Cardiac 18; ESC Table 20, AHA",
+  "tag": "guideline"
+ },
+ {
+  "q": "What minimum septal thickness is needed for septal reduction, and when does VSD risk rise?",
+  "a": "- Minimum anterior septum **15 mm**\n- VSD risk higher if septum **16 mm or less** at mitral contact\n- Alcohol ablation (AHA 1 C-LD): surgery contraindicated or too risky",
+  "sec": "HOCM: who needs septal reduction",
+  "src": "Cardiac 18; ESC Figure 15; AHA 8.1.2",
+  "tag": "number"
+ },
+ {
+  "q": "When is myectomy favoured over alcohol septal ablation?",
+  "a": "Myectomy: **children; mitral or papillary disease; multivessel CAD; AS; AF; gradient 100 mmHg+ or septum 30 mm+; mid-cavity obstruction**\nAblation: **surgery high risk**; suitable **septal perforator** on angiography and contrast echo",
+  "sec": "Myectomy versus alcohol septal ablation",
+  "src": "Cardiac 18; ESC 2023, AHA 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare myectomy and alcohol ablation for mortality, AV block, reintervention and survival.",
+  "a": "- Myectomy mortality **under 1%** (expert centres **0.3 to 1.1%**); ablation procedural mortality lower\n- AV block: myectomy lower (LBBB common); ablation **7 to 20%** (Atlas 10–15%: corrected)\n- Repeat: myectomy rare; ablation **7 to 20%**\n- Survival similar at 5 years; **myectomy better at 10**",
+  "sec": "Myectomy versus alcohol septal ablation",
+  "src": "Cardiac 18; ESC 2023; AHA 2024; Autore 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What are the 10-year mortality figures for myectomy versus alcohol ablation in long-term series?",
+  "a": "- Myectomy **8.2%** (3,275 patients)\n- Ablation **26.1%** (585 patients; adjusted **HR 1.68**)\n- Myectomy abolishes or much reduces gradient in **over 90%**; lasting benefit **over 80%**",
+  "sec": "Myectomy versus alcohol septal ablation",
+  "src": "Cardiac 18; Autore 2023, originals not opened",
+  "tag": "number"
+ },
+ {
+  "q": "What are the AHA/ACC 2024 Table 5 maximum outcome rates for septal reduction centres?",
+  "a": "Myectomy / ablation:\n- 30-day mortality **1% or less** / 1% or less\n- Pacemaker **5% or less / 10% or less**\n- Repeat **3% or less / 10% or less**\n- MAE and >moderate MR **5% or less** each\n- MVR within 1 yr 5% or less (myectomy)\n- NYHA improved 1 class, gradient under 50: **over 90%**",
+  "sec": "Myectomy versus alcohol septal ablation",
+  "src": "Cardiac 18; AHA/ACC 2024 Table 5",
+  "tag": "number"
+ },
+ {
+  "q": "How does US centre volume affect in-hospital mortality after myectomy and alcohol ablation?",
+  "a": "Low to high volume tertiles:\n- Myectomy **15.6%, 9.6%, 3.8%**\n- Ablation **2.3%, 0.8%, 0.6%**",
+  "sec": "Myectomy versus alcohol septal ablation",
+  "src": "Cardiac 18; Autore 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What are the hazards of septal myectomy?",
+  "a": "- **VSD** (too deep)\n- **Heart block** (too far right; stay **left of the right coronary cusp nadir**)\n- **Aortic cusp injury**\n- **Residual SAM**",
+  "sec": "Myectomy versus alcohol septal ablation",
+  "src": "Cardiac 18; FRCS Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the inputs to HCM Risk-SCD and from what age is it used?",
+  "a": "- From **age 16** (under 16: **HCM Risk-Kids**) – I B\n- Inputs: **age, unexplained syncope, LVOT gradient (not exercise), max wall thickness, LA diameter, NSVT, family history of SCD**",
+  "sec": "HCM: sudden death risk and ICD",
+  "src": "Cardiac 18; ESC 2023 Table 23",
+  "tag": "classification"
+ },
+ {
+  "q": "What ESC 2023 5-year HCM Risk-SCD bands guide ICD implantation?",
+  "a": "- **Under 4%**: no ICD (LGE 15%+ of LV mass or LVEF under 50% may inform shared decision) – IIb B\n- **4% to under 6%**: ICD may be considered – **IIb B**\n- **6% or more**: ICD should be considered – **IIa B**\n- Secondary prevention (arrest from VT/VF, sustained VT with syncope or compromise): **I B**",
+  "sec": "HCM: sudden death risk and ICD",
+  "src": "Cardiac 18; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do ESC 2022 and ESC 2023 conflict on ICD at intermediate HCM risk with a risk marker?",
+  "a": "- **ESC 2022 VA**: **IIa B**; markers include **abnormal exercise BP and sarcomeric variant**\n- **ESC 2023 cardiomyopathy**: **IIb B**, and **excludes** those two (not ICD triggers at low/intermediate risk)\n- Notes: **use ESC 2023**",
+  "sec": "HCM: sudden death risk and ICD",
+  "src": "Cardiac 18; ESC 2022 VA/SCD vs ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the AHA/ACC 2024 major SCD risk factors in HCM?",
+  "a": "One or more → ICD **2a B-NR**:\n- Family SCD at **50 or under**\n- Wall **30 mm+** (28 at discretion)\n- Unexplained syncope\n- **Apical aneurysm**\n- **EF under 50%**\n- **LGE 15%+**\n- NSVT\nICD solely for sport or no risk factors: **3: Harm**",
+  "sec": "HCM: sudden death risk and ICD",
+  "src": "Cardiac 18; AHA/ACC 2024 Table 8",
+  "tag": "guideline"
+ },
+ {
+  "q": "What causes LV aneurysm, and when is the infarcted wall weakest?",
+  "a": "- **Infarction in 95%**; **85% after LAD** infarct\n- Weakest at **5 to 10 days**; fibrous replacement complete by **6 to 8 weeks**\n- Reference test: **LV angiography, 30° RAO**; MRI defines size",
+  "sec": "Left ventricular aneurysm",
+  "src": "Cardiac 18; TSRA Review ch. 69",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you distinguish a true from a false LV aneurysm?",
+  "a": "- **True**: full-thickness scar, **low rupture risk**, **wide neck**, anterior or apical\n- **False**: contained rupture, **high rupture risk → repair**; **neck-to-cavity ratio under 0.5**, often posterior or inferior",
+  "sec": "Left ventricular aneurysm",
+  "src": "Cardiac 18; TSRA Review; imaging FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the indications for LV aneurysm surgery, and what ESVI threshold applies?",
+  "a": "All relative: angina, HF, ventricular arrhythmia, embolism, enlargement, rupture or false aneurysm\n- TSRA: **ESVI over 80 ml/m²**\n- Atlas: **ESVI 60 mL/m²+**, large discrete anterior scar with viable remote muscle (Atlas draft, not checked)\n- **Do not operate**: RV dysfunction or small residual cavity; small silent aneurysms medical",
+  "sec": "Left ventricular aneurysm",
+  "src": "Cardiac 18; TSRA ch. 69; FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe linear closure and endoventricular patch repair of an LV aneurysm.",
+  "a": "- **Linear closure**: trim to a **3 cm rim** of scar, close **vertically in two layers with pledgets**\n- **Endoventricular patch**: for **anterior** aneurysms; poor for posterior or inferior",
+  "sec": "Left ventricular aneurysm",
+  "src": "Cardiac 18; TSRA Review ch. 69",
+  "tag": "technique"
+ },
+ {
+  "q": "What did STICH hypothesis 2 and RESTORE show about surgical ventricular reconstruction?",
+  "a": "- **STICH hypothesis 2**: adding reconstruction to CABG – **no survival advantage**; ESVI reduced **19%** without fewer deaths or cardiac admissions (19%: Atlas draft, not checked)\n- **RESTORE**: improved **EF, class and end-systolic volume**",
+  "sec": "Left ventricular aneurysm",
+  "src": "Cardiac 18; TSRA Review; FRCS Atlas draft, not checked",
+  "tag": "trial"
+ },
+ {
+  "q": "How is severe secondary MR defined in ESC/EACTS 2025, and how did older sources define it?",
+  "a": "- **ESC/EACTS 2025**: **EROA 30 mm²+** and/or **RVol 45 mL+** have outcome impact; assess **after GDMT, euvolaemic, normotensive**\n- Older chapter (TSRA ch. 59): EROA **over 0.2 cm²**, RVol **over 30 ml**, RF **50%+**",
+  "sec": "Ischaemic (secondary) MR: thresholds and anatomy",
+  "src": "Cardiac 1; ESC/EACTS 2025; TSRA Review ch. 59",
+  "tag": "number"
+ },
+ {
+  "q": "What defines severe primary MR (for contrast with secondary MR)?",
+  "a": "- EROA **0.4 cm² (40 mm²)+**\n- RVol **60 ml+**\n- RF **50%+**\n- VC **0.7 cm+**",
+  "sec": "Ischaemic (secondary) MR: thresholds and anatomy",
+  "src": "Cardiac 1; ESC/EACTS 2025, TSRA",
+  "tag": "number"
+ },
+ {
+  "q": "How do you distinguish ventricular from atrial secondary MR?",
+  "a": "- **Ventricular**: **LVEF under 50%**, tethering\n- **Atrial**: **LVEF 50%+**, annulus AP **over 35 mm**, **LAVI over 34 mL/m²**",
+  "sec": "Ischaemic (secondary) MR: thresholds and anatomy",
+  "src": "Cardiac 1; ESC/EACTS 2025 Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the mechanism of ischaemic MR?",
+  "a": "- Papillary muscles displaced **apically and laterally** (**type IIIb**)\n- Worst at the **posteromedial** scallop\n- **20% of all MR**",
+  "sec": "Ischaemic (secondary) MR: thresholds and anatomy",
+  "src": "Cardiac 1; TSRA Review ch. 59",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which echo features predict failure of annuloplasty in ischaemic MR?",
+  "a": "- Coaptation depth **10 mm+**\n- Tenting area **over 2.5 cm²** (2025: **over 1.35 cm²/m² BSA** → replacement usually needed)\n- Posterior leaflet angle **over 45°**\n- LVEDD **over 65 mm**",
+  "sec": "Ischaemic (secondary) MR: thresholds and anatomy",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How much does GDMT and CRT improve secondary MR?",
+  "a": "- About **40% improve after 1 to 3 months** of GDMT\n- CRT cuts SMR by **at least one grade in 40 to 60%**",
+  "sec": "Ischaemic (secondary) MR: thresholds and anatomy",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 recommendations for mitral surgery at CABG in secondary MR?",
+  "a": "- **Severe** ventricular SMR at CABG: MV surgery **I B**\n- **Moderate** SMR at CABG: may be considered **IIb B**\n- Isolated MV surgery, no CAD, not TEER-suitable: **IIb C**",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; ESC/EACTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 Table 7 criteria for TEER in secondary MR?",
+  "a": "No CAD, LVEF under 50%, severe SMR despite GDMT and CRT → TEER **I A** if:\n- **NYHA II+**\n- **LVEF 20 to 50%**\n- **LVESD 70 mm or less**\n- **SPAP 70 mmHg or less**\n- HF admission in past year or **BNP 300 / NT-proBNP 1000 pg/mL+**\n- No severe RV dysfunction",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; ESC/EACTS 2025 Table 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the CTSN severe ischaemic MR trial show?",
+  "a": "n=251, restrictive annuloplasty vs chord-sparing MVR:\n- 2-year mortality **19.0% vs 23.2%** (NS)\n- No LVESVI difference\n- Recurrent moderate/severe MR **58.8% vs 3.8%**\n- Lesson: **replace with marked tethering**",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; NEJM 2014, 2016",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN moderate ischaemic MR trial show?",
+  "a": "n=301, CABG with or without repair:\n- **No better remodelling or survival**\n- **More adverse events** (more neurological events), **less residual MR**\n- Lesson: **revascularise and reassess**",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; TSRA ch. 59; checked 25 Nov 2026 vs Smith NEJM 2014",
+  "tag": "trial"
+ },
+ {
+  "q": "What did COAPT show at 5 years, and why did MITRA-FR differ?",
+  "a": "**COAPT**: death **57.3% vs 67.2%** (HR **0.72**); death or HF admission 73.6% vs 91.5%; HF admissions **33.1% vs 57.2%**/yr (HR 0.53)\n**MITRA-FR**: **more dilated LV, less severe MR** → no benefit",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; NEJM 2023, NEJM 2018",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RESHAPE-HF2 and MATTERHORN show?",
+  "a": "- **RESHAPE-HF2** (n=505, LVEF 20–50%): HF admission or CV death **37.0 vs 58.9** per 100 patient-years (**RR 0.64**) – positive\n- **MATTERHORN** (n=210): **TEER vs surgery**, 1-year composite **16.7% vs 22.5%** – **non-inferior**",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; NEJM 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "If repairing ischaemic MR, what technique should be used, and if replacing?",
+  "a": "- Repair: **restrictive ring one to two sizes below measured**\n- Replace: **keep the whole subvalvar apparatus**",
+  "sec": "Ischaemic MR: intervention and trials",
+  "src": "Cardiac 1; TSRA Review ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the incidence, timing and site of post-infarct free wall rupture?",
+  "a": "- Incidence **0.5 to 1.5%** (TSRA); ESC/EACTS 2026 consensus **0.01 to 0.5%**\n- Timing: within **14 days** (TSRA); consensus: mostly **24 to 48 h**\n- Site: **anterior or lateral**\n- Echo: tamponade",
+  "sec": "Post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA Review ch. 51; ESC/EACTS 2026 consensus",
+  "tag": "number"
+ },
+ {
+  "q": "What are the incidence, timing, site and diagnosis of post-infarct VSD?",
+  "a": "- Incidence about **0.2%** now (**1 to 2%** before reperfusion)\n- About **day 5**\n- **Anterior-apical with LAD (two thirds)**; **inferobasal with RCA (one third)**\n- Echo; **shunt over 2**; **O2 step-up over 9% RA to PA**",
+  "sec": "Post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA Review ch. 51",
+  "tag": "number"
+ },
+ {
+  "q": "What are the incidence, timing and site of post-infarct papillary muscle rupture?",
+  "a": "- About **0.25%** (consensus 0.01 to 0.05%)\n- Median **13 hours**; diagnosed at **2 to 7 days** (consensus: about 80% within 5–7 days)\n- **Posteromedial 75%** (single PDA supply; consensus 77%)\n- Echo: flail; large V wave\n- Atlas draft says posteromedial '6 to 12 times commoner' (conflict)",
+  "sec": "Post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA ch. 51; ESC/EACTS 2026; FRCS Atlas draft",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the mortality of post-infarct mechanical complications without surgery?",
+  "a": "- Free wall rupture: **63% dead at 90 days** (consensus: in-hospital about 90%)\n- VSD: **24% at 24 h, 46% at 1 month, 80% at 2 months**\n- Papillary rupture: **70 to 80%** hospital mortality (consensus up to 80%)",
+  "sec": "Post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA Review ch. 51; ESC/EACTS 2026 consensus",
+  "tag": "number"
+ },
+ {
+  "q": "What is the operative mortality for post-infarct mechanical complications?",
+  "a": "- Free wall: **12 to 30%** (consensus in-hospital 30 to 35%)\n- VSD: 30-day **41%**; **anterior 30%, inferior 73%**\n- Papillary: operative **27%**; 5-year survival **79%** (consensus in-hospital 20 to 40%)\n- All mechanical complications: prevalence **0.27% STEMI, 0.06% NSTEMI**; in-hospital mortality **42.4% and 18%** (ESC 2023)",
+  "sec": "Post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA ch. 51; ESC 2023 ACS",
+  "tag": "number"
+ },
+ {
+  "q": "What operation is done for each post-infarct mechanical complication?",
+  "a": "- **Free wall rupture**: pledgeted sutures in healthy muscle, or **patch and glue**\n- **VSD**: **graft first**; LV through infarct; **patch or infarct exclusion**\n- **Papillary rupture**: **chord-sparing MVR**; repair rarely",
+  "sec": "Post-infarct mechanical complications",
+  "src": "Cardiac 5; TSRA Review ch. 51",
+  "tag": "technique"
+ },
+ {
+  "q": "How do post-infarct VSD patients present, and what predicts death?",
+  "a": "- **Over 80% present in shock**; mortality **19 to 60%**\n- Strongest predictor of death: **time in cardiogenic shock before repair**\n- Survival after repair: 5-year **38%**; **67%** if 30 days survived",
+  "sec": "Post-infarct VSD: timing and support",
+  "src": "Cardiac 5; tMCS 2025; TSRA Review ch. 51",
+  "tag": "number"
+ },
+ {
+  "q": "What is the current position on timing of post-infarct VSD repair?",
+  "a": "- TSRA: shock is an indication to operate; multi-organ failure → **bridge with MCS or catheter closure**\n- **tMCS 2025 (newer)**: **delayed repair now preferred** – early surgery has higher mortality\n- Atlas (unchecked): fresh necrosis 45–60% mortality vs ~15–20% after 7–14 days (survivor bias)",
+  "sec": "Post-infarct VSD: timing and support",
+  "src": "Cardiac 5; TSRA ch. 51; tMCS 2025; Atlas not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What mechanical support is recommended before post-infarct VSD closure (tMCS 2025)?",
+  "a": "- **VA-ECLS** before closure in shock: **I B**\n- **Impella (mAFP)**: may reverse shunt; series mortality **46%** – **IIb C**\n- Large VSD: mAFP **not recommended (III C)**\n- IABP for instability from mechanical complication: **IIa C** (routine IABP in shock without complication **III B**)",
+  "sec": "Post-infarct VSD: timing and support",
+  "src": "Cardiac 5; tMCS 2025 Tables 3, 8; ESC 2023 ACS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a post-infarct VSD repaired surgically, and when is catheter closure used?",
+  "a": "- **Pledgeted 3-0 Prolene from the RV side**\n- Close ventriculotomy **2-0 Prolene on felt strips, two layers**\n- Catheter closure: **extreme-risk interim, late presenters, residual defects**\n- Emergency surgical or catheter repair if unstable after Heart Team: **I C**",
+  "sec": "Post-infarct VSD: timing and support",
+  "src": "Cardiac 5; TSRA Review ch. 51; ESC 2023 ACS",
+  "tag": "technique"
+ },
+ {
+  "q": "What are CABG outcomes in severe LV dysfunction from observational data?",
+  "a": "26 observational studies, **4119** patients, mean EF **24.7%**:\n- Operative mortality **5.4%**\n- 5-year survival **75%**",
+  "sec": "Revascularisation in LV dysfunction",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What did STICH show for CABG in ischaemic LV dysfunction?",
+  "a": "n=1212, **LVEF 35% or less**, no left main, CABG + GDMT vs GDMT:\n- **4 years: HR 0.86 (P = .12, NS)**\n- **9.8 years**: death **66.1% → 58.9%** (HR **0.84**); CV death **49.3% → 40.5%** (HR 0.79)\n- Viability substudy: viability in 50%, **no interaction** with CABG benefit",
+  "sec": "Revascularisation in LV dysfunction",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "trial"
+ },
+ {
+  "q": "What did REVIVED-BCIS2 show, and how did its population differ from STICH?",
+  "a": "REVIVED (n=700, EF 35% or less, viability 4+ segments, PCI + GDMT vs GDMT): death or HF admission **HR 0.99** at 3.4 years; **no LV gain**\nVs STICH: about **10 years older**; prior MI **50% vs 78%**; three-vessel **38% vs 60%**; ICD **21% vs 2%**",
+  "sec": "Revascularisation in LV dysfunction",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PARR-2 show, and what does ESC 2024 recommend for revascularisation in LVEF 35% or less?",
+  "a": "- **PARR-2** (430, FDG-PET-guided): no reduction in events at 5 years\n- Multivessel CAD, LVEF 35% or less, surgically eligible: **CABG over medical therapy I B**\n- High risk/inoperable: **PCI IIb B**\n- Suspected CAD: **ICA with a view to CABG I B**\n- CABG vs PCI: no RCT; observational favours CABG (slightly more stroke)",
+  "sec": "Revascularisation in LV dysfunction",
+  "src": "Cardiac 5, Cardiac 18; ESC 2024 CCS",
+  "tag": "guideline"
+ }
+]

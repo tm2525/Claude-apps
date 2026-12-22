@@ -1,0 +1,1276 @@
+[
+ {
+  "q": "When is surgery indicated for severe primary MR under ESC/EACTS 2025?",
+  "a": "- Symptomatic, operable: surgery, repair preferred (**I**)\n- Asymptomatic: LVEF **≤60%**, LVESD **≥40 mm** or LVESDi **≥20 mm/m²** (**I**)\n- Asymptomatic, normal LV, low risk, durable repair likely, with **3 of**: AF, SPAP >50, LAVI ≥60 mL/m² (or LA ≥55 mm), TR ≥moderate: repair (**I**)\n- High risk, suitable anatomy: TEER (**IIa**)",
+  "sec": "Mitral valve",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for secondary MR?",
+  "a": "- Ventricular SMR, symptomatic on optimal therapy, LVEF <50%, meeting criteria: **TEER (I)**\n- Severe SMR with CABG: concomitant mitral surgery (**I**); moderate: **IIb**\n- Atrial SMR symptomatic: surgery with AF ablation and LAA occlusion (**IIa**); not a surgical candidate: TEER (IIb)",
+  "sec": "Mitral valve",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the CTSN severe ischaemic MR trial show?",
+  "a": "- Restrictive annuloplasty vs chord-sparing replacement, **251** patients\n- 2-yr mortality **19.0% vs 23.2%** (NS); no LVESVI difference\n- Recurrent moderate/severe MR **58.8% vs 3.8%**\n- More HF events and readmissions after repair\n- Lesson: marked tethering → **replace**",
+  "sec": "Mitral valve",
+  "src": "CTSN, NEJM 2014/2016",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN moderate ischaemic MR trial show?",
+  "a": "- CABG ± mitral repair\n- No difference in LV remodelling or survival\n- Residual moderate/severe MR **11.2% vs 31.0%**\n- Longer bypass and stay, **more neurological events** with repair\n- Lesson: revascularise and reassess",
+  "sec": "Mitral valve",
+  "src": "Smith, NEJM 2014 (checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did UK Mini Mitral show?",
+  "a": "- Minithoracotomy vs sternotomy for degenerative MR; **330**, 10 UK centres, expert surgeons\n- No difference in physical function at **12 weeks**\n- Safety events at 1 yr 5.4% vs 6.1%; shorter stay with mini\n- Repair quality equal: a recovery/preference decision, not quality",
+  "sec": "Mitral valve",
+  "src": "UK Mini Mitral, JAMA 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MATTERHORN show and what are its limits?",
+  "a": "- TEER vs surgery for **secondary MR**, 210 patients\n- 1-yr composite **16.7% vs 22.5%**: non-inferior; fewer early safety events\n- 72% of surgical patients had repair\n- Limits: one-year, largely single-country, no durability; surgery allows ablation, TV repair, CABG",
+  "sec": "Mitral valve",
+  "src": "MATTERHORN, NEJM 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "How do COAPT and MITRA-FR differ, and what is proportionate MR?",
+  "a": "- **COAPT**: TEER vs medical therapy, fewer HF admissions and deaths, sustained at 5 years\n- **MITRA-FR**: more dilated ventricles, less severe MR: **no benefit**\n- Proportionate MR: benefit when MR is severe **relative to a ventricle not yet end-stage**\n- RESHAPE-HF2 (505, LVEF 20–50%, moderate–severe MR): fewer HF events",
+  "sec": "Mitral valve",
+  "src": "COAPT 2018/2023; MITRA-FR 2018; RESHAPE-HF2 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the 5-year COAPT and 24-month RESHAPE-HF2 figures.",
+  "a": "- COAPT 5 yrs: death **57.3% vs 67.2%** (HR 0.72); death or HF admission 73.6% vs 91.5%; HF admissions **33.1% vs 57.2%**/yr (HR 0.53)\n- RESHAPE-HF2: HF admission or CV death **37.0 vs 58.9** per 100 patient-years (RR **0.64**)",
+  "sec": "COAPT and RESHAPE-HF2 figures",
+  "src": "Confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the key wet-lab technique points for mitral repair?",
+  "a": "- Valve analysis with P1 as reference, nerve hooks\n- Posterior: resect if excess tissue/height; else PTFE neochordae; reduce posterior height to **≤15 mm** (SAM)\n- Anterior: neochordae or chordal transfer; never more than a small triangle\n- Ring: size to anterior leaflet and intertrigonal distance; true-size degenerative, undersize ischaemic",
+  "sec": "Mitral valve",
+  "src": "Wet-lab technique points",
+  "tag": "technique"
+ },
+ {
+  "q": "What result do you accept after mitral repair, and where are the dangerous annular suture sites?",
+  "a": "- Saline test: symmetrical closure line in posterior third\n- TOE: **≤mild MR**, coaptation **5–8 mm**, mean gradient **<5 mmHg**\n- Shallow at **anterolateral commissure and P1** (circumflex)\n- Shallow at **posteromedial commissure** (conduction tissue)",
+  "sec": "Mitral valve",
+  "src": "Wet-lab technique points",
+  "tag": "technique"
+ },
+ {
+  "q": "Distinguish billowing, prolapse and flail mitral leaflet.",
+  "a": "- **Billowing**: body above annulus; tip to ventricle; coaptation preserved; none–mild MR\n- **Prolapse**: free edge **≥2 mm** above annular plane (long axis); elongated chords; any grade\n- **Flail**: free edge everted, tip to atrium; ruptured chords/papillary head; almost always severe\n- All Carpentier type II",
+  "sec": "Prolapse and flail",
+  "src": "Parwani 2017 (checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why measure prolapse in a long-axis view, and which way does the jet go?",
+  "a": "- Annulus is **saddle-shaped**: four-chamber view over-calls prolapse\n- Jet runs **away** from the abnormal leaflet: posterior lesion → jet anteriorly along septum; anterior lesion → posteriorly along lateral wall\n- Restricted leaflet (IIIb): jet **towards** it\n- Eccentric jets look smaller: use vena contracta, PISA, PV flow reversal",
+  "sec": "Prolapse and flail",
+  "src": "Parwani 2017",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why does a flail leaflet matter to the surgeon?",
+  "a": "- Marker of severe MR; worse natural history medically\n- MIDA (1,021 flail without class I trigger): 10-yr survival **86%** with surgery within 3 months vs **69%** medical; HF 7% vs 23% (observational)\n- Flail P2 is the most repairable lesion\n- Flail + fever = endocarditis; + shock = **posteromedial** papillary rupture (single supply)",
+  "sec": "Prolapse and flail",
+  "src": "Suri, JAMA 2013 (via ACC)",
+  "tag": "decision"
+ },
+ {
+  "q": "Contrast fibroelastic deficiency and Barlow disease.",
+  "a": "- **FED**: single flail scallop (often P2), thin leaflets, older patient\n- **Barlow**: thick, billowing, multi-segment prolapse, large annulus, younger\n- Barlow repair needs height reduction and attention to **SAM**",
+  "sec": "Prolapse and flail",
+  "src": "Page notes",
+  "tag": "classification"
+ },
+ {
+  "q": "What is mitral annular calcification and who gets it?",
+  "a": "- Chronic calcium deposition in the fibrous annulus, usually **posterior** first\n- Prevalence **8–15%**, rises with age; commoner in women\n- Risks: age, female, hypertension, lipids, diabetes, **CKD**\n- Associated CAD, CV mortality, conduction disease\n- Caseous MAC 1–3%: soft mass with lucent centre; can embolise",
+  "sec": "Mitral annular calcification",
+  "src": "Ascione 2022; Ann Cardiothorac Surg 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "How is MAC graded (AATS 2025)?",
+  "a": "- **Mild**: **<180°**; no leaflet/trigone involvement; bar **<5 mm**\n- **Moderate**: **180–270°**; one leaflet or posterior trigone; 5–10 mm\n- **Severe**: **>270°**; both leaflets, anterior commissure or subvalvular; **>10 mm**",
+  "sec": "Mitral annular calcification",
+  "src": "AATS 2025 MAC consensus via abstract and commentary (full text not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "How should MAC be imaged before surgery?",
+  "a": "- **CT in every patient** in addition to echo (AATS 2025)\n- Read: anterior/posterior/circumferential/trigonal extent, depth, leaflets, annular size, density, **distance to circumflex**\n- Check extension into aortic-mitral curtain\n- Guerrero and Agatston scores not designed for surgical planning\n- 3D TOE; moderate/severe in high risk → valve team",
+  "sec": "Mitral annular calcification",
+  "src": "AATS 2025 MAC consensus via abstract and commentary (full text not read); Cleveland Clinic 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the risks of operating on MAC?",
+  "a": "- Classic three: **AV groove rupture, circumflex injury, embolism** of debris\n- Also conduction block and **paravalvular leak**\n- Standard risk scores don't capture the added risk",
+  "sec": "Mitral annular calcification",
+  "src": "Ascione 2022; Baudo 2026",
+  "tag": "complication"
+ },
+ {
+  "q": "Compare resect and respect strategies for MAC.",
+  "a": "- **Resect**: en bloc decalcification, annular reconstruction (felt strip or pericardial patch), then repair/replace: limited calcium, healthy tissue\n- **Respect**: little debridement; sutures around/through bar or prosthesis above it: high risk, ventricular extension\n- Ultrasonic debridement adjunct: **IIb, C-LD** (only class confirmed)",
+  "sec": "Mitral annular calcification",
+  "src": "AATS 2025 MAC consensus via abstract and commentary (full text not read); Cleveland Clinic 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "When can a calcified mitral annulus be repaired, and when replaced?",
+  "a": "- **Repair**: pliable leaflets, limited resectable calcium, spare tissue (prolapse with posterior calcium); **always with a ring**\n- **Replace**: extensive disease, infected bar, stenosis dominant; keep chordae; buttress with felt; size to BSA\n- Curtain calcium: Commando operation",
+  "sec": "Mitral annular calcification",
+  "src": "AATS 2025 commentary; Cleveland Clinic 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What hybrid and transcatheter options exist for MAC, and how is LVOT obstruction prevented?",
+  "a": "- **Hybrid transatrial valve-in-MAC**: open LA on bypass, resect anterior leaflet ± myectomy, anchoring sutures, balloon-expandable valve with felt cuff (off-label)\n- Transcatheter: transseptal/transapical\n- Predict **neo-LVOT** on CT; prevent with anterior leaflet resection, myectomy, LAMPOON, alcohol septal ablation\n- High embolisation, mortality, LVOTO in series",
+  "sec": "Mitral annular calcification",
+  "src": "AATS 2025 commentary; Elbatarny & David 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What practical rules guide debridement of MAC?",
+  "a": "- Remove only calcium that stops a suture or prosthesis seating (calcium-respecting where feasible)\n- Irrigate and suction with a swab in the ventricle (not sourced)\n- **Don't lift the heart** after the valve is in (TSRA ch. 59)\n- Calcium should not stop a valve **adequately sized for BSA** (corrected 25 Nov 2026)",
+  "sec": "Mitral annular calcification",
+  "src": "Partly checked: Elbatarny & David 2025; Baudo 2026; TSRA ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe Carpentier's nomenclature of mitral segments and their positions.",
+  "a": "- Posterior scallops **P1, P2, P3**; anterior facing areas A1–A3; two commissures (eight segments)\n- **P1**: next to anterolateral commissure and LAA; anterior, lateral, superior\n- **P3**: next to posteromedial commissure; posterior, medial, inferior\n- **P2**: commonest in fibroelastic deficiency",
+  "sec": "Segmental leaflet analysis",
+  "src": "Berrebi 2015; TOE roadmap",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe Carpentier's intraoperative valve analysis.",
+  "a": "1. Expose; inspect jet lesions, annulus, excess tissue, chords\n2. Reference point: **P1** (usually free of prolapse)\n3. Compare free edges with nerve hooks: A1 v P1, A2, P2...\n4. Above reference = prolapse (II); can't lift = restriction (III); normal + leak = I\n5. Commissures, subvalvular apparatus\n6. Saline test\n- If P1 abnormal: use commissure or annular plane",
+  "sec": "Segmental leaflet analysis",
+  "src": "Loulmet 2013; Springer chapter; Kon & Riley 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "Which mitral segments are seen in each TOE view?",
+  "a": "- ME 0° four-chamber: **A2/P2** at tips (with AV in view, A1/P1)\n- Commissural ~60°: **P1 laterally, A2 middle, P3 medially**\n- Two-chamber ~90°: P3 and anterior leaflet\n- Long axis ~135°: **A2 and P2**\n- 3D en face: surgeon's view",
+  "sec": "Segmental leaflet analysis",
+  "src": "Cardiovasc Ultrasound 2014; Mehta 2026",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How should the mitral lesion be reported, and what is Carpentier's first step?",
+  "a": "- State **type and segment** together, e.g. \"type II, P2 flail with ruptured chordae, annulus dilated\"\n- First step: look at the pre-bypass echo together and agree the valve analysis (Berrebi)\n- TTE parasternal short axis shows all six segments",
+  "sec": "Segmental leaflet analysis",
+  "src": "Berrebi 2015",
+  "tag": "viva"
+ },
+ {
+  "q": "Which valve lesion does MAC cause, and how does calcific MS differ from rheumatic?",
+  "a": "- Either or mixed; **regurgitation commoner** (significant MR 9.5–11.9% vs MS 2.2–6.6%)\n- Calcific MS: annulus can't dilate; obstruction **near annulus**, tubular; **no commissural fusion**: balloon doesn't help\n- Rheumatic: commissural fusion, funnel, most stenotic at tips\n- ~1/3 progress in 18–36 months",
+  "sec": "Mitral annular calcification: regurgitation or stenosis?",
+  "src": "Museedi 2024; Churchill JACC 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is stenosis from MAC assessed?",
+  "a": "- Pressure half-time **unreliable** with stiff ventricle (overestimates area)\n- Use **mean gradient at a stated heart rate**\n- Planimetry on 3D echo or CT\n- Viva: MAC is a marker more than a lesion",
+  "sec": "Mitral annular calcification: regurgitation or stenosis?",
+  "src": "Churchill JACC 2022 (checked)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the surgical questions in a patient with MAC (handbook summary)?",
+  "a": "- Map calcium on CT (depth, circumference, myocardium, leaflets, LVOT)\n- Define the lesion and attribute symptoms\n- Can a repair last? Can a prosthesis anchor safely? What debridement, reconstruction, backup?\n- Complications: AV groove disruption, circumflex injury, embolisation, PVL, LVOTO\n- Simulate neo-LVOT with actual device",
+  "sec": "Mitral annular calcification",
+  "src": "AATS 2025 via society handbook (not opened)",
+  "tag": "viva"
+ },
+ {
+  "q": "Give the echo criteria for severe mitral regurgitation.",
+  "a": "- Vena contracta **≥7 mm** (biplane >8)\n- EROA **≥40 mm²**\n- RVol **≥60 mL**; RF **≥50%**\n- Pulmonary vein systolic flow reversal; E wave >1.2 m/s\n- Flail, ruptured papillary, large coaptation defect\n- Secondary MR: EROA **≥30 mm²** or RVol ≥45 mL may be severe",
+  "sec": "Thresholds: Mitral regurgitation",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "number"
+ },
+ {
+  "q": "How does ACC/AHA 2020 differ from ESC/EACTS 2025 on early repair in asymptomatic primary MR?",
+  "a": "- ACC/AHA 2020: early repair with normal LV is **IIa** when repair likelihood **>95%** and expected mortality **<1%**\n- ESC/EACTS 2025: **Class I** when three of four atrial/right-sided markers present",
+  "sec": "Thresholds: Mitral regurgitation",
+  "src": "ESC/EACTS 2025; ACC/AHA 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the COAPT-style eligibility criteria for TEER in secondary MR?",
+  "a": "- LVEF **20–50%**\n- LVESD **≤70 mm**\n- SPAP **≤70 mmHg**\n- No severe RV dysfunction\n- Symptomatic despite GDMT and CRT",
+  "sec": "Thresholds: Mitral regurgitation",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Which echo findings predict failure of annuloplasty alone in secondary MR?",
+  "a": "- Coaptation depth (tenting height) **≥10 mm**\n- Tenting area **>2.5 cm²**\n- Posterior leaflet angle **>45°**\n- LVEDD **>65 mm** → consider replacement",
+  "sec": "Thresholds: Mitral regurgitation",
+  "src": "Thresholds tab",
+  "tag": "number"
+ },
+ {
+  "q": "Which echo findings predict SAM after mitral repair?",
+  "a": "- Posterior leaflet height **>15 mm**\n- AML:PML length ratio **<1.3**\n- C-sept distance **<25 mm**\n- Basal septum **≥15 mm**",
+  "sec": "Thresholds: Mitral regurgitation",
+  "src": "Thresholds tab",
+  "tag": "number"
+ },
+ {
+  "q": "Give the echo thresholds for severe mitral stenosis.",
+  "a": "- MVA **≤1.5 cm²** severe; **≤1.0** very severe (planimetry preferred)\n- PHT **≥150 ms** (≥220 very severe)\n- Mean gradient **>10 mmHg** at 60–80 bpm\n- SPAP **>50 mmHg**\n- Exercise mean gradient **>15 mmHg**",
+  "sec": "Thresholds: Mitral stenosis",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications for intervention in mitral stenosis?",
+  "a": "- Symptomatic, MVA ≤1.5, favourable anatomy: **PMC (I)**\n- Unsuitable for PMC: **surgery (I)**\n- Asymptomatic with new AF, embolism, dense contrast, SPAP >50, pregnancy or major surgery planned: PMC (**IIa**)\n- Degenerative MS with extensive MAC, experienced centre: TMVI (**IIb**)",
+  "sec": "Thresholds: Mitral stenosis",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which findings favour surgery over balloon commissurotomy in MS?",
+  "a": "- **Wilkins >8** or **Cormier 3** (any calcification on fluoroscopy)\n- LA thrombus persisting despite anticoagulation\n- **>mild MR**\n- Severe or bicommissural calcification, or no commissural fusion\n- Concomitant severe AV/TV disease or CAD needing CABG",
+  "sec": "Thresholds: Mitral stenosis",
+  "src": "ESC/EACTS 2025 valve guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the mitral annulus and fibrous skeleton.",
+  "a": "- D-shaped and **saddle-shaped**; no complete fibrous ring\n- Anterior leaflet in fibrous continuity with **non-coronary and left coronary** aortic cusps (aortic-mitral curtain)\n- Left (anterolateral) trigone by left coronary cusp; right (posteromedial) trigone by NCC and membranous septum\n- Central fibrous body = right trigone + membranous septum\n- **Posterior annulus** unsupported: dilates and calcifies",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "EuroIntervention 2014; Ho, Heart 2002",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Compare the anterior and posterior mitral leaflets.",
+  "a": "- Anterior: about **one third** of circumference, **larger area**\n- Posterior: about **two thirds** of circumference, three scallops (P1 lateral, P2 middle, P3 medial)",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "Cardioserv summary (secondary)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why does the aortic-mitral continuity matter to the surgeon?",
+  "a": "- Tissue divided in **Nicks/Manouguian** enlargement; shared by both prostheses in DVR\n- Deep anterior annular stitch can catch an aortic cusp: safety zone **6–10 mm** → AR\n- Endocarditis spreads along the curtain: **Commando** reconstruction\n- Anterior leaflet forms posterior LVOT wall: SAM, neo-LVOT",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "Front Cardiovasc Med 2018; TSRA ch. 45, 57, 61, 67",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where does the bundle of His lie relative to the mitral and aortic valves?",
+  "a": "- AV node in **triangle of Koch** (RA, between CS and septal tricuspid attachment)\n- His pierces the central fibrous body at the membranous septum\n- Near the **right fibrous trigone at the posteromedial commissure**\n- Membranous septum below the interleaflet triangle between **right and non-coronary** cusps\n- The only muscular crossing of the fibrous skeleton",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "ACC TAVR handbook; Front Cardiovasc Med 2018",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which four structures are at risk around the mitral annulus, and how is each injured?",
+  "a": "- **Circumflex**: posterior AV groove; closest at **P1/anterolateral commissure**, more with left dominance → lateral RWMA\n- **Coronary sinus**: skirts posterior leaflet → laceration\n- **Bundle of His**: right trigone/medial commissure → CHB\n- **NCC and LCC**: base of anterior leaflet → AR",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "Front Cardiovasc Med 2018; Dumps 2023; TSRA ch. 59",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What theatre habits protect structures around the mitral annulus?",
+  "a": "- Shallow bites from posteromedial commissure across right trigone; avoid deep bites at anterior leaflet base\n- Place trigone sutures of the ring first (mark curtain ends, size ring)\n- After any mitral procedure: TOE for **new AR**, **lateral wall** motion, and **heart block**",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "Surgical teaching, partly checked vs TSRA ch. 45, 59, 60, 62",
+  "tag": "technique"
+ },
+ {
+  "q": "List the causes of primary, secondary and acute MR.",
+  "a": "- **Primary**: degenerative (Barlow, FED; commonest), rheumatic, endocarditis, CTD, anorectic drugs, radiation, cleft, trauma, MAC\n- **Secondary ventricular**: ischaemic or dilated cardiomyopathy (tethering)\n- **Secondary atrial**: LA dilatation, long-standing AF\n- **Acute**: papillary rupture, chordal rupture, endocarditis perforation, trauma",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "ESC e-journal; PMC6516795; Healio",
+  "tag": "classification"
+ },
+ {
+  "q": "What causes mitral stenosis and what mimics it?",
+  "a": "- **Rheumatic** (usual): commissural fusion, thick leaflets, matted chords; half no history of RF\n- **Calcific**: elderly, tubular, no fusion; commoner but less often severe\n- Rare: congenital, radiation, SLE, RA, carcinoid, prosthetic\n- Mimics: **LA myxoma**, ball thrombus, vegetation, cor triatriatum, PV stenosis after ablation",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Merck; Healio; ASE tutorial",
+  "tag": "classification"
+ },
+ {
+  "q": "How is MR classified by Carpentier, and what are the ACC/AHA stages?",
+  "a": "- **I** normal motion; **II** excess motion; **IIIa** restricted systole and diastole; **IIIb** restricted in systole\n- Also by cause (primary/secondary) and time course (acute, chronic compensated, decompensated)\n- ACC/AHA: **A** at risk, **B** progressive, **C** asymptomatic severe, **D** symptomatic severe",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Page notes; Korean position paper 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the mitral valve area calculated from pressure half-time, and what is normal?",
+  "a": "- MVA = **220 ÷ PHT** (ms)\n- Normal **4–6 cm²**\n- Planimetry is the reference in rheumatic disease\n- Quote the gradient with the heart rate (tables differ)",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Silbiger, JASE 2021",
+  "tag": "number"
+ },
+ {
+  "q": "What is the Wilkins score?",
+  "a": "- Four features scored **1–4**: leaflet **mobility, thickening, calcification, subvalvular thickening**\n- Total 4–16\n- **≤8** favours balloon commissurotomy; **≥12** favours surgery",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Exam summary; components checked vs TSRA ch. 61",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the physiology of acute, chronic compensated and decompensated MR.",
+  "a": "- **Acute**: normal non-compliant LA → abrupt LA pressure rise, pulmonary oedema; EF above normal, forward output low\n- **Compensated**: eccentric hypertrophy, large compliant LA; high total SV, normal EF\n- **Decompensated**: contractility falls, ESV and EDV rise, SV falls, PH",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Echo text; AMBOSS",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why does LVEF overestimate function in MR, and why does MR look smaller under anaesthesia?",
+  "a": "- Part of SV ejected into low-pressure LA, so **EF ≤60%** already means dysfunction; falls after valve made competent\n- No true isovolumic phases on PV loop\n- Severity dynamic: afterload, LV–LA gradient, atrial compliance, orifice size\n- GA lowers afterload: MR graded ≥1 grade lower in **51%**; grade awake",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "TSRA ch. 59, 60, 62; Am J Cardiol 2000",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the physiology of mitral stenosis.",
+  "a": "- Diastolic LA–LV gradient; raised LA pressure to pulmonary veins and right heart\n- Gradient = **4v²**: doubling velocity quadruples gradient\n- Tachycardia shortens filling; atrial kick ~**20%** of filling: AF causes abrupt deterioration\n- PH passive then fixed (\"second stenosis\") → RV failure, TR\n- Pregnancy unmasks MS",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Healio; Silbiger 2021",
+  "tag": "physiology"
+ },
+ {
+  "q": "State the Gorlin formula.",
+  "a": "- Area = [CO ÷ (diastolic filling period × HR)] ÷ (**37.7** × √mean gradient)\n- i.e. flow during diastole divided by a constant × √gradient",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Ginapp, Cath Lab Digest 2008",
+  "tag": "physiology"
+ },
+ {
+  "q": "What should be assessed before mitral surgery to avoid pitfalls?",
+  "a": "- Exclude significant **AR** (defeats antegrade cardioplegia, distends LV)\n- MAC, LA size, appendage thrombus\n- Predict SAM: C-sept <25 mm, PML >15 mm, septum ≥15 mm, aorto-mitral angle **<120°**\n- Grade MR awake",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Czesla 2013; EJCTS",
+  "tag": "decision"
+ },
+ {
+  "q": "Classify left ventricular rupture after MVR and how it is prevented and repaired.",
+  "a": "- **Type 1**: AV groove; **type 2**: mid-ventricular (papillary resection)\n- Risks: older age, rheumatic MS, MAC, women, small LV\n- Prevent: keep posterior leaflet/chords, don't over-debride, don't oversize, **don't lift the heart**\n- Repair: back on bypass, arrest, explant, **patch from inside** with pericardium, reimplant",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "David JTCVS Open 2020; Sersar 2009; TSRA ch. 59",
+  "tag": "complication"
+ },
+ {
+  "q": "What complications should you look for after mitral surgery?",
+  "a": "- New lateral RWMA: **circumflex injury** until proven otherwise (0.3–1.8%)\n- Complete heart block\n- Paravalvular leak; haemolysis\n- LV dysfunction unmasked by competent valve\n- Air to RCA: inferior ST change, RV dysfunction\n- Exposure: LA retractor tears; PA/LAA injury from clamp in minimally invasive",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Dumps 2023; TSRA ch. 62; Skidmore 2006",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the special considerations in surgery for mitral stenosis?",
+  "a": "- Search appendage for **thrombus**; exclude or ligate it\n- Expect PH and struggling RV off bypass\n- Small preload-dependent LV, **intolerant of tachycardia**\n- Contractility not always preserved",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "OpenAnesthesia 2025 (partly checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should you structure a viva answer on mitral valve disease?",
+  "a": "1. Cause; primary or secondary\n2. Carpentier type and segment\n3. Severity and effect on LV and pulmonary pressures\n4. Indication, then repair or replace and why\n5. Four structures at risk and how you check each before leaving theatre",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Page viva guide",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the types of primary degenerative MR and their jets.",
+  "a": "- **Fibroelastic deficiency**: thin leaflets, one segment (often P2) prolapses/flails on a ruptured chord; older; eccentric jet away from leaflet\n- **Barlow**: thick, redundant, multi-segment/bileaflet billowing, elongated chords, large annulus, **annular disjunction**; younger; late-systolic, central or multiple jets",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "Parwani 2017; Melnitchouk 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe ventricular and atrial secondary MR.",
+  "a": "- **Ventricular** (IIIb): normal leaflets tethered by displaced papillaries; asymmetric (inferior infarct, posterior jet) or symmetric (global dilatation, central jet)\n- **Atrial** (I): LA and annular dilatation, normal LV; leaflets too small; central gap; AF, HFpEF\n- **Atrial with tethering**: posterior annulus onto ventricular crest, \"hamstringing\": eccentric posterior jet",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "Pagnesi 2025; Nappi 2024; TSRA ch. 48, 59",
+  "tag": "classification"
+ },
+ {
+  "q": "How is atrial functional MR defined and treated?",
+  "a": "- Distinct entity: LA dilatation and annular remodelling without significant LV disease\n- 2022 JACC definition broader (includes atriogenic tethering); ESC/EACTS 2025 narrower\n- **Isolated ring annuloplasty** effective and durable; with AF ablation and LAA closure\n- TEER in high risk after rhythm control\n- With tethering, ring alone may leak: posterior leaflet augmentation (pericardial patch)",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "AATS consensus summary; Cardiovasc Sci 2026; Shibata 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "What further detail and criticism of MATTERHORN exists?",
+  "a": "- Major safety events **14.9% vs 54.8%**\n- MR ≤2+ **96% vs 99%**; grade 0–1 ~75% vs 87%\n- Criticised: **wide non-inferiority margin**, no medical arm\n- Leaflet-to-annulus area ratio predicts residual MR after TEER",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "PubMed abstract; EHJ journal scan; TCTMD",
+  "tag": "trial"
+ },
+ {
+  "q": "How well does the proportionate/disproportionate MR concept hold up?",
+  "a": "- Offered to explain COAPT vs MITRA-FR\n- MITRA-FR post hoc: no benefit even in \"disproportionate\" subgroup\n- RESHAPE-HF2 patients (less severe MR than COAPT) benefited: questions the EROA threshold and don't fit cleanly",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "EuroIntervention 2025 review; EHJ Open 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What operation does each type of MR usually need?",
+  "a": "- **FED**: repair nearly always (resection/neochords + ring; 99% repair rate in centres of excellence)\n- **Barlow**: reduce posterior height, multiple neochords, large ring (**≥36 mm**); watch SAM\n- **Rheumatic**: usually replacement\n- **Endocarditis**: repair if tissue allows; replace if extensive\n- **Ventricular SMR**: treat ventricle first, then TEER or surgery\n- **Acute papillary rupture**: emergency replacement",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "TSRA ch. 60, 67; Melnitchouk 2013",
+  "tag": "decision"
+ },
+ {
+  "q": "How does jet direction tell you the mechanism of MR?",
+  "a": "- **Away** from a prolapsing leaflet\n- **Towards** a restricted leaflet\n- **Central** with pure annular dilatation\n- Classify twice: by cause and by Carpentier type and segment",
+  "sec": "Types of mitral regurgitation, with recent literature",
+  "src": "Page viva points",
+  "tag": "viva"
+ },
+ {
+  "q": "Where is the true mitral annulus relative to the visible hinge, and what follows for suture placement?",
+  "a": "- Fibrous band not visible from the atrium; lies **2–3 mm external** to the hinge (taught: 2 mm)\n- Discontinuous band only along the **posterior** attachment; anteriorly runs into the curtain\n- Sutures passed ~2 mm outside the hinge, aimed towards the ventricle, to take fibrous tissue",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Faletra atlas; IMAIOS; TSRA ch. 60",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the saddle shape of the mitral annulus and why it matters.",
+  "a": "- Lowest points at the **commissures** (beside the trigones)\n- Anterior higher than posterior; **anterior horn** by the aorta highest\n- Saddle shape lowers leaflet stress: argument for **saddle-shaped rings**",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Ann Cardiothorac Surg 2026; EuroIntervention 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How far are the circumflex and coronary sinus from the mitral annulus?",
+  "a": "- Circumflex: taught **3–4 mm** near LAA/anterior commissure; Dumps: ~2–4 mm left-dominant (mean 4.1, closest P1), 5–8 mm right-dominant\n- LAA region 2.02 mm; CT 5–7 mm; cadaveric dissent 7–8 mm at P2\n- Coronary sinus: taught **5 mm** above annulus (not confirmed; often more atrial)",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Dumps 2023; Thorac Cardiovasc Surg 2020; Faletra",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the blood supply of the papillary muscles and its clinical consequence.",
+  "a": "- **Anterolateral**: usually single head; **dual** supply (LAD diagonal + circumflex OM)\n- **Posteromedial**: usually two heads; **single** supply from **PDA** (RCA, or circumflex in left dominance, 10–15%)\n- Posteromedial rupture **6–12×** commoner; inferior infarct ruptures/tethers it",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Adv Clin Exp Med 2021; EuroIntervention 2015; Cardiol J 2022",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Classify the mitral chordae (Lam 1970).",
+  "a": "- **Commissural**: fan-shaped, define commissures\n- **Rough zone**: ventricular side, usually split into three; incl. two thick **strut** chordae to anterior leaflet (4 and 8 o'clock), carry most load\n- **Cleft**: define clefts between posterior scallops\n- **Basal**: single strands to posterior leaflet only\n- Primary/secondary/tertiary is a later simplification",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Lam, Circulation 1970; Natl J Clin Anat 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the facts on papillary muscle rupture after infarction?",
+  "a": "- Usually **2–7 days** post-MI; **0.07–0.26%** of infarcts\n- About half single-vessel disease; partial rupture up to 3 months later\n- Mostly posteromedial\n- **Replacement** in great majority, CABG in almost half",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "StatPearls; Ann Cardiothorac Surg",
+  "tag": "complication"
+ },
+ {
+  "q": "What did Nappi's trials show about subvalvular repair in ischaemic MR?",
+  "a": "- RCT 96: **papillary muscle approximation** + restrictive ring improved remodelling at 5 yrs (EDD −5.8 vs −0.2 mm); mortality 22.9% vs 29.2% NS\n- Meta-analysis 2022: subvalvular procedures fewer adverse events; replacement higher hospital mortality (OR 1.91) but fewer reoperations than repair",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Nappi JACC 2016; JTCVS 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the frequency, predictors and management of SAM after mitral repair?",
+  "a": "- **1–2%** of repairs\n- Predictors: C-sept <25 mm (**OR 5.09**), PML >15 mm (3.80), septum ≥15 mm (3.63), aorto-mitral angle <120° (2.74); bileaflet prolapse, small LV\n- Volume, beta-blockade first; persistent: second pump run (lower posterior height, shorter neochords, larger ring)",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Circulation 1993; EJCTS; JTCVS 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "How are subvalvular lesions corrected at mitral surgery?",
+  "a": "- Chordal rupture/elongation (II): PTFE **neochordae** from fibrous tip of papillary head, sized to annular plane; chordal transfer; resection\n- Displacement (IIIb): undersized ring + papillary approximation/relocation or cut secondary chords; or chord-sparing replacement\n- Rheumatic fused chords (IIIa): fenestration, papillary splitting, or replacement",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "TSRA ch. 59, 60; El Gabry 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the access options for mitral surgery and what is the evidence?",
+  "a": "- **Sternotomy**: standard, any pathology\n- **Right minithoracotomy**: 4–6 cm, 4th space, femoral bypass, transthoracic clamp or endoballoon (UK Mini Mitral)\n- **Robotic**: observational only\n- Redo/hostile sternum: right or left thoracotomy, lower hemisternotomy\n- UK Mini Mitral: repair rate **95% vs 97%**; access is preference, if expert",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "Akowuah JAMA 2023; TSRA ch. 62, 68",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the atrial incisions for mitral exposure.",
+  "a": "- **Sondergaard groove** (left atriotomy): default; poor with small LA, deep chest\n- **Transseptal**: small LA, redo, concomitant TV; bicaval cannulation\n- **Superior septal (Guiraudon)**: widest exposure; divides **sinus node artery** → junctional rhythm, pacing\n- **Dome of LA**: occasional, with root work",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "Texas Heart Inst J 2024; Heart Asia",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the evidence on superior septal vs left atriotomy for mitral exposure?",
+  "a": "- RCT 91: permanent pacemaker **10.6% vs 4.5%**; no mortality difference\n- Retrospective 241: temporary pacing **49.2%** superior septal, 30.5% transseptal, 25.5% LA\n- Retrospective 207: no difference; LA atriotomy shortest clamp time",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "Aydin 2014; Turk J Thorac Cardiovasc Surg; Texas Heart Inst J 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What tips help exposure of the mitral valve?",
+  "a": "- Develop Sondergaard's groove well\n- Table tilted left, head up; back and shoulders raised\n- Snare/retract cavae; keep aortic root empty\n- Extend incision **behind the IVC** / medially under aorta, not toward annulus inferiorly",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "Kon & Riley CTSNet 2022 (partly); from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the CTSN trial of tricuspid annuloplasty during mitral surgery show?",
+  "a": "- **401** patients, degenerative MR with moderate TR or less with dilated annulus\n- 2-yr composite **3.9% vs 10.2%** (less TR progression)\n- Mortality no different\n- Permanent pacemaker **14.1% vs 2.5%**",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "CTSN NEJM 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What do the CTSN trials show for AF ablation and moderate ischaemic MR at 2 years?",
+  "a": "- **AF ablation** during mitral surgery: freedom from AF **63% vs 29%**; more pacemakers\n- **Moderate ischaemic MR** (301): no LV volume or death difference at 2 yrs; residual MR **32.3% vs 11.2%**; more neurological events and SVT with ring",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "CTSN NEJM 2015, 2016; STS 2023 AF guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "Which trials compare TEER with surgery in primary MR, and is there RCT evidence for early surgery?",
+  "a": "- **REPAIR MR** (moderate risk/older, from 2020) and **PRIMARY** (450, ≥60 yrs; completion 2030): no results yet\n- Early surgery vs watchful waiting in asymptomatic severe primary MR: **no completed RCT**; observational (MIDA) only",
+  "sec": "Mitral valve trials and the surgical approach",
+  "src": "Trial registrations; Suri JAMA 2013",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the sliding plasty.",
+  "a": "- For tall posterior leaflet (Barlow, tall P2); target height **<15 mm**\n1. Quadrangular resection of P2 to annulus\n2. Detach P1/P3 remnants from annulus, keep chordae\n3. Trim base obliquely if tall\n4. Compression stitches if annular gap >10 mm\n5. Reattach with running 5-0 polypropylene\n6. Edges together, then ring\n- Risk: **circumflex kinking**",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Eur Cardiol Rev; Kon & Riley 2022; Perier 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How are neochordae anchored, placed and sized?",
+  "a": "- ePTFE 4-0/5-0 from **fibrous tip** of papillary head (pledgeted or figure-of-eight)\n- Anterolateral head for A1/P1 and lateral halves; posteromedial for the rest; **never cross the midline**\n- Leaflet: two passes ventricular to atrial, arms ~3 mm apart, 3–5 mm from edge\n- Size to normal segment/P1 or annular plane; loops; or adjust after saline test\n- **Sizing is the main determinant of success**",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Di Bacco 2020; Seeburger 2013; Kon & Riley 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "How are neochord knots tied and what errors occur?",
+  "a": "- ePTFE slips: tie against a clip/right-angle at chosen length, **9–15 knots**\n- Too long: residual prolapse\n- Too short: restriction and leak\n- Posterior chords too long with tall leaflet: **SAM**",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Chitwood 2015; Kon & Riley 2022; Perier 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the edge-to-edge, commissural stitch, chordal transfer and papillary repositioning techniques.",
+  "a": "- **Alfieri edge-to-edge**: A2–P2 at jet; always with ring; leave area **≥2.5 cm²**; 6.4% of repairs\n- **Commissural (magic) stitch**: A1–P1 or A3–P3\n- **Chordal transfer**: chord-bearing posterior piece or anterior secondary chord to anterior edge\n- **Papillary repositioning**: one head shortens all its chords",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Pozzoli & Alfieri 2015; Dreyfus; McCarthy",
+  "tag": "technique"
+ },
+ {
+  "q": "What are Carpentier's aims and the evolution of mitral repair technique?",
+  "a": "- Aims: restore full leaflet motion, create a large coaptation surface, remodel and stabilise the annulus\n- Evolution: wide (quadrangular) → limited (triangular) → **no resection** (chordal replacement)\n- Place annular sutures early to improve exposure",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Dreyfus & Jouan 2026; Seeburger 2013",
+  "tag": "technique"
+ },
+ {
+  "q": "What did CAMRA CardioLink-2 show?",
+  "a": "- 104 posterior prolapse, 7 Canadian centres\n- **Resection (54) vs preservation with neochordae (50)**\n- Mean gradient at peak exercise at 12 months: **no difference**\n- Moderate MR 3 vs 2",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Circulation 2020;142:1342",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe triangular resection and its limits.",
+  "a": "- For limited prolapse/flail of one posterior scallop (FED)\n- Stay sutures on normal chordae; triangle base on free edge, apex towards (not into) annulus; close with 5-0 polypropylene; ring; saline test\n- Smaller than quadrangular: plication/sliding unnecessary\n- Base > ~1/3 of scallop: tension → quadrangular with sliding, or neochords",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Seeburger 2013; Kon & Riley 2022; Perier 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How are mitral annuloplasty rings sized and sutured?",
+  "a": "- Size by **anterior leaflet** height/area and **intertrigonal** distance\n- **True size** in degenerative (never undersize); undersize 1–2 sizes in ischaemic\n- Barlow usually **≥36 mm**\n- 2-0 horizontal mattress, wide on annulus, narrow on ring, emerging at hinge",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Kon & Riley; Asai 2015; Berrebi 2026; TSRA ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "How is SAM prevented at mitral repair?",
+  "a": "- Cause: mismatch between annular size and leaflet tissue\n- Predictors: EDD **<45 mm**, aorto-mitral angle <120°, C-sept <25 mm, PML >15 mm, AML:PML <1.3, septum >15 mm, small ring\n- Prevent: posterior height **<15 mm**, **don't undersize** the ring\n- Off bypass: fill, stop inotropes, raise afterload, slow; then revise",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Varghese EJCTS; Popa 2013; TSRA ch. 59, 60",
+  "tag": "complication"
+ },
+ {
+  "q": "How is the result of mitral repair judged?",
+  "a": "- Saline test: symmetrical line parallel to posterior annulus, **two-thirds anterior, one-third posterior**\n- Post-bypass TOE: ≤trivial MR; coaptation height A2–P2 **≥8 mm** (Carpentier)\n- No SAM; mean gradient **<~5 mmHg**; no new lateral RWMA",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Dreyfus & Jouan 2026; McCarthy 2026; Zamper 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What work-up and contraindications apply to minimally invasive mitral surgery?",
+  "a": "- **CT angiography** chest/abdomen/pelvis: atheroma or aneurysm with thrombus may rule out femoral perfusion\n- Femoral artery **>6.5 mm**; check for interrupted IVC\n- TSRA absolute: severe AR, heavily calcified annulus, chest wall deformity; also CABG need, severe PVD, can't tolerate OLV\n- Relative: previous right thoracotomy, lung disease, poor LV\n- Learning curve **75–125** cases",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "J Vis Surg; Ann Cardiothorac Surg 2013; TSRA ch. 68",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe femoral cannulation for minimally invasive mitral surgery.",
+  "a": "- 3–4 cm oblique right groin incision below ligament; anterior surface only; 5-0 purse strings\n- **Vein first**: wire seen on bicaval echo into **SVC**; long multistage cannula tip in SVC\n- Artery: wire seen in **descending aorta**; 16–20 Fr (cut-down), 17–21 Fr percutaneous\n- Add right IJ cannula if drainage poor; vacuum assistance",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "CTSNet; Nissen J Vis Surg 2018; Vienna approach",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the risks of femoral cannulation and how are they managed?",
+  "a": "- Retrograde dissection, embolisation, limb ischaemia\n- High line pressure or wire won't pass: **stop**, other groin, **axillary**, or convert\n- NIRS on both calves; distal perfusion line for long runs/small artery\n- Percutaneous vs cut-down: fewer access, wound, lymphatic complications; no mortality/stroke difference",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "Innovations 2024 meta-analysis; Hosono 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the chest set-up for minimally invasive mitral surgery.",
+  "a": "- 4–5 cm incision near anterior axillary line, **4th space**; soft tissue retractor\n- 10 mm camera port one space above; CO2\n- Diaphragm retraction stitch\n- Pericardium opened **≥2–3 cm anterior to phrenic**\n- Transthoracic (Chitwood) clamp high between RPA and aorta, or endoballoon; long root needle, single-dose cardioplegia",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "CTSNet; BISMICS 2020; Sorabella 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the minimally invasive mitral operation finished?",
+  "a": "- Atriotomy closed with 4-0 polypropylene from both ends\n- **RV pacing wire before the clamp comes off**\n- De-air via root vent, lungs inflated, CO2 at 3 L/min, echo check\n- Drain through camera port; intercostal block; layered closure",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "CTSNet; Vienna approach 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What complications are particular to minimally invasive mitral surgery?",
+  "a": "- Stroke, retrograde dissection (diseased aorta)\n- Limb ischaemia, lymphocele, wound infection\n- **Unilateral right pulmonary oedema**: **18%** of 393; linked to longer clamp/bypass, poor LV, PH, creatinine\n- Phrenic palsy (~3% more than sternotomy), chest wall bleeding, lung hernia\n- Conversion: bleeding, adhesions, dissection, poor exposure",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "Puehler 2021; BISMICS 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "How often do mitral repairs fail?",
+  "a": "- Degenerative: **0.5–1.5% per year** (linearised)\n- Including non-degenerative: **1–4% per year**\n- Re-repair safe, feasible, durable in recent studies",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the procedure-related causes of mitral repair failure?",
+  "a": "- **Suture dehiscence** (mostly annuloplasty sutures)\n- **Haemolysis** (jet through small orifice or striking band)\n- **Chordal pseudo-elongation** (neochords sized for dilated LV)\n- **SAM** (early, or months later as LV shrinks)\n- Incomplete repair (>1+ MR)\n- **Functional stenosis**: over-resection, small complete ring, edge-to-edge",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "Which factors make a mitral re-repair more or less likely to succeed?",
+  "a": "- **More likely**: suture/band dehiscence, haemolysis indication, SAM, disease progression, partly reopened AV canal cleft, preserved leaflet size\n- **Less likely**: severe annular or leaflet calcification, extensive fibrosis, rheumatic, radiation, endocarditis, severe congenital tethering, advanced age, low EF",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you re-repair a mitral valve with new prolapse, pseudo-elongation or SAM?",
+  "a": "- New prolapse: **add neochordae**, avoid repeat resection\n- Pseudo-elongation: new shorter neochords, coaptation posterior\n- SAM: remove undersized band; very short neochords to posterior sub-heads; slightly **oversized** band; avoid edge-to-edge (stenosis)",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage annuloplasty dehiscence and remove an old band?",
+  "a": "- Usually within months: weak annulus or low-grade **infection**\n- Don't just reattach: remove whole band, send for endocarditis, irrigate, change instruments, new band (fibrosed annulus now holds)\n- Removing band: incise scar, cut and remove each suture with band in place, lift band out with blunt dissector",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do Moore and colleagues prevent repair failure at the first operation?",
+  "a": "- Short posterior neochords to most posterior sub-heads\n- Band sized to anterior leaflet height; partial flexible band, upsized if SAM risk\n- Non-resection repair keeps gradients low\n- **Never leave with more than trace MR** (mild residual predicts late failure)\n- Always a prosthetic annuloplasty\n- Their redo: sternotomy in all; 36 re-repairs, 2 late failures",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the severity criteria for primary vs secondary MR in TSRA ch. 59?",
+  "a": "- Primary severe: VC **≥0.7 cm**; EROA **≥0.4 cm²**; RVol **≥60 ml**; RF ≥50%; jet >40% LA\n- Secondary severe (ch. 59, older ACC/AHA): EROA **>0.2 cm²**; RVol **>30 ml**; RF ≥50%",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "number"
+ },
+ {
+  "q": "What ACC/AHA 2020 class I and IIa indications apply in degenerative MR?",
+  "a": "- I: symptoms with EF **>30%**\n- I: asymptomatic with EF **30–60%** or LVESD **≥40 mm**\n- I: repair over replacement (posterior; anterior/bileaflet if durable)\n- IIa: asymptomatic, preserved LV, repair likelihood >95%, mortality <1%\n- IIa: new AF or PASP >50\n- IIb: symptoms with EF ≤30%",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ACC/AHA say should not be done in degenerative MR, and what are the TEER anatomical criteria?",
+  "a": "- **III**: don't replace for disease of **<half the posterior leaflet** unless repair tried and failed\n- Repair goals: mobile leaflets, **5–10 mm** coaptation, no SAM, ring in every repair\n- TEER: grasping zone **≥10 mm**, flail width **<15 mm**, flail gap **<10 mm**, single central segment",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do the TSRA chapters say about ischaemic MR epidemiology and ACC/AHA recommendations?",
+  "a": "- **20%** of all MR; papillaries displaced apically/laterally (IIIb), most at posteromedial scallop\n- I: GDMT ± CRT led by HF cardiologist\n- IIa: TEER (EF 20–50%, LVESD ≤70, PASP ≤70); mitral surgery with CABG for ischaemia\n- IIb: surgery for severe symptoms; chordal-sparing replacement over downsized ring\n- RIME (73): improved MR and remodelling",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Classify atrioventricular disruption after MVR (TSRA) and how is it treated?",
+  "a": "- **Type 1** (commonest): AV groove: over-decalcification, oversized prosthesis, deep sutures, lifting heart\n- **Type 2**: posterior wall at papillary base: over-resection\n- **Type 3**: between the two\n- Treat: back on bypass, explant, **pericardial patch from inside**, smaller low-profile valve\n- Prevent: limit decalcification, distal coronary anastomoses first, keep posterior leaflet",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the TSRA predictors and management of SAM?",
+  "a": "- PML height **>1.5 cm**; AML:PML ratio **<1.4**; C-sept **<2.5 cm**; aortomitral angle **<120°** (<100° ch. 60); septal hypertrophy; undersized ring\n- Stop inotropes, fill, raise afterload, beta-blocker\n- Persists: larger ring, shorten PML to ≤1.5 cm (sliding), neochords, or replace",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the ACC/AHA stages and treatment of mitral stenosis as quoted in TSRA?",
+  "a": "- A doming; B fusion, MVA >1.5; **C** severe asymptomatic (<1.5 cm², PHT >150, PASP >30); D symptomatic\n- I: PMC for symptomatic severe, favourable anatomy, <moderate MR, no LA thrombus\n- IIa: PMC asymptomatic if PASP >50\n- I: surgery for NYHA III–IV with unfavourable anatomy, failed balloon, or other surgery",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the ICVTS best evidence topic find on repair vs replacement for ischaemic MR?",
+  "a": "- 14–15 non-randomised papers\n- Early mortality lower with repair (e.g. Milano 10.3% vs 21.6%; Grossi 10% vs 20%) but confounded by sicker patients for replacement (Magne: no difference after matching)\n- 5-yr survival equivocal; recurrence common (moderate MR in 50% late, Calafiore)\n- CTSN trial gives the answer",
+  "sec": "ICVTS best evidence topics: mitral surgery",
+  "src": "Murphy, ICVTS 2011 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the ICVTS BET find on transseptal and superior septal approaches and pacing?",
+  "a": "- Incision doesn't change mortality, stay or bleeding re-exploration\n- Transseptal: not more pacemakers than left atriotomy\n- Superior transseptal: more transient junctional rhythm (38% vs 12.5%) and pacemakers for SND (Lukac 17/150 vs 27/427)\n- Two RCTs: no difference in pacemakers",
+  "sec": "ICVTS best evidence topics: mitral surgery",
+  "src": "Boulemden, ICVTS 2018 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did SURViV show?",
+  "a": "- 150 failed mitral bioprostheses, 7 Brazilian centres; mean age **58**, 72% women\n- Redo surgical MVR vs transcatheter **valve-in-valve**\n- Death or disabling stroke at 1 yr **20.8% vs 5.3%** (HR 0.23)\n- Driven by early surgical deaths; cardiac readmission 16.0% vs 2.8%\n- Small, one country, 1-yr only; redo surgery if ViV unsuitable (endocarditis, concomitant lesion)",
+  "sec": "SURViV: redo mitral replacement against transcatheter mitral valve-in-valve (ACC.26)",
+  "src": "ACC.26 summary (ACC.org); paper not opened",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the ESC 2026 HF guideline recommend for secondary MR?",
+  "a": "- TEER in stable symptomatic HFrEF with severe SMR despite optimised FMT ± CRT, meeting criteria: **I, B1** (2021 was IIa B)\n- Outside criteria, after LVAD/transplant excluded: TEER **IIb C**\n- No graded surgical recommendation; surgery appears only in the pathway figure\n- SMR in ~25% of HFrEF",
+  "sec": "ESC 2026 heart failure guideline (full text): mitral regurgitation in heart failure",
+  "src": "ESC 2026 HF guideline (Køber), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC 2026 HF guideline (Table 19) criteria for mitral TEER?",
+  "a": "- FMT and CRT optimised; NYHA ≥II\n- ≥1 HF admission in a year, or BNP **≥300** / NT-proBNP **≥1000**\n- LVEF **20–50%**; LVESD **≤70 mm**; sPAP **≤70 mmHg**; suitable anatomy\n- No severe RV dysfunction, severe AS/TR\n- Exclude stage D HF, CAD needing revascularisation, HCM/restrictive/infiltrative\n- No EROA threshold",
+  "sec": "ESC 2026 heart failure guideline (full text): mitral regurgitation in heart failure",
+  "src": "ESC 2026 HF guideline (Køber), full text",
+  "tag": "number"
+ },
+ {
+  "q": "Outline the ESC 2026 HF pathway for secondary MR.",
+  "a": "- Optimise FMT (I), CRT if indicated; reassess MR when **euvolaemic**\n- Criteria met → TEER (I)\n- Not met + advanced HF → **LVAD or transplant** (I); TEER IIb if unsuitable/waiting\n- Not met, not advanced → Heart Team: surgery, TEER or medical\n- CAD needing revascularisation → valve guideline",
+  "sec": "ESC 2026 heart failure guideline (full text): mitral regurgitation in heart failure",
+  "src": "ESC 2026 HF guideline (Køber), full text",
+  "tag": "decision"
+ },
+ {
+  "q": "When does the EACTS 2025 protected surgery consensus suggest temporary MCS for mitral and tricuspid surgery?",
+  "a": "- Papillary muscle rupture pre-op: active **LV unloading** (mAFP ± VA-ECLS)\n- Mitral surgery, LVEF **<30%**, severe PH, unstable at weaning: direct transition (IABP → mAFP → VA-ECLS); use a **bioprosthesis**\n- Prosthesis thrombosis with shock: VA-ECLS bridge, then emergency replacement\n- Tricuspid surgery with RV dysfunction: VA-ECLS, tRVAD, oxyRVAD",
+  "sec": "Mitral and tricuspid surgery under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "Lorusso, EJCTS 2026 ezaf296 (EACTS protected surgery, full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What RV failure thresholds does the EACTS protected surgery consensus use, and when is a pre-emptive RVAD advised?",
+  "a": "- TAPSE **<14 mm**; RV strain worse than −20%; CVP **≥20**; RV FAC **≤30%**; CVP/PCWP **≥0.8**; PAPi **<1.85**\n- Pre-emptive temporary RVAD if indices suggest prolonged support\n- Right microaxial pump contraindicated: mechanical TV/PV, severe TS, severe PS/PR, thrombus in cava/RA/RV",
+  "sec": "Mitral and tricuspid surgery under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "Lorusso, EJCTS 2026 ezaf296 (EACTS protected surgery, full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the operative steps of isolated mitral valve replacement.",
+  "a": "- Atriotomy (groove, transseptal, or superior septal); stay sutures at commissures\n- Keep posterior leaflet and chordae; preserve anterior chordae where possible\n- Debride only what is needed\n- Interrupted 2-0 pledgeted sutures **ventricle to atrium** (pledgets ventricular), 1–2 mm outside annulus; 24–28 sutures\n- Don't oversize; parachute; tie 6, then 12, 3, 9 o'clock",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "García-Villarreal 2021; Nappi 2025; Gaudiani 2025; TSRA ch. 59",
+  "tag": "technique"
+ },
+ {
+  "q": "Why preserve the chordae at mitral replacement, and how?",
+  "a": "- Removing subvalvular apparatus in low EF carried very high mortality: function depends on annulus–papillary continuity\n- RCT: complete sparing preserved LV volume/function better than partial\n- Posterior preservation also prevents **AV rupture**\n- Methods: partial (posterior only); D-shaped anterior remnant; translocation (Nappi); Khonsari segments",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "TSRA ch. 59; Nappi 2025; García-Villarreal",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe anterior leaflet translocation and the D-shaped remnant technique for chordal sparing.",
+  "a": "- **D-shaped** (García-Villarreal): incise ~1 cm from annulus trigone to trigone and along free edge leaving 8–10 mm; remove piece; rim keeps primary chords\n- **Translocation** (Nappi): detach AML, trim ellipse leaving 5–10 mm rim, reattach to posterior leaflet/annulus; no LVOTO in 161\n- Nappi series: 30-day mortality 8.7% (many redo)",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "García-Villarreal 2021; Nappi JTD 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Where are the structures at risk at MVR in clock positions (surgeon's view)?",
+  "a": "- **Circumflex**: **6–8 o'clock** (A1/P1)\n- **Coronary sinus**: **4–6 o'clock** (P2/P3)\n- AV node, His bundle, membranous septum\n- Deep sutures cause circumflex and conduction injury",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "TSRA ch. 59, 62",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the outcomes of isolated mitral replacement vs repair in the STS database?",
+  "a": "- Operative mortality **3.7% vs 1.1%**; prolapse only **3.1% vs 0.8%**\n- Replacement: prolonged ventilation 14.3%, pacemaker **9.8%**, re-op bleeding 4.1%, dialysis 2.2%, stroke 1.7%, new AF 25.1%\n- Replacements 34.4%; bioprosthetic share 65.4 → 75.8%\n- Prolapse mortality 1.60% low-volume vs **0.61%** high-volume centres",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "Gammie, Ann Thorac Surg 2018 (87,214)",
+  "tag": "number"
+ },
+ {
+  "q": "A woman with LM/LAD disease, occluded RCA, inferior scar and severe MR from a tethered posterior leaflet needs CABG. What do you do with the mitral valve?",
+  "a": "- Type **IIIb** chronic ischaemic MR; won't improve with CABG alone (inferior scar)\n- CABG + correct severe MR (ESC/EACTS I B)\n- CTSN: no survival/remodelling difference, far more recurrence after repair → most do **chordal-sparing replacement with tissue valve**\n- Undersized ring (28–30) fails more in IIIb",
+  "sec": "Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)",
+  "src": "TSRA Clinical Scenarios ch. 42; ESC/EACTS 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you assess and grade ischaemic MR before CABG?",
+  "a": "- TTE: tethering sends jet **towards** restricted leaflet; annular dilatation central\n- TOE for mechanism, but GA lowers grade: **act on preop TTE grade**\n- Angiography: dominance (left-dominant circumflex injury worse)\n- Viability: inferior scar with tethered posterior leaflet won't improve with CABG",
+  "sec": "Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)",
+  "src": "TSRA Clinical Scenarios ch. 42",
+  "tag": "decision"
+ },
+ {
+  "q": "How is CABG plus MVR sequenced?",
+  "a": "- PA catheter, TOE; bicaval cannulation\n- Antegrade then retrograde; graft **RCA early** for RV protection\n- **All distals before the valve** (handling after MVR risks AV groove disruption)\n- Sondergaard atriotomy; everting pledgeted mattress sutures, anterior last\n- Close atrium, then proximals",
+  "sec": "Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)",
+  "src": "TSRA Clinical Scenarios ch. 42",
+  "tag": "technique"
+ },
+ {
+  "q": "A frail 70-year-old with 2+ ischaemic MR needs CABG. Do you add a mitral procedure?",
+  "a": "- **CABG alone** (CTSN moderate: less MR but longer ops, more AF and stroke, no better remodelling)\n- Fitter patient: ring or Alfieri may prevent progression; scar tips towards adding\n- Rule of thumb: 3–4+ gets replacement unless bypass must be short\n- ESC/EACTS: moderate SMR at CABG **IIb**",
+  "sec": "Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)",
+  "src": "TSRA Clinical Scenarios ch. 42",
+  "tag": "decision"
+ },
+ {
+  "q": "Two days after inferior MI a patient in shock has a ruptured posteromedial papillary muscle. How do you manage it?",
+  "a": "- 2–7 days (mean 4) post-MI; mortality **50–75%** without surgery, **20–25%** with\n- Apical murmur, **no thrill** (unlike VSD)\n- Milrinone, nitroprusside/NO, ventilation, diuresis, **IABP**; ECMO if organs failing\n- Operate now: **chordal-sparing MVR** ± CABG",
+  "sec": "Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)",
+  "src": "TSRA Clinical Scenarios ch. 42",
+  "tag": "viva"
+ },
+ {
+  "q": "Severe ischaemic MR recurs a year after surgery, or occurs with a globally dilated LV. What are the options?",
+  "a": "- Recurrence: re-image coronaries, TOE; maximise HF drugs, **CRT** if wide QRS (MIRACLE), then TEER (COAPT +, MITRA-FR −)\n- Primary recurrence: redo via right thoracotomy if grafts patent, or TEER\n- LVEF 15%, poor targets: LV disease → **LVAD**; Alfieri through apical core if anything",
+  "sec": "Viva case: severe ischaemic mitral regurgitation at CABG (TSRA Clinical Scenarios ch. 42)",
+  "src": "TSRA Clinical Scenarios ch. 42",
+  "tag": "decision"
+ },
+ {
+  "q": "A 68-year-old with P2 prolapse and severe MR is breathless. What is the decision and how do you choose the prosthesis if repair fails?",
+  "a": "- Symptomatic moderate–severe primary MR: **Class I**; repair is standard (best survival)\n- High risk: TEER or TMVR\n- Failed repair: **mechanical <60**; tissue >60, pregnancy planned, warfarin contraindicated\n- Posterior flail murmur radiates to aortic area; anterior to axilla",
+  "sec": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "src": "TSRA Clinical Scenarios ch. 43",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a degenerative mitral valve repaired according to TSRA ch. 43?",
+  "a": "- FED: neochordae or small triangular resection; Barlow: quadrangular + sliding\n- Tall wide scallop: butterfly (triangular with height reduction)\n- Neochords CV-4/5 PTFE, placed before ring tied; anterior: chordal transfer\n- Commissural prolapse: commissuroplasty; IIIa: pericardial extension\n- Ring starting at posteromedial trigone; size to anterior leaflet height, upsize; ink test",
+  "sec": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "src": "TSRA Clinical Scenarios ch. 43",
+  "tag": "technique"
+ },
+ {
+  "q": "What is your post-bypass checklist after mitral repair?",
+  "a": "- ECG; residual MR trivial (sometimes mild); mean gradient **<5 mmHg**\n- No SAM; no lateral/inferior RWMA; no new eccentric AR; de-air\n- 2–3+ MR: re-repair or replace (aggressive in young; accept mild in frail)",
+  "sec": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "src": "TSRA Clinical Scenarios ch. 43",
+  "tag": "technique"
+ },
+ {
+  "q": "Coming off after mitral repair there is hypotension, 3+ MR and the anterior leaflet in the LVOT after nitroprusside. What is happening?",
+  "a": "- **SAM** from underfilling\n- Volume, then beta-blockade; inotropes and vasodilators worsen it\n- Persists: shorten posterior leaflet (folding plasty, triangular → quadrangular with sliding), upsize ring, replace, or Alfieri in frail",
+  "sec": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "src": "TSRA Clinical Scenarios ch. 43",
+  "tag": "complication"
+ },
+ {
+  "q": "Bright red blood wells up behind the heart after MVR, or lateral ST change appears. How do you respond?",
+  "a": "- **AV groove disruption** (women, small LV, traction, deep bites, papillary/calcium excision): back on bypass, re-arrest, explant, pericardial patch, reimplant; after a repair must replace\n- Lateral ST change + pressors: **circumflex injury**: back on bypass, vein graft to OM",
+  "sec": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "src": "TSRA Clinical Scenarios ch. 43",
+  "tag": "complication"
+ },
+ {
+  "q": "What special scenarios in degenerative MR does TSRA ch. 43 raise?",
+  "a": "- Acute chordal rupture after exertion: urgent repair\n- Right-lung \"pneumonia\" with posterior flail: **unilateral oedema** (flow reversal into right veins)\n- Previous AVR wound flap: right anterolateral thoracotomy, femoral cannulation; fibrillatory arrest/endoballoon need competent AV\n- Mechanical MVR anti-anatomic; MAC: non-everting sutures",
+  "sec": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "src": "TSRA Clinical Scenarios ch. 43",
+  "tag": "viva"
+ },
+ {
+  "q": "A 53-year-old with heavily calcified rheumatic MS (area 0.8 cm², PA 70 mmHg) is mildly symptomatic. What do you do?",
+  "a": "- Severe MS with PH: intervene\n- Balloon excluded: **heavily calcified/rigid**, LA thrombus, ≥moderate MR, **Wilkins >8**\n- → **Mechanical MVR** (young, AF); tissue for elderly, warfarin contraindicated, non-adherent\n- ESC/EACTS 2025: PMC first line if suitable (I B); surgery if unsuitable (I C)",
+  "sec": "Viva case: calcified rheumatic mitral stenosis with pulmonary hypertension (TSRA Clinical Scenarios ch. 45)",
+  "src": "TSRA Clinical Scenarios ch. 45; ESC/EACTS 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe MVR for rheumatic MS (TSRA ch. 45).",
+  "a": "- Aortic + bicaval cannulation, retrograde; Sondergaard atriotomy\n- **AF work** (appendage, maze) before prosthesis\n- Excise leaflets leaving **1–2 mm** rim; keep posterior chords unless LVOTO risk\n- Pledgeted sutures 8–10 mm apart: **everting for mechanical**, non-everting for tissue/MAC\n- Mechanical anti-anatomic; tissue posts clear of LVOT\n- Post-op: \"high and dry\"; INR **2.5–3.5**",
+  "sec": "Viva case: calcified rheumatic mitral stenosis with pulmonary hypertension (TSRA Clinical Scenarios ch. 45)",
+  "src": "TSRA Clinical Scenarios ch. 45",
+  "tag": "technique"
+ },
+ {
+  "q": "The LV distends after the clamp comes off following MVR, or heart block persists. What has happened?",
+  "a": "- LV distension: anterior bite caught the **non- or left coronary cusp** → re-arrest, inspect via aorta, remove stitch/prosthesis, repair cusp\n- Persisting heart block: deep bites at posteromedial commissure/right trigone → permanent pacing\n- New LVOT gradient: high-profile valve/strut or SAM of retained tissue",
+  "sec": "Viva case: calcified rheumatic mitral stenosis with pulmonary hypertension (TSRA Clinical Scenarios ch. 45)",
+  "src": "TSRA Clinical Scenarios ch. 45",
+  "tag": "complication"
+ },
+ {
+  "q": "How is the order of operation set for multiple valve surgery with CABG, and how is MS managed in pregnancy?",
+  "a": "- Order: **distal grafts first**, excise aortic valve, MVR, AVR, then TVR (can be off clamp)\n- Pregnancy: drugs, then balloon valvotomy if anatomy suits; surgery risky; treat before conception\n- Severe MAC: inverted sutures (mild), debride + patch reinforcement (moderate), radical debridement + pericardial patch (extensive)",
+  "sec": "Viva case: calcified rheumatic mitral stenosis with pulmonary hypertension (TSRA Clinical Scenarios ch. 45)",
+  "src": "TSRA Clinical Scenarios ch. 45",
+  "tag": "technique"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 define primary and secondary MR, and what is arrhythmic MVP?",
+  "a": "- PMR: lesion of leaflets, chordae or papillary muscles (**annulus not included**); **55%** of MR needing treatment\n- SMR: LV or LA dilatation/dysfunction (ventricular vs atrial)\n- **Arrhythmic MVP**: ventricular arrhythmias/SCD, esp. Barlow; independent of MR severity; linked to **mitral annular disjunction**; CMR fibrosis prognostic; ring may lower risk",
+  "sec": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "Which mitral recommendations are new in ESC/EACTS 2025?",
+  "a": "- Repair in low-risk asymptomatic PMR with **≥3 of** AF, SPAP >50, LA dilatation, TR ≥moderate: **I B**\n- Minimally invasive MV surgery at experienced centres: **IIb B**\n- Atrial SMR: surgery + ablation + LAAO **IIa B**; TEER if not eligible **IIb B**\n- Moderate SMR at CABG: **IIb B**\n- TMVI in extensive MAC: **IIb C**\n- MV surgery for severe MR at other valve surgery: **I C**",
+  "sec": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which mitral recommendations changed class from 2021 to 2025?",
+  "a": "- TEER in high-risk symptomatic PMR: **IIb → IIa B**\n- TEER in ventricular SMR meeting criteria: **IIa B → I A**\n- PCI then TEER in SMR with non-complex CAD: IIa C → **IIb C**\n- Concomitant surgical AF ablation in MV surgery: **IIa A → I A**\n- DOACs not recommended in AF with rheumatic MS, MVA **≤2.0 cm²**: III C → III B",
+  "sec": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Table 4",
+  "tag": "guideline"
+ },
+ {
+  "q": "What centre volume and complexity standards does ESC/EACTS 2025 give for mitral procedures?",
+  "a": "- About **25** surgical mitral procedures per operator per year\n- About **50** cumulative M-TEER per operator/centre\n- Most experienced centres: complex repair (Barlow, anterior/bileaflet, high SAM risk, severe MAC), minimally invasive/robotic, redo TEER, ViR/ViV/ViMAC, TMVI, LAMPOON",
+  "sec": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Table 6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What other investigations does ESC/EACTS 2025 recommend in MR?",
+  "a": "- **3D TOE** systematically when planning surgical/transcatheter repair\n- Exercise echo for discordance; RHC if echo and symptoms disagree\n- BNP: predicted mortality on medical treatment, not after surgery (>1300 registry)\n- CMR for RVol/RF, volumes, fibrosis; CT for access, calcification, TMVI\n- Routine genetic testing not recommended",
+  "sec": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about acute MR, ischaemic SMR and radiation MV disease?",
+  "a": "- Acute PMR rarely causes shock except **papillary rupture**: surgery\n- M-TEER increasingly supported in acute ventricular SMR after MI; may help wean MCS\n- PCI improves SMR in about **one-third**\n- Radiation MV disease: TEER limited by thick leaflets, stenosis risk",
+  "sec": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is atrial SMR defined, and what predisposes to it?",
+  "a": "- Pure annular dilatation in long-standing AF and/or HFpEF; flattened annulus, planar coaptation\n- Criteria: LVEF **≥50%**, no RWMA; LVEDD <56 (F)/<63 mm (M); annulus AP **>35 mm**; LAVI **>34 mL/m²**; normal leaflets, central jet\n- Predisposing: age ≥65, female, LA dilatation, diastolic dysfunction; may mimic PMR (pseudo-prolapse)\n- Severe SMR in ~10% of chronic HF",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 1 (primary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "How is acute severe primary MR managed medically and surgically (ESC/EACTS 2025)?",
+  "a": "- **Nitroprusside** afterload reduction if not hypotensive; inotropes, diuretics; IABP exceptionally\n- Urgent surgery or transcatheter treatment\n- Papillary rupture and endocarditis: generally **replacement**\n- Acute degenerative chordal rupture: repair, or TEER if high risk\n- Chronic PMR without LV dysfunction: no evidence for afterload reduction",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 1 (primary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about repair outcomes and sex differences in PMR?",
+  "a": "- Repair with annuloplasty: treatment of choice; contemporary mortality **1.2%**\n- Freedom from moderate/severe MR **87.5% at 20 years** at experienced centres\n- Women: higher long-term mortality after repair even at lower dilatation → sex-specific indexed thresholds\n- Surgery after failed TEER: higher mortality, low repair rates",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 1 (primary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "Outline the ESC/EACTS 2025 algorithm for asymptomatic severe primary MR.",
+  "a": "- LV dysfunction → surgery, preferably repair (**I**)\n- Else ≥3 of AF/SPAP >50/LA dilatation/TR ≥moderate → repair (**I**)\n- Else AF or SPAP >50 → surgery (**IIa**)\n- Else significant LA dilatation with durable repair likely → repair (**IIa**)\n- Otherwise watchful waiting: clinical + echo **twice yearly**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 1 (primary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Figure 11",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for symptomatic PMR at high risk, and for follow-up after intervention?",
+  "a": "- High risk, TEER-suitable: **TEER IIa B**; not suitable: TMVI, high-risk surgery or medical\n- TMVI drawbacks: screening failure, LVOTO, thrombosis, little durability data\n- Moderate MR, preserved LV: yearly review, echo every 1–2 yrs\n- After repair: every 2–3 yrs; after MVR or TEER: yearly\n- Recurrence after ring: usually redo (replacement)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 1 (primary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What medical and device therapy is needed before intervention for ventricular SMR?",
+  "a": "- Assess after GDMT, **euvolaemic and normotensive**\n- GDMT: ACE-I/ARB/ARNI, beta-blocker, MRA, **SGLT2i**; up-titrate within **6 weeks**\n- ~**40%** improve after 1–3 months GDMT\n- CRT (LVEF ≤35%, wide QRS): SMR falls ≥1 grade in **40–60%**\n- Severity thresholds: EROA **≥30 mm²**, RVol **≥45 mL**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 2 (secondary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What did RESHAPE-HF2 and the meta-analysis of the three TEER trials show (ESC/EACTS 2025)?",
+  "a": "- RESHAPE-HF2: **36%** reduction in HF hospitalisation or CV death at 2 yrs (HF hospitalisation driven); CV death alone not reduced; KCCQ **+10.9**\n- Meta-analysis (COAPT, MITRA-FR, RESHAPE): HF rehospitalisation **HR 0.63**; death + hospitalisation HR 0.72; no difference in all-cause or CV death\n- Coronary sinus annuloplasty (sham RCT): RVol −22.4%",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 2 (secondary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "trial"
+ },
+ {
+  "q": "What surgical principles apply to ventricular SMR in ESC/EACTS 2025?",
+  "a": "- No relevant CAD: isolated MV surgery indications restrictive (no proven mortality benefit)\n- CAD needing revascularisation: MV surgery at **CABG (I B)** unless high risk/PCI suitable\n- Undersized annuloplasty: high recurrence, esp. tenting area **>1.35 cm²/m²** → replacement\n- Moderate SMR at CABG: less MR, no clinical benefit (4 RCTs)\n- Advanced HF: HTx or LVAD",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 2 (secondary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is atrial SMR managed per ESC/EACTS 2025?",
+  "a": "- Treat cause: HFpEF and AF; SGLT2i; rhythm control may reduce MR and LA size\n- Surgery: fewer HF hospitalisations, lower mortality than GDMT (matched cohort); annuloplasty durable; add Maze + LAAO; treat TR\n- Not high risk: surgery **IIa B**; high risk: TEER **IIb B** (watch gradient)\n- Follow-up yearly",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 2 (secondary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What follow-up is recommended for ventricular SMR?",
+  "a": "- After intervention: HF specialist; clinical, lab, echo every **3 or 6 months** by HF stage\n- **Do not stop GDMT** after intervention\n- Asymptomatic, moderate or dynamic SMR: at least twice yearly",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 2 (secondary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 define clinically severe rheumatic MS and evaluate it?",
+  "a": "- Rheumatic fever: commonest cause of MS and VHD death worldwide\n- Clinically severe: MVA **≤1.5 cm²** with clinical factors (symptoms, thromboembolic risk, decompensation)\n- 2D planimetry usual; exercise echo preferred over DSE\n- **TOE systematically in PMC candidates** (LA thrombus) and after embolism",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the medical management of rheumatic MS, including anticoagulation?",
+  "a": "- Diuretics, beta-blockers, digoxin, non-DHP CCB, ivabradine\n- AF: **VKA, INR 2–3**; avoid DOACs if MVA **≤2.0 cm²**\n- Sinus rhythm: OAC after embolism or LA thrombus; consider with dense contrast or LA >50 mm / >60 mL/m²\n- Cardioversion/PVI unlikely to succeed with untreated severe MS",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 contraindications to percutaneous mitral commissurotomy?",
+  "a": "- MVA **>1.5 cm²** (may consider if unexplained symptoms, favourable anatomy)\n- **LA thrombus** (LAA: may consider after 1–3 months OAC with repeat TOE)\n- **>mild MR**\n- Severe or bi-commissural calcification; no commissural fusion\n- Severe AV disease or severe TS+TR needing surgery; CAD needing CABG",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Table 8",
+  "tag": "decision"
+ },
+ {
+  "q": "What clinical and anatomical features are unfavourable for PMC?",
+  "a": "- Clinical: old age, previous commissurotomy, NYHA IV, permanent AF, severe PH\n- Anatomical: echo score **>8**, **Cormier 3** (any calcification on fluoroscopy), severe TR",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the ESC/EACTS 2025 recommendations for PMC and surgery in severe MS.",
+  "a": "- PMC symptomatic without unfavourable features: **I B**\n- PMC in any symptomatic patient at high surgical risk: **I C**\n- Surgery if not suitable for PMC: **I C**\n- PMC with suboptimal anatomy, favourable clinical features: **IIa C**\n- Asymptomatic with high embolic risk or decompensation risk (SPAP >50, major NCS, pregnancy): PMC **IIa C**\n- TMVI in extensive MAC: **IIb C**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is MS with other valve disease or restenosis managed?",
+  "a": "- Restenosis after PMC: usually **surgical replacement**; redo PMC if commissural refusion predominates\n- Severe MS + severe AV disease: surgery; + moderate AV disease: PMC can postpone both\n- Severe MS + severe TR: PMC in selected high-risk; otherwise surgery on both\n- Follow-up: severe asymptomatic yearly TTE; moderate every 2–3 yrs",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How does degenerative MS with MAC differ from rheumatic MS in management?",
+  "a": "- Elderly, comorbid; no commissural fusion: **not amenable to PMC**\n- Echo limited by shadowing; **ECG-gated CT** essential; mean gradient linked to mortality\n- Surgery with extensive decalcification and patch in selected (mortality <5%)\n- TAVI device in mitral position: LVOTO, embolisation; dedicated TMVI preferred\n- Avoid futility: **10–30%** 1-yr mortality even after success",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the mechanisms of failure in the Cleveland Clinic re-repair series?",
+  "a": "- Fibrosis/scar **27%**\n- Disease progression **22%**\n- Chordal pseudo-elongation **19%**\n- Suture dehiscence 8%; annuloplasty dehiscence 6%; endocarditis 6%; mass 6%; SAM 3%; haemolysis 3%\n- 36 re-repairs; 9 failed within 1 yr of index repair",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What approach do Moore and colleagues prefer for mitral re-repair and why?",
+  "a": "- **Resternotomy** preferred: shorter operation, higher re-repair rate, safer, best exposure, antegrade/retrograde cardioplegia, topical cooling\n- Left atriotomy usually; transseptal if small LA or dense adhesions\n- Robotic rarely for redo\n- Disease progression now often re-repaired (historically replaced)",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a partly reopened congenital cleft re-repaired?",
+  "a": "- Direct approximation of the cleft free edges **plus annuloplasty**\n- Don't imbricate as in small children: shortens free edge vs base → **reversed doming**, inflow obstruction\n- Resect abnormal chordae from cleft to septum (may cause LVOTO), close cleft",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What do the Atlas teaching notes say about mitral and tricuspid decisions?",
+  "a": "- Distinguish primary disease, ventricular tethering and atrial SMR; evaluate RV and pacing lead interaction\n- An annular threshold is not a prerequisite for discussing **moderate TR** at left-sided surgery\n- CTSN tricuspid: less TR progression, more pacing, **no survival benefit**",
+  "sec": "FRCS Atlas teaching notes: mitral and tricuspid decisions",
+  "src": "FRCS Atlas teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "A 58-year-old has an isolated P2 flail, LVEF 64%, LVESD 37 mm, LAVI 66, SPAP 38, sinus rhythm. What is the class of early repair?",
+  "a": "- Only **one** of four markers (LA dilatation): Class I three-of-four rule does **not** apply\n- Early repair at a Heart Valve Centre with durable repair likely: **IIa B** (Atlas wrongly says \"indicated\")\n- No role for TEER: low-risk, repairable",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "Atlas worked case, corrected vs ESC/EACTS 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "A 68-year-old with non-ischaemic DCM (LVEF 32%, LVESD 58) has severe SMR at NYHA III after 6 months of quadruple therapy. What do you offer?",
+  "a": "- **M-TEER, Class I A** if Table 7 criteria met (LVEF 20–50%, LVESD ≤70, no severe RV failure/PH)\n- If CABG needed with 12-mm tenting: **chordal-sparing replacement**\n- Basal LV aneurysm/dyskinesia also predicts ring failure (Atlas, not checked)",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "Atlas worked case; ESC/EACTS 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Which finding contraindicates PMC: Wilkins 6, LAA thrombus, SPAP 52, MVA 1.1 cm² or sinus rhythm?",
+  "a": "- Only the **LA appendage thrombus**\n- The others are compatible with, or indications for, PMC",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas SBA",
+  "tag": "decision"
+ },
+ {
+  "q": "Which mitral segments are seen in the TTE apical views, and what is the Duran nomenclature?",
+  "a": "- Apical four-chamber: **A3, A2, P1**\n- Apical two-chamber: **P3, A2, P1**\n- Parasternal long axis: A2 and P2; short axis: all six\n- Duran: splits by chordal origin; anterior leaflet A1/A2 with commissural segments C1, C2",
+  "sec": "Segmental leaflet analysis",
+  "src": "Echo evaluation of MR; Mehta & Burbano-Vera 2026",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What echo line confirms normal aortic-mitral continuity?",
+  "a": "- The **posterior aortic wall** runs straight into the **anterior mitral leaflet**\n- The septum runs into the anterior aortic wall\n- Loss of this line signals an abnormal connection",
+  "sec": "Mitral valve anatomy: aortic-mitral continuity and the bundle of His",
+  "src": "ACC TAVR handbook",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Give the Carpentier types with their causes (TSRA).",
+  "a": "- **I** normal motion: annular dilatation, perforation\n- **II** excessive: chordal elongation/rupture, papillary rupture\n- **IIIa** restricted systole + diastole: rheumatic, calcification\n- **IIIb** restricted systole: ischaemic tethering, dilated LV\n- Degenerative MR = **60–70%** of MR in developed countries; P2 flail commonest",
+  "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
+  "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ring options and how are folding plasty and cleft closure used?",
+  "a": "- Rings: complete or band; rigid, semi-rigid or flexible; saddle-shaped rings lower leaflet stress\n- **Folding plasty**: remnant corners folded down to annulus, lowers height without detachment\n- **Cleft closure**: deep indentations closed, partly by free-edge remodelling\n- Quadrangular resection gap: plication now avoided (circumflex kinking)",
+  "sec": "Mitral repair techniques in detail",
+  "src": "Eur Cardiol Rev; Chitwood 2015; J Vis Surg review",
+  "tag": "technique"
+ },
+ {
+  "q": "How is mitral replacement done through a right minithoracotomy?",
+  "a": "- Confirm valve can't be repaired\n- Anterior leaflet excised or split and reattached; **posterior leaflet and chordae kept**\n- Pledgeted 2-0 mattress sutures (everting or non-everting)\n- Check struts/leaflets don't catch retained chordae; LVOT clear\n- Repair: neochords slid to length with knot pusher; 2-0 sutures with automated fastener",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "Ozdemir 2014; Nappi 2025; Chitwood 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How is femoral decannulation completed after minimally invasive mitral surgery?",
+  "a": "- Tie purse strings; check for narrowed artery\n- Palpate or Doppler distal pulse\n- Limit medial dissection/ligate lymphatics; layered closure",
+  "sec": "Minimally invasive mitral repair and replacement: operative technique and femoral cannulation",
+  "src": "Nissen J Vis Surg 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "How is functional stenosis from a scarred posterior leaflet treated at re-repair?",
+  "a": "- Resect most of the scarred leaflet\n- Rebuild with **autologous pericardium**; support free edge with neochordae\n- Use a **larger band**\n- Durability unknown: consider replacement; reserve for e.g. young woman of child-bearing age",
+  "sec": "Mitral valve re-repair (Moore, Gillinov, Burns, Pettersson, Wierup)",
+  "src": "Moore, Oper Tech Thorac Cardiovasc Surg 2021 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What else does the ESC 2026 HF guideline say about MR?",
+  "a": "- Ventricular SMR keeps higher residual risk despite TEER: close HF clinic follow-up\n- Atrial SMR (HFpEF) vs ventricular split adopted\n- Primary MR with HF: **surgical repair preferred**; TEER at high surgical risk\n- Gaps: longer TEER follow-up, TEER outside criteria, atrial SMR treatment",
+  "sec": "ESC 2026 heart failure guideline (full text): mitral regurgitation in heart failure",
+  "src": "ESC 2026 HF guideline (Køber), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the viva summary for isolated MVR technique and outcome.",
+  "a": "- Keep posterior leaflet and chordae always; preserve anterior chordae where LVOT allows\n- Pledgeted sutures from the ventricular side; not oversized; minimal decalcification; **no lifting the heart**\n- Expected operative mortality **~3–4%** (STS) vs ~1% for repair\n- Gaudiani: sling aorta for high \"rooftop\" atriotomy",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "Gammie 2018; García-Villarreal; Gaudiani 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the differential, history and examination in mitral stenosis (TSRA ch. 45)?",
+  "a": "- Differential: rheumatic, congenital, endocarditis, MAC, rheumatological, EMF, myxoma, cor triatriatum, prosthetic\n- Symptoms provoked by exercise, tachycardia, fever, AF, **pregnancy**; haemoptysis, hoarseness\n- Signs: low-pitched apical rumble, **opening snap**, mitral facies, RHF\n- Tests: ECG (P mitrale), TOE (thrombus), cath, stress echo",
+  "sec": "Viva case: calcified rheumatic mitral stenosis with pulmonary hypertension (TSRA Clinical Scenarios ch. 45)",
+  "src": "TSRA Clinical Scenarios ch. 45",
+  "tag": "viva"
+ },
+ {
+  "q": "Which trials of TEER vs surgery in primary MR are ongoing, and what about minimally invasive surgery in ESC/EACTS 2025?",
+  "a": "- Ongoing: high-risk (NCT03271762), intermediate-risk (NCT04198870), all-risk >60 (NCT05051033)\n- Mini-thoracotomy RCT: similar safety/efficacy; shorter stay; activity better at 6 weeks, gone by 12\n- Registry benefits less clear",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 1 (primary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "trial"
+ },
+ {
+  "q": "Why might COAPT and MITRA-FR have diverged, and what about TEER in atrial SMR?",
+  "a": "- Explanations: effect size, design, selection, follow-up, echo grading, GDMT use, technique\n- MATTERHORN: **84%** ventricular SMR\n- Atrial SMR TEER: high safety in observational data and MATTERHORN subgroup (n=34); watch **gradient** (planar coaptation, large jet, limited MVA)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral regurgitation part 2 (secondary MR)",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full",
+  "tag": "trial"
+ },
+ {
+  "q": "How is the asymptomatic patient with severe MS managed, and what is low-gradient MS?",
+  "a": "- MVA ≤1.5: high embolic or decompensation risk → PMC unless contraindicated/unfavourable (then surgery if low risk)\n- Otherwise exercise test; follow up if still asymptomatic\n- **Low-gradient severe MS**: MVA <1.5 cm², mean gradient **<10 mmHg**; usually older, unfavourable anatomy\n- Restrict PMC to expert operators in high-income countries",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "src": "Praz, ESC/EACTS 2025 (EHJ 2025;46:4635), read in full Figure 14",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the physiology behind the left ventricle and pressures in mitral stenosis?",
+  "a": "- With LVEDP 5 and gradient 20 mmHg, LA pressure ~**25 mmHg**\n- LV underfilled: reduced, fixed stroke volume\n- Contractility **not always preserved** (low preload, reflex vasoconstriction, rheumatic inflammation)",
+  "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
+  "src": "Summary; OpenAnesthesia 2025",
+  "tag": "physiology"
+ }
+]

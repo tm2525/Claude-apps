@@ -1,0 +1,884 @@
+[
+ {
+  "q": "What are the surface markings of the four heart valves?",
+  "a": "- **Pulmonary**: behind the **3rd left sternocostal joint**\n- **Aortic**: just **inferomedial** to the pulmonary valve\n- **Mitral**: behind the **left half of the sternum, 4th space**\n- **Tricuspid**: behind the **right half of the sternum, 4th and 5th cartilages**",
+  "sec": "Surface and in-situ anatomy",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where are the apex and the internal thoracic artery on surface anatomy?",
+  "a": "- Apex: **5th space, 9 cm from the midline**\n- ITA: **1 cm lateral to the sternal edge**; divides at the **6th space**",
+  "sec": "Surface and in-situ anatomy",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which cardiac chamber is at risk at redo sternotomy, and why?",
+  "a": "The **right ventricle** lies directly behind the sternum and **may be stuck to it**.",
+  "sec": "Surface and in-situ anatomy",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where is the phrenic nerve at risk in cardiac surgery?",
+  "a": "- **Behind the ITA at the thoracic inlet**: at risk during harvest\n- On the right, on the **lateral surface of the SVC**: at risk from diathermy during bicaval cannulation\n- Passes **in front of the hilum**",
+  "sec": "Surface and in-situ anatomy",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where is the vagus at risk in cardiac surgery?",
+  "a": "- Runs **behind the hilum**\n- On the left it crosses **in front of the arch** and gives off the **recurrent laryngeal nerve**\n- Both at risk in **distal arch dissection**",
+  "sec": "Surface and in-situ anatomy",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the boundaries of the transverse and oblique pericardial sinuses?",
+  "a": "- **Transverse**: behind the aorta and PA, in front of the SVC and upper pulmonary veins\n- **Oblique**: blind pouch **behind the left atrium**, bounded by reflections round the pulmonary veins and IVC",
+  "sec": "Pericardium and its sinuses",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the Rindfleisch fold and why does it matter?",
+  "a": "Fat fold on the ascending aorta **2–3 cm above its origin**: usual site for **proximal anastomoses** or the **cardioplegia cannula**.",
+  "sec": "Pericardium and its sinuses",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the ligament of Marshall?",
+  "a": "- Between the **LA appendage** and **left pulmonary veins**\n- Remnant of the **left SVC**\n- A source of **paroxysmal AF**\n(The interatrial groove, Waterston/Sondergaard, is developed to enter the LA.)",
+  "sec": "Pericardium and its sinuses",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the relationships of the aortic and pulmonary valves in the fibrous skeleton.",
+  "a": "- Aortic valve **wedged between the mitral and tricuspid** valves\n- Pulmonary valve sits **in muscle**, anterior and to the left, with **no fibrous annulus**",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the right and left fibrous trigones?",
+  "a": "- **Right (posterior)**: where aortic, mitral and tricuspid annuli meet; **bundle of His pierces it**\n- **Left (anterior)**: between aortic and mitral annuli",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the aortomitral curtain and what is the surgical risk there?",
+  "a": "- Between the trigones, under adjacent halves of the **left and non-coronary sinuses**\n- Over-aggressive debridement at AVR can **detach the anterior mitral leaflet**",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where is the conduction tissue at risk during AVR?",
+  "a": "Below the commissure between the **non-coronary and right cusps**; deep annular sutures there cause **heart block**.",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What structures surround the mitral annulus?",
+  "a": "- **Circumflex artery and coronary sinus**: along the posterior annulus and anterolateral commissure\n- **Bundle of His**: at the posteromedial commissure\n- **Left and non-coronary aortic sinuses**: above the anterior leaflet\n- AML takes **1/3 of the circumference** and **2/3 of the area**",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How are mitral chordae classified?",
+  "a": "- **Primary**: to the free edge\n- **Secondary**: to the ventricular surface\n- **Tertiary**: from the ventricular wall to the base of the posterior leaflet",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the approaches to the left atrium and the drawback of the superior septal approach?",
+  "a": "- Interatrial groove; dome; right atrium and septum; or combined\n- Superior septal approach **divides the sinus node artery**: pacemaker rate about **12%**",
+  "sec": "Fibrous skeleton and the valves",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the boundaries of the triangle of Koch and where does the conduction tissue lie?",
+  "a": "- **Tendon of Todaro**\n- **Septal tricuspid annulus**\n- Base: **coronary sinus orifice**\n- AV node at the **centre**; His bundle runs to the apex, toward the **anteroseptal commissure**",
+  "sec": "Right atrium and the triangle of Koch",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where is the sinus node and what does the crista terminalis separate?",
+  "a": "- Sinus node: **under the epicardium lateral to the cavoatrial junction**\n- Crista terminalis separates the **smooth venous part** from the **trabeculated appendage**",
+  "sec": "Right atrium and the triangle of Koch",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the parts of the RV, and what does the moderator band carry?",
+  "a": "- Inlet, trabeculated apex, smooth muscular **outlet (infundibulum)**\n- Moderator band carries the **right bundle** from the septum to the **anterior papillary muscle**",
+  "sec": "Right atrium and the triangle of Koch",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why does tricuspid annular dilatation spare the septal leaflet?",
+  "a": "The septal leaflet is **fixed to the septum**.",
+  "sec": "Right atrium and the triangle of Koch",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the course and branches of the left main, LAD and circumflex.",
+  "a": "- **Left main**: between PA and LA appendage → LAD and circumflex\n- **LAD**: anterior interventricular groove; septal perforators (**anterior two thirds of septum**) and diagonals\n- **Circumflex**: left AV groove; obtuse marginals; gives PDA in **left dominance (10–15%)**",
+  "sec": "Coronary arteries and veins",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the course and branches of the right coronary artery.",
+  "a": "- Right AV groove; **conal, sinus node, acute marginal**\n- At the crux: **AV node branch, PDA and posterolateral** arteries in **right dominance (70–85%)**",
+  "sec": "Coronary arteries and veins",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why does the posteromedial papillary muscle rupture more often than the anterolateral?",
+  "a": "- Anterolateral: **dual supply** (LAD and circumflex)\n- Posteromedial: **single supply** (RCA or circumflex)",
+  "sec": "Coronary arteries and veins",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the relevance of the coronary sinus and Thebesian veins to cardioplegia?",
+  "a": "- Coronary sinus opens beside the IVC; cannulated for **retrograde cardioplegia**\n- A **persistent left SVC** drains into it and **defeats retrograde delivery** unless controlled\n- Thebesian veins return about **15%** of coronary flow directly to the chambers",
+  "sec": "Coronary arteries and veins",
+  "src": "TSRA Review ch. 45 cardiac anatomy",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What happens in each phase of the ventricular action potential?",
+  "a": "- **0**: fast sodium channels open\n- **1**: L-type calcium channels open\n- **2**: plateau, potassium out balances calcium in\n- **3**: more potassium channels open, calcium channels close\n- **4**: resting **−90 mV**, kept by Na/K pump (**3 Na out, 2 K in**)",
+  "sec": "Myocyte and action potential",
+  "src": "TSRA Review ch. 46 cardiac physiology",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do nodal cells differ from ventricular myocytes, and how do acetylcholine and adenosine act?",
+  "a": "- Nodal cells rest at **−60 to −70 mV** and **depolarise spontaneously**\n- Acetylcholine and adenosine **open potassium channels** and **block the AV node**",
+  "sec": "Myocyte and action potential",
+  "src": "TSRA Review ch. 46 cardiac physiology",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe excitation–contraction coupling in the myocyte.",
+  "a": "- Calcium via **L-type channels** gives **20–25%** of contractile calcium\n- Triggers release of the rest from the **SR via ryanodine receptors**\n- Calcium binds **troponin C**, moving **tropomyosin** off the myosin binding site",
+  "sec": "Myocyte and action potential",
+  "src": "TSRA Review ch. 46 cardiac physiology",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the determinants of cardiac output?",
+  "a": "- Output = **stroke volume × heart rate**\n- Stroke volume depends on **preload, afterload and contractility**\n- Frank-Starling: more stretch, more force, up to an optimum length",
+  "sec": "Determinants of cardiac output",
+  "src": "TSRA Review ch. 46-47",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does the law of Laplace say about raising cardiac output?",
+  "a": "- Wall tension = **pressure × radius ÷ wall thickness**\n- Raising output by **dilating** the ventricle costs **more energy** than raising rate",
+  "sec": "Determinants of cardiac output",
+  "src": "TSRA Review ch. 46-47",
+  "tag": "physiology"
+ },
+ {
+  "q": "At what heart rate does output stop rising, and how much does losing atrial contraction cost?",
+  "a": "- Rate helps until filling time is lost, about **150–180/min**\n- Loss of atrial contraction (AF, junctional rhythm, ventricular pacing) can cut output by **up to 20%**",
+  "sec": "Determinants of cardiac output",
+  "src": "TSRA Review ch. 46-47",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal haemodynamic values for CO, CI, SV and MAP?",
+  "a": "- CO **4–8 L/min**\n- CI **2.2–4.0 L/min/m²**\n- SV **60–100 ml**\n- MAP **70–100 mmHg**",
+  "sec": "Normal values",
+  "src": "TSRA Review ch. 47 (formula table scrambled in PDF, check)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal SVR, PVR, wedge and mixed venous saturation?",
+  "a": "- SVR **800–1200 dyn·s/cm⁵** = (MAP − CVP) ÷ output × 80\n- PVR **50–250 dyn·s/cm⁵**\n- Wedge **8–12 mmHg**; over **18–20** suggests pulmonary oedema\n- SvO2 **60–80%**",
+  "sec": "Normal values",
+  "src": "TSRA Review ch. 47 (formula table scrambled in PDF, check)",
+  "tag": "number"
+ },
+ {
+  "q": "What causes a large a wave and a cannon a wave on the venous trace?",
+  "a": "- **Large a**: tricuspid or pulmonary stenosis, RV failure, pulmonary hypertension\n- **Cannon a**: **complete heart block**, **VT**\n- **Absent a**: AF",
+  "sec": "Venous pressure waveform",
+  "src": "TSRA Review ch. 47",
+  "tag": "physiology"
+ },
+ {
+  "q": "What do a large v wave and abnormal y descent indicate on the venous trace?",
+  "a": "- **Large v, steep y**: **tricuspid regurgitation**\n- **Slow y**: **tamponade**, tricuspid stenosis",
+  "sec": "Venous pressure waveform",
+  "src": "TSRA Review ch. 47",
+  "tag": "physiology"
+ },
+ {
+  "q": "What makes mixed venous saturation fall and rise?",
+  "a": "Falls: **low output, low Hb, low arterial saturation**; **shivering, pain, fever, agitation**\nRises: **hypothermia, shunting**; **high FiO2**; a **wedged catheter**",
+  "sec": "Mixed venous saturation",
+  "src": "TSRA Review ch. 47",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do haematocrit and dissolved oxygen compare in their effect on oxygen delivery?",
+  "a": "A fall in haematocrit lowers delivery **far more** than a fall in dissolved oxygen. **Trends** are more reliable than single values.",
+  "sec": "Mixed venous saturation",
+  "src": "TSRA Review ch. 47",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is myocardial oxygen supply optimised after surgery?",
+  "a": "- Rate **80–90** to keep diastole long\n- Mean pressure **>70 mmHg**\n- **Avoid over-distension**\n- Keep haematocrit adequate",
+  "sec": "Mixed venous saturation",
+  "src": "TSRA Review ch. 47",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the order of work for low output after cardiac surgery?",
+  "a": "1. Exclude respiratory, acid-base, electrolyte causes\n2. Treat ischaemia or spasm (nitrate, diltiazem)\n3. **Fill** to venous/wedge **18–20**\n4. **Pace** to **90–100**\n5. Control arrhythmia\n6. Inotrope, vasodilator or vasoconstrictor by numbers\n7. Transfuse at Hct **26%**\n8. **Balloon pump, then VAD**",
+  "sec": "Low output after surgery: the chapter's order of work",
+  "src": "TSRA Review ch. 47",
+  "tag": "decision"
+ },
+ {
+  "q": "Which inotrope does TSRA ch. 47 choose in low output, by haemodynamic pattern?",
+  "a": "If index **<2.0**:\n- **Adrenaline**\n- **Dopamine** if resistance is **low**\n- **Dobutamine** if resistance is **high**\n- **Milrinone** if resistance or pulmonary pressure is high, or the **RV is failing**",
+  "sec": "Low output after surgery: the chapter's order of work",
+  "src": "TSRA Review ch. 47",
+  "tag": "drug"
+ },
+ {
+  "q": "Which vasodilator or vasoconstrictor is chosen in low output after surgery?",
+  "a": "- Vasodilator if SVR **>1500** with high pressure: **nitroprusside** (normal kidneys), **nicardipine** (impaired kidneys), **nitrate** (ischaemia)\n- Vasoconstrictor if SVR **<800**: **noradrenaline** if output marginal; **vasopressin or phenylephrine** if output adequate",
+  "sec": "Low output after surgery: the chapter's order of work",
+  "src": "TSRA Review ch. 47",
+  "tag": "drug"
+ },
+ {
+  "q": "How are the grades of hypothermia defined?",
+  "a": "Hypothermia: core **<35°C**; hyperthermia **>37°C**\n- Mild **28.1–34°C**\n- High-moderate **24.1–28°C**\n- Low-moderate **20.1–24°C**\n- Deep **14.1–20°C**",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "EACTS/EACTAIC/EBCP 2024 CPB guideline, Table 3 (2013 arch consensus)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Q10 rule and how fast does cerebral metabolism fall with cooling?",
+  "a": "- Q10: metabolic rate falls **50% per 10°C** (TSRA ch. 49)\n- Cerebral metabolic rate falls **6–7% per °C** (canine, Michenfelder and Milde)\n- With Q10 = 2, rate = 2^((T − 37)/10): **half at 27°C**, **quarter at 17°C**; the two statements agree",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "EACTS/EACTAIC/EBCP 2024 CPB guideline (full text); TSRA ch. 49, 79",
+  "tag": "physiology"
+ },
+ {
+  "q": "How much do cerebral and myocardial oxygen consumption fall with hypothermia?",
+  "a": "- Cerebral O2 consumption **50–60% of baseline at 25–28°C**; further cooling gains less\n- Myocardial O2 demand about **40% lower at 28°C**",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "CPB guideline 10.2; Bojalian 2021 citing Buckberg",
+  "tag": "number"
+ },
+ {
+  "q": "What temperature and duration give EEG quiescence, and how does BIS change with cooling?",
+  "a": "- Cool to **18°C** (nasopharyngeal) for **30–45 min**: EEG quiescence\n- BIS falls about **1.2 units per °C**",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "TSRA ch. 79; CPB guideline 6.2.2",
+  "tag": "number"
+ },
+ {
+  "q": "How does hypothermia protect the brain?",
+  "a": "- Lower metabolic rate\n- Less **glutamate** release; less **calcium influx**\n- Better recovery of protein synthesis\n- Fewer reactive oxygen species\n- Greater tolerance of low O2 delivery\n- Altered inflammatory gene expression",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "CPB guideline 7.6",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the effects of hypothermia on coagulation?",
+  "a": "- Below **32°C**: postoperative coagulopathy and more transfusion\n- Below **26°C**: protamine reverses heparin less well\n- **Fast rewarming** causes coagulopathy\n- Hypothermia and acidosis impair **thrombin generation**",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "EACTS/EACTAIC PBM 2024 guideline 4.2.6",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the neurological, stress and drug costs of hypothermia on bypass?",
+  "a": "- Brain: hypothermia may trigger neuronal death; hyperthermia on rewarming worsens injury; **emboli most frequent on rewarming**\n- Adrenaline up **10×**, noradrenaline up **4×**; vasoconstriction, acidosis\n- Slower drug clearance; propofol **28% higher** at 34°C\n- Deep arrest: coagulopathy, MODS, SIRS, neuronal apoptosis",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "CPB guideline 7.6, 9.11, 10.2; TSRA ch. 79",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the safe duration of isolated deep hypothermic circulatory arrest?",
+  "a": "- Should not exceed **30–40 min** (guideline)\n- TSRA: cool to 18°C for 30–45 min, then about **30–40 min** safe arrest\n- With bilateral ACP: **86 to >164 min**; unilateral **30–50 min**\n- Warmer arrest (**20.1–28°C**) with antegrade perfusion: **IIa B**",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "CPB guideline 10.2; TSRA ch. 79; meta-analysis via Cardiac 14",
+  "tag": "number"
+ },
+ {
+  "q": "What are the rules for cooling and rewarming on bypass?",
+  "a": "- Cool only once **bypass established**\n- Heat exchanger–arterial gradient **≤10°C**\n- Measure nasopharyngeal and core temperature (**I C** in arch surgery)\n- Rewarm **after arch work, slowly** (lowered cognitive dysfunction in 4 RCTs)\n- Arterial outlet **≤37°C** (**I A**)",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "CPB guideline 10.2, 7.6",
+  "tag": "technique"
+ },
+ {
+  "q": "How do alpha-stat and pH-stat differ, and which is recommended in adults?",
+  "a": "- **Alpha-stat**: gases **not corrected** for temperature\n- **pH-stat**: gases **corrected** to temperature; **CO2 added** to sweep gas\n- Strategy changes **cerebral blood flow**, not metabolism\n- Adults: alpha-stat better in 3 RCTs (Stephan, Patel, Murkin); **alpha-stat IIa B** with high-moderate hypothermia",
+  "sec": "Hypothermia on bypass: metabolic suppression, safe arrest times and acid-base strategy",
+  "src": "CPB guideline 4.3, 10.3",
+  "tag": "guideline"
+ },
+ {
+  "q": "How much does dissolved oxygen contribute to CaO2?",
+  "a": "CaO2 = 1.34 × Hb × SaO2 + **0.003 × PaO2**\nThe dissolved part is small: **0.6 mL/dL at PaO2 200 mmHg**.",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "TSRA ch. 46, 122; EACTS/EACTAIC/EBCP 2024 CPB guideline 9.5-9.9",
+  "tag": "physiology"
+ },
+ {
+  "q": "What factors raise and lower oxygen consumption, and why are lower flows tolerated on cold bypass?",
+  "a": "- VO2 rises with **catecholamines, sepsis, fever, seizures**, drugs, hormones\n- Falls with **sleep, paralysis, cooling**\n- **Cooling** is why lower flows are tolerated on cold bypass",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "TSRA ch. 122",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the main levers for raising oxygen delivery on bypass, and why?",
+  "a": "**Flow and haemoglobin, not FiO2**\n- Each 1 g/dL Hb ≈ **32 mL/min/m²** DO2i at 2.4 L/min/m²\n- Doubling PaO2 200→400 adds only **0.6 mL/dL** (~14 mL/min/m²)\n- e.g. Hb 7 needs ~**2.81** L/min/m² for DO2i 280; Hb 10 needs **2.00**",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "Cardiac 19 worked example (own arithmetic from equations)",
+  "tag": "viva"
+ },
+ {
+  "q": "What pump flow is used on bypass and how is it set?",
+  "a": "- **2.2–2.8 L/min/m²** at moderate hypothermia to normothermia\n- Set from **BSA and temperature** (**I C**)\n- Obesity: BSA overestimates need, lean body mass may underestimate; use both, consider sex",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "CPB guideline 9.5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What markers are used to judge adequacy of perfusion on bypass?",
+  "a": "- SvO2, O2ER, VCO2, VCO2/VO2, cerebral oximetry, lactate (late) (**IIa B**)\n- SvO2 **>75%** lowered stage 1 AKI (large retrospective study)\n- Transfusion effective when SvO2 **<68%** and/or O2ER **>39%** (Ranucci 2011)\n- Low Hb can be offset by **higher flow**",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "CPB guideline 9.5, 9.9",
+  "tag": "guideline"
+ },
+ {
+  "q": "What evidence supports goal-directed perfusion and a nadir DO2 threshold?",
+  "a": "- **Ranucci 2018** (first RCT): stage 1 AKI RR **0.45**\n- **Mukaida** RCT (300): DO2 >300, any AKI RR **0.48**\n- **Newland 2019** (>19,000): AKI odds up **7% per 10 mL/min/m²** fall; best threshold **270**\n- **Mukaida 2019**: below 300 for **>15 min** with bypass **>121 min** → AKI **50%**",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "CPB guideline reference list (via Cardiac 19)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the 2024 guideline recommendations on DO2 during bypass?",
+  "a": "- Minimum DO2 **280 mL/min/m²** to reduce stage 1 AKI: **I A**\n- Goal-directed perfusion to reduce early AKI: **I A**\n- Limit nadir **and time below threshold**: **I B**\n- **280–300** during normothermic bypass: **IIa B**",
+  "sec": "Oxygen transport: delivery, consumption, extraction and goal-directed perfusion",
+  "src": "EACTS/EACTAIC/EBCP 2024 CPB guideline (via Cardiac 14)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which preoperative tests predict bleeding after cardiac surgery?",
+  "a": "- **PT and aPTT do not predict** bleeding\n- **Low fibrinogen** is the commonest lab predictor, but PPV poor (**19%** for >1000 ml/12 h when <2.5 g/L); **U-shaped** relation\n- **Low platelets** go with massive transfusion",
+  "sec": "Haemostasis on bypass: why patients bleed",
+  "src": "EACTS/EACTAIC PBM 2024 (3.1, 4.2.6)",
+  "tag": "number"
+ },
+ {
+  "q": "What mechanisms cause coagulopathy during bypass?",
+  "a": "- **Contact activation**: XII, XI, prekallikrein, kininogen; oxygenator contributes most (TSRA ch. 49)\n- **Surface reaction**: protein binding, platelet activation, complement (coatings copy endothelium)\n- **Shed mediastinal blood**: highly activated; drives transfusion if returned unprocessed\n- Haemodilution; cold and acid",
+  "sec": "Haemostasis on bypass: why patients bleed",
+  "src": "TSRA ch. 49; EACTS/EACTAIC/EBCP CPB 2024; EACTS/EACTAIC PBM 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does heparin work and what does it need?",
+  "a": "- Binds **antithrombin**, speeding inactivation of **thrombin and factor Xa up to 1000-fold**\n- Needs **adequate antithrombin**",
+  "sec": "Haemostasis on bypass: why patients bleed",
+  "src": "CPB guideline 9.3.1",
+  "tag": "drug"
+ },
+ {
+  "q": "What predicts coagulopathy and transfusion after bypass?",
+  "a": "- Temperature **<32°C**\n- **Acidosis**\n- aPTT **>40 s** after bypass\n- **Low calcium**\n- High **CRP:albumin** ratio\n- Limit haemodilution (**I A**)",
+  "sec": "Haemostasis on bypass: why patients bleed",
+  "src": "PBM guideline 4.2.6",
+  "tag": "number"
+ },
+ {
+  "q": "What are the anticoagulant effects of protamine and the recommended ratio?",
+  "a": "- Own anticoagulant effects: **less platelet aggregation, less thrombin generation, more fibrinolysis**, worse with overdose\n- Protamine:heparin ratio **<1.0** (**I B**)\n- A long ACT after protamine may be cold, platelets, factors or low AT: more protamine can **worsen oozing**",
+  "sec": "Haemostasis on bypass: why patients bleed",
+  "src": "PBM guideline (heparin and protamine section)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the viva order for managing the bleeding patient after bypass?",
+  "a": "1. **Surgical cause first**\n2. **Warm** (normothermia, IIa B)\n3. Correct **pH** (IIa B) and **calcium**\n4. Check for **residual heparin**\n5. Treat by viscoelastic and lab results (fibrinogen **<1.5 g/L**, platelets)",
+  "sec": "Haemostasis on bypass: why patients bleed",
+  "src": "TSRA ch. 49; EACTS/EACTAIC/EBCP CPB 2024; EACTS/EACTAIC PBM 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the seven phases of the cardiac cycle?",
+  "a": "1. **Atrial systole** (~14%)\n2. **Isovolumetric contraction** (~6%)\n3. **Rapid ejection** (~13%)\n4. **Reduced ejection** (~15%)\n5. **Isovolumetric relaxation** (~8%)\n6–7. **Rapid, then reduced filling** (~44%)",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Klabunde CV Physiology; UTMB for durations",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does atrial systole contribute to LV filling, and what sound may accompany it?",
+  "a": "- About **10%** of LV filling at rest, up to **40%** at fast rates (the atrial kick)\n- Makes the **a wave**\n- An **S4** may be heard, more likely with a **stiff ventricle** (hypertrophy, older age)",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Klabunde CV Physiology",
+  "tag": "physiology"
+ },
+ {
+  "q": "What events start isovolumetric contraction, ejection and isovolumetric relaxation?",
+  "a": "- Isovolumetric contraction: **QRS; mitral closure (S1)**; all valves shut\n- Ejection: aortic valve opens when LV pressure **exceeds aortic diastolic**\n- Reduced ejection: **T wave**\n- Isovolumetric relaxation: **aortic closure (S2)**, until pressure falls below atrial\n- Filling: mitral opening; early filling helped by **ventricular untwisting**",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Klabunde CV Physiology; TSRA ch. 46-47; Bastos EHJ 2019; StatPearls",
+  "tag": "physiology"
+ },
+ {
+  "q": "What do the a, c, v waves and x, y descents represent?",
+  "a": "- **a**: atrial contraction\n- **c**: tricuspid closure and bulging\n- **x**: atrial relaxation and valve pulled down in systole\n- **v**: passive venous filling against a shut valve\n- **y**: valve opens, atrium empties",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "TSRA ch. 47",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the normal LV and LVEDP values and LV end-diastolic volume?",
+  "a": "- LV **120/15** (StatPearls); **120/5** (TSRA)\n- LVEDP **8–12 mmHg** (RV 3–6)\n- RA mean **4–5 mmHg**\n- LVEDV about **120 ml**\n- EF **>60%** in a healthy ventricle",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "StatPearls; TSRA Table 47-2; Klabunde",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the course of the pressure-volume loop.",
+  "a": "Runs **anticlockwise**:\n- **A**: mitral shuts at EDV\n- **A→B**: isovolumetric contraction (vertical rise)\n- **B**: aortic opens; B→C ejection\n- **C**: aortic shuts at ESV; C→D isovolumetric relaxation\n- **D**: mitral opens; D→A filling along EDPVR\n- Width = **stroke volume**; area = **stroke work**",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Klabunde CV Physiology",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the ESPVR and what is Ees?",
+  "a": "- ESPVR: Pes = Ees × (Ves − V0); nearly linear; max pressure at any volume; loop can't cross it\n- **Ees** (slope) = end-systolic elastance, a **relatively load-independent** index of contractility\n- Rises with dobutamine, milrinone, levosimendan; falls with beta-blockers, CCBs, ischaemia\n- V100 rises when contractility falls",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019; Klabunde",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the EDPVR and what makes it steeper?",
+  "a": "- Curved; slope = **chamber stiffness** (reciprocal of compliance)\n- **Steeper**: hypertrophy, fibrosis, ischaemia, oedema\n- **Flatter**: dilated ventricles\n- V30 (volume at 30 mmHg) smaller in restrictive and hypertrophic cardiomyopathy",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019; Klabunde",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is effective arterial elastance and ventricular-arterial coupling?",
+  "a": "- **Ea = Pes ÷ stroke volume**; ∝ TPR × HR; a **load** measure\n- **Ea/Ees** ≈ **0.6** normally (near optimal efficiency)\n- **>1.2 in HFrEF**\n- In HFpEF both rise, ratio about the same",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are pressure-volume area and tau?",
+  "a": "- PVA = stroke work + potential energy; **PVA × HR = total mechanical power**\n- Tau normally **20–30 ms**; **70–100 ms** if relaxation impaired (limits filling at fast rates)\n- dP/dt max is strongly **load-dependent**",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019",
+  "tag": "physiology"
+ },
+ {
+  "q": "How are pressure-volume loops measured invasively?",
+  "a": "- **4–7 F conductance catheter**, 12 electrodes + pressure sensor, tip at LV apex\n- Volume calibrated against imaging, or hypertonic saline + thermodilution SV\n- **Brief IVC occlusion** gives a family of loops; regression through corners gives ESPVR and EDPVR",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "How does the PV loop change with more preload, more afterload and more contractility?",
+  "a": "- **Preload ↑**: EDV up, SV up; ESV rises a little\n- **Afterload ↑**: ESV up, SV down; in HF with maximal EDV, SV falls a lot (reason for arterial dilators)\n- **Contractility ↑**: ESPVR steeper and left; ESV down, SV and EF up\n- Exercise: sympathetic inotropy dominates, ESV falls",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Klabunde CV Physiology",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do aortic stenosis and aortic regurgitation change the PV loop?",
+  "a": "- **AS**: Ea and Ea/Ees rise; **tall domed loop**; ESV up, SV down; after TAVI peak pressure and EDV fall\n- **AR**: isovolumetric contraction shortened; **isovolumetric relaxation disappears**; chronic loops shift right, ESPVR flattens",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do mitral stenosis and mitral regurgitation change the PV loop?",
+  "a": "- **MS**: LV preload falls, pulmonary venous pressure rises; ESPVR and tau preserved\n- **MR**: **isovolumetric contraction shortens or vanishes**; chronic loops shift right, ESPVR flattens, total SV rises",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do HFpEF/restriction and HFrEF appear on the PV loop?",
+  "a": "- **Restriction/HFpEF**: steep EDPVR (small V30); early diastolic suction blunted; incomplete relaxation at fast rates\n- **HFrEF**: ESPVR, EDPVR and loops shift right; **Ea/Ees >1.2**",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Bastos EHJ 2019",
+  "tag": "physiology"
+ },
+ {
+  "q": "How would you answer \"draw me a PV loop\" in the viva, and why use Ees rather than EF?",
+  "a": "- Axes first, then four corners with valve events, then ESPVR and EDPVR; stroke work = area, SV = width\n- **EF depends on preload and afterload**; Ees from a family of loops is **relatively load-independent**\n- MR loses isovolumetric **contraction**; AR loses isovolumetric **relaxation**; stenoses keep both",
+  "sec": "Cardiac cycle, Wiggers diagram and pressure-volume loops",
+  "src": "Klabunde CV Physiology; TSRA ch. 46-47; Bastos EHJ 2019; StatPearls",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the fixed order for reading any pressure trace?",
+  "a": "1. **Set-up**: zero to air, level at phlebostatic axis (4th space, mid-axillary)\n2. **Is it real?** Fast-flush test\n3. **Time against ECG**\n4. Shape\n5. Number at **end-expiration**\n6. Breathing swing\n7. Fit with other traces and patient",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Saugel Crit Care 2020; Lam Cureus 2021; REBEL EM; Monnet 2016 (reviews)",
+  "tag": "viva"
+ },
+ {
+  "q": "What error does a 10 cm transducer height error cause?",
+  "a": "- **7.5 mmHg** (Saugel; Lam gives 7.4)\n- Transducer **too high reads low**; too low reads high",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Saugel 2020; Lam 2021",
+  "tag": "number"
+ },
+ {
+  "q": "What are the landmarks of the arterial waveform and how does it change moving peripherally?",
+  "a": "- Upstroke peak = systolic; **dicrotic notch = aortic valve closure**; trough = diastolic\n- Peripherally: **higher systolic peak**, steeper upstroke, lower diastolic, lower later notch\n- Systolic rises (dorsalis pedis > radial > femoral); diastolic and mean change much less",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "REBEL EM; Saugel 2020; Lam 2021",
+  "tag": "physiology"
+ },
+ {
+  "q": "How common is a radial-to-femoral pressure gradient after bypass, and what is the advice?",
+  "a": "- Gradient (systolic **≥25** and/or mean **≥10 mmHg**) in **34.8%**, lasting ~**54 min**; **48%** if radial <1.8 mm\n- Radial-only patients got more phenylephrine; **avoid a single radial line**\n- Keep upper and lower body lines **12–48 h** after arch surgery",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "RFPG study, abstract only; Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "How is the fast-flush test interpreted?",
+  "a": "Flush at **300 mmHg**; square wave; count oscillations:\n- **1–2**: adequate (Bootsma: 1.5–2 optimal)\n- **>2**: underdamped\n- **None**: overdamped",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "REBEL EM; Bootsma 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What does an underdamped arterial trace look like and what causes it?",
+  "a": "- Systolic **over-read** (by **28.5 ± 15.9 mmHg** average), diastolic under-read, wide pulse pressure, deep notch, extra waves\n- Causes: stiff or long tubing, defective transducer, **catheter whip**\n- Up to **a third** of critically ill patients",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Saugel 2020; Lam 2021; Michard 2024; REBEL EM",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does an overdamped arterial trace look like, and which value should be trusted with a bad line?",
+  "a": "- Systolic **under-read**, diastolic over-read, **slurred upstroke, notch lost**\n- Causes: **air, clot, kink**, loose connection, low bag pressure\n- **Mean** pressure is little affected by either: **treat to the mean** until fixed",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Saugel 2020; Lam 2021; REBEL EM",
+  "tag": "physiology"
+ },
+ {
+  "q": "How accurate is pulse pressure variation in predicting fluid responsiveness?",
+  "a": "- Sensitivity **88%**, specificity **89%**\n- Median threshold **12%**; **9–13% grey zone**",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Monnet, Ann Intensive Care 2016",
+  "tag": "number"
+ },
+ {
+  "q": "What causes false positive and false negative pulse pressure variation?",
+  "a": "- **False +**: spontaneous breathing, arrhythmia, raised abdominal pressure, RV failure\n- **False −**: low Vt or low compliance, **open chest**, HR/RR ratio **<3.6**\n- Usable without limitation in only **17%** of ICU instances",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Monnet 2016; Michard 2015",
+  "tag": "physiology"
+ },
+ {
+  "q": "What alternatives to PPV test fluid responsiveness when it cannot be used?",
+  "a": "- **Tidal volume challenge** to 8 ml/kg: PPV rise **≥3.5%**\n- **Passive leg raise**: output up **≥10%**\n- **End-expiratory occlusion** 15 s: output up **≥5%**",
+  "sec": "Reading pressure traces, part 1: a fixed order, and the arterial line",
+  "src": "Monnet 2016",
+  "tag": "number"
+ },
+ {
+  "q": "How are the RA trace waves timed against the ECG, and where is CVP read?",
+  "a": "- **a** follows P; **c** follows R; **v** follows T\n- Read at the **base of the c wave** just after the R wave (or base of a if no c)\n- Normal **0–10 mmHg** supine",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 1; TSRA ch. 47",
+  "tag": "technique"
+ },
+ {
+  "q": "What RA trace findings indicate AF, AV dissociation and tricuspid regurgitation?",
+  "a": "- **AF**: no a wave; c stands out\n- **Cannon a**: atrium contracts on a shut tricuspid (CHB, VT); can appear on wedge too\n- **TR**: giant v with steep y; v starts early, merges with c and **wipes out x**",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 1",
+  "tag": "physiology"
+ },
+ {
+  "q": "What RA trace findings distinguish constriction/restriction from tamponade?",
+  "a": "- **Constriction, restriction, RV infarction**: tall a and v, **steep x and y**, M or W shape\n- **Tamponade**: high trace, x kept, **y blunted or absent**: the single most useful sign to separate it from constriction\n- **Kussmaul**: RA pressure rises with inspiration (constriction)",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 1; Hsu 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How and where should the wedge pressure be read?",
+  "a": "- Wedge is delayed and damped: its a wave appears **just after the R wave**\n- Read the **base of the a wave**, at **end-expiration**, averaged over **3** readings\n- Hsu: bisect the a wave, **not the large v**",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 1; Hsu 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What does a large v wave on the wedge mean, and how do you tell it from a PA trace?",
+  "a": "- Large v: **MR**, or a stiff small LA; height **does not predict MR severity**\n- Wedge v rises **after** the arterial upstroke and T wave; PA upstroke comes slightly **before** both\n- **Time it; don't judge by height**",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 1; Hsu 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does breathing mode affect where CVP and wedge are read, and what does PEEP do?",
+  "a": "- Unaided: inspiration pulls trace **down**; read the **maximum**\n- Ventilated: inspiration pushes it **up**; read the **minimum**\n- PEEP **≥10 cmH2O** can make CVP and wedge over-read",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Hsu 2022; Bootsma part 1",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you recognise overwedging, and when does wedge differ from LVEDP?",
+  "a": "- Overwedging: trace **above PA diastolic**, rising until deflation, non-pulsatile, or wedge at **<1.5 ml**: **pull back**\n- Wedge ≠ LVEDP in **mitral disease** and with a **stiff atrium**",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 1; Hsu 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "How does thermodilution work and what causes it to over-read or under-read?",
+  "a": "- Cold bolus proximally; thermistor records; Stewart-Hamilton: **smaller area = higher output**\n- **Over-reads**: too little or too warm injectate; shunt\n- **Under-reads**: rapid infusion during bolus; high-flow states\n- **TR**: unreliable either way\n- Continuous CO averages **4–12 min**; ≥**270 s** to register a pacing change",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 2",
+  "tag": "physiology"
+ },
+ {
+  "q": "What determines SvO2 and what step-up suggests a shunt?",
+  "a": "- SvO2 = SaO2 − VO2 ÷ (output × 1.34 × Hb): falls with low output, Hb, SaO2 or high consumption; **a fall needs a cause, not a reflex inotrope**\n- **>75%** may mean L→R shunt\n- Step-up **>6%** cava to PA suggests shunt (Hsu: **8%**)",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 2; Hsu 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is PAPi calculated and what thresholds mark RV failure in shock?",
+  "a": "- PAPi = **(PA systolic − PA diastolic) ÷ RA pressure**\n- PAPi **<1.85** and RA:wedge **>0.8** are **stage C shock** criteria",
+  "sec": "Reading pressure traces, part 2: the CVP, the pulmonary artery catheter and cardiac output",
+  "src": "Bootsma part 2; Hsu 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What are the three transaortic gradients measured in the cath lab?",
+  "a": "- **Peak-to-peak**: LV peak minus aortic peak (different times)\n- **Peak instantaneous**: largest difference at one moment\n- **Mean**: average over ejection (area between curves)\n- Pullback only approximates peak-to-peak; **simultaneous pressures** preferred",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Brito 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is severe AS confirmed invasively and what are the pitfalls?",
+  "a": "- Mean **≥40 mmHg**; average **≥3 beats** in SR, **8–10** if irregular\n- Double-lumen catheter can damp aortic trace and inflate gradient\n- Gorlin area less accurate with slow/fast rates, AR, low output; side of 1.0 cm² changed in **30%** (Yang)",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Brito 2022; Yang 2015",
+  "tag": "number"
+ },
+ {
+  "q": "How does dobutamine distinguish true from pseudo-stenosis in the cath lab?",
+  "a": "- **Pseudostenosis**: output rises, mean stays **<30 mmHg**, area rises\n- **True stenosis**: mean reaches **40**",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Brito 2022",
+  "tag": "decision"
+ },
+ {
+  "q": "How accurate is the wedge-to-LV gradient in mitral stenosis?",
+  "a": "- Wedge-to-LV over-reads direct LA gradient by a mean **3.3 mmHg (53%)**; **2.5 mmHg** after phase correction\n- Vinayakumar (30 pts): about **1.9 mmHg** higher by wedge; wedge acceptable",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Nishimura 1994 (abstract only); Vinayakumar 2016",
+  "tag": "number"
+ },
+ {
+  "q": "What is the Brockenbrough-Braunwald-Morrow sign?",
+  "a": "- After the post-ectopic pause, the stronger beat **narrows a dynamic LVOT**\n- **LV pressure rises** while **aortic systolic and pulse pressure fall**\n- Bauch: gradient **~50 → 118 mmHg**; present after **93%** of ectopics\n- Fixed stenosis: pulse pressure **widens** after the ectopic\n- Up to **75%** of HOCM have no resting gradient",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Bello Cureus 2019; Bauch 2019 (single patient)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What haemodynamic features do constriction and restriction share, and what discriminates them?",
+  "a": "Shared: **high equal diastolic pressures**, dip and plateau, steep y, Kussmaul often\nDiscriminator: **ventricular interdependence**\n- **Constriction**: inspiratory RV systolic up, LV systolic down (**discordant**); wedge-LV diastolic gradient falls **≥5 mmHg**\n- **Restriction**: concordant",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Hsu J Card Fail 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How accurate is the systolic area index for constriction compared with conventional criteria?",
+  "a": "- Systolic area index **>1.1**: **97% sensitive, 100% specific**\n- Conventional criteria each **<75%** accuracy (e.g. LV–RV EDP within 5 mmHg: 46% and 54%)",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Talreja 2008 abstract; per-criterion via Konik 2016 case report",
+  "tag": "number"
+ },
+ {
+  "q": "How does tamponade differ from constriction on haemodynamic traces?",
+  "a": "- **No dip and plateau**\n- **y descent lost**\n- Pulsus paradoxus **>10 mmHg** usual\n- **Kussmaul absent**\n- Diagnosis is clinical and echo; the trace supports it",
+  "sec": "Reading pressure traces, part 3: the catheter laboratory traces a surgeon is shown",
+  "src": "Cardiac 16; Bootsma part 1",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does correct IABP timing look like on a 1:2 trace?",
+  "a": "- Inflation at the dicrotic notch gives a **sharp V**\n- Augmentation upstroke **straight and parallel** to systolic upstroke\n- Augmented diastolic **≥ unassisted systolic peak**\n- Assisted end-diastolic **15–20 mmHg below** unassisted\n- Assisted systolic **~5 mmHg below** unassisted",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "technique"
+ },
+ {
+  "q": "What does early IABP inflation look like and do?",
+  "a": "- Trace: **no V**; augmentation merges with systolic peak\n- Effect: aortic valve shuts early; **LVEDV, LVEDP, wedge rise**; wall stress and O2 demand up; possible regurgitation\n- Fix: **delay inflation to the notch**",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "complication"
+ },
+ {
+  "q": "What does late IABP inflation look like and do?",
+  "a": "- Trace: inflation **after the notch**, no V; augmentation **below unassisted systole**\n- Effect: **less coronary perfusion**\n- Fix: bring inflation forward to the notch",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "complication"
+ },
+ {
+  "q": "What does early IABP deflation look like and do?",
+  "a": "- Trace: sharp drop after augmentation, **U-shaped trough**; assisted end-diastole not lowered by next beat\n- Effect: less coronary perfusion, possible **retrograde coronary and carotid flow**, angina; little afterload reduction\n- Fix: deflate later, at end-diastole",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "complication"
+ },
+ {
+  "q": "What does late IABP deflation look like and do, and which errors are dangerous?",
+  "a": "- Trace: wide augmentation; **assisted end-diastole not below unassisted**; slow assisted upstroke\n- Effect: LV ejects **against the balloon**: afterload and O2 use rise\n- Fix: deflate earlier\n- The two dangerous ones: **early inflation and late deflation**",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you trigger an IABP with irregular rhythm?",
+  "a": "Trigger from **pacing spikes** or the **arterial pressure**, or use a **fixed internal rate**.",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL; TSRA ch. 121",
+  "tag": "technique"
+ },
+ {
+  "q": "What pressure-trace traps can mimic clinical problems?",
+  "a": "- Ringing radial line: hypertensive \"crisis\" may be **artefact**; trust the mean, flush, cuff\n- Low radial after bypass may be a **radial-femoral gradient**\n- Wedge with giant v mimics PA trace; overwedging reads high\n- Thermodilution unreliable in severe TR or shunt\n- Pullback peak-to-peak ≠ echo peak gradient",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "REBEL EM; RFPG; Bootsma; Brito; Monnet; Hsu",
+  "tag": "viva"
+ },
+ {
+  "q": "Your radial line reads 70/40 after coming off bypass. What do you do?",
+  "a": "Check the **femoral or aortic root** pressure **before adding vasoconstrictor**: it may be a radial-to-femoral gradient.",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "viva"
+ },
+ {
+  "q": "\"Why is this wedge 30?\" How do you answer?",
+  "a": "- Is it a **true wedge**: zone 3, a and v present, **below PA diastolic**?\n- Read at **end-expiration** at the **a wave**?\n- Or is it the **peak of a v wave**?",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "viva"
+ },
+ {
+  "q": "\"What has gone wrong with this balloon?\" How do you read the trace?",
+  "a": "1. Find the **notch**\n2. Inflation: **V present?** Augmentation peak high enough?\n3. Deflation: is **assisted end-diastole lower than unassisted**?",
+  "sec": "Reading pressure traces, part 4: the balloon pump trace, traps and viva points",
+  "src": "LITFL IABP troubleshooting 2024; TSRA ch. 121",
+  "tag": "viva"
+ },
+ {
+  "q": "Why does PVR matter in the diagnosis of pulmonary hypertension?",
+  "a": "- PVR = **(mPAP − PAWP) / CO** (Ohm's law)\n- Distinguishes raised mPAP from **high flow** (obesity, anaemia) from raised mPAP from **vascular remodelling**\n- 1 WU = 80 dyn·s·cm⁻⁵",
+  "sec": "Pulmonary vascular resistance threshold of >2 WU in the definition of pulmonary hypertension (Triantafyllou and Maron, Adv Pulm Hypertens 2023)",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (full text, \"point\" side)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How has the haemodynamic definition of PH evolved from 1973 to 2022?",
+  "a": "- **1973 WHO**: mPAP **>25** (expert opinion)\n- **1998**: PVR **>3 WU** added without rationale\n- **2013**: upper normal ~2 WU but threshold kept at 3\n- **2019 6th WSPH**: mPAP **>20**; PVR ≥3 WU\n- **2022 ESC/ERS**: PVR **>2 WU** on outcome data",
+  "sec": "Pulmonary vascular resistance threshold of >2 WU in the definition of pulmonary hypertension (Triantafyllou and Maron, Adv Pulm Hypertens 2023)",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (full text, \"point\" side)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did Kovacs find about normal pulmonary pressures and PVR?",
+  "a": "- Resting mPAP in >1000 healthy people **14 ± 3.3 mmHg**, upper limit **20**\n- PVR **69 ± 28** (<50 y) vs **88 ± 28** dyn·s·cm⁻⁵ (older)\n- Upper limit **135 dyn·s·cm⁻⁵ (~1.7 WU)**",
+  "sec": "Pulmonary vascular resistance threshold of >2 WU in the definition of pulmonary hypertension (Triantafyllou and Maron, Adv Pulm Hypertens 2023)",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (full text, \"point\" side)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the VA-CART study (Maron 2020) show about PVR and mortality?",
+  "a": "- **32,725** RHC patients, mPAP ≥19\n- Mortality rises continuously from PVR **2.0–2.2 WU**\n- PVR ≥2.2 vs <2.2: 1-year mortality **20.5% vs 11.3%**; 5-year **43.5% vs 28.5%**\n- Lowering to 2.2 WU captures an extra **55.9%** of PH patients",
+  "sec": "Pulmonary vascular resistance threshold of >2 WU in the definition of pulmonary hypertension (Triantafyllou and Maron, Adv Pulm Hypertens 2023)",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (full text, \"point\" side)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Xanthouli 2020 and Coghlan 2018 show in systemic sclerosis?",
+  "a": "- **Xanthouli** (208): mPAP >20 with PVR ≥2 vs <2: **7-year survival 54.3% vs 84.2%**\n- **Coghlan**: mPAP 21–24 progressed to frank PH more than <21 (**33.3% vs 22%** at 3 years)",
+  "sec": "Pulmonary vascular resistance threshold of >2 WU in the definition of pulmonary hypertension (Triantafyllou and Maron, Adv Pulm Hypertens 2023)",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (full text, \"point\" side)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the treatment implications of a PVR >2 WU diagnosis?",
+  "a": "- It does **not** mean starting PAH-specific drugs: efficacy and safety not established below **3 WU**\n- EDITA (n=38, ambrisentan, mPAP 21–24): fewer progressed (0 vs 3), PVR −0.70 vs +0.01 WU\n- mPAP 20–25 with PVR 2–3 WU: **monitor closely, refer early** to expert PH centres, consider trials",
+  "sec": "Pulmonary vascular resistance threshold of >2 WU in the definition of pulmonary hypertension (Triantafyllou and Maron, Adv Pulm Hypertens 2023)",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (full text, \"point\" side)",
+  "tag": "decision"
+ },
+ {
+  "q": "What lies at the lower left corner of Koch's triangle between the IVC and coronary sinus?",
+  "a": "The **Eustachian ridge**.\n- Coronary sinus: oval **just below the base** of the triangle\n- Septal tricuspid leaflet: along the **right-hand side**\n- IVC: large oval to the left, **outside** the triangle",
+  "sec": "Koch's triangle: labelled diagram (supplied image)",
+  "src": "User-supplied teaching diagram (labels only)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why can systemic hypotension tip a pressure-loaded RV into ischaemic failure?",
+  "a": "- RV coronary perfusion normally runs in **systole and diastole** while RV pressure is low\n- When RV systolic pressure nears systemic (severe PH), RV perfusion **depends on systemic arterial pressure**",
+  "sec": "Anatomy and haemodynamics: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "physiology"
+ },
+ {
+  "q": "Six hours after AVR+MVR: BP 82/50, HR 118, CVP 21, PA 32/21, wedge 21, CI 1.5, SvO2 49%, drains stopped 90 min ago. Diagnosis and action?",
+  "a": "- **Tamponade**: equalised pressures, low output, drains stopped\n- **TOE only if it causes no delay**, then **back to theatre**\n- **ICU re-sternotomy** if peri-arrest",
+  "sec": "Anatomy and haemodynamics: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "viva"
+ },
+ {
+  "q": "How do the FRCS Atlas and TSRA differ on Laplace and the AV node position?",
+  "a": "- Laplace: Atlas wall stress = (P × r) ÷ **2h**; TSRA tension = (P × r) ÷ **wall thickness**\n- AV node: Atlas \"at the anteroseptal commissure\"; TSRA: **centre of Koch's triangle**, His bundle running toward the anteroseptal commissure",
+  "sec": "Anatomy and haemodynamics: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 45-46 v FRCS Atlas draft",
+  "tag": "anatomy"
+ }
+]

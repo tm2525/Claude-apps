@@ -1,0 +1,835 @@
+[
+ {
+  "q": "What is the preferred arterial access for coronary angiography, and its class?",
+  "a": "Radial (TSRA: 6 Fr sheath in the right radial).\n- ESC 2024 CCS: radial access preferred when ICA is indicated, I A\n- Why: less bleeding, patient comfort; MACE and mortality similar to femoral",
+  "sec": "1. Access and technique",
+  "src": "Cardiac 5; ESC 2024 CCS Rec Table 11; TSRA ch. 52",
+  "tag": "decision"
+ },
+ {
+  "q": "What drugs are given once arterial access is obtained, before engaging the coronaries?",
+  "a": "- Systemic heparin\n- An arterial vasodilator: nitroglycerin, verapamil or nitroprusside",
+  "sec": "1. Access and technique",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe how a coronary ostium is engaged for diagnostic angiography.",
+  "a": "- Standard 0.035 inch guidewire advanced to the aortic root\n- Catheter advanced over the wire into the ascending aorta\n- Wire removed, catheter positioned in the coronary ostium\n- Contrast injected and images recorded",
+  "sec": "1. Access and technique",
+  "src": "TSRA ch. 52",
+  "tag": "technique"
+ },
+ {
+  "q": "Which angiographic lesions go on to pressure-wire assessment (TSRA)?",
+  "a": "- At least 50% narrowing of the left main\n- At least 70% narrowing of other major epicardial arteries\n- Unless ischaemia already documented on outpatient non-invasive testing\n(ESC 2024: intermediate = 40 to 90% non-LM, 40 to 70% LM)",
+  "sec": "1. Access and technique",
+  "src": "Cardiac 5; TSRA ch. 52; ESC 2024 CCS",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline a PCI after a positive pressure-wire result.",
+  "a": "- Further heparin\n- Exchange pressure wire for a 0.014 inch working wire\n- Balloon pre-dilatation, deploy drug-eluting stent, post-dilate with a non-compliant balloon\n- Repeat angiography (IVUS occasionally)\n- Check ACT before sheath removal; radial pressure device or femoral closure device; P2Y12 bolus in recovery",
+  "sec": "1. Access and technique",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "technique"
+ },
+ {
+  "q": "How long is dual antiplatelet therapy after PCI?",
+  "a": "- ESC 2024 CCS: default after CCS PCI (no OAC indication) aspirin + clopidogrel up to 6 months, I A; high bleeding risk (not high ischaemic risk): stop DAPT at 1 to 3 months, I A\n- (TSRA ch. 52: 12 months after ACS; at least 6 months in stable disease)",
+  "sec": "1. Access and technique",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 52",
+  "tag": "drug"
+ },
+ {
+  "q": "Which diagnostic catheters are standard for the left and right coronary arteries?",
+  "a": "- Left: Judkins left 4 (JL4); JL4.5 or JL5 if the ascending aorta is dilated\n- Right: Judkins right 4 (JR4)\n- JR also used for vein grafts and the LIMA\n- Amplatz: the other commonly used family",
+  "sec": "1. Access and technique",
+  "src": "Kesieme et al., Cureus 2024 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you size the Judkins curve to the aorta and the access route?",
+  "a": "- Normal aorta: JL4 (down to 3.5 or up to 4.5 as needed); large aorta JL5\n- RCA: JR4 (3.5 to 5)\n- Right radial: JL about 0.5 cm smaller (JL3.5 for JL4); JR about 1 cm larger (JR5 for JR4)\n- Left radial: conventional curves usually fine\n- Fit the curve to the root seen on the diagnostic run",
+  "sec": "1. Access and technique",
+  "src": "Pavei and Marco, EuroIntervention 2010 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "When would you reach for an Amplatz catheter, and what is the catch?",
+  "a": "- Large aorta needing more support (AL2 to 3)\n- Complex circumflex work: deep, coaxial engagement with strong backup; posterior or anterior take-off\n- Hard-to-cross vein graft to an OM (AL1 to 2)\n- Superior RCA take-off (AL, AR or hockey stick); AL0.75 for the RCA from the radial\n- Catch: more aggressive; handle very gently to avoid vessel dissection",
+  "sec": "1. Access and technique",
+  "src": "Pavei and Marco, EuroIntervention 2010 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which access routes are used for angiography, and how do catheter size and route matter?",
+  "a": "- Femoral and radial mostly; brachial rarely (Kesieme); radial preferred, I A (see access card)\n- 6 Fr allows radial or brachial access and deeper engagement with minimal pressure damping; 7 to 8 Fr damp the pressure\n- Unusual mammary origin: radial access with IMA or JR catheters\n- Inferior RCA take-off: JR, short-tip JR, multipurpose or bypass right",
+  "sec": "1. Access and technique",
+  "src": "Pavei and Marco, EuroIntervention 2010; Kesieme et al., Cureus 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the general rule for cranial versus caudal angulation on the left coronary?",
+  "a": "- Cranial views: LAD and the LAD/diagonal bifurcation\n- Caudal views: circumflex and the proximal vessels\n- Several views always: bifurcations, foreshortening and overlap cause errors in stenosis estimation\n(Conflict: Kesieme 2024's general section says the opposite, against its own view-by-view list; Naber preferred)",
+  "sec": "1. Access and technique",
+  "src": "Naber et al., EuroIntervention 2010; Kesieme et al., Cureus 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Which view best shows the circumflex and obtuse marginals?",
+  "a": "RAO caudal: origin and whole course of the circumflex with its OM branches (and ramus if present); also the distal left main and proximal LAD.",
+  "sec": "1. Access and technique",
+  "src": "Naber et al., EuroIntervention 2010; Kesieme et al., Cureus 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the LAO caudal ('spider') view show?",
+  "a": "The left main and its bifurcation into the proximal LAD and proximal to mid circumflex (and ramus intermedius if present).",
+  "sec": "1. Access and technique",
+  "src": "Kesieme et al., Cureus 2024 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which views show the LAD, diagonals and septals?",
+  "a": "- RAO cranial: left main clearly, mid and distal LAD, diagonals, septal perforators (proximal LAD and circumflex overlap here)\n- LAO cranial: LAD running parallel to the spine with diagonals and septals; good for diagonal ostia\n- LAO cranial also shows the PDA well in left dominance",
+  "sec": "1. Access and technique",
+  "src": "Naber et al., EuroIntervention 2010; Kesieme et al., Cureus 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Which views are used for the right coronary artery?",
+  "a": "- LAO first: ostium, proximal and mid RCA; body as a 'C'\n- RAO: ostium, proximal and mid RCA\n- LAO cranial (or AP cranial): distal RCA and the crux, bifurcation into PDA and posterolateral (PLV) branches",
+  "sec": "1. Access and technique",
+  "src": "Naber et al., EuroIntervention 2010; Kesieme et al., Cureus 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the course and branches of the left main and LAD.",
+  "a": "- Left main: between the pulmonary artery and left atrial appendage; divides into LAD and circumflex\n- LAD: anterior interventricular groove; septal perforators (anterior two thirds of the septum) and diagonals",
+  "sec": "2. Coronary anatomy and dominance",
+  "src": "Cardiac 19 (anatomy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the course and branches of the circumflex and right coronary artery.",
+  "a": "- Circumflex: left AV groove; obtuse marginals; gives the PDA in left dominance\n- RCA: right AV groove; conal, sinus node and acute marginal branches; at the crux the AV node branch, PDA and posterolateral arteries in right dominance",
+  "sec": "2. Coronary anatomy and dominance",
+  "src": "Cardiac 19 (anatomy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What defines coronary dominance, and how common is each pattern?",
+  "a": "The artery that gives the posterior descending artery.\n- Right dominant: 70 to 85%\n- Left dominant (circumflex): 10 to 15%\n(Co-dominance not given in the notes)",
+  "sec": "2. Coronary anatomy and dominance",
+  "src": "Cardiac 19 (anatomy)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why does the posteromedial papillary muscle rupture more often than the anterolateral?",
+  "a": "- Posteromedial: single supply (RCA or circumflex, via the PDA)\n- Anterolateral: dual supply (LAD and circumflex)\n- Posteromedial 75%, anterolateral 25% (TSRA); Atlas draft says 6 to 12 times commoner (conflict, TSRA preferred)",
+  "sec": "2. Coronary anatomy and dominance",
+  "src": "Cardiac 19; Cardiac 5 (TSRA ch. 51; FRCS Atlas correction)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which coronary supplies which wall in the TOE mid-papillary short-axis view?",
+  "a": "- LAD: anterior wall and anterior septum\n- Circumflex: lateral walls\n- RCA: inferior wall and inferior septum (right-dominant heart)",
+  "sec": "2. Coronary anatomy and dominance",
+  "src": "Cardiac 9 (TOE and CT)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is co-dominance, and why does dominance matter to the surgeon?",
+  "a": "- Co-dominant: the PDA comes off both the RCA and the circumflex (right dominant: RCA gives the PDA; left dominant: circumflex)\n- Left dominance is associated with higher long-term MACCE after elective surgical revascularisation\n(Prevalence of co-dominance not given in the source read)",
+  "sec": "2. Coronary anatomy and dominance",
+  "src": "Kesieme et al., Cureus 2024 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What angiographic diameter stenosis is conventionally significant?",
+  "a": "- 70% or more for all vessels except the left main\n- 50% or more for the left main",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; TSRA ch. 50 and 52 (2011 ACCF/AHA)",
+  "tag": "number"
+ },
+ {
+  "q": "What is an 'intermediate' stenosis in ESC 2024 CCS?",
+  "a": "By visual estimate:\n- 40 to 90% diameter stenosis in non-left-main vessels\n- 40 to 70% in the left main",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "How well does visual stenosis severity predict FFR (FAME, PRIME-FFR)?",
+  "a": "Poorly:\n- 31% of 40 to 49% stenoses were significant\n- Only 35% of 50 to 70% were significant\n- 20% of 71 to 90% were not\n- Only >90% predicted significance reliably (96% correct)",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "When may a lesion be treated without pressure-wire assessment?",
+  "a": "- ESC 2024: in very-high-likelihood patients going straight to ICA, stenoses <90% should be judged by pressure assessment, so >=90% may be treated on angiography\n- TSRA: when ischaemia is already documented on non-invasive testing",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 52",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the optimal angiographic cut-offs for a non-significant stenosis, by vessel?",
+  "a": "- Left main: 43%\n- Small vessels: 55%\n- Large arteries: functional assessment threshold 40% diameter stenosis",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "What did adding FFR to angiography do in R3F, POST-IT, RIPCORD and DEFINE-REAL?",
+  "a": "Reclassified the treatment plan in 30 to 50% of patients, without changing the number recommended for revascularisation.",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "On CCTA, what stenosis is obstructive, and what is the pitfall?",
+  "a": "- Obstructive usually >=50% or >=70%\n- Pitfall: many 50 to 69% lesions are not flow-limiting\n- Heavy calcification in older patients favours functional testing",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 9; ESC 2024 CCS",
+  "tag": "classification"
+ },
+ {
+  "q": "Define in-stent restenosis and its frequency.",
+  "a": "- >=50% stenosis within a stent or within 5 mm of its edge\n- ESC 2024: up to 10% of DES within 10 years; presents as CCS (20% as ACS)\n- (TSRA: about 5 to 10% over 5 years with 2nd/3rd generation DES)\n- Treat: ESC prefers DES over drug-coated balloon for in-DES restenosis (I A); TSRA: repeat PCI or CABG",
+  "sec": "3. Grading stenosis severity",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 52",
+  "tag": "number"
+ },
+ {
+  "q": "What is quantitative coronary angiography (QCA) and what does it measure?",
+  "a": "Computer edge detection of the contrast-filled lumen after calibration (isocentre from DICOM, or a catheter of known size, preferably >=6 Fr; about 0.20 mm/pixel).\n- Minimal lumen diameter (MLD)\n- Reference diameter (RD): average diameter of the presumed disease-free vessel\n- % diameter stenosis = (RD - MLD) / RD\n- Lesion length",
+  "sec": "3. Grading stenosis severity",
+  "src": "Suzuki et al., JACVIT QCA consensus 2020 (read in part)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why use QCA rather than eyeballing?",
+  "a": "- Visual grading has large intra- and inter-observer variability: observers agreed on the significance of proximal or mid LAD stenoses in only 65%\n- Objective, reproducible: needed for core-lab trial analysis\n- 3D QCA copes better with eccentric lumens and foreshortening and tracks IVUS and FFR more closely",
+  "sec": "3. Grading stenosis severity",
+  "src": "Suzuki et al., JACVIT QCA consensus 2020 (read in part)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the limitations of QCA?",
+  "a": "- Image quality: poor opacification gives wrong contours; frame choice changes results\n- Bifurcations: single-vessel algorithms inaccurate (dedicated bifurcation algorithms better)\n- Diffuse disease: reference diameter and lesion length underestimated\n- Reads smaller than IVUS and OCT\n- 2D: foreshortening and overlap (3D QCA partly addresses)",
+  "sec": "3. Grading stenosis severity",
+  "src": "Suzuki et al., JACVIT QCA consensus 2020 (read in part)",
+  "tag": "classification"
+ },
+ {
+  "q": "Define acute gain and late lumen loss.",
+  "a": "- Acute gain = post-PCI MLD minus baseline MLD\n- Late lumen loss = post-PCI MLD minus follow-up MLD\n- Late loss is an established stent-efficacy endpoint linked to long-term events (used to compare DES generations)\n- Stent analysis covers the stent plus 5 mm at each edge",
+  "sec": "3. Grading stenosis severity",
+  "src": "Suzuki et al., JACVIT QCA consensus 2020 (read in part)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why are left main and proximal LAD lesions more often FFR-positive, and why does it matter?",
+  "a": "- They supply more myocardium\n- Lower FFR/iFR means proportionally higher risk\n- For a given FFR, a more proximal lesion carries more risk",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How should an intermediate left main stenosis be assessed before revascularisation (ESC 2024)?",
+  "a": "- FFR/iFR should be considered: IIa A\n- IVUS should be considered: IIa B\n- IVUS and OCT predict FFR well, especially in the left main; LM plaque burden predicted long-term death in unrevascularised patients",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "What angiographic features drive prognosis in chronic coronary disease?",
+  "a": "- Number of vessels with >70% stenosis, or a left main stenosis >50% (CASS, ISCHEMIA)\n- In COURAGE and ISCHEMIA only CAD severity, not ischaemia severity, independently predicted death and MI\n- LV function is the strongest predictor of long-term survival",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which CCTA findings are high risk and prompt invasive angiography?",
+  "a": "- Left main >=50%\n- Three-vessel >=70%\n- Two-vessel >=70% including proximal LAD\n- One-vessel proximal LAD >=70% with FFR-CT <=0.8",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 14",
+  "tag": "decision"
+ },
+ {
+  "q": "For which anatomy does revascularisation improve survival when LVEF >35% (ESC 2024)?",
+  "a": "Revascularisation plus GDMT for functionally significant:\n- Left main stenosis: I A\n- Three-vessel disease: I A\n- One- or two-vessel disease involving the proximal LAD (reduce CV death and MI): I B",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 22",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the 2011 ACCF/AHA Class I anatomical indications for CABG?",
+  "a": "- Left main >=50%, or left main equivalent (proximal LAD and one other major coronary artery, as TSRA words it)\n- Significant stenosis in 3 major coronary arteries\n(Significant = >=70% diameter)",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; TSRA ch. 50 (2011 ACCF/AHA)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What defines a true left main bifurcation lesion and why does it matter?",
+  "a": "- Medina 1,1,1 or 0,1,1: both branches >50% narrowed, reference >=2.75 mm\n- Often needs two stents; worse outcomes\n- Distal bifurcation involved in 75% of LM disease\n- 13% have residual ischaemia despite good angiography after LM bifurcation stenting (higher CV mortality)",
+  "sec": "4. Left main and proximal LAD",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the SYNTAX score and when does ESC 2024 recommend it?",
+  "a": "- Angiographic complexity score for left main and multivessel CAD\n- Recommended in multivessel obstructive CAD to assess anatomical complexity: I B",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the limitations of the SYNTAX score?",
+  "a": "- Time-consuming\n- Inter-observer variability (poor core-lab versus operator agreement)\n- Anatomy only: no plaque burden\n- No physiology or clinical variables",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the SYNTAX score set the left main PCI recommendation in ESC 2024?",
+  "a": "- <=22 (low): PCI recommended as an alternative to CABG if it can match completeness, I A\n- 23 to 32 (intermediate): PCI should be considered, IIa A\n- >=33: 2018 was PCI III B; removed in 2024, replaced by 'high surgical risk: PCI may be considered over medical therapy' IIb B\n(Atlas draft calling >=33 Class III in 2024 is wrong)",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; ESC 2024 CCS; FRCS Atlas correction",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did long-term follow-up show for high SYNTAX scores?",
+  "a": "- SYNTAXES 10 years: all-cause death similar overall, higher with PCI if SYNTAX >=33 (HR 1.41; 1.05 to 1.89)\n- LM IPD meta-analysis: trend to higher mortality with PCI if SYNTAX >32 (HR 1.30; 0.92 to 1.84)",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does SYNTAX II add, and how did it perform?",
+  "a": "- Adds clinical variables to the anatomical score\n- Overestimated 4-year mortality in EXCEL\n- SYNTAX II 2020: built on SYNTAXES; 5-year MACE c-index 0.62 (PCI), 0.67 (CABG); no prospective external validation",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why does residual SYNTAX score matter after PCI?",
+  "a": "- SYNTAX PCI arm: higher residual SYNTAX score linked to higher mortality\n- Anatomically incomplete but functionally complete PCI did better than anatomically complete PCI",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "classification"
+ },
+ {
+  "q": "What SYNTAX threshold made CABG Class IIa in the 2011 ACCF/AHA guideline?",
+  "a": "Complex three-vessel CAD with SYNTAX score >22, with or without proximal LAD involvement: IIa.",
+  "sec": "5. SYNTAX score",
+  "src": "Cardiac 5; TSRA ch. 50 (2011 ACCF/AHA)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the major complication rate of diagnostic coronary angiography?",
+  "a": "- Femoral: 0.5 to 2.0% major complications (mainly bleeding needing transfusion)\n- Radial access reduces mortality and major bleeding\n- Radial composite death, MI or stroke about 0.1 to 0.2%",
+  "sec": "6. Complications",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "Which catheter-lab complications need the surgeon, and what is the operation?",
+  "a": "- Coronary perforation or dissection from catheter or wire: theatre; graft beyond the injury plus any other significant lesions seen at angiography\n- STEMI: CABG if PCI cannot be done, disease burden warrants it with immediate theatre, or PCI complication",
+  "sec": "6. Complications",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the frequencies of the main non-surgical PCI complications.",
+  "a": "- Major bleeding within 30 days: 2 to 3% (slightly more with femoral)\n- Periprocedural MI: about 6%\n- Stroke within 30 days: <1% (not affected by radial v femoral)\n- In-stent restenosis: 5 to 10% over 5 years",
+  "sec": "6. Complications",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "number"
+ },
+ {
+  "q": "Periprocedural versus spontaneous MI after PCI: which predicts death?",
+  "a": "- Periprocedural (within 24 h; thought due to distal embolisation): NOT a predictor of later mortality\n- Spontaneous (>=24 h after revascularisation): powerful independent predictor of mortality",
+  "sec": "6. Complications",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "complication"
+ },
+ {
+  "q": "What causes stroke after PCI?",
+  "a": "Thromboembolism from calcium deposits in the aortic root (commonly thought). Under 1% at 30 days; access route does not change it.",
+  "sec": "6. Complications",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "complication"
+ },
+ {
+  "q": "How is stent thrombosis managed?",
+  "a": "- Usually presents as ACS: urgent ICA, then intracoronary imaging\n- Repeat DES for fracture, collapse or edge dissection\n- High-pressure non-compliant balloon for under-expansion or malapposition\n(TSRA: early, back to the catheter lab)",
+  "sec": "6. Complications",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 52",
+  "tag": "decision"
+ },
+ {
+  "q": "What is FFR and how is it measured?",
+  "a": "- Ratio of pressure distal to the lesion (0.014 inch pressure wire) to aortic pressure (catheter tip), transduced simultaneously\n- Measured at maximal hyperaemia\n(TSRA calls it the 'pressure differential' between aorta and coronary; the Pd/Pa label appears in the notes only for the resting index)",
+  "sec": "7. FFR: principle",
+  "src": "Cardiac 5; TSRA ch. 52; ESC 2024 CCS",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which drugs induce hyperaemia for FFR, and what if adenosine is contraindicated?",
+  "a": "- Adenosine or regadenoson (TSRA)\n- Papaverine if adenosine is contraindicated: risk of polymorphic VT (ESC, in the invasive functional testing protocol)",
+  "sec": "7. FFR: principle",
+  "src": "Cardiac 5; TSRA ch. 52; ESC 2024 CCS",
+  "tag": "decision"
+ },
+ {
+  "q": "What is global FFR and its significance?",
+  "a": "- Sum of FFR in the three vessels; normal 3 (1+1+1)\n- Borderline FFR with global FFR <2.72 had higher risk",
+  "sec": "7. FFR: principle",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does an FFR pullback add?",
+  "a": "- Pattern (focal versus diffuse) helps select patients likely to benefit from PCI\n- iFR pullback or QFR mapping predicts post-PCI pressure and changes the plan in about 30%",
+  "sec": "7. FFR: principle",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Write the full FFR equation and explain the usual simplification.",
+  "a": "FFR = (Pd - Pv) / (Pa - Pv) at maximal hyperaemia (Pv = central venous or right atrial pressure).\n- Pv is negligibly low compared with arterial pressure, so FFR = Pd/Pa\n- Toth 2016: adding right atrial pressure not indicated in any circumstances, even heart failure; Peper 2021: raised RA pressure has negligible clinical impact\n(Older: Blows 2007 measured RA routinely; ignoring it reclassified 14% of 62 patients' lesions as insignificant)",
+  "sec": "7. FFR: principle",
+  "src": "Toth, JACC 2016; Peper 2021 (read in part); Blows and Redwood, Heart 2007",
+  "tag": "physiology"
+ },
+ {
+  "q": "Give the adenosine doses and routes for FFR.",
+  "a": "- IV infusion 140 micrograms/kg/min (some use 180); central or peripheral vein: central fluctuates less and peaks faster, no accuracy difference\n- IC bolus: 100 micrograms RCA, 200 micrograms left (>95% of maximal hyperaemia; higher doses add AV block, not benefit)\n- Use IV for ostial lesions, serial lesions, pullbacks and side-hole guides\n(Older: Blows 2007 IC 15 to 20 micrograms RCA, 18 to 24 left)",
+  "sec": "7. FFR: principle",
+  "src": "Toth, JACC 2016; Blows and Redwood, Heart 2007",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the alternatives to adenosine for hyperaemia, with doses?",
+  "a": "- Regadenoson 400 micrograms IV slow bolus over 10 s; may suit COPD\n- Papaverine IC 8 mg RCA, 12 mg left (Blows 2007: 20 mg): not recommended routinely, occasional ventricular arrhythmia\n- Nicorandil 2 mg IC\n- Nitroprusside IC: option in severe obstructive airways or conduction disease (Blows)",
+  "sec": "7. FFR: principle",
+  "src": "Toth, JACC 2016; Peper 2021 (read in part); Blows and Redwood, Heart 2007",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the contraindications to IV adenosine for FFR?",
+  "a": "Relative contraindications:\n- Second- or third-degree AV block\n- Sick sinus syndrome without a pacemaker\n- Prolonged QT\n- Severe hypotension; heart failure\n- Obstructive pulmonary disease\n(No absolute contraindication to FFR measurement itself)",
+  "sec": "7. FFR: principle",
+  "src": "Peper et al., Vasc Health Risk Manag 2021 (read in part)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the drawbacks of adenosine for the patient?",
+  "a": "- Often poorly tolerated despite its short half-life\n- Adverse procedural symptoms 30.8% with FFR versus 3.1% with iFR (DEFINE-FLAIR)\n- AV block, more with higher IC doses\n- Short half-life gives only a brief window of maximal hyperaemia\n(Individual symptoms such as dyspnoea or flushing not listed in the sources read)",
+  "sec": "7. FFR: principle",
+  "src": "Alisiddiq 2023 (read in part); Michail 2020; Toth 2016; Blows and Redwood 2007",
+  "tag": "drug"
+ },
+ {
+  "q": "Why give intracoronary nitrate before an FFR measurement?",
+  "a": "- Full epicardial vasodilatation and no spasm, so epicardial resistance is minimal and the gradient reflects the stenosis alone\n- Toth 2016 table: 200 micrograms IC (one protocol: nitroglycerin 100 micrograms, repeated if the case runs past 30 min)\n- Also mandatory: unfractionated heparin >=50 U/kg",
+  "sec": "7. FFR: principle",
+  "src": "Toth 2016; Peper 2021 (read in part); Casadonte, Int J Cardiol 2018",
+  "tag": "drug"
+ },
+ {
+  "q": "What FFR value defines a haemodynamically significant stenosis, and what class?",
+  "a": "FFR <=0.80.\n- ESC 2024: selective assessment of intermediate stenoses by FFR/iFR to guide revascularisation, I A\n- Evidence: FAME 1, FAME 2, R3F, RIPCORD",
+  "sec": "8. FFR: thresholds and recommendations",
+  "src": "Cardiac 5; ESC 2024 CCS Rec Table 12; TSRA ch. 52",
+  "tag": "number"
+ },
+ {
+  "q": "Which vessels should be interrogated with a pressure wire, and what is the class for routine all-vessel assessment?",
+  "a": "- Routine wire-based assessment of all vessels: **Class III A** (RIPCORD2, FUTURE showed no outcome benefit)\n- Measure **intermediate lesions only**",
+  "sec": "8. FFR: thresholds and recommendations",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the ESC 2024 recommendation on pressure-wire availability at angiography?",
+  "a": "Coronary pressure assessment available and used to assess intermediate non-LM stenoses before revascularisation: I A.",
+  "sec": "8. FFR: thresholds and recommendations",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the role of physiology at the end of PCI?",
+  "a": "- A quarter have residual ischaemia (FFR <0.80 or iFR <=0.89) after angiographically successful PCI; about 80% from focal lesions missed on angiography\n- After further intervention it stays <=0.80 in 18%\n- FFR/iFR/QFR at end of PCI: identify high-risk patients IIa B; find lesions for more PCI IIb B",
+  "sec": "8. FFR: thresholds and recommendations",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the FFR grey zone and how do you handle a value in it?",
+  "a": "0.75 to 0.80 (Pijls: 0.76 to 0.80). Original 1996 cut-off 0.75; FAME used 0.80, taking in the grey zone; 0.80 accepts some overtreatment for less undertreatment.\nIn the grey zone weigh:\n- Typical symptoms, other evidence of ischaemia\n- Pullback: a single large step favours stenting; a diffuse decline argues against\n(Older: Blows 2007 used <0.75; manufacturer advised clinical judgement 0.75 to 0.85)",
+  "sec": "8. FFR: thresholds and recommendations",
+  "src": "Pijls and De Bruyne, Circ J 2016; Alisiddiq 2023 (in part); Blows and Redwood 2007",
+  "tag": "decision"
+ },
+ {
+  "q": "What is iFR and its threshold?",
+  "a": "- Instantaneous wave-free ratio: resting, no hyperaemic drug, measured automatically in the wave-free period of diastole\n- Significant if <=0.89 (ESC 2024 I A with FFR; TSRA)",
+  "sec": "9. iFR and other resting indices",
+  "src": "Cardiac 5; TSRA ch. 52; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What are the two advantages of iFR over FFR (TSRA)?",
+  "a": "- Can assess serial lesions along a single coronary artery\n- Less patient discomfort (no adenosine)",
+  "sec": "9. iFR and other resting indices",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which trials validated iFR, and what did 5-year pooled follow-up show?",
+  "a": "DEFINE-FLAIR and iFR-SWEDEHEART.\n5-year pooled:\n- 2% absolute increase in all-cause death with iFR\n- No more unplanned revascularisation or non-fatal MI\n- Deferral 50% (iFR) v 45% (FFR); iFR-based deferral safe to 5 years\n(TSRA ch. 52, older: outcomes 'equivalent' to FFR)",
+  "sec": "9. iFR and other resting indices",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 52",
+  "tag": "trial"
+ },
+ {
+  "q": "Which other resting indices are accepted, and at what class?",
+  "a": "Resting Pd/Pa, dPR, RFR or angiography-derived vessel FFR as alternatives: IIb C.\n(Their thresholds are not given in the notes.)",
+  "sec": "9. iFR and other resting indices",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the thresholds of the resting (non-hyperaemic) pressure ratios.",
+  "a": "- iFR <=0.89 (chosen to match FFR 0.80)\n- RFR <=0.89 (VALIDATE-RFR)\n- DFR <=0.89 (numerically equivalent to iFR)\n- Resting Pd/Pa <=0.91 (RESOLVE)\n- dPR: mean Pd/Pa over all of diastole, correlates with iFR >0.99; its cut-off is not stated in the sources read",
+  "sec": "9. iFR and other resting indices",
+  "src": "Michail, Open Heart 2020; Alisiddiq 2023 (read in part)",
+  "tag": "number"
+ },
+ {
+  "q": "What are RFR and resting Pd/Pa, and how well are they validated?",
+  "a": "- RFR: lowest Pd/Pa across the whole cardiac cycle (Abbott; DFR is Boston Scientific's diastolic index); VALIDATE-RFR (651 iFR tracings, retrospective): R2 0.985 with iFR, equivalent; no RCT data\n- Resting Pd/Pa: about 80% accuracy against FFR, r 0.97 with iFR; iFR more sensitive to stenosis severity\n- Pd/Pa <=0.91: 2-year MACE 8.7% v 1.5%\n- iFR and FFR discordant in about 20% of borderline lesions, without outcome difference",
+  "sec": "9. iFR and other resting indices",
+  "src": "Michail, Open Heart 2020; Alisiddiq 2023 (read in part)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Where are resting indices least reliable?",
+  "a": "- Drift: an absolute error (mmHg) matters more at small resting gradients\n- Left main and proximal LAD: most iFR-FFR discordance (81% agreement in 91 LM lesions; no long-term LM outcome data)\n- ACS non-culprits: higher resting flow may overstate severity; iFR rises 0.01 to 0.02 by follow-up\n- Aortic stenosis: lower iFR cut-off (0.82 to 0.83) suggested\n- RCA (lower sensitivity), heart rate, myocardial bridging",
+  "sec": "9. iFR and other resting indices",
+  "src": "Michail, Open Heart 2020; Pijls and De Bruyne, Circ J 2016",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is QFR, its threshold and class?",
+  "a": "- Quantitative flow ratio: angiography-derived, wireless\n- Significant if <=0.8\n- ESC 2024: I B to guide revascularisation of intermediate stenoses\n- FAVOR III China: better outcomes than angiography guidance (fewer MI and ischaemia-driven revascularisation)",
+  "sec": "10. Angiography- and CT-derived FFR",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did AQVA show about QFR?",
+  "a": "n = 300: QFR-guided PCI achieved post-PCI QFR >=0.90 in 93.4% v 84.9% (P = .009). DEFINE GPS and P4 are ongoing.",
+  "sec": "10. Angiography- and CT-derived FFR",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is FFR-CT good and bad at, and when is it recommended?",
+  "a": "- Agrees well with invasive FFR; reduces unnecessary ICA\n- Less useful in severe disease\n- Known intermediate (40 to 90%) proximal or mid stenosis on CCTA: FFR-CT IIb B\n- Virtual PCI on FFR-CT changed the plan in 31% of lesions and 45% of patients",
+  "sec": "10. Angiography- and CT-derived FFR",
+  "src": "Cardiac 9; Cardiac 5; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is FFR unreliable in severe aortic stenosis?",
+  "a": "- Coronary flow and FFR are altered by valve disease; reduced coronary flow reserve from hypertrophy and raised wall stress\n- ESC 2024 CCS: FFR/iFR unreliable, especially in AS\n- ESC/EACTS 2025: interpret with caution; functional assessment not well established",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Cardiac 5; Cardiac 9; ESC 2024 CCS; 2025 ESC/EACTS VHD",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the problem with serial lesions in one vessel?",
+  "a": "iFR can assess serial lesions along a single coronary artery, listed by TSRA as an advantage over FFR. The pullback pattern (focal versus diffuse) helps select patients likely to benefit from PCI (ESC 2024).",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Cardiac 5; TSRA ch. 52; ESC 2024 CCS",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does an abnormal FFR with a normal CFR mean?",
+  "a": "- Good outcome to 5 years untreated\n- FFR and CFR concordant normal: excellent prognosis\n- HSR (gradient divided by flow) is a strong diagnostic and prognostic index; CFR, HSR or CFC complementary IIa B",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "What must be weighed alongside a physiology number when deciding on revascularisation?",
+  "a": "- Thresholds must be weighed with **symptoms and non-invasive results** (ESC 2024)\n- Lower values carry proportionally more risk\n- Proximal lesions carry more risk for a given FFR",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "Talk me through setting up a pressure-wire measurement, up to equalisation.",
+  "a": "- Heparin, IC nitrate; zero both transducers to atmosphere, flush all lines\n- Sensor **1 to 2 mm beyond the guide tip**: pressures identical, else equalise (ostial disease: disengage, equalise in the aorta)\n- Wait **20 to 30 s** for air to clear",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Toth, JACC 2016; Pijls and De Bruyne, Circ J 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "After equalisation, how is the pressure wire positioned and the FFR recorded?",
+  "a": "- Advance sensor **>=2 to 3 cm beyond the stenosis** (or to the planned anastomosis site); document position\n- Record >=30 s after contrast, >=10 baseline beats, then hyperaemia\n- Read FFR at the **Pd/Pa nadir**\n- Keep the raw tracings; do not trust the console number alone",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Toth, JACC 2016; Pijls and De Bruyne, Circ J 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you check for drift and what is acceptable?",
+  "a": "- After every measurement pull the sensor back to 1 to 2 mm beyond the guide tip: pressures should match\n- Drift >3 mmHg: re-equalise and repeat (Pijls); Pd/Pa 0.97 to 1.03 commonly accepted\n- FDA allows <5 mmHg/10 min (Pijls: too liberal)\n- Apparent drift can come from the guide: flush 5 to 10 mL saline\n- Matters more for resting indices (hyperaemia increases the gradient 2.5 to 3 times)",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Pijls and De Bruyne 2016; Toth 2016; Casadonte 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "How can the guide catheter falsify an FFR?",
+  "a": "- Wedging or ventricularisation of Pa during hyperaemia: catheter impedes ostial flow, falsely high FFR; watch the aortic waveform, disengage slightly as hyperaemia starts and after an IC bolus\n- Damping from residual contrast (more with 5 Fr): flush with saline; dicrotic notch should be visible\n- Side holes: IC drug escapes and calibration suffers; avoid, or use IV adenosine and disengage\n- Diagnostic catheters discouraged: no reliable aortic waveform",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Toth 2016; Blows and Redwood 2007; Peper 2021 (read in part)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why remove the introducer needle from the Y-connector?",
+  "a": "- A leaking introducer loses adenosine and lowers Pa\n- Remove it for equalisation, measurement and the drift check\n- In for one reading and out for another explains a 5 to 10 mmHg difference\n- Flush IC adenosine with adenosine, not saline or contrast (draw 2 to 3 mL extra for the dead space)",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Toth, JACC 2016; Pijls and De Bruyne, Circ J 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "How do serial lesions distort FFR, and how do you deal with them?",
+  "a": "- A distal lesion reduces flow and the gradient across the proximal one: proximal FFR overestimated\n- A proximal lesion lowers the ratio for the distal one\n- True individual values need coronary wedge pressure\n- In practice: slow pullback under steady IV adenosine (15 to 20 s), marking landmarks; abrupt step = focal, gradual rise = diffuse\n- Side branches can cause steal",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Blows and Redwood, Heart 2007; Toth, JACC 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you assess a left main stenosis with downstream disease?",
+  "a": "- Interrogate the left main only if the sensor can sit in an unobstructed downstream vessel\n- FFR >0.80 in an intermediate left main safely defers CABG\n- Stenoses proximal or distal to a side branch alter its FFR\n- Resting indices: greatest iFR-FFR discordance in left main and proximal LAD",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Blows and Redwood 2007; Peper 2021 (read in part); Michail 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How reliable is FFR in acute MI, for the culprit and for non-culprit vessels?",
+  "a": "- **Culprit: no.** Microvascular debris raises microvascular resistance, so FFR is falsely high and makes little clinical sense\n- **Non-culprit** in multivessel disease: accurate; FFR-guided complete revascularisation in STEMI improves outcomes (timing debated); useful in NSTE-ACS\n- Remote MI: detects residual reversible ischaemia (Blows: 0.75 cut-off held after MI >=6 days)\n- Resting indices may overstate non-culprit lesions in ACS",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Toth 2016; Peper 2021 (in part); Blows and Redwood 2007; Michail 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Name the causes of a falsely reassuring (high) FFR.",
+  "a": "- Submaximal hyperaemia (smaller gradient)\n- Guide wedging, ventricularisation or damping\n- Downstream serial lesion (overestimates the proximal FFR)\n- Acute MI culprit (high microvascular resistance)\n- Aortic stenosis (submaximal hyperaemic response); LVH, diabetes, microvascular disease (cut-off may be too low)\n(Falsely low: accordion effect in tortuous vessels)",
+  "sec": "11. Pressure-wire pitfalls",
+  "src": "Toth 2016; Peper 2021 (in part); Blows and Redwood 2007; Michail 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "What invasive thresholds define coronary microvascular dysfunction?",
+  "a": "- CFR (Doppler or thermodilution) <2.5 (CMD threshold 2.0 to 2.5; thermodilution <2.0 insensitive)\n- IMR >=25 U\n- HMR (Doppler) >2.5 mmHg/cm/s\n- MRR <2.7",
+  "sec": "12. Microvascular disease (ANOCA/INOCA)",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "How is IMR calculated?",
+  "a": "Distal pressure at hyperaemia x hyperaemic mean transit time. Abnormal if >=25 U.",
+  "sec": "12. Microvascular disease (ANOCA/INOCA)",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "physiology"
+ },
+ {
+  "q": "When is invasive coronary functional testing indicated (ESC 2024)?",
+  "a": "Persistent symptoms despite treatment, suspected ANOCA/INOCA (normal or non-obstructive arteries, or intermediate stenoses with normal FFR/iFR), and poor QoL: I B.",
+  "sec": "12. Microvascular disease (ANOCA/INOCA)",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 25",
+  "tag": "decision"
+ },
+ {
+  "q": "How is epicardial spasm distinguished from microvascular spasm on ACh testing?",
+  "a": "- Epicardial: symptoms, ischaemic ECG changes and >=90% lumen reduction\n- Microvascular: symptoms and ECG changes with <90% reduction\n- Pitfall: ACh bradycardia (RCA or dominant circumflex); atropine reverses it",
+  "sec": "12. Microvascular disease (ANOCA/INOCA)",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What did COURAGE show?",
+  "a": "2007: PCI added to optimal medical therapy in stable CAD did not reduce death or non-fatal MI over median 4.6 years. Spurred DES and FFR/iFR-guided PCI.",
+  "sec": "13. Trials",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "trial"
+ },
+ {
+  "q": "What do the notes say about FAME 1 and FAME 2?",
+  "a": "- Cited as the evidence base for FFR <=0.80 (with R3F, RIPCORD); FAME also showed poor visual-FFR correlation\n- TSRA: physiology-guided PCI improved outcomes mainly by reducing urgent revascularisation (reading list: Xaplanteris NEJM 2018, 5-year FFR-guided PCI)\n- Designs and figures not given in the notes",
+  "sec": "13. Trials",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 52",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of FAME 3?",
+  "a": "1,500 patients with three-vessel CAD, no left main; FFR-guided PCI with durable-polymer zotarolimus DES versus CABG.",
+  "sec": "13. Trials",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the 1- and 3-year results of FAME 3?",
+  "a": "- 1 year MACCE: 10.6% PCI v 6.9% CABG; non-inferiority not met\n- 3 years MACCE: 18.6% v 12.5% (HR 1.5)\n- Death, MI or stroke at 3 years: 12.0% v 9.2% (P = .07)\n- MI 7.0% v 4.2%; repeat revascularisation 11.1% v 5.9%\n- SYNTAX <=22: PCI as good as CABG",
+  "sec": "13. Trials",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did FAME 3 show at 5 years?",
+  "a": "- Death, stroke or MI 16% PCI v 14% CABG (HR 1.16; 0.89 to 1.52): no significant difference\n- MI higher with PCI (HR 1.57)\n- Repeat revascularisation 16% v 8%\n- Left main excluded; diabetes and higher complexity still favour CABG",
+  "sec": "13. Trials",
+  "src": "Cardiac archive (FAME 3 five-year, Lancet 2025, confirmed 17 Nov 2026); Cardiac 5 (FRCS Atlas notes)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did NOTION-3 show?",
+  "a": "455 patients with severe symptomatic AS and stable CAD (>=1 stenosis >=90% or FFR <=0.80 in a >=2.5 mm segment): routine PCI reduced death, MI or urgent revascularisation at median 2 years, driven by >=90% lesions; more bleeding.",
+  "sec": "13. Trials",
+  "src": "Cardiac 20; Cardiac 10; 2025 ESC/EACTS VHD",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the TCW trial compare?",
+  "a": "FFR-guided PCI plus TAVI versus SAVR plus CABG: fewer deaths and major bleeds at 12 months, but stopped early, small, low prevalence of complex CAD.",
+  "sec": "13. Trials",
+  "src": "Cardiac 20; Cardiac 4; 2025 ESC/EACTS VHD",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of FAME (FAME 1)?",
+  "a": "- 1,005 patients with multivessel disease: >50% stenoses in at least two of three major vessels\n- Excluded left main, prior CABG, recent STEMI, shock\n- FFR-guided PCI (stent only if FFR <=0.80; n 509) versus angiography-guided PCI (stent every >50% lesion; n 496), DES\n- Primary endpoint: death, MI or repeat revascularisation at 1 year",
+  "sec": "13. Trials",
+  "src": "FAME: Tonino, NEJM 2009 (paper not read; ACC summary page only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the results of FAME (FAME 1)?",
+  "a": "- 1-year MACE 13.2% FFR v 18.3% angiography (P 0.02); death, MI and repeat revascularisation each lower, none significant alone\n- Fewer stents (1.9 v 2.7), less contrast (272 v 302 mL), lower cost, same procedure time\n- About a third of angiographically indicated lesions had FFR >0.80\n- 5-year MACE 28% v 31% (RR 0.91, NS)\n- Post-PCI FFR >=0.92: lowest vessel-related event rate",
+  "sec": "13. Trials",
+  "src": "FAME: Tonino, NEJM 2009 (paper not read; ACC summary page only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of FAME 2, and why did it stop early?",
+  "a": "- Stable CAD suitable for PCI, 1 to 3 vessels; 28 centres\n- At least one stenosis with FFR <=0.80: randomised to FFR-guided PCI (DES) plus best medical therapy (n 447) or best medical therapy alone (n 441)\n- FFR >0.80 in all vessels: medical therapy registry\n- Primary: death, MI or urgent revascularisation at 2 years\n- Stopped January 2012 on DSMB advice: highly significant difference in the primary endpoint",
+  "sec": "13. Trials",
+  "src": "FAME 2: De Bruyne, NEJM 2012 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the main results of FAME 2?",
+  "a": "- Primary endpoint 4.3% PCI v 12.7% medical (HR 0.32, 0.19 to 0.53)\n- Driven by urgent revascularisation 1.6% v 11.1% (HR 0.13); death and MI no different\n- Urgent revascularisation triggered by MI or ischaemic ECG: 0.9% v 5.2%\n- Registry (FFR >0.80): primary endpoint 3.0%: non-significant lesions do well on medical therapy",
+  "sec": "13. Trials",
+  "src": "FAME 2: De Bruyne, NEJM 2012 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did FAME 2 show at 5 years?",
+  "a": "- Primary endpoint 13.9% PCI v 27.0% medical (HR 0.46, 0.34 to 0.63)\n- Urgent revascularisation 6.3% v 21.1% (HR 0.27): the driver\n- Death 5.1% v 5.2%; MI 8.1% v 12.0% (HR 0.66, not significant after correction)\n- 51% of the medical arm had PCI by 5 years\n- Registry 15.7%: similar to the PCI arm",
+  "sec": "13. Trials",
+  "src": "FAME 2 five-year: Xaplanteris, NEJM 2018 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of FAVOR IV-QVAS?",
+  "a": "- 793 patients for elective aortic and/or mitral valve surgery with >=1 major coronary stenosis >=50% (vessel >=1.5 mm); 12 Chinese centres, 2019 to 2024; triple-blind, 1:1\n- Angiography-derived FFR (AngioFFR, QFR-type; registered as QFR-guided): graft only vessels <=0.80\n- versus anatomical: graft every >=50% stenosis\n- Primary: 30-day death, MI, stroke, unplanned revascularisation or new dialysis",
+  "sec": "13. Trials",
+  "src": "FAVOR IV-QVAS: Zhu, Lancet 2026 (abstract only; MI figures from AHA 2025 report)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did FAVOR IV-QVAS show?",
+  "a": "- Concomitant CABG performed in 56% (physiology) v 98% (anatomy)\n- 30-day primary endpoint 7.8% v 13.4% (RR 0.58, 0.38 to 0.89; P 0.011), driven by MI 1.5% v 5.6%\n- 30-day death 2.8% v 4.3%\n- Median 27 months composite 20.7% v 26.8% (HR 0.74, 0.55 to 0.98)\n- Challenges the anatomical approach current guidelines recommend at valve surgery",
+  "sec": "13. Trials",
+  "src": "FAVOR IV-QVAS: Zhu, Lancet 2026 (abstract only; MI figures from AHA 2025 report)",
+  "tag": "trial"
+ },
+ {
+  "q": "When does ESC 2024 recommend IVUS or OCT guidance for PCI?",
+  "a": "Anatomically complex lesions, especially left main stem, true bifurcations and long lesions: I A.",
+  "sec": "14. Intracoronary imaging: IVUS and OCT",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does IVUS check after stent deployment (TSRA)?",
+  "a": "- Areas of ongoing stenosis or kinking in the stented segment\n- Adequate stent expansion\n- Coronary injury proximal or distal to the stent (edge injury)",
+  "sec": "14. Intracoronary imaging: IVUS and OCT",
+  "src": "Cardiac 5; TSRA ch. 52",
+  "tag": "technique"
+ },
+ {
+  "q": "Name the intracoronary imaging trials and results.",
+  "a": "- RENOVATE-COMPLEX-PCI (74% IVUS): cardiac death, TV-MI or TVR at 2 years 7.7% v 12.3% (HR 0.64)\n- OCTOBER (OCT, true bifurcation): 10.1% v 14.1% (HR 0.70)\n- ILUMIEN IV (OCT): target-vessel failure 7.4% v 8.2% (NS); stent thrombosis 0.5% v 1.4%",
+  "sec": "14. Intracoronary imaging: IVUS and OCT",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should a surgeon read a coronary angiogram when planning CABG?",
+  "a": "- Read anatomy, physiology and graftability separately\n- Match targets, territories and conduits\n- Consider competitive flow and prior radial artery access",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac 5 (FRCS Atlas teaching notes; not a guideline)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why does competitive flow matter for graft choice?",
+  "a": "- Technical factors and competitive flow drive early graft failure (progression and degeneration drive late failure)\n- Radial patency (83 to 95% at 5 years) is affected by competitive flow",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac 5; ESC 2024 CCS; TSRA ch. 50",
+  "tag": "decision"
+ },
+ {
+  "q": "What target stenosis suits a radial artery graft?",
+  "a": "A tightly stenosed non-LAD target: over 70%, ideally 90%. It is the best-supported second arterial graft (practice point, not marked as confirmed).",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac archive (practice points)",
+  "tag": "decision"
+ },
+ {
+  "q": "At redo CABG, what do you do with a diseased old vein graft when adding an arterial graft?",
+  "a": "Leave the old vein graft intact if its stenosis is >50% to avoid competitive flow; place the new distal anastomosis on the native vessel.",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac 5; TSRA ch. 50",
+  "tag": "decision"
+ },
+ {
+  "q": "Why does physiology matter for completeness of revascularisation?",
+  "a": "- Functional completeness is what counts: anatomically incomplete but functionally complete PCI did better than anatomically complete PCI (SYNTAX)\n- ESC 2024 revascularisation recommendations refer to 'functionally significant' disease",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why does CABG prevent more spontaneous infarcts than PCI?",
+  "a": "A graft to the mid-vessel protects myocardium beyond any future proximal plaque rupture ('surgical collateralisation'); PCI treats the focal lesion only. (FRCS Atlas draft; not checked against a primary source.)",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac 5 (FRCS Atlas additions; unchecked)",
+  "tag": "physiology"
+ },
+ {
+  "q": "A patient needs aortic valve surgery and has a 60% LAD stenosis: what is the role of FFR in deciding whether to graft?",
+  "a": "- FFR/iFR are unreliable in valve disease, especially AS\n- ESC 2024: CABG recommended with a primary aortic, mitral or tricuspid indication and significant coronary stenosis\n- PCI before TAVI or transcatheter mitral intervention considered if proximal stenosis >70%",
+  "sec": "15. Physiology and the surgeon",
+  "src": "Cardiac 5; ESC 2024 CCS; 2025 ESC/EACTS VHD",
+  "tag": "decision"
+ }
+]

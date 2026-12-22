@@ -1,0 +1,233 @@
+[
+ {
+  "q": "How is heparin resistance defined, and how do the sources differ?",
+  "a": "Sources differ:\n- **EACTS 2024**: ACT under **400 s** after **300 IU/kg**\n- **ISTH SSC 2024**: ACT under **480 s** after **500 U/kg** (abstract only)",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass guideline 9.3; ISTH SSC 2024 (abstract only)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the causes of heparin resistance?",
+  "a": "- Low antithrombin\n- Heparin or LMWH before surgery (**1 to 5 times** the risk)\n- Endocarditis\n- High fibrinogen, thrombocytosis\n- Low albumin, paraprotein\n- Andexanet alfa",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass guideline 9.3; Chen, J Cardiothorac Vasc Anesth 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "The ACT will not come up after heparin. What is your first step, and its limits?",
+  "a": "Step 1: **more heparin**\n- Usual range **300 to 500 U/kg**, up to **600 U/kg** if antithrombin is normal\n- Above about **4.1 U/mL** more heparin adds little to the ACT\n- More heparin means more rebound risk",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass guideline 9.3; Chen, J Cardiothorac Vasc Anesth 2022",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the first treatment for antithrombin deficiency causing heparin resistance, its class and dose?",
+  "a": "Step 2: **antithrombin concentrate**\n- **I B** (bypass guideline), **I A** (blood management guideline)\n- Typical **500 to 1,000 IU**; one series averaged 1,029 IU (14.1 IU/kg)",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass and blood management guidelines (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the role of FFP in heparin resistance, and what does it cost?",
+  "a": "Step 3: FFP if concentrate is unavailable: **IIa C**\n- About **1 IU antithrombin per mL**, so 500 mL gives about 500 IU; 500 to 1,000 mL may be needed\n- Costs: volume, TRALI, delay",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass and blood management guidelines (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When all measures fail to raise the ACT, what are the remaining options?",
+  "a": "- Step 4, accept a lower ACT (described, not a guideline recommendation; a senior decision): coated or minimally invasive circuits at about **250 to 300 s**; fixed-dose heparin with heparin-level monitoring\n- Step 5, another route: **off-pump surgery or MiECC** (bypass guideline 9.3.1); bivalirudin is described for heparin resistance",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass and blood management guidelines (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the recommendation on routine antithrombin to reduce bleeding?",
+  "a": "Do not: **III B** (425-patient RCT, no benefit)",
+  "sec": "Heparin resistance: the ACT will not come up",
+  "src": "EACTS 2024 bypass and blood management guidelines (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is thrombocytopenia scored in the 4Ts score?",
+  "a": "- **2**: fall over 50% and nadir 20 or more\n- **1**: fall 30 to 50%, or nadir 10 to 19\n- **0**: fall under 30%, or nadir under 10",
+  "sec": "HIT: is it likely? The 4Ts score",
+  "src": "Lo, J Thromb Haemost 2006 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the timing of the platelet fall scored in the 4Ts score?",
+  "a": "- **2**: clear onset day 5 to 10; or within 1 day with heparin in the last 30 days\n- **1**: day 5 to 10 but unclear; after day 10; or within 1 day with heparin 30 to 100 days ago\n- **0**: before day 4 with no recent heparin",
+  "sec": "HIT: is it likely? The 4Ts score",
+  "src": "Lo, J Thromb Haemost 2006 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are thrombosis and other causes of thrombocytopenia scored in the 4Ts score?",
+  "a": "Thrombosis or sequelae:\n- **2**: new proven thrombosis, skin necrosis, systemic reaction to IV bolus\n- **1**: progressive/recurrent thrombosis, skin lesions, suspected thrombosis\n- **0**: none\nOther cause: **2** none apparent; **1** possible; **0** definite",
+  "sec": "HIT: is it likely? The 4Ts score",
+  "src": "Lo, J Thromb Haemost 2006 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the 4Ts bands, the HIT antibody rate in each, and the ASH 2018 action?",
+  "a": "- **0 to 3, low**: 1 of 64 (1.6%); no test, no empirical treatment (strong)\n- **4 to 5, intermediate**: 8 of 28 (28.6%); stop heparin, non-heparin drug, immunoassay\n- **6 to 8, high**: 8 of 8; stop heparin, therapeutic non-heparin drug, immunoassay\n(Hamilton series, 100 patients)",
+  "sec": "HIT: is it likely? The 4Ts score",
+  "src": "Lo 2006; Cuker, ASH 2018 HIT guideline (PMC full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the diagnostic value of a low versus a high 4Ts score?",
+  "a": "- A low score **rules HIT out**; a high score **does not rule it in**\n- Greifswald series: 0 of 55 (low), 11 of 139 (intermediate), 9 of 42 (high)",
+  "sec": "HIT: is it likely? The 4Ts score",
+  "src": "Lo 2006; Cuker, ASH 2018 HIT guideline (PMC full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Which HIT probability scores does EACTS 2024 prefer after cardiac surgery, and what are the tests?",
+  "a": "- **HIT Expert Probability** or **Lillo-Le Louët** score (**I B**); neither score's own paper was read\n- Tests: PF4/heparin **immunoassay first**, then a **functional assay** (serotonin release, HIPA)",
+  "sec": "HIT: is it likely? The 4Ts score",
+  "src": "EACTS/EACTAIC 2024 blood management guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the phases of HIT, by platelets and assays, and the plan for surgery in each?",
+  "a": "- **Acute**: platelets low, functional +, immunoassay +: delay if it can wait\n- **Subacute A**: recovered, functional +, immuno +: as acute\n- **Subacute B**: recovered, functional −, immuno +: heparin for the operation only\n- **Remote**: recovered, both negative: heparin for the operation only",
+  "sec": "HIT and the patient who needs cardiac surgery",
+  "src": "Cuker, ASH 2018 HIT guideline, Table 1",
+  "tag": "classification"
+ },
+ {
+  "q": "A patient in acute or subacute A HIT needs cardiac surgery that cannot wait. What are the anticoagulant options?",
+  "a": "- **Bivalirudin**: first line, **IIa B** (EACTS 2024)\n- Heparin after **plasma exchange**: ASH option (conditional, low certainty); 24 patients, mixed outcomes\n- Heparin with a potent antiplatelet: prostacyclin analogue or tirofiban (ASH); cangrelor in 3 patients; less favoured\n- **Argatroban** with significant renal dysfunction: **IIb C**",
+  "sec": "HIT and the patient who needs cardiac surgery",
+  "src": "ASH 2018; EACTS 2024 bypass guideline Rec Table 39",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is heparin with a potent antiplatelet less favoured in acute HIT surgery?",
+  "a": "The antibody effect returns as the antiplatelet drug wears off.",
+  "sec": "HIT and the patient who needs cardiac surgery",
+  "src": "ASH 2018; EACTS 2024 bypass guideline Rec Table 39",
+  "tag": "decision"
+ },
+ {
+  "q": "How is heparin used in subacute B or remote HIT for cardiac surgery?",
+  "a": "- Intraoperative heparin rather than a non-heparin drug, plasma exchange or antiplatelet (ASH, conditional, very low certainty)\n- 39 patients, 6 studies: no new thrombosis, 1 recurrent HIT, 1 severe bleed\n- Heparin limited to **the operation itself**: none before or after; non-heparin anticoagulant if needed (BSH 2012, 1B; now superseded)",
+  "sec": "HIT and the patient who needs cardiac surgery",
+  "src": "ASH 2018; BSH 2012 (superseded by 2024 edition, full text not read)",
+  "tag": "decision"
+ },
+ {
+  "q": "After intraoperative heparin in a patient with previous HIT, what must you watch for?",
+  "a": "- Keep counting platelets: **delayed-onset HIT** reported **5 to 10 days** after intraoperative heparin\n- EACTS 2024 words the wait as functional assays negative, typically **100 days**\n- No trial compares the options; IVIG: no ASH 2018 recommendation",
+  "sec": "HIT and the patient who needs cardiac surgery",
+  "src": "ASH 2018; EACTS 2024 bypass guideline 9.3.3",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the bivalirudin dosing for cardiopulmonary bypass?",
+  "a": "- Bolus **1 mg/kg**\n- Infusion **2.5 mg/kg/h**\n- **50 mg** in the pump prime\n- Target plasma level **12 to 15 µg/mL** (not measurable at the bedside)",
+  "sec": "Bivalirudin on bypass",
+  "src": "EACTS 2024 bypass guideline 9.3.3",
+  "tag": "drug"
+ },
+ {
+  "q": "How is bivalirudin anticoagulation monitored on bypass?",
+  "a": "- **Ecarin clotting time** preferred but rarely available\n- ACT **2.5 times baseline**, typically over **300 s**\n- The ACT follows the level only in the low range",
+  "sec": "Bivalirudin on bypass",
+  "src": "EACTS 2024 bypass guideline 9.3.3",
+  "tag": "number"
+ },
+ {
+  "q": "Why does stagnant blood clot on bivalirudin bypass, and how do you prevent it?",
+  "a": "- Recirculate closed shunts every **15 to 20 min** (guideline)\n- Blood cardioplegia at least every **15 min** (Veale)\n- Separate cardiotomy suction or process stagnant reservoir blood\n- Cell saver on **citrate**, not heparin\n- No heparin-coated circuit in HIT",
+  "sec": "Bivalirudin on bypass",
+  "src": "EACTS 2024 bypass guideline 9.3.3; Veale, J Extra Corpor Technol 2005",
+  "tag": "technique"
+ },
+ {
+  "q": "How does renal function affect bivalirudin dosing?",
+  "a": "- Clearance down **20%** at eGFR 30 to 59, **60%** at 10 to 29, **80%** on dialysis\n- **Same bolus, lower rate**\n- Ultrafiltration removes it",
+  "sec": "Bivalirudin on bypass",
+  "src": "EACTS 2024 bypass guideline 9.3.3; Veale, J Extra Corpor Technol 2005",
+  "tag": "drug"
+ },
+ {
+  "q": "How is bivalirudin stopped at the end of bypass?",
+  "a": "- **No reversal agent**; half-life about **25 min**\n- One protocol stops about **15 min before the end of bypass**, closure about 1 h later\n- If the circuit is kept recirculating: 50 mg into the circuit then 50 mg/h (Veale)",
+  "sec": "Bivalirudin on bypass",
+  "src": "EACTS 2024 bypass guideline 9.3.3; Veale, J Extra Corpor Technol 2005",
+  "tag": "drug"
+ },
+ {
+  "q": "How is bleeding on bivalirudin after bypass managed?",
+  "a": "Ultrafiltration, haemodialysis, and factor VIIa with blood products may be considered: **IIb C**",
+  "sec": "Bivalirudin on bypass",
+  "src": "STS/SCA/AmSECT 2018 anticoagulation guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did EVOLUTION-ON and CHOOSE-ON show for bivalirudin on bypass?",
+  "a": "- **EVOLUTION-ON** (no HIT; 101 bival v 49 heparin): success no different; 2-h loss 238 v 160 mL; 24-h loss 793 v 668 mL (p 0.15)\n- **CHOOSE-ON** (HIT or antibodies; 49, one arm): success 94% day 7, 86% day 30; 24-h loss 998 mL; 84% transfused\n- Success = no death, Q-wave MI, stroke or repeat revascularisation",
+  "sec": "Bivalirudin on bypass",
+  "src": "EVOLUTION-ON and CHOOSE-ON (abstracts only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the three types of protamine reaction?",
+  "a": "- **Type I**: hypotension; fast injection, histamine; mild isolated fall in BP\n- **Type II**: anaphylactic/anaphylactoid: IIA true anaphylaxis (IgE), IIB early anaphylactoid, IIC delayed anaphylactoid; may include non-cardiac pulmonary oedema\n- **Type III**: catastrophic pulmonary vasoconstriction",
+  "sec": "Protamine reactions: three types, one drill",
+  "src": "Levy, J Thromb Haemost 2023; TSRA ch. 49 (Horrow 1985 not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the mechanism and haemodynamic picture of a type III protamine reaction.",
+  "a": "- Mechanism: complement, thromboxane; IgG likely (Levy)\n- Picture: **PA pressure up, RV dilates, LV empty, pressure falls**",
+  "sec": "Protamine reactions: three types, one drill",
+  "src": "Levy, J Thromb Haemost 2023; TSRA ch. 49 (Horrow 1985 not read)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the risk factors for protamine reactions?",
+  "a": "- **Protamine-containing insulin**: best supported\n- Vasectomy and fish allergy: weak evidence (Levy 2023)",
+  "sec": "Protamine reactions: three types, one drill",
+  "src": "Levy, J Thromb Haemost 2023; TSRA ch. 49 (Horrow 1985 not read)",
+  "tag": "complication"
+ },
+ {
+  "q": "Talk me through the immediate drill for a protamine reaction.",
+  "a": "- **Stop the protamine** and say it aloud; stopping and restarting bypass may be lifesaving (**I C**)\n- Support the circulation: fluid (aortic cannula still in), vasopressor, calcium; adrenaline for anaphylaxis or shock\n- Not recovering: **full-dose heparin, back on bypass**; VA-ECMO if refractory. This is why the circuit is kept ready (I C)",
+  "sec": "Protamine reactions: three types, one drill",
+  "src": "Levy 2023; STS/SCA/AmSECT 2018; TSRA ch. 49",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a type II protamine reaction treated, compared with type III?",
+  "a": "- **Type II**: treat as anaphylaxis: adrenaline; antihistamine and steroid; salbutamol for bronchospasm\n- **Type III**: inotrope (adrenaline, milrinone); **inhaled nitric oxide** (40 ppm start in a case report) or prostacyclin",
+  "sec": "Protamine reactions: three types, one drill",
+  "src": "Levy 2023; STS/SCA/AmSECT 2018; TSRA ch. 49",
+  "tag": "drug"
+ },
+ {
+  "q": "After a protamine reaction, what happens about further protamine?",
+  "a": "- More protamine: a **team decision**; there is **no consensus**\n- Next time consider an alternative such as **bivalirudin**\n- A test dose is often given (TSRA ch. 49)",
+  "sec": "Protamine reactions: three types, one drill",
+  "src": "Levy 2023; STS/SCA/AmSECT 2018; TSRA ch. 49",
+  "tag": "decision"
+ },
+ {
+  "q": "Which BSH HIT guideline is current, and what is the status of the 2012 grades quoted in the notes?",
+  "a": "- **BSH third edition** (published 28 December 2023; BSH review 19 April 2024) supersedes the 2012 second edition\n- Full text not reached: read the 2012 grade as \"second edition 2012, superseded\"\n- Third edition adds functional assays for diagnosis, when to use DOACs, and the role of IVIG and plasma exchange, including spontaneous HIT",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "BSH HIT guideline 3rd ed. (landing page only, full text not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the AATS 2026 HIT consensus and what has been reported from it?",
+  "a": "- Chatterjee, JTCVS 2026: 32 recommendations in five domains; the only cardiac-surgery-specific HIT document\n- Reported (news only): HIT in about **1%** of cardiac operations\n- **Biphasic** platelet fall (recovery by about day 4, second fall days 5 to 7) should prompt 4Ts, stopping heparin, antibody testing\n- Immunoassay false-positive **60 to 80%** after cardiac surgery: test and treat more selectively",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "AATS 2026 HIT consensus (abstract and news article only; not class-graded)",
+  "tag": "guideline"
+ }
+]

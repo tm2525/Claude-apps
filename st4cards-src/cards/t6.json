@@ -1,0 +1,618 @@
+[
+{
+"q": "What stair-climb threshold and lung function tiers do the course slides use compared with the older notes?",
+"a": "- **Stair climb:** slides **12 m**; older ERS/ESTS and ACCP threshold was **22 m** (Thoracic day tab now uses 12 m)\n- **Tiers:** slides (2025 scheme): exercise test from **40–59%**, formal testing **<40%**; older notes 30–60% and <30%",
+"sec": "Where the slides and these notes differ",
+"src": "Course slide deck 'From lung nodule to resection' (figures not independently checked)",
+"tag": "number"
+},
+{
+"q": "What local recurrence and hazard ratio figures for JCOG0802 are quoted, and which is correct?",
+"a": "- Local recurrence: slides **11.2% vs 5.8%**; notes **10.5% vs 5.4%** (2022 Lancet; slides may be longer follow-up)\n- HR: **0.663 (0.474–0.927)** is the 2022 primary analysis; the slide's **0.864** is the ten-year data, no longer significant – \"superior\"/\"new standard\" overstates it",
+"sec": "Where the slides and these notes differ",
+"src": "Course slides vs JCOG0802 Lancet 2022 (confirmed)",
+"tag": "trial"
+},
+{
+"q": "How do the CheckMate 816 hazard ratios differ between the slides and the notes?",
+"a": "Different analyses/endpoints:\n- EFS: slides **HR 0.68 at five years**; notes **HR 0.63** at first analysis\n- By PD-L1: slides ≥1% HR 0.51, <1% HR 0.89; notes 0.41 and 0.85 (EFS, first analysis)",
+"sec": "Where the slides and these notes differ",
+"src": "Course slides vs notes",
+"tag": "trial"
+},
+{
+"q": "How do the slides and notes differ on SABR for central tumours and the stage eligible?",
+"a": "- Slides: **5 fractions** for central and ultracentral; ultracentral = within 2 cm of airway\n- Notes: central (within 2 cm) **60 Gy in 8 fractions**; ultracentral = **abutting the airway**, usually not SABR (UK Consortium practice matches notes)\n- Stage: slides T1–T2a; NICE allows **up to T2b (5 cm)**",
+"sec": "Where the slides and these notes differ",
+"src": "Course slides vs notes; UK SABR Consortium",
+"tag": "decision"
+},
+{
+"q": "How should STARS/ROSEL, negative EBUS, and alectinib after resection be presented given slide-note differences?",
+"a": "- **STARS/ROSEL:** slides say comparable survival; notes: **underpowered, 58 patients** – same data, different emphasis\n- **Negative EBUS:** routine confirmatory mediastinoscopy no (MEDIASTrial); selective for a still-suspicious mediastinum yes\n- **ALINA:** alectinib **replaces** chemotherapy in the trial (not after 4 cycles)",
+"sec": "Where the slides and these notes differ",
+"src": "Course slides vs notes",
+"tag": "trial"
+},
+{
+"q": "What did SABR-COMET, RTOG 0236 and Intergroup 0139 show?",
+"a": "- **SABR-COMET:** 5-year survival **42.3% vs 17.7%** (Palma 2020, abstract)\n- **RTOG 0236:** 3-year primary tumour control **97.6%**, local control 90.6%, survival 55.8% (Timmerman 2010, abstract)\n- **Intergroup 0139:** PFS better with surgery HR **0.77**; OS not, HR 0.87; lobectomy better than pneumonectomy (exploratory); TSRA ch. 9 pneumonectomy mortality 25%",
+"sec": "Sources",
+"src": "Abstracts checked 3 Dec 2026; TSRA ch. 9",
+"tag": "trial"
+},
+{
+"q": "What did CheckMate 816 show?",
+"a": "Neoadjuvant nivolumab + chemo (NEJM 2022; survival 2025):\n- pCR **24.0% vs 2.2%**\n- EFS HR **0.63** at first analysis\n- 5-year survival **65.4% vs 55.0%**, HR **0.72**",
+"sec": "Research, 2021 to 2026",
+"src": "NEJM 2022/2025; confirmed 17 Nov 2026",
+"tag": "trial"
+},
+{
+"q": "What did KEYNOTE-671 and AEGEAN show?",
+"a": "- **KEYNOTE-671** (perioperative pembrolizumab): pCR **18.1% vs 4.0%**; EFS HR **0.59**; 36-month survival 71% vs 64%, HR **0.72**\n- **AEGEAN** (perioperative durvalumab, 802 pts): pCR **17.2% vs 4.3%**; EFS HR **0.68** (0.53–0.88)",
+"sec": "Research, 2021 to 2026",
+"src": "NEJM 2023; Lancet 2024",
+"tag": "trial"
+},
+{
+"q": "What did CheckMate 77T, NADIM II and Neotorch show?",
+"a": "- **CheckMate 77T** (perioperative nivolumab, 461): pCR **25.3% vs 4.7%**; EFS HR **0.58**; stage III HR **0.51**, stage II 0.81\n- **NADIM II** (stage III, phase II): pCR **37% vs 7%**\n- **Neotorch** (toripalimab, JAMA 2024): pCR **24.8% vs 1.0%**",
+"sec": "Research, 2021 to 2026",
+"src": "NEJM 2024; NEJM 2023; JAMA 2024",
+"tag": "trial"
+},
+{
+"q": "What did CALGB 140503 show?",
+"a": "Sublobar vs lobar, **697** patients, **≤2 cm**, nodes negative on frozen section:\n- DFS HR **1.01** (90% CI 0.83–1.24), **non-inferior**\n- 5-year survival **80.3% vs 78.9%**",
+"sec": "Research, 2021 to 2026",
+"src": "NEJM 2023",
+"tag": "trial"
+},
+{
+"q": "What did JCOG0802 show at five and ten years?",
+"a": "Segmentectomy vs lobectomy, **1,106** patients (Lancet 2022):\n- 5-year survival **94.3% vs 91.1%**, HR **0.663** (0.474–0.927)\n- 10-year (2025): **3.8-point** advantage persisted but no longer significant; investigators' conclusion that lobectomy remains standard strongly disputed",
+"sec": "Research, 2021 to 2026",
+"src": "Lancet 2022; CTSNet report of 10-year results",
+"tag": "trial"
+},
+{
+"q": "What did ADAURA, ALINA and LAURA show?",
+"a": "- **ADAURA** (adjuvant osimertinib, EGFR): survival HR **0.49** (0.34–0.70); 88% vs 78% from slides, not in ESMO\n- **ALINA** (adjuvant alectinib vs chemo, ALK): DFS HR **0.24** (0.13–0.43); survival not reported\n- **LAURA** (osimertinib after CRT, unresectable III EGFR): PFS **39.1 vs 5.6 months**, HR **0.16**",
+"sec": "Research, 2021 to 2026",
+"src": "Confirmed 24 Nov 2026 from ESMO 2025 full text (88/78% slides only)",
+"tag": "trial"
+},
+{
+"q": "What did IMpower010 and PEARLS show for adjuvant immunotherapy?",
+"a": "- **IMpower010** (atezolizumab): DFS HR **0.66** in stage II–IIIA PD-L1 ≥1%; survival HR 0.71 at ≥1%, **0.43 at ≥50%**\n- **PEARLS** (pembrolizumab): DFS HR **0.76** overall; HR 0.82, **not significant at PD-L1 ≥50%**",
+"sec": "Research, 2021 to 2026",
+"src": "Lancet 2021; Lancet Oncol 2022",
+"tag": "trial"
+},
+{
+"q": "What did MEDIASTrial show?",
+"a": "Omitting confirmatory mediastinoscopy after negative endosonography:\n- Unforeseen N2 **8.8% vs 7.7%**, **non-inferior**\n- No difference in 2-year survival",
+"sec": "Research, 2021 to 2026",
+"src": "J Clin Oncol 2023",
+"tag": "trial"
+},
+{
+"q": "What did VIOLET and Lung ART show?",
+"a": "- **VIOLET** (VATS vs open lobectomy): same oncological results, less pain, better physical function at 5 weeks, shorter stay, fewer readmissions; more prolonged air leak and bleeding (not clinically relevant)\n- **Lung ART** (PORT for N2): 3-year DFS **47% vs 44%**, HR 0.86 (NS); mediastinal relapse **14% vs 28%**; late cardiopulmonary toxicity **11% vs 5%**",
+"sec": "Research, 2021 to 2026",
+"src": "NEJM Evid 2022; Lancet Oncol 2022; confirmed via ESMO 2025",
+"tag": "trial"
+},
+{
+"q": "What did the revised STARS study show?",
+"a": "SABR vs matched VATS lobectomy, 80 patients:\n- 3-year survival **91% in both**\n- 5-year **87% vs 84%**, HR 0.86 (0.45–1.65)",
+"sec": "Research, 2021 to 2026",
+"src": "Revised STARS abstract, Chang et al., Lancet Oncol 2021 (checked 25 Nov 2026)",
+"tag": "trial"
+},
+{
+"q": "What are the overall lessons of the perioperative immunotherapy trials of 2021 to 2026?",
+"a": "- About **4 in 5** reach surgery after chemo-IO (816: 83% vs 75%; 671: 82% vs 79%; AEGEAN 81% both; 77T 78% vs 77%)\n- pCR clusters at **17–25%** with IO vs **2–5%** without\n- Benefit concentrates in **stage III**\n- Adjuvant-only IO has the weakest, least consistent signal",
+"sec": "Research, 2021 to 2026",
+"src": "ST4 notes synthesis of trials above",
+"tag": "viva"
+},
+{
+"q": "How should segmentectomy for tumours of 2 cm or less be presented at MDT?",
+"a": "Supported by **two RCTs** at five to seven years (JCOG0802, CALGB 140503), but the ten-year JCOG0802 data have reopened the argument. Present as **an option with long-term uncertainty**, not as settled.",
+"sec": "Research, 2021 to 2026",
+"src": "ST4 notes synthesis",
+"tag": "viva"
+},
+{
+"q": "What does NICE NG122 say about the extent of resection for early lung cancer?",
+"a": "- **Lobectomy** for fit patients; more extensive surgery only for clear margins\n- Stage I–IIA (T1a–T2b N0): if lobectomy declined/contraindicated, offer **SABR or sublobar resection**\n- NG122 predates JCOG0802 and CALGB 140503 and has **not adopted segmentectomy** as standard",
+"sec": "Guideline update",
+"src": "NICE NG122 (last updated March 2024), opened 17 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What fitness assessment does NICE NG122 recommend before lung resection?",
+"a": "- Thoracoscore; spirometry and TLCO for all; functional segment count\n- Good function: shuttle walk **>400 m**, VO₂ max **>15 ml/kg/min** (lower than the 20 in ERS/ESTS)\n- Offer curative treatment **below 30%** ppo function if patient accepts risk",
+"sec": "Guideline update",
+"src": "NICE NG122, opened 17 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What does NICE NG122 say about nodal staging and stage IIIA N2?",
+"a": "- Hilar and mediastinal sampling or en bloc resection in **every** curative operation\n- EBUS/EUS for staging; surgical staging when negative but suspicion high\n- IIIA N2: consider **chemoradiotherapy with surgery**; operate **3–5 weeks** after CRT",
+"sec": "Guideline update",
+"src": "NICE NG122, opened 17 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "Which NICE technology appraisals cover perioperative systemic therapy in NSCLC?",
+"a": "- Neoadjuvant **nivolumab + chemo** for tumours **≥4 cm or node-positive**\n- Perioperative **pembrolizumab**\n- Perioperative **durvalumab**\n- Adjuvant **osimertinib** for EGFR (stopped at **3 years**)\n- Adjuvant **alectinib** for ALK, stage IB (≥4 cm) to IIIA",
+"sec": "Guideline update",
+"src": "NICE TAs, opened 17 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What are the BTS 2015 pulmonary nodule thresholds?",
+"a": "- **<5 mm or 80 mm³:** no follow-up\n- **5 to <8 mm:** surveillance\n- **≥8 mm or 300 mm³:** Brock, then Herder\n- Volumetry preferred\n- Doubling-time bands at **400 and 600 days**",
+"sec": "Guideline update",
+"src": "BTS 2015, search excerpt only",
+"tag": "guideline"
+},
+{
+"q": "What does the ERS/ESTS 2025 fitness guideline define as normal, moderate and high risk?",
+"a": "- ppo TLCO **≥60%** normal; **40–59%** moderate; **<40%** high risk\n- Re-measure after induction therapy\n- One field test (6MWT, shuttle, stair climb or BODE)\n- **VE/VCO₂ slope** added to exercise algorithm\n- Frailty, nutrition, prehabilitation included\n- Exact VO₂ and stair-climb cut-offs not confirmed",
+"sec": "Guideline update",
+"src": "ERS/ESTS 2025; categories confirmed, cut-offs not",
+"tag": "guideline"
+},
+{
+"q": "What did the ESTS 2014 mediastinal staging guideline recommend and how has it been challenged?",
+"a": "- **Endosonography first**\n- Confirmatory mediastinoscopy after a negative result except where the mediastinum is normal on PET-CT\n- Now challenged by **MEDIASTrial**",
+"sec": "Guideline update",
+"src": "ESTS 2014, search excerpt",
+"tag": "guideline"
+},
+{
+"q": "What does the AATS 2023 early-stage NSCLC consensus recommend?",
+"a": "- Lobectomy standard; anatomical sublobar acceptable for low nodal-risk tumours\n- At least **three mediastinal and one hilar** station\n- Neoadjuvant chemo-IO preferred for operable stage II–III without EGFR/ALK\n- **No routine radiotherapy** for unexpected N2",
+"sec": "Guideline update",
+"src": "AATS 2023 consensus, opened",
+"tag": "guideline"
+},
+{
+"q": "What do the STS guidelines on oligometastatic NSCLC and pulmonary metastasectomy say?",
+"a": "- **STS 2025 oligometastatic:** supports resection of the primary as local consolidative therapy in selected stage IV (summary only)\n- **STS 2019 metastasectomy:** best with **≤3 metastases**; minimally invasive preferred; **pneumonectomy discouraged**",
+"sec": "Guideline update",
+"src": "STS 2025 (summary only); STS 2019 (opened)",
+"tag": "guideline"
+},
+{
+"q": "What changed with IASLC TNM 9 and what is the status of the EACTS/ESTS ground-glass guideline?",
+"a": "- **TNM 9** (from Jan 2025): N2a and N2b, M1c1 and M1c2; T1 N1 → **IIA**, T1 N2a → **IIB**, T2 N2b → **IIIB**\n- EACTS/ESTS guideline for pure GGO and part-solid nodules exists, dated **2023** (not 2022), EJCTS 64(4):ezad222 – abstract only, no thresholds\n- EACTS empyema 2015: VATS first for stage II–III",
+"sec": "Guideline update",
+"src": "TNM 9 search excerpt; EACTS abstract (corrected 15 Dec 2026)",
+"tag": "classification"
+},
+{
+"q": "What does the ERS/ESTS 2025 fitness guideline cover?",
+"a": "Brunelli; replaces the **2009** guideline. Four evidence-graded and seven narrative questions: DLCO, ppoFEV1 and ppoDLCO, field tests, CPET, risk scores, frailty and nutrition, extent of resection, prehabilitation, age and comorbidity; a new algorithm.",
+"sec": "ESTS guidelines",
+"src": "ERS/ESTS 2025 (Eur Respir J 66:2500156); scope confirmed, recommendations not opened",
+"tag": "guideline"
+},
+{
+"q": "What does the 2026 ERS/ESGE/ESTS endosonography guideline recommend?",
+"a": "- Endosonography **over mediastinoscopy** for mediastinal tissue staging\n- **Systematic** sampling over targeted\n- **Combined EBUS + EUS** preferred to EBUS alone\n- Tissue staging for suspicious nodes, or tumours not FDG-avid, **>3 cm** or central",
+"sec": "ESTS guidelines",
+"src": "ERS/ESGE/ESTS 2026, Eur Respir J 68:2600097 (full text checked 3 Dec 2026)",
+"tag": "guideline"
+},
+{
+"q": "What does the 2024 ERS/EACTS/ESTS spontaneous pneumothorax guideline recommend?",
+"a": "24 recommendations:\n- Conservative care for minimally symptomatic stable primary (conditional)\n- **Needle aspiration over chest drain (strong)**\n- Ambulatory management (conditional)\n- Early surgery if recurrence prevention is the priority (conditional)\n- **Autologous blood patch** for persistent leak in secondary (conditional)\n- No recommendation on endobronchial valves, suction or type of pleurodesis",
+"sec": "ESTS guidelines",
+"src": "ERS/EACTS/ESTS 2024, Eur Respir J 63:2300797 (abstract)",
+"tag": "guideline"
+},
+{
+"q": "What does the ESTS 2006 intraoperative lymph node staging guideline require?",
+"a": "Lardinois 2006:\n- Systematic nodal dissection for all resections\n- **At least three mediastinal stations, always including station 7**, plus hilar and intrapulmonary nodes\n- Lobe-specific dissection acceptable for **peripheral squamous T1** if hilar and interlobar nodes negative on frozen section",
+"sec": "ESTS guidelines",
+"src": "Lardinois, EJCTS 2006;30:787 (abstract checked 25 Nov 2026)",
+"tag": "guideline"
+},
+{
+"q": "What are the key items of the ERAS/ESTS 2019 lung surgery guideline?",
+"a": "45 items, including:\n- Prehabilitation, carbohydrate loading, no routine sedative premedication\n- VATS for early-stage disease; regional analgesia\n- **Single drain, no routine suction**; digital drainage\n- Drain removal at up to **450 ml/day** of serous fluid\n- Early mobilisation; mechanical + pharmacological thromboprophylaxis",
+"sec": "ESTS guidelines",
+"src": "Batchelor, EJCTS 2019;55:91 (full text checked 25 Nov 2026)",
+"tag": "guideline"
+},
+{
+"q": "What do the ESTS/AATS 2022 VTE prophylaxis recommendations for thoracic surgery say?",
+"a": "- Pharmacological prophylaxis for cancer resections\n- **Extended prophylaxis 28–35 days** for moderate or high risk\n- All conditional, mostly low certainty",
+"sec": "ESTS guidelines",
+"src": "ESTS/AATS 2022 via 2024 European peri-operative VTE guideline (checked 25 Nov 2026)",
+"tag": "guideline"
+},
+{
+"q": "What does the 2020 European mesothelioma guideline say about surgery and how has MARS 2 changed things?",
+"a": "- Opitz 2020: **no formal recommendation** on radical surgery; if done, highly selected patients, usually **extended pleurectomy decortication** rather than EPP, centres of excellence, ideally within trials\n- Written before **MARS 2**, which showed **harm** from surgery; UK practice follows the trial",
+"sec": "ESTS guidelines",
+"src": "Opitz, EJCTS 2020;58:1 (full text checked 25 Nov 2026)",
+"tag": "guideline"
+},
+{
+"q": "What do the ERS/EACTS 2018 malignant effusion and ERS/ESTS 2023 pleural infection statements say?",
+"a": "- **Effusion (Bibby 2018):** unclear whether poudrage beats slurry; talc and IPC both highly effective; IPC shortens stay but more adverse events long term; trapped lung: IPC often helps, evidence lacking\n- **Infection (Bedawi 2023):** small-bore image-guided tube first; **MIST-2** enzyme therapy early with concurrent surgical consultation; RAPID validated but not yet for clinical decisions",
+"sec": "ESTS guidelines",
+"src": "Bibby ERJ 2018 (manuscript); Bedawi ERJ 2023 (abstract); checked 25 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What are the ESTS unit accreditation and structure standards?",
+"a": "- Composite performance score: TLCO before surgery, invasive staging in cN2, adequate nodal staging + risk-adjusted morbidity/mortality (EuroLung1 and 2)\n- Accreditation: **≥150 anatomical resections** over 3 years, site audit, certificate for 3 years\n- Standard unit **>150 (±50)** major procedures/year; high-specialisation **>300 (±50)**; ≥2 thoracic surgeons",
+"sec": "ESTS guidelines",
+"src": "Brunelli, J Thorac Dis 2018; Brunelli, EJCTS 2014 (checked 3 Dec 2026)",
+"tag": "number"
+},
+{
+"q": "How do the European thoracic guidelines differ from UK practice?",
+"a": "- **Staging:** NICE and ESTS agree who needs tissue; NICE no longer asks for confirmatory mediastinoscopy after adequate negative endosonography in most\n- **Pneumothorax:** European goes further, surgery at first episode if wanted\n- **Fitness:** BTS 2010 tripartite (Thoracoscore, cardiac risk, dyspnoea) vs ERS/ESTS physiological algorithm – quote both\n- **Mesothelioma:** European out of date since MARS 2",
+"sec": "ESTS guidelines",
+"src": "ST4 notes comparison",
+"tag": "viva"
+},
+{
+"q": "How should a suspected soft tissue sarcoma be referred, imaged and biopsied (UK 2024)?",
+"a": "- Specialist regional sarcoma MDT **before surgery**; formal link to thoracic team\n- **MRI** for limb/trunk; **CT** for retroperitoneal and intrathoracic\n- CT chest before definitive treatment in most, all intermediate/high grade\n- Percutaneous **core needle biopsy** standard; may under-grade\n- Median size **>9 cm**; 4,295/year in England",
+"sec": "UK guidelines for soft tissue sarcoma (Hayes et al, 2024)",
+"src": "Hayes et al., Br J Cancer 2025;132:11 (PDF supplied)",
+"tag": "guideline"
+},
+{
+"q": "What are the surgical principles and R classification for soft tissue sarcoma?",
+"a": "- **En bloc excision with a margin** by a trained sarcoma surgeon\n- R0 none at margin; R1 microscopic at inked margin; R2 gross residual\n- **Planned** close margin on a preserved critical structure + RT: low local recurrence, differs from unplanned R1\n- Unplanned excision: re-excise the bed if feasible\n- Borderline, large, high grade: consider neoadjuvant RT or chemo",
+"sec": "UK guidelines for soft tissue sarcoma (Hayes et al, 2024)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "technique"
+},
+{
+"q": "When is radiotherapy given for soft tissue sarcoma and at what dose?",
+"a": "- With surgery for most **intermediate and high grade**\n- Omit for completely resected low grade and small superficial high grade with wide margins\n- Post-op **60–66 Gy** in 1.8–2 Gy fractions\n- IMRiS: fibrosis at 2 y **11.8%** after IMRT vs historical **30%** (check grade wording)",
+"sec": "UK guidelines for soft tissue sarcoma (Hayes et al, 2024)",
+"src": "Hayes et al., Br J Cancer 2025 (pre-op dose not captured)",
+"tag": "number"
+},
+{
+"q": "What is the follow-up schedule after soft tissue sarcoma treatment?",
+"a": "- **Intermediate/high grade:** every 3–4 months for 2–3 y, twice yearly to 5 y, then yearly to 8–10 y\n- **Low grade:** 6-monthly for 5 y, then yearly ≥10 y\n- Content: symptoms, local exam, **routine CXR**; CT if CXR abnormal\n- Unfit for metastasectomy/systemic treatment: surveillance has little purpose",
+"sec": "UK guidelines for soft tissue sarcoma (Hayes et al, 2024)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "guideline"
+},
+{
+"q": "What factors guide pulmonary metastasectomy for sarcoma, and what is first-line systemic therapy?",
+"a": "- Selection: disease-free interval, no other metastases, number per lung, growth and evolution\n- Alternatives: RFA/MWA, SABR\n- Oligometastases case by case; limited survival data (**III, B**)\n- First line: **single-agent doxorubicin (I, A)**; + ifosfamide for higher response; + dacarbazine in leiomyosarcoma\n- Viva: selection factors, **not proof of benefit**",
+"sec": "UK guidelines for soft tissue sarcoma (Hayes et al, 2024)",
+"src": "Hayes et al., Br J Cancer 2025",
+"tag": "decision"
+},
+{
+"q": "What were the detailed results of CALGB 140503 from its abstract?",
+"a": "697 pts, ≤2 cm, node-negative in theatre; sublobar 340 vs lobectomy 357; median FU 7 y:\n- DFS HR **1.01**; 5-y DFS **63.6% vs 64.1%**\n- OS **80.3% vs 78.9%** (HR 0.95)\n- No difference in recurrence\n- FEV1 only **2 points** better at 6 months",
+"sec": "Read from the PDFs you sent",
+"src": "Altorki, NEJM 2023;388:489 (abstract only)",
+"tag": "trial"
+},
+{
+"q": "What were the detailed CheckMate 816 results from its abstract?",
+"a": "Stage IB–IIIA; 3 cycles nivolumab + platinum vs chemo:\n- Median EFS **31.6 vs 20.8 months** (HR 0.63)\n- pCR **24.0% vs 2.2%**\n- Surgery reached **83.2% vs 75.4%**\n- Grade 3–4 events 33.5% vs 36.9%\n- OS not significant at first interim (HR 0.57)",
+"sec": "Read from the PDFs you sent",
+"src": "Forde, NEJM 2022;386:1973 (abstract only)",
+"tag": "trial"
+},
+{
+"q": "What did NETT show, and who benefits most from lung volume reduction surgery?",
+"a": "1,218 with severe emphysema:\n- Overall mortality same (0.11/person-year; RR 1.01)\n- Exercise +10 W at 24 months: **15% vs 3%**\n- **Upper-lobe + low exercise capacity:** mortality lower (RR **0.47**)\n- Non-upper-lobe + high exercise: higher (RR **2.06**)\n- High-risk subgroup (140) excluded; usually FEV1 ≤20% with homogeneous emphysema or TLCO ≤20% (memory, not checked)",
+"sec": "Read from the PDFs you sent",
+"src": "NETT, NEJM 2003;348:2059 (abstract); high-risk definition from memory",
+"tag": "trial"
+},
+{
+"q": "When can a patient go straight to surgery without invasive mediastinal staging (ESTS 2014)?",
+"a": "Only if **all three** hold:\n- No suspect node on CT or PET\n- Tumour **≤3 cm**\n- **Outer third** of the lung\n\nPET/PET-CT for all. Enlarged or PET-positive nodes: endosonography first, then VAM if negative.",
+"sec": "Read from the PDFs you sent",
+"src": "De Leyn, EJCTS 2014;45:787",
+"tag": "guideline"
+},
+{
+"q": "When is invasive staging indicated despite a normal mediastinum (ESTS 2014), and why?",
+"a": "- **Indicated:** central tumour or suspect N1\n- **May be considered:** tumour >3 cm, mainly adenocarcinoma with high uptake\n- PET-CT NPV **92–94%** at ≤3 cm, **85–89%** above; 30% of CT N1 had pN2/N3 in one series\n- Mediastinoscopy may add nothing after well-performed negative endosonography of ≥3 stations if prevalence **<35%**",
+"sec": "Read from the PDFs you sent",
+"src": "De Leyn, EJCTS 2014;45:787",
+"tag": "guideline"
+},
+{
+"q": "How are enlarged PET-positive station 5 and 6 nodes staged?",
+"a": "They need a different approach: **left VATS, left anterior mediastinotomy or extended cervical mediastinoscopy**.",
+"sec": "Read from the PDFs you sent",
+"src": "De Leyn, EJCTS 2014 (full text checked 25 Nov 2026)",
+"tag": "technique"
+},
+{
+"q": "What is the IASLC 9th edition R classification?",
+"a": "- **R0:** complete resection\n- **R(un):** uncertain – no residual tumour but falls short of complete criteria (insufficient node assessment, involved highest node removed)\n- **R1:** microscopic tumour at margin\n- **R2:** gross tumour left, including unresected involved nodes\n\nConsistent survival separation between complete, uncertain and incomplete.",
+"sec": "Read from the PDFs you sent",
+"src": "Detterbeck, J Thorac Oncol 2024;19:1052 (abstract/recommendations)",
+"tag": "classification"
+},
+{
+"q": "What changed in NICE NG122 in February 2026?",
+"a": "A minor change without new evidence review:\n- **1.2.12:** single-gene testing → comprehensive **NGS panels** via genomic hubs [2019, amended 2026]\n- TA links added to section 1.6 (perioperative drugs)\n- General principles removed; 1.1 now only a lung CNS at all stages (1.1.1)\n- **Nothing on surgery, staging or fitness changed**; cover still reads 8 March 2024",
+"sec": "NICE NG122 currency check: what the February 2026 update changed",
+"src": "NICE NG122 web pages and PDF, read 21 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What do NICE NG122 recommendations 1.5.1 to 1.5.5 say about surgery?",
+"a": "- **1.5.1:** lobectomy, open or thoracoscopic, for fit patients\n- **1.5.2:** more extensive resection only for clear margins\n- **1.5.3:** hilar + mediastinal sampling or en bloc for all\n- **1.5.4:** chest wall T3 – complete resection, extrapleural or en bloc\n- **1.5.5:** T1a–T2b N0 M0, lobectomy declined/contraindicated → SABR or sublobar",
+"sec": "NICE NG122 currency check: what the February 2026 update changed",
+"src": "NICE NG122 (2019 text, unchanged in 2026)",
+"tag": "guideline"
+},
+{
+"q": "What do NICE NG122 fitness and smoking recommendations say?",
+"a": "- Thoracoscore-type global risk (1.4.1)\n- **No surgery within 30 days of MI** (1.4.2)\n- ppoFEV1/ppoTLCO **<30%** still offered curative treatment if risk accepted (1.4.12)\n- Shuttle walk **>400 m** (1.4.13); VO2 max **>15 ml/kg/min** (1.4.14)\n- Smoking: warn, advise stopping, **do not delay surgery** to allow stopping (1.3.1–1.3.3)",
+"sec": "NICE NG122 currency check: what the February 2026 update changed",
+"src": "NICE NG122, read 21 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "How would you summarise NICE NG122's position in a viva?",
+"a": "\"NG122 dates from 2019. Its 2026 edit was administrative, so it still names **lobectomy as standard** and still allows **surgical staging after a negative EBUS**. The 2026 European endosonography guideline has moved on the second; **JCOG0802 and CALGB 140503** challenge the first.\"\n\nResearch recs: IO after multimodality; SABR vs surgery; contrast brain CT; PCI vs MRI in ES-SCLC.",
+"sec": "NICE NG122 currency check: what the February 2026 update changed",
+"src": "NICE NG122, read 21 Nov 2026",
+"tag": "viva"
+},
+{
+"q": "What does NICE NG122 recommend for palliative airway and effusion management?",
+"a": "- Palliative RT for those who cannot have curative treatment (1.13.1)\n- Major airway involvement: monitor so obstruction treated early (1.14.1)\n- Impending obstruction: EBRT and/or debulking or stenting (1.14.2); rapid access to interventional team (1.14.3)\n- Effusion: drain for symptoms; **talc pleurodesis** if lasting relief (1.15.1–2); IPCs are in BTS, not NG122",
+"sec": "NICE NG122: palliative interventions, supportive care and follow-up",
+"src": "NICE NG122 sections 1.13–1.19, read 21 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What does NICE NG122 recommend for breathlessness, cough, hoarseness and SVC obstruction?",
+"a": "- Breathlessness: non-drug measures by nurse/physio/OT-led group (1.15.3–4)\n- Cough: **opioid** such as codeine or morphine (1.15.5)\n- Hoarseness from RLN palsy: **refer to ENT** (1.15.6)\n- SVCO: chemo + RT by stage and PS (1.15.7); **stent** for immediate relief or after failure (1.15.8)",
+"sec": "NICE NG122: palliative interventions, supportive care and follow-up",
+"src": "NICE NG122, read 21 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What does NICE NG122 recommend for brain and bone metastases and for follow-up?",
+"a": "- Symptomatic brain mets: **dexamethasone**, lowest effective dose (1.16.1); then NG99\n- Bone pain uncontrolled: **single-fraction RT** (1.17.1); denosumab option (TA265)\n- First specialist follow-up **within 6 weeks** of finishing treatment (1.19.1)\n- CNS-led protocol follow-up if life expectancy **>3 months** (1.19.2)",
+"sec": "NICE NG122: palliative interventions, supportive care and follow-up",
+"src": "NICE NG122, read 21 Nov 2026",
+"tag": "guideline"
+},
+{
+"q": "What is the ESMO 2025 early and locally advanced NSCLC guideline and its scope?",
+"a": "Zer et al., **Ann Oncol 2025;36(11):1245**. Replaces the 2017 guideline and its eUpdates (2021). Covers diagnosis, staging, risk, treatment and follow-up; algorithms for resectable and unresectable disease; biomarkers (EGFR, ALK, PD-L1); neoadjuvant IO ± chemo; adjuvant targeted therapy and IO.",
+"sec": "ESMO 2025 early and locally advanced NSCLC guideline: status in these notes",
+"src": "ESMO 2025 bibliographic record/abstract (full text later read, see below)",
+"tag": "guideline"
+},
+{
+"q": "What did the superseded ESMO 2021 eUpdate recommend for adjuvant therapy and PORT, and what replaced it?",
+"a": "2021 (superseded):\n- Adjuvant chemo stage IIB–III **[I, A]**; consider IIA >4 cm [II, B]; cisplatin [I, A], carboplatin [IV, B]\n- Osimertinib IB–IIIA EGFR [I, A]\n- PORT not after complete resection incl. N2 **[I, E]**; consider after R1 [IV, B]\n- Durvalumab 1–42 days after CRT [I, A]\n\nCurrent: ESMO 2025 (Zer et al.).",
+"sec": "ESMO 2025 early and locally advanced NSCLC guideline: status in these notes",
+"src": "ESMO 2021 eUpdate (Remon), read in full on esmo.org; superseded",
+"tag": "guideline"
+},
+{
+"q": "What are the current UK and ESMO mesothelioma guideline positions?",
+"a": "- **BTS 2018** (current UK): **no EPP (B)**; no EPD outside a trial (D); talc or IPC (A)\n- **ESMO 2022** (Popat): allows macroscopic complete resection in selected patients [III, C]; nivolumab + ipilimumab first line [I, A]\n- **NICE TA818:** nivo + ipi, ECOG 0–1, any histology, up to 2 years\n- TA1125 pembrolizumab + chemo: terminated\n- **MARS 2** (2024) supports BTS against ESMO on resection",
+"sec": "Guideline register update: mesothelioma documents and the ESMO 2025 NSCLC guideline",
+"src": "BTS Thorax 2018; ESMO Ann Oncol 2022; NICE TA818; MARS 2 Lancet Respir Med 2024",
+"tag": "guideline"
+},
+{
+"q": "What does the 2026 ERS/ESGE/ESTS endosonography guideline add beyond staging?",
+"a": "- Literature to April 2025, GRADE\n- Supported for **restaging after induction therapy**, central tumours next to airway/oesophagus, and the **left adrenal**\n- Simulation training advised\n- EBUS samples suitable for **PD-L1**",
+"sec": "Guideline currency check, November 2026: thoracic documents from 2025 and 2026",
+"src": "ESTS news page; full text checked 3 Dec 2026",
+"tag": "guideline"
+},
+{
+"q": "Which new thoracic guidelines appeared in 2025–2026 and which were searched for but not found?",
+"a": "- **New:** EACTS consensus on lung volume reduction (2026, not opened); EACTS consensus on civil aviation after cardiothoracic surgery (title only); Wahidi endobronchial valve consensus (Respiration 2026, read)\n- **Not found:** no new ESTS-only guideline; no new BTS thoracic surgical guideline (pleural 2023 current); no IASLC beyond TNM 9; no new NICE lung guideline",
+"sec": "Guideline currency check, November 2026: thoracic documents from 2025 and 2026",
+"src": "EJCTS guidelines page etc., checked 24 Nov 2026 (not exhaustive)",
+"tag": "guideline"
+},
+{
+"q": "What does NICE TA1127 approve and how is the choice between perioperative immunotherapy drugs made?",
+"a": "- TA1127 (4 Feb 2026): **nivolumab + platinum chemo** before surgery, then nivolumab alone after\n- Resectable NSCLC **≥4 cm or node positive**; no EGFR/ALK; **no PD-L1 threshold**\n- Neoadjuvant 12 weeks; adjuvant 1 year\n- Choose the **least expensive suitable** option of nivolumab, pembrolizumab (TA1017) or durvalumab (TA1030)",
+"sec": "Currency check, 24 November 2026: perioperative nivolumab (TA1127) and lung cancer screening across the UK",
+"src": "NICE TA1127 PDF via summarising extract",
+"tag": "guideline"
+},
+{
+"q": "What is the status of lung cancer screening in each UK nation?",
+"a": "- **England:** national targeted programme (UK NSC 2022); >3.3 million invited, >800,000 scanned, **10,678 cancers**, >3/4 at stage 1–2\n- **Wales:** rollout decided June 2025; first invitations ~2028\n- **Scotland:** LUNGSCOT ended 2023; implementation planned, no date\n- **NI:** no programme; LUNG SHOT modelling\n- Full coverage \"by 2030\"",
+"sec": "Currency check, 24 November 2026: perioperative nivolumab (TA1127) and lung cancer screening across the UK",
+"src": "CRUK page (data to May 2026); NHS England news May 2026 (summarising extract)",
+"tag": "number"
+},
+{
+"q": "How is the ESMO 2025 NSCLC guideline graded and ordered?",
+"a": "- Levels of evidence **I–V**, grades **A–E** (adapted from Dykewicz 2001 / Gross 1994)\n- Ungraded = standard practice\n- Options ordered by level and grade, then **ESMO-MCBS v2.0**, then alphabetically; ESCAT for genomic targets\n- 18 authors incl. thoracic surgeon; updates via Express Updates or Living Guidelines",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025;36:1245 (read in full)",
+"tag": "guideline"
+},
+{
+"q": "What does ESMO 2025 recommend on screening, brain imaging and mediastinal staging?",
+"a": "- **Screening:** LDCT age 55–74, >30 pack-years, quit <15 years **[I, A]**\n- **Brain MRI** for stage II–III **[III, A]** (NICE: none stage I asymptomatic, contrast CT II, MRI III)\n- **Mediastinum:** endosonography for abnormal nodes **[I, A]**; mediastinoscopy optional",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025 (read in full)",
+"tag": "guideline"
+},
+{
+"q": "What does ESMO 2025 recommend on extent of resection and nodal dissection, and how does NICE differ?",
+"a": "- **Sublobar** for peripheral ≤2 cm, N0 on CT/PET **[I, A]**; pure GGO [III, B]\n- Lobectomy for solid >2 cm [II, B]; **anatomical over wedge [I, A]**\n- Nodes: **3 mediastinal + 3 hilar** stations [III, A]; at least 6 incl. subcarinal\n- NICE: lobectomy for the fit; sublobar only if lobectomy declined/contraindicated – UK and European guidance now differ",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025; NICE NG122",
+"tag": "guideline"
+},
+{
+"q": "What does ESMO 2025 recommend on surgical approach, fitness and inoperable stage I?",
+"a": "- **VATS or RATS** for stage I–II **[I, A]**; stage III by experience [V, C]\n- Fitness: ppo **≥60%** proceed; **<30%** VO2 max; VO2 max **<10** → sublobar or non-surgical [all IV, A]\n- Inoperable stage I: **SBRT [II, A]**; salvage surgery after SBRT [IV, B]",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025",
+"tag": "guideline"
+},
+{
+"q": "What does ESMO 2025 recommend for perioperative systemic therapy?",
+"a": "- **Neoadjuvant/perioperative chemo-IO** for stage II–III wild type **[I, A]**, five regimens – first choice\n- Adjuvant chemo only if not eligible for chemo-IO: cisplatin [I, A]; carboplatin [II, B]\n- Adjuvant IO: atezolizumab (PD-L1 ≥1%, after cisplatin) or pembrolizumab, 1 year [I, A]\n- EGFR: **osimertinib 3 years** IB–IIIA [I, A]; after CRT [I, A]\n- ALK: **alectinib 2 years** II–IIIA [I, A]",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025",
+"tag": "guideline"
+},
+{
+"q": "What does ESMO 2025 say about PORT and stage III, and how has it changed since 2021?",
+"a": "- **PORT:** not after R0 even with extracapsular spread **[I, D]** (2021: [I, E]); may give **60 Gy in 30** after R1 **[III, C]** (2021: [IV, B])\n- **Stage III N2:** MDT decides surgery-based or concurrent CRT [V, A]\n- **Unresectable III:** concurrent CRT 60 Gy [I, A]; durvalumab within 42 days [I, A]; also after sequential CRT [III, B] (new)",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025; ESMO 2021 eUpdate",
+"tag": "guideline"
+},
+{
+"q": "What are the ESMO 2025 surveillance recommendations after curative treatment of NSCLC?",
+"a": "- Surveillance for complications, recurrence, new primary **[I, A]**\n- At least **6-monthly for 2 years, then yearly to 5 years**: history, exam, bloods, contrast CT incl. adrenals **[I, B]** (2021: [III, B], no end point)\n- High risk, fit for salvage: CT every 3–6 months for 3 y then yearly to 5 [III, B]\n- Selective FDG-PET if CT suggests recurrence after SBRT/CRT [III, B]",
+"sec": "ESMO 2025 early and locally advanced NSCLC, read in full: against the 2021 eUpdate, NICE NG122 and NCCN",
+"src": "Zer et al., Ann Oncol 2025",
+"tag": "guideline"
+},
+{
+"q": "What changed in England's cancer waiting time standards on 1 October 2023?",
+"a": "Ten standards consolidated into three:\n- **28-day Faster Diagnosis Standard:** 75%, rising to **80%** in 2025/26 (replaced the two-week wait)\n- **31-day** decision to treat → treatment: **96%**\n- **62-day** urgent referral/screening/upgrade → first definitive treatment: **85%** (three 62-day standards merged)",
+"sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+"src": "NHS England PRN00654ii (via summarising tool); CRUK 2023",
+"tag": "number"
+},
+{
+"q": "How is England performing against the cancer waiting time standards?",
+"a": "October 2025 (provisional):\n- FDS **76.1%**\n- 31-day **92.5%**\n- 62-day **68.8%**\n\nThe 62-day 85% standard has **not been met nationally since 2015** (59.2% June 2023). FDS is around 75% but below the 80% planned for 2025/26.",
+"sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+"src": "NHS England CWT release Oct 2025 (via summarising tool); CRUK 2023",
+"tag": "number"
+},
+{
+"q": "What are the milestones of the National Optimal Lung Cancer Pathway?",
+"a": "- **Day 0:** CXR reported within 24 h; abnormal → CT (same day/72 h)\n- **Day 3:** triage; clinic within 3 working days\n- **Day 6:** fast-track clinic with lung CNS\n- **Day 14:** all tests done; PET-CT within 5 days; histology 3 days; molecular 10 days\n- **Day 21** (18 for SCLC): MDT\n- **Day 28:** diagnosis\n- **Day 49:** first treatment (target, not legal limit)",
+"sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+"src": "NOLCP v3.0 2020 (via summarising tool; check exact wording)",
+"tag": "number"
+},
+{
+"q": "What treatment timings does the National Optimal Lung Cancer Pathway set?",
+"a": "- Surgeon at **>95% of MDTs**; surgical clinic same day as MDT where possible\n- Adjuvant therapy ideally within **8 weeks**, no later than **16 weeks**\n- SCLC: first treatment within **7 days** of MDT\n- NSCLC systemic therapy within **14 days**\n- Radical RT/SABR within 14 days; CRT within 21 days\n- Prehabilitation from first assessment",
+"sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+"src": "NOLCP v3.0 2020 (via summarising tool)",
+"tag": "number"
+},
+{
+"q": "What are the NOLCP diagnostic standards of care?",
+"a": "- **Peripheral lesion, normal nodes:** percutaneous biopsy (nodule ≥8 mm or ≥300 mm³, Brock ≥10%)\n- **Mediastinal/hilar nodes:** PET-CT then EBUS ± EUS, pre-booked\n- **Contiguous/invasive mediastinal:** PET-CT then bronchoscopy/EBUS ± EUS or supraclavicular node biopsy, + contrast brain MRI\n- **Distant:** least invasive biopsy with enough tissue for biomarkers",
+"sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+"src": "NOLCP v3.0 2020 (via summarising tool)",
+"tag": "decision"
+},
+{
+"q": "How long do patients actually wait for lung cancer surgery in England?",
+"a": "NLCA 2026: median referral-to-surgery **81 days** for stage 1–2 NSCLC; about **88%** wait longer than the 49-day NOLCP target.\n\nViva line: three standards (28 d FDS, 31 d, 62 d); lung pathway aims for day 49, median wait ~81 days.",
+"sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+"src": "NLCA State of the Nation 2026 (via Cardiac 10)",
+"tag": "number"
+},
+{
+"q": "What does ESMO 2025 recommend for superior sulcus tumours, and which key documents remain unread in full?",
+"a": "- Superior sulcus T3–4 N0–1: **neoadjuvant CRT then surgery** after MDT discussion **[III, B]**\n- Still abstract only: AATS 2025 oesophageal consensus (23 recs), EORTC 2026 stage III resectability, CHEST 2025 central airway obstruction (secondary), ATLS 10th ed (secondary), ESMO 2025 supplement",
+"sec": "Guideline register update, 3 December 2026: what was and was not obtained in full",
+"src": "ESMO 2025 main text; register update 3 Dec 2026",
+"tag": "guideline"
+},
+{
+"q": "What does the draft 2026 BTS pulmonary nodule guideline propose?",
+"a": "Draft for consultation (Oct–Dec 2026); **BTS 2015 remains in force**:\n- Retains **80 mm³** cut-off (5 mm unconfirmed)\n- Growth = **25% volume** or **2 mm diameter** increase (GPP)\n- VDT **<600 days** suggestive of cancer (conditional); **<400 days** substantially increased risk for new nodules",
+"sec": "Guideline updates to check (15 December 2026)",
+"src": "BTS draft via summarising tool; flowchart values unreadable",
+"tag": "guideline"
+},
+{
+"q": "What does the STS 2026 consensus on sublobar resection recommend?",
+"a": "Khullar et al., 21 statements:\n- Intentional sublobar for peripheral tumours **≤2 cm**\n- Lobectomy remains standard for **2–3 cm** and when margin/nodal assessment cannot be achieved\n- Minimum **10 mm margin** for solid tumours\n- NICE NG122 still has not adopted segmentectomy as standard",
+"sec": "Guideline updates to check (15 December 2026)",
+"src": "STS release 17 Jun 2026; CTSNet summary; paper not opened, no grades",
+"tag": "guideline"
+},
+{
+"q": "What does the STS 2026 mesothelioma consensus say, and how does it differ from UK guidance?",
+"a": "- Supports surgery within multimodal treatment for **selected** patients: epithelioid, localised, good PS, high-volume centre\n- Favours **P/D or extended P/D over EPP**\n- Questions MARS 2 on design and surgical expertise\n- Neoadjuvant and adjuvant chemo both reasonable\n- US (STS 2026, ASCO 2025) and UK (BTS 2018, MARS 2) now **diverge explicitly**",
+"sec": "Guideline updates to check (15 December 2026)",
+"src": "STS news release only (Velotta, Ann Thorac Surg 2026); no grades",
+"tag": "guideline"
+},
+{
+"q": "What is the status of ATLS and the EACTS/ESTS ground-glass guideline as of December 2026?",
+"a": "- **ATLS 11th edition** (Sept 2025) supersedes 10th; unknown whether decompression site (4th–5th space) or haemothorax thresholds (1,500 ml; 200 ml/h) changed\n- **EACTS/ESTS GGO/part-solid guideline** is 2023 (EJCTS 64(4):ezad222): MDT decision using radiology, evolution, solid component, fitness; sublobar vs lobar case by case; no thresholds read",
+"sec": "Guideline updates to check (15 December 2026)",
+"src": "ACS announcement; JournalFeed summary; EACTS abstract page",
+"tag": "guideline"
+},
+{
+"q": "What preoperative evaluation does NCCN (as quoted by TSRA ch. 8) recommend for early NSCLC?",
+"a": "- Contrast CT chest/upper abdomen (adrenals), then **PET-CT**\n- Abnormal nodes: **>1 cm short axis or SUVmax ≥2.5**\n- Pathological staging optional: solid **<1 cm**, pure non-solid **<3 cm**\n- Brain MRI: may consider IB; **required stage II+**\n- No tissue: wedge or core biopsy before lobectomy",
+"sec": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+"src": "TSRA Review 3rd ed., ch. 8 (NCCN 2020 as quoted)",
+"tag": "guideline"
+},
+{
+"q": "Which nodal stations can mediastinoscopy, EBUS-FNA and EUS-FNA reach according to TSRA ch. 8?",
+"a": "- **Mediastinoscopy:** 2, 4, 7\n- **EBUS-FNA:** 1, 2, 3, 4, 7, 10, 11\n- **EUS-FNA:** 2R, 2L, 4L, 7, 8, 9\n\nMediastinoscopy and EBUS comparable in experienced hands. (Ch. 5 and 9 give slightly different lists.)",
+"sec": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+"src": "TSRA Review 3rd ed., ch. 8",
+"tag": "anatomy"
+},
+{
+"q": "What evidence underpins lobectomy as the gold standard, and what are the alternatives for unfit patients (TSRA ch. 8)?",
+"a": "- **LCSG RCT 1995:** lobectomy improved survival and reduced local recurrence vs sublobar for stage I\n- Unfit for lobectomy: segmentectomy or wedge, margin **≥ tumour size**\n- Unfit for any resection: **SBRT** (RFA alternative)\n- AIS/MIA: excellent 5-y DFS; wedge may suffice\n- Chapter predates CALGB 140503 oncological results",
+"sec": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+"src": "TSRA Review 3rd ed., ch. 8",
+"tag": "trial"
+},
+{
+"q": "What are the principles of sleeve resection according to TSRA ch. 8?",
+"a": "- Preferred over pneumonectomy for central tumours when **R0** possible\n- Anastomosis well apposed, **tension-free**\n- Wrap with vascularised tissue (intercostal, latissimus, omentum, pericardium) – lowers fistula risk, esp. if adjuvant therapy planned",
+"sec": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+"src": "TSRA Review 3rd ed., ch. 8",
+"tag": "technique"
+},
+{
+"q": "What is the 2011 IASLC/ATS/ERS adenocarcinoma classification for small tumours?",
+"a": "Dropped **BAC**. Entities <3 cm:\n- **AIS:** small solitary, no invasion\n- **MIA:** stromal invasion **<5 mm** in any focus\n- **Lepidic-predominant:** better prognosis\n- Invasive mucinous\n\nAll biopsies: subtype + molecular (PD-L1, ALK, ROS1, BRAF, MET, EGFR).",
+"sec": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+"src": "TSRA Review 3rd ed., ch. 8",
+"tag": "classification"
+},
+{
+"q": "What adjuvant therapy and surveillance does NCCN (as quoted by TSRA ch. 8) recommend after resection?",
+"a": "- Stage IA R0: **none**\n- Stage I–II R1: **re-resection (preferred)** or adjuvant RT\n- High-risk IB–II: chemo in selected; cisplatin first, carbo-paclitaxel if not tolerated\n- Complications ~**30%** of resections\n- Surveillance: H&P + chest CT 6-monthly for 2–3 y, then yearly; **no routine PET**",
+"sec": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+"src": "TSRA Review 3rd ed., ch. 8 (NCCN 2020)",
+"tag": "guideline"
+}
+]

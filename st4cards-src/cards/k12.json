@@ -1,0 +1,359 @@
+[
+ {
+  "q": "What is the history of EuroSCORE (additive and logistic), and how badly did logistic EuroSCORE over-predict in the UK?",
+  "a": "- Additive EuroSCORE: Nashef **1999**, built on **1995** data\n- Logistic EuroSCORE: Roques **2003**, same 1995 data; over-predicted as UK mortality fell\n- NACSA 2010-11 multiplied it by **0.73**\n- Uncorrected, actual UK mortality is \"very approximately **a third**\" of its prediction",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 10; NACSA reports, Nashef 1999, Roques 2003",
+  "tag": "classification"
+ },
+ {
+  "q": "What risk model does NACSA use now, and what is EuroSCORE II used for in the NACSA report?",
+  "a": "- NACSA now: \"an annually recalibrated version of EuroSCORE logistic\"\n- EuroSCORE II superseded logistic after 2012 (Ohri)\n- NACSA uses EuroSCORE II only to group **isolated AVR**: low **<4%**, medium **4 to 8%**, high **≥8%**\n- Observed mortality in those groups: **0.7%, 2.5%, 9.4%**",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 10; NACSA 2021/22 to 2023/24, Ohri 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "What defines a low-risk patient for SAVR in ESC/EACTS 2025, and how did this change from 2021?",
+  "a": "- 2025: **under 70 years** with STS-PROM and EuroSCORE II **under 4%** plus Heart Team (**I, B**)\n- 2021: under 75 years; TAVI threshold was 75 years or more, or score over 8%\n- Both EuroSCORE II and STS-PROM are calibrated (logistic EuroSCORE I overestimated); both **overestimate risk in TAVI candidates**",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 10/4/5; ESC/EACTS 2025, ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which risk score is preferred after CABG in ESC 2024 CCS, and what are its risk bands?",
+  "a": "- **STS-PROM**: better than EuroSCORE II (continuous calibration)\n- 30-day mortality: low **<4%**, intermediate **4–8%**, high **>8%**",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 10/4/5; ESC/EACTS 2025, ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "Why should EuroSCORE II and STS not be used for acute type A dissection, and what score is recommended instead?",
+  "a": "- EuroSCORE II and STS **not calibrated** for type A; EuroSCORE II had only **1636** thoracic aortic procedures\n- Use **GERAADA**: 30-day mortality low **<15%**, intermediate **15 to 30%**, high **>30%** (**IIa, C**)",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the components and points of TRI-SCORE for isolated tricuspid surgery?",
+  "a": "- Age ≥70 (**1**)\n- NYHA III–IV (**1**)\n- Right HF signs (**2**)\n- Furosemide ≥125 mg/day (**2**)\n- GFR <30 (**2**)\n- Raised bilirubin (**2**)\n- LVEF <60% (**1**)\n- Moderate or severe RV dysfunction (**1**)\nTotal 0 to 12; low 0-3, intermediate 4-5, high ≥6",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 2; Dreyfus, Eur Heart J 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "What in-hospital mortality does TRI-SCORE predict at each score, and up to what score does surgery help?",
+  "a": "- 0: 1% · 1: 2% · 2: 3% · 3: 5% · 4: 8%\n- 5: **14%** · 6: **22%** · 7: 34% · 8: 48% · ≥9: **65%**\n- ESC/EACTS 2025: surgery helped with a score **up to 5**, no benefit \"over 6\"; calculator calls 6 or more high",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 2; ESC/EACTS 2025 and Dreyfus 2022 Table 3 (checked 25 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "What important risk factors do standard cardiac surgical risk scores leave out?",
+  "a": "- Frailty\n- Cirrhosis (Child-Pugh, MELD)\n- Hostile mediastinum\n- Severe pulmonary hypertension\n- Poor targets",
+  "sec": "Adult cardiac risk scores",
+  "src": "Cardiac 10; FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the three parts of the BTS tripartite risk assessment before lung resection, and what score covers operative mortality?",
+  "a": "- Operative mortality: **Thoracoscore** (global risk-of-death score, NICE 1.4.1)\n- Cardiac risk\n- Postoperative dyspnoea",
+  "sec": "Thoracic and congenital scores",
+  "src": "Thoracic 2/6; NICE NG122, BTS 2010",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ThRCRI components and weights, and when is cardiology work-up needed?",
+  "a": "- IHD **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine over 2 mg/dL **1.0**\n- Planned pneumonectomy **1.5**\n- Score **2 or more**: cardiology work-up\n- NICE cardiac rule: two or fewer risk factors with good functional capacity needs no further tests",
+  "sec": "Thoracic and congenital scores",
+  "src": "Thoracic 2; FRCS Atlas draft, not checked (ThRCRI); NICE NG122",
+  "tag": "classification"
+ },
+ {
+  "q": "How do RACHS-1, Aristotle Basic and STAT 2009 differ as congenital risk scores?",
+  "a": "- **RACHS-1**: 6 levels of increasing mortality risk\n- **Aristotle Basic**: sum of mortality potential, morbidity potential and technical difficulty\n- **STAT 2009**: about 77,000 operations, 148 procedures; score 0.1 to 5.0, 5 categories; C-index about **0.78**",
+  "sec": "Thoracic and congenital scores",
+  "src": "Congenital 5; Kansy 2013, O'Brien 2009",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the mortality ranges of the STAT 2020 categories, and give some example STAT scores?",
+  "a": "- Cat 1: 0.2-1.3% · 2: 1.4-2.9% · 3: 3.0-6.8% · 4: 6.9-13.0% · 5: **13.5-38.7%**\n- Validation C-statistic 0.791 (score), 0.779 (category)\n- Examples: ASD patch **0.1**; arterial switch **0.8** (with VSD 1.4); modified BT shunt **1.5**; Norwood **4.0**; truncus with IAA **5.0**",
+  "sec": "Thoracic and congenital scores",
+  "src": "Congenital 5; Jacobs 2021, STS list 24 June 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What does PRAiS2 include, how well does it perform, and what are its limits?",
+  "a": "- Predicts **30-day death** in UK children\n- Procedure (49 in 15 risk groups plus none), diagnosis (11 groups), age and weight, univentricular heart, bypass, **4 comorbidity flags**\n- AUC development **0.83**, test **0.86**\n- **Under-predicts hybrid HLHS**\n- UK adults with CHD are risk-adjusted with **STAT**, not PRAiS2",
+  "sec": "Thoracic and congenital scores",
+  "src": "Congenital 5; Rogers 2017; NCHDA 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "What cut-offs define frailty for gait speed, Clinical Frailty Scale, SPPB and CT psoas area?",
+  "a": "- 5-metre gait speed **below 0.8 m/s** (via news report)\n- Clinical Frailty Scale **4 or more**\n- SPPB **below 10**\n- CT psoas area below **8.5 cm²/m²** (men) or **6.5 cm²/m²** (women)",
+  "sec": "Frailty scales",
+  "src": "Cardiac 10; EACTS/EAPC 2023, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What are the components of the Fried frailty phenotype and how is it scored?",
+  "a": "- Weight loss (10 lb or ≥5% in a year)\n- Weak grip\n- Exhaustion\n- Slow gait (5 m)\n- Low activity\nNon-frail 0, prefrail 1-2, **frail 3-5**",
+  "sec": "Frailty scales",
+  "src": "Cardiac 15; ISHLT 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What frailty measures does ISHLT 2023 name, and what is its recommendation on frailty before durable MCS?",
+  "a": "- Handgrip: frail if **under 25% of body weight**\n- Deficit Index: 31 yes/no items, tertiles\n- Objective frailty assessment before DMCS: **IIa, C**\n- ESC/EACTS 2025 valve guideline names Fried Frailty Index and Hospital Frailty Risk Score\n- Quote a risk score with a frailty measure, never alone (Cardiac 10)",
+  "sec": "Frailty scales",
+  "src": "Cardiac 15; ISHLT 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the difference between discrimination and calibration of a risk model, and how is each measured?",
+  "a": "- **Discrimination**: C-statistic = area under ROC = share of (died, survived) pairs where the death had higher predicted risk; **0.5 chance to 1**\n- **Calibration**: Hosmer-Lemeshow across risk deciles (non-significant P = no detectable miscalibration); O/E ratio",
+  "sec": "Model performance and outcome monitoring",
+  "src": "Cardiac 10; California CABG 2024, New York, NLCA",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is risk-adjusted mortality calculated?",
+  "a": "- **(Observed ÷ expected) × national rate**\n- Expected = sum of predicted risks",
+  "sec": "Model performance and outcome monitoring",
+  "src": "Cardiac 10; California CABG 2024, New York, NLCA",
+  "tag": "number"
+ },
+ {
+  "q": "What are the funnel plot alert and alarm limits for adult cardiac and congenital audit, and why do they differ?",
+  "a": "- Adult cardiac (HQIP/NACSA): alert **>2 SD (about 95%)**, alarm **>3 SD (99.8%)**\n- Congenital (NCHDA 2019): alert **2 SD (97.5%)**, alarm **3 SD (99.5%)** (one-sided)\n- Quote the audit you mean",
+  "sec": "Model performance and outcome monitoring",
+  "src": "Syllabus map; HQIP Nov 2025; NCHDA 2019",
+  "tag": "number"
+ },
+ {
+  "q": "How is a VLAD chart constructed and read?",
+  "a": "- Running total of **(predicted risk − outcome)**\n- Survivor at 3% risk adds **0.03**; death at 3% subtracts **0.97**\n- **Rising line = better than predicted**",
+  "sec": "Model performance and outcome monitoring",
+  "src": "Cardiac 10",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is a risk-adjusted CUSUM constructed?",
+  "a": "- Tests R0 = 1 against RA = 2 (doubling of odds)\n- Death: W = log[2 / (1 + p)]; survival: W = log[1 / (1 + p)]\n- Xt = max(0, Xt−1 + Wt); signal when it reaches **h**\n- Worked: p 2.5%: death +0.67, survival −0.02; p ~54%: death +0.26, survival −0.43",
+  "sec": "Model performance and outcome monitoring",
+  "src": "Syllabus map; Steiner 2000",
+  "tag": "physiology"
+ },
+ {
+  "q": "What control limit is used in the Steiner risk-adjusted CUSUM, and what are its run lengths?",
+  "a": "- h = **4.5** (upper), **−4** (lower)\n- In-control ARL about **9,600** patients\n- At OR 2: ARL about **215**, against about 485 for an O−E chart\n- After a signal: independent review of deaths; reset to zero after a change",
+  "sec": "Model performance and outcome monitoring",
+  "src": "Syllabus map; Steiner 2000",
+  "tag": "number"
+ },
+ {
+  "q": "Give the formulas for sensitivity, specificity, PPV and NPV, and say which depend on prevalence.",
+  "a": "- Sensitivity = TP ÷ (TP + FN): not prevalence-dependent\n- Specificity = TN ÷ (TN + FP): not prevalence-dependent\n- PPV = TP ÷ (TP + FP): **falls as prevalence falls**\n- NPV = TN ÷ (TN + FN): **rises as prevalence falls**",
+  "sec": "Diagnostic test statistics",
+  "src": "Syllabus map; Deeks and Altman 2004",
+  "tag": "number"
+ },
+ {
+  "q": "How are likelihood ratios calculated and used to get a post-test probability?",
+  "a": "- LR+ = sensitivity ÷ (1 − specificity)\n- LR− = (1 − sensitivity) ÷ specificity\n- Odds = p ÷ (1 − p); post-test odds = pre-test odds × LR; probability = odds ÷ (1 + odds)\n- Strong evidence: LR **above 10 or below 0.1**\n- Mnemonics: SnNout, SpPin",
+  "sec": "Diagnostic test statistics",
+  "src": "Syllabus map; Deeks and Altman 2004",
+  "tag": "number"
+ },
+ {
+  "q": "For a test with sensitivity 90% and specificity 80%, what are the LRs and PPV at 20% and 2% prevalence?",
+  "a": "- LR+ **4.5**, LR− **0.125**\n- PPV **52.9%** at prevalence 20%\n- PPV **8.4%** at prevalence 2%\n(Syllabus map; invented numbers)",
+  "sec": "Diagnostic test statistics",
+  "src": "Syllabus map; Deeks and Altman 2004",
+  "tag": "number"
+ },
+ {
+  "q": "Define ARR, RRR and NNT, and work them through for the WHO checklist trial (deaths 1.5% to 0.8%).",
+  "a": "- ARR = control event rate − treatment event rate\n- RRR = ARR ÷ control rate\n- NNT = 1 ÷ ARR\n- WHO checklist: ARR **0.7 points**, RRR about **47%**, NNT about **143**",
+  "sec": "Effect measures, errors and power",
+  "src": "Syllabus map; Haynes 2009",
+  "tag": "number"
+ },
+ {
+  "q": "When does an odds ratio approximate the relative risk? Give a worked example.",
+  "a": "- Only when the outcome is **rare**\n- Control 2%, treated 1%: RR 0.50, OR 0.49\n- Control 40%, treated 20%: RR 0.50, OR **0.38**\n- CONSORT item 26: report a relative and an absolute measure, each with CI",
+  "sec": "Effect measures, errors and power",
+  "src": "Syllabus map; worked, not from a source; CONSORT 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What is a hazard ratio and what assumption must hold for it to be valid?",
+  "a": "- Relative instantaneous event rate over follow-up; **exp(β)** in Cox regression\n- Above 1 = shorter survival\n- Valid only if hazards are **proportional** (curves should not cross)",
+  "sec": "Effect measures, errors and power",
+  "src": "Syllabus map; Bradburn 2003",
+  "tag": "number"
+ },
+ {
+  "q": "Define type I and type II error and power, and what happens with repeated unadjusted interim looks?",
+  "a": "- Type I: false positive = **α**\n- Type II: false negative = **β**; power = **1 − β**\n- Five unadjusted looks at P = 0.05 raise false-positive rate to about **19%**",
+  "sec": "Effect measures, errors and power",
+  "src": "Syllabus map; CONSORT 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the key points for non-inferiority trials, I² heterogeneity and propensity score balance?",
+  "a": "- Non-inferiority: prespecified margin, one-sided test; ITT is **not conservative**, check per-protocol agrees\n- I² = 100% × (Q − df) ÷ Q; **25%, 50%, 75%** low, moderate, high (tentative)\n- Propensity balance: standardised mean difference **below 0.1**",
+  "sec": "Effect measures, errors and power",
+  "src": "Syllabus map; Higgins 2003; Fudulu 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How is a Kaplan-Meier curve calculated, and what assumptions apply to censoring and the median?",
+  "a": "- S(tj) = S(tj−1) × (1 − dj/nj); steps only at events\n- Censored patients leave the risk set; censoring assumed **non-informative**\n- Median survival: time where S(t) = **0.5**",
+  "sec": "Survival analysis",
+  "src": "Syllabus map; Clark 2003; Bradburn 2003",
+  "tag": "number"
+ },
+ {
+  "q": "What does the log-rank test give you compared with a Cox model?",
+  "a": "- Log-rank: compares whole curves, observed vs expected; chi-squared with groups − 1 df; gives a **P value, no effect size**\n- Cox: h(t) = h0(t) × exp(β1x1 + …); baseline hazard unspecified; gives HR\n- Worked (Lung Cancer Study Group): log-rank 9.1 on 1 df; HR (54/70.6) ÷ (70/53.4) = **0.58**",
+  "sec": "Survival analysis",
+  "src": "Syllabus map; Clark 2003; Bradburn 2003",
+  "tag": "number"
+ },
+ {
+  "q": "What do ESC classes of recommendation and levels of evidence mean?",
+  "a": "- Class I recommended/indicated · **IIa should be considered** · **IIb may be considered** · III not recommended\n- Level A: multiple RCTs or meta-analyses\n- Level B: single RCT or large non-randomised studies\n- Level C: consensus, small or retrospective studies, registries",
+  "sec": "Evidence grading",
+  "src": "Cardiac 8; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the ACC/AHA grading system differ from the ESC system?",
+  "a": "- COR: 1 strong (\"is recommended\") · 2a moderate (\"is reasonable\") · 2b weak (\"may be considered\") · **3: No benefit** · **3: Harm**\n- LOE: A · B-R (randomised) · B-NR · C-LD (limited data) · C-EO (expert opinion)\n- COR and LOE set independently\n- ISHLT: I, IIa, IIb, III (avoid); levels A, B, C",
+  "sec": "Evidence grading",
+  "src": "Cardiac 6; ACC/AHA 2022; Cardiac 15, ISHLT 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does GRADE rate certainty, and what moves it up or down?",
+  "a": "- High · moderate · low · very low; RCTs start **high**, observational **low**\n- Down (1 or 2 each): risk of bias, inconsistency, indirectness, imprecision, publication bias\n- Up: large effect (RR >2 or <0.5 up one; >5 or <0.2 up two); dose-response; confounding would reduce the effect\n- Strength: strong or weak (conditional)",
+  "sec": "Evidence grading",
+  "src": "Syllabus map; GRADE Handbook 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "What do the ESMO level and grade brackets mean?",
+  "a": "- Level I large RCT/meta-analysis · II small or biased RCT · III prospective cohort · IV retrospective cohort or case-control · V no control, case reports, opinion\n- Grade A strongly recommended · B generally · C optional · D generally not · E never\n- OCEBM 2011 (treatment): 1 SR of RCTs · 2 RCT or dramatic observational · 5 mechanism-based",
+  "sec": "Evidence grading",
+  "src": "Thoracic 5; ESMO 2015 thymic guideline Table 8 (checked 25 Nov 2026); OCEBM secondary summary",
+  "tag": "classification"
+ },
+ {
+  "q": "What are CONSORT 2025, PRISMA 2020 and STROBE, and which are quality tools?",
+  "a": "- **CONSORT 2025**: 30 items + flow diagram; new open-science section (items 2-5); 7 new items incl. data sharing, PPI, harms, analysis populations; ITT preferred\n- **PRISMA 2020**: 27 items in 7 sections, 12-item abstract checklist; replaces 2009; reporting, not quality (use **AMSTAR 2 or ROBIS**)\n- **STROBE 2007**: 22 items for cohort, case-control, cross-sectional; not a quality tool",
+  "sec": "Reporting guidelines",
+  "src": "Syllabus map; Hopewell 2025, Page 2021, von Elm 2007",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the difference between allocation concealment and blinding?",
+  "a": "- **Concealment** prevents **selection bias** before assignment\n- **Blinding** prevents **ascertainment bias** after assignment\n(CONSORT 2025 E&E)",
+  "sec": "Reporting guidelines",
+  "src": "Syllabus map; Hopewell 2025, Page 2021, von Elm 2007",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the Bolam and Bolitho tests?",
+  "a": "- **Bolam 1957**: not negligent if acting in accordance with a practice accepted as proper by a responsible body of medical practitioners skilled in that art\n- **Bolitho 1997**: the supporting opinion must be **reasonable and have a logical basis**",
+  "sec": "Consent law (adults)",
+  "src": "Syllabus map; MDDUS summary",
+  "tag": "viva"
+ },
+ {
+  "q": "What did Montgomery (2015) establish about material risk, and what are its exceptions?",
+  "a": "- Para 87: take reasonable care the patient knows any **material risk** of the recommended treatment and of **reasonable alternatives**\n- Material: a reasonable person in the patient's position would attach significance, or the doctor knows (or should know) this patient would\n- Paras 89-90: materiality is **not a percentage**; duty met by **dialogue, not a signature**\n- Exceptions: patient chooses not to know (85); necessity (88); therapeutic exception, narrow (88, 91)",
+  "sec": "Consent law (adults)",
+  "src": "Syllabus map; Montgomery [2015] UKSC 11",
+  "tag": "viva"
+ },
+ {
+  "q": "What did McCulloch (2023) add to Montgomery, and what does GMC 2020 consent guidance require?",
+  "a": "- McCulloch: which alternatives are reasonable is decided by the **professional practice test**; then disclose each, including **no treatment**\n- GMC 2020: share any risk of **serious harm, however unlikely** (23d)\n- Delegate the discussion but **not the responsibility** (45)\n- Check again immediately before treatment (34, 57)",
+  "sec": "Consent law (adults)",
+  "src": "Syllabus map; McCulloch [2023] UKSC 26; GMC Decision making and consent 2020",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the five principles of the Mental Capacity Act and the two-stage test?",
+  "a": "- Principles (s1): assume capacity · all practicable help first · unwise decision is not incapacity · best interests · less restrictive option\n- Stage 1 (s2): impairment of, or disturbance in, functioning of mind or brain (temporary counts)\n- Stage 2 (s3): unable to **understand, retain, use or weigh, or communicate**; failing any one is enough\n- Standard of proof: balance of probabilities",
+  "sec": "Capacity and children",
+  "src": "Syllabus map; MCA 2005",
+  "tag": "viva"
+ },
+ {
+  "q": "Who decides for an adult who lacks capacity, and what extra rules apply to life-sustaining treatment?",
+  "a": "- Valid advance decision, welfare LPA or deputy; otherwise **best interests** (s4)\n- **IMCA** for serious treatment with no one to consult (s37)\n- LPA covers life-sustaining treatment only if it says so (s11)\n- Advance decision refusing it: in writing, signed, witnessed, \"**even if life is at risk**\" (s25)",
+  "sec": "Capacity and children",
+  "src": "Syllabus map; MCA 2005",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the consent rules for 16-17 year olds and under 16s?",
+  "a": "- 16-17: **presumed to have capacity**; MCA applies from 16 (s2(5))\n- Under 16: **Gillick** – may consent with sufficient maturity and understanding\n- Fraser guidelines apply to contraception only\n- Lacks capacity under 18: one person with parental responsibility usually enough\n- Parents **cannot simply override a competent refusal**; seek legal advice",
+  "sec": "Capacity and children",
+  "src": "Syllabus map; GMC 0 to 18, Gillick 1985",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the current legal position on deprivation of liberty?",
+  "a": "- **DoLS** still operative\n- LPS never in force\n- Cheshire West acid test **overruled** ([2026] UKSC 16)",
+  "sec": "Capacity and children",
+  "src": "Syllabus map",
+  "tag": "viva"
+ },
+ {
+  "q": "What triggers the statutory duty of candour and what steps does it require?",
+  "a": "- Regulation 20, 2014 Regulations (organisational duty)\n- Notifiable: death, severe harm, moderate harm or prolonged psychological harm (**at least 28 continuous days**)\n- Steps: tell in person as soon as reasonably practicable · account and further enquiries · support · apologise · **written notification** · keep records",
+  "sec": "Duty of candour",
+  "src": "Syllabus map; CQC Regulation 20; GMC and NMC guidance",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the professional duty of candour differ from the statutory duty?",
+  "a": "- Each clinician (GMC and NMC): any harm or distress, or potential harm; **no harm threshold**\n- Tell, apologise, remedy or support, explain effects\n- Apology is **not an admission of legal liability** (Compensation Act 2006 s2)\n- Near miss: judgement whether to tell; **always report**",
+  "sec": "Duty of candour",
+  "src": "Syllabus map; CQC Regulation 20; GMC and NMC guidance",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the eight NatSSIPs 2 steps?",
+  "a": "1. Consent and procedural verification, site marking\n2. Team brief\n3. Sign In\n4. Time Out\n5. Implant verification\n6. Reconciliation of items\n7. Sign Out\n8. Handover and debrief",
+  "sec": "Theatre safety: NatSSIPs 2, NOTSS, PSIRF",
+  "src": "Syllabus map; CPOC NatSSIPs 2, January 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the key rules introduced or changed in NatSSIPs 2?",
+  "a": "- Mark with an **arrow, never an X**\n- Time Out is \"the most critical check\"\n- Implants: type, side, size, expiry, sterility\n- Full count for major procedures and any cavity\n- LocSSIP no longer needed for every procedure\n- **500 mL blood loss threshold removed**",
+  "sec": "Theatre safety: NatSSIPs 2, NOTSS, PSIRF",
+  "src": "Syllabus map; CPOC NatSSIPs 2, January 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the NOTSS categories and rating scale?",
+  "a": "- Situation awareness · decision making · communication and teamwork · leadership (**12 elements**)\n- Rating: 4 good · 3 acceptable · 2 marginal · 1 poor · N/A\n- **Formative, not summative**",
+  "sec": "Theatre safety: NatSSIPs 2, NOTSS, PSIRF",
+  "src": "Syllabus map; NOTSS handbook v1.2, v2.0",
+  "tag": "classification"
+ },
+ {
+  "q": "What is PSIRF, what did the WHO checklist trial show, and what is the status of Never Events?",
+  "a": "- PSIRF: NHS England, **August 2022**; replaced the 2015 Serious Incident Framework; proportionate learning responses (PSII, after-action review, swarm huddles)\n- WHO checklist (Haynes 2009, 7,688 patients): deaths **1.5% to 0.8%**, complications **11.0% to 7.0%**\n- Never Events framework revised 2018, list updated Feb 2021; remains in force",
+  "sec": "Theatre safety: NatSSIPs 2, NOTSS, PSIRF",
+  "src": "Syllabus map; NHS England; Haynes 2009",
+  "tag": "guideline"
+ }
+]

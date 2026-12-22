@@ -1,0 +1,856 @@
+[
+ {
+  "q": "Give a systematic order for reading a cardiac CT.",
+  "a": "- **Technique**: gated?, phase, contrast timing, motion or blooming artefact\n- **Calcium**: coronary score, AV score, mitral annulus, ascending aorta\n- **Coronaries**: origin, dominance, anomalous course (interarterial, intramural), stenosis by segment\n- **Grafts**: patency, course relative to sternum, anastomoses\n- **Chambers/appendage**, **valves**, **aorta**, **pericardium**, **chest wall and lungs**",
+  "sec": "Cardiac CT interpretation",
+  "src": "ST4 course notes, cardiac CT (no source named)",
+  "tag": "technique"
+ },
+ {
+  "q": "What pericardial and retrosternal findings on cardiac CT matter to a surgeon?",
+  "a": "- Pericardial thickness **over 4 mm** or calcification suggests **constriction**\n- Check retrosternal distance and graft course relative to the sternum before redo\n- Thrombus in appendage on **delayed phase**",
+  "sec": "Cardiac CT interpretation",
+  "src": "ST4 course notes, cardiac CT (no source named)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the CAD-RADS stenosis categories.",
+  "a": "- **0** none; **1** 1–24%; **2** 25–49%; **3** 50–69%\n- **4A** 70–99%\n- **4B** left main **≥50%** or three-vessel **≥70%**\n- **5** occlusion",
+  "sec": "Cardiac CT interpretation",
+  "src": "ST4 course notes, cardiac CT (no source named)",
+  "tag": "classification"
+ },
+ {
+  "q": "What affects cardiac CT image quality, and what are its main limitations?",
+  "a": "- Heart rate **under about 65 bpm** (beta-blocker) and **sublingual nitrate**\n- Heavy calcium and small stents **over-call** stenosis\n- A clean CT is more reliable than a positive one",
+  "sec": "Cardiac CT interpretation",
+  "src": "ST4 course notes, cardiac CT (no source named)",
+  "tag": "number"
+ },
+ {
+  "q": "What are most cardiac masses, and what proportion of primary tumours are benign?",
+  "a": "- Most masses are **thrombus or metastasis**\n- About **three-quarters** of primary tumours benign (other confirmed figure: **75 to 90%**; ESC 2022: over 90%)\n- **Myxoma** commonest in adults",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours summary",
+  "tag": "number"
+ },
+ {
+  "q": "Where are myxomas found and how are they managed?",
+  "a": "- **Left atrium** (about 75–80%) on the **fossa ovalis**; right atrium 15–20%; either ventricle 3 to 4% each\n- Obstruction, embolism, constitutional symptoms\n- **Operate promptly** once diagnosed",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours summary",
+  "tag": "decision"
+ },
+ {
+  "q": "Where do papillary fibroelastomas occur and when are they resected?",
+  "a": "- Valves, **aortic more than mitral**; embolic\n- Resect if left-sided and mobile, **over 1 cm**, or after an embolic event\n- **Shave and keep the valve**",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours summary",
+  "tag": "decision"
+ },
+ {
+  "q": "How are rhabdomyoma and fibroma distinguished and managed in children?",
+  "a": "- **Rhabdomyoma**: ventricles, **tuberous sclerosis**; often **regress**; operate only for obstruction or arrhythmia; everolimus for inoperable symptomatic cases\n- **Fibroma**: ventricular septum or free wall, single, **does not regress**; arrhythmia; resect, debulk or transplant; associated with **Gorlin syndrome**",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours summary",
+  "tag": "decision"
+ },
+ {
+  "q": "How do angiosarcoma, cardiac lymphoma and renal cell carcinoma thrombus present, and how are they treated?",
+  "a": "- **Angiosarcoma**: right atrium, adults, **bloody pericardial effusion**; commonest primary malignancy; poor prognosis, resection rarely complete\n- **Lymphoma**: right heart, immunosuppressed; **chemotherapy, not surgery**\n- **RCC thrombus**: IVC into RA; combined resection on bypass, sometimes circulatory arrest",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours summary",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key technical points of myxoma excision?",
+  "a": "- **No manipulation before the clamp** (fragments embolise); no left vent until clamped\n- Biatrial or trans-septal approach; stalk with **full-thickness septal cuff (~5 mm)** or endocardial cuff; remove in one piece\n- Patch the defect (direct or pericardium)\n- **Inspect all four chambers** and valves, irrigate, saline-test the mitral; TOE before closing",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours summary",
+  "tag": "technique"
+ },
+ {
+  "q": "What are myxoma recurrence rates and their mechanisms?",
+  "a": "- Overall about **5%** (Samanidis 2020)\n- Sporadic **1 to 3%**; familial about **12%** (TSRA: 12 to 20%); **Carney complex about 20%** (22% in THIJ 2017); Tyebally: 10 to 15% overall\n- Mechanisms: incomplete excision, second focus, implantation of fragments",
+  "sec": "Cardiac tumours",
+  "src": "TSRA ch. 83; Texas Heart Inst J 2017; Tyebally 2020; Samanidis 2020; corrected 25 Nov 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How should patients be followed after myxoma excision?",
+  "a": "- Echo yearly for at least **5 years** sporadic, **lifelong** in Carney (periods not sourced)\n- Tyebally 2020: annual TTE for **at least 4 years**\n- Screen relatives with echo in familial cases",
+  "sec": "Cardiac tumours",
+  "src": "TSRA ch. 83; Texas Heart Inst J 2017; Tyebally 2020; Samanidis 2020; corrected 25 Nov 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How does cardiac MRI separate tumour from thrombus?",
+  "a": "- CMR is the **test of choice for tissue characterisation**\n- **Thrombus does not enhance**, even on late gadolinium with long inversion time\n- Thrombus sits on akinetic wall, appendage, or a line/lead",
+  "sec": "Cardiac tumours",
+  "src": "MRI clue confirmed RadioGraphics 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the distribution of papillary fibroelastoma by valve?",
+  "a": "- **Aortic 36%**, **mitral 29%**, tricuspid 11%, pulmonary 7%, off-valve (LV most often) 16%\n- Among valve lesions only: aortic 44%, mitral 35%, tricuspid 15%, pulmonary 8%\n- About **95%** in left heart, hence **stroke**",
+  "sec": "Cardiac tumours",
+  "src": "Gowda Am Heart J 2003 (725 cases), confirmed",
+  "tag": "number"
+ },
+ {
+  "q": "Which layers of the heart do metastases involve, and how often?",
+  "a": "- **Pericardium 69%**\n- Epicardium 34%\n- Myocardium 32%\n- Endocardium 5%",
+  "sec": "Cardiac tumours",
+  "src": "Bussani J Clin Pathol 2007 (662 autopsies), confirmed",
+  "tag": "number"
+ },
+ {
+  "q": "Where on a valve do fibroelastomas and vegetations sit?",
+  "a": "- **Fibroelastoma**: often **downstream** side (ventricular side of mitral, aortic side of aortic); Mayo series: equally on both sides; \"atrial surface of mitral\" **not supported**\n- **Vegetation**: upstream, low-pressure side at the closure line (atrial aspect of mitral)",
+  "sec": "Cardiac tumours",
+  "src": "Tyebally 2020 (corrected 25 Nov 2026); TSRA ch. 67",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where in the heart do the different cardiac sarcomas arise?",
+  "a": "- **Angiosarcoma**: right atrium (~**75%**), near AV groove (memory)\n- **Undifferentiated pleomorphic sarcoma**: left atrium (**81%**), posterior wall\n- Leiomyosarcoma: usually posterior LA; osteosarcoma: mostly LA\n- **Pulmonary artery intimal sarcoma**: great-vessel entity (WHO 2021)",
+  "sec": "Cardiac tumours",
+  "src": "Tyebally 2020; ICCR 2nd ed.; \"near AV groove\" from memory",
+  "tag": "anatomy"
+ },
+ {
+  "q": "By which routes do metastases reach the heart?",
+  "a": "- **Direct invasion**: lung, breast, oesophagus, mesothelioma\n- **Lymphatic** to pericardium\n- **Blood-borne** to myocardium: melanoma, lymphoma, leukaemia\n- **Up a vein**: renal and hepatocellular via IVC; lung via a pulmonary vein",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours in depth",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does the location of a cardiac mass suggest? Give the main location clues.",
+  "a": "- Narrow stalk on fossa ovalis: **myxoma**\n- Posterior LA wall, broad base, into pulmonary veins: **sarcoma**\n- RA free wall with effusion: **angiosarcoma**\n- Small mobile lesion mid-leaflet/downstream on valve: **fibroelastoma**\n- Akinetic apex, appendage, on a line: **thrombus**\n- Continuous with IVC: renal, hepatic, adrenal tumour; leiomyomatosis",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours in depth",
+  "tag": "decision"
+ },
+ {
+  "q": "What do a thick septum sparing the fossa, multiple infant ventricular masses, and a calcified single ventricular mass suggest?",
+  "a": "- Thick atrial septum sparing fossa (dumbbell): **lipomatous septal hypertrophy** (leave alone)\n- Several ventricular masses in an infant: **rhabdomyoma**\n- Single calcified ventricular mass in a child: **fibroma**\n- Several chambers or pericardium + myocardium: **metastasis or lymphoma**",
+  "sec": "Cardiac tumours",
+  "src": "ST4 course notes, cardiac tumours in depth",
+  "tag": "decision"
+ },
+ {
+  "q": "In order of likelihood, what is a mass in the heart, and how much commoner are metastases than primaries?",
+  "a": "- **Thrombus or normal variant** (crista terminalis, Coumadin ridge, Chiari network, eustachian valve, lipomatous septum), then **metastasis**, then primary tumour\n- Metastases **20 to 30 times** commoner than primaries\n- Sources: lung/thoracic, melanoma, sarcoma, RCC; also breast, lymphoma, leukaemia",
+  "sec": "Cardiac tumours",
+  "src": "RadioGraphics 2024, confirmed",
+  "tag": "number"
+ },
+ {
+  "q": "What is the commonest primary cardiac tumour?",
+  "a": "- **WHO 2021**: papillary fibroelastoma\n- Surgical series: **myxoma** (e.g. 70% v 10% fibroelastoma in a 2025 cohort), as fibroelastomas are small and found at echo or autopsy\n- Safe answer: myxoma commonest **resected**, fibroelastoma commonest **overall** under WHO 2021\n- Children: **rhabdomyoma**, then fibroma",
+  "sec": "Cardiac tumours",
+  "src": "RadioGraphics 2024, confirmed",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the commonest primary cardiac malignancy and its share?",
+  "a": "- **Sarcoma**, about **15 to 20%** of primary tumours\n- Angiosarcoma in RA; undifferentiated pleomorphic and others in LA\n- ESC 2022: malignant primaries **~65% sarcoma**, **~25% lymphoma**",
+  "sec": "Cardiac tumours",
+  "src": "RadioGraphics 2024, confirmed",
+  "tag": "number"
+ },
+ {
+  "q": "What is the presentation triad of cardiac tumours?",
+  "a": "- **Obstruction**: breathlessness, syncope, positional symptoms, diastolic **\"tumour plop\"**, mimics MS, sudden death\n- **Embolism**: stroke, limb/visceral ischaemia, coronary embolus; right-sided give PE\n- **Constitutional**: fever, weight loss, arthralgia, raised ESR/CRP, anaemia (**IL-6** from myxoma)",
+  "sec": "Cardiac tumours",
+  "src": "Samanidis Kardiol Pol 2020 (confirmed); ST4 notes",
+  "tag": "viva"
+ },
+ {
+  "q": "How often do myxoma patients have neurological events, and which myxomas embolise?",
+  "a": "- Neurological events in **20 to 25%**\n- **Villous, friable** myxomas embolise; smooth large ones obstruct\n- Other presentations: arrhythmia/heart block (fibroma, septal), effusion/tamponade (angiosarcoma, metastasis, lymphoma), incidental",
+  "sec": "Cardiac tumours",
+  "src": "Samanidis Kardiol Pol 2020 (confirmed); ST4 notes",
+  "tag": "number"
+ },
+ {
+  "q": "What role does each imaging modality play in a cardiac mass?",
+  "a": "- **TTE**: first test (site, attachment, mobility, obstruction)\n- **TOE**: stalk, small valve lesions, four chambers; intraoperative check\n- **CMR**: test of choice for tissue\n- **CT**: calcification, fat, coronary relation, staging; coronary assessment before surgery in **over-40s**\n- **PET-CT**: high uptake supports malignancy; staging sarcoma, lymphoma",
+  "sec": "Cardiac tumours",
+  "src": "RadioGraphics 2024; ST4 notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the MRI/CT features of myxoma, fibroelastoma, lipoma and fibroma?",
+  "a": "- **Myxoma**: heterogeneous, **bright on T2**, patchy enhancement, mobile, stalk on fossa\n- **Fibroelastoma**: under 1.5 cm, on a valve, shimmering fronds; **dark on T2**; often too small for MRI\n- **Lipoma**: follows fat, suppresses with fat-sat; negative HU\n- **Fibroma**: dark on T2, central calcification; enhancement conflicts: Tyebally minimal/none v summary **dense late enhancement**",
+  "sec": "Cardiac tumours",
+  "src": "Tyebally JACC CardioOncol 2020, checked 25 Nov 2026; source conflict on fibroma",
+  "tag": "decision"
+ },
+ {
+  "q": "Which imaging features suggest a malignant cardiac tumour, and when is biopsy needed?",
+  "a": "- Broad base, crosses tissue planes, more than one chamber, **right-sided**, pericardial effusion, necrosis, first-pass perfusion\n- **No biopsy** for typical myxoma or fibroelastoma\n- Tissue needed when **lymphoma or sarcoma** suspected (lymphoma: chemo; sarcoma: chemo first)",
+  "sec": "Cardiac tumours",
+  "src": "Tyebally JACC CardioOncol 2020, checked 25 Nov 2026; source conflict on fibroma",
+  "tag": "decision"
+ },
+ {
+  "q": "How urgent is myxoma surgery, and what about a recent large embolic stroke?",
+  "a": "- **Urgent: next available list**, as embolism and obstruction are unpredictable\n- After a large embolic stroke, weigh **haemorrhagic conversion on full heparin**; no trial: decide with stroke team\n- Coronary imaging if over about **40** or risk factors",
+  "sec": "Cardiac tumours",
+  "src": "ST4 notes, myxoma operation",
+  "tag": "decision"
+ },
+ {
+  "q": "What approaches can be used for myxoma excision, and why favour trans-septal?",
+  "a": "- Median sternotomy or right mini-thoracotomy; **bicaval cannulation**\n- Right atriotomy with trans-septal incision, biatrial, or left atriotomy via interatrial groove\n- **Trans-septal** lets you excise the stalk under vision and inspect both atria\n- Free-wall or annular base: take endocardium and a layer of muscle",
+  "sec": "Cardiac tumours",
+  "src": "ST4 notes, myxoma operation",
+  "tag": "technique"
+ },
+ {
+  "q": "What is Carney complex and when should you suspect it?",
+  "a": "- **Autosomal dominant**, **PRKAR1A** mutation\n- Spotty pigmentation (lentigines, blue naevi), cardiac and cutaneous myxomas, endocrine tumours (**PPNAD causing Cushing**, pituitary adenoma, thyroid, testicular), psammomatous melanotic schwannoma\n- Suspect if **young, multiple, outside LA, off fossa, or recurrent**; genetics and echo screening of relatives",
+  "sec": "Cardiac tumours",
+  "src": "Frontiers in Oncology 2025 (genetics confirmed); ST4 notes",
+  "tag": "classification"
+ },
+ {
+  "q": "Which papillary fibroelastomas should be resected?",
+  "a": "- Left-sided with **stroke, TIA or embolus**: resect\n- Left-sided, **mobile or 1 cm or more**, acceptable risk: resect\n- Left-sided, small, sessile, high risk: **antiplatelet and echo surveillance**\n- Right-sided: leave unless large, mobile with **PFO**, or causing PE\n- Found at another cardiac operation: remove",
+  "sec": "Cardiac tumours",
+  "src": "Expert opinion, no guideline class",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the evidence for resecting embolic fibroelastomas, and how are they removed?",
+  "a": "- Myxoma/fibroelastoma with stroke: further events at 5 yrs **24% after resection v 60% without**\n- **Shave off** with thin rim of endocardium, **keep the valve**; pericardial patch if defect\n- Valve replacement rarely needed; recurrence rare\n- Differential: Lambl excrescence, vegetation, thrombus, myxoma",
+  "sec": "Cardiac tumours",
+  "src": "Front Cardiovasc Med 2023 (small, retrospective); ST4 notes",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the prognosis of cardiac sarcoma and how does resection margin affect it?",
+  "a": "- Three groups: right heart, left heart, pulmonary artery\n- Registry of 210: median survival **1 month without** v **12 months with** surgery\n- Houston: **24 months after R0** v **10 months after R1**",
+  "sec": "Cardiac tumours",
+  "src": "ACC review 2018; Texas Heart Inst J review (confirmed)",
+  "tag": "number"
+ },
+ {
+  "q": "How do right and left heart sarcomas differ in presentation and treatment sequence?",
+  "a": "- **Right** (mostly angiosarcoma): bulky, infiltrative, often metastatic; **neoadjuvant chemotherapy first**, then radical resection (R0 only a third before this; improved in 44-patient Houston series)\n- **Left**: obstruction and heart failure, so **surgery first**\n- Posterior LA: **cardiac autotransplantation** (explant, bench resection, reimplant) for exposure",
+  "sec": "Cardiac tumours",
+  "src": "Abu Saleh Ann Thorac Surg 2017; Shapira EJCTS 2013 (confirmed)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does pulmonary artery sarcoma present and how is it treated, and what is the role of transplantation in cardiac sarcoma?",
+  "a": "- Mimics **chronic thromboembolic disease**; clues: filling defect that **expands the artery, enhances, PET-avid**\n- Pulmonary endarterectomy or pneumonectomy with chemotherapy\n- Transplantation **not standard** (recurrence under immunosuppression); manage in sarcoma MDT",
+  "sec": "Cardiac tumours",
+  "src": "Abu Saleh Ann Thorac Surg 2017; Shapira EJCTS 2013 (confirmed)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are cardiac lipoma, paraganglioma and other rare tumours managed?",
+  "a": "- **Lipoma**: encapsulated; resect only if symptomatic\n- **Paraganglioma**: LA roof or AV groove, very vascular, coronary supply; **alpha-blockade** before surgery if secreting\n- Others: haemangioma, pericardial **teratoma** (infants), **cystic tumour of AV node** (heart block)",
+  "sec": "Cardiac tumours",
+  "src": "ST4 notes, other tumours",
+  "tag": "decision"
+ },
+ {
+  "q": "How is RCC with caval thrombus into the right atrium managed, and what is carcinoid heart disease?",
+  "a": "- RCC **level IV** extends above diaphragm into RA: nephrectomy + thrombectomy on bypass ± hypothermic arrest with urology; can be curative\n- Carcinoid: not a tumour of the heart but **right-sided valve plaque** from metastatic NET; **tricuspid and pulmonary replacement** once symptomatic, with **octreotide cover**",
+  "sec": "Cardiac tumours",
+  "src": "ST4 notes, other tumours",
+  "tag": "decision"
+ },
+ {
+  "q": "Give a viva summary for a cardiac mass.",
+  "a": "- Is it a tumour? **Thrombus and normal variants first**\n- Site, age, attachment give the diagnosis; MRI characterises tissue\n- Myxoma: prompt surgery, no manipulation before clamp, septal cuff, inspect four chambers, echo follow-up\n- Fibroelastoma: left-sided and mobile or embolic: shave, keep valve\n- Malignant features: biopsy, stage, sarcoma MDT, neoadjuvant chemo for right heart sarcoma, aim R0",
+  "sec": "Cardiac tumours",
+  "src": "ST4 notes, other tumours",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the ESC 2022 cardio-oncology guideline say about cardiac tumour frequency and types?",
+  "a": "- **Over 90%** of primary cardiac tumours benign\n- Metastases **20 to 30 times** more likely than primaries\n- Myxoma predominates in adults, rhabdomyoma in children\n- Malignant primaries: **sarcoma ~65%**, **lymphoma ~25%**\n- Metastasis sources: melanoma, lymphoma, leukaemia, breast, lung, oesophagus",
+  "sec": "Cardiac tumours",
+  "src": "ESC 2022 cardio-oncology (Lyon, EHJ 2022) s9.1, no class or level",
+  "tag": "guideline"
+ },
+ {
+  "q": "What imaging sequence and biopsy policy does ESC 2022 recommend for cardiac tumours?",
+  "a": "- **TTE/TOE first** (site, size, haemodynamics), contrast echo for vascularity\n- **CMR** for tissue and to exclude thrombus\n- **CT** to find extracardiac primary and stage; **PET** to separate malignant from benign and stage\n- Biopsy if malignant primary suspected or imaging uncertain; biopsy an **extracardiac mass** instead if safer",
+  "sec": "Cardiac tumours",
+  "src": "ESC 2022 cardio-oncology (Lyon, EHJ 2022) s9.1, no class or level",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC 2022 advise managing benign cardiac tumours?",
+  "a": "- **Asymptomatic**: MDT review (type, site, size, growth, embolic risk); consider **anticoagulation** for left-sided, or right-sided with shunt; left-sided endocardial tumours: MDT review for removal **even if small**\n- **Symptomatic**: resect, except **rhabdomyoma** (may regress), **intramural haemangioma** (steroids), arrhythmia controlled by drugs\n- Transplant for large unresectable symptomatic tumours\n- No fibroelastoma size threshold or time limits given",
+  "sec": "Cardiac tumours",
+  "src": "ESC 2022 cardio-oncology (Lyon, EHJ 2022) s9.1, no class or level",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC 2022 advise managing malignant cardiac tumours?",
+  "a": "- **Histology required**\n- Primary sarcoma: complete resection may improve survival; often impossible, so RT, chemo or debulking\n- Primary lymphoma: **chemotherapy**, possibly then RT\n- Secondary tumours: chemo or RT; palliative surgery in some",
+  "sec": "Cardiac tumours",
+  "src": "ESC 2022 cardio-oncology (Lyon, EHJ 2022) s9.1, no class or level",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the WHO 2015 classification of cardiac tumours structured?",
+  "a": "- **Benign** and tumour-like (rhabdomyoma, myxoma, fibroelastoma, haemangioma, fibroma, lipoma, cystic tumour of AV node, etc.)\n- **Uncertain behaviour**: inflammatory myofibroblastic tumour, paraganglioma\n- **Germ cell**: mature and immature teratoma, yolk sac\n- **Malignant**: angiosarcoma, undifferentiated pleomorphic sarcoma, osteosarcoma, leiomyosarcoma, others, lymphomas, metastases\n- **Pericardium**: solitary fibrous tumour, mesothelioma, etc.",
+  "sec": "Cardiac tumours",
+  "src": "ICCR dataset 1st ed. (WHO 2015); Burke and Tavora JTO 2016 abstract",
+  "tag": "classification"
+ },
+ {
+  "q": "What changed in the WHO cardiac tumour classifications of 2015 and 2021?",
+  "a": "- **2015**: malignant fibrous histiocytoma became **undifferentiated pleomorphic sarcoma**; left atrium emphasised as commonest sarcoma site\n- **2021**: fibroelastoma named **commonest primary**; renamed conduction system hamartoma, paraganglioma, **pulmonary artery intimal sarcoma**; added lipomatous hypertrophy of septum, lipomatous hamartoma of AV valve, mesenchymal hamartoma",
+  "sec": "Cardiac tumours",
+  "src": "ICCR dataset 1st ed. (WHO 2015); Burke and Tavora JTO 2016 abstract",
+  "tag": "classification"
+ },
+ {
+  "q": "How are cardiac sarcomas graded?",
+  "a": "- ICCR records **grade 1 to 3** using the **FNCLCC (Trojani)** soft-tissue system as a guide\n- Scores **differentiation, mitotic count, necrosis**\n- No formal cardiac system; prognostic evidence for grading lacking",
+  "sec": "Cardiac tumours",
+  "src": "ICCR dataset 2nd ed. 2021, checked 25 Nov 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "When should a myxoma be resected after an acute ischaemic stroke? Summarise the conflicting evidence.",
+  "a": "- Some wait **1 to 2 weeks** after major stroke to cut haemorrhagic transformation on bypass\n- Others operate **immediately or within 48 h**; day 1 carries least risk (case report)\n- Series: 12 operated day 2 to 26, no transformation; 5 of 8 operated 17 to 62 days after thrombectomy transformed; no mortality difference, but **delay linked to recurrent embolism**\n- Haemorrhagic transformation present: **delay**",
+  "sec": "Cardiac tumours",
+  "src": "Case series and reviews (Tetsuka 2015; WJC 2025; Ann Pediatr Cardiol 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of thrombolysis for myxoma stroke, and how urgent are other cardiac tumour operations?",
+  "a": "- Thrombolysis **generally ineffective** against tumour embolus; **thrombectomy** used\n- Obstruction with compromise: **emergency**\n- Incidental left-sided benign: elective after MDT, consider anticoagulation\n- Lymphoma: no resection; right sarcoma: chemo first; left sarcoma: surgery first if obstructing",
+  "sec": "Cardiac tumours",
+  "src": "Case series and reviews (Tetsuka 2015; WJC 2025; Ann Pediatr Cardiol 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise the timing of cardiac tumour surgery for a viva.",
+  "a": "- Myxoma: **urgent, same admission**\n- After stroke: decide with stroke team on infarct size and repeat imaging; early for small infarcts, delay for large or haemorrhagic\n- Everything malignant **waits for histology and staging**",
+  "sec": "Cardiac tumours",
+  "src": "Case series and reviews (Tetsuka 2015; WJC 2025; Ann Pediatr Cardiol 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are Lambl's excrescences, and what size and cause are described?",
+  "a": "- Thin, mobile, thread-like strands **on the line of valve closure** (Lambl 1856)\n- **2 mm thick or less**, **3 mm long or more**; up to ~10 mm long, 1.5 mm thick; larger/clustered = giant\n- Wear and tear: closure-line stress tears endocardium, fibrin deposits, endothelialised\n- Aortic and mitral; right-sided **under 10%**",
+  "sec": "Cardiac tumours",
+  "src": "Tex Heart Inst J 2015; Ammannaya Cardiol Res 2019; Radiopaedia",
+  "tag": "classification"
+ },
+ {
+  "q": "How do Lambl's excrescences differ from papillary fibroelastoma?",
+  "a": "- Same histology; fibroelastoma larger (may be same process)\n- **Lambl's**: on closure line, thin, often multiple\n- **Fibroelastoma**: away from closure line on leaflet surface, rounder, rarely multiple\n- Other differentials: vegetation, thrombus, redundant tissue/chordae, myxoma, artefact, dissection flap",
+  "sec": "Cardiac tumours",
+  "src": "RCPE case; Radiopaedia; Ammannaya 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "How clinically important are Lambl's excrescences, and how are they imaged?",
+  "a": "- Usually incidental TOE finding of ageing; stroke attributed to them rare: **under 0.5 per 100 person-years**\n- **TOE** is the test; 3D helps\n- Corrected: echo best for small mobile masses **under 1 cm**; MRI limited by temporal resolution; \"below CT/MRI resolution\" overstates it",
+  "sec": "Cardiac tumours",
+  "src": "Tex Heart Inst J 2015; Tyebally 2020 (corrected 3 Dec 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "How are Lambl's excrescences managed?",
+  "a": "- Incidental: **no treatment**\n- First stroke/TIA, no other cause: **antiplatelet monotherapy**\n- Recurrent emboli: **anticoagulation**, shared decision on excision\n- Recurrent despite treatment: **surgery** (\"valve cleaning\", shave and keep valve, send histology)\n- Poor adherence: surgery may be first\n- Exclude AF, PFO, arch atheroma, carotid disease, endocarditis first (standard work-up)",
+  "sec": "Cardiac tumours",
+  "src": "Ammannaya 2019; Shrestha Am J Case Rep 2022; Consultant360 (no trial, no guideline)",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the viva line for a strand on the aortic valve versus a frond on the leaflet.",
+  "a": "- Strand on the **closure line** of an older patient's aortic valve: **Lambl's excrescence, leave alone**\n- Round frond-like lesion on the **body of the leaflet**: **fibroelastoma**; if left-sided and mobile, remove",
+  "sec": "Cardiac tumours",
+  "src": "Ammannaya 2019; Shrestha Am J Case Rep 2022; Consultant360 (no trial, no guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the JACC 2026 case of a left atrial myxoma presenting as acute MI.",
+  "a": "- 31-year-old woman, chest pain and syncope; self-terminating VT, inferior ST elevation; troponin peak **2,066 ng/L**\n- Angio: abrupt tapering of LAD, diagonals, OM (**embolism**); RCA branch feeding LA microvessels (tumour vessel)\n- Echo: LVEF 54%, **4 × 3 × 2 cm** LA septal mass prolapsing across mitral\n- **Emergency resection same evening** (continuing embolic risk); trans-septal, en bloc; villiform myxoma with surface rupture; home day 12",
+  "sec": "Cardiac tumours",
+  "src": "Chan et al., JACC Case Reports 2026;31:108575, full text",
+  "tag": "viva"
+ },
+ {
+  "q": "What teaching points does the 2026 myxoma-as-STEMI case give about coronary embolism?",
+  "a": "- Consider LA myxoma in a young woman with ACS, alongside SCAD, stress cardiomyopathy, coronary embolism, AAS and PE\n- Embolism on angio: **abrupt cut-off in several distal branches** of otherwise normal arteries\n- **Tumour blush** from a coronary branch points to tumour before echo\n- **Irregular villous surface** is main embolic risk factor\n- Primary cardiac tumour incidence about **0.02%**",
+  "sec": "Cardiac tumours",
+  "src": "Chan, JACC Case Reports 2026 (teaching points)",
+  "tag": "viva"
+ },
+ {
+  "q": "How should a STEMI from myxoma embolisation be managed?",
+  "a": "- Treat as STEMI: **cath lab first** (fastest)\n- Suspect embolism if arteries otherwise normal with abrupt cut-off\n- **Aspirate** (export catheter) and send material for histology\n- Echo before leaving the lab if possible, then **early resection**\n- Stenting an embolus or thrombolysis for tumour of doubtful value (author's inference)\n- \"Under 2% of myxomas embolise to coronaries, mostly LAD\": **untraced, do not quote**",
+  "sec": "Cardiac tumours",
+  "src": "Rev Port Cardiol 2016; Intern Med 2016; Cureus 2025; Chan 2026; inference marked",
+  "tag": "decision"
+ },
+ {
+  "q": "Beyond STEMI, how else can myxoma coronary embolism present?",
+  "a": "- NSTEMI with new cardiomyopathy and unobstructed coronaries (Cureus 2025)\n- Combined: cardiac arrest, inferior STEMI and multiple posterior circulation strokes from one myxoma (case 2026)\n- Ponce Simal 2026: 54-year-old woman, no risk factors, anterior STEMI from LA myxoma (abstract only seen)",
+  "sec": "Cardiac tumours",
+  "src": "Rev Port Cardiol 2016; Intern Med 2016; Cureus 2025; Chan 2026; inference marked",
+  "tag": "decision"
+ },
+ {
+  "q": "What septal margin around a myxoma stalk is confirmed, and what is long-term survival after myxoma excision?",
+  "a": "- Septal margin **0.5 to 1 cm** (earlier note said about 5 mm)\n- 20-year survival **85 to 95%** (ICVTS 2003)\n- Carney complex **under 10%** of myxomas; **PRKAR1A in over 70%**",
+  "sec": "Cardiac tumours",
+  "src": "Source table, checked 18 Nov 2026 (Int J Health Sci 2018; ICVTS 2003; Braz J CV Surg 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "How accurate is long inversion time MRI for thrombus, and how do myxoma and thrombus differ on MRI?",
+  "a": "- Thrombus stays dark at long TI: **93% accuracy**\n- **Myxoma**: heterogeneous, bright on T2, heterogeneous enhancement\n- **Thrombus**: homogeneous, dark on T2, no enhancement unless organised",
+  "sec": "Cardiac tumours",
+  "src": "J CMR abstract PMC3559575; Br J Radiol 2014",
+  "tag": "number"
+ },
+ {
+  "q": "What features suggest a malignant cardiac tumour (Urbini 2020)?",
+  "a": "- **Right atrial** site (half of RA primaries malignant)\n- More than one chamber\n- **Over 5 cm**\n- **Haemorrhagic effusion**\n- Broad base\n- Angiosarcoma on MRI: RA, heterogeneous enhancement, large effusion",
+  "sec": "Cardiac tumours",
+  "src": "Urbini Ther Adv Med Oncol 2020; QIMS 2014 secondary summary",
+  "tag": "decision"
+ },
+ {
+  "q": "What proportion of fibroelastomas are on valves and multiple, and what conflict exists about the most excised tumour?",
+  "a": "- **Over 80%** on valves; **multiple in 9%**\n- Surgical excision standard because of embolic risk\n- Braz J CV Surg 2024 calls fibroelastoma the **most frequently excised** tumour, conflicting with surgical series showing myxoma first",
+  "sec": "Cardiac tumours",
+  "src": "Kim KJTCS 2020; Braz J CV Surg 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What is the distribution of cardiac sarcoma by chamber?",
+  "a": "- **RA 38%**, **LA 36%**, LV 8%, RV 7% (124 cases)\n- Left heart sarcoma: **22 of 24** in LA\n- Angiosarcoma favours RA, invades pericardium, cava, tricuspid; lung and bone metastases\n- Leiomyosarcoma and osteosarcoma mostly LA",
+  "sec": "Cardiac tumours",
+  "src": "ACC review 2018; Pol J Pathol 2021 (124 cases); Braz J CV Surg 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What proportion of rhabdomyomas have tuberous sclerosis, and what is the evidence for everolimus?",
+  "a": "- Commonest tumour in **newborns**; **75 to 90%** with tuberous sclerosis; regresses; surgery only for obstruction\n- **Everolimus corrected**: case reports only; systematic review **does not support routine use**; phase II trial running",
+  "sec": "Cardiac tumours",
+  "src": "Pediatr Cardiol 2017; Pediatr Rep 2021; Braz J CV Surg 2024 (corrected)",
+  "tag": "drug"
+ },
+ {
+  "q": "Where do cardiac lipoma, haemangioma and primary lymphoma usually arise, and does surgery help lymphoma?",
+  "a": "- **Lipoma**: RA, LV or pericardium; surgery if large or symptomatic\n- **Haemangioma**: RA most often\n- **Lymphoma**: RA, immunosuppression; **chemotherapy first; surgery does not improve survival**",
+  "sec": "Cardiac tumours",
+  "src": "Braz J CV Surg 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What size and mobility triggers for fibroelastoma resection are sourced?",
+  "a": "- Tyebally 2020: excise left-sided fibroelastomas **1 cm or more**; right-sided usually conservative unless obstructing or paradoxical embolism risk; antiplatelet may be considered (limited data)\n- StatPearls: **over 9 mm** and **high mobility** favour surgery\n- Surveillance of small sessile lesions **still unsourced**",
+  "sec": "Cardiac tumours",
+  "src": "Tyebally 2020 (PMC, read 25 Nov 2026); StatPearls",
+  "tag": "decision"
+ },
+ {
+  "q": "Where do cardiac paragangliomas arise and how are they prepared for surgery?",
+  "a": "- **Left atrium 55%**, interatrial septum 16%\n- Secreting tumours: **alpha- then beta-blockade** before surgery\n- TSRA ch. 83 describes \"mesotheliomas of the AV node\" with heart block and sudden death (cystic tumour of AV node is a WHO 2021 entity)",
+  "sec": "Cardiac tumours",
+  "src": "Tyebally 2020; TSRA ch. 83",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does TSRA ch. 83 confirm about myxoma symptoms and work-up?",
+  "a": "- Excision **soon after discovery**\n- Constitutional symptoms in about **20%**\n- Pre-op coronary assessment when **ACC criteria** apply\n- Annual TTE for at least **4 years** (Tyebally)\n- Age-40 threshold and IL-6 **still unsourced**",
+  "sec": "Cardiac tumours",
+  "src": "TSRA ch. 83; Tyebally 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What does the handbook advise for each type of cardiac mass, and where does it differ on fibroelastoma?",
+  "a": "- Myxoma: usually surgical; define embolic/obstructive risk, attachment, reconstruction\n- Fibroelastoma: symptoms, mobility, side, embolic risk; **no single size rule** (size alone does not decide); preserve valve\n- Sarcoma: stage with specialist oncology/pathology\n- Lymphoma: histology and systemic treatment\n- **Metastasis**: systemic or palliative plan; intervene for complications\n- Ask: safer extracardiac biopsy? Is surgery **curative, diagnostic or palliative**?",
+  "sec": "Cardiac tumours",
+  "src": "Society-integrated handbook (label: guideline), not re-verified",
+  "tag": "decision"
+ },
+ {
+  "q": "Which part of the tricuspid annulus dilates, and what are the boundaries of the triangle of Koch?",
+  "a": "- Annulus dilates along the **free wall** (anterior and posterior), **not the septum**\n- Triangle of Koch: **coronary sinus ostium, tendon of Todaro, septal leaflet annulus**\n- AV node at its **apex**, by the **anteroseptal commissure**",
+  "sec": "Tricuspid valve surgery",
+  "src": "ST4 course notes, tricuspid valve surgery",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which structures are at risk during tricuspid annuloplasty?",
+  "a": "- **AV node** at apex of triangle of Koch\n- **Right coronary artery** in the groove along anterior and posterior annulus: deep bites kink it\n- **Non-coronary sinus** of the aortic root behind the anteroseptal commissure",
+  "sec": "Tricuspid valve surgery",
+  "src": "ST4 course notes, tricuspid valve surgery",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the default tricuspid repair, and when is suture annuloplasty used?",
+  "a": "- **Incomplete rigid or semi-rigid ring**, gap at septal segment to spare the node\n- Suture annuloplasty (**De Vega, Kay bicuspidisation**): more recurrent TR; reserve for **endocarditis** or when ring undesirable",
+  "sec": "Tricuspid valve surgery",
+  "src": "ST4 course notes, tricuspid valve surgery",
+  "tag": "technique"
+ },
+ {
+  "q": "What tethering thresholds mean a ring alone is insufficient for the tricuspid valve, and what is done instead?",
+  "a": "- Tethering height **over 8 mm** or tenting area **over 1.6 cm²**\n- Ring plus **anterior leaflet augmentation** with pericardium, or replacement\n- Destroyed, rheumatic or carcinoid valve: replacement, usually **bioprosthetic**",
+  "sec": "Tricuspid valve surgery",
+  "src": "ST4 course notes, tricuspid valve surgery",
+  "tag": "number"
+ },
+ {
+  "q": "How do you avoid heart block during tricuspid replacement, and what do you do about pacing leads?",
+  "a": "- Keep and plicate leaflets; **septal sutures through leaflet tissue, not annulus**\n- Leave **permanent epicardial pacing leads**\n- Lead causing TR: reposition or extract; epicardial leads if replacing\n- Can be done on the **beating heart** if no septal defect",
+  "sec": "Tricuspid valve surgery",
+  "src": "ST4 course notes, tricuspid valve surgery",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the CTSN trial (2022) show about tricuspid annuloplasty at mitral surgery?",
+  "a": "- Adding annuloplasty for **moderate or less TR** reduced progression of TR at **2 years**\n- At the cost of more permanent pacemakers (**about 14% v 2.5%**)",
+  "sec": "Tricuspid valve surgery",
+  "src": "CTSN trial 2022 (as in course notes)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the mortality of isolated tricuspid surgery, and what is TRI-SCORE?",
+  "a": "- Isolated tricuspid surgery mortality near **8–10%**, driven by late referral\n- **TRI-SCORE (0–12)** predicts in-hospital mortality: age **≥70**, NYHA III–IV, right HF signs, furosemide **≥125 mg/day**, eGFR **<30**, raised bilirubin, LVEF **<60%**, at least moderate RV dysfunction\n- **6 or more** is high risk",
+  "sec": "Tricuspid valve surgery",
+  "src": "ST4 course notes",
+  "tag": "classification"
+ },
+ {
+  "q": "What do the mid-oesophageal four-chamber and commissural views show of the mitral valve?",
+  "a": "- **ME four-chamber (0–20°)**: both ventricles, **A2 and P2** (A1 and P1 when withdrawn to five-chamber)\n- **ME commissural (60°)**: **P3, A2, P1** from left to right of screen",
+  "sec": "Transoesophageal echo for surgeons",
+  "src": "ST4 course notes, TOE for surgeons",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What do the mid-oesophageal two-chamber and long-axis views show?",
+  "a": "- **Two-chamber (90°)**: P3 and the anterior leaflet; **LA appendage**\n- **Long axis (120–140°)**: **P2 and A2**, LVOT, aortic valve; **measure annulus and coaptation here**",
+  "sec": "Transoesophageal echo for surgeons",
+  "src": "ST4 course notes, TOE for surgeons",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What do the aortic valve short axis, bicaval and transgastric views show?",
+  "a": "- **AV short axis (30–60°)**: three cusps, commissures, coronary ostia\n- **Bicaval (90–110°)**: atrial septum, venous cannula, **PFO**\n- **Transgastric mid short axis (0°)**: all three coronary territories; filling\n- **Deep transgastric (0° with flexion)**: aortic and LVOT **gradients**",
+  "sec": "Transoesophageal echo for surgeons",
+  "src": "ST4 course notes, TOE for surgeons",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What should the pre-bypass TOE checklist include?",
+  "a": "- Confirm lesion and mechanism; anything that changes the operation (PFO, appendage thrombus, more AR than expected, second valve)\n- Baseline ventricular and regional function\n- Aortic atheroma; **epiaortic scan** if ascending in doubt\n- **Dilated coronary sinus = persistent left SVC**: retrograde cardioplegia unreliable\n- Cannula and line positions; IABP tip just below left subclavian",
+  "sec": "Transoesophageal echo for surgeons",
+  "src": "ST4 course notes, TOE for surgeons",
+  "tag": "technique"
+ },
+ {
+  "q": "What TOE findings after mitral repair indicate an acceptable result?",
+  "a": "- **No more than mild** residual MR\n- Mean mitral gradient **under 5 mmHg**\n- Coaptation length **at least 5–8 mm**\n- **No SAM**",
+  "sec": "Transoesophageal echo for surgeons",
+  "src": "ST4 course notes, TOE for surgeons",
+  "tag": "number"
+ },
+ {
+  "q": "What does a new regional wall motion abnormality on post-bypass TOE suggest after mitral surgery?",
+  "a": "- **Lateral wall** after mitral surgery: **circumflex injury** until proven otherwise\n- **Inferior wall**: usually **right coronary air**\n- Also check de-airing, prosthesis (motion, PVL, gradient), aorta at cannulation site for dissection\n- TOE relative contraindications: oesophageal stricture, varices, recent upper GI surgery",
+  "sec": "Transoesophageal echo for surgeons",
+  "src": "ST4 course notes, TOE for surgeons",
+  "tag": "complication"
+ },
+ {
+  "q": "Which guidelines are the primary source for the valve and aortic thresholds in the ST4 notes, and how should thresholds be used?",
+  "a": "- European first: **2025 ESC/EACTS VHD**, **2024 ESC aortic**, **2024 EACTS/STS aortic**, **2023 ESC endocarditis**; US (2020 ACC/AHA valve, 2022 aortic) only where different\n- Thresholds are **triggers for Heart Team discussion**, not automatic indications\n- Symptoms from a severe lesion are an indication on their own; tables matter mostly for asymptomatic patients and concomitant surgery\n- Check indexed values in **small or large patients and women** (absolute cut-offs under-call)",
+  "sec": "Echo and CT thresholds: where they went and sources",
+  "src": "ST4 course notes, how to read the thresholds sheet",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the 2025 ESC/EACTS classes for tricuspid repair at left-sided valve surgery?",
+  "a": "- **Severe TR**: Class **I**\n- **Moderate TR**: **IIa**, with **no annulus-size requirement** (old notes wrongly required 40 mm)\n- **Mild secondary TR** with annulus **≥40 mm or >21 mm/m²**: **IIb** (it was IIa in 2021)",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "2025 ESC/EACTS VHD Rec Table 9 (corrected 18 Nov 2026 from course pack)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the STS classes for surgical AF ablation and appendage occlusion at concomitant surgery?",
+  "a": "- Ablation at **non-mitral surgery**: **Class I (level B)** in STS 2023, not only for AVR and CABG\n- Appendage occlusion: **Class I (level A)**\n- STS 2017: **PVI alone not recommended** with LA **≥4.5 cm** or more than moderate MR\n- (STS 2023 guideline was published 2024; both years correct)",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "STS 2023 AF guideline (Cleveland Clinic summary); STS 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do AATS and ESC differ on surgical delay after intracranial haemorrhage in endocarditis, and what reconstruction is preferred?",
+  "a": "- Delay after ICH: **3 weeks or more (AATS)**; **4 weeks (ESC)**\n- **Biological root** preferred for destruction beyond the annulus\n- **Avoid mechanical valves** after intracranial bleeding",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "AATS 2016 endocarditis consensus (ACC summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the STS consensus recommend for arrest after cardiac surgery?",
+  "a": "- **Three shocks or pacing before massage**\n- **Amiodarone 300 mg**\n- **No routine adrenaline**\n- Resternotomy **within 5 minutes**, up to **day 10**",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "STS expert consensus on resuscitation after cardiac surgery",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should DOACs, SGLT2 inhibitors and P2Y12 inhibitors be stopped before cardiac surgery (EACTS 2024)?",
+  "a": "- Ticagrelor **at least 3 days**, clopidogrel **5**, prasugrel **7**\n- DOACs **48 to 96 hours** by drug and renal function, **without routine bridging**\n- SGLT2 inhibitors **at least 72 hours**",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "EACTS 2024 periop medication guideline, read 20 Nov 2026 (Cardiac 10)",
+  "tag": "drug"
+ },
+ {
+  "q": "What TOE coaptation values predict recurrence after aortic valve repair?",
+  "a": "- Old TOE table (memory): effective height about **9 mm**, coaptation about **5 mm**\n- EACTS 2026: coaptation **under 4 to 5 mm** or effective height **under 9 mm**: **30 to 40%** recurrence\n- Coaptation **below the annulus**: **over 70%** recurrence\n- Handbook: these numbers not re-certified by the Oct 2026 document; treat as approximate",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "EACTS 2026 aortic valve repair consensus (Cardiac 4), checked 25 Nov 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How should coronary height, neo-LVOT and access calibre on CT be treated, and what TEVAR landing zone length is quoted?",
+  "a": "- Coronary height **10–12 mm**, neo-LVOT, access ~**30 mm**: **risk markers, not automatic bans**\n- 145 HU is an **adjunct, not a rule**\n- TEVAR landing zone: master PDF says **25 mm**; sources found give **20 mm**; both stated, not confirmed",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "Handbook cross-check; master PDF cross-check",
+  "tag": "number"
+ },
+ {
+  "q": "Which items from the handbook could not be fully verified, and what was the SCTS benchmark?",
+  "a": "- **2024 ERAS/STS** perioperative statement: abstract only; ERACS bundle, glucose and temperature targets unverified\n- No SCTS clinical guideline found; **ISCP curriculum** used as the SCTS benchmark\n- Handbook says several recommendations checked only against abstracts or summaries",
+  "sec": "Handbook and guideline cross-check: cardiac",
+  "src": "EACTS 2024 periop medication, ERAS/STS 2024 (abstract only), handbook",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the preoperative elements of an enhanced recovery (ERACS) bundle for cardiac surgery?",
+  "a": "- HbA1c and albumin for risk\n- Treat **anaemia and iron deficiency**; prehabilitation\n- Stop smoking and alcohol **4 weeks** ahead\n- Clear fluids until **2 hours** before; carbohydrate drink; patient education",
+  "sec": "Perioperative management and ERACS",
+  "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the intraoperative elements of ERACS?",
+  "a": "- Antibiotic within **60 minutes** of incision\n- **Tranexamic acid**; skin bundle\n- Avoid hyperthermia on rewarming (**below 37.9 °C**)\n- Goal-directed fluids; **rigid sternal fixation** in high-risk sternums",
+  "sec": "Perioperative management and ERACS",
+  "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the postoperative elements and targets of ERACS?",
+  "a": "- Normothermia **above 36 °C**; glucose **below 10 mmol/L** by insulin infusion\n- Opioid-sparing analgesia: paracetamol, regional chest wall block, dexmedetomidine\n- **Extubate within 6 hours**; patent drains; delirium screening; early feeding and mobilisation\n- Thromboprophylaxis; early AKI detection; early line removal",
+  "sec": "Perioperative management and ERACS",
+  "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which drugs should be stopped before cardiac surgery, and for how long, according to the ERACS table?",
+  "a": "- **Aspirin**: continue\n- **Ticagrelor 3**, **clopidogrel 5**, **prasugrel 7** days\n- **Warfarin 5 days**, bridge if mechanical valve\n- **DOAC 48 hours**, longer with renal impairment\n- **SGLT2 inhibitor 3 days** (ketoacidosis)\n- **ACE inhibitor**: omit on the day",
+  "sec": "Perioperative management and ERACS",
+  "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
+  "tag": "drug"
+ },
+ {
+  "q": "What bleeding triggers re-exploration in the ERACS notes, and what transfusion threshold is supported by TRICS-III?",
+  "a": "- **Over 400 mL** in first hour; **over 300 mL/h for 2–3 h**; **over 200 mL/h for 4 h**; any tamponade\n- Restrictive Hb **75 g/L** non-inferior in **TRICS-III**",
+  "sec": "Perioperative management and ERACS",
+  "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
+  "tag": "number"
+ },
+ {
+  "q": "Summarise CALS management of arrest after cardiac surgery and the AF prevention measures given.",
+  "a": "- **Three stacked shocks** for VF, or **pacing at maximum output** for asystole, before massage\n- **Amiodarone 300 mg** after three failed shocks; **no routine adrenaline**\n- Resternotomy within **5 minutes**, standard up to **day 10**\n- AF prevention: continue beta-blockers; **posterior pericardiotomy** reduced AF in **PALACS**",
+  "sec": "Perioperative management and ERACS",
+  "src": "STS consensus (CALS); PALACS",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the Carpentier types with leaflet motion and typical cause, as used for mitral repair planning.",
+  "a": "- **I** normal: annular dilatation, perforation\n- **II** excess: prolapse or flail (**fibroelastic deficiency, Barlow**)\n- **IIIa** restricted systole and diastole: rheumatic\n- **IIIb** restricted systole: ischaemic or dilated ventricle (tethering)\n- Every repair ends with an **annuloplasty**",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, mitral repair and replacement",
+  "tag": "classification"
+ },
+ {
+  "q": "How are posterior, anterior and commissural mitral prolapse repaired?",
+  "a": "- **P2 prolapse**: triangular resection or **PTFE neochordae**; quadrangular resection with **sliding plasty** if leaflet tall\n- **Anterior leaflet**: neochordae or chordal transfer; **avoid resection**\n- **Commissural**: commissuroplasty stitch",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, mitral repair and replacement",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you repair a Barlow valve and avoid systolic anterior motion?",
+  "a": "- **Reduce posterior leaflet height** (sliding plasty or neochordae set short)\n- Use a **larger ring**\n- Annular dilatation: complete or partial ring **sized to the anterior leaflet**",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, mitral repair and replacement",
+  "tag": "technique"
+ },
+ {
+  "q": "How are ischaemic (IIIb) and rheumatic mitral regurgitation managed surgically?",
+  "a": "- **IIIb, mild tethering**: undersized complete rigid ring\n- **IIIb, marked tenting**: **chord-sparing replacement**\n- **Rheumatic**: commissurotomy and leaflet mobilisation in selected valves; **usually replacement**",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, mitral repair and replacement",
+  "tag": "decision"
+ },
+ {
+  "q": "How is SAM after mitral repair managed?",
+  "a": "- Check: saline test, then TOE (no more than mild MR, coaptation **5–8 mm or more**, mean gradient **under 5 mmHg**)\n- SAM: **fill, stop inotropes, raise afterload, slow the heart**\n- Persists: back on bypass, **shorten the posterior leaflet or upsize the ring**",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, mitral repair and replacement",
+  "tag": "complication"
+ },
+ {
+  "q": "What did the CTSN severe ischaemic MR trial show, and how is prosthesis chosen in the mitral position?",
+  "a": "- Replacement: far less recurrent MR at 2 yrs (**about 4% v 59%**), **no difference in survival or LV remodelling**\n- Preserve subvalvular apparatus (at least posterior chords)\n- **Mechanical under about 65**, **bioprosthetic over 70**; patient choice and anticoagulation risk in between",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "CTSN severe ischaemic MR trial (as in notes)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which structures are at risk around the mitral annulus, and where?",
+  "a": "- **Circumflex artery**: anterolateral commissure and P1\n- **Coronary sinus**: posterior annulus\n- **Aortic valve** (left and non-coronary cusps): anterior annulus\n- **AV node and His**: posteromedial commissure and right trigone",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, structures at risk",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What causes atrioventricular groove rupture after mitral replacement?",
+  "a": "- **Over-debridement of calcium**\n- **Oversized prosthesis**\n- **Lifting the heart** after replacement",
+  "sec": "Mitral valve disease: repair and replacement",
+  "src": "ST4 notes, structures at risk",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the three indications for endocarditis surgery, and how does a stroke or ICH affect timing?",
+  "a": "- **Heart failure, uncontrolled infection, embolic risk**\n- Ischaemic stroke without haemorrhage or coma: **do not delay**\n- Intracranial haemorrhage: delay at least **3 weeks (AATS, IIa)** to **4 weeks (ESC)** where cardiac state allows; discuss with neurosurgery and stroke\n- Splenic or other abscess: drain/resect before or at the same admission",
+  "sec": "Endocarditis: timing and operative strategy",
+  "src": "ST4 notes, endocarditis (AATS, ESC, EASE)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the EASE trial show, and which organisms lower the threshold for surgery?",
+  "a": "- Vegetation **over 10 mm** with severe valve disease: surgery **within 48 hours** gave fewer embolic events\n- **S. aureus, fungi and prosthetic valve** infection lower the threshold",
+  "sec": "Endocarditis: timing and operative strategy",
+  "src": "ST4 notes, endocarditis (AATS, ESC, EASE)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the principles of operating for endocarditis on the mitral and aortic valves?",
+  "a": "- **Radical debridement**, then reconstruct; send tissue for culture and **16S PCR**\n- **Mitral**: repair if enough leaflet (vegetectomy, pericardial patch), else replace\n- **Aortic with annular abscess**: unroof, debride, close or patch with pericardium, then valve or root; **allograft or biological root** preferred beyond annulus (AATS **IIa**)\n- Intervalvular fibrous body involved: **Commando** (double valve + fibrous body reconstruction)",
+  "sec": "Endocarditis: timing and operative strategy",
+  "src": "ST4 notes, endocarditis (AATS, ESC, EASE)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you choose a prosthesis and manage right-sided and device endocarditis?",
+  "a": "- Mechanical v biological: outcomes similar; by age and anticoagulation; **avoid mechanical after ICH or major stroke** (AATS IIa)\n- Right-sided in PWID: **vegetectomy and repair**, avoid prosthetic; valvectomy last resort\n- Device infection: **complete removal** of generator and leads\n- Aortic vegetation: coronary assessment by **CT, not catheter**",
+  "sec": "Endocarditis: timing and operative strategy",
+  "src": "ST4 notes, endocarditis (AATS, ESC, EASE)",
+  "tag": "decision"
+ },
+ {
+  "q": "How long are antibiotics given after endocarditis surgery?",
+  "a": "- Valve culture **positive**: restart full course **from the day of operation**\n- Negative: complete the original course\n- **Native 4–6 weeks**, **prosthetic at least 6 weeks**; selected stable patients oral (**POET**)\n- Expect **heart block** after root abscess surgery: leave reliable pacing wires",
+  "sec": "Endocarditis: timing and operative strategy",
+  "src": "ST4 notes, endocarditis (AATS, ESC, EASE)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the STS 2023 and ESC 2024 classes for concomitant surgical AF ablation and LAA occlusion?",
+  "a": "- Ablation at **mitral surgery**: **I, level A** (STS 2023 and ESC 2024)\n- At **non-mitral** surgery: **I, level B** for all first-time non-emergency (STS 2023); **IIa** (ESC 2024)\n- **LAA occlusion** in AF, in addition to anticoagulation: **I** (STS 2023: I, A, with or without ablation)",
+  "sec": "Surgical management of atrial fibrillation",
+  "src": "STS 2023 and ESC 2024 (as in notes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the lesion sets for surgical AF ablation and when each is used.",
+  "a": "- **PVI**: right and left vein pairs; **paroxysmal only**; not alone if LA **≥4.5 cm** or MR more than moderate (STS 2017)\n- **Left atrial maze**: PVI, roof and floor lines (box), **mitral isthmus line with CS cryo**, appendage line and closure; persistent AF at left-sided surgery\n- **Biatrial Cox-Maze IV**: plus RA lines (SVC to IVC, to tricuspid annulus, right appendage); best rhythm results, more pacemakers",
+  "sec": "Surgical management of atrial fibrillation",
+  "src": "ST4 notes; STS 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "Which energy sources are used for AF ablation lines, and what makes a line effective?",
+  "a": "- **Bipolar RF clamps** for vein and box lesions\n- **Cryoablation** for lines ending on an annulus\n- Every line **transmural** and must **reach its anchor**; a gap creates **flutter**\n- Failure predictors: LA **over about 6 cm**, long-standing persistent AF, older age",
+  "sec": "Surgical management of atrial fibrillation",
+  "src": "ST4 notes; STS 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the CTSN mitral ablation trial and LAAOS III show?",
+  "a": "- **CTSN**: freedom from AF at 1 yr **63% v 29%**; pacemakers **21% v 8%** (Atlas: 21.5 v 8.1 per 100 patient-years, unchecked; \"more pacemakers\" confirmed)\n- **LAAOS III**: occlusion at surgery cut stroke/systemic embolism **7.0% to 4.8%** over ~4 years, on top of continued anticoagulation",
+  "sec": "Surgical management of atrial fibrillation",
+  "src": "CTSN mitral ablation trial (corrected 24 Nov 2026, Atlas draft unchecked); LAAOS III",
+  "tag": "trial"
+ },
+ {
+  "q": "How should the left atrial appendage be closed, and what follow-up is needed after surgical ablation?",
+  "a": "- **Amputation and oversew** or **epicardial clip**\n- Incomplete ligation or **stump over 1 cm** is worse than leaving it\n- After: anticoagulate, antiarrhythmic **2–3 months**, rhythm monitor at **6–12 months** before stopping anything",
+  "sec": "Surgical management of atrial fibrillation",
+  "src": "CTSN mitral ablation trial (corrected 24 Nov 2026, Atlas draft unchecked); LAAOS III",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the course pack give as the corrected wording for tricuspid repair at left-sided surgery?",
+  "a": "- Severe primary or secondary TR: **Class I**\n- Moderate primary or secondary TR: **IIa, level B**, no annulus-size requirement\n- Selected mild secondary TR with annulus **40 mm or more, or over 21 mm/m²**: **IIb**",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "ST4 Consolidated Course Pack 2026; ESC press summary",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is low-flow low-gradient AS defined, and what are the classes for intervention?",
+  "a": "- Low flow: **SVi 35 mL/m² or less**\n- Symptomatic confirmed severe: **Class I** with LVEF **under 50%**; **IIa** with LVEF **50% or more**",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "Course pack; checked vs 2026 guideline summary",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the indications for surgery in right-sided endocarditis?",
+  "a": "Three **separate** indications, not one combined criterion:\n- **Persistent bacteraemia**\n- **RV dysfunction** from acute severe TR unresponsive to treatment\n- Residual tricuspid vegetation **over 20 mm** after recurrent septic pulmonary emboli",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "Course pack (ESC endocarditis), not reopened",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the course pack say about judging prosthetic valve dysfunction and TAVI device sizing?",
+  "a": "- Prosthetic dysfunction: **multiparametric**, against the **patient's own baseline** study\n- Device sizing/access depend on device and anatomy; coronary height, neo-LVOT, access calibre are **risk markers**",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "Course pack",
+  "tag": "viva"
+ },
+ {
+  "q": "At the TOE and CT stations, what should you be able to demonstrate?",
+  "a": "- **TOE**: name lesion, mechanism, supporting views, and what on the post-repair study would **send you back on bypass**\n- **CT**: orient gated images, state how each measurement was made, name **one finding that changes the plan**",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "Course pack",
+  "tag": "viva"
+ },
+ {
+  "q": "At the cardiac mass and AF stations, what must you cover?",
+  "a": "- **Cardiac mass** (mobile, near septum): compare tumour, thrombus, vegetation by **attachment and clinical context**; does more imaging change urgency?\n- **AF**: indication, lesion set, appendage strategy, **verify conduction block**, follow-up; **closing the appendage does not by itself stop anticoagulation**",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "Course pack",
+  "tag": "viva"
+ },
+ {
+  "q": "What must you show at the mitral and tricuspid wetlab, enhanced recovery and endocarditis stations?",
+  "a": "- **Mitral**: identify leaflet and scallop, justify repair, show the test\n- **Tricuspid**: three leaflets, annulus, structures at risk (AV node at anteroseptal commissure, RCA; added from anatomy), residual TR and heart block\n- **ERAS**: one pre-op goal, one post-op goal, one rescue trigger\n- **Endocarditis**: main indication, timing, imaging question, **who owns the next MDT step**\n- Rated independent, prompted, or repeat required",
+  "sec": "Course pack: cardiac corrections and practicals, 18 November 2026",
+  "src": "Course pack",
+  "tag": "viva"
+ }
+]

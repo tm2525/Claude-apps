@@ -1,0 +1,86 @@
+[
+ {
+  "q": "What are the ERS/ESTS 2025 ppo tiers (as taught) for lung resection work-up?",
+  "a": "Calculate ppoFEV1 and ppoDLCO and stratify on the **lower**:\n- **over 60%**: normal\n- **40 to 59%**: stair climb or shuttle\n- **under 40%**: CPET and V/Q SPECT\n- **under 30%**: very high risk but not an absolute bar (NICE NG122 1.4.12)",
+  "sec": "Predicted postoperative FEV1 and DLCO",
+  "src": "ST4 slides (ERS/ESTS 2025 as taught); notes Thoracic 2 and 17",
+  "tag": "number"
+ },
+ {
+  "q": "When is segment counting unreliable for ppoFEV1, and what should you use instead?",
+  "a": "- Segment counting (19 segments) **overestimates loss in heterogeneous emphysema**\n- Prefer **V/Q SPECT** there\n- ESMO: ppo **60% or more** = go ahead",
+  "sec": "Predicted postoperative FEV1 and DLCO",
+  "src": "Notes Thoracic 2 and 17; ESMO via the notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What does Thoracoscore predict, and what are its limits in UK practice?",
+  "a": "- In-hospital death after general thoracic surgery (**Falcoz 2007**), logit model, intercept -7.3737\n- French 2002 to 2005 data; **overestimates death in UK series** (Sharkey 2015, c **0.705**)\n- Use to open the consent discussion, **not to decide**\n- Note: category coding (which category scores 1) is assumed, not verified",
+  "sec": "Thoracoscore (category coding not verified)",
+  "src": "Djuric 2018; SFAR page; Falcoz 2007 abstract; coding not verified",
+  "tag": "classification"
+ },
+ {
+  "q": "How does a lung resection score on RCRI, and what are the event rates by number of factors?",
+  "a": "- Any lung resection already scores **1** (intrathoracic surgery)\n- Validation cohort (1,422): **0.4, 0.9, 7, 11%**\n- Derivation: 0.5, 1.3, 4, 9%\n- Few thoracic patients; **AUC 0.59** in 703 UK lung resections (Wotton 2013)",
+  "sec": "RCRI (Lee revised cardiac risk index)",
+  "src": "Lee 1999 Circulation (abstract); NICE NG122 1.4.3 via notes",
+  "tag": "number"
+ },
+ {
+  "q": "When does ThRCRI trigger cardiology review before lobectomy or pneumonectomy?",
+  "a": "- Score **over 1.5** (class C or D), new cardiac symptoms, or poor functional capacity: cardiology review\n- FRCS Atlas says **2 or more** (not checked)\n- Classes: 0 / 1-1.5 / 2-2.5 / >2.5 (Wotton 2013)\n- Validated in 2,621 resections (Brunelli 2011); UK AUC **0.57** (Wotton 2013)",
+  "sec": "ThRCRI (thoracic revised cardiac risk index)",
+  "src": "Brunelli 2010/2011 (abstract); Wotton 2013 tables; Atlas figure not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "When does BTS 2015 recommend using the Brock model, and what are its limits?",
+  "a": "- Nodules **8 mm or 300 mm3 or more** (and unchanged sub-solid nodules at 3 months)\n- Derived in screening smokers aged 50 to 75 (PanCan), validated in BCCA; **AUC over 0.90**\n- Full model includes spiculation\n- Brock alone is **not a reason to biopsy**",
+  "sec": "Brock (PanCan) nodule model",
+  "src": "McWilliams NEJM 2013 (full text); BTS 2015 via notes",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the Herder model built, and what are the pitfalls of the PET input?",
+  "a": "- Mayo (Swensen) probability enters as a fraction (0 to 1), plus PET uptake (faint, moderate, intense; BTS visual scale)\n- Mayo derived on **4 to 30 mm** nodules on chest films\n- PET false negatives: under **8 to 10 mm**, sub-solid, lepidic, mucinous, carcinoid\n- A negative biopsy with a high Herder score **does not exclude cancer**",
+  "sec": "Herder model (Mayo plus PET)",
+  "src": "Mourato 2020 (reproducing Swensen 1997, Herder 2005); BTS 2015",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the RAPID score used for, and what did validation in MIST2 show?",
+  "a": "- 3-month mortality risk at presentation with pleural infection (**Rahman 2014**); bands 0-2 / 3-4 / 5-7\n- **Prognostic only**: not an indication for surgery\n- MIST2: high risk **OR 14.1** for death at 3 months; medium **OR 3.2**, not significant\n- Mortality per band about **2%, 10%, 30%** (read off BTS 2023 figure, approximate)",
+  "sec": "RAPID score",
+  "src": "Rahman 2014 Chest (abstract); BTS 2023 table 18 via notes",
+  "tag": "classification"
+ },
+ {
+  "q": "What practical caveats apply to Light's criteria?",
+  "a": "- Classify exudate vs transudate from pleural fluid and serum protein and LDH\n- Use the **lab's own LDH upper limit**\n- **Do not apply to pericardial fluid** (ESC 2025)",
+  "sec": "Light's criteria",
+  "src": "BTS 2023 Appendix 1 via notes; ESC 2025 pericardial",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does the LENT score predict and how should it be used?",
+  "a": "- Survival with malignant pleural effusion (**Clive 2014**)\n- AUC **0.77, 0.84, 0.85** at 1, 3, 6 months\n- Informs discussion, **not the choice of pleural procedure** (BTS 2023)\n- Unlisted tumours (GI, sarcoma, melanoma, urological) count as 'other'",
+  "sec": "LENT score",
+  "src": "Clive 2014 Thorax (via k26 card); BTS 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How are age and SpO2 scored in STUMBL after blunt chest wall injury?",
+  "a": "- Age: **1 point per 10 years from age 10** (67 = 6)\n- SpO2: **2 points per 5% fall from 94%** (95 or more = 0; 90-94 = 2; 85-89 = 4)\n- Outcome is a composite including stay of 7 days or more",
+  "sec": "STUMBL score",
+  "src": "Battle 2014 Crit Care (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the evidence on whether STUMBL improves outcomes?",
+  "a": "- Predicts complications after blunt chest wall injury in ED (**Battle 2014**)\n- Feasibility trial: **no outcome difference**\n- One UK cohort: score of **11 or more** no better than clinician judgement",
+  "sec": "STUMBL score",
+  "src": "Battle 2014 Crit Care (full text)",
+  "tag": "trial"
+ }
+]

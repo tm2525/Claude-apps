@@ -1,0 +1,303 @@
+[
+ {
+  "q": "What monitoring is set up for an adult cardiac operation?",
+  "a": "- ECG leads out of the field\n- NIRS, end-tidal CO2, depth-of-anaesthesia monitor\n- **Radial arterial line** (femoral as well for some aortic cases)\n- Central line with or without PA catheter",
+  "sec": "Setting up",
+  "src": "TSRA Primer adult cardiac (Kraev, Shieh)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the patient positioned and prepped for cardiac surgery, and when are external defibrillator pads always used?",
+  "a": "- Supine, arms padded and tucked, shoulder roll, knees padded, warming\n- External defib pads **always for redo and minimally invasive** cases\n- Prep chin to knees; both legs for vein",
+  "sec": "Setting up",
+  "src": "TSRA Primer adult cardiac (Kraev, Shieh)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which incisions are used for which cardiac operations, beyond sternotomy?",
+  "a": "- Sternotomy: cardiac and arch surgery\n- **Clamshell**: double lung or heart-lung transplant, extensive aorta (both mammary arteries divided)\n- Right anterolateral thoracotomy: valve work after previous sternotomy\n- Left anterolateral thoracotomy: circumflex grafting",
+  "sec": "Setting up",
+  "src": "TSRA Primer adult cardiac (Kraev, Shieh)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the steps of a median sternotomy and its pitfalls.",
+  "a": "- Mark midline notch to xiphoid; one stroke through skin\n- Cautery to periosteum using the **decussation of fibres**; free notch and xiphoid\n- Test saw; **hold ventilation**; cut slowly, saw angled slightly up; control marrow\n- Pitfalls: drifting off midline, entering pericardium, innominate vein (high innominate artery in elderly women); in a redo secure peripheral cannulation first",
+  "sec": "Setting up",
+  "src": "TSRA Primer adult cardiac (Kraev, Shieh)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the surgical anatomy of the internal mammary artery.",
+  "a": "- **Second branch** of the first part of the subclavian\n- Runs **0.5 to 1 cm lateral** to the sternal edge\n- Divides at the **sixth space** into superior epigastric and musculophrenic",
+  "sec": "Mammary and vein harvest, and choosing targets",
+  "src": "TSRA Primer adult cardiac (Layton)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is the internal mammary artery taken down, and what are the pitfalls?",
+  "a": "- Lift the half sternum; open pleura or stay extrapleural\n- Start mid-vessel around the **third rib**; clip branches away from the artery; low cautery\n- Never grasp or pull the artery\n- After heparin: divide distally, check flow, papaverine, bulldog; recheck bed after protamine\n- Pitfalls: intimal injury from grasping, heat through clips",
+  "sec": "Mammary and vein harvest, and choosing targets",
+  "src": "TSRA Primer adult cardiac (Layton)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is long saphenous vein harvested by the open technique?",
+  "a": "- Start **0.5 to 1 cm in front of and above the medial malleolus**\n- Follow under vision in short skin bridges\n- Cannulate and distend gently; avoid varicosities\n- Repair avulsions with fine longitudinal sutures\n- **Reverse** the vein",
+  "sec": "Mammary and vein harvest, and choosing targets",
+  "src": "TSRA Primer adult cardiac (Layton)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is each coronary target exposed, and how is the arteriotomy made?",
+  "a": "- LAD and diagonals: cold swab behind the heart\n- Circumflex: apex to the midline, table tilted; appendage marks its course\n- Right and PDA: head down, apex to the right shoulder\n- Arteriotomy: disease-free segment beyond the lesion, opened in two stages to about **1.5 times** vessel diameter; probe before sewing\n- Pitfalls: deep intramyocardial dissection; root vent off during arteriotomy",
+  "sec": "Mammary and vein harvest, and choosing targets",
+  "src": "TSRA Primer adult cardiac (Layton)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a distal coronary anastomosis constructed?",
+  "a": "- Bevel graft at about **30 degrees**, slit the heel, match the arteriotomy\n- Double-armed **7-0 polypropylene**, parachuted; start at heel, forehand to toe, complete from the other side\n- Flush graft before tying; for the mammary release the bulldog briefly\n- Mammary pedicle: tack fascial wings to epicardium with 6-0, clear of branches",
+  "sec": "Coronary anastomoses",
+  "src": "TSRA Primer adult cardiac (Shah)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you judge graft length and construct the proximal anastomosis?",
+  "a": "- Length: fill the heart, lay graft to the aorta, then add **1 to 2 cm** with heart empty; mark vein grafts to avoid twisting\n- Proximal: **3 to 4 mm** aortotomy then punch; remove punched disc\n- Hood at about 30 degrees, **20% larger** than the hole; 6-0 polypropylene, full-thickness aortic bites\n- Pitfalls: kinks, twists, tension, calcified aorta (palpate first), retained punch tissue",
+  "sec": "Coronary anastomoses",
+  "src": "TSRA Primer adult cardiac (Shah)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the echo criteria for severe aortic stenosis and severe aortic regurgitation in the TSRA Primer?",
+  "a": "- Severe AS: area **1.0 cm2 or less** (0.6 cm2/m2), mean gradient **40 mmHg** or more, velocity **4.0 m/s** or more\n- Severe AR: jet width **65%** of LVOT or more, vena contracta **over 0.6 cm**, regurgitant volume **60 mL** or more, fraction **50%** or more, orifice **0.3 cm2** or more",
+  "sec": "Aortic valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen); thresholds in tab 4",
+  "tag": "number"
+ },
+ {
+  "q": "How does the TSRA Primer guide aortic prosthesis choice and durability?",
+  "a": "- Mechanical under about **50**; biological over 50\n- Stented bioprostheses: **over 90%** freedom from reoperation at **12 years**\n- Stentless: lower gradients in a small root but harder to implant\n- Bioprostheses fail fast in the young",
+  "sec": "Aortic valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are aortic annular sutures placed, and how is cardioplegia given in severe aortic regurgitation?",
+  "a": "- Pledgets may reduce leak in a friable calcified annulus (evidence mixed)\n- **Non-everting** pledgets on the ventricular side for stented valves\n- Even, solid bites matter more than the method\n- Severe AR: antegrade cardioplegia fails; give it **retrograde or directly** into the ostia",
+  "sec": "Aortic valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the indications for mitral surgery in the TSRA Primer?",
+  "a": "- Symptomatic severe MR\n- Asymptomatic: EF **60% or less** or LVESD **40 mm** or more; repair preferred\n- Mitral stenosis: surgery when balloon valvotomy unsuitable or failed, with **more than 2+ MR**, or persistent atrial thrombus",
+  "sec": "Mitral valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen); guideline in tab 1",
+  "tag": "decision"
+ },
+ {
+  "q": "What is in the mitral repair toolkit?",
+  "a": "- Analyse first\n- Triangular or quadrangular resection of **P2**\n- Sliding plasty for a tall posterior leaflet\n- Annuloplasty ring\n- Artificial chords (**5-0 PTFE**)\n- Patch a perforation; commissuroplasty\n- Replacement: keep the subvalvar apparatus whenever possible",
+  "sec": "Mitral valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which structures are at risk during mitral surgery, and where?",
+  "a": "- **Circumflex** and coronary sinus: posterior annulus\n- **Aortic cusps**: anterior annulus\n- **AV node and His bundle**: posteromedial trigone",
+  "sec": "Mitral valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What causes systolic anterior motion after mitral repair and how is it managed medically?",
+  "a": "- Cause: excess anterior leaflet tissue or a **tall posterior leaflet**\n- Worse with hypovolaemia, inotropes, tachycardia\n- Keep the patient **slow, tight and full**",
+  "sec": "Mitral valve",
+  "src": "TSRA Primer adult cardiac (Kakavand, Chen)",
+  "tag": "complication"
+ },
+ {
+  "q": "What aortic diameters for surgery does the TSRA Primer chapter give, and how do current guidelines differ?",
+  "a": "- Root or ascending **over 5.5 cm**; over **4.5 cm** with connective tissue disease or at other cardiac surgery; growth **over 1 cm/year**\n- Arch over 5.5 to 6 cm; descending over 6 to 6.5 cm\n- Current guidelines (tab 6) use lower thresholds: **5.0 to 5.5 cm** for root and ascending",
+  "sec": "Aorta",
+  "src": "TSRA Primer adult cardiac (Nguyen); guidelines in tab 6 differ",
+  "tag": "number"
+ },
+ {
+  "q": "How are root and arch operations planned, and what is the safe circulatory arrest time?",
+  "a": "- Root: **valve-sparing** (reimplantation or remodelling) if leaflets normal; otherwise composite graft, homograft or Ross\n- Arch priorities: **brain, then heart, then anatomy**\n- Circulatory arrest with a cerebral perfusion strategy; about **30 to 45 minutes** safe at **18 C**",
+  "sec": "Aorta",
+  "src": "TSRA Primer adult cardiac (Nguyen)",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline the approach to descending and thoracoabdominal aortic repair and its pitfalls.",
+  "a": "- Left thoracotomy, **partial left heart bypass**, sequential clamping\n- Reimplant visceral and key intercostal vessels\n- **Spinal drain**; avoid hypotension\n- Pitfalls: left recurrent nerve at the arch, paraplegia\n- Type A dissection pitfalls: coronary obstruction, AR, tamponade, malperfusion",
+  "sec": "Aorta",
+  "src": "TSRA Primer adult cardiac (Nguyen)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you recognise and manage a post-infarct VSD?",
+  "a": "- Usually in the **first week**\n- Sudden shock, new **pansystolic murmur**, **oxygen step-up** in the PA\n- Stabilise, balloon pump, then CABG with **patch closure to healthy muscle**",
+  "sec": "Heart emergencies",
+  "src": "TSRA Primer adult cardiac (Adreak)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does free wall rupture after MI present, and what must you not do?",
+  "a": "- Like a VSD **without a step-up**; effusion or haematoma on echo\n- **Do not tap the pericardium** even with tamponade\n- Controlled exploration in theatre",
+  "sec": "Heart emergencies",
+  "src": "TSRA Primer adult cardiac (Adreak)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the TSRA Primer drain-loss thresholds for re-exploration after cardiac surgery?",
+  "a": "- **700 to 1000 mL** in the first hour\n- **400 mL/h** for 2 hours\n- **300** for 3 to 4 hours\n- **200** for 4 to 5 hours\n- Sudden stop may be a blocked drain\n- EACTS thresholds in tab 10 differ slightly",
+  "sec": "Heart emergencies",
+  "src": "TSRA Primer adult cardiac (Adreak)",
+  "tag": "number"
+ },
+ {
+  "q": "How is postoperative tamponade recognised after cardiac surgery?",
+  "a": "- Hypotension, falling urine, rising lactate\n- Chest film is **insensitive**\n- Echo: **RV diastolic collapse**\n- If arrest imminent: open the chest at the bedside",
+  "sec": "Heart emergencies",
+  "src": "TSRA Primer adult cardiac (Adreak)",
+  "tag": "complication"
+ },
+ {
+  "q": "How does prosthetic valve thrombosis present and how is it treated?",
+  "a": "- Muffled click, new murmur, heart failure or embolism\n- Echo and **fluoroscopy**\n- **Surgery** for large or obstructive thrombus\n- **Fibrinolysis** if surgical risk prohibitive",
+  "sec": "Heart emergencies",
+  "src": "TSRA Primer adult cardiac (Adreak)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the transverse and oblique pericardial sinuses and Sondergaard's groove.",
+  "a": "- Transverse sinus: behind aorta and pulmonary trunk\n- Oblique sinus: behind the LA, between the pulmonary veins and IVC\n- **Sondergaard's groove** separates the atria; staying deep to the IVC keeps you in it\n- RA nearest the surgeon; RV forms most of the front",
+  "sec": "Cardiac anatomy for the surgeon",
+  "src": "TSRA Primer adult cardiac (McMullen, revising Youssef)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where are the sinus node and AV node, and what is the blood supply of the sinus node?",
+  "a": "- Sinus node: SVC/right appendage junction; artery from **RCA ~55%**, **circumflex ~45%**; may cross an atriotomy\n- AV node: **triangle of Koch** (septal tricuspid leaflet, coronary sinus, tendon of Todaro)\n- Tricuspid rings are open at the septal leaflet for this reason",
+  "sec": "Cardiac anatomy for the surgeon",
+  "src": "TSRA Primer adult cardiac (McMullen, revising Youssef)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is the mitral valve reached, how are its segments named, and where is conduction tissue below the aortic valve?",
+  "a": "- Approach: interatrial groove, dome or septum\n- A1 to A3 and P1 to P3 run **lateral to medial**\n- Conduction near the right trigone and A2\n- Aortic: conduction tissue below the **non-coronary leaflet** near its commissure with the right",
+  "sec": "Cardiac anatomy for the surgeon",
+  "src": "TSRA Primer adult cardiac (McMullen, revising Youssef)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the 'ring and loop' arrangement of the coronary arteries and coronary dominance.",
+  "a": "- Ring (AV groove): **RCA and circumflex**\n- Loop (interventricular plane): **LAD and PDA**\n- Dominance: right **80 to 85%**, left **15 to 20%**",
+  "sec": "Coronary artery anatomy",
+  "src": "TSRA Primer adult cardiac (Luc)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the branches of the left and right coronary arteries?",
+  "a": "- Left main (left sinus) → LAD and circumflex, sometimes a ramus\n- LAD: septal perforators, diagonals; types 1 to 4 by reach round the apex\n- Circumflex: obtuse marginals to lateral wall\n- RCA: conus, sinus node artery (most), RV branches, acute marginal, PDA, posterolateral",
+  "sec": "Coronary artery anatomy",
+  "src": "TSRA Primer adult cardiac (Luc)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How should a coronary angiogram be read, and which view shows the left main bifurcation?",
+  "a": "- Two **orthogonal** views; the **worse view governs**\n- **LAO caudal (spider)** view shows the distal left main and its division",
+  "sec": "Coronary artery anatomy",
+  "src": "TSRA Primer adult cardiac (Luc)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the components of the CPB circuit and where are the arterial and venous cannulae placed?",
+  "a": "- Venous cannula, reservoir, pump, membrane oxygenator, arterial cannula\n- Arterial: distal ascending aorta near the innominate; check CT for calcification; leave room for clamp, vent, proximals\n- Venous: two-stage via RA appendage; **bicaval with snares** for right heart or mitral; femoral in emergencies",
+  "sec": "Bypass fundamentals",
+  "src": "TSRA Primer adult cardiac (Strobel, revising Youssef)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key numbers for cardiopulmonary bypass in the TSRA Primer?",
+  "a": "- Heparin **400 units/kg**; ACT **over 480** before bypass\n- Systolic **under 100 mmHg** for cannulation\n- Pump-to-cannula gradient under 100 mmHg\n- Flow **2.1 to 2.5 L/min/m2**; MAP **50 to 80**\n- Cardioplegia antegrade 60 to 100 mmHg; retrograde **40 mmHg or less**; redose ~every **20 min**",
+  "sec": "Bypass fundamentals",
+  "src": "TSRA Primer adult cardiac (Strobel); 2024 EACTS guideline in tab 10",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the sequence for going on and coming off cardiopulmonary bypass.",
+  "a": "- On: arterial then venous cannula; purse-strings for vent and cardioplegia; de-air, connect wet to wet; test line; confirm ACT; start; stop ventilating once heart empty; check before clamping\n- Off: de-air via root vent; clamp off; rewarm; wean stepwise\n- **Venous out first, arterial last**; don't tie venous purse-string until arterial out; protamine",
+  "sec": "Bypass fundamentals",
+  "src": "TSRA Primer adult cardiac (Strobel, revising Youssef)",
+  "tag": "technique"
+ },
+ {
+  "q": "What heparin dose discrepancy is flagged in the bypass troubleshooting notes?",
+  "a": "- Reader's notes give **100 units/kg** on that page\n- Fundamentals chapter: **400 units/kg**; practice **300 to 400**\n- Treat 100 as an error of the page or the reader",
+  "sec": "Bypass troubleshooting",
+  "src": "TSRA Primer adult cardiac (Kramer); reader's note",
+  "tag": "number"
+ },
+ {
+  "q": "How are heparin resistance and heparin allergy managed on bypass?",
+  "a": "- Resistance: low ACT, usually **antithrombin deficiency** → more heparin, then **antithrombin concentrate or FFP**\n- Allergy: hypotension, pulmonary oedema → reverse, support, use **bivalirudin or argatroban**",
+  "sec": "Bypass troubleshooting",
+  "src": "TSRA Primer adult cardiac (Kramer)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you recognise and manage aortic dissection at cannulation?",
+  "a": "- High line pressure, low flow, falling pressure, poor return\n- **Stop the pump, clamp the lines**, confirm on TOE\n- Re-cannulate peripherally, cool and repair",
+  "sec": "Bypass troubleshooting",
+  "src": "TSRA Primer adult cardiac (Kramer)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is massive arterial air embolism on bypass managed?",
+  "a": "- **Stop the pump**, head down\n- Vent the aorta\n- **Retrograde cerebral perfusion**, cool\n- Consider hyperbaric oxygen afterwards",
+  "sec": "Bypass troubleshooting",
+  "src": "TSRA Primer adult cardiac (Kramer)",
+  "tag": "complication"
+ },
+ {
+  "q": "What causes poor venous drainage, ventricular distension and low pressure on bypass, and the responses?",
+  "a": "- Poor drainage (distended right heart, falling reservoir): kinks, air lock, clamp, malposition; add vacuum\n- Venous air lock: repair entry, lift line to walk air out\n- Distension (regurgitant valve, collateral return): vent LV or PA\n- Low pressure: aim **MAP ≥50**; vasoplegia, ACE inhibitors → noradrenaline or vasopressin",
+  "sec": "Bypass troubleshooting",
+  "src": "TSRA Primer adult cardiac (Kramer)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the three types of protamine reaction and their management?",
+  "a": "- **Type I** hypotension: vasoconstrictor\n- **Type II** anaphylaxis: stop, inotropes and vasoconstrictors\n- **Type III** pulmonary vasoconstriction with RV failure: 100% O2, pulmonary vasodilators, pressors; back on bypass if needed",
+  "sec": "Bypass troubleshooting",
+  "src": "TSRA Primer adult cardiac (Kramer)",
+  "tag": "classification"
+ },
+ {
+  "q": "What donor criteria does the TSRA Primer give for heart procurement?",
+  "a": "- Most centres prefer **under 55** years\n- MAP **over 60**, CVP **8 to 12** mmHg\n- Echo: size, function, valves, hypertrophy; angiography in older donors\n- **Heavy inotrope need** is a contraindication",
+  "sec": "Heart transplantation: the donor operation",
+  "src": "TSRA Primer adult cardiac (Chen, Kakavand, Nemoyer)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the donor heart procurement from dissection to excision.",
+  "a": "- Check consent, blood group, brain-death certification; palpate coronaries\n- Separate aorta from RPA; loop SVC; tie azygos\n- Purse-string, heparin, **wait 3 minutes**, cardioplegia cannula\n- Agree IVC cut with liver team; vent via left pulmonary vein or appendage; snare SVC; empty; clamp; cardioplegia\n- Excise IVC, SVC, aorta, then pulmonary veins and arteries; cold on ice",
+  "sec": "Heart transplantation: the donor operation",
+  "src": "TSRA Primer adult cardiac (Chen, Kakavand, Nemoyer)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pitfalls of donor heart procurement?",
+  "a": "- Clamping a **full ventricle** (distension)\n- IVC cut **too low** (short cuff) or **too high** (coronary sinus)\n- Phrenic nerve\n- Minimise ischaemic time; confirm timing with implanting team **before heparin**",
+  "sec": "Heart transplantation: the donor operation",
+  "src": "TSRA Primer adult cardiac (Chen, Kakavand, Nemoyer)",
+  "tag": "complication"
+ }
+]

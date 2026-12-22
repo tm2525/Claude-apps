@@ -1,0 +1,786 @@
+[
+ {
+  "q": "How is cardiac arrest recognised after cardiac surgery, and why is standard life support not appropriate?",
+  "a": "- VF/asystole on monitor, or ECG with **flat arterial, CVP, PA and ETCO2** traces: call it at once (I C)\n- Feel for a pulse only if in real doubt\n- **Tamponade and bleeding** are common and external massage is ineffective for both\n- Rhythm before compressions if it can be done **within 1 minute** (IIa)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the first action for each arrest rhythm after cardiac surgery (STS 2017)?",
+  "a": "- **VF/pVT**: **3 stacked shocks**, no massage between (I B)\n- **Asystole/severe bradycardia**: epicardial wires **DDD 80-100**, maximum atrial and ventricular output, or emergency button (I C)\n- **PEA with pacing running**: pause the pacemaker to exclude underlying VF (IIa C)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "decision"
+ },
+ {
+  "q": "What arterial pressure should external massage produce after cardiac surgery, and what does failure mean?",
+  "a": "- External massage **100-120/min** if first steps fail\n- Aim for systolic **over 60 mmHg** on the arterial line\n- **Under 60** means tamponade or extreme hypovolaemia: **reopen** (I C)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the second rescuer (airway) do in a post-cardiac surgery arrest?",
+  "a": "- FiO2 **100%**, **PEEP off**\n- Bag by hand, listen both sides\n- Suspected tension: large-bore cannula, **2nd space, anterior mid-clavicular line** (I C)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "decision"
+ },
+ {
+  "q": "What drugs are and are not given in arrest after cardiac surgery (STS 2017)?",
+  "a": "- After 3 failed shocks: **amiodarone 300 mg** by central line, then one shock every 2 min until chest open (IIa A)\n- **No adrenaline or vasopressin** unless an experienced clinician directs (III, harm); peri-arrest doses 50-300 micrograms\n- **No atropine** (III)\n- Stop all infusions; balloon pump to **pressure trigger**",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "drug"
+ },
+ {
+  "q": "When should resternotomy be performed in an arrest after cardiac surgery?",
+  "a": "- Two or three staff gown and glove as the arrest is called\n- Resternotomy **within 5 minutes** for any non-shockable arrest not fixed by pacing\n- And after the **third failed shock** (I)\n- Protocol applies **to day 10**; after that a senior decides (IIa C)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why are three stacked shocks given before reopening after cardiac surgery?",
+  "a": "- Shock success falls **78%, 35%, 14%** with successive shocks\n- Hence three shocks, then open\n- No AED and no mechanical compression device (III)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "number"
+ },
+ {
+  "q": "How is a patient put back on bypass after emergency resternotomy, and what is the aftercare?",
+  "a": "- Heparin **30,000 IU** to the patient plus **10,000 IU** in the reservoir; **no ACT needed** (IIa C)\n- Aortic and RA cannulae may go in without purse-strings; connect **venous cannula first** (RA pressure high)\n- Afterwards antiseptic wash-out and antibiotics (IIa B); infection in about **5%** of survivors\n- Temperature **32-36°C for ≥24 h** if comatose",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the pitfalls of resternotomy in special situations (minimal access, mitral, LIMA, tamponade)?",
+  "a": "- Minimal-access: full sternotomy by experienced operator, or **ECMO**; massage via right thoracotomy is hard\n- **Do not lift the apex after mitral surgery** (posterior LV rupture)\n- Protect the LIMA\n- Suspected tamponade: keep compressing while the **lowest part of the wound** is opened; output often returns before all wires are out (Bradshaw 2026)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is in the small resternotomy set, and how is the team and drape organised?",
+  "a": "- Scalpel, wire cutter, heavy needle holder, single-piece sternal retractor, sucker (scissors, all-in-one drape help); full set closed until chest open (I C)\n- 2-3 staff gown/glove by **closed-sleeve method, no hand-wash** (IIa C)\n- Compressions continue until drape ready; sterile compressions resume **within 10 s**",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the steps of emergency resternotomy on ICU from skin to opening.",
+  "a": "- Stop compressions; cut incision and all sutures down to wires\n- Cut every wire, pull out with heavy needle holder (one cuts, one removes); tamponade may be relieved here\n- Plates can be cut with standard wire cutters\n- Suck out blood and clot; retractor in and open\n- Output returns: stop and **wait for expert help**; cut pericardium/fat closure slowly\n- No output: find grafts, then internal massage and shocks",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is internal cardiac massage performed?",
+  "a": "- Needs prior training; beats external for coronary perfusion pressure and ROSC (IIa C)\n- Remove clot, identify grafts first\n- **Right hand over the apex** round to the back, palm up and flat; **left hand flat on the front**; squeeze with flat palms, straight fingers (two-handed, CALS-ANZ)\n- **100-120/min**, arterial systolic **>60 mmHg**",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "technique"
+ },
+ {
+  "q": "What can go wrong with internal massage, and what internal shock energy is used?",
+  "a": "- Graft avulsion, especially the **mammary**\n- One-handed massage can rupture a thin or distended RV\n- Lifting apex after mitral surgery can rupture posterior LV\n- Energy: **10-20 J** rising (TSRA Primer), paddles off distal anastomoses; **20 J** (CALS-ANZ 2022); **5 J on bypass** (LITFL, secondary)",
+  "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
+  "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
+  "tag": "complication"
+ },
+ {
+  "q": "How does tamponade present after cardiac surgery?",
+  "a": "- Falling index and urine output\n- Rising and **equalising filling pressures**\n- Acidosis, rising inotropes, narrow pulse pressure\n- Drains that **stop suddenly**\n- Clinical diagnosis: quiet drains and limited echo **do not exclude** retained blood",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16, 17; TSRA ch. 86, 116; FRCS Atlas notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the first steps in suspected tamponade after cardiac surgery?",
+  "a": "1. Call surgeon; theatre or bedside set ready\n2. Check drains patent\n3. Avoid positive pressure and diuretics; a short fluid bolus may help (ESC 2025)\n4. Echo if time: RV diastolic collapse **over a third of the cycle**, fixed vena cava; don't wait if unstable\n- Then **re-sternotomy, not a needle** early after surgery; unstable: reopen at bedside (re-explore I B, PBM 2024)",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16, 17; TSRA ch. 86, 116; FRCS Atlas notes",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes late tamponade after cardiac surgery, and how often do postoperative effusions progress?",
+  "a": "- Late tamponade follows **pacing wire removal** or **over-anticoagulation**\n- Moderate-large postoperative effusions progress to tamponade in about **10%**, within a month (ESC 2025)\n- External massage ineffective; systolic <60 on massage means reopen",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16, 17; TSRA ch. 86, 116; FRCS Atlas notes",
+  "tag": "complication"
+ },
+ {
+  "q": "How is a subxiphoid re-exploration performed for delayed tamponade?",
+  "a": "- **3-5 cm** midline incision over the xiphoid\n- Open linea alba; resect/divide xiphoid; finger dissection retrosternally; lift sternum to show diaphragmatic pericardium\n- Open pericardium; suction fluid and clot; inspect front and both lateral faces for bleeding\n- Tube drain on suction; window technique **28 or 32 F** through separate stab\n- Not controlled: full resternotomy",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Rylski, EJCTS 2010; Langdon 2016; Muhammad 2011; TSRA ch. 86",
+  "tag": "technique"
+ },
+ {
+  "q": "When is pericardiocentesis not appropriate for tamponade?",
+  "a": "- **Early after cardiac surgery** (resternotomy instead)\n- **Aortic dissection** or **free-wall rupture** (surgery; small aspirations to systolic ~90 only as a bridge)\n- Diagnosis in **penetrating trauma**\n- Relative: uncorrected clotting, platelets **under 50**",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16; De Carlini 2017; ESC 2025; TSRA ch. 114",
+  "tag": "decision"
+ },
+ {
+  "q": "What equipment, position and landmarks are used for subxiphoid pericardiocentesis?",
+  "a": "- 16-18 G Teflon-sheathed needle, J-wire, 6-8 F dilator, pigtail (ESC 2025: 16-20 G under echo/CT/fluoro)\n- Semi-reclined about **30°**, slightly left; ECG, arterial and venous pressures; resus ready\n- Between xiphisternum and left costal margin, needle **15-30°** to skin, aimed at **left shoulder**\n- Mayo: entry from echo, point nearest probe with most fluid, often para-apical",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16; De Carlini 2017; ESC 2025; TSRA ch. 114",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you confirm needle position and drain the pericardium during pericardiocentesis?",
+  "a": "- Advance aspirating; on fluid go 2 mm further, pass sheath, withdraw needle\n- Bloody fluid may be ventricle: inject ~**5 ml agitated saline**, see bubbles in pericardium\n- J-wire, nick, dilate, pigtail; chest film for pneumothorax\n- First drainage **under 500 ml** (avoid decompression syndrome); remove at **<30 ml/day**",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16; De Carlini 2017; ESC 2025; TSRA ch. 114",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of pericardiocentesis?",
+  "a": "- Too steep: **peritoneum and liver**\n- Too medial: **right atrium**\n- Major complications **0.3-3.9%**\n- Myocardial or coronary puncture can be silent and appear later as haemopericardium or clot",
+  "sec": "2. Tamponade after cardiac surgery",
+  "src": "Cardiac 16; De Carlini 2017; ESC 2025; TSRA ch. 114",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the first steps for a bleeding patient after cardiac surgery, in order?",
+  "a": "1. **Warm to 37°C**; control pressure, agitation, shivering (systolic ≤120-130, Atlas, not checked)\n2. Check drains patent\n3. **Protamine** if ACT **>130 s** or aPTT >1.5 × normal\n4. Correct temperature, acid-base, ionised Ca, coagulopathy (I C); products for what is abnormal\n5. Tell surgeon early; viscoelastic testing must not delay indicated re-exploration",
+  "sec": "3. Mediastinal bleeding and re-exploration",
+  "src": "Cardiac 13, 17; TSRA Primer; EACTS/EACTAIC PBM 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What drain loss thresholds for re-exploration do the different sources give?",
+  "a": "- **PBM 2024**: instability/tamponade (I B); otherwise rate/volume without coagulopathy (IIa C); no volumes; early, within 4 h may help (IIa B)\n- **TSRA ch. 118**: **500 mL** first hour; 400/h × 2 h; 300/h × 3 h; **1 L in first 4 h**\n- **TSRA ch. 50**: 400, 300, 200 mL/h\n- **Cardiac 12**: >700-1000 first hour; >400/h × 2; 300 × 3-4; 200 × 4-5 h\n- **Primer**: >200 mL/h generally; trend matters more",
+  "sec": "3. Mediastinal bleeding and re-exploration",
+  "src": "EACTS/EACTAIC PBM 2024; TSRA ch. 118, ch. 50; Cardiac 12 (Adreak); TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "How often is re-exploration needed, how often is bleeding surgical, and what is the mortality?",
+  "a": "- Re-operation **under 4%**\n- **Over 50%** of bleeding is surgically correctable\n- Re-exploration mortality **15%** (ACTACC audit 2018)\n- Do not persist with products for surgical bleeding; a drain that suddenly stops may be blocked\n- PEEP can slow ooze but lowers venous return and stretches a mammary graft\n- Persistent severe bleeding: packing or delayed sternal closure",
+  "sec": "3. Mediastinal bleeding and re-exploration",
+  "src": "Cardiac 17; PBM 2024 (ACTACC audit 2018); TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "Which surgical sites should be checked at re-exploration for bleeding after CABG?",
+  "a": "- **Mammary bed** on the chest wall\n- **Side-branch clips** on the mammary\n- Aortotomy\n- Anastomoses\n- Cannulation sites\n- **Sternal wire holes**\n- No order of inspection found in sources",
+  "sec": "3. Mediastinal bleeding and re-exploration",
+  "src": "Cardiac 17; PBM 2024 (ACTACC audit 2018); TSRA Primer",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the steps for massive arterial air embolism on bypass?",
+  "a": "1. **Stop the pump**; clamp arterial and venous lines\n2. **Steep head-down**\n3. 100% oxygen\n4. **Vent the aortic root**\n5. **Retrograde cerebral perfusion** via SVC (or carotid occlusion)\n6. De-air circuit, refill reservoir, restart and finish\n7. Some give steroids and mannitol; hyperbaric O2 afterwards; 2024 guideline adds hypothermia",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Cardiac 14; TSRA ch. 49; EACTS/EACTAIC/EBCP 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the sources of air embolism on bypass, and what adjuncts help remove cerebral air?",
+  "a": "- Sources: circuit, field, vascular access; **vacuum-assisted drainage** adds risk\n- TOE confirms\n- Air can also be let out of cerebral vessels backwards by removing the aortic cannula or stabbing the aorta (Agrawal 2006, case report)\n- Historical: Hendriks found retrograde perfusion removed only **47%** of a gas bolus\n- After any air event: neurological assessment; hyperbaric O2 if available",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Cardiac 14; TSRA ch. 49; EACTS/EACTAIC/EBCP 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is aortic dissection at cannulation recognised on bypass, and how common is it?",
+  "a": "- Incidence **0.06-0.23%** (Wu); 0.04-0.97% of cardiac operations (EACTS 2026)\n- Wall haematoma, fall in **right radial pressure**, falling oximetry\n- Line pressure out of step with arterial line, poor venous return, failed arrest",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Cardiac 6, 14; Wu 2026; EACTS 2026 iatrogenic aortic dissection consensus (full text, no classes)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is iatrogenic aortic dissection at cannulation managed (EACTS 2026 consensus)?",
+  "a": "- Cut flow through the aortic cannula; TOE of arch and descending aorta; remove cannula\n- Re-establish bypass via uninvolved artery: **right axillary, innominate or direct aortic**\n- Cool; usually ascending and hemiarch replacement\n- With malperfusion: proximal aorta before the planned operation\n- Femoral (minimal access) perfusion: stop retrograde flow, sternotomy, perfuse antegradely",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Cardiac 6, 14; Wu 2026; EACTS 2026 iatrogenic aortic dissection consensus (full text, no classes)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the mortality of iatrogenic aortic dissection?",
+  "a": "- About **30%** if found early, higher if missed (EACTS/EACTAIC/EBCP 2024)\n- **29.0%** in-hospital (Wu series)\n- EACTS 2026: **over 40%** if recognised late, **over 60%** if recognition delayed\n- GERAADA 30-day **16%** vs 17% for spontaneous type A",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Cardiac 6, 14; Wu 2026; EACTS 2026 iatrogenic aortic dissection consensus (full text, no classes)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the three types of protamine reaction and how is each treated?",
+  "a": "- **Type I** (fast injection, hypotension): stop, support\n- **Type II** (anaphylaxis): stop, steroids, antihistamine\n- **Type III** (pulmonary vasoconstriction, RV failure): stop, **full heparin, back on bypass**",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Cardiac 14; TSRA ch. 49",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you manage failure to oxygenate and other equipment problems on bypass?",
+  "a": "- First **prove it is the oxygenator**: sweep flow, FiO2, wet-out\n- Then change-out (interrupts support), parallel replacement or **piggyback** oxygenator\n- High-pressure excursion (1.14-1.8%): heparin, antithrombin, epoprostenol, haemodilution to avoid change-out\n- Venous airlock: lift and refill line, reseat cannula, repair caval tear\n- Hand cranks and batteries are agreed safety features; checklists, simulation and drills **I B**",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "Matte, J Extra Corpor Technol 2024; EACTS/EACTAIC/EBCP 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the routine vent sites and de-airing adjuncts during cardiac surgery?",
+  "a": "- Vents: aortic root (cardioplegia side port), **right superior pulmonary vein**, main PA, LA or LV directly\n- **CO2 in the field**: more soluble and denser than air; fewer microemboli in three meta-analyses, neurocognitive benefit in one single-centre RCT\n- TOE shows residual air and guides de-airing\n- Before separation: bleeding, beating, breathing, temperature ~**36°C**\n- No guideline gives a step-by-step de-airing sequence",
+  "sec": "4. Massive air embolism and other emergencies on bypass",
+  "src": "TSRA ch. 49; EACTS/EACTAIC/EBCP 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What structures are at risk at redo sternotomy, and what are the first actions if one is entered?",
+  "a": "- At risk: **RV (commonest)**, innominate vein, aorta, grafts, conduits\n1. **Stop; do not spread the retractor**\n2. Push sternal edges back together; pack and compress\n3. Full heparin; **peripheral bypass** (femoral/axillary artery, femoral vein)\n4. Cool, then re-enter and repair with heart decompressed",
+  "sec": "5. Injury at redo sternotomy",
+  "src": "Cardiac 11; ST4 course notes; TSRA",
+  "tag": "decision"
+ },
+ {
+  "q": "How are a divided mammary graft, air and an entered aorta managed at redo sternotomy?",
+  "a": "- **Mammary divided**: bypass at once; perfuse the graft or its territory; regraft\n- **Air**: head down, CO2 in the field, vent the aorta\n- **Aorta entered**: cool to **20-22°C**, circulatory arrest with brain perfusion, then open the whole sternum",
+  "sec": "5. Injury at redo sternotomy",
+  "src": "Cardiac 11; ST4 course notes; TSRA",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you plan and perform a safe redo sternotomy?",
+  "a": "- Gated CT: **under 10 mm** behind sternum, or adherent, is high risk; graft angiography\n- External pads on; blood in theatre; femoral/axillary vessels exposed or wired\n- Cut old wires but **leave them in as a depth guard**; oscillating saw through anterior table\n- Lift edges, divide posterior table under vision with **ventilation held**\n- Very high risk: **on bypass, cooled and decompressed** first\n- Patent mammary changes everything; stay off patent vein grafts (atheroembolism)",
+  "sec": "5. Injury at redo sternotomy",
+  "src": "Cardiac 11; ST4 course notes; TSRA",
+  "tag": "technique"
+ },
+ {
+  "q": "How does acute aortic dissection present, and how is the ADD-RS used?",
+  "a": "- Abrupt severe chest/back pain (about **6.4% painless**), shock, pulse deficit, new AR, effusion, stroke, limb or gut ischaemia\n- **ADD-RS ≥2**: CT without delay\n- ADD-RS **<2** with D-dimer **<500 ng/mL** makes it unlikely (I B)",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; ESC 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What blood pressure and heart rate targets do the guidelines give in acute aortic dissection?",
+  "a": "- ESC 2024: SBP **<120**, HR **≤60**\n- EACTS/STS 2024: SBP 100-120, HR 60-80\n- AATS 2021: SBP 100-120, HR <60\n- TSRA ch. 75: SBP <110\n- **Rate control first** (IV labetalol or esmolol); vasodilator only after (AATS IIa C)",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "tag": "number"
+ },
+ {
+  "q": "What are the first-hour priorities for suspected acute type A dissection?",
+  "a": "- Arterial line, monitored bed, opiates, crossmatch\n- **ECG-gated CT neck to pelvis** (I C); focused TTE; TOE if unstable\n- No thrombolysis or dual antiplatelets until aorta imaged (no guideline wording found)\n- Hypotension: fluid to systolic **90**; pressors may propagate the false lumen (AATS IIa C)\n- Call aortic surgeon; transfer to aortic centre if none on site (IIa B)",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the guidelines say about surgery for type A with brain or mesenteric malperfusion?",
+  "a": "- Type A: emergency surgery (**I B**), including with brain malperfusion (**IIa B**)\n- Mesenteric malperfusion, newest first:\n- EACTS/STS 2024: revascularisation before repair may be considered (IIb C)\n- ESC 2024: immediate surgery, angiography for percutaneous repair before or straight after\n- ACC/AHA 2022: either order (2a); AATS 2021: reasonable to delay proximal repair (IIa B)",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "tag": "guideline"
+ },
+ {
+  "q": "What defines complicated type B dissection and how is it treated?",
+  "a": "- Rupture, malperfusion, extension, expansion, refractory hypertension, or **pain over 12 h**\n- **Emergency TEVAR first line** (I B)\n- Open if anatomy unfavourable (ESC 2024)",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the untreated mortality of type A dissection and the impact of malperfusion?",
+  "a": "- Untreated: **1-2% per hour** (ESC 2024); **0.5% per hour** (EACTS/STS 2024)\n- Malperfusion syndrome mortality **30.5%** vs 6.2% without\n- Mesenteric malperfusion **65-95%**",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "tag": "number"
+ },
+ {
+  "q": "How is tamponade in type A dissection and catheter-induced dissection managed?",
+  "a": "- Tamponade: do not drain unless arresting, then only enough to restore output (memory row, not checked); AATS: acceptable for imminent arrest, must not delay surgery\n- Catheter dissection confined to root: non-operative reasonable (AATS IIa B)\n- EACTS 2026 (Dunning class): I stented or watched; II controversial (watch, ostial stent or ascending replacement); III to tertiary aortic centre",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you look for on CT in a type A dissection in two minutes?",
+  "a": "- Non-contrast first (bright crescent = IMH), then gated arterial neck to pelvis\n- Flap in ascending aorta = type A, wherever the entry tear\n- Double contour at root (left anterior, right posterior) jumping between slices = **pulsation artefact**: gate or TOE\n- Root: flap to valve distance, each coronary ostium\n- Pericardium: dense fluid = rupture; flat RV = tamponade",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "Cardiac 6, 9; ESC 2024; Abbas 2014; Valente 2016; Dreisbach",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How are the true and false lumens distinguished on CT, and what branch and access details matter?",
+  "a": "- **False lumen**: beak sign, larger channel, cobweb strands\n- **True lumen**: outer wall calcium, continuous with normal aorta, inner channel in arch\n- Arch vessels: flap in each, lumen of origin\n- Coeliac, SMA, renals: lumen of origin; static vs dynamic obstruction; kidneys enhancing equally\n- Iliacs/femorals: which side has true lumen; right axillary free of dissection",
+  "sec": "6. Acute type A dissection (first hour) and complicated type B",
+  "src": "Cardiac 6, 9; ESC 2024; Abbas 2014; Valente 2016; Dreisbach",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What defines high-risk PE and how does ESC 2019 stratify risk?",
+  "a": "- High risk: **arrest**; obstructive shock (SBP <90 or pressors, with hypoperfusion); or SBP <90 or fall ≥40 for >15 min\n- Intermediate-high: PESI III-V/sPESI ≥1 with **both RV dysfunction and raised troponin**\n- Intermediate-low: one or none of RV dysfunction/troponin\n- Low: no instability, PESI I-II, no RV dysfunction, troponin negative",
+  "sec": "7. High-risk (massive) pulmonary embolism",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the first steps in high-risk PE (ESC 2019)?",
+  "a": "1. **UFH**, weight-adjusted bolus, without delay (I C)\n2. Fluid **≤500 mL**, only if CVP low\n3. Noradrenaline and/or dobutamine (IIa C)\n4. **Avoid intubation** if possible (induction and PPV can precipitate collapse)\n5. Bedside echo; CTPA when stable; call PE team (IIa C)",
+  "sec": "7. High-risk (massive) pulmonary embolism",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "What reperfusion options does ESC 2019 give for high-risk PE, with classes?",
+  "a": "- Systemic thrombolysis (alteplase 100 mg, TSRA): **I B**\n- Surgical embolectomy when lysis contraindicated or failed: **I C**\n- Catheter-directed treatment: **IIa C**\n- ECMO with embolectomy or catheter treatment for collapse/arrest: **IIb C**\n- Rescue lysis if intermediate-risk deteriorates: **I B**",
+  "sec": "7. High-risk (massive) pulmonary embolism",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the surgeon's indications for pulmonary embolectomy and its outcomes?",
+  "a": "- Massive PE with collapse and lysis contraindicated\n- **Clot in transit**\n- Clot straddling a **patent foramen**\n- In-hospital mortality **26.3%** (Kalra 2017), **21.96%** (Rahouma 2024); arrest before surgery is main predictor\n- Collapse on induction: prepare for fast central cannulation\n- AHA/ACC 2026 categories A-E; in E, lysis, catheter lysis and thrombectomy all 2a (secondary)",
+  "sec": "7. High-risk (massive) pulmonary embolism",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "How should mechanical complications after MI be recognised and first managed?",
+  "a": "- Sudden hypotension, recurrent pain, new murmur, pulmonary oedema or raised JVP in first days: **emergency echo** (I C)\n- Arterial/central lines; Shock Team and surgeon\n- **Balloon pump** for instability (IIa C)\n- Coronary angiography unless instability demands immediate surgery\n- Emergency surgical or catheter repair after Heart Team (I C); grafting at same operation if needed",
+  "sec": "8. Post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC/EACTS 2026; ESC 2023; TSRA ch. 51; tMCS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How does free-wall rupture present and how is it managed?",
+  "a": "- Most within **24-48 h**; tamponade, arrest or shock; ooze may present later\n- Strict pressure control; VA-ECLS must not delay surgery\n- **Microaxial pump contraindicated**\n- Surgery in minutes to hours; **sutureless patch** for an ooze\n- Mortality: surgery **30-35%**; without about **90%**\n- Pericardiocentesis may dislodge sealing clot; re-rupture **7-17%**",
+  "sec": "8. Post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC/EACTS 2026; ESC 2023; TSRA ch. 51; tMCS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How is post-infarct VSD managed, and how do sources differ on timing?",
+  "a": "- New murmur; over **80% in shock**\n- Bridge: lower SVR, balloon pump, **VA-ECLS before closure (I B)**\n- Microaxial pump IIb C; large defect **III C** (LV unloading alone can reverse the shunt)\n- Patch repair or infarct exclusion; mortality **19-60%**\n- TSRA: shock is an indication to operate; tMCS 2025: delayed repair preferred, with support to get there",
+  "sec": "8. Post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC/EACTS 2026; ESC 2023; TSRA ch. 51; tMCS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How is papillary muscle rupture after MI managed?",
+  "a": "- About **80% within 5-7 days**; pulmonary oedema, shock; murmur may be soft\n- Balloon pump first; VA-ECLS if not enough; active LV unloading as bridge (IIa C)\n- Complete rupture: operate now; **replacement in 70-90%**\n- Mortality: surgery **20-40%**; without up to 80%\n- **Posteromedial** muscle in **77%** (single blood supply)",
+  "sec": "8. Post-infarct mechanical complications",
+  "src": "Cardiac 5; ESC/EACTS 2026; ESC 2023; TSRA ch. 51; tMCS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How is low cardiac output syndrome defined after cardiac surgery, and when should you act?",
+  "a": "- Low index with raised left-sided filling pressures and poor perfusion: oliguria, congestion, confusion, rising lactate\n- Function normally dips at **6-8 h**, recovers by **24-48 h**\n- Act on index **under 2.0** once rate, rhythm, loading corrected and tamponade excluded",
+  "sec": "9. Low cardiac output syndrome",
+  "src": "Cardiac 17; TSRA ch. 116, 47, 50",
+  "tag": "decision"
+ },
+ {
+  "q": "In what order do you work through low cardiac output after cardiac surgery?",
+  "a": "1. Rate and rhythm: **pace at 90-100**; treat AF\n2. Preload: narrow optimum; CVP **10-12**\n3. Contractility: dobutamine; **milrinone** for high SVR or RV failure; **adrenaline** for low SVR\n4. Afterload: vasodilator if SVR **>1500** with high pressure; vasoconstrictor if **<800**\n5. Exclude tamponade and graft failure: echo, 12-lead ECG",
+  "sec": "9. Low cardiac output syndrome",
+  "src": "Cardiac 17; TSRA ch. 116, 47, 50",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the haemodynamic targets in managing low cardiac output after cardiac surgery?",
+  "a": "- MAP **>65 mmHg**\n- Cardiac index **>2.0-2.2**\n- Urine **0.5-1 mL/kg/h**\n- SvO2 **>60%**\n- Hb **≥7 g/dL**",
+  "sec": "9. Low cardiac output syndrome",
+  "src": "Cardiac 17; TSRA ch. 116, 47, 50",
+  "tag": "number"
+ },
+ {
+  "q": "How much flow does each escalation device add in low output, and what are the triggers for support?",
+  "a": "- Balloon pump about **0.5 L/min** (TSRA); 0.5-1.0 (tMCS 2025)\n- Impella CP up to **4.3 L/min**; 5.5 up to **5.5 L/min**\n- VA-ECMO **50-70 mL/kg/min**\n- Cannot wean from bypass despite optimal measures: immediate temporary support (**I B**)\n- Escalating drug doses are an indication for support; no score cut-off (IIa B)\n- No forced weaning on high-dose drugs (**III B**)",
+  "sec": "9. Low cardiac output syndrome",
+  "src": "k3; tMCS 2025; TSRA ch. 116, 122; EACTS/EACTAIC/EBCP 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How is acute RV failure recognised after cardiac surgery?",
+  "a": "- Low output despite volume with normal LV; **high CVP, normal wedge**\n- CVP >15, CVP:wedge **>0.8** (Atlas, not checked)\n- Echo: TAPSE **<1.7 cm**, S' **<10 cm/s**, FAC **<35%**\n- TAPSE and S' can fall after surgery without true dysfunction",
+  "sec": "10. Acute right ventricular failure",
+  "src": "Cardiac 13, 17; TSRA Primer; FRCS Atlas draft (not checked) for CVP figures",
+  "tag": "decision"
+ },
+ {
+  "q": "How is acute RV failure managed after cardiac surgery?",
+  "a": "1. Find cause: ischaemia/**right coronary air**, protamine reaction, PH crisis, embolism, tamponade\n2. Preload: small boluses only if empty; otherwise offload (diuresis, filtration)\n3. Afterload: correct hypoxia, hypercapnia, acidosis; lower PEEP; **iNO or prostacyclin**\n4. Inotrope after excluding ischaemia (milrinone/dobutamine or adrenaline) + **vasopressor** for coronary perfusion\n5. Then RV support device; VA-ECMO if LV failing too; Impella RP up to 4 L/min",
+  "sec": "10. Acute right ventricular failure",
+  "src": "Cardiac 13, 17; TSRA Primer; FRCS Atlas draft (not checked) for CVP figures",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pitfalls in RV failure after cardiac surgery?",
+  "a": "- Distended RV pushes the septum left and underfills the LV: **more fluid makes it worse**\n- At least **20%** after an LVAD\n- Right coronary air after de-airing: back on bypass at **high perfusion pressure**; usually reversible (ISHLT 2023)",
+  "sec": "10. Acute right ventricular failure",
+  "src": "Cardiac 13, 17; TSRA Primer; FRCS Atlas draft (not checked) for CVP figures",
+  "tag": "complication"
+ },
+ {
+  "q": "How is vasoplegia defined after cardiac surgery, and who is at risk?",
+  "a": "- Low pressure, normal/high output, low resistance; **5-25%** of cardiac surgery\n- MAP **<60-65**, index **>2.2**, SVR **<800**, not corrected by filling (Atlas, not checked)\n- Risk: **ACE inhibitors**, calcium blockers, endocarditis, long bypass, low EF, **LVAD** (primary vasoplegia after LVAD 33-48%)",
+  "sec": "11. Vasoplegia",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft (not checked) for numbers",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the drug ladder for vasoplegia (EACTS/EACTAIC/EBCP 2024)?",
+  "a": "1. Exclude low output, bleeding, tamponade; stop vasodilators; cultures if fever\n2. Alpha-1 agonist and/or vasopressin (**I C**): noradrenaline from **0.05 mcg/kg/min**; vasopressin **0.01-0.04 units/min**\n3. Refractory: **methylene blue or terlipressin (IIa B)**\n4. Then **hydroxocobalamin or angiotensin II (IIb C)**\n- Titrate to MAP >65",
+  "sec": "11. Vasoplegia",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft (not checked) for numbers",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the cautions with vasoplegia rescue drugs?",
+  "a": "- Methylene blue: avoid in **G6PD deficiency** (Atlas, not checked); SSRI interaction mentioned but source not located\n- Rescue drugs can cause **peripheral and splanchnic ischaemia**\n- Guideline classes written for vasoplegia on bypass; same ladder applied after bypass\n- No source in notes for steroids in vasoplegia",
+  "sec": "11. Vasoplegia",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft (not checked) for numbers",
+  "tag": "complication"
+ },
+ {
+  "q": "How does graft failure present after CABG, and what are the first steps?",
+  "a": "- Ischaemic ECG change, ventricular arrhythmia, new RWMA, instability, biomarker rise; under sedation maybe only pulmonary oedema, hypotension or VT\n- 12-lead ECG: **ST elevation with reciprocal depression** more reliable\n- Echo (TTE then TOE); support circulation, balloon pump if needed\n- **Do not wait for the troponin peak**\n- Urgent angiography (**I C**); surgeon and interventionist decide together (I C)",
+  "sec": "12. New ischaemia or graft failure after CABG",
+  "src": "Cardiac 17; ESC/EACTS 2018; EACTS 2024; Fifth UDMI 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "After angiography for graft failure post-CABG, when is PCI chosen and when redo surgery?",
+  "a": "- **PCI** to the native vessel or mammary graft; **avoid the fresh vein graft and the anastomosis**\n- **Redo surgery** for a clear anastomotic error, several occluded grafts or anatomy unsuitable for PCI\n- Graft failure causes about **two thirds**; about **a third** of angiograms show no culprit",
+  "sec": "12. New ischaemia or graft failure after CABG",
+  "src": "Cardiac 17; ESC/EACTS 2018; EACTS 2024; Fifth UDMI 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How do the Fifth UDMI, Fourth UDMI, ARC-2 and SCAI define MI after CABG?",
+  "a": "- **Fifth UDMI 2026**: within 30 days; troponin **>35 × URL at 24 h** makes it \"likely\" and prompts imaging; confirmed by graft failure/coronary impingement and/or new RWMA or viability loss\n- **Fourth UDMI 2018 (type 5)**: within 48 h; troponin **>10 × URL** plus new Q waves, new occlusion, or new loss of viable myocardium\n- **ARC-2**: >35 × with support; **70 × alone**\n- **SCAI**: CK-MB >10 × or troponin **>70 × alone**",
+  "sec": "12. New ischaemia or graft failure after CABG",
+  "src": "Cardiac 17; ESC/EACTS 2018; EACTS 2024; Fifth UDMI 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "Which coronaries are at risk after valve surgery, and how do Q waves and late graft failure count under the Fifth UDMI?",
+  "a": "- Mitral repair: **circumflex**\n- Tricuspid repair: **right coronary**\n- Root: the **button**\n- Q waves can be transient early after CABG and **no longer count alone**\n- Graft failure after 30 days is a **primary MI**",
+  "sec": "12. New ischaemia or graft failure after CABG",
+  "src": "Cardiac 17; ESC/EACTS 2018; EACTS 2024; Fifth UDMI 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "How common are AF and AV block after cardiac surgery, and what does atrial kick contribute?",
+  "a": "- AF in **30-40%**\n- Atrial kick is **10-20%** of output\n- Transient AV block in **25%**",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Cardiac 13, 17; TSRA Primer (US dosing); TSRA ch. 116",
+  "tag": "number"
+ },
+ {
+  "q": "What is the immediate management of unstable VT, AF and heart block after cardiac surgery (TSRA Primer)?",
+  "a": "- VT with pulse, unstable: synchronised **100 J** biphasic, then amiodarone\n- AF unstable: synchronised **120-200 J** (TSRA Primer, US; see RCUK 2025 update)\n- AF stable new: amiodarone **150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h**\n- Any: O2, volume, K (keep **4.0**), Mg, 12-lead\n- Mobitz II or CHB: **DDD** via epicardial wires; no wires/capture: transcutaneous then transvenous",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Cardiac 13, 17; TSRA Primer (US dosing); TSRA ch. 116",
+  "tag": "decision"
+ },
+ {
+  "q": "After new AF or complete heart block after surgery, what are the next steps?",
+  "a": "- New AF: look for trigger (bleeding, embolism, pneumothorax, pericardial problem, ischaemia, infection); reduce catecholamines (AATS 2014, I C)\n- AF of unknown duration without anticoagulation: **rate control, not cardioversion**\n- Complete block: observe **at least 5 days** before permanent system, shorter if no escape rhythm (ESC 2021, I C)",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Cardiac 13, 17; TSRA Primer (US dosing); TSRA ch. 116",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you troubleshoot epicardial pacing with no spikes or spikes without capture?",
+  "a": "- **No spikes**: check wires at skin and all connections; replace cable; box on, battery, mode; **oversensing**: raise the sensitivity value, treat shivering\n- **Spikes without capture**: check connections; recheck threshold and raise output; **echo for effusion**; with atrial pacing ask if AF has started\n- Compromise: transcutaneous pacing; new epicardial or transvenous wire",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Gillham and Barr, BJA Educ 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What epicardial pacing thresholds are acceptable, and what happens with undersensing?",
+  "a": "- **Under 5 mA** acceptable\n- **5-10 mA** discuss with surgeon\n- **Over 10 mA** unacceptable\n- Check at least daily\n- **Undersensing** can pace on the T wave and cause VF: pause box, defibrillate, recheck sensing",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Gillham and Barr, BJA Educ 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Why might a shock fail after cardiac surgery, and what is the conflict on atropine?",
+  "a": "- Shock fails: poor pad contact, **high potassium**, **cold heart**\n- TSRA Primer gives atropine then pacing for unstable bradycardia\n- In arrest, atropine is **class III** (STS 2017)",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Cardiac 13, 17; STS 2017; TSRA Primer",
+  "tag": "complication"
+ },
+ {
+  "q": "How are epicardial pacing wires arranged and set at chest closure?",
+  "a": "- **Atrial wires exit right** of sternum, **ventricular left**\n- Bipolar: cathode and anode in one wire; unipolar: separate wires complete each circuit\n- Box receptacles marked A and V\n- At closure: often **AOO or DOO**, rate **70-90**, AV interval **160-200 ms**, output just above capture threshold",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Gillham and Barr 2023; NHSGGC 2011; CTSNet",
+  "tag": "technique"
+ },
+ {
+  "q": "How are epicardial pacing sensing and capture thresholds checked?",
+  "a": "- Use the **pause button** to look for intrinsic rhythm; do not unplug leads\n- With intrinsic rhythm, measure **sensing threshold before capture threshold**\n- Capture: lower output gradually until lost, ready to raise at once\n- Set output and sensitivity from the two thresholds (some units 2 × capture threshold)\n- Fails to capture: check connections, raise output, echo, reverse bipolar pair or use skin electrode",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "Gillham and Barr 2023; NHSGGC 2011; CTSNet",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a temporary transvenous pacing wire inserted and set?",
+  "a": "- Vein: subclavian preferred (patient.info); BCS recommends **right IJ** for most\n- Tip moulded to 20-30° curve; upright in RA, tip to free wall; rotate to patient's left, through TV along RV floor to apex; fluoroscopy preferred\n- Threshold: start at **3 V**, lower until lost (usually **0.7-1.0 V**); output ≥2 × threshold\n- Sensitivity max; rate 70 or 10 above patient's; check inhibition 10-20 below intrinsic\n- CXR for position and pneumothorax",
+  "sec": "13. Arrhythmias: VF or VT, AF with compromise, heart block and pacing failure",
+  "src": "patient.info (Willacy 2024); Chun, PLoS One 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you respond to air in the circuit, pump failure and accidental decannulation on VA-ECMO?",
+  "a": "- **Air**: stop pump, clamp lines near patient, full ventilator and drug support; find cause fast\n- **Pump/power failure**: battery **30-60 min**; hand crank; no crank (CentriMag): clamp cannulae to stop reverse flow\n- **Decannulation**: clamp lines close to patient, direct pressure, re-insert ASAP\n- Call ECMO consultant and perfusionist for any circuit event",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "ELSO General Guidelines v1.4 2017; Cardiac 15; TSRA ch. 122",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you recognise and treat line chatter and oxygenator clotting on VA-ECMO?",
+  "a": "- **Line chatter** (chugging venous line): hypovolaemia; **250 mL of 5% albumin**, lower speed, look for bleeding\n- **Oxygenator clotting**: rising pre-oxygenator pressure; change oxygenator or circuit",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "ELSO General Guidelines v1.4 2017; Cardiac 15; TSRA ch. 122",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you recognise and manage differential hypoxia on peripheral VA-ECMO?",
+  "a": "- **Low right radial saturation** with good circuit gases\n- Improve the lungs, add a venous cannula, or **convert to V-AV**\n- Changing flow only **moves the mixing point**\n- Right radial arterial line in every patient; MAP ≥65 with pulse pressure **10-20 mmHg**",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "ELSO General Guidelines v1.4 2017; Cardiac 15; TSRA ch. 122",
+  "tag": "decision"
+ },
+ {
+  "q": "How is LV distension on VA-ECMO recognised and treated?",
+  "a": "- **No pulsatility**, PA diastolic **>25 mmHg**, LVEDD **>50 mm**\n- Unload: balloon pump, Impella, septostomy or surgical vent",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "ELSO General Guidelines v1.4 2017; Cardiac 15; TSRA ch. 122",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is limb ischaemia on peripheral VA-ECMO, how is it detected, and how is it prevented?",
+  "a": "- **10-70%** of peripheral cannulations; **doubles** in-hospital mortality\n- Pulses, tissue oximetry, saturation difference **>15%**\n- **Distal perfusion cannula** at cannulation or **within 4 h** (tMCS 2025 class I)\n- 6-8 Fr wire-reinforced into **superficial femoral** (not profunda), antegrade, **100-200 ml/min**; posterior tibial cut-down alternative",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "Cardiac 15; TSRA ch. 120, 122; ELSO 2015; tMCS 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "Where should the common femoral artery be punctured for VA-ECMO, and what are the dangers?",
+  "a": "- Over the **femoral head**, about 1-2 cm below inguinal ligament, below inferior epigastric, above bifurcation; groin crease unreliable\n- Lateral to medial: nerve, artery, vein\n- Above inferior epigastric: **retroperitoneal bleeding**; below bifurcation: smaller vessel, pseudoaneurysm\n- Ultrasound every puncture; size cannula; avoid calcification",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "SCAI 2024 (Kapoor, Medranda); ELSO ultrasound guidance 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe femoral VA-ECMO cannulation for ECPR.",
+  "a": "- Heparin **5000 U** IV once decided\n- Needle and 0.038 wire; see arterial wire in aorta on TTE/TOE before dilating\n- Serial dilation; arterial **15-18 Fr short (15 cm)**; venous **21-28 Fr long (55-60 cm)**\n- Multistage venous tip to distal SVC on modified bicaval TOE\n- Wet-to-wet connection; braided sutures at several points; film\n- Peri-arrest: 5-7 Fr sheaths first, wire-exchanged later",
+  "sec": "14. VA-ECMO emergencies",
+  "src": "Cardiac 15; TSRA ch. 120; ELSO 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you assess and treat an unresponsive patient with a continuous-flow LVAD?",
+  "a": "- No pulse and unreliable oximetry are normal: judge by mentation, colour, cap refill; listen for **hum**; Doppler/arterial pressure\n- Conscious: check controller and batteries; call VAD co-ordinator\n- VF/VT: shock as standard, **defibrillation safe (I B)**\n- No pulse or **MAP <50 with ETCO2 <20**: start compressions (IIa B); reassess every 2 min\n- MAP ≥50 and ETCO2 >20: ICU, co-ordinator",
+  "sec": "15. LVAD emergencies",
+  "src": "Cardiac 15, 17; ISHLT 2023 (Figure 5)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a low-flow alarm on an LVAD worked up?",
+  "a": "- **Echo first**: hypovolaemia/bleeding, tamponade, RV failure, hypertension, arrhythmia, inflow/outflow obstruction\n- Low CVP, suction: fluid; transfuse and reverse anticoagulation if bleeding\n- High CVP: RV failure (diuresis, inotropes, consider RVAD) or tamponade (drain)\n- Unresolved: **CT angiogram**",
+  "sec": "15. LVAD emergencies",
+  "src": "Cardiac 15, 17; ISHLT 2023 (Figure 5)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is LVAD pump thrombosis recognised and treated, and what about a stopped pump?",
+  "a": "- **Rising power, LDH >2.5 × normal**, haemolysis\n- Intrapump thrombus raises power while true flow falls: **displayed flow falsely high**\n- Admit; IV heparin or bivalirudin; log files; exchange or transplant\n- Pump stopped: emergency – controller log, connections, driveline, batteries; rapid transfer (I C); power failure usually **driveline fracture**",
+  "sec": "15. LVAD emergencies",
+  "src": "Cardiac 15, 17; ISHLT 2023 (Figure 5)",
+  "tag": "complication"
+ },
+ {
+  "q": "How are ventricular arrhythmias and cardiac arrest managed in an LVAD patient?",
+  "a": "- Conscious VT/VF: interrogate pump, echo for **suction**; cardiovert if unstable; **no VT over 30 min**\n- Arrest within **10 days** of implant: cardiac surgical protocol and resternotomy; later, resternotomy or ECMO\n- Turn LVAD **off** if ECMO started\n- Adequate perfusion MAP **≥75** (I C); text also gives 70\n- Total artificial heart: **no compressions, shocks or pacing (III C)**",
+  "sec": "15. LVAD emergencies",
+  "src": "Cardiac 15, 17; ISHLT 2023 (Figure 5)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are IABP rupture, malposition and loss of trigger recognised and managed?",
+  "a": "- **Rupture**: blood in helium tubing, rapid gas loss alarm: pause, replace (helium used as it is absorbed)\n- **Too low**: mesenteric or renal ischaemia; daily film, tip **2-3 cm beyond left subclavian**\n- **Too high**: subclavian or vertebral occlusion: reposition\n- **No trigger**: check ECG leads and pressure tubing; change trigger\n- **Arrest**: pressure trigger; internal trigger at **100/min** if no massage (IIa C)",
+  "sec": "16. Balloon pump problems",
+  "src": "Cardiac 13, 15; TSRA ch. 71, 121; TSRA Primer; STS 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the effects of each IABP timing error?",
+  "a": "- **Early inflation**: AV closes early; LVEDV, wall stress, O2 demand rise\n- **Late inflation**: less augmentation and coronary perfusion\n- **Early deflation**: poor afterload reduction; possible retrograde coronary/carotid flow\n- **Late deflation**: LV ejects against balloon; afterload and O2 use rise\n- Correct: inflate at **dicrotic notch (mid T)**, deflate just before systole (**R wave**)",
+  "sec": "16. Balloon pump problems",
+  "src": "Osentowski and Holt, J Extra Corpor Technol 2007",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the absolute contraindications to IABP and the key management rules?",
+  "a": "- **Moderate or severe AR**, **aortic dissection**, **severe peripheral arterial disease**\n- Never leave it in without regular inflation (thrombus)\n- **No routine therapeutic anticoagulation** (PBM 2024)\n- Removal: press at least **10 min** (Primer) or **45 min** (ch. 121)",
+  "sec": "16. Balloon pump problems",
+  "src": "Cardiac 13; TSRA Primer; k3; PBM 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an intra-aortic balloon pump inserted?",
+  "a": "- Collapse balloon with 60 ml syringe vacuum; balloon **25-50 ml** by height; 8-9.5 Fr\n- Common femoral ~2 cm below inguinal ligament, over femoral head with US; needle ~45°\n- Wire to thoracic aorta (should pass very easily); sheath not always used\n- Advance to manufacturer's mark under fluoro/echo; blood back from central lumen confirms not subintimal\n- Helium on; ECG or pressure trigger; 1:1",
+  "sec": "16. Balloon pump problems",
+  "src": "LITFL (secondary); TSRA ch. 71, 121; SCAI 2024; Anesth Analg 2007 abstract",
+  "tag": "technique"
+ },
+ {
+  "q": "Where should the IABP tip lie and how is it checked on the film?",
+  "a": "- **2-3 cm beyond left subclavian origin** (TSRA ch. 121)\n- Film: **below the aortic knuckle, above the left hilum** (Primer)\n- Tip 2 cm above the carina put it 1.5-3.5 cm beyond the subclavian in **95.3%**; at the knuckle too close in 16% (abstract)\n- LITFL: ~1 cm beyond subclavian, 2nd space above left main bronchus\n- Insertion problems: failure to pass iliofemoral segment, dissection/perforation, femoral vein entered",
+  "sec": "16. Balloon pump problems",
+  "src": "LITFL (secondary); TSRA ch. 71, 121; SCAI 2024; Anesth Analg 2007 abstract",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do obstructive prosthetic thrombosis, acute AR, acute MR and complicated endocarditis present?",
+  "a": "- **Prosthetic thrombosis**: new dyspnoea/failure, embolism, unexpected gradient rise, often subtherapeutic INR\n- **Acute severe AR**: shock before the ventricle dilates (endocarditis or dissection)\n- **Acute MR**: pulmonary oedema without a large atrium\n- **Endocarditis**: heart failure in 19-73% of left-sided; **new AV block = perivalvular extension**",
+  "sec": "17. Valve emergencies: prosthetic thrombosis, acute severe regurgitation, endocarditis with failure or block",
+  "src": "Cardiac 1, 4, 10; ESC/EACTS 2025; ESC 2023; k20",
+  "tag": "decision"
+ },
+ {
+  "q": "How is obstructive mechanical valve thrombosis managed (ESC/EACTS 2025 vs 2021)?",
+  "a": "- First: TTE/TOE + **CT or fluoroscopy** to tell thrombus from pannus (I)\n- 2025: Heart Team (I); **surgery** favoured with shock, large thrombus, possible pannus, recurrence, lysis contraindicated; **slow low-dose lysis** for high surgical risk or right-sided prosthesis\n- 2021: urgent replacement if critically ill (I B); rtPA **10 mg bolus + 90 mg over 90 min** with heparin if surgery unavailable (IIa B)\n- Non-obstructive thrombus **>10 mm** with embolism: surgery (IIa)",
+  "sec": "17. Valve emergencies: prosthetic thrombosis, acute severe regurgitation, endocarditis with failure or block",
+  "src": "Cardiac 1, 4, 10; ESC/EACTS 2025; ESC 2023; k20",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the timing of surgery in endocarditis with heart failure or abscess (ESC 2023)?",
+  "a": "- Refractory pulmonary oedema or shock: **emergency within 24 h** (I)\n- Heart failure, abscess, fistula or new AV block: **urgent, 3-5 days**\n- Cultures before antibiotics; Endocarditis Team\n- Acute severe AR: usually immediate surgery; avoid balloon pump",
+  "sec": "17. Valve emergencies: prosthetic thrombosis, acute severe regurgitation, endocarditis with failure or block",
+  "src": "Cardiac 1, 4, 10; ESC/EACTS 2025; ESC 2023; k20",
+  "tag": "decision"
+ },
+ {
+  "q": "How does a stroke affect timing of endocarditis surgery?",
+  "a": "- Do **not delay** surgery after stroke if no coma and haemorrhage excluded (**I B**)\n- Delay **over 1 month** for significant intracranial haemorrhage (IIa C)\n- Thrombolysis for endocarditis stroke **not recommended (III C)**; thrombectomy may be considered\n- Acute AR: tachycardia makes colour jet look small; look for **early mitral closure** (ASE 2017)",
+  "sec": "17. Valve emergencies: prosthetic thrombosis, acute severe regurgitation, endocarditis with failure or block",
+  "src": "Cardiac 1, 4, 10; ESC/EACTS 2025; ESC 2023; k20",
+  "tag": "decision"
+ },
+ {
+  "q": "How is stroke after cardiac surgery recognised and managed?",
+  "a": "- Incidence **1-4%**; deficit on waking (intraoperative, **70-80% embolic**) or after normal interval\n- Call stroke team; non-contrast CT head, then **CT angiogram arch to vertex** (Atlas, not checked)\n- Thrombolysis usually **contraindicated** after cardiac surgery\n- Large vessel occlusion can still have **thrombectomy** (small retrospective series)",
+  "sec": "18. Stroke, hyperkalaemia and heparin-induced thrombocytopenia in brief; trauma",
+  "src": "AHA 2020 summary page; TSRA ch. 118; D'Anna, JAHA 2024 scoping review; Atlas draft",
+  "tag": "decision"
+ },
+ {
+  "q": "How is hyperkalaemia graded and treated (UK Kidney Association 2026)?",
+  "a": "- Mild 5.5-5.9; moderate 6.0-6.4; severe **≥6.5 mmol/L**\n- ECG changes: **30 mL 10% calcium gluconate over 10 min** or 10 mL 10% calcium chloride over 5 min (chloride in arrest)\n- Severe: **10 units soluble insulin in 25 g glucose**; salbutamol 10-20 mg neb as adjunct, never alone\n- Glucose <7.0 pre-treatment: 10% glucose 50 mL/h for 5 h\n- K at 1, 2, 4, 6, 24 h; **SZC 10 g tds**; dialysis decided urgently",
+  "sec": "18. Stroke, hyperkalaemia and heparin-induced thrombocytopenia in brief; trauma",
+  "src": "UK Kidney Association hyperkalaemia guideline, July 2026 (first part read)",
+  "tag": "drug"
+ },
+ {
+  "q": "How is hyperkalaemia after cardioplegia handled, and are calcium and bicarbonate used in arrest after cardiac surgery?",
+  "a": "- After cardioplegia, K **>6.5-7 mmol/L**: consider ultrafiltration, calcium or insulin\n- In arrest after cardiac surgery calcium and bicarbonate are **not routine**, except for hyperkalaemia",
+  "sec": "18. Stroke, hyperkalaemia and heparin-induced thrombocytopenia in brief; trauma",
+  "src": "Cardiac 10, 14; EACTS/EACTAIC/EBCP 2024; Ann Thorac Surg Short Reports 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How is HIT recognised and treated after cardiac surgery?",
+  "a": "- Platelets fall **>50%**, usually **days 5-10**; 2-3%, mortality 20%\n- Stop all heparin; antibody test; ultrasound for thrombosis\n- Score with **HEP or Lillo-Le Louët** rather than 4Ts (**I B**, PBM 2024)\n- **Bivalirudin or argatroban**; **no platelet transfusion**; then warfarin 3-6 months\n- Needs bypass: bivalirudin first line (IIa B): **bolus 1 mg/kg, infusion 2.5 mg/kg/h**",
+  "sec": "18. Stroke, hyperkalaemia and heparin-induced thrombocytopenia in brief; trauma",
+  "src": "Cardiac 17; TSRA ch. 118; EACTS/EACTAIC PBM 2024; EACTS/EACTAIC/EBCP 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "Where do the sources differ on cardiothoracic emergencies, so that you should quote the source?",
+  "a": "- Re-exploration volumes: TSRA ch. 118, ch. 50, Cardiac 12, Primer all differ; PBM 2024 gives none\n- Type A BP targets (ESC, EACTS/STS, AATS, TSRA) and mesenteric malperfusion order\n- Septal rupture timing: TSRA vs tMCS 2025\n- Prosthetic thrombosis: ESC/EACTS 2025 vs 2021\n- Internal defibrillation 10-20 J (Primer) vs 20 J (CALS)\n- LVAD MAP 70 vs 75; atropine in bradycardia (Primer) vs class III (STS)",
+  "sec": "Sources and what was not found",
+  "src": "em3 source summary",
+  "tag": "viva"
+ },
+ {
+  "q": "Which emergency step sequences had no source found and which figures remain unchecked?",
+  "a": "- No source: pump/electrical failure and accidental decannulation on bypass; air in ECMO circuit; arrest on VA-ECMO; IABP-induced limb ischaemia; reversing pacing polarity/isoprenaline; steroids in vasoplegia\n- Unchecked: vasoplegia figures, systolic 120-130 target for medical bleeding, RV pressure figures, tamponade-in-dissection drainage rule, no-thrombolysis rule in dissection",
+  "sec": "Sources and what was not found",
+  "src": "em3 source summary",
+  "tag": "viva"
+ },
+ {
+  "q": "Where should internal defibrillation paddles be placed on the heart?",
+  "a": "- One paddle on the **right atrium**, the other on the **left ventricle** (Kimura 1986 via Karapanagiotidis)\n- Anterior and posterior so the **heart lies between them** (WJES 2006)\n- Combined (inferred): right paddle flat on RA at the front; left paddle slid **behind the LV**\n- Keep paddles **off the distal anastomoses**\n- Redo with pleura stuck to RA: paddle on pleura over RA still worked (4 cases)",
+  "sec": "Gaps filled (13 December 2026): where to put the internal paddles",
+  "src": "Karapanagiotidis, Indian J Thorac Cardiovasc Surg 2020; WJES 2006 fig. 4 caption; CALS-ANZ 2022; OpenAnesthesia 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What internal defibrillation energies do the sources give?",
+  "a": "- CALS-ANZ 2022: **20 J** with internal pads at resternotomy\n- Karapanagiotidis: routine **30 J**; optimal initial open-chest energy **10-30 J** (Lown 2002); 5 cm paddles\n- OpenAnesthesia 2026: **5-20 J** (Tacker 1978)\n- TSRA Primer: 10-20 J rising; **5 J on bypass** (LITFL)",
+  "sec": "Gaps filled (13 December 2026): where to put the internal paddles",
+  "src": "Karapanagiotidis, Indian J Thorac Cardiovasc Surg 2020; WJES 2006 fig. 4 caption; CALS-ANZ 2022; OpenAnesthesia 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What did Karapanagiotidis show with combined internal and external defibrillation during heart surgery?",
+  "a": "- 32 patients with VF (6 redo), shocked after clamp off, >30°C, after de-airing and K/acid-base correction\n- One paddle internal on **RA**; the other **external** under the nipple, left 5th space over apex; both 5 cm\n- Single **30 J** shock worked in **29/32 (90%)**; rest needed a second; VF recurred on bypass in 1\n- Use in a **redo** where the LV would otherwise need dissecting; mark external paddle with a silk stitch",
+  "sec": "Gaps filled (13 December 2026): where to put the internal paddles",
+  "src": "Karapanagiotidis, Indian J Thorac Cardiovasc Surg 2020; WJES 2006 fig. 4 caption; CALS-ANZ 2022; OpenAnesthesia 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What do ERC/RCUK 2025 say about cardiac arrest from pulmonary embolism?",
+  "a": "- Replace ERC 2015 and 2021\n- Suspected PE in arrest: **fibrinolysis**\n- Known PE: fibrinolysis, surgical embolectomy or percutaneous mechanical thrombectomy\n- Consider CPR for **60-90 min** after thrombolysis\n- Rapidly deteriorating: consider surgical or catheter treatment instead of rescue lysis\n- Heparin **80 units/kg IV** while diagnosing",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK 2025 web pages (paraphrased fetch; no classes); AHA 2025 Highlights",
+  "tag": "guideline"
+ },
+ {
+  "q": "What cardioversion energies does RCUK 2025 give, compared with the TSRA Primer?",
+  "a": "- RCUK 2025: AF – first synchronised shock at **maximum output**\n- Flutter and SVT **70-120 J**; VT with pulse **120-150 J**\n- Amiodarone **300 mg over 10-20 min** if cardioversion fails\n- TSRA Primer (US, older): AF unstable 120-200 J; VT 100 J\n- STS 2026: Class I for cardioversion of unstable postoperative AF",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK 2025 web pages (paraphrased fetch; no classes); AHA 2025 Highlights",
+  "tag": "number"
+ },
+ {
+  "q": "What do RCUK 2025 and AHA 2025 say about CPR in an unresponsive LVAD patient?",
+  "a": "- RCUK 2025: call specialist team and **troubleshoot the device first**\n- Several rescuers: start CPR while restoring the device\n- Single rescuer may **delay CPR up to 2 min** to restore the device\n- AHA 2025: compressions should be performed with durable LVAD and impaired perfusion",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK 2025 web pages (paraphrased fetch; no classes); AHA 2025 Highlights",
+  "tag": "guideline"
+ },
+ {
+  "q": "What hyperkalaemia doses does RCUK 2025 give, including in hyperkalaemic arrest?",
+  "a": "- K ≥6.0: **10 units insulin + 25 g glucose**; then 10% glucose 50 mL/h for 5 h if pre-treatment glucose <7\n- Salbutamol 10-20 mg neb\n- Severe with ECG changes: 10 mL 10% CaCl over 5 min (or 30 mL gluconate over 10 min)\n- Hyperkalaemic arrest: **10 mL 10% CaCl and 50 mmol sodium bicarbonate**\n- SZC 10 g orally",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK 2025 web pages (paraphrased fetch; no classes); AHA 2025 Highlights",
+  "tag": "drug"
+ },
+ {
+  "q": "What does the STS 2026 guideline on new postoperative AF after cardiac surgery say (as reported)?",
+  "a": "- **Class I** cardioversion for haemodynamically unstable postoperative AF\n- Anticoagulation for new POAF: **Class IIb**, individualised by stroke risk, **not routine** (trade press only)\n- Cardiac lines should now cite STS 2026; AATS 2014 (thoracic) not replaced",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 POAF guideline (Chatterjee, Ann Thorac Surg 2026), secondary reports only",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the AATS 2026 HIT consensus report about HIT after cardiac surgery?",
+  "a": "- 32 recommendations in five domains; only cardiac-surgery-specific HIT document\n- HIT in about **1%** of cardiac operations\n- **Biphasic** platelet fall (recovery ~day 4, second fall days 5-7) should prompt 4Ts, stopping heparin, antibody testing\n- Immunoassay false-positive rates **60-80%** after cardiac surgery: be more selective than \"treat when you send the test\"",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026): abstract and news only, not class-graded",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the ESC/EACTS 2026 consensus on post-MI free-wall and papillary muscle rupture say, as far as read?",
+  "a": "- Covers free-wall rupture, pseudoaneurysm and papillary muscle rupture after MI (Lorusso, EJCTS 2026)\n- Incidence now **under 1%**\n- Transcatheter options exist for high-risk patients\n- Role of concomitant revascularisation and MCS **unresolved**",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "CTSNet journal note on ESC/EACTS 2026 consensus (statements not read)",
+  "tag": "guideline"
+ }
+]

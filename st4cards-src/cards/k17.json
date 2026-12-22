@@ -1,0 +1,450 @@
+[
+ {
+  "q": "How is pericardial effusion size graded on echo?",
+  "a": "End-diastolic echo-free space:\n- Mild **under 10 mm**\n- Moderate **10 to 20 mm**\n- Large **over 20 mm**",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; ESC 2025 myocarditis and pericarditis",
+  "tag": "classification"
+ },
+ {
+  "q": "How are pericardial effusion onset and pericarditis stages defined by time?",
+  "a": "- Effusion: acute **4 weeks or less**; subacute to 3 months; chronic over 3 months\n- Pericarditis: acute 4 weeks or less; **incessant** over 4 weeks to 3 months; chronic over 3 months",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the normal pericardial fluid volume and pressure?",
+  "a": "- Fluid: **10 to 50 ml** (ESC 2025); 15 to 20 ml (TSRA ch. 86)\n- Pressure: **−5 to +5 mmHg**",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 86",
+  "tag": "number"
+ },
+ {
+  "q": "What volumes of pericardial fluid enlarge the heart shadow and cause tamponade?",
+  "a": "- Heart shadow enlarges at about **250 ml**\n- Tamponade: fast accumulation **200 to 300 ml**; slow up to **1 to 2 litres**",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 86",
+  "tag": "number"
+ },
+ {
+  "q": "How is a pericardial exudate or chylopericardium defined, and what is the status of Light's criteria?",
+  "a": "- TSRA exudate: LDH **over 200 U/L** or over 0.6 of serum; protein over 0.5 of serum; cholesterol over 45 mg/dL\n- ESC 2025 (newer): **Light criteria should not be applied** to pericardial fluid\n- Chylopericardium: triglyceride **over 110 mg/dL**",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; TSRA ch. 86; ESC 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is a chronic idiopathic pericardial effusion managed conservatively?",
+  "a": "- Tamponade risk about **2.2% a year**\n- Routine drainage **no longer advised**\n- Moderate or larger: review about **every 6 months**",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the high-risk features of pericarditis that warrant admission (ESC 2025)?",
+  "a": "- Tamponade\n- Fever **over 38°C**\n- Effusion **over 20 mm**\n- Incessant course\n- NSAID failure\n- Effusive-constrictive\n- Extensive LGE\nAdmit: **I, B**",
+  "sec": "Pericardial numbers and effusion grades",
+  "src": "Cardiac 16; ESC 2025 Table 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the clinical signs of cardiac tamponade?",
+  "a": "- **Pulsus paradoxus**: inspiratory fall of 10 mmHg or more\n- **Beck triad**: hypotension, raised venous pressure, quiet heart sounds – typical of acute \"surgical\" tamponade, often absent in slow \"medical\" tamponade\n- Tachycardia, systolic under 90, low QRS voltage, electrical alternans",
+  "sec": "Tamponade: signs and echo",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "How accurate are RA and RV diastolic collapse and IVC plethora for tamponade?",
+  "a": "- RA collapse: sens 50 to 100%, spec 33 to 100%; lasting **over 0.34 of cycle**: over 90% and 100%\n- RV collapse: sens 48 to 100%, spec 72 to 100%\n- IVC **over 20 mm with under 50%** respiratory fall: sens **97%**, spec **40%**",
+  "sec": "Tamponade: signs and echo",
+  "src": "Cardiac 16; ESC 2025 Table 17",
+  "tag": "number"
+ },
+ {
+  "q": "What respiratory flow variation on echo suggests tamponade, and how do you support the patient awaiting drainage?",
+  "a": "- Mitral E variation **over 25 to 30%**, tricuspid E **over 40 to 60%**; swinging heart\n- Awaiting drainage: **avoid positive-pressure ventilation and diuretics**; a short fluid bolus may help",
+  "sec": "Tamponade: signs and echo",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is tamponade after cardiac surgery recognised and treated?",
+  "a": "- Clinical diagnosis: falling cardiac index and urine output, rising filling pressures and inotropes, narrow pulse pressure\n- Echo: RV diastolic collapse over a third of the cycle, fixed cava\n- Treat by **re-sternotomy**",
+  "sec": "Tamponade: signs and echo",
+  "src": "Cardiac 16; TSRA ch. 86",
+  "tag": "decision"
+ },
+ {
+  "q": "How often does tamponade complicate pericarditis?",
+  "a": "- **1 to 2%** in viral or idiopathic pericarditis\n- About **20%** in non-idiopathic pericarditis",
+  "sec": "Tamponade: signs and echo",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What score triggers immediate pericardiocentesis in the ESC 2025 triage score?",
+  "a": "- **More than 6 points from at least two categories** (aetiology, clinical, imaging): consider immediate pericardiocentesis\n- Lower scores: drainage may be deferred while the cause is treated\n- Figure box prints \"6 or more\", legend \"more than 6\"\n- Expert consensus, **not validated**",
+  "sec": "Triage score for urgent pericardiocentesis (ESC 2025 Figure 12)",
+  "src": "Cardiac 16; ESC 2025 Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "Which aetiology items score in the ESC 2025 pericardiocentesis triage score?",
+  "a": "- Malignancy **2**; tuberculosis **2**\n- Recent radiotherapy 1; recent viral infection 1; recurrent effusion 1; terminal renal failure 1; immunosuppression 1\n- Dysthyroidism −1; systemic autoimmune −1",
+  "sec": "Triage score for urgent pericardiocentesis (ESC 2025 Figure 12)",
+  "src": "Cardiac 16; ESC 2025 Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "Which clinical items score in the ESC 2025 pericardiocentesis triage score?",
+  "a": "- Orthopnoea **3**\n- Pulsus paradoxus >10: 2; rapid worsening 2\n- Dyspnoea/tachypnoea 1; rising sinus rate 1; oliguria 1\n- Central BP <95: 0.5; pericardial pain 0.5; rub 0.5\n- Slow evolution −1",
+  "sec": "Triage score for urgent pericardiocentesis (ESC 2025 Figure 12)",
+  "src": "Cardiac 16; ESC 2025 Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "Which imaging items score in the ESC 2025 pericardiocentesis triage score?",
+  "a": "- Circumferential large effusion **3**\n- LA collapse 2\n- IVC dilated and fixed 1.5; RV collapse 1.5\n- Cardiomegaly 1; low QRS voltage 1; moderate effusion 1; RA collapse 1; flow variation 1; swinging heart 1\n- Electrical alternans 0.5\n- Small effusion −1",
+  "sec": "Triage score for urgent pericardiocentesis (ESC 2025 Figure 12)",
+  "src": "Cardiac 16; ESC 2025 Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC 2025 indications for pericardiocentesis and for surgical drainage?",
+  "a": "- Imaging-guided pericardiocentesis: tamponade, suspected bacterial or neoplastic pericarditis, symptomatic moderate-large effusion despite treatment: **I, C**\n- Surgical drainage when needle not feasible or fluid purulent: **I, C**\n- Surgical pleuro-pericardial window for effusion relapsing despite medical treatment: **I, C**",
+  "sec": "Drainage: needle, surgery or window",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a malignant pericardial effusion managed (ESC 2025)?",
+  "a": "- Pericardiocentesis for tamponade, cytology, systemic treatment: **I, C**\n- **Extended drainage 3 to 6 days** to prevent recurrence: **I, B**\n- Talc and other sclerosants **should not be used** (replaces TSRA talc/doxycycline option)\n- Balloon pericardiotomy: not first or second line; only recurrent malignant effusion with no surgical option",
+  "sec": "Drainage: needle, surgery or window",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are purulent and tuberculous pericarditis managed (ESC 2025)?",
+  "a": "- Purulent: urgent pericardiocentesis and/or window **I, C**; intrapericardial fibrinolysis **IIa, B**\n- Tuberculous: **6 months** multidrug; pericardiectomy if not improving after **4 to 8 weeks** (I, C)",
+  "sec": "Drainage: needle, surgery or window",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which drainage approach suits early post-cardiac-surgery, loculated or traumatic pericardial collections?",
+  "a": "- Early after cardiac surgery: **re-sternotomy**\n- Loculated or recurrent: **window**, subxiphoid or transpleural\n- Penetrating cardiac injury: pericardiocentesis has **no diagnostic role**",
+  "sec": "Drainage: needle, surgery or window",
+  "src": "Cardiac 16; TSRA ch. 86, ch. 114",
+  "tag": "decision"
+ },
+ {
+  "q": "What needle, route and first-drainage volume are used for pericardiocentesis?",
+  "a": "- **16 to 20 G**; subxiphoid usual, apical or left lateral alternative; echo, CT or fluoroscopy guidance\n- First drainage usually **under 500 ml** (pericardial decompression syndrome); a 2017 paper allowed up to ~1 litre – ESC 2025 is newer and stricter\n- Remove drain when **under 30 ml a day**",
+  "sec": "Pericardiocentesis rules",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the landmarks for subxiphoid, apical and parasternal pericardiocentesis.",
+  "a": "- Subxiphoid: **15 to 30° to the skin, aimed at the left shoulder**\n- Apical: 1 to 2 cm lateral to apex beat, 5th to 7th space\n- Parasternal: 5th left space at sternal edge; internal thoracic vessels if over ~1 cm out\n- Confirm position: ~5 ml agitated saline, look for bubbles in the pericardium",
+  "sec": "Pericardiocentesis rules",
+  "src": "Cardiac 16; De Carlini 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complication rates of pericardiocentesis?",
+  "a": "- **4 to 10%** depending on monitoring; major 0.3 to 3.9%, minor 0.4 to 20%\n- Mayo series (1,127): success **97%**, complications 4.7% (major 1.2%)",
+  "sec": "Pericardiocentesis rules",
+  "src": "Cardiac 16; ESC 2025; De Carlini 2017; Mayo Clin Proc 2002",
+  "tag": "number"
+ },
+ {
+  "q": "What are the contraindications to pericardiocentesis, and when is a diagnostic tap not justified?",
+  "a": "- Contraindicated: **aortic dissection** and **post-infarction free-wall rupture** (go to surgery)\n- Relative: coagulopathy, platelets **under 50 × 10⁹/l**\n- Diagnostic tap not justified: small or moderate effusion **under 20 mm**",
+  "sec": "Pericardiocentesis rules",
+  "src": "Cardiac 16; De Carlini 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "When would you choose a subxiphoid window rather than a transpleural (VATS or thoracotomy) window?",
+  "a": "- **Subxiphoid**: supine, quick, local possible; when one-lung ventilation or lateral position unsafe (tamponade, poor respiratory function); very limited life expectancy\n- **Transpleural**: loculated or posterior effusion, pleural disease, biopsy, larger resection",
+  "sec": "Window choice: subxiphoid, VATS or thoracotomy",
+  "src": "Cardiac 16; Langdon 2016; Muhammad 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the technical details of a subxiphoid vs a transpleural pericardial window.",
+  "a": "- Subxiphoid: **2 to 3 cm** window; 28 or 32 F drain into pericardium\n- VATS: large window **anterior to phrenic**; thoracotomy about 2 × 3 cm; 28 or 32 F pleural drain\n- Drain out when **under 100 ml in 24 h** (usually 48 to 72 h)",
+  "sec": "Window choice: subxiphoid, VATS or thoracotomy",
+  "src": "Cardiac 16; Langdon 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "What did Langdon 2016 show comparing subxiphoid and thoracotomy pericardial windows?",
+  "a": "179 patients, subxiphoid vs thoracotomy:\n- Recurrence **9.4% vs 0%** (P=0.02)\n- IV morphine first 48 h **32.4 vs 78.3 mg** (P=0.0001)\n- 30-day mortality 7.1% vs 7.7% (P=1.00)\nMuhammad 2011 (30): theatre time 75.2 vs 111.3 min (VATS), P<0.001. No randomised trial.",
+  "sec": "Window choice: subxiphoid, VATS or thoracotomy",
+  "src": "Cardiac 16; Langdon 2016; Muhammad 2011",
+  "tag": "trial"
+ },
+ {
+  "q": "What recurrence rates are quoted after different pericardial drainage methods?",
+  "a": "- Subxiphoid: **2.5 to 16%**\n- Thoracoscopic: **0 to 8%**\n- Pericardiocentesis: up to **60%** in some series",
+  "sec": "Window choice: subxiphoid, VATS or thoracotomy",
+  "src": "Cardiac 16",
+  "tag": "number"
+ },
+ {
+  "q": "How do you distinguish tamponade from constriction on haemodynamics?",
+  "a": "Both: equal filling pressures.\n- **Tamponade**: absent y descent; pulsus usual\n- **Constriction**: prominent y descent, Kussmaul sign, square root sign, pulsus in ~1/3, calcification on film in **40%**\n- Catheter: equal end-diastolic pressures; RVEDP **more than 1/3 of RV systolic** (95% sensitive)",
+  "sec": "Constriction: diagnosis",
+  "src": "Cardiac 16; TSRA ch. 86",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the Mayo echo criteria for constrictive pericarditis?",
+  "a": "- Septal bounce or shift **plus** medial e′ **over 8 cm/s** or hepatic vein expiratory diastolic reversal ratio **over 0.78**: sens **87%**, spec **91%**\n- All criteria: 64% and 97%\n- FRCS Atlas draft gives medial e′ 9 cm/s or more (unchecked); quote ESC 2025",
+  "sec": "Constriction: diagnosis",
+  "src": "Cardiac 16; ESC 2025 (Atlas draft value unchecked)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you separate constriction from restriction on echo?",
+  "a": "- Respiratory variation in constriction: mitral E **over 25%**, tricuspid E **over 40%**\n- Restriction: e′ **6 cm/s or less**\n- Constriction: **\"annulus reversus\"** (medial e′ over lateral) in 75%",
+  "sec": "Constriction: diagnosis",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 48",
+  "tag": "physiology"
+ },
+ {
+  "q": "How often is pericardial thickness normal in constriction, and how should constriction be imaged?",
+  "a": "- Normal thickness in up to **20%** (FRCS Atlas draft: 18%)\n- Multimodality imaging in all **(I, C)**; catheter only if inconclusive **(IIa, C)**; CT for calcification **(I, C)**\n- MRI shows thickening better than CT (TSRA; Atlas calls CT gold standard, unchecked)",
+  "sec": "Constriction: diagnosis",
+  "src": "Cardiac 16; ESC 2025; Atlas draft unchecked",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are effusive-constrictive and transient constriction defined?",
+  "a": "- **Effusive-constrictive**: RA pressure fails to fall by 50% or to below 10 mmHg after pericardiocentesis\n- **Transient constriction**: settles with anti-inflammatories; trial **3 to 6 months** (Atlas: 2 to 3 months, older)",
+  "sec": "Constriction: diagnosis",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the risk of later constriction by aetiology of pericarditis?",
+  "a": "- Bacterial **20 to 30%**\n- Immune or neoplastic 2 to 5%\n- Viral or idiopathic **under 1%**\n- TB: from over 80% to under 10% with treatment",
+  "sec": "Constriction: diagnosis",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC 2025 indications for pericardiectomy?",
+  "a": "- Permanent constriction without active inflammation, or failed anti-inflammatory treatment after **3 to 6 months**: pericardiectomy **I, C**\n- Active inflammation (raised CRP, oedema or LGE on CMR): anti-inflammatory treatment first (I, C)\n- Severe TR at pericardiectomy: **tricuspid repair (I, C, new)**\n- Best timing: within **6 months** of symptom onset (lowest mortality)",
+  "sec": "Pericardiectomy",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What extent of pericardiectomy is recommended, and when is bypass used?",
+  "a": "- **Complete (radical)**, not partial anterior or phrenic-to-phrenic; TSRA: anterior, inferior and left lateral to behind the left phrenic\n- Most done **without bypass**; use for dense posterior adhesions, instability, calcium invading myocardium, concomitant surgery\n- MCS used in up to **12%** with RV dilatation or dysfunction",
+  "sec": "Pericardiectomy",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 86",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the mortality and outcomes of pericardiectomy?",
+  "a": "- Mortality **6 to 10%** overall; **under 1.5%** idiopathic (ESC 2025); Mayo series 2.3%\n- Mayo: atrial arrhythmia 13%, prolonged ventilation 11%; survival **80%, 60%, 38%** at 5, 10, 15 years\n- Worst outcome: **radiation-induced** constriction (FRCS Atlas draft, unchecked)\n- Contraindications: cirrhosis with ascites, uncontrolled sepsis, other life-limiting disease",
+  "sec": "Pericardiectomy",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 86; Atlas draft unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "How does ESC 2019 classify early mortality risk in acute PE?",
+  "a": "- **High**: haemodynamic instability (nothing else needed)\n- **Intermediate-high**: stable, PESI III–V/sPESI ≥1, **both** RV dysfunction and troponin positive\n- **Intermediate-low**: stable, PESI III–V/sPESI ≥1, one or none positive\n- **Low**: stable, PESI I–II/sPESI 0, no RV dysfunction; troponin not needed (negative if measured)\n- Low PESI with RV strain or biomarker = intermediate, not low",
+  "sec": "Acute PE: risk classes (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019 Table 8",
+  "tag": "classification"
+ },
+ {
+  "q": "How is haemodynamic instability defined in acute PE (ESC 2019)?",
+  "a": "- Cardiac arrest\n- Obstructive shock: systolic **under 90** or vasopressors, with end-organ hypoperfusion\n- Persistent hypotension: systolic under 90 or fall of **40 mmHg or more for over 15 minutes**",
+  "sec": "Acute PE: risk classes (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the sPESI items and associated mortality?",
+  "a": "1 point each:\n- Age **over 80**\n- Cancer\n- Chronic heart failure or lung disease\n- Pulse **110 or more**\n- Systolic **under 100**\n- Saturation **under 90%**\n30-day mortality: score 0 **1.0%**; 1 or more **10.9%**",
+  "sec": "Acute PE: risk classes (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019 Table 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the PESI classes and how is RV dysfunction defined in PE?",
+  "a": "- PESI: I ≤65; II 66–85; III 86–105; IV 106–125; V >125 (30-day mortality 0–1.6% up to 10.0–24.5%)\n- RV dysfunction: CT RV:LV **0.9 or more** (1.0 or more predicts better); echo RV:LV **1.0 or more** and TAPSE **under 16 mm**",
+  "sec": "Acute PE: risk classes (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "number"
+ },
+ {
+  "q": "How is high-risk PE treated according to ESC 2019?",
+  "a": "- Weight-adjusted UFH bolus without delay: **I, C**\n- Systemic thrombolysis: **I, B**\n- Lysis contraindicated or failed: **surgical embolectomy I, C**; catheter-directed treatment **IIa, C**\n- Noradrenaline and/or dobutamine: IIa, C\n- ECMO with embolectomy/catheter treatment for collapse or arrest: **IIb, C**\n- Fluid 500 mL or less only if CVP low",
+  "sec": "Acute PE: treatment by class (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is intermediate- and low-risk PE treated according to ESC 2019?",
+  "a": "- LMWH or fondaparinux over UFH; NOAC over VKA: **I, A**\n- Deterioration on anticoagulation: rescue lysis **I, B**; surgery or catheter **IIa, C**\n- Routine primary systemic lysis (intermediate risk): **III, B**\n- Low risk early discharge: IIa, A\n- PE team: IIa, C\n- Routine IVC filter: **III, A** (filter if OAC absolutely contraindicated or recurrence on OAC: IIa, C)",
+  "sec": "Acute PE: treatment by class (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the alteplase dose for PE, and what are the absolute contraindications to lysis?",
+  "a": "- Alteplase **100 mg over 2 hours**; accelerated **0.6 mg/kg over 15 min, max 50 mg**\n- Absolute contraindications: haemorrhagic or unknown stroke ever; ischaemic stroke in **6 months**; CNS neoplasm; major trauma, surgery or head injury in **3 weeks**; bleeding diathesis; active bleeding",
+  "sec": "Acute PE: treatment by class (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019 Table 10",
+  "tag": "drug"
+ },
+ {
+  "q": "What follow-up is advised after acute PE, and what is the current guideline status?",
+  "a": "- Review at **3 to 6 months (I, B)**; mismatched V/Q defects beyond 3 months with symptoms: refer to PH/CTEPH centre (I, C)\n- Pregnancy, high risk: lysis or embolectomy IIa, C\n- ESC 2019 still current (checked 21 Nov 2026). AHA/ACC 2026 (secondary summary) uses categories A–E: E1/E2 lysis, catheter lysis, thrombectomy all 2a; D: lysis, catheter, thrombectomy or surgical embolectomy 2b",
+  "sec": "Acute PE: treatment by class (ESC 2019)",
+  "src": "Cardiac 16; ESC 2019; AHA/ACC 2026 secondary summary only",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the outcomes of surgical pulmonary embolectomy in meta-analyses?",
+  "a": "- **Kalra 2017** (56 studies, 1,579): in-hospital mortality **26.3%**; arrest before surgery 33.9%; centres with 20+ cases did better\n- **Rahouma 2024** (78 studies, 6,859): in-hospital mortality 21.96%, fell from 42.86% (1965) to 20.56% (2024)",
+  "sec": "Embolectomy and catheter outcomes",
+  "src": "Cardiac 16; Kalra 2017; Rahouma 2024 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What do registry data show for surgical embolectomy vs lysis in PE?",
+  "a": "- New York State (non-randomised): 30-day mortality **15% lysis vs 13% surgery**; recurrent PE readmission 7.9% vs 2.8%\n- STS (214): in-hospital mortality **12%**; 32% with arrest before surgery\n- ECMO with embolectomy (55): in-hospital and 1-year survival **93% and 91%**",
+  "sec": "Embolectomy and catheter outcomes",
+  "src": "Cardiac 16; quoted in ESC 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What did HI-PEITHO and PEERLESS show for catheter treatment of PE?",
+  "a": "- **HI-PEITHO 2026** (544, intermediate-high): ultrasound catheter lysis – 7-day PE death, collapse or recurrence **4.0% vs 10.3%**, RR 0.39; major bleeding 4.1% vs 3.0%; no ICH\n- **PEERLESS 2025** (550): large-bore thrombectomy vs catheter lysis – win ratio 5.01, driven by ICU use (41.6% vs 98.6%); no difference in death or bleeding",
+  "sec": "Embolectomy and catheter outcomes",
+  "src": "Cardiac 16; HI-PEITHO news reports of NEJM 2026; PEERLESS Circulation 2025 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the technique of surgical pulmonary embolectomy.",
+  "a": "- Bypass, usually **without cross-clamp**\n- Main PA opened **1 to 2 cm beyond the valve**, extend to left PA\n- Separate right PA incision **between SVC and aorta**\n- Clamp and cardioplegia if PFO\n- OAC at least **6 months**\n- Thrombolysis comparison: intracranial bleeding up to 5%",
+  "sec": "Embolectomy and catheter outcomes",
+  "src": "Cardiac 16; TSRA ch. 82; ESC 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "How is pulmonary hypertension defined and haemodynamically subclassified (ESC/ERS 2022)?",
+  "a": "- PH: mPAP **over 20 mmHg** at rest\n- Pre-capillary: PAWP **≤15**, PVR **>2 WU**\n- Isolated post-capillary: PAWP >15, PVR ≤2 WU\n- Combined: PAWP >15, PVR >2 WU\n- Exercise PH: mPAP/CO slope **>3 mmHg/L/min**\nConflict: TSRA (older) gives mPAP ≥25 and group 1 PVR >3 WU",
+  "sec": "Pulmonary hypertension definitions (ESC/ERS 2022)",
+  "src": "Cardiac 16; ESC/ERS 2022; Cardiac 17 (TSRA, older)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is PVR calculated, and what are normal pulmonary pressures?",
+  "a": "- PVR = **(mPAP − PAWP) / CO**; 1 WU = **80 dyn·s·cm⁻⁵**\n- Normal resting mPAP **14 ± 3.3 mmHg**, upper limit 20; upper normal PVR about **2 WU**\n- VA-CART: mortality rises from PVR 2.0 to 2.2 WU\n- PAH drugs not established for PVR 2 to 3 WU",
+  "sec": "Pulmonary hypertension definitions (ESC/ERS 2022)",
+  "src": "Cardiac 19; Triantafyllou and Maron 2023; Maron 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "How has the haemodynamic definition of PH changed over time?",
+  "a": "- **1973**: mPAP over 25\n- **2019** 6th WSPH: mPAP over 20 with PVR 3 WU or more\n- **2022** ESC/ERS: PVR over 2 WU",
+  "sec": "Pulmonary hypertension definitions (ESC/ERS 2022)",
+  "src": "Cardiac 19",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the echo probability of PH, and what are the clinical groups?",
+  "a": "- Peak TR velocity: **≤2.8 m/s low**; 2.9 to 3.4 intermediate; **>3.4 high**\n- Groups: 1 PAH; 2 left heart; 3 lung; 4 thromboembolic (4.1 CTEPH); 5 other",
+  "sec": "Pulmonary hypertension definitions (ESC/ERS 2022)",
+  "src": "Cardiac 16; Cardiac 17; ESC/ERS 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "How are CTEPH and CTEPD defined, and how common is CTEPH after PE?",
+  "a": "- **CTEPH**: PH caused by post-thrombotic fibrotic obstruction of the pulmonary arteries\n- **CTEPD**: symptoms, mismatched V/Q defects, chronic organised clot on CTPA/DSA after **at least 3 months** of therapeutic anticoagulation (with or without PH)\n- Incidence after PE: **0.1 to 9.1%** in 2 years (ESC 2019); 0.5 to 5% (TSRA)",
+  "sec": "CTEPH: definitions and treatment (ESC/ERS 2022)",
+  "src": "Cardiac 16; ESC/ERS 2022; ESC 2019; TSRA",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the best test to exclude CTEPH, and what general measures are recommended?",
+  "a": "- **V/Q scan**; negative CTPA does not exclude (normal V/Q excludes: TSRA)\n- Refer: symptoms plus mismatched defects beyond 3 months OAC: **I, C**\n- Lifelong anticoagulation; test for antiphospholipid syndrome; VKA if present: I, C each\n- CTEPH team review: I, C",
+  "sec": "CTEPH: definitions and treatment (ESC/ERS 2022)",
+  "src": "Cardiac 16; ESC/ERS 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/ERS 2022 recommendations for intervention in CTEPH?",
+  "a": "- PEA for surgically accessible fibrotic obstruction: **I, B**\n- BPA: technically inoperable, or residual PH after PEA with suitable distal disease: **I, B**\n- Riociguat: inoperable or persistent/recurrent PH after PEA: **I, B**\n- Medical therapy before BPA: IIa, B (drugs first if PVR >4 WU)\n- BPA in operable patients with much distal disease: IIb, C\n- CTEPD without PH: PEA or BPA in selected symptomatic: IIa, C",
+  "sec": "CTEPH: definitions and treatment (ESC/ERS 2022)",
+  "src": "Cardiac 16; ESC/ERS 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which treatment suits which level of CTEPH lesion (ESC/ERS 2022 Figure 15)?",
+  "a": "- Proximal **10 to 40 mm**: PEA\n- Segmental/subsegmental **2 to 10 mm**: PEA or BPA\n- Webs **0.5 to 5 mm**: BPA\n- Microvasculopathy: drugs\nFollow-up: right heart catheter 3 to 6 months after intervention, then yearly echo and exercise testing (I, C)",
+  "sec": "CTEPH: definitions and treatment (ESC/ERS 2022)",
+  "src": "Cardiac 16; ESC/ERS 2022 Figure 15",
+  "tag": "decision"
+ },
+ {
+  "q": "What defines a CTEPH expert centre, and what are the TSRA criteria for PEA?",
+  "a": "- Expert centre: **over 50 PEA a year**; over 30 BPA patients or over 100 BPA procedures a year\n- TSRA PEA criteria: NYHA III–IV; PVR **over 300 dyn·s·cm⁻⁵**; surgically accessible disease; comorbidity not prohibitive; experienced centre",
+  "sec": "CTEPH: operability, results and classifications",
+  "src": "Cardiac 16; ESC/ERS 2022; TSRA ch. 82",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the results of pulmonary endarterectomy (ESC/ERS 2022)?",
+  "a": "- PVR falls about **65%**\n- Peri-operative mortality **under 2.5%** in CTEPH centres\n- Post-op PH about 25%; survival ~90% at 3 years\n- Declined surgery: 5-year survival **53% vs 83%**\n- mPAP ≥38 with PVR ≥5 WU after PEA: worse long-term survival\n- Other quotes: TSRA \"as low as 5%\"; Atlas draft under 2–4% (unchecked) – quote ESC/ERS",
+  "sec": "CTEPH: operability, results and classifications",
+  "src": "Cardiac 16; ESC/ERS 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What did the Royal Papworth PEA series (Jenkins 2022) show?",
+  "a": "2,116 patients, 1997 to 2019:\n- 30-day mortality **12.3%, 4.0%, 3.4%, 1.9%** over four cohorts of 529\n- PVR fell about 58 to 64%\n- Residual mPAP **over 38** and PVR **over 425 dyn·s·cm⁻⁵** predicted worse survival",
+  "sec": "CTEPH: operability, results and classifications",
+  "src": "Cardiac 16; Jenkins 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the key technical features and main complication of PEA?",
+  "a": "- Cool to **18°C**, circulatory arrest\n- Reperfusion oedema about **10%** (Atlas 10 to 20%)",
+  "sec": "CTEPH: operability, results and classifications",
+  "src": "Cardiac 16; TSRA ch. 82",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the UCSD level classification for CTEPH.",
+  "a": "By most proximal disease:\n- **0** none\n- **I** main PA (IC = complete occlusion of one main PA)\n- **II** lobar or main descending\n- **III** segmental\n- **IV** subsegmental\nDistal = bilateral level III or IV: in-hospital mortality 2.6% vs 1.8% (p=0.45); arrest 56.3 vs 40.3 min (Fernandes 2023)",
+  "sec": "CTEPH: operability, results and classifications",
+  "src": "Cardiac 16; UCSD 2023 Table 1; Fernandes 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Jamieson (UCSD surgical) types of CTEPH and compare the TSRA types.",
+  "a": "Jamieson (corrected against Thistlethwaite 2002):\n- **1** fresh thrombus in main and lobar\n- **2** intimal thickening and fibrosis proximal to segmental\n- **3** distal segmental only\n- **4** distal arteriolar vasculopathy (not operable)\nTSRA: I main/branch; II lobar (commonest **40–70%**); III segmental; IV subsegmental. Say which scheme; level IV not automatically inoperable (BPA alternative).",
+  "sec": "CTEPH: operability, results and classifications",
+  "src": "Cardiac 16; Thistlethwaite 2002 abstract; TSRA ch. 82",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the ACC 2025 concise guidance on pericarditis add to the ESC 2025 position?",
+  "a": "American cross-reference (no conflict found, no class/level):\n- **Radical pericardiectomy** for medically refractory or constrictive pericarditis\n- **Colchicine with an NSAID or aspirin** first line\n- **Anti-IL-1 agents** for a non-responding inflammatory phenotype\n- CT for calcification and preoperative planning\nERS 2026 PAH drug update (sotatercept) does not affect CTEPH.",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ACC 2025 (Wang et al. JACC), ACC summary page only; ERS 2026 abstract",
+  "tag": "guideline"
+ }
+]

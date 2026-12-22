@@ -1,0 +1,1059 @@
+[
+ {
+  "q": "In which small-cell lung cancer patients is surgery considered, and what work-up and adjuvant treatment are needed?",
+  "a": "- **T1–2 N0 M0** only (about **5%** of presentations)\n- Only after **PET-CT, brain MRI and invasive mediastinal staging** negative\n- **Lobectomy + systematic node dissection**, then **four cycles adjuvant platinum-etoposide**\n- Mediastinal RT if nodes positive at surgery; unfit: chemoradiotherapy or SABR + chemo",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ST4 course session; ESMO 2021 (Dingemans); NICE TA638",
+  "tag": "decision"
+ },
+ {
+  "q": "How is unresectable limited-stage and extensive-stage SCLC treated?",
+  "a": "- **Limited**: four cycles **cisplatin-etoposide** with concurrent thoracic RT from cycle 1 or 2; then **durvalumab up to 24 months** if no progression; carboplatin if cisplatin not tolerated\n- **Extensive**: carboplatin-etoposide + **atezolizumab or durvalumab**, then immunotherapy maintenance (NICE TA638 atezolizumab; durvalumab TA662 terminated)\n- **Relapse**: re-challenge platinum-etoposide if long interval; topotecan if short; lurbinectedin option (III, C; response 35%)",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ST4 course session; ESMO 2021 (Dingemans); NICE TA638",
+  "tag": "drug"
+ },
+ {
+  "q": "What pre-operative staging does ESMO 2021 require in SCLC surgical candidates?",
+  "a": "- **Pathological mediastinal staging** (IV, A)\n- **Brain imaging**, MRI preferred (III, A)\n- Contrast CT chest and abdomen (IV, A)\n- PET-CT optional in limited stage; confirm any PET finding that changes treatment (II, C)",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ESMO 2021 SCLC guideline (Dingemans, Ann Oncol 2021)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESMO 2021 recommendations on surgery and adjuvant treatment in SCLC?",
+  "a": "- Surgery may be considered for **cT1–2 N0** after MDT (**III, B**); aim R0 (III, A)\n- **Sublobar resection not recommended (V, E)**; systematic nodal dissection (IV, A)\n- Adjuvant chemo (IV, A); R1–R2 or N2: chemo + RT, preferably concurrent (IV, A)\n- PCI in stage I–II: role not well defined, shared decision (V, C)\n- Note: strong wording but weak evidence",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ESMO 2021 SCLC guideline (Dingemans, Ann Oncol 2021)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESMO 2021 recommendations for limited-stage SCLC chemoradiotherapy?",
+  "a": "- Concurrent CRT for T1–4 N0–3 M0, PS 0–1 (**I, A**)\n- Cisplatin-etoposide preferred (I, A); carboplatin if contraindicated (II, A)\n- **45 Gy twice daily in 30 fractions** preferred; 66 Gy once daily in 33 only if BD not feasible (I, A)\n- Start RT with cycle 1 or 2 (II, A)\n- **PCI 25 Gy in 10** after response, PS 0–1 (I, A)",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ESMO 2021 SCLC guideline (Dingemans, Ann Oncol 2021)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2021 recommend in extensive-stage SCLC, and how are its evidence brackets read?",
+  "a": "- **Atezolizumab or durvalumab** + four cycles platinum-etoposide (**I, A**)\n- PCI may be omitted if MRI clear with regular MRI follow-up (II, B)\n- Brackets: level I = RCT/meta-analysis, IV = retrospective cohort, V = expert opinion; grade A strongly recommended, E never\n- Predates ADRIATIC; says nothing on PORT for N1",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ESMO 2021 SCLC guideline (Dingemans, Ann Oncol 2021)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the CONVERT trial show?",
+  "a": "- **45 Gy BD over 19 days** v **66 Gy OD over 45 days**, from day 22 of cisplatin-etoposide\n- Median survival **30 v 25 months** (HR 1.18, NS); 2-yr **56% v 51%**\n- Once-daily not superior: **twice-daily remains standard**\n- Secondary analysis: stage I–II on CRT lived longer than stage III (comparator for surgery claims)",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "CONVERT, Lancet Oncol 2017",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence for prophylactic cranial irradiation in SCLC?",
+  "a": "- **Aupérin 1999**: after complete response, **5.4%** absolute 3-yr survival gain (ESMO); halved brain metastases (unconfirmed)\n- **Slotman 2007** (extensive): fewer symptomatic brain mets, better 1-yr survival; **no MRI** at entry\n- **Takahashi 2017**: 224 with clear MRI and MRI surveillance: **no survival benefit**, stopped for futility\n- Cost: ~**30%** mild neurocognitive decline, age a cofactor; hippocampal sparing showed no benefit in a phase III",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "Aupérin 1999, Slotman 2007, Takahashi 2017 as checked vs ESMO 2021",
+  "tag": "trial"
+ },
+ {
+  "q": "What questions do PRIMALung and MAVERICK address?",
+  "a": "- Brain **MRI surveillance with or without PCI**, all stages, immunotherapy era\n- **PRIMALung** (EORTC-1901): design paper; non-inferior survival and better cognition aims\n- **MAVERICK** (SWOG S1827): phase III, 668 planned; OS non-inferiority; MRI at 3, 6, 9, 12, 18, 24 months; cognitive failure-free survival secondary; closed to accrual\n- Older PCI evidence predates routine MRI and immunotherapy",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "PRIMALung design abstract; MAVERICK NCT04155034 (checked 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the position on PCI and brain surveillance after resected stage I SCLC?",
+  "a": "- Role of PCI in stage I–II **not well defined** (lower brain metastasis risk): **shared decision (V, C)**\n- Without PCI: brain MRI **every 3 months in year 1, then every 6 months** (II, C)\n- Brain MRI at staging",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ESMO 2021 (corrected 25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did ADRIATIC show?",
+  "a": "- Limited-stage SCLC without progression after concurrent CRT, PS 0–1; 730 randomised; stratified by stage and PCI\n- **Durvalumab 1,500 mg every 4 weeks up to 24 months**\n- OS **55.9 v 33.4 months** (HR 0.73); **57%** alive at 3 yrs\n- PFS 16.6 v 9.2 months\n- Grade 3–4 AEs 24.4% v 24.2%; pneumonitis 3.1% v 2.6%\n- NICE **TA1099** recommends it",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "ADRIATIC trial",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence for surgery in SCLC, and what do you do when SCLC is found unexpectedly in a resected nodule?",
+  "a": "- Old RCTs had few T1–2 N0 and many open pneumonectomies (1969 trial): **do not apply** to peripheral stage I\n- **NCCN**: surgery + adjuvant chemo for stage I only; **lobectomy preferred**\n- Support from registries; **upstaging common**, hence invasive staging and adjuvant chemo for all\n- Unexpected finding: **complete lobectomy and node dissection**, refer for adjuvant chemo and brain imaging",
+  "sec": "Small-cell lung cancer: treatment by stage",
+  "src": "NCCN; review of surgery in stage I (confirmed 17 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "What initial steps does the BTOG pathway take for an incidental anterior mediastinal lesion?",
+  "a": "- **Thymic remnant** (young, triangular, straight/concave margins): discharge\n- Review all previous imaging\n- **Contrast portal venous/delayed phase CT** (65 s) of thorax and upper abdomen, or thymic MRI; not from low-dose CT or CTPA arterial phase alone\n- Ask about **myasthenia**; bloods, **immunoglobulins**, **AChR antibody**; note acute illness, cancer treatment, connective tissue disease",
+  "sec": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
+  "src": "BTOG Thymic Malignancies pathway 2024 (confirmed vs ST4 slide 133)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the BTOG pathway handle thymic hyperplasia and thymic cyst?",
+  "a": "- **Hyperplasia** (larger than remnant, triangular, convex margins, drapes around heart, fat nodularity, stable): **discharge**; thymectomy if myasthenia; if surveillance, contrast CT or MRI with chemical shift at 6–12 months\n- **Cyst** (fluid, non-enhancing, no solid part): contrast MRI at **1 and 2 years**, discharge at 2 years if stable\n- Not confident: contrast MRI with **chemical shift**; lesion should be **over 2 cm**",
+  "sec": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
+  "src": "BTOG Thymic Malignancies pathway 2024 (confirmed vs ST4 slide 133)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the BTOG pathway manage suspected early thymoma versus high-grade malignancy?",
+  "a": "- **Early/localised thymoma** (round, smooth, fat plane preserved, non-calcified, enhancing): **minimally invasive thymectomy without biopsy**; if declined, CT at 1, 2, 4 years\n- **High-grade** (irregular margin, lost fat plane, calcification, pleural nodules, B symptoms): **PET-CT and biopsy**; differential lymphoma, thymic carcinoma, sarcoma, high-grade thymoma, germ cell",
+  "sec": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
+  "src": "BTOG Thymic Malignancies pathway 2024 (confirmed vs ST4 slide 133)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does MRI distinguish thymic hyperplasia and cysts, and what does screening data show?",
+  "a": "- **Chemical shift MRI**: microscopic fat in hyperplasia = signal loss on opposed-phase\n- T2 confirms a cyst that looks solid on CT (proteinaceous)\n- Screening cohort: **74%** under 3 cm stable over two rounds; of 14 that grew, 4 thymomas; benign resection rate **50%**",
+  "sec": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
+  "src": "BTOG Thymic Malignancies pathway 2024 (confirmed vs ST4 slide 133)",
+  "tag": "physiology"
+ },
+ {
+  "q": "When should an anterior mediastinal mass be biopsied, and what markers are sent in a young man?",
+  "a": "- **No biopsy** for resectable thymoma-like lesion (risks seeding)\n- Biopsy if **lymphoma or germ cell** possible, or unresectable needing induction; **core** (cytology cannot type lymphoma)\n- Young man: **AFP, beta-hCG, LDH** first; any AFP rise with beta-hCG **above 100 mIU/mL** + large anterior mass = diagnostic of NSGCT\n- Check AChR antibody before surgery even without symptoms",
+  "sec": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
+  "src": "ESMO 2015, TSRA ch. 43 (corrected 25 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How often do myasthenia and thymoma coexist?",
+  "a": "- In myasthenia: thymoma about **10–15%**; hyperplasia about 65% (unconfirmed): image every new diagnosis\n- In thymoma: myasthenia about **30–40%** (TSRA ~30%; ESMO a third), most often **type B**\n- Antibody-positive without symptoms: a minority develop myasthenia after surgery, sometimes years later",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "TSRA ch. 43; ESMO 2015; Abel and Eisenkraft 2002 (65% unconfirmed)",
+  "tag": "number"
+ },
+ {
+  "q": "What antibodies and paraneoplastic conditions are associated with thymoma?",
+  "a": "- Thymoma-associated MG almost always **AChR positive**; **titin and ryanodine** antibodies in a younger patient point to thymoma\n- **Pure red cell aplasia**, **hypogammaglobulinaemia (Good syndrome)**, less often limbic encephalitis or myositis\n- MG does not worsen thymoma prognosis (earlier diagnosis); thymoma resection improves MG less reliably than non-thymomatous thymectomy\n- New MG after thymoma resection: image for recurrence including pleura",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "TSRA ch. 43; ESMO 2015; Abel and Eisenkraft 2002 (65% unconfirmed)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which myasthenia patients without thymoma should be considered for thymectomy (2020 international consensus)?",
+  "a": "- Generalised **AChR+ age 18–50**: consider early\n- Failing/intolerant of immunotherapy: **strongly consider**\n- AChR+ age 50–65: reasonable in selected (MGTX up to 65)\n- Seronegative generalised failing immunotherapy: may be considered\n- **MuSK, LRP4, agrin positive: not recommended**\n- Ocular AChR+ failing treatment: may be considered",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "International MG consensus 2020 update (Narayanaswami, Neurology 2021)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the MGTX trial and its results.",
+  "a": "- Extended **transsternal** thymectomy + prednisone v prednisone; **126** patients; AChR+, generalised (MGFA 2–4), disease under 5 yrs, age 18–65, no thymoma\n- 3 yrs: QMG score **2.85 points** lower; prednisone **32 v 54 mg** alternate-day\n- 5 yrs: minimal manifestation status **88% v 58%**\n- Limits: small; **sternotomy only** (minimally invasive supported only observationally); none over 65",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "MGTX (NEJM 2016; Lancet Neurol 2019)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the extent of thymectomy for myasthenia, and where is ectopic thymus found?",
+  "a": "- All thymic tissue and anterior mediastinal fat **phrenic to phrenic, thyroid to diaphragm**, both upper poles\n- Ectopic thymus: **AP window, cardiophrenic angles, behind innominate vein**\n- VATS, robotic or subxiphoid mostly; sternotomy for large/invasive thymoma\n- With thymoma: en bloc, capsule unbreached; **never sacrifice both phrenics**; think hard about one in MG\n- **Elective**; never done to treat a crisis",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "ST4 notes (thymectomy technique)",
+  "tag": "technique"
+ },
+ {
+  "q": "What predicts postoperative ventilation after thymectomy for myasthenia (Leventhal criteria)?",
+  "a": "- Disease duration **6 years or more**\n- Chronic respiratory disease\n- Pyridostigmine **750 mg/day or more**\n- Vital capacity **2.9 L or less**\n- Also (unchecked): bulbar symptoms, previous crisis, high antibody titre",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "Leventhal 1980 (checked 3 Dec 2026); other factors unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "How is myasthenia managed perioperatively, and which drugs worsen it?",
+  "a": "- Operate when controlled; treat bulbar/respiratory weakness first with **IVIg or plasma exchange**\n- Continue pyridostigmine and steroids; steroid cover\n- Avoid/greatly reduce **non-depolarising relaxants**, monitor NMJ; sugammadex; remifentanil\n- Worsen MG: **aminoglycosides, fluoroquinolones, macrolides, magnesium, beta-blockers**, new high-dose steroids",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "Abel and Eisenkraft 2002 (partly); sugammadex and other drugs from memory",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you distinguish myasthenic from cholinergic crisis after thymectomy?",
+  "a": "- **Myasthenic**: too little drug, infection, surgical stress\n- **Cholinergic**: too much pyridostigmine: salivation, sweating, **small pupils**, bradycardia, fasciculation\n- If in doubt: **stop anticholinesterase**, support ventilation, IVIg or plasma exchange\n- Improvement after thymectomy takes months to years",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "Abel and Eisenkraft 2002 (partly); sugammadex and other drugs from memory",
+  "tag": "complication"
+ },
+ {
+  "q": "When is postoperative radiotherapy given after thymoma and thymic carcinoma resection (ESMO 2015)?",
+  "a": "- Thymoma R0 stage I: **no PORT (II, E)**\n- R0 stage II: not recommended (IV, C), may be considered for **B2–B3 or IIB**\n- R0 stage **III–IVA: recommended (IV, B)**; R1/R2 any stage: PORT (IV, B)\n- Thymic carcinoma R0: optional stage I, considered II, recommended III–IVA\n- Completeness of resection is the main prognostic factor; CT follow-up **at least 10 years** (late, pleural recurrence)",
+  "sec": "Myasthenia gravis and thymoma",
+  "src": "ESMO 2015 (corrected 25 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which thoracic tumours cause ectopic ACTH Cushing syndrome, and how do bronchial carcinoid and small-cell differ?",
+  "a": "- **Bronchial carcinoid**: commonest NET source; small (under 1–2 cm), central, often occult; slow classic cushingoid; curable; more nodal disease, so **anatomical resection + node dissection, not wedge**\n- **SCLC**: rapid (weeks): **hypokalaemic alkalosis**, hyperglycaemia, weakness, oedema, pigmentation; very high ACTH; not surgical\n- **Thymic carcinoid**: aggressive, **MEN1**; radical thymectomy\n- LCNEC uncommon; outside chest: pancreatic NET, MTC, phaeo",
+  "sec": "Thoracic tumours that cause Cushing syndrome",
+  "src": "Italian, London, MD Anderson series (confirmed 17 Nov 2026); TSRA ch. 11, 14, 43",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is ectopic ACTH, and what did the Italian and London series find?",
+  "a": "- Ectopic = roughly **10–20%** of ACTH-dependent Cushing; about **half** from the chest\n- **Italian** (110 NET cases): bronchial carcinoid **40.9%**, occult 22.7%, pancreatic 15.5%; curative surgery in **70%** of carcinoids\n- **London**: carcinoid commonest (30%); first imaging found source in 65%; resection curative in **10 of 12**",
+  "sec": "Thoracic tumours that cause Cushing syndrome",
+  "src": "Italian, London, MD Anderson series (confirmed 17 Nov 2026); TSRA ch. 11, 14, 43",
+  "tag": "number"
+ },
+ {
+  "q": "How is ectopic ACTH Cushing syndrome worked up?",
+  "a": "- Confirm: **24-h urinary free cortisol**, late-night salivary cortisol, or no suppression on **1 mg overnight dexamethasone**\n- ACTH not suppressed = ACTH-dependent\n- Ectopic favoured: no suppression on high-dose dex, no CRH response; **IPSS gradient under 2 (under 3 after CRH)**\n- Source: thin-section CT CAP; then **Ga-68 DOTATATE PET**, then FDG PET; repeat if occult\n- Typical carcinoid FDG-negative, DOTATATE-positive; incidental nodules common",
+  "sec": "Thoracic tumours that cause Cushing syndrome",
+  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a patient with ectopic ACTH prepared for surgery?",
+  "a": "- **Control cortisol first**: metyrapone, ketoconazole or osilodrostat; **etomidate infusion** in emergency\n- Untreated: sepsis, thromboembolism, poor healing, psychosis\n- Correct K and glucose; **extended thromboprophylaxis**; consider **Pneumocystis prophylaxis**\n- Fallback: **bilateral adrenalectomy**",
+  "sec": "Thoracic tumours that cause Cushing syndrome",
+  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "tag": "drug"
+ },
+ {
+  "q": "What happens after successful resection of an ACTH-secreting tumour?",
+  "a": "- Cure produces **adrenal insufficiency** (suppressed axis): **hydrocortisone cover from resection**, wean over months with endocrinology\n- **Low morning cortisol** in first days = best early sign of cure\n- Follow ACTH and cortisol; relapse = recurrent or metastatic tumour",
+  "sec": "Thoracic tumours that cause Cushing syndrome",
+  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "tag": "complication"
+ },
+ {
+  "q": "Match the hormone syndromes to their thoracic tumours.",
+  "a": "- **SIADH**: small-cell\n- **PTHrP hypercalcaemia**: squamous\n- **Carcinoid syndrome**: bronchial carcinoid, usually only with liver mets\n- **Lambert-Eaton**: small-cell\n- **MG, red cell aplasia, hypogammaglobulinaemia**: thymoma\n- **Doege-Potter hypoglycaemia** + clubbing: SFT of pleura\n- **Acromegaly (ectopic GHRH)**: bronchial carcinoid, rare",
+  "sec": "Thoracic tumours that cause Cushing syndrome",
+  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "tag": "classification"
+ },
+ {
+  "q": "What work-up and surgical approach does ESMO 2015 recommend for a suspected thymic tumour?",
+  "a": "- FBC with reticulocytes, protein electrophoresis, **anti-AChR and ANA** (V, A)\n- Resectability judged mainly by the surgeon; MDT (V, B)\n- **Median sternotomy standard (IV, A)**\n- Stage III/IV: **en bloc** removal of involved lung (limited), pericardium, great veins, nerves, pleural implants (IV, A)\n- **Minimally invasive not recommended for stage III (IV, D)**",
+  "sec": "Thymic tumours: ESMO 2015 checked against the PDF",
+  "src": "ESMO 2015 thymic tumours (Girard, Ann Oncol 2015), graded statements",
+  "tag": "guideline"
+ },
+ {
+  "q": "What radiotherapy doses does ESMO 2015 recommend after incomplete thymoma resection, and what about adjuvant chemotherapy?",
+  "a": "- **R1: 50 to 54 Gy**; **R2: 60 Gy**, with **10 Gy boost** to residual (IV, B)\n- Conformal or IMRT to tumour bed; **no whole-hemithorax** RT\n- Chemo after R0 or R1 thymoma: **not recommended (III, E)**\n- Not a surgical candidate: definitive RT within sequential chemoradiotherapy (III, A)\n- Uses Masaoka-Koga; minimally invasive practice has moved on since 2015",
+  "sec": "Thymic tumours: ESMO 2015 checked against the PDF",
+  "src": "ESMO 2015 thymic tumours (Girard, Ann Oncol 2015), graded statements",
+  "tag": "number"
+ },
+ {
+  "q": "What are the contents and typical masses of the three classical mediastinal compartments?",
+  "a": "- **Anterior**: thymus, nodes, IMA vessels; **four Ts = 95%**: thymoma (thymic 40%), teratoma/germ cell (20%), lymphoma (25%), thyroid; also parathyroid, Morgagni\n- **Middle**: heart, great vessels, trachea, oesophagus, vagus, phrenic; lymphadenopathy commonest, bronchogenic, pericardial, enteric cysts\n- **Posterior**: sympathetic chain, intercostal bundles; **neurogenic tumours**",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which imaging test answers which question for a mediastinal mass, and when can you resect without biopsy?",
+  "a": "- Contrast CT first; **MRI** for invasion and posterior masses near spine; **PET** for lymphoma; **technetium** for thyroid; **MIBG** for phaeo; scrotal US + AFP, beta-hCG, LDH for germ cell; **DOTATATE** for thymic NET\n- Resect without biopsy when: only abnormality, lymphoma unlikely (no B symptoms), clearly resectable without invasion",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "decision"
+ },
+ {
+  "q": "Which nodal stations are reached by mediastinoscopy, EBUS, Chamberlain and VATS?",
+  "a": "- **Cervical mediastinoscopy**: 2R, 2L, 4R, 4L, 7\n- **EBUS**: 2, 3, 4, 7, 10, 11, 12\n- **Chamberlain or left VATS**: 5, 6\n- **Right VATS**: 4R, 7, 8, 9; **left VATS**: 5 to 9\n- Stations 10 to 14 = N1",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "anatomy"
+ },
+ {
+  "q": "When is invasive mediastinal staging needed in NSCLC?",
+  "a": "- **Not needed**: peripheral tumour **under 3 cm** with negative CT and PET\n- **Needed**: tumour **over 3 cm**, **central**, or nodes **over 1 cm** short axis\n- Start with **EBUS**; if negative, consider mediastinoscopy",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the accuracy and complications of mediastinoscopy?",
+  "a": "- Sensitivity **81%**, specificity **100%**\n- Major bleeding **0.1 to 0.6%**: **4R commonest (azygos)**; right PA and bronchial artery at station 7; **pack and wait**, sternotomy if fails\n- **Left recurrent nerve at 4L**; oesophagus at 7\n- Relative CI: innominate/arch aneurysm, previous sternotomy or neck RT",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "complication"
+ },
+ {
+  "q": "When are transcervical, Dartevelle, Masaoka, clamshell and hemi-clamshell approaches used?",
+  "a": "- **Sternotomy**: standard anterior; retractor too high injures **brachial plexus**\n- **Transcervical**: goitre, thymic masses **under 4 cm**\n- **Dartevelle**: superior sulcus invading thoracic inlet; **Masaoka trans-sternal**: superior sulcus with vascular involvement\n- **Clamshell**: large masses with pleural extension, trauma, bilateral transplant (divide IMA)\n- **Hemi-clamshell**: anterior Pancoast, large lateral thymomas",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the demographics and paraneoplastic syndromes of thymoma (TSRA)?",
+  "a": "- Commonest anterior mass in adults; **third to fifth decade**; equal sex ratio\n- Paraneoplastic in **30 to 50%**: MG **30%**, pure red cell aplasia **5 to 15%**, hypogammaglobulinaemia **under 5%**",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "number"
+ },
+ {
+  "q": "How is thymoma treated surgically according to TSRA?",
+  "a": "- Stage I–II: complete excision; **stage III–IV: platinum chemo then resection**\n- Treat myasthenia first\n- Whole thymus, all pericardial fat, pleura in front of phrenics, en bloc with involved lung/pericardium\n- One involved phrenic is taken; **with both involved, keep one**\n- RT after capsular invasion and any R1/R2; recurrence **3% stage I, 26% stage III**, mostly pleural",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "technique"
+ },
+ {
+  "q": "How are mediastinal teratoma, seminoma and non-seminomatous germ cell tumour distinguished and treated?",
+  "a": "- **Teratoma**: markers negative, mixed tissue on CT: **resect without biopsy**\n- **Seminoma**: beta-hCG slightly raised in 10%, **AFP normal**: chemo ± RT; rarely resect residual\n- **NSGCT**: AFP, beta-hCG, LDH raised; **platinum chemo**, resect residual once markers normalise; salvage chemo if not\n- Lymphoma: core/excision for flow cytometry; retrosternal goitre: **95%** via collar incision",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "decision"
+ },
+ {
+  "q": "How are mediastinal cysts and neurogenic tumours managed?",
+  "a": "- **Bronchogenic** (60% of cysts; right paratracheal/subcarinal): resect (infection, malignancy)\n- **Pericardial** (right cardiophrenic angle): resect only if symptomatic\n- **Oesophageal duplication** (two muscle layers): resect\n- **Nerve sheath** (40–70% of neurogenic): excise with capsule intact\n- Ganglioneuroma benign, neuroblastoma malignant (children); **spinal MRI** for posterior masses; paraganglioma may secrete",
+  "sec": "Mediastinum: compartments, staging procedures, approaches and masses",
+  "src": "TSRA Review 3rd ed. ch. 42, 43",
+  "tag": "decision"
+ },
+ {
+  "q": "Define the boundaries of the ITMIG prevascular compartment and its contents.",
+  "a": "- Superior thoracic inlet; inferior diaphragm\n- Anterior: **posterior cortex of sternum**; posterior: **front of pericardium**; lateral: parietal mediastinal pleura\n- Contents: **thymus, fat, nodes, left brachiocephalic vein**\n- Masses: thymic epithelial tumours, lymphoma, germ cell, goitre, thymic and pericardial cysts",
+  "sec": "ITMIG mediastinal compartments: prevascular, visceral and paravertebral",
+  "src": "Carter, Mediastinum 2019; Radiopaedia ITMIG",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What defines the ITMIG visceral and paravertebral compartments?",
+  "a": "- **Visceral**: back of prevascular to the **visceral-paravertebral line** (1 cm behind anterior margin of each vertebral body); heart, SVC, whole thoracic aorta incl. descending, intrapericardial PAs, thoracic duct, trachea, oesophagus, nodes\n- Extrapericardial pulmonary vessels **not** visceral\n- **Paravertebral**: to a line at lateral edge of transverse processes; spine, paravertebral soft tissue; neurogenic tumours",
+  "sec": "ITMIG mediastinal compartments: prevascular, visceral and paravertebral",
+  "src": "Carter, Mediastinum 2019; Radiopaedia ITMIG",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why was the ITMIG scheme developed, and how do you assign a mass to a compartment?",
+  "a": "- Older divisions (Felson, Shields etc.) based on lateral CXR, non-anatomical; ITMIG adapted the Japanese JART CT model into **three compartments**\n- **Centre method**: compartment holding the lesion's centre on the axial slice where it is largest\n- **Structure displacement**: large mass pushes neighbouring compartment's structures away\n- Pericardial cyst: Carter prevascular v TSRA middle; centre method decides",
+  "sec": "ITMIG mediastinal compartments: prevascular, visceral and paravertebral",
+  "src": "Carter, Mediastinum 2019; Radiopaedia ITMIG",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What imaging clues identify goitre, teratoma, thymolipoma and cysts in the prevascular mediastinum?",
+  "a": "- **Goitre**: continuous with cervical thyroid, **70 to 85 HU** unenhanced, intense sustained enhancement\n- **Mature teratoma**: fat (−40 to −120 HU), fluid, calcium, soft tissue; ~25% of masses at 10–19 yrs\n- **Thymolipoma**: 50 to 95% fat, cardiophrenic angle, can be huge\n- **Cyst**: water (0–20 HU), thin wall; unilocular cardiophrenic fluid lesion = pericardial cyst without biopsy",
+  "sec": "ITMIG mediastinal compartments: prevascular, visceral and paravertebral",
+  "src": "Carter, Mediastinum 2019; Radiopaedia ITMIG",
+  "tag": "decision"
+ },
+ {
+  "q": "How do thymic hyperplasia and thymoma differ on chemical shift MRI?",
+  "a": "- **Hyperplasia**: signal drop on opposed phase, chemical shift ratio about **0.5 to 0.6**; rebound after chemo in **10 to 25%**\n- **Thymoma**: **no signal drop**, ratio about **0.9 to 1.0**; over 40, myasthenia; lobulation, necrosis, calcification suggest invasion\n- Suspected hyperplasia: CT at ~3 months or chemical shift MRI rather than biopsy",
+  "sec": "ITMIG mediastinal compartments: prevascular, visceral and paravertebral",
+  "src": "Carter, Mediastinum 2019; Radiopaedia ITMIG",
+  "tag": "decision"
+ },
+ {
+  "q": "What clinical and imaging clues point to lymphoma, seminoma, NSGCT and ectopic parathyroid?",
+  "a": "- **Lymphoma**: encases vessels without invading; B symptoms ~half; needs core/surgical biopsy with flow\n- **Seminoma**: homogeneous, man 10–39; LDH often raised, beta-hCG slightly raised ~10%, AFP normal\n- **NSGCT**: heterogeneous, man under 40; AFP or beta-hCG markedly raised in ~**90%**\n- **Ectopic parathyroid**: on 4D CT low unenhanced density, avid arterial enhancement, washout",
+  "sec": "ITMIG mediastinal compartments: prevascular, visceral and paravertebral",
+  "src": "Carter, Mediastinum 2019; Radiopaedia ITMIG",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the patient positioned and the incision made for single-port subxiphoid thymectomy (Suda)?",
+  "a": "- Supine, **legs apart**; surgeon between the legs, camera assistant on the right; **no lung isolation**\n- About **3 cm** transverse incision about **1 cm below the xiphoid**; 0.5 cm vertical cut in rectus fascia\n- Too close to the xiphoid and instruments cannot reach behind the sternum\n- Finger behind the sternum to free lower thymus bluntly",
+  "sec": "Subxiphoid thymectomy: technique",
+  "src": "Suda, Ann Cardiothorac Surg 2016; Suda, Mediastinum 2018 (abstract); CTSNet",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the retrosternal space opened and the operation performed in subxiphoid thymectomy?",
+  "a": "- Single-port platform (GelPOINT mini), three mini-ports\n- **CO2 at 8 mmHg** pushes lungs and pericardium back (replaced Kirschner-wire sternal lift)\n- 5 mm 30° long scope; articulating grasper + vessel sealer, hands cross\n- Both pleurae opened; **both phrenic nerves seen easily from midline**\n- Upper poles pulled down, pushing innominate vein away",
+  "sec": "Subxiphoid thymectomy: technique",
+  "src": "Suda, Ann Cardiothorac Surg 2016; Suda, Mediastinum 2018 (abstract); CTSNet",
+  "tag": "technique"
+ },
+ {
+  "q": "What tips does Suda give for the thymic veins and specimen removal in subxiphoid thymectomy?",
+  "a": "- Lateral traction lays the thymic vein across the field; divide from innominate with sealer\n- **Section the thymic vein last** (it runs tangential and slides laterally)\n- Separate tissue by opening and closing tips first, then pass one jaw through\n- Specimen in wide bag out through the wound; **20F drain** to anterior mediastinum via same opening",
+  "sec": "Subxiphoid thymectomy: technique",
+  "src": "Suda, Ann Cardiothorac Surg 2016; Suda, Mediastinum 2018 (abstract); CTSNet",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the indications, advantages and drawbacks of subxiphoid thymectomy compared with lateral VATS?",
+  "a": "- For anterior mediastinal tumours and MG **without invasion** of innominate vein or pericardium\n- Invasion of phrenic, pericardium or innominate: dual-port, robotic subxiphoid or sternotomy\n- Advantages: better **neck view and both phrenics**; **no intercostal nerve pain**; one 3 cm scar\n- Drawback: **instruments clash** in a single port; robotic variant improves manipulation\n- No series outcomes in sources read",
+  "sec": "Subxiphoid thymectomy: technique",
+  "src": "Suda, Ann Cardiothorac Surg 2016; Suda, Mediastinum 2018 (abstract); CTSNet",
+  "tag": "decision"
+ },
+ {
+  "q": "How are typical and atypical carcinoid distinguished histologically?",
+  "a": "- **Typical**: organoid nests, salt-and-pepper chromatin; mitoses **under 2 per 2 mm²**; **no necrosis**\n- **Atypical**: disorganised, atypia; mitoses **2 to 10 per 2 mm²** and/or **focal (punctate) necrosis**\n- IHC: synaptophysin, chromogranin, CD56, **INSM1**; higher Ki-67 in atypical\n- Not associated with smoking; **1 to 2%** of lung tumours",
+  "sec": "Typical and atypical carcinoid: mitotic count, Ki-67 and the small biopsy",
+  "src": "ST4 course slides 71-74; TSRA ch. 14; Reuling, Virchows Arch 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the role of Ki-67 versus mitotic count in grading lung carcinoid?",
+  "a": "- **Mitotic count** (H&E, per 2 mm²) is part of WHO criteria; subject to counting error\n- **Ki-67** (all cycling cells) generally more precise but **not a WHO criterion** for lung carcinoid\n- WHO 2021: Ki-67 **5% or more** suggests atypical (literature/expert opinion)\n- Reuling: biopsy Ki-67 added nothing to separation; may carry prognostic information",
+  "sec": "Typical and atypical carcinoid: mitotic count, Ki-67 and the small biopsy",
+  "src": "ST4 course slides 71-74; TSRA ch. 14; Reuling, Virchows Arch 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "How reliable is small-biopsy grading of carcinoid, and how should that affect the operation?",
+  "a": "- WHO 2021 discourages typical/atypical on biopsy: report **\"carcinoid, NOS\"**\n- Reuling 2022: atypical missed in **all 15** biopsies under 4 mm² and **14 of 23 (61%)** of 4 mm² or more\n- A biopsy \"typical\" may be atypical: **plan nodal assessment**; don't choose endobronchial treatment on biopsy grading alone\n- Course: sublobar for small peripheral N0 typical; lobectomy + nodes for the rest",
+  "sec": "Typical and atypical carcinoid: mitotic count, Ki-67 and the small biopsy",
+  "src": "ST4 course slides 71-74; TSRA ch. 14; Reuling, Virchows Arch 2022",
+  "tag": "decision"
+ },
+ {
+  "q": "Which older mediastinal compartment models does the course compare with ITMIG, and what is the share of tumours by ITMIG compartment?",
+  "a": "- Traditional three-compartment (anterior, middle, posterior)\n- Four-compartment: **superior mediastinum above sternal angle to T4–5 disc**, then anterior, middle, posterior\n- Shields' modified three (anterior, visceral, paravertebral sulci), later defined by ITMIG on CT\n- As taught: prevascular **50–60%**, visceral **25%**, paravertebral **25%** (unchecked)",
+  "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
+  "src": "ST4 course slides 128-140 (shares not checked)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do Hodgkin and primary mediastinal large B-cell lymphoma present, and what is the surgeon's role?",
+  "a": "- Painless neck nodes, B symptoms, cough, breathlessness, **SVC obstruction**; large lobulated mass encasing vessels and airway\n- **PMBCL**: ~5% of large B-cell; 30s; F:M ~3:2; from thymic B cells; ~**10 cm**; cystic areas up to 44%; SVC syndrome up to **35%**; effusions up to a third\n- Indistinguishable from Hodgkin on CT when confined to mediastinum\n- Surgeon: adequate **core or open biopsy**, mindful of airway and SVC anaesthetic risk",
+  "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
+  "src": "Course slide 132; Radiopaedia PMBCL",
+  "tag": "decision"
+ },
+ {
+  "q": "Which CT features suggest a mediastinal mass is thyroid, and how is it tested?",
+  "a": "- **Continuity with the neck**, high unenhanced attenuation, heterogeneous\n- Without a thyroid primary, malignancy often cannot be excluded without resection\n- TSH, free T4, thyroid US, scintigraphy (slide: Tc-99m sestamibi or I-123; review: **Tc-99m pertechnetate** with sternal-notch marker)",
+  "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
+  "src": "Course slide 131; Harris, Aust Fam Physician 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "What wording does the BTOG pathway (course slide 133) use for the thymoma route, and what surveillance if surgery is declined?",
+  "a": "- **\"Suspected early-stage/localised thymoma\"**, not \"low-grade\": minimally invasive thymectomy (RATS/VATS) without histology\n- \"Suspected more aggressive, higher-stage malignancy\": PET-CT and biopsy, weekly MDT\n- Declined surgery: contrast portal venous CT at **1, 2 and 4 years** (MRI in women of child-bearing age)",
+  "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
+  "src": "Course slide 133 (BTOG)",
+  "tag": "decision"
+ },
+ {
+  "q": "What proportion of thymoma patients have myasthenia, and which antibodies are relevant?",
+  "a": "- Slides **20–30%**; TSRA 30%; ESMO by WHO type from **15% (A) to 50% (B2)**\n- AChR antibody can be positive without clinical MG\n- **AChR** principal; **anti-titin and anti-ryanodine** = thymoma-associated striational antibodies; **MuSK** mainly in AChR-negative, less with thymoma\n- Bloods in every patient; neurology for every antibody-positive or symptomatic patient",
+  "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
+  "src": "Course slide 138; TSRA ch. 43; ESMO 2015 Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What were the full three-year MGTX outcomes?",
+  "a": "- QMG score **6.15 v 8.99** (P<0.001)\n- Alternate-day prednisone **32 v 54 mg**\n- Needed azathioprine **17% v 48%**\n- Admitted with exacerbation **9% v 37%**\n- Complications no different (P=0.73); 126 patients, 36 sites, 2006–2012",
+  "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
+  "src": "MGTX NEJM 2016 abstract (course slide 139)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the roles and limits of bronchoscopic treatment versus surgical resection for airway carcinoid?",
+  "a": "- **Bronchoscopic**: restores patency; may be definitive for small **purely intraluminal typical** carcinoid; **cannot eradicate full-thickness invasion** or assess the deep margin\n- **Surgical**: for full-thickness involvement; en bloc with R0 margins; definitive pathology and **nodal staging**; preserve lung\n- Wall involvement judged on imaging and bronchoscopy together",
+  "sec": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "src": "ST4 course slide 145",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the Dutch series (Reuling 2018) show about bronchoscopic treatment of bronchial carcinoid?",
+  "a": "- 125 treated bronchoscopically; **success alone in 61 (49%)**; 53% of referrals had surgery\n- Residual/recurrence **8%** (5% after 2 years); median follow-up 82 months\n- Predictors: **purely intraluminal on CT** and diameter; grade did not predict\n- Intraluminal **under 20 mm**: 72% success; **20 mm or more** to surgery\n- Differs from TSRA ch. 14 (bronchoscopic only for inoperable)",
+  "sec": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "src": "Reuling, Respiration 2018 (selected observational series)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ENETS 2025 recommend about the extent of resection for lung carcinoid?",
+  "a": "- **Anatomical resection** (segment, lobe, bilobe) with standardised node dissection for most (**3, A**)\n- Other approaches for limited reserve (4, B)\n- **Avoid pneumonectomy**; sleeve resection for suitable central tumours (4, B)\n- Wedge/segment may be considered in stage I typical, DIPNECH, MEN1, multifocal, competing risks (5, C)\n- Frozen section of margins especially central",
+  "sec": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "src": "ENETS 2025 guidance (Baudin, J Neuroendocrinol 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What nodal dissection, staging and adjuvant policy does ENETS 2025 recommend for lung carcinoid?",
+  "a": "- Nodes: **at least six stations** (three hilar, three mediastinal, always **subcarinal**)\n- Staging: multiphase CT + **somatostatin receptor PET** (2, B); FDG mainly if SSTR uptake low (3, B); brain MRI not routine (3, B)\n- R1: consider re-operation (atypical, bulky N+ typical, Cushing); SBRT if unfit (5, C)\n- Adjuvant not for most R0; consider for **pN2 atypical** (4, C)",
+  "sec": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "src": "ENETS 2025 guidance (Baudin, J Neuroendocrinol 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ENETS 2025 advise follow-up after carcinoid resection and timing with Cushing syndrome?",
+  "a": "- First imaging: **12 months** pT1–T2 N0 typical; **6 months** pT3–T4 N0; **3 to 6 months** atypical\n- Severe Cushing with localised disease: surgery may wait **a few months** while cortisol controlled (4, B)\n- Bronchoscopic debulking may restore patency, help later resection or defer surgery; bronchoscopic follow-up after sleeve",
+  "sec": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "src": "ENETS 2025 guidance (Baudin, J Neuroendocrinol 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the CHEST 2025 central airway obstruction guideline say?",
+  "a": "- One good practice statement, **10 graded recommendations**, very low certainty\n- Therapeutic bronchoscopy (rigid, debulking, ablation, dilation, stents) can improve symptoms, QoL and survival\n- Multidisciplinary shared decisions; nothing specific on carcinoid",
+  "sec": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "src": "CHEST 2025 CAO guideline (abstract only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the course stage-by-stage SCLC treatment compare with ESMO and NICE?",
+  "a": "- Course: **T1 N0 M0** lobectomy with nodal clearance (summary slide: typically T1a/b N0); ESMO allows **cT1–2 N0 [III, B]**\n- Limited: cisplatin-etoposide + RT, then **durvalumab** (NICE **TA1099**), then PCI\n- Extensive: platinum-etoposide + durvalumab, then maintenance\n- \"Whole brain irradiation (PCI)\" on slide: PCI is **25 Gy in 10** after response, not therapeutic WBRT\n- \"Grade IV\" on slide is the **evidence level**",
+  "sec": "ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked",
+  "src": "ST4 course slides 166-171; ESMO 2021; NICE TA1099",
+  "tag": "decision"
+ },
+ {
+  "q": "How common are SIADH, ectopic Cushing and Lambert–Eaton in SCLC?",
+  "a": "- **SIADH**: slides 10–40%; Soomro **10–45%**\n- **Ectopic Cushing**: slides 4–5%; Soomro **1–5%** (of ectopic Cushing: 50% lung, 8–20% small-cell)\n- **LEMS**: slides 3–5%; Soomro ~1–3% (3.8% in UK series of 264)\n- Any paraneoplastic ~15% (slide); neurological syndromes 3–5% (9.4% in UK series)",
+  "sec": "ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked",
+  "src": "Course slides 166-169; Soomro, J Thorac Dis 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Which antibodies go with which paraneoplastic neurological syndromes in SCLC?",
+  "a": "- **Anti-Hu (ANNA-1)**: encephalomyelitis (75% have SCLC), sensory neuronopathy, cerebellar degeneration\n- **Anti-Yo**: cerebellar degeneration\n- **Limbic encephalitis**: anti-Hu, anti-Ma2, anti-CRMP5\n- **Opsoclonus-myoclonus**: anti-Ri\n- **LEMS**: P/Q-type VGCC antibodies; improves with **3,4-diaminopyridine** and cancer treatment\n- Often precede the cancer diagnosis",
+  "sec": "ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked",
+  "src": "Course slides 166-169; Soomro, J Thorac Dis 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How are SIADH and ectopic Cushing managed in SCLC?",
+  "a": "- SIADH: treat tumour; **fluid restriction 1 L/day or less** if mild; **3% saline** if severe; correct Na by **no more than 10–12 mmol/L in 24 h**\n- Ectopic Cushing: poorer prognosis (advanced stage, infection, VTE); lowering cortisol before definitive treatment reduces morbidity and mortality",
+  "sec": "ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked",
+  "src": "Course slides 166-169; Soomro, J Thorac Dis 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "What perioperative risks does hypercortisolism carry?",
+  "a": "- **Hypokalaemia and metabolic alkalosis**, hypertension, hyperglycaemia\n- Infection and poor wound healing\n- Markedly raised **VTE** risk\n- Weakness slowing respiratory recovery\n- Screen for SIADH and ectopic ACTH before surgery",
+  "sec": "ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked",
+  "src": "Course slide 170 (Endocrine Society 2015 cited, not opened)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the TNM 9th edition changes to thymic epithelial tumour T staging?",
+  "a": "- Thymus included in UICC 9th edition, effective **1 January 2026**\n- **T1a ≤5 cm**, **T1b >5 cm**\n- **Mediastinal pleura dropped** as a T descriptor\n- **Lung and phrenic nerve move to T2** (with pericardium)\n- **T3**: brachiocephalic vein, SVC, chest wall, extrapericardial pulmonary vessels\n- T4, N, M and stage groups unchanged; stage II now includes lung or phrenic invasion",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "IASLC proposal (Ruffini, JTO 2023); UICC 9th ed. announcement",
+  "tag": "classification"
+ },
+ {
+  "q": "Which guideline can be cited for durvalumab consolidation in limited-stage SCLC, given ESMO 2021 predates ADRIATIC?",
+  "a": "- **ASCO rapid update**: consolidation durvalumab for **up to 2 years** after CRT (strong, moderate evidence)\n- NICE TA1099 also recommends it\n- STS 2024 expert consensus on surgical management of thymoma exists (not read)\n- ESMO 2015 \"Masaoka-Koga routine\" is accurate as a quotation but predates UICC adoption of TNM",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ASCO SCLC rapid update (guideline page); STS 2024 thymoma consensus (title only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A VATS wedge of a 9 mm nodule shows small-cell carcinoma and the patient was sent for chemoradiotherapy. What staging must be completed before considering surgery?",
+  "a": "- Whole-body **PET-CT**\n- **Brain MRI** (or CT)\n- **Invasive mediastinal staging** (chapter: mediastinoscopy; 2026 European guideline: EBUS/EUS first)\n- Lung function; bronchoscopy for endobronchial disease (sleeve?)\n- Paraneoplastic tests if suspected (Cushing, SIADH, LEMS)",
+  "sec": "Viva case: small-cell lung cancer found on a wedge resection (TSRA Clinical Scenarios ch. 3)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 3",
+  "tag": "viva"
+ },
+ {
+  "q": "In the SCLC-on-wedge case, what is the decision if staging is negative, and how do the notes differ on adjuvant treatment?",
+  "a": "- Clinical stage I (T1–2a N0), fit: **mediastinoscopy, then completion lobectomy + lymphadenectomy** (ESMO: sublobar not recommended [V, E])\n- Chapter: adjuvant platinum chemo **and RT** for all\n- Notes (ESMO 2021): adjuvant chemo [IV, A]; chemo + RT only for R1–R2 or N2\n- PCI: chapter for responders; notes: shared decision after resected stage I–II [V, C]",
+  "sec": "Viva case: small-cell lung cancer found on a wedge resection (TSRA Clinical Scenarios ch. 3)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 3",
+  "tag": "viva"
+ },
+ {
+  "q": "In the SCLC case, what if mediastinoscopy shows N2, or the diagnosis came from a needle biopsy?",
+  "a": "- **N2**: stop; definitive platinum chemo + RT (chapter 45 to 50 Gy; notes 45 Gy BD then durvalumab)\n- Needle biopsy: **second pathologist review**; small biopsies **over-call small-cell** (some carcinoid, some mixed with NSCLC component)\n- **Mixed tumours: treat as NSCLC and resect**\n- Pearls: look for paraneoplastic syndromes; surgery only for clinical stage I proven N0, then adjuvant therapy",
+  "sec": "Viva case: small-cell lung cancer found on a wedge resection (TSRA Clinical Scenarios ch. 3)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 3",
+  "tag": "viva"
+ },
+ {
+  "q": "A 38-year-old has an incidental 1.2 cm smooth central right lower lobe lesion. What is the differential, and what history points to carcinoid?",
+  "a": "- Differential: **carcinoid**, mucoepidermoid, LCNEC, NSCLC, small-cell, metastasis\n- Central tumours: cough, **positional wheeze**, recurrent pneumonia, haemoptysis; peripheral silent\n- Carcinoid syndrome nearly always means **liver metastases**\n- Commonest ectopic ACTH source; patients about **20 years younger** than NSCLC (peaks 30–39 and 50–59)",
+  "sec": "Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 5",
+  "tag": "viva"
+ },
+ {
+  "q": "What tests are done for a suspected bronchial carcinoid, and is tissue needed before resection?",
+  "a": "- Contrast CT; **FDG PET usually cold** (points to carcinoid)\n- Octreotide/DOTATATE if distant disease a concern; 5-HIAA if syndrome; ACTH if Cushingoid\n- Bronchoscopy: **red-brown, mucosa-covered round lesion**; biopsy safer than taught but be ready for bleeding\n- Fit young patient with typical picture: **resect without tissue**, consented for differential\n- **Frozen section cannot separate typical from atypical**",
+  "sec": "Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 5",
+  "tag": "viva"
+ },
+ {
+  "q": "Outline right lower lobectomy for a central carcinoid.",
+  "a": "- DLT, arterial line; VATS or open by comfort and sleeve likelihood\n- Divide ligament, send **9R**; **find and protect middle lobe vein**, divide inferior vein\n- Divide lower lobe arterial branches\n- Dissect lower lobe bronchus **distal to the middle lobe orifice**; bronchoscopy before airway division\n- Check middle lobe inflates; complete fissure; nodes; drain",
+  "sec": "Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 5",
+  "tag": "technique"
+ },
+ {
+  "q": "A central carcinoid has hilar or N2 nodes, or the patient is 70 with mediastinal nodes. How does that change management?",
+  "a": "- Hilar nodes: more likely **atypical**; EBUS to stage mediastinum\n- N2: brain MRI, abdominal CT, PET/octreotide for metastases; chemo and RT work poorly; without distant disease **resection is still best**\n- Age over 50 and central site favour atypical; final histology gives grade; resect, consider adjuvant **small-cell type** platinum chemo\n- Nodal disease does not stop resection; 19 mm tumour at RUL orifice: **sleeve lobectomy**",
+  "sec": "Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 5",
+  "tag": "viva"
+ },
+ {
+  "q": "When is bronchoscopic treatment an option for bronchial carcinoid, according to the TSRA scenario?",
+  "a": "- Pedunculated endobronchial **typical** carcinoid, no extraluminal extension or nodes (e.g. 65-year-old)\n- Lifelong bronchoscopy, CT and EBUS surveillance; risk of stricture\n- **Not for atypical**; cryotherapy or laser also for palliation\n- Parenchyma-sparing bronchial sleeve gives clear margin and durable cure",
+  "sec": "Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 5",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the TSRA carcinoid chapter differ from the notes on grading, extent and adjuvant treatment?",
+  "a": "- **Grading**: chapter per 10 HPF, atypical needs 2–10 mitoses **with** necrosis; WHO per **2 mm²**, 2–10 and/or necrosis; biopsy = \"carcinoid, NOS\"\n- **Extent**: chapter allows sublobar for typical; ENETS anatomical + nodes for most [3, A], wedge/segment only special groups [5, C]\n- **Imaging**: ENETS SSTR PET for staging [2, B]\n- **Adjuvant**: chapter small-cell regimen; ENETS not for most R0, consider pN2 atypical [4, C]",
+  "sec": "Viva case: bronchial carcinoid in a young adult (TSRA Clinical Scenarios ch. 5)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 5",
+  "tag": "viva"
+ },
+ {
+  "q": "A 61-year-old with fatigable weakness has a lobulated anterior mediastinal mass. What is in the differential by ITMIG compartment?",
+  "a": "- **Prevascular**: thymic cyst, hyperplasia, thymoma, thymic carcinoma and NET, germ cell, lymphoma, nodal mets, parathyroid, goitre\n- **Visceral**: lymphadenopathy, duplication, bronchogenic, oesophageal, pericardial cysts, tracheal lesions\n- **Paravertebral**: nerve tumours from dorsal root ganglia\n- Ask about fatigable weakness, diplopia, dysphagia, B symptoms, stridor, previous cancer/RT",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the frequencies of anterior mediastinal masses overall and in adults over 40 (TSRA scenario)?",
+  "a": "- Overall: thymic malignancy **35%**, lymphoma **25%**, teratoma **10%**, malignant germ cell **10%** (~40% seminoma, 60% non-seminoma)\n- Over 40: thymoma about **50%**, goitre **10 to 30%**, lymphoma **2 to 10%**\n- Thymoma: commonest anterior mass in adults, equal sex, half incidental; ~30% have MG; 10–15% of myasthenics have thymoma",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "number"
+ },
+ {
+  "q": "Which markers and imaging are used for an anterior mediastinal mass, and when is a core biopsy needed?",
+  "a": "- **AFP, beta-hCG, LDH**: raised in non-seminoma; usually normal in seminoma, thymoma, lymphoma (chapter: a third of seminomas make hCG, **none make AFP**)\n- Contrast CT; MRI for cyst v solid; PET for staging/lymphoma\n- **CT-guided core** when treatment would be non-surgical (lymphoma, malignant germ cell); poor NPV, so then Chamberlain, VATS or mediastinoscopy\n- Clear clinical diagnosis: excision is the diagnostic test",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe thymectomy for thymoma as given in the TSRA scenario.",
+  "a": "- Single-lumen tube; sternotomy (or VATS from side of bulk); **open both pleurae**\n- Right inferior then superior horn (divide **thyrothymic ligament**); ligate IMA branches\n- Pleura and fat from **1 cm in front of the phrenic**; repeat on left\n- Divide thymic veins to innominate; draw upper horns from neck\n- Invaded pleura, pericardium, innominate, SVC, lung **en bloc**; both phrenics involved: **take one, shave the other**; clip R1 areas",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "technique"
+ },
+ {
+  "q": "What 5-year survival does the TSRA scenario give by Masaoka stage, and how does it compare with TSRA Review?",
+  "a": "- Scenario (5-yr): I **95%**, II **85%**, III **70%**, IV **50%**\n- TSRA Review ch. 42/43 (10-yr/overall): **90, 70, 55, 35%**\n- RT and cisplatin chemo around surgery reported to help III–IV\n- Current: **TNM 9th edition** in force from 1 Jan 2026",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "classification"
+ },
+ {
+  "q": "A myasthenic patient is weak and breathless 5 hours after extubation following thymectomy. What do you do?",
+  "a": "- Likely **myasthenic crisis**; most patients (myasthenics included) are extubated within 6 hours\n- Distress: **reintubate now**, then **plasma exchange**\n- Pre-op optimisation: pyridostigmine, steroids, immunosuppression; PLEX or IVIG around surgery",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "complication"
+ },
+ {
+  "q": "A 38-year-old woman with night sweats has an anterior mass and normal markers. What is the likely diagnosis and approach?",
+  "a": "- Women 10–39: lymphoma **30 to 50%**, teratoma 10–25%, thymoma 5–10%, non-seminoma 2–5%\n- **CT-guided core biopsy**; surgical biopsy gives better tissue (Reed-Sternberg; flow for NHL)\n- Chemo and RT; surgery only for diagnosis",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "decision"
+ },
+ {
+  "q": "How are mediastinal mature teratoma, seminoma and non-seminoma distinguished and treated in the TSRA scenario?",
+  "a": "- Germ cell = **10–15%** of masses, mostly men\n- **Mature teratoma (60%)**: markers negative, calcified, may rupture (hair coughed up): resect\n- **Seminoma**: men in 30s, homogeneous, AFP normal, hCG mildly up; **cisplatin chemo** (~80% cure); resect residual PET-avid\n- **Non-seminoma**: 20–30s; hCG and AFP each up in ~half; chemo then resect residual once markers normalise",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the current recommended chemotherapy for mediastinal non-seminomatous germ cell tumour?",
+  "a": "- ESMO-EURACAN 2022: mediastinal primary = **IGCCCG poor prognosis** (5-yr PFS 54%, OS 67%)\n- **Four cycles BEP** standard for intermediate and poor (**I, A**)\n- **Four VIP with G-CSF** if bleomycin contraindicated\n- High-volume expert centres (II, A)\n- Book (2020): etoposide, ifosfamide, cisplatin",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are bronchogenic and pericardial cysts managed (TSRA scenario)?",
+  "a": "- **Bronchogenic**: commonest mediastinal cyst (**60%**), usually behind carina, often symptomatic: complete transthoracic resection\n- **Pericardial**: right cardiophrenic angle, thin wall, water density, no enhancement: resect if symptomatic\n- Asymptomatic: resect in children and young adults; small well-characterised cysts in adults can be followed",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "decision"
+ },
+ {
+  "q": "A 55-year-old with back pain has a mass at the T8 costovertebral junction. Classify posterior neurogenic tumours and their management.",
+  "a": "- Neurogenic = **15 to 20%** of mediastinal tumours\n- **Nerve sheath (40–70%)**: schwannoma, neurofibroma\n- **Ganglion cell**: ganglioneuroma; ganglioneuroblastoma and neuroblastoma in children\n- **Paraganglionic**: phaeochromocytoma, chemodectoma\n- FNA shows spindle cells; **excise with capsule intact**, usually posterolateral thoracotomy",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the current consensus on thymectomy for myasthenia without thymoma compared with the TSRA book (2020)?",
+  "a": "- Book: early generalised moderate-severe, especially refractory\n- **2020 consensus** (Narayanaswami 2021): AChR+ generalised 18–50 consider early; strongly if immunotherapy fails; elective when stable; endoscopic/robotic comparable\n- Seronegative: may consider; **not for MuSK, LRP4, agrin**; selected AChR+ ocular may be offered\n- MG grading in chapter: I ocular, II mild-moderate generalised, III severe, IV respiratory failure",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the TSRA mediastinal scenario differ from the notes on myasthenia rates, seminoma markers and lymphoma type?",
+  "a": "- MG with thymoma: chapter 15–20% and 10–15%; notes **10–15%**\n- Seminoma hCG: chapter a third; notes ~**10%**\n- Lymphoma: chapter T-cell NHL commonest; course names **Hodgkin and PMBCL**\n- \"Benign\" thymoma: ESMO says avoid the term\n- Pericardial cyst: chapter visceral; Carter prevascular",
+  "sec": "Viva case: anterior mediastinal mass with myasthenia, and the other compartments (TSRA Clinical Scenarios ch. 30)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 30",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the epidemiology and survival of small-cell lung cancer (TSRA)?",
+  "a": "- **15 to 20%** of new lung cancers (USA)\n- Median survival **2 to 4 months untreated**, **18 to 36 months** treated\n- Smoking, second-hand smoke, asbestos, radon; men, white people\n- Typically a man **over 70**, smoker, comorbid\n- About **70%** extensive at presentation: brain, liver, adrenals, bone, marrow",
+  "sec": "Small cell lung cancer (TSRA ch. 10)",
+  "src": "TSRA Review 3rd ed. ch. 10 (US figures)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the pathology of small-cell lung cancer.",
+  "a": "- Poorly differentiated neuroendocrine; subtypes **oat cell** and **combined SCLC** (with NSCLC component)\n- Small blue cells about **twice lymphocyte size**, extensive necrosis, high mitotic rate; WHO diagnosis by light microscopy\n- May express **TTF-1** (v extrapulmonary NET); **cytokeratin** separates from lymphoma\n- Central, submucosal; large hilar mass with bulky mediastinal nodes",
+  "sec": "Small cell lung cancer (TSRA ch. 10)",
+  "src": "TSRA Review 3rd ed. ch. 10 (US figures)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is SCLC staged as limited or extensive?",
+  "a": "- **Limited**: ipsilateral hemithorax and regional nodes that fit in a **single tolerable RT port**\n- **Extensive**: beyond that: metastases, malignant pericardial/pleural effusion, contralateral supraclavicular or hilar nodes\n- AJCC TNM generally only for surgical candidates or research",
+  "sec": "Small cell lung cancer (TSRA ch. 10)",
+  "src": "TSRA Review 3rd ed. ch. 10 (US figures)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is limited-stage SCLC treated in TSRA ch. 10?",
+  "a": "- Presumed T1–2 N0: mediastinal staging (EBUS or mediastinoscopy)\n- Negative and fit: **lobectomy + MLND**; nodes negative: **4 cycles cisplatin-etoposide**\n- Mediastinal nodes positive after resection: adjuvant chemoradiotherapy\n- **N1 disease: not offered surgery**, chemoradiotherapy\n- High risk: SABR; response to CRT: **PCI** (improves OS, fewer brain mets)",
+  "sec": "Small cell lung cancer (TSRA ch. 10)",
+  "src": "TSRA Review 3rd ed. ch. 10 (US figures)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are extensive SCLC, surveillance and early relapse managed (TSRA ch. 10)?",
+  "a": "- Extensive: induction **chemoimmunotherapy** (atezolizumab or durvalumab + platinum-etoposide) then maintenance\n- Surveillance: review **every 3 months for 2 years**; brain MRI every 3–4 months in year 1, every 6 in year 2\n- Residual thoracic disease after good response: consider thoracic RT\n- Progression or relapse **within 6 months**: single agent (e.g. **lurbinectedin**) or trial",
+  "sec": "Small cell lung cancer (TSRA ch. 10)",
+  "src": "TSRA Review 3rd ed. ch. 10 (US figures)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is a paraneoplastic syndrome and what causes it?",
+  "a": "- Signs and symptoms **not caused directly by the tumour or its metastases**; may precede diagnosis\n- Humoral mediators, cytokines, antibodies, or immune cross-reaction between tumour and normal tissue\n- Recognition allows earlier diagnosis",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does ectopic ACTH from SCLC present differently, and how is it treated (TSRA ch. 11)?",
+  "a": "- SCLC or bronchial carcinoid\n- **Classic habitus often absent** (ACTH rises too fast): oedema, weakness, hypertension, hyperglycaemia, **hypokalaemia**, osteoporosis, hirsutism, confusion\n- Dexamethasone suppression: ectopic **does not suppress**\n- Steroid synthesis inhibitors, glucocorticoid receptor blockers",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which tumours cause hypercalcaemia and hypercoagulability, and how are they managed?",
+  "a": "- **Hypercalcaemia**: **squamous** (commonest association); bone mets or ectopic **PTHrP**, calcitriol, cytokines; anorexia, nausea, nephrocalcinosis; **IV fluids, bisphosphonates, loop diuretics**\n- **Hypercoagulability**: advanced lung cancer; **Trousseau's** (migratory superficial thrombophlebitis), DVT/PE, DIC; may resist anticoagulation, reverse with tumour treatment",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "classification"
+ },
+ {
+  "q": "Distinguish clubbing from hypertrophic pulmonary osteoarthropathy in lung cancer.",
+  "a": "- **Clubbing**: NSCLC, mostly **squamous**\n- **HPOA**: NSCLC, often **adenocarcinoma**; periosteal proliferation of tubular bones; painful symmetrical arthropathy (ankles, wrists, knees)\n- HPOA: X-ray new periosteal bone; PET symmetrical uptake; treat cancer, NSAIDs",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe Lambert-Eaton myasthenic syndrome and its link with SCLC.",
+  "a": "- **50%** of LEMS patients have SCLC; LEMS in **3%** of SCLC\n- Antibodies to **voltage-gated calcium channels** impair ACh release\n- Proximal weakness, **autonomic symptoms**, reduced reflexes, abnormal repetitive nerve stimulation\n- Often precedes cancer by months or years\n- **3,4-diaminopyridine**",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do SIADH and dermatomyositis present in thoracic cancer (TSRA ch. 11)?",
+  "a": "- **SIADH**: SCLC (**10 to 45%**), more in women; hyponatraemia, low serum osmolality, inappropriately high urine osmolality; fluid restriction; hypertonic saline, vaptans or demeclocycline in some\n- **Dermatomyositis**: skin changes more with adenocarcinoma; heliotrope rash, scaly plaques on hands, periungual telangiectasia; steroids/immunosuppression (limited efficacy)\n- Subacute **sensory neuronopathy** closely linked to SCLC (dorsal root ganglia)",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is carcinoid syndrome diagnosed and treated, and how common is it with bronchial carcinoid?",
+  "a": "- **Extremely rare** in bronchopulmonary carcinoid; almost only with widespread metastases\n- Ectopic serotonin: secretory diarrhoea, bronchoconstriction, **flushing**; crisis can cause shock and death\n- **24-hour urine 5-HIAA** or serum chromogranin A\n- Acute: **octreotide**; bronchial carcinoid: surgical excision main treatment",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which paraneoplastic syndromes are commonest overall in lung cancer and in SCLC?",
+  "a": "- Overall: **hypercalcaemia with squamous**, **SIADH with small cell**\n- SCLC in order: **SIADH, ectopic Cushing's, LEMS**\n- Table 11-1 groups: dermatological, endocrine, neurological, rheumatological, haematological, ophthalmological",
+  "sec": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "src": "TSRA Review 3rd ed. ch. 11 (Hameed, Detterbeck)",
+  "tag": "number"
+ },
+ {
+  "q": "How does WHO 2015 grade lung neuroendocrine tumours, and how do typical and atypical carcinoid compare clinically?",
+  "a": "- **Low**: typical; **intermediate**: atypical; **high**: LCNEC and small-cell\n- Typical: <2 mitoses/2 mm², no necrosis; ~**80%** of carcinoids; age 30–50 (median 45); usually N0\n- Atypical: 2–10 mitoses, necrosis or architectural disruption; ~10 years older; **N1/N2 in up to 50%**",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the epidemiology and presentation of pulmonary carcinoid?",
+  "a": "- Lung second commonest NET site after GI: **25%** of NETs, **1 to 2%** of lung cancers\n- Over **two-thirds women**; typical not linked to smoking; **MEN-1** association\n- Mostly central: recurrent pneumonia, cough, haemoptysis, wheeze (**treatment-resistant asthma**)\n- ~**50%** incidental; carcinoid syndrome **under 3%**",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the differential of an endobronchial tumour?",
+  "a": "- Carcinoid\n- Hamartoma, endobronchial lipoma\n- Salivary gland-type tumours\n- Endobronchial metastases: **melanoma, renal cell, breast, colon**",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is pulmonary carcinoid diagnosed, and what does bronchoscopy show?",
+  "a": "- **CT most important**: smooth round homogeneous nodule with **strong contrast enhancement**, post-obstructive change\n- FDG PET unreliable for typical; **Ga-68 DOTATATE** promising; neither separates TC from AC\n- **Bronchoscopy with biopsy** most important test: broad-based, **\"iceberg\"** intra- and extraluminal\n- Bleeding at biopsy **<1%**: cryotherapy, dilute adrenaline, Nd:YAG\n- ~**20%** of successful biopsies misdiagnose",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which operation is chosen for pulmonary carcinoid according to TSRA ch. 14?",
+  "a": "- Goal: **R0** margin\n- Typical, peripheral, **under 2 cm**, cN0: **sublobar** with frozen section of margins\n- Larger/central typical, any atypical, or cN+: **lobectomy + node assessment**\n- Central: **sleeve rather than pneumonectomy**\n- Typical: no further evaluation pre-resection; atypical with suspected mets: full staging incl. mediastinoscopy",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does TSRA ch. 14 say about endobronchial treatment and tumourlets?",
+  "a": "- Endobronchial treatment for **inoperable** patients or palliation; higher local recurrence\n- Even growth not through cartilage **should not be resected bronchoscopically**\n- Cryotherapy added lowers recurrence\n- **Tumourlets (<5 mm)**: do not resect routinely; do not change treatment of the primary",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the survival and follow-up after carcinoid resection, and is there a role for chemotherapy?",
+  "a": "- Typical: 10-yr survival **over 80%**\n- Atypical N0: 5-yr **80%**; atypical N+: 5-yr **60%**\n- Typical: CT 3 and 6 months then annually; atypical: 3, 6 months then **6-monthly**; recurrence can be years later\n- Chemo/RT limited; **atypical N+**: adjuvant platinum doublet some benefit",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "number"
+ },
+ {
+  "q": "How do mucoepidermoid and adenoid cystic carcinoma of the airway differ?",
+  "a": "- Salivary gland-type: **under 1%** of lung tumours, mostly malignant; from submucosal bronchial glands\n- **MEC** (commonest): well circumscribed, exophytic; complete resection; 10-yr **90%**\n- **ACC**: extraluminal infiltration, **submucosal spread**; frozen section of margins essential; **do not extend resection** if it compromises a tension-free anastomosis; RT if not R0; 10-yr about **40%**",
+  "sec": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "src": "TSRA Review 3rd ed. ch. 14 (Randhawa, Ray)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the incidence and demographics of thymic epithelial tumours (ESMO 2015)?",
+  "a": "- Incidence **1.3 to 3.2 per million/year**; thymic carcinoma 0.2 to 0.5\n- Mean age **50–60**; slight female excess for A, AB, B1; male predominance in carcinoma\n- **MEN1** may predispose (oncogenetic assessment for familial tumours)\n- More **extrathymic cancers** (DLBCL, leukaemia, GI, thyroid), especially afterwards",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How does the WHO classification separate thymoma from thymic carcinoma (ESMO 2015)?",
+  "a": "- Thymoma types **A, AB, B1, B2, B3** by epithelial morphology, **lymphocyte proportion falling B1 to B3**, resemblance to normal thymus\n- Thymic carcinoma: commonest subtype **squamous**\n- **Avoid \"benign thymoma\"**\n- Thymic NETs excluded; localised ones may benefit from resection but recur often",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the relative frequency and myasthenia rate of each WHO thymoma type (ESMO 2015 Table 1)?",
+  "a": "- **A**: 12%, MG 15%\n- **AB**: 28%, MG 20%\n- **B1**: 18%, MG 40%\n- **B2**: 26%, MG 50%\n- **B3**: 16%, MG 50%\n- **Carcinoma**: 18%, MG <5%",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How does Masaoka stage at presentation vary by WHO type (ESMO 2015 Table 1)?",
+  "a": "- **A**: stage I 60%, II 31%\n- **AB**: I 67%, II 26%\n- **B1**: I 50%, II 37%\n- **B2**: I 32%, III 28%\n- **B3**: I 19%, II 36%, III 27%, IVA 15%\n- **Carcinoma**: III **45%**, IVA 15%, IVB **20%**",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What autoimmune disorders are associated with thymoma and how much do they contribute to death (ESMO 2015)?",
+  "a": "- **One-third** have an autoimmune disorder, mainly MG (commonest in **AB, B1, B2**; almost always anti-AChR+)\n- **Pure red cell aplasia 5%**; **Good syndrome 5%**\n- Others: neuromyotonia, Morvan, stiff person, pernicious anaemia, SLE, RA, giant cell myocarditis, etc.\n- Autoimmune disease causes death in **25%**; 50–60% do not die of the tumour; course does not parallel the tumour",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "What imaging does ESMO 2015 recommend for a suspected thymic epithelial tumour?",
+  "a": "- **IV contrast CT thorax** apex to costophrenic recesses [IV, A]\n- CT equal or superior to MRI except cystic lesions [IV, B]\n- **Chemical-shift MRI** to separate tumour from hyperplasia or for cysts [IV, B]\n- **FDG-PET generally not recommended** [IV, C]\n- Lesion **under 30 mm**: usually no intervention [III, D]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the differential of an anterior mediastinal mass in ESMO 2015, and how is thymic hyperplasia recognised?",
+  "a": "- Thymic epithelial **35%**, lymphoma ~**25%**, germ cell ~**20%**; exclude lung carcinoma and **NUT carcinoma**\n- Thymoma first diagnosis with mass + autoimmune disease [IV, A]\n- Rebound hyperplasia after stress, chemo, RT, steroids; lymphoid hyperplasia in MG, hyperthyroidism, CTD\n- Hyperplasia: low attenuation, symmetric, fatty, **bipyramidal shape kept**; signal drop on opposed-phase",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ESMO 2015 biopsy recommendations for thymic tumours?",
+  "a": "- **No pretreatment biopsy** if thymic tumour highly probable and resectable [IV, E]\n- Otherwise biopsy: core, or incisional via mediastinotomy or mini-thoracotomy (sensitivity **40–93%**) [IV, A]\n- **FNA not recommended** [IV, D]\n- Deep multiple biopsies; **respect pleural spaces** to avoid seeding",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which immunohistochemistry helps diagnose thymic tumours, and how are heterogeneous tumours reported?",
+  "a": "- **CD117/KIT and CD5** show thymic origin of a mediastinal carcinoma (~80%) [V, A]\n- **TdT+ immature T cells** in AB, B1–B3; absent in carcinoma and type A\n- Cytokeratins and **p63** mark epithelium\n- Heterogeneous: list components in **10% increments**, carcinoma first [V, C]; WHO usable on small biopsies [V, A]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the 10-year OS and recurrence by Masaoka-Koga stage (ESMO 2015 Table 3).",
+  "a": "- **I**: OS 84%\n- **IIA**: OS 83%; recurrence thymoma 8% / carcinoma 25%\n- **III**: OS 70%; recurrence 29% / 59%\n- **IVA**: OS 42%; recurrence 71% / 76%\n- **IVB**: OS 53%; recurrence 57% / 54%\n- Masaoka-Koga is surgical-pathological, routine [III, A]; TNM optional [V, C]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the IASLC/ITMIG (8th edition) T categories for thymic tumours.",
+  "a": "- **T1a**: encapsulated or not, ± mediastinal fat\n- **T1b**: mediastinal pleura\n- **T2**: pericardium\n- **T3**: lung, brachiocephalic vein, SVC, chest wall, phrenic, extrapericardial pulmonary vessels\n- **T4**: aorta, arch vessels, main PA, myocardium, trachea, oesophagus (**unresectable**)\n- (9th edition from 2026 changes T1–T3; see updates section)",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the N and M categories and stage groups of IASLC/ITMIG thymic TNM.",
+  "a": "- **N1**: anterior (perithymic) nodes; **N2**: deep intrathoracic or cervical (incl. internal mammary)\n- **M1a**: pleural or pericardial nodules; **M1b**: lung parenchymal or distant\n- Stage I T1N0; II T2; IIIA T3; IIIB T4; **IVA** any T, N0–1, M0–1a; **IVB** any T, N0–2, M0–1b\n- TNM I covers Masaoka I, IIA, IIB, III",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "Which CT features suggest an invasive or incompletely resectable thymic tumour, and who is resected upfront?",
+  "a": "- Size over **5, 7 or 8 cm** (by study), lobulated/irregular contour, calcification, fat or lung infiltration, great vessel invasion/encirclement\n- Resectability rests on surgeon's expertise, MDT [V, B]\n- Upfront: Masaoka I/II and some III (TNM I, II, IIIA/T3) [IV, A]\n- **Complete resection** most consistent prognostic factor",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ESMO 2015 surgical principles for thymoma resection?",
+  "a": "- Sternotomy standard [IV, A]; **complete thymectomy** preferred (recurrence after partial) [IV, B]\n- **Thymomectomy alone** option in stage I non-myasthenic [IV, C]\n- Clip uncertain margins for RT [IV, B]\n- Phrenic preservation: no OS effect but more local recurrence [IV, C]\n- **Frozen section of margins not recommended** (false negatives) [V, D]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2015 say about minimally invasive thymectomy?",
+  "a": "- Option for presumed **stage I (possibly II)** by trained surgeons [IV, C]\n- Must not compromise open principles; **convert** if needed for complete resection [V, A]\n- **Not for stage III** [IV, D]\n- Options: transcervical, VATS, robotic (may give better visualisation)",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What nodal dissection does ESMO 2015 recommend for thymoma and thymic carcinoma?",
+  "a": "- **Routine removal of anterior mediastinal and anterior cervical nodes** [IV, A]\n- Stage III/IV: systematic sampling of paratracheal, AP window, subcarinal [V, B]\n- **Thymic carcinoma**: systematic N1 + N2 lymphadenectomy strongly recommended (nodal spread **20% v 3%** in thymoma) [V, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the surgeon's responsibilities for the thymic specimen (ESMO 2015)?",
+  "a": "- Surgeon–pathologist communication [V, A]\n- **Surgeon orients the specimen** and marks involved structures and likely residual areas [V, B]\n- Sections: **at least five up to 5 cm** + one per extra cm; margin under 1 mm: at least three more\n- Surfaces bounded by a space (pleura, pericardium, innominate endothelium) are **not positive margins** [V, A]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 1 (diagnosis, staging, surgery)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015), read in full",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the ESMO 2015 stage-matched strategy for stage I and II thymoma?",
+  "a": "- **Stage I**: upfront surgery, no biopsy; R0 **no PORT [II, E]**; R1 PORT **50–54 Gy**\n- **IIA**: R0 A–B2 no PORT; **B3 consider PORT 45–50 Gy** [IV, C]\n- **IIB**: R0 A–B1 no PORT; **B2–B3 consider PORT 45–50 Gy** [IV, C]\n- R1 any: PORT 50–54 Gy [IV, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESMO 2015 manage stage I–II thymic carcinoma differently from thymoma?",
+  "a": "- Stage I R0: **consider PORT 45–50 Gy** [V, C]\n- Stage II R0: consider PORT 45–50 Gy [IV, B]\n- R1: PORT 50–54 Gy, **consider chemotherapy**\n- Resectable III–IVA: PORT **40–50 Gy** with boost, consider chemo",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are resectable and unresectable stage III–IVA thymomas managed (ESMO 2015)?",
+  "a": "- **Resectable (T1–3)**: upfront surgery, **PORT 45–50 Gy** with boost [IV, B]\n- **Unresectable (T3–4, IVA)**: biopsy; **primary anthracycline-based chemo** [III, A]; if resectable, surgery then PORT\n- Still unresectable or R2: **definitive RT 60 Gy** [IV, B] or concurrent platin-etoposide CRT 60 Gy [III, B]\n- **IVB**: definitive chemotherapy [III, A]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What evidence underlies PORT for thymoma, and what are the ESMO 2015 recommendations by stage?",
+  "a": "- Pooled data: **no survival benefit** in stage I or after R0/R1 stage II–III thymoma; benefit after **thymic carcinoma** resection\n- >**60%** of recurrences are outside the mediastinum\n- Stage I R0: not indicated (one RCT, 29 pts) [II, E]; stage II R0: not recommended (10-yr recurrence **8%**) [IV, C]\n- Stage III/IVA R0: **recommended** [IV, B]\n- R1/R2: **50–54 Gy / 60 Gy** + 10 Gy boost [IV, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESMO 2015 radiotherapy technique recommendations for thymic tumours?",
+  "a": "- **3D conformal or IMRT** to tumour bed [IV, A]\n- CTV: whole thymic space, tumour and extensions, anterior/superior/middle mediastinum\n- **45–50 Gy** after R0; 50–54 after R1; boost to residual (clips help)\n- **1.8–2 Gy daily** over 4–6 weeks\n- **No prophylactic supraclavicular** [V, E]; **no low-dose whole hemithorax** [IV, C]\n- Start **within 3 months** of surgery [V, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the role of postoperative and primary chemotherapy for thymic tumours (ESMO 2015)?",
+  "a": "- Post-op chemo **not recommended after R0–R1 thymoma** [III, E]; option in stage II–IV thymic carcinoma\n- Non-resectable: biopsy then **primary cisplatin-based chemo** (CAP or cisplatin-etoposide) [III, A]\n- **Two to four cycles**, reimage; surgery if R0 achievable, then PORT [III, A]\n- Platin-etoposide CRT an option especially for carcinoma [III, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "drug"
+ },
+ {
+  "q": "What does ESMO 2015 say about debulking, HITHOC and extrapleural pneumonectomy for advanced thymic tumours?",
+  "a": "- **HITHOC or EPP** may be discussed for **stage IVA** [IV, C]\n- **Debulking** an option in selected **thymomas** to aid definitive RT [IV, C]\n- **Debulking not recommended in thymic carcinoma** [V, D]\n- After debulking or R2: post-op cisplatin-etoposide CRT **60 Gy in 30** may be considered [IV, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What definitive chemotherapy regimens are used for advanced thymic tumours?",
+  "a": "- Aim: symptom relief by shrinkage; survival gain uncertain [III, A]\n- Cisplatin-based combinations [III, A]; **CAP preferred** (multiagent anthracycline higher response) [III, B]\n- **Carboplatin-paclitaxel** option for thymic carcinoma [III, B]\n- CAP: cisplatin 50, doxorubicin 50, cyclophosphamide 500 mg/m², 3-weekly\n- No RCTs; RECIST 1.1 for response",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "drug"
+ },
+ {
+  "q": "How often and when do thymic tumours recur after resection, and how is recurrence managed?",
+  "a": "- About **10–15%** recur; average **5 years** after complete resection (range 3–7)\n- Manage as new tumours; **complete resection of recurrence** is a major favourable predictor [IV, A]\n- Histological switch towards more epithelial types can occur\n- Non-resectable: re-use effective regimen; 2nd line carboplatin-paclitaxel or platin-etoposide; later pemetrexed; octreotide ± prednisone if Octreoscan-positive",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "number"
+ },
+ {
+  "q": "What targeted agents are used for refractory thymic carcinoma (ESMO 2015)?",
+  "a": "- KIT overexpressed in **80%** of carcinomas, mutated in only **9%**; sequence KIT for refractory carcinoma [IV, B]\n- **No imatinib without a KIT-sensitising mutation** [III, E]\n- **Sunitinib** second line in carcinoma regardless of KIT (ORR 26%, DCR 91%) [III, A]\n- **Everolimus** for refractory tumours (response 22%) [III, B]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "drug"
+ },
+ {
+  "q": "How should thymic tumours be followed up after resection (ESMO 2015)?",
+  "a": "- Baseline CT **3–4 months** after surgery\n- R0 stage I/II thymoma: CT **yearly for 5 years**, then every 2 years\n- Stage III/IV, carcinoma or R1–2: CT **every 6 months for 2 years**, then yearly\n- Duration **10–15 years**; watch for second cancers and late autoimmune disease\n- Warn MG or isolated anti-AChR patients about crisis risk with stress or drugs [V, A]",
+  "sec": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "src": "ESMO 2015 thymic (Girard, Ann Oncol 2015) Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What key framing points does the FRCS Atlas give for limited-stage SCLC and mediastinal masses?",
+  "a": "- Surgery for very early N0 SCLC is a **separate discussion** from most limited-stage disease\n- ADRIATIC tested durvalumab after **CRT, not after surgery** (OS 55.9 v 33.4 months)\n- Mediastinal mass: define compartment and relation to phrenics, vessels, airway\n- Lymphoma or germ cell **changes first treatment**, so biopsy decisions are not uniform\n- Assess bulbar/respiratory weakness; report pathology, completeness and **named staging system**",
+  "sec": "FRCS Atlas teaching notes: limited-stage small-cell lung cancer, thymoma and mediastinal masses",
+  "src": "FRCS Atlas single-PDF compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What antibody frequencies in myasthenia and what postoperative ventilation trigger does the Atlas give?",
+  "a": "- Anti-AChR about **85%**; anti-MuSK about **5 to 8%** (test MuSK if AChR negative)\n- **FVC under 15 mL/kg**: trigger for early intubation; hold pyridostigmine once ventilated; crisis: IVIG or plasmapheresis\n- Course gives pre-op VC under about 2 to 2.9 L as a risk factor",
+  "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What size limit does the Atlas give for minimally invasive thymectomy, and what if one phrenic must be sacrificed?",
+  "a": "- VATS/RATS for encapsulated thymomas up to about **4 to 5 cm** without vascular invasion; sternotomy or hemiclamshell for larger or invading tumours\n- ESMO 2015 frames by stage: presumed stage I (possibly II), not III\n- One phrenic taken for R0 in a fit patient: consider **plication of that hemidiaphragm** at the same operation (unchecked)\n- Atlas 42-chapter build says TNM 9th replaced Masaoka-Koga: quote both, name the one you use",
+  "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; ESMO 2015 frames by stage",
+  "tag": "decision"
+ },
+ {
+  "q": "A 26-year-old man has a 10 cm prevascular mass with AFP 4,200 ng/mL. A 48-year-old woman has a 4 cm circumscribed mass, normal markers, AChR positive. How do you manage each?",
+  "a": "- **Man**: non-seminomatous germ cell tumour: **chemotherapy first (BEP)**, not sternotomy; resect residual once markers normalise; salvage resection for refractory disease\n- **Woman**: **no CT-guided biopsy**; optimise myasthenia, then extended **R0 thymectomy**",
+  "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft worked cases; BEP name unchecked",
+  "tag": "viva"
+ }
+]

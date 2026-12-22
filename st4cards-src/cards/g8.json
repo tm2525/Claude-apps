@@ -1,0 +1,716 @@
+[
+ {
+  "q": "When and how does the primitive heart tube form?",
+  "a": "- Starts in **week 3** from cardiac progenitor cells in the epiblast lateral to the primitive streak\n- Horseshoe-shaped endothelial tube in the cardiogenic field, anterior to the neural plate\n- Cephalocaudal and lateral folding forms the tube (endothelium inside, myocardium outside)\n- Cardiac loop formed by **day 28**; looping direction sets situs (laterality genes at gastrulation)",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What do the segments of the embryonic heart tube become?",
+  "a": "- Proximal bulbus cordis → **trabeculated RV**\n- Conus cordis → **ventricular outflow tracts**\n- Truncus arteriosus → **proximal aorta and PA**\n- Primitive ventricle → RV and LV\n- Primitive atrium → RA and LA\n- Sinus venosus right horn → **smooth RA**\n- Sinus venosus left horn → **oblique vein of LA and coronary sinus**",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which veins drain into the sinus venosus horns in the embryo?",
+  "a": "Each horn receives:\n- **Vitelline (omphalomesenteric) vein** from the yolk sac\n- **Umbilical vein** from the placenta\n- **Common cardinal vein** from the body wall",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the development of the atrial septum.",
+  "a": "- Day 28: **septum primum** grows down towards the AV cushions; gap below = foramen primum, closed by cushion growth\n- Cell death in upper septum primum creates **foramen secundum**\n- **Septum secundum** grows down to the right, overlapping foramen secundum, never fusing with cushions; its opening is the **foramen ovale** (one-way oblique RA→LA)",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the embryological origins of the smooth and trabeculated parts of the right and left atria?",
+  "a": "- RA appendage (pectinate muscles) from primitive RA; smooth part (sinus venarum) from **right horn of sinus venosus**; crista terminalis marks the junction\n- Right venous valve inferior part → **Eustachian and Thebesian valves**\n- LA: primitive LA gives only the appendage; smooth LA from the **embryonic pulmonary vein** (outgrowth of posterior LA ~day 30), incorporated to give four pulmonary veins",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do the AV canal, ventricular septum and AV valves develop?",
+  "a": "- ~Day 28: endocardial cushions at superior and inferior borders of AV canal (plus lateral); superior and inferior fuse → lower atrial septum, divide canal\n- Medial walls of ventricles fuse → **muscular septum**; interventricular foramen closed by inferior cushions → **membranous septum**\n- Septal tricuspid and anterior mitral leaflets come **directly from cushions**; others by delamination",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do the outflow tracts, semilunar valves and coronary arteries develop?",
+  "a": "- ~Week 5: right superior and left inferior truncal cushions grow in a **spiral** and fuse → aortopulmonary septum; conal cushions fuse with it\n- D-loop puts RV and aorta right; L-loop the converse\n- Semilunar valves from 2 cushions at truncus-conus junction that subdivide into trileaflet valves\n- Coronaries: buds from sinuses of Valsalva join the epicardial plexus; pulmonary sinus buds regress",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the fate of each pharyngeal arch artery?",
+  "a": "- 1st: maxillary artery remnant\n- 2nd: stapedial artery remnant\n- **3rd**: common and internal carotid\n- **4th**: right subclavian (right); **aortic arch** (left)\n- 5th: disappears\n- **6th**: pulmonary arteries; **ductus arteriosus** on the left",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the embryological origins of the adult great arteries?",
+  "a": "- Ascending aorta, pulmonary trunk: truncus arteriosus\n- Aortic arch: left 4th arch artery, left and ventral horns of aortic sac\n- Descending aorta: dorsal aorta\n- Brachiocephalic: right horn of aortic sac\n- Right subclavian: right 4th arch + right 7th cervical intersegmental artery\n- Left subclavian: left 7th cervical intersegmental artery",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is dextroposition and how does it differ from dextrocardia?",
+  "a": "- Dextrocardia: right chest, apex right\n- **Dextroposition** (secondary): heart in right chest but apex left or inferior, from right lung hypoplasia or left-chest mass\n- Associated with **scimitar syndrome**, right lung hypoplasia, diaphragmatic hernia",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you identify a morphological right atrium, in order of reliability?",
+  "a": "1. Receives the **coronary sinus**\n2. Pectinate muscles reach the AV valve vestibule\n3. Receives the IVC\n4. Septum secundum on septal surface\n5. Large triangular broad-based appendage\nMorphological LA: smooth walls, pectinates confined to appendage, septum primum on septal surface, small finger-like appendage.",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you distinguish a morphological RV from a morphological LV?",
+  "a": "- **RV**: trapezoidal, coarse trabeculations, muscular crest (moderator band) separating sinus and infundibulum, tricuspid with **septal chordal insertions**, **tricuspid-pulmonary discontinuity**\n- **LV**: ellipsoidal, fine trabeculations, smooth mid/basal septum, two papillary groups from free wall, **no septal mitral insertions**, **mitral-aortic fibrous continuity**",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is ventricular looping defined in segmental analysis?",
+  "a": "- Defined by **chirality, not position**; best assessed on the RV (inflow and outflow at nearly 90°)\n- **D-loop**: viewed from the free wall, inflow from the right, outflow to the left (RV right, LV left)\n- **L-loop**: opposite (RV left)\n- AV valves always follow their ventricles",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Explain the Van Praagh segmental notation codes.",
+  "a": "{atria, loop, great arteries}\n- Atria: **S** solitus, **I** inversus, **A** ambiguous\n- Loop: **D**, **L**, **X** uncertain\n- Great arteries: **S** (PA anterior-left, aorta posterior-right), **I** mirror, **D** aorta right and anterior, **L** aorta left and anterior, **A** directly anterior, **X** unknown\nIndependent of apex position – state dextro/levocardia separately.",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-4",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the five types of atrioventricular and ventriculoarterial alignment?",
+  "a": "- **AV**: concordant; discordant; straddling AV valve (incl. double-outlet atrium); double-inlet ventricle; AV valve atresia\n- **VA**: concordant; transposition; double-outlet ventricle; straddling single arterial trunk; RV single arterial trunk",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the four conus types and their typical associated lesions?",
+  "a": "- **Subpulmonary only**: normally related arteries\n- **Subaortic only**: TGA and ccTGA\n- **Bilateral**: commonly DORV\n- **Bilaterally absent**: commonly DOLV",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the seven types of AV connection?",
+  "a": "- Two valves into separate ventricles\n- Common valve into two ventricles\n- Straddling AV valve\n- Two valves into one ventricle\n- Common valve into one ventricle\n- Absent AV connection\n- Imperforate AV valve",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the embryological basis of D-TGA, ccTGA, DORV and TOF?",
+  "a": "- **D-TGA**: truncal septum fails to spiral (alt: underdeveloped subpulmonary conus → mitral-pulmonary continuity)\n- **ccTGA**: L-loop with truncal malseptation → AV and VA discordance\n- **DORV**: abnormal spiral separation; aorta dextroposed more than TOF, less than TGA\n- **TOF**: unequal bulbus septation (alt: underdeveloped subpulmonary conus with rightward, superior aortic shift)",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological basis of truncus, AP window, TOF/PA and interrupted arch?",
+  "a": "- **Truncus**: failed septation of distal bulbus cordis\n- **AP window**: incomplete spiral truncal septum\n- **TOF/PA**: 6th arch artery fails to join systemic arteries; aortic connections persist\n- **Interrupted arch**: failed fusion of arch segments",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the two theories of coarctation formation?",
+  "a": "- **Flow theory**: little isthmal flow (VSD or left obstruction)\n- **Ductal sling theory (Skoda)**: contractile ductal tissue in the aorta constricts and fibroses",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological basis of the ASD types, PFO and AVSD?",
+  "a": "- **Secundum ASD**: resorption of septum primum (floor of fossa ovalis)\n- **Primum ASD**: septum primum fails to reach cushions, or abnormal cushions\n- **PFO**: persistent oblique passage between septum primum and secundum\n- **Common AV canal**: cushions fail to form atrial and ventricular septum\n- **Cleft mitral**: AV cushion defect",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological basis of the four VSD types?",
+  "a": "- **Outlet (type 1)**: bulbar septum defect\n- **Perimembranous (type 2)**: incomplete membranous septum\n- **Inlet (type 3)**: AV cushion defect (likely medial cushions)\n- **Muscular (type 4)**: defect in primitive interventricular septum\n- Conoventricular: conal-primitive septum defect with malalignment",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological basis of TAPVR, cor triatriatum and pulmonary vein lesions?",
+  "a": "- **TAPVR**: common pulmonary vein fails to join lung-bud venous plexus\n- **Common pulmonary venous atresia**: common PV regresses after pulmonary-systemic connections have gone\n- **Cor triatriatum**: anomalous connection between common PV and LA\n- **Cor triatriatum dexter**: persistent right venous valve obstructing TV, RVOT or IVC\n- **PV stenosis**: abnormal connection between PVs and common PV",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological basis of Ebstein anomaly, ALCAPA, HLHS and Gerbode defect?",
+  "a": "- **Ebstein**: failed delamination of septal and posterior tricuspid leaflets\n- **ALCAPA**: left aortic bud fails to connect to the epicardial plexus\n- **HLHS**: leftward septum primum diverts blood from LV; or premature narrowing of FO; abnormal LVOT\n- **Gerbode**: AV cushion defect, abnormal septal tricuspid leaflet with LV→RA communication",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological basis of vascular rings, Shone complex and DILV/DOLV?",
+  "a": "- **Double arch**: persistent right dorsal aorta with incomplete left resorption\n- **Right arch**: persistent right dorsal aorta, left resorbed\n- **Shone**: premature narrowing of FO or abnormal limbus angle (flow theory)\n- **DILV/DIRV**: both AV valves into one ventricle (exaggerated AV canal shift)\n- **DOLV**: exaggerated conal shift",
+  "sec": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "src": "TSRA ch. 87, Table 87-5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the remnants of the fetal circulatory structures?",
+  "a": "- Umbilical arteries → **superior vesical arteries** (proximal), **medial umbilical ligaments** (distal)\n- Umbilical vein → **ligamentum teres hepatis**\n- Ductus venosus → **ligamentum venosum**\n- Ductus arteriosus → **ligamentum arteriosum**\n- Foramen ovale → fused septum primum and secundum",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How and when does the ductus arteriosus close after birth?",
+  "a": "- SVR rises (placenta lost), PVR falls, ductal flow reverses\n- Wall constricts: **90% closed at 48 hours** (TSRA), driven by oxygen tension and falling PGE and bradykinin\n- Mussa: functional closure in **2 to 4 days**; anatomical by fibrosis in **first 3 weeks**\n- Persistent patency: prematurity, endogenous PG in sick infants; associated with CDH, TGA, TOF, PA",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88; Mussa 2024 slide set",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does PVR change after birth?",
+  "a": "- TSRA: falls from ~**8 WU/m²** to **2 WU/m² at 8 weeks**\n- Mussa: dramatic fall with first breaths, then continued fall as arteriolar media thins; adult levels by ~**6 weeks**\n- Vasculature stays reactive to hypoxia, hypercarbia, acidosis",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88; Mussa 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does neonatal myocardium differ from adult myocardium?",
+  "a": "- Fewer myocytes, more fibrous tissue; low compliance → **output rate-dependent**\n- Dependent on **ionised calcium** (immature SR) – intolerant of hypocalcaemia\n- Lactate main fuel (TSRA); Mussa: favours glucose over fatty acids\n- High O2 demand, works near maximal capacity\n- **Parasympathetic dominance**: marked bradycardia with stress\n- Very sensitive to negative inotropes",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88; Mussa 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the consequences of a left-to-right shunt at ventricular or great-artery level?",
+  "a": "- More pulmonary venous return, **LV volume overload**, more pulmonary flow, less systemic flow; RV usually spared\n- Lowering PVR (O2, NO, alkalosis, low CO2) **worsens** it\n- Over-circulation → pulmonary vascular hyperplasia and PH; irreversibility generally not before **1 to 2 years**\n- PVR above **8 to 10 WU/m²** suggests irreversible disease → Eisenmenger",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the commonest acyanotic and cyanotic congenital lesions, and how common is CHD?",
+  "a": "- Acyanotic (heart failure): VSD, ASD, AVSD, PDA\n- Cyanotic: TOF, TGA, truncus, TAPVR, tricuspid atresia, pulmonary atresia, HLHS\n- CHD incidence ~**1%** (TSRA); 8 per 1000 (Mussa), 25% syndromic\n- ~15% detected prenatally; newborn screening by pulse oximetry of **right hand and foot**",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88; Mussa 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Compare echo, cardiac MRI, CT and catheterisation in congenital heart disease.",
+  "a": "- **Echo**: mainstay; usually enough to plan care; limited windows, operator-dependent\n- **CMR**: anatomy, function, flow, Qp/Qs, regurgitant fraction; long scans, sedation, metal\n- **CT**: high spatial resolution, fast (good if unstable); radiation, little function\n- **Cath**: invasive haemodynamics for PH, PA/arch anatomy, transplant CAV; no longer routine",
+  "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "src": "TSRA ch. 88",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the four groups of congenital palliative operations?",
+  "a": "- **Reduce** pulmonary flow: PA banding\n- **Increase** pulmonary flow: shunts\n- **Improve atrial mixing**: septostomy\n- Others: valves, coarctation, HLHS\nPrepare for later repair or transplant; do not correct the lesion.",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the current indications and contraindications for PA banding (TSRA)?",
+  "a": "Indications:\n- Swiss-cheese muscular VSD\n- Multiple VSDs with coarctation\n- Single ventricle with over-circulation before Fontan\n- Simple TGA after 2 months (LV retraining)\n- Selected ccTGA (train LV or shift septum to reduce TR)\nContraindications: **subaortic obstruction, truncus arteriosus**",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the tightening targets for a PA band (TSRA ch. 89)?",
+  "a": "- Systemic BP rises **10 to 20 mmHg**\n- Biventricular repair planned: PA systolic **50% of aortic**, saturation 95%\n- Fontan planned: lowest PA pressure with saturation **80 to 85%**\n- Trusler start (TSRA): 20 mm + weight (kg) biventricular; 24 mm + weight complex mixing",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "number"
+ },
+ {
+  "q": "What are the complications of PA banding and how is debanding done?",
+  "a": "- Distal migration distorting branch PAs\n- Relatively tighter with growth (hypoxaemia, shunt reversal, HF)\n- Residual PA stenosis after removal\nDebanding: excise banded segment with end-to-end anastomosis, or PTFE/pericardial patch of anterior PA",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "complication"
+ },
+ {
+  "q": "Compare the classic BT, Waterston and Potts shunts.",
+  "a": "- **Classic BT**: transected subclavian end-to-side to PA (side opposite arch); no prosthetic, grows; long dissection, RLN risk, arm ischaemia, hard to take down\n- **Waterston/Cooley**: ascending aorta to RPA side-to-side; uncontrolled flow, RPA kinking\n- **Potts**: descending aorta to LPA; largely abandoned – LPA aneurysm, PH, hard to take down",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the central shunt options and the Sano shunt?",
+  "a": "- **Mee**: end-to-side MPA to ascending aorta; for severely hypoplastic PAs\n- **Redo-Ecker**: intrapericardial Teflon conduit aorta to MPA; can be compressed by sternum\n- **Shumaker-Mandelbaum**: homologous aorta conduit with Dacron cuffs\n- **Sano**: RV to PA conduit in Norwood stage I; better haemodynamic stability, possibly more PA reintervention",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the modified BT shunt (TSRA ch. 89).",
+  "a": "- **PTFE conduit** from subclavian or brachiocephalic to PA; artery not divided\n- Most used shunt; flow set by **diameter, length and origin**\n- Brachiocephalic via sternotomy; subclavian via sternotomy or thoracotomy\n- Seroma or prolonged drainage in **3 to 5%**",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "technique"
+ },
+ {
+  "q": "What are ductal stenting, hybrid palliation and atrial septostomy used for?",
+  "a": "- **Ductal stent**: duct-dependent cyanotic lesions; may need carotid cutdown for tortuous duct; crushed with clips at repair\n- **Hybrid**: ductal stent + bilateral PA bands for some single ventricles with restrictive systemic outflow\n- **Septostomy**: mixing in TGA before repair, selected single ventricles; Rashkind balloon largely replaced surgical septectomy",
+  "sec": "Palliative operations (TSRA ch. 89)",
+  "src": "TSRA ch. 89",
+  "tag": "decision"
+ },
+ {
+  "q": "When is a secundum ASD suitable for device closure?",
+  "a": "- First-line when anatomy suits; **85 to 90%** closable percutaneously if at least a **5 mm rim** around most of the defect\n- Self-centring double-disc (Amplatzer Septal Occluder, Gore Cardioform ASD); non-self-centring for under 18 mm or fenestrated\n- Not suitable: primum, sinus venosus, very large or some multiple defects",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of device closure for VSD and PDA?",
+  "a": "- Perimembranous, outlet, inlet VSD: limited by valves and conduction tissue; **high complete heart block rates**\n- Muscular VSD: suits device (percutaneous or periventricular); otherwise surgery is gold standard\n- PDA: percutaneous standard; surgical ligation for very low birthweight or unsuitable ducts\n- Amplatzer Piccolo: **99.4%** effective above 700 g",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare balloon aortic and pulmonary valvuloplasty in congenital disease.",
+  "a": "- **Aortic**: first-line for valvar AS; peak gradient **>50 mmHg** regardless of symptoms, or **>40** with symptoms/ST changes; balloon:annulus **80 to 90%**; success 70.9% non-critical, 62.7% critical; gradient falls ~60%; late AI common\n- **Pulmonary**: replaced surgical valvotomy; peak gradient >50; balloon:annulus **120 to 140%**; less effective in dysplastic valves",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications for transcatheter pulmonary valve implantation?",
+  "a": "- Moderate or worse outflow stenosis or regurgitation, or **indexed RVEDV above 150 ml/m²** on MRI; modified by ventricular function and symptoms\n- Valves: Melody, Sapien, Harmony; outflow tracts and conduits ~**16 to 30 mm**\n- Avoids repeat sternotomy",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "When is branch PA stenosis significant and how is it treated?",
+  "a": "- Significant: gradient **>20 to 30 mmHg**; RV pressure > ½ to ⅔ systemic; flow split worse than **35/65%**\n- Balloon for peripheral stenosis or small infants; cutting balloons better\n- Stents if not expected to respond; ideally re-dilatable to adult size",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "How effective are catheter interventions for pulmonary vein stenosis?",
+  "a": "- Balloon gives acute relief but freedom from restenosis at 1 year only ~**20%**\n- Drug-eluting stents slightly better\n- Reintervention is the rule; serially dilatable stents",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "number"
+ },
+ {
+  "q": "How is coarctation managed by age (TSRA ch. 90)?",
+  "a": "- Intervene: systemic hypertension with peak-to-peak gradient **20 mmHg or more**\n- Neonates and infants: **surgery** (recoarctation 3 to 15%)\n- Balloon: mainly recurrence, rarely first-line\n- **Above 25 kg** and adults: **stent** preferred for native and recurrent (covered stents reduce wall complications)\n- Survey for recoarctation, hypertension, dissection/aneurysm, premature CAD",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the features and complications of ductal stenting?",
+  "a": "- Alternative to shunt for duct-dependent pulmonary flow; promotes PA growth\n- Retrograde or antegrade approach\n- In PA the duct is often reverse-oriented and tortuous: not a contraindication but harder\n- Complications: ductal spasm, dissection, migration, in-stent neointimal stenosis",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the indications and technique for balloon atrial septostomy?",
+  "a": "- D-TGA with intact septum when duct cannot maintain saturation; HLHS with intact or restrictive septum\n- Balloon passed RA to LA, inflated and **pulled back sharply**\n- Complications: transient arrhythmia; injury to appendage, AV valves, pulmonary veins",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "technique"
+ },
+ {
+  "q": "Which HLHS neonates are high risk for Norwood, and what does hybrid stage I involve?",
+  "a": "High risk: prematurity **<34 weeks**, birthweight **<2.5 kg**, restrictive/intact atrial septum, ≥moderate AVVR or RV dysfunction, genetic/extracardiac anomalies, LV sinusoids.\nHybrid (no bypass): **bilateral branch PA bands + ductal stent** ± septostomy/septal stent. Interval Norwood at 6–8 weeks. Survival advantage only to 30 days; no difference at 1 year; more reinterventions.",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "When are aortopulmonary and venovenous collaterals occluded?",
+  "a": "- **APCs**: in single ventricles cause volume overload and compete with passive flow; in TOF/PA-VSD may be main supply (unifocalisation). Occlude for HF, over-circulation, effusion or PLE\n- **Venovenous** (Fontan): occlude if R-to-L shunting causes significant cyanosis",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "What fetal cardiac interventions exist and what do they achieve?",
+  "a": "- Balloon aortic or pulmonary valvuloplasty; atrial septoplasty or septal stenting\n- Fetal aortic valvuloplasty for severe AS with evolving HLHS: increases chance of **biventricular circulation**\n- Septoplasty/stenting in HLHS with intact septum: improves perinatal stability",
+  "sec": "Interventional procedures for congenital heart disease (TSRA ch. 90)",
+  "src": "TSRA ch. 90",
+  "tag": "technique"
+ },
+ {
+  "q": "How is fetal blood flow distributed through the ductus venosus, foramen ovale and ductus arteriosus?",
+  "a": "- **66%** of umbilical venous blood bypasses the liver via the ductus venosus into the IVC\n- **50%** of this crosses the foramen ovale RA→LA → oxygenated blood to the brain\n- SVC blood goes RA→RV→PA; **90%** of PA blood diverted through the duct to descending aorta",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery slide set",
+  "tag": "physiology"
+ },
+ {
+  "q": "How are paediatric age groups defined and why are parameters weight-based?",
+  "a": "- Neonate **under 1 month**; infant 1–12 months; child 1–16 years; adult over 16\n- Weight from under 1 kg to over 100 kg: urine in ml/kg/h; fluid boluses in **5 ml/kg** aliquots\n- Over half of operations are in the first year",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What are the respiratory and haemoglobin features of neonates relevant to surgery?",
+  "a": "- Relatively non-compliant lungs; small distal airways easily blocked → prone to respiratory failure\n- Fetal Hb (α2γ2) persists to about **6 months**; higher O2 affinity – curve shifted **left**\n- Prone to vagal reflexes (autonomic imbalance)",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the three types of duct-dependent circulation and their presentation.",
+  "a": "- **Systemic** (coarctation, AS, HLHS): R→L ductal flow maintains systemic flow; collapse in first week\n- **Pulmonary** (PA, severe TOF, tricuspid atresia): L→R flow maintains pulmonary flow; cyanosis unresponsive to O2\n- **Mixing** (TGA): oxygenated blood reaches body only through duct; severe cyanosis\nAll: **prostaglandin** infusion first",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How is cyanosis defined, and what types of shunt are there?",
+  "a": "- Cyanosis: **5 g/dL or more** of deoxygenated Hb in arterial blood; \"you cannot be blue without a shunt\"\n- Intracardiac (ASD, VSD); extracardiac (PDA); physiological (atelectasis, pneumothorax); palliative (BT shunt)",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is Qp:Qs calculated from saturations, and how is shunt size graded?",
+  "a": "- **Qp:Qs = (SaO2 − SmvO2) / (SpvO2 − SpaO2)** (Fick; VO2 cancels)\n- Assume pulmonary venous sat 100% if not given; mixed venous must be **upstream of the step-up**\n- Size: under 1.5 small; 1.5 to 2.0 moderate; **over 2 large**\n- Above 1 = net L→R",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024; TSRA ch. 88",
+  "tag": "physiology"
+ },
+ {
+  "q": "Work through Qp:Qs: SVC 64%, RV 92%, PA 89%, aorta 97%.",
+  "a": "- Step-up at RV → ventricular shunt\n- Qs term: 97 − 64 = 33\n- Qp term: 97 − 89 = 8\n- Qp:Qs = 33/8 = **4.1** → large L→R ventricular shunt",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024, worked example 1",
+  "tag": "viva"
+ },
+ {
+  "q": "How is oxygen content calculated, and what is the Fick principle?",
+  "a": "- O2 content = **(PaO2 × 0.023) + (Hb × SaO2 × 1.34)**\n- Fick: VO2 = (CaO2 − CvO2) × Q\n- For a given Hb, content ∝ saturation, so cardiac output = VO2 / (arterial sat − venous sat)",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024 (slides struck through but kept)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Where is the conduction tissue at risk in perimembranous VSD and AVSD repair?",
+  "a": "- **Perimembranous VSD**: penetrating bundle of His runs close to the **inferior margin**\n- **AVSD**: AV node displaced **inferiorly towards the coronary sinus**",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does the Mussa teaching deck say about PA band technique and shunt risks?",
+  "a": "- Band: ~3 mm silicone-impregnated nylon tape, Trusler circumference; suture to adventitia; ideal echo velocity across band **3 to 4 m/s**; becomes tighter with growth\n- Shunts: can be done off bypass but **30-day mortality ~10%**, and low diastolic pressure causes **coronary steal**",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024; StatPearls (Trusler check)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the general approach to a child with a congenital heart defect?",
+  "a": "1. Anatomical diagnosis (echo, cross-sectional, cath)\n2. Pathophysiology: L→R shunt, inadequate pulmonary flow, or inadequate systemic flow\n3. Effect of ductal closure and falling PVR\n4. Whole child (weight, gestation, syndromes)\n5. **Two adequate ventricles** → biventricular repair (timing, temporise?); if not → univentricular palliation",
+  "sec": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the advantages and drawbacks of the classic BT shunt?",
+  "a": "- Blalock and Taussig **1945**, three TOF patients: subclavian (or carotid) to ipsilateral branch PA\n- No prosthetic, potential for growth\n- Extensive dissection, sacrifices subclavian; short subclavian under tension can kink in neonates\n- Worse when done on the side of the aortic arch",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "technique"
+ },
+ {
+  "q": "What graft size and heparin dose are used for a modified BT shunt (Yuan 2009)?",
+  "a": "- Heparin 0.5 to 3 mg/kg; usually **1 mg/kg** IV before anastomosis\n- **5 mm** better than 4 or 3 mm for energy loss and flow; one series doubted 4 mm (failure at 1 year)\n- Subclavian orifice acts as a **flow regulator**",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "technique"
+ },
+ {
+  "q": "Why has sternotomy become the preferred approach for a modified BT shunt?",
+  "a": "- Odim et al.: PTFE shunts via thoracotomy **four times more likely to fail** than via sternotomy\n- Left-sided modified shunts four times more prone to failure\n- Intrapericardial approach: no phrenic injury, easier, less bleeding, possibly larger anastomosis",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "technique"
+ },
+ {
+  "q": "Which conduits have been used for BT shunts?",
+  "a": "- **Expanded PTFE**: standard since the 1970s, good long-term patency\n- Saphenous vein homograft (late prosthetic infection; Norwood)\n- Bovine IMA (9 patients); glutaraldehyde umbilical vein (64, mortality 9.4%)\n- Accordion PTFE avoids kinking\n- First modified shunt: lyophilised human vessel (Dubost and Oeconomos 1951)",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "technique"
+ },
+ {
+  "q": "What is a 'reversed' BT shunt and how is an over-circulating shunt controlled?",
+  "a": "- **Reversed BT**: MPA to innominate shunt in hybrid HLHS palliation; flow MPA → arch; may help ascending aortic growth\n- **Shunt banding** (Lincoln 1968): Silastic band fixed to pleura, adjustable tourniquet, snare, removable metal clip",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the current indications for a BT shunt, and which side is preferred?",
+  "a": "- Cyanotic lesions with hypercyanotic spells, failure to thrive, or PAs too small for repair: TOF, PA ± VSD, single ventricle, DORV, simple TGA, Ebstein\n- Any age, either side; **left preferred** to leave RPA intact for later anastomosis\n- PA with small PAs: **2-week PGE1** achieves optimal PA size; no further growth after",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "decision"
+ },
+ {
+  "q": "What happens to the pulmonary arteries after a BT shunt?",
+  "a": "- Growth correlated with **elastin content**, not time\n- No difference left vs right shunts, or ToF vs PA/VSD\n- PA index rose e.g. 127 → 286 mm²/BSA\n- Godart: reduced PA size **49%**, major stenosis **14%**, distortion **19%** (distortion related to younger age, not shunt type)",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "number"
+ },
+ {
+  "q": "What predicts poor outcome after a BT shunt?",
+  "a": "- Bove: PA plus weight **<3.6 kg** → shortest shunt survival\n- Wojtalik: weight **<3 kg** predicted poor long-term result\n- Patency: age at operation and graft size\n- Long-term survival: older age and higher post-op RV:LV pressure ratio\n- Interval to reshunt/repair longer after classic (21.6 vs 12.4 months)",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "number"
+ },
+ {
+  "q": "How do modified and classic BT shunts compare (Yuan 2009 pooled table)?",
+  "a": "Modified vs classic:\n- Greater SaO2 rise; PA index increase 158 vs 117\n- PA distortion 6.1–50% vs 17–75%\n- Diaphragm plication **4% vs 10%**\n- Early shunt failure **20.8% vs 51.7%**\n- Hospital mortality 3.1–11% vs 2.3–8% (classic 50% under 2 weeks old)\n- Patency 88.8% at 3 and 5 years (modified)",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009, Table 1",
+  "tag": "trial"
+ },
+ {
+  "q": "How does an RV-PA conduit compare with a BT shunt in Norwood stage I?",
+  "a": "RV-PA vs BT:\n- Diastolic BP **46–49.5 vs 37–38.4** mmHg\n- Hospital survival **92–93% vs 70–72%**\n- 1-year survival 81% vs 73%\n- Interstage mortality **0% vs 23%**\n- Shunt reintervention 32% vs 17%\n- Time to stage II 6.5 vs 5.6 months",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009, Table 2",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the early complications of a BT shunt and their management?",
+  "a": "- Chylothorax, phrenic palsy, occlusion, excess flow, pulmonary oedema\n- **Seroma**: 18.8–20% of modified shunts; usually surgery\n- **Phrenic injury** up to 7%; plication\n- Innominate stenosis → right shunt occlusion\n- Stenosis: balloon effective **91%**\n- Acute thrombosis: IV streptokinase 10,000 IU/kg over 45 min; local rtPA; urokinase 4400 U/kg + heparin 75 U/kg",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the late complications of a BT shunt, and when does subclavian steal occur?",
+  "a": "- Late: progressive narrowing, serous leak, steal and vertebrobasilar ischaemia, PA stenosis, PH, endocarditis, aneurysm, oesophageal fistula\n- **Subclavian steal**: recognised after classic; should **not** occur after modified (distal flow continues) unless subclavian small or occluded proximal to vertebral",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "complication"
+ },
+ {
+  "q": "How is shunt patency assessed after a BT shunt?",
+  "a": "- Continuous murmur **unreliable** – most neonates also have a PDA (12 of 14 in one series)\n- **Echo is gold standard**; subcostal colour Doppler shows patency in 75% of infants (all under 4 weeks)\n- LA:Ao ratio correlates with heart failure\n- MRI, lung scintigraphy, carotid balloon angiography; reversed MCA flow suggests run-off",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a BT shunt taken down at repair?",
+  "a": "- Dissection can be hazardous; formerly under DHCA\n- Now often closed with **transcatheter devices**: coils, detachable balloons, ductal occluders\n- Coil migration rare but serious; retrievable endovascularly",
+  "sec": "Blalock-Taussig shunt: classic and modified",
+  "src": "Yuan et al. J Card Surg 2009",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the anatomical and physiological considerations in PA banding?",
+  "a": "- MPA must allow mid-trunk band clear of valve and branches\n- **RPA** arises more proximally and acutely – at higher risk if band migrates\n- MPA thin-walled in high flow – rupture risk\n- High-pressure high-volume shunts (VSD) cause PVD more than low-pressure (ASD)\n- In TGA with restrictive ASD, septostomy may be needed first\n- First PAB: Muller and Dammann 1951",
+  "sec": "Pulmonary artery banding",
+  "src": "Agasthi and Graziano, StatPearls 2023",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the StatPearls indications for PA banding?",
+  "a": "**Limit flow**: Swiss-cheese VSDs; VSD with comorbidities (VLBW, sepsis, ICH); unbalanced AVSD with borderline LV; high-risk HLHS (bilateral PAB + ductal stent)\n**LV training**: D-TGA presenting **>1 month**; ccTGA before double switch; ccTGA without VSD to reduce TR\nSingle ventricle with antegrade flow at Glenn",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the contraindications to PA banding (StatPearls)?",
+  "a": "- Single ventricle with potential **subaortic obstruction** (DILV, TA with TGA) or arch anomalies – band worsens hypertrophy and subaortic stenosis\n- Subaortic gradient **>15 to 20 mmHg**\n- Severe AV valve regurgitation (relative)\n- **Truncus arteriosus**: generally avoided (short MPA, run-off)",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a patient prepared for PA banding, and which approaches are used?",
+  "a": "- Echo; MRI/cath for complex anatomy\n- Systemic afterload reduction, diuresis; ventilate if oedema\n- **Avoid excess oxygen** (pulmonary vasodilator)\n- Approaches: anterior left thoracotomy (2nd/3rd ICS), left lateral (3rd/4th), or **sternotomy** (preferred in TGA and single ventricle)",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the Trusler formula for PA band circumference?",
+  "a": "- Non-cyanotic (no mixing): **20 mm + 1 mm/kg**\n- Mixing lesions: **24 mm + 1 mm/kg**\n- Single ventricle heading for Fontan: **22 mm + 1 mm/kg**\nFinal circumference set by band gradient, distal PA pressure and saturation.",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the operative steps of PA banding.",
+  "a": "- Expose aorta and MPA; identify mid-MPA\n- Dissect adventitia between aorta and MPA (reduces migration)\n- Pass band through **transverse sinus** then between aorta and MPA (avoid clamp behind MPA)\n- Align marks, snare with pledget, fix with **haemoclips**; add clips to tighten\n- Optional V-shaped arteriotomy to prevent later loosening",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the haemodynamic targets after PA banding (StatPearls)?",
+  "a": "- Distal PA pressure **30% to 50% of systemic**\n- Saturation about **90% on FiO2 0.5**\n- Systemic BP rise **5 to 10 mmHg**\n- Single ventricle: lower saturation acceptable",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What are the complications and outcomes of PA banding?",
+  "a": "- Branch PA stenosis or distortion; pulmonary valve dysfunction; **circumflex artery impingement**; erosion; pseudoaneurysm; haemolysis; thrombosis; ineffective band with irreversible PH; infection\n- Mortality reflects lesion; early series ~25%\n- Debanding: MPA stenosis usual – resect and anastomose or patch",
+  "sec": "Pulmonary artery banding",
+  "src": "StatPearls 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "What teaching points does the FRCS Atlas give on duct dependence, shunts and bands?",
+  "a": "- Define **actual dependence**, not the label\n- An open duct does not prove adequate mixing in parallel circulations\n- Ebstein with circular shunt does not follow a blanket ductal rule\n- Shunt adds flow; band restricts it for a defined objective\n- Higher saturation after a shunt can coexist with excessive systemic run-off",
+  "sec": "FRCS Atlas teaching notes: duct dependence, shunts and pulmonary artery banding",
+  "src": "FRCS Atlas compilation, teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "List the duct-dependent pulmonary and systemic lesions.",
+  "a": "- **Pulmonary**: PA/IVS, PA/VSD, PA with single ventricle, critical PS, severe Ebstein, TOF with critical RVOTO\n- **Systemic**: interrupted arch, HLHS, critical AS, critical coarctation\n- **Admixture**: TGA with intact septum",
+  "sec": "Duct-dependent circulations: lesion table (supplied image)",
+  "src": "Teaching figure (FRCS Atlas p. 1070), source not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the segmental notations for normal heart, d-TGA and ccTGA?",
+  "a": "- Normal: **{S, D, S}**\n- Classic d-TGA: **{S, D, D}**\n- ccTGA: **{S, L, L}** – AV and VA discordance",
+  "sec": "Embryology, duct dependence and palliation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas; checked against TSRA ch. 87 codes",
+  "tag": "classification"
+ },
+ {
+  "q": "What PA band circumference would you start with for a 3.5 kg infant with tricuspid atresia and unrestricted pulmonary flow?",
+  "a": "- StatPearls: single ventricle for Fontan **22 + 3.5 = 25.5 mm**\n- Atlas drafts put it under mixing: 24 + 3.5 = 27.5 mm (Atlas error vs primary source)\n- 4 kg with muscular VSDs: 20 + 4 = 24 mm\nFinal circumference set by gradient, distal PA pressure, saturation.",
+  "sec": "Embryology, duct dependence and palliation: additions from the FRCS Atlas HTML builds",
+  "src": "StatPearls; FRCS Atlas draft",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage acute shunt thrombosis according to the FRCS Atlas?",
+  "a": "Viva: 2 h post-shunt, sats 80% → 48%, murmur gone = **shunt thrombosis until proven otherwise**.\n- 100% oxygen, fluid bolus\n- Phenylephrine or noradrenaline to raise driving pressure\n- IV heparin **100 IU/kg**\n- Catheter rescue or surgical revision; ECMO backup\n(Atlas draft; heparin dose and stenting not checked)",
+  "sec": "Embryology, duct dependence and palliation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What antiplatelet therapy is used after a modified BT shunt, and what did CLARINET show?",
+  "a": "- Heparin infusion early, then **low-dose aspirin** while the shunt is in\n- **CLARINET** (NEJM 2013): 906 infants; clopidogrel 0.2 mg/kg/day vs placebo added to usual care (aspirin 87.9%)\n- Death/transplant/shunt thrombosis: **19.1% vs 20.5%** (P=0.43); bleeding similar – no benefit",
+  "sec": "Shunt antiplatelet therapy and cavopulmonary criteria: gaps filled from the Atlas audit",
+  "src": "Wessel NEJM 2013 (abstract checked 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What haemodynamic criteria are required before a Fontan?",
+  "a": "- Mean PA pressure **≤15 mmHg**\n- PVR under ~2–3 WU·m² (recalled); TSRA ch. 107 and Choussat: **PVR under 4 WU/m²**\n- TPG ~6–8 or less (as recalled, not checked)\n- Good ventricular function, competent AV valve, unobstructed PAs",
+  "sec": "Shunt antiplatelet therapy and cavopulmonary criteria: gaps filled from the Atlas audit",
+  "src": "TSRA ch. 107; Choussat 1977 via Clift 2013; TPG partly from memory",
+  "tag": "number"
+ },
+ {
+  "q": "What are the signs of a failing Fontan?",
+  "a": "- Rising Fontan pressure (over ~**15 to 18 mmHg**)\n- **Protein-losing enteropathy** (low albumin; stool α1-antitrypsin clearance)\n- Plastic bronchitis\n- Fontan-associated liver disease\n- Atrial arrhythmia\n- Cyanosis from venovenous collaterals\n- Ventricular or AV-valve failure",
+  "sec": "Shunt antiplatelet therapy and cavopulmonary criteria: gaps filled from the Atlas audit",
+  "src": "Atlas audit; ACC/AHA 2025 (PLE test)",
+  "tag": "complication"
+ },
+ {
+  "q": "Which new consensus should shunt antithrombotic lines be checked against?",
+  "a": "- **AATS 2026 expert consensus** on antithrombotic management of neonates and infants undergoing cardiac interventions (5 May 2026; 34 statements incl. shunts, conduits, baffles)\n- Statements not yet read",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline Central rundown (secondary list only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Viva: 5-week-old, 2.7 kg, multiple muscular VSDs, failing to thrive on full medical therapy. What do you do?",
+  "a": "- Differential, CXR, ECG, echo; cath to size shunt and prove the bed reacts to O2/NO\n- Medical first: loop diuretics, milrinone/adrenaline if poor perfusion, O2 sparingly, NG feeds\n- Still failing and too small for repair of multiple defects: **PA band now, repair later**\n- Band thickens RV, may close small defects; big ones closed later surgically or by device",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "TSRA Clinical Scenarios ch. 78",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the PA banding steps in the TSRA Clinical Scenarios viva case.",
+  "a": "- Radial line, TOE (gradient, new TR); sternotomy, thymectomy\n- Tape (Mersilene, Ethibond or PTFE) through transverse sinus, back between aorta and PA proximal to RPA (**subtraction method**)\n- Distal PA pressure line; start at Trusler length\n- Tighten with **clips** until PA pressure is **half systemic**; lock and fix to MPA with 6-0 polypropylene",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "TSRA Clinical Scenarios ch. 78",
+  "tag": "technique"
+ },
+ {
+  "q": "What if the child desaturates after PA banding?",
+  "a": "- Reactive pulmonary bed: **100% oxygen, nitric oxide**, or raise SVR (vasopressin, adrenaline)\n- Leave chest open 48 h if band hard to judge\n- End point: PA pressure ~half systemic, saturation **75 to 90%**; single ventricles banded tighter",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "TSRA Clinical Scenarios ch. 78",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the risks of a PA band and how is it removed at repair (TSRA Clinical Scenarios)?",
+  "a": "- Risks: distorted pulmonary valve, coronary compression, RPA kinking; later PA stenosis and subaortic obstruction from hypertrophy\n- Debanding: excise thin inflamed segment to normal tissue, native back wall to native, **patch anteriorly** (PTFE or pericardium); if it reaches commissures, incise into each sinus and patch",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "TSRA Clinical Scenarios ch. 78",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the modified BT shunt in the TSRA Clinical Scenarios case.",
+  "a": "- For cyanotic lesion, neonate under 4 kg desaturating: **3.5 mm PTFE** from right subclavian (left with right arch) to branch PA\n- Sternotomy; side clamp at innominate-subclavian junction proximal to RLN; 8-0 polypropylene\n- Side clamp RPA, check tolerated; PA tears easily\n- If needed: purse strings, heparin **300 U/kg** with ACT first",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "TSRA Clinical Scenarios ch. 78",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pearls and pitfalls after a modified BT shunt?",
+  "a": "- Use clips not sutures to tighten a band\n- Expect transfusion; keep haematocrit **over 40%**\n- Target shunt saturation **75 to 85%**; if low, raise systemic pressure\n- **Rising diastolic pressure** suggests the shunt is closing: revise",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "TSRA Clinical Scenarios ch. 78",
+  "tag": "viva"
+ },
+ {
+  "q": "How does ductal stenting compare with a modified BT shunt in the Congenital Catheterization Research Collaborative?",
+  "a": "106 stents vs 251 shunts (2008–15):\n- Death or unplanned reintervention for cyanosis: no difference (HR 0.8)\n- Fewer procedural complications (OR 0.4)\n- Many more other reinterventions (HR 29.8)\n- Larger, more symmetric PAs (152 vs 125 mm²/m²)\n- Shorter ICU stay (5.3 vs 9.2 days)\nBook: modified BT shunt; review: shunts essential, stents reasonable in selected patients",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "ACC journal scan 2017 (summary page); Boucek 2019 (abstract summary)",
+  "tag": "trial"
+ },
+ {
+  "q": "How common is shunt thrombosis in infants and what prophylaxis is used?",
+  "a": "- Kiskaddon 2025 meta-analysis (39 studies, 4,735 infants): shunt thrombosis **8%**, mortality 26%\n- **Aspirin** the commonest long-term prophylaxis; regimens varied\n- AATS 2026 consensus statements not reached",
+  "sec": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "src": "Kiskaddon 2025 via Johns Hopkins news release (secondary)",
+  "tag": "number"
+ }
+]

@@ -1,0 +1,576 @@
+[
+ {
+  "q": "Which TNM 9 changes moved stage groups for NSCLC, and to which tumours does it apply?",
+  "a": "- N2 → **N2a** (one station) / **N2b** (>1 station)\n- M1c → **M1c1** (one organ system) / **M1c2** (>1); both stay **IVB**\n- T1 N2a **IIB**; T2 N2a **IIIA**; T2 N2b **IIIB**\n- Also applies to **small-cell** and **carcinoid**",
+  "sec": "TNM 9th edition for lung cancer (in use from 1 January 2025)",
+  "src": "Radiopaedia; Asamura interview; IASLC stage group abstract (descriptor papers not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the design and headline result of JCOG0802/WJOG4607L.",
+  "a": "- **1,106** stage IA, **≤2 cm**, CTR **>0.5**; segmentectomy vs lobectomy; NI margin **1.54**\n- 5-yr OS **94.3% vs 91.1%**; HR **0.663** (0.474–0.927): non-inferior **and superior**\n- RFS no different; median follow-up **7.3 years**",
+  "sec": "Surgical trials",
+  "src": "Saji, Lancet 2022 (PubMed abstract, ASCO Post)",
+  "tag": "trial"
+ },
+ {
+  "q": "Summarise the VIOLET trial.",
+  "a": "- **503** patients, 9 UK centres, cT1–3 N0–1; VATS vs open lobectomy\n- In-hospital complications **32.8% vs 44.3%**; stay **1 day** shorter\n- Nodal upstaging the same; better physical function at **5 weeks**\n- R0: 98.8% vs 97.4% (abstracts) vs NIHR HTA **97.7%** overall; slides **97.7% vs 97.8%**",
+  "sec": "Surgical trials",
+  "src": "Lim, NEJM Evid 2022 (abstracts; corrected 29 Nov 2026 from NIHR HTA)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MARS 2 show?",
+  "a": "- **335** resectable mesothelioma; pleurectomy decortication + chemo vs chemo alone\n- Median survival **19.3 vs 24.8 months** (surgery worse)\n- Serious adverse events rate ratio **3.6** with surgery",
+  "sec": "Surgical trials",
+  "src": "Lim, Lancet Respir Med 2024 (checked vs PMC full text 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the 2-year and 5-year results of KEYNOTE-671.",
+  "a": "- **797**, stage II–IIIB; perioperative pembrolizumab vs placebo\n- 24-month EFS **62.4% vs 40.6%**, HR **0.58**\n- 5-year (median FU 60.4 months): EFS **49.9% vs 26.5%**, HR 0.58; OS **64.6% vs 53.6%**, HR **0.74** (0.59–0.92)",
+  "sec": "Perioperative immunotherapy",
+  "src": "Wakelee NEJM 2023 abstract; 5-yr from two news summaries, check paper",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the result of CheckMate 77T.",
+  "a": "- **461** patients; neoadjuvant nivolumab + chemo then adjuvant nivolumab vs placebo\n- 18-month EFS **70.2% vs 50.0%**; HR **0.58** (97.36% CI 0.42–0.81)",
+  "sec": "Perioperative immunotherapy",
+  "src": "Cascone NEJM 2024 (ASCO Post summary)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which key thoracic sources remain unread in full, so their figures rest on summaries?",
+  "a": "- **ADAURA** papers (figures from summaries/news)\n- **MGTX** papers in full (entry criteria and effect sizes confirmed from slides and 5-yr report)\n- **BTS/SCTS 2010** and **ERS/ESTS 2009** fitness guidelines (BJA Educ 2019 and ERS/ESTS 2025 slides used instead)",
+  "sec": "Still unread",
+  "src": "Corrected 25 Nov 2026 item by item",
+  "tag": "viva"
+ },
+ {
+  "q": "Give the survival and lung function results of CALGB 140503 from the full paper.",
+  "a": "- **697** peripheral T1aN0 **≤2 cm**, nodes proved negative at operation; sublobar 340 vs lobectomy 357\n- DFS HR **1.01** (90% CI 0.83–1.24); 5-yr **63.6% vs 64.1%**\n- OS HR **0.95** (0.72–1.26); 5-yr **80.3% vs 78.9%**\n- FEV1 **2 points** better at 6 months; median FU 7 years",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the key viva point about patient selection in CALGB 140503?",
+  "a": "- **Node check before randomisation**: hilar and mediastinal nodes confirmed negative at operation\n- So the result applies only to **node-negative disease proved at operation**",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "viva"
+ },
+ {
+  "q": "Give the headline results of CheckMate 816 from the full paper.",
+  "a": "- Median EFS **31.6 vs 20.8 months** (HR **0.63**, P=0.005)\n- pCR **24.0% vs 2.2%**\n- Reached surgery **83.2% vs 75.4%**\n- Grade 3–4 treatment-related events **33.5% vs 36.9%**\n- First interim OS HR 0.57, not significant",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "Forde, NEJM 2022;386:1973 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Summarise the overall and subgroup results of NETT.",
+  "a": "- **1218** patients: no mortality difference (**0.11** deaths/person-year both)\n- Exercise improved >10 W at 24 months: **15% vs 3%**\n- Upper-lobe, low exercise: lower mortality, RR **0.47**\n- Non-upper-lobe, high exercise: higher mortality, RR **2.06**\n- High-risk subgroup of **140** excluded at interim",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "NETT, NEJM 2003;348:2059 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What minimum node assessment does IASLC recommend, and where does R(un) survival fall?",
+  "a": "- **Six** nodes or stations, incl. subcarinal and ≥2 other mediastinal, with 3 from hilum/N1\n- R(un) survival lies **between R0 and R1/R2**\n- TNM 9 keeps the framework with tighter definitions",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "Detterbeck JTO 2024 (abstract and definitions)",
+  "tag": "classification"
+ },
+ {
+  "q": "Summarise the key NICE NG122 staging, fitness and surgery recommendations and their date caveat.",
+  "a": "- Nodes <10 mm: PET-CT; ≥10 mm: PET-CT then EBUS/EUS\n- Negative sampling with high suspicion: consider surgical staging\n- ppo FEV1/TLCO <30%: still offer if patient accepts breathlessness risk\n- Shuttle >400 m or VO2 >15 good function\n- Lobectomy recommendation dated **2019**, before CALGB 140503 and JCOG0802",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "NICE NG122, whole guideline read (8 Mar 2024 version)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do NICE and ERAS differ on smoking cessation before lung surgery?",
+  "a": "- **NICE**: do not postpone surgery for it; advise stopping at once\n- **ERAS/ESTS**: ideally stop **4 weeks** before\n- Know both",
+  "sec": "Source papers read from the atlas compilation",
+  "src": "NICE NG122; ERAS/ESTS 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What were the eligibility criteria and the occult nodal rate in CALGB 140503?",
+  "a": "- Peripheral nodule, solid component **≤2 cm**, centre in **outer third**, PS 0–2; pure GGO excluded\n- Frozen section: **4, 7, 10** (right); **5 or 6, 7, 10** (left)\n- 1080 registered, 697 randomised (benign in half; higher stage 22.6%; other malignancy 7.7%)\n- Occult nodal disease **6.4%** of cN0",
+  "sec": "CALGB 140503: detail from the full paper",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What type of sublobar resection and approach were used in CALGB 140503, and what was the NI margin?",
+  "a": "- Wedge **59.1%**, segmentectomy **37.9%** (surgeon's choice)\n- **80%** minimally invasive in both arms\n- Non-inferiority margin HR **1.306**; one-sided P=0.02",
+  "sec": "CALGB 140503: detail from the full paper",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the recurrence figures for sublobar vs lobectomy in CALGB 140503.",
+  "a": "- Any recurrence **30.4% vs 29.3%**\n- Locoregional **13.4% vs 10.0%**\n- Mediastinal only 1.8% vs 2.6%\n- Distant **15.2% vs 16.8%**\n- New primary 17.9% vs 14.8%\n- 5-yr RFS **70.2% vs 71.2%**",
+  "sec": "CALGB 140503: detail from the full paper",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the mortality and FEV1 results of CALGB 140503, and the authors' stated limits.",
+  "a": "- 30/90-day mortality: sublobar **0.6%/1.2%** vs lobectomy **1.1%/1.7%**\n- FEV1 fall at 6 months **4.0 vs 6.0** points\n- Applies only to peripheral ≤2 cm, node-proved-negative tumours\n- 2-point lung function gain of doubtful meaning if baseline normal",
+  "sec": "CALGB 140503: detail from the full paper",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do JCOG0802 and CALGB 140503 differ, according to the CALGB authors?",
+  "a": "- JCOG0802: **segmentectomy only**; >90% adenocarcinoma; 45% ground-glass component; 5-yr survival >90%; distant recurrence **<5%**\n- CALGB: **wedge allowed**; distant recurrence **16%**\n- The two trials agree despite this",
+  "sec": "CALGB 140503: detail from the full paper",
+  "src": "Altorki, NEJM 2023;388:489 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What NICE NG122 recommendations cover initial imaging and choice of diagnostic test?",
+  "a": "- Contrast CT chest, liver, adrenals, lower neck **before any biopsy**\n- PET-CT for everyone who could have curative treatment; MRI for superior sulcus only\n- Prefer test giving diagnosis and stage together; biopsy enlarged node (**≥10 mm**) rather than primary if N stage matters\n- Bone: X-ray first for localised symptoms; no bone scan if PET-CT clear",
+  "sec": "NICE NG122: remaining recommendations",
+  "src": "NICE NG122, whole guideline read 19 Nov 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which tests does NICE say not to use for nodal staging, and why no brain imaging in stage 1?",
+  "a": "- Not for nodal staging: **transthoracic needle biopsy, plain bronchoscopy, blind needle aspiration**\n- Brain metastases in about **4%** of clinical stage 1, so imaging not advised there",
+  "sec": "NICE NG122: remaining recommendations",
+  "src": "NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG122 recommend for stage 3a N2 and Pancoast tumours?",
+  "a": "- All suitable for multimodality treatment: seen by **thoracic oncologist and surgeon**\n- Operable 3a N2, fit: consider **chemoradiotherapy with surgery** (improves PFS, may improve OS)\n- Operate **3 to 5 weeks** after CRT ends\n- Pancoast: treat as other lung cancer, multimodality by resectability, stage, PS",
+  "sec": "NICE NG122: remaining recommendations",
+  "src": "NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which drugs and TAs does NICE list around surgery for NSCLC?",
+  "a": "- Neoadjuvant ≥4 cm or N+: nivolumab + chemo (**TA876**)\n- Neo then adjuvant, no EGFR/ALK: nivolumab (**TA1127**), durvalumab (**TA1030**), pembrolizumab (**TA1017**)\n- Adjuvant osimertinib ≤3 yrs (**TA1043**); alectinib (**TA1014**); atezolizumab PD-L1 ≥50% (**TA1071**); pembrolizumab (**TA1037**)\n- After CRT: durvalumab PD-L1 ≥1% (**TA798**); osimertinib EGFR (**TA1156**)",
+  "sec": "NICE NG122: remaining recommendations",
+  "src": "NICE NG122",
+  "tag": "drug"
+ },
+ {
+  "q": "What does NICE NG122 recommend for small-cell lung cancer?",
+  "a": "- T1–2a N0 M0: **consider surgery**\n- Limited: **4–6 cycles** cisplatin combination; twice-daily concurrent RT if PS 0–1; PCI **25 Gy/10** if no progression; durvalumab afterwards (TA1099)\n- Extensive: platinum up to 6 cycles with immunotherapy; consider thoracic RT and PCI after response",
+  "sec": "NICE NG122: remaining recommendations",
+  "src": "NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "What palliation and follow-up does NICE NG122 recommend in lung cancer?",
+  "a": "- Impending airway obstruction: EBRT, debulking or stenting\n- Effusion: aspirate/drain; **talc pleurodesis** for lasting benefit\n- SVCO: chemo/RT by stage; **stent** for immediate relief\n- Hoarseness: refer ENT; brain mets: dexamethasone lowest dose; bone pain: single-fraction RT\n- Follow-up within **6 weeks** of finishing treatment",
+  "sec": "NICE NG122: remaining recommendations",
+  "src": "NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the design of CheckMate 816.",
+  "a": "- **358**, stage IB (≥4 cm)–IIIA (7th ed.), PS 0–1; EGFR/ALK excluded; **64%** IIIA\n- Nivolumab **360 mg** + platinum doublet vs doublet, q3w × **3 cycles**; surgery within **6 weeks**\n- Primary end points: EFS and pCR (blinded review)\n- Median FU 29.5 months",
+  "sec": "CheckMate 816: detail from the full paper",
+  "src": "Forde, NEJM 2022;386:1973 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the surgical outcomes in CheckMate 816.",
+  "a": "- Surgery cancelled **15.6%** (progression 6.7%) vs **20.7%** (9.5%)\n- R0 **83.2% vs 77.8%**\n- Surgical complications 41.6% vs 46.7%; grade 3–4 surgery-related 11.4% vs 14.8%\n- Treatment-related deaths **0 vs 3**\n- Shorter operations, more minimally invasive, fewer pneumonectomies with nivolumab",
+  "sec": "CheckMate 816: detail from the full paper",
+  "src": "Forde, NEJM 2022;386:1973 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the response rates and subgroup findings in CheckMate 816?",
+  "a": "- MPR (≤10% viable) **36.9% vs 8.9%**\n- EFS at 1 and 2 yrs **76.1/63.8% vs 63.4/45.3%**\n- Bigger benefit in IIIA (HR **0.54**) vs IB–II (0.87); PD-L1 ≥1% (**0.41**) vs <1% (0.85); non-squamous (0.50) vs squamous (0.77): exploratory\n- Interim OS HR 0.57, P=0.008 (short of 0.0033)\n- Rash 8.5%, pneumonitis 1.1%",
+  "sec": "CheckMate 816: detail from the full paper",
+  "src": "Forde, NEJM 2022;386:1973 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the NETT design, operation and definition of the high-risk group.",
+  "a": "- 3777 evaluated, **1218** randomised at 17 centres after **6–10 weeks** rehab; mean FEV1 27%, RV ~220%, TLCO 28%\n- Bilateral stapled wedge of **20–35%** of each lung; sternotomy 70%, VATS 30%\n- High risk (excluded from May 2001): FEV1 **≤20%** with homogeneous emphysema or TLCO **≤20%**\n- Low exercise: ≤25 W women, ≤40 W men",
+  "sec": "NETT: detail from the full paper",
+  "src": "NETT, NEJM 2003;348:2059 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the 90-day mortality in NETT overall and in the high-risk group.",
+  "a": "- All: **7.9% vs 1.3%** (surgery vs medical); RR death 1.01\n- High risk (140): **28.6% vs 0%**; RR 1.82\n- Not high risk: 5.2% vs 1.5%; RR 0.89\n- VATS 6.1% vs sternotomy 8.6%: no difference",
+  "sec": "NETT: detail from the full paper",
+  "src": "NETT, NEJM 2003;348:2059 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the NETT results by emphysema distribution and exercise capacity.",
+  "a": "- Upper lobe, low exercise: RR **0.47**; exercise improved **30% vs 0%**\n- Upper lobe, high exercise: RR 0.98; 15% vs 3%\n- Non-upper, low exercise: RR 0.81\n- Non-upper, high exercise: RR **2.06**; 90-day mortality 10.1% vs 0.9%\n- Only distribution and exercise capacity modified the effect",
+  "sec": "NETT: detail from the full paper",
+  "src": "NETT, NEJM 2003;348:2059 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What other NETT findings matter for counselling?",
+  "a": "- At 1 month **28.1%** of surgical group still in hospital/care vs 2.2% (gap closed by 8 months)\n- Survivors' function returned to about baseline at 2 years; medical group fell below\n- Upper-lobe low-exercise benefit came mainly from **very high mortality on medical treatment**",
+  "sec": "NETT: detail from the full paper",
+  "src": "NETT, NEJM 2003;348:2059 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does ERAS/ESTS 2019 grade evidence, and which preoperative items are strong recommendations?",
+  "a": "- 45 items, GRADE; strong grade can rest on low evidence if benefit clearly outweighs harm\n- Strong: counselling (Low), nutritional screening (High), supplements if malnourished (Mod), stop smoking 4 wks (High), stop alcohol 4 wks (Mod), correct anaemia (High), prehab (Low)\n- Immune-enhancing nutrition post-op only: Low, **Weak**",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which ERAS/ESTS 2019 recommendations are weak, or not recommended?",
+  "a": "- Weak: immune-enhancing nutrition; extended heparin to 4 weeks; magnesium if depleted; diltiazem/amiodarone if high risk; prophylactic **minitracheostomy** in high risk\n- Not recommended: **non-intubated surgery**\n- No recommendation: volatile vs IV anaesthesia, VATS approach type, robotic, catheter timing with epidural",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What VTE figures does ERAS/ESTS 2019 give for lung resection?",
+  "a": "- Cancer at least **doubles** risk\n- Post-op VTE raises 30-day mortality **1.2% → 8.0%**\n- **A third** after discharge; peak **6–7 days** after pneumonectomy\n- No epidural insertion/removal within **12 h** of heparin",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "number"
+ },
+ {
+  "q": "What infection and OLV figures does ERAS/ESTS 2019 give?",
+  "a": "- SSI **7–14%** after lung resection; single pre-incision dose equals 48 h cover; cephalosporin standard\n- Repeat if long or blood loss >1500 ml; raise dose BMI >35\n- OLV: VT **4–6 ml/kg**, PEEP **5–10**; recruitment at start; 100% O2 just before collapse speeds collapse\n- Hypothermia 35–50%; measure at nasopharynx",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "number"
+ },
+ {
+  "q": "What analgesic evidence does ERAS/ESTS 2019 give?",
+  "a": "- Paravertebral = epidural pain relief after first hours, with fewer respiratory complications, less hypotension, retention, itch, nausea\n- Paracetamol cuts morphine use by **20%**\n- Ketamine for those on long-term opioids; dexamethasone\n- Gabapentin and cryoanalgesia (chronic pain) **not recommended**",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "drug"
+ },
+ {
+  "q": "What does ERAS/ESTS 2019 say about AF, fluids and the thoracotomy technique?",
+  "a": "- AF about **12%**, more after pneumonectomy; **digoxin does not prevent it**\n- Fluids: treat hypotension with vasopressor before fluid; goal-directed therapy not shown to help\n- Thoracotomy: intercostal muscle flap out of retractor protects nerve; **intracostal sutures through drilled holes** in lower rib",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "technique"
+ },
+ {
+  "q": "What evidence does ERAS/ESTS 2019 cite for VATS?",
+  "a": "- **206-patient** trial vs anterolateral thoracotomy: less pain to **52 weeks**, shorter stay, same complications\n- ESTS database **28,771**: fewer complications\n- Uniportal no better than multiport (one trial)\n- Robotic: no data for routine use",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "trial"
+ },
+ {
+  "q": "In JCOG0802, what happened to patients with pathologically invasive features?",
+  "a": "- **298 (27%)** had lymphatic, vascular or pleural invasion or positive node\n- OS HR **0.657** (0.401–1.077), trend to segmentectomy, NS\n- Death from other causes HR **0.359** (fewer with segmentectomy)\n- Locoregional relapse HR **2.234** (1.334–3.741), more with segmentectomy",
+  "sec": "JCOG0802 secondary analyses 2025 to 2026, and the 2025 to 2026 trial scoreboard",
+  "src": "JTO 2026 post-hoc analysis, abstract via INCa bulletin",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the STAS analysis of JCOG0802 show?",
+  "a": "- STAS in **35.5%** of 640 cases reviewed\n- RFS HR **2.05**, OS HR **2.34**; independent on multivariable (1.88, 1.69)\n- More local recurrence after either operation; more distant only after segmentectomy\n- Segmentectomy still non-inferior whatever STAS\n- Grade 3 adenocarcinoma predicted worse survival (HR 2.80)",
+  "sec": "JCOG0802 secondary analyses 2025 to 2026, and the 2025 to 2026 trial scoreboard",
+  "src": "Yatabe, WCLC 2025 (conference report, ILCN)",
+  "tag": "trial"
+ },
+ {
+  "q": "STAS or an invasive feature is found on frozen section during segmentectomy. How do you respond?",
+  "a": "- Within the trial population (peripheral **≤2 cm**, CTR **>0.5**): **does not by itself mandate** completion lobectomy\n- Do: wider margin, closer surveillance for local relapse, MDT discussion of adjuvant treatment\n- Segmentectomy's survival edge comes from fewer non-cancer deaths, at about **twice** the locoregional relapse\n- Both analyses post hoc",
+  "sec": "JCOG0802 secondary analyses 2025 to 2026, and the 2025 to 2026 trial scoreboard",
+  "src": "JCOG0802 post-hoc analyses (abstract, conference report)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which trials does ESMO 2025 cite for PORT after resection?",
+  "a": "- **PORT-C**: pIIIA-N2 after resection + adjuvant chemo: \"similar results\" to Lung ART\n- **NCDB R1** (Wang 2015, 3,395, retrospective): PORT after positive margin, stage II–III: 5-yr survival **32.4% vs 23.7%**, HR **0.80**",
+  "sec": "Trials new to these notes, as cited in ESMO 2025 early NSCLC",
+  "src": "ESMO 2025 early NSCLC guideline, as cited (trial papers not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do CALGB 9633 and CCTG BR.31 show about adjuvant treatment?",
+  "a": "- **CALGB 9633**: adjuvant carboplatin-paclitaxel, stage IB: survival benefit only in tumours **≥4 cm**\n- **BR.31**: adjuvant durvalumab IB–IIIA: **no DFS gain**",
+  "sec": "Trials new to these notes, as cited in ESMO 2025 early NSCLC",
+  "src": "ESMO 2025 early NSCLC guideline, as cited (trial papers not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the results of RATIONALE-315, GEMSTONE-301 and the PACIFIC EGFR subgroup.",
+  "a": "- **RATIONALE-315**: perioperative tislelizumab + chemo, II–IIIA: MPR **56% vs 15%**; EFS HR **0.56**; EMA approved, not FDA\n- **GEMSTONE-301**: sugemalimab after CRT: PFS HR **0.64**\n- **PACIFIC EGFR subgroup**: PFS HR 0.91, OS HR 1.02 (no benefit)\n- PACIFIC-2, CheckMate 73L (IO during CRT): no gain, more toxicity",
+  "sec": "Trials new to these notes, as cited in ESMO 2025 early NSCLC",
+  "src": "ESMO 2025 early NSCLC guideline, as cited (trial papers not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TALENT study?",
+  "a": "- Low-dose CT screening of **never-smokers** with a risk factor, Taiwan; single arm\n- Lung cancer found in **2.6%**; mortality effect, cost and generalisability unknown",
+  "sec": "Trials new to these notes, as cited in ESMO 2025 early NSCLC",
+  "src": "ESMO 2025 early NSCLC guideline, as cited (trial papers not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which stage moves does the IASLC TNM 9 stage group paper confirm, and on what data?",
+  "a": "- **76,518** of 124,581 registered patients analysed\n- T1 N1 → **IIA**; T1 N2a → **IIB**; T3 N2a → **IIIA**; T2a/T2b N2b → **IIIB**\n- M1c1 and M1c2 both **IVB**",
+  "sec": "TNM 9 stage groups: course table checked against the IASLC proposal",
+  "src": "IASLC stage group proposal JTO 2024 (abstract); course slide 55",
+  "tag": "classification"
+ },
+ {
+  "q": "T1b tumour with a single N2 station: what is the TNM 9 stage and why does it matter?",
+  "a": "- **IIB** in TNM 9 (was **IIIA** in TNM 8)\n- Single-station N2 now sits with stage II: rationale for discussing **surgery within multimodality** treatment\n- Record N2a or N2b at every MDT\n- Liver + adrenal metastases: **M1c2, IVB**; several liver deposits only: M1c1, IVB",
+  "sec": "TNM 9 stage groups: course table checked against the IASLC proposal",
+  "src": "Course slides 34, 55; IASLC abstract",
+  "tag": "viva"
+ },
+ {
+  "q": "What baseline and recurrence detail of JCOG0802 is on the ST4 course slides?",
+  "a": "- Pure solid (CTR 1.0) **51.1%**; adenocarcinoma ~**90%**\n- 5-yr RFS **87.9% vs 88.0%** (HR 0.998)\n- All recurrences **7.9% vs 12.1%** (lobectomy vs segmentectomy)\n- Local recurrence **5.4% vs 10.5%** (p=0.0018)\n- Segmentectomy: fewer distant-only, more locoregional",
+  "sec": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "src": "ST4 course slides, Derby 17 Nov 2026 (checked vs papers)",
+  "tag": "trial"
+ },
+ {
+  "q": "What lung function advantage did segmentectomy give in JCOG0802, and how was the trial powered?",
+  "a": "- FEV1 fall at 6 months **13.1% vs 10.4%** (2.7 points); at 1 year **12.0% vs 8.5%** (**3.5 points**, short of the 10 set as meaningful)\n- Powered on 90% 5-yr OS, NI HR 1.54, 80% power, one-sided α 0.05, 1,100 patients\n- Intraoperative randomisation after eligibility confirmed",
+  "sec": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "src": "ST4 course slides, Derby 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the JCOG0802 pure-solid tumour analysis show?",
+  "a": "- **553** (50%) CTR 1.0\n- 5-yr OS lobectomy **86.1%** vs segmentectomy **92.4%**; HR **0.64**\n- RFS 81.7% vs 82.0%\n- Lung cancer deaths equal (7%); other-cause deaths **13% vs 7%**\n- Exploratory; even in pure-solid tumours survival was not worse",
+  "sec": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "src": "JCOG0802 pure-solid post-hoc (abstract, PubMed 38184010)",
+  "tag": "trial"
+ },
+ {
+  "q": "What as-treated and faculty points on CALGB 140503 were taught at the ST4 course?",
+  "a": "- Sublobar arm: wedge **58.8%**, segmentectomy **36.8%** of 340\n- About **60%** adenocarcinoma (vs ~90% JCOG); \"real-world\" trial\n- Middle lobe and LLL tumours favoured lobectomy (not checked)\n- Slide OS HR 0.95 (0.75–1.21) is a **90%** interval; NEJM 95% CI 0.72–1.26",
+  "sec": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "src": "ST4 course slides, Derby 17 Nov 2026; some faculty points not checked",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the faculty conclusions about sublobar resection at the ST4 course?",
+  "a": "- JCOG0802 does not reflect UK practice; **CALGB 140503 more applicable** (closer population, wedge allowed)\n- Local recurrence about **twice** after sublobar, no survival difference\n- No meaningful lung function difference (about 3%)\n- NICE 1.5.5 still: lobectomy standard\n- JCOG0804 wedge RFS: use **99.7%** (slide 99.4%)",
+  "sec": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "src": "ST4 course slides, Derby 17 Nov 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe IFCT-0302 and its results.",
+  "a": "- **1,775** after complete resection of p-stage I–IIIA; CT-based vs minimal (CXR) follow-up\n- Every 6 months for 2 years, then yearly to 5\n- Median OS **10.3 vs 8.5 years**; HR **0.95**, P=0.49 (no survival gain)\n- CT finds more early recurrences and second primaries (82.5% asymptomatic vs 48.1%)",
+  "sec": "Follow-up and recurrence after resection: IFCT-0302 and isolated nodal recurrence",
+  "src": "Westeel, Lancet Oncol 2022 (ASCO Post; checked vs abstract 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What outcome follows isolated ipsilateral hilar or mediastinal nodal recurrence after resection?",
+  "a": "- Yamanashi 2025: **67** patients, retrospective, 10 Japanese centres\n- Survival from recurrence: 2-yr **69.2%**, 5-yr **34.2%**\n- Treatment varied; call for MDT and genetic information\n- Course slide mislabels the figures",
+  "sec": "Follow-up and recurrence after resection: IFCT-0302 and isolated nodal recurrence",
+  "src": "Yamanashi, J Thorac Dis 2025 (online full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the STS 2026 consensus on sublobar resection say about STAS and invasion found intraoperatively?",
+  "a": "- Insufficient evidence for routine conversion to lobectomy on **STAS, LVI or visceral pleural invasion alone**\n- A **positive node** on frozen section should prompt consideration of anatomical (lobar) resection\n- 21 statements; no grades available",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 consensus (Khullar); STS release and CTSNet summary, paper not opened",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the principles of the TNM 9 R classification?",
+  "a": "- R describes **completeness of resection**, separate from TNM (anatomical extent)\n- Not a prognostic model\n- Framework unchanged from TNM 8; sharper definitions\n- Overall R = **highest** descriptor that applies; margin descriptors apply at any resected site",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the evidence basis for each R descriptor in TNM 9.",
+  "a": "- Limited nodes R0(un): **moderate**; highest station positive: **conflicting**\n- R1(is): conflicting; R1(cy+): **strong**\n- Positive margin R1: **good**; ECE: conflicting; pleural nodules/effusion: moderate\n- R2 and RX: intuitive",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text), Table 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What counts as an assessed station for the TNM 9 six-station rule?",
+  "a": "- Stations from EBUS/mediastinoscopy and operation **count together**\n- Station dissected and documented as containing no nodes counts if recorded\n- EBUS documenting no nodes or only <5 mm nodes counts\n- Non-diagnostic aspirate = negative assessment\n- Limited with no involved nodes = N0; none assessed = NX; both R0(un)",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why was lobe-specific nodal dissection dropped as an alternative in TNM 9?",
+  "a": "- It still needs **6 stations**\n- One study (n=1119): identical OS for R0 by either definition\n- Another (n=1779): N2 involvement outside the lobe-specific set in a substantial minority\n- 6-station rule is a staging requirement, **not a quality metric**\n- JCOG trial of systematic vs selective dissection (n=1500): results 2027",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What evidence validates the R(un) category?",
+  "a": "- OS of R(un) consistently **between R0 and R1/R2** after adjustment, across regions and eras\n- Limited node assessment the reason in most\n- e.g. HR R0 vs R(un) 1.41 (Ren, 5293); 1.36 (Osarogiagbon, 3361); 1.22 (Edwards, 8839)\n- Only two studies found no significant difference",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text), Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What did MSQSR and the Korean series show about limited node assessment?",
+  "a": "- **MSQSR** (3357): stepwise worse OS: fully compliant → partial (HR **1.28**) → NX (HR **1.74**) → R1/2\n- **Korean** (4765): no adjusted difference; better OS with full compliance only in pIA3; none for AIS, MIA, pIA1–2\n- Rule holds generally but probably **not for small and ground-glass** tumours",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "How is the 'highest station positive' descriptor defined, and how strong is the evidence?",
+  "a": "- Highest = most cephalad, lowest-numbered station **assessed**, not the single highest node\n- N2 data conflict: HR R0 vs highest-station-positive **1.00 to 1.58** across seven studies\n- Retained as **R0(un)** despite conflicting data",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What do we know about carcinoma in situ at the bronchial margin, R1(is)?",
+  "a": "- Rare: **0.9%**; 13 cases in IASLC 1999–2010\n- Stump recurrence about **6%** at 5 years; 5-yr OS about **70%**\n- No clear difference from R0 or invasive bronchial R1 on multivariate\n- CIS natural history: 10-yr progression at site **11%**; adjuvant RT sometimes more toxic than recurrence",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the significance of positive pleural lavage cytology, R1(cy+)?",
+  "a": "- Positive in about **5%**; independently worse OS and RFS (HR 1.07–3.42)\n- 5-yr OS neg vs pos: pI **77% vs 54%**; pII 50% vs 29%; pIII 35% vs 21%\n- Pleural recurrence **15–20% vs 2–3%**; resection not futile\n- Post-resection lavage correlates better; no lavage = descriptor does not apply",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the outcomes after a microscopically positive margin (R1)?",
+  "a": "- 5-yr OS about **35%** R1 vs about **60%** R0\n- Bronchial margin commonest\n- Adjusted HR R0 vs R1 **2.08** (MSQSR); bronchial margins 2.21 pI–II, 1.05 pIII (Korea)",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Define extranodal extension for TNM 9 and its R category.",
+  "a": "- Tumour beyond the capsule of a **hilar or mediastinal** node into perinodal tissue, incl. discontinuous deposits\n- Applies however nodes removed; not intraparenchymal nodes; excludes direct invasion by primary\n- ITC <0.2 mm don't count; micrometastases 0.2–2 mm do\n- Kept as **R1** (largest study HR 3.03)",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are pleural dissemination and R2 handled in TNM 9 R status?",
+  "a": "- Otherwise-R0 resection with malignant pleural/pericardial effusion or nodules = **R1**\n- 7th ed: 5-yr OS 31% (N0 R0, 22 pts)\n- **R2**: gross residual, or involved nodes not resected; TNM 9 drops specific mention of ECE or pleural nodules",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the scope rules of the TNM 9 R classification?",
+  "a": "- Applies only to **surgical resection**, not RT, SABR, IO or targeted response\n- Any site incl. oligometastases: record site, e.g. R0 (thorax), R0 (adrenal)\n- Staged multimodality: R describes the specific operation\n- **STAS** is a histological descriptor, not part of T or R",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "A central 3.6 cm LUL adenocarcinoma has an FDG-avid 10L node and a PET-negative mediastinum. What comes before any decision on lobectomy?",
+  "a": "- Not straight to lobectomy: central tumour with suspect N1 needs invasive mediastinal staging first (EBUS-TBNA ± EUS)\n- ESTS 2014, Level IIB\n- Occult N2 in PET-negative central tumours about **21.6%**",
+  "sec": "TNM 9 and R status: worked viva from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked case, checked vs ESTS 2014",
+  "tag": "viva"
+ },
+ {
+  "q": "In the worked case, EBUS finds only 4L positive; after induction, margins are clear but 3 stations assessed. What are N and R?",
+  "a": "- **cN2a**: single ipsilateral mediastinal station\n- **R0(un)**: limited node assessment (<6 stations)\n- Adequate = 6 stations incl. 7 and ≥2 other mediastinal; highest station negative",
+  "sec": "TNM 9 and R status: worked viva from the FRCS Atlas HTML builds",
+  "src": "Detterbeck JTO 2024 Table 7 (checked)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which TNM 9 claims does the FRCS Atlas use as SBA distractors?",
+  "a": "All false:\n- Tumours >5 cm are T4\n- Pleural lavage cytology is M1a (it is **R1(cy+)**)\n- STAS upstages T1 to T3 (histological descriptor, not T or R)",
+  "sec": "TNM 9 and R status: worked viva from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas HTML builds",
+  "tag": "classification"
+ },
+ {
+  "q": "What did ESOPEC show?",
+  "a": "- Resectable oesophageal **adenocarcinoma**: perioperative **FLOT** vs CROSS-type chemoradiotherapy\n- 3-yr OS **57.4% vs 50.7%**, favouring FLOT\n- Not a squamous-cell or surgical technique trial",
+  "sec": "Trials from the Atlas evidence lists: additions from the FRCS Atlas HTML builds",
+  "src": "Hoeppner NEJM 2025 (checked vs PubMed abstract 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should phase II data like MDT-BRIDGE be quoted?",
+  "a": "- MDT-BRIDGE: resection in **74.6%**; R0 **96.2% of those operated on**, not of all enrolled\n- **Give the denominator**: high R0 among operated says nothing about those who never reached surgery",
+  "sec": "Trials from the Atlas evidence lists: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "How did NETT define improvement and low exercise capacity?",
+  "a": "- Improvement: **>10 W** on cycle ergometry; **>8 points** on St George's questionnaire\n- Death or missing counted as no improvement\n- Low exercise capacity: **≤25 W women, ≤40 W men** after rehab\n- Primary outcomes: mortality and maximal exercise at 2 years; mean FU 29.2 months",
+  "sec": "NETT: detail from the full paper",
+  "src": "NETT, NEJM 2003;348:2059 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 816 show about treatment completion and adjuvant therapy?",
+  "a": "- Completed neoadjuvant **93.8% vs 84.7%**\n- Radiographic downstaging 30.7% vs 23.5%\n- Adjuvant chemo given **11.9% vs 22.2%**\n- Complete responders had longer EFS in both arms",
+  "sec": "CheckMate 816: detail from the full paper",
+  "src": "Forde, NEJM 2022;386:1973 (full paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What nutrition, anaemia and prehabilitation figures does ERAS/ESTS 2019 give?",
+  "a": "- Delay surgery for feeding: weight loss **>10–15%** in 6 months, BMI **<18.5**, albumin **<30 g/l**; 5–7 days supplements if at risk\n- ~70% of lung cancer patients have COPD\n- Anaemia: iron first; avoid transfusion and EPO (worse cancer outcomes)\n- Prehab: median 4 weeks, 5 sessions/week",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "number"
+ },
+ {
+  "q": "What drain, catheter and adjunct figures does ERAS/ESTS 2019 give?",
+  "a": "- Drain removal: pain ~**40%** lower, lung function +13%\n- 450 ml/day: **0.55%** readmission; 500 ml after VATS: 2.8% needed drainage\n- Digital drains: −1.1 days drain, −1 day stay (one trial; later none)\n- Retention **26%** with epidural vs 11.6%\n- Incentive spirometry, NIV: no proven benefit",
+  "sec": "ERAS/ESTS 2019: detail from the full guideline",
+  "src": "Batchelor, EJCTS 2019;55:91 (full guideline)",
+  "tag": "number"
+ },
+ {
+  "q": "What were the recurrence and second primary findings in IFCT-0302?",
+  "a": "- Recurrence **32.6% vs 27.7%** (CT vs minimal)\n- Second primary **4.5% vs 3.0%**; 82.5% asymptomatic with CT vs 48.1%\n- DFS HR 1.14 (P=0.063); 5-yr OS 65.8% vs 66.8%\n- Authors support CT follow-up; behind \"important but not evidence-based\"",
+  "sec": "Follow-up and recurrence after resection: IFCT-0302 and isolated nodal recurrence",
+  "src": "Westeel, Lancet Oncol 2022 (checked vs abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the IASLC R paper say about R1 vs R2 and margin assessment?",
+  "a": "- R1 vs R2: few comparisons; no difference in two studies; R2 cohorts small\n- Lavage usually immediately on entering chest; ~half of pre-resection positives negative after resection\n- Intrapleural chemo RCT (49, closed early): no OS difference, far fewer pleural recurrences\n- Surgeon–pathologist discussion decides whether an exposed surface is a true margin",
+  "sec": "Residual tumour (R) classification for TNM 9: IASLC proposals",
+  "src": "Detterbeck, JTO 2024;19:1052 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What else does ESMO 2025 cite on nodal status and EGFR after chemoradiotherapy?",
+  "a": "- CheckMate 77T by nodal status: resected **multistation N2** did as well as single-station\n- **POLESTAR**: aumolertinib after CRT, EGFR, results similar to LAURA\n- Neoadjuvant osimertinib: \"promising preliminary data\"",
+  "sec": "Trials new to these notes, as cited in ESMO 2025 early NSCLC",
+  "src": "ESMO 2025 early NSCLC guideline, as cited (trial papers not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "How was JCOG0802 stratified, and in whom did the pure-solid survival advantage appear?",
+  "a": "- Stratified by histology, sex, age, CTR 1.0, institution\n- Pure-solid: OS advantage for segmentectomy in **age ≥70 and men**\n- RFS favoured lobectomy in <70 and women\n- Exploratory; does not establish indications",
+  "sec": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "src": "ST4 course slides, Derby 17 Nov 2026; pure-solid abstract",
+  "tag": "trial"
+ }
+]

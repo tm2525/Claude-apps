@@ -1,0 +1,604 @@
+[
+ {
+  "q": "What single anatomical abnormality underlies all four features of tetralogy of Fallot?",
+  "a": "- **Anterior/leftward malalignment of the conal septum** (\"monology of Fallot\")\n- VSD: large, malalignment, non-restrictive, under the overriding aorta, aortic-tricuspid continuity\n- RVOTO: infundibular with septoparietal bands; valve small, often bicuspid; supravalvar and branch (left > right) stenosis common\n- About **7%** have pulmonary atresia\n- 5–10% of CHD",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What lesions and syndromes are associated with tetralogy of Fallot, and how often?",
+  "a": "- PFO: nearly all\n- Right aortic arch **25%**\n- Additional VSDs 15%; ASD 10%\n- Coronary anomalies **5%**: commonest **LAD from RCA crossing the RVOT**\n- Genetic syndrome nearly **20%** (DiGeorge 32%, trisomy 21 15%, VACTERL 14%)",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98",
+  "tag": "number"
+ },
+ {
+  "q": "What are the clinical features and diagnostic findings in tetralogy of Fallot?",
+  "a": "- Mild RVOTO: pink tet; severe: cyanosis, presents as duct closes\n- Older: polycythaemia, clubbing, squatting\n- Spells: triggered by dehydration, URTI, crying, feeding; **indication for prompt repair**\n- Murmur: ejection, 2nd/3rd space, single loud S2; softens in a spell\n- ECG RVH; CXR **boot-shaped** heart, oligaemic lungs; echo standard",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98",
+  "tag": "decision"
+ },
+ {
+  "q": "When is Fallot repaired, and how is a spell treated?",
+  "a": "- Asymptomatic, sat **>80%**, growing: repair at **4 to 6 months**\n- Classically operate immediately after the **first cyanotic spell**\n- Spell: oxygen, IV fluid, IV **phenylephrine** (raise SVR)\n- Neonatal cyanosis: IV PGE (ineffective after first few weeks)",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the pulmonary valve managed at Fallot repair?",
+  "a": "- **Transannular patch**: annulus Z-score **below −2**; relieves obstruction but free PI: RV dilatation, arrhythmia, sudden death, later PVR\n- Monocusp: may restore competence; durability uncertain\n- Valve-sparing commissurotomy ± dilatation: moderate PS only\n- Homograft RV–PA conduit: pulmonary atresia or **coronary crossing the infundibulum**",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare staged and early complete Fallot repair.",
+  "a": "- Palliation: **modified BT shunt** (or balloon valvuloplasty, ductal or RVOT stent)\n- For staging: shorter first admission, PA growth, better chance of avoiding a transannular patch\n- For early repair: avoids prolonged cyanosis and a second major operation in year 1\n- Staging may suit neonates with complex non-cardiac problems",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the outcomes after Fallot repair and the indications for ICD and PVR?",
+  "a": "- Commonest post-op arrhythmia: **JET**\n- >99% survive year 1; **>92% to 30 years**; sudden death **2–4%**\n- ICD: QRS **>180 ms**, RV function <45%, severe RV dilatation (Z >7)\n- PVR: RVEDV **>170 mL/m²** or RVESV **>85 mL/m²**, or HF symptoms\n- TPVi (ch. 90): ≥moderate RVOT stenosis/regurgitation or RVEDVi >150; outflow 16–30 mm",
+  "sec": "Tetralogy of Fallot (TSRA ch. 98)",
+  "src": "TSRA Review 3rd ed. ch. 98, ch. 90",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the morphology of pulmonary atresia with VSD and MAPCAs.",
+  "a": "- About **1%** of CHD; about **20% of all TOF**; worst TOF prognosis\n- MAPCAs: congenital systemic-to-pulmonary collaterals, mostly from **descending thoracic aorta**\n- True PAs hypoplastic or absent; segments may have dual supply\n- Untreated MAPCAs progress to stenosis and occlusion\n- Associations: DiGeorge, Alagille, VATER, trisomy 21",
+  "sec": "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)",
+  "src": "TSRA Review 3rd ed. ch. 99 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do saturations and flow guide the clinical picture in PA-VSD-MAPCAs, and how is it medically managed?",
+  "a": "- Initial sat **>85%**: well-developed collaterals; **<75–80%**: inadequate supply\n- Large unobstructed MAPCAs: heart failure as PVR falls\n- Restrictive: severe cyanosis\n- Medical: PGE; volume, phenylephrine or noradrenaline to raise SVR; Hct >40 in some; ACEi and diuretics for excess flow\n- Catheter: coil duplicates, dilate or stent narrowed MAPCAs",
+  "sec": "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)",
+  "src": "TSRA Review 3rd ed. ch. 99",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the aims and timing of surgery for PA-VSD-MAPCAs, and when can the VSD be closed?",
+  "a": "- Timing: first **3 to 6 months**; earlier for unremitting HF\n- Unifocalise true PA and MAPCAs, close VSD, reconstruct RVOT\n- Now often **single-stage bilateral** unifocalisation (sternotomy or clamshell)\n- Intraop mean PA pressure **<25 mmHg**: VSD closure likely safe; **>25**: central shunt or restrictive RV–PA conduit\n- Marginal bed: delay or fenestrate VSD",
+  "sec": "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)",
+  "src": "TSRA Review 3rd ed. ch. 99",
+  "tag": "decision"
+ },
+ {
+  "q": "How does strategy vary by MAPCA anatomy, and what are the outcomes?",
+  "a": "- Large MAPCAs, no stenosis: **single-stage** unifocalisation, VSD, RVOT\n- Small–moderate: unifocalisation + aorta-to-neoPA shunt\n- Dual supply, small PAs: **aortopulmonary window** to grow PAs\n- Extensive small stenotic: staged unilateral unifocalisations\n- Untreated <50% survive 2 years; surgery 5-year **80–85%**",
+  "sec": "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)",
+  "src": "TSRA Review 3rd ed. ch. 99",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the five anatomical features of Ebstein's anomaly?",
+  "a": "1. Failure of delamination (septal and posterior leaflets adherent, dysplastic, tethered)\n2. Sail-like anterior leaflet with **apical displacement** of functional annulus\n3. Dilated **atrialised RV**\n4. Anterior leaflet redundancy, fenestrations, tethering\n5. Dilated true tricuspid annulus\n- AV node and conduction in **normal** positions",
+  "sec": "Ebstein's anomaly",
+  "src": "TSRA Review 3rd ed. ch. 101 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the pathophysiology of Ebstein's anomaly and its diagnostic echo criterion?",
+  "a": "- RV dysfunction + TR impede forward flow; atrialised RV distends with RA contraction\n- Interatrial right-to-left shunt; severe forms compress the LV\n- Atrial arrhythmias and **WPW** common\n- Neonates worse with high PVR; improve as it falls\n- Echo: septal leaflet apical displacement **≥0.8 cm/m²**\n- Celermajer (GOSE) index",
+  "sec": "Ebstein's anomaly",
+  "src": "TSRA Review 3rd ed. ch. 101",
+  "tag": "physiology"
+ },
+ {
+  "q": "When and how is a neonate with Ebstein's anomaly operated on?",
+  "a": "- Indications: HF or profound cyanosis; mild cyanosis with CTR **≥0.80** or severe TR\n- Antegrade flow, good anterior leaflet: biventricular (Knott-Craig, monocusp, neonatal cone)\n- Anatomical pulmonary atresia: **Starnes** RV exclusion (fenestrated TV patch, enlarge ASD, shunt) then Fontan\n- Poor LV: may need transplant",
+  "sec": "Ebstein's anomaly",
+  "src": "TSRA Review 3rd ed. ch. 101",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications for surgery for Ebstein's in children and adults, and what is the cone repair?",
+  "a": "- Indications: HF or cyanosis; paradoxical embolism; progressive cardiomegaly, RV dilatation or falling function; arrhythmias\n- **Da Silva cone**: delaminate leaflets, relieve RVOTO, make a cone with **360°** of leaflet attached at the true annulus\n- Replacement: bioprosthesis preferred\n- 1.5-ventricle (add Glenn) for RV dilatation, cyanosis, small orifice; Fontan almost never",
+  "sec": "Ebstein's anomaly",
+  "src": "TSRA Review 3rd ed. ch. 101",
+  "tag": "technique"
+ },
+ {
+  "q": "Define D-TGA and L-TGA and describe D-TGA morphology.",
+  "a": "- **15–20%** of neonatal cyanotic CHD; 3–5% of CHD\n- D-TGA: AV concordance, VA discordance\n- L-TGA (ccTGA): AV and VA discordance\n- Aorta anterior and rightward (persisting subaortic conus)\n- VSD in about **50%**; secundum ASD 15–20%; LVOTO without VSD about 5%",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the Leiden convention and coronary patterns in TGA.",
+  "a": "- Stand in non-facing sinus looking at PA: sinus 1 right, sinus 2 left\n- Commonest **1LCx2R**\n- Usual pattern **60–65%**; Cx from RCA **20–22%**; single RCA 9–10%; single LCA 2–3%; inverted 2–3%\n- Intramural course or non-facing sinus origin makes transfer harder",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the three physiological variants of TGA.",
+  "a": "- IVS (**50%**): cyanosis; atrial mixing; LV deconditions by **4–6 weeks**\n- VSD (25%): good mixing, mild cyanosis; HF, early pulmonary vascular disease\n- VSD + PS (25%): lungs protected, LV conditioned; ASO may be impossible\n- CXR **egg on a string**; echo modality of choice; angiography gold standard for coronaries",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the initial management of TGA, and how does the atrial switch differ from the arterial switch?",
+  "a": "- PGE; **Rashkind** septostomy if restrictive; repair ideally in **first two weeks**\n- Atrial switch (Senning native tissue, Mustard pericardium): physiological only; systemic RV fails; **two thirds** get intractable SVT; baffle problems\n- Still used for unfavourable coronaries or late TGA/IVS\n- ASO: anatomical and physiological correction (preferred)",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the early and late complications of the arterial switch?",
+  "a": "- Early: **coronary ischaemia** from transfer (main concern); anastomotic problems; rarely valve injury\n- Late: **RVOT obstruction** (commonest reoperation), coronary stenosis, neoaortic root dilatation with AR",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104",
+  "tag": "complication"
+ },
+ {
+  "q": "How does timing of repair vary by TGA variant?",
+  "a": "- IVS: neonatal ASO; beyond **1–2 months**: atrial switch or two-stage (PA band then ASO); ASO up to 6 months with LV support\n- VSD: neonatal ASO preferred; after 6 months, catheter for PVD\n- VSD + PS: operate at about **6 months**; shunt meanwhile\n- Untreated: 30% die week 1, 50% month 1, **90%** year 1",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the Rastelli, REV and Nikaidoh operations for TGA with VSD and PS.",
+  "a": "- **Rastelli**: intracardiac baffle LV through VSD to aorta; valved conduit RV to PA\n- **REV**: PA bifurcation directly to RV, no conduit; subvalvar resection; leaves PR\n- **Nikaidoh**: aortic root with coronaries translocated posteriorly into LVOT; VSD patched; RVOT reconstructed",
+  "sec": "Transposition of the great arteries",
+  "src": "TSRA Review 3rd ed. ch. 104",
+  "tag": "technique"
+ },
+ {
+  "q": "Define double outlet right ventricle.",
+  "a": "- PA entirely and **at least 50%** of the aorta from the morphological RV\n- Bilateral conus; **no mitral-aortic continuity**\n- VSD is the only LV outlet; about **10%** restrictive (spontaneous closure may be fatal)\n- RVOT obstruction, not VSD position alone, defines physiology",
+  "sec": "Double outlet right ventricle",
+  "src": "TSRA Review 3rd ed. ch. 108 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "Classify DORV by VSD position and the resulting physiology.",
+  "a": "- Subaortic (**50%**): no RVOTO = VSD; with RVOTO = TOF\n- Subpulmonary / **Taussig-Bing** (**30%**): TGA-like; coarctation, arch hypoplasia, subaortic stenosis\n- Doubly committed: behaves as subaortic\n- Non-committed (>1 aortic valve diameter away): behaves as subaortic",
+  "sec": "Double outlet right ventricle",
+  "src": "TSRA Review 3rd ed. ch. 108, Table 108-1",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the management goals in DORV, and when is a univentricular route chosen?",
+  "a": "- Presents at average **2 months**: HF or cyanosis\n- Goal: biventricular repair with VA concordance by **6–12 months** without outflow obstruction\n- Univentricular: underdeveloped ventricle, non-committed VSD, severe AV valve override, multiple VSDs\n- Palliation: PA band or shunt; restrictive VSD may need enlargement",
+  "sec": "Double outlet right ventricle",
+  "src": "TSRA Review 3rd ed. ch. 108",
+  "tag": "decision"
+ },
+ {
+  "q": "How is subaortic DORV without PS repaired?",
+  "a": "- Repair **before 6 months** (lungs unprotected)\n- Intracardiac baffle VSD to aortic annulus\n- Enlarge VSD **anterosuperiorly** (away from conduction) if smaller than aortic annulus\n- Tricuspid annulus to pulmonary valve distance must be **≥ aortic annulus diameter**, else outflow patch\n- With PS: as TOF but tunnel closure; may wait to 2 years",
+  "sec": "Double outlet right ventricle",
+  "src": "TSRA Review 3rd ed. ch. 108",
+  "tag": "technique"
+ },
+ {
+  "q": "How is subpulmonary (Taussig-Bing) DORV repaired, with and without PS?",
+  "a": "- No PS: baffle VSD to PA + **arterial switch**; arch repair if obstructed; repair early\n- Side-by-side arteries with adequate separation: **Kawashima** baffle behind PA to aorta\n- With PS: baffle to aorta + Rastelli, REV or Nikaidoh\n- Non-committed: LV–aorta tunnel if possible; else single ventricle",
+  "sec": "Double outlet right ventricle",
+  "src": "TSRA Review 3rd ed. ch. 108",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of DORV repair?",
+  "a": "- Early: poor baffle configuration, residual VSD, **conduction injury**, subaortic obstruction (muscle shelf or restrictive VSD), RVOT obstruction from the tunnel\n- Late: **subaortic obstruction** from fibrous tissue below the aortic valve",
+  "sec": "Double outlet right ventricle",
+  "src": "TSRA Review 3rd ed. ch. 108",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the embryology and genetic association of truncus arteriosus?",
+  "a": "- **0.4–4.0%** of CHD\n- Failure of spiral septation of truncal root (complete by end of week 5)\n- One truncal valve, almost always a VSD\n- Cdc42 deletion; **22q11** (DiGeorge); maternal diabetes and smoking\n- Russell 2011: aortic dominant **90%**; interrupted arch is always pulmonary dominant",
+  "sec": "Truncus arteriosus",
+  "src": "TSRA Review 3rd ed. ch. 109 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Give the associated anatomy of truncus arteriosus (valve, arch, coronaries).",
+  "a": "- Truncal valve trileaflet **70%**, quadricuspid **20%**, bicuspid 10% (TSRA; London teaching 65/25%); regurgitation frequent\n- Right arch **25%**; interrupted/hypoplastic arch **10–15%**\n- Coronary anomalies frequent; ostial abnormalities up to **50%**; small LAD from RCA affects ventriculotomy",
+  "sec": "Truncus arteriosus",
+  "src": "TSRA Review 3rd ed. ch. 109",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the physiology and natural history of untreated truncus?",
+  "a": "- Mixing throughout systole and diastole\n- High neonatal PVR limits flow; as it falls, overcirculation and HF\n- Truncal regurgitation lowers diastolic and coronary perfusion\n- Irreversible PVD from as early as **6 months**\n- CXR: **right arch + plethora** strongly suggests truncus",
+  "sec": "Truncus arteriosus",
+  "src": "TSRA Review 3rd ed. ch. 109",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why has PA banding been abandoned in truncus, and what is the repair?",
+  "a": "- Banding: two operations, migration, PA distortion, no long-term benefit\n- **Neonatal primary repair**: 1-year survival >80%\n- Bypass; snare PAs immediately; cardioplegia (retrograde if significant truncal regurgitation)\n- Excise PAs as a button; repair trunk; ventriculotomy in avascular RVOT; patch VSD\n- Consider leaving PFO as pop-off; RV–PA conduit with hood",
+  "sec": "Truncus arteriosus",
+  "src": "TSRA Review 3rd ed. ch. 109",
+  "tag": "technique"
+ },
+ {
+  "q": "How is truncus with interrupted arch repaired, and how is the truncal valve managed?",
+  "a": "- Interrupted arch: ductal cannula, cool to **18°C**, circulatory arrest with regional cerebral perfusion; reconstruct arch, then standard repair\n- Truncal valve: regurgitation often improves; gradient **<30 mmHg** usually no intervention\n- **Delay** repair of moderate regurgitation: replacement at truncus repair carries higher mortality\n- If needed, repair preferred",
+  "sec": "Truncus arteriosus",
+  "src": "TSRA Review 3rd ed. ch. 109",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of truncus arteriosus repair?",
+  "a": "- Perioperative mortality **11%**\n- Long-term survival **90%, 85%, 83%** at 5, 10, 15 years\n- Main determinants: degree of **truncal regurgitation** and **RV–PA conduit failure**",
+  "sec": "Truncus arteriosus",
+  "src": "TSRA Review 3rd ed. ch. 109",
+  "tag": "number"
+ },
+ {
+  "q": "How does the Mussa 2024 teaching describe Fallot and its management?",
+  "a": "- **6%** of CHD; commonest cyanotic\n- Anterocephalad deviation of outlet septum\n- **2–4%** anomalous LAD from right ostium crossing RVOT; 22q11\n- Propranolol for infundibular spasm; RVOT stent or mBT (10% 30-day mortality)\n- Correction at **3 to 9 months**",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024 (slides 54-71)",
+  "tag": "viva"
+ },
+ {
+  "q": "How does the Mussa 2024 teaching describe the arterial switch steps and TGA subtypes?",
+  "a": "- TGA **5%**; 90% mortality at 1 year untreated\n- IVS 55%, VSD 25%, complex 20%; one third non-usual coronaries (Yacoub A–E)\n- ASO: divide duct; divide aorta and PA; excise coronary buttons, reattach to neo-aorta; switch great arteries; patch neo-PA base with pericardium",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pertinent issues in truncus repair and the RV–PA conduit options (Mussa 2024)?",
+  "a": "- Often **<3 kg**: bicaval cannulation risks SVC; atrial cannulation and DHCA\n- Truncal valve hard to repair; coronaries often displaced\n- Small homografts fail within a year\n- Gore-Tex: non-valved; homograft: limited\n- Contegra smallest **12 mm**, difficult redo; Hancock smallest **8 mm**, stiff",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the FRCS Atlas teaching points for Fallot and PA-VSD-MAPCAs?",
+  "a": "- Fallot: define RVOT, pulmonary and coronary anatomy; balance relief of obstruction against valve competence; crossing coronary limits access\n- PA-VSD-MAPCAs: map supply **segment by segment** before excluding a collateral; confirm the bed takes flow at acceptable pressure before septation",
+  "sec": "FRCS Atlas teaching notes: right heart and conotruncal lesions",
+  "src": "FRCS Atlas PDF compilation, congenital notes pp. 9-10 (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the FRCS Atlas teaching points for PA-IVS, d-TGA, DORV and truncus?",
+  "a": "- PA-IVS: establishing flow and **decompressing the RV** are separate decisions; decompression can compromise RV-dependent coronaries\n- d-TGA: an open duct does not exclude atrial restriction\n- DORV: a long tunnel can obstruct or interfere with a valve\n- Truncus differs from an AP window (two separate great arteries)",
+  "sec": "FRCS Atlas teaching notes: right heart and conotruncal lesions",
+  "src": "FRCS Atlas PDF compilation, congenital notes pp. 9-10",
+  "tag": "viva"
+ },
+ {
+  "q": "When should the native pulmonary annulus be abandoned for a transannular patch in Fallot (TSRA vs Atlas)?",
+  "a": "- TSRA ch. 98: Z-score **below −2** traditionally led to transannular patch\n- Atlas: valve-sparing at about −2 to −2.5 (53-chapter: −2 to −3); TAP below **−3** (not checked)\n- Atlas: transatrial-transpulmonary repair avoiding large ventriculotomy\n- Pentalogy = TOF + ASD (Atlas, not checked)",
+  "sec": "Right heart and conotruncal lesions: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 98; FRCS Atlas drafts, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What Atlas additions apply to MAPCA VSD closure, the arterial switch and truncus genetics?",
+  "a": "- Close VSD after unifocalisation if flow study predicts RV/LV ratio **<0.7** (tab: RV under about half to two-thirds systemic)\n- ASO: **trapdoor** incision for coronary button; late survival >90–95% at 20 years\n- Early death: coronary button kinking; late reintervention: supravalvar/branch PS from LeCompte\n- Truncus 22q11 about **30–40%**\n(all Atlas draft, not checked)",
+  "sec": "Right heart and conotruncal lesions: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas drafts, not checked; TSRA ch. 104, 109",
+  "tag": "number"
+ },
+ {
+  "q": "How common are accessory pathways in Ebstein anomaly?",
+  "a": "- Roughly **15 to 25%**\n- Usually **right-sided**, often **multiple**\n- Sudden death most likely with one\n- 2025 ACC/AHA EP study and ablation before tricuspid surgery: in the ACHD tab",
+  "sec": "Ebstein anomaly: pre-excitation figure: gap filled from the Atlas audit",
+  "src": "Atlas audit; standard textbook series, not checked against a primary source",
+  "tag": "number"
+ },
+ {
+  "q": "What are the long-term outcomes of PA-IVS versus PA-VSD in England and Wales (Brown 2024)?",
+  "a": "- PA-IVS (n=512): survival **80.6%** at 1 year, **78.6%** at 10 years: deaths almost all in year 1\n- Reintervention 44.9% at 1 year, 58.9% at 10\n- PA-VSD (n=1,131): survival 89.2% at 1 year, 82.1% at 10; reintervention 69.9% at 10\n- 10.2% of pulmonary atresia followed a single-ventricle pathway",
+  "sec": "Pulmonary atresia with intact ventricular septum: UK long-term outcomes and risk scoring",
+  "src": "Brown et al., JAHA 2024 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the embryology of PA-IVS and the STAT scores of its operations?",
+  "a": "- Pulmonary valve leaflets fail to open: less flow through RV and TV: hypoplastic RV\n- No PA-IVS row in STAT; stages scored separately\n- 1.5-ventricle repair **0.4** (cat 2); bidirectional Glenn 0.5 (cat 2); **mBT shunt 1.5 (cat 4)**: highest",
+  "sec": "Pulmonary atresia with intact ventricular septum: UK long-term outcomes and risk scoring",
+  "src": "TSRA ch. 87 Table 87-5, ch. 89; STS STAT categories 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How is RV-dependent coronary circulation defined and why does it matter in PA-IVS?",
+  "a": "- AATS 2025 first criterion: RV-coronary fistulae plus severe stenosis of **≥2 of 3** major coronaries, or aortocoronary atresia of **≥1**\n- Coronaries fill from a hypertensive RV: decompression drops perfusion pressure: **ischaemia**\n- With RVDCC: leave RV undecompressed; single-ventricle or transplant route",
+  "sec": "Pulmonary atresia with intact ventricular septum: RV-dependent coronary circulation and the decision pathway",
+  "src": "Jaggers et al., AATS 2025 consensus, JTCVS (abstract and snippets only)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which PA-IVS patients suit RV decompression, and what predicts a biventricular outcome?",
+  "a": "- Membranous atresia, bipartite or tripartite RV, **no RVDCC**\n- UK: **84.8%** of first decompressions by catheter (RF perforation and balloon)\n- Ductal stent or shunt if cannot wean prostaglandin\n- Favourable: large TV annulus, well-formed RV, large TR jet; TV z-score cut-offs −5 to −1, no consensus\n- TR gradient **>43 mmHg** predicts reintervention",
+  "sec": "Pulmonary atresia with intact ventricular septum: RV-dependent coronary circulation and the decision pathway",
+  "src": "Manhem, Pediatr Cardiol 2025; Fraser 2026 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which fetal echo measures predict a non-biventricular outcome in PA-IVS?",
+  "a": "- TV/MV ratio **≤0.83**\n- PV/AV ratio **≤0.75**\n- Tricuspid inflow time **≤36.5%** of cycle\n- RV/LV length ratio **≤0.64**\n- Three of four: **100%** sensitivity, 92% specificity",
+  "sec": "Pulmonary atresia with intact ventricular septum: RV-dependent coronary circulation and the decision pathway",
+  "src": "Gómez-Montes 2011, cited in a 2024 case report (primary paper not read)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the UK national PA-IVS study (Dorobantu 2026) show?",
+  "a": "- 488 children, median 8.9 years\n- First: RV decompression **58.8%**; stage 1 palliation 31–32%\n- Final: biventricular **55.3%**; single ventricle 27.9%\n- Mortality 19.8%, 20.8%, 21.7% at 1, 5, 10 years\n- 1-year mortality: stage 1 palliation **37.2%** vs decompression **7.7%**\n- Biventricular reintervention 51.1% in year 1",
+  "sec": "Pulmonary atresia with intact ventricular septum: RV-dependent coronary circulation and the decision pathway",
+  "src": "Dorobantu et al., Circ Cardiovasc Interv 2026 (full text, PMC)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Swedish catheter versus surgery PA-IVS comparison and literature review show?",
+  "a": "- 34 neonates (no RVDCC), pseudo-randomised by centre\n- Catheter: RF perforation always succeeded; 16 biventricular\n- Surgery: 15 of 16 biventricular\n- **No deaths** over 9 years; almost all reintervened\n- Review: early mortality 0–44% catheter, 0–12% surgery, 0–9% hybrid; sepsis leading cause; no gold standard",
+  "sec": "Pulmonary atresia with intact ventricular septum: RV-dependent coronary circulation and the decision pathway",
+  "src": "Manhem et al., Pediatr Cardiol 2025 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "When does ISHLT 2024 recommend transplant evaluation for PA-IVS?",
+  "a": "- PA-IVS with **RVDCC and aorto-coronary atresia**: class **1, B-NR**\n- Same: shunted stage 1 with prohibitive risk, cyanotic disease with severe AV valve regurgitation, high-risk neonatal HLHS\n- Under 2: ABO-incompatible transplant recommended (1, B-NR)\n- Severe hypoplasia of central PAs or pulmonary veins: no benefit (3, C-LD)",
+  "sec": "PA-IVS with RV-dependent coronary circulation: the transplant recommendation and the debate over the definition",
+  "src": "ISHLT 2024 candidate guideline s2.1.3.3 (read via extraction tool)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is RVDCC according to the secondary summary of AATS 2025, and what predicts poor outcome?",
+  "a": "- Fistulae persist when high RV pressure stops sinusoids regressing\n- RVDCC = coronary stenosed or atretic **proximal** to fistulae; fistulae alone do not count\n- Debate: two territories or one?\n- Poor outcome: low birth weight, **unipartite RV**, RVDCC (esp. ostial atresia), single-ventricle palliation\n- Viva: with aorto-coronary atresia, do not decompress; refer for transplant",
+  "sec": "PA-IVS with RV-dependent coronary circulation: the transplant recommendation and the debate over the definition",
+  "src": "Litman 2025 secondary summary of AATS 2025 (consensus itself unread)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the Carpentier classification of Ebstein anomaly.",
+  "a": "- **A**: moderate displacement; small contractile atrialised RV; adequate functional RV\n- **B**: marked displacement; large non-contracting atrialised RV; small functional RV\n- **C**: anterior leaflet **restricted** by chords and bands; very small RV, RVOT may be obstructed\n- **D**: \"tricuspid sac\": no free leaflet, whole RV atrialised",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Neumann et al., Cardiovasc Diagn Ther 2021, Table 1; Sainathan JTD 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the GOSE (Celermajer) index calculated, and what mortality goes with each grade?",
+  "a": "- Apical 4C, end-diastole: (RA + atrialised RV) ÷ (functional RV + LA + LV)\n- Grade 1 **<0.5**: 0%\n- Grade 2 0.5–0.99: 10%\n- Grade 3 1.0–1.49: **44%**\n- Grade 4 **≥1.5**: **50%**\n- CTR **>0.65** predicts poor outcome in symptomatic neonates (TSRA uses 0.80)",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan et al., J Thorac Dis 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the indications for neonatal Ebstein surgery and how is a circular shunt managed?",
+  "a": "- Anatomical pulmonary atresia, circular shunt, PGE or ventilator dependence, worsening cyanosis or HF, Carpentier C/D, GOSE >3\n- Circular shunt: first **ligate the main PA**, then **Starnes** when stable\n- Single ventricle if TR jet **<3 m/s** or RVSP **<30 mmHg**, small RV, poor valve",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan et al., J Thorac Dis 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the results of Knott-Craig repair and modified Starnes in neonatal Ebstein.",
+  "a": "- Knott-Craig (32 neonates): early mortality **28%** (40% with atresia, 8.3% without); RV–PA conduit cut atresia mortality 44% to 16%\n- Earlier report: 15-year survival **74%**\n- Modified Starnes (27): operative mortality **19%**; 20 of 22 to Fontan; 10-year survival 81%\n- Fenestrated patch survival **80% vs 33%** non-fenestrated",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan et al., J Thorac Dis 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the da Silva cone reconstruction step by step.",
+  "a": "- Detach leaflets leaving 1–2 mm edge; keep anterior leaflet attached 10–12 o'clock\n- Delaminate about **two-thirds** of leaflet body\n- Free supported leading edge (chords or neochords)\n- Rotate posterior edge **clockwise** to meet septal edge\n- Plicate atrialised RV longitudinally; reduce true annulus clear of RCA\n- Sew cone to true annulus; valved or fenestrated ASD; reduction atrioplasty",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan et al., J Thorac Dis 2020 (da Silva technique)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results of cone repair for Ebstein?",
+  "a": "- da Silva original (40): **2.5%** mortality; re-repair 5%; no replacements, no heart block\n- Mayo (Holst 2018, 235): early death **0.4%**; early reoperation 5.9%; 20% Glenn; 6-year survival **98%**; freedom from TV replacement 97.1%\n- Pre-cone Mayo (539): 30-day 5.9% (2.7% after 2001)\n- No randomised comparison with replacement; avoid cone in sickest neonates",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan JTD 2020; Neumann CDT 2021",
+  "tag": "trial"
+ },
+ {
+  "q": "When is a bidirectional Glenn added to Ebstein repair, and what does it achieve?",
+  "a": "- Severe RV dilatation with >moderate dysfunction; tenuous repair; TS gradient **>5 mmHg** after repair\n- Cuts RV volume load by **35–45%**\n- Needs low TPG; done with LVEF as low as 35%\n- Mayo (62): mortality 1.6%\n- Drawbacks: facial swelling; loss of IJ access for EP",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan et al., J Thorac Dis 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "When is tricuspid replacement used in Ebstein, and what predicts RV failure after surgery?",
+  "a": "- Failed or unrepairable valve; favoured **over 60**\n- **Bioprosthesis** preferred; suture line clear of conduction and RCA; struts away from AV node\n- Valve-in-valve: 77% free of reintervention at 13 months (Taggart)\n- RV failure risk: RVEDVi **>200 mL/m²**, RVEF **<40%**, age **>50**",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Sainathan JTD 2020; Neumann CDT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "How are arrhythmias managed in Ebstein, and what are the adult indications for surgery?",
+  "a": "- Accessory pathways **13.7%** at Mayo (10–25%), multiple in half; AVNRT 3.3%\n- EP study before surgery; ablate beforehand\n- Chronic AF: right-sided maze; flutter: CTI ablation\n- Adult indications: symptoms or falling CPET; sat **<90%**; progressive RV dilatation; arrhythmia; paradoxical embolism\n- No agreed CMR thresholds",
+  "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
+  "src": "Neumann CDT 2021, Table 2; Sainathan JTD 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the Senning and Mustard operations, and where is the atrial switch met today?",
+  "a": "- Senning (1959): baffles from **own RA wall** and septal flap\n- Mustard (1964): single **trouser-shaped patch** (pericardium or Gore-Tex); useful when RA small\n- RV and TV stay systemic\n- Today: atrial half of the **double switch** for ccTGA, or adults from 1960s–1990s",
+  "sec": "Atrial switch (Senning and Mustard): late outcome and complications",
+  "src": "Venkatesh JAHA 2019; TSRA ch. 104",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the late survival after atrial switch, and is Mustard worse than Senning?",
+  "a": "- Pooled 4,409: **14%** died, 89% cardiac; median annual mortality **0.7%**\n- **Sudden death 45%** of late deaths (0.2%/year); HF 21%\n- Mustard vs Senning: OR **2.9** late death, 2.2 sudden death (Mayo: no difference after adjustment)\n- Complex TGA after Mustard: median survival 29 vs 45.4 years",
+  "sec": "Atrial switch (Senning and Mustard): late outcome and complications",
+  "src": "Venkatesh JAHA 2019; Chiriac 2024; Krause 2023 (full texts)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the late complications after atrial switch and their frequencies?",
+  "a": "- Sinus node dysfunction **30%** (65% at 34 years, Krause)\n- Atrial arrhythmia: non-sinus 54%; SVT 14% (83% flutter); 45% by age 40 (Chiriac)\n- Systemic RV dysfunction 19–33%\n- Baffle problems 38% (Krause); leaks up to 50% if looked for\n- CHB 1–8%; PH 8% (HR 10.7 for death if severe)",
+  "sec": "Atrial switch (Senning and Mustard): late outcome and complications",
+  "src": "Venkatesh JAHA 2019; Krause Pediatr Cardiol 2023; Chiriac 2024",
+  "tag": "complication"
+ },
+ {
+  "q": "How are baffle problems, pacing, ICDs and the failing systemic RV managed after atrial switch?",
+  "a": "- Baffle obstruction/leak: stent (47%), surgical revision (26%), balloon, device; closing a left-to-right leak in failing RV may raise filling pressure\n- AF: HR **3.5** for death or transplant\n- Transvenous leads cross the baffle: image for thrombus before cardioversion\n- ICD: few appropriate shocks; many inappropriate for atrial arrhythmia\n- Conversion to ASO rare (9 of 433 reinterventions)",
+  "sec": "Atrial switch (Senning and Mustard): late outcome and complications",
+  "src": "Krause 2023; Chiriac 2024; Neijenhuis 2023 (abstract); Venkatesh 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "What Ebstein guideline update was flagged on 15 December 2026?",
+  "a": "- AATS Ebstein consensus documents: **2024** (neonates and infants) and **2025** (children and adults), JTCVS, Konstantinov\n- To be read for cone repair timing and neonatal strategy\n- Only the AATS event page read; no recommendations read",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline check 15 Dec 2026 (event page only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Viva: a 6-month-old with tet spells, sat 75%. What is the differential and work-up?",
+  "a": "- Differential: TGA, truncus, TAPVC, tricuspid atresia, Ebstein, PA; non-cardiac\n- Signs: ejection murmur LUSE, single S2, RV heave; syndromic features\n- CXR boot, ECG RAD/RVH\n- Echo: malalignment VSD, override, RVOTO; right arch (25%); coronary course; extra VSDs; PA sizes\n- Genetics: 22q11, trisomy 21",
+  "sec": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 74",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you treat a tet spell, and when do you operate?",
+  "a": "- Oxygen, fluid bolus, morphine or sedation, **knee-chest**, IV beta-blocker, **phenylephrine**\n- Spell or sat **<80%**: operate now (at 6 months: complete repair)\n- Stable ≥80%: elective at **4–6 months**\n- Neonatal repair vs shunt/stent first: institution-dependent",
+  "sec": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 74",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: describe the steps of Fallot repair.",
+  "a": "- Sternotomy, bicaval, **25–28°C**; take down shunts, ligate duct; look for crossing coronaries\n- Transatrial: divide muscle bundles; patch VSD (posteroinferior rim exposed with perimembranous extension)\n- ASD closed or PFO left as pop-off\n- Commissurotomy; if annulus too small, transannular patch, kept small\n- RV pressure up to **two-thirds systemic** tolerated",
+  "sec": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 74",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva curveballs in Fallot: a coronary crossing the RVOT, a residual VSD, or severe TR on TOE.",
+  "a": "- LAD crossing (3–5%): transatrial route, ventriculotomy above or below, or **double outflow** (native RVOT + RV–PA conduit)\n- Residual VSD: leave **<2 mm**; close **>3 mm** (many >2 mm)\n- Severe TR: trapped chordae or distorted anteroseptal commissure: closing stitch often fixes it",
+  "sec": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 74",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: low output, JET, Alagille and absent pulmonary valve after or with Fallot. What do you do?",
+  "a": "- Low output, good systolic function: **restrictive RV**: inotropes, diuretics; settles within 72 h\n- JET: cool to **35°C**, electrolytes, sedation, amiodarone, atrial overdrive pacing; dexmedetomidine may prevent\n- TOF + biliary atresia: **Alagille** (JAG1/NOTCH2)\n- Absent PV with airway compression: plicate PAs, Lecompte\n- Mortality should be <2%; late survival >90% at 25–35 years",
+  "sec": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 74",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: a 6-month-old with failure to thrive and multiple MAPCAs. What is the background and work-up?",
+  "a": "- PA-VSD **1–2%** of CHD; duct-only 35–70%, MAPCAs 30–65%\n- MAPCAs from failed fusion of sixth arches with lung-bud plexus\n- Catheter central: pressure in each collateral, segmental flow, PV wedge angiography for true PAs (absent **10–30%**), dual supply\n- **Neo-PA index >200 mm²/m²** suits VSD closure",
+  "sec": "Viva case: pulmonary atresia, VSD and MAPCAs (TSRA Clinical Scenarios ch. 75)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 75",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what are the four surgical strategies for PA-VSD-MAPCAs?",
+  "a": "- (a) One-stage unifocalisation + intracardiac repair: good-size MAPCAs, healthy bed\n- (b) One-stage unifocalisation + **aorta-to-neoPA shunt**: small MAPCAs\n- (c) **Aortopulmonary window**: small true PAs supplying most segments\n- (d) Staged unifocalisation via thoracotomies: distal stenoses unreachable from front\n- Early single-stage preferred (less RVH)",
+  "sec": "Viva case: pulmonary atresia, VSD and MAPCAs (TSRA Clinical Scenarios ch. 75)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 75",
+  "tag": "viva"
+ },
+ {
+  "q": "What flow-study criterion permits VSD closure after unifocalisation? (book vs current position)",
+  "a": "- Book: mean PA **≤25 mmHg** perfusing neo-PA at ≥1 cardiac index; index >200 mm²/m²\n- Current (Reddy, Hanley JTCVS 1997): perfused at 0.25–1.5 × CI 2.5; closed if mPAP **<24 mmHg**; index >200 always allowed closure; median pRV/pLV after 0.39 (all <0.5)\n- Later Stanford: mPAP >25 only predictor of medium-term death\n- Atlas RV/LV <0.7: **not confirmed**",
+  "sec": "Viva case: pulmonary atresia, VSD and MAPCAs (TSRA Clinical Scenarios ch. 75)",
+  "src": "TSRA CS ch. 75; Reddy et al., JTCVS 1997 (checked 18 Dec 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "Viva curveballs after MAPCA unifocalisation: stiff bleeding lungs, an open VSD.",
+  "a": "- Stiff/bleeding lungs: reperfusion injury and bronchospasm: permissive hypercapnia, low peak pressures, prolonged ventilation or VV ECMO; bronchoscopy\n- VSD left open: catheter later; **Qp:Qs >2** suggests closure tolerated; lower: look for stenoses\n- Follow-up: perfusion scan, catheter at 3–6 months; many need further arterioplasty",
+  "sec": "Viva case: pulmonary atresia, VSD and MAPCAs (TSRA Clinical Scenarios ch. 75)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 75",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: a cyanosed neonate with TGA, IVS and a restrictive ASD. What are the echo findings and immediate management?",
+  "a": "- Echo: parallel great arteries, \"double barrel\" short axis, bifurcating vessel from LV\n- Mixing usually needs **two levels**\n- PGE1 at once; **balloon atrial septostomy** within hours if mixing inadequate\n- Stabilise a few days, then switch\n- TGA prevalence: chapter 9.9% of CHD vs 3–5% in TSRA Review",
+  "sec": "Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 80",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what are the indications for each repair by TGA type, including late TGA/IVS?",
+  "a": "- TGA/IVS: early neonatal switch; after **4–6 weeks** check LV mass and posterior wall; marginal: band ± shunt to retrain, or switch with ECMO/VAD backup\n- TGA/VSD: neonatal switch + VSD closure unless fixed PVD\n- TGA/VSD/PS: focal resectable PS allows switch; else Bex-Nikaidoh, REV or Rastelli\n- Arch obstruction: same operation",
+  "sec": "Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 80",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what are the key technical points of the arterial switch from the TSRA case?",
+  "a": "- Inspect coronaries first (next commonest after normal: Cx from RCA)\n- Mild or no hypothermia; no DHCA for simple or VSD types\n- Close VSD through tricuspid (transarterial risks **neoaortic AR**)\n- Lecompte; buttons without twist, kink or tension\n- 30-day mortality **1.6%**; long-term survival **>95%**",
+  "sec": "Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 80",
+  "tag": "technique"
+ },
+ {
+  "q": "Viva: ST changes and poor LV after an arterial switch. What do you do?",
+  "a": "- Coronary insufficiency (twist, tension, stenosis, dissection) unless protection poor\n- Redo the button (usually take down PA anastomosis, re-arrest)\n- Proximal pericardial patch arterioplasty\n- CABG with ITA; stent in bigger patients\n- **Prevention is the treatment**",
+  "sec": "Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 80",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare Rastelli, REV and Bex-Nikaidoh outcomes (TSRA Clinical Scenarios ch. 80 and 82).",
+  "a": "- Rastelli: mortality **10–29%**; conduit and subaortic reoperations; 20-year survival only 50–60%\n- REV: mortality **<5%** (ch. 80) vs **18%** (ch. 82, DORV-TGA): different series, unresolved\n- Nikaidoh: 0–10%; for coronaries crossing RVOT, inlet VSD, straddling, small RV\n- Functional LVOTO with IVS usually settles after switch",
+  "sec": "Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 80, 82",
+  "tag": "trial"
+ },
+ {
+  "q": "Viva: a 10-year-old with Ebstein, WPW and syncope. What tests and grading are needed?",
+  "a": "- ECG: RBBB, right axis, pre-excitation **15%** (AVNRT 1–2%); CTR >0.65\n- Echo key: LV function, atrialisation, TR, RVOTO, shunt, tethering, anterior leaflet mobility\n- Catheter rarely (provokes arrhythmia)\n- Carpentier A–D; GOSE grades 3 and 4 predict high mortality (**44–100%**)",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what are the indications and operative plan for Ebstein surgery in a child?",
+  "a": "- NYHA III–IV; progressive RV dilatation with severe TR or CTR **≥0.65**; cyanosis; paradoxical embolism; arrhythmia\n- Operate before either ventricle fails\n- Preoperative EP mapping and ablation; fenestrated ASD closure; maze if needed\n- Repair not replace; plicate atrialised RV; reduce RA; avoid CS, RCA, conduction\n- Cone at **32–34°C**; 5-0/6-0 interrupted; test with PA occluded",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a neonate with Ebstein in right heart failure managed? (book vs AATS 2024)",
+  "a": "- Book: intubate, paralyse, inotropes, PGE, lower PVR (hyperventilation, alkalosis, NO); delay surgery; neonatal indications CTR **>0.80**, GOSE 3–4; Starnes toward Fontan\n- AATS 2024: high-risk = severe cardiomegaly, PV atresia, circular shunt, LV dysfunction, prematurity <32 weeks\n- Circular shunt unstable: **interrupt as emergency**\n- Refractory shock: Starnes, later biventricular repair considered",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA CS ch. 81; Konstantinov AATS 2024, JTCVS (abstract only, checked 18 Dec 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: options when two-ventricle Ebstein repair fails, and the current adult indications.",
+  "a": "- 1.5-ventricle (Glenn) for RV dysfunction or small orifice; transplant rarely\n- Failed repair: re-repair; in children moderate TR beats replacement\n- Replacement: bioprosthesis; leave CS draining to RV; suture line above annulus posterolaterally to protect RCA\n- Mayo 2025: surgery for asymptomatic severe TR with moderate RV enlargement and favourable anatomy; children 3–5 years; cone in older adults too",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA CS ch. 81; Jamal, Expert Rev Cardiovasc Ther 2025 (news page only)",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how is DORV described and classified (TSRA Clinical Scenarios)?",
+  "a": "- A description, not one lesion; AV concordance **85–90%**; LAD from RCA 5–25%\n- Subaortic **50%**; Taussig-Bing **30%** (coarctation in **80%**); doubly committed 10%; non-committed 10–20%\n- VSD unrestrictive in about 90%\n- STS-EACTS types: VSD, TOF, TGA, remote VSD, AVSD",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "classification"
+ },
+ {
+  "q": "Viva: contraindications to two-ventricle DORV repair and the tunnel technique.",
+  "a": "- Contraindications: ventricular hypoplasia, severe AV valve disease or straddling, very remote or multiple VSDs, fixed PVD\n- Tunnel: enlarge restrictive VSD anterosuperiorly; PTFE patch about **two-thirds** of aortic circumference, from lower VSD edge to top of aortic annulus; posteriorly to septal leaflet base\n- Risks: heart block, tunnel obstruction, residual VSD, subaortic stenosis, RVOTO",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "technique"
+ },
+ {
+  "q": "Viva curveballs in DORV: VSD type, Taussig-Bing with and without PS, remote VSD.",
+  "a": "- DORV-VSD: tunnel in early infancy; 15-year survival about **95%**\n- Taussig-Bing no PS: **neonatal switch** with VSD to neoaorta; mortality 3–15%\n- Taussig-Bing with PS: no switch; Rastelli, REV or Nikaidoh\n- Remote VSD: tunnel to aorta if distance allows, else switch; mortality 6–7%\n- Kawashima (DORV) tunnel ≠ cavopulmonary Kawashima",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "viva"
+ }
+]

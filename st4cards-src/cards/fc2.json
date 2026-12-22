@@ -1,0 +1,632 @@
+[
+ {
+  "q": "What are the boundaries and components of the aortic root?",
+  "a": "From the aortoventricular junction (the \"annulus\") to the sinotubular junction (STJ):\n- annulus\n- three cusps\n- sinuses of Valsalva\n- STJ\nAbout 45% of the root attaches to ventricular muscle and 55% to the fibrous skeleton (membranous septum, aortomitral curtain).",
+  "sec": "1. Anatomy, definitions and normal values",
+  "src": "TSRA ch. 77; Cardiac 6 tab (textbook account)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How does the STJ relate to the annulus, and why does root dilatation cause aortic regurgitation?",
+  "a": "- Sources differ on the STJ: the EACTS 2026 consensus (Table 2) gives STJ to annulus (basal ring) 1.2 to 1.3, so the STJ is wider, and repair aims for annulus 21 to 23 mm with STJ 26 to 28 mm; TSRA ch. 77 says the STJ is 10 to 20% narrower than the annulus in the young (see Cardiac 6, functional aortic annulus)\n- Dilatation starts in the sinuses and spreads to annulus and STJ\n- Sinus dilatation pulls the commissures apart, so the cusps fail to coapt (central AR)",
+  "sec": "1. Anatomy, definitions and normal values",
+  "src": "TSRA ch. 77",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Give the ESC 2024 upper normal diameters for the sinuses, STJ and ascending aorta.",
+  "a": "Men / women:\n- Sinuses 40 / 34 mm (also <22 mm/m²)\n- STJ 38 / 33 mm\n- Ascending 40 / 36 mm\nConflict within ESC 2024: the definitions text says suspect root dilatation at >40 mm in men and >36 mm in women, or ASI >22 mm/m².",
+  "sec": "1. Anatomy, definitions and normal values",
+  "src": "Cardiac 6 tab; ESC 2024 Figure 5 and section 9.2.1; Aorta numbers (k2)",
+  "tag": "number"
+ },
+ {
+  "q": "How does ACC/AHA 2022 define a dilated and an aneurysmal root or ascending aorta, and why not use 1.5 times expected?",
+  "a": "- Dilated 4.0 to 4.4 cm; aneurysm 4.5 cm or more\n- 1.5 times expected fails proximally: a man in his 40s with an expected root of 3.5 cm would need 5.25 cm\n- Values apply to adults within 1 to 2 SD of mean height or BSA",
+  "sec": "1. Anatomy, definitions and normal values",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 part 1",
+  "tag": "classification"
+ },
+ {
+  "q": "How does ESC 2024 define aortic dilatation and aneurysm, and which term does it prefer?",
+  "a": "- Dilatation: z-score >2 (diameter >2 SD above predicted for age, sex and body size)\n- Aneurysm: >1.5 times predicted\n- Prefers \"significant aortic dilatation\" with the diameter stated, because surgery is often indicated before the aneurysm definition is met",
+  "sec": "1. Anatomy, definitions and normal values",
+  "src": "Cardiac 6 tab; ESC 2024 section 9.2.1",
+  "tag": "classification"
+ },
+ {
+  "q": "Define root phenotype and ascending phenotype. Why does it matter?",
+  "a": "- Root phenotype: sinus diameter > tubular diameter\n- Ascending phenotype: tubular (supracoronary) > sinus\n- Extended: equal, or into the proximal arch\nRoot phenotype grows faster, carries more acute aortic events and dissects at smaller diameters, so thresholds are lower. BAV: ascending 70 to 75%, root 15 to 20%, extended 5 to 10%.",
+  "sec": "1. Anatomy, definitions and normal values",
+  "src": "Cardiac 6 tab; ESC 2024 Fig 43 and Rec Table 68; EACTS/STS 2024 Rec Table 12 text",
+  "tag": "classification"
+ },
+ {
+  "q": "How should the root and ascending aorta be measured on echocardiography?",
+  "a": "- Leading edge to leading edge, end-diastole, perpendicular to the long axis (ESC 2024 I C; ACC/AHA 2022 IIa)\n- Root in parasternal long axis (short axis underestimates through plane obliquity)\n- Ascending: parasternal long axis moved up 1 to 2 interspaces\n- Systole adds about 2 mm\n- TTE cannot see the distal ascending aorta and proximal arch (left main bronchus); TTE surveillance of distal ascending, arch or descending aneurysm is III C",
+  "sec": "2. How and where to measure",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Tables 4 and 35; Cardiac 9 tab (ACC/AHA 2022)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the CT/CMR measurement convention in each guideline?",
+  "a": "- ESC 2024: inner to inner edge, end-diastole, double-oblique not axial (I C); ECG-triggered CT for root and ascending (I C)\n- ACC/AHA 2022: inner to inner on an ECG-synchronised scan (class I); outer to outer if the wall is abnormal\n- EACTS/STS 2024: outer wall to outer wall\nState which one you used. ACC/AHA reversed its 2010 advice (outer on CT), which cut the echo-CT sinus difference in a Marfan cohort from 2.7 to 0.3 mm, so old and new reports are not comparable.",
+  "sec": "2. How and where to measure",
+  "src": "Cardiac 6 tab; Cardiac 9 tab; ESC 2024, ACC/AHA 2022, EACTS/STS 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Why must CT of the root and ascending aorta be ECG-gated?",
+  "a": "The root moves several millimetres each beat. An ungated scan blurs it, makes root diameters unreliable, and produces a double contour in the ascending aorta that can mimic a dissection flap. The arch and descending aorta move little and do not need gating.",
+  "sec": "2. How and where to measure",
+  "src": "Cardiac 9 tab; ESC 2024 section 5.4",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you measure the root on CT, and what is asymmetry?",
+  "a": "- Maximum sinus-to-sinus (cusp-to-cusp) diameter; this correlates best with echo\n- Sinus-to-commissure reads smaller: use the same method every time\n- Report asymmetry: >5 mm difference between root diameters (IIa C, ESC 2024); common in BAV and genetic aortopathy and causes underestimation",
+  "sec": "2. How and where to measure",
+  "src": "Cardiac 6 tab; Cardiac 9 tab; ESC 2024 Rec Table 4",
+  "tag": "technique"
+ },
+ {
+  "q": "At which landmarks is the thoracic aorta measured, and how is ascending length defined?",
+  "a": "- Annulus, sinuses, STJ, mid ascending, proximal arch, mid arch, isthmus, mid descending, diaphragm\n- Largest diameter perpendicular to the long axis at pre-specified landmarks (ESC 2024 I C)\n- Ascending length: centreline distance from the annular plane to the innominate (brachiocephalic) origin",
+  "sec": "2. How and where to measure",
+  "src": "Cardiac 9 tab; Cardiac 6 tab; ESC 2024 Rec Table 3; EACTS/STS 2024 Table 12 footnote",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What change in diameter counts as real growth?",
+  "a": "- Inter-study variability is 2 to 3 mm\n- A TTE increase of 3 mm or more must be confirmed by CT or CMR against baseline (IIa C)\n- Same modality, method and centre, compared side by side\n- If baseline TTE and CT differ by 3 mm or more, follow with CT or CMR",
+  "sec": "2. How and where to measure",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 4 and section 9.2.2.4",
+  "tag": "number"
+ },
+ {
+  "q": "Define ASI, AHI and cross-sectional area to height ratio. Why is height now preferred to BSA?",
+  "a": "- ASI = diameter / BSA\n- AHI = diameter / height\n- CSA/h = area (cm²) / height (m)\nWeight fluctuates and BSA underestimates risk in overweight patients; EACTS/STS 2024 moved indexing to height alone. Most useful at extremes of height.",
+  "sec": "3. Indexing to body size",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 part 1; EACTS/STS 2024 Rec Table 13 text; ESC 2024 section 9.2.1",
+  "tag": "number"
+ },
+ {
+  "q": "What indexed surgical thresholds does ACC/AHA 2022 give for sporadic aneurysm?",
+  "a": "- Height >1 SD above or below mean: CSA/h 10 cm²/m or more, surgery reasonable (2a C-LD)\n- ASI 3.08 cm/m² or more, or AHI 3.21 cm/m or more: surgery may be reasonable (2b C-LD)\nBoth with experienced surgeons in a Multidisciplinary Aortic Team.",
+  "sec": "3. Indexing to body size",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 section 6.5.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which indexed values does ESC 2024 quote?",
+  "a": "- ASI >22 mm/m² ascending (>16 mm/m² descending) = dilatation\n- AHI >32.1 mm/m: 12% yearly risk of acute aortic events\n- CSA/h 10 cm²/m or more: reduced long-term survival\n- Index to BSA, nomograms or z-scores, especially in small patients (IIa B)",
+  "sec": "3. Indexing to body size",
+  "src": "Cardiac 6 tab; ESC 2024 section 5.4 and Rec Table 3",
+  "tag": "number"
+ },
+ {
+  "q": "Where do the 13 cm²/m and 1.69 m figures come from?",
+  "a": "- At 1.50 m, 50 mm equals a CSA/h of 13 cm²/m, linked to higher event risk; at 1.69 m, 13 cm²/m equals 53 mm (EACTS/STS)\n- At average European height, 10 cm²/m is about 48 mm (men) or 46 mm (women); 13 cm²/m about 54 or 53 mm (ESC)\n- So height under 1.69 m is a risk factor allowing surgery at 50 mm",
+  "sec": "3. Indexing to body size",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Table 12 footnotes; ESC 2024 section 10.2",
+  "tag": "number"
+ },
+ {
+  "q": "Why does ascending aortic length matter, and what cut-off is used?",
+  "a": "- Over 11 cm is a risk factor (EACTS/STS IIa B; ESC 2024)\n- 13 cm or more: nearly 5 times the yearly event rate of under 9 cm (ESC)\n- For predicting dissection, diameter sensitivity is about 4%, length about 28% (EACTS/STS)\n- Older textbook index for short stature: diameter/BSA >2.75 cm/m² (TSRA)",
+  "sec": "3. Indexing to body size",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 13; ESC 2024 section 9.2.5.1; TSRA ch. 78",
+  "tag": "number"
+ },
+ {
+  "q": "How does the Law of Laplace apply to aneurysms, and what is its limit?",
+  "a": "Wall tension is proportional to pressure times radius, divided by wall thickness. EACTS/STS 2024: Laplace probably governs rupture (transmural) but not dissection (intimal delamination), which is why most acute dissections happen below 55 mm.",
+  "sec": "4. Natural history: dissection risk and growth",
+  "src": "TSRA ch. 78; Cardiac 6 tab; EACTS/STS 2024 Rec Table 13 text",
+  "tag": "physiology"
+ },
+ {
+  "q": "At what diameter does the risk of dissection or rupture jump?",
+  "a": "- EACTS/STS 2024: hinge points at 5.25 and 5.75 cm; event risk rises from <1% to 4 to 5% at 52.5 to 53 mm (tubular) and at 50 mm for the root phenotype\n- ESC 2024: >1% at 50 to 54 mm, critical point 52 to 53 mm\n- Older basis (TSRA): risk rises dramatically at 6 cm",
+  "sec": "4. Natural history: dissection risk and growth",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Table 12 text; ESC 2024 section 9.2.5.1; TSRA ch. 77 and 78",
+  "tag": "number"
+ },
+ {
+  "q": "Why are the old diameter thresholds thought to be too high?",
+  "a": "- They came from measurements after dissection; the pre-dissection tubular diameter is 18 to 32% smaller (EACTS/STS) [25 to 30% in ESC 2024]\n- Over 60% of type A dissections without Marfan or BAV arose in a non-dilated aorta (ESC)\n- About 60% of IRAD type A dissections were under 5.5 cm (ACC/AHA)",
+  "sec": "4. Natural history: dissection risk and growth",
+  "src": "Cardiac 6 tab; EACTS/STS 2024; ESC 2024; ACC/AHA 2022 section 6.5.1",
+  "tag": "number"
+ },
+ {
+  "q": "What did the MESA analysis (Paruchuri) show about diameter and dissection?",
+  "a": "Compared with 3.4 cm or less: 89-fold risk at 4.0 to 4.4 cm and about 6,000-fold at 4.5 cm or more. These are relative, not absolute, risks. (The ACC/AHA notes give 6,000 in one section and 6,300 in another.)",
+  "sec": "4. Natural history: dissection risk and growth",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 parts 1 and 6.5.1",
+  "tag": "trial"
+ },
+ {
+  "q": "Give typical growth rates by aetiology.",
+  "a": "TSRA: degenerative 0.1 cm/yr; familial 0.2; Marfan up to 0.3; Loeys-Dietz up to 1.0 cm/yr.\nACC/AHA 2022: Marfan root 0.26 cm/yr; BAV root phenotype 0.06; BAV ascending 0.03; sporadic tricuspid as low as 0.01 cm/yr.\nEACTS/STS 2024: 0.1 to 0.3 mm/yr (TAV), 0.2 to 0.6 mm/yr (BAV).\nConflict: the TSRA degenerative figure is about ten times the guideline figures.",
+  "sec": "4. Natural history: dissection risk and growth",
+  "src": "TSRA ch. 78; Cardiac 6 tab; ACC/AHA 2022 section 6.3; EACTS/STS 2024 Table 12 text",
+  "tag": "number"
+ },
+ {
+  "q": "What is the default threshold for elective root or ascending replacement, tricuspid or bicuspid valve?",
+  "a": "55 mm or more:\n- ESC 2024 I B\n- EACTS/STS 2024 I B\n- ACC/AHA 2022 5.5 cm, 1 B-NR\nSame for tricuspid and bicuspid valves.",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Tables 38 and 68; EACTS/STS 2024 Rec Table 12; ACC/AHA 2022 section 6.5.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is surgery indicated for a symptomatic ascending aneurysm?",
+  "a": "Almost regardless of size once non-aortic causes are excluded:\n- EACTS/STS 2024 IIa C\n- ACC/AHA 2022 1 C-LD\nSevere pain usually means rapid expansion or dissection (TSRA).",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 13; ACC/AHA 2022 section 6.5.1; TSRA ch. 77",
+  "tag": "decision"
+ },
+ {
+  "q": "Threshold for a bicuspid valve with root phenotype?",
+  "a": "50 mm or more, Class I B (ESC 2024, new; EACTS/STS 2024).\nACC/AHA 2022 counts root phenotype as a risk factor: 5.0 to 5.4 cm with a risk factor, 2a B-NR.",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 68; EACTS/STS 2024 Rec Table 12; ACC/AHA 2022 section 6.1.3.2",
+  "tag": "guideline"
+ },
+ {
+  "q": "Threshold for a tricuspid valve with root phenotype at low surgical risk?",
+  "a": "- EACTS/STS 2024: 50 mm or more, IIa B\n- ESC 2024: root phenotype is one risk factor allowing surgery at 50 mm in low-risk patients, IIb B",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 12; ESC 2024 Rec Table 38 and Fig 24; Aorta numbers (k2)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Threshold for the tubular ascending (ascending phenotype) aorta at low surgical risk, and what is \"",
+  "a": "low risk\"?Over 52 mm, tricuspid or bicuspid:\n- ESC 2024 IIa B\n- EACTS/STS 2024 IIa C\nLow risk: predicted mortality under 3%, depending on comorbidity and centre experience. Rationale: event risk rises from <1% to 4 to 5% at 52.5 to 53 mm.",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Tables 38 and 68; EACTS/STS 2024 Rec Table 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "When can a bicuspid ascending phenotype be operated at 50 mm?",
+  "a": "Low surgical risk plus any of (ESC 2024 IIa C; EACTS/STS 2024 IIa C):\n- age under 50; height under 1.69 m (CSA/h >13 cm²/m)\n- ascending length 11 cm or more; growth over 3 mm/yr\n- family history of acute aortic syndrome; coarctation\n- resistant hypertension; concomitant non-aortic-valve surgery; desire for pregnancy (ESC) or shared decision (EACTS/STS)",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 68; EACTS/STS 2024 Rec Table 12",
+  "tag": "decision"
+ },
+ {
+  "q": "When can a tricuspid ascending phenotype be operated at 50 mm?",
+  "a": "Low risk with a risk factor:\n- ESC 2024 IIb B: growth 3 mm/yr or more, resistant hypertension, height under 1.69 m, root phenotype, length over 11 cm, age under 50, desire for pregnancy, coarctation\n- EACTS/STS 2024 IIb C: age under 50, height under 1.69 m, length over 11 cm, growth over 3 mm/yr, refractory hypertension, shared decision",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 38; EACTS/STS 2024 Rec Table 12",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the ACC/AHA 2022 thresholds for bicuspid aortopathy and its risk factors.",
+  "a": "- 5.5 cm or more: 1 B-NR\n- 5.0 to 5.4 cm plus a risk factor: 2a B-NR\n- 5.0 to 5.4 cm, no risk factor, low surgical risk: 2b B-NR\n- CSA/h 10 cm²/m or more: 2a B-NR\nRisk factors (Table 14): family history of dissection, growth 0.3 cm/yr or more, coarctation, root phenotype.",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 section 6.1.3.2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What thresholds does the TSRA ascending aneurysm chapter quote, and why treat them with care?",
+  "a": "From the 2010 American guideline:\n- Sporadic 5.5 cm (I/B); growth >0.5 cm/yr (IIa/B)\n- BAV 5.5 cm, 5.0 cm with risk factors (IIa/B), 5.0 cm low risk with experienced team (IIb/C)\n- Marfan or other CTD 5.0 cm, 4.5 cm with high-risk features\n- Loeys-Dietz 4.2 cm (ch. 78) or 4.0 cm (ch. 77)\n- Concomitant surgery 4.5 cm (IIa/C)\nThey predate ACC/AHA 2022, ESC 2024 and EACTS/STS 2024.",
+  "sec": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "src": "TSRA ch. 77 and 78; Cardiac 6 tab (textbook account)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does a Multidisciplinary Aortic Team change the threshold in ACC/AHA 2022?",
+  "a": "- Sporadic root or ascending: 5.0 cm or more is reasonable with experienced surgeons in a Multidisciplinary Aortic Team (2a B-NR), lowered from 5.5 cm\n- Referral of complex disease to a high-volume centre (at least 30 to 40 aortic procedures a year) is reasonable (2a C-LD)",
+  "sec": "6. Lower thresholds at an expert centre",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 sections 4 and 6.5.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What operative mortality justifies earlier surgery, and what is the volume evidence?",
+  "a": "- Isolated proximal aortic surgery mortality fell from about 3% to under 1.5% (0.25% in high-volume centres) (EACTS/STS)\n- Experienced centres report under 1% (ESC 2024)\n- STS: 2.2% elective vs 17.2% emergency (ACC/AHA)\n- Elective root mortality rises below 30 to 40 cases a year (ACC/AHA; EACTS 2026 repair consensus)",
+  "sec": "6. Lower thresholds at an expert centre",
+  "src": "Cardiac 6 tab; EACTS/STS 2024; ESC 2024; ACC/AHA 2022; Cardiac 4 tab",
+  "tag": "number"
+ },
+ {
+  "q": "What growth rate is a Class I indication below 5.5 cm in ACC/AHA 2022?",
+  "a": "On tomographic imaging: 0.3 cm/yr or more in 2 consecutive years, or 0.5 cm or more in 1 year (1 C-LD). For heritable disease or BAV, 0.3 cm in one year counts as rapid growth.",
+  "sec": "7. Growth-rate triggers",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 section 6.5.1; Cardiac 9 tab",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do the European guidelines use growth rate?",
+  "a": "- Growth over 3 mm/yr is a risk factor allowing surgery at 50 mm in low-risk patients (BAV IIa C; TAV IIb, ESC 2024 IIb B)\n- Growth 3 mm/yr or more triggers 6-monthly imaging (ESC Fig 24)\n- Heritable disease high-risk feature: over 0.3 cm/yr\n- TSRA (older): replace if growth exceeds 0.5 cm/yr",
+  "sec": "7. Growth-rate triggers",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 38 and Fig 24; EACTS/STS 2024 Rec Tables 12 and 16; TSRA ch. 77 and 78",
+  "tag": "guideline"
+ },
+ {
+  "q": "Pitfall: why be cautious about operating on growth alone?",
+  "a": "- True rapid growth is rare: exclude measurement error first (EACTS/STS)\n- Inter-study variability is 2 to 3 mm; growth of 1 to 2 mm/yr is hard to document (ACC/AHA)\n- Measure on gated CT or MRI with centreline technique, same modality and convention, side by side",
+  "sec": "7. Growth-rate triggers",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Table 12 text; ACC/AHA 2022 section 6.5.1; ESC 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "Give the Marfan root thresholds with classes.",
+  "a": "- 50 mm or more: ESC 2024 I B; EACTS/STS 2024 I B; ACC/AHA 2022 1 B-NR\n- 45 mm with high-risk features: EACTS/STS IIa B; ESC IIa C; ACC/AHA 2a B-NR\n- 45 mm, no high-risk features, valve-sparing likely, very low risk, experienced team: EACTS/STS IIb C (ACC/AHA 2b C-LD)\n- Root CSA/h 10 cm²/m or more: ACC/AHA 2a C-LD",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 16; ESC 2024 Rec Table 62; ACC/AHA 2022 section 6.1.2.3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the Marfan high-risk features?",
+  "a": "EACTS/STS 2024 (Table 16 footnote) and ACC/AHA 2022 (Table 10):\n- family history of dissection\n- growth over 0.3 cm/yr\n- diffuse root and ascending dilatation\n- marked vertebral artery tortuosity\nESC 2024: family history of dissection under 50 mm, resistant hypertension (3 or more drugs), growth 3 mm/yr or more in adults.",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab (checked against EACTS/STS p. 37); ACC/AHA 2022 Table 10; ESC 2024 Rec Table 62",
+  "tag": "decision"
+ },
+ {
+  "q": "In Marfan, what do you replace and by which route?",
+  "a": "- Replace the root and the whole ascending aorta (ACC/AHA); hemiarch at elective root surgery lacks supporting data\n- Valve-sparing root replacement when valve anatomy allows and the surgeon has expertise (ESC 2024 I B)\n- Open surgery preferred over endovascular; avoid TEVAR landing in native HTAD aorta\n- Arch, descending or abdominal aneurysm: 50 mm (IIa)",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; ACC/AHA 2022; ESC 2024 Rec Table 62; EACTS/STS 2024 Rec Table 16",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the Loeys-Dietz root thresholds by gene.",
+  "a": "- TGFBR1 or TGFBR2: 45 mm (EACTS/STS I C; ACC/AHA 1 C-LD; ESC root >45 mm IIa C)\n- With high-risk features 40 mm: TGFBR2 IIa, TGFBR1 IIb\n- SMAD3: 45 mm IIa C\n- SMAD2 or TGFB2: 45 mm IIb C\n- TGFB3: 50 mm IIb C\nIntact arch, descending or abdominal aorta 45 mm in TGFBR1/2 or SMAD3: IIb. Older TSRA figure: 4.0 to 4.2 cm.",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 16; ACC/AHA 2022 Table 11; ESC 2024 Fig 42; TSRA ch. 77 and 78",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the Loeys-Dietz high-risk features, and why are thresholds lower?",
+  "a": "- Specific variants (R528H/C in TGFBR2)\n- Women with TGFBR2 and small body size\n- Severe extra-aortic features (craniosynostosis, cleft palate, hypertelorism, bifid uvula, marked tortuosity, widened scars, translucent skin)\n- Family history of dissection, especially young or under 4.5 cm\n- Growth over 0.3 cm/yr\nLDS dissects younger and at smaller diameters; growth up to 1.0 cm/yr (TSRA).",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Table 16 footnote; ACC/AHA 2022; TSRA ch. 78",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the thresholds for non-syndromic HTAD genes.",
+  "a": "EACTS/STS 2024 (ACC/AHA 2022 the same in cm):\n- ACTA2: 45 mm IIa C; 42 mm with high-risk features IIb C\n- PRKG1: 42 mm IIb C; 40 mm with high-risk features IIb C\n- MYLK or MYH11: 45 mm IIb C\nHigh-risk features: family history of type A dissection with no or minimal dilatation; growth over 0.3 cm/yr.",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 17; ACC/AHA 2022 Table 13; ESC 2024 Rec Table 67",
+  "tag": "guideline"
+ },
+ {
+  "q": "Familial thoracic aortic aneurysm with no gene identified: when to operate (ACC/AHA 2022)?",
+  "a": "- Time it by the diameters at which relatives dissected (1 C-LD)\n- No such information and no high-risk features: 5.0 cm (1 C-LD)\n- 4.5 cm with high-risk features or at other cardiac surgery: 2a C-LD\nHigh-risk features: family dissection under 5.0 cm, family sudden death under 50, rapid growth. Familial disease is mostly ascending (80%) and grows about 0.2 cm/yr (TSRA).",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 Table 9; TSRA ch. 78",
+  "tag": "decision"
+ },
+ {
+  "q": "How is vascular Ehlers-Danlos syndrome managed?",
+  "a": "- COL3A1 (type III procollagen); average life expectancy 51\n- No diameter thresholds: rapid growth or dissection are the indications\n- Can dissect or rupture without dilatation\n- Regular aortic and peripheral imaging (I C); celiprolol (IIa B) (ESC 2024)\n- Avoid invasive procedures where possible\n- Pregnancy: ESC 2025 upgraded III C (2018) to I C (121 pregnancies in 43 women, no deaths, dissections or uterine ruptures); exact wording not in the commentary",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 59; Arbustini, EHJ Suppl 2026 (commentary on ESC 2025 pregnancy)",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the Turner syndrome surgical thresholds.",
+  "a": "Age 15 or over:\n- ESC 2024 and EACTS/STS 2024: ASI >23 mm/m², AHI >23 mm/m or z >3.5 with risk factors or planned pregnancy, IIa C; ASI >25 mm/m², AHI >25 mm/m or z >4 without, IIb C\n- ACC/AHA 2022: ASI 2.5 cm/m² or more with risk factors 2a C-LD; without, 2b C-EO\nRisk factors: BAV, coarctation, uncontrolled hypertension, elongated transverse arch (ESC).",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 58; ACC/AHA 2022 section 6.1.2.5",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is the aorta indexed in Turner syndrome?",
+  "a": "Short stature means type A dissection occurs at small absolute diameters.\n- BAV 15 to 30%, coarctation 7 to 18%, ascending dilatation 33% (ACC/AHA)\n- Dissection 85% type A\n- ASI >2.0 cm/m² abnormal; 2.5 cm/m² or more raised risk\n- Under 15: Turner-specific z-score\n- Short and obese: absolute >4.0 cm may predict better than ASI",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 section 6.1.2.5; ESC 2024 section 10.1.2",
+  "tag": "physiology"
+ },
+ {
+  "q": "Who should have genetic testing and family screening?",
+  "a": "- Thoracic aortic disease under 60, family history, aneurysms elsewhere, or syndromic features (EACTS/STS I B)\n- Relatives: Sanger sequencing of the variant only (I C)\n- No variant but HTAD risk factors: image relatives from age 25 or 10 years below the youngest case, every 5 years to 60 (ESC IIa C)\n- \"Sporadic\" can mislead: 1 in 3 first-degree relatives of variant-negative patients also have aortic disease",
+  "sec": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 16; ESC 2024 Rec Table 56",
+  "tag": "guideline"
+ },
+ {
+  "q": "Above what diameter do you replace the root or ascending aorta during aortic valve surgery?",
+  "a": "45 mm or more, low surgical risk:\n- ESC/EACTS 2025 valve guideline IIa C\n- ESC 2024: tricuspid valve IIa B (otherwise 50 mm); bicuspid IIa C\n- EACTS/STS 2024 IIa C\n- ACC/AHA 2022: 4.5 cm, 2a B-NR (tricuspid and bicuspid)\n- TSRA: widespread practice above 4.5 cm",
+  "sec": "9. Concomitant replacement at other cardiac surgery",
+  "src": "Cardiac 4 tab (ESC/EACTS 2025); Cardiac 6 tab; ESC 2024; EACTS/STS 2024; ACC/AHA 2022; TSRA ch. 77",
+  "tag": "guideline"
+ },
+ {
+  "q": "Threshold for concomitant aortic replacement at non-aortic-valve surgery (CABG or mitral)?",
+  "a": "- ESC 2024: 50 mm or more, IIa C\n- EACTS/STS 2024: tricuspid valve 50 mm, IIa C (BAV ascending phenotype 50 mm, IIa C)\n- ACC/AHA 2022: 5.0 cm, 2b C-LD",
+  "sec": "9. Concomitant replacement at other cardiac surgery",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 38; EACTS/STS 2024 Rec Table 12; ACC/AHA 2022 section 6.5.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "When replacing the ascending aorta, when do you also replace the root?",
+  "a": "- Root 45 mm or more: IIa C (EACTS/STS 2024)\n- Lower than 45 mm in young patients, family history of type A dissection or known HTAD: IIb C\n- A root of 45 mm or less in an ascending phenotype should otherwise be left: unreplaced roots grow 0.4 to 0.8 mm/yr and rarely need reoperation",
+  "sec": "9. Concomitant replacement at other cardiac surgery",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Tables 12 and 22",
+  "tag": "decision"
+ },
+ {
+  "q": "When do you add a hemiarch to ascending replacement?",
+  "a": "- EACTS/STS 2024: proximal arch over 45 mm, IIb B\n- ESC 2024: over 50 mm IIa C; over 45 mm in experienced centres IIb C\n- ACC/AHA 2022: disease extending into the proximal arch, 2a C-LD\nHemiarch adds risk when the arch is normal, except in aortopathy where a normal arch will predictably enlarge.",
+  "sec": "9. Concomitant replacement at other cardiac surgery",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 23; ESC 2024 Rec Table 39; ACC/AHA 2022 section 6.5.2",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is the threshold lower when the chest is already open, and what favours adding aortic replacement?",
+  "a": "- Cardiac surgery is itself a risk factor for later dissection; adding ascending repair to AVR does not raise mortality in experienced centres (ACC/AHA)\n- Favour it with long life expectancy, root phenotype, predominant AR, BAV\n- 34% had aortic events after AVR for AR with a 4.0 to 5.0 cm root\n- Older higher-risk AS patients with moderate dilatation may not need it",
+  "sec": "9. Concomitant replacement at other cardiac surgery",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 sections 6.1.3 and 6.5.1",
+  "tag": "decision"
+ },
+ {
+  "q": "Match the lesion to the operation (ESC 2024 Figure 25).",
+  "a": "- STJ dilatation only: supracommissural tube graft\n- STJ and root dilatation: valve-sparing root replacement\n- Annular dilatation: annuloplasty\n- Aortic valve disease: Bentall\nEACTS/STS 2024: supracommissural ascending replacement when root and arch are not dilated, I B.",
+  "sec": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "src": "Cardiac 6 tab; ESC 2024 Fig 25; EACTS/STS 2024 Rec Table 23",
+  "tag": "decision"
+ },
+ {
+  "q": "When is a Bentall indicated and when valve-sparing root replacement? Give classes.",
+  "a": "- Structurally diseased valve: modified Bentall, I B (EACTS/STS)\n- Non-diseased tricuspid valve: VSRR IIa B (EACTS/STS); I B in experienced centres (ESC 2024); young patients I B (ESC/EACTS 2025)\n- Non-diseased bicuspid valve: VSRR IIb B (EACTS/STS)\n- ACC/AHA 2022: valve unsuitable, valved conduit 1 B-NR; suitable, VSRR 2a B-NR",
+  "sec": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 22; ESC 2024; Cardiac 4 tab (ESC/EACTS 2025); ACC/AHA 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare Bentall and valve-sparing root replacement outcomes.",
+  "a": "- Elective Bentall: in-hospital mortality 1 to 2%; 10-year survival 78 to 93%\n- VSRR by experts: 0.3 to 1.5%; fewer valve-related complications\n- ESC/EACTS 2025: VSRR better long-term mortality and morbidity, similar reoperation\n- Marfan VSRR: 7% at least moderate AR at 1 year (ACC/AHA)\n- Not if gross degeneration, calcification or large fenestrations",
+  "sec": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Table 22 text; Cardiac 4 tab; ACC/AHA 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "Reimplantation or remodelling?",
+  "a": "- TSRA: reimplantation (David) is most used, with fewer reinterventions; remodelling (Yacoub) leaves the annulus unsupported\n- EACTS 2026 consensus: equivalent if remodelling has a circumferential annuloplasty; prefer reimplantation for annulus over 25 to 28 mm, Marfan, dissection, weak tissue\n- HTAD: avoid remodelling without annuloplasty (EACTS/STS)\n- Meta-analysis: reintervention 4% vs 7% (P = 0.07); AR grade 2+ 5% vs 8%",
+  "sec": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "src": "TSRA ch. 77; Cardiac 4 tab (EACTS 2026 repair consensus); EACTS/STS 2024 Table 22 text",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the graft sized in a David reimplantation?",
+  "a": "TSRA: Hegar dilator across the outflow tract, add 5 mm (wall) and 6 mm (graft billowing); usually 32 to 38 mm. Leave an 8 mm rim of aorta; tie the three subcommissural sutures first with the dilator across the annulus.\nConflict: EACTS 2026 consensus gives 30 mm as the commonest reimplantation graft (28 mm for remodelling).",
+  "sec": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "src": "TSRA ch. 77; Cardiac 4 tab (EACTS 2026 repair consensus)",
+  "tag": "technique"
+ },
+ {
+  "q": "What antithrombotic therapy follows root surgery?",
+  "a": "- Valve-sparing: aspirin 75 to 100 mg for 3 months if no other OAC indication (IIa C)\n- Mechanical Bentall: lifelong VKA (I B)\n- Biological Bentall: aspirin 75 to 100 mg or VKA for 3 months",
+  "sec": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 38 and section 9.2.5.1",
+  "tag": "drug"
+ },
+ {
+  "q": "How is an unoperated sporadic root or ascending aneurysm followed?",
+  "a": "- TTE at diagnosis; confirm baseline by CT or CMR (I C)\n- Re-image at 6 to 12 months, then yearly if stable\n- Every 6 months if growth 3 mm/yr or more, or near threshold\n- Longer intervals if stable for years, especially non-genetic under 45 mm\n- TSRA: short interval within 6 months, then yearly",
+  "sec": "11. Surveillance",
+  "src": "Cardiac 6 tab; ESC 2024 section 9.2.2.4 and Rec Table 35; TSRA ch. 78",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the ESC 2024 Figure 24 intervals by diameter.",
+  "a": "- 40 to 44 mm (36 to 44 mm women): baseline CT/CMR, TTE at 1 year, then every 2 to 3 years if growth under 3 mm/yr\n- 45 to 49 mm: TTE yearly (6-monthly if growth 3 mm/yr or more)\n- 50 to 52 mm ascending without high-risk features: CT/CMR at 6 months\n- Not operated near threshold: re-image every 6 months",
+  "sec": "11. Surveillance",
+  "src": "Cardiac 6 tab; ESC 2024 Fig 24",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is bicuspid aortopathy imaged?",
+  "a": "- CT or CMR of the whole thoracic aorta at diagnosis, when TTE disagrees, or above 45 mm (I C)\n- TTE surveillance above 40 mm: at 1 year, then every 2 to 3 years if stable (I C)\n- Screen first-degree relatives: root phenotype or isolated AR I C; all BAV IIa B\n- ACC/AHA: lifelong surveillance even after AVR if 4.0 cm or more (1 B-NR)",
+  "sec": "11. Surveillance",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 68; ACC/AHA 2022 section 6.1.3.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are Marfan and Loeys-Dietz patients imaged?",
+  "a": "Marfan (ESC 2024): TTE at least yearly under 45 mm; 6-monthly under 45 mm with risk factors; 6 to 12-monthly at 45 mm or more; CMR/CT of whole aorta plus duplex at first visit and every 3 to 5 years (I C); after root replacement CMR at least every 3 years. ACC/AHA: TTE at diagnosis, 6 months, then yearly.\nLoeys-Dietz: TTE every 6 to 12 months; baseline head-to-pelvis CMR/CT, then every 1 to 3 years (I C).",
+  "sec": "11. Surveillance",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Tables 60 and 65; ACC/AHA 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "What imaging follows root or ascending replacement?",
+  "a": "- TTE before discharge and at 1 month\n- Fully repaired aorta: CT/CMR at 2 years, then every 5 years\n- After open thoracic aortic repair: CT within 1 month, yearly for 2 years, then every 5 years (I B)\n- Echo after every root operation (EACTS/STS, recommended)",
+  "sec": "11. Surveillance",
+  "src": "Cardiac 6 tab; ESC 2024 Fig 25 and follow-up table; EACTS/STS 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What blood pressure target and agents are used in thoracic aneurysm?",
+  "a": "- ESC 2024: systolic 120 to 129 mmHg if tolerated (I A); ACE inhibitor or ARB first line in hypertensive aortic patients (IIa B); beta-blocker and/or ARB reasonable in TAA (data mostly Marfan)\n- ACC/AHA 2022: target 130/80 or lower; beta-blocker to reach target (2a C-LD); ARB as adjunct (2a C-EO)\n- Beta-blockers cut dP/dt and the rate of dilatation (TSRA)",
+  "sec": "12. Medical therapy",
+  "src": "Cardiac 6 tab; ESC 2024 sections 7 and 9.2.4; ACC/AHA 2022 section 6.4.1; TSRA ch. 77",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the evidence and class for beta-blockers and ARBs in Marfan?",
+  "a": "- Beta-blocker or ARB at maximum tolerated dose: I A (ESC 2024; ACC/AHA 2022)\n- Both together: ESC IIa A; ACC/AHA 2a C-LD\n- RCTs: ARB equal to beta-blocker; adding ARB slowed root growth\n- Avoid calcium-channel blockers in Marfan",
+  "sec": "12. Medical therapy",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Table 61; ACC/AHA 2022 section 6.1.2.3",
+  "tag": "drug"
+ },
+ {
+  "q": "What other drug advice applies (statins, fluoroquinolones, vEDS, LDS)?",
+  "a": "- Statins for TAA growth and rupture may be considered: IIb B (ESC 2024)\n- Smoking cessation: I A\n- Fluoroquinolones may be used with a compelling indication and no alternative: IIb B\n- Loeys-Dietz: beta-blocker and/or ARB, 2a C-EO (ACC/AHA)\n- vEDS: celiprolol, IIa B (ESC)\n- Limit isometric exercise; avoid cocaine and stimulants",
+  "sec": "12. Medical therapy",
+  "src": "Cardiac 6 tab; ESC 2024 Rec Tables 37 and 59; ACC/AHA 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "How does aortic disease differ in women?",
+  "a": "- Smaller normal diameters (root upper normal 34 to 36 mm vs 40 mm)\n- TAA is 4 times commoner in men but grows faster in women (0.96 vs 0.45 mm/yr) and degenerative TAA carries 3 times the event risk\n- Height-indexed thresholds may help in women (ACC/AHA)\n- Women with TGFBR2 and small body size are high-risk",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ESC 2024 sections 5.4 and 9.2; ACC/AHA 2022 section 6.5.1",
+  "tag": "physiology"
+ },
+ {
+  "q": "When should a woman with Marfan have root surgery before pregnancy?",
+  "a": "- Over 45 mm: ESC 2025 pregnancy I C (same in ESC 2024; EACTS/STS 45 mm or more I C; ACC/AHA 1 C-LD)\n- 40 to 45 mm with growth over 3 mm a year or family history of dissection: ESC 2025 IIb C (EACTS/STS IIb C; ACC/AHA 2b C-LD)\nDissection risk about 1% at 40 mm or less. mWHO 2.0 lists 40 to 45 mm as moderate and over 45 mm as severe dilatation.",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ESC 2025 pregnancy (De Backer 2025) Rec Table 8, read 3 Dec 2026; EACTS/STS 2024; ACC/AHA 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "Pre-pregnancy aortic surgery thresholds (ESC 2025): bicuspid valve, no variant found, and non-syndromic HTAD?",
+  "a": "- Bicuspid: 50 mm or more I C; 45 mm or more with root phenotype or family history IIa C (ACC/AHA 5.0 cm, 1 C-EO)\n- No variant found: 50 mm or more I C; 45 mm or more with risk factors IIa C (ACC/AHA 5.0 cm)\n- Non-syndromic HTAD (ACTA2, MYH11, PRKG1, MYLK): 45 mm or more I C; 40 to 44 mm IIb C (ACC/AHA 4.5 cm, 1 C-EO)",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ESC 2025 pregnancy (De Backer 2025) Rec Table 8, read 3 Dec 2026; ACC/AHA 2022 Table 34",
+  "tag": "number"
+ },
+ {
+  "q": "Pre-pregnancy aortic surgery thresholds (ESC 2025): Loeys-Dietz, Turner and vascular Ehlers-Danlos?",
+  "a": "- Loeys-Dietz TGFBR1/2: 45 mm or more I C; 40 mm or more IIb C\n- TGFB2/3, SMAD2/3: 45 mm or more IIa C\n- (ACC/AHA: TGFBR1, TGFBR2, SMAD3 4.0 cm 2b; TGFB2/3 4.5 cm 2a)\n- Turner: discuss at ASI 25 mm/m² or more, no class given (ACC/AHA ASI 2.5 cm/m², 1 C-LD)\n- vEDS: no diameter threshold; counsel on very high risk (I C)",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ESC 2025 pregnancy (De Backer 2025) Rec Table 8, read 3 Dec 2026; ACC/AHA 2022 Table 34",
+  "tag": "number"
+ },
+ {
+  "q": "How should a woman with aortopathy deliver?",
+  "a": "ESC 2025 pregnancy guideline:\n- Under 40 mm: vaginal (I C)\n- 40 to 45 mm: vaginal with epidural, expedited second stage (IIa C); caesarean may be considered (IIb C)\n- 45 mm or more: consider caesarean (IIa C)\n- Dissection: consider caesarean (IIa C; EACTS/STS 2024 I C)\n- vEDS: caesarean at 37 weeks (I C)\n- No ergometrine (III C)\n- Class III/IV aortic disease: centre with cardiac surgery on site (I C)",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ESC 2025 pregnancy (De Backer 2025) Rec Table 8, read 3 Dec 2026; EACTS/STS 2024 Rec Table 33",
+  "tag": "decision"
+ },
+ {
+  "q": "How is acute type A dissection managed in pregnancy?",
+  "a": "- First or second trimester: urgent aortic repair with fetal monitoring (I C)\n- Third trimester: urgent caesarean, then immediate aortic surgery (I C)\n- Under 26 weeks: operate accepting fetal loss; over 28 weeks: deliver first\n- Type B: medical therapy unless complicated (I C)\nRisk peaks in the third trimester to 12 weeks postpartum.",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 33; ACC/AHA 2022 section 8.4",
+  "tag": "decision"
+ },
+ {
+  "q": "Which drugs are used and avoided for aortopathy in pregnancy?",
+  "a": "- Beta-blocker through pregnancy and postpartum in Marfan and HTAD (ESC 2025 I C, was IIa C in 2018; ACC/AHA 1 C-EO); labetalol suggested; celiprolol in vEDS (I C)\n- ARBs and ACE inhibitors contraindicated (ESC III B)\n- ESC 2025: ACE-I, ARB, ARNI, MRA, ivabradine, SGLT2i not recommended (III C); ergometrine after delivery III C",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ESC 2024; ACC/AHA 2022; ESC 2025 pregnancy (De Backer 2025) Rec Table 8, read 3 Dec 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "How should the aorta be imaged during pregnancy in aortopathy?",
+  "a": "- Echo: mWHO 2.0 class II and II–III once at 20 to 30 weeks and at 6 months postpartum; class III and IV every 4 to 12 weeks until 6 months postpartum (ESC 2025 I C; ACC/AHA each trimester, 1 C-LD)\n- Arch or distal aorta: MRI without gadolinium in preference to CT\n- Ionising imaging as low as reasonably achievable, ideally fetal dose **under 50 mGy** (ESC 2025 I C)\n- Never withhold imaging for suspected dissection",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 6 tab; ACC/AHA 2022; ESC 2025 pregnancy (De Backer 2025) Rec Table 8, read 3 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "A woman with a mechanical valve plans pregnancy: what warfarin dose counts as low, and what is the ESC 2025 first-trimester scheme?",
+  "a": "- Low dose: warfarin **5 mg a day or less** (acenocoumarol 2 mg, phenprocoumon 3 mg)\n- Low dose holds the INR: continue VKA through the first trimester, or LMWH twice daily\n- High dose needed: LMWH twice daily to week 12, peak anti-Xa **1.0 to 1.2 U/mL**; VKA again from week 13 by shared decision (staying on LMWH IIb C)\n- Bioprosthesis preferred in young women contemplating pregnancy (I B)",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 4 tab; ESC 2025 pregnancy guideline, Table 10 and Rec Tables 3 and 19, read 3 Dec 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "Mechanical valve in pregnancy: how is anticoagulation managed from 36 weeks to delivery (ESC 2025), and what is not recommended?",
+  "a": "- Stop VKA at **36 weeks**: LMWH or UFH (I C)\n- UFH from 36 hours before delivery, stopped **4 to 6 hours** before\n- Labour on VKA or within 2 weeks of it: caesarean (I C)\n- LMWH without anti-Xa monitoring, and DOACs: III C",
+  "sec": "13. Women and pregnancy",
+  "src": "Cardiac 4 tab; ESC 2025 pregnancy guideline, Table 10 and Rec Tables 3 and 19, read 3 Dec 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "Pitfall: gated CT shows sinuses 49 mm, tubular aorta 39 mm and moderate AR. Why not a tubular graft?",
+  "a": "This is a root phenotype, not a 49 mm ascending aneurysm. A supracoronary tube leaves the diseased sinuses and the mechanism of the AR. Root phenotype has a lower threshold (BAV 50 mm, I B).",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab (FRCS Atlas worked case)",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: an old non-gated CT said 45 mm; today's gated CT says 47 mm. How do you decide whether it has grown?",
+  "a": "Growth is not proven. Re-measure the old images in the same plane and convention. An oblique axial cut can mimic growth, and inter-study variability is 2 to 3 mm. Do not mix EACTS/STS outer-edge and ESC inner-edge measurements.",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab (FRCS Atlas worked case; measuring section); Cardiac 9 tab",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: a 46 mm Marfan root. \"It is below 55 mm, so watch it.\" What is wrong?",
+  "a": "The 55 mm threshold is for sporadic disease. Marfan: 50 mm (I), 45 mm with high-risk features (IIa), and before pregnancy over 45 mm (I). Loeys-Dietz TGFBR1/2: 45 mm (40 mm with high-risk features). Avoid TEVAR in native HTAD aorta.",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 16; ESC 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: what happens to the aorta after AVR alone in bicuspid aortopathy?",
+  "a": "AVR alone does not deal with it. Follow the aorta for life after AVR if it is 4.0 cm or more (ACC/AHA 1 B-NR). After isolated AVR for BAV, 15-year freedom from aortic events was 85% with baseline dilatation vs 93% without. Replace at AVR if 45 mm or more.",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab; ACC/AHA 2022 section 6.1.3",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: what aortic risk remains in Marfan after root replacement?",
+  "a": "The risk is not gone. Type B dissection now exceeds type A in Marfan, often below thresholds and after root replacement. Distal dissection risk persists in pregnancy. Image the remaining aorta (CMR at least every 3 years, ESC).",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab; ESC 2024 section 10.1.3; ACC/AHA 2022",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: \"The cusps look perfect for valve-sparing, so let's operate on this 44 mm root.\" How do you respond?",
+  "a": "Keep three decisions separate: is repair indicated, how much aorta to replace, can the valve be kept. Favourable valve-sparing anatomy does not justify operating on a small low-risk root. Consent for the fallback (composite graft) and agree beforehand what converts the plan.",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab (FRCS Atlas draft, not checked against a primary source)",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: new regional wall motion abnormality after reimplantation, valve competent. What do you think of?",
+  "a": "Coronary button distortion or compromised coronary inflow. A competent valve does not clear the coronary reconstruction.",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab (FRCS Atlas worked case)",
+  "tag": "viva"
+ },
+ {
+  "q": "Pitfall: \"Diameter is a good predictor of type A dissection.\" What is wrong with this?",
+  "a": "It has good specificity but poor sensitivity (about **4%**). Most type A dissections occur below 55 mm, and over 60% of non-Marfan, non-BAV cases arose in an undilated aorta. Weigh length, phenotype, height, family history, genetics, growth and aortic pain.",
+  "sec": "14. Viva pitfalls",
+  "src": "Cardiac 6 tab; EACTS/STS 2024 Rec Table 13 text; ESC 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "What is PEARS, who devised it, and how is it made?",
+  "a": "Personalised external aortic root support: a custom mesh sleeve round root and ascending aorta; valve, sinuses and coronaries stay native.\n- Devised by Tal Golesworthy (engineer with Marfan) with Treasure and Pepper; first implanted by Pepper at the Royal Brompton, May 2004 (in Golesworthy)\n- CT, CAD model, 3D-printed former; sleeve knitted from polyethylene terephthalate, 0.7 mm pores\n- Made to order, so not for emergencies or dissection",
+  "sec": "15. PEARS and the supported Ross",
+  "src": "Cardiac 4 tab, PEARS part 1 (Treasure 2014 Heart; Pepper 2020 Br J Cardiol; Kougioumtzoglou 2025 JTCVS)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the PEARS operation in steps. What is the dangerous step?",
+  "a": "- Sternotomy, pump primed, usually no bypass and no heparin\n- Systolic pressure kept low (about 80 mmHg or less) while dissecting\n- Free the root from PA, RVOT, RA and LA down to the aortoventricular junction, beyond the brachiocephalic artery above\n- Free the left main completely: the most important step (left main injury caused the one early perioperative death)\n- Cut coronary openings, pass tongues of mesh beneath the coronaries, reclose the seam\n- TOE: coronary flow and regional wall motion",
+  "sec": "15. PEARS and the supported Ross",
+  "src": "Cardiac 4 tab, PEARS part 1 (El-Gamel and Austin, CTSNet 2022; Pepper 2020)",
+  "tag": "technique"
+ },
+ {
+  "q": "Who is suitable for PEARS, and who is not?",
+  "a": "Suitable: Marfan or other heritable aortopathy, or bicuspid aortopathy, with a modestly dilated root (early series 40 to 50 mm; Dutch centres up to 5 mm above the guideline threshold) and a competent valve.\nNot suitable: more than mild or asymmetric AR, low or aberrant coronary origins, acute dissection, emergencies; poor results after truncus repair.",
+  "sec": "15. PEARS and the supported Ross",
+  "src": "Cardiac 4 tab, PEARS part 1 (Treasure 2014; Pepper 2020; Kougioumtzoglou 2025)",
+  "tag": "decision"
+ },
+ {
+  "q": "What do NICE and the 2024 European aortic guidelines say about PEARS?",
+  "a": "- NICE HTG623 (published 2022 as IPG724; replaced IPG394): special arrangements for governance, consent and audit; MDT selection; specialist centres; registry encouraged\n- 2024 ESC and 2024 EACTS/STS aortic guidelines: no mention of PEARS or external root support (full texts searched)",
+  "sec": "15. PEARS and the supported Ross",
+  "src": "Cardiac 4 and Cardiac 6 tabs (NICE HTG623; ESC 2024 and EACTS/STS 2024 full texts)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the \"Pers-Ross\" (Ross-PEARS), and what is the evidence for it?",
+  "a": "Free-standing root Ross with a PEARS sleeve (made from CT of the pulmonary trunk) round autograft and ascending aorta, fitted at the Ross.\n- Redondo and Austin 2024 (abstract): 50 patients, mean age 30 (youngest 9), no deaths, 2 later AVR, dimensions stable at mean 17 months\n- Dutch 2025: 21 cases; one reoperation for RCA compression, one pseudoaneurysm at an uncovered spot\n- No randomised or matched comparison; not in EACTS 2026 Ross consensus",
+  "sec": "15. PEARS and the supported Ross",
+  "src": "Cardiac 4 tab, PEARS part 2 (Redondo and Austin 2024, abstract; Kougioumtzoglou 2025)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the objections to PEARS on the Ross autograft, especially in children.",
+  "a": "- A permanent sleeve cannot grow; no published growth data (absorbable support such as PDS STJ banding is the alternative explored)\n- Follow-up under 2 years; no control group; data collected on manufacturer forms\n- Sheep work: medial thinning and smooth muscle atrophy under the mesh (stress-shielding)\n- Autograft shape is hard to predict from preoperative CT\n- Coronary compression; dilatation of any uncovered part",
+  "sec": "15. PEARS and the supported Ross",
+  "src": "Cardiac 4 tab, PEARS part 2 (Van Hoof 2022 Front Cardiovasc Med; Vanderveken sheep study; Kougioumtzoglou 2025)",
+  "tag": "complication"
+ }
+]

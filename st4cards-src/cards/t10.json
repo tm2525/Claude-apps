@@ -1,0 +1,408 @@
+[
+ {
+  "q": "Describe a systematic approach to reading a chest film before lung resection.",
+  "a": "- Airway, bones, cardiac outline, diaphragm, effusions, lung fields, mediastinum, lines and drains\n- Lesions **hide** behind the heart, great vessels and spine",
+  "sec": "Reading thoracic imaging",
+  "src": "AATS TSRA Primer, thoracic (Fong A.)",
+  "tag": "viva"
+ },
+ {
+  "q": "What do you look for on CT of a lung lesion, and when is contrast or MRI needed?",
+  "a": "- Size and site; solid or ground-glass; smooth or spiculated; other nodules; effusion; liver and adrenals\n- Usually **without contrast** unless vessels or soft tissue are in question\n- **MRI** for superior sulcus tumours",
+  "sec": "Reading thoracic imaging",
+  "src": "AATS TSRA Primer, thoracic (Fong A.)",
+  "tag": "decision"
+ },
+ {
+  "q": "What mediastinal node size on CT usually justifies sampling before resection, and what does PET-CT add?",
+  "a": "- Nodes over **1 cm short axis** usually justify sampling before resection\n- PET-CT: mediastinal and distant disease; **fewer futile operations**\n- Relation of lesion to bronchus and PA decides lobectomy, sleeve, bilobectomy or pneumonectomy for a clear margin",
+  "sec": "Reading thoracic imaging",
+  "src": "AATS TSRA Primer, thoracic (Fong A.)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications for rigid rather than flexible bronchoscopy?",
+  "a": "Rigid secures the airway:\n- Foreign body\n- Obstructing tumour\n- Massive haemoptysis\n- Stenting\n- Dilating a stricture",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the bronchoscopic anatomy of the right bronchial tree.",
+  "a": "- Upper lobe orifice **high on the lateral wall**\n- Then bronchus intermedius\n- Middle lobe **anteromedially**, with the superior segment of the lower lobe just beyond it **posteriorly**",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the bronchoscopic anatomy of the left main bronchus.",
+  "a": "- Longer and more oblique than the right\n- Divides into upper lobe (with lingula) and lower lobe\n- Lower lobe: superior segment first, basal segments beyond",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is bronchoalveolar lavage performed?",
+  "a": "- **30 to 50 mL** saline\n- Wedged at **subsegmental** level\n- Preferably **lingula or middle lobe**",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the technique of rigid bronchoscopy, including the FiO2 limit for laser.",
+  "a": "- Lift the epiglottis with the bevel, rotate through the cords\n- Turn the head towards the side examined\n- Inspired oxygen **40% or less** during laser or diathermy",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "In what order are nodal stations sampled at EBUS, and how many passes per station?",
+  "a": "- Linear probe, real-time needle sampling\n- Order: **11R, 10R, 7, 4R, 2R**, then **11L, 10L, 4L, 2L**\n- Fresh needle when changing sides\n- About **10 passes** a station",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "List the complications of flexible and of rigid bronchoscopy.",
+  "a": "- Flexible: hypoxia, pneumothorax\n- Rigid: teeth, larynx, perforation, pneumomediastinum, **airway fire**",
+  "sec": "Bronchoscopy",
+  "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the sensitivity and specificity of cervical mediastinoscopy, and which stations can it reach?",
+  "a": "- Sensitivity about **80%**, specificity **100%** for staging\n- Reaches **2R, 2L, 4R, 4L, 3 and 7**\n- **Not 5 and 6**",
+  "sec": "Cervical mediastinoscopy",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the contraindications to cervical mediastinoscopy?",
+  "a": "- **Previous tracheostomy**: absolute\n- Caution: previous mediastinoscopy, severe arch atheroma, prior stroke\n- Previous sternotomy is usually **no bar**",
+  "sec": "Cervical mediastinoscopy",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the steps of cervical mediastinoscopy.",
+  "a": "- Transverse incision above the notch; split the straps\n- Open the pretracheal fascia; finger dissection down the trachea\n- Identify carina and main bronchi\n- Sample **at least three stations**, usually **4R first**\n- Confirm it is a node before biting",
+  "sec": "Cervical mediastinoscopy",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which structures are at risk at mediastinoscopy?",
+  "a": "- Innominate artery\n- Azygos vein\n- SVC\n- Right pulmonary artery\n- Oesophagus below station 7\n- **Left recurrent nerve at 4L**",
+  "sec": "Cervical mediastinoscopy",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you manage bleeding at mediastinoscopy, by source?",
+  "a": "- First: **pack and wait**; no blind diathermy\n- Innominate artery: finger pressure and **sternotomy**\n- Pulmonary artery: pack and emergency sternotomy with **bypass available**\n- Azygos: **right thoracotomy**",
+  "sec": "Cervical mediastinoscopy",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "complication"
+ },
+ {
+  "q": "What work-up and set-up are needed for VATS lobectomy?",
+  "a": "- CT with contrast if vessels involved; bronchoscopy for endobronchial extent\n- Doubtful reserve: exercise testing, consider segmentectomy\n- DLT or blocker; ventilated-lung tidal volume about **300 mL**; lateral; drape for a thoracotomy\n- Camera **8th space**; utility incision **5th space, anterior axillary line**",
+  "sec": "VATS lobectomy",
+  "src": "AATS TSRA Primer, thoracic (Dolan DP, revising Wei B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the order of division for VATS right upper and right middle lobectomy.",
+  "a": "- Right upper: vein, truncus anterior, bronchus, posterior ascending artery, fissure\n- Right middle: vein, bronchus, artery, fissures",
+  "sec": "VATS lobectomy",
+  "src": "AATS TSRA Primer, thoracic (Dolan DP, revising Wei B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the order of division for VATS left upper lobectomy and for lower lobectomy.",
+  "a": "- Left upper: **confirm the inferior vein exists**; superior vein, bronchus, anterior then apicoposterior and lingular arteries, fissure\n- Lower lobes: **confirm the superior vein**; inferior vein, bronchus, artery (protect lingular or middle lobe branch), fissure",
+  "sec": "VATS lobectomy",
+  "src": "AATS TSRA Primer, thoracic (Dolan DP, revising Wei B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pitfalls of VATS lobectomy, and what do you check after a right upper lobectomy?",
+  "a": "- Traction on arterial branches\n- Common pulmonary vein mistaken for one lobe's vein\n- Missing the superior segmental artery\n- Diathermy near the left recurrent nerve in the AP window\n- After RUL: check the **middle lobe for torsion**\n- Rapid bleeding: tamponade with a sponge stick while opening",
+  "sec": "VATS lobectomy",
+  "src": "AATS TSRA Primer, thoracic (Dolan DP, revising Wei B.)",
+  "tag": "complication"
+ },
+ {
+  "q": "What fitness criteria for pneumonectomy does the TSRA chapter give, and how does NICE NG122 differ?",
+  "a": "- FEV1 over **2 L** predicts tolerance\n- ppoFEV1 under **40%** or under **800 mL** precludes it\n- Quantitative perfusion scan; stress echo for ischaemia and pulmonary hypertension\n- NICE NG122 uses **30%** and accepts higher risk with consent",
+  "sec": "Pneumonectomy",
+  "src": "AATS TSRA Primer, thoracic (Haney J.)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the steps of pneumonectomy and the side-specific points.",
+  "a": "- Posterolateral thoracotomy; inferior ligament; keep phrenic\n- Veins, then artery, then bronchus **flush with the carina** with frozen section\n- Right: azygos may be divided; shorter bronchus; **higher fistula risk**, cover the stump\n- Left: artery tethered by ligamentum with recurrent nerve beside it; close pericardial defect to prevent herniation",
+  "sec": "Pneumonectomy",
+  "src": "AATS TSRA Primer, thoracic (Haney J.)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a patient managed after pneumonectomy, and what are the complications?",
+  "a": "- Stump cover: intercostal muscle, pericardial fat or azygos\n- **No suction** on the drain; fluids about **10 mL/kg** in theatre and **1.5 L** in first 24 h\n- BPF typically **days 8 to 12**: early cases reoperated with vascularised cover\n- Post-pneumonectomy pulmonary oedema, commoner on the **right**\n- Late post-pneumonectomy syndrome from mediastinal shift",
+  "sec": "Pneumonectomy",
+  "src": "AATS TSRA Primer, thoracic (Haney J.)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the indications to operate for bleeding after chest trauma?",
+  "a": "- **1000 to 1500 mL** on inserting the drain\n- Over **200 mL an hour for 2 to 4 hours**\n- Continuing transfusion need\n- Cardiac injury: pericardial fluid on ultrasound after penetrating chest or upper abdominal injury",
+  "sec": "Thoracic trauma",
+  "src": "AATS TSRA Primer, thoracic (Yilmaz O.)",
+  "tag": "number"
+ },
+ {
+  "q": "Which structures does each trauma incision reach (left and right thoracotomy, sternotomy, supraclavicular)?",
+  "a": "- Left thoracotomy: lung, hilum, diaphragm, distal oesophagus, descending aorta; third space reaches **proximal** left subclavian\n- Right thoracotomy: proximal oesophagus, intrathoracic trachea, SVC, azygos\n- Sternotomy: heart, ascending aorta, arch and great vessels; poor access elsewhere\n- Supraclavicular: **distal** left subclavian\n- (Corrected 29 Nov 2026; older line had them reversed)",
+  "sec": "Thoracic trauma",
+  "src": "AATS TSRA Primer, thoracic (Yilmaz O.); corrected 29 Nov 2026 from TSRA ch. 115",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the steps of an emergency department thoracotomy?",
+  "a": "For the patient in extremis:\n- Anterior incision extendable to **clamshell**\n- Open pericardium, control a cardiac wound, internal massage\n- **Clamp the hilum** for major lung bleeding or air embolism\n- Clamp the descending aorta",
+  "sec": "Thoracic trauma",
+  "src": "AATS TSRA Primer, thoracic (Yilmaz O.)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key points for trauma chest drains and massive haemoptysis?",
+  "a": "- Drains: **not below the 5th space**; confirm you are in the pleura; large tube for blood\n- Haemoptysis: secure the airway, **bleeding side down**, consider bronchial artery embolisation",
+  "sec": "Thoracic trauma",
+  "src": "AATS TSRA Primer, thoracic (Yilmaz O.)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the referral criteria for lung transplantation?",
+  "a": "- FEV1 under **25%** predicted\n- Fibrosis with FVC under **80%**\n- Class III or IV symptoms\n- Rapid progression\n- BODE over **5** in COPD",
+  "sec": "Lung transplantation",
+  "src": "AATS TSRA Primer, thoracic (Chen L, Barron J.)",
+  "tag": "number"
+ },
+ {
+  "q": "What donor lung criteria and procurement doses does the TSRA lung transplant chapter give?",
+  "a": "- PaO2 over **300** on 100% oxygen\n- Ventilate at **6 to 8 mL/kg**; CVP under **10**\n- Ischaemic time about **6 to 8 hours**\n- Heparin **300 units/kg** and Perfadex **60 mL/kg** at procurement",
+  "sec": "Lung transplantation",
+  "src": "AATS TSRA Primer, thoracic (Chen L, Barron J.)",
+  "tag": "number"
+ },
+ {
+  "q": "When is a single rather than double lung transplant chosen?",
+  "a": "- Double: cystic fibrosis, bronchiectasis, pulmonary hypertension; COPD **under 60**\n- Single: COPD or fibrosis **over 60** without pulmonary hypertension; transplant the **worse side** on perfusion scan",
+  "sec": "Lung transplantation",
+  "src": "AATS TSRA Primer, thoracic (Chen L, Barron J.)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the incisions, anastomotic order and reperfusion in lung transplantation.",
+  "a": "- Single: anterolateral thoracotomy, **4th space**. Double: sequential thoracotomies or clamshell; sternotomy with a cardiac procedure\n- Anastomoses: **bronchus, then PA, then LA cuff**\n- De-air through the atrial suture line before tying; release the arterial clamp **slowly over minutes**",
+  "sec": "Lung transplantation",
+  "src": "AATS TSRA Primer, thoracic (Chen L, Barron J.)",
+  "tag": "technique"
+ },
+ {
+  "q": "When is mechanical support needed in lung transplantation, and what are the main complications?",
+  "a": "- ECMO increasingly preferred over bypass\n- Needed with mean PA pressure over **35 mmHg** or poor tolerance of single-lung ventilation\n- PGD in **10 to 30%** within **72 hours**; rejection; infection; bronchial ischaemia; chronic allograft dysfunction\n- Note: ISHLT consensus on perioperative ECLS (Jan 2026) not yet read",
+  "sec": "Lung transplantation",
+  "src": "AATS TSRA Primer, thoracic (Chen L, Barron J.)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you position for and open a posterolateral thoracotomy?",
+  "a": "- Lateral, hips at the break, table flexed; pad axilla and arms, protect ulnar nerve; confirm correct side\n- Space: **4th or 5th** for lung; **5th or 6th** for oesophagogastrectomy; lower for the hiatus\n- Divide latissimus; **spare serratus**\n- Harvest any intercostal flap before spreading; cut along the **top of the lower rib**; open retractor slowly; shingle a rib",
+  "sec": "Thoracotomy",
+  "src": "AATS TSRA Primer, thoracic (Klapper J.)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a thoracotomy closed, and what are the pitfalls?",
+  "a": "- Two or three pericostal sutures **avoiding the bundle**; reinflate under vision; close in layers\n- Pitfalls: wrong side, brachial plexus or ulnar injury, rib fracture, chronic pain from a trapped intercostal nerve",
+  "sec": "Thoracotomy",
+  "src": "AATS TSRA Primer, thoracic (Klapper J.)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the ideal donor criteria for lung procurement?",
+  "a": "- Under **55 years**; under **20 pack-years**\n- P/F ratio over **400** on 100% oxygen with PEEP **5 to 8**\n- Clear imaging and bronchoscopy\n- Ventilate at 6 to 8 mL/kg; CVP under **10 mmHg**",
+  "sec": "Lung procurement",
+  "src": "AATS TSRA Primer, thoracic (Miller CL, revising Whitson B.)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the steps of lung procurement with doses and flush volumes.",
+  "a": "- Bronchoscopy; sternotomy; open both pleurae, recruit at **30 cmH2O**\n- Isolate cavae, aorta, trachea; heparin **400 units/kg**\n- PA cannula; prostaglandin E1 **500 micrograms**; vent the left heart; clamp\n- Antegrade flush about **3 L** (50 to 70 mL/kg) with ice slush\n- Retrograde flush about **250 mL** down each pulmonary vein",
+  "sec": "Lung procurement",
+  "src": "AATS TSRA Primer, thoracic (Miller CL, revising Whitson B.)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the trachea divided and the lung packed at procurement, and what are the pitfalls?",
+  "a": "- Inflate to **12 to 15 cmH2O**, double staple, divide\n- Each lung in cold preservation fluid, air out, **triple-bagged** on ice\n- Pitfalls: injury to right inferior pulmonary vein or right PA; cannula slipping into one branch so one lung is poorly flushed",
+  "sec": "Lung procurement",
+  "src": "AATS TSRA Primer, thoracic (Miller CL, revising Whitson B.)",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the right chest stage of oesophagectomy.",
+  "a": "- Divide inferior ligament; open pleura along oesophagus\n- Subcarinal nodes en bloc, little energy near the airway\n- Divide azygos; divide vagus **close to the oesophagus** to protect the recurrent nerve\n- Clip aortic branches and lymphatics; keep thoracic duct unless radical node dissection\n- Divide oesophagus above the azygos; frozen section of both margins",
+  "sec": "Oesophagectomy: chest and neck stages",
+  "src": "AATS TSRA Primer, thoracic (Dolan DP.)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the conduit placed in the chest, and how is the left neck dissected in oesophagectomy?",
+  "a": "- Conduit: straight, staple line facing the patient's **right**, no twist, no tension; drain beside the anastomosis\n- Neck: incision along front of sternocleidomastoid; retract straps; divide middle thyroid vein and omohyoid if needed; dissect behind oesophagus onto spine; sling\n- **No metal retractor** against trachea; no diathermy near left recurrent nerve",
+  "sec": "Oesophagectomy: chest and neck stages",
+  "src": "AATS TSRA Primer, thoracic (Dolan DP.)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you recognise and treat an anastomotic leak after oesophagectomy, neck versus chest?",
+  "a": "- Neck: redness, swelling, discharge: **open and pack** the wound\n- Chest: bile in drain, effusion, fever: drain and wash out, repair or endoscopic treatment for a small defect\n- Confirm by endoscopy or contrast",
+  "sec": "Complications of oesophagectomy",
+  "src": "AATS TSRA Primer, thoracic (Pillai S.)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is conduit necrosis after oesophagectomy recognised and managed?",
+  "a": "- Foul drainage, pain, sepsis: **urgent endoscopy**\n- Take down the conduit, **cervical oesophagostomy** and feeding access\n- Reconstruct at **3 to 6 months**",
+  "sec": "Complications of oesophagectomy",
+  "src": "AATS TSRA Primer, thoracic (Pillai S.)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is a chyle leak after oesophagectomy diagnosed and when is the duct ligated?",
+  "a": "- Milky drainage rising with feeds; triglyceride over **110 mg/dL** (about 1.2 mmol/L)\n- Medium-chain feeds or PN, octreotide\n- Ligate if over **1 L/day for 5 days**, or over **1.5 L/day**\n- Under **20%** close without surgery",
+  "sec": "Complications of oesophagectomy",
+  "src": "AATS TSRA Primer, thoracic (Pillai S.)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the other complications of oesophagectomy (nerve, airway, stricture, emptying) and their treatment?",
+  "a": "- Recurrent nerve palsy: hoarseness, aspiration; about **ten times** the pulmonary complications; medialise the cord\n- Airway injury: repair at the time; late fistula to conduit shows as coughing on swallowing\n- Stricture: dilate; late stricture needs recurrence excluded\n- Delayed emptying **10 to 50%**: prokinetics, pyloric dilatation or botulinum toxin",
+  "sec": "Complications of oesophagectomy",
+  "src": "AATS TSRA Primer, thoracic (Pillai S.)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is oesophageal perforation diagnosed?",
+  "a": "- Causes: mostly instrumentation; Boerhaave; foreign body; trauma. Cervical tears lie just above cricopharyngeus\n- Chest film, then **water-soluble swallow**, then **thin barium** if negative and suspicion remains (fluoroscopy misses at least **20%**)\n- CT and endoscopy to localise",
+  "sec": "Oesophageal perforation",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "decision"
+ },
+ {
+  "q": "When can a thoracic oesophageal perforation be managed non-operatively?",
+  "a": "- Source control is the rule\n- Non-operative only for a **contained** leak draining back into the oesophagus, **stable** patient, **no distal obstruction**\n- Re-image every **48 to 72 hours**\n- Cervical: drain the retro-oesophageal space; repair optional; most heal",
+  "sec": "Oesophageal perforation",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you repair a thoracic oesophageal perforation, and from which side?",
+  "a": "- Right chest for upper and middle thirds; **left for lower third**\n- Debride; extend muscle tear to show the whole mucosal tear; close in **two layers**\n- Buttress with vascularised tissue (intercostal muscle, pleura, fundus); decorticate; wide drainage; NG tube and jejunostomy\n- Can still succeed at **24 to 48 hours**; a stent is an adjunct to drainage, not a replacement",
+  "sec": "Oesophageal perforation",
+  "src": "AATS TSRA Primer, thoracic (Kanyongo R.)",
+  "tag": "technique"
+ },
+ {
+  "q": "What work-up precedes fundoplication, and what are the operative steps?",
+  "a": "- Endoscopy, pH study, manometry and barium swallow in **everyone**\n- Open gastrohepatic ligament (look for aberrant left hepatic artery)\n- Dissect both crura keeping the vagi; retro-oesophageal window; divide upper short gastrics\n- **2 to 3 cm** of oesophagus in the abdomen; close the crura; wrap over a bougie",
+  "sec": "Fundoplication",
+  "src": "AATS TSRA Primer, thoracic (Ramji S.)",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare the Nissen, Toupet, Dor and Belsey fundoplications.",
+  "a": "- Nissen: **360°**, about 2 cm long, loose, over a **54 to 60 Fr** bougie\n- Toupet: **270° posterior**, for poor motility\n- Dor: **180° anterior**, usually with a myotomy\n- Belsey: transthoracic **240°** wrap\n- After: dysphagia commonest; investigate if beyond **12 weeks**; gas bloat, slipped or herniated wrap",
+  "sec": "Fundoplication",
+  "src": "AATS TSRA Primer, thoracic (Ramji S.)",
+  "tag": "classification"
+ },
+ {
+  "q": "Compare Morgagni and Bochdalek hernias.",
+  "a": "- Morgagni: **anterior**, usually right, often incidental; repair through the abdomen\n- Bochdalek: **posterolateral**, usually left; neonatal respiratory failure from lung hypoplasia; stabilise first, repair later; about **20% mortality**",
+  "sec": "Diaphragmatic and hiatal hernias",
+  "src": "AATS TSRA Primer, thoracic (Lassaletta A, Odell D.)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are hiatal hernias classified and when is each repaired?",
+  "a": "- Type I: sliding: repair **only for symptoms**\n- Types II to IV: para-oesophageal: repair **electively**; type IV contains other organs\n- Emergency: gastric volvulus: pain, retching without vomiting, and a tube that will not pass",
+  "sec": "Diaphragmatic and hiatal hernias",
+  "src": "AATS TSRA Primer, thoracic (Lassaletta A, Odell D.)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe para-oesophageal hernia repair and its results.",
+  "a": "- Reduce and excise sac; mobilise until at least **2.5 cm** of oesophagus lies in abdomen without tension\n- **Collis gastroplasty** if short; close crura; fundoplication\n- Mesh controversial because of erosion\n- About **90%** symptom relief; radiological recurrence about **16%**; reoperation under **5%**",
+  "sec": "Diaphragmatic and hiatal hernias",
+  "src": "AATS TSRA Primer, thoracic (Lassaletta A, Odell D.)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which contrast agent do you use for a swallow, and what are normal oesophageal transit values?",
+  "a": "- Barium is standard\n- Water-soluble first for suspected leak but misses **25 to 30%**, so follow with thin barium\n- Low-osmolar contrast if aspiration risk\n- Peristalsis **2 to 4 cm/s**; bolus clears in **6 to 8 seconds**",
+  "sec": "Contrast swallow and care after oesophagectomy",
+  "src": "AATS TSRA Primer, thoracic (Hasan I.)",
+  "tag": "number"
+ },
+ {
+  "q": "Outline postoperative care after oesophagectomy.",
+  "a": "- Head up over **30°**\n- Avoid vasopressors on the conduit\n- Jejunal feeding from **day 1**\n- Antibiotics stop at **24 hours**\n- Chest drain out when under **100 to 150 mL/day**\n- Contrast study before oral intake by local protocol",
+  "sec": "Contrast swallow and care after oesophagectomy",
+  "src": "AATS TSRA Primer, thoracic (Hasan I.)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the endoscopic landmarks of the oesophagus and where does perforation occur?",
+  "a": "- Squamocolumnar junction about **35 to 40 cm** from incisors\n- GOJ = top of the gastric folds; gap to the crural pinch = size of hiatus hernia\n- Perforation sites: **cricopharyngeus, lower sphincter, pylorus**\n- Never pass blind with a pouch or a fresh anastomosis",
+  "sec": "Upper endoscopy and endoscopic ultrasound",
+  "src": "AATS TSRA Primer, thoracic (Holt K; Petrov R.)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the accuracy and reach of oesophageal EUS, and what makes a node look malignant?",
+  "a": "- Five alternating bright and dark layers\n- T stage about **80 to 90%**; N stage about **85%**\n- Malignant node: over **1 cm**, round, dark, sharply outlined\n- Reaches stations 2, 4, 7, 8, 9, coeliac nodes, left adrenal, left liver; **8 and 9 only by this route**\n- Limits: operator dependent; dilating a tight tumour risks perforation",
+  "sec": "Upper endoscopy and endoscopic ultrasound",
+  "src": "AATS TSRA Primer, thoracic (Holt K; Petrov R.)",
+  "tag": "number"
+ },
+ {
+  "q": "Give the key manometry and pH study numbers.",
+  "a": "- IRP over **15 mmHg** abnormal\n- DCI **500 to 5000** normal; contractions under **30 mmHg** ineffective\n- Reflux: pH under 4 for more than **4.3%** of the time, or DeMeester **14.72 or more**\n- Impedance detects non-acid reflux; symptom index over **50%** significant\n- Stop PPIs **7 days**, H2 blockers **2 days** before",
+  "sec": "Oesophageal function tests",
+  "src": "AATS TSRA Primer, thoracic (Ajabshir N.)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the work-up before oesophagectomy, including on the day?",
+  "a": "- Endoscopy, EUS, CT and PET, nutrition\n- On the day: endoscopy to mark tumour extent\n- Bronchoscopy for upper and mid **squamous** tumours\n- Laparoscopy if resectability in doubt",
+  "sec": "Oesophagectomy: choosing the operation and the abdominal stage",
+  "src": "AATS TSRA Primer, thoracic (Ramji S.)",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare Ivor Lewis, McKeown, transhiatal and left thoracoabdominal oesophagectomy.",
+  "a": "- Ivor Lewis: laparotomy + right thoracotomy, intrathoracic anastomosis: mid and lower tumours; better node harvest; fewer nerve injuries\n- McKeown: chest, abdomen, neck; cervical anastomosis: any level\n- Transhiatal: abdomen and neck, blunt mediastinal dissection: benign and low tumours; not bulky mid/upper\n- Left thoracoabdominal: locally advanced distal tumours",
+  "sec": "Oesophagectomy: choosing the operation and the abdominal stage",
+  "src": "AATS TSRA Primer, thoracic (Ramji S.)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the conduit and abdominal stage of oesophagectomy.",
+  "a": "- Gastric tube **4 to 5 cm** wide on the **right gastroepiploic** artery\n- Exclude metastases; divide gastrohepatic ligament and short gastrics\n- Protect gastroepiploic arcade and right gastric; divide left gastric with nodes\n- Kocher for length; pyloric procedure if wanted\n- Feeding jejunostomy **30 cm** beyond DJ flexure\n- Chest leak more dangerous than neck leak but less frequent",
+  "sec": "Oesophagectomy: choosing the operation and the abdominal stage",
+  "src": "AATS TSRA Primer, thoracic (Ramji S.)",
+  "tag": "technique"
+ }
+]

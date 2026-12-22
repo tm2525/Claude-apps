@@ -1,0 +1,541 @@
+[
+ {
+  "q": "What is Thoracoscore, and what are its nine variables?",
+  "a": "In-hospital death after general thoracic surgery; the score **NICE NG122 1.4.1** names.\nVariables: age, sex, **ASA**, performance status (Zubrod), **MRC dyspnoea**, priority, procedure (**pneumonectomy** or other), diagnosis (benign/malignant), comorbidities (0, 1–2, 3+)",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Falcoz 2007 (abstract); Djurić 2018 coefficients (secondary); Thoracic 2",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the Thoracoscore predicted death calculated?",
+  "a": "- logit = **−7.3737** + sum of coefficients\n- death = e^logit ÷ (1 + e^logit)\n- Largest coefficients: diagnosis 1.2423, procedure 1.2176, age 65+ 1.0073\n- Which category scores 1 is not stated in sources (higher-risk assumed; category coding not verified)",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Falcoz 2007 (abstract); Djurić 2018 coefficients (secondary); Thoracic 2",
+  "tag": "number"
+ },
+ {
+  "q": "Give a worked Thoracoscore example for a 70-year-old man having lobectomy versus pneumonectomy.",
+  "a": "Man of 70, ASA III, PS 1, MRC 2, elective, cancer, one comorbidity:\n- Lobectomy: logit −3.32, about **3.5%**\n- Same as pneumonectomy: about **10.9%**\n(on the assumed coding; arithmetic checked)",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Falcoz 2007 (abstract); Djurić 2018 coefficients (secondary); Thoracic 2",
+  "tag": "number"
+ },
+ {
+  "q": "How was Thoracoscore validated, and how did it perform in the UK?",
+  "a": "- 15,183 patients, 2.2% died; c-index **0.86** in test set\n- Bradley 2012 (703): AUC **0.68**, not a significant predictor of death\n- Sharkey 2015 (2,245, six UK centres, mortality 1.38%): c-index **0.705**, overestimated death",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Falcoz 2007; Sharkey 2015, Bradley 2012 (abstracts)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the limitations of Thoracoscore, and how should it be used in the viva?",
+  "a": "- French 2002 to 2005 data\n- Poor calibration in UK and Indian series (India: predicted 0.44%, observed 3.2%)\n- Viva line: **open the consent discussion with it, do not decide on it**",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Falcoz 2007; Sharkey 2015, Bradley 2012 (abstracts)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is ESOS, its variables and performance?",
+  "a": "European Thoracic Surgery Database model of in-hospital death after lung resection.\n- All diagnoses: MRC dyspnoea, ASA, procedure class, age\n- Lung neoplasm: age and **ppoFEV1%**\n- 3,426 resections (66 deaths), 27 units; underestimated medium and overestimated high risk\n- UK: ESOS.01 c-index **0.739**, overestimated mortality",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Berrisford 2005 (abstract); Sharkey 2015 (abstract); Thoracic 2",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the ACS NSQIP surgical risk calculator and how well does it perform?",
+  "a": "- Web calculator for **8 outcomes** (mortality, morbidity, 6 complications); alternative to Thoracoscore on the ST4 slide\n- **21** preoperative factors incl. CPT code; surgeon adjustment score\n- 1,414,006 patients, 393 hospitals: mortality c **0.944**, morbidity **0.816**\n- Poor in some specialist operations (retroperitoneal sarcoma)",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Bilimoria 2013 (abstract); Schwartz 2020 (abstract); Thoracic 2",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Charlson comorbidity index and its 1-year mortality by score?",
+  "a": "Weighted comorbidity count; used in NLCA risk adjustment and BTS pleural infection evidence.\n- **0**: 12%\n- **1–2**: 26%\n- **3–4**: 52%\n- **5+**: 85%\n(559 medical patients; condition list and weights not found)",
+  "sec": "Lung resection risk: global mortality scores",
+  "src": "Charlson 1987 (abstract); Cardiac 10; Thoracic 11",
+  "tag": "number"
+ },
+ {
+  "q": "What are the six items of the RCRI?",
+  "a": "1 point each:\n- High-risk surgery (**intrathoracic counts**)\n- Ischaemic heart disease\n- Heart failure\n- Cerebrovascular disease\n- Preoperative **insulin**\n- Creatinine **over 2.0 mg/dL**",
+  "sec": "Lung resection risk: cardiac and physiological",
+  "src": "Lee 1999 (abstract); Wotton 2013; Thoracic 2 and 17",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the RCRI complication rates by score, and when is cardiology review needed?",
+  "a": "- 0, 1, 2, 3+ factors: **0.4%, 0.9%, 7%, 11%** (validation, 1,422)\n- **Three or more**, or new cardiac symptoms: cardiology review first (ERS/ESTS 2025 as taught; NICE 1.4.3)\n- Limitations: few thoracic patients; UK lung resections AUC **0.59** (Wotton 2013)",
+  "sec": "Lung resection risk: cardiac and physiological",
+  "src": "Lee 1999 (abstract); Wotton 2013; Thoracic 2 and 17",
+  "tag": "number"
+ },
+ {
+  "q": "What are the items and weights of the ThRCRI?",
+  "a": "RCRI recalibrated for lobectomy and pneumonectomy:\n- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Renal disease (creatinine over 2 mg/dL) **1**\n- Planned pneumonectomy **1.5**\n(weights confirmed by the 2010 abstract)",
+  "sec": "Lung resection risk: cardiac and physiological",
+  "src": "Brunelli 2010 and 2011 (abstracts); Thoracic 2",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ThRCRI event rates and cardiology trigger?",
+  "a": "- Classes A to D: major cardiac events **0.9%, 4.2%, 8%, 18%** (external validation, 2,621)\n- Score **2 or more**: cardiology work-up (FRCS Atlas draft, not checked)\n- c-index 0.72 v 0.62 for RCRI (derivation); UK series AUC 0.57",
+  "sec": "Lung resection risk: cardiac and physiological",
+  "src": "Brunelli 2010 and 2011 (abstracts); Thoracic 2",
+  "tag": "number"
+ },
+ {
+  "q": "How do you calculate predicted postoperative FEV1 and DLCO?",
+  "a": "- ppo = preop % × (1 − unobstructed segments resected ÷ total unobstructed segments)\n- Segments: RUL 3, RML 2, RLL 5; LUL 3 + lingula 2, LLL 4; **19** in all\n- Calculate both; **stratify on the lower**",
+  "sec": "Lung resection risk: cardiac and physiological",
+  "src": "Thoracic 1 and 2 (ST4 slide 11); Thoracic 17",
+  "tag": "number"
+ },
+ {
+  "q": "Work an example: RUL lobectomy and right pneumonectomy with FEV1 54% and DLCO 62%.",
+  "a": "- RUL lobectomy: ppoFEV1 **45%**, ppoDLCO **52%**\n- Right pneumonectomy: **26%** and **29%**",
+  "sec": "Lung resection risk: cardiac and physiological",
+  "src": "Thoracic 1 and 2 (ST4 slide 11); Thoracic 17",
+  "tag": "number"
+ },
+ {
+  "q": "What is the Brock (PanCan) model, when does BTS use it, and what predicts cancer?",
+  "a": "Probability a nodule on first CT is cancer; BTS from **8 mm or 300 mm³**.\nPredictors: older age, **female**, family history, emphysema, larger size, **upper lobe**, **part-solid**, **fewer** nodules, spiculation",
+  "sec": "Nodules and staging",
+  "src": "McWilliams 2013 (abstract); BTS 2015 (read in parts); Thoracic 1",
+  "tag": "classification"
+ },
+ {
+  "q": "How does BTS 2015 act on a Brock score?",
+  "a": "- Under **10%**: CT surveillance\n- Over **10%**: PET-CT [B], then Herder\n- Sub-solid 5 mm or more unchanged at 3 months: Brock [C]; under about 10%: CT at 1, 2, 4 years\n- Brock alone is not a reason to biopsy",
+  "sec": "Nodules and staging",
+  "src": "McWilliams 2013 (abstract); BTS 2015 (read in parts); Thoracic 1",
+  "tag": "decision"
+ },
+ {
+  "q": "How was Brock validated, and what are its limitations?",
+  "a": "- PanCan 7,008 nodules, BCCA 5,021: AUC **over 0.90**, including nodules 10 mm or smaller\n- Coefficients not found (use the calculator)\n- Screening cohort of smokers aged 50 to 75",
+  "sec": "Nodules and staging",
+  "src": "McWilliams 2013 (abstract); BTS 2015 (read in parts); Thoracic 1",
+  "tag": "number"
+ },
+ {
+  "q": "What is the Herder model and how is PET uptake graded?",
+  "a": "Mayo model (age, smoking, previous cancer, diameter, spiculation, upper lobe) plus PET uptake:\n- **Absent**: indiscernible from background lung\n- **Faint**: ≤ mediastinal blood pool\n- **Moderate**: > mediastinal blood pool\n- **Intense**: markedly > mediastinal blood pool",
+  "sec": "Nodules and staging",
+  "src": "BTS 2015 (read in parts); Thoracic 1 (Herder 2005 not opened)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does BTS 2015 act on the Herder score?",
+  "a": "- Under **10%**: CT surveillance [C]\n- **10 to 70%**: image-guided biopsy [C]\n- Over **70%**: resection favoured; non-surgical treatment if unfit [C]\n- Adding PET raised AUC 0.79 to **0.92**\n- Negative biopsy with high Herder does not exclude cancer",
+  "sec": "Nodules and staging",
+  "src": "BTS 2015 (read in parts); Thoracic 1 (Herder 2005 not opened)",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes PET false negatives in lung nodules?",
+  "a": "- Nodules under **8 to 10 mm**\n- Sub-solid and lepidic\n- Mucinous\n- Carcinoid",
+  "sec": "Nodules and staging",
+  "src": "BTS 2015 (read in parts); Thoracic 1 (Herder 2005 not opened)",
+  "tag": "complication"
+ },
+ {
+  "q": "Define the Masaoka-Koga stages (ITMIG 2011).",
+  "a": "- **I**: encapsulated; into not through capsule\n- **IIA**: microscopic transcapsular (under 3 mm)\n- **IIB**: macroscopic into thymus/perithymic fat, or adherent to but not through pleura/pericardium\n- **III**: macroscopic into neighbouring organ\n- **IVA**: pleural/pericardial metastases\n- **IVB**: lymphogenous or haematogenous",
+  "sec": "Thymus",
+  "src": "ESMO 2015, Table 3 (Thoracic 5); TSRA",
+  "tag": "classification"
+ },
+ {
+  "q": "What is 10-year overall survival by Masaoka-Koga stage, and how do sources differ?",
+  "a": "- ESMO 2015: I **84%**, II **83%**, III **70%**, IVA **42%**, IVB **53%**\n- TSRA: I 90%, II 70%, III 55%, IVA 35%\n- Only applicable after resection; ESMO kept it as routine pending TNM [III, A]",
+  "sec": "Thymus",
+  "src": "ESMO 2015, Table 3 (Thoracic 5); TSRA",
+  "tag": "number"
+ },
+ {
+  "q": "What are the T categories in TNM 9 for thymic epithelial tumours?",
+  "a": "- **T1a**: thymus or mediastinum alone, **5 cm or less**; T1b over 5 cm\n- **T2**: pericardium, lung or phrenic nerve\n- **T3**: brachiocephalic vein, SVC, chest wall, extrapericardial pulmonary vessels\n- **T4**: aorta, arch vessels, intrapericardial PA, myocardium, trachea, oesophagus",
+  "sec": "Thymus",
+  "src": "Ruffini, Huang, J Thorac Oncol 2023 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the N, M and stage groups in TNM 9 for thymic tumours?",
+  "a": "- N1 anterior (perithymic) / N2 deep intrathoracic or cervical\n- M1a pleural/pericardial nodules / M1b lung nodule or distant\n- I: T1 N0; II: T2 N0; IIIA/IIIB: T3/T4 N0\n- IVA: any T N1 M0, or N0–1 M1a; IVB: any T N2 M0–1a, or any M1b",
+  "sec": "Thymus",
+  "src": "Ruffini, Huang, J Thorac Oncol 2023 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What changed from TNM 8 to TNM 9 for thymic tumours?",
+  "a": "- **Size added** (prognostic in stage I thymoma, HR 1.87)\n- **Mediastinal pleura dropped** as T descriptor (now histological)\n- **Lung and phrenic nerve moved T3 to T2**\n- N and M unchanged\n- T1 to T3 structures resectable, T4 not",
+  "sec": "Thymus",
+  "src": "Ruffini, Huang, J Thorac Oncol 2023 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the WHO thymoma types with frequency and myasthenia association?",
+  "a": "- **A**: 12%, MG 15%\n- **AB**: 28%, MG 20%\n- **B1**: 18%, MG 40%\n- **B2**: 26%, MG 50%\n- **B3**: 16%, MG 50%\n- **Thymic carcinoma**: 18%, MG under 5%\nLymphocyte share falls B1 to B3; avoid \"benign thymoma\"",
+  "sec": "Thymus",
+  "src": "ESMO 2015, Table 1 (Thoracic 5; Thoracic 8)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does Masaoka stage distribution vary by WHO type, and when is PORT indicated after R0?",
+  "a": "Masaoka I / III: A 60%/8%; AB 67%/6%; B1 50%/9%; B2 32%/28%; B3 19%/27%; carcinoma 10%/45%\nPORT after R0: **optional for IIB with B2 to B3**; **recommended for III**",
+  "sec": "Thymus",
+  "src": "ESMO 2015, Table 1 (Thoracic 5; Thoracic 8)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does AJCC 8 stage Siewert OGJ tumours?",
+  "a": "- **Types I, II**: centre **2 cm or less** into stomach: staged and treated as oesophageal\n- **Type III**: over 2 cm into stomach: staged as **gastric**, even if OGJ involved\n- Centimetre boundaries of each type not found; Japanese series: no type I among 177",
+  "sec": "Oesophagus and complications",
+  "src": "Thoracic 18 (TSRA ch. 31, AJCC 8); Kodera 1999 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does ECCG grade anastomotic leak and conduit necrosis?",
+  "a": "**Leak**: I no change or medical/dietary; II interventional, not surgical; III surgical\n**Conduit necrosis**: I focal at endoscopy, monitoring/non-surgical; II focal, no free leak, surgery without diversion; III extensive, conduit resection and diversion",
+  "sec": "Oesophagus and complications",
+  "src": "Low 2015 ECCG via Pera and Low 2015; Dis Esophagus 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How does ECCG grade chyle leak and vocal cord injury?",
+  "a": "**Chyle**: I enteric dietary change; II TPN; III interventional or surgical; severity A under **1 litre/day**, B over\n**Vocal cord** (confirm by direct exam): I transient, no therapy; II elective surgery; III acute surgery; A unilateral, B bilateral",
+  "sec": "Oesophagus and complications",
+  "src": "Low 2015 ECCG via Pera and Low 2015; Dis Esophagus 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "Define the Clavien-Dindo grades.",
+  "a": "- **I**: deviation without drugs (except antiemetics, antipyretics, analgesics, diuretics, electrolytes), physio; wound opened at bedside\n- **II**: other drugs, transfusion, TPN\n- **IIIa/IIIb**: intervention not under / under GA\n- **IVa/IVb**: life-threatening needing ICU: single / multiorgan\n- **V**: death; suffix **d**: present at discharge",
+  "sec": "Oesophagus and complications",
+  "src": "Dindo, Ann Surg 2004 (via two PMC reproductions)",
+  "tag": "classification"
+ },
+ {
+  "q": "How was Clavien-Dindo validated?",
+  "a": "- **6,336** patients; grade correlated with complexity and stay\n- 144 surgeons graded **90%** of cases correctly\n- Thoracic: \"almost all Clavien-Dindo I to II\" (Thoracic 1)",
+  "sec": "Oesophagus and complications",
+  "src": "Dindo, Ann Surg 2004 (via two PMC reproductions)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the components of the RAPID score?",
+  "a": "- **R**enal: urea under 5 (0), 5–8 (1), over 8 mmol/L (2)\n- **A**ge: under 50 (0), 50–70 (1), over 70 (2)\n- **P**urulence: purulent 0, non-purulent 1\n- **I**nfection source: community 0, hospital 1\n- **D**ietary: albumin over 27 (0), under 27 g/L (1)",
+  "sec": "Pleura: infection",
+  "src": "Rahman, Chest 2014 (abstract); BTS 2023 (Thoracic 11)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is mortality by RAPID band, and how do the sources differ?",
+  "a": "- **0–2 low**: 3-month about 25/1,000; 12-month about 80\n- **3–4 medium**: about 110; 205\n- **5–7 high**: about 300; 470\nConflict: BTS figure about 2.5%, 11%, 30% v \"about 2%, 10%, 30%\" (Thoracic summary; k7)",
+  "sec": "Pleura: infection",
+  "src": "Rahman, Chest 2014 (abstract); BTS 2023 (Thoracic 11)",
+  "tag": "number"
+ },
+ {
+  "q": "How was RAPID validated, and what is it not for?",
+  "a": "- Derived MIST1 (411), validated MIST2 (191): high risk **OR 14.1** for 3-month death; medium OR 3.2, not significant\n- Stay: median 7 days at 0–2, 15 at over 5\n- **Prognostic, not an indication for surgery**; low-quality evidence for mortality (BTS)",
+  "sec": "Pleura: infection",
+  "src": "Rahman, Chest 2014 (abstract); BTS 2023 (Thoracic 11)",
+  "tag": "number"
+ },
+ {
+  "q": "What are Light's criteria for an exudate?",
+  "a": "Exudate if any one:\n- Fluid/serum protein **over 0.5**\n- Fluid/serum LDH **over 0.6**\n- Fluid LDH over **two thirds** of upper limit of normal serum LDH\nDo not apply to **pericardial** fluid (ESC 2025)",
+  "sec": "Pleura: infection",
+  "src": "BTS 2023 Appendix 1; ESC 2025 (Cardiac 16)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the three stages of pleural infection, with timing and intervention?",
+  "a": "- **I Exudative** (1–2 weeks): free fluid, no growth: chest drain\n- **II Fibrinopurulent** (2–4 weeks): fibrin, pus, loculations: fibrinolytics or VATS\n- **III Organising** (4–6 weeks): peel, trapped lung: decortication",
+  "sec": "Pleura: infection",
+  "src": "TSRA ch. 23; BTS 2023 (Thoracic 11)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does BTS 2023 use pleural fluid pH in non-purulent parapneumonic effusion?",
+  "a": "- **7.20 or less**: drain\n- **7.21 to 7.39**: LDH **900** or more: consider drain; under 900: monitor\n- **7.40 or more**: no immediate drain (septated: consider)",
+  "sec": "Pleura: infection",
+  "src": "TSRA ch. 23; BTS 2023 (Thoracic 11)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the components of the LENT score?",
+  "a": "- **L**DH: under 1,500 IU/L 0; over 1\n- **E**COG: 0/1/2/3–4 = 0/1/2/3\n- **N**LR: under 9 = 0; over 9 = 1\n- **T**umour: mesothelioma, haematological 0; breast, gynae, renal 1; lung, other 2",
+  "sec": "Pleura: malignant effusion and the lung that will not expand",
+  "src": "Clive, Thorax 2014 (PMC full text); BTS 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What is median survival by LENT band, and how should it be used?",
+  "a": "- **Low 0–1**: 319 days\n- **Moderate 2–4**: 130 days\n- **High 5–7**: **44 days** (65% alive at 1 month, 3% at 6 months)\n- AUC 0.77, 0.84, 0.85 at 1, 3, 6 months\n- Informs discussion, not treatment choice (BTS 2023 D12)",
+  "sec": "Pleura: malignant effusion and the lung that will not expand",
+  "src": "Clive, Thorax 2014 (PMC full text); BTS 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Distinguish non-expandable lung, trapped lung and lung entrapment.",
+  "a": "- **Non-expandable lung** (BTS 2023, preferred): over **25%** of lung not apposed to chest wall on CXR\n- **Trapped lung**: fibrous visceral peel without active inflammation or cancer; mechanical problem\n- **Lung entrapment**: peel from active inflammation, infection or cancer; disease is the problem",
+  "sec": "Pleura: malignant effusion and the lung that will not expand",
+  "src": "Thoracic 11 (BTS 2023); Huggins 2010, Halford 2020 (abstracts)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the role of pleural manometry and the first-line treatment for malignant effusion with non-expandable lung?",
+  "a": "- Elastance over **13.6 cmH2O/L** marked entrapment (one 30-patient study)\n- Manometry at IPC insertion predicted poorly (AUC 0.68 to 0.70)\n- **IPC first line** for malignant effusion with non-expandable lung (BTS 2023)",
+  "sec": "Pleura: malignant effusion and the lung that will not expand",
+  "src": "Thoracic 11 (BTS 2023); Huggins 2010, Halford 2020 (abstracts)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the six RibScore items?",
+  "a": "1 point each:\n- **6 or more** fractures\n- Bilateral fractures\n- Flail chest\n- **3 or more** bicortically displaced fractures\n- First rib fracture\n- At least one fracture in each of anterior, lateral and posterior areas",
+  "sec": "Chest trauma and ribs",
+  "src": "Chapman 2016 (abstract); MDCalc (secondary); Schmoekel 2019",
+  "tag": "classification"
+ },
+ {
+  "q": "How is RibScore interpreted and how well does it perform?",
+  "a": "- **1 or less**: ward or early discharge may suit\n- **2 or more**: inpatient multimodal analgesia\n- **4 or more**: strongly linked to pulmonary complications; consider early fixation\n- 385 patients: AUC 0.71 pneumonia and respiratory failure, 0.75 tracheostomy; 0.79 if 55+",
+  "sec": "Chest trauma and ribs",
+  "src": "Chapman 2016 (abstract); MDCalc (secondary); Schmoekel 2019",
+  "tag": "number"
+ },
+ {
+  "q": "What are the components of the STUMBL score?",
+  "a": "- Age: **1 per 10 years** from age 10\n- Each rib fracture: **3**\n- Chronic lung disease: **5**\n- Pre-injury anticoagulant: **4**\n- SpO2: 2 per 5% fall from 94% (95%+ 0; 90–94% 2; 85–89% 4)",
+  "sec": "Chest trauma and ribs",
+  "src": "Battle, Crit Care 2014 (PMC full text); MDCalc (SpO2 bands)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the STUMBL complication probabilities and admission thresholds?",
+  "a": "- 0–10: 13%; 11–15: 29%; 16–20: 52%; 21–25: 70%; 26–30: 80%; 31+: 88%\n- **11 or more: admit**; **26 or more: consider ICU**\n- c-index 0.80 development, 0.96 validation\n- Outcome includes stay 7+ days; feasibility trial showed no outcome difference",
+  "sec": "Chest trauma and ribs",
+  "src": "Battle, Crit Care 2014 (PMC full text); MDCalc (SpO2 bands)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the Chest Trauma Score?",
+  "a": "- Age, pulmonary contusion severity, number of rib fractures, bilateral fractures; range **2 to 12**\n- **5 or more**: linked to pneumonia, ventilation and death (30 patients, AUC 0.75)\n- **6.5 or more**: predicted death with 100% sensitivity (45 patients)",
+  "sec": "Chest trauma and ribs",
+  "src": "Harde 2019, Elsaied Hussein 2024 (abstracts; original not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are AIS and ISS calculated, and what ISS thresholds appear in chest trauma?",
+  "a": "- AIS: each injury **1 to 6**; worst injury per region; 6 regions\n- ISS: sum of squares of highest AIS in three worst regions (from memory, unchecked)\n- AIS 6 anywhere: ISS **75**, the maximum\n- ISS **over 16** predicted death in blunt chest trauma; over 12 used as an inclusion cut-off",
+  "sec": "Chest trauma and ribs",
+  "src": "MDCalc ISS page (secondary); Manay 2017, Payrastre 2012 (ISS formula from memory, unchecked)",
+  "tag": "classification"
+ },
+ {
+  "q": "Define flail chest and radiographic flail, and what drives its mortality?",
+  "a": "- **Flail**: 3 or more adjacent ribs each broken in **2 or more places** (or costochondral separation); paradoxical movement\n- **Radiographic flail**: CT pattern without clinical paradox (Marasco 2022)\n- Mortality **10 to 20%**; contusion and pain, not the paradox, cause respiratory failure",
+  "sec": "Chest trauma and ribs",
+  "src": "EAST 2012 (Thoracic 7; Thoracic 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Derkay score for recurrent respiratory papillomatosis?",
+  "a": "- **Anatomical**: each subsite of pharynx, larynx, trachea: 0 none, 1 surface, 2 raised, 3 bulky; summed\n- **Clinical**: voice, stridor, urgency, respiratory distress\n- Anatomical **10 or more** for NIH avelumab trial; response 30% fall, progression 50% rise",
+  "sec": "Airway",
+  "src": "Thoracic 12 (Ivancic 2018; NCT02859454; secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Myer-Cotton grading of subglottic stenosis?",
+  "a": "- **I**: up to 50%\n- **II**: 51 to 70%\n- **III**: over 70%, any lumen\n- **IV**: no lumen\n(largest tube passing with leak at 10–25 cmH2O v age-expected size; adult kappa 0.37; flow-volume loops miss mild disease)",
+  "sec": "Airway",
+  "src": "Myer 1994 (abstract); Song 2020; Thoracic 12",
+  "tag": "classification"
+ },
+ {
+  "q": "What do the notes say about McCaffrey, Mallampati and Cormack-Lehane?",
+  "a": "- **McCaffrey**: four stages by site; only site and diameter predicted decannulation (72 patients)\n- **Modified Mallampati** classes 3–4 predict difficulty: sens 0.65, spec 0.82, PPV 0.11 (1,518)\n- **Cormack-Lehane**: four grades; grade 3 epiglottis seen, not cords",
+  "sec": "Airway",
+  "src": "McCaffrey 1992; Mallampati 1985; Cormack 1984; Adamus 2010 (abstracts)",
+  "tag": "classification"
+ },
+ {
+  "q": "Define the ECOG/WHO performance status grades.",
+  "a": "- **0**: fully active\n- **1**: restricted in strenuous activity; light work\n- **2**: ambulatory, self-care, no work; up **over 50%** of waking hours\n- **3**: limited self-care; bed/chair over 50%\n- **4**: completely disabled\n- **5**: dead\n0 to 1 for most radical treatment and trials",
+  "sec": "Performance status, frailty and ASA",
+  "src": "ECOG-ACRIN (Oken 1982); Thoracic 2 and 4",
+  "tag": "classification"
+ },
+ {
+  "q": "Outline the Karnofsky scale and its use in thoracic trials.",
+  "a": "- 100/90/80: normal / minor symptoms / normal activity with effort\n- 70/60/50: cares for self, cannot work / occasional help / considerable help\n- 40/30/20: disabled / severely disabled, admit / very sick\n- 10/0: moribund / dead\n- **70 or more** for SABR-against-surgery trial entry",
+  "sec": "Performance status, frailty and ASA",
+  "src": "Péus 2013, Table 1; ECOG-ACRIN; Thoracic 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Clinical Frailty Scale threshold for frailty and how was it validated?",
+  "a": "- Levels 1 (very fit) to 9 (terminally ill)\n- Frail if **4 or more** (EACTS/EAPC 2023, not checked)\n- Each step raised medium-term death by **21.2%**; AUC 0.77 for 18-month death (2,305)\n- No thoracic threshold in the notes",
+  "sec": "Performance status, frailty and ASA",
+  "src": "Rockwood 2005 (abstract); k25; Cardiac 10 (EACTS/EAPC threshold not checked)",
+  "tag": "number"
+ },
+ {
+  "q": "Define ASA classes I to III with adult examples.",
+  "a": "- **I**: normal healthy; non-smoker\n- **II**: mild systemic disease; smoker, pregnancy, BMI 30–40, controlled DM/HTN\n- **III**: severe systemic disease; poorly controlled DM/HTN, COPD, BMI over 40, dialysis, pacemaker, MI/stroke/stent **over 3 months** ago",
+  "sec": "Performance status, frailty and ASA",
+  "src": "ASA physical status page (2014 update)",
+  "tag": "classification"
+ },
+ {
+  "q": "Define ASA classes IV to VI with adult examples.",
+  "a": "- **IV**: constant threat to life; MI, stroke or stent **within 3 months**, ongoing ischaemia, severe valve disease, severe low EF, sepsis\n- **V**: moribund, not expected to survive without the operation; ruptured aneurysm, massive trauma\n- **VI**: brain-dead organ donor",
+  "sec": "Performance status, frailty and ASA",
+  "src": "ASA physical status page (2014 update)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the SOFA respiratory, platelet and bilirubin bands?",
+  "a": "- **PaO2/FiO2** mmHg: <400 (1), <300 (2), <200 with support (3), <100 with support (4)\n- **Platelets** ×10³: <150, <100, <50, <20\n- **Bilirubin** µmol/L: 20–32, 33–101, 102–204, >204",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "Singer, JAMA 2016, Table 1 (Sepsis-3)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the SOFA cardiovascular, GCS and renal bands?",
+  "a": "- **CVS**: MAP <70 (1); dopa <5 or any dobutamine (2); dopa 5.1–15 or adr/NA ≤0.1 (3); dopa >15 or adr/NA >0.1 (4) (µg/kg/min, ≥1 h)\n- **GCS**: 13–14, 10–12, 6–9, <6\n- **Creatinine** µmol/L: 110–170, 171–299, 300–440 or <500 mL/day, >440 or <200 mL/day",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "Singer, JAMA 2016, Table 1 (Sepsis-3)",
+  "tag": "number"
+ },
+ {
+  "q": "How are sepsis and septic shock defined in Sepsis-3?",
+  "a": "- **Sepsis**: SOFA rise of **2 or more**; in-hospital mortality over 10%\n- **Septic shock**: vasopressor for MAP **65** or more and lactate **over 2 mmol/L** despite filling; mortality over **40%**",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "Singer, JAMA 2016, Table 1 (Sepsis-3)",
+  "tag": "number"
+ },
+ {
+  "q": "What is qSOFA and how does it perform?",
+  "a": "- RR **22 or more**; altered mentation; systolic **100 mmHg or less**\n- 2 or more outside ICU: **3 to 14 times** hospital mortality\n- AUROC 0.81 outside ICU (SOFA 0.79); in ICU 0.66 (SOFA 0.74)\n- A prompt, not a diagnosis",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "Seymour, JAMA 2016 (abstract); Singer 2016",
+  "tag": "number"
+ },
+ {
+  "q": "What variables make up APACHE II, and how is it used?",
+  "a": "- 12 physiological variables (temp, MAP, HR, RR, oxygenation, pH, Na, K, creatinine, Hct, WCC, GCS as 15 − GCS) + age + chronic health\n- Worst value in **24 hours**; range **0 to 71**\n- Creatinine points doubled for acute renal failure\n- Recalibrate before use; for comparing units, not individuals",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "MSD Manual (secondary, Knaus 1985); Knaus 1985 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are age and chronic health scored in APACHE II?",
+  "a": "- Age: under 44: 0; 45–54: 2; 55–64: 3; 65–74: 5; 75+: 6\n- Chronic health: **elective postoperative 2**; **emergency postoperative or non-operative 5**",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "MSD Manual (secondary, Knaus 1985); Knaus 1985 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the NEWS2 parameters and the response thresholds?",
+  "a": "Parameters: RR, SpO2 (scale 2 for hypercapnic failure, target 88–92%), oxygen (+2), SBP, pulse, ACVPU (new confusion counts), temperature\n- 0: at least 12-hourly\n- 1–4: RN assessment, 4–6-hourly\n- **3 in one parameter**: urgent ward review\n- **5–6**: urgent review, hourly\n- **7+**: critical care outreach, continuous",
+  "sec": "ICU: organ failure and deterioration",
+  "src": "RCP NEWS2 executive summary; NHS Scotland NEWS2 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Give the components of the Glasgow Coma Scale and the severity bands.",
+  "a": "- **Eyes** 4: spontaneous, voice, pain, none\n- **Verbal** 5: oriented, disoriented, inappropriate, incomprehensible, none\n- **Motor** 6: obeys, localises (purposeful), withdraws, abnormal flexion, extension, none\n- 13–15 mild, 9–12 moderate, **3–8 severe**; 8 or less usually coma",
+  "sec": "ICU: consciousness, sedation and delirium",
+  "src": "MSD Manual (secondary, Teasdale 1974); k11",
+  "tag": "classification"
+ },
+ {
+  "q": "What are RASS and CAM-ICU?",
+  "a": "- **RASS**: +4 combative to −5 unarousable, 10 levels, 0 alert and calm; inter-rater r 0.956, kappa 0.73\n- **CAM-ICU**: delirium in ventilated patients, about 2 min; sensitivity 100%/93%, specificity 98%/100%; delirium in **83%** of ventilated patients",
+  "sec": "ICU: consciousness, sedation and delirium",
+  "src": "Sessler 2002; Ely 2001 (abstracts)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Caprini score and how is it used in thoracic surgery?",
+  "a": "- **37** weighted factors (age, surgery over 45 min, malignancy, previous VTE, thrombophilia, confinement over 72 h, central line, COPD, BMI over 25, sepsis, stroke)\n- Bands vary: 5+ raised risk; 9+ highest\n- ESTS/AATS 2022: **extended LMWH after lobectomy** if moderate or high Caprini; lung cancer series median 8",
+  "sec": "VTE, PE and HIT",
+  "src": "Hayssen 2022, Bo 2020, Liu 2024 (abstracts); Thoracic 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the items of the two-level Wells score for PE and its action thresholds?",
+  "a": "- DVT signs **3**; alternative less likely **3**\n- HR over 100, immobilised/surgery in 4 weeks, previous VTE: **1.5** each\n- Haemoptysis, malignancy: **1** each\n- **Over 4**: CTPA at once; **4 or less**: D-dimer\n- After thoracic surgery with tachycardia the score is already 3",
+  "sec": "VTE, PE and HIT",
+  "src": "NICE NG158 1.1.17 (Cardiac 16)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the sPESI items and their prognostic meaning?",
+  "a": "1 each: age over 80, cancer, heart failure or lung disease, pulse **110+**, systolic **under 100**, SaO2 **under 90%**\n- sPESI 0: 30-day death **1.0%**; 1+: **10.9%**\n- PESI III–V or sPESI 1+: intermediate risk",
+  "sec": "VTE, PE and HIT",
+  "src": "ESC 2019 Table 7 (Cardiac 16); k17",
+  "tag": "number"
+ },
+ {
+  "q": "How is the full PESI scored and banded?",
+  "a": "- Age in years; male +10; cancer +30; HF / lung disease +10 each; pulse 110+ +20; SBP <100 +30; RR >30 / temp <36 +20 each; altered mental state **+60**; SaO2 <90% +20\n- Class I **65 or less** (0–1.6% death) to V **over 125** (10.0–24.5%)",
+  "sec": "VTE, PE and HIT",
+  "src": "ESC 2019 Table 7 (Cardiac 16); k17",
+  "tag": "number"
+ },
+ {
+  "q": "What are the 4Ts bands and validation figures given on the scores page?",
+  "a": "- Thrombocytopenia, Timing, Thrombosis, oTher causes; 0–2 each\n- **0–3** very low · **4–5** intermediate · **6–8** high\n- Low score positive in 1.6% and 0%; high score 100% and 21.4% (two centres)\n- EACTS 2024 prefers HEP or Lillo-Le Louët (I B)",
+  "sec": "VTE, PE and HIT",
+  "src": "Lo 2006 (abstract); MSD citing ASH 2018; Cardiac 17",
+  "tag": "number"
+ },
+ {
+  "q": "What are the Child-Pugh items and classes, and how do sources conflict?",
+  "a": "- Bilirubin, albumin, INR/PT, ascites, encephalopathy: 1 to 3 points each\n- **A 5–6 · B 7–9 · C 10–15**\n- Conflict: one review summary calls 7 or less class A (Friedman, as summarised) v 5 to 6 (Pétursson)",
+  "sec": "Liver and COPD",
+  "src": "Pétursson, JTCVS Open 2023; Friedman 2010 (PMC full text); Cardiac 15",
+  "tag": "classification"
+ },
+ {
+  "q": "What is cardiac surgery mortality by Child-Pugh class?",
+  "a": "- Review: A **0–3%**, B **42–50%**, C **100%**\n- Pétursson 2023 30-day: A 5.9%; B early 5.9%, advanced 18.8%\n- Class A and selected class B with MELD **under 12.7** can have surgery (AUC 0.65)",
+  "sec": "Liver and COPD",
+  "src": "Pétursson, JTCVS Open 2023; Friedman 2010 (PMC full text); Cardiac 15",
+  "tag": "number"
+ },
+ {
+  "q": "What is the MELD formula and its threshold for MCS?",
+  "a": "- MELD = 11.2 × ln INR + 9.57 × ln creatinine + 3.78 × ln bilirubin (mg/dL) + 6.43\n- MELD over **13 to 17** is the inflection for poor outcome after MCS (ISHLT 2023)",
+  "sec": "Liver and COPD",
+  "src": "Pétursson, JTCVS Open 2023; Friedman 2010 (PMC full text); Cardiac 15",
+  "tag": "number"
+ },
+ {
+  "q": "What are the GOLD spirometric grades and the A, B, E groups?",
+  "a": "- Post-bronchodilator FEV1/FVC **under 0.70**; FEV1 ≥80% / 50–79% / 30–49% / <30% = GOLD 1–4\n- **A**: 0–1 exacerbation, no admission; mMRC 0–1 or CAT under 10\n- **B**: same exacerbations; mMRC 2+ or CAT 10+\n- **E**: 2+ exacerbations or 1 with admission (C and D merged; dated GOLD 2025 v 2023 report)",
+  "sec": "Liver and COPD",
+  "src": "GPnotebook and BMJ Best Practice citing GOLD 2025 (secondary); Thoracic 14",
+  "tag": "classification"
+ },
+ {
+  "q": "Where is the MRC dyspnoea scale used in thoracic surgery?",
+  "a": "- **Thoracoscore** (0 to 5 on the sfar calculator)\n- **ESOS**\n- **NICE NG115 LVRS**: grade 4 or above, then 3\n(grade wording not found)",
+  "sec": "Liver and COPD",
+  "src": "GPnotebook and BMJ Best Practice citing GOLD 2025 (secondary); Thoracic 14",
+  "tag": "classification"
+ },
+ {
+  "q": "Which HIT guidance updates affect the 4Ts card as of December 2026?",
+  "a": "- **BSH third edition** (Dec 2023) supersedes 2012; adds functional assays, DOACs, IVIG and plasma exchange (full text not read)\n- **AATS 2026** HIT consensus (32 recs): reported HIT ~1% of cardiac operations; biphasic platelet fall prompts 4Ts; immunoassay false-positive **60 to 80%** after cardiac surgery (news only, not class-graded)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "BSH 3rd ed. landing page; AATS 2026 HIT consensus (abstract and news only)",
+  "tag": "guideline"
+ }
+]

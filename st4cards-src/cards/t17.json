@@ -1,0 +1,1150 @@
+[
+ {
+  "q": "Describe V/Q matching, elastic recoil and causes of reduced compliance.",
+  "a": "- V/Q ratio highest at the **apex**; normal gas exchange perfusion-limited (equilibrium in first third of capillary)\n- Lung recoils in, chest wall out; balance at **FRC**\n- Compliance falls: fibrosis, ARDS (lung); obesity, kyphoscoliosis, weakness (chest wall)",
+  "sec": "Physiology in brief",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Define the lung volumes and capacities, and distinguish obstruction from restriction on spirometry.",
+  "a": "- RV: left after maximal expiration, **25–35%** of TLC\n- FRC = RV + ERV; VC = ERV + TV + IRV; TLC = all four\n- Obstruction: FEV1 ↓↓, FVC ↓, ratio ↓\n- Restriction: both ↓, ratio normal or ↑\n- DLCO ↓ fibrosis, emphysema, PH, anaemia; ↑ polycythaemia",
+  "sec": "Physiology in brief",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Summarise the older (ACCP-based) fitness algorithm for lung resection in this tab.",
+  "a": "- ppo = preop × segments remaining ÷ 19; RUL lobectomy × **16/19**\n- Both ppo **>60%**: low risk; either 30–60%: stair/6MWT; either <30% or failed test: VO2 max\n- VO2 **10–15**: high risk, may proceed; **<10**: do not resect\n- 2019 survey: ~2/3 used **40%** not 30%",
+  "sec": "Fitness for lung resection",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the mortality and complication rates after pneumonectomy, and why the right side is worse.",
+  "a": "- 30-day mortality **2–12%**; complications **15–75%**\n- Right worse: stump has **less cover**; left stump retracts under the aorta",
+  "sec": "After pneumonectomy",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe post-pneumonectomy pulmonary oedema.",
+  "a": "- **2–5%**; within **72 h**; mortality **60–90%**\n- ARDS of remaining lung; diagnosis of exclusion; worse on right and with excess fluid\n- Restrict fluid, early diuretics, low-pressure ventilation",
+  "sec": "After pneumonectomy",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "complication"
+ },
+ {
+  "q": "Give the incidence and features of empyema and BPF after pneumonectomy.",
+  "a": "- Empyema **2–13%**; fistula present in **80%**\n- BPF **1–5%** for cancer, up to **10%** for infection; mortality **30–50%**\n- Early (<2 weeks) technical; late: stump breakdown, **falling fluid level** on film\n- Risk: right side, completion, RT, ventilation, residual tumour, long/devascularised stump, no cover",
+  "sec": "After pneumonectomy",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the immediate and definitive management of bronchopleural fistula after pneumonectomy?",
+  "a": "- Lie **operated side down**, head up; drain in that position; cultures, antibiotics; bronchoscopy\n- **Early**: re-thoracotomy, debride, re-close stump, cover (serratus, intercostal, pericardium, omentum)\n- **Late**: don't re-dissect hilum: open window (Eloesser/Clagett); trans-sternal transpericardial approach\n- When clean: obliterate space",
+  "sec": "After pneumonectomy",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe cardiac herniation and post-pneumonectomy syndrome.",
+  "a": "- **Herniation**: rare, within 72 h, mortality **50%**; after intrapericardial pneumonectomy, often on turning; left: ventricle strangulates; right: heart twists, cavae obstruct → operated side up, theatre\n- Close right pericardial defects; left close or enlarge widely\n- **Post-pneumonectomy syndrome**: 0.1–0.2%, late; bronchial compression from shift; saline prosthesis",
+  "sec": "After pneumonectomy",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "complication"
+ },
+ {
+  "q": "Define MDR, XDR and pre-XDR tuberculosis.",
+  "a": "- **MDR**: isoniazid + rifampicin\n- **XDR** (WHO 2021): MDR/RR-TB + any fluoroquinolone + ≥1 more Group A drug (**bedaquiline or linezolid**)\n- **Pre-XDR**: MDR/RR + fluoroquinolone only\n- Old 2006 XDR: + fluoroquinolone + injectable",
+  "sec": "Tuberculosis and other mycobacteria",
+  "src": "WHO 2021 departmental update",
+  "tag": "classification"
+ },
+ {
+  "q": "When is surgery indicated for tuberculosis and non-tuberculous mycobacteria?",
+  "a": "- **TB**: localised resistant disease, adequate reserve, and sputum positive after **6 months**, XDR unlikely to be cured, or complication (BPF, haemoptysis); after culture conversion; lobectomy better than pneumonectomy; complete drugs\n- **NTM**: failure to convert at 6 months, macrolide resistance, localised cavitary disease; albumin **>3 g/dL** first; extrapleural, cover stump; high fistula rate",
+  "sec": "Tuberculosis and other mycobacteria",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a lung abscess managed?",
+  "a": "- Usually aspiration; mixed anaerobes; beta-lactam/inhibitor or carbapenem\n- Most drain via bronchus; bronchoscopy if no response\n- Failure predictors: **>6 cm**, obstructed bronchus, resistant organisms\n- Image-guided drainage before resection; resect for cancer, haemorrhage, true failure",
+  "sec": "Lung abscess and fungal disease",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the surgical role in fungal lung disease?",
+  "a": "- **Aspergilloma**: air crescent (Monod); leave if silent; haemoptysis: embolise but **>half re-bleed**, so resect if fit\n- **Invasive aspergillosis**: mortality 60%\n- **Mucormycosis**: amphotericin + urgent aggressive resection\n- Histoplasma: mediastinal granuloma; Coccidioides: cavities rupture; Cryptococcus: check CSF",
+  "sec": "Lung abscess and fungal disease",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage life-threatening haemoptysis?",
+  "a": "- ~150 ml/24 h or >100 ml/h; asphyxia risk matters most\n- **Bleeding side down**; large single-lumen tube; isolate with blocker/DLT\n- Reverse anticoagulants; flexible then rigid bronchoscopy; iced saline, adrenaline, balloon 24–48 h\n- **Bronchial artery embolisation** first; planned lobectomy after control",
+  "sec": "Life-threatening haemoptysis",
+  "src": "TSRA Review (Thoracic 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the mortality figures for surgery in massive haemoptysis, and when do you operate during bleeding?",
+  "a": "- Emergency surgery during bleeding: **~34%**; planned after control: **4%**\n- Operate during bleeding only for **trauma, PA rupture or tracheo-innominate fistula**\n- 90% bronchial in origin",
+  "sec": "Life-threatening haemoptysis",
+  "src": "TSRA Review (Thoracic 17); viva points",
+  "tag": "number"
+ },
+ {
+  "q": "Define acute respiratory failure types.",
+  "a": "- **Hypoxaemic**: PaO2 **<60 mmHg** (8 kPa)\n- **Hypercapnic**: PaCO2 **>50 mmHg** (6.7 kPa) with pH **<7.3**\n- After resection: first exclude sputum retention, pneumonia, fistula, torsion, PE, cardiac, fluid; post-resection ALI is a diagnosis of exclusion",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "TSRA ch. 117 and ch. 13",
+  "tag": "classification"
+ },
+ {
+  "q": "How common is acute lung injury after lung resection, and what is its mortality?",
+  "a": "- Licker 2003: ALI **4.2%**; primary (days 0–3) mortality **26%**, secondary **60%**\n- Dulu 2006: **2.45%** (sublobar 0.88%, lobectomy 2.96%, pneumonectomy **7.9%**); mortality 40%\n- Alam 2007: 5.3%; mortality 25%",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Licker 2003, Dulu 2006, Alam 2007 (abstracts)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the risk factors for lung injury after lung resection?",
+  "a": "- High ventilatory pressure (OR 3.5), **excess fluid** (OR 2.9), **pneumonectomy** (OR 2.8), alcohol (OR 1.9) (Licker 2003)\n- Low ppo lung function, esp. **DLCO** (Alam)\n- Tidal volume (OR 1.17 per ml/kg), cumulative fluid (OR 1.42 per ml/kg/h) (Licker 2009)",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Licker 2003, 2009; Alam 2007",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the mechanism of lung injury after resection?",
+  "a": "- Raised PA pressure and flow through remaining lung: shear injury, protein-rich leak\n- Interrupted lymphatics (nodal dissection, RT, tumour)\n- OLV: large tidal volumes, atelectrauma, ischaemia-reperfusion of collapsed lung\n- Presents day 1–3; film lags symptoms",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "ATS case; Licker 2009",
+  "tag": "physiology"
+ },
+ {
+  "q": "What protective ventilation protocol reduced lung injury after resection (Licker 2009)?",
+  "a": "- VT **<8 ml/kg** PBW, pressure control, plateau **≤35 cmH2O**, PEEP **4–10**, recruitment every 30 min\n- Achieved 5.3 vs 7.1 ml/kg\n- ALI **3.7% → 0.9%** (adjusted OR 0.34); ICU 9.4% → 2.5%\n- Mortality unchanged; historical controls",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Licker, Crit Care 2009 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What fluid strategy is advised after lung resection?",
+  "a": "- Evans & Naidu BET: more fluid goes with more lung injury; causation unproven\n- Maintenance **1–2 ml/kg/h**; avoid positive balance above **~1.5 L**\n- Watch hidden hypovolaemia and AKI\n- Avoid pneumonectomy where a sleeve will do",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Evans & Naidu, ICVTS 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "How is established ARDS after resection treated?",
+  "a": "- VT **6–8 ml/kg** PBW, plateau **<30**, PEEP; SaO2 88–95%; permissive hypercapnia to pH 7.25\n- Prone **16 h/day** in moderate–severe\n- Cisatracurium 48 h (ACURASYS; not reproduced by ROSE)\n- Dexamethasone 10 days (DEXA-ARDS); debated after pneumonectomy (stump)",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "TSRA ch. 117",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the recommendations on weaning, extubation, NIV and VAP?",
+  "a": "- SBT with pressure support **5–8 cmH2O**; pair with daily sedation hold\n- Prophylactic NIV after extubation if >65 or cardiorespiratory disease; **not** to treat established post-extubation failure\n- VAP mortality 13%; MDR risk: antibiotics in 90 days, septic shock, ARDS, ≥5 days in hospital, RRT",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "TSRA ch. 117 (ATS/ACCP, ERS/ATS 2017; IDSA/ATS 2016)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Day 2 after right pneumonectomy: P/F 150 on PEEP 10, diffuse infiltrate, normal LV, negative CTPA, intact stump. Diagnosis and management?",
+  "a": "- **Post-pneumonectomy oedema** (primary lung injury)\n- Protective ventilation, plateau <30\n- Restrict fluid, diuretics\n- Cultures and antibiotics until infection excluded\n- Mortality 60–90%; modifiable risks: fluid, airway pressure, extent of resection",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "TSRA ch. 117 and ch. 13",
+  "tag": "viva"
+ },
+ {
+  "q": "What causes sputum retention after sleeve resection, and how should collapse after upper lobectomy be handled?",
+  "a": "- Reimplanted lobe is **denervated**, no cough reflex\n- Minitracheostomy in high risk (weak)\n- Lobar torsion mimics retention/collapse: collapsed lobe not clearing with bronchoscopy needs **CT**",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Kahya & Yüksel 2023; Wallwork & Belcher 2021; ERAS/ESTS 2019",
+  "tag": "complication"
+ },
+ {
+  "q": "Define prolonged air leak, alveolar-pleural fistula, bronchopleural fistula and momentum leak.",
+  "a": "- Prolonged air leak: **>5 days** (87%, Delphi 2022); some use 5–7\n- APF: leak distal to segmental bronchi; usual cause of prolonged leak\n- BPF: bronchus (usually stump) to pleura\n- Momentum leak: bubbles only with first 2–3 coughs; may not justify keeping drain\n- Any leak after resection **28–60%**",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Delphi 2022; Brunelli 2011; Jain 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What digital and fluid thresholds allow drain removal after lung resection (Brunelli 2011)?",
+  "a": "- Flow-sensor: **<5 ml/min** averaged over **6 h**\n- Portable pump: **<40 ml/min** over 6–8 h, flat or falling\n- Fluid: traditional 200–300 ml/day; **400–450 ml/day** now safe\n- Say \"no external suction\" not \"water seal\"",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Brunelli EJCTS 2011",
+  "tag": "number"
+ },
+ {
+  "q": "How is intraoperative air leak graded and what did the 2022 Delphi agree?",
+  "a": "- Mild **<100 ml/min**: hours; don't treat\n- Moderate **100–400**: ~5 days; treat if high risk\n- Severe **>400**: ≥15 days; treat\n- Suture parenchyma (81%); single 24 Fr drain (87%); digital (61%)\n- Sudden new leak >400: early aggressive approach incl. **reoperation** (65%)",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Zaraca, EJCTS 2022 (Delphi)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the incidence of bronchopleural fistula by resection, and where is it commonest?",
+  "a": "- Lobectomy **0.5%**, bilobectomy **2.2%**, sleeve **2.8%**, pneumonectomy **3–5%**\n- Series 4,794: segmentectomy 0.18%, lobectomy 0.54%, pneumonectomy 4.19%; 90-day mortality 15.6%\n- **Right-sided**, especially right lower lobectomy",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021; Mazzella 2024; Jain 2026 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the risk factors for bronchopleural fistula after lobectomy?",
+  "a": "- Patient: malnutrition, smoking, COPD, diabetes, immunosuppression, low albumin, prolonged ventilation, male, >60\n- Disease: stage II–IV, **induction RT or CRT** (chemo alone did not)\n- Technique: hand-sewn (1.5–12.5%) vs stapled (1–5.7%), long stump, residual tumour, sleeve\n- Node dissection did not raise risk",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021; Mazzella 2024; Jain 2026 (full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "How are fistula timing, presentation and diagnosis described after lobectomy?",
+  "a": "- Timing: early <7, intermediate 7–30, late >30 days (77% within 30); or early <14 / late ≥14\n- Early: sudden large leak, deterioration; later: cough, purulent sputum, fever\n- CT: new/larger hydropneumothorax, air near stump; bronchoscopy with saline\n- Deaths ~25% after lobectomy (aspiration pneumonia, ARDS)",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021; Mazzella 2024; Jain 2026 (full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is a bronchopleural fistula after lobectomy managed?",
+  "a": "- All: drain, cultures, antibiotics, operated side down, lower airway pressures, nutrition\n- Early, fit, defect **>5 mm**: debride, re-close, cover with flap; else sleeve or completion pneumonectomy (cure **88–90%**)\n- Small (<5 mm, or <8) or unfit: **bronchoscopic** (glue, coils ~80% if <3 mm, valves, Amplatzer, stents)\n- Late infected space: open window (unfit) or completion pneumonectomy",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021; Mazzella 2024; Jain 2026 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why avoid an open window after left upper lobectomy?",
+  "a": "- The stump lies against the **artery**: risk of **broncho-arterial fistula**\n- VAC as adjunct: less morbidity, appears safe with lung in place\n- Routine stump buttressing not supported; reasonable after induction RT",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Mazzella 2024; Wallwork & Belcher 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe lobar torsion after lung resection: incidence, typical lobe and clues.",
+  "a": "- **0.09–0.4%**; ~3/4 after upper lobectomy; **middle lobe after RUL** commonest\n- Median day 4\n- Predisposition: complete fissure, divided ligament, narrow pedicle\n- Clues: **sudden stop of air leak**, lobar opacification, haemoptysis, hypoxaemia; mimics pneumonia/collapse",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021; Brouillette 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "How is lobar torsion diagnosed and treated?",
+  "a": "- CT: poorly enhancing consolidation, bronchial cut-off, kinked vessels, **antler sign** (~40%); bronchoscopy fish-mouth (normal doesn't exclude)\n- **Re-explore on suspicion**; resection in most\n- **Clamp the vein before untwisting**\n- Detorsion + pexy only if viable; mortality ~**8.3%**",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Brouillette 2025; Wallwork & Belcher 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes bronchial kinking after left upper lobectomy and how is it managed?",
+  "a": "- Lower lobe and diaphragm rise, angling the left main bronchus\n- >80% narrowing: intractable cough/dyspnoea **76% vs 21%**\n- Re-explore by VATS if severe or torsion not excluded (reposition, bronchopexy)\n- Authors now **preserve the inferior pulmonary ligament**",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe bronchovascular fistula and anastomotic stenosis after sleeve resection.",
+  "a": "- **Bronchovascular fistula**: ~**2%** after sleeve; mean 4 weeks; sentinel bleed; mortality near **100%**; prevent by wrapping anastomosis (pleura, fat, intercostal)\n- **Stenosis**: 2–6%; dilate, laser, stent; refractory: re-resection\n- All anastomotic complications >20% after sleeve\n- RLN injury 14.4% after LUL with 4L dissection",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Wallwork & Belcher 2021; Hanaoka 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the incidence, source and diagnosis of chylothorax after lung resection?",
+  "a": "- **2.2%** after lung cancer surgery (4.3% after oesophagectomy)\n- Usually branch lymphatics at mediastinal node dissection (e.g. lower paratracheal), not main duct\n- Milky fluid or rise after feeding; triglyceride **>110 mg/dl**",
+  "sec": "Chylothorax after lung resection",
+  "src": "Jeon, Thorac Cancer 2021 (single centre)",
+  "tag": "complication"
+ },
+ {
+  "q": "How is chylothorax after lung resection managed, and how well does thoracic duct embolisation work?",
+  "a": "- Nil by mouth/low-fat, TPN; then pleurodesis or somatostatin\n- Duct ligation if **>1,000 ml/day** persists\n- **Embolisation** (lipiodol lymphangiography, coils/glue): success **83%** after lung surgery; earlier intervention (4.5 vs 9 days); stay 16.3 → 12.6 days",
+  "sec": "Chylothorax after lung resection",
+  "src": "Jeon 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "What does NICE NG125 recommend before surgery to prevent SSI?",
+  "a": "- Shower with soap day before or of surgery\n- Consider nasal **mupirocin + chlorhexidine** wash where S. aureus likely (2019)\n- No routine hair removal; **clippers** on the day if needed (razors raise risk)\n- No routine mechanical bowel prep\n- Remove jewellery, artificial nails",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 (2019, updated 2020)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG125 say about antibiotic prophylaxis?",
+  "a": "- Give for clean surgery with prosthesis/implant, clean-contaminated, contaminated\n- Not routinely for clean, non-prosthetic, uncomplicated surgery\n- Single IV dose at start of anaesthesia; repeat if operation outlasts half-life\n- Dirty/infected: treatment antibiotics too",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 (2019, updated 2020)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which skin preparation does NICE NG125 recommend?",
+  "a": "- First choice: **alcohol-based chlorhexidine**\n- Next to mucous membrane: aqueous chlorhexidine\n- Chlorhexidine contraindicated: alcohol-based povidone-iodine\n- Neither suitable: aqueous povidone-iodine\n- Let it dry before diathermy; chlorhexidine can injure preterm babies",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 (2019, updated 2020) Table 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What intraoperative measures does NICE NG125 recommend, including for cardiac surgery?",
+  "a": "- Iodophor drape if a drape needed; double gloves if high perforation risk\n- Keep warm; SpO2 **>95%**; adequate perfusion\n- Consider **gentamicin-collagen implants in cardiac surgery** (2019)\n- Consider **triclosan-coated sutures** (2019)\n- Interactive dressing at the end",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 (2019, updated 2020)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which practices does NICE NG125 say do not reduce SSI?",
+  "a": "- Routine hair removal; razors\n- Mechanical bowel prep\n- Plain (non-iodophor) incise drapes\n- **Diathermy skin incision**\n- Wound irrigation; intracavity lavage\n- Insulin in non-diabetics\n- Topical antimicrobials on primarily closed wounds",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 (2019, updated 2020)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG125 recommend for wound care after surgery?",
+  "a": "- Aseptic non-touch technique for dressings\n- Sterile saline first **48 h**; may shower after 48 h\n- Tap water after 48 h for separated/opened wounds\n- Avoid Eusol with gauze, moist cotton gauze, mercuric antiseptics; dextranomer, enzymatic debridement",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 (2019, updated 2020)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do local anaesthetics work, and what determines onset, potency and duration?",
+  "a": "- Block voltage-gated **sodium channels**; uncharged base crosses membrane, charged form binds open channel; use-dependent\n- Onset: **pKa** (lower = faster; lidocaine 7.8 vs bupivacaine 8.1); acidic tissue slows\n- Potency: lipid solubility\n- Duration: **protein binding** (bupivacaine 95%, lidocaine 70%)",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "Taylor & McLeod, BJA Educ 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "Contrast ester and amide local anaesthetics, and explain bupivacaine's cardiotoxicity.",
+  "a": "- Esters: plasma cholinesterase → **PABA** (most true allergy)\n- Amides: liver; accumulate in liver failure; allergy usually to preservatives (methylparaben)\n- Racemic bupivacaine: **dextro**-enantiomer binds cardiac Na channels and leaves slowly → re-entrant arrhythmias\n- Levobupivacaine, ropivacaine less toxic\n- Prilocaine → o-toluidine → methaemoglobinaemia (methylene blue)",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "BJA Educ 2020; TSRA ch. 3",
+  "tag": "drug"
+ },
+ {
+  "q": "Give the maximum doses of local anaesthetics.",
+  "a": "- Lidocaine **3** plain / **7** with adrenaline (mg/kg) (CMAJ 5/7; StatPearls 4.5/7)\n- Prilocaine **6 / 8**\n- Bupivacaine **2 / 2** (CMAJ 2/3)\n- Levobupivacaine 2 / 2; ropivacaine **3 / 3**\n- Safe exam answer: lower figure; doses add together",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "BJA Educ 2020 Table 1; CMAJ 2022; StatPearls",
+  "tag": "number"
+ },
+ {
+  "q": "Rank injection sites by peak plasma local anaesthetic level.",
+  "a": "- **Intrapleural > intercostal** > lumbar epidural > brachial plexus > subcutaneous > sciatic > femoral (BJA Educ)\n- Older order: tracheal > intercostal > caudal > paracervical > epidural > brachial > subcutaneous\n- Intrapleural/intercostal top the list: matters in thoracic surgery",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "BJA Educ 2020; StatPearls",
+  "tag": "number"
+ },
+ {
+  "q": "What are the incidence, risk factors and features of local anaesthetic systemic toxicity?",
+  "a": "- ~1 in 1,000; severe ~1/10,000 epidurals, up to 1/2,000 peripheral blocks\n- Risks: extremes of age, pregnancy, renal/cardiac/liver disease, sedation, calculation errors, summed doses\n- 1–5 min after injection (any time with infusions)\n- Early: circumoral numbness, metallic taste, tinnitus; severe: seizures, LOC, arrhythmia, asystole",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "CMAJ 2022; StatPearls; QRH 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "How is local anaesthetic systemic toxicity managed (Association of Anaesthetists QRH 2023)?",
+  "a": "- Stop injection; help, lipid pack; 100% O2, avoid hypercarbia\n- Seizures: small benzodiazepine doses\n- **20% lipid**: bolus **1.5 ml/kg** over 2–3 min; infusion **15 ml/kg/h**\n- Repeat bolus at 5 and 10 min (max 3); double infusion to 30 ml/kg/h; ceiling **12 ml/kg**\n- Arrest: CPR, adrenaline **≤1 µg/kg**, avoid vasopressin; consider CPB; check amylase",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "Association of Anaesthetists QRH 3-10 (2023)",
+  "tag": "drug"
+ },
+ {
+  "q": "What does PROSPECT recommend for analgesia after VATS?",
+  "a": "- **First choice**: paravertebral block (single or continuous); fewer side effects than epidural (A)\n- **Alternative**: erector spinae plane block (A, B)\n- Second choice: serratus anterior plane block\n- Paracetamol + NSAID/COX-2 (D); IV dexmedetomidine (B); opioids rescue only",
+  "sec": "Regional analgesia for VATS: PROSPECT recommendations (paravertebral and erector spinae blocks)",
+  "src": "PROSPECT VATS 2021 (ESRA summary sheet)",
+  "tag": "drug"
+ },
+ {
+  "q": "What does PROSPECT not recommend for VATS analgesia, and why?",
+  "a": "- **Thoracic epidural**: less invasive options non-inferior with fewer side effects\n- Intercostal block, intrapleural, wound infiltration: limited evidence\n- Gabapentinoids, TENS: inconsistent\n- Steroids, magnesium, IV lidocaine: limited\n- Dexamethasone not recommended for analgesia, though ERAS gives 8 mg for nausea",
+  "sec": "Regional analgesia for VATS: PROSPECT recommendations (paravertebral and erector spinae blocks)",
+  "src": "PROSPECT VATS 2021 (ESRA summary sheet)",
+  "tag": "drug"
+ },
+ {
+  "q": "What does NICE NG115 recommend for stepping up inhaled therapy in COPD?",
+  "a": "- SABA first; judge benefit by symptoms, not lung function alone\n- Dual long-acting: **LAMA + LABA** (best QoL, most cost-effective)\n- LABA + ICS if asthmatic/steroid-responsive features\n- Triple: on LAMA+LABA after **1 admission or 2 moderate exacerbations/yr**; or 3-month trial if symptoms; review ICS yearly",
+  "sec": "Inhaled and oral therapy in COPD: NICE NG115",
+  "src": "NICE NG115 (online recommendations via summarising tool)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is azithromycin prophylaxis used in COPD and what checks are needed first?",
+  "a": "- **250 mg three times a week**, non-smokers with frequent/prolonged/admission exacerbations despite optimal care\n- Before: sputum culture incl. TB, **CT** (exclude bronchiectasis), **ECG for QT**, LFTs\n- Review at 3 months then 6-monthly; don't stop during exacerbation\n- Roflumilast: severe chronic bronchitis, ≥2 exacerbations on triple (TA461)",
+  "sec": "Inhaled and oral therapy in COPD: NICE NG115",
+  "src": "NICE NG115 (online recommendations via summarising tool)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the NICE criteria for long-term oxygen in COPD?",
+  "a": "- Assess if FEV1 **<30%** (consider 30–49%), cyanosis, polycythaemia, oedema, raised JVP, SpO2 **≤92%** on air\n- Two gases **≥3 weeks apart** when stable\n- Not if still smoking; at least **15 h/day**; not for isolated nocturnal hypoxaemia",
+  "sec": "Inhaled and oral therapy in COPD: NICE NG115",
+  "src": "NICE NG115 (online recommendations via summarising tool)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG115 say about surgery in a patient with COPD?",
+  "a": "- Consultant anaesthetist and surgeon make the final decision\n- Lung function should **not be the only criterion**; composite tools such as **ASA** predict risk best\n- Optimise first if time allows, incl. pulmonary rehabilitation (MRC ≥3)",
+  "sec": "Inhaled and oral therapy in COPD: NICE NG115",
+  "src": "NICE NG115 (online recommendations via summarising tool) 1.2.134–136",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the two limbs and the hormonal changes of the stress response to surgery.",
+  "a": "- Afferent nerves → hypothalamus, pituitary, sympathetic; cytokines → acute phase\n- Feedback lost: high cortisol doesn't switch off ACTH\n- **Rise**: GH, ACTH, β-endorphin, prolactin, AVP, catecholamines, cortisol, glucagon, renin, aldosterone\n- **No change**: TSH, LH, FSH\n- **Fall**: insulin, testosterone, oestrogen, T3",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Burton CEACCP 2004; Cusack BJA Educ 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "What happens to cortisol and insulin after major surgery?",
+  "a": "- Cortisol: ~400 → **>1,500 nmol/L** within 4–6 h; steroid doesn't abolish rise; raised ≥**7 days** (ACTH normal in 24 h)\n- Insulin: secretion fails early (catecholamines), then resistance → **functional insulin deficiency**\n- Vasopressin and RAAS: salt and water retention **3–5 days**",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Burton CEACCP 2004; Cusack BJA Educ 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the metabolic effects of the surgical stress response?",
+  "a": "- Hyperglycaemia; glucose **>12 mmol/L** impairs healing, raises infection\n- Protein catabolism: lean mass falls ~**0.5 kg/day** after major abdominal surgery; albumin synthesis falls\n- Lipolysis, ketones\n- Na and water retained, K lost; oliguria ~0.3 mL/kg/h at laparoscopy physiological",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Burton CEACCP 2004; Cusack BJA Educ 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "When do cortisol, IL-6, WCC and CRP peak after surgery?",
+  "a": "- Cortisol **0–4 h**\n- IL-6 **12–24 h** (main cytokine; reflects tissue damage)\n- WCC **24–48 h**\n- CRP **24–72 h**\n- Only IL-6 and CRP track insult size; rising CRP = early pointer to infection",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Cusack BJA Educ 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Which anaesthetic interventions modify the stress response?",
+  "a": "- Fentanyl **>50 µg/kg** abolishes response (not on bypass)\n- **Etomidate** 0.3 mg/kg blocks cortisol/aldosterone up to 8 h\n- Neuraxial block lowers hormones but **not cytokines**; thoracic epidural suppresses catecholamines on bypass\n- Steroids before bypass lower IL-6, CRP\n- Greatest suppression: neuraxial block and minimally invasive surgery",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Burton CEACCP 2004; Cusack BJA Educ 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the phases of wound healing.",
+  "a": "- **Haemostasis/inflammation**: platelets, fibrin; neutrophils <24 h (2–5 days); macrophages from day 3\n- **Proliferation** (day 3–10 onward): fibroblasts, angiogenesis (TGF-β, VEGF, PDGF, bFGF); granulation with **type III** collagen\n- **Remodelling** (from ~day 21, up to 1 yr): type III → **type I**; myofibroblasts contract; scar ~**80%** strength",
+  "sec": "Wound healing: phases and factors",
+  "src": "StatPearls (summarising tool)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What factors impair wound healing?",
+  "a": "- Local: infection, hypoxia (smoking, arterial disease, radiation), venous insufficiency, dehiscence\n- Systemic: age, steroids/immunosuppression, **bevacizumab**, diabetes, nutrition (protein, vitamins C, A, thiamine, zinc)\n- Collagen hydroxylation needs **oxygen and vitamin C**\n- Chronic wound: not healed in 4 weeks",
+  "sec": "Wound healing: phases and factors",
+  "src": "StatPearls (summarising tool)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How are perfusion and ventilation scans performed?",
+  "a": "- **Q**: Tc-99m **MAA** (10–100 µm), 40–150 MBq IV supine\n- **V**: Tc-99m DTPA aerosol (commonest), Technegas, xenon-133, krypton-81m (t½ 13 s)\n- SPECT: sens 80–100%, spec 93–100%\n- CXR within ~24 h needed",
+  "sec": "V/Q and perfusion scintigraphy: reading the scan and using it for predicted postoperative function",
+  "src": "StatPearls (summarising tool)",
+  "tag": "technique"
+ },
+ {
+  "q": "Interpret V/Q scan patterns.",
+  "a": "- **Mismatch** (Q defect, V normal): PE; also tumour, RT\n- **Matched**: single mid/upper zone = very low probability\n- **Reverse mismatch**: emphysema, cysts, pneumonia\n- **Triple match**: consolidation, non-diagnostic\n- **Stripe sign** argues against PE",
+  "sec": "V/Q and perfusion scintigraphy: reading the scan and using it for predicted postoperative function",
+  "src": "StatPearls (summarising tool)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Compare modified PIOPED II, PISAPED and CTPA for PE.",
+  "a": "- **PIOPED II**: ≥2 large mismatched segmental defects; sens **85%**, spec **93%**\n- **PISAPED**: ≥1 wedge-shaped mismatch; sens 80%, spec **97%** (SPECT 97/91%)\n- **CTPA**: sens 83%, spec 96%\n- V/Q preferred in renal impairment, contrast allergy, pregnancy; CTEPH sens 96–97%",
+  "sec": "V/Q and perfusion scintigraphy: reading the scan and using it for predicted postoperative function",
+  "src": "StatPearls (summarising tool)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the uses of perfusion scintigraphy in thoracic surgery?",
+  "a": "- ppo function before **pneumonectomy** (split function)\n- Transplant: choose lung to replace; post-transplant VTE, stenosis, air trapping\n- LVRS: worst unperfused targets\n- RT planning",
+  "sec": "V/Q and perfusion scintigraphy: reading the scan and using it for predicted postoperative function",
+  "src": "StatPearls (summarising tool)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did Arnon-Sheleg 2020 show about planar scintigraphy, SPECT/CT and segment counting?",
+  "a": "- Planar and SPECT/CT disagreed >10% in RML **92%**, RLL 63%, RUL 35%, but LUL 4%, LLL 7%\n- Planar overestimated RML by ~18 points\n- All three predicted similarly (R 0.6–0.76)\n- Viva: segment counting fine for lobectomy; scintigraphy for pneumonectomy, heterogeneous emphysema, obstructed lobe; SPECT/CT for right lobes",
+  "sec": "V/Q and perfusion scintigraphy: reading the scan and using it for predicted postoperative function",
+  "src": "Arnon-Sheleg, J Nucl Med 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the boundaries and contents of the thoracic paravertebral space.",
+  "a": "- Wedge beside the vertebral column\n- Anterolateral: **parietal pleura**; posterior: **superior costotransverse ligament**; medial: vertebral body, disc, foramen; above/below: rib heads\n- Endothoracic fascia divides it into anterior and posterior compartments\n- Contents: fat, spinal nerve, dorsal ramus, intercostal vessels, rami, sympathetic chain\n- Communicates with epidural and intercostal spaces",
+  "sec": "Paravertebral and erector spinae plane blocks: anatomy and technique",
+  "src": "Nair, BJA Educ 2020 (PMC full text)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a thoracic paravertebral block performed?",
+  "a": "- Level **T4–T5** for thoracic surgery\n- Landmark: **2.5–3 cm** lateral to spinous process, to transverse process (~4 cm), walk off, advance **1–1.5 cm** to loss of resistance (failure 2–6%)\n- Ultrasound in plane; correct injection pushes pleura down (failure 0–2.3%)\n- Single shot **20–25 mL** covers 4–5 dermatomes; 0.25%; infusion 0.1–0.2 mL/kg/h",
+  "sec": "Paravertebral and erector spinae plane blocks: anatomy and technique",
+  "src": "Nair, BJA Educ 2020 (PMC full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of paravertebral block and how does it compare with epidural?",
+  "a": "- Hypotension, vascular puncture, pneumothorax, nerve injury each **<1%**; epidural spread **2.1%**\n- Relative contraindications: coagulopathy, spinal deformity, previous thoracic surgery, empyema, tumour in space\n- vs epidural after thoracotomy (Cochrane): similar pain relief, less hypotension, itch, retention, nausea; no mortality difference",
+  "sec": "Paravertebral and erector spinae plane blocks: anatomy and technique",
+  "src": "Nair, BJA Educ 2020 (PMC full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the erector spinae plane block and its mechanism.",
+  "a": "- Plane between transverse process tips and erector spinae\n- Sagittal probe ~3 cm from midline; needle onto transverse process; test dose lifts muscle\n- **20–30 mL** usual; spreads **3–6 levels**\n- Dorsal rami blocked consistently; variable passage to paravertebral/epidural; lateral cutaneous branches usually missed\n- End point further from pleura and cord",
+  "sec": "Paravertebral and erector spinae plane blocks: anatomy and technique",
+  "src": "Chin & El-Boghdadly, Can J Anesth 2021; Nair, BJA Educ 2020 (PMC full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How common is chronic pain after thoracotomy and VATS?",
+  "a": "- Post-thoracotomy pain syndrome (IASP): pain along scar **≥2 months**\n- Thoracotomy: **57%** at 3 months, **47%** at 6 (meta-analysis); unchanged since 1990s\n- VATS: **35.3%** pooled; 10.5% score >3\n- Bayman 2017: VATS vs thoracotomy not significantly different; severe in few\n- Neuropathic features ~30%",
+  "sec": "Chronic pain after thoracotomy and VATS, and intercostal nerve injury",
+  "src": "Bayman 2014, 2017; Chen 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What causes and predicts chronic post-thoracic surgery pain?",
+  "a": "- **Intercostal nerve injury**: retractor, drains, rigid ports\n- Strongest predictor: **acute pain** in first days (each NRS point ~1.27-fold)\n- Three-port VATS OR **4.32**; female OR 1.58; longer drainage; post-op chemo\n- Analgesia protective (OR 0.54)",
+  "sec": "Chronic pain after thoracotomy and VATS, and intercostal nerve injury",
+  "src": "Bayman 2017; Chen 2023; Miyazaki 2024",
+  "tag": "complication"
+ },
+ {
+  "q": "What surgical evidence supports intracostal closure and VATS for reducing pain?",
+  "a": "- **Cerfolio 2003** (280, non-randomised): intracostal sutures through drilled holes: pain 5.5 vs 3.3 at 2 weeks, 1.6 vs 0.6 at 3 months\n- Leandro 2014 (RCT ~30): less pain, better spirometry\n- **Bendixen 2016** (206 RCT): VATS vs anterolateral thoracotomy: moderate–severe pain first 24 h **38% vs 63%**, less over 52 weeks, better EQ-5D",
+  "sec": "Chronic pain after thoracotomy and VATS, and intercostal nerve injury",
+  "src": "Cerfolio 2003 (abstract); Leandro 2014; Bendixen 2016 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which analgesic strategies prevent chronic pain after thoracic surgery?",
+  "a": "- **Regional analgesia** most effective (epidural/paravertebral; single-shot PVB worse than epidural after thoracotomy)\n- Pre-emptive epidural: no benefit\n- **Cryoanalgesia**: more neuropathic pain; not recommended\n- Ketamine 0.2 mg/kg without a block: 20.2% vs 61.4% at 3 months\n- Gabapentinoids not routine",
+  "sec": "Chronic pain after thoracotomy and VATS, and intercostal nerve injury",
+  "src": "Brulotte 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "How common is lung hernia after minimally invasive cardiac surgery and how is it repaired?",
+  "a": "- 20 of 1,381 (~1.4%, calculated); obesity, mitral surgery; intercostal space chosen too low\n- Bulge on coughing; **CT** test of choice; **don't needle it**\n- Repair: excise sac, rib-approximation sutures, layered closure; chest strap 2–3 weeks",
+  "sec": "Lung hernia, and sternotomy and clamshell wound complications",
+  "src": "Cetinkaya, J Surg Case Rep 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the rates and risk factors for sternal complications after clamshell for lung transplant?",
+  "a": "- Kim 2025: **11.4%** needing surgery (historical up to 30–40%)\n- Median ~3 months\n- Risk: **AKI** (OR 2.67), male sex\n- Repeated debridement, NPWT, flap closure; no closure device proven better\n- Both IMAs divided in clamshell",
+  "sec": "Lung hernia, and sternotomy and clamshell wound complications",
+  "src": "Kim, J Thorac Dis 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "Compare subxiphoid and left anterior mini-thoracotomy for pericardial window.",
+  "a": "- Subxiphoid: less opioid in 48 h (**32.4 vs 78.3 mg**), earlier extubation\n- But more recurrent effusion (**9.4% vs 0%**)",
+  "sec": "Lung hernia, and sternotomy and clamshell wound complications",
+  "src": "Langdon 2016 (Cardiac 16)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the best evidence for treating post-pneumonectomy empyema?",
+  "a": "- 12 retrospective series\n- Drainage/irrigation alone: ~**31%** success\n- Open strategies (Clagett, open window, thoracomyoplasty): **80–95%**\n- Early vs delayed open window: resolution **3 vs 38 months**\n- With fistula: thoracoplasty 91% vs 61%",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Zahid, ICVTS 2011 (BET, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "How effective is autologous blood pleurodesis for persistent air leak?",
+  "a": "- After lung surgery: **70–81%** stopped in 12 h; **95–100%** in 48 h\n- Overall success **92.7%** (76.6% single injection)\n- Recurrence 0–29% vs 35–41% with drainage\n- Minor complications 0–18%; optimal volume **100 mL**\n- Consider in pneumothorax when surgery unsuitable or talc failed (incl. ARDS)",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Chambers BET (abstract only, citation incomplete)",
+  "tag": "number"
+ },
+ {
+  "q": "How do beta-2 agonists and antimuscarinics bronchodilate, and why does tiotropium last?",
+  "a": "- β2: **Gs → adenylyl cyclase → cAMP → PKA** → less calcium → relaxation\n- Antimuscarinics block **M3** (airway); M2 heart\n- Tiotropium: prolonged at M1/M3, dissociates quickly from **M2**; 18 µg once daily",
+  "sec": "Bronchodilator pharmacology: beta-2 agonists, antimuscarinics, methylxanthines and inhaled corticosteroids",
+  "src": "StatPearls (summarising tool)",
+  "tag": "drug"
+ },
+ {
+  "q": "Give onset and duration of salbutamol, salmeterol and indacaterol.",
+  "a": "- **Salbutamol**: <5 min, 3–6 h\n- **Salmeterol**: up to 15 min, ≥12 h\n- **Indacaterol**: ~5 min, up to 24 h\n- Formoterol + ICS as SMART in asthma; LABA alone in asthma contraindicated",
+  "sec": "Bronchodilator pharmacology: beta-2 agonists, antimuscarinics, methylxanthines and inhaled corticosteroids",
+  "src": "StatPearls",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the adverse effects of beta-2 agonists and antimuscarinics relevant after thoracic surgery?",
+  "a": "- β2: tremor, tachycardia, arrhythmia; **hypokalaemia**, hypomagnesaemia, **hyperglycaemia**, lactic acidosis\n- Antimuscarinics: dry mouth, **urinary retention** (relevant with epidural/PVB), angle-closure glaucoma, ileus\n- Theophylline adds arrhythmia risk\n- Refractory bronchospasm: glycopyrrolate 3.2 µg/kg or atropine 6–10 µg/kg",
+  "sec": "Bronchodilator pharmacology: beta-2 agonists, antimuscarinics, methylxanthines and inhaled corticosteroids",
+  "src": "StatPearls; GOLD 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What does GOLD 2025–26 say about exacerbation treatment and ICS?",
+  "a": "- SABA ± SAMA first; start maintenance soon after\n- Systemic steroids **≤5 days**; antibiotics 5 days\n- Methylxanthines not recommended\n- ICS added to dual only with frequent exacerbations and raised eosinophils\n- 2026: escalate after even **one moderate** exacerbation",
+  "sec": "Bronchodilator pharmacology: beta-2 agonists, antimuscarinics, methylxanthines and inhaled corticosteroids",
+  "src": "GOLD 2025 Pocket Guide; GOLD 2026 key changes",
+  "tag": "guideline"
+ },
+ {
+  "q": "What mortality figures should you quote for UK lung cancer surgery?",
+  "a": "- NLCA 2026: **90-day survival 98.4%** (~1.6% die)\n- 7,878 curative-intent operations in 2024 (**21.8%**)\n- Median wait from referral **81 days**; only 12% within 49 days\n- SCTS blue book: in-hospital mortality **<2%**; median stay 5 days; 75% no complication",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "NLCA State of the Nation 2026; SCTS blue book 2018",
+  "tag": "number"
+ },
+ {
+  "q": "Compare STS and ESTS mortality figures after lung resection.",
+  "a": "- STS operative mortality **1.1%**, major morbidity 7.3% (140,927, 2015–22)\n- STS trend: 2.2% → 1.4%\n- ESTS 30-day: 3.6% (2007–13) → **1.6%** (2014–19)\n- Definitions differ: quote the source with the number",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "STS 2024 models (abstract); NQF 1790; ESTS Silver Book 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Give in-hospital mortality by type of lung resection.",
+  "a": "- Pneumonectomy: SCTS open **5.3%**; ESTS **5.5%**\n- Bilobectomy: ESTS **3.4%**\n- Lobectomy: SCTS open **2.1%**, VATS **1.0%**; ESTS **1.4%**\n- Sleeve lobectomy: SCTS **3.0%**\n- Segmentectomy ESTS 1.1%; wedge ~1.0%",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "SCTS blue book Table 2.01; ESTS 2007–19",
+  "tag": "number"
+ },
+ {
+  "q": "What does the STS count as major morbidity after lung resection?",
+  "a": "- Reintubation; tracheostomy; ventilation >48 h\n- ARDS; pneumonia; PE; BPF\n- Unexpected return to theatre (replaced \"bleeding requiring reoperation\")\n- MI",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "NQF worksheet 1790",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the common complication rates after lobectomy.",
+  "a": "- Prolonged air leak >5 days: ESTS **9.3%**; STS 11.1%; SCTS 10.5–13%\n- AF needing treatment **10.6%**\n- Pneumonia **3.3%**; atelectasis needing bronchoscopy 3.3%\n- Return to theatre **3.0%**; transfusion 3.4%\n- BPF **0.3%**; empyema 0.5%; PE 0.4%\n- 30-day readmission **8.2%**",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "STS (Brown 2021); ESTS; SCTS database",
+  "tag": "number"
+ },
+ {
+  "q": "What are the rates and consequences of bleeding after lung resection?",
+  "a": "- Swedish registry: re-exploration **1.2%** (lobectomy 1.4%); transfusion 3.8%\n- Bleeding by approach: VATS 2.2%, anterolateral 5.6%, **posterolateral 12.8%**; pneumonectomy 15.6%\n- 90-day mortality **9.4% vs 1.0%**; long-term HR **1.47**\n- Single-centre: no source found in **44%** of re-explorations",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "Dimberg 2024; EJCTS single-centre (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the risk of recurrent laryngeal nerve palsy after left upper lobectomy and how is it prevented?",
+  "a": "- Hanaoka: **14.4%**; 70% recovered (~5.7 months); 4 aspiration pneumonias\n- **Station 4L** dissection independent risk (OR 7.34)\n- Find ligamentum first; identify vagus above and below RLN origin; no energy device within ~3 mm",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "Hanaoka, J Thorac Dis 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "What evidence exists for ECMO in respiratory failure after lung resection?",
+  "a": "- Feeney 2022: 40 VV-ECMO runs after thoracic surgery; started ~day 5; 30-day survival **62.5%**; major bleeding 7/40\n- Post-pneumonectomy ARDS: 8 patients, 7 weaned, hospital survival **50%**\n- No guideline found",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "Feeney ASAIO J 2022; CTSNet abstract",
+  "tag": "number"
+ },
+ {
+  "q": "Summarise the complication figures for a viva after lung resection.",
+  "a": "- UK 90-day survival **98.4%**\n- Lobectomy ~1–2%, pneumonectomy ~5–6% in-hospital mortality\n- Air leak >5 days and AF ~**10%** each; pneumonia ~3%; return to theatre 2–3%; bleeding re-exploration ~1%\n- Fistula ~0.3% (lobectomy), ~2% (pneumonectomy); RLN palsy after 4L up to **1 in 7**",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "Page viva summary (NLCA, STS, ESTS, SCTS)",
+  "tag": "viva"
+ },
+ {
+  "q": "What changes does GOLD 2027 reportedly make, relevant to the thoracic tab?",
+  "a": "- Group A initial therapy now a **LAMA**\n- CT at least once in every COPD patient where available (LVR evaluation, screening)\n- Neither 0.7 ratio nor LLN intrinsically right; six pre-COPD groups\n- Label older GOLD lines superseded (news reports only)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Healio, HCPLive (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Two weeks after right pneumonectomy a man has fever and copious foul sputum with more air in the space. What are your first moves?",
+  "a": "- Suspect **BPF**; compare film with discharge film (trend matters)\n- **Operated side down**, resuscitate, antibiotics\n- Chest drain on fistula side, **a space or two higher** (raised diaphragm)\n- Bronchoscopy for diagnosis (saline bubbles if small)\n- Chapter incidence: 4.5–20% after pneumonectomy",
+  "sec": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "src": "TSRA Clinical Scenarios ch. 10",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the three principles of surgical repair of a post-pneumonectomy fistula, and how is timing decided?",
+  "a": "- <14 days and fit: early repair; >14 days: drain, rebuild nutrition, then operate\n1. **Debride and wash out** the space\n2. **Revise the stump**: ≤**1 cm** from carina; buttress with muscle, pericardial fat or omentum\n3. **Obliterate the space**: Clagett, muscle transposition, thoracoplasty (rare)",
+  "sec": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "src": "TSRA Clinical Scenarios ch. 10",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you make an open window, and when does bronchoscopic closure work?",
+  "a": "- Open window: U-shaped incision over dependent space; skin flap; resect 2–3 rib segments; sew flap to parietal pleura; pack or VAC\n- Last resort if too malnourished\n- Bronchoscopic: fistula **>8 mm** rarely closes (Mazzella uses 5 mm); bridge in high risk",
+  "sec": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "src": "TSRA Clinical Scenarios ch. 10",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you reach a retracted left main bronchial stump?",
+  "a": "- **Right posterolateral thoracotomy**: retract right lung, open mediastinal pleura below carina\n- Or **median sternotomy** (transpericardial): between SVC and aorta, open posterior pericardium at carina\n- Central ECMO if exposure poor or unstable\n- Prevent: cover pneumonectomy stump with vascularised tissue",
+  "sec": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "src": "TSRA Clinical Scenarios ch. 10",
+  "tag": "technique"
+ },
+ {
+  "q": "A 75-year-old with dysphagia has a 5 × 6 cm cavity with an air-fluid level in the RLL superior segment. How do you manage it?",
+  "a": "- **Aspiration abscess** (dependent segments)\n- Antibiotics with anaerobic cover **6–8 weeks**, physio, nutrition\n- **Exclude cancer**: bronchoscopy (tumour, foreign body); biopsy wall if suspicious\n- Not resolving: radiological catheter drainage through fused pleura (has largely replaced surgery)",
+  "sec": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "src": "TSRA Clinical Scenarios ch. 11",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the indications for surgery for lung abscess, and what operation?",
+  "a": "- ≤10% need it: obstruction (tumour/foreign body), MDR organism, abscess **>6 cm**, massive haemoptysis, rupture with empyema/fistula, cancer not excluded\n- Resect only involved lung; DLT; convert VATS early\n- **Cavernostomy** if unstable or alternative is pneumonectomy (high fistula/empyema)",
+  "sec": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "src": "TSRA Clinical Scenarios ch. 11",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the current guidance on managing an aspergilloma?",
+  "a": "- **BTS 2025**: watch new aspergilloma ≥12 months; no routine surgery/antifungals if asymptomatic\n- Haemoptysis: **itraconazole** first line; surgery mainly for recurrent major haemoptysis despite antifungals (mortality up to 4%)\n- Antifungal cover ≥2 weeks before and after resection\n- Book (2020): operate for any haemoptysis, enlargement, immunosuppression, rising IgG, HIV",
+  "sec": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "src": "BTS clinical statement 2025 (checked 18 Dec 2026); TSRA CS ch. 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is pulmonary mucormycosis treated?",
+  "a": "- Reverse the cause (DKA, neutropenia)\n- ECMM/MSG-ERC 2019: **liposomal amphotericin B 5–10 mg/kg/day** (strong); isavuconazole or posaconazole alternatives\n- **Early complete surgery** whenever possible (strong): debride lung and chest wall\n- Book said amphotericin 1–1.5 mg/kg/day",
+  "sec": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "src": "Cornely, Lancet Infect Dis 2019 (checked 18 Dec 2026); TSRA CS ch. 11",
+  "tag": "drug"
+ },
+ {
+  "q": "When and how is MDR-TB resected?",
+  "a": "- Persistent culture-positive cavity (reservoir shielded from drugs); complications\n- Build nutrition; V/Q if borderline\n- Extrapleural dissection; intrapericardial control for frozen hilum; cover stump\n- Soiled pneumonectomy: planned Eloesser, later Clagett\n- WHO 2025: elective partial resection with regimen (conditional, very low certainty)",
+  "sec": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "src": "TSRA Clinical Scenarios ch. 11; WHO module 4 (2025)",
+  "tag": "decision"
+ },
+ {
+  "q": "A patient in ICU is coughing up cupfuls of blood. What is your primary survey?",
+  "a": "- **A**: RSI, large single-lumen tube for bronchoscope\n- **B**: confirm ventilation; bronchoscope to clear clot and lateralise; if swamped, advance tube into **good** main bronchus or blocker; **bleeding side down**\n- **C**: large-bore access, blood, reverse coagulopathy\n- Patients die of **asphyxia**, not blood loss",
+  "sec": "Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)",
+  "src": "TSRA Clinical Scenarios ch. 14",
+  "tag": "viva"
+ },
+ {
+  "q": "What numbers define massive haemoptysis and its mortality?",
+  "a": "- Chapter: **200–1000 mL/day**; ~1.5% of episodes; ~400 mL in airways impairs gas exchange\n- 90–95% **bronchial**\n- Mortality 71% if >600 mL in 4 h\n- CIRSE: life-threatening = **>100 mL/24 h** or causing respiratory failure/instability\n- Notes: ~150 mL/24 h or >100 mL/h",
+  "sec": "Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)",
+  "src": "TSRA Clinical Scenarios ch. 14; CIRSE 2022",
+  "tag": "number"
+ },
+ {
+  "q": "Describe rigid bronchoscopy for massive haemoptysis.",
+  "a": "- Jet ventilation; rigid scope through cords\n- Suction to carina; intubate good main bronchus, ventilate\n- Lavage culprit with **1 L iced saline + 1 mg adrenaline**\n- Flexible through rigid for upper lobes, Fogarty balloon\n- Then single-lung ventilation for transfer to embolisation\n- Endobronchial tumour: thermal ablation with FiO2 **<0.34**",
+  "sec": "Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)",
+  "src": "TSRA Clinical Scenarios ch. 14",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results of bronchial artery embolisation and when is surgery needed?",
+  "a": "- CIRSE 2022: technical success **90–100%**; clinical 82–100% early, 70–92% later; recurrence up to **47%**; spinal cord infarction now <1%\n- CT angiography neck to renals first in severe bleeding\n- Surgery: PA bleeding from destructive process, or recurrence within 72 h of failed BAE\n- Lobectomy for haemoptysis mortality ~10%",
+  "sec": "Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)",
+  "src": "CIRSE Standards (Kettenbach 2022, checked 18 Dec 2026); TSRA CS ch. 14",
+  "tag": "number"
+ },
+ {
+  "q": "A week-old tracheostomy bleeds profusely. How do you manage it?",
+  "a": "- **Tracheo-innominate fistula**\n- Overinflate cuff; if fails, remove tube, intubate from above, **finger through stoma** pressing artery against sternum\n- Sternotomy, **ligate** innominate at origin and before bifurcation (not graft)\n- Repair trachea with muscle or thymus buttress",
+  "sec": "Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)",
+  "src": "TSRA Clinical Scenarios ch. 14",
+  "tag": "complication"
+ },
+ {
+  "q": "How should lung function results be expressed, and what are the GLI reference sets?",
+  "a": "- Compare with matched predicted values (sex, age, height, ethnicity)\n- GLI 2012 spirometry: **74,187** healthy non-smokers, 3–95 yrs; GLI 2017 TLCO\n- **LLN** = lower 5th percentile; **z = −1.64** = LLN; z-score better than % predicted\n- Absolute volumes rarely useful",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What spirometric warning signs indicate the need for ventilation in neuromuscular disease?",
+  "a": "- SpO2 fall and hypercapnia are **very late** signs\n- Repeated **FVC** is the better early warning\n- FVC **<20 ml/kg**, or **30% fall** in FVC or maximal inspiratory/expiratory pressure → need for ventilation",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What does BJA Education say about preoperative PFTs outside thoracic surgery?",
+  "a": "- PFTs are poor predictors of PPCs; clinical factors (recent infection, low SpO2) better\n- NICE: **no routine** preoperative spirometry; ASA 3–4 with respiratory disease only after senior advice\n- Asthma symptoms in previous 30 days predict bronchospasm better than tests\n- Unexpectedly low TLCO before surgery: always investigate",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the three domains of assessment before lung resection?",
+  "a": "- **Respiratory mechanics**: FEV1 (<60% → complications; ppo <30% → risk up to 60%)\n- **Parenchymal function**: TLCO (independent predictor of long-term survival)\n- **Cardiopulmonary reserve**: stair climb, shuttle, CPET (VO2 10–15 high risk vs >20)\n- Historical match test",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the four methods of calculating ppo lung function?",
+  "a": "- **Anatomical** (segment counting): best for lobectomy; exclude obstructed segments\n- **V/Q scintigraphy**: usually for pneumonectomy\n- Quantitative CT\n- Dynamic perfusion MRI\n- Methods mostly **underestimate**: above-threshold result supports resection",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the NICE criteria for LVRS quoted in BJA Education?",
+  "a": "- Severe COPD on maximal therapy, marked limitation\n- FEV1 and TLCO **both >20%**\n- PaCO2 **<7.3 kPa**\n- **Upper-lobe-predominant** emphysema on HRCT\n- Unclear heterogeneity: perfusion scan finds removable lung",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should a pneumonectomy space be drained and what should the film look like?",
+  "a": "- **Balanced or clamped** drainage only, never wall suction (pulls mediastinum across); remove ~24 h\n- Space fills with serosanguinous fluid over weeks–months; gentle shift **towards** operated side\n- Fistula: lower air-fluid level or mediastinal shift (Atlas: fall >1.5–2 cm)",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA ch. 13",
+  "tag": "technique"
+ },
+ {
+  "q": "How is post-pneumonectomy empyema managed with and without a fistula?",
+  "a": "- Early (<90 days): fever, sepsis, position-dependent cough; late: malaise\n- Without fistula: drain; VATS/open decortication if loculated; antibiotics; suspect occult fistula\n- With fistula and large infected space: **open drainage** (modified Clagett or Eloesser), repeated debridement\n- Later obliterate with serratus, trapezius or rectus flap",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 13 (checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the mechanism and risk factors for post-pneumonectomy pulmonary oedema?",
+  "a": "- More flow and PA pressure through remaining lung, smaller capillary volume, interrupted lymphatics, hyperinflation\n- Risk: **excess fluid**, lymphatic division, blood products, long operation, extensive resection\n- Steroids controversial\n- TSRA: onset <72 h, mortality **60–90%**; Atlas: days 2–4, 30–50% or >50%",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 13 (checked); FRCS Atlas",
+  "tag": "complication"
+ },
+ {
+  "q": "Explain the mechanism of post-pneumonectomy syndrome and how it is treated.",
+  "a": "- After **right** pneumonectomy heart and airway rotate counter-clockwise; left main bronchus compressed between PA and aortic arch or spine\n- Breathlessness, stridor, dysphagia; venous return not impaired (unlike herniation)\n- Free stump and bronchus, re-centre mediastinum, **saline prosthesis**\n- Classically >6 months after (Atlas)",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 13 (checked); FRCS Atlas",
+  "tag": "complication"
+ },
+ {
+  "q": "Day 8 after right pneumonectomy a man coughs up 300 mL of brownish-pink fluid and the air-fluid level has fallen 4 cm. What do you do?",
+  "a": "- **Early bronchopleural fistula**\n- First minute: **operated side down**, head up, high-flow O2, drain in that position, cultures, antibiotics, then bronchoscopy\n- <2 weeks = technical failure: re-thoracotomy, debride, re-close stump, vascularised flap\n- Cardiac herniation signs: cyanosis, raised CVP, hypotension, displaced apex",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked viva, checked vs TSRA ch. 13",
+  "tag": "viva"
+ },
+ {
+  "q": "Where does the FRCS Atlas disagree with TSRA on massive haemoptysis, and what does it add?",
+  "a": "- Definition: TSRA ~150 mL/24 h or >100 mL/h; Atlas **100–600 mL/24 h** or any volume threatening asphyxia\n- Aspergilloma unfit for lobectomy: **cavernostomy** with thoracoplasty/myoplasty\n- PA source in **5%** (TSRA); Rasmussen aneurysm (Atlas, not checked)\n- Imaging: CT bronchial angiography before embolisation",
+  "sec": "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, partly checked vs TSRA ch. 22",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is bronchopleural fistula commoner after right pneumonectomy?",
+  "a": "- Right main bronchus usually has **one** bronchial artery, left **two**: right stump less perfused\n- Left stump retracts **under the aortic arch** and is covered; right is longer and exposed in empty space\n- Keep right stump short and cover with vascularised tissue, especially after induction CRT, completion pneumonectomy, positive margin",
+  "sec": "Why fistula is commoner after right pneumonectomy: gap filled from the Atlas audit",
+  "src": "Atlas audit; standard anatomy (TSRA)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does the ATS case give for incidence, mortality and work-up of lung injury after resection?",
+  "a": "- Incidence about **2–4%** (12–15% if mild oedema counted); mortality **40–72%**\n- Risks: >3–4 L fluid/24 h, low ppo FEV1/DLCO, alcohol, induction therapy, high airway pressure, FFP, age >60, male, extent\n- Work-up: ABG, film, **CTPA**, echo, cultures, BAL",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "ATS critical care case (online)",
+  "tag": "number"
+ },
+ {
+  "q": "Distinguish primary and secondary lung injury after resection (Licker 2003).",
+  "a": "- **Primary** (27 of 37): no preceding event; onset **days 0–3**; mortality **26%**\n- **Secondary** (10): after pneumonia, fistula, aspiration or PE; onset **days 3–12**; mortality **60%**\n- Dulu: median presentation day 4 (1–22)",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Licker, Anesth Analg 2003 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which factors were and were not risk factors for lung injury in Alam 2007?",
+  "a": "- Risk: more perioperative fluid; lower ppo lung function, especially **DLCO**\n- **Not** risk factors after matching: induction therapy, transfusion, side\n- Lung injury 5.3%; mortality 25% vs 2.6% controls",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "Alam, Ann Thorac Surg 2007 (abstract)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the evidence for neuromuscular blockade and steroids in ARDS?",
+  "a": "- **ACURASYS**: 48 h cisatracurium started within 48 h: survival benefit\n- **ROSE** (2019): not reproduced\n- **DEXA-ARDS** (2020): 10 days dexamethasone in moderate–severe ARDS: more ventilator-free days, lower 60-day mortality\n- After pneumonectomy steroids debated (stump healing)",
+  "sec": "Respiratory failure after lung resection: lung injury, ventilation and the thoracic patient on ICU",
+  "src": "TSRA ch. 117; TSRA ch. 13",
+  "tag": "trial"
+ },
+ {
+  "q": "In Mazzella's Milan series, how common was BPF after lobectomy and how did patients fare?",
+  "a": "- **0.85%** of 5,150 lobectomies\n- Right lower and right upper lobectomy each **32%** of fistulae\n- 30-day mortality **18.2%**, 90-day **22.7%**\n- French registry (34,000): 0.94% at 30 days",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Mazzella, Cancers 2024; Jain 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What surgical options exist for an early fistula after lower or middle lobectomy when direct repair is impossible?",
+  "a": "- **Sleeve resection** or **completion pneumonectomy**\n- After lower or middle lobectomy: extra lobectomy with **bronchus intermedius** closed in healthy tissue\n- Surgical repair mortality **3.8–5.1%**",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Mazzella 2024; Wallwork & Belcher 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare bronchoscopic devices for closing a bronchopleural fistula.",
+  "a": "- Overall success **33–100%**\n- Coils: ~**80%**, best **<3 mm**\n- Endobronchial valves: pooled 82% but mostly peripheral APF, not stump fistulae\n- Amplatzer ASD/VSD occluders (off-label): 70% in 10\n- Watanabe spigots; stents as bridge for large central defects\n- CT-guided cyanoacrylate for late <6 mm: preliminary",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Jain 2026; Mazzella 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the chest film signs of lobar torsion, and how is middle lobe torsion prevented?",
+  "a": "- Film: rapidly progressive opacification, displaced lobe, inverted vascular pattern, **no shift towards** operated side\n- Prevention: fixing middle lobe after RUL lobectomy has **no good evidence**; suggested for high-risk anatomy\n- TSRA: some pexy a mobile middle lobe, others check orientation on inflation",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Brouillette 2025; Wallwork & Belcher; TSRA ch. 12",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What did the 2022 Delphi say about sealants and prolonged leaks after minimally invasive resection?",
+  "a": "- Sealants preferred after minimally invasive resection (**55%**), selectively in high risk\n- No consensus on treating a prolonged leak that does not settle on no suction\n- Blood patch, ambulatory valves, endobronchial valves not addressed",
+  "sec": "Air leak, bronchopleural fistula after lobectomy, lobar torsion and other airway complications",
+  "src": "Zaraca EJCTS 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG125 say about hand preparation and oxygenation in theatre?",
+  "a": "- First case: scrub with aqueous antiseptic, single-use nail brush or pick\n- Later cases: alcohol rub or antiseptic solution\n- Keep SpO2 **>95%** in major surgery and recovery\n- Don't use insulin routinely in non-diabetics to reduce SSI",
+  "sec": "Surgical site infection prevention: NICE NG125",
+  "src": "NICE NG125 1.3.1–1.3.15",
+  "tag": "guideline"
+ },
+ {
+  "q": "What prevents local anaesthetic systemic toxicity, and how does lipid work?",
+  "a": "- Ultrasound guidance; inject slowly (**<1 ml/s**) with frequent aspiration; adrenaline; track total dose\n- Reduce dose 10–20% in renal, cardiac, liver disease\n- Lipid thought to draw LA **out of tissue**\n- Propofol is **not** a substitute for lipid",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "CMAJ 2022; StatPearls; QRH 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "How do older LAST guidance versions differ from the 2023 QRH card?",
+  "a": "- AAGBI 2010: **1 L** of 20% lipid available where cardiotoxic doses given; lean body weight in very obese; draw blood before lipid\n- StatPearls: bolus over 1 min, 0.25 ml/kg/min, ≥10 min after stability, ceiling ~10 ml/kg in 30 min\n- StatPearls also avoids CCBs, beta-blockers, lidocaine",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "AAGBI 2010 notes; StatPearls",
+  "tag": "drug"
+ },
+ {
+  "q": "What causes methaemoglobinaemia with local anaesthetics and how is it treated?",
+  "a": "- **Prilocaine** metabolite **o-toluidine** oxidises haemoglobin, especially above max dose\n- Benzocaine and lidocaine can also\n- Treat with **methylene blue**",
+  "sec": "Local anaesthetics: pharmacology, maximum doses and systemic toxicity",
+  "src": "BJA Educ 2020; TSRA ch. 3",
+  "tag": "complication"
+ },
+ {
+  "q": "What does NICE NG115 say about theophylline, mucolytics, nebulisers and rehabilitation in COPD?",
+  "a": "- **Theophylline**: only after short- and long-acting bronchodilators or if inhalers impossible; monitor levels\n- **Mucolytics**: chronic productive cough; not routinely to prevent exacerbations\n- **Nebulisers**: distressing breathlessness despite maximal inhalers\n- **Rehab**: MRC ≥3; not if unable to walk, unstable angina or recent MI",
+  "sec": "Inhaled and oral therapy in COPD: NICE NG115",
+  "src": "NICE NG115",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why do the two routes to triple therapy in NG115 differ, and what about inhalers?",
+  "a": "- LABA+ICS → triple: fewer severe exacerbations without more pneumonia\n- LAMA+LABA → triple: smaller benefit, **more pneumonia**\n- Don't use oral steroid reversibility tests to decide ICS\n- Minimise inhalers; prescribe by brand/device; check technique",
+  "sec": "Inhaled and oral therapy in COPD: NICE NG115",
+  "src": "NICE NG115 rationale",
+  "tag": "drug"
+ },
+ {
+  "q": "Describe the roles of vasopressin, growth hormone and thyroid hormones in the stress response.",
+  "a": "- **Vasopressin**: water retention, vasoconstriction, haemostasis, stimulates ACTH; **3–5 days**\n- **GH**: minor; may limit muscle breakdown via IGF-1; no benefit from giving it\n- **T3** falls, recovers over days (T3 ~5× more active than T4)\n- Glucagon: brief rise, little effect",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Burton, CEACCP 2004",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the cytokine and acute phase response after surgery.",
+  "a": "- **IL-6** main cytokine; IL-1β, TNF-α, IL-8 peak day 1; IL-4, IL-10, TGF-β, IL-1ra limit\n- Liver: ↑ CRP, fibrinogen, complement, α2-macroglobulin; ↓ albumin, transferrin\n- Too much pro-inflammatory: SIRS; too much anti-: immunosuppression\n- Surgery shifts **Th1 → Th2**, lowers NK activity",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Cusack 2020; Burton 2004",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do propofol, volatile agents, alpha-2 agonists and nutrition modify the stress response?",
+  "a": "- **Propofol** TIVA 4–8 µg/mL may block cortisol fully; lowest protein breakdown\n- **Volatiles** suppress ACTH, cortisol, catecholamines more than propofol-remifentanil; no outcome difference in cardiac surgery\n- **Dexmedetomidine** lowered IL-6, IL-8, TNF, cortisol, glucose\n- Short fasting, carb loading reduce insulin resistance; normothermia helps",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Cusack, BJA Educ 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "Which operations cause the largest stress responses, and is suppressing it beneficial?",
+  "a": "- Largest: **cardiac surgery on bypass**, open aortic and abdominal surgery, joint replacement\n- Size follows size, invasiveness, duration of injury\n- GA barely changes cytokines (can't stop tissue trauma)\n- Long-term benefit of suppression **unproven**",
+  "sec": "Metabolic and endocrine response to surgery and trauma",
+  "src": "Cusack 2020; Burton 2004",
+  "tag": "physiology"
+ },
+ {
+  "q": "Distinguish healing by primary and secondary intention, and describe abnormal healing.",
+  "a": "- **Primary**: clean apposed edges (incision)\n- **Secondary**: infection, dehiscence, hypoxia, immune failure; granulation and epithelialisation; slower, more infection-prone\n- Excess: **hypertrophic scar and keloid**\n- Fetal wounds heal without scar until ~24 weeks",
+  "sec": "Wound healing: phases and factors",
+  "src": "StatPearls Wound Healing",
+  "tag": "physiology"
+ },
+ {
+  "q": "What artefacts affect V/Q scans, and how does planar scintigraphy assign lobes?",
+  "a": "- Artefacts: hot spots from clotted syringe blood; poor mixing via central/PA line; different V and Q positions\n- Planar: geometric mean of anterior/posterior counts; each lung in thirds\n- Right: upper=RUL, middle=RML, lower=RLL; left: upper=LUL, lower=LLL, middle shared\n- Oblique fissures invisible; RML can't be separated",
+  "sec": "V/Q and perfusion scintigraphy: reading the scan and using it for predicted postoperative function",
+  "src": "StatPearls; Arnon-Sheleg 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the dosing, catheter and contraindication details for paravertebral block?",
+  "a": "- Single shot lasts up to ~**18 h**; multiple injections 4–5 mL per level\n- Catheter: 3–5 mL via needle, thread **2–3 cm** beyond tip; reduce infusion in old/frail (vascular space)\n- Absolute: refusal, LA allergy\n- Relative: coagulopathy, deformity, previous thoracic surgery, empyema, tumour",
+  "sec": "Paravertebral and erector spinae plane blocks: anatomy and technique",
+  "src": "Nair, BJA Educ 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What do cadaver studies show about erector spinae spread, and what is the trade-off?",
+  "a": "- Thoracic cadaver studies: 12 of 16 showed some paravertebral dye, often in a minority of specimens\n- Deeper injection into inter-transverse tissue may improve paravertebral spread but raises **hypotension and motor block** risk\n- LA toxicity reported: respect max doses",
+  "sec": "Paravertebral and erector spinae plane blocks: anatomy and technique",
+  "src": "Chin & El-Boghdadly 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "How is post-thoracotomy pain syndrome defined, and how are neuropathic features screened?",
+  "a": "- IASP: pain recurring/persisting along scar **≥2 months**; chronic postsurgical pain >3 months\n- Neuropathic features ~30% on day 5 after VATS; up to 47% if nerve injured\n- Tools: **S-LANSS, painDETECT**",
+  "sec": "Chronic pain after thoracotomy and VATS, and intercostal nerve injury",
+  "src": "Miyazaki 2024; Brulotte 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "What do RATS, ESP and dexmedetomidine data show for chronic thoracic pain?",
+  "a": "- RATS: less acute pain than open; no difference in chronic pain from VATS\n- ESP vs PVB after VATS: chronic pain **34% vs 31%** (no difference)\n- Serratus block did not reduce chronic pain\n- Perineural dexmedetomidine with PVB: 3% vs 25% (small trials); bradycardia",
+  "sec": "Chronic pain after thoracotomy and VATS, and intercostal nerve injury",
+  "src": "Brulotte 2025; Miyazaki 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "How are lung hernias classified?",
+  "a": "- By site: **cervical, thoracic, diaphragmatic**\n- By cause: **congenital or acquired** (traumatic, spontaneous, pathological)\n- Most acquired follow trauma or thoracic surgery\n- Poland syndrome costal aplasia may need reconstruction",
+  "sec": "Lung hernia, and sternotomy and clamshell wound complications",
+  "src": "Cetinkaya 2020; TSRA ch. 26",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the results of thoracomyoplasty and Clagett in post-pneumonectomy empyema series.",
+  "a": "- Thoracomyoplasty vs tube drainage ± window (Jadczuk): success **19/20 vs 1/15**; mortality 0 vs 5/15\n- Clagett (Zaheer, 84): success **81%**, mortality 7.1%\n- Modified Clagett (all with fistula): no recurrence at 1 yr\n- Repeated open debridement: success 86.7%",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Zahid ICVTS 2011",
+  "tag": "number"
+ },
+ {
+  "q": "What are the dosing and cautions for ipratropium and tiotropium?",
+  "a": "- **Ipratropium**: 17 µg/puff, 2 puffs up to QDS; nebulised 0.02%\n- **Tiotropium**: 18 µg capsule once daily (DPI) or 2 × 2.5 µg soft mist; not for acute bronchospasm\n- Cautions: narrow-angle glaucoma, BPH, ileus, myasthenia; capsules contain milk protein; CV safety signal",
+  "sec": "Bronchodilator pharmacology: beta-2 agonists, antimuscarinics, methylxanthines and inhaled corticosteroids",
+  "src": "StatPearls",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the position on beta-blockers in COPD/asthma, and on steroids around LVRS?",
+  "a": "- Non-selective β-blockers generally contraindicated in asthma and COPD; cardioselective case by case\n- Before LVRS: optimise therapy and **wean systemic steroids** (raise operative risk); after: inhaled bronchodilators, avoid steroids\n- GOLD 2025 added ensifentrine and dupilumab to follow-up",
+  "sec": "Bronchodilator pharmacology: beta-2 agonists, antimuscarinics, methylxanthines and inhaled corticosteroids",
+  "src": "StatPearls; TSRA ch. 17; GOLD 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "Give ESTS prolonged air leak and cardiopulmonary morbidity rates by operation.",
+  "a": "- Air leak >5 days: lobectomy **9.3%**, bilobectomy **12.1%**, segmentectomy 6.6%, wedge 3.7%, pneumonectomy 0.4%\n- Cardiopulmonary morbidity: lobectomy **13.8%**, bilobectomy 21.6%, pneumonectomy 21.4%, segmentectomy 8.7%, wedge 4.1%\n- BPF after pneumonectomy **1.9%**",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "ESTS Silver Book 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What do the SCTS database and Brown 2021 add on infection, ICU and readmission after resection?",
+  "a": "- SCTS infection prolonging stay: lobectomy 7.4%, pneumonectomy 9.4%, sublobar 3.0%\n- Unplanned ICU readmission: lobectomy **4.0%**, complex 6.2%, pneumonectomy 4.6%\n- Brown (39,734 lobectomies): readmitted patients had pneumonia **12.1% vs 2.5%**",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "SCTS database 2014–17; Brown, Ann Surg 2021",
+  "tag": "number"
+ },
+ {
+  "q": "What literature ranges and associations does the bleeding literature give after lung resection?",
+  "a": "- Re-exploration **0.9–2.6%**; transfusion 2.4–15%; mortality after re-exploration **8–17%**\n- Single centre (1,960): major haemorrhage 2.1%; reoperation 1.4% at median 17 h\n- Associations: male, preop anaemia, previous sternotomy, infection, adhesiolysis\n- Viva: ~1 in 100 lobectomies return; no source in almost half",
+  "sec": "Complication rates after lung resection: national audits, registries and published series",
+  "src": "Dimberg 2024; EJCTS single-centre abstract",
+  "tag": "number"
+ },
+ {
+  "q": "What is the differential and presentation of a post-pneumonectomy fistula, and its risk factors in TSRA ch. 10?",
+  "a": "- Differential: fistula, effusion, pneumonia in remaining lung\n- Fever, copious (salmon then foul) sputum, spill pneumonia, new leak; late cases discharge through chest wall\n- Risks: chemo/RT, long stump, poor nutrition, prolonged ventilation, tumour at margin, smoking, COPD, steroids\n- Chapter: 4.5–20% after pneumonectomy, 0.5–1% after lobectomy",
+  "sec": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "src": "TSRA Clinical Scenarios ch. 10",
+  "tag": "complication"
+ },
+ {
+  "q": "How do TSRA ch. 10 and the notes differ on managing a late post-pneumonectomy fistula?",
+  "a": "- Notes: don't re-dissect scarred hilum; open window\n- Chapter: keep space drained, build up patient, then **revise the stump**; open window last resort\n- Zahid BET: open strategies succeeded 80–95%\n- Endoscopic size limit 8 mm (chapter, Wallwork) vs 5 mm (Mazzella)",
+  "sec": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "src": "TSRA Clinical Scenarios ch. 10; Zahid 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the differential for a cavitating lung lesion and how are samples best obtained?",
+  "a": "- Pneumonia, TB, invasive fungus, abscess, bronchiectasis, cancer (post-obstructive or cavitating)\n- Ask duration, immune status, structural lung disease; check teeth\n- Sputum culture negative in ~half; better: **bronchoscopic lavage**, EBUS aspirate, transthoracic aspiration\n- Organisms: Peptostreptococcus, Bacteroides, Staph, Strep, Klebsiella",
+  "sec": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "src": "TSRA Clinical Scenarios ch. 11",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage a stable patient with moderate haemoptysis, and an endobronchial tumour bleeding after lavage?",
+  "a": "- Stable, minor/moderate: sedation, antitussives, BP control, **avoid bronchodilators** (dilate pulmonary vessels), CT angiography\n- Tumour: thermal ablation FiO2 <0.34\n- **CO2 laser** 0.23 mm, poor haemostasis; **argon plasma** 1–2 mm, oozing mucosa; **Nd:YAG** best for bleeding masses\n- Mid-tracheal tumour: straight to rigid bronchoscopy",
+  "sec": "Viva case: massive haemoptysis (TSRA Clinical Scenarios ch. 14)",
+  "src": "TSRA Clinical Scenarios ch. 14",
+  "tag": "technique"
+ },
+ {
+  "q": "How does BJA Education describe asthma diagnosis and COPD grading with PFTs?",
+  "a": "- Asthma: clinical; reversibility confirms; challenge tests (methacholine, histamine, mannitol, exercise) more sensitive; PEF variability **>20%** strongly suggests\n- COPD: post-BD FEV1/FVC **<70%** (may overdiagnose elderly; use LLN)\n- Severity: ≥80%, 50–<80%, 30–<50%, <30%\n- RV and FRC show hyperinflation",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "Who needs ppo values and how does the ERS/ESTS algorithm begin, per BJA Education 2019?",
+  "a": "- All guidelines start with **cardiac risk** (RCRI)\n- ACCP: ppo in **all**; BTS/SCTS, ERS/ESTS: only if FEV1/TLCO not clearly low risk\n- FEV1 and DLCO both >80%: up to pneumonectomy; either <80%: peak VO2\n- No CPET: stair climb; <22 m → CPET\n- CPET in aortic surgery: low AT → cardiac, high VE/VCO2 → PPCs",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does LVRS work and who benefits, according to BJA Education 2019?",
+  "a": "- Better elastic recoil, less hyperinflation, better muscle efficiency, lower intrathoracic pressure improves ventricular filling\n- NETT: no overall survival benefit; better QoL, dyspnoea, exercise in some\n- Most benefit: low exercise capacity with heterogeneous upper-lobe disease\n- FEV1 or TLCO **<20%**: unacceptable mortality",
+  "sec": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "src": "Ntima & Lumb, BJA Educ 2019 + erratum (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the risk factors for any complication after pneumonectomy, and what causes death after a fistula?",
+  "a": "- Older age, induction therapy, immunosuppression, **completion** pneumonectomy, inflammatory/infective disease, extended operations, extrapleural pneumonectomy\n- Fistula deaths (30–50%): mostly **sepsis, respiratory failure, malnutrition**; rarely bronchovascular\n- \"Accelerated Clagett\": debridement, irrigation, flap as one sequence (Atlas)",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 13 (checked); Atlas draft",
+  "tag": "complication"
+ },
+ {
+  "q": "What extra points about cardiac herniation does TSRA ch. 13 give?",
+  "a": "- Can follow **extended lobectomy** as well as pneumonectomy\n- Signs: cyanosis, raised CVP, hypotension, tachycardia, chest pain, displaced apex\n- Left: strangulated ventricle impairs diastole, systole, coronary perfusion\n- Arrest: consider reopening thoracotomy to reposition before theatre\n- Atlas: within 24 h (TSRA <72 h); stop suction; fenestrated patch",
+  "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 13 (checked); Atlas draft",
+  "tag": "complication"
+ },
+ {
+  "q": "Where do aspergillomas form, and how effective is bronchial artery embolisation according to the Atlas?",
+  "a": "- In old cavities from **TB** (checked) or bronchiectasis (not checked)\n- Atlas: BAE controls **>80–90%** (TSRA: most effective first treatment)\n- Emergency resection: failure/recurrence after BAE, or PA source",
+  "sec": "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 22; FRCS Atlas draft",
+  "tag": "number"
+ }
+]

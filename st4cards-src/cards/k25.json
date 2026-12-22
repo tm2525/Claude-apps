@@ -1,0 +1,485 @@
+[
+ {
+  "q": "What does the Wilkins echo score assess, and how is it interpreted?",
+  "a": "- Predicts the result of **percutaneous mitral commissurotomy** from leaflet anatomy\n- Four components (mobility, thickening, calcification, subvalvar thickening), each graded 1–4; total **4 to 16**\n- **8 or less favourable**; over 8 unfavourable (ESC/EACTS 2025: \"echo score >8\")\n- Older note says \"under 8\" (TSRA ch. 48); \"12 or more favours surgery\" is in the notes but not sourced",
+  "sec": "Valve: mitral stenosis, Wilkins and Cormier",
+  "src": "Wilkins 1988 (abstract); ESC/EACTS 2025; TSRA ch. 48",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe grades 1 and 4 for each component of the Wilkins score.",
+  "a": "- Mobility: 1 only leaflet tips restricted; 4 no or minimal forward diastolic movement\n- Thickening: 1 near normal (**4–5 mm**); 4 marked (**over 8–10 mm**)\n- Calcification: 1 single bright area; 4 extensive brightness through most of leaflet\n- Subvalvar: 1 minimal chordal thickening just below valve; 4 extensive thickening and shortening of all chords to papillary muscles",
+  "sec": "Valve: mitral stenosis, Wilkins and Cormier",
+  "src": "Wilkins 1988; wording from secondary reproductions (Anesth Analg 2016; 123sonography)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe grades 2 and 3 for each component of the Wilkins score.",
+  "a": "- Mobility: 2 mid and base reduced; 3 valve moves forward in diastole mainly from base\n- Thickening: 2 mid-leaflet, pronounced margins; 3 entire leaflet (**5–8 mm**)\n- Calcification: 2 scattered bright areas at margins; 3 brightness into mid-leaflet\n- Subvalvar: 2 chords thickened up to 1/3 length; 3 thickening to distal third of chords",
+  "sec": "Valve: mitral stenosis, Wilkins and Cormier",
+  "src": "Wilkins 1988; wording from secondary reproductions",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the limitations of the Wilkins score?",
+  "a": "- Does **not score commissural calcium or fusion** – the main cause of severe MR after PMC\n- Semi-quantitative, observer-dependent\n- 1,128 rheumatic patients: C-statistic **0.543**; with clinical variables 0.658 (Chichareon 2026)\n- Commissural calcification independently predicted MR after PMC (OR 1.69 early, 3.90 mid-term; Rostambeigi 2024)\n- Park 1991: valve area 0.9–2.2 cm² with score ≤8 vs 0.8–1.6 cm² over 8",
+  "sec": "Valve: mitral stenosis, Wilkins and Cormier",
+  "src": "Chichareon 2026, Rostambeigi 2024, Park 1991 (abstracts)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Cormier echo groups for mitral stenosis.",
+  "a": "(1,514 PMC)\n- **Group 1**: pliable, non-calcified, mild chordal thickening (16%)\n- **Group 2**: pliable, non-calcified, extensive subvalvular disease (59%)\n- **Group 3**: calcified valve, any extent on fluoroscopy (25%)\n- Group 3 is unfavourable for PMC (ESC/EACTS 2025)\n- Good immediate result (area ≥1.5 cm², MR Sellers ≤2) in **89%**; predictors: age, echo group, valve area, effective balloon dilating area",
+  "sec": "Valve: mitral stenosis, Wilkins and Cormier",
+  "src": "Iung, Cormier et al. Circulation 1996 (abstract); ESC/EACTS 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Padial score and what cut-off predicts severe MR after PMC?",
+  "a": "- Items (each 0–4): anterior leaflet uneven thickness, posterior leaflet uneven thickness, commissural disease (incl. calcification), subvalvular disease; total 0–16\n- **10 or more** predicts severe MR (sens 90%, spec 97%)\n- Inoue balloon: cut-off 8 gave sens 83%, spec 100% (Mezilis 1999)\n- Limitation: small case-control derivation (31 vs 31)",
+  "sec": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "src": "Padial 1996 (abstract); Mezilis 1999 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Nunes score for PMC and how does it perform?",
+  "a": "- MVA **≤1.0 cm²**: 2; max leaflet displacement **≤12 mm**: 3; commissural area ratio **≥1.25**: 3; subvalvular involvement: 3\n- Low 0–3, intermediate 5, high 6–11\n- Suboptimal result 16.9%, 56.3%, 73.8% (derivation n=204)\n- NRI over Wilkins **45.2%**",
+  "sec": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "src": "Nunes et al. Circulation 2014 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the Sutaria commissural score calculated?",
+  "a": "Each commissure on TOE:\n- No fusion, or calcified: **0**\n- Non-calcified fusion up to 5 mm from annulus: **1**\n- Non-calcified fusion over 5 mm: **2**\nTotal 0–4; **2 or more** predicted a good PMC result (positive accuracy 67%, negative 82%)",
+  "sec": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "src": "Sutaria et al. Heart 2006 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What features make a patient unfavourable for PMC (ESC/EACTS 2025)?",
+  "a": "- **Clinical**: old age, previous commissurotomy, NYHA IV, permanent AF, severe PH\n- **Anatomical**: echo score **over 8**; Cormier group 3; severe TR\n- Favourable: suitable anatomy, mild to moderate calcification, no severe subvalvular impairment",
+  "sec": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "src": "ESC/EACTS 2025 valvular guideline, Table 8",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the contraindications to PMC (ESC/EACTS 2025 Table 8)?",
+  "a": "- Area **over 1.5 cm²** (unless unexplained symptoms and favourable anatomy)\n- **LA thrombus**\n- More than mild MR\n- Severe or bicommissural calcification\n- No commissural fusion\n- Severe aortic disease or severe combined TS and TR needing surgery\n- CAD needing CABG",
+  "sec": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "src": "ESC/EACTS 2025 valvular guideline, Table 8",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 class recommendations for PMC in symptomatic MS?",
+  "a": "- Symptomatic without unfavourable features: PMC **I, B**\n- Suboptimal anatomy but no unfavourable clinical features: PMC first **IIa, C**",
+  "sec": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "src": "ESC/EACTS 2025 valvular guideline, Rec Table 8",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the Carpentier functional classification of mitral regurgitation.",
+  "a": "- **I**: normal leaflet motion – annular dilatation, perforation\n- **II**: excessive – prolapse or flail (chordal elongation/rupture, papillary rupture)\n- **IIIa**: restricted in systole and diastole – rheumatic, calcific\n- **IIIb**: restricted in systole – ischaemic tethering, dilated ventricle\nJet runs **away from a prolapsing** leaflet and **towards a restricted** one. Tricuspid uses the same scheme.",
+  "sec": "Valve: classifications and severity",
+  "src": "Cardiac 1 (TSRA ch. 59); Carpentier, year not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the El Khoury repair-oriented classification of aortic regurgitation.",
+  "a": "- **Ia**: normal cusps, dilated STJ\n- **Ib**: dilated sinuses and STJ – valve-sparing reimplantation\n- **Ic**: dilated VAJ – annular stabilisation (basal ring over ~27 mm predicts recurrence without it)\n- **Id**: cusp perforation – pericardial patch\n- **II**: cusp prolapse – free-margin plication or resuspension\n- **III**: cusp restriction – shaving, decalcification, patch extension",
+  "sec": "Valve: classifications and severity",
+  "src": "Boodhwani, El Khoury, JTCVS 2009 (abstract); Cardiac 4",
+  "tag": "classification"
+ },
+ {
+  "q": "What were the outcomes by El Khoury type in the validation series?",
+  "a": "264 repairs; freedom from AR over 2+ at 5 years:\n- Type I **82%**\n- Type II **95%**\n- Type III **76%**\nRestriction (III) predicts recurrence. More than one mechanism in 36%.",
+  "sec": "Valve: classifications and severity",
+  "src": "Boodhwani et al. JTCVS 2009 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the Sievers classification of bicuspid aortic valve.",
+  "a": "- **Main category (type)** = number of raphes: 0, 1 or 2\n- Supplement 1: spatial position of cusps or raphe (e.g. L/R)\n- Supplement 2: function (e.g. predominant stenosis)\n- 304 specimens: type 1 in 269, L/R raphe 216; type 0 in 21\n- El Khoury's group calls for retiring it for unicuspid valves",
+  "sec": "Valve: classifications and severity",
+  "src": "Sievers and Schmidtke, JTCVS 2007 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "What CT aortic valve calcium scores indicate severe AS (ESC/EACTS 2025)?",
+  "a": "Men / women (AU):\n- Unlikely: under 1,600 / under 800\n- Likely: **over 2,000 / over 1,200** (sens and spec ~85%)\n- Highly likely: over 3,000 / over 1,600\nUse in low-flow, low-gradient or discordant AS. ACC/AHA 2020: over 1,650 AU in paradoxical low flow. Unreliable in BAV, amyloid, fibrotic stenosis.",
+  "sec": "Valve: classifications and severity",
+  "src": "ESC/EACTS 2025; ACC/AHA 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What are the components of the TRI-SCORE?",
+  "a": "In-hospital mortality after isolated tricuspid surgery:\n- Age ≥70: 1\n- NYHA III–IV: 1\n- Right heart failure signs: **2**\n- Furosemide ≥125 mg/day: **2**\n- GFR under 30: **2**\n- Bilirubin above normal: **2**\n- LVEF under 60%: 1\n- Moderate or severe RV dysfunction: 1\nTotal 0–12",
+  "sec": "Valve: tricuspid and STS valve models",
+  "src": "Dreyfus et al. Eur Heart J 2022, Table 3",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the TRI-SCORE interpreted?",
+  "a": "- Low 0–3, intermediate 4–5, high **6 or more**\n- Predicted mortality: 0 1%, 3 5%, 4 8%, 5 14%, 6 22%, 8 48%, 9+ 65%\n- Registry (2,413): early intervention helped up to 5, not at 6+; isolated surgery improved 10-year survival at ≤3, and at 4–5 only after successful repair\n- Conflict: ESC/EACTS 2025 says no benefit \"over 6\"; calculator/registry call 6 or more high",
+  "sec": "Valve: tricuspid and STS valve models",
+  "src": "Dreyfus 2022; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What do the STS valve risk models predict and how were they developed?",
+  "a": "- Populations: isolated AVR, MVR, mitral repair; valve + CABG; isolated tricuspid calculator exists\n- Endpoints: operative mortality, stroke, renal failure, ventilation over 24 h, reoperation, DSWI, composite, prolonged/short stay\n- Operative mortality = any death in index admission or up to day 30 after discharge\n- 150,150 patients (2011–14); validated in 129,511; mortality C-statistic **0.775**",
+  "sec": "Valve: tricuspid and STS valve models",
+  "src": "Shahian, O'Brien et al. Ann Thorac Surg 2018 (STS PDF)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is STS-PROM banded, what defines low surgical risk for SAVR, and what are its limitations?",
+  "a": "- STS-PROM **under 4%** low, 4–8% intermediate, **over 8%** high (ESC 2024 CCS)\n- Low risk for SAVR: **under 70** with STS-PROM and EuroSCORE II under 4% (I, B, ESC/EACTS 2025)\n- Limitations: overestimates in TAVI candidates; not calibrated for type A dissection; misses frailty, cirrhosis, hostile chest, porcelain aorta",
+  "sec": "Valve: tricuspid and STS valve models",
+  "src": "ESC 2024 CCS; ESC/EACTS 2025; Shahian 2018",
+  "tag": "number"
+ },
+ {
+  "q": "What are the major criteria in Duke-ISCVID 2023?",
+  "a": "- **Microbiology**: typical organisms in ≥2 separate sets, or rare organisms in ≥3; Coxiella, Bartonella or Tropheryma by PCR; Coxiella phase I IgG over 1:800; Bartonella IgG over 1:800\n- **Imaging**: echo or cardiac CT (vegetation, perforation, abscess, pseudoaneurysm, fistula, new regurgitation, new partial dehiscence); FDG-PET/CT uptake on valve, graft, lead or prosthesis\n- **Surgical (new)**: IE seen at operation",
+  "sec": "Valve: endocarditis diagnostic criteria",
+  "src": "Fowler et al. Clin Infect Dis 2023, Table 1; MSD Manual reproduction",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the minor criteria in Duke-ISCVID 2023?",
+  "a": "- Predisposition: previous IE, prosthetic valve or repair, CHD, more than mild regurgitation/stenosis, CIED, HOCM, IDU\n- Fever **38.0 °C or more**\n- Vascular: emboli, septic pulmonary infarcts, cerebral/splenic abscess, mycotic aneurysm, ICH, conjunctival haemorrhage, Janeway lesions, purulent purpura\n- Immunological: GN, Osler nodes, Roth spots, RF\n- Microbiology short of major; PET uptake within 3 months of implantation",
+  "sec": "Valve: endocarditis diagnostic criteria",
+  "src": "Fowler 2023; MSD Manual reproduction",
+  "tag": "classification"
+ },
+ {
+  "q": "How are definite, possible and rejected IE defined under Duke-ISCVID and ESC 2023?",
+  "a": "- Definite clinical: **2 major; or 1 major + 3 minor; or 5 minor** (same in all)\n- Possible: Duke-ISCVID/Li 2000 **1 major + 1 minor, or 3 minor**; ESC 2023 1 major + 1–2 minor, or 3–4 minor\n- Rejected: firm alternative diagnosis; no relapse or no IE at surgery/autopsy after under 4 days of antibiotics; not meeting possible\n- Definite pathological: organism or active IE in vegetation, tissue, prosthesis, CIED or embolus",
+  "sec": "Valve: endocarditis diagnostic criteria",
+  "src": "Fowler 2023; Li 2000 (abstract); ESC 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How do Duke-ISCVID and ESC 2023 differ on PET after valve surgery, and how does Duke-ISCVID perform?",
+  "a": "- Duke-ISCVID (MSD reproduction): PET major only **3 months or more** after implantation (minor before); ESC 2023 counts periprosthetic uptake as major whatever the time\n- Duke-ISCVID drops echo minor and WBC SPECT; ESC keeps WBC SPECT/CT for early PVE\n- Sensitivity **84.2%** vs 74.9% (modified Duke); specificity 94% vs 82% for ESC 2023 (van der Vaart 2024)\n- Modified Duke missed 30% of definite E. faecalis IE",
+  "sec": "Valve: endocarditis diagnostic criteria",
+  "src": "Fowler 2023; ESC 2023; van der Vaart 2024 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the inputs of EuroSCORE II?",
+  "a": "- **Patient**: age, sex, Cockcroft-Gault CrCl (>85, 51–85, ≤50, dialysis), extracardiac arteriopathy, poor mobility, previous cardiac surgery, chronic lung disease, active endocarditis, critical preoperative state, insulin-treated diabetes\n- **Cardiac**: NYHA, CCS 4 angina, LV function (≥51, 31–50, 21–30, ≤20%), MI within 90 days, PH\n- **Operation**: urgency (elective, urgent, emergency, salvage), weight of procedure, thoracic aorta",
+  "sec": "Operative risk: EuroSCORE and STS",
+  "src": "Nashef 2012 (abstract); euroscore.org; QxMD",
+  "tag": "classification"
+ },
+ {
+  "q": "How are urgency categories defined in EuroSCORE II?",
+  "a": "- **Elective**\n- **Urgent**: cannot leave hospital without surgery\n- **Emergency**: before the next working day\n- **Salvage**: CPR before induction",
+  "sec": "Operative risk: EuroSCORE and STS",
+  "src": "euroscore.org calculator page",
+  "tag": "classification"
+ },
+ {
+  "q": "How was EuroSCORE II validated and what are its limitations?",
+  "a": "- 22,381 patients, 154 hospitals, 43 countries (2010)\n- Observed **4.18%** vs predicted 3.95%; AUC **0.8095**\n- A group estimate, not an individual prediction\n- Built mainly on elective surgery; only 1,636 aortic cases, not calibrated for type A; misses frailty, cirrhosis; overestimates in TAVI candidates\n- NACSA isolated AVR bands: low under 4%, medium 4–8%, high ≥8% (UK mortality 0.7%, 2.5%, 9.4%)",
+  "sec": "Operative risk: EuroSCORE and STS",
+  "src": "Nashef 2012 (abstract); Cardiac 10 (NACSA)",
+  "tag": "number"
+ },
+ {
+  "q": "Why was logistic EuroSCORE I recalibrated, and what does NACSA use now?",
+  "a": "- Built on 1995 European data; overpredicted as UK mortality fell (actual about a third of prediction)\n- 2010 data: actual **3.9%**; additive predicted 5.8%; logistic 7.57%\n- NACSA 2010–11 multiplied it by **0.73**\n- NACSA now uses an **annually recalibrated logistic EuroSCORE** for surgeon outcomes",
+  "sec": "Operative risk: EuroSCORE and STS",
+  "src": "Cardiac 10 (NACSA; Ohri 2022); Nashef 2012 abstract",
+  "tag": "number"
+ },
+ {
+  "q": "How does STS-PROM compare with EuroSCORE II?",
+  "a": "- Bands under 4%, 4–8%, over 8%\n- **Better calibrated than EuroSCORE II after CABG** (ESC 2024)\n- Tends to give lower mortality than EuroSCORE\n- In EXCEL, STS models predicted CABG but **not PCI** mortality",
+  "sec": "Operative risk: EuroSCORE and STS",
+  "src": "Cardiac 5 (ESC 2024 CCS); Cardiac 10; Shahian 2018",
+  "tag": "classification"
+ },
+ {
+  "q": "What is EuroSCORE 3 and what is its current status?",
+  "a": "- Presented at EACTS Oct 2026, not published: 143,652 patients, 107 centres, 2022–25\n- AUC **0.857** vs 0.836 for EuroSCORE II; EuroSCORE II overestimated by ~26%\n- Adds BMI, continuous eGFR, procedure-type weighting, emergency aortic surgery\n- Under regulatory review, no calculator: **EuroSCORE II remains the tool to quote**",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "News report of EACTS 2026 presentation (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which patient factors score highest in the Parsonnet score?",
+  "a": "- Age 70–74 / 75–79 / 80+: **7 / 12 / 20**\n- Dialysis-dependent: 10\n- LVEF under 30%: 4 (30–49%: 2)\n- Diabetes 3; hypertension (SBP >140) 3; weight ≥1.5 × ideal 3\n- Female 1; preoperative IABP 2\n- Catastrophic state: **30**\nSum = estimated % mortality",
+  "sec": "Operative risk: Parsonnet, ACEF and frailty",
+  "src": "Parsonnet 1989; weights from BMJ 1998 Table 1 (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which procedural factors score in the Parsonnet score, and how is it used for CUSUM?",
+  "a": "- CABG + valve 2; tricuspid replacement 3\n- AVR gradient ≤120: 5; >120: 7\n- MVR PASP <60: 5; ≥60: 8\n- Congenital 5; LV aneurysm 5; first reop 5; second+ reop 10; emergency after failed catheter 10; heart transplant 15\n- Bands: good 0–4%, fair 5–9%, poor 10–14%, high 15–19%, extremely high ≥20%\n- CUSUM: **logit(p) = −3.68 + 0.077 × Parsonnet**",
+  "sec": "Operative risk: Parsonnet, ACEF and frailty",
+  "src": "Parsonnet 1989; BMJ 1998 Table 1 (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the ACEF score calculated and how does it perform?",
+  "a": "- **Age ÷ LVEF (%)**, plus 1 if creatinine **over 2 mg/dL**\n- Higher is worse; no bands in abstract\n- Elective surgery: AUC **0.808** (isolated CABG 0.826)\n- Poor calibration, AUC 0.625 in a Brazilian cohort",
+  "sec": "Operative risk: Parsonnet, ACEF and frailty",
+  "src": "Ranucci 2009 (abstract); Mejía 2015 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is frailty assessed before cardiac surgery?",
+  "a": "- **Clinical Frailty Scale**: 1 very fit to 9 terminally ill; frail if **4 or more** (EACTS/EAPC 2023, not checked). Score usual state ~2 weeks before illness; if two levels fit take the higher\n- **5-m gait speed**: frail if under **0.8 m/s** (not checked)\n- **Essential Frailty Toolset**: chair rises, cognition, anaemia, hypoalbuminaemia; frail if 3+; strongest of 7 scales for 1-year death (OR 3.72) in 1,020 TAVI/SAVR",
+  "sec": "Operative risk: Parsonnet, ACEF and frailty",
+  "src": "Dalhousie CFS 2020; Afilalo 2017 (abstract); EACTS/EAPC 2023 via news report, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the SYNTAX score built?",
+  "a": "- Lesions ≥50% in vessels ≥1.5 mm\n- Segment weight (right dominant): LM **5** (6 left dominant); prox LAD 3.5; mid LAD 2.5; prox Cx 1.5; distal Cx 0.5; PDA 1\n- Multiplier: occlusion **×5**, 50–99% **×2**\n- Extras: occlusion features, trifurcation +3 to +6, bifurcation, aorto-ostial +1, tortuosity +2, length >20 mm +1, heavy calcium +2, thrombus +1, diffuse disease +1/segment",
+  "sec": "Coronary",
+  "src": "Sianos et al. EuroIntervention 2005 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do SYNTAX bands guide revascularisation in left main and three-vessel disease?",
+  "a": "- Bands: low **≤22**, intermediate 23–32, high **≥33**\n- LM (ESC 2024): PCI alternative at ≤22 (I, A); considered at 23–32 (IIa, A); 2018 class III at ≥33 removed – now PCI IIb, B at high surgical risk\n- 3VD (ESC/EACTS 2018): PCI I, A at 0–22 (diabetes IIb, A); III, A over 22\n- SYNTAXES 10 years: death higher with PCI at ≥33 (HR 1.41)\n- ESC 2024: use it in multivessel CAD (I, B)",
+  "sec": "Coronary",
+  "src": "ESC 2024 CCS; ESC/EACTS 2018; Cardiac 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does SYNTAX II add to the anatomical SYNTAX score?",
+  "a": "- Adds age, CrCl, LVEF, unprotected LM, PAD, female sex, COPD; gives 4-year mortality for CABG and PCI\n- C-index **0.725** internal, 0.716 external (anatomical alone 0.567, 0.612)\n- Diabetes did not alter the choice; overestimated death in EXCEL\n- SYNTAX II 2020: 5-year MACE c-index 0.62 (PCI), 0.67 (CABG); no prospective external validation",
+  "sec": "Coronary",
+  "src": "Farooq Lancet 2013 (abstract); Cardiac 5",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the CCS angina classes.",
+  "a": "- **I**: strenuous, rapid or prolonged exertion only\n- **II**: moderate exertion, slight limitation (rapid walking, after meals, cold, uphill, >1 flight)\n- **III**: mild exertion; difficulty walking 1–2 blocks or one flight at normal pace\n- **IV**: at rest",
+  "sec": "Coronary",
+  "src": "Cardiac 9 (ESC 2024 CCS)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the components of the TIMI score for UA/NSTEMI and its event rates?",
+  "a": "1 point each: age **65+**; 3+ risk factors; known stenosis ≥50%; ST deviation; 2+ angina episodes in 24 h; aspirin in 7 days; raised markers.\n14-day events: 0/1 4.7%, 2 8.3%, 3 13.2%, 4 19.9%, 5 26.2%, 6/7 **40.9%**",
+  "sec": "Coronary",
+  "src": "Antman et al. JAMA 2000 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the GRACE score variables?",
+  "a": "In-hospital death, c **0.83**:\n- Age (OR 1.7 per 10 years)\n- Killip class (2.0 per class)\n- Systolic BP (1.4 per 20 mmHg fall)\n- ST deviation (2.4)\n- **Arrest at presentation (4.3)**\n- Creatinine (1.2 per mg/dL)\n- Raised enzymes (1.6)\n- Heart rate (1.3 per 30 beats)",
+  "sec": "Coronary",
+  "src": "Granger et al. Arch Intern Med 2003 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is a true bifurcation lesion in Medina terms?",
+  "a": "- **Medina 1,1,1 or 0,1,1**\n- Both branches over 50%\n- Reference diameter **2.75 mm or more**",
+  "sec": "Coronary",
+  "src": "fc1 deck card 4",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the components of CHA2DS2-VA (ESC 2024)?",
+  "a": "- C chronic HF: 1\n- H hypertension: 1\n- A2 age ≥75: **2**\n- D diabetes: 1\n- S2 stroke/TIA/thromboembolism: **2**\n- V vascular disease: 1\n- A age 65–74: 1\n(CHA2DS2-VASc adds Sc female sex 1 – inferred from notes; Lip 2010 not opened)",
+  "sec": "Arrhythmia and anticoagulation",
+  "src": "ESC 2024 AF; ESC 2026 HF Table 18 (Sc point inferred)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is CHA2DS2-VA used to guide anticoagulation, including after thoracic surgery?",
+  "a": "- **2 or more**: anticoagulate (I); **1**: should be considered (IIa)\n- HCM or amyloid: anticoagulate regardless\n- Thoracic POAF in first 48 h (AATS 2014, VASc): 0 none, 1 consider, 2+ strongly consider\n- Bridging threshold: VASc ≥3 women, ≥2 men\n- LAAOS III enrolled VASc ≥2\n- POAF threshold unclear (EACTS 2024)",
+  "sec": "Arrhythmia and anticoagulation",
+  "src": "ESC 2024 AF; AATS 2014; EACTS 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the HAS-BLED items and its interpretation?",
+  "a": "- H hypertension; A abnormal renal/liver function; S stroke; B bleeding history; L labile INR; E elderly over 65; D drugs (antiplatelet, NSAID) and/or alcohol\n- **Over 2** = high bleeding risk (as quoted in the notes)\n- C statistic **0.72** (3,978 Euro Heart Survey); ORBIT calibrated better in ROCKET-AF\n- Item weights not found",
+  "sec": "Arrhythmia and anticoagulation",
+  "src": "Pisters 2010 (abstract); O'Brien 2015 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does AATS 2014 stratify POAF risk by thoracic operation?",
+  "a": "- **Low (<5%)**: bronchoscopy, mediastinoscopy, VATS wedge, pleural procedures, tracheostomy, oesophageal dilatation/stenting\n- **Intermediate (5–15%)**: segmentectomy, VATS sympathectomy, laparoscopic Nissen/myotomy, Zenker's\n- **High (>15%)**: lobectomy, pneumonectomy, tracheal/carinal resection, anterior mediastinal mass, pleurectomy, LVRS, transplant, oesophagectomy, pericardial window",
+  "sec": "Arrhythmia and anticoagulation",
+  "src": "AATS 2014 (Thoracic 7)",
+  "tag": "classification"
+ },
+ {
+  "q": "What prophylaxis and monitoring does AATS 2014 recommend for POAF after thoracic surgery?",
+  "a": "- **Telemetry 48 to 72 h** after intermediate/high-risk operations with VASc ≥2 or previous AF (I, C)\n- **Amiodarone** after intermediate/high-risk lung resection (IIa, A)\n- Patient factors: older age, male, previous arrhythmia, family history; modifiable: HTN, MI, HF, obesity, OSA, smoking, alcohol, hyperthyroidism, wide pulse pressure, MR, LVH",
+  "sec": "Arrhythmia and anticoagulation",
+  "src": "AATS 2014 (Thoracic 7)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe INTERMACS profiles 1 to 7 with nicknames and timing for MCS.",
+  "a": "- **1** crash and burn – within hours\n- **2** sliding on inotropes – within days\n- **3** dependent stability – elective, weeks–months\n- **4** frequent flyer (resting symptoms) – elective\n- **5** exertion intolerant (housebound) – variable\n- **6** walking wounded – variable\n- **7** advanced NYHA III – not indicated\nESC 2026: 1–2 temporary support first; 2–4 LVAD or listing; >4 only with high-risk features",
+  "sec": "Heart failure and shock",
+  "src": "ESC 2026 HF Figure 17; ISHLT 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the SCAI shock stages.",
+  "a": "- **A at risk**: warm, normal lactate; SBP ≥100\n- **B beginning**: raised JVP, perfused; SBP <90, MAP <60 or fall >30; HR ≥100\n- **C classic**: lactate **≥2**, cold, urine <30 mL/h; CI <2.2, PCWP >15; one drug/device beyond fluid\n- **D deteriorating**: worse despite therapy\n- **E extremis**: lactate **≥8**; pH <7.2; often CPR/ECPR\nArrest modifier: 2022 only arrest with coma (GCS <9)",
+  "sec": "Heart failure and shock",
+  "src": "Baran 2019; SCAI 2022 update (Cardiac 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the in-hospital mortality by SCAI shock stage, and how should a patient on ECLS be staged?",
+  "a": "- A **3.0%**, B 7.1%, C 12.4%, D **40.4%**, E **67.0%** (Jentzer 2019)\n- Stage by the patient, not the treatment: on ECLS with perfusion restored, stage is **C**",
+  "sec": "Heart failure and shock",
+  "src": "Jentzer 2019; Cardiac 15",
+  "tag": "number"
+ },
+ {
+  "q": "What does 'I NEED HELP' stand for in advanced heart failure?",
+  "a": "- **I** inotropes\n- **N** NYHA III–IV or high natriuretic peptide\n- **E** end-organ dysfunction\n- **E** EF **under 20%** (ESC 2026 adds poor RV)\n- **D** defibrillator shocks\n- **H** more than one HF admission in 12 months\n- **E** oedema / escalating diuretics\n- **L** low BP (SBP <90–100), high HR\n- **P** prognostic drugs cannot be up-titrated\nAny one triggers referral (ISHLT 1, B-NR; ESC I, A). Conflict: ISHLT 2023 MCS row gives EF ≤35%.",
+  "sec": "Heart failure and shock",
+  "src": "ISHLT 2024 Table 3; ESC 2026 HF",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the components of the Michigan RV failure risk score?",
+  "a": "- Vasopressor **4**\n- AST ≥80 IU/L 2\n- Bilirubin ≥2.0 mg/dL 2.5\n- Creatinine ≥2.3 mg/dL (or RRT) 3\nBands: ≤3 → 180-day survival 90%; 4–5 → 80%; **≥5.5** → 66%. AUC 0.73",
+  "sec": "Mechanical support and transplant",
+  "src": "Matthews et al. JACC 2008 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the EUROMACS-RHF and CRITT scores.",
+  "a": "- **EUROMACS**: ≥3 inotropes 2.5; INTERMACS 1–3 2; severe RV dysfunction 2; RA/PCWP ≥0.54 2; Hb ≤10 g/dL 1. 0–2: 11% RHF; >4: 43.1%. C-index 0.70; external AUC 0.58\n- **CRITT**: CVP >15, severe RV dysfunction, preop intubation, severe TR, HR >100. ≤1: 93% isolated LVAD successful; ≥4: 80% needed BiVAD; AUC 0.80. Weights differ by source (review 4, 2, 2.5, 3, 3; abstract gives ORs)",
+  "sec": "Mechanical support and transplant",
+  "src": "Soliman 2018; Atluri 2013 (abstract); Diagnostics 2024 Table 1 (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the RADIAL score?",
+  "a": "Primary graft failure after heart transplant, 1 point each:\n- **R** recipient RAP ≥10 mmHg\n- **A** recipient age ≥60\n- **D** diabetes\n- **I** inotrope dependence\n- **A** donor age ≥30\n- **L** ischaemia ≥240 min\nC-statistic 0.74; PGF 9%, lethality 80% in derivation",
+  "sec": "Mechanical support and transplant",
+  "src": "Segovia et al. JHLT 2011 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "Summarise ISHLT heart and lung PGD grading.",
+  "a": "- Heart mild: LVEF ≤40% or RAP >15, PCWP >20, CI <2.0 for >1 h; inotrope score <10\n- Moderate: inotrope score >10 or new IABP\n- Severe: mechanical support (ECMO, LVAD, BiVAD); IABP alone does not count\n- PGD-RV: RAP >15, PCWP <15, CI <2.0 with TPG <15 and/or PASP <50; or RVAD\n- Lung grade 3: oedema with P/F under 200 or ECMO for hypoxaemia, at T0, 24, 48, 72 h",
+  "sec": "Mechanical support and transplant",
+  "src": "Kobashigawa 2014 via Singh 2019; Snell 2017",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the ADD-RS and how does ESC 2024 use it?",
+  "a": "1 point per category: high-risk **condition** (Marfan/CTD, family history, AV disease, recent aortic manipulation, known aneurysm), high-risk **pain** (abrupt, severe, tearing), high-risk **exam** (shock, pulse deficit, neuro deficit, new AR murmur).\n- **≥2**: CT neck to pelvis without delay and/or TTE\n- **<2**: CXR, bloods, POCUS, D-dimer (**<500 ng/mL** makes AAS unlikely); CT if anything positive\n- ACC/AHA: 0 low, 1 moderate, 2–3 high",
+  "sec": "Aorta",
+  "src": "ESC 2024 aortic Figure 30; ACC/AHA 2022 Tables 24–25",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the AORTAs score?",
+  "a": "Alternative to ADD-RS:\n- Hypotension or shock **2**\n- Aneurysm, pulse deficit, neurological deficit, severe pain, sudden pain: 1 each\n- **2 or more** high",
+  "sec": "Aorta",
+  "src": "ESC 2024 aortic guideline (Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Penn classification of acute type A dissection.",
+  "a": "- **Aa**: no ischaemia – mortality ~5%\n- **Ab**: localised/branch malperfusion – OR 2.4\n- **Ac**: generalised (circulatory collapse/shock) – OR 3.4\n- **Abc**: both – OR **13.1**",
+  "sec": "Aorta",
+  "src": "EACTS/STS 2024 (Cardiac 6); original paper not opened",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the GERAADA score and how is it used?",
+  "a": "- Web calculator of **30-day mortality** after type A repair\n- Inputs: age, sex, preop resuscitation, previous cardiac surgery, intubation, catecholamines, AR grade, malperfusion, hemiparesis, extent, primary tear site\n- Low **<15%**, intermediate 15–30%, high **>30%**\n- EACTS/STS 2024 and ESC 2024 **IIa, C**; quote for risk and consent",
+  "sec": "Aorta",
+  "src": "EACTS/STS 2024; ESC 2024 (Cardiac 6)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are the Aristotle Basic and Comprehensive scores constructed?",
+  "a": "- **Basic (ABC)**: per procedure, potential mortality + morbidity + technical difficulty (expert panel); **1.5 to 15**\n- **Comprehensive (ACC)**: ABC + procedure-dependent (0–5) + independent factors (0–5); 1.5 to 25\n- Levels 1–4: 1.5–5.9 / 6.0–7.9 / 8.0–9.9 / 10–15; 5–6 ACC only\n- Examples: ASD 3.0–3.4; VSD 6.2; ASO 10–10.7; **Norwood 14.5**\n- Expert opinion; C 0.746 vs STAT 0.768",
+  "sec": "Congenital",
+  "src": "Lacour-Gayet 2004; Kansy 2013 (Congenital 5)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the STAT mortality categories?",
+  "a": "2020 mortality ranges:\n- 1: 0.2–1.3%\n- 2: 1.4–2.9%\n- 3: 3.0–6.8%\n- 4: 6.9–13.0%\n- 5: **13.5–38.7%**\nExample scores (0.1–5.0): ASD 0.1; ASO 0.8 (with VSD 1.4); mBT shunt 1.5; Norwood 4.0; truncus + IAA 5.0. C 0.791 (2020)",
+  "sec": "Congenital",
+  "src": "O'Brien 2009; Jacobs 2021 (Congenital 5)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is RACHS-1 and its mortality by category?",
+  "a": "- Consensus panel of 11 placed procedures; multiple procedures take the highest category\n- Mortality: 1 **0.4%**, 2 3.8%, 3 8.5%, 4 19.4%, 5 too few cases, 6 **47.7%**\n- Age, prematurity, major non-cardiac anomaly add risk\n- C 0.765",
+  "sec": "Congenital",
+  "src": "Jenkins et al. JTCVS 2002 (abstract); Congenital 5",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Ross classification of heart failure in children.",
+  "a": "Paediatric counterpart of NYHA:\n- **I**: no symptoms\n- **II**: infants mild tachypnoea/sweating with feeds; older dyspnoea on exertion\n- **III**: marked tachypnoea/sweating with feeds, long feeds, growth failure; older marked dyspnoea on exertion\n- **IV**: symptoms at rest (tachypnoea, recession, grunting, sweating)",
+  "sec": "Congenital",
+  "src": "Children 2018 Table 3 (secondary); not in the notes",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the KDIGO AKI stages.",
+  "a": "- **1**: creatinine 1.5–1.9 × baseline or rise ≥26.5 µmol/L in 48 h; urine <0.5 mL/kg/h for 6–12 h\n- **2**: 2.0–2.9 ×; <0.5 for ≥12 h\n- **3**: ≥3 × or ≥354 µmol/L or RRT; <0.3 for ≥24 h or anuria ≥12 h\nUse both; higher stage counts.",
+  "sec": "Postoperative",
+  "src": "KDIGO 2012; Nadim 2018 ADQI 20 (Cardiac 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why is creatinine unreliable for AKI after cardiac surgery, and how do STS and TSRA define AKI?",
+  "a": "- Haemodilution on bypass lowers creatinine: creatinine alone **misses ~30%**\n- AKI within 7 days; beyond is acute kidney disease\n- STS uses **stage 3 only**; TSRA uses **RIFLE**",
+  "sec": "Postoperative",
+  "src": "Nadim 2018 ADQI 20 (Cardiac 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the Fifth Universal Definition of MI (2026) reorganise MI types?",
+  "a": "- **Primary MI**: old type 1 (plus graft failure, stent thrombosis, restenosis after 30 days)\n- **Secondary MI**: old type 2, supply-demand; needs 70% stenosis or new wall motion abnormality\n- **Procedure-related MI**: old types 4 and 5; coronary complication within 30 days; PCI and surgery share criteria\n- Sex-specific 99th centiles required",
+  "sec": "Postoperative",
+  "src": "Fifth UDMI 2026 (EHJ Box 5 checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the tiers of procedure-related MI in the Fifth UDMI, and how did the Fourth define type 5?",
+  "a": "- **Considered**: suspected coronary complication + acute injury + symptoms/ECG/Q waves/unexplained deterioration\n- **Likely**: troponin rising above pre-procedure: **>5 × URL at 6 h after PCI**, **>35 × URL at 24 h after surgery** (called arbitrary)\n- **Confirmed**: angiographic complication and/or new RWMA or loss of viable myocardium\n- Fourth UDMI type 5: troponin **>10 × URL** within 48 h plus a supporting criterion",
+  "sec": "Postoperative",
+  "src": "Fifth UDMI 2026; EACTS 2024 PMI consensus",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the E-CABG bleeding grades and their mortality.",
+  "a": "- **0**: no products except 1 unit red cells – 0.2%\n- **1**: platelets, plasma (FFP/PCC) or 2–4 units – 1.1%\n- **2**: 5–10 units and/or reoperation for bleeding – 7.9%\n- **3**: **over 10 units** – **29.0%**",
+  "sec": "Postoperative",
+  "src": "Mariscalco et al. Ann Thorac Surg 2016 Table 1 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the UDPB items, BARC type 4 bleeding and WILL-BLEED?",
+  "a": "- **UDPB** (Dyke 2014): classes 0–4 (insignificant to massive); nine items incl. delayed sternal closure, 12-h drain loss, blood products, rFVIIa, re-exploration/tamponade (thresholds not found)\n- **BARC 4 (CABG)**: ICH within 48 h; reoperation after sternal closure; **≥5 units** in 48 h; drain **≥2 L in 24 h**\n- **WILL-BLEED**: CABG score predicting >4 units and/or reoperation",
+  "sec": "Postoperative",
+  "src": "Ranucci 2016; Trials 2020 (secondary); Cardiac 5",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the risk factors for deep sternal wound infection noted in the notes?",
+  "a": "- **Bilateral pedicled mammary harvest** in diabetics or the obese (skeletonise)\n- Re-exploration for bleeding\n- Prolonged ventilation\n(No DSWI risk score in the notes; El Oakley and Wright classification in k11)",
+  "sec": "Postoperative",
+  "src": "Cardiac 5; Cardiac 17",
+  "tag": "complication"
+ }
+]

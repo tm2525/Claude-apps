@@ -1,0 +1,1010 @@
+[
+ {
+  "q": "What are the types of pneumothorax and their key features?",
+  "a": "- **Primary spontaneous**: apical subpleural blebs; tall thin young men (**6:1**); <10% bilateral; smoking raises risk ~**20-fold**\n- **Secondary**: underlying lung disease, mostly COPD; more dangerous (low reserve)\n- **Traumatic/iatrogenic**\n- **Tension**: clinical diagnosis (hypotension, distended neck veins, tracheal deviation); decompress at once, don't wait for a film",
+  "sec": "Pneumothorax",
+  "src": "TSRA Review 3rd ed. ch. 23; BTS 2023 summary",
+  "tag": "classification"
+ },
+ {
+  "q": "What is catamenial pneumothorax and how is it managed surgically?",
+  "a": "- Pleural endometriosis; within **24 h before to 72 h after** onset of menstruation\n- About **30%** of operated pneumothoraces in women (TSRA); up to 25% (BTS)\n- Inspect and **repair the diaphragm** (fenestrations, deposits on central tendon of right hemidiaphragm)\n- Atlas (unchecked): resect/plicate, mesh, pleurectomy, postoperative GnRH analogue",
+  "sec": "Pneumothorax",
+  "src": "TSRA Review 3rd ed. ch. 23; BTS 2023 summary",
+  "tag": "classification"
+ },
+ {
+  "q": "How is pneumothorax size defined as large, and what does TSRA recommend by size and type?",
+  "a": "- Apex-to-cupola **≥3 cm** on erect film = large (~35% collapse)\n- Small primary stable: observe with O2, repeat film at **6 h**, discharge if no progression\n- Large primary: drain; Heimlich valve allows discharge\n- Small secondary: admit and observe; large secondary: **always drain**",
+  "sec": "Pneumothorax",
+  "src": "TSRA Review 3rd ed. ch. 23; BTS 2023 summary",
+  "tag": "number"
+ },
+ {
+  "q": "What are the TSRA indications for surgery after spontaneous pneumothorax?",
+  "a": "- Air leak **≥3 days**\n- **Second ipsilateral** pneumothorax\n- **First contralateral** pneumothorax\n- Spontaneous haemothorax\n- High-risk occupation (divers, pilots)\n- Living far from medical care",
+  "sec": "Pneumothorax",
+  "src": "TSRA Review 3rd ed. ch. 23; BTS 2023 summary",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the principles of surgery for spontaneous pneumothorax?",
+  "a": "- **Resect the bleb** or lesion\n- Obtain **pleural symphysis**: mechanical abrasion or apical parietal pleurectomy, ± chemical agent\n- Chemical pleurodesis only works if surfaces meet and the culprit lesion is dealt with\n- BTS 2023: conservative care acceptable for minimally symptomatic PSP **whatever its size**",
+  "sec": "Pneumothorax",
+  "src": "TSRA Review 3rd ed. ch. 23; BTS 2023 summary",
+  "tag": "technique"
+ },
+ {
+  "q": "When should decortication for fibrothorax be performed and when not?",
+  "a": "- Do: significant symptoms; drainage brings little improvement; **≥50% lung compression** on imaging; **six weeks** of conservative management failed\n- Don't: ipsilateral bronchus obstructed; pleural malignancy; uncontrolled infection; significant contralateral disease or prohibitive risk\n- Biopsy first if malignancy possible (fibrosis mimics mesothelioma)\n- If complete decortication impossible, incise the peel in several places",
+  "sec": "Fibrothorax and decortication",
+  "src": "TSRA Review ch. 23",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the three stages of empyema, their timing and the matching intervention?",
+  "a": "- **I Exudative** (1-2 weeks): free-flowing, no growth → **chest drain**\n- **II Fibrinopurulent** (2-4 weeks): fibrin, pus, loculations → **fibrinolytics or VATS drainage**\n- **III Organising** (4-6 weeks): pleural cast, trapped lung → **decortication**\n- Mixed stages common; thoracoplasty rarely, for refractory spaces",
+  "sec": "Empyema and pleural infection",
+  "src": "TSRA Review ch. 23; BTS 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the UK (BTS 2023) position on drains and intrapleural therapy in pleural infection?",
+  "a": "- Empyema = pus, positive Gram stain or culture; parapneumonic commonest cause\n- **Small-bore** drain initially; >14F causes more pain\n- **RAPID** score may stratify risk\n- **tPA + DNase** supported (MIST-2)\n- CT follow-up where symptoms persist, to exclude occult cancer",
+  "sec": "Empyema and pleural infection",
+  "src": "TSRA Review ch. 23; BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the commonest causes of malignant pleural effusion and the expected survival?",
+  "a": "- Lung **40%**, breast **25%**, lymphoma 10%, ovarian 5%, gastric 5%\n- Average survival **4-10 months** after diagnosis\n- Treatment palliative and fitted to the patient",
+  "sec": "Malignant pleural effusion",
+  "src": "TSRA Review ch. 24 (Coster, Ripley); BTS 2023 update",
+  "tag": "number"
+ },
+ {
+  "q": "What are the options for malignant pleural effusion and when is each used (TSRA)?",
+  "a": "- **Thoracentesis** first: diagnosis, relief, tests re-expansion; US-guided; <1% complications; caution **>2 L**\n- **Bedside chemical pleurodesis**: lung re-expands, unfit for theatre; talc/doxycycline/bleomycin; painful\n- **VATS pleurodesis**: fit for GA; **>90%** success; drains on suction up to 48 h; avoid NSAIDs\n- **IPC**: lung fails to re-expand or preference; TIME2: fewer re-interventions than talc; infection risk\n- BTS 2023: non-expandable lung → IPC first line",
+  "sec": "Malignant pleural effusion",
+  "src": "TSRA Review ch. 24 (Coster, Ripley); BTS 2023 update",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key epidemiological and diagnostic facts for mesothelioma?",
+  "a": "- Asbestos **85%**; latency **15-50 years** (Atlas 20-50)\n- Median survival ~**12 months**; 5-year ~10%\n- Chest pain suggests chest wall invasion: poor sign\n- Cytology low yield; **VATS pleural biopsy** preferred",
+  "sec": "Pleural mesothelioma",
+  "src": "TSRA Review ch. 24",
+  "tag": "number"
+ },
+ {
+  "q": "What are the histological subtypes of mesothelioma and their prognosis (TSRA vs course)?",
+  "a": "- TSRA: **epithelioid 55%** (best), biphasic 24% (intermediate), **sarcomatoid 22%** (worst, least response)\n- Course: epithelioid 50-70%, sarcomatoid 10-20%, mixed 20-30%\n- Atlas: epithelioid 60-70%, biphasic 20-30%, sarcomatoid 10-15%",
+  "sec": "Pleural mesothelioma",
+  "src": "TSRA Review ch. 24",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the 8th edition T descriptors for mesothelioma?",
+  "a": "- T1: ipsilateral pleura only\n- T2: adds diaphragm muscle or lung parenchyma\n- T3: locally advanced but potentially resectable – endothoracic fascia, mediastinal fat, solitary resectable chest wall focus, non-transmural pericardium\n- T4: unresectable – diffuse chest wall, peritoneum, contralateral pleura, mediastinal organs, spine, transmural pericardium/myocardium\n- N1 ipsilateral intrathoracic; N2 contralateral or supraclavicular",
+  "sec": "Pleural mesothelioma",
+  "src": "TSRA Review ch. 24",
+  "tag": "classification"
+ },
+ {
+  "q": "What do extended pleurectomy decortication and extrapleural pneumonectomy remove, and what survival does the IASLC database show?",
+  "a": "- R0 not achievable; aim **macroscopic complete resection**\n- **EPD**: all parietal and visceral pleura ± diaphragm/pericardium; lung kept\n- **EPP**: en bloc lung, pleura, hemidiaphragm, pericardium\n- IASLC median survival stage I-IV: P/D 23, 20, 19, 15 months; EPP 40, 23, 16, 12\n- TSRA predates MARS 2",
+  "sec": "Pleural mesothelioma",
+  "src": "TSRA Review ch. 24",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the headline results of MARS 2?",
+  "a": "- **335** patients, 26 UK hospitals: EPD + chemo vs chemo alone\n- Median survival **19.3 vs 24.8 months**\n- Restricted mean survival difference at 2 years **−1.9 months** (−3.4 to −0.3; p=0.019)\n- SAEs IRR **3.6** (2.3-5.5); worse quality of life",
+  "sec": "Pleural mesothelioma",
+  "src": "Lim, Lancet Respir Med 2024 (MARS 2, checked vs PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the thoracic duct course and why the level of injury determines the side of chylothorax.",
+  "a": "- Cisterna chyli (anterior to L2) → aortic hiatus at **T12** → right side between aorta and azygos → crosses left at **T5-6** behind oesophagus → left jugulo-subclavian junction\n- Anatomy varies in up to half\n- Flow **700-1,200 ml/day**, up to 2.4 L\n- Injury **below T5 → right**; above → left",
+  "sec": "Chylothorax",
+  "src": "TSRA Review ch. 25 (Digesu, Wilson)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the causes and consequences of chylothorax?",
+  "a": "- Surgical: **oesophagectomy 0.5-3.4%**; aortic surgery; lung resection with node dissection; division of inferior ligament\n- Trauma; tumour (**lymphoma** up to 70% of malignant cases); congenital\n- Chyle alkaline and bacteriostatic: few adhesions\n- Persistent loss: malnutrition and immunosuppression",
+  "sec": "Chylothorax",
+  "src": "TSRA Review ch. 25 (Digesu, Wilson)",
+  "tag": "complication"
+ },
+ {
+  "q": "What pleural fluid triglyceride and cholesterol values diagnose chylothorax and pseudochylothorax?",
+  "a": "- TG **≥110 mg/dL (1.24 mmol/L)**: 99% diagnostic\n- TG **≤50 mg/dL (0.56 mmol/L)**: excludes with 95% probability\n- Between: look for **chylomicrons**\n- Cholesterol **>200 mg/dL (5.2 mmol/L)** with crystals, no chylomicrons: **pseudochylothorax** (rheumatoid, TB)",
+  "sec": "Chylothorax",
+  "src": "TSRA Review ch. 25 (Digesu, Wilson)",
+  "tag": "number"
+ },
+ {
+  "q": "How is chylothorax managed conservatively, and when should you operate?",
+  "a": "- Drain and re-expand\n- Stop enteral intake, **TPN**; MCT diet theoretical alternative; somatostatin unproven\n- Lymphangiography with **thoracic duct embolisation**: 50-70% success\n- Operate when post-op leak **≥1 L/day for 3-5 days** despite enteral rest; morbidity rises beyond a week\n- Atlas (unchecked): >1,000 mL/day or >10 mL/kg/day; conservative trial if <500 mL/day",
+  "sec": "Chylothorax",
+  "src": "TSRA Review ch. 25 (Digesu, Wilson)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is thoracic duct ligation performed?",
+  "a": "- **Right VATS or thoracotomy, 7th space**\n- Cream or olive oil **2-3 h** before to show the leak\n- Ligate or clip duct **low in the right chest**; >90% success\n- No leak seen: **mass ligation** between aorta, spine, oesophagus, azygos and pericardium just above the hiatus\n- Mortality **2.1%**, morbidity 38.8%; prophylactic ligation at oesophagectomy not advised",
+  "sec": "Chylothorax",
+  "src": "TSRA Review ch. 25 (Digesu, Wilson)",
+  "tag": "technique"
+ },
+ {
+  "q": "What one-line answers should you have ready for pleural vivas?",
+  "a": "- Pneumothorax surgery: six indications\n- Empyema: name the stage, then matching intervention\n- Trapped lung with malignant effusion: **IPC, not talc**\n- Mesothelioma surgery: **quote MARS 2** before any case series\n- Chylothorax: TG thresholds, **1 L for 5 days**, mass ligation above hiatus",
+  "sec": "Viva points",
+  "src": "Thoracic 11 viva points summary",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the headline recommendations of the ERS/EACTS/ESTS 2024 pneumothorax guideline?",
+  "a": "- Updates 2015 ERS statement; 12 questions, **24 recommendations**, GRADE\n- Stable minimally symptomatic PSP: conservative (conditional)\n- PSP needing intervention: **needle aspiration over drain (strong)**\n- Ambulatory management (conditional); early surgery at first PSP if recurrence prevention first (conditional)\n- SSP with PAL: **autologous blood patch** (conditional)\n- No recommendation: valves, suction, adding pleurodesis to bullectomy, type of pleurodesis",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: headline recommendations",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024 (abstract only; superseded by full-text section)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the ERS/EACTS/ESTS 2024 surgical stance differ from BTS 2023?",
+  "a": "- ERS: surgery at first PSP is about **timing and patient choice** (conditional, shared decision)\n- ERS: evidence insufficient on adding pleurodesis or its method\n- BTS 2023: **conditionally recommends surgical pleurodesis and/or bullectomy**\n- ERS evidence gaps: persistent air leak, recurrence prevention",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: headline recommendations",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024 (abstract only; superseded by full-text section)",
+  "tag": "viva"
+ },
+ {
+  "q": "How are BTS 2018 recommendations graded, and is it still the current UK mesothelioma guideline?",
+  "a": "- A: high-quality meta-analyses/RCTs; B: high-quality cohort/case-control or extrapolated; C: acceptable cohort; D: case series/expert opinion; GPP\n- **Yes**: BTS 2023 pleural guideline excludes mesothelioma and points back to BTS 2018",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "BTS 2018 mesothelioma guideline (summary of recommendations)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does BTS 2018 recommend for diagnosis and staging of mesothelioma?",
+  "a": "- Don't exclude on symptoms/signs; urgent CXR; full **lifetime occupational history** incl. household exposure (D)\n- IASLC 8th edition staging; **contrast CT timed for pleura** first (D)\n- Avoid PET-CT for diagnosis **after talc**; MRI only if T detail changes management (D)\n- IHC: **≥2 mesothelial and ≥2 adenocarcinoma markers**; don't rely on cytology alone (D)\n- Biomarkers not for diagnosis/prognosis (B), screening (C)",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "BTS 2018 mesothelioma guideline (summary of recommendations)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does BTS 2018 recommend for surgery and pleural fluid management in mesothelioma?",
+  "a": "- Effusion: **talc or IPC by patient choice (A)**\n- **Talc rather than VATS partial pleurectomy** (A)\n- **No EPP (B)**\n- **No extended P/D outside a trial (D)**",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "BTS 2018 mesothelioma guideline (summary of recommendations)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does BTS 2018 recommend for chemotherapy and radiotherapy in mesothelioma?",
+  "a": "- First line PS 0-1: **cisplatin + pemetrexed** (A); carboplatin if cisplatin unsuitable (GPP)\n- Second line: not pemetrexed or vorinostat (A)\n- **No prophylactic tract radiotherapy (A)**; no pre/postoperative RT (A); no hemithorax RT (D)\n- Palliative RT for localised pain (D)\n- Regional MDT, nurse specialist, compensation advice, follow-up 3-4 monthly",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "BTS 2018 mesothelioma guideline (summary of recommendations)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2021 recommend on obtaining tissue and pathology in mesothelioma?",
+  "a": "- Specimen for unilateral pleural thickening [II, A]\n- **Thoracoscopy** preferred [III, B]; biopsy **≥3 separate sites** [IV, B]\n- Biopsy over cytology [IV, B]\n- **BAP1 and/or MTAP loss** supports diagnosis, required for mesothelioma in situ [IV, A]\n- Contrast CT chest/upper abdomen; PET-CT if macroscopic complete resection considered [III, B]",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "Popat et al., ESMO 2021 mesothelioma guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2021 say about surgery and radiotherapy in mesothelioma?",
+  "a": "- Surgery for tissue and staging [II, A]; to palliate effusion when drainage fails [II, A]\n- **Talc poudrage over VATS partial pleurectomy** [I, A]\n- Macroscopic complete resection in selected patients, expert centres [III, C]\n- **Lung-sparing EPD preferred to EPP** [III, B]\n- Prophylactic tract RT not recommended [I, D]; adjuvant RT can be considered, not standard [II, D]",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "Popat et al., ESMO 2021 mesothelioma guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2021 recommend for systemic therapy and effusion in mesothelioma?",
+  "a": "- Platinum-pemetrexed up to six cycles [I, A]; add **bevacizumab** [I, A]\n- **Nivolumab + ipilimumab** up to 2 years regardless of histology/PD-L1 [I, A]\n- Maintenance pemetrexed not recommended [II, E]\n- Second line nivolumab [I, A]\n- Pleurodesis [I, A]; IPC [I, B]; daily IPC drainage not better for breathlessness [I, E]\n- Don't use PD-L1/TMB to select [I, D]",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "Popat et al., ESMO 2021 mesothelioma guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Where do BTS 2018 and ESMO 2021 disagree on mesothelioma, and what did MARS 2 add?",
+  "a": "- Radical surgery: BTS no EPP (B), no EPD outside trial (D); ESMO selected MCR [III, C], EPD over EPP\n- PORT: BTS no (A); ESMO considered [II, D]\n- Bevacizumab: ESMO [I, A]; not licensed UK\n- MARS 2 tested exactly what BTS asked: supports BTS, runs against ESMO [III, C]\n- MARS 2 doesn't touch diagnostic thoracoscopy, talc, or palliation of effusion",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "Popat et al., ESMO 2021 mesothelioma guideline (full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "What was the design of MARS 2 and the breakdown of its serious adverse events?",
+  "a": "- UK phase 3, open-label pragmatic superiority; 26 hospitals, 2015-2021\n- 1,030 assessed; **335 randomised after two cycles** of chemo: EPD then 2-4 cycles (169) vs 2-4 cycles (166)\n- 86% epithelioid; median follow-up 22.4 months\n- Grade ≥3 SAEs **318 vs 169** (RR 3.6): cardiac 30 v 12, respiratory 84 v 34, infection 124 v 53",
+  "sec": "Mesothelioma guidelines: BTS 2018 and ESMO 2021, and what MARS 2 changed",
+  "src": "Popat et al., ESMO 2021 mesothelioma guideline (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design and interim result of CheckMate 743?",
+  "a": "- 605 untreated, unresectable, ECOG 0-1\n- **Nivolumab 3 mg/kg q2w + ipilimumab 1 mg/kg q6w** up to 2 years vs platinum-pemetrexed up to 6 cycles\n- Primary: OS; median **18.1 vs 14.1 months**, HR **0.74**; 2-year OS 41% vs 27%\n- Grade 3-4 treatment-related events 30% vs 32%",
+  "sec": "Mesothelioma first-line systemic trials: CheckMate 743, IND.227, NICE TA818, and how they sit with MARS 2",
+  "src": "Baas, Lancet 2021; Peters, Ann Oncol 2022 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 743 show at 3 years and by histology?",
+  "a": "- HR 0.73; 3-year OS **23% vs 15%**; 3-year PFS 14% vs 1%\n- Response 40% vs 44%, but 28% of IO responders still responding at 3 years vs 0%\n- **Non-epithelioid**: 18.1 vs 8.8 months, HR **0.46**\n- **Epithelioid**: 18.7 vs 16.5 months, HR **0.86** (CI crosses 1)\n- Not powered for subgroups",
+  "sec": "Mesothelioma first-line systemic trials: CheckMate 743, IND.227, NICE TA818, and how they sit with MARS 2",
+  "src": "Baas, Lancet 2021; Peters, Ann Oncol 2022 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does NICE TA818 recommend for mesothelioma?",
+  "a": "- **Nivolumab + ipilimumab** for untreated unresectable mesothelioma\n- Only if **ECOG 0 or 1** and commercial arrangement\n- Routine commissioning; **no histology restriction** (Atlas line limiting to non-epithelioid corrected)\n- NHS funds up to 2 years; comparator platinum-pemetrexed",
+  "sec": "Mesothelioma first-line systemic trials: CheckMate 743, IND.227, NICE TA818, and how they sit with MARS 2",
+  "src": "NICE TA818 (Aug 2022), guidance read",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did IND.227/KEYNOTE-483 show, and what is its UK status?",
+  "a": "- 440 untreated advanced, median age 71; platinum-pemetrexed ± **pembrolizumab** 200 mg q3w up to 2 years\n- OS **17.3 vs 16.1 months**, HR **0.79**; 3-year OS 25% vs 17%\n- Response 63% vs 40%; grade 3-4 events 27% vs 15%\n- UK: NICE **TA1125 terminated** (no submission), no recommendation",
+  "sec": "Mesothelioma first-line systemic trials: CheckMate 743, IND.227, NICE TA818, and how they sit with MARS 2",
+  "src": "Chu, Lancet 2023 (IND.227 abstract); NICE TA1125",
+  "tag": "trial"
+ },
+ {
+  "q": "How do CheckMate 743, IND.227 and MARS 2 sit together?",
+  "a": "- CM743: unresectable, replace chemo with dual IO; control OS 14.1 m; HR 0.74; funded\n- IND.227: add PD-1 to chemo; control 16.1 m; HR 0.79; not appraised\n- MARS 2: resectable after 2 cycles; add EPD; control **24.8 m**; worse survival\n- MARS 2 control lived longest from **selection** (fit, 86% epithelioid); cross-trial comparison invalid\n- Epithelioid: smallest IO gain; offer systemic therapy + pleural palliation; surgeon's role is diagnosis, staging and pleural space",
+  "sec": "Mesothelioma first-line systemic trials: CheckMate 743, IND.227, NICE TA818, and how they sit with MARS 2",
+  "src": "Chu, Lancet 2023 (IND.227 abstract); NICE TA1125",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the blood supply and innervation of the parietal and visceral pleura?",
+  "a": "- Parietal: **systemic intercostal** arteries; very pain-sensitive\n- Visceral: **bronchial** circulation; **no pain fibres**\n- Right sac reflects behind 7th costal cartilage; left lower, along the 6th\n- Surface ~4,000 cm²; parietal pleura 30-40 µm thick",
+  "sec": "Pleural anatomy and physiology: fluid turnover, Starling forces and lymphatic drainage",
+  "src": "Zocchi, Eur Respir J 2002; Charalampidis, J Thorac Dis 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the normal volume and composition of pleural fluid?",
+  "a": "- About **0.26 mL/kg**\n- Layer 5-24 µm (100-1,000 µm at lobar edges)\n- Protein **0.9-2.5 g/dL**\n- About **1,700 cells/mm³**, mostly macrophages\n- Lower sodium, higher bicarbonate than plasma; **pH ~7.6**\n- Pressure about −9 cmH2O (dog)",
+  "sec": "Pleural anatomy and physiology: fluid turnover, Starling forces and lymphatic drainage",
+  "src": "Zocchi, Eur Respir J 2002; Charalampidis, J Thorac Dis 2015",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the Starling forces governing pleural fluid formation and absorption.",
+  "a": "- Filtered from **parietal** systemic capillaries (~18 cmH2O) into subatmospheric space; oncotic ~29; net filtration ~**4 cmH2O**\n- **Visceral** pulmonary capillaries lower pressure (~10 cmH2O): net balance favours **absorption** (~4 cmH2O)\n- Exits (rabbit, mL/kg/h): visceral Starling ~0.10; lymphatic stomata ~0.07; ion transport ~0.07; transcytosis ~0.02",
+  "sec": "Pleural anatomy and physiology: fluid turnover, Starling forces and lymphatic drainage",
+  "src": "Zocchi, Eur Respir J 2002; Charalampidis, J Thorac Dis 2015",
+  "tag": "physiology"
+ },
+ {
+  "q": "Where are the pleural lymphatic stomata, what do they do, and how much reserve do they have?",
+  "a": "- **Parietal pleura only**: over diaphragm, caudal intercostals, caudal mediastinum; absent at apex and visceral pleura\n- 1-6 µm, open with inspiration\n- Clear **protein and cells**; blocked → exudate\n- Lymph flow could rise ~**34 to 700 mL/day**; absorptive capacity ~**28×** production (Ferreiro)\n- Mesothelial ion transport boosted by beta-2 stimulation",
+  "sec": "Pleural anatomy and physiology: fluid turnover, Starling forces and lymphatic drainage",
+  "src": "Zocchi, Eur Respir J 2002; Charalampidis, J Thorac Dis 2015",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the mechanisms of pleural effusion formation?",
+  "a": "- Altered pressure balance (raised pulmonary venous pressure): **transudate**\n- Impaired lymphatic drainage (**stomal blockage** by tumour/inflammation): **exudate**\n- Raised permeability (inflammation, malignancy): exudate\n- Viva: drainage capacity far exceeds production, so effusion needs a big rise in filtration or drainage failure; stomal blockage explains protein-rich malignant effusions",
+  "sec": "Pleural anatomy and physiology: fluid turnover, Starling forces and lymphatic drainage",
+  "src": "Zocchi, Eur Respir J 2002; Charalampidis, J Thorac Dis 2015",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does the ERS/EACTS/ESTS 2024 guideline define PSP, SSP, persistent air leak and clinical stability?",
+  "a": "- **PSP**: no suspected lung disease; **SSP**: established lung disease\n- **PAL**: not formally defined; text uses air leak **beyond 7 days** after drain insertion\n- Clinically stable: not formally defined; observe ~**4 hours** and check patient can walk comfortably",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ERS/EACTS/ESTS 2024 recommendations for initial treatment of PSP, with strength and certainty?",
+  "a": "- Conservative care for selected minimally symptomatic stable PSP whatever size: **conditional for, very low**\n- **Needle aspiration rather than drain: strong for, low**\n- Ambulatory management in expert centres: conditional for, low\n- Early surgery at first episode if patient prioritises recurrence prevention: **conditional for, low**",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ERS/EACTS/ESTS 2024 recommendations for SSP?",
+  "a": "- Conservative care, aspiration, early surgery: **no recommendation**\n- **Against 8 Fr ambulatory devices**: conditional against, very low (device failed often in 41-patient trial)\n- **Blood patch for PAL** in unfit: conditional for, very low\n- Valves, suction, VATS ± pleurodesis, pleurectomy vs chemical: no recommendation\n- Fitness for surgery: age, comorbidity, lung disease, PS, ASA, emphysema on CT",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What evidence underlies the ERS 2024 questions on early surgery and pleurodesis?",
+  "a": "- Early surgery (2 RCTs, 41 and 181): recurrence **RR 0.24** (0.05-1.13), CI crosses 1; only ~**25%** of PSP recur, so surgery for all overtreats\n- VATS ± pleurodesis (2 RCTs): RR 0.85 (0.33-2.14)\n- Pleurectomy vs chemical (3 RCTs): RR **0.94** (0.73-1.22); both acceptable\n- No recommendation: unblinded, imprecise, heterogeneous, no PROMs, no SSP",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the blood patch trials in SSP show?",
+  "a": "- Cao (44): leak resolved by day 6 in 27%, 82%, 82% with 0.5, 1, 2 mL/kg vs **9%** placebo\n- Ibrahim (47): **78% vs 8%** by day 7\n- Zhang (150, endobronchial blood + thrombin): 82% vs 60% by day 14\n- Dose **1-2 mL/kg**; no effect in grade 3 leak; no excess infection",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ERS 2024 advise about flying, diving and smoking after pneumothorax?",
+  "a": "- No flying with untreated pneumothorax; **≥7 days after radiological resolution**\n- **Diving discouraged for life** unless definitive procedure (surgical pleurectomy)\n- Recurrence after VATS **4.2% smokers vs 0.2%** non-smokers (one cohort)\n- Smoking cessation: \"teachable moment\"\n- Bullae >2 cm may predict recurrence but not enough for routine CT",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare BTS 2023 and ERS/EACTS/ESTS 2024 on pneumothorax.",
+  "a": "- Aspiration vs drain for PSP: BTS either (conditional); ERS **aspiration preferred (strong)**\n- Ambulatory SSP: BTS not to be considered; ERS against 8 Fr devices\n- Surgery at first PSP: both conditional\n- Which operation: BTS surgical pleurodesis/bullectomy, thoracotomy for high-risk jobs; ERS none\n- Blood patch: BTS shortens stay; ERS conditional 1-2 mL/kg\n- Flying and diving: same",
+  "sec": "ERS/EACTS/ESTS 2024 spontaneous pneumothorax guideline: every recommendation with strength and certainty",
+  "src": "Walker et al., ERS/EACTS/ESTS 2024, Eur Respir J (full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the borders of the triangle of safety and why insert a drain there?",
+  "a": "- **Lateral edge of latissimus dorsi**, **lateral border of pectoralis major**, line at the level of the **5th intercostal space** (BTS 2010)\n- Avoids internal mammary artery, muscle, breast tissue, unsightly scar\n- Needle **just above a rib** (bundle under rib above)\n- Avoid **posterior** approach: near the spine the bundle may not be covered by the rib; US doesn't show intercostal vessels\n- 2nd space MCL not recommended routinely",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What must be done before inserting a chest drain (BTS)?",
+  "a": "- Written consent (except emergency); recheck immediately before\n- Confirm side and site: identity, signs, recent image\n- Image guidance for fluid **[B]**; **ultrasound mandatory before procedures for fluid**, generally not for pneumothorax (2023)\n- **Aspirate first**: if nothing comes back, stop and reassess\n- Full asepsis [C]; no antibiotic prophylaxis non-trauma; consider in trauma, especially penetrating [A]",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How should anticoagulants and antiplatelets be managed before a chest drain (BTS 2023)?",
+  "a": "- **Warfarin**: stop 5 days; INR **≤1.5**\n- **DOAC**: stop 24-48 h; restart 1 day after low-risk, 2-3 days after high-risk\n- **Clopidogrel, prasugrel**: stop 5 days\n- **Ticagrelor**: stop **7 days**\n- **Aspirin, prophylactic heparin**: continue\n- Clotting screen only with coagulopathy history/anticoagulation; no platelet threshold given",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the maximum lidocaine doses for chest drain insertion (BTS 2010 vs 2023)?",
+  "a": "- 2010: up to **3 mg/kg**, up to 5 mg/kg with adrenaline\n- 2023: up to 3 mg/kg (max **250 mg**, 25 mL of 1%); up to 4.5 mg/kg (max 300 mg) used without extra side effects\n- With 1:200,000 adrenaline up to **7 mg/kg** (max 500 mg)\n- Prefer 1% to 2%",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "Describe Seldinger chest drain insertion (BTS).",
+  "a": "- Never substantial force; **dilator no more than 1 cm beyond pleural depth**; **never a trocar** [C]\n1. Needle in, aspirate, note depth\n2. Guidewire, remove needle\n3. Small skin incision\n4. Dilate with gentle twist to depth limit\n5. Drain over wire: **upwards for air, towards fluid**; last side hole 5-10 cm inside\n6. Remove wire, stopper, secure, connect",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a large-bore drain inserted by blunt dissection and how should drains be secured?",
+  "a": "- Incision just above and parallel to rib; clamp separates muscle\n- **>24F**: finger sweep to check for organs (essential after trauma)\n- **Mattress or linear closure suture, not purse-string**\n- Secure with stout non-absorbable (0 or 1-0 silk) holding suture; transparent dressing; omental tag\n- Record sutures, length at skin, fluid colour",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What drain sizes does BTS 2023 recommend for different indications?",
+  "a": "- Most indications incl. empyema: **small bore <14F** (1F = 1/3 mm; 12F = 4 mm)\n- Talc slurry: ≥12F, probably ~**18F**\n- After thoracotomy: **28-32F**; >32F unlikely needed\n- Unstable trauma/ventilated pneumothorax: larger; stable traumatic pneumothorax 14F as effective as 28F\n- After LA thoracoscopy: 16-24F",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What are the BTS rules on underwater seal, suction, clamping and fluid drainage rate?",
+  "a": "- Tube ~**3 cm under water**; bottle upright and below patient\n- Suction: no evidence; if used, **low pressure high volume (10-20 cmH2O)**; avoid early suction for pneumothorax (2023)\n- **Never clamp a bubbling drain** [C]\n- Effusion: **≤1.5 L in first hour**, then slowly; clamp for cough or chest pain\n- Small drains: 30 mL saline flush every 6-8 h",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the complication rates of chest drain insertion (BTS 2023 consent estimates)?",
+  "a": "- Overall **8-20%**\n- Pain at insertion 8%, later ~16%\n- Malposition ~1% small bore, **6%** large bore\n- Blockage ~8%; displacement 5%; surgical emphysema ~5%\n- Haemothorax <1%; organ puncture <1%; infection <1%; death <1% (0.1% in 2015 audit)\n- Many serious organ injuries with **trocar** technique",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you deal with a non-working or malpositioned drain, and when and how are drains removed?",
+  "a": "- Loss of swing usually blockage: flush, check kinks\n- Don't reposition a working drain; withdraw one too far in; **never push in one that has come out**; never re-site through old hole\n- Remove when **<200 mL/day**, pneumothorax resolved, or drain stopped working; for pneumothorax only after bubbling stopped and lung up\n- **Clamp trial not routine** (small leak in 2 of 214)\n- Valsalva during removal; assistant ties closure suture",
+  "sec": "Chest drain insertion: the triangle of safety, technique, complications and removal",
+  "src": "BTS pleural guideline 2010; BTS Clinical Statement on pleural procedures 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the studies in the Sepehripour BET show on talc versus mechanical pleurodesis for PSP?",
+  "a": "- **Cardillo 2000** (432): talc recurrence **1.79% vs 9.15%** pleurectomy (P=0.00018)\n- **Shaikhrezai 2011** (UK, 550 VATS): recurrence 1.4% bullectomy+abrasion, 0.4% bullectomy+talc; freedom from reoperation at 10 years 96.4%, 98.9%, 97.5% (NS)\n- Bottom line: mechanical and chemical give very similar results",
+  "sec": "Best evidence topics: pleurodesis method for pneumothorax and VATS decortication for empyema",
+  "src": "Sepehripour et al., ICVTS 2012 (BET, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do abrasion and pleurectomy compare for pneumothorax surgery (Rena 2008 RCT and others)?",
+  "a": "- **Rena 2008 RCT** (208): abrasion vs pleurectomy – time 38 vs 55 min; bleeding/re-exploration **0.9% vs 7.4%**; less pain; recurrence 6.2% vs 4.6% (NS)\n- Chang 2006: pleurectomy 0% vs abrasion 8.6% recurrence (NS)\n- Ayed 2000: abrasion 4 recurrences vs none (P=0.05)\n- Abrasion quicker, less bleeding and pain; **pleurectomy lowest recurrence**",
+  "sec": "Best evidence topics: pleurodesis method for pneumothorax and VATS decortication for empyema",
+  "src": "Sepehripour et al., ICVTS 2012 (BET, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the Chambers BET show on VATS decortication for empyema?",
+  "a": "- Fibrinopurulent, VATS vs tube: success **91% vs 44%**; stay 8.7 vs 12.8 days\n- Early vs late: conversion **0-3.5% early vs 7.1-46% late**\n- Chronic: VATS resolved 88%, mortality 1.3%, conversion 10.5-17.1%\n- VATS vs open: less pain and air leak, shorter stay, quicker return to work\n- Same resolution with less morbidity; conversion rises in late disease",
+  "sec": "Best evidence topics: pleurodesis method for pneumothorax and VATS decortication for empyema",
+  "src": "Chambers et al., ICVTS 2010 (BET abstract); Pan, J Thorac Dis 2017 (meta-analysis)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Pan 2017 meta-analysis show for VATS vs open decortication?",
+  "a": "- 5 retrospective cohorts, 918 patients\n- Operating time 37 min shorter; stay **2.4 days** shorter\n- Prolonged air leak 9.7% vs 17.1% (RR 0.56)\n- Morbidity 16.4% vs 24.5%; mortality 4.1% vs 6.2% (RR 0.47)\n- Relapse no difference; conversion **8.7%** average\n- Observational: quote direction, not size, of mortality difference",
+  "sec": "Best evidence topics: pleurodesis method for pneumothorax and VATS decortication for empyema",
+  "src": "Chambers et al., ICVTS 2010 (BET abstract); Pan, J Thorac Dis 2017 (meta-analysis)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of the TACTIC trial?",
+  "a": "- Unblinded phase 3, **11 UK hospitals**, 2021-2024\n- **124** with symptomatic suspected malignant effusion (mesothelioma 46%, lung 28%, breast 10%)\n- Both arms: LA (medical) thoracoscopy with **talc poudrage**\n- Intervention: **IPC** placed at same procedure; control: large-bore chest tube admission\n- Co-primary: hospital days over 4 weeks; breathlessness VAS over 4 weeks",
+  "sec": "TACTIC: thoracoscopic poudrage with or without an indwelling catheter (Lancet Respir Med 2026)",
+  "src": "Dipper et al., Lancet Respir Med 2026 (TACTIC, abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TACTIC show, and what does it change?",
+  "a": "- Hospital days median **1 vs 2** (p=0.26); breathlessness 14.0 vs 19.6 mm (p=0.26): **both co-primaries negative**\n- Further invasive procedure by 12 weeks **3% vs 34%** (p<0.0001): tenfold reduction\n- Related SAEs 3 vs 0\n- Reasonable for patients wanting fewer return visits; BTS 2023 unchanged",
+  "sec": "TACTIC: thoracoscopic poudrage with or without an indwelling catheter (Lancet Respir Med 2026)",
+  "src": "Dipper et al., Lancet Respir Med 2026 (TACTIC, abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What causes mesothelioma, and what happened in Cappadocia?",
+  "a": "- Pleura 87% (also peritoneum, pericardium) – not checked\n- Asbestos (blue and brown): building, brakes, shipbuilding, railways; household exposure\n- Others: SV40, ionising radiation, genetics\n- **Cappadocia (Tuzköy, Karain)**: fibre is **erionite**, at least as potent as asbestos; >50% of deaths from mesothelioma; **autosomal dominant susceptibility** (gene-environment); later BAP1 work supports",
+  "sec": "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging",
+  "src": "ST4 course slides; Emri, Ann Transl Med 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "What must a mesothelioma biopsy show, and what does ASCO 2025 say about surgery?",
+  "a": "- Biopsy must show **tumour invading the chest wall**; awake thoracoscopy biopsies may miss full thickness: take generous biopsies\n- Cytology can't show invasion, rarely definitive\n- ASCO 2025 (as taught, not checked): P/D preferred lung-sparing; EPD over EPP for maximal cytoreduction; EPP only highly selected\n- News summary: surgery only for selected early epithelioid disease, high-volume centres, MDT, never on anatomical resectability alone",
+  "sec": "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging",
+  "src": "ST4 course slides; Emri, Ann Transl Med 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the TNM 9 clinical T staging of mesothelioma work?",
+  "a": "- Based on **Psum** (sum of maximal pleural thicknesses): cut-points **12 and 30 mm**; **Fmax** (fissural) >5 mm poor prognosis\n- **cT1**: ipsilateral pleura, Psum ≤12, Fmax ≤5, no fissure\n- **cT2**: Psum ≤12 with fissural involvement, mediastinal fat or solitary chest wall focus; or Psum >12-30\n- **cT3**: Psum **>30 mm**\n- **cT4**: as before (diffuse chest wall, rib, mediastinal organs, spine, contralateral, through diaphragm/pericardium)\n- Fissural invasion becomes pT2",
+  "sec": "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging",
+  "src": "IASLC Mesothelioma Staging Project, J Thorac Oncol 2024 (abstract); course slide 314",
+  "tag": "classification"
+ },
+ {
+  "q": "What did MARS 1 show?",
+  "a": "- Randomised feasibility, 12 UK centres; 112 registered, **50 randomised** after 3 cycles (24 EPP, 26 no EPP)\n- Took 3 years: larger trial not feasible\n- EPP completed in 16 of 24; perioperative deaths **15.8%** (3/19)\n- Median survival **14.4 vs 19.5 months**; adjusted HR **2.75** (1.21-6.26)\n- SAEs 10 vs 2: EPP no benefit, possible harm",
+  "sec": "Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years",
+  "src": "Treasure et al., Lancet Oncol 2011 (MARS 1, PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MesoVATS show?",
+  "a": "- 196 with mesothelioma and effusion, 12 UK hospitals; VATS partial pleurectomy vs talc\n- 1-year OS **52% vs 57%** (HR 1.04, P=0.81)\n- Complications **31% vs 14%**\n- Stay median **7 vs 3 days**\n- VATS-PP not recommended; talc preferable (BTS A)",
+  "sec": "Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years",
+  "src": "Rintoul et al., Lancet 2014 (MesoVATS, abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 743 show at 5 years?",
+  "a": "- Median follow-up 66.8 months\n- 5-year OS **14% vs 6%**, HR 0.74 (0.62-0.88)\n- Non-epithelioid 12% vs 1% (HR 0.48); epithelioid 14% vs 8% (HR 0.85, crosses 1)\n- Among responders 17% vs 0% still responding at 5 years\n- Crossover-adjusted HR **0.64**; no new safety signals",
+  "sec": "Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years",
+  "src": "Scherpereel, JCO 2026 (CM743 5-year; abstract checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did MARS 2 results differ by histology?",
+  "a": "- PMC full text: HR for death with surgery **epithelioid 1.12** (0.86-1.47); **other subtypes 2.66** (1.22-5.81), p=0.049\n- Slide (not found in text): restricted mean difference epithelioid −1.5 months, non-epithelioid −4.2 months\n- Course reading: **don't operate on non-epithelioid**; no evidence of benefit in epithelioid",
+  "sec": "Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years",
+  "src": "Scherpereel, JCO 2026 (CM743 5-year; abstract checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the design of MARS 2 in detail.",
+  "a": "- Phase 3, open-label, pragmatic; 26 hospitals, **five operating sites** (one non-expert)\n- Two cycles platinum-pemetrexed, repeat CT, only still-resectable randomised\n- Surgeons: ≥5 previous (E)P/Ds\n- Power: 328 for HR 0.70, control median 16.8 months\n- Hazards **non-proportional** (curves cross ~42 months): headline is RMST at 2 years",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., Lancet Respir Med 2024 (MARS 2, PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What surgery was actually delivered in MARS 2?",
+  "a": "- Operated 157 of 169\n- Extended P/D **89%**; P/D 8%\n- **R1 81%**, R0 3%\n- In-hospital and 30-day death 4%; **90-day death 9%**\n- Median stay **13 days**",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., Lancet Respir Med 2024 (MARS 2, PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the survival outcomes in MARS 2?",
+  "a": "- Median 19.3 vs 24.8 months; RMST at 2 years −1.9 months (p=0.019)\n- Death 0-42 months **HR 1.28** (1.02-1.60)\n- 2-year survival **41% vs 52%**; 5-year **14% vs 13%**\n- PFS 10.6 vs 11.0 months (HR 0.90, NS)\n- No difference by expert vs non-expert site or surgeon",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., Lancet Respir Med 2024 (MARS 2, PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MARS 2 show on quality of life and cost?",
+  "a": "- Every significant EORTC difference favoured chemo alone: global health −5.5, social −10.9\n- Worst at 6 weeks, narrowing later; more financial difficulty\n- QALYs **1.02 vs 1.21**; mean cost **£30,436 vs £15,805** (difference £14,631)\n- Surgery cost more and gave fewer QALYs: **not cost-effective at any threshold**",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., Lancet Respir Med 2024 (MARS 2, PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What criticisms of MARS 2 should you expect, and what are the answers?",
+  "a": "- Less chemo in surgery arm (≥3 cycles 60% vs 93%): result held after adjustment\n- More later immunotherapy in controls (39% vs 22%): held after adjustment\n- Crossover: instrumental variable analysis agreed\n- Weak staging (PET in 40%, 10 M1): acknowledged\n- 81% R1, 9% 90-day mortality with accredited surgeons; no site/surgeon effect\n- Late crossing at 42 months with 30 left; 5-year equal; open label but death objective",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., Lancet Respir Med 2024 (MARS 2, PMC full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the MARS 2 authors conclude about radical surgery for mesothelioma?",
+  "a": "- EPD + chemo gave worse 2-year survival, more SAEs, worse QoL, higher cost\n- **Both RCTs of cytoreductive surgery** (MARS EPP, MARS 2 EPD) found more deaths with surgery\n- Question radical surgery outside trials\n- Reconsider the label \"resectable\": nivo/ipi and bevacizumab licensed only for unresectable disease",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., Lancet Respir Med 2024 (MARS 2, PMC full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "How does the STS 2026 expert consensus on mesothelioma differ from UK guidance?",
+  "a": "- STS 2026: still supports surgery within multimodal treatment for selected patients (**epithelioid, localised, good PS, high-volume centre**)\n- Favours P/D or extended P/D over EPP\n- **Questions MARS 2** on design and surgical expertise\n- Neoadjuvant or adjuvant chemo reasonable\n- US (STS 2026, ASCO 2025) and UK (BTS 2018, MARS 2) now **diverge explicitly**: give both\n- ERS 2024 chylothorax statement exists, not read",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 mesothelioma consensus (Velotta), STS release only; ERS chylothorax statement not read",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 70-year-old recovering from urosepsis has a growing right effusion with fever. How do you approach it?",
+  "a": "- Differential: cardiac, parapneumonic/empyema, malignant, hepatic hydrothorax\n- About **200 mL** blunts the costophrenic angle; US and contrast CT replaced decubitus film\n- **Tap first** under US; stop at ~**1.5 L** or cough/tightness\n- Ventilated patient: tube instead\n- Send culture, Gram, cytology, cell count, protein, LDH, glucose, pH; amylase if oesophagus/pancreas",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 9 (Vakil, Raymond)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is each category of effusion managed in the TSRA effusion chapter?",
+  "a": "- **Transudate**: treat the cause; taps for symptoms\n- **Parapneumonic**: uncomplicated needs antibiotics only; pus/positive Gram or culture → drain; incomplete → fibrinolysis; fails, trapped or >2-3 weeks → VATS/open decortication\n- **Post-cardiotomy**: almost always settles; operate only for entrapment\n- **Malignant**: tap, then pleurodesis if lung apposes; IPC if not",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 9 (Vakil, Raymond)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the aims and technique of decortication for empyema?",
+  "a": "- Aims: **wide drainage** (break loculi) and **full re-expansion** (peel whole visceral surface incl. diaphragmatic face)\n- DLT, lateral; 5th-space posterolateral or VATS with **first port higher** (diaphragm rides up)\n- Enter carefully; culture; peel without tearing lung; irrigate; inflate and re-peel; several drains\n- After: correct clotting; **extubate early** to limit air leak\n- Full re-expansion is the measure of success",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 9 (Vakil, Raymond)",
+  "tag": "technique"
+ },
+ {
+  "q": "When is an Eloesser flap used and how is it constructed?",
+  "a": "- Septic, unfit patient (e.g. recent stents on clopidogrel, EF 30%, renal failure) with gas-containing empyema and thick peel\n- Confirm lung fixed (>3 weeks, thick rind, no collapse on drainage)\n- Resect **two or three dependent rib segments**; sew skin to rind or rib\n- Pack daily, VAC once stable; muscle or omentum later to fill the clean space",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 9 (Vakil, Raymond)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the curveballs in the effusion viva: fibrothorax, trapped lung and hepatic hydrothorax?",
+  "a": "- Culture-negative persistent effusion, no loculi, lung won't re-expand: **fibrothorax** – bronchoscope first (mucus plug), then decorticate\n- \"Hydropneumothorax\" after repeated taps in oesophageal cancer: **trapped lung**, not air leak; pleurodesis will fail; IPC\n- Child B cirrhotic re-accumulating transudate: **hepatic hydrothorax** – serial taps, treat portal hypertension, consider TIPS; **never a chest tube**",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 9 (Vakil, Raymond)",
+  "tag": "decision"
+ },
+ {
+  "q": "Where does the TSRA effusion chapter differ from BTS 2023, and what is current guidance on hepatic hydrothorax?",
+  "a": "- Fibrinolysis: chapter tPA alone; **BTS: tPA + DNase**, not single agent\n- Drain thresholds: BTS adds pH/LDH tree; BTS starts with 12-14F drain\n- Talc via small catheter: BTS D10 offers talc via IPC in expandable lung\n- Malignant first line: BTS offers IPC or pleurodesis; non-expandable = **>25% not apposed**\n- BSG 2021: **TIPSS considered after MDT (strong, low)**; no graded statement on chest drains",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA ch. 9 vs BTS 2023; BSG ascites guideline 2021 (current position)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the differential of diffuse pleural thickening, and how is mesothelioma diagnosed?",
+  "a": "- Benign (hyperplasia, plaque, SFT, lipoma, cyst, schwannoma); malignant primary (mesothelioma, malignant SFT, thymoma, sarcoma, desmoid); secondary (lung, carcinoma, melanoma, germ cell)\n- Contracted hemithorax suggests chest wall invasion\n- Cytology diagnoses only **30-50%**; thoracoscopic parietal biopsy accurate, usually day case\n- Biphasic needs ≥10% of each element\n- **Calretinin, WT1** epithelioid mesothelioma; **CEA, TTF1** adenocarcinoma; sarcomatoid strong keratin",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 12 (Groth, DaSilva, Sugarbaker)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a mesothelioma surgical candidate staged and assessed for fitness (Sugarbaker chapter)?",
+  "a": "- CT, PET-CT (SUVmax prognostic), gadolinium MRI; **invasive N2 staging** in every candidate; imaging <4 weeks old\n- Karnofsky **≥70**, CrCl >60, normal LFTs\n- ppoFEV1 or DLCO **<40%** excludes\n- ppoFEV1 ≥~**1.0 L** for EPD or left EPP; **1.2-1.4 L** for right EPP\n- Now of historical value in the UK",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 12 (Groth, DaSilva, Sugarbaker)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the shared steps and the EPD in the Sugarbaker technique.",
+  "a": "- DLT, PA catheter, NG tube (finds oesophagus)\n- Extended posterolateral thoracotomy **resecting the 6th rib**\n- Extrapleural plane: apex off subclavians, along SVC to azygos (right), down to retrocrural space\n- EPD: strip tumour off pericardium to hilum; incise shell; peel each half off lung; resect/patch diaphragm or pericardium; node dissection\n- Keep EPD ventilated **24 h** to tamponade raw surface",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 12 (Groth, DaSilva, Sugarbaker)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the extrapleural pneumonectomy steps in the Sugarbaker technique.",
+  "a": "- Feel pericardium for invasion; avulse diaphragm, peel off peritoneum\n- PA divided **inside pericardium on the right, outside on the left**; veins intrapericardial\n- Bronchus under bronchoscopic view, stump **<1 cm**; omental tongue over stump\n- Diaphragm patch: two layers of **2 mm PTFE**; fenestrated PTFE pericardial patch\n- Aspirate air to centre mediastinum: right 1000 mL men/750 women; left 750/500\n- Extubate in theatre",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 12 (Groth, DaSilva, Sugarbaker)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the early catastrophes after right EPP and how are they managed?",
+  "a": "- Turning supine: CVP/PA up, BP down = **pericardial patch too tight**: reopen, replace looser\n- Arrest day 2: reopen, remove patch, internal massage; look for **cardiac herniation**, constricting patch, **IVC kinked** by diaphragm patch, effusion; closed compressions don't work after pneumonectomy\n- Space fills day 3 with shift: drain slowly; TG 900 with lymphocytes = chylothorax\n- 5 weeks: fever, falling level = fistula/empyema: drain, bronchoscopy, Clagett/Eloesser, **remove all PTFE**",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 12 (Groth, DaSilva, Sugarbaker)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the pearls and pitfalls in mesothelioma surgery?",
+  "a": "- **Never biopsy visceral pleura** or lung-surface nodules (chronic fistulae)\n- **Excise old biopsy and port scars** (tract seeding)\n- Left EPP: start on the arch and stay in front of the aorta (intercostals tear)\n- Leave 1-2 cm cuff of left crus to anchor patch\n- Contralateral PET uptake: thoracoscopic biopsy; peritoneal: staging laparoscopy (insufflation can cause tension)\n- UK: BTS/MARS 2 vs US STS 2026 – give both",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 12 (Groth, DaSilva, Sugarbaker)",
+  "tag": "technique"
+ },
+ {
+  "q": "What does the BTS 2023 pleural guideline cover and how are its recommendations graded?",
+  "a": "- Four areas: spontaneous pneumothorax, undiagnosed unilateral effusion, pleural infection, pleural malignancy\n- Excludes mesothelioma (BTS 2018); procedures in 2023 Clinical Statement\n- **Strong (\"offer\")**, **conditional (\"consider\")**, \"by consensus\", **GPP**\n- Only thoracic surgeon on GDG: Eric Lim; previous guideline 2010",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "Roberts et al., BTS Guideline for pleural disease, Thorax 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does BTS 2023 define PSP and SSP, and what is the main change from 2010?",
+  "a": "- PSP: no suspected lung disease (most have emphysema-like change on CT)\n- SSP: established lung disease; **also >50 years with smoking history**\n- Main change: **size is no longer an indication** for invasive management; size only determines whether intervention is safe\n- Drains mainly for high-risk patients; personalised care",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "Roberts et al., BTS Guideline for pleural disease, Thorax 2023 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the BTS 2023 recommendations for acute management of spontaneous pneumothorax?",
+  "a": "- Conservative for minimally symptomatic/asymptomatic PSP **regardless of size** (conditional, consensus)\n- Ambulatory management for PSP with support and expertise (conditional)\n- Otherwise NA or tube drainage (conditional)\n- **Chemical pleurodesis** to prevent SSP recurrence, even first episode in severe COPD (conditional)\n- **Surgery at first presentation** if recurrence prevention important (tension, high-risk jobs) (conditional)\n- Ambulatory not for SSP",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "Roberts et al., BTS Guideline for pleural disease, Thorax 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Walk through the BTS 2023 pneumothorax pathway.",
+  "a": "- Not symptomatic → conservative\n- Symptomatic → high risk? (**tension**, significant hypoxia, bilateral, lung disease, **≥50 with smoking**, haemopneumothorax) → chest drain (CT if not safe)\n- Not high risk, safe → patient priority: procedure avoidance → conservative; rapid relief ambulatory → device; short-term → NA or drain\n- \"Sufficient size\": usually **≥2 cm** laterally or apically, or accessible on CT\n- Follow-up OPD 2-4 weeks",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "Roberts et al., BTS Guideline for pleural disease, Thorax 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What evidence does BTS 2023 give for conservative care and needle aspiration versus drain?",
+  "a": "- **Conservative**: recurrence RR **0.62**; LOS 0.2 vs 3.0 days; complications 8% vs 27%\n- **NA (PSP)**: LOS 2.55 days shorter; recurrence no different; **further procedures RR 2.61** (626 vs 240/1000); surgical emphysema RR 0.10; pain 2.7 vs 6.7\n- Atlas appendix wrongly says NA \"may reduce\" further procedures",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "Roberts et al., BTS Guideline for pleural disease, Thorax 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What evidence does BTS 2023 give for ambulatory care, chemical pleurodesis and surgery at first presentation?",
+  "a": "- **Ambulatory**: LOS 3.47 days shorter; recurrence, readmission, complications NS\n- **Chemical pleurodesis**: recurrence RR **0.56** (SSP RR 0.38); more opioid use; tetracycline post-treatment mortality signal\n- **Surgery first presentation**: recurrence RR **0.18** (54 vs 298/1000); complications RR 3.95; PAL after open surgery 29% in SSP; mortality 0%",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "Roberts et al., BTS Guideline for pleural disease, Thorax 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the recurrence risk after a first spontaneous pneumothorax, and when is elective surgery considered (BTS 2023)?",
+  "a": "- After first PSP **32%**; after first SSP **13-39%**\n- No recommendation on early elective surgery after first episode\n- GPP: consider for **at-risk professions** (divers, pilots, military) or **tension** at first episode\n- Should be considered after **second ipsilateral or first contralateral**",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What advice on discharge, flying, diving and follow-up does BTS 2023 give after pneumothorax?",
+  "a": "- Return immediately if breathless; respiratory follow-up for all\n- After observation or NA: CXR at **2-4 weeks**\n- No flying until complete resolution; then **7 days after CXR shows resolution**\n- **Diving discouraged permanently** unless surgical pleurectomy\n- Smoking cessation",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does BTS 2023 say about persistent air leak?",
+  "a": "- Options: suction, larger drain, blood patch or chemical pleurodesis, endobronchial valves, surgery\n- Blood pleurodesis shortens LOS (ungraded); **no evidence suction helps**\n- No recommendation; GPP: unfit for surgery → autologous blood or endobronchial therapy\n- Timing of surgery: no evidence; BTS 2010 advised surgical opinion at **3-5 days**",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the BTS 2023 accepted indications for a thoracic surgical opinion in pneumothorax?",
+  "a": "- First pneumothorax with **tension**; first SSP with significant physiological compromise\n- **Second ipsilateral**; **first contralateral**\n- Synchronous bilateral\n- Persistent air leak despite **5-7 days** of drainage, or failed re-expansion\n- Spontaneous haemothorax\n- At-risk professions (pilots, divers)\n- **Pregnancy**",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does BTS 2023 recommend on surgical approach and operation for pneumothorax?",
+  "a": "- VATS vs thoracotomy: LOS **3.66 days** shorter; recurrence slightly higher with VATS (**31 vs 15/1000**); fewer complications\n- VATS for surgical pleurodesis (conditional)\n- **Thoracotomy with pleurodesis for lowest recurrence in high-risk occupations** (conditional)\n- Bullectomy vs pleurodesis: no difference; **surgical pleurodesis and/or bullectomy** (conditional)",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is pneumothorax managed in pregnancy and cystic fibrosis (BTS 2023)?",
+  "a": "- **Pregnancy**: observe if not dyspnoeic, no fetal distress, small (<2 cm); else aspirate/drain; O2 consumption +50% in labour; joint care; consider elective assisted delivery at term under epidural; spinal over GA for caesarean\n- **CF**: 0.64%/year, 3.4% overall; median survival 30 months after SSP; contralateral up to 40%; drainage alone recurs 50%; **partial pleurectomy** treatment of choice",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the features of catamenial and familial pneumothorax (BTS 2023)?",
+  "a": "- **Catamenial**: within 72 h of menstruation; up to 25% of women having surgery for recurrence; usually right; diaphragmatic fenestrations; hormonal or VATS; ovarian rest\n- **Familial** (~10%): Birt-Hogg-Dubé, tuberous sclerosis, LAM, Marfan, Ehlers-Danlos; **CT always** part of work-up\n- Iatrogenic: resolve more easily",
+  "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the BTS 2023 principles for investigating a unilateral pleural effusion?",
+  "a": "- 60 causes; drug history (**TKIs commonest drug cause** of exudates) and asbestos history\n- **Thoracic US for every patient** and every procedure; diaphragmatic/parietal nodularity suggests malignancy\n- Malignancy suspected → CT chest, abdomen, pelvis; otherwise CT thorax with pleural-phase contrast\n- No diagnosis: reconsider TB, PE, lymphoma, IgG4, heart failure; watchful waiting with interval CT",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the BTS 2023 diagnostic pathway when pleural malignancy is suspected?",
+  "a": "- Aspiration safe → contrast CT CAP; US-guided aspiration for cytology, protein, LDH, glucose, pH, MC&S\n- Good US target → **cutting-needle biopsy** at same time\n- Asbestos exposure and mesothelioma suspected → consider **straight to thoracoscopy**\n- Cause not found → image-guided biopsy or thoracoscopy; PET in selected cases",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are Light's criteria for an exudate?",
+  "a": "One or more of:\n- Pleural/serum protein **>0.5**\n- Pleural/serum LDH **>0.6**\n- Pleural LDH **>2/3 upper limit of normal** for serum LDH\n(sensitive, less specific)",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the common transudative and exudative causes of effusion, and causes of lymphocytic and bilateral effusions?",
+  "a": "- Transudates: **heart failure, cirrhosis, hypoalbuminaemia, nephrotic**; less common MS, PD, hypothyroidism, constriction\n- Exudates: **malignancy, infection, PE, autoimmune**; less common drugs, Meigs, post-CABG, benign asbestos\n- Lymphocytic: malignancy, TB, lymphoma, HF, post-CABG, RA, chylothorax, yellow nail\n- Bilateral: HF, hypoalbuminaemia, renal/liver failure, SLE, widespread malignancy, bilateral PE",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does BTS 2023 distinguish chylothorax from pseudochylothorax?",
+  "a": "- Chylothorax: TG **>1.24 mmol/L (110 mg/dL)**; cholesterol low; no crystals; chylomicrons usually present\n- Pseudochylothorax: TG low; cholesterol **>5.18 mmol/L (200 mg/dL)**; crystals often; no chylomicrons; TB, RA\n- Chyle causes: trauma (oesophagectomy), lymphoma, metastases, LAM, TB, cirrhosis, central vein obstruction; idiopathic ~10%",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "number"
+ },
+ {
+  "q": "Which CT features favour infection over malignancy in a pleural effusion, and how can TB mimic malignancy?",
+  "a": "- Infection: lentiform fluid, **split pleura**, extrapleural fat hypertrophy (>2 mm), consolidation; sensitivity only 0.20-0.48\n- Malignancy coexists with infection in ~**5%**\n- TB mimics: circumferential thickening >1 cm, mediastinal involvement, nodularity, but **doesn't invade chest wall**; highly septated on US\n- PET-CT should not be used in pleural infection",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the BTS 2023 recommendations on sampling pleural fluid and biopsy?",
+  "a": "- Image-guided thoracentesis always (strong)\n- **25-50 mL** for cytology (ideally 50; >50 adds nothing)\n- Infection suspected: plain container + **blood culture bottles**\n- Fluid biomarkers should not diagnose secondary malignancy; serum NT-proBNP supports HF\n- Thoracoscopic or image-guided biopsy (strong); **no blind pleural biopsy** (strong)",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the diagnostic accuracies of pleural fluid tests in BTS 2023?",
+  "a": "- Cytology for secondary malignancy: sensitivity **0.46**, specificity 1.00\n- CEA 0.54/1.00 (no better than cytology)\n- **ADA for TB 0.91/0.88**; IFN-gamma 0.95/0.96\n- NT-proBNP for HF 0.93/0.93\n- ANA for lupus 0.94/0.87\n- No valid tests for diagnosing pleural infection",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "number"
+ },
+ {
+  "q": "How does image-guided compare with blind thoracentesis and which biopsy methods are best?",
+  "a": "- Fluid obtained 1000 vs 782/1000; pneumothorax 38 vs 50/1000\n- Thoracoscopic > image-guided closed > blind closed biopsy\n- Medical vs VATS thoracoscopy: no difference\n- Non-specific pleuritis genuine only if followed **≥12 months**",
+  "sec": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text, Appendix 1)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the burden of pleural infection and how does BTS 2023 define its terms?",
+  "a": "- UK incidence **11.2/100,000/year**; rising in elderly\n- Up to **20% die within 12 months**; ~15% need surgery\n- Empyema = macroscopically purulent fluid, always needs ICD\n- \"Complicated/uncomplicated PPE\" avoided (pneumonia not always present)",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the BTS 2023 decision tree for draining a suspected infected effusion that is not frank pus?",
+  "a": "- Measure **pH immediately** (strong)\n- **pH ≤7.20**: high risk → ICD if safe pocket\n- **7.21-7.39**: check LDH; **≥900 IU/L** → consider ICD (large volume, glucose ≤4.0, CT enhancement, US septation)\n- **≥7.40**: no immediate ICD\n- No pH: glucose **<3.3 mmol/L** → high probability\n- Septated effusions with pH >7.4 should also be considered",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What pitfalls affect pleural fluid pH measurement?",
+  "a": "- **Local anaesthetic or heparin** lower pH (expel heparin from ABG syringe)\n- Delay and residual air raise pH\n- Low-pH loculated mimics: rheumatoid, advanced malignancy, mesothelioma\n- Don't apply the parapneumonic pH algorithm to **blood or chyle** (Atlas, unchecked)",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does BTS 2023 recommend for drains and intrapleural therapy in pleural infection?",
+  "a": "- Small-bore **≤14F** (conditional)\n- **tPA + DNase** where drainage stopped leaving collection (conditional)\n- Saline irrigation if tPA/DNase or surgery unsuitable\n- **Single-agent tPA or DNase not used**; **streptokinase not used**\n- VATS over thoracotomy (conditional)\n- Early VATS not preferred over chest tube as initial treatment (GPP)",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the tPA/DNase doses for pleural infection?",
+  "a": "- **tPA 10 mg twice daily + DNase 5 mg twice daily for 3 days** (RCT)\n- tPA 5 mg bd + DNase 5 mg bd may be as effective (retrospective) and can be used\n- Lower tPA where bleeding risk higher\n- Consent for bleeding (Atlas unchecked: ~4-5%)",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the components of the RAPID score and the mortality in each band?",
+  "a": "- Urea <5 (0), 5-8 (1), >8 (2)\n- Age <50 (0), 50-70 (1), >70 (2)\n- Purulence: purulent 0, non-purulent 1\n- Infection source: community 0, hospital 1\n- Albumin >27 (0), <27 (1)\n- 3-month mortality ~25, 110, 300/1000 (low, medium, high); 12-month ~80, 205, 470",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the BTS 2023 pleural infection treatment pathway?",
+  "a": "- RAPID; small-bore 12-14F drain; antibiotics with **anaerobic cover**\n- Direct surgical referral if unstable or profound thickening/solid collection\n- Review (summary: 48 h)\n- Poor progress → CT → surgical candidate → **VATS** (if delayed >48 h, intrapleural meanwhile)\n- Not candidate → tPA/DNase or irrigation; failed → rib resection or IPC",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the BTS 2023 evidence show for intrapleural agents and VATS vs thoracotomy in empyema?",
+  "a": "- Streptokinase: no benefit, more complications\n- Urokinase: surgery 230 vs 512/1000; LOS 3.9 days shorter\n- tPA + DNase: shorter LOS, less surgery; alone no benefit\n- VATS vs thoracotomy: LOS **2.3 days shorter**; complications 152 vs 197/1000; mortality similar",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What antibiotics and duration does BTS 2023 suggest for pleural infection?",
+  "a": "- Fluid culture sensitivity at best **50-60%**; blood cultures <10%\n- Community: streptococci (anginosus), S. aureus, anaerobes → e.g. **cefuroxime + metronidazole**\n- Hospital: MRSA, Gram-negatives, anaerobes → e.g. **vancomycin + meropenem**\n- Fungal <1%: look for oesophageal leak\n- Duration **2-6 weeks** by response",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the background of malignant pleural effusion in BTS 2023, and the safe drainage rate?",
+  "a": "- Incidence ~**70/100,000/year**; lung and breast commonest\n- Up to a quarter not breathless at presentation\n- Drainage: **max 1.5 L first hour, then 1 L/h** (re-expansion oedema)",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What does BTS 2023 recommend for imaging and timing of intervention in pleural malignancy?",
+  "a": "- US may support diagnosis (conditional)\n- Positive CT may support diagnosis if biopsy not an option; **negative CT does not exclude** (strong)\n- PET-CT with suspicious features and negative histology\n- **Don't defer** definitive pleural intervention until after SACT (conditional)",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the BTS 2023 recommendations on talc, IPC and surgery for malignant effusion?",
+  "a": "- Talc preferred to repeated aspiration (conditional)\n- No known non-expandable lung: **choice of IPC or pleurodesis first line** (conditional)\n- Slurry or poudrage (conditional); surgical or medical talc in selected fit patients\n- If biopsies at thoracoscopy and talc reasonable: **poudrage at same procedure**\n- Intrapleural chemotherapy not routinely",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does BTS 2023 say about IPC drainage frequency and talc via IPC?",
+  "a": "- Where IPC removal is a priority: **daily drainage** gives higher pleurodesis (431 vs 190/1000)\n- Daily not needed for symptom control (strong)\n- **Talc via IPC** in expandable lung when pleurodesis and removal matter (conditional)\n- TIME2 and AMPLE used alternate-day drainage",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does BTS 2023 define non-expandable lung and manage it?",
+  "a": "- **>25% of lung not apposed** to chest wall on CXR (large interobserver variation)\n- Preferred to \"trapped lung\" (includes visceral thickening and endobronchial obstruction)\n- NEL **>25%: IPC rather than talc**; <25%: talc slurry may help\n- Decortication may help selected fit patients\n- IPC often stays >100 days",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does BTS 2023 evidence show comparing IPC with talc, and poudrage with slurry?",
+  "a": "- IPC vs talc: dyspnoea and QoL equal; IPC shorter stay; re-intervention **77 vs 251/1000**; complications ~20-25% each\n- Poudrage vs slurry: re-intervention 138 vs 206/1000; failure may be lower with poudrage; more complications per patient\n- After aspiration ~one-third need another procedure within 2 weeks",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "How is septated malignant effusion managed (BTS 2023)?",
+  "a": "- Drains poorly; worse prognosis\n- Inpatients: fibrinolytics may shorten stay and reduce failure (very low)\n- Poorly draining septated IPC: fibrinolytics if saline flushing fails\n- Surgery for a minority with good prognosis and PS",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the accuracies of imaging for pleural malignancy, and which prognostic scores exist?",
+  "a": "- US 0.80/0.90; CT 0.80/0.81; **PET-CT 0.89/0.92**\n- MRI better for chest wall/diaphragm invasion\n- **LENT**: pleural LDH, ECOG, serum NLR, tumour type\n- **PROMISE**: Hb, CRP, WCC, ECOG, cancer type, pleural TIMP1, previous treatment\n- Both validated; neither shown to improve outcomes",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Walk through the BTS 2023 malignant pleural effusion pathway.",
+  "a": "- Likely to benefit? No → supportive care\n- Fluid amenable? No → watchful waiting\n- Lung re-expandable? (trial aspiration) No → **IPC or therapeutic aspiration**\n- Yes → ambulatory: IPC ± talc; or inpatient: chest tube + slurry, or thoracoscopy + poudrage\n- Non-draining septated → fibrinolytics",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What teaching points does the Atlas make on pneumothorax and pleural infection?",
+  "a": "- Clinical tension is an emergency, **not a size threshold**\n- Recurrence, travel and follow-up are separate decisions\n- pH ≤7.2 marks high risk; **not an instruction to drain without a safe target**\n- A quiet drain may be blocked or leave a locule undrained\n- RAPID is prognostic, not an indication for surgery",
+  "sec": "FRCS Atlas teaching notes: pneumothorax, pleural infection, malignant effusion, chylothorax and haemothorax",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What teaching points does the Atlas make on malignant effusion, chylothorax and haemothorax?",
+  "a": "- Keep tissue diagnosis, palliation and radical treatment separate\n- IPC and pleurodesis **not equivalent when the lung cannot expand**\n- MARS 2 did not test diagnostic or symptom-directed procedures\n- **Clear fluid when fasting does not exclude chyle**\n- Separate retained clot from ongoing haemorrhage; drain output alone doesn't replace assessment",
+  "sec": "FRCS Atlas teaching notes: pneumothorax, pleural infection, malignant effusion, chylothorax and haemothorax",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "Where do FRCS Atlas pleural figures disagree with primary sources, so you know which to quote?",
+  "a": "- Recurrence after surgery: BTS **31 vs 15/1000** (VATS vs thoracotomy); Atlas 3-5% vs ~1%\n- PAL opinion: BTS 5-7 days (2010: 3-5); Atlas >3-5 days\n- Mesothelioma latency: TSRA 15-50; Atlas 20-50\n- Chylothorax surgery: TSRA ≥1 L/day for 3-5 days; Atlas >1,000 mL or >10 mL/kg/day, or failure after 5-7 days",
+  "sec": "Pleura: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas drafts vs primary sources (BTS 2023, TSRA ch. 23-25)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the Atlas add on chronic empyema, blood cultures and named malignant effusion trials (unchecked)?",
+  "a": "- Blood culture bottles raise yield by ~20% (BTS confirms improvement, no %)\n- Chronic empyema unfit: **Eloesser** open-window\n- **TAPPS**: poudrage ≈ slurry pleurodesis rates\n- **IPC-PLUS**: talc through IPC in expandable lung",
+  "sec": "Pleura: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas drafts vs primary sources (BTS 2023, TSRA ch. 23-25)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a mesothelioma be staged and confirmed before any surgery, and which IHC markers help?",
+  "a": "- CT CAP and FDG-PET; cardiopulmonary testing; **mediastinoscopy and diagnostic laparoscopy** if resectable (checked, TSRA)\n- Full-thickness biopsy to extrapleural fat to prove invasion (unchecked)\n- Positive: **calretinin, WT-1, D2-40, CK5/6**; negative: TTF-1, CEA, Ber-EP4\n- **BAP1/MTAP loss** supports malignancy\n- Sarcomatoid: not an operative candidate (unchecked)",
+  "sec": "Pleura: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; TSRA ch. 24 (staging checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "Day 3 after Ivor Lewis: milky right effusion, 1,400 mL/day, TG 4.8 mmol/L, cholesterol 1.9. Diagnosis and plan?",
+  "a": "- **High-output chylothorax** (TG >1.24 mmol/L)\n- Start **TPN**\n- Proceed early to **right supradiaphragmatic duct ligation** or lymphangiography with embolisation\n- Rather than a prolonged failing conservative trial",
+  "sec": "Pleura: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked case; BTS 2023 Appendix 1",
+  "tag": "viva"
+ },
+ {
+  "q": "What follow-up does BTS 2023 recommend for each pneumothorax management arm, and what are the GPPs?",
+  "a": "- Conservative PSP: outpatient every **2-4 days**; SSP: inpatient review\n- Ambulatory device: outpatient every 2-3 days; remove when resolved\n- NA: success = symptom improvement + sustained CXR improvement; failed → drain\n- Drain: inpatient daily; remove when resolved\n- All: OPD **2-4 weeks**; enlarging or symptoms → drain and admit\n- GPPs: joint ambulatory pathways; **analgesia before and after chemical pleurodesis**; least invasive option matching patient priority",
+  "sec": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "src": "BTS 2023 pleural guideline, Appendix 1 and GPPs",
+  "tag": "decision"
+ },
+ {
+  "q": "What prognostic findings and GPPs does BTS 2023 add for pleural infection?",
+  "a": "- Organism doesn't predict mortality or surgery; hospital-acquired may raise mortality\n- US septation: longer stay, more surgery; complex septation: higher mortality\n- **CT PPE score ≥4** (enhancement, microbubbles, extrapleural fat attenuation, volume >400 mL) may predict mortality/surgery\n- GPP: **early VATS not preferred** over chest tube as initial treatment; **medical thoracoscopy not initial**\n- If no drain at first tap, review and consider repeat thoracentesis",
+  "sec": "BTS pleural disease guideline 2023: pleural infection and empyema",
+  "src": "BTS 2023 pleural guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "What practical good practice points does BTS 2023 give for indwelling pleural catheters?",
+  "a": "- Consider psychological and body-image effects before insertion\n- Refer all to **community nursing** at discharge (wound, symptoms, drainage, sutures)\n- Support home drainage with a **drainage diary**\n- Refer back for refractory infection, suspected **drain fracture**, loculation, or blockage with breathlessness\n- Daily drainage costs more (modelling)\n- SACT for all good-PS metastatic patients; palliative care referral",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "BTS 2023 pleural guideline, GPPs",
+  "tag": "decision"
+ },
+ {
+  "q": "The tap is pus and after three weeks of effusion drainage is incomplete. What next?",
+  "a": "- Tailor IV antibiotics to culture; if stable, **CT**\n- Few loculi, no rind: one or two tubes\n- Many loculi: tubes plus fibrinolysis, image-guided drains, or **straight to theatre** (expect a thicker rind)\n- **Sepsis or persistent fever: operate earlier**\n- Start with VATS; open may succeed more often\n- Organised collection is a surgical problem from the start: don't waste days on more tubes",
+  "sec": "Viva case: pleural effusion and empyema (TSRA Clinical Scenarios ch. 9)",
+  "src": "TSRA Clinical Scenarios ch. 9",
+  "tag": "decision"
+ },
+ {
+  "q": "What treatment plan does the Sugarbaker chapter give for resectable and unresectable mesothelioma?",
+  "a": "- N2, chest wall or contralateral disease: **induction platinum + pemetrexed or gemcitabine**\n- Inoperable or advanced: definitive chemotherapy\n- Otherwise: cytoreduction to macroscopic clearance; **EPD or EPP by reserve, age, bulk**\n- Adjuvant chemo after EPD, and after EPP if biphasic or node positive\n- **Radiotherapy after EPP (not EPD)** for local control\n- UK now: BTS 2018 + MARS 2 say no radical surgery outside trials",
+  "sec": "Viva case: pleural mesothelioma work-up, EPD and EPP (TSRA Clinical Scenarios ch. 12)",
+  "src": "TSRA Clinical Scenarios ch. 12 (Sugarbaker; 2020 US plan, now of historical value in UK)",
+  "tag": "decision"
+ },
+ {
+  "q": "Who was actually randomised in MARS 2?",
+  "a": "- 1,030 assessed; 392 repeat CT; 35 excluded for progression; 28 of 33 who progressed but stayed resectable randomised\n- Mean age **69**; **87% men**; ECOG 0 in 49% vs 42%\n- **86% epithelioid**; sarcomatoid 5% vs 2%\n- cT1 ~44-49%; N0 72%; **ten M1** patients included\n- **PET-CT in only 40%**\n- Crossover 13 surgery→chemo, 2 the other way; 24 withdrew",
+  "sec": "MARS 2: the full paper (design, surgery delivered, survival, harm, cost)",
+  "src": "Lim et al., MARS 2, PMC full text",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the N and M categories for mesothelioma in the 9th edition, and how should staging be taught?",
+  "a": "- **N1**: ipsilateral intrathoracic nodes incl. hilar, bronchopulmonary, mediastinal, subcarinal, internal mammary, intercostal, peridiaphragmatic\n- **N2**: contralateral intrathoracic or any supraclavicular\n- **M1**: distant metastasis\n- Replaces 8th edition invasion-only T descriptors\n- Mesothelioma staging differs from lung cancer; cytoreductive surgery only within a trial",
+  "sec": "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging",
+  "src": "ST4 course slide 314; IASLC 9th edition proposals",
+  "tag": "classification"
+ }
+]

@@ -1,0 +1,394 @@
+[
+ {
+  "q": "What does the BTS pathway recommend for a solid incidental nodule by size?",
+  "a": "- **<5 mm or <80 mm³**: discharge\n- **5 to <6 mm**: CT at 1 year\n- **≥6 mm or ≥80 mm³** up to <8 mm or <300 mm³: CT at 3 months, then 1 year; calculate volume doubling time\n- **≥8 mm or ≥300 mm³**: Brock score\n- Pathway is for **incidental** nodules; screening-detected nodules follow the screening protocol",
+  "sec": "Radiology and the solitary pulmonary nodule",
+  "src": "ST4 course thoracic day; BTS nodule guideline (standard reference, course pack corrections 18 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do the Brock and Herder scores direct management of a solid pulmonary nodule?",
+  "a": "- Brock <10%: CT surveillance\n- Brock ≥10% (and nodule above local PET size threshold): **PET-CT, then Herder**\n- Herder <10%: surveillance\n- Herder **10–70%**: image-guided biopsy; excision or surveillance by preference\n- Herder **>70%**: excision or non-surgical treatment\n- A Brock score alone is not a reason to biopsy",
+  "sec": "Radiology and the solitary pulmonary nodule",
+  "src": "ST4 course thoracic day; BTS nodule guideline (standard reference, course pack corrections 18 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is nodule growth on surveillance acted on by volume doubling time?",
+  "a": "- Significant growth = volume increase of **25% or more**\n- VDT **<400 days**: work up for biopsy or resection\n- **400–600 days**: biopsy or continued surveillance by preference\n- **>600 days**, or stable volume at 1 year: discharge (**2 years** if measured by diameter only)",
+  "sec": "Radiology and the solitary pulmonary nodule",
+  "src": "ST4 course thoracic day; BTS nodule guideline (standard reference, course pack corrections 18 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "How are sub-solid nodules followed up under the BTS pathway?",
+  "a": "- **<5 mm**: discharge\n- **≥5 mm**: thin-section CT at **3 months**\n- If persistent and lower risk: CT at **years 1, 2 and 4**\n- New or enlarging solid component reopens biopsy/resection discussion\n- **Low PET uptake does not exclude malignancy**",
+  "sec": "Radiology and the solitary pulmonary nodule",
+  "src": "ST4 course thoracic day; BTS nodule guideline (standard reference, course pack corrections 18 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What benign features of a nodule should be recognised, and what does the surgeon read on the CT?",
+  "a": "- Benign: perifissural lentiform shape, fat, diffuse/central/laminated/**popcorn** calcification\n- Surgeon reads: fissure completeness, arterial and venous variants, relation to hilum and chest wall, emphysema distribution, nodes **≥10 mm short axis**, adrenal and liver\n- PET-positive mediastinal nodes need **tissue** before they deny surgery",
+  "sec": "Radiology and the solitary pulmonary nodule",
+  "src": "ST4 course thoracic day; BTS nodule guideline (standard reference, course pack corrections 18 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the Thomford selection criteria for pulmonary metastasectomy?",
+  "a": "- Primary controlled\n- No uncontrolled extrathoracic disease\n- All lung disease resectable\n- Adequate reserve after resection",
+  "sec": "Pulmonary metastasectomy",
+  "src": "ST4 course thoracic day; Thomford criteria; International Registry 1997",
+  "tag": "decision"
+ },
+ {
+  "q": "Which features were favourable in the International Registry of Lung Metastases (1997), and what was 5-year survival?",
+  "a": "- Complete resection, disease-free interval **>36 months**, single metastasis\n- 5-year survival **36%** after complete vs **13%** after incomplete resection\n- Registry data are from selected patients and are **not comparative evidence** (course pack)",
+  "sec": "Pulmonary metastasectomy",
+  "src": "ST4 course thoracic day; Thomford criteria; International Registry 1997",
+  "tag": "number"
+ },
+ {
+  "q": "What did PulMiCC show, and how did its figures change between reports?",
+  "a": "- Only RCT (colorectal); **93** randomised before early closure\n- 5-year survival **36.4%** metastasectomy vs **29.6%** active monitoring, HR **0.93** (0.56-1.56)\n- Neither establishes nor excludes benefit; controls lived far longer than the historical near-zero assumption\n- Earlier 65-patient report (2019): 38% vs 29%, HR 0.82",
+  "sec": "Pulmonary metastasectomy",
+  "src": "ST4 course thoracic day; course pack 18 Nov 2026; Treasure, Trials 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the principles of metastasectomy technique and the STS 2019 consensus?",
+  "a": "- Lung-sparing **wedge or segment** with clear margin; lobectomy only for central lesions\n- Nodal sampling is **prognostic**; avoid pneumonectomy\n- STS 2019: best with **three or fewer** metastases; minimally invasive preferred when it gives complete lung-sparing resection; SABR or ablation reasonable for high-risk patients\n- Discuss SABR and thermal ablation at MDT for small, deep or multiple lesions",
+  "sec": "Pulmonary metastasectomy",
+  "src": "ST4 course thoracic day; STS 2019 expert consensus",
+  "tag": "technique"
+ },
+ {
+  "q": "What pleural fluid findings indicate drainage of a parapneumonic effusion (BTS)?",
+  "a": "- Pus, or organisms on Gram stain/culture: **drain**\n- pH **≤7.2**: drain (if safely accessible pocket)\n- pH >7.2 to <7.4 with LDH **>900 IU/L**: consider drain\n- pH ≥7.4: no immediate drainage on pH grounds\n- Glucose **≤3.3 mmol/L** if pH unavailable: drain\n- Loculation/septation with infection: drain; predicts failure of simple drainage",
+  "sec": "Pleuro-pulmonary sepsis and empyema",
+  "src": "ST4 course thoracic day; BTS thresholds (course pack corrected)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the RAPID score contain and what 3-month mortality does each band predict?",
+  "a": "- **R**enal (urea), **A**ge, **P**urulence, **I**nfection source, **D**ietary (albumin)\n- 0–2: about **2%**\n- 3–4: about **10%**\n- 5–7: about **30%**\n- Prognostic only, **not a rule for surgery**",
+  "sec": "Pleuro-pulmonary sepsis and empyema",
+  "src": "ST4 course thoracic day; BTS thresholds (course pack corrected)",
+  "tag": "classification"
+ },
+ {
+  "q": "What did MIST-1 and MIST-2 show on intrapleural therapy?",
+  "a": "- MIST-2: **tPA 10 mg + DNase 5 mg twice daily for 3 days** improved drainage, reduced surgical referral and hospital stay\n- MIST-1: **streptokinase alone did not help**\n- Consider tPA/DNase when drainage stopped and a collection remains, after reviewing bleeding risk",
+  "sec": "Pleuro-pulmonary sepsis and empyema",
+  "src": "ST4 course thoracic day; BTS thresholds (course pack corrected)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does the AATS 2017 empyema guideline differ from UK (BTS) practice?",
+  "a": "- Drains at pH **<7.2** (I); LDH **>1,000 IU/L** or glucose **<2.2 mmol/L** (IIa)\n- Advises **against routine fibrinolytics**\n- **VATS first-line for stage II** empyema (IIa)\n- Routine flushing of small-bore drains Class I\n- UK: small-bore (≤14 Fr) with regular flushes adequate",
+  "sec": "Pleuro-pulmonary sepsis and empyema",
+  "src": "ST4 course thoracic day; AATS 2017 empyema guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do the stages of empyema guide surgery, and when should you escalate?",
+  "a": "- Exudative → fibrinopurulent → organising\n- **VATS debridement** for fibrinopurulent disease\n- **Decortication** (often open) for trapped lung\n- Rib resection or open-window drainage for the unfit\n- Escalate ongoing sepsis or residual collection despite drainage and antibiotics; **5-7 days is a review point, not a mandatory wait**",
+  "sec": "Pleuro-pulmonary sepsis and empyema",
+  "src": "ST4 course thoracic day",
+  "tag": "decision"
+ },
+ {
+  "q": "How should post-pneumonectomy empyema be approached initially?",
+  "a": "- Assume a **bronchopleural fistula** until bronchoscopy excludes it\n- Nurse **sitting up, operated side down**\n- Drain",
+  "sec": "Pleuro-pulmonary sepsis and empyema",
+  "src": "ST4 course thoracic day",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the thoracic day thresholds for thoracotomy, retained haemothorax and rib fixation in trauma?",
+  "a": "- Initial drain **>1,500 mL**: thoracotomy\n- Ongoing **>200 mL/h for 2–4 h**: thoracotomy\n- Retained haemothorax: VATS evacuation ideally within **3–7 days**\n- Flail or ≥3 displaced rib fractures with respiratory failure/failure to wean: rib fixation ideally within **72 h**\n- Blunt aortic pseudoaneurysm/rupture: endovascular repair; BP control for intimal tears",
+  "sec": "Thoracic trauma and airway emergencies",
+  "src": "ST4 course thoracic day (teaching summary)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the resuscitative thoracotomy CPR time limits and when should tracheobronchial injury be suspected?",
+  "a": "- Penetrating, witnessed arrest: CPR **<15 min**\n- Blunt, witnessed arrest: CPR **<10 min**; poor outcome\n- Massive air leak, pneumomediastinum, lung that fails to expand: **bronchoscopy**; most tears within **2.5 cm of the carina**",
+  "sec": "Thoracic trauma and airway emergencies",
+  "src": "ST4 course thoracic day (teaching summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage massive haemoptysis?",
+  "a": "- **Bleeding side down**\n- Isolate the lung with a double-lumen tube or blocker\n- **Rigid bronchoscopy**\n- Then **bronchial artery embolisation**\n- Surgery for failed embolisation or a localised surgical cause",
+  "sec": "Thoracic trauma and airway emergencies",
+  "src": "ST4 course thoracic day (teaching summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage a tracheo-innominate fistula bleed?",
+  "a": "1. **Over-inflate the tracheostomy cuff**\n2. Digital compression of the artery **against the sternum through the stoma**\n3. Sternotomy",
+  "sec": "Thoracic trauma and airway emergencies",
+  "src": "ST4 course thoracic day (teaching summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage an anterior mediastinal mass with airway compression, and central airway obstruction?",
+  "a": "- Mediastinal mass: keep **spontaneous ventilation**, avoid muscle relaxants, have rigid bronchoscopy and the **option of bypass** ready\n- Central airway obstruction: rigid bronchoscopy to core out, dilate or stent",
+  "sec": "Thoracic trauma and airway emergencies",
+  "src": "ST4 course thoracic day (teaching summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "When should an anterior mediastinal mass be biopsied before resection?",
+  "a": "- Well-defined, resectable mass that looks like thymoma: **resect without biopsy**\n- Biopsy first when **lymphoma or germ cell tumour** is possible, or mass is **unresectable**\n- ITMIG compartments: prevascular, visceral, paravertebral\n- Prevascular: thymic tumours, lymphoma, germ cell tumours, thyroid",
+  "sec": "Mediastinal disease and thymoma",
+  "src": "ST4 course thoracic day (standard references)",
+  "tag": "decision"
+ },
+ {
+  "q": "What tests are needed before surgery for an anterior mediastinal mass, and how are thymoma and myasthenia linked?",
+  "a": "- **AFP, beta-hCG and LDH** in young men\n- **Acetylcholine receptor antibodies** in every suspected thymoma\n- About **a third to a half** of thymoma patients have myasthenia\n- **10–15%** of myasthenia patients have a thymoma\n- Optimise myasthenia before operating",
+  "sec": "Mediastinal disease and thymoma",
+  "src": "ST4 course thoracic day (standard references)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the Masaoka-Koga staging of thymoma?",
+  "a": "- I: fully encapsulated\n- IIa: **microscopic** transcapsular invasion\n- IIb: **macroscopic** invasion into thymic or surrounding fat\n- III: neighbouring organs (pericardium, lung, great vessels)\n- IVa: pleural or pericardial dissemination\n- IVb: lymphatic or haematogenous metastasis\n- Teach TNM 9 alongside; not interchangeable",
+  "sec": "Mediastinal disease and thymoma",
+  "src": "ST4 course thoracic day (standard references)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the surgical principles and adjuvant treatment for thymoma?",
+  "a": "- WHO types A, AB, B1, B2, B3, thymic carcinoma in rising aggressiveness\n- **Complete resection** is the main prognostic factor\n- Whole thymus and perithymic fat en bloc with any invaded structure\n- Preserve **at least one phrenic nerve**; bilateral sacrifice unacceptable in myasthenia\n- Induction chemo for locally advanced; **PORT for stage III or incomplete resection**\n- Minimally invasive reasonable for tumours under about **5 cm** without invasion",
+  "sec": "Mediastinal disease and thymoma",
+  "src": "ST4 course thoracic day (standard references)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the MGTX trial show?",
+  "a": "- Thymectomy for **non-thymomatous, antibody-positive generalised myasthenia** (age 18–65)\n- Improved symptoms and **reduced steroid requirement**",
+  "sec": "Mediastinal disease and thymoma",
+  "src": "ST4 course thoracic day (standard references)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does TNM 9 change from TNM 8 for NSCLC?",
+  "a": "- T categories **unchanged**\n- N2 split: **N2a** single station, **N2b** multi-station\n- M1c split: **M1c1** one organ system, **M1c2** several\n- N3 includes contralateral mediastinal or hilar and any scalene/supraclavicular node\n- Always state which edition a stage refers to",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; IASLC TNM 9 (course pack)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the T categories for NSCLC (TNM 8/9)?",
+  "a": "- T1a ≤1 cm; T1b >1–2; T1c >2–3 cm\n- T2a >3–4; T2b >4–5 cm; or main bronchus, visceral pleura, atelectasis to hilum\n- T3 >5–7 cm; chest wall, parietal pericardium, phrenic; separate nodule **same lobe**\n- T4 >7 cm; mediastinum, diaphragm, heart, great vessels, trachea, carina, RLN, oesophagus, vertebra; nodule **different ipsilateral lobe**",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; IASLC TNM 9 (course pack)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the N and M categories in TNM 9 for NSCLC?",
+  "a": "- N1: ipsilateral hilar or intrapulmonary\n- N2a/N2b: ipsilateral mediastinal or subcarinal, one/more than one station\n- N3: contralateral or supraclavicular\n- M1a: pleural/pericardial effusion or nodules; contralateral lung nodule\n- M1b: single extrathoracic metastasis\n- M1c1/M1c2: multiple metastases in one/several organ systems",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; IASLC TNM 9 (course pack)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the TNM 9 stage groups for NSCLC?",
+  "a": "- IA: T1 N0 (T1a/b/c = IA1/IA2/IA3); IB: T2a N0\n- IIA: T2b N0; T1 N1\n- IIB: T3 N0; T2 N1; **T1 N2a**\n- IIIA: T4 N0; T3–4 N1; T2–3 N2a; T1 N2b\n- IIIB: T4 N2a; T2–4 N2b; T1–2 N3\n- IIIC: T3–4 N3\n- M1a/M1b = IVA; M1c1/M1c2 = IVB",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; IASLC TNM 9 (course pack)",
+  "tag": "classification"
+ },
+ {
+  "q": "When is invasive mediastinal staging (EBUS/EUS) needed before resection of NSCLC?",
+  "a": "- Nodes **≥10 mm** or PET-positive\n- Tumour **central**, **>3 cm**, or N1 suspected\n- Peripheral tumours **≤3 cm** with PET-negative mediastinum can go straight to surgery",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; IASLC TNM 9 (course pack)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is risk assessed by predicted postoperative FEV1 and DLCO before lung resection (ERS/ESTS 2025 as taught)?",
+  "a": "- Use the **lower** of ppoFEV1 and ppoDLCO\n- **≥60%**: normal risk, no further testing\n- **40–59%**: moderate; stair climb or shuttle walk, MDT\n- **<40%**: high; CPET and V/Q SPECT, explicit consent, consider sublobar or SABR\n- **<30%**: very high but not absolute contraindication\n- Replaces older scheme (exercise testing from 30–60%, stair climb 22 m)",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; ERS/ESTS 2025 tiers as taught on course slides",
+  "tag": "number"
+ },
+ {
+  "q": "What are the stair climb, shuttle walk and VO2 max thresholds before lung resection as taught on the course?",
+  "a": "- Stair climb **<12 m** (3–4 storeys) or shuttle/6MW **<400 m**: formal exercise test\n- VO2 max **>20**: low risk up to pneumonectomy\n- **15–20**: lobectomy generally appropriate\n- **10–15**: sublobar preferred, lobectomy with caution\n- **<10 mL/kg/min**: high risk; SABR or ablation\n- VE/VCO2 slope **>35** (>41 high) moves patient up a band within VO2 10–20",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; ERS/ESTS 2025 tiers as taught on course slides",
+  "tag": "number"
+ },
+ {
+  "q": "What high-risk VO2 and VE/VCO2 thresholds do the two course sources give before lung resection?",
+  "a": "- Course **slides** (taught version): VO2 bands 20, 15, 10 mL/kg/min; slope 35 and 41\n- Course **pack** (as ERS/ESTS figures): peak VO2 **under 12 mL/kg/min** or VE/VCO2 slope **over 40** suggests high risk\n- Neither number dictates the operation\n- Unresolved: ERS/ESTS 2025 not opened to settle which is printed",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course slides vs course pack 18 Nov 2026 (ERS/ESTS 2025 not opened)",
+  "tag": "number"
+ },
+ {
+  "q": "How is predicted postoperative lung function calculated, and work through a right lower lobectomy with DLCO 70%.",
+  "a": "- ppo = preop × (1 − functional segments removed ÷ unobstructed segments)\n- Segments: RUL 3, RML 2, RLL 5, LUL 5, LLL 4; **19** total\n- DLCO 70%, RLL removes 5 of 19: 70 × 14 ÷ 19 = about **52%**\n- Revised Cardiac Risk Index ≥3 or new cardiac symptoms: cardiology review first",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; course pack worked example",
+  "tag": "number"
+ },
+ {
+  "q": "What are the pitfalls of segment counting in emphysema, and how should fitness be framed with the patient?",
+  "a": "- Transfer factor discriminates better than FEV1 in COPD\n- In heterogeneous emphysema, segment counting **overestimates** loss; V/Q SPECT can move a borderline patient into an operable band\n- Use perfusion imaging for pneumonectomy or obstructed segments\n- Repeat assessment after induction treatment\n- The question is the **risk profile and whether the patient accepts it**, not fit or unfit",
+  "sec": "Staging of NSCLC and patient selection",
+  "src": "ST4 course thoracic day; course pack worked example",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the AATS 2023 expert consensus on early-stage lung cancer recommend?",
+  "a": "- Nodal standard: **three mediastinal stations and one hilar station**\n- Neoadjuvant chemo-immunotherapy preferred for operable **stage II–III**\n- **No routine radiotherapy** for unexpected N2",
+  "sec": "Handbook and guideline cross-check: thoracic",
+  "src": "Society handbook cross-check; AATS 2023 expert consensus (Guideline Central)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did MARS 2 show and what does it mean for mesothelioma surgery?",
+  "a": "- Extended pleurectomy decortication + chemo vs chemo alone; **335** patients, 26 UK hospitals (Lim, Lancet Respir Med 2024)\n- Median survival **19.3 vs 24.8 months** (worse with surgery)\n- Serious adverse events rate ratio **3.6**; worse QoL\n- Mean cost **£30,436 vs £15,805** over 24 months; QALYs 1.02 vs 1.21\n- No randomised support for radical surgery; surgery confined to diagnosis and palliation of effusion",
+  "sec": "Handbook and guideline cross-check: thoracic",
+  "src": "Handbook cross-check; MARS 2 abstract and PMC full text (checked 25 Nov, 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the handbook template suggest for training, consent and quality around an operative case?",
+  "a": "- Before: learning goal, anatomy, risk, the steps you will do, named supervisor\n- Consent: material patient-specific risks, alternatives, uncertainty and the **rescue plan**\n- After: feedback, reflection, outcome, next supervised goal\n- Read risk-adjusted outcomes in context; **a risk score is not a consent discussion**",
+  "sec": "Handbook and guideline cross-check: thoracic",
+  "src": "Handbook A4, author-written template (not an SCTS rule)",
+  "tag": "viva"
+ },
+ {
+  "q": "What did LCSG 821 and JCOG0802 show on limited resection versus lobectomy?",
+  "a": "- **LCSG 821** (1995): prospective RCT, peripheral T1 N0; more local recurrence after limited resection; set lobectomy as standard\n- **JCOG0802** (2022): segmentectomy vs lobectomy, ≤2 cm, CTR >0.5; 5-year survival **94.3% vs 91.1%** favouring segmentectomy (HR **0.663**); local recurrence **10.5% vs 5.4%**",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "ST4 course thoracic day; course pack corrections",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the 10-year update of JCOG0802 show?",
+  "a": "- Survival **83.6% vs 79.8%**, HR **0.864** (95% CI 0.668 to 1.119)\n- Difference **no longer significant** (3.8% persisting)\n- Keep the 5-year and 10-year analyses separate",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "Course pack; CTSNet commentary (exact figures from pack)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CALGB 140503 and JCOG1211 show?",
+  "a": "- **CALGB 140503** (2023): sublobar (wedge or segment) vs lobectomy, ≤2 cm, nodes confirmed negative intraoperatively: **non-inferior DFS**; did **not** randomise wedge vs segmentectomy\n- **JCOG1211**: segmentectomy for **ground-glass-dominant** tumours ≤3 cm; 5-year RFS about **98%**",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "ST4 course thoracic day; course pack",
+  "tag": "trial"
+ },
+ {
+  "q": "What did VIOLET and ACOSOG Z0030 show?",
+  "a": "- **VIOLET** (2022): VATS vs open lobectomy; better physical function at **5 weeks**, less pain, fewer complications, shorter stay, same oncological quality\n- **ACOSOG Z0030**: nodal dissection vs sampling after negative systematic sampling; **no survival difference**",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "ST4 course thoracic day; course pack",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 816, ADAURA and IMpower010/PEARLS show?",
+  "a": "- **CheckMate 816**: neoadjuvant nivolumab + chemo, IB–IIIA; pCR **24% vs 2%**; longer EFS\n- **ADAURA**: adjuvant osimertinib, EGFR-mutant IB–IIIA; longer DFS and OS\n- **IMpower010, PEARLS**: adjuvant immunotherapy after chemo; longer DFS, mainly PD-L1 positive",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "ST4 course thoracic day; course pack",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the screening trials and the pooled STARS/ROSEL analysis show?",
+  "a": "- **NLST, NELSON**: low-dose CT screening; lung cancer mortality down about **20–24%**\n- **STARS and ROSEL** pooled: SABR vs surgery for operable stage I; **underpowered**, no reliable answer, does not show equivalence\n- SABR: separate peripheral, central and ultra-central targets; no blanket five-fraction rule",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "ST4 course thoracic day; course pack",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the nodal dissection standard and the biomarker/neoadjuvant recommendations for operable NSCLC?",
+  "a": "- At least **three mediastinal stations and one hilar** (AATS 2023, Class I); European practice always includes **station 7**\n- Test **EGFR, ALK, PD-L1** before neoadjuvant decisions\n- AATS: neoadjuvant platinum doublet + immunotherapy for operable stage II–III without EGFR/ALK, whatever PD-L1 (Class I)\n- Approach (VATS, robotic, open) chosen by size, hilar involvement, chest wall/sleeve need, experience; plan conversion",
+  "sec": "Evidence for lung cancer surgery and surgical approaches",
+  "src": "ST4 course thoracic day; AATS 2023 (Class I)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What should you plan from the CT and at the brief before a lung resection?",
+  "a": "- Fissure completeness, PA branching, venous variants (**common left vein trunk**; **middle lobe vein joining the lower vein**), bronchial variants\n- Sequence of vein, artery, bronchus; where fissureless approach avoids air leak\n- Lung isolation, position, ports, **conversion incision**, blood availability\n- Before dividing a bronchus: **clamp and ventilate** to confirm remaining lobes inflate",
+  "sec": "Operative planning and intraoperative problems",
+  "src": "ST4 course thoracic day",
+  "tag": "technique"
+ },
+ {
+  "q": "What defines prolonged air leak after lobectomy, how common is it, and what are its risk factors?",
+  "a": "- Leak lasting **more than 5 days**; follows about **10%** of lobectomies\n- Risk factors: low FEV1, emphysema, upper lobectomy, adhesions, steroids\n- Prevention: fissureless dissection, stapling across parenchyma, buttressing/sealant, **pleural tent** after upper lobectomy, free inferior pulmonary ligament",
+  "sec": "Operative planning and intraoperative problems",
+  "src": "ST4 course thoracic day",
+  "tag": "complication"
+ },
+ {
+  "q": "How is prolonged air leak managed?",
+  "a": "- **Water seal over suction** once lung is up\n- Digital drainage to trend the leak\n- Discharge with an **ambulatory valve**\n- Then blood patch, endobronchial valves or reoperation\n- Separate a patient leak from a drainage-system leak",
+  "sec": "Operative planning and intraoperative problems",
+  "src": "ST4 course thoracic day",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you handle a pulmonary artery injury during lung resection?",
+  "a": "- Low-pressure vessel: **press with a mounted swab and stop**\n- Tell the anaesthetist, call for help and blood, then decide\n- Do **not grab blindly** with clips or energy\n- Convert if exposure poor; **proximal control** (intrapericardial if needed); repair with **4-0 or 5-0 polypropylene**\n- Sponge stick on the table for every VATS hilar dissection",
+  "sec": "Operative planning and intraoperative problems",
+  "src": "ST4 course thoracic day",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the risk factors for bronchopleural fistula, and how is it prevented and recognised?",
+  "a": "- Risks: **right pneumonectomy**, long or devascularised stump, induction radiotherapy, residual tumour at margin, diabetes, steroids, postoperative ventilation\n- Test stump under water to **20–30 cmH2O**; cover high-risk stumps (intercostal muscle, pericardial fat, pleura)\n- Suspect when **fluid level falls** or patient coughs up **thin pink fluid**: sit up, operated side down, drain, bronchoscopy\n- After RUL lobectomy with complete fissure, fix middle to lower lobe to prevent **torsion**",
+  "sec": "Operative planning and intraoperative problems",
+  "src": "ST4 course thoracic day",
+  "tag": "complication"
+ },
+ {
+  "q": "What does ERS/ESGE/ESTS 2026 recommend for mediastinal staging and the role of confirmatory mediastinoscopy?",
+  "a": "- **Endosonography recommended over mediastinoscopy**; systematic (not targeted) sampling is the minimum; combine EBUS with EUS(-B) where feasible\n- Confirmatory mediastinoscopy **not recommended** after negative systematic endosonography\n- NICE NG122 still: consider surgical staging if suspicion stays high and result would change treatment\n- Restaging after induction: endosonography suggested (conditional, very low certainty; sensitivity ~0.64 vs 0.66)",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "ERS/ESGE/ESTS 2026, Eur Respir J 68:2600097 (checked); NICE NG122 per pack",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did MEDIASTrial show, and how should endosonography be reported?",
+  "a": "- Unforeseen N2 at resection **8.8% without vs 7.7% with** mediastinoscopy\n- Mediastinoscopy itself found nodal disease in **8.0%**\n- Report stations assessed and sampled, specimen adequacy, suspicious stations not reached\n- A technically inadequate negative is **not N0**",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "Course pack (not independently checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What brain imaging is recommended before curative treatment of NSCLC by stage?",
+  "a": "- Stage I asymptomatic: **none routinely**\n- Stage II: **contrast CT**, then MRI if suspicious\n- Stage III: **contrast MRI**\n- Neurological symptoms follow a separate pathway",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "Course pack (NICE NG122)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the course pack say about pneumothorax assessment and anterior mediastinal mass work-up?",
+  "a": "- Pneumothorax: separate primary from secondary; assess physiological compromise; recurrence prevention, persistent leak, safety-netting, referral; **not a single size trigger**\n- Mediastinal mass: review old scans and symptoms; separate benign/indeterminate thymic findings, suspected localised thymoma, suspected aggressive malignancy\n- **MRI** helps characterise indeterminate lesions; thymic MDT decides if tissue changes treatment",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "Course pack ([BTS pleural disease], [BTOG thymic pathway]); BTS 2023 not reopened",
+  "tag": "decision"
+ },
+ {
+  "q": "How should unexpected postoperative deterioration after thoracic surgery be escalated and handed over?",
+  "a": "- Call responsible surgical and critical care teams, reassess, use local emergency pathway\n- Hand over: index operation, time since surgery, physiological trend, drain findings, help needed\n- Suspected **bronchopleural fistula or lobar torsion**: urgent specialist review\n- Follow-up: record who owns surveillance; **ctDNA is investigational**, not routine",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "Course pack",
+  "tag": "decision"
+ },
+ {
+  "q": "In a lung resection viva, what should you describe when defending your choice of operation?",
+  "a": "- The achievable **margin**\n- The nodal assessment\n- The approach and the **conversion plan**\n- The functional cost of a larger resection\n- A trial inclusion criterion is **not a rule for every patient**",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "Course pack",
+  "tag": "viva"
+ }
+]

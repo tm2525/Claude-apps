@@ -1,0 +1,793 @@
+[
+ {
+  "q": "Classify interrupted aortic arch and give the frequency of each type.",
+  "a": "- **Type A**: distal to left subclavian, before duct: **30%**\n- **Type B**: between left carotid and left subclavian: **65%** (commonest)\n- **Type C**: between innominate and left carotid: **5%**",
+  "sec": "Interrupted aortic arch (TSRA ch. 95)",
+  "src": "TSRA ch. 95 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the associations of interrupted aortic arch?",
+  "a": "- **1.5%** of CHD\n- About **half** have **22q11.2 deletion** (DiGeorge)\n- Posterior malalignment **VSD in 80%**, with subaortic narrowing from posterior deviation of the conal septum",
+  "sec": "Interrupted aortic arch (TSRA ch. 95)",
+  "src": "TSRA ch. 95 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a neonate with interrupted aortic arch diagnosed and managed before surgery?",
+  "a": "- Shock as duct closes; echo sufficient: record gap length, narrowest LVOT, ascending aorta diameter, VSD/PFO\n- Screen for DiGeorge: **irradiated blood** until excluded\n- **Prostaglandin**; ventilation, inotropes; for overcirculation: afterload reduction, minimal FiO2, avoid hyperventilation\n- Untreated median survival **4 days**",
+  "sec": "Interrupted aortic arch (TSRA ch. 95)",
+  "src": "TSRA ch. 95 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the surgical repair of interrupted aortic arch.",
+  "a": "- One-stage: direct arch anastomosis + intracardiac repair (historically arch repair + PA band)\n- Dual arterial cannulation (ascending aorta and duct), bicaval if intracardiac work\n- DHCA or regional cerebral perfusion: neither superior\n- Wide mobilisation, resect all ductal tissue, distal arch to proximal descending ± patch; close VSD, resect conal tissue",
+  "sec": "Interrupted aortic arch (TSRA ch. 95)",
+  "src": "TSRA ch. 95 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes after interrupted aortic arch repair?",
+  "a": "- 30-day mortality **10–15%**\n- IAA + VSD only: **86%** at 30 days, **70%** at 5 years\n- Freedom from arch reintervention about **86%** at 3 years\n- Commonest reoperation: **subaortic stenosis** (~20%); second: recurrent arch obstruction",
+  "sec": "Interrupted aortic arch (TSRA ch. 95)",
+  "src": "TSRA ch. 95 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "Give the epidemiology and natural history of coarctation of the aorta.",
+  "a": "- **4%** of CHD (4/10,000); M:F about **3:2**\n- Usually just proximal to ductal insertion, distal to left subclavian\n- Untreated average survival **35 years**\n- Turner syndrome **30%** risk; acquired: Takayasu, atherosclerosis\n- (Mussa slides: 6% of CHD)",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full); Mussa 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Which lesions are associated with coarctation, and how often?",
+  "a": "- Bicuspid aortic valve **50–80%**\n- VSD **30–60%**\n- Aortic stenosis **30%**\n- PDA **20%**\n- Arch hypoplasia common\n- Complex defects up to **one-third**",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How does coarctation present at different ages and what are the examination and CXR findings?",
+  "a": "- Neonate: well until duct closes, then heart failure, weak femorals\n- Child: chest pain, cold legs, claudication, hypertension, murmurs\n- Adult: hypertension, claudication, HF, dissection\n- Weak/absent femorals, upper-limb hypertension; CXR **rib notching** in chronic cases; ECG biventricular hypertrophy",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the roles of prostaglandin, balloon, stent and surgery in coarctation?",
+  "a": "- PGE soon after birth to perfuse descending aorta\n- Balloon: treatment of choice for **recoarctation**; too much recurrence as primary\n- Stent: children **>6 years** (TSRA ch. 90: >25 kg)\n- Surgery: symptomatic neonates/infants; older patients unsuitable for catheter",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full); TSRA ch. 90",
+  "tag": "decision"
+ },
+ {
+  "q": "When is an asymptomatic coarctation treated?",
+  "a": "- Upper-limb BP **2 SD** above normal and/or coarctation diameter **<50%** of the remaining aorta\n- TSRA ch. 90: hypertension with peak-to-peak gradient **≥20 mmHg**",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full); TSRA ch. 90",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the surgical repair of neonatal coarctation and its alternatives.",
+  "a": "- Left posterolateral thoracotomy, off bypass\n- **Extended end-to-end anastomosis**, removing as much ductal tissue as possible\n- Tube graft: adults only (aneurysm, no growth in children)\n- Subclavian flap: out of favour (long-term limb complications)",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full); Mussa 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications after coarctation repair?",
+  "a": "- Chylothorax, bleeding, **paraplegia (<0.5%)**, phrenic or RLN injury\n- **Post-coarctation syndrome**: ileus, abdominal pain, mesenteric vasculitis, visceral infarction: tight BP control\n- Late: hypertension, recoarctation, aneurysm; lifelong upper- and lower-limb BP checks",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the embryology of the aortic arches relevant to vascular rings.",
+  "a": "- Arches **1, 2, 5** regress; **3rd** form carotids\n- Most of right 4th involutes; **left 4th** becomes the left arch\n- Ventral 6th joins lung bud to form PA; dorsal right 6th disappears; dorsal **left 6th** becomes the ductus",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe a double aortic arch and its dominance pattern.",
+  "a": "- Both 4th arches persist: complete ring\n- Right arch passes right of trachea and **behind oesophagus**, giving right carotid and subclavian\n- Left arch anterior/left of trachea\n- Dominant: **right 80%**, left 10%, balanced 10%",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which right aortic arch variants form a complete vascular ring?",
+  "a": "- RAA with **aberrant left subclavian** and left ligamentum (PA to descending aorta) ± Kommerell diverticulum\n- RAA with **mirror-image** branching: ring only if left ligamentum goes PA to descending aorta; if to left innominate (more common), **no ring**",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is a pulmonary artery sling and what is it associated with?",
+  "a": "- LPA arises from the RPA and passes **between trachea and oesophagus** to left hilum\n- Often **ring-sling** complex: complete cartilage rings replace distal posterior membranous trachea\n- Barium: **anterior** oesophageal indentation (posterior in rings)",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How are vascular rings investigated?",
+  "a": "- CXR initial, rarely confirmatory; always follow with cross-sectional imaging\n- **CT** preferred (MRI often needs GA, risky with airway symptoms)\n- Echo for associated lesions, arch dominance\n- **Bronchoscopy** essential in PA sling for complete rings",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the indications for surgery for vascular rings and PA sling?",
+  "a": "- **All double aortic arches and PA slings**: repair regardless of symptoms\n- Other rings: operate for symptoms\n- Counsel: symptoms may persist",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a double aortic arch divided?",
+  "a": "- Muscle-sparing thoracotomy, 3rd/4th space, on side of the **lesser** arch (usually left)\n- Test-clamp to confirm flow\n- Divide lesser arch at junction with descending aorta; divide ligamentum; lyse bands\n- Right arch ring: left thoracotomy, divide ligamentum; Kommerell resection with subclavian transfer not always needed",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a PA sling with complete tracheal rings repaired?",
+  "a": "- Sternotomy, bypass; divide LPA, bring anterior to trachea, anastomose to main PA\n- **Slide tracheoplasty** preferred (patch if full mobilisation not feasible)\n- Transect at mid-stenosis, bevelled longitudinal incisions, end-to-end anastomosis\n- Preserve lateral blood supply; protect RLN; bronchoscopy after",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the types of congenital mitral stenosis.",
+  "a": "- **Supravalvar ring**: ridge above annulus, LA appendage **upstream** (vs cor triatriatum)\n- **Double orifice**\n- Short thick chords (funnel)\n- **Parachute**: all chords to one papillary muscle\n- **Arcade**: fused commissures, papillaries insert directly into leaflets",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the indications and results of balloon dilatation for congenital mitral stenosis?",
+  "a": "- For not gaining weight or frequent chest infections\n- Immediate relief **90%**, almost always some MR\n- Significant MR or haemopericardium **1–2%**\n- Event-free survival **70–80%** at 10 years\n- Not for parachute-like valve or thick/short chords",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What surgical repair options exist for congenital mitral stenosis?",
+  "a": "- Indications: unsuitable for balloon, failed balloon, balloon causing severe MR\n- **Supravalvar ring resection**: one of the most effective operations\n- Commissurotomy (know chordal anatomy)\n- Chordal/papillary splitting: disappointing long-term\n- Walter: freedom from reoperation 89.3 and 52.8 at 1 and 15 years",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is mitral valve replacement done in a small child?",
+  "a": "- Don't force an oversized prosthesis (**heart block**)\n- Supra-annular: posterior sutures near inferior pulmonary veins, anterior through septum, above coronary sinus\n- Mechanical MVR (441): early mortality **11%**; age <2 worse; transplant-free survival **76%** at 20 yrs\n- Annulus **<15 mm**: Melody valve (LVOTO 10%, PVL)",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What causes congenital mitral regurgitation?",
+  "a": "- Much commoner than MS\n- Central MR from annular dilatation (one view: delayed repair of L→R shunt)\n- Structural: dysplastic leaflets, short chords, isolated anterior leaflet **cleft**, prolapse (Marfan), endocarditis\n- AV canal: central or from the \"cleft\"",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is congenital mitral regurgitation repaired and what are the results?",
+  "a": "- Indications: symptoms severely limiting, or failure of growth\n- Cleft: closure with running Prolene or pledgeted sutures\n- Central MR: **no rings in small children**; commissuroplasty sutures; beware circumflex\n- Freedom from reintervention **89%, 84%, 79%** at 5, 10, 20 yrs; survival up to **94%** at 20 yrs",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Classify paediatric LVOT obstruction by level.",
+  "a": "- **Valvar** about **80%** (unicuspid, bicuspid, fused tricuspid)\n- **Subvalvar** about **20%** (membrane or tunnel)\n- **Supravalvar** about **1%** (elastin defects)\n- Multiple levels in **15%**",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is paediatric valvar aortic stenosis graded, and when do you intervene?",
+  "a": "- Moderate: peak catheter **30–50**, mean Doppler **25–40**, peak Doppler **40–70 mmHg**; severe above\n- Intervene: **symptomatic moderate** and **all severe**\n- Adolescents with moderate/severe AS: **1–10%** SCD risk\n- Gradients underestimated with poor LV or R→L ductal shunt",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "Which criteria favour biventricular repair in critical neonatal aortic stenosis?",
+  "a": "- Indexed aortic annulus **>3 cm/m²**\n- Aortic root **>3.5 cm/m²**\n- Mitral valve area **>4.75** (presumably cm²/m²)\n- LV cross-sectional area **>2 cm²**\n- No extensive fibroelastosis\n- Otherwise Norwood or transplantation",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "Compare balloon valvuloplasty and surgical valvotomy for paediatric aortic stenosis.",
+  "a": "- Surgery thins cusps, removes debris, restores tricuspid anatomy; balloon tears thin tissue\n- No difference in mortality or freedom from AVR\n- Reintervention at 10 yrs: balloon **54%** vs surgery **27%**\n- Balloon complications approaching **20%**\n- Tricuspid result: ~90% free of reintervention at 10 yrs; bicuspid ~35%",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the results of the Ross operation in children, including after balloon-induced AR?",
+  "a": "- Ross ± Konno preferred (prostheses: size, no growth, anticoagulation)\n- Generally **>90%** survival and freedom from reintervention at 5 years\n- Emergency Ross or Ross-Konno for severe AR after balloon for critical AS: nearly **30%** mortality",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications and techniques for subvalvar aortic stenosis surgery?",
+  "a": "- Shone complex association; balloon **does not work**\n- Indications: symptoms; AR or LVH; asymptomatic mean gradient **>30 mmHg**\n- Discrete: excise membrane + **septal myectomy** (avoid leaflets, AML, septum); **10%** recurrence\n- Diffuse: **modified Konno** (normal valve); **Konno-Rastan** with AVR (dysplastic valve)",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe supravalvar aortic stenosis and its surgical repair techniques.",
+  "a": "- Elastin defects (chr 7); **Williams**, Alagille, NF1, Noonan; at STJ; coronary involvement unique\n- Right arm BP higher than left\n- Operate: symptomatic mean gradient **>30 mmHg**\n- **McGoon**: NCS, diamond patch; **Doty**: R + NC, inverted Y; **Brom**: all three, three patches (more symmetrical)\n- Mortality <10%; reintervention >15% (single-incision)",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the epidemiology and subtypes of HLHS.",
+  "a": "- **3–4%** of CHD but **25%** of first-week cardiac deaths (Mussa: 1.5%, 40% of neonatal cardiac deaths)\n- AA/MA ~**40%**; AA/MS ~30%; AS/MS ~25% (may suit biventricular); AS/MA ~5%\n- Highest risk: **AA/MS and AS/MA**",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full); Mussa 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the physiology of HLHS and why is the neonate duct dependent?",
+  "a": "- RV supports both circulations; L→R atrial shunt; R→L through PDA perfuses body; retrograde arch flow to brain and coronaries\n- As PVR falls, pulmonary flow rises at the expense of systemic\n- **10%**: intact/restrictive septum or small PDA needing urgent intervention\n- Extracardiac anomalies **10–28%**",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is the newborn with HLHS stabilised?",
+  "a": "- **PGE** at birth; urgent septostomy for intact/restrictive septum\n- Restrict pulmonary flow: low FiO2/no oxygen, inspired CO2, ventilate in air if needed; target sats **75–85%**\n- Volume and dobutamine for output; alpha-agonists/antagonists for SVR",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full); Mussa 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the components of the Norwood stage I operation?",
+  "a": "1. **Atrial septectomy**\n2. **Neoaorta**: divide main PA at bifurcation and join to proximal aorta\n3. **Systemic-to-PA shunt**: modified BT or RV-PA conduit (**Sano**)\n- Under DHCA or ACP; aims: unobstructed systemic/coronary flow, balanced pulmonary flow, unobstructed pulmonary venous return",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the Single Ventricle Reconstruction trial show?",
+  "a": "- Modified BT vs RV-PA conduit at Norwood\n- Transplant-free survival better with **RV-PA at 12 months**\n- **Equivalent at 3 years**, more reinterventions with RV-PA\n- Sano thought to improve coronary perfusion (less diastolic run-off/steal)",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the advantages and drawbacks of the hybrid approach to HLHS?",
+  "a": "- Ductal stent + bilateral PA bands (+ septostomy); avoids early bypass and DHCA; for high-risk neonates\n- Then interval stage I or comprehensive stage II at **3–6 months**\n- Drawbacks: unrepaired arch (retrograde obstruction), restrictive septum, PA distortion, bigger stage II\n- Bilateral PA bands then Norwood at 3–4 weeks widely used",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full); Mussa 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare bidirectional Glenn and hemi-Fontan at stage II.",
+  "a": "- At **2–6 months**, once PVR allows passive flow\n- **Glenn**: SVC end-to-side to RPA; BT down; survival ~**95%**; stenosis gives facial/arm oedema\n- **Hemi-Fontan**: PA to SVC-RA junction; possibly better haemodynamics; no mortality difference; more arrhythmia",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare lateral tunnel and extracardiac Fontan.",
+  "a": "- At **2–4 years**; IVC flow to PA\n- **Lateral tunnel**: intra-atrial patch, after hemi-Fontan; more arrhythmia\n- **Extracardiac**: IVC tube to RPA; simpler, fewer arrhythmias; thrombogenic, no growth\n- Fenestration decompresses; closed later by catheter\n- Hospital survival up to **98%**",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the survival figures and late problems for staged HLHS palliation?",
+  "a": "- Stage I survival approaching **90%**; to stage II about **80%**\n- 5-yr survival **65–70%** (modern)\n- After Fontan: **>90%** 10-year survival\n- Late: PLE, plastic bronchitis, thromboembolism, arrhythmia, HF, sudden death",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What postoperative concerns are specific to neonatal coarctation repair?",
+  "a": "- Thoracic duct and RLN at risk: **chyle leak** and **vocal cord palsy**\n- Remove chest drain only after the **first day of feeding**\n- Hoarse cry: aspiration risk; ENT and SALT review",
+  "sec": "Coarctation, interrupted aortic arch and hypoplastic left heart syndrome with Norwood and hybrid palliation (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery congenital slides",
+  "tag": "complication"
+ },
+ {
+  "q": "How do the Mussa slides describe interrupted aortic arch types?",
+  "a": "- 1% of CHD; duct dependent\n- **A**: distal to left subclavian; associated with **aortopulmonary window**\n- **B**: between LCCA and LSCA; commonest; almost all have a VSD\n- **C**: between brachiocephalic and LCCA; very rare",
+  "sec": "Coarctation, interrupted aortic arch and hypoplastic left heart syndrome with Norwood and hybrid palliation (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery congenital slides",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the physiological issues after a Norwood procedure?",
+  "a": "- Balance: deliberate desaturation **75–85%**\n- **Coronary steal**: low diastolic pressure (shunt physiology)\n- RV (Starling): preload (venous return, competent TV), contractility (coronary perfusion), afterload (good aortic reconstruction)\n- RV-PA conduit concerns: ventriculotomy, RV function, arrhythmia, aneurysm, PA growth",
+  "sec": "Coarctation, interrupted aortic arch and hypoplastic left heart syndrome with Norwood and hybrid palliation (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery congenital slides",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the course after a Norwood procedure?",
+  "a": "- Done at **4–5 days**; mortality about **10–20%**\n- Chest left open; closed on day 2; ward day 4–5\n- Expect sats 75–85%\n- Home saturation monitoring and parental CPR training",
+  "sec": "Coarctation, interrupted aortic arch and hypoplastic left heart syndrome with Norwood and hybrid palliation (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery congenital slides",
+  "tag": "number"
+ },
+ {
+  "q": "Compare CT and MR angiography for imaging aortic arch anomalies.",
+  "a": "- **CTA**: fast 3D, extraluminal detail, shows trachea and oesophagus; often no anaesthesia; radiation, iodinated contrast; better after coarctation stent\n- **MRA**: no radiation, serial follow-up, non-contrast options; slow, often needs GA in infants; phase-contrast for collateral flow\n- Barium largely obsolete",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the embryological arches become?",
+  "a": "- 1 → maxillary artery; 2 → stapedial; both involute; patent 5th = double-barrel aorta\n- **3rd**: common carotid and part of internal carotid\n- **4th**: definitive arch (left), proximal right subclavian (right)\n- **6th**: ventral → distal PAs; dorsal → ductus\n- 7th intersegmental → part of subclavians",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Explain Edwards' hypothetical double arch model.",
+  "a": "- Paired arches, paired ducts, single dorsal aorta; carotids anterior, subclavians posterior\n- Normal left arch forms by regression of the right arch (distal to right SCA), right duct and right dorsal aorta\n- Each anomaly is explained by the **site of the \"break\"**",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is aortic arch sidedness defined, and what is the branching rule of thumb?",
+  "a": "- Sidedness = side of the **trachea** the arch lies on and which **main bronchus** it crosses; report first\n- First branch goes to the side **opposite** the arch\n- Exceptions: retro-oesophageal innominate arising last; both carotids together\n- Weinberg: retro-oesophageal or isolated SCA is **always opposite** the arch",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full); Weinberg, JCMR 2006 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the 'bovine' arch and aberrant right subclavian artery.",
+  "a": "- **Bovine** (misnomer): common origin of innominate and left carotid; **10–20%**; linked to younger thoracic aortic disease, deceleration injury\n- **ARSA**: most common left-arch anomaly; usually retro-oesophageal; **dysphagia lusoria**; no ring unless Kommerell with opposite duct; resect aneurysmal diverticulum",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is a left circumflex aorta and how is it managed?",
+  "a": "- Right 4th arch regresses between right carotid and right SCA; right duct and dorsal aorta persist\n- Left arch with **right descending aorta**: forms a ring (with right duct)\n- Severe tracheobronchial compression in children\n- Divide ductus/ligamentum (via **right** thoracotomy)",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full); Weinberg, JCMR 2006 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Classify right aortic arch types and their associations.",
+  "a": "- **I Mirror image**: usually no ring; almost always intracardiac (truncus, ToF, tricuspid atresia); 22q11\n- **II Aberrant left SCA** (commonest): no ring if duct right; ring with Kommerell + left ligamentum\n- **III Isolated left SCA**: subclavian steal; carotid-subclavian bypass\n- Right arch incidence **0.1%**",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is a symptomatic Kommerell diverticulum with a right arch treated?",
+  "a": "- Resect diverticulum plus **aortopexy**\n- Or divide diverticulum and **reimplant left SCA to left carotid**\n- Aneurysmal diverticulum may compress oesophagus or rupture",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is a right circumflex aorta and what is its main differential?",
+  "a": "- Right arch crosses behind oesophagus to left descending aorta; left duct usually from Kommerell\n- Always a ring; more common than left circumflex\n- Main differential: **double arch with atretic left arch** (warn the surgeon)\n- Divide ligamentum and ductus",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the features of double aortic arch on imaging?",
+  "a": "- Most common cause of **complete** vascular ring\n- Duct usually left (ipsilateral to atretic arch); descending aorta opposite dominant arch\n- Right arch usually dominant and **higher**\n- Atretic segment invisible on CT/MR: look for secondary signs",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you distinguish double arch with atretic left arch from right arch with mirror branching?",
+  "a": "- **Four-vessel sign**: two vessels each side, symmetric (double) vs one on left (mirror)\n- Ductal diverticulum: projects **superiorly** (double) vs anteriorly to PA\n- Atretic left arch more **posterior**\n- Left SCA runs down then up (tents to atretic arch)",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Define the cervical aortic arch and arch hypoplasia thresholds.",
+  "a": "- Cervical arch: at/above clavicles; pulsatile neck mass; usually right; no surgery; 22q11\n- Hypoplasia (external diameter vs ascending aorta): proximal **<60%**, distal **<50%**, isthmus **<40%**\n- Distal arch tapering can be physiological in first 3 months",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "Distinguish interrupted arch from arch atresia, and coarctation from pseudocoarctation.",
+  "a": "- IAA: luminal discontinuity, descending via PDA; type B commonest in infants, A in adults; arch atresia has a fibrous remnant with diverticula both ends\n- Coarctation significant if gradient **>20 mmHg**, collaterals\n- **Pseudocoarctation**: kinked arch, no collaterals, no gradient; can form aneurysm and rupture",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is a persistent fifth aortic arch?",
+  "a": "- Between 4th and 6th arches; types: I double-lumen (commonest), II superior arch atretic, III systemic-to-pulmonary connection\n- \"Subway\" arch: do not mistake for **dissection**\n- Helps in coarctation/IAA (systemic-systemic) or pulmonary/tricuspid atresia (systemic-pulmonary)",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full); Weinberg, JCMR 2006 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are Weinberg's three Ds for diagnosing a vascular ring?",
+  "a": "Opposite the side of the arch:\n- Ductus **Dimple**: ligamentum present\n- **Diverticulum**: fetal ductal flow passed, so ligamentum completes the ring\n- **Descending** aorta: circumflex arch, always a ring\n→ Ring certain though ligamentum invisible",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which non-ring vascular causes of airway compression exist?",
+  "a": "- Innominate artery compression\n- Pulmonary artery sling\n- Aorta wrapping around trachea (e.g. dextrocardia)\n- Sagittally oriented arch squeezing left main bronchus between ascending and descending aorta",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the aims of MRI for a suspected vascular ring?",
+  "a": "- Rapid basic arch anatomy first (in case of decompensation)\n- Tracheobronchial compression and relation to vessels\n- **Best site to divide** the ring\n- Velocity mapping in double arch: divide the arch with **less flow**\n- Sidedness errors can lead to bilateral thoracotomies",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the three commonest vascular rings according to Weinberg?",
+  "a": "- **Double aortic arch** (commonest)\n- **Right arch with Kommerell diverticulum** and left ligamentum: second\n- **Right arch with left descending aorta** (circumflex): third\n- Retro-oesophageal right SCA is the most common arch anomaly but not a ring",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which surgical points about double aortic arch does Weinberg stress?",
+  "a": "- Divide the **ductus/ligamentum as well as the arch** or it can still complete a ring\n- Atretic left arch may be present in addition to left ligamentum: warn the surgeon\n- **Dominant left arch** and **left arch with right descending aorta** need a **right thoracotomy**; often missed on barium and echo",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key planning points for duct, coarctation and vascular ring surgery in the Atlas teaching notes?",
+  "a": "- Map arch continuity, hypoplasia, branches, ductal insertion, associated defects\n- Closing an isolated duct vs keeping essential ductal flow: opposite questions\n- Relieving extrinsic compression may not cure airway malacia; plan vascular and airway care jointly",
+  "sec": "FRCS Atlas teaching notes: duct, coarctation, interrupted arch and vascular rings",
+  "src": "FRCS Atlas teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "When is a thoracotomy not enough for coarctation repair?",
+  "a": "- Transverse arch hypoplasia with z-score **below −2**, or VSD/intracardiac lesion\n- → **Median sternotomy on bypass** with antegrade cerebral perfusion for extended arch reconstruction\n- Recoarctation after extended end-to-end about **5%** (TSRA ch. 90: 3–15%)",
+  "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What increases spinal cord ischaemia risk in coarctation repair and how is it prevented?",
+  "a": "- Risk: cross-clamp **>30 min**, poor collaterals (mild gradient or recoarctation), normothermia\n- Protect: distal aortic pressure **>45–50 mmHg**, left heart bypass in adults with poor collaterals, preserve intercostals\n- Paraplegia rate <0.5% (TSRA)",
+  "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "Three days after coarctation repair a 10-year-old has BP 165/100 and abdominal pain. What is it and how do you treat it?",
+  "a": "- **Paradoxical hypertension with mesenteric arteritis** (post-coarctation syndrome)\n- Biphasic: immediate sympathetic surge, then renin-angiotensin phase days **2–4**\n- IV beta-blocker (esmolol or labetalol), then ACE inhibitor or vasodilator",
+  "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What late problems follow single-stage IAA repair, and where is the rib notching in coarctation?",
+  "a": "- IAA: **subaortic stenosis** and **left main bronchus compression** by the reconstructed arch\n- Rib notching: inferior margins of ribs **3 to 8** (TSRA says only \"chronic cases\")\n- Late pseudoaneurysm after patch aortoplasty up to **30%**",
+  "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the subclavian flap aortoplasty (Waldhausen 1966).",
+  "a": "1. Ligate and divide the left subclavian distally, clear of the vertebral origin\n2. Open it along its length and carry the incision across the isthmus and shelf onto the descending aorta\n3. Turn it down as a flap and sew into the aortotomy\n- No circumferential suture line, no prosthetic; can grow",
+  "sec": "Subclavian flap aortoplasty: technique, results and why it fell out of favour",
+  "src": "Beckmann J Vis Surg 2018 (full text); Adams 2013, Dennis 2019 (abstracts); Thomson 2006",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the recoarctation rates after subclavian flap and other coarctation repairs?",
+  "a": "- Subclavian flap: older children **0–3%**; neonates up to **23%**\n- Classic resection end-to-end: **41–54%**\n- Extended end-to-end **0–11%**\n- PTFE patch 12–25% (aneurysm ~7%); Dacron patch aneurysm **20–40%**\n- Thomson extended arch repair: 4.2% overall; **30%** in premature infants",
+  "sec": "Subclavian flap aortoplasty: technique, results and why it fell out of favour",
+  "src": "Beckmann J Vis Surg 2018 (full text); Adams 2013, Dennis 2019 (abstracts); Thomson 2006",
+  "tag": "number"
+ },
+ {
+  "q": "Why has the subclavian flap fallen out of favour?",
+  "a": "- Late arm claudication; less left forearm muscle and weaker grip (Dennis 2019)\n- Neonatal recoarctation up to 23%: does not remove ductal tissue or treat a **hypoplastic transverse arch**\n- Extended end-to-end removes ductal tissue, enlarges arch, keeps subclavian\n- Note: in adults after a flap, no left subclavian (arterial lines, LIMA)",
+  "sec": "Subclavian flap aortoplasty: technique, results and why it fell out of favour",
+  "src": "Beckmann J Vis Surg 2018 (full text); Adams 2013, Dennis 2019 (abstracts); Thomson 2006",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the perfusion strategy in a modified BT shunt Norwood (John and McKenzie).",
+  "a": "- Cannulate RA and right subclavian via **3.5 mm** ePTFE graft (later the BT shunt)\n- Snare branch PAs; cool to **18°C** over ≥20 min, pH-stat, 150 mL/kg/min\n- Del Nido cardioplegia; septectomy\n- Selective ACP **50 mL/kg/min** via innominate during arch rebuild",
+  "sec": "Norwood stage I: arch reconstruction step by step and patch choice",
+  "src": "John & McKenzie JTCVS Tech 2020; Mashadi CTSNet 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the arch reconstruction steps in the Norwood operation.",
+  "a": "- Transect MPA just above pulmonary commissures\n- Resect all ductal tissue and posterior coarctation ledge; descending to arch beyond LSCA (3/4 circumference end-to-end)\n- Patch arch up to innominate\n- Direct aortopulmonary anastomosis (8-0 polypropylene, ≤5 passes); PA + patch = neoaorta\n- MUF to HCT 45–50%; sternum closed primarily ~80%",
+  "sec": "Norwood stage I: arch reconstruction step by step and patch choice",
+  "src": "John & McKenzie JTCVS Tech 2020; Mashadi CTSNet 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What patch is used for Norwood arch reconstruction, and what are the pitfalls of size?",
+  "a": "- Decellularised right hemi-PA homograft cut as a \"**sail**\" or \"shark fin\" at 30°\n- Too large: compresses **left PA**; too long: angulates distal arch\n- Redundant patch can compress left main bronchus",
+  "sec": "Norwood stage I: arch reconstruction step by step and patch choice",
+  "src": "John & McKenzie JTCVS Tech 2020; Mashadi CTSNet 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key steps of the Sano (modified Birmingham) Norwood?",
+  "a": "- Arterial cannula via 3.5 mm graft on innominate; single RA venous\n- Conduit: **5 mm Gore-Tex + 7 mm aortic valve homograft**, \"dunked\" into RV, valved end to PA confluence\n- Release clamp after arch patch, before joining PA, to judge position\n- STS: Norwood mortality **15–20%**; SVR: only **60%** transplant-free alive at 6 years",
+  "sec": "Norwood stage I: arch reconstruction step by step and patch choice",
+  "src": "John & McKenzie JTCVS Tech 2020; Mashadi CTSNet 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the indications for the Ross-Konno procedure?",
+  "a": "- Multilevel LVOTO with valvar AS and small annulus\n- Critical neonatal AS (± EFE resection, may avoid single ventricle)\n- Shone complex, interrupted arch\n- Child needing a valve that grows without anticoagulation\n- Modest mismatch: posterior (Nicks/Manouguian) enlargement may suffice",
+  "sec": "Ross-Konno: operative steps and results",
+  "src": "Said, Ann Cardiothorac Surg 2021 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the pulmonary autograft harvested for a Ross-Konno?",
+  "a": "- Transect MPA below bifurcation; inspect valve\n- Right-angle through valve; open RV ~**5 mm below nadir** of non-facing cusp\n- Harvest with a **skirt of infundibular muscle** (length set by septal opening)\n- Protect **first septal perforator** of LAD (medial papillary muscle of TV is landmark)",
+  "sec": "Ross-Konno: operative steps and results",
+  "src": "Said, Ann Cardiothorac Surg 2021 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Where is the Konno incision made and how is it closed in a Ross-Konno?",
+  "a": "- Into septum **left of the right coronary button** or at R-L commissure, left of medial papillary muscle (spare conduction)\n- Beyond the subaortic narrowing\n- Fill with autograft's muscle skirt; prosthetic patch only if too long\n- Left button first; start distal line before right button to fix rotation",
+  "sec": "Ross-Konno: operative steps and results",
+  "src": "Said, Ann Cardiothorac Surg 2021 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the pitfalls of the Ross-Konno?",
+  "a": "- Concomitant VSD: close with **patch**, not muscle (else inflow obstruction)\n- Arch hypoplasia: PA bifurcation may compress coronaries; move distal homograft line to left PA\n- Leave enough muscle below neoaortic valve; skirt complications: residual VSD, false aneurysm, RVOTO\n- Older patients: reinforce distal line",
+  "sec": "Ross-Konno: operative steps and results",
+  "src": "Said, Ann Cardiothorac Surg 2021 (full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the results of the Ross-Konno?",
+  "a": "- Early mortality about **10%**; **<5%** in experienced centres\n- VT up to 28%; heart block 0–6%\n- Freedom from LVOT reoperation ~**95%** at 5, **90%** at 10 years (mostly neoaortic AR)\n- Neonates/infants <3 months (44): hospital mortality 7%; arch repair 27% vs 1/24 without",
+  "sec": "Ross-Konno: operative steps and results",
+  "src": "Said, Ann Cardiothorac Surg 2021 (full text); EJCTS 2018 abstract",
+  "tag": "number"
+ },
+ {
+  "q": "A 2-day-old is in shock with absent femorals and a closed duct beyond the left subclavian. What is your immediate management?",
+  "a": "- **PGE1** to reopen the duct\n- Ventilate, inotropes, diuretics, nil by mouth\n- Serial echo, septic screen\n- Echo Z-scores of arch, isthmus, descending aorta (**≤−2** usually means intervene)\n- 30% simple, 30% with VSD, 40% complex; bicuspid in half\n- Teenager with rib notching: echo and CTA, same repair",
+  "sec": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "src": "TSRA Clinical Scenarios ch. 73",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the extended end-to-end coarctation repair in a neonate.",
+  "a": "- Left thoracotomy 3rd/4th space; right radial line, leg cuff; passive cooling **34–35°C**\n- Mobilise arch, subclavian, duct (guard nerves, lymphatics), descending aorta\n- Heparin 100 U/kg optional; divide duct; C-clamp across arch incl. part of subclavian/carotid\n- Excise coarctation and ductal tissue en bloc; running 6-0/7-0 polypropylene\n- Clamp **<20–30 min**",
+  "sec": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "src": "TSRA Clinical Scenarios ch. 73",
+  "tag": "technique"
+ },
+ {
+  "q": "What happens in paradoxical hypertension after coarctation repair, and how is chylothorax managed?",
+  "a": "- Baroreceptor phase in first **24 h**; renin-angiotensin at **48–72 h**\n- Untreated: mesenteric arteritis, may need laparotomy\n- Chyle: nil by mouth, somatostatin, TPN, then ligation if persists\n- Paraplegia about **0.5%**: short clamp, passive cooling, no hypotension",
+  "sec": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "src": "TSRA Clinical Scenarios ch. 73",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you handle a severely hypoplastic arch or large VSD with neonatal coarctation?",
+  "a": "- Hypoplastic arch: **radical extended end-to-end**: clamp beyond innominate, open lesser curve, bring descending aorta up\n- Large perimembranous VSD: **one stage via sternotomy** (arch on bypass, VSD on rewarming); two-stage falling out of use",
+  "sec": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "src": "TSRA Clinical Scenarios ch. 73",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the roles of balloon and stent in coarctation by age?",
+  "a": "- Recoarctation at 10 yrs: balloon ± stent (**90%** success, 2.5% mortality as stated)\n- Recurrence after surgery **5–10%**; after catheter for native **11–15%**\n- 20-yr-old discrete native coarctation: stent reasonable\n- Neonates/infants: almost no role (balloon tears media; stents erode)\n- Notes differ: stents >6 yrs (ch. 96) vs >25 kg (ch. 90)",
+  "sec": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "src": "TSRA Clinical Scenarios ch. 73; TSRA ch. 90, 96",
+  "tag": "decision"
+ },
+ {
+  "q": "How is interrupted aortic arch repaired in one stage?",
+  "a": "- Right radial + umbilical lines; sternotomy\n- Aortic and MPA (ductal) cannulas on a Y, branch PAs snared; bicaval for VSD\n- Cool to **18°C**; arrest or ACP via innominate\n- Excise ductal tissue; descending aorta to distal arch\n- Close VSD on rewarming; test for **DiGeorge** (about half)",
+  "sec": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "src": "TSRA Clinical Scenarios ch. 73",
+  "tag": "technique"
+ },
+ {
+  "q": "A newborn with critical aortic stenosis is in heart failure. What is the first intervention and its risks?",
+  "a": "- Intubate, inotropes, PGE if duct-dependent\n- Chapter: **balloon valvotomy** first choice (lower gradients than surgical but more AR; similar survival)\n- Avoid with significant AR or tiny annulus\n- Severe AR in about **18%**: have surgical backup; about half need another procedure within 5 years",
+  "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
+  "src": "TSRA Clinical Scenarios ch. 76",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the indications for intervention in congenital aortic stenosis beyond the neonatal period?",
+  "a": "- Symptoms\n- Catheter peak-to-peak gradient **>20–30 mmHg**\n- Or Doppler peak **>30–40 mmHg**\n- Neonate: heart failure or duct-dependent systemic flow = urgent",
+  "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
+  "src": "TSRA Clinical Scenarios ch. 76",
+  "tag": "number"
+ },
+ {
+  "q": "How do TSRA Clinical Scenarios ch. 76 and the TSRA review differ on the first intervention for critical AS?",
+  "a": "- Ch. 76: **balloon valvuloplasty** is treatment of choice\n- TSRA ch. 103 (g10): balloon to temporise doubtful LVs or symmetric bicuspid; **surgical repair** for biventricular candidates; reintervention 54% vs 27%\n- Not resolved",
+  "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
+  "src": "TSRA Clinical Scenarios ch. 76; TSRA ch. 103",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you check before and after a Ross-Konno?",
+  "a": "- Before: pulmonary valve function, mitral stenosis, coarctation, arch hypoplasia\n- After (TOE): ventricles, residual VSD, neoaortic valve, homograft, coronary flow\n- Pearls: generous RV free wall lip; incision **leftward** not to apex; repair septal perforator injury at once",
+  "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
+  "src": "TSRA Clinical Scenarios ch. 76",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the surgical thresholds for subaortic stenosis, and how do Nicks and Manouguian differ?",
+  "a": "- Discrete membrane: symptoms, Doppler peak **40–50 mmHg** or new AR; excise via aortic valve\n- Diffuse tunnel: **50–60 mmHg** or symptoms; modified Konno-Rastan\n- **Nicks**: through non-coronary sinus across annulus\n- **Manouguian**: on into anterior mitral leaflet and LA roof",
+  "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
+  "src": "TSRA Clinical Scenarios ch. 76",
+  "tag": "number"
+ },
+ {
+  "q": "How do you differentiate PA sling from vascular rings clinically and on imaging?",
+  "a": "- Slings mostly airway symptoms only; rings airway + feeding\n- CXR sling: **right lung hyperinflated**; LPA end-on between trachea and oesophagus\n- Swallow: **anterior** indent (sling), posterior (rings), bilateral (double arch), bayonet (ARSA)\n- Heart defects in up to **50%** of slings; complete rings in **50–65%**",
+  "sec": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
+  "src": "TSRA Clinical Scenarios ch. 85",
+  "tag": "viva"
+ },
+ {
+  "q": "Explain the embryology of a pulmonary artery sling.",
+  "a": "- Left lung bud joins right sixth-arch derivatives through capillaries **below** rather than above the airway\n- LPA arises from RPA, hooks round right main bronchus, passes between trachea and oesophagus\n- Ligamentum (MPA to descending aorta) closes the sling",
+  "sec": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
+  "src": "TSRA Clinical Scenarios ch. 85",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is the LPA reimplanted and when is tracheal resection vs slide tracheoplasty chosen?",
+  "a": "- All slings repaired via sternotomy, on bypass\n- Divide LPA at RPA, withdraw from behind trachea, end-to-side to MPA (6-0 polypropylene), slightly posterior, above valve\n- Stenosis **<30% of length or <4 rings**: resection and end-to-end\n- Otherwise **slide tracheoplasty**; test join to **35 cmH2O**",
+  "sec": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
+  "src": "TSRA Clinical Scenarios ch. 85",
+  "tag": "technique"
+ },
+ {
+  "q": "When do complete tracheal rings need tracheoplasty, and how is postoperative granulation managed?",
+  "a": "- Rings alone don't force tracheoplasty; LPA reimplant alone may do well\n- Diameter **<50% of expected** (infant 5–6 mm) usually means operate; **≥5 rings**: slide tracheoplasty\n- Granulation: balloon at rigid bronchoscopy, laser, stent only if needed\n- Most deaths: repeated airway collapse, secretions, infection",
+  "sec": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
+  "src": "TSRA Clinical Scenarios ch. 85",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the fetal and postnatal pathophysiology of coarctation?",
+  "a": "- In utero **two-thirds** of cardiac output bypasses the coarctation via the duct\n- When duct and foramen ovale close, flow must cross the narrowing: acute heart failure\n- Chronic: LVH and collaterals (intercostal, internal mammary, scapular)\n- Prenatal: post-ductal posterior shelf suggestive",
+  "sec": "Coarctation of the aorta (TSRA ch. 96)",
+  "src": "TSRA ch. 96 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do vascular rings present and what are the outcomes of ring division?",
+  "a": "- First few months: **stridor, seal-bark cough**, recurrent infections; dysphagia, slow feeding (solids)\n- Ring division safe; main issue **persistent/recurrent symptoms**\n- Less common: RLN palsy, chylothorax\n- PA sling with slide tracheoplasty: excellent; watch recurrent stenosis",
+  "sec": "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)",
+  "src": "TSRA ch. 97 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "How does severe congenital mitral stenosis present and when is the mitral valve too small?",
+  "a": "- Raised PA/RV pressures; failure to thrive, tachypnoea, poor feeding, sweating; RSV infections\n- Very severe neonatal MS: left heart can't support systemic circulation: **prostaglandin dependent**\n- MV area **z <2.5–3.0**: unlikely to be functionally competent\n- Hypoplastic MV with inadequate LV: single ventricle route",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How can the Melody valve and annular enlargement be used in small mitral annuli?",
+  "a": "- Melody (bovine jugular) for annulus **<15 mm**; balloon-expandable with growth (up to 4 yrs)\n- Complications: **LVOT obstruction (10%)**, PVL; shorten valve, fix distal stent, pericardial skirt\n- Annular enlargement sparing aortic valve: incision through LVOT with triangular patch",
+  "sec": "Congenital mitral valve disease",
+  "src": "TSRA ch. 102 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does critical neonatal aortic stenosis present?",
+  "a": "- **PDA needed** for coronary perfusion and to prevent collapse\n- LVH, subendocardial ischaemia, **fibroelastosis**\n- Lethargy, poor feeding, arrhythmia, hypoxia, sudden collapse\n- Can be diagnosed in first trimester",
+  "sec": "Aortic stenosis and left ventricular outflow tract obstruction (paediatric)",
+  "src": "TSRA ch. 103 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the anatomical features of HLHS and the options beyond staged palliation?",
+  "a": "- Variable LV fibroelastosis; **RV hypertrophied ~3× normal**; large MPA into large PDA\n- Options: staged palliation (commonest), **transplantation** (ductal stent/septal enlargement while waiting)\n- Borderline left heart: consider biventricular repair\n- Fetal aortic valvuloplasty in evolving HLHS may favour biventricular",
+  "sec": "Hypoplastic left heart syndrome",
+  "src": "TSRA ch. 106 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do severe and less severe coarctation present, according to Mussa?",
+  "a": "- **Severe (neonate)**: as duct closes, aorta virtually occluded: collapse, LV failure, loss of femorals\n- **Less severe**: gradual heart failure (rare), chance murmur, upper-limb hypertension\n- Emergency surgery if the duct cannot be reopened",
+  "sec": "Coarctation, interrupted aortic arch and hypoplastic left heart syndrome with Norwood and hybrid palliation (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery congenital slides",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is a left arch with isolated subclavian artery?",
+  "a": "- Rare; SCA has no arch connection, fed by vertebral or duct\n- Associated PDA, ToF, 22q11, CHARGE\n- Not to be confused with IAA\n- Symptomatic: divide and reimplant SCA to carotid",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What should be reported for an interrupted aortic arch on imaging, and what mimics an arch?",
+  "a": "- Report level, gap, branching, associated anomalies\n- A large **PDA can mimic an arch** (PDA is flatter): image in several planes\n- Type B: subaortic stenosis (posterior malalignment), 22q11\n- Repair: bypass graft, stent, or end-to-end",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why is non-contrast MRA used for arch imaging, and what is the prevalence of arch anomalies?",
+  "a": "- Gadolinium deposits in dentate nucleus/globus pallidus with repeated doses; renal failure (NSF risk)\n- Non-contrast: 3D ECG-gated navigator bSSFP\n- Arch anomalies **1–2%**; obstructive more common in children",
+  "sec": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "src": "Priya, Cardiovasc Diagn Ther 2018 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How do symptoms of vascular rings vary with age, and how does the descending aorta behave with a right arch?",
+  "a": "- **Respiratory** under age 2; **dysphagia** in older children and adults\n- In situs solitus descending aorta is left at diaphragm whatever the arch side; with a right arch usually crosses gradually without a ring, except right arch with left descending aorta",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What MRI planes show what in a suspected vascular ring?",
+  "a": "- 2D axial below larynx to diaphragm: follow each vessel\n- **Coronal**: compares the two arches; shows diverticula\n- **Sagittal**: length and degree of tracheal narrowing\n- 3D shaded surface: where to divide; curved cuts uncurl tortuous segments\n- Ring best seen in 3D posterior oblique with cranial angulation",
+  "sec": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "src": "Weinberg, JCMR 2006 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did Adams 2013 find with subclavian flap repair in infants?",
+  "a": "- 55 infants, 1966–91, mean FU **22 years**\n- Reintervention for recoarctation in 3 (6.6% reported)\n- 7 hospital deaths (earlier era)\n- **No arm complications**: called it a viable option\n- Viva: it works but replaced by repair that treats the arch and keeps the subclavian",
+  "sec": "Subclavian flap aortoplasty: technique, results and why it fell out of favour",
+  "src": "Adams 2013 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "How is the Ross-Konno started, and how are coronary buttons and root handled?",
+  "a": "- Sternotomy; cannulate distal ascending aorta/proximal arch and both cavae; mild hypothermia; LV vent via RSPV\n- Del Nido cardioplegia (direct ostial if AR)\n- Coronary buttons leaving **3–4 mm** non-coronary sinus wall to support autograft\n- Largest possible pulmonary homograft; oversize (aortic homografts, small sizes last less)",
+  "sec": "Ross-Konno: operative steps and results",
+  "src": "Said, Ann Cardiothorac Surg 2021 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the differential and context of congenital aortic stenosis in a newborn?",
+  "a": "- Differential: valvar, subvalvar, supravalvar LVOTO; VSD, ASD, AVSD, coarctation, Ebstein\n- **3–6%** of CHD, male predominance; associated duct, small LV, VSD, MS, coarctation\n- Echo is key; catheter gives peak-to-peak gradient\n- 14-yr-old girl after balloon: weigh growth, pregnancy, warfarin; mechanical/tissue AVR, Ross, Ozaki",
+  "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
+  "src": "TSRA Clinical Scenarios ch. 76",
+  "tag": "viva"
+ },
+ {
+  "q": "An asymptomatic 14-year-old has a PA sling on a trauma CT. What do you do, and what are the pearls of sling repair?",
+  "a": "- Natural history unknown; most centres **still operate**; echo first\n- Place LPA slightly posterior on MPA, avoid kinking\n- Post-op carinal oedema beyond tube tip: extubate early when stable\n- Look for heart defects (up to 50%)",
+  "sec": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
+  "src": "TSRA Clinical Scenarios ch. 85",
+  "tag": "viva"
+ }
+]

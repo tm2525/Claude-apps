@@ -1,0 +1,121 @@
+[
+ {
+  "q": "What does the society handbook say about tricuspid repair for moderate TR at left-sided surgery, and how did the ST4 doc differ?",
+  "a": "- Handbook: **consider repair** of moderate TR **without requiring an annulus of 40 mm**\n- Mild TR with annular dilatation is a **separate, weaker pathway**\n- Older doc wording (moderate TR with annulus ≥40 mm, IIa) was corrected to the handbook wording, which matches the 2025 ESC/EACTS guideline (author's memory)",
+  "sec": "Part 2: where the two disagree",
+  "src": "Society handbook vs ST4 doc, Part 2; ESC/EACTS 2025 from memory",
+  "tag": "guideline"
+ },
+ {
+  "q": "What year is the EACTS/ESTS ground-glass (subsolid) lesion guideline?",
+  "a": "- A **2023** publication\n- The slides' **2022** label is wrong (a 2022 guideline could not be found)\n- Look for the 2023 document",
+  "sec": "Part 2: where the two disagree",
+  "src": "Society handbook vs ST4 doc, Part 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the guideline and publication years of the STS surgical AF guideline?",
+  "a": "- Guideline year **2023**, published **2024**\n- Cited as STS 2023; both years are right",
+  "sec": "Part 2: where the two disagree",
+  "src": "Society handbook vs ST4 doc, Part 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What aortic valve repair coaptation and effective height figures predict recurrence, per the EACTS 2026 consensus?",
+  "a": "- Coaptation length **<4 to 5 mm** or effective height **<9 mm**: **30 to 40%** recurrence\n- Coaptation **below the annulus**: **over 70%**\n- Handbook: effective height and ring numbers are not re-certified by the October 2026 EACTS document; keep as approximate and check before quoting",
+  "sec": "Part 2: where the two disagree",
+  "src": "EACTS 2026 AV repair/VSRR consensus (checked 25 Nov 2026); handbook 2026 sources not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How should coronary height, neo-LVOT and access calibre thresholds on CT be treated in TAVI planning?",
+  "a": "- As **risk markers, not automatic bans**\n- CT diagram gives **10–12 mm** (coronary height) and **30 mm** as risk markers",
+  "sec": "Part 2: where the two disagree",
+  "src": "Society handbook vs ST4 doc, Part 2",
+  "tag": "number"
+ },
+ {
+  "q": "How many patients were in EVOLVED?",
+  "a": "- **224** patients (handbook and doc agree)",
+  "sec": "Part 2: where the two disagree",
+  "src": "Society handbook vs ST4 doc, Part 2",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the key results of JCOG0802?",
+  "a": "- HR **0.663** (with the ten-year caveat)\n- Local relapse **10.5%** against **5.4%**",
+  "sec": "Part 2: where the two disagree",
+  "src": "Society handbook vs ST4 doc, Part 2",
+  "tag": "trial"
+ },
+ {
+  "q": "What should be in a pre-case briefing for a training operation, per the handbook template?",
+  "a": "- Learning goal\n- Anatomy\n- Risk\n- The steps you will do\n- Named supervisor\n(Author-written template, not an SCTS rule)",
+  "sec": "Part 3: where the handbook additions now live",
+  "src": "Society handbook A4, author template (not SCTS rule)",
+  "tag": "viva"
+ },
+ {
+  "q": "What should consent cover and what follows the case, per the handbook training template?",
+  "a": "**Consent:** material patient-specific risks, alternatives, uncertainty and the **rescue plan**\n**After:** feedback, reflection, outcome and the next supervised goal\n- A risk score is **not** a consent discussion; read risk-adjusted outcomes in context",
+  "sec": "Part 3: where the handbook additions now live",
+  "src": "Society handbook A4, author template (not SCTS rule)",
+  "tag": "viva"
+ },
+ {
+  "q": "Give some audit ideas suggested in the handbook's training, consent and quality section.",
+  "a": "- Accuracy of stopping and restarting medication\n- Bypass checklist completion\n- Drain practice\n- Documentation of extended VTE prophylaxis",
+  "sec": "Part 3: where the handbook additions now live",
+  "src": "Society handbook A4, author template",
+  "tag": "viva"
+ },
+ {
+  "q": "What caveat does the handbook give about its own recommendations' sources?",
+  "a": "- Several recommendations were checked against **abstracts or society summaries, not full texts**\n- Every handbook source dated 2026 (AATS N2 consensus, EACTS aortic repair document, PROGRESS, EACTS robotic standards, iatrogenic dissection consensus, ESC/EACTS post-infarction rupture statement) was reproduced, not checked by the author",
+  "sec": "Part 3: where the handbook additions now live",
+  "src": "Society handbook A5 and Part 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What TEVAR proximal landing zone length is quoted, and is there a conflict?",
+  "a": "- Master reference 'correction': **25 mm**, not 20 mm\n- **Not confirmed**: sources the author found give **20 mm**\n- The thresholds tab states both",
+  "sec": "Master reference PDF: cross-check",
+  "src": "Master reference PDF cross-check, 17 Nov 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How should the 145 HU threshold be used?",
+  "a": "- As an **adjunct, not a rule** (correction from the master reference)",
+  "sec": "Master reference PDF: cross-check",
+  "src": "Master reference PDF cross-check, 17 Nov 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What did MARS 2 compare and in whom?",
+  "a": "- **Extended pleurectomy decortication + chemotherapy** vs **chemotherapy alone**\n- Resectable pleural mesothelioma\n- **335** patients at **26 UK** hospitals (Lim et al, Lancet Respir Med 2024)",
+  "sec": "Master reference PDF: cross-check",
+  "src": "MARS 2 abstract via Thoracic 11 (checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the survival and harm results of MARS 2?",
+  "a": "- Median survival **19.3 vs 24.8 months** (surgery worse)\n- Restricted mean survival difference **minus 1.9 months** at 2 years\n- Serious adverse events rate ratio **3.6**\n- Worse quality of life",
+  "sec": "Master reference PDF: cross-check",
+  "src": "MARS 2 abstract via Thoracic 11 (checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the cost results of MARS 2?",
+  "a": "- Mean cost **£30,436 vs £15,805** over 24 months for surgery\n- Fewer QALYs: **1.02 vs 1.21**",
+  "sec": "Master reference PDF: cross-check",
+  "src": "MARS 2 PMC full text (confirmed 3 Dec 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "After MARS and MARS 2, what is the role of surgery in pleural mesothelioma?",
+  "a": "- **No randomised support** for radical surgery\n- First-line treatment: **ipilimumab + nivolumab** or **platinum + pemetrexed**\n- Surgery confined to **diagnosis** and **palliation of effusion**",
+  "sec": "Master reference PDF: cross-check",
+  "src": "Handbook MARS 2 summary; first-line options in Thoracic 11",
+  "tag": "decision"
+ }
+]

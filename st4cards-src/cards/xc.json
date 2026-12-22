@@ -1,0 +1,170 @@
+[
+ {
+  "q": "What does EuroSCORE II predict, and what are its main limitations?",
+  "a": "Predicts **in-hospital mortality** after major cardiac surgery (a group estimate, not a personal prediction).\n- Built mainly on **elective** surgery (**2010** data)\n- Few thoracic aortic cases; **not calibrated for type A dissection**\n- **Ignores frailty and cirrhosis**\n- **Overestimates in TAVI candidates**",
+  "sec": "EuroSCORE II",
+  "src": "Nashef 2012 EJCTS, Table 6 (euroscore.org reproduction)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is age entered in the EuroSCORE II logistic equation?",
+  "a": "- Age term Xi = **1 if 60 or under**, **+1 per year** thereafter\n- Model constant **-5.324537**",
+  "sec": "EuroSCORE II",
+  "src": "Nashef 2012 EJCTS, logistic equation (euroscore.org)",
+  "tag": "number"
+ },
+ {
+  "q": "Give the Cockcroft-Gault formula in µmol/L, and which weight to use for drug dosing.",
+  "a": "CrCl = (140 − age) × weight × **1.23 (men)** or **1.04 (women)** / creatinine\n- For drug dosing the Pharmaceutical Journal uses **ideal body weight** (actual if lower)\n- Unreliable with unstable creatinine, oedema, extremes of muscle mass",
+  "sec": "Cockcroft-Gault creatinine clearance",
+  "src": "Pharmaceutical Journal, Medication maths (secondary)",
+  "tag": "number"
+ },
+ {
+  "q": "Why is logistic EuroSCORE I no longer used, and by how much did it overpredict in the UK?",
+  "a": "- Built on **1995** data; overpredicts badly now\n- UK observed mortality about **a third of predicted**; NACSA used **×0.73**\n- Use EuroSCORE II; EuroSCORE I is for history and old papers",
+  "sec": "Logistic EuroSCORE (I)",
+  "src": "Roques 2003 Eur Heart J, Table 1 (euroscore.org)",
+  "tag": "number"
+ },
+ {
+  "q": "How does the additive EuroSCORE (I) score age, and how does it perform?",
+  "a": "- Points roughly = **% operative mortality** (1999)\n- Age: per 5 years or part over 60: **61 to 65 = 1, 66 to 70 = 2**\n- **Underestimates in high-risk** patients; **overestimates in modern practice**",
+  "sec": "Additive EuroSCORE (I)",
+  "src": "Nashef 1999 EJCTS (euroscore.org points table)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Parsonnet score used for now, and what is its CUSUM/VLAD logit?",
+  "a": "- Additive operative mortality estimate (**1989**); old data, **overpredicts**; 'catastrophic state' subjective\n- Used for risk-adjusted **CUSUM/VLAD**: **logit(p) = −3.68 + 0.077 × Parsonnet**\n- Weights include catastrophic state **30**, transplant **15**",
+  "sec": "Parsonnet score",
+  "src": "Parsonnet 1989; Lovegrove BMJ 1998 Table 1 (secondary)",
+  "tag": "number"
+ },
+ {
+  "q": "What does STS PROM cover, and what are its limitations?",
+  "a": "- Predicted risk of operative mortality and morbidity for **CABG, valve, valve + CABG**\n- Proprietary; equations not published\n- **Overestimates in TAVI candidates**; **not for type A dissection**",
+  "sec": "STS PROM",
+  "src": "Shahian 2018 Ann Thorac Surg; bands ESC 2024 CCS",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the ACEF score calculated and what are its limits?",
+  "a": "- **Age / LVEF + 1 if creatinine over 2 mg/dL**\n- Higher is worse; no risk bands\n- Derived in **elective** patients (**AUC 0.81**); poor external calibration",
+  "sec": "ACEF score",
+  "src": "Ranucci 2009 Circulation, abstract only (via k25)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the Wilkins score assess and what does it miss?",
+  "a": "- Mitral anatomy for **percutaneous mitral commissurotomy**\n- Does **not score commissural calcium or fusion** (main cause of severe MR after PMC)\n- Observer-dependent; use with **Cormier group** and clinical features",
+  "sec": "Wilkins echo score",
+  "src": "Wilkins 1988 (abstract); secondary; ESC/EACTS 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the Nunes score predict and how does it compare with Wilkins?",
+  "a": "- Risk of a **suboptimal result after percutaneous mitral valvuloplasty**\n- Needs quantitative echo (**commissural area ratio, leaflet displacement**)\n- A score of **4 cannot occur**\n- Net reclassification **45% better** than Wilkins; single group (n = **204**, validation **121**)",
+  "sec": "Nunes score (PMC)",
+  "src": "Nunes 2014 Circulation, abstract only",
+  "tag": "classification"
+ },
+ {
+  "q": "What does TRI-SCORE predict, its range, and the threshold where early intervention stopped helping?",
+  "a": "- **In-hospital mortality after isolated tricuspid surgery**; score **0 to 12**\n- Registry: early intervention helped **up to 5**, **not at 6 or more**\n- ESC/EACTS 2025 text says 'over 6'",
+  "sec": "TRI-SCORE",
+  "src": "Dreyfus 2022 Eur Heart J, Table 3 (via k25)",
+  "tag": "number"
+ },
+ {
+  "q": "What SYNTAX score cut-offs does ESC 2024 use for left main PCI?",
+  "a": "- SYNTAX = **anatomy only** (LM or 3VD complexity)\n- PCI an alternative at **22 or less (I A)**\n- Consider at **23 to 32 (IIa A)**\n- SYNTAX II adds clinical variables",
+  "sec": "SYNTAX score",
+  "src": "Sianos 2005; ESC 2024 CCS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the TIMI score for UA/NSTEMI predict?",
+  "a": "**14-day** death, MI or urgent revascularisation:\n- All-cause death\n- New or recurrent MI\n- Severe ischaemia needing urgent revascularisation",
+  "sec": "TIMI (UA/NSTEMI)",
+  "src": "Antman 2000 JAMA, abstract only (via k25)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the TIMI STEMI score predict and in whom was it derived?",
+  "a": "- **30-day mortality** in STEMI at presentation\n- Score **0 to 14**\n- Derived in **fibrinolysis-trial** patients (**InTIME II**)",
+  "sec": "TIMI (STEMI)",
+  "src": "Morrow 2000 Circulation via MSD Manual (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does GRACE predict, and what caveats does the calculator note?",
+  "a": "- **In-hospital and later death** after ACS\n- Nomogram weights not reproduced; risk bands not in sources read; link is MDCalc (secondary)",
+  "sec": "GRACE (ACS)",
+  "src": "Granger 2003 Arch Intern Med, abstract (secondary: MDCalc)",
+  "tag": "classification"
+ },
+ {
+  "q": "What changed in ESC 2024 CHA2DS2-VA, and when do you anticoagulate regardless of score?",
+  "a": "- **Sex no longer counted**\n- **HCM or cardiac amyloid**: anticoagulate **whatever the score**\n- Postop AF: predicts stroke but threshold for anticoagulation **unclear** (EACTS 2024)",
+  "sec": "CHA2DS2-VA (ESC 2024)",
+  "src": "ESC 2024 AF guideline (secondary, via notes k25)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does AATS 2014 recommend for anticoagulating postoperative AF after thoracic surgery by CHA2DS2-VASc?",
+  "a": "- **0**: none\n- **1**: consider\n- **2 or more**: strongly consider\n- ESC 2024 replaced CHA2DS2-VASc with CHA2DS2-VA (sex removed)",
+  "sec": "CHA2DS2-VASc",
+  "src": "AATS 2014; MSD Manual calculator (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the HAS-BLED annual bleeding rates by score, and what a high score should prompt.",
+  "a": "Bleeds/100 patient-years:\n- 0: **1.13**; 1: **1.02**; 2: **1.88**; 3: **3.74**; 4: **8.70**; 5–9 too few data\n- High score → **fix risk factors**, not withhold anticoagulation\n- C **0.72**; ORBIT calibrates better (ROCKET-AF)",
+  "sec": "HAS-BLED",
+  "src": "Pisters 2010 (abstract); J Geriatr Cardiol 2012; MSD Manual",
+  "tag": "number"
+ },
+ {
+  "q": "How is the ADD-RS scored and how should a low score be used?",
+  "a": "- Pre-test probability of acute aortic syndrome\n- **1 point per category**, however many features in it\n- **ECG for all**\n- **Not a rule-out on its own at 0 or 1** if suspicion persists",
+  "sec": "ADD-RS (aortic dissection detection)",
+  "src": "ESC 2024 aortic Fig 30; ACC/AHA 2022 (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is I NEED HELP used, and what EF trigger do the sources give?",
+  "a": "- A **checklist**: any one trigger → refer to an advanced HF centre; the count does not stratify risk\n- EF: ISHLT 2023 MCS text **35% or less**; ISHLT 2024 and ESC 2026 **under 20%**",
+  "sec": "I NEED HELP (advanced HF triggers)",
+  "src": "ISHLT 2024 Table 3; ESC 2026 HF (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the Michigan RV failure risk score predict, and how well?",
+  "a": "- **Right heart failure after LVAD**\n- Ratios for RV failure **0.49, 2.8 and 7.6** across the bands\n- **AUC 0.73**; modest outside derivation centre",
+  "sec": "Michigan RV failure risk score",
+  "src": "Matthews 2008 JACC (full text via k25)",
+  "tag": "number"
+ },
+ {
+  "q": "What does EUROMACS-RHF predict, how is RHF defined, and what are its bands?",
+  "a": "- **Early (under 30 days) severe RHF after LVAD**\n- RHF = right-sided support, **inotropes 14 days+**, or **inhaled NO 48 h+**\n- 5 variables, **9.5 points**; **0–2 = 11%**, **over 4 = 43.1%**\n- C-index **0.70 / 0.67 / 0.58** (derivation/validation/external)",
+  "sec": "EUROMACS-RHF score",
+  "src": "Soliman 2018 Circulation (abstract); Diagnostics 2024 Table 1",
+  "tag": "number"
+ },
+ {
+  "q": "What does the RADIAL score predict, and how has it performed?",
+  "a": "- **Primary graft failure after heart transplantation**\n- C-statistic **0.74**; held in prospective validation\n- PGF incidence **9%**, lethality **80%** (derivation)\n- Poor in a later US cohort (**AUC 0.55**, Truby 2021)",
+  "sec": "RADIAL score",
+  "src": "Segovia 2011 JHLT, abstract only",
+  "tag": "number"
+ },
+ {
+  "q": "Why does creatinine-based KDIGO staging under-detect AKI after cardiac surgery?",
+  "a": "- **Haemodilution** on bypass lowers creatinine → creatinine alone misses about **30%**\n- Higher stage (creatinine or urine output) wins\n- Stage 1 needs the **1.5× rise within 7 days**\n- **354 µmol/L = 4.0 mg/dL**",
+  "sec": "KDIGO AKI stage",
+  "src": "KDIGO 2012 via ADQI 20 (secondary, notes Cardiac 17)",
+  "tag": "number"
+ }
+]

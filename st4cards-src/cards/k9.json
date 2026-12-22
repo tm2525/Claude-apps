@@ -1,0 +1,485 @@
+[
+ {
+  "q": "What peak VO2 thresholds support heart transplant listing?",
+  "a": "Maximal test needed: RER **1.05 or more**, anaerobic threshold reached, on optimal treatment.\n- On a beta-blocker: peak VO2 **12 ml/kg/min or less**\n- Beta-blocker intolerant: **14 ml/kg/min or less**\n- CRT does not change the cut-offs\nISHLT 2016: I, B. ISHLT 2024: CPET itself 1, B-NR; the VO2 numbers become ungraded supporting text.",
+  "sec": "Heart listing: exercise test and right heart catheter",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Which CPET measures are used for heart listing in young patients, women, submaximal tests and obesity?",
+  "a": "- Under 50 and women: **50% or less of predicted** peak VO2 (IIa, B; 2024 ungraded: women, 50 or under, or 70 or over)\n- Submaximal test (RER under 1.05): **VE/VCO2 slope 35 or more** (IIb, C; 2024 over 35)\n- BMI 30 or more: lean-body-mass adjusted peak VO2 **under 19** ml/kg/min (IIb, B; 2024 19 or less)",
+  "sec": "Heart listing: exercise test and right heart catheter",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "number"
+ },
+ {
+  "q": "What is the role of prognostic scores in heart transplant listing?",
+  "a": "- Seattle HF Model 1-year survival **under 80%**, or HFSS high/medium risk: IIb, C (ISHLT 2016)\n- ISHLT 2024: scores alongside other data 2a, C-LD; 1-year survival **under 85%** may help\n- Do not list on peak VO2 or scores **alone**: III, C",
+  "sec": "Heart listing: exercise test and right heart catheter",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is a vasodilator challenge done at right heart catheter before heart listing?",
+  "a": "- RHC in every adult before listing and periodically while listed (I, C; 2024 1, C-LD)\n- Challenge if PA systolic **50 mmHg or more** and either TPG **15 or more** or PVR **3 WU or more**\n- Keep systolic BP **85 mmHg or more**",
+  "sec": "Heart listing: exercise test and right heart catheter",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the ISHLT stepwise test of PH reversibility before heart transplant.",
+  "a": "1. Acute vasodilator challenge\n2. If it fails: admit for continuous monitoring – PVR often falls over **24 to 48 h** (class 1)\n3. If drugs fail: **unload with IABP or LVAD** (2a); if that fails, reasonable to call PH irreversible\n4. After LVAD: repeat haemodynamics at **3 to 6 months** (IIa, C)\nISHLT 2024: PH still irreversible after all steps → heart transplant alone **3: No Benefit, B-NR**",
+  "sec": "Heart listing: exercise test and right heart catheter",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "What fixed PH thresholds did older sources give as a contraindication to heart transplant?",
+  "a": "- TSRA: PA systolic **over 50 mmHg**, TPG **over 15 mmHg** or PVR **over 5 to 6 WU**\n- FRCS Atlas draft (not checked): PVR over 3 to 5 WU or TPG over 15 despite vasodilator\n- Replaced by the ISHLT 2016 stepwise reversibility test, now ISHLT 2024",
+  "sec": "Heart listing: exercise test and right heart catheter",
+  "src": "Cardiac 15; TSRA ch. 74; FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What are the age and BMI criteria for heart transplant listing?",
+  "a": "- Age: consider at **70 or under** (2024: 1, B-NR); carefully selected over 70 (2b, B-NR)\n- BMI **35 or more** predicts worse outcome; lose weight to under 35 before listing (2006: 30); IIa, C (2024: 2a, B-NR)",
+  "sec": "Heart listing: comorbidities and contraindications",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "number"
+ },
+ {
+  "q": "How do cancer, diabetes and renal function affect heart transplant candidacy?",
+  "a": "- Cancer: decide with oncology, no fixed wait (ISHLT 2016); 2024 adds tumour- and stage-specific waiting times. Older TSRA: malignancy within 2 to 5 years contraindication\n- Diabetes: relative CI if end-organ damage (beyond non-proliferative retinopathy) or HbA1c **7.5% (58 mmol/mol)** or more; 2024: delay listing (2a)\n- Irreversible eGFR **under 30**: relative CI to heart alone (2006: 40); 2024: evaluate for heart-kidney (1, B-NR)",
+  "sec": "Heart listing: comorbidities and contraindications",
+  "src": "Cardiac 15; ISHLT 2016/2024; TSRA ch. 74",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ISHLT positions on frailty, smoking and alcohol before heart transplant?",
+  "a": "- Frailty: 3 of 5 criteria could be considered (IIb, C); 2024: frailty assessment 2a, B-NR\n- Smoking in past **6 months**: relative CI; 2024: 6 months' abstinence before listing (1, B-NR)\n- Alcohol: rehab for misuse in past 24 months may be considered (IIb); active substance misuse: do not transplant (III, C); 2024: 6 months' abstinence",
+  "sec": "Heart listing: comorbidities and contraindications",
+  "src": "Cardiac 15; ISHLT 2016; ISHLT 2024 candidate guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the criteria for heart transplant in HIV and hepatitis B or C?",
+  "a": "- HIV: no opportunistic infection, stable on treatment **3 months or more**, undetectable viral load, CD4 **200/µl or more** for 3 months (IIa, C)\n- Hepatitis B or C with cirrhosis, portal hypertension or liver cancer: contraindication (III, C)\n- Listed outpatients re-evaluated every 3 to 6 months",
+  "sec": "Heart listing: comorbidities and contraindications",
+  "src": "Cardiac 15; ISHLT 2016",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the other contraindications to heart transplant, and which are no longer absolute?",
+  "a": "- Active infection; systemic disease with end-organ damage; irreversible liver or kidney disease; poor adherence\n- **No longer absolute**: age over 70, amyloid, HIV",
+  "sec": "Heart listing: comorbidities and contraindications",
+  "src": "Cardiac 15; TSRA ch. 74",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NHSBT criteria for non-urgent heart transplant listing?",
+  "a": "Two or more of:\n- NYHA III–IV despite optimal treatment incl. CRT\n- Peak VO2 **under 14** or under 50% predicted, or unable to exercise\n- BNP over 400 or NT-proBNP **over 1,600 pg/ml** or rising\n- CI under 2 L/min/m²\n- 2+ decompensated admissions in 12 months\n- Worsening group II PH; worsening cardiorenal/hepatic function\n- Sodium under 130; recurrent VA; persistent congestion",
+  "sec": "Heart: NHSBT listing and allocation tiers",
+  "src": "Cardiac 15; NHSBT POL229/12",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NHSBT super-urgent heart allocation categories?",
+  "a": "- **11**: adult or small adult on temporary VAD or VA-ECMO (not a durable LVAD needing temporary support)\n- **12a**: on IABP with panel agreement\n- **12b**: imminent risk, unsuitable for durable VAD (panel)\n- **12c**: child on VA-ECMO",
+  "sec": "Heart: NHSBT listing and allocation tiers",
+  "src": "Cardiac 15; NHSBT POL228/13",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the NHSBT urgent heart allocation criteria?",
+  "a": "**Urgent 21**: inpatient on inotropes and/or IABP with CI **under 2.0** plus one of:\n- Lactate over 2.0 with hypoperfusion\n- eGFR under 40 and/or bilirubin over twice normal (40 µmol/L)\n- TPG over 12 and/or PVR over 4 WU despite treatment\n**Urgent 22**: durable VAD or TAH complication (panel); **23**: exceptionally sick (panel)",
+  "sec": "Heart: NHSBT listing and allocation tiers",
+  "src": "Cardiac 15; NHSBT POL228/13",
+  "tag": "classification"
+ },
+ {
+  "q": "How are donor hearts offered in the UK, and what are the time rules?",
+  "a": "- SU: local zonal centre, then time on SU list\n- U: blood group, then zone, then time on urgent list\n- NU: offered to centre (zone, then rota); **DCD hearts only via NU**\n- **45 min** to respond (60 for heart-lung); fast-track if cross-clamp expected within 90 min\n- Suspension over 14 days removes from urgent list\n- Adults (16+) not offered ABO-incompatible hearts",
+  "sec": "Heart: NHSBT listing and allocation tiers",
+  "src": "Cardiac 15; NHSBT POL228/13 (May 2022)",
+  "tag": "decision"
+ },
+ {
+  "q": "Who should be considered for lung transplant (ISHLT 2021)?",
+  "a": "- **Over 50%** risk of death from lung disease within 2 years without transplant, and\n- **Over 80%** likelihood of 5-year survival with one",
+  "sec": "Lung candidates: ISHLT 2021 tiers",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the absolute contraindications to lung transplant in ISHLT 2021?",
+  "a": "- GFR **under 40** (unless multi-organ)\n- ACS, MI or stroke within **30 days**\n- Cirrhosis with portal hypertension\n- Septic shock, active TB, HIV with detectable viral load\n- Active tobacco, vaping, smoked marijuana or IV drug use\n- Cancer with high recurrence risk\n- Non-ambulant with poor rehab potential\n- Repeated non-adherence",
+  "sec": "Lung candidates: ISHLT 2021 tiers",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which factors give substantially increased risk for lung transplant (ISHLT 2021)?",
+  "a": "- Age **over 70**\n- BMI **over 35 or under 16**\n- LVEF under 40%; CABG needed at transplant\n- M. abscessus, L. prolificans, B. cenocepacia or gladioli\n- On ECLS\n- Retransplant within 1 year, or for restrictive or AMR-type CLAD",
+  "sec": "Lung candidates: ISHLT 2021 tiers",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which factors give increased (not substantial) risk for lung transplant, and how did older criteria differ?",
+  "a": "ISHLT 2021 increased risk: age **65 to 70**; BMI 30–34.9 or 16–17; GFR 40–60; LVEF 40–50%; prior CABG; frailty; osteoporosis; connective tissue disease; prior thoracic surgery or pleurodesis; mechanical ventilation; HIV undetectable.\nSuperseded TSRA 2014-era: cancer within 2 years (ideally 5), age over 65, BMI over 30, substances within 6 months, previous pleurodesis relative.",
+  "sec": "Lung candidates: ISHLT 2021 tiers",
+  "src": "Thoracic 14; ISHLT 2021; TSRA 2014-era criteria",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should COPD patients be referred and listed for lung transplant (ISHLT 2021)?",
+  "a": "- **Refer**: BODE **5 to 6** plus one of frequent exacerbations, BODE rise over 1 in 24 months, PA:aorta over 1 on CT, FEV1 20–25%\n- **List**: BODE **7 to 10**; supporting: FEV1 under 20%, moderate-severe PH, severe exacerbations, chronic hypercapnia\n(Older TSRA: list at BODE over 7 or FEV1 15–20%)",
+  "sec": "Lung: when to refer and list by disease (ISHLT 2021)",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "When should fibrotic ILD patients be referred and listed for lung transplant (ISHLT 2021)?",
+  "a": "- **Refer**: FVC **under 80%** or DLCO **under 40%**; or in 2 years relative FVC fall ≥10% or DLCO fall ≥15%; any oxygen need\n- **List** (in 6 months): absolute FVC or DLCO fall over 10%; SpO2 under 88% on walk or walk down over 50 m; PH; admission for decline\n(Older 2014/TSRA: refer every UIP at diagnosis)",
+  "sec": "Lung: when to refer and list by disease (ISHLT 2021)",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "When should cystic fibrosis patients be referred and listed for lung transplant (ISHLT 2021)?",
+  "a": "- **Refer**: FEV1 **under 30%**; or under 40% with walk under 400 m, PaCO2 over 50 mmHg, hypoxaemia, PH, haemoptysis over 240 ml, pneumothorax\n- **List**: referral criterion plus FEV1 **under 25%**, over 30% fall in 12 months, over 28 days in hospital, ventilation, PH, BMI under 18",
+  "sec": "Lung: when to refer and list by disease (ISHLT 2021)",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "When should PAH patients be referred and listed for lung transplant, and what applies in group 3 PH and COVID ARDS?",
+  "a": "- PAH refer: NYHA III–IV on escalating therapy; ESC/ERS intermediate/high risk (or REVEAL 8); parenteral therapy; PVOD or PCH\n- PAH list: NYHA III–IV after ≥3 months combination incl. prostanoid; CI under 2; mean RAP over 15; 6MWD **under 350 m**\n- Group 3 PH: bilateral preferred; single if mPAP under 35\n- COVID ARDS: wait at least **4 to 6 weeks** from respiratory failure",
+  "sec": "Lung: when to refer and list by disease (ISHLT 2021)",
+  "src": "Thoracic 14; ISHLT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the UK super-urgent and urgent lung transplant categories?",
+  "a": "- **Super-urgent 91**: on VV-ECMO or iLA as bridge, already listed; excluded if IPPV-dependent on ICU, major sepsis, other organ failure, retransplant. Cat 92: panel\n- **Urgent**: expected survival **under 90 days** plus disease category",
+  "sec": "Lung: UK (NHSBT) tiers and contraindications",
+  "src": "Thoracic 14; NHSBT POL231/8",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the NHSBT urgent lung listing criteria for COPD, IPF and PAH?",
+  "a": "- **COPD**: PaO2 under 7.5 and PaCO2 over 6.5 kPa on O2 over 10 L/min despite continuous NIV; or pH persistently under 7.30\n- **IPF**: PaO2 under 8 kPa on over 5 L/min, or SpO2 under 88% on walk on over 8 L/min\n- **PAH**: more than 3 high-risk ERS criteria; decompensated on IV prostacyclin; or RAP over 20 and CI under 2.0 within 3 months",
+  "sec": "Lung: UK (NHSBT) tiers and contraindications",
+  "src": "Thoracic 14; NHSBT POL231/8",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NHSBT non-urgent lung listing criteria?",
+  "a": "Projected survival after transplant **over 5 years**, e.g.:\n- COPD: FEV1 under 20% with DLCO under 20%, PaCO2 over 6.5 kPa, mPAP over 25, BODE over 7\n- CF: FEV1 **under 30%**\n- IPF: FVC fall ≥10% in 6 months or DLCO under 40% and falling\n- PAH: RAP over 15 and CI under 2.0",
+  "sec": "Lung: UK (NHSBT) tiers and contraindications",
+  "src": "Thoracic 14; NHSBT POL231/8",
+  "tag": "decision"
+ },
+ {
+  "q": "Which UK lung transplant contraindications are stricter than ISHLT 2021?",
+  "a": "- Cancer within **5 years**: absolute\n- BMI **over 35** absolute (over 30 relative); under 17 relative\n- GFR under 50 relative\n- Oral steroid over 15 mg/day relative\n- Substance use within 6 months absolute\n- Osteoporosis over 2 SD below predicted relative\nAlso: small adult = 16+ and 155 cm or shorter; no non-urgent retransplant within 90 days.",
+  "sec": "Lung: UK (NHSBT) tiers and contraindications",
+  "src": "Thoracic 14; NHSBT POL231/8, POL230/15.1",
+  "tag": "decision"
+ },
+ {
+  "q": "Who may perform brain stem death testing in the UK (AoMRC 2025), and how long must you observe first?",
+  "a": "- At least **two doctors**, each fully registered **over 5 years**, at least one consultant; none from retrieval or transplant team\n- Observe **6 h or more** after last reflex for primary brain injury; **24 h** for hypoxic injury after arrest; 24 h after rewarming to 36 °C",
+  "sec": "Brain stem death: who tests and preconditions (AoMRC 2025)",
+  "src": "Cardiac 15; AoMRC Code 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What physiological preconditions must be met before brain stem testing (AoMRC 2025)?",
+  "a": "- Core temperature **36 °C or more**\n- Sodium **125 to 160** mmol/L (2008 lower limit 115)\n- Potassium over 2.0\n- Magnesium, phosphate each 0.5 to 3.0\n- Glucose 3.0 to 20.0\n- Sedatives/blockers: no fixed washout; exclude block with nerve stimulator\n- BP: no number; normal ICU physiology\n- Not below 37 weeks' corrected gestation; 37 weeks–2 years: 24 h before and between sets, no ancillary test",
+  "sec": "Brain stem death: who tests and preconditions (AoMRC 2025)",
+  "src": "Cardiac 15; AoMRC Code 2025",
+  "tag": "number"
+ },
+ {
+  "q": "Which brain stem reflexes are tested, and with which cranial nerves?",
+  "a": "- Pupillary (II, III)\n- Corneal (V, VII)\n- Vestibulo-ocular (III, IV, VI, VIII): head up 30°, at least **50 ml ice-cold water** each ear over about a minute\n- Motor response to supraorbital pressure (V, VII)\n- Gag (IX, X)\n- Cough (X)",
+  "sec": "Brain stem death: reflexes, apnoea test, timing",
+  "src": "Cardiac 15; AoMRC Code 2025",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is the apnoea test performed under the AoMRC 2025 code?",
+  "a": "- Start: FiO2 1.0, PaCO2 **5.3 kPa or more** (2008: 6.0, pH under 7.4); starting above 7.0 risks instability\n- Off ventilator on CPAP, FiO2 1.0, at least **5 min**\n- End: PaCO2 **8.0 kPa or more**, rise of at least **2.7 kPa** (2008: 0.5), pH under 7.3",
+  "sec": "Brain stem death: reflexes, apnoea test, timing",
+  "src": "Cardiac 15; AoMRC Code 2025",
+  "tag": "number"
+ },
+ {
+  "q": "When is time of death recorded in brain stem death, and when is an ancillary test used?",
+  "a": "- Two complete sets, each with apnoea test\n- Time of death: **end of second set** (2008: first set)\n- Ancillary test only if exam incomplete or confounders persist: **CT angiography**; EEG no longer recommended\n- DCD: observe at least **5 min**; NRP must ensure no blood flow to brain",
+  "sec": "Brain stem death: reflexes, apnoea test, timing",
+  "src": "Cardiac 15; AoMRC Code 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What ventilation and drug measures are in the NHSBT DBD donor optimisation bundle?",
+  "a": "- Recruit after death confirmed; VT **4 to 8 ml/kg IBW**; PEEP 5–10; head up 30–45°\n- **Vasopressin** 0.48 to 4 units/h; wean noradrenaline\n- **Methylprednisolone 15 mg/kg** (max 1 g) within 1 h of consent\n- Desmopressin 1 to 4 µg IV for diabetes insipidus\n- ECG, echo, chest film requested within 1 h, reported within 4 h",
+  "sec": "Donor optimisation targets (NHSBT bundle, DBD)",
+  "src": "Cardiac 15; NHSBT FRM7261",
+  "tag": "drug"
+ },
+ {
+  "q": "What physiological targets are used in DBD donor optimisation (NHSBT)?",
+  "a": "- MAP **60 to 80**; CI **over 2.1**\n- Urine 0.5 to 2 ml/kg/h\n- PaO2 ≥10 kPa (FiO2 under 0.4); PaCO2 5 to 6.5 kPa; pH over 7.25\n- Sodium under 150; glucose 4 to 10; temp 36 to 37.5 °C\n- No CVP, Hb or thyroid target (Bera 2020 suggests Hb under 70 g/L trigger)",
+  "sec": "Donor optimisation targets (NHSBT bundle, DBD)",
+  "src": "Cardiac 15; NHSBT FRM7261; Bera 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What derangements are common in brain-dead donors, and what is the role of echo and thyroid hormone?",
+  "a": "- Hypotension **81%**, DI 65%, DIC 28%, arrhythmia 25%, pulmonary oedema 18%, acidosis 11%\n- Echo every potential heart donor, repeat every 12 h; echo within 3 h if unstable during offering\n- Levothyroxine did **not** increase hearts transplanted (838 donors, Dhar NEJM 2023)",
+  "sec": "Donor optimisation targets (NHSBT bundle, DBD)",
+  "src": "Cardiac 15; NHSBT; JHLT 2020 via Ciardi; Dhar NEJM 2023",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the donor heart criteria?",
+  "a": "- Age: most centres prefer **under 55**\n- MAP over 60, CVP 8–12; heavy inotrope need contraindicates\n- Coronary angiography: men over 45, women over 50, or risk factors\n- Ischaemic time target **under 4 h** cold storage; match ABO and predicted heart mass",
+  "sec": "Donor heart and lung criteria",
+  "src": "Cardiac 12; TSRA Primer; TSRA ch. 74",
+  "tag": "number"
+ },
+ {
+  "q": "What are the acceptance criteria for an Organ Care System heart and the DCD heart trial?",
+  "a": "- OCS (EXPAND): final arterial **lactate under 5 mmol/L** with stable trend; usual MAP 40–100, coronary flow 400–900 ml/min\n- DCD trial (Schroder NEJM 2023): donor 18 to 49; functional warm ischaemia (SBP under 50 or SpO2 under 70% to cross-clamp) **30 min or less**",
+  "sec": "Donor heart and lung criteria",
+  "src": "Cardiac 15; EXPAND protocol; Schroder NEJM 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What are the traditional and extended lung donor criteria?",
+  "a": "- Traditional: ABO compatible, **under 55**, PaO2 **over 300 mmHg** on FiO2 1.0 with PEEP 5, clear film, normal bronchoscopy\n- Extended: under 65, over 20 pack-years with clear CT, sensitive organisms, even unilateral infiltrate\n- P/F at retrieval: over 300 on PEEP 5 (TSRA, Chen) vs over 400 on PEEP 5–8 with under 20 pack-years (Miller)",
+  "sec": "Donor heart and lung criteria",
+  "src": "Thoracic 14; TSRA ch. 20, 21; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "What heparin dose and flush are used at lung retrieval?",
+  "a": "Sources differ:\n- Heparin: 250–300 U/kg (TSRA ch. 20); 300 U/kg (Chen); 400 U/kg (Miller)\n- **PGE1 500 µg** into PA\n- Antegrade Perfadex: 3–4 L (TSRA) or ~3 L / 50–70 ml/kg (Miller) or 60 ml/kg (Chen)\n- Retrograde per vein: 500 ml (TSRA) vs ~250 ml (Miller)\n- Lung ischaemic time ~6 to 8 h; ventilate 6–8 ml/kg; CVP under 10",
+  "sec": "Donor heart and lung criteria",
+  "src": "Thoracic 14; TSRA ch. 20; TSRA Primer (Chen, Miller)",
+  "tag": "technique"
+ },
+ {
+  "q": "How many declined lungs were transplanted after EVLP in DEVELOP-UK and NOVEL?",
+  "a": "- DEVELOP-UK 2016: **34%**\n- NOVEL 2020: **50.9%**",
+  "sec": "Donor heart and lung criteria",
+  "src": "Thoracic 14; DEVELOP-UK 2016, NOVEL 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "How is heart primary graft dysfunction defined (ISHLT 2014)?",
+  "a": "- Within **24 h** of end of surgery, no secondary cause (hyperacute rejection, PH, surgical complication)\n- LV dysfunction: LVEF **40% or less**, or RAP over 15 and PCWP over 20 with CI under 2.0 (or MAP under 70) for over 1 h\n- Incidence 2.3 to 32.4%; **leading cause of 30-day death**\n- DCD vs DBD moderate/severe PGD **22% vs 10%**",
+  "sec": "Heart primary graft dysfunction (ISHLT 2014)",
+  "src": "Cardiac 15; ISHLT 2014 consensus; Singh 2019; Schroder 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How is heart PGD-LV graded, and how is PGD-RV defined?",
+  "a": "- Mild: dysfunction + inotrope score **under 10**\n- Moderate: score **over 10**, or new IABP\n- Severe: **ECMO, LVAD, BiVAD or percutaneous LVAD** (IABP alone does not count)\n- PGD-RV (not graded): RAP over 15, PCWP under 15, CI under 2.0, with TPG under 15 and/or PA systolic under 50; or RVAD",
+  "sec": "Heart primary graft dysfunction (ISHLT 2014)",
+  "src": "Cardiac 15; ISHLT 2014 consensus",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the inotrope score calculated for heart PGD grading?",
+  "a": "Dopamine + dobutamine + amrinone + **15 × milrinone** + **100 × adrenaline** + **100 × noradrenaline** (all µg/kg/min)",
+  "sec": "Heart primary graft dysfunction (ISHLT 2014)",
+  "src": "Cardiac 15; ISHLT 2014 consensus",
+  "tag": "number"
+ },
+ {
+  "q": "How is lung primary graft dysfunction graded (ISHLT 2016)?",
+  "a": "- **0**: no oedema on film (any P/F)\n- **1**: oedema, P/F over 300\n- **2**: oedema, P/F 200 to 300\n- **3**: oedema, P/F under 200, or ECMO for hypoxaemia\nTime points: T0 within 6 h of reperfusion of second lung; T24, T48, T72 (±6 h). Worst P/F of day, ideally PEEP 5, FiO2 1.0.",
+  "sec": "Lung primary graft dysfunction (ISHLT 2016)",
+  "src": "Thoracic 14; ISHLT 2016",
+  "tag": "classification"
+ },
+ {
+  "q": "What special rules apply to lung PGD grading?",
+  "a": "- No arterial gas: SpO2/FiO2 cut-offs **235 and 315**; FiO2 under 0.4 never grade 3\n- Inhaled NO or epoprostenol do **not** change the grade\n- ECMO for RV failure with no oedema: **ungradable**\n- Grade 3: 30.8% at any time in 72 h; 16.8% at 48 or 72 h (Diamond 2013). Older: ~30% (TSRA); 10–30% (TSRA Primer)",
+  "sec": "Lung primary graft dysfunction (ISHLT 2016)",
+  "src": "Thoracic 14; ISHLT 2016; Diamond 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the ISHLT 2004 cellular rejection grades for heart biopsies and their management.",
+  "a": "- **0R**: none\n- **1R mild**: infiltrate with up to one focus of myocyte damage – no treatment, repeat biopsy\n- **2R moderate**: two or more foci with myocyte damage – treat (steroid)\n- **3R severe**: diffuse infiltrate, multifocal damage ± oedema, haemorrhage, vasculitis – treat; ATG if severe\n- Any grade with compromise: methylprednisolone **1 g IV daily for 3 days**, repeat biopsy 7–10 days later",
+  "sec": "Heart rejection: biopsy and grades",
+  "src": "Cardiac 15; ISHLT 2004; TSRA ch. 74",
+  "tag": "classification"
+ },
+ {
+  "q": "How is pathological antibody-mediated rejection (pAMR) graded in heart transplant?",
+  "a": "- **pAMR 0**: histology and immunostaining negative\n- **pAMR 1 (H+)**: histology only; **1 (I+)**: immunostaining only\n- **pAMR 2**: both positive\n- **pAMR 3**: plus myocyte necrosis, microvascular thrombosis, haemorrhage, mixed inflammation – tied to graft dysfunction\n- Immuno positive: C4d in **over 50%** of capillaries; CD68 in **10% or more**",
+  "sec": "Heart rejection: biopsy and grades",
+  "src": "Cardiac 15; ISHLT 2013 via Banff 2015",
+  "tag": "classification"
+ },
+ {
+  "q": "How is endomyocardial biopsy performed after heart transplant, and what are its complications?",
+  "a": "- Every **7 to 10 days** early; RIJ, 7 F sheath, RV septum, 2 to 6 pieces (usually 4); INR under 1.5\n- Serious complications **1.0%** of 1,896; severe TR 12 (6 replacements); tamponade 6 (Strecker 2012)\n- Acute rejection in 40% in month one, 5% haemodynamically significant (TSRA, older)",
+  "sec": "Heart rejection: biopsy and grades",
+  "src": "Cardiac 15; TSRA ch. 74; StatPearls; Strecker 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "How is lung transplant rejection graded on biopsy (ISHLT 2007)?",
+  "a": "- **A** (acute): A0 none to A4 severe\n- **B** (airway): B0; B1R low grade; B2R high grade; BX ungradable\n- **C**: C0 absent; C1 obliterative bronchiolitis\n- Treat A2 or higher with pulsed IV methylprednisolone (FRCS Atlas draft, not checked)\n- Acute rejection up to **50%**, usually within 3 months; FEV1 fall ≥10%",
+  "sec": "Lung rejection and CLAD",
+  "src": "Thoracic 14; ISHLT 2007 abstract; FRCS Atlas draft not checked; TSRA ch. 21",
+  "tag": "classification"
+ },
+ {
+  "q": "How is CLAD staged (ISHLT 2019)?",
+  "a": "Baseline FEV1 = mean of two best post-transplant values more than 3 weeks apart.\n- CLAD 0: **over 80%**\n- 1: 66 to 80%\n- 2: 51 to 65%\n- 3: 35 to 50%\n- 4: **under 35%**",
+  "sec": "Lung rejection and CLAD",
+  "src": "Thoracic 14; ISHLT 2019 via Kotecha 2020",
+  "tag": "classification"
+ },
+ {
+  "q": "How do BOS and RAS phenotypes of CLAD differ?",
+  "a": "Both: FEV1 fall **20% or more**.\n- **BOS**: FEV1/FVC under 0.7; TLC not ≤90% of baseline; no opacities (~70% of CLAD, Atlas draft)\n- **RAS**: TLC **90% of baseline or less**; persistent opacities (~30%)\n- Chronic rejection 22% at 2 years, 50% at 5, 77% at 10; BOS 8.5% at 1 year",
+  "sec": "Lung rejection and CLAD",
+  "src": "Thoracic 14; ISHLT 2019 via Kotecha 2020; ISHLT registry 2019; Atlas draft",
+  "tag": "classification"
+ },
+ {
+  "q": "What immunosuppression and prophylaxis are used after heart transplant?",
+  "a": "- Induction: basiliximab or ATG; just over half receive it; no survival difference\n- Maintenance: **tacrolimus + mycophenolate + tapering steroid**; statin within 2 weeks; aspirin\n- Prophylaxis: pip-taz and vancomycin 2–4 days; **valganciclovir 3 months** (longer if CMV positive)\n- Lung: induction in ~half; steroid, tacrolimus, mycophenolate; co-trimoxazole, antifungal, valganciclovir",
+  "sec": "Immunosuppression, sensitisation and outcomes",
+  "src": "Cardiac 15; TSRA ch. 74, ch. 21; ISHLT registry 2019",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the toxicities of calcineurin inhibitors?",
+  "a": "- Nephrotoxicity\n- Neurotoxicity\n- Hepatotoxicity\n- Hyperkalaemia\n- Gum hyperplasia",
+  "sec": "Immunosuppression, sensitisation and outcomes",
+  "src": "Cardiac 15; TSRA ch. 74",
+  "tag": "drug"
+ },
+ {
+  "q": "How is a highly sensitised heart transplant candidate defined and managed?",
+  "a": "- PRA **over 50%** (TSRA); ISHLT 2024: cPRA over 50% lowers chance of transplant; **over 80%** worst; PRA over 10% or DSA at transplant marks higher risk\n- Single-antigen bead MFI above ~**5,000** treated as potentially cytotoxic\n- Desensitisation: IVIG and plasmapheresis, rituximab, then bortezomib if cPRA not under 50%; 2a, B-NR when cPRA over 50%",
+  "sec": "Immunosuppression, sensitisation and outcomes",
+  "src": "Cardiac 15; TSRA ch. 74; ACC 2014; ISHLT 2024 candidate guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "What are median survival after heart and lung transplant, and the incidence of allograft vasculopathy?",
+  "a": "- Heart: median **12.5 years**; 14.8 if alive at 1 year\n- CAV: **7.7%** at 1 year, **29.0%** at 5, **46.8%** at 10 (TSRA older: 50% at 5 years)\n- Lung: median **6.7 years**; 8.9 if alive at 1 year (TSRA: 6 years, older era)",
+  "sec": "Immunosuppression, sensitisation and outcomes",
+  "src": "Cardiac 15; Thoracic 14; ISHLT registry 2019",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the INTERMACS profiles and which benefit from LVAD (ISHLT 2023).",
+  "a": "- **1**: critical cardiogenic shock (\"crash and burn\") – stabilise with temporary support first\n- **2**: progressive decline on inotropes\n- **3**: stable but inotrope-dependent\n- **4–7**: resting symptoms to exertion-limited\n- Profiles 1–3: survival benefit **I, A**; profile 4 may benefit **IIb, B**; 5–7 insufficient evidence (ROADMAP)\nDescriptions of 3–7 from FRCS Atlas draft, not checked.",
+  "sec": "LVAD candidacy and INTERMACS profiles",
+  "src": "Cardiac 15; ISHLT 2023; FRCS Atlas draft (profiles 3–7 not checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the indications and referral triggers for a durable LVAD?",
+  "a": "- NYHA IIIB–IV refractory, inotrope-dependent or on temporary MCS: **I, A**\n- **\"I NEED HELP\"**: IV inotropes; NYHA IIIB/IV or high NP; end-organ dysfunction; EF ≤35%; defibrillator shocks; hospitalisations over 1; oedema; low BP, high HR; GDMT intolerance\n- Older ACCF/AHA 2013: EF under 25%, class III–IV; peak VO2 under 14 or VE/VCO2 over 36",
+  "sec": "LVAD candidacy and INTERMACS profiles",
+  "src": "Cardiac 15; ISHLT 2023; ACCF/AHA 2013",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the contraindications and cautions for durable LVAD (ISHLT 2023)?",
+  "a": "- After acute MI: delay device at least **5 days** if possible (IIb, C)\n- Active cancer with life expectancy **under 2 years**: no DMCS (III, C)\n- Irreversible multiorgan failure; active pregnancy; active substance abuse; repeated non-adherence; no safe home or power (III, C)\n- Frailty (Fried) 3–5 frail; handgrip under 25% body weight frail (assess IIa, C)\n- Severe lung disease (FEV1/FVC under 0.7 and FEV1 under 50%) excluded from RCTs",
+  "sec": "LVAD candidacy and INTERMACS profiles",
+  "src": "Cardiac 15; ISHLT 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What concomitant valve procedures are recommended at LVAD implant?",
+  "a": "- More than mild **AR**: address, bioprosthetic AVR if needed (I, C)\n- **Mechanical aortic valve**: replace with bioprosthesis (I, B)\n- Close significant **interatrial shunt** (I, C)\n- Greater than moderate **TR**: repair or bioprosthetic replacement, ring 28 to 32 mm (IIb, B)",
+  "sec": "LVAD candidacy and INTERMACS profiles",
+  "src": "Cardiac 15; ISHLT 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is PAPi and how does it predict RV failure after LVAD?",
+  "a": "- PAPi = **(PA systolic − PA diastolic) / RA pressure**\n- Under **1.85 ± 0.1** associated with RHF; low PAPi predicts RVF (I, B)\n- Caveat: no single threshold; mean 1.3 to 1.8 reported in severe post-LVAD RHF",
+  "sec": "RV failure after LVAD: predictors and definitions",
+  "src": "Cardiac 15; Cardiac 17; ISHLT 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Which haemodynamic findings favour biventricular support at LVAD implant?",
+  "a": "(ISHLT 2023, after Shehab)\n- RVSWI under 0.30 mm Hg·L/m² (as printed)\n- RA **15 mmHg or more**\n- RA/PCWP **0.63 or more**\n- TPG 12 or more\n- RV dilatation/impairment score 3 or more\n- TR grade 3 or more",
+  "sec": "RV failure after LVAD: predictors and definitions",
+  "src": "Cardiac 15; ISHLT 2023, after Shehab",
+  "tag": "number"
+ },
+ {
+  "q": "What are the components of the EUROMACS RHF score, and other clinical risk factors for RV failure after LVAD?",
+  "a": "EUROMACS (C-index 0.70):\n- Severe RV dysfunction on echo\n- RA/PCWP **0.54 or more**\n- INTERMACS 1 to 3\n- 3 or more inotropes\n- Hb 10 g/dL or less\nClinical risk: chemotherapy cardiomyopathy, shock, VA-ECMO before LVAD, pre-implant PDE inhibitor",
+  "sec": "RV failure after LVAD: predictors and definitions",
+  "src": "Cardiac 15; ISHLT 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "How should you optimise the RV before LVAD and when should you suspect RVF in acute LV failure?",
+  "a": "- Suspect RVF: CI under 2.2 or cardiac power under 0.6 W plus CVP over 15, CVP/PCWP over 0.63 or PAPi under 1.85; TAPSE **under 14 mm**\n- Optimise: CVP **15 mmHg or less** before LVAD; elective RHC within 1 to 2 weeks",
+  "sec": "RV failure after LVAD: predictors and definitions",
+  "src": "Cardiac 15; ISHLT 2023 TF8",
+  "tag": "decision"
+ },
+ {
+  "q": "How is right heart failure after LVAD defined and timed?",
+  "a": "- **Early acute** (ARC): RVAD at same time as LVAD\n- **Early post-implant**: RVAD or ECMO within **30 days**, or failure to wean inotropes or inhaled vasodilators within **14 days**, or death from RVF\n- **Late**: after 30 days (older literature 14–90 days)\n- TF8: CVP over 18 with CI under 2.0, PCWP under 18, needing inotropes, NO or RVAD 14 days after LVAD\n- Frequency ~20% (TSRA); late RHF 8%, median 480 days",
+  "sec": "RV failure after LVAD: predictors and definitions",
+  "src": "Cardiac 15; ISHLT 2023; TSRA",
+  "tag": "classification"
+ },
+ {
+  "q": "What blood pressure targets are used after durable LVAD?",
+  "a": "- Early ICU: CI **over 2.2** and MAP **75 to 90** (I, C)\n- Long-term MAP 75 to 90: over 90 → more stroke and thrombosis; under 75 → more death and renal failure\n- Hypotension algorithm: MAP **under 60**\n- Older TSRA: keep mean above 65",
+  "sec": "Durable VAD: targets and complication thresholds",
+  "src": "Cardiac 15; Cardiac 17; ISHLT 2023; INTERMACS; TSRA",
+  "tag": "number"
+ },
+ {
+  "q": "How is a durable LVAD anticoagulated, and what did ARIES-HM3 show?",
+  "a": "- Warfarin to manufacturer INR range (I, B); INR **2.0 to 3.0** device-specific\n- Aspirin 81 to 325 mg may be added (I, C)\n- **DOACs not recommended**\n- ARIES-HM3 (589): VKA **without aspirin** non-inferior, fewer bleeds",
+  "sec": "Durable VAD: targets and complication thresholds",
+  "src": "Cardiac 15; ISHLT 2023; PBM 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "How are haemolysis and pump thrombosis recognised in LVAD patients, and what did MOMENTUM 3 show?",
+  "a": "- Haemolysis: LDH **over 2.5 × ULN** significant for HeartMate II (lower for centrifugal pumps)\n- Pump thrombosis: HMII and HVAD 5–6% at 1–2 years (trials), 7–12% at 1 year (registries); **rising power** = intrapump thrombus\n- MOMENTUM 3: HeartMate 3 gave **14.6%** absolute reduction in pump thrombosis, 15.4% fewer reoperations vs HMII",
+  "sec": "Durable VAD: targets and complication thresholds",
+  "src": "Cardiac 15; ISHLT 2023; TSRA",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the key numbers for GI bleeding and stroke on continuous-flow LVAD?",
+  "a": "- GI bleeding **18 to 26%** (15–30% in TF1); recurrence 30–40%; ACEI/ARB protective over 5 mg lisinopril equivalent\n- Stroke severity NIHSS: mild 0–5, moderate 6–14, severe 15+; disabling mRS 2+ at 30–90 days\n- Of early strokes **96% in first 30 days**; second peak 9 to 12 months",
+  "sec": "Durable VAD: targets and complication thresholds",
+  "src": "Cardiac 15; ISHLT 2023; MCS-ARC via ISHLT 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the driveline infection, survival and recovery numbers for durable LVAD?",
+  "a": "- No antibiotic prophylaxis beyond **48 h** (III, B); dressing daily, then 1–3 times weekly once healed\n- INTERMACS 2008–2017: 1-year survival **83%**, median over 5 years\n- Responder: LVIDd **6.0 cm or less** and LVEF **40% or more** (10–12%); explant 1–3%",
+  "sec": "Durable VAD: targets and complication thresholds",
+  "src": "Cardiac 15; ISHLT 2023",
+  "tag": "number"
+ }
+]

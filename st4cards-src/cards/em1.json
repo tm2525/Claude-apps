@@ -1,0 +1,562 @@
+[
+ {
+  "q": "What are plans A to D in the DAS 2025 difficult airway algorithm (UK local adaptation), with attempt limits?",
+  "a": "- Before induction: position, identify the CTM, preoxygenate (consider HFNO), capnography, full block\n- **A**: intubation, **videolaryngoscope first line**; max **3 attempts + 1 by expert**\n- **B**: second-generation SGA, max **3 attempts**\n- **C**: two-person facemask; if it works, postpone, reverse (sugammadex), wake\n- **D**: declare CICO, emergency front-of-neck airway",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "Thoracic 12; NHS Lanarkshire 2026 (based on DAS 2025); check against full DAS",
+  "tag": "guideline"
+ },
+ {
+  "q": "What kit and position are needed for scalpel-bougie-tube front-of-neck access?",
+  "a": "- **Size 10 scalpel** (vertical card also allows 20), angled-tip bougie, **6.0 cuffed tube**, 10 mL syringe, bag, suction\n- Blade must be **as wide as the tube**\n- Neck **fully extended**, pillow between shoulder blades; sniffing position unsuitable\n- Right-handed operator stands on the **patient's left**\n- Keep oxygenating from above; confirm full neuromuscular block",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "DAS 2025 CICO cards and Fig 6 (via summarising tool); DAS 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the anatomy of the cricothyroid membrane relevant to emergency access?",
+  "a": "- Height about **10.1 mm men, 9.3 mm women** (cadaver); under 8 mm high in 12% of women on US\n- **Cricothyroid artery** crossed the upper third in 7 of 9 cadavers: enter along the **upper border of the cricoid**\n- Anterior jugular veins off midline; thyroid isthmus over rings 2-3\n- Laryngeal handshake: hyoid, thyroid laminae, stabilise, index finger on membrane",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "DAS 2015; Fagan; Miyamoto 2021 (abstract); Vanner and Crawley 2023",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you perform the transverse stab ('stab, twist, bougie, tube') through a palpable cricothyroid membrane?",
+  "a": "- Stabilise larynx; scalpel perpendicular, **cutting edge towards you**, transverse stab\n- **Twist 90°** so sharp edge points to the feet; swap hands, pull gently towards you\n- Slide angled bougie along the blade, parallel to the floor, **10-15 cm**\n- Railroad lubricated **6.0 cuffed tube**, rotating; inflate, ventilate 100% O2\n- Confirm with **waveform capnography**",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "DAS 2025 transverse-stab card and Fig 6; DAS 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "When is a vertical incision used for eFONA, and how is it done?",
+  "a": "- **Default** if the membrane is impalpable or was not assessed; transverse stab only if palpable or marked beforehand\n- **8-10 cm vertical midline** incision, caudad to cephalad\n- Blunt finger dissection of strap muscles with both hands\n- Find membrane with non-dominant index finger, then transverse stab\n- Not working: extend, dissect further, reposition, change operator, smaller tube",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "DAS 2025 vertical-incision card; DAS 2015 scalpel-finger-bougie",
+  "tag": "technique"
+ },
+ {
+  "q": "What goes wrong in emergency front-of-neck access?",
+  "a": "- Excessive lateral traction, blade slipping out, scalpel not perpendicular, bougie vertical or too deep, failing to rotate the tube\n- Bougie hold-up **under 5 cm** suggests **pretracheal** placement\n- Narrow-bore cannulae: need high-pressure source, **barotrauma**, kink; surgical cric faster and more reliable\n- Early: bleeding, false tract, posterior wall perforation, pneumothorax; late: **subglottic stenosis**",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "DAS 2025 card; DAS 2015; Fagan",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the key DAS 2025 viva points on CICO, and how does the ENT atlas technique differ?",
+  "a": "- **65 recommendations**; priorities: continuous oxygenation, first-attempt success, capnography\n- Standardised eFONA uses a **vertical incision**; every team member must know it\n- Ultrasound **not for the emergency** itself\n- Afterwards: document, debrief, warn patient about pain, fever, crepitus (mediastinitis)\n- ENT atlas (Fagan): transverse incision, dilate, tube <7 mm ID",
+  "sec": "Can't intubate, can't oxygenate: front-of-neck access",
+  "src": "Thoracic 12; DAS 2025 abstract, BJA editorial, NYSORA; Fagan",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you approach a patient with a neck stoma in respiratory distress?",
+  "a": "- DOPE: **displacement, obstruction, patient, equipment**\n- First question: **tracheostomy** (upper airway patent, **green** bedhead sign) or **laryngectomy** (no upper airway, **red**)\n- Unsure: oxygen to **face and stoma**",
+  "sec": "Blocked or displaced tracheostomy; the laryngectomy patient",
+  "src": "Thoracic 12; NTSP; ICS/FICM 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NTSP steps for a blocked or displaced tracheostomy?",
+  "a": "1. Call anaesthetist and ENT\n2. High-flow O2 to **face and stoma**; look, listen, feel; capnography\n3. Remove speaking valve/cap and **inner tube**\n4. Pass a **suction catheter**: passes = patent\n5. Does not pass: **deflate the cuff**\n6. Still not improving: **remove the tube**\n7. No pulse: CPR",
+  "sec": "Blocked or displaced tracheostomy; the laryngectomy patient",
+  "src": "Thoracic 12; NTSP green algorithm via posters and LITFL",
+  "tag": "technique"
+ },
+ {
+  "q": "After removing a blocked tracheostomy tube, how do you oxygenate the patient?",
+  "a": "- Primary: by mouth with **stoma covered** (bag-mask, adjuncts, SGA), or via stoma (**paediatric facemask or LMA** on stoma)\n- Secondary: **oral intubation with cuff beyond the stoma**; or intubate stoma with small trach tube or **6.0 cuffed tube over bougie**/exchange catheter/fibrescope\n- Last: surgical airway **below the stoma**",
+  "sec": "Blocked or displaced tracheostomy; the laryngectomy patient",
+  "src": "Thoracic 12; NTSP; LITFL 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage airway compromise in a laryngectomy patient?",
+  "a": "- Oxygen and assessment **at the stoma**\n- Remove stoma cover or tube; **leave a tracheo-oesophageal speech valve** in place\n- Most stomas have **no tube**\n- Ventilate stoma with paediatric mask or LMA; intubate stoma with small tube\n- **Face, mouth and oral intubation are useless**: no connection between mouth and lungs",
+  "sec": "Blocked or displaced tracheostomy; the laryngectomy patient",
+  "src": "Thoracic 12; NTSP red algorithm; LITFL 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "How should a displaced fresh tracheostomy be managed?",
+  "a": "- TSRA Primer: tube out **under 14 days** or unstable: **reintubate through the mouth**\n- LITFL: percutaneous stoma **under 10 days**: tract recoils, do not re-enter blind\n- Both say **go from above**\n- Blind re-insertion: false passage (paratracheal/oesophageal), trauma\n- Blocked tube in arrest after cardiac surgery: remove it, bag-valve-mask",
+  "sec": "Blocked or displaced tracheostomy; the laryngectomy patient",
+  "src": "Cardiac 13 TSRA Primer; Thoracic 12 LITFL; Cardiac 17 STS 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you recognise a tracheo-innominate fistula?",
+  "a": "- Any **sentinel bleed** after low tracheostomy or tracheal surgery is TIF until bronchoscopy shows otherwise\n- A large bleed from a mature stoma is a fistula until proved otherwise\n- Typically **1-3 weeks** after tracheostomy (Atlas, unchecked)\n- Mechanism: low tracheostomy; tube tip or high-pressure cuff erodes the artery\n- Distinguish from granulation: bronchoscopy with temporary tube removal",
+  "sec": "Tracheo-innominate fistula bleeding",
+  "src": "Thoracic 12; TSRA ch. 40; Cardiac 13 TSRA Primer; Atlas timing unchecked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the first steps for massive bleeding from a tracheo-innominate fistula?",
+  "a": "1. **Overinflate the cuff** (no set volume) and aspirate\n2. Fails: **finger through the stoma** into the pretracheal space, press artery forward against manubrium/sternum (**Utley**); keep pressure until theatre\n3. Airway from above: cuffed oral tube below stoma, above carina\n4. Massive transfusion; theatre with bypass on standby\n- Control: stoma pressure **80%**, finger **90%** (ACEP Now)",
+  "sec": "Tracheo-innominate fistula bleeding",
+  "src": "Thoracic 12; TSRA ch. 40; ACEP Now 2024; StatPearls",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the definitive operation for tracheo-innominate fistula?",
+  "a": "- Sternotomy (or collar + partial sternotomy)\n- StatPearls: **ligate and divide** (ligation without division can re-fistulise); buttress stump; **muscle flap** (pectoralis major) over trachea; grafts not standard (infection)\n- TSRA: resect and reconstruct, anatomic or extra-anatomic; healthy tissue over suture lines\n- Vein graft only if **EEG changes on clamping**\n- Unfit: stent graft, balloon or coils as bridge",
+  "sec": "Tracheo-innominate fistula bleeding",
+  "src": "TSRA ch. 40; Tapias and Mathisen 2018; StatPearls",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key numbers for tracheo-innominate fistula?",
+  "a": "- Under **1%** of tracheostomies; about **70% within 3 weeks**\n- Sentinel bleed up to **30%**, 24-48 h before (ACEP: 35-50%; onset 3 days-6 weeks)\n- Perioperative mortality **over 50%**; neuro events up to 10% after ligation\n- After tracheal resection: 2 of 901 (0.2%)\n- Innominate crosses rings **6-9**; tracheostomy below ring 3 raises risk; cuff **<20 mmHg**",
+  "sec": "Tracheo-innominate fistula bleeding",
+  "src": "StatPearls; ACEP Now; MGH series; StatPearls (innominate crossing)",
+  "tag": "number"
+ },
+ {
+  "q": "How is tracheo-innominate fistula prevented at tracheal resection, and where does it sit among indications for surgery in haemoptysis?",
+  "a": "- **Do not dissect behind the artery**; interpose tissue\n- One of only **three** reasons to operate during active haemoptysis (with trauma and PA rupture)\n- Small early bleeds round a new stoma: pressure",
+  "sec": "Tracheo-innominate fistula bleeding",
+  "src": "Thoracic 9; Tapias and Mathisen 2018; TSRA ch. 22",
+  "tag": "viva"
+ },
+ {
+  "q": "How is massive haemoptysis defined, and where does the blood come from?",
+  "a": "- About **150 mL in 24 h** or **over 100 mL an hour**; asphyxia risk matters more than volume\n- Atlas: 100-600 mL in 24 h (unchecked)\n- Source: **bronchial arteries 90%**; PA 5%; non-bronchial systemic 5%\n- Causes: cancer, bronchiectasis, TB, abscess, aspergilloma",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22; Atlas unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "What are the first steps in managing massive haemoptysis?",
+  "a": "1. **Bleeding side down** (known pathology guides side)\n2. **Large single-lumen tube** that takes a bronchoscope; isolate with blocker or DLT if continuing\n3. Resuscitate; reverse anticoagulants/antiplatelets (desmopressin in uraemia)\n4. Early flexible bronchoscopy; rigid for suction and clot\n5. Iced saline, topical adrenaline, balloon blockade **24-48 h**\n6. CT when stable",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22",
+  "tag": "technique"
+ },
+ {
+  "q": "After initial control of massive haemoptysis, what definitive treatment follows, and when do you operate during bleeding?",
+  "a": "- **Bronchial artery embolisation without delay**, even if no source seen; controls 80-90% (Atlas, unchecked)\n- **Planned resection** (usually lobectomy) after control: re-bleeding common\n- Operate during bleeding only for **trauma, PA rupture, tracheo-innominate fistula** (Atlas adds failed BAE, Rasmussen)\n- Mortality: emergency surgery about **34%** vs planned **4%**",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22; Atlas unchecked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the relative contraindications to surgery for haemoptysis, and what is a bronchovascular fistula?",
+  "a": "- Relative contraindications: **active TB**, severe underlying lung disease; complications BPF and empyema\n- After sleeve resection or upper lobectomy, a sentinel bleed may be a **bronchovascular fistula**: about **2%** after sleeve, mean 4 weeks, mortality near **100%**; ~10% reach surgery (proximal control, completion pneumonectomy)",
+  "sec": "Massive haemoptysis",
+  "src": "Thoracic 17; TSRA ch. 22; Wallwork and Belcher 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the three ways to isolate the good lung in massive haemoptysis, and their drawbacks?",
+  "a": "- Tube **8.5-9 mm men, 8.0-8.5 women**\n- **Selective intubation** of good main bronchus: on the right may block RUL; loses access to bleeding lung\n- **Bronchial blocker** in bleeding bronchus (Arndt, Cohen, EZ, Uniblocker): leave **1-2 mm** spare; 8.0 tube + 7 Fr blocker needs scope <5 mm\n- **DLT**: lumens too small for therapeutic bronchoscopy; failed in **36%** in less experienced hands",
+  "sec": "Massive haemoptysis",
+  "src": "Charya J Thorac Dis 2021; TSRA ch. 22",
+  "tag": "technique"
+ },
+ {
+  "q": "What temporising measures are used via the bronchoscope in haemoptysis, and what are the blocker hazards?",
+  "a": "- **Iced saline at 4°C** in 50 mL aliquots (stopped after mean 500 mL)\n- Dilute adrenaline, max about **0.6 mg**\n- Tranexamic acid lacks Cochrane support\n- Deflate blocker at intervals; sudden ventilation fall + rising peak pressure = **balloon migrated into trachea**: deflate and withdraw\n- Left blocker hard to place (angle); right hard to seat (early RUL)",
+  "sec": "Massive haemoptysis",
+  "src": "Charya J Thorac Dis 2021; Son 2019 case report",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the immediate drill for an airway fire in theatre?",
+  "a": "1. Call for help, tell team; fire alarm; **CO2 extinguisher**\n2. **Stop laser or diathermy**\n3. **Stop ventilation and fresh gas**\n4. **Remove the tube** if on fire\n5. Remove flammable material\n6. **Flood airway with 0.9% saline**\nThen: re-ventilate, minimise O2, no N2O; bronchoscopy; re-intubate; consider ICU; keep devices, report to **MHRA**",
+  "sec": "Airway fire in theatre",
+  "src": "Association of Anaesthetists QRH 3-7 (2018)",
+  "tag": "technique"
+ },
+ {
+  "q": "What oxygen limits reduce airway fire risk, and which conflict exists between sources?",
+  "a": "- Nd:YAG laser: FiO2 **under 30%** (TSRA ch. 3)\n- Laser, diathermy, argon plasma: FiO2 and ETO2 **under 40%** (de Lima)\n- Open tracheostomy diathermy: O2 **under 50%** (TSRA Primer)\n- Quote the **lowest for laser**\n- **No nitrous oxide**; fresh gas **>5 L/min** to drop FiO2; no gauze in oropharynx",
+  "sec": "Airway fire in theatre",
+  "src": "Thoracic 12; TSRA ch. 3; de Lima 2018; Tandon 2020; TSRA Primer",
+  "tag": "number"
+ },
+ {
+  "q": "Which airway tools carry no fire risk, and what other hazard does argon plasma carry?",
+  "a": "- No fire risk: **microdebrider, cryotherapy**\n- At risk: laser, electrocautery, argon plasma; diathermy at open tracheostomy\n- Argon plasma also risks **gas embolism**",
+  "sec": "Airway fire in theatre",
+  "src": "Thoracic 12; TSRA ch. 3",
+  "tag": "complication"
+ },
+ {
+  "q": "How is cross-field ventilation performed during carinal or tracheal resection?",
+  "a": "1. Sterile armoured tube, connector, circuit on the table first\n2. Traction sutures in distal bronchus, then divide; anaesthetist withdraws oral tube into proximal trachea\n3. **Intubate distal airway across the field** (left main in carinal resection)\n4. Shunt hypoxia: **clamp the PA** of the unventilated lung\n5. Sutures around the tube, brief apnoea\n6. Back wall tied: remove cross-field tube, advance oral tube under vision",
+  "sec": "Airway loss during tracheal or carinal surgery",
+  "src": "Thoracic 2 (from memory); Thoracic 12; ST4 course slide 150",
+  "tag": "technique"
+ },
+ {
+  "q": "What alternatives to cross-field intubation exist during airway reconstruction, and their drawbacks?",
+  "a": "- **High-frequency jet**: clear field; blood blown distally, CO2 retention, barotrauma\n- **Intermittent apnoea**: short runs only\n- **VV ECMO**: complex reconstruction, single lung, poor reserve; cannulation, anticoagulation (can be low)\n- **CPB**: rare, tumour involving heart/great vessels; full heparin, lung injury",
+  "sec": "Airway loss during tracheal or carinal surgery",
+  "src": "Thoracic 2 (confirmed 17 Nov 2026 vs CTSNet and ECMO review)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the hazards and viva points of cross-field ventilation?",
+  "a": "- Tube crowds the field; surgeon and anaesthetist must work in step; mucosal trauma; brief ventilation pauses\n- Course allows standard or DLT at start; Thoracic 2 prefers long single-lumen tube\n- Lower tracheal transection in trauma: same method via right anterolateral or clamshell\n- **Extubate in theatre**: positive pressure stresses the suture line",
+  "sec": "Airway loss during tracheal or carinal surgery",
+  "src": "Thoracic 12; ST4 slide 150; Thoracic 15 TSRA ch. 115; Tapias and Mathisen 2018",
+  "tag": "viva"
+ },
+ {
+  "q": "How does a post-pneumonectomy bronchopleural fistula present?",
+  "a": "- Productive cough or fever with a **fall in the air-fluid level**\n- Atlas viva: day 8 after right pneumonectomy, 300 mL brownish-pink fluid coughed, hypoxia, level down 4 cm\n- Early: persistent air leak, progressive surgical emphysema, respiratory insufficiency\n- Atlas: fall **>1.5-2 cm** or new air (unchecked)\n- Danger: **aspiration into the remaining lung**",
+  "sec": "Post-pneumonectomy stump dehiscence with airway flooding",
+  "src": "Thoracic 17; TSRA ch. 13; Atlas threshold unchecked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the first steps when a pneumonectomy stump dehisces and floods the airway?",
+  "a": "1. **Operated side down**, head up, at once\n2. High-flow oxygen\n3. **Chest drain into the space**, with operated side still down\n4. Culture fluid, then broad-spectrum antibiotics\n5. **Bronchoscopy** to confirm and size the fistula\n6. If ventilated: lower airway pressures",
+  "sec": "Post-pneumonectomy stump dehiscence with airway flooding",
+  "src": "Thoracic 17; TSRA ch. 13; Wallwork and Belcher; Mazzella 2024; Jain 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "How is post-pneumonectomy BPF managed by timing?",
+  "a": "- **Early (<2 weeks)**, technical: re-thoracotomy, debride, re-close stump, cover with serratus, intercostal, pericardium or omentum; open window\n- **Late**: do not re-dissect hilum; **open window (Eloesser/Clagett)**; **trans-sternal transpericardial** approach to stump\n- Too ill, small: drain + bronchoscopic glue/coils/stent (high failure)\n- When clean: obliterate space (muscle, omentum, thoracoplasty)",
+  "sec": "Post-pneumonectomy stump dehiscence with airway flooding",
+  "src": "Thoracic 17; TSRA ch. 13",
+  "tag": "technique"
+ },
+ {
+  "q": "How common is post-pneumonectomy BPF, why is it commoner on the right, and what must it be distinguished from?",
+  "a": "- **1-5%** for cancer, up to **10%** for infection; mortality **30-50%**\n- Right: **one bronchial artery**, long stump exposed; left retracts under arch\n- Empyema after pneumonectomy has a fistula in **80%**\n- Differentials: post-pneumonectomy pulmonary oedema (<72 h, mortality **60-90%**); **cardiac herniation** (operated side up, straight to theatre)",
+  "sec": "Post-pneumonectomy stump dehiscence with airway flooding",
+  "src": "Thoracic 17; TSRA ch. 13; Wallwork and Belcher 2021",
+  "tag": "number"
+ },
+ {
+  "q": "How do you manage major bleeding at mediastinoscopy?",
+  "a": "- Major bleeding **0.1-0.6%**; MSKCC 14 of 3,391 (0.4%) explored\n1. **Pack through the scope and wait**; no blind diathermy\n2. Haemostatic agents and patience\n3. Open the sternotomy set\n- Packing controlled initial bleeding in **13 of 14 (93%)**",
+  "sec": "Bleeding at mediastinoscopy",
+  "src": "TSRA ch. 42; Park 2003 (abstract); Thoracic 10 TSRA Primer",
+  "tag": "technique"
+ },
+ {
+  "q": "Which vessels bleed at mediastinoscopy, at which stations, and what is the approach for each?",
+  "a": "- **Azygos (4R)**: commonest; pack, **right thoracotomy** if persists\n- Innominate artery: finger pressure and sternotomy\n- **Right PA (7)**: pack, emergency sternotomy with bypass available\n- Right bronchial artery (7): pack\n- Park 2003: sternotomy commonest first approach (8 of 14); conflict with Primer on azygos",
+  "sec": "Bleeding at mediastinoscopy",
+  "src": "Thoracic 10 TSRA Primer; TSRA ch. 42; Park 2003",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is bleeding prevented at mediastinoscopy, and what other injuries and risks apply?",
+  "a": "- Dissect node free before biting; confirm it is a node; **diathermy sparingly on the left** (recurrent nerve at **4L**)\n- Needs GA in theatre with a surgeon able to open the chest\n- Morbidity **1.5-3%**, mortality **under 0.1%**\n- Other: oesophagus near 7, pneumothorax, airway injury, air embolism",
+  "sec": "Bleeding at mediastinoscopy",
+  "src": "Thoracic 10; TSRA ch. 3, 5, 42",
+  "tag": "complication"
+ },
+ {
+  "q": "How does central airway stenosis present, and at what lumen size do symptoms appear?",
+  "a": "- Noisy breathing, tachypnoea, accessory muscles; often mislabelled **adult-onset asthma**\n- Voice change or stridor: glottic/subglottic disease; hoarseness with tumour: nerve or nodal involvement\n- Symptoms at lumen about **5 mm** (Atlas: rest stridor <5-6 mm, >70% obstruction, unchecked)\n- Causes: post-intubation (A-shaped stomal, **O-shaped cuff**), tumour, injury, stent, aneurysm, goitre, mediastinal mass",
+  "sec": "Acute stridor and the obstructed airway",
+  "src": "Thoracic 12; TSRA ch. 40; Atlas unchecked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the first steps in acute stridor from central airway obstruction?",
+  "a": "1. Oxygen, senior help; identify the setting\n2. Buy time: **steroids, nebulised adrenaline, heliox**\n3. If stable: **CT with coronal and sagittal reconstructions** (extent, subglottic space)\n4. Theatre: **flexible then rigid bronchoscopy** with a **tracheostomy set open** (scope can occlude a critical stenosis)\n- Then dilate/core out; resection when fit; tracheostomy **through the stenosis** in benign disease",
+  "sec": "Acute stridor and the obstructed airway",
+  "src": "Thoracic 12; TSRA ch. 40",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you manage stridor from an anterior mediastinal mass, post-goitre haematoma, oesophageal stent and post-pneumonectomy syndrome?",
+  "a": "- Anterior mediastinal mass: **keep spontaneous ventilation**, no relaxants, rigid bronchoscope and **bypass ready**\n- Neck haematoma after retrosternal goitre: about **4.2%**, mostly within **8 h**; re-explore if expanding\n- Mid-oesophageal stent compressing trachea: ready to intubate and remove stent\n- Late stridor after right pneumonectomy: main bronchus compressed; **reposition the mediastinum**",
+  "sec": "Acute stridor and the obstructed airway",
+  "src": "Thoracic day; Thoracic 19 StatPearls; Thoracic 18 TSRA ch. 37; Thoracic 17 TSRA ch. 13",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pitfalls in managing benign airway obstruction?",
+  "a": "- Benign obstruction is **rarely a true emergency**\n- Flow-volume loops show fixed obstruction but **must not be used to exclude it**\n- **No permanent metal stent** in an operable benign stenosis\n- Heliox dose and mix: no source found",
+  "sec": "Acute stridor and the obstructed airway",
+  "src": "Thoracic 12; TSRA ch. 40; Hattab 2024; Atlas",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you secure the airway in malignant central airway obstruction?",
+  "a": "- Central airways: subglottis, trachea, main bronchi, bronchus intermedius; intraluminal, extrinsic or mixed\n1. Oxygen, steroids, nebulised adrenaline, heliox\n2. Theatre; GA or deep sedation\n3. **Rigid bronchoscope** secures and ventilates; largest scope (**6-9 mm**)\n4. Ventilation: insufflation, jet or spontaneous; **TIVA**",
+  "sec": "Central airway obstruction by tumour",
+  "src": "Thoracic 12; TSRA ch. 40, ch. 3; CHEST 2025 (abstract); de Lima 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "Which debulking methods work immediately in central airway obstruction, and which do not?",
+  "a": "Work now:\n- **Rigid core-out** (rotate bevel 90-180°), balloon, **Nd:YAG laser**, electrocautery, argon plasma, microdebrider, stent\nNot for emergencies:\n- **Cryotherapy** (weeks), **PDT**, **brachytherapy**: contraindicated when airway critical",
+  "sec": "Central airway obstruction by tumour",
+  "src": "Thoracic 12; TSRA ch. 3",
+  "tag": "decision"
+ },
+ {
+  "q": "When are airway stents used in malignant obstruction, how are they sized, and what are the complications?",
+  "a": "- For **extrinsic compression**, loss of wall support after debulking, or **fistula**; **Y-stent** for carina\n- CHEST 2025: if other treatments failed (conditional, very low)\n- Size **1-2 mm larger** than largest balloon; **5-10 mm** beyond disease (metal), **10-15 mm** (silicone)\n- Complications: mucus plugging **4-27%**, granulation 4-10%, migration 3-10%",
+  "sec": "Central airway obstruction by tumour",
+  "src": "Thoracic 12; ST4 slides 296-299; Tandon 2020; CHEST 2025 abstract",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the AQuIRE registry show, and what are the jet ventilation pitfalls near a tight stenosis?",
+  "a": "- AQuIRE: airway opened in **93%**, breathlessness better in **48%**\n- Jet near tight stenosis traps gas: driving pressure about **1.5 bar**; keep expiratory path open\n- Therapeutic bronchoscopy is an adjunct to systemic therapy and/or RT",
+  "sec": "Central airway obstruction by tumour",
+  "src": "Thoracic 12; Tandon 2020; de Lima 2018; CHEST 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How is a rigid bronchoscope inserted?",
+  "a": "- Shoulders above the table break; tooth guard; thumb protects lips\n- Enter **vertical, bevel up**, past tongue; lower towards parallel\n- Lift epiglottis; **rotate barrel 90°** so bevel parts the cords\n- In upper trachea return to original position (Tandon: further 90°)\n- For left airways: scope at **right corner of mouth**, head turned right\n- Barrels: tracheal 33 cm, bronchial 43 cm with side holes",
+  "sec": "Central airway obstruction by tumour",
+  "src": "TSRA ch. 3; Tandon 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How are rigid core-out and balloon dilatation performed, and what are the risks?",
+  "a": "- Core-out: bevel rotated **90-180°** shears tumour; lateral pressure on stalk for haemostasis; large forceps\n- Balloons: smallest first, **1 mm steps**, ≥5 mm beyond stenosis each side; **~1 min malignant, 2 min benign**\n- Risks: mucosal tears, haemoptysis, obstruction\n- Main absolute contraindication: **unstable cervical spine**\n- Complications ~18% with spontaneous assisted ventilation",
+  "sec": "Central airway obstruction by tumour",
+  "src": "Tandon 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How does an inhaled foreign body present in adults, and how is it found?",
+  "a": "- Cough **64.9%**, haemoptysis 40.3%, wheeze 35.1%, fever 28.1%; mild non-specific symptoms delay diagnosis\n- **Right bronchus** 45 of 57\n- Chest film normal in **14 of 57**; CT more sensitive for radiolucent objects\n- Organic material and long dwell: more granulation, pneumonia (28.1%), collapse",
+  "sec": "Inhaled foreign body",
+  "src": "Ma 2020 BMC Surg (57 adults)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you choose between flexible and rigid bronchoscopy for an inhaled foreign body in an adult?",
+  "a": "- Stable: **flexible first**, rigid/thoracotomy as backup\n- Ma 2020: flexible removed **42 of 57 (73.7%)**; dental prostheses only 3 of 14; rigid after failure 13 of 15; thoracotomy 2\n- **Rigid first**: respiratory failure, dental prosthesis/hard object, children, failed flexible, long dwell\n- Pooled flexible success **89.6%** (Sehgal)",
+  "sec": "Inhaled foreign body",
+  "src": "Ma 2020; Bajaj 2021; Sehgal cited by Bajaj",
+  "tag": "decision"
+ },
+ {
+  "q": "What tools and techniques are used for rigid removal of an inhaled foreign body?",
+  "a": "- Deep sedation; keep **spontaneous ventilation** if large object partly obstructs trachea\n- Forceps, baskets, **Fogarty** (1-3 mL saline beyond object, pull back), **cryoprobe** (N2O below -40°C, or CO2)\n- Large objects may come out **en bloc with the tube**\n- Survey for residual fragments\n- Complications: bleeding, asphyxiation, cord or wall trauma",
+  "sec": "Inhaled foreign body",
+  "src": "Bajaj J Thorac Dis 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "How do tracheobronchial injuries present, and where do blunt tears lie?",
+  "a": "- Lung that **will not re-expand** after a drain, large continuous leak, stridor, extensive surgical/mediastinal air\n- **Inability to ventilate after intubation** = first sign of major injury\n- Blunt: above thoracic inlet or **within 2 cm of carina** (TSRA); Atlas >80% within **2.5 cm**, right main more often, 'fallen lung' sign\n- Penetrating: anywhere",
+  "sec": "Tracheobronchial injury: blunt and penetrating",
+  "src": "Thoracic 15; TSRA ch. 115; Atlas unchecked",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the airway secured in a major tracheobronchial injury?",
+  "a": "1. Treat tension without waiting for CT; agree plan with senior anaesthetic and thoracic staff\n2. **Intubate over a bronchoscope**: tube past injury into distal trachea or opposite main bronchus\n3. Divided cervical trachea: retrieve distal end through neck with hooks and intubate directly\n4. **No blind repeated instrumentation**\n5. Flexible bronchoscopy for extensive subcutaneous/mediastinal air on CT",
+  "sec": "Tracheobronchial injury: blunt and penetrating",
+  "src": "Thoracic 15; TSRA ch. 115; Thoracic 7",
+  "tag": "technique"
+ },
+ {
+  "q": "What surgical approach and repair technique are used for tracheobronchial injury?",
+  "a": "- Cervical: neck incision\n- Lower trachea, carina, right bronchus: **right thoracotomy** or clamshell, divide azygos, cross-field\n- Distal left main: **left thoracotomy**\n- Debride; mobilise only **anteriorly or between trachea and oesophagus** (keep lateral blood supply)\n- Interrupted absorbable sutures, no tension; vascularised flap; NG tube; bronchoscopy at **1 week**",
+  "sec": "Tracheobronchial injury: blunt and penetrating",
+  "src": "Thoracic 15; TSRA ch. 115; Atlas",
+  "tag": "technique"
+ },
+ {
+  "q": "Which tracheobronchial injuries can be managed non-operatively, and what associated injuries must be sought?",
+  "a": "- Non-operative (Atlas): membranous tear **under 2 cm**, little leak, lung expanded, no oesophageal injury\n- Repair (Atlas): over **one third** circumference, full-thickness cartilaginous rupture, lung unexpanded, oesophageal injury\n- Look for **oesophageal injury**: contrast swallow then CT\n- **1st/2nd rib fractures** = high energy: great vessel and aerodigestive injury",
+  "sec": "Tracheobronchial injury: blunt and penetrating",
+  "src": "Atlas unchecked; Thoracic 15; TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is iatrogenic tracheal tear after intubation, and how does it present?",
+  "a": "- **0.005%** of intubations overall; **0.5-1%** with DLTs; up to **15%** of emergency intubations\n- Surgical/mediastinal emphysema, pneumothorax, breathlessness, haemoptysis\n- In theatre: unexplained leak, blood in tube, cuff seen in field\n- Risks: repeated forced attempts, stylet beyond tube tip, inexperience, age, **female**, COPD",
+  "sec": "Iatrogenic tracheal tear after intubation",
+  "src": "Cardillo Front Surg 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What are the first steps for a post-intubation tracheal tear?",
+  "a": "1. Refer promptly to thoracic surgery\n2. If not in severe distress: **keep spontaneous breathing** (PPV, tube or cuff can extend the tear)\n3. Suppress cough; antibiotics against mediastinitis\n4. **Bronchoscopy within 48 h** (site, length, depth); CT chest\n5. If ventilation unavoidable: cuff beyond tear over a bronchoscope (principle from trauma; not in Cardillo)",
+  "sec": "Iatrogenic tracheal tear after intubation",
+  "src": "Cardillo Front Surg 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "How does the Cardillo classification guide treatment of post-intubation tracheal tears?",
+  "a": "Treat by **depth, not length**:\n- **I**: mucosa/submucosa, no emphysema: conservative ± fibrin sealant\n- **II**: full thickness + emphysema, no oesophageal injury: conservative\n- **IIIA**: herniation of oesophagus/mediastinal tissue: conservative only if breathing adequate; surgery if unstable\n- **IIIB**: oesophageal injury or mediastinitis: **emergency surgery**\n- **IV**: loss of substance/fractured rings: emergency resection",
+  "sec": "Iatrogenic tracheal tear after intubation",
+  "src": "Cardillo Front Surg 2022; Atlas unchecked",
+  "tag": "classification"
+ },
+ {
+  "q": "How are post-intubation tracheal tears repaired when surgery is needed, and what were Cardillo's results?",
+  "a": "- Thoracotomy, VATS or cervicotomy\n- **Running suture membranous**, interrupted for cartilage\n- Level IV: resect two rings, anastomosis, **muscle flap** between trachea and oesophagus\n- ECMO as bridge (IIIB, IV); stents unreliable\n- Series of 62: **55 conservative**, 7 operated, **no deaths**\n- Older practice: conservative if <3 cm (Atlas <2 cm)",
+  "sec": "Iatrogenic tracheal tear after intubation",
+  "src": "Cardillo Front Surg 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the stepwise approach to hypoxia during one-lung ventilation (BJA Education 2018)?",
+  "a": "Aim SpO2 **90% or more**:\n1. **FiO2 1.0** (not after bleomycin)\n2. Recheck tube/blocker position (fibreoptic)\n3. Optimise cardiac output\n4. Recruitment of ventilated lung\n5. Adjust **PEEP** to ventilated lung\n6. O2 insufflation then **CPAP 1-5 cmH2O** to non-ventilated lung\n7. Intermittent reinflation\n8. Surgeon **clamps the PA**\nSudden severe desaturation: back to **two-lung ventilation**",
+  "sec": "Hypoxia on one-lung ventilation and double-lumen tube malposition",
+  "src": "Ashok and Francis BJA Educ 2018; Thoracic 7 Atlas (unchecked)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the viva points on shunt, volatiles and ventilating pressures during one-lung ventilation?",
+  "a": "- HPV diverts about **40-50%** of collapsed lung's flow (Atlas, unchecked)\n- Volatiles at **1 MAC or less** do not differ meaningfully from IV anaesthesia\n- Peak pressure **not more than 35 cmH2O**: tension pneumothorax in dependent lung, esp. emphysema\n- DLT: more stable, more airway injury; **blocker for difficult airway**",
+  "sec": "Hypoxia on one-lung ventilation and double-lumen tube malposition",
+  "src": "Ashok and Francis 2018; Thoracic 7 ERAS/ESTS 2019; Atlas unchecked",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you choose and size a double-lumen tube?",
+  "a": "- **Left-sided** for most; **right-sided** for left pneumonectomy, left lung transplant, or distorted left main (aneurysm, tumour)\n- Right main shorter, straighter, wider; RUL arises close to origin\n- Sizes 35-41 Fr (Fr = OD mm x 3): **37 average woman, 39 average man**; CT of left main most accurate\n- Depth at teeth about **12 + height/10 cm** (170 cm → ~29 cm)",
+  "sec": "Hypoxia on one-lung ventilation and double-lumen tube malposition",
+  "src": "Ashok and Francis BJA Educ 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you insert and check a double-lumen tube?",
+  "a": "- Stylet in bronchial lumen; past cords, remove stylet, **rotate 90°** to side, advance to resistance\n- Tracheal cuff: least volume to seal; **bronchial cuff 1-3 mL**\n- **Clamp test**: both sides; clamp tracheal limb + bronchial cuff = one side only; release\n- Fibreoptic: left tube - blue cuff a thin crest in left main, **not herniating over carina**; right tube - **Murphy eye on RUL bronchus**\n- Recheck after positioning",
+  "sec": "Hypoxia on one-lung ventilation and double-lumen tube malposition",
+  "src": "Ashok and Francis BJA Educ 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "What causes double-lumen tube malposition, and how do blockers compare?",
+  "a": "- Malposition is the **commonest problem**: overinflated bronchial cuff, **neck flexion/extension** on positioning, surgical traction on bronchus\n- Oversized: airway trauma; undersized: migrates distally\n- Blockers (coaxial or independent): **displace more often**, always need a fibreoptic scope",
+  "sec": "Hypoxia on one-lung ventilation and double-lumen tube malposition",
+  "src": "Ashok and Francis BJA Educ 2018",
+  "tag": "complication"
+ },
+ {
+  "q": "Who is at high risk of post-extubation stridor, and what mimics should be considered?",
+  "a": "- Traumatic intubation, intubation **over 6 days**, large tube, **female**, reintubation after unplanned extubation\n- Mimics: laryngospasm, foreign body, anaphylaxis, **vocal cord paralysis**\n- Stridor **3-6 weeks** after extubation: cuff stenosis",
+  "sec": "Post-extubation stridor",
+  "src": "Thoracic 12; ATS/CHEST 2017; QRH 3-6",
+  "tag": "decision"
+ },
+ {
+  "q": "How is stridor after tracheal resection managed?",
+  "a": "- Laryngeal oedema: **head up, voice rest, steroids 24-48 h**, diuresis, nebulised adrenaline, heliox\n- Failing: reintubate early with **small uncuffed tube**, steroids, fluid restriction, retry in theatre after a few days\n- Fails again: **tracheostomy two rings below the anastomosis**\n- Stridor days-weeks later: **anastomotic separation or granulation** until bronchoscopy shows otherwise; secure in theatre, not CT\n- Bilateral RLN palsy: tracheostomy",
+  "sec": "Post-extubation stridor",
+  "src": "Thoracic 9 Tapias and Mathisen 2018; Thoracic 12 TSRA ch. 40",
+  "tag": "technique"
+ },
+ {
+  "q": "What does ATS/CHEST 2017 recommend about the cuff leak test?",
+  "a": "- For adults meeting extubation criteria at **high risk** of stridor (conditional, very low)\n- Failed: no single threshold (leak **<10-24% of VT**, or 88-283 mL)\n- Then **systemic steroids ≥4 h before extubation**; no need to retest (conditional, moderate)\n- Sensitivity **0.56**, specificity **0.92**: a passed test misses almost half\n- Steroids after failure: reintubation **5.8% vs 17.0%**; stridor 10.8% vs 31.9%",
+  "sec": "Post-extubation stridor",
+  "src": "Thoracic 12; ATS/CHEST 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the drill for laryngospasm under anaesthesia?",
+  "a": "1. Call for help\n2. **Jaw thrust**; stop stimulation\n3. Remove airway devices, suction blood/vomit\n4. **CPAP with 100% O2** by facemask (avoid stomach inflation); oral/nasal airway\n5. Persists: **deepen anaesthesia**, give neuromuscular blocker\n6. Consider intubation if recurrence likely\nThen: NG tube; support for aspiration or **negative-pressure pulmonary oedema**",
+  "sec": "Laryngospasm",
+  "src": "Association of Anaesthetists QRH 3-6 (2018)",
+  "tag": "technique"
+ },
+ {
+  "q": "What drug doses does QRH 3-6 give for laryngospasm?",
+  "a": "- Propofol **0.25-0.5 mg/kg IV**\n- Suxamethonium **0.25-0.5 mg/kg IV**, or **4.0 mg/kg IM** (including tongue)\n- Rocuronium 0.25-0.5 mg/kg IV\n- Atracurium 0.25-0.5 mg/kg IV",
+  "sec": "Laryngospasm",
+  "src": "QRH 3-6 (2018)",
+  "tag": "drug"
+ },
+ {
+  "q": "When is laryngospasm likely in thoracic practice, and what are its mimics?",
+  "a": "- Stridor without a tracheal tube; **a correctly placed tube rules it out**\n- Rigid bronchoscopy with **spontaneous assisted ventilation**: more laryngospasm and coughing (complications ~18%)\n- Mimics: foreign body, infection, anaphylaxis, tumour, cord palsy, compression, subglottic stenosis, malacia\n- Full reversal of relaxant after airway procedures",
+  "sec": "Laryngospasm",
+  "src": "QRH 3-6; Thoracic 12 Tandon 2020; de Lima 2018",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the initial treatment of anaphylaxis (RCUK)?",
+  "a": "- Skin/mucosal changes **absent in 10-20%**\n- In theatre: NMBs (NAP6 atracurium **4.2 per 100,000**), protamine\n1. ABCDE, remove trigger\n2. **IM adrenaline 500 micrograms** (0.5 mL of 1 mg/mL), anterolateral thigh\n3. Lie flat if hypotensive; no sudden sitting\n4. High-flow O2, titrate to 94-98%\n5. IV crystalloid **500-1,000 mL**\n6. **Repeat IM after 5 minutes**",
+  "sec": "Anaphylaxis",
+  "src": "RCUK 2021 (unchanged in RCUK 2025 special circumstances); Cardiac 14 NAP6",
+  "tag": "drug"
+ },
+ {
+  "q": "How is refractory anaphylaxis treated (RCUK 2021)?",
+  "a": "- Persisting after **two IM doses**: adrenaline infusion **1 mg in 100 mL** saline, start **0.5 mL/kg/h** (1 mL/kg/h if severe); IM every 5 min until running\n- Upper airway: nebulised adrenaline 5 mL of 1 mg/mL (adjunct; **must not delay intubation**)\n- Shock: up to **3-5 litres**\n- **IV boluses not recommended** unless in arrest; antihistamines and steroids not first line",
+  "sec": "Anaphylaxis",
+  "src": "RCUK 2021",
+  "tag": "drug"
+ },
+ {
+  "q": "When should tryptase be taken after anaphylaxis, and how long should patients be observed?",
+  "a": "- Tryptase ideally within **2 h**, no later than **4 h**; ideally three samples, last **≥24 h** after resolution\n- Observe **≥6 h** after two doses; **≥12 h** after a severe reaction\n- Biphasic reactions about **5%**",
+  "sec": "Anaphylaxis",
+  "src": "RCUK 2021",
+  "tag": "number"
+ },
+ {
+  "q": "How do type II and type III protamine reactions differ and how are they managed?",
+  "a": "- **Type II** (anaphylaxis): stop; inotropes and vasoconstrictors\n- **Type III** (pulmonary vasoconstriction, RV failure): **100% O2, pulmonary vasodilators**, re-heparinise and **return to bypass** if needed",
+  "sec": "Anaphylaxis",
+  "src": "Cardiac 12; cheat sheets k4 and k13",
+  "tag": "complication"
+ },
+ {
+  "q": "How is a tracheo-oesophageal fistula managed in a ventilated patient?",
+  "a": "- Recognise: rising secretions, **gastric distension** on ventilator; cuff in front, feeding tube behind\n1. New **longer tracheostomy, cuff below the fistula**\n2. **Draining gastrostomy and feeding jejunostomy**\n3. Contrast swallow and endoscopy\n4. Antibiotics and drainage\n- **Wean first**, then single-stage repair: tracheal resection, oesophageal closure, **muscle flap** between",
+  "sec": "Tracheo-oesophageal fistula in the ventilated patient",
+  "src": "Thoracic 12; TSRA ch. 40; Thoracic 9 Tapias and Mathisen 2018",
+  "tag": "technique"
+ },
+ {
+  "q": "Why should a TOF not be repaired on the ventilator, and how is a malignant fistula managed?",
+  "a": "- PPV stresses the suture line; a patient likely to need ventilation should not have tracheal resection yet\n- After tracheal resection: TOF 3 of 901 (**0.3%**); T-tube or cuffed trach, venting gastrostomy, feeding jejunostomy, repair when settled\n- Malignant: cuff below fistula, then **stent**; stenting both tubes can enlarge it; SEMS suit fistulae\n- Bleeding in same patient: think innominate",
+  "sec": "Tracheo-oesophageal fistula in the ventilated patient",
+  "src": "Thoracic 9 Tapias and Mathisen 2018; Thoracic 12; TSRA ch. 3",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you secure the airway in a patient with recurrent respiratory papillomatosis and obstruction?",
+  "a": "- Most experienced anaesthetist and airway surgeon; theatre for microlaryngoscopy or rigid bronchoscopy\n- **Keep spontaneous breathing**; **no neuromuscular blocker** until airway secured (mask ventilation may fail)\n- Secure from above (flexible scope or VL, small tube) **before considering tracheostomy**\n- Suspect RRP in 'asthma' that does not respond",
+  "sec": "Airway papillomatosis with obstruction",
+  "src": "Thoracic 12; StatPearls 2023; Padvi 2024; Harshad 2015",
+  "tag": "technique"
+ },
+ {
+  "q": "How are airway papillomas debulked, and what safety precautions apply?",
+  "a": "- **Microdebrider** for bulky disease (fast, no thermal injury); **laser** for haemostasis and sessile disease\n- Tubeless THRIVE cut desaturation in children but **does not clear CO2**\n- FiO2 **below 30-40%** with laser/diathermy; if FiO2 must stay high, use microdebrider\n- **Smoke evacuation** and filtering masks: plume can carry **HPV**",
+  "sec": "Airway papillomatosis with obstruction",
+  "src": "Thoracic 12; Ivancic 2018; Lei 2025; ELS/UEP 2026 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "When should RRP patients be referred for adjuvant therapy, and what is available?",
+  "a": "- Surgery **more than 4 times a year**, rapid regrowth, airway compromise, or distal spread\n- Options: **PRGN-2012** HPV immunotherapy (FDA adults Aug 2025), bevacizumab (systemic or intralesional), cidofovir, HPV vaccination\n- Biopsy with HPV typing; chest CT for tracheal and lung disease",
+  "sec": "Airway papillomatosis with obstruction",
+  "src": "Thoracic 12; StatPearls 2023; Kohli 2025; FDA 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pitfalls of tracheostomy, stents and aggressive resection in RRP?",
+  "a": "- Tracheostomy creates a new transition zone and **seeds distal and lung disease**: only if absolutely necessary, early decannulation\n- Stents generally avoided (inference, no RRP source)\n- Aggressive mucosal removal: webs, scarring, new foci\n- New solid lung mass may be **squamous carcinoma**: **32 times** risk once lung involved",
+  "sec": "Airway papillomatosis with obstruction",
+  "src": "Thoracic 12; StatPearls 2023; Ivancic 2018; Pai 2022 (abstract)",
+  "tag": "complication"
+ },
+ {
+  "q": "Which source conflicts are flagged on the airway emergencies page?",
+  "a": "- O2 limit for airway energy: <30% (Nd:YAG) vs <40% (de Lima) vs <50% at tracheostomy\n- Fresh trach tract: <14 days (Primer) vs <10 days percutaneous (LITFL)\n- Blunt tear: within 2 cm (TSRA) vs 2.5 cm (Atlas)\n- Tracheal tear: depth (Cardillo) vs length (<3 cm older; <2 cm Atlas)\n- Mediastinoscopy azygos bleed: thoracotomy vs sternotomy",
+  "sec": "Sources and what was not found",
+  "src": "Airway emergencies page, sources section",
+  "tag": "viva"
+ },
+ {
+  "q": "What IM adrenaline dose for anaphylaxis do the RCUK 2025 guidelines give, and what changed from 2021?",
+  "a": "- **500 micrograms IM**, repeated at **5 minutes**: **unchanged** from 2021 on the RCUK 2025 special circumstances page (published 27 Oct 2025)\n- Whether the May 2021 stand-alone document was reissued: not established",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK Guidelines 2025 special circumstances (web page via paraphrasing tool)",
+  "tag": "guideline"
+ }
+]

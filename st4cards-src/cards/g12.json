@@ -1,0 +1,835 @@
+[
+ {
+  "q": "How do TAPVR and PAPVR differ physiologically?",
+  "a": "- **TAPVR**: all pulmonary venous blood enters systemic veins; a **R→L shunt is obligatory** for LV filling (usually atrial, may be VSD or PDA)\n- **PAPVR**: some oxygenated blood reaches LA; no R→L shunt needed\n- TAPVR ~**2%** of CHD; PAPVR autopsy prevalence 0.7%",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "physiology"
+ },
+ {
+  "q": "Classify TAPVR anatomically with frequencies.",
+  "a": "- **Supracardiac 50%**: confluence → ascending vertical vein → usually innominate\n- **Cardiac 20%**: to right heart, usually via coronary sinus\n- **Infracardiac 25%**: descending vertical vein → portal vein, ductus venosus or IVC; **most likely obstructed**\n- **Mixed 5%**",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the important obstructed subset of supracardiac TAPVR?",
+  "a": "- Vertical vein passes **between left PA and left main bronchus**\n- Rising PA pressure distends PA, compresses vein further → circulatory collapse",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe PAPVR anatomy and scimitar syndrome.",
+  "a": "- Most anomalous veins from right lung; ~10% from left\n- **At least 80% have an ASD**, most often sinus venosus; obstruction unusual\n- **Scimitar**: right pulmonary veins descend along right heart border to IVC near IVC/RA junction; with right lung hypoplasia, aortopulmonary collaterals, intrapulmonary malformations",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is obstructed TAPVR managed?",
+  "a": "- **Surgical emergency**\n- Resuscitate: intubate, 100% O2, hyperventilate, correct acidosis, inotropes – but medical measures achieve little\n- Some centres ECMO first for severe end-organ dysfunction; most repair and use ECMO afterwards if needed\n- Same operation whether emergency or elective",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "decision"
+ },
+ {
+  "q": "How is TAPVR investigated, and what is the classic catheter finding?",
+  "a": "- CXR: venous congestion by degree of obstruction\n- **Echo is the study of choice**; intra-op epicardial echo checks anastomosis\n- Catheter infrequent (unclear anatomy, PVR, septostomy); classic finding: **identical saturations in all chambers**\n- CT/MRI for clarification; exercise testing in PAPVR",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "decision"
+ },
+ {
+  "q": "When should unobstructed TAPVR and PAPVR be repaired?",
+  "a": "- Unobstructed TAPVR: may wait weeks until dyspnoea or feeding intolerance; most symptomatic by **6 months**\n- PAPVR: ASD-like physiology; untreated → PH, RV failure over decades → consider early repair",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "decision"
+ },
+ {
+  "q": "How is supracardiac and infracardiac TAPVR repaired?",
+  "a": "Bypass, cool to **18°C**, ligate PDA, usually DHCA.\n- **Supracardiac**: retract aorta and SVC; ligate vertical vein at innominate; confluence to LA; patch ASD; no torsion or tension\n- **Infracardiac**: rotate heart superiorly; open posterior pericardium; ligate descending vein at diaphragm; confluence to LA",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "technique"
+ },
+ {
+  "q": "How is cardiac-type TAPVR repaired, and what is a sutureless repair?",
+  "a": "- **Cardiac**: bicaval; **unroof coronary sinus into LA**; patch ASD including CS; care near CS to avoid heart block\n- **Sutureless**: open confluence widely into pericardial well; sew posterior LA to pericardium → pericardial-LA \"neo-atrium\"; often procedure of choice for reoperative PV stenosis\n- **Pericardial roll**: in-situ pericardium baffles a distant vein",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "technique"
+ },
+ {
+  "q": "How is PAPVR repaired depending on where the vein enters?",
+  "a": "- RA or low SVC: **pericardial baffle** over connection and ASD into LA; second patch to enlarge SVC if needed\n- **More than 1 cm up the SVC**: **Warden** – divide SVC above connection, reanastomose to RAA, baffle superior cavoatrial junction and ASD to LA\n- Alternative: lateral SVC wall flap (avoids SA node injury)",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of TAPVR and PAPVR repair?",
+  "a": "- TAPVR early mortality **7 to 25%**, mainly by degree of obstruction; long term excellent\n- Recurrent PV obstruction **5 to 15%**\n- Absorbable/interrupted sutures don't reduce restenosis; balloon and stents poor; ostial stenosis progresses along the vein\n- PAPVR mortality **under 1%**; complications SVC/PV obstruction, SA node arrhythmia",
+  "sec": "Anomalous pulmonary venous connection (TAPVR and PAPVR)",
+  "src": "TSRA ch. 100",
+  "tag": "number"
+ },
+ {
+  "q": "How does the STS nomenclature define a functionally univentricular heart?",
+  "a": "- **Double inlet AV connection**: DILV, DIRV\n- **Absent or atretic AV connection**: mitral or tricuspid atresia\n- **Common AV valve with one well-developed ventricle**: unbalanced AVSD\n- HLHS classified separately but functionally univentricular\nRudimentary ventricle lacks inlet, outlet or trabecular part; hypoplastic = complete but poorly formed.",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the aim of single-ventricle physiology before staging, and what happens untreated?",
+  "a": "- Parallel circulations: adequate systemic output with **restricted pulmonary flow**; too little → shunt, too much → band\n- Ventricle carries at least **double** normal volume → dilatation and failure\n- Duct-dependent systemic output: universally fatal within first week once duct closes",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the anatomy of DILV and DIRV.",
+  "a": "- Both atria to one ventricle, usually two AV valves; AV node can lie anywhere along right-sided AV valve\n- **DILV** (commoner): LV morphology systemic; aorta usually from rudimentary left-sided RV; PA from functional LV\n- **DIRV**: rudimentary ventricle usually has no great artery (DORV or aorta from RV with PA)",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do mitral atresia and unbalanced AVSD differ as single-ventricle lesions?",
+  "a": "- **Mitral atresia**: absent left AV connection, rudimentary LV; **ASD essential**; with aortic atresia an HLHS subtype\n- **Unbalanced AVSD**: common AV junction shifted to one ventricle; the smaller is **hypoplastic (flow related), not rudimentary**",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Compare asplenia and polysplenia in heterotaxy.",
+  "a": "- **Asplenia** (bilateral right-sidedness): bilateral SA nodes, bilateral trilobed lungs\n- **Polysplenia** (bilateral left-sidedness): absent or hypoplastic SA node, bilateral bilobed lungs\n- Often DORV and anomalous pulmonary venous return",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What were Fontan's original operation and the requirements for a total cavopulmonary connection?",
+  "a": "- Fontan: **Glenn plus RA appendage to proximal RPA**\n- TCPC requirements: widely patent cavopulmonary connections, **low PVR**, good systolic and diastolic function of the systemic ventricle",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "physiology"
+ },
+ {
+  "q": "Outline neonatal management of a single ventricle without systemic obstruction.",
+  "a": "- Target saturations **75 to 85%**\n- Systemic outflow obstruction: Norwood-type\n- Duct-dependent pulmonary flow: shunt or ductal stent\n- Excess flow (sats above 80–85%): PA band\n- Well balanced: defer to superior cavopulmonary connection",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "decision"
+ },
+ {
+  "q": "When and how is a bidirectional Glenn performed (TSRA ch. 105)?",
+  "a": "- Age **4 to 6 months** (PVR at nadir); repair AVVR or anomalous veins at this stage\n- Bicaval, high SVC cannula; patch PA narrowing; **ligate and divide azygos**; divide SVC, end-to-side to RPA; oversew cardiac end",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the hemi-Fontan operation.",
+  "a": "- Incision along RA into SVC; central PAs opened widely\n- PA arteriotomy sewn to posterior SVC and posterior atriotomy\n- **PTFE patch in RA** at cavoatrial junction keeps SVC flow out of atrium (excised later at lateral tunnel Fontan)\n- Anterior patch augments central PAs\n- More prone to sinus node dysfunction but simplifies Fontan completion",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105; TSRA ch. 107",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare lateral tunnel and extracardiac conduit Fontan.",
+  "a": "- **LT** (de Leval 1980s): after hemi-Fontan, 2–4 years; PTFE patch baffles IVC to SVC connection using RA wall; less turbulence, even hepatic flow distribution (prevents AVMs)\n- **ECC** (1990s): after BDG, 3–4 years or ~**15 kg**; IVC divided, **18 or 20 mm PTFE** to underside of PAs; easier; entirely prosthetic, no growth; no atrial suture lines",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the purpose of a Fontan fenestration and how is it made?",
+  "a": "- \"Pop-off\": some venous return bypasses lungs to support output while filling pressures are high\n- LT: **3 mm punch hole** in PTFE patch; ECC: side-to-side RA-conduit anastomosis (Mussa: 4–5 mm)\n- Reduces early effusions and ascites; most close spontaneously",
+  "sec": "Single ventricle and Fontan physiology part 1: anatomy, staging and operations",
+  "src": "TSRA ch. 105; Mussa 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe Fontan physiology.",
+  "a": "- CVP **10 to 15 mmHg** (normal under 10): chronic central venous hypertension\n- Non-pulsatile pulmonary flow may cause endothelial dysfunction and raised PVR\n- Preload limited to passive pulmonary flow; diastolic dysfunction raises Fontan pressure further\n- Reduced exercise capacity, near-normal activity",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the thromboembolic and arrhythmic complications of the Fontan?",
+  "a": "- **Thromboembolism**: low-flow state and prosthetic material; all on **aspirin**; warfarin if extra risk (e.g. arrhythmia)\n- **Arrhythmia**: atrial incisions, pressure load, SA node injury; risk factors: AVV disease, older age, heterotaxy, pre-op SA dysfunction; approach (Glenn/ECC vs hemi/LT) not shown to matter; Maze for refractory",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "complication"
+ },
+ {
+  "q": "How common is Fontan-associated liver disease and how is it screened?",
+  "a": "- About **50%** develop fibrosis; about half of those cirrhosis\n- Driver: raised CVP and time since Fontan\n- Screen by **10 years** after Fontan (earlier if high risk) with LFTs and imaging\n- Liver biopsy is gold standard",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "complication"
+ },
+ {
+  "q": "What is protein-losing enteropathy after Fontan and its prognosis?",
+  "a": "- Up to **15%**\n- Hypogammaglobulinaemia, loss of clotting factors (hypercoagulable), hypoalbuminaemia, electrolyte disturbance\n- Altered lymphatic flow and hydrostatic pressure; many with PLE do not have higher CVP\n- Mortality **50% at 5 years, 80% at 10**\n- Plastic bronchitis: protein casts in airways",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "complication"
+ },
+ {
+  "q": "How is PLE after Fontan managed?",
+  "a": "1. **Cardiac catheter first**: venous pathway obstruction, systemic outflow obstruction, AVVR\n2. Create a **fenestration** (raises output, lowers pressure, at cost of desaturation)\n3. Medical: **steroids and heparin**; sildenafil promising\n4. Refractory: heart transplantation",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the long-term outcomes of the Fontan?",
+  "a": "- Perioperative mortality ~**1 to 2%** in experienced centres\n- Michigan (>600): 96% hospital survival, 97% NYHA I–II\n- Mayo 40 years: survival **74% at 10, 61% at 20, 43% at 30**\n- Morphological RV worse than LV (Moon); AVVR often precedes dysfunction\n- Failure typically at **25 to 30 years**; most need heart or heart-liver transplant",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "number"
+ },
+ {
+  "q": "What are the main causes of late death after Fontan, and what is the role of MCS?",
+  "a": "- Late death: thromboembolism, heart failure, sudden (probably arrhythmic) death\n- MCS: systemic VAD for systolic failure; cavopulmonary assist for poor venous flow\n- Cedars (39 on MCS): **23% died**, 67% bridged to transplant, 10% still on support\n- Transplant higher risk (allo-antibodies, liver disease)",
+  "sec": "Single ventricle and Fontan physiology part 2: Fontan physiology, complications and outcomes",
+  "src": "TSRA ch. 105",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the anatomy of tricuspid atresia.",
+  "a": "- Absent right AV connection; RA floor muscle or imperforate membrane\n- Only RA outlet is an **ASD** (usually non-restrictive)\n- RV has no inlet; connects to dominant LV through a **muscular VSD**\n- AV conduction typically **inferoposterior** to VSD",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the Tandon and Edwards classification of tricuspid atresia.",
+  "a": "By VA connection then pulmonary obstruction:\n- **Type 1** (no TGA, ~70%): a PA atresia; b pulmonary hypoplasia, small VSD; c no hypoplasia, large VSD\n- **Type 2** (D-TGA, ~30%): a PA atresia; b pulmonary/subpulmonary stenosis; c large PA\n- **Type 3** (L-TGA, rare): a pulmonary/subpulmonary stenosis; b subaortic stenosis",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "classification"
+ },
+ {
+  "q": "How do type 1 and type 2 tricuspid atresia present?",
+  "a": "- **Type 1**: usually some pulmonary obstruction → increasing cyanosis (duct closure, progressive PS, VSD restriction); normal/increased flow → early HF\n- **Type 2**: systemic flow relies on non-restrictive VSD; restrictive VSD → subaortic stenosis, may be duct dependent; usually **pulmonary overcirculation**\n- Echo: hyperechoic shelf at TV site, small RV",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is done at stage I palliation of tricuspid atresia?",
+  "a": "Aim: secure pulmonary flow, atrial mixing, unobstructed systemic flow; sats **75–85%**.\n- Type 1 low flow: PGE, **modified BT shunt** (right subclavian to RPA) or ductal stent\n- Type 1 excess flow: **PA band**\n- Type 2: may need VSD enlargement, coarctation repair, **Damus-Kaye-Stansel** or Norwood",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the stage II options in tricuspid atresia, and their problems?",
+  "a": "- At **3 to 6 months** (PVR normalised)\n- BDG: end-to-side SVC to RPA; on or off CPB (SVC-RA shunt); **bilateral BDG for left SVC**\n- Hemi-Fontan: more demanding, sinus node dysfunction\n- Problems: **pulmonary AV fistulas** (R→L, hypoxia) and **APCs** (L→R volume load)\n- Take down other pulmonary flow sources",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the Fontan eligibility criteria in TSRA ch. 107?",
+  "a": "- Adequately sized PAs\n- Mean PA pressure **under 15 mmHg**\n- PVR **under 4 WU/m²**\n- Competent systemic AV valve\n- Adequate systemic ventricular function\nCompletion Fontan at **24 to 48 months**",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "number"
+ },
+ {
+  "q": "What are the outcomes and complications of Fontan in tricuspid atresia?",
+  "a": "- Operative mortality ~**5%** in suitable candidates (ECC conduit 16–20 mm)\n- Early: low output needing takedown or fenestration; prolonged effusions\n- Late: thromboembolism, **pulmonary AVMs** (lack of hepatic effluent), PLE, plastic bronchitis, reduced exercise\n- Failure at any stage: transplant",
+  "sec": "Tricuspid atresia",
+  "src": "TSRA ch. 107",
+  "tag": "complication"
+ },
+ {
+  "q": "How are coronary anomalies classified (International Nomenclature Society 2017)?",
+  "a": "- Anomalous origin from PA tree (ALCAPA commonest)\n- Anomalous aortic origin or course (incl. intramural, interarterial, single coronary)\n- Myocardial bridging\n- Congenital ostial stenosis or atresia\n- Coronary fistula (RCA more often)\n- Coronary aneurysm: lumen **>1.5 ×** adjacent normal\nIncidence 0.1–1.0%; anomalous patterns in **15–20% of TOF**",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the pathophysiology and presentation of ALCAPA?",
+  "a": "- **1 in 300,000**; M:F 2:1\n- LV perfused with deoxygenated blood; falling PA pressure lowers perfusion; **coronary steal** into PA\n- Presents at **4 to 6 weeks**: feeding discomfort to HF, shock, SCD; often MR from papillary infarction\n- **Exclude ALCAPA in every infant with dilated cardiomyopathy**",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is ALCAPA diagnosed?",
+  "a": "- ECG: lateral/anterolateral **Q waves** and ischaemia\n- Echo: origin from PA, **reversed flow into PA**; dilated RCA, DCM, echogenic papillary muscles\n- CT/MRI confirm; catheter gold standard if inconclusive\n- Adult: single dilated RCA, collaterals, late retrograde filling of LM; LCA not found in aortic position",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the surgical options for ALCAPA?",
+  "a": "- **Reimplantation**: standard; excise with PA rim, implant into aorta; repair PA\n- **Takeuchi**: AP window + PTFE intrapulmonary tunnel; risks baffle leak/occlusion, supravalvar PS; for ostium too far to reimplant\n- **Ligation**: historical; high mortality\n- Post-op MCS may be needed",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "technique"
+ },
+ {
+  "q": "How common is AAOCA and what is its sudden death risk?",
+  "a": "- Prevalence **0.1 to 0.7%**; AAORCA 3–6 × commoner than AAOLCA, but **AAOLCA commoner in SCD**\n- **Second commonest cause of SCD** in young athletes after HCM\n- 20-year mortality in young athletes: AAOLCA **6.3%**, AAORCA 0.2%\n- Non-athletes asymptomatic: risk similar to general population",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "number"
+ },
+ {
+  "q": "When is intervention recommended for AAOCA (TSRA ch. 111)?",
+  "a": "- Symptomatic patients, or **interarterial AAOLCA**\n- CHSS: intramural/interarterial AAOLCA strongest predictor of referral\n- Asymptomatic AAORCA, or AAOLCA with intraseptal/prepulmonic/retroaortic course: observe with stress testing\n- PCI: may be considered for symptomatic adult AAORCA; **contraindicated in children**\n- Stress tests have low NPV",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe unroofing for AAOCA and its pitfalls.",
+  "a": "- Most common; anterior aortotomy, excise common wall between aorta and intramural coronary\n- Relieves ostial stenosis, moves orifice to correct sinus, removes interarterial segment\n- Pitfalls: intramural course behind intercoronary commissure (**AR** – resuspend or limit unroofing); dissection at end (tacking sutures); full-thickness incision",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the alternatives to unroofing for AAOCA?",
+  "a": "- **PA translocation**: if great-artery compression contributes\n- **Reimplantation**: no intramural course, two separate ostia; risk of stenosis/kinking\n- **Ostioplasty**: neo-ostium with patch; most challenging\n- **CABG**: uncommon (competitive flow); reserved for AAOCA with atherosclerosis",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "technique"
+ },
+ {
+  "q": "How do coronary fistulas present and how are they treated?",
+  "a": "- Usually from **RCA**, draining to right-sided chambers\n- Often asymptomatic continuous murmur; large ones: L→R shunt, steal, HF\n- TTE usually diagnostic\n- Close surgically or percutaneously; with cardioplegia, **compress the fistula** for protection",
+  "sec": "Coronary artery anomalies",
+  "src": "TSRA ch. 111",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the repair of obstructed TAPVD in the Mussa teaching deck.",
+  "a": "1. CPB, cool to 18°C\n2. Ligate vertical vein\n3. Cross-clamp, cardioplegia, DHCA\n4. Lift heart into right chest to reach back of LA\n5. **Wide LA-confluence anastomosis**\n6. Close ASD or fenestrated patch\nObstructed: true emergency (no egress, underfilled LV); unobstructed: elective",
+  "sec": "TAPVD, cavopulmonary shunt and Fontan completion (Mussa 2024)",
+  "src": "Mussa 2024, London Deanery slide set",
+  "tag": "technique"
+ },
+ {
+  "q": "What proportion of cardiac output passes through a Glenn, and when is it done (Mussa)?",
+  "a": "- SVC flow ~**25 to 30%** of cardiac output\n- Usually at **4 to 5 months** when sats fall under 75%\n- Steps: redo CPB, interrupt previous pulmonary source, ligate azygos, transect SVC, SVC to RPA (patch often), check for left SVC\n- Lasts until ~3–4 years",
+  "sec": "TAPVD, cavopulmonary shunt and Fontan completion (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How is a child managed after a bidirectional Glenn?",
+  "a": "- Raised cerebral venous pressure: headache, irritability (analgesia); **30° head up**\n- **Extubate early** (PPV impedes passive flow)\n- Sats **85 to 90%**; aspirin",
+  "sec": "TAPVD, cavopulmonary shunt and Fontan completion (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a child managed after an extracardiac Fontan (Mussa)?",
+  "a": "- Usually at 4–5 years; Gore-Tex tube IVC to RPA, **4–5 mm fenestration**\n- Extubate early\n- Sats **90 to 95%**\n- High drain output; drains may stay **2 to 3 weeks**\n- Bowel oedema, protein loss, effusions\n- Survival **over 90% at 10 years**",
+  "sec": "TAPVD, cavopulmonary shunt and Fontan completion (Mussa 2024)",
+  "src": "Mussa 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the differential diagnosis of new cyanosis in an adult with a Fontan?",
+  "a": "- Residual fenestration; **baffle leak**; suture-line or tunnel dehiscence\n- Venovenous or aortopulmonary collaterals; pulmonary AVMs\n- Pulmonary disease; thromboembolism; high Fontan pressure driving decompression\n- Do not attribute cyanosis to Fontan failure alone – may be a treatable R→L shunt\n- Neurological events: search for **paradoxical embolism**",
+  "sec": "Late Fontan baffle failure presenting with neurological events and cyanosis: transcatheter versus surgical repair (Bianco 2026)",
+  "src": "Bianco et al. JACC Case Reports 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you decide between transcatheter and surgical repair of a late Fontan baffle leak?",
+  "a": "Key step: separate a **focal defect** from **extensive tunnel failure** (angiography, TOE, balloon sizing, balloon occlusion).\n- Focal leak, favourable haemodynamics: **device closure** (first-line)\n- Multiple leaks/detachment, high Fontan pressure, **persistent shunt on balloon occlusion**: **surgical revision** with calibrated decompressive fenestration",
+  "sec": "Late Fontan baffle failure presenting with neurological events and cyanosis: transcatheter versus surgical repair (Bianco 2026)",
+  "src": "Bianco et al. JACC Case Reports 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "Contrast the two Fontan baffle-failure cases in Bianco 2026.",
+  "a": "- **Case 1**: stroke at 26, suture dehiscence at inferior caval margin; tunnel pressure **8 mmHg**; 25 mm septal device → SpO2 94%\n- **Case 2**: cerebral abscess, SpO2 ~80%, several leaks; tunnel pressure **17 mmHg**, EDP 14; persistent shunt on balloon occlusion → surgical revision with **5 mm fenestration**; SpO2 ~85%, NYHA II",
+  "sec": "Late Fontan baffle failure presenting with neurological events and cyanosis: transcatheter versus surgical repair (Bianco 2026)",
+  "src": "Bianco et al. JACC Case Reports 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the trade-offs of a Fontan fenestration and its closure?",
+  "a": "- Fenestration maintains preload, decompresses venous hypertension, but causes cyanosis and paradoxical embolism route\n- Meta-analysis: lower early sats, no clear late difference, **fewer arrhythmias** with fenestration\n- Closure: higher sats but **higher cavopulmonary pressure**\n- Saturation alone should not drive management; goal is function and QoL",
+  "sec": "Late Fontan baffle failure presenting with neurological events and cyanosis: transcatheter versus surgical repair (Bianco 2026)",
+  "src": "Bianco 2026 (citing meta-analyses)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What thromboprophylaxis is supported after Fontan?",
+  "a": "- Raised risk: venous congestion, low flow, endothelial dysfunction, arrhythmia, coagulation abnormalities\n- Meta-analysis: **aspirin, VKA and DOACs** all reduce events vs none; comparative data limited\n- Pulmonary vasodilators do not correct structural baffle failure",
+  "sec": "Late Fontan baffle failure presenting with neurological events and cyanosis: transcatheter versus surgical repair (Bianco 2026)",
+  "src": "Bianco 2026 (citing meta-analysis)",
+  "tag": "drug"
+ },
+ {
+  "q": "When are intra-atrial baffles still used, and how does a heterotaxy baffle differ?",
+  "a": "- Late D-TGA, patients unsuitable for arterial switch, heterotaxy with anomalous venous connections\n- Senning (own tissue) first; Mustard used foreign material\n- **Polysplenia**: typically **interrupted IVC** and ipsilateral pulmonary veins\n- Heterotaxy baffle is not the same as a D-TGA baffle",
+  "sec": "Intra-atrial baffle biventricular repair in left atrial isomerism (polysplenia) heterotaxy with 3D reconstruction (Perens 2025)",
+  "src": "Perens et al. Front Cardiovasc Med 2025",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What technical points arose in the Perens left isomerism baffle repairs?",
+  "a": "- SVC baffle **larger** than standard Senning/Mustard (carries azygos/IVC flow); routed along superior atrium\n- Lower pulmonary veins near hepatic veins: patch extended inferiorly and anteriorly\n- Patch sewn **left of expected conduction tissue**\n- Mitral cleft repaired in both\n- Outcomes: chylothorax in one; SVC baffle gradient 5 mmHg in other, no intervention",
+  "sec": "Intra-atrial baffle biventricular repair in left atrial isomerism (polysplenia) heterotaxy with 3D reconstruction (Perens 2025)",
+  "src": "Perens et al. Front Cardiovasc Med 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the role of 3D reconstruction in complex heterotaxy repair?",
+  "a": "- Pre-op: ferumoxytol 4D MRI or non-gated CT; post-op ECG-gated CT\n- Helped plan the baffle route; shows anatomy beyond 2D/3D echo\n- Drawbacks: CT radiation, anaesthesia; valve leaflets usually not captured\n- CT/MRI not required for repair",
+  "sec": "Intra-atrial baffle biventricular repair in left atrial isomerism (polysplenia) heterotaxy with 3D reconstruction (Perens 2025)",
+  "src": "Perens et al. Front Cardiovasc Med 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the patient features in the Mayo PAPVC series (Said 2012)?",
+  "a": "- 124 right-sided repairs (1990–2009); median age 34.5\n- ASD in **80%** (sinus venosus 63%); RUL + RML veins commonest (61%)\n- Persistent left SVC 13%\n- 40% asymptomatic; indication = RV volume overload\n- PAPVC missed at previous surgery in 8%",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012",
+  "tag": "number"
+ },
+ {
+  "q": "What are the common operative steps in PAPVC repair (Mayo)?",
+  "a": "- Dissect SVC to innominate; aortic and bicaval cannulation, **SVC cannula as high as possible**\n- Left SVC: coronary sinus sucker\n- Create or enlarge ASD superiorly for unobstructed pathway\n- Baffle veins through ASD to LA\n- **Partial-thickness bites near the sinus node**\n- Baffle mostly untreated autologous pericardium (52%)",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "Distinguish single-patch, two-patch, Warden and modified Warden PAPVC repairs.",
+  "a": "- **Single-patch**: intra-atrial baffle, RA closed primarily\n- **Two-patch**: plus second pericardial patch enlarging SVC-RA junction\n- **Warden**: divide azygos and SVC above highest vein, oversew cardiac end, cephalic SVC to **RAA** (excise trabeculations)\n- **Modified Warden (Mayo)**: **14–20 mm ringed PTFE** interposition graft SVC to RAA\n- Caval division without reimplantation: bilateral SVCs with bridging vein",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the Mayo algorithm for choosing a PAPVC repair?",
+  "a": "- Veins **<1 cm** above cavoatrial junction: **single-patch**\n- **≥1 cm** higher:\n - Left SVC with good bridging vein: caval division, no reimplantation\n - Otherwise: age **≤18 Warden**; **>18 modified Warden** (graft)\n- Warfarin 3 months after modified Warden in adults; graft in adults whenever any tension",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012, Figure 5 and discussion",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the outcomes of single-patch, two-patch and caval division PAPVC repair at Mayo?",
+  "a": "- Early mortality **0** in all\n- SVT: 8% / 12% / **22%** (highest after caval division)\n- Sinus node dysfunction 0 / 8% / 2%\n- Late PV obstruction 5% / 12% / **0**\n- Late SVC obstruction after traditional Warden ~7–10%; **none after modified Warden**\n- Survival 99%, 95%, 82% at 5, 10, 15 years; pacemaker 3%",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012",
+  "tag": "trial"
+ },
+ {
+  "q": "What lessons on patch sizing and material came from the Mayo PAPVC series?",
+  "a": "- Small patch → PV obstruction; large → SVC obstruction\n- No PV obstruction after caval division despite autologous pericardium: **baffle adequacy matters more than material**\n- Mayo now avoids two-patch (more arrhythmia)\n- Ringed PTFE for less kinking\n- Late SVC obstruction after Warden treated by balloon and stent",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012 and discussion",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the problems with the original Warden procedure and why use an RAA flap?",
+  "a": "- Warden (1984) problems: SVC-RA junction stenosis (trabeculations, tension), PV obstruction, sinus node dysfunction\n- Mayo graft reduces tension but may become **too small as a child grows**\n- RAA flap: living atrial tissue forms posterior wall of neo-SVC – suits children",
+  "sec": "Modified Warden procedure with a right atrial appendage flap",
+  "src": "Kim et al. Korean J Thorac Cardiovasc Surg 2014",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the modified Warden with an RAA flap (Kim 2014).",
+  "a": "- Divide SVC just above highest vein; close cardiac end (PV conduit)\n- **U-shaped RAA incision** raises auricular flap; longitudinal RA incision towards IVC\n- Enlarge/create ASD; pericardial patch baffles veins to LA\n- Resect pectinate muscle; sew opened cephalic SVC to flap edge = **posterior neo-SVC wall**\n- Generous anterior patch; 5-0/6-0 polypropylene",
+  "sec": "Modified Warden procedure with a right atrial appendage flap",
+  "src": "Kim et al. Korean J Thorac Cardiovasc Surg 2014",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the results and claimed advantages of the RAA flap Warden?",
+  "a": "- 10 patients, median follow-up 29.5 months: **no deaths, no reintervention**, all sinus rhythm\n- One slightly raised SVC velocity (1.3 m/s) without obstruction\n- Advantages: wide tension-free anastomosis, no circular suture line, living tissue, **no anticoagulation**\n- Limits: complex suture lines, small single-centre series",
+  "sec": "Modified Warden procedure with a right atrial appendage flap",
+  "src": "Kim et al. Korean J Thorac Cardiovasc Surg 2014",
+  "tag": "trial"
+ },
+ {
+  "q": "What teaching points does the FRCS Atlas give for TAPVD and ALCAPA?",
+  "a": "- TAPVD: define pathway, confluence, obstruction; persistent PH or respiratory symptoms may signal **recurrent obstruction**\n- ALCAPA: consider in infant with LV dysfunction and MR; aim for **two-coronary circulation**; ischaemic MR may improve after revascularisation",
+  "sec": "FRCS Atlas teaching notes: TAPVD, ALCAPA and the single-ventricle pathway",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the FRCS Atlas teaching points for Norwood, Glenn and Fontan?",
+  "a": "- Norwood: unobstructed systemic outflow, unobstructed atrial-level PV egress, regulated pulmonary flow\n- Glenn: SVC to PAs, IVC still to heart; new desaturation may not localise the cause\n- Fontan: **no subpulmonary pump**; higher resistance raises venous pressure while reducing filling",
+  "sec": "FRCS Atlas teaching notes: TAPVD, ALCAPA and the single-ventricle pathway",
+  "src": "FRCS Atlas compilation teaching notes",
+  "tag": "physiology"
+ },
+ {
+  "q": "What Fontan pressures and plastic bronchitis treatments does the FRCS Atlas quote?",
+  "a": "- Typical CVP **12–15** minus atrial pressure 5–7 mmHg drives flow\n- Failing Fontan: CVP persistently **>15–18 mmHg**\n- Plastic bronchitis: inhaled tPA, lymphatic imaging and embolisation, haemodynamic optimisation\n(All FRCS Atlas draft, not checked)",
+  "sec": "Single ventricle, Fontan and coronary anomalies: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "When does ALCAPA present, and how do sources differ?",
+  "a": "- TSRA ch. 111: usually **4 to 6 weeks**, depending on collaterals and PA pressure\n- Atlas drafts: 2 to 4 months\n- Quote the primary figure; later presentation with good collaterals",
+  "sec": "Single ventricle, Fontan and coronary anomalies: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 111; FRCS Atlas draft",
+  "tag": "number"
+ },
+ {
+  "q": "What is a coronary sinus ASD and what is Raghib syndrome?",
+  "a": "- CS ASD: **1 to 2% of ASDs**; sinus partly or completely unroofed into LA\n- With a persistent left SVC: **Raghib syndrome**\n- Adults: CS baffled to RA",
+  "sec": "Systemic venous anomalies: drawing of the left SVC problems",
+  "src": "TSRA ch. 92, ch. 113",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What pitfall must be avoided when closing an inferior ASD?",
+  "a": "- Do **not include the Eustachian valve** in the patch\n- Otherwise the IVC is baffled into the LA and the child is **cyanosed** after bypass",
+  "sec": "Systemic venous anomalies: drawing of the left SVC problems",
+  "src": "TSRA ch. 92",
+  "tag": "complication"
+ },
+ {
+  "q": "How common is a persistent left SVC and where does it drain?",
+  "a": "- **0.2–3%** of healthy people; **1.3–11%** with CHD (Brazilian series 6.5%)\n- 80–90% to RA via **dilated coronary sinus**; 10–20% to LA (R→L shunt: cyanosis, paradoxical embolism, brain abscess)\n- Right SVC present in up to 90%; ~65% of double SVCs have no bridging vein\n- Heterotaxy: left SVC in 50–70%",
+  "sec": "Systemic venous anomalies: left SVC and interrupted IVC, checked against primary sources",
+  "src": "Azizova 2020; Braz J Cardiovasc Surg 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How does a persistent left SVC affect bypass and cardioplegia?",
+  "a": "- Flooded field or poor drainage; snare if small and NIRS stable; cannulate if NIRS falls; ligate only with good bridging vein\n- **Retrograde cardioplegia ineffective** if unrecognised (leaves via LSVC); hemiazygos steal\n- **Ligation catastrophic if CS ostium atretic**\n- Large CS impedes mitral surgery\n- Bilateral large SVCs: bilateral BDG",
+  "sec": "Systemic venous anomalies: left SVC and interrupted IVC, checked against primary sources",
+  "src": "Azizova 2020; Braz J Cardiovasc Surg 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a persistent left SVC detected, and how does it affect outcomes?",
+  "a": "- Echo found it pre-op in 80%: look for **dilated CS**; suspect if heavy CS return floods RA or innominate vein absent\n- Outcomes (LSVC vs none): ECMO **8.1% vs 3%**; chylothorax **7.7% vs 1.3%**; mortality 8.4% vs 6.9% (NS)\n- Pacing leads and lines difficult; transplant may need bicaval technique",
+  "sec": "Systemic venous anomalies: left SVC and interrupted IVC, checked against primary sources",
+  "src": "Braz J Cardiovasc Surg 2025; Azizova 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "What is interrupted IVC with azygos continuation and its surgical implications?",
+  "a": "- Failure of right subcardinal-hepatic anastomosis; suprarenal segment missing; infrarenal blood up dilated azygos to SVC; hepatic veins still to RA via short IVC\n- Prevalence ~**0.6%**; heterotaxy/polysplenia\n- Dilated azygos can mimic a mass\n- Bypass: **large SVC cannula**, small post-hepatic IVC cannula\n- **Never ligate the azygos**",
+  "sec": "Systemic venous anomalies: left SVC and interrupted IVC, checked against primary sources",
+  "src": "Ghandour et al. Cardiovasc Diagn Ther 2016",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the embryological origin of each IVC segment, and the prevalence of IVC variants?",
+  "a": "- Suprahepatic: right vitelline vein\n- Hepatic: right subcardinal-vitelline anastomosis\n- Suprarenal: right subcardinal\n- Infrarenal: right supracardinal\nVariants: left IVC 0.2–0.5%; duplicated 1–3%; circumaortic left renal vein 1.5–16%; retroaortic 0.8–3.7%",
+  "sec": "Systemic venous anomalies: left SVC and interrupted IVC, checked against primary sources",
+  "src": "Ghandour et al. Cardiovasc Diagn Ther 2016",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the rationale and main drawback of sutureless TAPVC repair?",
+  "a": "- Neo-LA: opened LA wall sewn to posterior pericardium around opened confluence; **no suture line on vein walls**\n- Avoids mechanical stimulus and suture-line distortion blamed for restenosis\n- Now also used prophylactically at primary repair\n- Drawback: **bleeding** from the pericardium-confluence gap into posterior mediastinum",
+  "sec": "TAPVC: primary sutureless repair, pooled evidence",
+  "src": "Zhao et al. Front Cardiovasc Med 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the Zhao 2022 meta-analysis show for primary sutureless TAPVC repair?",
+  "a": "11 retrospective studies, 771 patients (315 sutureless):\n- PV obstruction **3.3%**, OR **0.16**\n- Reoperation 1.8%, OR 0.25\n- Early mortality 3.2%, OR **0.40**\n- Late mortality 2.5%, OR 0.63 (NS)\n- Benefit across subgroups; less benefit likely in unobstructed supracardiac/cardiac\n- All retrospective; early mortality result depended on one study",
+  "sec": "TAPVC: primary sutureless repair, pooled evidence",
+  "src": "Zhao et al. Front Cardiovasc Med 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What is a Kawashima operation?",
+  "a": "- Bidirectional cavopulmonary connection in a functionally single ventricle with **left isomerism and interrupted IVC with azygos continuation**\n- SVC carries almost all systemic return **except the hepatic veins**\n- Nearly a TCPC at Glenn stage; sats slightly below normal",
+  "sec": "Kawashima operation: what it leaves out and why the hepatic veins matter",
+  "src": "Larsen et al. J Cardiothorac Surg 2013",
+  "tag": "technique"
+ },
+ {
+  "q": "Why do pulmonary AVMs develop after a Kawashima, and how are they treated?",
+  "a": "- Hepatic venous blood carries a **\"hepatic factor\"** that must reach the lungs\n- PAVMs in **21 to 75%**, usually over years; falling sats (diagnosed at 65–76%)\n- Treat by **redirecting hepatic veins to the PA** (Fontan completion tube graft; off-pump hepatic-to-azygos described)\n- Most need redirection, especially beyond 60 months; earlier is better\n- Recovery slow: sats 70–85% for months, then 93–97% over years",
+  "sec": "Kawashima operation: what it leaves out and why the hepatic veins matter",
+  "src": "Larsen et al. J Cardiothorac Surg 2013",
+  "tag": "complication"
+ },
+ {
+  "q": "What does AATS 2017 recommend for imaging and stress testing in suspected AAOCA?",
+  "a": "- **TTE** to define origin and proximal course: **I, B**\n- CT coronary angiography or CMR to confirm: IIa, B\n- Without ischaemic pain/aborted SCD: exercise testing with nuclear perfusion or stress echo: I, B\n- Catheter if anatomy unclear or adults with atheroma risk: I, B",
+  "sec": "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations",
+  "src": "Brothers et al. JTCVS 2017 (Guideline Central summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the AATS 2017 surgical recommendations for AAOCA?",
+  "a": "- Ischaemic chest pain, arrhythmic syncope or aborted SCD: restrict activity, **offer surgery (I, B)**\n- Left from right sinus, interarterial, asymptomatic: **offer surgery (I, B)**; no competitive sport unrepaired (I, B)\n- Right from left sinus, asymptomatic, negative stress imaging: sport after counselling (IIa, C)\n- Repair must remove intramural course and ostial narrowing (I, B); PA translocation adjunct (IIb, C)\n- Catheter if surgery prohibitive: IIb, C",
+  "sec": "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations",
+  "src": "Brothers et al. JTCVS 2017 (Guideline Central summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When can a patient return to sport after AAOCA repair (AATS 2017)?",
+  "a": "- At least **3 months** after surgery if symptom-free and stress test negative (I, C)\n- After aborted SCD: **12 months** for competitive sport; 3 months for recreational (IIa, C)\n- AED and trained staff at competitions and training (I, B)",
+  "sec": "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations",
+  "src": "Brothers et al. JTCVS 2017 (Guideline Central summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ACC/AHA 2025 differ from AATS 2017 on AAOCA in adults?",
+  "a": "- First imaging: AATS TTE (I, B); ACC/AHA **coronary CTA (1)**\n- Stress: ACC/AHA prefers exercise or dobutamine stress to vasodilator\n- Asymptomatic high-risk left-from-right: AATS offer surgery (I, B); ACC/AHA surgery reasonable (2a)\n- Asymptomatic right-from-left: ACC/AHA observation or surgery (2b)\n- ACC/AHA: SCD mainly at extreme exertion and **under 35**; no benefit in asymptomatic middle-aged without high-risk features",
+  "sec": "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations",
+  "src": "AATS 2017; ACC/AHA ACHD 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the viva summary line for AAOCA surgery.",
+  "a": "- **Symptoms or aborted SCD → surgery** whichever coronary is anomalous\n- **Left-from-right interarterial → surgery even without symptoms**\n- Asymptomatic right-from-left with negative stress imaging → sport after counselling",
+  "sec": "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations",
+  "src": "AATS 2017 summary",
+  "tag": "viva"
+ },
+ {
+  "q": "Which new consensus should Fontan anticoagulation lines be checked against?",
+  "a": "- **AATS 2026 expert consensus** on antithrombotic management of neonates and infants (5 May 2026; 34 statements)\n- Statements not yet read",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline Central rundown (secondary list only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Viva: 4-day-old cyanosed with obstructed supracardiac TAPVC. How do you diagnose and stabilise?",
+  "a": "- Echo: no veins to LA; ascending vertical vein, big innominate/SVC; RV overload; R→L atrial flow; turbulence in pathway; check arch/LV (HLHS can coexist)\n- Stabilise: O2, ventilation, inotropes, PG as needed, ECMO if needed; septostomy or vertical vein stent to buy time\n- **Every TAPVC repaired once stable**; obstructed is an emergency\n- Avoid PG and pulmonary vasodilators in unobstructed TAPVC",
+  "sec": "Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)",
+  "src": "TSRA Clinical Scenarios ch. 77",
+  "tag": "viva"
+ },
+ {
+  "q": "What if a baby cannot wean from the ventilator after TAPVC repair with a right effusion?",
+  "a": "- Suspect **obstruction of the right pulmonary veins**\n- TTE, then CT, MRI or catheter\n- Revise, often **sutureless**",
+  "sec": "Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)",
+  "src": "TSRA Clinical Scenarios ch. 77",
+  "tag": "viva"
+ },
+ {
+  "q": "How is PAPVR with pulmonary hypertension assessed, and how is it repaired?",
+  "a": "- Catheter for PVR: normal or falling with 100% O2/NO → **repair**; fixed → ASD closure with lung or heart-lung transplant\n- Sinus venosus ASD: sternotomy, bicaval with tapes, superior atriotomy, pericardial baffle to LA, often second patch at cavoatrial junction\n- Veins too high: **Warden**\n- Commonest PAPVR: chapter says left upper to innominate; Said 2012 says right upper/middle to SVC (both stated)",
+  "sec": "Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)",
+  "src": "TSRA Clinical Scenarios ch. 77; Said 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key facts about HLHS presentation?",
+  "a": "- **3 to 4%** of CHD but over a quarter of neonatal cardiac deaths\n- Needs duct for systemic flow and ASD for mixing\n- **10%** have restrictive or absent atrial communication – collapse at birth\n- Signs: cyanosis, no murmur, single loud S2, hepatomegaly, cold peripheries",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you stabilise a neonate with HLHS in shock?",
+  "a": "- **PGE1 0.01 to 0.05 µg/kg/min**\n- Emergency balloon septostomy for restrictive septum (surgical septectomy if fails)\n- Ventilation, inotropes, correct acidosis\n- Balance Qp:Qs with inspired O2 and CO2 (PVR) and alpha agents (SVR)\n- Then staged palliation (most) or primary transplant (>20% die waiting)",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the Norwood operation steps (TSRA Clinical Scenarios ch. 79).",
+  "a": "- Cannulate MPA near duct and RAA; snare branch PAs; cool to 18°C\n- Transect MPA below bifurcation, patch confluence\n- Arrest; ligate duct; septectomy\n- Open aorta from beyond ductal insertion along lesser curve to MPA level; join MPA to ascending aorta; **homograft patch** to arch\n- Recannulate neoaorta, rewarm, **3.5 mm modified BT shunt**",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the HLHS anatomical subtypes and their frequency?",
+  "a": "- **AA/MA** ~40%\n- **AA/MS** 30%\n- **AS/MS** 25% (some reach biventricular repair)\n- **AS/MA** 5% (highest risk)",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79",
+  "tag": "classification"
+ },
+ {
+  "q": "How is a baby managed after Norwood stage I, and interstage?",
+  "a": "- Labile; target sats **low to mid 80s**; aspirin\n- About **21 days** in hospital (feeding)\n- Interstage: extra oxygen drops PVR and steals systemic flow\n- Monitor saturation and weight",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare BT shunt and RV-PA conduit at Norwood in the SVR trial at 12 years.",
+  "a": "- Transplant-free survival **59% RV-PA vs 54% BT** (P=0.11)\n- RV-PA better before stage 2 (HR 0.64), worse stage 2 to Fontan (HR 1.57), no difference after Fontan\n- RV-PA: more catheter interventions (13.7 vs 10.6 per 100 pt-years), more PLE (5% vs 2%)\n- Book: early survival favours RV-PA, more reinterventions (consistent)",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "Goldberg et al. Circulation 2023 (PMC via summarising tool)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which HLHS neonates suit a hybrid approach, and what does it involve?",
+  "a": "- High risk: prematurity, **under 2.5 kg**, RV dysfunction, TR, shock, syndromes (e.g. 2 kg, 32 weeks, lactate 7, RV EF 40%)\n- **Ductal stent, bilateral PA bands**, septostomy if needed\n- Then comprehensive stage II (Glenn plus arch)\n- More PA stenosis; no powered RCT\n- Antegrade cerebral perfusion alternative to DHCA: 40 mL/kg/min at 26–28°C (g10: 50)",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the stage-by-stage survival figures for HLHS?",
+  "a": "- Standard-risk stage I survival ~**90%** (TSRA CS); g10 quotes STS operative mortality 15–20% and 60% transplant-free at 6 years (SVR)\n- Over 80% reach stage II; **95%** survive stage II; **over 98%** the Fontan\n- 10-year survival over 65 to 70%\n- Glenn at 3–6 months; Fontan 2–4 years with 18–22 mm PTFE and 4 mm fenestration",
+  "sec": "Viva case: HLHS presenting in shock at 48 hours (TSRA Clinical Scenarios ch. 79)",
+  "src": "TSRA Clinical Scenarios ch. 79; g10",
+  "tag": "number"
+ },
+ {
+  "q": "Viva: 2-month-old with heart failure, Q waves in I, aVL, V4–6, severe MR. What is the mechanism and how do you prove ALCAPA?",
+  "a": "- As PVR falls, flow reverses into PA (**steal**) → LV ischaemia; most present at 4–6 weeks; feeding brings on angina\n- Echo: dilated LV, big RCA, reversed flow into PA, MR, bright EFE\n- **Echo can find but not exclude ALCAPA**: catheter (single big RCA, blush into PA, step-up) or MR angiography; CT limited by tachycardia",
+  "sec": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "src": "TSRA Clinical Scenarios ch. 83",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe direct aortic reimplantation for ALCAPA.",
+  "a": "- Surgery within days; minimal handling pre-bypass (VF)\n- High aortic cannula, bicaval, root cardioplegia, LV vent via RSPV\n- **Snare both PAs** so cardioplegia not lost into PA\n- Transect MPA, large button, free left main\n- Left posterolateral aortotomy (30–40% smaller than button); avoid tension; 7-0 polypropylene\n- Pericardial patch to PA sinus; rejoin PA; LA line",
+  "sec": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "src": "TSRA Clinical Scenarios ch. 83",
+  "tag": "technique"
+ },
+ {
+  "q": "What should be done with the mitral valve at ALCAPA reimplantation, and how do you handle a failing LV?",
+  "a": "- **Leave the valve**: MR from annular dilatation or ischaemic papillary muscles improves as LV recovers (near normal in 1–2 years)\n- Off bypass hypotensive with high LAP: support aggressively; **ECMO early**; most recover in 48–72 h\n- Ongoing ischaemia on support: catheter to check the reimplant",
+  "sec": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "src": "TSRA Clinical Scenarios ch. 83",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage ALCAPA from the non-facing sinus, or adult-type ALCAPA?",
+  "a": "- Non-facing sinus: still reimplant, making a **tube of PA wall** to lengthen; or Takeuchi (risks supravalvar PS, baffle leak)\n- Adult (e.g. 30-year-old on CT): right dominance or restrictive ostium, big collaterals; angina, syncope, MR with preserved LV → **operate electively** for SCD risk",
+  "sec": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "src": "TSRA Clinical Scenarios ch. 83",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: 10-year-old with exertional chest pain, left coronary from right sinus with intramural course. What do you do?",
+  "a": "- AAOCA ~1/3 of coronary anomalies; 2nd commonest SCD cause in young athletes\n- TTE with colour finds most (acute angulation, intramural diastolic flow); CT/MRI if inconclusive\n- **Stress tests often falsely negative** (chapter); AATS recommends them (I, B)\n- Symptomatic anomalous left, intramural: **operate – unroofing**",
+  "sec": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
+  "src": "TSRA Clinical Scenarios ch. 84; AATS 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the steps of coronary unroofing for AAOCA.",
+  "a": "- TOE; high aortic cannula, two-stage venous, moderate hypothermia, LV vent\n- Clamp, root cardioplegia, transverse aortotomy\n- Find slit-like ostium, probe along intramural tunnel to correct sinus\n- Open the common wall along whole intramural course\n- **Tack intima to intima with 8-0 polypropylene**\n- Near a commissure: take down and resuspend (AR risk), or make neo-ostium",
+  "sec": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
+  "src": "TSRA Clinical Scenarios ch. 84",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the options for interarterial AAOCA without an intramural segment?",
+  "a": "- **Reimplant** the button into the correct sinus (as for ALCAPA)\n- **PA translocation**: divide MPA at confluence, patch, reconnect to longitudinal LPA incision toward left hilum\n- AATS 2017 lists PA translocation as adjunct only (IIb, C)",
+  "sec": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
+  "src": "TSRA Clinical Scenarios ch. 84; AATS 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a coronary artery fistula closed?",
+  "a": "- Commonest from RCA or LAD, into RV; close if symptomatic or large\n- On bypass: open RA, find opening via tricuspid (root cardioplegia shows it), purse-string from inside; TOE for residual\n- Distal LAD with no viable muscle: off bypass, **test-occlude** then tie just proximal\n- Cardioplegia not arresting: running off through fistula – **compress it** or give retrograde",
+  "sec": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
+  "src": "TSRA Clinical Scenarios ch. 84",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the take-home points of Bianco 2026 on late Fontan baffle failure?",
+  "a": "- Goal: better **functional capacity and QoL**, not normal saturation alone\n- Balance oxygenation vs higher venous pressure, lower preload and output\n- Historical reintervention indications: arrhythmia, cyanosis, failing physiology, exercise intolerance, PLE, AVVR\n- Lifelong MDT surveillance: arrhythmia, thromboembolism, liver, thrombocytopenia, neuro sequelae, collaterals, lymphatics",
+  "sec": "Late Fontan baffle failure presenting with neurological events and cyanosis: transcatheter versus surgical repair (Bianco 2026)",
+  "src": "Bianco et al. JACC Case Reports 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the anatomy of the two left isomerism patients in Perens 2025.",
+  "a": "- Both: **interrupted IVC with azygos continuation**, ipsilateral pulmonary veins, common atrium, concordant VA, **bilateral hyparterial bronchi**, cleft mitral valve\n- Single SVC receiving azygos and hepatic veins draining to atrium connected to LV\n- Case 1 congenital complete heart block (paced)\n- Baseline SpO2 80–90%",
+  "sec": "Intra-atrial baffle biventricular repair in left atrial isomerism (polysplenia) heterotaxy with 3D reconstruction (Perens 2025)",
+  "src": "Perens et al. Front Cardiovasc Med 2025",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What did the Mayo PAPVC series show about early SVC obstruction after Warden and late interventions?",
+  "a": "- One 62-year-old: early SVC obstruction after Warden despite good technique → same-day conversion to modified Warden with **16 mm ringed PTFE**\n- Late SVC obstruction after Warden (two toddlers, one adult): **balloon and stent**, no residual\n- Two PV reoperations, both with untreated autologous pericardial baffles\n- Pacemaker 3%",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012",
+  "tag": "complication"
+ },
+ {
+  "q": "What did Iyer and others report on two-patch vs single-patch PAPVC repair and Warden SVC obstruction?",
+  "a": "- Iyer: SVC obstruction 6/18 single vs 2/19 two-patch; PV obstruction 9 vs 0 (22 months)\n- Mayo: no difference in late SVC (5% vs 4%) or PV obstruction\n- Warden SVC obstruction elsewhere: Gustafson 1/40; Stewart 1/5 (incomplete RAA trabeculation excision)\n- Nicholson lateral caval approach (66): no deaths, no obstruction, all sinus",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012 discussion",
+  "tag": "trial"
+ },
+ {
+  "q": "Why might caval division be expected to cause less sinus node dysfunction, and what was found?",
+  "a": "- RA incision need not cross the cavoatrial junction near the node\n- But **supraventricular arrhythmia was highest** after caval division in the Mayo series (22%)\n- No significant difference between groups in dysrhythmia or sinus node dysfunction overall",
+  "sec": "PAPVC repair: single-patch, two-patch and caval division (Warden) techniques compared",
+  "src": "Said et al. JTCVS 2012",
+  "tag": "complication"
+ },
+ {
+  "q": "What patients and associated lesions were in the Kim 2014 RAA flap Warden series?",
+  "a": "- 10 patients, median age 5.7 years\n- Right upper vein only 80%; drainage to SVC 8, SVC-RA junction 2\n- Sinus venosus ASD 70%; persistent left SVC 4 (cannulated directly)\n- Cannulation: aorta, IVC, **innominate vein**; moderate hypothermia\n- Pericardium treated with 0.6% glutaraldehyde",
+  "sec": "Modified Warden procedure with a right atrial appendage flap",
+  "src": "Kim et al. Korean J Thorac Cardiovasc Surg 2014",
+  "tag": "technique"
+ },
+ {
+  "q": "How should cyanosis after ASD closure be explained, and what TSRA points concern left SVC at reoperation?",
+  "a": "- Eustachian valve included in patch → IVC baffled to LA → **cyanosis after bypass**\n- Adults (ch. 113): persistent left SVC makes dissection, bypass and myocardial protection harder at reoperation\n- Persistent LSVC needs **bilateral bidirectional Glenn** (ch. 107)\n- Left horn of sinus venosus → coronary sinus and oblique vein of LA",
+  "sec": "Systemic venous anomalies: drawing of the left SVC problems",
+  "src": "TSRA ch. 87, 92, 107, 113",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a Glenn performed with bilateral SVCs, and what happens with an absent right SVC?",
+  "a": "- One small SVC: tie it, single Glenn\n- Both large: **bilateral bidirectional Glenn**; Brazilian team doesn't cannulate cavae, does left anastomosis first\n- Absent right SVC (isolated LSVC): route to RA or into enlarged CS; usually with other anomalies\n- LSVC associations: coarctation ~21%, right arch ~16%",
+  "sec": "Systemic venous anomalies: left SVC and interrupted IVC, checked against primary sources",
+  "src": "Braz J Cardiovasc Surg 2025; Azizova 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How long does recovery of saturation take after hepatic vein redirection post-Kawashima?",
+  "a": "- Case: Kawashima at 10 months, redirection at 3 years; sats 60–65% → ~85% at 4 weeks → 90–93% at 9 months → 95–100% at 3 years\n- Series: McElhinney 76→90% (6.3 years); Brown 75→95%; Kutty 76→89%\n- Profound desaturation before redirection predicts worse result",
+  "sec": "Kawashima operation: what it leaves out and why the hepatic veins matter",
+  "src": "Larsen et al. J Cardiothorac Surg 2013",
+  "tag": "number"
+ },
+ {
+  "q": "Which TAPVC repair technique suits each anatomical type in the TSRA Clinical Scenarios case?",
+  "a": "- **Supra- and infracardiac**: confluence to back of LA; ligate and divide vertical vein\n- **Cardiac**: unroof CS into ASD, patch over both\n- **Veins to SVC**: intra-atrial baffle across septum\n- **Small veins or confluence stenosis**: sutureless (open LA and veins past narrowing, sew LA to pericardium)\n- Bypass, often DHCA; ligate duct; close ASD",
+  "sec": "Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)",
+  "src": "TSRA Clinical Scenarios ch. 77",
+  "tag": "technique"
+ },
+ {
+  "q": "What forms of PAPVR exist beyond the sinus venosus type, and what should you look for?",
+  "a": "- To SVC **without ASD**\n- **Scimitar**: right veins to IVC, systemic arterial supply from abdominal aorta, often sequestration\n- Look for heart failure, arrhythmia, paradoxical embolism\n- 4-month-old with murmur, RUL vein to SVC and ASD = PAPVR with sinus venosus ASD",
+  "sec": "Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)",
+  "src": "TSRA Clinical Scenarios ch. 77",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the differential for infant heart failure, and what are the signs of ALCAPA?",
+  "a": "- Differential: DCM, myocarditis, Kawasaki, Ebstein, big VSD, primum ASD, AVSD, coarctation, duct, AS/LVOTO, AR or MR, **ALCAPA**\n- ALCAPA signs: precordial heave, MR murmur, gallop, crepitations, hepatomegaly; feeding brings on angina\n- Classic symptoms with inconclusive echo still need catheter exclusion",
+  "sec": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "src": "TSRA Clinical Scenarios ch. 83",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a mid-vessel lateral coronary fistula closed, and what are the AAOCA pearls?",
+  "a": "- Mid-vessel lateral fistula: **pledgeted 3-0 sutures under the artery** (risk of hitting a perforator or residual)\n- Test-occlude before tying any fistula off bypass\n- AAOCA: symptoms or ischaemia → surgery for any type; exam and ECG usually normal; first event may be SCD\n- Left-sided fistula drainage gives AR-like physiology",
+  "sec": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
+  "src": "TSRA Clinical Scenarios ch. 84",
+  "tag": "technique"
+ }
+]

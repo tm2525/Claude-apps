@@ -1,0 +1,422 @@
+[
+ {
+  "q": "What are the nine critical conditions in the JCST cardiothoracic curriculum?",
+  "a": "1. Aortic dissection\n2. Stridor\n3. Secondary or tension pneumothorax\n4. Cardiac tamponade\n5. Acute haemothorax\n6. Low cardiac output after cardiac surgery\n7. Endocarditis, native or prosthetic\n8. Respiratory failure after thoracic surgery\n9. Myocardial ischaemia or infarction",
+  "sec": "The list and the standard",
+  "src": "JCST curriculum 2026, appendix 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What evidence is required for the critical conditions, and where are they examined?",
+  "a": "- **CEX or CBD at level 4** by certification; no minimum number\n- Examined in **ISB section 2** (clinical and oral)",
+  "sec": "The list and the standard",
+  "src": "JCST curriculum 2026, appendices 3 and 9",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does acute aortic dissection present, and what proportion is painless?",
+  "a": "- Abrupt severe chest or back pain; about **6.4% painless**\n- Hypotension or shock\n- Type A: effusion, AR, coronary involvement (often **right coronary**), stroke\n- Pulse deficit, neurology, limb or gut ischaemia",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD (Cardiac 6)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the aortic dissection detection risk score (ADD-RS) used?",
+  "a": "- 1 point each: high-risk condition, pain, examination\n- **2 or more**: CT neck to pelvis without delay\n- **Under 2**: CXR, bloods, D-dimer; D-dimer **under 500 ng/mL** makes dissection unlikely",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD, I B",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the immediate actions in suspected acute aortic dissection, and what must be avoided?",
+  "a": "- Arterial line, ICU\n- IV **labetalol or esmolol first**; vasodilator only after rate control; opiates\n- **No thrombolysis or dual antiplatelets** until the aorta is imaged (lytics or heparin and aspirin for misdiagnosed type A caused fatal bleeding)",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024; EACTS/STS 2024; last point from 2018 review, no guideline wording found",
+  "tag": "drug"
+ },
+ {
+  "q": "What BP and heart rate targets do ESC 2024 and EACTS/STS 2024 give for acute aortic dissection?",
+  "a": "- **ESC 2024**: SBP **under 120** mmHg, HR **60 or less**\n- **EACTS/STS 2024**: SBP **100 to 120**, HR **60 to 80**\n- Accept higher BP with malperfusion, spinal or brain injury",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Which imaging tests are recommended in suspected aortic dissection, with their classes?",
+  "a": "- **ECG-gated CT neck to pelvis** first line (I C): sensitivity 100%, specificity 98%\n- Focused TTE (I C)\n- TOE if unstable (I B)\n- CMR if no CT (IIa C)",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which classification systems are used for acute aortic dissection, and what are the GERAADA risk bands?",
+  "a": "- Stanford, DeBakey\n- **TEM** (type, entry E0 to E3, malperfusion M0 to M3), recommended (IIa C)\n- Penn class\n- GERAADA 30-day risk: low **under 15%**, high **over 30%**",
+  "sec": "1. Aortic dissection",
+  "src": "EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the guideline recommendations for the surgical repair of type A dissection?",
+  "a": "- Emergency surgery (I B)\n- Tear-oriented repair (I B)\n- **Open distal anastomosis** (I B)\n- Hemi-arch if no arch tear (I B)\n- Valve resuspension if root partly dissected (I B)\n- Operate despite **non-haemorrhagic stroke** (IIa B)",
+  "sec": "1. Aortic dissection",
+  "src": "EACTS/STS 2024, ESC 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should tamponade complicating type A dissection be handled before theatre?",
+  "a": "- **Do not drain** unless arresting\n- Then remove only enough to restore output on the way to theatre\n- ESC 2024 allows pericardial puncture in arrest",
+  "sec": "1. Aortic dissection",
+  "src": "Memory row, not checked; ESC 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How is acute type B dissection managed, and what defines complicated disease?",
+  "a": "- Medical therapy for all (I B)\n- Complicated: rupture, malperfusion, extension, expansion, refractory hypertension or pain **over 12 h** → **emergency TEVAR** first line (I B); open if anatomy unfavourable\n- Uncomplicated with high-risk features: TEVAR at **14 to 90 days** (IIa B)",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the untreated and operative mortality of type A dissection according to ESC and EACTS/STS?",
+  "a": "- Untreated: **1 to 2% per hour**, ~50% dead in 48 h (ESC 2024); **0.5% per hour** (EACTS/STS 2024, IRAD)\n- Operative mortality: **17 to 25%** (ESC) or **15 to 18%** (EACTS/STS)",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How common is malperfusion in type A dissection and how does it affect in-hospital mortality?",
+  "a": "- Malperfusion in about **30%**\n- Mesenteric malperfusion: **65 to 95%** mortality\n- In-hospital mortality: with shock **56%**, branch involvement **28.6%**, none **4.4%**",
+  "sec": "1. Aortic dissection",
+  "src": "ESC 2024 PAAD; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How does upper airway obstruction causing stridor present, and what do voice change and hoarseness suggest?",
+  "a": "- Exertional then rest dyspnoea, noisy breathing, wheeze or stridor; often **mislabelled adult asthma**\n- Voice change or stridor: glottic or subglottic disease\n- Hoarseness with tumour: nerve or nodal involvement",
+  "sec": "2. Stridor",
+  "src": "TSRA Review (Thoracic 12)",
+  "tag": "decision"
+ },
+ {
+  "q": "What settings should you consider in a cardiothoracic patient with stridor?",
+  "a": "- Post-intubation or tracheostomy stenosis (**A-shaped** stomal, **O-shaped** cuff)\n- Tracheal tumour\n- After tracheal resection\n- Tracheobronchial injury in trauma\n- Oesophageal stent\n- Aortic aneurysm compression\n- Retrosternal goitre",
+  "sec": "2. Stridor",
+  "src": "Thoracic 12, 15, 18; Cardiac 6",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the immediate measures for stridor, and the trauma airway approach?",
+  "a": "- Buy time: **steroids, nebulised adrenaline, heliox**\n- Benign obstruction is rarely a true emergency\n- Trauma (stridor or cannot ventilate after intubation): **bronchoscopic intubation past the injury**; surgical airway",
+  "sec": "2. Stridor",
+  "src": "TSRA Review; ch. 114 and 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How is tracheal stenosis investigated and definitively managed?",
+  "a": "- CT with coronal/sagittal reconstruction (start, end, subglottic space; insp/exp for malacia); flexible bronchoscopy\n- Flow-volume loop shows fixed obstruction but adds little\n- **Rigid bronchoscopy** same sitting (dilate, core out, secure distal airway) with tracheostomy set open; resection when fit\n- No permanent **metal stent** in an operable benign stenosis",
+  "sec": "2. Stridor",
+  "src": "TSRA Review; stent point FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What complications follow tracheal resection, how are they managed, and what length can be resected?",
+  "a": "- Days to weeks: infection, surgical emphysema, voice change, stridor\n- Secure airway with tracheostomy, drain, muscle cover, reconstruct later\n- Resectable length: **half the trachea**\n- Stridor at rest: lumen **under 5 to 6 mm**, ~**over 70%** obstruction (tab gives about 5 mm)",
+  "sec": "2. Stridor",
+  "src": "TSRA ch. 41; lumen figure FRCS Atlas draft, unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "How is tension pneumothorax recognised and treated in hospital and pre-hospital?",
+  "a": "- Clinical: hypotension, distended neck veins, tracheal deviation, absent breath sounds; **do not wait for a film**; not a size threshold\n- Hospital: decompress before imaging (NG39)\n- Pre-hospital: decompress only if unstable; **open thoracostomy** rather than needle if expertise available, then drain\n- Trauma: chest drain at once; needle only if no drain to hand",
+  "sec": "3. Secondary or tension pneumothorax",
+  "src": "NICE NG39/NG40; TSRA Review ch. 114",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage a tension pneumothorax in a ventilated patient after cardiac surgery?",
+  "a": "- FiO2 **100%**, PEEP off, bag, listen both sides\n- Large-bore cannula **2nd intercostal space, mid-clavicular line**\n- Then drain or open the pleura at resternotomy",
+  "sec": "3. Secondary or tension pneumothorax",
+  "src": "CSU-ALS (Cardiac 10, 17)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the BTS 2023 high-risk features in pneumothorax and what do they prompt?",
+  "a": "- Haemodynamic compromise (tension), significant hypoxia, bilateral, underlying lung disease, **50 or over with smoking history**, haemopneumothorax\n- → Chest drain if safe, else CT then drain",
+  "sec": "3. Secondary or tension pneumothorax",
+  "src": "BTS 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a secondary spontaneous pneumothorax managed, and how is size defined?",
+  "a": "- Small: admit and observe; large: **always drain**\n- Ambulatory management **not** for SSP\n- Talc may be considered at first episode if recurrence hazardous\n- Size: TSRA large = **3 cm** apex to cupola (~35% collapse); BTS \"sufficient size\" usually **2 cm** or more, or any size on CT safely accessible",
+  "sec": "3. Secondary or tension pneumothorax",
+  "src": "TSRA ch. 23; BTS 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "When should a surgical opinion be sought in pneumothorax, and what operation is done?",
+  "a": "- First pneumothorax with tension\n- First SSP with significant compromise\n- Persistent leak (BTS 2010: opinion at **3 to 5 days**)\n- Surgery: resect bleb plus **pleurodesis or pleurectomy**",
+  "sec": "3. Secondary or tension pneumothorax",
+  "src": "BTS 2023; TSRA ch. 23",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the recurrence figures for secondary pneumothorax and the effect of surgery?",
+  "a": "- Recurrence after first SSP **13 to 39%** (PSP 32%)\n- Surgery at first presentation: **54 vs 298 per 1000** (RR 0.18); SSP **124 vs 478**\n- VATS **31** vs thoracotomy **15** per 1000 recurrence\n- Occult pneumothorax on ventilator: up to **20%** progress to tension",
+  "sec": "3. Secondary or tension pneumothorax",
+  "src": "BTS 2023; TSRA ch. 23, 115",
+  "tag": "number"
+ },
+ {
+  "q": "How does medical cardiac tamponade present?",
+  "a": "- Beck triad (often absent if slow)\n- Tachycardia, SBP **under 90**\n- Pulsus paradoxus (fall **10 mmHg** or more)\n- Low voltage, electrical alternans",
+  "sec": "4. Cardiac tamponade",
+  "src": "ESC 2025 pericarditis",
+  "tag": "decision"
+ },
+ {
+  "q": "How is tamponade recognised after cardiac surgery and in trauma?",
+  "a": "- After surgery: falling index and urine, rising and **equalised** filling pressures, acidosis, rising inotropes, narrow pulse pressure; drains stop suddenly; a **clinical diagnosis**\n- Trauma: shock with wound in the cardiac box; FAST positive",
+  "sec": "4. Cardiac tamponade",
+  "src": "TSRA Review ch. 86, 114, 116",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the immediate actions for tamponade, including arrest after cardiac surgery?",
+  "a": "- Avoid **positive-pressure ventilation and diuretics**; short fluid bolus may help\n- Unstable after surgery: re-open, at the bedside if needed\n- Arrest: **resternotomy within 5 minutes**; in protocol until **day 10**, then senior decision\n- External massage ineffective for tamponade",
+  "sec": "4. Cardiac tamponade",
+  "src": "ESC 2025; TSRA ch. 116; CSU-ALS",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the echocardiographic signs of tamponade with their thresholds?",
+  "a": "- RA collapse **over 0.34** of cycle (sensitivity >90%, specificity 100%)\n- RV diastolic collapse (over a third of cycle after surgery)\n- IVC **over 20 mm** with **under 50%** fall\n- Mitral E variation **over 25 to 30%**\n- ESC triage score: immediate drainage if **over 6 points** from ≥2 categories (consensus, not validated)",
+  "sec": "4. Cardiac tamponade",
+  "src": "ESC 2025 Table 17, Figure 12; TSRA ch. 86",
+  "tag": "number"
+ },
+ {
+  "q": "How is tamponade drained definitively in each setting?",
+  "a": "- Medical: echo- or fluoroscopy-guided **pericardiocentesis** (I C)\n- Purulent or needle not feasible: surgical drainage (I C)\n- Relapsing: **pleuro-pericardial window** (I C)\n- Early after cardiac surgery: re-sternotomy\n- Trauma: theatre or resuscitative thoracotomy, **not pericardiocentesis**",
+  "sec": "4. Cardiac tamponade",
+  "src": "ESC 2025; TSRA ch. 86, 114",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is malignant pericardial effusion managed under ESC 2025, and what changed?",
+  "a": "- **Extended drainage 3 to 6 days** (I B)\n- **No talc**: ESC 2025 replaces the TSRA talc or doxycycline option",
+  "sec": "4. Cardiac tamponade",
+  "src": "ESC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What volumes of pericardial fluid cause tamponade, and what is the complication rate of pericardiocentesis?",
+  "a": "- Fast haemopericardium: **200 to 300 ml**\n- Slow: up to **1 to 2 litres**\n- Normal fluid **15 to 20 ml**\n- Pericardiocentesis complications **4 to 10%**",
+  "sec": "4. Cardiac tamponade",
+  "src": "ESC 2025; TSRA ch. 86",
+  "tag": "number"
+ },
+ {
+  "q": "How is acute traumatic haemothorax recognised and drained initially?",
+  "a": "- Shock, dull chest, white-out on film\n- Treat as major trauma first (airway, tension, massive haemothorax, tamponade)\n- Large-bore drain: **28 to 32F**, 5th space between anterior and mid-axillary lines, cell salvage ready (Atlas, unchecked)\n- Large left haemothorax may mean **aortic injury**",
+  "sec": "5. Acute haemothorax",
+  "src": "TSRA Review ch. 114, 115; drain size FRCS Atlas draft, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "What drain-output thresholds indicate thoracotomy for traumatic haemothorax?",
+  "a": "- **Over 1,500 ml** at once\n- **Over 250 ml/h for 2 to 4 h** (ch. 115) or **200 ml/h** (ch. 114)\n- Over 1,500 ml in 24 h\n- Thoracic 10: 1,000 to 1,500 mL on insertion, >200 mL/h for 2 to 4 h, continuing transfusion\n- Atlas: >150 mL/h if elderly/frail, or >20 mL/kg immediate\n- **Physiology overrides the numbers**",
+  "sec": "5. Acute haemothorax",
+  "src": "TSRA Review ch. 114, 115; Thoracic 10; Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How should retained haemothorax be managed, and when?",
+  "a": "- **VATS washout with decortication** rather than another drain (level I)\n- Within **72 hours** (level II); thoracic tab: ideally 3 to 7 days; Atlas: 3 to 5 days\n- Subacute (7 to 14 days), high-risk: intrapleural thrombolysis acceptable (level III)\n- Empyema follows retained blood in up to **25%**",
+  "sec": "5. Acute haemothorax",
+  "src": "TSRA ch. 115; thoracic course tab; FRCS Atlas draft",
+  "tag": "decision"
+ },
+ {
+  "q": "What re-exploration thresholds for bleeding after cardiac surgery do the different sources give?",
+  "a": "- TSRA ch. 118: **500 ml** first hour, 400 ml/h for 2 h, 300 ml/h for 3 h, **1 litre in 4 h**\n- TSRA ch. 50: 400, 300, 200 ml/h\n- Cardiac 12 (Adreak): >700 to 1000 mL first hour, >400 for 2 h, 300 for 3 to 4 h, 200 for 4 to 5 h\n- Early re-exploration (within 4 h) may improve outcome; re-exploration mortality **15%**",
+  "sec": "5. Acute haemothorax",
+  "src": "TSRA ch. 118, 50; Cardiac 12; EACTS PBM 2024; ACTACC audit 2018",
+  "tag": "number"
+ },
+ {
+  "q": "How is low cardiac output syndrome after cardiac surgery recognised, and what is its normal course?",
+  "a": "- Low index with raised left filling pressures, raised resistance, poor perfusion: oliguria, congestion, confusion, rising lactate\n- Function normally dips at **6 to 8 h**, recovers in **24 to 48 h**\n- LCOS after CABG **5 to 10%** (inotrope or support >30 min)",
+  "sec": "6. Low cardiac output after cardiac surgery",
+  "src": "TSRA Review ch. 50, 116",
+  "tag": "physiology"
+ },
+ {
+  "q": "What framework and causes do you use for low cardiac output after cardiac surgery?",
+  "a": "- Rate/rhythm, preload, contractility, afterload; then exclude **tamponade and graft failure**\n- Preload: bleeding, tamponade, tension, RV failure\n- Contractility: stunning, ischaemia, graft failure, acidosis, low calcium\n- Afterload: vasoconstriction, **SAM**, outflow obstruction\n- Rhythm: AF, block, VA",
+  "sec": "6. Low cardiac output after cardiac surgery",
+  "src": "TSRA Review ch. 116",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you choose inotropes and other immediate measures for LCOS?",
+  "a": "- Pace via epicardial wires or amiodarone\n- Volume to a narrow optimum\n- **Dobutamine, milrinone** for high SVR or RV; **adrenaline** for low SVR\n- Alpha agonist for vasoplegia; IABP\n- RV: adrenaline or milrinone, inhaled NO or epoprostenol\n- Acute graft failure: emergency **angiography** preferred to re-operation",
+  "sec": "6. Low cardiac output after cardiac surgery",
+  "src": "TSRA Review ch. 116, 118",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the haemodynamic targets in LCOS and when should you act on cardiac index?",
+  "a": "- MAP **over 65**, CVP **10 to 12**, urine **0.5 to 1 ml/kg/h**, falling lactate, CI **over 2.0 to 2.2**, Hb ≥**7 g/dL**, SvO2 **over 60%**\n- Normal CI 2.5 to 4.0 L/min/m²\n- Act on **CI under 2.0** once rate, rhythm, loading corrected and tamponade excluded",
+  "sec": "6. Low cardiac output after cardiac surgery",
+  "src": "TSRA Review ch. 116",
+  "tag": "number"
+ },
+ {
+  "q": "How much flow does each mechanical support device add, and how much does atrial kick contribute?",
+  "a": "- IABP: about **0.5 L/min**\n- Impella, TandemHeart, VA-ECMO: up to **5 to 7 L/min**\n- Atrial kick: **10 to 20%** of output; AF after surgery **30 to 40%**",
+  "sec": "6. Low cardiac output after cardiac surgery",
+  "src": "TSRA Review ch. 50, 116",
+  "tag": "number"
+ },
+ {
+  "q": "How does infective endocarditis present, and how often are emboli and heart failure seen?",
+  "a": "- Fever **over 38°C**, new murmur\n- Embolic events **20 to 50%** (half silent)\n- Heart failure **19 to 73%** of left-sided IE\n- New **AV block** = perivalvular extension",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What defines definite endocarditis by the 2023 ESC modified Duke criteria, and what is new among the major criteria?",
+  "a": "- Definite: **2 major**, or **1 major + 3 minor**, or **5 minor**\n- Majors: typical organisms in two cultures (now including **E. faecalis**); imaging (echo, CT, **PET/CT for PVE whatever time since surgery**)",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023 Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the immediate actions and investigations in suspected endocarditis?",
+  "a": "- Blood cultures **before antibiotics**\n- TTE and TOE in all (unless right-sided NVE with good TTE)\n- Endocarditis Team\n- Cardiac CT: perivalvular extension, coronaries; PET/CT in PVE\n- Cerebral imaging if surgery considered",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the emergency and urgent indications for surgery in left-sided endocarditis (ESC 2023)?",
+  "a": "- **Emergency (<24 h)**: severe regurgitation, obstruction or fistula with refractory pulmonary oedema or shock (I)\n- **Urgent (3 to 5 days)**: severe valve disease with HF; abscess, pseudoaneurysm, fistula, enlarging vegetation, dehiscence, new AV block; persistent infection or resistant organisms (fungi, MRSA, VRE, S. aureus)",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does vegetation size drive surgery in endocarditis, and what are the right-sided indications?",
+  "a": "- Vegetation **10 mm** or more after embolism (I) or with another indication (I)\n- 10 mm or more alone, low risk (IIb)\n- Right-sided, any one: persistent bacteraemia; RV dysfunction from acute severe TR; residual tricuspid vegetation **over 20 mm** after recurrent septic emboli",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023, course pack correction",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does stroke affect timing of endocarditis surgery?",
+  "a": "- Do **not delay** after stroke or TIA if no coma and haemorrhage excluded (I B)\n- Significant intracranial haemorrhage: delay **over 1 month** (IIa C)\n- Stroke-pathway urgent = **48 to 72 h**",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023, Figure 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the definitive surgery for endocarditis and what are its key numbers?",
+  "a": "- Radical debridement and reconstruction\n- Early PVE (**within 6 months**): replacement with complete debridement (I)\n- Surgery survival advantage up to **20% at 1 year**\n- Persistent infection = positive cultures **after 7 days**\n- Perivalvular extension 10 to 30% of NVE; septic shock 5 to 10%",
+  "sec": "7. Endocarditis, native or prosthetic valve",
+  "src": "ESC 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How is respiratory failure after thoracic surgery defined?",
+  "a": "- Hypoxaemic: PaO2 **under 60 mmHg (8 kPa)**\n- Hypercapnic: PaCO2 **over 50 mmHg (6.7 kPa)** with pH **under 7.3**\n- Refractory hypoxaemia, breathlessness, tachycardia days 1 to 3; film lags",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "TSRA Review ch. 117",
+  "tag": "number"
+ },
+ {
+  "q": "Which treatable causes must be excluded in respiratory failure after lung resection?",
+  "a": "- Retention and collapse (bronchoscopic toilet)\n- Pneumonia or aspiration (BAL)\n- Fistula or **torsion** (CT, bronchoscopy; re-explore torsion)\n- PE (CTPA)\n- Cardiac (echo; AF, ischaemia)\n- Fluid\n- Lung injury is a **diagnosis of exclusion**",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "TSRA Review ch. 117, ch. 13",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the timing of primary and secondary acute lung injury after lung resection?",
+  "a": "- Primary: **days 0 to 3**\n- Secondary (after a complication): **days 3 to 12**\n- Post-pneumonectomy oedema is the same process\n- Licker 2003: ALI 4.2%; mortality primary **26%**, secondary **60%**",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "Licker 2003; TSRA ch. 13",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the lung-protective ventilation targets and ARDS management steps?",
+  "a": "- Tidal volume **6 to 8 ml/kg** predicted weight; plateau **under 30 cmH2O**; PEEP; SpO2 **88 to 95%**; pH to **7.25**\n- Berlin: P/F 200 to 300 mild, 100 to 200 moderate, **under 100** severe\n- Prone **16 h/day** within 12 to 24 h; restrict fluid, diuretics\n- Dexamethasone 10 days (DEXA-ARDS; debated after pneumonectomy)",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "TSRA ch. 117, 13",
+  "tag": "number"
+ },
+ {
+  "q": "How should weaning and post-extubation NIV be used after thoracic surgery?",
+  "a": "- Daily SBT on pressure support **5 to 8 cmH2O** plus sedation hold\n- NIV straight after extubation if **over 65** or cardiorespiratory disease\n- **Not** NIV for established post-extubation failure",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "TSRA ch. 117",
+  "tag": "decision"
+ },
+ {
+  "q": "How can acute lung injury after lung resection be prevented?",
+  "a": "- Protective OLV (**under 8 ml/kg**, PEEP 4 to 10): ALI **3.7% → 0.9%**\n- Maintenance fluid **1 to 2 ml/kg/h**; avoid positive balance over about **1.5 litres**\n- Avoid pneumonectomy if a sleeve is possible",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "Licker 2009; Evans and Naidu BET",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the incidence and mortality of ALI/ARDS after lung resection by extent?",
+  "a": "- Needing ventilation **2.45%**: sublobar 0.88%, lobectomy 2.96%, pneumonectomy **7.9%**\n- Hospital mortality **40%** (pneumonectomy 50%)\n- Post-pneumonectomy oedema mortality 60 to 90% (ch. 13)\n- VAP mortality 13%",
+  "sec": "8. Respiratory failure after thoracic surgery",
+  "src": "Dulu 2006; TSRA ch. 13, 117",
+  "tag": "number"
+ },
+ {
+  "q": "How is perioperative myocardial ischaemia recognised after cardiac surgery, and what are its causes?",
+  "a": "- Weigh together: ischaemic ECG, ventricular arrhythmia, biomarker rise, new RWMA, instability\n- Causes: **graft failure ~two thirds**; incomplete revascularisation 6%; new native lesion; poor protection; embolism\n- Direct injury: mitral repair → **circumflex**; tricuspid repair → **RCA**; root → button",
+  "sec": "9. Myocardial ischaemia or infarction (after cardiac surgery)",
+  "src": "ESC/EACTS 2018; EACTS 2024 consensus",
+  "tag": "complication"
+ },
+ {
+  "q": "What should be done for suspected ischaemia after CABG, and how is the revascularisation chosen?",
+  "a": "- Don't wait for troponin peak; **urgent angiography** (I C); ad hoc Heart Team (I C)\n- Emergency **PCI to native vessel or mammary graft**; avoid acutely occluded vein graft and anastomosis\n- Redo surgery: anatomy unsuitable for PCI, several occluded grafts, clear anastomotic error\n- MRI: sensitivity 100%, specificity 98% for new loss of viable myocardium",
+  "sec": "9. Myocardial ischaemia or infarction (after cardiac surgery)",
+  "src": "ESC/EACTS 2018; EACTS 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the Fourth UDMI define type 5 (CABG-related) MI?",
+  "a": "- Within **48 h** of CABG\n- Troponin **over 10 × URL** plus one of: new Q waves, new graft or native occlusion, new loss of viable myocardium or RWMA",
+  "sec": "9. Myocardial ischaemia or infarction (after cardiac surgery)",
+  "src": "Fourth UDMI 2018",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the Fifth UDMI (2026) define procedure-related MI after surgery?",
+  "a": "- Within **30 days**; PCI and surgery same criteria\n- Needs coronary complication and/or new RWMA\n- Troponin only prompts investigation: **over 35 × URL at 24 h** makes MI \"likely\" (threshold called arbitrary)\n- Graft failure after 30 days = primary MI",
+  "sec": "9. Myocardial ischaemia or infarction (after cardiac surgery)",
+  "src": "Fifth UDMI 2026 Box 5, read in full 25 Nov 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ARC-2 and SCAI definitions of periprocedural MI?",
+  "a": "- ARC-2: **over 35 × URL** plus support; **70 × URL** alone = significant injury\n- SCAI: CK-MB **over 10 × URL** or troponin **over 70 × URL** alone",
+  "sec": "9. Myocardial ischaemia or infarction (after cardiac surgery)",
+  "src": "EACTS 2024 Tables 2, 3",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the key numbers for perioperative MI and graft failure after CABG?",
+  "a": "- PMI after CABG **2%**\n- Angiography for suspected PMI: graft failure **62%**, no culprit 31.7%\n- Intraoperative angiography graft failure up to **12%**; clinically apparent ~3%; found in 40 to 80% of symptomatic restudied\n- Troponin I linked to 30-day death: ~**218 × URL** day 1, **59 × URL** days 2 to 3 (VISION)",
+  "sec": "9. Myocardial ischaemia or infarction (after cardiac surgery)",
+  "src": "TSRA ch. 50; EACTS 2024; VISION",
+  "tag": "number"
+ }
+]

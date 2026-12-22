@@ -1,0 +1,807 @@
+[
+ {
+  "q": "Why does lung volume reduction surgery work?",
+  "a": "- Emphysema destroys alveoli and recoil; hyperinflated useless lung crowds better lung, raises auto-PEEP, flattens diaphragm\n- Removing **20–35%** of worst lung at each apex restores recoil and lets diaphragm dome\n- **Palliative**: does not alter the disease",
+  "sec": "Why volume reduction works",
+  "src": "TSRA Review",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the indications for LVRS?",
+  "a": "- Upper lobe predominant, **heterogeneous**\n- FEV1 **<45%**; RV **>150%**; TLC **>100%**\n- PaCO2 **<55 mmHg** (7.3 kPa); PaO2 **>45 mmHg** (6.0 kPa)\n- Completes rehab; stopped smoking **>6 months**\n- 6MWT **>500 feet** (~150 m) after rehab\n- Up to **80%** referred are unsuitable",
+  "sec": "Selection for lung volume reduction surgery",
+  "src": "TSRA Review (kPa/m conversions author's)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the contraindications to LVRS?",
+  "a": "- FEV1 or DLCO **<20%**; FEV1 <15% if >70 yrs\n- Non-upper-lobe or homogeneous\n- PaCO2 >55 mmHg; exercise O2 need >6 L/min\n- Low EF; mean PAP **>35** or systolic >45 mmHg\n- Major comorbidity, obesity/underweight, chest wall deformity, previous pleurodesis or thoracotomy",
+  "sec": "Selection for lung volume reduction surgery",
+  "src": "TSRA Review",
+  "tag": "decision"
+ },
+ {
+  "q": "How is LVRS performed?",
+  "a": "- Bilateral VATS (commonest) or sternotomy: same outcomes\n- Keep areas that deflate fastest; wedge target areas with **buttressed** stapler (PTFE or bovine pericardium)\n- Don't over-resect (space problem)\n- Two apical drains; extubate on table; water seal; avoid steroids",
+  "sec": "The operation and its results",
+  "src": "TSRA Review",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results and complications of LVRS?",
+  "a": "- FEV1 rises about **51%** at 6 months\n- Best in first year; back to baseline by **5 years**\n- Air leak in most; **>7 days in more than half**\n- Cardiac complications up to **20%**\n- Perioperative mortality **5–15%** in some series",
+  "sec": "The operation and its results",
+  "src": "TSRA Review",
+  "tag": "number"
+ },
+ {
+  "q": "What is required for endobronchial valve lung volume reduction?",
+  "a": "- **Intact fissure** and **no collateral ventilation**: quantitative CT, then **Chartis**\n- LIBERATE: gains in FEV1, 6MWT, QoL to 12 months\n- TSRA candidates: age ≤75, BMI <35, stopped smoking >4 months, prednisolone ≤20 mg, <4 admissions/yr and none in 6 weeks, rehab done, no previous lobectomy/LVR/pleurodesis/transplant, no PH",
+  "sec": "Bronchoscopic lung volume reduction",
+  "src": "TSRA Review",
+  "tag": "decision"
+ },
+ {
+  "q": "What other bronchoscopic lung volume reduction techniques exist?",
+  "a": "- **Nitinol coils**: 10–14 per lobe; not limited by collateral ventilation; RENEW (n=315) modest walk gain\n- **Foam sealant, thermal vapour**: limited by pneumothorax, infection, exacerbations\n- **Targeted lung denervation**: RF ablation of vagal fibres; AIRFLOW-3 trial",
+  "sec": "Bronchoscopic lung volume reduction",
+  "src": "TSRA Review",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the TSRA (older) disease-specific criteria for lung transplant listing?",
+  "a": "- General: predicted survival **<2 years** without, good chance of long survival with\n- COPD: BODE **7–10** plus hypercapnic admission, PH/cor pulmonale, or FEV1 <20% with DLCO <20%/homogeneous\n- Fibrosis: refer **at UIP diagnosis**\n- CF: refer FEV1 **<30%**; always bilateral\n- PAH: class III/IV on IV prostacyclin, CI <2, RAP >15\n(Superseded by ISHLT 2021)",
+  "sec": "Lung transplantation: who is listed",
+  "src": "TSRA Review (2014-era criteria)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the traditional and extended lung donor criteria?",
+  "a": "- Traditional: ABO compatible, **<55 years**, PaO2 **>300 mmHg** on 100% O2 with PEEP 5, clear film, normal bronchoscopy\n- Extended: age <65, >20 pack-years with clear CT, sensitive organisms, even unilateral infiltrate\n- Size matching: **height** is key",
+  "sec": "Donor, operation and aftercare",
+  "src": "TSRA Review",
+  "tag": "number"
+ },
+ {
+  "q": "What immunosuppression and prophylaxis are used after lung transplant?",
+  "a": "- Induction in about half (basiliximab or ATG)\n- Maintenance: **steroid, tacrolimus, mycophenolate**\n- Prophylaxis: **co-trimoxazole**, antifungal, **valganciclovir**\n- Bridge: VV or VA-ECMO; best awake, not ventilated",
+  "sec": "Donor, operation and aftercare",
+  "src": "TSRA Review",
+  "tag": "drug"
+ },
+ {
+  "q": "List the main complications after lung transplant and when they occur.",
+  "a": "- **PGD**: first 72 h, ~30%; leading cause of early death\n- Airway ischaemia/dehiscence/stenosis: weeks–months; donor bronchus has **no bronchial arterial supply**: cut short; dilate month 1, stent from month 2\n- Acute rejection: up to 50%, within 3 months; FEV1 fall ≥10%\n- Infection: CMV leading cause\n- BOS: late",
+  "sec": "Donor, operation and aftercare",
+  "src": "TSRA Review",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the survival after lung transplant, single vs bilateral?",
+  "a": "- Median **6 years**\n- Bilateral vs single: **82 vs 78%** at 1 yr; **59 vs 48%** at 5 yrs; **41 vs 23%** at 10 yrs\n- CF does best",
+  "sec": "Donor, operation and aftercare",
+  "src": "TSRA Review",
+  "tag": "number"
+ },
+ {
+  "q": "What is the ISHLT 2021 two-part test for lung transplant candidacy?",
+  "a": "- **>50%** risk of death from lung disease within **2 years** without transplant\n- **>80%** likelihood of **5-year** survival after transplant (if graft works)\n- 2014's >80% 90-day survival item dropped",
+  "sec": "Lung transplant candidates: ISHLT 2021 consensus, general criteria and contraindications",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "How did ISHLT 2021 restructure lung transplant contraindications?",
+  "a": "- Three tiers: short **absolute** list; **substantially increased** risk; **increased** risk\n- Substantially increased may be considered at expert centres\n- Multiple risk factors may multiply risk: judge the whole patient\n- Refer early; referral and listing are separate decisions",
+  "sec": "Lung transplant candidates: ISHLT 2021 consensus, general criteria and contraindications",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "List the main ISHLT 2021 absolute contraindications to lung transplant.",
+  "a": "- Malignancy with high recurrence/death risk\n- GFR **<40** (unless multi-organ); ACS/MI or stroke within **30 days**\n- Cirrhosis with PHT or synthetic dysfunction\n- Septic shock, active TB, HIV with detectable load\n- Non-ambulant with poor rehab potential; progressive cognitive impairment\n- Repeated non-adherence; active substance use incl. tobacco, vaping",
+  "sec": "Lung transplant candidates: ISHLT 2021 consensus, general criteria and contraindications",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which factors give 'substantially increased risk' under ISHLT 2021?",
+  "a": "- Age **>70**; BMI **>35 or <16**\n- CAD needing CABG at transplant; LVEF **<40%**\n- M. abscessus, Lomentospora, B. cenocepacia/gladioli, hepatitis with viraemia and fibrosis\n- On **ECLS**; retransplant **within 1 year**; retransplant for restrictive or AMR CLAD",
+  "sec": "Lung transplant candidates: ISHLT 2021 consensus, general criteria and contraindications",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which factors give 'increased risk' under ISHLT 2021?",
+  "a": "- Age **65–70**; BMI 30–34.9 or 16–17; frailty; low albumin\n- GFR **40–60**\n- Mild/moderate or stentable CAD; previous CABG; LVEF 40–50%\n- Connective tissue disease, reflux, osteoporosis\n- Previous thoracic surgery or **pleurodesis**; **mechanical ventilation**\n- HIV undetectable; Scedosporium",
+  "sec": "Lung transplant candidates: ISHLT 2021 consensus, general criteria and contraindications",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does ISHLT 2021 say about cancer, Burkholderia, frailty and CABG in candidates?",
+  "a": "- Cancer: **no fixed interval**; judge recurrence risk with oncology (UK sets 5 years)\n- B. cenocepacia: raises mortality; may be absolute at many centres\n- Frailty: predicts death but may improve; no accepted tool\n- Previous CABG: bilateral transplant associated with worse survival than single",
+  "sec": "Lung transplant candidates: ISHLT 2021 consensus, general criteria and contraindications",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "When should a COPD patient be referred and listed for lung transplant under ISHLT 2021?",
+  "a": "- **Refer**: BODE **5–6** plus frequent exacerbations, BODE rise >1 in 24 months, **PA:aorta ratio >1** on CT, or FEV1 20–25%; consider LVRS at same time\n- **List**: BODE **7–10**; supporting: FEV1 <20%, moderate–severe PH, severe exacerbations, chronic hypercapnia",
+  "sec": "Lung transplant referral and listing by disease (ISHLT 2021)",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "When should an ILD patient be referred and listed for transplant under ISHLT 2021?",
+  "a": "- **Refer**: FVC **<80%** or DLCO **<40%**; relative FVC fall ≥10% or DLCO ≥15% in 2 years; any oxygen need\n- **List** (6 months despite treatment): absolute FVC fall >10%, DLCO >10%, or FVC >5% with radiological progression; desaturation <88% or walk fall >50 m; PH; admission for decline\n- 2014: refer at UIP diagnosis",
+  "sec": "Lung transplant referral and listing by disease (ISHLT 2021)",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "When should an adult with CF be referred and listed for transplant under ISHLT 2021?",
+  "a": "- **Refer**: FEV1 **<30%**; or <40% with walk <400 m, PaCO2 >50, hypoxaemia, PH, poor nutrition, 2 IV exacerbations/yr, massive haemoptysis (>240 mL), pneumothorax\n- **List**: plus FEV1 **<25%**, >30% fall in 12 months, ventilation, chronic failure, PH, BMI <18, WHO IV\n- After trial of elexacaftor/tezacaftor/ivacaftor",
+  "sec": "Lung transplant referral and listing by disease (ISHLT 2021)",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "When should a PAH patient be listed for transplant under ISHLT 2021?",
+  "a": "- NYHA III/IV despite **≥3 months combination therapy incl. prostanoid**\n- CI **<2 L/min/m²**\n- mRAP **>15 mmHg**\n- 6MWT **<350 m**\n- Haemoptysis, pericardial effusion, progressive RHF; ESC/ERS high risk or REVEAL >10",
+  "sec": "Lung transplant referral and listing by disease (ISHLT 2021)",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ISHLT 2021 positions on LAM, ARDS, COVID-19 and thoracic malignancy?",
+  "a": "- **LAM**: refer despite mTOR inhibitor (FEV1 <30%, etc.); stop mTOR at transplant\n- **ARDS**: only with irreversible destruction; recovery seen after >3 weeks ECMO\n- **COVID**: wait **4–6 weeks** from onset\n- **Malignancy**: selected node-negative AIS/MIA/lepidic; bilateral (native cancer 6–9%); restage every 3 months",
+  "sec": "Lung transplant referral and listing by disease (ISHLT 2021)",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the structure of the UK Lung Allocation Scheme?",
+  "a": "- Began **May 2017**: national **super-urgent** and **urgent** tiers added\n- Six licensed centres (2017); children to Newcastle or GOSH\n- Small adult: ≥16 and **≤155 cm** (urgent/super-urgent only)\n- CTAG Adjudication Panel decides cases outside criteria (aim 24 h)",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Who qualifies for super-urgent lung listing in the UK?",
+  "a": "- Category 91: on **VV-ECMO or iLA** as bridge, already on urgent or non-urgent list\n- Category 92: outside criteria, needs CTAG panel\n- Excluded: dependent on IPPV on ICU, major sepsis, other organ failure, **retransplant**\n- Named patient, national, by time on list",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the UK urgent (ULAS) lung transplant criteria?",
+  "a": "Expected survival **<90 days** plus:\n- **COPD**: PaO2 <7.5, PaCO2 >6.5 kPa on >10 L/min despite NIV; or pH <7.30\n- **CF**: hypercapnic failure despite NIV/high-flow; pH <7.30; life-threatening haemoptysis despite BAE\n- **IPF**: PaO2 <8 kPa on >5 L/min, or SpO2 <88% on walk on >8 L/min\n- **PAH**: RAP >20 and CI <2.0, or decompensated on IV prostacyclin",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "How are UK non-urgent lungs allocated?",
+  "a": "- Projected survival after transplant **>5 years** + disease criterion\n- Offered as a group to a centre: local zonal centre first, then rota\n- Centre chooses recipient; offer windows **45 minutes** (60 for heart-lung)\n- Adult donor lungs to urgent children and small adults before urgent adults",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do UK NHSBT contraindications differ from ISHLT 2021?",
+  "a": "- Cancer: UK **absolute within 5 years** vs ISHLT no fixed interval\n- BMI: UK **>35 absolute**, >30 relative vs ISHLT >35 substantially increased\n- Kidney: UK GFR <50 relative vs ISHLT <40 absolute\n- Age: UK >60 careful evaluation\n- UK: oral steroid >15 mg/day relative",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the NHS England criteria for ECMO as a bridge to lung transplant, and the outcomes?",
+  "a": "- Already listed; unexpected sustained deterioration; good rehab potential, no other organ failure, avoid ventilation → super-urgent\n- Excluded: <50% chance of 3–5 yr survival; retransplant\n- 1-yr survival **70–90%**; 3-yr 60–80%; **20–30%** die on ECMO before a lung\n- Awake, self-ventilating do best",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What happened to waiting times after the 2017 UK lung allocation scheme?",
+  "a": "- Thorax study, 471 patients: median wait **427 → 292 days**\n- Super-urgent 8 days, urgent 15, non-urgent 585\n- Similar waiting-list deaths and 1-yr survival",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "Thorax study via Royal Papworth news (paper not read)",
+  "tag": "number"
+ },
+ {
+  "q": "Define and grade primary graft dysfunction after lung transplant (ISHLT 2016).",
+  "a": "- Acute lung injury in first **72 h**: diffuse oedema on film + hypoxaemia; other causes excluded\n- **Grade 0**: no oedema (any P/F)\n- **Grade 1**: oedema, P/F **>300**\n- **Grade 2**: P/F **200–300**\n- **Grade 3**: P/F **<200**",
+  "sec": "Primary graft dysfunction after lung transplant: ISHLT 2016 definition",
+  "src": "Snell, JHLT 2017;36:1097 (ISHLT PGD, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the grading rules for PGD regarding timing, ECMO and inhaled NO?",
+  "a": "- Time points T0, T24, T48, T72; **T0 within 6 h of reperfusion of the second lung**\n- Worst P/F of the day; ideally PEEP 5, FiO2 1.0\n- **ECLS for hypoxaemia with oedema = grade 3**; ECLS for non-hypoxic reason, no oedema: ungradable\n- Inhaled NO/epoprostenol **do not change** the grade\n- No PaO2: SpO2/FiO2 cut-offs 235 and 315",
+  "sec": "Primary graft dysfunction after lung transplant: ISHLT 2016 definition",
+  "src": "Snell, JHLT 2017;36:1097 (ISHLT PGD, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How common is grade 3 PGD and what does it mean for survival?",
+  "a": "- Grade 3 any time in 72 h: **30.8%**; at 48–72 h: 16.8%\n- Grade 3 at T72: 30-day death RR **6.95**\n- Attributable mortality **18–22%**\n- 90-day mortality 17% vs 9%\n- 1/5/10-yr survival 72.8/43.9/18.7% vs 87.1/59.8/35.7%\n- Grade 3 at **T48 or T72** is the recommended trial end point",
+  "sec": "Primary graft dysfunction after lung transplant: ISHLT 2016 definition",
+  "src": "Snell, JHLT 2017;36:1097 (ISHLT PGD, full text); Morrison, J Thorac Dis 2017 (review, full text); Cantu 2018",
+  "tag": "number"
+ },
+ {
+  "q": "What are the risk factors for PGD?",
+  "a": "- **Donor**: older, female, smoking, alcohol, fat embolism (DCD vs DBD: no difference in meta-analysis)\n- **Recipient**: obesity; PH (~30% per 10 mmHg mPAP); diagnosis: COPD 11.8%, CF 12.4%, IPF 18%, IPAH **30.3%**, sarcoid **50%**\n- **Operative**: **CPB**; FiO2 **>0.4** at reperfusion; transfusion >1 L; long ischaemia",
+  "sec": "Primary graft dysfunction after lung transplant: ISHLT 2016 definition",
+  "src": "Morrison, J Thorac Dis 2017 (review, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the mechanism of PGD and what treatment options appear in the sources?",
+  "a": "- Ischaemia-reperfusion: HMGB1, ATP, IL-8 recruit neutrophils (elastase, NETs); endothelial leak; donor macrophages via TLR4; later CD4 T-cell wave\n- Treatment: lung-protective ventilation, **VA-ECMO** for refractory hypoxaemia\n- Intraop VA-ECMO vs bypass: shorter ventilation and ICU stay, no mortality difference (Machuca 2015)",
+  "sec": "Primary graft dysfunction after lung transplant: ISHLT 2016 definition",
+  "src": "Morrison, J Thorac Dis 2017 (review, full text)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What must be excluded before calling early hypoxaemia after lung transplant PGD?",
+  "a": "- **Airway**: blocked/malpositioned tube, sputum or blood\n- **Vascular**: PA or (especially) **venous anastomotic** obstruction\n- **Cardiac**: LV dysfunction, RV/LV dyssynchrony\n- **Parenchymal**: infection, rejection, aspiration, TRALI\n- **Pleural**: haemorrhage, effusion, pneumothorax; open chest",
+  "sec": "Rejection, CLAD and causes of respiratory failure after lung transplant",
+  "src": "Snell, JHLT 2017;36:1097 (ISHLT PGD, full text) Table 3; Morrison 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "How is rejection graded on transbronchial biopsy (ISHLT 2007)?",
+  "a": "- **A**: acute (perivascular/interstitial infiltrate) A0–A4\n- **B**: small airway inflammation: B0, **B1R** low grade, **B2R** high grade, BX\n- **C**: obliterative bronchiolitis: C0/C1\n- **D**: chronic vascular rejection\n- AMR: no consensus features in 2007",
+  "sec": "Rejection, CLAD and causes of respiratory failure after lung transplant",
+  "src": "Stewart, JHLT 2007 (abstract only)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is CLAD defined and staged (ISHLT 2019)?",
+  "a": "- Persistent graft function decline, after excluding confounders\n- Baseline FEV1 = mean of two best values **>3 weeks** apart\n- CLAD 0 **>80%**; 1 **66–80%**; 2 **51–65%**; 3 **35–50%**; 4 **<35%** of baseline",
+  "sec": "Rejection, CLAD and causes of respiratory failure after lung transplant",
+  "src": "Kotecha 2020 reporting ISHLT 2019 CLAD consensus (consensus not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "Define the CLAD phenotypes BOS and RAS.",
+  "a": "- **BOS**: FEV1 fall ≥20%; FEV1/FVC <0.7; TLC not ≤90% baseline; no HRCT opacities\n- **RAS**: FEV1 fall ≥20%; TLC **≤90%** baseline; persistent opacities; no obstruction\n- Mixed: both, or change between\n- Restriction in ~30% of CLAD; chronic rejection 22% at 2 yrs, 50% at 5, 77% at 10\n- Azithromycin may improve obstructive spirometry",
+  "sec": "Rejection, CLAD and causes of respiratory failure after lung transplant",
+  "src": "Kotecha 2020 reporting ISHLT 2019 CLAD consensus (consensus not read)",
+  "tag": "classification"
+ },
+ {
+  "q": "What infection figures apply after lung transplant?",
+  "a": "- Bacterial early; **CMV** leading cause overall\n- Fungal infection ~**11%** of heart-lung recipients vs 0.4% kidney\n- About **a quarter** of lung recipients colonised\n- Invasive mycosis **>50%** mortality; **Aspergillus fumigatus** commonest",
+  "sec": "Rejection, CLAD and causes of respiratory failure after lung transplant",
+  "src": "TSRA ch. 21, 22",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the NICE NG115 criteria for a lung volume reduction review after pulmonary rehabilitation?",
+  "a": "- FEV1 **<50%** predicted\n- Does not smoke\n- 6-minute walk **≥140 m**\n- Breathlessness affecting QoL (audit used MRC ≥4)\n- Contraindications: FEV1 and TLCO **<20%**, significant fibrosis, major life-limiting illness",
+  "sec": "Lung volume reduction in the UK: NICE NG115 referral pathway and NICE HTG69",
+  "src": "NICE NG115 1.2.88 via Buttery 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "When does NICE NG115 recommend referral to the lung volume reduction MDT, and what else does it say?",
+  "a": "- Refer when: plethysmography shows **hyperinflation**, unenhanced CT shows **emphysema**, comorbidities optimised (1.2.89)\n- Coils only in trials (1.2.90)\n- Bullectomy if bulla ≥**one-third** of hemithorax (1.2.92)\n- Previous LVR does not rule out transplant referral (1.2.94)",
+  "sec": "Lung volume reduction in the UK: NICE NG115 referral pathway and NICE HTG69",
+  "src": "NICE NG115 (2018 recommendations)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How many COPD patients completing rehab qualify for lung volume reduction (Buttery 2020)?",
+  "a": "- **4.9%** met criteria (MRC ≥4, walk ≥140 m)\n- Walk threshold 80 m: 6.4%\n- MRC ≥3: **15.7–18.1%** (MRC mattered more than walk)\n- ~38% did not complete rehab: check eligibility at referral",
+  "sec": "Lung volume reduction in the UK: NICE NG115 referral pathway and NICE HTG69",
+  "src": "Buttery, BMJ Open 2020 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What does NICE HTG69 say about LVRS and what complication figures does it quote?",
+  "a": "- Evidence adequate with normal consent; MDT; select carefully (worst function = highest mortality)\n- Series of 250: air leak >7 days **45%** (3% reoperation); pneumonia **10%**; in-hospital mortality **5%**; MI, DVT, SBO **2%** each; phrenic injury <1%\n- NETT exercise improved **15% vs 3%**; QoL **33% vs 9%**",
+  "sec": "Lung volume reduction in the UK: NICE NG115 referral pathway and NICE HTG69",
+  "src": "NICE HTG69 (IPG114, 2005; moved 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What EACTS and consensus documents on lung volume reduction exist as of late 2026?",
+  "a": "- **EACTS Expert Consensus Document on Lung Volume Reduction for Emphysema**, EJCTS 2026 (title only; full text not read)\n- 2026 endobronchial valve Delphi consensus: **21** recommendations (abstract only)",
+  "sec": "Lung volume reduction in the UK: NICE NG115 referral pathway and NICE HTG69",
+  "src": "Corrected 24 Nov 2026; title/abstract only",
+  "tag": "guideline"
+ },
+ {
+  "q": "Compare clamshell, bilateral anterior thoracotomy and sternotomy for bilateral lung transplant.",
+  "a": "- **Clamshell**: best exposure; CF/suppurative, redo, small fibrotic chest; risks sternal non-union, infection, worse mechanics\n- **Bilateral anterior thoracotomies**: fewer sternal problems, better early lung function, shorter stay\n- **Sternotomy**: PH needing support, concomitant cardiac surgery; **not** for suppurative disease",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "decision"
+ },
+ {
+  "q": "Which side is transplanted first and how is the recipient pneumonectomy done?",
+  "a": "- First: **worse side on V/Q**; if equal, right (quicker)\n- Dissect hilum before donor arrives; develop **Sondergaard's groove** on right\n- PA clamp test ~10 min in PH\n- Staple veins then artery peripherally; divide bronchus just proximal to upper lobe origin; stop cell saver once airway open\n- Protect phrenic (R) and left RLN",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the order and technique of the anastomoses in lung transplant?",
+  "a": "1. **Bronchus**: running absorbable, membranous first; cut donor bronchus **one ring above lobar carina**; no stripping; tissue cover\n2. **PA**: 5-0 Prolene running\n3. **Left atrial cuff**: 4-0 Prolene everted; last stitches loose for de-airing\n- Some teams reverse the order",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the transplanted lung reperfused and ventilated?",
+  "a": "- Flush atrium; partly release PA clamp to de-air; tie\n- Release PA clamp over **~10 min** (low-pressure reperfusion)\n- Ventilate FiO2 ~**0.4**, **5–7 ml/kg donor weight**, PEEP 5\n- Wait ~20 min before second side; the **second PA clamp** is the critical moment",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "What options exist if the chest cannot be closed after lung transplant?",
+  "a": "- Wedge resection, right middle lobectomy or lingulectomy\n- **Delayed chest closure** with negative-pressure dressing (less severe PGD in one series; longer stay)\n- At least two drains per side",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "When is single lung transplant inappropriate, and how do survival figures compare?",
+  "a": "- Bilateral **required for septic lung disease** (CF, bronchiectasis)\n- Bilateral vs single: **82 v 78%** (1 yr), 69 v 61% (3), **59 v 48%** (5), **41 v 23%** (10)",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "TSRA ch. 21",
+  "tag": "number"
+ },
+ {
+  "q": "When is mechanical support needed during lung transplant, and what are Gust's thresholds?",
+  "a": "- PH (planned VA-ECMO before induction); cannot tolerate OLV; RV failure on PA clamp; reperfusion oedema; fragile PA; cardiac surgery\n- Gust: CI **<1.5**, mPAP **>40–50** despite NO, SaO2 **<90%** or severe acidosis on FiO2 1.0, RV dysfunction\n- Always have a crash cannulation plan",
+  "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare CPB, VA-ECMO and VV-ECMO for intraoperative support in lung transplant.",
+  "a": "- **CPB**: both lungs out, simultaneous reperfusion; raises PGD risk in PH (TSRA)\n- **VA-ECMO**: central or peripheral; can continue post-op for RV recovery in PH\n- **VV-ECMO**: gas exchange only\n- Claim that central VA-ECMO \"largely replaced\" CPB with less PGD: **unchecked**",
+  "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "decision"
+ },
+ {
+  "q": "What disease-specific technical points apply to lung transplant?",
+  "a": "- **ILD** (commonest indication): small chest, clamshell, support more often\n- **CF/bronchiectasis**: bilateral mandatory; not sternotomy; hilar haemostasis; Burkholderia: both lungs out on support with washout\n- **PAH**: on support; inotrope-dependent RV failure may need heart-lung\n- Previous cardiac surgery: bilateral thoracotomies",
+  "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the donor requirements and procurement steps for heart-lung transplant?",
+  "a": "- Fewer than **100/yr** worldwide; technical problems ~1/5 of early deaths\n- Donor PaO2 **>350 mmHg**; size within ~10% weight\n- En bloc via sternotomy; PGE into PA; cardioplegia and pneumoplegia\n- Trachea stapled **≥1 cm above carina**, lungs mildly inflated",
+  "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "src": "Huddleston, JTD 2014 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the recipient operation and anastomosis order in heart-lung transplant.",
+  "a": "- Sternotomy; open pericardium **behind each phrenic** to make pedicles\n- Bicaval, cool to 28°C; cardiectomy; pneumonectomies leaving PA island at ligamentum (left RLN)\n- Posterior mediastinal haemostasis now\n- Order: **trachea, aorta, IVC, SVC**\n- Complications: collateral bleeding, phrenic/RLN injury",
+  "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "src": "Huddleston, JTD 2014 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the difference between EVLP and portable normothermic perfusion (OCS Lung)?",
+  "a": "- **EVLP** after cold transport: assess and recondition lungs that would otherwise be declined (DEVELOP-UK, NOVEL)\n- **OCS Lung** from the donor: replace cold storage for standard lungs to cut cold ischaemia (INSPIRE, randomised)",
+  "sec": "Ex vivo lung perfusion and normothermic preservation: DEVELOP-UK, NOVEL and INSPIRE",
+  "src": "DEVELOP-UK, NOVEL, INSPIRE (summaries/abstracts)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did DEVELOP-UK show?",
+  "a": "- Non-randomised, 5 UK centres, 2012–14\n- 53 declined lungs perfused, **18 (34%)** transplanted\n- 12-month survival **0.67 vs 0.80**; HR 1.96; closed early\n- More early PGD3; ECMO **39% vs 3%**\n- ~**£35,000** more per EVLP transplant",
+  "sec": "Ex vivo lung perfusion and normothermic preservation: DEVELOP-UK, NOVEL and INSPIRE",
+  "src": "Fisher, HTA 2016 (scientific summary)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the NOVEL study show?",
+  "a": "- 17 US centres, non-randomised; 216 perfused, **110 (50.9%)** transplanted\n- PGD3 at 72 h **8.9% vs 9.5%**; 1-yr survival **93.2% vs 96.5%** (NS)\n- DCD post hoc: more severe PGD; 3-yr survival 60.7% DCD-EVLP vs 76.5% control (P=0.36)",
+  "sec": "Ex vivo lung perfusion and normothermic preservation: DEVELOP-UK, NOVEL and INSPIRE",
+  "src": "Sanchez JHLT 2020 (conference abstract); Gouchoe 2024 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the INSPIRE trial show?",
+  "a": "- Randomised OCS Lung vs cold storage, standard-criteria bilateral, NI margin 4%\n- Composite (alive 30 d, no PGD3): **79.4% vs 70.3%**, non-inferior, not superior\n- PGD3 **17.7% vs 29.7%**\n- 30-day survival **95.7% vs 100%**; 12-month 89.4% vs 88.1%\n- Funded by TransMedics",
+  "sec": "Ex vivo lung perfusion and normothermic preservation: DEVELOP-UK, NOVEL and INSPIRE",
+  "src": "Warnecke, Lancet Respir Med 2018 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the 2019 ISHLT registry report give for lung transplant survival?",
+  "a": "- Median **6.7 years** (2010–2017); **8.9 years** if alive at 1 yr\n- Heart-lung: 6.5 yrs; 12.8 if alive at 1 yr\n- Bilateral **81%** of adult lung transplants (2017)\n- BOS prevalence **8.5%** at 1 yr; ~10% new cases/yr\n- Better survival bilateral and CF",
+  "sec": "Lung and heart-lung transplant outcomes in the ISHLT registry (2019 report)",
+  "src": "Chambers, JHLT 2019 (PMC full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the leading causes of death after lung transplant by time period?",
+  "a": "- **0–30 days**: graft failure 22%\n- **31 days–1 yr**: non-CMV infection 33%\n- **1–10+ yrs**: BOS (21–29%), then infection and graft failure\n- Viva: graft failure early, infection first year, CLAD after",
+  "sec": "Lung and heart-lung transplant outcomes in the ISHLT registry (2019 report)",
+  "src": "Chambers, JHLT 2019",
+  "tag": "number"
+ },
+ {
+  "q": "Which physiological limits does the 2026 endobronchial valve consensus set?",
+  "a": "- Caution if resting O2 **≥4 L/min**\n- Don't proceed if PaCO2 **>55 mmHg** despite treatment and nocturnal ventilation\n- Caution LVEF **<40%**; not with decompensated HF\n- Caution moderate PH; not severe\n- BMI care **<18 or >40**\n- Alpha-1 antitrypsin deficiency does not exclude",
+  "sec": "Endobronchial valves: the 2026 consensus recommendations in full, and the EACTS lung volume reduction document",
+  "src": "Wahidi, Respiration 2026 (EBV consensus, full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which anatomical factors and CT criteria does the 2026 valve consensus use to select a target lobe?",
+  "a": "- Avoid paraseptal disease or giant bulla; avoid side of previous **lobectomy or pleurodesis**\n- Target lobe: **≥50%** voxels <−910 HU or **≥20%** <−950 HU, fissure **≥80%** intact\n- Perfusion scan for several targets or homogeneous disease\n- Collateral ventilation test before every **right** valve, and left if fissure <95%",
+  "sec": "Endobronchial valves: the 2026 consensus recommendations in full, and the EACTS lung volume reduction document",
+  "src": "Wahidi, Respiration 2026 (EBV consensus, full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What follow-up and complication figures accompany endobronchial valves?",
+  "a": "- Admit **≥3 nights**; review 4–6 wks, 3–6 months, 12 months\n- Pneumothorax **12–29%** in trials; ~**26%** real world; up to ~40% after LUL\n- Revision bronchoscopy in **41%** of 179\n- Pre-valve rehab: only 14 m gain (below 26 m MID); no consensus",
+  "sec": "Endobronchial valves: the 2026 consensus recommendations in full, and the EACTS lung volume reduction document",
+  "src": "Wahidi, Respiration 2026 (EBV consensus, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "Where does the surgeon fit into the endobronchial valve pathway?",
+  "a": "- At the **MDT** (rec 1)\n- Valves not used on the side of previous lobectomy or pleurodesis: surgery or other side\n- Positive collateral ventilation or incomplete fissure: **surgical LVR** is the alternative\n- Called for pneumothorax (~a quarter)",
+  "sec": "Endobronchial valves: the 2026 consensus recommendations in full, and the EACTS lung volume reduction document",
+  "src": "Wahidi, Respiration 2026 (EBV consensus, full text)",
+  "tag": "viva"
+ },
+ {
+  "q": "Summarise the UK burden of COPD.",
+  "a": "- About **1.4 million** diagnosed; up to as many undiagnosed\n- England ≥40: **4.9%** (3.9% London to 7.2% North East)\n- About **30,000 deaths/yr**; >140,000 admissions; 2nd commonest emergency admission\n- **2.5×** commoner in poorest 10%",
+  "sec": "COPD epidemiology and public health: UK and global burden, risk factors, case-finding, smoking and screening",
+  "src": "Asthma + Lung UK 2022; Imperial/Taskforce 2023; NICE NG115; GPnotebook",
+  "tag": "number"
+ },
+ {
+  "q": "How does GOLD 2025 define COPD and what are its risk factors and global burden?",
+  "a": "- Heterogeneous condition, chronic symptoms from airway and/or alveolar abnormalities, persistent often progressive obstruction\n- Risk: tobacco, air pollution, abnormal lung development, **SERPINA1** (alpha-1 antitrypsin)\n- Top 3 causes of death worldwide; ~90% in LMICs; ~3 million deaths/yr",
+  "sec": "COPD epidemiology and public health: UK and global burden, risk factors, case-finding, smoking and screening",
+  "src": "GOLD 2025 Pocket Guide (summarising tool); GPnotebook",
+  "tag": "number"
+ },
+ {
+  "q": "What care gaps exist for UK COPD patients?",
+  "a": "- 1 in 8 waited **>10 years** from symptoms; 23% first misdiagnosed\n- Only **50.6%** recalled spirometry at diagnosis\n- Pulmonary rehab: **13.8%** referred, **4.3%** completed (England 2019)\n- Five fundamentals received by **17.6%** (2022)",
+  "sec": "COPD epidemiology and public health: UK and global burden, risk factors, case-finding, smoking and screening",
+  "src": "Asthma + Lung UK 2022; Imperial/Taskforce",
+  "tag": "number"
+ },
+ {
+  "q": "What does GOLD say about smoking cessation and lung cancer screening in COPD?",
+  "a": "- NRT and pharmacotherapy increase abstinence; GOLD: no evidence yet e-cigarettes effective and safe (NICE NG209 more permissive)\n- Annual LDCT recommended for COPD **due to smoking**; not for COPD not due to smoking\n- UK TLHC → national programme June 2023 (55–74, two-yearly)",
+  "sec": "COPD epidemiology and public health: UK and global burden, risk factors, case-finding, smoking and screening",
+  "src": "GOLD 2025; NICE NG209",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does GOLD 2027 reportedly change?",
+  "a": "- Group A initial therapy: **LAMA**\n- CT at least once in every COPD patient where available (LVR evaluation, lung cancer screening)\n- Neither fixed 0.7 ratio nor LLN intrinsically right\n- Six pre-COPD groups\n(News reports only; report not opened)",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Healio, HCPLive news reports, Nov 2026 (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which new ISHLT and AATS lung transplant documents appeared in 2025–2026?",
+  "a": "- ISHLT: **ALAD** consensus (May 2026), pulmonary AMR statement, **BLAD** (Aug 2026), frailty in candidates, perioperative ECLS (Jan 2026)\n- AATS 2026 size-matching consensus (20 recommendations)\n- Titles only; content not read; PGD 2016 and CLAD 2019 not replaced",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "ISHLT standards list; Guideline Central (titles only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 51-year-old COPD smoker has a second right pneumothorax with persistent leak and apical blebs. What are the indications for surgery?",
+  "a": "- Recurrence; persistent leak; failure to re-expand; extensive underlying lung disease; limited access to care (pilots)\n- He qualifies three ways: **second episode, secondary, persistent leak**\n- Chapter: recurrence 16–52% after primary, **40–56%** after secondary",
+  "sec": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "src": "TSRA Clinical Scenarios ch. 15",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare symphysis methods for pneumothorax recurrence, per TSRA ch. 15.",
+  "a": "- Bleb resection + pleurectomy: **1–5%** recurrence\n- Abrasion ~**2%**\n- Talc slurry via drain **8–25%**; VATS poudrage **5–9%**\n- Avoid talc in young or future transplant candidates: prefer mechanical\n- Thoracic 11 found mechanical and chemical similar",
+  "sec": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "src": "TSRA Clinical Scenarios ch. 15; Thoracic 11",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the VATS operation for secondary pneumothorax.",
+  "a": "- DLT, lateral; divide adhesions; find leaking bleb (brief low-volume ventilation)\n- Staple bleb (buttress/sealant optional); apical wedge if none seen\n- Apical pleurectomy, abrasion, talc (1–2 × 4 g)\n- Avoid RLN, phrenic, sympathetic chain\n- Drain −20 cmH2O in theatre then water seal; remove at 48–72 h",
+  "sec": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "src": "TSRA Clinical Scenarios ch. 15",
+  "tag": "technique"
+ },
+ {
+  "q": "What points the COPD patient towards transplant rather than LVRS (TSRA ch. 15)?",
+  "a": "- **Homogeneous** emphysema\n- Resting O2 **>6 L/min**\n- FEV1 or DLCO **<20%**\n- PaCO2 **>55 mmHg**\n- Pulmonary hypertension\n- (Chapter predates ISHLT 2021; valves consensus assesses homogeneous disease too)",
+  "sec": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "src": "TSRA Clinical Scenarios ch. 15",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the US heart and lung donor acceptance criteria quoted in TSRA ch. 19?",
+  "a": "- **Heart**: age < about 50–60; no prolonged arrest; dopamine **<20 µg/kg/min**; no cardiac disease, cancer, sepsis, HIV/HBV\n- **Lungs**: age **≤55**, **<20 pack-years**, PaO2 **>300** on FiO2 1.0/PEEP 5, clear film, clean bronchoscopy, no chest trauma, dopamine <15, peak pressure **<30 cmH2O**\n- Echo septum >1.5 cm a concern\n- DCD: 2–5 min absent circulation (AoMRC 2025: **≥5 min**)",
+  "sec": "Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)",
+  "src": "TSRA Clinical Scenarios ch. 19",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the cannulation and preservation sequence at combined heart-lung procurement.",
+  "a": "- Heparin, wait; cannulate aorta and PA (tip aimed at pulmonary valve)\n- **PGE1** into PA minutes before clamp (warn of hypotension)\n- Tie SVC, hemi-transect IVC, vent LA appendage, confirm empty LV, **then** clamp\n- Cardioplegia at root 60–80 mmHg; pulmoplegia after arrest by gravity (~1 m), half tidal volumes, ice",
+  "sec": "Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)",
+  "src": "TSRA Clinical Scenarios ch. 19",
+  "tag": "technique"
+ },
+ {
+  "q": "How are the heart and lungs excised and separated at procurement?",
+  "a": "- Heart: IVC (spare right inferior vein), SVC, aorta at innominate, PA below bifurcation; open LA midway between left inferior vein and coronary sinus, leaving cuff for both\n- Lungs: ligaments, pericardium above phrenics; off oesophagus; recruit, withdraw tube, staple trachea twice **two finger-breadths above carina**\n- Back table ~250 mL Perfadex retrograde per vein",
+  "sec": "Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)",
+  "src": "TSRA Clinical Scenarios ch. 19",
+  "tag": "technique"
+ },
+ {
+  "q": "What do you do if the donor goes into fast AF or the LV distends after the clamp?",
+  "a": "- AF with hypotension: **synchronised internal cardioversion** rather than drugs; no digoxin; VF: immediate internal defibrillation\n- LV distends: check vent, sucker in; if persists stop cardioplegia, release clamp, decompress by hand, re-clamp and add a vent\n- Never clamp before venting",
+  "sec": "Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)",
+  "src": "TSRA Clinical Scenarios ch. 19",
+  "tag": "complication"
+ },
+ {
+  "q": "The lung donor's PaO2 is 102 on FiO2 0.4 or pus re-pools in one lobe. How do you respond?",
+  "a": "- Low PaO2: bronchoscope (tube in right main bronchus?), withdraw, re-test on FiO2 1.0 (318: proceed)\n- Re-pooling pus: acceptable for **bilateral** if gases and lungs look good; not for single or unstable recipient; decline for poor compliance/consolidation\n- Pancreatic NET found: decline lungs",
+  "sec": "Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)",
+  "src": "TSRA Clinical Scenarios ch. 19",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the current UK position on HCV-viraemic donors?",
+  "a": "- Donor HCV **not an absolute contraindication** (SaBTO); specific consent\n- Recipient tested for HCV RNA, treated once viraemic within 3–10 days: glecaprevir/pibrentasvir or sofosbuvir/velpatasvir **12 weeks**; cure **>95%**\n- Book (2020): HCV donors only for high-acuity heart recipients; 4-week course within hours\n- US lungs: 3-yr mortality HR 0.94 (Ruck)",
+  "sec": "Viva case: heart and lung procurement from the same donor (TSRA Clinical Scenarios ch. 19)",
+  "src": "UK position statement; Royal Papworth PI 212 (checked 18 Dec 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the indications and referral triggers for lung transplant according to TSRA ch. 20, and how do they differ from ISHLT 2021?",
+  "a": "- Shares: COPD/alpha-1 **37%**, ILD **30%**, bronchiectasis/CF 19%, PAH 4%\n- Chapter: COPD FEV1 <25%; ILD FVC or DLCO **<60%**\n- ISHLT 2021: ILD FVC **<80%** or DLCO **<40%**; COPD by BODE",
+  "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "src": "TSRA Clinical Scenarios ch. 20; ISHLT 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "When is single rather than bilateral lung transplant chosen?",
+  "a": "- Bilateral: majority; appears better long-term (no RCT)\n- Single: shorter, two recipients from one donor; best for **older ILD**, especially asymmetric lungs\n- **Never** for suppurative disease (CF, bronchiectasis)\n- Marginal/DCD lungs: EVLP (Steen, 32°C, up to 40% CO); only 15–20% of donor lungs used",
+  "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "src": "TSRA Clinical Scenarios ch. 20",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the implant technique points in TSRA ch. 20 for bilateral lung transplant?",
+  "a": "- Anterolateral thoracotomies 4th space (3rd for small ILD chest), tie both IMAs; clamshell for cardiac surgery, cardiomegaly, small chest\n- Worse lung first; staple PA beyond truncus anterior (R) or first upper lobe branch (L)\n- Donor bronchus one ring above upper lobe take-off; 4-0 PDS\n- Routine ECMO (heparin ~50 U/kg, ACT 180–200) vs selective bypass: equivocal",
+  "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "src": "TSRA Clinical Scenarios ch. 20",
+  "tag": "technique"
+ },
+ {
+  "q": "What technical problems with donor lungs may arise at implant and how are they handled?",
+  "a": "- Pig bronchus: oversew if segmental; lobar: donor lobectomy or modified anastomosis\n- No atrial cuff: rebuild with donor pericardium\n- Grafts too big for ILD chest: back-table lobectomy or staple off lingula/middle lobe",
+  "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "src": "TSRA Clinical Scenarios ch. 20",
+  "tag": "complication"
+ },
+ {
+  "q": "36 hours after transplant a recipient has bilateral infiltrates and P/F 250; at two months another has fever, hypoxia and infiltrates with negative cultures. What are they?",
+  "a": "- P/F 250 + infiltrates: **PGD grade 2**: diuresis, protective ventilation, inhaled vasodilators\n- Two months: **acute rejection** until proven otherwise: TBB, pulsed steroids; predicts BO\n- AMR: biopsy + rising DSA; rituximab and plasma exchange",
+  "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "src": "TSRA Clinical Scenarios ch. 20",
+  "tag": "viva"
+ },
+ {
+  "q": "How has US lung allocation changed since the TSRA book?",
+  "a": "- 9 March 2023: **Composite Allocation Score** (continuous distribution) replaced the LAS for ≥12 yrs\n- Medical urgency (25), 5-yr survival (25), biological disadvantage (15), paediatric/living donor, placement efficiency (10)\n- UK NHSBT tiers unaffected",
+  "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "src": "HRSA notice (checked 18 Dec 2026); book said LAS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a donor lung assessed at retrieval (TSRA Review ch. 20)?",
+  "a": "- Bronchoscopy: anatomy (bronchus suis), secretions, reaccumulation\n- FiO2 1.0, PEEP 5; ABG after ≥5 min\n- Keep pericardium closed during assessment if possible\n- Compliance: disconnect briefly; compliant lungs collapse at once\n- Ideal P/F **>300**; if not, repeat bronchoscopy and recruitment (20–30 cmH2O); pulmonary vein gases for lobes",
+  "sec": "Lung procurement and recipient preparation (TSRA ch. 20)",
+  "src": "TSRA Review ch. 20 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the drug and flush doses for lung procurement in TSRA Review ch. 20.",
+  "a": "- Heparin **250–300 units/kg**\n- **PGE1 500 µg** into main PA **<1 minute** before cross-clamp\n- **3–4 L** cold Perfadex antegrade, lungs ventilated\n- **500 mL** retrograde into each vein\n- (Clinical Scenarios ch. 19: heparin 30,000 units, ~250 mL/vein)",
+  "sec": "Lung procurement and recipient preparation (TSRA ch. 20)",
+  "src": "TSRA Review ch. 20 (read in full); TSRA CS ch. 19",
+  "tag": "number"
+ },
+ {
+  "q": "How is the lung block explanted and the trachea divided?",
+  "a": "- Divide inferior ligaments; rotate lungs; para-oesophageal plane from left to right\n- ETT withdrawn; gentle Valsalva; clamp proximal trachea with lungs inflated\n- **Three staple lines**: two on explanted trachea, one on stump\n- Split: staple proximal left main bronchus first, divide LA and PA in midline\n- Back table: bronchus ~**2 rings** from upper lobe orifice",
+  "sec": "Lung procurement and recipient preparation (TSRA ch. 20)",
+  "src": "TSRA Review ch. 20 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What principles do the Atlas teaching notes give for emphysema and lung transplant decisions?",
+  "a": "- Separate giant bulla compressing useful lung from diffuse/heterogeneous emphysema\n- Compare surgery, valves, others by distribution, collateral ventilation, reserve, goals\n- Bridging support and intraoperative support are distinct\n- Don't diagnose graft dysfunction without excluding structural, cardiac, infective and rejection causes",
+  "sec": "FRCS Atlas teaching notes: emphysema, bullae, lung volume reduction and lung transplantation",
+  "src": "FRCS Atlas teaching notes (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "Define a giant bulla and when bullectomy helps.",
+  "a": "- Bulla occupying **>one third of the hemithorax**, compressing adjacent lung\n- Bullectomy (VATS, buttressed staple line) improves FEV1 and breathlessness when compressed lung is useful (FEV1 >40–50%, normal DLCO favourable)\n- NICE NG115: refer for bullectomy if bulla ≥1/3 hemithorax",
+  "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; NICE NG115",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the CELEB trial show?",
+  "a": "- UK RCT: unilateral VATS LVRS vs endobronchial valves in patients suitable for both\n- Change in **iBODE** at 12 months similar\n- Pneumothorax **4.5%** after LVRS vs **30.4%** after valves (42-chapter draft)\n- Complementary MDT options",
+  "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "trial"
+ },
+ {
+  "q": "How is PGD treated according to the Atlas, and what is the worked case answer?",
+  "a": "- Protective ventilation **6 mL/kg** donor IBW, conservative fluids, inhaled NO/epoprostenol, then early **VV-ECMO** (VA if RV failing)\n- Exclude cardiogenic oedema, venous obstruction (TOE), infection, hyperacute rejection\n- Case: P/F 135 on PEEP 10 + iNO, infiltrates, normal LV and veins at 36 h → **PGD 3**; early VV-ECMO",
+  "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What airway complication rates and rejection treatments does the Atlas give after lung transplant?",
+  "a": "- Airway complications **5–15%** (or 5–10%): short donor bronchus, wrap; debridement, dilatation, stents\n- Acute cellular rejection A2+: pulsed IV methylprednisolone\n- AMR (DSA + C4d): plasmapheresis, IVIG, rituximab\n- CLAD ~50% by 5 years; BOS ~70%, RAS ~30% (worse); azithromycin slows BOS",
+  "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "complication"
+ },
+ {
+  "q": "How did NETT subgroups fare with LVRS, as summarised in the TSRA Review?",
+  "a": "- Upper lobe, **low** exercise capacity: **survival advantage**\n- Non-upper lobe, **high** exercise capacity: **higher risk of death**\n- Other combinations: no survival difference; function may improve",
+  "sec": "Selection for lung volume reduction surgery",
+  "src": "TSRA Review (NETT summary)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the TSRA (2021) absolute and relative contraindications to lung transplant?",
+  "a": "- Absolute: cancer within 2 years (ideally 5), other organ failure, unrevascularisable CAD, active HBV/HCV/HIV, substance use within 6 months, no social support, B. cenocepacia, M. abscessus\n- Relative: age >65, poor function, BMI >30, osteoporosis/malnutrition, previous pleurodesis, high-dose steroids\n- Superseded by ISHLT 2021 tiers",
+  "sec": "Lung transplantation: who is listed",
+  "src": "TSRA Review (2014-era criteria)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does ISHLT 2021 say about non-CF bronchiectasis, group 3 PH and sarcoidosis?",
+  "a": "- Non-CF bronchiectasis: CF-like criteria reasonable (39% 4-yr mortality with FEV1 <30%)\n- Group 3 PH: **bilateral** preferred; single if mPAP not severely raised (**<35 mmHg**)\n- Sarcoidosis: no thresholds; assess cardiac involvement, exclude malignancy\n- CF children: refer FEV1 <50% with markers or <40%; list <30%",
+  "sec": "Lung transplant referral and listing by disease (ISHLT 2021)",
+  "src": "Leard, JHLT 2021;40:1349 (ISHLT consensus, full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the UK non-urgent lung transplant criteria for COPD and CF?",
+  "a": "- General: maximal therapy, likely benefit, projected post-transplant survival **>5 yrs**\n- **COPD**: FEV1 <20% with DLCO <20% or homogeneous; hypercapnic admission (PaCO2 >6.5 kPa); PH (mPAP >25) or cor pulmonale; **BODE >7**\n- **CF/bronchiectasis**: FEV1 **<30%** or rapid decline; ICU/HDU admission; pneumothorax; uncontrolled haemoptysis; rising IV antibiotics",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the UK non-urgent lung transplant criteria for IPF and PAH?",
+  "a": "- **IPF**: diagnosis plus FVC fall ≥10% in 6 months, DLCO **<40%** and falling, DLCO fall >15%, SpO2 <88% on walk, or rapid decline\n- **PAH**: WHO III/IV after 3 months parenteral therapy; walk **<350 m**; refractory RHF; IV inotropes; RAP **>15** and CI **<2.0**",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What other UK relative contraindications and retransplant rules apply?",
+  "a": "- Relative: B. cenocepacia, resistant organisms, osteoporosis (>2 SD), limited CAD without LV impairment, extensive pleural disease, multiple aspergilloma cavities, HIV/hepatitis case by case\n- Non-urgent retransplant only for irreversible graft failure and **not within 90 days**\n- Retransplant candidates excluded from ULAS and SULAS",
+  "sec": "UK lung transplant selection and allocation (NHSBT)",
+  "src": "NHSBT POL231/8 (2024), POL230/15.1 (2024), NHSE 210501P (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is PGD graded in extubated patients and single-lung recipients, and what did Toyoda 2023 find?",
+  "a": "- Extubated/NIV/high-flow: same; FiO2 **<0.4** not graded 3; no PaO2: SpO2/FiO2 cut-offs **235 and 315**\n- Single lung: same method, report separately\n- Toyoda (151): PGD any grade 45%, grade 3 15.2%; 1-yr survival 93.7% vs **65.2%**; intraop VA-ECMO predicted grade 1–2 (OR 3.29)",
+  "sec": "Primary graft dysfunction after lung transplant: ISHLT 2016 definition",
+  "src": "Snell, JHLT 2017;36:1097 (ISHLT PGD, full text); Toyoda 2023",
+  "tag": "classification"
+ },
+ {
+  "q": "What history and anaesthetic set-up underpin bilateral sequential lung transplant?",
+  "a": "- First single 1983, bilateral 1988; en bloc via sternotomy had tracheal ischaemia → **Pasque's bilateral sequential** (1990)\n- DLT or blocker, PA catheter, TOE, arterial line, cell saver\n- PH: peripheral VA-ECMO before induction\n- Induce only when donor lungs **accepted**\n- Prep neck, chest, abdomen, both groins",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the donor lung prepared on the back table?",
+  "a": "- Bronchus cut **one ring above lobar carina** (short ischaemic segment)\n- PA trimmed to avoid kinking; atrial cuff kept regular\n- Culture bronchial secretions; keep spare donor vessel for patches\n- Graft on cold pads in posterior chest",
+  "sec": "Lung implantation technique, part 1: incisions, single and bilateral sequential transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "How does cannulation for support depend on the incision in lung transplant?",
+  "a": "- Clamshell or right thoracotomy: **central** cannulation easy\n- Left thoracotomy: usually **groin**; or descending aorta (Gust)\n- VA-ECMO: one lung kept ventilated at low tidal volume\n- Plan support before surgery; always a crash plan",
+  "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "tag": "technique"
+ },
+ {
+  "q": "What residual volume thresholds and follow-up actions apply to endobronchial valves?",
+  "a": "- RV **>150–180%** in heterogeneous trials; **>200%** in IMPACT (homogeneous)\n- No benefit at 3 months with subtotal atelectasis: CT, revise/remove valves\n- Complete atelectasis but no benefit: lung function, CT, cardiac assessment\n- Early marked O2 rise: pneumothorax, pneumonia, PE",
+  "sec": "Endobronchial valves: the 2026 consensus recommendations in full, and the EACTS lung volume reduction document",
+  "src": "Wahidi, Respiration 2026 (EBV consensus, full text)",
+  "tag": "number"
+ },
+ {
+  "q": "Which valve topics lacked evidence in the 2026 consensus, and what of 10°C lung storage?",
+  "a": "- Too little evidence: **sequential bilateral valves** (39 pts, more complications); **staged placement** (pneumothorax 7%, 12%)\n- Rehab: no consensus\n- 10°C vs 4°C donor lung storage RCT (NCT05898776): no results; earlier 10°C study (70 pts) only press release",
+  "sec": "Endobronchial valves: the 2026 consensus recommendations in full, and the EACTS lung volume reduction document",
+  "src": "Wahidi, Respiration 2026 (EBV consensus, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does deprivation affect COPD in the UK and what does Asthma + Lung UK ask for?",
+  "a": "- Most deprived: **40.8%** had ≥5 exacerbations/yr vs 26% least deprived\n- Asks: TLHC not to overlook non-cancer conditions; case-finding in smokers and high-risk jobs; pre-diagnosis breathlessness pathway\n- GOLD 2026 adds a case-finding algorithm",
+  "sec": "COPD epidemiology and public health: UK and global burden, risk factors, case-finding, smoking and screening",
+  "src": "Asthma + Lung UK 2022; GOLD 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What is the differential and work-up for a pneumothorax in a COPD smoker (TSRA ch. 15)?",
+  "a": "- Cause: trauma, iatrogenic, primary, secondary (bullous COPD, CTD, tumour, cystic disease, catamenial, infection)\n- Large pneumothorax: drain early\n- CXR in all; **CT** for blebs and anatomy; FEV1 and DLCO\n- Secondary leaks longer and recurs more: lean to surgery",
+  "sec": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "src": "TSRA Clinical Scenarios ch. 15",
+  "tag": "viva"
+ },
+ {
+  "q": "A COPD patient presents with disabling emphysema but no pneumothorax. How do you assess for LVRS?",
+  "a": "- **Pulmonary rehabilitation first** (some improve enough; unfit declare themselves)\n- Oxygen, bronchodilators; spirometry, DLCO, gas trapping; non-contrast CT\n- Best: severe, heterogeneous, upper-lobe disease with low exercise capacity\n- Exclude current smokers (<6 months), cancer, advanced age, prohibitive comorbidity",
+  "sec": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "src": "TSRA Clinical Scenarios ch. 15",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the lung transplant recipient prepared (TSRA Review ch. 20)?",
+  "a": "- Epidural before or after (once lungs accepted)\n- Cardiac anaesthesia; **double-lumen tube**; central and arterial lines\n- Prep wide incl. **groins** for femoral cannulation\n- Bilateral: supine; single: lateral for posterolateral thoracotomy",
+  "sec": "Lung procurement and recipient preparation (TSRA ch. 20)",
+  "src": "TSRA Review ch. 20 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the cardiectomy performed during lung procurement?",
+  "a": "- Mobilise IVC to level of right inferior pulmonary vein\n- Lift heart; incise LA **halfway between left and right inferior veins**\n- Extend superiorly keeping vein orifices in view\n- Divide LA, SVC distal to ligature, aorta proximal to head vessels, MPA at cannulation site",
+  "sec": "Lung procurement and recipient preparation (TSRA ch. 20)",
+  "src": "TSRA Review ch. 20 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What NETT high-risk figure discrepancy and candidate trends does the Atlas note?",
+  "a": "- Atlas: 30-day mortality **16%** in high-risk group; NETT 2003 gives **90-day 28.6% vs 0%** (16% from earlier report)\n- ILD/IPF now the commonest indication\n- CF referrals falling with CFTR modulators\n- Bilateral mandatory for septic disease and PAH; single for older, frailer ILD/COPD",
+  "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "NETT 2003 checked; Atlas draft",
+  "tag": "number"
+ },
+ {
+  "q": "What preservation and support points does the Atlas make for lung transplant?",
+  "a": "- Controlled DCD (**Maastricht III**): outcomes similar to DBD in selected cases\n- EVLP 4–6 h normothermic; replaced \"15–20% more donors\" with trial conversion rates\n- Viva trap: static storage and EVLP are **preservation methods**, not selection criteria\n- Central VA-ECMO \"largely replaced\" bypass (ACT 180–220): unchecked",
+  "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "technique"
+ }
+]

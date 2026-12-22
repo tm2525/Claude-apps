@@ -1,0 +1,737 @@
+[
+ {
+  "q": "What is the incidence of congenital heart disease and when do most operations happen?",
+  "a": "- **8 in 1000** live births; **25%** associated with a syndrome or chromosomal abnormality\n- Over **half** of operations are in the first year of life\n- Think by weight: urine output in mL/kg/h; fluid boluses in **5 mL/kg** aliquots",
+  "sec": "Basics",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Define the paediatric age terms used in congenital surgery.",
+  "a": "- Neonate: under **1 month**\n- Infant: **1 to 12 months**\n- Child: **1 to 16 years**\n- Adult: over 16",
+  "sec": "Basics",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the path of oxygenated blood in the fetal circulation.",
+  "a": "- Umbilical vein; **66%** bypasses liver via ductus venosus to IVC\n- **50%** of this crosses the foramen ovale right to left, so the **brain** gets the best-oxygenated blood\n- SVC blood goes RA to RV to PA\n- **90%** of PA blood crosses the duct to the descending aorta",
+  "sec": "Fetal and transitional circulation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What happens to the circulation at birth, and how does PVR change over the first weeks?",
+  "a": "- First breath expands lungs, PVR falls; LA pressure rises and closes the foramen ovale; cord clamped; duct closes gradually\n- PVR continues to fall as the arteriolar media thins, reaching adult levels by about **6 weeks**\n- Bed stays reactive to hypoxia, hypercarbia, acidosis\n- Fetal Hb curve lies to the **left** of adult",
+  "sec": "Fetal and transitional circulation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the anatomy and closure of the ductus arteriosus, and why it may stay open.",
+  "a": "- PA to origin of descending aorta; remnant of **left sixth arch**\n- Functional closure in **2 to 4 days** (rising pO2, falling pCO2, loss of maternal prostaglandins)\n- Anatomical closure by fibrosis over **3 weeks** (ligamentum arteriosum)\n- Stays open: prematurity; prostaglandin in sick hypoxic infants; CDH, TGA, Fallot, pulmonary atresia",
+  "sec": "Ductus arteriosus",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Name the three types of duct-dependent circulation with lesions, ductal flow and presentation.",
+  "a": "- Systemic (critical left obstruction: coarctation, AS, HLHS, interrupted arch): flow **right to left**; failure or collapse in first week\n- Pulmonary (pulmonary atresia, severe Fallot, tricuspid atresia, critical PS): **left to right**; cyanosis not responding to oxygen\n- Mixing (**transposition**): severe cyanosis not responding to oxygen\n- All: prostaglandin first",
+  "sec": "Duct-dependent circulations",
+  "src": "London Deanery teaching 2024; CATS 2026; Prostin VR SmPC",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the licensed starting dose of prostaglandin E1 and UK network dosing by clinical state?",
+  "a": "- SmPC: **0.05 to 0.1 micrograms/kg/min** (50–100 ng/kg/min), then lowest effective; as low as 0.005 used\n- Network: antenatal well baby **5 ng/kg/min**; well but cyanosed, normal pH 5–10; poor pulses, normal pH 10–15; acidotic or unwell **50**\n- Continuous infusion; short half-life: never interrupt the line",
+  "sec": "Duct-dependent circulations",
+  "src": "Prostin VR SmPC; UK neonatal network PG guideline 2025-28 (search extracts)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the adverse effects of prostaglandin infusion, and how common is apnoea?",
+  "a": "- Apnoea in about **10 to 12%**: dose related, commoner under **2 kg** and in the **first hour**; give only where ventilation is immediately available\n- Fever, flushing, hypotension, bradycardia, diarrhoea, hypokalaemia, platelet inhibition\n- Gastric outlet obstruction (antral hyperplasia) after **>120 h**; cortical hyperostosis with long courses (memory)",
+  "sec": "Duct-dependent circulations",
+  "src": "Prostin VR SmPC; hyperostosis from memory",
+  "tag": "drug"
+ },
+ {
+  "q": "What saturation and other targets apply on prostaglandin, and why limit oxygen?",
+  "a": "- Saturation **75 to 85%** (CATS 2026)\n- Left obstruction: palpable femoral pulses, lactate under **2 mmol/L** (pulse target unconfirmed by CATS)\n- High FiO2 lowers PVR, floods the lungs and **steals from the body** in systemic duct-dependent and single-ventricle lesions",
+  "sec": "Duct-dependent circulations",
+  "src": "London Deanery 2024; CATS 2026; pulse/lactate targets unconfirmed",
+  "tag": "number"
+ },
+ {
+  "q": "What do you do if prostaglandin fails in a duct-dependent neonate?",
+  "a": "- TGA with restrictive septum: **balloon atrial septostomy**\n- Obstructed TAPVD and HLHS with intact atrial septum: do not respond, need **emergency intervention**\n- Otherwise think of a non-cardiac cause\n- Discuss with cardiac centre and transport team; echo confirms",
+  "sec": "Duct-dependent circulations",
+  "src": "London Deanery 2024; CATS 2026; Aggarwal 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the hyperoxia test performed and interpreted (Aggarwal 2011)?",
+  "a": "- Resting sat <95%: **100% O2 for 10 min**, gas from right arm (pre-ductal) and leg\n- Right-arm PaO2 **>250 mmHg** excludes cyanotic CHD; **>150** makes it unlikely\n- Cardiac: 40–60 in air, stays **<150 (20 kPa)** in O2; lung: about 50 in air, >150 in O2\n- Limits: TAPVD and HLHS may respond; doesn't separate CHD from PPHN\n- 13 kPa figure unconfirmed",
+  "sec": "Duct-dependent circulations",
+  "src": "Aggarwal 2011 (read in full); CAHS WA guideline; CATS 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How do you distinguish cardiac, lung and PPHN causes of a cyanosed newborn at the bedside?",
+  "a": "- Cardiac: fast breathing, **minimal distress**; usually no arm-leg difference; pCO2 normal or low; **no change** in 100% O2\n- Lung: fast with distress; pCO2 **high**; saturation rises\n- PPHN: fast with distress; right arm **>10% higher** than leg; pCO2 normal or high; may or may not change\n- Screening: post-ductal <95% or >3% below pre-ductal needs assessment (memory)",
+  "sec": "Duct-dependent circulations",
+  "src": "Aggarwal 2011; screening threshold from memory",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the four ways a neonate with heart disease presents, and typical timing?",
+  "a": "- **Shock**: duct-dependent systemic, LVOTO; tachyarrhythmia; CHB\n- **Cyanosis**: duct-dependent pulmonary; TGA with IVS\n- **Heart failure**: high pulmonary flow lesions (truncus, TAPVD, TGA-VSD); large shunt in preterm\n- **Murmur** in a well baby\n- Duct normally closes after **48 h**: collapse or cyanosis before 48 h makes duct dependency less likely",
+  "sec": "Duct-dependent circulations",
+  "src": "Aggarwal 2011",
+  "tag": "viva"
+ },
+ {
+  "q": "What clinical clues point to a duct-dependent systemic lesion?",
+  "a": "- Well for **48–72 h**, then pale, grey, breathless, not feeding or passing urine for 4–6 h, metabolic acidosis\n- Harsh systolic murmur: aortic stenosis\n- Absent leg pulses: coarctation\n- **Differential cyanosis** (legs bluer than right arm): interrupted arch\n- Oximeter: eye may miss cyanosis above **85%**",
+  "sec": "Duct-dependent circulations",
+  "src": "Aggarwal 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "What prostaglandin E1 doses and preparation does Aggarwal 2011 give, and how do they compare with UK practice?",
+  "a": "- Range 0.001–**0.4** micrograms/kg/min (0.4 above UK licence)\n- Closed duct or shock: about **0.1**, increase by 0.05 every 5–10 min to 0.4 (UK: 0.05 in unwell baby)\n- Once open: reduce to about 0.01; onset within half an hour\n- 500 micrograms in 50 mL 5% dextrose; 3 kg at 0.1 = **1.8 mL/h**\n- Caution: may worsen obstructed TAPVD",
+  "sec": "Duct-dependent circulations",
+  "src": "Aggarwal 2011 (read in full); compared with UK SmPC and network guideline",
+  "tag": "drug"
+ },
+ {
+  "q": "How should a baby on prostaglandin be managed during the infusion and for transfer?",
+  "a": "- Saturation **75–80%** (teaching 75–85%); lowest oxygen, preferably air\n- Fluid boluses **10 mL/kg**; keep pH alkalotic; inotropes for shock\n- Ventilator on standby; intubate before transfer or travel with a team that can\n- Threshold to treat is low: start on suspicion; echo first ideal but must not delay",
+  "sec": "Duct-dependent circulations",
+  "src": "Aggarwal 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "How is PVR calculated, and what are normal mean PA pressure and PVR?",
+  "a": "- PVR = (mPAP − wedge) ÷ CO; 1 Wood unit = **80 dyn.s/cm5**\n- Normal mPAP **14 ± 3.3 mmHg**: upper limit **20** (Kovacs 2009)\n- Normal PVR upper limit about 135 dyn.s/cm5 = **1.7 WU** (Kovacs 2012)\n- PVR separates high-flow from remodelling causes of raised pressure",
+  "sec": "Pulmonary vascular resistance and the definition of pulmonary hypertension",
+  "src": "Triantafyllou and Maron, Adv Pulm Hypertens 2023 (read in full; debate 'yes' side)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How has the haemodynamic definition of pulmonary hypertension changed since 1973?",
+  "a": "- 1973 WHO: mPAP **>25 mmHg** by opinion\n- 1998: added PVR **>3 WU** without stated rationale\n- 2019 (6th WSPH): pressure **>20**, PVR kept ≥3\n- Now: precapillary PH uses PVR **>2 WU**\n- ESC/ERS 2022: mPAP >20; precapillary wedge ≤15, PVR >2; isolated postcapillary wedge >15, PVR ≤2",
+  "sec": "Pulmonary vascular resistance and the definition of pulmonary hypertension",
+  "src": "Triantafyllou and Maron 2023; ESC/ERS 2022 (checked in Cardiac 16)",
+  "tag": "classification"
+ },
+ {
+  "q": "What outcome evidence supports a lower PVR cut-off for pulmonary hypertension?",
+  "a": "- VA cohort (32,725, mPAP ≥19): mortality rises from PVR **2.0–2.2**; ≥2.2 vs less: 1-year death **20.5% vs 11.3%**; 5-year 43.5% vs 28.5% (Maron 2020)\n- Scleroderma (208): PVR ≥2: 5-year survival 79.4% vs 91%\n- Lowering PVR to 2.2 captures a further **55.9%**\n- Lower cut-off is for diagnosis and referral, **not** prescribing",
+  "sec": "Pulmonary vascular resistance and the definition of pulmonary hypertension",
+  "src": "Triantafyllou and Maron 2023; Maron Lancet Respir Med 2020; Xanthouli 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "What PVR thresholds decide shunt closure in adults (ESC 2020 and ACC/AHA 2025)?",
+  "a": "- ESC 2020: no PAH or PVR **<3 WU** with volume overload: close (I); **3–5 WU** with Qp:Qs >1.5: IIa C; **≥5**: ASD only if falls <5 on treatment, fenestrated (IIb C); Eisenmenger: III C\n- ACC/AHA 2025 ASD: close at PVR **≤2**; reasonable >2 and <5; conditional 5–8; never with Eisenmenger; no duct or AVSD closure above **10**",
+  "sec": "Pulmonary vascular resistance and the definition of pulmonary hypertension",
+  "src": "ESC 2020 ACHD (checked 3 Dec 2026); ACC/AHA ACHD 2025 (checked 25 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What PVR limits apply in children's shunts, Fontan candidacy and heart transplant?",
+  "a": "- Children (TSRA ch. 92–93): PVR **>8 WU·m²** (8–12 for ASD) not falling with NO or O2 contraindicates closure; 4–8 grey zone not confirmed\n- Fontan (TSRA ch. 107): mPAP **<15 mmHg**, PVR **<4 WU·m²** (corrected from 2–3)\n- Transplant (ISHLT 2024): no absolute cut-off; PVR ≥2.5 linked to early death; vasodilator challenge if SPAP ≥50 and TPG ≥15 or PVR ≥3 (I, C-LD); children PVRI <9 (2a)",
+  "sec": "Pulmonary vascular resistance and the definition of pulmonary hypertension",
+  "src": "TSRA ch. 92, 93, 107; ISHLT 2024 candidate guideline (checked 25 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the steps of sequential segmental analysis?",
+  "a": "- Position: levocardia, dextrocardia, mesocardia\n- Laterality: usual, mirror-image, left or right isomerism\n- The three components: atria, ventricles, arteries\n- Connections: AV and VA (concordant or discordant)\n- Associated lesions",
+  "sec": "Morphology",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you tell a morphological right atrium from a left, and where is conduction tissue at risk?",
+  "a": "- RA: **triangular, broad-based** appendage; pectinates extend outside to the terminal crest\n- LA: **finger-shaped, narrow-based**; pectinates confined to appendage\n- Ventricles: inlet, apical trabecular, outlet\n- Perimembranous VSD: penetrating bundle near the **inferior** margin\n- AVSD: AV node displaced inferiorly towards the **coronary sinus**",
+  "sec": "Morphology",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Classify atrial septal defects with frequencies and pathophysiology.",
+  "a": "- ASD = **8%** of CHD\n- Secundum **70%**; primum **20%**; sinus venosus **10%** (right PVs to SVC or IVC); coronary sinus defect very rare (left SVC, unroofed CS)\n- Left-to-right shunt; most children asymptomatic\n- PH develops very slowly: not seen in isolated childhood ASD",
+  "sec": "Septal defects",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Classify VSDs and give the key facts about their natural history and closure.",
+  "a": "- **30%** of CHD\n- Perimembranous (conduction on postero-inferior rim), muscular (may be multiple), doubly committed juxta-arterial (cusp prolapse, AR)\n- Perimembranous unlikely to close\n- PH reversible if closed **before 6 months**; Qp:Qs **>1.5** significant\n- Closure: patch or device; heart block **1–2%**",
+  "sec": "Septal defects",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe AVSD frequency, physiology and surgical options.",
+  "a": "- **3 to 5%**; equal sexes; trisomy 21\n- Complete or partial (primum ASD)\n- Shunting at up to three levels plus AV valve regurgitation; PH by **6 months**\n- One- or two-patch septation and AV valve repair\n- Too small or unsuitable but symptomatic: **PA band**",
+  "sec": "Septal defects",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a pulmonary artery band sized (Trusler's rule)?",
+  "a": "- **20 mm + 1 mm/kg**: non-mixing shunts\n- **22 mm + 1 mm/kg**: single ventricle heading for Fontan\n- **24 mm + 1 mm/kg**: mixing lesions\n- Slide said \"21 mm + weight\": matches none; quote 20/22/24\n- Then adjust by saturations and BP",
+  "sec": "Septal defects",
+  "src": "Agasthi and Graziano, StatPearls NBK560838 (read in full); London teaching",
+  "tag": "number"
+ },
+ {
+  "q": "What are the two purposes of PA banding and the indications for each?",
+  "a": "Limit flow:\n- Multiple muscular (Swiss cheese) VSDs; VSD with comorbidity; unbalanced AVSD with borderline LV; HLHS hybrid (bilateral bands + ductal stent); at Glenn with antegrade flow\nTrain the LV:\n- d-TGA presenting late (>1 month) before staged switch; ccTGA before double switch; ccTGA without VSD to reduce TR",
+  "sec": "Septal defects",
+  "src": "Agasthi and Graziano, StatPearls NBK560838",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the contraindications to pulmonary artery banding?",
+  "a": "- Single ventricle at risk of **subaortic obstruction** (DILV, TA with TGA) or arch anomaly: band worsens subaortic stenosis\n- Systemic outflow gradient **>15–20 mmHg**: \"double banding\"\n- Severe AV valve regurgitation (relative)\n- Common arterial trunk: short MPA; continuous flow",
+  "sec": "Septal defects",
+  "src": "Agasthi and Graziano, StatPearls NBK560838",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the technique of PA banding and the target haemodynamics.",
+  "a": "- Approach: anterior left thoracotomy (2nd/3rd space), left lateral (3rd/4th) or sternotomy\n- Band mid-MPA clear of valve and branches; pass through transverse sinus round both great arteries; fix to adventitia\n- Targets: distal PA pressure **30–50%** of systemic; sat about **90%** on 50% O2; systemic BP up **5–10 mmHg**; echo velocity **3–4 m/s**",
+  "sec": "Septal defects",
+  "src": "Agasthi and Graziano, StatPearls NBK560838; London teaching",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications and results of PA banding?",
+  "a": "- Branch PA stenosis with migration: **right** more than left\n- Pulmonary valve dysfunction (too proximal); circumflex impingement\n- Erosion, pseudoaneurysm; haemolysis, thrombosis, infection\n- Ineffective band; loosening as wall resorbs\n- Mortality: early series **25%**; modern about **5%** (follows underlying lesion)",
+  "sec": "Septal defects",
+  "src": "Agasthi and Graziano, StatPearls NBK560838",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the morphology and genetics of tetralogy of Fallot.",
+  "a": "- **6%**; commonest cyanotic lesion\n- **Antero-cephalad deviation of the outlet septum**: perimembranous VSD, aortic override, multilevel RVOTO, secondary RVH\n- **2 to 4%** have anomalous LAD from RCA crossing the RVOT\n- **22q11** deletion",
+  "sec": "Tetralogy of Fallot",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is a tet spell, and how is a cyanotic Fallot neonate managed?",
+  "a": "- Spell: hypercyanotic episode from increased right-to-left shunting; **squatting** raises SVR and pulmonary flow\n- Propranolol may relieve infundibular spasm\n- Cyanotic neonate: **RVOT stent or modified BT shunt**\n- Shunt: simple, no bypass, but 30-day mortality about **10%** (low diastolic pressure, coronary steal)",
+  "sec": "Tetralogy of Fallot",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "When is Fallot repaired, what are the controversies, and what happens later?",
+  "a": "- Repair at **3 to 9 months**: patch VSD, enlarge RVOT\n- Controversies: neonatal vs later repair; transannular patch; managing PR\n- ICU: stiff RV, low output, arrhythmias\n- Return as teenagers or young adults with dilated RV for **pulmonary valve implantation**",
+  "sec": "Tetralogy of Fallot",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the frequency, segmental anatomy and subtypes of transposition of the great arteries.",
+  "a": "- **5%**; **90%** mortality at 1 year untreated\n- Usual atria, concordant AV, **discordant VA** connections\n- Intact septum **55%**, VSD **25%**, complex (LVOTO, hypoplastic arch) **20%**\n- One-third have a non-usual coronary pattern (usual = Yacoub A)\n- Parallel circulations: oxygenation depends on mixing",
+  "sec": "Transposition of the great arteries",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Describe the steps of the arterial switch operation.",
+  "a": "- Prostaglandin ± emergency **Rashkind** septostomy first\n- Divide both great arteries above the STJ\n- Excise coronary buttons; transfer to facing sinuses of pulmonary root (**neo-aorta**)\n- **Lecompte** manoeuvre after mobilising branch PAs\n- Neo-aorta to ascending aorta; reconstruct neo-pulmonary root with autologous pericardium\n- Close VSD through RA, then ASD",
+  "sec": "Transposition of the great arteries",
+  "src": "London Deanery 2024 (from memory); checked 25 Nov 2026 vs TSRA ch. 104",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the anatomy and physiology of common arterial trunk.",
+  "a": "- One great vessel, variable PA origin, one truncal valve, VSD; may have interrupted arch\n- Truncal valve: three leaflets **65%**, four **25%**, sometimes two or five; myxomatous; regurgitant in about **half**\n- Uncontrolled pulmonary flow; failure worsens as PVR falls; coronary steal, ischaemia, arrest",
+  "sec": "Common arterial trunk (truncus arteriosus)",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is truncus arteriosus repaired, and what are the difficulties?",
+  "a": "- On bypass with pulmonary flow controlled: detach PAs, reconstruct aorta, close VSD, RV–PA continuity; truncal valve or arch repair if needed\n- Often under **3 kg**; cannulation and circulatory arrest\n- Valve hard to repair; small valved conduits scarce; small homografts fail within a year; displaced coronaries",
+  "sec": "Common arterial trunk (truncus arteriosus)",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare the RV–PA conduits available for congenital repair.",
+  "a": "- Gore-Tex tube: non-valved\n- Homograft: cryopreserved; limited supply, esp. small sizes\n- **Contegra** (bovine jugular): off the shelf, smallest **12 mm**, handles well, difficult redo\n- **Hancock** (stented porcine in Dacron): off the shelf, smallest **8 mm**, stiff and unforgiving",
+  "sec": "Common arterial trunk (truncus arteriosus)",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the types of TAPVD and why obstructed TAPVD is an emergency.",
+  "a": "- Supracardiac (innominate vein or SVC), cardiac (coronary sinus), infracardiac (IVC), mixed\n- Obstructed: **true surgical emergency**: cyanosed sick neonate, no egress from lungs, underfilled LV, pulmonary venous hypertension\n- Unobstructed: elective repair",
+  "sec": "Total anomalous pulmonary venous drainage",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the repair of TAPVD.",
+  "a": "- Bypass, cool to about **18°C** (strategies vary)\n- Ligate the ascending channel\n- Cardioplegia and circulatory arrest; heart lifted into right chest\n- **Wide** anastomosis between LA and confluence\n- Close the ASD or use a fenestrated patch",
+  "sec": "Total anomalous pulmonary venous drainage",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the Collett and Edwards and Van Praagh classifications of truncus arteriosus.",
+  "a": "- CE I: MPA from trunk; II: separate adjacent posterior branches; III: separate lateral branches; IV: no PAs from trunk (really pulmonary atresia)\n- Van Praagh A1 = CE I; A2 = CE II and III; A3 = unilateral pulmonary atresia with collateral supply; A4 = interrupted arch, hypoplastic arch or coarctation\n- A with VSD, B without",
+  "sec": "Total anomalous pulmonary venous drainage",
+  "src": "From memory; checked 25 Nov 2026 vs TSRA ch. 109 Tables 109-1, 109-2",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the burden and physiology of hypoplastic left heart syndrome, and its first management?",
+  "a": "- **1.5%** of CHD but **40%** of neonatal cardiac deaths\n- Needs an ASD; **intact atrial septum** is an emergency at birth\n- RV supplies body via duct; blood prefers lungs and steals from body\n- Prostaglandin, volume, dobutamine; restrict pulmonary flow: no added O2, ventilate in air if needed, sats **75–85%**",
+  "sec": "Hypoplastic left heart and single-ventricle palliation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the Norwood stage 1 operation and its outcomes.",
+  "a": "- At **4–5 days**; common atrium; RV becomes systemic ventricle; proximal PA joined to reconstructed aorta\n- Pulmonary flow by **mBT shunt or RV–PA conduit**\n- Sats **75–85%**; mortality **20%**; chest closed day 2\n- Home sat monitoring and parental resuscitation training\n- Hybrid alternative: septostomy, ductal stent, bilateral PA bands (bands then Norwood at 3–4 weeks widely used)",
+  "sec": "Hypoplastic left heart and single-ventricle palliation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Glenn stage of single-ventricle palliation.",
+  "a": "- At **4–5 months**, when sats fall below **75%**\n- Redo on bypass: take down previous pulmonary source, ligate azygos, divide SVC to RPA, patch small PAs, check for left SVC\n- Sats **85–90%**; carries **25–30%** of cardiac output\n- Raised cerebral venous pressure: headache, irritability; 30° head up, early extubation, aspirin",
+  "sec": "Hypoplastic left heart and single-ventricle palliation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Fontan stage and its early problems and outcomes.",
+  "a": "- At **4–5 years** after catheter PA pressure\n- IVC to RPA via Gore-Tex tube with **4–5 mm fenestration** to RA (TCPC)\n- Sats **90–95%**\n- Early extubation; high drain output, drains 2–3 weeks; bowel oedema, protein loss, effusions\n- Survival over **90% at 10 years**",
+  "sec": "Hypoplastic left heart and single-ventricle palliation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare the BT shunt and RV–PA conduit in the Norwood, including the SVR trial result.",
+  "a": "- BT shunt: shunt physiology, lower diastolic pressure, coronary steal\n- RV–PA conduit: ventriculotomy: RV function, arrhythmia, aneurysm, PA growth concerns\n- SVR (Ohye NEJM 2010): transplant-free survival at 12 months **74% vs 64%** (p=0.01) favouring conduit; equivalent by 3 years; more reintervention with conduit\n- SVR III at 12 years: 59% vs 54%",
+  "sec": "Hypoplastic left heart and single-ventricle palliation",
+  "src": "SVR abstract via Congenital archive; TSRA ch. 106 (checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should Norwood physiology be thought about in a viva?",
+  "a": "Starling applied to one ventricle:\n- Preload: venous return, competent tricuspid valve\n- Contractility: coronary perfusion\n- Afterload: unobstructed arch reconstruction\n- While **balancing** pulmonary and systemic circulations",
+  "sec": "Hypoplastic left heart and single-ventricle palliation",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the teaching point from Fontan baffle failure in adults (Bianco 2026)?",
+  "a": "- Two 35-year-olds, fenestrated lateral tunnel Fontan: **neurological events** came before falling saturation was recognised\n- Focal defect: **25 mm septal occluder**; sat 94%, NYHA III to II\n- Extensive dehiscence: surgical revision with calibrated fenestration\n- New or worsening cyanosis late after Fontan needs investigating (right-to-left leak, paradoxical embolism)",
+  "sec": "Fontan baffle failure in adults",
+  "src": "Bianco et al., JACC Case Rep 2026 (abstract and one case read)",
+  "tag": "viva"
+ },
+ {
+  "q": "What features of neonatal physiology matter for cardiac surgery?",
+  "a": "- High metabolic rate, RR and cardiac index\n- Limited ability to raise SV or HR: **sensitive to negative inotropes**\n- Myocardium favours **glucose** over fatty acids\n- Poor sarcoplasmic reticulum: depends on **extracellular calcium** (hypocalcaemia badly tolerated)\n- Vagal reflexes; non-compliant lungs, small airways block easily\n- Fetal Hb (α2γ2) until about **6 months**, left-shifted",
+  "sec": "Neonatal physiology",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the features and closure options of a persistent ductus arteriosus.",
+  "a": "- **10%** of defects; female:male **2:1**\n- Excess pulmonary flow, low diastolic pressure, steal from kidney and gut (renal failure, **NEC**)\n- Bounding pulses, machinery murmur\n- Closure: indomethacin, coil, or surgical ligation\n- Ligation: left thoracotomy; protect vagus and **recurrent laryngeal nerve**; tie or non-ferromagnetic clip",
+  "sec": "Duct, coarctation and arch",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe coarctation of the aorta and its neonatal repair.",
+  "a": "- **6%**; narrowing at ductal insertion, distal to left subclavian; ductal tissue in wall\n- Turner, bicuspid AV, VSD\n- Severe: neonatal collapse as duct closes, absent femorals\n- Prostaglandin first; **extended end-to-end** anastomosis via left thoracotomy, no bypass\n- Risks: chyle leak (drain until a day of feeds), RLN (hoarse cry, aspiration)",
+  "sec": "Duct, coarctation and arch",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Classify interrupted aortic arch.",
+  "a": "- **1%**\n- Type A: distal to left subclavian (associated with AP window)\n- Type **B**: between left carotid and left subclavian: **commonest**, almost all have VSD\n- Type C: between innominate and left carotid: very rare\n- Duct-dependent; prostaglandin then arch reconstruction",
+  "sec": "Duct, coarctation and arch",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the classic, modified BT, Waterston and Potts shunts.",
+  "a": "- Classic BT: subclavian divided and turned down end to side to PA; sacrifices subclavian\n- Modified BT: **Gore-Tex** tube subclavian or innominate to PA; used now; about **3.5–4 mm** in a neonate (memory)\n- Waterston: ascending aorta to RPA: historical\n- Potts: descending aorta to LPA: historical; occasionally reverse Potts for severe PH",
+  "sec": "Duct, coarctation and arch",
+  "src": "London Deanery 2024 slide figure; notes from memory",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the advantages, indications and contraindications of thoracoscopic PDA closure (Burke 2007)?",
+  "a": "- Options: open ligation/division (reference standard), device, thoracoscopic clipping\n- Thoracoscopy: no rib spreading, less pain and scoliosis\n- Any size; preterm on an oscillator have open closure on the unit\n- Contraindications: **calcified** duct; duct **over 1 cm**; dense pleural adhesions",
+  "sec": "Duct, coarctation and arch",
+  "src": "Burke RP, Oper Tech Thorac Cardiovasc Surg 2007 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the technique of thoracoscopic duct clipping.",
+  "a": "- Single-lumen tube; right lateral decubitus; TOE\n- Four ports; 30° scope (4 mm infant, 2.7 mm preterm)\n- **Left subclavian** is the landmark for the top of the duct; pleural flap; seal lymphatics\n- RLN at risk at the **lower angle**\n- Clip should drop on easily; resistance = back wall still on oesophagus\n- TOE confirms closure, LPA and aorta open; 12 F drain removed in theatre",
+  "sec": "Duct, coarctation and arch",
+  "src": "Burke RP, Oper Tech Thorac Cardiovasc Surg 2007",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare classic and modified Blalock-Taussig shunts (Yuan 2009).",
+  "a": "- Classic: no prosthesis, can grow; extensive dissection, loses subclavian; kinks PA in neonates\n- Modified: PTFE; less dissection; subclavian orifice regulates flow\n- PA index after: modified **431** vs classic 189 mm²/m²\n- Early failure 20.8% vs 51.7%; distortion 6.1–50% vs 17–75%\n- Hospital mortality 3.1–11% vs 2.3–8%",
+  "sec": "Duct, coarctation and arch",
+  "src": "Yuan, Shinfeld, Raanani, J Card Surg 2009 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What determines BT shunt approach and size, and the risk factors for failure?",
+  "a": "- Sternotomy preferred since 1990: thoracotomy and left-sided shunts each **four times** more likely to fail (Odim)\n- **5 mm** performed better than 4 and 3 mm; 4 mm more failure at one year\n- Heparin about **1 mg/kg** before anastomosis\n- Failure risk: weight under **3–3.6 kg**, pulmonary atresia, small graft, young age",
+  "sec": "Duct, coarctation and arch",
+  "src": "Yuan, Shinfeld, Raanani, J Card Surg 2009",
+  "tag": "number"
+ },
+ {
+  "q": "What are the complications of a BT shunt and how is patency checked?",
+  "a": "- Early: occlusion; overflow and pulmonary oedema; chylothorax; phrenic palsy up to **7%**; seroma **19–20%**\n- Thrombosis: balloon angioplasty effective in **91%**\n- Innominate stenosis: low flow through right mBT\n- Late: narrowing, PA distortion, PH, endocarditis, pseudoaneurysm\n- Murmur unreliable with a duct: use **echo colour Doppler**",
+  "sec": "Duct, coarctation and arch",
+  "src": "Yuan, Shinfeld, Raanani, J Card Surg 2009",
+  "tag": "complication"
+ },
+ {
+  "q": "How did RV–PA conduit compare with BT shunt in the Norwood in the Yuan 2009 review?",
+  "a": "- Diastolic pressure 46–49.5 vs **37–38.4 mmHg**\n- Hospital survival **92–93% vs 70–72%**\n- 1-year survival 81% vs 73%\n- Interstage mortality **0% vs 23%**\n- Reinterventions 32% vs 17%\n- Qp:Qs 2.5 vs 0.91 (as printed; check original)",
+  "sec": "Duct, coarctation and arch",
+  "src": "Yuan, Shinfeld, Raanani, J Card Surg 2009, Table 2",
+  "tag": "trial"
+ },
+ {
+  "q": "Define cyanosis and a shunt, and grade Qp:Qs.",
+  "a": "- Cyanosis: more than **5 g/dL** deoxygenated Hb in arterial blood; \"you cannot be blue without a shunt\"\n- Shunt: intracardiac, extracardiac (duct), physiological (atelectasis), palliative (BT)\n- Qp:Qs normally 1; **<1.5 small**, **1.5–2.0 moderate**, **>2 large**",
+  "sec": "Shunts and Qp:Qs",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you calculate Qp:Qs from saturations?",
+  "a": "- Qp:Qs = (SaO2 − SvO2) ÷ (SpvO2 − SpaO2)\n- Find the **step-up**: level of the shunt\n- Assume pulmonary venous sat **100%** if not given\n- Take systemic venous sat from **upstream** of the step-up\n- Saturations suffice: content ∝ saturation for given Hb; VO2 cancels (Fick)\n- O2 content = (PaO2 × 0.023) + (Hb × SaO2 × 1.34)",
+  "sec": "Shunts and Qp:Qs",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Work through: SA sat 97%, MV 64%, PA 89%. Then SA 96%, MV 70%, PA 80%.",
+  "a": "- Ventricular shunt: (97 − 64) ÷ (97 − 89) = 33 ÷ 8 = **4.1**: large left-to-right\n- Atrial shunt: (96 − 70) ÷ (96 − 80) = 26 ÷ 16 = **1.6**: moderate left-to-right",
+  "sec": "Shunts and Qp:Qs",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What questions should you ask of any congenital lesion?",
+  "a": "- Anatomical diagnosis: echo, cross-sectional imaging, catheter\n- Pathophysiology: L-R shunt, inadequate or obstructed pulmonary flow, or inadequate or obstructed systemic flow\n- Effect of ductal closure and falling PVR\n- The whole child: weight, gestation, anomalies, syndromes\n- **Two adequate ventricles?** Yes: when, what weight, temporising step? No: single-ventricle palliation and what is needed now",
+  "sec": "General approach to any congenital lesion",
+  "src": "London Deanery congenital teaching 2024",
+  "tag": "viva"
+ },
+ {
+  "q": "What types of ASD and indications for closure does the TSRA Primer give?",
+  "a": "- Secundum about **80%**; primum about 10% (AVSD, mitral cleft); sinus venosus 4–11%\n- Indications: right heart enlargement ± symptoms; anomalous PV return; cleft with MR; Qp:Qs **>1.5**\n- Most secundum closed by **device**; surgery if rims **<5 mm**; surgical closure often at 3–5 years",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe surgical ASD closure, including sinus venosus and primum defects.",
+  "a": "- Limited sternotomy; pericardial patch harvested; aortic and bicaval; 32–34°C; no left vent; cold cardioplegia\n- RA opened parallel to AV groove; small defect direct, larger with pericardium or Gore-Tex\n- De-air via root vent with RCA compressed; TOE before vent out\n- Sinus venosus: baffle veins to LA; **Warden** if needed\n- Primum: close cleft; shallow bites near node or route patch so CS drains to LA",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the VSD types and indications for closure (TSRA Primer)?",
+  "a": "- Perimembranous about **80%**; muscular 10%; outlet 8%; inlet 6%\n- Indications: symptoms despite medical treatment; Qp:Qs **>2** without symptoms; moderate/large defect with PH; aortic valve prolapse or AR; **all inlet and outlet** defects\n- Large defect unlikely to close after **6 months**",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a perimembranous VSD closed and the conduction tissue protected?",
+  "a": "- 30–32°C; cavae snared; vent via RUPV; cardioplegia every 20–30 min\n- Transatrial; tricuspid leaflets held back with 6-0 stays\n- Patch: Gore-Tex, Dacron or treated pericardium\n- **Partial-thickness bites on the RV side** along the postero-inferior rim; muscle of Lancisi marks end of safe margin; avoid aortic valve and node in triangle of Koch\n- Test TV; commissuroplasty if leaks\n- Outlet: via pulmonary valve; apical: LV apical incision",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe open PDA ligation (TSRA Primer).",
+  "a": "- Indomethacin or ibuprofen first in neonates; device traditionally >5 kg\n- Indications: moderate/large duct with symptoms, overload or reversible PH; previous endocarditis; any audible duct; **not with fixed severe PH**\n- Side by arch; saturation probe on a leg; 3rd or 4th space; latissimus divided, serratus kept\n- **Test occlusion**: pressures rise, murmur goes, leg pulses persist\n- Titanium clip at aortic end; divide in older children; calcified adult duct may need arrest",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the indications and steps of coarctation repair (TSRA Primer)?",
+  "a": "- Indications without symptoms: arm BP **>2 SD** above normal or narrowing **<50%** of aortic diameter\n- Drift to **35°C** to protect the cord; 3rd/4th space thoracotomy\n- Heparin optional 50–100 U/kg; keep proximal pressure up for collaterals\n- Remove narrowing and all ductal tissue; extended end-to-end onto arch underside, clamp **never beyond innominate**\n- 7-0 neonates to 4-0 adults; release distal clamp first",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the alternatives to end-to-end coarctation repair, and why are adults different?",
+  "a": "- Subclavian flap; prosthetic patch; interposition graft\n- Very small arch or proximal disease: midline approach on bypass with circulatory arrest or antegrade cerebral perfusion\n- Adults: more collaterals, less mobile aorta, **more spinal cord ischaemia**",
+  "sec": "Operative steps: ASD, VSD, duct and coarctation (TSRA Primer)",
+  "src": "AATS TSRA Primer, surgical techniques 1 (via reader's notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does obstruction behave in congenital disease, left and right sided?",
+  "a": "- Pressure load, concentric hypertrophy, raised filling pressure, then failure\n- Left: infants cold, clammy, poor feeding; adults chest pain, syncope, oedema\n- Right inflow (TA, Ebstein) raises venous pressure; outflow (Fallot, PS); **thin RV tolerates pressure badly**; severe forms need a R-L shunt\n- Late coarctation: claudication, arm-leg gradient, interscapular murmur\n- Interrupted arch B commonest: DiGeorge, aberrant right subclavian, BAV",
+  "sec": "Approach to congenital defects by physiology (TSRA Primer)",
+  "src": "AATS TSRA Primer, approach to congenital defects (via reader's notes)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Contrast left-to-right and right-to-left shunt physiology in congenital disease.",
+  "a": "- L-R: volume depends on size and PVR; non-restrictive defect equalises pressure\n- Large VSD or duct: overcirculation, LV dilatation; large ASD: RV volume load, PH in early adult life; untreated: **Eisenmenger**\n- R-L: blood bypasses lungs; saturation depends on mixing\n- Fallot, pulmonary atresia: escape via ASD/VSD; HLHS: duct-dependent systemic flow\n- TGA, TA, PA need a L-R route: keeping a shunt buys time",
+  "sec": "Approach to congenital defects by physiology (TSRA Primer)",
+  "src": "AATS TSRA Primer, approach to congenital defects (via reader's notes)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you choose the repair for a sinus venosus defect with anomalous right upper veins?",
+  "a": "- No anomalous veins: simple patch\n- Veins high in atrium with rim at SVC orifice: **single angled patch**\n- Veins at or just above junction: **intra-SVC baffle** (untreated pericardium, 6-0/7-0); widen junction with second patch or appendage flap\n- Veins at or above azygos: **Warden**\n- Retrocaval or encircling **sinus node artery**: choose another repair\n- Cannulate high SVC or innominate vein",
+  "sec": "Sinus venosus defect and partial anomalous pulmonary venous connection: choosing the repair",
+  "src": "Duncan, Oper Tech Thorac Cardiovasc Surg 2006 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the outcomes after sinus venosus repair (Mayo series)?",
+  "a": "- 124 patients, median 34.5 years: single patch 60, two-patch 24, caval division 40\n- **No early deaths**; survival 99%, 95%, 82% at 5, 10, 15 years\n- Late SVC obstruction: caval division 7.5%, single 5%, two-patch 4% (NS)\n- Pacemaker 3%; node dysfunction 9% early (recovered), 6% late\n- Modified Warden (10): no deaths or obstruction\n- Viva: SVC obstruction can appear late: image in follow-up",
+  "sec": "Sinus venosus defect and partial anomalous pulmonary venous connection: choosing the repair",
+  "src": "Said JTCVS 2012 (abstract); Korean series 2014 (abstract); Duncan 2006",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the single-patch repair of complete AVSD (Crawford).",
+  "a": "- Elective at about **3 months**; bicaval, 30–32°C, no arrest\n- Float valve; mark bridging leaflet meeting points before cutting\n- Divide bridging leaflets into left and right parts\n- Pledgeted 5-0 on **right side of septal crest**; care posteriorly (conduction)\n- One bovine patch cut slightly small; resuspend leaflets **5–10 mm** above crest\n- Close cleft completely without tethering; CS usually left on the right",
+  "sec": "Complete atrioventricular septal defect: single-patch repair",
+  "src": "Crawford, Oper Tech Thorac Cardiovasc Surg 2004 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results of single-patch AVSD repair, and how does it compare with two-patch?",
+  "a": "- 119 infants: operative mortality **2.5%**\n- Reoperation for outflow obstruction 0.8%; pacemaker about 2%\n- Reoperation for left valve regurgitation about **7%** (incompletely closed or dehisced cleft)\n- TOE after bypass: back on for significant left valve regurgitation; pacing wires in all\n- Single vs two-patch: **equivalent**; late left AV valve reoperation 6–8% in best series",
+  "sec": "Complete atrioventricular septal defect: single-patch repair",
+  "src": "Crawford, Oper Tech Thorac Cardiovasc Surg 2004",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the key numbers for paediatric cardiopulmonary bypass (TSRA Primer).",
+  "a": "- Heparin **300–400 U/kg**; ACT **400–600 s**\n- Arterial cannula **8–12 Fr** in neonates/infants; tip 5–10 mm in; never cannulate carotid/subclavian directly\n- Temperatures: mild 32–34, moderate 28–32, deep **18–20°C**\n- Flow **75–150 mL/kg/min**\n- Protamine **3–4 mg/kg** or 1.3 mg per mg heparin\n- With an aortopulmonary connection, control PAs at once and tie the duct",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, CPB in children (via reader's notes)",
+  "tag": "number"
+ },
+ {
+  "q": "How is regional cerebral perfusion given in neonates, and how is modified ultrafiltration set up?",
+  "a": "- **3.5 mm Gore-Tex graft** on innominate with 7-0 (like a BT shunt); head vessels snared; right radial pressure; graft can become the shunt\n- Flow: reader said 1 mL/kg/min (wrong); usual 30–50 (memory); John and McKenzie use **50 mL/kg/min**\n- MUF after weaning: blood from **aortic cannula** through filter to **RA** (checked vs EACTS 2024)\n- Prime volume can exceed blood volume: oedema",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer; EACTS 2024 bypass guideline; 30-50 range from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the rules of thumb in congenital intensive care (TSRA Primer)?",
+  "a": "- Fluid bolus **10 mL/kg**; tell surgeon if no response after 2–3\n- 10 mL/kg blood raises Hb **1–2 g/dL**; urine ≥0.5 mL/kg/h\n- Bleeding: **>5 mL/kg in one hour** or **>2–3 mL/kg/h for 3 h**: call about re-exploration\n- Inotropes up **>30%**: tell surgeon\n- No PA catheter; RV is the weak one: keep rate up; always think residual lesion",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, perioperative care (via reader's notes)",
+  "tag": "number"
+ },
+ {
+  "q": "How are pulmonary hypertension, overcirculation and JET managed after congenital surgery?",
+  "a": "- PH: avoid hypercapnia and hypoxia; severe: ventilation, sedation, paralysis, **nitric oxide**\n- Too much lung flow: lower FiO2; let pCO2 rise to **45–50**\n- SVT common: overdrive pace via wires\n- **JET** (after surgery near node, classically Fallot): sedate and **cool**; amiodarone if refractory; atrial pacing above junctional rate",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, perioperative care (via reader's notes)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the ICU targets after Norwood, Glenn and Fontan?",
+  "a": "- Norwood: pH 7.4, pCO2 40, pO2 40, sat **75%**; Hb 15 (Hct 40–45); don't give 100% O2 by reflex\n- Glenn: pCO2 about **50** (48–55) to raise cerebral and SVC flow; Glenn pressure **12–15**; head up; Hb 15\n- Fontan: preload dependent; careful fluids; high drain output, don't pull drains early",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, perioperative care (via reader's notes)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the stage 1 goals and choices in single-ventricle palliation (TSRA Primer)?",
+  "a": "- Lesions: HLHS, tricuspid atresia, unbalanced AVSD, DILV\n- Goals: unobstructed systemic outflow; **controlled** lung flow; unobstructed venous return; free atrial mixing\n- Too little flow: mBT; too much: **band** to sat 80–85%\n- HLHS: Norwood; high risk: hybrid\n- Mortality highest **between stages 1 and 2**: home monitoring",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, single ventricle pathway (via reader's notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "When are the Glenn and Fontan done, what are the Fontan criteria, and how does it fail late?",
+  "a": "- Glenn or hemi-Fontan at **2–6 months**; >moderate PH rules it out\n- Fontan **18 months–4 years**: extracardiac or lateral tunnel ± fenestration\n- Criteria: no PA distortion; low PVR; unobstructed PVs; little AV valve regurgitation; good ventricle; no outflow obstruction\n- Late failure: **PLE**, liver disease, **plastic bronchitis**, poor exercise: assess for heart or heart-liver transplant",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, single ventricle pathway (via reader's notes)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the modified BT shunt operation in the TSRA Primer.",
+  "a": "- Sternotomy preferred; dissect innominate and RPA; leave the duct until shunt works if off bypass\n- Test-occlude RPA; if not tolerated, use bypass and tie the duct\n- Heparin **50–100 U/kg** off bypass\n- Proximal to distal innominate first (6-0/7-0), then top of RPA, no slack\n- On opening: systolic falls, **pulse pressure widens**; sat 70–80% in single ventricle",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, surgical techniques 2 (via reader's notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the PA band targets and problems in the TSRA Primer?",
+  "a": "- Trusler 20 mm + 1 mm/kg (two-ventricle), 24 + 1 mm/kg (complex)\n- Pass round aorta then through transverse sinus to end round the PA trunk\n- Targets: distal PA pressure about **half systemic**; SBP up **10–20 mmHg**; sat **90–95%** two ventricles, **80–85%** single\n- Too tight: bradycardia, ischaemia; migration; tightens with growth",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, surgical techniques 2 (via reader's notes)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the Glenn and extracardiac Fontan operations (TSRA Primer).",
+  "a": "- Glenn: on bypass (aortic, appendage, high SVC cannulae); tie shunt and **azygos**; divide SVC at RPA level; end-to-side with 6-0\n- Extracardiac Fontan: redo sternotomy, bicaval; divide IVC from atrium, oversew atrial end\n- PTFE tube **18–22 mm** end-to-end to IVC, cut to length, end-to-side to PAs\n- Fenestration to atrium as pressure release",
+  "sec": "Four more TSRA Primer chapters",
+  "src": "AATS TSRA Primer, surgical techniques 2 (via reader's notes)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why does congenital surgery need its own risk tools, and what are the two families?",
+  "a": "- Case mix differs and deaths are few: crude mortality misleads\n- **Procedure-based** categories (RACHS-1, Aristotle Basic, STAT) describe case mix\n- **Patient-level** models (PRAiS2 in the UK) add patient factors for an individual predicted probability",
+  "sec": "Risk adjustment in congenital heart surgery: RACHS-1, Aristotle, STAT and PRAiS2",
+  "src": "O'Brien JTCVS 2009 (abstract); Jacobs 2021 (abstract)",
+  "tag": "classification"
+ },
+ {
+  "q": "Compare RACHS-1, Aristotle Basic and the STAT scores.",
+  "a": "- RACHS-1: **6 levels**; scored 74.4% of operations (Kansy)\n- Aristotle Basic: sum of mortality, morbidity, technical difficulty potential; scores about 98%\n- STAT 2009: empirical (~77,000 operations); score 0.1–5.0, **5 categories**; mortality 0.3–29.8%; C-index about 0.78\n- STAT 2020: 161,351 operations; **235** procedures; C-statistic 0.791\n- Kansy: STAT score 0.768, RACHS-1 0.765, Aristotle 0.746",
+  "sec": "Risk adjustment in congenital heart surgery: RACHS-1, Aristotle, STAT and PRAiS2",
+  "src": "Jacobs 2021; O'Brien 2009; Kansy, Kardiochir Torakochir Pol 2013",
+  "tag": "classification"
+ },
+ {
+  "q": "Give some STAT category examples worth knowing.",
+  "a": "- Sinus of Valsalva aneurysm repair: cat 1 (0.3)\n- 1.5-ventricle repair: cat 2 (0.4)\n- Arterial switch: cat 3 (0.8); with VSD closure cat 4 (1.4)\n- **mBT shunt (1.5) and PA band (1.7): cat 4**, riskier than complete AVSD repair\n- Heart transplant cat 4 (1.4); **Norwood 4.0**; truncus with interrupted arch **5.0**\n- STAT rule: combined operation takes its highest-risk component",
+  "sec": "Risk adjustment in congenital heart surgery: RACHS-1, Aristotle, STAT and PRAiS2",
+  "src": "STS CHSD Appendix C, 24 June 2020 (calibration not stated)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the UK PRAiS2 risk model.",
+  "a": "- Outcome: death within **30 days** of first operation in an episode; logistic regression\n- Development NCHDA 2009–14: 21,838 episodes, 2.5% deaths; test AUC **0.86**\n- Variables: 49 procedures, 29 diagnoses, age and weight (fractional polynomials), univentricular heart, bypass, era, **four comorbidity flags**\n- Under-predicts hybrid HLHS risk\n- UK adults (≥16) use **STAT**, not PRAiS2",
+  "sec": "Risk adjustment in congenital heart surgery: RACHS-1, Aristotle, STAT and PRAiS2",
+  "src": "Rogers, Ann Thorac Surg 2017; Brown 2017 (full texts)",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the PRAiS2 comorbidity flags and their odds ratios.",
+  "a": "- Additional cardiac risk factor (cardiomyopathy, raised PA pressure): **OR 2.20**\n- Acquired comorbidity: 1.99\n- Severity of illness (pre-op ventilation or circulatory support): 1.75\n- Congenital comorbidity: 1.52\n- Down syndrome and prematurity dropped; 73.7% of episodes had none\n- Each flag yes/no, so similar codes don't inflate risk",
+  "sec": "Risk adjustment in congenital heart surgery: RACHS-1, Aristotle, STAT and PRAiS2",
+  "src": "Brown et al., Ann Thorac Surg 2017;104:220 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "How was the Aristotle score built, and what is its main criticism?",
+  "a": "- Developed **1999–2003** by the Aristotle group (Lacour-Gayet): 50 centres, 23 countries\n- Based on **expert opinion** (subjective probability), not observed outcomes: main criticism, hence empirical STAT\n- Used by STS and EACTS databases from 2002",
+  "sec": "Aristotle score: components, levels and the comprehensive score",
+  "src": "Erek 2014; von Segesser 2004; Jacobs EJCTS 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "Distinguish the Aristotle Basic and Comprehensive Complexity scores and their levels.",
+  "a": "- **ABC**: per procedure, **1.5–15**: mortality + morbidity (capped 5) + technical difficulty\n- Examples: ASD 3.0–3.4; VSD patch 6.2; arterial switch 10–10.7; **Norwood 14.5**\n- **ACC**: ABC + procedure-dependent (0–5) and independent (0–5) factors: **1.5–25**\n- Levels: 1 1.5–5.9; 2 6.0–7.9; 3 8.0–9.9; 4 10–15; 5 15.1–20 and 6 20.1–25 (ACC only)",
+  "sec": "Aristotle score: components, levels and the comprehensive score",
+  "src": "Erek, Turk Gogus Kalp Dama 2014; Sata EJCTS 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "How well does the Aristotle score perform?",
+  "a": "- Erek (167, mortality 12.5%): level 1 3.7%, 2 4.5%, 3 13.6%, 4 18.8%\n- Sata: ABC and ACC c-statistic **0.92 and 0.94** for complications; morbidity estimate r = 0.75\n- Sata: arterial switch over-scored, BCPS under-scored\n- Performance = score × (1 − observed morbidity/5) (Sata)\n- STAT discriminates mortality better than ABC",
+  "sec": "Aristotle score: components, levels and the comprehensive score",
+  "src": "Erek 2014; Sata EJCTS 2012; Jacobs 2012",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the strengths and limits of echo in congenital disease, and what do MRI, CT and catheter add?",
+  "a": "- Echo (TTE, TOE, fetal) is the mainstay; usually enough to plan\n- Limits: small field of view, windows, operator-dependent, sedation\n- MRI: extracardiac anatomy, pulmonary veins, **phase-contrast Qp and Qs**\n- CT: fast, high resolution; radiation and contrast\n- Catheter: mainly **PVR** and when non-invasive data inadequate",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "TSRA Review 3rd ed. ch. 88",
+  "tag": "decision"
+ },
+ {
+  "q": "In what order should a congenital echo report describe the heart (Lopez 2024)?",
+  "a": "- Situs; segmental anatomy\n- Systemic and pulmonary veins\n- Atria and atrial septum\n- AV valves\n- Ventricles and ventricular septum\n- Outflow tracts; great arteries incl. coronaries\n- Duct; pericardium, pleura, diaphragm\n- Many labs start **subcostally** for situs",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Lopez, JASE 2024 Table 18; Lai JASE 2006",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What do the subcostal, suprasternal and right parasternal windows show in congenital echo?",
+  "a": "- Subcostal coronal: abdominal situs, IVC and aorta side by side\n- Subcostal sagittal Doppler: damped aortic upstroke suggests arch obstruction\n- Subcostal bicaval: SVC, IVC, right upper PV\n- Suprasternal: arch and branches, isthmus; short axis \"**crab**\" view of four PVs\n- Right parasternal: superior sinus venosus defect, RUPV to LA",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Lai JASE 2006; Lopez JASE 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How are the atrial septum, coronary origins and arch assessed on congenital echo?",
+  "a": "- Bubble contrast in LA within **3–6 cycles**: interatrial shunt; >6 cycles: intrapulmonary\n- Contrast into left SVC appearing in CS then both atria: **unroofed CS**\n- Coronaries: PSAX with colour at low Nyquist; retrograde flow: anomalous origin from PA\n- Arch suspicion: long carotid–subclavian gap, posterior shelf, double CW envelope, damped abdominal trace\n- Z-score ±2 normal",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Lopez JASE 2024; Lai 2006",
+  "tag": "technique"
+ },
+ {
+  "q": "What pitfalls apply to Doppler and Qp:Qs measurement in children?",
+  "a": "- Outflow diameters small and elliptical: continuity volumes not routine\n- Doppler gradients can exceed catheter peak-to-peak by **20–40%** (pressure recovery)\n- No specific echo Qp:Qs formula found; diameter error squared\n- Theatre: Qp:Qs by echo or saturations for a 3–4 mm residual VSD\n- MRI phase-contrast is the non-invasive reference\n- Full study 45–60 min",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "ASE 2010; Puchalski 2019; TSRA ch. 88",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications, contraindications and complications of TOE in children (Puchalski 2019)?",
+  "a": "- Every child having surgery needs a **preoperative TTE**; TOE not the primary test\n- Absolute contraindications: unrepaired tracheo-oesophageal fistula, perforated viscus, active upper GI bleed, uncontrolled airway, severe respiratory depression\n- Complications **1–3%**; dysphagia 18% after open-heart surgery (age <3, longer intubation, left obstructive surgery)\n- Harder at **≤4 kg**",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Puchalski et al., JASE 2019 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the TOE probe chosen by weight, and how is the intraoperative study organised?",
+  "a": "- Micro-multiplane **>2.5 kg**; mini-multiplane **>3.0–3.5 kg**; adult 2D **>25 kg**; adult 3D **>30 kg**\n- 28 views; structure-based examination\n- Complete pre-bypass study **before skin incision** (diathermy artefact); insert before draping\n- Second trained person present\n- Training: ≥50 supervised exams, 25 insertions",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Puchalski et al., JASE 2019",
+  "tag": "number"
+ },
+ {
+  "q": "When does a residual VSD on post-bypass TOE warrant going back (Puchalski 2019)?",
+  "a": "- **≤2 mm** usually closes; ≤3 mm usually not significant\n- **3–4 mm**: measure Qp:Qs (echo or saturations)\n- **≥4 mm, or Qp:Qs >1.5**: usually another attempt\n- Check more than one view; weigh AR, outflow obstruction, haemodynamics",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Puchalski et al., JASE 2019",
+  "tag": "number"
+ },
+ {
+  "q": "What post-bypass TOE thresholds apply to residual valve and outflow lesions in congenital surgery?",
+  "a": "- MS mean gradient: <5 insignificant; 5–8 possible; **>8** significant; >5 suggested cut-off for more repair\n- MR jet: <2 mm insignificant; **>4 mm** significant\n- LVOT/AV peak **>40 mmHg** may need reintervention (low output understates)\n- AR jet **>4 mm**: later significant AR risk\n- PR jet 50–65% of RVOT: severe",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Puchalski et al., JASE 2019",
+  "tag": "number"
+ },
+ {
+  "q": "What should post-bypass TOE check after Fallot, arterial switch, Glenn/Fontan and TAPVC repair?",
+  "a": "- Fallot: residual RVOTO; TR velocity gives RV pressure; **dynamic** obstruction not revised\n- Arterial switch: both outflows, **regional wall motion**, diastolic coronary flow, neo-valves\n- Glenn/Fontan: anastomotic narrowing, thrombus, fenestration\n- TAPVC: turbulence at confluence anastomosis; **loss of phasic PV flow** suggests stenosis\n- TR: re-image at several times; may be underestimated with low preload",
+  "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
+  "src": "Puchalski et al., JASE 2019",
+  "tag": "decision"
+ }
+]

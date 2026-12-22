@@ -1,0 +1,359 @@
+[
+ {
+  "q": "Which CT phases do you want for suspected aortic dissection, and what does the non-contrast phase show?",
+  "a": "- **Non-contrast first**: bright wall crescent = intramural haematoma; dense fluid = blood\n- Then **gated arterial**, neck to pelvis\n- ESC 2024: **I C**",
+  "sec": "Type A dissection on CT: what to look for in two minutes",
+  "src": "Cardiac 6; ESC 2024 aortic guideline (I C)",
+  "tag": "technique"
+ },
+ {
+  "q": "On CT, what makes a dissection type A?",
+  "a": "A flap across the lumen of the **ascending aorta** = type A, **wherever the entry tear is**.",
+  "sec": "Type A dissection on CT: what to look for in two minutes",
+  "src": "Cardiac 6",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you tell a real root flap from pulsation artefact on CT?",
+  "a": "- Artefact: a **double contour at the root, left anterior and right posterior**, that **jumps between slices** on an **ungated** scan\n- Resolve it with a **gated scan or TOE**",
+  "sec": "Type A dissection on CT: what to look for in two minutes",
+  "src": "Abbas 2014; Cardiac 9",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you tell the false lumen from the true lumen on CT?",
+  "a": "- **False lumen**: beak sign, larger channel, cobweb strands\n- **True lumen**: outer wall calcium, continuous with normal aorta, inner channel in the arch",
+  "sec": "Type A dissection on CT: what to look for in two minutes",
+  "src": "Cardiac 6, part 3",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Beyond the flap, what do you check at the root, pericardium and arch vessels on a type A CT?",
+  "a": "- Root: **flap-to-valve distance**; each **coronary ostium**\n- Pericardium: dense fluid = **rupture**; flattened RV = **tamponade**\n- Arch vessels: flap in each, lumen of origin, correct side",
+  "sec": "Type A dissection on CT: what to look for in two minutes",
+  "src": "Abbas 2014; Dreisbach",
+  "tag": "technique"
+ },
+ {
+  "q": "What do you check in the visceral vessels and access vessels on a type A dissection CT?",
+  "a": "- Coeliac, SMA, renals: **lumen of origin**; **static or dynamic** obstruction; kidneys enhancing equally\n- Iliacs/femorals: flap present, **which side has the true lumen**\n- **Right axillary** free of dissection (axillary point is inference)",
+  "sec": "Type A dissection on CT: what to look for in two minutes",
+  "src": "Valente 2016; Abbas 2014 (axillary point inference)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you identify the angiographic projection (LAO, RAO, cranial) on a coronary angiogram?",
+  "a": "- Spine and catheter on the **right = LAO**; on the **left = RAO**\n- Diaphragm over the heart = **cranial**",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "Kesieme 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you identify the LAD, circumflex and right coronary on an angiogram?",
+  "a": "- **LAD**: has septals, reaches the apex\n- **Circumflex**: in the AV groove; marginals cross the spine in LAO cranial\n- **RCA**: a \"C\" in LAO",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "Cardiac 5, part 1",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is coronary dominance defined and what are the proportions?",
+  "a": "Dominance = which artery gives the **PDA**\n- Right: **70 to 85%**\n- Left: **10 to 15%**",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "TSRA ch. 45",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What stenosis thresholds are significant on angiography, and how do you settle an intermediate left main lesion?",
+  "a": "- Non-left main: **70%** (in the worse of two views)\n- Left main: **50%**\n- Intermediate left main: **FFR or IVUS**; IVUS area **over 6 mm²: defer**",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "Kayaert 2021; Cardiac 5",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the TIMI flow grades.",
+  "a": "- **0**: no flow\n- **1**: penetrates\n- **2**: slow but complete\n- **3**: normal",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "Coronary angiogram card (no source named)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the Rentrop collateral grades.",
+  "a": "- **0**: none\n- **1**: side branches\n- **2**: partial\n- **3**: complete filling",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "Coronary angiogram card (no source named)",
+  "tag": "classification"
+ },
+ {
+  "q": "What makes a coronary a good bypass target on angiography?",
+  "a": "- Stenosis **tight enough** for the conduit\n- Vessel **1.5 mm or more**\n- **Soft wall**\n- Good **run-off**",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "McLean 2011; Tinica 2018",
+  "tag": "decision"
+ },
+ {
+  "q": "How are bypass grafts graded on angiography, and what is the string sign?",
+  "a": "- **FitzGibbon A, B, O**\n- A thin LIMA = **string sign** = **competitive flow**\n- Find each graft",
+  "sec": "Coronary angiogram: what to look for in two minutes",
+  "src": "Kolozsvari 2012",
+  "tag": "classification"
+ },
+ {
+  "q": "Where should the endotracheal tube tip sit on the postoperative chest X-ray?",
+  "a": "- About **5 cm above the carina** (T4 to T5)\n- **Never under 2 cm**\n- Moves about **2 cm** with neck movement",
+  "sec": "The chest X-ray after cardiac and thoracic surgery: what to look for in two minutes",
+  "src": "Mathew 2019",
+  "tag": "number"
+ },
+ {
+  "q": "Where should the central line, PA catheter and nasogastric tube sit on a chest X-ray?",
+  "a": "- **Central line**: low SVC, about **two vertebral bodies below the carina**\n- **PA catheter**: within **2 cm of the hilum**\n- **Gastric tube**: midline, past the carina, tip **below the left dome**",
+  "sec": "The chest X-ray after cardiac and thoracic surgery: what to look for in two minutes",
+  "src": "NPSA 2011",
+  "tag": "number"
+ },
+ {
+  "q": "Where should the IABP marker and Impella inlet sit on chest X-ray?",
+  "a": "- **Balloon marker**: at or just above the **carina** (often wrong on CT)\n- **Impella inlet**: about **3.5 cm into the ventricle**\n- **ECMO tips**: judge against bony landmarks",
+  "sec": "The chest X-ray after cardiac and thoracic surgery: what to look for in two minutes",
+  "src": "Chaturvedi 2023; Lee 2014",
+  "tag": "number"
+ },
+ {
+  "q": "What mediastinal and sternal wire signs matter on the post-cardiac surgery chest X-ray?",
+  "a": "- Mediastinum **wider than last time** → bleeding or tamponade\n- Sternal wires should be in **one column**; **\"wandering wires\" = dehiscence**",
+  "sec": "The chest X-ray after cardiac and thoracic surgery: what to look for in two minutes",
+  "src": "Teaching file after Boiselle 1999",
+  "tag": "complication"
+ },
+ {
+  "q": "How does a pneumothorax look on a supine film, and what is a white-out after surgery?",
+  "a": "- Supine pneumothorax is **basal and anterior**: deep sulcus, crisp heart edge\n- White-out after surgery = **blood**\n- Also: check behind the heart (LLL); raised dome = **phrenic palsy**",
+  "sec": "The chest X-ray after cardiac and thoracic surgery: what to look for in two minutes",
+  "src": "Omar 2010; Ufuk 2025; Khan 2009",
+  "tag": "complication"
+ },
+ {
+  "q": "What should the post-pneumonectomy space do on serial films, and what suggests a bronchopleural fistula?",
+  "a": "- Fluid level **only rises**; trachea moves **towards** the space\n- A **fall over 2 cm** = fistula\n- Odd collapse after upper lobectomy = **torsion** (Murota 2025)",
+  "sec": "The chest X-ray after cardiac and thoracic surgery: what to look for in two minutes",
+  "src": "Teaching file after Tsukada and Stark 1997; Murota 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you measure tumour size on staging CT for TNM?",
+  "a": "- **Longest diameter in any plane** on lung windows\n- Part-solid: **solid part only**\n- Collapse is **T2**\n- Check study: contrast, **1 mm slices**, date; glucose at PET",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "TNM 9 card; Erasmus 2023; Beer 2020; Chang 2006",
+  "tag": "classification"
+ },
+ {
+  "q": "What CT findings prove chest wall invasion, and what predicts resectability of mediastinal contact?",
+  "a": "- Only **rib destruction or a chest wall mass** proves chest wall invasion\n- Contact **3 cm or less**, **under 90° of aorta**, or a **fat plane**: **97% resectable**",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "Glazer 1989, abstract only",
+  "tag": "number"
+ },
+ {
+  "q": "How is airway involvement staged on CT in TNM 9?",
+  "a": "- **Main bronchus** at any distance from the carina: **T2**\n- **Carina**: **T4**",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "TNM 9 card",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the nodal boundaries between stations 4 and 10, and the left/right line?",
+  "a": "- Midline = **left tracheal border**\n- 4 becomes 10 at the **azygos** (right) and the **top of the left PA** (left)",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "Kim 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How sensitive are CT and PET-CT for mediastinal nodes, and who needs tissue?",
+  "a": "- CT **10 mm short axis**: **55%** sensitive\n- PET-CT: about **77 to 81%**\n- Tissue needed for: **avid or enlarged nodes**; **central, over 3 cm or cN1** tumours",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "Cochrane 2014; ESTS 2014; NICE",
+  "tag": "number"
+ },
+ {
+  "q": "Where do you look for M disease on lung cancer staging, and what adrenal density suggests adenoma?",
+  "a": "- Pleura, other lung, **adrenal**, liver, bone\n- Adrenal **under 10 HU = adenoma**\n- Brain by **MRI or CT by stage**",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "Beer 2020; NICE",
+  "tag": "number"
+ },
+ {
+  "q": "Which central structures and bystander findings do you check on a staging CT?",
+  "a": "- Central: **PA, veins and atrium, SVC, aorta, oesophagus, carina**\n- Anatomy: **vein and lingular artery variants**\n- Bystanders: **emphysema, UIP, coronary calcium**",
+  "sec": "Staging CT and PET-CT in lung cancer: what to look for in two minutes",
+  "src": "Quint 2003; Polaczek 2020; He 2021; BSCI/BSTI 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the first thing to check on a monitor after cardiac surgery, and what is an organised rhythm with flat traces?",
+  "a": "- Is there an **arterial pulse with each QRS**?\n- Organised rhythm with flat traces = **arrest**",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "STS 2017 (I C)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you distinguish AF, flutter and junctional rhythm after cardiac surgery?",
+  "a": "- **Irregular, no P waves** = AF\n- **Regular at about 150** = flutter with **2:1 block** until shown otherwise\n- **Narrow, no or retrograde P** = junctional",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ESC SVT 2019",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you classify AV block on a rhythm strip?",
+  "a": "Mark every P:\n- **Long fixed PR**: first degree\n- **Lengthening PR**: Mobitz I\n- **Fixed PR with dropped beats**: Mobitz II\n- **Independent P waves**: complete block",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ECG card, after cardiac surgery",
+  "tag": "classification"
+ },
+ {
+  "q": "What new bundle branch blocks occur after CABG and valve surgery?",
+  "a": "- New **RBBB after CABG**: **8%**, mostly transient\n- New **LBBB or block** after **AVR and TAVI**",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ECG card, after cardiac surgery",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you interpret ST elevation after cardiac surgery?",
+  "a": "- **One territory with reciprocal depression** → graft or coronary: **echo, then angiography**\n- **Widespread concave elevation with PR depression** → pericarditis",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ECG card, after cardiac surgery",
+  "tag": "decision"
+ },
+ {
+  "q": "Which QT, J wave and voltage findings matter after cardiac surgery?",
+  "a": "- **QTc over 500 ms** or a **rise of 60 ms** (Drew 2010)\n- **Osborn wave** when cold\n- **Low voltage and alternans** with fluid\n- **Peaked T, then wide QRS** with high potassium",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "Drew 2010",
+  "tag": "number"
+ },
+ {
+  "q": "How do you recognise failure to capture, failure to pace and undersensing on a paced strip?",
+  "a": "- **Spike, no complex** = failure to capture\n- **No spikes** = failure to pace (often **oversensing**)\n- **Spikes on T waves** = undersensing",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ECG card, after cardiac surgery",
+  "tag": "complication"
+ },
+ {
+  "q": "How can you see unclear P waves after cardiac surgery?",
+  "a": "Connect the **atrial wires** to the arm leads (**lead I**) or to **V1** for an **atrial electrogram**.",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ECG card, after cardiac surgery",
+  "tag": "technique"
+ },
+ {
+  "q": "How long do you observe heart block after surgery before pacing, and after TAVI?",
+  "a": "- After surgery: observe **at least 5 days** (**I C**)\n- After TAVI: block lasting **24 to 48 h** needs a pacemaker (**I B**)",
+  "sec": "ECG and rhythm strip after cardiac surgery: what to look for in two minutes",
+  "src": "ESC 2021 pacing guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should an arterial or CVP transducer be set up, and what error does 10 cm of mislevelling cause?",
+  "a": "- **Zeroed to air**, levelled at the **phlebostatic axis**\n- **10 cm out = 7.5 mmHg** error",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Saugel",
+  "tag": "number"
+ },
+ {
+  "q": "How do you interpret the fast-flush test on an arterial line?",
+  "a": "- **1 to 2 bounces** = correct damping\n- **Ringing** (underdamped): systolic high, diastolic low\n- **Flat** (overdamped): the reverse\n- **Mean barely changes**",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Lam",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the limitations of radial pressure after bypass and of pulse pressure variation?",
+  "a": "- Radial can **under-read the femoral in a third** after bypass (RFPG)\n- PPV valid only: **ventilated, regular rhythm, closed chest, adequate tidal volume** (Monnet)",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "RFPG; Monnet",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the CVP waveform and its abnormal patterns.",
+  "a": "- **a** after P, **c** after R, **v** after T\n- **Cannon a** = AV dissociation\n- **Giant cv, no x** = TR\n- **No y** = tamponade\n- **Steep y** = constriction or restriction",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Bootsma",
+  "tag": "physiology"
+ },
+ {
+  "q": "Where do you read the wedge pressure, and how do you tell a giant v wave from the PA trace?",
+  "a": "- Read at the **base of the a wave, end-expiration**\n- A **giant v peaks after the T wave**; a **PA upstroke comes before it**",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Bootsma",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the pitfalls of thermodilution cardiac output and catheter valve gradients?",
+  "a": "- Thermodilution: **small area = high output**; **shunts over-read**; **TR either way**\n- Pullback gives **peak-to-peak only**; the **wedge over-reads the mitral gradient**",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Bootsma; Brito; Nishimura",
+  "tag": "physiology"
+ },
+ {
+  "q": "What happens to aortic pulse pressure after an ectopic in HOCM versus fixed AS?",
+  "a": "- **HOCM: narrows**\n- **Fixed AS: widens**",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Bauch",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do pressure traces distinguish constriction from restriction?",
+  "a": "- LV and RV **out of phase** with breathing = **constriction**\n- **Systolic area index over 1.1**",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "Talreja",
+  "tag": "number"
+ },
+ {
+  "q": "How do you assess IABP timing on a 1:2 trace, and which timing errors raise oxygen demand?",
+  "a": "- Sharp **V at the dicrotic notch**; **augmentation tallest**; **assisted end-diastole lower**\n- **Early inflation** and **late deflation** raise oxygen demand",
+  "sec": "Pressure traces: what to look for in two minutes",
+  "src": "LITFL",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the standard order of views for a theatre TOE?",
+  "a": "4-chamber → 2-chamber → long axis → aortic views → RV inflow-outflow → bicaval → transgastric mid short axis → descending aorta",
+  "sec": "Theatre TOE: what to look for in two minutes",
+  "src": "Reeves 2013",
+  "tag": "technique"
+ },
+ {
+  "q": "What do you look for on pre-bypass TOE?",
+  "a": "- Both ventricles, **baseline wall motion**\n- The planned valve lesion\n- **AR** (cardioplegia and venting)\n- **Atheroma grade**\n- **PFO, appendage, persistent left SVC**",
+  "sec": "Theatre TOE: what to look for in two minutes",
+  "src": "Nicoara 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How does TOE confirm line and cannula positions?",
+  "a": "- **Coronary sinus cannula** in two views\n- **Venous tip** just past the cavo-atrial junction (bicaval)\n- **IABP tip 1–2 cm beyond the left subclavian**",
+  "sec": "Theatre TOE: what to look for in two minutes",
+  "src": "Chen 2022; Douflé 2015; Nicoara 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What do you check on TOE coming off bypass?",
+  "a": "With loading restored:\n- **Air** in atrium, ventricle and **right upper pulmonary vein**\n- **New wall motion abnormality** by territory (transgastric short axis)\n- Grafts can **kink at chest closure**: look again",
+  "sec": "Theatre TOE: what to look for in two minutes",
+  "src": "Nicoara 2020; Skidmore 2006",
+  "tag": "technique"
+ },
+ {
+  "q": "What is an acceptable mitral repair and prosthesis result on post-bypass TOE?",
+  "a": "- Mitral repair: **no more than mild MR**, **no SAM**, **no stenosis**\n- Prosthesis: leaflets moving; **washing jets** rather than a leak",
+  "sec": "Theatre TOE: what to look for in two minutes",
+  "src": "Nicoara 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the TOE blind spot in the aorta, and how do the scallops appear in the commissural view?",
+  "a": "- Blind spot: **distal ascending aorta and proximal arch** → scan **epiaortically**\n- Commissural view: **P3 on screen left** (reverse of the surgeon's view)\n- Long-axis far-field cusp = **right coronary**\n- Check for a new flap at the cannulation site",
+  "sec": "Theatre TOE: what to look for in two minutes",
+  "src": "Hahn 2013",
+  "tag": "anatomy"
+ }
+]

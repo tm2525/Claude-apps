@@ -1,0 +1,779 @@
+[
+ {
+  "q": "List the immediately life-threatening chest injuries and the first action for each.",
+  "a": "- **Obstructed airway**: bronchoscopic intubation past injury; surgical airway\n- **Tension**: chest drain at once (needle only if no drain to hand)\n- **Massive haemothorax**: drain; theatre by volumes\n- **Open wound**: cover, drain via separate site\n- **Flail**: analgesia, physio, careful fluids\n- **Tamponade**: theatre or resuscitative thoracotomy, **not pericardiocentesis**",
+  "sec": "Immediately life-threatening injuries",
+  "src": "TSRA ch. 114, 115",
+  "tag": "decision"
+ },
+ {
+  "q": "What drain outputs mandate exploration for traumatic haemothorax in TSRA ch. 115, and how do chapters differ?",
+  "a": "- **More than 1,500 ml at once**\n- **More than 250 ml/h for 2–4 h** (ch. 114: **200 ml/h**)\n- **More than 1,500 ml in 24 h**\n- **Physiology overrides the numbers** (level II)",
+  "sec": "Haemothorax and pneumothorax in trauma",
+  "src": "TSRA ch. 115; ch. 114",
+  "tag": "number"
+ },
+ {
+  "q": "How is retained traumatic haemothorax managed, with levels of evidence?",
+  "a": "- **VATS washout** (± decortication) in preference to another drain (**level I**)\n- **Within 72 hours**; empyema follows retained blood in **up to 25%** (II)\n- Subacute (7–14 days) in a high-risk patient: **intrapleural thrombolysis acceptable** (III)",
+  "sec": "Haemothorax and pneumothorax in trauma",
+  "src": "TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How is occult pneumothorax managed, and when is VATS indicated for air leak after trauma?",
+  "a": "- Occult (CT only), stable, asymptomatic: **observe 24–48 h** with serial films\n- On a ventilator: **no consensus**; up to **20% progress to tension**\n- Air leak **beyond 3 days: VATS** (II) – shortens stay and drain time",
+  "sec": "Haemothorax and pneumothorax in trauma",
+  "src": "TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How is pulmonary contusion and pulmonary haematoma managed?",
+  "a": "- Contusion **worsens over days**: analgesia, physio, **restrained fluids**; DLT and differential ventilation for massive unilateral contusion\n- Haematoma: **mass-like on CT at 24–48 h**; resorbs; watch for **abscess**",
+  "sec": "Lung and hilum",
+  "src": "TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a bleeding or leaking lung laceration managed?",
+  "a": "- Haemostasis, aerostasis, debridement\n- **Superficial: suture**\n- **Peripheral: stapled wedge**\n- **Deep through-and-through track: tractotomy**",
+  "sec": "Lung and hilum",
+  "src": "TSRA ch. 115",
+  "tag": "technique"
+ },
+ {
+  "q": "Where do blunt tracheobronchial tears occur, and how is the airway secured?",
+  "a": "- **Above the thoracic inlet or within 2 cm of the carina**\n- Secure **bronchoscopically into the distal trachea or opposite bronchus**\n- Divided cervical trachea: retrieve through a neck incision, intubate directly\n- Lower: **right thoracotomy or clamshell**, divide the azygos, intubate across the field",
+  "sec": "Airway and oesophagus",
+  "src": "TSRA ch. 115",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is a tracheobronchial injury repaired?",
+  "a": "- **Debride**; **keep the lateral blood supply**\n- **Interrupted absorbable sutures without tension**\n- Cover with a **vascularised flap**\n- **Bronchoscopy at one week**",
+  "sec": "Airway and oesophagus",
+  "src": "TSRA ch. 115",
+  "tag": "technique"
+ },
+ {
+  "q": "How is traumatic oesophageal injury investigated and repaired?",
+  "a": "- **Over 80%** of thoracic cases have another chest injury\n- **Contrast swallow then contrast CT at once**; endoscopy **NPV 100%, PPV 33%**\n- **Two layers over a debrided edge**, flap cover\n- Late/wrong incision: wide drainage, delayed repair or **exclusion with cervical oesophagostomy**\n- **Stents not advised in trauma**",
+  "sec": "Airway and oesophagus",
+  "src": "TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "What does a median sternotomy reach well and poorly in trauma?",
+  "a": "- Well: **heart, ascending aorta and arch, innominate and proximal carotids, main pulmonary vessels, cavae**; extend to neck or above clavicle\n- Poorly: **oesophagus, descending aorta, posterior structures, left subclavian**",
+  "sec": "Which incision reaches what",
+  "src": "TSRA ch. 115",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What do right thoracotomy, left thoracotomy and clamshell reach in trauma?",
+  "a": "- **Right**: trachea, carina, right main bronchus, most of the oesophagus, right hilum, azygos\n- **Left**: descending aorta, left hilum, **proximal left subclavian (3rd space)**, **distal oesophagus (6th/7th space)**; poor for right-sided structures\n- **Clamshell**: both pleural spaces, both hila, heart\n- Neck/supraclavicular: cervical trachea, oesophagus, carotid, distal subclavian",
+  "sec": "Which incision reaches what",
+  "src": "TSRA ch. 115",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the sites of blunt aortic injury, and when can an intimal flap be watched?",
+  "a": "- Sites: **isthmus at the ligamentum arteriosum**, then **origin of the innominate**\n- **Intimal flap under 1 cm** with a normal outer contour can be **watched**\n- Ascending injuries managed like type A dissection",
+  "sec": "The widened mediastinum and blunt aortic injury",
+  "src": "TSRA ch. 115",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is TSRA's approach to blunt descending aortic injury and left subclavian coverage?",
+  "a": "- Endovascular stent graft, **delayed until planning imaging done** (level II); lower mortality and paraplegia than open; device complications ~**2%**\n- Left subclavian **covered in over half**, usually tolerated; **carotid-subclavian bypass** if not\n- (ESVS 2026: 39.6%)",
+  "sec": "The widened mediastinum and blunt aortic injury",
+  "src": "TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "How are penetrating descending aortic and subclavian injuries approached?",
+  "a": "- Descending aorta: **left thoracotomy**; clamp and sew or **left heart bypass**; primary repair or interposition graft\n- Subclavian: **commonest intrathoracic vessel** in penetrating trauma; **dividing the innominate vein is safe**\n- Left subclavian: **3rd-space anterior thoracotomy + supraclavicular incision, or trap-door**",
+  "sec": "The widened mediastinum and blunt aortic injury",
+  "src": "TSRA ch. 115",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare blunt and penetrating cardiac injury: mechanism, commonest lesion and screening.",
+  "a": "**Blunt**: sternum–spine compression, deceleration, CPR; commonest **contusion**; valve order **aortic, mitral, tricuspid, pulmonary**; screen **ECG and troponin**, echo if abnormal; **RBBB or any heart block** needs assessment\n**Penetrating**: chamber order **RV, LV, RA, LA**; FAST ~100% sensitive, 97.3% specific",
+  "sec": "Cardiac injury",
+  "src": "TSRA ch. 114",
+  "tag": "classification"
+ },
+ {
+  "q": "How are cardiac wounds repaired by type?",
+  "a": "- Small laceration: **pledgeted 4-0 polypropylene**; **stapler on low-pressure right heart**\n- Beside a coronary: **mattress under the vessel** (not encircled or kinked)\n- Small branch: tie; **major coronary: close and bypass with vein**\n- Large wound: pressure/side-biting clamp until bypass\n- **Pericardial tear: close or patch** (herniation)\n- Retained foreign body: **remove at index operation**",
+  "sec": "Cardiac injury",
+  "src": "TSRA ch. 114; AAST; FRCS Atlas additions",
+  "tag": "technique"
+ },
+ {
+  "q": "What does a sternal fracture prompt, and how is an impaled object handled?",
+  "a": "- Sternal fracture: **search for blunt cardiac injury**\n- Impaled object: **leave it until the chest is open**",
+  "sec": "Cardiac injury",
+  "src": "TSRA ch. 114",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key facts about traumatic diaphragm injury from the trauma tab?",
+  "a": "- ~**5%** of thoraco-abdominal trauma; **two thirds penetrating**; left more often\n- Left stab, stable: **diagnostic laparoscopy**\n- Acute: **abdominal approach** (up to **53%** abdominal injury); pledgeted polypropylene; mesh for large clean defect\n- Chronic: either; chest avoids adhesions",
+  "sec": "Diaphragm",
+  "src": "TSRA ch. 115",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the trauma viva one-liners from the notes.",
+  "a": "- Theatre: **1,500 ml, 250 ml/h, 1,500 ml in 24 h**\n- Retained haemothorax: **VATS within 72 h**\n- **1st/2nd rib fracture = high energy**: great vessel and head injury\n- Blunt aortic injury: **BP control, then delayed stent graft**\n- Cardiac box wound + positive FAST → **theatre**",
+  "sec": "Viva points",
+  "src": "TSRA ch. 115",
+  "tag": "viva"
+ },
+ {
+  "q": "How does oesophageal perforation present at each level?",
+  "a": "- **Cervical**: neck pain, dysphagia, crepitus; usually contained\n- **Thoracic**: surgical emphysema, effusion either side, tachycardia, sepsis\n- **Abdominal**: peritonitis\n- Mortality **14% within 24 h, 27% after**",
+  "sec": "Oesophageal perforation, corrosive injury and foreign bodies",
+  "src": "TSRA ch. 36 (Wang)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the surgical principles and approaches for oesophageal perforation?",
+  "a": "Principles: **control leak, debride, drain widely, relieve distal obstruction**, antibiotics + antifungal, enteral access\n- Cervical: along **anterior SCM**, side of leak or left; drain retrovisceral space\n- Upper/mid thoracic: **right thoracotomy**; lower: **left thoracotomy**\n- **Endoscopy in theatre mandatory** before repair (missed obstruction dooms it)",
+  "sec": "Oesophageal perforation, corrosive injury and foreign bodies",
+  "src": "TSRA ch. 36",
+  "tag": "technique"
+ },
+ {
+  "q": "How is oesophageal perforation managed in special situations (achalasia, stricture, reflux, cancer)?",
+  "a": "- After pneumatic dilatation for achalasia: **repair + myotomy on the opposite wall**\n- Benign stricture: **dilate and repair**\n- Reflux: **add a fundoplication**\n- Perforated cancer/undilatable stricture: **oesophagectomy**\n- Unresectable cancer: **stent and drain**\n- Contained, draining back, no sepsis: NBM, antibiotics, observe",
+  "sec": "Oesophageal perforation, corrosive injury and foreign bodies",
+  "src": "TSRA ch. 36",
+  "tag": "decision"
+ },
+ {
+  "q": "How do alkali and acid corrosive injuries differ, and where is injury worst?",
+  "a": "- **Alkali: liquefactive necrosis, deep**\n- **Acid: coagulative necrosis, usually superficial**\n- Worst at **cricopharyngeus, aortic arch and lower sphincter**",
+  "sec": "Oesophageal perforation, corrosive injury and foreign bodies",
+  "src": "TSRA ch. 36",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is corrosive oesophageal injury graded and managed?",
+  "a": "- Secure airway; **endoscopy within 24 h** grades: 1st mucosal; 2nd into muscle; 3rd full thickness\n- No perforation: NBM, antibiotics, PPI; watch for **delayed perforation at 48–72 h**\n- Perforation or transmural necrosis: resect (stomach may go), **cervical oesophagostomy**, feeding tube, delayed reconstruction\n- Late: **strictures up to 50%**; **SCC up to 13%**",
+  "sec": "Oesophageal perforation, corrosive injury and foreign bodies",
+  "src": "TSRA ch. 36",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the key facts about oesophageal foreign bodies?",
+  "a": "- Most lodge at the **cricopharyngeus**\n- **Over 80%** of adult food boluses have an underlying lesion/motility disorder (incl. **EoE**)\n- Endoscopic removal **over 99%**; **don't push the bolus on**\n- **Button batteries: emergency**; sharp objects withdrawn **point trailing**\n- Retained: **9% lacerate, 4% perforate**",
+  "sec": "Oesophageal perforation, corrosive injury and foreign bodies",
+  "src": "TSRA ch. 36",
+  "tag": "number"
+ },
+ {
+  "q": "What does TSRA ch. 115 say about analgesia in chest trauma?",
+  "a": "- **Analgesia drives outcome** in every chest injury (physio, secretion clearance, prevents respiratory failure and pneumonia)\n- Options: epidural, ESP or paravertebral, intercostal block/catheter, intrapleural – **little studied in trauma**; no definitive society recommendation\n- EAST largely supports **epidural over systemic opioids alone**; multimodal conditionally recommended",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the key facts about rib, sternal, clavicle and scapula fractures in chest trauma?",
+  "a": "- Rib fractures: commonest chest injury, **nearly 40%** of blunt trauma\n- 1st/2nd rib: high energy; **over 50% have major closed head injury**\n- Sternal: transverse upper/mid common; fix only severely displaced unstable; **work up for blunt cardiac injury**\n- Clavicle: immobilise\n- Scapula: rare; **over 70% with polytrauma**, more brachial plexus injury",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "number"
+ },
+ {
+  "q": "What does TSRA ch. 115 say about flail chest physiology and rib fixation indications?",
+  "a": "- Flail: **≥3 adjacent ribs each broken in ≥2 places**; paradox lowers VC but **contusion contributes most** to failed ventilation\n- Fixation (LoE III): **ineffective pulmonary toilet from pain**, **failure to wean**, **VATS/thoracotomy needed anyway**",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why does a pulmonary vein tear often need lobectomy, and when is bronchoscopy indicated in chest trauma?",
+  "a": "- A **repaired pulmonary vein tends to thrombose** → lobectomy often needed; isolated bronchial or PA injuries can be repaired\n- Flexible bronchoscopy when CT shows **extensive subcutaneous or mediastinal air**, or signs suggest tracheobronchial injury",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "decision"
+ },
+ {
+  "q": "How are foreign-body emboli to the pulmonary arteries managed?",
+  "a": "- **Very small objects** can be left (low risk)\n- **Larger objects, catheters or wires in subsegmental or larger vessels**: retrieve – infection and thrombosis risk\n- **Transcatheter retrieval** usually succeeds",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "decision"
+ },
+ {
+  "q": "What technical points protect a tracheal repair?",
+  "a": "- Mobilise only in the **anterior pretracheal plane** or between trachea and oesophagus (keeps lateral blood supply)\n- **NG tube** helps avoid iatrogenic oesophageal injury\n- Flaps: **intercostal muscle, pericardium, pericardial fat, pleura, azygos stump**\n- Bronchoscopy at **one week**, sooner if leak or mediastinitis",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a delayed traumatic diaphragmatic hernia diagnosed and approached?",
+  "a": "- Presents with **progressive breathlessness or bowel obstruction**\n- **CT with oral and IV contrast** most reliable; plans the repair\n- EAST: approach by symptoms, imaging, acuity, experience – **outcomes equivalent**\n- Mesh only in an **uncontaminated** field",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a traumatic thoracic oesophageal injury repaired?",
+  "a": "- Incise muscle to show the **whole mucosal injury**; resect devitalised tissue\n- **Mucosa**: interrupted slowly absorbable or permanent; **muscle** second layer, interrupted permanent\n- **Flap cover strongly advocated**\n- Extensive loss: completion oesophagectomy, gastric or colonic conduit\n- Endoscopy can worsen injury (insufflation); stents for iatrogenic (e.g. TOE probe), not trauma",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "technique"
+ },
+ {
+  "q": "What proportion of on-scene blunt chest trauma deaths are from the descending aorta, and what must BTAI planning note?",
+  "a": "- Up to **40%** of on-scene deaths\n- Clues: seatbelt sign, crepitus, chest wall bruising; **retrocardiac density**\n- Planning: proximity to **left subclavian**, **vertebral origin and dominance**, access vessel size, other injuries; fenestrated graft or carotid-subclavian bypass",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "number"
+ },
+ {
+  "q": "How is penetrating descending aortic injury repaired open, and how are blunt carotid/subclavian injuries managed?",
+  "a": "- Open: **left heart bypass** (LA and femoral/descending cannulation, ± heparin) preferred by many to clamp-and-sew; primary repair or Dacron graft\n- Blunt subclavian/carotid: mostly **observation with antithrombotic/antiplatelet therapy**, or **endovascular stenting**\n- Hybrid: femoral balloon occlusion; wire-access snare",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are right subclavian and caval/venous injuries managed in trauma?",
+  "a": "- Right subclavian: **right supraclavicular incision** with side-biting clamp, or extended sternotomy into neck\n- SVC/innominate veins: sternotomy; primary or patch repair\n- **Azygos can be ligated** (inspect duct, oesophagus, airway)\n- Intrapericardial cava: **tamponade, high mortality**\n- Retrohepatic cava: **CPB with femoral venous drainage**, right atriotomy, intracaval balloon",
+  "sec": "Thoracic trauma: further points from TSRA ch. 115 (re-read)",
+  "src": "TSRA ch. 115 (Farmer and Wall)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do high-order and low-order explosives differ?",
+  "a": "- **High-order** (TNT, C-4, Semtex, nitroglycerin, dynamite, ANFO): **supersonic overpressure shock wave** (blast wave); all military weapons\n- **Low-order** (pipe bombs, gunpowder, Molotov): burn **subsonically, no blast wave**\n- **Blast wind** occurs with both\n- **Confined spaces** raise injury and death; thresholds ~**5 psi** ossicles, ~**40 psi** lung",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Primer; CDC Essential Facts 2008; StatPearls 2026",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the five mechanisms of blast injury.",
+  "a": "- **Primary**: blast wave on gas-filled organs – blast lung, TM rupture, bowel, globe, concussion\n- **Secondary**: fragments – penetrating wounds (commonest cause of death per StatPearls)\n- **Tertiary**: body thrown – fractures, amputation, brain injury\n- **Quaternary**: burns, crush, inhalation, toxic gases\n- **Quinary**: absorbed material (MSD) / hyperinflammatory state (StatPearls)",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Primer; StatPearls 2026; MSD Manual",
+  "tag": "classification"
+ },
+ {
+  "q": "What is blast lung, its triad and timing?",
+  "a": "- **Commonest fatal primary blast injury** in initial survivors\n- Triad: **apnoea, bradycardia, hypotension** (vagal)\n- Petechiae to confluent haemorrhage, contusion, pneumothorax, air embolism\n- Signs usually at first assessment but **up to 48 h** later\n- More likely with skull fracture, **burns over 10% BSA**, penetrating head/torso injury\n- CXR **\"butterfly\"**; film for everyone exposed",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Primer; StatPearls 2026",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is blast lung managed?",
+  "a": "- **Catastrophic bleeding first**, then airway and breathing\n- High-flow O2/CPAP/tube; intubate for massive haemoptysis, threatened airway, failure; **selective bronchial intubation** for big leak\n- **Positive pressure risks alveolar rupture and air embolism**\n- Fluids as for contusion; over-generous → flash oedema\n- **Prophylactic drain before GA or air transfer**",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Essential Facts; CDC Primer; StatPearls",
+  "tag": "decision"
+ },
+ {
+  "q": "How does arterial air embolism after blast present and how is it treated?",
+  "a": "- Can mimic **stroke, MI, acute abdomen, blindness, deafness, cord injury, limb ischaemia**\n- **High-flow O2**; position **prone, semi-left lateral or left lateral**\n- Consider **hyperbaric oxygen**",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Primer; StatPearls",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the key ear, abdominal and eye injuries after blast?",
+  "a": "- **TM perforation: commonest primary blast injury**; audiometry for all; isolated rupture not a marker of morbidity (CDC), ear bleeding → search lung and bowel (StatPearls)\n- **Blast belly**: colon most vulnerable; perforation immediate or **delayed up to 48 h**; high mortality\n- Eye: up to **10%** significant injury\n- Traumatic amputation signals multi-system injury",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Primer; StatPearls",
+  "tag": "complication"
+ },
+ {
+  "q": "What principles apply to mass casualties from an explosion?",
+  "a": "- ~**half arrive within an hour**; **double the first-hour count** to estimate the first wave\n- Less injured arrive first; most severe later\n- **Never delay lifesaving care** for possible radiological contamination\n- Contaminated non-intact skin: **hepatitis B vaccine within 7 days**, tetanus toxoid\n- Admit **2nd/3rd trimester** pregnant women for monitoring",
+  "sec": "Blast injury: mechanisms, blast lung and management",
+  "src": "CDC Primer; CDC Essential Facts",
+  "tag": "decision"
+ },
+ {
+  "q": "What does NICE NG39 recommend for the trauma airway?",
+  "a": "- **RSI** is the definitive airway if the patient can't maintain airway/ventilation\n- If RSI fails: adjuncts/supraglottic until surgical airway\n- RSI **within 45 minutes** of the call; transport to MTC for RSI if journey **60 minutes or less**",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.2.1-1.2.3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG39 recommend for chest imaging in trauma?",
+  "a": "- Imaging urgent, read immediately\n- **Severe respiratory compromise**: immediate **chest film and/or eFAST**\n- Adults without severe compromise, responding or normal: **immediate CT**\n- Children: **film and/or ultrasound first**; no routine CT first-line\n- Pre-hospital eFAST only if specialist team immediately available",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.3.2, 1.4.3-1.4.7",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG39 recommend for tranexamic acid and anticoagulant reversal in trauma?",
+  "a": "- **IV TXA as soon as possible**; **not more than 3 hours** after injury unless hyperfibrinolysis\n- Reverse anticoagulation rapidly in bleeding patients; **PCC at once for VKA**; **no plasma** for VKA\n- Haematology advice for other anticoagulants; **don't reverse without bleeding**",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.5.4-1.5.12",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG39 recommend for major haemorrhage resuscitation?",
+  "a": "- MHP on **physiological criteria**, not a single-time-point tool\n- **Restrictive volume** until bleeding controlled; pre-hospital titrate to **palpable central pulse**\n- Crystalloid pre-hospital only if no blood; adults **1:1 plasma:red cells**; children 1:1 by weight\n- Fixed ratio first, then **lab-guided** asap",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.5.13-1.5.27",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG39 recommend about whole-body CT, damage control and aortic injury?",
+  "a": "- **Whole-body CT** for adults with blunt major trauma and suspected multiple injuries (not routinely children)\n- **Unstable, not responding: damage control surgery**; unstable but responding: consider definitive; normal: definitive\n- **Endovascular stent graft for BTAI** (1.5.43)\n- No recommendation on ED thoracotomy, rib fractures, haemothorax or cell salvage",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.5.34-1.5.43",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG40 require for major trauma service delivery?",
+  "a": "- Usual destination: **MTC**; scene time only for immediate lifesaving treatment; divert to TU only for a lifesaving procedure (e.g. RSI)\n- Leave sending ED **within 30 minutes** of transfer decision for critical intervention\n- **Trauma consultant 24/7**; TARN registration, quarterly review\n- **IR and open surgery equally and immediately available**",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG40",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the NICE NG39 analgesia recommendations in major trauma?",
+  "a": "- **IV morphine first**\n- **Intranasal diamorphine or ketamine** if no venous access\n- Ketamine in analgesic doses **second line**",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.7.4-1.7.6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did EAST 2017 recommend on rib fixation, and on what evidence?",
+  "a": "- **Adult flail chest: conditional recommendation** for fixation (vote **6 to 4**, not upgraded)\n- Pain control in flail: no recommendation\n- **Non-flail: no recommendation** (no studies)\n- GRADE review: 22 studies, 986 flail patients, 334 fixed, **only three RCTs**; **very low quality**\n- Rib fractures in ~10% of injured: **33% morbidity, 12% mortality**",
+  "sec": "Rib fixation: EAST 2017 guideline and the randomised trials since",
+  "src": "EAST 2017 (Kasotakis), abstract and web page",
+  "tag": "guideline"
+ },
+ {
+  "q": "What were the meta-analysis effects of fixation in flail chest in EAST 2017?",
+  "a": "- Mortality **OR 0.30**\n- Pneumonia **OR 0.24**\n- Tracheostomy **OR 0.24**\n- Ventilation **−6.1 days**; ICU **−4.2 days**; hospital **−7.6 days**\n- High heterogeneity for continuous outcomes (**I² 74–87%**)",
+  "sec": "Rib fixation: EAST 2017 guideline and the randomised trials since",
+  "src": "EAST 2017 (Kasotakis), meta-analysis table",
+  "tag": "number"
+ },
+ {
+  "q": "What did Dehghan 2022 show for rib fixation in flail chest?",
+  "a": "RCT, 207 (flail or severe deformity, randomised within 72 h):\n- Ventilator-free days **22.7 vs 20.6, p = 0.09** – **missed primary end point**\n- **Deaths 0% vs 6% (p = 0.01)**\n- Benefit only in those **ventilated at randomisation** (+2.8 days)",
+  "sec": "Rib fixation: EAST 2017 guideline and the randomised trials since",
+  "src": "Dehghan JAMA Surg 2022, abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Pieracci 2020, Marasco 2022 and Meyer 2023 show for non-flail rib fixation?",
+  "a": "- **Pieracci** (NONFLAIL, mostly observational, 110): pain at 2 weeks **2.9 vs 4.5**; fewer pleural complications\n- **Marasco** (RCT 124, not ventilated): **no difference** in pain or SF-12 at 3 and 6 months\n- **Meyer** (RCT 84): **longer stay with fixation** (RR 1.48); worse early mobility; no QoL benefit",
+  "sec": "Rib fixation: EAST 2017 guideline and the randomised trials since",
+  "src": "Pieracci 2020; Marasco 2022; Meyer 2023 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should non-flail rib fixation be presented in the viva given current evidence?",
+  "a": "- EAST 2017: **no recommendation** for non-flail\n- RCTs in non-ventilated non-flail (Marasco, Meyer): **no benefit**\n- Positive study (Pieracci) mostly observational\n- 2012 BET positive only on low-level data\n- So: **selected patients** (refractory pain, failing spirometry, non-union), ideally **in a trial**; timing within 72 h in trials",
+  "sec": "Best evidence topic: fixation of painful non-flail rib fractures",
+  "src": "Girsowicz 2012 BET; EAST 2017; Marasco; Meyer",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the 2012 BET on non-flail rib fixation find?",
+  "a": "- Question: over 45, isolated mobile painful non-flail fractures\n- 356 papers, **9 chosen**: all suggested benefit in pain, lung function, QoL, return to work\n- But **small, uncontrolled or case reports**, short follow-up\n- Comparator largely a separate non-operative cohort (Kerr-Valentic: **70 days lost from work**)",
+  "sec": "Best evidence topic: fixation of painful non-flail rib fractures",
+  "src": "Girsowicz et al. ICVTS 2012 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do the SVS and ESVS 2026 grading systems for blunt aortic injury compare?",
+  "a": "- SVS **I intimal tear / II IMH** = ESVS **1** (partial wall, normal contour) = minimal aortic injury\n- SVS **III pseudoaneurysm** = ESVS **2** (complete wall, contained)\n- SVS **IV rupture** = ESVS **3** (uncontained)\n- Harborview: minimal, moderate, severe",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "ESVS 2026 ch. 8 Table 9; SVS 2026 (secondary)",
+  "tag": "classification"
+ },
+ {
+  "q": "What changed in SVS 2026 compared with SVS 2011 for blunt aortic injury?",
+  "a": "- **Grade I**: non-operative, **no routine follow-up imaging**\n- **Grade II**: was TEVAR/open → now **non-operative**; one CTA at 1–3 months\n- **Grade III**: stable → **delayed TEVAR after 24 h**; unstable → urgent (<24 h) or emergent\n- Grade IV: emergent repair",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "SVS 2026 via press release and summaries (classes not given)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESVS 2026 recommendations for blunt aortic injury by grade?",
+  "a": "- **88**: grade 1, no brain injury: non-operative (**I C**)\n- **89**: grade 1 with brain injury: TEVAR may be considered for higher CPP (**IIb C**)\n- **90**: grade 2 no high-risk: **delayed TEVAR >24 h (IIa C)**\n- **91**: grade 2 high-risk: **urgent TEVAR <24 h (I C)**\n- **92**: grade 3: **immediate TEVAR (I C)**; **93**: TEVAR first line (I C)",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "ESVS 2026 ch. 8 recs 88-93",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESVS 2026 recommend for heparin, oversizing and surveillance in BTAI?",
+  "a": "- Heparin during TEVAR **individualised** (IIa C)\n- **Moderate oversizing** if planning CT taken during hypotension (IIa C); oversizing **10–20%**, **over 20% → graft collapse**\n- Non-op: anti-impulse + serial imaging until remodelling (I C)\n- After TEVAR: imaging **1 month, 1 year, yearly ≥5 years**, then every 5–10 years (I C); **MRA preferred** (IIa C)",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "ESVS 2026 ch. 8 recs 94-98",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did SVS 2026 say about anti-impulse therapy with brain injury and left subclavian revascularisation?",
+  "a": "- Grades I–II with brain injury: **anti-impulse therapy not recommended**; BP management serves the brain first\n- Grade III with brain/solid organ injury: timing case by case\n- Heparin: surgeon's discretion (does not appear to worsen ICH, very low certainty)\n- Zone 2 coverage: revascularise per **patent LIMA graft, dominant left vertebral, or left vertebral from the arch**",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "SVS 2026 via secondary reports",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the outcomes of TEVAR for blunt aortic injury (ESVS 2026)?",
+  "a": "1,882 patients: early mortality **7.5%**, technical success **98.4%**, paraplegia **0.4%**, stroke **1.5%**\n- At ~3 years: major graft complications **6.9%**\n- Swedish cohort: **15-year survival 57%**; **16% reintervention**\n- Unrecognised injuries → chronic pseudoaneurysm **2–8%**\n- In-hospital mortality **19–31%**",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "ESVS 2026 ch. 8 text",
+  "tag": "number"
+ },
+ {
+  "q": "How does the 2026 guidance change the older TSRA teaching on BTAI?",
+  "a": "- Old: \"intimal flap **under 1 cm** with normal contour can be watched\" → now **all minimal aortic injury (grade 1) non-operative**\n- Old: \"stent graft delayed until planning imaging\" → now **>24 h** for stable pseudoaneurysm, **<24 h** with high-risk features, **immediate** for rupture\n- Non-op imaging: 48–72 h, 1 week, 1 month, 12 months, yearly",
+  "sec": "Blunt thoracic aortic injury: SVS 2026 update and ESVS 2026 grading and recommendations",
+  "src": "ESVS 2026; SVS 2026; TSRA ch. 115",
+  "tag": "viva"
+ },
+ {
+  "q": "Where should needle decompression be done according to ATLS 10th edition reports, and why did it move?",
+  "a": "- Adults: **4th–5th space, anterior axillary line** (SGEM) / **5th space just anterior to MAL** (Trauma Bundle) → say \"**5th space, just anterior to the mid-axillary line**\"\n- Children (RCUK): **2nd space MCL**\n- Reason: a **4.5 cm 14G** cannula failed to reach the pleura at the 2nd space in **about a third**\n- Now superseded by ATLS 11th edition",
+  "sec": "ATLS 10th edition: needle decompression site and thoracotomy thresholds for haemothorax (secondary reports)",
+  "src": "SGEM 2018; RCEMLearning 2023; Trauma Bundle 2025 (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What ATLS haemothorax thresholds should be quoted?",
+  "a": "- **1,500 mL at once** (or one third of blood volume)\n- **200 mL/h for 2–4 h** (2–4 h cited to the 9th edition)\n- Continuing transfusion need\n- **Physiology decides, not the bottle**\n- Tubes **28–32F** (RCEMLearning)",
+  "sec": "ATLS 10th edition: needle decompression site and thoracotomy thresholds for haemothorax (secondary reports)",
+  "src": "RCEMLearning (ATLS 9th); Trauma Bundle (secondary)",
+  "tag": "number"
+ },
+ {
+  "q": "Which new guidance on rib fixation and chest wall injury exists but is unread in the notes?",
+  "a": "- **WSES/CWIS 2024** SSRF position paper: **39 graded statements** (abstract only)\n- **ACS TQP Best Practices: Chest Wall Injuries** (Nov 2025, CWIS endorsed): not read\n- EAST 2017 rib fixation and 2020 retained haemothorax: **'update in process'**",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline check 15 Dec 2026 (abstract/news only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "In the transmediastinal gunshot viva, what is the differential and the immediate decision?",
+  "a": "- **Transmediastinal track = everything in the middle** until proved otherwise (lung, heart, oesophagus, great vessels, airway)\n- ATLS primary survey; drains liberally; repeat FAST\n- Ongoing heavy left drain output + instability + massive right leak → **theatre now**\n- Arrest in ED → **resuscitative thoracotomy**\n- Stable, low output → **CT angiogram** to define track",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16 (Damle, Weyant)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which incision and isolation do you use for a transmediastinal gunshot wound bleeding left and leaking right?",
+  "a": "- Supine, prepped **chin to toes** (not lateral)\n- Isolate with **main-bronchus tube or blocker** (DLT rarely practical)\n- **Clamshell** from the start; **tie both internal mammaries**\n- Bronchoscope; lung track: **stapled tractotomy**\n- Before closing: **oesophagoscopy**, explore oesophagus near the track",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16 (Damle, Weyant)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a tracheal injury dealt with in the gunshot viva?",
+  "a": "- Poor ventilation: **advance tube past the injury under bronchoscopy**\n- Fix lung bleeding first, then open mediastinal pleura from the right, trim, **repair primarily** (segmental resection if near-circumferential)\n- **Distal trachea and both main bronchi from the right chest** (most tears posterior)\n- Upper trachea via **collar incision**; distal trachea also by sternotomy between SVC and aorta",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16 (Damle, Weyant)",
+  "tag": "viva"
+ },
+ {
+  "q": "In the gunshot viva, how do you manage green fluid in the left chest drain?",
+  "a": "- **Diaphragm rupture with stomach/bowel injury**\n- Soiled pleura: **low left thoracotomy (6th/7th space)**; repair viscus, reduce, close diaphragm with **non-absorbable horizontal mattress** (**no felt pledgets** in infected field); biological patch for large contaminated defect; wash out, several drains\n- Clean acute: abdomen; chronic: chest\n- Notes differ: tab prefers abdomen (53% abdominal injury)",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16 (Damle, Weyant)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage an ice pick in the left chest crossing into the aorta?",
+  "a": "- Stable: **leave it in**; theatre with blood, DLT, **posterolateral thoracotomy**\n- Into aorta: proximal and distal control if possible; else side-biting clamp, withdraw pick and clamp, a little heparin, repair with sutures or patch\n- **Perfusion and circuit in the room** (LA–distal aortic or fem-fem)\n- Near-circumferential: resect and anastomose; Dacron graft if ends won't meet",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16 (Damle, Weyant)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the current EAST position on timing and drains for retained haemothorax?",
+  "a": "EAST 2021 (Patel):\n- **Early VATS within 4 days** over later (conversion **4.4% vs 22.3%**, empyema **8.0% vs 30.1%**; very low quality)\n- VATS conditionally preferred to intrapleural thrombolytics (those suit the unfit)\n- **14F or smaller pigtail** conditionally preferred to 20F+ in stable patients\n- Book (2020): VATS within 24–48 h; TSRA 72 h; Atlas 3–5 days",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "EAST 2021 (Patel, Am J Surg), checked 18 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the pearls and conflicts in the TSRA gunshot case versus the trauma tab?",
+  "a": "- **Distrust the 'stable' patient**; stick to ATLS order; re-assess after every intervention; plan for every finding\n- Conflicts: chapter resuscitates with **saline** (NICE: blood, 1:1, TXA); thoracotomy **6th space** vs tab 4th/5th; retained haemothorax 24–48 h vs 72 h\n- ATLS 11th edition now replaces the 10th",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16 (Damle, Weyant); NICE NG39",
+  "tag": "viva"
+ },
+ {
+  "q": "In penetrating cardiac trauma, which wound locations suggest which injuries, and what are the signs of tamponade?",
+  "a": "- **Anterior box** (chapter: between MCLs, notch to xiphoid): cardiac until shown otherwise\n- **Between the scapulae**: oesophagus, aorta, airway\n- **Transmediastinal**: cardiac and aortic\n- Tamponade: **Beck's triad** (soft heart sounds, raised JVP, hypotension) and **Kussmaul's sign**",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the decision for a stable patient with a penetrating chest wound and a pericardial effusion?",
+  "a": "- About **half arrive stable then collapse**; fluid responses transient\n- Treat any effusion with a penetrating wound as cardiac injury → **theatre, median sternotomy**\n- **Pericardiocentesis (subxiphoid) is only a bridge** (e.g. to allow head CT)\n- Formal echo gold standard; CT only if stable, mainly for vascular injury",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe the emergency department thoracotomy for penetrating cardiac injury in the TSRA case.",
+  "a": "- Airway, **NG tube** (finds oesophagus), lines; roll under left chest\n- Left anterior incision ~**5th space below the nipple**\n- Pericardium lengthways **in front of the phrenic**\n- Release tamponade, massage, **clamp descending aorta**\n- LV source unclear: **compress the left hilum** to cut inflow\n- Hold LV hole with **finger or Foley**; extend to clamshell",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the current time limit and the four E conditions for resuscitative thoracotomy (ERC 2025)?",
+  "a": "Futile unless all four: **Expertise, Equipment, Environment** (ideally theatre), **Elapsed time ≤15 min** from loss of vital signs; intervention within **5–10 min** crucial\n- ED thoracotomy mortality **78.7% penetrating, 92.8% blunt**\n- Book (2020): ~20 minutes; tab ch. 114: under 15 min\n- Needle pericardiocentesis: limited role in non-trauma centres",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "ERC 2025 (Lott, Resuscitation), checked 18 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you manage a new anterolateral wall motion abnormality after repairing a cardiac stab wound?",
+  "a": "Assume a **coronary injury near the repair** and **graft the vessel** (if needing high-dose inotropes).\n- Distal LAD laceration: **vein bypass on CPB**; distal third may be tied, but graft if territory salvageable\n- Wound beside the artery: pledgeted mattress **deep to the vessel**",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a right atrial or SVC stab wound repaired, and when is bypass worth the heparin?",
+  "a": "- RA: **side-biting clamp** (several for a long tear), pledgeted sutures under it, **without bypass**; don't pull and tear the atrium; SVC similarly\n- **Avoid heparin** with head, abdominal or limb injuries\n- **Isolated chest trauma: bypass and arrest give the best repair**",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser)",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage a through-and-through cardiac injury involving atrium and ventricle?",
+  "a": "- Inspect the track; **intraoperative echo** for septal and valve injury\n- **Bypass with cardioplegic arrest** and cardiotomy\n- Small holes: horizontal pledgeted mattress; large: **pericardial patch**\n- Lift heart on bypass to see the back\n- Torn coronary sinus: **ligate**\n- Coagulopathy: **pack and leave the chest open**",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the pearls from the penetrating cardiac trauma viva?",
+  "a": "- **Sutures beside a coronary go under it; a cut coronary is grafted**\n- **Treat the most lethal injury first**; intracardiac and valve lesions after\n- **Bypass helps but brings heparin** – weigh against other injuries\n- ATLS 11th edition: **xABCDE** (exsanguinating haemorrhage first)",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clinical Scenarios ch. 52 (Joseph, Kiser); ATLS 11 (secondary)",
+  "tag": "viva"
+ },
+ {
+  "q": "How common are pulmonary contusion and flail chest, and how have outcomes changed?",
+  "a": "- Thoracic injury: up to **25% of blunt trauma deaths**\n- Contusion: commonest blunt thoracic injury, **30–75%**\n- Flail mortality **10–20%**; usually with significant contusion\n- **85%** of severe contusions needing ventilation have severe bony injury\n- Elderly ~10% of cases, **30% of resources**\n- Outcomes **not improved over three decades**",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "number"
+ },
+ {
+  "q": "What are the EAST 2012 Level 2 recommendations for pulmonary contusion and flail chest?",
+  "a": "- **Don't excessively fluid-restrict**; maintain perfusion, then avoid unnecessary fluid\n- PA catheter may help avoid overload\n- **No obligatory ventilation solely for chest wall instability**\n- If ventilated: any mode, wean early, include PEEP/CPAP\n- Analgesia + aggressive physio; **epidural preferred in severe flail**\n- **No steroids** for contusion\n(No Level 1 recommendations)",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the EAST 2012 Level 3 recommendations for contusion and flail chest?",
+  "a": "- **Mask CPAP** trial in alert, compliant, marginal patients with regional anaesthesia\n- **Paravertebral** may equal epidural\n- **ILV** for severe unilateral contusion or crossover bleeding\n- HFOV if failing conventional ventilation\n- **Diuretics** for hydrostatic overload\n- Fixation for severe flail **failing to wean** or thoracotomy anyway\n- **Plates/wraps over intramedullary wires**; multidisciplinary pathways",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "What drives respiratory failure in flail chest according to current understanding?",
+  "a": "- Historical: **paradox/Pendelluft** shunting → stabilise the wall, ventilate till union\n- **Reid and Baird**: the **parenchymal contusion**, not the bony injury, drives compromise\n- Chest wall injury causes **pain and splinting**\n- Large contusion has **global pulmonary and systemic effects** (complement, TNF-α, IL-6)",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the long-term consequences of flail chest and pulmonary contusion?",
+  "a": "- Landercasper (32): 46% abnormal expansion; VC normal in only **57%**; **70% long-term dyspnoea**; 49% chest wall pain\n- Kishikawa: without contusion, function recovers within **6 months**; with contusion, low FRC and PaO2 **for years**; fibrosis on CT in **58%**\n- Flail = short-term dysfunction; **contusion = long-term**; improves up to **4 years**",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "number"
+ },
+ {
+  "q": "What is the evidence on fluids in pulmonary contusion?",
+  "a": "- Animal: crystalloid → larger contusions, more lung water (Trinkle, Fulton, Richardson)\n- Human: **no harm from crystalloid confirmed** (Bongard and Lewis; Richardson – mortality linked to admission **P/F <300**, not fluid volume)\n- **No credible human evidence that fluid restriction improves outcome**",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "physiology"
+ },
+ {
+  "q": "What evidence shows selective rather than obligatory ventilation in flail chest?",
+  "a": "- **Trinkle** (30): obligatory vs selective – stay **22.6 vs 9.3 days**, mortality **21% vs 0%**, complications 23% vs 2%\n- **Shackford** (36): ventilate only when indicated – ventilation rate **74% → 38%**, mortality **14% → 8%**\n- Richardson: intubation avoided in 80% of PC, 50% of PC-FC\n- **Ventilate to correct gas exchange, not chest wall instability**",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence for CPAP, HFOV and independent lung ventilation in contusion?",
+  "a": "- **Mask CPAP** (Tanaka, 59): atelectasis **47% vs 95%**, pneumonia **27% vs 70%**\n- Gunduz RCT: CPAP + PCA vs intubation – survival and infection 'significantly lower' in CPAP (as printed)\n- **HFOV** (Funk): started at peak >30 cm, FiO2 >60%; better P/F\n- **ILV** (Hurst, 8): PaO2 72 → 153, shunt 28% → 12.6%; 7 of 8 survived",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the early trials of surgical stabilisation of flail chest show?",
+  "a": "- **Tanaka RCT** (37): fixation vs internal pneumatic stabilisation – pneumonia **22% vs 90%**; shorter ventilation, ICU; better at 1 year\n- **Voggenreiter**: pure flail ventilation **6.5 vs 30 days**; **with contusion no benefit**\n- Balci: mortality 11% vs 21%\n- No RCT vs modern conservative care (in 2012); 90% of surgeons wanted RCTs",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "trial"
+ },
+ {
+  "q": "Which rib fixation devices exist, and which are preferred?",
+  "a": "- Generic: intramedullary wires/nails, **Judet struts**, compression plates\n- Rib-specific: **MatrixRIB, Inion mesh, Ribloc U-plate**\n- External plates/splints tolerate more load, less catastrophic failure than **intramedullary wires**\n- Ideal device not identified",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "technique"
+ },
+ {
+  "q": "What other therapies did EAST 2012 review for rib fractures?",
+  "a": "- **Todd pathway** (age >45 with 4+ rib fractures; triggers pain >6, IS <15 mL/kg, weak cough): shorter ICU/hospital stay, **less pneumonia**\n- **Lidocaine 5% patch**: no narcotic sparing (Ingalls RCT)\n- Steroids: not recommended\n- Vasopressin: animal data only",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the AAST heart injury scale grades for penetrating injury.",
+  "a": "- **1**: pericardial wound, no cardiac injury\n- **2**: tangential to but not through endocardium, **no tamponade**\n- **3**: same **with tamponade**\n- **4**: **RV, RA or LA rupture**; proximal coronary occlusion\n- **5**: **LV rupture**; stellate <50% tissue loss of RV/atrium\n- **6**: **>50% tissue loss** of a chamber\n- Advance one grade for multiple wounds/chambers",
+  "sec": "AAST heart injury scale and retained foreign bodies",
+  "src": "TSRA ch. 114, Table 114-1",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the AAST heart injury scale grades for blunt injury.",
+  "a": "- **1**: minor ECG change (non-specific ST, ectopics, sinus tachycardia)\n- **2**: **heart block or ischaemic changes without HF**\n- **3**: sustained/multifocal VA; HF; structural injury (septal rupture, PV/TV, papillary, distal coronary, herniation) without HF\n- **4**: structural with HF; **aortic or mitral** dysfunction\n- **6**: **avulsion of the heart**",
+  "sec": "AAST heart injury scale and retained foreign bodies",
+  "src": "TSRA ch. 114, Table 114-1 (layout reading)",
+  "tag": "classification"
+ },
+ {
+  "q": "Where does the FRCS Atlas disagree with TSRA ch. 115 on trauma numbers?",
+  "a": "- Drain loss: TSRA **>250 mL/h** (ch. 114: 200) vs Atlas **200 mL/h**, >150 mL/h if frail, or >20 mL/kg immediate\n- Retained haemothorax: TSRA **72 h** vs Atlas **3–5 days** (>300–500 mL clot)\n- Tracheobronchial: TSRA within **2 cm** of carina vs Atlas **>80% within 2.5 cm**\n- Trauma pneumonectomy: >50% vs **50–70%**",
+  "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 115 vs FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the 'hidden six' chest injuries and what proportion of chest trauma avoids thoracotomy?",
+  "a": "Hidden six (secondary survey): **blunt aortic injury, tracheobronchial disruption, blunt cardiac injury, oesophageal rupture, diaphragmatic rupture, simple haemo/pneumothorax** (some lists: pulmonary contusion)\n- **Over 85%** of chest injuries need only airway, analgesia and a drain",
+  "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "What signs and thresholds does the Atlas give for tracheobronchial injury?",
+  "a": "- **Right main bronchus** injured more often\n- **Fallen lung sign**: collapsed lung drops inferiorly and laterally from the hilum\n- Non-operative: **<2 cm membranous tears**, little leak, expanded lung, no oesophageal injury\n- Repair: **>1/3 circumference**, full-thickness cartilaginous, unexpanded lung, oesophageal injury\n- Right thoracotomy for trachea/carina/right bronchus; left for distal left main",
+  "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked (approaches consistent with TSRA)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the Atlas teach about rib fixation timing, implants and contraindications?",
+  "a": "- **Within 48–72 h**, before callus and sepsis\n- **Pre-contoured titanium locking plates**\n- Not indicated: severe contusion without instability; unrecovered head injury preventing extubation; mild undisplaced fractures\n- **Ribs 1–2 and 11–12 rarely plated**; combine with VATS for retained haemothorax\n- Non-flail indication **corrected**: EAST 2017 no recommendation; RCTs no benefit",
+  "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; corrected vs EAST 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "What Atlas points on oesophageal perforation differ from or add to TSRA ch. 36?",
+  "a": "- **Never barium first** (Atlas) vs TSRA: water-soluble first, thin barium if suspicion remains\n- Boerhaave **2–3 cm above GOJ** (Atlas) vs **2–6 cm above diaphragm** (TSRA)\n- **Pittsburgh score ≤2**, contained, stable: non-op or endoscopic\n- Antifungal: fluconazole or caspofungin\n- EndoVAC/Eso-SPONGE for contained non-septic",
+  "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA ch. 36",
+  "tag": "viva"
+ },
+ {
+  "q": "How is a thoracic oesophageal perforation repaired according to the Atlas?",
+  "a": "- **Myotomy to expose the full mucosal tear** (mucosa tears further than muscle – Atlas rationale)\n- **Two-layer repair over a bougie**\n- Buttress: intercostal muscle, pericardial fat, omentum or **Thal fundic patch**\n- Jejunostomy\n(Bougie and flap checked vs TSRA ch. 36; rest not checked)",
+  "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; partly checked vs TSRA ch. 36",
+  "tag": "technique"
+ },
+ {
+  "q": "How do the Atlas and TSRA differ on the cardiac box and suture for a ventricular laceration?",
+  "a": "- Box: TSRA **right MCL to left MAL, clavicles to epigastrium**; Atlas clavicles to costal margin, between MCLs\n- Suture: TSRA **pledgeted 4-0 polypropylene**; Atlas **3-0 on Teflon felt**",
+  "sec": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 114 vs FRCS Atlas draft, not checked",
+  "tag": "viva"
+ },
+ {
+  "q": "How often is each chamber hit in penetrating cardiac injury, and what are the two presentations?",
+  "a": "- **RV ~40–50%** (forms most of front), **LV ~30–40%**, then RA, LA (order checked TSRA; % Atlas)\n- Two presentations: **tamponade** (Beck's) or **haemorrhage into the pleura**; tamponade may buy time\n- FAST pitfall: false negative if blood drains into lacerated left pleura",
+  "sec": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 114; percentages FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What does blunt cardiac injury cause, and how is it excluded?",
+  "a": "- **Coronary laceration, thrombosis or dissection**; ACS → catheter/stent or bypass, MDT decision (checked TSRA)\n- Chamber rupture: Atlas says RA appendage or RV most often (unchecked); valve rupture order **aortic > mitral > tricuspid > pulmonary**\n- **Normal ECG + normal troponin** effectively excludes significant BCI (Atlas, not checked)",
+  "sec": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 114; FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Worked case: stab wound left 4th space, BP 68/40, haemopericardium. Incision and repair of an RV laceration next to the LAD?",
+  "a": "- Alive in theatre: **median sternotomy** (all four chambers, great vessels, bypass)\n- 2 cm RV laceration 4 mm from LAD: **pledgeted polypropylene mattress passed under the LAD** (not encircled or kinked)\n- Before discharge: **TTE** for missed VSD, valve injury or effusion (Atlas)\n- SBA: most injured chamber with anterior stab = **RV**",
+  "sec": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA ch. 114 (checked); FRCS Atlas worked case",
+  "tag": "viva"
+ },
+ {
+  "q": "What does NICE NG39 recommend for external haemorrhage control and surgically inaccessible bleeding?",
+  "a": "- **Tourniquet** if direct pressure fails for life-threatening limb bleeding (1.5.2)\n- **Purpose-made pelvic binder** for suspected pelvic bleeding after high-energy blunt trauma (1.5.3)\n- Consider a **joint IR and surgical strategy** for surgically inaccessible bleeding (1.5.42)",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG39 1.5.2, 1.5.3, 1.5.42",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG40 require for pre-alert and trauma team response?",
+  "a": "- Structured **pre-alert** (age, sex, time, mechanism, injuries, vitals, GCS, treatment, ETA) received by senior nurse or team leader\n- **Trauma units**: immediate multispecialty team, **no tiered response**\n- **MTCs**: consider tiered response (e.g. **code red** for major haemorrhage)\n- **Paediatric trauma team** immediately available for under-16s",
+  "sec": "NICE NG39 and NG40 (major trauma): recommendations that bear on the chest",
+  "src": "NICE NG40 1.3-1.4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How was the EAST 2012 contusion and flail guideline graded, and what do outcome studies show about causes of death?",
+  "a": "- 129 studies; **no Level 1**, six Level 2, eight Level 3\n- CNS injury commonest associated injury; brain injury commonest cause of death in flail, but pulmonary complications contributed in **at least half**\n- Kollmorgen: **70%** of deaths with contusion primarily from lung\n- Ventilator dependence correlates with **contusion volume, rib fractures, ISS, age, A-a gradient**",
+  "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "src": "EAST 2012 (Simon et al.), full text",
+  "tag": "number"
+ },
+ {
+  "q": "In the gunshot viva, what imaging is used and what film signs suggest great vessel injury?",
+  "a": "- Gas and crossmatch; films: **apical cap, first rib, scapula or multiple rib fractures, lost aortic knob, left effusion without rib fractures**\n- **CT angiography only in the stable patient** (great vessels, track)\n- **TOE and angiography have little role now**\n- Repeat FAST: collections appear later",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage a tangential chest gunshot wound with rib fractures and right-sided haziness?",
+  "a": "- Still run **ABCDE**, then a right drain\n- Haziness remains: check drain works, then **CT**\n- **Retained clot**: second drain or (often better) **VATS evacuation within 24–48 h**\n- **No clot = contusion**: aggressive analgesia (epidural, blocks, PCA), careful fluids, low threshold to ventilate",
+  "sec": "Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)",
+  "src": "TSRA Clinical Scenarios ch. 16",
+  "tag": "viva"
+ },
+ {
+  "q": "What do RCEMLearning and ATLS reports say about thoracotomy and pericardiocentesis for tamponade?",
+  "a": "- **Thoracotomy for tamponade if within 10 minutes of arrest**\n- **Pericardiocentesis only as a temporising step** when nobody can open the chest\n- Smaller chest tubes for haemothorax (28–32F); shock: 1 L crystalloid then early balanced blood (10th edition list)",
+  "sec": "ATLS 10th edition: needle decompression site and thoracotomy thresholds for haemothorax (secondary reports)",
+  "src": "RCEMLearning 2023; SGEM 2018 (secondary)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do the notes reconcile differing cardiac box definitions and thoracotomy time limits?",
+  "a": "- Box: TSRA Clin Scen ch. 52 **between MCLs, notch to xiphoid** vs TSRA ch. 114 **right MCL to left MAL, clavicles to epigastrium**\n- Time: chapter ~**20 min**; ch. 114 **<15 min CPR** (penetrating); RCEM **10 min** for tamponade; **ERC 2025: ≤15 min** (supports ch. 114)\n- Pericardiocentesis: say **\"bridge only\"**",
+  "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
+  "src": "TSRA Clin Scen ch. 52; TSRA ch. 114; ERC 2025",
+  "tag": "viva"
+ }
+]

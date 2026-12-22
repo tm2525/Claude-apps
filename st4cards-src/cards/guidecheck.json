@@ -1,0 +1,233 @@
+[
+ {
+  "q": "What are the ESC/EACTS 2025 classes for tricuspid repair at the time of left-sided valve surgery?",
+  "a": "- **Severe TR**: Class **I**\n- **Moderate TR**: **IIa** (no annulus condition in 2025 Rec Table 9)\n- **Mild TR with dilated annulus**: now **IIb** (it was IIa in 2021)",
+  "sec": "Checked against society documents",
+  "src": "ESC/EACTS 2025 valve guideline, Rec Table 9 (corrected 24 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does STS 2023 recommend about surgical AF ablation and LAA occlusion at concomitant surgery?",
+  "a": "- Ablation at **non-mitral** surgery: **Class I (level B)**, not only for AVR and CABG\n- Appendage occlusion: **Class I (level A)**\n- STS 2017: **PVI alone not recommended** with LA **≥4.5 cm** or more than moderate MR",
+  "sec": "Checked against society documents",
+  "src": "STS 2023 AF guideline (Cleveland Clinic summary); STS 2017 AF guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the AATS 2016 endocarditis consensus say about timing after intracranial haemorrhage and choice of valve?",
+  "a": "- Delay after intracranial haemorrhage **3 weeks or more** (AATS); **4 weeks** in ESC\n- **Biological root** preferred for destruction beyond the annulus\n- **Avoid mechanical valves** after intracranial bleeding",
+  "sec": "Checked against society documents",
+  "src": "AATS 2016 endocarditis consensus (ACC summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the AATS 2017 empyema guideline differ from BTS/MIST-2 practice?",
+  "a": "- Uses **LDH >1,000** and **glucose <2.2 mmol/L**\n- Advises **against routine fibrinolytics**\n- Puts **VATS first for stage II**\n- (The notes' table follows BTS and MIST-2)",
+  "sec": "Checked against society documents",
+  "src": "AATS 2017 empyema guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the key AATS 2023 consensus points for early-stage lung cancer surgery?",
+  "a": "- Nodal standard: **three mediastinal stations and one hilar station**\n- **Neoadjuvant chemo-immunotherapy** preferred for operable stage II to III\n- **No routine radiotherapy** for unexpected N2",
+  "sec": "Checked against society documents",
+  "src": "AATS 2023 expert consensus, early-stage lung cancer (Guideline Central)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the STS 2019 consensus say about pulmonary metastasectomy?",
+  "a": "- Best with **three or fewer** metastases\n- **Minimally invasive** approach preferred\n- **Pneumonectomy discouraged**",
+  "sec": "Checked against society documents",
+  "src": "STS 2019 expert consensus, pulmonary metastasectomy",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the key elements of the STS protocol for arrest after cardiac surgery?",
+  "a": "- **Three shocks** or **pacing** before external massage\n- **Amiodarone 300 mg**\n- **No routine adrenaline**\n- **Resternotomy within 5 minutes**, up to **day 10**",
+  "sec": "Checked against society documents",
+  "src": "STS expert consensus on resuscitation after cardiac surgery",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the recommended timing of tetralogy of Fallot repair (AATS 2022)?",
+  "a": "- **3 to 6 months** in asymptomatic infants\n- Symptomatic neonates: **palliation or primary repair**",
+  "sec": "Checked against society documents",
+  "src": "AATS 2022 expert consensus (abstract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What intervals does the EACTS 2024 perioperative medication guideline give for stopping P2Y12 inhibitors, DOACs and SGLT2 inhibitors?",
+  "a": "- Ticagrelor **at least 3 days**, clopidogrel **5**, prasugrel **7** (same as EACTS 2017)\n- DOACs **48 to 96 h** by drug and renal function, **without routine bridging**\n- SGLT2 inhibitors **at least 72 h**\n- (Originally unverifiable; corrected 25 Nov 2026 after full text read)",
+  "sec": "Could not be checked",
+  "src": "Cardiac 10; EACTS 2024 perioperative medication guideline (read 20 Nov 2026)",
+  "tag": "drug"
+ },
+ {
+  "q": "What benchmark was used in place of an SCTS clinical guideline, and which topics still rest on standard references only?",
+  "a": "- No SCTS clinical guideline found; SCTS aligns courses to the **ISCP curriculum**, used as the benchmark\n- Still from standard references only: BTS nodule pathway, TNM 9 stage groups, fitness thresholds, thymoma, trauma triggers, mitral and tricuspid technique, most congenital, echo grading tables\n- ERAS/STS 2024 statement: abstract only",
+  "sec": "Could not be checked",
+  "src": "Guideline check notes",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which critical conditions does the ISCP cardiothoracic curriculum list?",
+  "a": "- Aortic dissection\n- Stridor\n- Secondary or tension pneumothorax\n- Cardiac tamponade\n- Acute haemothorax\n- Low cardiac output after cardiac surgery\n- Endocarditis, native or prosthetic\n- Respiratory failure after thoracic surgery\n- Myocardial ischaemia or infarction",
+  "sec": "Curriculum critical conditions",
+  "src": "ISCP cardiothoracic curriculum, appendix 3",
+  "tag": "viva"
+ },
+ {
+  "q": "Which index procedures does the ISCP cardiothoracic curriculum list?",
+  "a": "- Isolated first-time CABG\n- Isolated AVR\n- AVR with CABG\n- Isolated MVR\n- Anatomical lung resection\n- Decortication or washout of empyema\n- Pneumothorax surgery\n- Resection of mediastinal lesion",
+  "sec": "Curriculum index procedures",
+  "src": "ISCP curriculum (from search results, not an opened document)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which are the current editions of the main European valve, endocarditis and revascularisation guidelines (as of Dec 2026)?",
+  "a": "- ESC/EACTS valvular heart disease **2025**\n- ESC endocarditis **2023**\n- ESC/EACTS myocardial revascularisation **2018** (no newer)\n- ESC chronic coronary syndromes **2024**; ACS **2023**\n- Universal definition of MI: **fifth, 2026**\n- ACC/AHA valvular **2020** (no newer found)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026 (summary fetches)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which aortic guidelines were current in December 2026, and what is new for the descending aorta and iatrogenic dissection?",
+  "a": "- ESC PAAD **2024**; EACTS/STS aortic **2024**; ACC/AHA **2022**\n- AATS type A **2021**; STS/AATS type B **2022**\n- **ESVS 2026** descending thoracic and thoracoabdominal (Wanhainen), partly read\n- **NEW: EACTS 2026 iatrogenic aortic dissection consensus** (full text read 19 Dec 2026)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What new or updated guidelines on arrhythmia surgery and leads had appeared by December 2026?",
+  "a": "- **STS 2026** guideline on **postoperative AF after cardiac surgery** (Chatterjee, Ann Thorac Surg 2026); full text not read\n- **HRS 2026** multisociety lead management and extraction update (replaces HRS 2017); read via manufacturer summary\n- ESC AF **2024** and STS surgical AF **2023** remain current",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026 (secondary sources)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What new 2026 American documents on tricuspid disease and endocarditis were found?",
+  "a": "- **ACC/AHA/ASE/HRS/STS 2026** tricuspid interventions, systems of care (O'Gara, JACC) – NEW\n- **STS 2026** tricuspid endocarditis in people who inject drugs (Goldberg) – NEW, statements unread\n- AATS 2026 atrial functional MR consensus (Mori, 18 statements)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which perfusion and perioperative guidelines were current in December 2026, and what new US DOAC document exists?",
+  "a": "- EACTS/EACTAIC/EBCP bypass **2024**; EACTS/EACTAIC PBM **2024**; EACTS perioperative medication **2024**\n- STS/SCA/AmSECT bypass anticoagulation **2018**\n- NEW: **SCA/STS 2026** consensus on DOACs around cardiac surgery (Budd), abstract only",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the status of HIT guidelines relevant to cardiac surgery as of December 2026?",
+  "a": "- ASH **2018** (reviewed 2022, kept)\n- BSH **third edition**, Dec 2023 – UPDATED (notes quote 2012); full text not reached\n- **AATS 2026** expert consensus on HIT in cardiac surgery (Chatterjee, **32 recommendations**) – NEW, not read",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What resuscitation guidelines updated in 2025, and which cardiac surgery resuscitation document remains current?",
+  "a": "- **ERC 2025** and **RCUK 2025** guidelines (27 Oct 2025), include a cardiac surgery section – UPDATED\n- **AHA 2025** CPR and ECC guidelines – UPDATED (minor for UK)\n- **STS 2017** resuscitation consensus (Dunning) still current\n- RCUK 2025 keeps anaphylaxis adrenaline **500 micrograms IM**, repeat at 5 min",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026 (RCUK pages, paraphrased)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the status of the critical care guidelines on AKI, sepsis and shock classification (Dec 2026)?",
+  "a": "- **KDIGO 2012** still published; 2026 AKI/AKD draft under review\n- **Surviving Sepsis Campaign 2026** (Prescott) – NEW\n- SCCM PADIS focused update **2025** – NEW (optional)\n- **SCAI SHOCK 2026** final published 6 Nov 2026 – notes hold the draft",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the status of MCS, ECMO and heart failure documents as of December 2026?",
+  "a": "- EACTS/STS/AATS **2025 tMCS** guideline – current\n- ISHLT durable MCS **2023** – current\n- ESC heart failure **2026** – current\n- NEW: **NICE HTG764** (Oct 2025) VA ECMO for acute heart failure\n- NEW: **Second Universal Definition of Heart Failure** (2026), content not read",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What heart transplant guideline updates were found in December 2026?",
+  "a": "- ISHLT recipients **2022**; candidates **2024** – current\n- PGD: **10-year update** 2026 (Kobashigawa), full text unread\n- HLA antibodies and AMR: **2025** consensus conference summary – UPDATED\n- Also 2026: cardiac xenotransplantation consensus",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What congenital and post-infarct consensus documents are new by December 2026?",
+  "a": "- ESC ACHD **2020** (new ESC edition scheduled **2028**); ACC/AHA ACHD **2025**\n- NEW: **AATS Ebstein** consensus 2024 (neonates, infants) and 2025 (children, adults)\n- NEW: **AATS 2026** antithrombotic management of neonates and infants (34 statements)\n- NEW: **ESC/EACTS 2026** post-infarct mechanical complications consensus (Lorusso)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is new for cardiac rehabilitation, EuroSCORE and pulmonary embolism guidelines?",
+  "a": "- **ESC 2026 Cardiac Rehabilitation** guideline (first ESC guideline on the topic; replaces reliance on SIGN 57, 2002)\n- **EuroSCORE 3** presented at EACTS Oct 2026; not published\n- ESC acute PE **2019** (new edition scheduled **2027**); AHA/ACC acute PE **2026** current",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the status of pulmonary nodule guidance in December 2026?",
+  "a": "- **BTS 2015** still the published guideline\n- **Draft new BTS nodule guideline**: consultation Oct 2026, comments due 15 Dec 2026\n- Fleischner **2017** current\n- **Lung-RADS v2026** (ACR, Nov 2026) replaces v2022\n- NEW: STS 2025/2026 consensus on screen-detected nodules (Servais, 23 statements)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026 (BTS consultation draft read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What staging editions apply to lung, thymic, mesothelioma and oesophageal cancer in 2026?",
+  "a": "- Lung: **TNM 9**; UICC 9th effective **1 January 2026**\n- Thymic: **9th edition** changed (IASLC proposal Ruffini 2023) – notes still hold 8th table\n- Mesothelioma: **9th**\n- Oesophagus: AJCC **8th** (UICC 9th does not list oesophagus as changed)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which new 2025 to 2026 thoracic oncology surgical consensus documents were found?",
+  "a": "- **STS 2026** sublobar resection consensus (Khullar, 21 statements)\n- **AATS 2026** N2+ NSCLC (13 statements)\n- **STS 2026** multimodal treatment of pleural mesothelioma (Velotta)\n- **AATS 2026** primary chest wall malignancies (34 statements)\n- ERS/ESTS fitness for curative treatment **2025** (Brunelli)\n- ESMO early NSCLC **2025**",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the correct citation for the EACTS/ESTS ground-glass nodule guideline?",
+  "a": "- Not 'EACTS/ESTS 2022'\n- EACTS/ESTS European guidelines for the surgical management of **pure ground-glass opacities and part-solid nodules**, **Eur J Cardiothorac Surg 2023**;64(4):ezad222",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which pleural disease guidelines are current in December 2026, and does a 2026 ERS pleural infection guideline exist?",
+  "a": "- **BTS pleural 2023**; AATS empyema **2017**; ERS/EACTS/ESTS pneumothorax **2024**\n- Only an **ERS/ESTS 2023 statement** on pleural infection (not a graded guideline); no 2026 guideline found\n- NEW: **ERS 2024 chylothorax** consensus statement (not read)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What oesophageal guideline updates were found by December 2026?",
+  "a": "- **ESMO 2026** gastric and oesophageal cancer guideline (Al-Batran, Ann Oncol Oct 2026) – NEW\n- **STS 2026** oesophageal perforation consensus – NEW\n- STS/ASTRO locally advanced oesophageal cancer **2024** – NEW (title only)\n- NICE NG83 (2018, reviewed 2026) and AATS oesophageal **2025** current",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What updates were found for COPD, lung volume reduction and lung transplantation?",
+  "a": "- **GOLD 2027** report (Nov 2026) – UPDATED\n- **EACTS 2026** lung volume reduction document (unread)\n- ISHLT candidate selection **2021** (adult) current\n- NEW ISHLT 2026: ALAD, pulmonary AMR, BLAD, frailty in candidates, perioperative ECLS\n- NEW **AATS 2026** size-matching consensus (20 recommendations)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What chest trauma and chest wall guidance changed by December 2026?",
+  "a": "- **ATLS 11th edition** (Sept 2025) – UPDATED\n- EAST 2012 (flail), 2015 (ED thoracotomy), 2017 (rib fixation) remain; rib fixation and retained haemothorax 'update in process'\n- NEW: **WSES/CWIS 2024** SSRF position paper (39 statements); **ACS 2025** chest wall injury best practices\n- NEW: **Pectus care guidelines** (SCTS et al., EJCTS **2024**)",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which perioperative thoracic guidelines remain current, and what is the thoracic POAF document?",
+  "a": "- ERAS/ESTS lung surgery **2019**\n- ESTS/AATS VTE prophylaxis **2022**\n- STS pleural drains after lobectomy **2024**\n- POAF after thoracic surgery: **AATS 2014** still the thoracic document; STS 2026 covers cardiac only\n- Hyperhidrosis: **STS 2011** consensus the only society document",
+  "sec": "Guideline currency check, 15 December 2026",
+  "src": "Guideline currency check 15 Dec 2026",
+  "tag": "guideline"
+ }
+]

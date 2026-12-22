@@ -1,0 +1,548 @@
+[
+ {
+  "q": "What did SYNTAX (and SYNTAXES at 10 years) show for PCI vs CABG in left main and 3-vessel disease?",
+  "a": "- n = 1,800 (1,095 3VD, 795 LM)\n- Left main 5-y MACCE **36.9% vs 31.0%**, HR 1.25 (0.93–1.69)\n- 10-y death (LM) 27% vs 28%, HR 0.92\n- PCI excess driven by **repeat revascularisation**; **stroke higher with surgery**",
+  "sec": "Coronary: PCI or CABG, and the stable patient",
+  "src": "ESC 2024 CCS Table 9; TSRA ch. 50 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did EXCEL show for left main disease, and what is its practice message?",
+  "a": "- PCI vs CABG, left main, **SYNTAX ≤32**; n = 1,905\n- 3 y 15.4% vs 14.7%, non-inferior\n- 5 y 22.0% vs 19.2%, P = .13\n- PCI acceptable for **low-complexity** left main",
+  "sec": "Coronary: PCI or CABG, and the stable patient",
+  "src": "ESC 2024 CCS Table 9 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did NOBLE and PRECOMBAT show for left main PCI vs CABG?",
+  "a": "- **NOBLE** (n 1,201): 4.9 y **28% vs 19%**, HR 1.58 (1.24–2.01); CABG favoured beyond 3 to 5 years\n- **PRECOMBAT** (n 600): 5 y 17.5% vs 14.3%, HR 1.27; 11.3 y 29.8% vs 24.7%, HR 1.25; no significant difference, underpowered",
+  "sec": "Coronary: PCI or CABG, and the stable patient",
+  "src": "ESC 2024 CCS Table 9 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did FAME 3 at 5 years show?",
+  "a": "- FFR-guided PCI vs CABG, 3VD, no LM; n = 1,500\n- Death, stroke or MI **16% vs 14%**, HR 1.16 (0.89–1.52)\n- MI HR 1.57; repeat revascularisation **16% vs 8%**\n- PCI missed non-inferiority at 1 y; **CABG stays the 3VD standard**",
+  "sec": "Coronary: PCI or CABG, and the stable patient",
+  "src": "Lancet 2025 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ISCHEMIA and ISCHEMIA-EXTEND show for stable coronary disease?",
+  "a": "- Invasive vs conservative; moderate or severe ischaemia, no LM, LVEF not <35%\n- No difference in ischaemic events or death at 3.2 y\n- At 7 y: CV death **2.2% lower** (HR 0.78), offset by **1.2% more non-cardiac death**\n- Revascularise stable disease for symptoms or high-risk anatomy, **not routinely**",
+  "sec": "Coronary: PCI or CABG, and the stable patient",
+  "src": "ESC 2024 CCS 4.4.1 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the ART trial show at 10 years, and why is it hard to interpret?",
+  "a": "- Bilateral vs single ITA; n = 3,102\n- 10-y death **20.3% vs 21.2%** (HR 0.96) by ITT\n- Crossover: **13.9%** of bilateral arm got one ITA; **21.8%** of single arm also got a radial\n- **BITA benefit unproven in RCT**",
+  "sec": "Coronary: conduits, off-pump and antiplatelet therapy after CABG",
+  "src": "NEJM 2019 abstract, checked 25 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the RADIAL pooled analysis show, and what is the status of ROMA?",
+  "a": "- RADIAL (2020): radial vs SVG, n 1,036\n- Death, MI or repeat revascularisation **HR 0.73** (0.61–0.88); 10-y **31.0% vs 41.6%**\n- Radial as the second arterial graft\n- ROMA (multiple vs single arterial): **no published primary result** (Nov 2026)",
+  "sec": "Coronary: conduits, off-pump and antiplatelet therapy after CABG",
+  "src": "JAMA 2020 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ROOBY, CORONARY and GOPCABE show about off-pump CABG?",
+  "a": "- **ROOBY** (2009, n 2,203): 1-y composite **9.9% vs 7.4%** (P 0.04); patency 82.6% vs 87.8%; off-pump worse in non-expert hands\n- **CORONARY** (5 y, n 4,752): 23.1% vs 23.6%, HR 0.98; no difference with expert surgeons\n- **GOPCABE** (age ≥75): no difference at 30 days or 1 year",
+  "sec": "Coronary: conduits, off-pump and antiplatelet therapy after CABG",
+  "src": "Shroyer 2009; Cardiac 14; TSRA ch. 50",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TACSI show for DAPT after CABG in ACS?",
+  "a": "- Ticagrelor + aspirin vs aspirin for 12 months; n 2,201\n- MACE **4.8% vs 4.6%**, HR 1.09\n- Major bleeding **4.9% vs 2.0%**, HR 2.50\n- **No routine DAPT** after CABG for ACS",
+  "sec": "Coronary: conduits, off-pump and antiplatelet therapy after CABG",
+  "src": "NEJM 2025 (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TOP-CABG and COMPASS-CABG show about antithrombotic therapy after CABG?",
+  "a": "- **TOP-CABG** (n 2,290): ticagrelor + aspirin 3 vs 12 months; graft occlusion 10.79% vs 11.19%, non-inferior; BARC ≥2 bleeding **8.26% vs 13.19%**; short DAPT if used for vein grafts\n- **COMPASS-CABG**: rivaroxaban 2.5 mg bd + aspirin; graft failure 9.1% vs 8.0%; no MACE reduction; no dual-pathway inhibition",
+  "sec": "Coronary: conduits, off-pump and antiplatelet therapy after CABG",
+  "src": "ESC Hot Line 2025; ESC/EACTS 2025 consensus",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PARTNER 3 and Evolut Low Risk show at 5 years?",
+  "a": "- **PARTNER 3** (balloon-expandable, low risk, mean 73, n 1,000): death, stroke or rehospitalisation **22.8% vs 27.2%**; death 10.0% vs 8.2%; early advantage fades, mortality curves cross at ~**3 y**\n- **Evolut Low Risk** (self-expanding): death or disabling stroke **15.5% vs 16.4%**; equivalent to 5 y",
+  "sec": "Aortic valve and TAVI: who gets which valve",
+  "src": "NEJM 2023 (Cardiac 4)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did DEDICATE-DZHK6 show?",
+  "a": "- TAVI vs SAVR, age **65–85**, low or intermediate risk; n 1,414\n- Death or stroke at 1 y **5.4% vs 10.0%**, HR 0.53\n- New AF 12.4% vs 30.8%\n- **Bicuspid excluded**",
+  "sec": "Aortic valve and TAVI: who gets which valve",
+  "src": "NEJM 2024 (Cardiac 4)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did UK TAVI show?",
+  "a": "- TAVI vs SAVR, age **≥70**, raised risk; n 913\n- 1-y death **4.6% vs 6.6%**, non-inferior\n- Pacemaker 14.2% vs 7.3%; vascular 10.3% vs 2.4%\n- Major bleeding **7.2% vs 20.2%**",
+  "sec": "Aortic valve and TAVI: who gets which valve",
+  "src": "JAMA 2022 (Cardiac 20)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the NOTION-2 bicuspid subgroup show?",
+  "a": "- TAVI vs SAVR in bicuspid AS; n 100\n- Death, stroke or rehospitalisation **7 vs 2 events**, HR 3.8 (0.8–18.5), P 0.07\n- Bicuspid AS: **surgery remains the default in the young**",
+  "sec": "Aortic valve and TAVI: who gets which valve",
+  "src": "ESC/EACTS 2025 (Cardiac 4)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did SMART and BHF PROTECT-TAVI show?",
+  "a": "- **SMART** (2024, annulus ≤430 mm², n 716): self-expanding vs balloon-expandable; clinical composite 9.4% vs 10.6% non-inferior; valve dysfunction **9.4% vs 41.6%** → supra-annular valve in small annulus\n- **BHF PROTECT-TAVI** (2025, n 7,635): Sentinel vs none; stroke at 72 h **2.1% vs 2.2%**, P 0.94 → no routine embolic protection",
+  "sec": "Aortic valve and TAVI: who gets which valve",
+  "src": "NEJM 2024; NEJM 2025 (Cardiac 20)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PRO-TAVI and NOTION-3 show about PCI and TAVI?",
+  "a": "- **PRO-TAVI** (2026, n 466): PCI before TAVI vs TAVI first; composite 24% vs 26% non-inferior; major bleeding **6% vs 15%** → deferring PCI safe\n- **NOTION-3** (n 455): routine PCI (≥90% or FFR ≤0.80) → fewer events at 2 y, driven by ≥90% lesions; more bleeding\n- Conflicting; neither applies to surgical candidates",
+  "sec": "Aortic valve and TAVI: who gets which valve",
+  "src": "Lancet 2026 (Cardiac 4); Cardiac 10, 20",
+  "tag": "trial"
+ },
+ {
+  "q": "What did EARLY TAVR show, and what drove the result?",
+  "a": "- Early TAVI vs surveillance, asymptomatic severe AS; n 901\n- Death, stroke or unplanned CV admission **26.8% vs 45.3%** (median 3.8 y)\n- Driven by **conversion** in the surveillance arm; no difference in death or stroke",
+  "sec": "Aortic stenosis: when to intervene, and mechanical valve anticoagulation",
+  "src": "NEJM 2024; ESC/EACTS 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did AVATAR and RECOVERY show for early surgery in asymptomatic severe AS?",
+  "a": "- **AVATAR** (2022, n 157): early SAVR vs conservative; lower composite at 2.5 y\n- **RECOVERY** (2020, n 145, very severe AS): lower all-cause mortality (6.2 y); primary operative or CV death at 10 y **2.7% vs 23.6%** (HR 0.10); CV death 1.4% vs 18.8%",
+  "sec": "Aortic stenosis: when to intervene, and mechanical valve anticoagulation",
+  "src": "ESC/EACTS 2025; RECOVERY 10-y from AHA 2025 meeting report only",
+  "tag": "trial"
+ },
+ {
+  "q": "What did EVOLVED and the meta-analysis of early intervention trials show?",
+  "a": "- **EVOLVED** (2024, n 224, fibrosis on CMR): death or AS admission 18% vs 23%, HR 0.79, not significant; underpowered\n- Meta-analysis of the four: fewer CV/HF admissions and strokes; **no fall in all-cause or CV mortality**\n- Basis of 2025 early-intervention advice",
+  "sec": "Aortic stenosis: when to intervene, and mechanical valve anticoagulation",
+  "src": "JAMA 2024; ESC/EACTS 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PROGRESS (November 2026) show for moderate AS?",
+  "a": "- TAVI vs surveillance, moderate AS with at-risk features; n 744\n- Death or HF event at 2 y **16.7% vs 23.9%**\n- Mortality similar\n- Does **not** make all moderate AS an indication",
+  "sec": "Aortic stenosis: when to intervene, and mechanical valve anticoagulation",
+  "src": "NEJM 2026 (Cardiac 4)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PROACT and PROACT Xa show for On-X aortic valves?",
+  "a": "- **PROACT**: INR **1.5–2.0 + aspirin** vs standard; non-inferior; bleeding more than halved → lower INR target for On-X aortic\n- **PROACT Xa** (n 863, stopped): apixaban vs warfarin; valve thromboembolism **3.5% vs 1.3%** per pt-year; thrombosis 0.6% vs 0 → **no DOACs** with mechanical valves",
+  "sec": "Aortic stenosis: when to intervene, and mechanical valve anticoagulation",
+  "src": "Cardiac 4",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN trials in severe and moderate ischaemic MR show?",
+  "a": "- **Severe** (n 251): restrictive annuloplasty vs chord-sparing replacement; 2-y death 19.0% vs 23.2% NS; recurrent MR **58.8% vs 3.8%** → replacement more durable\n- **Moderate** (n 301): CABG ± mitral repair; no better remodelling or survival, more adverse events → **CABG alone** acceptable",
+  "sec": "Mitral and tricuspid",
+  "src": "Cardiac 1; TSRA",
+  "tag": "trial"
+ },
+ {
+  "q": "What did UK Mini Mitral show?",
+  "a": "- Minithoracotomy vs sternotomy, degenerative MR; n 330\n- Physical function at 12 weeks: difference **0.68** (−1.89 to 3.26)\n- 1-y safety events 5.4% vs 6.1%\n- Equal in expert hands; shorter stay",
+  "sec": "Mitral and tricuspid",
+  "src": "JAMA 2023 (Cardiac 1)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do COAPT and MITRA-FR differ, and what explains the difference?",
+  "a": "- **COAPT**: TEER vs GDMT in secondary MR; fewer HF admissions and deaths at 2 and 5 y (5-y death or HF admission 73.6% in device arm)\n- **MITRA-FR**: more dilated LV, less MR; no difference at 1 and 2 y\n- TEER for **proportionate** severe SMR; disproportionate MR does not benefit",
+  "sec": "Mitral and tricuspid",
+  "src": "ESC/EACTS 2025 (Cardiac 1)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RESHAPE-HF2 and MATTERHORN show?",
+  "a": "- **RESHAPE-HF2** (2024, n 505, LVEF 20–50%, moderate-severe MR): **36% fewer** HF admissions or CV deaths at 2 y; KCCQ +10.9 → extends TEER to moderate-severe SMR\n- **MATTERHORN** (2024, n 210): TEER vs surgery in SMR; 1-y composite 16.7% vs 22.5%, non-inferior",
+  "sec": "Mitral and tricuspid",
+  "src": "ESC/EACTS 2025; NEJM 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN tricuspid trial (Gammie 2022) show?",
+  "a": "- Tricuspid annuloplasty or not at mitral surgery; moderate TR or annulus **≥40 mm**; n 401\n- Death, reoperation or TR progression **3.9% vs 10.2%** (RR 0.37)\n- Pacemaker **14.1% vs 2.5%**\n- Prevents TR progression; **avoid septal sutures**",
+  "sec": "Mitral and tricuspid",
+  "src": "NEJM 2022 (Cardiac 2)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TRILUMINATE, TRISCEND II and TRIC-I-HF show for transcatheter tricuspid therapy?",
+  "a": "- **TRILUMINATE** (TEER, n 350): win ratio 1.48, driven by QoL\n- **TRISCEND II** (EVOQUE TTVR, n 400): favoured TTVR, mainly symptoms; pacemaker ~a quarter\n- **TRIC-I-HF** (2026, n 360): win ratio 2.42; freedom from death/HF admission at 3 y **52.4% vs 21.0%**, HR 0.40 → first to cut death and HF admission",
+  "sec": "Mitral and tricuspid",
+  "src": "Cardiac 2; NEJM 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the EASE trial show in endocarditis?",
+  "a": "- Surgery **within 48 h** vs conventional, large vegetations; n 76\n- Death or embolism at 6 weeks **3% vs 23%**\n- Early surgery for large vegetations",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "NEJM 2012 (Cardiac 8)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did POET show in endocarditis?",
+  "a": "- Oral step-down vs continued IV, **stable left-sided IE**; n 400\n- Oral **non-inferior**; 6-month composite (death, unplanned surgery, embolism, relapse) less common with oral\n- Oral step-down in stable patients",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "AHA 2026 in Cardiac 8; percentages not checked",
+  "tag": "trial"
+ },
+ {
+  "q": "Which trials address TEVAR in uncomplicated type B dissection, and what did they show?",
+  "a": "- **ADSORB** (n 61): no difference in early mortality; better remodelling with TEVAR; clinical benefit unknown\n- **INSTEAD-XL**: better 5-y aorta-specific survival; aorta-specific mortality **6.9% vs 19.3%** (Atlas, not checked)\n- **IMPROVE-AD, EARNEST**: not reported, awaited",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "EACTS/STS 2024; ESC 2024; INSTEAD-XL figures FRCS Atlas draft, not checked",
+  "tag": "trial"
+ },
+ {
+  "q": "What did LAAOS III show?",
+  "a": "- LAA occlusion vs none at cardiac surgery, AF, CHA₂DS₂-VASc **≥2**; n 4,811\n- Stroke or systemic embolism **4.8% vs 7.0%**, HR 0.67, 3.8 y\n- Occlude the appendage; **continue anticoagulation**",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "NEJM 2021 (Cardiac 7)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the CTSN surgical ablation trial and the hybrid ablation trials show?",
+  "a": "- **CTSN** (2015, mitral surgery, persistent AF): freedom from AF at 1 y **63% vs 29%**; pacemakers 21.5 vs 8.1 per 100 pt-years\n- Hybrid vs catheter: **CEASE-AF** 71% vs 39%; **HARTCAP-AF** 89% vs 41%; **CONVERGE** 65% vs 37%\n- Hybrid for persistent AF",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "Gillinov NEJM 2015 (checked 25 Nov 2026); STS 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PALACS show, and which commonly quoted figures are not from PALACS?",
+  "a": "- Posterior pericardiotomy vs none; n 420\n- POAF **17% vs 32%** (OR 0.44); effusion **12% vs 21%** (PubMed; ACC summary gave 18%)\n- ERAS 2024 recommends it\n- \"58% fewer POAF, 90% fewer tamponades\" is the **systematic review** cited by ERAS 2024, not PALACS",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "Lancet 2021; corrected 25 Nov and 3 Dec 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did COP-AF show?",
+  "a": "- Colchicine vs placebo, major thoracic surgery, age **≥55**; n 3,209\n- Clinically important AF **6.4% vs 7.5%** (HR 0.85, P 0.22)\n- Diarrhoea 8.3% vs 2.4%\n- **No routine colchicine**",
+  "sec": "Endocarditis, aorta and AF",
+  "src": "ESC 2024 (Thoracic 7)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did STICH and REVIVED-BCIS2 show in ischaemic cardiomyopathy?",
+  "a": "- **STICH** (n 1,212, LVEF ≤35%): CABG + GDMT; 4-y death HR 0.86 NS; 9.8-y death **66.1% → 58.9%**, HR 0.84; CV death HR 0.79 → CABG for ischaemic cardiomyopathy\n- **REVIVED-BCIS2** (n 700): PCI + GDMT; death or HF admission HR **0.99** at 3.4 y; viability did not predict benefit",
+  "sec": "Heart failure, shock and mechanical support",
+  "src": "ESC 2024 CCS (Cardiac 5)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did IABP-SHOCK II and DanGer Shock show?",
+  "a": "- **IABP-SHOCK II**: no fall in 30-day, 1-y or 6-y mortality → no routine IABP\n- **DanGer Shock** (2024, n 355): microaxial pump in STEMI shock; 180-day death **45.8% vs 58.5%**, HR 0.74, NNT 8; safety composite 24.0% vs 6.2% (NNH 6) → selected patients (not comatose, no RV failure)",
+  "sec": "Heart failure, shock and mechanical support",
+  "src": "ESC 2023 ACS; NEJM 2024 (Cardiac 15)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ECLS-SHOCK show?",
+  "a": "- VA-ECLS vs usual care, infarct shock; n 417\n- 30-day death **47.8% vs 49.0%**, RR 0.98\n- Bleeding **23.4% vs 9.6%**\n- **No routine VA-ECMO**",
+  "sec": "Heart failure, shock and mechanical support",
+  "src": "NEJM 2023 (Cardiac 15)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ARREST, Prague OHCA and INCEPTION show about ECPR?",
+  "a": "- **ARREST** (single centre, refractory VF, 14/15): survival to discharge **43% vs 7%**\n- **Prague OHCA** (n 256): 180-day good survival 31.5% vs 22.0%, P 0.09; primary negative\n- **INCEPTION** (multicentre, 70/62): 20% vs 16%, P 0.52; arrest to flow **74 min** → ECPR needs a fast system",
+  "sec": "Heart failure, shock and mechanical support",
+  "src": "Lancet 2020; JAMA 2022; NEJM 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "What did REMATCH, MOMENTUM 3 and ENDURANCE show for LVADs?",
+  "a": "- **REMATCH**: HeartMate I vs medical; basis for destination therapy\n- **MOMENTUM 3**: HM3 vs HMII; pump thrombosis 14.6% lower, reoperation 15.4% lower; stroke **3.3× lower** after 180 days; 5-y survival ~**58%**\n- **ENDURANCE**: HVAD ischaemic stroke 17.6% vs 8.1%, haemorrhagic 14.9% vs 4.0%; HVAD withdrawn 2021 (memory)",
+  "sec": "Heart failure, shock and mechanical support",
+  "src": "Cardiac 15; HVAD withdrawal from memory",
+  "tag": "trial"
+ },
+ {
+  "q": "What did EXPLORER-HCM and VALOR-HCM show?",
+  "a": "- **EXPLORER-HCM** (n 251): mavacamten; primary met **37% vs 17%**\n- **VALOR-HCM** (n 112, referred for septal reduction): still eligible for SRT at 16 weeks **17.9% vs 76.8%**\n- Myosin inhibitor before septal reduction",
+  "sec": "Heart failure, shock and mechanical support",
+  "src": "ESC (Cardiac 18)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did LCSG 821 show, and why does it matter?",
+  "a": "- Limited resection vs lobectomy, T1 N0\n- **More local recurrence** after limited resection\n- Made **lobectomy the standard**",
+  "sec": "Lung cancer surgery",
+  "src": "Thoracic course day notes",
+  "tag": "trial"
+ },
+ {
+  "q": "What did JCOG0802 show at 5 and 10 years?",
+  "a": "- Segmentectomy vs lobectomy, **≤2 cm, CTR >0.5**; n 1,106\n- 5-y OS **94.3% vs 91.1%**, HR 0.663; local relapse **10.5% vs 5.4%**\n- 10 y (2025): 83.6% vs 79.8%, HR 0.864, **no longer significant**\n- Segmentectomy standard for small peripheral tumours; keep the two analyses separate",
+  "sec": "Lung cancer surgery",
+  "src": "Lancet 2022; 10-y figures from course pack",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CALGB 140503 show?",
+  "a": "- Sublobar vs lobectomy, **≤2 cm, nodes negative at surgery**; n 697\n- DFS HR **1.01** (90% CI 0.83–1.24); 5-y OS 80.3% vs 78.9%\n- FEV1 2 points better\n- Sublobar non-inferior; did **not compare wedge with segment**",
+  "sec": "Lung cancer surgery",
+  "src": "NEJM 2023 (Thoracic 6)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did JCOG0804 and JCOG1211 show for ground-glass lesions?",
+  "a": "- **JCOG0804** (n 333): wide wedge, ≤2 cm, **CTR ≤0.25**; 5-y RFS **99.7%** → wedge for GGO-dominant\n- **JCOG1211** (n 396): segmentectomy, **≤3 cm, CTR ≤0.5**; 5-y RFS **98.0%** → segmentectomy up to 3 cm if GGO-dominant",
+  "sec": "Lung cancer surgery",
+  "src": "Thoracic 2",
+  "tag": "trial"
+ },
+ {
+  "q": "What did VIOLET and RAVAL show?",
+  "a": "- **VIOLET** (2022, n 503): VATS vs open lobectomy; complications **32.8% vs 44.3%**; better physical function at 5 weeks\n- **RAVAL** (2023, 81/83): robotic vs VATS; conversion 7.4% vs 15.6% (P 0.10); blood loss 50 vs 150 mL; no clear robotic superiority",
+  "sec": "Lung cancer surgery",
+  "src": "Thoracic 16; Thoracic 9",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ACOSOG Z0030 and MEDIASTrial show about mediastinal staging?",
+  "a": "- **ACOSOG Z0030**: complete dissection vs sampling after negative sampling; no survival difference\n- **MEDIASTrial** (2023): omit confirmatory mediastinoscopy after negative EBUS; unforeseen N2 **8.8% vs 7.7%**, non-inferior → no routine mediastinoscopy after negative endosonography",
+  "sec": "Lung cancer surgery",
+  "src": "Thoracic course day notes; JCO 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "What did NLST, NELSON and PulMiCC show?",
+  "a": "- **NLST**: LDCT lung cancer mortality **−20%**\n- **NELSON**: **−24%** men, **−33%** women\n- **PulMiCC** (n 93, colorectal metastasectomy vs monitoring): 5-y survival 36.4% vs 29.6%, HR 0.93; neither shows nor excludes benefit",
+  "sec": "Lung cancer surgery",
+  "src": "Thoracic 1; Thoracic course day notes",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 816 show?",
+  "a": "- Neoadjuvant nivolumab + chemo ×3 vs chemo, IB–IIIA; n 358\n- pCR **24.0% vs 2.2%**; EFS HR 0.63\n- 5-y OS **65.4% vs 55.0%**, HR 0.72\n- Surgery reached 83.2% vs 75.4%",
+  "sec": "Systemic therapy around resection",
+  "src": "Thoracic 4; Thoracic 6",
+  "tag": "trial"
+ },
+ {
+  "q": "What did KEYNOTE-671 show, including the 5-year update?",
+  "a": "- Perioperative pembrolizumab vs placebo, II–IIIB; n 797\n- 24-m EFS **62.4% vs 40.6%**, HR 0.58\n- 5-y EFS 49.9% vs 26.5%; 5-y OS **64.6% vs 53.6%**, HR 0.74\n- Perioperative option with OS gain",
+  "sec": "Systemic therapy around resection",
+  "src": "Thoracic 16; Thoracic 4",
+  "tag": "trial"
+ },
+ {
+  "q": "What did AEGEAN and CheckMate 77T show?",
+  "a": "- **AEGEAN** (2023, n 802): perioperative durvalumab; pCR **17.2% vs 4.3%**; EFS HR 0.68\n- **CheckMate 77T** (2024, n 461): perioperative nivolumab; pCR **25.3% vs 4.7%**; 18-m EFS 70.2% vs 50.0%, HR 0.58",
+  "sec": "Systemic therapy around resection",
+  "src": "Thoracic 6; Thoracic 16",
+  "tag": "trial"
+ },
+ {
+  "q": "What did IMpower010 and PEARLS/KEYNOTE-091 show for adjuvant immunotherapy?",
+  "a": "- **IMpower010**: adjuvant atezolizumab after chemo; DFS HR **0.66** (II–IIIA, PD-L1 ≥1%); OS HR **0.43** at PD-L1 ≥50%\n- **PEARLS/KEYNOTE-091**: adjuvant pembrolizumab; DFS HR **0.76** overall",
+  "sec": "Systemic therapy around resection",
+  "src": "Thoracic 6",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ADAURA and ALINA show?",
+  "a": "- **ADAURA**: osimertinib 3 y, EGFR-mutant IB–IIIA; OS HR **0.49** (confirmed); 5-y OS 88% vs 78% not in the guideline (unconfirmed)\n- **ALINA**: alectinib vs chemo, ALK-positive; DFS HR **0.24** (confirmed)\n- Each the standard for its resected subgroup",
+  "sec": "Systemic therapy around resection",
+  "src": "ESMO 2025 NSCLC guideline, full text (Thoracic 6)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the LACE meta-analysis and Lung ART show?",
+  "a": "- **LACE** (2008): adjuvant cisplatin doublet; **5.4%** absolute 5-y OS gain → adjuvant chemo II–IIIA\n- **Lung ART** (2022): PORT in resected pN2; no DFS gain, more cardiopulmonary toxicity → **no routine PORT**",
+  "sec": "Systemic therapy around resection",
+  "src": "Thoracic 4",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PACIFIC and LAURA show in unresectable stage III NSCLC?",
+  "a": "- **PACIFIC** (n 713): durvalumab after CRT; 5-y OS **42.9% vs 33.4%**; 5-y PFS 33.1% vs 19.0%\n- **LAURA** (2024, n 216, EGFR-mutant): osimertinib after CRT; median PFS **39.1 vs 5.6 months**, HR 0.16",
+  "sec": "Systemic therapy around resection",
+  "src": "Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the pooled STARS and ROSEL analysis and revised STARS show for SABR vs surgery?",
+  "a": "- **STARS + ROSEL pooled** (2015, n 58): 3-y survival **95% vs 79%** (SABR vs surgery); underpowered, closed for poor accrual\n- **Revised STARS** (2021): single-arm SABR vs matched VATS lobectomy; 3-y survival **91% in both**; not randomised\n- **SABRTooth** (UK): randomisation not feasible",
+  "sec": "SABR against surgery",
+  "src": "Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the SORT emulated trial and Paul (BMJ 2016) show for SABR vs surgery?",
+  "a": "- **SORT** (JCO 2026, England, T1–2 N0; 2,299 SABR v 10,247 surgery): adjusted 3-y mortality **30.3% vs 21.6%** → surgery preferred if fit\n- **Paul 2016** (SEER-Medicare, ≥66): ≤2 cm no difference vs sublobar; ≤5 cm SABR mortality **HR 2.10** → favours surgery for larger tumours",
+  "sec": "SABR against surgery",
+  "src": "Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RTOG 0915 and JCOG0403 show?",
+  "a": "- **RTOG 0915** (n 94, peripheral): 34 Gy ×1 vs 48 Gy in 4; grade ≥3 toxicity **2.6% vs 11.1%**; 1-y control 97.0% vs 92.7% → single fraction for small peripheral tumours\n- **JCOG0403** (n 164, T1 N0): 3-y OS **76.5%** operable (64), **59.9%** inoperable (100)",
+  "sec": "SABR against surgery",
+  "src": "Thoracic 3; JCOG0403 checked against 2015 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MARS 2 show for mesothelioma?",
+  "a": "- Extended P/D + chemo vs chemo; n 335\n- Median survival **19.3 vs 24.8 months** (worse with surgery); RMST −1.9 months\n- Serious AEs IRR **3.6**\n- **No radical surgery** for mesothelioma",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "Lancet Respir Med 2024 (Thoracic 11)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 743 and IND.227 show, and what is their NICE status?",
+  "a": "- **CheckMate 743** (n 605): nivo + ipi vs chemo; median OS **18.1 vs 14.1 months**, HR 0.74; non-epithelioid HR **0.46**; NICE TA818 (all histologies, ECOG 0–1)\n- **IND.227** (n 440): pembro + chemo; 17.3 vs 16.1 months, HR 0.79; no NICE recommendation (TA1125 terminated)",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "Thoracic 11",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Brown 2020 and TIME2 show in pleural disease?",
+  "a": "- **Brown 2020**: conservative vs drain for PSP; stay **0.2 vs 3.0 days**; complications 8% vs 27% → conservative care for selected PSP\n- **TIME2** (2012): IPC vs talc; **fewer re-interventions** with IPC → IPC an option for MPE",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "BTS 2023 (Thoracic 11)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did ESOPEC show?",
+  "a": "- Perioperative **FLOT vs CROSS**, oesophageal adenocarcinoma; n 438\n- 3-y OS **57.4% vs 50.7%**, HR 0.70\n- FLOT for fit adenocarcinoma; **NICE kept both**",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "NEJM 2025 (Thoracic 18)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CheckMate 577 and SANO show in oesophageal cancer?",
+  "a": "- **CheckMate 577** (n 794): adjuvant nivolumab for residual disease after CRT; median DFS **22.4 vs 11.0 months**, HR 0.69; final OS HR 0.85, P 0.11 (not significant); NICE TA746\n- **SANO** (2025, n 309): active surveillance vs surgery after cCR; 2-y OS 74% vs 71%, non-inferior → selected patients in trials/expert centres",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "Thoracic 18",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RAMIE (2026) show?",
+  "a": "- Robotic vs **thoracoscopic** MIE, SCC; n 362\n- 5-y OS **69.4% vs 56.2%**, HR 0.71, non-inferior\n- Not robot vs open",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "Thoracic 18",
+  "tag": "trial"
+ },
+ {
+  "q": "What did DiPALS and Dehghan 2022 show?",
+  "a": "- **DiPALS** (n 74): NIV + diaphragm pacing vs NIV in ALS; median survival **11.0 vs 22.5 months**, HR 2.27 → no pacing in ALS\n- **Dehghan 2022** (n 207): rib fixation for flail/severe deformity; ventilator-free days 22.7 vs 20.6, P 0.09; deaths 0% vs 6% → benefit if **ventilated at randomisation**",
+  "sec": "Pleura, oesophagus and chest wall",
+  "src": "Thoracic 13; Thoracic 15",
+  "tag": "trial"
+ },
+ {
+  "q": "What did NETT show, and which patients benefit from LVRS?",
+  "a": "- LVRS vs medical, severe emphysema; n 1,218\n- Mortality equal (RR 1.01)\n- **Upper-lobe, low exercise**: RR **0.47** (benefit)\n- Non-upper-lobe, high exercise: RR **2.06** (harm)",
+  "sec": "Emphysema and transplant",
+  "src": "NEJM 2003 (Thoracic 6)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did LIBERATE show, and what anatomy do endobronchial valves need?",
+  "a": "- Gains in FEV1, 6MWT and QoL to 12 months\n- Valves need an **intact fissure** and **no collateral ventilation**",
+  "sec": "Emphysema and transplant",
+  "src": "Thoracic 14",
+  "tag": "trial"
+ },
+ {
+  "q": "What did DEVELOP-UK and NOVEL show for ex vivo lung perfusion?",
+  "a": "- **DEVELOP-UK** (53 perfused): **18 (34%)** transplanted; 12-m survival 0.67 vs 0.80, HR 1.96; ECMO 39% vs 3%\n- **NOVEL** (US, 216 perfused): 110 (50.9%) transplanted; 1-y survival 93.2% vs 96.5%",
+  "sec": "Emphysema and transplant",
+  "src": "Thoracic 14",
+  "tag": "trial"
+ },
+ {
+  "q": "What did INSPIRE show for the OCS Lung?",
+  "a": "- OCS Lung vs cold storage; n 370\n- Alive and no PGD3: **79.4% vs 70.3%**, non-inferior\n- PGD3 **17.7% vs 29.7%**",
+  "sec": "Emphysema and transplant",
+  "src": "Thoracic 14",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the DCD heart trial (Schroder 2023) and PROCEED II show?",
+  "a": "- **DCD heart** (180 transplanted): DCD on OCS vs DBD cold storage; 6-m survival **94% vs 90%**, non-inferior; moderate-severe PGD 22% vs 10% → expands the pool\n- **PROCEED II** (n 130): OCS vs cold storage, DBD; 30-day survival 94% vs 97%, non-inferior",
+  "sec": "Emphysema and transplant",
+  "src": "NEJM 2023; Lancet 2015 (Cardiac 15)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the SVR trial show, and what did SVR III find at 12 years?",
+  "a": "- **SVR** (2010, n 549): RV–PA shunt vs BT shunt at Norwood; 1-y transplant-free survival **74% vs 64%** (p 0.01)\n- **SVR III** (2023): 59% vs 54%, NS; PLE 5% vs 2%\n- Early advantage for RV–PA shunt, no late difference",
+  "sec": "Congenital",
+  "src": "Congenital 1",
+  "tag": "trial"
+ },
+ {
+  "q": "What did STRESS, NITRIC and TRICC show in paediatric bypass?",
+  "a": "- **STRESS** (n 1,200): methylprednisolone 30 mg/kg in prime; OR 0.86, NS → no routine steroid in infants\n- **NITRIC** (n 1,371): NO 20 ppm into oxygenator, <2 y; ventilator-free days 26.6 vs 26.4 → no benefit\n- **TRICC** (n 220): T3 after infant bypass; no difference",
+  "sec": "Congenital",
+  "src": "Congenital 1",
+  "tag": "trial"
+ },
+ {
+  "q": "What did FUEL and the JACC 2022 Ross study show?",
+  "a": "- **FUEL** (2020): udenafil after Fontan; peak VO₂ +2.8% vs −0.2% (p 0.071), not significant\n- **Ross vs prosthesis** (propensity-matched, 18–50, 434/group): 15-y survival **93.1%** after Ross → Ross in young adults in expert centres",
+  "sec": "Congenital",
+  "src": "Congenital 1",
+  "tag": "trial"
+ },
+ {
+  "q": "What did SIRS and DECS show for steroids in cardiac surgery?",
+  "a": "- **SIRS** (n 7,507): methylprednisolone; death or major morbidity 24% both (RR 1.03); more myocardial injury 13% vs 11%\n- **DECS** (n 4,494): dexamethasone 1 mg/kg; 7.0% vs 8.5%, RR 0.83, NS\n- **No routine steroid**",
+  "sec": "Bypass and critical care",
+  "src": "CPB 2024 (Cardiac 14)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did TITRe2 and TRICS III show about transfusion thresholds?",
+  "a": "- **TITRe2**: Hb <90 vs <75 g/L; 90-day mortality **2.6% vs 4.2%** (higher with restrictive); criticised\n- **TRICS III**: <95 vs <75 g/L; restrictive non-inferior (OR 0.90); transfusion 72.6% vs 52.3%\n- Restrictive trigger acceptable",
+  "sec": "Bypass and critical care",
+  "src": "PBM 2024 (Cardiac 17)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PrevAKI and STARRT-AKI show?",
+  "a": "- **PrevAKI** (2017, n 276, high biomarker): KDIGO bundle; AKI **55.1% vs 71.7%** (OR 0.48) → bundle in high-risk\n- **STARRT-AKI** (n 2,927): early vs standard RRT; 90-day death 43.9% vs 43.7% → **no early RRT**",
+  "sec": "Bypass and critical care",
+  "src": "Cardiac 17",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MECANO show about ventilation on bypass?",
+  "a": "- Low tidal ventilation vs none on CPB; n 1,501\n- Composite **15% vs 18%**, OR 0.80, NS\n- No clear lung benefit",
+  "sec": "Bypass and critical care",
+  "src": "CPB 2024 (Cardiac 14)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CESAR and EOLIA show for ECMO in severe ARDS?",
+  "a": "- **CESAR** (>100 hospitals): ECMO referral vs conventional; 6-m survival **63% vs 47%** → refer to ECMO centre\n- **EOLIA** (2018): 60-day mortality **35% vs 46%**, NS; 35/125 controls crossed over",
+  "sec": "Bypass and critical care",
+  "src": "TSRA ch. 123 (Cardiac 15)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the ESMO 2026 gastro-oesophageal guideline add about the oesophageal MATTERHORN trial?",
+  "a": "- Not the mitral MATTERHORN trial of the same name\n- Durvalumab + perioperative FLOT vs FLOT: 2-y EFS **67.4% vs 58.5%**, HR 0.71; pCR 19.2% vs 7.2%; OS HR 0.78\n- ESMO 2026 prefers durvalumab + FLOT where available [I, A]",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "OncoDaily secondary summary only; Ann Oncol paper not opened; levels to check",
+  "tag": "guideline"
+ }
+]

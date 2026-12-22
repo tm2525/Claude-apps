@@ -1,0 +1,492 @@
+[
+ {
+  "q": "Who is eligible for SABR for early lung cancer?",
+  "a": "- Stage I to IIA (**T1a-T2b N0 M0**), tumour **5 cm or less**\n- Medically inoperable or declines surgery\n- **No lower limit of lung function**; must lie flat and still; motion manageable on 4D-CT\n- Tissue preferred; without it, most MDTs want a growing, PET-avid lesion with high Herder probability\n- Main relative contraindication: **interstitial lung disease** (severe or fatal pneumonitis)",
+  "sec": "SABR",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "decision"
+ },
+ {
+  "q": "What SABR schedules are used by tumour location (UK SABR Consortium)?",
+  "a": "- Peripheral standard: **54 Gy in 3** (BED 151)\n- Near chest wall: **55 Gy in 5** (BED 116)\n- Central (within **2 cm of proximal bronchial tree**): **60 Gy in 8** (BED 105)\n- Small peripheral (≤2 cm, >1 cm from chest wall, outside no-fly zone): **30-34 Gy single fraction** in experienced centres\n- Ultracentral: usually not SABR",
+  "sec": "SABR",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "number"
+ },
+ {
+  "q": "What BED target is used for SABR, and where does the no-fly zone come from?",
+  "a": "- Target BED (α/β 10) **100 Gy or more**: local control around **90%**\n- No-fly zone from the **Indiana phase II** trial: severe toxicity at 2 years **46% central vs 17% peripheral** with 3 fractions\n- Ultracentral treatment caused **fatal haemorrhage** (HILUS)",
+  "sec": "SABR",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "number"
+ },
+ {
+  "q": "What did RTOG 0236 show, and why does SABR fail regionally?",
+  "a": "- 55 evaluable medically inoperable patients; 3-year primary tumour control **97.6%**, tumour and lobe **90.6%**, survival **55.8%**\n- Local control about 90% at 3 years overall\n- Failures are regional and distant: **no pathological nodal staging**; occult N1/N2 in roughly **10-15%** of clinical stage I",
+  "sec": "SABR",
+  "src": "Thoracic 3; RTOG 0236 checked 3 Dec 2026 vs Timmerman JAMA 2010 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What toxicities follow SABR, and how do you read follow-up imaging?",
+  "a": "- Fatigue; pneumonitis (grade 2+ about **10%**); rib fracture and chest wall pain (peripheral); airway stenosis and haemorrhage (central); brachial plexopathy (apex)\n- Fibrosis evolves for **1-2 years**\n- Recurrence: enlargement **after 12 months**, bulging margin, loss of air bronchograms; PET helps after 6 months\n- Salvage surgery is feasible",
+  "sec": "SABR",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "complication"
+ },
+ {
+  "q": "What trials compare SABR with surgery, and what did SABR-COMET show?",
+  "a": "- STARS/ROSEL pooled (2015): 3-yr OS 95% vs 79%; 58 pts, both closed for poor accrual\n- Revised STARS (2021): 91% both, single-arm with matched comparator\n- SABRTooth (UK): randomisation **not feasible**\n- Registries favour surgery (confounded); VALOR, STABLE-MATES ongoing\n- SABR-COMET (oligomets, phase II, 99 pts): 5-yr OS **42.3% vs 17.7%**",
+  "sec": "SABR",
+  "src": "Thoracic 3; SABR-COMET checked 3 Dec 2026 vs Palma JCO 2020 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the MDT position on SABR vs surgery for stage I NSCLC?",
+  "a": "- **Surgery** remains standard for fit patients: it **stages the nodes** and has mature long-term data\n- **SABR** is standard for the unfit\n- A choice for the **borderline** patient\n- No trial has settled SABR vs surgery in operable patients",
+  "sec": "SABR",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is ultracentral lung cancer usually not treated with SABR, and what is used instead?",
+  "a": "- Ultracentral = **abutting trachea, main bronchus or oesophagus**\n- SABR there caused **fatal haemorrhage** (HILUS, about 15%)\n- Use **hypofractionated or conventional** radiotherapy instead",
+  "sec": "SABR",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is a gray, and how is BED for tumour calculated?",
+  "a": "- Gray = absorbed dose, **one joule per kilogram**\n- Fraction = one treatment session\n- **BED = total dose x (1 + dose per fraction / 10)**",
+  "sec": "Gray and fractions",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What BEDs do common lung radiotherapy schedules give?",
+  "a": "- 60 Gy in 30 (2 Gy): **72**\n- 55 Gy in 20 (2.75 Gy): **70**\n- 60 Gy in 8 (7.5 Gy): **105**\n- 55 Gy in 5 (11 Gy): **116**\n- 54 Gy in 3 (18 Gy): **151**\nSABR: lower total dose, about **twice the biological effect**; safe because of steep dose fall-off",
+  "sec": "Gray and fractions",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "number"
+ },
+ {
+  "q": "How is SABR planned, and what are the dose-limiting structures?",
+  "a": "- **4D-CT**, margin about **5 mm** on the motion envelope\n- **Alternate-day** fractions with image guidance\n- Limiting structures: chest wall and ribs, proximal airways, oesophagus, heart and great vessels, brachial plexus, spinal cord, lung volume receiving **20 Gy**",
+  "sec": "Gray and fractions",
+  "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did RTOG 0915 show (single vs multiple fraction SABR)?",
+  "a": "- **34 Gy in 1 vs 48 Gy in 4**; 94 patients, peripheral T1-T2 N0\n- 1-year tumour control 97.0% vs 92.7%\n- 5-year primary failure 10.6% vs 6.8%\n- Grade 3+ toxicity **2.6% vs 11.1%**\n- 5-year survival 29.6% vs 41.1%",
+  "sec": "Single fraction or several",
+  "src": "Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Roswell Park/Cleveland and SAFRON II trials show, and what is the overall lesson on fractionation?",
+  "a": "- Roswell/Cleveland: 30 Gy in 1 vs 60 Gy in 3, 98 pts: equivalent survival and toxicity\n- SAFRON II (lung oligomets, 90 pts): 28 Gy in 1 vs 48 Gy in 4; grade 3+ toxicity 5% vs 3%; 1-yr local failure-free 93% vs 95%\n- All phase II with toxicity endpoints; **none proves equivalent control or survival**\n- No trial compares 3, 5 and 8 fractions: **fraction number is a safety choice by location**",
+  "sec": "Single fraction or several",
+  "src": "Thoracic 3; SAFRON II checked 25 Nov 2026 vs Siva JAMA Oncol 2021",
+  "tag": "trial"
+ },
+ {
+  "q": "Which single-arm trials underpin each SABR fractionation by location?",
+  "a": "- RTOG 0236 and 0618: **54 Gy in 3**, peripheral\n- RTOG 0813: **5 fractions**, central\n- LungTech: **60 Gy in 8**, central\n- HILUS: ultracentral; fatal bleeding about **15%**",
+  "sec": "Single fraction or several",
+  "src": "Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MISSILE-NSCLC show, and what does it mean for SABR follow-up?",
+  "a": "- Single-arm phase II, one centre; operable stage I; **SABR then resection at 10 weeks**\n- 40 enrolled, 35 evaluable: pCR **60%** (95% CI 44-76%), lower than hypothesised; no perioperative deaths\n- Long-term: complete and major response 60% and 63%; related grade 3+ events 16.7%\n- Imaging **overstates sterilisation**: follow closely; surgery after SABR is safe (supports salvage)",
+  "sec": "MISSILE-NSCLC: SABR then surgery",
+  "src": "Palma, Louie, JAMA Oncol 2019 (Thoracic 3)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the limits of MISSILE-NSCLC?",
+  "a": "- **Small**, single centre\n- **One time point** (resection at 10 weeks)\n- Standard staining may **misjudge viability**",
+  "sec": "MISSILE-NSCLC: SABR then surgery",
+  "src": "Palma, Louie JAMA Oncol 2019",
+  "tag": "viva"
+ },
+ {
+  "q": "Compare surgery and SABR for stage I NSCLC on control, nodes, burden and adjuvant therapy.",
+  "a": "- Local control: surgery highest; SABR about 90% on imaging, **40% residual tumour** at 10 weeks (MISSILE)\n- Nodes: surgery stages and upstages **10-15%**; SABR none\n- Burden: admission, **1-2%** lobectomy mortality vs outpatient\n- Late: lung function loss vs pneumonitis, rib fracture, airway toxicity\n- Adjuvant: guided by pathology vs limited by tissue\n- Fit: surgery; unfit/declines: SABR; borderline: sublobar or SABR",
+  "sec": "SABR or surgery: the summary",
+  "src": "Thoracic 3 summary",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the STARS and ROSEL pooled analysis show?",
+  "a": "- Two phase III trials of SABR vs lobectomy in operable **T1-2a (<4 cm) N0**; both closed early, pooled\n- **58 patients** (31 SABR, 27 surgery)\n- 3-yr OS **95% vs 79%** (HR 0.14, 0.017-1.190; log-rank p 0.037)\n- 3-yr RFS 86% vs 80% (NS)\n- Grade 3-4 events 10% vs **44%**; treatment death 0 vs 1",
+  "sec": "STARS and ROSEL pooled analysis",
+  "src": "Chang, Lancet Oncol 2015 (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why can the STARS and ROSEL pooled analysis not settle SABR vs surgery?",
+  "a": "- 58 patients vs planned **well over 1,000**; only **seven deaths**\n- HR CI **crosses 1** despite the log-rank p\n- Protocols differed; ROSEL allowed entry **without pathology**\n- Surgery mostly open: **4%** mortality, 44% morbidity\n- Nodal recurrence **four times** commoner after SABR\n- RFS equal: survival gap reflects non-cancer deaths in a tiny surgical arm",
+  "sec": "STARS and ROSEL pooled analysis",
+  "src": "Chang, Lancet Oncol 2015; Thoracic 3 reading",
+  "tag": "viva"
+ },
+ {
+  "q": "What was the design of the revised STARS study?",
+  "a": "- **Single-arm**, MD Anderson; **80 operable** patients, NSCLC **3 cm or less**, N0 M0\n- SABR 54 Gy in 3 (peripheral); 50 Gy in 4 with boost to 60 Gy (central); ultracentral excluded\n- Propensity-matched 1:1 with 80 of 352 VATS lobectomy + MLND\n- Median follow-up 5.1 years; non-inferiority margin **12 points** (met)",
+  "sec": "Revised STARS",
+  "src": "Chang, Lancet Oncol 2021 (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the survival and recurrence results of revised STARS at five years?",
+  "a": "- 3-yr OS **91% vs 91%**; 5-yr OS 87% vs 84% (HR 0.86)\n- 5-yr PFS 77% vs 80%\n- Local recurrence 6.3% vs 1.3%\n- **Regional nodal 12.5% vs 2.7%** (p 0.02)\n- Any recurrence **17.6% vs 8.0%** (p 0.051)\n- Occult nodal disease at surgery **10%**",
+  "sec": "Revised STARS",
+  "src": "Chang, Lancet Oncol 2021 (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the limits of revised STARS?",
+  "a": "- **Not randomised**; unmeasured confounding\n- Different imaging follow-up\n- EBUS in **over 90%** of SABR vs about **60%** of surgical patients\n- One expert centre; not above 3 cm or ultracentral\n- Supports SABR as an option for a small, well-staged tumour, **not an equivalent standard**",
+  "sec": "Revised STARS",
+  "src": "Chang, Lancet Oncol 2021",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the excess recurrence after SABR in revised STARS tell you?",
+  "a": "- Twice as many recurrences overall and nearly **five times the nodal rate**\n- Matches the **10% occult nodal disease** found at surgery\n- The cost of not staging the nodes",
+  "sec": "Revised STARS",
+  "src": "Chang, Lancet Oncol 2021",
+  "tag": "viva"
+ },
+ {
+  "q": "What did Paul et al. (BMJ 2016, SEER-Medicare) find on SABR vs surgery?",
+  "a": "- Age 66+, 2007-2012, mean 76, propensity matched\n- Tumours **2 cm or less**: SABR vs thoracoscopic sublobar, **no significant difference** in cancer-specific survival (82.6% vs 86.4%; 201 pairs)\n- Tumours **5 cm or less**: thoracoscopic resection better, SABR HR **2.10** (643 pairs)\n- 'Surgery better' holds for the larger-tumour analysis only",
+  "sec": "Population studies: SABR against surgery",
+  "src": "Paul, BMJ 2016 (Thoracic 3)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the SORT study show, and why is it relevant to UK practice?",
+  "a": "- English cancer registry, T1-2 N0 M0, 2015-2020; **2,299 SABR vs 10,247 surgery**; emulated target trial\n- Adjusted 3-yr all-cause mortality **30.3% vs 21.6%**; gap narrowed at 80+\n- First target-trial emulation, English data: most relevant to UK\n- Cannot remove confounding (frailty partly captured)\n- Authors: surgery should remain preferred",
+  "sec": "Population studies: SABR against surgery",
+  "src": "Kagenaar, J Clin Oncol 2026 (SORT), via Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "How do you reconcile revised STARS with the population studies of SABR vs surgery?",
+  "a": "- In selected, well-staged patients at an expert centre, SABR survival **can match** surgery\n- At population level, surgery is associated with **better survival**\n- **Nodal recurrence consistently higher** after SABR",
+  "sec": "Population studies: SABR against surgery",
+  "src": "Thoracic 3 reading of Paul 2016, SORT and revised STARS",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the standard treatment for unresectable stage III NSCLC in a fit patient?",
+  "a": "- Radical thoracic RT with **concurrent platinum doublet** (chemotherapy as radiosensitiser)\n- Dose **60-66 Gy in 30-33 fractions**, 2 Gy/fraction, about **6 weeks**\n- Then **1 year of consolidation durvalumab**, or **osimertinib** if EGFR-mutant",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Thoracic 3, session teaching; NICE NG122",
+  "tag": "decision"
+ },
+ {
+  "q": "What did RTOG 0617 show about radiotherapy dose in stage III NSCLC?",
+  "a": "- **60 vs 74 Gy** with concurrent carboplatin-paclitaxel; 496 patients\n- Higher dose gave **worse survival**: median about **8 months longer with 60 Gy**\n- ESMO 2025: doses over 60 Gy in 30 give no gain and may harm, more deaths partly **cardiac**",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Thoracic 3; checked 25 Nov 2026 vs Bradley Lancet Oncol 2015 report; ESMO 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Aupérin 2010 meta-analysis show for concurrent vs sequential chemoradiotherapy?",
+  "a": "- 6 trials, **1,205** patients; HR **0.84**\n- Survival **5.7%** better at 3 years, **4.5%** at 5 years with concurrent\n- Grade 3-4 oesophagitis **18% vs 4%**",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Thoracic 3; checked 25 Nov 2026 vs Aupérin JCO 2010 abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "Which chemotherapy doublets are used with concurrent radiotherapy in stage III NSCLC?",
+  "a": "- ESMO 2025 (I, A): platinum doublet **2-3 cycles**\n- **Cisplatin-etoposide** or **carboplatin-paclitaxel** (any histology)\n- **Cisplatin-pemetrexed** for non-squamous\n- Cisplatin-vinorelbine is in the notes from memory only; no source read names it",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "ESMO 2025 (checked 24 Nov 2026); vinorelbine from memory, unconfirmed",
+  "tag": "drug"
+ },
+ {
+  "q": "What if a stage III patient is not fit for concurrent chemoradiotherapy, and who counts as fit?",
+  "a": "- Not fit: **sequential** CRT or RT alone (ESMO I, A); UK often **55 Gy in 20** over 4 weeks (NICE NG122 radical schedule)\n- Fit (RCR 2020): **PS 0-1** (4.4); do not exclude on PFTs alone (1.5); sequential if organ-at-risk doses unacceptable (4.6)\n- NICE: lung volumes and transfer factor before radical RT",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "ESMO 2025; NICE NG122 (checked 3 Dec 2026); RCR 2020 statements",
+  "tag": "decision"
+ },
+ {
+  "q": "What did PACIFIC and LAURA show after chemoradiotherapy?",
+  "a": "- **PACIFIC**: 713 pts, durvalumab 2-weekly up to **12 months** vs placebo (2:1); 5-yr OS **42.9% vs 33.4%** (HR 0.68); 5-yr PFS 33.1% vs 19.0%\n- **LAURA** (NEJM 2024): 216 EGFR ex19del/L858R; osimertinib vs placebo; median PFS **39.1 vs 5.6 months** (HR 0.16); OS trend 58.8 vs 54.0 with crossover",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "PACIFIC and LAURA (confirmed 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "When should durvalumab start after chemoradiotherapy, and who should not get it?",
+  "a": "- Start **within 6 weeks** of finishing RT, after CT showing no progression and no significant pneumonitis\n- Not for **EGFR-mutant** disease when osimertinib available (PACIFIC benefit unclear)\n- NICE: only **PD-L1 1% or more** after concurrent CRT",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Thoracic 3; NICE NG122 1.6.18 / TA798 (checked 25 Nov 2026); ESMO 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the design and PFS results of the PACIFIC primary report?",
+  "a": "- Double-blind phase III, 235 centres; **713** randomised 2:1\n- No progression after **≥2 cycles** platinum concurrent with RT; any PD-L1\n- Durvalumab **10 mg/kg every 2 weeks** up to 12 months, started **1-42 days** after CRT\n- Median PFS **16.8 vs 5.6 months** (HR 0.52); 12-month 55.9% vs 35.3%\n- Response 28.4% vs 16.0%; OS HR 0.68 (2018)",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Antonia NEJM 2017 (via contemporaneous reports)",
+  "tag": "trial"
+ },
+ {
+  "q": "What PACIFIC points are usually raised in a viva (PD-L1, pneumonitis, timing)?",
+  "a": "- Post hoc (EMA request): **no survival benefit with PD-L1 <1%**: hence UK/European PD-L1 condition (TA798)\n- Pneumonitis any grade **33.9% vs 24.8%**; grade 3-4 **3.4% vs 2.6%**\n- 'Better if started within 14 days': **unconfirmed**; a VA study of 728 found no association\n- Only fittest patients enrolled (completed concurrent CRT)",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "PACIFIC Table 3 (corrected 25 Nov 2026); NICE TA798; Bryant 2022 abstract; 14-day point unconfirmed",
+  "tag": "viva"
+ },
+ {
+  "q": "What does PACIFIC not tell you about the stage III population?",
+  "a": "- Enrolled only patients who **completed concurrent CRT** without progression, with good PS\n- So it describes the **fittest part** of the stage III population\n- Benefit seen across prespecified subgroups in the first report",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Antonia NEJM 2017; Thoracic 3",
+  "tag": "viva"
+ },
+ {
+  "q": "What did PACIFIC-6 show about durvalumab after sequential chemoradiotherapy?",
+  "a": "- Single-arm phase II, **117** patients; durvalumab **1,500 mg 4-weekly up to 24 months**\n- Median age 68; comorbidity 98%\n- Grade 3-4 related AEs **6.0%**; pneumonitis 17.1% (grade 3-4 1.7%, one death); ~27% stopped for AEs\n- Median OS **39.0 months**; 3-yr OS 56.5%; median PFS 13.1 months\n- No control arm: hypothesis-generating; PACIFIC-5 pending",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Garassino, ESMO Open 2025 (PACIFIC-6 final analysis)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did durvalumab dosing and PD-L1 results differ in PACIFIC-6 vs PACIFIC?",
+  "a": "- PACIFIC-6: **1,500 mg every 4 weeks up to 24 months**; PACIFIC: 10 mg/kg every 2 weeks up to 12 months\n- PACIFIC-6 3-yr OS **61.9%** with PD-L1 ≥1% vs **47.8%** <1% (exploratory, small)\n- Stopping for AEs ~27% (15.4% in PACIFIC)\n- MDT: unfit for concurrent CRT does not exclude consolidation IO, subject to funding",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Garassino ESMO Open 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What radiotherapy toxicities does the surgeon see after chemoradiotherapy, and what about salvage resection?",
+  "a": "- **Oesophagitis** weeks 3-6; **radiation pneumonitis** 1-6 months; later fibrosis, cardiac effects\n- Durvalumab immune pneumonitis overlaps radiation pneumonitis\n- Salvage resection possible for isolated local persistence or relapse: expect fibrosis, **higher bronchial stump risk**, need for **stump coverage**",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Thoracic 3",
+  "tag": "complication"
+ },
+ {
+  "q": "What makes stage III NSCLC unresectable in practice, and when is surgery discussed?",
+  "a": "- Unresectable: **bulky or multistation N2**, **N3**, or **T4** invading structures that cannot be cleared\n- Surgery discussed for **single-station, non-bulky N2** found before treatment\n- Resectable stage III: neoadjuvant/perioperative chemo-immunotherapy and surgery\n- Choose pathway at the MDT **before treatment**: not interchangeable once begun",
+  "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "src": "Thoracic 3",
+  "tag": "decision"
+ },
+ {
+  "q": "What are VALOR and STABLE-MATES, and have they reported?",
+  "a": "- **VALOR** (VA): stage I ≤5 cm, fit for anatomical resection; lobectomy/segmentectomy (no wedge) vs SABR; primary OS; **670** planned; completion est. **2032**\n- **STABLE-MATES**: peripheral ≤4 cm, high risk for lobectomy; **sublobar** vs SABR 54 Gy/3; primary 3-yr OS; 272 planned; est. 2028\n- **Neither has reported**: randomised evidence remains STARS/ROSEL pooled (58)",
+  "sec": "SABR against surgery: status of the randomised trials and the 10-year revised STARS data",
+  "src": "ClinicalTrials.gov NCT02984761 and NCT02468024 (read 21 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What were the 10-year results of revised STARS (ASTRO 2025)?",
+  "a": "- 10-yr OS **69% vs 66%** (HR 0.77, p 0.417); 7-yr 81% vs 70%\n- 10-yr cancer-specific 92% vs 89%\n- 10-yr RFS **57% vs 65%** (numerically lower after SABR)\n- Short-term moderate/severe complications **1% vs 50%**\n- Median follow-up 8.3 years; NI margin HR 1.965 reported met",
+  "sec": "SABR against surgery: status of the randomised trials and the 10-year revised STARS data",
+  "src": "Kleber, ASTRO 2025 abstract 268 (conference abstract, no paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the limits of the 10-year revised STARS data?",
+  "a": "- EBUS in **100% of SABR vs 25%** of surgical patients\n- At surgery 11% occult nodal disease, 14% adjuvant therapy\n- Not randomised; one centre; matched controls; small; ≤3 cm only\n- **Conference abstract**, not peer-reviewed\n- Conclusion: SABR an option for operable stage I after MDT, **not a replacement**",
+  "sec": "SABR against surgery: status of the randomised trials and the 10-year revised STARS data",
+  "src": "Kleber, ASTRO 2025 abstract 268",
+  "tag": "viva"
+ },
+ {
+  "q": "What does ESMO 2025 recommend on SBRT for stage I NSCLC?",
+  "a": "- SBRT non-surgical treatment of choice: **II, A**\n- Severe COPD, elderly or frail: III, A\n- Selected interstitial fibrosis after MDT: **III, B**\n- Central/ultracentral: more fractionated schedules (II, A)\n- Salvage surgery after SBRT on same indications as primary: IV, B\n- Local control **90%+** with **<5%** grade 3-5 toxicity (beat conventional RT: CHISEL, SPACE)",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 say about surgery after SBRT and alternatives for patients who decline surgery?",
+  "a": "- Surgery is an option for **local recurrence or a new primary** after SBRT in an operable patient\n- Alternative to SBRT for those unwilling or high risk: **hypofractionated high-dose radiotherapy**\n- ESMO cites the pooled STARS/ROSEL analysis (SBRT better OS than lobectomy) and calls revised STARS comparable to VATS",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 recommend on postoperative radiotherapy (PORT)?",
+  "a": "- **No PORT after R0**, even with extracapsular spread if margins clear: **I, D**\n- PORT **60 Gy in 30** may be given after **R1**, after MDT: III, C\n- MDT sets order of PORT and adjuvant systemic therapy: III, A",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did Lung ART show?",
+  "a": "- **501** completely resected, proven **N2**; PORT 54 Gy in 27-30\n- 3-yr DFS **47% vs 44%**; median DFS 30.5 vs 22.8 months (HR 0.86, p 0.18, NS)\n- Mediastinal relapse **14% vs 28%**\n- Grade 3-4 pneumonitis 5% vs <1%; late cardiopulmonary toxicity **11% vs 5%**\n- **3 treatment deaths** in PORT arm; PORT-C similar",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 summary of Lung ART",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the problem with extracapsular invasion data in Lung ART?",
+  "a": "- Extracapsular invasion allowed if margins negative\n- But **inconsistently reported** and **missing in a third** of patients\n- PORT after incomplete resection following neoadjuvant chemo-IO: **unknown**",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What evidence supports PORT after R1 resection?",
+  "a": "- **No randomised trial**\n- NCDB (3,395, stage II-III, positive margin): 5-yr OS **32.4% vs 23.7%** (HR 0.80); mostly 60 Gy in 30\n- Second cohort (277, R1/R2): timing of chemotherapy vs PORT did not affect survival\n- Both predate immunotherapy; role after neoadjuvant chemo-IO unknown",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025; Wang JCO 2015 (NCDB)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are ESMO 2025 recommendations for chemoradiotherapy in unresectable stage III?",
+  "a": "- Concurrent CRT for IIIA-IIIC judged unresectable by MDT: **I, A**\n- **60 Gy** once-daily fractions: I, A\n- Not fit for concurrent: sequential CRT or RT alone: I, A\n- Before CRT: stop smoking, diet and exercise advice\n- Unsuitable for radical RT: treat by metastatic guidelines",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are ESMO 2025 recommendations for consolidation after CRT in unresectable stage III?",
+  "a": "- Osimertinib after concurrent or sequential CRT, EGFR-mutant, no progression: **I, A** (MCBS 4)\n- Durvalumab 1 year, within **42 days**, after **concurrent** CRT, EGFR wild type: **I, A**; EMA for PD-L1 ≥1%\n- Durvalumab after **sequential** CRT: **III, B**; EMA approved, not FDA",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESMO 2025 say about immunotherapy during CRT and durvalumab in EGFR/ALK disease?",
+  "a": "- IO **during** CRT (PACIFIC-2, CheckMate 73L): no gain, more toxicity\n- EGFR/ALK in PACIFIC: no benefit (PFS HR 0.91; OS HR 1.02)\n- TKIs after IO: more severe immune toxicity; ESMO consensus: **avoid durvalumab after CRT in EGFR-mutant**\n- No gain from adding surgery to concurrent CRT, induction/consolidation chemo, or >60 Gy",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What toxicity rates does ESMO give for modern concurrent CRT, and what did LAURA and GEMSTONE-301 add?",
+  "a": "- Concurrent CRT: about **8%** temporary grade 3 oesophagitis, **5%** high-grade pneumonitis\n- LAURA: PFS HR **0.16**, fewer brain mets; pneumonitis ~10% more with osimertinib; OS immature\n- PACIFIC (ESMO): median PFS 16.9 vs 5.6 (HR 0.55)\n- GEMSTONE-301: sugemalimab after concurrent or sequential CRT, PFS HR **0.64**",
+  "sec": "ESMO 2025: SBRT, postoperative radiotherapy and unresectable stage III NSCLC",
+  "src": "ESMO 2025 early and locally advanced NSCLC guideline (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the ST4 course stress on SABR vs surgery?",
+  "a": "- Surgery removes the tumour **and its lymphatic pathways**; SABR rarely treats lymphatics\n- Patients bring their own bias; **SABRTooth**: randomising higher-risk patients not feasible in the NHS (many randomised to surgery chose SABR)\n- NICE and evidence support **surgery first-line** for fit T1-2 N0 M0; respect social circumstances; SABR excellent for early disease",
+  "sec": "SABR or surgery: the ST4 course's evidence slides checked",
+  "src": "SCTS ST4 course slides 101-107; Kagenaar JCO 2026 via ASCO Post",
+  "tag": "viva"
+ },
+ {
+  "q": "Which STARS/ROSEL slide claims were and were not confirmed?",
+  "a": "- 6 of 27 surgical deaths: number agrees; **intraoperative death not confirmed**\n- STARS powered for **420**: agrees\n- ROSEL needed 960: **not confirmed** (NI limit HR 1.35)\n- 'Higher-than-expected hazard' quote not found; Meyers: surgical mortality 2-4 times expected\n- VATS wedge 0.1%, lobectomy 0.37% mortality: not confirmed",
+  "sec": "SABR or surgery: the ST4 course's evidence slides checked",
+  "src": "Course slides vs Nieder 2015, Meyers 2015 editorials",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the ST4 course slide say about Paul BMJ 2016, and what is the caveat?",
+  "a": "- Slide: about 5,000 patients, propensity matched; thoracoscopic resection may give better cancer-specific survival, especially larger tumours\n- Source: 643 pairs ≤5 cm, SABR HR **2.10**; **no significant difference at ≤2 cm**\n- Verdict: agrees, with the **size caveat**",
+  "sec": "SABR or surgery: the ST4 course's evidence slides checked",
+  "src": "Course slides vs Paul BMJ 2016",
+  "tag": "trial"
+ },
+ {
+  "q": "What additional SORT figures were checked from the course?",
+  "a": "- 3-yr all-cause mortality 30.3% vs 21.6% (difference **8.8**, p 0.02)\n- 3-yr **lung cancer mortality 20.6% vs 14.5%**, **not significant** (p 0.07)\n- 2-yr all-cause 21.1% vs 13.7% (p 0.02); 1-yr NS\n- Age gradient: **10.9** points at 18-69, 8.4 at 70-79, **4.3 at 80+** (NS)\n- 90-day readmission 23.3% vs 30.2%",
+  "sec": "SABR or surgery: the ST4 course's evidence slides checked",
+  "src": "ASCO Post report of Kagenaar JCO 2026; SORT protocol BMJ Open 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What method did SORT use, and what was wrong with the slide's description of revised STARS?",
+  "a": "- SORT: instrumental variable (network share of SABR in previous 6 months) within a **target-trial emulation**\n- Revised STARS slide said 'T1a': actually tumours **3 cm or less (T1a-T1c)**\n- 'EBUS negative proved': EBUS >90% (2021) / 100% (10-yr) SABR vs 25-60% surgery - **staging imbalance favours SABR**",
+  "sec": "SABR or surgery: the ST4 course's evidence slides checked",
+  "src": "Course slides 105-106 vs SORT protocol and revised STARS",
+  "tag": "viva"
+ },
+ {
+  "q": "Who should be considered for definitive chemoradiotherapy according to the ST4 course?",
+  "a": "- Unresectable stage III, fit for concurrent treatment\n- Also **operable-stage disease in patients unfit** for the surgery it needs\n- 'Surgically unfit does not make you unresectable or untreatable'; **age alone not a contraindication** (case 15, 89-year-old)\n- Resectable N1 without histology: CRT is one of four options, after neoadjuvant/perioperative chemo-IO (preferred)",
+  "sec": "ST4 course slides: definitive chemoradiotherapy (course emphasis)",
+  "src": "ST4 course slides 155-162; NICE TA798 (read 29 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "Under what conditions does NICE TA798 fund durvalumab after chemoradiotherapy?",
+  "a": "- Only after **concurrent** platinum-based CRT; **not after sequential**\n- With PD-L1 on **at least 1%** of cells and no progression\n- PACIFIC-6 suggests tolerable after sequential, but TA798 does not cover it\n- Course: 'immunotherapy only allowed in the concurrent approach'",
+  "sec": "ST4 course slides: definitive chemoradiotherapy (course emphasis)",
+  "src": "NICE TA798 (read 29 Nov 2026); PACIFIC-6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What were the course's three rules on resection margins and PORT?",
+  "a": "- **Aim for R0**: R1/R2 closes options in the immunotherapy era\n- **R1**: targeted radiotherapy; **R2**: no evidence of PORT benefit, treat with **chemoradiotherapy** (as taught; ESMO does not grade R2 separately)\n- **No routine PORT for N2** (ESMO I, D after R0)\n- NICE gives no PORT guidance; ESMO covers R1; re-resection preferred in stage I-II",
+  "sec": "Course teaching: the chemoradiotherapy pathway, radiotherapy after R1 resection, and Lung ART",
+  "src": "ST4 course slides 287, 306-308; ESMO 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How is stage III NSCLC subdivided in the 8th edition (all M0)?",
+  "a": "- **IIIA**: T1-2 N2; T3 N1; T4 N0-1\n- **IIIB**: T1-2 N3; T3 N2; T4 N2\n- **IIIC**: T3 N3; T4 N3\n- Up to half of NSCLC presents as stage III; 5-yr survival **12-41%**",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "classification"
+ },
+ {
+  "q": "What staging principles apply to locally advanced NSCLC (TSRA)?",
+  "a": "- PET-CT commonest; look at the **adrenals**\n- MRI for tumours near spine, vessels or brachial plexus\n- Pathological mediastinal staging whenever nodes suspected: negative PET or normal nodes **do not replace it**\n- PET-positive nodes must be biopsied (inflammation, granuloma, sarcoid)\n- Brain MRI and PET-CT to exclude stage IV",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "decision"
+ },
+ {
+  "q": "Which nodal stations are reached by EBUS, mediastinoscopy, Chamberlain and EUS?",
+  "a": "- **EBUS-TBNA** (preferred): 2, 3, 4, 7, 10, 11\n- **Mediastinoscopy**: 2, 4, 7 (larger samples; EBUS non-diagnostic despite suspicion)\n- **Chamberlain**: **5 and 6** (LUL tumours)\n- **EUS**: best for **8 and 9**; helps deep 7\n- VATS: whole hemithorax, needs one-lung ventilation",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does TSRA say about resectability in stage III NSCLC?",
+  "a": "- T4 N0-1: resection considered\n- Central PA, aorta or atrial involvement: relative contraindication\n- **T4N2**: NCCN non-surgical (PACIFIC)\n- **N3**: contraindication\n- Single-station N2 better than multistation/bulky\n- **R0 essential**; en bloc in specialised centre\n- Chest wall/diaphragm resection worsens physiology",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "decision"
+ },
+ {
+  "q": "How should fitness be assessed before resection in stage III NSCLC (TSRA)?",
+  "a": "- History, examination, **PFTs**, nutrition, cardiac assessment where appropriate\n- **Stop smoking** immediately\n- Borderline PFTs: pulmonary rehabilitation if possible\n- Allow for chest wall/diaphragm resection worsening physiology\n- After PACIFIC, the **added benefit of surgery must be clear** for the individual",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "decision"
+ },
+ {
+  "q": "How is neoadjuvant therapy used in stage III NSCLC (TSRA)?",
+  "a": "- **N2**: neoadjuvant chemo or CRT before surgery; T3N1, T4N0-1: upfront possible\n- Platinum doublet **2-4 cycles**, or carbo/paclitaxel with RT; RT **45-66 Gy**\n- Restage **4-6 weeks** after\n- Greatest benefit with pCR and nodal downstaging\n- Neoadjuvant checkpoint inhibitors: more VATS-to-open conversions (hilar fibrosis)",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "decision"
+ },
+ {
+  "q": "What did Intergroup 0139 show?",
+  "a": "- CRT then surgery vs definitive CRT: **no overall survival benefit** from surgery\n- Lobectomy subset: 5-yr survival **36% vs 18%**\n- Driven by **25% pneumonectomy mortality** after CRT\n- Many surgeons offer resection if lobectomy is enough",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "trial"
+ },
+ {
+  "q": "What adjuvant treatment follows resection of stage III NSCLC (TSRA)?",
+  "a": "- Stage IB-IIIA: adjuvant chemo, **5-15%** OS gain (greatest IIIA)\n- Unexpected N2: adjuvant chemo standard; known N2: neoadjuvant standard\n- R1/R2: adjuvant **chemoradiotherapy**\n- Persistent N2: PORT for DFS, no OS benefit; LungART suggested harm\n- EGFR IB-IIIA: **ADAURA** osimertinib DFS HR **0.20**\n- ERAS improves uptake of adjuvant chemo",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "decision"
+ },
+ {
+  "q": "How is inoperable stage III NSCLC treated, and what is being studied (TSRA)?",
+  "a": "- **Definitive chemoradiotherapy** remains standard; many dose schemes\n- 12 months durvalumab after CRT has greatly improved survival\n- **Proton therapy** under study to spare normal tissue and allow higher doses\n- Other targets (ALK, ROS, RET, MET, NTRK, BRAF): under investigation (ALCHEMIST)",
+  "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
+  "tag": "decision"
+ }
+]

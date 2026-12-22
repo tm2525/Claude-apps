@@ -1,0 +1,359 @@
+[
+ {
+  "q": "How should the aortic annulus be measured on CT for TAVI sizing?",
+  "a": "- **Systole, 30-40% of R-R**, double-oblique; area and perimeter\n- Diastolic sizing **undersizes**\n- Early-systolic sizing confirmed in TSRA ch. 58; the exact 30-40% window is not in TSRA",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9; TSRA ch. 58 (checked 25 Nov 2026); R-R window not in TSRA",
+  "tag": "technique"
+ },
+ {
+  "q": "What defines a small aortic annulus on CT and what are the options?",
+  "a": "- Area **≤430 mm²**, or surgical sizer **≤21 mm**\n- Mismatch risk: root enlargement, stentless or sutureless valve, or **supra-annular TAVI**\n- Predicted indexed EOA **≤0.85 cm²/m²** (≤0.65 severe): enlarge root or change prosthesis",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9; SMART (Cardiac 20)",
+  "tag": "number"
+ },
+ {
+  "q": "What annulus size ranges suit balloon-expandable vs self-expanding TAVI?",
+  "a": "- Balloon-expandable: annulus **area about 273-683 mm²** (sized on area)\n- Self-expanding: **perimeter-derived diameter about 18-30 mm** (sized on perimeter)\n- Outside range favours surgery",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9; Cardiac 20",
+  "tag": "number"
+ },
+ {
+  "q": "What CT coronary thresholds predict obstruction at TAVI and valve-in-valve?",
+  "a": "- Coronary ostial height **<10 mm** (some use <12 mm); worse if sinus width **<30 mm**\n- Valve-in-valve VTC distance **<4 mm**: high risk, redo surgery or leaflet modification",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9; Cardiac 20; TSRA ch. 58",
+  "tag": "number"
+ },
+ {
+  "q": "How is TAVI oversizing adjusted for annular calcium?",
+  "a": "- Minimal calcium: **10%** oversizing\n- Moderate: **5%**\n- Severe: **true size**\n- Risk being avoided: annular rupture",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 20; TSRA ch. 58",
+  "tag": "number"
+ },
+ {
+  "q": "What iliofemoral CT findings make transfemoral TAVI access unfavourable?",
+  "a": "- Lumen **≥5.0-5.5 mm** needed for 14 Fr sheaths\n- Calcium **>270°** unfavourable\n- Otherwise alternative access or surgery",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9; Cardiac 20; TSRA ch. 58",
+  "tag": "number"
+ },
+ {
+  "q": "Which other CT findings change the TAVI vs surgery decision (aorta, porcelain, TMVR)?",
+  "a": "- Ascending aorta **≥45 mm** with a valve indication: surgery with concomitant replacement\n- Porcelain aorta (circumferential ascending calcium): clamp unsafe, **favours TAVI**\n- Transcatheter mitral neo-LVOT **<170-190 mm²**: LVOT obstruction risk",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "What aortic valve calcium scores (Agatston) suggest severe AS in discordant grading?",
+  "a": "**Women**: <800 unlikely, **>1,200 likely**, >1,600 highly likely\n**Men**: <1,600 unlikely, **>2,000 likely**, >3,000 highly likely",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 4; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What CT attenuation helps distinguish prosthetic valve thrombus from pannus?",
+  "a": "- About **145 HU** discriminates thrombus from pannus\n- Supportive only (handbook, unchecked)",
+  "sec": "TAVI and aortic root CT",
+  "src": "Cardiac 9; handbook, unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "What CT findings define high-risk sternal re-entry?",
+  "a": "- Sternum to RV, aorta or graft **<10 mm**, or adherent\n- **Patent graft crossing the midline**",
+  "sec": "Re-entry, cannulation and the CT phase",
+  "src": "Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "When should aortic atheroma on TOE or epiaortic scan change your cannulation and clamp plan?",
+  "a": "- **Mobile** atheroma, or over **4-5 mm thick**\n- Calcium shows best on non-contrast CT; contrast gated scan for redo (grafts)",
+  "sec": "Re-entry, cannulation and the CT phase",
+  "src": "Cardiac 9",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the phase of coronary CTA chosen, and how does dose compare between prospective and retrospective gating?",
+  "a": "- **Mid-diastole (70-80%)** at slow rates; **end-systole (35-45%)** above about 70/min; target rate **under 65**\n- Prospective **1-5 mSv** vs retrospective **8-15 mSv** (range unchecked)\n- One 64-slice study: 4.1 vs 20.0 mSv (79% less)",
+  "sec": "Re-entry, cannulation and the CT phase",
+  "src": "Cardiac 9; dose range unchecked; PMID 18574140",
+  "tag": "technique"
+ },
+ {
+  "q": "What CT protocol is recommended for suspected aortic dissection?",
+  "a": "- Non-contrast then arterial phase, **carotids to femorals** (class I)\n- **Do not delay for gating**\n- Root and ascending otherwise: ECG-triggered or fast acquisition; arch and descending need no gating",
+  "sec": "Re-entry, cannulation and the CT phase",
+  "src": "Cardiac 9; EACTS/STS 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which CT phases are needed after EVAR/TEVAR, for postoperative bleeding and for sternal infection?",
+  "a": "- After EVAR/TEVAR: non-contrast, arterial, **delayed** (delayed finds type II leak)\n- Bleeding: contrast blush that **grows on the delayed phase**; never delay re-exploration in the unstable\n- Sternal infection: gas and fluid are **normal for 2-3 weeks**",
+  "sec": "Re-entry, cannulation and the CT phase",
+  "src": "Cardiac 9",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the edge convention for measuring aortic diameter on CT/MRI vs echo?",
+  "a": "- CT/MRI: **inner edge to inner edge** on gated scan (class I); outer edge if wall abnormal\n- Echo: **leading edge** (IIa)\n- Reversed 2010 advice; Marfan echo-CT gap at sinuses 2.7 to 0.3 mm\n- Outer-edge and inner-edge reports cannot be mixed\n- Root = maximum sinus-to-sinus",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 9; ACC/AHA 2022; EACTS/STS 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What are normal aortic diameters and the measurement error on CT?",
+  "a": "- Ascending about **30-37 mm**; descending about **25 mm** (memory)\n- Error about **2 mm**; under **3 mm** is not growth unless confirmed (memory)",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 9 (normal values and error from memory)",
+  "tag": "number"
+ },
+ {
+  "q": "What defines significant aortic growth, and how is size indexed to body size?",
+  "a": "- Growth: **5 mm in a year**, or **3 mm/year for two years** (American); **>3 mm/year** (EACTS/STS)\n- Size for body: area/height **≥10 cm²/m** (American); annulus to innominate length **>11 cm** (EACTS/STS)",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ascending aortic diameter thresholds for referral and surgery?",
+  "a": "- **45 mm**: refer (and replace at AVR)\n- **50 mm**: root phenotype, BAV with risk factors, Marfan\n- **>52 mm**: ascending phenotype, low risk\n- **55 mm**: all\n- Proximal arch **>45 mm**: add hemiarch",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 9; ESC 2024; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What TEVAR landing zone and oversizing figures do the notes give?",
+  "a": "Landing zone:\n- **≥20 mm** (textbook, IFU, EACTS 2012)\n- Newer EACTS/STS 2024: **≥25 mm** (IIa C) and diameter **≤38 mm** (IIa B)\nOversizing:\n- Aneurysm or PAU **<15-20%** (10-20% textbook)\n- Acute dissection or IMH **<10%**",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 6; Cardiac 9; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "How common is retrograde type A dissection after TEVAR, and what drives it?",
+  "a": "- **1.7%**, mortality **33.6%**\n- Risk rises **14% per 1% oversizing beyond 9%**",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 6",
+  "tag": "complication"
+ },
+ {
+  "q": "What CT features make an uncomplicated type B dissection high risk?",
+  "a": "- Entry tear **>10 mm**, on the inner curve, or **<20 mm from LSA**\n- False lumen **>22 mm**\n- Descending aorta **>40 mm**",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 6; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What imaging surveillance follows acute aortic syndrome, and how do endoleak rupture risks compare?",
+  "a": "- EACTS/STS: CTA at **6 and 12 months, then yearly for 5 years**\n- ESC, medical type B: **1, 3, 6, 12 months**\n- Endoleak rupture: type II about **0.5%** vs **3.4%** for types I and III (one review)",
+  "sec": "Aortic CT: how to measure and what the numbers mean",
+  "src": "Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "What are the BTS 2015 size thresholds and actions for solid pulmonary nodules?",
+  "a": "- **<5 mm or <80 mm³**: discharge\n- **5 to <6 mm**: CT at 1 year\n- **≥6 mm or ≥80 mm³** (below 8 mm/300 mm³): CT at 3 months\n- **≥8 mm or ≥300 mm³**: Brock; <10% surveillance, **≥10% PET-CT and Herder**",
+  "sec": "Nodules: size, growth and risk models",
+  "src": "Thoracic 1; BTS 2015",
+  "tag": "number"
+ },
+ {
+  "q": "How do Herder bands and volume doubling time guide nodule management?",
+  "a": "Herder:\n- **<10%** surveillance; **10-70%** biopsy; **>70%** excision\nVolume doubling time:\n- **≤400 days** work up; **400-600** indeterminate; **>600** very low risk",
+  "sec": "Nodules: size, growth and risk models",
+  "src": "Thoracic 1; BTS 2015",
+  "tag": "decision"
+ },
+ {
+  "q": "How are sub-solid and perifissural nodules managed (BTS)?",
+  "a": "Sub-solid:\n- **<5 mm** discharge; **≥5 mm** CT at 3 months\n- Solid part **≥6 mm**: biopsy or resect\n- Doubling time cut-off **>800 days**\nPerifissural: **<10 mm**, typical: no follow-up",
+  "sec": "Nodules: size, growth and risk models",
+  "src": "Thoracic 1",
+  "tag": "number"
+ },
+ {
+  "q": "What are the Fleischner 2017 thresholds for incidental solid nodules?",
+  "a": "- **<6 mm** (<100 mm³)\n- **6-8 mm** (100-250 mm³): CT at 6-12 months\n- **>8 mm** (>250 mm³): CT, PET or sampling at 3 months",
+  "sec": "Nodules: size, growth and risk models",
+  "src": "Thoracic 19; TSRA ch. 18",
+  "tag": "number"
+ },
+ {
+  "q": "What malignancy risks go with Lung-RADS 1.1 categories, and the ACCP pretest bands for 8-30 mm nodules?",
+  "a": "Lung-RADS 1.1:\n- 3: **1-3%**; 4A: **5-15%**; 4B/4X: **>15%**\nACCP SPN 8-30 mm:\n- Pretest **<5%** CT; **5-65%** PET; **>65%** stage and resect",
+  "sec": "Nodules: size, growth and risk models",
+  "src": "Thoracic 19",
+  "tag": "number"
+ },
+ {
+  "q": "What are the yield and complication rates of CT-guided lung biopsy, and when is localisation needed?",
+  "a": "- Sensitivity about **90%**; pneumothorax **15-25%**; drain about **5%**\n- Localise nodules **<10 mm**, sub-solid, or **>10 mm deep to pleura**",
+  "sec": "Nodules: size, growth and risk models",
+  "src": "Thoracic 1",
+  "tag": "number"
+ },
+ {
+  "q": "How accurate are CT and PET-CT for mediastinal staging?",
+  "a": "- CT node short axis ≥10 mm: sensitivity about **55%**, specificity about **80%** (ESTS: 55% and 81%)\n- PET-CT: sensitivity about **80%**, specificity about **88%** (ESTS: 80-90% and 85-95%); NPV about **95%** in peripheral cT1 N0\n- PET NPV **94%** ≤3 cm vs **89%** >3 cm",
+  "sec": "Staging: CT, PET and EBUS",
+  "src": "Thoracic 1; ESTS 2014",
+  "tag": "number"
+ },
+ {
+  "q": "When is invasive mediastinal staging needed despite a negative PET?",
+  "a": "- **Central** tumour, **>3 cm**, or **N1 suspected**\n- PET-negative stage I: N2 in **2.9%** peripheral vs **21.6%** central",
+  "sec": "Staging: CT, PET and EBUS",
+  "src": "Thoracic 1; ESTS 2014",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the accuracy of EBUS/EUS and how should sampling be done?",
+  "a": "- Sensitivity **83-94%**, specificity **97-100%**, negative LR **0.12-0.15** (13-15% residual risk)\n- Sample nodes **>5 mm**; **3 passes per station**\n- Order: **N3 then N2 then N1**\n- Bulky N2: nodes **>25 mm** short axis, or infiltrative",
+  "sec": "Staging: CT, PET and EBUS",
+  "src": "Thoracic 1; ESTS 2014",
+  "tag": "number"
+ },
+ {
+  "q": "What SUV cut-off defines a PET-positive lesion, and what causes PET false negatives?",
+  "a": "- **>2.5** positive (TSRA); ESTS 2014: no agreed cut-off, visual reading preferred; Herder grade is visual against blood pool\n- False negatives: **<8-10 mm**, sub-solid, lepidic, mucinous, typical carcinoid\n- Graft infection: focal intense uptake suggests infection; no agreed SUV cut-offs",
+  "sec": "Staging: CT, PET and EBUS",
+  "src": "Thoracic 19; Thoracic 6; Thoracic 1; ESTS 2014",
+  "tag": "number"
+ },
+ {
+  "q": "What CT and MRI signs help judge chest wall, mediastinal and adrenal involvement?",
+  "a": "- Chest wall (T3): rib destruction reliable; pleural contact **>3 cm**, obtuse angle unreliable\n- Mediastinum (T4): likely resectable if contact **<3 cm**, aorta **<90°**, fat plane kept\n- Adrenal: **<10 HU** unenhanced = adenoma\n- MRI: superior sulcus; DW-MRI nodes sensitivity **0.95** vs 0.89 PET",
+  "sec": "Staging: CT, PET and EBUS",
+  "src": "Thoracic 1; ESTS 2014",
+  "tag": "number"
+ },
+ {
+  "q": "What echo predictors of SAM after mitral repair do the notes give (with odds ratios)?",
+  "a": "- Coaptation to septum **<25 mm** (OR 5.09)\n- Posterior leaflet height **>15 mm** (OR 3.80)\n- Basal septum **≥15 mm** (OR 3.63)\n- Aorto-mitral angle **<120°** (OR 2.74); under 100° in TSRA ch. 60\n- Small LV: EDD **<45 mm**",
+  "sec": "Theatre TOE: mitral repair",
+  "src": "Cardiac 1; JTCVS 2021; Varghese",
+  "tag": "number"
+ },
+ {
+  "q": "What anterior to posterior leaflet ratio predicts SAM, and how common is SAM?",
+  "a": "- Ratio **≤1.3** (Cardiac 9) / **<1.3** (Cardiac 1) / **<1.4** (textbook)\n- SAM occurs in **1-2%** of repairs (Circulation 1993)",
+  "sec": "Theatre TOE: mitral repair",
+  "src": "Cardiac 9; Cardiac 1; textbook",
+  "tag": "number"
+ },
+ {
+  "q": "How do you manage SAM on TOE after mitral repair in theatre?",
+  "a": "- **Fill**, **slow the heart**, **stop inotropes**, **raise afterload**\n- Then reassess before going back on bypass",
+  "sec": "Theatre TOE: mitral repair",
+  "src": "Cardiac 9; Cardiac 1",
+  "tag": "technique"
+ },
+ {
+  "q": "What TOE criteria accept a mitral repair, and what should you look for after bypass?",
+  "a": "Accept:\n- No more than **mild MR**; coaptation **5-8 mm**; mean gradient **<5 mmHg**\nAfter bypass:\n- New lateral hypokinesia (**circumflex**)\n- New AR (stitch through non- or left coronary cusp)\n- Functional MR is underestimated under anaesthesia: **decide on the awake study**",
+  "sec": "Theatre TOE: mitral repair",
+  "src": "Cardiac 1; Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "Which mitral segments are seen in the standard mid-oesophageal TOE views?",
+  "a": "- 4-chamber **0-10°**\n- Commissural **50-70°**: P3, A2, P1\n- 2-chamber **80-100°**: P3, A3-A1\n- Long axis **120-140°**: A2, P2",
+  "sec": "Theatre TOE: mitral repair",
+  "src": "Cardiac 9; ASE/SCA 2013",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What effective height and coaptation length targets apply in aortic valve repair?",
+  "a": "- Effective height **8-10 mm**, target **9-10**; <9 mm prolapse; <0 complete prolapse\n- Coaptation length **4-5 mm**; **<4 mm** against repair (EACTS 2026)\n- Older Cardiac 9 (unchecked): eH about 9 mm or more, coaptation about 5 mm or more",
+  "sec": "Theatre TOE: aortic valve repair and valve-sparing root",
+  "src": "Cardiac 4; EACTS 2026 (corrected 25 Nov 2026); Cardiac 9 unchecked",
+  "tag": "number"
+ },
+ {
+  "q": "What geometric height thresholds indicate cusp retraction on echo and in theatre?",
+  "a": "Tricuspid / bicuspid:\n- Echo normal **≥17 / ≥20 mm**; retracted **≤16 / ≤19 mm**\n- In theatre normal **19-20 / 23-24 mm**; retracted **<16 / <19 mm**",
+  "sec": "Theatre TOE: aortic valve repair and valve-sparing root",
+  "src": "Cardiac 4; EACTS 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What annular dimensions matter in aortic valve repair?",
+  "a": "- Normal **≤25 mm**; post-repair **21-24** accept\n- **>25-26** dilated; **≥26 preop predicts failure**\n- **26-27** post-repair: back on bypass\n- Annulus : STJ ratio **1.2 to 1.3**",
+  "sec": "Theatre TOE: aortic valve repair and valve-sparing root",
+  "src": "Cardiac 4; EACTS 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What post-repair TOE findings send you back on bypass after aortic valve repair?",
+  "a": "- Residual AR **>grade 1 or eccentric**: second clamp\n- Mean/peak gradient above **15/30 mmHg** predicts stenosis and reoperation\n- Recurrence: coaptation below annulus >70%; short coaptation or eH <9 mm **30-40%**\n- Bicuspid: aim commissural angle **180°**; fenestration **>10 mm** or perforation **>1 cm²** against repair",
+  "sec": "Theatre TOE: aortic valve repair and valve-sparing root",
+  "src": "Cardiac 4; EACTS 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What non-invasive test results are high risk in chronic coronary syndrome (ESC 2024)?",
+  "a": "- Exercise ECG: Duke Treadmill Score **< -10**\n- SPECT/PET: ischaemia **≥10% of LV**\n- Stress echo: **≥3 of 16** segments hypo/akinetic\n- Stress CMR: **≥2 of 16** perfusion defects, or **≥3** dobutamine-induced dysfunctional segments",
+  "sec": "Stress testing, flow reserve and viability",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "Which CCTA findings are high risk in chronic coronary syndrome (ESC 2024)?",
+  "a": "- LM **≥50%**\n- 3-vessel **≥70%**\n- 2-vessel ≥70% with proximal LAD\n- Proximal LAD ≥70% with FFR-CT **≤0.8**",
+  "sec": "Stress testing, flow reserve and viability",
+  "src": "Cardiac 5; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What are the thresholds for PET flow reserve and pressure wire, and the caveat on calcium score 0?",
+  "a": "- PET flow reserve **<2.0** abnormal (2.5 for non-obstructive disease); thresholds vary\n- FFR **≤0.80**; iFR **≤0.89**; angiographic 50% LM, 70% other\n- Calcium score 0: NPV **>95%**, but **58% of under-40s** with obstructive CAD have CACS 0\n- SPECT/PET when pre-test likelihood >15 to 85% (I B)",
+  "sec": "Stress testing, flow reserve and viability",
+  "src": "Cardiac 5; Cardiac 9; ESC 2024 CCS",
+  "tag": "number"
+ },
+ {
+  "q": "What clues on functional imaging suggest severe (e.g. balanced three-vessel) disease?",
+  "a": "- **Transient ischaemic dilatation**\n- **Fall in post-stress EF**\n- Calcium on attenuation CT\n- Balanced 3VD **can look normal**",
+  "sec": "Stress testing, flow reserve and viability",
+  "src": "Cardiac 5",
+  "tag": "viva"
+ },
+ {
+  "q": "What do the notes say on dobutamine echo in low-flow AS, viability testing and CMR scar in HCM?",
+  "a": "- Low-flow AS: flow reserve = SV rise **≥20%**; true severe if AVA stays **≤1 cm²**\n- Viability: **STICH and REVIVED** - viability did not predict benefit\n- HCM: LGE **≥15% of LV mass** used in shared ICD decisions\n- Tracers: Tc-99m standard; avoid thallium-201 (dose)",
+  "sec": "Stress testing, flow reserve and viability",
+  "src": "Cardiac 4; Cardiac 5; Cardiac 18; ESC/EACTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How accurate is V/Q scanning for PE and CTEPH?",
+  "a": "- Agent: Tc-99m MAA, particles 10-100 µm, 40-150 MBq\n- Modified PIOPED II: PE = **≥2 large mismatched segmental defects**; sensitivity 85%, specificity 93%\n- PISAPED 80%/97% (SPECT 97%/91%); CTPA 83%/96%\n- CTEPH: V/Q sensitivity **96-97.4%**, specificity 90-95%",
+  "sec": "V/Q, ppo and radiation and contrast",
+  "src": "Thoracic 17; StatPearls",
+  "tag": "number"
+ },
+ {
+  "q": "How is ppo calculated from perfusion, and how does planar compare with SPECT/CT?",
+  "a": "- ppo = preop x (1 - fraction of perfusion to lung resected); for pneumonectomy, emphysema, obstructed lobe\n- Planar vs SPECT/CT >10% disagreement: RUL 35%, **RML 92%**, RLL 63%, LUL 4%, LLL 7%\n- Segment counting as good for lobectomy\n- ppoDLCO: **≥60%** normal; **40-59%** moderate; **<40%** high",
+  "sec": "V/Q, ppo and radiation and contrast",
+  "src": "Thoracic 17; Arnon-Sheleg 2020; Thoracic 7",
+  "tag": "number"
+ },
+ {
+  "q": "What radiation dose figures should a cardiothoracic surgeon know?",
+  "a": "- Deterministic effects from **0.1 Gy**\n- **100 mSv** adds about **1%** lifetime cancer death at 40\n- Coronary CTA **9-21 mSv**; fenestrated repair up to **180 mSv**\n- MRI or ultrasound for small aneurysms and the young",
+  "sec": "V/Q, ppo and radiation and contrast",
+  "src": "Cardiac 6; Cardiac 9; EACTS/STS 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Who is at higher risk of contrast-associated kidney injury, and how is it handled?",
+  "a": "- AKI or eGFR **<30** (older KDIGO **45**)\n- Saline if not on dialysis and no heart failure\n- **Do not withhold a decisive scan**\n- Metformin: withhold after contrast if eGFR <30 or AKI (memory)",
+  "sec": "V/Q, ppo and radiation and contrast",
+  "src": "Cardiac 9; ACR/NKF 2020; metformin from memory",
+  "tag": "number"
+ }
+]

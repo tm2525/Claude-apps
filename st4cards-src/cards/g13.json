@@ -1,0 +1,618 @@
+[
+ {
+  "q": "What are the indications for paediatric VAD implantation (2012-2019) and the underlying aetiologies?",
+  "a": "- BTT **49%**; bridge to decision **38%**; bridge to recovery **8%**; destination (under 19) **1%**\n- Aetiology: dilated cardiomyopathy **54%**, congenital heart disease **25%**; rest myocarditis, restrictive or hypertrophic CM\n- No durable destination device for small children; most on VADs cannot go home",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How sick are children at VAD implant, and how has VAD use as a bridge to transplant changed?",
+  "a": "- INTERMACS 1 **30%**, 2 **55%**, 3 13%, 4-7 2% (sicker than adults)\n- CHD patients: younger, smaller, sicker, more INTERMACS 1, more liver dysfunction\n- VAD at transplant rose from **13.1%** (2006-08) to **28.4%** (2016-18)\n- VAD now preferred BTT in infants and children: early and late survival benefit **over ECMO**",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are the three classes of paediatric VAD, with examples and typical use?",
+  "a": "- **Paracorporeal pulsatile**: Berlin Heart EXCOR; preferred beyond a few weeks; only FDA-approved BTT device for neonates/infants/small children; **3-60 kg**; LV, RV or BiVAD\n- **Paracorporeal continuous**: PediMag, CentriMag (centrifugal, no oxygenator); **1-2 weeks**; easy conversion to/from VA ECMO; bridge to decision\n- **Intracorporeal continuous**: adult devices (HVAD commonest); LV only; allows discharge; less infection; off-label to BSA **0.7 m²/17 kg**",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "How are the Berlin Heart EXCOR cannulae positioned and the LV inflow placed?",
+  "a": "- Mark exit sites **≥2 cm below the costal margin**, with **≥1 cm of Dacron cuff** outside the skin; some tunnel before heparin\n- Distal ascending aortic + bicaval cannulation; vent via right superior pulmonary vein; arrested or beating heart\n- **Inflow first** in the LV apex, cored just anterior to the vortex, pledgeted horizontal mattress sutures",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the EXCOR aortic cannula implanted according to patient size, and how is the pump de-aired?",
+  "a": "- Small patients: within **two concentric purse strings** through the cannula flange\n- Very small aorta: cannula into an **8-10 mm Dacron graft** sewn to the aorta\n- Larger: standard end-to-side anastomosis\n- De-air: vent left heart through aortic cannula; connect pump; aspirate pump chamber with blunt de-airing needle",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "After EXCOR LVAD implant, how is poor pump filling managed and how is an RVAD added?",
+  "a": "- Check pump **diaphragm excursion**\n- Poor filling: correct hypovolaemia; support RV with **iNO and inotropes**\n- Persistent RV failure: back on bypass for **RVAD**\n- RVAD: PA cannula to distal main PA; inflow in RA within two purse strings; reduce bypass flow to fill and de-air",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What special anatomical considerations apply to paediatric VAD implantation?",
+  "a": "- **Complete septation** needed to avoid right-to-left shunting from LVAD suction\n- Small ventricle (restrictive CM): **LA cannulation** for inflow\n- **Correct severe AR** at implant; MR/TR need not be repaired (tricuspid repair may avoid an RVAD)\n- Univentricular: careful selection\n- **PTFE membrane** to limit adhesions for safer re-entry at transplant",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the key Pedimacs Fourth Annual Report outcomes (856 patients under 19)?",
+  "a": "- Survival on VAD at 6 months **74%**\n- 12-month survival: congenital **60.9%** vs cardiomyopathy **76.8%**\n- By device: PC **34.9%** / PP **68.1%** / IC **84.1%** (PC patients youngest)\n- Bridged to transplant by 12 months: CM 70.3%, congenital 55.6%\n- Explanted for recovery: PC 25%, PP 4%, IC 1%",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are the main adverse events with paediatric VADs?",
+  "a": "- Commonest: **neurological dysfunction** and multi-organ failure; IC devices significantly less neurological dysfunction\n- GI bleeding **7%**, similar across devices\n- Device infection almost **30%** with PP and PC; halved with implantable devices\n- ACTION network: standardised aggressive anticoagulation, stroke rate improved to **11%**",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "What did the Berlin Heart EXCOR IDE trial show?",
+  "a": "- **90%** survived to transplant or explant vs **67-75%** of matched historical ECMO controls\n- Neurological injury was the commonest cause of death, occurring in **29%**",
+  "sec": "Paediatric mechanical circulatory support",
+  "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
+  "tag": "trial"
+ },
+ {
+  "q": "How does the neonatal and infant cardiovascular system differ from the adult?",
+  "a": "- Less reserve: **faster heart rate** is the main way to raise cardiac output\n- **Loss of AV synchrony** poorly tolerated: keep sinus rhythm\n- Myocardium less compliant: tolerates **afterload rises** and extra preload poorly\n- Quick swings in pH, lactate, glucose and temperature under stress",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are normal heart rate, BP and respiratory rate ranges for neonates and infants (Nelson, TSRA Table 119-1)?",
+  "a": "- Premature: HR 120-170; BP 55-75/35-45; RR 40-70\n- 0-3 months: HR 100-150; BP 65-85/45-55; RR 35-55\n- 3-6 months: HR 90-120; BP 70-90/50-65; RR 30-45\n- 6-12 months: HR 80-120; BP 80-100/55-65; RR 25-40",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are normal vital signs from 1 year to adolescence (Nelson, TSRA Table 119-1)?",
+  "a": "- 1-3 y: HR 70-110; BP 90-105/55-70; RR 20-30\n- 3-6 y: HR 65-110; BP 95-110/60-75; RR 20-25\n- 6-12 y: HR 60-95; BP 100-120/60-75; RR 14-22\n- >12 y: HR 55-85; BP 110-135/65-85; RR 12-18",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What is in-line ETCO2 useful for in paediatric cardiac ICU, and what is the normal PaCO2-ETCO2 gap?",
+  "a": "- Rapid screen for CO2 exchange; detects circuit problems (plugging, malfunction, disconnection)\n- Sudden fall in pulmonary blood flow (e.g. **shunt thrombosis**) causes an immediate, dramatic **fall in ETCO2**\n- Normal gap **<5-10 mmHg**",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why might a neonate saturate 80-85% the night after tetralogy repair, and how reliable is pulse oximetry?",
+  "a": "- PFO with RV dysfunction, non-compliant RV or RVOT obstruction gives **obligate right-to-left shunting**\n- Pulse oximetry less accurate at low PaO2/saturations: confirm with ABG\n- Interpret saturations against residual anatomy and echo",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "What saturations are expected after paediatric palliative operations?",
+  "a": "- Norwood stage I (neonate): **75-85%**\n- Shunt for duct-dependent pulmonary flow (neonate): **75-85%**\n- Bidirectional Glenn or hemi-Fontan (2-6 months): **80-85%**\n- Fontan (2-4 years): **90-100%**, depending on fenestration",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are the key points about lines and access in the paediatric cardiac ICU?",
+  "a": "- Arterial cutdowns at groin and wrist common; protect them\n- UAC after coarctation repair gives only **post-isthmus** pressure\n- Many avoid IJ and subclavian lines in children heading for **Glenn or Fontan**\n- **Spare femoral vessels in pulmonary atresia** (future catheter access, PA rehabilitation)\n- Some centres infuse low-dose heparin through neonatal central lines\n- **No Swan-Ganz** catheters; intracardiac lines brought out subcostally",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "How should intracardiac lines, drains and pacing wires be managed in paediatric cardiac ICU?",
+  "a": "- Remove intracardiac lines in monitored ICU if chest closed; normalise platelets and clotting first\n- Remove **before extubation** where possible (Valsalva could entrain air)\n- Strip or suction chest drains to keep patent\n- Label atrial and ventricular wires; pacing box and spare battery to hand",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key points about benzodiazepines, opioids and NSAIDs for paediatric cardiac ICU sedation and analgesia?",
+  "a": "- Set a daily \"sedation goal\"\n- **Benzodiazepines**: commonest sedative; dose-dependent respiratory depression; hypotension if limited reserve; tolerance and withdrawal\n- **Opioids**: mainstay of analgesia; blunt haemodynamic responses (e.g. ETT suctioning); infusions limit peaks and troughs\n- **NSAIDs**: avoid ketorolac if prone to renal failure or bleeding",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the key points about dexmedetomidine, propofol, ketamine and neuromuscular blockers in paediatric cardiac ICU?",
+  "a": "- **Dexmedetomidine**: alpha-2 agonist; fewer ventilator days, less delirium (adults); hypotension, bradycardia\n- **Propofol**: induction/short procedures; hypotension; **not approved for long-term infusion in children**\n- **Ketamine**: short procedures; can directly depress myocardium: avoid if limited reserve\n- **NMBs**: used more than in adults; reduce myocardial work; risk deconditioning, delayed feeding, prolonged ventilation",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the effects of positive pressure ventilation on the heart, and why does it help LV dysfunction?",
+  "a": "- Reduces **preload** to both atria\n- Raises **RV afterload**\n- Lowers **LV afterload** (lower transmural pressure)\n- LV dysfunction children have wet, stiff lungs and high work of breathing; ventilation cuts work of breathing and O2 demand",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the initial ventilator settings in paediatric cardiac ICU (TSRA ch. 119)?",
+  "a": "- Pressure control, SIMV with pressure support\n- PIP about **20**; PEEP **5**; PS **10** cmH2O\n- Tidal volume **8-10 mL/kg**\n- Rate 8-10/min (larger children) to **20-24/min** (newborns)\n- FiO2 often 100% for transfer; adjust to lesion and wean fast\n- Use PEEP in all, avoid excess",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How are children weaned and extubated after cardiac surgery, and when is dexamethasone given?",
+  "a": "- Lighten sedation; reduce SIMV rate or use **30-minute pressure support sprints**\n- Usually extubated after **3 successive sprints**, ≤8 h apart, with a final sprint ABG\n- Dexamethasone if no cuff leak, previous failed extubation or airway oedema: **3 doses** starting 12-24 h before extubation",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the causes of failure to wean after paediatric cardiac surgery?",
+  "a": "- Pulmonary and chest wall oedema after CPB\n- Effusions/pneumothoraces (poorly tolerated, esp. single ventricle)\n- **Phrenic and recurrent laryngeal nerve palsy**, small ETT obstruction, atelectasis\n- **Pulmonary venous obstruction**\n- Residual L-to-R shunt (high Qp:Qs) ± pulmonary hypertension\n- Residual VSD after TOF repair is especially badly tolerated (unprepared pulmonary bed)",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "What saturation measurements suggest a residual shunt after paediatric repair?",
+  "a": "- RA saturation normally **75-80%**; high suggests residual L-to-R shunt\n- RA to PA step-up **10%**: significant residual ventricular-level shunt\n- **PA sat >80% on 50% FiO2 after TOF repair** predicts significant residual VSD (Qp:Qs >1.5)\n- Low LA sat: R-to-L shunt or pulmonary venous desaturation",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What intracardiac pressures are expected after paediatric repair and what do abnormal LA traces suggest?",
+  "a": "- PA pressure generally **<25 mmHg**; want PAP **<50% of systemic**\n- RA and LA **6-8 mmHg**; LA 1-2 above RA\n- New/persistent LA v waves: residual AV valve regurgitation after canal or mitral repair\n- LA trace often first sign of **lost AV synchrony** (junctional rhythm, ventricular pacing)\n- Use echo and catheter liberally when course deviates",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "How is cardiac output raised in infants after cardiac surgery, and when is a permanent pacemaker considered?",
+  "a": "- Stroke volume largely fixed: change **heart rate**\n- Dopamine, dobutamine, isoprenaline partly for chronotropy; **AV sequential pacing** restores synchrony\n- PPM after **7-10 days** of persistent symptomatic arrhythmia\n- Epicardial in neonates/infants; transvenous generally not possible under **10-15 kg**",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the haematocrit targets and transfusion/fluid volumes in paediatric cardiac ICU?",
+  "a": "- Hct: single ventricle **>40%**; other complex neonates/infants **>30-35%**\n- Red cells **10-15 mL/kg** aliquots; **irradiated** products for suspected DiGeorge and after transplant\n- Crystalloid/albumin boluses **10-20 mL/kg**\n- Little gain from filling pressures **>15 mmHg**; LAP **>20 mmHg** linked to pulmonary oedema",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What raises PVR and SVR in children, which drugs manipulate them, and how is a pulmonary hypertensive crisis treated (TSRA)?",
+  "a": "- Causes: **acidosis, hypoxia, hypercarbia, hypothermia**\n- Lower SVR/PVR: milrinone, nitroprusside, GTN\n- Raise SVR: vasopressin, phenylephrine, noradrenaline\n- Acute PH often reversible vasoconstriction, but look for anatomical obstruction\n- Crisis: ventilation strategy + drugs; **iNO** (cGMP) in TAPVC, Fontan; identifies reversibility",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "How is low cardiac output managed after paediatric bypass, and how is VA ECMO cannulated?",
+  "a": "- Prophylactic dopamine or low-dose adrenaline before separation; **milrinone** for complex cases\n- Persistent after technical/mechanical problems excluded: mechanical support\n- VA ECMO in neonates/infants: **central** after cardiotomy, **cervical** otherwise",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the targets after a Norwood operation, and what does balanced circulation look like?",
+  "a": "- PaO2 **35-45 mmHg**, SaO2 **75-85%**\n- Deep sedation and paralysis until stable\n- SaO2 75-85%, normotensive: **balanced, Qp = Qs**; no intervention",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "After a Norwood, how do you recognise and treat overcirculation versus undercirculation?",
+  "a": "- **SaO2 >90%, hypotensive** = overcirculated (Qp>Qs: low PVR, large BT shunt, residual arch obstruction): raise PVR (**controlled hypoventilation**), afterload reduction, inotropes; surgery\n- **SaO2 <75%, hypertensive** = undercirculated (high PVR, small shunt): lower PVR (**hyperventilation, alkalosis**), inotropes, Hct >40%; surgery\n- SaO2 <75%, hypotensive, low SvO2 = low cardiac output: inotropes; revision, MCS or transplant",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the neurological, renal, nutritional and infection issues after paediatric cardiac surgery?",
+  "a": "- Seizures **4-25%**; treat aggressively (benzodiazepines, phenytoin, phenobarbital); delay surgery if IVH\n- Urine output should exceed **1 mL/kg/h** after first few hours; PD, HD or CVVH\n- Routine NG decompression; early enteral feeding when stable; TPN early if needed\n- Investigate fever **>38.5 °C** beyond immediate postop; mediastinitis up to **2%** (risks: delayed sternal closure, early re-exploration, reoperation)",
+  "sec": "Paediatric cardiac intensive care (TSRA ch. 119)",
+  "src": "TSRA Review 3rd ed. ch. 119 (Moroi, LaPar), read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "How common is congenital heart disease, and how much needs early intervention?",
+  "a": "- Nearly **1%** of live births\n- Half need intervention in the first year; nearly **10%** in the neonatal period\n- Critical CHD accounts for **12%** of neonatal deaths",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "Classify duct-dependent neonatal lesions into pulmonary, systemic and admixture types.",
+  "a": "- **Duct-dependent pulmonary**: PA-IVS, PA-VSD, PA with single ventricle, critical PS, severe Ebstein, rarely TOF with critical RVOTO\n- **Duct-dependent systemic**: interrupted arch, HLHS, critical AS, critical coarctation\n- **Admixture**: TGA with intact septum",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the four clinical presentations of neonatal heart disease and their main causes?",
+  "a": "- **Shock**: duct-dependent systemic/LVOT obstruction (critical AS, IAA, coarctation, HLHS); tachyarrhythmia; CHB\n- **Cyanosis**: duct-dependent pulmonary circulation; admixture (TGA-IVS, TAPVC)\n- **Heart failure**: cyanotic high-flow (truncus, TGA-VSD, TAPVC...) or acyanotic (PDA, VSD, AP window; regurgitant valves)\n- **Asymptomatic murmur**: shunts, mild lesions, physiological",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "classification"
+ },
+ {
+  "q": "How does timing of presentation help in neonatal collapse, and when should prostaglandin be started?",
+  "a": "- Duct normally closes after **48 hours**; presentation in the first 48 h suggests a non-duct-dependent cause\n- Still start prostaglandin when duct dependency suspected: no major adverse effects, can stop once echo excludes it\n- Low threshold even in a stable baby; evidence favours **empirical** prostaglandin",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How does a duct-dependent systemic circulation typically present, and what clinical signs help if the duct is still open?",
+  "a": "- Well baby who at **48-72 h** develops sudden pallor, grey colour, breathing difficulty; no urine, poor feeding 4-6 h; metabolic acidosis\n- Start **PGE1 at once** with ventilation and inotropes unless echo rules out a cardiac lesion\n- Harsh systolic murmur (AS); absent lower-limb pulses (coarctation); differential cyanosis with lower limbs less saturated (IAA)",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How does duct-dependent cyanotic heart disease present?",
+  "a": "- Well for **2-3 days** then sudden cyanosis; may have soft PDA murmur\n- TGA: mild tachypnoea without distress, sat around 90%\n- Cyanosis may not be visible above **85%**: always use oximeter\n- No response to O2; hyperoxia test **not needed before prostaglandin**\n- CXR: oligaemic lung fields; PA-VSD upturned RV apex without cardiomegaly",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you distinguish cardiac cyanosis from lung disease and PPHN at the bedside?",
+  "a": "- **Cardiac**: tachypnoea, minimal distress; PCO2 normal/low; no change with 100% O2\n- **Lung disease**: tachypnoea with distress; PCO2 high; saturation rises with O2\n- **PPHN**: distress; right arm **>10% higher** than lower limb; variable O2 response",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "How is the hyperoxia test performed and interpreted?",
+  "a": "- Used when resting sat **<95%**\n- 100% O2 by head box for **10 min**; ABG from right arm (preductal) and lower limb/left arm\n- Right-arm PaO2 **>250 mmHg** excludes cyanotic CHD; **>150** makes it unlikely\n- Cardiac disease: PaO2 40-60 in air, **<150** in 100% O2, PaCO2 normal\n- Lung/neuro disease: PaO2 >150 in O2, PaCO2 high",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are the limitations of the hyperoxia test?",
+  "a": "- **TAPVD and HLHS** may respond to oxygen\n- Lung disease with large intrapulmonary shunt may not respond\n- Less reliable than echo; resuscitation comes first\n- A failed test does **not separate cardiac disease from PPHN**",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the prostaglandin E1 doses for a duct-dependent neonate?",
+  "a": "- Range **0.001 to 0.4 microgram/kg/min**\n- Reopening closed duct, severe cyanosis or shock: **0.1**\n- Fails to open: increase by 0.05 every 5-10 min up to **0.4**\n- Once open: reduce to minimum, about **0.01** until surgery; down to 0.001 with ICU monitoring\n- Effect usually within half an hour",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "How is a PGE1 infusion prepared and the rate calculated? Work through a 3 kg baby at 0.1 microgram/kg/min.",
+  "a": "- 500 microgram vial in **50 ml 5% dextrose**, syringe pump\n- Rate (ml/h) = 3 × weight (kg) × dose (microgram/kg/min) ÷ mg in 50 ml (works for any inotrope)\n- 3 × 3 × 0.1 ÷ 0.5 = **1.8 ml/h**",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the side effects of prostaglandin E1, and what precautions apply for transfer?",
+  "a": "- Fever, flushing, volume-responsive hypotension, **apnoea**\n- Keep ventilator ready; aminophylline load just before starting may reduce apnoea\n- Transfer: **intubate prophylactically** or ensure team can intubate en route\n- May worsen **obstructed TAPVC**; otherwise no contraindications",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the management targets on prostaglandin, and what if a baby does not respond?",
+  "a": "- Target sat **75-80%** with ductal patency\n- Lowest FiO2 (preferably air); fluid boluses 10 ml/kg; keep pH alkalotic; inotropes in shock\n- No response: **TGA-IVS** with restrictive atrial communication → urgent **balloon atrial septostomy**\n- **Obstructed TAPVC** → emergency surgery\n- Always consider non-cardiac causes\n- Ideally start after echo, but if unavailable start on suspicion and transfer",
+  "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
+  "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What should you consider in an infant with low output after bypass, according to the Atlas teaching notes?",
+  "a": "- **Prime volume and haemodilution** matter in small infants; adult targets do not transfer\n- Consider residual obstruction, shunt, valve disease, rhythm and loading for the circulation achieved\n- Selected goal-directed perfusion evidence does not set a universal target",
+  "sec": "FRCS Atlas teaching notes: paediatric bypass and low cardiac output",
+  "src": "FRCS Atlas compilation teaching notes (not a guideline, not verbatim)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the markers of low cardiac output after paediatric bypass, and what other measures does the Atlas add?",
+  "a": "- Mixed venous sat **<50-55%**, fall in **NIRS**, tachycardia, cool mottled peripheries, oliguria, rising lactate\n- **PRIMACORP**: prophylactic milrinone reduced LCOS (not checked)\n- **Delayed sternal closure** when myocardial oedema is severe",
+  "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the full management bundle for junctional ectopic tachycardia after paediatric surgery?",
+  "a": "- **Cool to about 35°C**\n- Correct potassium and magnesium\n- **Reduce exogenous catecholamines**\n- IV **amiodarone** (alternatives dexmedetomidine, esmolol)\n- **Atrial overdrive pacing** once the rate slows, to restore AV synchrony\n(Atlas draft, not checked)",
+  "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "Who is at risk of a pulmonary hypertensive crisis after paediatric surgery, and how does it present?",
+  "a": "- At risk: high preop pulmonary flow – **AVSD, truncus, large VSD, obstructed TAPVC**\n- Triggers: **suctioning**, pain, hypoxia, hypercapnia, acidosis\n- PA pressure surges to systemic or above, systemic pressure falls, desaturation, bradycardia",
+  "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a pulmonary hypertensive crisis rescued in a child, in numbers (Atlas)?",
+  "a": "- Hand-ventilate with **100% O2**; PaCO2 **30-35 mmHg**, pH **>7.45**\n- **Fentanyl + neuromuscular blocker**\n- **iNO 20 ppm**; IV bicarbonate for acidosis; vasopressor to keep RV coronary perfusion\n- Start **sildenafil before weaning NO** (prevents rebound)\n- AHA 2025 confirms NO first and alkalosis; Atlas PaCO2/pH targets unchecked",
+  "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "A 4-month-old with Down syndrome is suctioned 8 h after AVSD repair: BP 78/45 to 38/20, SpO2 98 to 68%, PA 65/35. Four hours later, narrow-complex tachycardia at 205 with AV dissociation. Diagnoses?",
+  "a": "- First event: **pulmonary hypertensive crisis** – rescue with 100% O2, hyperventilation, sedation/paralysis, iNO\n- Second: **junctional ectopic tachycardia** – cool, correct K/Mg, reduce catecholamines, amiodarone, atrial pacing\n(Atlas worked case, not checked)",
+  "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the paediatric goal-directed perfusion RCT show?",
+  "a": "- Single centre, 312 children\n- AKI **28.1% vs 42.2%** (RR 0.67, 95% CI 0.49 to 0.91)\n- One centre's result, not a universal target\n(Atlas draft, not checked)",
+  "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the 2024 ISHLT candidate guideline replace and cover?",
+  "a": "- Replaces **2006** listing criteria and the **2016** ten-year update\n- Three areas: patient selection, care of particular groups, durable MCS\n- Paediatric co-chairs (Task Forces I and II); ACC/AHA knowledge-chunk format\n- Congenital recommendations with class/level are in Cardiac 15 (TF I part 5)",
+  "sec": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "src": "Peled, ISHLT 2024 candidate guideline (abstract; full text later); Elizer and Mantell, JHLT Open 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do survival and age affect outcomes in paediatric heart transplantation for congenital disease?",
+  "a": "- 3-year survival **79%** congenital vs **88%** cardiomyopathy\n- Single ventricle: longest wait, highest early post-transplant mortality\n- Infants: highest early mortality but first-year survivors do best (graft half-life approaching **20 years**)\n- Adolescents (11-17): significantly lower early survival\n- Previous sternotomy independently predicts lower survival (adult data)",
+  "sec": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "src": "Peled, ISHLT 2024 candidate guideline (abstract; full text later); Elizer and Mantell, JHLT Open 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How does sensitisation affect paediatric heart transplant outcomes?",
+  "a": "- PRA **≥10%** in **15-30%** of paediatric candidates (more in CHD)\n- Causes: previous surgery, homografts, transfusion, MCS\n- PHTS: 6-month survival **77%** with PRA ≥50% vs **93%** without\n- Negative prospective crossmatch: outcomes like unsensitised\n- Positive T-cell CDC crossmatch: **doubles** first-year treated rejection; death/graft loss up **50%**",
+  "sec": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "src": "Peled, ISHLT 2024 candidate guideline (abstract; full text later); Elizer and Mantell, JHLT Open 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How do PVR, bridging, ventilation and ischaemic time affect paediatric heart transplant survival?",
+  "a": "- Indexed PVR **6-9 WU**: no significant rise in 30-day mortality; **>9**: 30-day survival 78.9%\n- **ECMO** bridge: substantially higher in-hospital mortality than VAD\n- Ventilation up to a week does not worsen survival; longer does\n- Ischaemic time **≥4 h** lowers survival, esp. infants; not linked to overall survival in congenital recipients",
+  "sec": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "src": "Peled, ISHLT 2024 candidate guideline (abstract; full text later); Elizer and Mantell, JHLT Open 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the particular issues with heart transplantation after Fontan and with ABO-incompatible infants?",
+  "a": "- Fontan liver disease (nodules, portal hypertension) may persist after heart-only transplant; fibrosis did not raise mortality in one study; combined heart-liver practice varies\n- Post-transplant infection **54% vs 27%** for cardiomyopathy\n- ABO-incompatible infants: one-year survival **similar** to compatible",
+  "sec": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "src": "Peled, ISHLT 2024 candidate guideline (abstract; full text later); Elizer and Mantell, JHLT Open 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the referral recommendations and technical points for transplant in congenital heart disease?",
+  "a": "- 2025 ACC/AHA: joint ACHD and advanced HF assessment (**1, B-NR**); progressive Fontan failure evaluated by HF/transplant cardiologist experienced in adult Fontan (1, B-NR)\n- ISHLT 2023 TF6: assess congenital patients for MCS early, before end-organ dysfunction (**I, B**)\n- Persistent left SVC may need bicaval technique; PTFE membrane at VAD implant aids re-entry",
+  "sec": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "src": "Peled, ISHLT 2024 candidate guideline (abstract; full text later); Elizer and Mantell, JHLT Open 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the RCUK 2025 paediatric compression and shock parameters?",
+  "a": "- **15:2** (two rescuers), **100-120/min**, at least a third of chest depth, max 6 cm; change every 2 min\n- Start compressions: HR **<60** with poor perfusion despite adequate ventilation\n- Shock **4 J/kg** (max 120-200 J); refractory VF/pVT stepwise up to **8 J/kg** (max 360 J)\n- Monitored witnessed VF/pVT: up to **3 stacked shocks**, then CPR 2 min",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "RCUK Paediatric Life Support 2025 (ERC 2025 summary), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What are the RCUK 2025 paediatric adrenaline and amiodarone doses and timing?",
+  "a": "- Adrenaline **10 micrograms/kg** (max 1 mg) IV/IO; ASAP if non-shockable; after **3rd shock** if shockable; then every 3-5 min\n- Amiodarone **5 mg/kg** (max 300 mg) after 3rd shock; 5 mg/kg (page gives max 150 mg) after 5th\n- Lidocaine **1 mg/kg** is the alternative\n- After stacked shocks, adrenaline and amiodarone come after the 5th shock, second amiodarone after the 7th",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "RCUK Paediatric Life Support 2025 (ERC 2025 summary), read in full",
+  "tag": "drug"
+ },
+ {
+  "q": "What intra-arrest diastolic pressure targets, ventilation rates and post-ROSC targets does RCUK 2025 give for children?",
+  "a": "- Diastolic ≥**25 mmHg** infants, ≥**30 mmHg** children\n- Ventilation with airway: 25/min infants, 20 over 1 y, 15 over 8, 10 over 12\n- ROSC: SpO2 **94-98%**; normocapnia; systolic and mean BP above **10th centile** ≥24 h\n- Temperature control ≥24 h, no fever ≥72 h; treat glucose <3.0 mmol/L (or <3.9 with symptoms)",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "RCUK Paediatric Life Support 2025 (ERC 2025 summary), read in full",
+  "tag": "number"
+ },
+ {
+  "q": "What does RCUK 2025 advise for tamponade and shunt or ductal stent obstruction in a cardiac child in arrest?",
+  "a": "- Tamponade (esp. after surgery): urgent pericardiocentesis, mini-thoracotomy, resuscitative thoracotomy or **re-sternotomy**\n- Shunt obstruction: 100% O2, **heparin 50-100 units/kg** then infusion, fluid if hypovolaemic, vasoactives to keep systemic pressure up, immediate expert help\n- \"In the direct post-operative period, immediate re-sternotomy may improve shunt perfusion\"\n- PH: high O2, ECLS if medical treatment fails; ECPR early for selected in-hospital arrest",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "RCUK Paediatric Life Support 2025 (ERC 2025 summary), read in full",
+  "tag": "decision"
+ },
+ {
+  "q": "What does AHA 2025 PALS recommend for shunt obstruction and single-ventricle patients with low output or arrest?",
+  "a": "- Shunt-dependent with suspected obstruction: early transfer to advanced cardiac centre (**1, C-EO**)\n- Suspected shunt obstruction: O2, vasoactives, heparin while preparing intervention (**2a, C-EO**)\n- After stage 1 with low output: timely **ECMO (2a, C-LD)**\n- After stage 1 with arrest: timely **ECPR (2b, C-LD)**\n- After Glenn or Fontan with low output: ECMO may be considered (2b, C-LD)",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "Lasa et al., AHA 2025 PALS Part 8 (full text, classes checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does AHA 2025 PALS recommend for pulmonary hypertensive crisis and myocarditis with arrest?",
+  "a": "- PH crisis: **inhaled NO or prostacyclin first (1, B-R)**\n- Oxygen and induced alkalosis while vasodilators start (2a, C-LD)\n- Refractory PH with low output/respiratory failure: ECMO (2b, C-LD)\n- PH-specific drugs during CPR: benefit unknown (2b, C-EO)\n- **Myocarditis with arrest: early ECPR (2a, B-NR)**\n- Refractory IHCA with ECPR programme: ECPR (2b, C-LD)",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "Lasa et al., AHA 2025 PALS Part 8 (full text, classes checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What survival figures support ECMO and ECPR in single-ventricle patients (AHA 2025 evidence)?",
+  "a": "- After stage 1: ECMO **31-53%**; ECPR **32-57%** (HLHS stage 1, 32-36%)\n- After stage 2: ECMO 41%, ECPR 44-45%\n- After Fontan: ECPR **27%**, postoperative ECMO 35%\n- Hypercarbia raised PVR by **54%** and mean PA pressure by 34%",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "Lasa et al., AHA 2025 PALS Part 8 (full text, classes checked)",
+  "tag": "number"
+ },
+ {
+  "q": "When should the chest be reopened in a child who arrests after cardiac surgery?",
+  "a": "- Adult ERC/STS: resternotomy for non-VF/VT arrest not resolved within **5 min** once airway and breathing causes excluded\n- AHA paediatric statement (2018): early sternal opening within the first minutes in the immediate postoperative period, but **no fixed time for children**",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "ERC/STS adult guidance; AHA 2018 statement via Shah 2024; Shah, Cardiol Young 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What did the \"CRACK the chest\" simulation programme (Shah 2024) show?",
+  "a": "- **75%** of nurses had never seen a resternotomy\n- After simulation (role cards, labelled cart, video, weekly huddles): cart set-up 503 to 379 s; internal paddles 530 to 339 s; defibrillator **257 to 96 s**; blood at bedside 534 to 343 s\n- Time to first adrenaline unchanged (164 to 129 s, p=0.13)\n- Gains mostly held at 6 months; simulation only, **no patient outcomes**",
+  "sec": "Cardiac arrest after paediatric cardiac surgery: RCUK 2025, AHA 2025 and resternotomy",
+  "src": "ERC/STS adult guidance; AHA 2018 statement via Shah 2024; Shah, Cardiol Young 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the RCH Melbourne acceptable heart rate and systolic BP ranges at term, 1 year, 4 years and 10 years?",
+  "a": "- Term (3.5 kg): HR 120-170; RR 25-60; SBP 60-95\n- 1 year (10 kg): HR 105-150; RR 20-45; SBP 70-105\n- 4 years (15 kg): HR 80-150; RR 17-30; SBP 75-110\n- 10 years (30 kg): HR 60-130; RR 15-25; SBP 85-120\n- Wider than Nelson (hospital acceptable ranges, not resting norms): say which table you quote",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "RCH Melbourne acceptable ranges (July 2023)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the paediatric systolic and mean BP 50th and 5th centiles at 1 month, 1 year, 5 and 10 years?",
+  "a": "- Systolic 50th: 75 / 95 / 100 / 110\n- Systolic 5th: **50 / 70 / 75 / 80**\n- Mean 50th: 55 / 70 / 75 / 75\n- Mean 5th: **40 / 50 / 55 / 55**\n- After ROSC: mean above 5th centile, aim between 5th and 50th\n- Haemorrhagic shock: permissive hypotension (mean at 5th) may be considered, **not with brain injury**",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "RCUK PALS 2021 (updated 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "How is paediatric weight estimated, and what fluid, adrenaline and defibrillation doses does RCUK PALS give?",
+  "a": "- Weight: measured, then length tape, then drug chart, then **(age + 4) × 2** up to 10 years; IBW if obese\n- Fluid: **10 ml/kg** crystalloid boluses, up to 40-60 ml/kg in first hour if responding; haemorrhage no more than **20 ml/kg** crystalloid\n- Adrenaline 10 micrograms/kg; defibrillation 4 J/kg",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "RCUK PALS 2021 (updated 2024)",
+  "tag": "number"
+ },
+ {
+  "q": "What did RCUK 2025 change in paediatric life support, as summarised by DFTB?",
+  "a": "- Bolus cap raised **250 to 500 ml** in adolescents (≥14); balanced crystalloid suggested\n- Refractory VF/VT shocks escalating to max **8 J/kg**\n- **Noradrenaline** first-line vasopressor; **adrenaline** first-line inotrope; **milrinone** first-line inodilator\n- No more than **5 min** for IV access before intraosseous",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "DFTB summary of RCUK 2025 (2025 values table not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the blood volume of neonates, and what defines massive transfusion?",
+  "a": "- Term neonate about **85 ml/kg**; preterm about **100 ml/kg**\n- A 3.5 kg baby has about 300 ml, so 30 ml is **10%** of the circulation (arithmetic)\n- Massive transfusion: replacing **more than one blood volume in 24 h**",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "Lau, Canadian Blood Services Clinical Guide to Transfusion ch. 13 (2024)",
+  "tag": "number"
+ },
+ {
+  "q": "What are normal paediatric haemoglobin values, and what is the physiological nadir?",
+  "a": "- Day 1 about **184 g/L**; 1 month 140 (100); 2 months 115 (90); 3 months 115 (95)\n- 6 m-2 y 120 (105); 2-6 y 125 (115); 6-12 y 135 (115)\n- Nadir: Hb falls to about **115 g/L** over first 3 months; lower and earlier in preterm (88-94 at 2 months)\n- Adult values by about 12 years",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "Lau, Canadian Blood Services Clinical Guide to Transfusion ch. 13 (2024)",
+  "tag": "number"
+ },
+ {
+  "q": "What volumes of red cells, platelets and plasma are given to children, and what thresholds does the Canadian guide use in cardiac patients?",
+  "a": "- Red cells **10-20 ml/kg**; **15 ml/kg raises Hb ~20 g/L**\n- Platelets 5-10 ml/kg (raises term infant count 50-100 × 10⁹/L)\n- Plasma 10-15 ml/kg (about 20% rise in factors)\n- Neonates with CHD or respiratory distress: Hb **<120 g/L**\n- ECMO: Hb <130 g/L, platelets >100 (not UK BSH thresholds)",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "Lau, Canadian Blood Services Clinical Guide to Transfusion ch. 13 (2024)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the paediatric reference ranges for sodium, potassium, bicarbonate and creatinine?",
+  "a": "- Sodium: 0-1 week 131-144; then 133-146\n- Potassium: 0-4 weeks **3.4-6.0**; 4 weeks-17 y 3.5-5.0 (Bristol 4 wk-1 y 3.5-5.7)\n- Bicarbonate 0-16 y 19-28 (adult 22-29)\n- Creatinine: 0-14 days **27-81**; 14 days-1 y **14-34**; 1-3 y 15-31; 12 y 36-67 µmol/L\n- Quote your own lab's range",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "Manchester UFT biochemistry ranges (Aug 2024); North Bristol ranges",
+  "tag": "number"
+ },
+ {
+  "q": "What are the paediatric ranges for glucose, calcium, phosphate, albumin, lactate, CK and ammonia?",
+  "a": "- Fasting glucose: 0-6 days 2-6.1; 8 days-17 y 3-6.5\n- Total Ca: <1 y 2.16-2.74; 1-18 y 2.31-2.64\n- Phosphate: <1 month 1.4-2.8; 1 m-1 y 1.2-2.2\n- Albumin: 0-28 days 25-35; to 6 m 28-40; then 30-45\n- Lactate 0.6-2.5 all ages; Troponin T 0-14 ng/L (no paediatric range)\n- CK 0-90 days 1-475; ammonia first month up to 100, then 40",
+  "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "src": "Manchester UFT biochemistry ranges (Aug 2024); North Bristol ranges",
+  "tag": "number"
+ },
+ {
+  "q": "What new guidance on paediatric antithrombotic management and heart failure should be checked against the notes?",
+  "a": "- **AATS 2026 expert consensus** on antithrombotic management of neonates and infants undergoing cardiac interventions (5 May 2026; **34 statements**: haemostasis, bypass/catheter, shunts, conduits, baffles, coronary, bridging)\n- Check the shunt obstruction line (heparin 50-100 units/kg then infusion) against it; no statements read\n- **ISHLT 2025 paediatric heart failure guideline** (update from 2014); title only",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline Central rundown (secondary list only); ISHLT list page",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 19 kg 4-year-old with Kawasaki giant aneurysms re-thromboses after recanalisation: EF 20%, VT resistant to amiodarone. What is your rescue and how would you cannulate?",
+  "a": "- Cardiogenic shock (exclude hypovolaemic, septic, mixed)\n- **VA ECMO**: commonest paediatric MCS, any size; only option if hypoxaemia adds to pump failure\n- Cannulation: neck (carotid + jugular) or, **above ~15 kg, groin** with femoral **chimney graft** or distal perfusion catheter; central via sternotomy\n- Here: femoral VA with chimney graft",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 86",
+  "tag": "viva"
+ },
+ {
+  "q": "On paediatric VA ECMO, how do you manage the LV, and why move to a VAD?",
+  "a": "- **Decompress the LA**: septostomy, transseptal drain or allow ejection; watch echo for distended LV and pulmonary oedema\n- ECMO beyond about **two weeks** raises complications; as bridge, more waiting-list deaths and worse post-transplant survival\n- VAD unloads better (more recovery/explant), fewer complications, better bridging, lowers PEDIMACS profile",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 86",
+  "tag": "viva"
+ },
+ {
+  "q": "Which short-term paediatric MCS devices are chosen by size?",
+  "a": "- **PediMag**: under 10 kg, 0.4-1.7 L/min\n- **CentriMag**: 2-10 L/min\n- **Rotaflow**: BSA <1.3 m²\n- **Impella 2.5** (BSA 0.6-1.3) and **5.0** (>1.2)\n- **TandemHeart** (>1.3, up to 5 L/min; transseptal LA inflow, better unloading than Impella)\n- Right side: ECMO, Impella RP, TandemHeart",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 86",
+  "tag": "classification"
+ },
+ {
+  "q": "Which durable VADs are options for children with chronic failure, and what is the current status of HVAD?",
+  "a": "- **Berlin Heart EXCOR** (PEDIMACS worse than 3): all sizes, pneumatic paracorporeal pumps **10-80 mL**; LV apex or LA inflow; allows extubation and walking\n- Bigger children: intracorporeal pumps or SynCardia TAH after CT fit-testing\n- **HVAD withdrawn**: Medtronic stopped sale and new implants **3 June 2021** (more neurological events/stroke, higher mortality, restart failures); book 2020 listed it down to BSA 0.6 m²",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios ch. 86 (book 2020) with current position checked 18 Dec 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the PEDIMACS (INTERMACS) profiles 1 to 7?",
+  "a": "1. Critical shock\n2. Progressive decline\n3. Stable on inotropes\n4. Resting symptoms\n5. Exertion intolerant\n6. Exertion limited\n7. Advanced NYHA III",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios ch. 86 (book 2020) with current position checked 18 Dec 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "How are paediatric ECMO and VADs anticoagulated?",
+  "a": "- ECMO and centrifugal pumps: **heparin** (or bivalirudin)\n- **EXCOR**: more – heparin plus **two or more antiplatelet drugs** (heparin replaceable by bivalirudin, enoxaparin or warfarin)\n- Intracorporeal pumps: **warfarin plus antiplatelet**",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios ch. 86 (book 2020) with current position checked 18 Dec 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the curveballs on single ventricle failure and destination therapy in paediatric MCS?",
+  "a": "- Single ventricle failure at any stage; after Fontan it may be **ventricular** (systemic) or **Fontan** (pulmonary-side) failure\n- Fontan patients are the likeliest VAD candidates\n- Destination therapy: muscular dystrophy, incurable cancer, some graft failures\n- Complications: bleeding, thrombosis, stroke, infection",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios ch. 86 (book 2020) with current position checked 18 Dec 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the pearls and pitfalls in paediatric ECMO cannulation and LVAD implantation?",
+  "a": "- **Size the carotid cannula to the artery**\n- Arterial cannula pushed too far can block the arch, injure the wall or turn retrograde onto the aortic valve (AR)\n- After LVAD prevent RV failure: NO, inotropes, careful fluids, **early RVAD**\n- Point apical inflow **away from the septum** to prevent suction\n- EXCOR on bypass with arrest, cannulas tunnelled",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA Clinical Scenarios ch. 86 (book 2020) with current position checked 18 Dec 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the current status of the Infant Jarvik 2015 pump?",
+  "a": "- Book (2020): PumpKIN, randomised vs EXCOR, being redesigned as single-arm\n- Current: first-in-human feasibility (JHLT May 2024): **7 children**, 6 transplanted, 1 recovered and explanted; median support **149 days**; one ischaemic stroke; one moved to Berlin Heart for RV failure\n- Not approved; expanded trial of 22 at 14 US + 2 European centres from late 2024\n- EXCOR remains the only durable VAD for small children",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA ch. 86 (book 2020); Stanford Medicine news 7 May 2024 (current position)",
+  "tag": "trial"
+ },
+ {
+  "q": "What survival does paediatric cardiac ECMO achieve, compared with the EXCOR IDE result?",
+  "a": "- Cardiac ECMO: **40-50%** survival to discharge; about 90% after discharge (TSRA ch. 86)\n- EXCOR IDE: 90% to transplant or explant vs 67-75% ECMO controls (ch. 112)\n- Different end points",
+  "sec": "Viva case: Kawasaki infarction in a 4-year-old, from ECMO to a VAD (TSRA Clinical Scenarios ch. 86)",
+  "src": "TSRA ch. 86 vs ch. 112 (different end points)",
+  "tag": "number"
+ }
+]

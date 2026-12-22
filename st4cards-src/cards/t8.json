@@ -1,0 +1,919 @@
+[
+ {
+  "q": "How has UK fitness-for-lung-resection guidance evolved?",
+  "a": "- **BTS 2001**: first UK fitness guidance\n- **BTS/SCTS 2010**: tripartite assessment\n- **NICE NG122** (2019, updated 2024): current UK standard\n- **ERS/ESTS 2025**: transfer-factor tiers, VE/VCO₂ slope, risk-stratified consent",
+  "sec": "Fitness for surgery: how the guidance evolved",
+  "src": "MDT course notes (Thoracic)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the tripartite assessment of fitness for lung resection?",
+  "a": "- **Operative death**: Thoracoscore; STS pulmonary resection calculator\n- **Perioperative cardiac event**: cardiac risk assessment per NICE NG122\n- **Postoperative breathlessness**: ppoFEV1 and ppoTLCO; surgery can still be offered **below 30%** if the patient accepts the QoL effect",
+  "sec": "Fitness for surgery: how the guidance evolved",
+  "src": "MDT course notes; NICE NG122",
+  "tag": "decision"
+ },
+ {
+  "q": "What exercise test thresholds are used before lung resection, and how do sources differ?",
+  "a": "- 6MW: **over 400 m**; below, expect complications\n- VO₂ max as taught: **under 12** unsafe, **over 15** acceptable, between grey\n- NICE: over 15 for good function\n- ERS/ESTS: **under 10 high risk, over 20 low risk**\n- Smartwatch estimates are not a substitute",
+  "sec": "Fitness for surgery: how the guidance evolved",
+  "src": "MDT course notes; NICE; ERS/ESTS (as listed in notes)",
+  "tag": "number"
+ },
+ {
+  "q": "How should a patient be optimised before lung resection?",
+  "a": "- Inhaler therapy\n- **Smoking cessation** whenever they present – do not delay surgery for it\n- Pulmonary rehabilitation or prehabilitation",
+  "sec": "Fitness for surgery: how the guidance evolved",
+  "src": "MDT course notes",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a contralateral ground-glass nodule affect staging of a T2 N0 lower lobe tumour?",
+  "a": "- Ground-glass nodule in the other lung is far more likely a **separate adenocarcinoma-spectrum lesion** than a metastasis\n- Should **not upstage** the dominant tumour\n- Treat the dominant lesion; keep GGN under surveillance\n- Two solid nodules in the same lobe = **T3**",
+  "sec": "Case 1: right lower lobe tumour with a contralateral ground-glass nodule",
+  "src": "MDT course case 1",
+  "tag": "decision"
+ },
+ {
+  "q": "When does a lung tumour go to staging EBUS even without nodal avidity, and what is the UK benign resection rate?",
+  "a": "- Size **over 3 cm** is itself an indication (30 mm lesion goes to EBUS)\n- UK benign resection rate about **5%** (elsewhere in the notes: ~10% or less acceptable)\n- After CABG: patent LIMA often adherent to LUL – check course on CT; plan anticoagulation",
+  "sec": "Case 2: cavitating right upper lobe lesion after CABG",
+  "src": "MDT course case 2",
+  "tag": "decision"
+ },
+ {
+  "q": "Outline the BTS pulmonary nodule pathway as taught.",
+  "a": "- Clearly benign (hamartoma, perifissural), **under 5 mm**, or unfit: discharge\n- From **8 mm**: Brock; **under 10%** surveillance; **over 10%** PET-CT and Herder\n- Herder **over 70%** → surgery\n- VDT **under 400 days** likely malignant\n- Sub-solid with suspicious PET: frozen section or biopsy; SABR alternative",
+  "sec": "Case 2: cavitating right upper lobe lesion after CABG",
+  "src": "MDT course case 2 (BTS pathway as taught)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you get tissue in suspected N3 disease with a supraclavicular node?",
+  "a": "- First question: are high nodes above or below the clavicle? **Station 1 is N3**\n- Ultrasound-guided neck node biopsy is quicker, safer and proves N3 (vs EBUS)\n- BTS staging CT covers neck, thorax and abdomen",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the TNM 9 T descriptors for lung cancer.",
+  "a": "- **T1** ≤3 cm; surrounded by lung/visceral pleura; lobar or peripheral bronchus (≤10 mm T1a; 11 mm T1b)\n- **T2** >3–5 cm (T2a to 4, T2b to 5); main bronchus without carina; visceral pleura\n- **T3** >5–7 cm; parietal pleura, chest wall, pericardium, phrenic, azygos\n- **T4** >7 cm; mediastinum, thymus, trachea, carina, RLN, vagus, oesophagus, diaphragm",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3 (TNM 9 as taught; T2 corrected)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the nodal map rules for N category in lung cancer?",
+  "a": "- N1: ipsilateral hilar/intrapulmonary (**stations 10–14**)\n- N2: ipsilateral mediastinal (**2–9**)\n- N3: contralateral or supraclavicular (**station 1**)\n- 4R extends across front of trachea to its left border; for a right tumour **4L is N3**\n- Describe bulky nodes as bulky",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3",
+  "tag": "classification"
+ },
+ {
+  "q": "Where are the boundaries between stations 4R/10R, 4L/10L and 10/11?",
+  "a": "- 4R → 10R at **lower margin of the azygos vein**\n- 4L → 10L at **upper border of the left PA**\n- Station 10 on main bronchus and primary trunk; station 11 beyond the first division\n- Station 2 above arch and brachiocephalic vein; 7 at carina; 6 para-aortic",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which nodal stations can mediastinoscopy and EBUS/EUS reach?",
+  "a": "- **Mediastinoscopy**: 2R, 2L, 4R, 4L, 7, proximal 10R/10L (not reliably – only proximal hilar)\n- **EBUS with EUS**: 2R, 2L, 3P, 4R, 4L, 7, 8, 10, 11; left adrenal and liver\n- Station 8 and adrenal are reached by **EUS** (or EUS-B), not EBUS itself",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3; 'Where my notes differ'",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which nodal stations can VATS and thoracotomy reach on each side?",
+  "a": "- VATS left: **5, 6**, 7, 8, 9, 10, 11\n- VATS right: **2R, 4R**, 7, 8, 9, 10, 11\n- Thoracotomy right: 2, 4, 7, 8, 9, 10–14\n- Thoracotomy left: 5, 6, 7, 8, 9, 10–14\n- Image-guided needle: station 1, supraclavicular, axilla, metastases",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the limitations of EBUS?",
+  "a": "- Gives **cytology, not histology**\n- Lymphoma needs architecture – cytology inadequate\n- Cell numbers may be too low for EGFR and PD-L1 → repeat, CT core or surgical biopsy\n- NPV ~0.85–0.9 as noted; ASTER: **sensitivity 94%** endosonography + surgical staging vs **85%** alone (not NPV)\n- Anthracosis makes nodes PET-avid – true negative",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3; ASTER trial (corrected 29 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "When does NICE advise mediastinoscopy after EBUS, and what is a Chamberlain procedure?",
+  "a": "- NICE: mediastinoscopy when **EBUS negative but node PET-positive**\n- **Chamberlain**: anterior mediastinotomy via 2nd or 3rd ICS with costal cartilage excision; on the left reaches **stations 5 and 6**\n- Higher risk than mediastinoscopy; now replaced by VATS",
+  "sec": "Case 3: left upper lobe tumour with N3 nodes",
+  "src": "MDT course case 3; NICE",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you interpret a Herder score of 13% in a 14 mm nodule?",
+  "a": "- **10–70%** band = uncertain → needs tissue\n- Under 10% follow; **over 70%** treat as cancer\n- Beware PET misregistration from respiratory motion near diaphragm and hilum – check fused images",
+  "sec": "Case 4: 14 mm upper lobe nodule in a never-smoker",
+  "src": "MDT course case 4",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the pneumothorax risks of CT-guided lung biopsy?",
+  "a": "- Pneumothorax about **1 in 4**; about **1 in 20** need intervention\n- Risk follows **depth of aerated lung** crossed\n- Little lung in path or larger tumour tamponades the tract\n- Tract can be sealed on withdrawal",
+  "sec": "Case 4: 14 mm upper lobe nodule in a never-smoker",
+  "src": "MDT course case 4",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the diagnostic sequence for a middle lobe lesion against the heart?",
+  "a": "1. Brock and Herder\n2. CT-guided biopsy if feasible\n3. Otherwise navigational or **robotic bronchoscopy**\n4. Otherwise resection with frozen section",
+  "sec": "Case 5: middle lobe lesion near the heart",
+  "src": "MDT course case 5",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe adenocarcinoma and squamous lung cancer pathology and markers.",
+  "a": "- **Adenocarcinoma** 40–50%: peripheral, glandular/mucin; acinar, papillary, lepidic (better prognosis), mucinous; **TTF-1, Napsin-A**; test EGFR, ALK, ROS1\n- **Squamous** 20–25%: smoking, central (sleeve); keratinisation, intercellular bridges; **p40** (more specific than p63), CK5/6\n- Squamous tumour: consider head and neck primary",
+  "sec": "Case 5: middle lobe lesion near the heart",
+  "src": "MDT course case 5",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe small cell and carcinoid pathology, and Ki-67.",
+  "a": "- **Small cell** ~10%: small cells, nuclear moulding, high mitoses; synaptophysin, chromogranin, INSM1, CD56; high Ki-67\n- **Carcinoid** 1–2%: typical low grade, salt-and-pepper; atypical more mitoses or necrosis\n- Ki-67 = proportion of cells cycling: **under 1%** slow; **over 80%** rapid (small cell)\n- TTF-1 can be negative in a lung primary",
+  "sec": "Case 5: middle lobe lesion near the heart",
+  "src": "MDT course case 5",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you stage a 65 mm part-solid tumour, node-negative on EBUS, and what are the options?",
+  "a": "- **T3 N0, stage IIB** (mediastinal invasion → T4)\n- As taught: measure the whole lesion; TNM assigns clinical T from the **solid component** (clarify)\n- Options: neoadjuvant/perioperative chemo-immunotherapy then surgery; CRT or radical RT if unresectable\n- Too large for SABR (5 cm in guidance; ~6 cm in practice as taught)",
+  "sec": "Case 6: 65 mm tumour, node-negative on EBUS",
+  "src": "MDT course case 6; 'Where my notes differ'",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise CheckMate 816 and KEYNOTE-671.",
+  "a": "- **CheckMate 816**: stage IB–IIIA, neoadjuvant nivolumab + chemo; surgery performed **83.2% vs 75.4%**\n- Target as taught: tumours **over 4 cm** or node-positive up to single-station N2 (N2a)\n- **KEYNOTE-671**: stage II–IIIB, perioperative pembrolizumab\n- EGFR-positive: surgery then adjuvant **osimertinib**",
+  "sec": "Case 6: 65 mm tumour, node-negative on EBUS",
+  "src": "MDT course case 6",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the surgical challenges after neoadjuvant chemo-immunotherapy?",
+  "a": "- Hilar inflammation and fibrosis; dense nodal adhesions → vascular injury risk\n- **Radiological response does not predict ease of dissection**\n- Immunotherapy pneumonitis reduces reserve; hepatitis common; toxicity can delay surgery\n- Early steroids can blunt immunotherapy\n- Conversion acceptable; England series: CR **31.4%** (41.9% if PD-L1 >50%), lobectomy 85%, conversion **18.7%**",
+  "sec": "Case 6: 65 mm tumour, node-negative on EBUS",
+  "src": "MDT course case 6 (Shackcloth England real-world series)",
+  "tag": "complication"
+ },
+ {
+  "q": "Bilateral lung adenocarcinomas in one patient: why does the multifocal vs metastatic call matter?",
+  "a": "- Differential: multifocal adenocarcinoma or **synchronous primaries**\n- Metastatic: palliative systemic therapy, prognosis ~12–18 months (9–12 with doublet chemo; not checked)\n- If two lesions judged synchronous: resect both, or SABR to one or both\n- **Calling it metastatic removes a curative option**",
+  "sec": "Case 7: cystic lesion with a mural nodule, and a second lesion",
+  "src": "MDT course case 7 (prognosis figures not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is transfer factor (TLCO) measured?",
+  "a": "- Exhale, rapidly inhale O2/helium/trace CO, **hold 10 seconds**, exhale\n- Discard dead space; analyse alveolar sample\n- CO uptake measures membrane transfer; **helium dilution** gives alveolar volume\n- Helium underestimates TLC with gas trapping or obesity; plethysmography reserved for LVRS work-up",
+  "sec": "Case 8: gas transfer and KCO",
+  "src": "MDT course case 8",
+  "tag": "physiology"
+ },
+ {
+  "q": "What causes reduced and increased transfer factor?",
+  "a": "- **Reduced**: emphysema, ILD, pulmonary vascular disease, anaemia, reduced alveolar volume\n- **Increased**: pulmonary haemorrhage, polycythaemia, increased pulmonary blood volume, exercise",
+  "sec": "Case 8: gas transfer and KCO",
+  "src": "MDT course case 8",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you interpret TLCO with KCO?",
+  "a": "- Both normal: normal transfer\n- **TLCO reduced, KCO preserved**: reduced ventilated volume – chest wall defect, restriction (scoliosis, obesity)\n- Both reduced: emphysema, ILD, pulmonary vascular disease\n- TLCO normal, KCO reduced: large alveolar volume masking impaired efficiency",
+  "sec": "Case 8: gas transfer and KCO",
+  "src": "MDT course case 8",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is predicted postoperative transfer factor banded for risk?",
+  "a": "- **Over 60%** low risk\n- **40–59%** intermediate\n- **30–40%** high risk\n- NICE: discuss risk and likely need for ICU",
+  "sec": "Case 8: gas transfer and KCO",
+  "src": "MDT course case 8; NICE",
+  "tag": "number"
+ },
+ {
+  "q": "What SABR fractionation is used depending on tumour location?",
+  "a": "- Clear of chest wall and airways: **54 Gy in 3 fractions**\n- Peripheral against chest wall: **55 Gy in 5** (rib fracture)\n- 1–2 cm from bronchial tree or near aorta: **8 fractions**\n- Nothing within **1 cm** of the bronchial tree (necrosis; ultracentral, HILUS definition)\n- Tumour against the heart not suitable",
+  "sec": "Case 9: 11 mm lower lobe tumour, SABR or surgery",
+  "src": "MDT course case 9 (oncologist teaching)",
+  "tag": "number"
+ },
+ {
+  "q": "How is lung SABR planned and delivered?",
+  "a": "- **4D planning CT** (~10 phases across breathing) → motion envelope + margin\n- **Cone-beam CT** before each fraction\n- Immobilisation: notes said thermoplastic mask, but lung SABR normally uses a **vacuum bag or body frame** (check)\n- SABR does not treat the lymphatics",
+  "sec": "Case 9: 11 mm lower lobe tumour, SABR or surgery",
+  "src": "MDT course case 9; 'Where my notes differ'",
+  "tag": "technique"
+ },
+ {
+  "q": "What evidence compares SABR and surgery for early lung cancer?",
+  "a": "- **MISSILE**: 40% viable cancer after SABR\n- **STARS/ROSEL pooled** (Chang, not Roth): 3-year survival 95% SABR vs 79% surgery\n- BMJ elderly SABR vs sublobar: surgery better\n- **JCO England emulation**: 3-year mortality 30.3% SABR vs 21.6% surgery; over-80s gap 4.3 points, NS (SORT)\n- Revised STARS: single arm",
+  "sec": "Case 9: 11 mm lower lobe tumour, SABR or surgery",
+  "src": "MDT course case 9; SORT check 29 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the faculty conclusion on SABR vs surgery, and what are the UK size limits?",
+  "a": "- SABR is good and can be first-line for **T1–2 N0 M0**\n- For patients fit for either, **surgery has the better survival data**\n- NICE and UK Consortium: SABR for **T1a–T2b, 5 cm or less**",
+  "sec": "Case 9: 11 mm lower lobe tumour, SABR or surgery",
+  "src": "MDT course case 9; NICE",
+  "tag": "decision"
+ },
+ {
+  "q": "A part-solid nodule's solid component grows from 3 to 6 mm with low PET uptake. What do you do?",
+  "a": "- **Do not discharge on low PET** – part-solid adenocarcinomas often not avid\n- Check serial CTs are comparable\n- Doubled solid component = new/enlarging solid component (BTS) → reopens biopsy, excision or surveillance\n- Ask what a non-diagnostic biopsy would change; options: biopsy, sublobar resection with frozen section, short-interval CT",
+  "sec": "Case 10",
+  "src": "Course pack teaching case (fictional)",
+  "tag": "decision"
+ },
+ {
+  "q": "A PET-avid 4R node was incompletely sampled at EBUS. How should it be staged and handled?",
+  "a": "- **Not N0**: a technically inadequate negative is not a negative\n- Review images and stations sampled\n- Decide whether repeat endosonography, EUS(-B) or surgical staging would change treatment; name who arranges it\n- 2026 European guideline drops routine confirmatory mediastinoscopy only after an **adequate** systematic negative",
+  "sec": "Further worked cases from the course pack",
+  "src": "Course pack (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "Peripheral tumour ≤2 cm, ppoFEV1 62%, ppoDLCO 38%. How do you assess?",
+  "a": "- **The lower number (DLCO, high-risk band) drives** assessment\n- Add functional testing (shuttle/stair, then CPET), cardiac risk, frailty\n- Compare lobectomy, segmentectomy, wedge and SABR\n- **CALGB 140503** supports sublobar resection for this size if nodes confirmed negative at operation\n- Neither number decides alone; present risk and patient's view",
+  "sec": "Further worked cases from the course pack",
+  "src": "Course pack (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "How should a lung cancer case be presented at MDT?",
+  "a": "- CT: contrast and phase; axial, coronal, sagittal; lung, mediastinal, bone windows (sagittal best for middle lobe and fissures)\n- PET avidity vs mediastinal blood pool\n- Measure, then T, N, M\n- Fitness: FVC, FEV1, ratio, TLCO, then ppo values\n- Mass **3 cm or more**; nodule smaller\n- Biopsy the site that proves the **highest stage**; NICE: tissue before surgery where possible",
+  "sec": "How to present a case",
+  "src": "MDT course notes; NICE",
+  "tag": "viva"
+ },
+ {
+  "q": "Why does the lung cancer MDT matter, and what causes poor MDT decisions?",
+  "a": "- Produces an investigation and management plan for each patient; mandated under NICE NG122 (every working diagnosis discussed, 1.2.30)\n- Outcome is a record of the conversation and part of the **medicolegal defence**: write reasoning and uncertainty, not only the decision\n- Poor decisions: limited information, large egos, members too quiet",
+  "sec": "MDT course: principles",
+  "src": "ST4 course slides, slide 2; NICE NG122",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the standard outcomes of a lung cancer MDT?",
+  "a": "- Further investigation (PET-CT, EBUS, brain MRI, lung function, exercise test)\n- Treatment recommendation (surgery, RT, SACT)\n- Interval surveillance (BTS nodule pathway)\n- Enhanced supportive care\n- Staging (TNM 9 recorded)\n- Trial recruitment\n- Referral rejected",
+  "sec": "MDT course: principles",
+  "src": "ST4 course slides, slide 2",
+  "tag": "decision"
+ },
+ {
+  "q": "The MDT recommends surgery but the patient wants SABR. What do you do?",
+  "a": "- The MDT **recommends**; the **patient decides** after a consent discussion of both\n- Record the alternative offered\n- Present cases as: stage (with evidence), operability (tripartite), options, recommendation and what would change it",
+  "sec": "MDT course: principles",
+  "src": "ST4 course slides",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you calculate ppoFEV1 and ppoDLCO for a right lower lobectomy (FEV1 69%, DLCO 46%)?",
+  "a": "- RLL = **5 of 19 segments**; 14/19 remain\n- ppoFEV1 69 × 14/19 = **51%**\n- ppoDLCO 46 × 14/19 = **34%**\n- Below 40%: high risk (ERS/ESTS 2025) → CPET; above NICE's 30% line (NICE 1.4.12 offers treatment even below 30% if risk accepted)",
+  "sec": "MDT course case 1: right lower lobe tumour with a contralateral ground-glass nodule (fitness assessment)",
+  "src": "ST4 course slides 4–15 (arithmetic from notes)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the course conclude for the 68-year-old with RLL tumour, PS 2, DLCO 46%?",
+  "a": "- Stage per slide summary: **T1b N0 M0** (earlier lecture notes: T2 N0 M0 – slide is the final answer)\n- Recommendation: **surgical resection**; SABR if he declines\n- Low ppo value is not a contraindication: CPET; peak VO2 **over 15** supports lobectomy (NICE 1.4.14); **under 10** → sublobar or SABR (ERS/ESTS, ESMO)\n- GGN does not make him M1a",
+  "sec": "MDT course case 1: right lower lobe tumour with a contralateral ground-glass nodule (fitness assessment)",
+  "src": "ST4 course slide 15; NICE NG122",
+  "tag": "viva"
+ },
+ {
+  "q": "What does NICE NG122 say about exercise testing and global risk scores?",
+  "a": "- Two exercise options: **shuttle walk** (low tech) and **CPET** (high tech)\n- Global score such as Thoracoscore (NICE 1.4.1), though UK series show **weak discrimination**\n- Cardiac assessment NICE 1.4.2–1.4.8\n- Spirometry and TLCO for all; exercise test when ppo values reduced",
+  "sec": "MDT course case 1: right lower lobe tumour with a contralateral ground-glass nodule (fitness assessment)",
+  "src": "ST4 course slides 7–15; NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "How are pulmonary nodules typed and what are the BTS 2015 solid nodule thresholds?",
+  "a": "- Solid or sub-solid (part-solid or pure GGN)\n- Discharge: benign features, **under 5 mm or 80 mm³**, or unfit\n- Surveillance: **under 8 mm or 300 mm³**\n- Otherwise Brock; **≥10%** → PET-CT and Herder; **>70%** → excision or non-surgical treatment\n- Solid surveillance at **3 months and 1 year** (6-month scans not evidence-based)",
+  "sec": "MDT course case 2: cavitating right upper lobe squamous cell carcinoma after CABG (nodule pathways)",
+  "src": "ST4 course slides 19–30; BTS 2015",
+  "tag": "guideline"
+ },
+ {
+  "q": "Walk through the BTS treatment algorithm for a malignant-probability nodule.",
+  "a": "- **Fit**: wedge with frozen section and completion lobectomy under same anaesthetic; or biopsy then lobectomy; or segmentectomy if lobectomy not tolerated\n- **Unfit**: biopsy if safe; if malignant or not biopsiable: SABR, RFA or conventional radical RT\n- Herder 10–70%: biopsy, excision biopsy or surveillance by preference",
+  "sec": "MDT course case 2: cavitating right upper lobe squamous cell carcinoma after CABG (nodule pathways)",
+  "src": "ST4 course slides; BTS 2015",
+  "tag": "decision"
+ },
+ {
+  "q": "What workup does a 69-year-old with a cavitating RUL squamous cancer after CABG on rivaroxaban need?",
+  "a": "- Contrast CT chest, liver, adrenals, lower neck; PET-CT; tissue\n- Squamous + cavity: exclude **TB** (send for mycobacteria) and a **head-and-neck primary**\n- Written perioperative anticoagulation plan (stop/restart by renal function and bleeding risk)\n- Check graft course (LIMA matters for LUL)\n- NICE: no surgery within **30 days of MI**\n- Stage: slide T1b N0 vs earlier '30 mm' note – check measurement",
+  "sec": "MDT course case 2: cavitating right upper lobe squamous cell carcinoma after CABG (nodule pathways)",
+  "src": "ST4 course slides 16–31; NICE 1.4.2",
+  "tag": "viva"
+ },
+ {
+  "q": "How many segments does each lobe hold for ppo calculation, and what is ppo after RUL lobectomy (FEV1 69%, DLCO 52%)?",
+  "a": "- RUL **3**, RML **2**, RLL **5**, LUL **5** of 19 segments\n- RUL: 16/19 remain → ppoFEV1 **58%**, ppoDLCO **44%**\n- 40–59% = moderate band → stair climb or shuttle, then CPET if poor",
+  "sec": "MDT course case 2: cavitating right upper lobe squamous cell carcinoma after CABG (nodule pathways)",
+  "src": "ST4 course case 2 (arithmetic in notes)",
+  "tag": "number"
+ },
+ {
+  "q": "What changes did TNM 9 make to N2 and M1c, and how are T1–2 N2 stages grouped?",
+  "a": "- **N2a** single station; **N2b** multiple stations\n- **M1c1** multiple metastases in one organ system; **M1c2** several systems\n- T1 N2a **IIB**; T2 N2a **IIIA**; T1 N2b IIIA; T2 N2b **IIIB**; T3/T4 with N3 **IIIC**",
+  "sec": "MDT course case 3: left upper lobe tumour with PET-avid nodes (TNM 9, nodal stations and routes to tissue)",
+  "src": "ST4 course slides 34, 55; checked against IASLC proposal",
+  "tag": "classification"
+ },
+ {
+  "q": "LUL tumour with PET-avid stations 5 and 6 and a 4R node. Stage it and how do you prove it?",
+  "a": "- 5 and 6: ipsilateral **N2**\n- 4R is contralateral for a left tumour: **N3** → at least **IIIB** (IIIC if T3/T4)\n- Prove the N3 node first: EBUS of 4R, or US-guided biopsy if supraclavicular node\n- PET alone is not staging (NICE)",
+  "sec": "MDT course case 3: left upper lobe tumour with PET-avid nodes (TNM 9, nodal stations and routes to tissue)",
+  "src": "ST4 course slides 36–37",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you reach station 5 nodes?",
+  "a": "Not by standard mediastinoscopy or EBUS:\n- Left anterior mediastinotomy (**Chamberlain**, 2nd/3rd space)\n- Left VATS\n- **Extended cervical mediastinoscopy**\n- Transvascular EBUS/EUS (some operators)",
+  "sec": "MDT course case 3: left upper lobe tumour with PET-avid nodes (TNM 9, nodal stations and routes to tissue)",
+  "src": "ST4 course slides 46, 54; ESTS 2014",
+  "tag": "technique"
+ },
+ {
+  "q": "EBUS of a PET-avid 4L node is negative. What next, and why might EBUS be insufficient?",
+  "a": "- NICE 1.2.22: consider surgical staging if it would change treatment\n- 2026 European guideline: no routine confirmatory mediastinoscopy after an **adequate systematic** negative\n- EBUS insufficient: lymphoma (pooled sensitivity ~**66%**), small samples for EGFR/PD-L1",
+  "sec": "MDT course case 3: left upper lobe tumour with PET-avid nodes (TNM 9, nodal stations and routes to tissue)",
+  "src": "ST4 course slides; NICE NG122; t1",
+  "tag": "decision"
+ },
+ {
+  "q": "What is PET misregistration?",
+  "a": "- PET and CT acquired at **different moments of the breathing cycle**\n- Uptake mapped onto the wrong structure, mostly near diaphragm and hilum\n- Check the fused image against PET and CT separately",
+  "sec": "MDT course case 4: never-smoker with a right upper lobe nodule found during a sepsis admission",
+  "src": "ST4 course slides 58–61",
+  "tag": "viva"
+ },
+ {
+  "q": "When does a post-biopsy pneumothorax need a drain?",
+  "a": "- **Not automatically**: if stable, observe and repeat film\n- Aspirate or drain only if enlarging, symptomatic or hypoxic\n- ~1 in 4 get a pneumothorax; ~1 in 20 need intervention\n- BTS 2023 pleural guideline does not cover iatrogenic pneumothorax",
+  "sec": "MDT course case 4: never-smoker with a right upper lobe nodule found during a sepsis admission",
+  "src": "ST4 course slide 61; Roberts et al. Thorax 2023 (checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why does never-smoker status matter, and how do you read restrictive spirometry with BMI 39?",
+  "a": "- Adenocarcinoma commonest; **driver mutations more likely** → molecular testing even at early stage (adjuvant osimertinib or alectinib)\n- FEV1/FVC 0.81 with FVC 64% = **restrictive**, fits obesity\n- Transfer factor (75%) better guide to parenchymal reserve\n- 14 mm N0 = T1b N0, **IA2**",
+  "sec": "MDT course case 4: never-smoker with a right upper lobe nodule found during a sepsis admission",
+  "src": "ST4 course slides 58–66",
+  "tag": "viva"
+ },
+ {
+  "q": "How do typical and atypical carcinoid differ histologically?",
+  "a": "- **Typical**: **<2 mitoses per 2 mm²**, no necrosis\n- **Atypical**: **2–10 per 2 mm²** and/or punctate necrosis\n- Ki-67 is **supportive only**, not WHO criterion\n- Biopsy: report \"carcinoid NOS\" – atypical often missed on small samples",
+  "sec": "MDT course case 5: screen-detected middle lobe lesion with normal lung function",
+  "src": "ST4 course slides 72–73; TSRA ch. 14; Reuling 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "What resection does a carcinoid need?",
+  "a": "- Typical, peripheral, **under 2 cm**, N0: sublobar with clear margins on frozen section\n- Larger or central typical, **any atypical**, or node-positive: **lobectomy with nodal assessment**\n- PET unreliable for typical carcinoid (low FDG); Ga-68 DOTATATE promising; neither separates typical from atypical\n- 22 pack-years does not automatically mean poor lung function",
+  "sec": "MDT course case 5: screen-detected middle lobe lesion with normal lung function",
+  "src": "ST4 course slides 62–74; TSRA ch. 14",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the perioperative chemo-immunotherapy pathway for resectable NSCLC.",
+  "a": "1. MDT: stage, resectability, fitness, **molecular profile**\n2. Neoadjuvant platinum + immunotherapy\n3. Restaging CT ± PET\n4. MDT reassessment\n5. Anatomical resection with nodes, aim **R0**\n6. ypTNM, pathological response\n7. Adjuvant immunotherapy\nRepeat TLCO after neoadjuvant (pneumonitis)",
+  "sec": "MDT course case 6: part-solid left upper lobe tumour treated with chemo-immunotherapy before surgery",
+  "src": "ST4 course slide 81",
+  "tag": "decision"
+ },
+ {
+  "q": "Who is eligible for neoadjuvant chemo-immunotherapy, and how many cycles?",
+  "a": "- Resectable **stage II to IIIB** (CheckMate 816: IB ≥4 cm to IIIA, 7th ed.) **without EGFR or ALK** alterations\n- EGFR/ALK: surgery and adjuvant targeted therapy – know molecular result before MDT commits\n- **4 cycles** in KEYNOTE-671, AEGEAN, CheckMate 77T; CheckMate 816 gave **3**",
+  "sec": "MDT course case 6: part-solid left upper lobe tumour treated with chemo-immunotherapy before surgery",
+  "src": "ST4 course slides 78–80 (trial figures checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "The restaging scan after neoadjuvant treatment shows progression. What now?",
+  "a": "- CheckMate 816: ~1 in 6 in chemo-IO arm did not reach surgery (83.2% operated) vs ~1 in 4 chemo alone (75.4%)\n- Re-discuss: still resectable and fit → operate\n- Otherwise chemoradiotherapy or radical RT",
+  "sec": "MDT course case 6: part-solid left upper lobe tumour treated with chemo-immunotherapy before surgery",
+  "src": "ST4 course slides; CheckMate 816",
+  "tag": "viva"
+ },
+ {
+  "q": "What 5-year survival follows resection of synchronous multiple primary lung cancers (Nie 2021)?",
+  "a": "- Synchronous primaries (26 studies, 1,788): **45%**\n- Pathological stage I: **62%**\n- Multifocal GGN/lepidic: **93%**\n- Poor factors: **nodal metastasis (HR 2.36), pneumonectomy (HR 2.96)**\n- Sublobar resection not significant (HR 1.29)",
+  "sec": "MDT course case 7: bilateral lesions in a heavy cannabis smoker: multifocal, synchronous or metastatic?",
+  "src": "Nie et al. Clin Lung Cancer 2021 (abstract checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do you tell a second primary lung cancer from a metastasis (IASLC 2016)?",
+  "a": "- **Decisive**: different histological type, or clearly different comprehensive histological profile\n- **Favour separate primaries**: different radiological appearance, growth rate or driver mutations; no nodal or systemic spread\n- Management: tissue from growing lesion, invasive mediastinal staging; if N0 M0 treat both curatively, **lung-sparing**, avoid pneumonectomy",
+  "sec": "MDT course case 7: bilateral lesions in a heavy cannabis smoker: multifocal, synchronous or metastatic?",
+  "src": "ST4 course slides 84–90; IASLC 2016",
+  "tag": "viva"
+ },
+ {
+  "q": "Where did the course notes differ from published sources on EBUS NPV, benign resection rate and over-80s SABR data?",
+  "a": "- EBUS NPV noted 0.85–0.9; slide deck quotes 94.6% (prevalence-dependent); ASTER 94% is **sensitivity, not NPV**\n- Benign resection: 5% UK in one place, ~10% or less acceptable elsewhere\n- Over-80s JCO gap noted ~4%: SORT gives **4.3 points (−3.7 to 12.3, p = 0.62), not significant**\n- Metastatic prognosis 12–18 months: not checked",
+  "sec": "Where my notes differ from published sources",
+  "src": "Notes' comparison table (corrected 29 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "Case 8: 70-year-old with scoliosis, FEV1 59%, DLCO 67%, KCO 110%. How do you interpret the lung function?",
+  "a": "- FEV1/FVC **0.82** with small volumes, low DLCO and raised KCO = **extrapulmonary restriction**\n- Ventilated lung exchanges gas well\n- Low DLCO + high KCO: reduced alveolar volume with healthy parenchyma – chest wall disease, obesity, pleural disease, previous resection\n- Segment count for RUL lobectomy: ppoFEV1 ~50%, ppoDLCO ~56% (intermediate band; notes' arithmetic)",
+  "sec": "MDT course case 8: right upper lobe tumour in a restrictive chest (scoliosis)",
+  "src": "ST4 course slides 91–97 (fictional case)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What were the learning points of course case 8 (restrictive chest), and how would you assess her?",
+  "a": "- Restrictive chest wall affects respiratory function\n- Options open; **past experience shapes her choice** (drain for pneumothorax already)\n- In restrictive chest wall disease **ppo calculations are not accurate** (as taught; no primary source found)\n- Assess: cycle CPET (stick), **quantitative perfusion scan**, then compare wedge with SABR",
+  "sec": "MDT course case 8: right upper lobe tumour in a restrictive chest (scoliosis)",
+  "src": "ST4 course slide 97; reasoning is the notes' own",
+  "tag": "viva"
+ },
+ {
+  "q": "Case 9: fit 74-year-old carer unwilling to be admitted, S6 T1b N0 tumour. What did the course teach?",
+  "a": "- NICE and evidence support **surgery first-line** for fit T1–2 N0 M0\n- **Social circumstances** weigh heavily and must be respected\n- SABR is an excellent treatment\n- Offer both; explain surgery's better survival data; accept SABR if he declines admission\n- Patients bring their own biases (\"I just want it cut out\")",
+  "sec": "MDT course case 9: carer who will not be admitted: SABR or surgery for a small RLL tumour",
+  "src": "ST4 course slides 98–107 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "Case 9: what ppo values follow RLL lobectomy versus S6 segmentectomy (FEV1 78%, DLCO 55%)?",
+  "a": "- RLL lobectomy (5/19): ppoFEV1 **57%**, ppoDLCO **41%** (bottom of intermediate band)\n- S6 segmentectomy: ppoFEV1 **74%**, ppoDLCO **52%**\n- Short-stay S6 segmentectomy (simple segment, as in JCOG0802) with enhanced recovery may fit his circumstances\n- DLCO slide units look like SI – use the percentage",
+  "sec": "MDT course case 9: carer who will not be admitted: SABR or surgery for a small RLL tumour",
+  "src": "ST4 course slide 98; notes' arithmetic",
+  "tag": "number"
+ },
+ {
+  "q": "What does SABR not do, and what do SORT, revised STARS and MISSILE show?",
+  "a": "- SABR does not **treat or stage the lymphatics**\n- Nodal recurrence at 5 years: **12.5% SABR vs 2.7%** (revised STARS)\n- SORT: 3-year mortality **30.3% SABR vs 21.6% surgery**\n- Revised STARS matched VATS lobectomy survival in small well-staged tumours (one centre)\n- MISSILE: resection 10 weeks after SABR; complete pathological response **60%**, lower than expected",
+  "sec": "MDT course case 9: carer who will not be admitted: SABR or surgery for a small RLL tumour",
+  "src": "ST4 course slides; SORT (Kagenaar JCO 2026, via ASCO Post)",
+  "tag": "trial"
+ },
+ {
+  "q": "Case 10: squamous lung cancer with a single brain metastasis. How is it staged and what is the surgeon's role?",
+  "a": "- Single extrathoracic metastasis = **M1b, stage IVA** (TNM 9) whatever T and N\n- \"Stage 4, so SACT\" is not the end: surgeon may be asked for **more tissue** – weigh risk against what the result changes\n- No systemic treatment without tissue: histology, molecular profile, PD-L1, burden and pace\n- Neurosurgeon may resect a large symptomatic metastasis",
+  "sec": "MDT course case 10: squamous carcinoma with a brain metastasis",
+  "src": "ST4 course slides 108–118 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is NICE first-line treatment for squamous NSCLC, no target, PD-L1 under 50%?",
+  "a": "- **Pembrolizumab + carboplatin + paclitaxel** (TA770)\n- **Cemiplimab** + platinum chemo if PD-L1 ≥1% (TA1165)\n- Or platinum doublet\n- Later lines: pembrolizumab (PD-L1 ≥1%, TA428), atezolizumab (TA520), nivolumab (TA655), docetaxel\n- KEYNOTE-407: median survival **15.9 vs 11.3 months** (HR 0.64), benefit at every PD-L1 level",
+  "sec": "MDT course case 10: squamous carcinoma with a brain metastasis",
+  "src": "ST4 course slides 114–115; NICE pathway; Paz-Ares NEJM 2018",
+  "tag": "drug"
+ },
+ {
+  "q": "How should a single brain metastasis be managed (NICE NG99) and when are steroids used?",
+  "a": "- Untreated: oedema, mass effect, raised ICP; median survival **1–2 months**\n- NG99: surgery, stereotactic radiosurgery or stereotactic RT; **no whole-brain RT afterwards**; MRI **every 3 months** in first year\n- Treat without delay; may need repeated MRI\n- Dexamethasone for symptoms at lowest effective dose (NG122 1.16.1); not for asymptomatic; may blunt immunotherapy",
+  "sec": "MDT course case 10: squamous carcinoma with a brain metastasis",
+  "src": "ST4 course slides 117–118; NICE NG99; Moravan 2020",
+  "tag": "guideline"
+ },
+ {
+  "q": "What features suggest TB in a lung nodule, and how is TB diagnosed?",
+  "a": "- Apical/upper lobe, calcification, satellite nodules, tree-in-bud, cavitation; high-incidence country, contact, HIV/immunosuppression\n- **PET does not help** – active TB is avid\n- Diagnosis: sputum AFB microscopy and culture; IGRA (QuantiFERON); histology (caseating granulomas, Langhans giant cells); TB PCR (detects MDR)",
+  "sec": "MDT course case 11: right apical lesion that proves to be tuberculosis",
+  "src": "ST4 course slides 119–124; NICE NG33",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you act on TB test results in a nodule work-up?",
+  "a": "- Latent TB, active excluded: consider preventive treatment by risk\n- Probable active TB, cultures negative: treat after TB specialist/MDT assessment\n- Indeterminate nodule + positive IGRA: **investigate the nodule; do not assume TB** (IGRA shows infection at some time, not this nodule)\n- Malignancy must be actively excluded; standard nodule pathways apply",
+  "sec": "MDT course case 11: right apical lesion that proves to be tuberculosis",
+  "src": "ST4 course slides 123–124",
+  "tag": "decision"
+ },
+ {
+  "q": "Frozen section of a diagnostic wedge shows necrotising granulomas. What do you do, and what is standard TB treatment?",
+  "a": "- Stop; send **fresh tissue** for AFB smear, culture and PCR – nothing for culture in formalin (NICE NG33)\n- Refer to TB service; **notify**\n- Standard: isoniazid, rifampicin, pyrazinamide, ethambutol for **2 months**, then isoniazid + rifampicin for **4 months** (NG33 1.3.7.2)",
+  "sec": "MDT course case 11: right apical lesion that proves to be tuberculosis",
+  "src": "ST4 course slides; NICE NG33",
+  "tag": "drug"
+ },
+ {
+  "q": "How is an anterior mediastinal mass classified and what is the differential?",
+  "a": "- ITMIG three compartments: **prevascular, visceral, paravertebral**\n- Slides: prevascular 50–60% of mediastinal tumours, others ~25% each (not checked)\n- **Four Ts**: thymic tumour, teratoma/germ cell, \"terrible\" lymphoma, thyroid\n- Not lung cancer: thymic tumours staged after resection by TNM (thymic) and Masaoka–Koga",
+  "sec": "MDT course case 12: anterior mediastinal mass found on lung screening",
+  "src": "ST4 course slides 125–140 (fictional case)",
+  "tag": "classification"
+ },
+ {
+  "q": "When can a suspected thymoma go to thymectomy without biopsy (BTOG)?",
+  "a": "- **Localised, resectable** lesion with imaging features of early thymoma → minimally invasive (robotic/VATS) thymectomy without biopsy\n- Aggressive features (irregular margin, lost fat plane, calcification, pleural nodules, B symptoms) → **PET-CT and biopsy** (lymphoma, thymic carcinoma, germ cell treated non-surgically first)\n- Unresectable → biopsy before induction",
+  "sec": "MDT course case 12: anterior mediastinal mass found on lung screening",
+  "src": "ST4 course slides 133, 136; BTOG pathway",
+  "tag": "decision"
+ },
+ {
+  "q": "What bloods are needed before thymectomy, and why?",
+  "a": "- **Acetylcholine receptor antibodies** in every patient, even without symptoms\n- Young man: **AFP, beta-hCG, LDH** (germ cell)\n- FBC and LDH if lymphoma possible\n- Ask about ptosis, diplopia, fatigable weakness, dysphagia, dysarthria, weak cough\n- Positive antibodies → neurology review and anaesthetic plan before surgery",
+  "sec": "MDT course case 12: anterior mediastinal mass found on lung screening",
+  "src": "ST4 course slide 138",
+  "tag": "viva"
+ },
+ {
+  "q": "After R0 resection of thymoma, when is radiotherapy given (ESMO 2015), and when is minimally invasive thymectomy avoided?",
+  "a": "- Stage IIB with **B2 or B3**: optional\n- A, AB, B1: not given\n- **Stage III: recommended**\n- ESMO 2015: minimally invasive surgery not recommended for **stage III** [IV, D]\n- Localised unresectable: biopsy and induction chemo; metastatic: chemo first",
+  "sec": "MDT course case 12: anterior mediastinal mass found on lung screening",
+  "src": "ST4 course slides 135–137; ESMO 2015",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a node-negative carinal typical carcinoid staged?",
+  "a": "- Carcinoids staged by **lung TNM**\n- Carina involvement = **T4**\n- So clinically **T4 N0 M0, stage IIIA**, despite indolent biology\n- Learning point: new nocturnal noisy breathing (\"purring\") in a young non-smoker is **airway obstruction until seen**, not asthma",
+  "sec": "MDT course case 13: carinal typical carcinoid in a young runner",
+  "src": "ST4 course slides 141–151 (fictional case)",
+  "tag": "classification"
+ },
+ {
+  "q": "When is bronchoscopic treatment of a carcinoid enough, and when is resection needed?",
+  "a": "- Bronchoscopic: may be definitive for **small, purely intraluminal** typical carcinoid; cannot remove full-thickness invasion or show deep margin\n- Reuling 2018 (125 patients): success predicted by purely intraluminal on CT and **diameter under 20 mm**, regardless of grade\n- Full-thickness wall involvement → **resection** (en bloc, margin, nodes), preserving lung\n- ENETS 2025: **≥6 node stations** (3 hilar, 3 mediastinal incl. subcarinal)",
+  "sec": "MDT course case 13: carinal typical carcinoid in a young runner",
+  "src": "ST4 course slide 145; Reuling Respiration 2018; ENETS 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the three types of carinal reconstruction, and what does a carinal lesion do to the flow-volume loop?",
+  "a": "- **True neocarina**\n- **Proximal (tracheal) reimplantation** of a bronchus\n- **Distal (bronchial) reimplantation**\n- Choice depends on resection length, anatomy and experience; cross-field ventilation is key\n- Intrathoracic variable lesion flattens the **expiratory limb**; fixed flattens both",
+  "sec": "MDT course case 13: carinal typical carcinoid in a young runner",
+  "src": "ST4 course slides 144, 147–150",
+  "tag": "technique"
+ },
+ {
+  "q": "Case 14: RUL tumour with PET-avid hilar node, EBUS could not reach it, no histology. What are the options and the course view?",
+  "a": "- No treatment/palliative: **always offer**\n- Upfront lobectomy + node dissection, adjuvant by stage: **\"strongly discourage\"** – patients often do not receive postoperative treatment\n- Neoadjuvant/perioperative chemo-IO (needs biopsy): **preferred**, best route to cure\n- Definitive concurrent chemoradiotherapy: alternative\n- Stage: T1 N1 IIA, T2 N1 IIB, T3 N1 IIIA",
+  "sec": "MDT course case 14: right upper lobe tumour with a PET-positive hilar node and no histology",
+  "src": "ST4 course slides 152–156 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you need before neoadjuvant chemo-immunotherapy, and how else can you get tissue when EBUS fails at the hilum?",
+  "a": "- **Histology, PD-L1, and negative EGFR and ALK** (EGFR-mutant tumours should not go down an immunotherapy pathway)\n- Repeat endosonography (EBUS or EUS-B) by an experienced operator\n- CT-guided or navigational biopsy of the primary\n- Aim: diagnosis, molecular profile, proof of highest stage\n- If patient insists on surgery first: record the discussion",
+  "sec": "MDT course case 14: right upper lobe tumour with a PET-positive hilar node and no histology",
+  "src": "ST4 course slides",
+  "tag": "viva"
+ },
+ {
+  "q": "Case 15: 89-year-old, central right tumour engulfing the superior pulmonary vein, avid 10R node. Why not surgery and how is it staged?",
+  "a": "- 10R is **N1**; great vessel invasion (intrapericardial) = **T4** → T4 N1 M0 **IIIA**\n- Needs pneumonectomy or intrapericardial resection with FEV1 **1.22 L (52%)**, DLCO 66%, PS 2, IHD, CKD at 89\n- Assess for radical non-surgical treatment on **fitness, not age**\n- Learning: don't bluff at MDT; surgically unfit ≠ unresectable or untreatable",
+  "sec": "MDT course case 15: central right tumour with a 10R node in an 89-year-old",
+  "src": "ST4 course slides 157–162 (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "Describe definitive chemoradiotherapy and the PACIFIC pathway as taught.",
+  "a": "- For unresectable stage III fit for concurrent treatment, or operable stage but unfit for surgery\n- Concurrent platinum doublet; **60–66 Gy in 30–33 fractions** over ~6 weeks; concurrent better than sequential\n- Restaging CT, then **durvalumab up to 12 months** if no progression\n- NICE TA798: PD-L1 **≥1%**, no progression, **concurrent** (not sequential) CRT",
+  "sec": "MDT course case 15: central right tumour with a 10R node in an 89-year-old",
+  "src": "ST4 course slides 160–161; NICE TA798",
+  "tag": "guideline"
+ },
+ {
+  "q": "Case 16: Cushing syndrome and an 18 mm faintly avid RUL nodule. What is the differential and correct terminology?",
+  "a": "- \"Cushing's disease\" is pituitary; a lung tumour gives **ectopic ACTH-dependent Cushing syndrome**\n- **Bronchial carcinoid** is commonest thoracic source of ectopic ACTH (often FDG-poor, DOTATATE-positive)\n- Small cell: rapid onset, hypokalaemic alkalosis, little classic habitus\n- Ask for ACTH, potassium, somatostatin receptor PET\n- Size: T1b, stage IA2 if N0 M0",
+  "sec": "MDT course case 16: Cushing syndrome and an 18 mm right upper lobe nodule",
+  "src": "ST4 course slides 163–171 (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the treatment of small-cell lung cancer by stage as taught, and how does ESMO 2021 differ?",
+  "a": "- Slides: surgery only for **T1 N0 M0** (lobectomy + nodal clearance); otherwise cisplatin/etoposide + RT, durvalumab if no progression (ADRIATIC; NICE TA1099), then PCI\n- Extensive: platinum/etoposide + durvalumab, maintenance durvalumab\n- **ESMO 2021**: surgery may be considered for **cT1–2 N0** [III, B]; lobectomy, no sublobar; adjuvant chemo – slides stricter\n- Paraneoplastic syndromes ~15%",
+  "sec": "MDT course case 16: Cushing syndrome and an 18 mm right upper lobe nodule",
+  "src": "ST4 course slides 167, 171; ESMO 2021; NICE TA1099",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you prepare a patient with ectopic Cushing syndrome for lung resection?",
+  "a": "- Screen for SIADH and ectopic ACTH before surgery\n- Hypercortisolism: hypokalaemia, alkalosis, hypertension, hyperglycaemia, infection, poor healing, **high thrombosis risk**, weakness\n- Control cortisol first (**metyrapone, ketoconazole or osilodrostat**); correct K and glucose\n- Extended thromboprophylaxis\n- After curative resection: **hydrocortisone** (axis suppressed)\n- Pre-op: brain imaging and mediastinal staging",
+  "sec": "MDT course case 16: Cushing syndrome and an 18 mm right upper lobe nodule",
+  "src": "ST4 course slides 168–170",
+  "tag": "complication"
+ },
+ {
+  "q": "Case 17: 2 cm RUL adenocarcinoma with exon 21 EGFR mutation, staged T2a N0. What is the course's plan?",
+  "a": "- **Lobectomy with systematic node dissection**\n- **No perioperative immunotherapy pathway** for EGFR-positive patients\n- After complete resection: adjuvant **osimertinib for 3 years** (ADAURA), after adjuvant chemo where indicated (NICE TA761)\n- T2a at 2 cm implies another T2 feature (e.g. visceral pleural invasion) – slides do not say",
+  "sec": "MDT course case 17: EGFR-mutant adenocarcinoma found after a motorbike crash",
+  "src": "ST4 course slides 172–182 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise ADAURA as shown on the course.",
+  "a": "- Phase III double-blind, **682** patients, resected **IB–IIIA** (7th ed.), exon 19 del or L858R\n- Osimertinib 80 mg daily vs placebo for 3 years; prior adjuvant chemo allowed\n- DFS II–IIIA: **HR 0.17**; median 19.6 months placebo, not reached\n- DFS IB–IIIA: **HR 0.20**; median 27.5 months placebo\n- Slide's \"79% risk reduction\" approximate (0.20 = 80%)",
+  "sec": "MDT course case 17: EGFR-mutant adenocarcinoma found after a motorbike crash",
+  "src": "ST4 course slide 179; checked vs Thoracic 4",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the criticisms of ADAURA, and which other drivers should be tested for?",
+  "a": "- Criticisms: limited osimertinib at relapse in control arm; incomplete PET and brain MRI staging; **curves converge after 3 years**\n- Test: **ALK, ROS1, RET fusion, KRAS G12C, MET exon 14 skipping, BRAF V600**\n- EGFR commonest (~16% on slide; notes 10–15% in European adenocarcinoma; UK figure not confirmed)\n- EGFR must be known before neoadjuvant planning",
+  "sec": "MDT course case 17: EGFR-mutant adenocarcinoma found after a motorbike crash",
+  "src": "ST4 course slides 176–182",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the goals of chest wall tumour resection as taught?",
+  "a": "- **R0 required**; if not achievable, do not operate\n- **5 cm margin** in plane of tumour ideal but rarely possible; intact fascial plane may serve\n- **En bloc** incl. involved muscle, fat and **biopsy tract**\n- Change gloves and wash; frozen section of margins if in doubt\n- RT is not a substitute for R0; preserve uninvolved ribs and soft tissue",
+  "sec": "MDT course case 18: large posterior chest wall tumour referred by the sarcoma service",
+  "src": "ST4 course slides 186–187 (fictional case)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the goals of chest wall reconstruction as taught?",
+  "a": "- **Rigid**: stabilise wall, stop paradox and flail, protect viscera\n- Prosthetic for defects **over 5 cm**: mesh, methyl methacrylate, metal\n- Cover a Marlex–methyl methacrylate sandwich\n- **Soft tissue**: blood supply against infection, obliterates space – musculocutaneous flap, omentum, free flap, skin graft, NPWT\n- Case: mesh + two titanium bars, NPWT, probable ALT free flap (notes' reading)",
+  "sec": "MDT course case 18: large posterior chest wall tumour referred by the sarcoma service",
+  "src": "ST4 course slides 186–192",
+  "tag": "technique"
+ },
+ {
+  "q": "What margin is needed for chest wall sarcoma, and does rigid reconstruction reduce ventilation?",
+  "a": "- Slides: **5 cm** ideal\n- TSRA: **2 cm** low-grade, **4 cm** high-grade chondrosarcoma\n- UK sarcoma guideline (Hayes 2024): depends on subtype, preop treatment, barriers; accepts planned close/R1 against critical structure + RT for intermediate/high grade\n- Rigid vs non-rigid: **no difference** in pulmonary complications (MD Anderson >1,000; Spicer 427) – slide claim not shown",
+  "sec": "MDT course case 18: large posterior chest wall tumour referred by the sarcoma service",
+  "src": "ST4 course slides; TSRA; Hayes 2024; Thoracic 13",
+  "tag": "viva"
+ },
+ {
+  "q": "What does NICE NG122 say about lobectomy versus sublobar resection?",
+  "a": "- Lobectomy (open or thoracoscopic) is **treatment of choice** (1.5.1)\n- More extensive resection only for clear margins (1.5.2)\n- Less than a lobe only if lobectomy **declined or contraindicated** – then SABR or sublobar offered (1.5.5)\n- Case 19 (FEV1 62%, DLCO 56%): RLL ppoFEV1 ~46%, ppoDLCO ~41%; one segment ~59%/53%",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "ST4 course slides 194–197; NICE NG122",
+  "tag": "guideline"
+ },
+ {
+  "q": "Summarise JCOG0802.",
+  "a": "- **1,106** patients, peripheral ≤2 cm, consolidation-to-tumour ratio **>0.5**\n- 5-year survival **94.3% segmentectomy vs 91.1% lobectomy** (HR 0.663)\n- RFS identical (88.0 vs 87.9%)\n- Local recurrence **10.5% vs 5.4%**\n- FEV1 saved only **3–3.5 points** at 1 year\n- Faculty: does not reflect UK population/practice (relied on intraoperative frozen section of nodes)",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "ST4 course slides 199–213; Thoracic 16",
+  "tag": "trial"
+ },
+ {
+  "q": "How does CALGB 140503 differ from JCOG0802, and what did faculty conclude?",
+  "a": "- Nodes confirmed negative by **frozen section before randomisation**\n- **Wedge allowed** (~59% of sublobar arm)\n- Primary end point DFS, non-inferior (**HR 1.01**)\n- Western population, more solid tumours and smokers; FEV1 gain ~2 points\n- Faculty: **more applicable to UK**; local recurrence ~twice as high after sublobar without survival difference",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "ST4 course slide 212; Altorki 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "How is sarcoidosis diagnosed and staged?",
+  "a": "- Multisystem, **non-necrotising granulomas**; lungs and intrathoracic nodes; skin (erythema nodosum), eye, heart, nervous system\n- Diagnosis: compatible picture + non-necrotising granulomas + **exclusion of other causes**\n- Serum ACE \"may be helpful but often not\" (raised ~60%)\n- Scadding: **I** BHL; **II** nodes + infiltrates; **III** infiltrates only; **IV** fibrosis",
+  "sec": "MDT course case 20: young never-smoker with bilateral nodes and night sweats (sarcoidosis)",
+  "src": "ST4 course slide 218 (fictional case)",
+  "tag": "classification"
+ },
+ {
+  "q": "Young man with bilateral nodes and night sweats: how do you get tissue with least harm?",
+  "a": "- Differential: sarcoidosis, **lymphoma**, TB, metastases\n- **EBUS-TBNA first**: cytology, flow cytometry (lymphoma), mycobacterial smear, culture, PCR\n- Mediastinoscopy only if non-diagnostic and lymphoma/cancer still possible (lymphoma needs architecture)\n- Granulomas do not exclude cancer elsewhere (sarcoid-like reaction)\n- **Löfgren** (EN, BHL, arthritis): BTS allows monitoring without biopsy",
+  "sec": "MDT course case 20: young never-smoker with bilateral nodes and night sweats (sarcoidosis)",
+  "src": "ST4 course slides 215–220",
+  "tag": "decision"
+ },
+ {
+  "q": "Who needs treatment for sarcoidosis, and what do you check before lung resection in a sarcoid patient?",
+  "a": "- Observation; ERS 2021: **glucocorticoids** for major pulmonary involvement with risk of death/disability (strong, low-quality)\n- **Methotrexate** added for continued disease or steroid side effects (conditional)\n- Before resection: cardiac involvement (ECG, cardiac MRI if abnormal), pulmonary hypertension, steroid cover\n- Expect **sticky adherent hilar nodes**",
+  "sec": "MDT course case 20: young never-smoker with bilateral nodes and night sweats (sarcoidosis)",
+  "src": "ST4 course slides 218–219; ERS 2021",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the five patterns of lung cancer associated with cystic airspaces?",
+  "a": "1. Thin-walled cyst\n2. Cyst-wall thickening\n3. Endophytic nodule\n4. Exophytic mural nodule\n5. Multilocular\n- Suspicion rises through these, but **any can be malignant**\n- No agreed staging system; TNM 9 settles nothing",
+  "sec": "MDT course case 21: cystic right upper lobe lesion with PET-positive N1 nodes, found at screening",
+  "src": "ST4 course slide 224 (BTOG draft, not peer reviewed)",
+  "tag": "classification"
+ },
+ {
+  "q": "How should a cystic lung tumour be measured for T stage? Give both positions.",
+  "a": "- **Course/BTOG draft**: T from the **whole lesion**\n- **Thoracic 1 (2026 review)** and most authors: T from the **solid component**, as for part-solid\n- Both: record whole-lesion size and largest solid component\n- Viva: give both, say TNM 9 has no rule, state which you used",
+  "sec": "MDT course case 21: cystic right upper lobe lesion with PET-positive N1 nodes, found at screening",
+  "src": "ST4 course slide 224; Thoracic 1 (2026 review)",
+  "tag": "classification"
+ },
+ {
+  "q": "Cystic RUL lesion, PET-positive N1, mural component seems to have resolved. What lessons and next step?",
+  "a": "- Do not be reassured by a small solid component; cystic ≠ non-invasive\n- \"Resolving\" may be measurement/slice difference – compare like with like\n- Cystic cancers often PET-weak, low biopsy yield; nodal avidity is a strong signal\n- PET-positive N1 → **invasive mediastinal staging (EBUS)**; then lobectomy + nodes or neoadjuvant by stage\n- At least T1 N1, IIB",
+  "sec": "MDT course case 21: cystic right upper lobe lesion with PET-positive N1 nodes, found at screening",
+  "src": "ST4 course slides 221–225",
+  "tag": "decision"
+ },
+ {
+  "q": "Which anomalous pulmonary venous drainage patterns were shown, and how common is PAPVD?",
+  "a": "- RUL vein to **SVC, azygos or brachiocephalic**\n- Left superior pulmonary vein to **innominate** vein\n- Right vein to **IVC** with hypoplastic lung (**scimitar**)\n- Prevalence: slides ~0.5%; Kaku 2025 **0.1–0.7%**\n- Ho CT series (45,538): LUL **47%**, RUL 38%, RLL 13%, LLL 2%",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slide 231; Kaku Surg Case Rep 2025",
+  "tag": "anatomy"
+ },
+ {
+  "q": "You find the RUL vein entering the SVC at lobectomy. What do you do?",
+  "a": "- If it drains **only the lobe being removed**: divide with the lobe – resection removes the shunt\n- First confirm the **middle lobe vein drains normally** to LA\n- Anomalous vein in **remaining** lung: resection increases shunt fraction → right heart failure (worst after pneumonectomy); measure **Qp/Qs** (echo, right heart catheter)\n- Trace every vein to LA on staging CT; if anatomy makes no sense, stop and re-review CT",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slides 231–232; Kaku 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Why choose sleeve lobectomy over pneumonectomy for a central RUL tumour?",
+  "a": "- Parenchyma-sparing; always aim **R0**\n- Case ppo: sleeve RUL ~**63%/67%**; right pneumonectomy (10/19) ~**36%/38%**\n- UK: virtually all sleeves open; **124 of 12,054** resections (1.0%, 2024–25 unpublished)\n- Sleeve over pneumonectomy whenever clear margin achievable",
+  "sec": "MDT course case 23: central right upper lobe tumour with haemoptysis (sleeve lobectomy)",
+  "src": "ST4 course slides 233–251 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "Proximal bronchial margin positive on frozen section during a sleeve. What do you do?",
+  "a": "- Frozen section of **both margins before anastomosis** (operative pause)\n- Resect more if tension-free anastomosis still possible\n- Otherwise reconsider extent; pneumonectomy only if physiologically appropriate\n- Do not knowingly leave R1 where more can safely be taken, but **evidence on R1 after sleeve is conflicting** (Hong 2021, Ren 2022) – don't push to pneumonectomy for a microscopic margin",
+  "sec": "MDT course case 23: central right upper lobe tumour with haemoptysis (sleeve lobectomy)",
+  "src": "ST4 course slide 239; Edwards JTO 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What suture and technique are used for a bronchial sleeve anastomosis?",
+  "a": "- **Braided absorbable (Vicryl)**; Prolene gives more stenosis and granulation – \"this isn't a coronary anastomosis\" (conflicts with monofilament advice elsewhere in notes)\n- Absorbable for bronchus, non-absorbable for vessels (TSRA)\n- Continuous back wall, interrupted front wall, knots outside; telescope or space for mismatch\n- **Buttress** with pedicled intercostal flap between airway and artery",
+  "sec": "MDT course case 23: central right upper lobe tumour with haemoptysis (sleeve lobectomy)",
+  "src": "ST4 course slides 240–251; Tapias and Mathisen 2018; TSRA ch. 12",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the complications of sleeve lobectomy and how do you manage late air leak or haemoptysis?",
+  "a": "- Dehiscence, stenosis, BPF, ischaemic stricture, LRTI, atelectasis, **PA kinking**\n- Day 10 air leak + fever: dehiscence → **bronchoscopy first**; small may settle with drainage, larger need re-exploration with flap or completion pneumonectomy\n- Haemoptysis 2 weeks later: **bronchovascular fistula** until proved otherwise → immediate theatre",
+  "sec": "MDT course case 23: central right upper lobe tumour with haemoptysis (sleeve lobectomy)",
+  "src": "ST4 course slide 241; Thoracic 9",
+  "tag": "complication"
+ },
+ {
+  "q": "What does NICE say about surgical approach for lobectomy, and what did the course conclude about VATS, open and robotic?",
+  "a": "- NICE: \"lobectomy (either open or thoracoscopic)\"; no further guidance on approach\n- Node sampling is part of the operation: \"if you can't do that VATS then you shouldn't be operating VATS\"\n- Real-world data too confounded – needs RCT\n- **VATS better than thoracotomy** when possible; **no evidence robotic better than VATS**\n- 2026 IPD meta-analysis: VATS improved OS without compromising DFS",
+  "sec": "MDT course case 24: cavitating right upper lobe tumour in a woman with coronary disease (which approach)",
+  "src": "ST4 course slides 252–275 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe VIOLET.",
+  "a": "- **503** patients, 9 UK centres; VATS 247 vs open 256\n- Physical function at 5 weeks better with VATS (MD **4.65**)\n- In-hospital complications **32.8% vs 44.3%**\n- Median stay **4 vs 5 days**\n- Serious AEs after discharge 30.7% vs 37.8%\n- R0 97.7%; no difference in nodal upstaging",
+  "sec": "MDT course case 24: cavitating right upper lobe tumour in a woman with coronary disease (which approach)",
+  "src": "Lim et al. HTA 2022 (full report)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does robotic lobectomy compare with VATS (RVlob)?",
+  "a": "- **320** patients, single centre, China\n- Similar complications and stay\n- More nodes (**11 vs 10**) and N1 nodes\n- More drain output (830 vs 685 mL)\n- Higher cost (**$12,821 vs $8,009**)\n- No survival advantage shown",
+  "sec": "MDT course case 24: cavitating right upper lobe tumour in a woman with coronary disease (which approach)",
+  "src": "Jin et al. Ann Surg 2022 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What thoracotomy and VATS approaches were taught?",
+  "a": "- Thoracotomy: posterolateral; **muscle- and nerve-sparing** (better shoulder movement at 1 week, less blood loss); Shaw-Paulson; **Dartevelle** (transclavicular) and **Grunenwald** (transmanubrial) for superior sulcus\n- VATS: **Edinburgh 3-port posterior** (first UK VATS lobectomy, Walker, April 1992); **Duke 2-port**; **Copenhagen 3-port anterior**; uniportal (more pain days 2–3, Italian data); subxiphoid uniportal",
+  "sec": "MDT course case 24: cavitating right upper lobe tumour in a woman with coronary disease (which approach)",
+  "src": "ST4 course slides 257–271",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare posterior and anterior VATS lobectomy strategies.",
+  "a": "- **Posterior** (Edinburgh): fissure-based, surgeon behind, good posterior hilum and nodes\n- **Anterior** (Copenhagen): hilum first, fissure last, no lung grasping, easy to teach\n- Uniportal: one incision\n- Trials compared **VATS with open**, not VATS techniques with each other\n- Coronary stent: NICE cardiac risk assessment and antiplatelet plan with cardiology",
+  "sec": "MDT course case 24: cavitating right upper lobe tumour in a woman with coronary disease (which approach)",
+  "src": "ST4 course; Richards 2012; Hansen and Petersen 2012",
+  "tag": "technique"
+ },
+ {
+  "q": "How should a lung cancer patient be followed up after lobectomy, and does CT surveillance improve survival?",
+  "a": "- Contrast chest CT incl. adrenals **every 6 months for 2 years**, then **yearly to 5 years** (ESMO 2025 [I, B])\n- No routine PET-CT or brain MRI\n- **IFCT-0302** (1,775): CT found more recurrences and second primaries but **no survival gain** (HR 0.95, p=0.49)\n- Follow-up matters but is not evidence-based",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "ST4 course slide 280; ESMO 2025; IFCT-0302 (ASCO Post)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A new avid mediastinal node 2 years after R0 lobectomy. How do you work it up and what can you offer?",
+  "a": "- **Restage fully** as at first presentation: PET-CT, brain MRI, **tissue by EBUS** incl. molecular markers, then MDT\n- Options: local radical therapy (re-resection or RT), chemoradiotherapy, or systemic therapy for drivers\n- Local/regional recurrence alone still has reasonable survival; distant worse\n- Evidence based on small studies",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "ST4 course slides 276–281 (fictional case)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does Yamanashi 2025 show for isolated nodal recurrence, and how did the slides misreport it?",
+  "a": "- 67 patients, all **isolated ipsilateral hilar/mediastinal nodal recurrence**\n- 5-year survival from recurrence **34.2%** overall\n- Local radical therapy **32.9%** (n=16); chemo alone **12.6%** (n=30); chemoradiotherapy **55.0%** (n=21)\n- Slides wrongly labelled 12.6% \"distant\" and 55% \"EGFR positive\"\n- Chemo vs CRT P=0.13; non-randomised",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "Yamanashi J Thorac Dis 2025 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which structural involvement makes a stage III tumour more or less resectable?",
+  "a": "- **PA**: limited – sleeve/patch; extensive proximal – concerning\n- **Veins**: divisible or atrial cuff; through pericardium/within atrium – concerning\n- **Bronchus**: lobar sleeve; contralateral airway contact – concerning\n- **Chest wall**: en bloc; tolerance question\n- **Diaphragm**: en bloc; abdominal invasion – concerning\n- **Vertebra/aorta**: transverse process OK; cord/canal – concerning",
+  "sec": "MDT course case 26: large right lower hilar tumour, resectability and the chemoradiotherapy pathway",
+  "src": "ST4 course slides 285–286",
+  "tag": "decision"
+ },
+ {
+  "q": "Define bulky and invasive N2, and which N2 patterns are resectable (EORTC)?",
+  "a": "- Bulky: node **over 3 cm short axis** (course, EORTC 2025); older ACCP text: infiltration or nodes over 25 mm – say which\n- Invasive: infiltration of surrounding tissue at any size\n- **Single-station, non-bulky, non-invasive**: generally resectable\n- Multistation/bulky: generally unresectable\n- Invasive N2, N3, IIIC: unresectable\n- Decision by experienced thoracic surgeon in MDT after PET, MRI, invasive staging",
+  "sec": "MDT course case 26: large right lower hilar tumour, resectability and the chemoradiotherapy pathway",
+  "src": "ST4 course; EORTC 2026 consensus (abstract only)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the PACIFIC regimen for unresectable stage III NSCLC?",
+  "a": "- Concurrent platinum-doublet CRT (**60 Gy in 30 fractions**)\n- CT reassessment\n- **Durvalumab 1–42 days** after RT if no progression, for **up to 12 months**\n- UK NICE TA798: only if **PD-L1 ≥1%**\n- Excellent long-term outcomes possible without surgery",
+  "sec": "MDT course case 26: large right lower hilar tumour, resectability and the chemoradiotherapy pathway",
+  "src": "ST4 course slides 287–288; NICE TA798",
+  "tag": "guideline"
+ },
+ {
+  "q": "How can a surgeon help with malignant central airway obstruction in stage 4 disease?",
+  "a": "- **Rigid bronchoscopic recanalisation** (thermal ablation, debulking) then **stent**, alongside systemic treatment\n- CHEST 2025: therapeutic bronchoscopy with systemic/RT; rigid over flexible; GA or deep sedation; stents when other treatment failed (all conditional, very low certainty)\n- Not every centre has every intervention; stents suit different indications",
+  "sec": "MDT course case 27: right main bronchus tumour in a woman with scleroderma, recanalisation and stenting",
+  "src": "ST4 course slides 289–302; CHEST 2025 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which airway recanalisation modalities act immediately and which are delayed?",
+  "a": "- **Immediate**: laser, APC, electrocautery, mechanical core-out, balloon dilatation, stenting\n- **Delayed**: cryotherapy (repeat bronchoscopy to clear debris), photodynamic therapy, brachytherapy – **contraindicated in critical airway**\n- Airway fire: low FiO₂ (**<30%** for Nd:YAG per TSRA; <40% anaesthetic source), no N₂O, laser parallel to wall",
+  "sec": "MDT course case 27: right main bronchus tumour in a woman with scleroderma, recanalisation and stenting",
+  "src": "TSRA ch. 3; Thoracic 12",
+  "tag": "technique"
+ },
+ {
+  "q": "Compare silicone and metal airway stents; when is a Y-stent used?",
+  "a": "- **Silicone**: cheap, inert, resists ingrowth, easily removed; needs rigid bronchoscopy; migrates (**10%** as taught); thick wall narrows lumen, holds secretions\n- **Metal**: flexible insertion, wide lumen; uncovered epithelialises within months, very hard to remove – avoid in benign or operable disease\n- **Y-stent**: carinal disease involving lower trachea and both main bronchi",
+  "sec": "MDT course case 27: right main bronchus tumour in a woman with scleroderma, recanalisation and stenting",
+  "src": "ST4 course; Thoracic 12",
+  "tag": "technique"
+ },
+ {
+  "q": "R1 vascular margin after neoadjuvant chemo-IO and middle lobectomy. What adjuvant options exist?",
+  "a": "- NICE gives no guidance; ESMO covers R1\n- **Re-resection** preferred where feasible (stage I–II); vascular R1 after induction often not amenable\n- Otherwise **PORT 60 Gy in 30** after MDT (ESMO 2025 [III, C])\n- NCDB (3,395): 5-year survival **32.4% with PORT vs 23.7%** (HR 0.80); no RCT\n- Unknown what PORT adds with adjuvant immunotherapy",
+  "sec": "MDT course case 28: R1 vascular margin after chemo-immunotherapy and middle lobectomy",
+  "src": "ST4 course slides 303–308; ESMO 2025; Wang JCO 2015",
+  "tag": "decision"
+ },
+ {
+  "q": "What did Lung ART show, and how are R2 margins treated?",
+  "a": "- **501** completely resected N2 patients, 54 Gy PORT vs none\n- 3-year DFS **47% vs 44%** (NS)\n- Mediastinal relapse **14% vs 28%**\n- Three treatment-related deaths, all with PORT\n- **No routine PORT after R0** (ESMO [I, D])\n- R2: treat as residual disease – **definitive chemoradiotherapy**\n- Always aim R0: R1/R2 take options away",
+  "sec": "MDT course case 28: R1 vascular margin after chemo-immunotherapy and middle lobectomy",
+  "src": "ST4 course slides 307–308; Thoracic 3",
+  "tag": "trial"
+ },
+ {
+  "q": "Why does birth in Tuzköy, Cappadocia matter in mesothelioma?",
+  "a": "- **Erionite** fibre in village rock and air, at least as potent as asbestos\n- Mesothelioma caused **over 50% of deaths** in Karain, Tuzköy, old Sarihidir\n- Pedigrees: **autosomal dominant susceptibility** → gene–environment interaction\n- Parallel: germline **BAP1** in Western families; ASCO 2025 advises germline testing for every patient",
+  "sec": "MDT course case 29: pleural mesothelioma in a man from Tuzköy, Cappadocia",
+  "src": "ST4 course slides 309–320; Emri Ann Transl Med 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "How should mesothelioma be biopsied, and how is it T-staged in TNM 9?",
+  "a": "- Biopsy must show **invasion**: VATS or LAT with multiple, deep, full-thickness biopsies\n- Awake biopsies may be too small – warn and take generous samples\n- **Cytology** cannot show invasion, rarely definitive (BTS 2018: do not rely on it alone)\n- TNM 9: **Psum** (12 and 30 mm) and **Fmax** (5 mm) define cT1–cT3; cT4 by invasion",
+  "sec": "MDT course case 29: pleural mesothelioma in a man from Tuzköy, Cappadocia",
+  "src": "ST4 course slides 313–314; BTS 2018; IASLC 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What role does radical surgery have in mesothelioma?",
+  "a": "- **Not outside trials**; cytoreduction only within a trial\n- BTS 2018: no VATS-PP over talc (A); no EPP (B); no EPD outside trial (D)\n- **MARS 1**: EPP no benefit, possible harm (adjusted HR 2.75)\n- **MesoVATS**: no survival gain over talc (1-year 52% vs 57%), more complications\n- **MARS 2**: EPD + chemo shorter survival (**19.3 vs 24.8 months**)",
+  "sec": "MDT course case 29: pleural mesothelioma in a man from Tuzköy, Cappadocia",
+  "src": "ST4 course slides 315, 320; Thoracic 11",
+  "tag": "trial"
+ },
+ {
+  "q": "What is first-line systemic therapy for mesothelioma, and who qualifies in the UK?",
+  "a": "- **Nivolumab + ipilimumab** (CheckMate 743)\n- NICE TA818: **ECOG 0–1**, any histology\n- 5 years: **14% vs 6%** alive vs chemo\n- Largest gain in **non-epithelioid** (HR 0.48)\n- PS 2 falls outside trial and funding (notes' application); then pleural palliation (talc or IPC) and supportive care",
+  "sec": "MDT course case 29: pleural mesothelioma in a man from Tuzköy, Cappadocia",
+  "src": "ST4 course slide 318; NICE TA818; CheckMate 743 5-year",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the operative risk of lung resection in ILD?",
+  "a": "- STS (128,723 resections, 1.5% ILD): operative mortality **5.1% vs 1.2%** (OR 3.94) (Axtell 2023)\n- Japanese 61-hospital series (1,763; Sato 2014): **acute exacerbation 9.3%**, mortality **43.9%** when it occurs; leading cause of 30-day death (72%)\n- Steroid or sivelestat prophylaxis did not help\n- Extent ORs: lobectomy/segmentectomy **3.83**, bilobectomy/pneumonectomy **5.70** vs wedge",
+  "sec": "MDT course case 30: screen-detected cancer in usual interstitial pneumonia, lobectomy in ILD",
+  "src": "ST4 course slides 333–334; Axtell 2023; Sato JTCVS 2014 (abstracts)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the risk factors in the Japanese acute exacerbation score after resection in ILD?",
+  "a": "- Previous acute exacerbation **5**\n- Resection larger than wedge **4**\n- UIP pattern on CT **4**\n- Male sex **3**\n- Preoperative steroids **3**\n- KL-6 >1000 U/mL **2**\n- VC <80% predicted **1**\n- Maximum **22**; case scored at least 11",
+  "sec": "MDT course case 30: screen-detected cancer in usual interstitial pneumonia, lobectomy in ILD",
+  "src": "ST4 course slide 334; Sato 2014; Miyamura 2019",
+  "tag": "classification"
+ },
+ {
+  "q": "How should a patient with IPF and early lung cancer be managed, comparing surgery with SABR?",
+  "a": "- Surgery often only curative option: valid if expected survival **over 18 months**\n- Smallest oncologically adequate resection (wedge/segment); involve ILD MDT\n- Watch 30 days for new bilateral GGO on UIP (exacerbation)\n- Course: **RT in fibrotic lung often riskier than the cancer**; ESMO 2025 still allows SBRT in selected [III, B]\n- Case ppoDLCO 39–42%: exercise test, frank risk discussion",
+  "sec": "MDT course case 30: screen-detected cancer in usual interstitial pneumonia, lobectomy in ILD",
+  "src": "ST4 course slides 321–335; ESMO 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the NICE criteria for antifibrotics in IPF?",
+  "a": "- **Nintedanib or pirfenidone** for FVC **50–80%** predicted (TA379, TA504)\n- **Nintedanib** also above 80% (**TA864**, 2023)\n- Pirfenidone **not recommended above 80%**\n- Slide's split (nintedanib >80%, pirfenidone 50–80%) is incomplete",
+  "sec": "MDT course case 30: screen-detected cancer in usual interstitial pneumonia, lobectomy in ILD",
+  "src": "NICE TA379, TA504, TA864 (guidance read)",
+  "tag": "drug"
+ }
+]

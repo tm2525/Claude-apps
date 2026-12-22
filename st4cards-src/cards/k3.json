@@ -1,0 +1,709 @@
+[
+ {
+  "q": "What are the normal pressures and saturations in the venae cavae and right atrium?",
+  "a": "- Venae cavae: **2–6 mmHg**, sat **70%**\n- Right atrium: **2–6 mmHg**, sat **72%**\n- After cardiac surgery an RA pressure of **8–10** may be wanted (TSRA Primer)",
+  "sec": "Normal pressures and saturations by chamber",
+  "src": "TSRA ch. 47 (via Cardiac 19); formula table scrambled in PDF, check",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal RV and PA pressures and saturations?",
+  "a": "- RV: **25/3** (ch. 47); systolic **20–30**, diastolic **3–7** (Primer); sat **70%**\n- PA: **25/10** (ch. 47); systolic **18–25**, mean **12–16** (Primer); sat **70%**",
+  "sec": "Normal pressures and saturations by chamber",
+  "src": "TSRA ch. 47 (Cardiac 19) and TSRA Primer (Cardiac 13)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal left atrial, wedge, LV and aortic pressures?",
+  "a": "- LA: **6–12 mmHg**, sat 100%\n- Wedge: **8–12** (ch. 47); **4–12** (Primer)\n- LV: **120/5**\n- Aorta: **120/80**",
+  "sec": "Normal pressures and saturations by chamber",
+  "src": "TSRA ch. 47 (Cardiac 19) and TSRA Primer (Cardiac 13)",
+  "tag": "number"
+ },
+ {
+  "q": "What wedge pressure suggests pulmonary oedema?",
+  "a": "Wedge over **18–20 mmHg** (TSRA ch. 47).",
+  "sec": "Normal pressures and saturations by chamber",
+  "src": "TSRA ch. 47 (via Cardiac 19); formula table scrambled in PDF, check",
+  "tag": "number"
+ },
+ {
+  "q": "What is the normal mixed venous saturation?",
+  "a": "**60–80%**",
+  "sec": "Normal pressures and saturations by chamber",
+  "src": "TSRA ch. 47 (via Cardiac 19); formula table scrambled in PDF, check",
+  "tag": "number"
+ },
+ {
+  "q": "What happens to the pressure waveform as the catheter passes from RV to PA?",
+  "a": "Only the **diastolic** pressure rises; the **systolic stays the same**.",
+  "sec": "Normal pressures and saturations by chamber",
+  "src": "TSRA ch. 47 (via Cardiac 19); formula table scrambled in PDF, check",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the normal cardiac output, cardiac index and stroke volume?",
+  "a": "- CO **4–8 L/min**\n- CI **2.2–4.0 L/min/m²** (ch. 47); **2.5–4** (Primer); **2.5–4.0, target >2.2** (ch. 116)\n- Stroke volume **60–100 ml**",
+  "sec": "Output, resistance and their normal ranges",
+  "src": "TSRA ch. 47 (Cardiac 19); TSRA Primer (Cardiac 13); TSRA ch. 116 (Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the normal MAP and systemic vascular resistance?",
+  "a": "- MAP **70–100 mmHg**\n- SVR **800–1200 dyn·s/cm⁵**",
+  "sec": "Output, resistance and their normal ranges",
+  "src": "TSRA ch. 47 (via Cardiac 19)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the normal pulmonary vascular resistance?",
+  "a": "- **50–250 dyn·s/cm⁵** (TSRA ch. 47)\n- Upper normal **135 dyn·s·cm⁻⁵**, about **1.7 WU** (Kovacs meta-analysis)",
+  "sec": "Output, resistance and their normal ranges",
+  "src": "TSRA ch. 47; Kovacs meta-analysis via Triantafyllou and Maron 2023 (Cardiac 19)",
+  "tag": "number"
+ },
+ {
+  "q": "What stroke volume variation suggests a patient is filled, and when is it valid?",
+  "a": "- Below about **10–13%** when filled\n- Valid **only on a ventilator**",
+  "sec": "Output, resistance and their normal ranges",
+  "src": "TSRA Primer (via Cardiac 13)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the normal oxygen extraction ratio?",
+  "a": "**20–30%**, with SvO2 **60–80%**",
+  "sec": "Output, resistance and their normal ranges",
+  "src": "TSRA ch. 46 (via Cardiac 19)",
+  "tag": "number"
+ },
+ {
+  "q": "How is pulmonary hypertension defined haemodynamically, new and old?",
+  "a": "- Newer (ESC/ERS 2022): **mPAP >20 mmHg** with **PVR >2 WU**\n- Older: mPAP **≥25**; group 1 wedge **<15**, PVR **>3 WU** (TSRA ch. 117)",
+  "sec": "Output, resistance and their normal ranges",
+  "src": "ESC/ERS 2022 (Triantafyllou and Maron 2023); TSRA ch. 117 (older)",
+  "tag": "number"
+ },
+ {
+  "q": "How is MAP calculated?",
+  "a": "**(2 × diastolic + systolic) ÷ 3**\n= diastolic + **one third of pulse pressure**",
+  "sec": "Derived formulas",
+  "src": "TSRA Primer (via Cardiac 13)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How are SVR and PVR calculated?",
+  "a": "- SVR = **(MAP − CVP) ÷ CO × 80**\n- PVR = **(mPAP − PAWP) ÷ CO**, in Wood units\n- **1 WU = 80 dyn·s·cm⁻⁵**",
+  "sec": "Derived formulas",
+  "src": "TSRA ch. 47; Triantafyllou and Maron 2023 (via Cardiac 19)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the Fick equation for cardiac output, and how is CI derived?",
+  "a": "- CO = **VO2 ÷ arteriovenous O2 content difference**\n- CO also = stroke volume × heart rate\n- CI = **CO ÷ body surface area**",
+  "sec": "Derived formulas",
+  "src": "TSRA ch. 47, 46, 122 (via Cardiac 19); TSRA Primer; TSRA ch. 116",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is arterial oxygen content (CaO2) calculated?",
+  "a": "CaO2 (mL/dL) = **1.34 × Hb (g/dL) × SaO2 + 0.003 × PaO2 (mmHg)**",
+  "sec": "Derived formulas",
+  "src": "TSRA ch. 122 (via Cardiac 19)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How are DO2, VO2 and O2ER calculated?",
+  "a": "- DO2 = **CO (or pump flow) × CaO2 × 10**\n- VO2 = **CO × (CaO2 − CvO2) × 10**\n- O2ER = **VO2 ÷ DO2**",
+  "sec": "Derived formulas",
+  "src": "TSRA ch. 46, 122 (via Cardiac 19)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What DO2:VO2 ratio supports aerobic metabolism?",
+  "a": "At least **2:1** fully supports aerobic metabolism; below that, **lactate**.",
+  "sec": "Derived formulas",
+  "src": "TSRA ch. 122 (via Cardiac 19)",
+  "tag": "number"
+ },
+ {
+  "q": "What is cardiac power output and why does it matter?",
+  "a": "**CO × MAP**; it **predicts outcome in shock**.",
+  "sec": "Derived formulas",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the haemodynamic profile and treatment of the failing, congested heart?",
+  "a": "- BP normal, CVP **high**, CO **low**, wedge **high**, SVR normal or high\n- Treat: **venodilator, diuretic, inotrope**",
+  "sec": "Shock profiles",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the haemodynamic profiles of hypertensive and hypovolaemic states?",
+  "a": "Hypertensive: BP high, CVP high, CO normal, wedge high, SVR high → **vasodilator**\nHypovolaemic: BP low, CVP low, CO low, wedge low, SVR normal → **volume**",
+  "sec": "Shock profiles",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do cardiogenic and vasoplegic shock differ on haemodynamic profile?",
+  "a": "Cardiogenic: BP low, CVP **high**, CO **low**, wedge **high**, SVR **high** → inotrope, balloon pump, vasodilator\nVasoplegic: BP low, CVP normal/low, CO **normal/high**, wedge normal/low, SVR **low** → **alpha agonist**",
+  "sec": "Shock profiles",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "What numbers define vasoplegia?",
+  "a": "- MAP **<60–65**\n- CI **>2.2**\n- SVR **<800**\n- **Not corrected by filling**",
+  "sec": "Shock profiles",
+  "src": "FRCS Atlas draft via Cardiac 14, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What haemodynamic pattern suggests RV infarction or failure?",
+  "a": "- CVP **>15**\n- Normal or low wedge\n- Low index\n- **CVP:wedge >0.8**",
+  "sec": "Shock profiles",
+  "src": "FRCS Atlas draft via Cardiac 19, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "What echo values indicate RV dysfunction (TSRA Primer)?",
+  "a": "- TAPSE **<1.7 cm**\n- S′ **<10 cm/s**\n- FAC **<35%**",
+  "sec": "Shock profiles",
+  "src": "TSRA Primer (via Cardiac 13)",
+  "tag": "number"
+ },
+ {
+  "q": "What suggests tamponade after cardiac surgery on the ICU?",
+  "a": "- Drains **stop suddenly** with instability\n- **Equal pressures** on the catheter",
+  "sec": "Shock profiles",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is SvO2 interpreted in the shocked patient?",
+  "a": "- **>60%** suggests adequate output\n- **>80%** with hypothermia, sepsis or left-to-right shunt",
+  "sec": "Shock profiles",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the resuscitation targets after cardiac surgery (TSRA ch. 116)?",
+  "a": "- MAP **>65**\n- CVP **10–12**\n- Urine **0.5–1 ml/kg/h**\n- Falling lactate\n- CI **>2.0–2.2**\n- Hb **≥7 g/dL**",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the order of work for low output after cardiac surgery, with numbers?",
+  "a": "- **Fill**: venous or wedge target **18–20**\n- **Pace**: **90–100**\n- **Inotrope** if index **<2.0**\n- **Vasodilator** if SVR **>1500** with high pressure\n- **Vasoconstrictor** if SVR **<800**",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "TSRA ch. 47 (via Cardiac 19)",
+  "tag": "decision"
+ },
+ {
+  "q": "What transfusion trigger is quoted in TSRA ch. 47, and what is the newer one?",
+  "a": "- TSRA ch. 47: haematocrit **26%**\n- See Bypass card for the **2024 restrictive 75 g/L** trigger",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "TSRA ch. 47 (via Cardiac 19)",
+  "tag": "number"
+ },
+ {
+  "q": "How is low cardiac output syndrome defined on bypass?",
+  "a": "CI **2.4 L/min/m²** (as printed) **with end-organ dysfunction**.",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "EACTS/EACTAIC/EBCP 2024 (via Cardiac 14)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the normal time course of myocardial function after cardiac surgery?",
+  "a": "Function **dips at 6–8 h** and **recovers at 24–48 h**.",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "TSRA ch. 116 (via Cardiac 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How much does the atrial kick contribute to cardiac output?",
+  "a": "- **10–20%** of output (ch. 116)\n- Loss can cut output by **up to 20%** (ch. 47)",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "TSRA ch. 116 (Cardiac 17); TSRA ch. 47 (Cardiac 19)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What heart rate and MAP optimise myocardial supply after surgery?",
+  "a": "Rate **80–90**, MAP **>70**.\n(MAP when titrating: **60–65 mmHg**, TSRA Primer)",
+  "sec": "Resuscitation targets and low-output order of work",
+  "src": "TSRA ch. 47 (via Cardiac 19)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the receptor actions and dose ranges of noradrenaline and adrenaline?",
+  "a": "- Noradrenaline: strong **alpha-1**, some beta-1; start **0.05**, up to **3.3 mcg/kg/min**\n- Adrenaline: **alpha-1, beta-1, beta-2**; **0.01–0.2**, up to **2 mcg/kg/min**\n- Noradrenaline ceiling is far above usual UK practice",
+  "sec": "Vasoactive and inotrope doses (US chapter's numbers)",
+  "src": "TSRA Primer (via Cardiac 13); US doses, ceilings above UK practice",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the receptor actions and doses of phenylephrine and vasopressin?",
+  "a": "- Phenylephrine: **pure alpha-1**; **40–160**, up to **730 mcg/min** (ceiling far above UK practice)\n- Vasopressin: **V1**; **0.01–0.04 units/min**, usual start **0.03**",
+  "sec": "Vasoactive and inotrope doses (US chapter's numbers)",
+  "src": "TSRA Primer (via Cardiac 13); US doses, ceilings above UK practice",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the receptor actions and doses of dopamine and dobutamine?",
+  "a": "- Dopamine: alpha and beta at **5–15**; mainly **alpha above 15**; start **2–5**, up to **20 mcg/kg/min**\n- Dobutamine: mainly **beta-1**; start **2–5**, up to **20 mcg/kg/min**",
+  "sec": "Vasoactive and inotrope doses (US chapter's numbers)",
+  "src": "TSRA Primer (via Cardiac 13); US doses, ceilings above UK practice",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the mechanism and dose of milrinone, and the dose of calcium chloride?",
+  "a": "- Milrinone: **PDE inhibitor**; **0.125–0.25**, max **0.75 mcg/kg/min**\n- Calcium chloride: **5–15 mg/kg** → transient rise in BP, SVR, CI",
+  "sec": "Vasoactive and inotrope doses (US chapter's numbers)",
+  "src": "TSRA Primer (Cardiac 13); EACTS/EACTAIC/EBCP 2024 (Cardiac 14)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the guideline recommendations for vasoplegia on bypass?",
+  "a": "- **Alpha-1 agonist and/or vasopressin**: **I C**\n- Refractory: **methylene blue or terlipressin** **IIa B**\n- **Hydroxocobalamin or angiotensin II**: **IIb C**",
+  "sec": "Vasoactive and inotrope doses (US chapter's numbers)",
+  "src": "EACTS/EACTAIC/EBCP 2024 (via Cardiac 14)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the guideline recommendations for treating LCOS?",
+  "a": "- Inotropes and/or vasopressors first line: **I A**\n- **Levosimendan** in reduced EF isolated CABG: **IIa A**",
+  "sec": "Vasoactive and inotrope doses (US chapter's numbers)",
+  "src": "EACTS/EACTAIC/EBCP 2024 (via Cardiac 14)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the vasoactive-inotropic score (VIS) calculated?",
+  "a": "Dopamine + dobutamine\n+ **100 ×** adrenaline\n+ **10 ×** milrinone\n+ **10,000 ×** vasopressin\n+ **100 ×** noradrenaline\n(mcg/kg/min; vasopressin units/kg/min)",
+  "sec": "Vasoactive-inotropic score",
+  "src": "EACTS/STS/AATS tMCS 2025 (via Cardiac 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is the VIS used to start and wean temporary MCS?",
+  "a": "- Starting: **no VIS cut-off set**; escalating drugs should be considered an indication (**IIa B**)\n- Weaning: may wean with **MAP ≥65** on **VIS <10** (**IIb C**)",
+  "sec": "Vasoactive-inotropic score",
+  "src": "EACTS/STS/AATS tMCS 2025 (via Cardiac 15)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What defines SCAI shock stages A and B?",
+  "a": "- **A At risk**: warm, normal lactate and renal function; SBP ≥100, CI ≥2.5, CVP ≤10, PCWP ≤15, PA sat ≥65%\n- **B Beginning**: raised JVP, still perfused, normal lactate; SBP **<90**, MAP **<60** or fall >30; HR **≥100**",
+  "sec": "SCAI shock stages",
+  "src": "SCAI 2022 (via Cardiac 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "What defines SCAI shock stage C (classic)?",
+  "a": "- Cold, clammy; urine **<30 mL/h**\n- Lactate **≥2**; creatinine up **1.5 times**\n- CI **<2.2**, PCWP **>15**\n- **One drug or device beyond fluid**",
+  "sec": "SCAI shock stages",
+  "src": "SCAI 2022 (via Cardiac 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "What defines SCAI shock stages D and E?",
+  "a": "- **D Deteriorating**: lactate rising and >2, worsening renal/liver tests; escalating drugs or MCS added (2019: not restored after ≥30 min)\n- **E Extremis**: lactate **≥8**; pH **<7.2** or base deficit **>10** (either, not both); bolus vasopressors; often CPR or ECPR",
+  "sec": "SCAI shock stages",
+  "src": "SCAI 2019, 2022 (via Cardiac 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "How did the SCAI arrest modifier change between 2019 and 2022?",
+  "a": "- 2019: **any arrest** (\"A\")\n- 2022: only arrest **with coma, GCS <9**",
+  "sec": "SCAI shock stages",
+  "src": "SCAI 2019, 2022 (via Cardiac 15)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the in-hospital mortality by SCAI shock stage?",
+  "a": "- A **3.0%**\n- B **7.1%**\n- C **12.4%**\n- D **40.4%**\n- E **67.0%**\n- Arrest: adjusted OR **3.99**",
+  "sec": "SCAI shock stages",
+  "src": "Jentzer, JACC 2019 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "How are hypoxaemic and hypercapnic respiratory failure defined?",
+  "a": "- Hypoxaemic: PaO2 **<60 mmHg**\n- Hypercapnic: PaCO2 **>50** with pH **<7.3**",
+  "sec": "Ventilation and respiratory failure",
+  "src": "TSRA ch. 117 (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "How is ARDS severity graded by the Berlin definition?",
+  "a": "PaO2/FiO2 (mmHg):\n- Mild **200–300**\n- Moderate **100–200**\n- Severe **<100**",
+  "sec": "Ventilation and respiratory failure",
+  "src": "TSRA ch. 117 (via Cardiac 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the lung-protective ventilation settings (TSRA and ERAS 2024)?",
+  "a": "- TSRA: Vt **6–8 ml/kg predicted weight**, plateau **<30 cmH2O**\n- ERAS 2024 (high quality): Vt **6–8 ml/kg PBW**, driving pressure **<16**, PEEP **≥5**",
+  "sec": "Ventilation and respiratory failure",
+  "src": "TSRA ch. 117 (Cardiac 17); ERAS/STS consensus 2024 (Cardiac 10)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the oxygenation targets in ARDS?",
+  "a": "- PaO2 **≥55**\n- SpO2 **88–95%**\n- Permissive hypercapnia to pH **7.25**",
+  "sec": "Ventilation and respiratory failure",
+  "src": "TSRA ch. 117 (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What adjuncts are used in ARDS and for how long?",
+  "a": "- **Prone**: **16 h a day**, started within **12–24 h**\n- **Neuromuscular block**: **48 h** (ACURASYS; not reproduced in ROSE)\n- **Dexamethasone**: **10 days** (DEXA-ARDS)",
+  "sec": "Ventilation and respiratory failure",
+  "src": "TSRA ch. 117 (via Cardiac 17)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a spontaneous breathing trial done, and what predicts successful extubation?",
+  "a": "- SBT: pressure support **5–8 cmH2O** daily with sedation hold\n- Extubation within **6 h**; RSBI **<105**; NIF better than **−30**; Vt **>5 ml/kg**",
+  "sec": "Ventilation and respiratory failure",
+  "src": "TSRA ch. 117 and 116 (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the settings for protective one-lung ventilation?",
+  "a": "- Vt **<8 ml/kg PBW**\n- Plateau limit **35**\n- PEEP **4–10**\n- Recruit **every 30 min**",
+  "sec": "Ventilation and respiratory failure",
+  "src": "Licker 2009 (via Thoracic 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What defines KDIGO AKI stage 1?",
+  "a": "- Creatinine **1.5–1.9 × baseline**, or rise **≥26.5 µmol/L (0.3 mg/dL) in 48 h**\n- Urine **<0.5 ml/kg/h for 6–12 h**",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "KDIGO 2012 via MSD Manual (Cardiac 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "What defines KDIGO AKI stages 2 and 3?",
+  "a": "Stage 2: creatinine **2.0–2.9 ×**; urine <0.5 ml/kg/h for **≥12 h**\nStage 3: creatinine **≥3 ×**, or **≥354 µmol/L (4.0 mg/dL)**, or **RRT started**; urine **<0.3 ml/kg/h for ≥24 h** or **anuria ≥12 h**",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "KDIGO 2012 via MSD Manual (Cardiac 17)",
+  "tag": "classification"
+ },
+ {
+  "q": "Why use both creatinine and urine criteria for AKI after cardiac surgery, and what is the time frame?",
+  "a": "- Creatinine alone **misses about 30%**\n- **Haemodilution lowers** post-op creatinine\n- AKI is **within 7 days**; beyond 7 days = **acute kidney disease**",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "ADQI 20, 2018 (via Cardiac 17)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the incidence of AKI after cardiac surgery?",
+  "a": "- **20–70%** by definition (ADQI)\n- **Up to 30%** (TSRA ch. 118)\n- **5–40%** (EACTS 2024 bypass)",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "ADQI; TSRA ch. 118; EACTS 2024 bypass (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What biomarker threshold was used in PrevAKI?",
+  "a": "**TIMP-2 × IGFBP7 above 0.3**, **4 h after bypass**.",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "Meersch 2017 (via Cardiac 17)",
+  "tag": "trial"
+ },
+ {
+  "q": "What bypass haematocrit is a risk factor for AKI?",
+  "a": "Haematocrit **<24%** on bypass.",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "ADQI 20, 2018 (via Cardiac 17)",
+  "tag": "number"
+ },
+ {
+  "q": "What did STARRT-AKI show about RRT timing?",
+  "a": "**No survival gain** from early RRT: 90-day death **43.9% vs 43.7%**.",
+  "sec": "Acute kidney injury (KDIGO 2012)",
+  "src": "STARRT-AKI 2020 (via Cardiac 17)",
+  "tag": "trial"
+ },
+ {
+  "q": "How should lactate guide tMCS in shock?",
+  "a": "- Over **15 mmol/L**: **100% mortality** in two series, but **no futility threshold** set\n- **Rising lactate** should prompt tMCS\n- Lactate **<2 mmol/L at 72 h** predicts better outcome",
+  "sec": "Blood gas, lactate and glucose thresholds",
+  "src": "EACTS/STS/AATS tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What lactate levels after bypass are significant?",
+  "a": "- Lactate **>4.0** with pH 7.35 (as printed): **more chest drainage**\n- TRACS: lactate **>3 at 6 h**, OR **3.28**",
+  "sec": "Blood gas, lactate and glucose thresholds",
+  "src": "EACTS/EACTAIC/EBCP 2024 (via Cardiac 14)",
+  "tag": "number"
+ },
+ {
+  "q": "What thresholds for potassium and chloride after cardioplegia are given?",
+  "a": "- Hyperkalaemia **>6.5–7 mmol/L**: consider **MUF, calcium or insulin**\n- Hyperchloraemic acidosis: chloride **>154 mmol/L**",
+  "sec": "Blood gas, lactate and glucose thresholds",
+  "src": "EACTS/EACTAIC/EBCP 2024 (via Cardiac 14)",
+  "tag": "number"
+ },
+ {
+  "q": "What potassium and magnesium levels should be kept after cardiac surgery?",
+  "a": "- K **4.0**\n- Mg **2.0 mEq/L** (about **1.0 mmol/L**)",
+  "sec": "Blood gas, lactate and glucose thresholds",
+  "src": "TSRA Primer (via Cardiac 13)",
+  "tag": "number"
+ },
+ {
+  "q": "What glucose target is recommended on the cardiac ICU?",
+  "a": "- **<10 mmol/L** with IV insulin, **I B** (EACTS 2024, newer)\n- **140–180 mg/dL (7.8–10 mmol/L)** (TSRA ch. 116)",
+  "sec": "Blood gas, lactate and glucose thresholds",
+  "src": "EACTS 2024; TSRA ch. 116 (via Cardiac 17)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the device specifications and correct tip position of an IABP?",
+  "a": "- **8–9.5 Fr**; **25–50 ml** balloon by height; **helium**\n- Tip just beyond the left subclavian (ch. 71); **2–3 cm distal to LSA origin** (ch. 121)\n- Film: **below the knuckle, above the left hilum** (Primer)",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA ch. 71, 121 (via Cardiac 15); TSRA Primer (Cardiac 13)",
+  "tag": "technique"
+ },
+ {
+  "q": "When does an IABP inflate and deflate?",
+  "a": "- **Inflate**: **dicrotic notch**, or **mid T wave** on ECG\n- **Deflate**: **just before systole**: **R wave** on ECG, or before the upstroke",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA ch. 71, 121 (via Cardiac 15); TSRA Primer (Cardiac 13)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What haemodynamic benefit does an IABP give?",
+  "a": "- Cuts myocardial O2 demand **up to 30%** (Primer)\n- Adds about **0.5 L/min** (ch. 116); **0.5–1.0 L/min** (2025)\n- Ratio **1:3 or lower** gives little support",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA Primer; TSRA ch. 116; tMCS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the contraindications to an IABP?",
+  "a": "- ch. 71: **AR, dissection, aneurysm, aortic stent**\n- Primer: **moderate or severe AR, dissection, severe PAD, uncontrolled bleeding**",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA ch. 71, 121 (via Cardiac 15); TSRA Primer (Cardiac 13)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an IABP weaned?",
+  "a": "- **1:1, 1:2, 1:4** over about **12 h** (ch. 71)\n- **1:1 to 1:2, 1:3, 1:4** over several hours (ch. 121)",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA ch. 71, 121 (via Cardiac 15)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the removal instructions for an IABP (two sources)?",
+  "a": "- ch. 121: hold **45 min**, flat **6 h**\n- Primer: at least **10 min** (**20** on antithrombotics), **2 h** flat",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA ch. 71, 121 (via Cardiac 15); TSRA Primer (Cardiac 13)",
+  "tag": "technique"
+ },
+ {
+  "q": "What nursing care and anticoagulation does an IABP need?",
+  "a": "- Head of bed **≤30°**\n- Low helium alarm **under 24 fills**\n- **No routine therapeutic anticoagulation** for a balloon pump",
+  "sec": "Intra-aortic balloon pump",
+  "src": "TSRA ch. 121 (Cardiac 15); EACTS/EACTAIC PBM 2024 (Cardiac 10)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did IABP-SHOCK II show and what is the current recommendation for IABP in infarct shock?",
+  "a": "- **No survival benefit**\n- Post-MI IABP only where advanced tMCS unavailable: **IIb B**",
+  "sec": "Intra-aortic balloon pump",
+  "src": "tMCS 2025 (via Cardiac 15)",
+  "tag": "trial"
+ },
+ {
+  "q": "What flows do the Impella 2.5 and CP provide?",
+  "a": "- **Impella 2.5**: up to **2.5 L/min**; approved (symbol missing) **4 days**\n- **Impella CP**: **4.3 L/min** (ch. 71) vs up to **3.0 L/min** (ch. 121); 2025: partial mAFP **3.5** in text, **4.3** peak (Table 4)",
+  "sec": "Impella and other temporary devices",
+  "src": "TSRA ch. 71, 121; tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What flows do the Impella 5.0/LD, 5.5 and RP provide?",
+  "a": "- **5.0/LD**: **5.0 L/min**; surgical; up to **14 days**\n- **5.5**: peak **6 L/min** (ch. 121); full mAFP up to **5.5 L/min**, **21 Fr** (2025)\n- **RP**: up to **4 L/min**",
+  "sec": "Impella and other temporary devices",
+  "src": "TSRA ch. 71, 121; tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What flows do TandemHeart and CentriMag provide?",
+  "a": "- **TandemHeart**: **4 L/min** (ch. 71); up to **5.0 L/min at 7500 rpm**, ACT >300 as printed (ch. 121)\n- **CentriMag**: up to **10 L/min**; **30 days EU**, **4 weeks FDA**; INR **1.3–1.6 × normal**",
+  "sec": "Impella and other temporary devices",
+  "src": "TSRA ch. 71, 121; tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "How are Impella performance levels set and weaned, and when can the introducer be removed?",
+  "a": "- **P-0 to P-8** (2.5, CP) or **P-9** (5.0, LD)\n- Wean **1–2 P-levels** at a time; **not below P-2**\n- Introducer out at **ACT <150**, hold **40 min**",
+  "sec": "Impella and other temporary devices",
+  "src": "TSRA ch. 121 (via Cardiac 15)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the Impella purge settings and correct position?",
+  "a": "- Purge: **5% dextrose with heparin**; flow **2–30 mL/h**; pressure **300–1000 mmHg**; low alarm **<100**\n- Inlet **3.5–4.0 cm below the valve**",
+  "sec": "Impella and other temporary devices",
+  "src": "TSRA ch. 121 (via Cardiac 15)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the contraindications to an Impella?",
+  "a": "- ch. 121: **LV thrombus, mechanical AV, AS with EOA ~0.6 cm²** (symbol missing), **AR 2+ or more**, **VSD**\n- tMCS 2025: transaortic mAFP with mechanical AV, mobile LV thrombus or large VSD is **not recommended, III C**",
+  "sec": "Impella and other temporary devices",
+  "src": "TSRA ch. 71, 121; tMCS 2025 (via Cardiac 15)",
+  "tag": "decision"
+ },
+ {
+  "q": "What flows are targeted on VV and VA ECMO?",
+  "a": "- **VV**: **50–80 mL/kg (dry weight)/min**; about **60% of CO** through the circuit\n- **VA**: **50–70 mL/kg/min** (4.0–5.6 L/min at 80 kg); **CI >2**, **SvO2 >60%**",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71, 122, 123; tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What gas targets are used on VV ECMO?",
+  "a": "- ch. 123: PaCO2 **35–45**, pH **7.30–7.50**, PaO2 **>55**, SpO2 **80–90%**\n- ch. 71: SpO2 **>80–85%**, PaO2 **>50–55**\n- Ventilator: Vt **6 mL/kg**, peak **<30 cmH2O**",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71, 122, 123; tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What gas settings are recommended at the start of VA ECMO?",
+  "a": "- FdO2 **100%**, sweep **>1**\n- Avoid PaO2 **>200** and a **rapid PaCO2 fall** at start: **IIa B**",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71, 122, 123; tMCS 2025 (via Cardiac 15)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What MAP is targeted on VA ECMO?",
+  "a": "- At least **65** (TSRA ch. 122)\n- vs **80 or more, I B** (2025; kPa printed equals 65, check final version)",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71, 122, 123; tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "When should the LV be unloaded on VA ECMO?",
+  "a": "- Target pulse pressure **10–20 mmHg**\n- Unload early if: **LVEDD >50 mm**, **PADP >25**, **LV pressure >20–25**, **mod–severe AR**",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 122 (via Cardiac 15)",
+  "tag": "decision"
+ },
+ {
+  "q": "What anticoagulation is used on ECMO?",
+  "a": "- Heparin at cannulation: **50–100 units/kg**\n- VV: UFH, **ACT 160–180 s**\n- VA: **aPTT 60–90 s** or **anti-Xa 0.3–0.7** (ch. 122); **anti-Xa 0.2–0.5 bled less** than 0.3–0.7 (2025, newer)",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71, 122, 123; tMCS 2025 (via Cardiac 15)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the cannulation rules for VV and VA ECMO?",
+  "a": "- VV: drainage and return tips **8 cm apart**\n- VA: **distal perfusion cannula**, **Class I** (A or B); within **4 h** (ELSO)",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71, 122, 123; tMCS 2025 (via Cardiac 15)",
+  "tag": "technique"
+ },
+ {
+  "q": "What circuit pressures and haemolysis markers are monitored on ECMO?",
+  "a": "- Pre-pump no more negative than **−100**\n- Post-oxygenator **<300**\n- Haemolysis: free Hb **>50 mg/dL** or LDH **>2,000**",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "TSRA ch. 71 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What blood targets apply on mechanical circulatory support?",
+  "a": "- Hb **70–90 g/L**\n- Platelets **>100** if bleeding, **>50** if not\n- Fibrinogen **>1.5 g/L**",
+  "sec": "ECMO: flows, targets and anticoagulation",
+  "src": "EACTS/EACTAIC PBM 2024 (via Cardiac 10)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ELSO indications for VV ECMO?",
+  "a": "- **Indicated**: PaO2:FiO2 **<100** on FiO2 **>90%** (mortality ≥80%)\n- **Consider**: PaO2:FiO2 **<150** on FiO2 >90% (mortality ≥50%)\n- **CO2 retention**: Pplat **>30** with pH **<7.2**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "ELSO via TSRA ch. 123 (Cardiac 15)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the relative contraindications to VV ECMO?",
+  "a": "- FiO2 **>90%**, Pplat **>30** for **≥7 days**\n- ANC **<400/mm³**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "ELSO via TSRA ch. 123 (Cardiac 15)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the criteria for ECPR?",
+  "a": "- **Bystander CPR**\n- **No ROSC in 10 min**\n- Running within **50–60 min**\n- **IIa B**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "tMCS 2025 (via Cardiac 15)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is recommended for post-cardiotomy failure to wean, and what initial output should tMCS achieve?",
+  "a": "- Cannot wean despite optimal measures: **immediate tMCS, I B**\n- Initial combined output **≥2.5 L/min/m²**, **I C**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "tMCS 2025 (via Cardiac 15)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What criteria support weaning VA ECMO or tMCS?",
+  "a": "- MAP **≥65** on VIS **<10** (IIb C)\n- LVOT VTI **≥12 cm**\n- PAPi **>0.9**\n- TAPSE/RVSP **>0.45**\n- **Stop** if LV or RV dilates (**III C**)",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "tMCS 2025 (via Cardiac 15)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is VA ECMO flow weaned to decannulation?",
+  "a": "- Reduce to **50%, 25%, then 1 L/min** under echo (ch. 71)\n- Decannulate at **1 L/min**: clamp and observe **30 min** (ch. 122)",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "TSRA ch. 71, 122 (via Cardiac 15)",
+  "tag": "technique"
+ },
+ {
+  "q": "How long should VA ECMO run, and what about low flows?",
+  "a": "- Ideally no longer than **10–14 days**\n- Flows **≤2 L/min** need **strict anticoagulation**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "tMCS 2025 (via Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "When can a patient trial off VV ECMO?",
+  "a": "- Support **<30% of native lung**\n- SaO2 **>95%**, PaCO2 **<50**\n- **Sweep-zero trial**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "ELSO via TSRA ch. 123 (Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What limb saturation difference on VA ECMO prompts a check?",
+  "a": "Saturation difference **>15%**: prompt check, **IIb C**.",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "tMCS 2025 (via Cardiac 15)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the ELSO survival to discharge for VV and VA ECMO?",
+  "a": "- VV **60%**\n- VA in cardiogenic shock **41%**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "ELSO via TSRA ch. 71, 123 (Cardiac 15)",
+  "tag": "number"
+ },
+ {
+  "q": "What early MAP is targeted after a durable LVAD?",
+  "a": "**75–90 mmHg**",
+  "sec": "ECMO and tMCS: indications and weaning",
+  "src": "ISHLT 2023 (via Cardiac 10)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the status of the KDIGO AKI/AKD 2026 draft guideline?",
+  "a": "- Public review from **28 March 2026**, extended to **11 May 2026**; **not finalised**\n- **KDIGO 2012 staging remains** the published standard\n- Draft proposes combining functional criteria with **structural biomarkers**, and a new **AKD framework**",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "KDIGO announcement (web pages; draft PDF not opened)",
+  "tag": "guideline"
+ }
+]
