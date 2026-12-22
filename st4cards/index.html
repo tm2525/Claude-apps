@@ -218,7 +218,7 @@ function md(t){var lines=esc(t).split('\n'),out='',inl=false;
   else{if(inl){out+='</ul>';inl=false}if(l.trim())out+='<p>'+l+'</p>'}});
  if(inl)out+='</ul>';return out}
 var XP={thoracic:'t',cardiac:'c',congenital:'g','cheat sheet':'k','cheat sheets':'k',emergencies:'em'};
-var SL={},NP={t:'Thoracic',c:'Cardiac',g:'Congenital',k:'Cheat sheet',em:'Emergencies'};P.forEach(function(p){SL[p.s]=1;var m=p.s.match(/^(t|c|g|k|em)(\d+)$/);p.n=m?NP[m[1]]+' '+m[2]:''});
+var SL={},NP={t:'Thoracic',c:'Cardiac',g:'Congenital',k:'Cheat sheet',em:'Emergencies'};P.forEach(function(p){SL[p.s]=1;var m=p.s.match(/^(t|c|g|k|em)(\d+)$/);p.n=m?NP[m[1]]+' '+(m[1]==='k'?({25:28,26:29,27:31,28:32,29:33}[m[2]]||m[2]):m[2]):''});
 function xl(h){return h.replace(/\b(Thoracic|Cardiac|Congenital|Cheat sheets?|Emergencies) (\d{1,2})\b(?![.,]\d)/g,function(m,w,n){var sl=XP[w.toLowerCase()]+n;return SL[sl]?'<a href="../st4/#'+sl+'" target="_blank" rel="noopener">'+m+'</a>':m})}
 function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},1800)}
 function ivl(d){if(d<1)return '<10 min';if(d<31)return d+' d';if(d<365)return Math.round(d/30.4)+' mo';return (d/365).toFixed(1)+' y'}
