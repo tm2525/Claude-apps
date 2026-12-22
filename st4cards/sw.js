@@ -1,4 +1,4 @@
-const CACHE='st4cards-286d3e9641';
+const CACHE='st4cards-20c9ac77b9';
 const ASSETS=["./", "index.html", "cards.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('st4cards-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

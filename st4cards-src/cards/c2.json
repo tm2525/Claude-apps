@@ -141,9 +141,9 @@
  },
  {
   "q": "What echo thresholds define RV dysfunction in tricuspid assessment?",
-  "a": "- TAPSE **<17 mm**\n- Tricuspid annular S′ **<9.5 cm/s**\n- RV fractional area change **<35%**\n- (RV dilatation: basal diameter **>41 mm**)",
+  "a": "- TAPSE **<17 mm**\n- Tricuspid annular S′ **<9.5 cm/s** (threshold table) or **<10 cm/s** (ESC/EACTS 2025 section of the notes)\n- RV fractional area change **<35%**\n- (RV dilatation: basal diameter **>41 mm**)",
   "sec": "Overview",
-  "src": "ST4 notes, Cardiac 2 echo thresholds table",
+  "src": "ST4 notes, Cardiac 2 echo thresholds table; ESC/EACTS 2025 section for S′ <10",
   "tag": "number"
  },
  {
@@ -166,5 +166,1034 @@
   "sec": "TRI-SCORE calculator",
   "src": "Dreyfus J et al, Eur Heart J 2022;43:654-662",
   "tag": "classification"
+ },
+ {
+  "q": "How are the 12 points of TRI-SCORE allocated?",
+  "a": "- **1 point each**: age ≥70, NYHA III–IV, LVEF <60%, moderate or severe RV dysfunction\n- **2 points each**: right heart failure signs, furosemide **≥125 mg/day**, GFR **<30 mL/min**, bilirubin above normal\n- Bands: low 0–3, intermediate 4–5, high ≥6 (band labels from memory)",
+  "sec": "TRI-SCORE calculator",
+  "src": "Dreyfus et al, Eur Heart J 2022;43:654-662 (points checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "What in-hospital mortality does TRI-SCORE predict at 0, 3, 6 and 9 points?",
+  "a": "- 0 points: **1%**\n- 3 points: **5%**\n- 6 points: **22%**\n- 9 or more: **65%**",
+  "sec": "TRI-SCORE calculator",
+  "src": "Dreyfus et al, Eur Heart J 2022;43:654-662, Table 3 (values checked)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the borders of the triangle of Koch, and what lies at its apex?",
+  "a": "- **Posterior**: tendon of Todaro, from the Eustachian valve to the central fibrous body\n- **Anterior**: tricuspid annulus at the septal leaflet\n- **Base**: coronary sinus opening\n- **Apex**: central fibrous body and membranous septum; **compact AV node**, with the His bundle penetrating there",
+  "sec": "Triangle of Koch",
+  "src": "Atlas of Human Cardiac Anatomy, Minnesota (borders checked); apex contents from memory",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How does the triangle of Koch govern sutures in tricuspid annuloplasty and replacement?",
+  "a": "- **Annuloplasty**: no deep bites from the **anteroseptal commissure** along the septal annulus towards the coronary sinus; ring or band open over this segment\n- **Replacement**: septal sutures through the **leaflet base**, not the annulus; leave the leaflet in place",
+  "sec": "Triangle of Koch",
+  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "Where is the conduction tissue at risk in ASD, AVSD and perimembranous VSD repair?",
+  "a": "- **Secundum/sinus venosus ASD**: safe on the rim of the fossa; watch the inferior rim near the coronary sinus\n- **Primum ASD/AVSD**: node displaced **posteriorly and inferiorly**, between coronary sinus and crest\n- **Perimembranous VSD**: bundle on the **postero-inferior rim**: superficial bites on the RV side or through the septal leaflet base",
+  "sec": "Triangle of Koch",
+  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which mitral and aortic sutures can injure the AV node?",
+  "a": "The node lies behind the **right fibrous trigone**. Deep sutures can cause block at:\n- the **posteromedial commissure** of the mitral valve\n- beneath the **non-coronary/right coronary** commissure of the aortic valve",
+  "sec": "Triangle of Koch",
+  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the ablation targets for typical flutter and AV nodal re-entry in relation to the triangle of Koch?",
+  "a": "- **Flutter**: the **cavotricuspid isthmus**, from the IVC to the tricuspid annulus below the triangle, bounded by the Eustachian ridge\n- **AV nodal re-entry**: the **slow pathway**, in the lower triangle between the coronary sinus ostium and the tricuspid annulus",
+  "sec": "Triangle of Koch",
+  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What class and level does ESC/EACTS 2025 give for treating TR at left-sided valve surgery?",
+  "a": "- **Severe** primary or secondary TR: surgery recommended, **I B**\n- **Moderate** primary or secondary TR: repair should be considered, **IIa B**\n- **Mild** secondary TR with annular dilatation (≥40 mm or >21 mm/m²): may be considered in selected patients, **IIb B**",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why did ESC/EACTS 2025 give mild TR with a dilated annulus only a IIb for concomitant repair?",
+  "a": "- Uncorrected mild TR with dilatation, or moderate TR, progresses in about **a quarter**\n- Two RCTs: annuloplasty gave less progression and better RV remodelling\n- **No effect** on mortality, heart failure events or reoperation",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is isolated surgery indicated for severe primary TR (ESC/EACTS 2025)?",
+  "a": "- **Symptomatic**, no severe RV dysfunction or severe PH: recommended, **I C**\n- **Asymptomatic** with RV dilatation or deteriorating function: should be considered, **IIa C**",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is isolated surgery indicated for severe secondary TR (ESC/EACTS 2025)?",
+  "a": "**IIa B**, should be considered if:\n- symptomatic, **or** RV dilatation or deteriorating RV function\n- **without** severe ventricular dysfunction or pulmonary hypertension",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who should be considered for transcatheter tricuspid treatment (ESC/EACTS 2025)?",
+  "a": "**IIa A**: high-risk patients with symptomatic severe TR **despite optimal medical therapy**\n- No severe RV dysfunction or **pre-capillary** PH\n- Aim: better quality of life and RV remodelling",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is lead-related TR classified and managed (ESC/EACTS 2025)?",
+  "a": "- **CIED-related**: the lead causes the TR; **CIED-associated**: the lead is incidental\n- Freeing an entrapped leaflet improves valve function\n- Possibly extract the lead and use an **epicardial system**",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the options when a tricuspid repair or bioprosthesis fails (ESC/EACTS 2025)?",
+  "a": "- Failed repair: usually **redo surgery with replacement**\n- **Valve-in-ring**: off-label and awkward, as surgical rings are open and non-circular\n- **Valve-in-valve** in a failed bioprosthesis: satisfactory results",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "decision"
+ },
+ {
+  "q": "What safety price did transcatheter tricuspid replacement carry in TRISCEND II?",
+  "a": "- Major bleeding about **15%**\n- New pacemaker in about **a quarter** of pacemaker-free patients at 12 months",
+  "sec": "ESC/EACTS 2025 guideline: tricuspid valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, EJCTS 2025;67(8):ezaf276 (tricuspid passages read)",
+  "tag": "complication"
+ },
+ {
+  "q": "Describe the three tricuspid leaflets and their papillary muscles.",
+  "a": "- **Anterior**: largest, most mobile; largest papillary muscle, receives the moderator band\n- **Posterior**: smallest, often scalloped; papillary muscles often multiple\n- **Septal**: least mobile, short chords direct to the septum; papillary muscle small or absent",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, tricuspid anatomy (mostly from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the shape of the tricuspid annulus, and how does it dilate?",
+  "a": "- Largest of the four valve orifices; **D-shaped and saddle-shaped**; little fibrous skeleton except at the septum\n- Dilates along the **free wall** (anterior and posterior segments); septal segment relatively fixed\n- Becomes **rounder and flatter**",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, tricuspid anatomy (from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which structures around the tricuspid annulus are at risk from sutures?",
+  "a": "- **Right coronary artery**: AV groove outside the anterior and posterior annulus\n- **Aortic root**: non-coronary sinus behind the **anteroseptal commissure**\n- **AV node**: apex of the triangle of Koch; **His bundle** under the anteroseptal commissure and membranous septum",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, tricuspid anatomy (RCA and His details from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How often does the tricuspid valve truly have three leaflets?",
+  "a": "- **Type I**, three leaflets: **54%**\n- **Type II**, two leaflets: 4.5%\n- **Type III**, four leaflets: IIIA two anterior 2.6%, **IIIB two posterior 32.1%**, IIIC two septal 3.8%\n- **Type IV**, more than four: 2.4%",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "Hahn et al, TOE nomenclature study, 579 patients (checked)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the tendon of Todaro, and how do you find it at operation?",
+  "a": "- Fibrous cord beneath the endocardium, continuing the commissure of the **Eustachian and Thebesian valves** to the **central fibrous body**\n- Not visible: **traction on the Eustachian valve** tents it up as a ridge",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, tendon of Todaro (from memory)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is TR classified by cause?",
+  "a": "- **Primary**: abnormal leaflets (prolapse, Ebstein, endocarditis, rheumatic, carcinoid, trauma)\n- **Secondary ventricular**: normal leaflets tethered by a dilated RV\n- **Secondary atrial**: dilated annulus and RA; AF, HFpEF\n- **Device lead-related**: no longer counted as primary",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, TR classification (categories checked; some examples from memory)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does Carpentier's functional classification apply to TR?",
+  "a": "- **I**: normal motion (annular dilatation, perforation)\n- **II**: excess motion (prolapse, flail)\n- **IIIa**: restricted in diastole and systole (rheumatic, carcinoid)\n- **IIIb**: restricted in systole (tethering)",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, Carpentier type (from memory)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the five grades of TR by vena contracta width and EROA?",
+  "a": "Vena contracta (mm); EROA by PISA (mm²):\n- **Mild**: <3; <20\n- **Moderate**: 3–6.9; 20–39\n- **Severe**: 7–13; 40–59\n- **Massive**: 14–20; 60–79\n- **Torrential**: ≥21; ≥80",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, five-grade TR scale, Hahn and Zamorano (checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "What regurgitant volumes separate the five grades of TR?",
+  "a": "- Mild **<30 mL**\n- Moderate **30–44**\n- Severe **45–59**\n- Massive **60–74**\n- Torrential **≥75**",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, five-grade TR scale, Hahn and Zamorano (checked)",
+  "tag": "number"
+ },
+ {
+  "q": "Why were massive and torrential grades of TR added, and when should TR be graded?",
+  "a": "- Transcatheter trial patients were up to **two grades above** the old severe threshold\n- Grading is **load-dependent**: assess off the ventilator and not volume-depleted",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, TR grading (loading advice from memory)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do the bedside signs of tricuspid regurgitation and stenosis differ?",
+  "a": "- **Regurgitation**: systolic v wave, pulsatile liver, pansystolic murmur\n- **Stenosis**: giant a wave, slow y descent, mid-diastolic murmur\n- Both murmurs are louder on **inspiration**",
+  "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
+  "src": "ST4 notes, TR against TS table (signs from memory)",
+  "tag": "viva"
+ },
+ {
+  "q": "When would you choose resection, repair or replacement of the tricuspid valve?",
+  "a": "- **Repair**: first choice for secondary TR and most primary lesions\n- **Replacement**: carcinoid, rheumatic stenosis, radiation, destroyed valve, extreme dilatation with tethering, failed repair\n- **Valvectomy**: destroyed valve in endocarditis when continued injecting makes prosthetic reinfection likely; a first stage",
+  "sec": "Resection, repair or replacement",
+  "src": "ST4 notes; Luc 2019, de Waha 2026, Belluschi 2018, ESC/EACTS 2025 (part from memory)",
+  "tag": "decision"
+ },
+ {
+  "q": "Why can a patient survive tricuspid valvectomy without a prosthesis?",
+  "a": "The pulmonary circulation is **low-pressure**, so free regurgitation is tolerated for a time **if pulmonary vascular resistance is normal**.",
+  "sec": "Resection, repair or replacement",
+  "src": "ST4 notes, resection table (from memory)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the steps of a tricuspid valvectomy.",
+  "a": "- Bicaval bypass, right atriotomy\n- Excise vegetations, leaflets and chords to a **clean annulus**\n- Stay **superficial on the septal side**\n- Culture the tissue; close",
+  "sec": "Resection, repair or replacement",
+  "src": "ST4 notes, resection table (from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does partial resection differ from valvectomy in tricuspid endocarditis?",
+  "a": "- Partial resection is part of **repair**: excise a vegetation or a small segment (triangular, under about **one-tenth** of the leaflet area), then close or patch\n- Finished with a **ring or bicuspidisation**\n- Valvectomy removes leaflets and chords with **no prosthesis**",
+  "sec": "Resection, repair or replacement",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018 (checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a De Vega annuloplasty done, and what is its weakness?",
+  "a": "- Two parallel running sutures, **5–6 mm bites**, posteroseptal round to anteroseptal commissure\n- Second line **1–2 mm** outside the first; tied over a sizer\n- Pledgets between bites if tissue is fragile (**Antunes**)\n- Quick and cheap, but **can cut through**",
+  "sec": "Operative techniques: overview",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is a Kay bicuspidisation, and when is it useful?",
+  "a": "- Sutures across the **posterior annulus**, commissure to commissure, exclude the posterior leaflet\n- Useful for dilatation confined to the **posterior segment**\n- Modern version uses pledgeted mattress sutures",
+  "sec": "Operative techniques: overview",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the anterior tricuspid leaflet augmented (Dreyfus)?",
+  "a": "- Detach the anterior leaflet from the annulus\n- **Autologous pericardial patch**: as long as the leaflet's attachment, as high as the gap\n- **5-0 polypropylene**, then a **ring**\n- For severe tethering, where a ring alone fails",
+  "sec": "Operative techniques: overview",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the clover technique, and what is it for?",
+  "a": "- Stitch the **mid-points of the three free edges** together (5-0 polypropylene, no pledgets); add a ring\n- First used for **traumatic** TR; also prolapse and tethering (Alfieri)",
+  "sec": "Operative techniques: overview",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do rigid or semi-rigid tricuspid rings differ from flexible bands?",
+  "a": "- **Rigid/semi-rigid**: fix the annulus in its **systolic shape** and restore 3D geometry\n- **Flexible**: reduce size **without** restoring 3D shape\n- Open rings leave a gap over the conduction tissue",
+  "sec": "Operative techniques: overview",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you set up and cannulate for tricuspid surgery?",
+  "a": "- Aortic and **bicaval** cannulation, cavae **snared**; SVC cannula well away from the atriotomy\n- Left-sided valve work first\n- Oblique atriotomy from appendage towards IVC, **1–2 cm** from the AV groove\n- Stay sutures; sump in the coronary sinus\n- Inject saline to see where the valve leaks",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, set-up table (from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the advantage of doing the tricuspid repair on a beating heart?",
+  "a": "You **see heart block appear** as a septal suture is placed, and can remove that suture at once.",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "Where should ring annuloplasty bites be placed in the tricuspid annulus?",
+  "a": "- At the **hinge, 1–2 mm from the leaflet**; not the leaflet, not deep atrial wall\n- **Wider bites on the annulus than the ring** along the free wall give the plication\n- No sutures from the anteroseptal commissure to the mid-septal annulus",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, ring annuloplasty table (bite detail from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "What ring size do most adults with secondary TR take?",
+  "a": "- Most take **26–30 mm**\n- The Gammie trial specified undersized rigid rings of **26, 28 or 30 mm**\n- Sizer matched to the **anteroseptal to posteroseptal** commissure distance",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you test a tricuspid repair, and what result is acceptable?",
+  "a": "- Saline into the RV with the **pulmonary artery compressed**\n- Then echo off bypass: accept **mild or less**\n- New heart block: suspect a **septal suture**",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, ring annuloplasty table (from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "What do you add when a tricuspid ring alone is not enough?",
+  "a": "- **Severe tethering**: anterior leaflet augmentation or replacement\n- **Prolapse or flail**: neochordae or clover stitch, plus ring\n- **Trapped lead**: free it; consider removal and an epicardial lead\n- **Endocarditis**: vegetectomy, patch, bicuspidisation; avoid prosthetic material where possible",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe suture placement and valve orientation in tricuspid valve replacement.",
+  "a": "- Leave a **2–3 mm leaflet fringe**; keep the septal leaflet\n- **Everting pledgeted** 2-0 or 3-0 mattress sutures, atrium to ventricle\n- Septal sutures through **leaflet tissue**; tie these first\n- Stent posts at **12, 4 and 8 o'clock**, clear of the RVOT",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you look after the right ventricle and rhythm after tricuspid surgery?",
+  "a": "- Avoid high airway pressures, hypoxia and acidosis\n- Inotrope or **inhaled pulmonary vasodilator** if the RV struggles against a competent valve\n- **Atrial and ventricular wires** in every patient\n- Continue diuretics; baseline echo before discharge",
+  "sec": "Operative technique step by step",
+  "src": "ST4 notes, postoperative list (from memory)",
+  "tag": "decision"
+ },
+ {
+  "q": "What must be excluded before opening the right heart on a beating heart, and why?",
+  "a": "A **patent foramen ovale** or other route for right-to-left shunting.\n- A missed septal defect can let the beating heart **eject air**: close any PFO first",
+  "sec": "Tricuspid valve repair technique (McCarthy 2011)",
+  "src": "McCarthy 2011; air risk from TSRA Clinical Scenarios ch. 47",
+  "tag": "technique"
+ },
+ {
+  "q": "Where does McCarthy place the first and last sutures of a tricuspid ring?",
+  "a": "- **First**: anterior annulus just above the **anteroseptal commissure**, about **1 cm from the AV node**, over the non-coronary sinus; too deep and the aorta bleeds\n- **Last**: just left of the **coronary sinus**, ending at the mid-septal leaflet\n- Clockwise, **10–12 sutures** in total",
+  "sec": "Tricuspid valve repair technique (McCarthy 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (author has MC3 ring royalties)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is McCarthy's routine tricuspid ring size compared with the dilated annulus?",
+  "a": "- **95%** receive a rigid **26 or 28 mm** ring: routine downsizing, without stenosis\n- Annulus about **44 mm**, so parachute gently, gathering the annulus to the ring, to avoid **dehiscence**",
+  "sec": "Tricuspid valve repair technique (McCarthy 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (author has MC3 ring royalties)",
+  "tag": "number"
+ },
+ {
+  "q": "In what order does McCarthy tie the tricuspid ring sutures?",
+  "a": "- **Three septal sutures first** (most solid tissue), an assistant holding the ring down\n- Then the **anteroseptal** suture\n- Then the rest **clockwise**; the ring gap lies over the AV node",
+  "sec": "Tricuspid valve repair technique (McCarthy 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (author has MC3 ring royalties)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do McCarthy and Belluschi differ on the order of tricuspid ring sutures?",
+  "a": "- **McCarthy**: starts at the anteroseptal commissure, finishes mid-septal\n- **Belluschi**: starts mid-septal, finishes above the anteroseptal commissure\n- The **sutured arc and the gap are the same**",
+  "sec": "Tricuspid valve repair technique (McCarthy 2011)",
+  "src": "McCarthy 2011; Belluschi et al 2018",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the risk factors for early failure of a tricuspid annuloplasty?",
+  "a": "Residual or recurrent TR in **8–15% at one month**. Risk factors:\n- worse preoperative TR\n- pacemaker lead\n- pulmonary hypertension\n- LV dysfunction\n- severe tethering\n- **suture rather than ring**",
+  "sec": "Evidence to quote",
+  "src": "ST4 notes, evidence table (checked); Khorsandi ICVTS 2012 for ring v suture",
+  "tag": "complication"
+ },
+ {
+  "q": "What did the post hoc analysis of the Gammie trial suggest about annular diameter as a trigger for repair?",
+  "a": "- TR progressed almost only in patients with **moderate TR** at baseline\n- Not in those with lesser TR and a dilated annulus\n- The authors say this **calls annular diameter into question** as a trigger; the trial was not powered for subgroups",
+  "sec": "Gammie trial (CTSN, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39",
+  "tag": "trial"
+ },
+ {
+  "q": "What happened to death and tricuspid reoperation in the Gammie trial at 2 years?",
+  "a": "- Death **3.2% with annuloplasty vs 4.5%** without (RR 0.69, 0.25–1.88): no significant difference\n- Tricuspid reoperation: **none** in either group\n- Functional class, quality of life and readmission similar",
+  "sec": "Gammie trial (CTSN, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39",
+  "tag": "trial"
+ },
+ {
+  "q": "What type of ring did the Gammie trial protocol require?",
+  "a": "A **rigid, incomplete, non-planar, undersized** ring: **26, 28 or 30 mm**.",
+  "sec": "Gammie trial (CTSN, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39",
+  "tag": "technique"
+ },
+ {
+  "q": "What proportion of TR is functional, and what are the primary causes?",
+  "a": "- **Functional: up to 80%**: left heart disease or PH dilates the RV; anterior and posterior annulus stretch, leaflets tether\n- **Primary**: endocarditis (commonest), rheumatic, myxomatous, Ebstein, carcinoid, leads, **biopsy after transplant**",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65 (Kwon, Katz); ACC/AHA 2020 classes as quoted",
+  "tag": "classification"
+ },
+ {
+  "q": "How common is significant TR in patients having mitral surgery, and what does later isolated reoperation cost?",
+  "a": "- Moderate or severe TR in **a third** with degenerative MR and **a third** with severe mitral stenosis\n- Reoperation for isolated TR after left-sided surgery: **10–25%** mortality",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65 (Kwon, Katz); ACC/AHA 2020 classes as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "What does ACC/AHA 2020 recommend for TR at left-sided valve surgery?",
+  "a": "- **Class I**: severe TR\n- **IIa**: mild or moderate functional TR with annular dilatation (**>40 mm or >21 mm/m²** on echo; **>70 mm** measured at operation) or previous right heart failure\n- Compare ESC/EACTS 2025: moderate IIa; mild with dilated annulus only IIb",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65 (Kwon, Katz); ACC/AHA 2020 classes as quoted",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ACC/AHA 2020 classes for isolated tricuspid surgery?",
+  "a": "- **IIa**: symptomatic severe primary TR, before RV dysfunction; symptomatic severe isolated secondary TR from annular dilatation, without PH or left-sided disease\n- **IIb**: asymptomatic severe primary TR with progressive RV dilatation; reoperation after left-sided surgery without severe RV dysfunction or PH",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65 (Kwon, Katz); ACC/AHA 2020 classes as quoted",
+  "tag": "guideline"
+ },
+ {
+  "q": "How durable is tricuspid repair, and what does a retained lead do?",
+  "a": "- TR abolished in **85% at 6 years** after repair at mitral surgery\n- Early failure **10–15%** within a year\n- With a lead left across the valve: **42% failure at 5 years**",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65 (Kwon, Katz); ACC/AHA 2020 classes as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "What do reoperative tricuspid surgery and combined mitral and tricuspid prostheses risk?",
+  "a": "- Reoperative tricuspid surgery: hospital mortality **37%**\n- Mitral and tricuspid prostheses: complete heart block in up to **25% at 10 years**; pace **epicardially**",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65 (Kwon, Katz); ACC/AHA 2020 classes as quoted",
+  "tag": "complication"
+ },
+ {
+  "q": "What were the 2015 AHA indications for surgery in tricuspid endocarditis in people who inject drugs?",
+  "a": "- Refractory **right heart failure**\n- **Fungal or resistant** organisms\n- No response to antimicrobials\n- Vegetation **>20 mm**\n- **Recurrent pulmonary emboli**",
+  "sec": "Tricuspid regurgitation: textbook account with American classes",
+  "src": "TSRA Review 3rd ed, ch. 65, quoting AHA 2015",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which triggers for tricuspid repair at mitral surgery did the 2009 ICVTS best evidence topic give?",
+  "a": "- Dilated annulus **whatever the TR grade**: ≥21 mm/m², **≥3.5 cm** on TTE, or **>70 mm** at operation\n- Also AF, a lead across the valve, rheumatic disease\n- 3.5 cm is an older cut-off: the current guideline uses **40 mm or 21 mm/m²**",
+  "sec": "ICVTS best evidence topics: tricuspid valve",
+  "src": "Bianchi et al, ICVTS 2009;9:1009-1020 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Dreyfus 2005 show about untreated annular dilatation at mitral surgery?",
+  "a": "**311 patients**: TR worsened by more than 2 grades in **48% without** annuloplasty vs **2% with** it.",
+  "sec": "ICVTS best evidence topics: tricuspid valve",
+  "src": "Dreyfus 2005, as cited by Bianchi et al, ICVTS 2009",
+  "tag": "trial"
+ },
+ {
+  "q": "How does TR grade relate to one-year survival (Nath 2004)?",
+  "a": "5,223 patients, one-year survival:\n- No TR **91.7%**\n- Moderate **78.9%**\n- Severe **63.9%**",
+  "sec": "ICVTS best evidence topics: tricuspid valve",
+  "src": "Nath 2004, as cited by Bianchi et al, ICVTS 2009",
+  "tag": "number"
+ },
+ {
+  "q": "What does adding tricuspid annuloplasty do to early mortality and operative times (ICVTS 2015)?",
+  "a": "- **No significant rise** in early mortality or morbidity (Benedetto 2012 trial: 4.5% v 4.5%)\n- Longer clamp: **62–100 v 57–83 min**\n- Longer bypass: **90–174 v 82–124 min**\n- Quote it for mortality and times only, not pacemakers",
+  "sec": "ICVTS best evidence topics: tricuspid valve",
+  "src": "Zhu et al, ICVTS 2015;20:114-118 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence for a ring over a De Vega suture?",
+  "a": "- 7 papers favour a ring, 5 neutral, 2 favour De Vega\n- **Rivera 1985 trial**: moderate or severe TR in **1 of 19 ring v 9 of 19 De Vega**\n- Matsuyama 2001: recurrence 6% v 45%\n- Tang 2006 (702): better long-term survival with a ring\n- Mostly retrospective, but one direction",
+  "sec": "ICVTS best evidence topics: tricuspid valve",
+  "src": "Khorsandi et al, ICVTS 2012;15:129-135 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do mechanical and biological valves compare in the tricuspid position?",
+  "a": "- **No major difference**: Rizzoli meta-analysis (1,258 prostheses), survival OR 1.07 (0.85–1.35)\n- Bioprosthetic degeneration and mechanical thrombosis occur at **similar rates**\n- Up to **95%** with a bioprosthesis are anticoagulated anyway",
+  "sec": "ICVTS best evidence topics: tricuspid valve",
+  "src": "Kunadian et al, ICVTS 2007;6:551-557 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What was the design of CLASP II TR?",
+  "a": "- **PASCAL edge-to-edge repair vs medical therapy**, randomised 2:1, 450 patients, 58 North American sites\n- Symptomatic severe or worse TR, intermediate or higher surgical risk (mean STS about 7.5%)\n- Primary endpoint moved from 24 to **6 months** as controls left once devices were approved",
+  "sec": "Transcatheter tricuspid repair, late 2026: CLASP II TR and the TRIC-I-HF subgroups",
+  "src": "TCT 2026 presentations, read from TCTMD reports only (no journal paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did CLASP II TR show?",
+  "a": "- Repair won **47.5% v 24%** of pairwise comparisons, mainly from **quality of life**\n- 1-year death **8.8% v 4.6%** (not significant); HF admission 13.2% v 12.9%\n- TR moderate or less: **80% v 30%**\n- KCCQ +10.9 at 6 months",
+  "sec": "Transcatheter tricuspid repair, late 2026: CLASP II TR and the TRIC-I-HF subgroups",
+  "src": "TCT 2026 presentations, read from TCTMD reports only (no journal paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did baseline TR grade affect the benefit in TRIC-I-HF?",
+  "a": "Win ratio for repair:\n- **Severe**: 3.27 (2.04–5.26)\n- **Massive**: 2.16 (1.32–3.93)\n- **Torrential** (37 patients): **1.08** (0.45–2.55), worst event-free survival\n- Benefit held with or without recent HF admission, cardiorenal or cardiohepatic syndrome",
+  "sec": "Transcatheter tricuspid repair, late 2026: CLASP II TR and the TRIC-I-HF subgroups",
+  "src": "TCT 2026 presentations, read from TCTMD reports only (no journal paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do CLASP II TR and the TRIC-I-HF subgroups teach about timing and patient selection?",
+  "a": "- **Selection** decides whether hard outcomes move: the less sick CLASP II TR population gained symptoms, not survival\n- Intervene **before TR becomes torrential**\n- Refer earlier for both transcatheter repair and surgery, whose mortality is driven by late referral",
+  "sec": "Transcatheter tricuspid repair, late 2026: CLASP II TR and the TRIC-I-HF subgroups",
+  "src": "TCT 2026 presentations, read from TCTMD reports only (no journal paper)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the 2026 ESC heart failure guideline recommend for TR?",
+  "a": "- **No graded recommendation**: it defers to the **2025 ESC/EACTS** valve guideline\n- Transcatheter devices are an alternative to surgery in selected patients\n- Three RCTs improved **quality of life**, not death or HF admission at 1 year\n- TRIC-I-HF is not discussed in its text",
+  "sec": "ESC 2026 heart failure guideline (full text): tricuspid regurgitation in heart failure",
+  "src": "2026 ESC Heart Failure Guidelines, Eur Heart J 2026;47:5346-5457 (section 9.3.4)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How common is severe TR in heart failure, and how does it affect mitral TEER?",
+  "a": "- Severe TR in **9–20%** of patients with HFpEF and HFrEF\n- Severe tricuspid disease is an **exclusion for mitral TEER** in HFrEF, as is severe RV dysfunction",
+  "sec": "ESC 2026 heart failure guideline (full text): tricuspid regurgitation in heart failure",
+  "src": "2026 ESC Heart Failure Guidelines, Eur Heart J 2026;47:5346-5457 (section 9.3.4)",
+  "tag": "number"
+ },
+ {
+  "q": "What institutional volumes does the 2026 ACC/AHA systems-of-care document set for tricuspid interventions?",
+  "a": "- **50** open-heart operations in the previous year\n- **20** tricuspid operations in 2 years\n- **50 TAVI** and **20 edge-to-edge repairs** a year\n- **200** complete TOE studies a year\n- Volumes are voluntary; no class or level given",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "O'Gara et al, JACC 2026, ACC title page and a news report only (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who must be present for transcatheter tricuspid procedures (2026 ACC/AHA systems-of-care document)?",
+  "a": "- **Edge-to-edge repair**: two physicians, one an interventional echocardiographer\n- **Replacement**: three (interventionist, echocardiographer, **surgeon**) until 25 cases or 3 years\n- No patient labelled inoperable without **structured surgical assessment**",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "O'Gara et al, JACC 2026, ACC title page and a news report only (secondary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Man, 45: LVEF 45%, severe MR, moderate PH, moderate-to-severe TR with normal leaflets, annulus 45 mm. What operation and why?",
+  "a": "- **Mitral repair or replacement plus tricuspid ring annuloplasty**\n- Secondary TR with several risk factors for persistence after mitral surgery: PH, dilated annulus, TR grade\n- ESC/EACTS 2025: severe TR I B, moderate IIa B\n- Quote the price: pacemaker **14.1% v 2.5%** in CTSN",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "viva"
+ },
+ {
+  "q": "Which test decides whether to repair functional TR, and why not intraoperative TOE?",
+  "a": "- The **preoperative TTE** decides\n- TOE under anaesthesia **underestimates** functional TR\n- TOE is for mitral detail, RV function, **PFO/ASD**, vegetations\n- Catheter: absent x descent, large v wave and a ventricularised RA trace; cardiac output unreliable with TR",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "viva"
+ },
+ {
+  "q": "The RV dilates after tricuspid replacement, with high CVP and falling PA pressure. How do you manage it?",
+  "a": "- Exclude metabolic causes and **air**\n- TOE for **RVOT obstruction** by billowing anterior leaflet (excise its centre)\n- Inferior ST change: **suture on the RCA** (vein graft)\n- Then inotropes, diuresis, unloading; IABP if severe",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "complication"
+ },
+ {
+  "q": "Complete heart block comes off bypass after tricuspid surgery. What are the causes and pacing plan?",
+  "a": "- Anteroseptal sutures, or a prosthesis pressing on the node; recovery less likely if **both mitral and tricuspid** replaced\n- **Two ventricular wire sets** and an atrial set\n- Later a **coronary sinus or epicardial lead**; no transvenous lead across a mechanical valve",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "complication"
+ },
+ {
+  "q": "Which patients can you leave with 2+ TR after mitral surgery, and when must you go back and repair?",
+  "a": "- **Leave** 2+ TR in a frail patient with poor LVEF after fixing 4+ MR; not in a young patient with primary TR and early RV failure\n- **Repair** if TR persists off bypass with **RA pressure above LA pressure** and an underfilled, vigorous LV",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "viva"
+ },
+ {
+  "q": "How does carcinoid affect the tricuspid valve, and what operation is needed?",
+  "a": "- Plaques on the **ventricular side** of the leaflets stop coaptation\n- **Replace** the valve, and the pulmonary valve if involved\n- Left valves are spared unless there is a **shunt**",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "decision"
+ },
+ {
+  "q": "How often is a pacemaker needed after tricuspid replacement, and how do you plan for it?",
+  "a": "- **6–10%**, mostly with combined mitral and tricuspid surgery\n- Plan an **epicardial lead**, especially with a mechanical valve",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 47, Moss and Guyton",
+  "tag": "number"
+ },
+ {
+  "q": "Where does TSRA ch. 47 differ from current guidance on TR?",
+  "a": "- **Less than severe TR at mitral surgery**: chapter IIb; ESC/EACTS 2025 moderate **IIa B**, mild with dilated annulus IIb B\n- **Isolated symptomatic primary TR**: chapter IIa C; 2025 **I C**\n- **Endocarditis vegetation**: chapter >15 mm; ESC 2023 residual **>20 mm**",
+  "sec": "Viva case: functional tricuspid regurgitation at mitral surgery (TSRA Clinical Scenarios ch. 47)",
+  "src": "TSRA Clinical Scenarios ch. 47 (2020, older ACC/AHA classes); ESC/EACTS 2025; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the causes of tricuspid stenosis?",
+  "a": "- **Rheumatic**: commonest worldwide, usually with mitral stenosis\n- Carcinoid, SLE, antiphospholipid syndrome\n- **Functional obstruction**: atrial myxoma, IVC extension of renal or ovarian tumour\n- **Iatrogenic**: lead fibrosis, chest radiotherapy\n- Truly isolated TS is very rare",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do rheumatic and carcinoid tricuspid disease differ in pathology?",
+  "a": "- **Rheumatic**: diffuse thickening, chordal and commissural fusion, most often **anteroseptal**; calcium usually **absent**, unlike the mitral valve\n- **Carcinoid**: white fibrous plaque, thick leaflets, fused or short chordae, usually some TR; right-sided because the **lungs inactivate** the humoral substances",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "classification"
+ },
+ {
+  "q": "How often does carcinoid syndrome involve the heart?",
+  "a": "- Cardiac involvement in up to **50%** of carcinoid syndrome\n- It is the first presentation in **20%**",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "number"
+ },
+ {
+  "q": "What echo thresholds define severe tricuspid stenosis?",
+  "a": "- Valve area **≤1 cm²** (normal 4 cm²)\n- Peak inflow velocity **>1 m/s** on inspiration\n- Inflow VTI **>60 cm**\n- Pressure half-time **≥190 ms**\n- Mean gradient ≥5 mmHg seen with TS (TSRA); **>5 mmHg** at normal heart rate = severe (ESC/EACTS 2025)",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review 3rd ed, ch. 66; ESC/EACTS 2025 for the gradient",
+  "tag": "number"
+ },
+ {
+  "q": "How does tricuspid stenosis present clinically?",
+  "a": "- Fatigue, exertional syncope; when severe, hepatomegaly, oedema, ascites, then cachexia and jaundice\n- Low-frequency diastolic murmur, lower left sternal border; **lungs usually clear**\n- **Prominent a wave, slow y descent**\n- ECG: tall peaked P waves in II, III, aVF",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is tricuspid stenosis treated by scenario (TSRA)?",
+  "a": "- Isolated symptomatic severe, **mild or less TR, high risk**: balloon valvotomy\n- Isolated symptomatic severe, low-to-moderate risk: **surgery**\n- Severe TS at left-sided surgery: **surgery**\n- Moderate or greater TR and high risk: individualise surgery v medical therapy",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a tricuspid commissurotomy done?",
+  "a": "- Start **4–5 mm from the annulus**\n- Extend into the papillary muscle for **at least 1 cm**\n- Each edge must be **supported by chordae**\n- Largely replaced by balloon valvotomy; **replacement** is usually needed",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the cardioplegia plan if you cross-clamp for isolated tricuspid surgery?",
+  "a": "- **Antegrade**; retrograde not routine\n- If retrograde is used: **purse-string round the coronary sinus** to stop cardioplegia escaping into the RA\n- Alternative: beating heart on bypass with mild hypothermia",
+  "sec": "Tricuspid stenosis (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 66 (Patel and Lee)",
+  "tag": "technique"
+ },
+ {
+  "q": "What changed from 2021 to 2025 for concomitant tricuspid repair in the ESC/EACTS guidelines?",
+  "a": "- **Moderate TR**: now primary **or** secondary, **IIa B** (2021: moderate primary only, IIa C)\n- **Mild secondary TR with dilated annulus**: down to **IIb B** (2021: mild or moderate secondary, IIa B)\n- **Severe**: I B (2021: primary I C, secondary I B)",
+  "sec": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Tables 3 and 4 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed from 2021 to 2025 for transcatheter tricuspid treatment (ESC/EACTS)?",
+  "a": "- **2025: IIa A**, high-risk patients with symptomatic severe TR despite medical therapy\n- **2021: IIb C**, inoperable patients with secondary severe TR\n- Transvenous mitral or tricuspid **valve-in-valve**: IIb B to **IIa B**, intermediate or high risk",
+  "sec": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Tables 3 and 4 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What antithrombotic treatment follows surgical mitral or tricuspid repair (ESC/EACTS 2025)?",
+  "a": "- **OAC (VKA or DOAC) for 3 months**: should be considered, **IIa B** (2021: VKA, IIa C)\n- **Aspirin 75–100 mg/day** instead if no clear OAC indication and high bleeding risk: **IIb B** (new)",
+  "sec": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Tables 3 and 4 (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the new Class I recommendation before intervening in severe TR (ESC/EACTS 2025)?",
+  "a": "**I C**: careful **Heart Team** evaluation of\n- TR aetiology\n- stage of disease (TR severity, RV and LV dysfunction, PH)\n- operative risk\n- likelihood of recovery",
+  "sec": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Tables 3 and 4 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is right heart catheterisation recommended for all candidates for treatment of severe TR?",
+  "a": "- Echo may miss pulmonary vascular disease when RV function is poor, and TR leads to **underestimated PA pressure**\n- **Calculate PVR**\n- Signs of relevant TR: high RA v wave, **ventricularised RA trace**, raised RV end-diastolic pressure",
+  "sec": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Tables 3 and 4 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does atrial fibrillation relate to TR?",
+  "a": "- AF is the **main trigger of atrial secondary TR** (and MR)\n- Moderate or severe TR within 3 years: **8% with AF v 2%** in sinus rhythm",
+  "sec": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Tables 3 and 4 (read in full)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do the atrial and ventricular phenotypes of secondary TR differ?",
+  "a": "- **Atrial**: mainly AF; marked RA and annular dilatation, **no significant tethering**; RV, PA pressure and LV preserved\n- **Ventricular**: annular dilatation **plus tethering**; left-sided disease, pre-capillary PH, or RV cardiomyopathy/ischaemia\n- They merge in advanced disease",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "classification"
+ },
+ {
+  "q": "How prevalent is significant TR, and how much of it is primary (ESC/EACTS 2025)?",
+  "a": "- At least moderate TR: **0.55%** overall, **4% at age ≥75**; commoner in women\n- Primary TR only **8–10%**\n- Severe TR independently raises death and HF risk",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 echo criteria for severe TR?",
+  "a": "- Vena contracta **≥7 mm**; PISA radius **≥9 mm**; hepatic vein systolic flow reversal\n- EROA **≥40 mm²**; RVol **≥45 mL**; RF **≥50%**; 3D vena contracta area ≥75 mm²\n- Flail, large coaptation defect; dense triangular early-peaking CW jet",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What cut-offs mark severe RV dysfunction in TR, and what do they signal (ESC/EACTS 2025)?",
+  "a": "- TAPSE **<10 mm**\n- RV s′ **<6 cm/s**\n- Free wall strain **<11%**\n- 3D RVEF **<35%**\n- FAC **≤22%**\nThey flag **high-risk or possibly futile** intervention.",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 define pre-capillary, post-capillary and severe PH in TR assessment?",
+  "a": "All mPAP **>20 mmHg** unless stated:\n- **Pre-capillary**: PAWP ≤15, PVR **>2 WU**\n- **Post-capillary**: PAWP >15, PVR ≤2 WU\n- **Severe PH**: mPAP **>35 mmHg**, PVR **>5 WU**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How does TRI-SCORE predict benefit from tricuspid intervention (ESC/EACTS 2025)?",
+  "a": "- Registry of **2,413**: early intervention improved mid-term survival with TRI-SCORE **≤5**; **≥6 no benefit** over conservative care\n- Isolated surgery, 10-year survival: better with **≤3**; at **4–5 only after successful repair**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is TR treated medically, and what is the limit of medical therapy (ESC/EACTS 2025)?",
+  "a": "- Treat the cause: HF therapy, pulmonary vasodilators for PH, rhythm control for AF\n- Diuretics stepwise: **loop**, then aldosterone antagonist, thiazide and/or SGLT2i\n- Very limited effect on progression: **must not delay referral**\n- Moderate or severe TR: review at least every **6 months**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "Why treat severe TR at the index left-sided operation (ESC/EACTS 2025)?",
+  "a": "- Severe TR is **unlikely to improve** after left-sided surgery alone\n- **Redo surgery** for TR has high mortality\n- Isolated surgery: in-hospital mortality 8–10%, reflecting late referral",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What factors weigh for and against repairing mild TR with a dilated annulus?",
+  "a": "- **For** (progression risk): AF, RA size, PA pressures\n- **Against**: pacemaker need up to **14%** with concomitant repair; a pacemaker after surgery led to more HF admission, endocarditis and mortality\n- RCT subanalysis: no difference at 2 years",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did TRILUMINATE show at 2 years, and what complicates it?",
+  "a": "- Primary benefit driven solely by **KCCQ, +11.7 points**\n- At 2 years, **fewer HF hospitalisations** despite **59% crossover**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which anatomical features decide eligibility for transcatheter tricuspid repair (ESC/EACTS 2025)?",
+  "a": "- **Jet location**\n- **Coaptation gap**\n- **Tethering**\n- **Pacing lead interference**\nWith suitable anatomy, TR falls to moderate or less in **>80%**.",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for severe tricuspid stenosis?",
+  "a": "- Symptomatic severe TS: surgery, usually replacement, **I C** (balloon can be tried first if TS is isolated)\n- Severe TS at left-sided intervention: surgery, **I C** (balloon if PMC can be done on the mitral)\n- Salt restriction and diuretics are only a **bridge**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which prosthesis is preferred for tricuspid stenosis, and what if it degenerates (ESC/EACTS 2025)?",
+  "a": "- **Biological** over mechanical: high thrombogenicity in the low-pressure system\n- Repair preferred in younger patients, but replacement often needed\n- Degenerated bioprosthesis: **valve-in-valve** is a good alternative to redo\n- Carcinoid: needs **stable oncological status** first",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: tricuspid regurgitation and stenosis",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, pp 4682-4688 (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What organism causes most right-sided endocarditis in people who inject drugs, and how many are operated on?",
+  "a": "- **S. aureus: about 85%**\n- Only **5–40%** of non-complex right-sided IE is treated surgically; practice varies widely\n- Medical treatment preferred when appropriate",
+  "sec": "Tricuspid valve endocarditis: surgery and percutaneous aspiration (American Heart Association statements)",
+  "src": "Baddour et al, AHA statement, Circulation 2022;146:e187",
+  "tag": "number"
+ },
+ {
+  "q": "What are the AHA 2026 indications for surgery in right-sided endocarditis?",
+  "a": "- **Persistent bacteraemia**\n- Ongoing **septic pulmonary embolisation**\n- **Pulmonary abscess** after 7 days of antibiotics\n- Right-sided vegetation **>2 cm**",
+  "sec": "Tricuspid valve endocarditis: surgery and percutaneous aspiration (American Heart Association statements)",
+  "src": "DeSimone et al, AHA statement, Circulation 2026;154:e593 (no classes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What operative principles does the AHA give for tricuspid endocarditis?",
+  "a": "- **Repair**, avoiding prosthetic material where possible; debride all infected tissue\n- Correct regurgitation as well as removing vegetations\n- **Replace** if repair is not possible: extensive patching is not shown to be better\n- **Valvectomy not recommended** (2022)\n- CIED with valvular IE: **complete extraction**",
+  "sec": "Tricuspid valve endocarditis: surgery and percutaneous aspiration (American Heart Association statements)",
+  "src": "AHA statements: Baddour, Circulation 2022;146:e187; DeSimone, Circulation 2026;154:e593 (no classes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What can percutaneous aspiration do, and not do, in tricuspid endocarditis?",
+  "a": "- Removes vegetations from right-sided valves and leads, to prevent further septic emboli; mostly for high surgical risk\n- **Does not treat valve dysfunction**; may unmask or worsen TR\n- Can be a **temporising step** to later surgery\n- ESC 2023 (as cited): **IIb C**; no RCT data",
+  "sec": "Tricuspid valve endocarditis: surgery and percutaneous aspiration (American Heart Association statements)",
+  "src": "AHA statements: Baddour, Circulation 2022;146:e187; DeSimone, Circulation 2026;154:e593 (no classes)",
+  "tag": "decision"
+ },
+ {
+  "q": "What must be in place before repeat tricuspid surgery in a person who injects drugs (AHA 2022)?",
+  "a": "- Full discussion of risk and prognosis with patient and team\n- An **addiction treatment plan** supported by addiction-trained clinicians\n- A **team decision**",
+  "sec": "Tricuspid valve endocarditis: surgery and percutaneous aspiration (American Heart Association statements)",
+  "src": "Baddour et al, AHA statement, Circulation 2022;146:e187",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an AngioVac debulking of a tricuspid vegetation performed?",
+  "a": "- Theatre, general anaesthesia, **TOE and fluoroscopy**\n- Drainage cannula **right internal jugular**; reinfusion **femoral vein**\n- **Veno-venous circuit**, heparin to **ACT >300 s**\n- Suction cannula through the drainage cannula to the valve; vegetation trapped in the **filter**\n- TOE to confirm clearance",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "Poliwoda et al, Ann Card Anaesth 2023;26:105-9 (three cases; low-level evidence)",
+  "tag": "technique"
+ },
+ {
+  "q": "What was reported in the three-case AngioVac series for tricuspid endocarditis?",
+  "a": "- Three people who inject drugs; staphylococcal IE (2 MSSA, 1 MRSA) with septic lung emboli\n- Trigger: persistent fever or leucocytosis on correct antibiotics\n- **No residual vegetation** on TOE; all discharged; 4–6 weeks of antibiotics\n- All vegetations measured under 2 cm",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "Poliwoda et al, Ann Card Anaesth 2023;26:105-9 (three cases; low-level evidence)",
+  "tag": "trial"
+ },
+ {
+  "q": "What comparative and complication data are cited for AngioVac?",
+  "a": "- Worku (56): thrombus removal success no more than 82%; complications **12%** (haematoma, retroperitoneal bleed)\n- George (33): **3** had worse TR needing replacement\n- George (100), v surgery: stay **35 v 45 days**, transfusion **56.8% v 79.4%**",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "Worku and George series, as cited by Poliwoda et al 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "What was the design of the Luc 2019 meta-analysis on tricuspid endocarditis?",
+  "a": "- **16 observational studies, 752 patients** who inject drugs with isolated tricuspid IE\n- Valvectomy **106 (14%)** v replacement **646 (86%)**\n- Mean follow-up 4.2 years",
+  "sec": "Tricuspid endocarditis in IVDU: valvectomy versus replacement, meta-analysis (Luc et al. 2019)",
+  "src": "Luc et al, Ann Cardiothorac Surg 2019;8:610-620 (16 observational studies)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did early outcomes compare for valvectomy and replacement in Luc 2019?",
+  "a": "Valvectomy v replacement:\n- 30-day mortality **13% v 7%** (P=0.21)\n- Right heart failure **27% v 11%** (P=0.17)\n- Prolonged ventilation **40% v 26%** (P<0.01, the only significant one)\n- Stroke 4% v 3%; major bleeding 8% v 9%",
+  "sec": "Tricuspid endocarditis in IVDU: valvectomy versus replacement, meta-analysis (Luc et al. 2019)",
+  "src": "Luc et al, Ann Cardiothorac Surg 2019;8:610-620 (16 observational studies)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did late outcomes compare for valvectomy and replacement in Luc 2019?",
+  "a": "Valvectomy v replacement:\n- Recurrent endocarditis **7% v 19%** (P=0.81)\n- Delayed reoperation **56% v 14%** (P=0.06)\n- 1-year survival **77% v 82%** (P=0.70)\n- 1-year freedom from tricuspid reoperation **46% v 89%** (P=0.06)",
+  "sec": "Tricuspid endocarditis in IVDU: valvectomy versus replacement, meta-analysis (Luc et al. 2019)",
+  "src": "Luc et al, Ann Cardiothorac Surg 2019;8:610-620 (16 observational studies)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the advantages and the haemodynamic price of tricuspid valvectomy?",
+  "a": "- **For**: no foreign material, no anticoagulation, less heart block; removes the infected focus\n- **Against**: massive TR, **ventricularised RA pressure** (large V wave), right heart failure\n- Survival up to **22 years** reported when PA pressure and PVR are normal",
+  "sec": "Tricuspid endocarditis in IVDU: valvectomy versus replacement, meta-analysis (Luc et al. 2019)",
+  "src": "Luc et al, Ann Cardiothorac Surg 2019;8:610-620 (16 observational studies)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Who is a candidate for tricuspid valvectomy, and how does the staged strategy work?",
+  "a": "- Active injecting, **normal pulmonary pressure**, normal biventricular function, severe destruction, high risk of reinfection\n- Valvectomy first; patients **self-select** for later replacement by follow-up, rehabilitation and abstinence",
+  "sec": "Tricuspid endocarditis in IVDU: valvectomy versus replacement, meta-analysis (Luc et al. 2019)",
+  "src": "Luc et al, Ann Cardiothorac Surg 2019;8:610-620 (16 observational studies)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the limits of, and conflicting evidence on, the Luc 2019 valvectomy meta-analysis?",
+  "a": "- Small, likely underpowered; publication bias; could not stratify by PH, PVR or ventricular function\n- **Protos** (single centre): no difference in 30-day mortality\n- **STS database** (Slaughter, abstract): valvectomy independently predicted operative mortality\n- AHA 2022 does not recommend valvectomy",
+  "sec": "Tricuspid endocarditis in IVDU: valvectomy versus replacement, meta-analysis (Luc et al. 2019)",
+  "src": "Luc et al, Ann Cardiothorac Surg 2019;8:610-620 (16 observational studies)",
+  "tag": "viva"
+ },
+ {
+  "q": "How does tricuspid endocarditis present in a person who injects drugs, and why is it missed?",
+  "a": "- Fever, pleuritic pain, cough, dyspnoea, haemoptysis from **septic pulmonary emboli**\n- Murmur may be **soft or absent**\n- Often **misdiagnosed as primary lung disease**\n- Left-sided involvement in **half** of people who inject drugs with IE",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which imaging do you use in suspected tricuspid endocarditis?",
+  "a": "- **TTE** often diagnostic (anterior valve, large vegetations)\n- **TOE** if TTE is poor or equivocal, and to exclude left-sided or pulmonary valve IE, abscess, shunt or fistula\n- **CT** is the modality of choice for pulmonary complications",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What empirical antimicrobial cover is needed for tricuspid endocarditis in people who inject drugs?",
+  "a": "- Cover **S. aureus**: penicillinase-resistant penicillin, vancomycin or daptomycin\n- **Pentazocine** use: cover Pseudomonas\n- **Brown heroin in lemon juice** with large vegetations: suspect non-albicans Candida; early antifungals",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "When is two weeks of oxacillin or cloxacillin enough for tricuspid endocarditis?",
+  "a": "Uncomplicated **MSSA** with all of:\n- good clinical and microbiological response\n- vegetation **≤20 mm**\n- no metastatic infection, empyema or extracardiac complication\n- no prosthetic material or left-sided involvement\nOtherwise **4–6 weeks**.",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the ESC 2023 indications for surgery in right-sided endocarditis?",
+  "a": "- RV dysfunction from acute severe TR **not responding to diuretics**\n- Respiratory failure needing ventilation after recurrent emboli, vegetation persisting\n- Residual vegetation **>20 mm** after recurrent septic emboli\n- Bacteraemia or sepsis after **≥7 days** of appropriate antibiotics\n- Simultaneous **left-heart** involvement",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "ESC 2023, as listed by de Waha et al 2026 (classes not given there)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which prosthesis and pacing strategy suit tricuspid replacement for endocarditis in people who inject drugs?",
+  "a": "- **Bioprosthesis** often chosen despite youth: anticoagulation adherence is the problem\n- No difference in reinfection or long-term outcome between mechanical and biological in this group\n- **Prophylactic epicardial lead**, tunnelled to a subcutaneous pocket (European IE guidelines)",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the long-term outlook after endocarditis in people who inject drugs?",
+  "a": "- Overall survival **under 50% at 10 years**\n- About **55%** of deaths after surgery from relapse or recurrent IE\n- Continued injecting up to **70%** after surgery\n- Readmission **22–49%** by three months",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "How should opioid use disorder be treated during an endocarditis admission?",
+  "a": "- Early Endocarditis Team review **including addiction medicine**\n- Start **buprenorphine or methadone in hospital**: relieves withdrawal, fewer patient-directed discharges\n- **Counselling alone is significantly worse**\n- Harm reduction if abstinence is not achievable",
+  "sec": "Tricuspid valve endocarditis in people who inject drugs: reducing mortality and reinfection (de Waha et al. 2026)",
+  "src": "de Waha et al, Ann Cardiothorac Surg 2026;15(3):35 (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the risk factors for TR progression after left-sided surgery?",
+  "a": "Untreated mild or moderate TR progresses in about **25%**. Risk factors:\n- annulus **≥40 mm or 21 mm/m²**\n- RV dysfunction\n- leaflet tethering\n- pulmonary hypertension\n- AF\n- transvalvular leads",
+  "sec": "CTSN trial: concomitant tricuspid annuloplasty during surgery for degenerative mitral regurgitation (Gammie, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Who was excluded from the CTSN tricuspid trial, and how sick were the patients?",
+  "a": "- Excluded: **secondary MR**, primary tricuspid disease, suboptimal volume management\n- Moderate TR in only **37.3%**; normal RV function in **90.5%**\n- NYHA III/IV 30.3%; mitral repair in **89.8%**",
+  "sec": "CTSN trial: concomitant tricuspid annuloplasty during surgery for degenerative mitral regurgitation (Gammie, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "How much moderate or severe TR remained at 2 years in the CTSN trial?",
+  "a": "- **25.1%** after mitral surgery alone (45/179)\n- **3.4%** with annuloplasty (6/179)\n- Median transtricuspid gradient 1 v **3 mmHg**\n- Normal RV function similar: 91.6% v 91.0%",
+  "sec": "CTSN trial: concomitant tricuspid annuloplasty during surgery for degenerative mitral regurgitation (Gammie, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39 (read in full)",
+  "tag": "trial"
+ },
+ {
+  "q": "When and why were pacemakers implanted in the CTSN tricuspid trial?",
+  "a": "- 28 (14.1%) with annuloplasty v 5 (2.5%) alone\n- About **80% before discharge**\n- Commonest reason: **complete or high-grade AV block** (57.6%)\n- AF surgery rates were similar in both arms",
+  "sec": "CTSN trial: concomitant tricuspid annuloplasty during surgery for degenerative mitral regurgitation (Gammie, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39 (read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the limitations of the CTSN tricuspid trial?",
+  "a": "- Composite mixes **echo and clinical** outcomes\n- Underpowered for each TR subgroup\n- **2 years** may be too short; five-year follow-up ongoing\n- Under-representation of Black and Hispanic patients",
+  "sec": "CTSN trial: concomitant tricuspid annuloplasty during surgery for degenerative mitral regurgitation (Gammie, NEJM 2022)",
+  "src": "Gammie et al, N Engl J Med 2022;386:327-39 (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "How are the leaflets and chordae repaired in primary TR?",
+  "a": "- **Triangular resection** if the prolapse is under one-tenth of leaflet area; close with 5-0 polypropylene\n- **Chordal transposition** from an adjacent normal leaflet, or **artificial chordae** measured from native chords\n- **Sliding papillary muscle plasty** for elongation\n- All followed by a **ring**",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is rheumatic commissural fusion of the tricuspid valve treated surgically?",
+  "a": "**Commissurotomy** and division of fused chordae with an **11 blade** under direct vision, followed by a **ring** annuloplasty.",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "When is a mechanical valve preferred in the tricuspid position, and what are its drawbacks?",
+  "a": "- **Prefer**: small sizes, already anticoagulated, young (**<40 years**)\n- **Drawbacks**: low-pressure right heart raises thrombosis risk; later transvenous pacing prohibitive\n- Thrombosis rarely fatal: more anticoagulation or **thrombolysis**",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What predicts operative mortality in tricuspid valve replacement?",
+  "a": "Operative mortality **18%** in some series. Predictors:\n- NYHA class\n- female sex\n- bilirubin\n- preoperative diuretic dose\n- preoperative haemoglobin\nLate referral with a dilated, failing RV drives poor results.",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi et al, Front Cardiovasc Med 2018;5:118 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "Which patients suit McCarthy's ring annuloplasty, and who does less well?",
+  "a": "- **Suits functional TR**: dilated annulus, no prolapse, no lead damage, no endocarditic, rheumatic or carcinoid leaflet disease\n- **Less good**: extensive tethering, or leads crossing or through the leaflets",
+  "sec": "Tricuspid valve repair for functional TR: ring annuloplasty step by step (McCarthy, Oper Tech 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you expose the tricuspid valve for repair (McCarthy)?",
+  "a": "- Atriotomy in the **mid right atrium**, leaving plenty of wall under the retractor\n- **Three blades**: inferior (posterior leaflet), up and left (anterior leaflet), one between\n- Clamp off: the **aortic root bulges** near the anterior leaflet, just above the anteroseptal commissure",
+  "sec": "Tricuspid valve repair for functional TR: ring annuloplasty step by step (McCarthy, Oper Tech 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you show the regurgitant jet and the annulus during tricuspid repair (McCarthy)?",
+  "a": "- Compress the **pulmonary artery** with a sponge stick and fill the RV with a bulb syringe\n- **Tension on the leaflet** with forceps defines the annulus, which is less distinct than the mitral\n- Commissure-to-commissure dilatation averages **45 ± 8 mm**",
+  "sec": "Tricuspid valve repair for functional TR: ring annuloplasty step by step (McCarthy, Oper Tech 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why does McCarthy tag the mid-posterior suture of the tricuspid ring?",
+  "a": "It aligns the **widest part of the ring** with the **middle of the posterior leaflet**.",
+  "sec": "Tricuspid valve repair for functional TR: ring annuloplasty step by step (McCarthy, Oper Tech 2011)",
+  "src": "McCarthy PM, Oper Tech Thorac Cardiovasc Surg 2011;16:97-111 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why can abolishing severe TR be dangerous in severe pre-capillary pulmonary hypertension?",
+  "a": "- The leaking valve acts as a **\"pop-off\"** for the RV\n- Abolishing it can precipitate acute, sometimes fatal, **RV failure**\n- So catheterise every candidate to exclude masked severe pre-capillary PH",
+  "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "\"Pop-off\" reasoning: FRCS Atlas draft, not checked; catheter rule 2025 ESC/EACTS",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you support the RV against afterload mismatch after correcting severe TR?",
+  "a": "- **Cautious preload**: avoid overdistension\n- **Milrinone**\n- **Inhaled nitric oxide or epoprostenol** if PVR is raised\n- Keep sinus rhythm; early, aggressive **diuresis**\n- Watch for **complete heart block**",
+  "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "Woman, 74: AF, symptomatic massive atrial secondary TR on high-dose diuretic, TAPSE 19 mm, PVR 1.6 WU, TRI-SCORE 6. How do you advise?",
+  "a": "- **Transcatheter treatment** should be considered (**IIa A**): high risk, no severe RV dysfunction or pre-capillary PH; isolated surgery is the alternative\n- But TRI-SCORE **≥6** showed **no survival benefit** in the registry\n- Heart Team weighs **futility** and aims for symptom benefit; do not call it \"intermediate risk\"",
+  "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas case, answer corrected against 2025 ESC/EACTS",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the strongest contraindication to isolated intervention for secondary TR?",
+  "a": "**Severe pre-capillary PH (PVR 7.5 WU) with advanced RV failure**.\nNot contraindications:\n- AF with a 45 mm annulus\n- torrential TR in NYHA III\n- a well-functioning mitral prosthesis\n- moderate hepatic congestion with preserved synthetic function",
+  "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas SBA (draft)",
+  "tag": "viva"
  }
 ]

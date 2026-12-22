@@ -621,5 +621,68 @@
   "sec": "CTEPH: the UCSD classifications by name: gap filled from the Atlas audit",
   "src": "Thistlethwaite JTCVS 2002 (abstract); UCSD 2023 table; original level paper not read",
   "tag": "classification"
+ },
+ {
+  "q": "How does the full PESI score work, and what mortality goes with each class?",
+  "a": "- Age in years; male +10; cancer +30; heart failure +10; lung disease +10\n- Pulse ≥110 +20; systolic <100 +30; rate >30 +20; temperature <36°C +20; **altered mental state +60**; saturation <90% +20\n- 30-day mortality: I (≤65) 0 to 1.6%; II (66 to 85) 1.7 to 3.5%; III (86 to 105) 3.2 to 7.1%; IV (106 to 125) 4.0 to 11.4%; V (>125) 10.0 to 24.5%",
+  "sec": "Acute pulmonary embolism: ESC 2019 risk classes, PESI and sPESI",
+  "src": "ESC 2019 acute PE, Table 7",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC 2019 recommendations, with class, for prognostic assessment in acute PE?",
+  "a": "- Stratify first by haemodynamic instability: **I B**\n- Stable: divide into intermediate and low risk: **I B**\n- Use a clinical score, preferably PESI or sPESI: **IIa B**\n- Assess the RV by imaging or biomarker even with low PESI or sPESI 0: **IIa B**\n- Combined clinical, imaging and laboratory scores: IIb C",
+  "sec": "Acute pulmonary embolism: ESC 2019 risk classes, PESI and sPESI",
+  "src": "ESC 2019 acute PE, prognostic recommendations",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who decides operability in CTEPH, on what grounds, and how are patients followed up (ESC/ERS 2022)?",
+  "a": "- Expert MDT with an experienced endarterectomy surgeon, ideally after meeting the patient\n- Team experience, **accessible lesions**, PH severity matching the obstruction, comorbidity\n- Right heart catheter 3 to 6 months after intervention, then yearly echo and exercise test\n- CTEPD without PH: anticoagulation case by case (IIa C); PEA or BPA if symptomatic and selected (IIa C)",
+  "sec": "CTEPH: ESC/ERS 2022 definitions and recommendations with class and level",
+  "src": "ESC/ERS 2022 PH guideline, section 10",
+  "tag": "decision"
+ },
+ {
+  "q": "How do TSRA and ESC/ERS 2022 differ on when to diagnose or suspect CTEPH after an embolism?",
+  "a": "- **ESC/ERS 2022**: mPAP >20 mmHg, wedge ≤15, PVR >2 WU, with mismatched defects after **≥3 months** of anticoagulation\n- **TSRA**: suspect when mPAP exceeds 35 mmHg more than 6 months after embolism\n- The Atlas draft uses the ESC/ERS definition",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA Review ch. 82; ESC/ERS 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "After a PE, when does NICE NG158 advise cancer or thrombophilia tests?",
+  "a": "- Unprovoked PE: history, examination and baseline bloods; **no further cancer tests** without symptoms or signs\n- No thrombophilia tests if continuing anticoagulation or if the PE was provoked\n- Stopping after an unprovoked PE: consider antiphospholipid antibodies\n- Hereditary tests only with an affected first-degree relative",
+  "sec": "NICE NG158: pulmonary embolism diagnosis, anticoagulation, thrombolysis and caval filters (UK practice)",
+  "src": "NICE NG158, recs 1.8 and 1.9",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the usual course after acute pericarditis, and when can exercise restart (ESC 2025)?",
+  "a": "- Remission usually in **4 to 6 weeks**\n- Without colchicine, 20 to 30% recur; about 10% run an incessant course\n- No exercise until symptoms have gone and inflammatory markers are normal, usually **at least 1 month**\n- Pericardiectomy for recurrence is only a \"possible\" indication, in refractory disease",
+  "sec": "Recurrent pericarditis and post-cardiac injury syndrome: ESC 2025",
+  "src": "ESC 2025 myocarditis/pericarditis, section 6",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a pericardial drain looked after, and when is it removed?",
+  "a": "- Aspirate every **4 to 6 hours**; flush with heparinised saline; central-line care\n- Blocks in up to 10%\n- Remove at under about 25 to 30 ml in 24 hours (ESC 2025: under **30 ml a day**)\n- Chest film after insertion for pneumothorax\n- Mayo: as catheter drainage rose from 23 to 75%, recurrence and pericardial surgery fell",
+  "sec": "Pericardiocentesis: approaches, needle angle, confirmation and complications",
+  "src": "De Carlini and Maggiolini 2017; Mayo Clin Proc 2002 (abstract only); ESC 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Where do the TSRA myxoma viva chapter and the TSRA Review notes differ?",
+  "a": "- Benign primaries: chapter about **80%**, Review **75%**\n- Septal defect: chapter patches rather than closes directly; Review patches a large defect\n- Margin: chapter at least **5 mm** of septum; Review \"with a margin\"\n- Vent: neither allows a pulmonary vein vent for left-sided tumour; chapter allows one for an isolated right-sided (SVC) tumour",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios ch. 61; TSRA Review ch. 83",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: which patients with constriction should be operated on, and when do you wait or stop?",
+  "a": "- **Symptomatic constriction** is the indication\n- After radiation, restriction may coexist: worse long-term survival even if symptoms improve\n- Mild disease with severe COPD, renal impairment and disabling stroke: defer\n- Large implants with past lymphoma: frozen section; if malignant, abandon and refer to oncology\n- ESC 2025: anti-inflammatory trial first if inflamed (I C)",
+  "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
+  "src": "TSRA Clinical Scenarios ch. 63; ESC 2025",
+  "tag": "viva"
  }
 ]

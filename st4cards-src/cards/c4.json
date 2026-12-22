@@ -1,0 +1,1941 @@
+[
+ {
+  "q": "What does ESC/EACTS 2025 say about TAVI versus SAVR by age, and about asymptomatic severe AS?",
+  "a": "- **TAVI** for tricuspid valves at age **≥70** with suitable anatomy\n- **SAVR** under 70 at low surgical risk\n- Asymptomatic severe high-gradient AS with LVEF ≥50%: intervention **IIa** as an alternative to surveillance",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "ESC/EACTS 2025 valve guideline; trials confirmed 17 Nov 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did PARTNER 3 show at five years?",
+  "a": "- **1,000** low-risk, mean age **73**; balloon-expandable TAVI vs surgery\n- Death, stroke or rehospitalisation **22.8% vs 27.2%**\n- Mortality **10.0% vs 8.2%** (HR 1.23, NS)\n- Early TAVI advantage **attenuated**; mortality curves **crossed at ~3 years**\n- Shows **equivalence, not superiority**",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "ESC/EACTS 2025 valve guideline; trials confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Evolut Low Risk and DEDICATE show?",
+  "a": "- **Evolut Low Risk** (5 years): death or disabling stroke **15.5% vs 16.4%**\n- **DEDICATE** (1,414, age 65–85, 38 German centres): death or stroke at 1 year **5.4% vs 10.0%** (HR 0.53); death 2.6% vs 6.2%; new AF 12.4% vs 30.8%; bicuspid excluded\n- DEDICATE surgical 1-year mortality **higher than registry benchmarks**",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "ESC/EACTS 2025 valve guideline; trials confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did EARLY TAVR, EVOLVED and AVATAR show?",
+  "a": "- **EARLY TAVR** (901 asymptomatic severe): death, stroke or CV hospitalisation **26.8% vs 45.3%** at 3.8 years\n- **EVOLVED** (224 with MRI fibrosis): **18% vs 23%**, HR 0.79, **NS**\n- **AVATAR** (157): fewer events with early surgery\n- Positive mostly through **hospitalisation and conversion** in surveillance arm",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "ESC/EACTS 2025 valve guideline; trials confirmed 17 Nov 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RECOVERY show?",
+  "a": "- Very severe asymptomatic AS: early surgery vs conservative\n- Lower all-cause mortality at mean 6.2 years\n- 10 years: CV death **1.4% vs 18.8%**",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "RECOVERY NEJM 2020; 10-year report (checked 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What patients are not covered by the low-risk TAVI trials?",
+  "a": "- Enrolled patients in their **seventies** with **tricuspid** valves and **transfemoral** access\n- Not covered: **bicuspid**, small or heavily calcified roots, concomitant disease, **under 65**\n- Lifetime management is the surgical argument: first valve choice, root enlargement for later ViV, coronary access, pacemaker, PVL",
+  "sec": "Aortic valve: surgery, TAVI and timing",
+  "src": "ESC/EACTS 2025 valve guideline; trials confirmed 17 Nov 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "What were the ART trial 10-year results?",
+  "a": "- **3,102** patients\n- 10-year death **20.3% vs 21.2%** (HR 0.96)\n- **13.9%** crossover; **21.8%** of single-artery patients also got a radial",
+  "sec": "What is confirmed, and sources",
+  "src": "ART (checked by card-checking pass)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which ESC/EACTS 2021 recommendations favour a mechanical valve?",
+  "a": "- Age **<60 aortic, <65 mitral**: **IIa B**\n- Already anticoagulated for a mechanical valve elsewhere: IIa C\n- Reasonable life expectancy, high-risk future redo/transcatheter: IIa C\n- Long-term anticoagulation for high TE risk: IIb C\n- Patient wish; accelerated SVD risk (young, hyperparathyroidism, dialysis): I C (from memory)",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ESC/EACTS 2021 prosthesis table (checked); Goldstone NEJM 2017; Bowdish JACC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which ESC/EACTS 2021 recommendations favour a bioprosthesis?",
+  "a": "- **Informed patient's wish**: **I C**\n- Good anticoagulation unlikely or contraindicated; life expectancy shorter than valve durability: **I C**\n- **Reoperation for mechanical valve thrombosis** despite good control: **I C**\n- Age **>65 aortic, >70 mitral**: IIa C (memory)\n- Young woman contemplating **pregnancy**: IIa C (memory)",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ESC/EACTS 2021 prosthesis table (checked); Goldstone NEJM 2017; Bowdish JACC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What age thresholds does ACC/AHA 2020 use for prosthesis choice?",
+  "a": "- **Aortic**: mechanical <**50**; individualise 50–65; bio >65\n- **Mitral**: mechanical <65; bio >65\n- **Shared decision-making** Class I\n- 2017 version used 50 and 70 without separating positions",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ACC/AHA 2020 (from memory); 2017 version checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did Goldstone (NEJM 2017) show for aortic valve replacement by age?",
+  "a": "- California 1996–2013; 9,942 aortic, 15,503 mitral\n- Aortic age **45–54**: 15-year mortality **30.6% bio vs 26.4% mechanical** (HR 1.23)\n- Age **55–64**: **no significant difference**\n- Bioprosthesis share rose **11.5% → 51.6%** (aortic)",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ESC/EACTS 2021 prosthesis table (checked); Goldstone NEJM 2017; Bowdish JACC 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Goldstone show for mitral valve replacement, and other outcomes?",
+  "a": "- Mitral age **40–49**: **44.1% vs 27.1%** (HR 1.88)\n- Age **50–69**: **50.0% vs 45.3%** (HR 1.16)\n- Bioprostheses: more **reoperation**; mechanical: more **bleeding**, some stroke",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ESC/EACTS 2021 prosthesis table (checked); Goldstone NEJM 2017; Bowdish JACC 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Bowdish (STS 2025) and the Korean cohort show about mechanical valves?",
+  "a": "- **Bowdish** (109,842 isolated AVR, age 40–75): mechanical associated with lower mortality at **≤60**; use fell 20% → 10%\n- **Korean** cohort: benefit maintained up to **65 aortic, 70 mitral**\n- All **observational**; residual confounding likely",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ESC/EACTS 2021 prosthesis table (checked); Goldstone NEJM 2017; Bowdish JACC 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "How do AF, pregnancy, dialysis and endocarditis influence prosthesis choice?",
+  "a": "- **AF**: weakens bio case, but **DOAC possible with bio**, not mechanical\n- **Pregnancy**: bioprosthesis or Ross (embryopathy, valve thrombosis on heparin)\n- **Dialysis**: historically mechanical; limited life expectancy now often bio\n- **Endocarditis**: no valve type better (Flynn); bio for most PWID",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "Cardiac 4 notes (from memory; endocarditis checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What anticoagulation follows each valve choice?",
+  "a": "- Mechanical aortic bileaflet, no risk factors: **INR 2.5**\n- Mechanical mitral, or aortic with risk factors (AF, low EF, previous TE): **INR 3.0**\n- **On-X aortic** after 3 months: INR **1.5–2.0** + aspirin\n- Surgical bio: **3 months** warfarin or aspirin\n- **DOACs not for mechanical valves** (RE-ALIGN, PROACT Xa)",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "Cardiac 4 notes (from memory)",
+  "tag": "drug"
+ },
+ {
+  "q": "How would you answer a viva on mechanical versus bioprosthetic valve choice?",
+  "a": "1. **Patient's informed preference** first\n2. Age and position: mechanical <60 aortic, <65 mitral (Europe); US aortic 50\n3. Anything forbidding warfarin or shortening life → bio; anything speeding SVD or making redo dangerous → mechanical\n4. Goldstone and Bowdish: mechanical advantage to ~55–60 aortic, ~70 mitral (observational)\n5. **State the lifetime plan**",
+  "sec": "Prosthesis choice: mechanical or bioprosthesis",
+  "src": "ESC/EACTS 2021 prosthesis table (checked); Goldstone NEJM 2017; Bowdish JACC 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the Freestyle stentless bioprosthesis and why use it?",
+  "a": "- Complete **porcine aortic root**, glutaraldehyde-fixed, **no stent or sewing ring**; polyester over septal muscle; coronaries ligated\n- Larger effective orifice for a given annulus; full root can be **upsized 1–2 sizes**: helps small root\n- Anticoagulation as any bioprosthesis",
+  "sec": "Freestyle stentless aortic root bioprosthesis",
+  "src": "Cardiac 4 notes (device detail from memory; upsizing checked)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the three Freestyle implantation techniques?",
+  "a": "- **Subcoronary**: sinuses scalloped; sewn inside native root; needs normal symmetric root; distortion → AR; smaller sizes\n- **Root inclusion**: whole porcine root inside native root, openings opposite ostia; space can bleed/collect\n- **Full root**: native root excised, coronary buttons reimplanted; root aneurysm, small root, endocarditis, redo; **lowest gradients**",
+  "sec": "Freestyle stentless aortic root bioprosthesis",
+  "src": "Bach (North American Freestyle series); Ennker ATS 2008; Michigan series; Cardiac 4 (some memory)",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the results of the North American Freestyle series?",
+  "a": "- 700 patients, 93% over 60\n- 8 years: freedom from SVD **98.6%** (subcoronary)\n- Full root: lower gradients, larger EOA, less AR\n- 5-year comparison: operative death higher with full root (**OR 3.97**); no late difference; authors argued against full root when root healthy",
+  "sec": "Freestyle stentless aortic root bioprosthesis",
+  "src": "Bach (North American Freestyle series); Ennker ATS 2008; Michigan series; Cardiac 4 (some memory)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Ennker and Michigan Freestyle series show?",
+  "a": "- **Ennker** (1,014; 148 matched pairs): operative mortality **2.7%** subcoronary vs **4.7%** full root, NS after adjustment; lower gradients with full root\n- **Michigan** (1,947): satisfactory durability; 10- and 15-year survival **53% and 29%**; use judiciously **under 60** (more SVD reoperation)\n- Leiden: full root standard after 2005",
+  "sec": "Freestyle stentless aortic root bioprosthesis",
+  "src": "Bach (North American Freestyle series); Ennker ATS 2008; Michigan series; Cardiac 4 (some memory)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the uses and drawbacks of the Freestyle root?",
+  "a": "- Uses: bioprosthetic root replacement (alternative to bio-Bentall); **endocarditis with root abscess** when no homograft; small root\n- Against: technically harder; calcified porcine root is a **difficult redo**; ViV risks **coronary obstruction** (no posts, coronaries close); failure often **leaflet tear with acute AR**\n- Viva: say **which technique**; durability good over 60",
+  "sec": "Freestyle stentless aortic root bioprosthesis",
+  "src": "Cardiac 4 notes (memory; endocarditis use checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which root operation suits which pathology?",
+  "a": "- **Bentall** (button): diseased cusps + dilated root\n- **David reimplantation**: root aneurysm, good cusps, **annular dilatation**, heritable disease\n- **Yacoub remodelling**: root aneurysm, **normal annulus**; add external annuloplasty\n- **Ross**: children, young adults; autograft dilatation late risk\n- **Homograft**: root abscess\n- **Cabrol**: graft to ostia when buttons can't be mobilised",
+  "sec": "Aortic root surgery and root enlargement: course notes",
+  "src": "ST4 course notes from standard references",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the Nicks and Manouguian root enlargements.",
+  "a": "- **Nicks**: through middle of **non-coronary sinus**, across annulus into aortomitral curtain, short of AML; ~**1 size**\n- **Manouguian**: through **left/non-coronary commissure**, across curtain into **AML and LA roof**; **1–2 sizes**; watch MR, patch bleeding, LA closure",
+  "sec": "Aortic root surgery and root enlargement: course notes",
+  "src": "ST4 course notes from standard references",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the Y-incision and Konno-Rastan root enlargements.",
+  "a": "- **Y-incision (Yang)**: through L/NC commissure into curtain, then Y beneath both annuli towards each **trigone**, without entering mitral or LA; rectangular patch; **3–4 sizes**\n- **Konno-Rastan**: through **right coronary sinus** left of RCA ostium, into **septum and RVOT**; two patches; **2–4 sizes**; relieves tunnel obstruction; risk **heart block**, septal perforator injury, residual VSD",
+  "sec": "Aortic root surgery and root enlargement: course notes",
+  "src": "ST4 course notes from standard references",
+  "tag": "technique"
+ },
+ {
+  "q": "When should the aortic root be enlarged?",
+  "a": "- Surgical sizer **≤21 mm** or CT annulus area **≤~430 mm²**\n- Predicted iEOA **≤0.85 cm²/m²** (moderate) or **≤0.65** (severe); lower cut-offs if BMI ≥30\n- Younger: bioprosthesis **≥23 mm** so later ViV feasible\n- Alternatives: supra-annular, stentless, sutureless, full root, TAVI\n- Posterior enlargement: no added mortality in experienced hands; longer clamp",
+  "sec": "Aortic root surgery and root enlargement: course notes",
+  "src": "ST4 course notes from standard references",
+  "tag": "decision"
+ },
+ {
+  "q": "How is prosthetic valve haemodynamic deterioration graded?",
+  "a": "- **Possible**: mean gradient rise **≥10** to **≥20 mmHg**, with EOA down **0.3 cm² or 25%**, or DVI down **0.1 or 20%**\n- **Significant**: rise **≥20** to **≥30 mmHg**, with EOA down **0.6 cm² or 50%**, or DVI down **0.2 or 40%**\n- Keep separate from proven SVD; exclude mismatch, high flow, thrombosis, measurement error",
+  "sec": "Prosthetic valve deterioration: haemodynamic grades",
+  "src": "Society-integrated handbook, as taught",
+  "tag": "classification"
+ },
+ {
+  "q": "How is aortic stenosis severity graded on echo?",
+  "a": "- Vmax: mild **2.6–2.9**, moderate **3.0–3.9**, severe **≥4.0**, very severe **>5.0 m/s**\n- Mean gradient: severe **≥40**, very severe **≥60**; moderate 20–39 (ESC/EACTS 2025, TSRA: **25–40**)\n- AVA severe **≤1.0 cm²**; indexed **≤0.6 cm²/m²**\n- DI severe **<0.25**",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "Cardiac 4 thresholds; ESC/EACTS 2025 (course pack correction 18 Nov 2026)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 handle low-flow, low-gradient aortic stenosis?",
+  "a": "- Low flow: SVi **≤35 mL/m²**\n- AVA ≤1.0 with mean gradient <40: separate **LVEF <50%** from **≥50%**; recheck; confirm by dobutamine echo or **CT calcium**\n- Symptomatic confirmed severe LFLG: intervention **I** with reduced EF; **IIa** with preserved EF",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "ESC/EACTS 2025 Rec Table 4 (course pack); checked v 2026 summary",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does dobutamine stress echo and CT calcium scoring resolve discordant AS?",
+  "a": "- DSE true severe: Vmax ≥4 or gradient ≥40 with AVA ≤1.0 at any flow\n- Pseudo-severe: AVA rises **>1.0 cm²**: treat the ventricle\n- Flow reserve: SV rise **≥20%**; absent reserve ≠ no benefit\n- Calcium: women **>1,200** likely, **>1,600** highly likely; men **>2,000** likely, **>3,000** highly likely",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "Cardiac 4 thresholds; ESC/EACTS 2025 (course pack correction 18 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the class I indications for AVR in aortic stenosis?",
+  "a": "- Symptomatic severe high-gradient AS\n- Symptomatic LFLG, LVEF <50%, confirmed\n- Asymptomatic with **LVEF <50%**, no other cause\n- Asymptomatic with **symptoms on exercise test**\n- Severe AS at other cardiac surgery\n- Mixed moderate AS + AR: symptomatic with gradient ≥40 or Vmax ≥4; asymptomatic Vmax ≥4 with LVEF <50%",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "Cardiac 4 thresholds; ESC/EACTS 2025 (course pack correction 18 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the IIa indications for AVR in asymptomatic AS with preserved EF?",
+  "a": "Low procedural risk, any one of:\n- Vmax **>5 m/s** or gradient **≥60**\n- Severe calcification, Vmax rise **≥0.3 m/s/year**\n- BNP **>3×** normal\n- LVEF **<55%**\n- Exercise SBP fall **>20 mmHg**\n- Or intervention as alternative to surveillance\nModerate AS at other surgery: IIa",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "Cardiac 4 thresholds; ESC/EACTS 2025 (course pack correction 18 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which aortic stenosis measurement should you trust, and what are the pitfalls of each?",
+  "a": "- **Peak velocity**: strongest predictor, most reproducible; flow dependent; misalignment only underestimates\n- **Mean gradient**: ESC 2025 \"most reliable\"; <40 with AVA ≤1 needs confirmation\n- **AVA**: most error-prone (LVOT squared, circular)\n- **DI**: avoids LVOT error; <0.25 makes severe highly likely\n- **Calcium**: caution in bicuspid, amyloid, fibrotic AS",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "Cardiac 4; ESC/EACTS 2025 section 8",
+  "tag": "viva"
+ },
+ {
+  "q": "A patient with known severe AS develops new rest dyspnoea. What do you do?",
+  "a": "- Usually **decompensation**, not sudden progression (AS progresses ~0.3 m/s/yr)\n- Exclude new AF, falling LV function, endocarditis, new MR, PE, anaemia, **dissection if bicuspid**\n- **Same-day assessment and admission**: ECG, serial troponin, BNP, CXR, repeat echo\n- Care with nitrates, vasodilators, over-diuresis\n- Class I; **inpatient** work-up for SAVR or TAVI",
+  "sec": "Thresholds: Aortic stenosis",
+  "src": "Cardiac 4 thresholds; ESC/EACTS 2025 (course pack correction 18 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is AR graded by vena contracta, jet width and pressure half-time?",
+  "a": "- Vena contracta: mild **<3**, moderate **3–6**, severe **>6 mm**\n- Jet width/LVOT: **<25%**, 25–64%, **≥65%**\n- PHT: **>500**, 200–500, **<200 ms**\n- Descending aorta: brief early → **holodiastolic, EDV ≥20 cm/s**",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2021 Table 5, BSE 2024 and ACC/AHA v EACVI review (checked); ASE 2017",
+  "tag": "classification"
+ },
+ {
+  "q": "How is AR graded by EROA, regurgitant volume and fraction?",
+  "a": "- EROA: mild **<10**, moderate **10–29**, severe **≥30 mm²**\n- RVol: **<30**, 30–59, **≥60 mL**\n- RF: **<30%**, 30–49%, **≥50%**\n- Severe: flail cusp/large coaptation defect, dense CW, large flow convergence, dilated LV (chronic)",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2021 Table 5, BSE 2024 and ACC/AHA v EACVI review (checked); ASE 2017",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the pitfalls of echo signs of aortic regurgitation?",
+  "a": "- **PHT**: shortens with raised LVEDP and vasodilators; lengthens in dilated compliant LV\n- **Jet width/area**: unreliable in eccentric jets\n- **Vena contracta**: valid for eccentric, not multiple jets or bicuspid\n- **PISA**: less accurate in eccentric jets\n- **Flow reversal**: stiff aorta, PDA, AV fistula, ruptured sinus; abdominal reversal more specific\n- **High BP** overestimates RVol",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2021 Table 5, BSE 2024 and ACC/AHA v EACVI review (checked); ASE 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the echo features of acute severe AR?",
+  "a": "- **Ventricle not dilated**\n- **Short PHT** (raised LV diastolic pressure)\n- **Premature mitral closure**\n- Brief low-velocity jet hard to see on colour",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ASE 2017 (checked 25 Nov 2026)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about AR evaluation and CMR thresholds?",
+  "a": "- **Integrative** approach; report severity, mechanism, aetiology, LV, PA pressure, ascending aorta\n- CMR more accurate; **LVESVi ≥43 mL/m²** proposed for asymptomatic\n- CMR severe: RF **>33%**, RVol **>55 mL** (ASE 2017)\n- TOE in theatre: El Khoury class, cusp height, annulus",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2025 section 7.2; ASE 2017 (CMR corrected)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the El Khoury classes of aortic regurgitation?",
+  "a": "- **I**: normal cusps with root or annular dilatation, or **perforation**\n- **II**: cusp **prolapse**\n- **III**: cusp **restriction**",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "TSRA ch. 56 (checked 25 Nov 2026)",
+  "tag": "classification"
+ },
+ {
+  "q": "How would you grade AR in the viva?",
+  "a": "- Three specific signs: **VC >6 mm**, **holodiastolic reversal** in descending aorta, **EROA ≥30 mm² with RVol ≥60 mL**\n- Supportive: PHT <200 ms, jet width ≥65%, dilated LV\n- Then say **which you'd distrust** in that patient and why",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2021 Table 5, BSE 2024 and ACC/AHA v EACVI review (checked); ASE 2017",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the surgical triggers for severe aortic regurgitation (ESC/EACTS 2025)?",
+  "a": "- **Symptomatic**: any LV function: **I**\n- **Asymptomatic**: LVEF **≤50%**, LVESD **>50 mm**, LVESDi **>25 mm/m²** (index if BSA <1.68): **I**\n- Low risk: LVESDi **>22**, LVESVi **>45 mL/m²**, LVEF **≤55%**: **IIb**\n- LVEDD >65 mm progressive: text only\n- TAVI if not a surgical candidate: **IIb**\n- ACC/AHA: LVEF ≤55% **Class I**",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2021 Table 5, BSE 2024 and ACC/AHA v EACVI review (checked); ASE 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which findings favour aortic valve repair or valve-sparing surgery?",
+  "a": "- Pliable non-calcified cusps with **type I** (dilatation) or **type II** (prolapse)\n- Geometric cusp height **≥16 mm** (tricuspid), **≥19 mm** (bicuspid)\n- Target **effective height 9–10 mm**\n- Basal ring **>~27 mm** predicts recurrence without annuloplasty\n- Dilated root/ascending sets the operation regardless of AR grade",
+  "sec": "Thresholds: Aortic regurgitation",
+  "src": "ESC/EACTS 2021 Table 5, BSE 2024 and ACC/AHA v EACVI review (checked); ASE 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the families of aortic valve prosthesis with pros and cons?",
+  "a": "- **Mechanical bileaflet** (On-X, Regent, Carbomedics): durable; warfarin for life, no DOAC\n- **Stented bovine pericardial** (Inspiris, Magna Ease, Avalus): standard; ViV platform; SVD in young\n- **Stented porcine** (Epic, Hancock II, Mosaic): long record; higher gradients in small sizes\n- **Stentless/root** (Freestyle, homograft, autograft)\n- **Sutureless** (Perceval); **rapid deployment** (Intuity); **TAVI**",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "Cardiac 4 notes (families from memory, not checked)",
+  "tag": "classification"
+ },
+ {
+  "q": "What did PROACT show for the On-X aortic valve?",
+  "a": "- Target **INR 1.5–2.0 + low-dose aspirin** non-inferior to standard\n- Bleeding cut by **more than half** without more thromboembolism\n- Lower target after the first **3 months** at INR 2–3; **aortic only**\n- On-X: same class of valve, **did not earn freedom from warfarin**",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "PROACT (commentary on Puskas; AATS interim report)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PROACT Xa show?",
+  "a": "- **Apixaban 5 mg BD vs warfarin** (INR 2–3) ≥3 months after On-X\n- **Stopped** after 863 patients for **excess thromboembolism** on apixaban\n- Valve thrombosis **0.6%/pt-yr vs 0**; valve TE **3.5% vs 1.3%**\n- Message: **every mechanical valve needs a VKA**",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "PROACT Xa, ACC summary 2023; NCT04142658",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PERSIST-AVR show for the Perceval sutureless valve?",
+  "a": "- **910** randomised, 47 sites: sutureless vs stented\n- **Non-inferior** MACCE at 1 year\n- Shorter clamp and bypass\n- Early pacemaker **10.4% vs 3.1%**\n- Mini-sternotomy subgroup: MACE 5.2% vs 10.8%, stroke 1.0% vs 5.4% (hypothesis-generating)",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "PERSIST-AVR NCT02673697; Lorusso EJCTS 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the Perceval valve and what are its cautions?",
+  "a": "- Bovine pericardial leaflets on **self-anchoring nitinol frame**; sizes S–XL\n- Full decalcification; guiding sutures **2–3 mm below the hinge point** of each sinus (cut, never tied); collapse, release, **balloon post-dilatation** with warm saline; higher aortotomy\n- Cautions: asymmetric bicuspid, dilated root/STJ, out-of-range annulus; transient **platelet fall**",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "Trial registry (design); Glauber 2020 (guiding sutures, corrected)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did COMMENCE show for the Inspiris Resilia valve?",
+  "a": "- **689**, single arm, mean age ~65–67\n- 7 years: **99.3%** free of SVD; **97.2%** free of reoperation; survival 85.4%\n- Single-arm, data stop at 7–8 years\n- Expandable band intended to ease ViV (memory)",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "Bavaria ATS 2023; Edwards 7-year release",
+  "tag": "trial"
+ },
+ {
+  "q": "Which bioprostheses had early structural failure?",
+  "a": "- **Trifecta**: externally mounted leaflets, low gradients, but early SVD; **withdrawn 2023**\n- **Mitroflow**: early deterioration in **small sizes**",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "Cardiac 4 notes (from memory)",
+  "tag": "complication"
+ },
+ {
+  "q": "Give one-line viva contrasts for On-X, Perceval and Inspiris.",
+  "a": "- **On-X vs other mechanical**: trial-backed lower INR in aortic position after 3 months; still needs warfarin\n- **Perceval vs stented**: same 1-year outcome, shorter clamp, ~**3×** pacemaker rate\n- **Perceval vs Intuity**: self-expanding frame vs sewn ring with balloon skirt and 3 sutures\n- **Inspiris**: good early durability, single-arm, 7–8 years",
+  "sec": "Types of aortic valve prosthesis: On-X, Perceval and the rest",
+  "src": "Cardiac 4 prosthesis types (families from memory, not checked); trials checked",
+  "tag": "viva"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend about choosing a mechanical valve?",
+  "a": "- Informed patient's desire, no contraindication: **I C**\n- Long life expectancy, no contraindication: **IIa B** (new standalone)\n- **<60 aortic, <65 mitral**: **IIa C** (2021 was B)\n- Mechanical valve already in another position: IIa C\n- Clear indication for long-term anticoagulation: IIb C",
+  "sec": "ESC/EACTS 2025 guideline: prosthetic valve selection",
+  "src": "ESC/EACTS 2025 valve guideline section 14.1 (read from PDF)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend about choosing a bioprosthesis?",
+  "a": "- Informed patient's desire: **I C**\n- Good anticoagulation unlikely, high bleeding risk, short life expectancy: **I C**\n- **>65 aortic, >70 mitral**: **IIa C**\n- **Women contemplating pregnancy**: **IIa C**",
+  "sec": "ESC/EACTS 2025 guideline: prosthetic valve selection",
+  "src": "ESC/EACTS 2025 valve guideline section 14.1 (read from PDF)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about anticoagulation for prostheses?",
+  "a": "- **VKA lifelong** for every mechanical valve; INR self-management supported; INR by valve, position, patient risk\n- Non-cardiac surgery: minor needs no interruption; bridging may be omitted for **low-risk** (new-generation aortic, no risk factor)\n- Pre-existing **DOAC after bioprosthesis** may be restarted when safe, usually **2–3 days**",
+  "sec": "ESC/EACTS 2025 guideline: prosthetic valve selection",
+  "src": "ESC/EACTS 2025 valve guideline section 14.1 (read from PDF)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for symptomatic and asymptomatic AS?",
+  "a": "- Symptomatic: severe high-gradient; LFLG with **EF <50%** (flow reserve **no longer required**); LFLG normal EF once confirmed (should)\n- Asymptomatic: EF **<50%** (recommended); EF **<55%** (should); EF ≥50% with normal exercise test as alternative to surveillance if low risk",
+  "sec": "ESC/EACTS 2025 valve guideline: all intervention recommendations in one place",
+  "src": "ESC/EACTS 2025 valve guideline, Eur Heart J 2025 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about non-transfemoral TAVI, bicuspid TAVI and balloon valvotomy?",
+  "a": "- **Non-transfemoral** TAVI if unsuitable for surgery and femoral access: should be considered\n- TAVI for **bicuspid** AS at increased surgical risk: **may**\n- **Balloon valvotomy** as bridge in the unstable: **may**\n- Replace ascending aorta at **≥45 mm** when operating on the aortic valve",
+  "sec": "ESC/EACTS 2025 valve guideline: all intervention recommendations in one place",
+  "src": "ESC/EACTS 2025 valve guideline, Eur Heart J 2025 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for primary and secondary MR?",
+  "a": "- Primary: **repair** of choice; surgery if symptomatic; asymptomatic with LVESD **≥40 mm/≥20 mm/m²** or EF **≤60%**\n- Asymptomatic preserved LV + AF or PA pressure >50; LAVI **≥60** or LA ≥55 mm (Heart Valve Centre)\n- Secondary: surgery for severe MR at CABG; **TEER** for HF admissions with EF <50%, persistent severe MR on optimal therapy; moderate at CABG (may)",
+  "sec": "ESC/EACTS 2025 valve guideline: all intervention recommendations in one place",
+  "src": "ESC/EACTS 2025 valve guideline, Eur Heart J 2025 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for mitral stenosis, tricuspid disease and coronary disease at valve surgery?",
+  "a": "- **MS**: PMC if symptomatic without unfavourable features; surgery if unsuitable; TMVI for MAC (may)\n- **TR at left surgery**: severe primary/secondary (recommended); moderate primary; mild/moderate secondary with annulus **≥40 mm or >21 mm/m²**\n- **CABG** for stenosis **≥70%** (≥50% left main); CTCA if low probability\n- AF: LAA occlusion with CHA2DS2-VASc ≥2; ablation at mitral surgery",
+  "sec": "ESC/EACTS 2025 valve guideline: all intervention recommendations in one place",
+  "src": "ESC/EACTS 2025 valve guideline, Eur Heart J 2025 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for a failing bioprosthesis?",
+  "a": "- Reoperate if symptomatic with significant gradient rise (thrombosis excluded) or severe regurgitation\n- Asymptomatic and low risk: reoperation should be considered\n- **Transfemoral ViV** in the aortic position; transvenous mitral/tricuspid ViV at intermediate/high risk",
+  "sec": "ESC/EACTS 2025 valve guideline: all intervention recommendations in one place",
+  "src": "ESC/EACTS 2025 valve guideline, Eur Heart J 2025 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for paravalvular leak and mechanical valve thrombosis?",
+  "a": "- **PVL**: reoperate for endocarditis, haemolysis needing transfusion, or HF; transcatheter closure if suitable\n- **Thrombosis**: Heart Team, repeat replacement vs **low-dose slow-infusion fibrinolysis**; urgent replacement if critically ill\n- Surgery for thrombus **>10 mm** with embolism",
+  "sec": "ESC/EACTS 2025 valve guideline: all intervention recommendations in one place",
+  "src": "ESC/EACTS 2025 valve guideline, Eur Heart J 2025 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the three decisions in aortic valve repair, and what is the endpoint?",
+  "a": "Decisions: **whether to operate**, **whether the valve is repairable**, **whether the root/annulus needs reconstruction**\n- Endpoint: **coaptation above the virtual basal ring**, competent valve, low gradient\n- **More than mild** residual AR → re-repair or replace (lower threshold for eccentric mild jet)\n- Record post-repair imaging baseline; follow valve and root long term",
+  "sec": "Aortic valve repair and valve-sparing root replacement",
+  "src": "EACTS consensus Oct 2026 via society-integrated handbook (consensus not opened)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did PROGRESS show?",
+  "a": "- **744** moderate AS with ≥1 at-risk feature; transfemoral balloon-expandable TAVI vs surveillance, open label\n- Death or HF event at 2 years **16.7% vs 23.9%**; HF admission **7.4% vs 14.9%**\n- **All-cause mortality similar**\n- **57%** of surveillance arm had AVR within 2 years",
+  "sec": "Trials from 2026: moderate aortic stenosis and coronary disease at TAVI",
+  "src": "PROGRESS NEJM Nov 2026; PRO-TAVI Lancet Apr 2026 (checked 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why does PROGRESS not make TAVI the treatment for all moderate AS?",
+  "a": "- Patients were symptomatic or had **ventricular damage**\n- Benefit in **HF events, not survival**; open label, soft endpoint component\n- >Half of controls reached AVR anyway\n- Surgeon's cost: **starts the durability clock earlier**\n- Fits EARLY TAVR/EVOLVED: intervene earlier once the ventricle shows strain",
+  "sec": "Trials from 2026: moderate aortic stenosis and coronary disease at TAVI",
+  "src": "PROGRESS NEJM Nov 2026; PRO-TAVI Lancet Apr 2026 (checked 17 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "What did PRO-TAVI show, and how does it compare with NOTION-3?",
+  "a": "- **466**, median age 81, severe AS + 70–99% coronary stenosis: PCI before TAVI vs TAVI first, PCI if needed\n- Death, MI, stroke or major bleeding **24% vs 26%**, **non-inferior**; major bleeding **6% vs 15%**\n- ~1 in 10 deferral later had PCI\n- **NOTION-3** found fewer events **with** PCI: opposite direction\n- Neither applies to surgical candidate with multivessel CAD: **SAVR + CABG** Class I",
+  "sec": "Trials from 2026: moderate aortic stenosis and coronary disease at TAVI",
+  "src": "PROGRESS NEJM Nov 2026; PRO-TAVI Lancet Apr 2026 (checked 17 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the outcomes of the Ross in adults under 50, and who is a favourable candidate?",
+  "a": "- 15-year survival **93%**, matching general population; more reoperation, less stroke and bleeding; **expert centres** only\n- Ideal: **stenosis-dominant**, non-dilated annulus **<27 mm**, no CTD (avoid Marfan, LDS, EDS)\n- Consider **<60**, strongly **<50**\n- Support **annulus and STJ**",
+  "sec": "Root enlargement and the Ross: evidence notes",
+  "src": "EACTS 2026 Ross consensus (confirmed 25 Nov 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do meta-analyses show about the risks and benefits of aortic root enlargement?",
+  "a": "- **Yu** (9 studies): no difference in early mortality (RR 1.21, NS); less moderate (RR 0.65) and severe (RR 0.36) mismatch; bypass ~20 min longer\n- **Sá** (13,174): higher perioperative mortality overall (OR **1.51**) but not for isolated AVR + enlargement (OR 1.63, NS); less mismatch\n- Y-incision: **3–4 sizes**, 1 death in 142\n- **Mismatch reduced; mortality effect not settled**",
+  "sec": "Root enlargement and the Ross: evidence notes",
+  "src": "Yu Can J Cardiol 2019; Sá ICVTS 2019 (abstracts); Yang Ann Cardiothorac Surg 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "How should PROGRESS, TRIC-I-HF, TCW and PRO-TAVI be interpreted according to the handbook?",
+  "a": "- **PROGRESS**: positive composite in **selected** moderate AS; doesn't make all moderate AS an indication\n- **TRIC-I-HF**: positive composite is **not a mortality effect**\n- **TCW, PRO-TAVI**: neither shows every lesion needs PCI nor that complex cases should avoid CABG",
+  "sec": "Further valve trials flagged by the handbook",
+  "src": "Society-integrated handbook, as taught (trials not opened)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the natural history of untreated symptomatic aortic stenosis?",
+  "a": "Average survival **3–5 years** after **angina or syncope**, **1–2 years** after **heart failure**.",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ACC/AHA stages of aortic stenosis?",
+  "a": "- **A** at risk; **B** progressive\n- **C1** asymptomatic severe; **C2** asymptomatic severe, EF <50%\n- **D1** symptomatic high gradient\n- **D2** symptomatic low-flow low-gradient, reduced EF\n- **D3** symptomatic low-gradient, normal EF",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "classification"
+ },
+ {
+  "q": "How are low-gradient AS patterns resolved according to TSRA?",
+  "a": "- **LFLG reduced EF**: low-dose dobutamine; true severe if area stays small as flow rises; pseudo-severe if area opens\n- **Paradoxical low flow, normal EF**: CT calcium **>1,650** units suggests anatomically severe",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the ACC/AHA 2020 indications for AVR in aortic stenosis?",
+  "a": "- **I**: D1; C2; severe at other surgery; D2; D3 if AS likely cause\n- **IIa**: asymptomatic low risk with abnormal exercise test or BP fall ≥10 mmHg; Vmax **≥5**; BNP **>3×**; Vmax rise ≥0.3 m/s/yr\n- **IIb**: EF falling to **<60%** on 3 studies; moderate AS at other surgery",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "ACC/AHA 2020 as quoted in TSRA ch. 55",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ACC/AHA guidance in TSRA choose between SAVR, TAVI, mechanical and Ross?",
+  "a": "- **SAVR**: <65 or life expectancy >20 years; unsuitable femoral access\n- **TF-TAVI**: >80 or life expectancy <10 years; high/prohibitive risk with >12 months survival\n- **Either**: 65–80 by shared decision\n- Mechanical <50; individualise 50–65; bio >65\n- **Ross** <50 with suitable anatomy, experienced centres",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "decision"
+ },
+ {
+  "q": "What do the PARTNER trials show, and when does a mechanical valve survival advantage appear?",
+  "a": "- **PARTNER** (2010, inoperable): TAVI better than medical\n- **PARTNER 2** (2016, intermediate): similar death or disabling stroke\n- **PARTNER 3** (2019, low): fewer deaths, strokes, readmissions with TAVI\n- Surgical bio 10-year freedom from SVD **85–99%**\n- Mechanical survival advantage at ~**12.5 years**",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA ch. 55",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the Sievers classification of bicuspid valves and the aortic rules for BAV in TSRA?",
+  "a": "- BAV in **1–2%**\n- Sievers **type 0** no raphe; **type 1** one raphe (**R–L fusion** commonest); **type 2** two\n- Image aorta for life from **4.0 cm**\n- Replace aorta **>5.5 cm**; **5.0–5.5** with risk factor (FH dissection, growth >0.5 cm/yr, coarctation); **4.5 cm** at AVR",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "classification"
+ },
+ {
+  "q": "Describe the steps of conventional aortic valve replacement.",
+  "a": "- Sternotomy/hemi-sternotomy/right mini-thoracotomy; heparin **400 U/kg**, ACT **>420 s**\n- Proximal arch cannula, two-stage venous, **RSPV vent**; antegrade + retrograde cardioplegia; cool to **32°C**\n- **Transverse aortotomy 1–2 cm above ostia** (oblique if enlargement possible)\n- Excise, debride, wash out; size, avoid PPM\n- **Pledgeted mattress from ventricular side**, supra-annular seating; two-layer closure",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "technique"
+ },
+ {
+  "q": "What two structures must be respected during AVR, and what is the preload requirement after AVR for AS?",
+  "a": "- **AML** below the **left–non-coronary** commissure\n- **Conduction tissue** below the **non-coronary–right** commissure: deep sutures cause heart block\n- Hypertrophied stiff LV is preload-dependent: CVP **15–18 mmHg** often needed",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the TSRA criteria for severe AR and the full El Khoury classification?",
+  "a": "Severe: jet width >65%, VC >0.6 cm, RVol ≥60 ml, RF ≥50%, EROA ≥0.30 cm², PHT <300 ms\n- **Ia**: dilated STJ; **Ib**: dilated sinuses + STJ; **Ic**: dilated VAJ; **Id**: perforation\n- **II**: prolapse\n- **III**: restriction (bicuspid, degenerative, rheumatic)",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "classification"
+ },
+ {
+  "q": "What repair techniques address each El Khoury class?",
+  "a": "- **Perforation**: autologous pericardial patch\n- **Prolapse**: free-margin plication or resuspension, judged against normal cusps\n- **Restriction**: shaving, decalcification, patch extension, commissurotomy\n- **Root aneurysm**: valve-sparing reimplantation (stabilises annulus)\n- Add subcommissural or ring **annuloplasty** to a cusp repair",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the ACC/AHA 2020 indications for surgery in AR as quoted in TSRA?",
+  "a": "- **I**: severe AR with symptoms, or EF **≤55%**\n- **IIa**: asymptomatic with LVESD **>50 mm**\n- **IIb**: LVEDD **>65 mm**\n- Acute severe AR (endocarditis, dissection, trauma): **early surgery**; vasodilators and inotropes bridge\n- TAVI not approved for pure AR (per chapter)",
+  "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
+  "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should a septal myectomy be added at aortic valve surgery?",
+  "a": "- Symptomatic obstructive HCM needing surgery for associated disease: **myectomy at experienced centre** (AHA **1 B-NR**)\n- Myectomy rather than alcohol ablation with other lesions needing surgery: **ESC I C**\n- **Valvular AS and multivessel CAD** are indications for myectomy rather than ablation\n- Septal hypertrophy needing myectomy favours **SAVR over TAVI**",
+  "sec": "Septal hypertrophy at aortic valve surgery: when to add a myectomy",
+  "src": "ESC 2023 cardiomyopathy guideline; AHA/ACC 2024 HCM guideline (full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What work-up and checks surround a myectomy at aortic surgery?",
+  "a": "- Coronary angiography (CT or invasive) if CAD risk: **1 B-NR**\n- Work out mechanism: SAM, mid-cavity, RVOT, AS, subaortic membrane\n- **Intraoperative TOE** for mitral and adequacy: **1 B-NR**\n- Transaortic: **rectangular trough** below valve, extended beyond mitral–septal contact\n- Check: AV block, LBBB, **VSD** (more likely if septum **≤16 mm**), AR",
+  "sec": "Septal hypertrophy at aortic valve surgery: when to add a myectomy",
+  "src": "ESC 2023 cardiomyopathy guideline; AHA/ACC 2024 HCM guideline (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why choose the Ross procedure?",
+  "a": "- Life expectancy close to **matched general population**\n- **Best haemodynamics**: gradients like healthy controls; mean <10 mmHg at peak exercise\n- vs bio: less endocarditis, **no PPM**, fewer reoperations\n- vs mechanical: less thromboembolism and bleeding",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 1, rationale and selection)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What evidence supports the Ross procedure?",
+  "a": "- **German Ross Registry** (2,444): survival **95.4% at 10**, 79.4% at 20, 75.8% at 25 years; in-hospital mortality **1%**\n- **Yacoub RCT** vs homograft root (216, age 38): better 12-year survival; endocarditis freedom 97% vs 82%\n- Canadian vs bio (age 44): 20-year mortality **9.6% vs 25%**\n- Australian vs mechanical: **10%** absolute survival gain at 20 years\n- Pacemaker **<1%**; no RCT vs modern prostheses (REVIVAL stopped)",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 1, rationale and selection)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text; no class/level)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which patients should be considered for a Ross according to the EACTS consensus?",
+  "a": "- **<60** with few comorbidities; strongly **<50**; need **15–20 years** life expectancy\n- **Women of childbearing age**: preferred option\n- Best: **AS or stenosis-dominant**, non-dilated annulus **<27 mm**\n- Pure AR: good if not repairable, with right technique\n- Rheumatic, endocarditis: selected\n- **Avoid syndromic aortopathy** (Marfan, LDS, EDS): prefer VSRR",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 1, rationale and selection)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the absolute contraindications to the Ross?",
+  "a": "- Significant **pulmonary valve dysfunction**; large (esp peri-commissural) **fenestrations**\n- **Coronary crossing the RV infundibulum** anteriorly\n- **Syndromic aortopathy**\n- **Active autoimmune** disease\nRelative: interarterial coronary course, poor LV, fixed PH, diffuse CAD, prior radiation, frailty",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 1, rationale and selection)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What anatomical factors matter in Ross selection, including bicuspid and unicuspid valves?",
+  "a": "- Less ideal: isolated AR with annulus **≥27 mm** and size mismatch (still OK with tailored root and reinforcement)\n- Aortic-pulmonary mismatch **>2 mm**: reduce/stabilise aortic annulus\n- **Bicuspid not a bar**: 70.9% of 1,277 registry patients; similar autograft failure\n- Unicuspid **27–37%** of recent Ross patients\n- Bicuspid pulmonary valve ~**0.1%**",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 1, rationale and selection)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text; no class/level)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What work-up is needed before a Ross?",
+  "a": "- **TTE and TOE** for both valves and roots\n- **Coronary CT or angiography in every patient**; showing first septal branches helps harvest\n- Epicardial pulmonary valve scan optional; MRI not routine\n- No increase in cardiac, fetal or obstetric risk in pregnancy after Ross",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 1, rationale and selection)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the three Ross techniques endorsed by the EACTS consensus?",
+  "a": "- **Tailored free-standing root**: autograft replaces whole root; buttons reimplanted; annulus and STJ supported\n- **Autologous inclusion**: autograft inside native root\n- **Prosthetic inclusion**: autograft inside a Dacron tube (26–30 mm, usually **28 mm**)",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the pulmonary autograft harvest.",
+  "a": "- Divide main PA **1–2 cm below bifurcation**; inspect valve (reject fenestrations, retraction, asymmetry)\n- Harvest starting ~**5 mm below** the cusps, leaving **2–3 mm** infundibular muscle\n- **Stay superficial posteriorly**: left main, LAD and **first septal perforator** close",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the annulus supported in a free-standing Ross root?",
+  "a": "- With AR or annulus **>26 mm**: dissect deep to basal ring, **external Dacron ring**\n- 5–6 pledgeted mattress sutures from inside, ~**5 mm below basal ring**\n- Ring size = **pulmonary annulus + 6 mm**; raise stitch near membranous septum by 2 mm\n- Seat autograft **subannularly**; commissures 120° apart, R–NC slightly higher",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are the distal anastomosis and the right side handled in a Ross?",
+  "a": "- Distal line at autograft **STJ, 2–3 mm above commissure tips**\n- Replace/reduce ascending aorta if **>32–36 mm** or mismatched (graft 26 or 28 mm)\n- **Cryopreserved homograft** gold standard; **oversize (>27 mm)**, it shrinks; match length\n- Homograft failure: young recipient, young donor, small graft, male",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are inclusion techniques sized in the Ross?",
+  "a": "- Annuloplasty in **60–70%** of inclusions: internal annulus **24–26 mm men, 22–24 mm women**\n- Coronary openings punched **4 mm**; enlarge left by ~2 mm each side to avoid kinking\n- Prosthetic inclusion graft: autograft height, or inflow + **2 mm**\n- Leave membranous septum untouched (avoid BBB)\n- Annuloplasty for AR, annulus **≥27 mm**, or mismatch",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the Ross assessed on TOE after bypass, and when do you go back on?",
+  "a": "- Judge with LV filled, normal BP and HR; trace/mild AR acceptable\n- **More than mild** AR predicts early autograft failure\n- Eccentric jet = technical fault (asymmetric suture line, cusp prolapse)\n- No correctable cause and **> moderate**: replace valve or root\n- Go back for **proximal suture line bleeding** or **coronary kinking**",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the reintervention rates after the Ross?",
+  "a": "- Any: ~**1% per patient-year**; meta-analysis 92.6% free at 10, 80.8% at 20 years\n- **Autograft**: 0.69%/pt-yr; free 97% at 5, 84% at 20\n- **Homograft**: free 96% at 10; endocarditis 0.2%/pt-yr; stenosis ~3.5% first year\n- RVOT reintervention for gradient **>40 mmHg** with RV dilatation/dysfunction/symptoms\n- First autograft reoperation mortality ~**0–1%** in high-volume centres; valve-sparing in 20–80%",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the aftercare after a Ross?",
+  "a": "- **SBP <110–115 mmHg** for the first year, from clamp release; **beta blocker** first, ACEi/ARB alternative\n- **NSAID** 3–6 months may protect homograft (ibuprofen 5 mg/kg TDS); no evidence for aspirin\n- Echo at discharge, 3–6 months, then **yearly for life**",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "decision"
+ },
+ {
+  "q": "What volume is needed for a Ross centre of excellence?",
+  "a": "- 1–2/year had higher mortality than >10 (centre OR **4.5**; surgeon **3.8**)\n- At least **10–15/year**, ideally **20–25**; morbidity falls after ~**75 cases**\n- Needs root/repair expertise, imaging, TOE, valve cardiologist, transparent reporting\n- Viva: the **only living aortic valve substitute**; ~1%/yr reintervention, mostly right side",
+  "sec": "Ross procedure in adults: EACTS expert consensus (part 2, technique, follow-up and centres)",
+  "src": "EACTS Ross expert consensus, Vojacek EJCTS 2026 (full text)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the commonest lesions in tricuspid and bicuspid aortic regurgitation?",
+  "a": "- **Tricuspid**: prolapse commonest (usually **right cusp**): prolapse 45.9%, retraction 24.2%, perforation 17.8%\n- **Bicuspid**: AR appears ~**a decade before stenosis**; usually prolapse of the fused cusp with annular dilatation; R–NC fusion progresses faster",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the EACTS 2026 consensus match each El Khoury type to a repair?",
+  "a": "- **Ia** (STJ): STJ remodelling or ascending graft\n- **Ib** (sinuses + STJ): **valve-sparing root replacement**\n- **Ic** (basal ring): circumferential annuloplasty\n- **Id** (perforation): patch + annuloplasty\n- **II** (prolapse): **central plication**, free-margin support\n- **III** (restriction): generally **not repairable**",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "technique"
+ },
+ {
+  "q": "How are bicuspid phenotypes and commissural angle related to reparability?",
+  "a": "- **Fused** 90–95% (R–L 70–80%, R–N 20–30%); two-sinus 5–7%; partial fusion\n- Commissural angle: **A 160–180°** most repairable; **B 140–159°** intermediate; **C 120–139°** complex/replace\n- Against repair: extensive/commissural calcium, fenestration **>10 mm**, perforation **>1 cm²**\n- Aim for **180°** after repair",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which measurements decide aortic valve reparability (EACTS 2026)?",
+  "a": "- Geometric height (echo): normal **≥17 mm** tricuspid / **≥20 mm** bicuspid; retracted **≤16 / ≤19 mm**\n- Intraop: 19–20 / 23–24 mm; against repair **<16 / <19 mm**\n- **Effective height 8–10 mm**, target **9–10**; <9 mm = prolapse\n- Coaptation length **4–5 mm**\n- Annulus **≤25 mm**; **≥26 mm** preop predicts failure",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the target annulus and STJ size in aortic valve repair?",
+  "a": "- STJ:annulus ratio **1.2–1.3** (STJ wider)\n- Repair target: annulus **21–23 mm**, STJ **26–28 mm**\n- Work-up: TOE (3D) and gated CT incl coronary anomalies; intraop TOE **mandatory**\n- Inspect under equal traction on stay sutures **4–5 mm above** each commissure",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "number"
+ },
+ {
+  "q": "How should the annulus be stabilised in aortic valve repair?",
+  "a": "- Annuloplasty **subvalvular and circumferential**; **subcommissural plication no longer acceptable** as primary\n- External Dacron/Teflon ring after full root dissection; external PTFE suture; internal rigid ring (**HAART**: elliptical tricuspid, circular with posts at 180° bicuspid)",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "technique"
+ },
+ {
+  "q": "How do reimplantation and remodelling compare (EACTS 2026)?",
+  "a": "- Both + circumferential annuloplasty: **equivalent**\n- **Remodelling (Yacoub)**: keeps sinus dynamics; limited by annulus **>25–28 mm** alone\n- **Reimplantation (David)**: favoured for **Marfan, large annulus, acute type A**\n- Reimplantation sutures **2–3 mm below** each nadir; graft usually **30 mm** (reimplantation), **28 mm** (remodelling)\n- Recheck effective height after root replacement",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which cusp repair techniques does the EACTS 2026 consensus describe?",
+  "a": "- **Central free-margin plication**: commonest, most reliable for prolapse\n- Free-margin shortening or **PTFE reinforcement** for elongation or fenestration rupture\n- Small pericardial patches in tricuspid valves; patches **raise failure risk**, most in bicuspid",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "technique"
+ },
+ {
+  "q": "What post-repair TOE findings demand a second clamp or predict failure?",
+  "a": "- **More than mild** residual AR → second clamp (lower threshold for eccentric jet)\n- Coaptation **below the annulus**: **>70%** recurrence\n- Coaptation <4–5 mm or effective height <9 mm: **30–40%**\n- Mean gradient **>15** or peak **>30 mmHg** predicts stenosis and reoperation",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "number"
+ },
+ {
+  "q": "What is the follow-up and medication after aortic valve repair?",
+  "a": "- TTE and CT before discharge; review ~**6 weeks** and **6 months**, then yearly TTE\n- BP control (ACEi, ARB or BB; **BB first in Marfan**)\n- **Aspirin 75–100 mg for 3 months** if no anticoagulation indication\n- Consider endocarditis prophylaxis",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the outcomes of reimplantation versus remodelling, and what predicts late failure?",
+  "a": "- Meta-analysis (1,283 vs 1,150): late mortality **10% vs 12%**; 5-year reintervention **4% vs 7%** (P=0.07); post-op AR ≥2 **5% vs 8%** (P=0.01)\n- Late failure: **bicuspid**, residual AR, eccentric jets, cusp repair, heritable annular dilatation\n- Centres: ≥**40–60** repairs; root mortality rises steeply below **30/year**",
+  "sec": "Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus",
+  "src": "EACTS AV repair and VSRR consensus, De Paulis EJCTS 2026 (full text; no class/level)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which valve lesions should be corrected before pregnancy?",
+  "a": "- **MS**: valve area **<1.5 cm²**, even asymptomatic\n- **AS**: severe with symptoms, abnormal exercise test or LV dysfunction\n- **Marfan**: aorta **>45 mm** prophylactic repair; 40–45 mm with risk factors may be considered\n- **Bicuspid aortopathy**: **≥50 mm**\n- Regurgitant lesions generally well tolerated",
+  "sec": "Valve disease in pregnancy: what the 2025 ESC/EACTS valve guideline says",
+  "src": "ESC/EACTS 2025 valve guideline section 16 (text only; class/level not extracted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What valve should be used if replacement is needed before pregnancy?",
+  "a": "- **Bioprosthesis recommended** (accept early degeneration)\n- Mechanical valves \"**must be avoided**\" (VKA maternal and fetal risk)\n- **Ross** may be considered in experienced centres\n- Bioprosthesis planning pregnancy: ViV may be considered as bridge\n- PMC first option for MS; Pregnancy Heart Team",
+  "sec": "Valve disease in pregnancy: what the 2025 ESC/EACTS valve guideline says",
+  "src": "ESC/EACTS 2025 valve guideline section 16 (text only; class/level not extracted)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does pregnancy affect valve disease, and how are MS and AS managed during pregnancy?",
+  "a": "- Left-sided gradients rise ~**50%**, mainly 1st → 2nd trimester\n- **MS**: HF in 1/3 with area <1.5, half <1.0, mostly 2nd trimester; **PMC** for symptoms or SPAP >50 despite medical therapy, preferably **after 20 weeks**\n- **Severe symptomatic AS**: HF up to **25%**; balloon valvuloplasty or TAVI (very selected)\n- Surgery on bypass: high fetal loss, only for life-threatening maternal conditions",
+  "sec": "Valve disease in pregnancy: what the 2025 ESC/EACTS valve guideline says",
+  "src": "ESC/EACTS 2025 valve guideline section 16 (text only; class/level not extracted)",
+  "tag": "decision"
+ },
+ {
+  "q": "How should delivery be planned in valve disease?",
+  "a": "- **Vaginal by default**\n- **Caesarean** for obstetric reasons, severe MS or AS, ascending aorta **>45 mm**, severe PH, or labour on oral anticoagulation",
+  "sec": "Valve disease in pregnancy: what the 2025 ESC/EACTS valve guideline says",
+  "src": "ESC/EACTS 2025 valve guideline section 16 (text only; class/level not extracted)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the risks and anticoagulation with a mechanical valve in pregnancy (ESC/EACTS 2025 valve guideline)?",
+  "a": "- 212 women: valve thrombosis **4.7%**, haemorrhage **23.1%**\n- Warfarin **<5 mg/day**: stay on warfarin, switch to UFH before delivery\n- Higher doses: dose-adjusted **LMWH at least BD** with strict anti-Xa monitoring in 1st trimester\n- Expert centre",
+  "sec": "Valve disease in pregnancy: what the 2025 ESC/EACTS valve guideline says",
+  "src": "ESC/EACTS 2025 valve guideline section 16 (text only; class/level not extracted)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the Ozaki procedure?",
+  "a": "- All three cusps excised; each replaced with a **glutaraldehyde-treated autologous pericardial** neocusp\n- Each sized to its own sinus by **intercommissural distance**\n- Native annulus and root kept; no stent or sewing ring\n- Ozaki calls it **reconstruction** (name still argued)",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the pericardium prepared and the neocusp sized in the Ozaki procedure?",
+  "a": "- Anterior pericardium **≥7 × 8 cm**, cleared of fat, on a hole-plate\n- **0.6% glutaraldehyde 10 min**, then 3 × 6 min saline rinses\n- Sizer horns on the two commissures of each sinus; sizes **13–35 mm**\n- Template with commissural wings; larger cusps from thicker diaphragmatic pericardium\n- **Smooth serous surface faces the ventricle**",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "How are the Ozaki neocusps sewn in?",
+  "a": "- Running **4-0 polypropylene** from the **nadir**\n- Annular bites closer near nadir (**3 annular : 1 cusp**), evening to **1:1** towards commissures\n- Commissural wings fixed with pledgeted **U stitch** outside the aorta, buttressed with pericardium\n- Test coaptation with LV vent suction; TOE after clamp off",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "Who is suitable for the Ozaki procedure and who is not?",
+  "a": "- Anyone offered a bioprosthesis or unable to take OAC; feasible in **bicuspid** and **small annuli**; suits **AR** (no certified TAVI)\n- **Contraindications**: pericarditis, **previous chest RT**, **reoperation** (pericardium unusable)\n- Plan a bail-out replacement; heart team discussion",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "What were the outcomes in the Ozaki 2018 series?",
+  "a": "- **850** patients, mean follow-up 53.7 months\n- Freedom from death **85.9%**\n- Reoperation **4.2%** (0.4%/pt-yr), **13 of 15 for endocarditis**\n- Recurrent AR ≥moderate **7.3%**\n- Peak gradient ~15 mmHg at 8 years; pacemaker **0.25%**",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Krane and the UK series show for the Ozaki procedure?",
+  "a": "- **Krane 2020** (103): mean gradient **8.9 mmHg**, EOA **2.1 cm²**; larger EOA than virtual Trifecta; freedom from AR ≥II 92.1% at 24 months\n- **Benedetto UK 2021**: peak 16, mean 9 mmHg; endocarditis **5%**\n- Basel (35): mean gradient 6 mmHg, no pacemakers",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the limitations of the Ozaki procedure?",
+  "a": "- **Durability**: non-living tissue; no data beyond 10 years\n- **Endocarditis** main reason for reoperation (1–10%)\n- Cross-clamp ~**80 min** for isolated AVNeo\n- ViV TAVI experience little; long leaflets may risk **coronary obstruction**\n- Aspirin 6 months (Ozaki) or lifelong; kit costs almost a prosthesis\n- TriRec RCT vs Trifecta: no result yet",
+  "sec": "Ozaki aortic valve neocuspidisation (AVNeo): technique, sizing and outcomes",
+  "src": "Koechlin and Eckstein Curr Anesthesiol Rep 2021; Brenna CTSNet 2025; Tambrallimath CTSNet 2019",
+  "tag": "viva"
+ },
+ {
+  "q": "How do the Perceval and Intuity Elite designs differ?",
+  "a": "- **Perceval** (sutureless): bovine pericardial leaflets on **self-expanding nitinol** frame; held by **radial force**; 3 guiding sutures position only and are **removed**\n- **Intuity Elite** (rapid deployment): Perimount-platform valve with **balloon-expanded cloth-covered steel skirt** below annulus; 3 guiding sutures **tied**",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020; EJCTS 2016 consensus; Dokollari 2022; Lorusso PERSIST-AVR sub-study",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the aortotomy and decalcification done for a Perceval?",
+  "a": "- Cannulate ~2 cm higher; 2–3 cm between clamp and aortotomy\n- **Transverse aortotomy 1–2 cm above STJ** (≥3.5 cm above annulus); 4–5 cm takes XL\n- Convert: hockey-stick into NCS\n- Remove bulky calcium; **don't over-decalcify**; repair curtain with interrupted sutures",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the Perceval sized?",
+  "a": "- Start with **S**; transparent obturator passes into LV; white sits stable on annulus\n- Go up until white obturator needs firm pressure; **between sizes take the smaller**\n- Oversizing → folding, pinwheel coaptation, higher gradients\n- Borderline root: **STJ ÷ 1.3** = smallest allowable size",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020; EJCTS 2016 consensus; Dokollari 2022; Lorusso PERSIST-AVR sub-study",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the Perceval released and checked?",
+  "a": "- Guiding sutures one per sinus at 120°, **2–3 mm below hinge point**\n- Tilt holder (NC nadir lowest); release inflow then outflow\n- Check: even Mercedes star; annulus visible from above = **too low**; from ventricle = **too high**\n- **Balloon 4 atm, 30 s** with **warm saline** (cold reduces nitinol expansion); vent off\n- **Cut sutures, never tie**; TOE for PVL on bypass",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020; EJCTS 2016 consensus; Dokollari 2022; Lorusso PERSIST-AVR sub-study",
+  "tag": "technique"
+ },
+ {
+  "q": "How does the Yanagawa modification change Perceval implantation?",
+  "a": "- Guiding sutures at the **nadir** of each sinus\n- Pacemaker rate **28% → 0%** in that series\n- Bicuspid: recreate three nadirs 120° apart with a marked sizer\n- NCS is the commonest PVL site",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Dokollari Front Cardiovasc Med 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the key steps for implanting the Intuity Elite?",
+  "a": "- Aortotomy crosses STJ into NCS; if STJ ≤ annulus and can't extend, **don't use**\n- Size with Magna Ease sizers **at the annulus**, never through STJ\n- **Braided non-pledgeted** guiding sutures at 120° (pledgets create leaks)\n- Balloon to nominal pressure **10 s**; **never re-inflate**\n- Tie sutures **after deflation**; check gaps with a hook",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020; EJCTS 2016 consensus; Dokollari 2022; Lorusso PERSIST-AVR sub-study",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the 2016 expert consensus recommend for sutureless and rapid-deployment valves?",
+  "a": "- Proctoring before starting: **I, C**\n- Redo or fragile aorta: **IIa, C**\n- **Concomitant procedures and small annuli**: **IIa, B**\n- Usable annulus **19–27 mm**: I, C; **<19 mm: III**\n- Preop CT, TOE before bypass and at weaning: I, C",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "International Expert Consensus Panel, EJCTS 2016",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the contraindications to sutureless valves?",
+  "a": "- Annulus **<19 mm**\n- **Annuloaortic ectasia** with degenerative AR\n- **Bicuspid type 0**\n- **Endocarditis** with annular abscess/destruction\n- Observed:expected root ratio **≥1.3**, **nickel allergy**, aneurysm/dissection needing repair\n- Bicuspid types 1–2 in selected anatomy: IIa, C",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020; EJCTS 2016 consensus; Dokollari 2022; Lorusso PERSIST-AVR sub-study",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a sutureless valve combined with mitral surgery?",
+  "a": "**Remove the native aortic valve before the mitral procedure**, then implant the sutureless valve **after** the mitral repair or replacement.",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Glauber Ann Cardiothorac Surg 2020; EJCTS 2016 consensus; Dokollari 2022; Lorusso PERSIST-AVR sub-study",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the PERSIST-AVR pacemaker sub-study show?",
+  "a": "- Early PPM **10.4% vs 3.1%**; discharge to 1 year 2.3% vs 1.4% (NS)\n- By size: S 4.9%, M 6.8%, L 7.3%, **XL 21.6%**\n- Predictors: **size XL** and pre-existing conduction disease\n- Main indication: complete heart block\n- Perceval PLUS: less collar below annulus",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Lorusso EJCTS 2021 (accepted manuscript)",
+  "tag": "trial"
+ },
+ {
+  "q": "What other Perceval outcomes are reported?",
+  "a": "- Bypass **71 vs 88 min**; clamp **48.5 vs 65.2 min**\n- Platelet fall **46% vs 32%**, usually untreated\n- 5 years (Shrestha): SVD **0%**, explant 1.5%, major PVL 1%\n- Frame may ease later ViV TAVI\n- Pooled isolated AVR: bypass 56.7, clamp 46.5 min",
+  "sec": "Sutureless and rapid-deployment AVR: implantation steps and evidence",
+  "src": "Dokollari Front Cardiovasc Med 2022",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the difference between a Commando and a Hemi-Commando procedure?",
+  "a": "- **Commando**: **both valves replaced**; intervalvular fibrous body excised and rebuilt with pericardium or Dacron (Leipzig \"**UFO**\")\n- **Hemi-Commando**: posterior mitral leaflet not infected and at least AML free edge salvageable: curtain rebuilt, **native mitral valve preserved**\n- Vojacek: **aortic homograft with donor AML attached**",
+  "sec": "Hemi-Commando: rebuilding the aortomitral curtain while keeping the mitral valve",
+  "src": "Vojacek Ann Cardiothorac Surg 2019; Tohme CTSNet 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the steps of the Hemi-Commando (Vojacek).",
+  "a": "- Sternotomy (peripheral cannulation if redo); bicaval; Custodiol\n- Transect aorta above STJ, remove valve, mobilise buttons\n- **Radical debridement** of abscess, curtain, aortic wall, LA roof; reach mitral via **biatrial transseptal** incision into LA roof\n- Interrupted sutures **trigone to trigone**; sew homograft AML to patient's leaflet edge (running 5-0)\n- Close LA roof with homograft atrial rim; reimplant buttons",
+  "sec": "Hemi-Commando: rebuilding the aortomitral curtain while keeping the mitral valve",
+  "src": "Vojacek Ann Cardiothorac Surg 2019; Tohme CTSNet 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of the Commando/Hemi-Commando?",
+  "a": "- Rare; no long-term data\n- Cleveland Clinic (37, 2010–17): in-hospital mortality **8%**; survival **91% at 1 year**, **82% at 3 years**\n- Case report: bypass 250, clamp 185 min; dialysis; home at 2.5 months",
+  "sec": "Hemi-Commando: rebuilding the aortomitral curtain while keeping the mitral valve",
+  "src": "Vojacek Ann Cardiothorac Surg 2019; Tohme CTSNet 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How do bovine pericardial and porcine bioprostheses compare for AVR?",
+  "a": "- **Bovine pericardial**: better haemodynamics and complication profile; mortality, function, durability **comparable**\n- Chambers 2008: gradient **17 vs 11 mmHg**, EOA 1.28 vs 1.47 (porcine v bovine)\n- Dalmau 2011: 16.8 vs 9.6 mmHg; more mass regression with bovine",
+  "sec": "ICVTS best evidence topics: aortic valve surgery and prosthesis choice",
+  "src": "Yap et al ICVTS 2013 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do valve-in-valve and redo AVR compare for a degenerated aortic bioprosthesis (ICVTS 2015)?",
+  "a": "- Complementary; ViV for selected **high-risk**\n- Redo AVR mortality **2.3–15.5%**\n- ViV registry (Dvir 2014, 459): 30-day mortality **7.6%**, stroke 1.7%, PPM 8.3%, 1-year survival 83.2%\n- Wilbring matched: 30-day 9.4% ViV vs 5.7% redo; re-thoracotomy 1.9% vs 16.9%",
+  "sec": "ICVTS best evidence topics: aortic valve surgery and prosthesis choice",
+  "src": "Tourmousoglou et al ICVTS 2015 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "In young patients with severe AR, is repair or bioprosthetic replacement the better operation?",
+  "a": "- Repair a **viable alternative** for young patients avoiding warfarin\n- Freedom from reoperation **86–94% at 5 years**, 83–93% at 8\n- Davierwala matched: reoperation-free 91% vs 94%; freedom from mod/severe AR **79% vs 94%**\n- Ross: autograft reoperation-free 81–84% at 10 years",
+  "sec": "ICVTS best evidence topics: aortic valve surgery and prosthesis choice",
+  "src": "Tourmousoglou et al ICVTS 2014 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the evidence say about valve choice in a dialysis patient?",
+  "a": "- **Not enough evidence**; choose on age, activity, preference\n- Survival poor either way: Herzog (5,858) 2-year **39.7%** both; 10-year 18.1%\n- Bleeding/stroke commoner with mechanical (50% vs 8.3%)\n- Early tissue valve calcification **not shown**: consider a bioprosthesis",
+  "sec": "ICVTS best evidence topics: aortic valve surgery and prosthesis choice",
+  "src": "Pai et al ICVTS 2012 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What happens to moderate functional MR after AVR alone for aortic stenosis?",
+  "a": "- Moderate or less without predictors: **AVR alone**; moderate-severe or severe: add mitral procedure\n- MR improved **45–95%**, unchanged 19–38%, worse 1–14%\n- Predictors of worsening: **persistent AF, large LA, raised LV mass index, PH, peak aortic gradient <60 mmHg**",
+  "sec": "ICVTS best evidence topics: aortic valve surgery and prosthesis choice",
+  "src": "Kowalówka et al ICVTS 2016 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did PARTNER 3 show at seven years?",
+  "a": "- 1,000 low-risk, mean age 73\n- Death, stroke or readmission **34.6% vs 37.2%** (HR 0.87, NS); win ratio 1.04\n- Death **19.5% vs 16.8%** (NS); stroke 8.5% vs 8.1%\n- More mild+ PVL and slightly higher gradients after TAVI (13.1 vs 12.1 mmHg)",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "PARTNER 3 7-year (NEJM 2025, abstract checked); Evolut LR JACC 2026; EACTS 2026 reports (not peer reviewed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the PARTNER 3 seven-year durability analysis show?",
+  "a": "- Stage 2/3 SVD dysfunction **7.3% vs 7.6%**\n- From **leaflet thrombosis 5.2% vs 0.9%** (p<0.001), mostly subclinical\n- BVF 6.9% vs 7.5%\n- Reintervention **6.0% vs 5.5%**; 30-day death after reintervention 0% vs 4.4%",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "Ternacle JAMA Cardiol 2026 (abstract checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Evolut Low Risk show at six and seven years?",
+  "a": "- 1,414 (730 TAVI, 684 SAVR)\n- Death or disabling stroke **23.3% vs 20.4%** (NS)\n- Reintervention **5.5% vs 3.3%** at 6 years; **9.8% vs 6.0%** at 7 years (sHR **1.68**, p=0.02)\n- Mostly for **regurgitation of the TAVI valve** (5.6% vs 1.6%)",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "PARTNER 3 7-year (NEJM 2025, abstract checked); Evolut LR JACC 2026; EACTS 2026 reports (not peer reviewed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the EACTS 2026 pooled time-dependent analysis of low-risk TAVI vs SAVR show?",
+  "a": "- PARTNER 3 + Evolut LR + NOTION (2,644): 7-year death **26.9% vs 23.7%**\n- Curves cross; HR by interval: 0–1 yr **0.61**; 1–3 **0.84**; 3–5 **1.05**; **5–7 yr 1.64** (only significant)\n- **49%** of TAVI deaths in years 5–7\n- Without Evolut LR: HR 1.39, NS",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "Heuts, EACTS 2026 (TCTMD report; not peer reviewed)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Dutch registry re-examination of DEDICATE show?",
+  "a": "- 3,389 Dutch SAVR patients meeting DEDICATE criteria\n- Trial SAVR vs registry SAVR: stroke HR **2.96**; death or stroke HR 1.63\n- Trial surgical patients had ~**3×** the stroke rate\n- Reweighting shrank TAVI's mortality gain **3.8% → 2.1%**",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "Veen, EACTS 2026 (TCTMD report)",
+  "tag": "trial"
+ },
+ {
+  "q": "What points does the 2026 surgical viewpoint (Eur Heart J) make on TAVI vs SAVR?",
+  "a": "- RCT follow-up stops at ~7 years; many 70-year-olds live >15\n- TAVI explant ~**17%** mortality; SAVR after TAVI ~**74%** higher mortality than redo SAVR\n- Coronary access impossible in up to **a third** after TAVI\n- Root enlargement leaves room for ViV\n- Default TAVI from 70 \"**cannot be considered definitively established**\"",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "Dayan, Kaul, Shah Eur Heart J 2026 (endorsed by 9 societies incl SCTS)",
+  "tag": "viva"
+ },
+ {
+  "q": "What do the 7-year low-risk TAVI data change for the viva?",
+  "a": "- No overall difference in hard endpoints, but **after year 5 direction favours surgery**\n- More reintervention after self-expanding TAVI; more leaflet thrombosis after balloon-expandable\n- ESC 70 threshold rests partly on DEDICATE, whose surgical arm looks unrepresentative\n- Fit early-70s, long life expectancy, small annulus or bicuspid: **SAVR (± enlargement)**; decision on **life expectancy, not age**",
+  "sec": "Low-risk TAVI against surgery at six to seven years: PARTNER 3, Evolut Low Risk, the EACTS 2026 pooled analysis and the DEDICATE registry check",
+  "src": "PARTNER 3 7-year (NEJM 2025, abstract checked); Evolut LR JACC 2026; EACTS 2026 reports (not peer reviewed)",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the TAVI PCI trial (ESC 2026) show?",
+  "a": "- **986**, severe AS + CAD suitable for both; mean age 82\n- TAVI then PCI vs PCI then TAVI, within 1–45 days\n- 1-year composite **22.2% vs 24.2%**: **non-inferior**\n- Bleeding **6.6% vs 9.7%**; coronary access after valve not a problem\n- When PCI needed at TAVI, **valve first is acceptable and bleeds less**",
+  "sec": "Aortic valve trials 2025 to 2026: TAVI PCI, RECOVERY at ten years, SEASON-AR and TAVI against surgery for regurgitation",
+  "src": "ESC 2026 press release/reports; AHA 2025 report; TCTMD; ACC summary (papers not opened)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RECOVERY show at ten years?",
+  "a": "- 145 Korean, mostly very severe asymptomatic AS: early SAVR vs conservative\n- Operative or CV death **2.7% vs 23.6%** (HR 0.10)\n- CV death **1.4% vs 18.8%**; all-cause **11.0% vs 25.0%**\n- HF admission **0% vs 19.4%**\n- **85%** of conservative arm had AVR (median ~2.9 years); no interaction by Vmax 5 m/s",
+  "sec": "Aortic valve trials 2025 to 2026: TAVI PCI, RECOVERY at ten years, SEASON-AR and TAVI against surgery for regurgitation",
+  "src": "AHA 2025 meeting report",
+  "tag": "trial"
+ },
+ {
+  "q": "What did SEASON-AR show?",
+  "a": "- 210 randomised, 18 Chinese centres: transfemoral TAVI (VitaFlow) + medical vs medical alone for **pure AR**\n- Excluded EF <30%, ascending **>45 mm**, perimeter >85 mm\n- Death, disabling stroke or HF readmission **8.3% vs 24.8%** (HR 0.31), driven by **HF readmission**\n- Bleeding 9.2% vs 0; **pacemaker 20.2% vs 2.0%**",
+  "sec": "Aortic valve trials 2025 to 2026: TAVI PCI, RECOVERY at ten years, SEASON-AR and TAVI against surgery for regurgitation",
+  "src": "Gao et al Circulation 2026 (TCTMD report)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do the first randomised TAVI-for-AR trials mean?",
+  "a": "- TAVR vs SAVR (168, intermediate/high risk): 1-year death 2.4% vs 1.2%, non-inferior\n- Support TAVI only in **selected high-risk** patients with suitable anatomy, at a **1-in-5 pacemaker** cost\n- SEASON-AR excluded aorta >45 mm: **surgery remains** for operable AR and AR with dilated aorta",
+  "sec": "Aortic valve trials 2025 to 2026: TAVI PCI, RECOVERY at ten years, SEASON-AR and TAVI against surgery for regurgitation",
+  "src": "ESC 2026 press release/reports; AHA 2025 report; TCTMD; ACC summary (papers not opened)",
+  "tag": "viva"
+ },
+ {
+  "q": "When should pre-emptive temporary MCS be considered in aortic valve disease?",
+  "a": "- Prosthetic thrombosis/severe stenosis + severe LV dysfunction, instability or shock: **pre-emptive VA-ECLS as bridge**, then emergency replacement once stable\n- TAVI with severely depressed function, unstable after: **pre-emptive VA-ECLS** in a timely way\n- Complex TAVI with PCI and/or low EF or shock: may be useful\n- MUST registry: prophylactic support lower mortality than rescue",
+  "sec": "Aortic valve surgery and TAVI under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "EACTS protected cardiac surgery consensus, Lorusso EJCTS 2026 (full text; no class/level)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should direct transition to tMCS at weaning be considered in valve surgery?",
+  "a": "Should be considered (IABP, mAFP, VA-ECLS, or VA-ECLS + mAFP) for:\n- Aortic/mitral surgery for severe regurgitation + CABG, **LVEF <30%**, unstable at weaning\n- **Acute endocarditis** with severe regurgitation, pulmonary oedema, LV dysfunction\n- **Redo** for prosthetic thrombosis/stenosis with severe dysfunction",
+  "sec": "Aortic valve surgery and TAVI under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "EACTS protected cardiac surgery consensus, Lorusso EJCTS 2026 (full text; no class/level)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which valve lesions contraindicate which temporary support devices?",
+  "a": "- **IABP**: contraindicated by **moderate–severe AR**\n- **Peripheral VA-ECLS**: contraindicated by **severe AR** (raised LV afterload)\n- **Left-sided microaxial pump**: contraindicated by **mechanical AV, severe AS, LV thrombus**\n- Microaxial pump can cross a **bioprosthesis** without damage",
+  "sec": "Aortic valve surgery and TAVI under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "EACTS protected cardiac surgery consensus, Lorusso EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What prosthesis should be chosen in a patient likely to need mechanical support?",
+  "a": "- **Bioprosthesis** with adequate unloading\n- Keeps a later **durable LVAD or microaxial pump** possible\n- Lessens stasis and valve thrombosis\n- Severe AS + unprotected left main + very low EF: especially high-risk TAVI, may need support after",
+  "sec": "Aortic valve surgery and TAVI under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "EACTS protected cardiac surgery consensus, Lorusso EJCTS 2026 (full text; no class/level)",
+  "tag": "decision"
+ },
+ {
+  "q": "What ESC 2025 pregnancy guideline recommendations apply to mechanical valves?",
+  "a": "- **Structured anticoagulation plan** before pregnancy or as soon as recognised: **I C** (new)\n- **DOACs not recommended**: **III C**\n- **LMWH without anti-Xa monitoring** not recommended: **III C**\n- **Caesarean** for VKA use shortly before or during labour: **I C**\n- Bioprosthesis rather than mechanical for young women contemplating pregnancy: **I B**",
+  "sec": "Valve disease and mechanical valves in the ESC 2025 pregnancy guideline, as read through a 2026 commentary",
+  "src": "Arbustini Eur Heart J Suppl 2026 commentary (full); Rec Table 19 checked v guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should native valve surgery be done in pregnancy, and what other ESC 2025 pregnancy rules apply?",
+  "a": "- Surgery only when **maternal mortality risk high** and other treatments failed: **IIa C** (new)\n- Routine induction before **39 weeks** not recommended in stable CVD: III C\n- Pregnancy Heart Team counselling for congenital, aortopathy, PAH: I C\n- ROPAC: valve disease **29%** of pregnancies with heart disease (ACHD 57%)",
+  "sec": "Valve disease and mechanical valves in the ESC 2025 pregnancy guideline, as read through a 2026 commentary",
+  "src": "Arbustini Eur Heart J Suppl 2026 commentary (full); Rec Table 19 checked v guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "A woman with a mechanical mitral valve tells you she is 6 weeks pregnant. What do you do?",
+  "a": "- **Structured anticoagulation plan at once** (I C)\n- **No DOAC** (III C)\n- **LMWH only with anti-Xa monitoring** (III C otherwise)\n- Pregnancy Heart Team plans delivery; **caesarean if still on VKA** near labour (I C)\n- 9 recommendations cover delivery on anticoagulants: plan the switch before labour",
+  "sec": "Valve disease and mechanical valves in the ESC 2025 pregnancy guideline, as read through a 2026 commentary",
+  "src": "Arbustini Eur Heart J Suppl 2026 commentary (full); Rec Table 19 checked v guideline",
+  "tag": "viva"
+ },
+ {
+  "q": "What is PEARS and where did it come from?",
+  "a": "- **Personalised external aortic root support**: custom-made soft macroporous mesh sleeve round root and ascending aorta to **stop further dilatation**; valve, sinuses, coronaries stay native\n- Idea: **Tal Golesworthy** (engineer with Marfan), 2000; Treasure; surgeon **John Pepper**; first patient May 2004 (Royal Brompton)\n- ExoVasc (Exstent); ~1,600 implanted (manufacturer)",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a PEARS sleeve made?",
+  "a": "- **ECG-gated CT** of root and ascending aorta\n- CAD model → **3D-printed former** (replica; marks coronary positions)\n- Knitted **polyethylene terephthalate**, **0.7 mm pores**\n- Sized from lumen (slight undersizing, e.g. 95%)\n- Made to order over weeks: **not for emergencies or dissection**",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the operative technique for isolated PEARS.",
+  "a": "- Sternotomy; perfusionist ready; usually **off pump**, heparin withheld\n- Low pressure: SBP **≤80** (Dutch 50–60), neuromonitoring\n- Free aorta beyond brachiocephalic; separate root from PA, RVOT, RA, LA\n- Dissect to aortoventricular junction; **free the left main fully** (most important step)\n- Asterisk-shaped coronary openings, tongue under each coronary; close seam without needle in aortic wall; TOE",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "technique"
+ },
+ {
+  "q": "Who is a candidate for PEARS?",
+  "a": "- Treasure 2014: **Marfan, root 40–45 mm**, little/no AR\n- Pepper 2020: root/ascending **40–50 mm**, asymptomatic, age ≥16, ≤mild AR\n- Dutch: heritable aortopathy ≤5 mm above threshold; bicuspid with good valve; neoaortic dilatation (not after truncus)\n- **Exclusions**: >mild or asymmetric AR, low/aberrant ostia, acute type A\n- Pre-emptive: shared decision",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the results of PEARS?",
+  "a": "- **Treasure 2014** (30 Marfan): no in-hospital death; 4.4-year follow-up, no aortic/valve events\n- **Pepper 2020** (117): 1 death (**left main injury** during dissection); 2 reoperations for AR (sinuses not fully covered)\n- **First 200**: perioperative mortality **0.5%**; AR abolished in 30 of 48\n- **Dutch 2025** (90): no deaths; sinus **44.6 → 38.6 mm**; AF 17%",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the complications of PEARS?",
+  "a": "- **Left main injury** during dissection (the early death)\n- **Coronary compression** at closure (reposition, release suture, vein graft)\n- **Incomplete coverage** → sinus dilatation and AR\n- AF, pericardial collection, **mesh infection** (Cutibacterium)\n- Dilatation beyond the sleeve\n- Histology: mesh incorporated into adventitia; media normal beneath",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "complication"
+ },
+ {
+  "q": "What do NICE and the 2024 European guidelines say about PEARS?",
+  "a": "- **NICE HTG623**: short-term evidence adequate, long-term limited: **special arrangements** for governance, consent, audit; MDT selection; specialist centres; registry encouraged\n- **ESC 2024** and **EACTS/STS 2024**: **no mention** of PEARS\n- EACTS/STS VSRR: IIa B tricuspid, IIb B bicuspid",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "NICE HTG623 (2022, migrated 2026); ESC 2024 and EACTS/STS 2024 (full text searched)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does PEARS compare with valve-sparing root replacement?",
+  "a": "- PEARS: stops growth, all native; usually **no bypass or clamp**; ~2–3 h; mortality **0.3–0.5%**; earlier, smaller diameters; can't handle >mild AR, emergencies, dissection, aberrant coronaries; cohort evidence only\n- VSRR: replaces sinuses, resuspends valve; bypass and clamp; 4–7 h; elective mortality 0.3–1.5%; at threshold; can repair valve\n- Viva: pre-emptive, off-pump; danger is the **left main**",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 1: PEARS in general",
+  "src": "Treasure Heart 2014; Pepper BJC 2020; Kougioumtzoglou JTCVS 2025; NICE HTG623 (manufacturer data labelled)",
+  "tag": "viva"
+ },
+ {
+  "q": "Why support the pulmonary autograft in a Ross?",
+  "a": "- PA wall exposed to aortic pressure\n- Up to **60%** of 1-year dilatation present before discharge\n- Diameter **>40 mm** in up to **50%** at 12 years; up to **24%** reoperation for non-structural failure by 15 years\n- Risk factors: **isolated AR, large annulus, mismatch**, pre-existing dilatation, young, male, post-op hypertension\n- ≥9 autograft dissections (all bicuspid with AR)",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Van Hoof Front Cardiovasc Med 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is the Ross-PEARS performed?",
+  "a": "- CT of **pulmonary trunk**; former replicates the autograft\n- Free-standing root Ross as usual\n- Dutch: autograft in sleeve, sutured at base (fixes commissures); single proximal suture line; buttons through openings; native ascending drawn into sleeve\n- Reduction aortoplasty for mismatch (**44%** London)\n- **Cover the whole autograft** (pseudoaneurysm at uncovered spot)",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Redondo and Austin 2024 (abstract); Kougioumtzoglou JTCVS 2025; Van Hoof 2022; Vanderveken (sheep)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the published results of Ross-PEARS?",
+  "a": "- **Redondo and Austin 2024** (50, age 29.8, 72% bicuspid): bypass 201, clamp 151 min; no deaths; 2 later AVR; dimensions stable at 16.9 months\n- **Dutch 2025** (21): reoperation for **RCA compression**; one pseudoaneurysm\n- Manufacturer (76): 1 perioperative death\n- **No randomised or matched comparison**",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Redondo and Austin 2024 (abstract); Kougioumtzoglou JTCVS 2025; Van Hoof 2022; Vanderveken (sheep)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does PEARS compare with other ways of supporting the Ross autograft?",
+  "a": "- **Tailored free root** (annular ring, STJ): consensus-endorsed; sinuses unsupported\n- **Autologous inclusion**: de Kerchove freedom from dilatation >40 mm **80% vs 57%**\n- **Dacron inclusion**: Skillington 93% at 15 years; Starnes bicuspid failure 5% vs 35%; stiffness concerns\n- **PEARS**: <2 years follow-up; coronary compression; gaps\n- EACTS 2026 consensus endorses inclusion and tailored support, **not mesh**",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Redondo and Austin 2024 (abstract); Kougioumtzoglou JTCVS 2025; Van Hoof 2022; Vanderveken (sheep)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the controversies around Ross-PEARS?",
+  "a": "- **Children**: permanent sleeve can't grow; no growth data; absorbable support explored\n- No RCT or long-term data; manufacturer forms; proctor travel reimbursed\n- **Biology**: sheep: mesh incorporated but **media thinned 42–53%** (stress-shielding)\n- **RCA compression** recurring early complication",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Redondo and Austin 2024 (abstract); Kougioumtzoglou JTCVS 2025; Van Hoof 2022; Vanderveken (sheep)",
+  "tag": "viva"
+ },
+ {
+  "q": "What counts as a \"low dose\" VKA in the ESC 2025 pregnancy guideline?",
+  "a": "- **Warfarin ≤5 mg/day**\n- Acenocoumarol ≤2 mg/day\n- Phenprocoumon ≤3 mg/day",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "number"
+ },
+ {
+  "q": "How is a mechanical valve anticoagulated in the first trimester (ESC 2025 pregnancy guideline)?",
+  "a": "- **Low VKA dose**: continue the VKA, or LMWH twice daily\n- **High VKA dose**: switch to **LMWH twice daily**, dose adjusted to peak anti-Xa, as soon after conception as possible and **until week 12**\n- Plan documented before pregnancy or once recognised (I C)",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a mechanical valve anticoagulated from week 13 to delivery and after (ESC 2025 pregnancy guideline)?",
+  "a": "- **From week 13**: shared decision; VKA for most (INR every 1–2 weeks); high dose: back to VKA or stay on LMWH\n- **Week 36** (or 2 weeks before planned delivery): stop VKA; therapeutic LMWH or IV UFH (I C)\n- LMWH → **IV UFH ≥36 h** before delivery; stop UFH **4–6 h** before; normal aPTT before regional block (I C)\n- After: heparin per Pregnancy Heart Team; **VKA not before 7–14 days** (I C)",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is anticoagulation monitored for a mechanical valve in pregnancy?",
+  "a": "- INR target as outside pregnancy; checked **weekly or at least every 2 weeks** (I C)\n- LMWH: peak anti-Xa 4–6 h after dose, **1.0–1.2 U/mL** in text but **0.8–1.2** in Table 11 (guideline inconsistent)\n- Anti-Xa at least weekly until in range, then every 2–4 weeks\n- UFH if no anti-Xa: aPTT ≥2× control\n- Low-dose aspirin at very high risk; echo once a trimester",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "number"
+ },
+ {
+  "q": "What does Recommendation Table 19 (prosthetic valves) of the ESC 2025 pregnancy guideline say?",
+  "a": "- **Bioprosthesis** rather than mechanical for a young woman contemplating pregnancy: **I B** (IIa C in 2018)\n- Valve choice and management with the Pregnancy Heart Team: I C\n- Anticoagulation plan before or on recognition: I C\n- Higher thrombotic risk: continue **VKA until week 36** in 2nd/3rd trimesters: **IIa C**\n- LMWH with anti-Xa in 2nd/3rd trimesters: IIb C\n- LMWH without anti-Xa: **III C**; DOACs: **III C**",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why does the VKA dose matter in pregnancy (ESC 2025 section 5.2.1)?",
+  "a": "- Embryopathy **0.6–12%** with first-trimester exposure; **0.45–0.9%** with low-dose warfarin; foetopathy 0.7–2%; no dose proven safe\n- Thromboembolism: **2.7% VKA, 5.8% UFH, 8.7% LMWH**\n- ROPAC III: uncomplicated live birth **54%** mechanical vs **79%** tissue valve\n- Valve thrombosis 9–24%; bleeding 20–30%; **mitral** mechanical valves highest risk",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "number"
+ },
+ {
+  "q": "Why is caesarean section indicated if labour starts on a VKA?",
+  "a": "- The **foetus stays anticoagulated for 8–10 days** after the mother stops a VKA\n- So labour on a VKA, or within **2 weeks** of stopping it, means **caesarean** (I C)",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is anticoagulation reversed for urgent delivery (ESC 2025 pregnancy guideline)?",
+  "a": "- **VKA**: four-factor PCC **25 U/kg** for INR 2–4, with vitamin K if needed; FFP alternative\n- **Heparin**: protamine if UFH within 4–6 h (or aPTT not normal) or therapeutic LMWH within 12 h\n- **1 mg per 100 U UFH**; 1 mg per 1 mg enoxaparin within 8 h, 0.5 mg per 1 mg after 8 h\n- Late bleeding common: mean **day 3.6** (ROPAC III)",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "drug"
+ },
+ {
+  "q": "How is mechanical valve thrombosis in pregnancy managed?",
+  "a": "- Suspect with gradient rise beyond the cardiac output rise, new HF, embolism, syncope, changed clicks\n- Imaging: TTE, TOE, fluoroscopy, CT\n- **Subacute non-obstructive**: optimise heparin or restore INR\n- **Thrombolysis** may be considered if not critically ill, surgery not immediately available, or **right-sided** valve\n- **Obstruction**: urgent intervention; if foetus viable, **caesarean before surgery**",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does Recommendation Table 18 (native valve disease) of the ESC 2025 pregnancy guideline say?",
+  "a": "- Symptomatic severe AS: intervene before pregnancy **I C**; asymptomatic severe AS: IIa C\n- MS with **MVA <1.5 cm²**: intervene before pregnancy **I C**\n- MS symptoms/PH in pregnancy: activity restriction + **beta-blocker** (± diuretic) I C\n- **PMC** in pregnancy for severe symptoms or sPAP >50 despite treatment: IIa C\n- Surgery in pregnancy only if mother's life at risk: IIa C\n- BAV or **TAVI** for refractory severe AS: IIb C",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the delivery recommendations for women with heart disease in the ESC 2025 pregnancy guideline?",
+  "a": "- **Vaginal delivery** for most: I B\n- Routine induction before 39 weeks in stable disease: III C\n- Therapeutic LMWH, lower risk: neuraxial block and delivery **24 h** after last dose: I C\n- Planned delivery ~39 weeks on LMWH: IIa C\n- Caesarean for severe MS, severe symptomatic AS, refractory HF\n- Antibiotic prophylaxis at delivery with prosthetic valve: IIb C (III C in 2018)",
+  "sec": "ESC 2025 pregnancy guideline, from the guideline itself: valve disease, mechanical valves and anticoagulation by trimester",
+  "src": "De Backer et al, 2025 ESC pregnancy guideline, Eur Heart J 2025 (full text; Table 11 and Fig 21 not read)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 62-year-old diabetic man has exertional breathlessness; AVA 0.8 cm², mean gradient 45 mmHg, EF 60%, normal coronaries, CT suitable for TAVI. What does the examiner want first?",
+  "a": "- Confirm diagnosis; look for associated **CAD, aortic aneurysm, mitral disease, subvalvular gradient** (myectomy)\n- History: angina, syncope, failure, fatigue; comorbidities for **STS**\n- Coronary angiography in nearly all (CTCA if low risk)\n- **TAVI-protocol CT** in any possible TAVI candidate: morphology, annulus, LVOT, coronary heights, sinuses",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "viva"
+ },
+ {
+  "q": "What echo criteria define severe AS, and how is low-flow AS assessed (TSRA ch. 39)?",
+  "a": "- Severe if any: **mean ≥40 mmHg**, **Vmax ≥4 m/s**, **AVA ≤1.0 cm²** (0.6 cm²/m²), **DI ≤0.25**\n- Peak gradient = 4v²\n- Low gradient, EF ≥50%: **SVi ≤35** confirms low flow\n- EF <50%: **dobutamine echo**; gradient rises with fixed AVA = true AS; AVA rise ≥0.3 cm² (or to 1.0) with flat gradient = **pseudo-AS**",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "classification"
+ },
+ {
+  "q": "How does TSRA ch. 39 frame the SAVR versus TAVI decision and valve choice?",
+  "a": "- Class I; choose on anatomy, age, life expectancy, preference\n- STS bands: **>15%** TAVI; **8–15%** TAVI better/non-inferior; intermediate and low non-inferior\n- TAVI: more pacemakers; SAVR: more bleeding, AF, readmission\n- At 62 think **lifetime**: tissue valve → redo or ViV in 8–15 years\n- **Mechanical under 60**, tissue over 70 (book 2020); avoid mismatch and stentless/externally mounted valves for later ViV",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the key operative steps of an AVR as given in TSRA ch. 39.",
+  "a": "- TOE (watch for VF on induction); palpate or epiaortic scan aorta\n- Aortic and two-stage venous cannulae; antegrade then retrograde ± RCA doses; vent\n- Aortotomy ~**1 cm above RCA**, oblique into NCS\n- Excise, remove **all annular calcium**, irrigate, size, check predicted **EOAi**\n- Pledgeted 2-0 mattress sutures; tie under **left ostium first**; see both ostia before last knot",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "technique"
+ },
+ {
+  "q": "How does TSRA ch. 39 handle the AS patient with coronary disease, or a bicuspid valve on CT?",
+  "a": "- Three-vessel CAD with proximal LAD: **CABG + SAVR** (SYNTAX >22)\n- 82, frail, STS 12%, two-vessel: staged **PCI then TAVI** (SYNTAX <33), or tissue SAVR + CABG\n- Sievers type 1 bicuspid, low risk: **surgery** (book 2020); aneurysm >4.5 cm favours surgery\n- Under 65: quote ~**57%** chance of second procedure, 18% third, 2% fourth (unreferenced)",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "viva"
+ },
+ {
+  "q": "How does TSRA ch. 39 manage AS on dialysis, moderate AS at CABG and asymptomatic severe AS?",
+  "a": "- **78 on dialysis**, EF 30%, small root: TAVI if anatomy allows; at intermediate risk **mechanical SAVR** (tissue calcifies early on dialysis), accepting moderate mismatch\n- **Moderate AS at CABG**, 70: IIa; replace if fit, calcified, progressing fast or under 70\n- **Asymptomatic** at 75: surveillance; exercise test; operate for low-gradient with EF <50% and reserve, Vmax >5 or mean >50, severe LVH, other surgery, rapid progression, heavy calcium",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "viva"
+ },
+ {
+  "q": "What do you do if the heart will not arrest, or distends after clamp release, during an AVR?",
+  "a": "- **Will not arrest**: check clamp and drainage; suspect **unrecognised AR**: open aorta, ostial plegia; ice; cool to ~30°C\n- **Distends after clamp off**: usually a leak (or mechanical valve washing jets in a fibrillating heart): lower flow, compress, **vent**, defibrillate, pace; then think hyperkalaemia or poor protection\n- Pre-clamp **RSPV vent** prevents both",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you handle a paravalvular leak or a Nicks incision injury to the mitral after AVR?",
+  "a": "- **Moderate PVL** on TOE: re-clamp and look; pledgeted stitch for a gap, or re-replace; leave a trivial leak in an 85-year-old\n- **Retained annular calcium** causes leaks\n- **Moderate MR after a Nicks** incision carried into the anterior leaflet: re-arrest, approach mitral via LA or transseptally, repair",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "complication"
+ },
+ {
+  "q": "Only a 19 mm valve fits in a man with BSA 2.2 (EOAi 0.59). What are the options and what are the mismatch thresholds?",
+  "a": "- Options: **stentless upsizing, annular enlargement, root replacement**, or best-EOA valve accepting mismatch\n- Good tissue and few comorbidities favour **enlargement**\n- Predicted EOAi **<0.85 moderate, <0.65 severe** mismatch: calculate **before tying**",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "decision"
+ },
+ {
+  "q": "Where does TSRA ch. 39 differ from ESC/EACTS 2025 on AS?",
+  "a": "- **SAVR vs TAVI**: chapter uses STS bands; ESC/EACTS 2025 uses age/anatomy: **TAVI ≥70** tricuspid suitable anatomy (I A); SAVR <70 low risk (I B)\n- **Asymptomatic**: chapter mean >50; ESC/EACTS mean ≥60 or Vmax >5 (IIa B), plus EF <55%, BNP, calcium; early intervention low-risk high-gradient IIa A\n- **LFLG low EF**: ESC/EACTS no longer requires flow reserve\n- **Bicuspid TAVI** IIb B at increased risk; tissue valve **>65** (chapter >70)",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 39, Brescia and Deeb; NICE NG208 via summarising tool",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the current UK (NICE NG208) position on SAVR versus TAVI?",
+  "a": "- **Current (checked 18 Dec 2026)**: NG208 still in force; offer **surgery** at low or intermediate risk where it is an option; **TAVI if surgery unsuitable**; TAVI cost-effective only at **high risk**; **no age threshold**; not extrapolated to bicuspid TAVI\n- NICE will update TAVI recs (no date); NHS England has a separate position\n- In a UK viva give NICE (risk-based) beside ESC/EACTS 2025 (age 70)\n- Book: choice by STS band",
+  "sec": "Viva case: severe aortic stenosis, SAVR or TAVI, and the small root (TSRA Clinical Scenarios ch. 39)",
+  "src": "NICE NG208 (2021) overview and rationale pages, via summarising tool; rec wording not seen",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 64-year-old man with severe AR, EF 45%, LVESD 50 mm, LVEDD 65 mm says he has no symptoms. What workup does the examiner expect?",
+  "a": "- Differential: other valve disease, CAD; aetiology (endocarditis, rheumatic, dissection, trauma, bicuspid); peripheral signs (collapsing pulse, Quincke, Duroziez)\n- Echo: severity, mechanism, cusps, LV size/function, root (bicuspid with normal root often repairable)\n- Coronary angiography if >40 or at risk\n- **CT** for aortopathy, clamp site, minimally invasive approach, **always before redo**; CMR if echo poor",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "viva"
+ },
+ {
+  "q": "What echo criteria define severe chronic AR (TSRA ch. 40)?",
+  "a": "- Jet **≥65% of LVOT** width\n- **Vena contracta >0.6 cm**\n- **Holodiastolic flow reversal** in abdominal aorta\n- **RVol ≥60 mL**, **RF ≥50%**, **EROA ≥0.3 cm²**\n- Angiographic 3+ to 4+; plus LV dilatation for chronic disease",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the indication for surgery in this asymptomatic patient with AR and EF 45%?",
+  "a": "- **Class I** (2014 AHA/ACC as quoted): symptoms, **EF <50%**, or other cardiac surgery\n- IIa: normal EF with **LVESD >50 mm**, or progressive AR at other surgery\n- IIb: **LVEDD >65 mm** at low risk\n- EF 45% gives Class I despite no symptoms; trend to lower LVESD cut-offs and strain",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "decision"
+ },
+ {
+  "q": "How does AR change cannulation and myocardial protection compared with AS?",
+  "a": "- AR risks **LV distension once the heart fibrillates**: don't cool until the aorta is free for clamping and **retrograde** is secured\n- Antegrade alone rarely arrests; vent (LV, PA or sucker across valve); **ostial plegia** after aortotomy\n- Oblique aortotomy into NCS allows enlargement; transect above STJ if replacing ascending; **transverse aortotomy keeping STJ** if planning repair",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "technique"
+ },
+ {
+  "q": "The heart ejects and distends just after bypass starts in a patient with AR. What do you do?",
+  "a": "- **Arrest now**: clamp, retrograde induction, vent via root vent or by opening the aorta, then **ostial** doses\n- Then retrograde every 15–20 min or alternating with ostial\n- If retrograde can't be placed: bicaval, clamp, vent, open aorta, ostial plegia; snare cavae, open RA, place retrograde under vision\n- **Coronary sinus perforation** (dark blood behind heart): ostial plegia throughout; patch the sinus",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the aortic valve repair menu for AR, and when is repair a poor choice (TSRA ch. 40)?",
+  "a": "- Right cusp prolapse in tricuspid valve: **replacement is the safe answer**\n- Menu: commissural figure-of-eight, commissuroplasty, free-edge plication/resection, annular resuspension, cusp tailoring or pericardial cusp, **reimplantation or remodelling** for annuloaortic ectasia, patch for perforation\n- Assess commissures, cusps, annulus, sinuses, STJ\n- **Calcified cusps** repair poorly; ~**10%** reoperation by 10 years",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "technique"
+ },
+ {
+  "q": "What intraoperative AR problems does TSRA ch. 40 list after valve replacement or mitral repair?",
+  "a": "- Fibrillation and dilatation during atrial cannulation: go on bypass, empty, shock; if AR prevents emptying: clamp, open aorta, sucker, ostial plegia\n- Aortotomy won't close over large prosthesis: **patch**\n- Severe **NCS paravalvular leak**: everting mattress from outside aorta into the cuff; elsewhere explant\n- New AR from left cusp after mitral repair: **annuloplasty stitch caught a cusp**; re-arrest, replace stitch",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "complication"
+ },
+ {
+  "q": "Where does TSRA ch. 40 differ from ESC/EACTS 2025 on AR?",
+  "a": "- LVESD >50 mm with normal EF: chapter **IIa**; ESC/EACTS 2025 **I B** (also LVESDi >25 mm/m² or EF ≤50%); adds IIb B group (LVESDi >22, LVESVi >45, EF ≤55%)\n- Severity RF: >50% echo, **>40% CMR**\n- Repair at experienced centres: **IIa B**\n- TAVI for AR: off-label in book; ESC/EACTS **IIb B** if ineligible for surgery (24% pacemaker)\n- Root/ascending ≥45 mm at AVR: IIa C, consistent",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 40, Kindzelski and Johnston; NICE HTG752 via summarising tool",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the current UK (NICE) position on TAVI for native aortic regurgitation?",
+  "a": "- **Current (checked 18 Dec 2026)**: NICE **HTG752** (IPG805, June 2025)\n- SAVR unsuitable or high risk: TAVI with **special arrangements** (governance, consent, audit)\n- SAVR suitable and not high risk: **research only**\n- Experienced MDT, specialist centres with surgical back-up, **UK TAVI registry**\n- Book (2020): off-label; 30-day mortality 10–13%",
+  "sec": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "src": "NICE HTG752 (2025, migrated 2026) via summarising tool; TSRA ch. 40 (2020)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 75-year-old with severe AS (AVA 0.7) and rheumatic MS (MVA 1.5, moderate MR, PAP 55) is NYHA III. What operation and why?",
+  "a": "- Severe symptomatic AS is a clear indication; moderate MS arguably too (NYHA III, PH)\n- Rheumatic mitral disease is **replaced**: **double valve replacement**\n- **Tissue valves at 75** (~85–90% free of SVD at 10–15 years); under 60 mechanical\n- Workup: ECG/monitoring for AF (add PVI/maze), echo/TOE, angiography, right heart catheter, CT if calcified aorta",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "viva"
+ },
+ {
+  "q": "When is the second valve treated or left in combined aortic and mitral disease (TSRA ch. 49)?",
+  "a": "- Severe MS with moderate AS: **still replace the aortic valve**\n- Moderate MS not contributing (normal PAP, little dyspnoea): may be left, especially at high risk\n- Severe MR, AVA ~0.9 but mean 28: suspect low-gradient AS or LVOT error; even moderate AS replaced at mitral surgery\n- 85 with severe AS + 2+ functional MR: **AVR only**\n- Moderate MR + severe AR: rarely replace mitral; moderate AR + severe MR: mitral only",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the operative sequence for a double valve replacement (TSRA ch. 49)?",
+  "a": "- Aortic + **bicaval** cannulation, retrograde; dissect Sondergaard's groove\n- Oblique aortotomy; **excise and debride the aortic valve first** (later debridement can cut mitral sutures)\n- Mitral via Sondergaard's groove or transseptal; **size both annuli together**\n- Chordal-sparing MVR; care at posteromedial commissure\n- Then aortic prosthesis; check both ostia; atrial and ventricular wires",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is heart block more common after double valve surgery, and what causes bradycardia off bypass?",
+  "a": "- Permanent pacing ~**5%** after single valve, ~**3×** after multiple valves\n- Causes: deep mitral bites near **A3 and posteromedial commissure**, aortic bites at the **membranous septum** (R–NC commissure), or oversized valves squeezing conduction tissue\n- Most recover; **wires in everyone**",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the circumflex and AV groove hazards in double valve replacement?",
+  "a": "- Hard to defibrillate + **lateral wall motion defect**: circumflex injury or kinking; re-heparinise, bypass, **vein graft to circumflex**\n- Blood welling up behind heart after a **33 mm mitral in a 60 kg man**: oversized valve; suspect **LV or AV groove rupture**\n- After mitral is in, avoid lifting the heart; bright red blood behind it means back on bypass before looking",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "complication"
+ },
+ {
+  "q": "What other double valve pitfalls does TSRA ch. 49 list?",
+  "a": "- **Don't oversize the mitral**: narrows the aortic annulus (mismatch) and can rupture the ventricle\n- New LVOT gradient after bioprosthetic DVR: **mitral strut in the outflow**: reorient or re-replace (mechanical removes the problem)\n- Arrest on induction with severe AS + MR: SVR falls; CPR, crash sternotomy, bypass\n- Right mini-thoracotomy DVR feasible at experienced centres",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "viva"
+ },
+ {
+  "q": "Where does TSRA ch. 49 differ from ESC/EACTS 2025 on multiple valve disease?",
+  "a": "- Second-valve rules agree with ESC/EACTS 2025: **SAVR for severe AS I C**, **moderate AS IIa C**; severe AR or MR at other valve surgery **I C**\n- Mixed mitral disease: ESC treats **MVA ≤1.5 cm²** as significant (isolated MS rules)\n- ESC warns continuity and PHT unreliable with coexisting lesions\n- Tissue valve age: ch. 49 >60, ch. 39 >70, ESC/EACTS **>65** aortic",
+  "sec": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "src": "TSRA Clinical Scenarios 2nd ed (2020) ch. 49, Abicht and McGee",
+  "tag": "guideline"
+ },
+ {
+  "q": "How common is combined valve surgery and what are its usual causes?",
+  "a": "- **15–20%** of valve operations; **80%** of these aortic + mitral\n- Usually rheumatic, degenerative or endocarditic\n- All patients seen by a multidisciplinary heart valve team",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "What is the pathophysiology of AS with secondary MR, and how does it differ from primary mitral disease?",
+  "a": "- LVOT obstruction → concentric LVH → reduced compliance → LV dilatation\n- **Rheumatic AS does not occur without mitral involvement**\n- Secondary MR: **thin, mobile leaflets**; may improve after AVR alone if valve structurally normal; advanced stages need annuloplasty/repair/replacement\n- **Thick leaflets, short chordae, poor mobility** = primary mitral disease",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "physiology"
+ },
+ {
+  "q": "What should double regurgitation (AR + MR) prompt, and how repairable is it?",
+  "a": "- Myxomatous degeneration commonest single cause of each\n- Search for **connective tissue disease** (Marfan, Ehlers–Danlos) and aortic pathology; **54%** of Marfan with aneurysm had MR (post-mortem)\n- Normal cusps, no annuloaortic ectasia: both may be repairable; commissural plication for central AI\n- Combined repair: good survival but **35% reoperation at 10 years**\n- Rheumatic double regurgitation: check LV function first",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "viva"
+ },
+ {
+  "q": "How does endocarditis involve both aortic and mitral valves?",
+  "a": "- **Aortic valve** commonest site (rheumatic, bicuspid, calcific AS predispose)\n- Mitral involvement by **fistula, abscess** or prolapsing infected aortic cusp (**\"kissing\" lesions**)\n- Seen as **anterior mitral leaflet pseudoaneurysm or perforation** (\"windsock\" lesions)",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What general rules guide timing in combined valve disease (TSRA ch. 64)?",
+  "a": "- Combined disease **presents earlier** than single-valve disease\n- Timing follows the **main problem valve**; add second if benefit outweighs extra risk\n- Mixed disease: follow guidelines for the **predominant lesion**; ambiguous symptoms: biomarkers or invasive haemodynamics\n- **Mixed moderate AS/AR with EF <50%**: SAVR Class I",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the AS severity grades in TSRA ch. 64, Table 64-1?",
+  "a": "- Mild: AVA >1.5, mean <25, Vmax <3.0\n- Moderate: **1.0–1.5 cm², 25–40 mmHg, 3.0–4.0 m/s**\n- Severe: **<1.0 cm², >40 mmHg, >4.0 m/s**\n- D1 symptomatic; **D2 EF <50%**; **D3 EF ≥50% with SVI <35 mL/m²**\n- Very severe: **AVA <0.6**, Vmax ≥5.0\n(≥ symbols missing in source PDF)",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the severity grades for AR and MR in TSRA ch. 64 (Tables 64-2 and 64-3)?",
+  "a": "- **Severe AR**: jet >65% LVOT, VC >0.6 cm, RVol ≥60 mL, RF ≥50%, ERO ≥0.3 cm²\n- Moderate AR: 25–65%, 0.3–0.6 cm, 30–59 mL\n- **Severe MR**: VC ≥0.7 cm, RVol >60 mL, RF ≥50%, **EROA ≥0.4 cm²**, angio 3–4+\n- Moderate MR: VC 0.3–0.7, EROA 0.2–0.4\n(≥ symbols missing in source PDF)",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the technical principles of combined aortic and mitral surgery (TSRA ch. 64)?",
+  "a": "- Rheumatic repairs less durable; degenerative MR + calcific AS can be repaired well\n- Usually **same prosthesis type** in both positions\n- **Preserve the fibrous skeleton and central fibrous body**; oversized mechanical valves distort the aortomitral curtain\n- Venous strategy follows mitral access (**transseptal via RA** often best in large hearts)\n- Plegia: antegrade for AS; retrograde or ostial with AI; extra for severe LVH",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the operative sequence for combined aortic and mitral surgery, and why?",
+  "a": "- Aortotomy; inspect, debride and size aortic valve\n- **Plan annular enlargement now**: impossible once the mitral prosthesis is in; aortic annulus often sizes smaller after mitral surgery\n- **Mitral before aortic** (risk of AV dissociation); minimise lifting the heart afterwards\n- Test mitral; close septum or atriotomy; LAA occlusion if AF\n- Re-size and implant aortic prosthesis; TEE",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of combined aortic and mitral valve surgery?",
+  "a": "- Operative mortality now ~**6%** (historically ~double single valve)\n- Survival up to **88% at 5 years, 81% at 10**\n- Risk factors: NYHA class, age, CAD, PH, diabetes, AS; **CABG adds mortality**\n- Bioprostheses fail earlier in **mitral** than aortic position\n- Two mechanical vs two biological: similar thromboembolism; mechanical more bleeding, less reoperation\n- TTE at 5 and 10 years, then annually",
+  "sec": "Combined aortic and mitral valve disease (TSRA)",
+  "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
+  "tag": "number"
+ },
+ {
+  "q": "What are the causes of chronic and acute AR (ESC/EACTS 2025)?",
+  "a": "- **Chronic**: cusp disease and/or root/ascending dilatation; degenerative in high-income, rheumatic in low/middle-income countries\n- **Acute**: usually **endocarditis** or **dissection** into the root\n- Chronic pure severe AR commoner in men; **BAV and aortic dilatation in >50%**",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 criteria for severe AR?",
+  "a": "- Qualitative: abnormal morphology, flail cusp, large coaptation defect\n- Semi-quantitative: **VC >6 mm**, **PHT <200 ms**, central jet **≥65% LVOT**, holodiastolic reversal in descending aorta (EDV **≥20 cm/s**)\n- Echo: **EROA ≥30 mm²**, **RVol ≥60 mL**, **RF >50%**\n- **CMR: RF >40%**\n- High BP can overestimate RVol",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the role of medical therapy in chronic AR (ESC/EACTS 2025)?",
+  "a": "- **ACE inhibitors or dihydropyridine CCBs** may improve symptoms when surgery not feasible\n- They **do not delay surgery** in asymptomatic moderate/severe AR: not recommended for that\n- **Beta-blockers** lengthen diastole and increase RVol: caution; post-op can combine with ACEi/ARB",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "drug"
+ },
+ {
+  "q": "When is surgery indicated in severe AR (ESC/EACTS 2025 Recommendation Table 3)?",
+  "a": "- Symptomatic, regardless of LV function: **I B**\n- Asymptomatic with **LVESD >50 mm** or **LVESDi >25 mm/m²** (esp. BSA <1.68) or **LVEF ≤50%**: **I B**\n- At CABG or ascending aortic surgery: **I C**\n- Asymptomatic, low risk, **LVESDi >22** or **LVESVi >45 mL/m²** or **LVEF ≤55%**: **IIb B**\n- LVEDD >65 mm with progression: text only; exercise test when feasible",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about repair, valve-sparing root replacement, Ross and TAVI in AR?",
+  "a": "- **AV repair** in selected patients at experienced centres: **IIa B**\n- **VSARR** in young with root dilatation at experienced centres: **I B**; superior to Bentall for long-term mortality and morbidity with similar reoperation\n- **Ross**: good alternative in well-selected young patients\n- **TAVI** for symptomatic AR ineligible for surgery, suitable anatomy: **IIb B (new)**; dedicated devices **24% pacemaker**; non-dedicated: second valve ~10%",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the aortic diameter thresholds for surgery in the ESC/EACTS 2025 AR section?",
+  "a": "- Root or ascending aneurysm, all: **≥55 mm**\n- Additional risk factors, low risk, experienced centre: **50 mm** may be considered\n- Concomitant at AV surgery: **≥45 mm**, IIa C (clearest in BAV)\n- **Root** dilatation (Marfan) worse prognosis than isolated ascending",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "number"
+ },
+ {
+  "q": "What changed for AR from the 2021 to the 2025 ESC/EACTS guidelines?",
+  "a": "- **Current (2025)**: AV repair **IIa B**; low-risk asymptomatic indication **LVESDi >22 or LVESVi >45 (IIb B)**; TAVI for inoperable AR IIb B (new)\n- **2021**: AV repair IIb C; low-risk asymptomatic **LVESDi >20 mm/m² (IIb C)**",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should AR patients be followed up (ESC/EACTS 2025)?",
+  "a": "- Asymptomatic severe AR: **yearly**\n- Near thresholds or progressing: **3–6 months** (CMR useful)\n- Moderate AR: yearly clinical, **echo every 2 years**\n- Aorta >45 mm: TTE at 6 months, then yearly; increase **>3 mm** → validate with CT or CMR\n- Marfan after repair: lifelong expert-centre follow-up",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What special-population points does ESC/EACTS 2025 make about AR?",
+  "a": "- Moderate AR at CABG or MV surgery: **Heart Team decision**; progression may be very slow\n- Sport: restrictive (esp. isometric) in connective tissue disease\n- Screen first-degree relatives: BAV → aortic dilatation in ~**10%** of relatives",
+  "sec": "Aortic regurgitation: 2025 ESC/EACTS valvular heart disease guidelines",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 7 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the AS categories by gradient, AVA, flow and LVEF in ESC/EACTS 2025?",
+  "a": "- **High-gradient**: mean ≥40, Vmax ≥4.0, AVA ≤1 cm² (≤0.6/m²): severe regardless\n- **LFLG reduced EF**: <40, ≤1, **SVi ≤35**, EF <50%\n- **LFLG preserved EF**: <40, ≤1, SVi ≤35, EF ≥50%\n- **Normal-flow low-gradient**: SVi >35, usually **moderate**\n- **Discordant high-gradient** (AVA >1): severe unless reversible high flow (anaemia, thyroid, AV fistula)",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is low-flow low-gradient AS with reduced LVEF confirmed (ESC/EACTS 2025)?",
+  "a": "- Exclude measurement error first\n- **Dobutamine stress echo**: flow reserve = **≥20% rise in SV**; true severe if AVA stays ≤1 cm²; pseudo-severe if AVA rises >1 cm²; SV rise 10–20%: projected AVA\n- **CT calcium score** complementary\n- Equivocal: integrated assessment; CT/MRI planimetry cut-off **1.2 cm²**",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What CT aortic valve calcium scores indicate severe AS?",
+  "a": "- Severe likely (~85% sens/spec): **men >2000 AU, women >1200 AU**\n- Very specific: **men >3000, women >1600**\n- Unlikely: **men <1600, women <800**\n- Caution: **BAV, amyloid, fibrotic stenosis** (rheumatic, radiation)",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "number"
+ },
+ {
+  "q": "What other diagnostic and prognostic tests does ESC/EACTS 2025 list for AS?",
+  "a": "- **DI <0.25**: severe highly likely\n- **GLS −15%** threshold for higher risk\n- Exercise testing recommended in asymptomatic severe AS: BP fall **>20 mmHg**; CPET\n- CMR scar/fibrosis predicts events\n- **ATTR amyloid** may coexist: immunofixation, free light chains, diphosphonate scintigraphy; usually benefit from intervention\n- LV catheterisation only if non-invasive tests inconclusive",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the role of CT in TAVI planning and of medical therapy in AS (ESC/EACTS 2025)?",
+  "a": "- **CCT preferred**: annulus, root/ascending, valve and LVOT calcium, **coronary ostial height**, projections, vascular access\n- TOE or CMR if CCT hard or contraindicated\n- **No drug alters natural history** (statins ineffective)\n- Treat hypertension (RAS blockers); medical therapy must **not delay** intervention",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is symptomatic severe AS managed by flow category (ESC/EACTS 2025 text)?",
+  "a": "- Intervene early if life expectancy **>1 year**\n- **LFLG reduced EF**: intervene once confirmed (CT calcium or stress echo); lack of flow reserve raises mortality but TAVI and SAVR still improve EF and outcomes\n- **LFLG preserved EF**: intervention beats medical therapy\n- **Normal-flow low-gradient**: like moderate AS; surveillance",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What proportion of severe AS is asymptomatic and what features favour early intervention?",
+  "a": "- Up to **40%** asymptomatic at diagnosis; exercise testing unmasks symptoms in **~1/3**\n- Favour early intervention: very high Vmax, raised natriuretic peptides, severe calcification, rapid Vmax progression, **LVEF <55%**\n- Limited resources or long waiting lists also favour it",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "number"
+ },
+ {
+  "q": "What did the trials of early intervention for asymptomatic severe AS show (ESC/EACTS 2025)?",
+  "a": "- **EARLY TAVR** (901): 50% reduction in composite, driven by 26.2% surveillance conversion in 6 months; no difference in death or stroke\n- **EVoLVeD** (224, CMR LGE): no reduction; underpowered\n- **RECOVERY** (145): lower all-cause death (6.2 years)\n- **AVATAR** (157): lower composite\n- **Meta-analysis**: fewer HF admissions and strokes, **no mortality reduction**\n- RECOVERY/AVATAR young (64, 67), mostly very severe",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "When is moderate AS treated (ESC/EACTS 2025)?",
+  "a": "- Surgery only at **CABG, ascending aortic or other valve surgery**\n- Moderate AS + HFrEF: worse outcomes, causality unknown\n- Trial of 178 (TAVI vs surveillance, stopped early): **no difference in hard endpoints**; KCCQ better with TAVI (12.8 vs 3.2)",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise the ESC/EACTS 2025 Figure 7 algorithm for severe AS.",
+  "a": "- Symptoms or **LVEF <50%** → Heart Team (I)\n- Asymptomatic, EF ≥50% with high-gradient AS, or calcification + progression ≥0.3 m/s/yr, BNP >3×, EF <55%, or BP fall >20 on exercise → intervene if low risk (**IIa**)\n- Otherwise **close active surveillance** at least every 6 months\n- **<70 low risk → SAVR**; **≥70 tricuspid suitable → TAVI**; rest → either (all I)",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How common is AS and what are its causes (ESC/EACTS 2025)?",
+  "a": "- **Commonest primary valve lesion** referred for intervention in Europe/North America; underdiagnosed and undertreated\n- **Degenerative calcific** dominates in developed countries\n- **BAV** degenerates earlier, dominates in younger patients, often with root/ascending dilatation\n- **Rheumatic** common in low/middle-income countries, usually with MV disease",
+  "sec": "Aortic stenosis part 1: evaluation and indications (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 recommendations for symptomatic severe AS?",
+  "a": "- High-gradient (mean ≥40, Vmax ≥4, AVA ≤1.0): **I B**\n- **LFLG reduced EF** (<50%), confirmed severe: **I B** (flow reserve no longer required)\n- **LFLG normal EF** (≥50%), confirmed severe: **IIa B**",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 recommendations for asymptomatic severe AS?",
+  "a": "- **LVEF <50%** without other cause: **I B**\n- High-gradient, EF ≥50%, normal exercise test, **low risk**: intervention as alternative to surveillance **IIa A (new)**\n- Low risk plus: **mean ≥60 or Vmax >5.0**, severe calcification + progression ≥0.3 m/s/yr, **BNP >3×**, or **EF <55%**: **IIa B**\n- Sustained **BP fall >20 mmHg** on exercise: **IIa C**",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 recommendations on the mode of AS intervention?",
+  "a": "- Heart Valve Centres with on-site surgery and Heart Team: **I C**; mode by Heart Team incl. lifetime management: I C\n- **TAVI ≥70 years**, **tricuspid** valve, suitable anatomy: **I A**\n- **SAVR <70** with low risk (STS and EuroSCORE II **<4%**): **I B**\n- SAVR or TAVI for remaining BHV candidates: **I B**\n- Non-transfemoral TAVI if unsuitable for surgery and TF: **IIa B**\n- **BAV TAVI** at increased risk: **IIb B (new)**; BAV as bridge: IIb C",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed for AS from the 2021 to the 2025 ESC/EACTS guidelines?",
+  "a": "- **Current (2025)**: TAVI **≥70** with tricuspid valve (I A); SAVR **<70** low risk (I B); non-TF TAVI **IIa B**; LFLG reduced EF **no flow reserve needed**; LFLG preserved EF **IIa B**; asymptomatic **EF <50% I B**, EF <55% in IIa list\n- **2021**: TAVI **≥75** or STS/EuroSCORE II >8%; SAVR <75 and risk <4%; non-TF IIb C; LFLG preserved IIa C; asymptomatic EF <55% IIa",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should AVR be done at CABG or ascending aortic surgery (ESC/EACTS 2025 Table 5)?",
+  "a": "- **Severe AS** (symptomatic or not): **I C**\n- **Moderate AS** (AVA 1.0–1.5 cm² or mean 25–40 mmHg, normal flow): **IIa C**",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 guide aortic prosthesis choice by age?",
+  "a": "- **Mechanical <60**, **bioprosthesis >65** (aortic)\n- Figure 8 bands: **Ross** young (technical complexity); mechanical to ~60 (OAC risks); bioprosthesis SAVR/TAVI from ~70 (durability)\n- BHV durability falls with younger age\n- **Ross**: excellent survival at expert centres; ~**15% reintervention within 15 years**\n- Balloon valvuloplasty: rare bridge only",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the ESC/EACTS 2025 evidence summary say about TAVI versus SAVR?",
+  "a": "- **Inoperable**: TAVI beats medical therapy, **NNT 5** at 1 year\n- High/intermediate/low risk: non-inferior at 4–10 years; trials mostly male, excluded LFLG, BAV, complex CAD\n- **DEDICATE**: death or stroke 1 year **5.4% vs 10.0%** (HR 0.53); death 2.6% vs 6.2%\n- TAVI: more vascular complications, PVL, **pacemakers**; SAVR: more bleeding, AKI, AF\n- Durability comparable to 10 years (with caveats)",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "How does ESC/EACTS 2025 handle concomitant CAD in AS?",
+  "a": "- **Non-complex CAD**: CABG or PCI\n- **Complex CAD** favours **CABG** (with SAVR)\n- **TCW trial**: FFR-guided PCI + TAVI fewer deaths and major bleeds than SAVR + CABG at 12 months, but stopped early, small, few complex CAD",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What factors favour SAVR or TAVI (ESC/EACTS 2025 Figure 9)?",
+  "a": "- **SAVR**: age <70; hostile annulus/LVOT calcium; **BAV**; annulus outside TAVI sizing; **coronary obstruction risk**; other valve disease; complex CAD; root/ascending aneurysm; septal hypertrophy needing myectomy\n- **TAVI**: ≥70; **transfemoral access**; **porcelain aorta**; intact grafts; chest deformity; comorbidity; frailty; **chest radiation**\n- LV thrombus and endocarditis: relative contraindications to TAVI",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of access route and minimally invasive SAVR in ESC/EACTS 2025?",
+  "a": "- TAVI benefits largely confined to **transfemoral** access\n- Iliofemoral disease precluding TF: **SAVR preferred**\n- Non-TF (transaxillary, transcarotid, transcaval, transinnominate, transapical) for those unsuitable for surgery\n- **Minimally invasive SAVR** (right anterior thoracotomy, upper hemisternotomy) increasingly used",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about TAVI in bicuspid AS?",
+  "a": "- Earlier AS, aortopathy, asymmetric calcium, **elliptical annulus**, no standard sizing\n- Excluded from almost all trials; **NOTION-2 BAV** (100): 7 vs 2 events (HR 3.8, P=0.07)\n- **Calcified raphe** raises root injury, PVL, mortality; Sievers type 0 data scarce\n- **SAVR remains primary treatment**, especially young, aortopathy, unfavourable morphology",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about TAVI explant and valve-in-valve in lifetime management?",
+  "a": "- **THV explant + SAVR**: <1% of TAVIs but rising; early mortality **12–17%**; mostly urgent, often endocarditis, within 2 years\n- TAV-in-SAV and TAV-in-TAV: lower risk than redo SAVR but raise **severe PPM** risk\n- Failed leaflets pinned open as **neo-skirt**: coronary obstruction (shallow sinuses) or **sinus sequestration** (narrow aorta, neo-skirt to STJ)\n- Highest with **stentless or externally mounted** SAVs; supra-annular high neo-skirt TAVs",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "complication"
+ },
+ {
+  "q": "What measures does ESC/EACTS 2025 advise when life expectancy exceeds valve durability?",
+  "a": "- Meticulous CT at index procedure; use valves with **proven durability**\n- **Small annulus**: SAVR with **root enlargement** or **supra-annular TAVI**\n- Avoid **stentless or externally mounted** leaflets if future coronary obstruction risk\n- Plan TAV-in-TAV at index: device, neo-skirt height, **commissural alignment**, depth\n- If reintervention risks severe PPM or coronary obstruction, **redo SAVR** may be better",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should AS patients be followed up (ESC/EACTS 2025)?",
+  "a": "- Asymptomatic severe AS: **at least every 6 months**; serial natriuretic peptides\n- Moderate AS (esp. calcified): **yearly**\n- Young, mild, no calcium: **every 2–3 years**\n- After AVR: early echo within weeks; **bioprosthesis yearly**\n- Cardiac rehab improves activity and 6MWD\n- Small annulus: annular enlargement at experienced centres",
+  "sec": "Aortic stenosis part 2: recommendations, mode of intervention and follow-up (2025 ESC/EACTS)",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025, section 8 (full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do multiple and mixed valve disease mean, and what causes them?",
+  "a": "- **Multiple**: more than one native valve diseased\n- **Mixed**: stenosis and regurgitation of the **same** valve\n- Causes: degenerative (high-income), rheumatic (low/middle-income), secondary AV-valve regurgitation, late radiation effects\n- Late referral and undertreatment are common",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "classification"
+ },
+ {
+  "q": "Which echo measures mislead when valve lesions coexist, and what is more reliable (ESC/EACTS 2025 Table 9)?",
+  "a": "- **Continuity equation** wrong when transvalvular flows are unequal; **PHT** inaccurate when compliance or filling is altered\n- **AS**: AVA, DVI; CT calcium score\n- **AR and MR**: EROA (PISA), vena contracta; CMR volume and fraction\n- **MS**: planimetry, 3D MVA on TOE\n- Thermodilution and estimated Fick inaccurate in low flow or severe TR",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 principles for treating multiple valve disease?",
+  "a": "- Any lesion meeting single-lesion criteria is treated accordingly\n- Primary multi-valve disease: usually **surgery for all relevant lesions**; severe lesions together; consider concomitant moderate AS or TR\n- Staged transcatheter: **downstream first** (aortic, mitral, tricuspid)\n- Secondary MR + TR: surgery treats both at once; stepwise transcatheter reassesses the upstream valve, usually at **3 months**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 Recommendation Table 11 say about left-sided lesions at surgery for another valve?",
+  "a": "- Severe AS: SAVR **I C**\n- **Moderate AS** (AVA 1.0–1.5 cm² or mean 25–40 mmHg, normal flow): SAVR **IIa C**\n- Severe AR: AV surgery **I C**\n- Severe MR: MV surgery **I C**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is intervention indicated in mixed moderate AS and AR (ESC/EACTS 2025 Table 12)?",
+  "a": "- Symptomatic, **mean ≥40 mmHg or Vmax ≥4.0 m/s**: **I B**\n- Asymptomatic, **Vmax ≥4.0 m/s and LVEF <50%** without other cardiac cause: **I C**\n- Applies with AVA >1 cm²",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why is mixed aortic valve disease easily underestimated?",
+  "a": "- Balanced moderate AS + AR has event rates like **severe isolated AS**\n- Doppler gradients reflect the **combined burden** and predict outcome; high gradients justify intervention even with AVA >1 cm²\n- Below thresholds: look for cardiac damage; **GLS and natriuretic peptides** add prognostic value",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is mixed mitral valve disease managed (ESC/EACTS 2025)?",
+  "a": "- Usually rheumatic or MAC\n- **MVA ≤1.5 cm²**: follow isolated MS recommendations\n- **MVA >1.5 cm² with moderate MR**: consider replacement on symptoms, anatomy, gradient and cardiac damage (LA dilatation, AF, PH)\n- Progression can be faster than in single-valve disease: individualise follow-up",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: multiple and mixed valve disease",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Eur Heart J 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "How should the coronaries be assessed and treated around valve surgery (ESC/EACTS 2025)?",
+  "a": "- Pre-test likelihood **≤50%**: **CCTA** (I B)\n- Pre-test likelihood **>50%**: **invasive angiography** (I C)\n- Severe ventricular SMR: invasive angiography (I C)\n- CABG with valve surgery for stenosis **≥70%** (I C)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the ESC/EACTS 2025 AF recommendations in valve disease?",
+  "a": "- DOAC over VKA in AF with AS, AR or MR: **I A**\n- Concomitant **surgical ablation** at MV surgery if suitable for rhythm control: **I A**\n- **Surgical LAA closure** as adjunct to OAC at valve surgery: **I B**\n- DOAC in AF with rheumatic MS and **MVA ≤2.0 cm²**: **III B**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What antithrombotic rules does the ESC/EACTS 2025 summary table give for a bioprosthesis?",
+  "a": "- **Aspirin 12 months after TAVI**: I A\n- **DAPT after TAVI**: III (A in Table 13, B in Recommendation Table 16)\n- Routine OAC after TAVI: III A\n- Existing OAC indication: continue OAC with a surgical BHV I B; OAC after TAVI I B\n- BHV thrombosis: VKA I B",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "What does the ESC/EACTS 2025 summary table say about mechanical valve anticoagulation?",
+  "a": "- Lifelong VKA, self-monitoring, INR by type and position, education: **I A**\n- Post-op bridging plus VKA within 24 h: I B\n- **DOAC or DAPT: III A**\n- Minor procedures: **continue VKA** (I A)\n- Major non-cardiac surgery: stop **≥4 days** before, INR **<1.5**, resume within 24 h (I B)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "drug"
+ },
+ {
+  "q": "A patient with severe AS needs non-cardiac surgery. What comes first (ESC/EACTS 2025)?",
+  "a": "- Symptomatic severe AS, **urgent high-risk** surgery: **balloon valvotomy or TAVI first**\n- **Elective** non-cardiac surgery: **aortic valve intervention first**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "decision"
+ },
+ {
+  "q": "What Class I recommendations cover prosthetic valve dysfunction in ESC/EACTS 2025 Table 13?",
+  "a": "- PVL: Heart Team decision I C; **reoperate for PVL with endocarditis or haemolysis I C**\n- Symptomatic MHV or BHV dysfunction: reoperation/reintervention I C\n- Suspected thrombosis: **TOE and/or 4D-CT** I C\n- Obstructive MHV thrombosis, NYHA III–IV: Heart Team I B\n- BHV thrombosis: VKA I B",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the main aortic valve evidence gaps listed by ESC/EACTS 2025?",
+  "a": "- **AR**: long-term results of repair; dedicated transcatheter devices\n- **AS**: TAVI durability vs surgical valves in the young; TAVI in **BAV and age <70**; lifetime management; revascularising asymptomatic CAD\n- Timing of PCI with TAVI\n- Volume–outcome thresholds\n- Need for OAC after LAA occlusion",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: 'Key messages', 'What to do' table and evidence gaps",
+  "src": "Praz, Borger et al, 2025 ESC/EACTS VHD guidelines, Table 13 and key messages (read in full)",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the Commando procedure and why use it in a radiated chest?",
+  "a": "- **Aortic + mitral replacement** with resection and patch reconstruction of the **aortomitral curtain**\n- Mantle radiation calcifies the curtain and mitral annulus\n- Avoids passing annular sutures through calcium\n- Allows **larger valves** (also useful in redo surgery)",
+  "sec": "Commando procedure for calcific aortic and mitral disease in a radiated chest (Perri and Johnston, JTCVS Techniques 2022)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022;15:54-7 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe the main steps of the Commando procedure (Perri and Johnston).",
+  "a": "- Bicaval; antegrade + retrograde; aortotomy towards NCC; debride aortic valve\n- Extend across annulus, **midline of anterior mitral leaflet**, on to **LA dome**\n- Debride mitral, keep chordae; sutures in posterior annulus **trigone to trigone**; seat mitral\n- **Folded bovine pericardial patch**: triangle closes LA dome, middle rebuilds curtain\n- Aortic sutures through patch in NCC area; seat aortic valve; patch closes aorta",
+  "sec": "Commando procedure for calcific aortic and mitral disease in a radiated chest (Perri and Johnston, JTCVS Techniques 2022)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022;15:54-7 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What sizing and haemostasis rules apply to the Commando patch?",
+  "a": "- Patch completes **at most one-quarter** of the mitral circumference; an oversized valve distorts the LVOT\n- Leave **1–1.5 cm** of patch between the valves\n- **Two suture layers** at the curtain: bleeding there is hard to control off pump\n- LA dome extension is enough in ~**90%**: no SVC division or extended transseptal incision",
+  "sec": "Commando procedure for calcific aortic and mitral disease in a radiated chest (Perri and Johnston, JTCVS Techniques 2022)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022;15:54-7 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of the Commando for calcific disease compared with endocarditis?",
+  "a": "- Meta-analysis (540): mortality **7–28%**\n- Toronto (158 of 182 non-infective): in-hospital mortality **13%**\n- Endocarditis: **24–28%**\n- Clamp time **80–90 min** calcific vs **184–202 min** endocarditis",
+  "sec": "Commando procedure for calcific aortic and mitral disease in a radiated chest (Perri and Johnston, JTCVS Techniques 2022)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022;15:54-7 (read in full)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the long-term consequences of mismatch, paravalvular leak and pacemaker after TAVR?",
+  "a": "- **PPM**: worse outcomes after SAVR and TAVR; more with ViV TAVR than redo SAVR; root enlargement may cut it\n- **PVL**: moderate/severe raises mortality; even mild may matter; volume-loads a hypertrophied LV\n- **Pacemaker**: linked with mortality and HF admission (not proven causal); RV pacing dyssynchrony\n- Treat the index operation as **stage one of a lifetime plan**",
+  "sec": "Prosthesis-patient mismatch, paravalvular leak and pacemaker after TAVR: lifetime consequences (Sá and Gallegos, JAHA editorial 2026)",
+  "src": "Sá and Gallegos, J Am Heart Assoc 2026;15:e054322 (editorial, opinion; read in full)",
+  "tag": "complication"
+ },
+ {
+  "q": "How can pacemaker risk be reduced with self-expanding TAVR valves?",
+  "a": "- **Cusp-overlap view**: isolates the NCC, less parallax, allows **shallower** implantation; lower pacemaker rate than coplanar view\n- **CT membranous septum length**: short septum, or small difference from implant depth, predicts conduction injury\n- **Too high** risks pop-out, migration, embolisation and PVL\n- Combine view, septum, depth, platform and baseline conduction",
+  "sec": "Prosthesis-patient mismatch, paravalvular leak and pacemaker after TAVR: lifetime consequences (Sá and Gallegos, JAHA editorial 2026)",
+  "src": "Sá and Gallegos, J Am Heart Assoc 2026;15:e054322 (editorial, opinion; read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "What teaching points do the FRCS Atlas notes make about acute and chronic AR?",
+  "a": "- **Acute severe AR** may cause shock **before the LV dilates**\n- Chronic: follow serial LV size and function, symptoms, mechanism and aortic dimensions\n- Repairability depends on **tissue quality and geometry**\n- Establish a postoperative baseline",
+  "sec": "FRCS Atlas teaching notes: aortic stenosis and regurgitation",
+  "src": "FRCS Atlas single-PDF compilation, Nov 2026 (private teaching notes, not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the red flags for transthyretin amyloid in a patient with AS?",
+  "a": "- **Low-flow** phenotype\n- Hypertrophy **out of proportion** to the valve\n- History of **carpal tunnel syndrome**\n- **Low ECG voltage**\n- These patients usually still benefit from valve intervention",
+  "sec": "Aortic stenosis and aortic regurgitation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, list not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "What early mortality is quoted for TAVI explant compared with redo TAVI?",
+  "a": "- **Explant**: 11.9–13.6% at 30 days (EXPLANT-TAVR registries, Atlas draft); **12–17%** early mortality (ESC/EACTS 2025)\n- **Redo TAVI** when anatomically feasible: 1.5–6.2% (Atlas draft)",
+  "sec": "Aortic stenosis and aortic regurgitation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; explant 12–17% from 2025 ESC/EACTS",
+  "tag": "number"
+ },
+ {
+  "q": "What effective height and coaptation height are the targets in aortic valve repair?",
+  "a": "- **Effective height**: at least 8–9 mm (Atlas draft); **9–10 mm** elsewhere in these notes\n- **Coaptation height**: at least **4 mm** (Atlas draft)",
+  "sec": "Aortic stenosis and aortic regurgitation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; 9–10 mm from elsewhere in this tab",
+  "tag": "number"
+ },
+ {
+  "q": "Woman, 67: bicuspid AS (Sievers 1, LVOT calcium), 19–20 mm annulus, left main height 9 mm, ascending aorta 46 mm, EuroSCORE II 1.4%. What operation and why?",
+  "a": "- **SAVR (I B)**: under 70, low risk. Class I TAVI needs age ≥70 and a **tricuspid** valve; LVOT calcium and low left main also argue against it\n- **Root enlargement** to avoid mismatch and give a better platform for later ViV\n- **Replace the ascending aorta**: ≥45 mm at AV surgery, low risk (IIa C)\n- 9 mm left main: coronary occlusion risk at TAVI, hard access after TAV-in-TAV",
+  "sec": "Aortic stenosis and aortic regurgitation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas HTML builds; cases checked v 2025 ESC/EACTS",
+  "tag": "viva"
+ },
+ {
+  "q": "Asymptomatic woman, 41, BSA 1.60 m², severe central AR, pliable cusps, LVEF 56%, LVESD 43 mm, annulus 28 mm. What is her indication class, and what operation?",
+  "a": "- **Class I B**: LVESDi 43/1.60 = **26.9 mm/m²** (>25), despite LVESD <50 mm and normal EF\n- **El Khoury type Ic** (dilated ventriculo-aortic junction, normal cusps)\n- **Repair with annular stabilisation** at an experienced centre; avoids anticoagulation\n- **Ostial and/or retrograde** cardioplegia with an LV vent",
+  "sec": "Aortic stenosis and aortic regurgitation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas HTML builds; cases checked v 2025 ESC/EACTS",
+  "tag": "viva"
+ },
+ {
+  "q": "When should you not intervene in symptomatic severe AS?",
+  "a": "- Severe comorbidities when intervention is **unlikely to improve quality of life or prolong survival beyond 1 year**: **Class III C** (2021 ESC/EACTS, as recalled)\n- American guideline: expected survival >1 year with acceptable quality of life\n- Frailty, cognitive impairment, severe lung or liver disease, limited-prognosis cancer point to **palliative care**",
+  "sec": "When not to intervene in aortic stenosis: gap filled from the Atlas audit",
+  "src": "FRCS Atlas audit; 2021 ESC/EACTS wording as recalled, not re-read against 2025",
+  "tag": "decision"
+ }
+]

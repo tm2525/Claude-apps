@@ -1,0 +1,1885 @@
+[
+ {
+  "q": "What does the STS/SCA/AmSECT 2023 guideline support for preventing AKI after cardiac surgery?",
+  "a": "- **Goal-directed oxygen delivery** on bypass\n- **Avoid hyperthermic perfusion**\n- **KDIGO-based bundle** in high-risk adults\n- Before: baseline function and trend, haemodynamics, diabetes, nephrotoxins, contrast, complexity\n- After: volume and perfusion, avoid nephrotoxins, creatinine and hourly urine output, glucose control",
+  "sec": "Acute kidney injury after cardiac surgery",
+  "src": "STS, SCA and AmSECT guideline, Ann Thorac Surg 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you approach oliguria after cardiac surgery, and what is not renal prophylaxis?",
+  "a": "- Check **catheter**, congestion, hypovolaemia, low output, intrinsic injury; not every patient needs fluid\n- **Dopamine, mannitol and furosemide are not renal prophylaxis**\n- Renal replacement is started for **complications, not one creatinine value**",
+  "sec": "Acute kidney injury after cardiac surgery",
+  "src": "STS, SCA and AmSECT 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "Summarise MacLeod 2022 on fast tracking after cardiac surgery.",
+  "a": "- Retrospective, single centre, **3,252** first-time on-pump non-emergency CABG/valve; over-75s excluded\n- Fast track = extubated and to step-down **on day of surgery**; **245 (7.5%)**, surgeon choice, no protocol\n- Extubation 4.3 vs 5.6 h; ICU 7.8 vs 20.4 h\n- Composite 42.4 vs 51.5%; after propensity matching **no difference (42.4 vs 44.5%, p=0.72)**",
+  "sec": "Fast tracking and same-day extubation",
+  "src": "MacLeod J Cardiothorac Surg 2022;17:69",
+  "tag": "trial"
+ },
+ {
+  "q": "How should MacLeod 2022 be quoted, and what are its weaknesses?",
+  "a": "- **Safe in selected patients**; matched result (no difference) is the honest one; does not show improved outcome\n- Selected group: less COPD, fewer EF <40%, more isolated CABG, shorter bypass, fewer inotropes\n- Weaknesses: retrospective, one centre, surgeon selection without protocol, suitable patients without a step-down bed sat in control group",
+  "sec": "Fast tracking and same-day extubation",
+  "src": "MacLeod 2022",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the 2016 Cochrane review show about fast-track cardiac anaesthesia?",
+  "a": "- **28 trials, 4,438** low-to-moderate risk adults\n- Low-dose opioid or time-directed protocol (extubation within 8 h)\n- Extubation **3.7–10.5 h** shorter; ICU stay shorter\n- **No reduction in hospital stay**\n- No significant safety differences (death, MI, stroke, reintubation); low quality, only 2 trials low risk of bias",
+  "sec": "Fast tracking and same-day extubation",
+  "src": "Wong et al. Cochrane CD003587 (2016)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the three levels of early extubation after cardiac surgery and the guideline standard?",
+  "a": "- **Early extubation**: within **6 hours** of ICU arrival – guideline standard; STS quality measure\n- **Fast track**: extubated and out of ICU same day\n- **On-table**: extubated in theatre – observational data only, mostly minimally invasive\n- ERAS Cardiac 2019: strategies to extubate within 6 h, **IIa, B-NR**",
+  "sec": "Fast tracking and same-day extubation",
+  "src": "ERAS Cardiac Society 2019 (Engelman); MacLeod; Cochrane",
+  "tag": "guideline"
+ },
+ {
+  "q": "What criteria indicate readiness for early extubation after cardiac surgery?",
+  "a": "- Awake, obeying commands\n- Warm (**≥36 °C**)\n- Not bleeding (drains under ~**100 mL/hour**)\n- Stable on little or no inotrope; no significant arrhythmia\n- Adequate gas exchange on **FiO2 ≤0.4** with low PEEP\n- Reversed neuromuscular block",
+  "sec": "Fast tracking and same-day extubation",
+  "src": "Practical points from memory (check before quoting)",
+  "tag": "decision"
+ },
+ {
+  "q": "What predicts failure of fast-track extubation, and how is failure defined?",
+  "a": "- Predictors: age, poor LV function, renal impairment, COPD, redo or combined surgery, long bypass, emergency, balloon pump, transfusion, re-exploration\n- Failure: **reintubation, return to ICU, or stay beyond planned time** – audit as balancing measure\n- Needs a step-down unit managing pacing, drains, vasoactives",
+  "sec": "Fast tracking and same-day extubation",
+  "src": "From memory (check before quoting)",
+  "tag": "complication"
+ },
+ {
+  "q": "Why does cardiac arrest after cardiac surgery differ from standard life support?",
+  "a": "- **Tamponade and bleeding** common; external massage ineffective → **resternotomy within 5 minutes** is central\n- Patient already monitored and ventilated\n- Full-dose **adrenaline** can cause extreme hypertension and disrupt suture lines\n- Survival **30–80%** with rapid resternotomy protocol",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "STS consensus (Dunning, Ann Thorac Surg 2017); 2026 ATS Short Reports review",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the STS 2017 protocol for VF or pulseless VT after cardiac surgery?",
+  "a": "- **Three sequential shocks** without massage between (I, B)\n- Massage may be delayed **up to 1 minute** to give them (IIa, B)\n- After three failed shocks: **resternotomy**, external massage as bridge (I, B)\n- **Amiodarone 300 mg** via central line (IIa, A)\n- Defibrillation within 1–2 minutes linked to better survival",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "STS consensus 2017; 2026 review",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the STS 2017 protocol for asystole, severe bradycardia and PEA after cardiac surgery?",
+  "a": "- Asystole/bradycardia: epicardial wires, **DDD 80–100/min at maximum outputs** (I, C); massage may be delayed up to 1 min\n- **Atropine not routine** (III, C)\n- PEA with pacemaker running: turn pacing off briefly to exclude VF (IIa, C)\n- Non-shockable arrest unresolved: **resternotomy within 5 minutes** (I, C)",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "STS consensus 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the STS 2017 rules on massage, airway and drugs in arrest after cardiac surgery?",
+  "a": "- External massage should give **systolic >60 mmHg**; if not, reopen (tamponade/hypovolaemia)\n- FiO2 100%, bag, check for pneumothorax; needle 2nd space MCL if tension\n- **Remove PEEP**\n- **No adrenaline or vasopressin** unless directed by experienced clinician (III, harm)\n- Stop infusions; IABP to pressure trigger (internal 100/min if no massage)\n- No AED or mechanical compression devices (III, harm)",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "STS consensus 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is emergency resternotomy organised under the STS consensus?",
+  "a": "- Six roles: external massage, airway, defibrillation, team leader, drugs/syringe drivers, ICU co-ordinator\n- 2–3 staff gown and glove at once; no hand-washing before closed-sleeve gloving\n- Separate small **resternotomy set** in every cardiac ICU\n- Part of protocol until **day 10**; then senior decision\n- Back on bypass: **10,000 units heparin** into reservoir\n- Washout and antibiotics afterwards",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "STS consensus 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you perform an emergency resternotomy and internal massage?",
+  "a": "- Remove dressing, cut skin suture to wires; cut wires and pull out with heavy needle holder\n- Suction; retractor – may relieve tamponade\n- Two-handed massage: right hand flat behind heart, left on front, squeeze apex to base **100–120/min**, check grafts, fingers flat; **do not lift apex**\n- Internal defibrillation **20 J**\n- Control bleeding; call team",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "From memory as taught on CALS; apex warning checked vs STS",
+  "tag": "technique"
+ },
+ {
+  "q": "What exceptions to the post-cardiac surgery arrest protocol and 2026 review points should you know?",
+  "a": "- Minimal-access: follow protocol, then full sternotomy by someone trained; **ECMO** acceptable\n- LVAD: separate protocol; switch device off if ECMO started\n- Outside ICU: standard ALS; witnessed arrest may go straight to theatre\n- No routine calcium, magnesium, bicarbonate (except hyperkalaemia, torsades)\n- Tamponade: keep compressions while opening lowest part of wound",
+  "sec": "Cardiac arrest after cardiac surgery",
+  "src": "STS consensus 2017; 2026 ATS Short Reports review",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you manage failure to wean, SAM and new regional dysfunction in theatre?",
+  "a": "- **Failure to wean**: review rhythm, loading, oxygenation, temperature, protection, mechanical lesions **before inotropes**\n- **SAM**: fill, reduce inotropes, control rate; revise persistent mechanical problem\n- **New regional dysfunction**: think graft, button or coronary injury; decide early on imaging or revascularisation",
+  "sec": "Rescue in theatre and recent consensus documents",
+  "src": "Handbook (practical); sources not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the Class I recommendations of the 2019 ERAS Cardiac Society guideline?",
+  "a": "- **Tranexamic or aminocaproic acid** on-pump (A; TXA ≤100 mg/kg)\n- SSI bundle; perioperative glucose control\n- Multimodal opioid-sparing analgesia\n- Delirium screening at least once a shift\n- Avoid postoperative hypothermia (keep >36 °C)\n- Keep drains patent without breaking sterile field\n- Goal-directed fluids\n- Stop smoking and hazardous drinking 4 weeks before",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Engelman et al. JAMA Surg 2019;154:755",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the IIa, IIb and III recommendations of ERAS Cardiac 2019?",
+  "a": "- **IIa**: HbA1c and albumin; nutrition 7–10 days if albumin <30 g/L; prehab; insulin for glucose >8.9–10 mmol/L; **rigid sternal fixation** in high risk; kidney stress biomarkers; thromboprophylaxis; extubation within 6 h\n- **IIb**: clear fluids to 2–4 h; carbohydrate drink 2 h; chlorhexidine-alcohol\n- **III**: hyperthermia >37.9 °C on rewarming (harm); stripping/milking drains",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Engelman JAMA Surg 2019",
+  "tag": "guideline"
+ },
+ {
+  "q": "What analgesia and infection bundle does ERAS Cardiac 2019 describe?",
+  "a": "- Base: **paracetamol 1 g 6-hourly**; adjuncts tramadol, dexmedetomidine, pregabalin/gabapentin\n- **Avoid NSAIDs and COX-2 inhibitors** (kidney, thrombosis)\n- Infection: nasal decolonisation; cephalosporin **30–60 min before incision**, redose if >4 h; clip not shave; dressing off at 48 h",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Engelman JAMA Surg 2019",
+  "tag": "drug"
+ },
+ {
+  "q": "Which three statements in the 2024 ERAS/STS cardiac consensus are high-quality evidence?",
+  "a": "- **Lung-protective ventilation**: Vt 6–8 mL/kg predicted, driving pressure <16, PEEP ≥5\n- **Delirium screening** every shift with validated tool; non-drug measures first; no routine prophylactic antipsychotics\n- **Infection bundle**: decolonisation, chlorhexidine-alcohol, clipping, antibiotics within 60 min and redosed, insulin with glucose <7.8–10 mmol/L, normothermia",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Grant, Crisafi et al. Ann Thorac Surg 2024 (consensus)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What moderate-quality statements does the 2024 cardiac ERAS consensus make?",
+  "a": "- MDT with coordinator; audit\n- Risk: STS + EuroSCORE II + frailty, delirium, HbA1c, albumin, OSA, opioid tolerance\n- TOE in moderate/high risk; **no PA catheter benefit in low risk**\n- Extubation within 6 h; kidney bundle; walking and arm exercise within 24 h\n- Restrictive transfusion (~75 g/L)\n- AF prevention: beta-blocker, amiodarone, **posterior pericardiotomy**; routine magnesium not supported",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Grant, Crisafi et al. Ann Thorac Surg 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did PALACS show about posterior pericardiotomy?",
+  "a": "- **420** patients (CABG, aortic valve or aortic surgery)\n- Postoperative AF **17% vs 32%** (37/212 vs 66/208; adjusted OR **0.44**)\n- Pericardial effusion **12% vs 21%**\n- The 58% fewer AF and 90% fewer tamponades come from the **systematic review** cited by the 2024 consensus, not PALACS",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Gaudino Lancet 2021 (PubMed abstract); corrected 3 Dec 2026",
+  "tag": "trial"
+ },
+ {
+  "q": "What changed between the 2019 ERAS cardiac guideline and the 2024 consensus, and what complication rates are quoted?",
+  "a": "- New 2024: team/audit, TOE, lung-protective ventilation, PA catheter/cerebral oximetry, PONV prophylaxis, regional blocks, PBM, posterior pericardiotomy, early arm exercise\n- Not separate in 2024 (folded, none withdrawn): carbohydrate loading, smoking, hyperthermia, rigid fixation, TXA, drains, chemical VTE prophylaxis\n- AKI **20–40%**; delirium **20–50%**; AF **15–40%**",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Engelman 2019; Grant 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What does the handbook teach about enhanced recovery and bleeding after cardiac surgery?",
+  "a": "- Before: optimise anaemia, nutrition, frailty, diabetes, meds without harmful delay; prehab; antithrombotic plan\n- After: early extubation where suitable, **never through shock, bleeding or respiratory failure**\n- Bleeding: separate surgical from coagulopathic; **viscoelastic testing must not delay indicated re-exploration**\n- Transfusion not decided on Hb alone",
+  "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
+  "src": "Society-integrated handbook (sources not checked)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the 2024 EACTS/EACTAIC/EBCP bypass guideline recommend on safety systems and console?",
+  "a": "- Accredited perfusionists, written procedures, **checklist** at set-up, start, weaning, time-out (I)\n- Primed circuit and ECLS always available (I)\n- Pressure monitoring pre/post oxygenator, bubble detectors, reservoir level sensor, backup machine (I)\n- CO2 flush before priming (I)\n- **M. chimaera** protocols; heater-cooler outside theatre (I)",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Wahba et al. EJCTS 2025;67:ezae354 (recommendation tables)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What MAP, flow and oxygen delivery targets does the 2024 bypass guideline set?",
+  "a": "- **MAP 50–80 mmHg** (I); not above 80 with vasopressors (III)\n- Flow from BSA and temperature (I); adequacy from SvO2, O2ER, cerebral sat, CO2, lactate (IIa)\n- **DO2 ≥280 mL/min/m²** to reduce stage 1 AKI (I); goal-directed perfusion (I)\n- Vasoplegia: alpha-1 agonist ± vasopressin (I); refractory **methylene blue or terlipressin** (IIa); hydroxocobalamin or angiotensin II (IIb)",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Wahba et al. EJCTS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the 2024 bypass guideline's transfusion thresholds and anticoagulation rules?",
+  "a": "- Hct **<18%** (Hb 6 g/dL): transfuse (I); **18–24%** only if O2 delivery inadequate (IIb); **>24%** do not (III)\n- ACT regularly (I); **protamine:heparin <1.0** (I); stop cardiotomy suction when protamine starts\n- HIT: **bivalirudin** first (IIa); argatroban if renal dysfunction (IIb)\n- Antithrombin concentrate for deficiency (I); no prophylactic FFP (III)",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Wahba et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2024 bypass guideline say about circuit, prime and oxygenator?",
+  "a": "- **Minimised (MiECC-like) circuits** (I); MiECC to reduce AF after CABG (IIa)\n- Small prime, autologous priming (I)\n- **No starches, no routine mannitol** (III)\n- Microporous membrane oxygenator (I); polymethylpentene not with volatile (III)\n- Arterial filter IIb; **routine leucocyte filters III**\n- Modified ultrafiltration in high-risk/anaemic (I)",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Wahba et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do the 2024 bypass guidelines recommend for brain, kidney, lung and arch protection?",
+  "a": "- Brain: oxygenator outlet **≤37 °C** (I); alpha-stat in moderate hypothermia (IIa)\n- Kidney: no routine high MAP with vasoconstrictors (III); amino acid infusion (IIa)\n- Lung: **no ventilation/CPAP during cross-clamp** (III); no routine steroids (III)\n- Arch: antegrade/axillary inflow (IIa); **moderate HCA 20.1–28 °C with ACP** (IIa); bilateral NIRS (I)\n- No N2O around bypass (III)",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Wahba et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2024 bypass guideline say about preoperative drugs, weaning and other measures?",
+  "a": "- Don't start statin shortly before (AKI) (III); continue existing statin (IIa); continue beta-blockers (I)\n- Low output: inotropes/vasopressors first (I); **levosimendan** for low EF in isolated CABG (IIa); short-term MCS (IIa); forcing wean with high-dose drugs (III)\n- Retransfuse residual circuit volume (I)\n- Routine haemoadsorption III (IIb in endocarditis); magnesium IIb\n- TOE in all (I)",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Wahba et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the handbook teach about bypass safety and troubleshooting?",
+  "a": "- Briefing: operation, cannulation, protection, temperature/flow, anticoagulation, rescue\n- Anticoagulation **confirmed by validated test, never assumed**\n- Low venous return: find cause in patient and circuit; don't answer everything with flow or fluid\n- Air, gas, power, oxygenator failure: announce, rehearsed protocol\n- Closed-loop confirmation before protamine and decannulation\n- DO2 280 is an anchor, not a guarantee of renal safety",
+  "sec": "Cardiopulmonary bypass: the 2024 guideline",
+  "src": "Handbook citing EACTS 2024 and SCPS/ACTACC/SCTS 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "When should antiplatelet agents be stopped before cardiac surgery (EACTS/EACTAIC PBM 2024)?",
+  "a": "- **Aspirin**: stop ≥4 days only if high bleeding risk or transfusion refused; restart **within 24 h** after CABG\n- **Ticagrelor 3, clopidogrel 5, prasugrel 7** days\n- Cangrelor bridging in high ischaemic risk may be considered\n- Eptifibatide/tirofiban ≥4 h; abciximab 12 h\n- Platelet function testing may guide timing after P2Y12",
+  "sec": "Patient blood management: the 2024 guideline",
+  "src": "Casselman, Lance et al. EJCTS 2025;67:ezae352",
+  "tag": "drug"
+ },
+ {
+  "q": "How are anticoagulants managed before cardiac surgery under the 2024 PBM guideline?",
+  "a": "- **DOACs off ≥48 h**, longer with poor clearance\n- VKA: postpone until **INR <1.5**\n- Last therapeutic LMWH **12–24 h** before\n- Dabigatran emergency: **idarucizumab**\n- Andexanet **before bypass not recommended**; after bypass andexanet or PCC for refractory bleeding",
+  "sec": "Patient blood management: the 2024 guideline",
+  "src": "Casselman, Lance et al. EJCTS 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What does the 2024 PBM guideline say about anaemia and transfusion?",
+  "a": "- Anaemia: **<120 g/L women, <130 g/L men**; investigate\n- Oral iron if time, IV iron if not, ± EPO\n- **Restrictive trigger 75 g/L** over liberal 90 g/L\n- Red cell age doesn't matter\n- Viscoelastic POC algorithms for bleeding\n- Platelets if <50 and bleeding, or on antiplatelets and bleeding",
+  "sec": "Patient blood management: the 2024 guideline",
+  "src": "Casselman, Lance et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What procoagulants and re-exploration rules does the 2024 PBM guideline give?",
+  "a": "- Antifibrinolytic recommended\n- **PCC over FFP** for VKA reversal\n- **Fibrinogen if <1.5 g/L and bleeding**; not prophylactic\n- Desmopressin not prophylactic; consider with platelet dysfunction\n- rFVIIa only for refractory non-surgical bleeding\n- Re-explore for instability or tamponade; **early over delayed**; correct temperature, acid-base, clotting, ionised calcium",
+  "sec": "Patient blood management: the 2024 guideline",
+  "src": "Casselman, Lance et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is HIT and temporary mechanical support managed under the 2024 PBM guideline?",
+  "a": "- HIT: **HIT Expert Probability or Lillo-Le Louët** score over 4Ts; IgG immunoassay; stop heparin; urgent surgery: bivalirudin over argatroban\n- MCS: Hb **70–90 g/L**; platelets >100 if bleeding, >50 if not; fibrinogen >1.5\n- No routine anticoagulation for IABP\n- Post-cardiotomy ECLS: delay heparin until haemostasis; aPTT or anti-Xa",
+  "sec": "Patient blood management: the 2024 guideline",
+  "src": "Casselman, Lance et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2024 EACTS perioperative medication guideline say on antihypertensives, AF prophylaxis and the stomach?",
+  "a": "- **Continue CCBs, diuretics, beta-blockers** (recommended)\n- Continuing ACEi/ARB should be considered\n- AF prophylaxis: low-dose beta-blocker or amiodarone may be considered; **do not start steroids or statins** for it\n- Gastroprotection, preferably **PPI** (recommended)",
+  "sec": "Perioperative medication: the 2024 guideline",
+  "src": "Jeppsson, Rocca et al. EJCTS 2025;67:ezae355",
+  "tag": "drug"
+ },
+ {
+  "q": "When should anticoagulants be stopped, bridged and restarted around cardiac surgery (EACTS 2024)?",
+  "a": "- VKA ≥**4 days**; DOAC **48–96 h** by drug and renal function; no routine bridging\n- Bridge only for **mechanical valve, rheumatic AF, thrombosis in last 12 weeks, thrombophilia, LV thrombus**\n- UFH off 2–4 h before\n- Restart VKA with heparin bridge day 1 or when safe; DOAC at **2–3 days**",
+  "sec": "Perioperative medication: the 2024 guideline",
+  "src": "Jeppsson, Rocca et al. EJCTS 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What antithrombotic therapy follows valve surgery and TAVI (EACTS 2024 vs ESC/EACTS 2025)?",
+  "a": "- Mechanical: lifelong VKA; **no DOACs**; aspirin if atherosclerosis or embolism despite INR\n- Aortic bioprosthesis: aspirin or VKA 3 months; mitral/tricuspid: VKA 3 months\n- Mitral repair: EACTS 2024 **aspirin 3 months**; ESC/EACTS 2025 **OAC 3 months (IIa B)**, aspirin if high bleeding risk\n- TAVI: aspirin 12 months; no OAC/DAPT without indication",
+  "sec": "Perioperative medication: the 2024 guideline",
+  "src": "Jeppsson EJCTS 2025; 2025 ESC/EACTS valve guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What secondary prevention and postoperative AF management does EACTS 2024 recommend after CABG?",
+  "a": "- Aspirin, lipid lowering, ACEi/ARB at discharge; DAPT after recent ACS or stent\n- **LDL <1.4 mmol/L**: high-intensity statin → ezetimibe → PCSK9 inhibitor\n- POAF: rhythm control if stable; rate if asymptomatic; cardiovert if unstable\n- Heparin within 24 h considered\n- **Anticoagulate ≥4 weeks** if in AF at discharge",
+  "sec": "Perioperative medication: the 2024 guideline",
+  "src": "Jeppsson, Rocca et al. EJCTS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does EACTS 2024 say about antibiotics, SGLT2 inhibitors, glucose and antidepressants?",
+  "a": "- **Cefazolin or cefuroxime**; vancomycin/clindamycin for beta-lactam allergy; vancomycin for MRSA; **24 h, ≤48 h**; redose\n- Stop **SGLT2i ≥72 h** before (ketoacidosis)\n- Glucose **<10 mmol/L** with IV insulin in diabetes; 6.7–10 in prior 24 h\n- Continue SSRIs with gastroprotection; no NSAIDs with them; stop tricyclics with psychiatric advice\n- Heart failure: restart GDMT; sacubitril-valsartan if EF ≤40% and symptomatic",
+  "sec": "Perioperative medication: the 2024 guideline",
+  "src": "Jeppsson, Rocca et al. EJCTS 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What does ISHLT 2023 say on LVAD selection, aortic regurgitation and driveline?",
+  "a": "- Record **INTERMACS** profile in all (C); profiles **1–3 gain survival** (A); 4 may (B)\n- Treat non-warfarin INR rise; optimise nutrition and right filling pressures\n- **PA pulsatility index** predicts RV failure (B)\n- **More than mild AR** → bioprosthetic AVR at implant (C)\n- Driveline in rectus sheath, all velour below skin; fix externally",
+  "sec": "Durable mechanical support: ISHLT 2023",
+  "src": "Saeed, Feldman et al. JHLT 2023 (small sample only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What early targets and complication management does ISHLT 2023 give for LVADs?",
+  "a": "- **MAP 75–90 mmHg** (also reduces in-hospital stroke)\n- Start anticoagulant + antiplatelet in ICU; heparin bridge to INR\n- CT of whole system (inflow, outflow, driveline) for deep infection\n- Recurrent pump thrombosis: exchange to **HeartMate 3** may be reasonable\n- RV failure classified early acute, early post-implant, late (ARC)",
+  "sec": "Durable mechanical support: ISHLT 2023",
+  "src": "Saeed, Feldman et al. JHLT 2023 (pointer list)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should suspected perioperative myocardial ischaemia after cardiac surgery be approached?",
+  "a": "- Separate **biomarker injury, suspected ongoing ischaemia, defined infarction**\n- Signals: unexpected low output, new RWMA, ECG change, ventricular arrhythmia, large biomarker rise\n- Causes: graft/coronary obstruction, button problem, Cx or RCA injury, spasm, embolism, poor protection\n- Ongoing ischaemia: urgent joint decision on angiography, re-exploration, revascularisation, support\n- **Don't wait for troponin peak**",
+  "sec": "Perioperative myocardial injury and ischaemia",
+  "src": "EACTS 2024 statement; ESC/EACTS 2018 revascularisation guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "What does the JAHA 2026 editorial argue about TAVI and lifetime management?",
+  "a": "- As TAVI moves to younger lower-risk patients, technical success and low mortality are not enough\n- **Mismatch, paravalvular leak and new pacemaker** may have cumulative effect over a decade\n- Judge first valve strategy by preserving haemodynamics, LV function and **future options**\n- Pooled figures across device generations are not a current benchmark\n- Opinion piece, not evidence",
+  "sec": "TAVI and lifetime management: JAHA 2026 editorial",
+  "src": "Sa and Gallegos JAHA 2026 (opening page only)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are discrimination and calibration of a risk model, and how are they measured?",
+  "a": "- **Discrimination**: ranks correctly – **C-statistic** (AUC; 0.5 chance to 1); California CABG 0.836, NY CABG 0.784, TAVR 0.730\n- **Calibration**: predicted matches observed – **Hosmer-Lemeshow** (non-significant P = no detectable miscalibration), O/E ratio\n- Spoiled by unlike patients (emergency, type A dissection) and **calibration drift**\n- Separate properties: old EuroSCORE over-predicted yet showed trends",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NICOR/NACSA reports; California 2024; NY 2018–21",
+  "tag": "physiology"
+ },
+ {
+  "q": "How has EuroSCORE been recalibrated in UK benchmarking?",
+  "a": "- Additive (1999) and logistic (2003) built on 1995 data → over-predicted as mortality fell\n- NACSA 2010–11: CABG mortality 36% below predicted → multiplied by **0.73**; emergency/salvage excluded\n- Current NACSA: **annually recalibrated logistic EuroSCORE**; actual UK mortality ~**a third** of uncorrected prediction\n- EuroSCORE II not calibrated for acute type A dissection",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NACSA reports; Ohri EJCTS 2022",
+  "tag": "number"
+ },
+ {
+  "q": "How does NACSA use EuroSCORE II for isolated AVR, and how is risk-adjusted mortality calculated?",
+  "a": "- EuroSCORE II groups isolated AVR only: **low <4%, medium 4–8%, high ≥8%**\n- RAMR = **(observed ÷ expected) × national rate**; expected = sum of predicted risks (indirect standardisation)\n- Outliers (NY, California): 95% CI wholly above or below state rate",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NACSA report 2021/22–2023/24; NY; NLCA 2026",
+  "tag": "number"
+ },
+ {
+  "q": "How are funnel plots constructed and what UK alert and alarm limits are used?",
+  "a": "- x = volume, y = risk-adjusted rate, national reference line; limits narrow with volume\n- HQIP: **alert >2 SD**, **alarm >3 SD** (99.8%)\n- Alarm-level negative outliers prioritised; case-note review of preventable deaths\n- Over-dispersion is a limitation → **random effects models**; NACSA now uses random effects forest plot\n- All UK hospitals \"as expected\" 2021/22–2023/24",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NCAB/HQIP; NACSA; NLCA 2026; St George's report",
+  "tag": "number"
+ },
+ {
+  "q": "How is a VLAD chart constructed and how does it relate to CUSUM?",
+  "a": "- Running total of **(predicted risk − outcome)**, outcome 1 = death\n- Survivor at 3% adds **0.03**; death at 3% subtracts **0.97**\n- y-axis = net lives saved vs model; rising = better than predicted; sustained fall = review\n- CUSUM signals at a preset boundary; O−E CUSUM is VLAD inverted\n- Both real-time; funnel plots compare units over fixed period",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "Worked example in notes; Steiner Biostatistics 2000",
+  "tag": "physiology"
+ },
+ {
+  "q": "What happened at St George's cardiac surgery, and what lessons apply to outcome monitoring?",
+  "a": "- Two consecutive NICOR alerts (>2 SD); GIRFT outlier\n- Mortality **3.4% vs UK 2.7%**; fell to 1.7% after changes\n- **Unit outlier without surgeon outliers**: denominators boosted by external low-risk cases → unit-level monitoring matters\n- Response: external review of all deaths over 5 years, networked audit, minuted M&M, outlier protocols\n- NACSA moving to unit-level; dual consultant high-risk cases removed from surgeon figures",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "St George's Independent Oversight Panel 2020; NACSA 2021",
+  "tag": "viva"
+ },
+ {
+  "q": "What were the headline NACSA results for 2023/24?",
+  "a": "- **26,529** operations (10% fewer than 2019/20)\n- Isolated CABG 11,694; TAVI nearly **3×** isolated AVR\n- Crude in-hospital mortality **2.6%**\n- 3-year risk-adjusted survival **98.2%**, all hospitals as expected\n- Isolated CABG mortality **1.2%** (elective 0.49%, urgent 1.4%)\n- Isolated AVR 1.2%; by EuroSCORE II group 0.7%, 2.5%, 9.4%",
+  "sec": "UK national audit 2025 to 2026: NACSA, the National Lung Cancer Audit and GIRFT",
+  "src": "NICOR NACSA report, data 2021/22–2023/24",
+  "tag": "number"
+ },
+ {
+  "q": "How did UK units perform against CABG waiting targets and caseload, and what did NACSA recommend?",
+  "a": "- Elective: target **84 days** from angiography; mean **130**; five hospitals met it\n- Urgent inpatient: target within **7 days for 75%**; met in 23% (England); **no hospital met it**\n- Median consultant caseload **96**/year (140 in 2013/14)\n- Recommend: **≥150 operations/consultant/year**, more day-of-surgery admission, investigate long stays, reduce reoperation for bleeding and DSWI, complete data",
+  "sec": "UK national audit 2025 to 2026: NACSA, the National Lung Cancer Audit and GIRFT",
+  "src": "NICOR NACSA report, data to 2023/24",
+  "tag": "number"
+ },
+ {
+  "q": "What did the NACSA 2023 report record on bleeding, transfusion, mitral repair and day-of-surgery admission?",
+  "a": "- Reopening for bleeding after CABG **2.2%** (0.5–7%)\n- Transfusion after CABG ~**46%** (9–100%; 44% missing)\n- MDT before valve surgery recorded in only ~a third\n- **Mitral repair rate 60%** (26–86%)\n- Day-of-surgery admission 11% England (target 50%)\n- Trainees operating in ~23% of English cases",
+  "sec": "UK national audit 2025 to 2026: NACSA, the National Lung Cancer Audit and GIRFT",
+  "src": "NICOR NACSA 2023 Summary Report (data to 2021/22)",
+  "tag": "number"
+ },
+ {
+  "q": "What were the key NLCA State of the Nation 2026 results for England (2024 diagnoses)?",
+  "a": "- **39,409** diagnoses; stage 1–2 **40.2%** (35.5% in 2023; screening)\n- Emergency presentation 30.2%\n- **NSCLC resection rate 21.8%** (7,878; target 17%)\n- Referral to surgery median **81 days**; ~88% beyond 49-day target\n- Curative treatment stage 1–2 **78.9%** (standard 80%)\n- 90-day post-op survival **98.4%**; 1-year survival 50.7%",
+  "sec": "UK national audit 2025 to 2026: NACSA, the National Lung Cancer Audit and GIRFT",
+  "src": "NLCA State of the Nation 2026 (report web page)",
+  "tag": "number"
+ },
+ {
+  "q": "What did NLCA 2026 recommend for surgeons and units?",
+  "a": "- Review MDT decisions in **stage 3A** to remove barriers to curative treatment\n- Increase **thoracic surgery capacity**\n- Remove delays to systemic therapy, especially small-cell\n- Advise aerobic and resistance exercise for stage 1–3, including before surgery (ASCO 2022)\n- Wales: resection rate 17.1%, referral-to-surgery 91 days (not directly comparable)",
+  "sec": "UK national audit 2025 to 2026: NACSA, the National Lung Cancer Audit and GIRFT",
+  "src": "NLCA State of the Nation 2026",
+  "tag": "guideline"
+ },
+ {
+  "q": "What were the main GIRFT cardiothoracic (Richens 2018) recommendations?",
+  "a": "- **Day-of-surgery admission** routine; ring-fence ICU/ward beds; pool non-elective cases\n- Sub-specialise: **aortovascular, mitral**; VATS for lung resection\n- Complex/high-risk outcomes **attributed to unit**, not individual\n- Fewer centralised lung MDTs with a thoracic surgeon at each\n- Microbiologist-led review of every **DSWI**\n- 7-day consultant review; up to £52 million savings",
+  "sec": "UK national audit 2025 to 2026: NACSA, the National Lung Cancer Audit and GIRFT",
+  "src": "GIRFT summary page (12 Apr 2018); full PDF not opened",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the EACTS/EAPC 2023 consensus say about frailty assessment before cardiac surgery and TAVI?",
+  "a": "- Standard part of Heart Team discussion; EuroSCORE II and STS miss age-related decline\n- Covers surgery and TAVI; proposed for other transcatheter procedures (e.g. TEER)\n- Predicts QoL, complications, death; links to **prehabilitation**\n- MDT: geriatrician, anaesthetist, cardiologist, surgeon\n- Viva: quote a risk score **with** a frailty measure, never alone",
+  "sec": "Frailty before cardiac surgery and TAVI: EACTS/EAPC 2023 consensus",
+  "src": "Sündermann et al. EJCTS 2023 (abstract only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What frailty cut-offs were reported for the EACTS/EAPC 2023 consensus?",
+  "a": "- **5-m gait speed <0.8 m/s**\n- **Clinical Frailty Scale ≥4**\n- **SPPB <10**\n- **Fried phenotype ≥3** criteria\n- CT psoas area **<8.5 cm²/m² men, <6.5 women**\n- Nutrition and cognition: assess; no cut-off\n- Reported by Deutsches Ärzteblatt; not checked against paper",
+  "sec": "Frailty before cardiac surgery and TAVI: EACTS/EAPC 2023 consensus",
+  "src": "Deutsches Ärzteblatt report 27 Oct 2023 (not checked vs paper)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the ICVTS BET say about tranexamic acid dose in cardiac surgery?",
+  "a": "- High dose (>80 mg/kg) bleeds less than low (<50): Sigaut 2014 day-1 loss **820 vs 590 mL**, reoperation 6.2 vs 2.5%\n- Benefit largest in high bleeding risk\n- Seizures rise with dose (observational): Sharma 0.3% vs **2.6%**; >100 mg/kg predicts seizure (Kalavrouziotis)\n- High risk: **30 mg/kg bolus, 16 mg/kg/h, 2 mg/kg prime**; low risk: 10, 1, 1",
+  "sec": "ICVTS best evidence topics: perioperative drugs, AF prophylaxis and wound infection",
+  "src": "Hodgson, Larvin, Dearman ICVTS 2015 (full)",
+  "tag": "drug"
+ },
+ {
+  "q": "What do ICVTS BETs show about beta-blockers and statins for preventing AF after cardiac surgery?",
+  "a": "- **Beta-blockers**: NNT ~7; Crystal 2002 AF **33% → 19%**; sotalol best; no stroke reduction\n- **Statins** (2015 BET): benefit in 10 of 12 studies; Kuhn OR 0.71; ARMYDA-3 35 vs 57%; NNT 8\n- But EACTS 2024: **do not start a statin shortly before surgery** (kidney injury, III); continue existing (IIa)",
+  "sec": "ICVTS best evidence topics: perioperative drugs, AF prophylaxis and wound infection",
+  "src": "Omorphos ICVTS 2004; Goh ICVTS 2015; EACTS 2024",
+  "tag": "drug"
+ },
+ {
+  "q": "How much does posterior pericardiotomy reduce AF after CABG according to the ICVTS BET?",
+  "a": "- NNT **6**\n- Biancari 2010 meta-analysis (763): AF **10.8% vs 28.1%**, OR **0.33** (0.16–0.69)\n- Two of six trials neutral (Asimakopoulos 1997, Arbatli 2003)",
+  "sec": "ICVTS best evidence topics: perioperative drugs, AF prophylaxis and wound infection",
+  "src": "Kaleda, McCormack, Shipolini ICVTS 2012 (part read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do ICVTS BETs show on omitting ACE inhibitors and on topical antimicrobials for sternal infection?",
+  "a": "- **ACEi/ARB**: lowers SVR, predicts vasoplegia (Tuman: ≥2 vasoconstrictors 7.7 vs 4.0%; RR 2.26); evidence weak; EACTS 2024 now says consider continuing\n- **Topical antimicrobials** reduce superficial and deep infection: vancomycin RR **0.24**; gentamicin-collagen sponge RR **0.62**, mediastinitis 0.64\n- Agents, doses, definitions too varied for general recommendation",
+  "sec": "ICVTS best evidence topics: perioperative drugs, AF prophylaxis and wound infection",
+  "src": "Raja ICVTS 2008; Magro and Sousa Uva ICVTS 2021 (part read)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the seven principles of the SCTS November 2025 patient safety statement?",
+  "a": "1. Safety above all\n2. **Risk reduction, not risk avoidance** – complex patients not denied surgery\n3. Safety nets: checklists, MDT, peer review, M&M, escalation\n4. **Dual consultant operating** for high-risk cases; mentoring/proctoring for new procedures\n5. Collaborative culture\n6. Open sharing of outcomes incl. with patients\n7. Managers fund job plans for dual operating and audit",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS statement 27 Nov 2025 (summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the SCTS January 2026 statement say about retraining consultants?",
+  "a": "- For return after restriction, suspension, investigation or absence\n- Prompt fair investigation; **PPAS** may advise\n- Written learning agreement mapped to ISCP\n- **Two named supervisors** + independent educational supervisor + external mentor\n- Monthly reviews, formal **at least every 3 months**; **no on-call** at first; target **3–12 months**\n- Trust funds and signs off; SCTS advises only when invited",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS statement Jan 2026 (summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What SCTS 2026 news covers transplant, aprotinin and thoracic audit?",
+  "a": "- Transplant: services **not meeting international standards**; working group building framework\n- Aprotinin: licence suspended 2007, restricted 2013 with NAPaR registry; **52.2%** of NAPaR patients UK; statement drafted for MHRA\n- Thoracic returns 2025/26: 37/38 centres, >11,000 procedures; **minimally invasive lobectomy mortality ~0.5%**\n- Ambulatory chest drain audit from August 2026",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS Executive and sub-committee reports 2026 (summarising extracts)",
+  "tag": "number"
+ },
+ {
+  "q": "What does NICE HTG757 recommend for choosing TAVI valves?",
+  "a": "- Not enough evidence that price differences are justified\n- Offer a **range of valves**\n- If more than one suitable, use the **least expensive**\n- Enter everyone in **UK TAVI registry**\n- Registry: some in-hospital differences (stroke, AR, pacemaker), none after discharge\n- Women more often need small valves; some decline valves for religious/cultural reasons",
+  "sec": "NICE HealthTech guidance 2025 to 2026 for cardiac surgery: TAVI valves, TAVI for aortic regurgitation and microaxial flow pumps",
+  "src": "NICE HTG757 (Aug 2025; summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do NICE HTG752 and HTG775 say about TAVI for aortic regurgitation and microaxial pumps in shock?",
+  "a": "- **TAVI for native AR**: SAVR unsuitable or high risk – special arrangements; otherwise **research only**; experienced MDT, surgical backup, registry; off-label devices worse; may not suit root dilatation\n- **Percutaneous LV microaxial pump** (cardiogenic shock): evidence generation with **enhanced consent and audit**; only **primary PCI centres** with ICU expertise and bleeding protocol",
+  "sec": "NICE HealthTech guidance 2025 to 2026 for cardiac surgery: TAVI valves, TAVI for aortic regurgitation and microaxial flow pumps",
+  "src": "NICE HTG752 (2025), HTG775 (Mar 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the four phases of cardiac rehabilitation (SIGN 57)?",
+  "a": "- **1**: in hospital/after step change – evaluation, education, risk factors, mobilisation, discharge planning\n- **2**: early post-discharge, mostly home – visits, phone, Heart Manual\n- **3**: structured exercise + education – **≥2 sessions/week for ≥8 weeks**\n- **4**: long-term community maintenance\n- Comprehensive rehab after revascularisation recommended (grade A)",
+  "sec": "Cardiac rehabilitation phases 1 to 4 (SIGN 57)",
+  "src": "SIGN 57 (2002; check if replaced)",
+  "tag": "classification"
+ },
+ {
+  "q": "What cardiac rehabilitation timings should be quoted now (BACPR)?",
+  "a": "- Phase numbers are old shorthand\n- **Referral** during admission or **within 24 h** of discharge\n- **Assessment within 10 working days**\n- Programme **at least 8 weeks**\n- SIGN 57 sets no start day for exercise after sternotomy",
+  "sec": "Cardiac rehabilitation phases 1 to 4 (SIGN 57)",
+  "src": "BACPR standards (Coronary surgery tab); SIGN 57",
+  "tag": "number"
+ },
+ {
+  "q": "How common is low cardiac output syndrome after cardiac surgery, and what predicts it (EACTS 2025)?",
+  "a": "- ~**10%** develop LCOS; hospital mortality **12–24×** higher; survival with tMCS ~**40%**\n- Predictors: older age (>70), female, redo, LV/biventricular dysfunction, endocarditis with septic shock, prior MI/complex CAD, left main, renal impairment, urgent/emergency surgery for MI (esp. incomplete revascularisation), refractory shock or arrest",
+  "sec": "Who is high risk for low output, and the Heart Team decision on pre-emptive support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "Lorusso et al. EJCTS 2026;68:ezaf296 (full)",
+  "tag": "number"
+ },
+ {
+  "q": "Which risk scores and shock scores does the EACTS 2025 protected surgery consensus recommend combining?",
+  "a": "- **EuroSCORE II** and **STS** usual tools; STS gives lower mortality; EuroSCORE II poorly validated in emergencies\n- On high-dose inotropes, tMCS or CPR, add a shock score:\n  - **Vasoactive-inotropic score** (drug load)\n  - **INTERMACS** profile\n  - **SCAI stage**\n- Echo for LV/RV; CT for vascular access",
+  "sec": "Who is high risk for low output, and the Heart Team decision on pre-emptive support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "Lorusso et al. EJCTS 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "Who forms the Heart Team for protected cardiac surgery and what consent is needed?",
+  "a": "- Surgeon (leads, chooses tMCS), intensivist, interventional/HF cardiologists, anaesthetist, critical care nurse, perfusionist, pharmacist, **palliative care**\n- Standard handoffs before and after\n- Consent: risks, prolonged device dependence, escalation to transplant/LVAD, possible **futility**\n- Patient consents or chooses a **do-not-initiate MCS** order; involve palliative care and ethics early",
+  "sec": "Who is high risk for low output, and the Heart Team decision on pre-emptive support: EACTS 2025 protected cardiac surgery consensus",
+  "src": "Lorusso et al. EJCTS 2026, sections 4 and 15",
+  "tag": "viva"
+ },
+ {
+  "q": "What order should you use to read the chest X-ray after cardiothoracic surgery, and why is the film often misleading?",
+  "a": "- Order: film, **airway, lines**, mediastinum and heart, lungs, pleura, diaphragm, chest wall\n- Most are **supine AP at ~40 inches** (not 72): magnify heart and mediastinum, send blood to apices; poor breath widens mediastinum\n- Compare with last film\n- Order films for a reason: indicated films 13.0% actionable vs 3.8% routine",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Khan I (Ann Thorac Med 2009); Bharadwaj 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "Where should the tracheal tube and central line tips lie on the chest X-ray?",
+  "a": "- **ETT**: ~**5 cm above carina** (3–5 or 2–6 cm; at least 2 cm); carina T4–5; moves ~2 cm with flexion/extension; misplaced ~10%; right main bronchus → left lung collapse\n- **CVC**: low SVC at or just above cavoatrial junction – ~**two vertebral bodies** or 3–4 cm below carina; too high: thrombosis/erosion; too low: arrhythmia, perforation",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Khan I; Mathew 1; Sakthivel; Baratella",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where should the PA catheter, nasogastric tube, chest drain and pacing lead lie on the chest X-ray?",
+  "a": "- **PA catheter**: no further than proximal interlobar artery, within 2 cm of hilum; >1 cm beyond mediastinum too far; wedge opacity = infarct\n- **NG**: midline, bisecting carina, tip below left dome, **≥10 cm past GOJ**; X-ray second line after **pH 1–5.5** (NPSA 2011)\n- **Drain**: last side hole inside chest; air anterosuperior, fluid posteroinferior\n- **Pacing lead**: RV apex; beyond fat stripe = perforation",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Mathew 1; Baratella; Khan I; NPSA 2011",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where should an IABP marker lie, and how far can you trust the film?",
+  "a": "- Upper marker ~**1 cm below top of arch**, at or above carina; on CT 2–3 cm beyond left subclavian\n- Lower marker not below **L1**\n- Balloon itself radiolucent\n- Marker correct on film **96.8%** but on CT only **38.1%** (Rastan)\n- Too high: cerebral/arm flow; too low: mesenteric/renal",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves",
+  "src": "Chaturvedi Insights Imaging 2023; Mathew 2; Sakthivel",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How should Impella and ECMO cannulae appear on the chest X-ray?",
+  "a": "- **Impella CP**: inlet ~**3.5 cm** below aortic valve; outlet in ascending aorta; pigtail to apex; **Impella 5.5** no pigtail, inlet ~5 cm\n- Malposition: outlet in arch (too shallow) or coiled in LV (too deep)\n- **VV ECMO**: drainage IVC–RA, return SVC–RA; dual-lumen jugular tip in IVC\n- **VA**: peripheral arterial to iliac/aorta; central RA and ascending aorta\n- Widening mediastinum = earliest sign of bleeding after central cannulation",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves",
+  "src": "Chaturvedi 2023; Lee 2014; Mathew 2",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What does the chest X-ray show with a durable LVAD, and what predicts stroke with HeartMate 3?",
+  "a": "- HM3 and HVAD: round pump in pericardium; HM3 outflow angled, HVAD straight\n- HeartMate II: bell-shaped pump below left dome\n- HM3 inflow angle on standing PA film **<10°** predicted ischaemic stroke (sens 75%, spec 100%; 42 patients)\n- Sudden pulmonary oedema may mean pump failure; look for driveline kinks",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves",
+  "src": "Mathew 2; Schlöglhofer Artif Organs 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "What chest X-ray signs suggest sternal dehiscence?",
+  "a": "- Incidence **0.2–5%** (or 1–3%); typically around **day 9**\n- **Wandering wires**: displacement ~85%, rotation ~50%, breaks ~20%\n- Abnormal wires preceded clinical diagnosis by mean **3 days** in 70%\n- Usually 2 cm displacement of ≥2 wires; one broken wire alone means little\n- Midsternal stripe >3 mm abnormal but of little value; wire position better",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves",
+  "src": "Teaching files after Boiselle 1999 (original not read)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you locate a prosthetic valve on the chest X-ray?",
+  "a": "- **Lateral** (better): line from carina (or left main bronchus) to apex – **aortic and pulmonary above, mitral and tricuspid below**\n- Frontal: line from pulmonary bay to right cardiophrenic angle; aortic above, mitral below, tricuspid near midline (blog source; reliability questioned)\n- Bioprostheses outnumber mechanical ~4:1; stented porcine struts point in direction of flow",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 2: support devices, sternal wires and valves",
+  "src": "Saxena 2015; Radiology Key; Francis (blog)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How common are chest X-ray findings on ICU arrival after cardiac surgery, and how do you assess a wide mediastinum?",
+  "a": "- Tolsma (1,102): atelectasis **23%**, effusion 16%, congestion 16%, consolidation 5.7%, widened mediastinum 1.2%\n- LLL atelectasis ~**90%**, RLL ~60%\n- Wide mediastinum: first check it is real (supine, AP, poor breath); compare like with like\n- Suggests bleeding but not specific; globular heart = effusion; after line = perforation\n- No width threshold defines bleeding",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 3: mediastinum, pleura, collapse and oedema",
+  "src": "Tolsma 2014; Ufuk 2025; Khan I; Lee",
+  "tag": "number"
+ },
+ {
+  "q": "What are the signs of pneumothorax on a supine film, and how sensitive is it?",
+  "a": "- Air collects **anteromedially and basally**, not apex\n- Signs: **deep sulcus**, visible cardiophrenic sulcus, lowered dome, double diaphragm, crisp heart border, sharp fat pads, air in minor fissure\n- Supine film misses **29–72%**; AP sensitivity 50% vs 92% erect; US 92–100%; CT ~100%\n- Positive pressure can convert small to tension",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 3: mediastinum, pleura, collapse and oedema",
+  "src": "Omar J Trauma Manag Outcomes 2010",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the chest X-ray signs of each lobar collapse?",
+  "a": "- **LLL** (commonest in ICU): triangle behind heart; medial left dome lost\n- **LUL**: hazy hilum, lost upper left heart border, **Luftsichel**\n- **RUL**: minor fissure up and in (\"Chinese fan\")\n- **RML**: right heart border lost\n- **RLL**: right dome lost, heart border kept\n- Collapse usually worse than it looks; mucus plug can cause hypoxia with near-normal film",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 3: mediastinum, pleura, collapse and oedema",
+  "src": "Khan II (Ann Thorac Med 2009)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do haemothorax, phrenic palsy and cardiogenic oedema appear after cardiac surgery?",
+  "a": "- **Haemothorax**: rapid diffuse opacification; CT ~50 HU, layered\n- **Phrenic palsy**: **1–5%** (direct, thermal, traction); raised dome; sniff test paradoxical\n- **Cardiogenic oedema**: cardiomegaly, effusions, upper lobe diversion, septal lines, cuffing\n- ARDS usually lacks cardiomegaly and diversion\n- LVAD + new oedema → pump failure",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 3: mediastinum, pleura, collapse and oedema",
+  "src": "Ufuk 2025; Murota 2025; Khan II; Mathew 2",
+  "tag": "complication"
+ },
+ {
+  "q": "How should the pneumonectomy space fill over time?",
+  "a": "- Day 1: air, little fluid; trachea central or slightly towards space\n- Day 4–5: ~**half full**\n- 2 weeks: **80–90%** full; gas resorbed 7–14 days\n- Obliterated by 1–7 months (~4); greatest shift 6–8 months\n- Contralateral shift up to 3.5 cm on expiration acceptable\n- Level should only go up; trachea only move towards the space",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Teaching files; Chae 2006 (captions); Motas 2022",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What chest X-ray signs suggest bronchopleural fistula, empyema or haemorrhage after pneumonectomy?",
+  "a": "- **BPF**: level falls abruptly **>2 cm**; new level in filled space; space won't fill; mediastinum returns to midline (most sensitive late sign)\n- Fall <1.5 cm may be posture unless mediastinum moves\n- **Empyema**: multiple levels, enhancing pleura, mediastinum pushed away\n- **Blood or chyle**: fills fast, pushes mediastinum away\n- Trap: benign emptying – confirm with bronchoscopy, don't needle",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Williams (after Tsukada and Stark 1997); Motas; Smith 2016",
+  "tag": "complication"
+ },
+ {
+  "q": "What is expected on the X-ray after lobectomy, and what suggests persistent air leak or torsion?",
+  "a": "- Expected: air clears fast, fluid slowly; staples; **juxtaphrenic peak** and pseudo-lobar collapse after upper lobectomy\n- Air leak: most stop 24–48 h; **>5–7 days persistent**\n- **Torsion <0.4%**: middle lobe after RUL lobectomy; collapse/consolidation in unexpected place → contrast CT (tapering vessels, rotated bronchus)\n- New odd opacity early after upper lobectomy = torsion until proved otherwise",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Murota Jpn J Radiol 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "How does the STS 2026 guideline on postoperative AF differ from EACTS 2024?",
+  "a": "- STS 2026: 15 recommendations (2 I, 2 IIa, 8 IIb, 3 III)\n- **Perioperative oral amiodarone Class I**; beta-blockers **IIa**; posterior pericardiotomy **IIa**\n- EACTS 2024: low-dose beta-blocker or amiodarone only **may be considered**\n- Anticoagulation for new POAF: IIb, individualised (trade press)\n- Keep both positions, labelled",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS 2026 (Chatterjee, Ann Thorac Surg; abstract and news only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which newer documents may change the perioperative notes (December 2026 check)?",
+  "a": "- **SCA/STS 2026 DOAC consensus**: may change EACTS 2024 DOAC stop/restart intervals (abstract only)\n- **2026 ESC cardiac rehabilitation guideline**: first ESC guideline; SIGN 57 (2002) may be outdated\n- **NICE HTG764**: VA ECMO as bridge to recovery, transplant or LVAD; research only if neither likely\n- KDIGO 2026 draft: KDIGO 2012 still standard\n- PADIS 2025: dexmedetomidine over propofol; melatonin suggested",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Guideline check 15 Dec 2026 (abstracts, landing pages)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do the 2026 consensus documents on post-MI mechanical complications and iatrogenic aortic dissection say?",
+  "a": "- **Post-MI free-wall rupture, pseudoaneurysm, papillary rupture** (ESC/EACTS 2026): incidence now **<1%**; transcatheter options for high risk; role of revascularisation and MCS unresolved (journal note only)\n- **Iatrogenic aortic dissection** (EACTS 2026): routine intraoperative TOE; compare CPB line pressure with peripheral arterial line before bypass (mandatory); **CTA within 1 h** if suspected; interdisciplinary aortic team",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "CTSNet note; EACTS 2026 (full text in Cardiac 6)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the three types of ethical theory and the four principles?",
+  "a": "- **Teleological** (consequentialism, utilitarianism): outcomes guide\n- **Deontological**: duty central; some acts wrong whatever consequences\n- **Virtue-based**: honesty, competence, compassion\n- Principles: **autonomy, beneficence, non-maleficence, justice**\n- Apply by evaluating the case, balancing conflicts, assimilating circumstances",
+  "sec": "Ethics in cardiothoracic surgery (TSRA ch. 125)",
+  "src": "TSRA Review 3rd ed. ch. 125",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the Jonsen four-box model?",
+  "a": "- **Medical indications** (beneficence, non-maleficence): problem, goals, probability of success\n- **Patient preferences** (autonomy): informed, capacity, prior wishes, surrogate\n- **Quality of life**: prospects, deficits, provider bias, withdrawal, comfort\n- **Contextual features** (justice): conflicts of interest, family, confidentiality, resources, religion, law, research",
+  "sec": "Ethics in cardiothoracic surgery (TSRA ch. 125)",
+  "src": "TSRA ch. 125, Table 125-1",
+  "tag": "classification"
+ },
+ {
+  "q": "What does TSRA ch. 125 say about professional conduct, consent and capacity?",
+  "a": "- Tell patients who will operate, including trainees' level\n- **Disclose errors** honestly – reduces litigation\n- Report colleagues endangering patients\n- Risk aversion may make surgeons refuse high-risk cases; public reporting ethically justified\n- Lacking capacity: guardian, proxy, surrogate; emergency: life-saving treatment in best interests\n- Frailty and ongoing high-risk behaviour may contraindicate surgery",
+  "sec": "Ethics in cardiothoracic surgery (TSRA ch. 125)",
+  "src": "TSRA ch. 125 (US-focused)",
+  "tag": "viva"
+ },
+ {
+  "q": "What does TSRA ch. 125 say about innovation, life-sustaining technology and conflicts of interest?",
+  "a": "- New techniques: industry training guidance, **extended proctoring**, tell patients, join post-market registries\n- Device development: start with technology transfer office\n- VAD/ECMO consent: portray recovery accurately; manage expectations\n- Conflicts: **financial, commitment, conscience**; disclose; consider non-conflicted colleague",
+  "sec": "Ethics in cardiothoracic surgery (TSRA ch. 125)",
+  "src": "TSRA ch. 125",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the milestones of research ethics?",
+  "a": "- Nuremberg Code, Declaration of Helsinki, Common Rule\n- Tuskegee, Willowbrook: unethical experiments\n- Salgo (1957), Natanson (1960): disclosure and self-determination\n- **Belmont Report (1979)**: autonomy, beneficence, justice\n- **Common Rule (1991)**: IRBs\n- 21st Century Cures Act (2016): consent waiver for minimal risk\n- STROBE (observational), CONSORT (trials)",
+  "sec": "Ethics in cardiothoracic surgery (TSRA ch. 125)",
+  "src": "TSRA ch. 125",
+  "tag": "viva"
+ },
+ {
+  "q": "How are ESC classes and levels of evidence defined in the 2025 VHD guideline?",
+  "a": "- **I**: recommended/indicated\n- **IIa**: should be considered\n- **IIb**: may be considered\n- **III**: not recommended\n- **A**: multiple RCTs/meta-analyses; **B**: single RCT or large non-randomised; **C**: consensus, small/retrospective, registries\n- ≥75% Task Force agreement; replaces 2021",
+  "sec": "2025 ESC/EACTS valvular heart disease guidelines: framework, Heart Team and patient evaluation",
+  "src": "Praz, Borger et al. Eur Heart J 2025;46:4635 (Tables 1–2)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the main new themes of the 2025 ESC/EACTS VHD guideline?",
+  "a": "- Complex patients in high-volume centres within networks\n- 3D echo, CCT, CMR central\n- **Atrial vs ventricular SMR** distinction\n- Intervention for severe AS **irrespective of symptoms**, LVEF, flow reserve\n- TAVI vs SAVR by Heart Team (age, risk, anatomy, lifetime management)\n- Concomitant TV repair at left-sided surgery\n- Unified SVD definitions; sex-specific section",
+  "sec": "2025 ESC/EACTS valvular heart disease guidelines: framework, Heart Team and patient evaluation",
+  "src": "2025 ESC/EACTS VHD guideline, section 2.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who forms the Heart Team and what does a Heart Valve Centre require (ESC/EACTS 2025)?",
+  "a": "- Core: treating cardiologist, imaging specialist, cardiac surgeon, interventional cardiologist; nurses coordinate\n- Extended: HF, EP, geriatrician, anaesthetist, intensivist, others\n- Centre: on-site cardiology and surgery **24/7**; regular meetings with SOPs; hybrid lab desirable; high volume; multimodality imaging; Heart Valve Clinic; continuous data review incl. PROMs; education\n- Patient preference central but recommendation on objective risk/benefit",
+  "sec": "2025 ESC/EACTS valvular heart disease guidelines: framework, Heart Team and patient evaluation",
+  "src": "2025 ESC/EACTS VHD guideline, Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What procedure volumes are associated with better outcomes in the 2025 VHD guideline?",
+  "a": "- Surgical MV: ~**25 per operator/year**\n- TAVI: ~**50 per operator/year** (~100 per centre)\n- M-TEER: cumulative ~**50** per operator or centre\n- T-TEER: **>20 per site/year**\n- No national numbers set",
+  "sec": "2025 ESC/EACTS valvular heart disease guidelines: framework, Heart Team and patient evaluation",
+  "src": "2025 ESC/EACTS VHD guideline, section 3.1.2",
+  "tag": "number"
+ },
+ {
+  "q": "Which surgical valve procedures should ideally be done in the most experienced centres?",
+  "a": "- High-risk (LV and/or RV impairment)\n- Redo\n- Minimally invasive and robotic valve surgery\n- **Complex MV repair** (Barlow, anterior/bileaflet prolapse, high SAM risk, severe MAC)\n- AV repair; **Ross**\n- Valve + complex aortic surgery\n- Endocarditis surgery",
+  "sec": "2025 ESC/EACTS valvular heart disease guidelines: framework, Heart Team and patient evaluation",
+  "src": "2025 ESC/EACTS VHD guideline, Table 6",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should risk be stratified before valve intervention (ESC/EACTS 2025)?",
+  "a": "- **EuroSCORE II and STS-PROM** both calibrated; logistic EuroSCORE I overestimated\n- Surgical scores overestimate risk in TAVI candidates; **TRI-SCORE** for isolated TV surgery\n- Poorly captured: CAD, multivalve, RV dysfunction, CKD; porcelain aorta, mobile atheroma, prior radiotherapy favour transcatheter\n- Frailty (Fried, HFRS); PROMs (QoR-15, KCCQ)\n- **Natriuretic peptide ratio** strong predictor of mortality",
+  "sec": "2025 ESC/EACTS valvular heart disease guidelines: framework, Heart Team and patient evaluation",
+  "src": "2025 ESC/EACTS VHD guideline, section 5",
+  "tag": "decision"
+ },
+ {
+  "q": "How should coronary disease be assessed before valve intervention (ESC/EACTS 2025)?",
+  "a": "- **CCTA** if pre-test likelihood ≤50% (**I B**; was IIa C)\n- **Invasive angiography** if >50% (I C), and in severe ventricular SMR\n- Omit invasive angiography in TAVI if planning CT excludes CAD (**IIa B**, new)\n- CCTA in elderly TAVI: sensitivity 95–97%, specificity 68–73%",
+  "sec": "2025 ESC/EACTS VHD guidelines: coronary disease, AF and associated conditions",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is coronary revascularisation recommended with valve surgery or TAVI (ESC/EACTS 2025)?",
+  "a": "- **CABG** with valve surgery: stenosis **≥70%** (≥50% left main) – I C; 50–70% IIa C\n- **PCI with TAVI**: **≥90%** in ≥2.5 mm segments – **IIa B** (new)\n- PCI ≥70% proximal with transcatheter: IIb B\n- **NOTION-3** (455): routine PCI reduced death/MI/urgent revasc, driven by ≥90% lesions, more bleeding\n- ACTIVATION: ≥70% failed non-inferiority",
+  "sec": "2025 ESC/EACTS VHD guidelines: coronary disease, AF and associated conditions",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 1",
+  "tag": "trial"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 recommend for AF in native valve disease?",
+  "a": "- **DOACs over VKA** in AF with AS, AR or MR (I A)\n- DOACs **not** in rheumatic MS with MVA **≤2.0 cm²** (III B)\n- **Concomitant surgical ablation** in MV surgery (I A; was IIa)\n- **Surgical LAA closure** with valve surgery (I B; was IIa)\n- Ablation in non-MV surgery IIa B",
+  "sec": "2025 ESC/EACTS VHD guidelines: coronary disease, AF and associated conditions",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did LAAOS III show?",
+  "a": "- Surgical LAA occlusion in AF with **CHA2DS2-VASc ≥2** at cardiac surgery\n- Stroke or systemic embolism reduced by **33%** at mean 3.8 years\n- Confirmed by meta-analysis of four RCTs\n- Benefit consistent with VKA, DOAC or no OAC (no OAC only 10%)",
+  "sec": "2025 ESC/EACTS VHD guidelines: coronary disease, AF and associated conditions",
+  "src": "2025 ESC/EACTS VHD guideline, section 6",
+  "tag": "trial"
+ },
+ {
+  "q": "How should radiation-induced valve disease be screened and managed?",
+  "a": "- Appears decades after lymphoma, breast, thoracic cancer RT\n- **TTE 10 years after radiation, then every 5 years**\n- Also: calcification, proximal CAD, restriction, constriction, lung disease, poor wound healing\n- Traditional scores **underestimate** risk\n- TAVI proposed for radiation AS (limited data); oncologist in Heart Team",
+  "sec": "2025 ESC/EACTS VHD guidelines: coronary disease, AF and associated conditions",
+  "src": "2025 ESC/EACTS VHD guideline, section 6.3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2025 VHD guideline say on rheumatic prophylaxis, cardiogenic shock and palliative care?",
+  "a": "- RHD commonest cause of VHD death worldwide; **benzathine penicillin 1.2 million IU every 3–4 weeks for 10 years**\n- Acute decompensated AS: up to 25% of AS admissions; shock 1.6–3.2%; TAVI replaced BAV; 30-day mortality 13–19%\n- Acute AR: surgery; fast pacing as bridge\n- Early palliative care for advanced VHD unsuitable for intervention",
+  "sec": "2025 ESC/EACTS VHD guidelines: coronary disease, AF and associated conditions",
+  "src": "2025 ESC/EACTS VHD guideline, sections 6.4–6.6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC/EACTS 2025 say about choosing a mechanical valve?",
+  "a": "- MHV **should be considered** with long life expectancy and no contraindication to OAC (**IIa B**, new)\n- MHV may be considered with clear indication for long-term OAC (IIb C)\n- Aortic: MHV generally preferred **<60 years**, BHV **>65 years**",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "decision"
+ },
+ {
+  "q": "How did anticoagulation recommendations for mechanical valves change in 2025?",
+  "a": "- Lifelong VKA: **I A** (was I B)\n- INR targets by type, position, risk (I A, new); patient education (I A, new)\n- Self-monitoring in trained patients: I A\n- Bridging + VKA **within 24 h** or when safe (I B)\n- Add **ASA 75–100 mg** with symptomatic atherosclerosis (**IIa B**; was IIb)\n- **DOACs and/or DAPT** not recommended (III A)",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a mechanical valve managed for elective non-cardiac surgery (ESC/EACTS 2025)?",
+  "a": "- **Continue VKA** for minor procedures (I A, new)\n- Major surgery: stop **≥4 days**, INR <1.5, resume within 24 h (I B)\n- Bridging only with thromboembolic risk factors (**IIa B**; down from I)\n- New-generation aortic MHV, no risk factors: interrupt 3–4 days **without bridging** may be considered (IIb B, new)",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "guideline"
+ },
+ {
+  "q": "What antithrombotic therapy follows a biological valve, TAVI or surgical repair (ESC/EACTS 2025)?",
+  "a": "- Lifelong ASA from 3 months after surgical BHV without OAC indication (IIb C)\n- TAVI: **ASA 12 months** (I A), long-term thereafter (IIa C); **DAPT not recommended** (III B); routine OAC III A\n- MV/TV repair: **OAC (VKA or DOAC) 3 months** (IIa B); ASA if high bleeding risk (IIb B)\n- Continue OAC with clear indication at BHV implant (I B)",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should paravalvular leak and prosthetic dysfunction be managed (ESC/EACTS 2025)?",
+  "a": "- Heart Team chooses transcatheter vs surgical PVL closure (**I C**; was IIa)\n- Transcatheter closure for suitable PVL with regurgitation/haemolysis (IIa B; no longer limited to high risk)\n- Reoperation for symptomatic MHV dysfunction not due to thrombosis (I C, new)\n- Transfemoral aortic **valve-in-valve** at intermediate or high risk (IIa B)\n- Transvenous mitral/tricuspid ViV (IIa B; was IIb)",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is prosthetic valve thrombosis managed (ESC/EACTS 2025)?",
+  "a": "- **TOE and/or 4D-CT** to confirm (I C, new)\n- Obstructive MHV thrombosis with NYHA III–IV: **Heart Team** chooses redo replacement or **low-dose slow-infusion fibrinolysis** (I B)\n- 2021 regimens: rtPA 10 mg bolus + 90 mg over 90 min with UFH, or streptokinase 1.5 million U over 60 min\n- BHV thrombosis: **VKA before reintervention** (I B)",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is intervention indicated for mixed moderate AS and moderate AR (ESC/EACTS 2025)?",
+  "a": "- Symptomatic with mean gradient **≥40 mmHg** or Vmax **≥4.0 m/s** (I B)\n- Asymptomatic with Vmax ≥4.0 m/s and **LVEF <50%** not due to other disease (I C)\n- Also new: MV surgery for severe MR when operating on another valve (I C)",
+  "sec": "2025 ESC/EACTS VHD guidelines: new and revised recommendations on prosthetic valves and antithrombotic therapy",
+  "src": "2025 ESC/EACTS VHD guideline, Tables 3–4",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which patient factors favour a mechanical valve and which favour a biological valve (ESC/EACTS 2025)?",
+  "a": "- **MHV**: younger, long life expectancy, pre-existing indication for long-term OAC, MHV already in another position\n- **BHV**: shorter life expectancy, high bleeding risk (frailty, comorbidity), contemplating pregnancy, stable INR unlikely\n- Also weigh lifestyle and patient preference\n- **Ross** is an alternative to MHV in the young, at expert centres",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 13",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the classes of recommendation for choosing a mechanical valve in ESC/EACTS 2025 Table 13?",
+  "a": "- Informed patient's wish, no OAC contraindication: **I C**\n- Long life expectancy: **IIa B**\n- Age **<60 aortic, <65 mitral**: **IIa C**\n- Existing MHV in another position: IIa C\n- Clear indication for long-term OAC: IIb C",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 13",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the classes of recommendation for choosing a biological valve in ESC/EACTS 2025 Table 13?",
+  "a": "- Informed patient's wish: **I C**\n- Good-quality VKA unlikely, high bleeding risk or short life expectancy: **I C**\n- Age **>65 aortic, >70 mitral**: **IIa C**\n- Women contemplating pregnancy: IIa C",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 13",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the evidence show for mechanical against biological valves between 50 and 70 years?",
+  "a": "- Some studies: lower mortality with MHV in aortic **<60 years** and mitral **<65 years**\n- Others: no difference\n- Mostly **observational**; adequately powered RCTs needed\n- BHV performance varies considerably between models",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "viva"
+ },
+ {
+  "q": "How should prosthetic valves be followed up (ESC/EACTS 2025)?",
+  "a": "- **Lifelong** clinical and echo follow-up for all\n- BHV: TTE **within 3 months, at 1 year, then annually**, sooner with symptoms\n- TOE for any suspected dysfunction or endocarditis; add CT and PET-CT in endocarditis if unclear and to find foci\n- Cinefluoroscopy (MHV) and CT for thrombus or pannus\n- Re-image after treating MHV thrombosis even if gradients normalise",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is anticoagulation started after mechanical valve implantation, and what happens without it?",
+  "a": "- UFH or LMWH bridging plus VKA **within 24 h** or when safe\n- Stop heparin when INR in range on **2 consecutive days**\n- UFH may bleed slightly less than LMWH (no RCTs)\n- No anticoagulation: embolism or valve thrombosis **12% per year aortic, 22% per year mitral** (first-generation MHVs)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "number"
+ },
+ {
+  "q": "What INR targets apply to mechanical valves (ESC/EACTS 2025 Table 10)?",
+  "a": "- Current bileaflet or single-tilting **aortic**, no risk factors: **2.5 (2–3)**; 2 (1.5–2.5) if high bleeding risk\n- Same with prothrombotic factors: **3 (2.5–3.5)**\n- Any **mitral/tricuspid** MHV, or ball-in-cage/tilting disc anywhere: **3 (2.5–3.5)**\n- Same with prothrombotic factors: **3.5 (3–4)**; or add low-dose ASA if very high risk",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Table 10",
+  "tag": "number"
+ },
+ {
+  "q": "Which prothrombotic factors raise the INR target for a mechanical valve?",
+  "a": "- Inherited or acquired hypercoagulable state\n- **LVEF <35%**\n- AF with significant mitral stenosis\n- Major thrombotic event **within 12 months** (cardioembolic stroke, DVT, PE)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "A patient with a mechanical valve has an embolic stroke despite an adequate INR. How is anticoagulation changed?",
+  "a": "- Raise the INR target and range **by 0.5**, or add **ASA 75–100 mg/day** (IIa C)\n- Adequate time in range is usually >60%\n- Cost of adding antiplatelets to VKA: bleeding OR **3.55** with clopidogrel, **1.50** with ASA",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 14",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage a high INR without bleeding on a VKA with a mechanical valve?",
+  "a": "- INR **4.5–10.0**: withhold VKA; oral vitamin K1 adds no benefit (trend to harm)\n- INR **>10.0**: oral vitamin K1 **2.0–3.0 mg**, avoiding overcorrection\n- PPIs cut upper GI bleeding by about 40% on VKA",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you reverse a VKA for life-threatening bleeding in a patient with a mechanical valve?",
+  "a": "- Stop VKA; **four-factor PCC** (non-activated) in preference to FFP\n- Starting dose **12.5 IU/kg** instead of 25 may be considered with more thrombogenic MHVs\n- Vitamin K1: IV corrects INR about 4 h faster than oral, same at 24 h\n- Restart VKA once bleeding is controlled",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "drug"
+ },
+ {
+  "q": "For which procedures should a VKA be continued in a patient with a mechanical valve?",
+  "a": "- Skin surgery\n- Minor eye surgery, including cataract under topical anaesthesia\n- Dental cleaning, caries treatment and extractions\n- Pacemaker or device implantation\n- Diagnostic catheterisation\n- Low-bleeding-risk endoscopic and genitourinary procedures\n- Topical antifibrinolytic or haemostatic agents may help",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you run bridging for major non-cardiac surgery in a mechanical valve patient at moderate-to-high risk?",
+  "a": "- Stop VKA **at least 4 days** before; INR **<1.5** on the day\n- LMWH (UFH if CKD stage IV or V) once INR falls below range\n- Resume VKA and heparin **within 24 h**; VTE prophylaxis\n- Anti-Xa monitoring in severe obesity or underweight\n- Urgent major surgery: four-factor PCC to correct INR",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 1 (choice, follow-up, mechanical valve anticoagulation)",
+  "src": "2025 ESC/EACTS VHD guideline, Table 11",
+  "tag": "technique"
+ },
+ {
+  "q": "What antithrombotic options and evidence apply after a surgical bioprosthesis without an OAC indication?",
+  "a": "- **Aortic**: ASA or VKA for 3 months (IIa B); 3 months of VKA gave more major bleeding than ASA without fewer deaths or emboli (low power); no DOAC data\n- **Mitral or tricuspid**: VKA for 3 months (IIa B)\n- **Aortic valve repair**: ASA for 3 months (IIa C)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 16",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did POPular TAVI cohort A and GALILEO show?",
+  "a": "- **POPular TAVI cohort A** (no OAC indication): ASA alone reduced bleeding, and bleeding or thromboembolism, against DAPT at 1 year\n- **GALILEO**: rivaroxaban 10 mg plus ASA against DAPT **stopped early** for more death or thromboembolism and more bleeding\n- So no routine DOAC after TAVI without an indication",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "trial"
+ },
+ {
+  "q": "What do the trials show for TAVI patients who already need anticoagulation?",
+  "a": "- **POPular TAVI cohort B**: OAC alone bled less than OAC plus clopidogrel; non-inferior for ischaemic events (wide margin)\n- **ENVISAGE-TAVI-AF**: edoxaban non-inferior to VKA for the composite, but more major bleeding\n- **ATLANTIS**: apixaban not superior to VKA\n- No definitive VKA against DOAC recommendation; OAC itself is I B",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "trial"
+ },
+ {
+  "q": "How is anticoagulation handled after a surgical bioprosthesis in a patient with AF?",
+  "a": "- Lifelong OAC (**I B**)\n- **DOAC over VKA after 3 months** in AF (IIa B)\n- Continuing a DOAC earlier may be considered (IIb B)\n- Restart a pre-existing DOAC when surgically safe, usually within **2–3 days**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 16",
+  "tag": "drug"
+ },
+ {
+  "q": "What antithrombotic regimens are used after transcatheter mitral or tricuspid procedures?",
+  "a": "- Transcatheter BHV: VKA for **≥3 months** common; DOACs an alternative\n- Without baseline OAC: usually OAC for at least 6 months or indefinitely, especially tricuspid\n- **TEER**: usually long-term single antiplatelet (ASA)\n- About 50% of MR and 80–90% of TR candidates are already anticoagulated for AF",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "drug"
+ },
+ {
+  "q": "How are structural valve deterioration and bioprosthetic valve failure defined?",
+  "a": "- **SVD**: intrinsic permanent change (wear, leaflet disruption, fibrosis, calcification, stent or strut fracture or deformation)\n- Thrombosis and endocarditis are separate but can cause SVD\n- **BHV failure**: SVD plus symptoms, LV or RV dilatation/dysfunction, or PH\n- Compare with TTE at discharge or 1–3 months; first exclude PVL, PPM, thrombosis and endocarditis",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "classification"
+ },
+ {
+  "q": "What defines moderate and severe haemodynamic deterioration of an aortic bioprosthesis?",
+  "a": "Against the echo at 1–3 months:\n- **Moderate**: mean gradient up ≥10 to **≥20 mmHg**, with EOA down ≥0.3 cm² or ≥25% and/or DVI down ≥0.1 or ≥20%; or new/≥1 grade rise to ≥moderate AR\n- **Severe**: gradient up ≥20 to **≥30 mmHg**, with EOA down ≥0.6 cm² or ≥50% and/or DVI down ≥0.2 or ≥40%; or ≥2 grade rise to ≥moderate-to-severe AR",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Table 12",
+  "tag": "number"
+ },
+ {
+  "q": "What defines moderate and severe haemodynamic deterioration of a mitral bioprosthesis?",
+  "a": "- **Moderate**: DVI up ≥0.4 or ≥20% to **≥2.2**, or EOA down ≥0.5 cm² or ≥25% to **<1.5 cm²**, usually gradient up ≥5 mmHg; or new MR ≥moderate\n- **Severe**: DVI up ≥0.8 or ≥40% to **≥2.7**, or EOA down ≥1.0 cm² or ≥50% to **<1 cm²**, usually gradient up ≥10 mmHg; or ≥moderate-to-severe MR",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Table 12",
+  "tag": "number"
+ },
+ {
+  "q": "How do you choose between redo surgery and valve-in-valve for a failed bioprosthesis?",
+  "a": "- Heart Team: reoperation risk, anatomy, **coronary obstruction** risk, prosthesis type and size\n- Aortic valve-in-valve in a small valve risks **PPM**\n- Mitral and tricuspid BHVs are larger, so transseptal valve-in-valve is attractive\n- Mitral valve-in-valve: exclude **LVOT obstruction**, especially in small hypertrophied ventricles",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the clinical impact of prosthesis-patient mismatch, and when is reoperation considered?",
+  "a": "- Severe aortic PPM: worse QoL, more rehospitalisation and reintervention, possibly lower survival (inconsistent)\n- Moderate PPM: commoner, limited impact\n- Mitral and tricuspid PPM poorly defined\n- Reoperation considered for **symptomatic severe PPM**, particularly at low risk\n- Prevent where possible (projected indexed EOA; concept challenged)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "complication"
+ },
+ {
+  "q": "When does a paravalvular leak need reoperation, and what if intervention is contraindicated?",
+  "a": "- **Reoperate (I C)**: PVL due to endocarditis, or haemolysis needing repeated transfusion or causing HF symptoms\n- Diagnose with systematic TOE; haemolysis by LDH and haptoglobin\n- Transcatheter closure if size and location suitable (avoid MHV leaflet interference)\n- Contraindicated: iron, erythropoietin, **beta-blockers** to reduce haemolysis",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 17",
+  "tag": "decision"
+ },
+ {
+  "q": "Which valve patients need antibiotic prophylaxis against endocarditis, and for which procedures?",
+  "a": "- **Recommended**: any prosthetic valve (including transcatheter), repair with prosthetic material, previous endocarditis\n- **Should be considered**: after transcatheter mitral or tricuspid repair\n- For dental extractions, oral surgery, and procedures manipulating the gingiva or peri-apical region",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, section 14",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is HALT, how common is it and when is it treated?",
+  "a": "- Leaflet thickening on CT, with or without reduced leaflet motion\n- Found in **10–30%** of aortic BHVs; significance uncertain\n- Routine CT screening **not indicated**\n- Raised gradients plus confirmed HALT and restricted motion: OAC (DOAC or VKA) at least until resolution (**IIa B**)",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Rec. Table 17",
+  "tag": "complication"
+ },
+ {
+  "q": "What favours surgery and what favours fibrinolysis in obstructive mechanical valve thrombosis?",
+  "a": "- **Surgery**: recurrent event, possible pannus, cardiogenic shock, large thrombus, thromboembolism, contraindication to fibrinolysis\n- **Low-dose slow fibrinolysis**: high surgical risk or right-sided prosthesis\n- Large thrombus (**>10 mm** in text, ≥10 mm in figure) with embolism: surgery IIa C\n- Subtherapeutic INR: restore anticoagulation promptly",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
+  "src": "2025 ESC/EACTS VHD guideline, Figure 20",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage severe aortic stenosis in a patient needing non-cardiac surgery?",
+  "a": "- Life-saving time-critical: proceed, careful monitoring, avoid rapid volume shifts, treat arrhythmia\n- Urgent high-risk: consider **TAVI or balloon valvuloplasty** first (beware acute severe AR)\n- Urgent low/intermediate-risk: relatively safe\n- Elective with symptoms, LV dysfunction or high-risk surgery: Heart Team for **SAVR or TAVI** first\n- Asymptomatic, low-moderate risk: go ahead",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, Figure 21",
+  "tag": "decision"
+ },
+ {
+  "q": "How do mitral stenosis and regurgitant lesions affect non-cardiac surgery?",
+  "a": "- **MS**: safe if MVA >1.5 cm², or asymptomatic MVA ≤1.5 with SPAP <50 mmHg; if symptomatic or SPAP >50, PMC before high-risk surgery; control rate and fluid, avoid arterial vasodilators\n- **Severe MR/AR**, asymptomatic, preserved LV: usually safe\n- **Ventricular SMR**: optimise drugs; consider TEER\n- AR meeting criteria: treat valve before elective intermediate/high-risk surgery",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, NCS section",
+  "tag": "decision"
+ },
+ {
+  "q": "Which valve and aortic lesions should be corrected before pregnancy?",
+  "a": "- MS with **MVA <1.5 cm²**, even if asymptomatic (PMC first)\n- Severe AS with symptoms, abnormal exercise test or LV systolic dysfunction\n- Marfan aorta **>45 mm** (40–45 mm may be considered with dissection risk factors)\n- BAV aneurysm **≥50 mm**\n- Regurgitant lesions: well tolerated, no prophylactic intervention without I or IIa indication",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, pregnancy section",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which prosthesis is advised for a woman planning pregnancy, and why?",
+  "a": "- **BHV** recommended; early SVD is a concern\n- Avoid MHV: VKA **teratogenicity** and bleeding\n- **Ross** may be considered at expert centres\n- Valve-in-valve may later bridge to an MHV",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, pregnancy section",
+  "tag": "decision"
+ },
+ {
+  "q": "How do mitral and aortic stenosis behave in pregnancy, and when do you intervene?",
+  "a": "- Stenotic gradients rise about **50%**, mainly first to second trimester\n- **MS**: HF in one third (MVA <1.5 cm²) or one half (<1.0 cm²); PMC if symptoms or SPAP >50 mmHg persist despite diuretics and beta-1 blockers, preferably **after week 20**\n- **AS**: HF in up to 25% of symptomatic; TAVI in very selected patients, or balloon valvuloplasty\n- Bypass: high fetal loss, last resort",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, pregnancy section",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is anticoagulation managed in pregnancy with a mechanical valve, and what are the risks?",
+  "a": "- VKA more effective than LMWH but more fetal risk\n- Warfarin **≤5 mg/day**: continue throughout, switch to UFH before delivery\n- Higher doses: LMWH at least twice daily with strict **anti-Xa** monitoring in the first trimester\n- Cohort of 212 women: valve thrombosis **4.7%**, haemorrhage **23.1%**",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, pregnancy section",
+  "tag": "drug"
+ },
+ {
+  "q": "When is caesarean section indicated in a pregnant woman with valve disease?",
+  "a": "Vaginal delivery is first choice. Caesarean for:\n- Obstetric indication\n- Severe MS or AS\n- Ascending aorta **>45 mm**\n- Severe pulmonary hypertension\n- Labour starting on OAC\n- Key messages also list acute intractable HF and aggressive aortic pathology",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, pregnancy section",
+  "tag": "decision"
+ },
+ {
+  "q": "How does aortic stenosis differ in women, and what did RHEIA show?",
+  "a": "- More breathlessness; less calcium, more fibrosis; smaller cavity, higher LVEF; paradoxical low-flow common\n- Suggested low-flow SVi: **<40 mL/m² men, <32 women**\n- SAVR mortality higher in women (hypertrophy, small annulus, PPM)\n- **RHEIA** (443 women, mean 73): TAVI better than SAVR for death, stroke or rehospitalisation at 1 year, driven by rehospitalisation",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, sex-specific section",
+  "tag": "trial"
+ },
+ {
+  "q": "How do mitral and tricuspid regurgitation differ in women (ESC/EACTS 2025)?",
+  "a": "- MR: suggested lower thresholds **LVESD 36 mm, LVESDi 1.8 cm/m²**; LVEF threshold similar (58%) but higher mortality\n- Prolapse with annular abnormality and papillary/inferobasal fibrosis: sudden death risk even without severe MR\n- Atrial SMR: 58% women, 42% men\n- TR: commoner, faster progression (HFpEF, AF), usually secondary; no sex difference in adverse events after treatment",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: non-cardiac surgery, pregnancy and sex-specific points",
+  "src": "2025 ESC/EACTS VHD guideline, sex-specific section",
+  "tag": "number"
+ },
+ {
+  "q": "What clinical, laboratory and functional assessment does ESC 2024 advise in peripheral arterial and aortic disease?",
+  "a": "- Pulses, bruits (femoral, carotid, abdominal), legs and feet\n- Bloods: lipids (**lipoprotein(a) once in a lifetime**), glucose, HbA1c, renal, FBC, coagulation, liver, electrolytes, CRP, ESR\n- **Graded treadmill** is the gold standard for walking; add 6-minute walk\n- SF-36 for quality of life; depression and anxiety common after dissection or aortic surgery",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline (Mazzolai), section 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the risk factor targets in peripheral arterial and aortic disease (ESC 2024)?",
+  "a": "- Systolic BP **120–129**, diastolic **70–79 mmHg**\n- LDL-C **<1.4 mmol/L** (<55 mg/dL)\n- HbA1c **<7%** (53 mmol/mol)\n- BMI 20–25 kg/m²\n- Waist <94 cm men, <80 cm women",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Figure 7",
+  "tag": "number"
+ },
+ {
+  "q": "What lifestyle advice does ESC 2024 give in peripheral arterial and aortic disease?",
+  "a": "- **Stop smoking** of any kind (I A); nicotine replacement, varenicline, bupropion\n- **Mediterranean-type diet** (I A)\n- PAD: low- to moderate-intensity aerobic exercise (I A)\n- Aortic disease: exercise after risk stratification (IIa C); limit isometric exercise; avoid cocaine and stimulants\n- E-cigarettes may aid quitting, but avoid dual use (IIb C)",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which blood pressure drugs are preferred in PAAD, and what about renal artery stenosis and beta-blockers?",
+  "a": "- **ACEI or ARB first line** (IIa B); never combine the two\n- Unilateral RAS: include ACEI/ARB (**I B**)\n- Bilateral RAS: ACEI/ARB only with close renal monitoring (IIb B)\n- Beta-blockers do not worsen walking or limb events in claudication; avoid excessive bradycardia in CLTI",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 8",
+  "tag": "drug"
+ },
+ {
+  "q": "When should a more lenient blood pressure goal be used in PAAD (ESC 2024)?",
+  "a": "- Goal such as **<140/90 mmHg**\n- **Should be considered** (IIa C): age ≥85, residential care, symptomatic orthostatic hypotension\n- **May be considered** (IIb C): clinically severe frailty, life expectancy <3 years\n- If 120–129 not tolerated: as low as reasonably achievable",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 8",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the lipid-lowering ladder in PAAD, and how has the LDL target changed?",
+  "a": "- Statin in all PAD (I A) → add **ezetimibe** (I B) → add **PCSK9 inhibitor** (I A)\n- Statin-intolerant: bempedoic acid (I B)\n- Triglycerides >1.5 mmol/L: icosapent ethyl 2 g b.i.d. (IIb B); **fibrates III**\n- Target **<1.4 mmol/L and >50% reduction** (I A); 2017 was <1.8 mmol/L or >50% (I C)",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 9",
+  "tag": "drug"
+ },
+ {
+  "q": "What class of recommendation do statins carry for slowing aneurysm growth (ESC 2024)?",
+  "a": "- Abdominal aortic aneurysm, to reduce growth and rupture: **IIa B**\n- Thoracic aortic aneurysm: **IIb B**",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 9",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is type 2 diabetes treated in PAAD (ESC 2024)?",
+  "a": "- **SGLT2 inhibitor** and **GLP-1 receptor agonist** with proven CV benefit, independent of HbA1c (both I A)\n- HbA1c <53 mmol/mol (7%); <69 (8.5%) with limited life expectancy\n- Avoid hypoglycaemia (I B); metformin if more control needed (IIa B)",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 10",
+  "tag": "drug"
+ },
+ {
+  "q": "What do the trials show for SGLT2 inhibitors and GLP-1 agonists in patients with PAD?",
+  "a": "- **EMPA-REG** PAD subgroup: CV death HR **0.57**, all-cause death HR **0.62**; amputation 5.5% vs 6.3% (NS)\n- **CANVAS**: more amputations with canagliflozin, not confirmed in **CREDENCE**\n- **LEADER** and **SUSTAIN-6** PAD subgroups: non-significant MACE trends (HR 0.77 and 0.61)",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, section 7",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the basic antithrombotic principle in symptomatic peripheral arterial and aortic disease?",
+  "a": "- Without another indication for OAC: long-term **single antiplatelet therapy**\n- Adding a second antiplatelet or low-dose anticoagulant depends on ischaemic and bleeding risk and on procedures such as endovascular therapy\n- **OAC3 PAD** score for bleeding risk",
+  "sec": "Secondary prevention in peripheral arterial and aortic disease: optimal medical therapy (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you interpret the ankle-brachial index and its alternatives?",
+  "a": "- ABI **≤0.90** confirms PAD (sensitivity 68–84%, specificity 84–99%)\n- ABI **>1.40**: non-compressible arteries (diabetes, renal failure, age) → use **TBI, ≤0.70** pathological\n- Post-exercise: fall >20%, or ankle pressure fall >30 mmHg\n- TcPO2 >30 mmHg favours healing; <10 poor prognosis",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, section 5.3",
+  "tag": "number"
+ },
+ {
+  "q": "How is chronic limb-threatening ischaemia defined?",
+  "a": "- Critical haemodynamics: ankle pressure **<50 mmHg**, toe pressure **<30 mmHg** or TcPO2 **<30 mmHg**\n- Plus rest pain, non-healing ulcer **>2 weeks**, or gangrene\n- Rutherford 4–6, Fontaine III–IV",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Table 7",
+  "tag": "classification"
+ },
+ {
+  "q": "How do the Rutherford and Fontaine classifications of PAD match up?",
+  "a": "- Asymptomatic: **0 / I**\n- Mild claudication: **1 / IIa** (non-disabling)\n- Moderate: **2 / IIb** (disabling); severe: **3 / IIb**\n- Rest pain: **4 / III**\n- Minor tissue loss: **5 / IV**; major: **6 / IV**",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Table 7",
+  "tag": "classification"
+ },
+ {
+  "q": "How common is PAD, and what is its natural history?",
+  "a": "- 113 million people aged ≥40; prevalence 14.91% at age 80–84; diabetes and smoking each raise risk 2–4 times\n- 5 years: asymptomatic to claudication **7%**, claudication to CLTI **21%**\n- 5-year CV mortality 9% asymptomatic, 13% symptomatic\n- Major amputation **9% in CLTI, 1% in claudication**\n- CV event risk 4–5 times that without PAD",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, sections 3 and 6",
+  "tag": "number"
+ },
+ {
+  "q": "What does the WIfI score grade, and what do ischaemia grades 0 to 3 mean?",
+  "a": "- **W**ound, **I**schaemia, **f**oot **I**nfection, each 0–3; gives amputation risk (stages 1–4); IIa C in chronic wounds\n- Ischaemia, ABI / ankle / toe pressure (mmHg):\n- 0: ≥0.80 / >100 / ≥60\n- 1: 0.60–0.79 / 70–100 / 40–59\n- 2: 0.40–0.59 / 50–70 / 30–39\n- 3: **<0.40 / <50 / <30**",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, Table 8",
+  "tag": "classification"
+ },
+ {
+  "q": "Who should be screened for PAD, and what imaging comes first?",
+  "a": "- Age ≥65 with CV risk factors: ABI or TBI (**IIa C**); without risk factors IIb\n- Before transfemoral access: iliofemoral screening may be considered (IIb C)\n- AAA: duplex for femoro-popliteal aneurysm (IIa C)\n- **Duplex** first-line to confirm lesions (I C)\n- CTA/MRA for aorto-iliac or multisegment planning (I C)",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, screening tables",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is symptomatic PAD without limb threat managed first (ESC 2024)?",
+  "a": "- **Supervised exercise** (I A): ≥3 sessions/week, ≥30 min, ≥12 weeks (IIa B)\n- Reassess quality of life after 3 months of medical therapy and exercise (I B); then revascularisation may be considered (IIb B)\n- **Rivaroxaban 2.5 mg b.i.d. + aspirin** if high ischaemic, non-high bleeding risk (IIa A)\n- Not to prevent CLTI (III B) nor in asymptomatic PAD (III C)",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, summary tables",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is chronic limb-threatening ischaemia managed (ESC 2024)?",
+  "a": "- Early referral to a vascular team (I C); revascularise **as soon as possible** (I B)\n- Treat **inflow first** in multilevel disease (I C)\n- **Autologous vein** preferred for infra-inguinal bypass (I B)\n- Bypass if good vein and low risk (<5% mortality, >50% 2-year survival); endovascular first if high risk or poor vein (both IIb B)\n- Offload ulcers (I C); no leg exercise with wounds (III C)",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, summary tables",
+  "tag": "decision"
+ },
+ {
+  "q": "When is renal artery stenosis revascularised (ESC 2024)?",
+  "a": "- **Routine** revascularisation of unilateral atherosclerotic RAS: **III A**\n- Unilateral >70% with high-risk features and viable kidney, after medical therapy: IIa B\n- Bilateral >70% or solitary kidney with high-risk features: IIa B\n- Fibromuscular dysplasia with hypertension or renal dysfunction: **balloon angioplasty**, bail-out stent (IIa B)\n- Duplex first-line",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, summary tables",
+  "tag": "guideline"
+ },
+ {
+  "q": "What changed for acute superior mesenteric artery occlusion in ESC 2024?",
+  "a": "- **Endovascular revascularisation: I B** (2017: endovascular or open, IIa B)\n- Vascular team assessment for acute or chronic mesenteric ischaemia (I C)\n- Asymptomatic visceral artery stenosis: do not revascularise (**III C**)",
+  "sec": "Lower-limb peripheral arterial disease for the cardiothoracic surgeon (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD guideline, summary tables",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is carotid stenosis measured by NASCET and ECST, and which is recommended?",
+  "a": "- **NASCET** = (B − A)/B: A residual lumen, B distal normal ICA\n- **ECST** = (C − A)/C: C estimated original bulb diameter; overestimates\n- NASCET 50% = ECST 75%; 70% = 85%; 90% = 97%\n- NASCET **I B**; ECST **III C**; stenosis means ≥50% narrowing of the extracranial ICA",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Figure 17 and Rec. Table 23",
+  "tag": "classification"
+ },
+ {
+  "q": "What duplex velocity criteria grade internal carotid stenosis?",
+  "a": "- Society of Radiologists in Ultrasound: PSV **125–230 cm/s** = 50–69%; **>230 cm/s** = ≥70%\n- Gornik 2021: those criteria overestimate; for **≥50%** use PSV **≥180**, or ≥125 with ICA/CCA ratio **≥2**\n- Duplex is first-line (I C); heavy calcification reduces accuracy",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Table 10; Gornik, Vasc Med 2021;26:515-525 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "What antithrombotic treatment is given for asymptomatic and symptomatic carotid stenosis?",
+  "a": "- **Asymptomatic >50%**: long-term single antiplatelet, usually low-dose aspirin, if bleeding risk low (IIa C)\n- **Symptomatic, not revascularised**: aspirin + clopidogrel for **≥21 days** (I A), then one agent; up to 90 days in minor stroke (IIb B)\n- Text advises DAPT for symptomatic CS for at least 3 months; stop clopidogrel after CEA, continue DAPT 4 weeks after stenting",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Rec. Tables 24 and 26",
+  "tag": "drug"
+ },
+ {
+  "q": "What did ACAS and ACST-1 show for endarterectomy in asymptomatic carotid stenosis?",
+  "a": "- **ACAS**: 5-year ipsilateral stroke or death **5.1% vs 11.0%** medical\n- **ACST-1**: 5-year any stroke **6.4% vs 11.8%**; ARR only 4.6% at 10 years, so ~95% had an unnecessary operation; no benefit if aged >75\n- Stroke rates on medical treatment fell 60–70% between 1995 and 2010\n- SPACE-2 underpowered; CREST-2 awaited",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, section 8.2",
+  "tag": "trial"
+ },
+ {
+  "q": "How do carotid stenting and endarterectomy compare in asymptomatic patients?",
+  "a": "- Meta-analysis (7,092): CAS more 30-day stroke; CEA more 30-day MI; no difference in death or disabling stroke\n- **ACST-2**: death or major stroke 1.0% each; 5-year disabling stroke 2.5% each\n- **SAPPHIRE** (high risk): 5.8% vs 6.1%, both above the 3% standard\n- **TCAR**: registry data only, 30-day stroke or death <3%",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, section 8.2",
+  "tag": "trial"
+ },
+ {
+  "q": "Which features raise stroke risk in asymptomatic carotid stenosis?",
+  "a": "- Clinical: contralateral TIA or stroke (age is not a predictor)\n- Brain imaging: **ipsilateral silent infarction**\n- Ultrasound/CT: progression >20%, HITS on transcranial Doppler, impaired reserve, large or **echolucent** plaque, larger juxta-luminal black area\n- MRA: **intraplaque haemorrhage**, lipid-rich necrotic core",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Table 11",
+  "tag": "classification"
+ },
+ {
+  "q": "When is intervention recommended for asymptomatic carotid stenosis (ESC 2024)?",
+  "a": "- Preconditions: stroke/death **<3%**, life expectancy **>5 years**, vascular team review (IIa B)\n- 60–99% with **high-risk features**, average surgical risk: CEA (IIa B); CAS alternative (IIb B)\n- High surgical risk: CAS (IIb B)\n- No high-risk features and life expectancy <5 years: **III A**\n- Notes flag: CEA row printed for age >75, though ACST-1 found no benefit there",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 25",
+  "tag": "decision"
+ },
+ {
+  "q": "When is intervention recommended for symptomatic carotid stenosis (ESC 2024)?",
+  "a": "- **70–99%**: CEA **I A**; **50–69%**: CEA **IIa A**; both if 30-day death/stroke **<6%**\n- Do it **within 14 days** (I B)\n- High CEA risk, 70–99%: CAS IIa B; age <70: CAS IIb A\n- **<50%: III A**; occlusion: III\n- No CEA benefit in near-occlusion",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 27",
+  "tag": "decision"
+ },
+ {
+  "q": "What makes carotid endarterectomy high risk?",
+  "a": "- **Clinical**: NYHA III/IV, CCS III/IV, left main or >1 vessel 70% CAD, MI within 30 days, **open heart surgery planned within 30 days**, LVEF <30%, severe lung or renal disease\n- **Anatomical**: lesion at or above C2 or below clavicle, neck irradiation, immobile cervical spine, contralateral occlusion, contralateral laryngeal palsy, tracheostomy",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Table 12",
+  "tag": "classification"
+ },
+ {
+  "q": "How do age and timing affect the choice between CEA and stenting in symptomatic carotid disease?",
+  "a": "- CAS risk rises above 60; **CEA better over 70**; over 80, CAS stroke or death four times more likely\n- CEA benefit greatest **within 2 weeks**; within 1 week stroke/death **8.3% CAS vs 1.3% CEA**\n- Within 48 h debated (haemorrhagic transformation)\n- CAS: less MI, cranial nerve injury, haematoma\n- Beyond 30 days outcomes are similar",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, section 8.2",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the aftercare and surveillance following carotid revascularisation?",
+  "a": "- Treat BP swings: hypertension risks stroke, bleeding and intracranial haemorrhage\n- After stenting: aspirin + clopidogrel **≥1 month** (I A); then long-term aspirin or clopidogrel (I B)\n- LDL-C <1.4 mmol/L\n- Duplex **within the first month** (I C; text says baseline within 3 months), then yearly until two clear annual scans",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 28",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the evidence for treating extracranial vertebral artery stenosis?",
+  "a": "- Open surgery (transposition to CCA, trans-subclavian endarterectomy, distal vein bypass): low stroke and death rates in experienced centres, mostly replaced by endovascular treatment; never tested in RCTs\n- Pooled **VIST, VAST and SAMMPRIS**: no clear benefit from stenting",
+  "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
+  "src": "ESC 2024 PAAD guideline, section 8.2",
+  "tag": "trial"
+ },
+ {
+  "q": "What antithrombotic therapy is recommended in symptomatic PAD, and what is Class III?",
+  "a": "- Aspirin 75–160 mg or clopidogrel 75 mg alone: **I A**\n- **Rivaroxaban 2.5 mg b.i.d. + aspirin 100 mg**: high ischaemic, non-high bleeding risk (IIa A); after revascularisation (IIa B)\n- DAPT ≥1 month after revascularisation: IIb B\n- **III**: long-term DAPT, OAC alone for PAD, routine ticagrelor, antiplatelets in asymptomatic PAD without ASCVD",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 14",
+  "tag": "drug"
+ },
+ {
+  "q": "What defines high ischaemic and high bleeding risk when choosing rivaroxaban plus aspirin in PAD?",
+  "a": "- **Ischaemic**: previous amputation, CLTI, previous revascularisation, heart failure, diabetes, ≥2 vascular beds, eGFR <60\n- **Bleeding**: dialysis or GFR <15, ACS within 30 days, previous intracranial haemorrhage, stroke or TIA, active or clinically significant bleeding",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, section 8.1",
+  "tag": "classification"
+ },
+ {
+  "q": "What did BEST-CLI and BASIL-2 show, and how are vein grafts followed?",
+  "a": "- **BEST-CLI**: fewer MALE or deaths with bypass when single-segment **great saphenous vein** was available\n- **BASIL-2** (infra-popliteal): better amputation-free survival with **endovascular**, mainly fewer deaths\n- Vein graft stenosis in 20% in year 1: duplex at 4–6 weeks, then 3, 6, 12, 24 months",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, section 8.1",
+  "tag": "trial"
+ },
+ {
+  "q": "How is acute limb ischaemia graded clinically?",
+  "a": "- **I viable**: no deficit; arterial Doppler audible\n- **IIA marginally threatened**: no or toe-only sensory loss, no motor loss; arterial inaudible, venous audible\n- **IIB immediately threatened**: sensory loss beyond toes, rest pain, mild-moderate weakness; venous audible\n- **III irreversible**: anaesthetic, paralysed (rigor); both Dopplers inaudible",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, Table 9",
+  "tag": "classification"
+ },
+ {
+  "q": "What do you do first for acute limb ischaemia, and how does the grade change the plan?",
+  "a": "- Analgesia, IV fluids, correct acidosis and hyperkalaemia\n- **Heparin** 5,000 IU or 70–100 IU/kg then infusion, or enoxaparin 1 mg/kg b.d.\n- IIA: **urgent** revascularisation; IIB: **emergency**; III: primary amputation or palliation\n- Muscle and nerve tolerate about **4–6 h**\n- Imaging must not delay treatment",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, Figure 16",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you choose the revascularisation technique in acute limb ischaemia, and what follows it?",
+  "a": "- Neurological deficit: extraction, aspiration or **surgical thrombectomy**\n- No deficit: catheter-directed thrombolysis; **systemic lysis has no role**\n- Treat the underlying lesion; completion angiography in a hybrid room\n- **Four-compartment fasciotomy** after prolonged ischaemia\n- Find the source: Holter, echo, aortic imaging; think antiphospholipid syndrome, vasculitis",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, section 8.1.3",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the causes and presentation of acute mesenteric ischaemia?",
+  "a": "- Embolism (now ~35%), thrombosis (~35%), **NOMI**, venous thrombosis; usually SMA\n- **Embolic**: sudden severe pain with few signs, bowel emptying, embolic source (mainly AF)\n- **Thrombotic**: less dramatic, prior chronic symptoms\n- Bloods unreliable (lactate, WCC, D-dimer); normal X-ray does not exclude it\n- **CTA is the gold standard** (I C)",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, section 8.3",
+  "tag": "viva"
+ },
+ {
+  "q": "How is acute mesenteric ischaemia treated and followed up?",
+  "a": "- Immediate revascularisation in most; acute SMA occlusion: **endovascular I B**\n- Open: no endovascular access, or **peritonitis**; retrograde open mesenteric stenting is a hybrid option\n- Lifelong antithrombotic therapy in most\n- CTA or duplex within 6 months; recurrence causes 6–8% of late deaths",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 32",
+  "tag": "decision"
+ },
+ {
+  "q": "What features suggest renal artery stenosis, and what are the duplex criteria?",
+  "a": "- **Flash pulmonary oedema**, resistant hypertension, worse renal function on RAAS blockade\n- Renal PSV **>200 cm/s** = >50% stenosis (sensitivity 95%, specificity 90%)\n- Renal-aortic velocity ratio **>3.5** = ≥60%\n- DAPT for at least 1 month after renal stenting is suggested",
+  "sec": "ESC 2024 guideline: peripheral arterial disease relevant to cardiothoracic practice (antithrombotic therapy, acute limb and mesenteric ischaemia)",
+  "src": "ESC 2024 PAAD guideline, section 8.3",
+  "tag": "number"
+ },
+ {
+  "q": "What is polyvascular disease and how does it affect prognosis and treatment?",
+  "a": "- Obstructive atherosclerosis in **≥2 major arterial territories**; about 1 in 4 to 6 patients with atherosclerosis\n- Roughly **doubles** major CV event risk\n- LDL-C <1.4 mmol/L and ≥50% reduction (I A)\n- Rivaroxaban 2.5 mg b.i.d. + aspirin if not high bleeding risk (IIa A)\n- Revascularise **symptomatic territories only**",
+  "sec": "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients (carotid screening before CABG, PAD before TAVI)",
+  "src": "ESC 2024 PAAD guideline, section 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which patients should have carotid duplex before CABG (ESC 2024)?",
+  "a": "- TIA/stroke in the past **6 months** without carotid revascularisation: **IIa B**\n- No TIA/stroke in the past 6 months: may be considered, **IIb C**\n- Limiting it to those with a risk factor (age >65, cerebrovascular disease, bruit, multivessel CAD, PAD) finds most ≥70% stenoses",
+  "sec": "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients (carotid screening before CABG, PAD before TAVI)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 70",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the effect of adding carotid endarterectomy to CABG?",
+  "a": "- **Unlikely to reduce stroke significantly**\n- With >80% stenosis (two-thirds neurologically asymptomatic), in-hospital stroke and 30-day mortality were similar for CABG plus CEA and CABG alone\n- 5–9% of CAD patients have carotid stenosis >70%\n- Post-CABG stroke is multifactorial",
+  "sec": "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients (carotid screening before CABG, PAD before TAVI)",
+  "src": "ESC 2024 PAAD guideline, section 11",
+  "tag": "decision"
+ },
+ {
+  "q": "How does peripheral arterial disease change planning for CABG?",
+  "a": "- **Three-fold** risk of CV events after CABG\n- **Spare the great saphenous vein** where possible: later leg revascularisation depends on it\n- Routine multisite screening in three-vessel disease or recent ACS did not improve outcome\n- Combined coronary and carotid disease: coronaries first, unless recently symptomatic with unstable neurology",
+  "sec": "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients (carotid screening before CABG, PAD before TAVI)",
+  "src": "ESC 2024 PAAD guideline, section 11",
+  "tag": "decision"
+ },
+ {
+  "q": "How does PAD interact with TAVI, atrial fibrillation and heart failure?",
+  "a": "- **TAVI**: PAD in 20–30% of symptomatic AS; screen ilio-femoral arteries first (**I B**); more deaths and vascular complications\n- **AF** (~12% of PAD): all-cause mortality 40% higher; full OAC if CHA2DS2-VASc ≥2 (I C)\n- **HF**: LV dysfunction in 20–30%; MACE 30% and mortality 40% higher",
+  "sec": "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients (carotid screening before CABG, PAD before TAVI)",
+  "src": "ESC 2024 PAAD guideline, Rec. Table 70",
+  "tag": "number"
+ },
+ {
+  "q": "Which preoperative tests help, and which do not, in predicting bleeding after cardiac surgery?",
+  "a": "- PT and aPTT: **not associated** with bleeding or transfusion\n- **Low fibrinogen** commonest laboratory risk factor, but PPV only 19% (<2.5 g/L); U-shaped\n- Low platelets: linked to massive transfusion\n- ROTEM/TEG: only limited association; routine use **III C**\n- Basis is bleeding history, medication review and examination (**I C**)",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025;67:ezae352, Table 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does platelet function testing add before CABG?",
+  "a": "- Abnormal tests predict bleeding in patients on or recently off **DAPT**, not on single antiplatelet therapy\n- Test-guided timing after clopidogrel: **50% shorter wait** with no extra bleeding\n- May guide timing if P2Y12 inhibitor taken <7 days before (**IIb B**)\n- No adequately powered RCT of time-based against test-based timing",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, Tables 1 and 2",
+  "tag": "decision"
+ },
+ {
+  "q": "What do meta-analyses show for TEG/ROTEM-guided bleeding algorithms?",
+  "a": "- All: fewer red cell, FFP and platelet transfusions\n- **Santos** (21 RCTs, 8,900): mortality 7.3% vs 12.1% (RR 0.64); AKI RR 0.53\n- **Cochrane 2016** (17 studies): mortality 3.9% vs 7.4% (RR 0.52)\n- **Serraino 2017**: severe AKI RR 0.42",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, section on bleeding risk",
+  "tag": "trial"
+ },
+ {
+  "q": "Which bleeding risk scores are used before cardiac surgery?",
+  "a": "- **WILL BLEED** and **SHOULD NOT BLEED**: CABG-specific, both AUC 0.72\n- High-risk finders: WILL BLEED, ACTION, CRUSADE, Papworth, TRUST, TRACK\n- **SHOULD-NOT-BLEED** finds low-risk patients (high negative predictive value)\n- Initial screening only: IIb B",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, Table 1",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the trade-off of continuing aspirin up to CABG?",
+  "a": "Meta-analysis, 13 RCTs (n = 2,399):\n- Fewer perioperative MIs (**OR 0.56**); no mortality difference (OR 1.16)\n- More blood loss (+168 ml) and red cells (+141 ml)\n- Re-exploration: PBM guideline quotes **OR 1.85**; the medication guideline says not increased\n- Continue in patients already on it (**I B**)",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025; Jeppsson EJCTS 2025 (the two differ)",
+  "tag": "trial"
+ },
+ {
+  "q": "When should aspirin be stopped before cardiac surgery, and when restarted?",
+  "a": "- Stop **≥4 days** before (IIa C) only if high bleeding risk (redo, severe kidney or haematological disease), non-coronary surgery, or transfusion refused\n- Do not start it in naive patients (ATACAS: no benefit)\n- Restart **within 24 h** after CABG (I B), lifelong\n- Vein graft occlusion OR 0.60; best at 75–325 mg started within 6 h",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, Table 2",
+  "tag": "drug"
+ },
+ {
+  "q": "Who needs antiplatelet bridging before urgent CABG, and with what?",
+  "a": "- Very high ischaemic risk: recent stent, recent thromboembolism, alarming angiogram\n- **Cangrelor**: reversible IV P2Y12 inhibitor, ultrashort half-life; RCT of 210, bleeding RR 1.1 (IIb C)\n- Tirofiban or eptifibatide also appeared safe\n- Continue aspirin; emergency surgery proceeds regardless\n- Haemadsorption for ticagrelor is investigational",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, Figure 1",
+  "tag": "drug"
+ },
+ {
+  "q": "What did the BRIDGE trial show, and who was excluded?",
+  "a": "- 1,884 AF patients off warfarin, dalteparin vs placebo\n- Thromboembolism **0.3% vs 0.4%**; major bleeding **3.2% vs 1.3%**\n- Excluded: **mechanical valves**, stroke/TIA within 12 weeks\n- So bridge only high thrombotic risk: mechanical valve, rheumatic AF, event within 12 weeks, prothrombotic defect, LV apical thrombus",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, bridging section",
+  "tag": "trial"
+ },
+ {
+  "q": "When is each heparin or fondaparinux stopped before cardiac surgery?",
+  "a": "- IV UFH: **2–4 h**\n- LMWH: last therapeutic dose **12–24 h** (I B); twice-daily dose ~14 h before can leave high anti-Xa; protamine only partly reverses\n- Fondaparinux: half-life ~20 h, **no antidote**; stop ≥24 h, restart after 48 h; bridging only with a history of HIT",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, bridging section",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you prepare a warfarin patient for elective and for emergency cardiac surgery?",
+  "a": "- **Elective**: stop 4–5 days before for INR <1.5; if INR stays raised (usually >1.8), oral vitamin K 1–2.5 mg\n- **Emergency**: **PCC first line**, FFP second, plus vitamin K to prevent rebound\n- Infusion to operation 3.6 h with PCC vs 8.5 h with FFP\n- Weigh PCC against thrombosis and AKI after bypass",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, VKA section",
+  "tag": "drug"
+ },
+ {
+  "q": "How long before cardiac surgery should DOACs be stopped as renal function falls (PBM 2024)?",
+  "a": "- eGFR >80: **≥48 h**\n- **Dabigatran**: text 72 h (eGFR 50–80), plus 24 h (30–50); Figure 2 says >48 h (50–80), ≥96 h (<50); contraindicated <30\n- **Xa inhibitors** (Figure 2): ≥72 h (30–50), >96 h (15–30)\n- The text and figure of the source differ",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, text and Figure 2 (source inconsistent)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you test for residual DOAC activity before surgery?",
+  "a": "- Normal **PT**: minimal anti-Xa drug\n- Normal **aPTT**: minimal dabigatran\n- Diluted thrombin time normal **<21 s**\n- Calibrated anti-Xa level **<30 ng/ml**: not significant for bleeding",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, DOAC section",
+  "tag": "number"
+ },
+ {
+  "q": "How are DOACs reversed for emergency cardiac surgery?",
+  "a": "- **Dabigatran**: idarucizumab **5 g IV** (IIa B); reversal in >98% (RE-VERSE AD); recheck level, can rise at 12–24 h in renal impairment (I B)\n- **Xa inhibitors**: off-label 4-factor PCC 50 U/kg\n- **Andexanet before bypass: III C** – heparin resistance and circuit clotting; after bypass, andexanet or PCC for refractory bleeding IIb",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, Table 2",
+  "tag": "drug"
+ },
+ {
+  "q": "Andexanet has already been given and the patient needs bypass. What do you do?",
+  "a": "- Expect **heparin resistance** and circuit clotting\n- Options: **antithrombin concentrate** plus much higher heparin doses, or **bivalirudin/argatroban**\n- EMA advises against preoperative andexanet; ANNEXA-4 excluded surgical patients",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
+  "src": "Casselman EJCTS 2025, DOAC reversal section",
+  "tag": "viva"
+ },
+ {
+  "q": "How common is preoperative anaemia in cardiac surgery, and why does it matter?",
+  "a": "- WHO: Hb **<120 g/L women, <130 g/L men**; up to **40%** of elective patients\n- Mortality **OR 2.5** (35 studies, 159,025 patients)\n- Even mild anaemia: more transfusion, AKI, longer ICU and hospital stay\n- Iron deficiency without anaemia: up to 70%\n- Investigate cause and treat (I B)",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 2: preoperative anaemia, thrombocytopenia and autologous donation",
+  "src": "Casselman EJCTS 2025, Table 3",
+  "tag": "number"
+ },
+ {
+  "q": "How do you choose between oral iron, IV iron and erythropoietin before cardiac surgery?",
+  "a": "- Can wait 1–3 months: **oral** (IIa B); lower alternate-day doses absorb as well with fewer GI effects\n- Surgery within 2–4 weeks or poor absorption: **IV** (IIa A); test doses no longer recommended\n- Rapid Hb rise needed: add **EPO** (IIa A)\n- IV iron + EPO + B12 + folate cut transfusion in an RCT\n- No EPO cost-effectiveness data",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 2: preoperative anaemia, thrombocytopenia and autologous donation",
+  "src": "Casselman EJCTS 2025, Table 3",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the role of preoperative red cell transfusion for anaemia in cardiac surgery?",
+  "a": "- Routine use: **III B**; last resort, for emergencies or life-threatening anaemia\n- RCT of 2 prophylactic units: less intraoperative transfusion (median 0 vs 2) but no less AKI\n- Transferrin saturation >80% afterwards associated with AKI, suggesting iron overload",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 2: preoperative anaemia, thrombocytopenia and autologous donation",
+  "src": "Casselman EJCTS 2025, Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is preoperative thrombocytopenia graded and managed in cardiac surgery?",
+  "a": "- Mild **100–150,000/µL** (already linked to bleeding and death after CABG); moderate **50–100,000**; severe **<50,000**\n- Routine preoperative platelet transfusion: **III C**, whatever the count\n- Non-emergency: consider delay, involve haematologist\n- Emergency: platelets may be needed after bypass weaning",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 2: preoperative anaemia, thrombocytopenia and autologous donation",
+  "src": "Casselman EJCTS 2025, Table 4",
+  "tag": "classification"
+ },
+ {
+  "q": "Who is suitable for preoperative autologous blood donation, and what is the benefit?",
+  "a": "- Elective, transfusion risk >10%, **Hb >110 g/L** (IIb B)\n- Not with severe AS, left main disease, CCS 3–4 angina or ACS within 4 weeks\n- Matched pairs (432): red cell transfusion **55% to 32%**\n- No added benefit in elective minimally invasive surgery",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 2: preoperative anaemia, thrombocytopenia and autologous donation",
+  "src": "Casselman EJCTS 2025, Table 5",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you set up an institutional patient blood management programme?",
+  "a": "- **Coordinator** leading a multidisciplinary team (I B)\n- Progressive evidence-based **local protocols** (I B)\n- **Quality assurance** with improvement programmes (I B)\n- Leadership support, education, data, compliance feedback\n- Start with manageable steps; monitoring transfusion rate cut blood use without raising mortality",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 3: institutional programme, summary messages and knowledge gaps",
+  "src": "Casselman EJCTS 2025, Table 18",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the four phases of patient blood management in cardiac surgery?",
+  "a": "- **Before admission**: bleeding history, drugs, bloods, treat anaemia\n- **Preoperative**: high-risk patients, antithrombotics, platelet function on DAPT, fibrinogen\n- **Intraoperative**: limit haemodilution, normothermia, normal pH, heparin/protamine, antifibrinolytic, cell salvage\n- **Postoperative**: POC algorithms, targeted products, restrictive triggers, early re-exploration",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 3: institutional programme, summary messages and knowledge gaps",
+  "src": "Casselman EJCTS 2025, Central Illustration",
+  "tag": "viva"
+ },
+ {
+  "q": "Which blood management measures are NOT recommended in the 2024 EACTS/EACTAIC summary?",
+  "a": "- Routine POC testing to predict bleeding\n- Preoperative red cells for anaemia or platelets for thrombocytopenia\n- Preoperative **andexanet**\n- Routine topical sealants\n- Colloids in prime and non-prime fluids\n- **Prophylactic** FFP, fibrinogen, DDAVP or rFVIIa",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 3: institutional programme, summary messages and knowledge gaps",
+  "src": "Casselman EJCTS 2025, Figure 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the knowledge gaps in cardiac surgical blood management (EACTS/EACTAIC 2024)?",
+  "a": "- One anaemia threshold for both sexes\n- Age-tailored transfusion triggers (TITRe2, TRICS III)\n- Blood against crystalloid cardioplegia\n- Safe effective **TXA dose**; place of **aprotinin**; low FXIII\n- Chest drain and re-exploration algorithms\n- Anticoagulation for HIT and MCS\n- Much haemovigilance data is non-European",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 3: institutional programme, summary messages and knowledge gaps",
+  "src": "Casselman EJCTS 2025, knowledge gaps",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the EACTS 2024 medication guideline cover, and how does it define emergency, urgent and elective?",
+  "a": "- **Emergency**: within 24 h; **urgent**: same admission; **elective**: planned and deferrable\n- Not covered: drugs for complications (vasoplegia, low output, AKI), blood management, anaesthetic and analgesic drugs\n- Medication review **7–14 days** before elective surgery highly advised: 70–90% of drugs to be interrupted are mismanaged",
+  "sec": "EACTS 2024 perioperative medication guideline, part 1: scope, preoperative antihypertensives and stress ulcer prophylaxis",
+  "src": "Jeppsson EJCTS 2025;67:ezae355",
+  "tag": "classification"
+ },
+ {
+  "q": "At what blood pressure should elective cardiac surgery generally be postponed?",
+  "a": "- Over **180 mmHg systolic and 110 mmHg diastolic**, weighing cardiovascular risk against harm of delay\n- Hypertension in ~75% of CABG and >80% of SAVR patients\n- Antihypertensive action can take **weeks** to appear",
+  "sec": "EACTS 2024 perioperative medication guideline, part 1: scope, preoperative antihypertensives and stress ulcer prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 1",
+  "tag": "number"
+ },
+ {
+  "q": "How should each antihypertensive class be handled before open-heart surgery (EACTS 2024)?",
+  "a": "- **Beta-blocker**: continue (**I A**)\n- **CCB, diuretic**: continue (I C); CCB plus beta-blocker same morning is additive\n- **ACEI/ARB**: continuing should be considered (IIa B); if stopped, long-acting 24 h before, short-acting on the day\n- **Alpha-2 agonist**: maintain (rebound hypertension); do not start prophylactically",
+  "sec": "EACTS 2024 perioperative medication guideline, part 1: scope, preoperative antihypertensives and stress ulcer prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 1",
+  "tag": "drug"
+ },
+ {
+  "q": "What do diuretics and spironolactone do to renal outcome after cardiac surgery?",
+  "a": "- Chronic thiazide or loop use: **22%** relative increase in AKI (over 22,000 patients)\n- Spironolactone RCT: no AKI protection (OR 1.48, 0.82–2.66)\n- MRA continuation: no link to dialysis or death, but more low output reported\n- Consensus: continue to the day of surgery",
+  "sec": "EACTS 2024 perioperative medication guideline, part 1: scope, preoperative antihypertensives and stress ulcer prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 1",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the case for stress ulcer prophylaxis in cardiac surgery?",
+  "a": "- Upper GI bleeding **0.5–1%**, mortality up to **30–40%**\n- **PPI rather than H2 blocker: I B**\n- RCT of 210: active ulcer 4.3% rabeprazole, 21.4% ranitidine, 28.6% teprenone\n- PEPTIC secondary analysis: no difference, 20% crossover\n- PPIs possibly linked to AKI and pneumonia (confounded)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 1: scope, preoperative antihypertensives and stress ulcer prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 1",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the EACTS 2024 recommendations for aspirin before and after CABG?",
+  "a": "- On low-dose aspirin: **continue** throughout (**I B**); bleeding is higher above 100 mg/day\n- (Re)start **within 24 h, ideally under 6 h** (**I B**)\n- Naive patients: no clear benefit from starting before surgery\n- Consider stopping if redo, CKD 4–5, haemostatic disorder or transfusion refused",
+  "sec": "EACTS 2024 perioperative medication guideline, part 2: antiplatelet drugs",
+  "src": "Jeppsson EJCTS 2025;67:ezae355, part 2",
+  "tag": "drug"
+ },
+ {
+  "q": "How long before surgery should aspirin be stopped when it must be: what do the two EACTS 2024 guidelines say?",
+  "a": "- **Medication guideline**: at least **3 days** (recovery of COX-dependent platelet function)\n- **Blood management guideline**: at least **4 days** (IIa C)\n- Both: only for high bleeding risk, non-coronary surgery or refusal of transfusion; restart as soon as safe",
+  "sec": "EACTS 2024 perioperative medication guideline, part 2: antiplatelet drugs",
+  "src": "Jeppsson EJCTS 2025 Fig. 1; Casselman EJCTS 2025 Table 2",
+  "tag": "number"
+ },
+ {
+  "q": "What class do the two EACTS 2024 guidelines give to P2Y12 stopping intervals before surgery?",
+  "a": "- Same intervals: ticagrelor **3**, clopidogrel **5**, prasugrel **7 days**; keep aspirin going\n- Medication guideline: **IIa B**\n- Blood management guideline: **I B**\n- Emergency: proceed without waiting\n- Elective surgery may wait until the DAPT course is complete",
+  "sec": "EACTS 2024 perioperative medication guideline, part 2: antiplatelet drugs",
+  "src": "Jeppsson EJCTS 2025; Casselman EJCTS 2025 (classes differ)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is dual antiplatelet therapy given after CABG?",
+  "a": "- Recent **ACS or PCI**: resume or start as soon as safe for the indicated duration (**I B**); PBM guideline IIa B\n- Chronic coronary syndrome: may be considered to reduce graft failure (**IIb B**)\n- Benefit clearer in ACS, and with ticagrelor than clopidogrel\n- No data on restart timing; trials often use 48 h",
+  "sec": "EACTS 2024 perioperative medication guideline, part 2: antiplatelet drugs",
+  "src": "Jeppsson EJCTS 2025, part 2",
+  "tag": "drug"
+ },
+ {
+  "q": "When are eptifibatide and tirofiban stopped before CABG?",
+  "a": "- At least **4 h** before (**I C**)\n- Platelet function recovers about 4 h after stopping\n- Stop earlier in **CKD stage 4 or 5**",
+  "sec": "EACTS 2024 perioperative medication guideline, part 2: antiplatelet drugs",
+  "src": "Jeppsson EJCTS 2025, part 2",
+  "tag": "number"
+ },
+ {
+  "q": "How do you get the INR right for elective cardiac surgery on a VKA (EACTS 2024)?",
+  "a": "- Stop **≥4 days** before, INR **≤1.5** on the day (**I B**)\n- INR >1.8 the day before: vitamin K **1–2.5 mg** IV or oral (IV about 4 h faster, same at 24 h)\n- Rapid reversal: 4-factor PCC 6–8 h before, low starting dose **12.5 IU/kg** (thrombotic risk)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, part 3",
+  "tag": "drug"
+ },
+ {
+  "q": "Which DOAC stopping interval should you quote for elective open-heart surgery?",
+  "a": "- Quote the recommendation: **48–96 h** by half-life and renal function, no routine bridging (**I B**)\n- Body text 36–48 h applies only to normal renal function\n- PBM guideline: at least 48 h with eGFR over 80\n- SCA/STS 2026 US consensus now exists (abstract only read)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, Table 7 (checked 21 Nov 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "How long before surgery is each DOAC stopped by creatinine clearance (EACTS 2024 Table 5)?",
+  "a": "- **Xa inhibitors** (apixaban, edoxaban, rivaroxaban): CrCl >50 **48 h**; 30–50 **72 h**; 15–30 **96 h** (consider level); <15 not recommended\n- **Dabigatran**: CrCl ≥50 **48 h**; 30–49 **96 h** (consider level); <30 contraindicated",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, Table 5",
+  "tag": "number"
+ },
+ {
+  "q": "How do anti-Xa levels guide the timing of surgery on a DOAC?",
+  "a": "- **<30 ng/ml**: safe for major surgery\n- **30–200**: delay 12 h\n- **200–400**: delay 24 h\n- Dabigatran: diluted thrombin time safe **under 21 s**",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, part 3",
+  "tag": "number"
+ },
+ {
+  "q": "How do the DOACs differ in half-life, renal clearance and antidote?",
+  "a": "- Apixaban: 8–14 h; renal 27–30%; andexanet\n- Edoxaban: 10–14 h; 50%; andexanet (not approved)\n- Rivaroxaban: 7–11 h; 60%; andexanet\n- **Dabigatran**: 12–17 h; **85–90%**; **idarucizumab**, dialysis\n- Non-specific for Xa inhibitors: 4F-PCC",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, Table 5",
+  "tag": "drug"
+ },
+ {
+  "q": "Which patients on a VKA need heparin bridging, and with what class?",
+  "a": "High thrombotic risk (**I C**):\n- Mechanical valve\n- AF with rheumatic valve disease\n- Thrombotic event within **12 weeks**\n- Severe prothrombotic defect (antithrombin, protein C/S, factor V Leiden, antiphospholipid)\n- LV apical thrombus\n- UFH off 2–4 h before with aPTT; last LMWH 12–24 h before; fondaparinux not for bridging",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, part 3",
+  "tag": "decision"
+ },
+ {
+  "q": "How is idarucizumab given, and what happened after it in cardiac surgery?",
+  "a": "- **5 g IV**, as two 2.5 g doses within 5–10 min\n- Binds the drug, not thrombin, so **no heparin problem on bypass**\n- RE-VERSE AD: complete reversal in >98%\n- In cardiac surgery 7.5% re-explored and 66% transfused\n- Dabigatran may restart 24 h later if stable",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, Table 6",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the andexanet alfa doses, and when is the high dose used?",
+  "a": "- Low: **400 mg** bolus, then 4 mg/min for 2 h\n- High: **800 mg** bolus, then 8 mg/min for 2 h\n- High if last dose **<8 h** ago and rivaroxaban >10 mg, apixaban >5 mg or edoxaban ≥30 mg\n- Onset in minutes; half-life 5–7 h\n- **Not before bypass (III C)**",
+  "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
+  "src": "Jeppsson EJCTS 2025, Table 6",
+  "tag": "drug"
+ },
+ {
+  "q": "Which trials show DOACs are unsafe with mechanical valves?",
+  "a": "- **RE-ALIGN** (dabigatran, aortic or mitral): stopped for more thromboembolism and bleeding\n- **PROACT Xa** (apixaban, On-X aortic): stopped for more thromboembolism\n- Recommendation: **III A**",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4",
+  "tag": "trial"
+ },
+ {
+  "q": "When does thromboembolic risk peak after a mechanical valve, and what is good INR control?",
+  "a": "- Peaks at about **1 month**, stays raised for **6 months**\n- Time in therapeutic range **≥70%** is good control\n- Bridging: start 12–48 h after implantation or when safe (Figure 3), usually within 24 h in ICU\n- Stop when INR in range on 2 consecutive tests",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, Figure 3",
+  "tag": "number"
+ },
+ {
+  "q": "A patient with a mechanical valve has a recent stent or ACS. What antithrombotic regimen is used?",
+  "a": "- **Triple therapy**: VKA + aspirin + **clopidogrel** for up to **1 month**, then drop one\n- **No ticagrelor or prasugrel** in triple therapy",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4",
+  "tag": "drug"
+ },
+ {
+  "q": "How do EACTS 2024 and ESC/EACTS 2025 class antithrombotics for the first 3 months after a surgical bioprosthesis?",
+  "a": "- **Aortic**, ASA or VKA: EACTS 2024 **I C**; ESC/EACTS 2025 **IIa B**\n- **Mitral/tricuspid**, VKA: EACTS 2024 **I B**; ESC/EACTS 2025 **IIa B**\n- Then long-term ASA: EACTS aortic IIb, mitral/tricuspid IIa; ESC/EACTS IIb C",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, Figure 4; 2025 ESC/EACTS Rec. Table 16",
+  "tag": "guideline"
+ },
+ {
+  "q": "What evidence compares aspirin and warfarin in the first 3 months after bioprosthetic SAVR?",
+  "a": "- STS database: similar death, embolism and bleeding; combining both cut death and embolism but bled more\n- Danish registry: stopping warfarin within 3 months raised thromboembolism and CV death\n- RCT of 370: warfarin **more major bleeding**, no fewer deaths or emboli\n- Subclinical leaflet thrombosis in 15–40%",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4",
+  "tag": "trial"
+ },
+ {
+  "q": "What did RIVER and ENAVLE show about DOACs after bioprosthetic valves?",
+  "a": "- **RIVER** (1,005, AF with bioprosthetic MVR): rivaroxaban non-inferior to warfarin at 12 months; only 20% started before month 3\n- **ENAVLE** (220): edoxaban non-inferior to warfarin in the first 3 months after aortic or mitral bioprosthesis or repair\n- DOAC instead of VKA after 3 months: EACTS 2024 IIb B; ESC/EACTS 2025 IIa B in AF",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4",
+  "tag": "trial"
+ },
+ {
+  "q": "What antithrombotic is preferred after valve repair in EACTS 2024, and why?",
+  "a": "- **Low-dose ASA for 3 months**: mitral (IIa B), tricuspid and valve-sparing aortic (IIa C)\n- Mitral repair data (2,216): VKA did not reduce cerebral embolism but increased major bleeding\n- ESC/EACTS 2025 differs: OAC for 3 months after mitral or tricuspid repair (IIa B)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4; 2025 ESC/EACTS",
+  "tag": "guideline"
+ },
+ {
+  "q": "How much venous thromboembolism follows CABG, and how is it prevented?",
+  "a": "- **1.3%** (nearly 400,000 patients); doubles adjusted mortality\n- Risks: age, previous VTE, obesity, HF, COPD, immobility, central lines, coagulation defects\n- **LMWH as soon as safe (IIa B)**; UFH if bleeding risk higher (protamine)\n- Remember HIT, especially on re-exposure",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4",
+  "tag": "complication"
+ },
+ {
+  "q": "When are VKAs and DOACs restarted after cardiac surgery for another indication?",
+  "a": "- **VKA** with heparin: day 1 or as soon as safe (I C); effect is delayed\n- **DOAC**: **2–3 days** after surgery (IIa B); immediate effect, so bleeding risk\n- High thromboembolic risk: UFH or LMWH as soon as safe (I B)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 4: postoperative anticoagulation, valve prostheses, repair, TAVI and VTE prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 4",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the postoperative blood pressure target after cardiac surgery, and how are RAAS inhibitors restarted?",
+  "a": "- **110–140 mmHg systolic, 60–90 diastolic** (expert consensus)\n- HF: short-acting, low-dose ACEI or ARB as soon as safe (IIa C); up-titrate slowly\n- Long term for HF and/or hypertension: **I B**\n- ARB if ACEI not tolerated; **never both**",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, part 5",
+  "tag": "number"
+ },
+ {
+  "q": "When are an MRA, sacubitril/valsartan and an SGLT2 inhibitor indicated after cardiac surgery?",
+  "a": "- **MRA**: HF, LVEF **≤35%**, eGFR >30, no hyperkalaemia (I A)\n- **Sacubitril/valsartan**: replaces ACEI if LVEF **≤40%** and still symptomatic on ACEI, BB, MRA and SGLT2i (I B)\n- **SGLT2 inhibitor**: HF (I A), whatever the LVEF; beware euglycaemic ketoacidosis",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, part 5",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the contraindications to ACE inhibitors, MRAs and ARNI after cardiac surgery?",
+  "a": "- **ACEI**: angioedema, bilateral renal artery stenosis, with an ARB, pregnancy\n- **MRA**: hyperkalaemia, eGFR <30\n- **ARNI**: angioedema, bilateral renal artery stenosis, pregnancy, eGFR <30",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, Table 7 (contraindications)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the long-term effect of beta-blockers after CABG or SAVR, and who should have them?",
+  "a": "- Reduce postoperative AF and arrhythmias, shorten stay\n- **No long-term mortality benefit** after CABG or SAVR (SWEDEHEART); the only CABG RCT showed no advantage\n- Indicated long term for **HF** and **recent MI with reduced LVEF** (**I A**), cardioselective agents",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, part 5",
+  "tag": "drug"
+ },
+ {
+  "q": "What did STICS show, and how does it shape perioperative statin advice?",
+  "a": "- **STICS** (1,922 elective): rosuvastatin 20 mg started before surgery did not cut myocardial damage or AF, and **increased AKI**\n- Do not start statins shortly before elective surgery (**III A**)\n- Continue an existing statin at the same dose (**IIa B**)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, part 5",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the lipid target and drug ladder after CABG (EACTS 2024)?",
+  "a": "- LDL-C **<1.4 mmol/L**, or >50% reduction if baseline 1.4–2.8 (I A)\n- Maximal statin → **ezetimibe** (I B) → **PCSK9 inhibitor** (I A)\n- Statin-intolerant: bempedoic acid ± ezetimibe (I B)\n- TNT after CABG: atorvastatin 80 vs 10 mg cut major CV events by 27%\n- After SAVR or TAVI: statin IIb B",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, part 5",
+  "tag": "drug"
+ },
+ {
+  "q": "What did SIRS and DECS show about prophylactic steroids in cardiac surgery?",
+  "a": "- **SIRS** (7,507, methylprednisolone): no difference in 30-day death or composite; **more myocardial injury**\n- **DECS** (~4,500, dexamethasone): no benefit; possible benefit under 65\n- Pooled: less respiratory failure and infection, shorter stay\n- Routine use **III A**; long-term steroid users continue their usual dose, including the day of surgery",
+  "sec": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "src": "Jeppsson EJCTS 2025, part 5",
+  "tag": "trial"
+ },
+ {
+  "q": "How common is deep sternal wound infection, what is its mortality and which organisms cause it?",
+  "a": "- **1.3%** in over 114,000 patients; 2.1% after valve plus CABG\n- Mortality with vs without: 90 days **7.9% vs 3.0%**; 1 year **12.8% vs 4.5%**\n- S. aureus and coagulase-negative staphylococci\n- Risk factors for SSI: obesity, low albumin, hyperglycaemia, smoking, nasal S. aureus",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 6",
+  "tag": "complication"
+ },
+ {
+  "q": "How are nasal Staphylococcus aureus carriers managed before cardiac surgery?",
+  "a": "- Carriers: adjusted **HR 4.4** for SSI or bloodstream infection\n- Mupirocin twice daily: SSI **3.4% vs 7.7%** (RR 0.42)\n- Recommendation: start **4 days before surgery** (I B); the text gives a 5-day course\n- Benefit of universal screening untested",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 6 (text and table differ)",
+  "tag": "drug"
+ },
+ {
+  "q": "Which antibiotic is used for cardiac surgical prophylaxis, and what about penicillin allergy?",
+  "a": "- **Cefazolin or cefuroxime** first line (IIa A)\n- Documented beta-lactam allergy: vancomycin or clindamycin (IIa B)\n- MRSA colonised: vancomycin (IIa B)\n- Up to 15% report penicillin allergy, but **90–99% are not confirmed** on testing",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 6",
+  "tag": "drug"
+ },
+ {
+  "q": "When should the first prophylactic antibiotic dose be given in cardiac surgery?",
+  "a": "- Recommendation: infusion complete within **30–60 min before incision** (**I B**)\n- Text: cefuroxime had the lowest SSI at **0–30 min** before incision\n- Always before incision",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 6 (text and table differ)",
+  "tag": "number"
+ },
+ {
+  "q": "When do you redose antibiotics during cardiac surgery, and how does bypass alter dosing?",
+  "a": "- Redose if surgery exceeds **2 half-lives**, or major blood loss or haemodilution (IIa B); cefazolin half-life 1.5 h, cefuroxime 1–2 h\n- Bypass raises volume of distribution by up to **58%**: extra dose soon after starting, or double cefazolin before incision and after CPB\n- Adjust if eGFR <50",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, Table 8",
+  "tag": "drug"
+ },
+ {
+  "q": "How long should antibiotic prophylaxis last after cardiac surgery, and on what evidence?",
+  "a": "- **24 h, no longer than 48 h** (**IIa A**)\n- RCT of 838: single-dose cefazolin had more SSI than 24 h\n- Meta-analysis (12 RCTs, 7,893): over 24 h vs under cut SSI by 38% and DSWI by 68%\n- Beyond 48 h: no benefit, more resistance",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 6",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the effect of topical vancomycin and gentamicin-collagen sponge on sternal infection (EACTS 2024)?",
+  "a": "- Topical vancomycin (over 40,000 patients, 7 RCTs): about 70% reduction (**RR 0.31**)\n- Gentamicin-collagen sponge: about **40%** relative reduction\n- Heterogeneous studies; adjuncts only (**IIb B**)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 6: antibiotic prophylaxis",
+  "src": "Jeppsson EJCTS 2025, part 6",
+  "tag": "trial"
+ },
+ {
+  "q": "How should antidepressants be handled around cardiac surgery?",
+  "a": "- Continue **SSRIs** (IIa B) with gastroprotection (I B)\n- **No NSAIDs** with SSRIs (III B)\n- No SSRIs with QT prolongation or vasospastic angina (III B)\n- Stop **tricyclics** with psychiatric advice (I C)\n- SSRI plus **methylene blue**: serotonin syndrome\n- Some SSRIs inhibit CYP2D6: raised beta-blocker levels, less codeine and tramadol effect",
+  "sec": "EACTS 2024 perioperative medication guideline, part 7: antidepressants, delirium, postoperative medical optimisation and evidence gaps",
+  "src": "Jeppsson EJCTS 2025, part 7",
+  "tag": "drug"
+ },
+ {
+  "q": "How common are delirium and depression after open-heart surgery, and what did B-Free show?",
+  "a": "- Delirium **10–50%**, usually in the first days; linked to age, depression, cognitive impairment\n- Depression up to **60%**\n- Minimise or avoid benzodiazepines in the elderly\n- **B-Free**: restrictive benzodiazepine use did not reduce delirium within 72 h",
+  "sec": "EACTS 2024 perioperative medication guideline, part 7: antidepressants, delirium, postoperative medical optimisation and evidence gaps",
+  "src": "Jeppsson EJCTS 2025, part 7",
+  "tag": "complication"
+ },
+ {
+  "q": "Which drugs should a CABG patient leave hospital on (EACTS 2024)?",
+  "a": "- All: **ASA 75–100 mg, lipid lowering, ACEI or ARB** (I B)\n- Recent ACS or PCI: DAPT for its duration, then ASA (I C)\n- LVEF **<40%** with HF: add MRA, SGLT2 inhibitor and beta-blocker (I C)\n- Beta-blocker otherwise for residual angina, previous MI, reduced LVEF or rhythm disorder",
+  "sec": "EACTS 2024 perioperative medication guideline, part 7: antidepressants, delirium, postoperative medical optimisation and evidence gaps",
+  "src": "Jeppsson EJCTS 2025, part 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "How well do CABG patients keep taking secondary prevention, and why does it matter?",
+  "a": "- Sweden (nearly 30,000), 6 months to 8 years: statins 94% to 77%; beta-blockers 91% to 76%; ACEI/ARB 73% to 66%; antiplatelets 93% to 80%\n- Trials: antiplatelet, statin and BB together 67% at 1 year, 53% at 5\n- Persistence with statins, RAS inhibitors and antiplatelets each linked to **lower mortality**",
+  "sec": "EACTS 2024 perioperative medication guideline, part 7: antidepressants, delirium, postoperative medical optimisation and evidence gaps",
+  "src": "Jeppsson EJCTS 2025, part 7",
+  "tag": "number"
+ },
+ {
+  "q": "What medical therapy is advised after SAVR or TAVI (EACTS 2024)?",
+  "a": "- Indicated antithrombotic; lipid lowering and ACEI or ARB **may be considered** (IIb B)\n- HF with LVEF ≤40%: full GDMT may be considered (IIb C)\n- ACEI/ARB after SAVR linked to 21% less all-cause death; statins and RAS inhibitors to lower mortality, beta-blockers not (observational)",
+  "sec": "EACTS 2024 perioperative medication guideline, part 7: antidepressants, delirium, postoperative medical optimisation and evidence gaps",
+  "src": "Jeppsson EJCTS 2025, part 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the main evidence gaps in perioperative drugs for cardiac surgery (EACTS 2024)?",
+  "a": "- Timing of stopping and restarting RAAS inhibitors\n- ASA in naive CABG patients; DAPT vs single therapy in chronic coronary syndrome\n- DOAC antidotes, PCC and haemadsorption\n- ASA vs VKA or DOAC after bioprosthesis and repair\n- Which **POAF** patients need OAC, and for how long\n- Steroids under 65 years",
+  "sec": "EACTS 2024 perioperative medication guideline, part 7: antidepressants, delirium, postoperative medical optimisation and evidence gaps",
+  "src": "Jeppsson EJCTS 2025, part 7",
+  "tag": "viva"
+ },
+ {
+  "q": "What do EuroSCORE II and STS-PROM leave out that you should raise in a viva?",
+  "a": "- Biological frailty\n- **Cirrhosis** (Child-Pugh or MELD)\n- Hostile mediastinum\n- Severe pulmonary hypertension\n- Poor distal coronary targets\n- Never quote a score alone: combine with frailty, anatomy and the patient's goals in the Heart Team",
+  "sec": "Risk scores: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; not checked against a primary source",
+  "tag": "viva"
+ },
+ {
+  "q": "What did ECLS-SHOCK show, and why is it not a postcardiotomy trial?",
+  "a": "- Infarct-related shock with planned early revascularisation; routine early ECLS vs usual care\n- 30-day mortality **47.8% vs 49.0%**: no benefit\n- Not a trial of rescue after cardiac surgery: do not quote it for or against **postcardiotomy ECMO**",
+  "sec": "Mechanical support evidence: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; confirmed against NEJM 2023 (24 Nov 2026)",
+  "tag": "trial"
+ }
+]

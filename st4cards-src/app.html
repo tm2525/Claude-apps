@@ -78,7 +78,7 @@ h2.gh{font:650 13px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;
 .chip.on{background:var(--sec);border-color:var(--sec);color:#fff}
 @media (prefers-color-scheme:dark){.chip.on{color:#111}}
 .meta{font-size:13px;color:var(--mute);margin:0 4px 8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
-.meta .where{flex:1;min-width:0}
+.meta .where{flex:1 1 100%;min-width:0}
 .meta .where b{color:var(--sec);font-weight:650}
 .card{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--sec);border-radius:16px;padding:22px 22px 18px;min-height:46vh;cursor:pointer;position:relative;box-shadow:0 1px 3px rgba(0,0,0,.05)}
 .card .q{font:500 22px/1.38 var(--serif);padding-right:26px}
@@ -130,7 +130,8 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
 .toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:20px;font-size:14px;z-index:9;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 .kbd{font-size:12px;color:var(--mute);text-align:center;margin-top:10px}
-@media (max-width:520px){.card{padding:18px 16px 14px}.card .q{font-size:20px}main{padding:12px 10px calc(env(safe-area-inset-bottom) + 90px)}}
+@media (hover:none){.kbd{display:none}}
+@media (max-width:520px){.kbd{display:none}.card{padding:18px 16px 14px}.card .q{font-size:20px}main{padding:12px 10px calc(env(safe-area-inset-bottom) + 90px)}}
 </style>
 </head>
 <body>
@@ -177,7 +178,7 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
  <h2 class="gh">Settings</h2>
  <div class="set">
   <div class="it"><div class="l">New cards per day</div><input type="number" id="newper" min="0" max="500" step="5"></div>
-  <div class="it"><div class="l">Shuffle new cards (off keeps the order of the notes)</div><input type="checkbox" id="shuf"></div>
+  <div class="it"><div class="l">Mix new cards across topics<br><span class="small muted">A single page always keeps the order of the notes</span></div><input type="checkbox" id="shuf"></div>
   <div class="it"><div class="l">Back up progress<br><span class="small muted">Saves a file you can restore on another device</span></div><button class="btn" id="exp">Export</button></div>
   <div class="it"><div class="l">Restore progress from a backup</div><button class="btn" id="imp">Import</button><input type="file" id="impf" accept="application/json,.json" hidden></div>
   <div class="it"><div class="l">Reset all progress</div><button class="btn" id="reset">Reset</button></div>
@@ -199,7 +200,7 @@ var TAGS=['number','decision','technique','anatomy','physiology','classification
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 var KEY='st4cards-v1',S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
- if(!S||typeof S!=='object')S={};S.c=S.c||{};S.star=S.star||{};S.days=S.days||{};S.newper=S.newper==null?25:S.newper;S.shuf=!!S.shuf;S.tags=S.tags||[]}
+ if(!S||typeof S!=='object')S={};S.c=S.c||{};S.star=S.star||{};S.days=S.days||{};S.newper=S.newper==null?25:S.newper;S.shuf=S.shuf==null?true:!!S.shuf;S.tags=S.tags||[]}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save progress on this device')}}
 load();
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
@@ -217,7 +218,7 @@ function md(t){var lines=esc(t).split('\n'),out='',inl=false;
   else{if(inl){out+='</ul>';inl=false}if(l.trim())out+='<p>'+l+'</p>'}});
  if(inl)out+='</ul>';return out}
 var XP={thoracic:'t',cardiac:'c',congenital:'g','cheat sheet':'k','cheat sheets':'k',emergencies:'em'};
-var SL={};P.forEach(function(p){SL[p.s]=1});
+var SL={},NP={t:'Thoracic',c:'Cardiac',g:'Congenital',k:'Cheat sheet',em:'Emergencies'};P.forEach(function(p){SL[p.s]=1;var m=p.s.match(/^(t|c|g|k|em)(\d+)$/);p.n=m?NP[m[1]]+' '+m[2]:''});
 function xl(h){return h.replace(/\b(Thoracic|Cardiac|Congenital|Cheat sheets?|Emergencies) (\d{1,2})\b(?![.,]\d)/g,function(m,w,n){var sl=XP[w.toLowerCase()]+n;return SL[sl]?'<a href="../st4/#'+sl+'" target="_blank" rel="noopener">'+m+'</a>':m})}
 function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},1800)}
 function ivl(d){if(d<1)return '<10 min';if(d<31)return d+' d';if(d<365)return Math.round(d/30.4)+' mo';return (d/365).toFixed(1)+' y'}
@@ -256,7 +257,7 @@ function renderHome(){
   var gc=counts(function(c){return P[c[1]].g===g[0]});if(!gc.n)return;
   h+='<div class="grp" data-g="'+g[0]+'"><div class="ghead" data-tg="'+g[0]+'"><span class="t">'+g[1]+'</span><span class="c">'+gc.n+' cards'+(gc.due?' · <span class="pill due">'+gc.due+' due</span>':'')+'<div class="bar" style="width:110px"><i style="width:'+(100*gc.seen/gc.n).toFixed(1)+'%"></i></div></span><button class="btn pri go" data-sg="'+g[0]+'">Study</button></div><div class="pages"'+(openG[g[0]]?'':' hidden')+'>';
   pis.forEach(function(pi){var pc=counts(function(c){return c[1]===pi});if(!pc.n)return;
-   h+='<div class="pg" data-sp="'+pi+'"><div class="t">'+esc(P[pi].t)+'<small>'+pc.n+' cards · '+pc.nw+' new'+(pc.due?' · <span class="pill due">'+pc.due+' due</span>':'')+'</small><div class="bar"><i style="width:'+(100*pc.seen/pc.n).toFixed(1)+'%"></i></div></div><span class="muted">›</span></div>'});
+   h+='<div class="pg" data-sp="'+pi+'"><div class="t">'+esc(P[pi].t)+'<small>'+(P[pi].n?P[pi].n+' · ':'')+pc.n+' cards · '+pc.nw+' new'+(pc.due?' · <span class="pill due">'+pc.due+' due</span>':'')+'</small><div class="bar"><i style="width:'+(100*pc.seen/pc.n).toFixed(1)+'%"></i></div></div><span class="muted">›</span></div>'});
   h+='</div></div>'});
  $('#groups').innerHTML=h;
  $$('.ghead').forEach(function(e){e.onclick=function(ev){if(ev.target.closest('.go'))return;var g=e.dataset.tg;openG[g]=!openG[g];e.nextElementSibling.hidden=!openG[g];try{localStorage.setItem('st4cards-open',JSON.stringify(openG))}catch(x){}}});
@@ -276,7 +277,7 @@ function start(filter,m,label,g){mode=m;undoStack=[];sessDone=0;
  var pool=C.filter(function(c){return filter(c)&&tagOk(c)});
  if(m==='cram'||m==='cram30'){Q=shuffle(pool.slice());if(m==='cram30')Q=Q.slice(0,30)}
  else{var due=pool.filter(function(c){return isDue(c[0])});
-  var nw=pool.filter(function(c){return isNew(c[0])});if(S.shuf)shuffle(nw);
+  var nw=pool.filter(function(c){return isNew(c[0])});if(S.shuf&&m!=='page')shuffle(nw);
   var lim=m==='page'?Math.max(newLeft(),Math.min(nw.length,20)):newLeft();
   Q=shuffle(due).concat(nw.slice(0,lim))}
  if(!Q.length){toast(pool.length?'Nothing due here. Try Cram, or come back later.':'No cards match these filters');return}
@@ -286,7 +287,7 @@ function render(){cur=Q[pos];shown=false;
  var p=P[cur[1]];document.body.dataset.g=p.g;
  $('#prog').style.width=(100*sessDone/Math.max(total,1))+'%';
  var s=S.c[cur[0]];
- $('#meta').innerHTML='<span class="where"><b>'+esc(p.t)+'</b> › '+esc(cur[2])+'</span><span class="pill">'+esc(cur[7])+'</span><span>'+(s?'review':'new')+'</span><span>'+(Q.length-pos)+' left</span>';
+ $('#meta').innerHTML='<span class="where"><b>'+esc(p.t)+'</b> › '+esc(cur[2])+'</span><span class="pill">'+esc(cur[7])+'</span><span>'+(s?'review':'new')+'</span><span>'+(Q.length-pos)+' left</span>'+(mode==='cram'||mode==='cram30'?'<span class="pill">practice, not scheduled</span>':'');
  $('#q').textContent=cur[4];$('#ans').hidden=true;$('#hint').hidden=false;
  $('#ans').innerHTML=md(cur[5])+'<div class="src">Source: '+xl(esc(cur[6]))+'<br><a href="../st4/#'+encodeURIComponent(p.s)+(cur[3]?'/'+encodeURIComponent(cur[3]):'')+'" target="_blank" rel="noopener">Open this section in the notes ↗</a></div>';
  $('#star').classList.toggle('on',!!S.star[cur[0]]);$('#star').textContent=S.star[cur[0]]?'★':'☆';
@@ -301,8 +302,8 @@ $('#card').onclick=function(e){if(e.target.closest('a,.star'))return;reveal()};
 $('#star').onclick=function(){if(!cur)return;if(S.star[cur[0]])delete S.star[cur[0]];else S.star[cur[0]]=1;save();$('#star').classList.toggle('on',!!S.star[cur[0]]);$('#star').textContent=S.star[cur[0]]?'★':'☆';toast(S.star[cur[0]]?'Starred':'Unstarred')};
 function grade(g){if(!cur||!shown)return;var id=cur[0],prev=S.c[id]?JSON.parse(JSON.stringify(S.c[id])):null,dr=dayRec();
  undoStack.push({id:id,prev:prev,pos:pos,Q:Q.slice(),n:dr.n,r:dr.r,done:sessDone,total:total});if(undoStack.length>30)undoStack.shift();
- if(!prev)dr.n++;dr.r++;
- S.c[id]=next(prev,g);
+ dr.r++;
+ if(mode==='normal'||mode==='page'){if(!prev)dr.n++;S.c[id]=next(prev,g)}
  if(g===0){var at=Math.min(Q.length,pos+1+5);Q.splice(at,0,cur);total++}
  save();sessDone++;pos++;$('#undo').hidden=false;render()}
 $('#undo').onclick=undo;
@@ -341,7 +342,7 @@ $('#shuf').onchange=function(){S.shuf=this.checked;save()};
 $('#exp').onclick=function(){var b=new Blob([JSON.stringify({app:'st4cards',v:1,at:new Date().toISOString(),data:S})],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='st4-flashcards-progress-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)};
 $('#imp').onclick=function(){$('#impf').click()};
 $('#impf').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||j.app!=='st4cards'||!j.data)throw 0;S=j.data;save();load();renderStats();toast('Progress restored')}catch(e){toast('That file is not an ST4 flashcards backup')}};r.readAsText(f)};
-$('#reset').onclick=function(){if(confirm('Reset all flashcard progress on this device?')){S={};load();save();renderStats();toast('Progress reset')}};
+$('#reset').onclick=function(){if(confirm('Reset all flashcard progress on this device?')){try{localStorage.removeItem(KEY)}catch(e){}load();save();undoStack=[];renderStats();toast('Progress reset')}};
 show('home',false);
 if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 })();

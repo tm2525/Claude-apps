@@ -1,0 +1,1458 @@
+[
+ {
+  "q": "What is AngioVac, what is its licence, and what other aspiration devices exist?",
+  "a": "- Veno-venous circuit: funnel-tipped large-bore aspiration cannula, centrifugal pump, filter, return cannula\n- US approval **2014** for intravascular material; endocarditis use **off-label**\n- 22 Fr system (25 Fr outer) or 18 Fr (22 Fr outer); return 16–18 Fr\n- Others: Penumbra Lightning 12 Fr, Inari FlowTriever 20/24 Fr, AlphaVac",
+  "sec": "AngioVac and percutaneous mechanical aspiration in endocarditis",
+  "src": "El Sabbagh, Ann Cardiothorac Surg 2026; STS summary; Poliwoda 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the guideline position on percutaneous aspiration in endocarditis, and who is considered?",
+  "a": "- ESC 2023 **IIb**: selected high-risk patients with right-sided intra-atrial septic masses; no RCT\n- Vegetation **>20 mm**, recurrent septic PE, or persistent sepsis in high surgical risk or prosthesis undesirable\n- PWID: definitive or bridge while addiction treated\n- Debulk before lead extraction (≥20 mm, or ≥10 mm with PFO)\n- Favourable: large friable mobile atrial-side vegetation\n- Usually after 5–7 days of antibiotics; screen for PFO",
+  "sec": "AngioVac and percutaneous mechanical aspiration in endocarditis",
+  "src": "El Sabbagh 2026; STS summary; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How is an AngioVac procedure performed?",
+  "a": "- GA, TOE, fluoroscopy, perfusionist\n- Two veins (femoral-femoral or jugular-femoral) under ultrasound; figure-of-eight pre-closure\n- ACT **>250 s** (Poliwoda >300)\n- Prime wet-to-wet; align funnel coaxially; start low flow\n- Hazards: suck-down on atrial wall; no heater, so short runs\n- Then ~6 weeks IV antibiotics\n- Success: ≥70% size reduction or ~1 cm residual",
+  "sec": "AngioVac and percutaneous mechanical aspiration in endocarditis",
+  "src": "El Sabbagh 2026; Poliwoda, Ann Card Anaesth 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results and complications of percutaneous aspiration for right-sided endocarditis?",
+  "a": "- Mhanna meta-analysis (301): procedural success **89%**, bacteraemia cleared 82.5%, conversion to surgery 11%\n- CLEAR-IE (256): success 89.4%; in-hospital mortality **9.8%**\n- Worse TR **14–21%**; PE 8.3%; stroke 2.5% (PFO); tamponade 0.5–2.5%\n- Later tricuspid surgery 3–16%\n- Vs surgery: similar mortality, shorter stay",
+  "sec": "AngioVac and percutaneous mechanical aspiration in endocarditis",
+  "src": "El Sabbagh 2026; STS summary (Mhanna meta-analysis)",
+  "tag": "complication"
+ },
+ {
+  "q": "Viva: what is the role of AngioVac compared with surgery for tricuspid endocarditis?",
+  "a": "- **Debulking for source control**, not a valve operation: TR is left and may worsen\n- For the patient meeting a surgical indication for right-sided disease who is a poor prosthesis candidate (same group as valvectomy)\n- Evidence observational; ESC IIb; Endocarditis Team decides",
+  "sec": "AngioVac and percutaneous mechanical aspiration in endocarditis",
+  "src": "El Sabbagh 2026; ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "Which congenital substrates carry highest endocarditis risk, and how are conduits imaged and treated?",
+  "a": "- Prosthetic valves and conduits (especially **bovine jugular vein**), residual shunts next to prosthetic material, cyanotic disease\n- ACC/AHA 2025: consider IE in any acute/subacute bioprosthetic pulmonary valve failure\n- TTE often misses conduit vegetations: PET-CT, ICE or TOE\n- Same indications as adults; replace infected conduit with homograft where possible",
+  "sec": "Endocarditis in congenital heart disease",
+  "src": "Course notes; ACC/AHA 2025; ESC 2023 section 12.7",
+  "tag": "decision"
+ },
+ {
+  "q": "Who sits on the Endocarditis Team, and what are its diagnostic steps?",
+  "a": "- Cardiologist, cardiac surgeon, infection specialist, imaging; neurology, congenital and device teams as needed\n- Complicated cases in a Heart Valve Centre\n- Blood cultures before antibiotics; TTE then TOE; **repeat TOE in 5–7 days** if negative and suspicion high\n- CT for perivalvular extension; PET-CT for prostheses and conduits\n- Brain and whole-body imaging for emboli",
+  "sec": "The endocarditis team meeting (MDT): course notes",
+  "src": "ST4 course notes (standard references)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should an endocarditis case be presented at the team meeting?",
+  "a": "- Organism, source, days of effective antibiotics; cultures now negative?\n- Valve, native or prosthetic, severity\n- Haemodynamics: HF, shock\n- Local extension: abscess, pseudoaneurysm, fistula, new AV block\n- Vegetation size, mobility, emboli\n- Neurology and brain imaging\n- Risk, frailty, IVDU plan\n- **Proposal**: surgery and timing, or medical with review date",
+  "sec": "The endocarditis team meeting (MDT): course notes",
+  "src": "ST4 course notes",
+  "tag": "viva"
+ },
+ {
+  "q": "Which congenital patients need dental antibiotic prophylaxis, and how is persistent bacteraemia with prosthetic material handled?",
+  "a": "- Prophylaxis: prosthetic valves/repair material, previous IE, unrepaired cyanotic disease, prosthetic repairs for **6 months** (lifelong with residual shunt)\n- Persistent bacteraemia: TOE then PET-CT or CT; embolic screen; conduit and percutaneous pulmonary valve infection is common and often echo-negative\n- Handover: dental care, prophylaxis, skin/piercing advice, named contact",
+  "sec": "The endocarditis team meeting (MDT): course notes",
+  "src": "ST4 course notes (fictional teaching case)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which echo or CT findings mandate surgery in left-sided endocarditis, and with what timing (ESC 2023)?",
+  "a": "- Severe regurgitation/obstruction/fistula with refractory oedema or shock: **emergency <24 h**, I\n- Severe dysfunction with HF: **urgent 3–5 days**, I\n- Abscess, pseudoaneurysm, fistula, enlarging vegetation, dehiscence, new AV block: urgent, I\n- Vegetation **≥10 mm** after ≥1 embolus despite antibiotics: urgent, I\n- ≥10 mm with another indication: I; ≥10 mm alone, low risk: **IIb**\n- Early PVE (<6 months): replacement + debridement, I",
+  "sec": "Thresholds: Endocarditis and prosthetic valves",
+  "src": "ESC 2023 endocarditis (thresholds sheet)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the three separate indications for surgery in right-sided endocarditis (ESC 2023)?",
+  "a": "Any one is enough (not combined):\n- **Persistent bacteraemia** despite appropriate antibiotics\n- **RV dysfunction from acute severe TR** not responding to treatment\n- Residual tricuspid vegetation **>20 mm** after recurrent septic pulmonary emboli\n\nClass I to IIa (course pack correction)",
+  "sec": "Thresholds: Endocarditis and prosthetic valves",
+  "src": "ESC 2023 endocarditis; course pack correction",
+  "tag": "guideline"
+ },
+ {
+  "q": "What echo thresholds suggest aortic and mitral prosthetic valve obstruction?",
+  "a": "- Aortic: peak velocity **>4 m/s**; mean gradient ≥35 mmHg or rise ≥20; DVI **<0.25**; acceleration time >100 ms (AT/ET >0.37) = true obstruction\n- Mitral: peak E ≥2.5 m/s; mean gradient **>10 mmHg**; PHT >200 ms; VTI ratio >2.5\n- CT mass **<145 HU thrombus**, ≥145 HU pannus (adjunct only)",
+  "sec": "Thresholds: Endocarditis and prosthetic valves",
+  "src": "Thresholds sheet (ASE; approximate)",
+  "tag": "number"
+ },
+ {
+  "q": "Define moderate and severe patient-prosthesis mismatch and VARC-3 bioprosthetic deterioration.",
+  "a": "- Aortic iEOA: moderate **≤0.85**, severe **≤0.65** cm²/m² (BMI ≥30: ≤0.70, ≤0.55)\n- Mitral: moderate ≤1.2, severe ≤0.9 (BMI ≥30: ≤1.0, ≤0.75)\n- VARC-3 stage 2: gradient rise ≥10 to ≥20 mmHg with area fall ≥0.3 cm² or ≥25%\n- Stage 3: rise ≥20 to ≥30 mmHg, area fall ≥0.6 cm² or ≥50%, or new severe regurgitation",
+  "sec": "Thresholds: Endocarditis and prosthetic valves",
+  "src": "Thresholds sheet; TSRA ch. 48",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the indications for reoperation on a prosthetic valve?",
+  "a": "- Symptomatic with significant gradient rise or severe regurgitation: I\n- Paravalvular leak with IE, haemolysis needing transfusion, or severe symptoms: I\n- Obstructive mechanical thrombosis in critically ill: I\n- Non-obstructive thrombus **>10 mm** with embolism or persisting on anticoagulation: IIa\n- Asymptomatic severe bioprosthetic dysfunction, low risk: IIa",
+  "sec": "Thresholds: Endocarditis and prosthetic valves",
+  "src": "Thresholds sheet (ESC)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does 3D TOE add in endocarditis, and how should vegetations be measured?",
+  "a": "- **Multiplanar reconstruction**: unlimited planes, finds more vegetations, true maximum length: use for measurement\n- Volume rendering: en face surgical view; lower resolution, **do not measure**\n- Biplane follows leads through tricuspid\n- Embolic cut-off 17 mm on 3D vs 15 mm 2D (accuracy 78% vs 65%); 3D lengths would send more to surgery\n- >30 mm: high neurological risk\n- Limits: needs regular rhythm; prosthetic shadowing",
+  "sec": "3D transoesophageal echo in endocarditis (Baltodano-Arellano et al, 2024)",
+  "src": "Baltodano-Arellano, EHJ Imaging Methods Pract 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "How accurate is echo for abscess and perforation, and how do pseudoaneurysm and dehiscence appear?",
+  "a": "- Abscess: TTE sens **28%**, spec 98%; 2D TOE **87%**, 95%; 3D MPR found 15/15 vs 2D 1\n- Perforation: TOE sens 95% vs TTE 45%\n- Pseudoaneurysm: echo-free cavity, systolic expansion, diastolic collapse; usually progression of root abscess\n- Dehiscence: rocking; severe regurgitation if **>40%** of annulus; aortic usually at non-coronary sinus; mitral posterior/lateral\n- NBTE: <1 cm verrucous nodules",
+  "sec": "3D transoesophageal echo in endocarditis (Baltodano-Arellano et al, 2024)",
+  "src": "Baltodano-Arellano 2024 (review)",
+  "tag": "number"
+ },
+ {
+  "q": "What does ESC 2023 say about stroke and timing of endocarditis surgery?",
+  "a": "- TIA or non-haemorrhagic stroke with HF, uncontrolled infection, abscess or high embolic risk: **do not delay**\n- Significant haemorrhagic stroke: consider delay **≥4 weeks**\n- Haemorrhagic stroke, unstable: consider urgent surgery weighing neurological outcome\n- Change from 2015: embolic risk alone can be an indication in a stable patient",
+  "sec": "Endocarditis: 2023 ESC guideline",
+  "src": "ESC 2023 endocarditis (ACC key-points summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should coronary assessment and an epicardial pacemaker be considered at endocarditis surgery (ESC 2023)?",
+  "a": "- Coronary: angiography if no aortic vegetation; **CT coronary angiography** if aortic vegetation; for men >40, postmenopausal women, CAD or ≥1 risk factor\n- Epicardial pacing at valve surgery for complete AV block with a predictor of persistence: preoperative conduction abnormality, **S. aureus**, aortic root abscess, tricuspid involvement, previous valve surgery",
+  "sec": "Endocarditis: 2023 ESC guideline",
+  "src": "ESC 2023 endocarditis (ACC key-points summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC 2023 recommend for imaging, antibiotic duration and right-sided/device infection?",
+  "a": "- TTE first; TOE if negative with suspicion, prosthetic valves, before oral switch; repeat at **5–7 days**\n- CT if echo inconclusive; **FDG PET/CT** in possible PVE\n- Duration 2–6 weeks native, **≥6 weeks prosthetic**; first 2 weeks IV in hospital\n- No aminoglycoside for staph native; rifampicin only with foreign material; daptomycin 10 mg/kg\n- Tricuspid repair over replacement; device: complete extraction without delay",
+  "sec": "Endocarditis: 2023 ESC guideline",
+  "src": "ESC 2023 endocarditis (ACC key-points summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who needs endocarditis prophylaxis (ESC 2023), and how are relapse and reinfection defined?",
+  "a": "- High risk: previous IE; surgical, transcatheter or repaired valves; uncorrected cyanotic or prosthetically repaired CHD; **VADs**\n- Prophylaxis for high-risk dental procedures; consider after transcatheter mitral/tricuspid repair\n- Relapse: **same organism**; reinfection: different organism, usually after 6 months\n- Blood cultures after treatment; addiction treatment for PWID",
+  "sec": "Endocarditis: 2023 ESC guideline",
+  "src": "ESC 2023 endocarditis (ACC key-points summary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the AHA 2022 statement say about early surgery in people who inject drugs?",
+  "a": "- Indications same as non-injectors\n- Early surgery reasonable for: HF, heart block, bacteraemia **5–7 days**, abscess, destructive lesions, recurrent emboli, mobile vegetation >10 mm, **left-sided S. aureus**, MDR or fungal\n- Right-sided: only 5–40% need surgery; medical preferred\n- Involve anaesthesia, addiction medicine, ICU early\n- Repeat operation: team decision with addiction plan",
+  "sec": "AHA scientific statement: endocarditis in people who inject drugs (Baddour et al, 2022)",
+  "src": "Baddour, Circulation 2022 (scientific statement, no graded recs)",
+  "tag": "decision"
+ },
+ {
+  "q": "What tricuspid and left-sided operations does AHA 2022 advise in PWID, and where does it differ from ESC?",
+  "a": "- Tricuspid: **repair**, avoid prosthetic material\n- **Valvectomy not recommended** (ESC/de Waha/Luc: may be considered as first stage)\n- Replacement reasonable if repair impossible\n- Left-sided: bioprosthesis for most; allograft for destroyed root\n- 2-week MSSA regimen **not advocated** routinely (ESC accepts if criteria met)\n- State both positions in a viva",
+  "sec": "AHA scientific statement: endocarditis in people who inject drugs (Baddour et al, 2022)",
+  "src": "Baddour, Circulation 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "How does AHA 2022 approach antibiotics and addiction treatment in PWID with endocarditis?",
+  "a": "- Partial IV then oral (POET) to complete 6 weeks; dalbavancin/oritavancin options\n- Unplanned discharge: oral step-down better than incomplete IV\n- Oral switch only after cultures clear, foci drained\n- Methadone (start 10–30 mg, ≤40 mg day 1) and buprenorphine (2–4 mg) both **reduce mortality**\n- Naltrexone needs 7–10 days opioid-free\n- High risk of recurrence even if injecting stops",
+  "sec": "AHA scientific statement: endocarditis in people who inject drugs (Baddour et al, 2022)",
+  "src": "Baddour, Circulation 2022",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the AHA 2026 indications and timing for endocarditis surgery?",
+  "a": "- HF from valve damage; invasive infection (abscess, perforation, fistula); hard-to-eradicate organisms; antibiotic failure; PVE; vegetations **>1 cm** threatening embolism\n- Early surgery within **48–72 h** once indicated, unless major stroke or haemorrhage\n- Completing antibiotics first not required (EASE)\n- Perioperative mortality **7–20%**\n- Final decision rests with the surgeon; intraoperative echo essential",
+  "sec": "AHA scientific statement on infective endocarditis (DeSimone et al, 2026)",
+  "src": "DeSimone et al., Circulation 2026 (AHA statement)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the AHA 2026 statement time surgery after stroke?",
+  "a": "- Brain **MRI** better than CT; reasonable even without symptoms; CTA/MRA for mycotic aneurysm\n- Small stroke, no deficit: proceed\n- Embolic non-haemorrhagic stroke, unstable or high recurrence risk: **<72 h**\n- Haemorrhagic or major ischaemic: delay **≥2 weeks, preferably 4**\n- Coma: no surgery\n- Thrombolysis: ~20% more mortality from haemorrhage",
+  "sec": "AHA scientific statement on infective endocarditis (DeSimone et al, 2026)",
+  "src": "DeSimone et al., Circulation 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How long should antibiotics continue after valve surgery for endocarditis (AHA 2026)?",
+  "a": "- Operated mid-course: finish planned 4–6 weeks counting pre-op days, with **≥14 days after surgery**; do not restart the clock\n- Course complete, no active infection, negative valve culture: no more antibiotics\n- Positive valve culture/PCR: does not change duration\n- Staph native valve: monotherapy (gentamicin ± rifampicin increased relapse and harm)\n- Sidik 2025 says 6 weeks after surgery: conflict",
+  "sec": "AHA scientific statement on infective endocarditis (DeSimone et al, 2026)",
+  "src": "DeSimone et al., Circulation 2026; Sidik 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What right-sided, device and TAVI endocarditis points does the AHA 2026 statement make?",
+  "a": "- Right-sided surgery: persistent bacteraemia, continuing septic emboli, lung abscess after 7 days, vegetation **>2 cm**; repair preferred\n- Device: complete extraction preferred even without lead vegetations\n- TAVI endocarditis: as other PVE; explant risks root injury\n- Aspiration: selected high-risk tricuspid/lead infection in experienced centres\n- Colonoscopy after S. gallolyticus or E. faecalis",
+  "sec": "AHA scientific statement on infective endocarditis (DeSimone et al, 2026)",
+  "src": "DeSimone et al., Circulation 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "How do ESC 2023, AHA 2021 and NICE CG64 differ on endocarditis antibiotic prophylaxis?",
+  "a": "- ESC 2023: dental prophylaxis for high-risk **Class I** (up from IIa); non-dental invasive procedures reintroduced as an option\n- AHA 2021: aligned, highest-risk dental\n- NICE CG64: **not routinely** recommended; refers special groups to SDCEP; 2024 review proposed update\n- SDCEP adopts ESC 2023 high-risk list\n- Say in discharge letter that valve patients are high risk",
+  "sec": "Preventing endocarditis after valve surgery: the guidelines",
+  "src": "SDCEP; NICE CG64; ESC 2023 (checked 18 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which groups are high risk for endocarditis prophylaxis in ESC 2023?",
+  "a": "- Previous IE (**I B**)\n- Surgical prosthetic valve or repair material (I C)\n- Transcatheter aortic or pulmonary valve (I C)\n- Untreated cyanotic CHD, shunts, conduits; complete repair: first 6 months\n- VAD\n- Transcatheter mitral/tricuspid repair: IIa C\n- Septal/appendage devices, grafts: first 6 months\n- Moderate risk (rheumatic, bicuspid, CIED, HCM): not recommended",
+  "sec": "Preventing endocarditis after valve surgery: the guidelines",
+  "src": "ESC 2023 via SDCEP (checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the endocarditis prophylaxis regimen for dental procedures?",
+  "a": "- Single dose, oral 30–60 min before: **amoxicillin 2 g** (child 50 mg/kg, max 2 g)\n- Penicillin allergy: clarithromycin or azithromycin 500 mg\n- IV: amoxicillin 2 g; allergy: cefazolin 1 g, ceftriaxone 1 g or clarithromycin\n- **Clindamycin dropped** (ESC 2023, AHA 2021)\n- Extractions/oral surgery: offer; gingival/periapical: consider\n- No chlorhexidine mouthwash",
+  "sec": "Preventing endocarditis after valve surgery: the guidelines",
+  "src": "SDCEP; NICE (checked); clindamycin reason from memory",
+  "tag": "drug"
+ },
+ {
+  "q": "What perioperative measures reduce endocarditis risk around valve surgery?",
+  "a": "- Dental clearance before elective valve surgery, ideally **≥2 weeks** ahead\n- Nasal S. aureus screening and decolonisation\n- Perioperative antibiotics before incision, stopped within **48 h**\n- Remove lines early; strict asepsis\n- Patient education: oral health, symptoms, avoid piercing/tattoos",
+  "sec": "Preventing endocarditis after valve surgery: the guidelines",
+  "src": "ESC 2023 as recalled (from memory, not checked); education points checked (NICE, SDCEP)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does AATS 2016 differ from ESC 2023 on endocarditis surgery?",
+  "a": "- Once indicated, operate **within days** (Class I)\n- Delay **≥3 weeks** after intracranial haemorrhage (IIa)\n- Recurrent emboli with persistent vegetation: IIa\n- Repair native mitral leaflet disease (I)\n- Root abscess: allograft/biological root over prosthetic conduit (IIa)\n- Avoid mechanical valves after intracranial bleeding or major stroke (IIa)",
+  "sec": "Overview: AATS 2016, trials and operative strategy",
+  "src": "AATS 2016 consensus (as summarised in tab)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did EASE and POET show?",
+  "a": "- **EASE** (NEJM 2012): 76 left-sided native IE with severe valve disease and large vegetations; surgery <48 h vs conventional; death/embolism at 6 weeks **3% vs 23%**; 6 months 3% vs 28%\n- Limits: small, young, mostly streptococcal; supports early surgery for large vegetation + severe disease, not every >10 mm\n- **POET** (NEJM 2019, 400): oral step-down non-inferior in stable left-sided IE",
+  "sec": "Overview: AATS 2016, trials and operative strategy",
+  "src": "EASE NEJM 2012; POET NEJM 2019 (checked against AHA 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Duke-ISCVID 2023 add, and what are the general operative principles?",
+  "a": "- CT and PET-CT findings now imaging criteria; **intraoperative inspection** major criterion; PCR (incl. valve tissue) and Bartonella added\n- Radical debridement then reconstruction; send tissue for culture and **16S PCR**\n- Intervalvular fibrous body infection: double valve replacement + fibrous body reconstruction\n- Brain imaging before left-sided surgery; CT coronaries with aortic vegetation",
+  "sec": "Overview: AATS 2016, trials and operative strategy",
+  "src": "Duke-ISCVID 2023; AATS 2016",
+  "tag": "classification"
+ },
+ {
+  "q": "Where do vegetations form, what secondary lesions occur, and what predicts embolism?",
+  "a": "- Low-pressure side: **atrial** surface of mitral/tricuspid, **ventricular** surface of aortic cusps\n- Secondary: perforation, chordal rupture, \"drop\"/kissing lesion on anterior mitral leaflet from aortic jet\n- >10 mm vs <10 mm: embolism OR **2.28**, mortality OR 1.63\n- Other predictors: mobility, anterior mitral leaflet, S. aureus, previous embolus, multivalvular; risk falls over first 2 weeks of antibiotics",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "TSRA ch. 67; ESC 2023 s. 8.4; Open Heart 2025 meta-analysis",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the evidence for mitral repair over replacement in endocarditis?",
+  "a": "- AATS: repair leaflet-limited native infection whenever possible (**Class I**)\n- Awad 2024 (11,802): early mortality RR **0.44**; long-term HR 0.70\n- Feringa 2007: in-hospital 2.3% vs 14.4%; recurrent IE 1.8% vs 7.3%\n- Repair done in ~36–39%\n- Observational: repairable valves less destroyed, patients less sick\n- Aortic valve usually replaced; patch a perforation with intact free margin",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "Awad, J Cardiothorac Surg 2024; Feringa, Ann Thorac Surg 2007; AATS 2016; ESC 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the outcomes of tricuspid valvectomy, repair and replacement in endocarditis?",
+  "a": "- STS (Slaughter 2021), 1,613 PWID: valvectomy 7%, repair 33%, replacement 60%; operative mortality **16%, 2%, 3%**\n- Valvectomy vs replacement meta-analysis (752): 30-day mortality 13% vs 7%, RHF 27% vs 11%, recurrence 7% vs 19% (all NS)\n- Repair preferred when feasible",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "Slaughter JTCVS 2021; Ann Cardiothorac Surg 2019; JTCVS Open 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "Describe the Commando operation step by step.",
+  "a": "- Indication: destroyed **intervalvular fibrosa**, aortic and mitral involved\n- Bicaval; antegrade + retrograde (placed via RA)\n- Aortotomy through non-coronary/left commissure into curtain and LA roof\n- Debride both valves, curtain, abscess\n- Mitral sutures trigone to trigone covering about **three-quarters**; patch completes ≤one-quarter\n- Folded pericardial patch rebuilds curtain and LA roof; aortic valve to annulus and patch; patch closes aorta",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "Perri and Johnston, JTCVS Tech 2022; Shea 2023; TSRA ch. 67; Navia 2023",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the hemi-Commando, and what are the risks and results of Commando-type operations?",
+  "a": "- Hemi-Commando: root homograft with attached anterior mitral leaflet rebuilds curtain; native mitral kept\n- Risks: bleeding from long suture lines, patch dehiscence, long cross-clamp (**184–218 min**); heart block and pseudoaneurysm (from memory)\n- Elgharably 2018: 37 hemi-Commando, 73% prosthetic; hospital death **8%**\n- Commando survival no worse than abscess surgery with curtain preserved",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "Navia 2023; Elgharably EJCTS 2018; Medicina 2026; Perri 2022",
+  "tag": "complication"
+ },
+ {
+  "q": "What are the surgical options for tricuspid endocarditis?",
+  "a": "- Vegetectomy; close defect directly or with pericardial patch; minimal foreign material\n- Kay bicuspidisation excludes posterior leaflet; De Vega suture annuloplasty\n- Replacement: bioprosthesis; septal sutures through leaflet tissue to spare conduction\n- **Valvectomy**: staged option when relapse likely; needs low PVR; later RHF\n- Repair when possible; aspiration emerging for high risk",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "Belluschi 2018; TSRA ch. 67; Luc 2019; de Waha 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What should be arranged before endocarditis surgery (AATS 2016, ESC 2023)?",
+  "a": "- Centre with cardiology, ID, experienced reconstructive surgeon\n- On appropriate antibiotics (I); further delay unlikely to help (IIa)\n- Brain imaging for neuro symptoms (I), screening reasonable (IIa)\n- After ICH: delay ≥3 weeks (AATS) / ≥4 weeks (ESC)\n- TOE all valves; CT root, coronaries, emboli; PET for prosthetic\n- Extracardiac foci (dental, spleen, spine, lines) eradicated before antibiotics end",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "AATS 2016; ESC 2023 s. 5, 10.1.2",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the intraoperative principles of endocarditis surgery?",
+  "a": "- Median sternotomy (I); TOE mandatory (I)\n- Bicaval if mitral, tricuspid, RA or curtain may need work\n- Minimal handling before clamp (from memory)\n- **Radical debridement** of all infected tissue and foreign material (I); resect first, judge reconstruction after\n- Irrigate, change gloves and instruments; send culture, PCR, histology\n- Inspect all valves for drop lesions\n- No evidence for antibiotic-soaked grafts",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "AATS 2016; Pettersson and Hussain 2019; Quintana 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the reconstruction chosen for aortic and prosthetic endocarditis (AATS 2016)?",
+  "a": "- Root and annulus intact after debridement: new prosthesis, tissue or mechanical (IIa)\n- Annulus destroyed, infection beyond root: **allograft or biological root** over prosthetic conduit (IIa)\n- Homograft: mobilise coronaries widely, align trigone to trigone\n- Prosthetic mitral with annular destruction: reconstruct annulus, anchor to muscle or patch (IIa)\n- Double valve with intact annuli: two prostheses; destroyed fibrosa: Commando",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "AATS 2016; Quintana 2019",
+  "tag": "decision"
+ },
+ {
+  "q": "How are devices, dialysis patients and valve choice after stroke handled in endocarditis surgery?",
+  "a": "- Remove whole device system when infection likely (I); reasonable in S. aureus or fungal without proof (IIa)\n- Epicardial pacing leads for CHB with predictors\n- Avoid mechanical valve after stroke/ICH (IIa)\n- Dialysis: normal indications; shorter bioprosthesis/allograft durability (IIa)\n- PWID: addiction treatment part of management (IIa)",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "AATS 2016; ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "What problems are expected after bypass in endocarditis surgery, and how do ESC and AHA differ on post-op antibiotics?",
+  "a": "- Vasoplegia, coagulopathy, heart block, low output; pacing wires both chambers\n- TOE: paravalvular leak, fistula, patch integrity\n- ESC 2023: count from first day of effective therapy; **new full course only if valve culture positive**\n- AHA 2026: do not restart clock; ≥14 days post-op; positive culture does not change duration",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "ESC 2023 s. 7, 10; AHA 2026",
+  "tag": "complication"
+ },
+ {
+  "q": "Viva summary: how do you structure endocarditis surgery?",
+  "a": "- Two halves: **debridement never compromised**; reconstruction sized to what is left\n- Repair mitral and tricuspid when leaflet-limited\n- Valve type by usual rules; avoid mechanical after major stroke/bleed\n- Destroyed annulus: root replacement, homograft/biological preferred\n- Destroyed curtain: Commando or hemi-Commando",
+  "sec": "Endocarditis: surgical approach and operative strategy",
+  "src": "AATS 2016 (as summarised)",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is the Commando used in a radiated chest, and what are Perri and Johnston's key technical tips?",
+  "a": "- Mantle radiation calcifies curtain and MAC; Commando avoids sutures through calcium, allows larger valves\n- LA dome incision enough in ~**90%**\n- Mitral sutures cover ¾; patch completes ≤¼ (oversizing distorts LVOT); mark trigone sutures so struts stay out of LVOT\n- Leave **1–1.5 cm** patch between valves; two suture layers (bleeding here hard to fix off bypass)\n- Aortic sutures through patch outside-in in non-coronary area",
+  "sec": "Commando operation step by step (Perri and Johnston, Cleveland Clinic)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "List the 15 steps of the Commando operation (Perri and Johnston).",
+  "a": "- Bicaval, antegrade + retrograde; clamp; aortotomy toward NCC\n- Dissect aorta, SVC, LPA; debride aortic valve\n- Extend across annulus, mid-AML, onto LA dome; debride mitral keeping chords\n- Posterior pledgeted sutures trigone to trigone; seat mitral\n- Folded bovine patch: triangle rebuilds LA dome; run to aorta (new LVOT)\n- Aortic sutures; seat valve; patch closes aorta\n- De-air via dome and aorta, tie, unclamp",
+  "sec": "Commando operation step by step (Perri and Johnston, Cleveland Clinic)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022",
+  "tag": "technique"
+ },
+ {
+  "q": "What mortality and cross-clamp times are quoted for the Commando by indication?",
+  "a": "- Meta-analysis 540: mortality **7–28%**\n- Toronto (mostly non-infective): 13% in hospital\n- Calcific: cross-clamp 80–90 min\n- Endocarditis: mortality **24–28%**, cross-clamp 184–202 min\n- Their case: 59-year-old, 29 mm aortic + 32 mm mitral bioprostheses, clamp 89 min, home day 6",
+  "sec": "Commando operation step by step (Perri and Johnston, Cleveland Clinic)",
+  "src": "Perri and Johnston, JTCVS Techniques 2022 (quoted figures)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the Ikonomidis operative ladder for aortic valve endocarditis.",
+  "a": "- Cusp vegetations/perforation, intact annulus: AVR (no infection difference bio vs mechanical)\n- Abscess after removing cusps: debride; obliterate with pledgeted sandwich sutures, or small bovine pericardial patch with valve sutures through it\n- **>⅓ annulus** or adjacent structures (usual in PVE): **homograft root**\n- Intractable posterior bleeding: pericardial baffle to RA",
+  "sec": "Surgery for aortic valve endocarditis: technique (Ikonomidis 2011)",
+  "src": "Ikonomidis, Oper Tech Thorac Cardiovasc Surg 2011",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe Ikonomidis' homograft root replacement for endocarditis.",
+  "a": "- Debride; coronaries on small buttons of uninfected aorta\n- **28–30** simple non-pledgeted 3-0 polypropylene, deep bites (limit foreign material)\n- Size slightly large (\"stuffed\" into LVOT)\n- Trim muscle to 5–7 mm below annulus; homograft AML can rebuild infected AML\n- One plane, 1–2 mm from annulus; orthotopic orientation\n- Coronary holes punched; buttons 5-0/6-0; distal running 3-0",
+  "sec": "Surgery for aortic valve endocarditis: technique (Ikonomidis 2011)",
+  "src": "Ikonomidis, Oper Tech Thorac Cardiovasc Surg 2011",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the pericardial baffle to the right atrium constructed for unreachable root bleeding?",
+  "a": "- For posterior bleeding after homograft root (e.g. under left coronary) that cannot be reached without tearing\n- Close transverse sinus\n- 4-0 purse-string on RA wall facing aorta, snared; cross-hatch incision inside\n- Bovine pericardium over homograft: along MPA, innominate vein, SVC, RV free margin\n- Release snare: bleeding drains into RA (**L→R shunt** at RA pressure)\n- Most shunts close; pseudoaneurysm rare",
+  "sec": "Surgery for aortic valve endocarditis: technique (Ikonomidis 2011)",
+  "src": "Ikonomidis, Oper Tech Thorac Cardiovasc Surg 2011",
+  "tag": "technique"
+ },
+ {
+  "q": "How does tricuspid endocarditis in people who inject drugs present, and which organisms suggest particular sources?",
+  "a": "- Young; HIV and hepatitis common\n- Fever, pleuritic pain, cough, haemoptysis from septic emboli; faint murmur; mistaken for lung disease\n- **Half have left-sided involvement**, a third isolated left: low threshold for TOE\n- S. aureus (increasingly MRSA); polymicrobial, Candida\n- Pentazocine: **Pseudomonas**; brown heroin in lemon juice: **non-albicans Candida**",
+  "sec": "Endocarditis in people who inject drugs: tricuspid strategy and redo risk",
+  "src": "de Waha et al., Ann Cardiothorac Surg 2026",
+  "tag": "classification"
+ },
+ {
+  "q": "When is a two-week antibiotic course enough for right-sided MSSA endocarditis (de Waha 2026)?",
+  "a": "- Medical treatment alone succeeds in ~**90%** of right-sided cases\n- Oxacillin/cloxacillin **without gentamicin** for 2 weeks if: good response, vegetation **≤20 mm**, no metastatic infection, empyema, prosthetic material or left-sided disease\n- Otherwise 4–6 weeks\n- Oral ciprofloxacin + rifampicin in selected supervised cases\n- OPAT not routine; partial oral or dalbavancin",
+  "sec": "Endocarditis in people who inject drugs: tricuspid strategy and redo risk",
+  "src": "de Waha et al., Ann Cardiothorac Surg 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What surgical strategy does de Waha 2026 advise for tricuspid endocarditis in PWID?",
+  "a": "- Avoid surgery when possible (long-term HR 1.80; ~55% deaths from relapse)\n- Indications: RV dysfunction from acute severe TR; ventilation after emboli; residual >20 mm; bacteraemia ≥7 days; left-sided involvement\n- Control all other foci first\n- Repair preferred; else **bioprosthesis**\n- Prophylactic **epicardial lead** at replacement, tunnelled\n- Valvectomy as staged first step if continued injecting likely",
+  "sec": "Endocarditis in people who inject drugs: tricuspid strategy and redo risk",
+  "src": "de Waha et al., Ann Cardiothorac Surg 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the long-term outcomes in PWID after endocarditis surgery, and why does addiction treatment matter?",
+  "a": "- Continued injecting in up to **70%** after surgery\n- Readmission by 3 months 22–49%\n- **<50% survival at 10 years**\n- Start buprenorphine or methadone during admission; counselling alone worse\n- Treating infection without the substance use disorder fails to treat the cause",
+  "sec": "Endocarditis in people who inject drugs: tricuspid strategy and redo risk",
+  "src": "de Waha et al., Ann Cardiothorac Surg 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What did Luc 2019 find comparing tricuspid valvectomy with replacement?",
+  "a": "- 16 studies, 752 PWID; 14% valvectomy\n- 30-day mortality 13% vs 7% (NS); RHF 27% vs 11% (NS)\n- Prolonged ventilation **40% vs 26%** (p<0.01)\n- Recurrent IE 7% vs 19% (NS); tricuspid reoperation 56% vs 14% (p=0.06)\n- Valvectomy acceptable first stage/bridge; observational, repair not compared",
+  "sec": "Endocarditis in people who inject drugs: tricuspid strategy and redo risk",
+  "src": "Luc et al., Ann Cardiothorac Surg 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the operative risk of redo valve surgery for drug-associated endocarditis (Mori 2020)?",
+  "a": "- 8 US centres, 925 patients; redo rose 19% → 28% (2012–2017)\n- 30-day mortality **4.8%** first-time vs **8.1%** redo; 11.8% after ≥3 operations\n- Adjusted OR for redo death **2.22**\n- Viva: young and fit-looking but about twice the operative mortality",
+  "sec": "Endocarditis in people who inject drugs: tricuspid strategy and redo risk",
+  "src": "Mori et al., JTCVS 2020",
+  "tag": "number"
+ },
+ {
+  "q": "What epidemiology and imaging figures does the Sidik 2025 review give for endocarditis?",
+  "a": "- Incidence 3–10/100,000/year; up to **50%** need surgery\n- PVE 20–30%; in-hospital mortality 18%, 6-month 30%\n- Post-op in-hospital mortality 10–20%, highest >75\n- Silent emboli 20–50%\n- FDG PET-CT in PVE: sens **86%**, spec 84%\n- Haemorrhagic transformation after surgery 2–7% with previous stroke",
+  "sec": "Surgical management of endocarditis: 2025 review (Sidik et al)",
+  "src": "Sidik et al., Cureus 2025 (narrative review; uses ESC 2015)",
+  "tag": "number"
+ },
+ {
+  "q": "What operative and valve-choice points does Sidik 2025 make for endocarditis?",
+  "a": "- Root abscess: allograft, stentless root, Ross in selected\n- Abscess cavities: generally **debride, exclude and drain into pericardium** rather than patch (differs from patch reconstruction when annulus must be rebuilt)\n- Flynn meta-analysis: mechanical vs bio survival HR 0.94, reinfection 0.95, reoperation 0.82: **no difference**\n- Homograft reinfection 0.2–5.5%\n- Antibiotics 6 weeks after surgery; TTE at 6 weeks",
+  "sec": "Surgical management of endocarditis: 2025 review (Sidik et al)",
+  "src": "Sidik et al., Cureus 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the long-term results of the Commando operation in David's series?",
+  "a": "- Described by David 1979\n- David, 182 patients 1985–2020: operative mortality **13.2%**; survival **51.1% at 10 years**, 23.7% at 20\n- One-year mortality across series 20–30%\n- Forteza (40, 26 IE): freedom from reoperation 84.6% at 5 years\n- Essen-Commando uses stentless root",
+  "sec": "Surgical management of endocarditis: 2025 review (Sidik et al)",
+  "src": "Sidik et al., Cureus 2025 (quoting David and Forteza)",
+  "tag": "trial"
+ },
+ {
+  "q": "What tricuspid endocarditis consensus was flagged on 15 December 2026?",
+  "a": "- **STS 2026 consensus** on tricuspid endocarditis in PWID (Goldberg, Ann Thorac Surg, July 2026)\n- 75% agreement threshold; covers vegetation size, organism, bacteraemia, removal vs repair vs replacement, prosthesis type, debulking, ethics of recurrence\n- Statements not readable: no number changed",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "STS news page and index record only",
+  "tag": "guideline"
+ },
+ {
+  "q": "Viva: a diabetic man after a septic knee has MSSA bacteraemia, severe AR and a 0.8 cm posterior mitral vegetation. What is the work-up and decision?",
+  "a": "- Two major criteria; knee is source: is it controlled?\n- Repeat cultures; S. bovis → colonoscopy; fungi → eye review\n- Serial ECGs: lengthening PR/new BBB = abscess\n- TOE; CT coronaries if aortic vegetation; brain imaging\n- Severe AR + left-sided S. aureus with controlled source: **operate**\n- Chapter bands: emergent ~12 h; urgent 12–48 h; early 3–7 days (ESC 2023 differs)",
+  "sec": "Viva case: infective endocarditis needing surgery (TSRA Clinical Scenarios ch. 51)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 51 (2017 AHA/ACC bands)",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: describe the operation for aortic and mitral endocarditis (TSRA ch. 51).",
+  "a": "- Sternotomy, aortic + bicaval; retrograde + direct ostial cardioplegia\n- Aortotomy above STJ; excise leaflets and all infected tissue\n- LA or trans-septal: repair MV if vegetation lifts off intact apparatus (avoid rings), else replace\n- Replace aortic valve\n- Mechanical and tissue: **same reinfection risk**: choose as usual\n- Homograft/xenograft root for annular destruction, abscess, septal perforation\n- After: septic + cardiogenic shock, heart block, ≥6 weeks antibiotics",
+  "sec": "Viva case: infective endocarditis needing surgery (TSRA Clinical Scenarios ch. 51)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 51",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva curveballs: root abscess, posterior mitral annular abscess and destroyed curtain. What do you do?",
+  "a": "- Abscess at R/NC commissure: unroof, debride, exclude with pericardium; warn VSD and heart block; annulus lost → homograft/xenograft root\n- P2 only: resect and repair; patch small holes\n- Posterior annular abscess: rebuild (figure-of-eight or pericardial crescent) before seating valve; Teflon strips; vein graft to Cx if threatened\n- Curtain destroyed: **Commando**",
+  "sec": "Viva case: infective endocarditis needing surgery (TSRA Clinical Scenarios ch. 51)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 51",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva curveballs: emboli on CT, early PVE, tricuspid IE in PWID, persistent heart block. What does TSRA ch. 51 advise?",
+  "a": "- Ischaemic infarct <1 cm: ~**1 week**; larger 2 weeks; haemorrhage 3–4 weeks; sooner for failure, recurrent emboli, sepsis, S. aureus\n- Early PVE (<2 months): operate in 1–2 weeks (24–48 h with dehiscence); remove prosthesis and every pledget\n- **Fungal PVE always needs reoperation**\n- Tricuspid PWID: usually antibiotics; vegectomy, repair, bioprosthesis or valvectomy\n- Persistent CHB after root: epicardial leads",
+  "sec": "Viva case: infective endocarditis needing surgery (TSRA Clinical Scenarios ch. 51)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 51",
+  "tag": "viva"
+ },
+ {
+  "q": "Where does TSRA ch. 51 differ from ESC 2023 on endocarditis surgery?",
+  "a": "- Timing: chapter 2017 AHA/ACC bands; ESC emergency <24 h, urgent 3–5 days\n- Persistent bacteraemia: 5–7 days vs ESC >1 week (IIa B)\n- Vegetation >10 mm alone: urgent in chapter; ESC only IIb B without embolus/other indication\n- ICH: ESC delay >1 month (IIa C)\n- Root abscess: chapter patches small cavities; ESC discourages patching\n- Early PVE: <2 months vs ESC <6 months",
+  "sec": "Viva case: infective endocarditis needing surgery (TSRA Clinical Scenarios ch. 51)",
+  "src": "TSRA Clinical Scenarios ch. 51; ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the TSRA epidemiology of infective endocarditis.",
+  "a": "- USA 10,000–15,000/year; mean age ~61; M:F **3:1**\n- ~¾ have pre-existing structural abnormality\n- Mitral ~40%, aortic ~36%\n- PVE 1–4% in first year (SAVR ~1%; TAVR 0.6–3.4%)\n- IVDU: no valve abnormality in 75%; **50% tricuspid**\n- 1-year mortality ~**30%**",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67",
+  "tag": "number"
+ },
+ {
+  "q": "Describe the pathophysiology of endocarditis and the predisposing lesions by valve.",
+  "a": "- Endothelial injury → platelet–fibrin sterile vegetation → seeded in bacteraemia; S. aureus infects normal valves\n- Aortic: **bicuspid** commonest predisposition; PVE → root abscess, fistula, dehiscence\n- Mitral: **MVP** commonest in young adults; destruction from base of atrial surface; annular invasion can separate AV junction\n- Drop lesion on anterior mitral leaflet\n- PVE risk: HF, persistent bacteraemia, renal failure, <60 days after implant",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67",
+  "tag": "physiology"
+ },
+ {
+  "q": "What organisms cause endocarditis by setting, and what does HACEK stand for?",
+  "a": "- Native: streptococci **70%**; staph 25%\n- Prosthetic: **coagulase-negative staph**\n- IVDU: S. aureus\n- Pacemakers: IE ~0.5%; 75% staph\n- HACEK: Haemophilus aphrophilus, Actinobacillus actinomycetemcomitans, Cardiobacterium hominis, Eikenella corrodens, Kingella kingae\n- Culture-negative 2–7%: fungi, fastidious, prior antibiotics",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67",
+  "tag": "classification"
+ },
+ {
+  "q": "State the modified Duke criteria.",
+  "a": "- Definite: **2 major, 1 major + 3 minor, or 5 minor**\n- Major: typical organism in 2 cultures; persistent bacteraemia (≥2 >12 h apart, or 3/3 or most of 4 with ≥1 h first to last); Coxiella single culture or IgG >1:800; echo mass, abscess, new dehiscence, new regurgitation\n- Minor: predisposition; fever >38°C; vascular (emboli, mycotic aneurysm, ICH, Janeway); immunological (GN, Osler, Roth, RF); positive culture not major",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67",
+  "tag": "classification"
+ },
+ {
+  "q": "What antibiotics does TSRA list for endocarditis by organism?",
+  "a": "- Strep native: penicillin G (ceftriaxone) + gentamicin\n- MSSA: nafcillin/cefazolin, **no gentamicin**\n- MRSA: vancomycin or daptomycin\n- PVE with MRSA/CoNS: vancomycin + gentamicin + **rifampin** (biofilm)\n- HACEK: ceftriaxone or ampicillin + gentamicin\n- Fungal: only proven cure **valve excision + amphotericin B**",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67 (American usage)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the clinical signs and blood culture technique for endocarditis?",
+  "a": "- Acute: fever 90%, murmur 75%; subacute insidious\n- Petechiae, splinters, **Osler nodes** (tender, finger pads), **Janeway lesions** (non-tender, palms/soles), Roth spots\n- Cultures: **3 sets over 30 min** from separate venepunctures\n- TEE for prosthetic, possible IE, complicated IE; PET/CT adjunct (IIa); repeat TEE before completion IIb\n- Non-infective vegetations: APS, rheumatic fever, myxoma, NBTE (Libman–Sacks)",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67",
+  "tag": "classification"
+ },
+ {
+  "q": "What surgical indications and urgency categories does TSRA ch. 67 give?",
+  "a": "- Early surgery: HF; left-sided S. aureus, fungi, resistant organisms; bacteraemia/fever >5 days; recurrent emboli; mobile vegetation >10 mm\n- PVE relapse: surgery (I)\n- Emergency: severe acute AI with early mitral closure; rupture into pericardium/chamber\n- Urgent: abscess, obstruction, heart block, sepsis >72 h, unstable prosthesis, septal perforation\n- Stroke with ICH: wait ≥4 weeks (IIb)",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67 (American classes)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe valve-specific techniques for endocarditis surgery and the outcomes (TSRA ch. 67).",
+  "a": "- Mitral: bicaval; Waterston's groove or trans-septal; repair isolated perforation; replace if chordae/annulus involved\n- Aortic: cusps only → AVR; abscess ≤⅓ annulus → bovine patch; more → homograft/biological Bentall\n- Curtain: Commando (SVC transected; through NCS, annulus, AML onto LA dome)\n- Tricuspid: avoid replacement; De Vega, leaflet patch\n- Operative mortality **3–20%**; 10-year survival 50–60%; recurrence ~10%",
+  "sec": "Infective endocarditis (TSRA)",
+  "src": "TSRA Review 3rd ed. ch. 67",
+  "tag": "technique"
+ },
+ {
+  "q": "What endocarditis points does the ESC/EACTS 2025 valve guideline state itself?",
+  "a": "- MV endocarditis separate entity of primary MR; acute severe MR from IE generally needs **replacement**\n- Large tricuspid vegetations can obstruct inflow\n- Prophylaxis in all prosthetic (incl. transcatheter) valves, repair with prosthetic material, previous IE; consider after TEER\n- Suspected PVE: TOE; add CT and PET-CT if unclear\n- PVL related to endocarditis: reoperation **I C**\n- Men have IE more often",
+  "sec": "ESC/EACTS 2025 valvular heart disease guidelines: endocarditis-related points in the mitral, tricuspid and prosthetic valve chapters",
+  "src": "ESC/EACTS 2025 VHD guideline (Praz, EHJ 2025)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the global burden of endocarditis, and why was the ESC guideline updated in 2023?",
+  "a": "- 2019 incidence **13.8/100,000/year**; 66,300 deaths\n- Larger at-risk population\n- Rising oral streptococcal resistance (macrolides more than penicillin)\n- More CT and nuclear imaging\n- EUCAST breakpoints; **POET** (partial oral)\n- Each recommendation needed ≥75% agreement",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis (Delgado, EHJ 2023), introduction",
+  "tag": "number"
+ },
+ {
+  "q": "What new surgical and neurological recommendations did ESC 2023 introduce?",
+  "a": "- Early PVE (<6 months): replacement + complete debridement **I C**\n- ICH with unstable state: urgent surgery weighing neuro outcome IIa C\n- Embolic stroke: thrombectomy if available IIb C; **thrombolysis III C**\n- Epicardial pacemaker for CHB with predictors IIa C\n- Coronary CTA with aortic vegetations **I B**; invasive if none I C; emergency: no coronary assessment IIa C",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis, Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What new right-sided and CIED recommendations are in ESC 2023?",
+  "a": "- Tricuspid repair over replacement **IIa B**\n- Surgery for bacteraemia after ≥1 week antibiotics IIa C\n- Prophylactic epicardial lead at TV surgery IIa C\n- Aspiration of RA septic masses IIb C\n- CIED IE: complete extraction without delay **I B**\n- Extend antibiotics (4–)6 weeks after extraction if emboli/prosthetic valve IIa C\n- Removing CIED after single positive culture: **III C**",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis, Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What new imaging and OPAT recommendations did ESC 2023 make?",
+  "a": "- TOE before IV-to-oral switch **I B**\n- Cardiac CTA in possible NVE I B; FDG-PET/CT + CTA in possible PVE I B\n- Brain/whole-body imaging if symptomatic I B; screening IIb B\n- OPAT in left-sided IE after ≥10 days IV (or ≥7 days after surgery), stable, no abscess: **IIa A**\n- OPAT not for difficult organisms, cirrhosis B/C, severe CNS emboli, PWID: III C",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis, Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "How did ESC 2023 revise the vegetation-size and right-sided surgical recommendations from 2015?",
+  "a": "- 2015: >10 mm + severe valve disease, low risk: IIa B → 2023: **≥10 mm + other indication I C**\n- Isolated >15 mm IIb C → **≥10 mm** without dysfunction/embolism, low risk **IIb B**\n- Right-sided 2015 IIa C → 2023: RV dysfunction from acute severe TR **I B**; ventilation after PE I B; residual >20 mm I C; left-sided involvement I C\n- Endocarditis Team in Heart Valve Centre IIa B → **I B**",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis, Table 4",
+  "tag": "guideline"
+ },
+ {
+  "q": "What other ESC 2023 revisions concern TOE, cerebral aneurysm, prophylaxis and CIED reimplantation?",
+  "a": "- TOE with positive TTE IIa C → **I C** (except clear isolated right-sided NVE)\n- Suspected infective cerebral aneurysm: CT/MRA **I B**; invasive angiography if negative IIa B\n- Prophylaxis: previous IE I B; prosthetic valves/repair material I C\n- CIED prophylaxis covering S. aureus I A\n- Reimplant at distant site once cultures negative **≥72 h** (no vegetations) or **≥2 weeks** (vegetations): I C\n- Stop antithrombotics with major bleeding incl. ICH: I C",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis, Table 4",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do the ESC classes and levels of evidence mean?",
+  "a": "- **I**: recommended/indicated\n- **IIa**: should be considered\n- **IIb**: may be considered\n- **III**: not recommended (may harm)\n- Level A: multiple RCTs/meta-analyses; B: single RCT or large non-randomised; C: consensus, small/retrospective studies, registries",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis",
+  "tag": "classification"
+ },
+ {
+  "q": "What ESC 2023 recommendations cover bone and joint infection and follow-up after endocarditis?",
+  "a": "- MRI or PET/CT for suspected spondylodiscitis: I C\n- Echo to exclude IE in spondylodiscitis/septic arthritis with typical organisms: I C\n- >6 weeks antibiotics for difficult osteoarticular infection (S. aureus, Candida): IIa C\n- Education on recurrence and dental health: I C\n- Addiction treatment after PWID IE: **I C**\n- Cardiac rehab IIa C; psychosocial support IIb C",
+  "sec": "Endocarditis: ESC 2023 guideline, new and revised recommendations",
+  "src": "ESC 2023 endocarditis, Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the evidence base for endocarditis prophylaxis (ESC 2023)?",
+  "a": "- IE needs colonisable surface, bacteraemia, immune failure\n- Incidence 280/100,000 (moderate risk) and **497/100,000** (high risk)\n- No RCT; meta-analysis: prophylaxis reduces post-dental bacteraemia, no significant IE protection in case-control\n- European review: 4%/year rise in IE after restriction\n- Recent data: prophylaxis cuts IE after extractions/oral surgery in high risk",
+  "sec": "Endocarditis: prevention and the Endocarditis Team (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 3",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does ESC 2023 categorise endocarditis risk?",
+  "a": "- **High**: previous IE; surgical/transcatheter prosthetic valves and repair material (PVE ×2 mortality of NVE); CHD (adult IE 27–44× general population); destination VAD; septal/LAA occluders, grafts, IVC filters for first 6 months\n- **Intermediate** (no routine prophylaxis): rheumatic, degenerative, bicuspid, CIED, HCM\n- Heart transplant: nosocomial, S. aureus then Aspergillus; IIb C",
+  "sec": "Endocarditis: prevention and the Endocarditis Team (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 3, Rec Table 1",
+  "tag": "classification"
+ },
+ {
+  "q": "Which dental procedures need cover, and what is the full ESC 2023 prophylactic regimen including allergy options?",
+  "a": "- At risk: extractions, oral surgery (periodontal, implant, biopsy), gingival/periapical manipulation incl. scaling and root canal\n- Single dose 30–60 min before\n- Amoxicillin 2 g oral; ampicillin 2 g IV/IM; cefazolin/ceftriaxone 1 g\n- Allergy: cephalexin 2 g; azithro/clarithro 500 mg; **doxycycline 100 mg**\n- No cephalosporin after penicillin anaphylaxis, angioedema, urticaria\n- **Clindamycin not recommended** (C. difficile)",
+  "sec": "Endocarditis: prevention and the Endocarditis Team (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Table 6",
+  "tag": "drug"
+ },
+ {
+  "q": "What prevention measures does ESC 2023 recommend around cardiac surgery and procedures?",
+  "a": "- Nasal S. aureus screening and decolonisation (mupirocin, chlorhexidine) before elective cardiac surgery or TAVI: **I A**\n- Perioperative prophylaxis for CIED: I A; for prosthetic valves/material: I B\n- Eliminate dental sepsis **≥2 weeks** before implant: IIa C\n- Pre-TAVI prophylaxis covering Enterococcus and S. aureus: IIa C\n- Decolonisation without screening: **III C**\n- Early PVE mostly CoNS and S. aureus",
+  "sec": "Endocarditis: prevention and the Endocarditis Team (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "What general prevention measures and patient education does ESC 2023 recommend?",
+  "a": "- Brush twice daily; professional cleaning ≥twice yearly (high risk)\n- Skin hygiene; disinfect wounds\n- Curative antibiotics for bacterial foci; no self-medication\n- Limit catheters; cannula bundles\n- Discourage piercing and tattoos\n- IE card: report unexplained fever and say you are at risk",
+  "sec": "Endocarditis: prevention and the Endocarditis Team (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Table 5, Figure 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "Who is on the ESC 2023 Endocarditis Team, and what triggers transfer to a Heart Valve Centre?",
+  "a": "- Core: cardiologists, imagers, surgeons, ID, microbiologist, OPAT specialist; weekly meeting\n- Complicated IE in Heart Valve Centre **I B**\n- Transfer: instability; severe regurgitation; PVE; stroke; abscess/fistula; cultures positive **>7 days**; embolism; CIED IE; S. aureus, Gram-negatives, fungi\n- Referring centre sends isolated strains on request",
+  "sec": "Endocarditis: prevention and the Endocarditis Team (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Table 7, Figure 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does endocarditis present in EURO-ENDO, and what are the risk factors?",
+  "a": "- Fever **77.7%**, murmur 64.5%, HF 27.2%, emboli 25.3%, conduction abnormality 11.5%\n- Atypical in elderly and immunocompromised\n- Cardiac: previous IE, valve disease, prosthesis, CIED, CHD\n- Non-cardiac: central line, PWID, immunosuppression, recent dental/surgical procedure, haemodialysis\n- Labs estimate severity; none diagnostic",
+  "sec": "Endocarditis: clinical features, laboratory and microbiological diagnosis (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 5.1–5.2",
+  "tag": "number"
+ },
+ {
+  "q": "How should blood cultures be taken in suspected endocarditis, and what organisms dominate (ESC 2023)?",
+  "a": "- ICE-PCS: S. aureus **31%**, oral strep 17%, CoNS 11%\n- **≥3 sets at 30-minute intervals** before antibiotics, 10 mL each, aerobic + anaerobic, peripheral vein\n- No need to time with fever\n- MALDI-TOF same/next day; MIC gold standard\n- Single positive culture: caution",
+  "sec": "Endocarditis: clinical features, laboratory and microbiological diagnosis (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 5.3",
+  "tag": "technique"
+ },
+ {
+  "q": "How is blood culture-negative endocarditis investigated (ESC 2023)?",
+  "a": "- Usually prior antibiotics; also fungi, fastidious, intracellular organisms\n- Negative at 48 h: consult microbiology\n- Serology: Coxiella (phase I IgG **>1:800**), Bartonella, Aspergillus, Mycoplasma, Brucella, Legionella\n- PCR for Tropheryma whipplei, Bartonella, fungi\n- 16S/18S rRNA of tissue\n- All negative: ANA, antiphospholipid, RF, anti-pork antibodies",
+  "sec": "Endocarditis: clinical features, laboratory and microbiological diagnosis (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Table 9, Figure 4",
+  "tag": "classification"
+ },
+ {
+  "q": "How should surgical specimens be handled in endocarditis?",
+  "a": "- Pathology of resected tissue or emboli is the **gold standard** for diagnosis\n- Send all excised valve tissue in a sterile container, **no fixative or culture medium**\n- To both pathology and microbiology: culture, histology, 16S/18S rRNA\n- Histology can show non-infective causes",
+  "sec": "Endocarditis: clinical features, laboratory and microbiological diagnosis (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 5.3",
+  "tag": "technique"
+ },
+ {
+  "q": "Give the ESC 2023 echocardiography recommendations in endocarditis.",
+  "a": "- TTE first line I B; TOE if TTE negative with suspicion I B; TOE with prosthesis or device I B\n- Repeat in **5–7 days** if negative and suspicion high I C\n- TOE even with positive TTE (except clear isolated right-sided) I C\n- Echo in S. aureus, E. faecalis bacteraemia IIa B\n- TOE before oral switch I B; intraoperative echo in all I C\n- Echo at end of therapy if no surgery I C",
+  "sec": "Endocarditis: imaging (echo, CT, MRI, nuclear) in ESC 2023",
+  "src": "ESC 2023 endocarditis, Rec Table 5",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the strengths and limits of CT and MRI in endocarditis (ESC 2023)?",
+  "a": "- CT more accurate than TOE for **perivalvular complications**; echo better for small vegetations (<10 mm), perforation\n- CT neuro: sens 90%, spec 86%\n- CT finds extracardiac source and assesses coronaries\n- Brain MRI: CNS lesions in **60–80%**; haemorrhage/abscess/aneurysm <10%; reclassifies 25% of inconclusive cases\n- Microbleeds (50–60%) **not** a minor criterion\n- MRI spine for spondylodiscitis (89–94%)",
+  "sec": "Endocarditis: imaging (echo, CT, MRI, nuclear) in ESC 2023",
+  "src": "ESC 2023 endocarditis, section 5.4",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the role of nuclear imaging in endocarditis (ESC 2023)?",
+  "a": "- FDG-PET/CT in PVE: sens **86%**, spec 84%\n- WBC SPECT/CT when PET unavailable: sens 64–90%, spec 36–100%\n- NVE: sensitivity only **~31%** (spec ~98%): negative scan does not exclude\n- Finds distant lesions, mycotic aneurysms, portal of entry; poor for brain\n- PET/CT(A) + CTA in possible PVE **I B**; CIED IIb B; WBC SPECT IIa C",
+  "sec": "Endocarditis: imaging (echo, CT, MRI, nuclear) in ESC 2023",
+  "src": "ESC 2023 endocarditis, section 5.4, Rec Table 6",
+  "tag": "number"
+ },
+ {
+  "q": "Why did ESC 2023 change the diagnostic criteria for endocarditis?",
+  "a": "- Modified Duke: overall sensitivity **80%**; echo normal or inconclusive in up to 30% with prosthetic material\n- **E. faecalis** now typical whatever the source: sensitivity for definite IE rose from 70% to **96%**\n- Abnormal uptake on PET/CT or WBC SPECT/CT is a major criterion for PVE **whatever the time since surgery**\n- CIED-related IE treated as right-sided IE\n- Prospective validation still needed",
+  "sec": "Endocarditis: 2023 ESC diagnostic criteria, algorithms and prognosis",
+  "src": "ESC 2023 endocarditis, section 5.5",
+  "tag": "classification"
+ },
+ {
+  "q": "State the ESC 2023 major criteria for endocarditis.",
+  "a": "- **Blood cultures**: typical organism in 2 separate cultures (oral streptococci, S. gallolyticus, HACEK, S. aureus, E. faecalis)\n- Or consistent organism persistently: ≥2 positive >12 h apart, or all of 3 / majority of ≥4 (first and last ≥1 h apart)\n- Or single positive C. burnetii culture, or phase I IgG >1:800\n- **Imaging**: valvular, periprosthetic or foreign-material lesions on echo, cardiac CT, PET/CT(A) or WBC SPECT/CT",
+  "sec": "Endocarditis: 2023 ESC diagnostic criteria, algorithms and prognosis",
+  "src": "ESC 2023 endocarditis, Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "State the ESC 2023 minor criteria for endocarditis.",
+  "a": "- Predisposition: high or intermediate risk heart condition, or injecting drug use\n- Fever **>38°C**\n- Embolic dissemination, **including silent lesions on imaging**: emboli, abscess, spondylodiscitis, mycotic aneurysm, intracranial lesions, conjunctival haemorrhage, Janeway lesions\n- Immunological: glomerulonephritis, Osler nodes, Roth spots, rheumatoid factor\n- Microbiology not meeting a major criterion",
+  "sec": "Endocarditis: 2023 ESC diagnostic criteria, algorithms and prognosis",
+  "src": "ESC 2023 endocarditis, Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "What combinations make endocarditis definite, possible or rejected (ESC 2023)?",
+  "a": "- **Definite**: 2 major; or 1 major + ≥3 minor; or 5 minor\n- **Possible**: 1 major + 1 or 2 minor; or 3 to 4 minor\n- **Rejected**: neither met at admission, with or without another firm diagnosis\n- Applied by the Endocarditis Team at admission and during follow-up",
+  "sec": "Endocarditis: 2023 ESC diagnostic criteria, algorithms and prognosis",
+  "src": "ESC 2023 endocarditis, Table 10",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the next step when endocarditis is only possible, or rejected but still suspected (ESC 2023)?",
+  "a": "- Repeat cultures; repeat TTE/TOE within **5 to 7 days**\n- Native valve: cardiac CTA (I)\n- Prosthetic valve: cardiac CTA or FDG-PET/CT(A) (I); WBC SPECT\n- Device: PET/CT(A) for pocket infection (I), lead infection (IIb); thoracic CT for septic emboli (IIa)\n- Suspected paravalvular complication, TOE inconclusive: cardiac CTA (I)\n- Brain and whole-body imaging: I with symptoms, IIb without",
+  "sec": "Endocarditis: 2023 ESC diagnostic criteria, algorithms and prognosis",
+  "src": "ESC 2023 endocarditis, Figures 5 to 7",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the in-hospital mortality of endocarditis, and how good is 16S/18S PCR of tissue?",
+  "a": "- In-hospital mortality **15 to 30%**, unchanged for two decades\n- Early identification of the highest-risk patients allows urgent or emergency surgery\n- 16S/18S rRNA PCR of tissue or emboli: sensitivity **41 to 96%**, specificity 90 to 100%\n- Commonest osteoarticular complication: spondylodiscitis",
+  "sec": "Endocarditis: 2023 ESC diagnostic criteria, algorithms and prognosis",
+  "src": "ESC 2023 endocarditis, sections 5.5 and 6",
+  "tag": "number"
+ },
+ {
+  "q": "How long are antibiotics given in endocarditis, and from which day is the course counted (ESC 2023)?",
+  "a": "- Native valve **2 to 6 weeks**; prosthetic valve **at least 6 weeks**\n- Count from the first day of effective therapy (first negative culture), **not from surgery**\n- New full course only if valve cultures are positive\n- Native valve replaced during treatment: continue the native valve regimen\n- Tolerant bacteria in vegetations and biofilm explain the long courses",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the two phases of endocarditis treatment in ESC 2023?",
+  "a": "- **Early critical phase, up to 2 weeks**: inpatient IV bactericidal combinations; surgery if indicated; remove infected devices; drain abscesses\n- **Continuation phase, to 4 to 6 weeks**: from day 10 and/or 7 days after surgery, consider OPAT or oral therapy if stable\n- TOE before the switch (Class I)\n- In POET up to 20% could finish orally; 5-year data confirm the effect",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Figure 8 (POET)",
+  "tag": "drug"
+ },
+ {
+  "q": "How are aminoglycosides, rifampin and daptomycin used in endocarditis (ESC 2023)?",
+  "a": "- Aminoglycoside: **not in staphylococcal native valve IE**; otherwise limit to 2 weeks or less\n- Rifampin: only for foreign-body infection, started after **3 to 5 days** of effective therapy once bacteraemia has cleared\n- Daptomycin: **10 mg/kg** once daily, always with a second agent; eosinophilic syndromes in up to 15%\n- Fosfomycin: sodium load can cause acute heart failure",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the standard treatment of penicillin-susceptible streptococcal endocarditis (ESC 2023)?",
+  "a": "- Penicillin G 12 to 18 million U/day, amoxicillin 12 g/day, or ceftriaxone 2 g/day\n- **4 weeks native, 6 weeks prosthetic** (I B)\n- 2-week course: beta-lactam + gentamicin 3 mg/kg/day, only uncomplicated native valve with normal renal function (I B)\n- Beta-lactam allergy: vancomycin 30 mg/kg/day (I C); desensitisation preferred\n- Expected cure over 95%",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 7",
+  "tag": "drug"
+ },
+ {
+  "q": "How is penicillin-resistant streptococcal endocarditis treated (ESC 2023)?",
+  "a": "- Native: penicillin G 24 million U/day, amoxicillin 12 g/day or ceftriaxone 2 g/day for **4 weeks + gentamicin 2 weeks** (I B)\n- Prosthetic: same beta-lactam for **6 weeks** + gentamicin 2 weeks (I B)\n- Allergy: vancomycin 4 weeks native; 6 weeks + gentamicin 2 weeks prosthetic (I C)\n- Short courses not recommended\n- Over 30% of S. mitis and S. oralis are resistant",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 7",
+  "tag": "drug"
+ },
+ {
+  "q": "What drug levels are targeted for gentamicin and vancomycin in endocarditis (ESC 2023)?",
+  "a": "- Gentamicin: maximum 240 mg/day; once-daily trough **<1 mg/L**, 1-hour peak about 10 to 12 mg/L; weekly renal function\n- Vancomycin: trough **10 to 15 mg/L** (some experts 15 to 20 in staphylococcal IE); peak 30 to 45 μg/mL\n- No more than 2 g/day unless levels are monitored",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 7 footnotes",
+  "tag": "drug"
+ },
+ {
+  "q": "Which less common streptococci often need surgery in endocarditis?",
+  "a": "- Groups B, C, G and S. anginosus: abscesses needing adjunctive surgery\n- **Group B prosthetic valve IE**: very high mortality; surgery recommended\n- Granulicatella and Abiotrophia: vegetations >10 mm; complications and valve replacement in around **50%**; 6 weeks of treatment\n- S. pneumoniae: meningitis and pneumonia in up to 30%; with meningitis use ceftriaxone or cefotaxime, not penicillin",
+  "sec": "Endocarditis: antimicrobial therapy part 1, principles and streptococci (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 7.5",
+  "tag": "drug"
+ },
+ {
+  "q": "How is MSSA endocarditis treated on native and prosthetic valves (ESC 2023)?",
+  "a": "- Native: (flu)cloxacillin 12 g/day or cefazolin 6 g/day for **4 to 6 weeks**, no gentamicin (I B)\n- Prosthetic: same + **rifampin ≥6 weeks + gentamicin 2 weeks** (I B)\n- Penicillin allergy: cefazolin (I B); if no beta-lactam possible, daptomycin + ceftaroline or fosfomycin (IIb C)\n- S. aureus prosthetic valve IE: mortality **>45%**, often needs early replacement",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 8",
+  "tag": "drug"
+ },
+ {
+  "q": "How is MRSA endocarditis treated (ESC 2023)?",
+  "a": "- Native: vancomycin 30 to 60 mg/kg/day for **4 to 6 weeks** (I B)\n- Prosthetic: vancomycin + rifampin ≥6 weeks + gentamicin 2 weeks (I B)\n- Alternative: daptomycin 10 mg/kg/day + cloxacillin, ceftaroline or fosfomycin (IIb C)\n- Target AUC/MIC **400 to 600** within 48 h; if MIC >1 mg/L change drug\n- RCT of 352: adding a beta-lactam gave no benefit and more kidney injury",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 8",
+  "tag": "drug"
+ },
+ {
+  "q": "How is enterococcal endocarditis treated (ESC 2023)?",
+  "a": "- E. faecalis: ampicillin or amoxicillin 12 g/day + **ceftriaxone 4 g/day for 6 weeks**, or + gentamicin for 2 weeks (I B)\n- High-level aminoglycoside resistance (MIC >128): ampicillin + ceftriaxone, no gentamicin (I B)\n- E. faecium, beta-lactam resistant: vancomycin 6 weeks + gentamicin 2 weeks (I C)\n- Vancomycin resistant: daptomycin 10 to 12 mg/kg + second agent (I C)\n- Ampicillin + ceftriaxone fails in E. faecium",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 9",
+  "tag": "drug"
+ },
+ {
+  "q": "How are HACEK and non-HACEK Gram-negative endocarditis treated (ESC 2023)?",
+  "a": "- HACEK: **ceftriaxone 2 g/day**, 4 weeks native, 6 weeks prosthetic; ampicillin no longer first line (beta-lactamase)\n- Non-HACEK (1.8% of the ICE cohort): **early surgery** + 6 weeks of beta-lactam + aminoglycoside, sometimes a quinolone or co-trimoxazole\n- Discuss in the Endocarditis Team",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "How is fungal endocarditis treated, and what is its mortality (ESC 2023)?",
+  "a": "- Mostly prosthetic valves, injecting drug use, immunocompromised; Candida and Aspergillus\n- Mortality **>50%**: combined antifungals and a **low threshold for surgery**\n- Candida: high-dose echinocandin or liposomal amphotericin B ± flucytosine\n- Aspergillus: voriconazole ± echinocandin or amphotericin B\n- Long-term oral azole, sometimes lifelong",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "How are Q fever, Bartonella, Brucella and Whipple endocarditis treated (ESC 2023)?",
+  "a": "- C. burnetii: doxycycline + hydroxychloroquine **>18 months** (aim phase I IgG <1:400)\n- Bartonella: doxycycline 4 weeks + gentamicin 2 weeks; success ≥90%\n- Brucella: doxycycline + co-trimoxazole + rifampin ≥3 to 6 months\n- T. whipplei: doxycycline + hydroxychloroquine ≥18 months; add sulfadiazine if CNS involved\n- Durations rest on case reports",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Table 11",
+  "tag": "drug"
+ },
+ {
+  "q": "What empirical antibiotics does ESC 2023 give for endocarditis by setting?",
+  "a": "- Start after three culture sets at 30-minute intervals\n- Community native or late prosthetic (≥12 months): ampicillin + ceftriaxone, or ampicillin + (flu)cloxacillin + gentamicin (IIa C)\n- **Early prosthetic (<12 months) or healthcare-associated**: vancomycin or daptomycin + gentamicin + rifampin (IIb C)\n- Penicillin allergy: cefazolin or vancomycin + gentamicin (IIb C)\n- Target once organism known, usually 24 to 48 h",
+  "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
+  "src": "ESC 2023 endocarditis, Rec Table 10",
+  "tag": "drug"
+ },
+ {
+  "q": "Which organisms must empirical antibiotics cover in native, late prosthetic and early prosthetic endocarditis (ESC 2023)?",
+  "a": "- Native and late prosthetic: staphylococci, streptococci, enterococci\n- Coagulase-negative staphylococci: cover in **prosthetic**, not native\n- Early prosthetic or healthcare-associated: MRSA, enterococci and ideally non-HACEK Gram-negatives\n- MSSA: cloxacillin or cefazolin has lower mortality than other beta-lactams or vancomycin\n- Already on antibiotics: use different agents",
+  "sec": "ESC 2023 endocarditis: empirical antibiotics and outpatient (OPAT / oral step-down) therapy",
+  "src": "ESC 2023 endocarditis, section 7.12",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the POET-based criteria for switching to oral antibiotics in endocarditis (ESC 2023 Figure 9)?",
+  "a": "- S. aureus, streptococci, CoNS or E. faecalis\n- IV antibiotics **≥10 days** and **≥7 days after surgery**\n- No fever >2 days; CRP <25% of peak or <20 mg/L; white cells <15 × 10⁹/L\n- BMI ≤40 and normal gut absorption\n- **TOE: no new surgical indication**\n- All met: two oral drugs; otherwise continue IV",
+  "sec": "ESC 2023 endocarditis: empirical antibiotics and outpatient (OPAT / oral step-down) therapy",
+  "src": "ESC 2023 endocarditis, Figure 9",
+  "tag": "decision"
+ },
+ {
+  "q": "Who should and should not have outpatient antibiotic treatment for endocarditis (ESC 2023)?",
+  "a": "- Consider in stable left-sided streptococcal, E. faecalis, S. aureus or CoNS IE after ≥10 days IV or ≥7 days after surgery, no abscess on TOE: **IIa A**\n- **Not (III C)**: very difficult organisms, Child-Pugh B or C cirrhosis, severe CNS emboli, large untreated abscess, valve complications needing surgery, severe post-surgical complications, PWID-related IE",
+  "sec": "ESC 2023 endocarditis: empirical antibiotics and outpatient (OPAT / oral step-down) therapy",
+  "src": "ESC 2023 endocarditis, Rec Table 11",
+  "tag": "guideline"
+ },
+ {
+  "q": "What monitoring does home antibiotic treatment for endocarditis need, and how is dalbavancin dosed (ESC 2023)?",
+  "a": "- Assess home, self-care and adherence; teach daily temperature and warning signs\n- Nurse review **daily**; doctor 1 to 3 times a week; IV catheter care\n- Dalbavancin: **1.5 g loading, then 0.5 to 1 g weekly** to complete 6 weeks",
+  "sec": "ESC 2023 endocarditis: empirical antibiotics and outpatient (OPAT / oral step-down) therapy",
+  "src": "ESC 2023 endocarditis, section 7.13",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the three reasons to operate in active endocarditis, and how does ESC 2023 define emergency, urgent and non-urgent?",
+  "a": "- **Heart failure, uncontrolled infection, prevention of embolism**\n- Emergency: within **24 h**, whatever the antibiotic duration\n- Urgent: within **3 to 5 days** (after stroke, Figure 11 uses 48 to 72 h)\n- Non-urgent: same admission\n- Surgery may give up to 20% survival advantage in the first year",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is operative risk assessed in endocarditis, and what happens to patients turned down for surgery?",
+  "a": "- Scores: AEPEI, STS IE, PALSUSE, de Feo, ANCLA; all retrospective, none in routine use\n- PALSUSE: Prosthetic valve, Age ≥70, Large destruction, Staphylococcus, Urgent, Sex female, EuroSCORE ≥10\n- **Clear indication but not operated: worst prognosis**\n- Do not refuse on one factor alone; the Endocarditis Team decides with experienced surgical input",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.1",
+  "tag": "decision"
+ },
+ {
+  "q": "How does heart failure arise in endocarditis, and how does it set surgical timing (ESC 2023)?",
+  "a": "- Commonest complication: 19 to 73% of left-sided IE\n- Leaflet perforation or rupture, chordal rupture; less often fistula, obstruction, coronary embolism\n- **Emergency**: NYHA IV, pulmonary oedema or shock (I B)\n- **Urgent**: NYHA II to III with severe regurgitation or poor haemodynamic tolerance (I B)\n- No compromise: antibiotics and close echo; early surgery if low risk",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.2, Rec Table 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "What counts as uncontrolled infection in endocarditis, and what are the ESC 2023 classes for surgery?",
+  "a": "- Local (abscess, false aneurysm, fistula, enlarging vegetation, dehiscence, new AV block): urgent **I B**\n- Fungi or multiresistant organisms: urgent or non-urgent by haemodynamics **I C**\n- Positive cultures >1 week or sepsis despite antibiotics: urgent **IIa B**\n- Prosthetic valve IE from S. aureus or non-HACEK Gram-negatives: urgent **IIa C**\n- First exclude other foci, lines and drug fever",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.3, Rec Table 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "How often does endocarditis spread beyond the valve, where does it go, and what are the clues?",
+  "a": "- **10 to 30%** of native valve IE, more in prosthetic; aortic more than mitral\n- Aortic: into the **mitral-aortic intervalvular fibrosa**\n- Mitral abscess: posterior or lateral\n- Clues: persistent fever, new AV block, chest pain, new murmur, recurrent emboli, heart failure\n- TOE beats TTE; mitral annular calcium can hide posterior spread; CT is an accurate alternative",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.3",
+  "tag": "anatomy"
+ },
+ {
+  "q": "When is embolic risk highest in endocarditis, and what predicts it (ESC 2023)?",
+  "a": "- Emboli in 20 to 50%; up to half are silent; brain and spleen commonest in left-sided IE\n- Highest **around the start of antibiotics**, then falls over 2 weeks\n- Predictors: **vegetation size and mobility**, mitral site, S. aureus, S. gallolyticus, Candida, previous embolism, multivalvular IE\n- Over 30 mm: particularly high neurological risk",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.4",
+  "tag": "number"
+ },
+ {
+  "q": "What are the ESC 2023 classes for surgery to prevent embolism?",
+  "a": "- Vegetation ≥10 mm **after an embolus** despite antibiotics: urgent **I B**\n- ≥10 mm **with another indication**: urgent **I C**\n- ≥10 mm alone, no severe dysfunction or embolus, low risk: urgent may be considered **IIb B**\n- RCT of early surgery: fewer emboli, no difference in 6-month mortality\n- Early surgery in S. aureus IE has been linked with prosthetic dehiscence",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.4, Rec Table 12",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is septic shock in endocarditis defined, and what does surgery achieve?",
+  "a": "- Vasopressor to keep MAP ≥65 mmHg **and** lactate >2 mmol/L without hypovolaemia; about 5 to 10%\n- Risks: S. aureus, Gram-negatives, persistent bacteraemia, renal failure, diabetes, CNS emboli, large vegetation\n- Surgery lowers early and 1-year mortality: **urgent surgery if not futile**\n- Positive cultures at **48 to 72 h** independently predict hospital death",
+  "sec": "ESC 2023 endocarditis: indications and timing of surgery (heart failure, uncontrolled infection, embolism)",
+  "src": "ESC 2023 endocarditis, section 8.3",
+  "tag": "complication"
+ },
+ {
+  "q": "How common are neurological complications of endocarditis, and how are anticoagulants handled (ESC 2023)?",
+  "a": "- Symptomatic up to **35%**; silent lesions up to **80%**; more with S. aureus\n- Cerebral imaging mandatory if suspected: MRI, or CT\n- **Thrombolysis III C**; thrombectomy may be considered IIb C\n- Continue anticoagulation if there was an indication and no contraindication\n- Switch to heparin with cerebral bleeding or if early surgery is planned\n- Silent microbleeds should not delay surgery",
+  "sec": "ESC 2023 endocarditis: neurological and other complications (aneurysms, spleen, heart block, spine, kidney)",
+  "src": "ESC 2023 endocarditis, section 9.1, Rec Table 13",
+  "tag": "complication"
+ },
+ {
+  "q": "How are infective cerebral aneurysms found and treated around valve surgery (ESC 2023)?",
+  "a": "- CT or MR angiography if suspected (I B); invasive if negative but still suspected (IIa B)\n- Below 5 mm: CTA sensitivity 57%, MRA 35%; ≥5 mm: 94%, 86%\n- Treat if **large, growing or ruptured** (I C); unruptured: antibiotics\n- **Endovascular: heart surgery possible the same day**\n- Clipping: often at least a 2-week delay",
+  "sec": "ESC 2023 endocarditis: neurological and other complications (aneurysms, spleen, heart block, spine, kidney)",
+  "src": "ESC 2023 endocarditis, section 9.2, Rec Table 13",
+  "tag": "decision"
+ },
+ {
+  "q": "How are splenic complications of endocarditis managed (ESC 2023)?",
+  "a": "- Infarct in about **20%**, often silent; up to 5% become abscess\n- Suspect with persistent fever, abdominal pain or bacteraemia\n- Infarct or responding abscess: antibiotics\n- Large abscess: splenectomy, usually **before valve surgery**; percutaneous drainage if high risk\n- Vaccinate against pneumococcus, meningococcus, Haemophilus",
+  "sec": "ESC 2023 endocarditis: neurological and other complications (aneurysms, spleen, heart block, spine, kidney)",
+  "src": "ESC 2023 endocarditis, section 9.3",
+  "tag": "complication"
+ },
+ {
+  "q": "Why does endocarditis cause heart block, and when is an epicardial pacemaker placed at operation?",
+  "a": "- AV node and His bundle lie near the septal tricuspid leaflet, the root below the **non- and right coronary cusps**, and the mitral annulus\n- New AV block suggests abscess: **urgent surgery**\n- 12.8% need a pacemaker after surgery\n- Epicardial system for complete block + a predictor (IIa C): preoperative conduction defect, S. aureus, root abscess, tricuspid involvement, previous valve surgery",
+  "sec": "ESC 2023 endocarditis: neurological and other complications (aneurysms, spleen, heart block, spine, kidney)",
+  "src": "ESC 2023 endocarditis, section 9.5, Rec Table 14",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do endocarditis and spondylodiscitis overlap, and how is it treated (ESC 2023)?",
+  "a": "- Spondylodiscitis in **2 to 10%** of IE; 20 to 30% of spontaneous spondylodiscitis has IE\n- MRI or PET/CT (I C); echo if typical organisms grow (I C)\n- Usually 4 to 6 weeks; **>6 weeks** for S. aureus, Candida, severe destruction or abscess (IIa C)\n- Spinal surgery for deficit or instability\n- Does not contraindicate urgent cardiac surgery",
+  "sec": "ESC 2023 endocarditis: neurological and other complications (aneurysms, spleen, heart block, spine, kidney)",
+  "src": "ESC 2023 endocarditis, section 9.6, Rec Table 15",
+  "tag": "complication"
+ },
+ {
+  "q": "What does ESC 2023 say about renal failure and pericarditis in endocarditis?",
+  "a": "- Renal failure almost **18%** (EURO-ENDO); dialysis 6%, about 40% mortality\n- Causes: glomerulonephritis, infarction, poor output, drugs, contrast\n- Predicts poor outcome but **should not delay surgery**\n- Pericarditis: 19% in one aortic series, usually with **ring abscess**; 12% mitral",
+  "sec": "ESC 2023 endocarditis: neurological and other complications (aneurysms, spleen, heart block, spine, kidney)",
+  "src": "ESC 2023 endocarditis, sections 9.4 and 9.7",
+  "tag": "complication"
+ },
+ {
+  "q": "How are the coronaries assessed before endocarditis surgery (ESC 2023)?",
+  "a": "- Men >40, postmenopausal women, any risk factor or known disease\n- Stable, aortic vegetation, high risk: **coronary CTA** (I B)\n- No aortic vegetation, high risk: invasive angiography (I C)\n- Emergency: go without (IIa C)\n- Invasive despite aortic vegetation: selected known or high-risk disease (IIb C)\n- Grafting non-critical lesions may worsen outcome (one study)",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, section 10.1.1, Rec Table 16",
+  "tag": "decision"
+ },
+ {
+  "q": "How are vasoplegia and coagulopathy handled during endocarditis surgery (ESC 2023)?",
+  "a": "- Expect marked coagulopathy\n- Vasoplegia: **noradrenaline** first, then vasopressin or terlipressin; methylene blue as rescue\n- Haemoadsorption: RCT in IE surgery showed **no benefit**\n- Continue antibiotics; repeat dose for long cases or major bleeding\n- Post-repair TOE mandatory",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, sections 10.1.3 and 10.2",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does ESC 2023 advise treating aortic root abscess at operation?",
+  "a": "- Shallow limited defect: conventional valve replacement\n- Extensive abscess or periannular destruction: **root replacement**\n- **Allograft preferred in experienced centres**, but no substitute clearly superior\n- Ross only in very selected patients, especially children\n- **Patching cavities discouraged** (recurrence, leak, pseudoaneurysm); exclude and leave to drain into the pericardium\n- Intervalvular fibrosa reconstruction: 84% pooled survival",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, section 10.3",
+  "tag": "technique"
+ },
+ {
+  "q": "When is valve repair reasonable in aortic and mitral endocarditis (ESC 2023)?",
+  "a": "- Aortic: replacement usual; repair possible for isolated AR after healed IE\n- Mitral: patch a **perforation with intact free margin and chordae**, especially subacute or healed\n- Preserve only if a durable repair and complete eradication are expected\n- Registry advantage of repair was confounded, so not proven superior\n- May be necessary in children",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, section 10.3",
+  "tag": "technique"
+ },
+ {
+  "q": "Which features favour a non-mechanical valve in acute endocarditis (ESC 2023 Table 12)?",
+  "a": "- Recent ischaemic stroke; intracranial bleeding\n- Woman of childbearing age\n- Likely prolonged mechanical circulatory support\n- Advanced age or frailty\n- Poor or unknown compliance\n- Expected complicated postoperative course\n- Patient preference",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, Table 12",
+  "tag": "decision"
+ },
+ {
+  "q": "Give the ESC 2023 recommendations for cardiac surgery after TIA, stroke and intracranial haemorrhage.",
+  "a": "- TIA: without delay **I B**\n- Stroke with HF, uncontrolled infection, abscess or high embolic risk, no coma, haemorrhage excluded: without delay **I B**\n- Haemorrhage: delay **>1 month** if possible, with reassessment **IIa C**\n- Haemorrhage but unstable: urgent or emergency, weighing neurological outcome **IIa C**\n- Haemorrhagic conversion after surgery: 2 to 7%, mortality about 40%",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, section 10.4, Rec Table 17",
+  "tag": "guideline"
+ },
+ {
+  "q": "Walk through the ESC 2023 Figure 11 algorithm for endocarditis surgery after stroke.",
+  "a": "- Neurology and team review\n- **GCS ≤4 or NIHSS >18**, or no meaningful recovery: conservative or palliative\n- Cardiogenic shock: emergency surgery\n- No HF, uncontrolled infection or high embolic risk: no surgery now\n- Ischaemic: urgent (48 to 72 h)\n- Haemorrhagic, **<30 mL or NIHSS <12**: urgent; otherwise reassess and delay 4 weeks if possible",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, Figure 11",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the mortality after endocarditis surgery, and what are the commonest serious complications (ESC 2023)?",
+  "a": "- In-hospital mortality **10 to 20%**, higher over 75 years\n- Coagulopathy; re-exploration for bleeding or tamponade; dialysis; stroke or haemorrhagic transformation; low output; tracheostomy; permanent pacemaker\n- Keep antithrombotics restrictive: raised intracranial bleeding risk after cerebral embolism",
+  "sec": "ESC 2023 endocarditis: surgical principles, technique, valve choice and surgery after stroke",
+  "src": "ESC 2023 endocarditis, sections 10.5 and 10.6",
+  "tag": "complication"
+ },
+ {
+  "q": "How do relapse and reinfection differ in endocarditis, and what does each need (ESC 2023)?",
+  "a": "- Recurrence in 2 to 9%; reinfection does worse\n- **Relapse**: same organism, treatment failure; 4 to 6 more weeks IV and consider surgery\n- **Reinfection**: different organism, usually >6 months later\n- Same species: <6 months relapse; later, strain typing decides\n- Oral step-down and OPAT do not raise recurrence\n- Danish registry: more recurrence with biological than mechanical valves; most studies show no difference",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, section 11.1, Figure 12",
+  "tag": "classification"
+ },
+ {
+  "q": "Which factors predict relapse of endocarditis (ESC 2023 Table 13)?",
+  "a": "- Inadequate antibiotics or resistant organism\n- S. aureus, enterococcus; polymicrobial in PWID\n- **Periannular extension; prosthetic valve IE**\n- Persistent metastatic foci\n- **Positive valve culture; fever at day 7 after surgery**\n- Chronic kidney disease, especially dialysis\n- Poor adherence, poor oral hygiene",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, Table 13",
+  "tag": "complication"
+ },
+ {
+  "q": "What follow-up and long-term survival are expected after endocarditis (ESC 2023)?",
+  "a": "- Baseline TTE at end of antibiotics; review in year 1, then yearly\n- Blood cultures in the first week after finishing\n- Cardiac rehab from 2 weeks after surgery if stable\n- Survival about **85 to 90% at 1 year, 70 to 80% at 5 years**\n- Late valve surgery in 3 to 11%\n- Late death: age, comorbidity, PWID, double-valve infection, recurrence, heart failure",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, sections 11.2 and 11.3",
+  "tag": "number"
+ },
+ {
+  "q": "How common and how lethal is prosthetic valve endocarditis, and which organisms cause it early and late?",
+  "a": "- 1 to 6% of recipients; 20 to 30% of all IE\n- In-hospital mortality **20 to 40%**\n- Perioperative: S. aureus, S. epidermidis, Gram-negatives, fungi; late: as native valve\n- **M. chimaera**: contaminated heater-cooler units, presents months later\n- Echo and blood cultures each only about 60% sensitive; PET/CT helps\n- A new periprosthetic leak is a major criterion",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, section 12.1",
+  "tag": "number"
+ },
+ {
+  "q": "When is surgery advised for prosthetic valve endocarditis, and what must be removed (ESC 2023)?",
+  "a": "- **Early (<6 months): new valve and complete debridement, I C**; antibiotics alone rarely cure\n- High risk: heart failure, severe dysfunction, abscess, persistent fever\n- Uncomplicated, non-staphylococcal, late: conservative with close follow-up\n- Remove the prosthesis, all sutures and **pledgets**\n- Withholding indicated surgery is the main risk factor for recurrence and death",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, section 12.1, Rec Table 19",
+  "tag": "decision"
+ },
+ {
+  "q": "What does EURO-ENDO show about endocarditis surgery over the age of 80?",
+  "a": "- Surgery done when indicated: **35% vs 68%** in younger patients\n- Matched surgical mortality similar: 19.7% vs 20.0%\n- Age was not an independent predictor\n- Organisms: enterococci, S. aureus; lower embolic risk\n- Assess function and nutrition; geriatric review before surgery",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, section 12.2 (EURO-ENDO)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the features, mortality and surgical role in endocarditis after TAVI?",
+  "a": "- 0.3 to 1.9 per 100 patient-years, highest in the first 3 months; similar to SAVR\n- Enterococci, S. aureus; no fever in 13 to 20%\n- **TOE shows no vegetation in 38 to 60%**; PET/CT or CTA changed the diagnosis in 33%\n- Mortality 16 to 36% early, **41 to 59% at 1 year**\n- Surgery in about 20%; possible benefit with abscess or fistula\n- Healed: valve-in-valve after 1 to 3 months",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, section 12.3.1",
+  "tag": "complication"
+ },
+ {
+  "q": "How does endocarditis after transcatheter pulmonary valve implantation behave?",
+  "a": "- **1.6 to 4.0 per 100 patient-years**, apparently more than after surgical valves\n- S. aureus and oral streptococci\n- New moderate or severe **stenosis in one-third to one-half**\n- Use ICE and PET/CT if TTE/TOE negative\n- Surgical replacement in 26 to 56%; urgent balloon for severe stenosis\n- IE mortality 0 to 11%",
+  "sec": "ESC 2023 endocarditis: follow-up, recurrence, prosthetic valve, elderly and transcatheter valve endocarditis",
+  "src": "ESC 2023 endocarditis, section 12.3.2",
+  "tag": "complication"
+ },
+ {
+  "q": "How are cardiac device infections classified, and what organisms cause them?",
+  "a": "- Localised: superficial incisional, or isolated pocket infection\n- Systemic: with or without pocket infection or vegetations\n- CIED-related IE: device infection meeting IE criteria\n- Mostly **skin flora at the time of incision**\n- CoNS: chronic pocket infection; S. aureus and CoNS: bacteraemic infection",
+  "sec": "ESC 2023 endocarditis: cardiac device (CIED) infection and IE in intensive care",
+  "src": "ESC 2023 endocarditis, section 12.4 (EHRA definitions)",
+  "tag": "classification"
+ },
+ {
+  "q": "How is device infection prevented at implantation, and what did PADIT and WRAP-IT show?",
+  "a": "- IV flucloxacillin or cefazolin within 1 h of incision (I A); postpone if febrile; avoid temporary pacing\n- **PADIT** (19,603): extra antibiotics no better than cefazolin alone; no pocket washing or postoperative antibiotics\n- **WRAP-IT**: antibiotic envelope cut infection in higher-risk cases; NNT 200\n- Haematoma and pocket reopening are major risks",
+  "sec": "ESC 2023 endocarditis: cardiac device (CIED) infection and IE in intensive care",
+  "src": "ESC 2023 endocarditis, section 12.4.4",
+  "tag": "trial"
+ },
+ {
+  "q": "When is a cardiac device extracted for infection (ESC 2023)?",
+  "a": "- Definite CIED-related IE: **complete extraction without delay, I B**\n- Valve IE without definite lead involvement: consider, IIa C\n- Persistent occult Gram-positive bacteraemia or fungaemia: IIa C; Gram-negative: IIb C\n- **Single positive culture alone: do not remove, III C**\n- Percutaneous preferred, with surgical back-up\n- Surgical if vegetation >20 mm and aspiration fails, or valve surgery needed",
+  "sec": "ESC 2023 endocarditis: cardiac device (CIED) infection and IE in intensive care",
+  "src": "ESC 2023 endocarditis, Figure 13, Rec Table 20",
+  "tag": "guideline"
+ },
+ {
+  "q": "How long are antibiotics given after extraction of an infected device, and when can a new one go in (ESC 2023)?",
+  "a": "- No vegetation, not S. aureus: **2 weeks** (IIb)\n- Vegetations or S. aureus: **4 weeks** (IIa)\n- Septic emboli or prosthetic valve: **6 weeks** (IIa)\n- Reimplant at a distant site: cultures negative **≥72 h** without vegetations, **≥2 weeks** with (I C)\n- Pacing dependent: active-fixation jugular lead to an external pacemaker for up to 4 to 6 weeks",
+  "sec": "ESC 2023 endocarditis: cardiac device (CIED) infection and IE in intensive care",
+  "src": "ESC 2023 endocarditis, Figure 13, Rec Table 20",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the outcome of endocarditis in intensive care, and what predicts death?",
+  "a": "- In-hospital mortality **32%** in a French 18-year series, 42% in another\n- Worse: age, SAPS II >35, SOFA >8, stroke, staphylococci, MRSA\n- Better: cardiac surgery, streptococci\n- Surgery is the treatment of choice in about half\n- Postoperative ECMO has poor outcomes",
+  "sec": "ESC 2023 endocarditis: cardiac device (CIED) infection and IE in intensive care",
+  "src": "ESC 2023 endocarditis, section 12.5",
+  "tag": "number"
+ },
+ {
+  "q": "What are the risk factors, presentation and imaging of right-sided endocarditis (ESC 2023)?",
+  "a": "- 5 to 10% of IE; CHD, catheters, devices, immunocompromise, PWID\n- S. aureus; tricuspid far more than pulmonary\n- Fever, cough, chest pain, haemoptysis; right heart failure\n- TTE often enough for tricuspid; **TOE for pulmonary valve, catheters, devices**\n- CT for pulmonary infarcts and abscesses\n- About **90% managed medically**",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, sections 12.6 to 12.6.3",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the ESC 2023 classes for right-sided endocarditis surgery?",
+  "a": "- RV dysfunction from acute severe TR despite diuretics: **I B**\n- Vegetation with ventilation after recurrent emboli: **I B**\n- Residual vegetation **>20 mm** after recurrent emboli: **I C**\n- Left-sided involvement: **I C**\n- Bacteraemia after ≥1 week of antibiotics: **IIa C**\n- Repair over replacement IIa B; epicardial lead IIa C; aspiration IIb C\n- An isolated vegetation is not an indication",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, Rec Table 21",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is a 2-week course acceptable for right-sided endocarditis (ESC 2023)?",
+  "a": "- **MSSA**, oxacillin or cloxacillin without gentamicin\n- Good response, vegetation **≤20 mm**\n- No empyema or metastatic infection, no complications\n- No prosthetic or left-sided disease, no severe immunosuppression\n- No glycopeptides for 2-week courses; otherwise 4 to 6 weeks\n- IV impossible: ciprofloxacin + rifampin, supervised",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, section 12.6.3",
+  "tag": "drug"
+ },
+ {
+  "q": "What does ESC 2023 say about endocarditis in congenital heart disease?",
+  "a": "- Lifelong risk even after repair; low with secundum ASD, PDA, pulmonary stenosis; highest with complex lesions\n- Prosthetic repair: high risk for 6 months, lifelong with residual shunt\n- TOE may be no better than TTE for RVOT and branch PA stents; use PET/CT\n- Same surgical indications; specialist centre; mortality **6 to 15%**",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, section 12.7",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the outcomes of endocarditis in pregnancy, and how does it affect surgical timing?",
+  "a": "- About 1 in 100,000 pregnancies\n- Maternal mortality about **18%**, fetal **29%**, preterm birth 55.7%\n- Obstetric and neonatal teams join the Endocarditis Team\n- Indicated urgent surgery **should not be delayed** despite fetal risk on bypass",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, section 12.9",
+  "tag": "decision"
+ },
+ {
+  "q": "How are antithrombotics managed in active endocarditis (ESC 2023)?",
+  "a": "- IE alone is **not an indication** for antithrombotics\n- Major bleeding including intracranial: interrupt (I C)\n- Intracranial bleed with a **mechanical valve**: restart UFH as soon as possible after team discussion (IIa C)\n- Surgery likely, no stroke: swap oral anticoagulant for UFH (IIa C)\n- Thrombolysis: III C",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, Rec Table 22",
+  "tag": "drug"
+ },
+ {
+  "q": "What is non-bacterial thrombotic endocarditis, and how is it treated?",
+  "a": "- SLE and antiphospholipid (Libman-Sacks), cancer (marantic), DIC\n- Stroke at presentation **60%**; mitral 62%, aortic 24%\n- Libman-Sacks: near the coaptation edge, **never perforates**\n- Treat the cause; consider anticoagulation in all (LMWH, VKA, UFH; no DOAC data)\n- Surgery for severe dysfunction or large vegetations is controversial",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, section 12.12",
+  "tag": "classification"
+ },
+ {
+  "q": "How does endocarditis behave in transplant recipients and patients with cancer?",
+  "a": "- Solid organ transplant: IE in 1 to 2%; S. aureus 34%; outcomes similar to others\n- Heart transplant: S. aureus 26%, **Aspergillus fumigatus 19%**; mitral commonest; mortality **45%**\n- Cancer: same indications but less surgery and higher mortality\n- Include the oncologist in surgical decisions",
+  "sec": "ESC 2023 endocarditis: right-sided IE, people who inject drugs, and other special groups",
+  "src": "ESC 2023 endocarditis, sections 12.10 and 12.13",
+  "tag": "number"
+ },
+ {
+  "q": "How do men and women differ in endocarditis (ESC 2023)?",
+  "a": "- Women about one-third of cases: older, more mitral disease, S. aureus, neurological symptoms, dialysis\n- Men: more prosthetic valves, periannular complications, coronary disease, cirrhosis\n- Women **43% less likely** to have valve replacement (81,942 patients)\n- Female sex was not an independent predictor in a 4,300-patient surgical registry",
+  "sec": "ESC 2023 endocarditis: summary messages, evidence gaps and \"what to do / not to do\"",
+  "src": "ESC 2023 endocarditis, section 14",
+  "tag": "number"
+ },
+ {
+  "q": "Viva: how strong is the evidence behind endocarditis surgery, and where are the gaps?",
+  "a": "- Indications rest **mainly on expert opinion**; most level B is observational\n- RCTs needed: high-risk patients, large vegetation without other indication, cerebral emboli or bleeding, uncontrolled infection\n- Also open: right-sided surgery, vegetation extraction, futility scores, surgery after TAVI IE, timing of splenectomy and device reimplantation",
+  "sec": "ESC 2023 endocarditis: summary messages, evidence gaps and \"what to do / not to do\"",
+  "src": "ESC 2023 endocarditis, section 16",
+  "tag": "viva"
+ },
+ {
+  "q": "What kind of document is the AHA 2026 endocarditis statement, and what do endocarditis teams achieve?",
+  "a": "- A scientific statement: **no classes or levels**, only take-home points\n- Only one adequately sized antimicrobial RCT exists in IE: **POET**\n- Dedicated teams: lower short-term mortality, shorter time to surgery, more surgery\n- Hub-and-spoke model for community hospitals\n- Addiction medicine essential for people who inject drugs",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do the 2023 Duke-ISCVID and 2023 ESC criteria for endocarditis differ?",
+  "a": "- Both: E. faecalis typical; CT and PET/CT count as major\n- **Duke-ISCVID only**: operative inspection as major criterion; molecular tests; no blood culture timing rules; echo minor criteria removed\n- **ESC only**: WBC SPECT/CT as major; osteoarticular emboli as vascular phenomena\n- Similar sensitivity; Duke-ISCVID more specific overall, but less in enterococcal bacteraemia (55% vs 69%)",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "classification"
+ },
+ {
+  "q": "How do TTE, TOE and cardiac CT compare for endocarditis lesions (AHA 2026)?",
+  "a": "- TTE: sensitivity 40 to 66%, specificity >90%; perivalvular complications 20 to 46%\n- TOE: both >90%\n- TOE vs CT sensitivity: vegetation **94 vs 64%**; perforation 81 vs 41%; paravalvular leak 69 vs 44%\n- Abscess or pseudoaneurysm: **CT better, 78 vs 69%**\n- Shadowing at the anterior root limits echo",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the AHA 2026 statement say about endocarditis after TAVI and valve explant?",
+  "a": "- Enterococci lead; almost two-thirds occur **within 1 year**\n- Stent artefact lowers echo sensitivity: add CT, PET/CT or WBC SPECT/CT\n- Explant: 75 to 80% for structural deterioration, the rest for IE; risk of **root injury**\n- No convincing survival benefit of explant over conservative care (high bias)\n- Manage as other prosthetic IE in experienced centres",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is FDG-PET/CT prepared for and read in prosthetic valve endocarditis?",
+  "a": "- 24 h **high-fat, low-carbohydrate** diet\n- Infection: intense, focal or heterogeneous, **persists on non-attenuation-corrected images**\n- Non-specific: low, diffuse, homogeneous\n- False positive: recent surgery, BioGlue, AtriClip, Mosaic valve\n- False negative: prior antibiotics, low-grade infection\n- Poor in native valves, brain emboli and mycotic aneurysm",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "What do brain MRI and body CT add in endocarditis (AHA 2026)?",
+  "a": "- MRI beats CT for infarct, bleed, abscess and aneurysm\n- Silent emboli on diffusion imaging are a minor criterion; **microbleeds are not**\n- Silent emboli are not a reason to delay surgery\n- Body CT: emboli, abscess, spondylodiscitis, plus access and aortic root\n- Routine abdominal CT: emboli in about one-third, no change in management; keep for symptoms",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What did POET show, and what are its limits?",
+  "a": "- 400 patients, left-sided IE, no MRSA; oral vs continued IV after initial IV treatment\n- 6-month composite **less frequent with oral**; non-inferiority met\n- Limits: **80% of screened patients ineligible**; 26% prosthetic; only 5 people who inject drugs\n- AHA 2026: an option for selected stable patients; most favoured two active drugs",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "How do the long-acting lipoglycopeptides fit into endocarditis treatment (AHA 2026)?",
+  "a": "- Dalbavancin 1500 mg day 1 and 8 (or 15); one dose counts as about **2 weeks**, two as **6 weeks**; off-label\n- For patients who cannot have OPAT\n- E. faecalis relapse 8%, 15% in prosthetic IE\n- **Oritavancin** falsely prolongs aPTT for 120 h and ACT for 24 h: IV unfractionated heparin contraindicated for **120 h** after a dose",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "drug"
+ },
+ {
+  "q": "How do the AHA 2026 staphylococcal endocarditis regimens differ from 2015 and from ESC 2023?",
+  "a": "- **6 weeks** for native and prosthetic\n- MSSA: nafcillin/oxacillin or cefazolin, now equal first choice\n- MRSA: vancomycin, daptomycin, ceftaroline or linezolid\n- Prosthetic: add rifampicin, after 5 to 7 days and clear cultures\n- **Gentamicin removed** from prosthetic regimens; ESC 2023 still gives 2 weeks",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "AHA 2026 statement, Table 1; ESC 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the AHA 2026 regimens for streptococcal and enterococcal endocarditis?",
+  "a": "- Streptococci: benzylpenicillin or ceftriaxone, **4 weeks native, 6 weeks prosthetic**\n- Intermediate: ceftriaxone alone; resistant: ceftriaxone + gentamicin 2 weeks, or vancomycin\n- E. faecalis: **ampicillin + ceftriaxone, 6 weeks**\n- Vancomycin-resistant E. faecium: linezolid, or daptomycin + beta-lactam",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "AHA 2026 statement, Tables 2 and 3",
+  "tag": "drug"
+ },
+ {
+  "q": "How does AHA 2026 treat HACEK, Pseudomonas and fungal endocarditis?",
+  "a": "- HACEK: ceftriaxone 2 g daily; 4 weeks native, 6 weeks prosthetic\n- Pseudomonas: cefepime, piperacillin-tazobactam or meropenem + **tobramycin or fluoroquinolone**, 6 weeks; no gentamicin\n- Candida: lipid amphotericin + flucytosine, or micafungin\n- Aspergillus: voriconazole or lipid amphotericin\n- Fungal IE: **combined medical and surgical treatment**",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "AHA 2026 statement, Table 4",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the evidence for gentamicin and rifampicin in staphylococcal prosthetic valve endocarditis (AHA 2026)?",
+  "a": "- Meta-analysis (343): clinical failure not reduced by **gentamicin (OR 0.98)** or **rifampicin (OR 1.29)**\n- Rifampicin stopped in about one-third\n- US Veterans (373): 56% died or relapsed within a year; neither drug helped\n- Consensus: gentamicin risk outweighs benefit; no consensus on rifampicin\n- ESC 2023 still recommends both (I B)",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 3 (antibiotic controversies, duration after surgery)",
+  "src": "AHA 2026 statement; ESC 2023 Rec Table 8",
+  "tag": "trial"
+ },
+ {
+  "q": "Which antibiotic combinations matter in E. faecalis and penicillin-intermediate streptococcal endocarditis (AHA 2026)?",
+  "a": "- E. faecalis: relapse **46.2% with monotherapy** vs 4.3 to 14.7% with combinations; ampicillin + ceftriaxone favoured\n- Intermediate streptococci: ceftriaxone alone (consensus), though 1-year mortality was higher with monotherapy (OR 2.96)\n- ESC 2023 adds gentamicin for 2 weeks\n- Colonoscopy after S. gallolyticus or E. faecalis",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 3 (antibiotic controversies, duration after surgery)",
+  "src": "AHA 2026 statement (GAMES; French 14-hospital study)",
+  "tag": "drug"
+ },
+ {
+  "q": "What evidence supports short antibiotic courses after valve surgery for endocarditis?",
+  "a": "- Kim (216): more or less than 2 weeks postoperatively, no difference in relapse or mortality\n- Rao (182): median 23.5 days; relapse **1.1%**; 1-year death 9.9%\n- Johansson: positive valve culture not linked to relapse or death\n- AHA 2026: finish the planned course with **at least 14 days after surgery**\n- ESC 2023 restarts the course if the valve culture is positive",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 3 (antibiotic controversies, duration after surgery)",
+  "src": "AHA 2026 statement; ESC 2023 section 7",
+  "tag": "trial"
+ },
+ {
+  "q": "Which regimen follows valve replacement for staphylococcal native valve endocarditis (AHA 2026)?",
+  "a": "- **Continue the native valve monotherapy** (consensus)\n- Katragadda: the combination prosthetic regimen had more 6-month relapse, 1-year mortality and adverse events\n- ESC 2023 agrees: keep the native valve regimen when a prosthesis is placed during treatment",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 3 (antibiotic controversies, duration after surgery)",
+  "src": "AHA 2026 statement; ESC 2023 section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the aims of endocarditis surgery, and what should the surgeon expect (AHA 2026)?",
+  "a": "- Remove embolic sources, infected foreign material and dead tissue; drain abscesses; restore integrity and valve function\n- **Expect more advanced disease than imaging shows**\n- Choice of substitute matters less than eradication\n- Early means within **48 to 72 h**, unless major stroke or bleed\n- Device present: remove generator and leads; epicardial system then, or new device later",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 4 (surgery, stroke timing, devices, aspiration, suppression)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does AHA 2026 time surgery for embolic stroke with and without haemorrhage?",
+  "a": "- Small infarct, no deficit: **no delay**\n- Embolic stroke, no bleed, unstable or high re-embolism risk: <72 h or emergency\n- Embolic stroke **with** bleed: early in selected unstable cases; otherwise defer 3 to 4 weeks\n- Haemorrhagic or major ischaemic stroke: at least 2 weeks, preferably 4\n- High risk: >10 mm mobile, anterior mitral leaflet, staphylococci\n- Exclude mycotic aneurysm first",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 4 (surgery, stroke timing, devices, aspiration, suppression)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does AHA 2026 advise about cardiac devices and percutaneous aspiration in valve endocarditis?",
+  "a": "- Valve IE with a device: complete extraction preferred **even without lead vegetation or pocket signs**\n- Danish study: removal linked to less readmission, bacteraemia and death\n- Aspiration: right-sided, high surgical risk, vegetation **>2 cm**, recurrent emboli or sepsis\n- No RCT; experienced centres only; being evaluated on the left side",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 4 (surgery, stroke timing, devices, aspiration, suppression)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "When is long-term suppressive antibiotic treatment reasonable in endocarditis (AHA 2026)?",
+  "a": "- Prosthetic or device IE with a surgical indication but **prohibitive risk**; unremoved foreign material; limited life expectancy; patient choice\n- Relapse still 7 to 12.5%\n- Fungal prosthetic IE: mortality >50%, relapse up to 36%; oral azole, sometimes lifelong\n- **Not a substitute for surgery** when surgery is possible",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 4 (surgery, stroke timing, devices, aspiration, suppression)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do methadone, buprenorphine and naltrexone compare in patients admitted with endocarditis?",
+  "a": "- **Methadone**: full agonist; QTc prolongation; CYP450 interactions; 10 to 30 mg, ≤40 mg on day 1\n- **Buprenorphine**: partial agonist; no QTc effect; few interactions; 2 to 4 mg\n- Both treat withdrawal and craving and cut mortality by >50%\n- **Naltrexone**: antagonist; needs 7 to 10 opioid-free days; unsuitable when opioid analgesia is needed",
+  "sec": "Infective endocarditis in people who inject drugs: American Heart Association 2022 statement",
+  "src": "AHA 2022 statement (Baddour, Circulation 2022)",
+  "tag": "drug"
+ },
+ {
+  "q": "How does AHA 2022 plan antibiotics for people who inject drugs when 6 weeks IV may not be completed?",
+  "a": "- S. aureus: about 85% of right-sided, 46% of left-sided IE\n- Offer **6 weeks IV to all**; OPAT can be safe with stable housing and treatment\n- Otherwise oral step-down or lipoglycopeptide; better than incomplete IV\n- Switch once cultures clear and foci are debrided\n- Plan for unplanned discharge **on admission**\n- Rifampicin lowers methadone levels",
+  "sec": "Infective endocarditis in people who inject drugs: American Heart Association 2022 statement",
+  "src": "AHA 2022 statement (Baddour, Circulation 2022)",
+  "tag": "drug"
+ },
+ {
+  "q": "What do the STS data and risk models show about valve surgery in people who inject drugs?",
+  "a": "- 2017: **41.1%** of IE valve operations were in PWID; 16.1% had a repeat operation\n- Early survival high; recurrent IE and late death common, especially with untreated addiction\n- STS models miss liver dysfunction, abscess, fistula and mental health risk\n- Repeat surgery: addiction consultation and a treatment plan first",
+  "sec": "Infective endocarditis in people who inject drugs: American Heart Association 2022 statement",
+  "src": "AHA 2022 statement (STS database 2017)",
+  "tag": "number"
+ },
+ {
+  "q": "What dental prophylaxis does AHA 2022 advise for people who inject drugs?",
+  "a": "- Reasonable for **all with previous IE**\n- Recommended with a prosthetic valve or prosthetic repair material\n- Amoxicillin 2 g orally 30 to 60 min before; if allergic, azithromycin, clarithromycin or doxycycline\n- Over 90% of penicillin allergy labels are untested, so screening is reasonable",
+  "sec": "Infective endocarditis in people who inject drugs: American Heart Association 2022 statement",
+  "src": "AHA 2022 statement (Baddour, Circulation 2022)",
+  "tag": "drug"
+ },
+ {
+  "q": "How do ESC 2015 and AATS 2016 differ on surgical indications in endocarditis?",
+  "a": "- Uncontrolled infection: ESC persistent cultures IIa B; AATS bacteraemia or fever **>5 to 7 days** I B\n- S. aureus, left-sided: AATS **I B**; ESC lists staphylococcal prosthetic IE IIa C\n- Isolated vegetation: ESC >30 mm IIa B, >15 mm IIb C; AATS mobile >10 mm with emboli IIb B\n- **ESC 2023 has replaced ESC 2015**: ≥10 mm alone, low risk, IIb B",
+  "sec": "Surgical management of infective endocarditis, part 1: indications, timing and imaging (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025, Table 1 (quotes ESC 2015, now superseded)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does the Sidik review define emergency, urgent and elective endocarditis surgery?",
+  "a": "- **Emergency, within hours**: cardiogenic shock, severe acute regurgitation, rapid deterioration\n- **Urgent, within days**: uncontrolled infection, high embolic risk, moderate heart failure\n- **Elective, after stabilisation**: persistent vegetation, no immediate threat\n- Urgency rests on valve destruction, heart failure, embolic risk, abscess and organism",
+  "sec": "Surgical management of infective endocarditis, part 1: indications, timing and imaging (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025, Table 2 (narrative review)",
+  "tag": "classification"
+ },
+ {
+  "q": "Besides vegetation size, which factors raise embolic risk in endocarditis (Sidik 2025)?",
+  "a": "- **Mobility**, whatever the size\n- Mitral, especially the anterior leaflet\n- S. aureus, S. gallolyticus, Candida\n- Previous embolism; multivalve disease\n- AF, diabetes, raised D-dimer\n- Growth on treatment means uncontrolled infection\n- Size alone, without another indication, may not improve outcome",
+  "sec": "Surgical management of infective endocarditis, part 1: indications, timing and imaging (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025 (narrative review)",
+  "tag": "decision"
+ },
+ {
+  "q": "How does endocarditis differ between high-income and lower-income countries (Sidik 2025)?",
+  "a": "- High-income: average age over 70; healthcare-related, prosthetic valves and devices; rising E. faecalis and CoNS\n- Lower-income: over **40 million** with rheumatic heart disease; children over 30% of cases\n- CT angiography changed surgical planning in **33%** of TAVI endocarditis",
+  "sec": "Surgical management of infective endocarditis, part 1: indications, timing and imaging (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025 (narrative review)",
+  "tag": "number"
+ },
+ {
+  "q": "How do survival, reinfection and reoperation compare for mechanical and biological valves after endocarditis (Flynn)?",
+  "a": "- 4,393 patients; no significant difference in pooled hazard ratios\n- Survival, bio vs mechanical: 49.2 vs 49.3% at 5 years; 37.5 vs 34.0% at 10\n- Freedom from reinfection at 10 years: 79.0 vs 86.6%\n- Reoperation at 10 years: **43.1 vs 24.4%**\n- Mechanical patients were younger (52 vs 59)\n- Reinfection is driven by patient factors",
+  "sec": "Surgical management of infective endocarditis, part 2: operative strategy, valve choice and outcomes (Sidik et al. 2025)",
+  "src": "Flynn meta-analysis, as reported in Sidik, Cureus 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the strengths and weaknesses of a homograft in endocarditis (Sidik 2025)?",
+  "a": "- For: periannular abscess, root destruction, aorto-mitral discontinuity, prosthetic IE; adapts to tissue\n- Reinfection **0.2 to 5.5%**\n- Against: early degeneration (59.3% freedom at 14 years); hard reoperation (24.8% at 15 years); availability\n- Survival 47 to 88% at 10 years",
+  "sec": "Surgical management of infective endocarditis, part 2: operative strategy, valve choice and outcomes (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025, Table 3",
+  "tag": "decision"
+ },
+ {
+  "q": "When might a Ross or a stentless valve be used in endocarditis (Sidik 2025)?",
+  "a": "- **Ross**: young adults, pregnancy wish, expert centre; survival 86.1% at 20 years, reinfection 0.4%\n- But threefold operative mortality, dual-valve failure, fewer than 200 IE cases\n- **Stentless**: small roots, lower gradients; less durable (reoperation 9.1 vs 1.3% at 6 years)\n- Sutureless: contraindicated in TAVR endocarditis",
+  "sec": "Surgical management of infective endocarditis, part 2: operative strategy, valve choice and outcomes (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025, Table 3",
+  "tag": "decision"
+ },
+ {
+  "q": "What long-term surveillance does the Commando operation need, and what is the reoperation rate?",
+  "a": "- Late **dehiscence** needs surveillance\n- Reoperation approaches **50% within five years** across series\n- Forteza is better: freedom from reoperation 84.6% at 5 years in the IE group, survival 57.7%\n- One-year mortality 20 to 30%",
+  "sec": "Surgical management of infective endocarditis, part 2: operative strategy, valve choice and outcomes (Sidik et al. 2025)",
+  "src": "Sidik, Cureus 2025 (quoting Forteza)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do 2D TTE and TOE compare in native and prosthetic valve endocarditis (Baltodano-Arellano)?",
+  "a": "- Native: TTE sensitivity 55 to 90%; TOE **90 to 100%**\n- Prosthetic: TTE **36 to 69%**; TOE >85%\n- Valve aneurysm: TTE 42%\n- TOE sees masses down to 1 mm\n- 2D TOE tends to underestimate vegetation size\n- 3D TTE characterises better but does not detect more",
+  "sec": "3D transoesophageal echocardiography in infective endocarditis (Baltodano-Arellano et al. 2024)",
+  "src": "Baltodano-Arellano, EHJ Imaging Methods Pract 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Why should vegetations not be measured on volume-rendered 3D images, and what 3D size predicts septic pulmonary emboli?",
+  "a": "- Volume rendering has lower resolution: sensitivity **63% vs 94%** for 2D\n- Use multiplanar reconstruction to measure\n- Tricuspid vegetation **>16.4 mm** on 3D strongly predicts septic pulmonary embolism\n- Left-sided embolic cut-off: 17 mm on 3D vs 15 mm on 2D",
+  "sec": "3D transoesophageal echocardiography in infective endocarditis (Baltodano-Arellano et al. 2024)",
+  "src": "Baltodano-Arellano, EHJ Imaging Methods Pract 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What does a pseudoaneurysm of the mitral-aortic intervalvular fibrosa look like, and where does it rupture?",
+  "a": "- Echo-free cavity in contact with blood: **expands in systole, collapses in diastole**\n- Natural progression of a root abscess\n- Ruptures into LA, aorta, LV or pericardium (tamponade)\n- 3D TOE shows the rupture site and its relation to the coronary ostia",
+  "sec": "3D transoesophageal echocardiography in infective endocarditis (Baltodano-Arellano et al. 2024)",
+  "src": "Baltodano-Arellano, EHJ Imaging Methods Pract 2024",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How are a leaflet perforation and a mitral valve aneurysm recognised on echo in endocarditis?",
+  "a": "- Perforation: eccentric jet **away from the coaptation line**, or multiple jets; mitral more than aortic\n- One-third come from a mitral aneurysm\n- Mitral aneurysm: sac-like bulge, usually with aortic IE and regurgitation; often perforates\n- En-face 3D views find perforations missed on 2D",
+  "sec": "3D transoesophageal echocardiography in infective endocarditis (Baltodano-Arellano et al. 2024)",
+  "src": "Baltodano-Arellano, EHJ Imaging Methods Pract 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the three stages of aortic valve endocarditis at operation, and the technique for each (Ikonomidis)?",
+  "a": "- **1. Cusps only**: excise, standard AVR\n- **2. Limited abscess**: debride; pledgeted sandwich sutures close the cavity then pass through the sewing ring; or a small bovine pericardial patch with valve sutures through it\n- **3. More than one-third of the annulus**: homograft root\n- ESC 2023 and Sidik discourage patching cavities",
+  "sec": "Operative technique: surgery for aortic valve endocarditis and root abscess (Ikonomidis 2011)",
+  "src": "Ikonomidis 2011; ESC 2023; Sidik 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Why are pledgets avoided in a homograft root for endocarditis, and why is the graft slightly oversized (Ikonomidis)?",
+  "a": "- No pledgets: limits prosthetic material that could be **reinfected**\n- Deep bites: tissue is friable and oedematous\n- Slight oversizing: homograft sits \"stuffed\" in the LVOT, which the author believes reduces bleeding\n- Orthotopic orientation, so the coronaries reach without obstruction",
+  "sec": "Operative technique: surgery for aortic valve endocarditis and root abscess (Ikonomidis 2011)",
+  "src": "Ikonomidis 2011",
+  "tag": "technique"
+ },
+ {
+  "q": "How does a pericardial baffle to the right atrium stop bleeding after a homograft root?",
+  "a": "- Bleeding into the baffle drains to the right atrium: a **left-to-right shunt**\n- Baffle pressure falls to right atrial pressure, so its suture lines rarely bleed\n- Close the transverse sinus first\n- Most shunts close spontaneously\n- Idea first described for bleeding in acute type A dissection",
+  "sec": "Operative technique: surgery for aortic valve endocarditis and root abscess (Ikonomidis 2011)",
+  "src": "Ikonomidis 2011",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the key teaching points on endocarditis in the FRCS Atlas notes?",
+  "a": "- Use cultures and imaging together\n- **New conduction disease** can signal perivalvular extension\n- Timing reflects heart failure, uncontrolled infection and, in selected patients, embolic risk\n- Neurological findings need a mechanism-specific discussion\n- Agree who owns antimicrobial therapy",
+  "sec": "FRCS Atlas teaching notes: infective endocarditis",
+  "src": "FRCS Atlas teaching notes, p. 5 (not a guideline)",
+  "tag": "viva"
+ },
+ {
+  "q": "Which three statements in the FRCS Atlas endocarditis chapter contradict ESC 2023?",
+  "a": "- PET/CT major criterion \"especially >3 months\": ESC counts it **whatever the interval** from surgery\n- Fungi or multiresistant organisms \"urgent\": ESC **urgent or non-urgent** by haemodynamics (I C)\n- Persistent bacteraemia listed as Class I: ESC **IIa B**, cultures positive >1 week despite antibiotics and source control",
+  "sec": "Infective endocarditis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, corrected against ESC 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "Viva: mechanical AVR, S. aureus, 14 mm vegetation, root abscess, PR 240 ms, small non-haemorrhagic infarct (NIHSS 3). What is your plan?",
+  "a": "- Locally uncontrolled infection: **urgent surgery, I B**; emergency if unstable\n- Do not delay for the stroke: no coma, haemorrhage excluded (I B)\n- CT coronary angiography, not a catheter\n- Radical debridement, then root replacement (homograft or valved conduit)\n- Waiting risks root rupture, complete heart block, more emboli",
+  "sec": "Infective endocarditis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked case, checked against ESC 2023",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: which finding justifies delaying indicated endocarditis surgery by about 4 weeks, and which do not?",
+  "a": "- Delay: **significant intracranial haemorrhage** (ESC >1 month if possible, IIa C)\n- Unless heart failure, uncontrolled infection or embolic risk makes the patient unstable (IIa C)\n- Not reasons: minor ischaemic stroke, splenic infarct, root abscess with new AV block, persistent bacteraemia",
+  "sec": "Infective endocarditis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas SBA, checked against ESC 2023",
+  "tag": "viva"
+ }
+]

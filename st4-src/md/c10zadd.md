@@ -738,7 +738,7 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 | Source | 50% to 69% | ≥70% |
 |---|---|---|
 | Society of Radiologists in Ultrasound | PSV 125 to 230 cm/s | PSV >230 cm/s |
-| Gornik et al. | Overestimation with SRU criteria; no consensus | PSV ≥180 cm/s, or PSV ≥125 cm/s with ICA/CCA PSV ratio ≥2 |
+| Gornik et al. 2021 | SRU criteria overestimate stenosis. For **≥50%** (not ≥70%): PSV ≥180 cm/s, or PSV ≥125 cm/s with ICA/CCA PSV ratio ≥2 (corrected 22 December 2026 from the paper's abstract, Vasc Med 2021;26:515-525, PMC8493430) | No separate threshold taken from this paper |
 
 **Recommendation Table 23: assessment of carotid stenosis**
 
