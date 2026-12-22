@@ -60,9 +60,14 @@ for f in files:
         C.append([cid, pi, sec, hid, q, a, (c.get('src') or '').strip(), tag])
 
 os.makedirs(OUT, exist_ok=True)
-js = 'window.DECK=' + json.dumps({'built': BUILT, 'pages': P, 'cards': C}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n'
-open(os.path.join(OUT, 'cards.js'), 'w', encoding='utf-8').write(js)
-shutil.copy(os.path.join(HERE, 'app.html'), os.path.join(OUT, 'index.html'))
+js = json.dumps({'built': BUILT, 'pages': P, 'cards': C}, ensure_ascii=False, separators=(',', ':'))
+app = open(os.path.join(HERE, 'app.html'), encoding='utf-8').read()
+h = hashlib.sha1((js + app).encode()).hexdigest()[:10]
+open(os.path.join(OUT, 'cards.json'), 'w', encoding='utf-8').write(js)
+if os.path.exists(os.path.join(OUT, 'cards.js')):
+    os.remove(os.path.join(OUT, 'cards.js'))
+app = app.replace('/*SIZE*/0', str(len(js.encode()))).replace('/*VER*/', h)
+open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(app)
 for f in ('icon-192.png', 'icon-512.png', 'apple-touch-icon.png'):
     shutil.copy(os.path.join(HERE, f), os.path.join(OUT, f))
 json.dump({'name': 'ST4 flashcards', 'short_name': 'ST4 cards', 'start_url': './', 'scope': './',
@@ -70,13 +75,15 @@ json.dump({'name': 'ST4 flashcards', 'short_name': 'ST4 cards', 'start_url': './
            'icons': [{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
                      {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]},
           open(os.path.join(OUT, 'manifest.webmanifest'), 'w'), indent=1)
-h = hashlib.sha1((js + open(os.path.join(HERE, 'app.html')).read()).encode()).hexdigest()[:10]
-assets = ['./', 'index.html', 'cards.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png']
-sw = ("const CACHE='st4cards-%s';\nconst ASSETS=%s;\n" % (h, json.dumps(assets)) +
-      "self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)))});\n"
-      "self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('st4cards-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});\n"
-      "self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin||!u.pathname.includes('/st4cards/'))return;"
-      "e.respondWith(caches.open(CACHE).then(c=>c.match(e.request,{ignoreSearch:true}).then(r=>{const f=fetch(e.request).then(n=>{if(n.ok)c.put(e.request,n.clone());return n}).catch(()=>r||c.match('index.html'));return r||f})))});\n")
+assets = ['./', 'index.html', 'cards.json?v=' + h, 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png']
+# cache first; every build gets a new cache name, so an update arrives whole and is used at the next open
+sw = """const CACHE='st4cards-%s';
+const ASSETS=%s;
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:u.startsWith('cards')?'default':'no-cache'})))))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('st4cards-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin||!u.pathname.includes('/st4cards/'))return;
+e.respondWith(caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||fetch(e.request).catch(()=>e.request.mode==='navigate'?caches.match('index.html'):Response.error())))});
+""" % (h, json.dumps(assets))
 open(os.path.join(OUT, 'sw.js'), 'w').write(sw)
 open(os.path.join(OUT, 'README.md'), 'w').write(
     '# ST4 flashcards\n\nOffline flashcards (spaced repetition) built from the ST4 course notes app in ../st4. '
@@ -85,4 +92,4 @@ if os.path.isdir(CARDS):
     os.makedirs(os.path.join(HERE, 'cards'), exist_ok=True)
     for f in files:
         shutil.copy(f, os.path.join(HERE, 'cards', os.path.basename(f)))
-print('pages', len(P), 'cards', len(C), 'no-anchor', miss, 'bad', bad, 'cards.js', len(js) // 1024, 'KB')
+print('pages', len(P), 'cards', len(C), 'no-anchor', miss, 'bad', bad, 'cards.json', len(js) // 1024, 'KB')

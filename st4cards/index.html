@@ -45,12 +45,14 @@ header button{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius
 header button[hidden]{display:none}
 main{max-width:860px;margin:0 auto;padding:16px 16px calc(env(safe-area-inset-bottom) + 90px)}
 .view[hidden]{display:none}
+.hero[hidden]{display:none}
 .hero{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}
 .hero .big{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 14px}
 .stat{flex:1;min-width:110px;background:var(--panel);border-radius:12px;padding:10px 12px}
 .stat b{display:block;font:700 26px/1.1 var(--sans)}
 .stat span{color:var(--mute);font-size:13px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 16px;cursor:pointer;font-weight:600}
+.btn[hidden]{display:none}
 .btn.pri{background:var(--sec);border-color:var(--sec);color:#fff}
 @media (prefers-color-scheme:dark){.btn.pri{color:#111}}
 .btn:disabled{opacity:.45;cursor:default}
@@ -137,10 +139,11 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
 <body>
 <header><button id="back" hidden>‹ Back</button><h1 id="title">ST4 flashcards</h1><button id="undo" hidden>Undo</button></header>
 <main>
+<div class="hero" id="boot"><b id="bt">Loading the cards…</b><div class="bar" style="height:8px;margin:12px 0"><i id="bb" style="width:2%"></i></div><p class="small muted" id="bm" style="margin:0">About 2 MB the first time. After that it opens straight away, with or without signal.</p><button class="btn pri" id="br" style="margin-top:12px" hidden>Try again</button></div>
 
-<section class="view" id="v-home">
+<section class="view" id="v-home" hidden>
  <div class="hero">
-  <div class="muted small" id="built"></div>
+  <div class="muted small" id="built"></div><div class="muted small" id="offl">Saving for offline use…</div>
   <div class="big">
    <div class="stat"><b id="s-due">0</b><span>due now</span></div>
    <div class="stat"><b id="s-new">0</b><span>new left today</span></div>
@@ -188,13 +191,12 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
 
 </main>
 <div class="grades" id="grades" hidden><div class="in" id="gin"></div></div>
-<nav class="tabs" id="tabs"><button data-v="home" class="on"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></b>Decks</button><button data-v="search"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></b>Search</button><button data-v="stats"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></b>Progress</button></nav>
+<nav class="tabs" id="tabs" hidden><button data-v="home" class="on"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></b>Decks</button><button data-v="search"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></b>Search</button><button data-v="stats"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></b>Progress</button></nav>
 <div class="toast" id="toast"></div>
-<script src="cards.js"></script>
 <script>
-(function(){
+function runApp(DECK){
 'use strict';
-var D=window.DECK,P=D.pages,C=D.cards; // card: [id,pageIdx,sec,anchor,q,a,src,tag]
+var D=DECK,P=D.pages,C=D.cards; // card: [id,pageIdx,sec,anchor,q,a,src,tag]
 var GROUPS=[['cardiac','Cardiac'],['thoracic','Thoracic'],['congenital','Congenital'],['cards','Cheat sheets'],['emerg','Emergencies'],['calc','Calculators and scores'],['ref','Syllabus, handbook and guideline check']];
 var TAGS=['number','decision','technique','anatomy','physiology','classification','trial','guideline','complication','drug','viva'];
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
@@ -344,7 +346,24 @@ $('#imp').onclick=function(){$('#impf').click()};
 $('#impf').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||j.app!=='st4cards'||!j.data)throw 0;S=j.data;save();load();renderStats();toast('Progress restored')}catch(e){toast('That file is not an ST4 flashcards backup')}};r.readAsText(f)};
 $('#reset').onclick=function(){if(confirm('Reset all flashcard progress on this device?')){try{localStorage.removeItem(KEY)}catch(e){}load();save();undoStack=[];renderStats();toast('Progress reset')}};
 show('home',false);
-if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
+var off=$('#offl');
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(){off.textContent='Saved on this device: works offline.'}).catch(function(){off.textContent='Could not save for offline use in this browser.'})}
+else off.textContent='This browser cannot save the app for offline use. Open it in Safari.';
+}
+(function(){
+var SIZE=6267373,id=function(x){return document.getElementById(x)};
+function fail(e){id('bt').textContent='The cards did not load';id('bm').textContent='Check your signal and try again. ('+(e&&e.message||e)+')';id('br').hidden=false}
+function boot(){id('br').hidden=true;id('bt').textContent='Loading the cards…';id('bb').style.width='2%';
+ var stall,ctl=window.AbortController?new AbortController():null;
+ function tick(){clearTimeout(stall);stall=setTimeout(function(){if(ctl)ctl.abort();fail('the download stalled')},30000)}
+ tick();
+ fetch('cards.json?v=cec3d8007a',ctl?{signal:ctl.signal}:{}).then(function(res){if(!res.ok)throw new Error('server said '+res.status);
+  if(!res.body||!res.body.getReader)return res.text();
+  var rd=res.body.getReader(),parts=[],n=0,dec=new TextDecoder();
+  return (function step(){return rd.read().then(function(x){if(x.done)return parts.join('')+dec.decode();tick();n+=x.value.length;parts.push(dec.decode(x.value,{stream:true}));
+   var p=Math.min(99,Math.round(100*n/SIZE));id('bb').style.width=p+'%';id('bt').textContent='Loading the cards… '+p+'%';return step()})})()
+ }).then(function(t){clearTimeout(stall);var d=JSON.parse(t);id('boot').hidden=true;try{runApp(d)}catch(e){id('boot').hidden=false;fail(e)}}).catch(function(e){clearTimeout(stall);if(id('br').hidden)fail(e)})}
+id('br').onclick=boot;boot();
 })();
 </script>
 </body>
