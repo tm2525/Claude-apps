@@ -134,12 +134,31 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
 .kbd{font-size:12px;color:var(--mute);text-align:center;margin-top:10px}
 @media (hover:none){.kbd{display:none}}
 @media (max-width:520px){.kbd{display:none}.card{padding:18px 16px 14px}.card .q{font-size:20px}main{padding:12px 10px calc(env(safe-area-inset-bottom) + 90px)}}
+figure.fg{margin:14px 0 4px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);cursor:zoom-in}
+figure.fg svg{display:block;width:100%;height:auto;padding:8px}
+figure.fg figcaption{font-size:13px;color:var(--mute);background:var(--panel);padding:8px 12px}
+.q figure.fg{font-family:var(--sans);margin:14px -26px 0 0}
+.f-t{font:13.5px var(--sans);fill:var(--ink)}.f-h{font-weight:700}.f-s{font-size:12px;fill:var(--mute)}.f-n{font-weight:700}.f-big{font:700 26px var(--serif);fill:var(--warn)}
+.f-b0{fill:var(--panel);stroke:var(--line);stroke-width:1.2}.f-b1{fill:var(--tint);stroke:var(--sec);stroke-width:1.4}
+.f-ok{fill:var(--okbg);stroke:var(--ok);stroke-width:1.4}.f-warn{fill:var(--warnbg);stroke:var(--warn);stroke-width:1.4}
+.f-l{stroke:var(--ink);stroke-width:1.5;fill:none}.f-ah{fill:var(--ink)}.f-grid{stroke:var(--line);stroke-width:1}.f-dash{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+.f-cut{stroke:var(--warn);stroke-width:2;fill:none}.f-duct{stroke:var(--ok);stroke-width:5;fill:none;stroke-linecap:round}.f-nerve{stroke:#c9a227;stroke-width:2.5;fill:none}
+.f-lumen{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}.f-vessel{stroke:var(--warn);stroke-width:28;fill:none;stroke-linecap:round;opacity:.55}
+.f-stent{fill:none;stroke:var(--sec);stroke-width:2.5;stroke-dasharray:4 3}.f-track{fill:var(--panel)}
+.f-t.qm{fill:var(--warn);font:700 15px var(--sans)}
+.more{margin-top:12px}
+@media (max-width:520px){figure.fg{margin-left:-10px;margin-right:-8px}figure.fg svg{padding:3px}.q figure.fg{margin-right:-34px}}
+#zoom{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.92);overflow:auto;-webkit-overflow-scrolling:touch;padding:calc(env(safe-area-inset-top) + 54px) 8px 30px}
+#zoom[hidden]{display:none}
+#zoom .zs{background:var(--paper);border-radius:10px;padding:8px;width:max(100%,900px)}
+#zoom .zs svg{display:block;width:100%;height:auto}
+#zoom button{position:fixed;top:calc(env(safe-area-inset-top) + 10px);right:14px;z-index:21}
 </style>
 </head>
 <body>
 <header><button id="back" hidden>‹ Back</button><h1 id="title">ST4 flashcards</h1><button id="undo" hidden>Undo</button></header>
 <main>
-<div class="hero" id="boot"><b id="bt">Loading the cards…</b><div class="bar" style="height:8px;margin:12px 0"><i id="bb" style="width:2%"></i></div><p class="small muted" id="bm" style="margin:0">About 2 MB the first time. After that it opens straight away, with or without signal.</p><button class="btn pri" id="br" style="margin-top:12px" hidden>Try again</button></div>
+<div class="hero" id="boot"><b id="bt">Loading the cards…</b><div class="bar" style="height:8px;margin:12px 0"><i id="bb" style="width:2%"></i></div><p class="small muted" id="bm" style="margin:0">About 4 MB the first time, drawings included. After that it opens straight away, with or without signal.</p><button class="btn pri" id="br" style="margin-top:12px" hidden>Try again</button></div>
 
 <section class="view" id="v-home" hidden>
  <div class="hero">
@@ -150,7 +169,7 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
    <div class="stat"><b id="s-seen">0</b><span id="s-seen-l">cards seen</span></div>
    <div class="stat"><b id="s-streak">0</b><span>day streak</span></div>
   </div>
-  <div class="row"><button class="btn pri" id="go-all">Study due + new</button><button class="btn" id="go-starred">Starred</button><button class="btn" id="go-cram">Cram: random 30</button></div>
+  <div class="row"><button class="btn pri" id="go-all">Study due + new</button><button class="btn" id="go-starred">Starred</button><button class="btn" id="go-cram">Cram: random 30</button><button class="btn" id="go-pic">Label the picture</button></div>
   <div class="chips" id="tagchips"></div>
  </div>
  <div id="groups"></div>
@@ -193,12 +212,13 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
 <div class="grades" id="grades" hidden><div class="in" id="gin"></div></div>
 <nav class="tabs" id="tabs" hidden><button data-v="home" class="on"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></b>Decks</button><button data-v="search"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></b>Search</button><button data-v="stats"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></b>Progress</button></nav>
 <div class="toast" id="toast"></div>
+<div id="zoom" hidden><button class="btn" id="zx">Close</button><div class="zs" id="zs"></div></div>
 <script>
 function runApp(DECK){
 'use strict';
 var D=DECK,P=D.pages,C=D.cards; // card: [id,pageIdx,sec,anchor,q,a,src,tag]
 var GROUPS=[['cardiac','Cardiac'],['thoracic','Thoracic'],['congenital','Congenital'],['cards','Cheat sheets'],['emerg','Emergencies'],['calc','Calculators and scores'],['ref','Syllabus, handbook and guideline check']];
-var TAGS=['number','decision','technique','anatomy','physiology','classification','trial','guideline','complication','drug','viva'];
+var TAGS=['number','decision','technique','anatomy','physiology','classification','trial','guideline','complication','drug','viva','picture'];
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 var KEY='st4cards-v1',S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
@@ -222,6 +242,18 @@ function md(t){var lines=esc(t).split('\n'),out='',inl=false;
 var XP={thoracic:'t',cardiac:'c',congenital:'g','cheat sheet':'k','cheat sheets':'k',emergencies:'em'};
 var SL={},NP={t:'Thoracic',c:'Cardiac',g:'Congenital',k:'Cheat sheet',em:'Emergencies'};P.forEach(function(p){SL[p.s]=1;var m=p.s.match(/^(t|c|g|k|em)(\d+)$/);p.n=m?NP[m[1]]+' '+(m[1]==='k'?({25:28,26:29,27:31,28:32,29:33}[m[2]]||m[2]):m[2]):''});
 function xl(h){return h.replace(/\b(Thoracic|Cardiac|Congenital|Cheat sheets?|Emergencies) (\d{1,2})\b(?![.,]\d)/g,function(m,w,n){var sl=XP[w.toLowerCase()]+n;return SL[sl]?'<a href="../st4/#'+sl+'" target="_blank" rel="noopener">'+m+'</a>':m})}
+var FG=null,fgErr=false;
+function loadFigs(){fgErr=false;fetch('figs.json?v=/*VER*/').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs()}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
+function fig(i,hide,cap){var f=FG.f[i],d=document.createElement('figure');d.className='fg';d.innerHTML=f[0]+(cap?'<figcaption>'+esc(f[1])+'</figcaption>':'');
+ if(hide){var px=null,py=-99;[].slice.call(d.querySelectorAll('text')).forEach(function(t,k){if(k===0&&t.classList.contains('f-h')&&(+t.getAttribute('y')||99)<=32)return;if(/^[0-9]{1,2}$/.test(t.textContent.trim()))return;var x=t.getAttribute('x'),y=+t.getAttribute('y')||0;if(x===px&&y-py>0&&y-py<20){py=y;t.textContent='';return}px=x;py=y;t.textContent='?';t.removeAttribute('textLength');t.removeAttribute('textlength');t.classList.add('qm')})}
+ d.onclick=function(e){e.stopPropagation();var s=d.querySelector('svg').cloneNode(true);$('#zs').innerHTML='';$('#zs').appendChild(s);$('#zoom').hidden=false};return d}
+function figs(){var qf=$('#qf'),af=$('#af');if(!cur||!af)return;qf.innerHTML='';af.innerHTML='';var pic=cur[7]==='picture',L=FG?(FG.s[cur[3]]||[]):[];
+ if(!FG){if(pic||cur[8]>=0){var w=pic?qf:af;w.innerHTML='<p class="small muted">'+(fgErr?'The drawings did not load. ':'Loading the drawing…')+'</p>';if(fgErr){var b=document.createElement('button');b.className='btn';b.textContent='Try again';b.onclick=function(e){e.stopPropagation();loadFigs();figs()};w.appendChild(b)}}return}
+ if(pic){if(!shown)qf.appendChild(fig(cur[8],true,false));else af.appendChild(fig(cur[8],false,false))}
+ else if(cur[8]>=0)af.appendChild(fig(cur[8],false,true));
+ var rest=pic?[]:L.filter(function(i){return i!==cur[8]});
+ if(rest.length){var m=document.createElement('button');m.className='btn more';m.textContent=(cur[8]>=0?'More drawings':'Drawings')+' from this section ('+rest.length+')';m.onclick=function(e){e.stopPropagation();rest.forEach(function(i){af.insertBefore(fig(i,false,true),m)});m.remove()};af.appendChild(m)}}
+$('#zx').onclick=$('#zoom').onclick=function(){$('#zoom').hidden=true};
 function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},1800)}
 function ivl(d){if(d<1)return '<10 min';if(d<31)return d+' d';if(d<365)return Math.round(d/30.4)+' mo';return (d/365).toFixed(1)+' y'}
 function next(s,g){s=s?JSON.parse(JSON.stringify(s)):{r:0,i:0,e:2.5,l:0};var i;
@@ -272,6 +304,7 @@ function renderTagChips(el,cb){var h='<span class="small muted" style="align-sel
 function streak(){var t=today(),n=0;if(!(S.days[t]&&S.days[t].r))t--;while(S.days[t]&&S.days[t].r){n++;t--}return n}
 $('#go-all').onclick=function(){start(function(){return true},'normal','All topics','')};
 $('#go-starred').onclick=function(){start(function(c){return S.star[c[0]]},'cram','Starred','')};
+$('#go-pic').onclick=function(){start(function(c){return c[7]==='picture'},'cram','Label the picture','')};
 $('#go-cram').onclick=function(){start(function(){return true},'cram30','Cram: random 30','')};
 var Q=[],pos=0,total=0,cur=null,shown=false,mode='normal',sessDone=0;
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -290,17 +323,17 @@ function render(){cur=Q[pos];shown=false;
  $('#prog').style.width=(100*sessDone/Math.max(total,1))+'%';
  var s=S.c[cur[0]];
  $('#meta').innerHTML='<span class="where"><b>'+esc(p.t)+'</b> › '+esc(cur[2])+'</span><span class="pill">'+esc(cur[7])+'</span><span>'+(s?'review':'new')+'</span><span>'+(Q.length-pos)+' left</span>'+(mode==='cram'||mode==='cram30'?'<span class="pill">practice, not scheduled</span>':'');
- $('#q').textContent=cur[4];$('#ans').hidden=true;$('#hint').hidden=false;
- $('#ans').innerHTML=md(cur[5])+'<div class="src">Source: '+xl(esc(cur[6]))+'<br><a href="../st4/#'+encodeURIComponent(p.s)+(cur[3]?'/'+encodeURIComponent(cur[3]):'')+'" target="_blank" rel="noopener">Open this section in the notes ↗</a></div>';
+ $('#q').innerHTML=esc(cur[4])+'<div id="qf"></div>';$('#ans').hidden=true;$('#hint').hidden=false;
+ $('#ans').innerHTML=(cur[7]==='picture'?'<div id="af"></div>'+md(cur[5]):md(cur[5])+'<div id="af"></div>')+'<div class="src">Source: '+xl(esc(cur[6]))+'<br><a href="../st4/#'+encodeURIComponent(p.s)+(cur[3]?'/'+encodeURIComponent(cur[3]):'')+'" target="_blank" rel="noopener">Open this section in the notes ↗</a></div>';
  $('#star').classList.toggle('on',!!S.star[cur[0]]);$('#star').textContent=S.star[cur[0]]?'★':'☆';
- grades();window.scrollTo(0,0)}
+ figs();grades();window.scrollTo(0,0)}
 function grades(){var gin=$('#gin');
  if(!shown){gin.className='in one';gin.innerHTML='<button class="gb reveal" id="rv">Show answer</button>';$('#rv').onclick=reveal;return}
  gin.className='in';var s=S.c[cur[0]],L=['Again','Hard','Good','Easy'],h='';
  for(var g=0;g<4;g++){var n=next(s,g);h+='<button class="gb g'+g+'" data-g="'+g+'">'+L[g]+'<small>'+(mode==='normal'||mode==='page'?ivl(n.i):'&nbsp;')+'</small></button>'}
  gin.innerHTML=h;$$('#gin [data-g]').forEach(function(b){b.onclick=function(){grade(+b.dataset.g)}})}
-function reveal(){if(!cur||shown)return;shown=true;$('#ans').hidden=false;$('#hint').hidden=true;grades()}
-$('#card').onclick=function(e){if(e.target.closest('a,.star'))return;reveal()};
+function reveal(){if(!cur||shown)return;shown=true;$('#ans').hidden=false;$('#hint').hidden=true;figs();grades()}
+$('#card').onclick=function(e){if(e.target.closest('a,.star,.fg,button'))return;reveal()};
 $('#star').onclick=function(){if(!cur)return;if(S.star[cur[0]])delete S.star[cur[0]];else S.star[cur[0]]=1;save();$('#star').classList.toggle('on',!!S.star[cur[0]]);$('#star').textContent=S.star[cur[0]]?'★':'☆';toast(S.star[cur[0]]?'Starred':'Unstarred')};
 function grade(g){if(!cur||!shown)return;var id=cur[0],prev=S.c[id]?JSON.parse(JSON.stringify(S.c[id])):null,dr=dayRec();
  undoStack.push({id:id,prev:prev,pos:pos,Q:Q.slice(),n:dr.n,r:dr.r,done:sessDone,total:total});if(undoStack.length>30)undoStack.shift();
@@ -345,7 +378,7 @@ $('#exp').onclick=function(){var b=new Blob([JSON.stringify({app:'st4cards',v:1,
 $('#imp').onclick=function(){$('#impf').click()};
 $('#impf').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||j.app!=='st4cards'||!j.data)throw 0;S=j.data;save();load();renderStats();toast('Progress restored')}catch(e){toast('That file is not an ST4 flashcards backup')}};r.readAsText(f)};
 $('#reset').onclick=function(){if(confirm('Reset all flashcard progress on this device?')){try{localStorage.removeItem(KEY)}catch(e){}load();save();undoStack=[];renderStats();toast('Progress reset')}};
-show('home',false);
+show('home',false);loadFigs();
 var off=$('#offl');
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(){off.textContent='Saved on this device: works offline.'}).catch(function(){off.textContent='Could not save for offline use in this browser.'})}
 else off.textContent='This browser cannot save the app for offline use. Open it in Safari.';
