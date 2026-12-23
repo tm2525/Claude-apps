@@ -481,5 +481,61 @@
   "sec": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas 53-chapter build worked case (arithmetic rechecked)",
   "tag": "viva"
+ },
+ {
+  "q": "By peak VO2 band in Brunelli 2009, how did complications compare in the lowest and highest groups?",
+  "a": "Below 12 against over 20 mL/kg/min:\n- Cardiopulmonary: **33% v 7%**\n- Pulmonary: **27% v 3.5%**\n- Cardiac: **17% v 3.5%**\n- Mortality 13% in the under-12 band on the course chart",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "Brunelli, Chest 2009 (abstract only); bands read from ST4 course slide 14",
+  "tag": "number"
+ },
+ {
+  "q": "Stair climbing before lung resection: how do you reconcile the 12 m and 22 m thresholds?",
+  "a": "Both, from the same paper (Brunelli 2008):\n- **Under 12 m** (4 flights): high risk; go to CPET\n- **Over 22 m**: low risk; guidelines use it as the level above which formal CPET is not needed",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "Brunelli, Ann Thorac Surg 2008 (abstract); ST4 course slide 13",
+  "tag": "viva"
+ },
+ {
+  "q": "What viva line would you give on Thoracoscore?",
+  "a": "\"Thoracoscore is what **NICE names**, but in UK series it **overestimates death and discriminates poorly**, so I use it to **open the consent discussion, not to decide**.\"",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 9 and notes; Bradley 2012, Sharkey 2015 (abstracts)",
+  "tag": "viva"
+ },
+ {
+  "q": "How is the incremental shuttle walk done, and what does a distance over 400 m actually tell you?",
+  "a": "- **10 m** course, pace rises each minute to an audio signal, **12 levels**; stops when the patient cannot keep pace\n- Over 400 m: all 55 patients had VO2 peak **15 mL/kg/min or more** (r=0.67)\n- Win did not measure complications",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "Win, Thorax (abstract); ST4 course slide 13",
+  "tag": "technique"
+ },
+ {
+  "q": "How did the 6-minute walk perform when predicted function was very poor (Wesolowski 2020)?",
+  "a": "- ppo under 40%: **400 m or more** still gave fewer complications (**OR 0.33**)\n- **Distance-saturation product** 350 m% or more: OR 0.47 with ppo under 60%, 0.25 under 40%\n- 947 single lobectomies; 6MWT in 555",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "Wesolowski, ICVTS 2020 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "A central tumour completely blocks the right upper lobe. How does this change the ppo calculation for right upper lobectomy?",
+  "a": "- The 3 segments **contribute nothing already**\n- Lobectomy removes **0 of the 16 unobstructed** segments\n- Predicted function does **not fall**\n- This is the functional segment count in **NICE 1.4.11**",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 11; NICE NG122",
+  "tag": "viva"
+ },
+ {
+  "q": "Which Thoracoscore categories raise the score for ASA, performance status, dyspnoea and comorbidity?",
+  "a": "Cut-offs as taught:\n- ASA: I-II or **III-V**\n- Performance status: ECOG 0-2 or **3-4**\n- Dyspnoea: MRC 0-2 or **3-5**\n- Comorbidities: 0, 1-2, **3 or more**\n- Age: under 55, 55-64, **65 or over**",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 9 (not checked against Falcoz 2007)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which risk calculators besides Thoracoscore did the ST4 course show, and what does NICE ask of a risk score?",
+  "a": "- **STS pulmonary resection** calculator, **ACS NSQIP**, **Eurolung2** mortality chart\n- NICE 1.4.1: a global risk score \"such as Thoracoscore\", and the patient knows the risk **before consenting**",
+  "sec": "ST4 MDT course: fitness assessment, points new to these notes",
+  "src": "ST4 MDT course slide 9; NICE NG122 1.4.1 [2011]",
+  "tag": "decision"
  }
 ]

@@ -1202,5 +1202,173 @@
   "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked; TSRA ch. 85",
   "tag": "complication"
+ },
+ {
+  "q": "Compare minithoracotomy and thoracoscopic placement of an epicardial LV lead: position, access and lead type.",
+  "a": "- **Minithoracotomy (Fang)**: supine, left chest raised 30 to 40°; about 8 cm mid-axillary, 4th space; **suture-on** steroid-eluting lead\n- **Thoracoscopic (Kim)**: right lateral decubitus; 15 mm camera port 6th space, two 5 mm ports 4th space; **screw-in** lead\n- Both: double-lumen tube, pericardium opened in front of the phrenic nerve",
+  "sec": "Surgical epicardial LV lead for CRT: technique",
+  "src": "Fang, Kardiol Pol 2015; Kim, J Cardiovasc Dev Dis 2022 (small series)",
+  "tag": "technique"
+ },
+ {
+  "q": "During thoracoscopic LV lead placement the lung is stuck down. What is the fallback, and how often was it needed?",
+  "a": "- **3 to 4 cm minithoracotomy in the 4th space**\n- Needed in **5 of 13** patients (Kim)\n- Chest drain out at about 3 days; discharge at about 9 days",
+  "sec": "Surgical epicardial LV lead for CRT: technique",
+  "src": "Kim, J Cardiovasc Dev Dis 2022 (13 patients)",
+  "tag": "technique"
+ },
+ {
+  "q": "What were the results of minithoracotomy epicardial LV leads in Fang's series?",
+  "a": "- 4 patients, about 45 months\n- Skin to skin **51 minutes**; no perioperative complications\n- Threshold stable at 0.9 to 1.0 V\n- LVEF **28% to 45%**\n- Median stay 15 days",
+  "sec": "Surgical epicardial LV lead for CRT: technique",
+  "src": "Fang, Kardiol Pol 2015 (4 patients)",
+  "tag": "number"
+ },
+ {
+  "q": "When do you test the threshold of a screw-in epicardial lead, and what are the late problems of epicardial leads?",
+  "a": "- Wait **15 minutes** before testing (TSRA)\n- Removal can cause **bleeding and tamponade**\n- Abandoned epicardial leads are a reason not to scan a non-MR-conditional system\n- Purulence around intrathoracic leads: **remove them** (HRS 2017, I, C-EO)",
+  "sec": "Surgical epicardial LV lead for CRT: technique",
+  "src": "TSRA Review ch. 85; ESC 2021; HRS 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What must be true before a primary prevention ICD in ischaemic heart failure (ESC 2026)?",
+  "a": "- NYHA **II to III**\n- LVEF **≤35%** after **at least 3 months** of optimal therapy\n- **No infarct in the last 40 days**\n- Expected survival over 1 year\n- Class I, level B1",
+  "sec": "ESC 2026 heart failure guideline, part 1: defibrillators, resynchronisation, revascularisation and valves (class and level)",
+  "src": "ESC 2026 HF guideline (slide set; confirmed vs full text 24 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What new CRT-related recommendations appear in ESC 2026?",
+  "a": "- Review the **proportion of RV pacing** in a device patient with new or worsening HFrEF: IIa C\n- LBBB, QRS ≥150 ms, LVEF ≤35%: start drugs and plan CRT together, rechecking LVEF before implant: **IIb C**\n- Permanent AF, severe symptoms, poor rate control, ≥1 HF admission: AV node ablation with CRT: IIa B1",
+  "sec": "ESC 2026 heart failure guideline, part 1: defibrillators, resynchronisation, revascularisation and valves (class and level)",
+  "src": "ESC 2026 HF guideline (slide set; confirmed vs full text 24 Nov 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which patients are excluded from the class I recommendation for mitral TEER in ESC 2026, and what may they be offered?",
+  "a": "- **Stage D** heart failure\n- Coronary disease needing revascularisation\n- Hypertrophic, restrictive or infiltrative cardiomyopathy\n- Also: severe RV dysfunction, severe aortic or tricuspid disease\n- Criteria not met, LVAD and transplant excluded: TEER may be considered for symptoms (**IIb C**)",
+  "sec": "ESC 2026 heart failure guideline, part 1: defibrillators, resynchronisation, revascularisation and valves (class and level)",
+  "src": "ESC 2026 HF guideline (slide set; confirmed vs full text 24 Nov 2026)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ESC 2026 say about surgery for mitral regurgitation in heart failure?",
+  "a": "- No graded surgical MR or TR recommendation\n- Secondary MR outside TEER criteria, no advanced HF: **surgery, TEER or medical therapy by Heart Team**\n- **Primary MR with HF**: surgical repair preferred; TEER should be considered at high surgical risk\n- For classes use ESC/EACTS 2025",
+  "sec": "ESC 2026 heart failure guideline, part 1: defibrillators, resynchronisation, revascularisation and valves (class and level)",
+  "src": "ESC 2026 HF guideline (slide set; confirmed vs full text 24 Nov 2026); Figure 20",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: summarise the surgical and device thresholds in the ESC 2026 heart failure guideline.",
+  "a": "- Thresholds unchanged at **LVEF ≤35%**, though reduced EF is now <50%\n- CABG preferred for survival: **IIa**\n- TEER for severe secondary MR meeting COAPT-like criteria: **class I**\n- ICD: class I ischaemic, IIa non-ischaemic\n- CRT: class I only for LBBB with QRS ≥150 ms",
+  "sec": "ESC 2026 heart failure guideline, part 1: defibrillators, resynchronisation, revascularisation and valves (class and level)",
+  "src": "ESC 2026 HF guideline (slide set; confirmed vs full text 24 Nov 2026)",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is a primary prevention ICD only IIa in non-ischaemic cardiomyopathy, and what refines the risk (ESC 2026)?",
+  "a": "- Non-ischaemic patients **gain less**, though a meta-analysis still shows a survival benefit\n- Benefit falls with age and comorbidity (competing non-sudden death)\n- **Scar burden on CMR and genotype** help stratify risk\n- Arrhythmic sudden death was 30 to 60% of deaths in early trials",
+  "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 6.2",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the entry criteria and result of BUDAPEST-CRT Upgrade?",
+  "a": "- 360 patients; RV pacing **≥20%**, paced QRS **≥150 ms**\n- Upgrade to CRT-D cut death and admission: **HR 0.27**, P under 0.001\n- Background: RV-pacing-induced heart failure in 5.9 to 39%, by definition used",
+  "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 6.2",
+  "tag": "trial"
+ },
+ {
+  "q": "How should ICDs and CRT devices be programmed and followed up (ESC 2026)?",
+  "a": "- ICD: **high rate cut-offs and long detection intervals** cut inappropriate therapy\n- CRT: optimise AV intervals and LV vectors\n- In AF: check **effective biventricular pacing**, without fusion or pseudofusion\n- Watch RV pacing burden and QRS for upgrade to CRT-D",
+  "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 6.2",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the place of conduction system pacing in heart failure (ESC 2026)?",
+  "a": "- His bundle or left bundle branch area pacing\n- **No recommendation**: no RCT with patient-centred outcomes in HFrEF\n- Left bundle branch area pacing may be an alternative when **CRT implant is difficult**\n- The surgical epicardial LV lead is the other fallback (ST4 notes)",
+  "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 6.2",
+  "tag": "decision"
+ },
+ {
+  "q": "What did RELIEVE-HF and REDUCE LAP-HF II show about interatrial shunts?",
+  "a": "- **RELIEVE-HF**: 508 patients, sham-controlled, neutral at 2 years; fewer events in reduced EF, **more in HFpEF**\n- **REDUCE LAP-HF II**: LVEF ≥40%, no better than sham\n- ESC 2026: no recommendation",
+  "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 6.2",
+  "tag": "trial"
+ },
+ {
+  "q": "What did MADIT-CRT and REVERSE add to the evidence for CRT, and in whom is early implant best?",
+  "a": "- **MADIT-CRT**: 1820 patients, NYHA I to II; death or HF events down 34% against ICD\n- **REVERSE**: 5-year annual mortality 2.9% with CRT on\n- Implant early in LVEF ≤35%, LBBB, QRS ≥150 ms, ideally before an admission\n- No RCT of timing",
+  "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 6.2",
+  "tag": "trial"
+ },
+ {
+  "q": "Which patients should be managed locally rather than referred to an advanced heart failure centre (ESC 2026 Figure 16)?",
+  "a": "- Very limited life expectancy\n- Conditions impairing follow-up or prognosis after transplant or LVAD: **cancer, dementia, end-stage irreversible organ failure, frailty**, psychiatric or psychosocial problems\n- NYHA II without high-risk features\n- NYHA III or IV despite therapy: **refer or discuss**",
+  "sec": "ESC 2026 heart failure guideline, part 3 (full text): advanced heart failure, referral, INTERMACS and end-of-life care",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 8, Figure 16",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: define advanced heart failure and say how you would screen and refer (ESC 2026).",
+  "a": "- All four: **NYHA III to IV, severe dysfunction, events in the last year, poor exercise capacity**, despite full therapy\n- Screen: rule of three or I NEED HELP\n- Refer early (I A)\n- CPET and right heart catheter\n- INTERMACS 1 to 2: temporary support first; 2 to 4: LVAD or listing\n- Palliative care runs alongside",
+  "sec": "ESC 2026 heart failure guideline, part 3 (full text): advanced heart failure, referral, INTERMACS and end-of-life care",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), section 8",
+  "tag": "viva"
+ },
+ {
+  "q": "Who should receive palliative care in advanced heart failure, and what do the trials show (ESC 2026)?",
+  "a": "- Patients with **contraindications to MCS or transplant**, and alongside advanced therapy\n- Trials: better symptoms, depression, function and quality of life\n- They do **not** show who benefits most from specialist referral\n- Plan covers place of death and resuscitation; document, review, share",
+  "sec": "ESC 2026 heart failure guideline, part 3 (full text): advanced heart failure, referral, INTERMACS and end-of-life care",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), sections 8.2.4 and 11.6.2",
+  "tag": "decision"
+ },
+ {
+  "q": "What follow-up does a stage D heart failure patient need, and who provides it (ESC 2026)?",
+  "a": "- Every **3 to 6 months**\n- Clinical exam, ECG, echo, laboratory tests, device checks\n- By the HF team, advanced HF centre, GP and palliative care",
+  "sec": "ESC 2026 heart failure guideline, part 3 (full text): advanced heart failure, referral, INTERMACS and end-of-life care",
+  "src": "ESC 2026 HF guideline full text (Køber, Adamo), Figure 22",
+  "tag": "guideline"
+ },
+ {
+  "q": "What drug sequence precedes septal reduction in obstructive HCM, and what is the indication for the procedure?",
+  "a": "- Non-vasodilating **beta-blocker** (or verapamil or diltiazem), then **disopyramide or mavacamten**\n- Septal reduction: NYHA III to IV with gradient **≥50 mmHg** despite maximal drugs (class I per the Atlas)\n- Recurrent exertional syncope: **IIa C** in ESC 2023, not class I",
+  "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; syncope class corrected to ESC 2023",
+  "tag": "drug"
+ },
+ {
+  "q": "What causes outflow obstruction in HCM, how common is it, and which way does the MR jet go?",
+  "a": "- About **70%** develop dynamic obstruction\n- Basal septal hypertrophy plus **systolic anterior motion** of an elongated anterior mitral leaflet\n- MR jet is directed **posteriorly**\n- ≥30 mmHg defines obstruction; ≥50 mmHg is haemodynamically important",
+  "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "physiology"
+ },
+ {
+  "q": "Who suits alcohol septal ablation rather than myectomy, and what are its drawbacks?",
+  "a": "- Older or high-risk, **no other surgical indication**, suitable septal artery\n- Ethanol into the **first septal perforator**\n- AV block **7 to 20%** (ESC 2023; the Atlas draft gave complete block in 10 to 15%)\n- More residual gradient than myectomy",
+  "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; AV block rate from ESC 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "How long do you observe AV block after valve surgery before a permanent pacemaker?",
+  "a": "- **At least 5 days** (ESC 2021, I C); 3 to 7 days is usual practice\n- The Atlas draft says 5 to 7 days\n- Earlier if clearly **irreversible**, for example after extensive root debridement",
+  "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
+  "src": "ESC 2021 pacing guideline; FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What genes and wall thickness define HCM, and what does the fifth position of the pacing code mean?",
+  "a": "- Autosomal dominant, sarcomeric: **MYH7, MYBPC3**\n- Unexplained wall thickness **≥15 mm**; **≥13 mm** in first-degree relatives\n- Pacing code position V: **multisite pacing**",
+  "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
+  "src": "15 mm: TSRA Review ch. 48; the rest FRCS Atlas draft, not checked",
+  "tag": "classification"
  }
 ]

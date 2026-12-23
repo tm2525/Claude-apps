@@ -390,5 +390,12 @@
   "sec": "Course pack corrections, 18 November 2026",
   "src": "Course pack",
   "tag": "viva"
+ },
+ {
+  "q": "What size of chest drain do you start with in pleural infection, and what do you check before intrapleural therapy (course pack)?",
+  "a": "- **Small bore, 14 Fr or less**\n- Reassess drain **position and patency**, and the residual collection\n- tPA and DNase: only when drainage has stopped and a collection remains, after reviewing **bleeding risk**",
+  "sec": "Course pack corrections, 18 November 2026",
+  "src": "Course pack (BTS pleural disease; BTS 2023 not reopened)",
+  "tag": "technique"
  }
 ]

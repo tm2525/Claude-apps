@@ -866,5 +866,33 @@
   "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
   "src": "Sato JTCVS 2014 abstract",
   "tag": "number"
+ },
+ {
+  "q": "Why does a pulmonary arteriovenous malformation endanger the brain, and how often?",
+  "a": "- Blood **skips the capillaries**: not oxygenated, not filtered\n- Clot and bacteria reach the body\n- Stroke, brain abscess or heart attack from paradoxical embolism in **more than 1 in 4**",
+  "sec": "Pulmonary arteriovenous malformations",
+  "src": "BTS clinical statement 2017 (expert statement, not graded)",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which pulmonary arteriovenous malformations should be embolised, and is there a 3 mm rule?",
+  "a": "- Consider **every one visible on imaging**, even without symptoms\n- **No \"3 mm rule\"**: feeders of 1 to 3 mm accounted for 14 of 65 UK abscess cases\n- Major complications about **1%**",
+  "sec": "Pulmonary arteriovenous malformations",
+  "src": "BTS clinical statement 2017; Pulm Circ 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "When is surgery used for a pulmonary arteriovenous malformation, and what are the UK results?",
+  "a": "- It **cannot be embolised**, or neurological events continue with localised disease\n- UK series: **24 of 714 (3%)** had elective resection\n- Nearly half had a wedge or segmentectomy\n- **No deaths**; median stay 4 days",
+  "sec": "Pulmonary arteriovenous malformations",
+  "src": "BTS clinical statement 2017; Pulm Circ 2025;15:e70037",
+  "tag": "decision"
+ },
+ {
+  "q": "What lifelong advice does someone with a pulmonary arteriovenous malformation need, treated or not?",
+  "a": "- **Antibiotics** before dental, endoscopic and surgical procedures (co-amoxiclav)\n- Treat **iron deficiency**, even with normal haemoglobin; no routine venesection\n- Warn about **scuba diving**\n- Treat before pregnancy if possible; haemoptysis in pregnancy means admission",
+  "sec": "Pulmonary arteriovenous malformations",
+  "src": "BTS clinical statement 2017 (expert statement, not graded)",
+  "tag": "guideline"
  }
 ]

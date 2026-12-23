@@ -831,5 +831,26 @@
   "sec": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
   "src": "TSRA Clinical Scenarios ch. 84",
   "tag": "technique"
+ },
+ {
+  "q": "Which conduit is used for coronary bypass in a child with Kawasaki disease, and why?",
+  "a": "- **Internal thoracic artery**: grows with the child and stays open\n- Patency at about 20 years: internal thoracic artery **87%**, vein **44%**\n- Avoid vein unless there is no choice",
+  "sec": "Kawasaki disease: coronary bypass in children",
+  "src": "Kitamura, Circulation 2009 (abstract only); Braz J Cardiovasc Surg 2020 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the 25-year results of coronary bypass for Kawasaki disease in children?",
+  "a": "- 114 patients aged 1 to 19 (median 10); median follow-up 19 years\n- **No** operative or hospital deaths\n- Alive at 25 years: **95%**\n- Free of cardiac events: **67% at 20**, **60% at 25** years, so follow for life",
+  "sec": "Kawasaki disease: coronary bypass in children",
+  "src": "Kitamura, Circulation 2009 (abstract only)",
+  "tag": "number"
+ },
+ {
+  "q": "Why does Kawasaki disease cause ischaemia, how are aneurysms graded, and when do you operate?",
+  "a": "- Large aneurysms **clot inside and scar down at each end**\n- AHA Z-score: medium ≥5, **large (giant) ≥10**\n- No agreed threshold; the case is **ischaemia with a severe narrowing**\n- A small child can often wait for bigger vessels if the heart is protected",
+  "sec": "Kawasaki disease: coronary bypass in children",
+  "src": "AHA 2024 (ACC summary only); reviews read as abstracts, 2020",
+  "tag": "decision"
  }
 ]

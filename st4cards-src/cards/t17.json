@@ -1146,5 +1146,103 @@
   "sec": "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds",
   "src": "TSRA ch. 22; FRCS Atlas draft",
   "tag": "number"
+ },
+ {
+  "q": "How well do VATS debridement and repeated open debridement work for post-pneumonectomy empyema?",
+  "a": "- **VATS** (Gossot, 11 patients): success **8/11**, no deaths, stay 18.8 days\n- **Repeated open** (Schneiter): mean of 3.5 interventions; multicentre success **86.7%**, recurrence 13.3%",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Zahid, ICVTS 2011 (BET, full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the drawbacks of drain and chemical irrigation alone, and of a Clagett procedure, for post-pneumonectomy empyema?",
+  "a": "- **Drain and irrigation** (Kacprzak, 76): success 31%, 30-day mortality **17.1%**, 35 needed further procedures\n- **Clagett** (Zaheer, 84): success 81%, but complications **55%** and operative mortality 7.1%",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Zahid, ICVTS 2011 (BET, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "When would you consider autologous blood pleurodesis for a pneumothorax with a persistent leak?",
+  "a": "- Surgery is **unsuitable**\n- Talc has **failed or cannot be used** (including ARDS)\n- **Quick resolution** is needed\n- Success 91.7% for pneumothorax (n = 109)\n- BTS 2023 and ERS/ESTS: blood patch in secondary pneumothorax, 1 to 2 mL/kg",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Blood pleurodesis BET (abstract only, citation incomplete); Thoracic 11",
+  "tag": "decision"
+ },
+ {
+  "q": "What controlled evidence supports blood pleurodesis after lung resection and in ARDS?",
+  "a": "- One **randomised trial**: shorter stay after resection (P<0.001)\n- **ARDS** with pneumothorax, controlled study: mortality OR **0.6**; quicker leak closure, weaning and ICU discharge (each P<0.01)\n- Simple drainage takes a mean of 3 to 6.3 days",
+  "sec": "Best evidence topics: post-pneumonectomy empyema and blood pleurodesis for persistent air leak",
+  "src": "Blood pleurodesis BET (abstract only, citation incomplete)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the usual operation for a pulmonary hydatid cyst, and which alternatives are rarely used?",
+  "a": "- **Cystotomy, closure of the bronchial openings and capitonnage**; keep lung\n- Enucleation (Ugon): only under **5 cm**, rarely done\n- Pericystectomy: abandoned because of **air leak and fistula**\n- PAIR: **not recommended** for lung cysts, unlike the liver",
+  "sec": "Hydatid disease of the lung",
+  "src": "Aydın, Eurasian J Med 2025 (single-centre review, not a guideline)",
+  "tag": "technique"
+ },
+ {
+  "q": "When is lobectomy justified for pulmonary hydatid disease?",
+  "a": "- Cyst fills **more than half the lobe**\n- Several cysts in one lobe\n- Lung destroyed, or infected and not settling\n- Severe bleeding\n- Cancer or aspergilloma cannot be excluded",
+  "sec": "Hydatid disease of the lung",
+  "src": "Aydın, Eurasian J Med 2025 (single-centre review, not a guideline)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is albendazole used around surgery for a lung hydatid cyst?",
+  "a": "- **Before**: advised against for an intact lung cyst; it can weaken the wall and cause rupture, asphyxia or anaphylaxis (older teaching gave a short course)\n- **After**: **10 to 15 mg/kg/day** in divided doses with a fatty meal, for at least **3 to 6 months**\n- Check liver enzymes and blood count weekly, then monthly",
+  "sec": "Hydatid disease of the lung",
+  "src": "Aydın, Eurasian J Med 2025 (single-centre review, not a guideline)",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you handle bilateral pulmonary hydatid cysts?",
+  "a": "- Both lungs are involved in **14%**\n- **Two stages, 2 to 4 weeks apart**\n- Do the **intact, larger or more central** cyst first",
+  "sec": "Hydatid disease of the lung",
+  "src": "Aydın, Eurasian J Med 2025 (single-centre review, not a guideline)",
+  "tag": "decision"
+ },
+ {
+  "q": "How is pulmonary actinomycosis diagnosed, and how good is culture?",
+  "a": "- By **tissue**: branching filaments or **sulphur granules**\n- Culture grew in only **1 of 26**\n- CT: consolidation 93%, central low density 62%\n- Haemoptysis 59%, massive in 13%",
+  "sec": "Actinomycosis and nocardiosis: the two that mimic lung cancer",
+  "src": "BMC Infect Dis 2014;14:10 (68-case cohort)",
+  "tag": "classification"
+ },
+ {
+  "q": "When do you operate for pulmonary actinomycosis, and what are the results of drugs alone?",
+  "a": "- Cancer cannot be excluded\n- Uncontrolled **haemoptysis** (7 of 8 embolised still came to surgery)\n- Drugs fail; no response at **1 month** predicts this\n- Abscess or empyema to drain\n- Antibiotics alone cured **85%** (median 5.3 months by mouth)\n- Surgery then antibiotics cured 14 of 15",
+  "sec": "Actinomycosis and nocardiosis: the two that mimic lung cancer",
+  "src": "BMC Infect Dis 2014;14:10 (68-case cohort)",
+  "tag": "decision"
+ },
+ {
+  "q": "A transplant patient has pulmonary nocardiosis. What must you image, and how do you treat it?",
+  "a": "- **Brain imaging in everyone**: 43% of transplant patients with brain disease had no neurological symptoms\n- **Co-trimoxazole**; 2 to 3 drugs if life-threatening or in the brain\n- Do not pair linezolid with amikacin\n- About **6 months** for lung, **12 months** for brain\n- Tell the laboratory: cultures need 14 to 21 days",
+  "sec": "Actinomycosis and nocardiosis: the two that mimic lung cancer",
+  "src": "Lafont, Infect Drug Resist 2020",
+  "tag": "drug"
+ },
+ {
+  "q": "Which three criteria must all be met to diagnose non-tuberculous mycobacterial lung disease?",
+  "a": "1. **Symptoms**\n2. **Imaging**: nodules or cavities on film, or bronchiectasis with small nodules on CT; other causes excluded\n3. **Microbiology**: same species in **two sputum cultures**, or one lavage, or a biopsy with the right histology and a culture",
+  "sec": "Non-tuberculous mycobacteria: the 2020 guideline and where surgery fits",
+  "src": "ATS/ERS/ESCMID/IDSA 2020 (executive summary and tables read)",
+  "tag": "classification"
+ },
+ {
+  "q": "When should resection be offered for non-tuberculous mycobacterial lung disease?",
+  "a": "As an **addition to drugs**, in selected patients after expert advice:\n- Drugs have failed\n- There is a **cavity**\n- The organism is **resistant**\n- Haemoptysis or severe bronchiectasis\n\nSurgeon experienced in mycobacterial disease. Conditional, very low certainty.",
+  "sec": "Non-tuberculous mycobacteria: the 2020 guideline and where surgery fits",
+  "src": "ATS/ERS/ESCMID/IDSA 2020 (surgery evidence section not reached)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is M. avium complex lung disease treated, nodular against cavitary, and for how long?",
+  "a": "- **Nodular**: azithromycin, ethambutol and a third drug, **three times a week**\n- **Cavitary or severe**: the same, **daily**, with early amikacin or streptomycin\n- Both for **12 months after cultures clear**\n- Conditional recommendations",
+  "sec": "Non-tuberculous mycobacteria: the 2020 guideline and where surgery fits",
+  "src": "ATS/ERS/ESCMID/IDSA 2020 (executive summary and tables read)",
+  "tag": "drug"
  }
 ]

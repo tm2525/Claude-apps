@@ -1377,5 +1377,47 @@
   "sec": "Hepatic and splanchnic physiology in low-output states: blood supply, synthetic function, drug handling and the gut",
   "src": "Patel et al., BJA Educ 2022; LITFL",
   "tag": "physiology"
+ },
+ {
+  "q": "Describe emergency resternotomy from the arrest call to the wires being out (STS 2017).",
+  "a": "- 2 to 3 staff gown and glove; compressions continue\n- Remove the dressing; all-in-one drape\n- Change to sterile compressions in **≤10 seconds**\n- Stop only when the kit is ready\n- Cut skin and all sutures down to the wires\n- Cut wires, **pull out with the heavy needle holder**: one cuts, one removes",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "The wires are out at an emergency resternotomy. What are the next steps (STS 2017)?",
+  "a": "- Suction blood and clot; insert the retractor and open\n- **Output returns**: wait for expert help\n- **No output**: identify grafts, then two-handed internal massage and internal defibrillation\n- Pericardium or fat closed over the heart: cut those sutures slowly",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "How is internal cardiac massage performed, and what are the targets and dangers (STS 2017)?",
+  "a": "- Clear clot, **identify grafts first**\n- Right hand round the apex to the back, palm up; left hand flat in front; straight fingers\n- **100 to 120/min**, systolic **>60 mmHg**\n- One-hand massage can rupture the RV; LIMA avulsion\n- After mitral surgery **do not lift the apex** (LV rupture)",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you go on bypass after an emergency resternotomy in arrest (STS 2017)?",
+  "a": "- Heparin **30,000 IU** to the patient early, plus **10,000 IU** in the reservoir; no ACT needed first\n- Aortic and right atrial cannulas may go in **without purse-strings**, held by assistants\n- Right atrial pressure is high: **connect the venous cannula to the circuit first** to limit blood loss",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "How common is infection after resternotomy in the ICU, and what is done about it (STS 2017)?",
+  "a": "- About **5%** of survivors\n- Full asepsis is feasible\n- Antiseptic washout and extra IV antibiotics: common but untested; reasonable, and indicated if asepsis was not full (IIa, B)",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "complication"
+ },
+ {
+  "q": "What training risk does the STS 2017 consensus flag, and which guideline applies on a mixed-specialty ward?",
+  "a": "- Moving from single shock plus CPR to **three stacked shocks** is a high-risk transition: train first, document competencies\n- Mixed wards where confusion is possible: use **AHA guidelines**\n- Define local location, kit and staffing for reopening",
+  "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "src": "Dunning et al., STS expert consensus 2017",
+  "tag": "decision"
  }
 ]

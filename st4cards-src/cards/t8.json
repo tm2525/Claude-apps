@@ -915,5 +915,236 @@
   "sec": "MDT course case 30: screen-detected cancer in usual interstitial pneumonia, lobectomy in ILD",
   "src": "NICE TA379, TA504, TA864 (guidance read)",
   "tag": "drug"
+ },
+ {
+  "q": "Course case 5: a screen-detected, PET-positive middle lobe lesion lies against the heart in a fit 58-year-old. How do you get tissue?",
+  "a": "- Percutaneous biopsy next to the heart is **hazardous**\n- **Navigational bronchoscopy**, or\n- **Diagnostic resection with frozen section**\n- She is fit for any resection (FEV1 97%, DLCO 96%, PS 1)",
+  "sec": "MDT course case 5: screen-detected middle lobe lesion with normal lung function",
+  "src": "ST4 course slides 62-74; reasoning is the notes' own",
+  "tag": "viva"
+ },
+ {
+  "q": "Middle lobectomy with FEV1 97% predicted: what is the ppoFEV1 by segment counting?",
+  "a": "- Middle lobe = **2 of 19** segments\n- 97 × 17/19 = about **87%**\n- Teaching point: 22 pack-years does not automatically mean poor lung function",
+  "sec": "MDT course case 5: screen-detected middle lobe lesion with normal lung function",
+  "src": "ST4 course slide 62; arithmetic is the notes' own",
+  "tag": "number"
+ },
+ {
+  "q": "A carcinoid is suspected but the PET is positive and the biopsy says \"carcinoid, NOS\". What do you do with that?",
+  "a": "- PET cannot separate typical from atypical; **histology decides**\n- WHO advises \"carcinoid, NOS\" on biopsy; **atypical is often missed** on small samples\n- So plan the operation to include **nodal assessment**",
+  "sec": "MDT course case 5: screen-detected middle lobe lesion with normal lung function",
+  "src": "ST4 course slides 72-74; TSRA ch. 14",
+  "tag": "viva"
+ },
+ {
+  "q": "Course case 7: LUL cystic lesion and a growing solid RUL lesion in a 70-year-old. What three diagnoses must you separate, and why does it matter?",
+  "a": "1. **Synchronous primary cancers**\n2. **Multifocal adenocarcinoma**\n3. **Metastatic disease**, and from which side\n\nIt decides **curative against palliative** treatment.",
+  "sec": "MDT course case 7: bilateral lesions in a heavy cannabis smoker: multifocal, synchronous or metastatic?",
+  "src": "ST4 course slides 84-90 (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "A cystic lung lesion has low PET uptake but a second lesion is growing. How do you interpret the scans?",
+  "a": "- A cystic lesion with low uptake **can still be cancer**\n- A negative PET **does not discharge a growing lesion**\n- Course lesson: doubt results that do not fit the patterns we normally see",
+  "sec": "MDT course case 7: bilateral lesions in a heavy cannabis smoker: multifocal, synchronous or metastatic?",
+  "src": "ST4 course slides 84-90 (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "Course case 7: how would you work up and treat bilateral lung lesions if N0 M0?",
+  "a": "- Tissue from the **growing** lesion (robotic bronchoscopy gave adenocarcinoma)\n- Invasive mediastinal staging; image for metastases\n- If N0 M0: treat both as separate primaries with **curative intent**\n- Lung-sparing operations, or **SABR to one**\n- Avoid pneumonectomy",
+  "sec": "MDT course case 7: bilateral lesions in a heavy cannabis smoker: multifocal, synchronous or metastatic?",
+  "src": "ST4 course slides 84-90; reasoning is the notes' own",
+  "tag": "decision"
+ },
+ {
+  "q": "In Nie 2021 (synchronous multiple primary lung cancer), which factors did not affect survival, and how does that guide the operation?",
+  "a": "- No effect: **histology, laterality, sublobar resection** (HR 1.29, not significant), adjuvant therapy\n- Worse: nodal metastasis (HR 2.36), **pneumonectomy (HR 2.96)**\n- So sublobar where possible, and avoid pneumonectomy",
+  "sec": "MDT course case 7: bilateral lesions in a heavy cannabis smoker: multifocal, synchronous or metastatic?",
+  "src": "Nie, Clin Lung Cancer 2021 (abstract checked)",
+  "tag": "trial"
+ },
+ {
+  "q": "How is DLCO measured by the single-breath method?",
+  "a": "- Single breath of test gas with **carbon monoxide and helium**\n- **10-second** breath-hold\n- Dead-space washout discarded, alveolar sample analysed\n- **Helium dilution** gives alveolar volume",
+  "sec": "MDT course case 8: right upper lobe tumour in a restrictive chest (scoliosis)",
+  "src": "ST4 course slide 94",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why does segment counting mislead in a patient with scoliosis?",
+  "a": "- It assumes **every segment contributes equally**\n- That fails when the chest wall **distorts ventilation**\n- Give more weight to a **perfusion scan and exercise testing**",
+  "sec": "MDT course case 8: right upper lobe tumour in a restrictive chest (scoliosis)",
+  "src": "ST4 course slide 97 (as taught, no primary source found); reasoning is the notes' own",
+  "tag": "physiology"
+ },
+ {
+  "q": "Course case 8: a 70-year-old who walks with a stick has a solid RUL lesion and a stable LUL ground-glass nodule. Which options do you compare, and what else counts?",
+  "a": "- **Wedge resection against SABR**\n- LUL nodule: no growth over 2 years\n- PS 2, scoliosis; lesion only faintly PET-active\n- Her earlier pneumothorax and drain may push her towards SABR: **record her preference**\n- The slides do not state the decision",
+  "sec": "MDT course case 8: right upper lobe tumour in a restrictive chest (scoliosis)",
+  "src": "ST4 course slides 91-97; reasoning is the notes' own",
+  "tag": "viva"
+ },
+ {
+  "q": "Course case 15: an unfit 89-year-old has a T4 N1 lung cancer. If he cannot have concurrent chemoradiotherapy, what are the fall-backs?",
+  "a": "- **Sequential** treatment\n- **Radiotherapy alone**\n- **Palliation**\n- Judge radical treatment on **fitness, not age**; age often comes with comorbidity\n- The slides give no single final recommendation",
+  "sec": "MDT course case 15: central right tumour with a 10R node in an 89-year-old",
+  "src": "ST4 course slides 157-162 (fictional case)",
+  "tag": "viva"
+ },
+ {
+  "q": "What three lessons does course case 15 (89-year-old, central tumour) teach about MDT behaviour?",
+  "a": "- **Do not bluff**: you must be able to defend every opinion later\n- **Surgically unfit** does not mean unresectable or untreatable\n- **Age alone** is not a contraindication to radical treatment",
+  "sec": "MDT course case 15: central right tumour with a 10R node in an 89-year-old",
+  "src": "ST4 course slide 162",
+  "tag": "viva"
+ },
+ {
+  "q": "FEV1 62%, DLCO 56%: calculate ppo values for right lower lobectomy and say whether it can go ahead.",
+  "a": "- RLL = 5 of 19 segments\n- ppoFEV1 = 62 × 14/19 = about **46%**\n- ppoDLCO = 56 × 14/19 = about **41%**\n- Both above **30%**: lobectomy not excluded on numbers\n- DLCO is in the intermediate band: offer **exercise testing** and discuss risk",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "ST4 course slide 194; arithmetic is the notes' own",
+  "tag": "viva"
+ },
+ {
+  "q": "When would you offer SABR instead of sublobar resection for a small peripheral lung cancer, and what is its limitation?",
+  "a": "- If the patient **declines surgery or is judged unfit** (NICE 1.5.5)\n- Limitation: SABR **does not sample nodes**",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "NICE NG122; ST4 course slides 196-214",
+  "tag": "decision"
+ },
+ {
+  "q": "How much FEV1 does sublobar resection save at a year compared with lobectomy in the two randomised trials?",
+  "a": "- JCOG0802: **3 to 3.5** percentage points\n- CALGB 140503: **2** percentage points\n- Faculty view: a small gain (about 3%)",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "ST4 course slides 199-214; Thoracic 2 and 16",
+  "tag": "number"
+ },
+ {
+  "q": "What does the course conclude about sublobar resection for a node-negative peripheral tumour of 2 cm or less?",
+  "a": "- Two randomised trials support it, at the price of **more local recurrence**\n- NICE still names **lobectomy** as standard; sublobar for those who decline or cannot have it\n- Open question: whether **fit** patients should have sublobar resection",
+  "sec": "MDT course case 19: peripheral right lower lobe tumour, reduced FEV1 and DLCO (sublobar resection)",
+  "src": "ST4 course slides 212-214; NICE NG122",
+  "tag": "viva"
+ },
+ {
+  "q": "On adult CT, which anomalous pulmonary veins are commonest and how do they drain?",
+  "a": "1. **Left upper lobe** vein to the brachiocephalic vein, via a **vertical vein**\n2. **Right upper lobe** vein to the **SVC**",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slides 226-232; Kaku, Surg Case Rep 2025",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why can lobectomy cause right heart failure when an anomalous vein drains the remaining lung?",
+  "a": "- Removing normal lung sends a **larger share of pulmonary flow through the shunt**\n- Right heart failure results, worst after **pneumonectomy**\n- Measure **Qp/Qs** by echo and right heart catheter",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slides 226-232; Kaku, Surg Case Rep 2025",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the CT habit to adopt before any lobectomy, and what did course case 22 teach?",
+  "a": "- **Trace every pulmonary vein to the left atrium** on the staging CT\n- Study the scan yourself, **not just the report**\n- Know normal anatomy well: bank tellers spot fakes by knowing real money\n- PAPVD is uncommon in adults, but you will meet it",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slide 232",
+  "tag": "viva"
+ },
+ {
+  "q": "At VATS the pulmonary venous anatomy does not make sense. What is the risk and what do you do?",
+  "a": "- Risk: **bleeding, or dividing the wrong vessel**\n- **Stop dissecting**\n- Look again at the CT\n- Before dividing an anomalous RUL vein, confirm the **middle lobe vein** drains normally to the left atrium",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slides 226-232; Kaku, Surg Case Rep 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Course case 22: FEV1 83%, DLCO 80%, PS 0, large cystic RUL tumour. What are the ppo values and is he fit for lobectomy?",
+  "a": "- RUL = 3 of 19 segments\n- ppoFEV1 about **70%**\n- ppoDLCO about **67%**\n- Fit for lobectomy; surgery was recommended",
+  "sec": "MDT course case 22: large cystic right upper lobe tumour and an anomalous pulmonary vein at operation",
+  "src": "ST4 course slides 226-228; arithmetic is the notes' own",
+  "tag": "number"
+ },
+ {
+  "q": "What nodal label fits an avid right paratracheal node two years after right upper lobectomy, and how is it staged?",
+  "a": "- Suspected ipsilateral mediastinal nodal recurrence, **rN2**, until tissue says otherwise\n- Restage fully, then stage again with **TNM 9**",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "ST4 course slides 276-281; reading of uncaptioned images is the notes' own",
+  "tag": "classification"
+ },
+ {
+  "q": "What was the design and population of IFCT-0302?",
+  "a": "- **1,775** patients randomised\n- CT-based follow-up against clinical review with **chest X-ray**\n- Survival HR **0.95** (95% CI 0.83 to 1.10), p=0.49\n- CT found more recurrences and second primaries",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "IFCT-0302 (ASCO Post report of the Lancet Oncology paper)",
+  "tag": "trial"
+ },
+ {
+  "q": "If CT surveillance after lung resection does not improve survival, how do you justify it?",
+  "a": "It finds more **recurrences and second primaries while they are still treatable**.\n\nPresent it honestly: follow-up matters but is not evidence-based (IFCT-0302, no survival gain).",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "ST4 course slides 280-281; IFCT-0302 (ASCO Post)",
+  "tag": "viva"
+ },
+ {
+  "q": "Course case 25: re-operation is considered for nodal recurrence. His echo two years ago showed mild aortic stenosis. What do you do?",
+  "a": "**Re-image the valve** before re-operation: the echo is two years old.\n\nThe slides do not discuss the aortic stenosis.",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "Inference in the notes; not taught on the slides",
+  "tag": "viva"
+ },
+ {
+  "q": "How strong is the evidence for treating isolated nodal recurrence, and what prognosis would you quote?",
+  "a": "- Yamanashi 2025: 67 patients, 10 Japanese institutions; retrospective, groups differed at baseline\n- 5-year survival from recurrence **34%** overall, **55%** after chemoradiotherapy\n- Small and confounded, but supports **curative intent**",
+  "sec": "MDT course case 25: mediastinal nodal recurrence on surveillance after right upper lobectomy",
+  "src": "Yamanashi, J Thorac Dis 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Before calling a stage III lung cancer unresectable, what staging is needed and who decides?",
+  "a": "- **PET-CT, brain MRI and invasive mediastinal staging**\n- An **experienced thoracic surgeon** within the MDT decides\n- It depends on the structures involved and the nature of any N2 disease",
+  "sec": "MDT course case 26: large right lower hilar tumour, resectability and the chemoradiotherapy pathway",
+  "src": "EORTC 2026 consensus (abstract only); ST4 course slides 285-286",
+  "tag": "viva"
+ },
+ {
+  "q": "How does coronary disease with stents bear on a patient with stage III lung cancer?",
+  "a": "- Part of **cardiac risk assessment**\n- Matters for **antiplatelet planning** if surgery is considered\n- Not discussed on the slides",
+  "sec": "MDT course case 26: large right lower hilar tumour, resectability and the chemoradiotherapy pathway",
+  "src": "Notes on ST4 course case 26; not on the slides",
+  "tag": "viva"
+ },
+ {
+  "q": "What is the message of course case 26, a large unresectable hilar tumour?",
+  "a": "- \"Amazing long-term outcome is possible even without us!\"\n- Concurrent chemoradiotherapy then **durvalumab** can give excellent long-term results **without surgery**\n- Know how to define a bulky node and assess resectability",
+  "sec": "MDT course case 26: large right lower hilar tumour, resectability and the chemoradiotherapy pathway",
+  "src": "ST4 course slide 288",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you avoid an R1 vascular margin when operating after neoadjuvant chemo-immunotherapy?",
+  "a": "- **Plan the extent of resection before starting**\n- **Frozen section** where a margin is doubtful\n- Expect **hilar fibrosis** to make vascular dissection harder",
+  "sec": "MDT course case 28: R1 vascular margin after chemo-immunotherapy and middle lobectomy",
+  "src": "General principle in the notes; not covered on the slides",
+  "tag": "viva"
+ },
+ {
+  "q": "After an R1 resection following perioperative chemo-immunotherapy, what else must be planned besides the margin?",
+  "a": "- The **adjuvant immunotherapy phase** of the perioperative regimen\n- What PORT adds alongside it is **unknown**\n- Whatever systemic therapy the stage requires",
+  "sec": "MDT course case 28: R1 vascular margin after chemo-immunotherapy and middle lobectomy",
+  "src": "ST4 course slides 303-308; ESMO 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Why does the course stress R0 resection in the immunotherapy era?",
+  "a": "- With immunotherapy now standard, **R1 and R2 resections take treatment options away**\n- R1: targeted radiotherapy to the margin\n- R2: **no evidence of survival benefit** from targeted radiotherapy; treat with chemoradiotherapy",
+  "sec": "MDT course case 28: R1 vascular margin after chemo-immunotherapy and middle lobectomy",
+  "src": "ST4 course slide 308",
+  "tag": "viva"
+ },
+ {
+  "q": "What was the US National Cancer Database study of PORT after a positive margin, and how strong is it?",
+  "a": "- **3,395** stage II to III patients with a positive margin\n- Mostly **60 Gy in 30 fractions**\n- 5-year survival 32.4% against 23.7% (HR 0.80, 95% CI 0.70 to 0.92)\n- **Observational**: no randomised trial of PORT after R1",
+  "sec": "MDT course case 28: R1 vascular margin after chemo-immunotherapy and middle lobectomy",
+  "src": "Wang, J Clin Oncol 2015, via ESMO 2025",
+  "tag": "trial"
  }
 ]

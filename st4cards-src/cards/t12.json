@@ -642,5 +642,152 @@
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked",
   "tag": "number"
+ },
+ {
+  "q": "Describe front-of-neck airway access for \"cannot intubate, cannot oxygenate\".",
+  "a": "- Declare it; **ensure paralysis**\n- Kit: **size 10 scalpel, bougie, 6.0 cuffed tube**\n- **Vertical midline incision** (8 to 10 cm in the local document), blunt finger dissection to the membrane\n- Through the membrane, bougie, tube over bougie; confirm with **capnography**\n- Ultrasound is not for the emergency itself",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NHS Lanarkshire 2026 (local, based on DAS 2025; check vs full DAS)",
+  "tag": "technique"
+ },
+ {
+  "q": "At Plan C of a difficult intubation, facemask ventilation works. What next?",
+  "a": "- **Postpone** surgery\n- **Reverse the block**: sugammadex for rocuronium or vecuronium\n- **Wake** the patient\n- Mask ventilation should be a two-person technique",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NHS Lanarkshire 2026 (local, based on DAS 2025; check vs full DAS)",
+  "tag": "decision"
+ },
+ {
+  "q": "What should be ready before induction, and what must be recorded after a difficult intubation?",
+  "a": "- Before: position, **identify the cricothyroid membrane**, preoxygenate (consider high-flow nasal oxygen), capnography, full neuromuscular block\n- After: confirm with capnography; record airway course, device, reason for difficulty and **extubation plan**; debrief",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NHS Lanarkshire 2026 (local, check vs full DAS); NYSORA summary",
+  "tag": "decision"
+ },
+ {
+  "q": "Who should have a cuff leak test before extubation, and what do you do if it fails?",
+  "a": "- High risk: **traumatic intubation, over 6 days, large tube, female, reintubation after unplanned extubation**\n- Fails: systemic steroids **at least 4 hours** before extubation; no need to repeat the test\n- Test: conditional, very low certainty; steroids: conditional, moderate certainty",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "ATS/CHEST 2017 (Girard), recommendation pages",
+  "tag": "guideline"
+ },
+ {
+  "q": "What counts as a failed cuff leak test, and how much do steroids help afterwards?",
+  "a": "- No single threshold: leak under **10 to 24%** of tidal volume, or lost volume **88 to 283 ml**\n- Steroids after a failed test (3 trials): reintubation **5.8% v 17.0%** (RR 0.32), stridor **10.8% v 31.9%** (RR 0.35)\n- Separate trial, unselected patients: methylprednisolone 20 mg four times over 12 hours",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "ATS/CHEST 2017 (Girard), recommendation pages",
+  "tag": "number"
+ },
+ {
+  "q": "A tracheostomy patient with a patent upper airway is in distress. What are the first steps?",
+  "a": "1. Call anaesthetist and ENT\n2. High-flow oxygen to **face and stoma**; look, listen, feel; capnography\n3. Remove speaking valve or cap and **inner tube**\n4. **Pass a suction catheter**: passes = patent\n5. Will not pass: **deflate the cuff**, reassess\n6. Not improving: **remove the tube**",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NTSP-based algorithms (St George's poster, LITFL)",
+  "tag": "technique"
+ },
+ {
+  "q": "The tracheostomy tube is out and the patient still is not breathing. How do you oxygenate?",
+  "a": "- **Primary**: mouth with stoma covered (bag-mask, SGA), or stoma (paediatric facemask or laryngeal mask)\n- **Secondary**: oral intubation with the cuff **beyond the stoma**; or intubate the stoma with a small tracheostomy or **6.0 cuffed tube** over a bougie, exchange catheter or fibrescope\n- No pulse: CPR",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NTSP-based algorithms (St George's poster, LITFL)",
+  "tag": "technique"
+ },
+ {
+  "q": "How does the emergency algorithm differ for a laryngectomy patient?",
+  "a": "- **No connection between mouth and lungs**: face oxygen and oral intubation are useless\n- Oxygen and assessment go to the **stoma**\n- Remove cover or tube, but **leave a speech prosthesis in place**\n- Ventilate with a paediatric or laryngeal mask; small tube if needed\n- If unsure: oxygen to face **and** stoma",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "NTSP laryngectomy (red) algorithm, NHS Scotland copy",
+  "tag": "technique"
+ },
+ {
+  "q": "A percutaneous tracheostomy tube falls out on day 5. Why should you not simply push it back?",
+  "a": "- Under **10 days** the tract recoils: do not re-enter blind\n- Risks: failure, **false passage** (paratracheal or oesophageal), trauma\n- Use DOPE: displacement, obstruction, patient, equipment",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "LITFL tracheostomy emergencies (secondary source)",
+  "tag": "complication"
+ },
+ {
+  "q": "At what tracheal diameter do symptoms of stenosis appear, and what points to a glottic or subglottic cause?",
+  "a": "- Often only at a critical diameter of about **5 mm**\n- **Voice change or stridor**: glottic or subglottic disease\n- Tachypnoea and accessory muscle use\n- Flow-volume loops show fixed obstruction but **add little**",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "TSRA ch. 40",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which bronchoscopic treatments open a critical central airway now, and which must not be used in an emergency?",
+  "a": "- **Immediate**: laser, argon plasma coagulation, electrocautery, stenting\n- **Late, contraindicated when critical**: brachytherapy, photodynamic therapy\n- **Cryotherapy** also needs weeks",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "TSRA ch. 3",
+  "tag": "decision"
+ },
+ {
+  "q": "How should a critical central airway obstruction be set up in theatre?",
+  "a": "- Flexible **and rigid** bronchoscopy at the same sitting\n- Surgeon ready for **emergency tracheostomy**: the scope can occlude a tight stenosis\n- Adults: largest scope the airway allows (**6 to 9 mm**)\n- Benign stenosis: place any tracheostomy **through the stenosis** to save trachea for resection",
+  "sec": "Acute stridor and the airway emergency: which algorithm, and what each one says",
+  "src": "TSRA ch. 3 and 40",
+  "tag": "technique"
+ },
+ {
+  "q": "What systemic adverse effects of bevacizumab must be watched for in RRP, and what baseline tests are needed?",
+  "a": "- **Bleeding (haemoptysis)**, hypertension, thrombosis\n- Proteinuria and renal injury, electrolyte upset\n- Baseline: **renal function and echocardiogram**\n- No defined end point for treatment; regrowth after stopping",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "US survey 2017; Benedict and Derkay; Sporeni 2025 (abstracts)",
+  "tag": "complication"
+ },
+ {
+  "q": "How did interferon alfa perform in RRP, and why was it abandoned?",
+  "a": "- Historical first adjuvant\n- One RCT: more remission and slower growth in the **first 6 months, not sustained**\n- Fever, fatigue, headache, nausea\n- Largely abandoned",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Ivancic; Welschmeyer; StatPearls",
+  "tag": "trial"
+ },
+ {
+  "q": "Name the less-used adjuvants tried in RRP and the strength of evidence.",
+  "a": "- **Indole-3-carbinol**: 33% stopped growing, 30% slowed\n- Aciclovir; proton pump inhibitors for reflux; photodynamic therapy; intralesional mumps vaccine\n- **Retinoids**: RCT stopped for toxicity\n- **MVA E2 vaccine**: 13 of 29 cleared (phase I/II)\n- All weak evidence",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Welschmeyer; Ivancic; StatPearls; Cabo Beltran 2019 (abstract)",
+  "tag": "drug"
+ },
+ {
+  "q": "What side effects follow PRGN-2012 (Papzimeos)?",
+  "a": "- All **grade 2 or less**, no treatment-related serious events\n- Injection site reaction **97%**, fatigue 80%, chills 71%, fever 69%\n- **Thrombosis**: important potential risk of adenoviral vectors, extra label precautions",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "FDA SBRA Aug 2025; Norberg 2025 (abstract)",
+  "tag": "complication"
+ },
+ {
+  "q": "Who was eligible for the PRGN-2012 pivotal trial, and what predicted response?",
+  "a": "- Adults with **3 or more interventions** in the previous year (median 4, range 3 to 10)\n- Single centre, single arm\n- Responders: much larger rise in **HPV-specific T cells**\n- Phase 1: more papilloma T-cell infiltration and less HPV gene expression at baseline",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "FDA SBRA; Norberg 2025 and 2023 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did UK authors recommend as the best adjuvant for adult RRP in 2024, and how does it sit with the 2026 US position?",
+  "a": "- **Charing Cross 2024**: systemic bevacizumab \"appears to be the most effective\"; cidofovir has a high complete response rate in adults\n- **RRP Foundation 2026**: HPV-specific immunotherapy first line, bevacizumab second line\n- The UK view predates FDA approval of PRGN-2012",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Balai JLO 2024; RRP Foundation 2026 (abstracts only)",
+  "tag": "viva"
+ },
+ {
+  "q": "Where should a new adult case of RRP first be treated, and what does delay do?",
+  "a": "- First treatment **in theatre**\n- Office procedures suit **established, limited** disease\n- Delay of **more than a year** to first excision was linked to more procedures later",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Ivancic; Ovcinnikova",
+  "tag": "decision"
+ },
+ {
+  "q": "How often did children with aggressive RRP still need a tracheostomy in small series?",
+  "a": "- **2 of 8** (Liu 2023)\n- **4 of 17** (Barbosa 2026)",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Liu 2023; Barbosa 2026 (abstracts)",
+  "tag": "number"
+ },
+ {
+  "q": "How do the CO2 laser, KTP laser and coblation differ in tissue effect during RRP debulking?",
+  "a": "- **CO2**: targets water, cuts and coagulates; 17% disease-free at 5 years in one series\n- **KTP**: targets haemoglobin; more coagulation, less collateral damage than pulsed dye\n- **Coblation**: meant to reduce thermal damage (NICE), but one review reports less bleeding and **more** thermal damage",
+  "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
+  "src": "Ivancic; Welschmeyer; NICE IP 992",
+  "tag": "complication"
  }
 ]

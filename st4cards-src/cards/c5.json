@@ -1214,7 +1214,7 @@
   "q": "Give the viva lines on saphenous nerve protection and endoscopic harvest.",
   "a": "- Below knee the nerve lies **on the vein**: stay on the vein, take branches with care, **warn about inner calf numbness**\n- Endoscopic: knee incision, **heparin 5,000 units first**, CO2 tunnel, branches divided away from vein, groin stab to finish\n- Fewer wound problems; cost is learning curve, haematoma, vein repairs",
   "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
-  "src": "Perrault JTCVS 2021 (abstract); NICE MIB184; Misfeld 2024",
+  "src": "Raja JTD 2013; Akowuah 2021; Yatsuk CTSNet 2026; NICE IPG494",
   "tag": "viva"
  },
  {
@@ -2322,5 +2322,208 @@
   "sec": "Coronary surgery: additions from the FRCS Atlas HTML builds",
   "src": "TSRA ch. 51 (checked); FRCS Atlas draft (unchecked figures)",
   "tag": "decision"
+ },
+ {
+  "q": "How many vein grafts were occluded at 24 months in NEWTON-CABG, and why does that matter to a surgeon?",
+  "a": "- Occluded grafts **17% (evolocumab) against 16%**\n- Patients with any occluded graft **30% against 28%**\n- So early graft loss points to technical and thrombotic causes (note author's reading, not the trial's conclusion)\n- LDL at entry: median 1.9 mmol/L, all on statins",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "NEWTON-CABG, Lancet 2025 (occlusion figures from ACC summary, not in abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Who entered NEWTON-CABG, and how was the primary end point measured?",
+  "a": "- 782 patients after CABG with **at least two vein grafts**, on moderate- or high-intensity statin; 15% women\n- Double-blind, placebo controlled; 23 sites\n- End point: **≥50% stenosis or occlusion** at 24 months, by CT or clinically indicated angiography\n- Primary outcome data in 554",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "NEWTON-CABG, Verma, Lancet 2025 (abstract checked; paper not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What made up the 30-day end point in FAVOR IV-QVAS, and how did mortality compare?",
+  "a": "- Death, MI, stroke, unplanned revascularisation or **new dialysis**\n- 7.8% against 13.4%, p=0.011; absolute difference −5.6 points\n- Death at 30 days **2.8% against 4.3%**\n- Triple-blind, 12 Chinese sites, 2019 to 2024",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "FAVOR IV-QVAS, Zhu, Lancet 2026 (abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did the survival of BITA and of single IMA plus radial change over time in the 2026 STS analysis?",
+  "a": "- **SITA+RA ahead in years 0 to 5**\n- **BITA trending ahead after year 10**\n- 15-year survival equivalent overall\n- US multi-arterial use rose from about 9% to over 16%, mainly SITA+RA\n- Propensity matched registry, not randomised",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "STS 2026 late-breaking abstract (press release only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the costs of off-pump CABG even in experienced hands (STS 2026)?",
+  "a": "- **More incomplete revascularisation**, slightly fewer grafts\n- Early survival advantage **faded by 5 years**\n- No long-term difference in multivessel disease\n- Gains: more multiple arterial grafting, less transfusion and prolonged ventilation",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "STS 2026 late-breaking abstract (press release only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What do LAO, RAO, cranial and caudal mean when naming an angiographic view?",
+  "a": "- **LAO / RAO**: the side the **detector** sits on\n- **Cranial**: detector leans towards the head\n- **Caudal**: detector leans towards the feet\n- (Kesieme's text says a cranial detector tilts to the feet, which looks like a slip)",
+  "sec": "Reading a coronary angiogram, part 1: which view, which vessel",
+  "src": "ST4 notes schematic; Kesieme, Cureus 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the spider view show, at what angles, and what does it hide?",
+  "a": "- **LAO 40 to 50°, caudal 25 to 40°**\n- Shows the left main and its division, proximal LAD and circumflex\n- **Mid LAD is foreshortened**\n- Sources disagree on which side the LAD sits; Francis puts it on the catheter side",
+  "sec": "Reading a coronary angiogram, part 1: which view, which vessel",
+  "src": "Kesieme, Cureus 2024; Francis 2021 (teaching page)",
+  "tag": "technique"
+ },
+ {
+  "q": "You want to judge an obtuse marginal target. Which left coronary view do you ask for, and which view misleads?",
+  "a": "- **RAO caudal** (about 20/20): circumflex, marginals and ramus; also distal left main and proximal LAD\n- **RAO cranial** misleads: the circumflex tips up and overlaps\n- Rule: caudal for the circumflex, cranial for the LAD",
+  "sec": "Reading a coronary angiogram, part 1: which view, which vessel",
+  "src": "Kesieme, Cureus 2024; Kern 2011; angle from wikidoc and Shavelle",
+  "tag": "decision"
+ },
+ {
+  "q": "How are the vessels arranged in the LAO cranial view, and what is it best for?",
+  "a": "- LAD runs **parallel to the spine**\n- **Diagonals lie between the spine and the LAD**\n- Marginals overlap the spine\n- Best for diagonal origins, and the **PDA in left dominance**",
+  "sec": "Reading a coronary angiogram, part 1: which view, which vessel",
+  "src": "Kesieme, Cureus 2024; Francis 2021 (teaching page)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why does the catheter lie on the same side as the spine on an angiogram, and how do you clear the diaphragm?",
+  "a": "- The catheter comes up the **descending aorta** (inferred from anatomy; sources give only the rule)\n- The diaphragm over the heart means a **cranial** view\n- A **breath in** clears it",
+  "sec": "Reading a coronary angiogram, part 1: which view, which vessel",
+  "src": "Kesieme, Cureus 2024; wikidoc; reason inferred in the notes",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you find and map the long saphenous vein before harvest?",
+  "a": "- Feel it at the **medial malleolus** and follow it along the medial border of the tibia\n- **Ultrasound** before the incision: calibre, varicosities, branches\n- Endoscopic harvest is not appropriate when the vein is very superficial",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "Sampath 2024; Akowuah, J Thorac Dis 2021; Ran 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "Trace the sartorial branch of the saphenous nerve and say why the calf is riskier than the thigh for vein harvest.",
+  "a": "- The saphenous nerve lies in the **adductor canal** in the thigh, deep and away from the vein\n- The sartorial branch surfaces **between the sartorius and gracilis tendons**, then runs with the vein\n- In the lower third of the leg nerve and vein share a fascia\n- Result: hyperaesthesia or numbness of the medial leg and ankle",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "StatPearls saphenous anatomy (authors and date not shown)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "In what order is the tunnel developed and the vein released in endoscopic harvest?",
+  "a": "- Conical tip under vision: **front of the vein, then behind and each side**\n- Change to the cautery tool; divide branches as far from the vein as possible\n- Groin or ankle stab: clamp, tie, divide the far end\n- Withdraw through the knee incision by gentle traction\n- Clip or tie stumps; dye mark prevents twisting (Yatsuk)",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "Akowuah 2021; Krishnamoorthy 2012; Yatsuk, CTSNet 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What do the sources do about a tunnel drain after endoscopic vein harvest, and what is the haematoma rate without one?",
+  "a": "- **Raja**: drains the tunnel, wraps the leg for 48 hours\n- **Krishnamoorthy, Yatsuk**: no drain\n- Without a drain, haematoma in **12 of 50** against 1 of 50 with open harvest\n- NICE IPG494: tunnel may be packed with an antibiotic-soaked swab, removed before closure",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "Raja 2013; Krishnamoorthy 2012; Yatsuk 2026; NICE IPG494 s. 3",
+  "tag": "technique"
+ },
+ {
+  "q": "How does no-touch vein preparation differ from conventional preparation?",
+  "a": "- **Conventional**: strip the surrounding tissue, cannulate, distend to overcome spasm and show leaks, tie or clip branches, store\n- **No-touch**: **no stripping and no distension**",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "Samano 2021; Papakonstantinou 2016",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the randomised DuraGraft trial find at 12 months, and how many grafts occluded?",
+  "a": "- Within-patient: DuraGraft against heparinised saline, 125 grafts per arm, CT at 1, 3 and 12 months\n- Wall thickness at 12 months **0.12 against 0.20 mm** (P = 0.02); primary end point at 3 months neutral\n- Occluded or thrombosed **9 against 11**",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "Perrault, JTCVS 2021 (abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the retrospective veterans' study of DuraGraft report, and why be cautious?",
+  "a": "- Haime 2018: 2,436 US veterans, 99% men\n- Non-fatal MI HR **0.55**; repeat revascularisation HR 0.65; major events HR 0.81\n- **Retrospective, sequential periods**\n- European registry (2,964 patients): no control arm, manufacturer-funded",
+  "sec": "Conduit harvest in drawings 3: long saphenous vein anatomy, the three ways to take it, and storage",
+  "src": "NICE MIB184 (Haime 2018); Misfeld 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "Viva: how do you support a patient with a post-infarct VSD on the way to theatre, and what is the physiological aim?",
+  "a": "- **Lower afterload** to cut the left-to-right shunt\n- Keep cardiac output and organ perfusion\n- Raise coronary perfusion pressure\n- **Balloon pump plus inotropes**\n- Established multi-organ failure: may be bridged on biventricular support or ECMO first",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you cannulate, protect and run bypass for a post-infarct VSD repair (TSRA ch. 38)?",
+  "a": "- Aortic and bicaval; ACT **480**; CO2 in the field\n- LV vent through the right superior pulmonary vein\n- Cooling to **25 °C** if wanted\n- Antegrade induction then retrograde\n- Grafts first, with cardioplegia down them before the proximals\n- LIMA only if stable",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you patch a large posteroinferior post-infarct VSD?",
+  "a": "- Check for papillary muscle infarction\n- Debride the septum; debride the RV **only as far as needed to see**\n- Sutures from the **right side of the septum** and the **epicardial side of the RV free wall**\n- Free wall: separate Dacron patch or buttressed primary closure",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38",
+  "tag": "technique"
+ },
+ {
+  "q": "What do the 2025 EACTS/STS/AATS support guideline and the 2024 ESC consensus say about devices for post-infarct VSD?",
+  "a": "- **2025 guideline**: delayed repair preferred; VA-ECLS before closure in shock **I B**; microaxial pump IIb C, not for a large VSD (III C)\n- **2024 ESC consensus**: IABP first line (expert opinion); VA-ECMO raises afterload and may increase the shunt; Impella can reverse it\n- No randomised trial of support",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "EACTS/STS/AATS 2025 as quoted in notes; Schlotter, Eur Heart J 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "Viva: you cannot wean from bypass after post-infarct VSD repair. What do you look for and give?",
+  "a": "- TOE: **residual shunt**, LV function, MR\n- Balloon pump if none is in\n- **Adrenaline and milrinone** (milrinone also helps relaxation and lowers afterload)\n- RV failure: inhaled prostacyclin or nitric oxide\n- A few need a temporary VAD",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38",
+  "tag": "viva"
+ },
+ {
+  "q": "Why debride necrotic septum even when it enlarges a post-infarct VSD, and when is glue applied?",
+  "a": "- Necrotic muscle left behind **ruptures later**\n- Closure must be **tension-free**: patch anything large\n- Glue: on **dry** muscle in the arrested, decompressed heart, **before the clamp comes off**\n- Ventriculotomy: two layers buttressed with felt or treated bovine pericardium",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the danger of unloading only the left ventricle in a post-infarct VSD, and what results are quoted?",
+  "a": "- The shunt can **reverse to right to left**; biventricular support may then be needed\n- Microaxial-pump series: **46% mortality**\n- Delmas registry: **25% survival**\n- The TSRA chapter still suggests an LVAD to let organs recover and the infarct mature",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38; support figures from Cardiac 5",
+  "tag": "complication"
+ },
+ {
+  "q": "Which sutures are quoted for post-infarct VSD repair in the notes?",
+  "a": "- Apical closure: interrupted **1-0 Tevdek** mattress through felt strips (TSRA ch. 38)\n- Patch: **3-0 polypropylene** (Cardiac 5)\n- Ventriculotomy: **2-0** (Cardiac 5)\n- Sizes differ by source",
+  "sec": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 38; Cardiac 5",
+  "tag": "technique"
+ },
+ {
+  "q": "What functional test results count as high risk in chronic coronary syndrome (ESC 2024)?",
+  "a": "- Exercise ECG: Duke Treadmill Score **< −10**\n- SPECT or PET: ischaemia **≥10%** of LV myocardium\n- Stress echo: **≥3 of 16** segments hypokinetic or akinetic\n- Stress CMR: **≥2 of 16** segments with perfusion defects, or ≥3 dobutamine-induced dysfunctional segments",
+  "sec": "ESC 2024 chronic coronary syndromes: gaps in evidence and \"What to do / not to do\" (diagnosis and antianginal items)",
+  "src": "ESC 2024 CCS, Table 10",
+  "tag": "number"
+ },
+ {
+  "q": "What CCTA findings count as high risk in chronic coronary syndrome (ESC 2024)?",
+  "a": "- Left main **≥50%**\n- Three-vessel ≥70%\n- Two-vessel ≥70% **including proximal LAD**\n- One-vessel proximal LAD ≥70% with **FFR-CT ≤0.8**",
+  "sec": "ESC 2024 chronic coronary syndromes: gaps in evidence and \"What to do / not to do\" (diagnosis and antianginal items)",
+  "src": "ESC 2024 CCS, Table 10",
+  "tag": "number"
+ },
+ {
+  "q": "Which patients should go to invasive angiography, and how should lesions be assessed there (ESC 2024 Table 10)?",
+  "a": "- Likelihood **>85%**, severe refractory symptoms, angina at low workload or high event risk: I C\n- Radial access: I A\n- FFR ≤0.8 or iFR ≤0.89 for intermediate lesions: I A; QFR ≤0.8: I B\n- Routine pressure wire in **all vessels**: **III A**",
+  "sec": "ESC 2024 chronic coronary syndromes: gaps in evidence and \"What to do / not to do\" (diagnosis and antianginal items)",
+  "src": "ESC 2024 CCS, Table 10",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which antianginal drugs and combinations are class III in ESC 2024?",
+  "a": "- Ivabradine add-on with **LVEF >40%** and no clinical HF: III B\n- Ivabradine with a non-DHP calcium blocker or strong CYP3A4 inhibitor: III B\n- Nitrates in **HCM** or with **phosphodiesterase inhibitors**: III B\n- First line for most: beta-blocker and/or calcium blocker (I B)",
+  "sec": "ESC 2024 chronic coronary syndromes: gaps in evidence and \"What to do / not to do\" (diagnosis and antianginal items)",
+  "src": "ESC 2024 CCS, Table 10",
+  "tag": "drug"
  }
 ]

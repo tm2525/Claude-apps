@@ -955,6 +955,6 @@ Added 23 December 2026. (1) Lau C, Desai ND, Romano MA, et al. The 2026 AATS/STS
 - Mitral regurgitation got worse in 5 of 52 (9.6%) after a Y-incision, against 3.3% without enlargement.
 - Why do it: an old surgical valve of 21 mm or less was linked to twice the 1-year mortality after valve-in-valve.
 
-**Viva line.** "The Y-incision enlarges the root above the basal ring, not the ring itself. It buys room for the next valve."
+**Viva line.** "The Y-incision enlarges the surgical annulus, where the valve is sewn, and the root. It does not enlarge the virtual basal ring, which is what CT and echo measure. It buys room for the next valve." (Critics say this means it is not a true annular enlargement; Yang replies that surgeons do not sew at the basal ring: Said and Jahanyar, JTCVS Tech 2022;16:21; Yang, reply, PMC10859663; search extracts read.)
 
 Source: Lau C, Desai ND, Romano MA, et al. The 2026 AATS/STS expert consensus document: surgical management of the small aortic root and annulus. Ann Thorac Surg 2026. doi:10.1016/j.athoracsur.2026.11.001 (abstract). Aortic root enlargement in the era of lifetime management: a narrative review of techniques and outcomes. J Clin Med 2026;15(24):9850

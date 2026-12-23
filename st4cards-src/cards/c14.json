@@ -1555,7 +1555,7 @@
  },
  {
   "q": "What cannula sizes and flows do the sources give?",
-  "a": "- Pump flow 2–2.5 L/min/m²; cannula gradient <100 mmHg\n- Axillary direct 20–22 Fr; side graft **8 mm** with 21–24 Fr\n- Innominate 8 mm graft/24 Fr; 10–12 Fr direct for ACP alone\n- Open true lumen 24 Fr\n- Femoral artery 16–20 Fr cut-down, 17–21 Fr percutaneous\n- Femoral vein 18–28 Fr; LV vent 18 Fr\n- Central cannula sizes: none given",
+  "a": "- Pump flow 2–2.5 L/min/m²; cannula gradient <100 mmHg\n- Axillary direct 20–22 Fr; side graft **8 mm** with 21–24 Fr\n- Innominate 8 mm graft/24 Fr; 10–12 Fr direct for ACP alone\n- Open true lumen 24 Fr\n- Femoral artery 16–20 Fr cut-down, 17–21 Fr percutaneous\n- Femoral vein 18–28 Fr; LV vent 18 Fr\n- Central aortic: **21–24 Fr** (TSRA Clinical Scenarios ch. 31, on this page)",
   "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
   "src": "TSRA ch. 49, 75, 71; Schachner; Fong; Mert; El Beyrouti; Ata",
   "tag": "number"
@@ -2518,5 +2518,586 @@
   "sec": "Myocardial protection without cardioplegia: cross-clamp fibrillation, fibrillatory arrest, beating heart and off-pump",
   "src": "Bojalian 2021 citing Buckberg (second-hand)",
   "tag": "physiology"
+ },
+ {
+  "q": "When does del Nido cardioplegia need redosing in adults, according to the two sources in the notes?",
+  "a": "- **Matte 2012**: only for returning activity or a clamp over **3 hours**\n- **Cleveland Clinic**: after **90 minutes**, at the surgeon's discretion\n- The guideline gives one dose up to 90 minutes of ischaemia",
+  "sec": "Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison",
+  "src": "Matte and del Nido 2012; Cleveland Clinic; 2024 CPB guideline 7.5",
+  "tag": "decision"
+ },
+ {
+  "q": "In which patients does the 2024 bypass guideline prefer blood cardioplegia, and with what class?",
+  "a": "- **Anaemia**\n- **Low BSA**\n- **CKD**\n- **Complex cases**\n- Class **IIa B**\n- Reason: blood cardioplegia is the low-dilution choice",
+  "sec": "Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 7.5",
+  "tag": "guideline"
+ },
+ {
+  "q": "How far does serum sodium fall with Custodiol, and should you correct it?",
+  "a": "- Fell by **15 mmol/L** in 25 mini-AVRs (Lindner)\n- It is an isotonic hyponatraemia: **do not correct it** (guideline)\n- del Nido causes no such fall: higher perioperative sodium than Custodiol (Greve 2026)",
+  "sec": "Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison",
+  "src": "Lindner 2012 and Greve 2026 (abstracts only); 2024 CPB guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "What did Barbero's study suggest about a single dose of St Thomas' cardioplegia in mini-mitral surgery?",
+  "a": "- One dose gave **over an hour** of protection in selected right mini-thoracotomy mitral patients\n- It is usually reinfused every **30 minutes**\n- The authors' caution: the \"safety of single delivery is unknown\"",
+  "sec": "Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison",
+  "src": "Barbero 2023 (abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the main hazards of Custodiol beyond haemodilution and hyponatraemia?",
+  "a": "- More **reperfusion VF** in many series\n- **Long infusion** time\n- **Calcium paradox** warning with prolonged warm perfusion (SmPC)",
+  "sec": "Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison",
+  "src": "Custodiol UK SmPC 2024; comparison table",
+  "tag": "complication"
+ },
+ {
+  "q": "How is warm blood cardioplegia induced, and how long may it be interrupted?",
+  "a": "- Induction: potassium **20 to 25 mmol/L at 300 mL/min**, at 37°C\n- Continuous, or interruptions kept under about **10 minutes**\n- Repeat a high-potassium dose if activity returns",
+  "sec": "Custodiol (HTK) head to head with the other cardioplegias (1): side-by-side comparison",
+  "src": "James 2020 (a review)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did Papanikolaou's series find when left atrium to femoral artery full CPB was compared with left heart bypass?",
+  "a": "- 14 patients v 50 historical controls\n- Red cells **2.21 v 5.88 units** (p 0.004)\n- Clamp longer: 66.9 v 50.6 min\n- AF 50% v 20%\n- 30-day mortality 7.1% v 14%, paraplegia 0 v 6%, re-exploration 21.4% v 6%: none significant\n- Caution: different eras, more coronary disease in the oxygenator group",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "Papanikolaou, Int J Angiol 2020 (PMC full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What does the modular left heart bypass circuit add, and what were its results in 26 thoracoabdominal repairs?",
+  "a": "- Built-in **heat exchanger and ultrafilter**\n- Lines for visceral and renal perfusion and rapid infusion\n- Reserved lines for a quick switch to conventional bypass\n- In-hospital and 30-day mortality **15.4%**\n- Paraparesis 4%, stroke 4%, dialysis 12%",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "Huang 2022 (abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "When would you choose partial femoro-femoral bypass with an oxygenator over left heart bypass, and what is the cost?",
+  "a": "- It can be **converted to full bypass** and cooled for circulatory arrest\n- It has an oxygenator, so it does not depend on the patient's lungs\n- Cost: **full heparin**",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "TSRA ch. 80; Troncone 2023",
+  "tag": "decision"
+ },
+ {
+  "q": "When is deep hypothermic circulatory arrest used for descending or thoracoabdominal repair, and what adjunct helps?",
+  "a": "- When a **proximal clamp site cannot be dissected safely**\n- Adjunct: an **LV vent through the left pulmonary veins**, especially with aortic regurgitation",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "TSRA ch. 80",
+  "tag": "technique"
+ },
+ {
+  "q": "Why does a femoral venous cannula alone often fall short in minimally invasive mitral surgery, and how is that solved?",
+  "a": "- A single femoral cannula often gives **incomplete drainage**\n- Solutions: vacuum- or kinetic-assisted drainage\n- An extra **jugular cannula**",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "Mora-Mangano; 2024 CPB guideline 9.8",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the two ways to occlude the aorta in minimally invasive mitral surgery, and the trade-off?",
+  "a": "- **Transthoracic clamp** through a right axillary incision\n- **Endo-balloon**: also delivers antegrade cardioplegia, but must stay precisely placed; higher stroke in some series",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "TSRA ch. 68",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the FAMI trial?",
+  "a": "- Multicentre RCT, **848** planned\n- **Axillary v femoral** arterial cannulation in minimally invasive mitral surgery\n- CT screens out calcified iliofemoral vessels\n- Primary end point: **stroke within 7 days**\n- Results not reported in the protocol",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "Kruse, J Clin Med 2023 (protocol, abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did Barbero 2024 report for redo mitral surgery with femoral perfusion and an endo-aortic clamp?",
+  "a": "- **285** redo mitral operations\n- Mortality **3.9%**\n- Stroke **2.1%**\n- The approach avoids re-entry and adhesiolysis",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "Barbero, J Cardiovasc Dev Dis 2024 (abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why might retrograde femoral perfusion cause stroke, and what is done to reduce the risk?",
+  "a": "- Flow runs backwards up the descending aorta and round the arch\n- Associated with **cerebral atheroembolism**, particularly with atherosclerosis\n- Mitigation: **CT screening** of the aorta and iliofemoral vessels",
+  "sec": "Types of bypass and extracorporeal support (2): left heart bypass, peripheral and femoro-femoral set-ups, right heart bypass, circulatory arrest and beating-heart variants",
+  "src": "Petersen 2022 (abstract only); FAMI protocol; Cardiac 1",
+  "tag": "complication"
+ },
+ {
+  "q": "What did the warm and cold arms of Elwatidy's blood cardioplegia protocol give?",
+  "a": "**Warm**\n- 1 L of 4:1 blood at 37°C, K 16 mEq/L\n- Then tepid retrograde, K 8 mEq/L\n- 1 L warm retrograde at the end\n\n**Cold**\n- 1 L cold, K 16 mEq/L, plus topical cooling\n- 500 mL retrograde every 20 min\n- 1 L warm at the end",
+  "sec": "Gaps filled (13 December 2026): cardioplegia dose volumes in practice",
+  "src": "Elwatidy 1999, via an evidence table (second-hand)",
+  "tag": "number"
+ },
+ {
+  "q": "Give a published combined antegrade and retrograde blood cardioplegia protocol (Shanewise 1998).",
+  "a": "- Induction: **600 mL antegrade plus 600 mL retrograde**\n- Maintenance: **200 mL retrograde every 20 min**, plus **100 mL down each graft**\n- 4:1 blood to Plegisol\n- Systemic temperature 25°C",
+  "sec": "Gaps filled (13 December 2026): cardioplegia dose volumes in practice",
+  "src": "Shanewise 1998, via an evidence table (second-hand)",
+  "tag": "number"
+ },
+ {
+  "q": "What was the only weight-based adult cardioplegia dose found, and how did the blood and crystalloid arms differ?",
+  "a": "- **10 to 15 mL/kg** antegrade, K 16 mEq/L, in both arms\n- Then **400 mL every 20 min** in both\n- Blood given at **32 to 34°C**\n- Crystalloid given at **4 to 6°C**",
+  "sec": "Gaps filled (13 December 2026): cardioplegia dose volumes in practice",
+  "src": "Sirlak 2003, via an evidence table (second-hand)",
+  "tag": "number"
+ },
+ {
+  "q": "What crystalloid cardioplegia volumes did Jacquet, Martin and Elwatidy give?",
+  "a": "- **Jacquet 1999**: 500 mL antegrade (K 14 mEq/L) plus 500 mL retrograde, then 500 mL every 60 min\n- **Martin 1994**: 1 L cold (8°C, K 23 mEq/L), intermittent doses with slush\n- **Elwatidy 1999**: 1 L antegrade at 4°C (K 10 mEq/L), then 250 mL after each distal",
+  "sec": "Gaps filled (13 December 2026): cardioplegia dose volumes in practice",
+  "src": "Evidence table on Oxford Academic (second-hand)",
+  "tag": "number"
+ },
+ {
+  "q": "Describe how Guy delivered retrograde cerebral perfusion for massive air embolism.",
+  "a": "- Bypass off\n- Retrograde (coronary sinus) cardioplegia cannula put into the **SVC, pointing towards the head**, SVC snared\n- About **200 mL/min** of cold blood from the cardioplegia circuit for **1 min**\n- Ascending aortic vent on to aspirate air\n- Deep head-down\n- Then cooled to 28°C (they call cooling optional)",
+  "sec": "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism",
+  "src": "Guy, ICVTS 2009 (case report)",
+  "tag": "technique"
+ },
+ {
+  "q": "How long may retrograde cerebral perfusion run in a normothermic patient, and why?",
+  "a": "- **1 to 2 minutes**\n- Longer risks **warm ischaemia**",
+  "sec": "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism",
+  "src": "Guy, ICVTS 2009 (case report)",
+  "tag": "number"
+ },
+ {
+  "q": "How does retrograde perfusion through the SVC clear air from the brain?",
+  "a": "- Pump stopped, **SVC snared**\n- Cold oxygenated blood is driven up the jugular veins\n- Air leaves the cerebral arteries **backwards**\n- It escapes through an aortic vent or stab",
+  "sec": "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism",
+  "src": "Mills and Ochsner 1980 (as quoted by Mora-Mangano); Guy 2009; Hubara 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What hyperbaric oxygen regimen did Guy use after massive air embolism, and how late may treatment still help?",
+  "a": "- Day 1: **2.8 ATA for 30 min, then 2.0 ATA for 60 min**\n- Full neurological recovery, despite a seizure and global cortical depression on day 1\n- Dramatic recovery is reported even when started up to **26 hours** after the event (Mora-Mangano)\n- No prospective cardiac surgical study",
+  "sec": "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism",
+  "src": "Guy 2009 (case report); Mora-Mangano ch. 22",
+  "tag": "number"
+ },
+ {
+  "q": "What happened in van der Zee's fatal air embolism case, where retrograde cerebral perfusion was rejected?",
+  "a": "- Cooled to **30°C**, deep head-down, higher PaO2\n- MAP raised to about **70 mmHg** with noradrenaline\n- Steroids, ice to the head\n- Brain swelling on CT; **died on day 3**",
+  "sec": "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism",
+  "src": "van der Zee, ICVTS 2014 (case report, full text)",
+  "tag": "complication"
+ },
+ {
+  "q": "How strong is the evidence for barbiturates and a raised blood pressure after massive arterial air embolism?",
+  "a": "- Case reports and small series only; no trial\n- Barbiturate: advised (deep anaesthesia, or thiopental to EEG silence), but **no mg/kg dose found**\n- Blood pressure: \"raise\" or \"moderate hypertension\", but **no numeric target found** in a protocol",
+  "sec": "Gaps filled (13 December 2026): retrograde cerebral perfusion settings for massive arterial air embolism",
+  "src": "Mills and Ochsner 1980 (abstract only); Mora-Mangano ch. 22; Deniz 2011",
+  "tag": "drug"
+ },
+ {
+  "q": "If the arterial pump stops on bypass, which lines are clamped, and what is different with a centrifugal pump?",
+  "a": "- Clamp the **venous line** if the arterial pump has stopped\n- With a **centrifugal** pump, clamp the **arterial line as well**\n- Slow or stop the pump before the reservoir empties",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "Kaplan ch. 22; Royal Melbourne protocol; Durukan 2016; Esper 1995",
+  "tag": "decision"
+ },
+ {
+  "q": "In a pump emergency, who looks for the cause where?",
+  "a": "Work from the patient outwards.\n- **Surgeon**: cannulae, clamps, kinks and the aorta\n- **Perfusionist**: the circuit, pressures and gas",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "Kumar 2020 Table 14; PIRS reports; Matte 2024 Table 1",
+  "tag": "decision"
+ },
+ {
+  "q": "Before restarting bypass after a circuit part has been replaced, what must be done?",
+  "a": "- **Recirculate** to clear air\n- Confirm clamps and sensors\n- **Tell the surgeon** the circuit is ready\n- Restart on a checklist",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "Matte 2024 Table 2; Queensland protocol",
+  "tag": "technique"
+ },
+ {
+  "q": "Which bypass safety devices are UK minimum standards (SCPS/ACTA/SCTS 2016)?",
+  "a": "- **Bubble detector** on the arterial line, with automatic pump cut-out\n- **Level sensor**, with automatic cut-out\n- **Battery backup** with power-failure alarm\n- Hand cranks \"must be instantly available\"\n- Oxygen analyser after the blender and vaporiser\n- A torch by the machine; checklist with a second check",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "SCPS/ACTA/SCTS 2016",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which four devices does AmSECT 2023 accept to prevent retrograde flow with a centrifugal pump?",
+  "a": "- One-way valve\n- Hard-stop detents\n- Electronic clamp\n- Low-speed alarm",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "AmSECT Standards 2023, Standard 6.7",
+  "tag": "guideline"
+ },
+ {
+  "q": "What were the commonest incidents in the Dutch perfusion survey (2006 to 2007)?",
+  "a": "- **ACT under 400 s despite treatment**: 184 reports\n- Allergic reaction: 114\n- Clot in the circuit: 74\n- 23,500 perfusions, 72% response",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "Groenenberg 2010 (abstract only)",
+  "tag": "complication"
+ },
+ {
+  "q": "Why do published perfusion incident rates differ so much between surveys?",
+  "a": "- **Definitions differ**: the Dutch rate is about ten times the others\n- **Prospective registries find more**: 4.5 to 7.6% (Swedish) v 2.9% (retrospective Australasian survey)\n- **Under-reporting**: only 49% of incidents in one eight-centre database reached the voluntary system",
+  "sec": "Pump emergencies on bypass (1): the common drill, the safety net and how often things go wrong",
+  "src": "2024 CPB guideline section 12; Willcox 2012",
+  "tag": "number"
+ },
+ {
+  "q": "How does axillary cannulation go wrong, beyond nerve and artery injury, and how often is it abandoned?",
+  "a": "- Arm ischaemia or **over-perfusion**\n- Seroma\n- **Low flow** from a small artery\n- Abandoned in 10 patients against 184 completed (Fong)\n- Converted in **11%** (Schachner)",
+  "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
+  "src": "Fong; Schachner; TSRA ch. 49",
+  "tag": "complication"
+ },
+ {
+  "q": "Viva: \"Where do you cannulate an acute type A dissection?\"",
+  "a": "- **Antegrade if possible**: right axillary graft if stable, or a TOE-guided wire into the true lumen of the aorta\n- **Femoral if in shock**, on the undissected side; move inflow to the graft afterwards\n- As bypass starts check **both radials, oximetry and TOE**; change site if malperfusion",
+  "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
+  "src": "Cannulation for bypass 7, viva lines",
+  "tag": "viva"
+ },
+ {
+  "q": "What does the evidence show for innominate against axillary cannulation?",
+  "a": "- Harky: 5 studies, **1338 patients**\n- **No difference** in death, stroke or temporary dysfunction\n- Innominate stroke rate 1.4% (Mert)",
+  "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
+  "src": "Harky, as quoted by Choudhary; Mert 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "In type A dissection, what does axillary cannulation not improve compared with femoral?",
+  "a": "- **Malperfusion**: OR 0.64, not significant\n- It does favour axillary for in-hospital death and permanent neurological deficit\n- All observational; femoral groups start sicker",
+  "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
+  "src": "2015 meta-analyses, as reported by Abe and Usui 2017",
+  "tag": "trial"
+ },
+ {
+  "q": "What can go wrong when you place an LV vent, and what with a coronary sinus cannula?",
+  "a": "- **Vents**: air entry, bleeding, ventricular or coronary injury with an apical stab\n- **Coronary sinus**: perforation or rupture\n- No rates were found in the sources",
+  "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
+  "src": "Cannulation for bypass 7, complications table",
+  "tag": "complication"
+ },
+ {
+  "q": "What injuries can an ascending aortic cannula cause besides dissection?",
+  "a": "- **Atheroembolism**\n- **Malposition**: in the wall, against the back wall, or in an arch vessel\n- **Jet injury**",
+  "sec": "Cannulation for bypass 7: complications by site, evidence between sites, sizes and viva lines",
+  "src": "Cannulation for bypass 7, complications table",
+  "tag": "complication"
+ },
+ {
+  "q": "Going on bypass: why start forward flow before opening the venous line?",
+  "a": "- To **prove the arterial side is free** first\n- Then drain, and stop ventilating\n- Flush the cardioplegia line and name the temperature\n- Finish dissecting before the clamp",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 31",
+  "tag": "technique"
+ },
+ {
+  "q": "How is the aortic clamp released safely, step by step?",
+  "a": "- De-air the left atrium and root\n- Optional warm \"hot shot\"\n- **Drop the flow**\n- Root vent on, head down\n- **Release**\n- Restore flow",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 31",
+  "tag": "technique"
+ },
+ {
+  "q": "An ACT sits at 200 s after a standard heparin dose. What is it, and what does the 2024 guideline rank first and second?",
+  "a": "- Think **antithrombin deficiency**; give more heparin first\n- Then **antithrombin concentrate (I B)**\n- **FFP only where none is available (IIa C)**\n- Then off-pump or MiECC\n- The TSRA chapter offers FFP or antithrombin as alternatives",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA ch. 31; 2024 CPB guideline 9.3.1",
+  "tag": "drug"
+ },
+ {
+  "q": "The ascending aorta turns blue with a flap on TOE after cannulation. What do you do?",
+  "a": "Iatrogenic type A dissection.\n- Move inflow into the **true lumen (axillary)**\n- Cool\n- Arrest\n- **Replace the ascending aorta**",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 31",
+  "tag": "decision"
+ },
+ {
+  "q": "After caval snares go on, venous return falls. What signs show poor drainage, and how can you improve it?",
+  "a": "- RA not full, PA pressure low, **CVP high**\n- Clear an airlock; check cannula position\n- Table height against the reservoir\n- Add vacuum; upsize the cannula\n- Lower flow and cool if the MAP allows",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 31",
+  "tag": "decision"
+ },
+ {
+  "q": "The heart is empty but venous drainage to the reservoir is poor. What does that mean, and where do you look?",
+  "a": "- **Blood is being lost somewhere**\n- Look for retroperitoneal or peritoneal bleeding\n- Check the abdomen and the haemoglobin",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 31",
+  "tag": "viva"
+ },
+ {
+  "q": "Where does TSRA ch. 31 differ from the 2024 guideline on pump pressure and flow?",
+  "a": "- **Pressure**: chapter aims for a MAP near the age in years, over 75 mmHg when fighting VF or air; guideline 50 to 80 mmHg, and no vasopressors to push above 80\n- **Flow**: chapter 2.1 to 2.5; guideline **2.2 to 2.8 L/min/m²** with a minimum oxygen delivery of **280 mL/min/m² (I A)**",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA ch. 31; 2024 CPB guideline 9.3 to 9.7",
+  "tag": "guideline"
+ },
+ {
+  "q": "Retrograde cardioplegia runs at low pressure and the heart will not arrest. What are the four causes?",
+  "a": "- Catheter is **in the atrium**\n- The **sinus is torn**\n- The **balloon has burst**\n- **Persistent left SVC**: snare it if the innominate vein is a good size, otherwise cannulate it",
+  "sec": "Viva case: cardiopulmonary bypass pitfalls (TSRA Clinical Scenarios ch. 31)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 31",
+  "tag": "viva"
+ },
+ {
+  "q": "In a redo with patent LIMA to LAD and vein grafts to OM and PDA, which territory does each cardioplegia route reach?",
+  "a": "- **Root**: OM and PDA through the vein grafts, but **not** the LIMA-fed LAD\n- **Retrograde**: reaches the LAD territory\n- Doses down the vein grafts and 28 to 32 °C help, but still miss the LAD",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why find and clamp a patent LIMA before arrest in a redo AVR, and what is the alternative?",
+  "a": "- Otherwise it **perfuses and rewarms the LAD territory**\n- Alternative: leave it open and rely on **cold systemic flow**\n- Decide before the clamp goes on",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you place a direct retrograde cardioplegia catheter?",
+  "a": "- Usually with the clamp on\n- **Bicaval cannulation, snares**, small atriotomy\n- Purse-string round the coronary sinus ostium\n- Soft catheter is less traumatic\n- Tip stays **proximal to the middle cardiac vein**, so it feeds both ventricles",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "technique"
+ },
+ {
+  "q": "Why can simultaneous retrograde and vein-graft cardioplegia cause oedema with a direct catheter but less so with an indirect one?",
+  "a": "- **Direct**: the sinus is fully occluded, so simultaneous graft doses could cause oedema\n- **Indirect**: balloons rarely seal completely, which limits oedema",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "physiology"
+ },
+ {
+  "q": "High antegrade line pressure turns out to be a root dissection. What do you do?",
+  "a": "- **Cool through the arterial cannula**: it is distal to the clamp, assuming the tear is confined to the root\n- Prepare to **repair** it\n- Ask for TOE of the ascending and descending aorta",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: \"What are the principles behind cardioplegia?\"",
+  "a": "- Fast **diastolic arrest** after the clamp cuts oxygen demand\n- **Potassium** is the arresting agent\n- Additives: sodium, citrate, magnesium (fewer ventricular arrhythmias)\n- **4 °C** lowers demand further\n- Dextrose: substrate, limits oedema\n- No blood-to-crystalloid ratio shown superior",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "viva"
+ },
+ {
+  "q": "The heart will not stay arrested. In what order do you think, and what comes before any diagnosis?",
+  "a": "- **Decompress the LV first**\n- Then think: **access, collateral flow, myocardial mass**, in that order\n- A hypertrophied heart needs everything plus topical cooling",
+  "sec": "Viva case: myocardial protection pitfalls (TSRA Clinical Scenarios ch. 32)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 32",
+  "tag": "viva"
+ },
+ {
+  "q": "When does the 2024 guideline favour femoral arterial cannulation?",
+  "a": "- When **immediate access** is needed: arrest, dissection, acute bleeding\n- In **minimally invasive** surgery\n- Percutaneous ultrasound guidance and closure devices reduce vascular complications\n- **Bi-flow** femoral cannulas improve distal limb perfusion",
+  "sec": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does vacuum-assisted venous drainage compensate for, and what is its hazard?",
+  "a": "- Compensates for **long narrow femoral cannulas**\n- Hazard: excessive negative pressure introduces **gaseous microemboli**\n- Multistage, swirled multihole or self-expanding cannulas drain well at low negative pressure",
+  "sec": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.1",
+  "tag": "complication"
+ },
+ {
+  "q": "Why is shed pleuropericardial blood harmful if returned directly, compared with vent blood or cell salvage?",
+  "a": "- It is **activated** by negative pressure, blood-air mixing and foreign surfaces; vented blood is less so\n- Direct return raised thrombin-antithrombin complexes and D-dimers\n- Cell salvage gave higher postoperative Hb",
+  "sec": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.2",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does suction technique affect haemolysis on bypass?",
+  "a": "- **Completely blocked** suction tips generate more free Hb than intermittently blocked tips\n- **Smart suction**, which controls negative pressure, reduces free Hb",
+  "sec": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.2",
+  "tag": "technique"
+ },
+ {
+  "q": "Which plasticiser does the 2024 guideline prefer in bypass tubing, and why?",
+  "a": "- **TOTM rather than DEHP (IIa C)**\n- DEHP leaches more than **350-fold** as much as TOTM\n- TOTM is also less toxic\n- DEHP leaches into lipid-containing fluids; no proven link to inflammation",
+  "sec": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.8",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the heparin-albumin coated circuit RCT show about running a lower ACT?",
+  "a": "- ACT about **356 v 560 s**\n- Less bleeding: **529 v 661 mL**\n- No extra thrombin generation at an ACT of 300 s",
+  "sec": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 5.7",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the MECANO trial find about ventilating the lungs on bypass?",
+  "a": "- Single centre, n = 1501; 3 mL/kg, 5/min, PEEP 5 cmH2O v no ventilation\n- Composite **15% v 18%**, OR 0.80 (0.61 to 1.05): **not significant**\n- Post hoc isolated CABG (n = 725): 12.5% v 20.4%, OR 0.56",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "MECANO, via 2024 CPB guideline 7.8",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the PROVECS trial compare, and what was the result?",
+  "a": "- Multicentre, n = 488\n- Ventilation plus recruitment and **PEEP 8 cmH2O** v no ventilation plus CPAP <2 cmH2O\n- Pulmonary complications at 7 days **54.7% v 59.2%**: not significant",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "PROVECS, via 2024 CPB guideline 7.8",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the SIRS trial show about methylprednisolone on bypass?",
+  "a": "- n = 7507, high risk; 250 mg at induction plus 250 mg at start of CPB\n- Death or major morbidity at 30 days **24% in both**\n- More **myocardial injury** with steroid: 13% v 11% (P = 0.002)\n- Respiratory failure 9% v 10%",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "SIRS, via 2024 CPB guideline 7.8",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the DECS trial show about dexamethasone on bypass?",
+  "a": "- n = 4494; **1 mg/kg** single dose before CPB v placebo\n- Composite **7.0% v 8.5%**, RR 0.83 (0.67 to 1.01): not significant\n- Less prolonged ventilation and pneumonia\n- Secondary analysis: effect rose with predicted inflammation risk (preoperative **CRP** the strongest predictor)",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "DECS, via 2024 CPB guideline 7.8",
+  "tag": "trial"
+ },
+ {
+  "q": "What makes a circuit a MiECC?",
+  "a": "- Small prime\n- Tip-to-tip coating\n- **Closed system**, no venous reservoir\n- **Centrifugal** arterial pump (mandatory)\n- Venous bubble trap or air-removal device\n- **Cell salvage** replaces cardiotomy suction\n- Modular type IV integrates vents and venous reservoirs, so it suits all procedures",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 9.1",
+  "tag": "classification"
+ },
+ {
+  "q": "How common is lung injury or respiratory failure after cardiac surgery, and what drives it?",
+  "a": "- Incidence **9%**, with a **sixfold** rise in mortality\n- CPB-driven inflammation and oxidative stress (pulmonary ischaemia-reperfusion injury)\n- Plus positive pressure ventilation, transfusion, surgical trauma and pain",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 7.8",
+  "tag": "complication"
+ },
+ {
+  "q": "What does pooling SIRS and DECS show for steroids on bypass, and what does the 2024 guideline conclude?",
+  "a": "- n = 11 989\n- No reduction in death, MI, stroke, renal failure, new AF or transfusion\n- **More myocardial injury**\n- Less respiratory failure and infection; shorter ICU and hospital stay\n- Routine steroids for lung protection: **III A**, not recommended",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 7.8 to 9.2: lung protection, mesenteric ischaemia, preparation, circuit and priming",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 7.8",
+  "tag": "trial"
+ },
+ {
+  "q": "What evidence supports a checklist for weaning from bypass?",
+  "a": "- No study of perfusionist weaning checklists\n- In simulation, anaesthetists with a checklist did **5 of 9 tasks** significantly better\n- High-fidelity simulation improves performance and adherence\n- Recommendation: checklist before weaning, **I C**",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 11.1",
+  "tag": "guideline"
+ },
+ {
+  "q": "In failed weaning, which structural abnormalities must you exclude on TOE before blaming the ventricle?",
+  "a": "- Intracardiac **shunt**\n- **Valvular regurgitation**\n- **Paraprosthetic leak**\n- **Occluded graft**\n\nSurgical revision if indicated.",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 CPB guideline 11.2, Figure 2",
+  "tag": "decision"
+ },
+ {
+  "q": "What temporary mechanical support options does the 2024 bypass guideline list for difficult weaning?",
+  "a": "- IABP\n- Microaxial flow pumps\n- ECMO and other ECLS\n- Class **IIa B** in difficult weaning\n- The trigger of \"multiple inotropes\" is used variably",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 11.2",
+  "tag": "guideline"
+ },
+ {
+  "q": "Oxygenator inlet pressure climbs during bypass. Which patients are at risk, and what may avoid an oxygenator change?",
+  "a": "- Risk: large BSA, **high HCT** on CPB, previous stroke, emergency surgery\n- Proposed algorithm: **heparin, AT, epoprostenol and haemodilution**\n- Monitoring oxygenator exhaust gases detects failure early",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 12",
+  "tag": "complication"
+ },
+ {
+  "q": "How does the 2024 guideline describe air embolism on bypass: sources, diagnosis and treatment?",
+  "a": "- From circuit, field or vascular access\n- **VAVD** adds risk (reservoir overpressure): monitor reservoir inlet and negative pressures\n- **TOE** confirms\n- Drugs, optimised oxygenation, hypothermia, retrograde cerebral perfusion\n- Hyperbaric oxygen if available",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 12",
+  "tag": "complication"
+ },
+ {
+  "q": "What does ultrafiltration of the residual circuit blood remove, and what do trials show?",
+  "a": "- Removes **water-soluble components only**\n- v unprocessed blood (RCT, n = 200): **no difference**\n- Other RCTs: lower early morbidity and transfusion, less chest drainage, higher Hb",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 11.5",
+  "tag": "trial"
+ },
+ {
+  "q": "Which wash solution is better for cell salvage of residual circuit blood, and on what evidence?",
+  "a": "- **Balanced bicarbonate-buffered** solution\n- Better osmolality and electrolytes than saline\n- In vitro evidence only",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 11.5",
+  "tag": "technique"
+ },
+ {
+  "q": "What gaps in knowledge does the 2024 bypass guideline list?",
+  "a": "- Optimised circuits and **MiECC**: benefits not clarified\n- **Cardioplegia**: insufficient evidence to choose blood, crystalloid or del Nido for specific patients\n- **Arch**: cannulation, perfusion, neuromonitoring, temperature\n- **Difficult weaning**: almost no clear evidence\n- New hardware, monitoring software and AI",
+  "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 13",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the RCTs of mini-sternotomy AVR show for transfusion?",
+  "a": "- Pooled 3 RCTs: RR **0.77 (0.58 to 1.03)**, not significant\n- **Vukovic** (upper hemisternotomy): shorter stay, faster recovery, trend to less transfusion\n- **Hancock** (mini-sternotomy): no reduction in PRBC within 7 days",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): surgical technique and CPB circuit",
+  "src": "2024 EACTS/EACTAIC PBM guideline (with EBCP)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the Akowuah RCT of mini-thoracotomy against sternotomy mitral repair find?",
+  "a": "- Similar safety and repair rate at **1 year**\n- Similar transfusion\n- **More reoperation for bleeding after sternotomy**",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): surgical technique and CPB circuit",
+  "src": "Akowuah RCT, via 2024 PBM guideline",
+  "tag": "trial"
+ },
+ {
+  "q": "What are the drawbacks of MiECC?",
+  "a": "- **Venous air** removal\n- Inadequate pump function with **low preload**\n- Embolisation risk\n- Needs training\n- Use for selected patients by experienced teams",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): surgical technique and CPB circuit",
+  "src": "2024 EACTS/EACTAIC PBM guideline (with EBCP)",
+  "tag": "complication"
+ },
+ {
+  "q": "By how much does cell salvage cut red cell transfusion, and what makes the effect larger?",
+  "a": "- Cochrane (25 RCTs): RR **0.81** (0.73 to 0.89), no increase in blood loss\n- Network meta-analysis: RR **0.59**\n- With **restrictive triggers plus point-of-care testing**: RR **0.22**",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): surgical technique and CPB circuit",
+  "src": "2024 EACTS/EACTAIC PBM guideline (with EBCP)",
+  "tag": "number"
+ },
+ {
+  "q": "Would you use cell salvage in endocarditis or cancer surgery?",
+  "a": "- **Controversial**: gram-positive contamination has been reported\n- Many consider the benefit outweighs the infection risk\n- General caution: processing large volumes causes coagulopathy",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): surgical technique and CPB circuit",
+  "src": "2024 EACTS/EACTAIC PBM guideline (with EBCP)",
+  "tag": "decision"
+ },
+ {
+  "q": "What does autologous priming do, and how large is the benefit?",
+  "a": "- Displaces clear prime with the **patient's own blood** (retrograde or antegrade)\n- NNT to save 1 PRBC unit **>7** (Hofmann); one retrospective RAP study showed no benefit\n- Standardised haematic antegrade repriming cuts prime-related haemodilution to **300 mL**",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): surgical technique and CPB circuit",
+  "src": "2024 EACTS/EACTAIC PBM guideline (with EBCP)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why might heparin resistance follow a preoperative heparin infusion?",
+  "a": "**Antithrombin depletion** by the infusion",
+  "sec": "Bypass and myocardial protection: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "physiology"
+ },
+ {
+  "q": "Define vasoplegia in figures, and give three added risk factors.",
+  "a": "- Mean pressure under **60 to 65 mmHg**\n- Cardiac index over **2.2 L/min/m²**\n- SVR under **800 dyn·s·cm⁻⁵**\n- Not corrected by filling\n- Risk factors: long bypass, low ejection fraction, LVAD implantation",
+  "sec": "Bypass and myocardial protection: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "classification"
+ },
+ {
+  "q": "Which areas of myocardium may retrograde cardioplegia under-perfuse?",
+  "a": "- **RV free wall**\n- **Posterior septum**",
+  "sec": "Bypass and myocardial protection: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "anatomy"
  }
 ]

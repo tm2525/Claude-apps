@@ -1937,5 +1937,117 @@
   "sec": "When not to intervene in aortic stenosis: gap filled from the Atlas audit",
   "src": "FRCS Atlas audit; 2021 ESC/EACTS wording as recalled, not re-read against 2025",
   "tag": "decision"
+ },
+ {
+  "q": "What is published about placing PEARS later, on an already dilating Ross autograft?",
+  "a": "- Published practice is at the **time of the Ross**\n- **No series of late PEARS** on a dilating autograft was found\n- Manufacturer's 2022 register mixes \"aortic valve disease and dilated autograft\" (84 patients)\n- Isolated-PEARS rules would apply (no more than mild AR, root not far past threshold): inference",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Exstent 2022 report; inference in the notes",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is the shape of a Ross autograft harder to predict than that of an aortic root for a PEARS sleeve?",
+  "a": "- The autograft **changes shape once exposed to aortic pressure**\n- It is **devascularised at harvest**\n- The former replicates the autograft (CT of pulmonary trunk), **not the aorta**",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Van Hoof 2022",
+  "tag": "anatomy"
+ },
+ {
+  "q": "At what size and time have pulmonary autografts dissected after a Ross?",
+  "a": "- At least **9** reported\n- **54 to 64 mm**\n- **5 to 18 years** after operation\n- All bicuspid with AR",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Van Hoof, Front Cardiovasc Med 2022",
+  "tag": "number"
+ },
+ {
+  "q": "What went wrong in the Dutch and manufacturer Ross-PEARS series?",
+  "a": "- **Right coronary compression**: reoperation on day 1 (Dutch)\n- **Pseudoaneurysm** at an uncovered spot next to the right coronary button (Dutch)\n- Manufacturer (76): one perioperative death (biventricular failure, right coronary ostial stenosis, hepatic failure); **3 conversions**",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Kougioumtzoglou JTCVS 2025; Exstent 2022 (manufacturer)",
+  "tag": "complication"
+ },
+ {
+  "q": "What proportion of the London Ross-PEARS patients were redo, bicuspid, or needed a later aortic valve replacement?",
+  "a": "- 50 patients over 7 years; youngest 9\n- **38% redo sternotomy** (11 previous AVR); **72% bicuspid**\n- Median stay 6 days\n- **2 later AVR**: rheumatic disease, and iatrogenic autograft cusp damage",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Redondo and Austin, JTCVS Techniques 2024 (abstract only)",
+  "tag": "number"
+ },
+ {
+  "q": "What did sheep experiments show about a mesh sleeve around a pulmonary artery at aortic pressure?",
+  "a": "- 6 to 8 months: autograft-to-aorta ratio **1.11 with mesh**, 1.59 without\n- Mesh incorporated in a fibrotic sheet; **media thinned** with smooth muscle atrophy\n- Composite wall stronger\n- Mesh not custom-made; only 3 controls",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Vanderveken et al, author's manuscript (sheep)",
+  "tag": "trial"
+ },
+ {
+  "q": "Give the viva line on the supported Ross (Pers-Ross).",
+  "a": "\"A free-standing root Ross with a **CT-made mesh** round the autograft, for the patients who dilate: regurgitation, big annulus. Early results from a few centres are good, but **follow-up is under two years**, with no comparative or growth data, and the EACTS 2026 consensus endorses **inclusion and tailored support, not mesh**.\"",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Notes' summary of Ross-PEARS evidence",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the drawbacks of autologous inclusion and of Dacron inclusion for supporting a Ross autograft?",
+  "a": "- **Autologous inclusion**: not for severe mismatch; fails by **cusp prolapse**\n- **Dacron inclusion**: stiff graft; concerns about pulsatility, cusp stress and **stress-shielding atrophy**\n- External Dacron (Linz): adds about 45 minutes; graft about 2 mm larger than the root",
+  "sec": "PEARS and the supported Ross (\"Pers-Ross\"), part 2: PEARS on the pulmonary autograft",
+  "src": "Chalek 2025 (secondary review, status uncertain); CTSNet 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Compare the four aortic root enlargement techniques by incision and valve sizes gained.",
+  "a": "- **Nicks**: non-coronary sinus; **1** size\n- **Manouguian**: left-non commissure into the anterior mitral leaflet; **1 to 2**\n- **Y-incision (Yang)**: left-non commissure, under the annulus to both trigones; **3 to 5**\n- **Konno-Rastan**: through the septum; **2 to 4**",
+  "sec": "The small aortic root: new AATS/STS consensus (December 2026) and what enlargement costs",
+  "src": "J Clin Med 2026;15:9850 (narrative review)",
+  "tag": "technique"
+ },
+ {
+  "q": "What specific complication should you watch for with each root enlargement technique?",
+  "a": "- **Manouguian**: mitral leak, left atrial roof\n- **Y-incision**: mitral or curtain injury, coronary obstruction, learning curve\n- **Konno-Rastan**: heart block, VSD\n- **Nicks**: small gain",
+  "sec": "The small aortic root: new AATS/STS consensus (December 2026) and what enlargement costs",
+  "src": "J Clin Med 2026;15:9850 (narrative review)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the early risk and late benefit of adding root enlargement to AVR?",
+  "a": "- Early mortality **5.4% v 3.4%** in 189,268 patients\n- Curves crossed after **3 years** in favour of enlargement\n- Larger later analysis (**214,266**): no long-term gain\n- Patients were not randomised",
+  "sec": "The small aortic root: new AATS/STS consensus (December 2026) and what enlargement costs",
+  "src": "J Clin Med 2026;15:9850 (narrative review)",
+  "tag": "number"
+ },
+ {
+  "q": "Why enlarge a small root at the first AVR, and what may the Y-incision cost?",
+  "a": "- A surgical valve of **21 mm or less** was linked to **twice the 1-year mortality** after valve-in-valve\n- \"It buys room for the next valve\"\n- Mitral regurgitation worsened in **5 of 52 (9.6%)** after a Y-incision, against 3.3% without enlargement",
+  "sec": "The small aortic root: new AATS/STS consensus (December 2026) and what enlargement costs",
+  "src": "J Clin Med 2026;15:9850 (narrative review); Y-incision series of 52 (AATS abstract)",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is acute paravalvular leak tolerated badly after TAVR for aortic stenosis, and how is it prevented?",
+  "a": "- Acute regurgitation **volume-loads a hypertrophied, pressure-adapted LV**: may precipitate early heart failure\n- Prevent: preprocedural imaging, device selection, sizing, implantation technique, intraprocedural assessment",
+  "sec": "Prosthesis-patient mismatch, paravalvular leak and pacemaker after TAVR: lifetime consequences (Sá and Gallegos, JAHA editorial 2026)",
+  "src": "Sá and Gallegos, J Am Heart Assoc 2026;15:e054322 (editorial, opinion)",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is implantation depth of a self-expanding TAVR valve measured?",
+  "a": "- Mean distance from the **native annular plane** to the most proximal (**deepest LV**) edge of the valve\n- Measured at the **noncoronary or right** coronary cusp and the **left** coronary cusp\n- Higher: fewer conduction disturbances and pacemakers",
+  "sec": "Prosthesis-patient mismatch, paravalvular leak and pacemaker after TAVR: lifetime consequences (Sá and Gallegos, JAHA editorial 2026)",
+  "src": "Sá and Gallegos, J Am Heart Assoc 2026;15:e054322 (editorial, opinion)",
+  "tag": "technique"
+ },
+ {
+  "q": "Which projection gives the cusp-overlap view, and what does it isolate?",
+  "a": "- **Right anterior oblique and caudal**\n- Isolates the **noncoronary cusp**: accurate annular nadir\n- Aligns annulus and delivery system in one plane, minimising marker-band parallax\n- Better view of LVOT and root, less foreshortening",
+  "sec": "Prosthesis-patient mismatch, paravalvular leak and pacemaker after TAVR: lifetime consequences (Sá and Gallegos, JAHA editorial 2026)",
+  "src": "Sá and Gallegos, J Am Heart Assoc 2026;15:e054322 (editorial, opinion)",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is technical success not enough as an end point for TAVR in younger patients, and what should registries capture?",
+  "a": "- Strategy must preserve haemodynamics, LV function, conduction, **coronary access** and reintervention options for life\n- Capture: late gradients, PVL, **pacing burden**, HF hospitalisation, reintervention, survival\n- Ten-year data are reassuring but uncertain in younger patients",
+  "sec": "Prosthesis-patient mismatch, paravalvular leak and pacemaker after TAVR: lifetime consequences (Sá and Gallegos, JAHA editorial 2026)",
+  "src": "Sá and Gallegos, J Am Heart Assoc 2026;15:e054322 (editorial, opinion)",
+  "tag": "viva"
  }
 ]

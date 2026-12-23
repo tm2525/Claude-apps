@@ -574,7 +574,7 @@
   "tag": "viva"
  },
  {
-  "q": "Viva: after thymoma radiotherapy, a man has Kussmaul sign, knock and calcified pericardium. How do you prove constriction and exclude restriction?",
+  "q": "Viva: after thymoma radiotherapy, a man has a raised JVP, a knock and a calcified pericardium. How do you prove constriction and exclude restriction?",
   "a": "- Restriction leads to transplant, not stripping\n- CXR calcification ~40%; CT/MRI thick pericardium ~90% sensitive\n- Echo: septum swings left on inspiration\n- Catheter: square root, RVEDP >⅓ RVSP, equal diastolic pressures, **discordance**\n- Restriction: small heart, poor LV, **BNP high** (not in constriction)\n- Still unsure: biopsy or small thoracotomy",
   "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
   "src": "TSRA Clinical Scenarios 2nd ed. ch. 63",
@@ -684,5 +684,271 @@
   "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
   "src": "TSRA Clinical Scenarios ch. 63; ESC 2025",
   "tag": "viva"
+ },
+ {
+  "q": "Which patients were randomised in HI-PEITHO, and what treatment did the catheter arm receive?",
+  "a": "- Acute PE with **RV:LV ≥1.0**, raised troponin, and at least two of: systolic ≤110 mmHg, heart rate ≥100, respiratory rate >20\n- Overt shock excluded; randomised within 6 hours; 544 patients, 59 sites\n- **Ultrasound-facilitated catheter lysis**, both pulmonary arteries, mean alteplase 16.9 mg over 7.2 h, plus anticoagulation",
+  "sec": "Acute pulmonary embolism: surgical embolectomy outcomes, catheter trials and the 2026 AHA/ACC categories",
+  "src": "HI-PEITHO, NEJM 2026 (from news reports only, paper not read)",
+  "tag": "trial"
+ },
+ {
+  "q": "What complications follow surgical pulmonary embolectomy, per 100 operations (Kalra 2017)?",
+  "a": "- Surgical-site problems **7.0**\n- Gastrointestinal bleeding 3.0\n- Pulmonary bleeding 4.0\n- Other bleeding **10.6**\n56 studies, 1,579 patients",
+  "sec": "Acute pulmonary embolism: surgical embolectomy outcomes, catheter trials and the 2026 AHA/ACC categories",
+  "src": "Kalra, Ann Thorac Surg 2017",
+  "tag": "complication"
+ },
+ {
+  "q": "Which preoperative factors predict higher mortality after surgical pulmonary embolectomy?",
+  "a": "- **Arrest before surgery** (Kalra p<0.001; Rahouma)\n- Inotropes or vasopressors (Rahouma)\n- Ventilation before surgery (Rahouma)\n- Not linked in Kalra: prior lysis (p=0.29), ECMO (p=0.41)\n- Lower mortality: later publication year; male sex",
+  "sec": "Acute pulmonary embolism: surgical embolectomy outcomes, catheter trials and the 2026 AHA/ACC categories",
+  "src": "Kalra, Ann Thorac Surg 2017; Rahouma, J Clin Med 2024 (abstract only)",
+  "tag": "number"
+ },
+ {
+  "q": "Define categories A to E of the 2026 AHA/ACC pulmonary embolism classification.",
+  "a": "- **A**: asymptomatic, incidental\n- **B**: symptomatic, low severity (PESI ≤85, sPESI 0)\n- **C1 to C3**: raised severity score, split by RV imaging and biomarkers\n- **D1/D2**: transient hypotension / normotensive with shock physiology\n- **E1/E2**: persistent hypotension with cardiogenic shock / refractory shock or arrest\n- Respiratory modifier for C to E",
+  "sec": "Acute pulmonary embolism: surgical embolectomy outcomes, catheter trials and the 2026 AHA/ACC categories",
+  "src": "2026 AHA/ACC PE guideline (secondary summary only, Endovascular Today)",
+  "tag": "classification"
+ },
+ {
+  "q": "What secondary results did PEERLESS report at 30 days and in ICU use?",
+  "a": "- 30-day mortality **0.4% against 0.8%** (p=0.62)\n- Readmission 3.2% against 7.9% (p=0.03)\n- ICU stay over 24 hours 19.3% against 64.5%\n- RV:LV reduction the same\n(large-bore thrombectomy against catheter lysis)",
+  "sec": "Acute pulmonary embolism: surgical embolectomy outcomes, catheter trials and the 2026 AHA/ACC categories",
+  "src": "Jaber, Circulation 2025 (PEERLESS, abstract only)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did pulmonary artery pressure and PVR change after endarterectomy in Papworth's most recent cohort?",
+  "a": "- Mean PA pressure **46.3 → 22.4 mmHg**\n- PVR **672 → 242 dyn·s·cm⁻⁵**\n- 30-day mortality **1.9%**, 1-year survival 92.4%\n- 529 patients in under 3 years (the first 529 took 12 years)\n- Mortality fell although preoperative PVR rose across cohorts",
+  "sec": "CTEPH in the UK: Royal Papworth results, and the UCSD levels checked",
+  "src": "Jenkins, Ann Cardiothorac Surg 2022",
+  "tag": "number"
+ },
+ {
+  "q": "How does operating on distal CTEPH affect circulatory arrest time and haemodynamic result (UCSD 2017 to 2021)?",
+  "a": "- Arrest: distal 56.3 min, proximal 40.3 min (p<0.001)\n- Level III **54.9 min**; level IV **63.1 min**\n- PVR: distal 509 → 210; proximal 531 → 222\n- Overall in-hospital mortality 2.0% (794 operations)",
+  "sec": "CTEPH in the UK: Royal Papworth results, and the UCSD levels checked",
+  "src": "Fernandes, Madani, J Heart Lung Transplant 2023",
+  "tag": "number"
+ },
+ {
+  "q": "What is long-term survival after pulmonary endarterectomy at Papworth, and how is support used for complications?",
+  "a": "- 10-year survival **72%** in the first two cohorts\n- Alive at 3 months: 5-year survival **over 90%**\n- ECMO for perioperative complications since 2006\n- Mean age 57.8 years (11 to 89)",
+  "sec": "CTEPH in the UK: Royal Papworth results, and the UCSD levels checked",
+  "src": "Jenkins, Ann Cardiothorac Surg 2022",
+  "tag": "number"
+ },
+ {
+  "q": "Primary pericardial closure is impossible at the end of a cardiac operation. Why might this be, and what are your options?",
+  "a": "- Causes: contracted pericardium, enlarged heart, pericardium harvested for a patch\n- Leave it **open**\n- **PTFE membrane** where a redo is expected\n- Absorbable or biological membrane\n- Relaxing incisions: one small series, no haemodynamic harm\n- None shown better in a randomised trial",
+  "sec": "Pericardial substitutes and closure after cardiac surgery",
+  "src": "Expert Rev Cardiovasc Ther 2012 (industry-linked authors); De Martino 2019",
+  "tag": "viva"
+ },
+ {
+  "q": "What did the randomised trial of pericardial closure show?",
+  "a": "- **Greater retrosternal distance** at 1 week and 3 months\n- **Transient fall** in cardiac index and stroke work index\n- No randomised trial shows more tamponade with closure; some suggest it protects",
+  "sec": "Pericardial substitutes and closure after cardiac surgery",
+  "src": "Expert Rev Cardiovasc Ther 2012 (industry-linked authors); De Martino 2019",
+  "tag": "trial"
+ },
+ {
+  "q": "How does pericardium used inside the heart behave, compared with its use as a pericardial substitute?",
+  "a": "- Autologous: **fibroses**\n- Xenograft: **calcifies** with time in contact with blood, but repairs usually stay stable\n- Infection lower than with prosthetic material\n- As a pericardial substitute, fixed xenograft gives an intense epicardial reaction and most surgeons stopped using it",
+  "sec": "Pericardial substitutes and closure after cardiac surgery",
+  "src": "Expert Rev Cardiovasc Ther 2012 (industry-linked authors); De Martino 2019",
+  "tag": "technique"
+ },
+ {
+  "q": "Viva: what history and signs point to a left-sided or a right-sided atrial tumour?",
+  "a": "- History: previous myxoma, fever, weight loss, haemoptysis\n- **Left**: pulmonary oedema, murmurs, diastolic \"plop\", arrhythmia, emboli to limbs, kidneys, brain or gut\n- **Right**: pulmonary emboli, raised JVP, oedema, ascites\n- Breathlessness that ignores posture and activity suggests obstruction to flow",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 61",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what do the ECG, bloods, CT or CMR and coronary angiogram add in a suspected cardiac tumour?",
+  "a": "- ECG: usually non-specific; bundle branch or complete block possible\n- Bloods: anaemia, raised CRP and ESR\n- CT/CMR: wall penetration, spread outside the heart, tissue type\n- Angiogram: **vascular blush** of malignant ventricular tumours; only if the catheter is unlikely to dislodge tumour",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 61",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: when is a biatrial approach used for an atrial tumour, and what does it cost?",
+  "a": "- Complex tumours\n- Two atriotomies, or one incision from the right superior pulmonary vein area across to the right atrium\n- More room, at a small cost in **later arrhythmia**",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 61",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: a tumour sits high in the SVC and has embolised to the pulmonary artery. How do you cannulate and expose?",
+  "a": "- Central aortic plus femoral multistage venous cannula (21 or 25 F) to just below the right atrium\n- Upper drainage: left jugular or subclavian\n- Mobilise and snare the SVC **above the azygos**\n- Open right atrium onto the SVC laterally; look into the RV\n- **Separate PA incision** for the embolus; brief arrest if distal",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 61",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: which boundaries define Koch's triangle, and why avoid it when resecting a right atrial tumour?",
+  "a": "- **Tendon of Todaro, septal tricuspid leaflet, coronary sinus**\n- Keep out of it, and guard the tricuspid valve\n- Extending the atriotomy: go **laterally** onto the SVC to spare the SA node, or onto the intrapericardial IVC",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 61",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Viva: what proportion of primary cardiac tumours are benign or malignant, and which types are commonest?",
+  "a": "- Benign about **80%** (TSRA Review: 75%): myxoma, then lipoma, then fibroelastoma\n- Fibroelastoma is spread evenly across the four valves\n- Malignant up to **20%**, mostly sarcomas, often before 50, poor survival\n- Myxoma recurrence is rare when stalk and a cuff of septum are removed",
+  "sec": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 61; TSRA Review ch. 83",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you take a history for pulmonary embolism using Virchow's triad, and what else must you ask?",
+  "a": "- **Stasis**: travel, illness, surgery, bed rest\n- **Endothelial injury**: surgery, trauma, lines\n- **Hypercoagulability**: cancer, thrombophilia, oral contraceptive, previous clot\n- For lysis: stroke, brain tumour, recent trauma or surgery",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what do ECG, TTE and TOE show in acute pulmonary embolism?",
+  "a": "- ECG: **tachycardia** above all; T-wave changes, RBBB, atrial arrhythmia; S1Q3T3 uncommon but specific\n- TTE: RV dilatation, septal flattening, right heart clot; **not the pulmonary arteries**\n- TOE: main pulmonary arteries and atria",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what are the three PE risk tiers in TSRA ch. 62, and how does ESC 2019 refine them?",
+  "a": "- **Low**: no shock, no RV dysfunction, normal troponin: anticoagulate\n- **Intermediate**: RV dysfunction and/or troponin rise, normotensive: anticoagulate\n- **High**: shock or hypotension with RV dysfunction: heparin plus lysis or embolectomy\n- ESC 2019 splits intermediate into high and low, and adds PESI and sPESI",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62; ESC 2019",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: what are the absolute contraindications to systemic lysis for PE in TSRA ch. 62, and what does ESC 2019 add?",
+  "a": "- Any haemorrhagic or unexplained stroke\n- Ischaemic stroke within **six months**\n- CNS tumour\n- Major trauma, surgery or head injury within **three weeks**\n- ESC 2019 adds: bleeding disorder, active bleeding",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62; ESC 2019",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: during pulmonary embolectomy clot lies beyond your reach. How do you clear it, and what is the danger?",
+  "a": "- **Choledochoscope** down the branches\n- Open the pleura and gently squeeze the lung: risks **pulmonary haemorrhage**, not done everywhere\n- Circulatory arrest for extensive distal clot, planned in advance\n- Turning the pump flow down briefly helps vision",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: three years after a PE, a man is breathless with PA pressure 64 mmHg. How do you work him up for endarterectomy?",
+  "a": "- This is **CTEPH** (after 1 to 5% of acute PE)\n- **Pulmonary angiography** to place the disease\n- **Right heart catheter** (the wedge can be hard to get)\n- **Lung function**: severe obstructive or restrictive disease argues against surgery\n- Then endarterectomy under hypothermia with intermittent circulatory arrest",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: 72 hours after pulmonary endarterectomy the right middle and lower lobes white out. What is it and what do you do?",
+  "a": "- **Reperfusion injury** (8 to 10%)\n- Ventilate, pressors, diurese, wean oxygen\n- Rarely nitric oxide or ECMO\n- Settles in **7 to 10 days**",
+  "sec": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 62",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: which causes of constrictive pericarditis do you ask about, and which signs reflect high right-sided pressure?",
+  "a": "- Causes: previous pericarditis, infection, renal failure, lupus, rheumatoid disease, **radiotherapy**, infarction, trauma, cardiac surgery\n- Signs: raised JVP, liver, oedema, ascites, effusions\n- **Knock** = abrupt early filling\n- Early symptoms: breathlessness and fatigue; oedema and ascites come later",
+  "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 63",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you strip the left side and back of the heart at pericardiectomy, and what must you not damage?",
+  "a": "- Start on the right; free the left side and diaphragm\n- **Roll the heart to the right** to reach the left pulmonary veins\n- Release the posterior AV groove without damaging the **oesophagus or the TOE probe**\n- With no plane, bleeding comes from raw surfaces, coronaries and veins",
+  "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 63",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you prepare for bleeding before a pericardiectomy?",
+  "a": "- Bypass in the room and the **cannulation plan decided** before starting\n- Groins marked, blood ready\n- Exposing the **femoral vessels first** is reasonable if the dissection looks dangerous\n- The need for bypass cannot be predicted",
+  "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 63",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: a bypass graft is entered during pericardiectomy. What do you do?",
+  "a": "- **Go on bypass**; know the graft's territory; watch ECG and haemodynamics\n- Then one of:\n- Partial heparin, clamp and repair\n- **Vein interposition**\n- Arrest and regraft",
+  "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 63",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: how does ESC 2025 differ from TSRA ch. 63 on constriction: extent, bypass, tricuspid valve and tests?",
+  "a": "- Extent: **complete (radical)** resection; warns against phrenic-to-phrenic only\n- Bypass: most done without it (chapter: often needed on the left)\n- Severe TR: **repair (I C, new)**; chapter silent\n- Multimodality imaging in all (I C); catheter only if inconclusive (IIa C)\n- Surgery within 6 months of symptom onset where needed",
+  "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 63; ESC 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is annulus reversus, and what e′ values separate constriction from restriction?",
+  "a": "- **Medial e′ exceeds lateral e′**: in 75% of constriction\n- Constriction: e′ preserved; with heart failure, >8 cm/s points to constriction\n- Restriction: e′ **≤6 cm/s**\n- Mayo medial e′ criterion: ESC 2025 gives **>8 cm/s** (the Atlas draft gave ≥9)",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA Review ch. 48; ESC 2025; 9 cm/s from FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "Besides e′, which echo signs suggest constriction?",
+  "a": "- Respiratory **septal shift**\n- **Expiratory diastolic flow reversal** in the hepatic veins\n- **>25%** respiratory variation in mitral E velocity",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "number"
+ },
+ {
+  "q": "How often is the pericardium of normal thickness in proven constriction, and what does CT add?",
+  "a": "- **Up to 20%** (ESC 2025; the Atlas draft gave 18%)\n- So normal thickness does not exclude constriction\n- CT shows where calcium lies relative to **myocardium and coronary arteries**",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "ESC 2025; CT point from FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "How do you recognise and treat transient inflammatory constriction?",
+  "a": "- CMR: pericardial **oedema on T2 and late gadolinium enhancement**, with raised CRP\n- NSAID or aspirin with colchicine; low-dose steroid or anti-IL-1 agent\n- Trial of **3 to 6 months** (ESC 2025; the Atlas draft said 2 to 3) before pericardiectomy",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "ESC 2025; TSRA Review ch. 86; steroid and anti-IL-1 from FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Which side of the heart do you free first at pericardiectomy? Give both views in the notes and the reasoning.",
+  "a": "- **Atlas draft**: LV first, then RV, diaphragm, right atrium and cavae; releasing the RV while the LV is encased floods the lungs\n- **TSRA Clinical Scenarios ch. 63**: start on the right; bypass is often needed for the left",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA Clinical Scenarios ch. 63",
+  "tag": "technique"
+ },
+ {
+  "q": "Radiotherapy 18 years ago, septal bounce, severe TR, calcified pericardium, CRP 3, no oedema on CMR. What do you advise?",
+  "a": "- **Burnt-out constriction**: no anti-inflammatory trial\n- **Pericardiectomy**\n- With **tricuspid repair** for severe TR (ESC 2025 class I, level C)\n- Expect transient low output and RV dilatation afterwards",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; tricuspid repair confirmed in ESC 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "How do TSRA and the FRCS Atlas differ on the indication for surgical pulmonary embolectomy?",
+  "a": "- **Atlas draft**: class I when thrombolysis is contraindicated or has failed\n- **TSRA**: primary indications for embolectomy are uncertain\n- TSRA calls RV dysfunction with troponin leak and no shock **submassive** embolism",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA Review ch. 82; FRCS Atlas draft, not checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "CTEPH is inoperable, or pressure stays high after endarterectomy. What treatments remain?",
+  "a": "- **Balloon pulmonary angioplasty**\n- **Riociguat** (soluble guanylate cyclase stimulator)\n- **Lifelong anticoagulation**\n- Inoperable = distal (level IV) disease or prohibitive risk",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked against a primary source",
+  "tag": "decision"
+ },
+ {
+  "q": "What results are quoted for pulmonary endarterectomy at high-volume centres?",
+  "a": "- Atlas draft: in-hospital mortality under **2 to 4%**, 5-year survival over 85 to 90%\n- ESC/ERS 2022: peri-operative mortality **under 2.5%**, survival about 90% at 3 years\n- TSRA: mortality \"as low as 5%\"",
+  "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; ESC/ERS 2022; TSRA Review ch. 82",
+  "tag": "number"
  }
 ]

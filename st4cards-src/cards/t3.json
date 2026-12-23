@@ -488,5 +488,26 @@
   "sec": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
   "src": "TSRA ch. 9 (Rotar, Martin), US guidance",
   "tag": "decision"
+ },
+ {
+  "q": "Who can enter VALOR and which SABR doses are used?",
+  "a": "- Biopsy-proven stage I NSCLC **5 cm or less**, fit for anatomical resection\n- FEV1 and DLCO each **at least 40%**; Karnofsky 70 or more; PET-CT within 60 days\n- Peripheral: **18 Gy x 3**, 14 Gy x 4 or 11.5 Gy x 5\n- Central: **10 Gy x 5**",
+  "sec": "SABR against surgery: status of the randomised trials and the 10-year revised STARS data",
+  "src": "ClinicalTrials.gov NCT02984761",
+  "tag": "trial"
+ },
+ {
+  "q": "How does STABLE-MATES define high risk for lobectomy, and what is its hypothesis?",
+  "a": "- Major: e.g. FEV1 or DLCO **50% or less**; or two minor, e.g. **age 75 or more**\n- Peripheral NSCLC up to 4 cm, ECOG 0 to 2\n- Hypothesis: SABR gives **better 3-year survival** than sublobar resection",
+  "sec": "SABR against surgery: status of the randomised trials and the 10-year revised STARS data",
+  "src": "ClinicalTrials.gov NCT02468024",
+  "tag": "trial"
+ },
+ {
+  "q": "Why might SABR patients in revised STARS look better than the surgical controls, and what did quality of life show?",
+  "a": "- **EBUS staging in 100% of SABR** against 25% of surgical patients: occult nodes found at operation (11%)\n- SF-12 scores and financial burden: **no difference** in survivors\n- Median OS: not reached after SABR, 11.4 years after VATS lobectomy",
+  "sec": "SABR against surgery: status of the randomised trials and the 10-year revised STARS data",
+  "src": "Kleber, ASTRO 2025 abstract 268 (conference abstract)",
+  "tag": "viva"
  }
 ]

@@ -3883,5 +3883,376 @@
   "sec": "Bicaval against biatrial implantation: gap filled from the Atlas audit",
   "src": "Atlas audit gap fill; textbook account consistent with TSRA (figures not quoted)",
   "tag": "technique"
+ },
+ {
+  "q": "Give the typical and haemodynamic features of SCAI stage A.",
+  "a": "- Typical: normal JVP, warm, strong pulses, normal mentation, normal lactate, SBP **100 or more** or at baseline\n- If measured: CI **2.5 or more** (if acute), CVP 10 or less, PCWP 15 or less, PA saturation 65% or more\n- The 2026 draft prints CVP under 10 and PCWP under 15",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2022 update (JSCAI, full text); 2026 public-comment draft",
+  "tag": "classification"
+ },
+ {
+  "q": "What defines SCAI stage B?",
+  "a": "- Raised JVP but **warm, with normal lactate**\n- SBP under **90**, MAP under **60**, or a fall over **30 mmHg**\n- HR 100 or more\n- May include crackles, minimal acute renal impairment, raised BNP",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2022 update (JSCAI, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "Which findings in SCAI stage C are typical, and which are only \"may include\"?",
+  "a": "- Typical: volume overload, **lactate 2 mmol/L or more**; CI under **2.2**, PCWP over 15 (invasive haemodynamics strongly recommended)\n- May include: cold, clammy, mottled; urine under 30 mL/h; creatinine rise; abnormal liver tests",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2022 update (JSCAI, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the typical and possible features of SCAI stage E?",
+  "a": "- Typical: usually unconscious, **lactate 8 mmol/L or more**, profound hypotension despite maximal support\n- May include: near pulselessness, repeated defibrillation, CPR, bolus vasopressors, pH under 7.2 **or** base deficit over 10 mEq/L\n- Prospectively: cardiovascular collapse or CPR in progress",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2022 update (JSCAI, full text)",
+  "tag": "classification"
+ },
+ {
+  "q": "How can lactate mislead in staging cardiogenic shock?",
+  "a": "- Above 2 means at least **stage C**\n- Chronic heart failure: **low index with a normal lactate**\n- Rises for non-cardiac reasons: gut ischaemia, compartment syndrome\n- Hypoperfusion without hypotension carries higher mortality than hypotension with normal perfusion",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2022 update (JSCAI, full text)",
+  "tag": "physiology"
+ },
+ {
+  "q": "In cardiogenic shock, which PA catheter indices point to RV failure, and what does that change?",
+  "a": "- **RA to wedge ratio** and **PA pulsatility index** (no thresholds given in the 2022 paper)\n- They pick out patients needing **right-sided or biventricular support**\n- 2026 draft RV markers: cardiac power output 0.75 or less, CVP over 10, wedge or PA diastolic over 15 mmHg",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2022 update (JSCAI, full text); 2026 draft (CPO unit not printed)",
+  "tag": "decision"
+ },
+ {
+  "q": "Who counts as SCAI stage A in the 2026 update?",
+  "a": "Must be a **clear, actionable risk**:\n- Large infarct\n- High-risk PCI\n- VT ablation\n- Transcatheter valve work in decompensated patients\n- Advanced HF: inotrope dependence, more than one admission a year, cardiorenal syndrome, NYHA III to IV",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2026 update (abstract and public-comment draft; quote \"as drafted\")",
+  "tag": "classification"
+ },
+ {
+  "q": "What does the 2026 SCAI update say about lactate targets and drug load?",
+  "a": "- Recheck lactate at **2 to 3 hours**\n- Restore organ perfusion within **24 hours** of reaching stage C (\"door to lactate clearance\")\n- No numerical clearance target\n- **Vasoactive-inotropic score** to express drug intensity: high or rising predicts death; no stage cut-offs",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2026 update (abstract and public-comment draft; quote \"as drafted\")",
+  "tag": "decision"
+ },
+ {
+  "q": "What practice points does the 2026 SCAI update give for managing shock before and in hospital?",
+  "a": "- Start staging **before hospital**\n- Avoid large fluid boluses unless volume depleted\n- Low threshold to leave a **PA catheter** in\n- Shock team review from the emergency department\n- Nurses flag a change of stage\n- Kidney and liver tests can lag 12 to 24 hours or more",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2026 update (abstract and public-comment draft; quote \"as drafted\")",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes post-cardiotomy shock according to the 2026 SCAI update?",
+  "a": "- Poor myocardial protection\n- Long bypass or clamp time\n- Technical problems\n- Ongoing ischaemia\n- Poor reserve\n\nNo surgery-specific SCAI thresholds. Suggested use: triage, prognosis, and earlier or planned tMCS.",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2026 update (abstract and public-comment draft; quote \"as drafted\")",
+  "tag": "complication"
+ },
+ {
+  "q": "How is mixed shock recognised and labelled in the 2026 SCAI update?",
+  "a": "- About **20%** of cardiac ICU shock\n- SVR under **1,000 to 1,200** dyn·s/cm⁵ supports a vasodilatory component\n- In vasodilatory shock, output under **6 L/min** despite filling suggests a cardiac component\n- SHOCK registry: 18% of AMI shock had low SVR, 80% of those culture-negative\n- Label as primary (cardiac first) or secondary",
+  "sec": "SCAI SHOCK stages: the 2022 update read in full, and the 2026 update",
+  "src": "SCAI 2026 update (abstract and public-comment draft; quote \"as drafted\")",
+  "tag": "classification"
+ },
+ {
+  "q": "How should the LVAD outflow graft be fashioned and placed (ISHLT 2023)?",
+  "a": "- Bevelled, optimally **45 to 60 degrees**, cut to length\n- To the lateral aspect of the **greater curvature of the proximal ascending aorta**\n- Graft lies **lateral to the right atrium** so sternal closure does not compress it\n- Class I, C\n- Complete wrapping, particularly with Gore-Tex membrane: **III**, C",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "technique"
+ },
+ {
+  "q": "How should the driveline be tunnelled at LVAD implant (ISHLT 2023)?",
+  "a": "- **Within the rectus sheath**; exit site chosen pre-op by body habitus and clothing (I, C)\n- Entire **velour within the subcutaneous tunnel**, so the exit site is a silicone-skin interface (I, C)\n- External fixation during initial healing (I, C)\n- Double tunnel: towards the umbilicus, then left upper quadrant (IIb, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "technique"
+ },
+ {
+  "q": "Where is the LVAD inflow placed, and what is done to the apex and before start-up?",
+  "a": "- Core and implant at the **LV apex or anterolaterally** (I, C)\n- Inspect the apex; remove obstructing trabeculae or **LV thrombus** (IIa, C)\n- **Meticulous de-airing** before starting (I, C)\n- CO2 field flooding (IIb, C)\n- Continuous TOE during start-up for RV function and LV unloading (I, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "technique"
+ },
+ {
+  "q": "What anaesthetic set-up does ISHLT 2023 recommend for LVAD implantation?",
+  "a": "- Large-bore cannula, central line, **PA catheter**, arterial line (I, B)\n- Reprogramme the cardiac rhythm device pre-op (I, B, new)\n- TOE by physicians with advanced training (I, B)\n- Ventilate to normal pH with pCO2 **under 40 mmHg**, ideally over 35 (IIa, C)\n- LA pressure line in selected patients (IIb, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is aortic valve disease handled at LVAD implantation (ISHLT 2023)?",
+  "a": "- More than mild AR: address; **bioprosthetic AVR** if needed (I, C); closure techniques in selected patients (IIb, C)\n- AS of any degree with more than mild AR: consider bioprosthetic AVR (I, C)\n- Severe AS with potential for recovery: AVR regardless of AR (IIb, C)\n- Mechanical AVR: replace with bioprosthesis (I, B)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "How are mitral stenosis and existing mitral prostheses handled at LVAD implantation (ISHLT 2023)?",
+  "a": "- Significant **mitral stenosis must be addressed** (I, C): commissurotomy or bioprosthetic MVR on the beating decompressed heart\n- Functioning **mechanical mitral** valve: routine replacement is **III**, C\n- Functioning bioprostheses need not be removed (I, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "When is an LVAD alone contraindicated by a structural lesion, and when is off-pump implantation ruled out?",
+  "a": "- LVAD alone with an **unrepairable VSD or free wall rupture**: III, C\n- **Off-pump** implantation with **intracardiac thrombus**: III, C\n- Otherwise implantation and exchange may be done without CPB via sternotomy or thoracotomy (IIb, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe the less invasive LVAD implant, and when is full redo sternotomy preferred?",
+  "a": "- **Limited left lateral thoracotomy** over the apex for the pump\n- Aortic anastomosis via **upper hemisternotomy or right anterior thoracotomy** (IIa, C)\n- Selected patients in centres with expertise and volume (IIa, B)\n- Full redo sternotomy if concomitant valve or aortic aneurysm repair needed (IIa, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "technique"
+ },
+ {
+  "q": "When and how should a durable LVAD be exchanged (ISHLT 2023)?",
+  "a": "- **Early** for pump thrombosis progressing despite initial management (IIa, C)\n- Minimal incisions (subcostal, thoracotomy) or full sternotomy by component and extent of infection or thrombus (IIa, C)\n- Different LVAD for recurrent thrombosis (IIb, C)\n- Infection: **distinct operative fields** (IIb, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "How is RV failure prevented or treated during LVAD implantation (ISHLT 2023)?",
+  "a": "- Optimise selective inotropes, pulmonary vasodilators, oxygenation and **heart rate** (AV pacing if needed) (I, C)\n- **Inhaled nitric oxide**, prostaglandins and PDE-3 inhibitors such as milrinone (IIa, C, new)\n- PA catheter after separation from CPB (IIa, C)\n- Avoid excess LV unloading when raising speed",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "drug"
+ },
+ {
+  "q": "What does ISHLT 2023 say about haemostatic agents, transfusion and pericardial closure at LVAD implant?",
+  "a": "- Careful surgical haemostasis (I, C)\n- **Protocol-directed transfusion** for coagulopathy (I, C)\n- Selective sealants (IIb, C)\n- **Liberal haemostatic agents: III**, C (adhesions at reoperation)\n- Pericardial patch in selected patients to shield the graft and RV at re-entry (IIa, C)",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 3 summary, intraoperative and early postoperative LVAD management",
+  "src": "ISHLT 2023 MCS guidelines, TF3 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "How did ISHLT 2023 change its advice on digoxin, PDE-5 inhibitors and intermittent aortic valve opening after LVAD?",
+  "a": "- **Digoxin** for RV (IIb): from \"may be used\" to not well studied, reasonable adjunct\n- **PDE-5 inhibitor** for PH with RV dysfunction (IIb): \"might be considered\", effect uncertain\n- **AV opening** (IIb, B): only if unloading and perfusion are not compromised; unknown for HeartMate 3-type pumps",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 4 summary table, what changed from 2013",
+  "src": "ISHLT 2023 MCS guidelines, TF4 summary table",
+  "tag": "drug"
+ },
+ {
+  "q": "An LVAD patient needs emergency non-cardiac surgery on warfarin. How is anticoagulation reversed and restarted?",
+  "a": "- Rapid reversal with **FFP or prothrombin complex concentrate** (I, B)\n- Vitamin K with caution: slower onset\n- Resume warfarin and antiplatelet when bleeding risk is acceptable; **bridge with heparin** until INR in range (I, B)\n- 2023 wording for reversal in bleeding: raised INR plus **life-threatening** bleeding",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 4 summary table, what changed from 2013",
+  "src": "ISHLT 2023 MCS guidelines, TF4 summary table (2013 text continued)",
+  "tag": "decision"
+ },
+ {
+  "q": "How did the 2013 ISHLT criteria define proven, probable and possible MCS-specific infection?",
+  "a": "- **Proven**: microbiological or histological confirmation at explant, or 2 major criteria\n- **Probable**: 1 major + 3 minor, or 4 minor\n- **Possible**: 1 major + 1 minor, or 3 minor\n\n**Removed in 2023**, replaced by the ISHLT infection nomenclature.",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 4 summary table, what changed from 2013",
+  "src": "ISHLT 2023 MCS guidelines, TF4 summary table",
+  "tag": "classification"
+ },
+ {
+  "q": "What should be monitored when antithrombotics are held in an LVAD patient, and what if the pump sounds worrying alarms?",
+  "a": "- Held antithrombotics: patient, pump parameters and **haemolysis markers** (2013 listed pump housing)\n- Functioning pump with worrying alarms: **urgent transfer to the implanting centre**\n- Major dysfunction not fixable by external driveline repair: **exchange or transplant**",
+  "sec": "ISHLT 2023 MCS guidelines: Task Force 4 summary table, what changed from 2013",
+  "src": "ISHLT 2023 MCS guidelines, TF4 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "What must be in place at home before an LVAD patient is discharged (ISHLT 2023)?",
+  "a": "- **Uninterrupted electricity**: grounded outlets, no extension cords or switched outlets, company notified, power-loss plan (I, C)\n- Working telephone; patient can page the MCS team (I, C)\n- Layout to minimise falls and let family hear alarms (IIa, C)\n- Discharge checklist (IIa, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ISHLT 2023 say about caregivers and social support for LVAD patients?",
+  "a": "- Primary caregiver **shows competence** with the device and alarm responses (I, C)\n- Team designee interviews patient and family on depth of support; a formal **\"social contract\"** may be needed (I, C)\n- Survey of preparedness for home, reviewed at intervals (IIb, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ISHLT 2023 say about driving and flying with a durable LVAD?",
+  "a": "- **Private driving**: with restored functional capacity, risk similar to HF patients with an ICD (IIb, C)\n- **Commercial driving**: not recommended (III, C)\n- **Flying**: stable, normally functioning device, enough batteries or on-board recharging (I, C)\n- No flying if unstable, device dysfunction, or not stabilised after recent admission (III, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "When is echo indicated after durable LVAD implantation?",
+  "a": "- Pre-operatively and routinely after implant for **recovery and pump function**; sets pump parameters (I, B)\n- Suboptimal pump function or congestive/low-output symptoms (I, B)\n- Frequency set by the programme, at least **annually** (IIa, C, new)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "You suspect LVAD outflow graft obstruction. What is the test and what does it show?",
+  "a": "- **CT angiography** if renal function permits (I, C, new)\n- 3D reconstruction shows **thrombosis, external compression, twisting or kinking**\n- CTA is also useful when other imaging is unrevealing (I, B)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "How often are exercise capacity and quality of life measured after LVAD implantation?",
+  "a": "- CPET and/or 6MWT: **3 months, 6 months, 6-monthly to 2 years, then yearly** (IIa, C)\n- HRQOL: baseline, then the same intervals (IIa, B)\n- All who are able should enrol in cardiac rehabilitation (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "number"
+ },
+ {
+  "q": "What is checked at every LVAD clinic visit?",
+  "a": "- Driveline, exit site and components (I, C)\n- **Alarm history and downloads**; review and adjust pump parameters\n- Driveline position and binder or immobilisation (I, C)\n- Laboratory tests at regular intervals (I, C)\n- Coordinator phone calls between visits (IIa, B)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "When is right heart catheterisation class I after LVAD, and why in transplant candidates?",
+  "a": "- Persistent or recurrent HF symptoms, **RV failure or device malfunction** (I, B)\n- Regularly in patients evaluated for or listed for **transplant** (I, A)\n- Because irreversible pulmonary hypertension causes **early graft dysfunction**",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 1",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "What antithrombotic regimen does ISHLT 2023 recommend for outpatients with a durable LVAD?",
+  "a": "- **Warfarin** to the INR range set by each device manufacturer (I, B)\n- **Aspirin 81 to 325 mg** daily may be added (I, C)\n- Antiplatelets beyond aspirin per manufacturer (I, C)\n- Platelet function testing to guide dose and number (IIb, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "drug"
+ },
+ {
+  "q": "How does ISHLT 2023 define late right heart failure after LVAD?",
+  "a": "- Onset **over 30 days** after LVAD (I, C, new)\n- Requires symptoms and signs **plus** mechanical RV support or restarting inotropes, vasopressors or IV diuretics\n- Delayed form: 14 days to under 6 months; late form printed as \"(6 months)\", symbol missing in the source\n- Lowers pump flow and pulsatility",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "classification"
+ },
+ {
+  "q": "An LVAD patient has an unexpected fall in haemoglobin and dark urine. What do you do?",
+  "a": "- **Screen for haemolysis** (I, C)\n- With altered pump function: **admit**, optimise anticoagulation and antiplatelets, possible **pump exchange** (I, B)\n- Periodic routine LDH and plasma-free Hb with Hb/Hct is IIa, C",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "When is antibiotic prophylaxis given to an LVAD patient, and when not?",
+  "a": "**Reasonable** (IIa, C; not studied in DMCS):\n- Dental work manipulating gingival or periapical tissue, or perforating oral mucosa\n- Abscess incision and drainage\n\n**Not** (III, C):\n- Respiratory, GI or urogenital procedures\n- Local anaesthetic in non-infected tissue, superficial caries, dental X-rays, suture removal",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ISHLT 2023 advise on ICDs after LVAD implantation?",
+  "a": "- Pre-existing ICD: reactivate after surgery; interrogate every **3 months** (IIa, C)\n- No prior ventricular arrhythmia: reasonable to **defer** a primary-prevention ICD (IIa, B)\n- Change the generator only if for **secondary prevention** (IIa, C)\n- Maximise anti-tachycardia pacing, minimise shocks (IIa, B)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "Why are subcutaneous ICDs a problem with an LVAD?",
+  "a": "- **Electromagnetic interference** and inappropriate shocks\n- New secondary-prevention device: current S-ICDs **not recommended** (III, C)\n- Pre-existing S-ICD must be **reprogrammed** after LVAD (IIa, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "An LVAD patient has recurrent VT. How do you approach it?",
+  "a": "- Poor flows or compromise: **cardiovert** (I, C)\n- Reversible causes: electrolytes, drug toxicity (I, C)\n- Continuous-flow pump: consider a **suction event** (IIa, C)\n- Amiodarone, beta-blockers (IIa, C)\n- Recurrent symptomatic VT: **catheter ablation** (IIa, B)\n- Frequent shocks with few or no symptoms: consider ICD inactivation (IIa, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ISHLT 2023 say about CRT and atrial fibrillation in LVAD patients?",
+  "a": "- CRT: **no clear benefit** from continued biventricular pacing; switching off the LV lead may save battery (IIb, C)\n- AF with rapid rates compromising the pump: **cardiovert** (I, C)\n- AF not affecting the pump: follow the ACC/AHA AF guideline (IIa, C)\n- Digoxin may help AF with rapid ventricular response",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ISHLT 2023 advise on obesity in LVAD outpatients, and on planning for the end of life?",
+  "a": "- BMI over **30 kg/m²**: encourage weight loss (IIa, C)\n- **Bariatric surgery** if diet and exercise fail (IIb, C, new)\n- **Palliative care consultation before implant** if available, with advance directive, especially destination therapy (I, C)\n- Ethics consultation if no consensus about stopping support (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: outpatient management of durable MCS (Task Force 5 summary) part 2",
+  "src": "ISHLT 2023 MCS guidelines, TF5 summary table",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which staff fall into each of the four LVAD training tiers, and who gets hands-on training?",
+  "a": "- **Basic**: radiology, transport, nutrition, social work\n- **General**: cath lab, endoscopy, echo, ID, community emergency teams\n- **Advanced**: cardiac nurses, cardiology fellows, cardiac anaesthesia, ED, critical care\n- **Expert**: DMCS surgeons, cardiologists, coordinators\n- Hands-on: advanced and expert only",
+  "sec": "ISHLT 2023 MCS guideline: programme quality, staffing and education (Task Force 9)",
+  "src": "ISHLT 2023 MCS guidelines, TF9, Table 1",
+  "tag": "classification"
+ },
+ {
+  "q": "Which complications most compromise LVAD device success, and how often should a programme compare its rates with benchmarks?",
+  "a": "- **Stroke**, device malfunction, major or lower GI bleeding, infection, right heart failure\n- Compare serious adverse event rates with benchmarks **at least annually** (I, B)\n- Mortality should be reviewed **by centre and by surgeon**",
+  "sec": "ISHLT 2023 MCS guideline: programme quality, staffing and education (Task Force 9)",
+  "src": "ISHLT 2023 MCS guidelines, TF9",
+  "tag": "number"
+ },
+ {
+  "q": "Which patient-reported and functional measures should an MCS programme review (ISHLT 2023)?",
+  "a": "- Generic and specific quality of life: **EQ-5D, KCCQ, QOLVAD**\n- Functional capacity: **6MWT or 5 m walk**\n- Class I, C\n- Identify and fix barriers to testing (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: programme quality, staffing and education (Task Force 9)",
+  "src": "ISHLT 2023 MCS guidelines, TF9",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does a new MCS programme need, and how often are expert-tier staff certified (ISHLT 2023)?",
+  "a": "- Defined leadership skills, facilities, subspecialty consultants (e.g. neurology, infectious diseases), financial and administrative support\n- No transplant on site: **active link with a transplant centre** (I, C)\n- Expert tier: **annual** competency training and certification (I, C)",
+  "sec": "ISHLT 2023 MCS guideline: programme quality, staffing and education (Task Force 9)",
+  "src": "ISHLT 2023 MCS guidelines, TF9",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did ECLS-SHOCK show, and why can it not be applied to postcardiotomy rescue?",
+  "a": "- Infarct-related shock with planned early revascularisation\n- 30-day mortality **47.8%** with routine early ECLS against **49.0%** with usual care\n- It was **not a trial of postcardiotomy rescue**",
+  "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; figures confirmed against NEJM 2023",
+  "tag": "trial"
+ },
+ {
+  "q": "When should post-cardiotomy ECLS be started, at what flow, and how is LV distension first managed?",
+  "a": "- Before end-organ injury or anaerobic metabolism: **lactate under 4 mmol/L** (I, B)\n- Initial VA flow **4.5 to 5 L/min** or more\n- LV distension: conservative measures including an **IABP** first (I, B)",
+  "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "2020 EACTS/ELSO/STS/AATS PC-ECLS consensus (checked against full text)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is acute cellular rejection of a heart transplant graded and treated?",
+  "a": "- ISHLT revised grading **0R to 3R** on endomyocardial biopsy; **2R or worse**: high-dose IV methylprednisolone (Atlas, not checked)\n- TSRA: grades 0 to 3; **methylprednisolone 1 g daily for 3 days** for rejection with haemodynamic compromise",
+  "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA Review ch. 74; R grading from FRCS Atlas draft, not checked",
+  "tag": "classification"
+ },
+ {
+  "q": "How is primary graft dysfunction defined and managed after heart transplantation?",
+  "a": "- Within **24 hours**; graded mild, moderate or severe (ISHLT)\n- **Severe**: support beyond an IABP is needed\n- Start **VA-ECMO early** to rest the graft\n- Leading cause of early death (TSRA)",
+  "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; TSRA for early death",
+  "tag": "complication"
+ },
+ {
+  "q": "By which two methods are DCD hearts recovered, and how does survival compare with DBD?",
+  "a": "- **Normothermic regional perfusion**\n- **Ex situ machine perfusion** (Organ Care System)\n- Survival stated as comparable to donation after brain death (not checked)",
+  "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "TSRA Review ch. 73 for Organ Care System; NRP and survival FRCS Atlas draft, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "Describe INTERMACS profiles 1 to 7 in outline.",
+  "a": "- **1**: critical cardiogenic shock, \"crash and burn\"\n- **2**: progressive decline on inotropes\n- **3**: stable but inotrope-dependent\n- **4 to 7**: resting symptoms through to exertion-limited, \"walking wounded\"",
+  "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
+  "src": "Profiles 1-2 ISHLT 2023; others FRCS Atlas draft, not checked",
+  "tag": "classification"
  }
 ]

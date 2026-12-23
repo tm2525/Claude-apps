@@ -733,5 +733,26 @@
   "sec": "Echocardiography in congenital heart disease: transthoracic views, intraoperative TOE and residual lesions",
   "src": "Puchalski et al., JASE 2019",
   "tag": "decision"
+ },
+ {
+  "q": "Where is a sinus venosus defect, and which veins are anomalous?",
+  "a": "- **Outside the oval fossa**, where the SVC enters the right atrium\n- Right **upper**, sometimes **middle**, pulmonary veins enter near the SVC orifice or into the SVC\n- A secundum defect or patent foramen may coexist",
+  "sec": "Sinus venosus defect and partial anomalous pulmonary venous connection: choosing the repair",
+  "src": "Duncan, Oper Tech Thorac Cardiovasc Surg 2006 (read in full)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you keep both pathways open with an intra-SVC baffle, and where is the incision?",
+  "a": "- Incision in the SVC **just in front of the veins**, carried into the atrium; higher and more posterior than for a secundum defect\n- Upper end: **wider bites on the patch than on the SVC**\n- Patch a little redundant, not bulky\n- Second pericardial patch or appendage flap widens the junction",
+  "sec": "Sinus venosus defect and partial anomalous pulmonary venous connection: choosing the repair",
+  "src": "Duncan, Oper Tech Thorac Cardiovasc Surg 2006 (read in full)",
+  "tag": "technique"
+ },
+ {
+  "q": "Where does the sinus node artery run at the cavo-atrial junction, and when is it at risk in sinus venosus repair?",
+  "a": "- Usually from the **right coronary**, sometimes the circumflex\n- Usually passes **in front of** the junction; less often behind or encircling\n- **Retrocaval or encircling**: at risk from the caval incision, so choose another repair",
+  "sec": "Sinus venosus defect and partial anomalous pulmonary venous connection: choosing the repair",
+  "src": "Duncan, Oper Tech Thorac Cardiovasc Surg 2006 (read in full)",
+  "tag": "anatomy"
  }
 ]

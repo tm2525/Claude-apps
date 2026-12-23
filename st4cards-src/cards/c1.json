@@ -1272,5 +1272,222 @@
   "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
   "src": "Summary; OpenAnesthesia 2025",
   "tag": "physiology"
+ },
+ {
+  "q": "At which three places on the mitral annulus are suture bites kept shallow, and why?",
+  "a": "- **Anterolateral commissure and P1**: circumflex artery\n- **Posterior annulus**: coronary sinus\n- **Posteromedial commissure and right trigone**: bundle of His",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Session notes 18 Nov 2026; Front Cardiovasc Med 2018 for the relations",
+  "tag": "technique"
+ },
+ {
+  "q": "Which aortic cusps are at risk from anterior mitral sutures, and how do you protect them?",
+  "a": "- **Non-coronary and left coronary** cusps, against the base of the anterior leaflet\n- Safety zone **6 to 10 mm**\n- Keep sutures **in the hinge and out of the curtain**",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Front Cardiovasc Med 2018; session notes",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which mitral scallops does each papillary muscle support?",
+  "a": "- **Anterolateral**: A1, P1 and the adjoining half of A2 and P2\n- **Posteromedial**: A3, P3 and the other half\n- So each muscle sends chordae to **both leaflets**",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "e-echocardiography anatomy course (secondary source)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What happens when a primary chorda ruptures, compared with cutting a secondary chorda?",
+  "a": "- **Primary (marginal)**: insert on the free edge and prevent prolapse; rupture gives **flail or prolapse**\n- **Secondary**: insert on the ventricular surface; cutting one does **not** cause regurgitation",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Dal-Bianco and Levine 2013; Cardioserv (secondary)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What are the strut chordae, and what do they do?",
+  "a": "- **Two** thick rough-zone chordae to the **anterior leaflet**\n- At the **4 and 8 o'clock** positions\n- Carry a greater load than marginal chordae\n- Two were present in every heart in the 2020 series",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Lam 1970; Natl J Clin Anat 2020; Taylor, Perfusion 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How constant is the three-scallop posterior mitral leaflet?",
+  "a": "- Three scallops in **46 of 50** hearts\n- A large **middle scallop** in 42",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Ranganathan, Circulation 1970",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How common is circumflex injury in mitral surgery, and by what mechanism?",
+  "a": "- **0.3 to 1.8%** of mitral operations\n- Annular sutures **distort or occlude** the artery",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Bonn series 2025; Dumps 2023",
+  "tag": "complication"
+ },
+ {
+  "q": "Where along the annulus is the circumflex closest, and why is this debated?",
+  "a": "- **P1 / left appendage** region: Dumps 2023 and the 2020 anatomical study\n- **P2**: a cadaveric study, with means of about 7 to 8 mm and no difference by dominance\n- So the site of greatest risk is **not agreed**",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Dumps 2023; Thorac Cardiovasc Surg 2020; cadaveric study",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What did the Bonn surgical CT series find for circumflex-to-annulus distance?",
+  "a": "- Median **5.3 mm**\n- Under **4 mm in 23.6%**\n- CT gives larger distances than anatomical studies (about 6 to 7 mm in normal hearts)",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Bonn CT series 2025; EuroIntervention 2019",
+  "tag": "number"
+ },
+ {
+  "q": "Why does papillary muscle rupture usually affect the posteromedial muscle, and when is the anterolateral at risk?",
+  "a": "- Posteromedial: **single supply**, so an **inferior infarct** can rupture or tether it\n- Anterolateral: protected unless **both** the LAD (diagonal) and circumflex (marginal) territories are lost",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "EuroIntervention 2015; Cardiol J 2022; TSRA ch. 45",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which operation is done for papillary muscle rupture after infarction?",
+  "a": "- **Emergency** surgery\n- Usually **replacement**, preserving what remains\n- Sometimes reimplantation of a single head\n- CABG in almost half",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Ann Cardiothorac Surg operative strategies; reimplantation is teaching from memory",
+  "tag": "technique"
+ },
+ {
+  "q": "What causes systolic anterior motion after mitral repair, and which three surgical changes correct it?",
+  "a": "- Cause: **excess leaflet height** brings the anterior leaflet and chordae into the outflow tract\n- Reduce **posterior leaflet height**\n- **Shorter neochordae**\n- **Larger ring**",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "Session notes, checked against TSRA ch. 59 and 60",
+  "tag": "technique"
+ },
+ {
+  "q": "Where do you anchor a neochord, and how do you set its length?",
+  "a": "- Through the **fibrous tip** of the papillary muscle head, not the muscle belly\n- ePTFE\n- Length set against the **annular plane**\n- An adjacent normal segment is also used as a reference (not found in a source)",
+  "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
+  "src": "El Gabry, J Thorac Dis 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "What causes type 1 and type 2 atrioventricular disruption at mitral replacement?",
+  "a": "- **Type 1**: excessive decalcification, oversized prosthesis, deep sutures into myocardium, cardiac massage\n- **Type 2**: excessive resection of the posterior leaflet and posteromedial papillary muscle, with local haemorrhage",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "TSRA ch. 59 and 60",
+  "tag": "complication"
+ },
+ {
+  "q": "How is atrioventricular disruption repaired?",
+  "a": "- Back on bypass, arrest\n- **Explant the prosthesis**\n- Repair the defect from inside with a **pericardial patch**\n- Implant a **smaller or lower-profile** valve",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "TSRA ch. 59 and 60",
+  "tag": "technique"
+ },
+ {
+  "q": "When does Nappi keep only the posterior chordae at mitral replacement rather than sparing both?",
+  "a": "- **Rheumatic** valves\n- Degenerative valves with **heavy anterior annular calcium**\n- Fear of outflow obstruction is a common reason other surgeons stop at partial sparing",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "Nappi, J Thorac Dis 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "In García-Villarreal's D-shaped technique, how is room made for the prosthesis, and which chordae go?",
+  "a": "- **Split the retained anterior band in the midline** before tying\n- **Secondary chordae** are excised as near the papillary heads as possible\n- Sutures pass through the rim, then the posterior leaflet, then the annulus",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "García-Villarreal, Cir Card Mex 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "What happened to the ventricle and to survival after Nappi's leaflet translocation?",
+  "a": "- 161 patients, retrospective, many redo operations\n- Indexed end-diastolic volume **86 to 72 mL/m²**\n- Survival **85.5% at 1 year, 66.5% at 5 years**\n- Not a benchmark for first-time isolated replacement",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "Nappi, J Thorac Dis 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "When does Nappi keep the free edge of the anterior leaflet whole during chordal-sparing mitral replacement?",
+  "a": "- **Endocarditis** with an intact anterior leaflet\n- **Carpentier types I and IIIb**\n- Otherwise trims an ellipse, leaving a 5 to 10 mm rim on first-order chordae",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "Nappi, J Thorac Dis 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "Which atrial incisions help when the left atrium is small at mitral replacement?",
+  "a": "- **Transseptal** through the right atrium: small atrium or redo\n- **Superior septal**: García-Villarreal's choice for small or medium atria\n- **High \"rooftop\"** atriotomy with the aorta slung and lifted (Gaudiani)",
+  "sec": "Isolated mitral valve replacement: operative steps, chordal preservation, hazards and outcomes",
+  "src": "García-Villarreal 2021; Gaudiani 2025 (page summary only); TSRA ch. 62",
+  "tag": "technique"
+ },
+ {
+  "q": "What is chordal pseudo-elongation after mitral repair, and how do you prevent it?",
+  "a": "- The dilated LV **remodels and shrinks**, so artificial chords become relatively too long and the posterior leaflet prolapses again\n- Make posterior chords **relatively short**\n- Anchor to the **most posterior papillary subheads**",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "How can a mitral repair cause haemolysis when the residual MR is not severe?",
+  "a": "- A **high-velocity jet** through a small orifice\n- Or a jet **hitting the band, ring or old suture**\n- Haemolysis as the indication favours a successful re-repair",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "physiology"
+ },
+ {
+  "q": "Where do sutures give way after mitral repair?",
+  "a": "- **Annuloplasty sutures** (commonest), leaving part of the annulus unsupported; seen with hand-tied and Cor-Knot\n- Leaflet resection suture line\n- Artificial chordae detaching from leaflet or papillary muscle",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "Why does mitral repair sometimes end in functional stenosis, and which patients are most at risk?",
+  "a": "- **Stiff posterior leaflet shelf** after excessive resection\n- **Excessive downsizing**, especially with a complete ring\n- Edge-to-edge always causes some\n- More risk with a **small anterior leaflet**: the band is sized to its height, so it is small too",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "complication"
+ },
+ {
+  "q": "Which failed mitral repairs were traditionally re-repaired and which replaced, and what has changed?",
+  "a": "- Early, **procedure-related**: re-repaired\n- Late, **valve-related**: replaced\n- Now Moore and colleagues often re-repair **disease progression** too",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Mitral repair fails because the LV has dilated and the leaflets are restricted. What are the options?",
+  "a": "- A **full rigid, slightly undersized ring** may be needed\n- But **consider replacement**",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "What happened to the two late failures in the Cleveland Clinic mitral re-repair series?",
+  "a": "Both ended in **replacement**.\n- One: disease progression **2 years** after re-repair\n- One: progressive posterior leaflet fibrosis with 4+ MR at **3 years**",
+  "sec": "Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)",
+  "src": "Moore, Oper Tech 2020",
+  "tag": "trial"
+ },
+ {
+  "q": "Which features predict that a restrictive ring will fail in ventricular secondary MR?",
+  "a": "- Coaptation depth **≥10 mm**\n- Tenting area **>2.5 cm²**\n- Posterior leaflet angle **>45°**\n- LVEDD **>65 mm**\n- Basal LV aneurysm or dyskinesia (Atlas, not checked)\n\nPrefer chordal-sparing replacement.",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "Thresholds from this tab; basal aneurysm from FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Asymptomatic severe primary MR with preserved LV: what is the ESC/EACTS 2025 three-of-four rule?",
+  "a": "Class **I B** repair when at least three of:\n- **AF**\n- SPAP at rest **>50 mmHg**\n- LA dilatation (**LAVI ≥60 mL/m²** or diameter ≥55 mm)\n- **Secondary TR** at least moderate\n\nAF or PH alone: IIa B.",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ESC/EACTS Recommendation Table 6, p. 4675",
+  "tag": "guideline"
+ },
+ {
+  "q": "After mitral repair TOE shows moderate MR, a peak LVOT gradient of 65 mmHg and the anterior leaflet in the outflow tract. What do you do?",
+  "a": "This is **SAM**.\n- Volume; **stop inotropes**\n- Phenylephrine and a short-acting beta-blocker\n- If it persists, back on bypass: lower posterior leaflet height, upsize the ring, or add an edge-to-edge stitch",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas worked case",
+  "tag": "viva"
+ },
+ {
+  "q": "When is TEER an option for primary mitral regurgitation?",
+  "a": "- Only at **high surgical risk** (**IIa B**)\n- No role in a low-risk patient with a repairable valve",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ESC/EACTS, as quoted in the Atlas worked case",
+  "tag": "guideline"
  }
 ]

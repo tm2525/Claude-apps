@@ -1195,5 +1195,89 @@
   "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas SBA (draft)",
   "tag": "viva"
+ },
+ {
+  "q": "What are the AHA/IDSA 2015 indications for surgery in right-sided endocarditis, as cited in the AngioVac series?",
+  "a": "1. Right heart failure from **severe TR**\n2. **No response** to appropriate antibiotics\n3. Vegetation **over 2 cm**\n4. Recurrent or worsening **septic emboli** despite antibiotics",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "AHA/IDSA 2015, as cited by Poliwoda 2023",
+  "tag": "guideline"
+ },
+ {
+  "q": "How common is endocarditis in people who inject drugs and present with fever, and what is the usual organism?",
+  "a": "- **13%** have echo evidence of IE\n- **41%** if bacteraemic\n- ***S aureus* in 70%**\n- Mostly young men in their 20s and 30s",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "Background figures quoted by Poliwoda 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Why choose percutaneous debulking over tricuspid surgery in a person who injects drugs, and what is still missing?",
+  "a": "- Avoids a **prosthetic valve** and its reinfection risk\n- Suits poor surgical candidates; less invasive, less theatre time, faster recovery (claimed)\n- **Comparative studies are needed** before judging it against surgery",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "Poliwoda, Ann Card Anaesth 2023;26:105-9 (three cases; low-level evidence)",
+  "tag": "decision"
+ },
+ {
+  "q": "Which findings suggested septic pulmonary emboli in the AngioVac cases, and which echo missed the valve lesion?",
+  "a": "- CT: **multiple peripheral nodules, some cavitating**; ground-glass, consolidation; one loculated effusion\n- **TTE was unremarkable** in one patient; TOE showed a 1.5 × 1.1 cm vegetation with moderate-to-severe TR",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "Poliwoda, Ann Card Anaesth 2023;26:105-9 (three cases; low-level evidence)",
+  "tag": "decision"
+ },
+ {
+  "q": "How did AngioVac compare with tricuspid surgery in George's 100 patients, and what went wrong in the 33-case series?",
+  "a": "- Stay 35 v 45 days (**P=0.028**); transfusion 56.8% v 79.4% (**P=0.016**)\n- 33-case series: **3** had worsening TR needing valve replacement\n- Retrospective",
+  "sec": "AngioVac debulking of tricuspid vegetations: three-case series",
+  "src": "George et al, as cited by Poliwoda 2023",
+  "tag": "number"
+ },
+ {
+  "q": "How is a De Vega annuloplasty performed?",
+  "a": "- Two parallel running sutures (**2-0 Ticron or 4-0 polypropylene**, 5 to 6 mm bites)\n- From **posteroseptal** commissure around the posterior and anterior annulus to the **anteroseptal** commissure\n- Second line 1 to 2 mm outside the first; tie together to cinch\n- Fragile tissue: pledgets between bites",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a tricuspid ring sized and sutured, and which structures are at risk?",
+  "a": "- Size: **anteroseptal to posteroseptal commissure** distance (anterior leaflet surface)\n- **8 to 10** 2-0 Ticron stitches, starting at the midpoint of the septal leaflet; last above the anteroseptal commissure\n- At risk: **conduction system** (septal), **aortic root** (anterior)\n- Open ring: gap at the AV-node region",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118",
+  "tag": "technique"
+ },
+ {
+  "q": "What can be added to a ring for severe tricuspid tethering, and how is each done?",
+  "a": "- **Anterior leaflet augmentation** (Dreyfus 2008): detach leaflet, autologous pericardial patch, 5-0 polypropylene, semi-rigid ring\n- **Clover** (Alfieri 2003): stitch the midpoints of the three free edges together, plus semi-rigid ring\n- Annuloplasty alone is unlikely to be durable",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118",
+  "tag": "technique"
+ },
+ {
+  "q": "How often does tricuspid annuloplasty fail early, and what predicts failure?",
+  "a": "- **8% to 15%** at 1 month\n- Severity of preoperative TR, **pacemaker leads**, pulmonary hypertension, LV dysfunction and remodelling, severe tethering, **suture rather than ring**\n- Ring: more durable, better event-free survival up to 15 years",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118",
+  "tag": "number"
+ },
+ {
+  "q": "What were the 2017 ESC/EACTS indications for treating functional TR, as quoted by Belluschi?",
+  "a": "- **Severe** TR at planned left-sided surgery\n- Less than severe: annulus **40 mm or more, or 21 mm/m² or more**\n- After left-sided surgery: progressive RV dilatation or dysfunction, even asymptomatic, without severe LV/RV dysfunction or pulmonary hypertension",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118 (2017 ESC/EACTS as summarised)",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a tricuspid valve replacement sutured and orientated to avoid heart block and RVOT obstruction?",
+  "a": "- Resect leaflets leaving a **2 to 3 mm rim**; keep the **septal leaflet in situ**\n- Everting pledgeted 2-0 or 3-0 Ticron, atrial to ventricular, from the anterior leaflet clockwise\n- Stent posts at **12, 4 and 8 o'clock** to avoid RVOT obstruction\n- Size accurately; tie from the septal leaflet",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the Kay repair of the tricuspid valve?",
+  "a": "- **Suture bicuspidisation** (Kay 1965)\n- 1-0 silk plicates the annulus along the **posterior leaflet** and its commissures\n- Posterior leaflet excluded: a functional **bicuspid** valve\n- Reinforce with further stitches; pledgets optional",
+  "sec": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "src": "Belluschi, Front Cardiovasc Med 2018;5:118",
+  "tag": "technique"
  }
 ]

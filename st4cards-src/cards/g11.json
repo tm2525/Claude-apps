@@ -600,5 +600,124 @@
   "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
   "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
   "tag": "viva"
+ },
+ {
+  "q": "Why does squatting help in a Fallot spell?",
+  "a": "- A spell is increased **right-to-left shunting**\n- Squatting **raises SVR**\n- This increases **pulmonary blood flow**",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "What should you expect after Fallot repair, early and late?",
+  "a": "- **ICU**: stiff RV, low cardiac output state, arrhythmias; can be very sick\n- **Ward**: fully saturated, usually do very well\n- **Late**: return as older teenagers or young adults with an enlarged RV needing **pulmonary valve implantation**",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024",
+  "tag": "complication"
+ },
+ {
+  "q": "Why is a neonate with transposition hypoxic, and what is the first treatment?",
+  "a": "- Systemic and pulmonary circulations run **in parallel**\n- Oxygenation depends on **mixing**: PFO, ASD, VSD, PDA or bronchopulmonary collaterals\n- **Prostaglandin**, with or without emergency **Rashkind** septostomy\n- Then early arterial switch",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "Describe the truncal valve and the repair steps for truncus arteriosus.",
+  "a": "**Valve**: trileaflet **65%**, quadrileaflet **25%**; regurgitant in about 50%\n\n**Repair**\n1. Bypass, controlling pulmonary blood flow\n2. Separate PAs, reconstruct aorta\n3. Close the VSD\n4. RV-PA conduit\n5. ± truncal valve or interrupted arch repair",
+  "sec": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "src": "Mussa S, London Deanery slides, 21 Nov 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Why must you not decompress the RV in PA-IVS with RV-dependent coronary circulation, and what is done instead?",
+  "a": "- The myocardium depends on **RV pressure**; decompression would **starve the coronaries**\n- **Single-ventricle palliation or transplant** when a large part of the myocardium depends on it",
+  "sec": "PA-IVS with RV-dependent coronary circulation: the transplant recommendation and the debate over the definition",
+  "src": "Litman 2025, secondary summary of AATS 2025 (consensus itself unread)",
+  "tag": "decision"
+ },
+ {
+  "q": "How many coronary territories must be involved to call it RV-dependent coronary circulation?",
+  "a": "**Not agreed.**\n- Experts differ on whether **two** major territories are needed or **one** is enough\n- Consensus first criterion (snippet): fistulae plus severe stenosis of **at least two of three** major coronaries, or aortocoronary atresia of **at least one**",
+  "sec": "PA-IVS with RV-dependent coronary circulation: the transplant recommendation and the debate over the definition",
+  "src": "Litman 2025 secondary summary; AATS 2025 snippet (consensus itself unread)",
+  "tag": "classification"
+ },
+ {
+  "q": "In single-ventricle congenital disease, when does ISHLT 2024 say the benefit of transplant is not established?",
+  "a": "- Multiple previous operations\n- Aortopulmonary collaterals\n- Previous mediastinitis\n- Absent or near-totally thrombosed major systemic veins\n\nClass **2b, B-NR**",
+  "sec": "PA-IVS with RV-dependent coronary circulation: the transplant recommendation and the debate over the definition",
+  "src": "ISHLT 2024 candidate guideline s2.1.3.3 (via extraction tool)",
+  "tag": "guideline"
+ },
+ {
+  "q": "Describe the leaflet steps of the cone repair for Ebstein anomaly.",
+  "a": "- Incise the anterior leaflet at **12 o'clock**, a few mm from the true annulus, and go clockwise\n- **Delaminate** anterior and posterior leaflets off the RV, keeping leading-edge chords\n- Mobilise the septal leaflet if there is tissue\n- **Rotate clockwise** and sew to the septal leaflet: a **360° cone**",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "technique"
+ },
+ {
+  "q": "Once the cone is made in Ebstein repair, what completes the operation?",
+  "a": "- Plicate the atrialised RV internally (watch **RCA branches**)\n- Posterior annuloplasty, with or without a ring\n- Attach the cone to the **true annulus**, shallow bites near the **AV node**\n- Test with the PA occluded\n- Fenestrated ASD closure; reduce the RA",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "technique"
+ },
+ {
+  "q": "How does AATS 2024 manage the stable neonate with Ebstein anomaly and no high-risk features?",
+  "a": "- Watch for **ductal closure**\n- Significant PR with normal RV pressure: medical **trial of ductal closure**\n- Inadequate pulmonary flow: **ductal stent or systemic-to-PA shunt**",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "Konstantinov, AATS 2024 consensus (abstract only)",
+  "tag": "guideline"
+ },
+ {
+  "q": "When replacing the tricuspid valve in Ebstein anomaly, how do you protect the AV node and the RCA?",
+  "a": "- **AV node**: leave the coronary sinus draining to the RV if there is no room above the node\n- **RCA**: move the suture line **above the annulus** posterolaterally\n- Use a **bioprosthesis**",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "technique"
+ },
+ {
+  "q": "In a neonate with Ebstein anomaly on prostaglandin, when do you wean it and when do you operate instead?",
+  "a": "- Wean PGE **as PVR falls**, and delay surgery\n- Operate if the ventricle deteriorates, or there is anatomical or functional **pulmonary atresia**",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is cardiac catheterisation rarely done in Ebstein anomaly, and when is MRI useful?",
+  "a": "- Catheter **provokes arrhythmia**; only to exclude high PVR\n- **MRI**: ventricular volumes, complex or redo cases",
+  "sec": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 81",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you repair DORV of tetralogy type, and when?",
+  "a": "- By about **6 months**; shunt first if very cyanosed\n- Through the tricuspid, ventriculotomy as needed; resect obstructing muscle\n- Valvotomy only if annulus and PAs are normal, otherwise **transannular patch**\n- **Valved conduit** if a coronary crosses just below the annulus\n- Close the VSD as a **tunnel to the aorta**",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "technique"
+ },
+ {
+  "q": "How does the type of DORV predict the presentation?",
+  "a": "- **VSD and remote types**: flooded lungs, heart failure, little cyanosis\n- **TOF type**: cyanosed\n- **TGA type**: LV blood streams to the PA; cyanosis plus failure",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "physiology"
+ },
+ {
+  "q": "How is arch obstruction dealt with at the neonatal switch for Taussig-Bing without PS, and what are the results?",
+  "a": "- Divide the duct and isthmus; excise coarctation and **ductal tissue**\n- Direct partial anastomosis plus **homograft patch** to arch and ascending aorta\n- Mortality **3 to 15%**, higher with arch disease\n- 10-year survival about **85%**, 10% reoperation",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "technique"
+ },
+ {
+  "q": "What technical pearls does TSRA give for closing the VSD and moving the coronaries in DORV repair?",
+  "a": "- Sew along the **aortic annulus**, not onto muscle bars\n- Low threshold for a **ventriculotomy**: malaligned VSDs are hard transatrially\n- The **RCA button** often carries the LAD or circumflex: place it high and interdigitate it into the aortic suture line",
+  "sec": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 82",
+  "tag": "technique"
  }
 ]

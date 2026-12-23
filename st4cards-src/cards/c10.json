@@ -1881,5 +1881,243 @@
   "sec": "Mechanical support evidence: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft; confirmed against NEJM 2023 (24 Nov 2026)",
   "tag": "trial"
+ },
+ {
+  "q": "A C-statistic of 0.80: what does it mean in plain terms?",
+  "a": "In **80% of pairs** of one patient who died and one who survived, the patient who died had the **higher predicted risk**.\n\n0.5 is chance, 1 is perfect. It says nothing about calibration.",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "Definition in notes; NICOR, California 2024",
+  "tag": "number"
+ },
+ {
+  "q": "What spoils the discrimination and what spoils the calibration of a cardiac surgery risk model?",
+  "a": "- **Discrimination**: patients unlike those it was built on (emergency and salvage for EuroSCORE; acute type A dissection for EuroSCORE II and STS)\n- **Calibration**: **drift**, as outcomes improve an old model over-predicts",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NACSA reports; Ohri EJCTS 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "In a VLAD, how many average survivors at 3% predicted risk does it take to make up for one death at 3%?",
+  "a": "- Each survivor adds **0.03**; one death subtracts **0.97**\n- So about **32 survivors** (0.97 ÷ 0.03)\n- A sustained fall is a signal to review",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "Rule in notes (worked example); division done for this card",
+  "tag": "number"
+ },
+ {
+  "q": "Your unit sits above the upper funnel plot limit. What could explain it before you blame care?",
+  "a": "- **Case mix** or **data quality**\n- Surgeons work in teams, so it is not one person's result\n- **Over-dispersion**: random effects modelling helps\n- Limits narrow as volume rises: the same rate can be inside for a small unit and an alarm for a large one",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NICOR 2013; NCAB; St George's panel 2020",
+  "tag": "viva"
+ },
+ {
+  "q": "Two units both have 4.1% mortality against a national 2.5%. Why is one an alarm and the other not?",
+  "a": "- Limits are 2 SD (about 95%, **alert**) and 3 SD (99.8%, **alarm**)\n- They **narrow as volume rises**\n- The small unit lies inside its wide limits; the large unit lies beyond 3 SD",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "Invented worked example in the notes",
+  "tag": "classification"
+ },
+ {
+  "q": "How are dual-consultant high-risk cases handled in UK surgeon-level reporting?",
+  "a": "- With **prior documented MDT agreement**, they can be removed from the surgeon's own figures\n- They **stay in the hospital's audit**\n- GIRFT 2018: attribute complex and very high-risk outcomes to **units, not individuals**",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NACSA Domain Report 2021; GIRFT 2018",
+  "tag": "decision"
+ },
+ {
+  "q": "How does the National Lung Cancer Audit 2026 adjust for risk and set its funnel limits?",
+  "a": "- **Logistic regression**: age, sex, Charlson index, cancer type, stage, performance status\n- **Multiple imputation** for missing data\n- Inner limits at **2 SD**, outer at **3 SD** around the national average\n- Adjusted rate = observed ÷ expected × overall national average",
+  "sec": "Risk models and outcome monitoring: calibration, discrimination, funnel plots and VLAD",
+  "src": "NLCA State of the Nation 2026 Methodology Supplement",
+  "tag": "number"
+ },
+ {
+  "q": "How would you answer \"how do you manage a very high-risk case?\" using current SCTS policy?",
+  "a": "- **Dual consultant operating** and anaesthesia is the SCTS position (November 2025)\n- MDT decision, checklists, peer review, escalation protocol\n- Managers should fund it in **job plans**\n- GIRFT: attribute high-risk outcomes to the **unit**",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS statement 27 Nov 2025 (summarising extract); GIRFT",
+  "tag": "viva"
+ },
+ {
+  "q": "How does the SCTS say outcomes and near misses should be shared, and what does it say about risk aversion?",
+  "a": "- Continuous data collection and **open sharing** of outcomes, complications and near misses, **including with patients for consent**\n- **Risk reduction, not risk avoidance**: complex patients are not denied surgery\n- No numerical thresholds",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS statement 27 Nov 2025 (summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the SCTS say a retraining consultant must evidence, and to what standard for subspecialty work?",
+  "a": "- WBAs, logbook, reflection, MCR and MSF\n- Written learning agreement with sign-off criteria\n- Paediatric, transplant, aortic, mitral and robotic surgery: competence at least at **senior fellowship level**\n- Fixed-term contract",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS statement Jan 2026 (summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did the NAPaR registry show about UK aprotinin use?",
+  "a": "- **52.2%** of NAPaR patients across nine European countries were in the UK\n- Of UK patients: **20% isolated CABG**, **80% high-risk surgery** (aortic, valve, endocarditis)\n- MHRA asked for a statement after review of **off-label** use",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS submission Jan 2026 (summarising extract; statement text not found)",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the SCTS position on endocarditis antibiotic prophylaxis?",
+  "a": "It endorsed the revised **SDCEP implementation advice**, which supports **NICE CG64**, UK-wide.",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS 2025-26 (summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What new UK aortic work is the SCTS supporting in 2026?",
+  "a": "- NHS England **type B aortic dissection toolkit**, to extend to post-surgical surveillance and incidental aortic dilatation\n- Proposed **NCEPOD study** of non-traumatic aortic emergencies: ruptured AAA and acute dissection",
+  "sec": "SCTS 2025 to 2026: position statements, guidance and audit news",
+  "src": "SCTS reports, May-June 2026 (summarising extract)",
+  "tag": "guideline"
+ },
+ {
+  "q": "A 60-year-old fit for surgery has pure native aortic regurgitation and asks for TAVI. What does NICE say?",
+  "a": "- SAVR suitable and not high risk: TAVI for **research only**\n- **SAVR remains standard**\n- TAVI only under special arrangements if SAVR is unsuitable or high risk\n- Evidence: 10 studies, mostly small, observational, short term",
+  "sec": "NICE HealthTech guidance 2025 to 2026 for cardiac surgery: TAVI valves, TAVI for aortic regurgitation and microaxial flow pumps",
+  "src": "NICE HTG752 (2025; summarising extract)",
+  "tag": "viva"
+ },
+ {
+  "q": "Who should be on the MDT for TAVI in native aortic regurgitation, and where should it be done?",
+  "a": "- Interventional cardiologist, cardiac surgeon, imaging expert; anaesthetist and elderly-care physician as needed\n- **Specialised centre** with cardiac and vascular surgical backup\n- Enter in the **UK TAVI registry**\n- May not suit significant **aortic root dilatation**",
+  "sec": "NICE HealthTech guidance 2025 to 2026 for cardiac surgery: TAVI valves, TAVI for aortic regurgitation and microaxial flow pumps",
+  "src": "NICE HTG752 (2025; summarising extract)",
+  "tag": "decision"
+ },
+ {
+  "q": "What evidence did NICE rely on for the percutaneous microaxial pump in cardiogenic shock?",
+  "a": "- **One randomised trial**: better survival than standard care in **infarct-related** shock, strict eligibility\n- Benefit in wider shock **unknown**\n- Observational data inconsistent; **serious bleeding** occurs\n- Uses: bridge to recovery, transplant or durable LVAD",
+  "sec": "NICE HealthTech guidance 2025 to 2026 for cardiac surgery: TAVI valves, TAVI for aortic regurgitation and microaxial flow pumps",
+  "src": "NICE HTG775 (Mar 2026; summarising extract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the UK TAVI registry analysis behind NICE HTG757 show about differences between valves?",
+  "a": "- 7,409 procedures with an identifiable device; 3,917 with complete linked data; follow-up to 31 months\n- Some **in-hospital** differences: stroke, AR, pacemaker rate\n- **None after discharge**\n- Could not separate valve from patient effects",
+  "sec": "NICE HealthTech guidance 2025 to 2026 for cardiac surgery: TAVI valves, TAVI for aortic regurgitation and microaxial flow pumps",
+  "src": "NICE HTG757 (Aug 2025; summarising extract)",
+  "tag": "trial"
+ },
+ {
+  "q": "The tracheal tube is too far down. Which lobe collapses with the tip in the right main bronchus, and which in the bronchus intermedius?",
+  "a": "- **Right main bronchus**: left lung collapses\n- **Bronchus intermedius**: right upper lobe collapses\n- Misplaced in about 10%; neck flexion moves the tip down about 2 cm (up to 4 cm in Baratella)",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Khan I; Mathew 1; Sakthivel; Baratella",
+  "tag": "complication"
+ },
+ {
+  "q": "A central line runs down the left side of the spine on the film. Where might it be?",
+  "a": "- **Left SVC**\n- **An artery**\n- **Outside the vein**\n\nThe same applies to a line that crosses the midline.",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Mathew 1; Sakthivel; Baratella",
+  "tag": "viva"
+ },
+ {
+  "q": "After a central line insertion, which X-ray signs suggest the vessel has been perforated?",
+  "a": "- **Widened mediastinum**\n- Bigger heart shadow\n- New effusion\n\nA tip lying against a vessel wall may signal **impending** perforation.",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Baratella 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "How often is a chest drain misplaced, where does it end up, and what can one AP film not tell you?",
+  "a": "- About **10%** misplaced\n- In the **fissure** (stops working when the lung re-expands), lung or chest wall\n- One AP film cannot tell **anterior from posterior**",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Khan I; Mathew 1; Baratella",
+  "tag": "complication"
+ },
+ {
+  "q": "A nasogastric tube is seen in a bronchus on the film. What do you do, and what is the UK first-line check?",
+  "a": "- **Remove at once**\n- First line in the UK: **pH 1 to 5.5**\n- X-ray is second line and must be read by someone **assessed as competent**",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "NPSA 2011; Mathew 1; Baratella",
+  "tag": "decision"
+ },
+ {
+  "q": "If the carina is not visible on the film, where should the tracheal tube tip lie?",
+  "a": "- At **T2 to T4**, or T3 to T4\n- Carina lies at **T4 to T5**\n- When it is seen: about 5 cm above (3 to 5 or 2 to 6 cm in reviews), at least 2 cm",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 1: the order, the airway and the lines",
+  "src": "Khan I; Mathew 1; Sakthivel; Baratella",
+  "tag": "number"
+ },
+ {
+  "q": "A post-pneumonectomy fluid level falls, but the patient is well. What is the trap and what do you do?",
+  "a": "- Fluid can drain without a fistula: **\"benign emptying\"**\n- Confirm with **bronchoscopy and a ventilation scan**\n- **Avoid needling** the space\n- A fall under 1.5 cm may be posture or breath, unless the mediastinum moves away",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Smith AJRCCM 2016 (one case); Williams teaching file",
+  "tag": "viva"
+ },
+ {
+  "q": "On a supine film after surgery, where does a pneumothorax show, and what do you ask for?",
+  "a": "- At the **base**\n- Say **\"deep sulcus\"**\n- Ask for an **erect film, ultrasound or CT**",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Viva points, chest X-ray series part 4",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the CT and X-ray signs of a bronchopleural fistula after lobectomy?",
+  "a": "- Less fluid, **persistent pneumothorax** or surgical emphysema\n- CT: a direct **bronchus-to-pleura track in about half**",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Murota Jpn J Radiol 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "After which resections does lobar torsion typically occur, and what does contrast CT show?",
+  "a": "- **Middle lobe** after right upper lobectomy\n- **Lingula** after upper-division segmentectomy\n- CT: tapering vessels, **rotated bronchus**, poor enhancement\n- Under 0.4%, early",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "Murota Jpn J Radiol 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "Which pneumonectomy space fills faster, and how fast does the level rise?",
+  "a": "- The **left** fills faster than the right; so does an **extrapleural** pneumonectomy\n- About **two rib spaces a day**",
+  "sec": "Reading the chest X-ray after cardiac and thoracic surgery, part 4: after lung resection, and viva points",
+  "src": "LearningRadiology teaching file (not peer reviewed)",
+  "tag": "number"
+ },
+ {
+  "q": "Which blood products do Jehovah's Witnesses refuse, and which are a personal choice?",
+  "a": "**Refused**: whole blood, red cells, white cells, platelets, plasma, own blood stored in advance\n\n**Personal choice**: albumin, clotting factors, immunoglobulins; cell salvage, haemodilution, dialysis, **cardiopulmonary bypass**; transplantation\n\nGo through each item and write it down.",
+  "sec": "Patients who refuse blood, including Jehovah's Witnesses",
+  "src": "RCS England, Caring for patients who refuse blood (Nov 2018)",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you conduct the consent conversation with a patient who refuses blood before cardiac surgery?",
+  "a": "- Talk to the patient **alone, early**\n- Go through each item; write it down\n- Ask outright: **\"Does this still stand if you would otherwise die?\"**\n- An adult with capacity may refuse, even if it means death\n- You may decline to operate, but must **refer on** to someone suitable",
+  "sec": "Patients who refuse blood, including Jehovah's Witnesses",
+  "src": "RCS England, Caring for patients who refuse blood (Nov 2018)",
+  "tag": "viva"
+ },
+ {
+  "q": "An unconscious patient is bleeding; relatives say they are a Jehovah's Witness. There is no document. What do you do?",
+  "a": "- Wishes unknown: the clinician decides in the patient's **best interests**, records why, and tells the patient afterwards\n- **Relatives' opinions do not overrule** this\n- A valid, signed, witnessed **advance decision** must be respected unless there is good reason to think they changed their mind",
+  "sec": "Patients who refuse blood, including Jehovah's Witnesses",
+  "src": "RCS England, Caring for patients who refuse blood (Nov 2018)",
+  "tag": "decision"
+ },
+ {
+  "q": "A child needs blood and refuses, or the parents refuse. What is the position?",
+  "a": "- Under 16 may consent if **Gillick competent**, but courts often overrule a refusal\n- If there is time: seek a **Specific Issue Order**\n- Emergency: **give the blood**",
+  "sec": "Patients who refuse blood, including Jehovah's Witnesses",
+  "src": "RCS England, Caring for patients who refuse blood (Nov 2018)",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the perioperative plan for cardiac surgery in a patient who refuses blood?",
+  "a": "- **Before**: haematologist and anaesthetist early; iron (IV if ferritin **under 100**), erythropoietin; stop bleeding drugs where safe; few, small samples\n- **During**: tranexamic acid, small circuit, cell salvage if accepted, meticulous haemostasis\n- **After**: early re-exploration, paediatric tubes, iron, B12, erythropoietin",
+  "sec": "Patients who refuse blood, including Jehovah's Witnesses",
+  "src": "RCS England, Caring for patients who refuse blood (Nov 2018)",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the outcomes of cardiac surgery in Jehovah's Witnesses?",
+  "a": "- Ten comparative studies: **no difference in hospital mortality**\n- One: fewer returns to theatre for bleeding (3.7% against 7.5%), shorter ICU stay (25 against 48 hours)\n- But untransfused with Hb **80 g/L or below**: **50 of 134 died**",
+  "sec": "Patients who refuse blood, including Jehovah's Witnesses",
+  "src": "Chambault, Perfusion 2020",
+  "tag": "trial"
  }
 ]

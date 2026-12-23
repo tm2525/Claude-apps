@@ -372,7 +372,7 @@
  },
  {
   "q": "What defines physiological stages A to D in the ACHD AP classification?",
-  "a": "- **A**: no symptoms, sequelae, arrhythmia; normal exercise and PA pressure\n- **B**: untreated arrhythmia; mild valve/ventricular dysfunction; device without therapy; small shunt\n- **C**: **NT-proBNP ≥2x ULN**; significant shunt; SpO2 **86-92%**; ≥moderate valve/ventricular dysfunction; low-risk PAH; treated arrhythmia\n- **D**: HF admission or **endocarditis** in past year; **Eisenmenger**; NYHA III-IV; SpO2 **≤85%**; intermediate/high-risk PAH\n- Fontan, systemic RV, truncus: never A",
+  "a": "- **A**: no symptoms, sequelae, arrhythmia; normal exercise and PA pressure\n- **B**: arrhythmia not needing new treatment; mild valve/ventricular dysfunction; device without therapy; small shunt\n- **C**: **NT-proBNP ≥2x ULN**; significant shunt; SpO2 **86-92%**; ≥moderate valve/ventricular dysfunction; low-risk PAH; treated arrhythmia\n- **D**: HF admission or **endocarditis** in past year; **Eisenmenger**; NYHA III-IV; SpO2 **≤85%**; intermediate/high-risk PAH\n- Fontan, systemic RV, truncus: never A",
   "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
   "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 4",
   "tag": "classification"
@@ -1041,5 +1041,733 @@
   "sec": "Adult congenital heart disease: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas drafts vs Gurvitz Circulation 2026 (checked)",
   "tag": "viva"
+ },
+ {
+  "q": "In an adult with repaired tetralogy, new fatigue and breathlessness, what is your differential and what do you look for on examination?",
+  "a": "Differential:\n- **PR**\n- Residual VSD\n- RVOT obstruction\n- Arrhythmia\n\nExamination:\n- Thoracotomy scar (previous shunt)\n- Ejection murmur (stenosis)\n- Early diastolic murmur (PR)\n- Signs of RV failure",
+  "sec": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "src": "TSRA Clinical Scenarios ch. 87 (Kasten, Herrmann)",
+  "tag": "viva"
+ },
+ {
+  "q": "At redo PVR, when can you keep the heart beating on bypass and when must you arrest it?",
+  "a": "- **Beating heart**: no atrial communication; bicaval cannulation helps drainage\n- **Arrest** with antegrade cardioplegia: ASD, VSD to close, or right-sided maze (then bicaval snares)\n- No retrograde needed\n- **32 to 34°C**",
+  "sec": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "src": "TSRA Clinical Scenarios ch. 87 (Kasten, Herrmann)",
+  "tag": "technique"
+ },
+ {
+  "q": "During redo PVR, bright red blood appears posterolateral to the pulmonary root. What is it and why does it matter?",
+  "a": "- It is the **left atrial appendage**\n- Repair it\n- On a beating heart, **air can reach the left side**",
+  "sec": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "src": "TSRA Clinical Scenarios ch. 87 (Kasten, Herrmann)",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the technical points for stentless conduits and for a very dilated RVOT at pulmonary valve replacement?",
+  "a": "- Stentless conduit: avoid **purse-stringing the distal join**; shorten the MPA for laminar flow\n- Very dilated RVOT: a stented valve can sit inside it **without a patch**\n- Bovine pericardial hood to the proximal anastomosis if needed, to avoid compression",
+  "sec": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "src": "TSRA Clinical Scenarios ch. 87 (Kasten, Herrmann)",
+  "tag": "technique"
+ },
+ {
+  "q": "What did the ALTERRA pivotal study show for the Alterra prestent with a 29 mm SAPIEN 3 in large outflow tracts?",
+  "a": "- **60 of 97** screened were implanted\n- No valve dysfunction at 6 months\n- Mild or less PR in **92.5% at 2 years**\n- Early arrhythmia in about a third, mostly non-sustained VT\n- No deaths or explants to 2 years",
+  "sec": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "src": "Dimas JACC Cardiovasc Interv 2024 (repository summary of the abstract), in TSRA ch. 87 note",
+  "tag": "trial"
+ },
+ {
+  "q": "What sizes are the Harmony valve and the Alterra prestent, and what gap in the RVOT did they fill?",
+  "a": "- For **large, patulous outflow tracts**; both FDA approved 2021\n- **Harmony** 22 mm valve: 41 mm inflow, 32 mm unrestrained outflow\n- Harmony 25 mm valve: 54 mm inflow, 43 mm outflow\n- **Alterra**: 40 mm inflow and outflow, carries a 29 mm SAPIEN 3\n- These are device dimensions, not a treatable RVOT range",
+  "sec": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "src": "Stefanescu Schmidt, ACC Expert Analysis Jan 2023 (read through a summarising tool)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the STS/WSPCHS/ECHSA 2026 indications for PVR in adults after tetralogy repair?",
+  "a": "- Symptoms from at least moderate PR, any age: replace (**I, B-NR**)\n- No symptoms, RF **25% or more**, plus two or more of: RVEDVi 160 or more, **RVESVi 80 or more** mL/m², RVEF under 47%, LVEF under 55%: reasonable (**IIa, B-NR**)\n- Same, with RVESVi 80 or more alone: may be considered (**IIb, B-NR**)",
+  "sec": "Pulmonary valve replacement after Fallot repair: STS, WSPCHS and ECHSA 2026 guideline",
+  "src": "STS/WSPCHS/ECHSA 2026 PVR guideline, part 1 adults (Nelson, Ann Thorac Surg 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the STS/WSPCHS/ECHSA 2026 guideline say about arrhythmia assessment before and after PVR in repaired tetralogy?",
+  "a": "- Before: assess ventricular arrhythmia risk to choose who needs an EP study (**IIa, B-NR**)\n- EP study with mapping first: may be reasonable (**IIb, B-NR**)\n- After: keep reassessing for arrhythmia (**I, B-NR**)\n- Why map first: a new valve can **hide the scar** that needs ablation",
+  "sec": "Pulmonary valve replacement after Fallot repair: STS, WSPCHS and ECHSA 2026 guideline",
+  "src": "STS/WSPCHS/ECHSA 2026 PVR guideline, part 1 adults (Nelson, Ann Thorac Surg 2026)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did INDICATOR and the Scottish cohort show about RV volumes and the timing of PVR in repaired tetralogy?",
+  "a": "- INDICATOR (524 matched): fewer deaths or sustained VT after PVR when **RVESVi was 80 or more (HR 0.32)**; not clear when lower (0.86, 0.38 to 1.92)\n- Scottish cohort: operating at RVEDVi 150 went with worse outcomes (**HR 2.82**)\n- End-systolic volume matters more than end-diastolic",
+  "sec": "Pulmonary valve replacement after Fallot repair: STS, WSPCHS and ECHSA 2026 guideline",
+  "src": "STS/WSPCHS/ECHSA 2026 PVR guideline, part 1 adults (Nelson, Ann Thorac Surg 2026)",
+  "tag": "trial"
+ },
+ {
+  "q": "What proportion of repaired tetralogy patients need a pulmonary valve, and what is the operative risk, per the 2026 surgical guideline?",
+  "a": "- About **half need a valve within 30 years**\n- 30-day mortality **under 2%**",
+  "sec": "Pulmonary valve replacement after Fallot repair: STS, WSPCHS and ECHSA 2026 guideline",
+  "src": "STS/WSPCHS/ECHSA 2026 PVR guideline, part 1 adults (Nelson, Ann Thorac Surg 2026)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you assign an AP class when an adult has several congenital lesions, and what does a higher class predict?",
+  "a": "- Classify by the **highest relevant** anatomic or physiological feature\n- Multiple lesions: the **most complex anatomy** sets the anatomic class\n- Higher class: higher short- and long-term mortality, worse surgical outcomes, more pregnancy complications\n- Physiological stage adds prognostic value to anatomy",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 4",
+  "tag": "classification"
+ },
+ {
+  "q": "Give the AP class of repaired coarctation: (a) asymptomatic with normal BP, aorta and exercise capacity; (b) with moderate ventricular dysfunction.",
+  "a": "- (a) **IIA**\n- (b) **IIC**\n\nCoarctation is anatomic class II; moderate or severe ventricular dysfunction is physiological stage C.",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 4, worked example",
+  "tag": "classification"
+ },
+ {
+  "q": "Which congenital lesions can never be physiological stage A, and why?",
+  "a": "- **Fontan circulation**\n- **Systemic right ventricle**\n- **Truncus arteriosus**\n\nStage A requires no haemodynamic or anatomic sequelae.",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 4",
+  "tag": "classification"
+ },
+ {
+  "q": "Which features were added to the ACHD physiological stages in 2025, and why?",
+  "a": "- **NT-proBNP**: BNP or NT-proBNP 2 or more times the upper limit = stage C\n- **HF hospitalisation** in the past 12 months = stage D\n- **Endocarditis** in the prior year = stage D\n- Each identifies a worse prognosis and higher resource use",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 4",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the ACHD 2025 guideline overlap with the valve and aortic guidelines, and what must not be extrapolated?",
+  "a": "- Congenital valve disease (especially bicuspid): overlaps with 2020 ACC/AHA valve guideline\n- BAV aortopathy: 2022 ACC/AHA aortic guideline\n- **Do not extrapolate** intervention thresholds from these to **conotruncal abnormalities**",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) part 1",
+  "tag": "guideline"
+ },
+ {
+  "q": "In ACC/AHA grading, what is the difference between LOE B-R and B-NR, and between C-LD and C-EO?",
+  "a": "- **B-R**: moderate-quality evidence from 1 or more RCTs, or their meta-analyses\n- **B-NR**: well-designed non-randomised, observational or registry studies\n- **C-LD**: limited data, studies with design limitations, or mechanistic human studies\n- **C-EO**: consensus of expert opinion\n- An LOE C recommendation is not necessarily weak",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 3",
+  "tag": "classification"
+ },
+ {
+  "q": "An elderly patient has a small ASD but dominant HFpEF, CKD and diabetes. Which guideline should direct follow-up?",
+  "a": "The **acquired-disease guidelines**.\n\nThe guideline's example: an elderly patient with a small ASD and dominant acquired disease (HFpEF, CKD, diabetes, aortic stenosis).",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) part 1",
+  "tag": "decision"
+ },
+ {
+  "q": "Which adults with congenital heart disease should be referred to an ACHD programme?",
+  "a": "- Worsening AP class or HF\n- CT/CMR beyond local expertise\n- Heart or multiorgan transplant\n- Diagnostic or interventional catheterisation\n- EP or devices\n- ACHD surgery\n- Pregnancy\n- Noncardiac surgery in AP **IC-D, IIA-D, IIIA-D** needing ACHD anaesthesia and ICU",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.1",
+  "tag": "decision"
+ },
+ {
+  "q": "Which AP classes need an ACHD-experienced anaesthetist for noncardiac surgery, and which for cardiac procedures?",
+  "a": "- Noncardiac: **IC-D, IIC-D, IIIA-D** (1, C-LD)\n- Cardiac or invasive cardiac: **IC-D, IIA-D, IIIA-D** (1, C-LD)\n\nThe difference is anatomic class II: from stage C for noncardiac, any stage for cardiac.",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.2 and 3.4",
+  "tag": "guideline"
+ },
+ {
+  "q": "A cyanotic adult has headache and blurred vision with haematocrit 68%. What are the steps?",
+  "a": "1. Exclude an acute event: **urgent brain imaging** for a new neurological deficit\n2. **Rehydrate**, oral or IV (1)\n3. **Treat iron deficiency** if present (1)\n4. Still symptomatic with haematocrit **over 65%** despite both: phlebotomy (2b)\n5. Otherwise no phlebotomy",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.5, Figure 1",
+  "tag": "decision"
+ },
+ {
+  "q": "Why is prophylactic phlebotomy of no benefit in cyanotic congenital heart disease?",
+  "a": "- **Worsens iron deficiency**\n- **Raises stroke risk**\n- Its effect on haematocrit is transient\n- Class **3: No Benefit** (B-NR)",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.5",
+  "tag": "physiology"
+ },
+ {
+  "q": "Why are phaeochromocytoma and paraganglioma sought in cyanotic adults, and what are the first tests?",
+  "a": "- More common: hypoxaemia drives **chromaffin proliferation**\n- Trigger: recurrent unexplained hypertension or tachycardia (2a, B-NR)\n- First tests: **plasma fractionated metanephrines** and **24-hour urinary fractionated metanephrines**",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.5",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the end-organ effects of chronic cyanosis in adults with congenital heart disease?",
+  "a": "- Renal dysfunction\n- Hypertrophic osteoarthropathy\n- Myocardial and neurological dysfunction\n- Catecholamine-secreting tumours\n- Gout: recurrent joint pain, check **uric acid** (2a, B-NR)\n- Bleeding (haemoptysis, epistaxis) and thrombosis (TIA, stroke, PE)",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.5",
+  "tag": "complication"
+ },
+ {
+  "q": "What does ACC/AHA 2025 advise on neuropsychological testing and cognitive decline in ACHD, and who is most at risk?",
+  "a": "- Refer to a mental health clinician when concerned (2a, C-LD)\n- Neuropsychological testing to guide support (2b, B-NR)\n- Evaluate for cognitive decline and frailty (2b, C-LD)\n- More common with complex lesions and syndromes (**22q11.2, Turner**)\n- Raised risk of **early-onset dementia**",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 3: care delivery, procedures, mental health and cyanosis",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.3",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should an adult with congenital heart disease be referred for advanced heart failure assessment, and what goes wrong if it is late?",
+  "a": "- Triggers: HF admissions, systemic ventricular dysfunction, **protein-losing enteropathy**\n- Also use CPET decline and traditional advanced HF criteria; no ACHD-specific markers exist\n- Treat reversible causes first (valve, shunt, arrhythmia, venous obstruction)\n- Late: prohibitive extracardiac organ dysfunction, high **waitlist mortality**",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.6.2",
+  "tag": "decision"
+ },
+ {
+  "q": "Who needs a combined heart-liver transplant in ACHD, and why is the threshold unclear?",
+  "a": "- Mainly **failing Fontan with advanced liver fibrosis**\n- More perioperative complications, comparable longer-term outcomes\n- Threshold unclear: in some patients **liver function improves after heart transplant alone**",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.6.2",
+  "tag": "decision"
+ },
+ {
+  "q": "How do outcomes of durable and temporary MCS in ACHD compare with non-ACHD patients?",
+  "a": "- Durable: longer stay after implant; similar adverse events, readmissions and quality-of-life gain\n- Higher mortality with **biventricular support**\n- Post-transplant mortality comparable to ACHD without MCS\n- Temporary: **shortens waitlist time** without raising waitlist or post-transplant mortality",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.6.2",
+  "tag": "number"
+ },
+ {
+  "q": "How often is a genetic or environmental cause found in congenital heart disease, and who should be screened or referred?",
+  "a": "- Cause found in **20% to 30%**\n- Conotruncal defects: screen for **22q11.2 deletion** (2a, B-NR); autosomal dominant, may not be obvious in adults\n- Family history of CHD or syndromic features: genetic referral (2a, C-EO)",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.7",
+  "tag": "number"
+ },
+ {
+  "q": "What cardiac lesions and surgical risks go with heterotaxy?",
+  "a": "- 50-95% have CHD: AVSD, malposed great arteries, **interrupted IVC**, bilateral SVC, atrial isomerism\n- **Ciliary dysfunction**: more postoperative respiratory complications; inhaled beta-agonists improve ciliary function\n- **Functional asplenia**\n- High rates of transplant and early death\n- Genes: ZIC3, NODAL, others",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.7",
+  "tag": "classification"
+ },
+ {
+  "q": "What percentage of patients with Down, Turner, Noonan, Williams and Alagille syndromes have congenital heart disease?",
+  "a": "- Down (trisomy 21): **40-50%**\n- Turner (45,X): **30%**\n- Noonan (PTPN11 and others): **80%**\n- Williams (7q11.23 deletion): **50-80%**\n- Alagille (JAG1): **70-75%**, two-thirds with peripheral or branch PA stenosis",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.7",
+  "tag": "classification"
+ },
+ {
+  "q": "How is mode of delivery decided in adults with congenital heart disease, and why not routine caesarean?",
+  "a": "- By **obstetric indication**, except selected high-risk cardiac conditions (e.g. high-risk aortopathy)\n- Routine caesarean: **3: No Benefit** (C-LD); longer stay, more bleeding and infection, no better maternal cardiac outcome\n- Labour while fully anticoagulated is an example of an obstetric indication\n- Labour beyond **24 hours**: adverse cardiac outcomes, consider assisted delivery",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.8",
+  "tag": "decision"
+ },
+ {
+  "q": "In which adults with congenital heart disease should oestrogen contraception be avoided?",
+  "a": "- Cyanosis\n- Mechanical valves\n- PAH\n- Fontan physiology\n- Prior thrombosis\n\nOestrogen at high thromboembolic risk is **3: Harm** (B-NR).",
+  "sec": "American ACHD guideline 2025 (ACC/AHA), part 4: heart failure, transplantation, genetics, pregnancy and exercise",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 3.8",
+  "tag": "drug"
+ },
+ {
+  "q": "By PVR, when should a secundum ASD with Qp:Qs 1.5 or more and RV dilation be closed (ACC/AHA 2025)?",
+  "a": "No significant LV disease:\n- PVR **2 WU or less**: close (**1**, B-R)\n- PVR **over 2 to under 5**: reasonable (**2a**, B-R)\n- PVR **5 to 8**, falling to under 5 on PAH therapy: can be beneficial (**2a**, B-NR)\n- PVR 5 to 8 staying there on therapy: fenestrated closure uncertain (**2b**)\n- Eisenmenger: **3: Harm**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1, Figure 2",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the four PAH-ACHD subtypes with shunt lesions, and which have drug evidence?",
+  "a": "- **A. Eisenmenger**: large defect, usually cyanosed; ERA, PDE-5i, prostacyclins\n- **B. Prevalent systemic-to-pulmonary shunt**: moderate to large, not cyanosed\n- **C. Coincidental small defect**\n- **D. Post-correction**: PDE-5i, ERA, oral prostacyclin receptor agonist, activin signalling inhibitors\n- B and C: no direct studies, follow idiopathic PAH",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 11",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the treat-and-repair strategy for a shunt with raised PVR?",
+  "a": "- PAH therapy first; consider closure if PVR falls enough (to less than systemic)\n- Fall to **under 5 WU** on therapy appears favourable\n- Best data in **pre-tricuspid shunts**\n- Fenestrated closure is an option\n- Needs ACHD plus PH expertise, post-closure haemodynamics, and usually long-term PAH therapy",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the types of ASD and their frequencies, and the commonest associated lesion?",
+  "a": "- Secundum **80%**\n- Primum **15%** (partial AVSD)\n- Superior sinus venosus **5%**, inferior under 1%\n- Unroofed coronary sinus **1%**\n- Commonest associated lesion: **partial anomalous pulmonary venous return**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which imaging is needed before closing an adult ASD, and why is TTE not enough?",
+  "a": "- **CMR, TOE or cardiac CT** for size, morphology, rims and pulmonary veins (1, B-NR)\n- TTE cannot define all pulmonary veins or the whole septum in adults\n- TOE: septum and sinus venosus-related veins\n- Remote anomalous veins need **cross-sectional imaging**\n- CMR quantifies the shunt without radiation",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "decision"
+ },
+ {
+  "q": "A patient with an ASD has a proven paradoxical embolism but a small shunt and normal RV. What do you do?",
+  "a": "- **Close it** to prevent recurrence (**1**, C-EO)\n- Regardless of defect size, chamber size or Qp:Qs\n- Provided there is **no significant PAH or LV disease**\n- RoPE score helps identify who benefits more from closure than medical therapy",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "decision"
+ },
+ {
+  "q": "In an isolated shunt lesion, what does resting cyanosis mean, and what does hypoxaemia only on exercise suggest?",
+  "a": "- Resting cyanosis = right-to-left shunt: **shunt reversal** (Eisenmenger), obligatory mixing in complex disease, or streaming\n- Exercise-induced only: **bidirectional flow**\n- Closing a defect with severe irreversible pulmonary vascular disease and R-L shunt causes catastrophic physiology: contraindicated",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does ACC/AHA 2025 define significant LV disease when considering ASD closure?",
+  "a": "Any condition with **chronically raised LA pressure of 15 mmHg or more**.\n\nThe class 1 and 2a closure recommendations assume it is absent.",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "number"
+ },
+ {
+  "q": "What do the series of ASD closure at PVR 5 WU or more on therapy show, and how firm are they?",
+  "a": "- Small: 14 to 19 patients each\n- Bradley (19): PVR **6.4 to under 5 WU** at 4.4 years\n- Takaya (14): mean PVR 9.7; Cho (16): mean PVR 9.8, safe surgical fenestrated closure\n- Meta-analysis follow-up only about 3 years\n- Continue PAH therapy; **repeat invasive haemodynamics** before deciding",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "number"
+ },
+ {
+  "q": "Which features predict a worse outcome in Eisenmenger patients with a shunt, and which PAH models apply to the other subtypes?",
+  "a": "- Eisenmenger: age, **pre-tricuspid shunt**, resting saturation, loss of sinus rhythm, pericardial effusion, BNP, CRP, 6MWD, echo, renal dysfunction (no validated score)\n- Groups B to D: **3-strata** at diagnosis, **4-strata** in established PAH; not validated specifically in these groups",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 1: shunt lesions, PAH and atrial septal defect",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.1",
+  "tag": "classification"
+ },
+ {
+  "q": "What are the late complications of APVC repair, who is at higher risk, and when is cross-sectional imaging needed?",
+  "a": "- Pulmonary vein or baffle stenosis; **SVC obstruction after Warden**\n- Higher risk: younger age at repair, complex repair, long baffle, **scimitar**\n- Imaging not needed if asymptomatic with normal echo Doppler\n- Exertional dyspnoea or reduced capacity: **CMR or CT angiography** (1, B-NR)",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you follow an unrepaired APVC that does not meet criteria for repair, and when is catheterisation useful?",
+  "a": "- Serial imaging of RV and for PH (1): echo and/or CMR **every 3 to 5 years**\n- Catheter if non-invasive evidence of, or risk factors for, PAH (2a): PVR, Qp:Qs, exclude left heart disease\n- PH risk factors: older age, OSA, additional shunts, connective tissue disease, portal hypertension",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "decision"
+ },
+ {
+  "q": "A single anomalous pulmonary vein, mildly enlarged RV, Qp:Qs 1.3, and breathlessness: what do you advise?",
+  "a": "- **Do not repair**: normal to mildly enlarged RV and **Qp:Qs under 1.5** is **3: No Benefit** (B-NR)\n- Repair risk, including baffle stenosis, outweighs benefit\n- **Look elsewhere** for the cause of symptoms",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "decision"
+ },
+ {
+  "q": "An anomalous vein is found with an ASD. When might you leave the vein alone?",
+  "a": "- Default at surgical ASD repair: **repair the APVC too** when technically feasible (1, B-NR)\n- Leaving it may be best if it is small, isolated or technically difficult (risk of vein stenosis)\n- Device-closable secundum ASD plus small isolated APVC: shared decision may favour a **non-surgical route**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "decision"
+ },
+ {
+  "q": "During PDA test occlusion, what findings suggest closure should be deferred, and who benefits most from the test?",
+  "a": "- Symptoms develop\n- **PA pressure rises**\n- **Aortic pressure falls**\n- No established criteria\n- Moderate PAH may benefit most from trial occlusion\n- PDA with PAH: balloon test occlusion is 2a (C-LD)",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "technique"
+ },
+ {
+  "q": "How does PVR predict the result of closing a PDA?",
+  "a": "- Improvement in PA pressure and PVR after closure with PVR **under 10 WU**, especially **under 5 WU**\n- Closure above 8 WU is feasible but gives less PAH reduction\n- Over 10 WU or Eisenmenger: **do not close** (3: Harm)",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "number"
+ },
+ {
+  "q": "Why might a PDA be closed before the LV dilates much, and how is it imaged first?",
+  "a": "- Earlier closure may reduce **post-closure LV dysfunction**\n- Assess LV function and left heart size by echo and/or CMR (1, C-EO)\n- CMR early: Qp:Qs, LV volumes, ductal anatomy\n- CT if CMR not feasible, especially to define duct or arch before **device closure**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 3: anomalous pulmonary venous connections and patent ductus arteriosus",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) APVC and PDA",
+  "tag": "decision"
+ },
+ {
+  "q": "Who with Ebstein anomaly should have preoperative catheterisation for a bidirectional Glenn, and why?",
+  "a": "- **Severe RV dysfunction** at planned tricuspid surgery (catheter 2b, Glenn 2b; both B-NR)\n- RV may not support the full stroke volume\n- Especially relevant in older patients with hypertension, LVH, diastolic dysfunction, raised LA/LVEDP or PA pressure\n- Mostly paediatric data; adult Glenn only in expert centres with MDT input",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "decision"
+ },
+ {
+  "q": "How often should CMR be done in Ebstein anomaly?",
+  "a": "- Baseline at **transfer to adult care**\n- **36-60 months** if stable\n- **12-24 months** with moderate or severe TR and/or RV dysfunction who may need intervention\n- No precise operative thresholds\n- CT if CMR not possible, not for routine surveillance",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "decision"
+ },
+ {
+  "q": "When is isolated ASD or PFO closure considered in Ebstein anomaly, and what must be checked first?",
+  "a": "- Saturation **under 90%** at rest or on exertion, or paradoxical embolism (2b, C-LD)\n- Usually by device\n- First check it will not **raise RA pressure excessively or reduce output**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "decision"
+ },
+ {
+  "q": "Why do an EP study before tricuspid surgery in Ebstein anomaly? Name what surgery can block, and when pathways are divided surgically.",
+  "a": "Surgery can block catheter access to:\n- Right-sided accessory pathways\n- **Cavotricuspid isthmus**\n- Slow pathway\n- VT substrates in the atrialised RV\n\nPathways are usually ablated successfully; surgical division is for **repeated failed ablation**.",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "technique"
+ },
+ {
+  "q": "In the WPW cohort quoted by ACC/AHA 2025, how often was a life-threatening event the first presentation, and what does it mean for Ebstein?",
+  "a": "- Sentinel event in **65%**\n- Ebstein was the strongest independent predictor (**OR 4.1**)\n- So be proactive with **asymptomatic pre-excitation**: EP study is class 1 (B-NR)",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "trial"
+ },
+ {
+  "q": "In valvular pulmonary stenosis, when is valve replacement preferred to balloon, and what happens to TR after the valve is treated?",
+  "a": "- Replace: ineligible for or failed balloon (1), **marked dysplasia** or significant annular hypoplasia\n- Surgical valvotomy may suffice with an adequate annulus\n- Pulmonary intervention alone can lessen TR, less effectively than direct tricuspid surgery\n- RV dysfunction from PS is uncommon and should **prompt intervention**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "decision"
+ },
+ {
+  "q": "How often is CMR repeated for pulmonary regurgitation after repair of pulmonary stenosis, and why are tetralogy thresholds not used?",
+  "a": "- Stable moderate or severe PR: every **24-36 months**\n- Intervention being considered: **12-24 months**\n- Compared with tetralogy: fewer adverse outcomes, more reverse remodelling, less benefit from early intervention\n- Thresholds are **probably higher** than in TOF\n- Echo preferred for gradients",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "decision"
+ },
+ {
+  "q": "How common is congenital valvular pulmonary stenosis, and what determines outcome?",
+  "a": "- About **1 in 2,000** live births\n- Dilated main PA and dysplastic cusps common\n- Mild: benign; severe: usually treated in childhood; moderate: variable\n- Outcome depends on age at intervention, valve morphology, diameter, gradient and syndromes (e.g. **Noonan**)",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Ebstein, PS and PR",
+  "tag": "number"
+ },
+ {
+  "q": "What are the diagnostic criteria for double-chambered right ventricle, and what can mislead the Doppler?",
+  "a": "- **Mid-RV obstruction** on echo or angiography\n- Systolic gradient between inflow chamber and RVOT due to **muscle bundles**\n- **No infundibular hypoplasia**\n- A VSD can contaminate the Doppler jet",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) DCRV, branch PA stenosis and TOF",
+  "tag": "classification"
+ },
+ {
+  "q": "In double-chambered RV with a VSD, what decides the direction of the shunt?",
+  "a": "With a maximal gradient over **64 mmHg** or suprasystemic RV pressure:\n- VSD **proximal** to the obstruction: right-to-left\n- VSD **distal** to the obstruction: left-to-right",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) DCRV, branch PA stenosis and TOF",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which approaches are used to resect double-chambered RV, what else is done, and what is the outlook?",
+  "a": "- Transatrial, transventricular, transpulmonary or combined\n- **Close the VSD** at the same time\n- Avoid right ventriculotomy where possible: late arrhythmia and dysfunction\n- Outcomes excellent; recurrence rare",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) DCRV, branch PA stenosis and TOF",
+  "tag": "technique"
+ },
+ {
+  "q": "How is isolated branch PA stenosis defined, and how is split flow measured?",
+  "a": "- Angiographic narrowing and/or asymmetric flow with **over 10% reduction** in expected perfusion to the affected lung\n- Quantify with a **lung perfusion scan or CMR perfusion**\n- Imaging: echo plus CT or CMR (1, B-NR) for RV pressure, function, TR, site and degree",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) DCRV, branch PA stenosis and TOF",
+  "tag": "classification"
+ },
+ {
+  "q": "How does the Brompton score rate annual SCD/VT risk in repaired tetralogy, and which items carry the most points?",
+  "a": "- 0-20 points: **0.2%** a year; 21-39: **0.9%**; 40 or more: **3.7%**\n- RV LGE: severe **24**, moderate 22\n- LVEF 35% or less: **17**; RVEF 35% or less: **16**\n- LV LGE: 11\n- Peak VO2 17 or less, BNP 127 ng/L or more, akinetic RVOT 55 mm or more: 9 each",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 33",
+  "tag": "number"
+ },
+ {
+  "q": "What annual SCD rates go with each PREVENTION-ACHD score in repaired tetralogy, and how thin is the data?",
+  "a": "- 0-2 points: **under 1%**\n- 3: 1-2%\n- 4: 3-4%\n- 5: **5-10%**\n- 6: 11-25%\n- 7: over 25%\n- Case-control, 783 patients but only **8 events**",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 33",
+  "tag": "number"
+ },
+ {
+  "q": "In ACC/AHA 2025, what counts as VT needing treatment in repaired tetralogy, and what does it allow at PVR?",
+  "a": "Any of: class I/III antiarrhythmic or amiodarone, ablation, cardioversion, defibrillation, pace termination, or ICD shock for sustained VA.\n\nWith **moderate or greater PR**, PVR in addition to EP intervention may be considered (**2b**, C-LD).",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) DCRV, branch PA stenosis and TOF",
+  "tag": "guideline"
+ },
+ {
+  "q": "When may ablation alone replace an ICD for VT in repaired tetralogy, and when is ablation added to an ICD?",
+  "a": "- **Alone** (2b, C-LD): haemodynamically tolerated monomorphic VT with a defined anatomical isthmus, at expert centres\n- **Added** (2a, B-NR): after appropriate ICD therapy for monomorphic VT\n- **ICD** itself: high SCD risk by clinical markers and/or score (2a, B-NR)",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) DCRV, branch PA stenosis and TOF",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is the PACES score banded in repaired tetralogy, and which items score 3?",
+  "a": "- Under 3 low; **3-6 moderate**; 7-9 high; over 9 very high\n- 3 points in both eras: **arrhythmic symptoms**, moderate or greater **LV dysfunction**\n- Moderate or greater RV dysfunction: 2 if operated before 1980, 1 after\n- QRS 180 ms or more: 1\n- 286 patients, 70 events",
+  "sec": "American guideline (ACC/AHA ACHD 2025), part 7: double-chambered RV, branch PA stenosis and tetralogy of Fallot (recommendations and risk scores)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 33",
+  "tag": "classification"
+ },
+ {
+  "q": "How do you test for coronary compression before a balloon-expandable pulmonary valve or conduit stent?",
+  "a": "- **Balloon expansion** in the RVOT/PA with simultaneous **aortography or coronary angiography**\n- CT angiography beforehand shows coronary anatomy and helps stratify risk\n- Class 1 (B-NR) before conduit stenting or balloon-expandable TPVI\n- At least 5% of TOF have an anomalous LAD from the RCA",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 1 (imaging and pulmonary valve replacement)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "decision"
+ },
+ {
+  "q": "What does cardiac catheterisation give in repaired tetralogy that echo and CMR cannot, and when is it reasonable?",
+  "a": "- The only method that accurately gives **PA pressure and PVR**\n- Echo diastolic indices do not correlate with invasive RV end-diastolic pressure\n- Reasonable (2a, C-EO) when non-invasive data are inadequate: arrhythmia, HF, unexplained dysfunction, suspected PH, residual lesions, cyanosis",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 1 (imaging and pulmonary valve replacement)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "decision"
+ },
+ {
+  "q": "What causes tricuspid regurgitation after tetralogy repair, and should the valve be repaired at surgical PVR?",
+  "a": "- **Septal leaflet disruption from the VSD patch**, endocarditis, device leads, annular dilation\n- TR improves after both surgical and percutaneous PVR\n- Evidence for concomitant tricuspid surgery is **mixed**: some studies better, others no difference or worse",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 1 (imaging and pulmonary valve replacement)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "physiology"
+ },
+ {
+  "q": "The LVEF falls in a patient with repaired tetralogy. What else must you consider before blaming the pulmonary valve?",
+  "a": "- Compare **serial** studies, not a single one\n- Exclude perioperative injury, coronary disease, inflammation\n- **Ventricular interaction** (reverse Bernheim effect) can cause LV dysfunction\n- LV dysfunction affects up to 20% of adults with TOF",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 1 (imaging and pulmonary valve replacement)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "decision"
+ },
+ {
+  "q": "Which factors raise the risk of death or sustained VT after PVR in repaired tetralogy, and why not wait once symptoms start?",
+  "a": "- **Older age at PVR**\n- Pre-replacement **RV hypertrophy**\n- Pre-replacement ventricular dysfunction\n- Waiting: greater RV dilation lowers the chance of RV volume normalisation\n- Symptomatic patients gain functional class in proportion to RV size reduction",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 1 (imaging and pulmonary valve replacement)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "number"
+ },
+ {
+  "q": "How has modern tetralogy repair changed because of late RVOT problems?",
+  "a": "- Infundibulotomy and transannular patch leave large dyskinetic, sometimes **aneurysmal, scarred** RV free wall\n- Strategy now aims to **preserve the pulmonary valve**\n- By subvalvar muscle bundle resection and relief of supravalvar obstruction",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 1 (imaging and pulmonary valve replacement)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which patients with repaired tetralogy gain most from programmed ventricular stimulation, and which gain little?",
+  "a": "- Most: **moderate risk**, estimated annual risk 1% to 11.5% (EP study 2a, B-NR)\n- Inducible sustained VA has independent prognostic value (likelihood ratio **3.77:1**)\n- Little: patients already at high baseline risk",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 2 (arrhythmia, SCD risk and follow-up)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "number"
+ },
+ {
+  "q": "Where do atrial and ventricular arrhythmia circuits run after tetralogy repair?",
+  "a": "- **Atrial flutter**: prior atriotomy, tricuspid annulus, or both\n- **VT**: well-conserved postoperative anatomic isthmuses, mostly in the **RVOT region**\n- Sustained monomorphic VT is the index arrhythmia in most; primary VF can occur\n- Flutter and increasingly AF can be ablated",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 2 (arrhythmia, SCD risk and follow-up)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "physiology"
+ },
+ {
+  "q": "After VT ablation in repaired tetralogy, how do you know it is safe to rely on ablation alone?",
+  "a": "- **Proven block** across the culprit isthmus: negligible recurrence\n- Residual risk if isthmuses are not eliminated\n- Impaired ventricular function makes ablation incompletely protective (34 patients without block assessment: LV dysfunction HR **16.4**)\n- **Repeat EP study** to confirm durable block",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 2 (arrhythmia, SCD risk and follow-up)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "decision"
+ },
+ {
+  "q": "How often should a patient with repaired tetralogy be seen, by physiological stage?",
+  "a": "Months, stage A / B / C / D:\n- ACHD cardiologist: **12-24 / 12-24 / 12 / 3-6**\n- ECG: 24 / 12-24 / 12 / 12\n- TTE: 24 / 12-24 / 12 / 6-12",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 2 (arrhythmia, SCD risk and follow-up)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 34",
+  "tag": "number"
+ },
+ {
+  "q": "What are the downsides of ICDs and antiarrhythmic drugs in repaired tetralogy?",
+  "a": "- ICD shocks: frightening, increase health-care use, **reduce quality of life**\n- Antiarrhythmics: may be poorly tolerated or **proarrhythmic**\n- This supports adjunctive ablation: appropriate device therapies 10% after ablation against 37% with medical therapy (Kawada)",
+  "sec": "American ACHD guideline 2025: tetralogy of Fallot, part 2 (arrhythmia, SCD risk and follow-up)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.5",
+  "tag": "drug"
+ },
+ {
+  "q": "How often should adults with repaired pulmonary atresia with intact septum be reviewed?",
+  "a": "- **Yearly**: two-ventricle repair, normal heart and valve function, no arrhythmia\n- **More often**: heart failure, arrhythmia or single-ventricle physiology\n- No numbered recommendations for this lesion",
+  "sec": "American ACHD guideline 2025: pulmonary atresia with intact septum and RV-to-PA conduits",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.6-4.3.7",
+  "tag": "decision"
+ },
+ {
+  "q": "Which operations and lesions use an RV-to-PA conduit, and what conduit types exist?",
+  "a": "- Pulmonary atresia, truncus, complex TOF (anomalous coronary course, absent pulmonary valve), **Ross**, **Rastelli**\n- Homografts (aortic or pulmonary), xenografts, prosthetic with or without a bioprosthetic valve\n- No ideal conduit; longevity depends on type, **initial size** and age at implantation",
+  "sec": "American ACHD guideline 2025: pulmonary atresia with intact septum and RV-to-PA conduits",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.6-4.3.7",
+  "tag": "decision"
+ },
+ {
+  "q": "What did prestenting achieve before Melody valve implantation in RV-to-PA conduits?",
+  "a": "- 3-year freedom from stent fracture **74%** (±3)\n- 3-year freedom from conduit reintervention **85%** (±2)\n- Fracture presents as progressive stenosis, and with a valve as worsening PR\n- Assess with fluoroscopy, X-ray and/or cross-sectional imaging",
+  "sec": "American ACHD guideline 2025: pulmonary atresia with intact septum and RV-to-PA conduits",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.6-4.3.7",
+  "tag": "number"
+ },
+ {
+  "q": "How is suspected endocarditis of a transcatheter pulmonary valve recognised and treated?",
+  "a": "- Fever, malaise and **worsening PS or PR**\n- Evaluate unexpected conduit dysfunction for endocarditis and/or thrombus (1, B-NR)\n- Early IV antibiotics may work, but **surgical valve removal** is often needed\n- Explantation more common with *Staphylococcus aureus* than streptococci",
+  "sec": "American ACHD guideline 2025: pulmonary atresia with intact septum and RV-to-PA conduits",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.6-4.3.7",
+  "tag": "decision"
+ },
+ {
+  "q": "How do transcatheter and surgical replacement of a failing RV-to-PA conduit compare?",
+  "a": "- **Transcatheter**: high procedural success, low mortality, better haemodynamics and exercise capacity\n- **Surgical**: higher periprocedural complication risk, good long-term outcomes\n- Intervention reduces RV size and TR, raises RV stroke volume and RVEF, may improve peak VO2",
+  "sec": "American ACHD guideline 2025: pulmonary atresia with intact septum and RV-to-PA conduits",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.6-4.3.7",
+  "tag": "decision"
+ },
+ {
+  "q": "What imaging is needed before transcatheter work on an RV-to-PA conduit, and when is catheterisation reasonable?",
+  "a": "- **Coronary CT** (2a, C-LD): calcification, branch PAs, coronary proximity\n- CMR angiography with a coronary sequence is an alternative\n- Catheter (2a, C-LD): unexplained sustained arrhythmia, HF symptoms, ventricular dysfunction or cyanosis\n- Non-invasive imaging may **underestimate** conduit stenosis or regurgitation",
+  "sec": "American ACHD guideline 2025: pulmonary atresia with intact septum and RV-to-PA conduits",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.3.6-4.3.7",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the evidence for heart failure drugs in the systemic right ventricle after atrial switch?",
+  "a": "- No benefit shown for RAAS inhibitors, beta blockers or tadalafil across systemic RV populations\n- Sacubitril/valsartan and dapagliflozin appear safe, possibly effective (non-randomised)\n- Woudstra: better prognosis with RAAS inhibitors and beta blockers in **symptomatic severe RV dysfunction**\n- GDMT for reduced RV function: **2b**, B-R",
+  "sec": "American ACHD guideline 2025: d-TGA after atrial switch",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.1",
+  "tag": "drug"
+ },
+ {
+  "q": "How should an atrial arrhythmia be managed after a Mustard or Senning operation?",
+  "a": "- **Rhythm control** preferred to rate control (1)\n- Restore sinus rhythm early: cardioversion, drugs, ablation with 3D mapping or magnetic navigation\n- Expert anaesthesia; contact the ACHD centre early\n- Atrial arrhythmias precede or coexist with VT in **50%**\n- Anticoagulate; DOACs may be safe and effective",
+  "sec": "American ACHD guideline 2025: d-TGA after atrial switch",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.1",
+  "tag": "decision"
+ },
+ {
+  "q": "How often are CMR, CPET and Holter done after atrial switch for d-TGA?",
+  "a": "- CMR and CPET every **3-5 years** if RV function normal or mildly impaired and no significant lesions\n- Otherwise every **1-3 years**\n- Holter every 3-5 years if asymptomatic is reasonable\n- CT for pathways when devices or stents preclude MR",
+  "sec": "American ACHD guideline 2025: d-TGA after atrial switch",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.1",
+  "tag": "number"
+ },
+ {
+  "q": "Which ICD is preferred after atrial switch, and what must be done before a transvenous lead?",
+  "a": "- **Transvenous** preferred; subcutaneous is an alternative with more inappropriate shocks\n- Exclude or treat **SVC pathway stenosis** first: obstruction and upper body congestion if the azygos cannot decompress\n- Treat residual baffle leak or obstruction by catheter first (2a, C-EO)\n- Primary prevention role unclear",
+  "sec": "American ACHD guideline 2025: d-TGA after atrial switch",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.1",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the barriers to transplant for a failing systemic RV after atrial switch, and what is the role of MCS?",
+  "a": "- Barriers: organ supply, anatomy, redo surgery, multiorgan failure, **HLA sensitisation**\n- MCS increasingly used; can bridge frail patients or those with **raised PVR**\n- Combined pre- and postcapillary PH may need provocation testing to choose heart or heart-lung\n- Surgical baffle revision adds transfusion sensitisation",
+  "sec": "American ACHD guideline 2025: d-TGA after atrial switch",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.1",
+  "tag": "complication"
+ },
+ {
+  "q": "A patient with a Mustard repair desaturates on exercise. What does it suggest, and when should you hesitate to close it?",
+  "a": "- Suggests a **baffle leak**\n- Detect with agitated saline echo, upper and lower limb injections\n- Hesitate with **severe RV dysfunction or TR**: closure may cause pulmonary congestion\n- Symptoms attributable to the leak: close it (1, C-LD)",
+  "sec": "American ACHD guideline 2025: d-TGA after atrial switch",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.1",
+  "tag": "viva"
+ },
+ {
+  "q": "How often is CMR needed after an arterial switch, and what should it include?",
+  "a": "- Every **3-5 years**: neoaorta under 5 cm, branch PAs unobstructed or mildly obstructed\n- Every **1-2 years**: over 5 cm at any segment and/or moderate or greater branch PA stenosis\n- Include neoaortic size, coronary origins and proximal course, branch PAs, ventricles, valves\n- CT if CMR not feasible, e.g. after PA stenting",
+  "sec": "American ACHD guideline 2025: arterial switch operation and Rastelli repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.2-4.4.1.3",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the first-line test for the coronaries after an arterial switch, and is repeat imaging needed?",
+  "a": "- **CT** is the gold standard and usually first\n- CMR: diagnostic images in up to 95%, can add dynamic testing\n- Regadenoson stress CMR: perfusion defect in about **one-third** of symptomatic patients\n- No data support routine serial imaging once anatomy is defined, unless high-risk features",
+  "sec": "American ACHD guideline 2025: arterial switch operation and Rastelli repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.2-4.4.1.3",
+  "tag": "decision"
+ },
+ {
+  "q": "When should severe neoaortic regurgitation or root dilatation after an arterial switch be operated on?",
+  "a": "- Severe neoaortic regurgitation: timing by **aortic valve disease guidelines**\n- Root replacement may be considered (2b, B-NR): severe dilation with progressive regurgitation and/or rapid growth, or planned valve intervention\n- Root growth predicts worsening regurgitation",
+  "sec": "American ACHD guideline 2025: arterial switch operation and Rastelli repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.2-4.4.1.3",
+  "tag": "decision"
+ },
+ {
+  "q": "When should PA stenosis after an arterial switch be treated?",
+  "a": "Moderate or greater supravalvar or branch PA stenosis:\n- **Symptoms**: reasonable (2a, C-EO)\n- **Asymptomatic** with RV hypertension, RV dysfunction, progressive TR and/or objective fall in exercise capacity: can be useful (2a, C-EO)\n- Common; progresses with aortic enlargement, especially the left PA",
+  "sec": "American ACHD guideline 2025: arterial switch operation and Rastelli repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.2-4.4.1.3",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a Rastelli repair followed up, and why is TTE often not enough?",
+  "a": "- TTE often struggles to see the conduit: use **indirect RV pressure and volume signs**\n- CMR every **3-5 years** if asymptomatic without significant conduit stenosis or regurgitation, otherwise 1-3 years\n- CT angiography when planning intervention\n- Look for conduit disease, residual VSD, LVOT obstruction, RV dysfunction (1)",
+  "sec": "American ACHD guideline 2025: arterial switch operation and Rastelli repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.2-4.4.1.3",
+  "tag": "decision"
+ },
+ {
+  "q": "A patient with a Rastelli repair develops rapidly progressive conduit stenosis. What must you think of, and why are they at risk?",
+  "a": "- **Endocarditis**: can cause rapidly progressive conduit stenosis needing **immediate intervention**\n- Risk sites: conduit, LVOT, VSD patch, percutaneous valve",
+  "sec": "American ACHD guideline 2025: arterial switch operation and Rastelli repair",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.1.2-4.4.1.3",
+  "tag": "complication"
+ },
+ {
+  "q": "What defines the Fontan circulation, and what does it lead to over time?",
+  "a": "- Systemic venous blood flows to the PAs **without a subpulmonary ventricle**\n- Obligate **systemic venous hypertension** and **low cardiac output**\n- Over years becomes a **multisystem disease**\n- Refer early to an HF/transplant programme with Fontan expertise once circulatory failure appears",
+  "sec": "American ACHD guideline 2025: Fontan circulation, part 1 (recommendations)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.5",
+  "tag": "physiology"
+ },
+ {
+  "q": "A patient with a Fontan circulation develops new atrial flutter. What do you do?",
+  "a": "- **Timely cardioversion**, drug or electrical (1, C-LD)\n- **Anticoagulate** if sustained (1, B-NR)\n- Imaging and catheterisation as indicated for anatomic or haemodynamic causes and **pathway thrombus** (1, C-EO)\n- Recurrent SVT: ablation by an ACHD-experienced electrophysiologist (2a, C-LD)",
+  "sec": "American ACHD guideline 2025: Fontan circulation, part 1 (recommendations)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.5",
+  "tag": "decision"
+ },
+ {
+  "q": "When should a Fontan patient be anticoagulated rather than given aspirin?",
+  "a": "**Anticoagulate** (1, B-NR):\n- Known or suspected thrombus\n- **Atriopulmonary** Fontan\n- Prior thromboembolism\n- Sustained atrial flutter or AF\n\nNo high-risk features and no bleeding contraindication: **aspirin or anticoagulation** (1, B-NR).",
+  "sec": "American ACHD guideline 2025: Fontan circulation, part 1 (recommendations)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.5",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ACC/AHA 2025 say about exercise, collaterals and reoperation in the Fontan circulation?",
+  "a": "- Formal exercise programme or cardiac rehabilitation: **2a**, B-NR\n- Close aortopulmonary collaterals if symptomatic or systemic ventricular volume overload: **2a**, C-EO\n- Reoperation for symptoms or failure from a significant intracardiac structural abnormality: **2b**, C-EO",
+  "sec": "American ACHD guideline 2025: Fontan circulation, part 1 (recommendations)",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.5",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is Eisenmenger syndrome confirmed, and what must be excluded?",
+  "a": "- **Invasive haemodynamics** (1, B-NR)\n- Bidirectional shunting through large septal defects or great artery communications, with severely raised PVR\n- Exclude postcapillary PH, **streaming from valve regurgitation**, and RV pressure overload from outflow obstruction\n- Repeat only for clinical worsening or MCS/transplant planning",
+  "sec": "American ACHD guideline 2025: Eisenmenger syndrome",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.6",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the risks of pregnancy in Eisenmenger syndrome?",
+  "a": "- Maternal mortality **30% to 50%**\n- Heart failure up to **50%**\n- Perinatal fetal loss or morbidity about **30%**\n- WHO class 4; advise against (3: Harm, B-NR)",
+  "sec": "American ACHD guideline 2025: Eisenmenger syndrome",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.6",
+  "tag": "number"
+ },
+ {
+  "q": "What did BREATHE-5 and MAESTRO show in Eisenmenger syndrome?",
+  "a": "- **BREATHE-5** (bosentan, 54 patients): better haemodynamics and functional class at 16 weeks\n- **MAESTRO** (macitentan, 226): primary 6MWD **neutral**; functional class and NT-proBNP favoured macitentan\n- Macitentan may cause anaemia",
+  "sec": "American ACHD guideline 2025: Eisenmenger syndrome",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 43",
+  "tag": "trial"
+ },
+ {
+  "q": "When may anticoagulation be considered in Eisenmenger syndrome, and what did the German registry show?",
+  "a": "- High-risk features (atrial arrhythmia, new or enlarging PA thrombus, prior thromboembolism) **and** low bleeding risk: **2b**, C-EO\n- HAS-BLED over 2 = high bleeding risk\n- German registry: oral anticoagulants (17.6%) and aspirin (23.5%) gave **no survival benefit**\n- No comparative data on VKA, LMWH or DOACs",
+  "sec": "American ACHD guideline 2025: Eisenmenger syndrome",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.6",
+  "tag": "decision"
+ },
+ {
+  "q": "Which factors worsen prognosis in Eisenmenger syndrome?",
+  "a": "- Down syndrome\n- **Pre-tricuspid shunt**\n- Older age\n- Worse hypoxaemia\n- Lower GFR\n- RV dysfunction on echo\n\n6MWD is less accurate in Down syndrome.",
+  "sec": "American ACHD guideline 2025: Eisenmenger syndrome",
+  "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.6",
+  "tag": "classification"
  }
 ]

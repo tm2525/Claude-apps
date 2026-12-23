@@ -357,6 +357,6 @@ Added 23 December 2026 from Nelson JS, Lu JC, Ashfaq A, et al. The Society of Th
 - Map first: a new valve can hide the scar that needs ablation.
 - About half of repaired patients need a valve within 30 years; 30-day mortality is under 2%.
 
-**Against the older figures in these notes.** The 2018 American trigger was RVEDVi 150 or 160; the 2025 ACC/AHA guideline (on this page) had already dropped indexed RVEDV thresholds. Quote the guideline you are using.
+**Against the older figures in these notes.** Older triggers used RVEDVi over 150 mL/m² (Geva, Circulation 2013, with a second criterion) or 160 or more (used with RVEF under 47% in a guideline audit, PMC10897679); the 2025 ACC/AHA guideline (on this page) had already dropped indexed RVEDV thresholds. Quote the guideline you are using.
 
 Source: Nelson JS, Lu JC, Ashfaq A, et al. STS/WSPCHS/ECHSA 2026 clinical practice guidelines on indications and timing of pulmonary valve replacement in repaired tetralogy of Fallot. Ann Thorac Surg 2026. PII S0003-4975(26)00357-7

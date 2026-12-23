@@ -936,5 +936,26 @@
   "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked",
   "tag": "viva"
+ },
+ {
+  "q": "What did the randomised trials show about lung function with paravertebral block against epidural?",
+  "a": "- **Richardson 1999** (100): peak flow kept at **0.73 v 0.54** of baseline (P<0.004)\n- **Kaiser 1998** (30): FVC **46.8% v 39.3%**, FEV1 **48.4% v 35.9%** of baseline (both P<0.05)\n- PVB better in both",
+  "sec": "Best evidence topics: paravertebral block and prophylactic minitracheostomy",
+  "src": "Scarci, ICVTS 2010 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "How did pain scores compare in the trials of paravertebral block and epidural after thoracotomy?",
+  "a": "- **Richardson 1999**: lower with PVB at rest (P=0.02) and on coughing (P=0.0001)\n- **Casati 2006**: same on coughing (P=0.29)\n- **Davies 2006** meta-analysis: same at 4-8, 24 and 48 hours",
+  "sec": "Best evidence topics: paravertebral block and prophylactic minitracheostomy",
+  "src": "Scarci, ICVTS 2010 (full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which thoracotomy patients count as high risk when considering a prophylactic minitracheostomy, and what does it achieve?",
+  "a": "- Smoker, poor lung function, **COPD**, ischaemic heart disease, **failed regional analgesia**, previous stroke\n- Au 1989 (144): toilet bronchoscopy fell from **9% to 4%** as use rose\n- No proven effect on survival or stay",
+  "sec": "Best evidence topics: paravertebral block and prophylactic minitracheostomy",
+  "src": "Abdelaziz, ICVTS 2011 (abstract only)",
+  "tag": "decision"
  }
 ]

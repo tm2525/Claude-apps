@@ -1696,7 +1696,7 @@ Added 20 November 2026 from Sidik AI, Khavandeev ML, Dontsov VV, Esion GA, Hossa
 - 18F-FDG-PET/CT and WBC SPECT/CT: in PVE, sensitivity 86% and specificity 84%; echo may miss up to 30% of PVE or CIED IE. PET/CT recommended in possible PVE; can reclassify "possible" to "definite" IE and find extracardiac foci (spondylodiscitis, septic emboli).
 - Cardiac CT angiography shows paravalvular extension, pseudoaneurysm and abscess; it changed surgical planning in 33% of TAVI IE.
 - Silent emboli (splenic, cerebral) occur in 20 to 50% and affect urgency.
-- Osteoarticular infection was found in 68% of cases in the cited data; treat extracardiac foci before surgery to cut recurrence.
+- Osteoarticular infection occurs in **6 to 8%** of cases (ESC 2023; corrected 23 December 2026, this line first read "68%"); treat extracardiac foci before surgery to cut recurrence.
 - Intraoperative TOE guides debridement and prosthesis choice.
 
 ### Timing categories (review Table 2)

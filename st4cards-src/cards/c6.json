@@ -4100,5 +4100,376 @@
   "sec": "ESC 2024 aortic guideline: AAA repair, endoleaks and follow-up after aortic repair",
   "src": "ESC 2024 PAAD section 9.2.6",
   "tag": "number"
+ },
+ {
+  "q": "Where is the entry tear usually found on CT in acute type A dissection, and why does its site matter?",
+  "a": "- Most often the **right lateral wall of the ascending aorta**, or just beyond the left subclavian\n- Re-entry tears: anywhere from the descending aorta to the iliacs, often missed\n- **Resecting the entry** is an aim of the operation\n- An **arch tear extends the repair**",
+  "sec": "Reading the CT in acute type A dissection, part 4: what the surgeon reads off the scan before theatre",
+  "src": "Abbas 2014; Valente 2016; Cardiac 6",
+  "tag": "anatomy"
+ },
+ {
+  "q": "On CT in type A dissection, which vessels do you check before choosing the arterial cannulation site, and for what?",
+  "a": "- **Right axillary and subclavian**: dissected or not, calibre (preferred inflow)\n- **Iliac and femoral**: flap extension, diameter, patency, tortuosity\n- **Arch vessels**: flap in each, lumen of origin, aberrant subclavian; get the side right",
+  "sec": "Reading the CT in acute type A dissection, part 4: what the surgeon reads off the scan before theatre",
+  "src": "Abbas; Hallinan; Dreisbach; axillary point is inferred, not from an imaging source",
+  "tag": "decision"
+ },
+ {
+  "q": "For each visceral and renal branch in a dissection CT, what three things do you report?",
+  "a": "- **Lumen of origin**: true or false\n- **Flap or clot** in the branch\n- **Organ enhancement**\n\nAdd the portal venous phase to look for abdominal malperfusion (ESC 2024). The result decides the order and extent of treatment.",
+  "sec": "Reading the CT in acute type A dissection, part 4: what the surgeon reads off the scan before theatre",
+  "src": "Valente; Abbas; ESC 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "How often do CT reports miss branch vessel involvement in dissection, and what is the usual miss?",
+  "a": "- Branches involved in **48%** of dissections\n- The report was wrong about them in **24%** of those\n- Usual miss: **dynamic renal and mesenteric obstruction**\n- Maximum intensity projections help",
+  "sec": "Reading the CT in acute type A dissection, part 4: what the surgeon reads off the scan before theatre",
+  "src": "Dreisbach; Abbas 2014",
+  "tag": "number"
+ },
+ {
+  "q": "In a cannulation dissection with an open pericardium, why is serious hypotension not tamponade, and what does it suggest?",
+  "a": "- The **pericardium is open**, so there is no tamponade; rupture is unlikely\n- Think **dissected coronary** or **acute AR**\n- Resuscitate through the central line with volume and pressors\n- LV distension on TOE signals retrograde extension and new AR",
+  "sec": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 55",
+  "tag": "decision"
+ },
+ {
+  "q": "After cannulation dissection, what is the order of choice for new arterial inflow in TSRA ch. 55?",
+  "a": "1. **Right axillary**, if there is time\n2. **Femoral**\n3. **TOE-guided Seldinger** cannulation of the true lumen in the ascending aorta\n\nEACTS 2026 lists right axillary, innominate or direct aortic (an uninvolved artery).",
+  "sec": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "src": "TSRA ch. 55; EACTS 2026 consensus (no class or level)",
+  "tag": "technique"
+ },
+ {
+  "q": "Outline the aortic repair and the order of grafting after a cannulation dissection during CABG.",
+  "a": "- Valve resuspension or replacement\n- Arrest with cerebral perfusion, **hemiarch** (ascending alone if the tear is local and the distal ascending is normal)\n- De-air, full flow, proximal anastomosis, root vent\n- Then planned grafts: **distals, then proximals from the tube graft**",
+  "sec": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 55",
+  "tag": "technique"
+ },
+ {
+  "q": "Under what conditions does the EACTS 2026 consensus allow watchful waiting for iatrogenic aortic dissection?",
+  "a": "Only if:\n- **Localised, limited** dissection\n- No tamponade, significant AR or malperfusion\n- **Stable** haemodynamics\n\nMostly type B; type A is usually operated on. For Dunning II it lists watching, ostial stenting or ascending replacement.",
+  "sec": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "src": "EACTS 2026 consensus, full text (no class or level)",
+  "tag": "decision"
+ },
+ {
+  "q": "When recognition of iatrogenic aortic dissection is late or delayed, what happens to 30-day mortality?",
+  "a": "- Overall GERAADA: **16%** iatrogenic v 17% spontaneous\n- Late recognition: **over 40%**\n- Delayed: **over 60%**",
+  "sec": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "src": "EACTS 2026 consensus, quoting GERAADA and Biancari",
+  "tag": "number"
+ },
+ {
+  "q": "Retrograde perfusion causes a dissection during minimal-access surgery. What does Wu advise, and how does outcome compare with sternotomy?",
+  "a": "- **Stop**\n- **Convert to sternotomy**\n- **Perfuse centrally**\n- EACTS 2026: mortality seems no different from sternotomy, but most need conversion for repair",
+  "sec": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "src": "Wu 2026; EACTS 2026 consensus (2), as quoted in the TSRA ch. 55 case",
+  "tag": "complication"
+ },
+ {
+  "q": "What effect does diabetes have on aortic aneurysm and dissection risk?",
+  "a": "- It **reduces** the risk of TAA, AAA and dissection\n- But patients with T2DM and PAAD stay at **very high risk of stroke, MI and CV death**",
+  "sec": "Aortic aneurysm screening and medical therapy relevant to the aorta (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 7",
+  "tag": "physiology"
+ },
+ {
+  "q": "What exercise and lifestyle advice does ESC 2024 give in aortic disease?",
+  "a": "- Exercise and sport after **risk stratification** (extent, dissection risk, BP control): **IIa C**\n- Regular activity lowers resting heart rate and BP\n- **Limit isometric exercise**\n- Avoid **cocaine and stimulant drugs**",
+  "sec": "Aortic aneurysm screening and medical therapy relevant to the aorta (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 7 and Figure 7",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which patients did AAA duplex screening fail to help, and why are women over 75 who smoke or are hypertensive still a target?",
+  "a": "- **No effect** in a low-prevalence population: women aged 65 to 74 who smoked or had smoked, or women with CAD\n- Women >75 with **ruptured** AAA were almost all smokers or hypertensive, hence the targeted **IIb** recommendation",
+  "sec": "Aortic aneurysm screening and medical therapy relevant to the aorta (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD (Mazzolai), section on AAA screening",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do statins do in aortic aneurysm and TEVAR patients, and which lipid agents are unproven?",
+  "a": "- Associated with lower mean **AAA growth** and rupture risk; some evidence for TAA\n- Pre-operative statin use linked to higher **5-year survival after TEVAR**\n- PCSK9 inhibitors and bempedoic acid: unproven in aortic disease\n- Fenofibrate: no benefit",
+  "sec": "Aortic aneurysm screening and medical therapy relevant to the aorta (2024 ESC PAAD guidelines)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 7",
+  "tag": "drug"
+ },
+ {
+  "q": "How does the SVS/STS 2020 classification label dissections A_D, B_PD and I_D?",
+  "a": "- **A_D**: entry tear in zone 0\n- **B_PD**: entry tear in zone 1 or beyond\n- **I_D**: entry unidentified, involving zone 0\n- Subscripts P and D give proximal and distal extent by zones **0 to 12**\n- Guides decisions on sealing the entry tear",
+  "sec": "ESC 2024 aortic guideline: acute aortic syndromes, classification and epidemiology",
+  "src": "ESC 2024 PAAD section 9.3.1, Figure 29",
+  "tag": "classification"
+ },
+ {
+  "q": "Which five conditions make up the acute aortic syndromes in ESC 2024?",
+  "a": "- Classic acute aortic **dissection**\n- **Intramural haematoma**\n- **Penetrating ulcer**\n- **Pseudo-aneurysm**\n- **Traumatic** aortic injury\n\nAny can be iatrogenic.",
+  "sec": "ESC 2024 aortic guideline: acute aortic syndromes, classification and epidemiology",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3.1",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the main limit of the Stanford classification, and what does TEM add?",
+  "a": "- Stanford is **binary**: it cannot separate subgroups with different outcomes\n- TEM adds **entry site and malperfusion**\n- This gives more **prognostic** information",
+  "sec": "ESC 2024 aortic guideline: acute aortic syndromes, classification and epidemiology",
+  "src": "ESC 2024 section 9.3.1; EACTS/STS 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Which patients with acute type A dissection should have root replacement rather than valve resuspension (ESC 2024)?",
+  "a": "**Root replacement with a valved conduit (I B)**\n- Extensive root destruction\n- Root aneurysm\n- Known genetic aortic disorder\n\n**Resuspension (I B)**: partially dissected root, no significant leaflet pathology\n\nValve-sparing root repair: selected patients, experienced surgeons (IIb B)",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD Rec Tables 46 and 47",
+  "tag": "guideline"
+ },
+ {
+  "q": "How far should you take the distal repair in acute type A dissection (ESC 2024)?",
+  "a": "- **Open distal anastomosis** (I B): improves survival and false-lumen thrombosis\n- No arch tear and no significant arch aneurysm: **hemi-arch** (I B)\n- Secondary tear in the arch or proximal DTA: extended repair with DTA stenting, e.g. **FET** (IIb C)",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD Rec Table 47",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does ESC 2024 recommend for type A dissection with malperfusion?",
+  "a": "- Cerebral, mesenteric, limb or renal malperfusion: **immediate aortic surgery (I B)**\n- Cerebral malperfusion or non-haemorrhagic stroke: immediate surgery to improve outcome (**IIa B**)\n- Significant mesenteric malperfusion: **immediate invasive angiography**, repair before or directly after surgery, expert centres (**IIa C**)",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD Rec Table 48",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should acute type A dissection be transferred to a high-volume centre (ESC 2024)?",
+  "a": "- From a low- to a high-volume aortic centre with an MDT, **if achievable without significant delay**\n- Class **IIa B**\n- Otherwise: emergency surgical consultation and immediate surgery (**I B**)",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD Rec Table 46",
+  "tag": "guideline"
+ },
+ {
+  "q": "Type A dissection with arrest from tamponade before theatre: what does ESC 2024 suggest?",
+  "a": "- Consider **emergency pericardial puncture**\n- A temporary life-saving step before transfer to theatre",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3",
+  "tag": "decision"
+ },
+ {
+  "q": "Why must a vasodilator only follow rate control in acute dissection, and which agents are used?",
+  "a": "- To avoid **reflex tachycardia**\n- Add only if SBP is still **≥120 mmHg** after rate control\n- Nitrates, nitroprusside, nicardipine or ACE inhibitor\n- Goal: the lowest BP that maintains organ perfusion",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the limits of D-dimer, chest X-ray and ECG in suspected aortic dissection?",
+  "a": "- D-dimer below **500 ng/mL**: AAD unlikely; it also rises in **PE and infection**\n- Normal CXR and ECG **must not delay imaging**\n- High probability: do not wait for blood results",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the downside of a triple rule-out CT in suspected acute aortic syndrome?",
+  "a": "- More **contrast and radiation**\n- May be **less accurate** for AAS\n- Does not reduce further imaging\n- Use: only if ACS or PE is still possible; gating avoids motion artefact mimicking type A",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the role of endovascular treatment in type A and non-A non-B dissection (ESC 2024)?",
+  "a": "- **Type A**: endovascular alone only in highly selected cases; single valve-carrying conduit not validated\n- **Non-A non-B**: surgery or endovascular favoured **within 14 days**; conservative care has high mortality\n- Complicated non-A non-B with an arch tear: consider **FET**, or stent-graft cover of the tear if feasible",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 1 (presentation, diagnosis, medical therapy, type A dissection, malperfusion)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the CT hallmark of intramural haematoma, and which scan sequence shows it?",
+  "a": "- **Crescentic or circular wall thickening**\n- **No flap**, no enhancement after contrast\n- Unenhanced, then contrast-enhanced CCT: the wall is hyperintense before contrast\n- CMR detects small IMH and separates it from atheroma, thrombus or thrombosed dissection",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3.2",
+  "tag": "classification"
+ },
+ {
+  "q": "What is the underlying lesion in intramural haematoma compared with penetrating ulcer?",
+  "a": "- **IMH**: haemorrhage from the **vasa vasorum** within the media, with or without intimal disruption\n- **PAU**: plaque ulcer through the **internal elastic lamina** into the media, often with IMH",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD (Mazzolai), sections 9.3.2 to 9.3.3",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which features make an intramural haematoma \"complicated\" in ESC 2024?",
+  "a": "- Recurrent pain\n- IMH expansion\n- Peri-aortic haematoma\n- Intimal disruption",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD Rec Table 51",
+  "tag": "classification"
+ },
+ {
+  "q": "For type B intramural haematoma, how does in-hospital mortality compare between surgery and medical care?",
+  "a": "- Overall **4.4%**\n- Surgical **20.0%**\n- Medical **3.8%**",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3.2",
+  "tag": "number"
+ },
+ {
+  "q": "What are the high-risk imaging features of a penetrating aortic ulcer (ESC 2024)?",
+  "a": "- Maximum width **≥13 to 20 mm**\n- Maximum depth **≥10 mm**\n- Growth in width or depth **>5 mm/year**\n- Associated saccular aneurysm\n- Increasing pleural effusion",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD Figure 35",
+  "tag": "classification"
+ },
+ {
+  "q": "When should a chronic, asymptomatic type B penetrating ulcer be treated (ESC 2024)?",
+  "a": "Any of:\n- Width or depth growth **>5 mm/year**\n- Aortic diameter **≥55 mm**\n- High-risk imaging features\n\nThen endovascular treatment (**IIa**). If none: optimal medical therapy (**I**).",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD Figure 35",
+  "tag": "decision"
+ },
+ {
+  "q": "Who gets a penetrating ulcer, and where does it usually sit?",
+  "a": "- **Older male smoker**, >65 years, with hypertension, CAD, COPD, renal impairment and often AAA\n- Mostly **mid and lower descending aorta**\n- Arch and abdominal less often; ascending rarely\n- Often multiple, often incidental",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3.3",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is grade II traumatic aortic injury managed in ESC 2024, and what triggers repair?",
+  "a": "- Grade II = **intramural haematoma**\n- Initial medical therapy with careful clinical and imaging surveillance (**IIa C**)\n- **IMH progression**: semi-elective repair within **24 to 72 h** (**IIa C**)",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD Rec Table 53, Figure 36",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do TEVAR and open repair compare in traumatic aortic injury at 1 year?",
+  "a": "- 1-year mortality **8.7% v 17%**\n- In-hospital **7.9% v 20%**\n- TEVAR over open if anatomy is suitable: **I A**",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3.5",
+  "tag": "number"
+ },
+ {
+  "q": "How should a young patient be imaged long term after traumatic aortic injury?",
+  "a": "- **CCT** is the choice, but cumulative radiation and contrast are the drawback, especially in young women\n- Valid alternative: **chest X-ray plus CMR**, if no graft artefact",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 9.3.5",
+  "tag": "decision"
+ },
+ {
+  "q": "How is a medically treated penetrating ulcer followed up (ESC 2024)?",
+  "a": "- Imaging at **1 month, then every 6 months** if stable (**I C**)\n- Stable for **2 years** and low risk: longer intervals (**IIa C**); the text says every 1 to 2 years",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD Rec Table 54",
+  "tag": "guideline"
+ },
+ {
+  "q": "After open surgery for acute aortic syndrome, when can scans be spaced out or switched to CMR (ESC 2024)?",
+  "a": "- No complications in the first 5 years: CCT every **2 years** (IIa B)\n- No residual patent false lumen for 3 years: CCT every **2 to 3 years** (IIa C)\n- Frequent scans needed: **CMR instead of CCT after the first year** (IIa C)",
+  "sec": "ESC 2024 aortic guidelines: acute aortic syndromes part 3 (intramural haematoma, penetrating ulcer, pseudo-aneurysm, trauma, iatrogenic injury, follow-up)",
+  "src": "ESC 2024 PAAD Rec Table 54",
+  "tag": "guideline"
+ },
+ {
+  "q": "How should aortic diameter be measured on echo and on CT or CMR (ESC 2024)?",
+  "a": "- **Echo**: leading edge to leading edge, end-diastole (I C)\n- **CCT/CMR**: inner edge to inner edge, end-diastole (I C)\n- **Double-oblique** images, not axial (I C)\n- Perpendicular to the long axis, at prespecified landmarks (I C)\n- Serial scans: same modality and method (I C)",
+  "sec": "ESC 2024 aortic guidelines: key messages and \"what to do / what not to do\" (aortic Class I and III list)",
+  "src": "ESC 2024 PAAD Table 18",
+  "tag": "technique"
+ },
+ {
+  "q": "Why must the aorta not be measured on a plain axial slice?",
+  "a": "- An axial cut through a **curve overestimates** the diameter\n- Measure **perpendicular to the centreline**",
+  "sec": "ESC 2024 aortic guidelines: key messages and \"what to do / what not to do\" (aortic Class I and III list)",
+  "src": "ESC 2024 PAAD Table 18; Cardiac 9",
+  "tag": "technique"
+ },
+ {
+  "q": "Which imaging does ESC 2024 use at diagnosis and in follow-up of thoracic aortic dilatation?",
+  "a": "- **TTE** at diagnosis: valve, root and ascending (I C)\n- **CCT or CMR** to confirm, exclude asymmetry and set baselines (I C)\n- Distal ascending, arch, DTA, TAAA surveillance: **CMR or CCT** (I C), **not TTE** (III C)\n- Aneurysm at any site: assess the entire aorta (I C)",
+  "sec": "ESC 2024 aortic guidelines: key messages and \"what to do / what not to do\" (aortic Class I and III list)",
+  "src": "ESC 2024 PAAD Table 18",
+  "tag": "guideline"
+ },
+ {
+  "q": "Give the ESC 2024 class I diameter thresholds for elective aortic repair.",
+  "a": "- Tricuspid valve, root or ascending: **≥55 mm** (I B)\n- Descending, without HTAD: **≥55 mm** (I B)\n- Degenerative thoracoabdominal: **≥60 mm** (I B)\n- AAA: **≥55 mm men, ≥50 mm women** (I A)",
+  "sec": "ESC 2024 aortic guidelines: key messages and \"what to do / what not to do\" (aortic Class I and III list)",
+  "src": "ESC 2024 PAAD Table 18",
+  "tag": "number"
+ },
+ {
+  "q": "At what AAA size does ESC 2024 move to 6-monthly ultrasound in men and in women?",
+  "a": "- Men: **50 to 55 mm**\n- Women: **45 to 50 mm**\n- Class **I B**\n- CCT or CMR if ultrasound cannot measure it adequately (I B)",
+  "sec": "ESC 2024 aortic guidelines: key messages and \"what to do / what not to do\" (aortic Class I and III list)",
+  "src": "ESC 2024 PAAD Table 18",
+  "tag": "number"
+ },
+ {
+  "q": "What clues should make you suspect a genetic aortic disease (ESC 2024)?",
+  "a": "- Family history\n- Syndromic features\n- Age **under 60** and **no cardiovascular risk factors**\n\nAssess the patient and first-degree relatives in an experienced centre, and image the whole aorta and other vascular beds.",
+  "sec": "ESC 2024 aortic guidelines: key messages and \"what to do / what not to do\" (aortic Class I and III list)",
+  "src": "ESC 2024 PAAD (Mazzolai), section 12",
+  "tag": "decision"
+ },
+ {
+  "q": "Per the FRCS Atlas, which features make a grade III blunt aortic injury urgent (under 24 h) rather than delayed?",
+  "a": "- **Unstable** from the aortic injury\n- Large or enlarging pseudoaneurysm\n- Progressive periaortic haematoma\n\nStable: delayed TEVAR after 24 h (grade 2C as reported).",
+  "sec": "Blunt thoracic aortic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked (SVS 2026 as reported)",
+  "tag": "decision"
+ },
+ {
+  "q": "What do EACTS/STS 2024 and ESC 2024 recommend for grade II blunt aortic injury?",
+  "a": "- **EACTS/STS**: TEVAR if high-risk imaging features (**IIa C**), otherwise non-operative with close imaging (**IIb C**)\n- **ESC**: semi-elective repair within **24 to 72 h** if the IMH progresses (**IIa C**)",
+  "sec": "Blunt thoracic aortic injury: additions from the FRCS Atlas HTML builds",
+  "src": "EACTS/STS 2024 Table 11; ESC 2024 (both checked)",
+  "tag": "guideline"
+ },
+ {
+  "q": "In emergency TEVAR for blunt injury, when would you still revascularise the left subclavian (FRCS Atlas)?",
+  "a": "- **Patent LIMA graft**\n- Dominant left vertebral with an **incomplete circle of Willis**\n- **Left-arm dialysis fistula**\n- Otherwise watch for arm ischaemia and posterior-circulation symptoms\n- ESC 2024: revascularise first in semi-elective repair",
+  "sec": "Blunt thoracic aortic injury: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked; ESC 2024 9.3.5.1 checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What does ACC/AHA say about very early repair of grade III blunt aortic injury?",
+  "a": "Repair in under **24 h** was associated with **higher mortality** in registry data",
+  "sec": "Blunt thoracic aortic injury: additions from the FRCS Atlas HTML builds",
+  "src": "ACC/AHA 2022, checked in this section's table",
+  "tag": "number"
+ },
+ {
+  "q": "Viva: a stable, asymptomatic 57 mm degenerative descending aneurysm. How do you frame the decision?",
+  "a": "- Needs **specialist review**\n- Do not claim every guideline requires immediate TEVAR\n- **Name the guideline**: ESC, EACTS/STS and ACC/AHA use 55 mm; ESVS 2026 uses 60 mm (IIa)",
+  "sec": "Descending thoracic aneurysm, TEVAR and thoracoabdominal aneurysm: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft; thresholds from the guidelines in this section",
+  "tag": "viva"
+ },
+ {
+  "q": "When do ESC 2024 and ACC/AHA 2022 allow thoracoabdominal repair below 60 mm?",
+  "a": "- **ESC 2024**: ≥55 mm with high-risk features, very low risk and an experienced team (**IIa B**)\n- **ACC/AHA**: ≥5.5 cm in an experienced aortic team (**2a B-NR**); <5.5 cm with rupture risk features (2a B-NR)",
+  "sec": "Descending thoracic aneurysm, TEVAR and thoracoabdominal aneurysm: additions from the FRCS Atlas HTML builds",
+  "src": "ESC 2024 Rec Table 40; ACC/AHA 2022",
+  "tag": "guideline"
+ },
+ {
+  "q": "What should you record after the first stage of a staged thoracoabdominal repair, and how can staging studies mislead?",
+  "a": "Record:\n- What the first stage protects\n- What stays **pressurised**\n- The planned **interval**\n- New symptoms that would change the plan\n\nStudies that leave out patients who ruptured or never completed treatment **overstate** the benefit.",
+  "sec": "Descending thoracic aneurysm, TEVAR and thoracoabdominal aneurysm: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "In post-dissection thoracoabdominal aneurysm, what can make a planned endovascular repair unworkable?",
+  "a": "- Narrow **true lumen**\n- Dissection extending into a **target vessel**\n- Distal **re-entry**\n\nA renal artery that enhances before the operation is still a target at risk.",
+  "sec": "Descending thoracic aneurysm, TEVAR and thoracoabdominal aneurysm: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "technique"
+ },
+ {
+  "q": "New leg weakness appears after a CSF drain for thoracoabdominal repair. What is the differential?",
+  "a": "- **Neuraxial (spinal) haematoma**\n- Cord ischaemia\n- Limb ischaemia\n- Stroke\n\nDo not open or insert a drain without checking safety and following the protocol.",
+  "sec": "Descending thoracic aneurysm, TEVAR and thoracoabdominal aneurysm: additions from the FRCS Atlas HTML builds",
+  "src": "FRCS Atlas draft, not checked",
+  "tag": "complication"
  }
 ]

@@ -1055,5 +1055,173 @@
   "sec": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
   "src": "TSRA Clin Scen ch. 89",
   "tag": "viva"
+ },
+ {
+  "q": "Viva: how do you judge whether a patient has really failed PPI treatment, and which symptoms favour surgery?",
+  "a": "- As-needed dosing underperforms\n- A proper trial is **8 weeks**, daily or twice daily\n- Atypical symptoms with an established link: cough, laryngitis, asthma\n- Night-time aspiration in the frail or in **interstitial lung disease** favours surgery over tablets",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 22",
+  "tag": "viva"
+ },
+ {
+  "q": "Which six measures make up the DeMeester score?",
+  "a": "- % time pH <4: **overall, upright and supine**\n- Number of episodes\n- Episodes over 5 minutes\n- Longest episode\nAbove **14.7** is abnormal",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 22",
+  "tag": "number"
+ },
+ {
+  "q": "What manometry values do you need before a full fundoplication (TSRA ch. 22)?",
+  "a": "- LES resting pressure **15 to 30 mmHg** (the TSRA Review notes give 8 to 25)\n- LES length 3 to 5 cm, over 2.5 cm in the abdomen\n- Peristaltic amplitude under **30 mmHg** is low\n- Check percentage of peristaltic swallows and clearance\n- Poor peristalsis: partial wrap",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 22; TSRA Review ch. 34",
+  "tag": "number"
+ },
+ {
+  "q": "Viva: high-grade dysplasia is found in Barrett's. How do you confirm it, and when is oesophagectomy chosen?",
+  "a": "- **Seattle protocol**: four-quadrant biopsies every 1 cm plus any nodule or ulcer\n- Second pathologist reviews\n- 30 to 40% of oesophagectomies for HGD contain **occult cancer**\n- EMR and RFA first line\n- Oesophagectomy: invasive cancer, failed endoscopic treatment, unsuitable lesion, patient choice",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 22",
+  "tag": "viva"
+ },
+ {
+  "q": "When is a transthoracic approach used for antireflux surgery, and in what order are the crural sutures handled?",
+  "a": "- Left **6th or 7th space**\n- Useful after a failed abdominal repair or for a big hernia; easier gastroplasty\n- Cost: more pain and cardiopulmonary risk\n- Crural sutures **placed**, wrap made and reduced, then crural sutures **tied**",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 22",
+  "tag": "technique"
+ },
+ {
+  "q": "Which tests are added before antireflux surgery in diabetics, redo cases or suspected non-acid reflux?",
+  "a": "- Diabetics and redo surgery: **gastric emptying** (vagal damage)\n- Non-acid reflux: **impedance**\n- Redo: repeat swallow for a slipped or herniated wrap, and manometry again\n- Everyone: OGD, barium and manometry",
+  "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 22",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: which history features suggest achalasia, and what can mimic it?",
+  "a": "- Slow dysphagia to **both solids and liquids**\n- Regurgitation of bland undigested food, chest pain, weight loss, cough or aspiration\n- Sometimes heartburn: atypical reflux can mimic it\n- Note candida, malnutrition, cancer and previous surgery",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 24",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is a Dor wrap preferred to a Toupet after Heller myotomy (TSRA ch. 24), and what predicts a good result?",
+  "a": "- **Same results**, keeps the posterior attachments, easier\n- Dor anterior 180°, Toupet posterior 270°\n- Better with **higher LES pressure**, little dilatation or tortuosity, no previous intervention\n- Treat candida first",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 24",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: how do you manage achalasia with a sigmoid megaoesophagus over 6 cm?",
+  "a": "- **Myotomy is still reasonable first**\n- Oesophagectomy suits a failed myotomy with a sigmoid oesophagus\n- As a first operation, oesophagectomy is controversial\n- UEG/ESNM 2020: oesophagectomy only as last resort",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 24; UEG/ESNM 2020",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: spastic oesophageal chest pain. When do you operate, and how far does the myotomy go?",
+  "a": "- Exclude cardiac causes, then manometry; medical treatment first\n- **Long myotomy plus partial wrap** when dysphagia dominates and the LES fails to relax\n- Extend until pressures are normal\n- Above the arch: **right thoracotomy**",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 24",
+  "tag": "viva"
+ },
+ {
+  "q": "Viva: a patient with Raynaud's and telangiectasia has dysphagia. What does manometry show and how do you treat?",
+  "a": "- **Scleroderma**\n- Weak body; weak LES that **does relax**; normal striated upper third\n- Medical reflux treatment; dilate strictures\n- If operating: **partial wrap**",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 24",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the options for achalasia in a patient unfit for surgery (TSRA ch. 24)?",
+  "a": "- Medication: nifedipine, nitrates, sildenafil (poor results)\n- **Botulinum toxin**: relief 6 months or less, repeated, costly\n- Later a **feeding gastrostomy**\n- Avoid toxin in surgical candidates: fibrosis raises perforation risk, though it does not bar surgery",
+  "sec": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 24",
+  "tag": "decision"
+ },
+ {
+  "q": "Viva: what are the causes of oesophageal perforation, and what is Mackler's triad?",
+  "a": "- **Iatrogenic** commonest, mostly endoscopy\n- Boerhaave: vomiting against a closed upper sphincter\n- Tumour (perforated cancer is at least T3, stage IIB or more)\n- External trauma: rare\n- **Mackler**: vomiting, chest pain, surgical emphysema; often incomplete",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 25",
+  "tag": "viva"
+ },
+ {
+  "q": "What may plain films show in oesophageal perforation?",
+  "a": "- Neck emphysema, tracheal displacement, wide mediastinum\n- **V sign**: gas along the aorta above the left diaphragm\n- Effusion with or without pneumothorax\n- Lateral neck film for cervical injury",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 25",
+  "tag": "viva"
+ },
+ {
+  "q": "How reliable is a water-soluble swallow for perforation, and how do you image a ventilated patient?",
+  "a": "- About **10% false negative** in the chapter; other notes give 10 to 20% and at least 20%\n- Still suspicious: repeat with **thin barium**\n- Ventilated: contrast through an **NG tube at about 20 cm**\n- STS 2026 supports CT oesophagram (\"strong data\", news release only)",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 25; Thoracic 10 and 15; STS 2026 news release",
+  "tag": "number"
+ },
+ {
+  "q": "Which flaps can buttress an oesophageal repair?",
+  "a": "- **Intercostal muscle** with its pleural side on the repair: harvest first, on entry\n- Pericardial fat pad, omentum, diaphragm\n- **Gastric fundus**: abdominal oesophagus only\n- Rarely rhomboid, latissimus or pleura",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 25",
+  "tag": "technique"
+ },
+ {
+  "q": "Viva: the perforated oesophagus is non-viable. How do you exclude it, and how do you reconstruct?",
+  "a": "- **Resect** it\n- Bring the proximal end out above the clavicle (or leave an NG tube in the stump if unstable)\n- Drain the bed\n- Reconstruct later **substernally** with stomach, or an isoperistaltic colon",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 25",
+  "tag": "technique"
+ },
+ {
+  "q": "How is a cervical oesophageal perforation drained, and what must you check?",
+  "a": "- **Left neck incision** from the notch to the cricoid\n- Finger dissection into the **prevertebral space**, as low as possible\n- Penrose drain; often no repair needed\n- Check the pleura: treat any pleural collection too",
+  "sec": "Viva case: Boerhaave perforation, repair or stent (TSRA Clinical Scenarios ch. 25)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 25",
+  "tag": "technique"
+ },
+ {
+  "q": "Viva: how do pulsion and traction oesophageal diverticula differ?",
+  "a": "- **Pulsion**: mucosa through a weak spot above an obstruction; **false** (Zenker's, epiphrenic)\n- **Traction**: full thickness; **true** (mid-oesophageal, granulomatous disease)",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 26",
+  "tag": "classification"
+ },
+ {
+  "q": "Viva: what do you ask and examine in clinic in a patient with a suspected Zenker's diverticulum?",
+  "a": "- Halitosis, undigested regurgitation, neck gurgling, voice change, globus, aspiration\n- Hoarse beforehand: **document the cords**\n- Ask them to **open wide and extend the neck**: shows whether transoral stapling is possible\n- Half are over 70: assess heart, lungs, nutrition",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 26",
+  "tag": "viva"
+ },
+ {
+  "q": "Which tests are needed for an oesophageal diverticulum, and what is the danger of endoscopy?",
+  "a": "- **Contrast swallow with cine views**, neck to stomach\n- Manometry and pH selectively in Zenker's (ESGE 2020: no routine manometry)\n- CT for traction diverticula and to choose the side\n- OGD with care: **perforation risk**",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 26; ESGE 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Describe transoral stapling of a Zenker's diverticulum.",
+  "a": "- Shoulder roll; flexible scope and wire in the true lumen\n- **Weerda retractor**: one blade in the lumen, one in the pouch\n- Traction stitch at the apex of the common wall, which holds the **cricopharyngeus**\n- Stapler with blunted anvil, **blunt end in the pouch**; serial firings for big pouches",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 26",
+  "tag": "technique"
+ },
+ {
+  "q": "In an epiphrenic diverticulum, how does the LES reading set the length of the gastric myotomy?",
+  "a": "- **Normal LES**: gastric myotomy under **1 cm**\n- **Abnormal LES**: over **2 cm** plus a partial wrap\n- Normal motility: myotomy to 1 cm above the top of the pouch\n- One vagus injured is harmless; both may need a drainage procedure",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "TSRA Clinical Scenarios 2nd ed. ch. 26",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the reported success and complication rates for endoscopic and open Zenker's treatment, and what about cancer in the pouch?",
+  "a": "- Success: endoscopic **82 to 87%**, open **94 to 96%**\n- Complications: 7 to 9% against 11 to 15%; no prospective comparison\n- Cancer is rare and usually **squamous**; if confined to the pouch, diverticulectomy suffices",
+  "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
+  "src": "ESGE 2020; TSRA Clinical Scenarios 2nd ed. ch. 26",
+  "tag": "number"
  }
 ]
