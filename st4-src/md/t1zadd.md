@@ -746,7 +746,7 @@ The pneumonectomy row (ppoFEV1 >40% required) sits awkwardly with slide 14 (ppo 
 
 | Feature | JCOG0802 | CALGB 140503 | LCSG 1995 |
 |---|---|---|---|
-| Design | Phase III RCT, Japan, n = 1106 | Phase III RCT, USA/Canada/Australia, n = 697 | Labelled in deck as retrospective, historical control |
+| Design | Phase III RCT, Japan, n = 1106 | Phase III RCT, USA/Canada/Australia, n = 697 | Labelled in deck as retrospective, historical control. **Corrected 23 December 2026: it was a randomised trial (247 patients, 125 lobectomy and 122 limited resection; De Zoysa 2012 review, in Thoracic 9)** |
 | Population | Clinical IA, <2 cm, CTR >0.5 | Peripheral IA, <2 cm | Stage I, all sizes |
 | Comparison | Anatomical segmentectomy vs lobectomy | Sublobar vs lobectomy | Sublobar vs lobectomy |
 | Primary end point | OS (superiority) | DFS (non-inferiority) | OS |
@@ -833,7 +833,7 @@ Added 20 November 2026 from Tobin's own notes taken at the ST4 course NICE NG122
 ### Case 1: RLL tumour with a contralateral GGN
 
 - Family history of TB. CT: PET-positive RLL tumour plus a GGN in the LUL. Staged T2N0M0 NSCLC.
-- Question: synchronous or not. Two masses (as noted) make it T3.
+- Question: synchronous or not. Two masses (as noted) make it T3. (Clarified 23 December 2026: T3 is a second nodule of the same cancer in the same lobe. A related nodule in the other lung is M1a, and a separate ground-glass primary is staged on its own; see the TNM 9 card on this page and Thoracic 8, case 1.)
 - Reading CT: contrast versus non-contrast (vessels, phases); axial, coronal, sagittal planes; lung and bone windows. PET: avidity. Staging by measurement.
 - Fitness guidance in sequence: Thorax 2001 guideline, updated 2010 (introduced tripartite assessment); NICE NG122 2019, updated 2024; ERS/ESTS 2025.
 

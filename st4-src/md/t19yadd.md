@@ -407,3 +407,38 @@ Added 18 December 2026. Tests CPAM types, antenatal risk, resection timing, and 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 90, "Congenital Pulmonary Airway Malformation (CPAM)", by Stephanie N. Nguyen and Jennifer C. Romano, pp. 687 to 691 (Tobin's uploaded copy, read in full). Baird 2014 and David 2016 are cited by the chapter; not read.
 
 !fig s8_cpam_types | CPAM types 0 to 4 by cyst size and origin, with frequency and the feature that matters for each, plus the antenatal CVR threshold and the resection timing. Original drawing for these notes, after the classification and decision points in TSRA Clinical Scenarios ch. 90.
+
+## Pulmonary arteriovenous malformations
+
+Added 23 December 2026 from Shovlin CL, Condliffe R, Donaldson JW, Kiely DG, Wort SJ. British Thoracic Society clinical statement on pulmonary arteriovenous malformations. Thorax 2017;72:1154-1163 (full text read through a web extraction tool; still listed as current by BTS, with a replacement commissioned for 2027), and a UK surgical series, Pulm Circ 2025;15:e70037 (PMC11705419, read the same way). Expert statement, not a graded guideline.
+
+**What it is.** A direct channel from pulmonary artery to vein. Blood skips the capillaries, so it is not oxygenated and **not filtered**. The danger is in the brain, not the chest.
+
+!fig g23_pavm | A pulmonary arteriovenous malformation: the capillary bed is bypassed, so clot and bacteria reach the body; and what to do about it. Original schematic drawn for these notes (BTS 2017; Pulm Circ 2025;15:e70037).
+
+| Point | Number |
+|---|---|
+| How common | Up to 1 in 2,600 |
+| Linked to hereditary haemorrhagic telangiectasia (HHT) | Most cases; about half of people with HHT have one |
+| Stroke, brain abscess or heart attack from paradoxical embolism | More than 1 in 4 |
+| Maternal death in pregnancy | About 1% |
+| Brain abscess with small feeders (1 to 3 mm) | 14 of 65 UK abscess cases |
+
+**Find it.** CT is diagnostic. A normal chest film does not exclude one. A negative CT or negative bubble echo does. Offer screening to every adult with HHT.
+
+**Treat it**
+
+1. **Embolise**, even without symptoms. BTS says every one that can be seen on imaging should be considered. There is **no "3 mm rule"**: small feeders also cause abscesses. Major complications about 1%.
+2. **Surgery** is for one that cannot be embolised, or for continuing neurological events with localised disease. In the UK series 24 of 714 (3%) had an elective resection: 10 after maximal embolisation, and 14 with very complex lesions fed by many tiny arteries. Nearly half had a wedge or segmentectomy. No deaths; median stay 4 days.
+3. Transplantation is not indicated for uncomplicated disease.
+
+**For life, treated or not**
+
+- Antibiotics before dental, endoscopic and surgical procedures (co-amoxiclav; clindamycin or metronidazole if allergic).
+- Look for and treat **iron deficiency**, even with a normal haemoglobin. Do not venesect routinely.
+- Warn about scuba diving. Treat before pregnancy if possible; any haemoptysis in pregnancy means admission.
+- Review with a chest film about 6 months after embolisation. Routine repeat CT is not advised.
+
+**Trap.** Do not put a needle in a smooth nodule with a vessel running to it. (General teaching, from memory.)
+
+Source: Shovlin CL, Condliffe R, Donaldson JW, et al. British Thoracic Society clinical statement on pulmonary arteriovenous malformations. Thorax 2017;72:1154-1163. doi:10.1136/thoraxjnl-2017-210764. Elective thoracic surgical resections for pulmonary arteriovenous malformations: a 16 year single-centre experience. Pulm Circ 2025;15:e70037. doi:10.1002/pul2.70037

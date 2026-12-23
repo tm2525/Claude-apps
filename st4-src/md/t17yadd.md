@@ -952,3 +952,91 @@ Added 18 December 2026. Tests the sequence airway, isolation, localisation, temp
 - Aspergilloma after embolisation: the BTS 2025 clinical statement (see ch. 11 above) makes antifungals (itraconazole) first line for complicated aspergilloma with haemoptysis and keeps surgery mainly for recurrent major haemoptysis despite antifungals, which is nearer this chapter's antifungal-first plan than the notes' "resect if fit". Book said: IV amphotericin, then intracavitary amphotericin, elective resection.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 14, "Hemoptysis", by Jenalee N. Coster and Shawn S. Groth (adapted from the 1st edition chapter by Matthew D. Taylor and Christine L. Lau), pp. 121 to 127 (Tobin's uploaded copy, read in full). Mortality figures for blood loss and embolisation success are given without a specific reference in the chapter; suggested readings (Khemasuwan 2015; McNamee and Conlan 2009; Radchenko 2017; Wigle and Waddell 2008): cited by the chapter; not read.
+
+## Hydatid disease of the lung
+
+Added 23 December 2026 from Aydın Y, Ulaş AB, Dostbil A. Current management of pulmonary hydatid cyst. Eurasian J Med 2025;57(1):e24761 (open access full text, PMC12036369, read through a web extraction tool). A single-centre group's review, not a guideline. The signs in the drawing are named in the review; their descriptions are standard definitions.
+
+**What it is.** The larval cyst of the dog tapeworm *Echinococcus granulosus*. Dogs carry the worm; sheep, goats and cattle carry the cyst; people are caught by accident and do not pass it on.
+
+!fig g23_hydatid_signs | Lung hydatid cyst: intact cyst, crescent sign, water lily sign and dry cyst, with the wall that stays and the membrane that must come out. Original schematic drawn for these notes (Aydın 2025).
+
+| Point | Number |
+|---|---|
+| Lung is the second commonest site | About 23% (liver about 80%) |
+| Both lungs | 14% |
+| Doubling time | Lung 73 days, liver 173 days |
+| Cough, chest pain, haemoptysis | 61%, 44%, 12% |
+| Coughing up fluid or membrane (hydatoptysis) | About 7%; means it has opened into a bronchus |
+| Giant cyst | 10 cm or more |
+
+**Treat it with surgery.** This is unlike the liver: percutaneous aspiration and injection (PAIR) is **not** recommended for lung cysts.
+
+- Keep lung. **Cystotomy, closure of the bronchial openings and capitonnage** is the usual operation.
+- Enucleation (Ugon) is only for cysts under 5 cm and is rarely done. Pericystectomy has fallen out of use because of air leak and fistula.
+- Lobectomy only if the cyst fills more than half the lobe, there are several in one lobe, the lung is destroyed or infected and not settling, there is severe bleeding, or cancer or aspergilloma cannot be excluded.
+- Both sides: two stages, 2 to 4 weeks apart. Do the intact, larger or more central cyst first.
+
+!fig g23_capitonnage | Cystotomy and capitonnage in four steps, with the size of the benefit from capitonnage in a meta-analysis of 12 studies. Original schematic and chart drawn for these notes (Aydın 2025).
+
+**Albendazole**
+
+- Before surgery: the authors advise **against** it for an intact lung cyst. It can weaken the wall and cause rupture, asphyxia or anaphylaxis. (Older teaching gave a short course first.)
+- After surgery: 10 to 15 mg/kg/day in divided doses with a fatty meal, for at least 3 to 6 months. Check liver enzymes and blood count weekly at first, then monthly.
+
+**Results.** Complications 1 to 39%, most often prolonged air leak; mortality 0 to 2%. Ruptured and large cysts do worse.
+
+**Viva line.** "A smooth round lesion in a patient from a sheep-farming area: I would ask about hydatid before anyone puts a needle in it."
+
+- (Caution about needling: general teaching, from memory; the review does not discuss biopsy.)
+
+Source: Aydın Y, Ulaş AB, Dostbil A. Current management of pulmonary hydatid cyst. Eurasian J Med 2025;57(1):e24761. doi:10.5152/eurasianjmed.2025.24761
+
+## Actinomycosis and nocardiosis: the two that mimic lung cancer
+
+Added 23 December 2026 from two open-access papers read through a web extraction tool: a Korean two-hospital cohort of 68 cases (BMC Infect Dis 2014;14:10, PMC3898383; authors not shown in the extract) and Lafont E, Conan PL, Rodriguez-Nava V, Lebeaux D. Invasive nocardiosis. Infect Drug Resist 2020;13:4601-4613.
+
+!fig g23_filament_bacteria | Actinomyces and Nocardia side by side: filaments, host, CT, what must always be done, drug and when to operate. Original schematic drawn for these notes (BMC Infect Dis 2014;14:10; Lafont 2020).
+
+**Actinomycosis (68 biopsy-proven cases)**
+
+- Cough 91%, haemoptysis 59%, massive haemoptysis 13%. CT: consolidation 93%, central low density 62%.
+- Diagnosis is by tissue: branching filaments or sulphur granules. Culture grew in 1 of 26.
+- Antibiotics alone cured 85% (median 5.3 months by mouth). Surgery first, then antibiotics, cured 14 of 15.
+- Operate when cancer cannot be excluded, for uncontrolled haemoptysis, when drugs fail, or to drain an abscess or empyema. Of 8 who had embolisation, 7 still came to surgery.
+- No response at 1 month predicts failure. Relapse came late (median 35 months), so follow up for about 3 years.
+
+**Nocardiosis**
+
+- Think of it after transplantation (1 to 3.5% of heart and lung recipients) and with steroids or tacrolimus.
+- Lung in 62 to 86%, brain in 2 to 26%. **Image the brain in everyone**: 43% of transplant patients with brain disease had no neurological symptoms.
+- Tell the laboratory: cultures need 14 to 21 days.
+- Co-trimoxazole. Use 2 to 3 drugs for life-threatening pneumonia or brain disease. Do not pair linezolid with amikacin (they antagonise in vitro).
+- About 6 months for lung disease by tradition (4 may do if it responds well); 12 months for brain disease.
+- Surgery: deep abscess without a diagnosis, or failure of drugs, above all in the brain.
+
+Source: Pulmonary actinomycosis: treatment outcomes in 68 patients. BMC Infect Dis 2014;14:10. doi:10.1186/1471-2334-14-10. Lafont E, Conan PL, Rodriguez-Nava V, Lebeaux D. Invasive nocardiosis: disease presentation, diagnosis and treatment. Infect Drug Resist 2020;13:4601-4613. doi:10.2147/IDR.S249761
+
+## Non-tuberculous mycobacteria: the 2020 guideline and where surgery fits
+
+Added 23 December 2026 from Daley CL, Iaccarino JM, Lange C, et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. Eur Respir J 2020;56:2000535 (PMC8375621). Executive summary, diagnostic table and remarks read through a web extraction tool; **the evidence section for the surgery question was not reached**, so no surgical outcome numbers are given. The short surgical entry is in "Tuberculosis and other mycobacteria" on this page.
+
+!fig g23_ntm_surgery | NTM lung disease: is it disease, which drugs, when to ask about surgery, then before, during and after the operation. Original schematic drawn for these notes (ATS/ERS/ESCMID/IDSA 2020; surgical points from "Tuberculosis and other mycobacteria" on this page).
+
+**Is it disease or just a visitor?** All three are needed:
+
+1. Symptoms.
+2. Nodules or cavities on the film, or bronchiectasis with small nodules on CT; other causes excluded.
+3. The same species in **two sputum cultures**, or one bronchial lavage, or a biopsy with the right histology and a culture.
+
+| Organism | Treatment (strength) | How long |
+|---|---|---|
+| *M. avium* complex, nodular | Azithromycin, ethambutol and a third drug, three times a week (conditional) | 12 months after cultures clear |
+| *M. avium* complex, cavity or severe | The same, daily, with early amikacin or streptomycin (conditional) | 12 months after cultures clear |
+| *M. kansasii* | Rifampicin, ethambutol and isoniazid or a macrolide | At least 12 months |
+| *M. xenopi* | Three drugs, with a macrolide or moxifloxacin; add amikacin if cavitary | 12 months after cultures clear |
+| *M. abscessus* | At least three active drugs; test for macrolide resistance | Expert advice |
+
+**Surgery (conditional, very low certainty).** Offer resection as an **addition** to drugs in selected patients after expert advice: drugs have failed, there is a cavity, the organism is resistant, or there is haemoptysis or severe bronchiectasis. It should be done by a surgeon experienced in mycobacterial disease.
+
+Source: Daley CL, Iaccarino JM, Lange C, et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. Eur Respir J 2020;56:2000535. doi:10.1183/13993003.00535-2020

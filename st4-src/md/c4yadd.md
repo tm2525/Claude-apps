@@ -933,3 +933,28 @@ Added 18 December 2026. Tests when to treat the second valve, the order of a dou
 - Tissue valve age: this chapter says over 60, ch. 39 says over 70, ESC/EACTS 2025 says over 65 for the aortic position. Sequence: consistent with Cardiac 4, "Combined aortic and mitral valve disease (TSRA)".
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 49, "Combined aortic and mitral valve disease", by Travis Abicht and Edwin McGee (adapted from the 1st edition chapter by Alejandro E. Murillo-Berlioz and Carmelo A. Milano), pp. 396 to 403 (Tobin's uploaded copy, read in full). The chapter lists Gillinov et al., J Thorac Cardiovasc Surg 2003 (mitral repair with AVR against double replacement) among its readings; cited by the chapter; not read.
+
+## The small aortic root: new AATS/STS consensus (December 2026) and what enlargement costs
+
+Added 23 December 2026. (1) Lau C, Desai ND, Romano MA, et al. The 2026 AATS/STS expert consensus document: surgical management of the small aortic root and annulus. J Thorac Cardiovasc Surg, online November 2026, and Ann Thorac Surg, online 3 December 2026 (doi:10.1016/j.athoracsur.2026.11.001). **Abstract only: the 13 statements could not be read.** (2) Aortic root enlargement in the era of lifetime management: a narrative review. J Clin Med 2026;15(24):9850, read through a web extraction tool. (3) Y-incision series of 52 patients, AATS abstract. The techniques are drawn in "Aortic root surgery and root enlargement: course notes" on this page.
+
+**The consensus.** Thirteen statements by a Delphi process, in eight areas: definition and mismatch, natural history, imaging, choice of valve, enlargement, root replacement, transcatheter options and reoperation. **Get the full text before quoting a statement.**
+
+!fig g23_root_evidence | Root enlargement: valve sizes gained by technique, and the early mortality, late survival, mitral leak and valve-in-valve figures. Original chart drawn for these notes (J Clin Med 2026;15:9850).
+
+| Technique | Where the cut goes | Sizes gained | Watch for |
+|---|---|---|---|
+| Nicks | Non-coronary sinus | 1 | Small gain |
+| Manouguian | Left-non commissure into the front mitral leaflet | 1 to 2 | Mitral leak, left atrial roof |
+| Y-incision (Yang) | Left-non commissure, then under the annulus to both trigones | 3 to 5 | Mitral or curtain injury, coronary obstruction, learning curve |
+| Konno-Rastan | Through the septum | 2 to 4 | Heart block, VSD |
+
+**The honest numbers**
+
+- Early risk is higher: 5.4% against 3.4% in 189,268 patients. The curves crossed after 3 years in favour of enlargement, but a larger later analysis (214,266) found no long-term gain. Patients were not randomised.
+- Mitral regurgitation got worse in 5 of 52 (9.6%) after a Y-incision, against 3.3% without enlargement.
+- Why do it: an old surgical valve of 21 mm or less was linked to twice the 1-year mortality after valve-in-valve.
+
+**Viva line.** "The Y-incision enlarges the root above the basal ring, not the ring itself. It buys room for the next valve."
+
+Source: Lau C, Desai ND, Romano MA, et al. The 2026 AATS/STS expert consensus document: surgical management of the small aortic root and annulus. Ann Thorac Surg 2026. doi:10.1016/j.athoracsur.2026.11.001 (abstract). Aortic root enlargement in the era of lifetime management: a narrative review of techniques and outcomes. J Clin Med 2026;15(24):9850

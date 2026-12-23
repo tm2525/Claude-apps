@@ -22,7 +22,7 @@ OUT = os.path.join(ROOT, 'st4')
 sys.path.insert(0, HERE)
 import figs  # noqa: E402
 
-BUILD_DATE = '22 December 2026'
+BUILD_DATE = '23 December 2026'
 
 # slug, title, kind   (kind: topic | course | digest | ref | new)
 SECTIONS = [
@@ -147,8 +147,23 @@ def kebab(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')[:70]
 
 
+_FIT = None
+
+
+def fit_text(name, svg):
+    """Squeeze the few labels that a render check found wider than their box (figfit.json: name -> {text: width})."""
+    global _FIT
+    if _FIT is None:
+        p = os.path.join(HERE, 'figfit.json')
+        import json
+        _FIT = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    for t, w in _FIT.get(name, {}).items():
+        svg = svg.replace('>' + escape(t) + '</text>', f' textLength="{w}" lengthAdjust="spacingAndGlyphs">' + escape(t) + '</text>')
+    return svg
+
+
 def fig_html(name, cap):
-    return f'<figure class="svgfig">{figs.FIGS[name]()}<figcaption>{escape(cap)}</figcaption></figure>'
+    return f'<figure class="svgfig" data-fig="{name}">{fit_text(name, figs.FIGS[name]())}<figcaption>{escape(cap)}</figcaption></figure>'
 
 
 def md_to_sections(slug, text):
@@ -248,6 +263,28 @@ def place_figures(pages):
             continue
         soup = BeautifulSoup(pages[slug], 'html.parser')
         for r in rs:
+            if 'h2' in r:  # whole-section placement: after the first block of the section with this heading
+                want = ' '.join(r['h2'].split())
+                h = next((x for x in soup.find_all('h2') if ' '.join(x.get_text(' ').split()) == want), None)
+                box_ = None
+                if h is not None:
+                    sm = h.find_parent('summary')
+                    box_ = (sm or h).find_next_sibling('div') if sm is not None else None
+                new = BeautifulSoup(block_html(r), 'html.parser')
+                if h is None:
+                    missed.append(r.get('fig', '?') + ' @ ' + want[:40])
+                elif box_ is not None and r.get('end'):
+                    box_.append(new)
+                elif box_ is None:
+                    p1 = h.find_next_sibling()
+                    (p1 if p1 is not None and p1.name == 'p' else h).insert_after(new)
+                else:
+                    p1 = box_.find(True, recursive=False)
+                    if p1 is not None and p1.name in ('p', 'blockquote'):
+                        p1.insert_after(new)
+                    else:
+                        box_.insert(0, new)
+                continue
             anchor = ' '.join(r['anchor'].split())
             hit = None
             for el in soup.find_all(['p', 'li', 'h3', 'h2', 'td', 'th']):

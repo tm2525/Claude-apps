@@ -1,0 +1,72 @@
+{
+"s1_carcinoid_choice": {
+"with lifelong bronchoscopy,": 149
+},
+"d7_fissure_arteries": {
+"Posterior ascending": 101
+},
+"d8_tracheal_resection_steps": {
+"phagus": 32,
+"muscle": 31
+},
+"d7_cardiac_herniation": {
+"Ventricle out through": 99
+},
+"d14_av_tavi_savr": {
+"Other disease": 77
+},
+"f85_left_views": {
+"Highlighted = what the view is for; dashed = foreshortened or overlapped there. The LAD is the vessel with septals that reaches": 705
+},
+"d58_extended_nnt": {
+"DAPT after CABG: ticagrelor-based DAPT improved vein graft patency (4 RCTs, 3079 grafts) with more BARC 2 to 5 bleeding and no": 704
+},
+"d2_bentall": {
+"Native ascending": 77
+},
+"d40_prosthetic_obstruction": {
+"closing volume only": 105
+},
+"f56_pathway": {
+"low EF · redo · age over 70 · AMI · endocarditis with sepsis · shock": 373
+},
+"d24_supravalvar_as": {
+"Aorta": 200
+},
+"d16_segmental_analysis": {
+"Right: broad-based triangle": 124
+},
+"d16_ap_window": {
+"RPA, behind": 69
+},
+"d5_shunt_types": {
+"Waterston and Potts: flow uncontrolled, set by the size of the anastomosis. They and the central shunts are hard to take down.": 704
+},
+"d6_avsd_patch": {
+"leaflets 5 to 10 mm": 86
+},
+"d43_os5_pairs": {
+"PACIFIC: durvalumab after chemoradiotherapy (CRT), unresectable stage III; the others are resectable disease. CheckMate 816 HR 0.72.": 705
+},
+"d64_lateral_position": {
+"between legs": 67
+},
+"d65_thymectomy_open_steps": {
+"full if thymoma": 74,
+"to left apex": 48
+},
+"d60_isolation_options": {
+"Front view, patient's right on the left; arrangement schematic. Red dot: the bleeding lobe. Source: Charya 2021 (J Thorac Dis).": 705
+},
+"d61_needle_access": {
+"Danger: heart (tamponade), lung,": 172,
+"intercostal bleeding; the internal": 172,
+"heart. Count down from the 2nd": 172
+},
+"d61_clamshell_steps": {
+"Shears from each hole through": 161
+},
+"d62_femoral_cannulation_steps": {
+"6 to 8 Fr": 34
+}
+}

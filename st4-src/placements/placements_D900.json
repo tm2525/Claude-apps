@@ -36,12 +36,6 @@
   "caption": "From scan to sleeve: manufacture and the operative sequence. Drawn for these notes from Treasure 2014 (Heart), Pepper 2020 (Br J Cardiol), El-Gamel and Austin (CTSNet 2022) and Kougioumtzoglou 2025 (JTCVS)"
  },
  {
-  "fig": "d41_typeb_ct",
-  "slug": "c6",
-  "anchor": "High-risk imaging features (grade II): posterior mediastinal haematoma >10 mm; lesion-to-normal aortic diameter ratio >1",
-  "caption": "Type B dissection: the high-risk CT features (ESC 2024, with the EACTS/STS additions) marked on a schematic aorta, and what they lead to. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6)."
- },
- {
   "fig": "d11_timing_bands",
   "slug": "c6",
   "anchor": "Equipoise examples given: borderline diameter; valve-sparing vs valved-conduit root replacement; TEVAR for uncomplicated",
@@ -144,12 +138,6 @@
   "caption": "STARRT-AKI 90-day death, RRT dependence and adverse events, and PrevAKI AKI rates (charts drawn for these notes from the STARRT-AKI abstract, NEJM 2020, and the ESICM summary of Meersch 2017)"
  },
  {
-  "fig": "f8_sam_mechanism",
-  "slug": "c10",
-  "anchor": "2026 documents the handbook flags without detailed extraction: EACTS consensus on iatrogenic aortic dissection; ESC/EACT",
-  "caption": "Systolic anterior motion of the anterior mitral leaflet: septal contact, outflow obstruction and the posteriorly directed leak. Drawn for these notes from AHA/ACC 2024 sections 3.1 and 3.3 and ESC 2023 Table 17"
- },
- {
   "fig": "d45_lvad_profile_class",
   "slug": "c10",
   "anchor": "CT shows the inflow cannula, outflow graft and driveline, and should cover the whole system when deep infection is suspe",
@@ -220,12 +208,6 @@
   "slug": "c10",
   "anchor": "Much haemovigilance data is non-European, so applicability to European blood products is uncertain.",
   "caption": "Haemoglobin, fibrinogen and HIT thresholds on their own scales with the product recommendations and classes. Drawn for these notes from this section (EACTS/EACTAIC 2024; NICE NG39)."
- },
- {
-  "fig": "f22_shock_trials",
-  "slug": "c10",
-  "anchor": "ECLS-SHOCK: infarct-related cardiogenic shock with planned early revascularisation; routine early extracorporeal life su",
-  "caption": "Primary end points of DanGer Shock and ECLS-SHOCK (drawn for these notes from the two NEJM papers)"
  },
  {
   "fig": "d43_nice_staging_steps",
@@ -332,31 +314,31 @@
  {
   "fig": "d43_segment_count",
   "slug": "t7",
-  "anchor": "Guideline. ppoDLCO 60% or more is the normal-risk band for that variable; 40\u201359% moderate; under 40% high. Predicted val",
+  "anchor": "Guideline. ppoDLCO 60% or more is the normal-risk band for that variable; 40–59% moderate; under 40% high. Predicted val",
   "caption": "The 19 segments by lobe, the segment and simplified ppo formulas and the worked examples. Arrangement schematic. From the ppo table on this page (Thoracic 1; Thoracic 2; Thoracic 17)."
  },
  {
   "fig": "k3_ppotiers",
   "slug": "t7",
-  "anchor": "Guideline. ppoDLCO 60% or more is the normal-risk band for that variable; 40\u201359% moderate; under 40% high. Predicted val",
+  "anchor": "Guideline. ppoDLCO 60% or more is the normal-risk band for that variable; 40–59% moderate; under 40% high. Predicted val",
   "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; exact cut-offs not checked against the 2025 document, Thoracic 6)"
  },
  {
   "fig": "d6_asd_types",
   "slug": "g3",
-  "anchor": "ACHD clinic 36\u201360 / 12\u201324 / 6\u201312 / 3\u20136; ECG 36\u201360 / 12\u201324 / 12 / 12; TTE 36\u201360 / 12\u201324 / 12 / 12.",
+  "anchor": "ACHD clinic 36–60 / 12–24 / 6–12 / 3–6; ECG 36–60 / 12–24 / 12 / 12; TTE 36–60 / 12–24 / 12 / 12.",
   "caption": "ASD types seen from the opened right atrium: secundum in the fossa ovalis, primum against the AV valve, superior and inferior sinus venosus at the caval junctions, coronary sinus defect, with frequencies and the Eustachian valve trap. Arrangement schematic drawn for these notes from the type table and repair notes in this section (TSRA ch. 92)."
  },
  {
   "fig": "d6_avsd_forms",
   "slug": "g3",
-  "anchor": "ACHD clinic 24\u201336 / 12\u201324 / 6\u201312 / 3\u20136; ECG 24\u201336 / 12\u201324 / 12 / 12; TTE 24\u201336 / 12\u201324 / 12 / 12.",
+  "anchor": "ACHD clinic 24–36 / 12–24 / 6–12 / 3–6; ECG 24–36 / 12–24 / 12 / 12; TTE 24–36 / 12–24 / 12 / 12.",
   "caption": "Partial, transitional and complete AVSD as four-chamber schematics: primum ASD, cleft left AV valve, restrictive or unrestrictive inlet VSD, common valve. Schematic drawn for these notes from the anatomy table in this section (TSRA ch. 94)."
  },
  {
   "fig": "d6_vsd_types",
   "slug": "g3",
-  "anchor": "ACHD clinic 24\u201336 / 12\u201324 / 6\u201312 / 3\u20136; ECG 24\u201336 / 12\u201324 / 12 / 12; TTE 24\u201336 / 12\u201324 / 12 / 12.",
+  "anchor": "ACHD clinic 24–36 / 12–24 / 6–12 / 3–6; ECG 24–36 / 12–24 / 12 / 12; TTE 24–36 / 12–24 / 12 / 12.",
   "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
  },
  {
@@ -380,13 +362,13 @@
  {
   "fig": "d45_rvot_ladders",
   "slug": "g3",
-  "anchor": "Follow-up (Table 29): clinic 36\u201360 / 24 / 6\u201312 / 3\u20136; ECG 36\u201360 / 24 / 12 / 12; TTE 36\u201360 / 24 / 12 / 12.",
+  "anchor": "Follow-up (Table 29): clinic 36–60 / 24 / 6–12 / 3–6; ECG 36–60 / 24 / 12 / 12; TTE 36–60 / 24 / 12 / 12.",
   "caption": "Grading ladders for pulmonary stenosis, pulmonary regurgitation on CMR and paediatric aortic stenosis, with subaortic membrane, branch PA stenosis and biventricular repair thresholds. Chart drawn for these notes from the table in this section (Congenital 3; ACC/AHA ACHD 2025; Congenital 10; TSRA ch. 103)."
  },
  {
   "fig": "d6_cone",
   "slug": "g3",
-  "anchor": "Follow-up (Table 29): clinic 36\u201360 / 24 / 6\u201312 / 3\u20136; ECG 36\u201360 / 24 / 12 / 12; TTE 36\u201360 / 24 / 12 / 12.",
+  "anchor": "Follow-up (Table 29): clinic 36–60 / 24 / 6–12 / 3–6; ECG 36–60 / 24 / 12 / 12; TTE 36–60 / 24 / 12 / 12.",
   "caption": "Da Silva cone reconstruction in three steps seen from the atrium (delaminate, relieve RVOT obstruction, 360-degree cone at the true annulus), with other repair components and alternatives. Arrangement schematic drawn for these notes from this section (TSRA ch. 101)."
  },
  {
@@ -476,7 +458,7 @@
  {
   "fig": "d48_ie_echo_sequence",
   "slug": "c8",
-  "anchor": "Daptomycin (10\u201312 mg/kg/day) plus a beta-lactam (ampicillin, ertapenem or ceftaroline) or fosfomycin",
+  "anchor": "Daptomycin (10–12 mg/kg/day) plus a beta-lactam (ampicillin, ertapenem or ceftaroline) or fosfomycin",
   "caption": "Echo sequence in suspected endocarditis with class of recommendation (TTE, TOE, repeat at 5 to 7 days, TOE before oral switch, intra-operative), and abscess detection by TTE against 2D TOE. Drawn for these notes from the table in this section (Cardiac 8; ESC 2023; AHA 2026; Baltodano-Arellano 2024)."
  },
  {
@@ -530,7 +512,7 @@
  {
   "fig": "d21_nascet_ecst",
   "slug": "c5",
-  "anchor": "GLP-1 receptor agonists reduced all strokes in a meta-analysis of eight trials in T2DM (HR 0.84, 95% CI 0.75\u20130.93) and r",
+  "anchor": "GLP-1 receptor agonists reduced all strokes in a meta-analysis of eight trials in T2DM (HR 0.84, 95% CI 0.75–0.93) and r",
   "caption": "How NASCET and ECST measure internal carotid stenosis (residual lumen A, distal normal ICA B, estimated original bulb C), the recommendation classes, and the ECST equivalent of each NASCET grade. Arrangement schematic and chart drawn for these notes from the definitions, Figure 17 values and Recommendation Table 23 as given in this section (2024 ESC PAAD guidelines, section 8.2)."
  },
  {
@@ -609,7 +591,7 @@
   "fig": "f73_net_grades",
   "slug": "t8",
   "anchor": "Mitotic rate counts cells in mitosis; Ki-67 is the proportion of cells cycling. Under 1% is slow-growing; over 80% is ra",
-  "caption": "Lung neuroendocrine tumours from low to high grade: typical and atypical carcinoid are separated by mitoses per 2 mm\u00b2 and necrosis; Ki-67 is supportive only; on a biopsy WHO advises \"carcinoid, NOS\". Drawn for these notes from the ST4 course slides 71 to 73, TSRA ch. 14 and Reuling et al. 2022"
+  "caption": "Lung neuroendocrine tumours from low to high grade: typical and atypical carcinoid are separated by mitoses per 2 mm² and necrosis; Ki-67 is supportive only; on a biopsy WHO advises \"carcinoid, NOS\". Drawn for these notes from the ST4 course slides 71 to 73, TSRA ch. 14 and Reuling et al. 2022"
  },
  {
   "fig": "d17_periop_timeline",
@@ -663,7 +645,7 @@
   "fig": "f73_sort_mortality",
   "slug": "t8",
   "anchor": "MISSILE? SABR followed by resection at 10 weeks; complete pathological response in 60%, lower than expected.",
-  "caption": "SORT emulated target trial (England, T1\u20132 N0 M0, 2015\u20132020): adjusted 3-year all-cause mortality, lung cancer mortality and recurrence after SABR and surgery, and the over-80 subgroup. Drawn for these notes from The ASCO Post report of Kagenaar et al., J Clin Oncol 2026, and the SORT protocol (BMJ Open 2025)"
+  "caption": "SORT emulated target trial (England, T1–2 N0 M0, 2015–2020): adjusted 3-year all-cause mortality, lung cancer mortality and recurrence after SABR and surgery, and the over-80 subgroup. Drawn for these notes from The ASCO Post report of Kagenaar et al., J Clin Oncol 2026, and the SORT protocol (BMJ Open 2025)"
  },
  {
   "fig": "f73_tb_nodule",

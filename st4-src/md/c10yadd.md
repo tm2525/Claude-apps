@@ -500,3 +500,34 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **EACTS 2026 expert consensus on iatrogenic aortic dissection** (Eur J Cardiothorac Surg 2026, doi:10.1093/ejcts/ezag221; EACTS page dated 25 November 2026). New. Already flagged here. Source: [EACTS page](https://www.eacts.org/clinical-practice-guideline/eacts-expert-consensus-document-on-iatrogenic-aortic-dissection/). How read on 15 December: abstract on the EACTS page only (previously abstract only; no statements, classes or numbers were visible). Updated 19 December 2026: full text read (Tobin's uploaded copy, 25 pages) and extracted in Cardiac 6, "EACTS 2026 iatrogenic aortic dissection consensus (1)" to "(3)". Points for this tab: routine intraoperative TOE in cardiac surgery ("should"); compare the CPB arterial line pressure with a peripheral arterial line before bypass starts ("mandatory" in the text); suspected IAD after a procedure needs CTA within 1 h ("should"); every case goes to an interdisciplinary aortic team, with local transfer SOPs where there is none ("should"). No statement has a class or level.
 - **KDIGO AKI/AKD guideline, 2026 draft** (public review from 28 March 2026, extended to 11 May 2026; not finalised). Watch note, not a change. KDIGO 2012 staging remains the published standard, so the AKI section stays as written. The draft proposes definitions that combine functional criteria with structural biomarkers, and a new AKD framework; no final publication date is given. Source: [KDIGO announcement](https://kdigo.org/kdigo-2026-aki-akd-guideline-draft-available-for-public-review/). How read: KDIGO web pages; the draft PDF was not opened.
 - **SCCM PADIS focused update 2025** (Lewis K et al. Crit Care Med 2025;53(3):e711-e727). New, optional. Relevant to "EACTS 2024 perioperative medication guideline, part 7 ... delirium" if an ICU delirium line is wanted: dexmedetomidine over propofol where light sedation or less delirium is the priority (conditional, moderate certainty); no recommendation for or against antipsychotics for delirium; melatonin suggested (conditional, low); enhanced mobilisation suggested (conditional, moderate). Source: [SCCM guideline page](https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline). How read: SCCM guideline page.
+
+## Patients who refuse blood, including Jehovah's Witnesses
+
+Added 23 December 2026 from Royal College of Surgeons of England. Caring for patients who refuse blood: a guide to good practice (November 2018), read through a web extraction tool; and Chambault AL, Brown LJ, Mellor S, Harky A. Outcomes of cardiac surgery in Jehovah's Witness patients: a review. Perfusion 2020 (doi:10.1177/0267659120980375), read the same way. The law on consent is on the FRCS syllabus page. The EACTS 2024 lines are in Cardiac 17.
+
+!fig g23_jehovah | Refusing blood: what is refused, what is a personal choice, what is acceptable, and the plan before, during and after cardiac surgery. Original schematic and chart drawn for these notes (RCS England 2018; Chambault 2020).
+
+**Talk to the patient alone, early.** Go through each item and write it down.
+
+- **Refused:** whole blood, red cells, white cells, platelets, plasma, and their own blood stored in advance.
+- **Personal choice:** albumin, clotting factors, immunoglobulins; cell salvage, haemodilution, dialysis and **cardiopulmonary bypass**; transplantation.
+- Ask outright: **"Does this still stand if you would otherwise die?"**
+
+**Consent and the law (as the College puts it)**
+
+- An adult with capacity may refuse, even if it means death. A valid, signed and witnessed advance decision must be respected unless there is good reason to think they changed their mind.
+- Emergency, wishes unknown: the clinician decides in the patient's best interests, records why, and tells the patient afterwards. Relatives' opinions do not overrule this.
+- Children: under 16 may consent if Gillick competent, but courts often overrule a refusal. If there is time, seek a Specific Issue Order. In an emergency, give the blood.
+- You may decline to operate, but you must refer on to someone suitable.
+
+**Plan**
+
+| When | What |
+|---|---|
+| Before | Haematologist and anaesthetist early. Iron (intravenous if ferritin is under 100) and erythropoietin. Stop drugs that add to bleeding where safe. Small, few blood tests |
+| During | Tranexamic acid, small circuit, cell salvage if accepted, meticulous haemostasis |
+| After | Early re-exploration. Paediatric sample tubes. Iron, B12 and erythropoietin |
+
+**What happens to them.** Ten comparative studies found no difference in hospital mortality. One found **fewer** returns to theatre for bleeding (3.7% against 7.5%) and a shorter ICU stay (25 against 48 hours). But anaemia kills: in untransfused Witnesses with haemoglobin at or below 80 g/L, 50 of 134 died.
+
+Source: Royal College of Surgeons of England. Caring for patients who refuse blood: a guide to good practice. November 2018. Chambault AL, Brown LJ, Mellor S, Harky A. Outcomes of cardiac surgery in Jehovah's Witness patients: a review. Perfusion 2020. doi:10.1177/0267659120980375

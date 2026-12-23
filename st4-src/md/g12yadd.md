@@ -264,3 +264,28 @@ Added 18 December 2026. Tests who needs AAOCA repair, unroofing and its variants
 - PA translocation: chapter offers it as a stand-alone procedure for interarterial course without an intramural segment; AATS 2017 lists moving the PA confluence as an adjunct only (IIb, C). Both stated.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 84, "Coronary artery anomalies", by Syed Faaz Ashraf and Mario Castro-Medina, pp. 651 to 656 (Tobin's uploaded copy, read in full). Mery 2018 and Poynter 2014 (AAOCA outcomes) are cited by the chapter; not read.
+
+## Kawasaki disease: coronary bypass in children
+
+Added 23 December 2026. Sources, all read as abstracts or short summaries: Kitamura S, Tsuda E, Kobayashi J, et al. Twenty-five-year outcome of pediatric coronary artery bypass surgery for Kawasaki disease. Circulation 2009;120:60-68 (abstract); a review of paediatric bypass surgery (Braz J Cardiovasc Surg 2020, PMC7454630, abstract); and a two-case report with discussion (Front Pediatr 2020, PMC7530739, abstract). The AHA 2024 statement was seen only as the ACC summary. The ECMO and ventricular assist viva case is in Congenital 13.
+
+**The problem.** Inflammation leaves aneurysms. The large ones clot inside and scar down at each end, so a child gets ischaemia. AHA grades by Z-score: medium 5 or more, large (giant) 10 or more.
+
+!fig g23_kawasaki | Kawasaki disease: giant aneurysm with a narrowed end, an internal thoracic artery graft beyond it, and graft patency at about 20 years. Original schematic and chart drawn for these notes (Kitamura 2009; Braz J Cardiovasc Surg 2020).
+
+| 114 patients aged 1 to 19 (median 10), followed for a median of 19 years | Result |
+|---|---|
+| Operative or hospital death | None |
+| Alive at 25 years | 95% |
+| Free of cardiac events at 20 and 25 years | 67% and 60% |
+| Graft used | Internal thoracic artery in all but 3; vein in 24, mostly to other vessels |
+| Grafts open at about 20 years | Internal thoracic artery 87%, vein 44% |
+
+**Points for the viva**
+
+- Use the **internal thoracic artery**: it grows with the child and stays open. Avoid vein unless there is no choice.
+- There is no agreed threshold for operating. The case is ischaemia with a severe narrowing.
+- In a small child it can often wait until the vessels are bigger, if the heart is protected meanwhile.
+- Events build up over decades, so follow for life.
+
+Source: Kitamura S, Tsuda E, Kobayashi J, et al. Twenty-five-year outcome of pediatric coronary artery bypass surgery for Kawasaki disease. Circulation 2009;120:60-68. State-of-the-art pediatric coronary artery bypass surgery: a literature review. Braz J Cardiovasc Surg 2020. doi:10.21470/1678-9741-2019-0366

@@ -333,3 +333,30 @@ Added 18 December 2026. Tests work-up of late failure after tetralogy repair, PV
 - Transcatheter valve for a large native or patched RVOT: two systems made for large, patulous outflow tracts got FDA approval in 2021: the self-expanding Harmony valve (22 mm valve with 32 mm unrestrained outflow and 41 mm inflow; 25 mm valve with 43 and 54 mm) and the Alterra adaptive prestent (40 mm inflow and outflow) carrying a 29 mm SAPIEN 3 (Stefanescu Schmidt et al., ACC Expert Analysis, 19 January 2023, https://www.acc.org/Latest-in-Cardiology/Articles/2023/01/19/13/08/Advancements-in-Percutaneous-Pulmonary-Valve-Therapeutics; read through a summarising tool; it gives device dimensions, not a treatable RVOT range). ALTERRA pivotal study: 60 of 97 screened implanted; no valve dysfunction at 6 months; mild or less PR in 92.5% at 2 years; early arrhythmia in about a third (mostly non-sustained VT); no deaths or explants to 2 years (Dimas et al., JACC Cardiovasc Interv 2024;17:2287-2297, doi 10.1016/j.jcin.2024.07.036; university repository summary of the abstract). For a native RVOT, ACC/AHA 2025 asks for cardiac CT to judge suitability (g3). Book said: RVOT under 28 mm; no long-term data.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 87, "Adult Congenital Heart Disease: Pulmonary Valve Replacement", by Michael Kasten and Jeremy Herrmann, pp. 672 to 676 (Tobin's uploaded copy, read in full). Stout 2018 (AHA/ACC ACHD guideline) and Bhagara 2017 (as printed) are cited by the chapter; not read here (the notes carry the 2025 successor).
+
+## Pulmonary valve replacement after Fallot repair: STS, WSPCHS and ECHSA 2026 guideline
+
+Added 23 December 2026 from Nelson JS, Lu JC, Ashfaq A, et al. The Society of Thoracic Surgeons/World Society for Pediatric and Congenital Heart Surgery/European Congenital Heart Surgeons Association 2026 clinical practice guidelines on indications and timing of pulmonary valve replacement in repaired tetralogy of Fallot. Ann Thorac Surg 2026 (accepted manuscript in the Liverpool John Moores University repository, read through a web extraction tool). Part 1, adults. Part 2 (children) and Part 3 (exercise testing, 22 May 2026) were not read.
+
+!fig g23_pvr_2026 | When to replace the pulmonary valve after Fallot repair in the 2026 surgical guideline, with the INDICATOR hazard ratios. Original schematic and chart drawn for these notes (Nelson 2026).
+
+| Patient | Recommendation | Class, level |
+|---|---|---|
+| Symptoms from at least moderate regurgitation (any age) | Replace | I, B-NR |
+| Adult, no symptoms, regurgitant fraction 25% or more, and **two or more** of: RVEDVi 160 mL/m² or more; RVESVi 80 or more; RVEF under 47%; LVEF under 55% | Reasonable | IIa, B-NR |
+| The same, with RVESVi 80 mL/m² or more alone | May be considered | IIb, B-NR |
+| Before replacement: assess the risk of ventricular arrhythmia, to choose who needs an electrophysiology study | Reasonable | IIa, B-NR |
+| Electrophysiology study with mapping first | May be reasonable | IIb, B-NR |
+| After replacement: keep reassessing for arrhythmia | Recommended | I, B-NR |
+
+**What changed**
+
+- **End-systolic volume matters more than end-diastolic.** A big RVEDVi alone should not send an adult without symptoms for surgery.
+- In INDICATOR (524 matched), replacement was linked to fewer deaths or sustained VT when RVESVi was 80 or more (hazard ratio 0.32), but not clearly when it was lower (0.86, 0.38 to 1.92).
+- In the Scottish cohort, operating on an RVEDVi of 150 went with **worse** outcomes (hazard ratio 2.82).
+- Map first: a new valve can hide the scar that needs ablation.
+- About half of repaired patients need a valve within 30 years; 30-day mortality is under 2%.
+
+**Against the older figures in these notes.** The 2018 American trigger was RVEDVi 150 or 160; the 2025 ACC/AHA guideline (on this page) had already dropped indexed RVEDV thresholds. Quote the guideline you are using.
+
+Source: Nelson JS, Lu JC, Ashfaq A, et al. STS/WSPCHS/ECHSA 2026 clinical practice guidelines on indications and timing of pulmonary valve replacement in repaired tetralogy of Fallot. Ann Thorac Surg 2026. PII S0003-4975(26)00357-7

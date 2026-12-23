@@ -56608,7 +56608,7 @@ def em3_reexplore():
     y = 34
     for head, items, note in groups:
         b += T(12, y + 12, head, 'f-n', 'start')
-        h, body = bars(items, ' mL/h', 1000, None, 230)
+        h, body = bars(items, ' mL/h', 1200, None, 230)
         b += f'<g transform="translate(0 {y + 4})">{body}</g>'
         y += h + 2
         if note:

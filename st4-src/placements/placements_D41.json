@@ -108,12 +108,6 @@
   "caption": "Acute type A: haemodynamic targets, the recommendations that shape the operation, and outcome by malperfusion bed. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6; EACTS/STS 2024; ESC 2024; AATS 2021)."
  },
  {
-  "fig": "d41_typeb_ct",
-  "slug": "k2",
-  "anchor": "Uncomplicated acute TBAD: 30-day mortality 10%. Complicated: 20% by day 2",
-  "caption": "Type B dissection: the high-risk CT features (ESC 2024, with the EACTS/STS additions) marked on a schematic aorta, and what they lead to. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6)."
- },
- {
   "fig": "d41_surveillance_esc",
   "slug": "k2",
   "anchor": "Use CMR instead of CT after the first year when frequent imaging is needed",

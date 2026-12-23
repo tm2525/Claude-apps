@@ -1,0 +1,2678 @@
+[
+ {
+  "fig": "f73_periop_pcr",
+  "slug": "t2",
+  "h2": "Surgery after chemo-immunotherapy: the real-world series",
+  "caption": "Pathological complete response in CheckMate 816, KEYNOTE-671 and CheckMate 77T (chemo-immunotherapy against chemotherapy) and in the English real-world series of nivolumab with chemotherapy. Drawn for these notes from the trial figures confirmed in Thoracic 4 and 16 and the real-world series in Thoracic 2"
+ },
+ {
+  "fig": "k3_ppotiers",
+  "slug": "t2",
+  "h2": "From the slide deck: fitness, operation and after",
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides ( Thoracic 2 ; exact cut-offs not checked against the 2025 document, Thoracic 6 )"
+ },
+ {
+  "fig": "k3_vo2",
+  "slug": "t2",
+  "h2": "Interactive course pack, 18 November 2026: exercise testing bands from the archive slide",
+  "caption": "Peak VO2 bands taught on the course slides ( Thoracic 2 ), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; not resolved against ERS/ESTS 2025)"
+ },
+ {
+  "fig": "d43_sublobar_results",
+  "slug": "t2",
+  "h2": "JCOG trials",
+  "caption": "JCOG0802 overall survival at 5 and 10 years, CALGB 140503 recurrence-free survival, and local or locoregional relapse in both, bars from zero. From the trial table on this page ( Thoracic 2 ; Thoracic 16 ; Altorki 2023)."
+ },
+ {
+  "fig": "d51_ppo_segments",
+  "slug": "t2",
+  "h2": "Lung function testing before resection (BJA Education 2019)",
+  "caption": "The 19-segment count used for predicted postoperative function, lobe by lobe, with the formula and a worked example ( Thoracic 17 ; Thoracic 2 ; BJA Education 2019). Arrangement schematic."
+ },
+ {
+  "fig": "ppo",
+  "slug": "t2",
+  "h2": "ESMO 2025: fitness for curative treatment and interstitial lung disease",
+  "caption": "Risk pathway before lung resection, ACCP 2013 (TSRA ch. 2)"
+ },
+ {
+  "fig": "d18_kco_patterns",
+  "slug": "t2",
+  "h2": "Gas transfer and the restrictive chest: ST4 course points",
+  "caption": "TLCO = KCO × VA and the three patterns of low gas transfer, with the rule to use haemoglobin-corrected TLCO for predicted postoperative values. Drawn for these notes from the text of this section."
+ },
+ {
+  "fig": "d43_sabr_bed",
+  "slug": "t3",
+  "h2": "SABR",
+  "caption": "Biologically effective dose of the three UK SABR Consortium schedules against the 100 Gy target, with the BED formula worked and the three ultracentral definitions. From the SABR table on this page ( Thoracic 3 ; Thoracic 6 ; Thoracic 8 )."
+ },
+ {
+  "fig": "d17_sabr_zones",
+  "slug": "t3",
+  "h2": "Gray and fractions",
+  "caption": "SABR fractionation by tumour position as taught: 54 Gy in 3 fractions when well clear, 55 Gy in 5 against the chest wall, 8 fractions 1 to 2 cm from the bronchial tree or near the aorta, nothing within 1 cm of the bronchial tree or against the heart. Schematic drawn for these notes from this case; arrangement schematic, zones not to scale."
+ },
+ {
+  "fig": "f20_stars10",
+  "slug": "t3",
+  "h2": "STARS and ROSEL pooled analysis",
+  "caption": "Revised STARS ten-year outcomes: 80 SABR patients against 80 propensity-matched VATS lobectomy patients; none of the differences is significant (my chart, figures from the ASTRO 2025 abstract 268 as reported by ASTRO and CancerNetwork)"
+ },
+ {
+  "fig": "f73_sort_mortality",
+  "slug": "t3",
+  "h2": "Population studies: SABR against surgery",
+  "caption": "SORT emulated target trial (England, T1–2 N0 M0, 2015–2020): adjusted 3-year all-cause mortality, lung cancer mortality and recurrence after SABR and surgery, and the over-80 subgroup. Drawn for these notes from The ASCO Post report of Kagenaar et al., J Clin Oncol 2026, and the SORT protocol (BMJ Open 2025)"
+ },
+ {
+  "fig": "f76_crt_pathway",
+  "slug": "t3",
+  "h2": "ST4 course slides: definitive chemoradiotherapy (course emphasis)",
+  "caption": "The PACIFIC pathway for unresectable stage III NSCLC as taught (ST4 course slides, slide 287). Drawn for these notes; timing and duration checked against the PACIFIC section of this tab, and the PD-L1 restriction against NICE TA798 as recorded in Thoracic 6"
+ },
+ {
+  "fig": "f51_resectable23",
+  "slug": "t4",
+  "h2": "Systemic anti-cancer therapy: overview for the surgeon",
+  "caption": "ESMO 2025 pathway for resectable stage II to III NSCLC: chemo-immunotherapy then surgery for EGFR and ALK wild-type disease if eligible, otherwise surgery then adjuvant treatment by PD-L1; surgery first then targeted therapy for EGFR or ALK. Redrawn for these notes from ESMO 2025, Figure 2 and its footnotes."
+ },
+ {
+  "fig": "d44_masaoka",
+  "slug": "t5",
+  "h2": "Thymic tumours: ESMO 2015 checked against the PDF",
+  "caption": "Masaoka-Koga stages with survival in ESMO 2015 and TSRA, and 10-year recurrence for thymoma against thymic carcinoma. Chart drawn for these notes from the tables in its own section (ESMO 2015; TSRA ch. 43)."
+ },
+ {
+  "fig": "f74_sclc_pathway",
+  "slug": "t5",
+  "h2": "Viva case: small-cell lung cancer found on a wedge resection (TSRA Clinical Scenarios ch. 3)",
+  "caption": "Small-cell lung cancer by stage as taught on the ST4 course (slide 167), with the ESMO 2021 grades and NICE TA1099 added; drawn for these notes."
+ },
+ {
+  "fig": "d44_masaoka",
+  "slug": "t5",
+  "h2": "Thymic epithelial tumours: ESMO 2015 guideline, part 2 (adjuvant therapy, advanced disease, follow-up)",
+  "caption": "Masaoka-Koga stages with survival in ESMO 2015 and TSRA, and 10-year recurrence for thymoma against thymic carcinoma. Chart drawn for these notes from the tables in its own section (ESMO 2015; TSRA ch. 43)."
+ },
+ {
+  "fig": "f51_resectable23",
+  "slug": "t6",
+  "h2": "ESMO 2025 early and locally advanced NSCLC guideline: status in these notes",
+  "caption": "ESMO 2025 pathway for resectable stage II to III NSCLC: chemo-immunotherapy then surgery for EGFR and ALK wild-type disease if eligible, otherwise surgery then adjuvant treatment by PD-L1; surgery first then targeted therapy for EGFR or ALK. Redrawn for these notes from ESMO 2025, Figure 2 and its footnotes."
+ },
+ {
+  "fig": "f24_meso_pathway",
+  "slug": "t6",
+  "h2": "Guideline register update: mesothelioma documents and the ESMO 2025 NSCLC guideline",
+  "caption": "Pleural mesothelioma pathway combining BTS 2018 grades, ESMO 2021 levels and grades, NICE TA818 and TA1125, and MARS 2. Drawn for these notes from those sources"
+ },
+ {
+  "fig": "f13_staging_compare",
+  "slug": "t6",
+  "h2": "Guideline currency check, November 2026: thoracic documents from 2025 and 2026",
+  "caption": "Mediastinal staging after negative endosonography: NICE NG122 (read 21 November 2026) against ERS/ESGE/ESTS 2026 (abstract-level points already confirmed in these notes). Drawn for these notes"
+ },
+ {
+  "fig": "f48_screening",
+  "slug": "t6",
+  "h2": "Currency check, 24 November 2026: perioperative nivolumab (TA1127) and lung cancer screening across the UK",
+  "caption": "NHS Lung Cancer Screening Programme to May 2026 (MFT news, 25 May 2026) and the Greater Manchester late-stage incidence ratio (J Thorac Oncol 2025). Drawn for these notes."
+ },
+ {
+  "fig": "f27_vte",
+  "slug": "t7",
+  "h2": "Thoracic VTE prevention",
+  "caption": "Thoracic cancer surgery VTE prophylaxis by operation with strength and certainty, and the 2024 European cardiovascular recommendations (drawn for these notes from the European 2024 executive summary, chapters 1 and 2)"
+ },
+ {
+  "fig": "d55_staging_accuracy",
+  "slug": "t8",
+  "h2": "Where my notes differ from published sources",
+  "caption": "Sensitivity and negative predictive value of EBUS-TBNA, EBUS plus EUS, cervical mediastinoscopy and VATS, with the stations each cannot reach. Chart drawn for these notes from TSRA ch. 5 as summarised in its own section."
+ },
+ {
+  "fig": "d8_pancoast_inlet",
+  "slug": "t9",
+  "h2": "Superior sulcus approaches: Shaw-Paulson, Dartevelle, Grunenwald and others",
+  "caption": "Thoracic inlet compartments and their contents, which superior sulcus approach suits which, what may be resected, and the T1 against C8 root rule. Drawn for these notes from TSRA ch. 9 and this section; arrangement schematic"
+ },
+ {
+  "fig": "f51_resectability",
+  "slug": "t9",
+  "h2": "Technical resectability in stage III: the course table and the EORTC definitions of bulky and invasive N2",
+  "caption": "Stage III resectability as framed by the EORTC and STS consensus documents and summarised in ESMO 2025: who should be offered surgery, where there is no consensus, and N3. Drawn for these notes from the ESMO 2025 text (page 1251)."
+ },
+ {
+  "fig": "d8_pancoast_inlet",
+  "slug": "t9",
+  "h2": "Locally advanced NSCLC: operative considerations for extended resections (TSRA ch. 9, part 2)",
+  "caption": "Thoracic inlet compartments and their contents, which superior sulcus approach suits which, what may be resected, and the T1 against C8 root rule. Drawn for these notes from TSRA ch. 9 and this section; arrangement schematic"
+ },
+ {
+  "fig": "d55_metastasectomy",
+  "slug": "t9",
+  "h2": "Pulmonary metastasectomy (TSRA ch. 15)",
+  "caption": "Pulmonary metastasectomy: decide metastasis, new primary or benign, review the selection factors, then consent on the uncertainty, with the evidence and context. Pathway drawn for these notes from its own section."
+ },
+ {
+  "fig": "s1_sleeve_failure",
+  "slug": "t9",
+  "h2": "FRCS Atlas teaching notes: lobectomy, segmentectomy, sleeve and pneumonectomy",
+  "caption": "After sleeve lobectomy: breakdown, haemoptysis and stricture, and what the chapter does for each. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 4"
+ },
+ {
+  "fig": "d44_mpe_pathway",
+  "slug": "t11",
+  "h2": "Malignant pleural effusion",
+  "caption": "Malignant pleural effusion: the choice between indwelling pleural catheter and talc by lung expandability. Schematic drawn for these notes from the table in its own section (BTS 2023)."
+ },
+ {
+  "fig": "mars2",
+  "slug": "t11",
+  "h2": "Mesothelioma surgical trials: MARS 1 and MesoVATS read, CheckMate 743 at 5 years",
+  "caption": "MARS 2: median survival with and without surgery (my chart, figures from Lim et al. 2024)"
+ },
+ {
+  "fig": "d26_bts_ptx_pathway",
+  "slug": "t11",
+  "h2": "BTS pleural disease guideline 2023: grading, scope and spontaneous pneumothorax part 1 (acute management)",
+  "caption": "BTS 2023 pneumothorax pathway: symptoms, high-risk characteristics, the patient's priority, the safe-to-intervene check, review intervals and follow-up. Schematic drawn for these notes from the Appendix 1 steps tabulated in its own section (BTS Guideline for Pleural Disease 2023); arrangement schematic."
+ },
+ {
+  "fig": "pneumothorax",
+  "slug": "t11",
+  "h2": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
+  "caption": "Spontaneous pneumothorax: who gets a drain and who gets an operation (my drawing, from TSRA Review ch. 23)"
+ },
+ {
+  "fig": "d44_lights_sampling",
+  "slug": "t11",
+  "h2": "BTS pleural disease guideline 2023: investigation of the undiagnosed unilateral pleural effusion",
+  "caption": "Light's three criteria, how much pleural fluid to send for cytology and culture, and the sampling errors that shift pH. Chart drawn for these notes from the table in its own section (BTS 2023)."
+ },
+ {
+  "fig": "d44_mpe_pathway",
+  "slug": "t11",
+  "h2": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "caption": "Malignant pleural effusion: the choice between indwelling pleural catheter and talc by lung expandability. Schematic drawn for these notes from the table in its own section (BTS 2023)."
+ },
+ {
+  "fig": "d50_frame_stridor",
+  "slug": "t12",
+  "h2": "Stridor and airway obstruction: assessment",
+  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section ( Thoracic 12 , 15 ; TSRA Review); the stent point and the lumen figures are from the FRCS Atlas draft, not checked."
+ },
+ {
+  "fig": "ablate",
+  "slug": "t12",
+  "h2": "CHEST 2025 central airway obstruction guideline: the remaining recommendations (secondary report)",
+  "caption": "Airway tools by speed of effect (my chart, from TSRA Review ch. 3)"
+ },
+ {
+  "fig": "f83_rrp_sites",
+  "slug": "t12",
+  "h2": "Recurrent respiratory papillomatosis, part 3: immunotherapy, the shared airway, staff exposure, the thoracic surgeon's role and the solitary bronchial papilloma",
+  "caption": "Where respiratory papillomas grow, from larynx to lung (figure from Thoracic 12 )"
+ },
+ {
+  "fig": "trachea",
+  "slug": "t12",
+  "h2": "Viva case: primary tracheal tumour, resection and the obstructed airway (TSRA Clinical Scenarios ch. 29)",
+  "caption": "The trachea: length, blood supply and the nerves at risk (my drawing, from TSRA Review ch. 40 and 41)"
+ },
+ {
+  "fig": "diaphragm",
+  "slug": "t13",
+  "h2": "Diaphragmatic hernia and rupture",
+  "caption": "Diaphragm from above: the three openings and the congenital hernia sites (my drawing, from TSRA Review ch. 29)"
+ },
+ {
+  "fig": "f4_chest_wall_algorithm",
+  "slug": "t13",
+  "h2": "Repeat chest wall resection: what the open literature adds",
+  "caption": "When to reconstruct the chest wall after resection, and with what. Drawn for these notes from TSRA ch. 27"
+ },
+ {
+  "fig": "f4_diaphragm_patch",
+  "slug": "t13",
+  "h2": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
+  "caption": "Anchoring a prosthetic hemidiaphragm, with the different left and right risks. Drawn for these notes from Solli 2017; schematic"
+ },
+ {
+  "fig": "d9_carinatum",
+  "slug": "t13",
+  "h2": "Viva case: pectus excavatum with palpitations in a 16-year-old (TSRA Clinical Scenarios ch. 91)",
+  "caption": "Pectus carinatum against excavatum in axial outline, and the treatment pathway: bracing first, then cartilage resection and osteotomy without a bar; type 2 (Currarino-Silverman) below. Schematic drawn for these notes from TSRA Review ch. 26"
+ },
+ {
+  "fig": "d55_sarcoma_mets",
+  "slug": "t13",
+  "h2": "Soft tissue sarcoma: UK guidelines 2024, part 1 (general principles, diagnosis, localised disease)",
+  "caption": "Sarcoma lung metastases: the 'test of time' decision and alternatives, with the follow-up intervals by grade. Drawn for these notes from the UK soft tissue sarcoma guideline 2025 (Hayes et al.) as summarised in its own section."
+ },
+ {
+  "fig": "d55_sarcoma_mets",
+  "slug": "t13",
+  "h2": "Soft tissue sarcoma: UK guidelines 2024, part 2 (follow-up, advanced disease, lung metastases, chest wall and site-specific tumours)",
+  "caption": "Sarcoma lung metastases: the 'test of time' decision and alternatives, with the follow-up intervals by grade. Drawn for these notes from the UK soft tissue sarcoma guideline 2025 (Hayes et al.) as summarised in its own section."
+ },
+ {
+  "fig": "lvrs",
+  "slug": "t14",
+  "h2": "Selection for lung volume reduction surgery",
+  "caption": "Lung volume reduction: who gains and who is harmed (my drawing, from the NETT subgroups as given in TSRA Review ch. 17)"
+ },
+ {
+  "fig": "f3_referral_listing",
+  "slug": "t14",
+  "h2": "Lung transplantation: who is listed",
+  "caption": "When to refer and when to list, by disease (drawn for these notes from Leard et al., J Heart Lung Transplant 2021, Table 3)"
+ },
+ {
+  "fig": "f23_bslt",
+  "slug": "t14",
+  "h2": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "caption": "Bilateral sequential lung transplant: side order, the three anastomoses in order, reperfusion, and the Marseille criteria for starting support. Drawn for these notes from Elgharably et al. 2021 and Gust et al. 2018"
+ },
+ {
+  "fig": "pneumothorax",
+  "slug": "t14",
+  "h2": "Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)",
+  "caption": "Spontaneous pneumothorax: who gets a drain and who gets an operation (my drawing, from TSRA Review ch. 23)"
+ },
+ {
+  "fig": "ltx",
+  "slug": "t14",
+  "h2": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
+  "caption": "Complications after lung transplant by time (my drawing, from TSRA Review ch. 21)"
+ },
+ {
+  "fig": "d17_procurement_flush",
+  "slug": "t14",
+  "h2": "Lung procurement and recipient preparation (TSRA ch. 20)",
+  "caption": "Lung procurement: antegrade flush through the pulmonary artery cannula, retrograde flush down each pulmonary vein after the heart is out, and the inflated trachea stapled, with the eight steps in order. Schematic drawn for these notes from its own section (TSRA Primer, procurement); arrangement schematic, not to scale."
+ },
+ {
+  "fig": "hiatus",
+  "slug": "t15",
+  "h2": "Diaphragm",
+  "caption": "Openings of the diaphragm (my chart, from TSRA Review ch. 1)"
+ },
+ {
+  "fig": "d44_east2017",
+  "slug": "t15",
+  "h2": "Best evidence topic: fixation of painful non-flail rib fractures",
+  "caption": "EAST 2017 pooled effect of rib fixation in flail chest: odds ratios and days saved. Chart drawn for these notes from the table in its own section (EAST 2017)."
+ },
+ {
+  "fig": "d49_flail",
+  "slug": "t15",
+  "h2": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
+  "caption": "Flail chest definition, why the contusion matters, the Todd pathway triggers and the EAST 2012 recommendations with their levels. Arrangement schematic drawn for these notes from the table in its own section and Thoracic 15 (EAST 2012, TSRA ch. 115)."
+ },
+ {
+  "fig": "d46_aast_heart",
+  "slug": "t15",
+  "h2": "AAST heart injury scale and retained foreign bodies",
+  "caption": "AAST heart injury scale, grades 1 to 6, blunt beside penetrating, as split in the notes (grade 5 is one cell in print). Chart drawn for these notes from the rows in its own section ( Thoracic 15 ; TSRA ch. 114 Table 114-1)."
+ },
+ {
+  "fig": "calgb",
+  "slug": "t16",
+  "h2": "CALGB 140503: detail from the full paper",
+  "caption": "CALGB 140503 five-year outcomes (my chart, figures from the paper's abstract)"
+ },
+ {
+  "fig": "d43_nice_staging_steps",
+  "slug": "t16",
+  "h2": "NICE NG122: remaining recommendations",
+  "caption": "NICE NG122 diagnosis and staging steps with recommendation numbers: imaging, node-size branch, where to take tissue, brain imaging by stage. From the NG122 table on this page ( Thoracic 1 ; NICE NG122)."
+ },
+ {
+  "fig": "nett",
+  "slug": "t16",
+  "h2": "NETT: detail from the full paper",
+  "caption": "NETT: who gains and who is harmed (my chart, figures from the paper's abstract)"
+ },
+ {
+  "fig": "trials",
+  "slug": "t16",
+  "h2": "Trials new to these notes, as cited in ESMO 2025 early NSCLC",
+  "caption": "Two surgical trials at a glance (my chart, figures from the abstracts cited in the table)"
+ },
+ {
+  "fig": "d43_stage_grid",
+  "slug": "t16",
+  "h2": "TNM 9 stage groups: course table checked against the IASLC proposal",
+  "caption": "TNM 9 stage groups as a T by N grid, shaded by stage. From the stage table on this page ( Thoracic 16 teaching slide, to be checked against IASLC)."
+ },
+ {
+  "fig": "d43_stage_grid",
+  "slug": "t16",
+  "h2": "TNM 9th edition stage groups: teaching presentation table",
+  "caption": "TNM 9 stage groups as a T by N grid, shaded by stage. From the stage table on this page ( Thoracic 16 teaching slide, to be checked against IASLC)."
+ },
+ {
+  "fig": "d9_chylo_pathway",
+  "slug": "t17",
+  "h2": "Chylothorax after lung resection",
+  "caption": "Chylothorax: triglyceride bands and the pathway to embolisation or ligation ( Thoracic 11 ; TSRA ch. 25)"
+ },
+ {
+  "fig": "f1_bpf_algorithm",
+  "slug": "t17",
+  "h2": "Viva case: bronchopleural fistula after pneumonectomy (TSRA Clinical Scenarios ch. 10)",
+  "caption": "Bronchopleural fistula: first steps, then early against late ( Thoracic 17 ; TSRA ch. 13; Mazzella)"
+ },
+ {
+  "fig": "ppo",
+  "slug": "t17",
+  "h2": "Pulmonary function tests: interpretation and use before lung resection (BJA Education 2019)",
+  "caption": "Risk pathway before lung resection, ACCP 2013 (TSRA ch. 2)"
+ },
+ {
+  "fig": "d44_oes_complications",
+  "slug": "t18",
+  "h2": "Oesophageal cancer part 2: treatment, oesophagectomy and outcomes (TSRA ch. 31)",
+  "caption": "Complication rates after oesophagectomy. Chart drawn for these notes from the complication table in its own section (TSRA ch. 31; Thoracic 10 )."
+ },
+ {
+  "fig": "d18_ea_tef",
+  "slug": "t18",
+  "h2": "Congenital diseases of the oesophagus (TSRA ch. 33)",
+  "caption": "Gross types A to E of oesophageal atresia and tracheo-oesophageal fistula with their frequencies, diagnosis and repair. Arrangement schematic drawn for these notes from the Gross table in its own section (TSRA ch. 16) and the repair points in Thoracic 18 (TSRA ch. 33)."
+ },
+ {
+  "fig": "f14_ng83_pathway",
+  "slug": "t18",
+  "h2": "2025 AATS expert consensus on surgery for oesophageal and GOJ cancer: what could be confirmed",
+  "caption": "NICE NG83 pathway for localised oesophageal and GOJ cancer, from staging to follow-up. Drawn for these notes from the NG83 recommendations page (May 2026 version) and TA746"
+ },
+ {
+  "fig": "d9_fundoplication",
+  "slug": "t18",
+  "h2": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
+  "caption": "Nissen (360 degrees, posterior), Toupet (270 degrees, posterior partial) and Dor (180 degrees, anterior) wraps in cross-section. Schematic drawn for these notes from TSRA Review ch. 34 and ch. 35 and the fundoplication notes in Thoracic 10"
+ },
+ {
+  "fig": "d18_ea_tef",
+  "slug": "t18",
+  "h2": "Viva case: oesophageal atresia with distal fistula in a baby with tetralogy (TSRA Clinical Scenarios ch. 89)",
+  "caption": "Gross types A to E of oesophageal atresia and tracheo-oesophageal fistula with their frequencies, diagnosis and repair. Arrangement schematic drawn for these notes from the Gross table in its own section (TSRA ch. 16) and the repair points in Thoracic 18 (TSRA ch. 33)."
+ },
+ {
+  "fig": "d18_sympathectomy",
+  "slug": "t19",
+  "h2": "Viva case: palmar hyperhidrosis and sympathectomy for electrical storm (TSRA Clinical Scenarios ch. 18)",
+  "caption": "Endoscopic thoracic sympathectomy target levels on the chain (R2 to R5) by region, the nerve of Kuntz, the stellate ganglion and compensatory sweating. Arrangement schematic drawn for these notes from the target-level table and technique text in its own section (TSRA ch. 44)."
+ },
+ {
+  "fig": "f87_checklist",
+  "slug": "t10",
+  "h2": "Reading thoracic imaging",
+  "caption": "The nine steps of reading a staging CT and PET-CT. Original schematic drawn for these notes ( Thoracic 1 , Reading the staging CT and PET-CT in lung cancer)."
+ },
+ {
+  "fig": "d8_mediastinoscopy_path",
+  "slug": "t10",
+  "h2": "Cervical mediastinoscopy",
+  "caption": "Cervical mediastinoscopy in side view: incision above the notch, the pretracheal tunnel behind the great vessels to the carina, and the stations reached. Schematic drawn for these notes from the operative steps in its own section and TSRA ch. 5; arrangement schematic, not to scale"
+ },
+ {
+  "fig": "d7_pneumonectomy_stump",
+  "slug": "t10",
+  "h2": "Pneumonectomy",
+  "caption": "Pneumonectomy: order of division, a long devascularised stump against flush division at the carina with tissue cover, and the pericardial rule. Schematic drawn for these notes from its own section (TSRA ch. 12), the TSRA Primer pneumonectomy table ( Thoracic 10 ) and the fistula risk factors in Thoracic 17"
+ },
+ {
+  "fig": "d17_resus_thoracotomy",
+  "slug": "t10",
+  "h2": "Thoracic trauma",
+  "caption": "Resuscitative thoracotomy: incision, pericardial opening and steps ( Thoracic 15 ; TSRA ch. 114)"
+ },
+ {
+  "fig": "d64_thoracotomy_layers",
+  "slug": "t10",
+  "h2": "Thoracotomy",
+  "caption": "Posterolateral thoracotomy: skin line against the scapula and spine, the layers divided or spared, entry on the upper border of the lower rib, and closure. Arrangement schematic drawn for these notes from Martin-Ucar and Socci 2017, the TSRA Primer thoracotomy chapter (Klapper) and Thoracic 9 ."
+ },
+ {
+  "fig": "d44_oes_complications",
+  "slug": "t10",
+  "h2": "Complications of oesophagectomy",
+  "caption": "Complication rates after oesophagectomy. Chart drawn for these notes from the complication table in its own section (TSRA ch. 31; Thoracic 10 )."
+ },
+ {
+  "fig": "oesperf",
+  "slug": "t10",
+  "h2": "Oesophageal perforation",
+  "caption": "Oesophageal perforation: approach by level (my drawing, from TSRA Review ch. 36)"
+ },
+ {
+  "fig": "d9_fundoplication",
+  "slug": "t10",
+  "h2": "Fundoplication",
+  "caption": "Nissen (360 degrees, posterior), Toupet (270 degrees, posterior partial) and Dor (180 degrees, anterior) wraps in cross-section. Schematic drawn for these notes from TSRA Review ch. 34 and ch. 35 and the fundoplication notes in Thoracic 10"
+ },
+ {
+  "fig": "diaphragm",
+  "slug": "t10",
+  "h2": "Diaphragmatic and hiatal hernias",
+  "caption": "Diaphragm from above: the three openings and the congenital hernia sites (my drawing, from TSRA Review ch. 29)"
+ },
+ {
+  "fig": "d41_nodule_size",
+  "slug": "archlung",
+  "h2": "Pulmonary nodules",
+  "caption": "Nodule size cut-offs for BTS 2015 solid and sub-solid nodules beside Fleischner 2017, and volume doubling time to scale. Chart drawn for these notes from the table in its own section ( Thoracic 1 ; Thoracic 19 ; TSRA ch. 18)."
+ },
+ {
+  "fig": "f87_checklist",
+  "slug": "archlung",
+  "h2": "Reading the staging CT",
+  "caption": "The nine steps of reading a staging CT and PET-CT. Original schematic drawn for these notes ( Thoracic 1 , Reading the staging CT and PET-CT in lung cancer)."
+ },
+ {
+  "fig": "d43_sabr_bed",
+  "slug": "archlung",
+  "h2": "SABR",
+  "caption": "Biologically effective dose of the three UK SABR Consortium schedules against the 100 Gy target, with the BED formula worked and the three ultracentral definitions. From the SABR table on this page ( Thoracic 3 ; Thoracic 6 ; Thoracic 8 )."
+ },
+ {
+  "fig": "d26_cm816",
+  "slug": "archlung",
+  "h2": "CheckMate 816 in depth",
+  "caption": "CheckMate 816: event-free survival at 2 years, major pathological response, R0 resection, cancelled surgery and grade 3 to 4 surgical events by arm, and the exploratory subgroup hazard ratios for event-free survival. Chart drawn for these notes from the Forde et al. 2022 figures in its own section."
+ },
+ {
+  "fig": "f73_periop_pcr",
+  "slug": "archlung",
+  "h2": "KEYNOTE-671 in depth",
+  "caption": "Pathological complete response in CheckMate 816, KEYNOTE-671 and CheckMate 77T (chemo-immunotherapy against chemotherapy) and in the English real-world series of nivolumab with chemotherapy. Drawn for these notes from the trial figures confirmed in Thoracic 4 and 16 and the real-world series in Thoracic 2"
+ },
+ {
+  "fig": "d55_tissue_or_time",
+  "slug": "archlung",
+  "h2": "From the slide deck: nodule to diagnosis",
+  "caption": "Which nodules go to tissue now, which to PET-CT and risk models, and which to surveillance, by nodule type. Drawn for these notes from the slide 9 speaker notes in its own section (as taught, not checked)."
+ },
+ {
+  "fig": "k3_ppotiers",
+  "slug": "archlung",
+  "h2": "From the slide deck: fitness, operation and after",
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides ( Thoracic 2 ; exact cut-offs not checked against the 2025 document, Thoracic 6 )"
+ },
+ {
+  "fig": "f13_staging_compare",
+  "slug": "archlung",
+  "h2": "Guideline update",
+  "caption": "Mediastinal staging after negative endosonography: NICE NG122 (read 21 November 2026) against ERS/ESGE/ESTS 2026 (abstract-level points already confirmed in these notes). Drawn for these notes"
+ },
+ {
+  "fig": "d43_recurrence_hr",
+  "slug": "archlung",
+  "h2": "Research, 2021 to 2026",
+  "caption": "Approximate hazard ratios for disease-free or event-free survival in the adjuvant and perioperative trials, with the source conflicts stated. From the trials table on this page ( Thoracic 4 ; Thoracic 6 ; Thoracic 16 )."
+ },
+ {
+  "fig": "f73_periop_pcr",
+  "slug": "archlung",
+  "h2": "Surgery after chemo-immunotherapy: the real-world series",
+  "caption": "Pathological complete response in CheckMate 816, KEYNOTE-671 and CheckMate 77T (chemo-immunotherapy against chemotherapy) and in the English real-world series of nivolumab with chemotherapy. Drawn for these notes from the trial figures confirmed in Thoracic 4 and 16 and the real-world series in Thoracic 2"
+ },
+ {
+  "fig": "d55_granuloma_nodes",
+  "slug": "archlung",
+  "h2": "Tuberculosis and sarcoidosis",
+  "caption": "Where PET-avid nodes sit in tuberculosis, sarcoidosis and lung cancer, what the sample shows, and the Scadding stages. Arrangement schematic drawn for these notes from the comparison table in its own section; the imaging patterns are marked unchecked in the notes."
+ },
+ {
+  "fig": "d44_ant_mass_workup",
+  "slug": "archlung",
+  "h2": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
+  "caption": "Work-up of an anterior mediastinal mass: bloods, CT phase and the four branches. Schematic drawn for these notes from the table in its own section (BTOG 2024; ESMO 2015); the low-grade thymoma branch is marked label check pending in the notes."
+ },
+ {
+  "fig": "f74_crossfield",
+  "slug": "archlung",
+  "h2": "Carinal resection: cross-field ventilation and reconstruction",
+  "caption": "Cross-field ventilation in a carinal resection: the four moves (existing figure; Thoracic 12 , ST4 course slide 150)"
+ },
+ {
+  "fig": "d43_nice_staging_steps",
+  "slug": "archlung",
+  "h2": "NICE NG122: diagnosis and staging",
+  "caption": "NICE NG122 diagnosis and staging steps with recommendation numbers: imaging, node-size branch, where to take tissue, brain imaging by stage. From the NG122 table on this page ( Thoracic 1 ; NICE NG122)."
+ },
+ {
+  "fig": "f51_unresectable3",
+  "slug": "archlung",
+  "h2": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
+  "caption": "ESMO 2025 pathway for unresectable stage III NSCLC: concurrent, sequential CRT or radiotherapy alone, then osimertinib for EGFR-mutant disease or durvalumab for EGFR wild-type disease with PD-L1 1% or more. Redrawn for these notes from ESMO 2025, Figure 3 and its footnotes."
+ },
+ {
+  "fig": "f74_sclc_pathway",
+  "slug": "archlung",
+  "h2": "Small-cell lung cancer: treatment by stage",
+  "caption": "Small-cell lung cancer by stage as taught on the ST4 course (slide 167), with the ESMO 2021 grades and NICE TA1099 added; drawn for these notes."
+ },
+ {
+  "fig": "d43_sublobar_results",
+  "slug": "archlung",
+  "h2": "JCOG trials",
+  "caption": "JCOG0802 overall survival at 5 and 10 years, CALGB 140503 recurrence-free survival, and local or locoregional relapse in both, bars from zero. From the trial table on this page ( Thoracic 2 ; Thoracic 16 ; Altorki 2023)."
+ },
+ {
+  "fig": "d17_osimertinib_stages",
+  "slug": "archlung",
+  "h2": "EGFR-mutant NSCLC and osimertinib",
+  "caption": "Osimertinib by setting: NeoADAURA before resection, ADAURA after it, LAURA after chemoradiotherapy and FLAURA2 and FLAURA in metastatic disease, with the headline results; NeoADAURA and FLAURA figures checked 25 November 2026 against trial reports. Drawn for these notes from the trials table in its own section."
+ },
+ {
+  "fig": "d55_size_risk",
+  "slug": "thoracic",
+  "h2": "Radiology and the solitary pulmonary nodule",
+  "caption": "Solitary pulmonary nodule: malignancy risk by size and the low, intermediate and high risk categories. Chart drawn for these notes from TSRA ch. 7 as summarised in its own section; the chapter gives no figure for 1 to 2 cm."
+ },
+ {
+  "fig": "d55_metastasectomy",
+  "slug": "thoracic",
+  "h2": "Pulmonary metastasectomy",
+  "caption": "Pulmonary metastasectomy: decide metastasis, new primary or benign, review the selection factors, then consent on the uncertainty, with the evidence and context. Pathway drawn for these notes from its own section."
+ },
+ {
+  "fig": "empyema",
+  "slug": "thoracic",
+  "h2": "Pleuro-pulmonary sepsis and empyema",
+  "caption": "Empyema stages and the intervention for each ( Thoracic 11 ; TSRA ch. 23)"
+ },
+ {
+  "fig": "d43_n_m_ladder",
+  "slug": "thoracic",
+  "h2": "Staging of NSCLC and patient selection",
+  "caption": "N and M categories in TNM 9, showing the N2a/N2b and M1c1/M1c2 splits and the M categories mapping to IVA and IVB. Drawn from the N and M table on this page ( Thoracic 1 ; Thoracic 16 ; IASLC TNM 9)."
+ },
+ {
+  "fig": "calgb",
+  "slug": "thoracic",
+  "h2": "Evidence for lung cancer surgery and surgical approaches",
+  "caption": "CALGB 140503 five-year outcomes (my chart, figures from the paper's abstract)"
+ },
+ {
+  "fig": "em2_pa_bleed",
+  "slug": "thoracic",
+  "h2": "Operative planning and intraoperative problems",
+  "caption": "Pulmonary artery bleeding at VATS: the sequence. Drawn for these notes ( Thoracic 9 ; Thoracic course tab)"
+ },
+ {
+  "fig": "f56_types",
+  "slug": "c1",
+  "h2": "Mitral and tricuspid surgery under temporary support: EACTS 2025 protected cardiac surgery consensus",
+  "caption": "The three types of protected cardiac surgery and the clinical triggers for each. Drawn for these notes from the EACTS 2025 protected cardiac surgery consensus, Figure 1"
+ },
+ {
+  "fig": "carpentier",
+  "slug": "c1",
+  "h2": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "caption": "Carpentier's functional classification of mitral regurgitation (my drawing, from TSRA Review ch. 59)"
+ },
+ {
+  "fig": "d40_smr_path",
+  "slug": "c1",
+  "h2": "Mitral regurgitation and stenosis: changes and early evaluation (2025 ESC/EACTS)",
+  "caption": "Secondary mitral regurgitation: TEER, surgery at CABG and atrial secondary MR with their classes, and the Table 7 (COAPT-type) criteria. Schematic drawn for these notes from the secondary MR rows of the table in its own section (ESC/EACTS 2025)."
+ },
+ {
+  "fig": "d23_tr_phenotypes",
+  "slug": "c2",
+  "h2": "ESC 2026 heart failure guideline (full text): tricuspid regurgitation in heart failure",
+  "caption": "Atrial against ventricular secondary tricuspid regurgitation. Arrangement schematic drawn for these notes from the phenotype descriptions in its own section (2025 ESC/EACTS valve guideline); the AF cohort figure is from the 2025 changes section of this tab"
+ },
+ {
+  "fig": "d23_tr_phenotypes",
+  "slug": "c2",
+  "h2": "Tricuspid valve: changes and general points (2025 ESC/EACTS)",
+  "caption": "Atrial against ventricular secondary tricuspid regurgitation. Arrangement schematic drawn for these notes from the phenotype descriptions in its own section (2025 ESC/EACTS valve guideline); the AF cohort figure is from the 2025 changes section of this tab"
+ },
+ {
+  "fig": "d48_ie_right_sided",
+  "slug": "c2",
+  "h2": "Tricuspid valve endocarditis: surgery and percutaneous aspiration (American Heart Association statements)",
+  "caption": "Right-sided endocarditis: ESC 2023 surgical indications by class, the AHA 2026 list, the two positions on valvectomy, and technique. Chart drawn for these notes from the table in its own section ( Cardiac 8 ; ESC 2023; AHA 2022; AHA 2026)."
+ },
+ {
+  "fig": "d51_mitral_tricuspid",
+  "slug": "c2",
+  "h2": "CTSN trial: concomitant tricuspid annuloplasty during surgery for degenerative mitral regurgitation (Gammie, NEJM 2022)",
+  "caption": "Mitral and tricuspid trials: the paired figures from the CTSN trials, MATTERHORN and TRIC-I-HF, bars from zero ( Cardiac 1 ; Cardiac 2 )."
+ },
+ {
+  "fig": "asgrade",
+  "slug": "c4",
+  "h2": "FRCS Atlas teaching notes: aortic stenosis and regurgitation",
+  "caption": "Severe aortic stenosis: the three numbers (my chart, from TSRA Review ch. 55)"
+ },
+ {
+  "fig": "d23_revasc_mode",
+  "slug": "c5",
+  "h2": "Viva case: stable ischaemic heart disease and CABG (TSRA Clinical Scenarios ch. 34)",
+  "caption": "Mode of revascularisation by anatomy, CABG and PCI side by side with class and level. Drawn for these notes from Recommendation Table 23 as given in its own section (ESC 2024 chronic coronary syndromes guideline)"
+ },
+ {
+  "fig": "mi",
+  "slug": "c5",
+  "h2": "Viva case: acute myocardial infarction and unstable angina (TSRA Clinical Scenarios ch. 35)",
+  "caption": "Mechanical complications of infarction: sites, timing and mortality (my drawing, from TSRA Review ch. 51)"
+ },
+ {
+  "fig": "mi",
+  "slug": "c5",
+  "h2": "FRCS Atlas teaching notes: coronary surgery and mechanical complications of infarction",
+  "caption": "Mechanical complications of infarction: sites, timing and mortality (my drawing, from TSRA Review ch. 51)"
+ },
+ {
+  "fig": "f81_mhv_anticoag",
+  "slug": "c6",
+  "h2": "Aortopathy and pregnancy: additions from the 2025 ESC/EACTS valve guideline",
+  "caption": "Anticoagulation for a mechanical valve from conception to after delivery. Drawn for these notes from the ESC 2025 pregnancy guideline, Table 10 and Recommendation Tables 3 and 19."
+ },
+ {
+  "fig": "f84_true_false",
+  "slug": "c6",
+  "h2": "Gaps filled (16 December 2026): LePage 2001, true and false lumen on CT in numbers",
+  "caption": "True against false lumen on one axial cut: beak sign, cobweb strands, the larger false lumen, calcium on the outer wall and on the flap, and thrombus. Original schematic drawn for these notes from the descriptions in Abbas 2014, Hallinan 2014, Valente 2016 and the secondary summaries of LePage 2001; not a real scan and not copied from any figure."
+ },
+ {
+  "fig": "em3_typea_hour",
+  "slug": "c6",
+  "h2": "Viva case: acute type A aortic dissection (TSRA Clinical Scenarios ch. 53)",
+  "caption": "Acute type A dissection: the first hour and the targets by guideline. Drawn for these notes from ESC 2024, EACTS/STS 2024, AATS 2021 and TSRA ch. 75 ( Cardiac 6 ; k20)."
+ },
+ {
+  "fig": "d52_lds_sites",
+  "slug": "c6",
+  "h2": "American guideline: ACC/AHA 2022 aortic disease, part 2 (causes of TAA, heritable disease, genetic testing, familial aneurysm without a known gene)",
+  "caption": "Where the aneurysms are in Loeys-Dietz syndrome (TGFBR1 or TGFBR2, 90 patients), with the ACC/AHA 2022 imaging and surgery recommendations. Arrangement schematic and chart drawn for these notes from its own section (ACC/AHA 2022 section 6.1.2)."
+ },
+ {
+  "fig": "d11_followup",
+  "slug": "c6",
+  "h2": "What is new in 2024 for the aorta, part 2: acute aortic syndromes, heritable disease, BAV and coarctation (ESC PAAD guidelines)",
+  "caption": "Imaging timelines after TEVAR, medical type B or IMH, medical PAU and open surgery for acute aortic syndrome. Drawn for these notes from Recommendation Table 54 and the follow-up text in its own section (ESC 2024); time axis stretched over the first year."
+ },
+ {
+  "fig": "d52_phenotype_cases",
+  "slug": "c6",
+  "h2": "FRCS Atlas teaching notes: aorta",
+  "caption": "The two Atlas worked cases side by side: a 49 mm root phenotype (root replacement) against a 47 mm tubular aorta at bicuspid AVR (consider adding an ascending graft), with the measurement pitfall and the Atlas referral checklist. Schematic profiles drawn for these notes from its own section (FRCS Atlas teaching cases; ACC/AHA 2022 section 6.1.3.2 for the 2a recommendation)."
+ },
+ {
+  "fig": "d23_sa_uptake",
+  "slug": "c7",
+  "h2": "ICVTS best evidence topics: surgical AF ablation and the left atrial appendage",
+  "caption": "Share of patients with AF given ablation plus appendage occlusion at surgery in 2022, by operation. Chart drawn for these notes from the table in its own section (STS 2023 AF surgery guideline, Figure 1 as read)"
+ },
+ {
+  "fig": "d49_maze_results",
+  "slug": "c7",
+  "h2": "Biatrial against left atrial ablation at rheumatic mitral surgery: randomised trial (AHA 2025)",
+  "caption": "Freedom from AF after Cox-Maze IV, box against no box, biatrial against left-sided, the CTSN mitral trial and PVI alone, with the pacemaker and flutter cost. Chart drawn for these notes from the table in its own section ( Cardiac 7 ; session slides marked not re-checked, STS 2023, TSRA ch. 84)."
+ },
+ {
+  "fig": "k25_cha2ds2va",
+  "slug": "c7",
+  "h2": "ESC 2026 heart failure guideline (full text): atrial fibrillation in heart failure",
+  "caption": "CHA2DS2-VA points and thresholds ( Cardiac 7 ; ESC 2024, ESC 2026 HF Table 18)"
+ },
+ {
+  "fig": "d14_av_calcium",
+  "slug": "c9",
+  "h2": "Imaging and invasive assessment in valvular heart disease (2025 ESC/EACTS)",
+  "caption": "CT aortic valve calcium score bands for severe aortic stenosis in men and women. Chart drawn for these notes from the ESC/EACTS 2025 valvular heart disease guideline (Praz, Borger et al.) (section 8) as given in this tab; the 'Thresholds' table above words the top band 'highly likely'"
+ },
+ {
+  "fig": "d62_redo_injury_steps",
+  "slug": "c11",
+  "h2": "Course notes: redo cardiac surgery (ST4 course, 19 November 2026)",
+  "caption": "Structure entered at redo sternotomy: stop, compress, peripheral bypass, cool and decompress, repair, and the mammary and air rules, in six pictures. Drawn for these notes from Cardiac 11 and the ST4 course notes; schematic."
+ },
+ {
+  "fig": "d1_redo_cabg",
+  "slug": "c11",
+  "h2": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "caption": "Redo coronary surgery: clamp a patent old LIMA during cardioplegia, leave a stenosed old vein graft alone beside the new arterial graft, new distals on native vessels, proximals onto a vein graft hood. Arrangement schematic drawn for these notes from this paragraph (TSRA ch. 50)"
+ },
+ {
+  "fig": "d3_tviv_or_redo",
+  "slug": "c11",
+  "h2": "Viva case: failed aortic bioprosthesis, redo AVR or valve-in-valve (TSRA Clinical Scenarios ch. 41)",
+  "caption": "Failed aortic bioprosthesis: when to choose redo SAVR and when valve-in-valve. Drawn for these notes from its own section (TSRA ch. 57) and the ESC/EACTS 2025 and TSRA ch. 58 notes in Cardiac 20"
+ },
+ {
+  "fig": "d13_cardioplegia_solutions",
+  "slug": "c14",
+  "h2": "Cardioplegia in depth 3: blood-based solutions (Buckberg, del Nido, microplegia, warm blood)",
+  "caption": "Cardioplegia solutions placed by blood:crystalloid ratio, how each is given, and how to choose. Schematic drawn for these notes from section 7.5.1 of the 2024 bypass guideline (this tab)"
+ },
+ {
+  "fig": "f92_deair_strip",
+  "slug": "c14",
+  "h2": "De-airing the heart: viva lines",
+  "caption": "De-airing at clamp removal in six steps (fill, ventilate, root vent on, tilt and head down, clamp off with heavy suction, root vent out only when off bypass and TOE clear). Schematic strip drawn for these notes from Amabile et al. 2023 (strategy 1) with steps from the Lund thesis and Dalmas 1996."
+ },
+ {
+  "fig": "f93_htk_compare",
+  "slug": "c14",
+  "h2": "Custodiol (HTK) head to head with the other cardioplegias (2): the comparative trials and a viva answer",
+  "caption": "Custodiol against del Nido in the comparative studies: spontaneous rhythm after declamping and cardioplegia volume, with the trend in clamps over 120 to 180 minutes (drawn for these notes from the abstracts of Kantathut 2023, Duan 2021, Sohn 2025, Yücel 2025 and Hoyer 2024; not a pooled analysis)"
+ },
+ {
+  "fig": "f98_site_map",
+  "slug": "c14",
+  "h2": "Cannulation for bypass 4: femoral vessels, apical and transatrial routes",
+  "caption": "Every arterial and venous cannulation site on one schematic. Drawn for these notes from the 2024 bypass guideline section 5.1, TSRA ch. 49 and 75, and Choudhary and Reddy 2021 (transatrial route). Arrangement schematic, not to scale."
+ },
+ {
+  "fig": "f92_massive_air",
+  "slug": "c14",
+  "h2": "Gaps filled (16 December 2026): Mills and Ochsner 1980 and McCullough 1999, what the abstracts add",
+  "caption": "Massive arterial air on bypass: the eight causes in the Mills and Ochsner series grouped by where they arise (pump, circuit, heart, suction), with the matching prevention. Drawn for these notes from Mills and Ochsner 1980 (abstract) and the 2024 EACTS/EACTAIC/EBCP guideline section 12."
+ },
+ {
+  "fig": "f93_open_cpb",
+  "slug": "c14",
+  "h2": "CPB guideline 2024 part 2: the disposables (cannulas, suction, reservoirs, oxygenators, pumps, filters, coatings, tubing)",
+  "caption": "Conventional open bypass circuit: gravity (or vacuum-assisted) venous drainage into an open hard-shell reservoir that also takes cardiotomy suction and vent blood, arterial pump, membrane oxygenator with heat exchanger, arterial filter and aortic return, with the separate cardioplegia line (schematic drawn for these notes from TSRA ch. 49 and the 2024 bypass guideline, sections 4 and 5)"
+ },
+ {
+  "fig": "d13_circuit_monitors",
+  "slug": "c14",
+  "h2": "CPB guideline 2024 part 3: monitoring during CPB",
+  "caption": "The bypass circuit with each component and the monitors and safety measures the 2024 EACTS/EACTAIC/EBCP bypass guideline recommends, with class and level. Arrangement schematic drawn for these notes from sections 4 to 6 and 9.13 of the guideline as summarised in this tab, and TSRA ch. 49"
+ },
+ {
+  "fig": "d13_heparin_protamine",
+  "slug": "c14",
+  "h2": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 9.3 to 9.7: anticoagulation, blood pressure, pump flow, pulsatility and goal-directed perfusion",
+  "caption": "Heparin, ACT and protamine around bypass, with the heparin resistance and HIT branches. Drawn for these notes from section 9.3 of the 2024 bypass guideline and the 2024 patient blood management guideline, as summarised in this tab"
+ },
+ {
+  "fig": "k28_algorithm",
+  "slug": "c14",
+  "h2": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 11 to 13: separation from bypass, residual blood, adverse events and knowledge gaps",
+  "caption": "Difficult weaning in three steps, with the structural and dynamic branches and the classes of recommendation. Redrawn in a new layout for these notes from the text of the 2024 EACTS/EACTAIC/EBCP CPB guideline, Figure 2 and Recommendation Table 55"
+ },
+ {
+  "fig": "d25_pericardial_volumes",
+  "slug": "c16",
+  "h2": "Pericardium: the numbers",
+  "caption": "Chart: normal pericardial fluid, the volume before the heart shadow enlarges, and the tamponade volume with fast against slow accumulation, with the effusion size grades by echo-free space. Drawn for these notes from the pericardial numbers in this card ( Cardiac 16 ; ESC 2025; TSRA ch. 86)."
+ },
+ {
+  "fig": "f5_constriction_risk",
+  "slug": "c16",
+  "h2": "Pericarditis by cause",
+  "caption": "Risk of progression to constriction by cause, and performance of the Mayo echo criteria (drawn for these notes from ESC 2025 myocarditis and pericarditis guideline, sections 11.9 and 11.9.3)"
+ },
+ {
+  "fig": "f11_cteph_types",
+  "slug": "c16",
+  "h2": "Chronic thromboembolic pulmonary hypertension",
+  "caption": "Chronic thromboembolic disease typed by level along the pulmonary arterial tree, as TSRA defines types I to IV, with the TSRA criteria for endarterectomy (drawn for these notes from TSRA Review ch. 82)"
+ },
+ {
+  "fig": "f11_embolectomy",
+  "slug": "c16",
+  "h2": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "caption": "Pulmonary embolectomy: the main pulmonary artery incision, its extension onto the left branch, and the separate right pulmonary artery incision between SVC and aorta (drawn for these notes from TSRA Review ch. 82)"
+ },
+ {
+  "fig": "d48_cteph_schemes",
+  "slug": "c16",
+  "h2": "CTEPH: the UCSD classifications by name: gap filled from the Atlas audit",
+  "caption": "UCSD level, UCSD (Jamieson) surgical type and TSRA type side by side, UCSD distal against proximal results, and the ESC/ERS endarterectomy figures. Chart drawn for these notes from the table in its own section ( Cardiac 16 ; UCSD 2023; Fernandes 2023; TSRA ch. 82; ESC/ERS 2022)."
+ },
+ {
+  "fig": "d47_arrest_drugs",
+  "slug": "c17",
+  "h2": "Cardiac arrest after cardiac surgery: CALS versus ACLS and the surgeon's role (Bradshaw, Ann Thorac Surg Short Reports 2026)",
+  "caption": "Adrenaline doses in the CALS approach against standard ACLS, and the other arrest drugs side by side. Drawn for these notes from its own section (STS 2017; TSRA ch. 124; Bradshaw 2026)."
+ },
+ {
+  "fig": "d49_icd_esc2022",
+  "slug": "c18",
+  "h2": "Indications (class I, as quoted)",
+  "caption": "ICD indications in ESC 2022 by LVEF cut-off, the post-MI timeline (48 h, 40 days, 6 to 12 weeks) and the other class I to III indications, with the older TSRA position noted. Chart drawn for these notes from the table in its own section ( Cardiac 18 ; ESC 2022, TSRA ch. 85)."
+ },
+ {
+  "fig": "d49_crt_2021_2026",
+  "slug": "c18",
+  "h2": "ESC 2021 pacing guideline: bradycardia indications, pacing mode and resynchronisation",
+  "caption": "CRT classes by QRS width and morphology in ESC 2021 (pacing) against ESC 2026 (heart failure), the two recommendations that moved, and the ESC 2021-only indications. Chart drawn for these notes from its own section and its conflict note ( Cardiac 18 )."
+ },
+ {
+  "fig": "em3_pacing_failure",
+  "slug": "c18",
+  "h2": "Viva case: pacing after cardiac surgery, troubleshooting and lead perforation (TSRA Clinical Scenarios ch. 67)",
+  "caption": "Epicardial pacing fails: spikes or no spikes, then what to check. Drawn for these notes from Gillham and Barr, BJA Education 2023;23:337, with the arrest settings from STS 2017 ( Cardiac 17 )."
+ },
+ {
+  "fig": "d42_shock_numbers",
+  "slug": "c19",
+  "h2": "Mixed venous saturation",
+  "caption": "Mixed venous saturation bands and the figure-based patterns (vasoplegia, RV failure, RV dysfunction on echo, tamponade), with the Atlas-draft rows labelled unchecked. Drawn for these notes from the second table in its own section ( Cardiac 14 , 19 , 13 , 17 )."
+ },
+ {
+  "fig": "d12_lcos_sequence",
+  "slug": "c19",
+  "h2": "Low output after surgery: the chapter's order of work",
+  "caption": "Low output after cardiac surgery: the order of work (TSRA ch. 116, Cardiac 17 )."
+ },
+ {
+  "fig": "koch",
+  "slug": "c19",
+  "h2": "Koch's triangle: labelled diagram (supplied image)",
+  "caption": "Triangle of Koch: where the atrioventricular node lies (my drawing, from TSRA Review ch. 45)"
+ },
+ {
+  "fig": "f47_surviv",
+  "slug": "c20",
+  "h2": "ESC/EACTS 2025 valvular heart disease guidelines: transcatheter mitral, tricuspid and valve-in-valve therapy",
+  "caption": "SURViV: death or disabling stroke and cardiac readmission at one year, redo surgical mitral replacement against transcatheter valve-in-valve. Drawn for these notes from the ACC.26 trial summary"
+ },
+ {
+  "fig": "d63_sternotomy_steps",
+  "slug": "c12",
+  "h2": "Setting up",
+  "caption": "Eight steps of a median sternotomy from marking to the pericardial cradle, with the pitfalls. Drawn for these notes from the TSRA Primer \"Setting up\" (Kraev, Shieh; read online) and TSRA ch. 45 and 55."
+ },
+ {
+  "fig": "d51_mitral_distances",
+  "slug": "c12",
+  "h2": "Mitral valve",
+  "caption": "Distances from the mitral annulus to the aortic cusps, circumflex, coronary sinus and His bundle, with the differing circumflex measurements listed. Arrangement schematic drawn for these notes ( Cardiac 1 ; Cardiac 2 )."
+ },
+ {
+  "fig": "d2_root_options",
+  "slug": "c12",
+  "h2": "Aorta",
+  "caption": "Choosing a root operation: composite valve graft against valve-sparing reimplantation or remodelling, with the EACTS/STS 2024 classes. Drawn for these notes from TSRA ch. 77 and EACTS/STS 2024 Recommendation Table 22"
+ },
+ {
+  "fig": "koch",
+  "slug": "c12",
+  "h2": "Cardiac anatomy for the surgeon",
+  "caption": "Triangle of Koch: where the atrioventricular node lies (my drawing, from TSRA Review ch. 45)"
+ },
+ {
+  "fig": "d1_coronary_tree",
+  "slug": "c12",
+  "h2": "Coronary artery anatomy",
+  "caption": "The coronary arteries from the front: left main between the pulmonary artery and appendage, LAD with septal perforators and diagonals, circumflex with obtuse marginals, RCA with conal, sinus node and acute marginal branches. Schematic drawn for these notes from its own section (TSRA ch. 45); not to scale"
+ },
+ {
+  "fig": "d13_air_embolism",
+  "slug": "c12",
+  "h2": "Bypass troubleshooting",
+  "caption": "Massive arterial air embolism on bypass: the management sequence in order. Drawn for these notes from the Troubleshooting table in this tab (TSRA ch. 49) and section 12 of the 2024 bypass guideline"
+ },
+ {
+  "fig": "d12_procurement",
+  "slug": "c12",
+  "h2": "Heart transplantation: the donor operation",
+  "caption": "Donor heart procurement: where the SVC, IVC, aorta, pulmonary artery and pulmonary veins are divided, where to vent and give cardioplegia, and the key numbers. Arrangement schematic drawn for these notes from the operative steps in its own section (TSRA ch. 73)."
+ },
+ {
+  "fig": "d50_imr_trials",
+  "slug": "archcardiac",
+  "h2": "Mitral valve",
+  "caption": "Ischaemic and secondary MR trials at a glance: CTSN severe MR (2-year death and recurrent MR), COAPT at 5 years and MATTERHORN at 1 year, with RESHAPE-HF2, MITRA-FR and CTSN moderate MR summarised. Charts drawn for these notes from its own section ( Cardiac 1 ; NEJM 2014 to 2024)."
+ },
+ {
+  "fig": "d40_tr_triggers",
+  "slug": "archcardiac",
+  "h2": "Tricuspid valve",
+  "caption": "Tricuspid regurgitation: intervention at left-sided surgery and for isolated severe TR, with class of recommendation, TRI-SCORE and the tenting limits for a ring. Schematic drawn for these notes from the table in its own section (ESC/EACTS 2025 Rec Table 9)."
+ },
+ {
+  "fig": "d51_early_as",
+  "slug": "archcardiac",
+  "h2": "Aortic valve: surgery, TAVI and timing",
+  "caption": "Early intervention against surveillance in aortic stenosis without symptoms: EARLY TAVR, EVOLVED, RECOVERY and PROGRESS, bars from zero ( Cardiac 4 ; ESC/EACTS 2025). RECOVERY 10-year figures are from a meeting report only."
+ },
+ {
+  "fig": "patency",
+  "slug": "archcardiac",
+  "h2": "Coronary surgery",
+  "caption": "Graft patency by conduit (my chart, figures from TSRA Review ch. 50)"
+ },
+ {
+  "fig": "d11_tbad_algorithm",
+  "slug": "archcardiac",
+  "h2": "Aortic surgery",
+  "caption": "Acute type B dissection: complicated, uncomplicated with high-risk features, and uncomplicated without. Drawn for these notes from the Figure 33 table and Recommendation Table 49 in its own section (ESC 2024); 30-day mortality figures from EACTS/STS 2024 as given in the Aorta numbers tab."
+ },
+ {
+  "fig": "d41_mitral_accept",
+  "slug": "archcardiac",
+  "h2": "TOE and CT for cardiac surgery",
+  "caption": "Theatre TOE after mitral repair: coaptation length, the acceptance criteria, what to look for after bypass, and the mid-oesophageal view angles. Arrangement schematic drawn for these notes from the table in its own section ( Cardiac 1 ; Cardiac 9 ; ASE/SCA 2013)."
+ },
+ {
+  "fig": "d40_mr_ladder",
+  "slug": "archecho",
+  "h2": "Mitral regurgitation",
+  "caption": "Mitral regurgitation grading ladder for primary and secondary MR, with the lower secondary cut-offs and the atrial secondary MR criteria. Chart drawn for these notes from the table in its own section (ESC/EACTS 2025; ASE 2017; TSRA ch. 48)."
+ },
+ {
+  "fig": "d18_ms_grading",
+  "slug": "archecho",
+  "h2": "Mitral stenosis",
+  "caption": "Mitral stenosis severity by valve area and half-time, the supporting measures, and the choice between percutaneous commissurotomy and surgery with the anatomical features that favour surgery. Drawn for these notes from the thresholds and intervention tables in its own section (2025 ESC/EACTS as quoted)."
+ },
+ {
+  "fig": "d40_ie_surgery",
+  "slug": "archecho",
+  "h2": "Endocarditis and prosthetic valves",
+  "caption": "Endocarditis: echo findings that trigger emergency or urgent surgery with their classes, and the vegetation size thresholds at 10, 20 and 30 mm. Schematic drawn for these notes from the tables in its own section (ESC 2023)."
+ },
+ {
+  "fig": "f96_thresholds",
+  "slug": "archecho",
+  "h2": "Aortic root and ascending aorta",
+  "caption": "Thresholds for replacing the root or ascending aorta by condition (sporadic tricuspid, bicuspid ascending and root phenotypes, tricuspid root phenotype, at aortic valve or other cardiac surgery, Marfan, Loeys-Dietz TGFBR1/2), each marked with its class. Drawn for these notes from EACTS/STS 2024 Tables 12 and 16, ESC 2024 Tables 38, 62, 66 and 68 and ESC/EACTS 2025 valve Table 3; axis starts at 38 mm"
+ },
+ {
+  "fig": "d18_tavi_ct_root",
+  "slug": "archecho",
+  "h2": "CT measurements for procedural planning",
+  "caption": "The gated CT measurements around the aortic root and access that change the plan for TAVI or surgery: annulus, coronary height, sinus width, valve-in-valve coronary distance, LVOT calcium, ascending aorta and iliofemoral size. Arrangement schematic drawn for these notes from the threshold tables in its own section."
+ },
+ {
+  "fig": "d40_lv_triggers",
+  "slug": "archecho",
+  "h2": "Ventricular and pulmonary values at a glance",
+  "caption": "LVEF and LVESD triggers by lesion in asymptomatic patients, the TEER window in ventricular secondary MR, and the indexed, atrial and right-heart values. Chart drawn for these notes from the two tables in its own section (ESC/EACTS 2025), with the ACC/AHA 2020 AR classes from the AR triggers section."
+ },
+ {
+  "fig": "d49_amiodarone_infusion",
+  "slug": "c13",
+  "h2": "Arrhythmias",
+  "caption": "The 24-hour IV amiodarone regimen, cardioversion energy for unstable AF, drug choice by LVEF and choice of anticoagulant after cardiac surgery. Chart drawn for these notes from the table in its own section ( Cardiac 13 , TSRA Primer; Cardiac 7 , EACTS 2024; Cardiac 5 )."
+ },
+ {
+  "fig": "toeviews",
+  "slug": "cardiac",
+  "h2": "Transoesophageal echo for surgeons",
+  "caption": "Core transoesophageal views and what each is for (my chart, from TSRA Review ch. 48)"
+ },
+ {
+  "fig": "carpentier",
+  "slug": "cardiac",
+  "h2": "Mitral valve disease: repair and replacement",
+  "caption": "Carpentier types by leaflet motion ( Cardiac 1 ; TSRA ch. 59)"
+ },
+ {
+  "fig": "maze",
+  "slug": "cardiac",
+  "h2": "Surgical management of atrial fibrillation",
+  "caption": "The Cox-Maze lesion sets in outline (my drawing, from TSRA Review ch. 84)"
+ },
+ {
+  "fig": "f81_shunt_pvr_bands",
+  "slug": "g1",
+  "h2": "Guidelines",
+  "caption": "ASD closure by pulmonary vascular resistance in the European 2020 and American 2025 adult congenital guidelines. Drawn for these notes from ESC 2020 (ASD recommendation table) and the ACC/AHA 2025 recommendations already in this tab."
+ },
+ {
+  "fig": "d16_achd_late_problems",
+  "slug": "g3",
+  "h2": "What the adult cardiac surgeon meets",
+  "caption": "Before any adult congenital reoperation, and the late problems that bring each repaired lesion back. Schematic drawn for these notes from its own section (TSRA ch. 113)."
+ },
+ {
+  "fig": "f81_shunt_pvr_bands",
+  "slug": "g3",
+  "h2": "2025 ACC/AHA adult congenital guideline: when to intervene",
+  "caption": "ASD closure by pulmonary vascular resistance in the European 2020 and American 2025 adult congenital guidelines. Drawn for these notes from ESC 2020 (ASD recommendation table) and the ACC/AHA 2025 recommendations already in this tab."
+ },
+ {
+  "fig": "d25_pvr_fallot",
+  "slug": "g3",
+  "h2": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
+  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the four indications with class and level, the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in its own section (Gurvitz et al., Circulation 2026)."
+ },
+ {
+  "fig": "d5_coarct_repair",
+  "slug": "g4",
+  "h2": "Neonatal and infant coarctation",
+  "caption": "Neonatal coarctation: anatomy, resection of the narrow segment and ductal tissue, and end-to-end anastomosis; the structures at risk and follow-up. Schematic drawn for these notes from its own section (TSRA ch. 96 and ch. 90 cross-reference; Mussa 2024; recurrent laryngeal nerve course from TSRA ch. 91)."
+ },
+ {
+  "fig": "d46_paivs_rv",
+  "slug": "g4",
+  "h2": "Pulmonary atresia with intact ventricular septum",
+  "caption": "Pulmonary atresia with intact septum: tripartite, bipartite and unipartite right ventricle, by which of the inlet, apical trabecular and outlet parts are present. Arrangement schematic drawn for these notes from Congenital 6 and Congenital 11 ."
+ },
+ {
+  "fig": "d6_ebstein_anatomy",
+  "slug": "g4",
+  "h2": "Ebstein anomaly in neonates and infants",
+  "caption": "Ebstein anomaly: apically displaced septal leaflet, atrialised RV, sail-like anterior leaflet, dilated true annulus and ASD, with the five anatomical features. Arrangement schematic drawn for these notes from its own section (TSRA ch. 101), with the pre-excitation figure from the Atlas audit section."
+ },
+ {
+  "fig": "d10_arch_derivatives",
+  "slug": "g5",
+  "h2": "Ductus arteriosus",
+  "caption": "Fate of the paired aortic arches, the ductus arteriosus from the left sixth arch, and why the left recurrent nerve hooks the duct and the right hooks the subclavian. Schematic drawn for these notes from the arch table in its own section and TSRA Review ch. 88 and 91"
+ },
+ {
+  "fig": "d5_tof_anatomy",
+  "slug": "g5",
+  "h2": "Tetralogy of Fallot",
+  "caption": "Tetralogy of Fallot: the anterior and leftward malalignment of the conal septum gives the VSD, overriding aorta, multilevel RVOT obstruction and RV hypertrophy; the LAD from the RCA crosses the outflow. Schematic drawn for these notes from the anatomy in its own section (TSRA ch. 98)."
+ },
+ {
+  "fig": "d5_truncus_repair",
+  "slug": "g5",
+  "h2": "Common arterial trunk (truncus arteriosus)",
+  "caption": "Truncus repair without an arch abnormality: snare the PAs, excise them as a button, close the trunk, patch the VSD through a ventriculotomy, place an RV-PA conduit. Schematic drawn for these notes from the operative steps in its own section (TSRA ch. 109)."
+ },
+ {
+  "fig": "d24_fontan_leak",
+  "slug": "g5",
+  "h2": "Fontan baffle failure in adults",
+  "caption": "Decision pathway for new cyanosis or a neurological event after a lateral tunnel Fontan: investigate for a right-to-left leak, then device closure for a focal leak or surgical revision with a calibrated fenestration for tunnel failure, with the two cases' numbers and the differential. Schematic drawn for these notes from its own section (Bianco 2026)."
+ },
+ {
+  "fig": "d45_closure_timing",
+  "slug": "g5",
+  "h2": "Approach to congenital defects by physiology (TSRA Primer)",
+  "caption": "When the duct, complete AVSD, VSD and ASD are closed in children, by age. Schematic drawn for these notes from the table in its own section ( Congenital 5 ; Congenital 9 ; TSRA ch. 91 to 93; TSRA Primer; course slides; Crawford 2004)."
+ },
+ {
+  "fig": "d6_avsd_patch",
+  "slug": "g5",
+  "h2": "Complete atrioventricular septal defect: single-patch repair",
+  "caption": "Complete AVSD repair compared in a coronal cut through the crest: two-patch, traditional one-patch and modified (Australian) one-patch, with sutures on the RV side of the crest away from the His bundle. Schematic drawn for these notes from the technique table in its own section (TSRA ch. 94) and the single-patch steps (Crawford 2004)."
+ },
+ {
+  "fig": "f50_cctga_repairs",
+  "slug": "g6",
+  "h2": "Congenitally corrected transposition",
+  "caption": "Congenitally corrected transposition: which repair, by the state of the LV and the outflow tract. Drawn for these notes from Kumar 2020 and the ACC 2025 expert analysis; simplified"
+ },
+ {
+  "fig": "d24_mapcas",
+  "slug": "g6",
+  "h2": "Pulmonary atresia with VSD and collaterals",
+  "caption": "MAPCAs from the descending aorta supplying lung segments alongside small true PAs; the intraoperative mean PA pressure rule (under or over 25 mmHg) for VSD closure; and the four strategies by anatomy. Arrangement schematic drawn for these notes from its own section (TSRA ch. 99)."
+ },
+ {
+  "fig": "tumours",
+  "slug": "g6",
+  "h2": "Cardiac tumours in children",
+  "caption": "Where primary cardiac tumours arise (my drawing, from TSRA Review ch. 83)"
+ },
+ {
+  "fig": "d16_segmental_analysis",
+  "slug": "g6",
+  "h2": "FRCS Atlas teaching notes: sequential analysis and Fick interpretation",
+  "caption": "Sequential segmental analysis in seven steps, the right and left atrial appendage, and the three parts of every ventricle. Schematic drawn for these notes from its own section (London Deanery teaching 2024)."
+ },
+ {
+  "fig": "d16_segmental_analysis",
+  "slug": "g8",
+  "h2": "Cardiac embryology and segmental analysis (TSRA ch. 87)",
+  "caption": "Sequential segmental analysis in seven steps, the right and left atrial appendage, and the three parts of every ventricle. Schematic drawn for these notes from its own section (London Deanery teaching 2024)."
+ },
+ {
+  "fig": "d45_neonatal_transition",
+  "slug": "g8",
+  "h2": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
+  "caption": "After birth: the duct closes over days and PVR falls from about 8 to 2 WU/m² over weeks (TSRA ch. 88; course slides say adult levels by about 6 weeks), with targets after congenital surgery. Arrangement schematic drawn for these notes from the table in its own section; the curve shape is not data."
+ },
+ {
+  "fig": "d45_neonatal_transition",
+  "slug": "g8",
+  "h2": "Congenital principles: fetal and transitional circulation, duct dependency, shunt calculations, morphology and palliation (Mussa 2024)",
+  "caption": "After birth: the duct closes over days and PVR falls from about 8 to 2 WU/m² over weeks (TSRA ch. 88; course slides say adult levels by about 6 weeks), with targets after congenital surgery. Arrangement schematic drawn for these notes from the table in its own section; the curve shape is not data."
+ },
+ {
+  "fig": "d16_ap_window",
+  "slug": "g9",
+  "h2": "Aortopulmonary window",
+  "caption": "Aortopulmonary window types I (proximal), II (distal) and III (total) against truncus, with repair and contraindications. Schematic drawn for these notes from its own section and TSRA ch. 110 (arrangement schematic)."
+ },
+ {
+  "fig": "d6_avsd_patch",
+  "slug": "g9",
+  "h2": "Complete AVSD: single-patch repair technique",
+  "caption": "Complete AVSD repair compared in a coronal cut through the crest: two-patch, traditional one-patch and modified (Australian) one-patch, with sutures on the RV side of the crest away from the His bundle. Schematic drawn for these notes from the technique table in its own section (TSRA ch. 94) and the single-patch steps (Crawford 2004)."
+ },
+ {
+  "fig": "d6_vsd_types",
+  "slug": "g9",
+  "h2": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
+  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
+ },
+ {
+  "fig": "d5_iaa",
+  "slug": "g10",
+  "h2": "Coarctation, interrupted aortic arch and hypoplastic left heart syndrome with Norwood and hybrid palliation (Mussa 2024)",
+  "caption": "Interrupted aortic arch types A, B and C with their frequencies, the duct-dependent descending aorta, one-stage repair and outcomes. Schematic drawn for these notes from its own section (TSRA ch. 95) and the Mussa 2024 table."
+ },
+ {
+  "fig": "d5_ring_raa",
+  "slug": "g10",
+  "h2": "Congenital anomalies of the aortic arch: embryology, classification and management",
+  "caption": "Right aortic arch: aberrant left subclavian with a Kommerell diverticulum and left ligamentum forms a ring; with mirror-image branching a ring forms only when the ligamentum runs to the descending aorta. Arrangement schematic drawn for these notes from the table in its own section (TSRA ch. 97) and the Priya 2018 section below."
+ },
+ {
+  "fig": "d6_norwood",
+  "slug": "g10",
+  "h2": "Norwood stage I: arch reconstruction step by step and patch choice",
+  "caption": "Norwood stage I with a modified BT shunt against an RV-PA (Sano) conduit, with the pooled comparison and SVR trial result. Arrangement schematic drawn for these notes from Table 2 in its own section (Yuan 2009), the shunt table (TSRA ch. 89), TSRA ch. 106 and the 2025 ACC/AHA description of the Norwood."
+ },
+ {
+  "fig": "d5_pa_sling",
+  "slug": "g10",
+  "h2": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
+  "caption": "Pulmonary artery sling: the LPA from the RPA passes between trachea and oesophagus; repair moves it in front of the trachea onto the main PA. Arrangement schematic drawn for these notes from its own section (TSRA ch. 97)."
+ },
+ {
+  "fig": "d6_ebstein_anatomy",
+  "slug": "g11",
+  "h2": "Ebstein anomaly: pre-excitation figure: gap filled from the Atlas audit",
+  "caption": "Ebstein anomaly: apically displaced septal leaflet, atrialised RV, sail-like anterior leaflet, dilated true annulus and ASD, with the five anatomical features. Arrangement schematic drawn for these notes from its own section (TSRA ch. 101), with the pre-excitation figure from the Atlas audit section."
+ },
+ {
+  "fig": "f31_paivs_pathway",
+  "slug": "g11",
+  "h2": "PA-IVS with RV-dependent coronary circulation: the transplant recommendation and the debate over the definition",
+  "caption": "Decision pathway for PA-IVS: first exclude RV-dependent coronary circulation; then decompress a suitable RV, add pulmonary flow if needed, and let RV growth decide between biventricular, one-and-a-half ventricle and single-ventricle repair. With RVDCC, no decompression: single ventricle or transplant. Drawn for these notes as a synthesis of the AATS 2025 abstract and RVDCC snippet, Manhem 2025 and the Congenital 4 table; it is not a published algorithm."
+ },
+ {
+  "fig": "d5_tof_anatomy",
+  "slug": "g11",
+  "h2": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "caption": "Tetralogy of Fallot: the anterior and leftward malalignment of the conal septum gives the VSD, overriding aorta, multilevel RVOT obstruction and RV hypertrophy; the LAD from the RCA crosses the outflow. Schematic drawn for these notes from the anatomy in its own section (TSRA ch. 98)."
+ },
+ {
+  "fig": "d6_ebstein_anatomy",
+  "slug": "g11",
+  "h2": "Viva case: Ebstein anomaly in a 10-year-old with WPW and syncope (TSRA Clinical Scenarios ch. 81)",
+  "caption": "Ebstein anomaly: apically displaced septal leaflet, atrialised RV, sail-like anterior leaflet, dilated true annulus and ASD, with the five anatomical features. Arrangement schematic drawn for these notes from its own section (TSRA ch. 101), with the pre-excitation figure from the Atlas audit section."
+ },
+ {
+  "fig": "d24_dorv_types",
+  "slug": "g11",
+  "h2": "Viva case: DORV of tetralogy type with multilevel RVOT obstruction (TSRA Clinical Scenarios ch. 82)",
+  "caption": "The four VSD positions in double outlet RV (subaortic, subpulmonary, doubly committed, non-committed) with share, presenting physiology with and without RVOT obstruction, and the repair for each. Arrangement schematic drawn for these notes from the classification, Table 108-1 and repair table in its own section (TSRA ch. 108)."
+ },
+ {
+  "fig": "d45_sv_stages",
+  "slug": "g12",
+  "h2": "TAPVD, cavopulmonary shunt and Fontan completion (Mussa 2024)",
+  "caption": "Single-ventricle staging with saturations, and the Glenn and Fontan age windows from each source drawn side by side. Chart drawn for these notes from the table in its own section ( Congenital 5 ; Congenital 12 ; Congenital 13 )."
+ },
+ {
+  "fig": "d24_lai_baffle",
+  "slug": "g12",
+  "h2": "Intra-atrial baffle biventricular repair in left atrial isomerism (polysplenia) heterotaxy with 3D reconstruction (Perens 2025)",
+  "caption": "Flow schematic of the intra-atrial baffle in left atrial isomerism: the single SVC carrying azygos return and the hepatic veins routed to the RV, both sets of pulmonary veins to the LV, and why the baffle is hard. Arrangement schematic (flow, not anatomy) drawn for these notes from its own section (Perens 2025)."
+ },
+ {
+  "fig": "d6_papvc_repairs",
+  "slug": "g12",
+  "h2": "Modified Warden procedure with a right atrial appendage flap",
+  "caption": "Right PAPVC repairs side by side (single patch, two-patch, Warden, modified Warden with ringed PTFE graft), with the Mayo selection algorithm and results. Arrangement schematic drawn for these notes from the technique table, algorithm and results in its own section (Said 2012); no published figure copied."
+ },
+ {
+  "fig": "d16_aaoca_decision",
+  "slug": "g12",
+  "h2": "Anomalous aortic origin of a coronary artery: AATS 2017 recommendations",
+  "caption": "Anomalous aortic origin of a coronary in adults: imaging, risk stratification and the class of surgery for left-from-right and right-from-left, plus ALCAPA and anomalous RCA from the PA. Decision chart drawn for these notes from the recommendations and Figure 7 text in its own section (2025 ACC/AHA ACHD guideline)."
+ },
+ {
+  "fig": "d6_tapvc_types",
+  "slug": "g12",
+  "h2": "Viva case: obstructed supracardiac TAPVC, and PAPVR with sinus venosus ASD (TSRA Clinical Scenarios ch. 77)",
+  "caption": "TAPVC types (supracardiac, cardiac, infracardiac, mixed) with frequencies, the usual obstruction sites and the repair for each. Arrangement schematic drawn for these notes from the classification and repair tables in its own section (TSRA ch. 100)."
+ },
+ {
+  "fig": "d16_coronary_operations",
+  "slug": "g12",
+  "h2": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "caption": "Coronary anomaly operations: ALCAPA reimplantation and Takeuchi tunnel, and unroofing of an intramural anomalous aortic origin, with the other options and pitfalls. Arrangement schematic drawn for these notes from the operation tables in its own section (TSRA ch. 111)."
+ },
+ {
+  "fig": "d16_coronary_operations",
+  "slug": "g12",
+  "h2": "Viva case: anomalous aortic origin of the left coronary with an intramural course, and coronary fistula (TSRA Clinical Scenarios ch. 84)",
+  "caption": "Coronary anomaly operations: ALCAPA reimplantation and Takeuchi tunnel, and unroofing of an intramural anomalous aortic origin, with the other options and pitfalls. Arrangement schematic drawn for these notes from the operation tables in its own section (TSRA ch. 111)."
+ },
+ {
+  "fig": "d45_paed_vitals",
+  "slug": "g13",
+  "h2": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
+  "caption": "Normal heart rate, systolic blood pressure and breathing rate by age, premature to over 12 years. Chart drawn for these notes from the table in its own section ( Congenital 13 ; TSRA ch. 119); heart rate and BP axes do not start at zero."
+ },
+ {
+  "fig": "d51_arch_variants",
+  "slug": "congfigs",
+  "h2": "Priya S et al. Congenital anomalies of the aortic arch. Cardiovasc Diagn Ther 2018;8(Suppl 1):S26-S44",
+  "caption": "Frequency of aortic arch branching variants with the source of each figure, bars from zero, and the arch hypoplasia thresholds ( Cardiac 6 , ACC/AHA 2022; Congenital 2 , Priya 2018, Weinberg 2006)."
+ },
+ {
+  "fig": "f81_shunt_pvr_bands",
+  "slug": "archcong",
+  "h2": "Guidelines",
+  "caption": "ASD closure by pulmonary vascular resistance in the European 2020 and American 2025 adult congenital guidelines. Drawn for these notes from ESC 2020 (ASD recommendation table) and the ACC/AHA 2025 recommendations already in this tab."
+ },
+ {
+  "fig": "d16_achd_late_problems",
+  "slug": "archcong",
+  "h2": "What the adult cardiac surgeon meets",
+  "caption": "Before any adult congenital reoperation, and the late problems that bring each repaired lesion back. Schematic drawn for these notes from its own section (TSRA ch. 113)."
+ },
+ {
+  "fig": "d6_norwood",
+  "slug": "archcong",
+  "h2": "Norwood procedure",
+  "caption": "Norwood stage I with a modified BT shunt against an RV-PA (Sano) conduit, with the pooled comparison and SVR trial result. Arrangement schematic drawn for these notes from Table 2 in its own section (Yuan 2009), the shunt table (TSRA ch. 89), TSRA ch. 106 and the 2025 ACC/AHA description of the Norwood."
+ },
+ {
+  "fig": "d57_ie_chd_substrates",
+  "slug": "archcong",
+  "h2": "Endocarditis in congenital patients",
+  "caption": "Endocarditis in congenital heart disease: the highest-risk substrates (prosthetic valve or conduit, residual shunt next to prosthetic material) and how to image a conduit. Schematic drawn for these notes from its own section and ESC 2023 section 12.7 in this tab; arrangement schematic."
+ },
+ {
+  "fig": "f81_shunt_pvr_bands",
+  "slug": "congenital",
+  "h2": "Simple lesions",
+  "caption": "ASD closure by pulmonary vascular resistance in the European 2020 and American 2025 adult congenital guidelines. Drawn for these notes from ESC 2020 (ASD recommendation table) and the ACC/AHA 2025 recommendations already in this tab."
+ },
+ {
+  "fig": "d45_coarct_criteria",
+  "slug": "k2",
+  "h2": "Coarctation repair thresholds",
+  "caption": "Coarctation: where the isthmus ratio diameters are measured, the criteria for a significant coarctation, when to intervene, and blood pressure and recoarctation figures. Arrangement schematic drawn for these notes from the table in its own section and Congenital 3 (ACC/AHA ACHD 2025; TSRA ch. 90, 96)."
+ },
+ {
+  "fig": "d18_ms_grading",
+  "slug": "k25",
+  "h2": "Valve: other commissurotomy scores and ESC/EACTS 2025",
+  "caption": "Mitral stenosis severity by valve area and half-time, the supporting measures, and the choice between percutaneous commissurotomy and surgery with the anatomical features that favour surgery. Drawn for these notes from the thresholds and intervention tables in its own section (2025 ESC/EACTS as quoted)."
+ },
+ {
+  "fig": "d46_avr_risk_groups",
+  "slug": "k25",
+  "h2": "Operative risk: EuroSCORE and STS",
+  "caption": "Isolated AVR mortality in the UK audit by EuroSCORE II group (0.7%, 2.5%, 9.4%), the STS-PROM bands after CABG, and the age and score rule for low-risk SAVR in 2025 against 2021. Chart drawn for these notes from the rows in its own section ( Cardiac 10 NACSA; Cardiac 5 ESC 2024 CCS; Cardiac 4 ESC/EACTS 2025)."
+ },
+ {
+  "fig": "d44_thymic_tnm",
+  "slug": "k26",
+  "h2": "Thymus",
+  "caption": "IASLC/ITMIG TNM categories for thymic tumours and the stage groups with their Masaoka-Koga equivalents. Drawn for these notes from the tables in its own section (ESMO 2015 Table 4)."
+ },
+ {
+  "fig": "f19_frailty",
+  "slug": "k26",
+  "h2": "Performance status, frailty and ASA",
+  "caption": "Frailty cut-offs ( Cardiac 10 ; EACTS/EAPC 2023, not checked against the paper)"
+ },
+ {
+  "fig": "d50_frame_stridor",
+  "slug": "em1",
+  "h2": "Acute stridor and the obstructed airway",
+  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section ( Thoracic 12 , 15 ; TSRA Review); the stent point and the lumen figures are from the FRCS Atlas draft, not checked."
+ },
+ {
+  "fig": "d60_rigid_work",
+  "slug": "em1",
+  "h2": "Inhaled foreign body",
+  "caption": "Rigid bronchoscopy at work: core-out, dilatation and foreign body removal, with what goes wrong. Drawn for these notes from Tandon 2020, TSRA ch. 3 and Bajaj 2021 (J Thorac Dis)"
+ },
+ {
+  "fig": "f1_ali_rates",
+  "slug": "em2",
+  "h2": "Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention",
+  "caption": "Lung injury needing ventilation, and its hospital mortality, by extent of resection. Drawn for these notes from Dulu et al., Chest 2006 (abstract)"
+ },
+ {
+  "fig": "d44_flail_segment",
+  "slug": "em2",
+  "h2": "Flail chest and rib fixation",
+  "caption": "Flail chest: the definition drawn, with mortality, associated injury and fixation timing. Arrangement schematic drawn for these notes from the table in its own section (TSRA ch. 115; EAST 2012)."
+ },
+ {
+  "fig": "d54_mhv_thrombosis",
+  "slug": "em3",
+  "h2": "17. Valve emergencies: prosthetic thrombosis, acute severe regurgitation, endocarditis with failure or block",
+  "caption": "Suspected left-sided mechanical valve thrombosis: imaging, then Heart Team for obstruction with acute heart failure, surgery for a large thrombus with embolism, and anticoagulation steps otherwise. Arrangement drawn for these notes from the text of Figure 20 and Recommendation Table 17 in its own section; not a copy of the published figure."
+ },
+ {
+  "fig": "d55_smoking_rr",
+  "slug": "t5",
+  "h2": "Small cell lung cancer (TSRA ch. 10)",
+  "caption": "Relative risk of lung cancer from smoking by histology, with second-hand smoke and smoking plus asbestos. Chart drawn for these notes from the TSRA ch. 4 risk-factor table in its own section (American figures)."
+ },
+ {
+  "fig": "d44_oes_cstage",
+  "slug": "t6",
+  "h2": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
+  "caption": "Clinical stage groups for squamous cell carcinoma and adenocarcinoma as T by N grids. Grid drawn for these notes from the stage table in its own section (AJCC 8 via TSRA ch. 31)."
+ },
+ {
+  "fig": "d55_smoking_rr",
+  "slug": "t14",
+  "h2": "COPD epidemiology and public health: UK and global burden, risk factors, case-finding, smoking and screening",
+  "caption": "Relative risk of lung cancer from smoking by histology, with second-hand smoke and smoking plus asbestos. Chart drawn for these notes from the TSRA ch. 4 risk-factor table in its own section (American figures)."
+ },
+ {
+  "fig": "ltx",
+  "slug": "t10",
+  "h2": "Lung transplantation",
+  "caption": "Complications after lung transplant by time (my drawing, from TSRA Review ch. 21)"
+ },
+ {
+  "fig": "f76_crt_pathway",
+  "slug": "t3",
+  "h2": "Locally advanced (stage III) NSCLC: staging, resectability and multimodality treatment (TSRA ch. 9, part 1)",
+  "caption": "The PACIFIC pathway for unresectable stage III NSCLC as taught (ST4 course slides, slide 287). Drawn for these notes; timing and duration checked against the PACIFIC section of this tab, and the PD-L1 restriction against NICE TA798 as recorded in Thoracic 6"
+ },
+ {
+  "fig": "d26_cm816",
+  "slug": "t4",
+  "h2": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
+  "caption": "CheckMate 816: event-free survival at 2 years, major pathological response, R0 resection, cancelled surgery and grade 3 to 4 surgical events by arm, and the exploratory subgroup hazard ratios for event-free survival. Chart drawn for these notes from the Forde et al. 2022 figures in its own section."
+ },
+ {
+  "fig": "d8_thymectomy_approaches",
+  "slug": "t5",
+  "h2": "Subxiphoid thymectomy: technique",
+  "caption": "Thymectomy approaches marked on the chest (transcervical, sternotomy, subxiphoid, VATS or robotic, hemi-clamshell) with the ESMO stage rule. Drawn for these notes from ESMO 2015 and TSRA ch. 42 as summarised in this tab; port positions are an arrangement schematic"
+ },
+ {
+  "fig": "f15_lvr_pathway",
+  "slug": "t14",
+  "h2": "Bronchoscopic lung volume reduction",
+  "caption": "The NICE route from pulmonary rehabilitation to the lung volume reduction MDT, with the bullectomy and transplant branches. Drawn for these notes from NICE NG115 recommendations 1.2.88 to 1.2.94, with the step 1 criteria as summarised by Buttery et al., BMJ Open 2020"
+ },
+ {
+  "fig": "f48_periop_os",
+  "slug": "t16",
+  "h2": "Perioperative immunotherapy",
+  "caption": "Hazard ratio for death in the perioperative chemo-immunotherapy trials. CheckMate 816 (5-year) and KEYNOTE-671 (Lancet 2024) are from figures already confirmed in these notes; RATIONALE-315, Neotorch, CheckMate 77T and AEGEAN are from the 2025 to 2026 reports cited above. Drawn for these notes."
+ },
+ {
+  "fig": "d43_sublobar_results",
+  "slug": "t16",
+  "h2": "Sublobar resection: points from the ST4 course (JCOG0802, CALGB 140503, JCOG0804)",
+  "caption": "JCOG0802 overall survival at 5 and 10 years, CALGB 140503 recurrence-free survival, and local or locoregional relapse in both, bars from zero. From the trial table on this page ( Thoracic 2 ; Thoracic 16 ; Altorki 2023)."
+ },
+ {
+  "fig": "d9_achalasia_hrm",
+  "slug": "t18",
+  "h2": "Viva case: achalasia and the other motility disorders (TSRA Clinical Scenarios ch. 24)",
+  "caption": "Achalasia subtypes I to III (Chicago classification) sketched as high-resolution manometry patterns: non-relaxing LES with aperistalsis, panoesophageal pressurisation, or spastic premature contractions. Arrangement schematic drawn for these notes from the subtype descriptions in TSRA Review ch. 35; POEM point from the FRCS Atlas additions in this tab"
+ },
+ {
+  "fig": "d17_periop_timeline",
+  "slug": "archlung",
+  "h2": "Perioperative systemic therapy",
+  "caption": "Where each perioperative regimen sits around the operation: CheckMate 816, KEYNOTE-671, AEGEAN and CheckMate 77T before (and after) surgery; IMpower010, PEARLS, ADAURA and ALINA after it. Drawn for these notes from the trial tables in this tab; not to scale."
+ },
+ {
+  "fig": "d8_thymectomy_extent",
+  "slug": "archlung",
+  "h2": "Myasthenia gravis and thymoma",
+  "caption": "The extent of a complete thymectomy (phrenic to phrenic, thyroid to diaphragm, both upper poles) and the sites of ectopic thymus. Schematic drawn for these notes from the operation described in its own section; arrangement schematic"
+ },
+ {
+  "fig": "d55_trauma_airway",
+  "slug": "thoracic",
+  "h2": "Thoracic trauma and airway emergencies",
+  "caption": "Thoracic trauma and airway emergencies: what to treat without waiting for CT, how to read drain output, the persistent leak and retained haemothorax, and the airway plan. Drawn for these notes from its own section."
+ },
+ {
+  "fig": "medmass",
+  "slug": "thoracic",
+  "h2": "Mediastinal disease and thymoma",
+  "caption": "Mediastinal compartments and their usual masses (my drawing, from TSRA Review ch. 43, Table 43-1)"
+ },
+ {
+  "fig": "d18_ms_grading",
+  "slug": "c1",
+  "h2": "ESC/EACTS 2025 valvular heart disease guidelines: mitral stenosis",
+  "caption": "Mitral stenosis severity by valve area and half-time, the supporting measures, and the choice between percutaneous commissurotomy and surgery with the anatomical features that favour surgery. Drawn for these notes from the thresholds and intervention tables in its own section (2025 ESC/EACTS as quoted)."
+ },
+ {
+  "fig": "d40_tr_triggers",
+  "slug": "c2",
+  "h2": "Tricuspid regurgitation: textbook account with American classes",
+  "caption": "Tricuspid regurgitation: intervention at left-sided surgery and for isolated severe TR, with class of recommendation, TRI-SCORE and the tenting limits for a ring. Schematic drawn for these notes from the table in its own section (ESC/EACTS 2025 Rec Table 9)."
+ },
+ {
+  "fig": "d40_pv_ladder",
+  "slug": "c3",
+  "h2": "Thresholds",
+  "caption": "Pulmonary stenosis and regurgitation grading ladder, and what the 2025 US guideline changed for PR after Fallot repair. Chart drawn for these notes from the tables in its own section (ACC/AHA ACHD 2025; ESC 2020)."
+ },
+ {
+  "fig": "f16_vsrr",
+  "slug": "c4",
+  "h2": "Aortic valve repair and valve-sparing root replacement",
+  "caption": "Valve-sparing root replacement: reimplantation against remodelling with external ring annuloplasty (drawn for these notes from the EACTS 2026 repair consensus, section 6)"
+ },
+ {
+  "fig": "d57_av_preg_classes",
+  "slug": "c6",
+  "h2": "ESC 2025 pregnancy guideline, as read through a 2026 commentary: what it adds for aortopathy",
+  "caption": "The valve and anticoagulation recommendations of the ESC 2025 pregnancy guideline that the 2026 commentary states, grouped as do, consider and do not, with ROPAC and delivery figures. Drawn for these notes from its own section."
+ },
+ {
+  "fig": "d41_concomitant",
+  "slug": "c6",
+  "h2": "What is new in 2024 for the aorta, part 1: aneurysm thresholds, surgery and follow-up (ESC PAAD guidelines)",
+  "caption": "Thresholds for replacing the aorta at another cardiac operation and for adding a hemiarch, with both guidelines' hemiarch figures. Chart drawn for these notes from the table in its own section ( Cardiac 6 ; Cardiac 4 ; ESC 2024; EACTS/STS 2024)."
+ },
+ {
+  "fig": "d49_ablation_classes",
+  "slug": "c7",
+  "h2": "STS 2023 guideline: the recommendation table",
+  "caption": "Class and level for concomitant and stand-alone surgical AF ablation in ESC/EACTS 2024, ESC/EACTS 2025, STS 2023 and ACC/AHA 2023 side by side; the ACC/AHA column is labelled not checked, as in the notes. Chart drawn for these notes from the table in its own section ( Cardiac 7 , Cardiac 10 )."
+ },
+ {
+  "fig": "maze",
+  "slug": "c7",
+  "h2": "Surgical treatment of atrial fibrillation",
+  "caption": "The Cox-Maze lesion sets in outline (my drawing, from TSRA Review ch. 84)"
+ },
+ {
+  "fig": "d25_modality_grid",
+  "slug": "c9",
+  "h2": "EACTS/STS 2024 aortic guideline: diagnostic work-up and aortic imaging",
+  "caption": "Performance of CT, MRI, TTE, TOE and abdominal ultrasound for aortic imaging on eight measures, shaded by grade. Drawn for these notes from Table 5 of the ACC/AHA 2022 aortic guideline as given in its own section."
+ },
+ {
+  "fig": "d11_add_rs",
+  "slug": "c9",
+  "h2": "American guideline (2022 ACC/AHA): diagnostic imaging in acute aortic syndrome",
+  "caption": "ADD-RS pathway for suspected acute aortic syndrome: one point per column, high risk straight to gated CT, low risk via X-ray, POCUS and D-dimer. Drawn for these notes from the text and Recommendation Table 44 in its own section (ESC 2024)."
+ },
+ {
+  "fig": "d14_av_tavi_savr",
+  "slug": "c10",
+  "h2": "TAVI and lifetime management: JAHA 2026 editorial",
+  "caption": "Heart Team factors favouring SAVR or TAVI, and lifetime management considerations. Drawn for these notes from the Figure 9 summary and text of the ESC/EACTS 2025 valvular heart disease guideline (Praz, Borger et al.) in its own section"
+ },
+ {
+  "fig": "d1_redo_cabg",
+  "slug": "c11",
+  "h2": "Myocardial protection with patent grafts",
+  "caption": "Redo coronary surgery: clamp a patent old LIMA during cardioplegia, leave a stenosed old vein graft alone beside the new arterial graft, new distals on native vessels, proximals onto a vein graft hood. Arrangement schematic drawn for these notes from this paragraph (TSRA ch. 50)"
+ },
+ {
+  "fig": "f47_surviv",
+  "slug": "c11",
+  "h2": "Viva case: failed mitral repair, re-repair or redo replacement (TSRA Clinical Scenarios ch. 44)",
+  "caption": "SURViV: death or disabling stroke and cardiac readmission at one year, redo surgical mitral replacement against transcatheter valve-in-valve. Drawn for these notes from the ACC.26 trial summary"
+ },
+ {
+  "fig": "f97_circuit_map",
+  "slug": "c14",
+  "h2": "Pump emergencies on bypass (6): clot in the circuit, cold agglutinins and haemolysis, with viva lines",
+  "caption": "Where each pump emergency arises on the circuit, from the venous cannula round to the aortic cannula, with the section of these notes that deals with it; arrangement schematic (drawn for these notes from TSRA ch. 49, the CPB guideline 2024 sections 4.1 and 12, Charrière 2007 and the sources named in parts 2 to 6)"
+ },
+ {
+  "fig": "d12_bicaval_biatrial",
+  "slug": "c15",
+  "h2": "Viva case: heart transplantation, from listing to late graft failure (TSRA Clinical Scenarios ch. 66)",
+  "caption": "Biatrial against bicaval implantation: recipient atrial cuffs and two sinus nodes against a left atrial cuff with separate caval anastomoses and an intact donor right atrium, with the bicaval suture order and the trade-offs. Arrangement schematic drawn for these notes from its own section, the bicaval steps in 'Heart transplantation' in this tab and TSRA ch. 74."
+ },
+ {
+  "fig": "f82_ng158_pe",
+  "slug": "c16",
+  "h2": "Acute pulmonary embolism",
+  "caption": "Suspected pulmonary embolism: the NICE NG158 pathway. Drawn for these notes from NICE NG158 recommendations 1.1.15 to 1.1.21."
+ },
+ {
+  "fig": "d62_pericardiocentesis_angle",
+  "slug": "c16",
+  "h2": "Pericardiocentesis: approaches, needle angle, confirmation and complications",
+  "caption": "Subxiphoid pericardiocentesis: the 15 to 30° angle to the skin, the aim at the left shoulder, and the two wrong paths (too steep into the peritoneum and liver, too medial into the right atrium). Arrangement schematic drawn for these notes from De Carlini and Maggiolini 2017 and the Mayo series abstract ( Cardiac 16 )."
+ },
+ {
+  "fig": "em3_reexplore",
+  "slug": "c17",
+  "h2": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): postoperative bleeding, re-exploration, VTE prophylaxis and HIT",
+  "caption": "Re-exploration thresholds by source, bars from zero. Drawn for these notes from TSRA ch. 118, the Cardiac 12 chapter, the TSRA Primer and the EACTS/EACTAIC patient blood management guideline 2024 ( Cardiac 13 , 17 ; k20)."
+ },
+ {
+  "fig": "em3_resternotomy",
+  "slug": "c17",
+  "h2": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
+  "caption": "Emergency resternotomy: the five-instrument set, the seven steps and the massage rules. Arrangement schematic drawn for these notes from the STS 2017 expert consensus (Dunning et al., Ann Thorac Surg 2017;103:1005), as held in Cardiac 17 ."
+ },
+ {
+  "fig": "d49_icd_esc2022",
+  "slug": "c18",
+  "h2": "ESC 2022 ventricular arrhythmias and sudden cardiac death: ICD indications and surgical points",
+  "caption": "ICD indications in ESC 2022 by LVEF cut-off, the post-MI timeline (48 h, 40 days, 6 to 12 weeks) and the other class I to III indications, with the older TSRA position noted. Chart drawn for these notes from the table in its own section ( Cardiac 18 ; ESC 2022, TSRA ch. 85)."
+ },
+ {
+  "fig": "f9_tavi_pacing",
+  "slug": "c20",
+  "h2": "Viva case: TAVI in a high-risk 88-year-old and the structural heart options (TSRA Clinical Scenarios ch. 69)",
+  "caption": "Conduction disturbance after TAVI and the ESC 2021 pacing recommendations (existing figure)."
+ },
+ {
+  "fig": "d49_laa_closure",
+  "slug": "archcardiac",
+  "h2": "Surgical treatment of atrial fibrillation",
+  "caption": "LAAOS III results (whole follow-up and after 30 days), trial size and NNT, and how to confirm closure on TOE (no flow, stump under 1 cm), with the techniques that perform poorly. Arrangement schematic of the appendage and chart drawn for these notes from its own section ( Cardiac 7 ; LAAOS III, NEJM 2021; STS 2023)."
+ },
+ {
+  "fig": "d40_ie_surgery",
+  "slug": "archcardiac",
+  "h2": "Endocarditis",
+  "caption": "Endocarditis: echo findings that trigger emergency or urgent surgery with their classes, and the vegetation size thresholds at 10, 20 and 30 mm. Schematic drawn for these notes from the tables in its own section (ESC 2023)."
+ },
+ {
+  "fig": "d40_as_ladder",
+  "slug": "archecho",
+  "h2": "Aortic stenosis",
+  "caption": "Aortic stenosis grading ladder: peak velocity, mean gradient, valve area, indexed area and dimensionless index for mild, moderate, severe and very severe, with the two definitions of moderate for concomitant AVR. Chart drawn for these notes from the table in its own section (ESC/EACTS 2025 thresholds sheet; TSRA ch. 48)."
+ },
+ {
+  "fig": "d40_ar_ladder",
+  "slug": "archecho",
+  "h2": "Aortic regurgitation",
+  "caption": "Aortic regurgitation grading ladder, with the three specific signs starred and the half-time disagreement (guideline <200 ms, TSRA <300 ms). Chart drawn for these notes from the table in its own section (ESC/EACTS 2025; BSE 2024; TSRA ch. 56)."
+ },
+ {
+  "fig": "d40_tr_triggers",
+  "slug": "archecho",
+  "h2": "Tricuspid and pulmonary valves",
+  "caption": "Tricuspid regurgitation: intervention at left-sided surgery and for isolated severe TR, with class of recommendation, TRI-SCORE and the tenting limits for a ring. Schematic drawn for these notes from the table in its own section (ESC/EACTS 2025 Rec Table 9)."
+ },
+ {
+  "fig": "f88_paced_modes",
+  "slug": "c13",
+  "h2": "Temporary pacing",
+  "caption": "Working atrial, ventricular and dual-chamber pacing as schematic strips. Original drawing made for these notes from the descriptions in Gillham 2023; not real tracings."
+ },
+ {
+  "fig": "f80_decompression_sites",
+  "slug": "c13",
+  "h2": "Ward call: respiratory distress",
+  "caption": "Needle decompression sites: the older anterior site and the lateral site now reported for adults. Drawn for these notes from the secondary reports of ATLS 10th edition named above, RCEMLearning 2023 and NICE NG39."
+ },
+ {
+  "fig": "d13_stopping_times",
+  "slug": "cardiac",
+  "h2": "Perioperative management and ERACS",
+  "caption": "Last dose of each antithrombotic before elective cardiac surgery, on a log time scale. Chart drawn for these notes from the 2024 EACTS/EACTAIC/EBCP patient blood management guideline and the 2024 EACTS perioperative medication guideline, as summarised in this tab"
+ },
+ {
+  "fig": "d40_ie_surgery",
+  "slug": "cardiac",
+  "h2": "Endocarditis: timing and operative strategy",
+  "caption": "Endocarditis: echo findings that trigger emergency or urgent surgery with their classes, and the vegetation size thresholds at 10, 20 and 30 mm. Schematic drawn for these notes from the tables in its own section (ESC 2023)."
+ },
+ {
+  "fig": "f8_sam_mechanism",
+  "slug": "g6",
+  "h2": "Left ventricular outflow obstruction, sinus of Valsalva, mitral",
+  "caption": "Systolic anterior motion of the anterior mitral leaflet: septal contact, outflow obstruction and the posteriorly directed leak. Drawn for these notes from AHA/ACC 2024 sections 3.1 and 3.3 and ESC 2023 Table 17"
+ },
+ {
+  "fig": "f17_lsvc",
+  "slug": "g6",
+  "h2": "Systemic venous anomalies",
+  "caption": "Left: a persistent left SVC running into an unroofed coronary sinus, so caval blood reaches the left atrium (Raghib syndrome). Right: bilateral bidirectional Glenn, each cava to its own pulmonary artery. My own schematic drawn for these notes from TSRA chs. 92 and 107; not to scale."
+ },
+ {
+  "fig": "d24_pa_band",
+  "slug": "g8",
+  "h2": "Viva case: PA band for multiple muscular VSDs, and the modified BT shunt (TSRA Clinical Scenarios ch. 78)",
+  "caption": "Band position at mid-trunk with the RPA at risk if it migrates distally, the Trusler starting circumferences, target haemodynamics, how the band is fixed and adjusted, and the contraindications. Arrangement schematic drawn for these notes from its own section (Agasthi and Graziano, StatPearls 2023)."
+ },
+ {
+  "fig": "d6_vsd_types",
+  "slug": "g9",
+  "h2": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
+  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
+ },
+ {
+  "fig": "d56_svasd_stent",
+  "slug": "g9",
+  "h2": "Sinus venosus ASD: repair with an intra-SVC baffle",
+  "caption": "Superior sinus venosus ASD: when the right upper pulmonary vein drains at the cavoatrial junction a covered SVC stent closes the defect and redirects the vein to the LA; higher drainage is not suited. Arrangement schematic drawn for these notes from its own section (ACC/AHA 2025 adult congenital guideline (Gurvitz et al., Circulation 2026), as read in this tab)."
+ },
+ {
+  "fig": "d5_ring_daa",
+  "slug": "g10",
+  "h2": "Aortic arch anomalies on cardiac MRI: vascular ring diagnosis and surgical planning",
+  "caption": "Double aortic arch in axial view: the right arch passes behind the oesophagus, the left arch in front of the trachea; divide the lesser arch at the descending aorta and the ligamentum. Arrangement schematic drawn for these notes from its own section (TSRA ch. 97) and the Priya 2018 section below."
+ },
+ {
+  "fig": "d5_tof_anatomy",
+  "slug": "g11",
+  "h2": "Tetralogy of Fallot, transposition and truncus arteriosus with RV-PA conduits (Mussa 2024)",
+  "caption": "Tetralogy of Fallot: the anterior and leftward malalignment of the conal septum gives the VSD, overriding aorta, multilevel RVOT obstruction and RV hypertrophy; the LAD from the RCA crosses the outflow. Schematic drawn for these notes from the anatomy in its own section (TSRA ch. 98)."
+ },
+ {
+  "fig": "d45_heart_lung_survival",
+  "slug": "g13",
+  "h2": "Heart transplantation in congenital heart disease: ISHLT guidance and paediatric risk factors",
+  "caption": "Median survival after heart and lung transplant (ISHLT registry 2019), and the PRA and cPRA bands for the sensitised heart candidate. Chart drawn for these notes from the table in its own section ( Cardiac 15 ; Thoracic 14 ; ISHLT 2024; ACC 2014; TSRA ch. 74)."
+ },
+ {
+  "fig": "d16_achd_late_problems",
+  "slug": "archcong",
+  "h2": "Programme lesions: timing and operation",
+  "caption": "Before any adult congenital reoperation, and the late problems that bring each repaired lesion back. Schematic drawn for these notes from its own section (TSRA ch. 113)."
+ },
+ {
+  "fig": "d16_achd_late_problems",
+  "slug": "congenital",
+  "h2": "Complex lesions",
+  "caption": "Before any adult congenital reoperation, and the late problems that bring each repaired lesion back. Schematic drawn for these notes from its own section (TSRA ch. 113)."
+ },
+ {
+  "fig": "hiatus",
+  "slug": "t13",
+  "h2": "Diaphragm tumours and reconstruction",
+  "caption": "Openings of the diaphragm (my chart, from TSRA Review ch. 1)"
+ },
+ {
+  "fig": "g23_vats_poor_lungs",
+  "slug": "t2",
+  "h2": "Best evidence topic: VATS in patients with limited lung function",
+  "caption": "VATS against thoracotomy when lung function is poor: complications and pneumonia (Oparka 2013 best evidence topic). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_sabr_fractions",
+  "slug": "t3",
+  "h2": "Single fraction or several",
+  "caption": "How many SABR fractions, by distance from the airway (trials in \"Single fraction or several\", Thoracic 3). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_sabr_vs_surgery",
+  "slug": "t3",
+  "h2": "MISSILE-NSCLC: SABR then surgery",
+  "caption": "Surgery and SABR for stage I lung cancer: what each gives and who gets which (Thoracic 3). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_sabr_vs_surgery",
+  "slug": "t3",
+  "h2": "SABR or surgery: the summary",
+  "caption": "Surgery and SABR for stage I lung cancer: what each gives and who gets which (Thoracic 3). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_nsclc_targets",
+  "slug": "t4",
+  "h2": "NICE pathways for advanced NSCLC",
+  "caption": "Advanced NSCLC: test for a driver first, then PD-L1 (NICE treatment pathways, February 2026; \"NICE pathways for advanced NSCLC\", Thoracic 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_nsclc_targets",
+  "slug": "t4",
+  "h2": "NICE lung cancer products: the full list",
+  "caption": "Advanced NSCLC: test for a driver first, then PD-L1 (NICE treatment pathways, February 2026; \"NICE pathways for advanced NSCLC\", Thoracic 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_nsclc_targets",
+  "slug": "t4",
+  "h2": "NHS England systemic therapy map (course pack, 18 November 2026)",
+  "caption": "Advanced NSCLC: test for a driver first, then PD-L1 (NICE treatment pathways, February 2026; \"NICE pathways for advanced NSCLC\", Thoracic 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_nsclc_targets",
+  "slug": "t4",
+  "h2": "NICE treatment pathways: systemic anticancer therapy for advanced NSCLC (November 2026)",
+  "caption": "Advanced NSCLC: test for a driver first, then PD-L1 (NICE treatment pathways, February 2026; \"NICE pathways for advanced NSCLC\", Thoracic 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_nsclc_targets",
+  "slug": "t4",
+  "h2": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
+  "caption": "Advanced NSCLC: test for a driver first, then PD-L1 (NICE treatment pathways, February 2026; \"NICE pathways for advanced NSCLC\", Thoracic 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_brain_mets",
+  "slug": "t4",
+  "h2": "Brain metastases in NSCLC: what the lung MDT needs",
+  "caption": "Brain metastases: one, several, or too many (NICE NG99, 2021). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_ectopic_acth",
+  "slug": "t5",
+  "h2": "Thoracic tumours that cause Cushing syndrome",
+  "caption": "Cushing syndrome from a chest tumour: the order of work and the three tumours (\"Thoracic tumours that cause Cushing syndrome\", Thoracic 5). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_carcinoid_iceberg",
+  "slug": "t5",
+  "h2": "ST4 course slides: typical carcinoid in the airway, resection or bronchoscopic treatment",
+  "caption": "Airway carcinoid: purely inside the lumen or an iceberg, typical against atypical, and which scan (Reuling 2018; TSRA Review ch. 14). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_paraneoplastic",
+  "slug": "t5",
+  "h2": "Paraneoplastic syndromes in thoracic cancer (TSRA ch. 11)",
+  "caption": "Paraneoplastic syndromes on a body map, with the tumour behind each (TSRA Review ch. 11). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_carcinoid_iceberg",
+  "slug": "t5",
+  "h2": "Pulmonary carcinoid and other primary endobronchial tumours (TSRA ch. 14)",
+  "caption": "Airway carcinoid: purely inside the lumen or an iceberg, typical against atypical, and which scan (Reuling 2018; TSRA Review ch. 14). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_lcsg",
+  "slug": "t9",
+  "h2": "Best evidence topics: limited resection against lobectomy, and VATS against open metastasectomy",
+  "caption": "Lung Cancer Study Group 1995: local recurrence after lobectomy and limited resection, then and now (De Zoysa 2012). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_trachea_disease",
+  "slug": "t12",
+  "h2": "Causes of tracheal stenosis",
+  "caption": "The narrow trachea: benign causes by level, and the two main cancers (\"Causes of tracheal stenosis\" and \"Tracheal tumours\", Thoracic 12). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_trachea_disease",
+  "slug": "t12",
+  "h2": "Tracheal tumours",
+  "caption": "The narrow trachea: benign causes by level, and the two main cancers (\"Causes of tracheal stenosis\" and \"Tracheal tumours\", Thoracic 12). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_ntm_surgery",
+  "slug": "t17",
+  "h2": "Tuberculosis and other mycobacteria",
+  "caption": "NTM lung disease: is it disease, which drugs, and where surgery fits (ATS/ERS/ESCMID/IDSA 2020; Thoracic 17). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_cavities",
+  "slug": "t17",
+  "h2": "Lung abscess and fungal disease",
+  "caption": "Lung abscess, aspergilloma, invasive mould and mucormycosis: what each looks like and needs (\"Lung abscess and fungal disease\", Thoracic 17). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_cavities",
+  "slug": "t17",
+  "h2": "Viva case: lung abscess, aspergilloma, mucormycosis and MDR-TB (TSRA Clinical Scenarios ch. 11)",
+  "caption": "Lung abscess, aspergilloma, invasive mould and mucormycosis: what each looks like and needs (\"Lung abscess and fungal disease\", Thoracic 17). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_oesophagus",
+  "slug": "t18",
+  "h2": "Oesophageal anatomy and physiology (TSRA ch. 30)",
+  "caption": "The oesophagus: three segments, three narrow points and their relations (TSRA Review ch. 30; course simplified, not to scale). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_oes_layers",
+  "slug": "t18",
+  "h2": "Other oesophageal tumours (TSRA ch. 32)",
+  "caption": "Oesophageal lumps by the layer they grow in, with GIST, small cell and leiomyosarcoma (TSRA Review ch. 32). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_oes_layers",
+  "slug": "t18",
+  "h2": "Viva case: oesophageal leiomyoma and other benign tumours (TSRA Clinical Scenarios ch. 23)",
+  "caption": "Oesophageal lumps by the layer they grow in, with GIST, small cell and leiomyosarcoma (TSRA Review ch. 32). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_ild_biopsy",
+  "slug": "t19",
+  "h2": "Interstitial lung disease (TSRA ch. 19)",
+  "caption": "Interstitial lung disease: who needs a surgical biopsy and who must not have one (TSRA Review ch. 19). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_sarcoid_treat",
+  "slug": "t19",
+  "h2": "Sarcoidosis: ERS 2021 treatment recommendations, and points from the ST4 course",
+  "caption": "Pulmonary and cardiac sarcoidosis: who is treated and in what order (ERS 2021). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_flowvolume",
+  "slug": "archlung",
+  "h2": "Flow-volume loops",
+  "caption": "Flow-volume loops: normal, fixed, variable in the neck and variable in the chest. Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_ectopic_acth",
+  "slug": "archlung",
+  "h2": "Thoracic tumours that cause Cushing syndrome",
+  "caption": "Cushing syndrome from a chest tumour: the order of work and the three tumours (\"Thoracic tumours that cause Cushing syndrome\", Thoracic 5). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_nsclc_targets",
+  "slug": "archlung",
+  "h2": "NICE lung cancer products: the full list",
+  "caption": "Advanced NSCLC: test for a driver first, then PD-L1 (NICE treatment pathways, February 2026; \"NICE pathways for advanced NSCLC\", Thoracic 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_mac",
+  "slug": "c1",
+  "h2": "Mitral annular calcification",
+  "caption": "Mitral annular calcification: the structures around the calcium, and three planning steps (\"Mitral annular calcification\", Cardiac 1). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tricuspid_repairs",
+  "slug": "c2",
+  "h2": "Evidence to quote",
+  "caption": "Tricuspid repairs from the right atrium: Kay, De Vega, ring and leaflet patch (Belluschi 2018; McCarthy 2011). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tricuspid_repairs",
+  "slug": "c2",
+  "h2": "Surgical techniques for tricuspid valve disease (Belluschi, Front Cardiovasc Med 2018)",
+  "caption": "Tricuspid repairs from the right atrium: Kay, De Vega, ring and leaflet patch (Belluschi 2018; McCarthy 2011). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tricuspid_repairs",
+  "slug": "c2",
+  "h2": "Tricuspid valve repair for functional TR: ring annuloplasty step by step (McCarthy, Oper Tech 2011)",
+  "caption": "Tricuspid repairs from the right atrium: Kay, De Vega, ring and leaflet patch (Belluschi 2018; McCarthy 2011). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tricuspid_repairs",
+  "slug": "cardiac",
+  "h2": "Tricuspid valve surgery",
+  "caption": "Tricuspid repairs from the right atrium: Kay, De Vega, ring and leaflet patch (Belluschi 2018; McCarthy 2011). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_ct_edges",
+  "slug": "c9",
+  "h2": "CT measurement convention",
+  "caption": "Outer-edge and inner-edge aortic measurements are not interchangeable (\"CT measurement convention\", Cardiac 9). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_pericardium_close",
+  "slug": "c16",
+  "h2": "Pericardial closure, prosthetic patches and congenital pericardial disease",
+  "caption": "Closing the pericardium: when it is essential, and the case for and against (TSRA Review ch. 12 and 13; reviews of 2012 and 2019). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_pericardium_close",
+  "slug": "c16",
+  "h2": "Pericardial substitutes and closure after cardiac surgery",
+  "caption": "Closing the pericardium: when it is essential, and the case for and against (TSRA Review ch. 12 and 13; reviews of 2012 and 2019). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_no_pericardium",
+  "slug": "g2",
+  "h2": "Congenital absence of the pericardium",
+  "caption": "Congenital absence of the pericardium: complete against partial (Cipriani 2020, ACC). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tah_anticoag",
+  "slug": "c17",
+  "h2": "ISHLT 2023 MCS guideline: early management after TAH and BiVAD implantation (Task Force 8 part 2)",
+  "caption": "Blood thinning after a total artificial heart or two VADs, by time (ISHLT 2023, Task Force 8). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_hf_pillars",
+  "slug": "c18",
+  "h2": "ESC 2026 heart failure guideline (full text), part 2a: drug therapy in brief (classes and levels)",
+  "caption": "Heart failure drugs with classes (ESC 2026, Recommendation Table 5). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_hf_pillars",
+  "slug": "c18",
+  "h2": "ESC 2026 heart failure guideline: what could be confirmed",
+  "caption": "Heart failure drugs with classes (ESC 2026, Recommendation Table 5). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_bypass_bleeding",
+  "slug": "c19",
+  "h2": "Haemostasis on bypass: why patients bleed",
+  "caption": "Why patients bleed after bypass (TSRA Review ch. 49; EACTS/EACTAIC/EBCP 2024). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_avr_sutures",
+  "slug": "c12",
+  "h2": "Aortic valve",
+  "caption": "Aortic valve sutures: non-everting against everting mattress (Cardiac 12; sketch of the general technique). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tracheostomy",
+  "slug": "c13",
+  "h2": "Tracheostomy",
+  "caption": "Tracheostomy: the level, timing, fire, early loss and the big bleed (TSRA Primer; \"Tracheostomy\", Cardiac 13). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_tachycardia",
+  "slug": "c13",
+  "h2": "Ward call: tachycardia",
+  "caption": "A fast pulse on the ward: three groups of cause (TSRA Primer; Cardiac 13). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_neonatal_heart",
+  "slug": "g5",
+  "h2": "Neonatal physiology",
+  "caption": "The newborn heart: few fibres, outside calcium, and output set by rate (\"Neonatal physiology\", Congenital 5; TSRA Review ch. 88). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_child_bypass",
+  "slug": "g6",
+  "h2": "Bypass in children, immature myocardium and support",
+  "caption": "Bypass in a baby: prime, duct, flow, cooling and what follows (Congenital 6, from memory where that page says so). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_duct_lesions",
+  "slug": "g8",
+  "h2": "Duct-dependent circulations: lesion table (supplied image)",
+  "caption": "Duct-dependent lung flow against duct-dependent body flow, and the lesions in each group (Congenital 8). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_duct_lesions",
+  "slug": "g8",
+  "h2": "FRCS Atlas teaching notes: duct dependence, shunts and pulmonary artery banding",
+  "caption": "Duct-dependent lung flow against duct-dependent body flow, and the lesions in each group (Congenital 8). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_fontan_criteria",
+  "slug": "g8",
+  "h2": "Shunt antiplatelet therapy and cavopulmonary criteria: gaps filled from the Atlas audit",
+  "caption": "What Glenn and Fontan need, and CLARINET after a systemic shunt (Congenital 8). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_root_evidence",
+  "slug": "archcong",
+  "h2": "Root enlargement and the Ross: evidence notes",
+  "caption": "Root enlargement: valve sizes gained by technique, and the evidence for and against (J Clin Med 2026;15:9850; Cardiac 4). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_cotton",
+  "slug": "k26",
+  "h2": "Airway",
+  "caption": "Myer-Cotton grades of subglottic stenosis (1994). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_gcs",
+  "slug": "k26",
+  "h2": "ICU: consciousness, sedation and delirium",
+  "caption": "Glasgow Coma Scale and severity bands (Teasdale and Jennett 1974, from the MSD Manual). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_childpugh",
+  "slug": "k26",
+  "h2": "Liver and COPD",
+  "caption": "Child-Pugh class and mortality after cardiac surgery, with the MELD cut-offs (Pétursson 2023; ISHLT 2023). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_laryngospasm",
+  "slug": "em1",
+  "h2": "Laryngospasm",
+  "caption": "Laryngospasm: open and closed cords, and the first four steps (Association of Anaesthetists QRH 3-6, 2018). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_anaphylaxis",
+  "slug": "em1",
+  "h2": "Anaphylaxis",
+  "caption": "Anaphylaxis: the first minutes on a timeline (Resuscitation Council UK 2021). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_vent_tof",
+  "slug": "em1",
+  "h2": "Tracheo-oesophageal fistula in the ventilated patient",
+  "caption": "Tracheo-oesophageal fistula on the ventilator: cuff below the hole, then wean, then repair (TSRA Review ch. 40). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_diaphragm_rupture",
+  "slug": "em2",
+  "h2": "Diaphragmatic rupture",
+  "caption": "Ruptured left diaphragm with the stomach in the chest, and the approach early and late (TSRA Review ch. 115). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_potassium",
+  "slug": "em3",
+  "h2": "18. Stroke, hyperkalaemia and heparin-induced thrombocytopenia in brief; trauma",
+  "caption": "High potassium and stroke after heart surgery: first moves (UK Kidney Association 2026; AHA 2020). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_pvr_2026",
+  "slug": "g6",
+  "h2": "Checked against the 2025 ACC/AHA adult congenital guideline",
+  "caption": "Pulmonary valve replacement after Fallot repair in the 2026 surgical guideline (Nelson 2026; Congenital 3). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "g23_fontan_criteria",
+  "slug": "congenital",
+  "h2": "Single ventricle pathway",
+  "caption": "What Glenn and Fontan need, and CLARINET after a systemic shunt (Congenital 8). Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "d57_ie_pwid_completion",
+  "slug": "c8",
+  "h2": "Infective endocarditis in people who inject drugs: American Heart Association 2022 statement",
+  "caption": "Completing 6 weeks of antibiotics in people who inject drugs: i.v., enhanced OPAT, oral or long-acting options, with addiction care. Our own layout of the steps of the AHA 2022 Figure 2 algorithm as given in this section (not a copy of the published figure)."
+ },
+ {
+  "fig": "d53_lvad_outpatient",
+  "slug": "c15",
+  "h2": "ISHLT 2023 MCS guidelines: Task Force 5, outpatient LVAD care part 1 (home, driving, flying, follow-up, imaging, quality of life)",
+  "caption": "Outpatient LVAD follow-up on a 36-month axis (exercise testing, quality of life, echo, sternal healing) with the driving and flying rules. Drawn for these notes from Task Force 5 in this section (ISHLT 2023 MCS guideline)."
+ },
+ {
+  "fig": "d53_lvad_gi_bleed",
+  "slug": "c15",
+  "h2": "ISHLT 2023 MCS guidelines: Task Force 4, inpatient care after LVAD part 2 (antithrombotics, driveline, education, device parameters, bleeding)",
+  "caption": "GI bleeding on a continuous-flow LVAD: how often, what to do with any bleed, how to find a first bleed, how to prevent recurrence, and what is not established or harmful. Pathway drawn for these notes from the bleeding table and text in this section (ISHLT 2023 MCS guideline, Task Force 4)."
+ },
+ {
+  "fig": "em3_mech_complications",
+  "slug": "c12",
+  "h2": "Heart emergencies",
+  "caption": "Three post-infarct ruptures on one ventricle, with the bridge for each. Arrangement schematic drawn for these notes from the ESC/EACTS 2026 consensus, TSRA ch. 51 and the EACTS/STS/AATS temporary MCS guideline 2025 ( Cardiac 5 )."
+ },
+ {
+  "fig": "d52_cord_territories",
+  "slug": "c6",
+  "h2": "EACTS/STS 2024 aortic guideline (2): reporting standards, quality, aortic teams and preoperative assessment",
+  "caption": "The four arterial territories that supply the spinal cord and what losing one or two means, with the circle of Willis numbers before arch work. Arrangement schematic drawn for these notes from the EACTS/STS 2024 preoperative assessment text in this section."
+ },
+ {
+  "fig": "d52_baai_grades",
+  "slug": "c6",
+  "h2": "American guideline (ACC/AHA 2022): blunt traumatic aortic injury and long-term management after acute aortic syndrome",
+  "caption": "Blunt abdominal aortic injury by Starnes grade, with the ACC/AHA 2022 management recommendations and reported outcomes. Drawn for these notes from this section (ACC/AHA 2022 section 7.7.2); schematic."
+ },
+ {
+  "fig": "d41_typeb_ct",
+  "slug": "c6",
+  "h2": "EACTS/STS 2024 aortic guideline (4): type B dissection, intramural haematoma, PAU and blunt aortic injury",
+  "caption": "Type B dissection: the high-risk CT features (ESC 2024, with the EACTS/STS additions) marked on a schematic aorta, and what they lead to. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6)."
+ },
+ {
+  "fig": "d41_typeb_ct",
+  "slug": "k2",
+  "h2": "Type B dissection, IMH and PAU",
+  "caption": "Type B dissection: the high-risk CT features (ESC 2024, with the EACTS/STS additions) marked on a schematic aorta, and what they lead to. Arrangement schematic drawn for these notes from the tables in this section (Cardiac 6)."
+ },
+ {
+  "fig": "d54_hf_restart",
+  "slug": "c10",
+  "h2": "EACTS 2024 perioperative medication guideline, part 5: RAAS inhibitors, MRA, SGLT2 inhibitors, beta-blockers, lipid-lowering drugs and steroids",
+  "caption": "Heart failure drugs after cardiac surgery: postoperative blood pressure target, the order of restarting ACE inhibitor or ARB, MRA, SGLT2 inhibitor and sacubitril/valsartan, and the Table 7 contraindications. Drawn for these notes from this section (EACTS 2024 perioperative medication guideline, part 5)."
+ },
+ {
+  "fig": "d56_pr_after_ps",
+  "slug": "g3",
+  "h2": "American guideline (ACC/AHA ACHD 2025), part 6: Ebstein anomaly, valvular pulmonary stenosis and pulmonary regurgitation after PS repair",
+  "caption": "Decision pathways for valvular pulmonary stenosis and for pulmonary regurgitation after PS treatment (guideline Figure 5), with the warning not to borrow tetralogy thresholds. Drawn for these notes from this section (ACC/AHA 2025 adult congenital guideline (Gurvitz et al., Circulation 2026), as read in this tab)."
+ },
+ {
+  "fig": "d42_cardioplegia_clock",
+  "slug": "k4",
+  "h2": "Cardioplegia",
+  "caption": "Chart: how long one dose lasts (cold redosing, del Nido, HTK; Atlas figures labelled unchecked) and time to arrest by antegrade and retrograde routes. Drawn for these notes from the tables in this section (Cardiac 14, 12)."
+ },
+ {
+  "fig": "g23_power",
+  "slug": "frcs",
+  "h2": "Statistics and trial appraisal 2: randomisation, blinding, analysis populations, power and effect measures (CONSORT 2025)",
+  "caption": "Type I and type II error, power, and the two ways to analyse a trial. Original schematic drawn for these notes, 23 December 2026."
+ },
+ {
+  "fig": "ppo",
+  "slug": "t2",
+  "h2": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
+  "caption": "Risk pathway before lung resection, ACCP 2013 (TSRA ch. 2)"
+ },
+ {
+  "fig": "medmass",
+  "slug": "t5",
+  "h2": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
+  "caption": "Mediastinal compartments and their usual masses (my drawing, from TSRA Review ch. 43, Table 43-1)"
+ },
+ {
+  "fig": "s1_sulcus_pathway",
+  "slug": "t9",
+  "h2": "Superior sulcus tumours and chest wall invasion: additions from the FRCS Atlas HTML builds",
+  "caption": "Superior sulcus tumour: the chapter's sequence, its anatomical limits, and the incision by site. Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 2"
+ },
+ {
+  "fig": "d44_chyle_rates",
+  "slug": "t11",
+  "h2": "Pleura: additions from the FRCS Atlas HTML builds",
+  "caption": "Chylothorax incidence after oesophagectomy and lung surgery by source, and success of embolisation against ligation. Chart drawn for these notes from the table in its own section (TSRA ch. 25 and 31; Jeon 2021; FRCS Atlas draft, not checked)."
+ },
+ {
+  "fig": "d8_tracheal_releases",
+  "slug": "t12",
+  "h2": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
+  "caption": "The five release manoeuvres in order, placed on the airway, with the left main bronchus reimplantation beyond them. Schematic drawn for these notes from TSRA ch. 41; the U-shaped pericardial incision follows the FRCS Atlas draft in this tab (not checked). Arrangement schematic"
+ },
+ {
+  "fig": "f4_chest_wall_algorithm",
+  "slug": "t13",
+  "h2": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
+  "caption": "When to reconstruct the chest wall after resection, and with what. Drawn for these notes from TSRA ch. 27"
+ },
+ {
+  "fig": "f3_pgd_grading",
+  "slug": "t14",
+  "h2": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
+  "caption": "Lung PGD grades and time points ( Thoracic 14 ; ISHLT 2016)"
+ },
+ {
+  "fig": "d44_flail_segment",
+  "slug": "t15",
+  "h2": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
+  "caption": "Flail chest: the definition drawn, with mortality, associated injury and fixation timing. Arrangement schematic drawn for these notes from the table in its own section (TSRA ch. 115; EAST 2012)."
+ },
+ {
+  "fig": "d49_cardiac_injury",
+  "slug": "t15",
+  "h2": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
+  "caption": "Cardiac injury: chamber order in penetrating wounds (Atlas shares unchecked), blunt valve injury order, FAST and blunt screening, and the repair by wound. Chart drawn for these notes from the table in its own section ( Thoracic 15 ; TSRA ch. 114)."
+ },
+ {
+  "fig": "d47_haemoptysis_numbers",
+  "slug": "t17",
+  "h2": "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds",
+  "caption": "Massive haemoptysis thresholds, source of bleeding and emergency against planned surgical mortality. Chart drawn for these notes from its own section (TSRA ch. 22)."
+ },
+ {
+  "fig": "d44_oes_complications",
+  "slug": "t18",
+  "h2": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
+  "caption": "Complication rates after oesophagectomy. Chart drawn for these notes from the complication table in its own section (TSRA ch. 31; Thoracic 10 )."
+ },
+ {
+  "fig": "d17_cyst_wall",
+  "slug": "archlung",
+  "h2": "Questions from the session",
+  "caption": "Cyst against cavity and cancer in a cystic airspace, with wall thickness bands (4 mm or less about 95% benign, 5 to 15 mm indeterminate, over 15 mm about 95% malignant). Schematic drawn for these notes from its own section."
+ },
+ {
+  "fig": "mars2",
+  "slug": "thoracic",
+  "h2": "Handbook and guideline cross-check: thoracic",
+  "caption": "MARS 2: median survival with and without surgery (my chart, figures from Lim et al. 2024)"
+ },
+ {
+  "fig": "f13_staging_compare",
+  "slug": "thoracic",
+  "h2": "Course pack corrections, 18 November 2026",
+  "caption": "Mediastinal staging after negative endosonography: NICE NG122 (read 21 November 2026) against ERS/ESGE/ESTS 2026 (abstract-level points already confirmed in these notes). Drawn for these notes"
+ },
+ {
+  "fig": "d3_mv_tethering",
+  "slug": "c1",
+  "h2": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "caption": "Ventricular secondary MR: coaptation depth, tenting area, posterior leaflet angle and LV diameter that predict failure of a restrictive ring, and the CTSN result. Arrangement schematic drawn for these notes from the thresholds and trial tables in this tab"
+ },
+ {
+  "fig": "d40_tr_triggers",
+  "slug": "c2",
+  "h2": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
+  "caption": "Tricuspid regurgitation: intervention at left-sided surgery and for isolated severe TR, with class of recommendation, TRI-SCORE and the tenting limits for a ring. Schematic drawn for these notes from the table in its own section (ESC/EACTS 2025 Rec Table 9)."
+ },
+ {
+  "fig": "d11_htad_ladder",
+  "slug": "c6",
+  "h2": "Heritable thoracic aortic disease and pregnancy: additions from the FRCS Atlas HTML builds",
+  "caption": "Replacement thresholds for Marfan, Loeys-Dietz and non-syndromic HTAD genes, with the lower threshold when high-risk features are present. Chart drawn for these notes from the heritable disease table in its own section ( Cardiac 6 ; EACTS/STS 2024, ESC 2024, ACC/AHA 2022)."
+ },
+ {
+  "fig": "d2_malperfusion",
+  "slug": "c6",
+  "h2": "Acute type B dissection and malperfusion: additions from the FRCS Atlas HTML builds",
+  "caption": "Dynamic against static branch obstruction in dissection ( Cardiac 6 )."
+ },
+ {
+  "fig": "d19_bird_beak",
+  "slug": "c9",
+  "h2": "Aortic imaging after TEVAR and in graft infection: additions from the FRCS Atlas HTML builds",
+  "caption": "Bird-beak after TEVAR: the stent graft sits on the outer curve and leaves a gap on the inner curve that pressurises the sac (type Ia endoleak), with causes, fixes and what not to do, after the worked case. Schematic drawn for these notes from its own section (EACTS/STS 2024 point checked; FRCS Atlas points marked unchecked); arrangement schematic."
+ },
+ {
+  "fig": "d3_tviv_or_redo",
+  "slug": "c11",
+  "h2": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
+  "caption": "Failed aortic bioprosthesis: when to choose redo SAVR and when valve-in-valve. Drawn for these notes from its own section (TSRA ch. 57) and the ESC/EACTS 2025 and TSRA ch. 58 notes in Cardiac 20"
+ },
+ {
+  "fig": "d47_act_ladder",
+  "slug": "c14",
+  "h2": "Bypass and myocardial protection: additions from the FRCS Atlas HTML builds",
+  "caption": "ACT thresholds on one scale (130, 400, 480 s; 300 to 600 s target) with the heparin doses quoted on this page; the 300 to 400 IU/kg figure is from the FRCS Atlas draft, not checked. Drawn for these notes from its own section."
+ },
+ {
+  "fig": "d10_interdependence",
+  "slug": "c16",
+  "h2": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
+  "caption": "Ventricular interdependence: leftward septal shift with a dilated, pressure-loaded RV, respiratory discordance of RV and LV systolic pressures in constriction against concordance in restriction, and the RV ischaemia spiral. Schematic drawn for these notes from its own section and Cardiac 15 and 16 (FRCS Atlas drafts, not checked against a primary source; pulmonary embolism from Cardiac 16 )"
+ },
+ {
+  "fig": "f8_srt_pathway",
+  "slug": "c18",
+  "h2": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
+  "caption": "From symptoms to septal reduction, and when to choose myectomy or alcohol ablation, with class and level. Drawn for these notes from ESC 2023 Tables 19 and 20 and AHA/ACC 2024 sections 8.1.1 and 8.1.2"
+ },
+ {
+  "fig": "d41_av_repair_measures",
+  "slug": "cardiac",
+  "h2": "Handbook and guideline cross-check: cardiac",
+  "caption": "The five TOE measurements after aortic valve repair or valve-sparing root replacement, with target and against-repair values. Arrangement schematic drawn for these notes from the table in its own section ( Cardiac 4 ; EACTS 2026)."
+ },
+ {
+  "fig": "f81_shunt_pvr_bands",
+  "slug": "g3",
+  "h2": "Adult congenital heart disease: additions from the FRCS Atlas HTML builds",
+  "caption": "ASD closure by pulmonary vascular resistance in the European 2020 and American 2025 adult congenital guidelines. Drawn for these notes from ESC 2020 (ASD recommendation table) and the ACC/AHA 2025 recommendations already in this tab."
+ },
+ {
+  "fig": "d6_vsd_types",
+  "slug": "g9",
+  "h2": "Shunt lesions: additions from the FRCS Atlas HTML builds",
+  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
+ },
+ {
+  "fig": "d5_tof_rvot",
+  "slug": "g11",
+  "h2": "Right heart and conotruncal lesions: additions from the FRCS Atlas HTML builds",
+  "caption": "Transannular patch, monocusp, valve-sparing repair and RV-PA homograft compared, with the annulus Z-score rule. Schematic drawn for these notes from the table in its own section (TSRA ch. 98) and the Atlas addition below it."
+ },
+ {
+  "fig": "d1_coronary_tree",
+  "slug": "fc1",
+  "h2": "1. Access and technique",
+  "caption": "The coronary arteries from the front: left main between the pulmonary artery and appendage, LAD with septal perforators and diagonals, circumflex with obtuse marginals, RCA with conal, sinus node and acute marginal branches. Schematic drawn for these notes from its own section (TSRA ch. 45); not to scale",
+  "end": true
+ },
+ {
+  "fig": "d1_dominance",
+  "slug": "fc1",
+  "h2": "2. Coronary anatomy and dominance",
+  "caption": "Coronary dominance at the crux: in right dominance the RCA gives the AV nodal branch, PDA and posterolateral artery; in left dominance the circumflex gives the PDA and AV nodal branch. Schematic drawn for these notes from the anatomy in its own section (TSRA ch. 45)",
+  "end": true
+ },
+ {
+  "fig": "d58_visual_vs_ffr",
+  "slug": "fc1",
+  "h2": "3. Grading stenosis severity",
+  "caption": "Share of stenoses found significant on the pressure wire by visual severity (FAME, PRIME-FFR), angiographic cut-offs for the left main and small vessels, and what adding FFR or iFR changed. Drawn for these notes from the ESC 2024 chronic coronary syndromes guideline as given in its own section; the 71 to 90% bar is 100 minus the stated 20%.",
+  "end": true
+ },
+ {
+  "fig": "d45_stenosis_strip",
+  "slug": "fc1",
+  "h2": "4. Left main and proximal LAD",
+  "caption": "Angiographic stenosis scale with the ESC 2024 intermediate band for non-left-main and left main lesions and the TSRA significance lines, the physiology cut-offs (FFR, iFR, QFR, IMR) and event-risk bands. Chart drawn for these notes from the table in its own section ( Cardiac 5 ; ESC 2024 CCS; TSRA ch. 50, 52).",
+  "end": true
+ },
+ {
+  "fig": "k25_syntax",
+  "slug": "fc1",
+  "h2": "5. SYNTAX score",
+  "caption": "SYNTAX bands and PCI classes ( Cardiac 5 ; ESC 2024, ESC/EACTS 2018)",
+  "end": true
+ },
+ {
+  "fig": "ffr",
+  "slug": "fc1",
+  "h2": "9. iFR and other resting indices",
+  "caption": "Angiographic and pressure-wire thresholds for a significant coronary lesion (my chart, from TSRA Review ch. 52)",
+  "end": true
+ },
+ {
+  "fig": "ffr",
+  "slug": "fc1",
+  "h2": "11. Pressure-wire pitfalls",
+  "caption": "Angiographic and pressure-wire thresholds for a significant coronary lesion (my chart, from TSRA Review ch. 52)",
+  "end": true
+ },
+ {
+  "fig": "d23_fame3",
+  "slug": "fc1",
+  "h2": "13. Trials",
+  "caption": "FAME 3: one- and three-year outcomes of FFR-guided PCI against CABG in three-vessel disease. Chart drawn for these notes from the FAME 3 table in its own section (ESC 2024 chronic coronary syndromes guideline)",
+  "end": true
+ },
+ {
+  "fig": "f96_ratio",
+  "slug": "fc2",
+  "h2": "1. Anatomy, definitions and normal values",
+  "caption": "Normal echo root diameters by level and sex (ASE/EACVI 2015 Table 14 means, bars from zero), with the STJ ÷ annulus ratio calculated from them (1.12 men, 1.13 women) beside the EACTS 2026 normal STJ/VBR of 1.2 to 1.3 and its repair targets; the conflicting TSRA statement is noted. Drawn for these notes",
+  "end": true
+ },
+ {
+  "fig": "f96_measure",
+  "slug": "fc2",
+  "h2": "2. How and where to measure",
+  "caption": "Where the calipers go: echo parasternal long axis (annulus inner to inner at the hinge points in mid-systole; sinuses, STJ and ascending aorta leading edge to leading edge at end-diastole) against a gated double-oblique CT slice through the sinuses (sinus to sinus or commissure to opposite sinus; inner edge per ESC 2024, outer edge per EACTS/STS 2024). Drawn for these notes from ASE/EACVI 2015, ESC 2024 section 5.4, EACTS/STS 2024 and EACTS 2026 Table 2",
+  "end": true
+ },
+ {
+  "fig": "d41_indexed",
+  "slug": "fc2",
+  "h2": "3. Indexing to body size",
+  "caption": "Indexed aortic measures (ASI, AHI, area to height, z-score, ascending length) with their cut-offs. Chart drawn for these notes from its own section and the Turner rows ( Cardiac 6 ; ESC 2024; ACC/AHA 2022; EACTS/STS 2024).",
+  "end": true
+ },
+ {
+  "fig": "f96_thresholds",
+  "slug": "fc2",
+  "h2": "5. Elective thresholds: sporadic aneurysm (tricuspid and bicuspid)",
+  "caption": "Thresholds for replacing the root or ascending aorta by condition (sporadic tricuspid, bicuspid ascending and root phenotypes, tricuspid root phenotype, at aortic valve or other cardiac surgery, Marfan, Loeys-Dietz TGFBR1/2), each marked with its class. Drawn for these notes from EACTS/STS 2024 Tables 12 and 16, ESC 2024 Tables 38, 62, 66 and 68 and ESC/EACTS 2025 valve Table 3; axis starts at 38 mm",
+  "end": true
+ },
+ {
+  "fig": "d11_htad_ladder",
+  "slug": "fc2",
+  "h2": "8. Heritable thoracic aortic disease, Turner and vEDS",
+  "caption": "Replacement thresholds for Marfan, Loeys-Dietz and non-syndromic HTAD genes, with the lower threshold when high-risk features are present. Chart drawn for these notes from the heritable disease table in its own section ( Cardiac 6 ; EACTS/STS 2024, ESC 2024, ACC/AHA 2022).",
+  "end": true
+ },
+ {
+  "fig": "d41_concomitant",
+  "slug": "fc2",
+  "h2": "9. Concomitant replacement at other cardiac surgery",
+  "caption": "Thresholds for replacing the aorta at another cardiac operation and for adding a hemiarch, with both guidelines' hemiarch figures. Chart drawn for these notes from the table in its own section ( Cardiac 6 ; Cardiac 4 ; ESC 2024; EACTS/STS 2024).",
+  "end": true
+ },
+ {
+  "fig": "f16_vsrr",
+  "slug": "fc2",
+  "h2": "10. Choice of operation: root versus ascending, valve-sparing versus Bentall",
+  "caption": "Valve-sparing root replacement: reimplantation against remodelling with external ring annuloplasty (drawn for these notes from the EACTS 2026 repair consensus, section 6)",
+  "end": true
+ },
+ {
+  "fig": "d11_asc_ladder",
+  "slug": "fc2",
+  "h2": "11. Surveillance",
+  "caption": "Diameter ladder for root or ascending dilatation with a normal valve: surveillance and surgery by band and phenotype. Drawn for these notes from the Figure 24 table in its own section (ESC 2024).",
+  "end": true
+ },
+ {
+  "fig": "f81_prepreg_aorta",
+  "slug": "fc2",
+  "h2": "13. Women and pregnancy",
+  "caption": "Diameters at which aortic surgery before pregnancy is recommended (I C), should be considered (IIa C) or may be considered (IIb C), by condition. Drawn for these notes from the ESC 2025 pregnancy guideline, Recommendation Table 8.",
+  "end": true
+ },
+ {
+  "fig": "d52_phenotype_cases",
+  "slug": "fc2",
+  "h2": "14. Viva pitfalls",
+  "caption": "The two Atlas worked cases side by side: a 49 mm root phenotype (root replacement) against a 47 mm tubular aorta at bicuspid AVR (consider adding an ascending graft), with the measurement pitfall and the Atlas referral checklist. Schematic profiles drawn for these notes from its own section (FRCS Atlas teaching cases; ACC/AHA 2022 section 6.1.3.2 for the 2a recommendation).",
+  "end": true
+ },
+ {
+  "fig": "f71_pears_pathway",
+  "slug": "fc2",
+  "h2": "15. PEARS and the supported Ross",
+  "caption": "From scan to sleeve: manufacture and the operative sequence. Drawn for these notes from Treasure 2014 (Heart), Pepper 2020 (Br J Cardiol), El-Gamel and Austin (CTSNet 2022) and Kougioumtzoglou 2025 (JTCVS)",
+  "end": true
+ },
+ {
+  "fig": "d14_ie_root_extension",
+  "slug": "fc3",
+  "h2": "4. Perivalvular extension",
+  "caption": "Where aortic root infection spreads at the base of the heart: abscess in the intervalvular fibrosa, pseudoaneurysm, fistula, the conduction axis and posterior mitral abscess. Arrangement schematic drawn for these notes from sections 8.3 and 9.5 of the ESC 2023 endocarditis guideline (Delgado et al., Eur Heart J 2023), the 3D TOE section (Baltodano-Arellano 2024) and the TSRA section in this tab; not to scale",
+  "end": true
+ },
+ {
+  "fig": "d48_ie_veg_ruler",
+  "slug": "fc3",
+  "h2": "5. Embolism and vegetation size",
+  "caption": "Every vegetation size threshold on one ruler, 10 to 30 mm, each labelled with its source (ESC 2023, AHA 2022 and 2026, ESC 2015, Baltodano-Arellano 2024). Chart drawn for these notes from the table in its own section ( Cardiac 8 ); ruler schematic.",
+  "end": true
+ },
+ {
+  "fig": "d48_ie_stroke_timing",
+  "slug": "fc3",
+  "h2": "6. Neurological complications",
+  "caption": "Valve surgery after a neurological event: ESC 2023 against AHA 2026 by situation, coloured by operate, delay or case by case. Chart drawn for these notes from the table in its own section ( Cardiac 8 ); n/a as printed in the table.",
+  "end": true
+ },
+ {
+  "fig": "d48_ie_pve_tavi",
+  "slug": "fc3",
+  "h2": "7. Prosthetic valve endocarditis",
+  "caption": "Prosthetic, TAVI and transcatheter pulmonary valve endocarditis at a glance: share of all endocarditis, test sensitivity, mortality, surgery rates and incidence. Chart drawn for these notes from the table in its own section ( Cardiac 8 ; ESC 2023; AHA 2026).",
+  "end": true
+ },
+ {
+  "fig": "d48_ie_right_sided",
+  "slug": "fc3",
+  "h2": "8. Right-sided IE and people who inject drugs",
+  "caption": "Right-sided endocarditis: ESC 2023 surgical indications by class, the AHA 2026 list, the two positions on valvectomy, and technique. Chart drawn for these notes from the table in its own section ( Cardiac 8 ; ESC 2023; AHA 2022; AHA 2026).",
+  "end": true
+ },
+ {
+  "fig": "d14_ie_cied_path",
+  "slug": "fc3",
+  "h2": "9. Device infection",
+  "caption": "Device (CIED) endocarditis: work-up, who needs extraction, antibiotic duration after extraction and timing of reimplantation. Drawn for these notes from section 12.4, the Figure 13 summary and Recommendation Table 20 of the ESC 2023 endocarditis guideline (Delgado et al., Eur Heart J 2023) in its own section",
+  "end": true
+ },
+ {
+  "fig": "d48_ie_iscvid_vs_esc",
+  "slug": "fc3",
+  "h2": "10. Diagnosis: ESC 2023 and Duke-ISCVID",
+  "caption": "Duke-ISCVID 2023 against the 2023 ESC modified criteria, row by row, with sensitivity and specificity in enterococcal bacteraemia (79% v 74%; 55% v 69%). Chart drawn for these notes from the two tables in its own section ( Cardiac 8 ; ESC 2023; AHA 2026). Blank ESC cells mean the sheet gives no ESC line.",
+  "end": true
+ },
+ {
+  "fig": "d22_ie_case_presentation",
+  "slug": "fc3",
+  "h2": "11. Endocarditis Team",
+  "caption": "The order for presenting an endocarditis case at the team meeting, ending in a proposal that answers the three reasons to operate. Drawn for these notes from the case-presentation list and team membership in its own section (ST4 course notes) and the three indications stated in this tab",
+  "end": true
+ },
+ {
+  "fig": "d22_ie_coronary",
+  "slug": "fc3",
+  "h2": "12. Surgical principles",
+  "caption": "Coronary assessment before endocarditis surgery: emergency, coronary risk and the presence of an aortic vegetation decide between no imaging, coronary CTA and invasive angiography. Drawn for these notes from ESC 2023 section 10.1.1 and Recommendation Table 16 as given in its own section",
+  "end": true
+ },
+ {
+  "fig": "d48_ie_valve_culture",
+  "slug": "fc3",
+  "h2": "13. Antibiotics after surgery",
+  "caption": "Positive valve culture and the antibiotic clock: ESC 2023, the course notes, AHA 2026 and Sidik 2025 disagree. Drawn for these notes from the counting table in its own section ( Cardiac 8 ); bars are an arrangement schematic, not to scale.",
+  "end": true
+ },
+ {
+  "fig": "d57_ie_atlas_case",
+  "slug": "fc3",
+  "h2": "15. Viva pitfalls",
+  "caption": "The FRCS Atlas worked case as a decision path: indication, stroke, coronary assessment and operation, with what does and does not justify delay. Drawn for these notes from its own section (answers checked against ESC 2023).",
+  "end": true
+ },
+ {
+  "fig": "k25_wilkins",
+  "slug": "xc",
+  "h2": "Wilkins echo score",
+  "caption": "Wilkins score: grades by feature and the 8 cut-off (Wilkins 1988; ESC/EACTS 2025)"
+ },
+ {
+  "fig": "d23_triscore",
+  "slug": "xc",
+  "h2": "TRI-SCORE",
+  "caption": "TRI-SCORE points and predicted mortality ( Cardiac 2 ; Dreyfus 2022)"
+ },
+ {
+  "fig": "k25_syntax",
+  "slug": "xc",
+  "h2": "SYNTAX score",
+  "caption": "SYNTAX bands and PCI classes ( Cardiac 5 ; ESC 2024, ESC/EACTS 2018)"
+ },
+ {
+  "fig": "k25_cha2ds2va",
+  "slug": "xc",
+  "h2": "CHA2DS2-VA (ESC 2024)",
+  "caption": "CHA2DS2-VA points and thresholds ( Cardiac 7 ; ESC 2024, ESC 2026 HF Table 18)"
+ },
+ {
+  "fig": "f27_kdigo",
+  "slug": "xc",
+  "h2": "KDIGO AKI stage",
+  "caption": "KDIGO stages by creatinine and urine output ( Cardiac 17 ; ADQI 20)"
+ },
+ {
+  "fig": "k26_cardiac_risk",
+  "slug": "xt",
+  "h2": "RCRI (Lee revised cardiac risk index)",
+  "caption": "RCRI against ThRCRI: items, points and cardiac event rates by class. Drawn for these notes from Lee 1999 and Brunelli 2010 and 2011 (abstracts)"
+ },
+ {
+  "fig": "k26_cardiac_risk",
+  "slug": "xt",
+  "h2": "ThRCRI (thoracic revised cardiac risk index)",
+  "caption": "RCRI against ThRCRI: items, points and cardiac event rates by class. Drawn for these notes from Lee 1999 and Brunelli 2010 and 2011 (abstracts)"
+ },
+ {
+  "fig": "d44_rapid",
+  "slug": "xt",
+  "h2": "RAPID score",
+  "caption": "RAPID score grid and approximate deaths per 1000 at 3 and 12 months by risk band. Chart drawn for these notes from the tables in its own section (BTS 2023 table 18 and figure, approximate)."
+ },
+ {
+  "fig": "k26_lent",
+  "slug": "xt",
+  "h2": "LENT score",
+  "caption": "LENT points and survival by band. Drawn for these notes from Clive 2014"
+ },
+ {
+  "fig": "berlin",
+  "slug": "xi",
+  "h2": "P/F ratio (Berlin ARDS) and oxygenation index",
+  "caption": "ARDS: Berlin severity bands and the ventilation targets (my chart, from TSRA Review ch. 117)"
+ },
+ {
+  "fig": "d48_pe_scores",
+  "slug": "xi",
+  "h2": "sPESI (simplified PESI)",
+  "caption": "sPESI items and 30-day mortality, PESI class cut-offs, RV dysfunction thresholds and the definition of instability. Chart drawn for these notes from the definitions table in its own section ( Cardiac 16 ; ESC 2019)."
+ },
+ {
+  "fig": "f49_gdpr",
+  "slug": "frcs",
+  "h2": "Professional practice: leadership, research governance and confidentiality",
+  "caption": "The two keys for lawful use of health data under UK GDPR: an Article 6 basis plus an Article 9 condition. Drawn for these notes from ICO guidance (2026)."
+ },
+ {
+  "fig": "d43_smoking_timeline",
+  "slug": "frcs",
+  "h2": "Smoking cessation before surgery: NICE NG209 (secondary care points)",
+  "caption": "Smoking cessation statements from NICE NG122, NG209 and ERAS/ESTS 2019 in time order around surgery. From the smoking table on this page ( Thoracic 6 ; Thoracic 16 ; Thoracic 17 ; syllabus map)."
+ },
+ {
+  "fig": "d51_index_list",
+  "slug": "frcs",
+  "h2": "Curriculum structure part 1: pathway, phases, capabilities and supervision levels",
+  "caption": "The eight index procedures and their PBA targets: level 4a/b for all except isolated MVR (3a/b). Chart drawn for these notes from its own section (Syllabus map; JCST curriculum 2026, appendix 4)."
+ },
+ {
+  "fig": "d51_index_list",
+  "slug": "frcs",
+  "h2": "Curriculum structure part 2: assessment, ISB (FRCS) examination and certification requirements",
+  "caption": "The eight index procedures and their PBA targets: level 4a/b for all except isolated MVR (3a/b). Chart drawn for these notes from its own section (Syllabus map; JCST curriculum 2026, appendix 4)."
+ },
+ {
+  "fig": "f9_postop_pacing",
+  "slug": "frcs",
+  "h2": "Syllabus map part 5: transplantation, surgery for heart failure and congenital heart disease",
+  "caption": "Pacing decisions after cardiac surgery and heart transplantation, with ESC class and level. Drawn for these notes from the 2021 ESC pacing guideline, section 8.2 and its recommendation table"
+ },
+ {
+  "fig": "lethal",
+  "slug": "frcs",
+  "h2": "Syllabus map part 6: critical care and post-operative management, and cardiothoracic trauma",
+  "caption": "The immediately life-threatening chest injuries and the first action for each (my drawing; list from the ISCP syllabus, actions from TSRA Review ch. 114 and 115)"
+ },
+ {
+  "fig": "d46_who_checklist",
+  "slug": "frcs",
+  "h2": "Professional practice: outcomes, audit, patient safety, statistics, genomics and sustainability",
+  "caption": "WHO checklist results (deaths 1.5% to 0.8%, complications 11.0% to 7.0%) and the dates of the safety frameworks. Chart and timeline drawn for these notes from the rows in its own section (Syllabus map; Haynes 2009; NHS England; CPOC NatSSIPs 2)."
+ },
+ {
+  "fig": "d50_nine_conditions",
+  "slug": "frcs",
+  "h2": "What the syllabus itself says (read directly)",
+  "caption": "The nine critical conditions as a numbered grid, the four framework steps used for each on this page, and the evidence standard. Drawn for these notes from its own section (JCST curriculum 2026, appendices 3 and 9)."
+ },
+ {
+  "fig": "d26_cm816",
+  "slug": "t4",
+  "h2": "CheckMate 816 in depth",
+  "caption": "CheckMate 816 as first reported (Forde 2022): response, resection, surgery cancelled and event-free survival by subgroup. The later five-year survival is in the text of this section. Original drawing for these notes."
+ },
+ {
+  "fig": "f14_oesophagectomy_approaches",
+  "slug": "t10",
+  "h2": "Oesophagectomy: chest and neck stages",
+  "caption": "Ivor Lewis, McKeown and transhiatal: where the incisions and the join sit (TSRA Review ch. 31). Original drawing for these notes."
+ },
+ {
+  "fig": "em2_oes_leak",
+  "slug": "t10",
+  "h2": "Contrast swallow and care after oesophagectomy",
+  "caption": "After oesophagectomy: leak or dead conduit, and what each ECCG grade needs (Low 2015 via Dis Esophagus 2020). Original drawing for these notes."
+ },
+ {
+  "fig": "d44_manometry",
+  "slug": "t10",
+  "h2": "Oesophageal function tests",
+  "caption": "Manometry pressure thresholds on one scale, with the pH-study and DCI figures (TSRA ch. 34 and 35). Original drawing for these notes."
+ },
+ {
+  "fig": "d56_ebstein_reop",
+  "slug": "g4",
+  "h2": "Ebstein anomaly in older children and adults",
+  "caption": "Freedom from late reoperation after Ebstein repair, and why the electrophysiology study comes first (ESC 2020; ACC/AHA 2025). Original drawing for these notes."
+ },
+ {
+  "fig": "d52_ct_coverage",
+  "slug": "c9",
+  "h2": "American guideline (ACC/AHA 2022): aortic imaging in acute aortic syndromes, trauma, surveillance and other aortic conditions",
+  "caption": "What each CT phase covers in suspected acute aortic syndrome, and gating. Built from BSCI, ESC 2024 and others, not from this American guideline. Original drawing for these notes."
+ },
+ {
+  "fig": "s6_resternotomy_risk",
+  "slug": "c11",
+  "h2": "Before theatre",
+  "caption": "Planning for an aorta at risk at sternotomy, and the rescue if it tears (TSRA Clinical Scenarios ch. 56 and 57). Original drawing for these notes."
+ },
+ {
+  "fig": "d3_redo_mitral_routes",
+  "slug": "c11",
+  "h2": "Alternatives to full resternotomy",
+  "caption": "Routes for a redo mitral operation (TSRA ch. 62); incision levels are not given in the source. Original drawing for these notes."
+ },
+ {
+  "fig": "d41_ct_phases",
+  "slug": "cardiac",
+  "h2": "Cardiac CT interpretation",
+  "caption": "Which CT phase answers which question, and when in the heartbeat to scan (Cardiac 9; EACTS/STS 2024). Original drawing for these notes."
+ },
+ {
+  "fig": "d24_supravalvar_as",
+  "slug": "congenital",
+  "h2": "Congenital left ventricular outflow obstruction",
+  "caption": "Supravalvar aortic stenosis: McGoon, Doty and Brom patches (TSRA ch. 103). Original drawing for these notes."
+ },
+ {
+  "fig": "d16_segmental_analysis",
+  "slug": "congenital",
+  "h2": "Foundations of congenital cardiac surgery",
+  "caption": "Sequential segmental analysis in seven steps (London Deanery teaching 2024). Original drawing for these notes."
+ }
+]

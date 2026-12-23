@@ -108,12 +108,6 @@
   "caption": "Protamine:heparin ratio scale with the 2024 recommendation, the studied ratios, the superseded 1:1 rule and the LVAD range; reaction types and practical points. Drawn for these notes from this section (Cardiac 14, 15, 19, 13)."
  },
  {
-  "fig": "d42_cardioplegia_clock",
-  "slug": "k4",
-  "anchor": "Cardioplegia volumes in mL/kg and potassium concentrations are not in the notes.",
-  "caption": "Chart: how long one dose lasts (cold redosing, del Nido, HTK; Atlas figures labelled unchecked) and time to arrest by antegrade and retrograde routes. Drawn for these notes from the tables in this section (Cardiac 14, 12)."
- },
- {
   "fig": "d42_flow_pressure",
   "slug": "k4",
   "anchor": "50 to 80 mmHg, I A; vasopressors to exceed 80 not recommended, III B",

@@ -66,22 +66,10 @@
   "caption": "Echo findings of LVAD complications placed on the heart and device (aortic valve, RV, pericardium, outflow graft, LV size, inflow cannula), with the low-flow alarm pathway. Arrangement schematic drawn for these notes from Table 1 and the Figure 2 text in this section (ISHLT 2023 MCS guideline, Task Force 4); not to scale."
  },
  {
-  "fig": "d53_lvad_gi_bleed",
-  "slug": "c15",
-  "anchor": "No source found in 20% to 30%. Recurrence after a first event 30% to 40%.",
-  "caption": "GI bleeding on a continuous-flow LVAD: how often, what to do with any bleed, how to find a first bleed, how to prevent recurrence, and what is not established or harmful. Pathway drawn for these notes from the bleeding table and text in this section (ISHLT 2023 MCS guideline, Task Force 4)."
- },
- {
   "fig": "d53_tf4_changes",
   "slug": "c15",
   "anchor": "Urgent transfer to implanting centre",
   "caption": "Inpatient LVAD recommendations whose class moved between 2013 and 2023, as a dumbbell chart, with the reworded items below. Chart drawn for these notes from the Task Force 4 summary table in this section (ISHLT 2023 MCS guideline)."
- },
- {
-  "fig": "d53_lvad_outpatient",
-  "slug": "c15",
-  "anchor": "Basic criteria: stable sternum (usually 6 to 9 weeks)",
-  "caption": "Outpatient LVAD follow-up on a 36-month axis (exercise testing, quality of life, echo, sternal healing) with the driving and flying rules. Drawn for these notes from Task Force 5 in this section (ISHLT 2023 MCS guideline)."
  },
  {
   "fig": "d53_lvad_arrhythmia",

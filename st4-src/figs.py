@@ -668,5 +668,10 @@ try:
 except ImportError:
     pass
 
+try:
+    from figs_dec23 import *  # noqa: F401,F403  drawings of 23 December 2026
+except ImportError:
+    pass
+
 FIGS = {k: v for k, v in globals().items() if callable(v) and k not in
         ('svg', 'T', 'box', 'arrow', 'line', 'bars', 'tiles', 'E')}

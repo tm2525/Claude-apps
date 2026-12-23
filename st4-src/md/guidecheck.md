@@ -272,3 +272,20 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 - BTS nodule draft: algorithm flowcharts (Algorithms 1, 2, 4, 5) are figures whose values were not readable; the baseline no-follow-up size, the surveillance interval schedule for solid nodules and the Brock threshold are therefore unconfirmed.
 - ATLS 11 chest specifics (decompression site, haemothorax thresholds, drain size): not in any source that could be read.
 - Not separately searched (assumed unchanged, weak check): Fleischner site itself, DAS 2025, CHEST 2025 airway obstruction, ENETS 2025, ESTS/AATS VTE 2022, AATS 2017 empyema, UK SABR Consortium, PROSPECT VATS, BTS air travel 2022, NCCN versions, ISHLT list pages 2 to 6 (PGD and CLAD replacements).
+
+## Update check, 23 December 2026
+
+Searched again for guidelines published since the 15 December check, with the documents that were unreadable then.
+
+| Document | Status | Where in the notes |
+|---|---|---|
+| AATS/STS 2026 small aortic root and annulus (online 3 December 2026) | **New.** Abstract only; the 13 statements could not be read | Cardiac 4 |
+| STS/WSPCHS/ECHSA 2026 pulmonary valve replacement after Fallot repair | **Now read** (Part 1, adults, accepted manuscript). Parts 2 and 3 not read | Congenital 3 |
+| BTS pulmonary arteriovenous malformations 2017 | Still current; replacement commissioned for 2027 | Thoracic 19 |
+| ATS/ERS/ESCMID/IDSA non-tuberculous mycobacteria 2020 | Added (executive summary read) | Thoracic 17 |
+| AATS 2026 heparin-induced thrombocytopenia in cardiac surgery | Still not readable (the journal site refused) | Cheat sheets, heparin and protamine |
+| AATS 2026 primary chest wall malignancies | Still not readable | Thoracic 13 |
+| STS 2026 postoperative AF | Still read only through news reports | Cardiac 7 |
+| NICE cancer drug appraisals | A tracker listed 9 new appraisals on 18 December 2026, including amivantamab. Not opened; check before quoting a drug | Thoracic 4 |
+
+This was a targeted search, not a full repeat of the 15 December review.
