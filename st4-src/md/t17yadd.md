@@ -650,7 +650,7 @@ Question: in post-pneumonectomy empyema, does an open approach rather than minim
 
 Bottom line: treatment is usually staged and studies are hard to compare, but open approaches (open window, Clagett, thoracomyoplasty) had high success, short stays and few re-interventions despite being used in harder cases, and appear more effective than drainage or irrigation alone.
 
-Viva line: "The evidence is twelve retrospective series. Drainage and irrigation alone succeeded in about a third; open strategies (Clagett, open window, thoracomyoplasty) succeeded in 80 to 95%, and an early open window resolved months sooner than a delayed one."
+Viva line: "The evidence is twelve retrospective series. Drainage and irrigation alone succeeded in about a third; open strategies (Clagett, open window, thoracomyoplasty) succeeded in 80 to 95% (fenestration alone 77%), and an early open window resolved months sooner than a delayed one."
 
 ### Autologous blood pleurodesis for persistent air leak (BET, abstract only)
 

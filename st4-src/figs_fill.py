@@ -35504,7 +35504,7 @@ def d43_field_tests():
         b += line(X(v) - 1, y + 48, X(v) - 1, y + 56) + _d43_t(X(v) - 1, y + 70, lab, 'f-s f-n', 'middle') + _d43_t(X(v) - 1, y + 85, sub, 'f-s', 'middle')
     b += _d43_t(12, 166, ['Under 12 m carried about twice the complications, 13 times the mortality and 2.5 times the costs of over 22 m.',
                       '22 m predicts VO2max over 15 mL/kg/min; under 22 m, formal exercise testing is strongly advised (ERS/ESTS 2009).',
-                      'Course slides (as taught, attributed to ERS/ESTS 2025, archive slide unchecked): over 12 m allows surgery without CPET.'])
+                      'Published ERS/ESTS 2025: under 10 m needs CPET. The course slides taught 12 m.'])
     b += T(12, 232, 'Incremental shuttle walk and six-minute walk, distance', '', 'start')
     X2 = lambda v: 30 + v * 1.1
     y = 242
@@ -35557,8 +35557,8 @@ def d43_guideline_cutoffs():
              [10, 15], ['10 to 15: high risk;', 'under 10: do not resect'], ['stair climb or', '6-minute walk']),
             ('NICE NG122', 'global risk, segment count', [30], [('c', 50, 'under 30%: still offered')],
              [15], ['over 15: good function'], ['shuttle', 'over 400 m']),
-            ('ERS/ESTS 2025', 'DLCO-led tiers, as taught', [30, 40, 60], [('c', 14, 'very high'), ('c', 35, 'high'), ('c', 56, 'moderate'), ('c', 80, 'normal')],
-             [], ['VE/VCO2 slope added'], ['one field test', '(or BODE)'])]
+            ('ERS/ESTS 2025', 'published cut-offs', [40, 60], [('c', 20, 'high-risk marker'), ('c', 80, 'lower risk')],
+             [12, 15], ['under 12: high-risk marker;', '15 or more: lower risk'], ['stairs 10 m or', 'walk 400 m'])]
     for i, (name, sub, ca, capa, cb, capb, field) in enumerate(rows):
         y = 58 + i * 80
         b += T(12, y + 26, name, 'f-h', 'start') + _d43_t(12, y + 42, sub)
@@ -35582,7 +35582,7 @@ def d43_guideline_cutoffs():
     b += _d43_t(XA(0), y + 14, '0', 'f-s', 'middle') + _d43_t(XA(100), y + 14, '100%', 'f-s', 'middle')
     b += _d43_t(XB(0), y + 14, '0', 'f-s', 'middle') + _d43_t(XB(25), y + 14, '25', 'f-s', 'middle')
     b += _d43_t(12, y + 38, ['ERS/ESTS 2009 enters on preoperative FEV1 and DLCO of 80%, and also uses 75% and 35% of predicted peak VO2.',
-                         'ERS/ESTS 2025 (newest; replaces 2009): categories confirmed, exact cut-offs not checked against the 2025 document.',
+                         'ERS/ESTS 2025 (newest): peak VO2 15 and 12, slope 35 and 40, stairs 10 m; ppoDLCO under 40% is one relative factor.',
                          'Viva line: BTS 2010 is a tripartite risk assessment; ERS/ESTS is a physiological algorithm. Quote both.'])
     return svg(y + 80, b)
 
@@ -48563,7 +48563,7 @@ def d59_case01_card():
     steps = [('1  Stage', 'T1b N0 M0 NSCLC on the case summary (slide 15); the earlier notes had T2 N0 M0. '
               'The contralateral ground-glass nodule does not change the stage of the dominant tumour.', 'b0'),
              ('2  Operability: tripartite', 'PS 2. RLL lobectomy leaves 14 of 19 segments: ppoFEV1 51%, ppoDLCO 34%. '
-              'Under 40% is high risk (ERS/ESTS 2025), so CPET; still above the NICE 30% line.', 'b0'),
+              'Under 40% is one high-risk factor (ERS/ESTS 2025), so CPET; still above the NICE 30% line.', 'b0'),
              ('3  MDT decision', 'Surgical resection; SABR if he declines surgery. Keep the GGN under the BTS '
               'sub-solid pathway; it does not make him M1a.', 'ok')]
     below = _d59_d59_ppo([('After RLL lobectomy', 51, 34)])

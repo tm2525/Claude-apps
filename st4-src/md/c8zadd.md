@@ -1433,7 +1433,7 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 ### POET trial and partial oral therapy
 - 400 patients with left-sided IE (streptococci, E faecalis, staphylococci excluding MRSA). After initial IV therapy, randomised to continued IV or oral. 6-month composite (death, unplanned cardiac surgery, embolism, relapse of bacteraemia) was less frequent with oral therapy; non-inferiority met.
 - Limits: 80% of screened patients were ineligible; 26% had PVE; only 5 were PWID.
-- ESC 2023 (cited): oral switch from day 10 of IV therapy or 10 days after surgery, with negative cultures and TOE excluding severe regurgitation or prosthetic dysfunction, for any organism except highly difficult-to-treat ones.
+- ESC 2023 (cited): oral switch from day 10 of IV therapy or 10 days after surgery, with negative cultures and TOE excluding severe regurgitation or prosthetic dysfunction, for any organism except highly difficult-to-treat ones. (The ESC text itself says at least 10 days IV, or **at least 7 days after surgery**, IIa A; use 7. Checked 24 December 2026 against the ESC 2023 slide set, search extract.)
 - ENDO-ORAL (retrospective, propensity): no difference in treatment failure; 26% received amoxicillin monotherapy.
 - Writing group: POT is an option for selected stable patients after the acute phase, not second-line. Majority favoured two active agents as in POET; no consensus on dual vs monotherapy. Reasonable when a PICC is not feasible. Infectious diseases input essential.
 
@@ -1477,7 +1477,7 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 |---|---|---|
 | Penicillin-susceptible (MIC ≤0.12 mg/L) | Benzylpenicillin 24 million U/24 h (continuous or 4–6 doses) OR ceftriaxone 2 g daily | Dalbavancin or oritavancin; oral amoxicillin 1 g QDS + rifampicin, linezolid + rifampicin, or linezolid + moxifloxacin 400 mg daily |
 | Cannot take β-lactams | Vancomycin 30 mg/kg/24 h in 2 doses OR linezolid 600 mg 12-hourly | Oral linezolid + rifampicin, moxifloxacin + rifampicin, or moxifloxacin + clindamycin 600 mg TDS |
-| Penicillin-intermediate (MIC >0.25–2 mg/L; ceftriaxone MIC ≤0.5 mg/L) | Ceftriaxone 2 g daily alone (2015 added gentamicin) | — |
+| Penicillin-intermediate (MIC >0.25–2 mg/L; ceftriaxone MIC ≤0.5 mg/L) (MICs are read in doubling steps, 0.12, 0.25, 0.5, 1, 2, 4, so there is no real gap; whether 0.25 itself is included should be checked in the printed table) | Ceftriaxone 2 g daily alone (2015 added gentamicin) | — |
 | Penicillin-resistant (MIC ≥4 mg/L) | Ceftriaxone + gentamicin 3 mg/kg once daily for the first 2 weeks OR vancomycin | — |
 | Duration | Native 4 weeks; prosthetic 6 weeks | |
 
@@ -1779,7 +1779,7 @@ Added 20 November 2026 from Sidik AI et al. Surgical management of infective end
 |---|---|---|
 | Survival | 0.94 (0.73 to 1.21), 0.62 | Bio vs mech: 71.8 vs 73.2% at 1 y; 57.3 vs 56.8% at 3 y; 49.2 vs 49.3% at 5 y; 37.5 vs 34.0% at 10 y |
 | Reinfection | 0.95 (0.48 to 1.89), 0.89; I² 5% | Freedom bio vs mech: 97.0 vs 97.1% at 1 y; 91.4 vs 93.8% at 3 y; 88.3 vs 92.3% at 5 y; 79.0 vs 86.6% at 10 y |
-| Reoperation | 0.82 (0.34 to 1.98), 0.66 | 10-year reoperation bio 43.1% vs mech 24.4% |
+| Reoperation | 0.82 (0.34 to 1.98), 0.66 | 10-year reoperation bio 43.1% vs mech 24.4% (freedom from reoperation 56.9% vs 75.6%). **Do not give a direction for the HR:** the paper states mechanical is the reference, which would favour biological valves, yet its own curves show biological valves failing more. The difference is not significant (checked 24 December 2026 in the full text, Flynn 2019) |
 
 - Mechanical patients were younger (52.1 vs 59.2 years, P<0.001). The review gives differing denominators for sub-analyses (652 for reinfection, 3,884 for survival).
 - Reinfection risk is driven by patient factors (drug use, immunosuppression), not prosthesis type.
@@ -1797,7 +1797,7 @@ Added 20 November 2026 from Sidik AI et al. Surgical management of infective end
 | Valved conduits, Bioroots, sutureless | Extensive destruction, short operation needed, no homograft | Shorter cross-clamp | Higher reinfection than homograft; sutureless contraindicated in TAVR IE | Survival similar to homograft in non-complex cases | IIa, B |
 
 ### Commando procedure
-- Replacement or repair of aortic and mitral valves with reconstruction of the intervalvular fibrous body (aorto-mitral continuity), using bovine pericardium, Dacron or autologous pericardium; roof of LA or root reconstructed as needed. Introduced by David and colleagues in 1979.
+- Replacement or repair of aortic and mitral valves with reconstruction of the intervalvular fibrous body (aorto-mitral continuity), using bovine pericardium, Dacron or autologous pericardium; roof of LA or root reconstructed as needed. First described by **Manouguian** (root enlargement 1976; double valve replacement with a Dacron patch 1980); **David** published the Toronto technique in 1997. (Corrected 24 December 2026 from the reference list of an open review, Ann Cardiothorac Surg 2019, PMID 31832364; the line first read "David, 1979".)
 - One-year mortality 20 to 30%.
 - Forteza (1997 to 2013): 40 patients, 26 with IE. IE group: freedom from reoperation 84.6% at 5 y and 76.9% at 10 y; survival 57.7% and 50%. Late dehiscence needs surveillance.
 - David (1985 to 2020): 182 patients; operative mortality 13.2%; survival 51.1% at 10 y and 23.7% at 20 y.

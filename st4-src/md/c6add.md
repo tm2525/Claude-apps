@@ -140,7 +140,7 @@ Acute aortic syndromes are dissection, intramural haematoma and penetrating ulce
 |---|---|
 | Per hour, early | 1 to 3% |
 | 24 hours | Over 33% |
-| 48 hours | 50% |
+| 48 hours | 50% (older figure; IRAD 1996 to 2018 gives 23.7% on medical treatment, Harris 2022) |
 | 2 weeks | 75 to 90% |
 | With surgery | 30-day survival 80 to 90%; 10-year survival 30 to 60% |
 

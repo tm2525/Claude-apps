@@ -2240,7 +2240,8 @@ Added 15 December 2026 from: the sources of parts 1 to 6, plus Ma J, Wang H, Wan
 
 | Cannula | Size or flow | Source |
 |---|---|---|
-| Central aortic and two-stage or caval venous cannulae | No size given in any source read; chosen with the perfusionist from body surface area and target flow | Guideline; Sef |
+| Central aortic | 21 to 24 Fr arterial | TSRA Clinical Scenarios ch. 31 (on this page) |
+| Two-stage or caval venous cannulae | No size given in any source read; chosen with the perfusionist from body surface area and target flow | Guideline; Sef |
 | Pump flow | 2 to 2.5 L/min/m2; pump-to-cannula pressure gradient under 100 mmHg | TSRA ch. 49; operative cards tab |
 | Axillary, direct | 20 to 22 Fr straight | Schachner; Yilik (21 Fr) |
 | Axillary side graft | 8 mm (8 to 10 mm) Dacron; 21 to 24 Fr cannula tied in | Fong; Yilik; TSRA ch. 75 |

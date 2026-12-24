@@ -1,9 +1,9 @@
 [
  {
   "q": "What stair-climb threshold and lung function tiers do the course slides use compared with the older notes?",
-  "a": "- **Stair climb:** slides **12 m**; older ERS/ESTS and ACCP threshold was **22 m** (Thoracic day tab now uses 12 m)\n- **Tiers:** slides (2025 scheme): exercise test from **40–59%**, formal testing **<40%**; older notes 30–60% and <30%",
+  "a": "- **Stair climb:** slides **12 m**; older threshold **22 m**; published ERS/ESTS 2025 **10 m**\n- **Tiers:** ppo 60% and 40% in both slides and guideline; older notes 60% and 30%",
   "sec": "Where the slides and these notes differ",
-  "src": "Course slide deck 'From lung nodule to resection' (figures not independently checked)",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
   "tag": "number"
  },
  {
@@ -162,9 +162,9 @@
  },
  {
   "q": "What does the ERS/ESTS 2025 fitness guideline define as normal, moderate and high risk?",
-  "a": "- ppo TLCO **≥60%** normal; **40–59%** moderate; **<40%** high risk\n- Re-measure after induction therapy\n- One field test (6MWT, shuttle, stair climb or BODE)\n- **VE/VCO₂ slope** added to exercise algorithm\n- Frailty, nutrition, prehabilitation included\n- Exact VO₂ and stair-climb cut-offs not confirmed",
+  "a": "- ppo FEV1 and DLCO **both 60% or more**: lower risk; under 60%: exercise test\n- **ppoDLCO under 40%**: one *relative* high-risk factor\n- Field test: 400 m walk or **10 m** stairs\n- CPET: VO2 **15 / 12**; slope **35 / 40**\n- **High risk = 1 absolute or 2 relative factors**",
   "sec": "Guideline update",
-  "src": "ERS/ESTS 2025; categories confirmed, cut-offs not",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
   "tag": "guideline"
  },
  {

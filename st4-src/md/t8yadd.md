@@ -823,7 +823,7 @@ Lobectomy, sublobar resection or SABR in a man whose lung function makes lobecto
 - NICE NG122 (slide 197): lobectomy, open or thoracoscopic, is the treatment of choice (1.5.1); more extensive resection only to obtain clear margins (1.5.2); less than a lobe only where lobectomy is declined or contraindicated, when SABR or sublobar resection is offered (1.5.5). Checked against the NG122 summary in Thoracic 6.
 - Learning points (slide 214): sublobar resection may be acceptable in a patient not fit for lobectomy; SABR is also an option; and the open question, whether fit patients should have sublobar resections.
 - The faculty then took the room through JCOG0802 and CALGB 140503 (slides 199 to 213); what was new or different against these notes is in the Thoracic 16 section "Sublobar resection: points from the ST4 course".
-- Faculty conclusions (slide 212): JCOG0802 is large but does not reflect the UK population or UK practice (it relied on intraoperative frozen section of nodes); CALGB 140503 is more applicable to the UK; local recurrence was about twice as high after sublobar resection without a difference in survival; and the lung function gain was small (about 3%).
+- Faculty conclusions (slide 212): JCOG0802 is large but does not reflect the UK population or UK practice (it relied on intraoperative frozen section of nodes) [not a fair difference: CALGB 140503 also needed frozen-section-negative nodes before randomisation]; CALGB 140503 is more applicable to the UK; local recurrence was about twice as high after sublobar resection without a difference in survival; and the lung function gain was small (about 3%).
 
 ### Key learning points
 

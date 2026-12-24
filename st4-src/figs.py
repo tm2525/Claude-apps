@@ -669,6 +669,11 @@ except ImportError:
     pass
 
 try:
+    from figs_dec24 import *  # noqa: F401,F403  drawings of 24 December 2026
+except ImportError:
+    pass
+
+try:
     from figs_dec23 import *  # noqa: F401,F403  drawings of 23 December 2026
 except ImportError:
     pass

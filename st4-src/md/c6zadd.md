@@ -2595,7 +2595,7 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 | No arch intimal tear or significant arch aneurysm: hemi-arch over more extensive arch replacement | I | B |
 | Secondary intimal tear in the arch or proximal DTA: extended repair with stenting of proximal DTA (e.g. frozen elephant trunk) to reduce late distal complications | IIb | C |
 | Malperfusion (cerebral, mesenteric, lower limb or renal): immediate aortic surgery | I | B |
-| Cerebral malperfusion or non-haemorrhagic stroke: immediate aortic surgery to improve neurological outcome and reduce mortality | IIa | B |
+| Cerebral malperfusion or non-haemorrhagic stroke: immediate aortic surgery to improve neurological outcome and reduce mortality (not a conflict with the row above: malperfusion of any bed is I B; an established stroke is not a reason to refuse surgery, IIa B) | IIa | B |
 | Clinically significant mesenteric malperfusion: immediate invasive angiography to evaluate percutaneous malperfusion repair before or directly after aortic surgery, in expert centres | IIa | C |
 
 ### Type B dissection, IMH, PAU and traumatic injury
@@ -3186,7 +3186,10 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 | Beta-blocker contraindicated: non-dihydropyridine CCB | IIa | B |
 
 ### Type A dissection: case for surgery
-- Medical management only: about 50% mortality within 48 h, 1% to 2% per hour.
+- Medical management only: about 50% mortality within 48 h, 1% to 2% per hour. (This is the old teaching. The modern figure is the IRAD line below: 0.5% per hour, 23.7% at 48 h. Checked 24 December 2026 against the abstract of Harris, JAMA Cardiol 2022.)
+
+!fig g24_typea_48h | Type A dissection: death at 48 hours, old teaching against IRAD 1996 to 2018. Original chart drawn for these notes (Harris 2022, abstract)
+
 - Peri-operative mortality still 17% to 25%; neurological complications 18%.
 - IRAD (recent): medically managed 23.7% mortality (0.5% per hour) vs 4.4% (0.09% per hour) with surgery. Comparing before and after July 2007: no change in 48-h medical mortality; surgical mortality fell from 5.5% to 3.9%.
 - **GERAADA score should be considered** to estimate 30-day mortality in patients going to surgery.
@@ -3349,6 +3352,7 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 - First step for all: pain and BP control as for AAD.
 - Type A IMH: surgery, emergency or urgent depending on status. In selected high operative risk patients with uncomplicated type A IMH and no high-risk features, "wait and see" in a reference centre may be reasonable.
 - Type B IMH: medical treatment with close clinical and imaging monitoring. High-risk imaging features: MDT should consider endovascular repair. Complicated: consider TEVAR; open surgery if anatomy unfavourable.
+- **Size decides whether an intimal disruption matters:** over 3 mm (focal) is a high-risk feature, 3 mm or less is not.
 - Intimal disruption in 54% of type B IMH: about 28% are tiny (≤3 mm) and not linked to aortic events; 14% become focal intimal disruptions (FID, >3 mm) with prognostic weight. All ID needs close imaging follow-up. Acute FID has high rupture risk and should be treated early and invasively, especially large FID (≥10 mm length and ≥5 mm depth). Chronic FID usually dilates slowly and can be managed medically with close surveillance.
 
 **Recommendation Table 51: IMH**
@@ -3382,6 +3386,8 @@ Complicated IMH = recurrent pain, IMH expansion, peri-aortic haematoma or intima
 |---|---|---|
 | Acute or symptomatic PAU | Any of: haemodynamic instability; rupture, contained or impending rupture; refractory pain; aortic diameter ≥55 mm at the PAU; large pseudo-aneurysm; IMH or high-risk features | Endovascular treatment (I); if none, follow-up |
 | Chronic or asymptomatic PAU | Any of: PAU width or depth growth >5 mm/year; aortic diameter ≥55 mm; high-risk imaging features | Endovascular treatment (IIa); if none, OMT (I) |
+
+Class I and class IIb both apply: medical therapy is class I for **every** PAU (ESC 2024 Table 18, checked 24 December 2026 through a web extraction tool), while choosing surveillance and medical therapy **alone** for a small, isolated, symptom-free one is IIb.
 
 High-risk imaging features of PAU: maximum width ≥13–20 mm; maximum depth ≥10 mm; growth in width or depth >5 mm/year; associated saccular aneurysm; increasing pleural effusion.
 

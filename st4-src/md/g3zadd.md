@@ -726,7 +726,7 @@ Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA
 
 ### PDA: background
 - Connects descending aorta to main PA. **0.3% to 0.8% of term infants**; possibly commoner in females. Effect depends on size, shape and relative resistances; large shunts cause left heart dilatation and PAH.
-- PAH in this section defined as PVR ≥2 WU, mPAP ≥20 mm Hg, PCWP ≤15 mm Hg.
+- PAH in this section defined as PVR ≥2 WU, mPAP ≥20 mm Hg, PCWP ≤15 mm Hg. (The shunt section says over 20 and over 2. The document is not consistent; "over 20 and over 2" matches the usual ESC/ERS 2022 definition, from memory.)
 - **Check saturations in both hands and the feet**: right-to-left ductal shunt causes differential (lower-body) cyanosis.
 
 ### PDA recommendations
@@ -741,7 +741,7 @@ Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA
 | 6 | 2a | C-LD | Same with **PVR >2 but <5 WU**: closure reasonable |
 | 7 | 2b | C-EO | Same with **PVR 5 to 8 WU**: closure may be considered if PVR falls to <5 WU on PAH therapy |
 | 8 | 3: No Benefit | C-EO | **Asymptomatic, no LA or LV enlargement, no prior endarteritis: closure has no benefit** |
-| 9 | 3: Harm | C-LD | **Eisenmenger or PVR >10 WU: do not close** |
+| 9 | 3: Harm | C-LD | **Eisenmenger or PVR >10 WU: do not close** (the guideline gives no advice for a PVR between 8 and 10 WU: refer to an ACHD and pulmonary hypertension team) |
 
 ### PDA: supporting detail
 - Closure before significant LV dilatation may reduce post-closure LV dysfunction: CMR early (Qp:Qs, LV volumes, ductal anatomy); CT if CMR not feasible, especially to define ductus or arch before device closure.

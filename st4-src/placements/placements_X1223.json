@@ -9,13 +9,13 @@
   "fig": "k3_ppotiers",
   "slug": "t2",
   "h2": "From the slide deck: fitness, operation and after",
-  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides ( Thoracic 2 ; exact cut-offs not checked against the 2025 document, Thoracic 6 )"
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides ( Thoracic 2 ; 60% and 40% confirmed in the published 2025 guideline, where under 40% is one relative risk factor )"
  },
  {
   "fig": "k3_vo2",
   "slug": "t2",
   "h2": "Interactive course pack, 18 November 2026: exercise testing bands from the archive slide",
-  "caption": "Peak VO2 bands taught on the course slides ( Thoracic 2 ), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; not resolved against ERS/ESTS 2025)"
+  "caption": "Peak VO2 bands taught on the course slides ( Thoracic 2 ), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; the published ERS/ESTS 2025 guideline uses 12 and 15)"
  },
  {
   "fig": "d43_sublobar_results",
@@ -501,7 +501,7 @@
   "fig": "k3_ppotiers",
   "slug": "archlung",
   "h2": "From the slide deck: fitness, operation and after",
-  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides ( Thoracic 2 ; exact cut-offs not checked against the 2025 document, Thoracic 6 )"
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides ( Thoracic 2 ; 60% and 40% confirmed in the published 2025 guideline, where under 40% is one relative risk factor )"
  },
  {
   "fig": "f13_staging_compare",
@@ -1041,7 +1041,7 @@
   "fig": "d25_pvr_fallot",
   "slug": "g3",
   "h2": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
-  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the four indications with class and level, the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in its own section (Gurvitz et al., Circulation 2026)."
+  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the indications with class and level (the table lists a fifth: pulmonary regurgitation with ventricular arrhythmia, 2b), the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in its own section (Gurvitz et al., Circulation 2026)."
  },
  {
   "fig": "d5_coarct_repair",

@@ -1814,7 +1814,7 @@ Added 20 November 2026 from Saeed D, Feldman D, El Banayosy A, et al. The 2023 I
 - The 2023 table lists items 4 and 5 as continuing; in 2013 these were beta-blockers for hypertension or rate control (I, C) and MRA to limit potassium replacement when renal function is adequate (I, C). The 2013 statement that ACEI/ARB reduce GI bleeding and mortality in LVAD patients (I, B) is not separately re-listed.
 
 ### Late right heart failure (new or modified)
-- **Definition (I, C, new):** late RV dysfunction = onset **>30 days** after LVAD. Delayed form 14 days to <6 months; late form printed as "(6 months)" (the relational symbol is absent in the source). Requires symptoms and signs plus mechanical RV support or restarting inotropes, vasopressors or IV diuretics.
+- **Definition (I, C, new):** late RV dysfunction = onset **>30 days** after LVAD. Delayed form 14 days to <6 months; late form printed as "(6 months)" (the relational symbol is absent in the source). (The windows overlap between 14 and 30 days. For a viva use the 2020 MCS-ARC split: early is within 30 days, late is after 30 days. Checked 24 December 2026 in PMC10942886, search extract.) Requires symptoms and signs plus mechanical RV support or restarting inotropes, vasopressors or IV diuretics.
 - RV failure lowers pump flow and pulsatility; investigate with device interrogation, echo and/or RHC (I, C, modified).
 - Admit for optimisation, possibly inotropes (IIa, C, modified).
 

@@ -407,14 +407,14 @@
  },
  {
   "q": "What low-technology exercise test thresholds indicate increased risk?",
-  "a": "- Stair climb **<12 m** (3–4 storeys)\n- Incremental shuttle walk **<400 m**\n- Six-minute walk **<400 m**\n- Satisfactory low-tech test allows surgery without CPET",
+  "a": "- Stair climb **<12 m** (3–4 storeys)\n- Incremental shuttle walk **<400 m**\n- Six-minute walk **<400 m**\n- Satisfactory low-tech test allows surgery without CPET\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "From the slide deck: fitness, operation and after",
   "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
   "tag": "number"
  },
  {
   "q": "How is VO2 max used to guide lung resection?",
-  "a": "- **>20 mL/kg/min**: low, any resection incl pneumonectomy\n- **15–20**: lobectomy generally appropriate\n- **10–15**: intermediate, sublobar preferred\n- **<10**: high, SABR or ablation\n- VE/VCO2 slope **>35** caution; **>41–42** high (2024 three-tier model)",
+  "a": "- **>20 mL/kg/min**: low, any resection incl pneumonectomy\n- **15–20**: lobectomy generally appropriate\n- **10–15**: intermediate, sublobar preferred\n- **<10**: high, SABR or ablation\n- VE/VCO2 slope **>35** caution; **>41–42** high (2024 three-tier model)\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "From the slide deck: fitness, operation and after",
   "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
   "tag": "number"
@@ -456,9 +456,9 @@
  },
  {
   "q": "Where did the slide deck and the notes differ on stair climb and function tiers, and how was it resolved?",
-  "a": "- Stair climb: slides **12 m**; notes had **22 m** (older ERS/ESTS and ACCP): now **12 m**\n- Function tiers: slides exercise test from **40–59%**, formal <40%; notes had 30–60%/<30%: now follow the **2025 scheme**",
+  "a": "- Stair climb: slides **12 m**, notes 22 m; **published ERS/ESTS 2025: 10 m**\n- Function tiers: 60% and 40% (slides and guideline agree); older notes 60% and 30%",
   "sec": "Where the slides and these notes differ",
-  "src": "Archive lung notes, slides v notes comparison",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
   "tag": "number"
  },
  {
@@ -498,9 +498,9 @@
  },
  {
   "q": "What does the ERS/ESTS 2025 fitness guideline add?",
-  "a": "- ppoTLCO **≥60%, 40–59%, <40%** = normal, moderate, high risk\n- **Re-measure after induction therapy**\n- One field test (6MWT, shuttle, stair climb or BODE)\n- **VE/VCO2 slope** in exercise algorithm\n- Frailty, nutrition, prehabilitation included",
+  "a": "- ppo FEV1 and DLCO **both 60% or more**: lower risk; under 60%: exercise test\n- **ppoDLCO under 40%**: one *relative* high-risk factor\n- Field test: 400 m walk or **10 m** stairs\n- CPET: VO2 **15 / 12**; slope **35 / 40**\n- **High risk = 1 absolute or 2 relative factors**",
   "sec": "Guideline update",
-  "src": "ERS/ESTS 2025 (categories confirmed; exact cut-offs not)",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
   "tag": "guideline"
  },
  {

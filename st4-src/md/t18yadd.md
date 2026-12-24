@@ -474,7 +474,7 @@ Added 18 December 2026. Tests the diagnosis of achalasia (and the cancer trap), 
 - Check completeness and mucosa with the scope before the wrap.
 
 **Where the notes differ.**
-- Resting LES in achalasia: chapter "elevated (10 to 15 mmHg)"; "Oesophageal motility disorders (TSRA ch. 35)" gives over 15 mmHg.
+- Resting LES in achalasia: chapter "elevated (10 to 15 mmHg)", **which is not elevated**: the normal range is 10 to 45 mmHg (manometry reference table, PMC1774230). Diagnose achalasia on failed relaxation (integrated relaxation pressure over 15 mmHg) with no peristalsis, not on resting pressure (settled 24 December 2026); "Oesophageal motility disorders (TSRA ch. 35)" gives over 15 mmHg.
 - Myotomy length: chapter 4 to 5 cm oesophageal, 2 to 3 cm gastric; ch. 35 in the notes 5 to 6 cm and 3 cm.
 - Hypertensive LES: chapter over 40 mmHg; notes over 45 mmHg. Spasm: chapter simultaneous in 20 to 90%; notes 20% or more.
 - Pneumatic dilation: chapter "rarely effective long term"; notes over 50% success, durable if relief lasts beyond 3 months.

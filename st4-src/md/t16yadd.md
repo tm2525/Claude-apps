@@ -161,7 +161,7 @@ Faculty points (slides 207 to 213), as taught:
 
 | Faculty view | Comment |
 |---|---|
-| JCOG0802 does not reflect the UK population or practice (frozen section of nodes) | Fair: Japanese, mostly adenocarcinoma, many with a ground-glass component |
+| JCOG0802 does not reflect the UK population or practice (frozen section of nodes) | Fair on population: Japanese, mostly adenocarcinoma, many with a ground-glass component. Not fair on frozen section: CALGB 140503 randomised only after frozen section of two mediastinal and one hilar node were negative (abstract, checked 24 December 2026) |
 | CALGB 140503 is more applicable to the UK | Its population is closer, and it allowed wedge as most UK surgeons do |
 | Local recurrence about twice as high after sublobar resection, no survival difference | JCOG0802 local recurrence 10.5% against 5.4%; CALGB locoregional 13.4% against 10.0% |
 | No meaningful lung function difference (about 3%) | 3.5 points at a year (JCOG0802); 2 points of FEV1 % predicted at six months (CALGB) |

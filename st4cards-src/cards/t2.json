@@ -246,14 +246,14 @@
  },
  {
   "q": "Give the VO2 max bands for lung resection risk and their implications.",
-  "a": "- **>20 mL/kg/min**: low: any resection incl. pneumonectomy\n- **15–20**: low to intermediate: lobectomy generally appropriate\n- **10–15**: intermediate: sublobar preferred\n- **<10**: high: SABR or ablation; surgery only with MDT consensus and consent\n- VE/VCO2 slope >35 caution; >41–42 high (2024 three-tier)",
+  "a": "- **>20 mL/kg/min**: low: any resection incl. pneumonectomy\n- **15–20**: low to intermediate: lobectomy generally appropriate\n- **10–15**: intermediate: sublobar preferred\n- **<10**: high: SABR or ablation; surgery only with MDT consensus and consent\n- VE/VCO2 slope >35 caution; >41–42 high (2024 three-tier)\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "From the slide deck: fitness, operation and after",
   "src": "ST4 slide deck; ERS/ESTS 2025",
   "tag": "number"
  },
  {
   "q": "What low-technology exercise tests are used and their cut-offs?",
-  "a": "- Stair climb: increased risk below **12 m** vertical (3–4 storeys)\n- Incremental shuttle walk: below **400 m**\n- 6-minute walk: below 400 m (distance-desaturation product adds discrimination)\n- Satisfactory low-tech test allows surgery without CPET; inadequate requires it",
+  "a": "- Stair climb: increased risk below **12 m** vertical (3–4 storeys)\n- Incremental shuttle walk: below **400 m**\n- 6-minute walk: below 400 m (distance-desaturation product adds discrimination)\n- Satisfactory low-tech test allows surgery without CPET; inadequate requires it\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "From the slide deck: fitness, operation and after",
   "src": "ST4 slide deck; ERS/ESTS 2025",
   "tag": "number"
@@ -295,7 +295,7 @@
  },
  {
   "q": "What exercise testing bands are in the archived course slide, and what is the source of the 12 m stair climb figure?",
-  "a": "- Stair climb **<12 m**; shuttle **<400 m**; 6MWT <400 m\n- VO2 bands as ERS/ESTS: >20, 15–20, 10–15, <10\n- VE/VCO2: <35 proceed; >35 caution; >41 or 42 high (Kristenson 2024)\n- Both stair figures from **Brunelli 2008**: <12 m high risk, **>22 m** low risk",
+  "a": "- Stair climb **<12 m**; shuttle **<400 m**; 6MWT <400 m\n- VO2 bands as ERS/ESTS: >20, 15–20, 10–15, <10\n- VE/VCO2: <35 proceed; >35 caution; >41 or 42 high (Kristenson 2024)\n- Both stair figures from **Brunelli 2008**: <12 m high risk, **>22 m** low risk\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "Interactive course pack, 18 November 2026: exercise testing bands from the archive slide",
   "src": "ST4 Interactive Course Pack archive slide (as taught); Brunelli Ann Thorac Surg 2008",
   "tag": "number"
@@ -491,7 +491,7 @@
  },
  {
   "q": "Stair climbing before lung resection: how do you reconcile the 12 m and 22 m thresholds?",
-  "a": "Both, from the same paper (Brunelli 2008):\n- **Under 12 m** (4 flights): high risk; go to CPET\n- **Over 22 m**: low risk; guidelines use it as the level above which formal CPET is not needed",
+  "a": "Both, from the same paper (Brunelli 2008):\n- **Under 12 m** (4 flights): high risk; go to CPET\n- **Over 22 m**: low risk; guidelines use it as the level above which formal CPET is not needed\n- **ERS/ESTS 2025 now uses 10 m**: below it, CPET",
   "sec": "ST4 MDT course: fitness assessment, points new to these notes",
   "src": "Brunelli, Ann Thorac Surg 2008 (abstract); ST4 course slide 13",
   "tag": "viva"
@@ -537,5 +537,47 @@
   "sec": "ST4 MDT course: fitness assessment, points new to these notes",
   "src": "ST4 MDT course slide 9; NICE NG122 1.4.1 [2011]",
   "tag": "decision"
+ },
+ {
+  "q": "Give the published ERS/ESTS 2025 CPET cut-offs before lung resection.",
+  "a": "- **Peak VO2**: 15 or more lower risk; 12 to 15 in between; **under 12** high-risk marker\n- **VE/VCO2 slope**: under 35; 35 to 40; **over 40** high-risk marker",
+  "sec": "Fitness for lung resection: the published ERS/ESTS 2025 cut-offs",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
+  "tag": "number"
+ },
+ {
+  "q": "How does ERS/ESTS 2025 define a high-risk patient for lung resection?",
+  "a": "- **One absolute** factor or **two relative** factors\n- Absolute: slope over 40, ECOG 2 or more, pulmonary hypertension, high cardiovascular risk\n- Relative: ppoDLCO under 40%, VO2 under 12, dialysis, stable ILD, HIV, transplant",
+  "sec": "Fitness for lung resection: the published ERS/ESTS 2025 cut-offs",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
+  "tag": "classification"
+ },
+ {
+  "q": "What does ERS/ESTS 2025 advise for a patient who is high risk for lung resection?",
+  "a": "- Not \"no treatment\"\n- Consider **curative non-surgical treatment**, or surgery in a **highly specialised centre**",
+  "sec": "Fitness for lung resection: the published ERS/ESTS 2025 cut-offs",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
+  "tag": "decision"
+ },
+ {
+  "q": "A patient climbs 11 m of stairs before lobectomy with ppoDLCO 50%. What do the slides and ERS/ESTS 2025 each say?",
+  "a": "- Slides (12 m): inadequate, needs CPET\n- **ERS/ESTS 2025 (10 m)**: passes the field test\n- Critics: 10 m does not prove low risk, so interpret with the whole picture",
+  "sec": "Fitness for lung resection: the published ERS/ESTS 2025 cut-offs",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction); Hedman and Kristenson letter (extract)",
+  "tag": "decision"
+ },
+ {
+  "q": "How strong is the evidence behind the ERS/ESTS 2025 fitness recommendations?",
+  "a": "- Preoperative **DLCO**: strong recommendation, low certainty\n- ppo values, field tests, CPET: **conditional, very low certainty**\n- The algorithms are a general guide",
+  "sec": "Fitness for lung resection: the published ERS/ESTS 2025 cut-offs",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is new in ERS/ESTS 2025 on fitness compared with 2009?",
+  "a": "- ppoFEV1 and ppoDLCO as **standard**\n- **Repeat FEV1 and DLCO** after neoadjuvant treatment\n- **Frailty and nutrition** before any treatment\n- Covers non-surgical treatment too",
+  "sec": "Fitness for lung resection: the published ERS/ESTS 2025 cut-offs",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
+  "tag": "guideline"
  }
 ]

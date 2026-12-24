@@ -289,3 +289,47 @@ Searched again for guidelines published since the 15 December check, with the do
 | NICE cancer drug appraisals | A tracker listed 9 new appraisals on 18 December 2026, including amivantamab. Not opened; check before quoting a drug | Thoracic 4 |
 
 This was a targeted search, not a full repeat of the 15 December review.
+
+## Conflicts between sources, worked through 24 December 2026
+
+The flashcard check on 23 December found places where two sources, or two parts of these notes, disagreed. Each is corrected where it stands; this table is the short answer.
+
+**Settled against a source**
+
+| Question | Say this | How it was settled |
+|---|---|---|
+| Fitness cut-offs before lung resection (Thoracic 2) | Peak VO2 15 and **12**, slope 35 and **40**, stairs **10 m**. The slides' 20, 15, 10, 41 and 12 m are not ERS/ESTS 2025 | Guideline PDF, first half, web extraction |
+| Type A dissection, death at 48 hours without surgery (Cardiac 6) | 23.7%, or 0.5% per hour. "50%" is old teaching | Harris, IRAD 2022, abstract |
+| Who first described the Commando operation (Cardiac 8) | Manouguian 1976 and 1980; David 1997. Not David 1979 | Open review, web extraction |
+| Oral switch after surgery for endocarditis (Cardiac 8) | At least 10 days IV, and at least **7** days after surgery | ESC 2023 slide set, search extract |
+| Osteoarticular infection in endocarditis (Cardiac 8) | 6 to 8%, not 68% | ESC 2023, search extract |
+| Mechanical or biological valve in endocarditis, reoperation (Cardiac 8) | No significant difference. The paper's hazard ratio and its curves point opposite ways, so give no direction | Flynn 2019, full text, web extraction |
+| Penetrating ulcer: class I or IIb (Cardiac 6) | Medical therapy is class I for all; surveillance alone for a small silent one is IIb | ESC 2024 Table 18, web extraction |
+| EuroSCORE: 36% or 0.73 (Cardiac 10) | Use 0.73. The audit report prints both | NACSA report 2010 to 2011, web extraction |
+| Late right heart failure on an LVAD (Cardiac 15) | After 30 days | Review of the 2020 MCS-ARC definition, search extract |
+| Resting LES pressure in achalasia (Thoracic 18) | Normal is 10 to 45 mmHg, so 10 to 15 is not high. Diagnose on failed relaxation | Reference table, search extract |
+| JCOG0802 against CALGB 140503 (Thoracic 8, Thoracic 16) | CALGB also needed negative nodes on frozen section, so that is no reason to prefer it | CALGB abstracts |
+| Systemic bevacizumab for papillomatosis (Thoracic 12) | Every 3 to 4 weeks at first, then stretch | Laryngoscope 2022, search extract |
+| PACES score in Fallot: early or late repair (Congenital 3) | The score does give points for repair **before** 6.5 years, in the pre-1980 era only | AHA pocket guideline, search extract |
+
+**Not really a conflict**
+
+| Question | Why |
+|---|---|
+| Early prosthetic valve endocarditis: 2, 6 or 12 months | Three purposes. ESC 2023: 12 months for choosing antibiotics, 6 months for early surgery. TSRA: 2 months |
+| Cerebral malperfusion: I B or IIa B (Cardiac 6) | I B is for malperfusion of any bed; IIa B says a stroke should not stop you |
+| Intimal disruption in intramural haematoma (Cardiac 6) | Over 3 mm matters; 3 mm or less does not |
+| Pericardiectomy: left or right first (Cardiac 16) | Two approaches. The Atlas draft frees the LV first; TSRA starts on the right. Give your reason |
+| Septal rupture: ECMO or balloon pump (Cardiac 5) | 2025 tMCS guideline: VA-ECLS I B in shock. ESC 2024 consensus: balloon first, because ECMO raises afterload and the shunt |
+| Haller index 3.1 or 3.25 (Thoracic 13) | Use 3.25 **and** cardiac compression (UK 2024) |
+| Central lung lesion straight to surgery (Thoracic 1) | You may skip the lesion biopsy, not the mediastinal staging |
+
+**Still open**
+
+| Question | What is needed |
+|---|---|
+| AHA 2026 streptococcal MIC bands (Cardiac 8): is 0.25 mg/L in the middle band? | The printed table |
+| Partly reopened mitral cleft (Cardiac 1): ring or no ring? | Moore 2020, full text |
+| Coblation for papillomas (Thoracic 12): less or more thermal damage? | A comparative study; only small series found |
+| PAH in the 2025 adult congenital guideline (Congenital 3): "20 or more" or "over 20"? | The guideline prints both |
+| Patent duct with PVR 8 to 10 WU (Congenital 3) | The guideline gives no advice |

@@ -1072,7 +1072,7 @@
  },
  {
   "q": "What manometry values do you need before a full fundoplication (TSRA ch. 22)?",
-  "a": "- LES resting pressure **15 to 30 mmHg** (the TSRA Review notes give 8 to 25)\n- LES length 3 to 5 cm, over 2.5 cm in the abdomen\n- Peristaltic amplitude under **30 mmHg** is low\n- Check percentage of peristaltic swallows and clearance\n- Poor peristalsis: partial wrap",
+  "a": "- LES resting pressure **15 to 30 mmHg** (the TSRA Review notes give 8 to 25)\n- LES length 3 to 5 cm, over 2.5 cm in the abdomen\n- Peristaltic amplitude under **30 mmHg** is low\n- Check percentage of peristaltic swallows and clearance\n- Poor peristalsis: partial wrap\n- Reference table elsewhere: normal **10 to 45 mmHg**",
   "sec": "Viva case: reflux and Barrett's going to fundoplication (TSRA Clinical Scenarios ch. 22)",
   "src": "TSRA Clinical Scenarios 2nd ed. ch. 22; TSRA Review ch. 34",
   "tag": "number"

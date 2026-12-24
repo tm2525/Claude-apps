@@ -249,13 +249,13 @@
   "fig": "k3_ppotiers",
   "slug": "t1",
   "anchor": "The deck itself warns that guidelines change and must be checked against current versions.",
-  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; exact cut-offs not checked against the 2025 document, Thoracic 6)"
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; 60% and 40% confirmed in the published 2025 guideline, where under 40% is one relative risk factor)"
  },
  {
   "fig": "k3_vo2",
   "slug": "t1",
   "anchor": "The deck itself warns that guidelines change and must be checked against current versions.",
-  "caption": "Peak VO2 bands taught on the course slides (Thoracic 2), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; not resolved against ERS/ESTS 2025)"
+  "caption": "Peak VO2 bands taught on the course slides (Thoracic 2), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; the published ERS/ESTS 2025 guideline uses 12 and 15)"
  },
  {
   "fig": "d17_sabr_zones",
@@ -321,7 +321,7 @@
   "fig": "k3_ppotiers",
   "slug": "t7",
   "anchor": "Guideline. ppoDLCO 60% or more is the normal-risk band for that variable; 40–59% moderate; under 40% high. Predicted val",
-  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; exact cut-offs not checked against the 2025 document, Thoracic 6)"
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; 60% and 40% confirmed in the published 2025 guideline, where under 40% is one relative risk factor)"
  },
  {
   "fig": "d6_asd_types",
@@ -375,7 +375,7 @@
   "fig": "d25_pvr_fallot",
   "slug": "g3",
   "anchor": "PVR does not by itself substantially reduce sustained monomorphic VT or SCD risk. Prosthetic material over conduction is",
-  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the four indications with class and level, the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in this section (Gurvitz et al., Circulation 2026)."
+  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the indications with class and level (the table lists a fifth: pulmonary regurgitation with ventricular arrhythmia, 2b), the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in this section (Gurvitz et al., Circulation 2026)."
  },
  {
   "fig": "d5_tof_rvot",
@@ -555,7 +555,7 @@
   "fig": "k3_vo2",
   "slug": "t8",
   "anchor": "Pulmonary rehabilitation or prehabilitation.",
-  "caption": "Peak VO2 bands taught on the course slides (Thoracic 2), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; not resolved against ERS/ESTS 2025)"
+  "caption": "Peak VO2 bands taught on the course slides (Thoracic 2), with the NICE NG122 good-function cut-off of 15 (1.4.14) and the course pack's under-12 high-risk figure (Thoracic; the published ERS/ESTS 2025 guideline uses 12 and 15)"
  },
  {
   "fig": "d17_separate_nodules",
@@ -633,7 +633,7 @@
   "fig": "k3_ppotiers",
   "slug": "t8",
   "anchor": "Neither number decides alone; present a risk and the patient's view.",
-  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; exact cut-offs not checked against the 2025 document, Thoracic 6)"
+  "caption": "ppo transfer factor tiers, ERS/ESTS 2025 as taught on the course slides (Thoracic 2; 60% and 40% confirmed in the published 2025 guideline, where under 40% is one relative risk factor)"
  },
  {
   "fig": "d8_station56_routes",

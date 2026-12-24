@@ -243,7 +243,7 @@ var XP={thoracic:'t',cardiac:'c',congenital:'g','cheat sheet':'k','cheat sheets'
 var SL={},NP={t:'Thoracic',c:'Cardiac',g:'Congenital',k:'Cheat sheet',em:'Emergencies'};P.forEach(function(p){SL[p.s]=1;var m=p.s.match(/^(t|c|g|k|em)(\d+)$/);p.n=m?NP[m[1]]+' '+(m[1]==='k'?({25:28,26:29,27:31,28:32,29:33}[m[2]]||m[2]):m[2]):''});
 function xl(h){return h.replace(/\b(Thoracic|Cardiac|Congenital|Cheat sheets?|Emergencies) (\d{1,2})\b(?![.,]\d)/g,function(m,w,n){var sl=XP[w.toLowerCase()]+n;return SL[sl]?'<a href="../st4/#'+sl+'" target="_blank" rel="noopener">'+m+'</a>':m})}
 var FG=null,fgErr=false;
-function loadFigs(){fgErr=false;fetch('figs.json?v=1cc03cc942').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs()}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
+function loadFigs(){fgErr=false;fetch('figs.json?v=fbea519887').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs()}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
 function fig(i,hide,cap){var f=FG.f[i],d=document.createElement('figure');d.className='fg';d.innerHTML=f[0]+(cap?'<figcaption>'+esc(f[1])+'</figcaption>':'');
  if(hide){var px=null,py=-99;[].slice.call(d.querySelectorAll('text')).forEach(function(t,k){if(k===0&&t.classList.contains('f-h')&&(+t.getAttribute('y')||99)<=32)return;if(/^[0-9]{1,2}$/.test(t.textContent.trim()))return;var x=t.getAttribute('x'),y=+t.getAttribute('y')||0;if(x===px&&y-py>0&&y-py<20){py=y;t.textContent='';return}px=x;py=y;t.textContent='?';t.removeAttribute('textLength');t.removeAttribute('textlength');t.classList.add('qm')})}
  d.onclick=function(e){e.stopPropagation();var s=d.querySelector('svg').cloneNode(true);$('#zs').innerHTML='';$('#zs').appendChild(s);$('#zoom').hidden=false};return d}
@@ -384,13 +384,13 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(
 else off.textContent='This browser cannot save the app for offline use. Open it in Safari.';
 }
 (function(){
-var SIZE=6820818,id=function(x){return document.getElementById(x)};
+var SIZE=6824655,id=function(x){return document.getElementById(x)};
 function fail(e){id('bt').textContent='The cards did not load';id('bm').textContent='Check your signal and try again. ('+(e&&e.message||e)+')';id('br').hidden=false}
 function boot(){id('br').hidden=true;id('bt').textContent='Loading the cards…';id('bb').style.width='2%';
  var stall,ctl=window.AbortController?new AbortController():null;
  function tick(){clearTimeout(stall);stall=setTimeout(function(){if(ctl)ctl.abort();fail('the download stalled')},30000)}
  tick();
- fetch('cards.json?v=1cc03cc942',ctl?{signal:ctl.signal}:{}).then(function(res){if(!res.ok)throw new Error('server said '+res.status);
+ fetch('cards.json?v=fbea519887',ctl?{signal:ctl.signal}:{}).then(function(res){if(!res.ok)throw new Error('server said '+res.status);
   if(!res.body||!res.body.getReader)return res.text();
   var rd=res.body.getReader(),parts=[],n=0,dec=new TextDecoder();
   return (function step(){return rd.read().then(function(x){if(x.done)return parts.join('')+dec.decode();tick();n+=x.value.length;parts.push(dec.decode(x.value,{stream:true}));

@@ -218,16 +218,16 @@
  },
  {
   "q": "What are the stair climb, shuttle walk and VO2 max thresholds before lung resection as taught on the course?",
-  "a": "- Stair climb **<12 m** (3–4 storeys) or shuttle/6MW **<400 m**: formal exercise test\n- VO2 max **>20**: low risk up to pneumonectomy\n- **15–20**: lobectomy generally appropriate\n- **10–15**: sublobar preferred, lobectomy with caution\n- **<10 mL/kg/min**: high risk; SABR or ablation\n- VE/VCO2 slope **>35** (>41 high) moves patient up a band within VO2 10–20",
+  "a": "- Stair climb **<12 m** (3–4 storeys) or shuttle/6MW **<400 m**: formal exercise test\n- VO2 max **>20**: low risk up to pneumonectomy\n- **15–20**: lobectomy generally appropriate\n- **10–15**: sublobar preferred, lobectomy with caution\n- **<10 mL/kg/min**: high risk; SABR or ablation\n- VE/VCO2 slope **>35** (>41 high) moves patient up a band within VO2 10–20\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "Staging of NSCLC and patient selection",
   "src": "ST4 course thoracic day; ERS/ESTS 2025 tiers as taught on course slides",
   "tag": "number"
  },
  {
   "q": "What high-risk VO2 and VE/VCO2 thresholds do the two course sources give before lung resection?",
-  "a": "- Course **slides** (taught version): VO2 bands 20, 15, 10 mL/kg/min; slope 35 and 41\n- Course **pack** (as ERS/ESTS figures): peak VO2 **under 12 mL/kg/min** or VE/VCO2 slope **over 40** suggests high risk\n- Neither number dictates the operation\n- Unresolved: ERS/ESTS 2025 not opened to settle which is printed",
+  "a": "- Course **slides**: VO2 bands 20, 15, 10; slope 35 and 41\n- Course **pack**: VO2 **under 12** or slope **over 40** = high risk\n- **The pack is right**: the published ERS/ESTS 2025 guideline prints 12 and 40\n- Neither number alone dictates the operation",
   "sec": "Staging of NSCLC and patient selection",
-  "src": "ST4 course slides vs course pack 18 Nov 2026 (ERS/ESTS 2025 not opened)",
+  "src": "ERS/ESTS 2025 (Brunelli, ERJ 2025; first half read by web extraction)",
   "tag": "number"
  },
  {

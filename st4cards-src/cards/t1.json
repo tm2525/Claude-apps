@@ -1198,7 +1198,7 @@
  },
  {
   "q": "How are exercise tests read before lung resection, according to the slide deck?",
-  "a": "**Low-tech, raised risk below:** stairs **12 m**; shuttle walk **400 m**; 6-minute walk **400 m**. A satisfactory stair or shuttle test avoids CPET.\n\n**VO2 max (mL/kg/min):**\n- >20: any resection\n- 15–20: lobectomy generally appropriate\n- 10–15: sublobar preferred, lobectomy with caution\n- <10: SABR or ablation; surgery only by MDT consensus\n\n**VE/VCO2 slope:** >35 raised risk; >42 high in the table (>41 in the footnote)",
+  "a": "**Low-tech, raised risk below:** stairs **12 m**; shuttle walk **400 m**; 6-minute walk **400 m**. A satisfactory stair or shuttle test avoids CPET.\n\n**VO2 max (mL/kg/min):**\n- >20: any resection\n- 15–20: lobectomy generally appropriate\n- 10–15: sublobar preferred, lobectomy with caution\n- <10: SABR or ablation; surgery only by MDT consensus\n\n**VE/VCO2 slope:** >35 raised risk; >42 high in the table (>41 in the footnote)\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
   "sec": "Lung nodule to resection: teaching slide deck, part 2 (fitness, operation choice, perioperative therapy, follow-up)",
   "src": "Teaching slide deck (lung_nodule.pptx), not checked",
   "tag": "number"

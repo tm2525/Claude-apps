@@ -467,7 +467,7 @@ This tab already holds the BTS 2023 guideline in detail, so most of the Atlas pl
 ### Where the Atlas drafts disagree with the primary sources
 | Topic | Primary source (already in this tab) | What the FRCS Atlas draft states |
 |---|---|---|
-| Recurrence after surgery for pneumothorax | BTS 2023 evidence review: 31 per 1000 after VATS against 15 per 1000 after thoracotomy (full guideline, PDF p. 11) | About 3 to 5% VATS against about 1% open pleurectomy (53-chapter build); 2 to 4% against under 1% (42-chapter build) |
+| Recurrence after surgery for pneumothorax | BTS 2023 evidence review: 31 per 1000 after VATS against 15 per 1000 after thoracotomy (full guideline, PDF p. 11) | About 3 to 5% VATS against about 1% open pleurectomy (53-chapter build); 2 to 4% against under 1% (42-chapter build). These broadly agree with BTS (3.1% against 1.5%) |
 | Persistent air leak: when to seek a surgical opinion | BTS 2023 accepted indications: leak despite 5 to 7 days of drainage; BTS 2010 advised an opinion at 3 to 5 days (PDF p. 11) | "Typically more than 3 to 5 days" as the indication for surgery |
 | Mesothelioma histology shares | TSRA ch. 24: epithelioid 55%, biphasic 24%, sarcomatoid 22% | Epithelioid 60 to 70%, biphasic 20 to 30%, sarcomatoid 10 to 15% |
 | Mesothelioma latency | TSRA ch. 24: 15 to 50 years | 20 to 50 years |

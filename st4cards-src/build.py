@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'st4cards')
 CARDS = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/agents/cardsapp/out'
-BUILT = sys.argv[2] if len(sys.argv) > 2 else '23 December 2026'
+BUILT = sys.argv[2] if len(sys.argv) > 2 else '24 December 2026'
 TAGS = {'number', 'decision', 'technique', 'anatomy', 'physiology', 'classification',
         'trial', 'guideline', 'complication', 'drug', 'viva', 'picture'}
 

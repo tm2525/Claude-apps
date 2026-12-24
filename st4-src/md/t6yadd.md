@@ -114,7 +114,7 @@ Remon J, Soria J-C, Peters S, on behalf of the ESMO Guidelines Committee. eUpdat
 | Follow-up | Every 6 months for 2 years, contrast CT at least at 12 and 24 months, then yearly | III, B |
 | | Follow-up looks for complications, treatable relapse and second primary lung cancer | III, A |
 
-### To do
+### To do (done 24 November 2026)
 
 Read the 2025 full text (Annals of Oncology, open access) and add its surgical recommendations with levels and grades. These cover extent of resection and segmentectomy, nodal dissection, minimally invasive approaches, perioperative chemo-immunotherapy, PORT, superior sulcus tumours, SABR for operable patients, and follow-up imaging. Then mark where it differs from NICE NG122. (Done 24 November 2026 from the full text: see the read-in-full section in this tab.)
 

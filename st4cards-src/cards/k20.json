@@ -78,9 +78,9 @@
  },
  {
   "q": "What is the untreated and operative mortality of type A dissection according to ESC and EACTS/STS?",
-  "a": "- Untreated: **1 to 2% per hour**, ~50% dead in 48 h (ESC 2024); **0.5% per hour** (EACTS/STS 2024, IRAD)\n- Operative mortality: **17 to 25%** (ESC) or **15 to 18%** (EACTS/STS)",
+  "a": "- Untreated: **0.5% per hour, 23.7% at 48 h** (IRAD 1996 to 2018)\n- Old teaching, still printed by ESC 2024: 1 to 2% per hour, about 50% at 48 h\n- Operative mortality: **17 to 25%** (ESC) or **15 to 18%** (EACTS/STS)",
   "sec": "1. Aortic dissection",
-  "src": "ESC 2024 PAAD; EACTS/STS 2024",
+  "src": "Harris, JAMA Cardiol 2022 (abstract); ESC 2024; EACTS/STS 2024",
   "tag": "number"
  },
  {
