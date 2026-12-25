@@ -50,7 +50,7 @@
  },
  {
   "q": "Why is ultracentral lung cancer usually not treated with SABR, and what is used instead?",
-  "a": "- Ultracentral = **abutting trachea, main bronchus or oesophagus**\n- SABR there caused **fatal haemorrhage** (HILUS, about 15%)\n- Use **hypofractionated or conventional** radiotherapy instead",
+  "a": "- Ultracentral = **abutting trachea, main bronchus or oesophagus**\n- SABR there caused **fatal haemorrhage** (HILUS, 12%; all treatment deaths 15%)\n- Use **hypofractionated or conventional** radiotherapy instead",
   "sec": "SABR",
   "src": "Thoracic 3 notes (UK SABR Consortium schedules)",
   "tag": "decision"
@@ -92,7 +92,7 @@
  },
  {
   "q": "Which single-arm trials underpin each SABR fractionation by location?",
-  "a": "- RTOG 0236 and 0618: **54 Gy in 3**, peripheral\n- RTOG 0813: **5 fractions**, central\n- LungTech: **60 Gy in 8**, central\n- HILUS: ultracentral; fatal bleeding about **15%**",
+  "a": "- RTOG 0236 and 0618: **54 Gy in 3**, peripheral\n- RTOG 0813: **5 fractions**, central\n- LungTech: **60 Gy in 8**, central\n- HILUS: ultracentral; fatal bleeding **12%**, treatment death 15%",
   "sec": "Single fraction or several",
   "src": "Thoracic 3",
   "tag": "trial"
@@ -253,7 +253,7 @@
  },
  {
   "q": "What did PACIFIC-6 show about durvalumab after sequential chemoradiotherapy?",
-  "a": "- Single-arm phase II, **117** patients; durvalumab **1,500 mg 4-weekly up to 24 months**\n- Median age 68; comorbidity 98%\n- Grade 3-4 related AEs **6.0%**; pneumonitis 17.1% (grade 3-4 1.7%, one death); ~27% stopped for AEs\n- Median OS **39.0 months**; 3-yr OS 56.5%; median PFS 13.1 months\n- No control arm: hypothesis-generating; PACIFIC-5 pending",
+  "a": "- Single-arm phase II, **117** patients; durvalumab **1,500 mg 4-weekly up to 24 months**\n- Median age 68; comorbidity 98%\n- Grade 3-4 related AEs **6.0%**; pneumonitis 17.1% (grade 3-4 1.7%, one death); ~27% stopped for AEs\n- Median OS **39.0 months**; 3-yr OS 56.5%; median PFS 13.1 months\n- No control arm: hypothesis-generating; **PACIFIC-5** (2024): PFS 14.0 v 6.5 months (HR 0.75), OS not significant",
   "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
   "src": "Garassino, ESMO Open 2025 (PACIFIC-6 final analysis)",
   "tag": "trial"

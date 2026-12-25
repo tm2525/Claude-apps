@@ -960,7 +960,7 @@
  },
  {
   "q": "How do the staging tests compare for sensitivity and negative predictive value in TSRA ch. 5?",
-  "a": "- **EBUS-TBNA:** sens 89%, NPV 91%; pneumothorax and haemorrhage <1.5%\n- **EBUS plus EUS:** sens 92%, NPV 97%; unnecessary thoracotomy 7% v 14%\n- **Cervical mediastinoscopy:** sens 78%, NPV 91%\n- **VATS:** sens 99%, NPV 96%, one side only\n\nEBUS is the preferred first test; surgery if non-diagnostic or suspicion stays high.",
+  "a": "- **EBUS-TBNA:** sens 89%, NPV 91%; pneumothorax and haemorrhage <1.5%\n- **EBUS plus EUS:** sens 92%, NPV 97%; unnecessary thoracotomy 7% v 18% (ASTER)\n- **Cervical mediastinoscopy:** sens 78%, NPV 91%\n- **VATS:** sens 99%, NPV 96%, one side only\n\nEBUS is the preferred first test; surgery if non-diagnostic or suspicion stays high.",
   "sec": "Mediastinal staging of lung cancer (TSRA ch. 5)",
   "src": "TSRA Review 3rd ed., ch. 5",
   "tag": "number"
@@ -1135,7 +1135,7 @@
  },
  {
   "q": "Which surgical and staging trials does the slide deck quote, and with what results?",
-  "a": "- **JCOG0802:** segmentectomy better OS, ≤2 cm (HR 0.864 as stated; 10-year OS 83.6% v 79.8%)\n- **CALGB 140503:** sublobar non-inferior, ≤2 cm\n- **STARS/ROSEL:** SABR v surgery, stage I, comparable OS\n- **MEDIASTrial:** routine confirmatory mediastinoscopy not recommended\n- **NLST** −20%; **NELSON** −24% men, −33% women lung cancer mortality",
+  "a": "- **JCOG0802:** segmentectomy better OS, ≤2 cm (5-year HR **0.663**; at 10 years 83.6% v 79.8%, HR 0.864, no longer significant)\n- **CALGB 140503:** sublobar non-inferior, ≤2 cm\n- **STARS/ROSEL:** SABR v surgery, stage I, comparable OS\n- **MEDIASTrial:** routine confirmatory mediastinoscopy not recommended\n- **NLST** −20%; **NELSON** −24% men, −33% women lung cancer mortality",
   "sec": "Lung nodule to resection: teaching slide deck, part 1 (pathway, risk models, tissue and staging)",
   "src": "Teaching slide deck (lung_nodule.pptx), not checked",
   "tag": "trial"
@@ -1163,7 +1163,7 @@
  },
  {
   "q": "What does the slide deck say about central against peripheral lung cancer for biopsy, SABR and frozen section?",
-  "a": "- **Central** (inner third, endobronchial or within 2 cm of carina): EBUS and bronchoscopy; EUS-B for posterior nodes; frozen section of the bronchial margin **mandatory**; no SABR if **ultra-central** (within 2 cm of the proximal bronchial tree)\n- **Peripheral:** CT-guided biopsy (90% yield >2 cm) or VATS wedge; frozen section of sublobar margins; SABR in 3–5 fractions\n- \"Peripheral lesions challenge diagnosis; central lesions challenge staging\"",
+  "a": "- **Central** (inner third, endobronchial or within 2 cm of carina): EBUS and bronchoscopy; EUS-B for posterior nodes; frozen section of the bronchial margin **mandatory**; SABR within 2 cm of the bronchial tree (**central**) needs 5–8 fractions; **ultra-central** (touching it): not routine\n- **Peripheral:** CT-guided biopsy (90% yield >2 cm) or VATS wedge; frozen section of sublobar margins; SABR in 3–5 fractions\n- \"Peripheral lesions challenge diagnosis; central lesions challenge staging\"",
   "sec": "Lung nodule to resection: teaching slide deck, part 1 (pathway, risk models, tissue and staging)",
   "src": "Teaching slide deck (lung_nodule.pptx), not checked",
   "tag": "decision"
@@ -1226,7 +1226,7 @@
  },
  {
   "q": "What adjuvant treatment follows lung cancer resection by stage and molecular status, according to the slide deck?",
-  "a": "- **IA:** none\n- **IB, EGFR:** osimertinib 3 years; **IB, ALK:** alectinib 2 years\n- **IB, neither:** controversial; consider if >4 cm, pleural or vascular invasion, poor differentiation\n- **II–IIIA:** cisplatin doublet × 4, then\n  - EGFR: osimertinib 3 years\n  - ALK: alectinib 2 years\n  - PD-L1 ≥1%: atezolizumab or pembrolizumab\n  - PD-L1 <1%: nothing further\n\nEvidence: ADAURA, ALINA, IMpower010, PEARLS, LACE.",
+  "a": "- **IA:** none\n- **IB, EGFR:** osimertinib 3 years; **IB, ALK:** alectinib 2 years\n- **IB, neither:** controversial; consider if >4 cm, pleural or vascular invasion, poor differentiation\n- **II–IIIA:** cisplatin doublet × 4, then\n  - EGFR: osimertinib 3 years\n  - ALK: alectinib 2 years **instead of** chemotherapy (ALINA)\n  - PD-L1 ≥1%: atezolizumab or pembrolizumab\n  - PD-L1 <1%: nothing further\n\nEvidence: ADAURA, ALINA, IMpower010, PEARLS, LACE.",
   "sec": "Lung nodule to resection: teaching slide deck, part 2 (fitness, operation choice, perioperative therapy, follow-up)",
   "src": "Teaching slide deck (lung_nodule.pptx), not checked",
   "tag": "drug"

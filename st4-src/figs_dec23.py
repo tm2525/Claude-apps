@@ -261,7 +261,7 @@ def g23_nsclc_targets():
     b += _r(250, 36, 220, 40, 'f-b1', 9) + T(360, 61, 'Is there a driver change?', 'f-h')
     b += arrow(300, 76, 190, 98) + arrow(420, 76, 530, 98) + T(216, 88, 'yes', 'f-n') + T(504, 88, 'no', 'f-n')
     t = [('EGFR', 'osimertinib, alone or with chemotherapy'), ('ALK', 'alectinib, brigatinib, lorlatinib'), ('ROS1', 'entrectinib, crizotinib'), ('RET', 'selpercatinib'),
-         ('KRAS G12C', 'sotorasib'), ('MET ex14', 'tepotinib'), ('BRAF V600', 'dabrafenib + trametinib')]
+         ('KRAS G12C', 'sotorasib, 2nd line only'), ('MET ex14', 'tepotinib'), ('BRAF V600', 'dabrafenib + trametinib')]
     for i, (g, d) in enumerate(t):
         y = 102 + i * 32
         b += _r(10, y, 96, 27, 'f-ok', 6) + T(58, y + 18, g, 'f-n') + _r(110, y, 256, 27, 'f-b0', 6) + T(238, y + 18, d, 'f-s')
@@ -300,7 +300,7 @@ def g23_sabr_fractions():
         b += _c(x, y, 12, 'f-warn') + T(x, y + 5, n, 'f-n')
     y, c = _cards(None, [('1 fraction', '28 to 34 Gy; small, peripheral. RTOG 0915, SAFRON II', 'b0'), ('3 fractions', '54 Gy; peripheral. RTOG 0236, 0618', 'ok'),
                          ('5 fractions', 'Central. RTOG 0813', 'b1'), ('8 fractions', '60 Gy; central, by the airway. LungTech', 'b1')], 2, 40, 306, 404)
-    b += c + _r(306, y + 2, 404, 52, 'f-warn', 9) + T(508, y + 23, ['Touching the main airway (ultracentral):', 'fatal bleeding in about 15% (HILUS)'], 'f-s')
+    b += c + _r(306, y + 2, 404, 52, 'f-warn', 9) + T(508, y + 23, ['Touching the main airway (ultracentral):', 'fatal bleeding 12%, treatment death 15% (HILUS)'], 'f-s')
     b += T(360, y + 78, 'The number is a safety choice by position. No trial compares 3, 5 and 8 fractions.', 'f-s')
     return svg(y + 90, b)
 
@@ -511,7 +511,7 @@ def g23_bypass_bleeding():
 
 def g23_hf_pillars():
     b = T(12, 20, 'Heart failure drugs in the ESC 2026 guideline', 'f-h', 'start')
-    b += _p('M20 74 L360 34 L700 74 Z', 'f-b0') + T(360, 64, 'LVEF 40% or less: all four', 'f-h')
+    b += _p('M20 74 L360 34 L700 74 Z', 'f-b0') + T(360, 64, 'LVEF under 50%: all four', 'f-h')
     for i, (h, l, c) in enumerate([('SGLT2 inhibitor', ['I A', 'any LVEF'], 'ok'), ('MRA', ['I A', 'any LVEF'], 'ok'), ('Beta-blocker', ['I A', 'reduced LVEF'], 'b1'), ('ACE-I or ARNI', ['I A', 'reduced LVEF'], 'b1')]):
         x = 40 + i * 166
         b += _r(x, 80, 142, 96, f'f-{c}', 4) + T(x + 71, 108, h, 'f-h') + T(x + 71, 134, l, 'f-s')

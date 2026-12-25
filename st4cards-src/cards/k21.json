@@ -512,7 +512,7 @@
  },
  {
   "q": "What did VIOLET, JCOG0802 and CALGB 140503 show?",
-  "a": "- **VIOLET**: better physical recovery with VATS, **no oncological penalty**\n- **JCOG0802**: no deaths at 30 or 90 days\n- **CALGB 140503**: 90-day mortality **1.2% vs 1.1%**\n- England 90-day survival after surgery **98.4%**",
+  "a": "- **VIOLET**: better physical recovery with VATS, **no oncological penalty**\n- **JCOG0802**: no deaths at 30 or 90 days\n- **CALGB 140503**: 90-day mortality **1.2% vs 1.7%**\n- England 90-day survival after surgery **98.4%**",
   "sec": "5. Anatomical lung resection (VATS, open, robotic)",
   "src": "Thoracic 9, 2; Cardiac 10; NLCA 2026",
   "tag": "trial"

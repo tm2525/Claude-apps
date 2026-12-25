@@ -260,7 +260,7 @@
  },
  {
   "q": "What strategies are used for the high-risk lung resection patient?",
-  "a": "- VO2 max <10: SABR for peripheral stage I\n- ppoFEV1 and ppoTLCO both <30%: SABR or ablation\n- Severe COPD with cancer in destroyed lobe: resection + LVR\n- Fibrosis: sublobar with ILD team; acute exacerbation 10–30% (corrected: Sato 2014, 1,763 patients: **9.3%**, **43.9%** mortality when it occurs)\n- Frailty: prehabilitation **2–6 weeks**",
+  "a": "- VO2 max <10: SABR for peripheral stage I\n- ppoFEV1 and ppoTLCO both <30%: SABR or ablation\n- Severe COPD with cancer in destroyed lobe: resection + LVR\n- Fibrosis: sublobar with ILD team; acute exacerbation **9.3%**, **43.9%** mortality when it occurs (Sato 2014)\n- Frailty: prehabilitation **2–6 weeks**",
   "sec": "From the slide deck: fitness, operation and after",
   "src": "ST4 slide deck; Sato 2014 (correction 29 Nov 2026)",
   "tag": "decision"
@@ -344,7 +344,7 @@
  },
  {
   "q": "What risk thresholds does the BJA Education 2019 review give (ppoFEV1, stairs, NETT)?",
-  "a": "- Perioperative risk up to **60%** when ppoFEV1 <30%\n- Stair climb **<22 m**: formal exercise testing strongly advised\n- NETT: FEV1 or TLCO **<20%** predicted carried unacceptable mortality for volume reduction",
+  "a": "- Perioperative risk up to **60%** when ppoFEV1 <30%\n- Stair climb **<22 m**: formal exercise testing strongly advised\n- NETT: FEV1 **≤20% with either** homogeneous emphysema **or** TLCO ≤20% carried unacceptable mortality for volume reduction",
   "sec": "Lung function testing before resection (BJA Education 2019)",
   "src": "BJA Educ 2019;19:206",
   "tag": "number"

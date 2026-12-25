@@ -22,14 +22,14 @@
  },
  {
   "q": "How is tamponade after cardiac surgery recognised, and how is an effusion drained in each setting?",
-  "a": "- Clinical diagnosis: falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- Echo: RV diastolic collapse >one third of cycle; fixed cava\n- Thin subacute/chronic: pericardiocentesis\n- Loculated/recurrent: window\n- Early post-cardiac surgery: **re-sternotomy**\n- Malignant (ESC 2025): **needle drainage first, drain left 3 to 6 days**; window if it recurs; no talc; median survival 2–3 months",
+  "a": "- Clinical diagnosis: falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- Echo: **RA collapse over a third of the cycle**, RV diastolic collapse; fixed cava\n- Thin subacute/chronic: pericardiocentesis\n- Loculated/recurrent: window\n- Early post-cardiac surgery: **re-sternotomy**\n- Malignant (ESC 2025): **needle drainage first, drain left 3 to 6 days**; window if it recurs; no talc; median survival 2–3 months",
   "sec": "Tamponade against constriction",
   "src": "TSRA Review 3rd ed. ch. 86; ESC 2025 correction noted in tab",
   "tag": "decision"
  },
  {
   "q": "List the causes of pericarditis with their key features and treatment.",
-  "a": "- Viral/idiopathic: Coxsackie B; resolves 1–3 weeks; NSAID ± colchicine\n- Bacterial: strep, pneumococcus, staph; antibiotics + surgical drainage\n- TB: fibrinous → bloody → granulomas → constriction; anti-TB drugs, drain\n- Uraemic: dialysis; resolves ~2 weeks\n- Post-MI: early in 50% transmural at 24–72 h; Dressler weeks–months later\n- Drugs: procainamide, hydralazine, minoxidil: stop",
+  "a": "- Viral/idiopathic: Coxsackie B; resolves 1–3 weeks; aspirin or NSAID **plus colchicine** 3–6 months (ESC 2025, I)\n- Bacterial: strep, pneumococcus, staph; antibiotics + surgical drainage\n- TB: fibrinous → bloody → granulomas → constriction; anti-TB drugs, drain\n- Uraemic: dialysis; resolves ~2 weeks\n- Post-MI: early in 50% transmural at 24–72 h; Dressler weeks–months later; **high-dose aspirin + colchicine, not other NSAIDs**\n- Drugs: procainamide, hydralazine, minoxidil: stop",
   "sec": "Pericarditis by cause",
   "src": "TSRA Review 3rd ed. ch. 86",
   "tag": "classification"
@@ -582,7 +582,7 @@
  },
  {
   "q": "Viva: describe pericardiectomy for radiation constriction and its curveballs (TSRA ch. 63).",
-  "a": "- Phrenic to phrenic, diaphragm, posterior AV groove, around cava and veins (ESC 2025: complete radical)\n- Sternotomy; start right; bypass ready (book: often needed on left; ESC: mostly not)\n- Leave islands over coronaries\n- RA tear with 500 mL loss: hand pressure, aortic cannula, venous through tear; femoral if aorta unreachable\n- Graft entered: bypass, repair or regraft\n- Implants: frozen section; abandon if malignant\n- Radiation: worst long-term survival",
+  "a": "- Anterior, diaphragmatic and left lateral to behind the left phrenic, posterior AV groove, around cava and veins (ESC 2025: complete radical)\n- Sternotomy; start right; bypass ready (book: often needed on left; ESC: mostly not)\n- Leave islands over coronaries\n- RA tear with 500 mL loss: hand pressure, aortic cannula, venous through tear; femoral if aorta unreachable\n- Graft entered: bypass, repair or regraft\n- Implants: frozen section; abandon if malignant\n- Radiation: worst long-term survival",
   "sec": "Viva case: radiation-induced constrictive pericarditis and pericardiectomy (TSRA Clinical Scenarios ch. 63)",
   "src": "TSRA Clinical Scenarios 2nd ed. ch. 63; ESC 2025",
   "tag": "viva"
@@ -603,7 +603,7 @@
  },
  {
   "q": "What pericardiectomy technique points does the FRCS Atlas add?",
-  "a": "- Phrenic to phrenic, nerves on pedicles\n- **Free LV first**, then RV: freeing RV while LV encased floods the lungs\n- Bypass standby or elective for invasive calcium; leave calcified islands over coronaries\n- After release: transient low output and RV dilatation; cautious preload, inotropes, diuresis\n- Burnt-out constriction (no CMR oedema, low CRP): no anti-inflammatory trial; operate ± TV repair",
+  "a": "- **Radical**, beyond phrenic-to-phrenic (ESC 2025), nerves on pedicles\n- **Free LV first**, then RV: freeing RV while LV encased floods the lungs\n- Bypass standby or elective for invasive calcium; leave calcified islands over coronaries\n- After release: transient low output and RV dilatation; cautious preload, inotropes, diuresis\n- Burnt-out constriction (no CMR oedema, low CRP): no anti-inflammatory trial; operate ± TV repair",
   "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked against a primary source",
   "tag": "technique"

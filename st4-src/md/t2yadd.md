@@ -8,7 +8,7 @@ In patients with limited lung function who are otherwise suitable for resection,
 
 | Study | n | Result |
 |---|---|---|
-| Ceppa 2012 (STS database) | 12,970 (4,531 VATS, 8,431 thoracotomy) | Pulmonary complications 17.8% after VATS against 21.7% after thoracotomy; with ppoFEV1 below 60%, complications rose faster with falling ppoFEV1 after thoracotomy (P=0.023) |
+| Ceppa 2012 (STS database) | 12,970 (4,531 VATS, 8,439 thoracotomy) | Pulmonary complications 17.8% after VATS against 21.7% after thoracotomy; with ppoFEV1 below 60%, complications rose faster with falling ppoFEV1 after thoracotomy (P=0.023) |
 | Kachare 2011 | 70 with ppoFEV1 below 40% | Pneumonia 4.3% against 21.7% (P=0.035); ICU stay 2 against 4 days (P=0.05); hospital stay 7 against 10 days (P=0.058) |
 | Lau 2010 (UK) | 84 with ppoFEV1 below 40% | VATS lobectomy or open segmentectomy against open lobectomy: 5-year survival 42% against 18% (P=0.030 in the table, 0.02 in the abstract); stay 8 against 12 days (P=0.054); VATS lobectomy drove the survival gain |
 | Endoh 2009 | 155 | FEV1 at day 7 kept at 94.7% of baseline after VATS, 87.6% after posterolateral and 90.4% after anterolateral thoracotomy |

@@ -65,7 +65,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 6
 
 | Indication | Details |
 |---|---|
-| Recurrent MR after repair | Often wrong ring size or no ring, giving progressive annular dilatation. Reoperation after primary repair **0.5–1.5%** |
+| Recurrent MR after repair | Often wrong ring size or no ring, giving progressive annular dilatation. Failure after primary repair 0.5–1.5% per year (degenerative disease) |
 | Structural valve degeneration (bioprosthesis) | MR from leaflet tear or calcification in **60% at 15 years**. Replace if new murmur with congestion and documented dysfunction |
 | Prosthetic valve thrombosis | **0.3–1.3% per patient-year**, presents with heart failure. Thrombus **<3 mm** as printed (not confirmed; guidelines use 10 mm for non-obstructive thrombus): anticoagulation ± thrombolysis. Larger: thrombectomy or replacement |
 | Periprosthetic leak | About **1%** of operations. Competent valve: direct repair. Significant dehiscence or valve dysfunction: excise and reconstruct |
@@ -211,7 +211,7 @@ The Atlas chapter mostly repeats what the course already holds. In this tab: re-
 | Feature | Thrombus | Pannus |
 |---|---|---|
 | Onset | Acute or subacute, often with a subtherapeutic INR | Gradual rise, usually more than 1 to 2 years after implantation |
-| Site | Inflow (atrial or aortic) surface of the leaflets or occluder; may be mobile | Fibrous ring at the sewing ring, often subvalvular |
+| Site | Surface of the leaflets or occluder (atrial side of a mitral, usually the aortic side of an aortic prosthesis); may be mobile | Fibrous ring at the sewing ring, often subvalvular |
 | CT attenuation | Low (under about 145 HU) | High (about 145 HU or more) |
 | Response to anticoagulation | Shrinks or resolves | None; needs surgery |
 

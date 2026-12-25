@@ -169,7 +169,7 @@
  },
  {
   "q": "Describe the steps of a left anterolateral resuscitative thoracotomy.",
-  "a": "1. Supine, left side bumped; **4th or 5th space** from sternum past the posterior axillary line\n2. Enter over the top of the rib; **Finochietto handle to the axilla**\n3. Open pericardium **1 cm in front of and parallel to the phrenic nerve**\n4. Control wound; internal massage; **adrenaline 1 mg every 3–5 min**; internal defibrillation **30 J**\n5. Cross-clamp descending aorta **below the left hilum** (~**30 min** tolerated)",
+  "a": "1. Supine, left side bumped; **4th or 5th space** from sternum past the posterior axillary line\n2. Enter over the top of the rib; **Finochietto handle to the axilla**\n3. Open pericardium **1 cm in front of and parallel to the phrenic nerve**\n4. Control wound; internal massage; **adrenaline 1 mg every 3–5 min**; internal defibrillation **10 to 20 J** (TSRA says 30)\n5. Cross-clamp descending aorta **below the left hilum** (~**30 min** tolerated)",
   "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
   "src": "Thoracic 15; TSRA ch. 114",
   "tag": "technique"
@@ -211,7 +211,7 @@
  },
  {
   "q": "How is internal cardiac massage performed?",
-  "a": "- **Two hands**: left cupped behind, right flat on the front\n- Palmar surface of fingers, **about 100 a minute**, full relaxation\n- Adrenaline **1 mg every 3–5 min**; internal paddles **30 J** for shockable rhythm",
+  "a": "- **Two hands**: left cupped behind, right flat on the front\n- Palmar surface of fingers, **about 100 a minute**, full relaxation\n- Adrenaline **1 mg every 3–5 min**; internal paddles **10 to 20 J** (TSRA says 30) for shockable rhythm",
   "sec": "Cardiac tamponade from penetrating injury, and resuscitative thoracotomy",
   "src": "QAS 2023; TSRA ch. 114",
   "tag": "technique"

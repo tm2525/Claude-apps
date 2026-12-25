@@ -141,7 +141,7 @@
  },
  {
   "q": "What are the haemodynamic profiles of hypertensive and hypovolaemic states?",
-  "a": "Hypertensive: BP high, CVP high, CO normal, wedge high, SVR high → **vasodilator**\nHypovolaemic: BP low, CVP low, CO low, wedge low, SVR normal → **volume**",
+  "a": "Hypertensive: BP high, CVP high, CO normal, wedge high, SVR high → **vasodilator**\nHypovolaemic: BP low, CVP low, CO low, wedge low, SVR **high** (compensatory; TSRA prints normal) → **volume**",
   "sec": "Shock profiles",
   "src": "TSRA ch. 116 (via Cardiac 17)",
   "tag": "decision"
@@ -442,7 +442,7 @@
  },
  {
   "q": "What thresholds for potassium and chloride after cardioplegia are given?",
-  "a": "- Hyperkalaemia **>6.5–7 mmol/L**: consider **MUF, calcium or insulin**\n- Hyperchloraemic acidosis: chloride **>154 mmol/L**",
+  "a": "- Hyperkalaemia **>6.5–7 mmol/L**: consider **MUF, calcium or insulin**\n- Hyperchloraemic acidosis: from 0.9% saline (**154 mmol/L** chloride); serum chloride over about 110",
   "sec": "Blood gas, lactate and glucose thresholds",
   "src": "EACTS/EACTAIC/EBCP 2024 (via Cardiac 14)",
   "tag": "number"

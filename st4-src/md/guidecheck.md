@@ -2,7 +2,7 @@
 
 17 November 2026
 
-Eleven society documents were opened and compared with the notes: nine statements were corrected or tightened, the rest agreed. Two documents could not be opened, and five of the nine curriculum critical conditions are not yet covered.
+Eleven society documents were opened and compared with the notes: nine statements were corrected or tightened, the rest agreed. Two documents could not be opened, and as of 17 November 2026, five of the nine curriculum critical conditions were not yet covered (several, including aortic dissection and pneumothorax, have since been added).
 
 ## Checked against society documents
 
@@ -31,7 +31,7 @@ Eleven society documents were opened and compared with the notes: nine statement
 
 | Critical condition | Covered | Where, or what is missing |
 | --- | --- | --- |
-| Aortic dissection | No | Elective diameter thresholds only (main tab); acute type A and B management is missing |
+| Aortic dissection | No | Now covered: acute type A and B management is in Cardiac 6, acute aortic syndromes (this row was written in November 2026) |
 | Stridor | Partly | Thoracic day: airway emergencies |
 | Secondary or tension pneumothorax | No | Missing |
 | Cardiac tamponade | Partly | Cardiac day: re-exploration triggers and arrest protocol |

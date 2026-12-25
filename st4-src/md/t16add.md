@@ -60,7 +60,7 @@ Detterbeck et al., J Thorac Oncol 2024;19:1052-72. Abstract and definitions sect
 | R2 | Gross tumour left behind |
 
 - Survival of the uncertain group falls between R0 and R1/R2 in the validation studies.
-- Minimum node assessment recommended by IASLC: six nodes or stations, including the subcarinal station and at least two other mediastinal ones, with three from the hilum or other N1 sites.
+- Minimum node assessment recommended by IASLC: six node stations (not individual nodes), including the subcarinal station and at least two other mediastinal ones, with three from the hilum or other N1 sites.
 - The ninth edition keeps the framework with tighter definitions.
 
 ### NICE NG122: staging, fitness and surgery

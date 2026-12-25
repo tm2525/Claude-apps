@@ -141,7 +141,7 @@
  },
  {
   "q": "Describe the intrapulmonary fibrous tumour, chondroma and leiomyoma of the lung.",
-  "a": "- Fibrous tumour: from visceral pleura; obtuse angle with chest wall; not asbestos-related; **3–4%** glucose disturbance (insulin-like substances)\n- Chondroma: suspect **Carney's triad** (chondroma, gastric smooth muscle tumour, extra-adrenal paraganglioma), mostly female\n- Leiomyoma with uterine leiomyomas: **benign metastasising leiomyoma**\n- Multiple cavernous haemangiomas: think HHT",
+  "a": "- Fibrous tumour: from visceral pleura; obtuse angle with chest wall; not asbestos-related; **3–4%** glucose disturbance (insulin-like substances)\n- Chondroma: suspect **Carney's triad** (chondroma, gastric **GIST**, extra-adrenal paraganglioma), mostly female\n- Leiomyoma with uterine leiomyomas: **benign metastasising leiomyoma**\n- Multiple cavernous haemangiomas: think HHT",
   "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
   "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
   "tag": "classification"
@@ -155,7 +155,7 @@
  },
  {
   "q": "What are sclerosing haemangioma, inflammatory pseudotumour and rounded atelectasis?",
-  "a": "- Sclerosing haemangioma: not vascular; from **type II pneumocytes**; women 5th decade; 3–5 cm\n- Inflammatory pseudotumour: reactive; <5 cm; **25% follow a respiratory infection**\n- Rounded atelectasis: lung folded into pleural adhesion; usually **asbestos** with plaques\n- Nodular amyloid: apple-green birefringence; follow for macroglobulinaemia, lymphoma",
+  "a": "- Sclerosing haemangioma (now **sclerosing pneumocytoma**): not vascular; from **type II pneumocytes**; women 5th decade; 3–5 cm\n- Inflammatory pseudotumour: reactive; <5 cm; **25% follow a respiratory infection**\n- Rounded atelectasis: lung folded into pleural adhesion; usually **asbestos** with plaques\n- Nodular amyloid: apple-green birefringence; follow for macroglobulinaemia, lymphoma",
   "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
   "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
   "tag": "classification"
@@ -267,7 +267,7 @@
  },
  {
   "q": "What non-operative treatments are used for primary hyperhidrosis?",
-  "a": "- Topical: **20% aluminium chloride** in ethanol\n- Tap water iontophoresis (palmoplantar; 85% success)\n- **Botulinum toxin** (axillary; repeat every 3–4 months)\n- Anticholinergics: glycopyrrolate, oxybutynin\n- Beta-blockers, benzodiazepines short-term (rebound)\n- ETS is the treatment of choice",
+  "a": "- Topical: **20% aluminium chloride** in ethanol\n- Tap water iontophoresis (palmoplantar; 85% success)\n- **Botulinum toxin** (axillary; repeat every 3–4 months)\n- Anticholinergics: glycopyrrolate, oxybutynin\n- Beta-blockers, benzodiazepines short-term (rebound)\n- ETS only for **severe, refractory** disease (NICE)",
   "sec": "Thoracic sympathectomy (TSRA ch. 44)",
   "src": "TSRA Review 3rd ed. ch. 44 (Sarkeshik, Godoy), read in full",
   "tag": "drug"

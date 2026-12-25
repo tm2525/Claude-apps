@@ -337,7 +337,7 @@
  },
  {
   "q": "What defines an unrestrictive VSD, and when is pulmonary hypertension reversible after closure?",
-  "a": "- Unrestrictive: **no gradient** on echo, RV pressure systemic, very large defect, high Qp:Qs\n- PH reversible if closed **before 6 months**\n- Moderate VSD failing to close with Qp:Qs **>1.5** is significant\n- Perimembranous VSDs unlikely to close spontaneously\n- Heart block risk **1–2%** (His near inferior margin of perimembranous defect)",
+  "a": "- Unrestrictive: **no gradient** on echo, RV pressure systemic, very large defect, high Qp:Qs\n- PH reversible if closed **before 6 months**\n- Moderate VSD failing to close with Qp:Qs **>1.5** is significant\n- Perimembranous VSDs close less often (about a third) than muscular (about two-thirds)\n- Heart block risk **1–2%** (His near inferior margin of perimembranous defect)",
   "sec": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
   "src": "Mussa 2024 London Deanery slides",
   "tag": "decision"

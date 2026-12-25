@@ -106,7 +106,7 @@
  },
  {
   "q": "How should a baby on prostaglandin be managed during the infusion and for transfer?",
-  "a": "- Saturation **75–80%** (teaching 75–85%); lowest oxygen, preferably air\n- Fluid boluses **10 mL/kg**; keep pH alkalotic; inotropes for shock\n- Ventilator on standby; intubate before transfer or travel with a team that can\n- Threshold to treat is low: start on suspicion; echo first ideal but must not delay",
+  "a": "- Saturation **75–80%** (teaching 75–85%); lowest oxygen, preferably air\n- Fluid boluses **10 mL/kg**; correct acidosis to normal pH (**no induced alkalosis if systemic flow is duct-dependent**); inotropes for shock\n- Ventilator on standby; intubate before transfer or travel with a team that can\n- Threshold to treat is low: start on suspicion; echo first ideal but must not delay",
   "sec": "Duct-dependent circulations",
   "src": "Aggarwal 2011",
   "tag": "decision"
@@ -169,7 +169,7 @@
  },
  {
   "q": "Classify VSDs and give the key facts about their natural history and closure.",
-  "a": "- **30%** of CHD\n- Perimembranous (conduction on postero-inferior rim), muscular (may be multiple), doubly committed juxta-arterial (cusp prolapse, AR)\n- Perimembranous unlikely to close\n- PH reversible if closed **before 6 months**; Qp:Qs **>1.5** significant\n- Closure: patch or device; heart block **1–2%**",
+  "a": "- **30%** of CHD\n- Perimembranous (conduction on postero-inferior rim), muscular (may be multiple), doubly committed juxta-arterial (cusp prolapse, AR)\n- Perimembranous close less often (about a third) than muscular (about two-thirds)\n- PH reversible if closed **before 6 months**; Qp:Qs **>1.5** significant\n- Closure: patch or device; heart block **1–2%**",
   "sec": "Septal defects",
   "src": "London Deanery congenital teaching 2024",
   "tag": "classification"

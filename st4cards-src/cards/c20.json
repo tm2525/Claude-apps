@@ -127,7 +127,7 @@
  },
  {
   "q": "What are the echo thresholds for severe primary and severe secondary MR in the TSRA chapter?",
-  "a": "- Primary: VC **≥0.7 cm**, EROA **≥0.4 cm²**, RVol **≥60 mL**, RF **≥50%**, jet **>40% of LA**\n- Secondary: RVol **>30 mL** (as printed), RF ≥50%, EROA **≥0.2 cm²**",
+  "a": "- Primary: VC **≥0.7 cm**, EROA **≥0.4 cm²**, RVol **≥60 mL**, RF **≥50%**, jet **>40% of LA**\n- Secondary: RVol **>30 mL** (as printed), RF ≥50%, EROA **≥0.2 cm²** (older cut-offs; now ≥0.4, or ≥0.3 if elliptical or low flow)",
   "sec": "Transcatheter mitral valve procedures (TSRA)",
   "src": "TSRA Review ch. 63 (2020 ACC/AHA as quoted)",
   "tag": "number"

@@ -50,7 +50,7 @@
  },
  {
   "q": "How is a patient put back on bypass after emergency resternotomy, and what is the aftercare?",
-  "a": "- Heparin **30,000 IU** to the patient plus **10,000 IU** in the reservoir; **no ACT needed** (IIa C)\n- Aortic and RA cannulae may go in without purse-strings; connect **venous cannula first** (RA pressure high)\n- Afterwards antiseptic wash-out and antibiotics (IIa B); infection in about **5%** of survivors\n- Temperature **32-36°C for ≥24 h** if comatose",
+  "a": "- Heparin **30,000 IU** to the patient plus **10,000 IU** in the reservoir; **no ACT needed** (IIa C)\n- Aortic and RA cannulae may go in without purse-strings; connect **venous cannula first** (RA pressure high)\n- Afterwards antiseptic wash-out and antibiotics (IIa B); infection in about **5%** of survivors\n- If comatose: **prevent fever, ≤37.5°C** (RCUK 2025; STS 2017 said 32-36°C)",
   "sec": "1. Cardiac arrest after cardiac surgery and emergency resternotomy",
   "src": "Cardiac 10, 17; STS 2017 expert consensus (Dunning)",
   "tag": "drug"
@@ -99,7 +99,7 @@
  },
  {
   "q": "What are the first steps in suspected tamponade after cardiac surgery?",
-  "a": "1. Call surgeon; theatre or bedside set ready\n2. Check drains patent\n3. Avoid positive pressure and diuretics; a short fluid bolus may help (ESC 2025)\n4. Echo if time: RV diastolic collapse **over a third of the cycle**, fixed vena cava; don't wait if unstable\n- Then **re-sternotomy, not a needle** early after surgery; unstable: reopen at bedside (re-explore I B, PBM 2024)",
+  "a": "1. Call surgeon; theatre or bedside set ready\n2. Check drains patent\n3. Avoid positive pressure and diuretics; a short fluid bolus may help (ESC 2025)\n4. Echo if time: **RA collapse over a third of the cycle**, RV diastolic collapse, fixed vena cava; don't wait if unstable\n- Then **re-sternotomy, not a needle** early after surgery; unstable: reopen at bedside (re-explore I B, PBM 2024)",
   "sec": "2. Tamponade after cardiac surgery",
   "src": "Cardiac 16, 17; TSRA ch. 86, 116; FRCS Atlas notes",
   "tag": "decision"
@@ -211,7 +211,7 @@
  },
  {
   "q": "What are the three types of protamine reaction and how is each treated?",
-  "a": "- **Type I** (fast injection, hypotension): stop, support\n- **Type II** (anaphylaxis): stop, steroids, antihistamine\n- **Type III** (pulmonary vasoconstriction, RV failure): stop, **full heparin, back on bypass**",
+  "a": "- **Type I** (fast injection, hypotension): stop, support\n- **Type II** (anaphylaxis): stop, **ADRENALINE** (titrated IV), oxygen, fluid, back on bypass if refractory\n- **Type III** (pulmonary vasoconstriction, RV failure): stop, **full heparin, back on bypass**",
   "sec": "4. Massive air embolism and other emergencies on bypass",
   "src": "Cardiac 14; TSRA ch. 49",
   "tag": "classification"
@@ -239,7 +239,7 @@
  },
  {
   "q": "How are a divided mammary graft, air and an entered aorta managed at redo sternotomy?",
-  "a": "- **Mammary divided**: bypass at once; perfuse the graft or its territory; regraft\n- **Air**: head down, CO2 in the field, vent the aorta\n- **Aorta entered**: cool to **20-22°C**, circulatory arrest with brain perfusion, then open the whole sternum",
+  "a": "- **Mammary divided**: bypass at once; perfuse the graft or its territory; regraft\n- **Air**: head down, CO2 in the field, vent the aorta\n- **Aorta entered by the saw**: cool to **25°C** and lower the flow before opening. **Aneurysm entered**: **20-22°C**, circulatory arrest with brain perfusion",
   "sec": "5. Injury at redo sternotomy",
   "src": "Cardiac 11; ST4 course notes; TSRA",
   "tag": "decision"

@@ -234,7 +234,7 @@ Added 21 November 2026 from Hopewell S, Chan A-W, Collins GS, Hróbjartsson A, M
 - A sample size calculation states: the primary outcome and time point; the expected result in each group (event rates, or mean and SD for a continuous outcome); the significance level (α) and whether two-sided; the **power**; the target number per group; inflation for attrition; and the software or formula.
 - **Type I error** (false positive) is the significance level α. **Type II error** (false negative) is β; **power = 1 − β**, the probability of detecting the planned clinically important difference if it exists.
 - Smaller differences need far larger trials, and the relation is not linear. **Post hoc power calculations should not be reported**: they mislead.
-- **Interim analyses**: five unadjusted looks, each at P = 0.05, raise the overall false-positive rate to about **19%**. Group sequential stopping rules must be prespecified, and the report should say who decided to stop and whether they were blinded.
+- **Interim analyses**: five unadjusted looks, each at P = 0.05, raise the overall false-positive rate to about 14%, and ten looks to about 19% (CONSORT prints 19% for five). Group sequential stopping rules must be prespecified, and the report should say who decided to stop and whether they were blinded.
 
 ### P values, confidence intervals and subgroups (items 21a, 21d, 26, 28)
 - Give the **effect estimate with its 95% CI** and exact P values (P = 0.001, not P < 0.05). Give a CI for the **difference** between groups, not a separate CI for each group (the E&E calls the latter a common error).
@@ -303,7 +303,7 @@ Fudulu et al. (2024) compared off-pump with on-pump CABG in severe renal impairm
 - **8,628** patients (1,142 off-pump, 7,486 on-pump) → **1,141 matched pairs**: 1:1 nearest-neighbour matching without replacement.
 - Matched on: age, sex, AF, neurological dysfunction, hypertension, BMI, creatinine, recent MI, pulmonary disease, CCS class, NYHA class, pulmonary hypertension, diabetes, LV function, peripheral vascular disease and urgency.
 - **Balance check**: standardised mean differences on a Love plot, adequate if **below 0.1**. The paper does not state how the score was estimated or the caliper width; an appraiser should ask.
-- Results (matched): mortality OR 1.05 (95% CI 0.72 to 1.54); stroke OR 1.7 (0.86 to 3.38); dialysis OR 0.7 (0.56 to 1.05); return to theatre for bleeding OR 1.53 (1.04 to 2.24), more with on-pump.
+- Results (matched): mortality OR 1.05 (95% CI 0.72 to 1.54); stroke OR 1.7 (0.86 to 3.38); dialysis OR 0.77 (0.56 to 1.05); return to theatre for bleeding OR 1.53 (1.04 to 2.24), more with on-pump.
 - The authors acknowledge that **residual confounding** can remain. Matching balances only the measured variables, and unmatched patients are dropped, so the result applies to the matched population.
 
 Viva wording: "Propensity matching pairs treated and untreated patients with similar measured characteristics, so it balances measured confounders only. I would check the covariates, the caliper, standardised differences under 0.1 after matching, and how many patients were lost to matching."
@@ -454,7 +454,7 @@ Added 21 November 2026 from NICE, *Tobacco: preventing uptake, promoting quittin
 | 1.14.20 to 1.14.21 | People who must abstain temporarily in hospital: encourage licensed nicotine products, with behavioural support |
 | 1.14.25 to 1.14.26 | Hospital pharmacies stock the recommended products; access at all times |
 
-**Which treatments work best (1.12.7 and 1.12.8)**: with behavioural support, **varenicline**, **cytisinicline**, **combination short- plus long-acting NRT** and **nicotine e-cigarettes** are more likely to succeed; **bupropion**, short-acting NRT alone and long-acting NRT alone are less likely. Offer behavioural support whatever the choice (1.12.5). Do not offer varenicline, cytisinicline or bupropion under 18, or cytisinicline at 66 and over (1.12.4). E-cigarettes: explain they are not licensed medicines, long-term harms are unknown, they are likely far less harmful than smoking, and the aim is to stop tobacco completely (1.12.14). Cytisinicline was not in the sections read.
+**Which treatments work best (1.12.7 and 1.12.8)**: with behavioural support, **varenicline**, **cytisinicline**, **combination short- plus long-acting NRT** and **nicotine e-cigarettes** are more likely to succeed; **bupropion**, short-acting NRT alone and long-acting NRT alone are less likely. Offer behavioural support whatever the choice (1.12.5). Do not offer varenicline, cytisinicline or bupropion under 18, or cytisinicline at 66 and over (1.12.4). E-cigarettes: explain they are not licensed medicines, long-term harms are unknown, they are likely far less harmful than smoking, and the aim is to stop tobacco completely (1.12.14). 
 
 ## Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)
 
@@ -649,7 +649,7 @@ The GMC approved the update on **14 January 2026** for adoption in August 2026. 
 | Rotation | Rotate through more than one unit where geography allows |
 | Syllabus levels | Level 2 now reads "under direct supervision"; level 4 is "a day-one UK consultant surgeon" |
 | Minimal access | Minimal access incisions (coronary, aortic, mitral) and minimal access vein harvest added; technical levels lowered from 2/3/3/2/2 to 1/2/2/1/1 |
-| Valve levels lowered | Mitral repair 1/3/4/1/1 to 1/2/3/1/1; sutureless AVR 2/3/4 to 1/2/3; minimally invasive mitral 1/2/3 to 1/2/2 |
+| Valve levels lowered | Mitral repair 1/3/4/1/1 to 1/2/3/1/1; sutureless AVR 2/3/4 to 1/2/3; minimally invasive aortic valve replacement 1/2/3 to 1/2/2 |
 | Aorta | Non-A non-B dissection, frozen elephant trunk and head and neck debranching (knowledge) added; acute type A dissection raised from 1/1/2/1/1 to 1/2/3/1/1 |
 | AF | Standalone surgical AF knowledge added (convergent procedures); levels lowered from 2/3/3/1/1 to 1/2/2/1/1 |
 | Thoracic | Robotic incisions and mediastinal exploration added; "secondary" removed from pneumothorax surgery; robotic lung volume reduction added; diaphragmatic surgery and LVRS added to major cases |

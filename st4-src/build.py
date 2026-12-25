@@ -185,6 +185,8 @@ def md_to_sections(slug, text):
         return '\n' + k + '\n'
     text = re.sub(r'^!calc\s+(\w+)\s*$', calcgo, text, flags=re.M)
     text = re.sub(r'^(\d+\. .*)\n(- )', r'\1\n\n\2', text, flags=re.M)
+    # a table needs a blank line before its header row, or it prints as raw text
+    text = re.sub(r'^((?!\s*\|).*\S.*)\n(\|.*\|[ \t]*\n\|[ :|-]+\|[ \t]*$)', r'\1\n\n\2', text, flags=re.M)
     html = markdown.markdown(text, extensions=['tables', 'sane_lists'])
     for k, v in toks.items():
         html = html.replace(f'<p>{k}</p>', v)
@@ -240,7 +242,7 @@ def load_pages():
 def block_html(r):
     if 'fig' in r:
         return fig_html(r['fig'], r['caption'])
-    h = markdown.markdown(r['md'], extensions=['tables', 'sane_lists'])
+    h = markdown.markdown(re.sub(r'^((?!\s*\|).*\S.*)\n(\|.*\|[ \t]*\n\|[ :|-]+\|[ \t]*$)', r'\1\n\n\2', r['md'], flags=re.M), extensions=['tables', 'sane_lists'])
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'<p>(Sources?: )', r'<p class="src">\1', h)
     return '<div class="addtab">' + h + '</div>'

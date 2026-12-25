@@ -162,7 +162,7 @@
 
 <details class="fc"><summary>Which trials validated iFR, and what did 5-year pooled follow-up show?</summary><div class="fca">DEFINE-FLAIR and iFR-SWEDEHEART.<br>5-year pooled:<br>- 2% absolute increase in all-cause death with iFR<br>- No more unplanned revascularisation or non-fatal MI<br>- Deferral 50% (iFR) v 45% (FFR); iFR-based deferral safe to 5 years<br>(TSRA ch. 52, older: outcomes &#x27;equivalent&#x27; to FFR)<small>Cardiac 5; ESC 2024 CCS; TSRA ch. 52</small></div></details>
 
-<details class="fc"><summary>Which other resting indices are accepted, and at what class?</summary><div class="fca">Resting Pd/Pa, dPR, RFR or angiography-derived vessel FFR as alternatives: IIb C.<br>(Their thresholds are not given in the notes.)<small>Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 12</small></div></details>
+<details class="fc"><summary>Which other resting indices are accepted, and at what class?</summary><div class="fca">Resting Pd/Pa, dPR, RFR or angiography-derived vessel FFR as alternatives: IIb C.<br>(Thresholds: next card.)<small>Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024) Rec Table 12</small></div></details>
 
 <details class="fc"><summary>Give the thresholds of the resting (non-hyperaemic) pressure ratios.</summary><div class="fca">- iFR &lt;=0.89 (chosen to match FFR 0.80)<br>- RFR &lt;=0.89 (VALIDATE-RFR)<br>- DFR &lt;=0.89 (numerically equivalent to iFR)<br>- Resting Pd/Pa &lt;=0.91 (RESOLVE)<br>- dPR: mean Pd/Pa over all of diastole, correlates with iFR &gt;0.99; its cut-off is not stated in the sources read<small>Michail et al., Non-hyperaemic pressure ratios to guide PCI, Open Heart 2020;7:e001308 (DOI not printed on page) (web, read in full); Alisiddiq et al., Intra-coronary physiology in contemporary PCI, Front Cardiovasc Med 2023;10:1255643, doi 10.3389/fcvm.2023.1255643 (web, read in part: first two thirds)</small></div></details>
 
@@ -218,7 +218,7 @@
 
 <details class="fc"><summary>What did COURAGE show?</summary><div class="fca">2007: PCI added to optimal medical therapy in stable CAD did not reduce death or non-fatal MI over median 4.6 years. Spurred DES and FFR/iFR-guided PCI.<small>Cardiac 5; TSRA ch. 52</small></div></details>
 
-<details class="fc"><summary>What do the notes say about FAME 1 and FAME 2?</summary><div class="fca">- Cited as the evidence base for FFR &lt;=0.80 (with R3F, RIPCORD); FAME also showed poor visual-FFR correlation<br>- TSRA: physiology-guided PCI improved outcomes mainly by reducing urgent revascularisation (reading list: Xaplanteris NEJM 2018, 5-year FFR-guided PCI)<br>- Designs and figures not given in the notes<small>Cardiac 5; ESC 2024 CCS; TSRA ch. 52</small></div></details>
+<details class="fc"><summary>What do the notes say about FAME 1 and FAME 2?</summary><div class="fca">- Cited as the evidence base for FFR &lt;=0.80 (with R3F, RIPCORD); FAME also showed poor visual-FFR correlation<br>- TSRA: physiology-guided PCI improved outcomes mainly by reducing urgent revascularisation (reading list: Xaplanteris NEJM 2018, 5-year FFR-guided PCI)<br>- Designs and figures: see the FAME 1 and FAME 2 cards below<small>Cardiac 5; ESC 2024 CCS; TSRA ch. 52</small></div></details>
 
 <details class="fc"><summary>What was the design of FAME 3?</summary><div class="fca">1,500 patients with three-vessel CAD, no left main; FFR-guided PCI with durable-polymer zotarolimus DES versus CABG.<small>Cardiac 5; ESC 2024 CCS (Vrints, EHJ 2024)</small></div></details>
 

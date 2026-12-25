@@ -708,7 +708,7 @@
  },
  {
   "q": "Where do the FRCS Atlas drafts disagree with TSRA on chest wall and diaphragm facts?",
-  "a": "- **Chondrosarcoma chemo:** TSRA ch. 27 adjuvant chemo for high grade; Atlas: chemo/radio-resistant, R0 only cure\n- **Margin:** TSRA 2/4 cm; Atlas 4 cm + rib above and below\n- **Frequency:** TSRA <1%; Atlas ~5%\n- **Reconstruction:** TSRA >5 cm/≥4 ribs; Atlas 3–4 ribs\n- **Bochdalek left:** TSRA >90%; Atlas 85%\n- **Nuss bar:** TSRA 2 y; Atlas 2–3 y",
+  "a": "- **Chondrosarcoma chemo:** TSRA ch. 27 gives adjuvant chemo for high grade, but **conventional chondrosarcoma is resistant**: R0 surgery is the cure; chemo only for dedifferentiated or mesenchymal types\n- **Margin:** TSRA 2/4 cm; Atlas 4 cm + rib above and below\n- **Frequency:** TSRA <1%; Atlas ~5%\n- **Reconstruction:** TSRA >5 cm/≥4 ribs; Atlas 3–4 ribs\n- **Bochdalek left:** TSRA >90%; Atlas 85%\n- **Nuss bar:** TSRA 2 y; Atlas 2–3 y",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas drafts vs TSRA ch. 26, 27, 29",
   "tag": "viva"

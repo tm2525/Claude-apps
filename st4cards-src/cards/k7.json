@@ -302,7 +302,7 @@
  },
  {
   "q": "Give the key technical numbers for resuscitative thoracotomy and trauma airway injury.",
-  "a": "- Open pericardium **1 cm anterior** to phrenic\n- Adrenaline 1 mg every 3 to 5 min; internal defib **30 J**\n- Aortic cross-clamp tolerated ~**30 min**\n- Trauma pneumonectomy mortality **>50%** (RV failure)\n- Tracheobronchial injury within **2 cm** of carina (TSRA); 2.5 cm (summary)",
+  "a": "- Open pericardium **1 cm anterior** to phrenic\n- Adrenaline 1 mg every 3 to 5 min; internal defib **10 to 20 J** (TSRA says 30)\n- Aortic cross-clamp tolerated ~**30 min**\n- Trauma pneumonectomy mortality **>50%** (RV failure)\n- Tracheobronchial injury within **2 cm** of carina (TSRA); 2.5 cm (summary)",
   "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
   "src": "Thoracic 15; TSRA ch. 114, 115; Thoracic summary",
   "tag": "technique"

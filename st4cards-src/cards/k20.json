@@ -190,7 +190,7 @@
  },
  {
   "q": "What are the echocardiographic signs of tamponade with their thresholds?",
-  "a": "- RA collapse **over 0.34** of cycle (sensitivity >90%, specificity 100%)\n- RV diastolic collapse (over a third of cycle after surgery)\n- IVC **over 20 mm** with **under 50%** fall\n- Mitral E variation **over 25 to 30%**\n- ESC triage score: immediate drainage if **over 6 points** from ≥2 categories (consensus, not validated)",
+  "a": "- RA collapse **over 0.34** of cycle (sensitivity >90%, specificity 100%)\n- RV diastolic collapse\n- IVC **over 20 mm** with **under 50%** fall\n- Mitral E variation **over 25 to 30%**\n- ESC triage score: immediate drainage if **over 6 points** from ≥2 categories (consensus, not validated)",
   "sec": "4. Cardiac tamponade",
   "src": "ESC 2025 Table 17, Figure 12; TSRA ch. 86",
   "tag": "number"

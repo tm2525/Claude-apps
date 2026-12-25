@@ -15,7 +15,7 @@
  },
  {
   "q": "Give the EACTS 2024 stopping intervals for anti-Xa DOACs and dabigatran by renal function.",
-  "a": "**Apixaban, edoxaban, rivaroxaban**: CrCl >50: **48 h**; 30–50: **72 h**; 15–30: **96 h**; <15 not recommended\n**Dabigatran**: CrCl ≥50: **48 h**; 30–49: **96 h**; <30 contraindicated",
+  "a": "**Apixaban, edoxaban, rivaroxaban**: CrCl >50: **48 h**; 30–50: **72 h**; 15–30: **96 h**; <15 not recommended\n**Dabigatran**: CrCl ≥80: **48 h**; 50–79: **72 h** (EHRA 2021; EACTS prints 48 h); 30–49: **96 h**; <30 contraindicated",
   "sec": "Anticoagulants: stopping before cardiac surgery",
   "src": "Cardiac 10; EACTS 2024 Table 5",
   "tag": "number"
@@ -197,7 +197,7 @@
  },
  {
   "q": "Describe the three types of protamine reaction and their management.",
-  "a": "- **Type I** hypotension: stop, support\n- **Type II** anaphylaxis: stop, steroids, antihistamine\n- **Type III** pulmonary vasoconstriction: stop, **re-heparinise fully, back on bypass**",
+  "a": "- **Type I** hypotension: stop, support\n- **Type II** anaphylaxis: stop, **adrenaline** (titrated IV), oxygen, fluid\n- **Type III** pulmonary vasoconstriction: stop, **re-heparinise fully, back on bypass**",
   "sec": "Heparin and protamine (see bypass card)",
   "src": "Cardiac 14",
   "tag": "complication"

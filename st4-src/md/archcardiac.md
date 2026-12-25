@@ -251,7 +251,7 @@ Acute type A dissection is an immediate operation; complicated type B dissection
 
 | Guideline | Key points |
 | --- | --- |
-| EACTS/STS 2024 | Introduces the TEM classification (type, entry site, malperfusion) and the GERAADA risk score; endovascular repair is first-line for almost all distal arch and descending pathology; strongly recommended for complicated acute type B dissection and those with high-risk features; distal bare-metal stent extension (PETTICOAT) IIa when malperfusion persists |
+| EACTS/STS 2024 | Introduces the TEM classification (type, entry site, malperfusion) and the GERAADA risk score; endovascular repair is first-line for almost all distal arch and descending pathology; recommended for complicated acute type B dissection (I, B); with high-risk features TEVAR should be considered in the subacute phase (IIa, C); distal bare-metal stent extension (PETTICOAT) IIa when malperfusion persists |
 | STS/AATS type B dissection, 2022 | Endovascular repair for complicated hyperacute, acute or subacute type B dissection with rupture or malperfusion and suitable anatomy (I); open repair if anatomy is unsuitable (IIa); CSF drainage for paraparesis or paraplegia (IIa) |
 | ESC 2024 and ACC/AHA 2022 | Elective diameter thresholds, in the Echo and CT thresholds tab |
 

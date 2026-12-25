@@ -138,7 +138,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 5
 | Technique | Access and performance | Limitations and complications |
 |---|---|---|
 | EBUS-TBNA | Preferred first step for diagnosis and staging. Stations 2, 4, 7, 10, 11, 12. 2013 meta-analysis: sensitivity about 89%, NPV about 91%, comparable or better than cervical mediastinoscopy | Operator variability; cannot reach para-aortic, paraoesophageal or pulmonary ligament nodes; smaller specimens. Pneumothorax and haemorrhage less than 1.5% |
-| EUS-FNA | Designed for gastric and oesophageal cancer; adds paraoesophageal and pulmonary ligament nodes. Combined EBUS plus EUS: sensitivity 92%, NPV 97%; fewer unnecessary thoracotomies (7% vs 14%) | Needs skilled, trained endoscopists |
+| EUS-FNA | Designed for gastric and oesophageal cancer; adds paraoesophageal and pulmonary ligament nodes. Combined EBUS plus EUS: sensitivity 92%, NPV 97%; fewer unnecessary thoracotomies (7% vs 18%, ASTER) | Needs skilled, trained endoscopists |
 | TTNA | High accuracy | Higher pneumothorax risk |
 | Conventional bronchoscopy | Central tumours with endobronchial involvement or obstruction | Largely replaced by EBUS for nodes |
 | Navigational bronchoscopy | Peripheral lesions | Select centres |
@@ -167,7 +167,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 5
 - Stay extrapleural; risks to the left internal mammary artery and phrenic nerve.
 
 - Other techniques, not widely adopted: extended cervical mediastinoscopy, video-assisted mediastinal lymphadenectomy (VAMLA), transcervical extended mediastinal lymphadenectomy (TEMLA).
-- Restaging after induction therapy: CT and/or PET-CT are adequate.
+- Restaging after induction therapy: TSRA says CT and/or PET-CT are adequate, but European guidelines (ESTS 2014, ERS/ESGE/ESTS 2026) want tissue, by endosonography first.
 
 ### Nodal access by procedure (Table 5-2)
 | Procedure | Stations |
@@ -198,7 +198,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 6
 ### Chest X-ray trials (no RCT has shown a survival benefit)
 | Trial | Design | Result | Limitations |
 |---|---|---|---|
-| Mayo Lung Project | About 11,000 randomised; CXR plus sputum cytology every 4 months for 6 years vs usual care | More cancers found (206 vs 160) but no fall in advanced-stage disease or mortality | About half of controls had a screening CXR; 75% compliance in screened arm; baseline prevalence screen (91 cancers) so no truly unscreened group |
+| Mayo Lung Project | About 11,000 screened at entry, 9,211 randomised; CXR plus sputum cytology every 4 months for 6 years vs usual care | More cancers found (206 vs 160) but no fall in advanced-stage disease or mortality | About half of controls had a screening CXR; 75% compliance in screened arm; baseline prevalence screen (91 cancers) so no truly unscreened group |
 | PLCO | Nearly 155,000 randomised; baseline CXR then annual CXR for 3 years vs usual care | No difference in incidence, stage or survival | Not restricted to high risk; only half were smokers. No baseline screen, so a truly unscreened control |
 
 ### NLST (low-dose CT vs CXR)
@@ -512,7 +512,7 @@ Added 20 November 2026 from "From lung nodule to resection", course teaching sli
 |---|---|---|
 | NLST (2011) | LDCT cut lung cancer mortality 20% vs CXR (age 55 to 74, ≥30 pack-years) | LDCT screening for high-risk groups |
 | NELSON (2020) | Volumetric CT screening cut mortality 24% (men), 33% (women) | Volumetric thresholds better than diameter |
-| JCOG0802 (2022/2025) | Segmentectomy superior OS for ≤2 cm peripheral NSCLC (HR 0.864; 10-year OS 83.6% vs 79.8%) | Segmentectomy for ≤2 cm, CTR >0.5 |
+| JCOG0802 (2022/2025) | Segmentectomy superior OS at 5 years for ≤2 cm peripheral NSCLC (94.3% vs 91.1%, HR 0.663); at 10 years 83.6% vs 79.8%, HR 0.864 (0.668 to 1.119), no longer significant | Segmentectomy for ≤2 cm, CTR >0.5 |
 | CALGB 140503 (2023) | Sublobar non-inferior to lobectomy, peripheral stage IA ≤2 cm | Parenchyma-sparing approach |
 | CheckMate 816 (2022/2025) | Neoadjuvant nivolumab + chemo ×3: pCR 24% vs 2.2%; 5-year OS 65% vs 55% (HR 0.72) | Neoadjuvant chemoimmunotherapy, resectable IB to IIIA |
 | ADAURA (2020/2023) | Osimertinib 3 years adjuvant, EGFR-mutated IB to IIIA: 5-year OS 88% vs 78% (HR 0.49, p<0.001) | Standard for resected EGFR-mutated NSCLC |
@@ -613,7 +613,7 @@ Rationale given: rapid anatomical change, post-obstructive pneumonia, changed pl
 | Preop CT | Within 4 weeks | 4 to 6 weeks if stable |
 | Operation | Sleeve or pneumonectomy may be needed | VATS lobectomy or segmentectomy |
 | Frozen section | Mandatory for bronchial margin | Recommended for sublobar margins |
-| SABR | Not for ultra-central (within 2 cm of proximal bronchial tree) | Preferred site (3 to 5 fractions) |
+| SABR | Central (within 2 cm of proximal bronchial tree): 5 to 8 fractions, never 3; ultra-central (touching the bronchial tree): not routine | Preferred site (3 to 5 fractions) |
 
 Speaker notes (attributed to NICE and ESTS):
 - Peripheral: image-guided biopsy when it guides treatment; biopsy an enlarged node before the primary if nodal stage changes management; CT-guided biopsy has higher yield than radial EBUS for lesions <2 cm but more pneumothorax.
@@ -726,7 +726,7 @@ Added 20 November 2026 from "From lung nodule to resection", course teaching sli
 | Frailty | Prehabilitation 2 to 6 weeks, reassess; SABR if no better | NICE NG122; ESTS |
 | Declines surgery | SABR (stage I to II); systemic therapy (III to IV) | NICE NG122; AATS 2023 |
 
-SABR indications as listed: stage I (T1 to T2a N0 M0), medically inoperable or declines surgery; peripheral (>2 cm from central airways for 3 fractions); VO2 max <10 or ppoFEV1/ppoDLCO <30%; 54 Gy in 3 fractions peripheral, 5 fractions central or ultra-central; local control 90 to 95% at 3 years for T1.
+SABR indications as listed: stage I (T1 to T2a N0 M0), medically inoperable or declines surgery; peripheral (>2 cm from central airways for 3 fractions); VO2 max <10 or ppoFEV1/ppoDLCO <30%; 54 Gy in 3 fractions peripheral, 5 (or 8) fractions central; ultra-central not routinely treated with SABR; local control 90 to 95% at 3 years for T1.
 
 ### Operation choice (slide 17)
 
@@ -749,13 +749,13 @@ The pneumonectomy row (ppoFEV1 >40% required) sits awkwardly with slide 14 (ppo 
 | Design | Phase III RCT, Japan, n = 1106 | Phase III RCT, USA/Canada/Australia, n = 697 | Labelled in deck as retrospective, historical control. **Corrected 23 December 2026: it was a randomised trial (247 patients, 125 lobectomy and 122 limited resection; De Zoysa 2012 review, in Thoracic 9)** |
 | Population | Clinical IA, <2 cm, CTR >0.5 | Peripheral IA, <2 cm | Stage I, all sizes |
 | Comparison | Anatomical segmentectomy vs lobectomy | Sublobar vs lobectomy | Sublobar vs lobectomy |
-| Primary end point | OS (superiority) | DFS (non-inferiority) | OS |
-| 5-year OS | 94.3% vs 91.1%; HR 0.864 | No significant difference | Lobectomy superior |
+| Primary end point | OS (non-inferiority; superiority then shown) | DFS (non-inferiority) | OS |
+| 5-year OS | 94.3% vs 91.1%; HR 0.663 | No significant difference | Lobectomy superior |
 | 10-year OS | 83.6% vs 79.8% | Not reported | – |
 | Local recurrence | Higher with segmentectomy (11.2% vs 5.8%) | Similar | Higher with sublobar |
 
 - Anatomical segmentectomy preferred over wedge for <2 cm peripheral NSCLC with CTR >0.5; JCOG0802 used anatomical segmentectomy only.
-- Lobectomy remains standard for >2 cm or CTR <0.5.
+- Lobectomy remains standard for solid-dominant tumours >2 cm; ground-glass-dominant tumours (CTR 0.5 or less) up to 3 cm can have segmentectomy (JCOG1211).
 - CALGB 140503 confirms non-inferiority in a Western cohort.
 
 ### Neoadjuvant therapy (slide 19)
@@ -780,7 +780,7 @@ The pneumonectomy row (ppoFEV1 >40% required) sits awkwardly with slide 14 (ppo 
 | IB | ALK | Alectinib 2 years | ALINA DFS HR 0.24 |
 | IB | EGFR/ALK negative | Controversial; consider if >4 cm, VPI, vascular invasion, poorly differentiated | LACE (borderline) |
 | II to IIIA | EGFR | Cisplatin doublet × 4, then osimertinib 3 years | ADAURA + LACE |
-| II to IIIA | ALK | Cisplatin doublet × 4, then alectinib 2 years | ALINA + LACE |
+| II to IIIA | ALK | Alectinib 2 years, given instead of chemotherapy | ALINA (alectinib vs platinum doublet) |
 | II to IIIA | EGFR/ALK negative, PD-L1 >1% | Cisplatin doublet × 4, then atezolizumab or pembrolizumab | IMpower010; PEARLS |
 | II to IIIA | EGFR/ALK negative, PD-L1 <1% | Cisplatin doublet × 4 | LACE |
 
@@ -878,7 +878,7 @@ Added 20 November 2026 from Tobin's own notes taken at the ST4 course NICE NG122
 | Category | Notes as taken |
 |---|---|
 | T1 | <3 cm, surrounded by lung or visceral pleura, lobar or peripheral bronchus |
-| T2 | >3 to 4 cm (notes say "<4"), or main bronchus without carina, or visceral pleural invasion |
+| T2 | >3 to 5 cm (T2a >3 to 4, T2b >4 to 5; notes say "<4"), or main bronchus without carina, or visceral pleural invasion |
 | T3 | >5 to 7 cm, or parietal pleura, chest wall, pericardium, phrenic nerve, azygos vein |
 | T4 | >7 cm, or mediastinum, thymus, trachea, carina, recurrent laryngeal nerve, vagus, oesophagus, diaphragm |
 | N0 / N1 / N2 / N3 | None / ipsilateral (hilar) / ipsilateral mediastinal / contralateral |
@@ -942,7 +942,7 @@ Added 20 November 2026 from Tobin's own notes taken at the ST4 course NICE NG122
 
 ### Case 6: 65 mm lesion, EBUS-negative N0
 
-- Solid core with surrounding GGN; measure the whole nodule, not only the solid part. 65 mm = T3 (stage II); mediastinal invasion would be T4.
+- Solid core with surrounding GGN; record the whole nodule, but clinical T comes from the solid part. 65 mm = T3 (stage II); mediastinal invasion would be T4.
 - Options discussed: chemoradiotherapy versus radical radiotherapy; SABR guidelines (up to about 6 cm as noted); neoadjuvant or perioperative therapy.
 - CheckMate 816 (IB to IIIA): surgery performed 83.2% vs 75.4%. Target group noted: N2a, single-station N2 and >4 cm.
 - KEYNOTE-671: perioperative pembrolizumab, stage II to IIIB.
@@ -988,7 +988,7 @@ Added 20 November 2026 from Tobin's own notes taken at the ST4 course NICE NG122
 
 - High dose in few fractions; 3, 5 and 8 fractions standard (a 3/5/8 versus single fraction trial mentioned); e.g. 4 × 15 Gy. Thermoplastic mask.
 - Organs at risk: heart, descending aorta, great vessels; the bronchial tree is the biggest risk (necrosis): not within 1 cm of the bronchial tree; 8 fractions possible at 1 to 2 cm.
-- Dosing as noted: central 54 Gy in 3 fractions; peripheral near chest wall (rib fracture risk) 55 Gy in 5 fractions; near aorta 8 fractions. Not suitable if right next to the heart.
+- Dosing: peripheral, well clear of the chest wall and airways, 54 Gy in 3 fractions; peripheral near chest wall (rib fracture risk) 55 Gy in 5 fractions; near aorta 8 fractions. Not suitable if right next to the heart.
 - Planning CT: tumour may move with breathing or be tethered; 10 CT scans in quick succession are reconstructed with extra margins, then a coarse CT.
 
 | Study (as noted) | Finding |

@@ -650,8 +650,8 @@ Chest wall invasion alone does not make a tumour unresectable; with mediastinal 
 
 The inlet compartments and the approach are in the existing figure d8_pancoast_inlet.
 
-- At least T3 from chest wall invasion. T4 with invasion of the brachial plexus (Beer gives roots above C8), the vertebral body or spinal canal, or the subclavian vessels (Beer; Foroulis).
-- MRI is better than CT for the inlet: it shows plexus, vertebral, epidural and vascular invasion and agrees more closely with operative findings (Foroulis; ACR; NICE 1.2.4 in this tab). CT confirms destruction of the first two ribs (Foroulis).
+- At least T3 from chest wall invasion. T4 with invasion of the brachial plexus (roots at C8 or above; T1 and T2 roots alone are T3), the vertebral body or spinal canal, or the subclavian vessels (Beer; Foroulis).
+- MRI is better than CT for the inlet: it shows plexus, vertebral, epidural and vascular invasion and agrees more closely with operative findings (Foroulis; ACR; NICE 1.2.7 in this tab). CT confirms destruction of the first two ribs (Foroulis).
 - Absolute contraindications in Foroulis: distant metastasis, N2 or N3, plexus above T1, over 50% of a vertebral body, oesophageal or tracheal invasion. Subclavian vein can be ligated and the artery reconstructed.
 - Foroulis cites ACCP 2007 and SIGN 2005 for mediastinoscopy before resection even when CT and PET are negative; N2 disease carries 0 to 10% five-year survival.
 

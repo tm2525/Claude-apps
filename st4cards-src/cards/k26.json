@@ -519,7 +519,7 @@
  },
  {
   "q": "What are the GOLD spirometric grades and the A, B, E groups?",
-  "a": "- Post-bronchodilator FEV1/FVC **under 0.70**; FEV1 ≥80% / 50–79% / 30–49% / <30% = GOLD 1–4\n- **A**: 0–1 exacerbation, no admission; mMRC 0–1 or CAT under 10\n- **B**: same exacerbations; mMRC 2+ or CAT 10+\n- **E**: 2+ exacerbations or 1 with admission (C and D merged; dated GOLD 2025 v 2023 report)",
+  "a": "- Post-bronchodilator FEV1/FVC **under 0.70**; FEV1 ≥80% / 50–79% / 30–49% / <30% = GOLD 1–4\n- **A**: no exacerbation in the past year (GOLD 2026); mMRC 0–1 or CAT under 10\n- **B**: same exacerbations; mMRC 2+ or CAT 10+\n- **E**: **1 or more** moderate or severe exacerbations (GOLD 2026; before: 2+, or 1 with admission)",
   "sec": "Liver and COPD",
   "src": "GPnotebook and BMJ Best Practice citing GOLD 2025 (secondary); Thoracic 14",
   "tag": "classification"

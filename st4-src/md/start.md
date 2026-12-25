@@ -23,8 +23,12 @@ Each day has a summary tab with numbered topic tabs beneath it.
 | 8 MDT cases and teaching points | MDT cases and teaching points |
 | Cardiac | The cardiac day summary |
 | 1 Mitral valve | Mitral and tricuspid: indications, trials, technique |
-| 8 Endocarditis | Surgical AF ablation and appendage occlusion; endocarditis |
-| 4 Aortic valve | Aortic valve and TAVI, coronary surgery, aortic dissection, cardiac sources |
+| 2 Tricuspid valve | Tricuspid assessment, repair and endocarditis in people who inject drugs |
+| 4 Aortic valve | Aortic valve, TAVI, Ross and Ozaki |
+| 5 Coronary surgery | Indications, conduits, trials, mechanical complications |
+| 6 Aorta | Root, arch, descending and thoracoabdominal aorta; dissection |
+| 7 AF surgery | Ablation and appendage closure |
+| 8 Endocarditis | Diagnosis, indications, timing and operative strategy |
 | 9 TOE and CT | Intraoperative TOE and cardiac CT (diagrams) |
 | 10 Perioperative and safety | From the handbook: anaesthesia, enhanced recovery, medication, bypass safety, arrest, bleeding, rescue |
 | Congenital | The congenital day summary |
@@ -59,7 +63,7 @@ A snapshot of every tab (taken 18 November 2026, 86 diagrams, with search and of
 
 ## Interactive course pack (74 pages), added 18 November 2026
 
-This tab is in the doc only, not in the public iPad app, so the faculty list is kept here.
+The faculty list is in the Claude doc, not in this public app.
 
 ### What the pack contains
 
@@ -85,43 +89,6 @@ This tab is in the doc only, not in the public iPad app, so the faculty list is 
 
 ST4: Core Cardiothoracic Surgery Course, Getinge Facility, Derby, 17 to 19 November 2026. Supported by industry partners (logos only in the pack).
 
-### Course directors
+### Course directors, faculty and speakers
 
-| Name | Role | Hospital |
-| --- | --- | --- |
-| Rajdeep Bilkhu | Consultant Cardiac Surgeon | Guy's and St Thomas' NHS Foundation Trust, London |
-| Antonio Bivona | Consultant Cardiac Surgeon | Basildon Hospital, Mid and South Essex NHS Foundation Trust |
-| Shafi Mussa | Consultant Congenital Cardiac Surgeon | University Hospitals of Bristol and Weston NHS Foundation Trust |
-| Nathan Burnside | Consultant Thoracic Surgeon | Nottingham University Hospitals |
-
-### Faculty
-
-| Day | Name | Role | Hospital |
-| --- | --- | --- | --- |
-| Cardiac | Alessia Rossi | Consultant Cardiac Surgeon | Basildon Hospital |
-| Cardiac | Alexia Farrugia | Consultant Cardiothoracic Radiologist | Mid and South Essex NHS Foundation Trust |
-| Cardiac | Maria Maccaroni | Consultant Cardiac Anaesthetist | Basildon Hospital |
-| Cardiac | Mitul Patel | Consultant Cardiac Anaesthetist | St Thomas' Hospital, London |
-| Congenital | Shafi Mussa | Consultant Congenital Cardiac Surgeon | University Hospitals of Bristol and Weston |
-| Congenital | Imran Saeed | Consultant Congenital Cardiac Surgeon | University Hospitals Leicester |
-| Thoracic | Helen Weaver | Consultant Thoracic Surgeon | Glenfield Hospital |
-| Thoracic | Michael Shackcloth | Consultant Thoracic Surgeon | Liverpool Heart and Chest Hospital |
-| Thoracic | Sangary Kathirgamakarthigeyan | Consultant Oncologist | Nottingham University Hospitals |
-| Thoracic | Cheika Kennedy | Consultant Oncoradiologist | Nottingham University Hospitals |
-| Thoracic | Harry Pick | Respiratory Physician | Nottingham University Hospitals |
-
-### Cardiac day speakers (from the programme)
-
-| Session | Speaker |
-| --- | --- |
-| Transoesophageal echocardiography for surgeons | M Patel |
-| Cardiac CT interpretation | A Farrugia |
-| Cardiac tumours | A Bivona |
-| Perioperative management and ERACS | M Maccaroni |
-| Mitral valve disease: repair and replacement | A Rossi |
-| Surgical management of atrial fibrillation (practical) | R Bilkhu |
-| Tricuspid valve surgery | R Bilkhu |
-| Endocarditis: timing and operative strategy | A Ferrara |
-| Mitral and tricuspid wetlabs | All faculty |
-
-The thoracic and congenital programmes in the pack do not name speakers by session.
+Names are kept in the Claude doc only, because this app is public.

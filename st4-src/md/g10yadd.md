@@ -22,7 +22,7 @@ Variant: the **reverse subclavian flap** turns the artery the other way to enlar
 
 | Series | Recoarctation |
 |---|---|
-| Older children (Pandey 2006; Barreiro 2007, cited by Beckmann) | 0 to 3% |
+| Older children (Pandey 2006; Barreiro 2007, cited by Beckmann) | 0 to 3% (subgroup not stated; the same two papers give 15% and 11% below) |
 | Neonates (Beekman 1986, cited by Beckmann) | Up to 23% |
 | Barreiro 2007 / Pandey 2006 / Brown 2009 (Beckmann Table 1) | 11% at 6.7 years / 15% at 14 years / 8% at 14.2 years |
 | Adams 2013: 55 infants, 1966 to 1991, mean follow-up 22 years | Reintervention for recoarctation in 3 (reported as 6.6%); hospital deaths 7, linked to earlier era; no arm complications seen |

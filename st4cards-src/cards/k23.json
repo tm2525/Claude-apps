@@ -218,7 +218,7 @@
  },
  {
   "q": "What did the CTSN surgical ablation trial and the hybrid ablation trials show?",
-  "a": "- **CTSN** (2015, mitral surgery, persistent AF): freedom from AF at 1 y **63% vs 29%**; pacemakers 21.5 vs 8.1 per 100 pt-years\n- Hybrid vs catheter: **CEASE-AF** 71% vs 39%; **HARTCAP-AF** 89% vs 41%; **CONVERGE** 65% vs 37%\n- Hybrid for persistent AF",
+  "a": "- **CTSN** (2015, mitral surgery, persistent AF): freedom from AF at 1 y **63% vs 29%**; pacemakers 21.5 vs 8.1 per 100 pt-years\n- Hybrid vs catheter: **CEASE-AF** 71% vs 39%; **HARTCAP-AF** 89% vs 41%; **CONVERGE** 67.7% vs 50.0% (65% vs 37% in long-standing persistent AF)\n- Hybrid for persistent AF",
   "sec": "Endocarditis, aorta and AF",
   "src": "Gillinov NEJM 2015 (checked 25 Nov 2026); STS 2023",
   "tag": "trial"

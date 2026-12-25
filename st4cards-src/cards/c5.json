@@ -974,7 +974,7 @@
  },
  {
   "q": "How do you settle an intermediate left main lesion with FFR or IVUS?",
-  "a": "- **FFR ≤0.80 / iFR ≤0.89** (LM studies mostly 0.75); ESC 2024 **IIa A**\n- Downstream LAD/Cx disease makes LM FFR **read too high**: cut-off 0.85 proposed, or IVUS\n- **IVUS MLA >6 mm²: defer** (LITRO 97.7% free of cardiac death at 3 yrs); **5–6: add physiology**; **<5: treat** (Asian cut-offs lower); ESC 2024 **IIa B**\n- **>90%** needs no physiology; IVUS preferred at ostium (OCT penetrates only 1–2 mm)",
+  "a": "- **FFR ≤0.80 / iFR ≤0.89** (LM studies mostly 0.75); ESC 2024 **IIa A**\n- Downstream LAD/Cx disease makes LM FFR **read too high**: cut-off 0.85 proposed, or IVUS\n- **IVUS MLA >6 mm²: defer** (LITRO 97.7% free of cardiac death at 2 yrs); **5–6: add physiology**; **<5: treat** (Asian cut-offs lower); ESC 2024 **IIa B**\n- **>90%** needs no physiology; IVUS preferred at ostium (OCT penetrates only 1–2 mm)",
   "sec": "Reading a coronary angiogram, part 2: the right coronary, dominance, grading a stenosis and the left main",
   "src": "Kayaert 2021; Cho 2019; ESC 2024 (Cardiac 5)",
   "tag": "number"
@@ -1163,7 +1163,7 @@
  },
  {
   "q": "Describe the RAPS trial.",
-  "a": "- **561** patients, each own control: radial to circumflex and vein to RCA or reverse; IMA to LAD\n- Under 80, 3VD, EF >35%, target ≥1.5 mm with ≥70%\n- 1 yr: occlusion **8.2% radial v 13.6% vein**; string sign 7.0% v 0.9%\n- Late: complete occlusion **8.9% v 17.8%** (OR 0.50)",
+  "a": "- **561** patients, each own control: radial to circumflex and vein to RCA or reverse; IMA to LAD\n- Under 80, 3VD, EF >35%, target ≥1.5 mm with ≥70%\n- 1 yr: occlusion **8.2% radial v 13.6% vein**; string sign 7.0% v 0.9%\n- Late: complete occlusion **8.9% v 18.6%** (P = 0.002)",
   "sec": "Conduit harvest in drawings 2: radial artery harvest, endoscopic harvest, spasm and complications",
   "src": "RAPS (ACC summary)",
   "tag": "trial"
@@ -1359,7 +1359,7 @@
  },
  {
   "q": "What does the TSRA chapter quote on off-pump, ART, REGROUP, RADIAL and TTFM?",
-  "a": "- CORONARY, ROOBY no 30-day difference; ROOBY 5 yrs more deaths off-pump (**15.2% v 11.9%**)\n- ART HR 0.96; sternal complications 2–3× with BIMA\n- REGROUP HR 1.12; RADIAL pooled (1,305) HR **0.67**, occlusion HR 0.44\n- TTFM: sensitivity **0.25–0.46**, specificity 0.94–0.98; abnormal if flow <15 (arterial) or <20 (vein) mL/min, PI ≥~5, DF <50%",
+  "a": "- CORONARY, ROOBY no 30-day difference; ROOBY 5 yrs more deaths off-pump (**15.2% v 11.9%**)\n- ART HR 0.96; sternal complications 2–3× with BIMA\n- REGROUP HR 1.12; RADIAL pooled (1,036) HR **0.67**, occlusion HR 0.44\n- TTFM: sensitivity **0.25–0.46**, specificity 0.94–0.98; abnormal if flow <15 (arterial) or <20 (vein) mL/min, PI ≥~5, DF <50%",
   "sec": "Viva case: stable ischaemic heart disease and CABG (TSRA Clinical Scenarios ch. 34)",
   "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 34",
   "tag": "trial"
@@ -1373,7 +1373,7 @@
  },
  {
   "q": "What curveballs does the stable CAD scenario include on arterial grafting, moderate AS and carotid disease?",
-  "a": "- Total arterial grafting: **≤60** with few comorbidities (IIb C); LIMA-LAD always\n- **Moderate AS** (mean 28 mmHg) at CABG: replace (I C); mild calcified AS: may consider (IIb C)\n- Previous stroke + 80% carotid: carotid revasc with CABG reasonable (IIb C); asymptomatic only if bilateral severe or contralateral occlusion\n- Notes (ESC PAAD 2024): duplex IIa B only after TIA/stroke within 6 months",
+  "a": "- Total arterial grafting: **≤60** with few comorbidities (IIb C); LIMA-LAD always\n- **Moderate AS** (mean 28 mmHg) at CABG: replace (I C); mild calcified AS: may consider (IIb C)\n- Previous stroke + 80% carotid: carotid revasc with CABG reasonable (**IIa C**); asymptomatic only if bilateral severe or contralateral occlusion\n- Notes (ESC PAAD 2024): duplex IIa B only after TIA/stroke within 6 months",
   "sec": "Viva case: stable ischaemic heart disease and CABG (TSRA Clinical Scenarios ch. 34)",
   "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 34",
   "tag": "viva"
@@ -1422,7 +1422,7 @@
  },
  {
   "q": "What curveballs does the acute MI scenario include on RV infarction and post-pericardiotomy syndrome?",
-  "a": "- Stable NSTEMI meeting CABG criteria: 24 h wait acceptable, may be better\n- **Inferior MI with RV involvement**: poor outcomes in severe RV failure; consider **delaying until RV improves**\n- **Post-pericardiotomy/Dressler**: fever, pleuritic pain a week later; NSAIDs 1–3 months, steroids, colchicine\n- ESC 2025 pericardial: high-dose aspirin first after MI (I C); IL-1 antagonist refractory (I B); colchicine pre-op (IIa A)",
+  "a": "- Stable NSTEMI meeting CABG criteria: 24 h wait acceptable, may be better\n- **Inferior MI with RV involvement**: poor outcomes in severe RV failure; consider **delaying until RV improves**\n- **Post-pericardiotomy/Dressler**: fever, pleuritic pain a week later; **aspirin** (first choice after infarction) or NSAID, colchicine; steroids second line\n- ESC 2025 pericardial: high-dose aspirin first after MI (I C); IL-1 antagonist refractory (I B); colchicine pre-op (IIa A)",
   "sec": "Viva case: acute myocardial infarction and unstable angina (TSRA Clinical Scenarios ch. 35)",
   "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 35",
   "tag": "viva"

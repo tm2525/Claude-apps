@@ -59,7 +59,7 @@
    ]
   }
  ],
- "formula": "Math.max(uo, (rrt>0 || cur/base>=3 || cur>=354) ? 3 : (cur/base>=2 ? 2 : ((cur/base>=1.5 || (in48>0 && cur-base>=26.5)) ? 1 : 0)))",
+ "formula": "Math.max(uo, (rrt>0 || cur/base>=3 || (cur>=354 && (cur/base>=1.5 || (in48>0 && cur-base>=26.5)))) ? 3 : (cur/base>=2 ? 2 : ((cur/base>=1.5 || (in48>0 && cur-base>=26.5)) ? 1 : 0)))",
  "result": {
   "label": "KDIGO stage",
   "unit": "",
@@ -83,7 +83,7 @@
   }
  ],
  "band_on": "result",
- "notes": "Stage 1 also needs the 1.5x rise to be within 7 days. Haemodilution on bypass lowers creatinine, so creatinine alone misses about 30% after cardiac surgery. 354 µmol/L = 4.0 mg/dL.",
+ "notes": "Stage 1 also needs the 1.5x rise to be within 7 days. Haemodilution on bypass lowers creatinine, so creatinine alone misses about 30% after cardiac surgery. 354 µmol/L = 4.0 mg/dL. A creatinine of 354 or more counts as stage 3 only if there has been an acute rise (1.5x baseline, or 26.5 µmol/L within 48 h).",
  "source": "KDIGO 2012 as given in ADQI 20 (Nadim MK et al. 2018), notes Cardiac 17 (card k25).",
  "verified": "secondary: ADQI 20 consensus as summarised in the notes (card k25)",
  "example": {

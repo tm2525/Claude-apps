@@ -951,7 +951,7 @@
   "fig": "d11_tbad_algorithm",
   "slug": "archcardiac",
   "h2": "Aortic surgery",
-  "caption": "Acute type B dissection: complicated, uncomplicated with high-risk features, and uncomplicated without. Drawn for these notes from the Figure 33 table and Recommendation Table 49 in its own section (ESC 2024); 30-day mortality figures from EACTS/STS 2024 as given in the Aorta numbers tab."
+  "caption": "Acute type B dissection: complicated, uncomplicated with high-risk features, and uncomplicated without. Drawn for these notes from the Figure 33 table and Recommendation Table 49 in its own section (ESC 2024); 30-day mortality figures from ACC/AHA 2022 (part 1 of the American guideline in this tab)."
  },
  {
   "fig": "d41_mitral_accept",
@@ -1041,7 +1041,7 @@
   "fig": "d25_pvr_fallot",
   "slug": "g3",
   "h2": "Viva case: redo pulmonary valve replacement 30 years after tetralogy repair (TSRA Clinical Scenarios ch. 87)",
-  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the indications with class and level (the table lists a fifth: pulmonary regurgitation with ventricular arrhythmia, 2b), the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in its own section (Gurvitz et al., Circulation 2026)."
+  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the indications with class and level , the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in its own section (Gurvitz et al., Circulation 2026)."
  },
  {
   "fig": "d5_coarct_repair",
@@ -1263,7 +1263,7 @@
   "fig": "d51_arch_variants",
   "slug": "congfigs",
   "h2": "Priya S et al. Congenital anomalies of the aortic arch. Cardiovasc Diagn Ther 2018;8(Suppl 1):S26-S44",
-  "caption": "Frequency of aortic arch branching variants with the source of each figure, bars from zero, and the arch hypoplasia thresholds ( Cardiac 6 , ACC/AHA 2022; Congenital 2 , Priya 2018, Weinberg 2006)."
+  "caption": "Frequency of aortic arch branching variants with the source of each figure, bars from zero, and the arch hypoplasia thresholds ( Cardiac 6 , ACC/AHA 2022; Congenital 6 and 10 , Priya 2018, Weinberg 2006)."
  },
  {
   "fig": "f81_shunt_pvr_bands",
@@ -1360,12 +1360,6 @@
   "slug": "t5",
   "h2": "Small cell lung cancer (TSRA ch. 10)",
   "caption": "Relative risk of lung cancer from smoking by histology, with second-hand smoke and smoking plus asbestos. Chart drawn for these notes from the TSRA ch. 4 risk-factor table in its own section (American figures)."
- },
- {
-  "fig": "d44_oes_cstage",
-  "slug": "t6",
-  "h2": "Early-stage non-small cell lung cancer (TSRA ch. 8)",
-  "caption": "Clinical stage groups for squamous cell carcinoma and adenocarcinoma as T by N grids. Grid drawn for these notes from the stage table in its own section (AJCC 8 via TSRA ch. 31)."
  },
  {
   "fig": "d55_smoking_rr",

@@ -131,7 +131,7 @@ Sources for this block: BTS 2010 pleural procedures guideline (Havelock et al., 
 1. Supine, left side bumped; 4th or 5th space from sternum past the posterior axillary line.
 2. Enter over the top of the rib; Finochietto with the handle to the axilla.
 3. Open the pericardium 1 cm in front of and parallel to the phrenic nerve.
-4. Control the wound (finger; Foley balloon is Atlas draft, not checked); internal massage; adrenaline 1 mg every 3 to 5 minutes; internal defibrillation 30 J.
+4. Control the wound (finger; Foley balloon is Atlas draft, not checked); internal massage; adrenaline 1 mg every 3 to 5 minutes; internal defibrillation 10 to 20 J (TSRA gives 30 J).
 5. Cross-clamp the descending aorta below the left hilum, tolerated about 30 minutes.
 6. Clamshell if needed; ligate both internal mammary arteries once perfusion returns.
 

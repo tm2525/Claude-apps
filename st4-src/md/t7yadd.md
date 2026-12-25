@@ -107,7 +107,7 @@ The ESC 2024 recommendation replaces ESC 2020, which gave IIa after non-cardiac 
 - Refer to cardiology if AF persists or recurs after 4 to 6 weeks (IIa C).
 
 ### Viva prompt
-Day 3 after right upper lobectomy: AF at 140 a minute, BP 110/70, on bisoprolol before surgery. Answer: check triggers (bleeding, pneumothorax, sepsis, PE, potassium and magnesium); rate control with IV beta-blocker or diltiazem to 110 or less (I B), care with amiodarone dose after major resection; anticoagulation decision by CHA2DS2-VASc if under 48 hours, anticoagulate if over 48 hours; at discharge consider long-term OAC if stroke risk is raised (ESC 2024 IIa B). Prevention next time: continue the beta-blocker (I A); amiodarone (IIa A) or diltiazem (IIa B) after high-risk resection; not digoxin (III A) or colchicine (COP-AF negative).
+Day 3 after right upper lobectomy: AF at 140 a minute, BP 110/70, on bisoprolol before surgery. Answer: check triggers (bleeding, pneumothorax, sepsis, PE, potassium and magnesium); rate control with IV beta-blocker or diltiazem to 110 or less (I B), care with amiodarone dose after major resection; anticoagulation decision by CHA2DS2-VA; if AF has lasted over 24 hours, no elective cardioversion without 3 weeks of anticoagulation or a TOE (ESC 2024; AATS 2014 used 48 hours); at discharge consider long-term OAC if stroke risk is raised (ESC 2024 IIa B). Prevention next time: continue the beta-blocker (I A); amiodarone (IIa A) or diltiazem (IIa B) after high-risk resection; not digoxin (III A) or colchicine (COP-AF negative).
 
 ## Descending necrotising mediastinitis
 

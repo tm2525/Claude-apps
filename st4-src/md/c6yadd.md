@@ -319,7 +319,7 @@ Added 11 December 2026. Sources as listed in part 1. LePage 2001 is the study be
 | Thrombus in the channel | False lumen | 46% of false lumens against 6% of true lumens. An aneurysmal true lumen can hold thrombus too | Valente; LePage (secondary) |
 | Earlier, brighter enhancement | True lumen | Usual. The false lumen can look denser on the later phase as contrast pools | Valente; Hallinan; Singh |
 | Wrapping in the arch | The inner channel is true | Held in every case in LePage | LePage (secondary) |
-| Flap curvature | Not much | Acute flaps curve towards or away from the false lumen equally often; chronic flaps are flat | Hallinan |
+| Flap curvature | Not much | Conflicting: Hallinan says acute flaps curve either way equally often; LePage 2001 found them curved toward the false lumen in 91% of acute scans. Chronic flaps are usually flat. Do not rely on it alone. | Hallinan |
 | Continuity with the undissected aorta | True lumen | The surgical check. Not stated as a tested sign in any source read | (not found in a primary source) |
 
 ### Points for the viva
@@ -493,7 +493,7 @@ Added 15 December 2026 from the guideline texts on disk: ESC 2024 peripheral art
 |---|---|---|
 | ESC/EACTS 2025 valve, Recommendation Table 3 | When AV surgery is indicated and predicted risk is low, replace the root or ascending aorta if the maximal diameter is **over 45 mm**, considering age, BSA, aetiology, a bicuspid valve and the intraoperative shape and thickness of the aorta | IIa C |
 | ESC/EACTS 2025 valve, text and Figure 5 footnote | The same threshold written as **45 mm or more**; "more clearly demonstrated in patients with BAV" and should also take account of height | (text) |
-| ESC 2024, Table 38 | Tricuspid valve disease with root or ascending dilatation: replace at 45 mm or more if predicted risk is low, otherwise at 50 mm or more | IIa B |
+| ESC 2024, Table 38 | Tricuspid aortic valve disease with root or ascending dilatation: replace at 45 mm or more if predicted risk is low, otherwise at 50 mm or more | IIa B |
 | ESC 2024, Table 68 | Bicuspid aortopathy in a patient having aortic valve surgery: surgery on the aorta at a root or ascending diameter of 45 mm or more | IIa C |
 | EACTS/STS 2024, Table 12 | Aortic valve surgery: replace root or ascending at 45 mm or more | IIa C |
 | EACTS/STS 2024, Table 12 | Ascending aneurysm surgery: replace the root as well at 45 mm or more; lower in the young, with a family history of type A dissection, or known HTAD | IIa C; IIb C |
@@ -791,7 +791,7 @@ Added 19 December 2026 from the EACTS 2026 consensus on iatrogenic aortic dissec
 
 ### Who can be watched
 - **Criteria:** localised, limited extent; no tamponade or significant AR; no malperfusion (limb, brain, heart or gut); stable haemodynamics. This mostly means type B. Type A is usually operated on, as in spontaneous dissection.
-- **Care:** intermediate or intensive care for the first 48 to 72 h. Keep systolic 100 to 120 mmHg and heart rate 60 to 80. Give an IV beta-blocker first (esmolol, labetalol), then nicardipine or nitroprusside only after beta-blockade. Give analgesia. Repeat CTA or TOE; the first CTA is usually at 24 to 48 h. Keep surgical backup.
+- **Care:** intermediate or intensive care for the first 48 to 72 h. Keep systolic 100 to 120 mmHg and heart rate 60 to 80. Give an IV beta-blocker first (esmolol, labetalol), then nicardipine or nitroprusside only after beta-blockade. Give analgesia. Repeat CTA or TOE; the first ECG-gated CTA is within 12 h, and it is repeated within 48 h. Keep surgical backup.
 
 !fig f102_recs | The EACTS 2026 consensus statements at a glance, with the clock for imaging after a suspected iatrogenic dissection (CTA within 1 h, first ECG-gated CTA within 12 h, repeat within 48 h, CTA before discharge, then 3 and 12 months and yearly). Drawn for these notes from Consensus Statements Tables 1 to 13; the document grades none of them.
 
@@ -872,7 +872,7 @@ Added 18 December 2026. Tests diagnosis, anti-impulse control, cannulation choic
 **What the examiner wants, in order.**
 1. Differential: acute aortic syndromes (dissection, intramural haematoma, penetrating ulcer), acute coronary syndrome, aneurysm, acute AR, PE, pericarditis, musculoskeletal pain. Up to 30% are first labelled as something else; two-thirds of dissections involve the ascending aorta.
 2. History and examination: pain character and timing; malperfusion (stroke, paraplegia, abdominal pain, oliguria, claudication); family history; pulse deficit, AR murmur, tamponade. Document neurology, abdomen and pulses before theatre.
-3. Natural history: about 40% die at once, then 1 to 2% per hour for 48 hours, up to 90% at 30 days untreated; repair gives 70 to 80% survival. Early deaths: rupture, acute AR, coronary occlusion (RCA more often), stroke.
+3. Natural history: about 40% die at once; then about 0.5% per hour, 23.7% at 48 hours on medical treatment (IRAD, Harris 2022; the chapter's 1 to 2% per hour is older teaching), up to 90% at 30 days untreated; repair gives 70 to 80% survival. Early deaths: rupture, acute AR, coronary occlusion (RCA more often), stroke.
 4. Tests: no blood test excludes it (D-dimer under 500 ng/mL is unreliable in short or subacute dissections). ECG ischaemia, often inferior, leads to misdiagnosis. Over 20% have a normal chest film. ECG-gated CT angiography from neck to groins is the test of choice; TOE for unstable patients, in theatre. If suspicion stays high after a negative scan, do a second modality.
 5. Decision: operate now; only a short delay for CT in a stable patient is acceptable. Meanwhile short-acting beta-blocker to heart rate 60 or less, then vasodilator to systolic 90 to 120 mmHg, plus analgesia. Focal neurology needs a head CT. Relative contraindications: coma or dense deficit, age over 80, major comorbidity.
 6. Operation (supracoronary ascending plus hemiarch is the commonest): radial and femoral lines, PA catheter, TOE, bladder and oesophageal temperatures, EEG and cerebral oximetry; prep neck to legs. Inflow must be in the true lumen: right axillary via an 8 to 10 mm side graft (not if the axillary is dissected); direct ascending cannulation by Seldinger under TOE (debated); femoral if the CT shows a true-lumen-perfused femoral, quick in the unstable patient but risks pressurising the false lumen. High line pressure means false-lumen cannulation: stop and move. Bicaval or two-stage venous drainage depending on whether retrograde cerebral perfusion is planned; retrograde cardioplegia cannula and LV vent.

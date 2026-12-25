@@ -427,7 +427,7 @@ Gated CT decides the access and the operation more often than the indication: an
 | Diameters at fixed landmarks | Annulus, sinuses, sinotubular junction, mid-ascending, proximal arch, mid-arch, isthmus, mid-descending, diaphragm | Reproducible surveillance and extent of resection |
 | Root phenotype | Sinus diameter greater than tubular diameter | Lower threshold; root replacement, not supracoronary graft |
 | Proximal arch | >45 mm | Add hemiarch |
-| Landing zone for endovascular repair | ≥20 mm of healthy aorta in device instructions and the 2012 EACTS statement; your master reference cites ≥25 mm from EACTS/STS 2024, which I could not confirm from the source | Shorter zones need debranching or branched devices |
+| Landing zone for endovascular repair | ≥20 mm of healthy aorta in device instructions and the 2012 EACTS statement; EACTS/STS 2024 gives ≥25 mm proximally and distally (IIa, C) | Shorter zones need debranching or branched devices |
 | Arch anatomy | Bovine trunk, aberrant subclavian, dominant vertebral | Changes cannulation and cerebral perfusion plan |
 
 ## Ventricular and pulmonary values at a glance

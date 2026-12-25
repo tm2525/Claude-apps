@@ -162,7 +162,7 @@
  },
  {
   "q": "Classify protamine reactions and how to manage each.",
-  "a": "- **Type I**: fast-injection hypotension: stop, support\n- **Type II**: anaphylaxis: steroid, antihistamine\n- **Type III**: pulmonary vasoconstriction and RV failure: stop, **re-heparinise fully, back on bypass**",
+  "a": "- **Type I**: fast-injection hypotension: stop, support\n- **Type II**: anaphylaxis: stop, **adrenaline** (titrated IV), oxygen, fluid\n- **Type III**: pulmonary vasoconstriction and RV failure: stop, **re-heparinise fully, back on bypass**",
   "sec": "After separation",
   "src": "PBM 4.3.2; Cardiac 14 (TSRA ch. 49)",
   "tag": "complication"

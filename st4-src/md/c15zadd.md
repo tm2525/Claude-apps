@@ -291,7 +291,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 
 | System | Points |
 |---|---|
-| **Neurology** | Up to **4%** have neurological compromise; **ischaemic embolism more common than haemorrhage**. Risks: previous cerebrovascular or carotid disease, cannulation or CPR emboli, anticoagulation, instability. Daily sedation hold and full examination; continuous cerebral **NIRS**. Induced hypothermia (**33 °C**) may reduce neurological complications after IHCA on VA ECMO (data conflicting) |
+| **Neurology** | Up to 4% have neurological compromise in this chapter (the 2020 post-cardiotomy consensus gives about 15%); **ischaemic embolism more common than haemorrhage**. Risks: previous cerebrovascular or carotid disease, cannulation or CPR emboli, anticoagulation, instability. Daily sedation hold and full examination; continuous cerebral **NIRS**. Induced hypothermia (**33 °C**) may reduce neurological complications after IHCA on VA ECMO (data conflicting) |
 | **Rhythm** | Causes: ischaemia, LV distension, electrolytes, drugs. AF or VF: electrical or drug cardioversion. Rarely caused by drainage cannula suction in the RA: lower pump speed. Bradycardia: pacing or chronotropes |
 | **Haemodynamics** | **Right radial arterial line** in all. **MAP at least 65 mmHg** (more flow or vasopressors). Reduce flow to allow **pulse pressure 10-20 mmHg**. CVP unreliable (continuous drainage). PA catheter: **PADP >25 mmHg = unload LV**; trends guide weaning or reconfiguration |
 | **Laboratory** | FBC, U&E/LFT, lactate, LDH, ABG, clotting, pre- and post-oxygenator gases. Falling Hb: bleeding or haemolysis. Lactic acidosis despite adequate DO2: look for hepatic congestion or visceral embolic or low-flow ischaemia. RRT if renal failure |
@@ -308,7 +308,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 | Complication | Points |
 |---|---|
 | **Limb ischaemia** | **10-70%** with peripheral cannulation; causes include PVD, shock, vasopressors, retrograde arterial flow. **Doubles in-hospital mortality.** Diagnose by pulses, ABPI, tissue oximetry, rising creatinine, lactate, CK. **ELSO: distal perfusion cannula** at cannulation, or **within 4 hours** if other work is ongoing |
-| **Differential cyanosis** (North-South, Harlequin) | Mixing of retrograde oxygenated ECMO flow with antegrade deoxygenated LV output in ascending aorta or arch: hypoxic coronaries, upper limbs, brain. If mixing point is proximal to the innominate, left and right radial gases agree but both are poor. Changing flow only moves the mixing point. **Fix**: improve lungs (diuresis, ventilator), add a second venous cannula, or convert to **VAV** |
+| **Differential cyanosis** (North-South, Harlequin) | Mixing of retrograde oxygenated ECMO flow with antegrade deoxygenated LV output in ascending aorta or arch: hypoxic coronaries, upper limbs, brain. If the mixing point is distal to the left subclavian, left and right radial gases agree but both are poor; if it is proximal to the innominate, both radials are well oxygenated and only the coronaries receive native LV blood. Changing flow only moves the mixing point. **Fix**: improve lungs (diuresis, ventilator), add a second venous cannula, or convert to **VAV** |
 | **Low or no flow** | Assess volume (CVP, PAWP, pulse pressure variation, passive leg raise). Low-flow alarms or **"chugging"** of the venous line = hypovolaemia; look for over-diuresis or bleeding; **250 mL 5% albumin** bolus often enough; lower speed if tolerated. If circuit failure cannot be fixed and there is no hand crank: **clamp the cannulas** to prevent reverse flow |
 
 ## VV ECMO management (TSRA ch. 123)
@@ -323,7 +323,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 
 | Trial | Design | Result | Criticism |
 |---|---|---|---|
-| NIH trial (mid-1970s) | PaO2 <50 mmHg on 100% O2 for 2 h or more, or persistent hypoxia after 48 h on 60% or more (printed as "PaO2 of 60%") | Survival **11% ECMO vs 13% control** | Other studies of that era also inconclusive; ICU care, pumps and oxygenators have improved since |
+| NIH trial (mid-1970s) | PaO2 <50 mmHg on 100% O2 for 2 h or more, or persistent hypoxia after 48 h on 60% or more (printed as "PaO2 of 60%") | Survival 9.5% ECMO vs 8.3% control (Zapol, JAMA 1979; veno-arterial ECMO) | Other studies of that era also inconclusive; ICU care, pumps and oxygenators have improved since |
 | **CESAR** (UK, >100 hospitals, early 2000s) | Severe reversible ARDS: ECMO vs conventional | 6-month survival **63% vs 47%** | Only **75%** of ECMO arm received ECMO; medical arm helped by transfer to an ECMO centre |
 | **EOLIA** (2018, international RCT) | Similar to CESAR | 60-day mortality **35% vs 46%**, **not significant** | **35 of 125** controls crossed over to ECMO, analysed intention-to-treat |
 
@@ -872,7 +872,7 @@ Added 20 November 2026 from Saeed D, Feldman D, El Banayosy A, et al. The 2023 I
 | AS of any degree with more than mild AI: consider bioprosthetic AVR | I | C |
 | Severe AS with potential for recovery: AVR regardless of AI | IIb | C |
 | Vascular or coronary disease: CT of ascending aorta for aneurysm and atheroma | IIa | C |
-| Indications and cut-offs to replace root or ascending aorta as for routine cardiac surgery | I | C |
+| Indications and cut-offs to replace root or ascending aorta as for routine cardiac surgery | I (the summary table gives IIa) | C |
 
 ### Mitral and tricuspid valves
 - Residual MR in up to 30% after LVAD. Restrictive annuloplasty via right-sided left atriotomy on the beating decompressed heart; Alfieri edge-to-edge via atriotomy, apical core or aortotomy; or replacement.
@@ -1764,7 +1764,7 @@ Added 20 November 2026 from Saeed D, Feldman D, El Banayosy A, et al. The 2023 I
 | Echo for suboptimal pump function or congestive/low-output symptoms | I | B | Continuing |
 | Routine echo frequency set by the programme but **at least annually** | IIa | C | New |
 | RHC for persistent or recurrent HF symptoms after LVAD, RV failure or device malfunction | I | B | Continuing |
-| Regular RHC in patients evaluated for or listed for transplant (irreversible pulmonary hypertension causes early graft dysfunction) | I | **A** | Continuing |
+| Regular RHC in patients evaluated for or listed for transplant (irreversible pulmonary hypertension causes early graft dysfunction) | I | A (B in the Task Force 5 text) | Continuing |
 | RHC at clinician discretion to optimise LVAD speed and medical therapy (LV unloading, PA pressures, cardiac output, RV function) in all LVAD patients, to cut HF admissions and haemocompatibility-related adverse events | IIa | B | Modified (2013: RHC to corroborate recovery, PA catheter left in during serial speed reduction before explant, IIa C) |
 | CT angiography shows native heart and device; useful when other imaging unrevealing | I | B | Continuing |
 | CT angiography if **outflow graft obstruction** suspected and renal function permits; 3D reconstruction shows thrombosis, external compression, twisting or kinking | I | C | New |

@@ -638,7 +638,7 @@
  },
  {
   "q": "What did the hybrid ablation trials show?",
-  "a": "Hybrid vs catheter:\n- **CEASE-AF** (persistent): **71% vs 39%**\n- **HARTCAP-AF**: **89% vs 41%** at 12 months\n- **CONVERGE**: **65% vs 37%** at 12 months\n- Comparable adverse events\n- Exception: small RCT (52 paroxysmal) favoured catheter, 56% vs 29% (NS)",
+  "a": "Hybrid vs catheter:\n- **CEASE-AF** (persistent): **71% vs 39%**\n- **HARTCAP-AF**: **89% vs 41%** at 12 months\n- **CONVERGE**: **67.7% vs 50.0%** at 12 months (long-standing persistent subgroup 66% vs 37%); more major adverse events with hybrid (7.8% vs 0)\n- Exception: small RCT (52 paroxysmal) favoured catheter, 56% vs 29% (NS)",
   "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
   "src": "STS 2023 AF surgery guideline, Ann Thorac Surg 2024 (full text)",
   "tag": "trial"

@@ -85,7 +85,7 @@
  },
  {
   "q": "What resuscitative manoeuvres are performed once the chest is open in a resuscitative thoracotomy?",
-  "a": "- Internal massage; adrenaline **1 mg every 3-5 min**; internal defibrillation at **30 J**\n- Cross-clamp descending aorta below the left hilum; tolerated about **30 min**\n- Clamp the hilum for major lung bleeding or air embolism (Thoracic 10)\n- REBOA contraindicated in tamponade and major thoracic haemorrhage (ACC/AHA 2022)",
+  "a": "- Internal massage; adrenaline **1 mg every 3-5 min**; internal defibrillation at **10-20 J** (TSRA says 30)\n- Cross-clamp descending aorta below the left hilum; tolerated about **30 min**\n- Clamp the hilum for major lung bleeding or air embolism (Thoracic 10)\n- REBOA contraindicated in tamponade and major thoracic haemorrhage (ACC/AHA 2022)",
   "sec": "Resuscitative thoracotomy",
   "src": "Thoracic 15; TSRA ch. 114",
   "tag": "technique"

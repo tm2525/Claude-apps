@@ -715,7 +715,7 @@
  },
  {
   "q": "What are the severity criteria for primary vs secondary MR in TSRA ch. 59?",
-  "a": "- Primary severe: VC **≥0.7 cm**; EROA **≥0.4 cm²**; RVol **≥60 ml**; RF ≥50%; jet >40% LA\n- Secondary severe (ch. 59, older ACC/AHA): EROA **>0.2 cm²**; RVol **>30 ml**; RF ≥50%",
+  "a": "- Primary severe: VC **≥0.7 cm**; EROA **≥0.4 cm²**; RVol **≥60 ml**; RF ≥50%; jet >40% LA\n- Secondary severe (ch. 59, older ACC/AHA; now EROA ≥0.4 cm², or ≥0.3 if elliptical or low flow): EROA **>0.2 cm²**; RVol **>30 ml**; RF ≥50%",
   "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
   "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
   "tag": "number"

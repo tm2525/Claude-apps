@@ -57,7 +57,7 @@
  },
  {
   "q": "How are the three types of protamine reaction recognised and treated in the Cardiac 14 notes?",
-  "a": "- **Type I**: hypotension from fast injection (histamine) → stop, support\n- **Type II**: anaphylaxis (IgE); risk after protamine insulin or vasectomy → stop, steroids, antihistamine\n- **Type III**: pulmonary vasoconstriction, RV failure (complement, thromboxane) → stop, **re-heparinise fully**, return to bypass",
+  "a": "- **Type I**: hypotension from fast injection (histamine) → stop, support\n- **Type II**: anaphylaxis (IgE); risk after protamine insulin or vasectomy → stop, **adrenaline** (titrated IV), oxygen, fluid; steroid and antihistamine not first line\n- **Type III**: pulmonary vasoconstriction, RV failure (complement, thromboxane) → stop, **re-heparinise fully**, return to bypass",
   "sec": "Troubleshooting",
   "src": "Cardiac 14 tab notes",
   "tag": "classification"
@@ -1912,7 +1912,7 @@
  },
  {
   "q": "Compare bivalirudin and argatroban for bypass in HIT.",
-  "a": "- **Bivalirudin**: renal; bolus **1 mg/kg**, infusion **2.5 mg/kg/h**, prime 50 mg; ECT preferred, ACT ~2.5× baseline (>300 s); no reversal; clots in stagnant blood → recirculate shunts every 15–20 min\n- **Argatroban**: hepatic; bolus 0.1 mg/kg, 5–25 µg/kg/min, prime 4 mg; ACT >450–500 s; more bleeding",
+  "a": "- **Bivalirudin**: mostly broken down in blood (about 80%), 20% renal; bolus **1 mg/kg**, infusion **2.5 mg/kg/h**, prime 50 mg; ECT preferred, ACT ~2.5× baseline (>300 s); no reversal; clots in stagnant blood → recirculate shunts every 15–20 min\n- **Argatroban**: hepatic; bolus 0.1 mg/kg, 5–25 µg/kg/min, prime 4 mg; ACT >450–500 s; more bleeding",
   "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), sections 9.3 to 9.7: anticoagulation, blood pressure, pump flow, pulsatility and goal-directed perfusion",
   "src": "2024 EACTS/EACTAIC/EBCP CPB guideline 9.3-9.7, read in full",
   "tag": "drug"
@@ -2038,7 +2038,7 @@
  },
  {
   "q": "What does the 2024 guideline say about acid-base, potassium, GIK and magnesium on bypass?",
-  "a": "- Hyperchloraemic acidosis (Cl >154); lactate >4 → more drainage\n- **Alpha-stat** in adults with high-moderate hypothermia: **IIa B**\n- K+ >6.5–7: MUF, calcium, insulin\n- GIK (18 RCTs): less MI, AF → IIb B for LCOS\n- Magnesium: fewer SVT in lower-quality studies → IIb B",
+  "a": "- Hyperchloraemic acidosis (saline has Cl 154 mmol/L); lactate >4 → more drainage\n- **Alpha-stat** in adults with high-moderate hypothermia: **IIa B**\n- K+ >6.5–7: MUF, calcium, insulin\n- GIK (18 RCTs): less MI, AF → IIb B for LCOS\n- Magnesium: fewer SVT in lower-quality studies → IIb B",
   "sec": "CPB guideline 2024 (EACTS/EACTAIC/EBCP), section 10: arch surgery perfusion, circulatory arrest, acid-base and brain protection",
   "src": "2024 EACTS/EACTAIC/EBCP CPB guideline section 10, read in full",
   "tag": "guideline"

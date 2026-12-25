@@ -146,7 +146,7 @@ Added 20 November 2026 from Saeed D, Feldman D, El Banayosy A, et al. The 2023 I
 | Fast-track anaesthesia in selected uncomplicated INTERMACS 3-4 patients | IIb | C |
 
 ### Transfusion threshold
-- No DMCS-specific trials. TRICS III (cardiac surgery, EuroSCORE ≥6): restrictive (transfuse below 7.5 g/dL, keep 7.5-9) was noninferior to liberal (below 9.0 in theatre or ICU, below 8.5 on the ward) for death and major morbidity at discharge or day 28 and at 6 months. TITRe2 (n = 2,003): 90-day mortality higher with restrictive strategy (4.2% vs 2.6%; OR 1.6, 95% CI 1.00-2.67; p = 0.045); only 3% were NYHA IV. TRICS subgroup with poor LVEF and pre-op anaemia (Hb <12 g/dL): no difference.
+- No DMCS-specific trials. TRICS III (cardiac surgery, EuroSCORE ≥6): restrictive (transfuse below 7.5 g/dL, keep 7.5-9) was noninferior to liberal (below 9.5 in theatre or ICU, below 8.5 on the ward) for death and major morbidity at discharge or day 28 and at 6 months. TITRe2 (n = 2,003): 90-day mortality higher with restrictive strategy (4.2% vs 2.6%; OR 1.6, 95% CI 1.00-2.67; p = 0.045); only 3% were NYHA IV. TRICS subgroup with poor LVEF and pre-op anaemia (Hb <12 g/dL): no difference.
 - Patients with limited cardiovascular reserve may benefit from a higher Hb. Transfuse for end-organ ischaemia, hypovolaemia or poor perfusion (SvO2), not a single Hb value.
 - Limit blood products to avoid raising CVP and PVR. Point-of-care testing (meta-analysis, n = 5,233) mainly reduced FFP and platelets, then red cells.
 
@@ -256,7 +256,7 @@ Added 20 November 2026 from Saeed D, Feldman D, El Banayosy A, et al. The 2023 I
 
 ### Anticoagulation
 - **No anticoagulation in the first 24 hours** after TAH or BiVAD. Then bridge with heparin (or another antithrombin, e.g. in HIT) to warfarin.
-- UFH within 24 hours once haemostasis secured, aPTT 50 to 70 s. Bridge to warfarin after all chest drains are out; INR typically 2.5 to 3.0, and **2.5 to 3.5 for the SynCardia TAH**.
+- UFH from 24 hours once haemostasis secured, aPTT 50 to 70 s. Bridge to warfarin after all chest drains are out; INR typically 2.5 to 3.0, and **2.5 to 3.5 for the SynCardia TAH**.
 - DOACs are not indicated.
 - Aspirin once bleeding has stopped; keep the dose low, especially with SynCardia. 81 to 325 mg daily when platelet function has improved (e.g. on TEG).
 - TAH antithrombotic therapy is aimed mainly at its 4 mechanical valves; TAH shear stress is more than an order of magnitude lower than BiVAD shear. Aspirin has limited effect on shear-induced platelet activation in rotary pumps, so use sparingly in BiVADs to limit chronic bleeding.
@@ -343,7 +343,7 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 ### Antifibrinolytics
 **Tranexamic acid (TXA)**
 - ATACAS (CABG, TXA vs placebo): re-exploration **1.4% vs 2.8%**; any blood product **37.9% vs 54.7%** (both P <0.001). Confirmed by meta-analyses.
-- Main side effect: seizures. ATACAS: 50 mg/kg vs 100 mg/kg, seizures 0.7% vs 0.6%; the higher dose reduced blood loss and red cell transfusion. A later large RCT: high vs low dose, red cell transfusion 21.8% vs 26.0%; seizures 1.0% vs 0.4% (P = 0.05).
+- Main side effect: seizures. ATACAS: seizures 0.7% with tranexamic acid vs 0.1% with placebo; by dose, 0.7% at 50 mg/kg and 0.6% at 100 mg/kg; the higher dose reduced blood loss and red cell transfusion. A later large RCT: high vs low dose, red cell transfusion 21.8% vs 26.0%; seizures 1.0% vs 0.4% (P = 0.05).
 - Optimal dose and renal dose adjustment not defined.
 
 **Epsilon-aminocaproic acid (EACA)**: limited data; no consistent difference from TXA.
@@ -417,7 +417,7 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 | Trial | Thresholds | Result |
 |---|---|---|
 | TRACS | HCT ≥30% vs ≥24% | 30-day death/severe morbidity 10% vs 11% (NS); patients >60 years: more cardiogenic shock with restrictive (12.8% vs 5.2%) |
-| TITRe2 (UK, 2000) | Hb <90 vs <75 g/L | Transfused 94.9% vs 63.7%; 90-day mortality 2.6% vs 4.2% (OR 1.64, P = 0.045) higher with restrictive; trial criticised |
+| TITRe2 (UK, 2000) | Hb <90 vs <75 g/L | Transfused 94.9% vs 63.7%; 90-day mortality 2.6% vs 4.2% (HR 1.64, P = 0.045) higher with restrictive; trial criticised |
 | TRICS III (non-inferiority) | <95 vs <75 g/L | Restrictive non-inferior (OR 0.90); PRBC 72.6% vs 52.3%; age ≥75 favoured restrictive, younger favoured liberal; diabetic subgroup no difference |
 | MINT (acute MI, 3504) | <100 vs <70–80 g/L | MI or death at 30 days RR 1.15 (0.99–1.34), NS; trend to restrictive >80 years |
 | Balancing risk (US, India) | HCT 24% vs 28% | Stopped for futility; PRBC 54% vs 75% |
@@ -676,7 +676,7 @@ Added 20 November 2026 from The Society of Thoracic Surgeons Task Force on Resus
 
 ### After resuscitation
 - Infection after ICU resternotomy about **5%** of survivors; full asepsis is feasible. Extra IV antibiotics and antiseptic (iodine) washout are common but untested.
-- Targeted temperature management (AHA): comatose adults after ROSC, constant **32 to 36°C** for **at least 24 hours**; consider after cardiac surgery if there was a significant period of poor cerebral perfusion.
+- Targeted temperature management (AHA): comatose adults after ROSC, STS 2017 quoted constant 32 to 36°C for at least 24 hours; current UK advice (RCUK 2025) is to prevent fever, 37.5°C or below, for 36 to 72 hours; consider after cardiac surgery if there was a significant period of poor cerebral perfusion.
 
 ### Special circumstances
 - **Outside ICU**: reopening on the ward has poor survival and is not recommended routinely; the shock, pacing and epinephrine advice still applies after cardiac surgery. Define local location and staffing (bring ICU team and kit, or move to ICU/theatre). In mixed-specialty wards where confusion is possible, use AHA guidelines.

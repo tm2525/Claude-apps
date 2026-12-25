@@ -189,7 +189,7 @@ Intraoperative complications (Hahn): overall 0.2%, mortality 0%, major morbidity
 ### Not found or not checked
 
 - The BSE and ACTA view tables (BSE 2015) could not be opened; only the abstract was read.
-- No source read gave a depth in centimetres for the upper oesophageal or transgastric levels, or the screen side of the proximal arch in the arch long-axis view.
+- No source read gave a depth in centimetres for the upper oesophageal or transgastric levels. In the arch long-axis view the proximal arch is on the left of the display and the distal arch on the right (ASE/SCA multiplane TOE guideline).
 - The screen positions of the papillary muscles in each view, and of the apex in the deep transgastric view, are inferred from the display rules.
 - The last 6% of Nicoara (2020) was not read, nor its CABG table (Table 8).
 - Orihashi 2024 and the BSE 2015 dataset were read as abstracts only.

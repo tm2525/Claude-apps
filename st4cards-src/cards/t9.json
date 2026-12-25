@@ -337,7 +337,7 @@
  },
  {
   "q": "Define R0, R(un), R1 and R2 under the IASLC proposal.",
-  "a": "- **R0**: clear margins, systematic or lobe-specific nodal dissection, **highest mediastinal node removed negative**\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, CIS at bronchial margin, or positive lavage (**TNM 9 now calls these R1(is) and R1(cy+)**)\n- **R1**: microscopic residual (positive margin, extracapsular extension at margin of resected node, malignant effusion)\n- **R2**: macroscopic residual",
+  "a": "- **R0**: clear margins, systematic or lobe-specific nodal dissection, **highest mediastinal node removed negative**\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, CIS at bronchial margin, or positive lavage (**TNM 9 now calls these R1(is) and R1(cy+)**)\n- **R1**: microscopic residual (positive margin, extranodal extension of an involved N1 or N2 node, malignant effusion)\n- **R2**: macroscopic residual",
   "sec": "Resection margin: the R classification and the positive bronchial margin",
   "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
   "tag": "classification"

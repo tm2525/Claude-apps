@@ -104,7 +104,7 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT Teaching Course slides (ST4
 | Pathological stage IA (7th TNM) | 82.1% | 84.8% |
 | Five-year relapse-free survival | 87.9% | 88.0%; HR 0.998 (0.753 to 1.323) |
 | All recurrences | 44 (7.9%) | 67 (12.1%) |
-| Locoregional only / distant only / both | 17 / 14 / 13 | 38 / 7 / 20 |
+| Locoregional only / distant only / both | 17 / 14 / 13 | 38 / 7 / 20 (adds to 65, not the 67 above: check the slide or the Lancet paper) |
 | Local recurrence (locoregional plus both, over enrolled) | 30 (5.4%) | 58 (10.5%); p = 0.0018 |
 | FEV1 fall at 6 months (median) | 13.1% | 10.4%; difference 2.7 points |
 | FEV1 fall at 1 year (median) | 12.0% | 8.5%; difference 3.5 points, short of the 10 the trial set as meaningful |

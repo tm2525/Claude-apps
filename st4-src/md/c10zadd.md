@@ -768,7 +768,7 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 | ACAS | 5-year ipsilateral stroke or death 5.1% (CEA) vs 11.0% (medical) |
 | ACST-1 | 5-year any stroke 6.4% vs 11.8%. At 10 years women benefit as much as men (ARR 5.8% vs 5.5%). ARR only 4.6% at 10 years, so about 95% had an unnecessary operation. No benefit if aged >75 at baseline |
 | SPACE-2 (≥70% by ECST; underpowered) | Primary endpoint 2.5% CEA plus OMT, 4.4% CAS plus OMT, 3.1% OMT alone |
-| CREST-2 | Awaited |
+| CREST-2 (NEJM, November 2025, after this guideline) | Stenting plus intensive medical treatment beat medical treatment alone at 4 years (primary outcome 2.8% vs 6.0%); adding endarterectomy did not do so significantly (3.7% vs 5.3%) |
 
 - Annual stroke rates on medical treatment fell by 60% to 70% between 1995 and 2010 (better drugs, less smoking).
 - In ACAS and ACST-1 neither stenosis severity nor contralateral occlusion raised late stroke risk. In a recent meta-analysis, stenosis severity predicted stroke only with other high-risk features.
@@ -1324,7 +1324,7 @@ Added 20 November 2026 from Jeppsson A, Rocca B, Hansson EC, Gudbjartsson T, Jam
 Added 20 November 2026 from Jeppsson A, Rocca B, Hansson EC et al. 2024 EACTS Guidelines on perioperative medication in adult cardiac surgery. Eur J Cardiothorac Surg 2025;67(1):ezae355. Read in full (pages 1 to 41; this section from pages 10 to 13 and Figure 1).
 
 ### Aspirin (ASA) before surgery
-- Meta-analysis of 13 RCTs (2,399 patients): continuing ASA to CABG reduced perioperative MI (OR 0.56, 95% CI 0.33 to 0.96) with no difference in operative mortality (OR 1.16, 0.42 to 3.22). More blood loss and transfusion, but not more re-exploration. Bleeding dose-dependent: higher with **ASA over 100 mg/day**.
+- Meta-analysis of 13 RCTs (2,399 patients): continuing ASA to CABG reduced perioperative MI (OR 0.56, 95% CI 0.33 to 0.96) with no difference in operative mortality (OR 1.16, 0.42 to 3.22). More blood loss, transfusion and re-exploration (OR 1.85, 1.15 to 2.96). Bleeding dose-dependent: higher with **ASA over 100 mg/day**.
 - Starting ASA before CABG in naive patients: no clear benefit. **ATACAS**: 100 mg 1 to 2 h before CABG, no difference in 30-day death/thrombosis or bleeding. 300 mg preoperatively: more bleeding and transfusion, no fewer major cardiovascular events.
 - **Consider stopping ASA** when bleeding risk is high (redo surgery, CKD stage 4 or 5, haemostatic disorders, or refusal of transfusion per Fig. 1).
 - **Non-coronary surgery** with an ASA indication: ASA may be stopped **3 days before** (recovery of COX-dependent platelet function). Restart as soon as safe.
@@ -1459,7 +1459,7 @@ Added 20 November 2026 from Jeppsson A, Rocca B, Hansson EC et al. 2024 EACTS Gu
 
 ### TAVI
 - DAPT vs ASA: more major or life-threatening bleeding at 30 days, no thrombotic benefit. **POPular TAVI cohort A**: ASA alone reduced bleeding and bleeding-or-thromboembolism at 1 year vs 3 months DAPT. **GALILEO**: rivaroxaban plus ASA increased death, thromboembolism and bleeding vs DAPT.
-- With OAC indication: **POPular TAVI cohort B**: OAC alone, fewer major bleeds than OAC plus clopidogrel. **ENVISAGE-TAVI AF** (1,426): edoxaban non-inferior to VKA, but more major (mostly GI) bleeding, 5.4 vs 2.7 per 100 person-years, HR 2.03. **ATLANTIS**: apixaban not superior; more non-CV death without OAC indication.
+- With OAC indication: **POPular TAVI cohort B**: OAC alone, fewer major bleeds than OAC plus clopidogrel. **ENVISAGE-TAVI AF** (1,426): edoxaban non-inferior to VKA, but more major bleeding, 9.7 vs 7.0 per 100 person-years, HR 1.40 (1.03 to 1.91), mostly GI (major GI bleeding 5.4 vs 2.7, HR 2.03). **ATLANTIS**: apixaban not superior; more non-CV death without OAC indication.
 - No data on ASA beyond 12 months; transcatheter mitral/tricuspid valves: 3 months VKA commonly used without RCT data.
 
 ### Figure 4 summary

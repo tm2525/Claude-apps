@@ -281,7 +281,7 @@
  },
  {
   "q": "What annular dimensions matter in aortic valve repair?",
-  "a": "- Normal **≤25 mm**; post-repair **21-24** accept\n- **>25-26** dilated; **≥26 preop predicts failure**\n- **26-27** post-repair: back on bypass\n- Annulus : STJ ratio **1.2 to 1.3**",
+  "a": "- Normal **≤25 mm**; post-repair **21-24** accept\n- **>25-26** dilated; **≥26 preop predicts failure**\n- **26-27** post-repair: back on bypass\n- STJ : annulus ratio **1.2 to 1.3**",
   "sec": "Theatre TOE: aortic valve repair and valve-sparing root",
   "src": "Cardiac 4; EACTS 2026",
   "tag": "number"

@@ -71,7 +71,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 |---|---|
 | Supravalvar (printed as "supraventricular") | Associated with sinus of Valsalva and major artery stenosis; with coronary, peripheral and pulmonary stenoses suggests Williams syndrome. **Repair for discrete lesion with mean gradient above 50 mmHg.** Patch aortoplasty, rarely root replacement |
 | Valvar | Often bicuspid; associated coarctation and PDA. Intervene for dyspnoea, syncope or angina; critical AS (valve area below 0.6 cm²); regular exercisers or planned pregnancy; symptomatic moderate or severe AR; EF below 55%; LVESD above 55 mm. **Root replacement for diameter above 55 mm** |
-| Subvalvar | Usually fibromuscular ridge; jet causes AR. **Surgery for mean gradient above 50 mmHg** (as printed; the 2025 ACC/AHA guideline uses a **peak** gradient of 50 mmHg or more for subaortic stenosis, checked 21 November 2026), symptoms, or with moderate or severe AR. VSD closure may unmask the gradient. Myectomy or myotomy if the aortic valve does not need replacing. **20% recurrence**: lifelong surveillance. Tunnel-like LVOT may need Konno (printed "Kono"), with high recurrence and yearly surveillance. AVSD repair with LVOTO: patch enlargement of infundibulum to prevent recurrence. Patch repairs: lifelong surveillance for endocarditis and aneurysm |
+| Subvalvar | Usually fibromuscular ridge; jet causes AR. **Surgery for mean gradient above 50 mmHg** (as printed; the 2025 ACC/AHA guideline sets no gradient threshold: repair for symptoms attributable to subaortic stenosis (class 1); ESC 2020 uses symptoms with a mean gradient of 40 mmHg or more), symptoms, or with moderate or severe AR. VSD closure may unmask the gradient. Myectomy or myotomy if the aortic valve does not need replacing. **20% recurrence**: lifelong surveillance. Tunnel-like LVOT may need Konno (printed "Kono"), with high recurrence and yearly surveillance. AVSD repair with LVOTO: patch enlargement of infundibulum to prevent recurrence. Patch repairs: lifelong surveillance for endocarditis and aneurysm |
 | Shone syndrome | Multiple left-sided inflow and outflow operations over life; prone to conduction delay and arrhythmia, often needing pacemaker and/or Maze |
 
 ### Transposition (adult)
@@ -922,7 +922,7 @@ Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA
 Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. Circulation 2026;153:e115–e251 (the American guideline). Read in full (PDF pages 59 to 66, journal pages e173 to e180). All text and figures readable.
 
 ### Ebstein anomaly: background
-- **About 1 in 1000 live births** in contemporary series. Now seen as an **RV cardiomyopathy** (may extend to the LV), not only a tricuspid malformation.
+- **About 1 in 20,000 live births**. Now seen as an **RV cardiomyopathy** (may extend to the LV), not only a tricuspid malformation.
 - Associations: ASD, VSD, pulmonary stenosis; a PFO matters physiologically. Accessory pathways and arrhythmias common. **About one-third with pre-excitation have multiple accessory pathways** (high SCD risk). Ebsteinoid valve in CCTGA is excluded from this section.
 
 ### Ebstein recommendations

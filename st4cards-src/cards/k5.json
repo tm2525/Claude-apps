@@ -169,7 +169,7 @@
  },
  {
   "q": "Compare the VO2max cut-offs quoted by NICE, ACCP, ERS/ESTS, TSRA and faculty.",
-  "a": "- ERS/ESTS & ACCP: **<10** or **<35%** predicted = high risk\n- ACCP 2013: **10–15** high risk, may proceed; **<10** do not resect\n- NICE: **>15** good function (same as ERS/ESTS 2025)\n- TSRA: >15 no increased risk; <10 very high\n- Faculty: <12 not safe, >15 acceptable, between grey",
+  "a": "- ERS/ESTS & ACCP: **<10** or **<35%** predicted = high risk\n- ACCP 2013: **10–20** moderate risk (higher at 10–15); **<10** high risk: do not resect\n- NICE: **>15** good function (same as ERS/ESTS 2025)\n- TSRA: >15 no increased risk; <10 very high\n- Faculty: <12 not safe, >15 acceptable, between grey",
   "sec": "CPET: peak VO2 and VE/VCO2 slope",
   "src": "BJA Educ 2019; TSRA ch. 2, ch. 4; NICE NG122 1.4.14; course notes",
   "tag": "number"
@@ -218,7 +218,7 @@
  },
  {
   "q": "How do you approach lung resection in severe COPD, pulmonary fibrosis or frailty?",
-  "a": "- Severe COPD (GOLD III/IV), cancer in a destroyed lobe: resection **with lung volume reduction**\n- Pulmonary fibrosis: sublobar with ILD team; acute exacerbation **10–30%** after resection\n- Frailty: prehabilitation **2–6 weeks**, reassess; SABR if no better\n- No frailty score/threshold given in notes",
+  "a": "- Severe COPD (GOLD III/IV), cancer in a destroyed lobe: resection **with lung volume reduction**\n- Pulmonary fibrosis: sublobar with ILD team; acute exacerbation about **9%** after resection, 44% mortality (Sato 2014)\n- Frailty: prehabilitation **2–6 weeks**, reassess; SABR if no better\n- No frailty score/threshold given in notes",
   "sec": "High-risk patient, frailty and prehabilitation",
   "src": "Thoracic 1, 2 course slides",
   "tag": "decision"

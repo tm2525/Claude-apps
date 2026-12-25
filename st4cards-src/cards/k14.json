@@ -162,7 +162,7 @@
  },
  {
   "q": "What happens after an emergency resternotomy and how are special cases handled?",
-  "a": "- Infection ~**5%** of survivors: antiseptic washout + extra antibiotics (IIa B)\n- TTM **32–36°C ≥24 h** if poor cerebral perfusion\n- Minimal access: full sternotomy by experienced clinician or ECMO (IIa C)\n- LVAD: turn LVAD off if ECMO started\n- Outside ICU: ward reopening not routine; open chest: compress over packs\n- Paediatric incidence 4%; weight/BSA-adjusted doses",
+  "a": "- Infection ~**5%** of survivors: antiseptic washout + extra antibiotics (IIa B)\n- If comatose: **prevent fever, ≤37.5°C** (RCUK 2025; STS 2017 said 32–36°C)\n- Minimal access: full sternotomy by experienced clinician or ECMO (IIa C)\n- LVAD: turn LVAD off if ECMO started\n- Outside ICU: ward reopening not routine; open chest: compress over packs\n- Paediatric incidence 4%; weight/BSA-adjusted doses",
   "sec": "Emergency resternotomy",
   "src": "Cardiac 17; STS 2017",
   "tag": "decision"
@@ -253,7 +253,7 @@
  },
  {
   "q": "How does tamponade present after cardiac surgery and what are the echo signs?",
-  "a": "- Falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- **Clinical diagnosis; quiet drains do not exclude it**\n- Echo: RV diastolic collapse **>one-third of cycle**; fixed cava\n- Treatment: resternotomy, at bedside if unstable",
+  "a": "- Falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- **Clinical diagnosis; quiet drains do not exclude it**\n- Echo: **RA collapse >one-third of cycle**, RV diastolic collapse; fixed cava\n- Treatment: resternotomy, at bedside if unstable",
   "sec": "Tamponade",
   "src": "Cardiac 16; Cardiac 17; TSRA ch. 86",
   "tag": "decision"
@@ -365,7 +365,7 @@
  },
  {
   "q": "What are the indications for resuscitative thoracotomy and the key steps once open?",
-  "a": "- Blunt with CPR **<10 min**; penetrating chest **<15 min**; penetrating neck/limb **<5 min**; or signs of life with systolic **<60 mmHg**\n- Adrenaline 1 mg every 3–5 min; internal defibrillation **30 J**; aortic cross-clamp about **30 min**\n- Blunt arrest survival **<1–2%** without signs of life (FRCS Atlas draft, not checked)",
+  "a": "- Blunt with CPR **<10 min**; penetrating chest **<15 min**; penetrating neck/limb **<5 min**; or signs of life with systolic **<60 mmHg**\n- Adrenaline 1 mg every 3–5 min; internal defibrillation **10–20 J** (TSRA says 30); aortic cross-clamp about **30 min**\n- Blunt arrest survival **<1–2%** without signs of life (FRCS Atlas draft, not checked)",
   "sec": "Tension pneumothorax and chest trauma",
   "src": "Thoracic 15; TSRA ch. 114; survival FRCS Atlas draft, not checked",
   "tag": "decision"

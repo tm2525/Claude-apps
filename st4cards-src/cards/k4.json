@@ -253,7 +253,7 @@
  },
  {
   "q": "What is the evidence on tranexamic acid dose in cardiac surgery?",
-  "a": "- Antifibrinolytics: **I A**\n- TXA total **no more than 100 mg/kg** (ERAS, I A)\n- ATACAS: re-exploration **1.4% vs 2.8%**; seizures 0.7% at 50 vs 0.6% at 100 mg/kg\n- High vs low dose RCT: transfusion 21.8% vs 26.0%; seizures **1.0% vs 0.4%**\n- Optimal dose **not defined**",
+  "a": "- Antifibrinolytics: **I A**\n- TXA total **no more than 100 mg/kg** (ERAS, I A)\n- ATACAS: re-exploration **1.4% vs 2.8%**; seizures 0.7% vs 0.1% placebo (0.7% at 50, 0.6% at 100 mg/kg)\n- High vs low dose RCT: transfusion 21.8% vs 26.0%; seizures **1.0% vs 0.4%**\n- Optimal dose **not defined**",
   "sec": "Tranexamic acid and other haemostatic drugs",
   "src": "Cardiac 17/10; PBM 2024; ERAS 2019",
   "tag": "trial"

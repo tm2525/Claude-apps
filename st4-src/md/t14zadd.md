@@ -29,7 +29,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 2
 ### Dissection and flush (after acceptance)
 
 - Open pericardium, stay sutures. Encircle SVC caudal to the azygos. Free right PA from behind SVC and ascending aorta. Expose trachea circumferentially by hand.
-- When all teams are ready: **heparin 250 to 300 units/kg**.
+- When all teams are ready: **heparin 250 to 300 units/kg (the TSRA procurement chapter gives 400)**.
 - Purse-string in mid main PA; cannula pointed **retrograde towards the pulmonary valve** for even distribution.
 - **Prostaglandin E1 500 µg** into the main PA less than 1 minute before aortic cross-clamp.
 - If the heart is also retrieved: decompress by ligating SVC then dividing IVC (avoid coronary sinus); cross-clamp aorta; left atrial appendage can be divided to help decompression.

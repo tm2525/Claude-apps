@@ -163,7 +163,7 @@ When a nodule looks like an early lung cancer, what makes you pause and think of
 ### Treatment of active disease
 - Not every positive test means active infection, so not everyone needs treatment; treatment is intensive and can be harsh, usually four drugs over six months, and belongs to the TB specialists (slide 123).
 - NICE NG33 (1.3.7.2): isoniazid (with pyridoxine), rifampicin, pyrazinamide and ethambutol for 2 months, then isoniazid and rifampicin for 4 months, adjusted to sensitivities; daily dosing; 10-month continuation phase for CNS TB (1.3.7.3).
-- Multidrug resistance is resistance to isoniazid and rifampicin (TSRA ch. 22). If rifampicin resistance is found: continue infection control, involve an experienced team and use at least six drugs likely to be active (NG33 1.4.1.2).
+- Multidrug resistance is resistance to isoniazid and rifampicin (TSRA ch. 22). If rifampicin resistance is found: continue infection control, involve an experienced team; a 6-month all-oral regimen such as BPaLM is now preferred where suitable (NHS England June 2024; WHO). NG33 (2016) said at least six active drugs (1.4.1.2).
 
 ### The surgeon's part
 - Run the cancer pathway: TB is an important cause of nodules, but malignancy must be actively excluded, and a solitary nodule goes through the standard pathway (course learning points, slide 124).

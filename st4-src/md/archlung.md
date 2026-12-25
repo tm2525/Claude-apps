@@ -525,7 +525,7 @@ The deck's principle (ERS/ESTS 2025): the question is no longer fit or unfit, bu
 
 | Test | Increased risk below |
 | --- | --- |
-| Stair climb | 12 m vertical (3–4 storeys) |
+| Stair climb | 12 m vertical (3–4 storeys) on the slides; 10 m in the published ERS/ESTS 2025 guideline, with VO₂ max 15 and 12 and slope 35 and 40 |
 | Incremental shuttle walk | 400 m |
 | Six-minute walk | 400 m |
 
@@ -545,7 +545,7 @@ A satisfactory low-tech test allows surgery without a formal exercise test; an i
 | VO₂ max under 10 | SABR for peripheral stage I |
 | Predicted FEV1 and transfer factor both under 30% | SABR or thermal ablation |
 | Severe COPD with the cancer in a destroyed lobe | Resection combined with lung volume reduction |
-| Pulmonary fibrosis | Sublobar resection with the ILD team; acute exacerbation risk 10–30% after resection |
+| Pulmonary fibrosis | Sublobar resection with the ILD team; acute exacerbation risk about 9% after resection, with 44% mortality when it occurs (Sato 2014) |
 | Cardiac comorbidity | Optimise, then re-stratify |
 | Frailty | Prehabilitation for 2–6 weeks, then reassess |
 
@@ -608,8 +608,8 @@ Circulating tumour DNA detected recurrence a median of 4.7 months before imaging
 
 | Topic | Slides | Notes in this doc | Comment |
 | --- | --- | --- | --- |
-| Stair climb threshold | 12 m | 22 m (Thoracic day tab) | Resolved: the Thoracic day tab now uses the slides' 12 m; 22 m was the older ERS/ESTS and ACCP threshold |
-| Function tiers | Exercise test from 40–59%; formal testing under 40% | Exercise test from 30–60%; formal testing under 30% (Thoracic day tab) | Resolved: the Thoracic day table now follows the 2025 scheme from the slides |
+| Stair climb threshold | 12 m | 22 m (Thoracic day tab) | Settled 24 December 2026: the published ERS/ESTS 2025 guideline uses 10 m; 12 m is the slide figure and 22 m the older ERS/ESTS and ACCP threshold |
+| Function tiers | Exercise test from 40–59%; formal testing under 40% | Exercise test from 30–60%; formal testing under 30% (Thoracic day tab) | The Thoracic day table follows the slides; for the published ERS/ESTS 2025 scheme see Thoracic 2 (ppo under 60%: field test; under 400 m or 10 m: CPET; ppoDLCO under 40% is one relative risk factor) |
 | JCOG0802 local recurrence | 11.2% against 5.8% | 10.5% against 5.4% | The lower pair is the 2022 Lancet figure; the slides' pair may be the longer follow-up |
 | JCOG0802 hazard ratio | 0.864 | Not stated | Confirmed: 0.663 (0.474–0.927) is the 2022 primary analysis. The slide's 0.864 goes with the ten-year data, where the difference was no longer significant, so "superior" and "new standard" overstate it |
 | CheckMate 816 event-free survival | HR 0.68 at five years | HR 0.63 at first analysis | Different analyses |
@@ -638,7 +638,7 @@ Checked on 17 November 2026. NICE still names lobectomy as the standard operatio
 | [AATS sub-solid nodules, 2023](https://guidelinecentral.com/guideline/3912375) | Seventeen consensus statements on definitions, surveillance, surgery and multiple sub-solid nodules | Existence confirmed; statements not opened |
 | [STS oligometastatic NSCLC, 2025](https://guidelinecentral.com/guideline/4223735) | Supports resection of the primary tumour as local consolidative therapy in selected stage IV disease | Summary only |
 | [STS pulmonary metastasectomy, 2019](https://core.ac.uk/download/162543658.pdf) | Best with three or fewer metastases; minimally invasive preferred; pneumonectomy discouraged | Opened |
-| EACTS | Empyema consensus (2015): VATS first for stage II–III. The "EACTS/ESTS 2022 ground-glass guideline" cited on the slides could not be found | Not confirmed |
+| EACTS | Empyema consensus (2015): VATS first for stage II–III. The "EACTS/ESTS 2022 ground-glass guideline" cited on the slides is dated 2023 (Eur J Cardiothorac Surg 2023;64(4):ezad222) | Not confirmed |
 | IASLC TNM 9, in force from January 2025 | N2a and N2b, M1c1 and M1c2; T1 N1 to IIA, T1 N2a to IIB, T2 N2b to IIIB | Search excerpt |
 
 - UK tension to know: NICE NG122 predates JCOG0802 and CALGB 140503 and has not adopted segmentectomy as standard.
@@ -794,7 +794,7 @@ Short answers to points raised during the teaching on 17 November 2026. From sta
 | SAFRON II | 28 Gy in 1 against 48 Gy in 4; lung oligometastases | Similar toxicity and control (checked 25 November 2026 against the paper, Siva et al., JAMA Oncol 2021, PMC8404145: 90 patients, 133 metastases, 28 Gy in 1 against 12 Gy × 4; grade 3 or worse toxicity 5% against 3%; local failure HR 0.5 (0.2 to 1.3); overall and disease-free survival no different) |
 
 - All were phase II with toxicity endpoints; none proves equivalent tumour control or survival.
-- No trial compares 3, 5 and 8 fractions. Each comes from single-arm studies for its tumour position: RTOG 0236 and 0618 (54 Gy in 3, peripheral), RTOG 0813 (5 fractions, central), LungTech (60 Gy in 8, central), HILUS (ultracentral; fatal bleeding about 15%).
+- No trial compares 3, 5 and 8 fractions. Each comes from single-arm studies for its tumour position: RTOG 0236 and 0618 (54 Gy in 3, peripheral), RTOG 0813 (5 fractions, central), LungTech (60 Gy in 8, central), HILUS (ultracentral; treatment-related death 15%, 10 of 65; fatal bleeding 12%, 8 of 65).
 - Fraction number is a safety choice by location, not an efficacy choice.
 
 ### MISSILE-NSCLC: SABR then surgery
@@ -893,7 +893,7 @@ From general knowledge, not checked against sources on 17 November 2026; drug av
 | II–III, resectable, no EGFR or ALK | Neoadjuvant or perioperative chemo-immunotherapy; or surgery then adjuvant chemotherapy with or without immunotherapy |
 | II–III, resectable, EGFR or ALK | Surgery, then adjuvant osimertinib for 3 years or alectinib for 2 years |
 | III, unresectable | Concurrent chemoradiotherapy, then durvalumab for 12 months; osimertinib after chemoradiotherapy if EGFR-mutant |
-| IV, driver mutation | The matched targeted drug first |
+| IV, driver mutation | The matched targeted drug first (not KRAS G12C: sotorasib only after earlier treatment) |
 | IV, no driver, PD-L1 50% or more | Pembrolizumab alone, or chemo-immunotherapy |
 | IV, no driver, PD-L1 under 50% | Platinum doublet with immunotherapy |
 | Small cell, limited stage | Concurrent chemoradiotherapy, then durvalumab |
@@ -923,7 +923,7 @@ From the [NICE interactive treatment pathways](https://www.nice.org.uk/guidance/
 | ALK | Alectinib, brigatinib or lorlatinib; older options crizotinib, ceritinib | Lorlatinib, brigatinib or ceritinib after a previous inhibitor |
 | ROS1 | Entrectinib or crizotinib | Chemotherapy and immunotherapy as for no target |
 | RET fusion | Selpercatinib | Selpercatinib through the Cancer Drugs Fund if not used first |
-| KRAS G12C | Listed in the pathway: sotorasib | Chemo-immunotherapy and docetaxel branches |
+| KRAS G12C | As for no alteration | Sotorasib (TA781) after earlier treatment |
 | MET exon 14 skipping | Listed in the pathway: tepotinib | As above |
 | BRAF V600 | Listed in the pathway: dabrafenib with trametinib | As above |
 
@@ -1349,7 +1349,7 @@ PACIFIC enrolled only patients treated concurrently; [PACIFIC-6](https://www.sci
 | PD-L1 | Three-year survival 61.9% with PD-L1 of 1% or more against 47.8% below 1%; exploratory, small numbers |
 
 - Reading: tolerable after sequential treatment and survival looks encouraging, but there is no control arm, the reasons for choosing sequential treatment were not recorded, and frailty was not measured. The authors call it hypothesis-generating.
-- The randomised answer is expected from PACIFIC-5, which includes patients after either concurrent or sequential chemoradiotherapy.
+- PACIFIC-5 (ESMO Asia 2024) randomised patients after concurrent or sequential chemoradiotherapy: median progression-free survival 14.0 against 6.5 months, HR 0.75 (0.58 to 0.99); overall survival HR 0.87, not significant. The sequential subgroup had the same HR (0.75, 0.49 to 1.18) but was not significant alone.
 - Note the longer course here (up to 24 months, four-weekly fixed dose) against 12 months two-weekly in PACIFIC.
 - For the MDT: a patient not fit for concurrent treatment is not thereby excluded from consolidation immunotherapy, subject to what is funded.
 
@@ -1438,8 +1438,8 @@ The [NICE lung cancer products page](https://www.nice.org.uk/guidance/conditions
 
 | Target | Appraisals |
 | --- | --- |
-| EGFR | TA654 osimertinib first line; TA653 osimertinib for T790M; TA595 dacomitinib; TA310 afatinib; TA258 erlotinib; TA192 gefitinib; TA850 amivantamab for exon 20 insertion after platinum |
-| ALK | TA909 lorlatinib first line; TA670 brigatinib; TA536 alectinib; TA500 ceritinib; TA406 crizotinib; after earlier treatment TA628 lorlatinib, TA571 brigatinib, TA422 crizotinib, TA395 ceritinib |
+| EGFR | TA654 osimertinib first line; TA653 osimertinib for T790M; TA595 dacomitinib; TA310 afatinib; TA258 erlotinib; TA192 gefitinib; TA850 amivantamab for exon 20 insertion after platinum (not recommended; now see TA1158) |
+| ALK | TA1103 lorlatinib first line (replaces TA909, which did not recommend it); TA670 brigatinib; TA536 alectinib; TA500 ceritinib; TA406 crizotinib; after earlier treatment TA628 lorlatinib, TA571 brigatinib, TA422 crizotinib, TA395 ceritinib |
 | ROS1 | TA643 entrectinib; TA529 crizotinib |
 | RET | TA911 selpercatinib first line; TA760 selpercatinib previously treated; TA812 pralsetinib |
 | BRAF V600 | TA898 dabrafenib with trametinib |

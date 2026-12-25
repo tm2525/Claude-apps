@@ -150,7 +150,7 @@ Added 20 November 2026 from Wyler von Ballmoos MC, Hui DS, Mehaffey JH, Malaisri
 |---|---|---|---|
 | CEASE-AF (persistent AF) | 71% | 39% | No difference in major complications at 30 days |
 | HARTCAP-AF | 89% at 12 months | 41% | Comparable adverse events |
-| CONVERGE | 65% at 12 months | 37% | Comparable adverse events |
+| CONVERGE (persistent and long-standing persistent AF) | 67.7% at 12 months | 50.0% | Long-standing persistent subgroup about 66% against 37%; major adverse events 7.8% hybrid against 0% catheter |
 
 - Minimally invasive cryo maze (thoracoscopic or robotic) at high-volume centres: >90% AF-free at 1 year, 80% at 5 years, including many longstanding persistent cases (not always continuous ECG monitoring).
 - Biatrial Cox maze III/IV through a minimally invasive approach may give the greatest benefit. Epicardial ablation with atypical lesions is exploratory. LA reduction remains controversial.

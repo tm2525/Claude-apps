@@ -253,7 +253,7 @@
  },
  {
   "q": "How does timing of presentation help in neonatal collapse, and when should prostaglandin be started?",
-  "a": "- Duct normally closes after **48 hours**; presentation in the first 48 h suggests a non-duct-dependent cause\n- Still start prostaglandin when duct dependency suspected: **apnoea in about 10 to 12%**, so have ventilation ready; stop once echo excludes it\n- Low threshold even in a stable baby; evidence favours **empirical** prostaglandin",
+  "a": "- Duct closes functionally in **12 to 72 hours** (90% by 48 h). **Early presentation does not exclude** a duct-dependent lesion: TGA, pulmonary atresia and HLHS can present on day 1\n- Still start prostaglandin when duct dependency suspected: **apnoea in about 10 to 12%**, so have ventilation ready; stop once echo excludes it\n- Low threshold even in a stable baby; evidence favours **empirical** prostaglandin",
   "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
   "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
   "tag": "decision"
@@ -316,7 +316,7 @@
  },
  {
   "q": "What are the management targets on prostaglandin, and what if a baby does not respond?",
-  "a": "- Target sat **75-80%** with ductal patency\n- Lowest FiO2 (preferably air); fluid boluses 10 ml/kg; keep pH alkalotic; inotropes in shock\n- No response: **TGA-IVS** with restrictive atrial communication → urgent **balloon atrial septostomy**\n- **Obstructed TAPVC** → emergency surgery\n- Always consider non-cardiac causes\n- Ideally start after echo, but if unavailable start on suspicion and transfer",
+  "a": "- Target sat **75-80%** with ductal patency\n- Lowest FiO2 (preferably air); fluid boluses 10 ml/kg; correct acidosis to normal pH (**no alkalosis or hyperventilation if systemic flow is duct-dependent**); inotropes in shock\n- No response: **TGA-IVS** with restrictive atrial communication → urgent **balloon atrial septostomy**\n- **Obstructed TAPVC** → emergency surgery\n- Always consider non-cardiac causes\n- Ideally start after echo, but if unavailable start on suspicion and transfer",
   "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
   "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
   "tag": "decision"

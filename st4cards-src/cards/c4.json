@@ -540,7 +540,7 @@
  },
  {
   "q": "What are the ACC/AHA 2020 indications for surgery in AR as quoted in TSRA?",
-  "a": "- **I**: severe AR with symptoms, or EF **≤55%**\n- **IIa**: asymptomatic with LVESD **>50 mm**\n- **IIb**: LVEDD **>65 mm**\n- Acute severe AR (endocarditis, dissection, trauma): **early surgery**; vasodilators and inotropes bridge\n- TAVI not approved for pure AR (per chapter)",
+  "a": "- **I**: severe AR with symptoms, or EF **≤55%**\n- **IIa**: asymptomatic with LVESD **>50 mm**\n- **IIb**: LVEDD **>65 mm**\n- Acute severe AR (endocarditis, dissection, trauma): **early surgery**; vasodilators and inotropes bridge\n- TAVI for pure AR only if unfit for surgery (ESC 2025 IIb; JenaValve Trilogy, CE 2021, FDA 2026)",
   "sec": "Aortic stenosis and regurgitation: grading, American indications and the operation",
   "src": "TSRA Review 3rd ed. ch. 55 and 56 (ACC/AHA 2020 as quoted)",
   "tag": "guideline"
@@ -1478,7 +1478,7 @@
  },
  {
   "q": "What are the AS severity grades in TSRA ch. 64, Table 64-1?",
-  "a": "- Mild: AVA >1.5, mean <25, Vmax <3.0\n- Moderate: **1.0–1.5 cm², 25–40 mmHg, 3.0–4.0 m/s**\n- Severe: **<1.0 cm², >40 mmHg, >4.0 m/s**\n- D1 symptomatic; **D2 EF <50%**; **D3 EF ≥50% with SVI <35 mL/m²**\n- Very severe: **AVA <0.6**, Vmax ≥5.0\n(≥ symbols missing in source PDF)",
+  "a": "- Mild: AVA >1.5, mean <25, Vmax <3.0\n- Moderate: **1.0–1.5 cm², 25–40 mmHg, 3.0–4.0 m/s**\n- Severe: **<1.0 cm², >40 mmHg, >4.0 m/s**\n- D1 symptomatic; **D2** low gradient (<40 mmHg, <4 m/s at rest) with **EF <50%**; **D3** low gradient with **EF ≥50%, SVI <35 mL/m²**\n- Very severe: **AVA <0.6**, Vmax ≥5.0\n(≥ symbols missing in source PDF)",
   "sec": "Combined aortic and mitral valve disease (TSRA)",
   "src": "TSRA Review of Cardiothoracic Surgery 3rd ed, ch. 64 (Taylor and DeAnda); American classes as quoted",
   "tag": "classification"

@@ -935,7 +935,7 @@ Added 20 November 2026 from Czerny M, Grabenwöger M, Berger T, et al. EACTS/STS
 | Re-repair: extra-anatomic ascending-to-descending bypass at concomitant cardiac surgery | IIb | C |
 
 - About 1 in 2900 live births; male:female 4:1; seventh commonest congenital defect. Associations: BAV, arch hypoplasia, mitral anomalies, Shone complex, PDA, ASD/VSD. Preductal (early) and postductal (older children, young adults; upper-limb hypertension; arm–leg difference often >20 mmHg).
-- Without treatment mean age at death 34 years. Gross and Crafoord first repairs in 1944; balloon angioplasty 1982.
+- Without treatment mean age at death 34 years. Crafoord (October 1944) and Gross (1945) did the first repairs; balloon angioplasty 1982.
 - Children, infants, neonates: open repair (end-to-end, patch aortoplasty, interposition graft); stenting usually not an option.
 - Endovascular: balloon-expandable stents preferred (overcome recoil). Bare stent fracture up to **24%** (COAST II). Covered stents spread radial force and protect against injury. Success: residual stenosis **<30%** (anatomical) and gradient **<10 mmHg** (haemodynamic). Antihypertensives often still needed.
 - Open: end-to-end, patch aortoplasty, LSA-to-descending bypass, or (redo) ascending-to-descending or abdominal bypass. High success, low mortality, but reinterventions common; long-term survival below matched population.
@@ -3191,7 +3191,7 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 !fig g24_typea_48h | Type A dissection: death at 48 hours, old teaching against IRAD 1996 to 2018. Original chart drawn for these notes (Harris 2022, abstract)
 
 - Peri-operative mortality still 17% to 25%; neurological complications 18%.
-- IRAD (recent): medically managed 23.7% mortality (0.5% per hour) vs 4.4% (0.09% per hour) with surgery. Comparing before and after July 2007: no change in 48-h medical mortality; surgical mortality fell from 5.5% to 3.9%.
+- IRAD (recent): 48-hour mortality 23.7% medically managed (0.5% per hour) vs 4.4% (0.09% per hour) with surgery intended. Comparing before and after July 2007: no change in 48-h medical mortality; surgical mortality fell from 5.5% to 3.9%.
 - **GERAADA score should be considered** to estimate 30-day mortality in patients going to surgery.
 - Surgery beats conservative therapy in long-term follow-up, even in difficult cases: all acute TAAD should be operated on.
 - Major predictors of post-operative death: cardiogenic shock from tamponade; malperfusion of coronaries, mesentery, legs, kidneys or brain; coma.
@@ -4189,7 +4189,7 @@ The grade I and II rows conflict with EACTS/STS, ACC/AHA and ESC, which all keep
 - Grade III with TBI or solid-organ injury: timing, pressure targets and heparin dose (reduced-dose or heparin-free TEVAR with severe intracranial haemorrhage) are agreed jointly by trauma, neurosurgery and the aortic team.
 
 **TEVAR technique in young trauma patients** (FRCS Atlas draft; not checked against a primary source unless stated)
-- Steep narrow "gothic" arch: risk of proximal bird-beak and stent-graft collapse. Oversize about 10 to 20% over the resuscitated diameter; avoid excessive oversizing in a small healthy aorta.
+- Steep narrow "gothic" arch: risk of proximal bird-beak and stent-graft collapse. Oversize by the device instructions; sources differ (the Atlas draft says about 10 to 20%, TSRA ch. 59 says under 10% in trauma). Avoid excessive oversizing in a small healthy aorta; avoid excessive oversizing in a small healthy aorta.
 - Stent-graft collapse presents as upper-body hypertension with absent femoral pulses (pseudocoarctation).
 - Small iliofemoral arteries: check the sheath-to-vessel ratio to avoid iliac avulsion.
 - Spinal cord ischaemia is rare (under 1 to 2%) because coverage is short (10 to 15 cm); routine prophylactic CSF drainage is not indicated.

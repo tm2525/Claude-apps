@@ -71,7 +71,7 @@
  },
  {
   "q": "How is tamponade after cardiac surgery recognised and treated?",
-  "a": "- Clinical diagnosis: falling cardiac index and urine output, rising filling pressures and inotropes, narrow pulse pressure\n- Echo: RV diastolic collapse over a third of the cycle, fixed cava\n- Treat by **re-sternotomy**",
+  "a": "- Clinical diagnosis: falling cardiac index and urine output, rising filling pressures and inotropes, narrow pulse pressure\n- Echo: RA collapse over a third of the cycle, RV diastolic collapse, fixed cava\n- Treat by **re-sternotomy**",
   "sec": "Tamponade: signs and echo",
   "src": "Cardiac 16; TSRA ch. 86",
   "tag": "decision"

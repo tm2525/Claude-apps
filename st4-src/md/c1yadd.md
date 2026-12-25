@@ -140,7 +140,7 @@ Atrioventricular disruption (TSRA ch. 59 and 60), the most morbid complication:
 | 2 | Posterior left ventricular wall at the base of the papillary muscle | Excessive resection of the posterior leaflet and posteromedial papillary muscle, with local haemorrhage |
 | 3 | Between the papillary muscle base and the groove | |
 
-Prevention: do not over-decalcify, do not lift the heart after the prosthesis is in, do the distal coronary anastomoses first when grafting at the same operation, and preserve the posterior leaflet. Treatment: back on bypass, arrest, explant the prosthesis, repair the defect from inside with a pericardial patch, then implant a smaller or lower-profile valve. TSRA ch. 60 notes it is rare after repair and commoner with a calcified annulus in older patients. (The existing table earlier in this tab, from David 2020, describes two types; TSRA's three-type scheme adds the intermediate type 3.)
+Prevention: do not over-decalcify, do not lift the heart after the prosthesis is in, do the distal coronary anastomoses first when grafting at the same operation, and preserve the posterior leaflet. Treatment: back on bypass, arrest, explant the prosthesis, repair the defect from inside with a pericardial patch, then implant a smaller or lower-profile valve. TSRA ch. 60 notes it is rare after repair and commoner with a calcified annulus in older patients. (The row earlier in this tab, from David 2020, gives the same three types.)
 
 ### Outcomes
 

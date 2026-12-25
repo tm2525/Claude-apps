@@ -85,7 +85,7 @@
  },
  {
   "q": "How is emergency resternotomy organised under the STS consensus?",
-  "a": "- Six roles: external massage, airway, defibrillation, team leader, drugs/syringe drivers, ICU co-ordinator\n- 2–3 staff gown and glove at once; no hand-washing before closed-sleeve gloving\n- Separate small **resternotomy set** in every cardiac ICU\n- Part of protocol until **day 10**; then senior decision\n- Back on bypass: **10,000 units heparin** into reservoir\n- Washout and antibiotics afterwards",
+  "a": "- Six roles: external massage, airway, defibrillation, team leader, drugs/syringe drivers, ICU co-ordinator\n- 2–3 staff gown and glove at once; no hand-washing before closed-sleeve gloving\n- Separate small **resternotomy set** in every cardiac ICU\n- Part of protocol until **day 10**; then senior decision\n- Back on bypass: **heparin 30,000 IU to the patient plus 10,000 IU in the reservoir**\n- Washout and antibiotics afterwards",
   "sec": "Cardiac arrest after cardiac surgery",
   "src": "STS consensus 2017",
   "tag": "technique"
@@ -911,7 +911,7 @@
  },
  {
   "q": "What do the trials show for TAVI patients who already need anticoagulation?",
-  "a": "- **POPular TAVI cohort B**: OAC alone bled less than OAC plus clopidogrel; non-inferior for ischaemic events (wide margin)\n- **ENVISAGE-TAVI-AF**: edoxaban non-inferior to VKA for the composite, but more major bleeding\n- **ATLANTIS**: apixaban not superior to VKA\n- No definitive VKA against DOAC recommendation; OAC itself is I B",
+  "a": "- **POPular TAVI cohort B**: OAC alone bled less than OAC plus clopidogrel; non-inferior for ischaemic events (wide margin)\n- **ENVISAGE-TAVI-AF**: edoxaban non-inferior to VKA for the composite, but more major bleeding (**9.7 vs 7.0** per 100 pt-yr, HR 1.40), mostly GI\n- **ATLANTIS**: apixaban not superior to VKA\n- No definitive VKA against DOAC recommendation; OAC itself is I B",
   "sec": "ESC/EACTS 2025 valvular heart disease guidelines: prosthetic valves part 2 (biological valves, repair, dysfunction, thrombosis)",
   "src": "2025 ESC/EACTS VHD guideline, section 14",
   "tag": "trial"
@@ -1219,7 +1219,7 @@
  },
  {
   "q": "What did ACAS and ACST-1 show for endarterectomy in asymptomatic carotid stenosis?",
-  "a": "- **ACAS**: 5-year ipsilateral stroke or death **5.1% vs 11.0%** medical\n- **ACST-1**: 5-year any stroke **6.4% vs 11.8%**; ARR only 4.6% at 10 years, so ~95% had an unnecessary operation; no benefit if aged >75\n- Stroke rates on medical treatment fell 60–70% between 1995 and 2010\n- SPACE-2 underpowered; CREST-2 awaited",
+  "a": "- **ACAS**: 5-year ipsilateral stroke or death **5.1% vs 11.0%** medical\n- **ACST-1**: 5-year any stroke **6.4% vs 11.8%**; ARR only 4.6% at 10 years, so ~95% had an unnecessary operation; no benefit if aged >75\n- Stroke rates on medical treatment fell 60–70% between 1995 and 2010\n- SPACE-2 underpowered; CREST-2 (2025): stenting beat medical treatment alone (2.8% v 6.0% at 4 yrs), endarterectomy did not (3.7% v 5.3%, NS)",
   "sec": "ESC 2024 guideline: extracranial carotid and vertebral artery disease (for the cardiac surgeon)",
   "src": "ESC 2024 PAAD guideline, section 8.2",
   "tag": "trial"
@@ -1408,7 +1408,7 @@
  },
  {
   "q": "What is the trade-off of continuing aspirin up to CABG?",
-  "a": "Meta-analysis, 13 RCTs (n = 2,399):\n- Fewer perioperative MIs (**OR 0.56**); no mortality difference (OR 1.16)\n- More blood loss (+168 ml) and red cells (+141 ml)\n- Re-exploration: PBM guideline quotes **OR 1.85**; the medication guideline says not increased\n- Continue in patients already on it (**I B**)",
+  "a": "Meta-analysis, 13 RCTs (n = 2,399):\n- Fewer perioperative MIs (**OR 0.56**); no mortality difference (OR 1.16)\n- More blood loss (+168 ml) and red cells (+141 ml)\n- Re-exploration: PBM guideline quotes **OR 1.85** (increased)\n- Continue in patients already on it (**I B**)",
   "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP), part 1: preoperative bleeding risk and antithrombotic drugs",
   "src": "Casselman EJCTS 2025; Jeppsson EJCTS 2025 (the two differ)",
   "tag": "trial"
@@ -1625,7 +1625,7 @@
  },
  {
   "q": "How long before surgery is each DOAC stopped by creatinine clearance (EACTS 2024 Table 5)?",
-  "a": "- **Xa inhibitors** (apixaban, edoxaban, rivaroxaban): CrCl >50 **48 h**; 30–50 **72 h**; 15–30 **96 h** (consider level); <15 not recommended\n- **Dabigatran**: CrCl ≥50 **48 h**; 30–49 **96 h** (consider level); <30 contraindicated",
+  "a": "- **Xa inhibitors** (apixaban, edoxaban, rivaroxaban): CrCl >50 **48 h**; 30–50 **72 h**; 15–30 **96 h** (consider level); <15 not recommended\n- **Dabigatran**: CrCl ≥80 **48 h**; 50–79 **72 h** (EHRA 2021; EACTS Table 5 prints 48 h); 30–49 **96 h** (consider level); <30 contraindicated",
   "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
   "src": "Jeppsson EJCTS 2025, Table 5",
   "tag": "number"

@@ -236,13 +236,13 @@
  {
   "fig": "d43_fleischner_timeline",
   "slug": "t1",
-  "anchor": "Subsolid nodule | Size | Pure GGO | Part-solid | |---|---|---| | Less than 6 mm | No routine follow-up | No routine foll",
+  "anchor": "Subsolid nodule",
   "caption": "Fleischner 2017 follow-up for solid and sub-solid incidental nodules on a months axis. From the Fleischner tables on this page (Thoracic 1; Thoracic 19; Fleischner 2017, TSRA Table 7-1)."
  },
  {
   "fig": "d41_nodule_size",
   "slug": "t1",
-  "anchor": "Subsolid nodule | Size | Pure GGO | Part-solid | |---|---|---| | Less than 6 mm | No routine follow-up | No routine foll",
+  "anchor": "Subsolid nodule",
   "caption": "Nodule size cut-offs for BTS 2015 solid and sub-solid nodules beside Fleischner 2017, and volume doubling time to scale. Chart drawn for these notes from the table in this section (Thoracic 1; Thoracic 19; TSRA ch. 18)."
  },
  {
@@ -375,7 +375,7 @@
   "fig": "d25_pvr_fallot",
   "slug": "g3",
   "anchor": "PVR does not by itself substantially reduce sustained monomorphic VT or SCD risk. Prosthetic material over conduction is",
-  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the indications with class and level (the table lists a fifth: pulmonary regurgitation with ventricular arrhythmia, 2b), the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in this section (Gurvitz et al., Circulation 2026)."
+  "caption": "Pulmonary valve replacement after Fallot repair under the 2025 US adult congenital guideline: the definition of valve dysfunction, the indications with class and level , the two-of-five criteria, and the pre-procedure checks. Drawn for these notes from the recommendation table in this section (Gurvitz et al., Circulation 2026)."
  },
  {
   "fig": "d5_tof_rvot",

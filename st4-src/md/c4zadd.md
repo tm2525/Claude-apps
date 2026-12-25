@@ -28,8 +28,8 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 6
 | Moderate | 1.0–1.5 cm² | 25–40 mmHg | 3.0–4.0 m/s | |
 | Severe | <1.0 cm² | >40 mmHg | >4.0 m/s | |
 | Stage D1 | <1.0 cm² | >40 mmHg | >4.0 m/s | Symptomatic |
-| Stage D2 | <1.0 cm² | >40 mmHg | >4.0 m/s | LVEF <50% |
-| Stage D3 | <1.0 cm² | >40 mmHg | >4.0 m/s | LVEF ≥50% (symbol missing in source), SVI <35 mL/m² |
+| Stage D2 | ≤1.0 cm² | <40 mmHg at rest | <4.0 m/s at rest (≥4.0 m/s on dobutamine) | LVEF <50% |
+| Stage D3 | ≤1.0 cm² | <40 mmHg | <4.0 m/s | LVEF ≥50% (symbol missing in source), SVI <35 mL/m² |
 | Very severe | <0.6 cm² | >40 mmHg | ≥5.0 m/s (symbol missing in source) | |
 
 ### Table 64-2: aortic regurgitation severity

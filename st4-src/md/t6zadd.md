@@ -53,7 +53,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 8
 | Entity | Definition or prognosis |
 |---|---|
 | AIS | Small solitary adenocarcinoma without invasion |
-| MIA | Stromal invasion less than 5 mm in any one focus |
+| MIA | Tumour 3 cm or less, stromal invasion 5 mm or less in any one focus |
 | Lepidic-predominant | Better prognosis than other invasive subtypes |
 
 - All primary biopsy specimens: histological subtype plus molecular targets that may guide adjuvant therapy (PD-L1, ALK, ROS1, BRAF, MET, EGFR).

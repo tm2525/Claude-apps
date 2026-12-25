@@ -356,16 +356,16 @@ def mi():
 # ---------------------------------------------------------------- second tranche
 
 def ppo():
-    b = box(230, 8, 260, 40, 'Predicted postoperative FEV1 and DLCO', 'b1', 'f-h')
+    b = box(215, 8, 290, 40, 'Predicted postoperative FEV1 and DLCO', 'b1', 'f-h')
     b += arrow(290, 48, 130, 76) + arrow(360, 48, 360, 76) + arrow(430, 48, 590, 76)
     b += box(20, 78, 220, 44, ['Both over 60%'], 'ok') + box(250, 78, 220, 44, ['Either 30 to 60%'], 'b0') + box(480, 78, 220, 44, ['Either under 30%'], 'warn')
     b += arrow(130, 122, 130, 150) + arrow(360, 122, 360, 150) + arrow(590, 122, 590, 150)
-    b += box(20, 152, 220, 44, 'Low risk', 'ok', 'f-h') + box(250, 152, 220, 44, ['Stair climb or 6-minute walk'], 'b0') + box(480, 152, 220, 44, ['Measure VO2 max'], 'b0')
+    b += box(20, 152, 220, 44, 'Low risk', 'ok', 'f-h') + box(250, 152, 220, 44, ['Stair climb or shuttle walk'], 'b0') + box(480, 152, 220, 44, ['Measure VO2 max'], 'b0')
     b += arrow(360, 196, 360, 224) + arrow(470, 186, 500, 196)
-    b += box(250, 226, 220, 40, ['Pass: intermediate risk'], 'b1')
+    b += box(250, 226, 220, 40, ['Pass: low risk'], 'b1')
     b += T(432, 212, 'fail', 'f-s', 'start')
     b += arrow(540, 196, 520, 224) + arrow(640, 196, 660, 224)
-    b += box(480, 226, 105, 52, ['10 to 15:', 'high risk'], 'warn', 'f-s') + box(595, 226, 105, 52, ['Under 10:', 'do not resect'], 'warn', 'f-s')
+    b += box(480, 226, 105, 52, ['10 to 20:', 'moderate risk'], 'warn', 'f-s') + box(595, 226, 105, 52, ['Under 10:', 'high risk'], 'warn', 'f-s')
     return svg(288, b)
 
 

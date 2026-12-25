@@ -290,7 +290,7 @@ Figure 14 (MVA ≤1.5 cm²): asymptomatic → high embolic or decompensation ris
 
 ## Mitral valve re-repair: mechanisms of repair failure and techniques (Moore, Cleveland Clinic, Oper Tech 2020)
 
-Added 20 November 2026 from Moore RA, Gillinov AM, Burns DJP, Pettersson GB, Wierup P. Techniques for mitral valve re-repair. Operative Techniques in Thoracic and Cardiovascular Surgery 2020;26:42-65. Read in full (all 24 PDF pages, references skimmed); operative figures 1A to 6B viewed.
+Added 20 November 2026 from Moore RA, Gillinov AM, Burns DJP, Pettersson GB, Wierup P. Techniques for mitral valve re-repair. Operative Techniques in Thoracic and Cardiovascular Surgery 2021;26:42-65. Read in full (all 24 PDF pages, references skimmed); operative figures 1A to 6B viewed.
 
 ### Failure rates after repair
 - Degenerative disease: linearised failure **0.5% to 1.5% per year** (Flameng).

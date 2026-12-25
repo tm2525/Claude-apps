@@ -363,7 +363,7 @@ Bundle as used in PrevAKI: avoid nephrotoxins; hold ACE inhibitors and ARBs for 
 | PrevAKI multicentre (Zarbock 2021) | Feasibility RCT, 278 analysed | Full bundle delivered 65.4% vs 4.2%. Any AKI 46.3% vs 41.5% (not significant); moderate or severe AKI 14.0% vs 23.9% (p=0.034) |
 
 - In PrevAKI the bundle group got more dobutamine, with higher MAP and CVP; total fluid did not differ.
-- Viva line: the bundle reduces milder AKI in biomarker-selected patients; no trial yet shows fewer dialysis episodes or deaths.
+- Viva line: the bundle reduces moderate or severe AKI in biomarker-selected patients; no trial yet shows fewer dialysis episodes or deaths.
 
 ## Acute kidney injury after cardiac surgery: management and timing of renal replacement therapy
 
@@ -563,7 +563,7 @@ Added 21 November 2026 from NICE. Guidance on the use of ultrasound locating dev
 | Subclavian | Lower infection and thrombosis rates | Pneumothorax, non-compressible, hard to image; avoid if coagulopathic |
 | Femoral | Compressible, no pneumothorax | More thrombosis; infection data conflicting; CVP inaccurate |
 
-- Anatomy: the internal jugular lies anterolateral to the common carotid in the triangle between the two heads of sternocleidomastoid and the clavicle. The subclavian vein lies behind the clavicle, anterior and superior to the artery with lung below and medially; phrenic nerve and brachial plexus nearby. At the groin the vein is medial to the artery (NAVEL, lateral to medial).
+- Anatomy: the internal jugular lies anterolateral to the common carotid in the triangle between the two heads of sternocleidomastoid and the clavicle. The subclavian vein lies behind the clavicle, anterior and inferior to the artery (scalenus anterior between them), with lung below and medially; phrenic nerve and brachial plexus nearby. At the groin the vein is medial to the artery (NAVEL, lateral to medial).
 
 ### Ultrasound-guided Seldinger technique (StatPearls)
 !fig f27_ij_ultrasound | Right internal jugular vein on ultrasound: short-axis view with the vein lateral to the carotid, and long-axis in-plane view of the needle and wire (drawn for these notes from StatPearls, Central venous catheter)
@@ -832,7 +832,7 @@ Troubleshooting (J Clin Monit Comput):
 
 - Read the CVP at the base of the c wave after the R wave (or the a wave base if no c wave); RV end-diastolic pressure just before the R wave.
 - Read the wedge at end-expiration, ideally the mean of three readings. It is always below mean PA pressure.
-- It reflects left atrial pressure only in **West zone 3**, where pulmonary arterial and venous pressures both exceed alveolar pressure. Absent a and v waves, big respiratory swings, or PA diastolic above the wedge suggest zone 1 or 2.
+- It reflects left atrial pressure only in **West zone 3**, where pulmonary arterial and venous pressures both exceed alveolar pressure. Absent a and v waves, big respiratory swings, or a wedge above PA diastolic suggest zone 1 or 2.
 - Arrhythmias change the waves: cannon a waves in AV dissociation (which can appear in the wedge trace too); no a waves in atrial fibrillation. Right bundle branch block delays the PA upstroke behind the arterial upstroke and is one cause of a wedge that underestimates LVEDP.
 - Inflate for no more than four breaths and let the balloon deflate passively (LITFL). LITFL also suggests not wedging routinely (PA diastolic usually estimates it) and removing the catheter after 72 hours.
 - TSRA ch. 47: after bypass, myocardial oedema changes compliance, so the wedge is a less accurate guide to volume early on. A wedged catheter gives a falsely high SvO2.
@@ -1019,7 +1019,7 @@ From Katawala, except the clinical features of liver failure (TSRA ch. 118).
 
 | Point | Detail |
 |---|---|
-| Flow | About 10 to 20% of cardiac output at rest (about 1,600 mL/min), up to about 35% after a meal (about 3,000 mL/min) |
+| Flow | About 25% of cardiac output at rest (about 1,600 mL/min), up to about 35% after a meal (about 3,000 mL/min) |
 | Distribution | Pancreas and small bowel get most; stomach and colon relatively little; mucosa and submucosa more than muscle |
 | Oxygen extraction | About 5 to 10% at rest; in dogs it rose to about 80% when MAP was lowered to 30 mmHg, with only about 30% change in resistance |
 | Autoregulation | Weak compared with brain or kidney; the gut defends itself by extracting more oxygen rather than holding flow |

@@ -664,7 +664,7 @@ Added 29 November 2026 from the SCTS ST4 course slide deck (Derby, 17 November 2
 | Test | Predicted | Measured | % predicted |
 |---|---|---|---|
 | FVC (L) | 5.20 | 4.55 | 88% |
-| FEV1 (L) | 4.10 | 3.45 | 88% |
+| FEV1 (L) | 4.10 | 3.45 | 84% |
 | DLCO (mL/min/mmHg) | 30.2 | 25.7 | 85% |
 
 ### Imaging and staging
@@ -755,7 +755,7 @@ Added 29 November 2026 from the SCTS ST4 course slide deck (Derby, 17 November 2
 |---|---|---|---|
 | FVC (L) | 2.87 | 2.56 | 89% |
 | FEV1 (L) | 2.20 | 1.95 | 89% |
-| DLCO (mL/min/mmHg) | 17.4 | 17.2 | 94% |
+| DLCO (mL/min/mmHg) | 17.4 | 17.2 | 99% |
 
 ### Imaging and staging
 CT: large posterior chest wall mass. Later CT: it presses on six ribs. PET-CT: avid tumour (slide 184). Histology is not given; this is a sarcoma-service tumour, staged by the sarcoma system, not lung TNM.
@@ -850,7 +850,7 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT Teaching Course slides (Der
 |---|---|---|---|
 | FVC | 4.85 L | 3.95 L | 81% |
 | FEV1 | 4.05 L | 3.30 L | 81% |
-| DLCO | 30.3 | 20.8 mL/min/mmHg | 62% |
+| DLCO | 30.3 | 20.8 mL/min/mmHg | 69% (62% as given; check the slide) |
 
 The reduced DLCO with preserved ratio fits interstitial involvement.
 
@@ -896,7 +896,7 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT Teaching Course slides (Der
 |---|---|---|---|
 | FVC | 2.65 L | 2.30 L | 87% |
 | FEV1 | 2.015 L | 1.65 L | 80% |
-| DLCO | 19.5 | 12.5 mL/min/mmHg | 70% |
+| DLCO | 19.5 | 12.5 mL/min/mmHg | 64% (slide prints 70%; if 64%, ppoDLCO is about 54%) |
 
 Right upper lobectomy (3 of 19 segments), calculated for these notes: ppoFEV1 about 67%, ppoDLCO about 59%.
 

@@ -412,7 +412,7 @@ Added 20 November 2026 from Delgado V, et al. 2023 ESC Guidelines for the manage
 
 ### Cardiac and whole-body CT
 - **More accurate than TOE for perivalvular and periprosthetic complications** (abscess, pseudoaneurysm, fistula); recommended in NVE and PVE if TOE inconclusive or not feasible; can change surgical decisions.
-- Echo remains better for valve lesions, especially small vegetations (<10 mm, under-diagnosed by CT), leaflet perforation and fistulae.
+- Echo remains better for valve lesions, especially small vegetations (<10 mm, under-diagnosed by CT), and leaflet perforation.
 - Whole-body and brain CT: septic emboli and distant lesions (adds a minor criterion); CTA detects mycotic aneurysms almost anywhere, including CNS. For neurological complications CT has sensitivity 90% and specificity 86% for ischaemic and haemorrhagic lesions; MRI is better but CT is acceptable in emergencies.
 - CT can find the extracardiac source, including early neoplasms, ideally dealt with before valve surgery (but does not replace e.g. colonoscopy).
 - Cardiac CT is a non-invasive alternative for pre-operative CAD assessment.
@@ -1523,7 +1523,7 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 - **Colonoscopy is reasonable in S gallolyticus or E faecalis IE (consensus)**: both are linked with benign or malignant colonic disease.
 
 ### Antibiotic duration after valve surgery
-- EASE RCT: early surgery (48–72 h) reduced embolic events in complicated left-sided IE, so more patients are operated on before completing antibiotics.
+- EASE RCT: early surgery (within 48 h) reduced embolic events in complicated left-sided IE, so more patients are operated on before completing antibiotics.
 - 2015 AHA approach: full course (4–6 weeks) after surgery if valve culture positive or abscess found; otherwise planned course minus pre-operative days.
 - Newer data: Johansson, positive valve culture not linked to 1-year mortality or relapse. Kim (216 valve replacements), >2 vs <2 weeks post-operative therapy: no difference in relapse, 1-year recurrence or mortality. Rao (182 operated patients): median post-operative course 23.5 days; relapse 1.1%; 1-year post-operative death 9.9%; duration did not affect relapse or survival.
 - Surgery gives major source control. The statement says 2 weeks after valve replacement would be reasonable to consider regardless of valve culture.

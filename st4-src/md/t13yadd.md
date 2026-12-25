@@ -212,7 +212,7 @@ None of these is an agreed guideline; all three reviews say there are no firm cr
 | Series | Patients | Finding |
 |---|---|---|
 | Weyant 2006 (single centre, 1995–2003) | 262; median defect 80 cm², median 3 ribs; rigid 42.7%, non-rigid 37%, none in 53 | Mortality 3.8% (4 of 10 deaths after pneumonectomy with chest wall resection); respiratory failure 3.1%. Defect size was the strongest predictor of complications. Authors linked their low respiratory failure rate to rigid repair for defects likely to flail; pneumonectomy plus chest wall resection only in highly selected patients (abstract) |
-| MD Anderson, over 1,000 resections (TSRA ch. 27) | | No difference in pulmonary complications; odds rose with each extra rib |
+| MD Anderson, 1,096 resections (TSRA ch. 27; the same series as Spicer 2016, not a second study) | | No difference in pulmonary complications; odds rose with each extra rib |
 | Spicer 2016 (in Colella) | 427: 82 rigid, 345 non-rigid | No difference in complications or mortality; complications tracked extent of resection (ribs, lobectomy, pneumonectomy), not technique |
 | Kilic 2006 (in Colella) | 59 anterior defects over 5 cm: 21 PTFE, 38 MMA sandwich | No mortality difference; paradoxical movement more frequent with PTFE |
 | Colella 2022, pooled non-rigid | 16 studies, 1,089 patients | 30-day mortality 0 to 5.4%; infection 2 to 17.3% per study; no gold standard |
@@ -416,7 +416,7 @@ Added 29 November 2026 from the SCTS Lung Cancer MDT ST4 course slides (Derby, 1
 | Radiotherapy is not a substitute for R0 | UK sarcoma guideline accepts a planned close or microscopically positive margin against a critical structure with radiotherapy for intermediate and high-grade tumours |
 | Preserve uninvolved ribs and soft tissue | Agrees |
 | Rigid reconstruction for defects over 5 cm: mesh, cement or metal | Agrees with the 5 cm rule above |
-| Metal "reduces need for postoperative ventilation" | Not supported by the comparisons above: MD Anderson (over 1,000) and Spicer (427) found no difference in pulmonary complications between rigid and non-rigid repair; Weyant (262 patients) linked their low respiratory failure rate (3.1%) to rigid repair of defects likely to flail, an author interpretation rather than a tested comparison |
+| Metal "reduces need for postoperative ventilation" | Not supported by the comparisons above: the MD Anderson series (Spicer 2016: 1,096 resections, 427 reconstructed) found no difference in pulmonary complications between rigid and non-rigid repair; Weyant (262 patients) linked their low respiratory failure rate (3.1%) to rigid repair of defects likely to flail, an author interpretation rather than a tested comparison |
 | Soft tissue: blood supply against infection, obliterate the space, cover a Marlex and methyl methacrylate sandwich; musculocutaneous flap, omentum, free flap, skin graft, negative-pressure dressing | Agrees with the flap table above |
 
 ### What the course photographs show (slides 188 to 192)

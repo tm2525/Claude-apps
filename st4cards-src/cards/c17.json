@@ -1023,7 +1023,7 @@
  },
  {
   "q": "What is the evidence for tranexamic acid in cardiac surgery, including dose and seizures?",
-  "a": "- **ATACAS** (CABG): re-exploration **1.4% vs 2.8%**; any product 37.9% vs 54.7%\n- Main side effect: **seizures**; ATACAS 50 vs 100 mg/kg: 0.7% vs 0.6%\n- Later RCT high vs low dose: transfusion 21.6% vs 26.0%; seizures **1.0% vs 0.4%** (p=0.05)\n- Optimal dose and renal adjustment undefined\n- Antifibrinolytics **I, A**",
+  "a": "- **ATACAS** (CABG): re-exploration **1.4% vs 2.8%**; any product 37.9% vs 54.7%\n- Main side effect: **seizures**; ATACAS **0.7% vs 0.1% placebo** (0.7% at 50, 0.6% at 100 mg/kg)\n- Later RCT high vs low dose: transfusion 21.8% vs 26.0%; seizures **1.0% vs 0.4%** (p=0.05)\n- Optimal dose and renal adjustment undefined\n- Antifibrinolytics **I, A**",
   "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
   "src": "EACTS/EACTAIC/EBCP 2024 PBM guideline (Casselman), Table 10",
   "tag": "trial"
@@ -1324,7 +1324,7 @@
  },
  {
   "q": "What graded STS 2017 suggestions apply to resternotomy preparation and aftercare?",
-  "a": "- Resternotomy for internal massage if resuscitation likely >5 min (IIa, C)\n- **Small resternotomy set in every ICU**, marked and checked (I, C)\n- 2-3 staff gown and glove when arrest called (IIa, C); **no hand-washing** before closed-sleeve gloving (IIa, C)\n- Integral until **day 10**; beyond, senior decides (IIa, C)\n- Heparin 30,000 + 10,000 IU (IIa, C); washout and antibiotics (IIa, B)\n- TTM 32-36°C ≥24 h if comatose after ROSC",
+  "a": "- Resternotomy for internal massage if resuscitation likely >5 min (IIa, C)\n- **Small resternotomy set in every ICU**, marked and checked (I, C)\n- 2-3 staff gown and glove when arrest called (IIa, C); **no hand-washing** before closed-sleeve gloving (IIa, C)\n- Integral until **day 10**; beyond, senior decides (IIa, C)\n- Heparin 30,000 + 10,000 IU (IIa, C); washout and antibiotics (IIa, B)\n- Comatose after ROSC: **prevent fever, ≤37.5°C** for 36-72 h (RCUK 2025; STS 2017 said 32-36°C)",
   "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
   "src": "Dunning et al., STS 2017",
   "tag": "guideline"

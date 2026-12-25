@@ -232,7 +232,7 @@
  },
  {
   "q": "What does NICE list for ROS1, RET, KRAS G12C, MET and BRAF advanced NSCLC?",
-  "a": "- ROS1: **entrectinib or crizotinib**\n- RET: **selpercatinib**\n- KRAS G12C: **sotorasib**\n- MET exon 14: **tepotinib**\n- BRAF V600: **dabrafenib + trametinib**\n- Targeted groups apply to squamous too; consider a trial at each step",
+  "a": "- ROS1: **entrectinib or crizotinib**\n- RET: **selpercatinib**\n- KRAS G12C: **sotorasib, only after earlier treatment**\n- MET exon 14: **tepotinib**\n- BRAF V600: **dabrafenib + trametinib**\n- Targeted groups apply to squamous too; consider a trial at each step",
   "sec": "NICE pathways for advanced NSCLC",
   "src": "NICE interactive treatment pathways, Feb 2026 (lines may not have extracted cleanly)",
   "tag": "guideline"
@@ -281,7 +281,7 @@
  },
  {
   "q": "Which NICE appraisals cover small cell lung cancer and EGFR exon 20 / NTRK?",
-  "a": "- SCLC: **TA638** atezolizumab + carboplatin + etoposide (extensive); **TA184** topotecan at relapse\n- EGFR exon 20 insertion: **TA850** amivantamab after platinum\n- NTRK: **TA630** larotrectinib\n- Supportive: TA265 denosumab for bone metastases",
+  "a": "- SCLC: **TA638** atezolizumab + carboplatin + etoposide (extensive); **TA184** topotecan at relapse\n- EGFR exon 20 insertion: **TA1158** amivantamab with carboplatin and pemetrexed (TA850 was negative)\n- NTRK: **TA630** larotrectinib\n- Supportive: TA265 denosumab for bone metastases",
   "sec": "NICE lung cancer products: the full list",
   "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
   "tag": "guideline"

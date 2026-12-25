@@ -365,7 +365,7 @@ Added 20 November 2026 from Vrints C, Andreotti F, Koskinas KC, Rossello X, et a
 | Default after CCS PCI with no OAC indication: aspirin plus clopidogrel for up to 6 months | I | A |
 | High bleeding risk, not high ischaemic risk: stop DAPT 1–3 months after PCI and continue SAPT | I | A |
 | Neither high bleeding nor high ischaemic risk: stopping DAPT at 1–3 months may be considered | IIb | B |
-| Long-term OAC indication: AF-dose VKA alone or, preferably, DOAC alone lifelong | I | A |
+| Long-term OAC indication: AF-dose VKA alone or, preferably, DOAC alone lifelong | I | B |
 | PCI with OAC indication: aspirin stopped ≤1 week, then OAC plus clopidogrel up to 6 months (not high ischaemic risk) or 12 months (high ischaemic risk), then OAC alone | I | A |
 | Aspirin up to 1 month after PCI on top of OAC and clopidogrel if high thrombotic risk or anatomy outweighs bleeding risk | IIa | B |
 | Bleeding risk assessed with PRECISE-DAPT, ARC-HBR or another validated method | I | B |
@@ -824,7 +824,7 @@ IPD meta-analysis of four RCTs (4394 patients, 2005–2015):
 | PRECOMBAT extended | | | 11.3 years (median) | 29.8% vs 24.7%; HR 1.25 (0.93–1.69) |
 | SYNTAX | 1800 de novo three-vessel (1095) or left main (705) | Death, stroke, MI, repeat revascularisation | 1 year | Left main group: 15.8% vs 13.7%; P = .44 |
 | SYNTAX | | | 3 years | Left main: 26.8% vs 22.3%; P = .20 |
-| SYNTAX | | | 5 years | Left main: 36.9% vs 31.0%; HR 1.25 (0.93–1.69); P = .12 |
+| SYNTAX | | | 5 years | Left main: 36.9% vs 31.0%; HR 1.23 (0.95–1.59); P = .12 |
 | SYNTAX extended (SYNTAXES) | | All-cause death | 10 years | Left main: 27% vs 28%; HR 0.92 (0.69–1.22) |
 | NOBLE (non-inferiority) | 1201 left main; stable or unstable angina or NSTEMI | Death, non-procedural MI, repeat revascularisation, stroke | 3.1 years (mean) | 28% vs 18%; HR 1.51 (1.13–2.00); P = .004 for superiority |
 | NOBLE extended | | | 4.9 years (median) | 28% vs 19%; HR 1.58 (1.24–2.01); P < .001 |

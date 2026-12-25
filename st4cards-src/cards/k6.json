@@ -253,7 +253,7 @@
  },
  {
   "q": "What margin is needed in sublobar resection and when should you convert to lobectomy?",
-  "a": "- Margin **≥2 cm** or ≥ tumour diameter (margin:tumour ratio ≥1)\n- Convert: positive nodes, inadequate margin, high-risk histology (**STAS, micropapillary or solid** pattern)\n- CTR = solid ÷ whole diameter; **0.5** separates GG-dominant from solid-dominant",
+  "a": "- Margin **≥2 cm** or ≥ tumour diameter (margin:tumour ratio ≥1)\n- Convert: positive nodes, inadequate margin; micropapillary or solid pattern by MDT; **not STAS alone**\n- CTR = solid ÷ whole diameter; **0.5** separates GG-dominant from solid-dominant",
   "sec": "Sublobar resection: trial criteria",
   "src": "Thoracic 1, 2, 9",
   "tag": "decision"

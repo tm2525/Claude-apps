@@ -145,7 +145,7 @@ Added 21 November 2026 from the same source (Vojacek J, Gofus J, et al. Eur J Ca
 - At least 10 to 15 a year, ideally 20 to 25. Morbidity falls after about 75 cases.
 - Needs aortic root and valve repair expertise, multimodality imaging, intraoperative TOE, a valve cardiologist and transparent outcome reporting.
 
-**Viva line.** The Ross is the only living aortic valve substitute. In a young adult with stenosis and a normal annulus at a high-volume centre, survival approaches that of the general population, at the cost of about 1% a year reintervention, most of it on the right side.
+**Viva line.** The Ross is the only living aortic valve substitute. In a young adult with stenosis and a normal annulus at a high-volume centre, survival approaches that of the general population, at the cost of about 1% a year reintervention, shared between the autograft (0.69% a year) and the right-sided conduit.
 
 ## Aortic valve repair and valve-sparing root replacement: EACTS 2026 expert consensus
 
@@ -288,7 +288,7 @@ A variant without the proprietary kit (Tambrallimath, a 17-year-old with rheumat
 !fig f41_ozaki_cusp | Ozaki neocuspidisation: intercommissural sizing, the neocusp template with its wings, and the bite ratio along the annulus. Drawn for these notes from Brenna et al., CTSNet 2025, and Koechlin and Eckstein, Curr Anesthesiol Rep 2021; not to scale
 
 ### Who it suits (Koechlin and Eckstein)
-- In their unit, anyone who would be offered a bioprosthesis, or anyone who cannot take oral anticoagulation. It is feasible in bicuspid valves and in small annuli. It also suits aortic regurgitation, for which no transcatheter valve is certified.
+- In their unit, anyone who would be offered a bioprosthesis, or anyone who cannot take oral anticoagulation. It is feasible in bicuspid valves and in small annuli. It also suits aortic regurgitation, where transcatheter options are limited to patients unsuitable for surgery (dedicated device: JenaValve Trilogy, CE mark 2021).
 - Contraindications: pericarditis, previous chest radiotherapy, and reoperation, because the pericardium may be damaged or unusable.
 - Plan a bail-out replacement before you start, in case the reconstruction is unsatisfactory. The case should be discussed by the heart team.
 

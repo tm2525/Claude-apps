@@ -90,7 +90,7 @@ Added 20 November 2026 from Wahba A, Kunst G, De Somer F, Agerup Kildahl H, Miln
 | If field CO2 used, adapt gas flow to avoid hypercapnic acidosis | I | C |
 
 ### Heater-cooler units and Mycobacterium chimaera (4.5)
-- *M. chimaera* (non-tuberculous mycobacterium): predicted mortality **40 to 65%**; latency usually **more than 6 years** after surgery. Granulomatous hepatitis, nephritis, pneumonitis, chorioretinitis, myocarditis, osteomyelitis, encephalitis, myositis, plus prosthetic endocarditis. Malaise, fever, weight loss; blood cultures may be inconclusive. Examine the eyes in all suspected cases.
+- *M. chimaera* (non-tuberculous mycobacterium): predicted mortality **40 to 65%**; latency long: median about 21 months from surgery to symptoms, longest reported more than 6 years. Granulomatous hepatitis, nephritis, pneumonitis, chorioretinitis, myocarditis, osteomyelitis, encephalitis, myositis, plus prosthetic endocarditis. Malaise, fever, weight loss; blood cultures may be inconclusive. Examine the eyes in all suspected cases.
 - 2023: 180 cases worldwide, overall fatality **45.5%**. Italian national study: 251 contaminated HCUs, 40 clinical cases over 12 years. Initially linked to LivaNova 3T, later almost all makes. Tap water thought to be the main source.
 - PMA-PCR: 85% agreement with culture (cycle threshold < 43); result in 1 to 2 days vs 8 weeks.
 - Manufacturer disinfection reduced all pathogens except NTM. Best result with 0.2% chloramine-T plus 0.2 μm water filters. Biofilm makes NTM resistant; aerosols from the fan can carry organisms at up to 10,000-fold the water concentration.
@@ -572,7 +572,7 @@ Added 20 November 2026 from Wahba A, Kunst G, De Somer F, et al. 2024 EACTS/EACT
 
 | | Bivalirudin | Argatroban |
 |---|---|---|
-| Elimination | Mainly renal (clearance falls 20% at eGFR 30–59, 60% at 10–29, 80% on dialysis; same bolus, lower infusion) | Mainly hepatic; negligible removal by haemofiltration or haemoadsorption |
+| Elimination | Mainly proteolytic cleavage in blood (about 80%), about 20% renal; clearance still falls in renal impairment (20% at eGFR 30–59, 60% at 10–29, 80% on dialysis; same bolus, lower infusion) | Mainly hepatic; negligible removal by haemofiltration or haemoadsorption |
 | Bolus | 1 mg/kg IV | 0.1 mg/kg IV |
 | Infusion | 2.5 mg/kg/h | 5–25 µg/kg/min, up to 40 µg/kg/min |
 | Prime | 50 mg | 4 mg |

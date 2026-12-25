@@ -421,7 +421,7 @@
  },
  {
   "q": "How are high-risk patients managed when considered for lung resection?",
-  "a": "- VO2 max **<10**: SABR for peripheral stage I\n- ppoFEV1 and TLCO both **<30%**: SABR or thermal ablation\n- Cancer in a **destroyed lobe** with severe COPD: resection + **LVR**\n- **Pulmonary fibrosis**: sublobar with ILD team; acute exacerbation **10–30%**\n- Frailty: **prehabilitation 2–6 weeks**",
+  "a": "- VO2 max **<10**: SABR for peripheral stage I\n- ppoFEV1 and TLCO both **<30%**: SABR or thermal ablation\n- Cancer in a **destroyed lobe** with severe COPD: resection + **LVR**\n- **Pulmonary fibrosis**: sublobar with ILD team; acute exacerbation about **9%**, 44% mortality (Sato 2014)\n- Frailty: **prehabilitation 2–6 weeks**",
   "sec": "From the slide deck: fitness, operation and after",
   "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
   "tag": "decision"
@@ -631,7 +631,7 @@
  },
  {
   "q": "What did SAFRON II show, and what determines SABR fraction number?",
-  "a": "- SAFRON II: 28 Gy/1 vs 12 Gy × 4, lung oligometastases (90 pts): grade ≥3 toxicity 5% vs 3%; local failure HR 0.5 (NS)\n- No trial compares 3, 5 and 8 fractions\n- **Fraction number is a safety choice by location**, not efficacy (HILUS ultracentral fatal bleeding ~**15%**)",
+  "a": "- SAFRON II: 28 Gy/1 vs 12 Gy × 4, lung oligometastases (90 pts): grade ≥3 toxicity 5% vs 3%; local failure HR 0.5 (NS)\n- No trial compares 3, 5 and 8 fractions\n- **Fraction number is a safety choice by location**, not efficacy (HILUS ultracentral fatal bleeding **12%**, treatment death 15%)",
   "sec": "Questions from the session",
   "src": "Siva et al, JAMA Oncol 2021 (checked)",
   "tag": "trial"
@@ -1023,7 +1023,7 @@
  },
  {
   "q": "What did PACIFIC-6 show?",
-  "a": "- Single-arm phase II, **117**, durvalumab **after sequential CRT**; 1,500 mg q4w up to **24 months**\n- Grade 3–4 related AEs **6.0%**; pneumonitis 17.1%, grade 3–4 1.7%\n- Median OS **39.0** months; 3-year **56.5%**; PFS 13.1 months\n- Hypothesis-generating; randomised answer from **PACIFIC-5**",
+  "a": "- Single-arm phase II, **117**, durvalumab **after sequential CRT**; 1,500 mg q4w up to **24 months**\n- Grade 3–4 related AEs **6.0%**; pneumonitis 17.1%, grade 3–4 1.7%\n- Median OS **39.0** months; 3-year **56.5%**; PFS 13.1 months\n- Hypothesis-generating; **PACIFIC-5** (2024) then showed PFS 14.0 v 6.5 months (HR 0.75), OS not significant",
   "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
   "src": "Garassino ESMO Open 2025",
   "tag": "trial"

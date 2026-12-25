@@ -74,7 +74,7 @@ Not checked by me: every handbook source dated 2026 (AATS N2 consensus, EACTS ao
 
 ## Part 3: where the handbook additions now live
 
-The handbook sections this doc did not already cover have moved to the day they belong to: thoracic sections T3 to T16 are in the tab Thoracic day, 7 Perioperative and emergencies; cardiac sections C2 to C16 and applied sections A1 to A3 are in Cardiac day, 5 Perioperative and safety; congenital sections G2 to G6 are in Congenital day, 4 Perioperative and transition. The two general sections stay here.
+The handbook sections this doc did not already cover have moved to the day they belong to: thoracic sections T3 to T16 are in the tab Thoracic day, 7 Perioperative and emergencies; cardiac sections C2 to C16 and applied sections A1 to A3 are in Cardiac day, 10 Perioperative and safety; congenital sections G2 to G6 are in Congenital day, 4 Perioperative and transition. The two general sections stay here.
 
 ### A4: training, consent and quality
 

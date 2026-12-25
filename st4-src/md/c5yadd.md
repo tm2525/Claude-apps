@@ -903,7 +903,7 @@ Settling an intermediate lesion:
 |---|---|---|
 | FFR or iFR | FFR 0.80 or less, iFR 0.89 or less. Left main studies mostly used 0.75. ESC 2024 for left main: IIa A | Kayaert; Cardiac 5 |
 | Downstream disease | Disease in the LAD or circumflex acts in series and makes the left main FFR read too high. A cut-off of 0.85 has been proposed; or go to IVUS | Kayaert; fc1 (Blows) |
-| IVUS minimal lumen area | Over 6 mm²: defer (LITRO: 97.7% free of cardiac death at 3 years). 5 to 6 mm²: add physiology. Under 5 mm²: treat. Cut-offs from 4.5 to 5.9 mm² have been proposed; the lower ones come from Asian cohorts with smaller left mains. ESC 2024 for left main: IIa B | Kayaert; Mehrotra; Cho; Cardiac 5 |
+| IVUS minimal lumen area | Over 6 mm²: defer (LITRO: 97.7% free of cardiac death at 2 years). 5 to 6 mm²: add physiology. Under 5 mm²: treat. Cut-offs from 4.5 to 5.9 mm² have been proposed; the lower ones come from Asian cohorts with smaller left mains. ESC 2024 for left main: IIa B | Kayaert; Mehrotra; Cho; Cardiac 5 |
 
 - Over 90% needs no physiology (Kayaert, quoting European guidance).
 - IVUS is preferred at the left main ostium. OCT needs blood cleared and penetrates only 1 to 2 mm (Mehrotra).
@@ -1215,7 +1215,7 @@ Oral calcium-channel blocker afterwards: the pooled analysis (Gaudino, JACC 2019
 | Design | 561 patients; each was their own control. Radial to the circumflex and vein to the right coronary, or the reverse, chosen at random; mammary to the LAD |
 | Entry | Under 80, triple-vessel disease, ejection fraction over 35%; target at least 1.5 mm with a stenosis of at least 70% |
 | 1 year (440 with angiography) | Occlusion 8.2% radial against 13.6% vein (P = 0.009). String sign 7.0% against 0.9% |
-| Late (269 with angiography) | Complete occlusion 8.9% against 17.8%, OR 0.50 (0.32 to 0.80). Functional occlusion 12.0% against 18.8%, OR 0.64 (0.41 to 0.98) |
+| Late (269 with angiography) | Complete occlusion 8.9% against 18.6% (P = 0.002; 269 patients). Functional occlusion 12.0% against 19.7% (P = 0.03; 234 with invasive angiography) |
 
 Figures are from the ACC summary; check against the papers before quoting to a decimal place.
 
@@ -1326,7 +1326,7 @@ UK position: under 20 to 30% of patients have endoscopic harvest, because of the
 
 ### Viva lines
 
-- "Below the knee the saphenous nerve lies on the vein, so I stay on the vein, take branches flush with care, and warn the patient about numbness on the inner calf."
+- "Below the knee the saphenous nerve lies on the vein, so I stay on the vein, tie branches just clear of the vein wall so as not to narrow it, and warn the patient about numbness on the inner calf."
 - "Endoscopic harvest: knee incision, heparin 5,000 units first, CO2 tunnel, branches divided away from the vein, groin stab to finish. It reduces wound problems; the cost is a learning curve, haematoma and vein repairs."
 
 
@@ -1342,7 +1342,7 @@ REGROUP's primary result, the pooled wound and patency figures and the 12-month 
 |---|---|---|
 | PREVENT IV analysis (Lopes 2009) | Not randomised for harvest. 1,753 endoscopic, 1,247 open, within a trial of a vein graft drug | Vein graft failure (stenosis of 75% or more) at 12 to 18 months 46.7% against 38.0%, P < 0.001. At 3 years: death, MI or revascularisation 20.2% against 17.4%, adjusted HR 1.22 (1.01 to 1.47); death or MI HR 1.38 (1.07 to 1.77); death 7.4% against 5.8%, HR 1.52 (1.13 to 2.04) |
 | ROOBY analysis | Not randomised for harvest | Occlusion at 1 year 25.5% against 14.8% (as quoted by Akowuah 2021) |
-| REGROUP (Zenati 2019) | Randomised; 1,150 patients, 16 Veterans Affairs centres, expert harvesters only; on-pump CABG by sternotomy; 0.5% women | Median 2.78 years: death, MI or revascularisation 13.9% endoscopic against 15.5% open, HR 1.12 (0.83 to 1.51). Death 6.4% against 8.0%; MI 4.7% against 5.9%; revascularisation 5.4% against 6.1%. Leg wound infection 1.4% against 3.1%, RR 2.26 (0.99 to 5.15). No angiography |
+| REGROUP (Zenati 2019) | Randomised; 1,150 patients, 16 Veterans Affairs centres, expert harvesters only; on-pump CABG by sternotomy; 0.5% women | Median 2.78 years: death, MI or revascularisation 15.5% open against 13.9% endoscopic, HR 1.12 for open (0.83 to 1.51). Death 6.4% against 8.0%; MI 4.7% against 5.9%; revascularisation 5.4% against 6.1%. Leg wound infection 1.4% against 3.1%, RR 2.26 (0.99 to 5.15). No angiography |
 | UK VICO (Krishnamoorthy 2017) | Randomised; single centre (Manchester); 301 patients, 100 per arm; one harvester with over 250 endoscopic and over 2,000 open harvests | See below |
 | Meta-analyses (as tabulated by Akowuah 2021) | Mixed designs | Wound infection OR 0.27 (0.22 to 0.32) for endoscopic. Graft occlusion RR 1.39 (1.11 to 1.75) and stenosis OR 1.38 (1.01 to 1.88) against it. Mid-term mortality OR 0.90 (0.79 to 1.03). Stay 0.6 days shorter |
 
@@ -1533,7 +1533,7 @@ Also class I: refractory angina despite medical therapy and PCI; survivors of is
 | Off- or on-pump | CORONARY and ROOBY no 30-day difference; ROOBY at 5 years more deaths off-pump (15.2% against 11.9%); off-pump may suit selected high-risk patients (Gaudino review) |
 | Two mammaries | ART (3102): 10-year death HR 0.96 (0.82 to 1.12); heavy crossover (13.9% and 21.8%); sternal complications 2 to 3 times higher with both |
 | Vein harvest | REGROUP (1150): endoscopic and open similar, MACE HR 1.12 (0.83 to 1.51) |
-| Radial as second conduit | RADIAL pooled (1305): death, MI or repeat revascularisation HR 0.67 (0.49 to 0.90); occlusion HR 0.44 |
+| Radial as second conduit | RADIAL pooled (1036): death, MI or repeat revascularisation HR 0.67 (0.49 to 0.90); occlusion HR 0.44 |
 | Graft flow | TTFM meta-analysis: sensitivity 0.25 to 0.46, specificity 0.94 to 0.98; abnormal if mean flow under 15 (arterial) or 20 (vein) mL/min, pulsatility index about 5 or more, diastolic filling under 50% |
 
 Patency the chapter gives: LIMA to LAD over 95% at 10 years and over 90% at 20; RIMA 83 to 96% at 10; radial 80 to 90% at 7 to 10 years (left targets over 70%, right over 90% stenosis); gastroepiploic 66% at 10 (same thresholds; class III to non-critical lesions); vein 50 to 60% at 10 years with 15 to 20% failing in the first year.
@@ -1541,7 +1541,7 @@ Patency the chapter gives: LIMA to LAD over 95% at 10 years and over 90% at 20; 
 **Curveballs.**
 - If asked who gets total arterial grafting, then those 60 or under with few comorbidities (IIb C); LIMA to LAD always; second arterial grafts only where the stenosis criteria are met.
 - If there is asymptomatic moderate AS (mean 28 mmHg), then replace the valve at CABG (I C); mild AS with heavy calcification may be considered (IIb C).
-- If a previous stroke and an 80% carotid stenosis are found, then carotid revascularisation with CABG is reasonable (IIb C), timing by relative severity; without symptoms, consider it only for bilateral severe or severe with contralateral occlusion (IIb C); team decision (I C).
+- If a previous stroke and an 80% carotid stenosis are found, then carotid revascularisation with CABG is reasonable (IIa C), timing by relative severity; without symptoms, consider it only for bilateral severe or severe with contralateral occlusion (IIb C); team decision (I C).
 - If the pressure falls to 60/40 with ST change during LIMA harvest, then full heparin, swap the mammary retractor for a sternal one, open the pericardium, cannulate distal ascending aorta and atrium, go on bypass, then finish the harvest.
 
 **Pearls and pitfalls.**
@@ -1644,7 +1644,7 @@ Added 18 December 2026. Tests recognition of a septal rupture after infarction, 
 **Where the notes differ.**
 - Timing: the chapter emphasises early operation; the 2025 EACTS/STS/AATS temporary circulatory support guideline in Cardiac 5 ("Post-infarction septal rupture: repair technique and temporary support") now describes delayed repair as preferred, with VA-ECLS before closure in shock (I B), a microaxial pump only as IIb C and not for a large VSD (III C). The FRCS Atlas line in Cardiac 5 (a 7 to 14 day delay when stable on support) is marked there as not checked.
 - Interim support: the chapter suggests an LVAD and accepts biventricular support if the shunt reverses; Cardiac 5 notes that LV unloading alone can reverse the shunt (46% mortality in one microaxial-pump series; 25% survival in the Delmas registry).
-- Natural history: chapter 25% at 24 hours, 50% at 1 week, 80% at 1 month, 97% at 1 year; the table in Cardiac 5 ("Coronary surgery: indications, conduits, complications...") gives 24% at 24 hours, 46% at 1 month, 80% at 2 months.
+- Natural history: chapter 25% at 24 hours, 50% at 1 week, 80% at 1 month, 97% at 1 year; the table in Cardiac 5 ("Coronary surgery: indications, conduits, complications...") gives about 25% at 24 hours, 50% at 1 week, 80% at 1 month, which agrees.
 - Balloon pump: consistent with ESC 2023 (IIa C for mechanical complications) in Cardiac 5.
 - Technique (graft first, transinfarct incision, debridement or exclusion, felt-buttressed closure, posterior defects worse): consistent with Cardiac 5; suture sizes differ by source (Cardiac 5 cites 3-0 polypropylene for the patch and 2-0 for the ventriculotomy).
 - The chapter prints heparin as "400 mg/kg"; read as units/kg.

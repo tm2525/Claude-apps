@@ -44,7 +44,7 @@ Invasive staging is not needed for a peripheral tumour under 3 cm with a negativ
 
 ### Thymoma
 
-Commonest anterior mass in adults; third to fifth decade; equal sex ratio. Paraneoplastic syndromes in 30 to 50%: myasthenia gravis (30%), pure red cell aplasia (5 to 15%), hypogammaglobulinaemia (under 5%).
+Commonest anterior mass in adults; mostly 40 to 70 years, mean 50 to 60 (ESMO 2015); equal sex ratio. Paraneoplastic syndromes in 30 to 50%: myasthenia gravis (30%), pure red cell aplasia (5 to 15%), hypogammaglobulinaemia (under 5%).
 
 | Masaoka stage | Definition | 10-year or overall survival after resection |
 |---|---|---|

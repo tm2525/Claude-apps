@@ -2773,7 +2773,7 @@
  },
  {
   "q": "How common is limb ischaemia on peripheral VA ECMO, and how is differential cyanosis recognised?",
-  "a": "- Limb ischaemia **10–70%**; **doubles** in-hospital mortality; ELSO: distal perfusion cannula at cannulation or within **4 hours**\n- **Differential cyanosis**: mixing point in ascending aorta or arch; hypoxic coronaries and brain\n- Mixing proximal to innominate: both radial gases poor\n- Changing flow only moves the mixing point; fix lungs, add venous cannula, or **VAV**",
+  "a": "- Limb ischaemia **10–70%**; **doubles** in-hospital mortality; ELSO: distal perfusion cannula at cannulation or within **4 hours**\n- **Differential cyanosis**: mixing point in ascending aorta or arch; hypoxic coronaries and brain\n- Mixing point **beyond the left subclavian**: both radial gases poor. Proximal to the innominate: both radials good, only the coronaries at risk\n- Changing flow only moves the mixing point; fix lungs, add venous cannula, or **VAV**",
   "sec": "VA ECMO management (TSRA ch. 122)",
   "src": "TSRA Review 3rd ed. ch. 122 (read in full)",
   "tag": "complication"
@@ -2787,7 +2787,7 @@
  },
  {
   "q": "What did the NIH, CESAR and EOLIA trials of VV ECMO show, and what were their criticisms?",
-  "a": "- **NIH** (1970s): survival 11% v 13%; era inconclusive\n- **CESAR**: 6-month survival **63% v 47%**; only 75% got ECMO; control helped by transfer to ECMO centre\n- **EOLIA** (2018): 60-day mortality **35% v 46%**, not significant; **35 of 125** controls crossed over\n- ELSO 2020: adult VV survival to discharge **60%**",
+  "a": "- **NIH** (1970s): survival 9.5% v 8.3%; era inconclusive\n- **CESAR**: 6-month survival **63% v 47%**; only 75% got ECMO; control helped by transfer to ECMO centre\n- **EOLIA** (2018): 60-day mortality **35% v 46%**, not significant; **35 of 125** controls crossed over\n- ELSO 2020: adult VV survival to discharge **60%**",
   "sec": "VV ECMO management (TSRA ch. 123)",
   "src": "TSRA Review 3rd ed. ch. 123 (read in full)",
   "tag": "trial"

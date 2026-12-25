@@ -297,7 +297,7 @@ Induction, maintenance and rejection treatment.
 
 | Agent | Action | Side effects |
 |---|---|---|
-| Basiliximab, daclizumab (anti-CD25), induction | Block the IL-2 receptor | Hepatitis, hypersensitivity, nausea, diarrhoea |
+| Basiliximab (anti-CD25), induction (daclizumab, same class, has been withdrawn; so has OKT3 in the next row) | Block the IL-2 receptor | Hepatitis, hypersensitivity, nausea, diarrhoea |
 | Anti-thymocyte globulin, OKT3, induction or severe rejection | Target T-cell receptors and remove them from the cell surface | Cytokine release syndrome (fever, rigors, headache), lymphoproliferative disorder, CMV infection |
 | Ciclosporin, tacrolimus (calcineurin inhibitors) | Block IL-2 production and release; stop cytotoxic T-cell proliferation | Gum hyperplasia, nephrotoxicity, neurotoxicity, hepatotoxicity, hyperkalaemia |
 | Mycophenolate mofetil | Antimetabolite | Gastrointestinal upset, leucopenia, skin cancers |
@@ -837,7 +837,7 @@ Added 21 November 2026 from Khush KK, Cherikh WS, Chambers DC, et al. The Intern
 
 | Measure | Value |
 |---|---|
-| Median survival, transplants 2002 to 2009 | **12.5 years** (women 12.2, men 11.4) |
+| Median survival, transplants 2002 to 2009 | **12.5 years (by sex, not tied to that era in the paper: women 12.2, men 11.4)** |
 | Median survival if alive at 1 year | **14.8 years** |
 | Allograft vasculopathy (cumulative, survivors) | **7.7% at 1 year, 29.0% at 5, 46.8% at 10** |
 | Malignancy | 28% at 10 years, mostly skin; lymphoproliferative disorder 1 to 2% by 5 to 10 years |
@@ -2088,7 +2088,7 @@ Added 24 November 2026 from Lorusso R, Salazar L, Nersesian G, Milojevic M, Schm
 | Drug load | Vasoactive-inotropic score (VIS) over 30 | Strong indication for early tMCS; do not persist with high-dose drugs |
 | Drug load | VIS 20 to 30 with other signs of instability | Watch closely for hypoperfusion |
 | Output | Cardiac index 2.2 L/min/m² or less | Consider tMCS if sustained with MAP under 60 mmHg or high-dose drugs needed to hold it |
-| Output | Cardiac power index under 0.6 W/m² | Consider tMCS if sustained |
+| Output | Cardiac power index under 0.6 W/m² (as printed; the usual shock threshold is a cardiac power output under 0.6 W) | Consider tMCS if sustained |
 | LV filling | PCWP 16 mmHg or more | Raised LV filling pressure |
 | Congestion | IVC over 20 mm and VExUS grade 3 | Worse organ failure (unreliable with severe TR) |
 | Perfusion | Lactate 8 mmol/L or more, or failure to clear | Higher mortality |
@@ -2428,7 +2428,7 @@ Didactics, water drills and multispecialty simulation (all I B); transfer to, or
 | Scope | ECLS only | All temporary devices; full-support microaxial pump preferred for LV-only low output where feasible |
 | Distal perfusion cannula | IIa B | I (Tables 10 and 19) |
 | Mean arterial pressure | 60 to 70 mmHg usually adequate (text) | 80 mmHg or more, I B (accepted manuscript; see the note there on the kPa figure) |
-| Anticoagulation | Withhold until bleeding is acceptable (I C); ACT 160 to 220 s, aPTT 50 to 80 s | Anticoagulate once support starts (I B), reduce or stop by bleeding severity (I B); institutional protocol |
+| Anticoagulation | Withhold until bleeding is acceptable (I C); ACT 160 to 220 s, aPTT 50 to 80 s | Anticoagulate once support starts (I B), reduce or stop by bleeding severity (IIa B); institutional protocol |
 | Weaning | Qualitative criteria, no numbers | MAP 65 mmHg or more on VIS under 10 (IIb C) |
 
 Both agree on early support before organ failure, an Interdisciplinary or Shock Team, and active LV unloading on VA-ECLS.
@@ -2782,7 +2782,7 @@ Added 18 December 2026. Tests LVAD work-up and implant, the RV at weaning, outpa
 !fig s7_lvad_reentry | Original drawing for these notes, after the decision points in TSRA Clinical Scenarios ch. 65 and 66: the ordered response when the LVAD outflow graft is entered at redo, and how to prevent it.
 
 **Pearls and pitfalls.**
-- The device history: REMATCH (pulsatile HeartMate XVE, 53% against 25% one-year survival over drugs); HeartMate II (axial, approved as a bridge); MOMENTUM 3 (HeartMate 3 against HeartMate II: 14.6% less pump thrombosis, 15.4% fewer reoperations at 2 years).
+- The device history: REMATCH (pulsatile HeartMate XVE, 52% against 25% one-year survival over drugs); HeartMate II (axial, approved as a bridge); MOMENTUM 3 (HeartMate 3 against HeartMate II: 14.6% less pump thrombosis, 15.4% fewer reoperations at 2 years).
 - Without valves, a stopped pump lets blood run backwards: clamp the outflow graft whenever the pump is off.
 
 **Where the notes differ.**
@@ -2811,7 +2811,7 @@ Added 18 December 2026. Tests selection, donor acceptance, DBD and DCD procureme
 2. Work-up: psychosocial review, Holter, echo, CPET (the prognostic cornerstone), right heart catheter, coronary imaging, biopsy if the cause is unknown.
 3. Donor: normal ventricles and valves; septum under 1.2 cm; donor at least 0.7 of recipient weight; age under 50 to 60, with angiography at 40 or over, with 3 or more risk factors, or after cocaine; no prolonged arrest or hypotension, chest trauma, sepsis, cancer or HIV, hepatitis B or C (hepatitis C donors are now used with antivirals). Extended criteria match marginal donors to marginal recipients.
 4. Combined organs: heart-kidney (commonest; worth considering even with moderate renal impairment, given calcineurin toxicity; may reduce rejection and vasculopathy); heart-lung (Eisenmenger, IPAH, CF); heart-liver (amyloid, hepatitis C cirrhosis, haemochromatosis, congestive cirrhosis).
-5. DBD procurement: inspect; free aorta and cavae; tie or clamp SVC above the azygos; heparin 250 to 300 units/kg; cardioplegia cannula; occlude SVC, vent the left heart, open the IVC, clamp, cold flush and ice; watch root pressure and distension; divide IVC, SVC, arch vessels, PA at the bifurcation and pulmonary veins (left atrial cuff if lungs go). Back table: cuff, close a PFO and any appendage used to vent. DCD: quick but controlled sternotomy; drain 1.5 L of blood from the right atrium to prime the normothermic device before any flush; clamp and flush; amputate the appendage to vent; preserve and assess on the device (or use in situ normothermic regional perfusion).
+5. DBD procurement: inspect; free aorta and cavae; tie or clamp SVC above the azygos; heparin 250 to 300 units/kg (the TSRA procurement chapter gives 400); cardioplegia cannula; occlude SVC, vent the left heart, open the IVC, clamp, cold flush and ice; watch root pressure and distension; divide IVC, SVC, arch vessels, PA at the bifurcation and pulmonary veins (left atrial cuff if lungs go). Back table: cuff, close a PFO and any appendage used to vent. DCD: quick but controlled sternotomy; drain 1.5 L of blood from the right atrium to prime the normothermic device before any flush; clamp and flush; amputate the appendage to vent; preserve and assess on the device (or use in situ normothermic regional perfusion).
 6. Recipient: redo means groin exposure or sheaths before re-entry. With an LVAD, free the outflow graft and clamp it just before bypass, then free apex and pump without rough handling (air, clot). Nothing irreversible until the donor heart is in the room. Transect aorta and PA above the valves and the cavae at the atrium; keep the PA catheter; divide pacing leads under tension; leave a left atrial cuff. The driveline tract is removed after chest closure (contaminated).
 7. Bicaval implant: cardioplegia, steroids. Left atrium first (long 3-0 polypropylene, recipient left superior pulmonary vein to donor appendage base), LV vent through the right superior pulmonary vein; then usually PA, aorta, IVC, SVC; PA catheter back before the PA is closed. With a long ischaemic time, finish left atrium and aorta and release the clamp. Match sizes, avoid kinks; sew the SVC with small bites or triangulated. De-air, reperfuse, keep rate 100 to 120 with atrial pacing or isoprenaline; remove old generators. Biatrial (Shumway-Lower): septal suture lines for both atria, donor right atrium opened from IVC towards the appendage to spare the SA node.
 8. Early care: catecholamine-depleted donor heart and post-LVAD vasoplegia need high-dose support; PGD may need MCS; RV failure is the leading early killer (pulmonary vasodilators); arrhythmia prompts a search for ischaemia, rejection or infection.

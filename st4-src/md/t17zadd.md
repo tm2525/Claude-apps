@@ -163,5 +163,5 @@ Primary source for checking: TSRA Review 3rd ed., ch. 22 (Gedeon, Swanson), alre
 Added 21 November 2026 after auditing all 54 FRCS Atlas chapters against this site: only points the site lacked. Each line says what it was checked against.
 
 - **Blood supply**: the right main bronchus usually has **one** bronchial artery and the left **two** (the anatomy is in Thoracic 17: "usually two left, one right"), so the right stump is less well perfused.
-- **Cover**: the left stump retracts under the aortic arch into the mediastinum and is covered by surrounding tissue; the right stump is longer and lies exposed in the empty pleural space.
+- **Cover**: the left stump retracts under the aortic arch into the mediastinum and is covered by surrounding tissue; the right stump, although short, lies exposed in the empty pleural space without mediastinal cover.
 - Consequences: keep the right stump short and cover it with vascularised tissue (intercostal muscle, pericardial fat pad, pleura, serratus or latissimus, omentum), especially after induction chemoradiotherapy, in completion pneumonectomy, or with a positive bronchial margin. Checked: standard anatomy and operative teaching (TSRA pneumonectomy and BPF chapters already cited in this tab).

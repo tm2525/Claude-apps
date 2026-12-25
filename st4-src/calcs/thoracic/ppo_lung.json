@@ -86,7 +86,7 @@
   }
  ],
  "definitions": "Segments: RUL 3, RML 2, RLL 5, LUL 3 + lingula 2, LLL 4 (19 in all); right pneumonectomy 10, left 9. ppo = preop % x (1 - a/b), a = functioning segments removed, b = total unobstructed segments.",
- "notes": "Calculate both and stratify on the lower. Newer ERS/ESTS 2025 tiers (as taught): over 60% normal; 40 to 59% stair climb or shuttle; under 40% CPET and V/Q SPECT; under 30% very high but not an absolute bar (NICE NG122 1.4.12). ESMO: 60% or more go ahead. Segment counting overestimates loss in heterogeneous emphysema: prefer V/Q SPECT.",
+ "notes": "Calculate both and stratify on the lower. ERS/ESTS 2025 (published): both 60% or more, lower risk; either under 60%, exercise test (stairs 10 m, walk 400 m, then CPET); ppoDLCO under 40% is one relative high-risk factor. Under 30% is not an absolute bar (NICE NG122 1.4.12). ESMO: 60% or more go ahead. Segment counting overestimates loss in heterogeneous emphysema: prefer V/Q SPECT.",
  "source": "Formula and segment counts: notes Thoracic 2 (ST4 slide 14) and Thoracic 17. ACCP 2013 bands as reproduced in TSRA ch. 2 (Thoracic 17); Salati and Brunelli, Curr Surg Rep 2016 (abstract: both over 60% = low risk). ERS/ESTS 2025 tiers as taught on the ST4 slides; ESMO and NICE NG122 from the notes.",
  "verified": "secondary: TSRA ch. 2 (ACCP 2013 bands) and the course notes; Salati and Brunelli 2016 abstract",
  "example": {

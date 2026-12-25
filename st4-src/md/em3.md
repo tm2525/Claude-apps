@@ -25,7 +25,7 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 
 !fig em3_resternotomy | Emergency resternotomy: the five-instrument set, the seven steps and the massage rules. Arrangement schematic drawn for these notes from the STS 2017 expert consensus (Dunning et al., Ann Thorac Surg 2017;103:1005), as held in Cardiac 17.
 
-**Then:** Internal massage with two flat hands, internal shocks at 10 to 20 J (Cardiac 13; TSRA Primer) or 20 J (Cardiac 10; CALS teaching, memory). Back on bypass if needed: heparin 30,000 IU to the patient plus 10,000 IU in the reservoir, no ACT needed (Cardiac 17; STS 2017, IIa C). Afterwards antiseptic wash-out and antibiotics (IIa B); temperature 32 to 36°C for at least 24 hours if comatose (Cardiac 17; STS 2017).
+**Then:** Internal massage with two flat hands, internal shocks at 10 to 20 J (Cardiac 13; TSRA Primer) or 20 J (Cardiac 10; CALS teaching, memory). Back on bypass if needed: heparin 30,000 IU to the patient plus 10,000 IU in the reservoir, no ACT needed (Cardiac 17; STS 2017, IIa C). Afterwards antiseptic wash-out and antibiotics (IIa B); if comatose, actively prevent fever: keep the temperature at 37.5°C or below (current RCUK and ERC/ESICM advice; STS 2017 gave 32 to 36°C for at least 24 hours) (Cardiac 17; STS 2017).
 
 **Pitfalls and viva points:**
 - Shock success falls 78%, 35%, 14%: hence three and then open (Cardiac 17; STS 2017).
@@ -72,7 +72,7 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 1. Call the surgeon; theatre or bedside set ready (Cardiac 17; TSRA ch. 116).
 2. Check the drains are patent (Cardiac 13; TSRA Primer).
 3. Avoid positive pressure where possible and avoid diuretics; a short fluid bolus may help (k20; ESC 2025).
-4. Echo if time allows: RV diastolic collapse for over a third of the cycle, fixed vena cava (Cardiac 16; TSRA ch. 86). Do not wait for it if unstable.
+4. Echo if time allows: RA collapse for over a third of the cycle, RV diastolic collapse, fixed vena cava (Cardiac 16; TSRA ch. 86). Do not wait for it if unstable.
 
 **Then:** Early after cardiac surgery the drainage is re-sternotomy, not a needle (Cardiac 16; TSRA ch. 86). Unstable: re-open at the bedside (Cardiac 17; TSRA ch. 116). Instability or tamponade is a class I B indication to re-explore (Cardiac 17; EACTS/EACTAIC PBM 2024). Arrest: card 1.
 
@@ -175,7 +175,7 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 | Dissection at cannulation (0.06 to 0.23%, Wu; 0.04 to 0.97% of cardiac operations, EACTS 2026): wall haematoma, fall in right radial pressure, falling oximetry; also line pressure out of step with the arterial line, poor venous return, failed arrest | Cut flow through the aortic cannula; move inflow to axillary or femoral artery under TOE; cool; resect the tear, replace the ascending aorta. EACTS 2026 consensus (full text; no class or level): TOE of arch and descending aorta, remove the cannula, re-establish bypass through an uninvolved artery, right axillary, innominate or direct aortic ("should"); usually ascending and hemiarch; with malperfusion, proximal aorta before the planned operation ("should") | (Cardiac 6; Wu 2026; "EACTS 2026 iatrogenic aortic dissection consensus (2)") |
 | Dissection with femoral (minimal access) perfusion | Stop retrograde flow, sternotomy, perfuse antegradely | (Cardiac 6; Wu 2026) |
 | Protamine type I (fast injection) | Stop, support | (Cardiac 14; TSRA ch. 49) |
-| Protamine type II (anaphylaxis) | Stop, steroids, antihistamine | (Cardiac 14; TSRA ch. 49) |
+| Protamine type II (anaphylaxis) | Stop protamine; treat as anaphylaxis: titrated IV adrenaline, 100% oxygen, IV fluid; return to bypass if not recovering. Steroid and antihistamine are not first line (RCUK 2021) | (Cardiac 14; TSRA ch. 49) |
 | Protamine type III (pulmonary vasoconstriction, RV failure) | Stop, full heparin, back on bypass | (Cardiac 14; TSRA ch. 49) |
 | Failure to oxygenate | First prove it is the oxygenator: sweep flow, FiO2, wet-out. Then change-out (interrupts support), parallel replacement, or a piggyback oxygenator | (Matte et al., J Extra Corpor Technol 2024; text read, tables not readable) |
 | Oxygenator high-pressure excursion (1.14% and 1.8%) | Proposed: heparin, antithrombin, epoprostenol, haemodilution to avoid a change-out | (Cardiac 14; EACTS/EACTAIC/EBCP 2024) |

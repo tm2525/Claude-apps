@@ -200,7 +200,7 @@ NG39 has no recommendation on resuscitative (emergency department) thoracotomy, 
 | 1.4.3, 1.4.5 | Paediatric trauma team immediately available for children under 16 |
 | **1.5.4** | A patient needing a critical intervention at the major trauma centre should **leave the sending emergency department within 30 minutes** of the decision to transfer |
 | 1.6.2 | Dedicated trauma ward; designated trauma consultant available 24 hours a day, 7 days a week; acute specialist rehabilitation; a named key worker |
-| 1.8.2 | Register with the National Major Trauma Register (TARN) and review its reports quarterly |
+| 1.8.2 | Register with the national trauma registry (now the National Major Trauma Registry, NMTR, NHS England, April 2024; TARN closed June 2023) and review its reports quarterly |
 | 1.11.2 | RSI available within 45 minutes of the call, preferably at the scene rather than by diverting to a trauma unit |
 | **1.11.3** | **Interventional radiology and definitive open surgery equally and immediately available** for haemorrhage control in all patients with active bleeding |
 

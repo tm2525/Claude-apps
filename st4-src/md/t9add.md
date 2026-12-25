@@ -58,10 +58,10 @@ Ten on the right, eight on the left. Bronchi are the most constant; arteries run
 
 | Station | Site |
 |---|---|
-| 1 | Above the innominate vein: low cervical, supraclavicular, sternal notch |
+| 1 | Lower cricoid to the clavicles and upper border of the manubrium: low cervical, supraclavicular, sternal notch |
 | 2 R/L | Upper paratracheal |
 | 3a, 3p | Prevascular; retrotracheal |
-| 4 R/L | Lower paratracheal, down to the carina |
+| 4 R/L | Lower paratracheal: 4R down to the lower border of the azygos vein, 4L down to the upper rim of the left main pulmonary artery |
 | 5 | Aortopulmonary window, lateral to the ligamentum |
 | 6 | Para-aortic |
 | 7 | Subcarinal |

@@ -491,7 +491,7 @@
  },
  {
   "q": "What predicts poor outcome after a BT shunt?",
-  "a": "- Bove: PA plus weight **<3.6 kg** → shortest shunt survival\n- Wojtalik: weight **<3 kg** predicted poor long-term result\n- Patency: age at operation and graft size\n- Long-term survival: older age and higher post-op RV:LV pressure ratio\n- Interval to reshunt/repair longer after classic (21.6 vs 12.4 months)",
+  "a": "- Bove: PA plus weight **<3.6 kg** → shortest shunt survival\n- Wojtalik: weight **<3 kg** predicted poor long-term result\n- Patency: age at operation and graft size\n- Long-term survival: older age and higher post-op RV:LV pressure ratio\n- Interval to reshunt/repair longer after classic (about 26 vs 12 months)",
   "sec": "Blalock-Taussig shunt: classic and modified",
   "src": "Yuan et al. J Card Surg 2009",
   "tag": "number"
