@@ -1218,7 +1218,7 @@ Added 24 November 2026 from the 2026 ESC heart failure guideline (Køber, Adamo,
 
 Supporting text:
 - Arrhythmic sudden death was 30 to 60% of deaths in early trials; antiarrhythmic drugs (amiodarone, dronedarone) do not prolong life and may shorten it.
-- SCD-HeFT: ICD cut all-cause death by 23% against amiodarone. MADIT-II (1232 patients): 31% fewer deaths. Residual sudden death risk on modern drugs is still 3.3 per 100 patient-years (PARADIGM-HF).
+- SCD-HeFT: ICD cut all-cause death by 23% against placebo; amiodarone was no better than placebo. MADIT-II (1232 patients): 31% fewer deaths. Residual sudden death risk on modern drugs is still 3.3 per 100 patient-years (PARADIGM-HF).
 - Non-ischaemic patients gain less (hence IIa), but a meta-analysis still shows a survival benefit. Benefit falls with age and comorbidity (competing non-sudden death). Scar burden on CMR and genotype help stratify risk.
 - **Timing:** wait 3 months after uptitrating FMT. The cost of waiting is a sudden death risk of 2 to 4% by 6 months and about 7% by 1 year.
 - **Generator replacement:** over 15% of patients who never had an appropriate shock get one after replacement, and risk persists after LVEF improves with FMT or CRT. Reconsider the need before every replacement.

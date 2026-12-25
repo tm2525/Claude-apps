@@ -1,70 +1,478 @@
 [
-{"q":"What is the incidence of cardiac arrest after cardiac surgery and the survival compared with in-hospital arrest generally?","a":"- Incidence **0.7–8%** (STS 2017); **0.56–1.2%** (Bradshaw 2026)\n- Survival: about **half** to discharge (STS 2017); **30–80%** (Bradshaw 2026)\n- In-hospital arrest generally: **20–25%**","sec":"Arrest after cardiac surgery: why it differs and how to call it","src":"Cardiac 17; STS 2017; Bradshaw 2026","tag":"number"},
-{"q":"What are the main causes of arrest after cardiac surgery and why does this matter?","a":"- **VF 25–50%**\n- **Tamponade and major bleeding** most of the rest\n- External massage is ineffective in both: hence early resternotomy","sec":"Arrest after cardiac surgery: why it differs and how to call it","src":"Cardiac 17; STS 2017","tag":"physiology"},
-{"q":"What is the scope of the STS 2017 post-cardiac surgery arrest protocol, and what happens after day 10?","a":"- Replaces ACLS in the ICU for the **first 10 days**\n- Includes paediatric, minimal access, LVAD, transplant; **not pulmonary surgery**\n- After day 10: senior clinician (consultant surgeon) decides on resternotomy (**IIa C**)","sec":"Arrest after cardiac surgery: why it differs and how to call it","src":"Cardiac 17; Cardiac 10; STS 2017; TSRA ch. 124","tag":"guideline"},
-{"q":"How do you diagnose arrest in the cardiac ICU (STS 2017)?","a":"- VF or asystole on ECG (**I C**)\n- Organised ECG with flat arterial, CVP, PA traces and ETCO2 (**I C**)\n- Feel a pulse only if real doubt (**I C**); no more than **10 s** without waveforms\n- IABP pitfall: paced asystole or PEA can keep triggering the balloon; **pause it** to confirm arrest","sec":"Arrest after cardiac surgery: why it differs and how to call it","src":"Cardiac 17; STS 2017; TSRA ch. 124","tag":"guideline"},
-{"q":"What is the effect of a rehearsed post-cardiac surgery arrest protocol?","a":"It **halves the time to chest reopening**.","sec":"Arrest after cardiac surgery: why it differs and how to call it","src":"Cardiac 17; STS 2017","tag":"number"},
-{"q":"What is the STS 2017 sequence for VF or pulseless VT after cardiac surgery?","a":"- **3 stacked shocks**, no compressions between (**I B**); compressions may wait up to 1 min (IIa B)\n- **Amiodarone 300 mg** central after 3 failed shocks (IIa A)\n- CPR with single shock every 2 min until resternotomy\n- **Resternotomy after 3 failed shocks (I B)**","sec":"STS 2017 algorithm by rhythm","src":"Cardiac 10; Cardiac 17; STS 2017","tag":"guideline"},
-{"q":"What is the STS 2017 approach to asystole or severe bradycardia after cardiac surgery?","a":"- Epicardial wires, **DDD 80–100/min**, maximum atrial and ventricular output (**I C**)\n- Compressions may wait up to 1 min (IIa C)\n- Then external pacing\n- **Atropine not routine** (III, no benefit, C)","sec":"STS 2017 algorithm by rhythm","src":"Cardiac 10; Cardiac 17; STS 2017","tag":"guideline"},
-{"q":"What do you do for PEA with a pacemaker running, and for a non-VF/VT arrest that does not resolve?","a":"- **PEA with pacing:** pause pacing to exclude underlying VF (IIa C); CPR until resternotomy\n- **Non-VF/VT unresolved:** resternotomy **within 5 min (I C)**, mandatory if compression systolic **<60 mmHg**; rapid ECMO acceptable alternative\n- RCUK/ERC 2025 add: **ECPR** for prolonged resuscitation or minimally invasive cases","sec":"STS 2017 algorithm by rhythm","src":"Cardiac 17; STS 2017; RCUK/ERC 2025 web pages (paraphrased, not primary)","tag":"guideline"},
-{"q":"What is the success rate of each of the first three shocks for VF after cardiac surgery, and what energy is used?","a":"- **78%** first, **35%** second, **14%** third (15 papers)\n- Handbook: up to three stacked **200 J biphasic** shocks","sec":"STS 2017 algorithm by rhythm","src":"Cardiac 17; STS 2017; TSRA ch. 124; Cardiac 13 (Luc)","tag":"number"},
-{"q":"What are the compression rate and target during CPR after cardiac surgery, and what does failure to reach the target suggest?","a":"- Rate **100–120/min**\n- Target arterial systolic **>60 mmHg**\n- Failure suggests **tamponade or hypovolaemia: reopen** (I C)","sec":"STS 2017 algorithm by rhythm","src":"Cardiac 10; Cardiac 17; STS 2017","tag":"number"},
-{"q":"What injuries does CPR cause, and how does defibrillation timing affect survival?","a":"CPR injuries (23 studies): rib fracture **32%**, sternal fracture **15%**, conduction injury **10%**, pericardial injury **8.9%**.\n\nDefibrillation within **1–2 min** improves survival; hold CPR if a shock can be given within 1 min.","sec":"STS 2017 algorithm by rhythm","src":"Cardiac 10; Cardiac 17; STS 2017; Bradshaw 2026","tag":"number"},
-{"q":"What is the position on adrenaline in arrest after cardiac surgery?","a":"- STS 2017: **no adrenaline or vasopressin** unless directed by an experienced clinician (**III harm, C**); peri-arrest small doses **50–300 µg**\n- TSRA ch. 124: **100–300 µg** boluses\n- RCUK/ERC 2025: **50–100 µg IV** after cardiac surgery\n- Standard ACLS: 1 mg IV/IO every 3–5 min","sec":"Drugs during arrest after cardiac surgery (adult)","src":"STS 2017; TSRA ch. 124; RCUK/ERC 2025 web pages (paraphrased)","tag":"drug"},
-{"q":"What are the amiodarone and lidocaine doses in arrest after cardiac surgery?","a":"- **Amiodarone 300 mg** IV central after 3 failed shocks (IIa A); further **150 mg**; then **900 mg over 24 h**\n- **Lidocaine 1 mg/kg**: alternative of similar efficacy (STS 2017, TSRA ch. 124); Bradshaw 2026 (newer): **not routinely recommended**","sec":"Drugs during arrest after cardiac surgery (adult)","src":"Cardiac 17; STS 2017; Bradshaw 2026","tag":"drug"},
-{"q":"What is the position on atropine, calcium, magnesium, bicarbonate and esmolol in post-cardiac surgery arrest?","a":"- **Atropine:** not recommended (STS 2017 III; TSRA ch. 124); the handbook chapter still gives 1 mg\n- **Calcium, magnesium, bicarbonate:** not routine; exceptions hyperkalaemia and torsades\n- **Esmolol:** not routinely recommended","sec":"Drugs during arrest after cardiac surgery (adult)","src":"Cardiac 10; Cardiac 13; Cardiac 17; Bradshaw 2026","tag":"drug"},
-{"q":"What does STS 2017 say about infusions, AEDs, mechanical compression devices and the IABP during arrest?","a":"- Stop all pre-arrest infusions (IIa C); sedation may continue (IIa C)\n- **No AED** in ICU when manual defibrillator available (**III harm, C**)\n- **No mechanical compression devices** (III harm, C)\n- IABP: pressure trigger (IIa C); internal trigger at **100/min** if no massage for a period (IIa C)","sec":"Drugs during arrest after cardiac surgery (adult)","src":"Cardiac 17; STS 2017","tag":"guideline"},
-{"q":"What are the airway and ventilation steps in arrest after cardiac surgery?","a":"- **FiO2 100%** at once (I C)\n- Disconnect ventilator, bag-valve, check tube, bilateral air entry, ETCO2 (I C); **remove PEEP** (IIa C)\n- Blocked tube: remove, bag-valve-mask with adjuncts\n- Non-intubated bag rate **12–15/min**","sec":"Airway and ventilation in the arrest","src":"Cardiac 17; STS 2017; TSRA ch. 124","tag":"guideline"},
-{"q":"How is tension pneumothorax decompressed during a post-cardiac surgery arrest, and what is the UK adult site?","a":"- STS: large-bore needle **2nd ICS, anterior MCL**, then drain or open pleura at resternotomy (I C)\n- Adult site: **5th ICS, anterior axillary line** (ATLS 10th ed; secondary reports: 4th–5th space, AAL or just anterior to MAL; manual not seen)\n- **NICE NG39** prefers open thoracostomy to needle where skilled\n- Bradshaw 2026: suspect if drains blocked; needle or finger thoracostomy","sec":"Airway and ventilation in the arrest","src":"Cardiac 13; Thoracic 15; STS 2017; ATLS via secondary reports, checked 3 Dec 2026","tag":"technique"},
-{"q":"When should emergency resternotomy be performed after cardiac surgery, and how often is it needed?","a":"- **Within 5 min** in ICU; integral until **postoperative day 10** (IIa C)\n- Needed in **20–50%** of post-cardiac surgery arrests; **0.8–2.7%** of all cardiac surgical patients","sec":"Emergency resternotomy","src":"Cardiac 17; STS 2017","tag":"number"},
-{"q":"What are the six roles in a post-cardiac surgery arrest team?","a":"1. Massage\n2. Airway\n3. Defibrillation\n4. Team leader\n5. Drugs and syringe drivers\n6. ICU coordinator\n\n2–3 gown and glove as soon as arrest called (IIa C); no hand-washing for closed-sleeve gloving (IIa C).","sec":"Emergency resternotomy","src":"Cardiac 17; STS 2017","tag":"technique"},
-{"q":"What is in the emergency resternotomy small set and how fast should the sterile switch be?","a":"Small set (**I C**): scalpel, wire cutter, heavy needle holder, single-piece sternal retractor, sucker.\n\nNon-sterile to sterile massage in **≤10 seconds**. If tamponade suspected, keep compressions going while opening the **inferior end** of the wound first.","sec":"Emergency resternotomy","src":"Cardiac 17; STS 2017; Bradshaw 2026","tag":"technique"},
-{"q":"How is internal cardiac massage performed?","a":"- Superior to external (IIa C)\n- **100–120/min**, systolic **>60 mmHg**\n- Two hands, flat\n- **Do not lift the apex after mitral surgery**","sec":"Emergency resternotomy","src":"Cardiac 17; STS 2017","tag":"technique"},
-{"q":"What energy is used for internal defibrillation?","a":"- **20 J** (CALS, from memory)\n- **10–20 J** (handbook)\n- **30 J** at resuscitative thoracotomy (TSRA ch. 114)","sec":"Emergency resternotomy","src":"Cardiac 10; Cardiac 13; Thoracic 15 (CALS figure from memory)","tag":"number"},
-{"q":"How do you heparinise to go back on bypass during an arrest, and what is the evidence for bypass rescue?","a":"- **Heparin 30,000 IU** to patient + **10,000 IU** into pump reservoir (IIa C); **no ACT needed**\n- Rousou: 16 with refractory VF, **56%** survived","sec":"Emergency resternotomy","src":"Cardiac 17; STS 2017","tag":"number"},
-{"q":"What happens after an emergency resternotomy and how are special cases handled?","a":"- Infection ~**5%** of survivors: antiseptic washout + extra antibiotics (IIa B)\n- TTM **32–36°C ≥24 h** if poor cerebral perfusion\n- Minimal access: full sternotomy by experienced clinician or ECMO (IIa C)\n- LVAD: turn LVAD off if ECMO started\n- Outside ICU: ward reopening not routine; open chest: compress over packs\n- Paediatric incidence 4%; weight/BSA-adjusted doses","sec":"Emergency resternotomy","src":"Cardiac 17; STS 2017","tag":"decision"},
-{"q":"What are the RCUK 2025 paediatric compression and shock parameters?","a":"- **15:2**, 100–120/min, at least one-third chest depth, max 6 cm\n- Start if HR **<60/min** with poor perfusion\n- Shock **4 J/kg** (max 120–200 J); refractory: stepwise to **8 J/kg** (max 360 J)","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; RCUK 2025","tag":"number"},
-{"q":"What is the RCUK 2025 sequence for monitored witnessed paediatric VF/pVT and drug doses?","a":"- Up to **3 stacked shocks**, then CPR 2 min\n- Adrenaline + amiodarone after the **5th shock**; second amiodarone after the **7th**\n- **Adrenaline 10 µg/kg** (max 1 mg): ASAP if non-shockable; after 3rd shock if shockable; every 3–5 min\n- **Amiodarone 5 mg/kg** (max 300 mg) after 3rd shock; 5 mg/kg (page gives max 150 mg) after 5th; lidocaine 1 mg/kg alternative","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; RCUK 2025","tag":"drug"},
-{"q":"What are the RCUK 2025 intra-arrest diastolic targets and ventilation rates in children?","a":"- Diastolic: at least **25 mmHg infants**, **30 mmHg children**\n- Ventilation with airway: **25/min** infants, **20/min** over 1 year, **15/min** over 8, **10/min** over 12","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; RCUK 2025","tag":"number"},
-{"q":"What are the post-ROSC targets in children (RCUK 2025)?","a":"- SpO2 **94–98%**\n- Normocapnia\n- BP above **10th centile ≥24 h**\n- No fever **≥72 h**\n- Treat glucose **<3.0 mmol/L**","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; RCUK 2025","tag":"number"},
-{"q":"How do you manage suspected shunt or ductal stent obstruction in a child, and what is the resternotomy timing?","a":"- **100% oxygen**, **heparin 50–100 units/kg** then infusion, keep systemic pressure; reopen early post-op\n- Resternotomy: AHA 2018 gives **no fixed time for children**; 5 min is from adult guidance","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; RCUK 2025; Shah 2024","tag":"decision"},
-{"q":"What does AHA 2025 PALS recommend on ECMO/ECPR in congenital patients and for pulmonary hypertensive crisis?","a":"- Stage 1 single ventricle, low output: timely ECMO (**2a C-LD**)\n- Stage 1, arrest: ECPR (**2b C-LD**)\n- Refractory IHCA with ECPR programme (2b C-LD)\n- PH crisis: **iNO or prostacyclin first** (**1 B-R**)\n- Myocarditis with arrest: early ECPR (**2a B-NR**)","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; AHA 2025","tag":"guideline"},
-{"q":"What is ECPR survival in single-ventricle patients by stage?","a":"- After stage 1: **32–57%**\n- After stage 2: **44–45%**\n- After Fontan: **27%**","sec":"Paediatric arrest (RCUK 2025, AHA 2025 PALS)","src":"Congenital 13; AHA 2025","tag":"number"},
-{"q":"What does the 2025 EACTS/STS/AATS tMCS guideline recommend for ECPR?","a":"- Witnessed arrest, immediate bystander CPR, no ROSC: ECPR if running **within 60 min** (**IIa B**)\n- Section 6.3: bystander CPR at once, no ROSC within **10 min**, support within **50–60 min**\n- TTM **not recommended** in ECPR\n- Older position: AHA 2019 inadequate data for routine eCPR","sec":"ECPR criteria and evidence","src":"Cardiac 15; EACTS/STS/AATS 2025; TSRA ch. 120","tag":"guideline"},
-{"q":"When should ECPR not be started (EACTS/STS/AATS 2025)?","a":"Class **III C**:\n- Life expectancy **<1 year**\n- Severe irreversible brain injury\n- Unwitnessed arrest\n- Known wishes against","sec":"ECPR criteria and evidence","src":"Cardiac 15; EACTS/STS/AATS 2025","tag":"guideline"},
-{"q":"What are the TSRA inclusion and exclusion criteria for ECPR?","a":"- **Inclusion:** witnessed, failed high-quality CPR **≥15 min**, reversible cause\n- **Exclusions (vary):** age **>75**; BMI **>40**; collapse to CPR **>20 min**; CPR **>30 min** before activation; lactate **>10 mmol/L**, pH **<7.0**; irreversible coagulopathy; brain injury; poor premorbid state","sec":"ECPR criteria and evidence","src":"Cardiac 15; TSRA ch. 120","tag":"decision"},
-{"q":"What are ECPR survival figures and prognostic factors?","a":"- ELSO overall **25–30%**; IHCA **15–17%**; OHCA **8–10%**\n- Good prognosis: shockable rhythm; CPR **<30 min**; lactate **<8.1 mmol/L**\n- In-hospital low-flow: median **30 min** survivors vs **50** non-survivors","sec":"ECPR criteria and evidence","src":"Cardiac 15; TSRA ch. 120; EACTS/STS/AATS 2025","tag":"number"},
-{"q":"What did the ARREST, Prague OHCA and INCEPTION trials of ECPR show?","a":"- **ARREST 2020** (refractory VF, 18–75): survival to discharge **43% vs 7%**\n- **Prague OHCA 2022** (18–65): 180-day good neuro **31.5% vs 22.0%**, P = 0.09 (primary missed)\n- **INCEPTION 2023** (18–70): 30-day good neuro **20% vs 16%**, P = 0.52; arrest-to-flow 74 min","sec":"ECPR criteria and evidence","src":"Cardiac 15","tag":"trial"},
-{"q":"How does tamponade present after cardiac surgery and what are the echo signs?","a":"- Falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- **Clinical diagnosis; quiet drains do not exclude it**\n- Echo: RV diastolic collapse **>one-third of cycle**; fixed cava\n- Treatment: resternotomy, at bedside if unstable","sec":"Tamponade","src":"Cardiac 16; Cardiac 17; TSRA ch. 86","tag":"decision"},
-{"q":"What volume causes tamponade and what are the clinical signs (ESC 2025)?","a":"- **200–300 ml** if fast; **1–2 litres** if slow\n- Systolic **<90 mmHg**, pulsus paradoxus **≥10 mmHg**, low voltage, electrical alternans","sec":"Tamponade","src":"Cardiac 16; ESC 2025","tag":"number"},
-{"q":"What are the sensitivity and specificity of echo signs of tamponade (ESC 2025)?","a":"- RA collapse **>0.34 of cycle**: sensitivity **>90%**, specificity **100%**\n- Cava **>20 mm with <50% fall**: sensitivity **97%**, specificity **40%**","sec":"Tamponade","src":"Cardiac 16; ESC 2025","tag":"number"},
-{"q":"What are the key points of pericardiocentesis and the management while waiting (ESC 2025)?","a":"- While waiting: avoid positive-pressure ventilation and diuretics; short fluid bolus\n- **16–20 G subxiphoid**; first drainage **<500 ml**; remove at **<30 ml/day**; complications **4–10%**\n- Triage score: immediate drainage if **>6 points** from ≥2 categories (figure box says 6 or more; not validated)","sec":"Tamponade","src":"Cardiac 16; ESC 2025","tag":"technique"},
-{"q":"How is traumatic tamponade managed and how accurate is FAST?","a":"Theatre or resuscitative thoracotomy, **not pericardiocentesis**. FAST sensitivity about **100%**, specificity **97.3%**.","sec":"Tamponade","src":"Thoracic 15; TSRA ch. 114","tag":"decision"},
-{"q":"What drain-loss thresholds prompt re-exploration for bleeding after cardiac surgery?","a":"Sources differ:\n- TSRA ch. 118: **500 ml** first hour; **400 ml/h × 2 h**; **300 ml/h × 3 h**; **1 litre** in first 4 h\n- TSRA ch. 50: **400, 300 and 200 ml/h**\n- Minasyan: **>200 ml/h** generally; trend and appearance matter more","sec":"Bleeding after cardiac surgery: re-exploration","src":"Cardiac 17; TSRA ch. 118; TSRA ch. 50; Cardiac 13 (Minasyan)","tag":"number"},
-{"q":"What does the EACTS/EACTAIC 2024 PBM guideline recommend on re-exploration for bleeding?","a":"- Instability or tamponade triggers re-exploration (**I B**)\n- Correct hypothermia, acid-base, coagulopathy, ionised calcium (**I C**)\n- Without coagulopathy, re-explore by rate or total loss (IIa C)\n- **Early** re-exploration; within **4 h** may improve outcome (**IIa B**)\n- Cell salvage in excessive bleeding (IIa B)","sec":"Bleeding after cardiac surgery: re-exploration","src":"Cardiac 17; EACTS/EACTAIC 2024","tag":"guideline"},
-{"q":"How often is reoperation for bleeding needed after cardiac surgery and what is the mortality?","a":"- Reoperation **<4%**\n- **>50%** of postoperative bleeding is surgically correctable\n- Mortality after re-exploration **15%** (ACTACC audit 2018)","sec":"Bleeding after cardiac surgery: re-exploration","src":"Cardiac 17; EACTS/EACTAIC 2024; ACTACC audit 2018","tag":"number"},
-{"q":"What are the first steps for medical bleeding after cardiac surgery?","a":"- Warm to **37°C**; control BP and shivering; check drains\n- **Protamine** if ACT **>130 s** or aPTT **>1.5 × normal**; then products\n- BP target systolic **120–130 mmHg** or less (FRCS Atlas draft, not checked)\n- Drain removal RCT: **≤24 h** if output **<200 ml** over last 4 h","sec":"Bleeding after cardiac surgery: re-exploration","src":"Cardiac 13 (Minasyan); Cardiac 17; BP from FRCS Atlas draft, not checked","tag":"decision"},
-{"q":"What are the transfusion triggers for red cells, platelets and fibrinogen after cardiac surgery (EACTS/EACTAIC 2024)?","a":"- **Red cells:** restrictive **≤75 g/L** over liberal ≤90 g/L (**I A**)\n- **Platelets:** bleeding with count **<50 × 10⁹/L** or on antiplatelets (IIa C)\n- **Fibrinogen:** if **<1.5 g/L** with bleeding (IIa B); no gain above 2.87 g/L (FIBTEM MCF 14 mm); 4 g concentrate non-inferior to 10 units cryo","sec":"Massive haemorrhage and haemostatic products","src":"Cardiac 17; EACTS/EACTAIC 2024","tag":"guideline"},
-{"q":"What is the place of PCC, viscoelastic testing, rFVIIa and prophylactic products in cardiac surgical bleeding?","a":"- **PCC** over FFP for VKA reversal (IIa A) and factor deficiency (IIa B); consensus **25 U/kg**\n- **Viscoelastic algorithm** recommended (**I A**)\n- **rFVIIa:** refractory non-surgical bleeding only (IIb B); <20 µg/kg used\n- Prophylactic FFP, fibrinogen, DDAVP, rFVIIa: **not recommended (III)**","sec":"Massive haemorrhage and haemostatic products","src":"Cardiac 17; EACTS/EACTAIC 2024","tag":"guideline"},
-{"q":"What does NICE NG39 recommend for major trauma haemorrhage?","a":"- **Tranexamic acid** IV ASAP, not more than **3 h** after injury\n- Major haemorrhage protocol on physiology\n- Plasma:red cells **1:1**; fixed ratio then lab-guided\n- Restrictive volume until bleeding controlled\n- **PCC at once for VKA**, not plasma","sec":"Massive haemorrhage and haemostatic products","src":"Thoracic 15; NICE NG39","tag":"guideline"},
-{"q":"How does heparin-induced thrombocytopenia present and how is it managed?","a":"- Incidence **2–3%**\n- Platelets fall **>50%**, usually **days 5–10**\n- Stop heparin; **no platelets**","sec":"Massive haemorrhage and haemostatic products","src":"Cardiac 17; TSRA","tag":"complication"},
-{"q":"How is tension pneumothorax in trauma managed according to TSRA, NICE NG39 and the TSRA Primer?","a":"- TSRA: **chest drain at once**; needle only if no drain to hand\n- NICE NG39: decompress only with haemodynamic instability or severe respiratory compromise; **open (finger) thoracostomy** over needle if skilled, then drain\n- Ward (Primer): **14 or 16 G** needle, 2nd space, MCL, then drain","sec":"Tension pneumothorax and chest trauma","src":"Thoracic 15; TSRA ch. 114, 115; NICE NG39; Cardiac 13 (TSRA Primer)","tag":"decision"},
-{"q":"What are the thresholds for taking a haemothorax to theatre?","a":"Sources differ:\n- TSRA ch. 115: **>1,500 ml** at once; **>250 ml/h for 2–4 h**; >1,500 ml in 24 h\n- TSRA ch. 114/summary tab: >1,500 ml on insertion; **>200 ml/h for 2–4 h**\n- Drain size **28–32F**, 5th space (FRCS Atlas draft, not checked)","sec":"Tension pneumothorax and chest trauma","src":"Thoracic 15; TSRA ch. 114, 115; drain size FRCS Atlas draft, not checked","tag":"number"},
-{"q":"When should a retained haemothorax be evacuated?","a":"- VATS **within 72 hours** (TSRA ch. 115); **3–7 days** (summary tab)\n- Empyema in up to **25%**","sec":"Tension pneumothorax and chest trauma","src":"Thoracic 15; TSRA ch. 115","tag":"number"},
-{"q":"What are the indications for resuscitative thoracotomy and the key steps once open?","a":"- Blunt with CPR **<10 min**; penetrating chest **<15 min**; penetrating neck/limb **<5 min**; or signs of life with systolic **<60 mmHg**\n- Adrenaline 1 mg every 3–5 min; internal defibrillation **30 J**; aortic cross-clamp about **30 min**\n- Blunt arrest survival **<1–2%** without signs of life (FRCS Atlas draft, not checked)","sec":"Tension pneumothorax and chest trauma","src":"Thoracic 15; TSRA ch. 114; survival FRCS Atlas draft, not checked","tag":"decision"},
-{"q":"Where do tracheobronchial injuries usually occur?","a":"Most within **2.5 cm of the carina**; blunt tears above the thoracic inlet or within **2 cm** of the carina.","sec":"Tension pneumothorax and chest trauma","src":"Thoracic; Thoracic 15","tag":"anatomy"},
-{"q":"What are the drugs and doses for rapid sequence induction?","a":"- Pre-oxygenate **100% for 3–5 min**\n- **Etomidate 0.3 mg/kg** (~30 mg)\n- **Suxamethonium 1 mg/kg** (~100 mg), onset 30–60 s, lasts 6–10 min\n- Or rocuronium/vecuronium **0.6–1.2 mg/kg** (check vecuronium dose)\n- Severe HF/shock/RV failure: noradrenaline ready; in RV failure prefer high-flow O2 or NIV","sec":"Airway emergencies","src":"Cardiac 13 (TSRA Primer); Cardiac 16","tag":"drug"},
-{"q":"How do you manage a tracheo-innominate fistula?","a":"Sentinel bleed = TIF until proved otherwise.\n- **Cuff:** overinflate\n- **Finger:** through stoma pressing artery against sternum\n- **Tube:** intubate from above\n- **Theatre**","sec":"Airway emergencies","src":"Thoracic 12; Cardiac 13; Thoracic","tag":"decision"},
-{"q":"What do you do if a tracheostomy comes out early, or you cannot intubate an unresponsive patient?","a":"- Trache out **under 14 days** or unstable: **reintubate orally**; do not push blindly into a fresh tract\n- Cannot intubate, unresponsive: oral airway and bag-mask until help arrives","sec":"Airway emergencies","src":"Cardiac 13; TSRA Primer","tag":"decision"},
-{"q":"How is massive haemoptysis defined and managed, and what is its source?","a":"- About **150 ml in 24 h** or **>100 ml/h**\n- Bleeding side down; large single-lumen tube; isolate with blocker or DLT; rigid bronchoscopy; **bronchial artery embolisation first**\n- Source: bronchial **90%**, PA **5%**\n- Emergency surgery mortality ~**34%** vs **4%** planned","sec":"Airway emergencies","src":"Thoracic 17; TSRA ch. 22","tag":"decision"},
-{"q":"How do you manage an anterior mediastinal mass airway, stridor, and glottic oedema after tracheal resection?","a":"- **Mediastinal mass:** keep spontaneous ventilation, no relaxants, rigid bronchoscopy and bypass ready\n- **Stridor:** CT, then flexible and rigid bronchoscopy with trache set open; steroids, nebulised adrenaline, heliox buy time\n- **Glottic oedema:** small uncuffed tube, steroids, fluid restriction; trache **two rings below** anastomosis if fails","sec":"Airway emergencies","src":"Thoracic; Thoracic 12","tag":"decision"},
-{"q":"What do you do for an air leak with lung non-expansion after thoracic surgery?","a":"Check the system, then **bronchoscopy** for bronchial injury; no blind repeated instrumentation.","sec":"Airway emergencies","src":"Thoracic 7","tag":"decision"},
-{"q":"How do you manage a pulmonary artery bleed at VATS?","a":"- **Do not clamp blindly**\n- Compress with sponge stick or lung for several minutes\n- Tell team, get blood and clamps\n- Proximal control (open pericardium if needed)\n- **5-0 polypropylene**\n- Convert without delay","sec":"Bleeding after thoracic surgery","src":"Thoracic 9","tag":"technique"},
-{"q":"What are the incidence, timing and outcome of bronchovascular fistula after sleeve resection?","a":"- About **2%** after sleeve\n- Mean **4 weeks** (80% within 8)\n- Sentinel bleed\n- Mortality near **100%**; about **10%** reach surgery (completion pneumonectomy)","sec":"Bleeding after thoracic surgery","src":"Thoracic 17; Wallwork and Belcher 2021","tag":"complication"},
-{"q":"How do you manage neck haematoma after retrosternal goitre surgery, and what is the heparin–epidural rule?","a":"- Haematoma ~**4.2%**, mostly within **8 h** (StatPearls; Open Atlas: within 24 h)\n- Re-explore for drain **>~100 ml/h** or expanding haematoma; trache or cricothyroidotomy may be needed\n- **No epidural insertion or removal within 12 h of heparin**","sec":"Bleeding after thoracic surgery","src":"Thoracic 19; StatPearls; Thoracic 16; ERAS/ESTS 2019","tag":"complication"},
-{"q":"What biphasic energies are used for cardioversion and defibrillation?","a":"- AF **120–200 J**\n- Flutter **50–100 J**\n- VT with pulse **100 J**\n- VF **120–200 J**\n- Internal **10–20 J**\n- Unstable tachycardia with pulse: synchronised **120–200 J**","sec":"Peri-arrest rhythms, cardioversion and pacing","src":"Cardiac 13; West; Boyd","tag":"number"},
-{"q":"How do you treat AVNRT and pre-excited AF?","a":"- **AVNRT:** vagal manoeuvres, **adenosine 6 mg**, repeated to total **18 mg**\n- **Pre-excited AF:** procainamide; **avoid adenosine, verapamil, beta-blockers**","sec":"Peri-arrest rhythms, cardioversion and pacing","src":"Cardiac 13; Boyd","tag":"drug"},
-{"q":"How do you troubleshoot epicardial pacing failure and what are the target thresholds?","a":"- Check connections, wires, output, battery; then transcutaneous or transvenous\n- Capture ideally **<0.7 V**\n- Sensing **0.4–10 mV atrial**, **0.8–20 mV ventricular**\n- Torsades case (Bradshaw 2026): hypomagnesaemia after diuresis; magnesium stopped it","sec":"Peri-arrest rhythms, cardioversion and pacing","src":"Cardiac 10; Cardiac 13 (Kramer); Cardiac 17; Bradshaw 2026","tag":"technique"},
-{"q":"What do the RCUK/ERC 2025 guidelines add for arrest after cardiac surgery?","a":"- Up to **3 consecutive shocks** for initial VF/pVT\n- Pause epicardial pacing to look for VF, then pace at maximum output for asystole/extreme bradycardia\n- Resternotomy **within 5 min**, up to **10 days** after surgery\n- Adrenaline **50–100 µg IV** after cardiac surgery\n- ECPR for prolonged resuscitation or minimally invasive cases","sec":"Guideline updates to check (15 December 2026)","src":"RCUK/ERC 2025 web pages via paraphrasing fetch; ERC chapter not opened","tag":"guideline"},
-{"q":"What do RCUK 2025 adult ALS guidelines add on CPR targets and defibrillation?","a":"\"No major changes\" from 2021; standard ACLS (adrenaline 1 mg q3–5 min after 3rd shock; amiodarone 300 mg after 3, 150 mg after 5) still correct. Additions:\n- Arterial line: start with **50–100 µg** increments\n- Diastolic **≥30 mmHg**, ETCO2 **≥3.3 kPa** during CPR\n- Start compressions if systolic **<50 mmHg**\n- Consider AP pads after 3 failed shocks\n- Dual sequential defibrillation, calcium, bicarbonate, steroids not routine","sec":"Guideline updates to check (15 December 2026)","src":"RCUK 2025 ALS web page via paraphrasing fetch; verify before use","tag":"guideline"}
+ {
+  "q": "What is the incidence of cardiac arrest after cardiac surgery and the survival compared with in-hospital arrest generally?",
+  "a": "- Incidence **0.7–8%** (STS 2017); **0.56–1.2%** (Bradshaw 2026)\n- Survival: about **half** to discharge (STS 2017); **30–80%** (Bradshaw 2026)\n- In-hospital arrest generally: **20–25%**",
+  "sec": "Arrest after cardiac surgery: why it differs and how to call it",
+  "src": "Cardiac 17; STS 2017; Bradshaw 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What are the main causes of arrest after cardiac surgery and why does this matter?",
+  "a": "- **VF 25–50%**\n- **Tamponade and major bleeding** most of the rest\n- External massage is ineffective in both: hence early resternotomy",
+  "sec": "Arrest after cardiac surgery: why it differs and how to call it",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "physiology"
+ },
+ {
+  "q": "What is the scope of the STS 2017 post-cardiac surgery arrest protocol, and what happens after day 10?",
+  "a": "- Replaces ACLS in the ICU for the **first 10 days**\n- Includes paediatric, minimal access, LVAD, transplant; **not pulmonary surgery**\n- After day 10: senior clinician (consultant surgeon) decides on resternotomy (**IIa C**)",
+  "sec": "Arrest after cardiac surgery: why it differs and how to call it",
+  "src": "Cardiac 17; Cardiac 10; STS 2017; TSRA ch. 124",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do you diagnose arrest in the cardiac ICU (STS 2017)?",
+  "a": "- VF or asystole on ECG (**I C**)\n- Organised ECG with flat arterial, CVP, PA traces and ETCO2 (**I C**)\n- Feel a pulse only if real doubt (**I C**); no more than **10 s** without waveforms\n- IABP pitfall: paced asystole or PEA can keep triggering the balloon; **pause it** to confirm arrest",
+  "sec": "Arrest after cardiac surgery: why it differs and how to call it",
+  "src": "Cardiac 17; STS 2017; TSRA ch. 124",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the effect of a rehearsed post-cardiac surgery arrest protocol?",
+  "a": "It **halves the time to chest reopening**.",
+  "sec": "Arrest after cardiac surgery: why it differs and how to call it",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "number"
+ },
+ {
+  "q": "What is the STS 2017 sequence for VF or pulseless VT after cardiac surgery?",
+  "a": "- **3 stacked shocks**, no compressions between (**I B**); compressions may wait up to 1 min (IIa B)\n- **Amiodarone 300 mg** central after 3 failed shocks (IIa A)\n- CPR with single shock every 2 min until resternotomy\n- **Resternotomy after 3 failed shocks (I B)**",
+  "sec": "STS 2017 algorithm by rhythm",
+  "src": "Cardiac 10; Cardiac 17; STS 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the STS 2017 approach to asystole or severe bradycardia after cardiac surgery?",
+  "a": "- Epicardial wires, **DDD 80–100/min**, maximum atrial and ventricular output (**I C**)\n- Compressions may wait up to 1 min (IIa C)\n- Then external pacing\n- **Atropine not routine** (III, no benefit, C)",
+  "sec": "STS 2017 algorithm by rhythm",
+  "src": "Cardiac 10; Cardiac 17; STS 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do you do for PEA with a pacemaker running, and for a non-VF/VT arrest that does not resolve?",
+  "a": "- **PEA with pacing:** pause pacing to exclude underlying VF (IIa C); CPR until resternotomy\n- **Non-VF/VT unresolved:** resternotomy **within 5 min (I C)**, mandatory if compression systolic **<60 mmHg**; rapid ECMO acceptable alternative\n- RCUK/ERC 2025 add: **ECPR** for prolonged resuscitation or minimally invasive cases",
+  "sec": "STS 2017 algorithm by rhythm",
+  "src": "Cardiac 17; STS 2017; RCUK/ERC 2025 web pages (paraphrased, not primary)",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the success rate of each of the first three shocks for VF after cardiac surgery, and what energy is used?",
+  "a": "- **78%** first, **35%** second, **14%** third (15 papers)\n- Handbook: up to three stacked **200 J biphasic** shocks",
+  "sec": "STS 2017 algorithm by rhythm",
+  "src": "Cardiac 17; STS 2017; TSRA ch. 124; Cardiac 13 (Luc)",
+  "tag": "number"
+ },
+ {
+  "q": "What are the compression rate and target during CPR after cardiac surgery, and what does failure to reach the target suggest?",
+  "a": "- Rate **100–120/min**\n- Target arterial systolic **>60 mmHg**\n- Failure suggests **tamponade or hypovolaemia: reopen** (I C)",
+  "sec": "STS 2017 algorithm by rhythm",
+  "src": "Cardiac 10; Cardiac 17; STS 2017",
+  "tag": "number"
+ },
+ {
+  "q": "What injuries does CPR cause, and how does defibrillation timing affect survival?",
+  "a": "CPR injuries (23 studies): rib fracture **32%**, sternal fracture **15%**, conduction injury **10%**, pericardial injury **8.9%**.\n\nDefibrillation within **1–2 min** improves survival; hold CPR if a shock can be given within 1 min.",
+  "sec": "STS 2017 algorithm by rhythm",
+  "src": "Cardiac 10; Cardiac 17; STS 2017; Bradshaw 2026",
+  "tag": "number"
+ },
+ {
+  "q": "What is the position on adrenaline in arrest after cardiac surgery?",
+  "a": "- STS 2017: **no adrenaline or vasopressin** unless directed by an experienced clinician (**III harm, C**); peri-arrest small doses **50–300 µg**\n- TSRA ch. 124: **100–300 µg** boluses\n- RCUK/ERC 2025: **50–100 µg IV** after cardiac surgery\n- Standard ACLS: 1 mg IV/IO every 3–5 min",
+  "sec": "Drugs during arrest after cardiac surgery (adult)",
+  "src": "STS 2017; TSRA ch. 124; RCUK/ERC 2025 web pages (paraphrased)",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the amiodarone and lidocaine doses in arrest after cardiac surgery?",
+  "a": "- **Amiodarone 300 mg** IV central after 3 failed shocks (IIa A); further **150 mg**; then **900 mg over 24 h**\n- **Lidocaine 1 mg/kg**: alternative of similar efficacy (STS 2017, TSRA ch. 124); Bradshaw 2026 (newer): **not routinely recommended**",
+  "sec": "Drugs during arrest after cardiac surgery (adult)",
+  "src": "Cardiac 17; STS 2017; Bradshaw 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What is the position on atropine, calcium, magnesium, bicarbonate and esmolol in post-cardiac surgery arrest?",
+  "a": "- **Atropine:** not recommended (STS 2017 III; TSRA ch. 124); the handbook chapter still gives 1 mg\n- **Calcium, magnesium, bicarbonate:** not routine; exceptions hyperkalaemia and torsades\n- **Esmolol:** not routinely recommended",
+  "sec": "Drugs during arrest after cardiac surgery (adult)",
+  "src": "Cardiac 10; Cardiac 13; Cardiac 17; Bradshaw 2026",
+  "tag": "drug"
+ },
+ {
+  "q": "What does STS 2017 say about infusions, AEDs, mechanical compression devices and the IABP during arrest?",
+  "a": "- Stop all pre-arrest infusions (IIa C); sedation may continue (IIa C)\n- **No AED** in ICU when manual defibrillator available (**III harm, C**)\n- **No mechanical compression devices** (III harm, C)\n- IABP: pressure trigger (IIa C); internal trigger at **100/min** if no massage for a period (IIa C)",
+  "sec": "Drugs during arrest after cardiac surgery (adult)",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the airway and ventilation steps in arrest after cardiac surgery?",
+  "a": "- **FiO2 100%** at once (I C)\n- Disconnect ventilator, bag-valve, check tube, bilateral air entry, ETCO2 (I C); **remove PEEP** (IIa C)\n- Blocked tube: remove, bag-valve-mask with adjuncts\n- Non-intubated bag rate **12–15/min**",
+  "sec": "Airway and ventilation in the arrest",
+  "src": "Cardiac 17; STS 2017; TSRA ch. 124",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is tension pneumothorax decompressed during a post-cardiac surgery arrest, and what is the UK adult site?",
+  "a": "- STS: large-bore needle **2nd ICS, anterior MCL**, then drain or open pleura at resternotomy (I C)\n- Adult site: **5th ICS, anterior axillary line** (ATLS 10th ed; secondary reports: 4th–5th space, AAL or just anterior to MAL; manual not seen)\n- **NICE NG39** prefers open thoracostomy to needle where skilled\n- Bradshaw 2026: suspect if drains blocked; needle or finger thoracostomy",
+  "sec": "Airway and ventilation in the arrest",
+  "src": "Cardiac 13; Thoracic 15; STS 2017; ATLS via secondary reports, checked 3 Dec 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "When should emergency resternotomy be performed after cardiac surgery, and how often is it needed?",
+  "a": "- **Within 5 min** in ICU; integral until **postoperative day 10** (IIa C)\n- Needed in **20–50%** of post-cardiac surgery arrests; **0.8–2.7%** of all cardiac surgical patients",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "number"
+ },
+ {
+  "q": "What are the six roles in a post-cardiac surgery arrest team?",
+  "a": "1. Massage\n2. Airway\n3. Defibrillation\n4. Team leader\n5. Drugs and syringe drivers\n6. ICU coordinator\n\n2–3 gown and glove as soon as arrest called (IIa C); no hand-washing for closed-sleeve gloving (IIa C).",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What is in the emergency resternotomy small set and how fast should the sterile switch be?",
+  "a": "Small set (**I C**): scalpel, wire cutter, heavy needle holder, single-piece sternal retractor, sucker.\n\nNon-sterile to sterile massage in **≤10 seconds**. If tamponade suspected, keep compressions going while opening the **inferior end** of the wound first.",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 17; STS 2017; Bradshaw 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "How is internal cardiac massage performed?",
+  "a": "- Superior to external (IIa C)\n- **100–120/min**, systolic **>60 mmHg**\n- Two hands, flat\n- **Do not lift the apex after mitral surgery**",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What energy is used for internal defibrillation?",
+  "a": "- **20 J** (CALS, from memory)\n- **10–20 J** (handbook)\n- **30 J** at resuscitative thoracotomy (TSRA ch. 114)",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 10; Cardiac 13; Thoracic 15 (CALS figure from memory)",
+  "tag": "number"
+ },
+ {
+  "q": "How do you heparinise to go back on bypass during an arrest, and what is the evidence for bypass rescue?",
+  "a": "- **Heparin 30,000 IU** to patient + **10,000 IU** into pump reservoir (IIa C); **no ACT needed**\n- Rousou: 16 with refractory VF, **56%** survived",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "number"
+ },
+ {
+  "q": "What happens after an emergency resternotomy and how are special cases handled?",
+  "a": "- Infection ~**5%** of survivors: antiseptic washout + extra antibiotics (IIa B)\n- TTM **32–36°C ≥24 h** if poor cerebral perfusion\n- Minimal access: full sternotomy by experienced clinician or ECMO (IIa C)\n- LVAD: turn LVAD off if ECMO started\n- Outside ICU: ward reopening not routine; open chest: compress over packs\n- Paediatric incidence 4%; weight/BSA-adjusted doses",
+  "sec": "Emergency resternotomy",
+  "src": "Cardiac 17; STS 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the RCUK 2025 paediatric compression and shock parameters?",
+  "a": "- **15:2**, 100–120/min, at least one-third chest depth, max 6 cm\n- Start if HR **<60/min** with poor perfusion\n- Shock **4 J/kg** (max 120–200 J); refractory: stepwise to **8 J/kg** (max 360 J)",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; RCUK 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What is the RCUK 2025 sequence for monitored witnessed paediatric VF/pVT and drug doses?",
+  "a": "- Up to **3 stacked shocks**, then CPR 2 min\n- Adrenaline + amiodarone after the **5th shock**; second amiodarone after the **7th**\n- **Adrenaline 10 µg/kg** (max 1 mg): ASAP if non-shockable; after 3rd shock if shockable; every 3–5 min\n- **Amiodarone 5 mg/kg** (max 300 mg) after 3rd shock; 5 mg/kg (page gives max 150 mg) after 5th; lidocaine 1 mg/kg alternative",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; RCUK 2025",
+  "tag": "drug"
+ },
+ {
+  "q": "What are the RCUK 2025 intra-arrest diastolic targets and ventilation rates in children?",
+  "a": "- Diastolic: at least **25 mmHg infants**, **30 mmHg children**\n- Ventilation with airway: **25/min** infants, **20/min** over 1 year, **15/min** over 8, **10/min** over 12",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; RCUK 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the post-ROSC targets in children (RCUK 2025)?",
+  "a": "- SpO2 **94–98%**\n- Normocapnia\n- BP above **10th centile ≥24 h**\n- No fever **≥72 h**\n- Treat glucose **<3.0 mmol/L**",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; RCUK 2025",
+  "tag": "number"
+ },
+ {
+  "q": "How do you manage suspected shunt or ductal stent obstruction in a child, and what is the resternotomy timing?",
+  "a": "- **100% oxygen**, **heparin 50–100 units/kg** then infusion, keep systemic pressure; reopen early post-op\n- Resternotomy: AHA 2018 gives **no fixed time for children**; 5 min is from adult guidance",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; RCUK 2025; Shah 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "What does AHA 2025 PALS recommend on ECMO/ECPR in congenital patients and for pulmonary hypertensive crisis?",
+  "a": "- Stage 1 single ventricle, low output: timely ECMO (**2a C-LD**)\n- Stage 1, arrest: ECPR (**2b C-LD**)\n- Refractory IHCA with ECPR programme (2b C-LD)\n- PH crisis: **iNO or prostacyclin first** (**1 B-R**)\n- Myocarditis with arrest: early ECPR (**2a B-NR**)",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; AHA 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is ECPR survival in single-ventricle patients by stage?",
+  "a": "- After stage 1: **32–57%**\n- After stage 2: **44–45%**\n- After Fontan: **27%**",
+  "sec": "Paediatric arrest (RCUK 2025, AHA 2025 PALS)",
+  "src": "Congenital 13; AHA 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What does the 2025 EACTS/STS/AATS tMCS guideline recommend for ECPR?",
+  "a": "- Witnessed arrest, immediate bystander CPR, no ROSC: ECPR if running **within 60 min** (**IIa B**)\n- Section 6.3: bystander CPR at once, no ROSC within **10 min**, support within **50–60 min**\n- TTM **not recommended** in ECPR\n- Older position: AHA 2019 inadequate data for routine eCPR",
+  "sec": "ECPR criteria and evidence",
+  "src": "Cardiac 15; EACTS/STS/AATS 2025; TSRA ch. 120",
+  "tag": "guideline"
+ },
+ {
+  "q": "When should ECPR not be started (EACTS/STS/AATS 2025)?",
+  "a": "Class **III C**:\n- Life expectancy **<1 year**\n- Severe irreversible brain injury\n- Unwitnessed arrest\n- Known wishes against",
+  "sec": "ECPR criteria and evidence",
+  "src": "Cardiac 15; EACTS/STS/AATS 2025",
+  "tag": "guideline"
+ },
+ {
+  "q": "What are the TSRA inclusion and exclusion criteria for ECPR?",
+  "a": "- **Inclusion:** witnessed, failed high-quality CPR **≥15 min**, reversible cause\n- **Exclusions (vary):** age **>75**; BMI **>40**; collapse to CPR **>20 min**; CPR **>30 min** before activation; lactate **>10 mmol/L**, pH **<7.0**; irreversible coagulopathy; brain injury; poor premorbid state",
+  "sec": "ECPR criteria and evidence",
+  "src": "Cardiac 15; TSRA ch. 120",
+  "tag": "decision"
+ },
+ {
+  "q": "What are ECPR survival figures and prognostic factors?",
+  "a": "- ELSO overall **25–30%**; IHCA **15–17%**; OHCA **8–10%**\n- Good prognosis: shockable rhythm; CPR **<30 min**; lactate **<8.1 mmol/L**\n- In-hospital low-flow: median **30 min** survivors vs **50** non-survivors",
+  "sec": "ECPR criteria and evidence",
+  "src": "Cardiac 15; TSRA ch. 120; EACTS/STS/AATS 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What did the ARREST, Prague OHCA and INCEPTION trials of ECPR show?",
+  "a": "- **ARREST 2020** (refractory VF, 18–75): survival to discharge **43% vs 7%**\n- **Prague OHCA 2022** (18–65): 180-day good neuro **31.5% vs 22.0%**, P = 0.09 (primary missed)\n- **INCEPTION 2023** (18–70): 30-day good neuro **20% vs 16%**, P = 0.52; arrest-to-flow 74 min",
+  "sec": "ECPR criteria and evidence",
+  "src": "Cardiac 15",
+  "tag": "trial"
+ },
+ {
+  "q": "How does tamponade present after cardiac surgery and what are the echo signs?",
+  "a": "- Falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- **Clinical diagnosis; quiet drains do not exclude it**\n- Echo: RV diastolic collapse **>one-third of cycle**; fixed cava\n- Treatment: resternotomy, at bedside if unstable",
+  "sec": "Tamponade",
+  "src": "Cardiac 16; Cardiac 17; TSRA ch. 86",
+  "tag": "decision"
+ },
+ {
+  "q": "What volume causes tamponade and what are the clinical signs (ESC 2025)?",
+  "a": "- **200–300 ml** if fast; **1–2 litres** if slow\n- Systolic **<90 mmHg**, pulsus paradoxus **≥10 mmHg**, low voltage, electrical alternans",
+  "sec": "Tamponade",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the sensitivity and specificity of echo signs of tamponade (ESC 2025)?",
+  "a": "- RA collapse **>0.34 of cycle**: sensitivity **>90%**, specificity **100%**\n- Cava **>20 mm with <50% fall**: sensitivity **97%**, specificity **40%**",
+  "sec": "Tamponade",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "number"
+ },
+ {
+  "q": "What are the key points of pericardiocentesis and the management while waiting (ESC 2025)?",
+  "a": "- While waiting: avoid positive-pressure ventilation and diuretics; short fluid bolus\n- **16–20 G subxiphoid**; first drainage **<500 ml**; remove at **<30 ml/day**; complications **4–10%**\n- Triage score: immediate drainage if **>6 points** from ≥2 categories (figure box says 6 or more; not validated)",
+  "sec": "Tamponade",
+  "src": "Cardiac 16; ESC 2025",
+  "tag": "technique"
+ },
+ {
+  "q": "How is traumatic tamponade managed and how accurate is FAST?",
+  "a": "Theatre or resuscitative thoracotomy, **not pericardiocentesis**. FAST sensitivity about **100%**, specificity **97.3%**.",
+  "sec": "Tamponade",
+  "src": "Thoracic 15; TSRA ch. 114",
+  "tag": "decision"
+ },
+ {
+  "q": "What drain-loss thresholds prompt re-exploration for bleeding after cardiac surgery?",
+  "a": "Sources differ:\n- TSRA ch. 118: **500 ml** first hour; **400 ml/h × 2 h**; **300 ml/h × 3 h**; **1 litre** in first 4 h\n- TSRA ch. 50: **400, 300 and 200 ml/h**\n- Minasyan: **>200 ml/h** generally; trend and appearance matter more",
+  "sec": "Bleeding after cardiac surgery: re-exploration",
+  "src": "Cardiac 17; TSRA ch. 118; TSRA ch. 50; Cardiac 13 (Minasyan)",
+  "tag": "number"
+ },
+ {
+  "q": "What does the EACTS/EACTAIC 2024 PBM guideline recommend on re-exploration for bleeding?",
+  "a": "- Instability or tamponade triggers re-exploration (**I B**)\n- Correct hypothermia, acid-base, coagulopathy, ionised calcium (**I C**)\n- Without coagulopathy, re-explore by rate or total loss (IIa C)\n- **Early** re-exploration; within **4 h** may improve outcome (**IIa B**)\n- Cell salvage in excessive bleeding (IIa B)",
+  "sec": "Bleeding after cardiac surgery: re-exploration",
+  "src": "Cardiac 17; EACTS/EACTAIC 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "How often is reoperation for bleeding needed after cardiac surgery and what is the mortality?",
+  "a": "- Reoperation **<4%**\n- **>50%** of postoperative bleeding is surgically correctable\n- Mortality after re-exploration **15%** (ACTACC audit 2018)",
+  "sec": "Bleeding after cardiac surgery: re-exploration",
+  "src": "Cardiac 17; EACTS/EACTAIC 2024; ACTACC audit 2018",
+  "tag": "number"
+ },
+ {
+  "q": "What are the first steps for medical bleeding after cardiac surgery?",
+  "a": "- Warm to **37°C**; control BP and shivering; check drains\n- **Protamine** if ACT **>130 s** or aPTT **>1.5 × normal**; then products\n- BP target systolic **120–130 mmHg** or less (FRCS Atlas draft, not checked)\n- Drain removal RCT: **≤24 h** if output **<200 ml** over last 4 h",
+  "sec": "Bleeding after cardiac surgery: re-exploration",
+  "src": "Cardiac 13 (Minasyan); Cardiac 17; BP from FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the transfusion triggers for red cells, platelets and fibrinogen after cardiac surgery (EACTS/EACTAIC 2024)?",
+  "a": "- **Red cells:** restrictive **≤75 g/L** over liberal ≤90 g/L (**I A**)\n- **Platelets:** bleeding with count **<50 × 10⁹/L** or on antiplatelets (IIa C)\n- **Fibrinogen:** if **<1.5 g/L** with bleeding (IIa B); no gain above 2.87 g/L (FIBTEM MCF 14 mm); 4 g concentrate non-inferior to 10 units cryo",
+  "sec": "Massive haemorrhage and haemostatic products",
+  "src": "Cardiac 17; EACTS/EACTAIC 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What is the place of PCC, viscoelastic testing, rFVIIa and prophylactic products in cardiac surgical bleeding?",
+  "a": "- **PCC** over FFP for VKA reversal (IIa A) and factor deficiency (IIa B); consensus **25 U/kg**\n- **Viscoelastic algorithm** recommended (**I A**)\n- **rFVIIa:** refractory non-surgical bleeding only (IIb B); <20 µg/kg used\n- Prophylactic FFP, fibrinogen, DDAVP, rFVIIa: **not recommended (III)**",
+  "sec": "Massive haemorrhage and haemostatic products",
+  "src": "Cardiac 17; EACTS/EACTAIC 2024",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does NICE NG39 recommend for major trauma haemorrhage?",
+  "a": "- **Tranexamic acid** IV ASAP, not more than **3 h** after injury\n- Major haemorrhage protocol on physiology\n- Plasma:red cells **1:1**; fixed ratio then lab-guided\n- Restrictive volume until bleeding controlled\n- **PCC at once for VKA**, not plasma",
+  "sec": "Massive haemorrhage and haemostatic products",
+  "src": "Thoracic 15; NICE NG39",
+  "tag": "guideline"
+ },
+ {
+  "q": "How does heparin-induced thrombocytopenia present and how is it managed?",
+  "a": "- Incidence **2–3%**\n- Platelets fall **>50%**, usually **days 5–10**\n- Stop heparin; **no platelets**",
+  "sec": "Massive haemorrhage and haemostatic products",
+  "src": "Cardiac 17; TSRA",
+  "tag": "complication"
+ },
+ {
+  "q": "How is tension pneumothorax in trauma managed according to TSRA, NICE NG39 and the TSRA Primer?",
+  "a": "- TSRA: **chest drain at once**; needle only if no drain to hand\n- NICE NG39: decompress only with haemodynamic instability or severe respiratory compromise; **open (finger) thoracostomy** over needle if skilled, then drain\n- Ward (Primer): **14 or 16 G** needle, 2nd space, MCL, then drain",
+  "sec": "Tension pneumothorax and chest trauma",
+  "src": "Thoracic 15; TSRA ch. 114, 115; NICE NG39; Cardiac 13 (TSRA Primer)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the thresholds for taking a haemothorax to theatre?",
+  "a": "Sources differ:\n- TSRA ch. 115: **>1,500 ml** at once; **>250 ml/h for 2–4 h**; >1,500 ml in 24 h\n- TSRA ch. 114/summary tab: >1,500 ml on insertion; **>200 ml/h for 2–4 h**\n- Drain size **28–32F**, 5th space (FRCS Atlas draft, not checked)",
+  "sec": "Tension pneumothorax and chest trauma",
+  "src": "Thoracic 15; TSRA ch. 114, 115; drain size FRCS Atlas draft, not checked",
+  "tag": "number"
+ },
+ {
+  "q": "When should a retained haemothorax be evacuated?",
+  "a": "- VATS **within 72 hours** (TSRA ch. 115); **3–7 days** (summary tab)\n- Empyema in up to **25%**",
+  "sec": "Tension pneumothorax and chest trauma",
+  "src": "Thoracic 15; TSRA ch. 115",
+  "tag": "number"
+ },
+ {
+  "q": "What are the indications for resuscitative thoracotomy and the key steps once open?",
+  "a": "- Blunt with CPR **<10 min**; penetrating chest **<15 min**; penetrating neck/limb **<5 min**; or signs of life with systolic **<60 mmHg**\n- Adrenaline 1 mg every 3–5 min; internal defibrillation **30 J**; aortic cross-clamp about **30 min**\n- Blunt arrest survival **<1–2%** without signs of life (FRCS Atlas draft, not checked)",
+  "sec": "Tension pneumothorax and chest trauma",
+  "src": "Thoracic 15; TSRA ch. 114; survival FRCS Atlas draft, not checked",
+  "tag": "decision"
+ },
+ {
+  "q": "Where do tracheobronchial injuries usually occur?",
+  "a": "Most within **2.5 cm of the carina**; blunt tears above the thoracic inlet or within **2 cm** of the carina.",
+  "sec": "Tension pneumothorax and chest trauma",
+  "src": "Thoracic; Thoracic 15",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What are the drugs and doses for rapid sequence induction?",
+  "a": "- Pre-oxygenate **100% for 3–5 min**\n- **Etomidate 0.3 mg/kg** (about 20 mg at 70 kg; less in shock)\n- **Suxamethonium 1 mg/kg** (about 70 mg at 70 kg), onset 30–60 s, lasts 6–10 min\n- Or **rocuronium 1.0 mg/kg** (up to 1.2; 0.6 is the routine dose). **Not vecuronium**: slow, and its dose is only 0.08–0.1 mg/kg\n- Severe HF/shock/RV failure: noradrenaline ready; in RV failure prefer high-flow O2 or NIV",
+  "sec": "Airway emergencies",
+  "src": "Cardiac 13 (TSRA Primer); Cardiac 16",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you manage a tracheo-innominate fistula?",
+  "a": "Sentinel bleed = TIF until proved otherwise.\n- **Cuff:** overinflate\n- **Finger:** through stoma pressing artery against sternum\n- **Tube:** intubate from above\n- **Theatre**",
+  "sec": "Airway emergencies",
+  "src": "Thoracic 12; Cardiac 13; Thoracic",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you do if a tracheostomy comes out early, or you cannot intubate an unresponsive patient?",
+  "a": "- Trache out **under 14 days** or unstable: **reintubate orally**; do not push blindly into a fresh tract\n- Cannot intubate, unresponsive: oral airway and bag-mask until help arrives",
+  "sec": "Airway emergencies",
+  "src": "Cardiac 13; TSRA Primer",
+  "tag": "decision"
+ },
+ {
+  "q": "How is massive haemoptysis defined and managed, and what is its source?",
+  "a": "- About **150 ml in 24 h** or **>100 ml/h**\n- Bleeding side down; large single-lumen tube; isolate with blocker or DLT; rigid bronchoscopy; **bronchial artery embolisation first**\n- Source: bronchial **90%**, PA **5%**\n- Emergency surgery mortality ~**34%** vs **4%** planned",
+  "sec": "Airway emergencies",
+  "src": "Thoracic 17; TSRA ch. 22",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage an anterior mediastinal mass airway, stridor, and glottic oedema after tracheal resection?",
+  "a": "- **Mediastinal mass:** keep spontaneous ventilation, no relaxants, rigid bronchoscopy and bypass ready\n- **Stridor:** CT, then flexible and rigid bronchoscopy with trache set open; steroids, nebulised adrenaline, heliox buy time\n- **Glottic oedema:** small uncuffed tube, steroids, fluid restriction; trache **two rings below** anastomosis if fails",
+  "sec": "Airway emergencies",
+  "src": "Thoracic; Thoracic 12",
+  "tag": "decision"
+ },
+ {
+  "q": "What do you do for an air leak with lung non-expansion after thoracic surgery?",
+  "a": "Check the system, then **bronchoscopy** for bronchial injury; no blind repeated instrumentation.",
+  "sec": "Airway emergencies",
+  "src": "Thoracic 7",
+  "tag": "decision"
+ },
+ {
+  "q": "How do you manage a pulmonary artery bleed at VATS?",
+  "a": "- **Do not clamp blindly**\n- Compress with sponge stick or lung for several minutes\n- Tell team, get blood and clamps\n- Proximal control (open pericardium if needed)\n- **5-0 polypropylene**\n- Convert without delay",
+  "sec": "Bleeding after thoracic surgery",
+  "src": "Thoracic 9",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the incidence, timing and outcome of bronchovascular fistula after sleeve resection?",
+  "a": "- About **2%** after sleeve\n- Mean **4 weeks** (80% within 8)\n- Sentinel bleed\n- Mortality near **100%**; about **10%** reach surgery (completion pneumonectomy)",
+  "sec": "Bleeding after thoracic surgery",
+  "src": "Thoracic 17; Wallwork and Belcher 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you manage neck haematoma after retrosternal goitre surgery, and what is the heparin–epidural rule?",
+  "a": "- Haematoma ~**4.2%**, mostly within **8 h** (StatPearls; Open Atlas: within 24 h)\n- Re-explore for drain **>~100 ml/h** or expanding haematoma; trache or cricothyroidotomy may be needed\n- **Epidural insertion or removal (UK)**: prophylactic LMWH **12 h**, treatment-dose LMWH **24 h**, unfractionated heparin **4 h** or normal APTT ratio; next LMWH at least 4 h after",
+  "sec": "Bleeding after thoracic surgery",
+  "src": "Thoracic 19; StatPearls; Thoracic 16; ERAS/ESTS 2019",
+  "tag": "complication"
+ },
+ {
+  "q": "What biphasic energies are used for cardioversion and defibrillation?",
+  "a": "**RCUK 2025:**\n- VF/pulseless VT: first shock **at least 150 J**\n- AF: synchronised, **maximum output**\n- Flutter/SVT: synchronised **70–120 J**\n- VT with pulse: synchronised **120–150 J**\n- Internal paddles: **10–20 J** (Primer)\n\nThe US Primer prints lower: AF 120–200, flutter 50–100, VT with pulse 100.",
+  "sec": "Peri-arrest rhythms, cardioversion and pacing",
+  "src": "Cardiac 13; West; Boyd",
+  "tag": "number"
+ },
+ {
+  "q": "How do you treat AVNRT and pre-excited AF?",
+  "a": "- **AVNRT:** vagal manoeuvres, **adenosine 6 mg, then 12 mg, then 18 mg** (RCUK)\n- **Pre-excited AF:** procainamide; **avoid adenosine, verapamil, beta-blockers**",
+  "sec": "Peri-arrest rhythms, cardioversion and pacing",
+  "src": "Cardiac 13; Boyd",
+  "tag": "drug"
+ },
+ {
+  "q": "How do you troubleshoot epicardial pacing failure and what are the target thresholds?",
+  "a": "- Check connections, wires, output, battery; then transcutaneous or transvenous\n- Capture ideally **<0.7 V**\n- Sensing **0.4–10 mV atrial**, **0.8–20 mV ventricular**\n- Torsades case (Bradshaw 2026): hypomagnesaemia after diuresis; magnesium stopped it",
+  "sec": "Peri-arrest rhythms, cardioversion and pacing",
+  "src": "Cardiac 10; Cardiac 13 (Kramer); Cardiac 17; Bradshaw 2026",
+  "tag": "technique"
+ },
+ {
+  "q": "What do the RCUK/ERC 2025 guidelines add for arrest after cardiac surgery?",
+  "a": "- Up to **3 consecutive shocks** for initial VF/pVT\n- Pause epicardial pacing to look for VF, then pace at maximum output for asystole/extreme bradycardia\n- Resternotomy **within 5 min**, up to **10 days** after surgery\n- Adrenaline **50–100 µg IV** after cardiac surgery\n- ECPR for prolonged resuscitation or minimally invasive cases",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK/ERC 2025 web pages via paraphrasing fetch; ERC chapter not opened",
+  "tag": "guideline"
+ },
+ {
+  "q": "What do RCUK 2025 adult ALS guidelines add on CPR targets and defibrillation?",
+  "a": "\"No major changes\" from 2021; standard ACLS (adrenaline 1 mg q3–5 min after 3rd shock; amiodarone 300 mg after 3, 150 mg after 5) still correct. Additions:\n- Arterial line: start with **50–100 µg** increments\n- Diastolic **≥30 mmHg**, ETCO2 **≥3.3 kPa** during CPR\n- Start compressions if systolic **<50 mmHg**\n- Consider AP pads after 3 failed shocks\n- Dual sequential defibrillation, calcium, bicarbonate, steroids not routine",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "RCUK 2025 ALS web page via paraphrasing fetch; verify before use",
+  "tag": "guideline"
+ }
 ]

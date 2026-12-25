@@ -183,7 +183,7 @@
  },
  {
   "q": "What malignancy risks go with Lung-RADS 1.1 categories, and the ACCP pretest bands for 8-30 mm nodules?",
-  "a": "Lung-RADS 1.1:\n- 3: **1-3%**; 4A: **5-15%**; 4B/4X: **>15%**\nACCP SPN 8-30 mm:\n- Pretest **<5%** CT; **5-65%** PET; **>65%** stage and resect",
+  "a": "Lung-RADS 1.1:\n- 3: **1-2%**; 4A: **5-15%**; 4B/4X: **>15%**\nACCP SPN 8-30 mm:\n- Pretest **<5%** CT; **5-65%** PET; **>65%** stage and resect",
   "sec": "Nodules: size, growth and risk models",
   "src": "Thoracic 19",
   "tag": "number"
@@ -344,7 +344,7 @@
  },
  {
   "q": "What radiation dose figures should a cardiothoracic surgeon know?",
-  "a": "- Deterministic effects from **0.1 Gy**\n- **100 mSv** adds about **1%** lifetime cancer death at 40\n- Coronary CTA **9-21 mSv**; fenestrated repair up to **180 mSv**\n- MRI or ultrasound for small aneurysms and the young",
+  "a": "- Deterministic effects from **0.1 Gy**\n- **100 mSv** adds about **1%** lifetime cancer death at 40\n- Coronary CTA **1-5 mSv** with prospective gating (9-21 on older 64-slice scanners); fenestrated repair up to **180 mSv**\n- MRI or ultrasound for small aneurysms and the young",
   "sec": "V/Q, ppo and radiation and contrast",
   "src": "Cardiac 6; Cardiac 9; EACTS/STS 2024",
   "tag": "number"

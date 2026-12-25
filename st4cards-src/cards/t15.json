@@ -1,7 +1,7 @@
 [
  {
   "q": "List the immediately life-threatening chest injuries and the first action for each.",
-  "a": "- **Obstructed airway**: bronchoscopic intubation past injury; surgical airway\n- **Tension**: chest drain at once (needle only if no drain to hand)\n- **Massive haemothorax**: drain; theatre by volumes\n- **Open wound**: cover, drain via separate site\n- **Flail**: analgesia, physio, careful fluids\n- **Tamponade**: theatre or resuscitative thoracotomy, **not pericardiocentesis**",
+  "a": "- **Obstructed airway**: bronchoscopic intubation past injury; surgical airway\n- **Tension**: **decompress at once by the fastest means** (needle or finger thoracostomy), then chest drain\n- **Massive haemothorax**: drain; theatre by volumes\n- **Open wound**: cover, drain via separate site\n- **Flail**: analgesia, physio, careful fluids\n- **Tamponade**: theatre or resuscitative thoracotomy, **not pericardiocentesis**",
   "sec": "Immediately life-threatening injuries",
   "src": "TSRA ch. 114, 115",
   "tag": "decision"
@@ -617,7 +617,7 @@
  },
  {
   "q": "What is the evidence for CPAP, HFOV and independent lung ventilation in contusion?",
-  "a": "- **Mask CPAP** (Tanaka, 59): atelectasis **47% vs 95%**, pneumonia **27% vs 70%**\n- Gunduz RCT: CPAP + PCA vs intubation – survival and infection 'significantly lower' in CPAP (as printed)\n- **HFOV** (Funk): started at peak >30 cm, FiO2 >60%; better P/F\n- **ILV** (Hurst, 8): PaO2 72 → 153, shunt 28% → 12.6%; 7 of 8 survived",
+  "a": "- **Mask CPAP** (Tanaka, 59): atelectasis **47% vs 95%**, pneumonia **27% vs 70%**\n- Gunduz RCT: CPAP + PCA vs intubation – **better survival and fewer infections** with CPAP\n- **HFOV** (Funk): started at peak >30 cm, FiO2 >60%; better P/F\n- **ILV** (Hurst, 8): PaO2 72 → 153, shunt 28% → 12.6%; 7 of 8 survived",
   "sec": "Pulmonary contusion and flail chest: EAST practice management guideline (2012)",
   "src": "EAST 2012 (Simon et al.), full text",
   "tag": "trial"
@@ -645,7 +645,7 @@
  },
  {
   "q": "Describe the AAST heart injury scale grades for penetrating injury.",
-  "a": "- **1**: pericardial wound, no cardiac injury\n- **2**: tangential to but not through endocardium, **no tamponade**\n- **3**: same **with tamponade**\n- **4**: **RV, RA or LA rupture**; proximal coronary occlusion\n- **5**: **LV rupture**; stellate <50% tissue loss of RV/atrium\n- **6**: **>50% tissue loss** of a chamber\n- Advance one grade for multiple wounds/chambers",
+  "a": "- **1**: pericardial wound, no cardiac injury\n- **2**: tangential to but not through endocardium, **no tamponade**\n- **3**: same **with tamponade**\n- **4**: **RV, RA or LA perforation**\n- **5**: **LV perforation**; **proximal coronary occlusion**; stellate <50% tissue loss of RV/atrium\n- **6**: **>50% tissue loss** of a chamber\n- Advance one grade for multiple wounds/chambers",
   "sec": "AAST heart injury scale and retained foreign bodies",
   "src": "TSRA ch. 114, Table 114-1",
   "tag": "classification"

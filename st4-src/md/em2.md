@@ -83,7 +83,7 @@ Sources for this block: UK Defence CGO needle thoracocentesis and thoracostomy p
 
 !fig haemothorax | Theatre thresholds for traumatic haemothorax (Thoracic 15; TSRA ch. 115)
 
-**Then:** Unstable and not responding: damage control surgery (Thoracic 15; NICE NG39 1.5.37). Incision by injury: left thoracotomy for lung, hilum, descending aorta; sternotomy for heart and great vessels; clamshell for both sides (Thoracic 15; TSRA ch. 115). Retained haemothorax: VATS within 72 hours (level II) in preference to another drain (level I); empyema follows in up to 25% (Thoracic 15; TSRA ch. 115). Other timings: 3 to 7 days (Thoracic); 3 to 5 days, over 300 to 500 mL clot (FRCS Atlas draft, not checked).
+**Then:** Unstable and not responding: damage control surgery (Thoracic 15; NICE NG39 1.5.37). Incision by injury: left thoracotomy for lung, hilum, descending aorta; sternotomy for heart and great vessels; clamshell for both sides (Thoracic 15; TSRA ch. 115). Retained haemothorax: early VATS in preference to another drain (EAST level 1), in the first 3 to 7 days (EAST level 2; TSRA says within 72 hours); empyema follows in up to 25% (Thoracic 15; TSRA ch. 115). Other timings: 3 to 7 days (Thoracic); 3 to 5 days, over 300 to 500 mL clot (FRCS Atlas draft, not checked).
 
 **Pitfalls and viva points:**
 - Physiology overrides the numbers; a blocked drain with low output does not exclude massive retained bleeding (Thoracic 15; Thoracic 7).
@@ -260,7 +260,7 @@ Sources for this block: Safdie FM, Villa Sanchez M, Sarkaria IS. Prevention and 
 - The drain under-reads: haematoma exceeded drained volume in 46% (Hasumi 2024).
 - No guideline threshold for re-exploration after lung resection was found; both figures are single-centre.
 - Bronchovascular fistula: about 2% after sleeve, mean 4 weeks, sentinel bleed, mortality near 100% (Thoracic 17; Wallwork and Belcher 2021).
-- No epidural insertion or removal within 12 hours of heparin (Thoracic 16; ERAS/ESTS 2019).
+- Epidural insertion or removal (UK): wait 12 h after prophylactic LMWH, 24 h after treatment-dose LMWH, 4 h (or a normal APTT ratio) after unfractionated heparin; next LMWH at least 4 h later. ERAS/ESTS 2019 gives one 12 h rule (Thoracic 16).
 
 !fig em2_postop_timeline | When emergencies present after lung resection, from the day ranges in the notes. Drawn for these notes (Thoracic 17; Thoracic 10; TSRA ch. 13)
 

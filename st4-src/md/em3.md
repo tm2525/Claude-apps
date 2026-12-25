@@ -486,8 +486,8 @@ Escalating drug doses should be taken as an indication for support; no score cut
 |---|---|---|
 | Pulseless VF or VT | Card 1 | (Cardiac 17; STS 2017) |
 | VT with a pulse, unstable | Synchronised shock, 100 J biphasic; then amiodarone | (Cardiac 13; TSRA Primer) |
-| AF, unstable | Synchronised cardioversion 120 to 200 J | (Cardiac 13; TSRA Primer) |
-| AF, stable new onset | Amiodarone 150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h | (Cardiac 13; TSRA Primer, US dosing) |
+| AF, unstable | Synchronised cardioversion at maximum output (RCUK 2025; US Primer 120 to 200 J) | (Cardiac 13; TSRA Primer) |
+| AF, stable new onset | UK (RCUK): amiodarone 300 mg over 10 to 60 min, then 900 mg over 24 h. US: 150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h | (Cardiac 13; TSRA Primer, US dosing) |
 | Any | Oxygen, volume, potassium (keep at 4.0) and magnesium, 12-lead ECG | (Cardiac 13; TSRA Primer) |
 | Mobitz II or complete block | Pace: DDD through the epicardial wires | (Cardiac 13; TSRA Primer) |
 | Bradycardia, no wires or no capture | Transcutaneous pacing; temporary transvenous wire | (Gillham and Barr, BJA Educ 2023) |

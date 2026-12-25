@@ -80,7 +80,7 @@ All are class I indications for emergency surgery with grafting. Before theatre:
 | Site | Anterior or lateral wall; LAD 42%, circumflex 40%, right 18% | Anterior-apical with LAD occlusion (two thirds); inferobasal with right coronary occlusion (one third) | Posteromedial in 75% (single supply from the posterior descending artery); anterolateral 25% (dual supply) |
 | Presentation | Tamponade, electromechanical dissociation; or subacute pericarditic pain with persistent ST elevation | Shock, harsh pansystolic murmur at the left sternal edge | Pulmonary oedema, shock; murmur may be soft |
 | Diagnosis | Echo: tamponade | Echo; shunt ratio over 2; oxygen step-up over 9% from right atrium to pulmonary artery | Echo: flail leaflet; large V wave. Regurgitation is underestimated under anaesthesia |
-| Without surgery | 63% dead at 90 days | 24% dead at 24 hours, 46% at 1 month, 80% at 2 months | 70 to 80% hospital mortality |
+| Without surgery | 63% dead at 90 days | about 25% dead at 24 hours, 50% at 1 week, 80% at 1 month | 70 to 80% hospital mortality |
 | With surgery | Operative mortality 12 to 30% | 30-day mortality 41%; anterior 30%, inferior 73% | Operative mortality 27%; 5-year survival 79%; grafting improves 15-year survival (64 against 23%) |
 | Operation | Pledgeted mattress sutures in healthy muscle, or patch and glue | Left ventriculotomy through the infarct; patch closure after debridement, or infarct exclusion with a large patch sewn to healthy endocardium; graft first | Mitral replacement with chordal sparing; repair rarely |
 

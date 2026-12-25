@@ -239,7 +239,7 @@
  },
  {
   "q": "What are the Fontan eligibility criteria in TSRA ch. 107?",
-  "a": "- Adequately sized PAs\n- Mean PA pressure **under 15 mmHg**\n- PVR **under 4 WU/m²**\n- Competent systemic AV valve\n- Adequate systemic ventricular function\nCompletion Fontan at **24 to 48 months**",
+  "a": "- Adequately sized PAs\n- Mean PA pressure **under 15 mmHg**\n- PVR **under 4 WU·m²**\n- Competent systemic AV valve\n- Adequate systemic ventricular function\nCompletion Fontan at **24 to 48 months**",
   "sec": "Tricuspid atresia",
   "src": "TSRA ch. 107",
   "tag": "number"
@@ -323,7 +323,7 @@
  },
  {
   "q": "What proportion of cardiac output passes through a Glenn, and when is it done (Mussa)?",
-  "a": "- SVC flow ~**25 to 30%** of cardiac output\n- Usually at **4 to 5 months** when sats fall under 75%\n- Steps: redo CPB, interrupt previous pulmonary source, ligate azygos, transect SVC, SVC to RPA (patch often), check for left SVC\n- Lasts until ~3–4 years",
+  "a": "- SVC flow is about **half** of cardiac output in infancy, falling to **35%** by about 6 years (Mussa's slide says 25 to 30%)\n- Usually at **4 to 5 months** when sats fall under 75%\n- Steps: redo CPB, interrupt previous pulmonary source, ligate azygos, transect SVC, SVC to RPA (patch often), check for left SVC\n- Lasts until ~3–4 years",
   "sec": "TAPVD, cavopulmonary shunt and Fontan completion (Mussa 2024)",
   "src": "Mussa 2024",
   "tag": "number"

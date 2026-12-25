@@ -343,7 +343,7 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 ### Antifibrinolytics
 **Tranexamic acid (TXA)**
 - ATACAS (CABG, TXA vs placebo): re-exploration **1.4% vs 2.8%**; any blood product **37.9% vs 54.7%** (both P <0.001). Confirmed by meta-analyses.
-- Main side effect: seizures. ATACAS: 50 mg/kg vs 100 mg/kg, seizures 0.7% vs 0.6%; the higher dose reduced blood loss and red cell transfusion. A later large RCT: high vs low dose, red cell transfusion 21.6% vs 26.0%; seizures 1.0% vs 0.4% (P = 0.05).
+- Main side effect: seizures. ATACAS: 50 mg/kg vs 100 mg/kg, seizures 0.7% vs 0.6%; the higher dose reduced blood loss and red cell transfusion. A later large RCT: high vs low dose, red cell transfusion 21.8% vs 26.0%; seizures 1.0% vs 0.4% (P = 0.05).
 - Optimal dose and renal dose adjustment not defined.
 
 **Epsilon-aminocaproic acid (EACA)**: limited data; no consistent difference from TXA.

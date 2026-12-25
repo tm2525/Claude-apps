@@ -99,7 +99,7 @@ Patient risk factors: older age, male sex, previous arrhythmia, family history; 
 | Pre-existing AF on anticoagulation: interrupt and bridge by CHA2DS2-VASc; bridging with LMWH reasonable at high risk | AATS 6.2.1, 6.2.2 | I; IIa | C |
 | **Long-term OAC should be considered** in POAF after cardiac **and non-cardiac** surgery at raised thromboembolic risk, once acute bleeding risk has settled | ESC 2024 | IIa | B |
 
-The ESC 2024 recommendation replaces ESC 2020, which said long-term OAC "may be considered" (IIb B) and only after cardiac surgery. Evidence remains observational; randomised trials in cardiac (NCT04045665) and non-cardiac surgery (NCT03968393) are under way.
+The ESC 2024 recommendation replaces ESC 2020, which gave IIa after non-cardiac surgery but only IIb ("may be considered") after cardiac surgery. Evidence remains observational; randomised trials in cardiac (NCT04045665) and non-cardiac surgery (NCT03968393) are under way.
 
 ### Discharge and follow-up (AATS 2014)
 - Cardiology follow-up for complicated POAF, structural heart disease, MI or reduced EF (I C); well-controlled patients can stay with the surgical team (IIb C).

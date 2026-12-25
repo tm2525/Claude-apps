@@ -86,7 +86,7 @@
  {
   "fig": "d23_fluids_numbers",
   "slug": "c13",
-  "anchor": "Two-thirds of weight; two-thirds of that is intracellular",
+  "anchor": "two-thirds of that is intracellular",
   "caption": "Body water compartments, the hourly maintenance rule and electrolyte replacement rules of thumb. Drawn for these notes from the table in this section (TSRA Primer intern guide, McMullen and Deitz)"
  },
  {
@@ -100,7 +100,7 @@
   "anchor": "case series only, no trials; complications and bleeding are common"
  },
  {
-  "md": "### Multivessel disease and diabetes: CABG against PCI, the numbers\n\n| Trial or analysis | Population | Result (PCI v CABG) |\n|---|---|---|\n| SYNTAXES, 10 years | Multivessel disease | All-cause death similar overall; higher with PCI if SYNTAX 33 or more (HR 1.41; 1.05 to 1.89) |\n| Analysis as quoted (study not named) | Complex multivessel disease with diabetes | 5-year mortality 15.7% v 10.7% (HR 1.44; 1.20 to 1.77) |\n| FREEDOM, median 3.8 years | 1,900 diabetics, multivessel disease, no left main, first-generation DES | All-cause mortality 24.3% v 18.3% (P = .01) |\n| FREEDOM extended, 8 years | 25 centres, 49.6% of patients followed | 23.7% v 18.7% (HR 1.32; 0.97 to 1.79; P = .076) |\n| FREEDOM by age | Split at the median age, 63.3 years | 63.3 or under: 20.7% v 10.2%; over 63.3: 26.3% v 27.6% (interaction P = .01) |\n| 2024 recommendation | Multivessel disease and diabetes | CABG over medical therapy and over PCI (I A); PCI over medical therapy at very high surgical risk (IIa B) |\n\nSource: summarised from the 2024 ESC chronic coronary syndromes guideline, section 4.4.5 and Recommendation Table 23, as given in this tab.",
+  "md": "### Multivessel disease and diabetes: CABG against PCI, the numbers\n\n| Trial or analysis | Population | Result (PCI v CABG) |\n|---|---|---|\n| SYNTAXES, 10 years | Multivessel disease | All-cause death similar overall; higher with PCI if SYNTAX 33 or more (HR 1.41; 1.05 to 1.89) |\n| Analysis as quoted (study not named) | Complex multivessel disease with diabetes | 5-year mortality 15.7% v 10.7% (HR 1.44; 1.20 to 1.77) |\n| FREEDOM and Follow-On, whole cohort | 1,900 diabetics, multivessel disease, no left main, first-generation DES | All-cause mortality 24.3% v 18.3% (HR 1.36, P = .01); at 5 years 16.3% v 10.9% |\n| FREEDOM extended, 8 years | 25 centres, 49.6% of patients followed | 23.7% v 18.7% (HR 1.32; 0.97 to 1.79; P = .076) |\n| FREEDOM by age | Split at the median age, 63.3 years | 63.3 or under: 20.7% v 10.2%; over 63.3: 26.3% v 27.6% (interaction P = .01) |\n| 2024 recommendation | Multivessel disease and diabetes | CABG over medical therapy and over PCI (I A); PCI over medical therapy at very high surgical risk (IIa B) |\n\nSource: summarised from the 2024 ESC chronic coronary syndromes guideline, section 4.4.5 and Recommendation Table 23, as given in this tab.",
   "slug": "c5",
   "anchor": "FREEDOM extended follow-up: only 25 centres"
  },

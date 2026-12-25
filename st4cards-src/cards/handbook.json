@@ -78,7 +78,7 @@
  },
  {
   "q": "What TEVAR proximal landing zone length is quoted, and is there a conflict?",
-  "a": "- Master reference 'correction': **25 mm**, not 20 mm\n- **Not confirmed**: sources the author found give **20 mm**\n- The thresholds tab states both",
+  "a": "- Master reference 'correction': **25 mm**, not 20 mm\n- **Confirmed**: EACTS/STS 2024 gives **at least 25 mm** (IIa C)\n- **20 mm** is the older and device-label figure",
   "sec": "Master reference PDF: cross-check",
   "src": "Master reference PDF cross-check, 17 Nov 2026",
   "tag": "number"

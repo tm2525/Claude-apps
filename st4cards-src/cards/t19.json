@@ -120,7 +120,7 @@
  },
  {
   "q": "Give the Lung-RADS 1.1 categories with follow-up and malignancy risk.",
-  "a": "- **1–2**: annual LDCT, <1%\n- **3** (new solid 4 to <6 mm): LDCT at 6 months, **1–3%**\n- **4A** (new solid 6 to <8 mm): LDCT at 3 months or PET-CT if ≥8 mm, **5–15%**\n- **4B** (new solid ≥8 mm): CT and/or PET-CT, **>15%**\n- **4X**: cat 3 or 4 with suspicious features, as 4B",
+  "a": "- **1–2**: annual LDCT, <1%\n- **3** (new solid 4 to <6 mm): LDCT at 6 months, **1–2%**\n- **4A** (new solid 6 to <8 mm): LDCT at 3 months or PET-CT if ≥8 mm, **5–15%**\n- **4B** (new solid ≥8 mm): CT and/or PET-CT, **>15%**\n- **4X**: cat 3 or 4 with suspicious features, as 4B",
   "sec": "Benign tumours of the lung and the solitary pulmonary nodule (TSRA ch. 18)",
   "src": "TSRA Review 3rd ed. ch. 18 (Jamal, Sarkeshik, Cooke), read in full",
   "tag": "classification"

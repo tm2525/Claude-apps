@@ -106,7 +106,7 @@
  },
  {
   "q": "How is a combined arterial and bronchial (double) sleeve performed?",
-  "a": "- Clamp artery after **3,000-5,000 units heparin** (from memory; see PA reconstruction card)\n- Tangential resection with patch, sleeve end-to-end, or conduit\n- **Bronchial anastomosis first**\n- Flap between the two suture lines prevents **bronchovascular fistula**",
+  "a": "- Clamp artery after about **25 units/kg heparin** (1,500 to 2,000 units), not reversed\n- Tangential resection with patch, sleeve end-to-end, or conduit\n- **Bronchial anastomosis first**\n- Flap between the two suture lines prevents **bronchovascular fistula**",
   "sec": "Sleeve resection",
   "src": "Thoracic 9 (from memory; partly checked vs TSRA ch. 12)",
   "tag": "technique"
@@ -337,7 +337,7 @@
  },
  {
   "q": "Define R0, R(un), R1 and R2 under the IASLC proposal.",
-  "a": "- **R0**: clear margins, systematic or lobe-specific nodal dissection, **highest mediastinal node removed negative**\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, **CIS at bronchial margin**, or **positive pleural lavage**\n- **R1**: microscopic residual (positive margin, extracapsular extension at margin of resected node, malignant effusion)\n- **R2**: macroscopic residual",
+  "a": "- **R0**: clear margins, systematic or lobe-specific nodal dissection, **highest mediastinal node removed negative**\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, CIS at bronchial margin, or positive lavage (**TNM 9 now calls these R1(is) and R1(cy+)**)\n- **R1**: microscopic residual (positive margin, extracapsular extension at margin of resected node, malignant effusion)\n- **R2**: macroscopic residual",
   "sec": "Resection margin: the R classification and the positive bronchial margin",
   "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
   "tag": "classification"

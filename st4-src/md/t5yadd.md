@@ -159,7 +159,7 @@ The course reproduces the NEJM 2016 abstract (slide 139). Figures read from it, 
 | Outcome over 3 years | Thymectomy plus prednisone | Prednisone alone | P |
 |---|---|---|---|
 | Time-weighted Quantitative MG score | 6.15 | 8.99 | under 0.001 |
-| Alternate-day prednisone requirement | 32 mg | 54 mg | under 0.001 |
+| Alternate-day prednisone requirement (corrected 25 December 2026 to the published paper; a later talk gave 32 and 54 mg) | 44 mg | 60 mg | under 0.001 |
 | Needed azathioprine | 17% | 48% | under 0.001 |
 | Admitted with exacerbation | 9% | 37% | under 0.001 |
 | Treatment-associated complications | No difference | | 0.73 |
@@ -236,7 +236,7 @@ Added 29 November 2026 from the ST4 course slides 166 to 171 (case 16), read in 
 | Lambert–Eaton syndrome | 3–5% | 3% | About 1–3%; 3.8% in a UK prospective series of 264 |
 | Any paraneoplastic syndrome | | about 15% (slide 171) | Neurological syndromes in 3–5%; any neurological syndrome in 9.4% of the UK series; no overall figure given |
 | Encephalomyelitis, anti-Hu (ANNA-1) | Slide 169 | | 75% of patients with paraneoplastic encephalomyelitis have small-cell cancer; anti-Hu also with sensory neuronopathy and cerebellar degeneration |
-| Cerebellar degeneration | Slide 169 | | Anti-Hu and anti-Yo |
+| Cerebellar degeneration | Slide 169 | | Anti-Hu; anti-Yo points to ovarian or breast cancer rather than small-cell |
 
 Soomro also: limbic encephalitis (anti-Hu, anti-Ma2, anti-CRMP5); opsoclonus-myoclonus (anti-Ri); Lambert–Eaton is from antibodies to P/Q-type voltage-gated calcium channels and improves with 3,4-diaminopyridine and with treatment of the cancer. Neurological syndromes often come before the cancer is found, and can occur in limited-stage disease. SIADH: treat the tumour; fluid restriction to 1 L a day or less if mild, 3% saline if severe; correct sodium by no more than 10–12 mmol/L in 24 hours. Ectopic Cushing syndrome in small-cell disease carries a poorer prognosis (advanced stage, infection, venous thrombosis); lowering cortisol before definitive treatment is reported to reduce morbidity and mortality.
 

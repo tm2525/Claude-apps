@@ -117,7 +117,7 @@ Table from Neumann 2021, Table 1. Sainathan 2020 gives the same gradient in shor
 | 1 | under 0.5 | 0% |
 | 2 | 0.5 to 0.99 | 10% |
 | 3 | 1.0 to 1.49 | 44% |
-| 4 | 1.5 or more | 50% |
+| 4 | 1.5 or more | 100% in the original series (5 of 5); 50% as quoted by Sainathan 2020 |
 
 - A cardiothoracic ratio above 0.65 predicts a poor outcome in symptomatic neonates (Sainathan). (The TSRA chapter uses 0.80 as one threshold for neonatal intervention.)
 

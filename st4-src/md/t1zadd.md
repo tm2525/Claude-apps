@@ -219,7 +219,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 6
 ### NELSON (Netherlands and Belgium)
 - First large RCT of LDCT vs no screening. CT at years 0, 1, 3 and 5.5.
 - Powered for high-risk men to detect at least 25% lung cancer mortality reduction at 10 years. 13,195 men (84%).
-- At 10 years: 24% reduction in lung cancer mortality in men; 39 to 61% in women.
+- At 10 years: 24% reduction in lung cancer mortality in men; 33% in women (few women, so the interval crosses 1; earlier time points gave 39 to 61%).
 - Screened arm: 59% stage I vs 9% stage IV; the reverse in the unscreened arm.
 - Benefit despite younger smokers with fewer pack-years.
 - No difference in all-cause mortality.
@@ -235,7 +235,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 6
 - ACS, ACCP, ASCO, American Lung Association and AATS have similar guidance.
 - AATS: extend screening to age 55 to 79, and start at 50 for the highest-risk people.
 - USPSTF grade B: screening covered under the Affordable Care Act for age 55 to 80 with high-risk factors; stop after more than 15 years' abstinence or with conditions that severely limit life expectancy. Because of the grade B, private insurers must offer LDCT screening at no cost.
-- At the time of writing, USPSTF proposed widening eligibility to age 50 to 80 and 20 pack-years, to increase benefit and eligibility and reduce disparities (women and Black/African American people are often lighter smokers).
+- USPSTF widened eligibility in 2021 to age 50 to 80 and 20 pack-years (a proposal when the book was written), to increase benefit and eligibility and reduce disparities (women and Black/African American people are often lighter smokers).
 
 ### Disparities
 - Black/African American patients have higher lung cancer mortality, appear at higher risk for any amount of tobacco exposure, are screened less, and have more positive findings when screened. Once detected on screening, the mortality difference narrows.
@@ -517,7 +517,7 @@ Added 20 November 2026 from "From lung nodule to resection", course teaching sli
 | CheckMate 816 (2022/2025) | Neoadjuvant nivolumab + chemo ×3: pCR 24% vs 2.2%; 5-year OS 65% vs 55% (HR 0.72) | Neoadjuvant chemoimmunotherapy, resectable IB to IIIA |
 | ADAURA (2020/2023) | Osimertinib 3 years adjuvant, EGFR-mutated IB to IIIA: 5-year OS 88% vs 78% (HR 0.49, p<0.001) | Standard for resected EGFR-mutated NSCLC |
 | LACE meta-analysis (2008) | Adjuvant cisplatin-based chemo: 5.4% OS benefit at 5 years | Standard adjuvant chemo, stage II to IIIA |
-| MEDIASTrial (2023) | Confirmatory mediastinoscopy after negative EBUS adds 1.03% detection; 6.3% morbidity | Routine confirmatory mediastinoscopy not recommended |
+| MEDIASTrial (2023) | After negative EBUS, mediastinoscopy found N2/N3 in 8.0%, but unforeseen N2 differed by only 1.03% (non-inferior without it); 6.3% morbidity | Routine confirmatory mediastinoscopy not recommended |
 | PACIFIC (2017/2020) | Durvalumab after CRT, stage III: OS HR 0.71 | Standard for unresectable stage III |
 | STARS/ROSEL (2015) | SABR vs surgery, stage I: comparable OS and RFS | SABR alternative for operable stage I |
 | ALINA (2023) | Alectinib 2 years adjuvant, ALK-rearranged IB to IIIA: DFS HR 0.24 | Standard adjuvant for ALK-rearranged |
@@ -570,7 +570,7 @@ Rationale given: rapid anatomical change, post-obstructive pneumonia, changed pl
 | Mayo Clinic | Solid nodule | Age, smoker, cancer history, diameter, spiculation, upper lobe | – | <5% low; 5 to 65% intermediate; >65% high, resect |
 
 - Brock: P(malignancy) = e^logit / (1 + e^logit).
-- Mayo logit = −6.8238 + 0.0391(age) + 0.7917(smoker) + 1.3388(cancer history) + 0.1274(diameter) + 1.0407(spiculation) + 0.7838(upper lobe).
+- Mayo logit = −6.8272 + 0.0391(age) + 0.7917(smoker) + 1.3388(cancer history) + 0.1274(diameter) + 1.0407(spiculation) + 0.7838(upper lobe).
 - Herder PET grades: none (same as background); faint (≤ mediastinal blood pool); moderate (> blood pool); intense (markedly > blood pool).
 - Sequence: CT, Brock; if >10%, PET-CT; then Herder; >70% surgery, 10 to 70% biopsy.
 
@@ -634,7 +634,7 @@ Speaker notes (attributed to NICE and ESTS):
 | EBUS-TBNA (first-line staging) | Tumour >3 cm, central, clinical N1 to N3, PET-positive nodes, restaging after neoadjuvant therapy. Stations 2R/L, 4R/L, 7, 10R/L, 11R/L. Accuracy 93.9%, specificity 99%, NPV 94.6% |
 | Navigational or robotic bronchoscopy | Peripheral lesions <2 cm without bronchus sign; lesions out of reach of conventional bronchoscopy; fiducials before SABR. Yield about 70 to 80% |
 | Mediastinoscopy (selective) | EBUS negative but PET/CT-positive mediastinum. Stations 5 and 6 need a Chamberlain procedure |
-| MEDIASTrial 2023 | Confirmatory mediastinoscopy after negative EBUS: 1.03% extra detection, 10-day delay, 6.3% morbidity, 0.6% mortality; routine use not recommended |
+| MEDIASTrial 2023 | After negative EBUS, mediastinoscopy found N2/N3 in 8.0%; unforeseen N2 differed by only 1.03% without it, 10-day delay, 6.3% morbidity, 0.6% mortality; routine use not recommended |
 | Frozen section | Bronchial margin (central, mandatory); sublobar margin (>2 cm or ≥ tumour diameter); unexpected node; undiagnosed nodule; N1 node to guide extent; visceral pleural involvement |
 
 ### Pathology and immunohistochemistry (slide 12)
@@ -994,7 +994,7 @@ Added 20 November 2026 from Tobin's own notes taken at the ST4 course NICE NG122
 | Study (as noted) | Finding |
 |---|---|
 | STARS and ROSEL pooled analysis (Lancet Oncology; Roth as noted) | 3-year survival 95% SABR vs 79% surgery |
-| BMJ, elderly, SABR vs sublobar | Long-term survival better with surgery |
+| BMJ 2016, elderly, SABR vs surgery | 2 cm or less, against sublobar resection: no significant difference. 5 cm or less: resection better |
 | JCO emulated trial | T1/T2 N0: SABR worse; 3-year mortality 30.3% SABR vs 21.6% surgery; over-80s OS difference 4% |
 | Revised STARS (Chang) | Single-arm SABR compared with VATS lobectomy |
 

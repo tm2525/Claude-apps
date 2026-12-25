@@ -78,7 +78,7 @@
  },
  {
   "q": "Pitfall: what should not delay emergency surgery in IE?",
-  "a": "No. Operate for new NYHA IV, pulmonary oedema or shock regardless of infection status or how long antibiotics have run, unless it would be futile. Team discussion must not delay emergency surgery. In an emergency, operate without coronary assessment (IIa C).",
+  "a": "Not infection status, antibiotic days, team meetings or coronary imaging. Operate for new NYHA IV, pulmonary oedema or shock regardless of infection status or how long antibiotics have run, unless it would be futile. Team discussion must not delay emergency surgery. In an emergency, operate without coronary assessment (IIa C).",
   "sec": "2. Heart failure",
   "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023 Rec Table 16",
   "tag": "decision"
@@ -225,7 +225,7 @@
  },
  {
   "q": "ESC 2023 Figure 11: which features favour urgent surgery after a haemorrhagic stroke, and which point to palliation?",
-  "a": "- Favourable: haemorrhage volume 18, or no prospect of meaningful recovery\n- Cardiogenic shock: emergency surgery (I)\n- Step 1 is always neurology or neurosurgery assessment plus Endocarditis Team discussion (I)",
+  "a": "- **Favourable**: haemorrhage volume **under 30 mL** or **NIHSS under 12**: urgent surgery (I). Otherwise reassess often and delay **4 weeks** if possible\n- **Palliation**: **GCS 4 or less**, **NIHSS over 18**, or no prospect of meaningful recovery\n- Cardiogenic shock: emergency surgery (I)\n- Step 1 is always neurology or neurosurgery assessment plus Endocarditis Team discussion (I)",
   "sec": "6. Neurological complications",
   "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
   "tag": "decision"
@@ -547,7 +547,7 @@
  },
  {
   "q": "What are the operative mortality, long-term survival and recurrence after IE surgery?",
-  "a": "- TSRA: operative mortality 3 to 20%, highest with extension beyond the valve and with PVE; 10-year survival 50 to 60%; recurrence about 10% (5 to 12%)\n- ESC 2023: recurrence 2 to 9%. Relapse is the same organism, usually 6 months\n- Survival after completed treatment: 85 to 90% at 1 year, 70 to 80% at 5 years",
+  "a": "- TSRA: operative mortality 3 to 20%, highest with extension beyond the valve and with PVE; 10-year survival 50 to 60%; recurrence about 10% (5 to 12%)\n- ESC 2023: recurrence 2 to 9%. Relapse is the same organism, usually **under 6 months**; reinfection is a new organism, usually **over 6 months**\n- Survival after completed treatment: 85 to 90% at 1 year, 70 to 80% at 5 years",
   "sec": "14. Risk scores and outcomes",
   "src": "fc3 key (st4-src md); TSRA ch. 67; Cardiac 8; ESC 2023",
   "tag": "number"
@@ -561,7 +561,7 @@
  },
  {
   "q": "A 12 mm mobile mitral vegetation, no embolism, valve working well: what does ESC 2023 recommend?",
-  "a": "No. ESC 2023: urgent surgery may be considered (IIb B) if surgical risk is low. It becomes Class I only after an embolus despite antibiotics (I B) or with another indication (I C). EASE does not justify operating on every vegetation >10 mm.",
+  "a": "Not a Class I indication. Urgent surgery may be considered (IIb B) if surgical risk is low. It becomes Class I only after an embolus despite antibiotics (I B) or with another indication (I C). EASE does not justify operating on every vegetation >10 mm.",
   "sec": "15. Viva pitfalls",
   "src": "fc3 key (st4-src md); Cardiac 8; ESC 2023",
   "tag": "viva"

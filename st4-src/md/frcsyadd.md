@@ -454,7 +454,7 @@ Added 21 November 2026 from NICE, *Tobacco: preventing uptake, promoting quittin
 | 1.14.20 to 1.14.21 | People who must abstain temporarily in hospital: encourage licensed nicotine products, with behavioural support |
 | 1.14.25 to 1.14.26 | Hospital pharmacies stock the recommended products; access at all times |
 
-**Which treatments work best (1.12.7 and 1.12.8)**: with behavioural support, **varenicline**, **combination short- plus long-acting NRT** and **nicotine e-cigarettes** are more likely to succeed; **bupropion**, short-acting NRT alone and long-acting NRT alone are less likely. Offer behavioural support whatever the choice (1.12.5). Do not offer varenicline or bupropion under 18 (1.12.4). E-cigarettes: explain they are not licensed medicines, long-term harms are unknown, they are likely far less harmful than smoking, and the aim is to stop tobacco completely (1.12.14). Cytisinicline was not in the sections read.
+**Which treatments work best (1.12.7 and 1.12.8)**: with behavioural support, **varenicline**, **cytisinicline**, **combination short- plus long-acting NRT** and **nicotine e-cigarettes** are more likely to succeed; **bupropion**, short-acting NRT alone and long-acting NRT alone are less likely. Offer behavioural support whatever the choice (1.12.5). Do not offer varenicline, cytisinicline or bupropion under 18, or cytisinicline at 66 and over (1.12.4). E-cigarettes: explain they are not licensed medicines, long-term harms are unknown, they are likely far less harmful than smoking, and the aim is to stop tobacco completely (1.12.14). Cytisinicline was not in the sections read.
 
 ## Statistics 3: survival analysis (Kaplan-Meier, log-rank, Cox and the hazard ratio)
 

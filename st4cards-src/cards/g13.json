@@ -15,7 +15,7 @@
  },
  {
   "q": "What are the three classes of paediatric VAD, with examples and typical use?",
-  "a": "- **Paracorporeal pulsatile**: Berlin Heart EXCOR; preferred beyond a few weeks; only FDA-approved BTT device for neonates/infants/small children; **3-60 kg**; LV, RV or BiVAD\n- **Paracorporeal continuous**: PediMag, CentriMag (centrifugal, no oxygenator); **1-2 weeks**; easy conversion to/from VA ECMO; bridge to decision\n- **Intracorporeal continuous**: adult devices (HVAD commonest); LV only; allows discharge; less infection; off-label to BSA **0.7 m²/17 kg**",
+  "a": "- **Paracorporeal pulsatile**: Berlin Heart EXCOR; preferred beyond a few weeks; only FDA-approved BTT device for neonates/infants/small children; **3-60 kg**; LV, RV or BiVAD\n- **Paracorporeal continuous**: PediMag, CentriMag (centrifugal, no oxygenator); **1-2 weeks**; easy conversion to/from VA ECMO; bridge to decision\n- **Intracorporeal continuous**: adult devices (HVAD was commonest; withdrawn June 2021); LV only; allows discharge; less infection; off-label to BSA **0.7 m²/17 kg**",
   "sec": "Paediatric mechanical circulatory support",
   "src": "TSRA Review 3rd ed. ch. 112 (Kwon, Kavarana), read in full",
   "tag": "classification"
@@ -253,7 +253,7 @@
  },
  {
   "q": "How does timing of presentation help in neonatal collapse, and when should prostaglandin be started?",
-  "a": "- Duct normally closes after **48 hours**; presentation in the first 48 h suggests a non-duct-dependent cause\n- Still start prostaglandin when duct dependency suspected: no major adverse effects, can stop once echo excludes it\n- Low threshold even in a stable baby; evidence favours **empirical** prostaglandin",
+  "a": "- Duct normally closes after **48 hours**; presentation in the first 48 h suggests a non-duct-dependent cause\n- Still start prostaglandin when duct dependency suspected: **apnoea in about 10 to 12%**, so have ventilation ready; stop once echo excludes it\n- Low threshold even in a stable baby; evidence favours **empirical** prostaglandin",
   "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
   "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
   "tag": "decision"
@@ -295,7 +295,7 @@
  },
  {
   "q": "What are the prostaglandin E1 doses for a duct-dependent neonate?",
-  "a": "- Range **0.001 to 0.4 microgram/kg/min**\n- Reopening closed duct, severe cyanosis or shock: **0.1**\n- Fails to open: increase by 0.05 every 5-10 min up to **0.4**\n- Once open: reduce to minimum, about **0.01** until surgery; down to 0.001 with ICU monitoring\n- Effect usually within half an hour",
+  "a": "- **UK: start 0.05 microgram/kg/min in the unwell baby** (licence 0.05 to 0.1); watch for **apnoea**\n- Aggarwal 2011 range 0.001 to 0.4; **0.4 is above the UK licence**\n- Reopening closed duct, severe cyanosis or shock: **0.1**\n- Fails to open: increase by 0.05 every 5-10 min up to **0.4**\n- Once open: reduce to minimum, about **0.01** until surgery; down to 0.001 with ICU monitoring\n- Effect usually within half an hour",
   "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
   "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
   "tag": "drug"
@@ -309,7 +309,7 @@
  },
  {
   "q": "What are the side effects of prostaglandin E1, and what precautions apply for transfer?",
-  "a": "- Fever, flushing, volume-responsive hypotension, **apnoea**\n- Keep ventilator ready; aminophylline load just before starting may reduce apnoea\n- Transfer: **intubate prophylactically** or ensure team can intubate en route\n- May worsen **obstructed TAPVC**; otherwise no contraindications",
+  "a": "- Fever, flushing, volume-responsive hypotension, **apnoea**\n- Keep ventilator ready; aminophylline load just before starting may reduce apnoea\n- Transfer: **intubate prophylactically** or ensure team can intubate en route\n- May worsen **obstructed TAPVC**; harmful in neonatal **Ebstein with a circular shunt**",
   "sec": "Neonatal cardiac emergencies: duct-dependent lesions, hyperoxia test and prostaglandin E1 (Aggarwal 2011)",
   "src": "Aggarwal et al., review 2011 (Sir Ganga Ram Hospital), read in full",
   "tag": "complication"
@@ -484,7 +484,7 @@
  },
  {
   "q": "What are the paediatric systolic and mean BP 50th and 5th centiles at 1 month, 1 year, 5 and 10 years?",
-  "a": "- Systolic 50th: 75 / 95 / 100 / 110\n- Systolic 5th: **50 / 70 / 75 / 80**\n- Mean 50th: 55 / 70 / 75 / 75\n- Mean 5th: **40 / 50 / 55 / 55**\n- After ROSC: mean above 5th centile, aim between 5th and 50th\n- Haemorrhagic shock: permissive hypotension (mean at 5th) may be considered, **not with brain injury**",
+  "a": "- Systolic 50th: 75 / 95 / 100 / 110\n- Systolic 5th: **50 / 70 / 75 / 80**\n- Mean 50th: 55 / 70 / 75 / 75\n- Mean 5th: **40 / 50 / 55 / 55**\n- After ROSC (RCUK 2025): systolic and mean **above the 10th centile** (2021 said 5th)\n- Haemorrhagic shock: permissive hypotension (mean at 5th) may be considered, **not with brain injury**",
   "sec": "Paediatric reference ranges: vital signs, blood pressure centiles, blood volume, haemoglobin and biochemistry",
   "src": "RCUK PALS 2021 (updated 2024)",
   "tag": "number"

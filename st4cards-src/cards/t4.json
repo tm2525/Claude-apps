@@ -120,14 +120,14 @@
  },
  {
   "q": "What did MARIPOSA and AURA3 show?",
-  "a": "- **MARIPOSA**: amivantamab + lazertinib vs osimertinib: PFS **23.7 vs 16.6** (HR 0.70); OS HR **0.75**; rash 64% vs 32%, infusion reactions 65%\n- **AURA3**: osimertinib vs platinum-pemetrexed after earlier TKI with T790M: PFS **10.1 vs 4.4** months",
+  "a": "- **MARIPOSA**: amivantamab + lazertinib vs osimertinib: PFS **23.7 vs 16.6** (HR 0.70); OS HR **0.75**; rash 64% vs 32%, infusion reactions 63 to 65%\n- **AURA3**: osimertinib vs platinum-pemetrexed after earlier TKI with T790M: PFS **10.1 vs 4.4** months",
   "sec": "EGFR-mutant NSCLC and osimertinib",
   "src": "Healio report (MARIPOSA); JNCCN 360 summary (AURA3)",
   "tag": "trial"
  },
  {
   "q": "What does osimertinib evidence mean for the thoracic surgeon?",
-  "a": "- **Test EGFR before treating**: a resectable EGFR-mutant tumour should **not** go down neoadjuvant chemo-IO\n- Options: surgery then osimertinib, or neoadjuvant osimertinib where available\n- After resection IB–IIIA: adjuvant chemo where indicated, then **osimertinib 3 years** (NICE **TA761**)",
+  "a": "- **Test EGFR before treating**: a resectable EGFR-mutant tumour should **not** go down neoadjuvant chemo-IO\n- Options: surgery then osimertinib, or neoadjuvant osimertinib where available\n- After resection IB–IIIA: adjuvant chemo where indicated, then **osimertinib 3 years** (NICE **TA1043**, replaces TA761)",
   "sec": "EGFR-mutant NSCLC and osimertinib",
   "src": "Cardiac/Thoracic 4 notes; trials confirmed 17 and 25 Nov 2026",
   "tag": "decision"
@@ -253,7 +253,7 @@
  },
  {
   "q": "Which NICE technology appraisals changed surgical practice in lung cancer?",
-  "a": "- **TA876**: nivolumab + chemo, **neoadjuvant**, resectable NSCLC (March 2023)\n- **TA823**: atezolizumab, **adjuvant** (Sept 2022)\n- **TA761**: osimertinib, adjuvant, EGFR-mutant after complete resection (Jan 2022)\n- **TA798**: durvalumab after chemoradiation, unresectable (June 2022)",
+  "a": "- **TA876**: nivolumab + chemo, **neoadjuvant**, resectable NSCLC (March 2023)\n- **TA1071** (June 2025, replaces TA823): atezolizumab, **adjuvant**, PD-L1 ≥50%\n- **TA1043** (Feb 2025, replaces TA761): osimertinib, adjuvant, EGFR-mutant after complete resection\n- **TA798**: durvalumab after chemoradiation, unresectable (June 2022)",
   "sec": "NICE lung cancer products: the full list",
   "src": "NICE lung cancer products page, 17 Nov 2026 (list to May 2024)",
   "tag": "guideline"
@@ -904,7 +904,7 @@
  },
  {
   "q": "What was the recurrence or death rate at 2 years in ADAURA?",
-  "a": "- Stage II–IIIA: **11% vs 55%**\n- IB–IIIA: **11% vs 46%**",
+  "a": "- Stage II–IIIA: **11% vs 55%**\n- IB–IIIA: **11% vs 46%**\n- These are events by the first data cut-off. 2-year disease-free survival was **89% vs 52%** (IB–IIIA)",
   "sec": "Targeted therapy and immunotherapy trials in NSCLC: teaching presentation",
   "src": "T. Mangel teaching presentation (35 slides, read in full); not a guideline",
   "tag": "trial"

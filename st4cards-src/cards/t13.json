@@ -99,7 +99,7 @@
  },
  {
   "q": "What are the levels of the diaphragmatic openings, its nerve and blood supply, and the crura?",
-  "a": "- Caval **T8**; oesophageal **T10**; aortic **T12** (azygos, thoracic duct)\n- Phrenic C3–C5 (motor and sensory)\n- Inferior phrenic arteries on abdominal surface (at risk in thoracic approaches)\n- Crura: right L1–L4, left L1–L2; most of inspiratory work and external oesophageal sphincter",
+  "a": "- Caval **T8**; oesophageal **T10**; aortic **T12** (azygos, thoracic duct)\n- Phrenic C3–C5 (motor and sensory)\n- Inferior phrenic arteries on abdominal surface (at risk in thoracic approaches)\n- Crura: right **L1–L3**, left **L1–L2** (TSRA prints L4 for the right); most of inspiratory work and external oesophageal sphincter",
   "sec": "Diaphragm: anatomy",
   "src": "ST4 notes, Thoracic 13",
   "tag": "anatomy"
@@ -428,7 +428,7 @@
  },
  {
   "q": "How should the pericardium be reconstructed after EPP or P/D?",
-  "a": "Always reconstruct a **left** pericardial defect:\n- Three-dimensional, **tension-free, fenestrated**, sutured only to pericardial edges\n- Risks: tamponade (tight/unfenestrated), constriction (Marlex), **late cardiac herniation (~6 months)**",
+  "a": "Reconstruct the defect on **either side** after EPP. **Right is critical** (heart twists on the cavae); on the left the ventricle strangulates:\n- Three-dimensional, **tension-free, fenestrated**, sutured only to pericardial edges\n- Risks: tamponade (tight/unfenestrated), constriction (Marlex), **late cardiac herniation (~6 months)**",
   "sec": "After diaphragm resection: reconstruction detail, ventilation, drains, paradox, complications and follow-up",
   "src": "Solli 2018; Collaud 2012",
   "tag": "technique"
@@ -757,7 +757,7 @@
  },
  {
   "q": "How does the modified Ravitch differ from the full Ravitch procedure?",
-  "a": "- **Modified**: takes only short **parasternal and costochondral** pieces of cartilage\n- **Full**: subperichondrial resection of the deformed cartilages, usually 3 to 7",
+  "a": "- **Modified**: takes only short **parasternal and costochondral** pieces of cartilage\n- **Full**: subperichondrial resection of the deformed cartilages, usually 3 to 7\n- Sources differ: some call the subperichondrial operation itself the 'modified' Ravitch",
   "sec": "Viva case: pectus excavatum with palpitations in a 16-year-old (TSRA Clinical Scenarios ch. 91)",
   "src": "TSRA Clinical Scenarios 2nd ed. ch. 91",
   "tag": "technique"

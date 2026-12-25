@@ -1,7 +1,7 @@
 [
  {
   "q": "What are plans A to D in the DAS 2025 difficult airway algorithm (UK local adaptation), with attempt limits?",
-  "a": "- Before induction: position, identify the CTM, preoxygenate (consider HFNO), capnography, full block\n- **A**: intubation, **videolaryngoscope first line**; max **3 attempts + 1 by expert**\n- **B**: second-generation SGA, max **3 attempts**\n- **C**: two-person facemask; if it works, postpone, reverse (sugammadex), wake\n- **D**: declare CICO, emergency front-of-neck airway",
+  "a": "- Before induction: position, identify the CTM, preoxygenate (consider HFNO), capnography, full block\n- **A**: intubation, **videolaryngoscope first line**; max **3 attempts + 1 by expert**\n- **B**: second-generation SGA, max **3 attempts** (DAS drill sheet: 3 + 1)\n- **C**: two-person facemask; if it works, postpone, reverse (sugammadex), wake\n- **D**: declare CICO, emergency front-of-neck airway",
   "sec": "Can't intubate, can't oxygenate: front-of-neck access",
   "src": "Thoracic 12; NHS Lanarkshire 2026 (based on DAS 2025); check against full DAS",
   "tag": "guideline"

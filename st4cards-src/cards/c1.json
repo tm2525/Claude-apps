@@ -372,7 +372,7 @@
  },
  {
   "q": "Classify left ventricular rupture after MVR and how it is prevented and repaired.",
-  "a": "- **Type 1**: AV groove; **type 2**: mid-ventricular (papillary resection)\n- Risks: older age, rheumatic MS, MAC, women, small LV\n- Prevent: keep posterior leaflet/chords, don't over-debride, don't oversize, **don't lift the heart**\n- Repair: back on bypass, arrest, explant, **patch from inside** with pericardium, reimplant",
+  "a": "- **Type 1**: AV groove; **type 2**: at the papillary muscle base; **type 3**: between the two\n- Risks: older age, rheumatic MS, MAC, women, small LV\n- Prevent: keep posterior leaflet/chords, don't over-debride, don't oversize, **don't lift the heart**\n- Repair: back on bypass, arrest, explant, **patch from inside** with pericardium, reimplant",
   "sec": "Mitral valve disease: causes, classification, physiology and surgical pitfalls",
   "src": "David JTCVS Open 2020; Sersar 2009; TSRA ch. 59",
   "tag": "complication"
@@ -547,7 +547,7 @@
  },
  {
   "q": "What do the CTSN trials show for AF ablation and moderate ischaemic MR at 2 years?",
-  "a": "- **AF ablation** during mitral surgery: freedom from AF **63% vs 29%**; more pacemakers\n- **Moderate ischaemic MR** (301): no LV volume or death difference at 2 yrs; residual MR **32.3% vs 11.2%**; more neurological events and SVT with ring",
+  "a": "- **AF ablation** during mitral surgery: freedom from AF at **6 and 12 months** (not 2 years) **63% vs 29%**; more pacemakers\n- **Moderate ischaemic MR** (301): no LV volume or death difference at 2 yrs; residual MR **32.3% vs 11.2%**; more neurological events and SVT with ring",
   "sec": "Mitral valve trials and the surgical approach",
   "src": "CTSN NEJM 2015, 2016; STS 2023 AF guideline",
   "tag": "trial"
@@ -722,7 +722,7 @@
  },
  {
   "q": "What ACC/AHA 2020 class I and IIa indications apply in degenerative MR?",
-  "a": "- I: symptoms with EF **>30%**\n- I: asymptomatic with EF **30–60%** or LVESD **≥40 mm**\n- I: repair over replacement (posterior; anterior/bileaflet if durable)\n- IIa: asymptomatic, preserved LV, repair likelihood >95%, mortality <1%\n- IIa: new AF or PASP >50\n- IIb: symptoms with EF ≤30%",
+  "a": "- I: **symptoms**, whatever the LV function\n- I: asymptomatic with EF **≤60%** or LVESD **≥40 mm**\n- I: repair over replacement (posterior; anterior/bileaflet if durable)\n- IIa: asymptomatic, preserved LV, repair likelihood >95%, mortality <1%\n- IIa: TEER if NYHA III–IV, high or prohibitive risk, suitable anatomy\n- IIb: asymptomatic with progressive LV enlargement or falling EF on ≥3 studies\n- New AF, PASP >50 and an EF 30% split are from older US versions (AF and SPAP >50 remain ESC triggers)",
   "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
   "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
   "tag": "guideline"
@@ -757,7 +757,7 @@
  },
  {
   "q": "What are the ACC/AHA stages and treatment of mitral stenosis as quoted in TSRA?",
-  "a": "- A doming; B fusion, MVA >1.5; **C** severe asymptomatic (<1.5 cm², PHT >150, PASP >30); D symptomatic\n- I: PMC for symptomatic severe, favourable anatomy, <moderate MR, no LA thrombus\n- IIa: PMC asymptomatic if PASP >50\n- I: surgery for NYHA III–IV with unfavourable anatomy, failed balloon, or other surgery",
+  "a": "- A doming; B fusion, MVA >1.5; **C** severe asymptomatic (≤1.5 cm², PHT ≥150 ms, PASP **>50**); D symptomatic\n- I: PMC for symptomatic severe, favourable anatomy, <moderate MR, no LA thrombus\n- IIa: PMC asymptomatic if PASP >50\n- I: surgery for NYHA III–IV with unfavourable anatomy, failed balloon, or other surgery",
   "sec": "Mitral regurgitation and stenosis: textbook account with American classes",
   "src": "TSRA Review ch. 59–61 (ACC/AHA 2020 as quoted)",
   "tag": "guideline"

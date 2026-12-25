@@ -1660,7 +1660,7 @@
  },
  {
   "q": "What are the andexanet alfa doses, and when is the high dose used?",
-  "a": "- Low: **400 mg** bolus, then 4 mg/min for 2 h\n- High: **800 mg** bolus, then 8 mg/min for 2 h\n- High if last dose **<8 h** ago and rivaroxaban >10 mg, apixaban >5 mg or edoxaban ≥30 mg\n- Onset in minutes; half-life 5–7 h\n- **Not before bypass (III C)**",
+  "a": "- Low: **400 mg** bolus, then 4 mg/min for 2 h\n- High: **800 mg** bolus, then 8 mg/min for 2 h\n- High if last dose **<8 h** ago and rivaroxaban >10 mg, apixaban >5 mg or edoxaban ≥30 mg\n- Onset in minutes; half-life 5–7 h\n- **Not before bypass (III C)**\n- More thrombosis than usual care (14.6% vs 6.9%, ANNEXA-I); US sales ended Dec 2025: check local availability",
   "sec": "EACTS 2024 perioperative medication guideline, part 3: preoperative anticoagulation, bridging and reversal",
   "src": "Jeppsson EJCTS 2025, Table 6",
   "tag": "drug"

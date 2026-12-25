@@ -36,7 +36,7 @@
  },
  {
   "q": "How much flow do the mechanical support devices add?",
-  "a": "- IABP about **0.5 L/min**\n- Impella, TandemHeart or VA-ECMO up to **5-7 L/min**",
+  "a": "- IABP about **0.5 L/min**\n- Impella **2.5 to 5.5 L/min** by model; TandemHeart about **4 to 5**; VA-ECMO up to about **6 to 7**",
   "sec": "Drugs",
   "src": "TSRA Review ch. 116",
   "tag": "number"
@@ -162,7 +162,7 @@
  },
  {
   "q": "How is MI defined after valve surgery, and why can't CABG thresholds be transferred?",
-  "a": "- **VARC-3**: CK-MB >10 × (troponin >70 ×) alone; or >5 × (troponin >35 ×) with Q waves/LBBB, flow-limiting complication in vessel >1.5 mm, or new loss of viability\n- **MVARC**: CK-MB >10 × with ST change ≥1 mm, or >15 × with Q waves/LBBB\n- Biomarker release highest after **combined valve+CABG and isolated mitral**; lowest after isolated AVR and CABG",
+  "a": "- **VARC-3**: CK-MB >10 × (troponin >70 ×) alone; or >5 × (troponin >35 ×) with Q waves/LBBB, flow-limiting complication in vessel >1.5 mm, or new loss of viability\n- **MVARC**: CK-MB **≥10 ×** with ST change ≥1 mm, or **≥5 ×** with new Q waves/LBBB\n- Biomarker release highest after **combined valve+CABG and isolated mitral**; lowest after isolated AVR and CABG",
   "sec": "Perioperative myocardial infarction after cardiac surgery: definitions (Fourth and Fifth Universal Definitions, SCAI, ARC-2, EACTS 2024)",
   "src": "EACTS 2024 PMI consensus, Tables 2 and 3",
   "tag": "classification"

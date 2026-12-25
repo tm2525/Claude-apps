@@ -547,7 +547,7 @@
  },
  {
   "q": "How is aortic stenosis graded on echo (TSRA ch. 48)?",
-  "a": "- **Mild:** >1.5 cm²; <25 mmHg; <3 m/s\n- **Moderate:** 1.0–1.5; 25–40; 3–4\n- **Severe:** **<1.0** (indexed <0.6); **>40 mmHg**; **>4 m/s**\n\nPASP = 4 × TR V² + RAP (unreliable in severe TR).",
+  "a": "- **Mild:** >1.5 cm²; <20 mmHg; <3 m/s\n- **Moderate:** 1.0–1.5; 20–39; 3–4\n- **Severe:** **<1.0** (indexed <0.6); **≥40 mmHg**; **>4 m/s**\n\n(ACC/AHA and EACVI bands. TSRA and ESC/EACTS 2025 print **25–40 mmHg** for moderate.)\n\nPASP = 4 × TR V² + RAP (unreliable in severe TR).",
   "sec": "Echocardiography: views and grading tables from the textbook",
   "src": "TSRA Review 3rd ed., ch. 48",
   "tag": "classification"

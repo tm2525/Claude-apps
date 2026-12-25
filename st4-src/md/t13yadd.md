@@ -352,7 +352,7 @@ Added 25 November 2026 from: TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 
 | Tension | Placed under tension in the anatomical position when 50 to 60 Gy adjuvant hemithoracic radiotherapy was planned; no longer under tension once the group moved to short-course preoperative radiotherapy (Collaud). Solli 2018: make a "dynamic" repair, do not over-correct the native position, make every anchor secure |
 | Left side | Most dehiscences are at the **left posteromedial costophrenic recess** (Solli 2018); keep a crural rim (TSRA ch. 29; Solli 2017 above) |
 | Right side | Protect the IVC and hepatic veins during resection and reconstruction (Solli 2018); notch the mesh at the cava (Solli 2017 above) |
-| Pericardium (when resected with it) | Always reconstruct a left pericardial defect after EPP or P/D; three-dimensional, tension-free, fenestrated, sutured only to pericardial edges; risks are tamponade with a tight or unfenestrated patch, constriction (reported with Marlex mesh) and late cardiac herniation (around 6 months) (Solli 2018; Collaud also fenestrates and keeps it loose) |
+| Pericardium (when resected with it) | Reconstruct the pericardial defect on either side after EPP; the right is critical (the heart twists on the cavae), on the left the ventricle strangulates; three-dimensional, tension-free, fenestrated, sutured only to pericardial edges; risks are tamponade with a tight or unfenestrated patch, constriction (reported with Marlex mesh) and late cardiac herniation (around 6 months) (Solli 2018; Collaud also fenestrates and keeps it loose) |
 
 ### Ventilation and early care
 

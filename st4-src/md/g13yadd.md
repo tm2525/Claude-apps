@@ -111,7 +111,7 @@ These run wider than the Nelson table above (for example 1 to 3 years: Nelson 70
 | Mean, 50th centile | 55 | 70 | 75 | 75 |
 | Mean, 5th centile | 40 | 50 | 55 | 55 |
 
-- After return of circulation: keep mean pressure above the 5th centile, aiming between the 5th and 50th.
+- After return of circulation: RCUK 2025 says systolic and mean above the 10th centile (the 2021 edition said above the 5th).
 - Haemorrhagic shock: permissive hypotension (mean at the 5th centile) may be considered, not with brain injury.
 - Bradycardia needing action: under 60 a minute with poor perfusion despite good ventilation.
 - Ventilation rates in CPR with an airway: infant 25, 1 to 8 years 20, 8 to 12 years 15, over 12 years 10 to 12 a minute.

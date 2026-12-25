@@ -116,7 +116,7 @@ The 113-page "ST4 complete master reference" (edition 17 November 2026) was chec
 | Chapters 15 to 47 | Covered: in the topic tabs or the handbook additions under each day |
 | Correction: moderate TR does not need an annulus of 40 mm | Was still wrong in Echo and CT thresholds; fixed today |
 | Correction: 145 HU is an adjunct, not a rule | Caveat added to Echo and CT thresholds |
-| Correction: TEVAR landing zone 25 mm, not 20 mm | Not confirmed. Sources I found give 20 mm; the tab now states both and says so |
+| Correction: TEVAR landing zone 25 mm, not 20 mm | Confirmed: EACTS/STS 2024 gives at least 25 mm (IIa C). 20 mm is the older and device-label figure |
 | Corrections: EVOLVED 224 patients; JCOG0802 hazard ratio 0.663; MEDIASTrial; NICE brain imaging by stage | Already correct here |
 | PROGRESS (moderate AS), PRO-TAVI | Were missing; added to Cardiac 3 |
 | TRIC-I-HF | Was missing; added to Cardiac 1 |

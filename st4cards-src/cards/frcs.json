@@ -449,7 +449,7 @@
  },
  {
   "q": "Which smoking cessation treatments work best according to NICE NG209?",
-  "a": "- More likely to succeed (with behavioural support): **varenicline, combination NRT, nicotine e-cigarettes**\n- Less likely: bupropion, short-acting or long-acting NRT alone\n- **No varenicline or bupropion under 18**\n- E-cigarettes: unlicensed, likely far less harmful; aim to stop tobacco",
+  "a": "- More likely to succeed (with behavioural support): **varenicline, cytisinicline, combination NRT, nicotine e-cigarettes**\n- Less likely: bupropion, short-acting or long-acting NRT alone\n- **No varenicline, cytisinicline or bupropion under 18**; no cytisinicline from 66\n- E-cigarettes: unlicensed, likely far less harmful; aim to stop tobacco",
   "sec": "Smoking cessation before surgery: NICE NG209 (secondary care points)",
   "src": "NICE NG209 1.12",
   "tag": "drug"

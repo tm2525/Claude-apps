@@ -273,7 +273,7 @@ Morrison 2017 adds cardiogenic oedema, pneumonia, hyperacute rejection and pulmo
 | First 72 hours | PGD | Above |
 | Weeks to months | Airway ischaemia, dehiscence, stenosis, malacia | TSRA ch. 21, already in this tab |
 | Usually first 3 months | Acute cellular rejection | Up to 50% (TSRA ch. 21) |
-| Any time | Infection | Bacterial early; CMV leading cause overall (TSRA ch. 21). Fungal: about 11% of heart-lung recipients develop fungal infection against 0.4% after kidney transplant; about a quarter of lung recipients are colonised; invasive mycosis carries over 50% mortality; *Aspergillus fumigatus* is the commonest (TSRA ch. 22) |
+| Any time | Infection | Bacterial infection commonest; CMV the leading viral cause (TSRA ch. 21 words it as the leading cause overall). Fungal: about 11% of heart-lung recipients develop fungal infection against 0.4% after kidney transplant; about a quarter of lung recipients are colonised; invasive mycosis carries over 50% mortality; *Aspergillus fumigatus* is the commonest (TSRA ch. 22) |
 | After 3 months | CLAD (BOS, RAS, mixed) | Below |
 
 ### Rejection grading on transbronchial biopsy (ISHLT 2007, from the abstract)

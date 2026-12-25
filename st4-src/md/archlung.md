@@ -382,7 +382,7 @@ Treatment-related deaths were 1% in each arm.
 - JCOG0802: segmentectomy for tumours 2 cm or less with a solid component over half. Better overall survival (94.3% against 91.1%) but twice the local recurrence (10.5% against 5.4%) and more air leak.
 - CALGB 140503: wedge or segment for tumours 2 cm or less after frozen-section confirmation of negative hilar and mediastinal nodes. Non-inferior disease-free survival.
 - Both required peripheral tumours and confirmed node-negative disease, so intraoperative nodal assessment is part of the operation.
-- Convert to lobectomy for positive nodes, an inadequate margin, or high-risk histology (spread through air spaces, micropapillary or solid pattern).
+- Convert to lobectomy for positive nodes or an inadequate margin; discuss high-risk histology (micropapillary or solid pattern) at the MDT. Spread through air spaces alone does not mandate it (JCOG0802 analysis, STS 2026; Thoracic 16).
 
 ### Unresolved questions
 
@@ -425,7 +425,7 @@ Sub-solid nodules follow a separate pathway from solid ones (EACTS/ESTS 2022).
 | Mayo | Solid nodules, no PET | Age, smoking, cancer history, diameter, spiculation, upper lobe | Under 5% low; 5–65% intermediate; over 65% resect |
 
 - PET avidity grades: none (same as background), faint (at or below mediastinal blood pool), moderate (above blood pool), intense (markedly above).
-- Mayo logit: −6.8238 + 0.0391 × age + 0.7917 × smoker + 1.3388 × cancer history + 0.1274 × diameter + 1.0407 × spiculation + 0.7838 × upper lobe.
+- Mayo logit: −6.8272 + 0.0391 × age + 0.7917 × smoker + 1.3388 × cancer history + 0.1274 × diameter + 1.0407 × spiculation + 0.7838 × upper lobe.
 
 *[Diagram in the doc, not reproduced here: PET avidity · four Herder grades]*
 
@@ -473,7 +473,7 @@ Doubling time = (ln 2 × days between scans) ÷ ln (volume 2 ÷ volume 1). BTS t
 | Procedure | Use | Performance on the slides |
 | --- | --- | --- |
 | EBUS-TBNA | First-line: tumour over 3 cm, central, clinical N1–N3, PET-positive nodes, restaging. Stations 2, 4, 7, 10, 11 | Accuracy 93.9%, specificity 99%, negative predictive value 94.6% |
-| Mediastinoscopy | Selective: negative EBUS with a CT- or PET-positive mediastinum. Stations 5 and 6 need an anterior mediastinotomy | MEDIASTrial: confirmatory mediastinoscopy after negative EBUS found 1.03% more disease, with 10 days' delay, 6.3% morbidity and 0.6% mortality |
+| Mediastinoscopy | Selective: negative EBUS with a CT- or PET-positive mediastinum. Stations 5 and 6 need an anterior mediastinotomy | MEDIASTrial: after negative EBUS, mediastinoscopy found N2/N3 in 8.0% but unforeseen N2 differed by only 1.03%, with 10 days' delay, 6.3% morbidity and 0.6% mortality |
 | Navigation or robotic bronchoscopy | Peripheral lesions under 2 cm without a bronchus sign; fiducials before SABR | Yield about 70–80% |
 | Frozen section | Bronchial margin, sublobar margin (2 cm or tumour diameter), unexpected node, undiagnosed nodule, N1 node to set extent |  |
 
@@ -577,7 +577,7 @@ Lobectomy remains standard above 2 cm. The ten-year JCOG0802 survival difference
 | IA | Any | None |
 | IB | EGFR exon 19 deletion or L858R | Osimertinib for 3 years |
 | IB | ALK rearranged | Alectinib for 2 years |
-| IB | Neither | Consider chemotherapy only for high-risk features (over 4 cm, pleural or vascular invasion, poor differentiation) |
+| IB | Neither | Consider chemotherapy only for high-risk features (pleural or vascular invasion, poor differentiation; the slide's "over 4 cm" is 7th edition staging, now stage II) |
 | II–IIIA | EGFR mutant | Cisplatin doublet × 4, then osimertinib for 3 years |
 | II–IIIA | ALK rearranged | Cisplatin doublet × 4, then alectinib for 2 years (the slides; ALINA itself gave alectinib in place of chemotherapy) |
 | II–IIIA | Neither, PD-L1 1% or more | Cisplatin doublet × 4, then atezolizumab or pembrolizumab |
@@ -642,7 +642,7 @@ Checked on 17 November 2026. NICE still names lobectomy as the standard operatio
 | IASLC TNM 9, in force from January 2025 | N2a and N2b, M1c1 and M1c2; T1 N1 to IIA, T1 N2a to IIB, T2 N2b to IIIB | Search excerpt |
 
 - UK tension to know: NICE NG122 predates JCOG0802 and CALGB 140503 and has not adopted segmentectomy as standard.
-- NICE's VO₂ max cut-off for good function is 15 mL/kg/min, lower than the 20 used in the ERS/ESTS algorithm.
+- NICE's VO₂ max cut-off for good function is 15 mL/kg/min, the same as the upper ERS/ESTS 2025 cut-off (15 and 12); 20 was the 2009 figure.
 
 ## Research, 2021 to 2026
 
@@ -1025,7 +1025,7 @@ Concern for thymoma or high-grade malignancy at any point moves the patient to t
 
 - No biopsy for a resectable lesion that looks like thymoma: it adds nothing and risks seeding the pleura or the track.
 - Biopsy when lymphoma or a germ cell tumour is possible, or when the tumour is unresectable and induction treatment is planned. Use a core biopsy; needle cytology cannot type lymphoma.
-- In a young man with a mediastinal mass, send AFP, beta-hCG and LDH before anything else; a raised AFP or very high hCG makes the diagnosis of a non-seminomatous germ cell tumour without a biopsy (corrected 25 November 2026: TSRA ch. 43 requires any rise in AFP together with beta-hCG above 100 mIU/mL).
+- In a young man with a mediastinal mass, send AFP, beta-hCG and LDH before anything else; a raised AFP or very high hCG makes the diagnosis of a non-seminomatous germ cell tumour without a biopsy (TSRA ch. 43 words it as an AFP rise together with beta-hCG above 100 mIU/mL; either alone is enough in the right setting, since seminoma never raises AFP).
 - Operation: complete thymectomy with the tumour, capsule intact, no-touch technique; inspect the pleura and pericardium; convert if the capsule is at risk.
 - Check acetylcholine receptor antibody before surgery even without symptoms, and optimise myasthenia first. (Checked 25 November 2026 against ESMO 2015 and TSRA ch. 43, Thoracic 5: no biopsy when a thymic tumour is highly probable and resectable, biopsy otherwise with care to avoid pleural seeding, core or excisional biopsy for lymphoma, complete thymectomy, anti-AChR in the work-up. The no-touch and conversion points are not stated there.)
 
@@ -1069,7 +1069,7 @@ Proportions are from memory (25 November 2026: the thymoma row was checked and c
 | --- | --- |
 | Design | Extended transsternal thymectomy plus prednisone against prednisone alone; 126 patients; rater-blinded |
 | Entry | Acetylcholine receptor antibody positive, generalised (MGFA class 2–4), disease under 5 years, age 18–65, no thymoma |
-| Three years (NEJM 2016) | Time-weighted Quantitative MG score lower by 2.85 points with surgery; alternate-day prednisone 32 mg against 54 mg (figures as presented by the investigators) |
+| Three years (NEJM 2016) | Time-weighted Quantitative MG score lower by 2.85 points with surgery; alternate-day prednisone 44 mg against 60 mg (NEJM paper; the investigators' talk gave 32 against 54) |
 | Five years (Lancet Neurology 2019) | Benefit persisted in the 68 who entered the extension; minimal manifestation status in 88% against 58% |
 | Limits | Small; sternotomy only, so minimally invasive thymectomy is supported by observational data, not by this trial; no patients over 65 |
 
@@ -1394,8 +1394,8 @@ The [NICE lung cancer products page](https://www.nice.org.uk/guidance/conditions
 | Reference | Drug and setting | Date |
 | --- | --- | --- |
 | TA876 | Nivolumab with chemotherapy, neoadjuvant, resectable NSCLC | March 2023 |
-| TA823 | Atezolizumab, adjuvant, resected NSCLC | September 2022 |
-| TA761 | Osimertinib, adjuvant, EGFR-mutant NSCLC after complete resection | January 2022 |
+| TA1071 (replaces TA823) | Atezolizumab, adjuvant, resected NSCLC, PD-L1 50% or more | June 2025 |
+| TA1043 (replaces TA761) | Osimertinib, adjuvant, EGFR-mutant NSCLC after complete resection | February 2025 |
 | TA798 | Durvalumab after platinum-based chemoradiation, unresectable NSCLC | June 2022 |
 
 ### Diagnostics
@@ -1454,7 +1454,7 @@ The [NICE lung cancer products page](https://www.nice.org.uk/guidance/conditions
 
 ### Terminated appraisals
 
-TA976 trastuzumab deruxtecan (HER2); TA884 capmatinib (MET); TA848 cemiplimab; TA662 durvalumab in extensive small-cell; TA635 ramucirumab with erlotinib; TA618 atezolizumab with nab-paclitaxel; TA444 afatinib squamous; TA438 alectinib previously treated; TA436 and TA148 bevacizumab; TA362 nab-paclitaxel. A terminated appraisal means the company made no submission, so there is no recommendation and the drug is not routinely funded for that use.
+TA976 trastuzumab deruxtecan (HER2); TA884 capmatinib (MET); TA848 cemiplimab; TA1041 durvalumab in extensive small-cell (recommended February 2025; TA662 was terminated); TA635 ramucirumab with erlotinib; TA618 atezolizumab with nab-paclitaxel; TA444 afatinib squamous; TA438 alectinib previously treated; TA436 and TA148 bevacizumab; TA362 nab-paclitaxel. A terminated appraisal means the company made no submission, so there is no recommendation and the drug is not routinely funded for that use.
 
 The list also held three shared-learning items on suspected cancer referral, not shown here.
 
@@ -1528,7 +1528,7 @@ Surgery has a place only in T1–2 N0 disease after the mediastinum has been pro
 | --- | --- | --- |
 | T1–2 N0 M0 (about 5% of presentations) | Lobectomy with systematic node dissection, then four cycles of adjuvant platinum and etoposide | Only after PET-CT, brain MRI and invasive mediastinal staging are negative. Add mediastinal radiotherapy if nodes are positive at surgery. If unfit for or declining surgery: chemoradiotherapy, or SABR with chemotherapy |
 | Limited stage, not resectable (T any, N any, M0, treatable in one radiotherapy field) | Four cycles of cisplatin and etoposide with concurrent thoracic radiotherapy starting with cycle 1 or 2; then durvalumab for up to 24 months if there is no progression | Carboplatin if cisplatin is not tolerated |
-| Extensive stage | Carboplatin and etoposide with atezolizumab or durvalumab, then immunotherapy maintenance | NICE TA638 covers atezolizumab; durvalumab in this setting was a terminated appraisal (TA662) in the list above |
+| Extensive stage | Carboplatin and etoposide with atezolizumab or durvalumab, then immunotherapy maintenance | NICE TA638 covers atezolizumab; TA1041 (February 2025) now covers durvalumab too; the terminated appraisal TA662 is out of date |
 | Relapse | Re-challenge with platinum and etoposide if the interval is long; topotecan or other second-line agents if short | Newer agents: lurbinectedin (checked 25 November 2026 against TSRA ch. 10 and ESMO 2021: response 35.2% in a single-arm trial; the randomised ATLANTIS trial missed its survival end point); tarlatamab (from memory, not checked). ESMO 2021 counts 3 months or more as a platinum-sensitive interval |
 
 ### ESMO guideline (Dingemans and colleagues, Annals of Oncology 2021)
@@ -1677,7 +1677,7 @@ Osimertinib now has trial evidence at every stage of EGFR-mutant NSCLC: after re
 ### What this means for surgery
 
 - Test before treating. A resectable EGFR-mutant tumour should not go down a neoadjuvant chemo-immunotherapy pathway; the options are surgery followed by osimertinib, or neoadjuvant osimertinib where available.
-- After complete resection of stage IB–IIIA disease: adjuvant chemotherapy where indicated, then osimertinib for three years. NICE TA761 covers this.
+- After complete resection of stage IB–IIIA disease: adjuvant chemotherapy where indicated, then osimertinib for three years. NICE TA1043 (which replaced TA761) covers this.
 - The ADAURA debates: the control arm had limited access to osimertinib at relapse, which inflates the survival difference; staging did not require PET-CT or brain MRI in everyone; the disease-free survival curves converge after the drug stops at three years, raising the question of whether it cures or delays. Longer treatment is being tested.
 - Stage IB benefit is smaller in absolute terms, and the definition of IB changed between staging editions.
 - A major pathological response rate of about a quarter with neoadjuvant osimertinib is far below what chemo-immunotherapy achieves in EGFR wild-type disease, so it is not yet a reason to delay a straightforward resection.

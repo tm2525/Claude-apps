@@ -15,7 +15,7 @@
  },
  {
   "q": "What exercise test thresholds are used before lung resection, and how do sources differ?",
-  "a": "- 6MW: **over 400 m**; below, expect complications\n- VO₂ max as taught: **under 12** unsafe, **over 15** acceptable, between grey\n- NICE: over 15 for good function\n- ERS/ESTS: **under 10 high risk, over 20 low risk**\n- Smartwatch estimates are not a substitute",
+  "a": "- 6MW: **over 400 m**; below, expect complications\n- VO₂ max as taught: **under 12** unsafe, **over 15** acceptable, between grey\n- NICE: over 15 for good function\n- ERS/ESTS 2025: **under 12 high risk, 15 or more low risk** (older bands were 10 and 20)\n- Smartwatch estimates are not a substitute",
   "sec": "Fitness for surgery: how the guidance evolved",
   "src": "MDT course notes; NICE; ERS/ESTS (as listed in notes)",
   "tag": "number"
@@ -211,7 +211,7 @@
  },
  {
   "q": "What evidence compares SABR and surgery for early lung cancer?",
-  "a": "- **MISSILE**: 40% viable cancer after SABR\n- **STARS/ROSEL pooled** (Chang, not Roth): 3-year survival 95% SABR vs 79% surgery\n- BMJ elderly SABR vs sublobar: surgery better\n- **JCO England emulation**: 3-year mortality 30.3% SABR vs 21.6% surgery; over-80s gap 4.3 points, NS (SORT)\n- Revised STARS: single arm",
+  "a": "- **MISSILE**: 40% viable cancer after SABR\n- **STARS/ROSEL pooled** (Chang, not Roth): 3-year survival 95% SABR vs 79% surgery\n- **BMJ 2016** (elderly): ≤2 cm, SABR vs sublobar no significant difference; ≤5 cm, resection better\n- **JCO England emulation**: 3-year mortality 30.3% SABR vs 21.6% surgery; over-80s gap 4.3 points, NS (SORT)\n- Revised STARS: single arm",
   "sec": "Case 9: 11 mm lower lobe tumour, SABR or surgery",
   "src": "MDT course case 9; SORT check 29 Nov 2026",
   "tag": "trial"
@@ -281,7 +281,7 @@
  },
  {
   "q": "What did the course conclude for the 68-year-old with RLL tumour, PS 2, DLCO 46%?",
-  "a": "- Stage per slide summary: **T1b N0 M0** (earlier lecture notes: T2 N0 M0 – slide is the final answer)\n- Recommendation: **surgical resection**; SABR if he declines\n- Low ppo value is not a contraindication: CPET; peak VO2 **over 15** supports lobectomy (NICE 1.4.14); **under 10** → sublobar or SABR (ERS/ESTS, ESMO)\n- GGN does not make him M1a",
+  "a": "- Stage per slide summary: **T1b N0 M0** (earlier lecture notes: T2 N0 M0 – slide is the final answer)\n- Recommendation: **surgical resection**; SABR if he declines\n- Low ppo value is not a contraindication: CPET; peak VO2 **over 15** supports lobectomy (NICE 1.4.14); **under 10** → sublobar or SABR (ESMO); ERS/ESTS 2025 uses **under 12** as high risk\n- GGN does not make him M1a",
   "sec": "MDT course case 1: right lower lobe tumour with a contralateral ground-glass nodule (fitness assessment)",
   "src": "ST4 course slide 15; NICE NG122",
   "tag": "viva"
@@ -603,7 +603,7 @@
  },
  {
   "q": "Case 17: 2 cm RUL adenocarcinoma with exon 21 EGFR mutation, staged T2a N0. What is the course's plan?",
-  "a": "- **Lobectomy with systematic node dissection**\n- **No perioperative immunotherapy pathway** for EGFR-positive patients\n- After complete resection: adjuvant **osimertinib for 3 years** (ADAURA), after adjuvant chemo where indicated (NICE TA761)\n- T2a at 2 cm implies another T2 feature (e.g. visceral pleural invasion) – slides do not say",
+  "a": "- **Lobectomy with systematic node dissection**\n- **No perioperative immunotherapy pathway** for EGFR-positive patients\n- After complete resection: adjuvant **osimertinib for 3 years** (ADAURA), after adjuvant chemo where indicated (NICE TA1043, replaces TA761)\n- T2a at 2 cm implies another T2 feature (e.g. visceral pleural invasion) – slides do not say",
   "sec": "MDT course case 17: EGFR-mutant adenocarcinoma found after a motorbike crash",
   "src": "ST4 course slides 172–182 (fictional case)",
   "tag": "decision"
@@ -701,7 +701,7 @@
  },
  {
   "q": "Cystic RUL lesion, PET-positive N1, mural component seems to have resolved. What lessons and next step?",
-  "a": "- Do not be reassured by a small solid component; cystic ≠ non-invasive\n- \"Resolving\" may be measurement/slice difference – compare like with like\n- Cystic cancers often PET-weak, low biopsy yield; nodal avidity is a strong signal\n- PET-positive N1 → **invasive mediastinal staging (EBUS)**; then lobectomy + nodes or neoadjuvant by stage\n- At least T1 N1, IIB",
+  "a": "- Do not be reassured by a small solid component; cystic ≠ non-invasive\n- \"Resolving\" may be measurement/slice difference – compare like with like\n- Cystic cancers often PET-weak, low biopsy yield; nodal avidity is a strong signal\n- PET-positive N1 → **invasive mediastinal staging (EBUS)**; then lobectomy + nodes or neoadjuvant by stage\n- At least T1 N1: **stage IIA** in TNM 9 (IIB in TNM 8)",
   "sec": "MDT course case 21: cystic right upper lobe lesion with PET-positive N1 nodes, found at screening",
   "src": "ST4 course slides 221–225",
   "tag": "decision"

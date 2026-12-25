@@ -190,7 +190,7 @@ Added 20 November 2026 from Czerny M, Grabenwöger M, Berger T, et al. EACTS/STS
 | Open distal anastomosis during lower body hypothermic circulatory arrest | I | B |
 
 ### Diagnosis and natural history
-- "Great Masquerader". **Negative D-dimer rules out dissection** (sensitive, not specific); >500 ng/ml helps identify suspected cases.
+- "Great Masquerader". A **negative D-dimer makes dissection unlikely only when the ADD risk score is 0 to 1**; a score of 2 or more goes straight to CT (sensitive, not specific); >500 ng/ml helps identify suspected cases.
 - Untreated ATAAD: early mortality **0.5% per hour**. Postoperative mortality now 15 to 18%.
 - Endovascular repair only in compassionate inoperable cases; the root (valve leaflets, coronary ostia) remains unsuited.
 
@@ -2742,7 +2742,7 @@ Added 20 November 2026 from Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC
 
 - Most TAA are asymptomatic and incidental. Symptoms: chest pain, aortic regurgitation, compression. Root involvement (as in HTAD) carries more AAE.
 - Degenerative TAA grow faster in women and carry a threefold higher AAE risk.
-- At a diameter of **57.5 mm**, yearly rates are: rupture 3.6%, dissection 3.7%, death 10.8%.
+- At a diameter of **57.5 mm** as quoted (the original Yale paper, Elefteriades 2002, says 6 cm), yearly rates are: rupture 3.6%, dissection 3.7%, death 10.8%.
 - DTA and TAAA growth 1.9 to 3.4 mm/year, increasing notably above 50 mm or after proximal aortic surgery in Marfan syndrome.
 - Untreated DTA aneurysm: 5-year survival about 54%; rupture is the leading cause of death. Rupture risk factors: HTAD, diameter >50 mm, hypertension, smoking, COPD, symptoms, chronic dissection, age. AAE risk rises sharply at **60 mm**. Dissection can occur in smaller aortas but the individual risk is low.
 

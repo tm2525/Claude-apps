@@ -67,7 +67,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 6
 |---|---|
 | Recurrent MR after repair | Often wrong ring size or no ring, giving progressive annular dilatation. Reoperation after primary repair **0.5–1.5%** |
 | Structural valve degeneration (bioprosthesis) | MR from leaflet tear or calcification in **60% at 15 years**. Replace if new murmur with congestion and documented dysfunction |
-| Prosthetic valve thrombosis | **0.3–1.3% per patient-year**, presents with heart failure. Thrombus **<3 mm**: anticoagulation ± thrombolysis. Larger: thrombectomy or replacement |
+| Prosthetic valve thrombosis | **0.3–1.3% per patient-year**, presents with heart failure. Thrombus **<3 mm** as printed (not confirmed; guidelines use 10 mm for non-obstructive thrombus): anticoagulation ± thrombolysis. Larger: thrombectomy or replacement |
 | Periprosthetic leak | About **1%** of operations. Competent valve: direct repair. Significant dehiscence or valve dysfunction: excise and reconstruct |
 | Endocarditis (prosthetic or native) | Severe MR ± heart failure; refractory sepsis; resistant organism; *S. aureus*, Gram-negative or fungal; mitral annular abscess; new conduction abnormality; vegetation **>1 cm**; embolism |
 

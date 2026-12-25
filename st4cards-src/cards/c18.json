@@ -1,7 +1,7 @@
 [
  {
   "q": "How is advanced heart failure defined, and what are the steps of treatment?",
-  "a": "- Objective dysfunction (EF **<30%**, raised filling pressures, PH, or peak VO2 **<14 mL/kg/min**) with class III-IV symptoms despite full therapy\n- First line: ACEi/ARB, beta-blocker, diuretic; second: MRA, hydralazine-nitrate, digoxin\n- CRT: class II-IV, LBBB, QRS **≥130 ms**, EF <35% (ch. 70); class I at **≥150 ms** in SR (ch. 85)\n- Short-term MCS; durable device; transplant (reference, donor-limited)",
+  "a": "- Objective dysfunction (EF **<30%**, raised filling pressures, PH, or peak VO2 **<14 mL/kg/min**) with class III-IV symptoms despite full therapy\n- Now (ESC 2026): **four foundation drugs together**: ACEi/ARNI/ARB, beta-blocker, MRA, SGLT2 inhibitor, plus diuretic (the TSRA book's older ladder put MRA second line)\n- CRT: class II-IV, LBBB, QRS **≥130 ms**, EF <35% (ch. 70); class I at **≥150 ms** in SR (ch. 85)\n- Short-term MCS; durable device; transplant (reference, donor-limited)",
   "sec": "Advanced heart failure",
   "src": "Thoracic/Cardiac 18 (TSRA ch. 70, 85)",
   "tag": "decision"
@@ -883,7 +883,7 @@
  },
  {
   "q": "What trial evidence and timing considerations underpin ICD use in HF (ESC 2026 text)?",
-  "a": "- **SCD-HeFT**: ICD cut death **23%** vs amiodarone; **MADIT-II**: 31% fewer deaths\n- Residual SCD on modern drugs **3.3/100 pt-yr** (PARADIGM-HF)\n- AADs do not prolong life\n- Wait 3 months after uptitration: cost is SCD **2-4% by 6 months**, ~7% by 1 year\n- Generator change: >15% without prior shock get one after; reconsider before every replacement",
+  "a": "- **SCD-HeFT**: ICD cut death **23%** vs **placebo** (amiodarone no better than placebo); **MADIT-II**: 31% fewer deaths\n- Residual SCD on modern drugs **3.3/100 pt-yr** (PARADIGM-HF)\n- AADs do not prolong life\n- Wait 3 months after uptitration: cost is SCD **2-4% by 6 months**, ~7% by 1 year\n- Generator change: >15% without prior shock get one after; reconsider before every replacement",
   "sec": "ESC 2026 heart failure guideline (full text), part 2b: ICD, CRT, conduction system pacing and other devices",
   "src": "ESC 2026 HF guideline full text (Køber, Adamo) Rec Table 6",
   "tag": "trial"
@@ -1345,7 +1345,7 @@
  },
  {
   "q": "What causes outflow obstruction in HCM, how common is it, and which way does the MR jet go?",
-  "a": "- About **70%** develop dynamic obstruction\n- Basal septal hypertrophy plus **systolic anterior motion** of an elongated anterior mitral leaflet\n- MR jet is directed **posteriorly**\n- ≥30 mmHg defines obstruction; ≥50 mmHg is haemodynamically important",
+  "a": "- About **70%** develop dynamic obstruction, at rest or on provocation (Atlas figure)\n- Basal septal hypertrophy plus **systolic anterior motion** of an elongated anterior mitral leaflet\n- MR jet is directed **posteriorly**\n- ≥30 mmHg defines obstruction; ≥50 mmHg is haemodynamically important",
   "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked against a primary source",
   "tag": "physiology"

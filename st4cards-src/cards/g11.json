@@ -43,7 +43,7 @@
  },
  {
   "q": "What are the outcomes after Fallot repair and the indications for ICD and PVR?",
-  "a": "- Commonest post-op arrhythmia: **JET**\n- >99% survive year 1; **>92% to 30 years**; sudden death **2–4%**\n- ICD: QRS **>180 ms**, RV function <45%, severe RV dilatation (Z >7)\n- PVR: RVEDV **>170 mL/m²** or RVESV **>85 mL/m²**, or HF symptoms\n- TPVi (ch. 90): ≥moderate RVOT stenosis/regurgitation or RVEDVi >150; outflow 16–30 mm",
+  "a": "- Commonest post-op arrhythmia: **JET**\n- >99% survive year 1; **>92% to 30 years**; sudden death **2–4%**\n- ICD: QRS **>180 ms**, RV function <45%, severe RV dilatation (Z >7)\n- PVR: symptoms, or RVESVi **≥80** / RVEDVi **≥160 mL/m²** (ESC 2020); the book's older figures were 85 and 170\n- TPVi (ch. 90): ≥moderate RVOT stenosis/regurgitation or RVEDVi >150; outflow 16–30 mm",
   "sec": "Tetralogy of Fallot (TSRA ch. 98)",
   "src": "TSRA Review 3rd ed. ch. 98, ch. 90",
   "tag": "number"
@@ -365,14 +365,14 @@
  },
  {
   "q": "How is the GOSE (Celermajer) index calculated, and what mortality goes with each grade?",
-  "a": "- Apical 4C, end-diastole: (RA + atrialised RV) ÷ (functional RV + LA + LV)\n- Grade 1 **<0.5**: 0%\n- Grade 2 0.5–0.99: 10%\n- Grade 3 1.0–1.49: **44%**\n- Grade 4 **≥1.5**: **50%**\n- CTR **>0.65** predicts poor outcome in symptomatic neonates (TSRA uses 0.80)",
+  "a": "- Apical 4C, end-diastole: (RA + atrialised RV) ÷ (functional RV + LA + LV)\n- Grade 1 **<0.5**: 0%\n- Grade 2 0.5–0.99: 10%\n- Grade 3 1.0–1.49: **44%**\n- Grade 4 **≥1.5**: **100%** in the original series (5 of 5); 50% as quoted by Sainathan 2020\n- CTR **>0.65** predicts poor outcome in symptomatic neonates (TSRA uses 0.80)",
   "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
   "src": "Sainathan et al., J Thorac Dis 2020",
   "tag": "classification"
  },
  {
   "q": "What are the indications for neonatal Ebstein surgery and how is a circular shunt managed?",
-  "a": "- Anatomical pulmonary atresia, circular shunt, PGE or ventilator dependence, worsening cyanosis or HF, Carpentier C/D, GOSE >3\n- Circular shunt: first **ligate the main PA**, then **Starnes** when stable\n- Single ventricle if TR jet **<3 m/s** or RVSP **<30 mmHg**, small RV, poor valve",
+  "a": "- Anatomical pulmonary atresia, circular shunt, PGE or ventilator dependence, worsening cyanosis or HF, Carpentier C/D, GOSE **grade** 4 (ratio ≥1.5)\n- Circular shunt: first **ligate the main PA**, then **Starnes** when stable\n- Single ventricle if TR jet **<3 m/s** or RVSP **<30 mmHg**, small RV, poor valve",
   "sec": "Ebstein anomaly: Carpentier types, the GOSE score and results of cone repair",
   "src": "Sainathan et al., J Thorac Dis 2020",
   "tag": "decision"

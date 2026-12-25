@@ -528,6 +528,6 @@ Added 23 December 2026 from Royal College of Surgeons of England. Caring for pat
 | During | Tranexamic acid, small circuit, cell salvage if accepted, meticulous haemostasis |
 | After | Early re-exploration. Paediatric sample tubes. Iron, B12 and erythropoietin |
 
-**What happens to them.** Ten comparative studies found no difference in hospital mortality. One found **fewer** returns to theatre for bleeding (3.7% against 7.5%) and a shorter ICU stay (25 against 48 hours). But anaemia kills: in untransfused Witnesses with haemoglobin at or below 80 g/L, 50 of 134 died.
+**What happens to them.** Ten comparative studies found no difference in hospital mortality. One found **fewer** returns to theatre for bleeding (3.7% against 7.5%) and a shorter ICU stay (25 against 48 hours). But anaemia kills: in untransfused Witnesses with haemoglobin at or below 80 g/L, 50 of 134 died (an older review of published cases; the paper does not say how many had cardiac surgery).
 
 Source: Royal College of Surgeons of England. Caring for patients who refuse blood: a guide to good practice. November 2018. Chambault AL, Brown LJ, Mellor S, Harky A. Outcomes of cardiac surgery in Jehovah's Witness patients: a review. Perfusion 2020. doi:10.1177/0267659120980375

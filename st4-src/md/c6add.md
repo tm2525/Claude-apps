@@ -101,7 +101,7 @@ EACTS/ESVS 2018, as quoted: do not deploy a stent graft with a landing zone unde
 | IV | Abdominal aorta | Bifurcation |
 | V | Distal descending (T6) | Above the renal arteries |
 
-**Natural history.** Descending aneurysms grow about 0.19 cm a year and ascending ones 0.07. At 7 cm the yearly rates are rupture 3.6%, dissection 3.7% and death 10.8%. Nearly 80% of ruptures are in women.
+**Natural history.** Descending aneurysms grow about 0.19 cm a year and ascending ones 0.07. Once the aorta reaches 6 cm the yearly rates are rupture 3.6%, dissection 3.7% and death 10.8% (Elefteriades, Ann Thorac Surg 2002, abstract; the book prints 7 cm). Nearly 80% of ruptures are in women.
 
 **Indications.** Over 6 cm; growth over 1 cm a year; 5.0 cm in connective tissue disease; any symptoms.
 

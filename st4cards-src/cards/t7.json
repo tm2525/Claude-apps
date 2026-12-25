@@ -477,7 +477,7 @@
  },
  {
   "q": "What operation is done for recurrent pneumothorax, when is surgery triggered, and what are recurrence rates?",
-  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after about **3 to 5 days**\n- Recurrence after VATS pleurectomy **1 to 5%**; after drainage alone about **30%** (first primary)\n- Flying: not until radiological resolution, commonly **a further week**; diving barred unless **bilateral pleurectomy**",
+  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after **5 to 7 days** (BTS 2023; was 3 to 5 in 2010)\n- Recurrence after VATS pleurectomy **1 to 5%**; after drainage alone about **30%** (first primary)\n- Flying: not until radiological resolution, commonly **a further week**; diving barred unless **bilateral pleurectomy**",
   "sec": "Spontaneous pneumothorax: BTS 2023",
   "src": "Surgical points from memory (not checked)",
   "tag": "technique"
@@ -694,7 +694,7 @@
  },
  {
   "q": "What does ESC 2024 recommend about long-term anticoagulation after POAF, and how does it differ from 2020?",
-  "a": "- Long-term OAC **should be considered (IIa B)** in POAF after **cardiac and non-cardiac** surgery at raised thromboembolic risk, once bleeding risk settled\n- ESC 2020: \"may be considered\" (**IIb B**) and only after cardiac surgery\n- Evidence observational; RCTs ongoing",
+  "a": "- Long-term OAC **should be considered (IIa B)** in POAF after **cardiac and non-cardiac** surgery at raised thromboembolic risk, once bleeding risk settled\n- ESC 2020: **IIa** after non-cardiac surgery, only **IIb** after cardiac surgery\n- Evidence observational; RCTs ongoing",
   "sec": "Atrial fibrillation after thoracic surgery: AATS 2014 guideline, ESC 2024 update and COP-AF",
   "src": "AATS 2014 POAF guideline, treatment",
   "tag": "guideline"

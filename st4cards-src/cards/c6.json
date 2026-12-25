@@ -512,7 +512,7 @@
  },
  {
   "q": "What is the natural history of descending aneurysms, and what are the indications for thoracoabdominal repair?",
-  "a": "- Growth: descending **0.19 cm/yr**, ascending **0.07**\n- At **7 cm**/year: rupture 3.6%, dissection 3.7%, death **10.8%**\n- ~**80%** of ruptures in women\nIndications:\n- **>6 cm**; growth **>1 cm/yr**; **5.0 cm** in CTD; any symptoms",
+  "a": "- Growth: descending **0.19 cm/yr**, ascending **0.07**\n- Yearly risk once the aorta reaches **6 cm** (Yale 2002): rupture 3.6%, dissection 3.7%, death **10.8%**\n- ~**80%** of ruptures in women\nIndications:\n- **>6 cm**; growth **>1 cm/yr**; **5.0 cm** in CTD; any symptoms",
   "sec": "Type B dissection, root, ascending, arch and thoracoabdominal aneurysms: textbook account",
   "src": "TSRA Review 3rd ed. ch. 76 to 81",
   "tag": "number"
@@ -1345,7 +1345,7 @@
  },
  {
   "q": "What medical management does TSRA ch. 53 give before theatre, and how do the guidelines differ?",
-  "a": "- Operate now; short delay for CT only if stable\n- Chapter: short-acting beta-blocker to HR **≤60**, then vasodilator to systolic **90 to 120**, analgesia\n- ESC 2024, EACTS/STS 2024: systolic **100 to 120**, HR **60 to 80**; AATS 2021: 100 to 120, HR <60\n- Focal neurology: head CT\n- Relative contraindications: coma or dense deficit, age >80, major comorbidity",
+  "a": "- Operate now; short delay for CT only if stable\n- Chapter: short-acting beta-blocker to HR **≤60**, then vasodilator to systolic **90 to 120**, analgesia\n- ESC 2024: systolic **under 120**, HR **60 or less** (I B). EACTS/STS 2024: **100 to 120**, HR **60 to 80**. AATS 2021: 100 to 120, HR <60\n- Focal neurology: head CT\n- Relative contraindications: coma or dense deficit, age >80, major comorbidity",
   "sec": "Viva case: acute type A aortic dissection (TSRA Clinical Scenarios ch. 53)",
   "src": "TSRA Clinical Scenarios ch. 53; ESC 2024; EACTS/STS 2024; AATS 2021",
   "tag": "viva"
@@ -1737,7 +1737,7 @@
  },
  {
   "q": "What does EACTS/STS 2024 say about D-dimer, untreated mortality and endovascular repair in acute type A dissection?",
-  "a": "- 'Great Masquerader'\n- **Negative D-dimer rules out** dissection (sensitive, not specific); >500 ng/ml helps identify suspects\n- Untreated early mortality **0.5% per hour**\n- Postoperative mortality now **15 to 18%**\n- Endovascular only in compassionate inoperable cases: root unsuited",
+  "a": "- 'Great Masquerader'\n- **Negative D-dimer** makes dissection unlikely **only if ADD risk score is 0 to 1**; score **2 or more goes straight to CT** whatever the D-dimer; >500 ng/ml helps identify suspects\n- Untreated early mortality **0.5% per hour**\n- Postoperative mortality now **15 to 18%**\n- Endovascular only in compassionate inoperable cases: root unsuited",
   "sec": "EACTS/STS 2024 aortic guideline (3): acute aortic syndromes, type A and non-A non-B dissection",
   "src": "EACTS/STS 2024 (Czerny), full PDF read",
   "tag": "number"
@@ -3214,7 +3214,7 @@
  },
  {
   "q": "What is the natural history of thoracic aortic aneurysms in ESC 2024?",
-  "a": "- At **57.5 mm**: yearly rupture **3.6%**, dissection **3.7%**, death **10.8%**\n- DTA/TAAA growth **1.9 to 3.4 mm/yr**, faster >50 mm\n- Untreated DTA aneurysm: 5-yr survival ~**54%**; rupture leading cause\n- AAE risk rises sharply at **60 mm**\n- Rupture RF: HTAD, >50 mm, HTN, smoking, COPD, symptoms, chronic dissection, age",
+  "a": "- At **57.5 mm** as quoted (the original Yale paper says **6 cm**): yearly rupture **3.6%**, dissection **3.7%**, death **10.8%**\n- DTA/TAAA growth **1.9 to 3.4 mm/yr**, faster >50 mm\n- Untreated DTA aneurysm: 5-yr survival ~**54%**; rupture leading cause\n- AAE risk rises sharply at **60 mm**\n- Rupture RF: HTAD, >50 mm, HTN, smoking, COPD, symptoms, chronic dissection, age",
   "sec": "ESC 2024 aortic guideline: aortic atheroma, aneurysm definitions, natural history and surveillance",
   "src": "ESC 2024 PAAD (Mazzolai), sections 9.1 to 9.2.4",
   "tag": "number"

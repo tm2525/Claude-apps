@@ -589,7 +589,7 @@
  },
  {
   "q": "How is mitral prosthetic thrombosis and periprosthetic leak managed?",
-  "a": "- **Thrombosis**: thrombus **<3 mm**: anticoagulation ± thrombolysis; larger: thrombectomy or replacement\n- **PVL**: competent valve: direct repair; significant dehiscence or dysfunction: excise and reconstruct",
+  "a": "- **Thrombosis**: small: anticoagulation ± thrombolysis; larger: thrombectomy or replacement. The book prints a **3 mm** cut-off; not confirmed, and guidelines use **10 mm** for non-obstructive thrombus\n- **PVL**: competent valve: direct repair; significant dehiscence or dysfunction: excise and reconstruct",
   "sec": "Reoperative mitral valve surgery (TSRA)",
   "src": "TSRA Review 3rd ed. ch. 62 (read in full)",
   "tag": "decision"

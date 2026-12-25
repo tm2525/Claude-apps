@@ -2458,7 +2458,7 @@
  },
  {
   "q": "What is the work-up and drug preparation before LVAD implant (TSRA ch. 65)?",
-  "a": "- As for transplant: R and L catheter, echo, non-contrast CT, CTCA if over 6 months after CABG, cultures and MRSA within 72 h, replace old lines\n- Stop SC heparin **48 h**, IV anticoagulants **6 h** before; INR under **2.0** (first) or **1.5** (redo)\n- Clopidogrel off **5 days**, ticagrelor **7 days**\n- Hold ACEi, ARB, long-acting beta-blocker **72 h** (vasoplegia)",
+  "a": "- As for transplant: R and L catheter, echo, non-contrast CT, CTCA if over 6 months after CABG, cultures and MRSA within 72 h, replace old lines\n- Stop SC heparin **48 h**, IV anticoagulants **6 h** before; INR under **2.0** (first) or **1.5** (redo)\n- Clopidogrel off **5 days**, ticagrelor **3 days**, prasugrel **7 days** (EACTS 2024; the book prints 7 for ticagrelor)\n- Hold ACEi, ARB, long-acting beta-blocker **72 h** (vasoplegia)",
   "sec": "Viva case: durable LVAD from work-up to pump exchange (TSRA Clinical Scenarios ch. 65)",
   "src": "TSRA Clinical Scenarios ch. 65 (read in full)",
   "tag": "decision"
@@ -2654,7 +2654,7 @@
  },
  {
   "q": "What are the ACC/AHA classes for IABP indications and the contraindications (TSRA ch. 121)?",
-  "a": "- AMI with cardiogenic shock: **IIa**\n- Elective adjunct to high-risk PCI: **IIb** (up to 34% less long-term mortality in studies)\n- AMI without shock: conflicting\n- Contraindications: AR, dissection, aneurysm, **septic shock**, severe PVD, aortic stents or grafts",
+  "a": "- AMI with cardiogenic shock: IIa in the book, **now class 3, no benefit, for routine use** (ACC/AHA 2025; ESC also III)\n- Elective adjunct to high-risk PCI: **IIb** (up to 34% less long-term mortality in studies)\n- AMI without shock: conflicting\n- Contraindications: AR, dissection, aneurysm, **septic shock**, severe PVD, aortic stents or grafts",
   "sec": "Mechanical circulatory support in the ICU: IABP, Impella, TandemHeart, CentriMag (TSRA ch. 121)",
   "src": "TSRA Review 3rd ed. ch. 121 (read in full)",
   "tag": "guideline"
@@ -2682,7 +2682,7 @@
  },
  {
   "q": "Compare the Impella models by flow, insertion and approved duration.",
-  "a": "- **2.5**: up to 2.5 L/min, percutaneous (about 4 days, symbol missing in source)\n- **CP**: up to 3.0 L/min, percutaneous\n- **5.0/LD**: 5.0 L/min, surgical; up to **14 days**\n- **5.5**: peak 6 L/min, surgical; up to 14 days\n- **RP**: up to 4 L/min, femoral vein across pulmonary valve",
+  "a": "- **2.5**: up to 2.5 L/min, percutaneous (about 4 days, symbol missing in source)\n- **CP**: about 3.5, peak 4.3 L/min (this chapter prints 3.0), percutaneous\n- **5.0/LD**: 5.0 L/min, surgical; up to **14 days**\n- **5.5**: peak 6 L/min, surgical; up to 14 days\n- **RP**: up to 4 L/min, femoral vein across pulmonary valve",
   "sec": "Mechanical circulatory support in the ICU: IABP, Impella, TandemHeart, CentriMag (TSRA ch. 121)",
   "src": "TSRA Review 3rd ed. ch. 121 (read in full)",
   "tag": "technique"

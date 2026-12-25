@@ -1116,7 +1116,7 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 
 ### Heparins, fondaparinux and bridging
 - LMWH and UFH peak 2–4 h after subcutaneous dosing; LMWH half-life about 5 h with normal renal function. LMWH is monitored by anti-Xa; protamine only partly reverses LMWH.
-- Fondaparinux: synthetic Xa inhibitor, half-life about 20 h (17–21 h), no antidote. Stop **≥24 h** before major surgery; restart after **48 h**. Not for bridging except with a history of HIT.
+- Fondaparinux: synthetic Xa inhibitor, half-life about 20 h (17–21 h), no antidote. Stop **≥24 h** before major surgery as printed; that is barely one half-life, and standard tables allow **36 to 42 h** after a prophylactic dose, longer after a treatment dose; restart after **48 h**. Not for bridging except with a history of HIT.
 - BRIDGE (1884 AF patients off warfarin, dalteparin vs placebo): thromboembolism 0.3% vs 0.4%; major bleeding **3.2% vs 1.3%**. Excluded mechanical valves and stroke/TIA within 12 weeks.
 - Bridge only high thrombotic risk: mechanical valve, AF with rheumatic valve disease, acute thrombotic event within 12 weeks, acquired or congenital prothrombotic defect, LV apical thrombus.
 - Start bridging when the INR or DOAC level falls below the therapeutic range. Stop IV UFH **2–4 h** before surgery; stop LMWH **≥12 h** before (last twice-daily dose about 14 h before can still leave high anti-Xa activity).

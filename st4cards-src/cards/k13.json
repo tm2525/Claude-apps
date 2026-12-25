@@ -1,7 +1,7 @@
 [
  {
   "q": "When should warfarin be stopped before elective cardiac surgery, and what if the INR is high the day before?",
-  "a": "- Stop **at least 4 days** before; **INR ≤1.5** on the day (**I B**)\n- INR **>1.8 the day before**: **vitamin K 1 to 2.5 mg** IV or oral",
+  "a": "- Stop **at least 4 days** before (usual UK instruction 5); **INR ≤1.5** on the day (**I B**)\n- INR **>1.8 the day before**: **vitamin K 1 to 2.5 mg** IV or oral",
   "sec": "Anticoagulants: stopping before cardiac surgery",
   "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
   "tag": "drug"
@@ -29,7 +29,7 @@
  },
  {
   "q": "When do you stop IV UFH, LMWH and fondaparinux before cardiac surgery?",
-  "a": "- **IV UFH**: 2 to 4 h before, check aPTT (**I C**)\n- **LMWH**: last dose **12 to 24 h** before by type (**I B**); twice-daily enoxaparin 14 h before can leave high anti-Xa\n- **Fondaparinux**: half-life 17–21 h, no antidote; stop **≥24 h** before; not for bridging except HIT history",
+  "a": "- **IV UFH**: 2 to 4 h before, check aPTT (**I C**)\n- **LMWH**: last dose **12 to 24 h** before by type (**I B**); twice-daily enoxaparin 14 h before can leave high anti-Xa\n- **Fondaparinux**: half-life 17–21 h, no antidote; PBM 2024 prints ≥24 h, but that is barely one half-life: allow **36 to 42 h** after a prophylactic dose, longer after treatment dose; not for bridging except HIT history",
   "sec": "Anticoagulants: stopping before cardiac surgery",
   "src": "Cardiac 10; EACTS 2024 medication; PBM 2024",
   "tag": "drug"
@@ -64,7 +64,7 @@
  },
  {
   "q": "How do you manage a high INR in a patient on warfarin who is not bleeding (ESC/EACTS 2025)?",
-  "a": "- INR **4.5 to 10**: withhold; **oral vitamin K adds nothing**\n- INR **>10**: **oral vitamin K1 2.0 to 3.0 mg**",
+  "a": "- INR **4.5 to 10**: withhold; **oral vitamin K adds nothing**\n- INR **>10**: **oral vitamin K1 2.0 to 3.0 mg**\n- UK practice: oral vitamin K once INR is **over 8**, even without bleeding",
   "sec": "Anticoagulant reversal",
   "src": "Cardiac 10; ESC/EACTS 2025",
   "tag": "drug"
@@ -239,14 +239,14 @@
  },
  {
   "q": "What is the amiodarone dose in cardiac arrest after cardiac surgery and for new AF?",
-  "a": "- Arrest: **300 mg IV central after 3 failed shocks**; **150 mg** more; then **900 mg over 24 h** (STS 2017)\n- New AF: **150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h** (Boyd)",
+  "a": "- Arrest: **300 mg IV central after 3 failed shocks**; **150 mg** more; then **900 mg over 24 h** (STS 2017)\n- New AF (UK): **300 mg over 10–60 min, then 900 mg over 24 h**\n- US regimen: **150 mg over 10 min, 1 mg/min for 6 h, 0.5 mg/min for 18 h** (Boyd)",
   "sec": "Antiarrhythmics",
   "src": "Cardiac 17; STS 2017; Cardiac 13; Boyd",
   "tag": "drug"
  },
  {
   "q": "What are the ESC 2022 oral and IV amiodarone regimens, and when should it be stopped?",
-  "a": "- Oral **200–400 mg/day** after loading **600–1200 mg/day for 8–10 days**\n- IV load **5 mg/kg**\n- Stop if **QTc >500 ms**\n- POAF prevention: may be considered (**IIb A**)",
+  "a": "- Oral **200–400 mg/day** after loading **600–1200 mg/day for 8–10 days**\n- IV load **5 mg/kg**\n- Stop if **QTc >500 ms**\n- POAF prevention: EACTS 2024 may be considered (**IIb A**); ESC 2024 and STS 2026 recommend it (**I**)",
   "sec": "Antiarrhythmics",
   "src": "Cardiac 18; ESC 2022 Table 8; Cardiac 7",
   "tag": "drug"
@@ -260,7 +260,7 @@
  },
  {
   "q": "Give the doses of lidocaine, adenosine and procainamide for arrhythmias.",
-  "a": "- **Lidocaine**: IV 50–200 mg bolus then 2–4 mg/min; arrest **1 mg/kg**\n- **Adenosine**: **6 mg**, repeated to a total of **18 mg**; avoid in pre-excitation\n- **Procainamide**: IV 100 mg bolus, repeat to 500–750 mg",
+  "a": "- **Lidocaine**: IV 50–200 mg bolus then 2–4 mg/min; arrest **1 mg/kg**\n- **Adenosine**: **6 mg, then 12 mg, then 18 mg** (RCUK); avoid in pre-excitation\n- **Procainamide**: IV 100 mg bolus, repeat to 500–750 mg",
   "sec": "Antiarrhythmics",
   "src": "Cardiac 18; ESC 2022; Cardiac 17; Cardiac 13; Boyd",
   "tag": "drug"
@@ -351,7 +351,7 @@
  },
  {
   "q": "What antibiotic prophylaxis is given for CIED implant and heart transplant?",
-  "a": "- **CIED**: within 1 h, **flucloxacillin 1–2 g or cefazolin 1–2 g IV**; vancomycin 1–2 g over 60–90 min if allergic; **no post-op antibiotics (PADIT)**\n- **Heart transplant**: **piperacillin-tazobactam and vancomycin 2–4 days**; **valganciclovir 3 months**\n- IE dental prophylaxis: amoxicillin **2 g** (child 50 mg/kg)",
+  "a": "- **CIED**: within 1 h, **flucloxacillin 1–2 g or cefazolin 1–2 g IV**; vancomycin 1–2 g over 60–90 min if allergic; **no post-op antibiotics (PADIT)**\n- **Heart transplant**: **piperacillin-tazobactam and vancomycin 2–4 days**; **valganciclovir 3 months**\n- IE dental prophylaxis: amoxicillin **2 g** (ESC; child 50 mg/kg); UK oral dose is 3 g",
   "sec": "Antibiotic prophylaxis and redosing",
   "src": "Cardiac 8; ESC 2023; Cardiac 15; TSRA ch. 74; SDCEP",
   "tag": "drug"

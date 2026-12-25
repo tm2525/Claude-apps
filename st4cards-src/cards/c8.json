@@ -71,7 +71,7 @@
  },
  {
   "q": "What are the three separate indications for surgery in right-sided endocarditis (ESC 2023)?",
-  "a": "Any one is enough (not combined):\n- **Persistent bacteraemia** despite appropriate antibiotics\n- **RV dysfunction from acute severe TR** not responding to treatment\n- Residual tricuspid vegetation **>20 mm** after recurrent septic pulmonary emboli\n\nClass I to IIa (course pack correction)",
+  "a": "The course pack listed three; ESC 2023 has **five**, and any one is enough:\n- **RV dysfunction from acute severe TR** despite diuretics (I B)\n- Vegetation with **ventilation needed after recurrent pulmonary emboli** (I B)\n- Residual vegetation **>20 mm** after recurrent septic pulmonary emboli (I C)\n- **Left-sided involvement** as well (I C)\n- **Persistent bacteraemia** after at least 1 week of the right antibiotics (IIa C)",
   "sec": "Thresholds: Endocarditis and prosthetic valves",
   "src": "ESC 2023 endocarditis; course pack correction",
   "tag": "guideline"
@@ -204,7 +204,7 @@
  },
  {
   "q": "What is the endocarditis prophylaxis regimen for dental procedures?",
-  "a": "- Single dose, oral 30–60 min before: **amoxicillin 2 g** (child 50 mg/kg, max 2 g)\n- Penicillin allergy: clarithromycin or azithromycin 500 mg\n- IV: amoxicillin 2 g; allergy: cefazolin 1 g, ceftriaxone 1 g or clarithromycin\n- **Clindamycin dropped** (ESC 2023, AHA 2021)\n- Extractions/oral surgery: offer; gingival/periapical: consider\n- No chlorhexidine mouthwash",
+  "a": "- Single dose, oral 30–60 min before: **amoxicillin 2 g** (child 50 mg/kg, max 2 g)\n- Penicillin allergy: clarithromycin or azithromycin 500 mg\n- IV: amoxicillin 2 g; allergy: cefazolin 1 g or ceftriaxone 1 g, **but no cephalosporin after anaphylaxis, angioedema or urticaria**\n- **Clindamycin dropped** (ESC 2023, AHA 2021)\n- Extractions/oral surgery: offer; gingival/periapical: consider\n- No chlorhexidine mouthwash",
   "sec": "Preventing endocarditis after valve surgery: the guidelines",
   "src": "SDCEP; NICE (checked); clindamycin reason from memory",
   "tag": "drug"
@@ -484,7 +484,7 @@
  },
  {
   "q": "What organisms cause endocarditis by setting, and what does HACEK stand for?",
-  "a": "- Native: streptococci **70%**; staph 25%\n- Prosthetic: **coagulase-negative staph**\n- IVDU: S. aureus\n- Pacemakers: IE ~0.5%; 75% staph\n- HACEK: Haemophilus aphrophilus, Actinobacillus actinomycetemcomitans, Cardiobacterium hominis, Eikenella corrodens, Kingella kingae\n- Culture-negative 2–7%: fungi, fastidious, prior antibiotics",
+  "a": "- Native: TSRA gives streptococci **70%**, staph 25%; worldwide **S. aureus now leads**\n- Prosthetic: **coagulase-negative staph**\n- IVDU: S. aureus\n- Pacemakers: IE ~0.5%; 75% staph\n- HACEK: Haemophilus aphrophilus, Actinobacillus actinomycetemcomitans, Cardiobacterium hominis, Eikenella corrodens, Kingella kingae\n- Culture-negative 2–7%: fungi, fastidious, prior antibiotics",
   "sec": "Infective endocarditis (TSRA)",
   "src": "TSRA Review 3rd ed. ch. 67",
   "tag": "classification"
@@ -771,7 +771,7 @@
  },
  {
   "q": "How is MSSA endocarditis treated on native and prosthetic valves (ESC 2023)?",
-  "a": "- Native: (flu)cloxacillin 12 g/day or cefazolin 6 g/day for **4 to 6 weeks**, no gentamicin (I B)\n- Prosthetic: same + **rifampin ≥6 weeks + gentamicin 2 weeks** (I B)\n- Penicillin allergy: cefazolin (I B); if no beta-lactam possible, daptomycin + ceftaroline or fosfomycin (IIb C)\n- S. aureus prosthetic valve IE: mortality **>45%**, often needs early replacement",
+  "a": "- Native: (flu)cloxacillin 12 g/day or cefazolin 6 g/day for **4 to 6 weeks**, no gentamicin (I B)\n- Prosthetic: same + **rifampin ≥6 weeks + gentamicin 2 weeks** (I B)\n- Penicillin allergy, **non-immediate reaction only**: cefazolin (I B); if no beta-lactam possible, daptomycin + ceftaroline or fosfomycin (IIb C)\n- S. aureus prosthetic valve IE: mortality **>45%**, often needs early replacement",
   "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
   "src": "ESC 2023 endocarditis, Rec Table 8",
   "tag": "drug"
@@ -813,7 +813,7 @@
  },
  {
   "q": "What empirical antibiotics does ESC 2023 give for endocarditis by setting?",
-  "a": "- Start after three culture sets at 30-minute intervals\n- Community native or late prosthetic (≥12 months): ampicillin + ceftriaxone, or ampicillin + (flu)cloxacillin + gentamicin (IIa C)\n- **Early prosthetic (<12 months) or healthcare-associated**: vancomycin or daptomycin + gentamicin + rifampin (IIb C)\n- Penicillin allergy: cefazolin or vancomycin + gentamicin (IIb C)\n- Target once organism known, usually 24 to 48 h",
+  "a": "- Start after three culture sets at 30-minute intervals\n- Community native or late prosthetic (≥12 months): ampicillin + ceftriaxone, or ampicillin + (flu)cloxacillin + gentamicin (IIa C)\n- **Early prosthetic (<12 months) or healthcare-associated**: vancomycin or daptomycin + gentamicin + rifampin (IIb C)\n- Penicillin allergy: cefazolin (**non-immediate reaction only**) or vancomycin, + gentamicin (IIb C)\n- Target once organism known, usually 24 to 48 h",
   "sec": "Endocarditis: antimicrobial therapy part 2, staphylococci, enterococci, Gram-negatives, BCNIE, fungi and empirical therapy (ESC 2023)",
   "src": "ESC 2023 endocarditis, Rec Table 10",
   "tag": "drug"
@@ -1631,8 +1631,8 @@
   "tag": "drug"
  },
  {
-  "q": "Give the ESC 2023 empirical regimens for early prosthetic endocarditis, and for beta-lactam allergy.",
-  "a": "**Early prosthetic (<12 months) or healthcare-associated** (IIb C):\n- Vancomycin 30 mg/kg/day or daptomycin 10 mg/kg/day, + gentamicin 3 mg/kg/day + rifampin 900 to 1200 mg\n\n**Allergy, community native or late prosthetic** (IIb C):\n- Cefazolin 6 g/day in 3 doses, or vancomycin 30 mg/kg/day, + gentamicin 3 mg/kg/day",
+  "q": "Give the ESC 2023 empirical regimens for early prosthetic endocarditis, and for penicillin allergy.",
+  "a": "**Early prosthetic (<12 months) or healthcare-associated** (IIb C):\n- Vancomycin 30 mg/kg/day or daptomycin 10 mg/kg/day, + gentamicin 3 mg/kg/day + rifampin 900 to 1200 mg\n\n**Penicillin allergy, community native or late prosthetic** (IIb C):\n- Cefazolin 6 g/day in 3 doses (**non-immediate reaction only**), or vancomycin 30 mg/kg/day, + gentamicin 3 mg/kg/day",
   "sec": "ESC 2023 endocarditis: empirical antibiotics and outpatient (OPAT / oral step-down) therapy",
   "src": "ESC 2023 endocarditis, Rec Table 10",
   "tag": "drug"

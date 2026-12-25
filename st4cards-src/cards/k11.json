@@ -197,7 +197,7 @@
  },
  {
   "q": "What changed in the Duke-ISCVID 2023 endocarditis criteria?",
-  "a": "- **Molecular tests** (PCR, metagenomics) added to pathological criteria\n- **E. faecalis** now typical\n- Blood culture timing and separate sites no longer needed\n- **Cardiac CT and FDG-PET/CT** major imaging criteria\n- Echo minor criteria removed\n- **Operative inspection** a new major criterion\n- **CIED** a minor criterion",
+  "a": "- **Molecular tests** (PCR, metagenomics) added to pathological criteria\n- **E. faecalis** now typical\n- Blood culture timing and separate sites no longer needed\n- **Cardiac CT and FDG-PET/CT** major imaging criteria\n- **Operative inspection** a new major criterion\n- **CIED** a minor criterion",
   "sec": "Infection: endocarditis and sternal wound",
   "src": "Cardiac 8; AHA 2026 statement",
   "tag": "classification"

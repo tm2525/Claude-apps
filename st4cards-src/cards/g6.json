@@ -449,7 +449,7 @@
  },
  {
   "q": "What are the 2025 ACC/AHA recommendations on closing a VSD, duct or AVSD with raised PVR?",
-  "a": "- VSD, significant shunt, PVR >2 and <5: closure may be reasonable; AR can be addressed at closure\n- Duct with Eisenmenger or **PVR over 10**: do not close (3: harm, C-LD)\n- Duct, PVR 5 to 8, net L→R: consider with PH specialists\n- AVSD with Eisenmenger or PVR >10: do not close",
+  "a": "- VSD, significant shunt, PVR >2 and <5: closure **is reasonable (2a)**; AR can be addressed at closure\n- Duct with Eisenmenger or **PVR over 10**: do not close (3: harm, C-LD)\n- Duct, PVR 5 to 8, net L→R: consider with PH specialists\n- AVSD with Eisenmenger or PVR >10: do not close",
   "sec": "Checked against the 2025 ACC/AHA adult congenital guideline",
   "src": "ACC/AHA 2025 ACHD guideline",
   "tag": "guideline"

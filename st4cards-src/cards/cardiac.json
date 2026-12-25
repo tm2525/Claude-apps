@@ -50,7 +50,7 @@
  },
  {
   "q": "How are rhabdomyoma and fibroma distinguished and managed in children?",
-  "a": "- **Rhabdomyoma**: ventricles, **tuberous sclerosis**; often **regress**; operate only for obstruction or arrhythmia; everolimus for inoperable symptomatic cases\n- **Fibroma**: ventricular septum or free wall, single, **does not regress**; arrhythmia; resect, debulk or transplant; associated with **Gorlin syndrome**",
+  "a": "- **Rhabdomyoma**: ventricles, **tuberous sclerosis**; often **regress**; operate only for obstruction or arrhythmia; everolimus only in selected inoperable cases (case reports; not routine)\n- **Fibroma**: ventricular septum or free wall, single, **does not regress**; arrhythmia; resect, debulk or transplant; associated with **Gorlin syndrome**",
   "sec": "Cardiac tumours",
   "src": "ST4 course notes, cardiac tumours summary",
   "tag": "decision"
@@ -645,7 +645,7 @@
  },
  {
   "q": "What are the intraoperative elements of ERACS?",
-  "a": "- Antibiotic within **60 minutes** of incision\n- **Tranexamic acid**; skin bundle\n- Avoid hyperthermia on rewarming (**below 37.9 °C**)\n- Goal-directed fluids; **rigid sternal fixation** in high-risk sternums",
+  "a": "- Antibiotic within **60 minutes** of incision\n- **Tranexamic acid**; skin bundle\n- Rewarming: keep oxygenator outlet **at or below 37 °C** (EACTS/EACTAIC/EBCP 2024, I); **over 37.9 °C is harmful** (ERAS 2019)\n- Goal-directed fluids; **rigid sternal fixation** in high-risk sternums",
   "sec": "Perioperative management and ERACS",
   "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
   "tag": "technique"
@@ -659,7 +659,7 @@
  },
  {
   "q": "Which drugs should be stopped before cardiac surgery, and for how long, according to the ERACS table?",
-  "a": "- **Aspirin**: continue\n- **Ticagrelor 3**, **clopidogrel 5**, **prasugrel 7** days\n- **Warfarin 5 days**, bridge if mechanical valve\n- **DOAC 48 hours**, longer with renal impairment\n- **SGLT2 inhibitor 3 days** (ketoacidosis)\n- **ACE inhibitor**: omit on the day",
+  "a": "- **Aspirin**: continue\n- **Ticagrelor 3**, **clopidogrel 5**, **prasugrel 7** days\n- **Warfarin 5 days**, bridge if mechanical valve\n- **DOAC 48 hours**, longer with renal impairment\n- **SGLT2 inhibitor 3 days** (ketoacidosis)\n- **ACE inhibitor/ARB**: ERACS table omits on the day; EACTS 2024 says continuing should be considered (IIa B)",
   "sec": "Perioperative management and ERACS",
   "src": "ST4 notes, ERACS (handbook; ERAS/STS 2024 abstract only, bundle unverified)",
   "tag": "drug"

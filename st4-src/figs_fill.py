@@ -21270,8 +21270,8 @@ def d6_glenn_hemifontan():
     b += T(ox + 118, 46, 'SVC', 'f-s', 'start')
     b += T(ox + 175, 340, 'Hemi-Fontan', 'f-h')
     b += T(ox + 175, 360, ['RA-SVC opened onto the opened PAs;', 'dam keeps SVC flow out of the RA;', 'dam excised at lateral tunnel Fontan'], 'f-s')
-    b += box(10, 418, 700, 62, ['At 4 to 6 months, when PVR is at its nadir (Mussa: 4 to 5 months, saturation under 75%). SVC flow is about 25 to',
-                                '30% of output; saturation afterwards 85 to 90%. Persistent left SVC: bilateral Glenn. Extubate early;',
+    b += box(10, 418, 700, 62, ['At 4 to 6 months, when PVR is at its nadir (Mussa: 4 to 5 months, saturation under 75%). SVC flow is about half',
+                                'of output in infancy (35% later); saturation afterwards 85 to 90%. Persistent left SVC: bilateral Glenn. Extubate early;',
                                 'head up 30°. Hemi-Fontan is more demanding and prone to sinus node dysfunction but simplifies the Fontan.'], 'b0', 'f-s')
     return svg(490, b)
 
@@ -21310,7 +21310,7 @@ def d6_fontan_types():
     b += T(20, 54, 'RPA', 'f-s', 'start') + T(226, 54, 'LPA', 'f-s', 'end')
     b += box(10, 372, 345, 96, ['Lateral tunnel: less turbulence and energy', 'loss; more even hepatic flow to both lungs', '(helps prevent pulmonary AVMs)', 'Extracardiac: easier; no growth potential'], 'b0', 'f-s')
     b += box(365, 372, 345, 96, ['Fenestration: pop-off that keeps output up', 'while early pressures are high; fewer early', 'effusions; most close spontaneously; costs', 'cyanosis and a route for paradoxical embolism'], 'b1', 'f-s')
-    b += box(10, 478, 700, 40, 'Eligibility: adequate PAs · mean PA pressure under 15 mmHg · PVR under 4 WU/m² · competent AV valve · good ventricle', 'ok', 'f-s')
+    b += box(10, 478, 700, 40, 'Eligibility: adequate PAs · mean PA pressure under 15 mmHg · PVR under 4 WU·m² · competent AV valve · good ventricle', 'ok', 'f-s')
     return svg(528, b)
 
 
@@ -23001,7 +23001,7 @@ def d9_achalasia_hrm():
         else:
             b += T(x + 120, 120, ['no peristalsis', '(aperistalsis)'], 'f-s')
     b += T(12, top + 34, 'upper', 'f-s', 'start')
-    b += box(10, 262, w, 70, ['LES over 15 mmHg,', 'aperistalsis;', 'aganglionosis'], 'b0', 'f-s')
+    b += box(10, 262, w, 70, ['Raised IRP,', 'no peristalsis;', 'aganglionosis'], 'b0', 'f-s')
     b += box(10 + w + 17, 262, w, 70, ['As type I plus pressurisation;', 'best response (Heller', 'relief 93% in type II)'], 'ok', 'f-s')
     b += box(10 + 2 * (w + 17), 262, w, 70, ['Hardest to treat; ganglion', 'cells preserved; POEM can', 'tailor a long myotomy'], 'warn', 'f-s')
     return svg(342, b)
@@ -23530,7 +23530,7 @@ def d10_conduction():
     # labels
     b += line(140, 58, 160, 36) + T(164, 38, 'SA node: under the epicardium, lateral to the cavoatrial junction', 'f-s', 'start')
     b += T(456, 66, ['Dashed: three preferential', 'internodal pathways'], 'f-s', 'start')
-    b += line(220, 164, 450, 132) + T(456, 128, ['AV node: centre of the', 'triangle of Koch'], 'f-s', 'start')
+    b += line(220, 164, 450, 132) + T(456, 128, ['AV node: apex of the', 'triangle of Koch'], 'f-s', 'start')
     b += line(246, 200, 450, 192) + T(456, 186, ['His bundle pierces the right', 'trigone, then runs between', 'membranous and muscular septum'], 'f-s', 'start')
     b += line(386, 266, 450, 266) + T(456, 262, ['Left bundle fans on the left', 'septum: two branches to the', 'papillary muscle bases'], 'f-s', 'start')
     b += line(108, 328, 70, 404) + T(14, 422, 'Right bundle crosses the moderator band to the anterior papillary muscle', 'f-s', 'start')
@@ -24320,7 +24320,7 @@ def d11_aas_mortality():
                   'Mortality: operate or not, and by malperfusion bed', 270)
     b = b1 + f'<g transform="translate(0 {h1})">{b2}</g>'
     y = h1 + h2
-    b += T(12, y + 16, ['Untreated type A: about 50% die within 48 hours, 1 to 2% per hour. Malperfusion syndrome in about 30%.',
+    b += T(12, y + 16, ['Untreated type A: about 0.5% die per hour (IRAD; older teaching 1 to 2%). Malperfusion syndrome in about 30%.',
                        'Age alone is not an exclusion: all acute type A should be operated on.'], 'f-s', 'start')
     return svg(y + 52, b)
 
@@ -24543,7 +24543,7 @@ def d11_timing_bands():
             b += T((x1 + x2) / 2, y + 22, lab, 'f-s')
     y = 70 + 4 * 46
     b += box(190, y, 520, 40, 'TEVAR for uncomplicated type B with high-risk features: subacute phase, 14 to 90 days', 'b1', 'f-s')
-    b += T(12, y + 62, 'Untreated acute type A: mortality 1 to 2% per hour early on.', 'f-s', 'start')
+    b += T(12, y + 62, 'Untreated acute type A: about 0.5% per hour (IRAD); 1 to 2% is older teaching.', 'f-s', 'start')
     return svg(y + 74, b)
 
 
@@ -25640,7 +25640,7 @@ def d13_stopping_times():
             ('UFH infusion', 2, 4, 'b1', '2 to 4 h'),
             ('Abciximab', 12, None, 'b1', 'at least 12 h'),
             ('LMWH (bridging)', 12, 24, 'b1', '12 to 24 h'),
-            ('Fondaparinux', 24, None, 'b1', 'at least 24 h'),
+            ('Fondaparinux', 36, 42, 'b1', '36 to 42 h (printed: 24)'),
             ('DOAC (by drug and CrCl)', 48, 96, 'warn', '48 to 96 h'),
             ('Ticagrelor', 72, None, 'warn', 'at least 3 days'),
             ('Aspirin, high bleeding risk only', 72, 96, 'b1', '3 to 4 days'),
@@ -27070,7 +27070,7 @@ def d16_tricuspid_atresia():
     b += box(250, 180, 220, 108, ['Type 1, too much', 'lung flow (early heart', 'failure, risk of', 'pulmonary vascular', 'disease): PA band'], 'b0', 'f-s')
     b += box(490, 180, 220, 108, ['Type 2: systemic flow', 'limited by restrictive', 'VSD, coarctation or arch:', 'VSD enlargement, coarct', 'repair, DKS or Norwood'], 'warn', 'f-s')
     b += box(10, 300, 700, 44, ['Then superior cavopulmonary connection at 3 to 6 months (take down other sources of lung flow) and Fontan at',
-                                '24 to 48 months if PAs adequate, mean PA under 15 mmHg, PVR under 4 WU/m2, competent AV valve, good ventricle.'], 'b1', 'f-s')
+                                '24 to 48 months if PAs adequate, mean PA under 15 mmHg, PVR under 4 WU·m², competent AV valve, good ventricle.'], 'b1', 'f-s')
     return svg(354, b)
 
 
@@ -27659,9 +27659,9 @@ def d17_bronchoscopy_ebus():
     # right column
     rx = 470
     b += f'<rect x="{rx}" y="40" width="240" height="64" rx="9" class="f-b1"/>'
-    b += T(rx + 12, 60, 'EBUS order as given', 'f-h', 'start')
-    b += T(rx + 12, 78, ['11R, 10R, 7, 4R, 2R, then 11L,', '10L, 4L, 2L'], 'f-s', 'start')
-    b += box(rx, 114, 240, 46, ['Fresh needle when changing sides;', 'about 10 passes a station'], 'ok', 'f-s')
+    b += T(rx + 12, 60, 'EBUS: N3, then N2, then N1', 'f-h', 'start')
+    b += T(rx + 12, 78, ['Numbers show the Primer list only:', '11R up to 2R, then 11L up to 2L'], 'f-s', 'start')
+    b += box(rx, 114, 240, 46, ['Fresh needle when changing sides;', '3 aspirations a station (ESTS 2014)'], 'ok', 'f-s')
     b += box(rx, 170, 240, 64, ['Lavage: 30 to 50 mL saline wedged', 'at subsegmental level, preferably', 'lingula or middle lobe'], 'b0', 'f-s')
     b += box(rx, 244, 240, 84, ['Rigid: lift the epiglottis with the', 'bevel, rotate through the cords, turn', 'the head to the side examined; FiO2', '40% or less with laser or diathermy'], 'b0', 'f-s')
     b += box(rx, 338, 240, 64, ['Rigid when: foreign body, obstructing', 'tumour, massive haemoptysis, stent,', 'stricture dilatation'], 'warn', 'f-s')
@@ -27850,7 +27850,7 @@ def d17_osimertinib_stages():
         b += line(x + 10, 176, x + w - 10, 176, 'f-grid')
         b += T(x + w / 2, 200, res, 'f-s')
     b += box(10, 322, 700, 62, ['Test before treating: a resectable EGFR-mutant tumour does not go down the neoadjuvant chemo-immunotherapy',
-                                'pathway; options are surgery then osimertinib (with adjuvant chemotherapy where indicated; NICE TA761),',
+                                'pathway; options are surgery then osimertinib (with adjuvant chemotherapy where indicated; NICE TA1043, replacing TA761),',
                                 'or neoadjuvant osimertinib where available. Osimertinib 80 mg daily; also penetrates the brain'], 'warn', 'f-s')
     return svg(394, b)
 
@@ -31034,9 +31034,9 @@ def d23_fluids_numbers():
     # body water bar
     x0, wbar = 20, 680
     b += f'<rect x="{x0}" y="44" width="{wbar}" height="30" rx="6" class="f-track"/>'
-    tbw = wbar * 2 / 3
+    tbw = wbar * 0.6
     b += f'<rect x="{x0}" y="44" width="{tbw:.1f}" height="30" rx="6" class="f-b1"/>'
-    b += T(x0 + tbw / 2, 64, 'Total body water: two-thirds of weight', 'f-s') + T(x0 + tbw + (wbar - tbw) / 2, 64, 'Rest of weight', 'f-s')
+    b += T(x0 + tbw / 2, 64, 'Total body water: about 60% of weight', 'f-s') + T(x0 + tbw + (wbar - tbw) / 2, 64, 'Rest of weight', 'f-s')
     icf = tbw * 2 / 3
     b += f'<rect x="{x0}" y="86" width="{icf:.1f}" height="30" rx="6" class="f-b0"/>' + T(x0 + icf / 2, 106, 'Intracellular: two-thirds of water', 'f-s')
     ecf_x = x0 + icf + 3
@@ -31044,9 +31044,9 @@ def d23_fluids_numbers():
     b += f'<rect x="{ecf_x:.1f}" y="86" width="{ecf_w:.1f}" height="30" rx="6" class="f-ok"/>' + T(ecf_x + ecf_w / 2, 106, 'Extracellular: third', 'f-s')
     ex0, exw = 260, 440
     b += f'<path d="M{ecf_x:.1f} 118 L{ex0} 128 M{x0 + tbw:.1f} 118 L{ex0 + exw} 128" class="f-dash"/>'
-    inter = exw * 2 / 3
-    b += f'<rect x="{ex0}" y="130" width="{inter - 3:.1f}" height="30" rx="6" class="f-ok"/>' + T(ex0 + inter / 2, 150, 'Interstitial: two-thirds', 'f-s')
-    b += f'<rect x="{ex0 + inter:.1f}" y="130" width="{exw - inter:.1f}" height="30" rx="6" class="f-warn"/>' + T(ex0 + inter + (exw - inter) / 2, 150, 'Plasma: one third', 'f-s')
+    inter = exw * 3 / 4
+    b += f'<rect x="{ex0}" y="130" width="{inter - 3:.1f}" height="30" rx="6" class="f-ok"/>' + T(ex0 + inter / 2, 150, 'Interstitial: three-quarters', 'f-s')
+    b += f'<rect x="{ex0 + inter:.1f}" y="130" width="{exw - inter:.1f}" height="30" rx="6" class="f-warn"/>' + T(ex0 + inter + (exw - inter) / 2, 150, 'Plasma: a quarter', 'f-s')
     b += T(ex0 - 10, 150, 'The extracellular third, opened out:', 'f-s', 'end')
     # hourly fluid rule
     b += T(12, 190, 'Hourly maintenance: 110 mL an hour at 70 kg', 'f-h', 'start')
@@ -31609,8 +31609,8 @@ def d25_action_potential():
     b += arrow(620, 150, 625, 180) + T(618, 128, ['Spontaneous', 'phase 4 rise'], 'f-s')
     # phase legend
     rows = [('0', 'Fast sodium channels open'),
-            ('1', 'L-type calcium channels open'),
-            ('2', 'Plateau: potassium out balances calcium in'),
+            ('1', 'Sodium channels close; brief potassium out (the notch)'),
+            ('2', 'Plateau: L-type calcium in balances potassium out'),
             ('3', 'More potassium channels open; calcium channels close'),
             ('4', 'Resting potential kept by the sodium-potassium pump (3 sodium out, 2 potassium in)')]
     y = 280
@@ -33706,7 +33706,7 @@ def d41_penn_geraada():
         b += _d41_rect(X(a) + 1, y + 16, X(z) - X(a) - 2, 32, cls) + T((X(a) + X(z)) / 2, y + 37, lab, 'f-s')
     for v in (0, 15, 30):
         b += T(X(v), y + 64, f'{v}%', 'f-s')
-    b += T(12, y + 86, 'Untreated acute type A: mortality 1 to 2% per hour early on.', 'f-s', 'start')
+    b += T(12, y + 86, 'Untreated acute type A: about 0.5% per hour (IRAD); 1 to 2% is older teaching.', 'f-s', 'start')
     return svg(y + 98, b)
 
 
@@ -34063,7 +34063,7 @@ def d42_shock_numbers():
 
 def d42_low_output_order():
     b = _d42_title('Low output: the TSRA ch. 47 order of work, with the figure that triggers each step')
-    steps = [('1 Fill', ['Venous or wedge', 'target 18 to 20'], 'b1'),
+    steps = [('1 Fill', ['CVP 10 to 12;', 'wedge under 18'], 'b1'),
              ('2 Pace', ['90 to 100'], 'b1'),
              ('3 Inotrope', ['If index', 'under 2.0'], 'b1'),
              ('4 Resistance', ['Dilate: SVR over 1500', 'with high pressure.', 'Constrict: SVR under 800'], 'b1'),
@@ -35267,7 +35267,7 @@ def d43_ctr_map():
     b += _d43_lb(446, 226, 264, 90, ['Peripheral, solid component 2 cm or', 'less, outer third; pure GGO excluded;', '697 randomised. Entry by solid size,', 'not CTR, so not drawn on the map'],
              'b0', 'CALGB 140503')
     b += _d43_t(12, 362, ['Margin: at least 2 cm or at least the tumour diameter (margin-to-tumour ratio 1 or more).',
-                      'Convert to lobectomy: positive nodes, inadequate margin, high-risk histology (STAS, micropapillary or solid pattern).',
+                      'Convert to lobectomy: positive nodes, inadequate margin, or MDT advice for micropapillary or solid. Not STAS alone.',
                       'NICE: sublobar only if lobectomy is declined or contraindicated, T1a to T2b N0 M0 (1.5.5).'])
     return svg(404, b)
 
@@ -35631,7 +35631,7 @@ def d43_smoking_timeline():
         y += 30 + len(ls) * 15 + 14
     for a, z in zip(ys, ys[1:]):
         b += line(x, a + 9, x, z - 9)
-    b += _d43_lb(10, y + 4, 700, 62, ['Most effective with behavioural support: varenicline, combination NRT, nicotine e-cigarettes (1.12.7 to 1.12.8)',
+    b += _d43_lb(10, y + 4, 700, 62, ['Most effective with behavioural support: varenicline, cytisinicline, combination NRT, e-cigarettes (1.12.7 to 1.12.8)',
                                   'Remove nicotine patches 24 hours before microvascular reconstructive surgery (1.14.16)'],  'b0', 'Also, NICE NG209')
     b += _d43_t(12, y + 86, 'The "do not postpone surgery" wording is NG122 1.3.3; it was not found in the parts of NG209 read.')
     return svg(y + 98, b)
@@ -36110,8 +36110,8 @@ def d44_retained_timeline():
     b += line(x0, y, x1, y)
     for d in (0, 3, 5, 7, 14):
         b += line(X(d), y - 5, X(d), y + 5) + T(X(d), y - 12, 'Injury' if d == 0 else f'Day {d}', 'f-s')
-    rows = [(0, 3, 'warn', 'VATS within 72 hours (level II)', 'TSRA ch. 115'),
-            (3, 7, 'b1', 'VATS ideally within 3 to 7 days', 'Thoracic summary'),
+    rows = [(0, 3, 'b0', 'VATS within 72 hours', 'TSRA ch. 115'),
+            (3, 7, 'ok', 'Early VATS, first 3 to 7 days', 'EAST level 2'),
             (3, 5, 'b0', '3 to 5 days, over 300 to 500 mL clot', 'Atlas draft (not checked)'),
             (7, 14, 'ok', 'Subacute, high risk: intrapleural thrombolysis acceptable (level III)', 'TSRA ch. 115')]
     yy = y + 18
@@ -36372,11 +36372,11 @@ def d44_manometry():
         yy += 33
     yy += 14
     w = 168
-    cells = [(['Distal contractile', 'integral', '500 to 5000 normal'], 'b0'), (['pH study', 'pH under 4 for over', '4.3% of the time'], 'b0'),
+    cells = [(['Distal contractile', 'integral', '450 to 8000 normal'], 'b0'), (['pH study', 'pH under 4 for over', '4.3% of the time'], 'b0'),
              (['DeMeester score', '14.72 or more', '(TSRA: over 14.7)'], 'b0'), (['LES length', '2.6 to 5.4 cm;', 'intra-abdominal 1 to 4 cm'], 'b0')]
     for i, (t, cls) in enumerate(cells):
         b += _d44_cell(10 + i * (w + 9.3), yy, w, 62, t, cls)
-    b += _d44_note(yy + 80, 'Achalasia type I: LES over 15 mmHg with aperistalsis. TSRA ch. 34 and 35; Thoracic 10 for IRP, DCI and pH study.')
+    b += _d44_note(yy + 80, 'Achalasia type I: raised IRP with failed peristalsis. TSRA ch. 34 and 35; Thoracic 10 for IRP, DCI and pH study.')
     return svg(yy + 92, b)
 
 
@@ -36496,7 +36496,7 @@ def d44_mgtx():
     b = _d44_head('MGTX: thymectomy in non-thymomatous myasthenia gravis')
     b += _d44_cell(10, 34, 700, 42, ['Who was enrolled: AChR antibody positive, generalised (MGFA class 2 to 4), disease under 5 years,',
                                 'age 18 to 65, no thymoma'], 'b0')
-    y, o = _d44_bars(84, [('Thymectomy plus prednisone', 32, 'ok', '32 mg'), ('Prednisone alone', 54, 'warn', '54 mg')], 60,
+    y, o = _d44_bars(84, [('Thymectomy plus prednisone', 44, 'ok', '44 mg'), ('Prednisone alone', 60, 'warn', '60 mg')], 60,
                  'Alternate-day prednisone at 3 years (NEJM 2016); QMG score 2.85 points lower with surgery', 230, span=330)
     b += o
     y, o = _d44_bars(y, [('Thymectomy plus prednisone', 88, 'ok', '88%'), ('Prednisone alone', 58, 'warn', '58%')], 100,
@@ -37182,8 +37182,8 @@ def d45_neonatal_transition():
     b += line(xb, 44, xb, yb) + line(xb, yb, 700, yb)
     b += '<path d="M90 64 C170 70 240 160 650 176" class="f-cut"/>'
     b += _d45_dot(90, 64, 5) + _d45_dot(650, 176, 5)
-    b += T(102, 58, 'PVR about 8 WU/m²', 'f-h', 'start')
-    b += T(704, 150, '2 WU/m² at 8 weeks', 'f-h', 'end') + T(704, 134, 'TSRA ch. 88:', 'f-s', 'end')
+    b += T(102, 58, 'PVR about 8 WU·m²', 'f-h', 'start')
+    b += T(704, 150, '2 WU·m² at 8 weeks', 'f-h', 'end') + T(704, 134, 'TSRA ch. 88:', 'f-s', 'end')
     b += line(x6, 92, x6, yb, 'f-dash') + _d45_small(x6 - 40, 70, ['Course slides: adult', 'levels by about 6 weeks'], 'middle')
     for x, lab in [(xb, 'Birth'), (x48, '48 h'), (x6, '6 weeks'), (x8, '8 weeks')]:
         b += line(x, yb, x, yb + 6) + T(x, yb + 21, lab, 'f-n')
@@ -37191,9 +37191,9 @@ def d45_neonatal_transition():
     y = yb + 34
     b += T(16, y + 22, 'Duct', 'f-h', 'start')
     b += _d45_r(xb, y, x48 - xb, 34, 'b1', 0) + T((xb + x48) / 2, y + 22, 'closing', 'f-s')
-    b += _d45_r(xa, y, xc - xa, 34, 'ok', 0) + T((xa + xc) / 2, y + 22, '2 to 4 days', 'f-s')
+    b += _d45_r(xa, y, xc - xa, 34, 'ok', 0) + T((xa + xc) / 2, y + 22, '', 'f-s')
     b += line(x48, y - 4, x48, y + 38, 'f-cut')
-    b += _d45_small(x48 - 6, y + 54, '90% closed at 48 h', 'middle') + _d45_small(xc + 10, y + 22, 'functional closure at 2 to 4 days (TSRA ch. 88)')
+    b += _d45_small(x48 - 6, y + 54, '90% closed at 48 h', 'middle') + _d45_small(xc + 10, y + 22, 'closed in nearly all by 2 to 4 days (TSRA ch. 88)')
     y += 72
     b += T(12, y + 8, 'Targets after congenital heart surgery (TSRA ch. 119)', 'f-h', 'start')
     y += 18
@@ -37236,7 +37236,7 @@ def d45_qpqs_sampling():
     s, _ = _d45_strip(10, y + 10, 700, 44, [(1, 'ok', ['operable'], 'Under about 4'), (1, 'b1', ['grey zone'], '4 to 8'), (1, 'warn', ['inoperable'], 'Over about 8')])
     b += s
     y += 68
-    b += _d45_small(12, y, ['Checked TSRA figures: irreversible above 8 to 10 WU/m² (ch. 88); VSD repair contraindicated above 8 not falling with',
+    b += _d45_small(12, y, ['Checked TSRA figures: irreversible above 8 to 10 WU·m² (ch. 88); VSD repair contraindicated above 8 not falling with',
                         'nitric oxide or 100% oxygen (ch. 93); ASD: fixed 8 to 12 despite vasodilator challenge (ch. 92).'])
     return svg(y + 28, b)
 
@@ -37408,7 +37408,7 @@ def d45_zscore_line():
                        (4, 76, 'Turner, over 4 without risk factors: surgery')]:
         b += line(X(z), ya + 5, X(z), ya + yy, 'f-cut') + T(X(z) - 8, ya + yy + 4, txt, 'f-s', 'end')
     y = ya + 96
-    b += _d45_cell(10, y, 345, 56, 'b0', ['Z below 2.5 to 3.0 (as printed): very unlikely', 'to be competent (TSRA ch. 102)'], 'Mitral valve area')
+    b += _d45_cell(10, y, 345, 56, 'b0', ['Z below −2.5 to −3.0: very unlikely', 'to be competent (TSRA ch. 102)'], 'Mitral valve area')
     b += _d45_cell(365, y, 345, 56, 'b0', ['ASI over 23 mm/m² is the alternative to', 'Z over 3.5 (ESC 2024 aorta)'], 'Turner: indexed size')
     return svg(y + 66, b)
 
@@ -37736,8 +37736,8 @@ def d46_aast_heart():
     rows = [('1', ['Minor ECG change'], ['Pericardial wound only'], 'ok'),
             ('2', ['Heart block or ischaemic change', 'without failure'], ['Tangential, up to the endocardium;', 'no tamponade'], 'b0'),
             ('3', ['Sustained arrhythmia, or structural', 'injury without failure'], ['Tangential, with tamponade'], 'b0'),
-            ('4', ['Structural injury with failure;', 'aortic or mitral dysfunction'], ['RV or atrial rupture;', 'proximal coronary occlusion'], 'b1'),
-            ('5', None, ['LV rupture; stellate injury with under 50% tissue loss', 'of the RV or an atrium (one cell in the printed table)'], 'warn'),
+            ('4', ['Structural injury with failure;', 'aortic or mitral dysfunction'], ['RV or atrial perforation'], 'b1'),
+            ('5', None, ['LV perforation; proximal coronary occlusion; stellate wound', 'with under 50% tissue loss of the RV or an atrium'], 'warn'),
             ('6', ['Avulsion'], ['Over 50% tissue loss of a chamber'], 'warn')]
     y = 58
     for k, bl, pe, cls in rows:
@@ -38422,7 +38422,7 @@ def d47_amiodarone():
     b, y = _d47_title('Amiodarone: three regimens for three situations')
     y += 6
     lanes = [('Arrest after surgery', '(STS 2017)', [('300 mg IV, central', 'after 3 failed shocks', 'warn'), ('150 mg more', '', 'b1'), ('900 mg over 24 h', '', 'b0')]),
-             ('New AF after surgery', '(Cardiac 13; Boyd)', [('150 mg over 10 min', '', 'warn'), ('1 mg/min for 6 h', '', 'b1'), ('0.5 mg/min for 18 h', '', 'b0')]),
+             ('New AF: US regimen', '(UK: 300 mg, then 900 mg/24 h)', [('150 mg over 10 min', '', 'warn'), ('1 mg/min for 6 h', '', 'b1'), ('0.5 mg/min for 18 h', '', 'b0')]),
              ('Ventricular arrhythmia', '(ESC 2022 Table 8)', [('IV load 5 mg/kg', 'or oral load 600 to 1200 mg/day for 8 to 10 days', 'warn'), ('Then oral', '200 to 400 mg/day', 'b1'), ('Stop if', 'QTc over 500 ms', 'b0')])]
     for nm, src, steps in lanes:
         b += _d47_tx(12, y + 24, nm, 'f-h') + _d47_tx(12, y + 41, src, 'f-s')
@@ -38892,7 +38892,7 @@ def d47_internal_energy():
     r, y = _d47_bars(y, [('Internal: CALS (from memory)', 20, 'ok', '20 J'), ('Internal: handbook chapter', (10, 20), 'ok', '10 to 20 J'),
                      ('Internal at resuscitative thoracotomy (TSRA ch. 114)', 30, 'b1', '30 J'),
                      ('External, stacked shocks (handbook chapter)', 200, 'warn', '200 J biphasic'),
-                     ('External biphasic for VF (West)', (120, 200), 'warn', '120 to 200 J')], 200, 330, 250)
+                     ('External biphasic for VF (RCUK 2025)', (150, 200), 'warn', 'at least 150 J')], 200, 330, 250)
     b += r
     y += 6
     r, h = _d47_row_cards(y, [('Internal massage', 'Superior to external (IIa C); 100 to 120/min, systolic over 60 mmHg; two hands, flat; do not lift the apex after mitral surgery', 'b0'),
@@ -39074,7 +39074,7 @@ def d47_haemothorax_sources():
                           ('Under 1 to 2%', 'survival of blunt arrest without signs of life (FRCS Atlas draft, not checked)', 'b0')], centre=True)
     b += r
     y += h + 10
-    r, h = _d47_row_cards(y, [('Tension pneumothorax in trauma (TSRA)', 'Chest drain at once; needle only if no drain is to hand', 'b1'),
+    r, h = _d47_row_cards(y, [('Tension pneumothorax in trauma (TSRA)', 'Decompress at once (needle or finger), then chest drain', 'b1'),
                           ('On the ward (TSRA Primer)', '14 or 16 gauge needle, 2nd space, mid-clavicular line, then a drain', 'b1')])
     return svg(y + h + 10, b + r)
 
@@ -39083,9 +39083,9 @@ def d47_rsi():
     b, y = _d47_title('Rapid sequence induction in the cardiac ICU: drugs, doses and timings (TSRA Primer)')
     y += 6
     r, h = _d47_row_cards(y, [('1. Pre-oxygenate', '100% oxygen for 3 to 5 min', 'b0'),
-                          ('2. Etomidate', '0.3 mg/kg (about 30 mg)', 'b1'),
-                          ('3. Suxamethonium', '1 mg/kg (about 100 mg)', 'warn'),
-                          ('or a non-depolariser', 'Rocuronium or vecuronium 0.6 to 1.2 mg/kg (check the vecuronium dose)', 'b0')], gap=20)
+                          ('2. Etomidate', '0.3 mg/kg (about 20 mg)', 'b1'),
+                          ('3. Suxamethonium', '1 mg/kg (about 70 mg)', 'warn'),
+                          ('or rocuronium', '1.0 mg/kg (up to 1.2). Not vecuronium: too slow', 'b0')], gap=20)
     b += r
     w = (700 - 60) / 4
     for i in range(2):
@@ -39150,7 +39150,7 @@ def d47_periarrest_rhythms():
     b, y = _d47_title('Peri-arrest tachycardias and the temporary pacing box: what to give, what to avoid')
     y += 4
     r, h = _d47_row_cards(y, [('Unstable, with a pulse', 'Synchronised cardioversion 120 to 200 J', 'warn'),
-                          ('AVNRT', 'Vagal manoeuvres; adenosine 6 mg, repeated to a total of 18 mg', 'b0'),
+                          ('AVNRT', 'Vagal manoeuvres; adenosine 6 mg, then 12, then 18 mg', 'b0'),
                           ('Pre-excited AF', 'Procainamide. Avoid adenosine, verapamil and beta-blockers', 'warn'),
                           ('Torsades', 'Magnesium (case: hypomagnesaemia after diuresis)', 'b0')])
     b += r
@@ -40316,8 +40316,8 @@ def d49_amiodarone_infusion():
     b += _d49_S(x0 + 20, 56, ['150 mg over 10 minutes', '(block not to scale)'], 'start', '')
     b += T((x0 + 12 + X(6)) / 2, y0 - 26, '1 mg/min', 'f-h') + T((x0 + 12 + X(6)) / 2, y0 - 68, 'for 6 hours', 'f-s')
     b += T((X(6) + x1) / 2, y0 - 10, '0.5 mg/min', 'f-h') + T((X(6) + x1) / 2, y0 - 38, 'for 18 hours', 'f-s')
-    b += _d49_S(x0, y0 + 42, 'Stable new AF; TSRA Primer regimen (Cardiac 13)', 'start')
-    b += _d49_lbox(490, 40, 220, 110, ['Synchronised cardioversion', '120 to 200 J (TSRA Primer)', '', 'Antiarrhythmic drugs and, if',
+    b += _d49_S(x0, y0 + 42, 'US (Primer) regimen. UK: 300 mg over 10 to 60 min, then 900 mg over 24 h', 'start')
+    b += _d49_lbox(490, 40, 220, 110, ['Synchronised cardioversion', 'AF: maximum output', '(RCUK 2025)', 'Antiarrhythmic drugs and, if',
                                    'needed, cardioversion (I, B)'], 'warn', 'Unstable')
     y = 236
     b += _d49_S(12, y, 'Drug choice by ventricular function (EACTS 2024)', 'start', 'f-h')
@@ -40743,7 +40743,7 @@ def d49_haemothorax_sources():
     b += _d49_rect(D(0), y - 36, D(3) - D(0), 22, 'ok', 4) + T((D(0) + D(3)) / 2, y - 21, 'VATS within 72 h', 'f-s')
     b += _d49_rect(D(3), y - 36, D(7) - D(3), 22, 'b1', 4) + T((D(3) + D(7)) / 2, y - 21, '3 to 7 days (summary)', 'f-s')
     b += _d49_rect(D(7), y - 36, D(14) - D(7), 22, 'b0', 4) + T((D(7) + D(14)) / 2, y - 21, '7 to 14 days: lysis acceptable (III)', 'f-s')
-    b += _d49_S(12, y + 42, ['TSRA ch. 115: VATS washout rather than another drain (level I), within 72 hours (level II); empyema follows in up to 25%.',
+    b += _d49_S(12, y + 42, ['TSRA ch. 115: VATS washout rather than another drain (level I), in the first 3 to 7 days (EAST level 2); empyema in up to 25%.',
                          'Atlas (unchecked): early VATS within 3 to 5 days when CT shows over 300 to 500 mL of clot.',
                          'Air leak beyond 3 days: VATS (level II).'], 'start')
     return svg(y + 88, b)
@@ -41612,8 +41612,8 @@ def d50_frame_dissection():
                         ('Type B, complicated', 'Emergency TEVAR first line (I B); open if anatomy unfavourable', 'b1'),
                         ('Type B, uncomplicated', 'Medical therapy (I B); high-risk features: TEVAR at 14 to 90 days (IIa B)', 'ok')))],
         'No thrombolysis or dual antiplatelets until the aorta is imaged. Tamponade in type A: do not drain unless arresting (memory row, not checked).',
-        [('1 to 2%/h', 'untreated type A mortality (ESC 2024); 0.5% per hour in EACTS/STS 2024', 'b0'),
-         ('About 50%', 'of untreated type A dead in 48 h (ESC 2024)', 'b0'),
+        [('0.5%/h', 'untreated type A mortality (EACTS/STS 2024, IRAD); older teaching 1 to 2%', 'b0'),
+         ('23.7%', 'dead by 48 h without surgery (IRAD); older teaching about 50%', 'b0'),
          ('17 to 25%', 'operative mortality (ESC); 15 to 18% (EACTS/STS)', 'b0'),
          ('About 30%', 'have malperfusion; mesenteric 65 to 95% mortality', 'b0')])
 
@@ -41639,11 +41639,11 @@ def d50_frame_pneumothorax():
     return _d50_frame('3. Secondary or tension pneumothorax: viva framework', [
         ('Recognise', (('Tension', 'Hypotension, distended neck veins, tracheal deviation, absent breath sounds, distress', 'warn'),
                        ('Secondary', 'Underlying lung disease (mostly COPD); more dangerous because reserve is low', 'b0'))),
-        ('Immediate', (('Tension', 'Decompress before imaging (NG39). Trauma: chest drain at once, needle only if no drain to hand. After cardiac surgery: large-bore cannula, 2nd space, mid-clavicular line, then drain', 'warn'),
+        ('Immediate', (('Tension', 'Decompress before imaging (NG39). Trauma: needle or finger thoracostomy at once, then drain. After cardiac surgery: large-bore cannula, 2nd space, mid-clavicular line, then drain', 'warn'),
                        ('Secondary', 'Small: admit and observe. Large: always drain. BTS high-risk feature: chest drain if safe, else CT then drain', 'b0'))),
         ('Investigate', ['Erect film. Large = 3 cm apex to cupola (about 35% collapse) in TSRA',
                          'BTS "sufficient size": usually 2 cm or more, or any size on CT that is safely accessible']),
-        ('Definitive', ['Surgical opinion: first pneumothorax with tension; first secondary pneumothorax with significant compromise; persistent leak (BTS 2010 opinion at 3 to 5 days)',
+        ('Definitive', ['Surgical opinion: first pneumothorax with tension; first secondary pneumothorax with significant compromise; persistent leak (BTS 2023: 5 to 7 days)',
                         'Surgery: resect bleb plus pleurodesis or pleurectomy. Talc can be considered at a first episode if recurrence would be hazardous'])],
         'Do not wait for a film: tension is a clinical emergency, not a size threshold. Ambulatory management is not for secondary pneumothorax.',
         [('13 to 39%', 'recurrence after a first secondary pneumothorax (primary 32%)', 'b0'),
@@ -41677,7 +41677,7 @@ def d50_frame_haemothorax():
                        'Large-bore drain (28 to 32F, 5th space between anterior and mid-axillary lines, cell salvage ready: Atlas draft, not checked)']),
         ('Investigate', 'Film, CT; drain output trend; associated injuries. A large left haemothorax may mean aortic injury'),
         ('Definitive', (('Theatre (trauma)', 'Over 1,500 ml at once; over 250 ml/h for 2 to 4 h (ch. 115) or 200 ml/h (ch. 114); over 1,500 ml in 24 h', 'warn'),
-                        ('Retained', 'VATS washout with decortication rather than another drain (level I), within 72 hours (level II)', 'b1'),
+                        ('Retained', 'VATS washout with decortication rather than another drain (level I), in the first 3 to 7 days (level 2)', 'b1'),
                         ('After cardiac surgery', 'Re-explore: 500 ml first hour, 400 ml/h for 2 h, 300 ml/h for 3 h, 1 litre in 4 h (ch. 118)', 'warn')))],
         'Physiology overrides the numbers. Early re-exploration after cardiac surgery, especially within 4 h, may improve outcome.',
         [('1,500 ml', 'more than this at once, or in 24 hours: theatre', 'b0'),
@@ -42351,7 +42351,7 @@ def d51_levels_ladder():
             ('T10', 'Oesophageal opening in the right crus, with the vagi', 'b1', ''),
             ('T12', 'Aortic hiatus, with the azygos vein and thoracic duct', 'b1', ''),
             ('L1 to L2', 'Left crus', 'b0', ''),
-            ('L1 to L4', 'Right crus', 'b0', ''),
+            ('L1 to L3', 'Right crus', 'b0', ''),
             ('L2', 'Cisterna chyli, in front of the vertebra', 'ok', '')]
     y = 36
     b += line(60, 40, 60, 36 + len(rows) * 40 - 8, 'f-l')
@@ -42424,8 +42424,8 @@ def d51_embryo_timeline():
     for i in range(8):
         b += line(x0 + i * cw, top, x0 + i * cw, y - 2, 'f-grid')
     b += T(x0 + 7 * cw + 12, 48, 'If it goes wrong', 'f-h', 'start')
-    b += box(10, y + 10, 700, 44, ['After birth: duct closes functionally at 2 to 4 days, anatomically by 3 weeks;',
-                                  'PVR at adult level by about 6 weeks (8 to 2 WU/m² by 8 weeks in TSRA)'], 'b1', 'f-s')
+    b += box(10, y + 10, 700, 44, ['After birth: duct closes functionally within 1 to 3 days, anatomically by 3 weeks;',
+                                  'PVR at adult level by about 6 weeks (8 to 2 WU·m² by 8 weeks in TSRA)'], 'b1', 'f-s')
     b += T(12, y + 72, 'Conotruncal failure travels with 22q11 deletion. Bars cover the weeks the notes give for each event.', 'f-s', 'start')
     return svg(y + 84, b)
 
@@ -42436,7 +42436,7 @@ def d51_leftmain_trials():
     """k23 'Coronary: PCI or CABG, and the stable patient': left main trials (ESC 2024 CCS Table 9)."""
     b = T(12, 22, 'Left main, PCI against CABG: only NOBLE separates the two clearly', 'f-h', 'start')
     b += T(12, 40, "Each trial's own primary composite at the follow-up shown; composites differ, so compare within rows.", 'f-s', 'start')
-    rows = [('SYNTAX, left main', ['5 years; n = 795', 'HR 1.25 (0.93–1.69)'], ('PCI', 36.9, 'warn'), ('CABG', 31.0, 'ok')),
+    rows = [('SYNTAX, left main', ['5 years; n = 705', 'HR 1.23 (0.95–1.59)'], ('PCI', 36.9, 'warn'), ('CABG', 31.0, 'ok')),
             ('EXCEL', ['5 years; n = 1,905; P = .13', '3 years: 15.4% vs 14.7%, non-inferior'], ('PCI', 22.0, 'warn'), ('CABG', 19.2, 'ok')),
             ('NOBLE', ['4.9 years; n = 1,201', 'HR 1.58 (1.24–2.01)'], ('PCI', 28, 'warn'), ('CABG', 19, 'ok')),
             ('PRECOMBAT', ['11.3 years; n = 600; HR 1.25', '5 years: 17.5% vs 14.3%, HR 1.27'], ('PCI', 29.8, 'warn'), ('CABG', 24.7, 'ok'))]
@@ -45566,7 +45566,7 @@ def d55_screening_trials():
     b += T(12, 44, 'Relative reduction in lung cancer mortality (%)', 'f-s', 'start')
     x0, sc = 270, 5.6
     rows = [('Chest X-ray trials (Mayo, PLCO)', 0, None, 'no benefit', 'b0'), ('NLST: low-dose CT v chest X-ray', 20, None, '20%', 'b1'),
-            ('NELSON men, 10 years', 24, None, '24%', 'b1'), ('NELSON women, 10 years', 39, 61, '39 to 61%', 'ok')]
+            ('NELSON men, 10 years', 24, None, '24%', 'b1'), ('NELSON women, 10 years', 33, None, '33% (few women)', 'ok')]
     y = 54
     for lab, v, hi, txt, cls in rows:
         b += T(x0 - 10, y + 19, lab, '', 'end')

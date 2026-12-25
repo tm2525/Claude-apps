@@ -129,7 +129,7 @@
   "fig": "d45_neonatal_transition",
   "slug": "k10",
   "anchor": "90% closed at 48 h; functional closure 2 to 4 days",
-  "caption": "After birth: the duct closes over days and PVR falls from about 8 to 2 WU/m² over weeks (TSRA ch. 88; course slides say adult levels by about 6 weeks), with targets after congenital surgery. Arrangement schematic drawn for these notes from the table in this section; the curve shape is not data."
+  "caption": "After birth: the duct closes over days and PVR falls from about 8 to 2 WU·m² over weeks (TSRA ch. 88; course slides say adult levels by about 6 weeks), with targets after congenital surgery. Arrangement schematic drawn for these notes from the table in this section; the curve shape is not data."
  },
  {
   "fig": "d45_qpqs_sampling",
@@ -158,7 +158,7 @@
  {
   "fig": "d45_sv_stages",
   "slug": "k10",
-  "anchor": "Mean PA pressure under 15 mmHg; PVR under 4 WU/m²",
+  "anchor": "Mean PA pressure under 15 mmHg; PVR under 4 WU·m²",
   "caption": "Single-ventricle staging with saturations, and the Glenn and Fontan age windows from each source drawn side by side. Chart drawn for these notes from the table in this section (Congenital 5; Congenital 12; Congenital 13)."
  },
  {

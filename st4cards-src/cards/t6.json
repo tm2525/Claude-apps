@@ -134,7 +134,7 @@
  },
  {
   "q": "What fitness assessment does NICE NG122 recommend before lung resection?",
-  "a": "- Thoracoscore; spirometry and TLCO for all; functional segment count\n- Good function: shuttle walk **>400 m**, VO₂ max **>15 ml/kg/min** (lower than the 20 in ERS/ESTS)\n- Offer curative treatment **below 30%** ppo function if patient accepts risk",
+  "a": "- Thoracoscore; spirometry and TLCO for all; functional segment count\n- Good function: shuttle walk **>400 m**, VO₂ max **>15 ml/kg/min** (same as the upper ERS/ESTS 2025 cut-off; 20 was the 2009 figure)\n- Offer curative treatment **below 30%** ppo function if patient accepts risk",
   "sec": "Guideline update",
   "src": "NICE NG122, opened 17 Nov 2026",
   "tag": "guideline"

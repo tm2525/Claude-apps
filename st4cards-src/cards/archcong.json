@@ -29,7 +29,7 @@
  },
  {
   "q": "How is ASD closure graded by pulmonary vascular resistance in ESC 2020?",
-  "a": "- Applies when **Qp:Qs exceeds 1.5**\n- Closure needs PVR under **5 Wood units**\n- At 5 or more: **Class III** despite targeted therapy; closure only if PVR falls below 5 on targeted therapy (**IIb**, fenestrated)\n- Older note's split (recommended under 3 WU, considered 3 to 5) was from memory and not confirmed",
+  "a": "- Applies when **Qp:Qs exceeds 1.5**\n- Closure needs PVR under **5 Wood units**\n- At 5 or more: **Class III** despite targeted therapy; closure only if PVR falls below 5 on targeted therapy (**IIb**, fenestrated)\n- Under **3 WU** with RV overload: close (**I B**); **3 to 5 WU**: consider (**IIa C**)",
   "sec": "Guidelines",
   "src": "ESC 2020; Rev Esp Cardiol 2021 commentary (3 WU split not confirmed)",
   "tag": "guideline"
@@ -155,7 +155,7 @@
  },
  {
   "q": "What are the triggers and operations for subaortic stenosis and anomalous aortic origin of a coronary in adults?",
-  "a": "- **Subaortic stenosis**: gradient **50 mmHg** or more, or progressive AR; membrane resection with myectomy; recurrence common\n- **AAOCA**: interarterial or intramural course with ischaemia, syncope or aborted sudden death; **unroofing or reimplantation**",
+  "a": "- **Subaortic stenosis**: symptoms with **mean gradient ≥40 mmHg**, or severe AR (ESC 2020, I C); ACC/AHA 2025 goes by symptoms; membrane resection with myectomy; recurrence common\n- **AAOCA**: interarterial or intramural course with ischaemia, syncope or aborted sudden death; **unroofing or reimplantation**",
   "sec": "What the adult cardiac surgeon meets",
   "src": "Archive adult problems table (from memory, not checked)",
   "tag": "decision"

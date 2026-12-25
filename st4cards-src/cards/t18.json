@@ -344,7 +344,7 @@
  },
  {
   "q": "What is the cancer risk and surveillance for Barrett's oesophagus by grade?",
-  "a": "- **Non-dysplastic**: **0.1–0.3%**/yr → endoscopy every **3–5 years**\n- **LGD**: **0.5%** → repeat after PPI bd 8–12 weeks; consider ablation\n- **HGD**: **6–12%** → **ablation; EMR/ESD for nodules**\n- Prague (CxMx); **Seattle** biopsies (4 quadrants every 1–2 cm)\n- **BE alone is not an indication for surgery**",
+  "a": "- **Non-dysplastic**: **0.1–0.3%**/yr → endoscopy (NICE NG231): **≥3 cm every 2–3 years**, shorter with intestinal metaplasia **every 3–5**\n- **LGD**: **0.5%** → repeat after PPI; if confirmed at two endoscopies by two pathologists, **offer ablation**\n- **HGD**: **6–12%** → **ablation; EMR/ESD for nodules**\n- Prague (CxMx); **Seattle** biopsies (4 quadrants every 1–2 cm)\n- **BE alone is not an indication for surgery**",
   "sec": "Surgical treatment of gastro-oesophageal reflux disease and Barrett's oesophagus (TSRA ch. 34)",
   "src": "TSRA ch. 34",
   "tag": "number"
@@ -386,21 +386,21 @@
  },
  {
   "q": "What are the HRM criteria for achalasia, hypertensive LES and diffuse oesophageal spasm?",
-  "a": "- **Achalasia**: resting LES **>15 mmHg**, failed LES relaxation, **aperistalsis**\n- **Hypertensive LES**: resting **>45 mmHg**\n- **DES**: simultaneous contractions **>30 mmHg in ≥20%** of swallows\n- HRM is the **gold standard**; primary disease is a diagnosis of exclusion",
+  "a": "- **Achalasia**: **raised relaxation pressure (IRP, over about 15 mmHg)** with **100% failed peristalsis**\n- **DES**: normal IRP, **≥20% premature** swallows (older: simultaneous contractions >30 mmHg)\n- **Hypertensive LES**: resting **>45 mmHg**; dropped from Chicago v4.0\n- HRM is the **gold standard**; primary disease is a diagnosis of exclusion",
   "sec": "Oesophageal motility disorders (TSRA ch. 35)",
   "src": "TSRA ch. 35 (Kuckelman, Marshall)",
   "tag": "number"
  },
  {
   "q": "What are the HRM criteria for nutcracker oesophagus and ineffective motility?",
-  "a": "- **Nutcracker**: distal pressure **>180 mmHg** with coordinated peristalsis; DCI >5000 (as printed)\n- **Ineffective motility**: distal amplitude **<30 mmHg**, failed distal peristalsis **30%**\n- Connective tissue disease: aperistalsis, absent LES pressure",
+  "a": "- **Nutcracker**: distal pressure **>180 mmHg** with coordinated peristalsis; DCI >5000 (as printed; Chicago v4.0 uses **>8000** for hypercontractile)\n- **Ineffective motility**: distal amplitude **<30 mmHg**, failed distal peristalsis **30%**\n- Connective tissue disease: aperistalsis, absent LES pressure",
   "sec": "Oesophageal motility disorders (TSRA ch. 35)",
   "src": "TSRA ch. 35 (Kuckelman, Marshall)",
   "tag": "number"
  },
  {
   "q": "Describe the three achalasia subtypes (Chicago classification).",
-  "a": "- **I (classic)**: LES >15, aperistalsis\n- **II**: plus **panoesophageal pressurisation** – **best response**\n- **III**: very high LES, **spastic** premature contractions – **hardest to treat**; ganglion cells preserved\n- Atlas: POEM preferred in type III (tailored long myotomy)",
+  "a": "- **I (classic)**: raised IRP, 100% failed peristalsis, no pressurisation\n- **II**: plus **panoesophageal pressurisation in ≥20%** – **best response**\n- **III**: raised IRP with **≥20% spastic, premature** contractions – **hardest to treat**; ganglion cells preserved\n- Atlas: POEM preferred in type III (tailored long myotomy)",
   "sec": "Oesophageal motility disorders (TSRA ch. 35)",
   "src": "TSRA ch. 35 (Kuckelman, Marshall); Chicago name and POEM point FRCS Atlas draft",
   "tag": "classification"
@@ -421,7 +421,7 @@
  },
  {
   "q": "What are the technical points of Heller myotomy and POEM?",
-  "a": "- **Heller**: clear fluids 48 h before; OGD at start; **preserve the left vagus**; partial fundoplication cuts vagal injury risk **40% → ~15%** (as printed)\n- **POEM**: submucosal tunnel from **10 cm above GOJ**, myotomy **2 cm onto stomach**; success ~**90%**; **GORD 44%**\n- Oesophagectomy: massive sigmoid, end-stage, failed myotomy",
+  "a": "- **Heller**: clear fluids 48 h before; OGD at start; **preserve the left vagus**; partial fundoplication cuts **reflux** from about **40% to 15%** (the book prints 'vagal injury', a misprint)\n- **POEM**: submucosal tunnel from **10 cm above GOJ**, myotomy **2 cm onto stomach**; success ~**90%**; **GORD 44%**\n- Oesophagectomy: massive sigmoid, end-stage, failed myotomy",
   "sec": "Oesophageal motility disorders (TSRA ch. 35)",
   "src": "TSRA ch. 35 (Kuckelman, Marshall)",
   "tag": "technique"

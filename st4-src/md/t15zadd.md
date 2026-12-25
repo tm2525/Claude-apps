@@ -85,7 +85,7 @@ Added 20 November 2026 from Simon B, Ebert J, Bokhari F, Capella J, Emhoff T, Ha
 - Mode: IMV (n = 144) vs historical continuous mandatory ventilation (Pinella): no difference in ventilator duration, PEEP, FiO2 or outcome. No mode proven superior.
 - CPAP: in pigs, 10 to 15 cm CPAP beat IMV alone for alveolar closure, shunt and compliance, more so in PC-FC than isolated FC.
 - Non-invasive CPAP (Tanaka, n = 59 FC, Class II, historical controls): atelectasis 47% vs 95%, pneumonia 27% vs 70% (p < 0.01), fewer patients ventilated.
-- Gunduz RCT (25 per arm), CPAP with patient-controlled analgesia vs intubation in FC: the paper states survival and nosocomial infection rates were "significantly lower in the CPAP group" (p < 0.001) (wording as printed).
+- Gunduz RCT (25 per arm), CPAP with patient-controlled analgesia vs intubation in FC: CPAP gave better survival and fewer nosocomial infections (p < 0.001). The abstract's wording, "significantly lower in the CPAP group", reads the wrong way round for survival.
 - HFOV (Funk, n = 17, retrospective): started by protocol when peak airway pressure > 30 cm and FiO2 > 60%; improved PaO2/FiO2; mortality below APACHE and TRISS prediction; no comparison with aggressive conventional ventilation.
 - ILV: rationale is asymmetric compliance diverting ventilation to normal lung and overdistending it. Hurst (n = 8, unilateral PC failing conventional support, Class II, no controls): PaO2 72 to 153 mmHg, shunt 28% to 12.6% (p < 0.005); cardiac output unchanged; 7 of 8 survived.
 
@@ -123,8 +123,8 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 | 1 | Minor ECG abnormality (non-specific ST change, atrial or ventricular ectopics, persistent sinus tachycardia) | Pericardial wound without cardiac injury, tamponade or herniation |
 | 2 | Heart block or ischaemic changes without heart failure | Tangential wound up to but not through the endocardium, without tamponade |
 | 3 | Sustained or multifocal ventricular arrhythmia; myocardial injury with heart failure; structural injury (septal rupture, pulmonary or tricuspid valve dysfunction, papillary muscle dysfunction, distal coronary occlusion, cardiac herniation) without heart failure | Tangential wound up to but not through the endocardium, with tamponade |
-| 4 | The same structural injuries with heart failure; aortic or mitral valve dysfunction | Right ventricular, right or left atrial rupture; proximal coronary occlusion |
-| 5 | Left ventricular rupture; stellate injury with under 50% tissue loss of the right ventricle or an atrium | |
+| 4 | The same structural injuries with heart failure; aortic or mitral valve dysfunction | Right ventricular, right or left atrial perforation |
+| 5 | | Left ventricular perforation; proximal coronary occlusion; stellate wound with under 50% tissue loss of the right ventricle or an atrium (corrected 25 December 2026 from the AAST table) |
 | 6 | Avulsion of the heart | Over 50% tissue loss of a chamber |
 
 Advance one grade for multiple penetrating wounds to one chamber or for injury to more than one chamber. The printed table runs the blunt and penetrating columns together from grade 3 downwards; the allocation above follows the layout of the page.

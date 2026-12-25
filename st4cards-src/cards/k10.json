@@ -288,7 +288,7 @@
  },
  {
   "q": "How does PVR fall after birth, and when does the duct close?",
-  "a": "- PVR falls from about **8 to 2 WU/m² at 8 weeks**; adult levels by about **6 weeks**\n- Duct: **90% closed at 48 h**; functional closure **2 to 4 days**",
+  "a": "- PVR falls from about **8 to 2 WU·m² at 8 weeks** (TSRA); the course slides say adult levels by about **6 weeks**\n- Duct: **90% closed at 48 h**; the slides say 2 to 4 days",
   "sec": "Congenital: normal values by age and after surgery",
   "src": "Congenital 8; TSRA ch. 88; Congenital 5 course slides",
   "tag": "physiology"
@@ -351,7 +351,7 @@
  },
  {
   "q": "What PVR values make a child's shunt lesion inoperable?",
-  "a": "- Irreversible: PVR above **8 to 10 WU/m²** (TSRA ch. 88)\n- VSD repair contraindicated: PVR above **8 WU/m²** not falling with NO or 100% O2\n- ASD contraindication: fixed PVR **8 to 12 WU/m²** despite vasodilator challenge\n- Memory rule (not checked): operable under about **4**, 4 to 8 grey, over about **8** inoperable",
+  "a": "- Irreversible: PVR above **8 to 10 WU·m²** (TSRA ch. 88)\n- VSD repair contraindicated: PVR above **8 WU·m²** not falling with NO or 100% O2\n- ASD contraindication: fixed PVR **8 to 12 WU·m²** despite vasodilator challenge\n- Memory rule (not checked): operable under about **4**, 4 to 8 grey, over about **8** inoperable",
   "sec": "Congenital: Qp:Qs and PVR for operability",
   "src": "Congenital 8, 9; TSRA ch. 88, 92, 93; Congenital 5 memory, not checked",
   "tag": "number"
@@ -547,7 +547,7 @@
  },
  {
   "q": "What criteria make a patient eligible for Fontan completion?",
-  "a": "- Mean PA pressure **under 15 mmHg**; PVR **under 4 WU/m²** (TSRA ch. 107, checked; Choussat 1977 same)\n- Adequate PAs, competent AV valve, good ventricle\n- Recalled textbook figures (unchecked): TPG 6 to 8 or less, PVR under 2 to 3",
+  "a": "- Mean PA pressure **under 15 mmHg**; PVR **under 4 WU·m²** (TSRA ch. 107, checked; Choussat 1977 same)\n- Adequate PAs, competent AV valve, good ventricle\n- Recalled textbook figures (unchecked): TPG 6 to 8 or less, PVR under 2 to 3",
   "sec": "Congenital: single ventricle, Glenn and Fontan",
   "src": "Congenital 12 TSRA ch. 107; Congenital 8 Atlas audit, TPG and 2-3 figure recalled",
   "tag": "number"

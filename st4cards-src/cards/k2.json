@@ -330,14 +330,14 @@
  },
  {
   "q": "What is the early mortality of untreated acute type A dissection, and how does ADD-RS guide imaging?",
-  "a": "- Untreated: **1–2% per hour** early on\n- ADD-RS **≥2**: CT neck to pelvis without delay\n- ADD-RS **<2**: **D-dimer (500 ng/mL)** and chest film pathway",
+  "a": "- Untreated: **about 0.5% per hour** (IRAD, EACTS/STS 2024); 1–2% per hour is the older teaching, still printed by ESC 2024\n- ADD-RS **≥2**: CT neck to pelvis without delay\n- ADD-RS **<2**: **D-dimer (500 ng/mL)** and chest film pathway",
   "sec": "Dissection: classification and timing bands",
   "src": "EACTS/STS 2024; ESC 2024 (via Cardiac 6)",
   "tag": "number"
  },
  {
   "q": "What are the BP and heart rate targets in acute aortic syndrome?",
-  "a": "- Systolic **100–120 mmHg**, HR **60–80**\n- **IV beta-blocker before vasodilator**\n- Hypotension: volume to systolic **90 mmHg** (**IIa C**, AATS 2021)",
+  "a": "- ESC 2024: systolic **under 120**, HR **60 or less**; EACTS/STS 2024: **100–120**, HR **60–80**\n- **IV beta-blocker before vasodilator**\n- Hypotension: volume to systolic **90 mmHg** (**IIa C**, AATS 2021)",
   "sec": "Acute type A: targets, operation and malperfusion",
   "src": "EACTS/STS 2024, ESC 2024, AATS 2021 (via Cardiac 6)",
   "tag": "number"

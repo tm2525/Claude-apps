@@ -302,7 +302,7 @@
  },
  {
   "q": "When should a planned sublobar resection be converted to lobectomy?",
-  "a": "- **Positive nodes**\n- **Inadequate margin**\n- **High-risk histology**: spread through air spaces (**STAS**), **micropapillary** or **solid** pattern",
+  "a": "- **Positive nodes**\n- **Inadequate margin**\n- **High-risk histology** (micropapillary, solid): discuss at MDT. **STAS alone does not mandate** completion lobectomy (STS 2026)",
   "sec": "Points for the MDT and viva",
   "src": "Archive lung notes; Intergroup 0139 checked v Albain Lancet 2009 abstract",
   "tag": "decision"
@@ -358,7 +358,7 @@
  },
  {
   "q": "What are the indications and performance of EBUS-TBNA and mediastinoscopy?",
-  "a": "- **EBUS-TBNA** first-line: tumour >3 cm, central, cN1–N3, PET+ nodes, restaging; stations **2, 4, 7, 10, 11**; accuracy **93.9%**, NPV **94.6%**\n- **Mediastinoscopy**: selective, negative EBUS with positive imaging; stations **5, 6** need anterior mediastinotomy\n- **MEDIASTrial**: confirmatory mediastinoscopy found only **1.03%** more disease, 10 days' delay, 6.3% morbidity",
+  "a": "- **EBUS-TBNA** first-line: tumour >3 cm, central, cN1–N3, PET+ nodes, restaging; stations **2, 4, 7, 10, 11**; accuracy **93.9%**, NPV **94.6%**\n- **Mediastinoscopy**: selective, negative EBUS with positive imaging; stations **5, 6** need anterior mediastinotomy\n- **MEDIASTrial**: after a negative EBUS, mediastinoscopy found N2/N3 in **8.0%**, but unforeseen N2 at surgery differed by only **1.03%** (8.8% vs 7.7%), so omitting it was non-inferior; 10 days' delay, 6.3% morbidity",
   "sec": "From the slide deck: nodule to diagnosis",
   "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
   "tag": "number"
@@ -484,7 +484,7 @@
  },
  {
   "q": "What fitness cut-offs does NICE NG122 use, and how do they differ from ERS/ESTS?",
-  "a": "- Thoracoscore; spirometry + TLCO for all; functional segment count\n- Good function: shuttle walk **>400 m**, VO2 max **>15 mL/kg/min**\n- Offer curative treatment below **30%** ppo function if patient accepts risk\n- NICE VO2 cut-off **15** is lower than ERS/ESTS **20**",
+  "a": "- Thoracoscore; spirometry + TLCO for all; functional segment count\n- Good function: shuttle walk **>400 m**, VO2 max **>15 mL/kg/min**\n- Offer curative treatment below **30%** ppo function if patient accepts risk\n- ERS/ESTS 2025 uses **15** (low risk) and **12** (high risk), so NICE's 15 now matches; 20 was the 2009 figure",
   "sec": "Guideline update",
   "src": "NICE NG122, opened; ERS/ESTS 2025 (categories confirmed)",
   "tag": "guideline"
@@ -785,7 +785,7 @@
  },
  {
   "q": "When should an anterior mediastinal mass be biopsied, and what tumour markers are needed?",
-  "a": "- **No biopsy** for resectable lesion that looks like thymoma (risk of pleural/track seeding)\n- Biopsy if **lymphoma or germ cell** possible, or unresectable for induction; **core** biopsy (cytology can't type lymphoma)\n- Young man: **AFP, beta-hCG, LDH** first; any AFP rise + beta-hCG **>100 mIU/mL** = NSGCT without biopsy\n- Check AChR antibody even without symptoms",
+  "a": "- **No biopsy** for resectable lesion that looks like thymoma (risk of pleural/track seeding)\n- Biopsy if **lymphoma or germ cell** possible, or unresectable for induction; **core** biopsy (cytology can't type lymphoma)\n- Young man: **AFP, beta-hCG, LDH** first; **raised AFP, or a very high beta-hCG**, is enough to treat as NSGCT without biopsy (TSRA ch. 43 words it as both, hCG >100)\n- Check AChR antibody even without symptoms",
   "sec": "Anterior mediastinal lesions: the BTOG diagnostic pathway",
   "src": "Archive notes; checked v ESMO 2015 and TSRA ch. 43",
   "tag": "decision"
@@ -813,7 +813,7 @@
  },
  {
   "q": "What did MGTX show?",
-  "a": "- **126**, AChR+ generalised (MGFA 2–4), <5 years, age **18–65**, no thymoma\n- **Extended transsternal thymectomy + prednisone** vs prednisone; rater-blinded\n- 3 years: QMG **2.85** points lower; prednisone **32 vs 54 mg** alternate-day\n- 5 years: minimal manifestation status **88% vs 58%**\n- Limits: small, **sternotomy only**, none over 65",
+  "a": "- **126**, AChR+ generalised (MGFA 2–4), <5 years, age **18–65**, no thymoma\n- **Extended transsternal thymectomy + prednisone** vs prednisone; rater-blinded\n- 3 years: QMG **2.85** points lower; prednisone **44 vs 60 mg** alternate-day (NEJM paper; 32 vs 54 appears in a later talk)\n- 5 years: minimal manifestation status **88% vs 58%**\n- Limits: small, **sternotomy only**, none over 65",
   "sec": "Myasthenia gravis and thymoma",
   "src": "Archive notes; MGTX, 2020 consensus confirmed; others partly checked",
   "tag": "trial"
@@ -1044,7 +1044,7 @@
  },
  {
   "q": "Which NICE technology appraisals changed lung cancer surgical practice (list to May 2024)?",
-  "a": "- **TA876** neoadjuvant nivolumab + chemo (Mar 2023)\n- **TA823** adjuvant atezolizumab (Sep 2022)\n- **TA761** adjuvant osimertinib (Jan 2022)\n- **TA798** durvalumab after CRT (Jun 2022)\n- Later appraisals (perioperative pembrolizumab/durvalumab, adjuvant alectinib, osimertinib after CRT) missing: check live page",
+  "a": "- **TA876** neoadjuvant nivolumab + chemo (Mar 2023)\n- **TA1071** adjuvant atezolizumab, PD-L1 ≥50% (Jun 2025, replaces TA823)\n- **TA1043** adjuvant osimertinib (Feb 2025, replaces TA761)\n- **TA798** durvalumab after CRT (Jun 2022)\n- Later appraisals (perioperative pembrolizumab/durvalumab, adjuvant alectinib, osimertinib after CRT) missing: check live page",
   "sec": "NICE lung cancer products: the full list",
   "src": "NICE lung cancer products page, 17 Nov 2026 (list ends May 2024)",
   "tag": "guideline"

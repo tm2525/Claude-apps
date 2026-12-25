@@ -57,7 +57,7 @@
  },
  {
   "q": "In what order are nodal stations sampled at EBUS, and how many passes per station?",
-  "a": "- Linear probe, real-time needle sampling\n- Order: **11R, 10R, 7, 4R, 2R**, then **11L, 10L, 4L, 2L**\n- Fresh needle when changing sides\n- About **10 passes** a station",
+  "a": "- Linear probe, real-time needle sampling\n- Stage from high to low: **N3 first, then N2, then N1**, so order depends on tumour side\n- Fresh needle when changing sides\n- **3 aspirations per station** (ESTS 2014); the Primer lists 11R to 2R then left, about 10 passes",
   "sec": "Bronchoscopy",
   "src": "AATS TSRA Primer, thoracic (Daughtry B.)",
   "tag": "technique"
@@ -141,7 +141,7 @@
  },
  {
   "q": "Describe the steps of pneumonectomy and the side-specific points.",
-  "a": "- Posterolateral thoracotomy; inferior ligament; keep phrenic\n- Veins, then artery, then bronchus **flush with the carina** with frozen section\n- Right: azygos may be divided; shorter bronchus; **higher fistula risk**, cover the stump\n- Left: artery tethered by ligamentum with recurrent nerve beside it; close pericardial defect to prevent herniation",
+  "a": "- Posterolateral thoracotomy; inferior ligament; keep phrenic\n- Veins, then artery, then bronchus **flush with the carina** with frozen section\n- Right: azygos may be divided; shorter bronchus; **higher fistula risk**, cover the stump; **always close a pericardial defect** (torsion)\n- Left: artery tethered by ligamentum with recurrent nerve beside it; close a pericardial defect or open it widely",
   "sec": "Pneumonectomy",
   "src": "AATS TSRA Primer, thoracic (Haney J.)",
   "tag": "technique"
@@ -281,7 +281,7 @@
  },
  {
   "q": "How is a chyle leak after oesophagectomy diagnosed and when is the duct ligated?",
-  "a": "- Milky drainage rising with feeds; triglyceride over **110 mg/dL** (about 1.2 mmol/L)\n- Medium-chain feeds or PN, octreotide\n- Ligate if over **1 L/day for 5 days**, or over **1.5 L/day**\n- Under **20%** close without surgery",
+  "a": "- Milky drainage rising with feeds; triglyceride over **110 mg/dL** (about 1.2 mmol/L)\n- Medium-chain feeds or PN, octreotide\n- Ligate if over **1 L/day for 5 days**, or over **1.5 L/day**\n- Under **20%** of these post-oesophagectomy leaks close alone (Primer); about half of all chyle leaks do",
   "sec": "Complications of oesophagectomy",
   "src": "AATS TSRA Primer, thoracic (Pillai S.)",
   "tag": "number"
@@ -379,7 +379,7 @@
  },
  {
   "q": "Give the key manometry and pH study numbers.",
-  "a": "- IRP over **15 mmHg** abnormal\n- DCI **500 to 5000** normal; contractions under **30 mmHg** ineffective\n- Reflux: pH under 4 for more than **4.3%** of the time, or DeMeester **14.72 or more**\n- Impedance detects non-acid reflux; symptom index over **50%** significant\n- Stop PPIs **7 days**, H2 blockers **2 days** before",
+  "a": "- IRP over **15 mmHg** abnormal\n- DCI **450 to 8000** normal (Chicago v3/v4): below ineffective, above hypercontractile (Primer prints 500 to 5000)\n- Reflux: pH under 4 for more than **4.3%** of the time, or DeMeester **14.72 or more**\n- Impedance detects non-acid reflux; symptom index over **50%** significant\n- Stop PPIs **7 days**, H2 blockers **2 days** before",
   "sec": "Oesophageal function tests",
   "src": "AATS TSRA Primer, thoracic (Ajabshir N.)",
   "tag": "number"

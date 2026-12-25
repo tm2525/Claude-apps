@@ -1,7 +1,7 @@
 [
  {
   "q": "What did SYNTAX (and SYNTAXES at 10 years) show for PCI vs CABG in left main and 3-vessel disease?",
-  "a": "- n = 1,800 (1,095 3VD, 795 LM)\n- Left main 5-y MACCE **36.9% vs 31.0%**, HR 1.25 (0.93–1.69)\n- 10-y death (LM) 27% vs 28%, HR 0.92\n- PCI excess driven by **repeat revascularisation**; **stroke higher with surgery**",
+  "a": "- n = 1,800 (1,095 3VD, 705 LM)\n- Left main 5-y MACCE **36.9% vs 31.0%**, HR 1.23 (0.95–1.59)\n- 10-y death (LM) 27% vs 28%, HR 0.92\n- PCI excess driven by **repeat revascularisation**; **stroke higher with surgery**",
   "sec": "Coronary: PCI or CABG, and the stable patient",
   "src": "ESC 2024 CCS Table 9; TSRA ch. 50 (Cardiac 5)",
   "tag": "trial"
@@ -57,7 +57,7 @@
  },
  {
   "q": "What did TACSI show for DAPT after CABG in ACS?",
-  "a": "- Ticagrelor + aspirin vs aspirin for 12 months; n 2,201\n- MACE **4.8% vs 4.6%**, HR 1.09\n- Major bleeding **4.9% vs 2.0%**, HR 2.50\n- **No routine DAPT** after CABG for ACS",
+  "a": "- Ticagrelor + aspirin vs aspirin for 12 months; n 2,201\n- MACE **4.8% vs 4.6%**, HR 1.06 (0.72–1.56)\n- Major bleeding **4.9% vs 2.0%**, HR 2.50\n- **No routine DAPT** after CABG for ACS",
   "sec": "Coronary: conduits, off-pump and antiplatelet therapy after CABG",
   "src": "NEJM 2025 (Cardiac 5)",
   "tag": "trial"
@@ -162,7 +162,7 @@
  },
  {
   "q": "How do COAPT and MITRA-FR differ, and what explains the difference?",
-  "a": "- **COAPT**: TEER vs GDMT in secondary MR; fewer HF admissions and deaths at 2 and 5 y (5-y death or HF admission 73.6% in device arm)\n- **MITRA-FR**: more dilated LV, less MR; no difference at 1 and 2 y\n- TEER for **proportionate** severe SMR; disproportionate MR does not benefit",
+  "a": "- **COAPT**: TEER vs GDMT in secondary MR; fewer HF admissions and deaths at 2 and 5 y (5-y death or HF admission 73.6% in device arm)\n- **MITRA-FR**: more dilated LV, less MR; no difference at 1 and 2 y\n- TEER suits **disproportionate** MR (more leak than the LV size explains, COAPT type); **proportionate** MR with a very dilated LV (MITRA-FR type) does not benefit. A hypothesis, not proven",
   "sec": "Mitral and tricuspid",
   "src": "ESC/EACTS 2025 (Cardiac 1)",
   "tag": "trial"

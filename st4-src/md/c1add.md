@@ -31,12 +31,12 @@ Ejection fraction overstates ventricular function in mitral regurgitation, becau
 
 | Class (ACC/AHA 2020, as quoted) | Indication |
 |---|---|
-| I | Symptoms with ejection fraction over 30% |
-| I | No symptoms, with ejection fraction 30 to 60% or end-systolic diameter 40 mm or more |
+| I | Symptoms, whatever the ejection fraction (ACC/AHA 2020; the chapter's 30% split is from an older version) |
+| I | No symptoms, with ejection fraction 60% or less or end-systolic diameter 40 mm or more |
 | I | Repair in preference to replacement when the lesion is posterior, or anterior or bileaflet if a durable repair is achievable |
 | IIa | No symptoms, preserved ventricle, when repair likelihood exceeds 95% with mortality under 1% at a centre of excellence |
-| IIa | No symptoms, with new atrial fibrillation or pulmonary artery systolic pressure over 50 mmHg |
-| IIb | Symptoms with ejection fraction 30% or less |
+| IIa (older US version; not listed in ACC/AHA 2020, still an ESC trigger) | No symptoms, with new atrial fibrillation or pulmonary artery systolic pressure over 50 mmHg |
+| IIb | No symptoms, with progressive LV enlargement or falling ejection fraction on 3 or more studies (ACC/AHA 2020) |
 | III | Do not replace the valve for disease of less than half the posterior leaflet unless repair has been tried and failed |
 
 **Goals of repair.** Keep leaflet mobility; restore 5 to 10 mm of coaptation without systolic anterior motion; stabilise the annulus with a ring in every repair.
@@ -91,7 +91,7 @@ Almost always rheumatic: commissural fusion. Annular calcification is degenerati
 |---|---|
 | A | Diastolic doming, normal flow |
 | B | Commissural fusion; valve area over 1.5 cm² |
-| C | Severe, no symptoms: area under 1.5 cm², pressure half-time over 150 ms, pulmonary artery systolic pressure over 30 mmHg |
+| C | Severe, no symptoms: area 1.5 cm² or less, pressure half-time 150 ms or more, pulmonary artery systolic pressure over 50 mmHg |
 | D | Severe with symptoms |
 
 | Treatment (ACC/AHA 2020, as quoted) | Class |

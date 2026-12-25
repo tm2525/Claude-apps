@@ -344,7 +344,7 @@
  },
  {
   "q": "What did the TACSI trial show?",
-  "a": "- 2,201 ACS patients, first isolated CABG; ticagrelor + aspirin v aspirin alone for 12 months\n- MACE **4.8% v 4.6%** (HR 1.09): **no benefit**\n- Major bleeding **4.9% v 2.0%** (HR 2.50)\n- Net adverse events 9.1% v 6.4%",
+  "a": "- 2,201 ACS patients, first isolated CABG; ticagrelor + aspirin v aspirin alone for 12 months\n- MACE **4.8% v 4.6%** (HR 1.06): **no benefit**\n- Major bleeding **4.9% v 2.0%** (HR 2.50)\n- Net adverse events 9.1% v 6.4%",
   "sec": "Antithrombotic therapy after CABG: the 2025 ESC/EACTS consensus, TACSI and TOP-CABG",
   "src": "TACSI NEJM 2025; TOP-CABG ESC 2025 (press releases; Galli 2025)",
   "tag": "trial"
@@ -2045,7 +2045,7 @@
  },
  {
   "q": "Summarise PRECOMBAT and SYNTAX left main results.",
-  "a": "- **PRECOMBAT** (600): 1 yr 8.7% v 6.7% (non-inferior); 5 yrs 17.5% v 14.3%; 11.3 yrs **29.8% v 24.7%** (HR 1.25)\n- **SYNTAX LM** (795): 5 yrs 36.9% v 31.0% (HR 1.25, NS)\n- **SYNTAXES LM** 10-yr death **27% v 28%**",
+  "a": "- **PRECOMBAT** (600): 1 yr 8.7% v 6.7% (non-inferior); 5 yrs 17.5% v 14.3%; 11.3 yrs **29.8% v 24.7%** (HR 1.25)\n- **SYNTAX LM** (705): 5 yrs 36.9% v 31.0% (HR 1.23, NS)\n- **SYNTAXES LM** 10-yr death **27% v 28%**",
   "sec": "ESC 2024 chronic coronary syndromes: revascularisation part 2 (CABG vs PCI by anatomy, left main, diabetes, physiology, imaging, hybrid, Heart Team)",
   "src": "ESC 2024 CCS s4.4.5-4.4.7, Table 9",
   "tag": "trial"
@@ -2059,7 +2059,7 @@
  },
  {
   "q": "What did FREEDOM and its extended follow-up show in diabetic multivessel disease?",
-  "a": "- **FREEDOM** (1,900 diabetics, MVD, no LM, 1st-gen DES): mortality **24.3% PCI v 18.3% CABG** at 3.8 yrs (P = .01)\n- Extended (8 yrs, 49.6% followed): 23.7% v 18.7% (HR 1.32, P = .076)\n- **Age interaction**: ≤63.3 yrs **20.7% v 10.2%**; >63.3 yrs 26.3% v 27.6%\n- Complex MVD + diabetes: 5-yr mortality 15.7% v 10.7% (HR 1.44)\n- 2024: CABG over medical and PCI (**I A**)",
+  "a": "- **FREEDOM** (1,900 diabetics, MVD, no LM, 1st-gen DES): 5-yr mortality **16.3% PCI v 10.9% CABG**\n- **Follow-On** (median 7.5 yrs): whole cohort **24.3% v 18.3%** (HR 1.36, P = .01); the 49.6% with extended follow-up 23.7% v 18.7% (HR 1.32, P = .076)\n- **Age interaction**: ≤63.3 yrs **20.7% v 10.2%**; >63.3 yrs 26.3% v 27.6%\n- Complex MVD + diabetes: 5-yr mortality 15.7% v 10.7% (HR 1.44)\n- 2024: CABG over medical and PCI (**I A**)",
   "sec": "ESC 2024 chronic coronary syndromes: revascularisation part 2 (CABG vs PCI by anatomy, left main, diabetes, physiology, imaging, hybrid, Heart Team)",
   "src": "ESC 2024 CCS s4.4.5-4.4.7, Table 9",
   "tag": "trial"

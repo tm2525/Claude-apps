@@ -57,7 +57,7 @@
  },
  {
   "q": "How is AV nodal re-entry tachycardia treated, and what should be avoided in pre-excitation?",
-  "a": "- AVNRT: vagal manoeuvres, then **adenosine 6 mg**, repeated to total **18 mg**\n- Antidromic tachycardia or pre-excited AF: **procainamide**; **avoid adenosine, verapamil and beta-blockers**",
+  "a": "- AVNRT: vagal manoeuvres, then **adenosine 6 mg, then 12 mg, then 18 mg** (RCUK)\n- Antidromic tachycardia or pre-excited AF: **procainamide**; **avoid adenosine, verapamil and beta-blockers**",
   "sec": "Arrhythmias",
   "src": "TSRA Primer ch. (Boyd)",
   "tag": "drug"
@@ -113,7 +113,7 @@
  },
  {
   "q": "What are the complications and rules of IABP use, and how is it removed?",
-  "a": "- Never leave in without regular inflation (**thrombus**); fast/irregular rhythm reduces benefit\n- Complications: limb ischaemia, bleeding, rupture with **helium embolism**, dissection, visceral ischaemia if too low\n- Removal: press **at least 10 min (20 on antithrombotics)**; **2 hours flat**; recheck Hb and platelets",
+  "a": "- Never leave in without regular inflation (**thrombus**); fast/irregular rhythm reduces benefit\n- Complications: limb ischaemia, bleeding, rupture with **helium embolism**, dissection, visceral ischaemia if too low\n- Removal (Primer): press **at least 10 min (20 on antithrombotics)**, **2 hours flat**; TSRA ch. 121 says 45 min and 6 h: follow the unit protocol; recheck Hb and platelets",
   "sec": "Intra-aortic balloon pump",
   "src": "TSRA Primer ch. (Layton)",
   "tag": "complication"
@@ -211,7 +211,7 @@
  },
  {
   "q": "How is total body water distributed, and what is the hourly maintenance fluid rule?",
-  "a": "- Body water **two-thirds** of weight; two-thirds intracellular; of extracellular third, **one third plasma**, two-thirds interstitial\n- **4-2-1 rule**: 4 mL/kg first 10 kg, 2 mL/kg next 10 kg, then 1 mL/kg: **110 mL/h at 70 kg**",
+  "a": "- Body water about **60%** of weight (women 50%); **two-thirds intracellular**; of the extracellular third, about **a quarter plasma**, three-quarters interstitial\n- **4-2-1 rule**: 4 mL/kg first 10 kg, 2 mL/kg next 10 kg, then 1 mL/kg: **110 mL/h at 70 kg**",
   "sec": "Ward calls: fluids, electrolytes and high blood pressure (intern guide)",
   "src": "TSRA Primer intern guide (McMullen; Deitz), US units",
   "tag": "physiology"
@@ -365,14 +365,14 @@
  },
  {
   "q": "Describe rapid sequence induction as the TSRA Primer lists it.",
-  "a": "- Pre-oxygenate **100% for 3 to 5 min**\n- Induction: **etomidate 0.3 mg/kg** (about 30 mg); some use ketamine\n- Severe HF, cardiogenic shock or RV failure: induction can cause collapse; **noradrenaline ready in the room**",
+  "a": "- Pre-oxygenate **100% for 3 to 5 min**\n- Induction: **etomidate 0.3 mg/kg** (about 20 mg at 70 kg; less in shock); some use ketamine\n- Severe HF, cardiogenic shock or RV failure: induction can cause collapse; **noradrenaline ready in the room**",
   "sec": "Ward call: respiratory distress",
   "src": "TSRA Primer intern guide: RSI; vecuronium dose to check",
   "tag": "drug"
  },
  {
   "q": "What muscle relaxants are used for RSI, and how is tube position confirmed?",
-  "a": "- **Suxamethonium 1 mg/kg**: onset 30 to 60 s, lasts 6 to 10 min; avoid in **renal failure, high K, crush**\n- Otherwise rocuronium or vecuronium **0.6 to 1.2 mg/kg** (check vecuronium dose)\n- Confirm: through the cords, **CO2 detector turns yellow**, misting, equal breath sounds, silent stomach, sats, CXR",
+  "a": "- **Suxamethonium 1 mg/kg**: onset 30 to 60 s, lasts 6 to 10 min; avoid in **renal failure, high K, crush**\n- Otherwise **rocuronium 1.0 mg/kg** (up to 1.2; 0.6 is the routine dose). **Not vecuronium**: slow, and its dose is only 0.08 to 0.1 mg/kg\n- Confirm: through the cords, **CO2 detector turns yellow**, misting, equal breath sounds, silent stomach, sats, CXR",
   "sec": "Ward call: respiratory distress",
   "src": "TSRA Primer intern guide: RSI; vecuronium dose to check",
   "tag": "drug"
@@ -652,7 +652,7 @@
  },
  {
   "q": "What is an Osborn wave and how does it relate to temperature?",
-  "a": "- Positive hump **at least 1 mm** at end of QRS, in two beats\n- Present in **over 80%** of moderate hypothermia (below **35 °C**); in **all leads below 30 °C**\n- Height rises as temperature falls\n- Other J-wave causes: **hypercalcaemia, Brugada**, after resuscitation",
+  "a": "- Positive hump **at least 1 mm** at end of QRS, in two beats\n- Present in **over 80%** of patients below **35 °C**; in **all leads below 30 °C**\n- Height rises as temperature falls\n- Other J-wave causes: **hypercalcaemia, Brugada**, after resuscitation",
   "sec": "Reading the ECG and the rhythm strip after cardiac surgery, part 4: potassium, cold, tamponade, QT and broad complex tachycardia",
   "src": "Kanna 2003; LITFL 2018",
   "tag": "classification"

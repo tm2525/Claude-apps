@@ -47,7 +47,7 @@ Thresholds as tabulated in EACTS 2024 (Tables 2 and 3). Window 48 hours unless s
 | Valve surgery | Definition |
 |---|---|
 | VARC-3 | CK-MB over 10 × URL (or troponin over 70 × URL) alone; or CK-MB over 5 × URL (or troponin over 35 × URL) with new Q waves or LBBB, a flow-limiting complication in a major vessel or branch over 1.5 mm, or new loss of viable myocardium |
-| MVARC (mitral) | CK-MB over 10 × URL with new ST change of 1 mm or more in 2 contiguous leads, or over 15 × URL with new Q waves or LBBB |
+| MVARC (mitral) | CK-MB 10 × URL or more with new ST change of 1 mm or more in 2 contiguous leads, or 5 × URL or more with new Q waves or LBBB |
 
 Biomarker release is highest after combined valve and CABG surgery and isolated mitral surgery, and lowest after isolated aortic valve replacement and isolated CABG. So a CABG threshold cannot be carried over to other operations.
 

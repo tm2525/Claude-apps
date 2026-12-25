@@ -197,7 +197,7 @@
  },
  {
   "q": "What is the order of work for low output after cardiac surgery, with numbers?",
-  "a": "- **Fill**: venous or wedge target **18–20**\n- **Pace**: **90–100**\n- **Inotrope** if index **<2.0**\n- **Vasodilator** if SVR **>1500** with high pressure\n- **Vasoconstrictor** if SVR **<800**",
+  "a": "- **Fill** by response: CVP about **10–12**. TSRA prints 18–20 for venous or wedge pressure: treat that as an upper **wedge** limit, never a CVP target\n- **Pace**: **90–100**\n- **Inotrope** if index **<2.0**\n- **Vasodilator** if SVR **>1500** with high pressure\n- **Vasoconstrictor** if SVR **<800**",
   "sec": "Resuscitation targets and low-output order of work",
   "src": "TSRA ch. 47 (via Cardiac 19)",
   "tag": "decision"

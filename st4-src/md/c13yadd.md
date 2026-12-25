@@ -203,7 +203,7 @@ Added 12 December 2026. Sources for this part, and how each was read:
 
 ### Hypothermia: the Osborn wave
 
-- An Osborn (J) wave is a positive hump of at least 1 mm at the end of the QRS, seen in two beats. It is present in over 80% of moderate hypothermia (below 35 °C), and in all leads below 30 °C. Its height rises as the temperature falls (Kanna; LITFL).
+- An Osborn (J) wave is a positive hump of at least 1 mm at the end of the QRS, seen in two beats. It is present in over 80% of patients below 35 °C, and in all leads below 30 °C. Its height rises as the temperature falls (Kanna; LITFL).
 - Other signs: sinus bradycardia; long PR, QRS and QT (QTc 640 ms at 83 °F, about 28 °C, in Kanna's case); AF and junctional rhythm; shivering artefact; VF or asystole when severe (Kanna; LITFL).
 - Other causes of J waves: hypercalcaemia, Brugada syndrome, after resuscitation (Kanna).
 

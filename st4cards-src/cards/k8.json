@@ -162,7 +162,7 @@
  },
  {
   "q": "Give the manometric definitions of hypertensive LES, diffuse spasm and nutcracker oesophagus, and normal LES values.",
-  "a": "- Hypertensive LES: resting over **45 mmHg**\n- Diffuse spasm: simultaneous contractions over 30 mmHg in **20% or more** of swallows\n- Nutcracker: distal pressure over **180 mmHg**\n- Normal LES **8 to 25 mmHg**; length 2.6 to 5.4 cm; intra-abdominal 1 to 4 cm\n- IRP over 15 mmHg abnormal; DCI 500 to 5000 normal",
+  "a": "- Hypertensive LES: resting over **45 mmHg**\n- Diffuse spasm: simultaneous contractions over 30 mmHg in **20% or more** of swallows\n- Nutcracker: distal pressure over **180 mmHg**\n- Normal LES **8 to 25 mmHg**; length 2.6 to 5.4 cm; intra-abdominal 1 to 4 cm\n- IRP over 15 mmHg abnormal; DCI 450 to 8000 normal (Chicago v3/v4)",
   "sec": "Achalasia and manometry",
   "src": "Thoracic 18; TSRA ch. 34, 35; Thoracic 10",
   "tag": "number"
@@ -295,7 +295,7 @@
  },
  {
   "q": "Who should have thymectomy for myasthenia, and what did MGTX show?",
-  "a": "- AChR+ generalised, age **18 to 50**: consider early (consensus 2020)\n- MuSK, LRP4, agrin positive: **not recommended** (memory)\n- MGTX entry: AChR+, MGFA 2 to 4, disease under 5 years, 18 to 65, no thymoma\n- 3 years: QMG **2.85** points lower; prednisone **32 vs 54 mg** alternate days\n- 5 years: minimal manifestation status **88% vs 58%**",
+  "a": "- AChR+ generalised, age **18 to 50**: consider early (consensus 2020)\n- MuSK, LRP4, agrin positive: **not recommended** (memory)\n- MGTX entry: AChR+, MGFA 2 to 4, disease under 5 years, 18 to 65, no thymoma\n- 3 years: QMG **2.85** points lower; prednisone **44 vs 60 mg** alternate days\n- 5 years: minimal manifestation status **88% vs 58%**",
   "sec": "Myasthenia gravis and thymectomy",
   "src": "Thoracic 5; MGTX NEJM 2016; Lancet Neurol 2019; consensus 2020",
   "tag": "trial"

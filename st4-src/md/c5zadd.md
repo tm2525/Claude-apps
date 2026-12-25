@@ -822,7 +822,7 @@ IPD meta-analysis of four RCTs (4394 patients, 2005–2015):
 | PRECOMBAT (non-inferiority) | 600 new left main; stable or unstable angina, silent ischaemia, NSTEMI | Death, MI, stroke or ischaemia-driven TVR | 2 years | 1 year: 8.7% vs 6.7%; ARD 2% (−1.6 to 5.6); P = .01 for non-inferiority. 2 years: 12.2% vs 8.1%; HR 1.50 (0.90–2.52); P = .12 |
 | PRECOMBAT extended | | | 5 years | 17.5% vs 14.3%; HR 1.27 (0.84–1.90); P = .26 |
 | PRECOMBAT extended | | | 11.3 years (median) | 29.8% vs 24.7%; HR 1.25 (0.93–1.69) |
-| SYNTAX | 1800 de novo three-vessel (1095) or left main (795) | Death, stroke, MI, repeat revascularisation | 1 year | Left main group: 15.8% vs 13.7%; P = .44 |
+| SYNTAX | 1800 de novo three-vessel (1095) or left main (705) | Death, stroke, MI, repeat revascularisation | 1 year | Left main group: 15.8% vs 13.7%; P = .44 |
 | SYNTAX | | | 3 years | Left main: 26.8% vs 22.3%; P = .20 |
 | SYNTAX | | | 5 years | Left main: 36.9% vs 31.0%; HR 1.25 (0.93–1.69); P = .12 |
 | SYNTAX extended (SYNTAXES) | | All-cause death | 10 years | Left main: 27% vs 28%; HR 0.92 (0.69–1.22) |
@@ -834,7 +834,7 @@ IPD meta-analysis of four RCTs (4394 patients, 2005–2015):
 ### Multivessel disease and diabetes
 - SYNTAXES (10 years): all-cause death similar overall, but higher with PCI if SYNTAX ≥33 (HR 1.41; 1.05–1.89).
 - Complex multivessel CAD with diabetes: 5-year mortality 15.7% after PCI vs 10.7% after CABG (HR 1.44; 1.20–1.77; P = .0001).
-- FREEDOM: 1900 diabetics with multivessel disease, no left main, first-generation DES. Median 3.8 years (IQR 2.5–4.9): all-cause mortality 24.3% PCI vs 18.3% CABG (P = .01).
+- FREEDOM: 1900 diabetics with multivessel disease, no left main, first-generation DES. Median 3.8 years (IQR 2.5–4.9): 5-year mortality 16.3% PCI vs 10.9% CABG. Follow-On study (whole cohort, median 7.5 years in those followed): 24.3% vs 18.3%, HR 1.36 (1.07 to 1.74), P = .01.
 - FREEDOM extended follow-up: only 25 centres, 49.6% of patients followed to 8 years. Mortality 23.7% vs 18.7% (HR 1.32; 0.97–1.79; P = .076). Age interaction (median age 63.3 years): ≤63.3 years, 20.7% PCI vs 10.2% CABG; >63.3 years, 26.3% vs 27.6% (interaction P = .01).
 
 ### Pressure-guided PCI in multivessel disease: FAME 3

@@ -281,7 +281,7 @@
  },
  {
   "q": "How and when is retained haemothorax managed?",
-  "a": "- **VATS within 72 h** (level II); empyema follows in up to **25%**\n- Summary: ideally within 3 to 7 days; Atlas 3 to 5 days, >300 to 500 mL clot (unchecked)\n- Subacute (7 to 14 days), high risk: intrapleural thrombolysis (level III)\n- Air leak >3 days: VATS (level II)",
+  "a": "- **Early VATS, not a second drain** (EAST level 1), in the **first 3 to 7 days** (level 2); empyema follows in up to **25%**\n- TSRA: within 72 h; Atlas 3 to 5 days, >300 to 500 mL clot (unchecked)\n- Subacute (7 to 14 days), high risk: intrapleural thrombolysis (level III)\n- Air leak >3 days: VATS (level II)",
   "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
   "src": "Thoracic 15; TSRA ch. 115; Thoracic summary; FRCS Atlas draft, not checked",
   "tag": "decision"

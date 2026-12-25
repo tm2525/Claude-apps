@@ -51,7 +51,7 @@ Guidelines and trials for the congenital day, with the lesions and operations in
 | Coarctation or recoarctation | Gradient over 20 mmHg with hypertension; 50% narrowing | Covered stent in adults; surgery for complex arch or aneurysm; lifelong imaging for aneurysm at the repair site |
 | Secundum ASD found in adult life | RV volume overload with acceptable pulmonary vascular resistance | Device if rims allow; surgery for sinus venosus and primum defects |
 | Sinus venosus defect with anomalous pulmonary vein | As for ASD | Patch baffle or Warden; protect the sinus node and avoid SVC obstruction |
-| Subaortic stenosis | Gradient 50 mmHg or more, or progressive AR | Membrane resection with myectomy; recurrence is common |
+| Subaortic stenosis | Symptoms with mean gradient 40 mmHg or more, or severe AR (ESC 2020); ACC/AHA 2025 goes by symptoms (older rule: gradient 50 or more) | Membrane resection with myectomy; recurrence is common |
 | Anomalous aortic origin of a coronary artery | Interarterial or intramural course with ischaemia, syncope or aborted sudden death | Unroofing or reimplantation |
 | Systemic right ventricle (after atrial switch, or congenitally corrected transposition) | Progressive systemic tricuspid regurgitation before RV failure | Tricuspid replacement early; advanced heart failure pathway |
 | Failing Fontan | Arrhythmia, protein-losing enteropathy, liver disease, ventricular failure | Conversion with arrhythmia surgery in selected cases; transplant assessment |
@@ -84,9 +84,9 @@ From memory throughout, apart from the Fallot, Ebstein and anomalous coronary ro
 
 | Lesion | When to close or repair | How |
 | --- | --- | --- |
-| Secundum ASD | RV volume overload; usually at 3–5 years, or when found in adults | Device if rims are adequate; patch otherwise |
+| Secundum ASD | RV volume overload; usually at 2–5 years, or when found in adults | Device if rims are adequate; patch otherwise |
 | Sinus venosus ASD | As above | Patch baffle of the anomalous veins, or Warden |
-| VSD | Heart failure or failure to thrive in infancy; pulmonary hypertension by 6 months; aortic cusp prolapse; endocarditis | Patch through the right atrium; conduction tissue runs on the postero-inferior rim of a perimembranous defect |
+| VSD | Heart failure or failure to thrive in infancy; PA pressure over half systemic by the end of the first year; aortic cusp prolapse; endocarditis | Patch through the right atrium; conduction tissue runs on the postero-inferior rim of a perimembranous defect |
 | Partial AVSD (primum) | Elective at 1–3 years | Patch and close the left AV valve cleft |
 | Complete AVSD | 3–6 months, before pulmonary vascular disease | One-patch, two-patch or modified single-patch; left AV valve regurgitation is the main cause of reoperation |
 | Patent duct | Symptoms or left heart volume load | Device; surgical ligation in preterm infants |

@@ -15,7 +15,7 @@
  },
  {
   "q": "How are sinus venosus defects and subaortic stenosis treated in adults (summary table)?",
-  "a": "- Sinus venosus with anomalous vein: indications as for ASD; **patch baffle or Warden**; **protect the sinus node**, avoid **SVC obstruction**\n- Surgery (not device) for sinus venosus and primum defects\n- Subaortic stenosis: gradient **50 mmHg or more**, or progressive AR; membrane resection with myectomy; **recurrence is common**",
+  "a": "- Sinus venosus with anomalous vein: indications as for ASD; **patch baffle or Warden**; **protect the sinus node**, avoid **SVC obstruction**\n- Surgery (not device) for sinus venosus and primum defects\n- Subaortic stenosis: symptoms with **mean gradient ≥40 mmHg**, or severe AR (ESC 2020, I C); ACC/AHA 2025 goes by symptoms; membrane resection with myectomy; **recurrence is common**",
   "sec": "What the adult cardiac surgeon meets",
   "src": "Congenital 3 summary table (no source line given)",
   "tag": "technique"
@@ -379,7 +379,7 @@
  },
  {
   "q": "How does ACC/AHA 2025 define hypoxaemia, cyanosis, PAH and a significant shunt?",
-  "a": "- Hypoxaemia: resting SpO2 **≤92%**; severe **≤85%**\n- Cyanosis: **≥5 g/dL** desaturated Hb (may be absent with anaemia)\n- PAH: mPAP **≥20**, PCWP **≤15**, PVR **≥2 WU**\n- Significant shunt: chamber enlargement distal to shunt and/or Qp:Qs **≥1.5**",
+  "a": "- Hypoxaemia: resting SpO2 **≤92%**; severe **≤85%**\n- Cyanosis: **≥5 g/dL** desaturated Hb (may be absent with anaemia)\n- PAH: mPAP **>20**, PCWP **≤15**, PVR **>2 WU** (the guideline prints ≥ in one place)\n- Significant shunt: chamber enlargement distal to shunt and/or Qp:Qs **≥1.5**",
   "sec": "American ACHD guideline 2025 (ACC/AHA), part 1: scope, classes and the AP classification",
   "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) Table 5",
   "tag": "physiology"

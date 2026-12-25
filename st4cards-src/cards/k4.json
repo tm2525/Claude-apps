@@ -253,7 +253,7 @@
  },
  {
   "q": "What is the evidence on tranexamic acid dose in cardiac surgery?",
-  "a": "- Antifibrinolytics: **I A**\n- TXA total **no more than 100 mg/kg** (ERAS, I A)\n- ATACAS: re-exploration **1.4% vs 2.8%**; seizures 0.7% at 50 vs 0.6% at 100 mg/kg\n- High vs low dose RCT: transfusion 21.6% vs 26.0%; seizures **1.0% vs 0.4%**\n- Optimal dose **not defined**",
+  "a": "- Antifibrinolytics: **I A**\n- TXA total **no more than 100 mg/kg** (ERAS, I A)\n- ATACAS: re-exploration **1.4% vs 2.8%**; seizures 0.7% at 50 vs 0.6% at 100 mg/kg\n- High vs low dose RCT: transfusion 21.8% vs 26.0%; seizures **1.0% vs 0.4%**\n- Optimal dose **not defined**",
   "sec": "Tranexamic acid and other haemostatic drugs",
   "src": "Cardiac 17/10; PBM 2024; ERAS 2019",
   "tag": "trial"
@@ -351,7 +351,7 @@
  },
  {
   "q": "When should VKA, UFH, LMWH and fondaparinux be stopped before surgery?",
-  "a": "- VKA **≥4 days**, INR **≤1.5** on the day, I B (4 to 5 days in PBM text)\n- IV UFH **2 to 4 h**, check aPTT, I C\n- LMWH last therapeutic dose **12 to 24 h** before, I B\n- Fondaparinux **≥24 h**; not for bridging",
+  "a": "- VKA **≥4 days**, INR **≤1.5** on the day, I B (4 to 5 days in PBM text)\n- IV UFH **2 to 4 h**, check aPTT, I C\n- LMWH last therapeutic dose **12 to 24 h** before, I B\n- Fondaparinux: PBM 2024 prints ≥24 h; allow **36 to 42 h** after a prophylactic dose (half-life 17–21 h); not for bridging",
   "sec": "Anticoagulant stopping times and bridging",
   "src": "Cardiac 10; EACTS medication 2024; PBM 2024",
   "tag": "number"

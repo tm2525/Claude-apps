@@ -982,7 +982,7 @@ Added 23 December 2026 from Aydın Y, Ulaş AB, Dostbil A. Current management of
 **Albendazole**
 
 - Before surgery: the authors advise **against** it for an intact lung cyst. It can weaken the wall and cause rupture, asphyxia or anaphylaxis. (Older teaching gave a short course first.)
-- After surgery: 10 to 15 mg/kg/day in divided doses with a fatty meal, for at least 3 to 6 months. Check liver enzymes and blood count weekly at first, then monthly.
+- After surgery: 10 to 15 mg/kg/day in divided doses with a fatty meal. The review gives 3 to 6 months for drug treatment in general; the authors' own postoperative course was two 15-day cycles, 10 days apart. Check liver enzymes and blood count weekly at first, then monthly.
 
 **Results.** Complications 1 to 39%, most often prolonged air leak; mortality 0 to 2%. Ruptured and large cysts do worse.
 
@@ -994,13 +994,13 @@ Source: Aydın Y, Ulaş AB, Dostbil A. Current management of pulmonary hydatid c
 
 ## Actinomycosis and nocardiosis: the two that mimic lung cancer
 
-Added 23 December 2026 from two open-access papers read through a web extraction tool: a Korean two-hospital cohort of 68 cases (BMC Infect Dis 2014;14:10, PMC3898383; authors not shown in the extract) and Lafont E, Conan PL, Rodriguez-Nava V, Lebeaux D. Invasive nocardiosis. Infect Drug Resist 2020;13:4601-4613.
+Added 23 December 2026 from two open-access papers read through a web extraction tool: a Korean two-hospital cohort of 68 cases (Park JY, Lee T, Lee H, et al. BMC Infect Dis 2014;14:10, PMC3898383) and Lafont E, Conan PL, Rodriguez-Nava V, Lebeaux D. Invasive nocardiosis. Infect Drug Resist 2020;13:4601-4613.
 
 !fig g23_filament_bacteria | Actinomyces and Nocardia side by side: filaments, host, CT, what must always be done, drug and when to operate. Original schematic drawn for these notes (BMC Infect Dis 2014;14:10; Lafont 2020).
 
 **Actinomycosis (68 biopsy-proven cases)**
 
-- Cough 91%, haemoptysis 59%, massive haemoptysis 13%. CT: consolidation 93%, central low density 62%.
+- Cough 91%, haemoptysis 59%, massive haemoptysis 13%. CT: consolidation 93%, central necrosis 62%.
 - Diagnosis is by tissue: branching filaments or sulphur granules. Culture grew in 1 of 26.
 - Antibiotics alone cured 85% (median 5.3 months by mouth). Surgery first, then antibiotics, cured 14 of 15.
 - Operate when cancer cannot be excluded, for uncontrolled haemoptysis, when drugs fail, or to drain an abscess or empyema. Of 8 who had embolisation, 7 still came to surgery.
@@ -1015,7 +1015,7 @@ Added 23 December 2026 from two open-access papers read through a web extraction
 - About 6 months for lung disease by tradition (4 may do if it responds well); 12 months for brain disease.
 - Surgery: deep abscess without a diagnosis, or failure of drugs, above all in the brain.
 
-Source: Pulmonary actinomycosis: treatment outcomes in 68 patients. BMC Infect Dis 2014;14:10. doi:10.1186/1471-2334-14-10. Lafont E, Conan PL, Rodriguez-Nava V, Lebeaux D. Invasive nocardiosis: disease presentation, diagnosis and treatment. Infect Drug Resist 2020;13:4601-4613. doi:10.2147/IDR.S249761
+Source: Park JY, Lee T, Lee H, et al. Multivariate analysis of prognostic factors in patients with pulmonary actinomycosis. BMC Infect Dis 2014;14:10. doi:10.1186/1471-2334-14-10. Lafont E, Conan PL, Rodriguez-Nava V, Lebeaux D. Invasive nocardiosis: disease presentation, diagnosis and treatment. Infect Drug Resist 2020;13:4601-4613. doi:10.2147/IDR.S249761
 
 ## Non-tuberculous mycobacteria: the 2020 guideline and where surgery fits
 

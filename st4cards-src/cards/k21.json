@@ -43,7 +43,7 @@
  },
  {
   "q": "How is the long saphenous vein harvested, and what nerve is at risk?",
-  "a": "- Start **0.5–1 cm in front of and above the medial malleolus**; distend gently; **reverse**\n- Endoscopic: 2–3 cm incision at or above the knee\n- **Saphenous nerve** at risk: paraesthesia ≥3 months **32% conventional vs 11%** minimally invasive; leg infection **13% vs 3%**\n- Endoscopic: **71% fewer wound complications** (REGROUP)",
+  "a": "- Start **0.5–1 cm in front of and above the medial malleolus**; distend gently; **reverse**\n- Endoscopic: 2–3 cm incision at or above the knee\n- **Saphenous nerve** at risk: paraesthesia ≥3 months **32% conventional vs 11%** minimally invasive; leg infection **13% vs 3%**\n- Endoscopic: **71% fewer wound complications** (29-study meta-analysis)",
   "sec": "1. Isolated first-time CABG: indications and steps",
   "src": "Cardiac 12 (Layton); Aziz 2006 EJCTS; ESC/EACTS 2024 conduit consensus",
   "tag": "technique"
@@ -162,7 +162,7 @@
  },
  {
   "q": "What did REGROUP show for endoscopic vein harvest?",
-  "a": "- Vein graft failure **17.7% open vs 24.9% endoscopic (OR 0.61)**\n- Primary end point **15.5% vs 13.9%, NS**\n- Endoscopic: **71% fewer wound complications**",
+  "a": "- REGROUP: primary end point **15.5% open vs 13.9% endoscopic, NS**; leg infection **3.1% vs 1.4%**; no angiography\n- Meta-analyses, not REGROUP: graft failure **17.7% open vs 24.9% endoscopic (OR 0.61)**; **71% fewer wound complications** endoscopic",
   "sec": "1. Isolated first-time CABG: complications and outcomes",
   "src": "Cardiac 5; ESC/EACTS 2024 conduit consensus",
   "tag": "trial"

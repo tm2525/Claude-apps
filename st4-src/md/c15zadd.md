@@ -139,7 +139,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 
 | Indication | Class (ACC/AHA) |
 |---|---|
-| Acute MI with cardiogenic shock | **IIa** |
+| Acute MI with cardiogenic shock | **IIa** in the book; **now class 3, no benefit, for routine use** (ACC/AHA 2025; ESC class III) |
 | Elective adjunct to high-risk PCI (up to **34% reduction** in long-term all-cause mortality in studies) | **IIb** |
 | Acute MI without shock | Conflicting evidence; guidelines silent |
 | Other uses: preoperative stabilisation, weaning from CPB, bridge to transplant or VAD | - |

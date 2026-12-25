@@ -113,7 +113,7 @@
  },
  {
   "q": "What is the stepwise drug therapy for obstructive HCM before septal reduction?",
-  "a": "1. **Non-vasodilating beta-blocker** first line (ESC I B)\n2. **Verapamil or diltiazem** if beta-blocker fails (I B)\n3. Add **disopyramide** (with AV nodal blocker) (I B; AHA 1 B-R)\n4. Add **mavacamten** (ESC IIa A, max **15 mg**, echo monitoring; AHA 1 B-R adults only; stop if LVEF stays **below 50%**)",
+  "a": "1. **Non-vasodilating beta-blocker** first line (ESC I B)\n2. **Verapamil or diltiazem** if beta-blocker fails (I B)\n3. Add **disopyramide** (with AV nodal blocker) (I B; AHA 1 B-R)\n4. Add **mavacamten** (ESC IIa A, max **15 mg**, echo monitoring; AHA 1 B-R adults only; **interrupt if LVEF falls below 50%**, stop if it stays there)",
   "sec": "HOCM: drugs before septal reduction",
   "src": "Cardiac 18; ESC Table 19, AHA 8.1.1",
   "tag": "drug"
@@ -232,7 +232,7 @@
  },
  {
   "q": "What are the AHA/ACC 2024 major SCD risk factors in HCM?",
-  "a": "One or more → ICD **2a B-NR**:\n- Family SCD at **50 or under**\n- Wall **30 mm+** (28 at discretion)\n- Unexplained syncope\n- **Apical aneurysm**\n- **EF under 50%**\n- **LGE 15%+**\n- NSVT\nICD solely for sport or no risk factors: **3: Harm**",
+  "a": "One or more → ICD **2a B-NR**:\n- Family SCD at **50 or under**\n- Wall **30 mm+** (28 at discretion)\n- Unexplained syncope\n- **Apical aneurysm**\n- **EF under 50%**\n- **LGE 15%+ or NSVT alone: only 2b B-NR**\nICD solely for sport or no risk factors: **3: Harm**",
   "sec": "HCM: sudden death risk and ICD",
   "src": "Cardiac 18; AHA/ACC 2024 Table 8",
   "tag": "guideline"
@@ -386,7 +386,7 @@
  },
  {
   "q": "What is the mortality of post-infarct mechanical complications without surgery?",
-  "a": "- Free wall rupture: **63% dead at 90 days** (consensus: in-hospital about 90%)\n- VSD: **24% at 24 h, 46% at 1 month, 80% at 2 months**\n- Papillary rupture: **70 to 80%** hospital mortality (consensus up to 80%)",
+  "a": "- Free wall rupture: **63% dead at 90 days** (consensus: in-hospital about 90%)\n- VSD: about **25% at 24 h, 50% at 1 week, 80% at 1 month**\n- Papillary rupture: **70 to 80%** hospital mortality (consensus up to 80%)",
   "sec": "Post-infarct mechanical complications",
   "src": "Cardiac 5; TSRA Review ch. 51; ESC/EACTS 2026 consensus",
   "tag": "number"

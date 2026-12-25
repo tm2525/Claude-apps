@@ -624,7 +624,7 @@
  },
  {
   "q": "What are the indications for intervention in congenital aortic stenosis beyond the neonatal period?",
-  "a": "- Symptoms\n- Catheter peak-to-peak gradient **>20–30 mmHg**\n- Or Doppler peak **>30–40 mmHg**\n- Neonate: heart failure or duct-dependent systemic flow = urgent",
+  "a": "- Symptoms\n- Catheter peak gradient **over 50 mmHg** without symptoms, or **over 40** with symptoms or ST/T change\n- TSRA Clinical Scenarios prints much lower figures (catheter 20–30, Doppler 30–40)\n- Neonate: heart failure or duct-dependent systemic flow = urgent",
   "sec": "Viva case: critical neonatal aortic stenosis, balloon-induced AR and the Ross-Konno (TSRA Clinical Scenarios ch. 76)",
   "src": "TSRA Clinical Scenarios ch. 76",
   "tag": "number"
@@ -694,7 +694,7 @@
  },
  {
   "q": "How does severe congenital mitral stenosis present and when is the mitral valve too small?",
-  "a": "- Raised PA/RV pressures; failure to thrive, tachypnoea, poor feeding, sweating; RSV infections\n- Very severe neonatal MS: left heart can't support systemic circulation: **prostaglandin dependent**\n- MV area **z <2.5–3.0**: unlikely to be functionally competent\n- Hypoplastic MV with inadequate LV: single ventricle route",
+  "a": "- Raised PA/RV pressures; failure to thrive, tachypnoea, poor feeding, sweating; RSV infections\n- Very severe neonatal MS: left heart can't support systemic circulation: **prostaglandin dependent**\n- MV area **z below −2.5 to −3.0**: unlikely to be functionally competent\n- Hypoplastic MV with inadequate LV: single ventricle route",
   "sec": "Congenital mitral valve disease",
   "src": "TSRA ch. 102 (read in full)",
   "tag": "physiology"

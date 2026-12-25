@@ -190,7 +190,7 @@
  },
  {
   "q": "How does PVR change after birth?",
-  "a": "- TSRA: falls from ~**8 WU/m²** to **2 WU/m² at 8 weeks**\n- Mussa: dramatic fall with first breaths, then continued fall as arteriolar media thins; adult levels by ~**6 weeks**\n- Vasculature stays reactive to hypoxia, hypercarbia, acidosis",
+  "a": "- TSRA: falls from ~**8 WU·m²** to **2 WU·m² at 8 weeks**\n- Mussa: dramatic fall with first breaths, then continued fall as arteriolar media thins; adult levels by ~**6 weeks**\n- Vasculature stays reactive to hypoxia, hypercarbia, acidosis",
   "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
   "src": "TSRA ch. 88; Mussa 2024",
   "tag": "physiology"
@@ -204,7 +204,7 @@
  },
  {
   "q": "What are the consequences of a left-to-right shunt at ventricular or great-artery level?",
-  "a": "- More pulmonary venous return, **LV volume overload**, more pulmonary flow, less systemic flow; RV usually spared\n- Lowering PVR (O2, NO, alkalosis, low CO2) **worsens** it\n- Over-circulation → pulmonary vascular hyperplasia and PH; irreversibility generally not before **1 to 2 years**\n- PVR above **8 to 10 WU/m²** suggests irreversible disease → Eisenmenger",
+  "a": "- More pulmonary venous return, **LV volume overload**, more pulmonary flow, less systemic flow; RV usually spared\n- Lowering PVR (O2, NO, alkalosis, low CO2) **worsens** it\n- Over-circulation → pulmonary vascular hyperplasia and PH; irreversibility generally not before **1 to 2 years**\n- PVR above **8 to 10 WU·m²** suggests irreversible disease → Eisenmenger",
   "sec": "Congenital cardiac physiology and evaluation (TSRA ch. 88)",
   "src": "TSRA ch. 88",
   "tag": "physiology"
@@ -638,7 +638,7 @@
  },
  {
   "q": "What haemodynamic criteria are required before a Fontan?",
-  "a": "- Mean PA pressure **≤15 mmHg**\n- PVR under ~2–3 WU·m² (recalled); TSRA ch. 107 and Choussat: **PVR under 4 WU/m²**\n- TPG ~6–8 or less (as recalled, not checked)\n- Good ventricular function, competent AV valve, unobstructed PAs",
+  "a": "- Mean PA pressure **≤15 mmHg**\n- PVR under ~2–3 WU·m² (recalled); TSRA ch. 107 and Choussat: **PVR under 4 WU·m²**\n- TPG ~6–8 or less (as recalled, not checked)\n- Good ventricular function, competent AV valve, unobstructed PAs",
   "sec": "Shunt antiplatelet therapy and cavopulmonary criteria: gaps filled from the Atlas audit",
   "src": "TSRA ch. 107; Choussat 1977 via Clift 2013; TPG partly from memory",
   "tag": "number"

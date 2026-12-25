@@ -8,7 +8,7 @@
  },
  {
   "q": "How is unresectable limited-stage and extensive-stage SCLC treated?",
-  "a": "- **Limited**: four cycles **cisplatin-etoposide** with concurrent thoracic RT from cycle 1 or 2; then **durvalumab up to 24 months** if no progression; carboplatin if cisplatin not tolerated\n- **Extensive**: carboplatin-etoposide + **atezolizumab or durvalumab**, then immunotherapy maintenance (NICE TA638 atezolizumab; durvalumab TA662 terminated)\n- **Relapse**: re-challenge platinum-etoposide if long interval; topotecan if short; lurbinectedin option (III, C; response 35%)",
+  "a": "- **Limited**: four cycles **cisplatin-etoposide** with concurrent thoracic RT from cycle 1 or 2; then **durvalumab up to 24 months** if no progression; carboplatin if cisplatin not tolerated\n- **Extensive**: carboplatin-etoposide + **atezolizumab or durvalumab**, then immunotherapy maintenance (NICE **TA638** atezolizumab or **TA1041** durvalumab, Feb 2025)\n- **Relapse**: re-challenge platinum-etoposide if long interval; topotecan if short; lurbinectedin option (III, C; response 35%)",
   "sec": "Small-cell lung cancer: treatment by stage",
   "src": "ST4 course session; ESMO 2021 (Dingemans); NICE TA638",
   "tag": "drug"
@@ -141,7 +141,7 @@
  },
  {
   "q": "Describe the MGTX trial and its results.",
-  "a": "- Extended **transsternal** thymectomy + prednisone v prednisone; **126** patients; AChR+, generalised (MGFA 2–4), disease under 5 yrs, age 18–65, no thymoma\n- 3 yrs: QMG score **2.85 points** lower; prednisone **32 v 54 mg** alternate-day\n- 5 yrs: minimal manifestation status **88% v 58%**\n- Limits: small; **sternotomy only** (minimally invasive supported only observationally); none over 65",
+  "a": "- Extended **transsternal** thymectomy + prednisone v prednisone; **126** patients; AChR+, generalised (MGFA 2–4), disease under 5 yrs, age 18–65, no thymoma\n- 3 yrs: QMG score **2.85 points** lower; prednisone **44 v 60 mg** alternate-day (NEJM paper; 32 v 54 appears in a later talk)\n- 5 yrs: minimal manifestation status **88% v 58%**\n- Limits: small; **sternotomy only** (minimally invasive supported only observationally); none over 65",
   "sec": "Myasthenia gravis and thymoma",
   "src": "MGTX (NEJM 2016; Lancet Neurol 2019)",
   "tag": "trial"
@@ -435,7 +435,7 @@
  },
  {
   "q": "What were the full three-year MGTX outcomes?",
-  "a": "- QMG score **6.15 v 8.99** (P<0.001)\n- Alternate-day prednisone **32 v 54 mg**\n- Needed azathioprine **17% v 48%**\n- Admitted with exacerbation **9% v 37%**\n- Complications no different (P=0.73); 126 patients, 36 sites, 2006–2012",
+  "a": "- QMG score **6.15 v 8.99** (P<0.001)\n- Alternate-day prednisone **44 v 60 mg**\n- Needed azathioprine **17% v 48%**\n- Admitted with exacerbation **9% v 37%**\n- Complications no different (P=0.73); 126 patients, 36 sites, 2006–2012",
   "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
   "src": "MGTX NEJM 2016 abstract (course slide 139)",
   "tag": "trial"
@@ -498,7 +498,7 @@
  },
  {
   "q": "Which antibodies go with which paraneoplastic neurological syndromes in SCLC?",
-  "a": "- **Anti-Hu (ANNA-1)**: encephalomyelitis (75% have SCLC), sensory neuronopathy, cerebellar degeneration\n- **Anti-Yo**: cerebellar degeneration\n- **Limbic encephalitis**: anti-Hu, anti-Ma2, anti-CRMP5\n- **Opsoclonus-myoclonus**: anti-Ri\n- **LEMS**: P/Q-type VGCC antibodies; improves with **3,4-diaminopyridine** and cancer treatment\n- Often precede the cancer diagnosis",
+  "a": "- **Anti-Hu (ANNA-1)**: encephalomyelitis (75% have SCLC), sensory neuronopathy, cerebellar degeneration\n- **Anti-Yo**: cerebellar degeneration, but points to **ovarian or breast** cancer rather than SCLC\n- **Limbic encephalitis**: anti-Hu, anti-Ma2, anti-CRMP5\n- **Opsoclonus-myoclonus**: anti-Ri\n- **LEMS**: P/Q-type VGCC antibodies; improves with **3,4-diaminopyridine** and cancer treatment\n- Often precede the cancer diagnosis",
   "sec": "ST4 course slides: small-cell lung cancer and paraneoplastic syndromes, checked",
   "src": "Course slides 166-169; Soomro, J Thorac Dis 2020",
   "tag": "classification"

@@ -24,7 +24,7 @@ The periphery is supplied by intercostal nerves, so a circumferential incision s
 
 ### Pleura
 
-The pleura reaches one space lower than the lung: lung to the 6th, 8th and 11th spaces (front, side, back); pleura to the 7th, 9th and 12th. The apex rises above the clavicle under Sibson's fascia. The endothoracic fascia gives an avascular extrapleural plane.
+The pleura reaches two ribs lower than the lung: lung to the 6th, 8th and 10th ribs (midclavicular, midaxillary, paravertebral); pleura to the 8th, 10th and 12th (corrected 25 December 2026 to standard anatomy; the chapter gives spaces 6, 8, 11 and 7, 9, 12). The apex rises above the clavicle under Sibson's fascia. The endothoracic fascia gives an avascular extrapleural plane.
 
 ### Segments
 

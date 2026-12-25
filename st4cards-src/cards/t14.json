@@ -71,7 +71,7 @@
  },
  {
   "q": "List the main complications after lung transplant and when they occur.",
-  "a": "- **PGD**: first 72 h, ~30%; leading cause of early death\n- Airway ischaemia/dehiscence/stenosis: weeks–months; donor bronchus has **no bronchial arterial supply**: cut short; dilate month 1, stent from month 2\n- Acute rejection: up to 50%, within 3 months; FEV1 fall ≥10%\n- Infection: CMV leading cause\n- BOS: late",
+  "a": "- **PGD**: first 72 h, ~30%; leading cause of early death\n- Airway ischaemia/dehiscence/stenosis: weeks–months; donor bronchus has **no bronchial arterial supply**: cut short; dilate month 1, stent from month 2\n- Acute rejection: up to 50%, within 3 months; FEV1 fall ≥10%\n- Infection: bacterial commonest, **CMV** the leading virus\n- BOS: late",
   "sec": "Donor, operation and aftercare",
   "src": "TSRA Review",
   "tag": "complication"
@@ -274,7 +274,7 @@
  },
  {
   "q": "What infection figures apply after lung transplant?",
-  "a": "- Bacterial early; **CMV** leading cause overall\n- Fungal infection ~**11%** of heart-lung recipients vs 0.4% kidney\n- About **a quarter** of lung recipients colonised\n- Invasive mycosis **>50%** mortality; **Aspergillus fumigatus** commonest",
+  "a": "- **Bacterial** infection commonest; **CMV** the leading viral cause\n- Fungal infection ~**11%** of heart-lung recipients vs 0.4% kidney\n- About **a quarter** of lung recipients colonised\n- Invasive mycosis **>50%** mortality; **Aspergillus fumigatus** commonest",
   "sec": "Rejection, CLAD and causes of respiratory failure after lung transplant",
   "src": "TSRA ch. 21, 22",
   "tag": "complication"
@@ -582,7 +582,7 @@
  },
  {
   "q": "When is single rather than bilateral lung transplant chosen?",
-  "a": "- Bilateral: majority; appears better long-term (no RCT)\n- Single: shorter, two recipients from one donor; best for **older ILD**, especially asymmetric lungs\n- **Never** for suppurative disease (CF, bronchiectasis)\n- Marginal/DCD lungs: EVLP (Steen, 32°C, up to 40% CO); only 15–20% of donor lungs used",
+  "a": "- Bilateral: majority; appears better long-term (no RCT)\n- Single: shorter, two recipients from one donor; best for **older ILD**, especially asymmetric lungs\n- **Never** for suppurative disease (CF, bronchiectasis)\n- Marginal/DCD lungs: EVLP (Steen, rewarmed to **37°C**, ventilate from about 32°C, up to 40% CO); only 15–20% of donor lungs used",
   "sec": "Viva case: bilateral lung transplant for COPD, marginal donors and early complications (TSRA Clinical Scenarios ch. 20)",
   "src": "TSRA Clinical Scenarios ch. 20",
   "tag": "decision"

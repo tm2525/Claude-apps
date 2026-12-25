@@ -52,7 +52,7 @@ Primary MR is a surgical disease with repair as the goal; secondary MR is a vent
 
 - For ischaemic MR with marked tethering, replace: repair recurs in over half by two years and recurrence carries heart failure admissions.
 - Adding repair to CABG for moderate ischaemic MR does not improve the ventricle; revascularise and reassess.
-- The COAPT and MITRA-FR difference is the concept of proportionate MR: benefit when the regurgitation is severe relative to a ventricle that is not yet end-stage.
+- The COAPT and MITRA-FR difference is the idea of disproportionate MR: benefit when the leak is more than the size of the ventricle explains (COAPT type), not when it is in keeping with a very dilated ventricle (MITRA-FR type). A hypothesis, not proven.
 - MATTERHORN is one-year data from a largely single-country trial; it does not show durability, and surgery still allows concomitant ablation, tricuspid repair and revascularisation.
 - UK Mini Mitral supports offering either approach in expert hands; the minimally invasive route is a recovery and patient-preference decision, not a quality one.
 
@@ -257,7 +257,7 @@ Acute type A dissection is an immediate operation; complicated type B dissection
 
 ### Acute type A dissection: operative principles
 
-- Emergency surgery; mortality without it rises by roughly 1–2% per hour early on.
+- Emergency surgery; mortality without it is about 0.5% per hour early on (IRAD; 1–2% per hour is older teaching).
 - Aim: resect the primary entry tear, restore true-lumen flow, and deal with the valve and coronaries.
 - Root: resuspend the valve if the sinuses are intact; replace the root for a tear in the sinuses, root aneurysm or heritable disease.
 - Arch: hemiarch as standard; total arch with frozen elephant trunk for an arch tear, arch aneurysm or distal malperfusion, in experienced hands.

@@ -720,7 +720,7 @@ Operability and options (slides 172 and 174).
 
 ### The course's answer and reasoning
 - Operate: lobectomy with systematic node dissection. Do not put an EGFR-positive patient on a perioperative immunotherapy pathway (slide 181).
-- After complete resection, adjuvant osimertinib for 3 years under ADAURA (slide 179), after adjuvant chemotherapy where indicated (Thoracic 4; NICE TA761).
+- After complete resection, adjuvant osimertinib for 3 years under ADAURA (slide 179), after adjuvant chemotherapy where indicated (Thoracic 4; NICE TA1043, replacing TA761).
 - Every patient being considered for chemo-immunotherapy must have EGFR tested first, because EGFR-mutant tumours generally do not respond to checkpoint inhibitors (slide 176).
 
 ### ADAURA as shown on the course (slide 179)
@@ -902,7 +902,7 @@ Right upper lobectomy (3 of 19 segments), calculated for these notes: ppoFEV1 ab
 
 ### Imaging and staging
 
-CT: cystic lesion in the right upper lobe. PET-CT: N1 disease. Repeat CT: the mural component had perhaps resolved (slide 222). On the course's rule (T from the whole lesion; size not given on the slide) this is at least T1 N1, stage IIB, until the N1 nodes are sampled.
+CT: cystic lesion in the right upper lobe. PET-CT: N1 disease. Repeat CT: the mural component had perhaps resolved (slide 222). On the course's rule (T from the whole lesion; size not given on the slide) this is at least T1 N1, stage IIA in TNM 9 (IIB in TNM 8), until the N1 nodes are sampled.
 
 ### The MDT question
 

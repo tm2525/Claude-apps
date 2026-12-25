@@ -208,7 +208,7 @@ def ltx():
 
 def lethal():
     spec = [('Obstructed airway', 'Bronchoscopic tube past', 'the injury; surgical airway'),
-            ('Tension pneumothorax', 'Chest drain now', '(needle only if no drain)'),
+            ('Tension pneumothorax', 'Decompress now:', 'needle or finger, then drain'),
             ('Massive haemothorax', 'Drain; theatre by', 'volume and physiology'),
             ('Open chest wound', 'Cover; drain through', 'a separate site'),
             ('Flail chest', 'Analgesia, physiotherapy,', 'restrained fluids'),

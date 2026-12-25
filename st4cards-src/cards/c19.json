@@ -106,7 +106,7 @@
  },
  {
   "q": "What are the boundaries of the triangle of Koch and where does the conduction tissue lie?",
-  "a": "- **Tendon of Todaro**\n- **Septal tricuspid annulus**\n- Base: **coronary sinus orifice**\n- AV node at the **centre**; His bundle runs to the apex, toward the **anteroseptal commissure**",
+  "a": "- **Tendon of Todaro**\n- **Septal tricuspid annulus**\n- Base: **coronary sinus orifice**\n- AV node at the **apex**, by the **anteroseptal commissure**; the His bundle passes on through the central fibrous body (TSRA prints the node 'at the centre')",
   "sec": "Right atrium and the triangle of Koch",
   "src": "TSRA Review ch. 45 cardiac anatomy",
   "tag": "anatomy"
@@ -162,7 +162,7 @@
  },
  {
   "q": "What happens in each phase of the ventricular action potential?",
-  "a": "- **0**: fast sodium channels open\n- **1**: L-type calcium channels open\n- **2**: plateau, potassium out balances calcium in\n- **3**: more potassium channels open, calcium channels close\n- **4**: resting **−90 mV**, kept by Na/K pump (**3 Na out, 2 K in**)",
+  "a": "- **0**: fast sodium channels open\n- **1**: sodium channels close, brief outward potassium current (notch)\n- **2**: plateau, **L-type calcium in** balances potassium out\n- **3**: more potassium channels open, calcium channels close\n- **4**: resting **−90 mV**, kept by Na/K pump (**3 Na out, 2 K in**)",
   "sec": "Myocyte and action potential",
   "src": "TSRA Review ch. 46 cardiac physiology",
   "tag": "physiology"

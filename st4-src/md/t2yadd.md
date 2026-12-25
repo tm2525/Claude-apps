@@ -149,7 +149,7 @@ The slide reproduces NICE NG122 1.4.9 to 1.4.12 (spirometry and TLCO before cura
 
 ## Fitness for lung resection: the published ERS/ESTS 2025 cut-offs
 
-Added 24 December 2026 from Brunelli A, Hardavella G, Huber RM, et al. European Respiratory Society and European Society of Thoracic Surgeons clinical practice guideline on fitness for curative intent treatment of lung cancer. Eur Respir J 2025;66:2500156 (open repository PDF, first half read through a web extraction tool: recommendations, Table 1 and Figure 3; Figure 3 came through as loose text, so **check it by eye before quoting the layout**). The exercise cut-offs were cross-checked against the correspondence on the guideline (Hedman and Kristenson, and the authors' reply, Eur Respir J 2026;67; search extracts only).
+Added 24 December 2026 from Brunelli A, Hardavella G, Huber RM, et al. European Respiratory Society and European Society of Thoracic Surgeons clinical practice guideline on fitness for curative intent treatment of lung cancer. Eur Respir J 2025;66:2500156 (open repository PDF, main text read through a web extraction tool, re-checked 25 December 2026: recommendations, Table 1 and Figure 3; Figure 3 came through as loose text, so **check it by eye before quoting the layout**). The exercise cut-offs were cross-checked against the correspondence on the guideline (Hedman and Kristenson, and the authors' reply, Eur Respir J 2026;67; search extracts only).
 
 **Why this matters.** The course slides label their bands "ERS/ESTS 2025" (peak VO2 20, 15 and 10; slope 35 and 41; stairs 12 m). Those are **not** the published figures. The course pack (12 and 40) was right.
 
@@ -157,13 +157,14 @@ Added 24 December 2026 from Brunelli A, Hardavella G, Huber RM, et al. European 
 
 | Test | Lower risk | In between | High-risk marker | Slides said |
 |---|---|---|---|---|
-| ppoFEV1 and ppoDLCO | Both 60% or more | Either under 60% | ppoDLCO under 40% (relative) | 60 and 40: agrees |
+| Measured DLCO (first step) | 80% or more | Under 80%: work out ppo values | | |
+| ppoFEV1 and ppoDLCO | Both 60% or more | Either under 60% (remarks call ppoDLCO 40 to 59% moderate risk) | ppoDLCO under 40% (relative) | 60 and 40: agrees |
 | Shuttle or 6-minute walk | 400 m or more | Under 400 m: CPET | | 400 m: agrees |
 | Stair climb | 10 m or more | Under 10 m: CPET | | 12 m |
 | Peak VO2 (mL/kg/min) | 15 or more | 12 to 15 | **Under 12** (relative) | 20, 15, 10 |
 | VE/VCO2 slope | Under 35 | 35 to 40 | **Over 40** (absolute) | 35, 41 or 42 |
 
-- **High risk = one absolute factor, or two relative ones.** Absolute: slope over 40, ECOG 2 or more, pulmonary hypertension, high cardiovascular risk. Relative: ppoDLCO under 40%, peak VO2 under 12, dialysis, stable interstitial lung disease, HIV, transplant.
+- **High risk = one absolute factor, or two relative ones.** Absolute: slope over 40, ECOG 2 or more, pulmonary hypertension, high cardiovascular risk. Relative: ppoDLCO under 40%, peak VO2 under 12, dialysis, liver failure, stable interstitial lung disease, HIV, transplant, severe immunosuppression, severe autoimmune disease. **Progressive** interstitial lung disease is called almost absolute.
 - High risk does not mean no treatment: consider curative treatment without surgery, or surgery in a highly specialised centre.
 - The evidence is weak. Preoperative DLCO is a strong recommendation; ppo values, field tests and CPET are conditional with very low certainty. The guideline calls its algorithms a general guide.
 - New since 2009: ppo values as standard, repeat FEV1 and DLCO after neoadjuvant treatment, frailty and nutrition checked before treatment.

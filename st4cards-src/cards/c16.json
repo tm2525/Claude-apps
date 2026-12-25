@@ -1,7 +1,7 @@
 [
  {
   "q": "Give the normal pericardial fluid volume and pressure, and the volume before the heart shadow enlarges on a film.",
-  "a": "- Normal fluid **15 to 20 ml**\n- Normal pressure **−5 to +5 mmHg**\n- About **250 ml** before the heart shadow enlarges\n- Slow effusion stretches the sac (large volumes tolerated); fast effusion tamponades at small volume\n- Commonest causes: malignancy, uraemia, idiopathic",
+  "a": "- Normal fluid **15 to 20 ml** (TSRA); ESC 2025 gives 10 to 50 ml\n- Normal pressure **−5 to +5 mmHg**\n- About **250 ml** before the heart shadow enlarges\n- Slow effusion stretches the sac (large volumes tolerated); fast effusion tamponades at small volume\n- Commonest causes: malignancy, uraemia, idiopathic",
   "sec": "Pericardium: the numbers",
   "src": "TSRA Review 3rd ed. ch. 86",
   "tag": "number"
@@ -22,7 +22,7 @@
  },
  {
   "q": "How is tamponade after cardiac surgery recognised, and how is an effusion drained in each setting?",
-  "a": "- Clinical diagnosis: falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- Echo: RV diastolic collapse >one third of cycle; fixed cava\n- Thin subacute/chronic: pericardiocentesis\n- Loculated/recurrent: window\n- Early post-cardiac surgery: **re-sternotomy**\n- Malignant: window; ESC 2025 advises against talc (corrected 24 Nov 2026); median survival 2–3 months",
+  "a": "- Clinical diagnosis: falling CI and urine output, rising filling pressures, acidosis, rising inotropes, narrow pulse pressure\n- Echo: RV diastolic collapse >one third of cycle; fixed cava\n- Thin subacute/chronic: pericardiocentesis\n- Loculated/recurrent: window\n- Early post-cardiac surgery: **re-sternotomy**\n- Malignant (ESC 2025): **needle drainage first, drain left 3 to 6 days**; window if it recurs; no talc; median survival 2–3 months",
   "sec": "Tamponade against constriction",
   "src": "TSRA Review 3rd ed. ch. 86; ESC 2025 correction noted in tab",
   "tag": "decision"

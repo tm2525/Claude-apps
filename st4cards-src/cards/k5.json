@@ -169,7 +169,7 @@
  },
  {
   "q": "Compare the VO2max cut-offs quoted by NICE, ACCP, ERS/ESTS, TSRA and faculty.",
-  "a": "- ERS/ESTS & ACCP: **<10** or **<35%** predicted = high risk\n- ACCP 2013: **10–15** high risk, may proceed; **<10** do not resect\n- NICE: **>15** good function (lower than ERS/ESTS 20)\n- TSRA: >15 no increased risk; <10 very high\n- Faculty: <12 not safe, >15 acceptable, between grey",
+  "a": "- ERS/ESTS & ACCP: **<10** or **<35%** predicted = high risk\n- ACCP 2013: **10–15** high risk, may proceed; **<10** do not resect\n- NICE: **>15** good function (same as ERS/ESTS 2025)\n- TSRA: >15 no increased risk; <10 very high\n- Faculty: <12 not safe, >15 acceptable, between grey",
   "sec": "CPET: peak VO2 and VE/VCO2 slope",
   "src": "BJA Educ 2019; TSRA ch. 2, ch. 4; NICE NG122 1.4.14; course notes",
   "tag": "number"
