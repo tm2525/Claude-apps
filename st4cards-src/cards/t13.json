@@ -789,5 +789,12 @@
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked; TSRA ch. 26",
   "tag": "physiology"
+ },
+ {
+  "q": "What do R0, R1 and R2 mean in soft tissue sarcoma, and what is done after an unplanned excision?",
+  "a": "- **R0** no tumour; **R1** microscopic tumour at the inked margin; **R2** gross\n- Some call **under 1 mm** microscopically positive\n- Planned R1 on a critical structure plus radiotherapy still gives good local control\n- Unplanned excision: full staging and **MRI of the bed**, then **re-excise** if margins are achievable",
+  "sec": "Surgery for localised disease",
+  "src": "Thoracic 13 tab notes (UK sarcoma guideline section)",
+  "tag": "decision"
  }
 ]

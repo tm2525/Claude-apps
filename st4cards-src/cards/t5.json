@@ -1055,5 +1055,12 @@
   "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft worked cases; BEP name unchecked",
   "tag": "viva"
+ },
+ {
+  "q": "Which skin and rheumatological signs should make you think of a paraneoplastic syndrome from a thoracic cancer?",
+  "a": "- Skin: **dermatomyositis**, **acanthosis nigricans**, **tripe palms**, erythema gyratum repens\n- Joints: **hypertrophic pulmonary osteoarthropathy**, polymyalgia rheumatica\n- Clotting: **Trousseau's syndrome**, DVT",
+  "sec": "Paraneoplastic syndromes associated with thoracic cancers (Table 11-1)",
+  "src": "Thoracic 5 tab notes, Table 11-1",
+  "tag": "classification"
  }
 ]

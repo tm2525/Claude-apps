@@ -754,5 +754,26 @@
   "sec": "Sinus venosus defect and partial anomalous pulmonary venous connection: choosing the repair",
   "src": "Duncan, Oper Tech Thorac Cardiovasc Surg 2006 (read in full)",
   "tag": "anatomy"
+ },
+ {
+  "q": "How is venous drainage set up for bypass in a child, and what must be controlled as you go on?",
+  "a": "- Usually **bicaval**, snares on both\n- SVC: right-angle cannula through a **narrow oval purse string** (stricture risk), or through the appendage\n- IVC: at the cavo-atrial junction, **clear of the hepatic veins**\n- Any aortopulmonary connection: control the **pulmonary arteries at once** and tie the **duct**",
+  "sec": "Cardiopulmonary bypass in children",
+  "src": "TSRA Primer, paediatric bypass page (as read in Congenital 5)",
+  "tag": "technique"
+ },
+ {
+  "q": "How is antegrade cerebral perfusion set up for arch repair in a neonate?",
+  "a": "- **3.5 mm Gore-Tex graft** on the innominate artery, 7-0, like a BT shunt\n- Head vessels snared, flow reduced; **right radial line** monitors pressure\n- Graft can stay as the shunt\n- Flow about **50 mL/kg/min** in one Norwood technique paper",
+  "sec": "Cardiopulmonary bypass in children",
+  "src": "TSRA Primer, paediatric bypass page (as read in Congenital 5); John and McKenzie 2020 for flow",
+  "tag": "technique"
+ },
+ {
+  "q": "Why is ultrafiltration used in paediatric bypass, and how do conventional and modified differ?",
+  "a": "- Prime can **exceed the child's blood volume**: oedema of lung, gut and brain\n- **Conventional**: runs during bypass\n- **Modified (MUF)**: after weaning, before decannulation; blood from the **aortic cannula**, through the filter, to the **right atrium**",
+  "sec": "Cardiopulmonary bypass in children",
+  "src": "TSRA Primer, paediatric bypass page (as read in Congenital 5); EACTS/EACTAIC/EBCP 2024 for the MUF circuit",
+  "tag": "physiology"
  }
 ]

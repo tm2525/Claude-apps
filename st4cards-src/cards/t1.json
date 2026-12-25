@@ -1461,5 +1461,19 @@
   "sec": "Lung nodule to resection: teaching slide deck, part 1 (pathway, risk models, tissue and staging)",
   "src": "Teaching slide deck, attributed there to ERS/ESTS 2025, not checked",
   "tag": "viva"
+ },
+ {
+  "q": "What makes a good screening test, and why does lung cancer suit screening?",
+  "a": "- Safe, sensitive and specific; common, serious, **treatable** disease; acceptable cost and follow-up\n- Early treatment must improve **cancer-specific survival**\n- Lung cancer fits: high incidence and lethality, clear risk factors (age, smoking), strong link between **stage and survival**",
+  "sec": "Principles of a screening test",
+  "src": "Thoracic 1 tab notes",
+  "tag": "viva"
+ },
+ {
+  "q": "What are the harms of lung cancer screening?",
+  "a": "- Follow-up and invasive procedures for **benign nodules**\n- **Cumulative radiation**\n- **Overtreatment** of indolent cancers\n- Psychological effect of **false positives**",
+  "sec": "Principles of a screening test",
+  "src": "Thoracic 1 tab notes",
+  "tag": "complication"
  }
 ]

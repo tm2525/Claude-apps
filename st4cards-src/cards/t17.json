@@ -1244,5 +1244,19 @@
   "sec": "Non-tuberculous mycobacteria: the 2020 guideline and where surgery fits",
   "src": "ATS/ERS/ESCMID/IDSA 2020 (executive summary and tables read)",
   "tag": "drug"
+ },
+ {
+  "q": "Which nodal dissection puts the recurrent laryngeal nerve at risk in left upper lobectomy, and how is it protected (Hanaoka 2022)?",
+  "a": "- **Station 4L** dissection: OR **7.34**\n- Palsy in **14.4%** (20 of 139); 70% recovered, mean **5.7 months**\n- Find the **ligamentum arteriosum** first, then the vagus above and below the nerve's origin\n- No energy device within about **3 mm** of the nerve\n- Danger afterwards: **aspiration pneumonia**",
+  "sec": "Recurrent laryngeal nerve injury",
+  "src": "Hanaoka 2022; TSRA ch. 12",
+  "tag": "complication"
+ },
+ {
+  "q": "How common are sternal complications after clamshell lung transplant, and who is at risk (Kim 2025)?",
+  "a": "- Surgery needed for dehiscence or infection: **11.4%** (33 of 290); older series quote up to 30-40%\n- Median about **3 months** after transplant\n- Risk: **acute kidney injury** (OR 2.67), male sex\n- Treat: repeated debridement, negative pressure, omental or muscle **flap** once clean\n- No closure device proven better",
+  "sec": "Clamshell (bilateral transverse thoracosternotomy)",
+  "src": "Kim 2025 (Northwestern, retrospective)",
+  "tag": "complication"
  }
 ]

@@ -2021,5 +2021,12 @@
   "sec": "Surgical management of infective endocarditis, part 2: operative strategy, valve choice and outcomes (Sidik et al. 2025)",
   "src": "Sidik, Cureus 2025 (narrative review)",
   "tag": "complication"
+ },
+ {
+  "q": "What did the GAMES cohort show about beta-lactam monotherapy for penicillin-intermediate streptococcal endocarditis?",
+  "a": "- **25%** of 914 cases were intermediate; about 80% of monotherapy was ceftriaxone\n- In-hospital mortality **not higher** (OR 1.01)\n- 1-year mortality **higher** (OR 2.96, 95% CI 1.12-7.83)\n- No RCTs: ESC 2023 still gives beta-lactam 4-6 weeks **plus gentamicin 2 weeks**",
+  "sec": "Penicillin-intermediate streptococci",
+  "src": "GAMES cohort; ESC 2023",
+  "tag": "trial"
  }
 ]
