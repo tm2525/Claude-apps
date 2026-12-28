@@ -440,7 +440,7 @@ Same steps through one thoracotomy, with the native lung left. Bilateral is requ
 
 ## Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant
 
-Added 21 November 2026 from Elgharably et al., J Thorac Dis 2021 and Gust et al., J Thorac Dis 2018 (above), and Huddleston CB, Richey SR. Heart-lung transplantation. J Thorac Dis 2014;6(8):1150-1158, doi:10.3978/j.issn.2072-1439.2014.05.11, read from the online full text through a text-extraction tool; TSRA ch. 21. Neither 2018-2021 review gives comparative outcome data for ECMO against bypass, so the earlier FRCS Atlas statement in this tab that central VA ECMO has "largely replaced" bypass, with less bleeding and PGD, remains unchecked.
+Added 21 November 2026 from Elgharably et al., J Thorac Dis 2021 and Gust et al., J Thorac Dis 2018 (above), and Huddleston CB, Richey SR. Heart-lung transplantation. J Thorac Dis 2014;6(8):1150-1158, doi:10.3978/j.issn.2072-1439.2014.05.11, read from the online full text through a text-extraction tool; TSRA ch. 21. Neither 2018-2021 review gives comparative outcome data for ECMO against bypass, so the earlier FRCS Atlas statement in this tab that central VA ECMO has "largely replaced" bypass, with less bleeding and PGD, was not supported and was corrected on 28 December 2026 (see the intraoperative support row).
 
 ### When to use support
 | Situation | Source |

@@ -367,7 +367,7 @@ The Atlas mitral chapters add almost nothing this tab does not already hold, che
 
 ### New point
 
-- Basal LV aneurysm or dyskinesia joins the existing predictors that restrictive annuloplasty will fail in ventricular secondary MR (the tab lists coaptation depth 10 mm or more, tenting area over 2.5 cm², posterior leaflet angle over 45°, LVEDD over 65 mm). With these features, chordal-sparing replacement is preferred. (FRCS Atlas draft; not checked against a primary source. The TSRA ischaemic MR chapter (ch. 59) does not list it.)
+- Basal LV aneurysm or dyskinesia joins the existing predictors that restrictive annuloplasty will fail in ventricular secondary MR (the tab lists coaptation depth 10 mm or more, tenting area over 2.5 cm², posterior leaflet angle over 45°, LVEDD over 65 mm). With these features, chordal-sparing replacement is preferred. (Checked 28 December 2026: basal aneurysm or dyskinesis is one of ten variables in the CTSN model for recurrent MR or death within 2 years (116 repairs, AUC 0.82; Kron, J Thorac Cardiovasc Surg 2015;149:752, abstract). The authors want it validated before it is used to choose the operation. The TSRA ischaemic MR chapter (ch. 59) does not list it.)
 
 ### Where the Atlas draft contradicts the 2025 ESC/EACTS guideline
 

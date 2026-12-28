@@ -4,7 +4,7 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (53-chapter me
 The tidal volume, PEEP, recruitment and 100% oxygen points are already in Thoracic 16 (ERAS/ESTS 2019). The points below are not.
 
 ### Physiology
-- One-lung ventilation in the lateral position creates a right-to-left shunt through the collapsed operative lung. Hypoxic pulmonary vasoconstriction diverts about 40 to 50% of that lung's blood flow to the ventilated dependent lung. (FRCS Atlas draft; not checked against a primary source)
+- One-lung ventilation in the lateral position creates a right-to-left shunt through the collapsed operative lung. Hypoxic pulmonary vasoconstriction diverts about 40 to 50% of that lung's blood flow to the ventilated dependent lung. (Checked in part 28 December 2026: the reflex is described in ERAS/ESTS 2019, next point. The 40 to 50% share: searched in these notes only, not found; do not quote)
 - Anaesthetic agents and vasoconstriction. Checked: ERAS/ESTS 2019 (Batchelor et al., Eur J Cardiothorac Surg 2019;55:91-115), p. 100:
   - Older volatiles (ether, halothane) strongly inhibit hypoxic pulmonary vasoconstriction and caused frequent hypoxaemia.
   - Isoflurane, sevoflurane and desflurane are weak inhibitors; at 1 MAC or less, oxygenation does not differ meaningfully from total intravenous anaesthesia.
@@ -29,7 +29,7 @@ Checked: ERAS/ESTS 2019, p. 100.
 - Non-intubated thoracic surgery shows promise but is not recommended for routine use (evidence low).
 
 ### Desaturation during one-lung ventilation: the drill
-This is the Atlas's model answer to a viva, SpO2 86% during right upper lobectomy. (FRCS Atlas draft; not checked against a primary source, except where stated)
+This is the Atlas's model answer to a viva, SpO2 86% during right upper lobectomy. (Checked 28 December 2026: Ashok and Francis, BJA Education 2018;18:69-74, web extraction, in the notes, Emergencies 1, gives the same steps and adds: support cardiac output and recruit the ventilated lung before PEEP, and go back to two-lung ventilation for sudden severe desaturation)
 1. FiO2 1.0.
 2. Check the position of the double-lumen tube or blocker with a fibreoptic bronchoscope; suction secretions.
 3. PEEP to the ventilated (dependent) lung.

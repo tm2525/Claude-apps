@@ -526,7 +526,7 @@ CT: a soft-tissue mass in the anterior (prevascular) mediastinum. MRI: the lesio
 Operability, treatment options and the MDT decision: what would change your recommendation? (slide 127)
 
 ### The course's answer and reasoning
-- Place the mass with the ITMIG three-compartment model (prevascular, visceral, paravertebral). The slides give the prevascular compartment 50–60% of mediastinal tumours and the other two about 25% each (slide 129; these shares were not checked against a primary source).
+- Place the mass with the ITMIG three-compartment model (prevascular, visceral, paravertebral). The slides give the prevascular compartment 50–60% of mediastinal tumours and the other two about 25% each (slide 129; searched 28 December 2026 in these notes only, no source found: treat as teaching, do not quote; the upper figures add up to 110%).
 - Go through the four Ts: thymic tumour, teratoma and other germ cell tumours, "terrible" lymphoma, thyroid (slides 130 to 132, 140).
 - Follow the BTOG anterior mediastinal pathway: a localised, resectable lesion with the imaging features of an early-stage thymoma goes straight to minimally invasive (robotic or VATS) thymectomy without a biopsy (slide 133). That is what was done here.
 - Ask about myasthenia (ptosis, diplopia, fatigable weakness, dysphagia, dysarthria, weak cough), send acetylcholine receptor antibodies in every patient, and get a neurology opinion if they are positive or the patient has symptoms (slide 138).

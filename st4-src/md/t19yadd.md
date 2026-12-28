@@ -362,7 +362,7 @@ Added 18 December 2026. Tests outlet anatomy, a credible diagnosis of exclusion,
 **Where the notes differ.**
 - Shares: 95, 5 and 1% here; over 95, 3 and 1% in Thoracic 19 "Thoracic outlet syndrome (TSRA ch. 28)".
 - Venous timing: the chapter decompresses after 3 months of warfarin; Thoracic 19 "First rib resection for thoracic outlet syndrome: the approaches compared" (Teijink 2023) favours early decompression after thrombolysis.
-- Physiotherapy: 4 to 6 weeks here; 3 to 6 months in the Thoracic 19 FRCS Atlas additions (not checked).
+- Physiotherapy: 4 to 6 weeks here; 3 to 6 months in the Thoracic 19 FRCS Atlas additions; at least 4 to 6 months in a 2019 review (Jones, Pain Ther 2019;8:5-18, web extract, checked 28 December 2026).
 - Choice of approach: the chapter's split (transaxillary for neurogenic and venous, supraclavicular for arterial) is the one Thoracic 19 corrected after Teijink 2023 (any approach for any type).
 - Redo: the chapter prefers the posterior approach; Teijink notes a transaxillary first operation leaves the neck free for a supraclavicular redo.
 - New to the notes: the ulnar conduction thresholds and the stepwise transaxillary and posterior operations.
@@ -439,6 +439,6 @@ Added 23 December 2026 from Shovlin CL, Condliffe R, Donaldson JW, Kiely DG, Wor
 - Warn about scuba diving. Treat before pregnancy if possible; any haemoptysis in pregnancy means admission.
 - Review with a chest film about 6 months after embolisation. Routine repeat CT is not advised.
 
-**Trap.** Do not put a needle in a smooth nodule with a vessel running to it. (General teaching, from memory.)
+**Trap.** Do not put a needle in a smooth nodule with a vessel running to it. (Teaching point, not a sourced fact; reviewed 28 December 2026.)
 
 Source: Shovlin CL, Condliffe R, Donaldson JW, et al. British Thoracic Society clinical statement on pulmonary arteriovenous malformations. Thorax 2017;72:1154-1163. doi:10.1136/thoraxjnl-2017-210764. Elective thoracic surgical resections for pulmonary arteriovenous malformations: a 16 year single-centre experience. Pulm Circ 2025;15:e70037. doi:10.1002/pul2.70037

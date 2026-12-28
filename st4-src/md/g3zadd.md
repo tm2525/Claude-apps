@@ -726,7 +726,7 @@ Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA
 
 ### PDA: background
 - Connects descending aorta to main PA. **0.3% to 0.8% of term infants**; possibly commoner in females. Effect depends on size, shape and relative resistances; large shunts cause left heart dilatation and PAH.
-- PAH in this section defined as PVR ≥2 WU, mPAP ≥20 mm Hg, PCWP ≤15 mm Hg. (The shunt section says over 20 and over 2. The document is not consistent; "over 20 and over 2" matches the usual ESC/ERS 2022 definition, from memory.)
+- PAH in this section defined as PVR ≥2 WU, mPAP ≥20 mm Hg, PCWP ≤15 mm Hg. (The shunt section says over 20 and over 2. The document is not consistent; "over 20 and over 2" matches the ESC/ERS 2022 definition. Checked 28 December 2026: mean PA pressure over 20 mmHg, PVR over 2 Wood units, wedge 15 or less, guideline Table 5, Cardiac 16.)
 - **Check saturations in both hands and the feet**: right-to-left ductal shunt causes differential (lower-body) cyanosis.
 
 ### PDA recommendations

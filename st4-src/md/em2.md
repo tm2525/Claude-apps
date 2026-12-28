@@ -79,11 +79,11 @@ Sources for this block: UK Defence CGO needle thoracocentesis and thoracostomy p
 | Ongoing loss, other sources | 200 mL an hour for 2 to 4 hours | (Thoracic 15; TSRA ch. 114; Thoracic; Thoracic 10) |
 | 24-hour loss | More than 1,500 mL in 24 hours | (Thoracic 15; TSRA ch. 115) |
 | Primer variant | 1000 to 1500 mL on insertion; continuing transfusion need | (Thoracic 10) |
-| Atlas extras | Over 150 mL an hour in elderly or frail; immediate output over 20 mL/kg | (Thoracic 15; FRCS Atlas draft, not checked) |
+| Atlas extras | Over 150 mL an hour in elderly or frail; immediate output over 20 mL/kg | (Thoracic 15; searched 28 December 2026, no source found: do not quote) |
 
 !fig haemothorax | Theatre thresholds for traumatic haemothorax (Thoracic 15; TSRA ch. 115)
 
-**Then:** Unstable and not responding: damage control surgery (Thoracic 15; NICE NG39 1.5.37). Incision by injury: left thoracotomy for lung, hilum, descending aorta; sternotomy for heart and great vessels; clamshell for both sides (Thoracic 15; TSRA ch. 115). Retained haemothorax: early VATS in preference to another drain (EAST level 1), in the first 3 to 7 days (EAST level 2; TSRA says within 72 hours); empyema follows in up to 25% (Thoracic 15; TSRA ch. 115). Other timings: 3 to 7 days (Thoracic); 3 to 5 days, over 300 to 500 mL clot (FRCS Atlas draft, not checked).
+**Then:** Unstable and not responding: damage control surgery (Thoracic 15; NICE NG39 1.5.37). Incision by injury: left thoracotomy for lung, hilum, descending aorta; sternotomy for heart and great vessels; clamshell for both sides (Thoracic 15; TSRA ch. 115). Retained haemothorax: early VATS in preference to another drain (EAST level 1), in the first 3 to 7 days (EAST level 2; TSRA says within 72 hours); empyema follows in up to 25% (Thoracic 15; TSRA ch. 115). Other timings: 3 to 7 days (Thoracic); within 4 days (EAST 2021, the newest: quote this; checked 28 December 2026). The Atlas clot volume of 300 to 500 mL was not found.
 
 **Pitfalls and viva points:**
 - Physiology overrides the numbers; a blocked drain with low output does not exclude massive retained bleeding (Thoracic 15; Thoracic 7).
@@ -137,7 +137,7 @@ Sources for this block: BTS 2010 pleural procedures guideline (Havelock et al., 
 
 !fig d17_resus_thoracotomy | Resuscitative thoracotomy: incision, pericardial opening and steps (Thoracic 15; TSRA ch. 114)
 
-**Then:** Pledgeted 4-0 polypropylene mattress sutures; beside a coronary, pass the suture under the vessel; major coronary injury is closed and bypassed with vein; large wounds: pressure or side-biting clamp until bypass (Thoracic 15; TSRA ch. 114). Echo before discharge for a missed VSD or valve injury (FRCS Atlas draft, not checked).
+**Then:** Pledgeted 4-0 polypropylene mattress sutures; beside a coronary, pass the suture under the vessel; major coronary injury is closed and bypassed with vein; large wounds: pressure or side-biting clamp until bypass (Thoracic 15; TSRA ch. 114). Echo before discharge for a missed VSD or valve injury (checked in part 28 December 2026: follow-up echo does find such injuries, Arch Surg 2011, abstract, Thoracic 15; a rule for routine echo not found).
 
 **Pitfalls and viva points:**
 - Chamber order: right ventricle, left ventricle, right atrium, left atrium (Thoracic 15; TSRA ch. 114).
@@ -291,7 +291,7 @@ Sources for this block: Xu K et al. Heliyon 2023;9:e20538 (full text re-read thr
 
 **First minutes, herniation (Thoracic 17; TSRA ch. 13):**
 1. Lie operated side up.
-2. Stop any suction on the drain (FRCS Atlas draft, not checked).
+2. Stop any suction on the drain (checked in part 28 December 2026: suction is avoided after any pneumonectomy, TSRA Clinical Scenarios ch. 4; no source for herniation itself).
 3. Straight to theatre: reduce and patch. If the patient arrests, consider reopening the thoracotomy and repositioning the heart before theatre.
 
 !fig d7_cardiac_herniation | Cardiac herniation by side (Thoracic 17; TSRA ch. 13)
@@ -373,7 +373,7 @@ Sources for this block: TSRA ch. 13 (on disk, full text); Bal S et al. Managemen
 
 ## Respiratory failure after lung resection: post-pneumonectomy oedema and sputum retention
 
-**Recognise:** PaO2 under 8 kPa, or PaCO2 over 6.7 kPa with pH under 7.3 (Thoracic 17; TSRA ch. 117). Post-pneumonectomy oedema: refractory hypoxaemia within 72 hours, film lags behind; 2 to 5%; mortality 60 to 90% (Thoracic 17; TSRA ch. 13). Atlas draft: onset days 2 to 4, mortality 30 to 50% or over 50% (not checked).
+**Recognise:** PaO2 under 8 kPa, or PaCO2 over 6.7 kPa with pH under 7.3 (Thoracic 17; TSRA ch. 117). Post-pneumonectomy oedema: refractory hypoxaemia within 72 hours, film lags behind; 2 to 5%; mortality 60 to 90% (Thoracic 17; TSRA ch. 13). Lung injury needing ventilation after any resection: median onset day 4, hospital mortality 50% after pneumonectomy (Dulu 2006, abstract, Thoracic 17; checked 28 December 2026).
 
 **First minutes:**
 1. Treatable causes first: sputum retention and collapse, pneumonia or aspiration, fistula, torsion, pulmonary embolism, cardiac causes, fluid (Thoracic 17; TSRA ch. 117).
@@ -462,7 +462,7 @@ Sources for this block: Lodhia JV, Tenconi S. Shanghai Chest 2021;5:17 (full pag
 |---|---|---|
 | Blockage; displacement | About 8%; 5% (1.3 to 9.2%) | (Thoracic 11; BTS 2023 Appendix 2) |
 | After lobectomy | Single 19 to 24F drain; out at 450 mL or less in 24 hours, non-bloody, non-chylous | (Thoracic 7; STS 2024) |
-| After pneumonectomy | No suction; Atlas: balanced or clamped drainage, out at about 24 hours (not checked) | (Thoracic 10; Thoracic 17) |
+| After pneumonectomy | No suction; balanced drain, or small catheter with a tap, out on day 1 or 2 (TSRA Clinical Scenarios ch. 4, checked 28 December 2026) | (Thoracic 10; Thoracic 17) |
 | Clamp trial | Not routine; leak in 2 of 214 | (Thoracic 11; BTS 2023) |
 
 **Pitfalls and viva points:**
@@ -541,7 +541,7 @@ Sources for this block: BTS 2010 guideline (main text read through a web extract
 
 ## Oesophageal perforation and Boerhaave rupture
 
-**Recognise:** Vomiting, lower chest pain, surgical emphysema (Mackler triad; all three in only about 14%, so never wait for it). Thoracic: emphysema, effusion on either side, tachycardia, sepsis. Iatrogenic injury is the commonest cause. Boerhaave: longitudinal tear, left posterolateral wall, 2 to 6 cm above the diaphragm (Thoracic 15; TSRA ch. 36). Atlas draft: 2 to 3 cm above the junction (not checked).
+**Recognise:** Vomiting, lower chest pain, surgical emphysema (Mackler triad; all three in only about 14%, so never wait for it). Thoracic: emphysema, effusion on either side, tachycardia, sepsis. Iatrogenic injury is the commonest cause. Boerhaave: longitudinal tear, left posterolateral wall, 2 to 6 cm above the diaphragm (Thoracic 15; TSRA ch. 36). A 2025 review gives 2 to 4 cm above the junction (PMC12443452, web extract, Thoracic 15; checked 28 December 2026).
 
 **First minutes (Thoracic 15; TSRA ch. 36):**
 1. Nil by mouth; broad antibiotics with antifungal cover; resuscitate.
@@ -571,11 +571,11 @@ Sources for this block: BTS 2010 guideline (main text read through a web extract
 
 ## Anastomotic leak and conduit necrosis after oesophagectomy
 
-**Recognise:** New sepsis after oesophagectomy is a leak or conduit compromise until shown otherwise (Thoracic 18). Chest: bile in the drain, effusion, fever. Neck: redness, swelling, discharge. Necrosis: foul drainage, pain, sepsis (Thoracic 10). Atlas draft: days 4 to 8, tachycardia, new AF, rising CRP, turbid drain fluid (Thoracic 18; not checked).
+**Recognise:** New sepsis after oesophagectomy is a leak or conduit compromise until shown otherwise (Thoracic 18). Chest: bile in the drain, effusion, fever. Neck: redness, swelling, discharge. Necrosis: foul drainage, pain, sepsis (Thoracic 10). Atlas draft: days 4 to 8, tachycardia, new AF, rising CRP, turbid drain fluid (Thoracic 18; checked in part 28 December 2026: day 4 sepsis is the taught case, TSRA Clinical Scenarios ch. 21; the 4 to 8 day window not found).
 
 **First minutes:**
 1. Nil by mouth, antibiotics, resuscitate; avoid vasopressors on the conduit (Thoracic 10).
-2. CT with oral contrast plus endoscopy; endoscopy judges conduit viability (Thoracic 18; FRCS Atlas draft, not checked). Suspected necrosis: urgent endoscopy (Thoracic 10).
+2. If stable, CT with oral contrast plus endoscopy, which judges conduit viability. If ventilated and septic, scope at the bedside or in theatre, not CT (**Corrected 28 December 2026**: TSRA Clinical Scenarios ch. 21, Thoracic 18). Suspected necrosis: urgent endoscopy (Thoracic 10).
 3. Neck leak: open and pack the wound (Thoracic 10).
 4. Chest leak: drain and wash out (Thoracic 10).
 
@@ -585,12 +585,12 @@ Sources for this block: BTS 2010 guideline (main text read through a web extract
 
 | Finding | Management | Source |
 |---|---|---|
-| Contained leak, viable conduit | Endoscopic vacuum or covered stent, percutaneous drainage, jejunal feeding | (Thoracic 18; FRCS Atlas draft, not checked) |
+| Contained leak, viable conduit | Endoscopic vacuum or covered stent, percutaneous drainage, jejunal feeding | (Thoracic 18; checked 28 December 2026: Famiglietti, J Thorac Dis 2020, web extract) |
 | Small chest defect | Repair or endoscopic treatment | (Thoracic 10) |
 | Conduit necrosis or uncontrolled sepsis | Take down the conduit, cervical oesophagostomy, feeding access; reconstruct at 3 to 6 months | (Thoracic 10; Thoracic 18) |
 
 **Pitfalls and viva points:**
-- Leak rate: intrathoracic 11% ± 6% against cervical 19% ± 15%; intrathoracic leak mortality three times higher (Thoracic 18; TSRA ch. 31). Atlas draft 5 to 12% or 8 to 15% (not checked).
+- Leak rate: intrathoracic 11% ± 6% against cervical 19% ± 15%; intrathoracic leak mortality three times higher (Thoracic 18; TSRA ch. 31). A 2020 review gives 2 to 15.9% in the chest and 6.6 to 17.2% in the neck (Famiglietti, J Thorac Dis 2020, web extract; checked 28 December 2026).
 - Bridging a defect does not establish source control in a patient who stays septic (Thoracic 18).
 - Late airway fistula to the conduit: coughing on swallowing (Thoracic 10).
 
@@ -664,7 +664,7 @@ Sources for this block: BTS 2010 guideline (main text read through a web extract
 | 1 L a day or more for 3 to 5 days despite enteral rest | (Thoracic 11; TSRA ch. 25) |
 | Over 1 L a day for 5 days, or over 1.5 L a day; under 20% close without surgery | (Thoracic 10) |
 | Over 1,000 mL a day despite measures | (Thoracic 17; Jeon 2021) |
-| Under 500 mL a day: conservative trial; over 1,000 mL or 10 mL/kg a day for 3 to 5 days: intervene | (Thoracic 18; FRCS Atlas draft, not checked) |
+| Under 500 mL a day: conservative trial; over 1,000 mL or 10 mL/kg a day for 3 to 5 days: intervene | (Thoracic 18; checked in part 28 December 2026: 500 mL and 1 litre in TSRA Clinical Scenarios ch. 13; 10 mL/kg not found) |
 
 Embolisation: 50 to 70% (TSRA); 83% after lung surgery, 56% after oesophagectomy (Jeon 2021). Ligation: right VATS or thoracotomy, 7th space; cream or olive oil 2 to 3 hours before; low in the right chest; mass ligation if no leak is seen; success over 90%; mortality 2.1%, morbidity 38.8% (Thoracic 11; TSRA ch. 25).
 
@@ -675,7 +675,7 @@ Embolisation: 50 to 70% (TSRA); 83% after lung surgery, 56% after oesophagectomy
 
 ## Diaphragmatic rupture
 
-**Recognise:** Often silent. Respiratory distress, bowel sounds in the chest, tracheal shift; nasogastric tube curled in the left chest (Atlas draft, not checked). About 5% of thoraco-abdominal trauma; two thirds penetrating; blunt rupture 75% left, posterolateral; stomach herniates most often. CT has limited sensitivity (Thoracic 15; Thoracic 13; TSRA ch. 115, ch. 29).
+**Recognise:** Often silent. Respiratory distress, bowel sounds in the chest, tracheal shift; nasogastric tube curled in the left chest (checked in part 28 December 2026: a displaced nasogastric tube tip is an indirect sign of herniation in blunt rupture; Bonatti, World J Radiol 2016, web extract). About 5% of thoraco-abdominal trauma; two thirds penetrating; blunt rupture 75% left, posterolateral; stomach herniates most often. CT has limited sensitivity (Thoracic 15; Thoracic 13; TSRA ch. 115, ch. 29).
 
 **First minutes:**
 1. Nasogastric tube to decompress the stomach (no source found for the acute traumatic case; the notes give gut decompression for congenital hernia, Thoracic 13).

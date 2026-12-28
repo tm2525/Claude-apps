@@ -115,8 +115,8 @@ Added 21 November 2026 from Sündermann SH, Bäck C, Bischoff-Ferrari HA, Dehbi 
 - It addresses frailty's ability to predict quality of life, complications and death, and measures before the procedure that may improve the patient's condition (prehabilitation).
 - Frailty should be assessed, interpreted and acted on by a multidisciplinary team: geriatrician, anaesthetist, cardiologist and surgeon.
 
-### Measures and cut-offs (as reported; not checked against the paper)
-!fig f19_frailty | Frailty cut-offs named in the EACTS/EAPC 2023 consensus, as reported by Deutsches Ärzteblatt (27 October 2023); full text not checked. Drawn for these notes.
+### Measures and cut-offs (from a news report; paper not opened)
+!fig f19_frailty | Frailty cut-offs named in the EACTS/EAPC 2023 consensus, as reported by Deutsches Ärzteblatt (27 October 2023); full text not opened. Drawn for these notes.
 
 | Measure | Frail if |
 |---|---|

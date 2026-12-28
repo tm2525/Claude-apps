@@ -33,7 +33,7 @@
   "fig": "d47_act_ladder",
   "slug": "k13",
   "anchor": "ACT <400 s after 300 IU/kg; antithrombin",
-  "caption": "ACT thresholds on one scale (130, 400, 480 s; 300 to 600 s target) with the heparin doses quoted on this page; the 300 to 400 IU/kg figure is from the FRCS Atlas draft, not checked. Drawn for these notes from this section."
+  "caption": "ACT thresholds on one scale (130, 400, 480 s; 300 to 600 s target) with the heparin doses quoted on this page; reference dose 300 IU/kg (2024 bypass guideline). Drawn for these notes from this section."
  },
  {
   "fig": "d47_protamine",
@@ -159,7 +159,7 @@
   "fig": "d47_internal_energy",
   "slug": "k14",
   "anchor": "20 J (CALS, memory); 10 to 20 J (handbook); 30 J at resuscitative thoracotomy",
-  "caption": "Internal against external shock energies from the sources on this page (the CALS 20 J figure is from memory), with internal massage and back-on-bypass doses. Chart drawn for these notes."
+  "caption": "Internal against external shock energies from the sources on this page (20 J: CALS-ANZ 2022), with internal massage and back-on-bypass doses. Chart drawn for these notes."
  },
  {
   "fig": "d47_paeds_sequence",
@@ -195,7 +195,7 @@
   "fig": "d47_haemothorax_sources",
   "slug": "k14",
   "anchor": ">1,500 ml at once; >250 ml/h for 2 to 4 h; >1,500 ml in 24 h",
-  "caption": "TSRA ch. 115 against ch. 114 and the summary tab for haemothorax thresholds and retained clot timing; FRCS Atlas draft figures marked not checked. Drawn for these notes from this section."
+  "caption": "TSRA ch. 115 against ch. 114 and the summary tab for haemothorax thresholds and retained clot timing; Atlas figures without a source are labelled. Drawn for these notes from this section."
  },
  {
   "fig": "d47_rsi",

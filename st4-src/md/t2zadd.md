@@ -24,7 +24,7 @@ Further points from TSRA ch. 4 (PDF p. 64), not yet in this tab:
 - Predicted postoperative FEV1 or DLCO under 40% is very high risk, and non-operative treatment should be considered. This matches the under-40% tier quoted from the ERS/ESTS 2025 slides.
 
 ### Thoracic Revised Cardiac Risk Index (ThRCRI)
-The 42-chapter build gives the weights (FRCS Atlas draft; not checked against a primary source: none of the available guidelines contains the index):
+The 42-chapter build gives the weights (Checked 28 December 2026: Brunelli, Ann Thorac Surg 2010, abstract, in the notes, cheat sheet on scores; the cardiology rule below the table was not found):
 | Factor | Points |
 |---|---|
 | Ischaemic heart disease | 1.5 |
@@ -34,7 +34,7 @@ The 42-chapter build gives the weights (FRCS Atlas draft; not checked against a 
 - A score of 2 or more warrants cardiology work-up, by the Atlas's statement. NICE NG122 instead uses "two or fewer risk factors with good functional capacity: no further tests", already in this tab.
 
 ### How firm are the ERS/ESTS 2025 tiers?
-- The Atlas (Thoracic-and-Congenital build) states that the recommendations to calculate predicted postoperative values are conditional. It also states that the 60%, 40-59% and under-40% bands are risk strata, not eligibility cut-offs, to be combined with exercise testing, frailty, cardiac risk and the change after induction treatment. (FRCS Atlas draft; not checked: the 2025 guideline is not among the available sources)
+- The Atlas (Thoracic-and-Congenital build) states that the recommendations to calculate predicted postoperative values are conditional. It also states that the 60%, 40-59% and under-40% bands are risk strata, not eligibility cut-offs, to be combined with exercise testing, frailty, cardiac risk and the change after induction treatment. (Checked 28 December 2026: Brunelli, Eur Respir J 2025;66:2500156, web extraction, in the notes, Thoracic 2. Predicted postoperative values are a conditional recommendation of very low certainty; a predicted DLCO under 40% is one relative risk factor; frailty is assessed, and FEV1 and DLCO are repeated after neoadjuvant treatment)
 
 ### Worked case (Atlas 53-chapter build; arithmetic rechecked)
 68-year-old smoker; 2.8 cm right upper lobe adenocarcinoma, cT1cN0M0; FEV1 65%, DLCO 52%.

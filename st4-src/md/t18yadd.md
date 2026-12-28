@@ -327,7 +327,7 @@ Added 18 December 2026. Tests stage-directed treatment, conduit, route and opera
 - Follow-up: NG83 advises against routine imaging solely to detect recurrence.
 - T1b N0 squamous cancer: chapter, surgery; NG83, a choice of definitive chemoradiotherapy or surgery.
 - Palliative chemotherapy: the chapter says it does not prolong survival; NG83 recommends first-line chemotherapy and immunotherapy appraisals.
-- Low-risk size limit: chapter under 2 cm; "Oesophageal cancer part 2 (TSRA ch. 31)" under 3 cm. T1b nodal risk: chapter about 25%; FRCS Atlas additions about 20% (draft, not checked).
+- Low-risk size limit: chapter under 2 cm; "Oesophageal cancer part 2 (TSRA ch. 31)" under 3 cm. T1b nodal risk: chapter about 25%; FRCS Atlas additions about 20% (searched 28 December 2026, no source found: quote the chapter).
 
 **Current position (checked 18 December 2026).**
 - Perioperative treatment, resectable adenocarcinoma: NICE TA1160 (3 June 2026) makes durvalumab with perioperative FLOT, then durvalumab alone, an option for resectable gastric or GOJ adenocarcinoma (https://www.nice.org.uk/guidance/ta1160; NICE PDF, summarising tool). Basis: MATTERHORN (Janjigian, NEJM 2025;393:217-230; 948 patients): 2-year EFS 67.4% against 58.5%, HR 0.71; pCR 19.2% against 7.2% (abstract). ESMO 2026 (Al-Batran, Ann Oncol, 15 October 2026) prefers durvalumab plus FLOT [I, A], FLOT alone if unavailable, CROSS if FLOT is unsuitable (OncoDaily summary, https://oncodaily.com/gastrointestinal-oncology/gastric-cr-esmo-26-guide; paper not opened). Book said: chemoradiotherapy preferred.
@@ -478,7 +478,7 @@ Added 18 December 2026. Tests the diagnosis of achalasia (and the cancer trap), 
 - Myotomy length: chapter 4 to 5 cm oesophageal, 2 to 3 cm gastric; ch. 35 in the notes 5 to 6 cm and 3 cm.
 - Hypertensive LES: chapter over 40 mmHg; notes over 45 mmHg. Spasm: chapter simultaneous in 20 to 90%; notes 20% or more.
 - Pneumatic dilation: chapter "rarely effective long term"; notes over 50% success, durable if relief lasts beyond 3 months.
-- POEM is absent from the chapter; the notes have it (success about 90%, reflux 44%; FRCS Atlas draft prefers it for type III, not checked).
+- POEM is absent from the chapter; the notes have it (success about 90%, reflux 44%; the Atlas preference for it in type III rests on one non-randomised series, ESGE 2020 below, checked in part 28 December 2026).
 
 **Current position (checked 18 December 2026).**
 - Manometric diagnosis: Chicago Classification v4.0 (2021). Achalasia needs a raised median IRP with 100% failed peristalsis (type I), plus at least 20% panoesophageal pressurisation (type II), or at least 20% spastic swallows (premature, distal latency under 4.5 s) (type III). Distal oesophageal spasm: normal IRP, at least 20% premature swallows, with dysphagia or chest pain. Hypercontractile oesophagus: at least 20% hypercontractile swallows. IEM: over 70% ineffective or fragmented, or at least 50% failed swallows. "Nutcracker" and "hypertensive LES" do not appear (Yadlapati et al., Neurogastroenterol Motil 2021;33:e14053, https://pmc.ncbi.nlm.nih.gov/articles/PMC8098672; summary paper on PMC, DCI cut-offs not given there). Book said: conventional criteria (nutcracker over 180 mmHg, spasm 20 to 90% simultaneous, IEM 30% under 30 mmHg).

@@ -120,7 +120,7 @@ The course shows three older schemes beside ITMIG (slide 128): the traditional t
 
 !fig f74_mediastinal_models | Three older ways of dividing the mediastinum, redrawn schematically for these notes from the comparison on the ST4 course slides (slide 128); not to scale. ITMIG boundaries are drawn in the section above.
 
-Share of mediastinal tumours by ITMIG compartment, as taught: prevascular 50–60%, visceral 25%, paravertebral 25% (slide 129; not checked against a primary source).
+Share of mediastinal tumours by ITMIG compartment, as taught: prevascular 50–60%, visceral 25%, paravertebral 25% (slide 129). Searched 28 December 2026, no source found (one review would not open): treat as teaching, do not quote. The upper figures add up to 110%, so they are approximate.
 
 ### Lymphoma: Hodgkin against primary mediastinal large B-cell lymphoma
 The course names these two as the lymphomas to think of (slide 132): painless cervical or supraclavicular nodes, B symptoms, cough, breathlessness, chest discomfort or SVC obstruction; a large lobulated mass that encases or compresses vessels and airway, often with mediastinal nodes. Work-up: FBC, renal and liver function, LDH, inflammatory markers, CT chest, abdomen and pelvis, PET-CT; tissue is essential.
@@ -359,7 +359,7 @@ Added 18 December 2026. Tests a compartment-and-age approach, who needs tissue f
 - Staging: the chapter uses Masaoka only. The notes stage by TNM 9th edition with WHO histology and keep Masaoka-Koga from ESMO 2015 ("Myasthenia gravis and thymoma"; "Thymic epithelial tumours: ESMO 2015 guideline, part 1").
 - Survival: chapter 5-year 95, 85, 70 and 50% for stages I to IV; the TSRA ch. 42/43 table in "Mediastinum: compartments ..." gives 10-year or overall 90, 70, 55 and 35%.
 - "Benign" thymoma: the chapter uses the term; the ESMO 2015 section says to avoid it.
-- Non-seminoma chemotherapy: chapter etoposide, ifosfamide and cisplatin; the FRCS Atlas additions say BEP (draft, not checked).
+- Non-seminoma chemotherapy: chapter etoposide, ifosfamide and cisplatin; the FRCS Atlas additions say BEP (checked 28 December 2026: four cycles of BEP are standard in ESMO-EURACAN 2022, with VIP when bleomycin is contraindicated; see "Current position" below).
 - Seminoma markers: chapter, a third make hCG; notes, hCG slightly raised in about 10%.
 - Lymphoma type: chapter says T-cell NHL is the commonest primary mediastinal lymphoma; the ST4 course section names Hodgkin and primary mediastinal large B-cell lymphoma as the two to think of.
 - Myasthenia with thymoma: the chapter gives 15 to 20% in one place and 10 to 15% in another; the notes use 10 to 15%.

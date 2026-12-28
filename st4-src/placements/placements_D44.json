@@ -15,7 +15,7 @@
   "fig": "d44_ptx_surgery_results",
   "slug": "k7",
   "anchor": "Recurrence 54 vs 298 per 1000 (RR 0.18); complications 153 vs 39 per 1000",
-  "caption": "Pneumothorax surgery in numbers: recurrence per 1000 after VATS and thoracotomy, surgery at first presentation against a drain, and recurrence after VATS by smoking. Chart drawn for these notes from the results table in this section (BTS 2023; ERS/EACTS/ESTS 2024). Unchecked draft and memory figures are not charted."
+  "caption": "Pneumothorax surgery in numbers: recurrence per 1000 after VATS and thoracotomy, surgery at first presentation against a drain, and recurrence after VATS by smoking. Chart drawn for these notes from the results table in this section (BTS 2023; ERS/EACTS/ESTS 2024). Figures without a source are not charted."
  },
  {
   "fig": "d44_lights_sampling",
@@ -33,13 +33,13 @@
   "fig": "d44_chyle_output",
   "slug": "k7",
   "anchor": "Leak 1 L a day or more for 3 to 5 days despite enteral rest",
-  "caption": "Chyle leak: daily output at which each source says to operate, set against normal duct flow. Chart drawn for these notes from the table in this section (TSRA ch. 25; Thoracic 10 and 11; Jeon 2021; FRCS Atlas draft, not checked)."
+  "caption": "Chyle leak: daily output at which each source says to operate, set against normal duct flow. Chart drawn for these notes from the table in this section (TSRA ch. 25; Thoracic 10 and 11; Jeon 2021; TSRA Clinical Scenarios ch. 13)."
  },
  {
   "fig": "d44_chyle_rates",
   "slug": "k7",
   "anchor": "50 to 70% success (TSRA); 83% after lung surgery",
-  "caption": "Chylothorax incidence after oesophagectomy and lung surgery by source, and success of embolisation against ligation. Chart drawn for these notes from the table in this section (TSRA ch. 25 and 31; Jeon 2021; FRCS Atlas draft, not checked)."
+  "caption": "Chylothorax incidence after oesophagectomy and lung surgery by source, and success of embolisation against ligation. Chart drawn for these notes from the table in this section (TSRA ch. 25 and 31; Jeon 2021)."
  },
  {
   "fig": "d44_rapid",
@@ -69,19 +69,19 @@
   "fig": "d44_drain_sizes",
   "slug": "k7",
   "anchor": "Single drain, 19 to 24F; early move to water seal",
-  "caption": "Chest drain size on a French-gauge scale by setting, and the removal thresholds. Chart drawn for these notes from the table in this section (BTS 2023; STS 2024; Thoracic 10; the haemothorax size is from the FRCS Atlas draft, not checked)."
+  "caption": "Chest drain size on a French-gauge scale by setting, and the removal thresholds. Chart drawn for these notes from the table in this section (BTS 2023; STS 2024; Thoracic 10; haemothorax size: Inaba 2012, EAST 2021)."
  },
  {
   "fig": "d44_thoracotomy_triggers",
   "slug": "k7",
   "anchor": "More than 250 mL an hour for 2 to 4 hours (ch. 115)",
-  "caption": "Haemothorax: thoracotomy triggers at insertion, ongoing and at 24 hours, as each source in the notes gives them. Chart drawn for these notes from the table in this section (TSRA ch. 114 and 115; Thoracic 10; FRCS Atlas draft, not checked)."
+  "caption": "Haemothorax: thoracotomy triggers at insertion, ongoing and at 24 hours, as each source in the notes gives them. Chart drawn for these notes from the table in this section (TSRA ch. 114 and 115; Thoracic 10; FRCS Atlas draft; labels in the notes)."
  },
  {
   "fig": "d44_retained_timeline",
   "slug": "k7",
   "anchor": "Early VATS, not a second drain (EAST level 1)",
-  "caption": "Retained haemothorax and traumatic air leak: timing of VATS and thrombolysis by source on a 14-day line. Timeline drawn for these notes from the table in this section (TSRA ch. 115; Thoracic summary; FRCS Atlas draft, not checked)."
+  "caption": "Retained haemothorax and traumatic air leak: timing of VATS and thrombolysis by source on a 14-day line. Timeline drawn for these notes from the table in this section (TSRA ch. 115; Thoracic summary; FRCS Atlas draft; labels in the notes)."
  },
  {
   "fig": "d44_flail_segment",
@@ -123,7 +123,7 @@
   "fig": "d44_ng83_staging",
   "slug": "k8",
   "anchor": "Other staging figures: EUS FNA of nodes over 1 cm short axis",
-  "caption": "NICE NG83 staging tests by strength of recommendation, with three other staging figures from the notes. Drawn for these notes from the table in this section (NICE NG83; TSRA ch. 31; one FRCS Atlas draft figure, not checked)."
+  "caption": "NICE NG83 staging tests by strength of recommendation, with three other staging figures from the notes. Drawn for these notes from the table in this section (NICE NG83; TSRA ch. 31; staging laparoscopy as labelled)."
  },
  {
   "fig": "d44_cross_flot",

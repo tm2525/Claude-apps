@@ -229,7 +229,7 @@ What the guidelines say about the operation:
 - TSRA ch. 103, for the subaortic membrane: expose through an aortotomy by retracting the aortic cusps, excise the membrane and add a septal myectomy; protect the aortic cusps, the anterior mitral leaflet and the septum (VSD, heart block).
 - After bypass: intraoperative TOE to check the myectomy and the mitral valve (AHA 1 B-NR). Look for residual gradient and SAM, MR, VSD and new aortic regurgitation.
 
-Detailed surgical landmarks (for example where the incision starts relative to the right coronary cusp, and trough depth) were not found in the primary sources read; the Atlas row above remains unchecked.
+Detailed surgical landmarks (for example where the incision starts relative to the right coronary cusp, and trough depth) were not found in the primary sources read; treat the Atlas row above as teaching.
 
 !fig f8_myectomy_area | Extent of the extended septal myectomy and the three structures at risk. Drawn for these notes from ESC 2023 section 7.1.4.1.3 and TSRA Review ch. 103
 

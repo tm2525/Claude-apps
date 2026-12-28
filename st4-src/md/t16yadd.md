@@ -147,7 +147,7 @@ The full-paper section above gives wedge 59.1% and segmentectomy 37.9%; the slid
 
 Faculty points (slides 207 to 213), as taught:
 - Histology differs from JCOG0802: about 60% adenocarcinoma against about 90%, and 22% other types such as large cell (no carcinoids).
-- CALGB is a "real-world" trial: wedge was the majority sublobar operation. The faculty said that in the STS database wedge outnumbers segmentectomy about nine to one (not checked).
+- CALGB is a "real-world" trial: wedge was the majority sublobar operation. The faculty said that in the STS database wedge outnumbers segmentectomy about nine to one (Searched 28 December 2026 in these notes only, no source found: treat as teaching, do not quote).
 - Subgroups: outcomes for middle lobe tumours strongly favoured lobectomy, and left lower lobe tumours favoured lobectomy (slide 209; not checked against the paper's forest plot).
 - Recurrence tended to be distant, and both local and distant recurrence were higher than in JCOG0802 (matches the full-paper figures above: distant 15.2% and 16.8%).
 - The CALGB team now think six-minute walk or VO2 max would have shown function better than FEV1 (as taught; not checked).

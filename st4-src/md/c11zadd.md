@@ -204,9 +204,9 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (Master Update
 
 The Atlas chapter mostly repeats what the course already holds. In this tab: re-entry planning and CT. Elsewhere: haemodynamic valve deterioration (Table 12), mismatch thresholds, HALT, the paravalvular leak recommendations and the Sá and Gallegos editorial (Perioperative and Aortic valve tabs); the 145 HU discriminator and virtual valve-to-coronary distance under 4 mm (TOE and CT tab). The remainder:
 
-### New points (not checked against a primary source)
+### New points (checked in part 28 December 2026; see each point)
 
-**Telling thrombus from pannus when a mechanical valve gradient rises** (FRCS Atlas draft). The TOE and CT tab already says the 145 HU cut-off supports the distinction but does not decide it.
+**Telling thrombus from pannus when a mechanical valve gradient rises** (Checked in part 28 December 2026: ESC/EACTS 2025 (Cardiac 10, "Valve thrombosis") uses TOE and/or CT to separate thrombus, pannus and degeneration, and links thrombosis with a low INR. The onset times, sites and 145 HU cut-off in the table: not found, so do not quote the number as a rule.)
 
 | Feature | Thrombus | Pannus |
 |---|---|---|
@@ -215,7 +215,7 @@ The Atlas chapter mostly repeats what the course already holds. In this tab: re-
 | CT attenuation | Low (under about 145 HU) | High (about 145 HU or more) |
 | Response to anticoagulation | Shrinks or resolves | None; needs surgery |
 
-**Paravalvular leak: which route.** Transcatheter plug closure suits a focal, crescent-shaped leak covering less than about one-third of the circumference, with no rocking. Redo surgery for rocking dehiscence, large or circumferential leaks, or endocarditis. (FRCS Atlas draft. The guideline wording in the course is only "suitable" size and location, with surgery for leaks caused by endocarditis.)
+**Paravalvular leak: which route.** Transcatheter plug closure suits a focal, crescent-shaped leak covering less than about one-third of the circumference, with no rocking. Redo surgery for rocking dehiscence, large or circumferential leaks, or endocarditis. (Checked in part 28 December 2026: AHA/ACC 2020, earlier in this tab, supports percutaneous repair for haemolysis or NYHA III to IV when surgical risk is high and anatomy suits (IIa), with surgery otherwise (I). Rocking goes with dehiscence of more than 40% of the ring (Cardiac 8, 3D TOE table). The one-third figure: not found. The ESC/EACTS guideline wording in the course is only "suitable" size and location, with surgery for leaks caused by endocarditis.)
 
 ### Where the Atlas draft contradicts the 2025 ESC/EACTS guideline
 

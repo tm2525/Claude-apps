@@ -121,7 +121,7 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 **Recognise:** Rising drain losses, falling pressure, rising CVP and inotrope need (Cardiac 17; EACTS/EACTAIC PBM 2024). Surgical sites: mammary bed, side-branch clips, aortotomy, anastomoses, cannulation sites, sternal wire holes (Cardiac 13, 17; TSRA Primer, ch. 118).
 
 **First minutes (in order):**
-1. Warm to 37°C; control pressure, agitation and shivering (Cardiac 13; TSRA Primer). Systolic 120 to 130 mmHg or less (Cardiac 17; FRCS Atlas draft, not checked).
+1. Warm to 37°C; control pressure, agitation and shivering (Cardiac 13; TSRA Primer). The Atlas target of systolic 120 to 130 mmHg or less has no source (checked in part 28 December 2026; Cardiac 17).
 2. Check the drains are patent (Cardiac 13; TSRA Primer).
 3. Protamine if ACT is over 130 s or aPTT over 1.5 times normal (Cardiac 13; TSRA Primer).
 4. Correct temperature, acid-base, ionised calcium and coagulopathy (Cardiac 17; EACTS/EACTAIC PBM 2024, I C); products for what is abnormal (Cardiac 13; TSRA Primer).
@@ -279,7 +279,7 @@ Action cards for cardiac surgical emergencies on the ICU, in theatre and on call
 !fig d2_malperfusion | Dynamic against static branch obstruction in dissection (Cardiac 6).
 
 **Pitfalls and viva points:**
-- Tamponade: do not drain unless arresting; then only enough to restore output (k20; memory row, not checked). AATS: acceptable for imminent arrest, must not delay surgery (Cardiac 6).
+- Tamponade: do not drain unless arresting; then only enough to restore output (checked in part 28 December 2026: draining only for imminent arrest is AATS 2021; "just enough" was not found). AATS: acceptable for imminent arrest, must not delay surgery (Cardiac 6).
 - Untreated type A: 1 to 2% per hour (ESC 2024); 0.5% per hour (EACTS/STS 2024) (k20).
 - Malperfusion syndrome mortality 30.5% against 6.2% without; mesenteric 65 to 95% (Cardiac 6; ACC/AHA 2022, ESC 2024).
 - Catheter-induced dissection confined to the root: non-operative care is reasonable (IIa B) (Cardiac 6; AATS 2021).
@@ -406,7 +406,7 @@ Escalating drug doses should be taken as an indication for support; no score cut
 
 ## 10. Acute right ventricular failure
 
-**Recognise:** Low output despite volume with a normal left ventricle; high CVP with a normal wedge (Cardiac 13, 17; TSRA). CVP over 15, CVP:wedge over 0.8 (k3; FRCS Atlas draft, not checked). Echo: TAPSE under 1.7 cm, S' under 10 cm/s, fractional area change under 35% (Cardiac 13; TSRA Primer).
+**Recognise:** Low output despite volume with a normal left ventricle; high CVP with a normal wedge (Cardiac 13, 17; TSRA). CVP over 15, CVP:wedge 0.8 or more (checked 28 December 2026: EACTS 2025; ISHLT 2023 uses over 0.63; Cardiac 15, 19). Echo: TAPSE under 1.7 cm, S' under 10 cm/s, fractional area change under 35% (Cardiac 13; TSRA Primer).
 
 **First minutes:**
 1. Find the cause: ischaemia or right coronary air, protamine reaction, pulmonary hypertensive crisis, embolism, tamponade (Cardiac 13, 17; TSRA).
@@ -427,7 +427,7 @@ Escalating drug doses should be taken as an indication for support; no score cut
 
 ## 11. Vasoplegia
 
-**Recognise:** Low pressure, normal or high output, low resistance; 5 to 25% of cardiac surgery (Cardiac 14; EACTS/EACTAIC/EBCP 2024). MAP under 60 to 65, index over 2.2, SVR under 800, not corrected by filling (Cardiac 14; FRCS Atlas draft, not checked). Risk: ACE inhibitors, calcium blockers, endocarditis, long bypass, low ejection fraction, LVAD (Cardiac 14).
+**Recognise:** Low pressure, normal or high output, low resistance; 5 to 25% of cardiac surgery (Cardiac 14; EACTS/EACTAIC/EBCP 2024). MAP under 65, index over 2.2, SVR under 800, not corrected by filling; cut-offs vary (Cardiac 14; checked 28 December 2026, ICVTS 2025;40:ivaf075). Risk: ACE inhibitors, calcium blockers, endocarditis, long bypass, low ejection fraction, LVAD (Cardiac 14).
 
 **First minutes:**
 1. Confirm it is not low output, bleeding or tamponade: echo, output, drains (Cardiac 17; TSRA ch. 116).
@@ -441,7 +441,7 @@ Escalating drug doses should be taken as an indication for support; no score cut
 **Then:** Titrate to MAP over 65 (Cardiac 17; TSRA ch. 116); look for sepsis and adrenal causes locally (no source in these notes for steroids in vasoplegia).
 
 **Pitfalls and viva points:**
-- Methylene blue: avoid in G6PD deficiency (Cardiac 14; FRCS Atlas draft, not checked). The notes mention an SSRI interaction but the source line was not located.
+- Methylene blue: avoid in G6PD deficiency (Cardiac 14; checked 28 December 2026, ICVTS 2025;40:ivaf075). With an SSRI it can cause serotonin syndrome (EACTS 2024 perioperative medication guideline, Cardiac 10).
 - The rescue drugs can cause peripheral and splanchnic ischaemia (Cardiac 17; TSRA ch. 118).
 - The guideline classes above are written for vasoplegia on bypass; after bypass the notes apply the same ladder (Cardiac 14).
 - Primary vasoplegia after LVAD: 33% to 48% (Cardiac 15; ISHLT 2023).
@@ -701,7 +701,7 @@ Correct timing: inflate at the dicrotic notch (mid T wave), deflate just before 
 
 **First minutes:**
 1. Call the stroke team (AHA 2020, summary page).
-2. Non-contrast CT head, then CT angiogram arch to vertex (Cardiac 9; Cardiac 17, FRCS Atlas draft, not checked).
+2. Non-contrast CT head, then CT angiogram arch to vertex (Cardiac 17; thrombectomy after cardiac surgery supported by small series, checked 28 December 2026).
 3. Thrombolysis is usually contraindicated after cardiac surgery; a large vessel occlusion can still have thrombectomy (D'Anna et al., J Am Heart Assoc 2024, scoping review; small retrospective series only).
 
 **Hyperkalaemia** (UK Kidney Association guideline, updated July 2026; first part of the document read)
@@ -760,7 +760,7 @@ After cardioplegia, over 6.5 to 7 mmol/L: consider ultrafiltration, calcium or i
 - Reversing polarity, a skin indifferent electrode, and isoprenaline for pacing failure.
 - Steroids in vasoplegia; rhythm management specific to RV failure.
 - A guideline statement on stroke imaging and thrombectomy after cardiac surgery (Atlas draft and a scoping review only).
-- Still marked unchecked in the notes: the systolic 120 to 130 target for medical bleeding, the RV pressure figures, the tamponade-in-dissection drainage rule, the no-thrombolysis rule in dissection.
+- Settled 28 December 2026: RV pressure figures (EACTS 2025, ISHLT 2023) and draining a dissection tamponade only for imminent arrest (AATS 2021). No source found for the systolic 120 to 130 target in medical bleeding.
 
 
 ## Gaps filled (13 December 2026): where to put the internal paddles

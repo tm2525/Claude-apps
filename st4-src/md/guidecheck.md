@@ -371,6 +371,140 @@ The second round. It settled the trauma, oesophageal perforation, pleural and me
 
 **Still open:** the "one third of the circumference" rule for airway repair (searched, not found); the 300 to 500 mL volume for retained haemothorax; the "hidden six" list and "over 85% need no thoracotomy"; output over 150 mL an hour in frail patients; fluconazole or caspofungin; mesh and hormones after catamenial pneumothorax; the "accelerated Clagett" sequence.
 
+## FRCS Atlas and memory lines: final round, 28 December 2026
+
+The third round went through every remaining line in the app marked unchecked or from memory: 719 edits. Confirmed: 309. Confirmed in part: 247. Corrected: 105. No source found: 45, now labelled so. Teaching points with nothing to check: 13. The same fact often sits in several tabs, so these are edits, not separate facts.
+
+**Wrong or out of date: now corrected (the main ones)**
+
+| Topic | It said | Say this | Source, read as |
+|---|---|---|---|
+| Hidden six (Thoracic 15) | Simple haemothorax or pneumothorax as the sixth | Pulmonary contusion is the classic sixth | Yamamoto 2005, abstract |
+| Myasthenic crisis (Thoracic 5) | Intubate at vital capacity 15 mL/kg | Under 1 L or 20 to 25 mL/kg, or inspiratory force weaker than −20 cmH2O. 15 mL/kg is a weaning level | Wendell and Levine 2011, web extract |
+| Tracheal releases (Thoracic 12) | 1.5 to 2 cm from each | Suprahyoid 1 to 2 cm; hilar adds little by itself | Broussard and Mathisen 2018, web extract |
+| Part-solid nodule (Thoracic 1) | Solid part up by 2 mm: intervene | Any growth of the solid part favours resection. 2 mm belongs to pure ground-glass | BTS 2015, in the notes |
+| Septic conduit leak (Thoracic 18) | CT for all | Ventilated and septic: scope at once, not CT | TSRA Clinical Scenarios ch. 21, in the notes |
+| Aspergilloma (Thoracic 17) | Straight to lobectomy | Control bleeding, antifungals first; resect for major recurrent bleeding in the fit | BTS 2025, in the notes |
+| Chest trauma (Thoracic 15) | Over 85% need no operation, blunt or penetrating | Operation in under 10% of blunt and 15 to 30% of penetrating | StatPearls, web extract |
+| Rib fixation (Thoracic 7) | Within 72 hours | British standard: within 48 hours of the decision; WSES and CWIS 2024: 48 to 72 hours | BOA 2016, web extract |
+| Antibody-mediated rejection (Thoracic 14) | Needs C4d or donor antibody | Neither is essential; five features weighed together | Subramani 2022, web extract |
+| Airway complications after lung transplant (Thoracic 14) | 5 to 15% | 2 to 33%, mostly 7 to 8% | Crespo 2021, web extract |
+| Heart transplant and PVR (Cardiac 15, Congenital 5) | Over 3 to 5 Wood units as a contraindication | No absolute cut-off; test reversibility | ISHLT 2024, in the notes |
+| Septal rupture timing (Cardiac 5) | 45 to 60% early, 15 to 20% after 7 to 14 days | Repair within 7 days 40 to 90% mortality, later 10 to 40%, biased by selection | ESC 2024 consensus, in the notes |
+| Free-wall and septal rupture support (Cardiac 11, 17) | Impella listed as a vent, no exceptions | Not alone with a large septal defect, and not before a free-wall repair | EACTS 2025, in the notes |
+| Negative pressure dressing (Cardiac 17) | Paraffin gauze prevents right ventricular rupture | It does not reliably prevent rupture | Lindstedt 2011, web extract |
+| Prosthesis choice (Cardiac 4) | 2021 classes; 2025 not confirmed | Mechanical under 60 aortic, under 65 mitral (IIa C); lifelong aspirin after a bioprosthesis IIb C | ESC/EACTS 2025, in the notes |
+| Perceval guiding sutures (Cardiac 4) | Three sutures at the nadirs | 2 to 3 mm below the hinge, never tied | Glauber 2020, in the notes |
+| Lecompte and re-entry (Cardiac 11) | Aorta behind the sternum | Pulmonary arteries lie in front of the aorta | TSRA ch. 104, in the notes |
+| Ascending aneurysm (Cardiac 9) | Over 40 to 45 mm is followed | Dilated from 40 mm, aneurysm from 45 mm | EACTS/STS 2024, in the notes |
+| Gas after aortic surgery (Cardiac 9) | Normal for two to three weeks | May last several weeks | Green 2019, web extract |
+| Tendon of Todaro (Cardiac 2) | Not visible | Sometimes prominent; if not, pull on the IVC valve | Shanubhogue 2016, web extract |
+| Grading tricuspid regurgitation (Cardiac 2) | When not volume-depleted | When euvolaemic, on the awake transthoracic study | ESC/EACTS 2025, in the notes |
+| Fontan PVR (Congenital 5) | Under 2 to 3 WU·m² | Under 4 WU·m², mean PA pressure under 15 mmHg | TSRA ch. 107, in the notes |
+| ALCAPA (Congenital 6) | Presents at 2 to 3 months | Usually 4 to 6 weeks | TSRA ch. 111, in the notes |
+| Closing the septal defect in MAPCAs (Congenital 6) | RV pressure under half to two-thirds | Mean PA 25 mmHg or less on the flow study | TSRA ch. 99, in the notes |
+| Newborn oximetry (Congenital 5) | Under 95% | 90 to 94% or 3% difference: repeat in 2 hours. Under 90%: urgent review | NHS Greater Glasgow and Clyde 2026, web extract |
+| Coarctation patch aneurysm (Congenital 10) | Up to 30% | 20 to 40% with Dacron, about 7% with PTFE | Margarint 2024 and Beckmann 2018, web extracts |
+
+**Searched, no source found (do not quote these in a viva):** shares of masses by mediastinal compartment; the "one-third of the circumference" limit for direct airway repair; a ThRCRI score that triggers cardiology referral; haemothorax extras (20 mL/kg, 150 mL an hour); yield of staging laparoscopy; 10 mL/kg a day for chylothorax; BOS at 70% of chronic graft dysfunction; Fogarty catheters in pulmonary embolectomy; 8 cm mediastinum on the trauma film; the 2026 fenestrated repair cohort and the 2026 frozen elephant trunk series; 60 mL/m² for ventricular reconstruction; "about 70%" obstruction in hypertrophic cardiomyopathy; 1.6 cm² tricuspid tenting area; failing Fontan CVP; 145 HU for thrombus against pannus; fast-track failure figures; systolic 120 to 130 mmHg for bleeding; the frailty cut-offs, which rest on a news report.
+
+**Sources added in this round**
+
+- NETT Research Group, N Engl J Med 2001;345:1075-83 (30-day mortality in the high-risk group). Abstract. https://pubmed.ncbi.nlm.nih.gov/11596586/
+- Buttery SC, et al., Eur Respir J 2023;61:2202063 (CELEB: LVRS against valves). Abstract. https://spiral.imperial.ac.uk/entities/publication/47651cde-8484-4914-9022-b53c2a4728c1
+- Huang W, et al., J Thorac Dis 2014;6:E104-E107 (giant bullae: case and short review). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC4073409
+- Pena TA, et al., JHLT Open, published online 26 October 2024, doi:10.1016/j.jhlto.2024.100171 (CF transplants after CFTR modulators, US). Web extraction. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11935324/
+- OPTN/SRTR 2022 Annual Data Report: Lung (diagnosis shares, US). Web extraction. https://srtr.hrsa.gov/adr/2022/Lung/
+- Van Raemdonck D, et al., J Heart Lung Transplant 2019;38:1235-1245 (DCD lungs, ISHLT registry, 5 years). Abstract. https://nrl.northumbria.ac.uk/id/eprint/41829
+- Rosenheck J, et al., Curr Pulmonol Rep 2018;7:176-187 (early graft dysfunction treatment). Web extraction, last part of the page not read. https://pmc.ncbi.nlm.nih.gov/articles/PMC6756771
+- Crespo MM, J Thorac Dis 2021;13:6717-6724 (airway complications after lung transplant). Web extraction. https://jtd.amegroups.org/article/view/54549/html
+- Subramani MV, et al., Indian J Thorac Cardiovasc Surg 2022;38(Suppl 2):271-279 (cellular and antibody-mediated rejection; reports the ISHLT 2016 consensus). Web extraction. https://link.springer.com/doi/10.1007/s12055-021-01320-z
+- Broussard B, Mathisen DJ. Tracheal release maneuvers. Ann Cardiothorac Surg 2018;7:293-298 (release lengths, U-shaped pericardial release). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5900085
+- Auchincloss HG, Wright CD. Complications after tracheal resection and reconstruction: prevention and treatment. J Thorac Dis 2016;8(Suppl 2):S160-S167 (results, dehiscence, metal stents). Web extract. https://jtd.amegroups.org/article/view/6700/html
+- Tapias L, Lanuti M. Carinal resections. Ann Cardiothorac Surg 2018;7:309-313 (limits, mortality, tube, incision, suture, guardian stitch). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5900090
+- Jiang M, Lei Q, Lv X, et al. Clinical features and prognosis analysis of 57 patients with primary tracheal tumors. Transl Cancer Res 2020;9:613-619 (tumour proportions). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8799271
+- Single-centre radiotherapy series of 32 primary tracheal cancers, 1996 to 2016; joint first authors Ruifang Zeng and Hanyu Wang; title, journal and year not shown in the extract (adjuvant dose, no guideline). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8361538
+- Wendell LC, Levine JM. Myasthenic crisis. Neurohospitalist 2011;1:16-22 (crisis thresholds, treatment, thymoma share). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC3726100
+- Nuss D, Obermeyer RJ, Kelly RE Jr. Pectus excavatum from a pediatric surgeon's perspective. Ann Cardiothorac Surg 2016;5:493-500 (sternal elevation, adults, bracing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5056929
+- Bonatti M, Lombardo F, Vezzali N, et al. Blunt diaphragmatic lesions: imaging findings and pitfalls. World J Radiol 2016;8:819-828 (nasogastric tube sign). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5084060
+- Saji H, Lancet 2022;399:1607-17 (JCOG0802 relapse-free survival). Abstract (BVS record). https://pesquisa.bvsalud.org/oncologiauy/resource/en/mdl-35461558
+- Zhou Y, JAMA Netw Open 2024, doi:10.1001/jamanetworkopen.2024.1285 (neoadjuvant with or without adjuvant immunotherapy). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC10921251
+- Managed Healthcare Executive, 30 October 2026 (MDT-BRIDGE, reporting the Nature Medicine paper). Web extract of a news report; paper not read. https://www.managedhealthcareexecutive.com/view/team-based-reassessment-helps-most-patients-borderline-resectable-lung-cancer-reach-surgery-after-immunotherapy
+- PMID 30847464 (sequential PD-(L)1 blockade and osimertinib, immune-related adverse events). Title only, from a search result. https://pesquisa.bvsalud.org/portal/resource/en/mdl-30847464
+- Schneiter D, J Thorac Cardiovasc Surg 2008;136:179-85 (accelerated treatment of postpneumonectomy empyema). Abstract (library record). https://opact.sdu.edu.tr/vufind/SummonRecord/FETCH-LOGICAL-c555t-106a3a9f9a8bb72557e483b9b296bf790058741160208e3640bc0db24d95821f3
+- Famiglietti A, J Thorac Dis 2020;12:1022-30 (leaks after oesophagectomy, narrative review). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7139088
+- WSES oesophageal emergencies guideline, World J Emerg Surg 2019 (perforation). Web extract, first 100,000 of 159,000 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC6544956
+- Subotic D, J Cardiothorac Surg 2016;11:66 (hormones after surgery for catamenial pneumothorax). Web extract. https://link.springer.com/10.1186/s13019-016-0462-7
+- StatPearls, chest trauma article 30078 (share needing operation; title and authors not shown on the page). Web extract. https://statpearls.com/sp/np/572/30078/
+- Jones MR, Pain Ther 2019;8:5-18 (thoracic outlet syndrome review). Web extract. https://link.springer.com/article/10.1007/s40122-019-0124-2
+- Endovascular Today, November 2010, effects of hypovolemia on aortic dimensions, reporting Jonker, J Vasc Surg 2010;52:39 and Jonker, Eur J Vasc Endovasc Surg 2010;40:564 (aortic diameter in shock). Web extract of the review; the two papers were not opened. https://evtoday.com/articles/2010-nov/effects-of-hypovolemia-on-aortic-dimensions
+- TITAN:SvS, NCT03536312 (surgery against surveillance, ascending aneurysm 5.0 to 5.4 cm). UCSF trial page, web extract. https://clinicaltrials.ucsf.edu/trial/NCT03536312
+- CTSNet, Surgical treatment for constrictive pericarditis (order of release). Web extract. https://ctsnet.org/print/article/surgical-treatment-constrictive-pericarditis
+- Lindstedt, J Cardiothorac Surg 2011;6:42 (rigid disc under negative pressure, pigs). Web extract. https://link.springer.com/content/pdf/10.1186/1749-8090-6-42.pdf
+- Zhou, BMC Cardiovasc Disord 2025;25:91 (TEVAR for type B dissection, zone 2 against zone 3). Web extract. doi:10.1186/s12872-025-04533-x
+- Kron, J Thorac Cardiovasc Surg 2015;149:752 (predicting recurrent MR after repair, CTSN). Abstract. https://experts.arizona.edu/en/publications/predicting-recurrent-mitral-regurgitation-after-mitral-valve-repa-2/
+- McIlroy, J Thorac Cardiovasc Surg 2019;158:1370 (postoperative blood pressure and bleeding). Abstract. https://research.monash.edu/en/publications/association-of-postoperative-blood-pressure-and-bleeding-after-ca/
+- Lee, Circ J 2024;88:309 (stent grafting for infective aortic aneurysm, Taiwan). Web extract. https://www.jstage.jst.go.jp/article/circj/88/3/88_CJ-23-0146/_html/-char/en
+- J Am Coll Cardiol 2019;73(8):964-976 (PCI and CABG for treating stable coronary artery disease; surgical collateralisation). Abstract; authors not shown on the page read. https://pubmed.ncbi.nlm.nih.gov/30819365/
+- Ann Thorac Surg 2025;119(4):891-898 (goal-directed perfusion and acute kidney injury in children). Abstract; authors not shown on the page read. https://pubmed.ncbi.nlm.nih.gov/39486762/
+- Circulation, 26 February 2003, PMID 12600913 (prophylactic milrinone, low cardiac output after paediatric surgery). Abstract; authors not shown on the page read. https://www.qxmd.com/r/12600913
+- Martinez HR, Salazar-Alejo M, et al., Front Surg 2025;12:1518720 (postcoarctectomy syndrome, systematic review). Web extraction, most of the page. https://www.frontiersin.org/articles/10.3389/fsurg.2025.1518720/full
+- Beckmann E, Jassar AS, J Vis Surg 2018;4:76 (coarctation repair, redo in adults). Web extraction, most of the page. https://pmc.ncbi.nlm.nih.gov/articles/PMC5945897
+- Margarint I-M, Youssef T, Robu M, et al., J Pers Med 2024, doi 10.3390/jpm14070732 (coarctation with hypoplastic arch, review; journal inferred from the DOI). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC11277657
+- Nguyen L, Cook SC, Cardiol Clin 2015 (coarctation: strategies for improving outcomes). Web extract. https://www.chp.edu/-/media/chp/departments-and-services/heart/documents/coarctation-review-article.pdf
+- MSD Manual Professional, Coarctation of the aorta (rib notching, drugs after repair). Web extract. https://www.msdmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/coarctation-of-the-aorta
+- Rosenzweig EB, Abman SH, Adatia I, et al., Eur Respir J 2019;53:1801916 (paediatric pulmonary hypertension, operability by PVR). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/6351335
+- Mazza GA, Gribaudo E, Agnoletti G, Acta Biomed 2021;92(5):e2021260 (Fontan pathophysiology and complications). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC8689331
+- Qiao ZC, Buvaneswarran S, Chen CK, Shen L, Quek SC, Front Cardiovasc Med 2025;12, doi 10.3389/fcvm.2025.1594779 (ductal stent against shunt, network meta-analysis). Web extraction, most of the page. https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2025.1594779/full
+- Yucel E, Bertrand PB, Churchill JL, Namasivayam M. J Thorac Dis 2020 (tricuspid anatomy and functional regurgitation). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC7330354
+- Schlossbauer SA, Faletra FF, et al. J Cardiovasc Dev Dis 2021;8(9):107 (imaging anatomy of the tricuspid valve). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC8469874
+- Anderson RH, et al. The anatomy of the atrioventricular node. J Cardiovasc Dev Dis 2025. Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC12295059
+- Asirvatham SJ. Indian Pacing Electrophysiol J 2008;8(Suppl 1):S75-S91 (paediatric electrophysiology anatomy). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC2363718
+- Shanubhogue S, Mohamed T, Shankar N. Indian Heart J 2016 online; 2017;69(1):125-128 (triangle of Koch in fetal hearts). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC5319009
+- Dreyfus J, et al. TRI-SCORE and benefit of intervention in severe tricuspid regurgitation. Eur Heart J 2023. ESC 365 page, web extraction. https://esc365.escardio.org/journal/75491
+- Abdelbar A, et al. Minimally invasive tricuspid valve surgery. J Thorac Dis 2021;13(3). Web extraction. https://jtd.amegroups.org/article/view/42384/html
+- Modi P, et al. Robotic mitral valve repair. Heart Surg Forum 2026 (narrative review). Web extraction, first part of the page only. https://www.imrpress.com/journal/HSF/29/10/10.31083/HSF51431
+- Westaby JD, Sheppard MN. Mitral valve pathology (journal and year not shown). Web extraction. https://openaccess.sgul.ac.uk/id/eprint/113161/1/Mitral%20valve%20pathology.pdf
+- Glaser N, et al. Mechanical against biological AVR, age 50 to 69, Eur Heart J 2016 (Swedish registry). Abstract, web extract. https://esc365.escardio.org/journal/26663
+- Systematic review of randomised trials of biological and mechanical valves (which valves each trial used). Web extract. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6424027/
+- FDA letter to health care providers, Abbott Trifecta valves, 2023 (early deterioration, end of sales). Web extract. https://www.fda.gov/medical-devices/letters-health-care-providers/abbott-trifecta-valves-potential-risk-early-structural-valve-deterioration-letter-health-care
+- ACC journal scan 2014, early structural deterioration of Mitroflow, 617 patients. Web extract. https://www.acc.org/latest-in-cardiology/journal-scans/2014/11/05/16/48/early-structural-valve-deterioration-of-mitroflow-aortic
+- Artivion, On-X aortic valve product page (design, low INR labelling; manufacturer). Web extract. https://artivion.com/product/on-x-aortic/
+- Medtronic, Freestyle product page (design; manufacturer). Web extract. https://medtronic.com/en-us/healthcare-professionals/products/cardiovascular/heart-valves/tissue-valves-conduits/freestyle-aortic-root-bioprosthesis.html
+- Leiden, reinterventions after Freestyle stentless AVR, 75 patients (thesis chapter). Abstract, web extract. https://scholarlypublications.universiteitleiden.nl/handle/1887/122075
+- Edwards, Inspiris Resilia features page (expandable zone; manufacturer). Web extract. https://edwards.com/gb/healthcare-professionals/products-services/surgical-heart/inspiris-resilia-aortic-valve/features
+- CTSNet, How to do it: redo sternotomy (wires cut, oscillating saw). Web extract. https://ctsnet.org/article/how-do-it-redo-sternotomy
+- Nazerian P, et al. ADvISED study, doi 10.1161/CIRCULATIONAHA.117.029457 (ADD-RS plus D-dimer, false negatives). Web extract. https://iris.unito.it/retrieve/e27ce434-4f13-2581-e053-d805fe0acbaa/ADVISED_postprint.pdf
+- Green DB, et al. Mimics of complications in the postsurgical aorta at CT, Radiol Cardiothorac Imaging 2019;1:e190080 (haemostatic agents, elephant trunk, gas and fluid timing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7977720
+- RadioGraphics review of imaging the aortic root, doi 10.1148/rg.2016150053 (Ross, valve-sparing, landmarks, mediastinal air). Web extract, first 100,000 of 139,230 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC4734055/
+- Quint LE, et al. Int J Cardiovasc Imaging 2013;29:479 (CT aortic measurement variability). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC3529204
+- Ameli-Renani S, et al. Cardiovasc Intervent Radiol 2020;43:1839 (endoleak after TEVAR). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7649162
+- Meta-analysis of retrograde type A dissection after TEVAR, authors not shown in the extract (ballooning, oversizing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5634245
+- Halliburton SS, et al. SCCT radiation dose guideline, J Cardiovasc Comput Tomogr 2011;5:198 (gating, dose, rate limit). Web extract, first 100,000 of 244,879 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC3391026
+- Nguyen et al. CAR/CSTR cardiac CT guideline part 1, Can Assoc Radiol J 2024 (phase, beta-blocker cautions, annulus in systole). Web extract. https://car.ca/wp-content/uploads/2025/05/CAR-and-CSTR-Cardiac-Computed-Tomography-CT-Practice-Guidelines-Part-1-Coronary-CT-Angiography_2024.pdf
+- Mafraji MA. Merck Manual Professional, radiographic contrast agents, updated September 2025 (metformin, allergy). Web extract. https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions
+- ACC key points of the 2024 ESC AF guideline (anticoagulation after surgical ablation). Guideline summary, web extract. https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/17/04/05/2024-ESC-guidelines-for-AF-esc-2024
+- Borger MA, et al. AATS consensus on bicuspid aortopathy, J Thorac Cardiovasc Surg 2018;156:e41 (document exists as cited). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC6413866
+- Newburger JW, et al. Circulation 2018;137:2246-2253 (SVR trial, six years: 64% v 59%, p=0.25). Web extract; the extract's Results section printed the two arms reversed, abstract and discussion agree. https://pmc.ncbi.nlm.nih.gov/articles/PMC5963989
+- NHS Greater Glasgow and Clyde, Newborn pulse oximetry screening, v1.1, reviewed 19 January 2026 (thresholds). Web extract; the green pathway is an image and was not read. https://www.clinicalguidelines.scot.nhs.uk/ggc-paediatric-guidelines/ggc-paediatric-guidelines/neonatology/newborn-pulse-oximetry-screening/
+- Wilkinson JL. Heart 2001;85:113-120 (mixed venous saturation). Web extract; formula image not visible, worked example read. https://heart.bmj.com/content/heartjnl/85/1/113.full.pdf
+- Grady RM, et al. J Am Coll Cardiol 2021;78:468-477 (pulmonary-to-systemic shunts in children). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8715478
+- Prostin VR SmPC, electronic medicines compendium (alprostadil adverse effects). Web extract. https://www.medicines.org.uk/emc/product/1092/smpc
+- Systematic review, 2018, PubMed 30318282 (side of thoracotomy in oesophageal atresia with right arch; authors and journal not shown on the page). Abstract. https://pubmed.ncbi.nlm.nih.gov/30318282/
+- NICE HTG234, metal rib reinforcements for a flail chest wall, section 1. Web extract. https://www.nice.org.uk/guidance/HTG234/chapter/1-Recommendations
+- British Orthopaedic Association, The management of blunt chest wall trauma, April 2016 (fixation within 48 hours of decision). Web extract. https://www.boa.ac.uk/static/ef5f6208-c6dd-4f19-b9b3ee628d28b774/boast%20-%20the%20management%20of%20blunt%20chest%20wall%20trauma.pdf
+- Ganie FA, et al. Bull Emerg Trauma 2013;1:7-16 (pulmonary contusion course). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC4771236
+- Bin-Moallim M, et al. J Saudi Heart Assoc 2020;32:127-133 (aortopulmonary window, 20 cases). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7640542
+- Chandler HK, Kirsch R. Curr Cardiol Rev 2016;12:107-111 (low cardiac output syndrome in children). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC4861938
+- Yamamoto L, et al. Thoracic trauma: the deadly dozen. 2005, PMID 15732422 (lethal six and hidden six). Abstract. https://pubmed.ncbi.nlm.nih.gov/15732422/
+- NSW Agency for Clinical Innovation, injury scoring (ISS formula and body regions). Web extract. https://aci.health.nsw.gov.au/networks/trauma/data/injury-scoring
+- Brunelli A, et al. Recalibration of the revised cardiac risk index in lung resection candidates. Ann Thorac Surg 2010 (weights). Repository record. https://gredos.usal.es/handle/10366/162995
+- Open Heart 2022;9:e002011, Table 1 (one centre's tricuspid protocol: tenting height and area). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC9328083/table/T1
+- Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline (concomitant surgical ablation, 2a B-R). Guideline table, web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T79
+- J Stroke Cerebrovasc Dis 2021;30:105851 (thrombectomy for large-vessel stroke after cardiac surgery). Abstract. https://pubmed.ncbi.nlm.nih.gov/34020323/
+- J Am Heart Assoc 2024;13:e034783 (thrombectomy in stroke from heart disease, scoping review). Abstract. https://pmc.ncbi.nlm.nih.gov/articles/PMC11646491
+- Evolution of pulmonary valve management in tetralogy repair, 14-year series, 2023 (annulus Z-scores by technique). Abstract. https://profiles.wustl.edu/en/publications/evolution-of-pulmonary-valve-management-during-repair-of-tetralog/
+
 ## Conflicts between sources, worked through 24 December 2026
 
 The flashcard check on 23 December found places where two sources, or two parts of these notes, disagreed. Each is corrected where it stands; this table is the short answer.

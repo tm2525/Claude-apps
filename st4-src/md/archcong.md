@@ -59,7 +59,7 @@ Guidelines and trials for the congenital day, with the lesions and operations in
 
 ### Redo sternotomy in congenital patients
 
-- Expect a conduit, a dilated right ventricle or the aorta directly behind the sternum, particularly after an arterial switch with the Lecompte manoeuvre.
+- Expect a conduit, a dilated right ventricle or the aorta directly behind the sternum. After an arterial switch with the Lecompte manoeuvre it is the pulmonary arteries that lie in front of the aorta (corrected 28 December 2026).
 - CT before every reoperation, peripheral cannulation ready, and a plan for controlled entry.
 
 ## Root enlargement and the Ross: evidence notes

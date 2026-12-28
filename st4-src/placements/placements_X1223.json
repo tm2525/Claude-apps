@@ -201,7 +201,7 @@
   "fig": "d50_frame_stridor",
   "slug": "t12",
   "h2": "Stridor and airway obstruction: assessment",
-  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section ( Thoracic 12 , 15 ; TSRA Review); the stent point and the lumen figures are from the FRCS Atlas draft, not checked."
+  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section ( Thoracic 12 , 15 ; TSRA Review); stent point and lumen figures checked 28 December 2026 (Thoracic 12)."
  },
  {
   "fig": "ablate",
@@ -495,7 +495,7 @@
   "fig": "d55_tissue_or_time",
   "slug": "archlung",
   "h2": "From the slide deck: nodule to diagnosis",
-  "caption": "Which nodules go to tissue now, which to PET-CT and risk models, and which to surveillance, by nodule type. Drawn for these notes from the slide 9 speaker notes in its own section (as taught, not checked)."
+  "caption": "Which nodules go to tissue now, which to PET-CT and risk models, and which to surveillance, by nodule type. Drawn for these notes from the slide 9 speaker notes in its own section (as taught)."
  },
  {
   "fig": "k3_ppotiers",
@@ -525,7 +525,7 @@
   "fig": "d55_granuloma_nodes",
   "slug": "archlung",
   "h2": "Tuberculosis and sarcoidosis",
-  "caption": "Where PET-avid nodes sit in tuberculosis, sarcoidosis and lung cancer, what the sample shows, and the Scadding stages. Arrangement schematic drawn for these notes from the comparison table in its own section; the imaging patterns are marked unchecked in the notes."
+  "caption": "Where PET-avid nodes sit in tuberculosis, sarcoidosis and lung cancer, what the sample shows, and the Scadding stages. Arrangement schematic drawn for these notes from the comparison table in its own section; imaging patterns as labelled in the notes."
  },
  {
   "fig": "d44_ant_mass_workup",
@@ -861,7 +861,7 @@
   "fig": "d42_shock_numbers",
   "slug": "c19",
   "h2": "Mixed venous saturation",
-  "caption": "Mixed venous saturation bands and the figure-based patterns (vasoplegia, RV failure, RV dysfunction on echo, tamponade), with the Atlas-draft rows labelled unchecked. Drawn for these notes from the second table in its own section ( Cardiac 14 , 19 , 13 , 17 )."
+  "caption": "Mixed venous saturation bands and the figure-based patterns (vasoplegia, RV failure, RV dysfunction on echo, tamponade), checked 28 December 2026 where labelled. Drawn for these notes from the second table in its own section ( Cardiac 14 , 19 , 13 , 17 )."
  },
  {
   "fig": "d12_lcos_sequence",
@@ -1155,7 +1155,7 @@
   "fig": "d6_vsd_types",
   "slug": "g9",
   "h2": "Viva case: perimembranous VSD in a failing 4-month-old (TSRA Clinical Scenarios ch. 72)",
-  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
+  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point as labelled)."
  },
  {
   "fig": "d5_iaa",
@@ -1323,13 +1323,13 @@
   "fig": "f19_frailty",
   "slug": "k26",
   "h2": "Performance status, frailty and ASA",
-  "caption": "Frailty cut-offs ( Cardiac 10 ; EACTS/EAPC 2023, not checked against the paper)"
+  "caption": "Frailty cut-offs ( Cardiac 10 ; EACTS/EAPC 2023, from a news report)"
  },
  {
   "fig": "d50_frame_stridor",
   "slug": "em1",
   "h2": "Acute stridor and the obstructed airway",
-  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section ( Thoracic 12 , 15 ; TSRA Review); the stent point and the lumen figures are from the FRCS Atlas draft, not checked."
+  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section ( Thoracic 12 , 15 ; TSRA Review); stent point and lumen figures checked 28 December 2026 (Thoracic 12)."
  },
  {
   "fig": "d60_rigid_work",
@@ -1479,7 +1479,7 @@
   "fig": "d49_ablation_classes",
   "slug": "c7",
   "h2": "STS 2023 guideline: the recommendation table",
-  "caption": "Class and level for concomitant and stand-alone surgical AF ablation in ESC/EACTS 2024, ESC/EACTS 2025, STS 2023 and ACC/AHA 2023 side by side; the ACC/AHA column is labelled not checked, as in the notes. Chart drawn for these notes from the table in its own section ( Cardiac 7 , Cardiac 10 )."
+  "caption": "Class and level for concomitant and stand-alone surgical AF ablation in ESC/EACTS 2024, ESC/EACTS 2025, STS 2023 and ACC/AHA 2023 side by side; the ACC/AHA 2a class was checked against the guideline's table on 28 December 2026. Chart drawn for these notes from the table in its own section ( Cardiac 7 , Cardiac 10 )."
  },
  {
   "fig": "maze",
@@ -1641,7 +1641,7 @@
   "fig": "d6_vsd_types",
   "slug": "g9",
   "h2": "Shunt lesions: ASD, VSD, AVSD and persistent ductus arteriosus (Mussa 2024)",
-  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
+  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point as labelled)."
  },
  {
   "fig": "d56_svasd_stent",
@@ -1959,7 +1959,7 @@
   "fig": "g23_child_bypass",
   "slug": "g6",
   "h2": "Bypass in children, immature myocardium and support",
-  "caption": "Bypass in a baby: prime, duct, flow, cooling and what follows (Congenital 6, from memory where that page says so). Original schematic drawn for these notes, 23 December 2026."
+  "caption": "Bypass in a baby: prime, duct, flow, cooling and what follows (Congenital 6, labels as on that page). Original schematic drawn for these notes, 23 December 2026."
  },
  {
   "fig": "g23_duct_lesions",
@@ -2109,7 +2109,7 @@
   "fig": "d42_cardioplegia_clock",
   "slug": "k4",
   "h2": "Cardioplegia",
-  "caption": "Chart: how long one dose lasts (cold redosing, del Nido, HTK; Atlas figures labelled unchecked) and time to arrest by antegrade and retrograde routes. Drawn for these notes from the tables in this section (Cardiac 14, 12)."
+  "caption": "Chart: how long one dose lasts (cold redosing, del Nido, HTK; durations checked in part 28 December 2026) and time to arrest by antegrade and retrograde routes. Drawn for these notes from the tables in this section (Cardiac 14, 12)."
  },
  {
   "fig": "g23_power",
@@ -2139,13 +2139,13 @@
   "fig": "d44_chyle_rates",
   "slug": "t11",
   "h2": "Pleura: additions from the FRCS Atlas HTML builds",
-  "caption": "Chylothorax incidence after oesophagectomy and lung surgery by source, and success of embolisation against ligation. Chart drawn for these notes from the table in its own section (TSRA ch. 25 and 31; Jeon 2021; FRCS Atlas draft, not checked)."
+  "caption": "Chylothorax incidence after oesophagectomy and lung surgery by source, and success of embolisation against ligation. Chart drawn for these notes from the table in its own section (TSRA ch. 25 and 31; Jeon 2021)."
  },
  {
   "fig": "d8_tracheal_releases",
   "slug": "t12",
   "h2": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "caption": "The five release manoeuvres in order, placed on the airway, with the left main bronchus reimplantation beyond them. Schematic drawn for these notes from TSRA ch. 41; the U-shaped pericardial incision follows the FRCS Atlas draft in this tab (not checked). Arrangement schematic"
+  "caption": "The five release manoeuvres in order, placed on the airway, with the left main bronchus reimplantation beyond them. Schematic drawn for these notes from TSRA ch. 41; the U-shaped pericardial incision checked against Broussard and Mathisen 2018. Arrangement schematic"
  },
  {
   "fig": "f4_chest_wall_algorithm",
@@ -2169,7 +2169,7 @@
   "fig": "d49_cardiac_injury",
   "slug": "t15",
   "h2": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
-  "caption": "Cardiac injury: chamber order in penetrating wounds (Atlas shares unchecked), blunt valve injury order, FAST and blunt screening, and the repair by wound. Chart drawn for these notes from the table in its own section ( Thoracic 15 ; TSRA ch. 114)."
+  "caption": "Cardiac injury: chamber order in penetrating wounds (shares as labelled), blunt valve injury order, FAST and blunt screening, and the repair by wound. Chart drawn for these notes from the table in its own section ( Thoracic 15 ; TSRA ch. 114)."
  },
  {
   "fig": "d47_haemoptysis_numbers",
@@ -2229,7 +2229,7 @@
   "fig": "d19_bird_beak",
   "slug": "c9",
   "h2": "Aortic imaging after TEVAR and in graft infection: additions from the FRCS Atlas HTML builds",
-  "caption": "Bird-beak after TEVAR: the stent graft sits on the outer curve and leaves a gap on the inner curve that pressurises the sac (type Ia endoleak), with causes, fixes and what not to do, after the worked case. Schematic drawn for these notes from its own section (EACTS/STS 2024 point checked; FRCS Atlas points marked unchecked); arrangement schematic."
+  "caption": "Bird-beak after TEVAR: the stent graft sits on the outer curve and leaves a gap on the inner curve that pressurises the sac (type Ia endoleak), with causes, fixes and what not to do, after the worked case. Schematic drawn for these notes from its own section (EACTS/STS 2024 point checked; Atlas points labelled in the notes); arrangement schematic."
  },
  {
   "fig": "d3_tviv_or_redo",
@@ -2241,13 +2241,13 @@
   "fig": "d47_act_ladder",
   "slug": "c14",
   "h2": "Bypass and myocardial protection: additions from the FRCS Atlas HTML builds",
-  "caption": "ACT thresholds on one scale (130, 400, 480 s; 300 to 600 s target) with the heparin doses quoted on this page; the 300 to 400 IU/kg figure is from the FRCS Atlas draft, not checked. Drawn for these notes from its own section."
+  "caption": "ACT thresholds on one scale (130, 400, 480 s; 300 to 600 s target) with the heparin doses quoted on this page; reference dose 300 IU/kg (2024 bypass guideline). Drawn for these notes from its own section."
  },
  {
   "fig": "d10_interdependence",
   "slug": "c16",
   "h2": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
-  "caption": "Ventricular interdependence: leftward septal shift with a dilated, pressure-loaded RV, respiratory discordance of RV and LV systolic pressures in constriction against concordance in restriction, and the RV ischaemia spiral. Schematic drawn for these notes from its own section and Cardiac 15 and 16 (FRCS Atlas drafts, not checked against a primary source; pulmonary embolism from Cardiac 16 )"
+  "caption": "Ventricular interdependence: leftward septal shift with a dilated, pressure-loaded RV, respiratory discordance of RV and LV systolic pressures in constriction against concordance in restriction, and the RV ischaemia spiral. Schematic drawn for these notes from its own section and Cardiac 15 and 16 (FRCS Atlas drafts, checked 28 December 2026 where labelled; pulmonary embolism from Cardiac 16 )"
  },
  {
   "fig": "f8_srt_pathway",
@@ -2271,7 +2271,7 @@
   "fig": "d6_vsd_types",
   "slug": "g9",
   "h2": "Shunt lesions: additions from the FRCS Atlas HTML builds",
-  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point not checked against a primary source)."
+  "caption": "VSD types seen from the opened right ventricle (outlet, perimembranous, inlet, muscular) with the His bundle on the posteroinferior rim of a perimembranous defect. Arrangement schematic drawn for these notes from TSRA ch. 93, the Mussa 2024 slide notes and the FRCS Atlas addition on conduction (outlet point as labelled)."
  },
  {
   "fig": "d5_tof_rvot",

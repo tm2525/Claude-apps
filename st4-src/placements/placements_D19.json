@@ -51,7 +51,7 @@
   "fig": "d19_fbevar",
   "slug": "c6",
   "anchor": "1,109 selected patients, elective repair of asymptomatic intact TAAA",
-  "caption": "Fenestrated and branched repair of intact TAAA (Oderich 2024): early mortality and major adverse events, and 5-year rupture, secondary intervention and all-cause mortality. Chart drawn for these notes from the FB-EVAR table in this section; FRCS Atlas figures, not checked against the paper."
+  "caption": "Fenestrated and branched repair of intact TAAA (Oderich 2024): early mortality and major adverse events, and 5-year rupture, secondary intervention and all-cause mortality. Chart drawn for these notes from the FB-EVAR table in this section; Oderich checked against the abstract; the 2026 cohort was not found."
  },
  {
   "fig": "d19_bav_types",
@@ -81,13 +81,13 @@
   "fig": "d19_btai_open",
   "slug": "c6",
   "anchor": "proximal control between the left carotid and left subclavian arteries",
-  "caption": "Open repair of blunt isthmus injury: clamps, interposition graft and left heart bypass from the left atrium or inferior pulmonary vein to the distal aorta or femoral artery, when open repair is chosen, and paraplegia with clamp-and-sew against distal perfusion. Schematic drawn for these notes from this section (and TSRA ch. 115 for left atrial to femoral or distal aortic bypass); arrangement schematic. The AAST paraplegia figures are as recalled in the notes, not checked."
+  "caption": "Open repair of blunt isthmus injury: clamps, interposition graft and left heart bypass from the left atrium or inferior pulmonary vein to the distal aorta or femoral artery, when open repair is chosen, and paraplegia with clamp-and-sew against distal perfusion. Schematic drawn for these notes from this section (and TSRA ch. 115 for left atrial to femoral or distal aortic bypass); arrangement schematic. The 16% and 5% paraplegia figures are not in the AAST abstract."
  },
  {
   "fig": "d19_bird_beak",
   "slug": "c6",
   "anchor": "Bird-beak: the endograft does not sit flat along the inner curve",
-  "caption": "Bird-beak after TEVAR: the stent graft sits on the outer curve and leaves a gap on the inner curve that pressurises the sac (type Ia endoleak), with causes, fixes and what not to do, after the worked case. Schematic drawn for these notes from this section (EACTS/STS 2024 point checked; FRCS Atlas points marked unchecked); arrangement schematic."
+  "caption": "Bird-beak after TEVAR: the stent graft sits on the outer curve and leaves a gap on the inner curve that pressurises the sac (type Ia endoleak), with causes, fixes and what not to do, after the worked case. Schematic drawn for these notes from this section (EACTS/STS 2024 point checked; Atlas points labelled in the notes); arrangement schematic."
  },
  {
   "md": "### Ascending against descending aorta at a glance\n\n| Feature | Root and ascending aorta | Descending aorta |\n|---|---|---|\n| Smooth muscle origin | Neural crest (root: secondary heart field) | Mesoderm |\n| Elastin | Richest proximally; content falls from proximal to distal | Less |\n| Aneurysm wall | Smooth, non-calcified, not atherosclerotic, free of clot | Irregular, calcified, atherosclerotic, full of clot |\n| Rupture | Generally not without prior dissection | Often ruptures through atherosclerosis without dissecting; predictable, usually above 60 mm |\n| Dissection | Ascending dissections rupture almost uniformly | Occurs as a \"scatter plot\" against diameter, even below 40 mm; under anti-impulse therapy ruptures infrequently (<10%) |\n| Asymptomatic repair (EACTS/STS 2024) | ≥55 mm (I, B), lower by phenotype, risk factors or HTAD | ≥55 mm (I, C); <55 mm with high-risk features (IIa, C) |\n\nSource: summarised from the EACTS/STS 2024 sections in this tab (part 1, \"Why the descending aorta has its own rules\"; Recommendation Tables 12 and 18; development and mechanisms).",

@@ -476,7 +476,7 @@ This tab already holds the BTS 2023 guideline in detail, so most of the Atlas pl
 ### Pneumothorax
 | Point | Detail | Provenance |
 |---|---|---|
-| Catamenial pneumothorax: operation | Inspect the central tendon of the right hemidiaphragm for fenestrations and endometrial deposits; resect or plicate the affected diaphragm, reinforce with mesh, add pleurectomy, and give postoperative hormonal suppression (GnRH analogue) | Diaphragm inspection and repair checked (TSRA ch. 23; BTS 2023 PDF p. 12: hormonal treatment or VATS); mesh and GnRH analogue specifics are FRCS Atlas draft, not checked |
+| Catamenial pneumothorax: operation | Inspect the central tendon of the right hemidiaphragm for fenestrations and endometrial deposits; resect or plicate the affected diaphragm, reinforce with mesh, add pleurectomy, and give postoperative hormonal suppression (GnRH analogue) | Diaphragm inspection and repair checked (TSRA ch. 23; BTS 2023 PDF p. 12: hormonal treatment or VATS); Checked in part 28 December 2026: a 2016 paper describes excision with direct suture, or plication, of the diaphragm, questions routine GnRH analogue for 6 to 12 months, and quotes recurrence of 20 to 40% after surgery, mostly in patients not on hormones (Subotic, J Cardiothorac Surg 2016;11:66, web extract). Mesh: not found |
 
 ### Pleural infection
 | Point | Detail | Provenance |
@@ -484,7 +484,7 @@ This tab already holds the BTS 2023 guideline in detail, so most of the Atlas pl
 | Blood culture bottles | The draft says inoculating blood culture bottles raises microbiological yield by about 20% | BTS 2023 (PDF p. 23) confirms improved yield but gives no percentage; the figure is checked 28 December 2026: yield rose by 20.8 percentage points, 37.7% to 58.5% (Menzies, Thorax 2011;66:658, abstract) |
 | Bleeding with tPA/DNase | The draft gives a bleeding risk of about 4 to 5% | BTS 2023 (PDF p. 22) asks for consent because of bleeding risk but gives no figure; checked 28 December 2026: 4.1% (76 of 1,833); 9.6% if anticoagulation continued against 2.6% if held (Akulian, Chest 2022;162, abstract). So hold anticoagulation first |
 | Chronic empyema in an unfit patient | Open-window thoracostomy (Eloesser flap) gives permanent drainage | Checked 28 December 2026: Eloesser flap in an unfit septic patient (TSRA Clinical Scenarios ch. 9, Thoracic 11); open window thoracostomy (Thoracic 17) (BTS 2023 lists non-intubated rib resection, already in this tab) |
-| Viva trap | Do not apply the BTS parapneumonic pH algorithm to blood or chyle in the pleural space | FRCS Atlas draft (Thoracic-and-Congenital); not checked |
+| Viva trap | Do not apply the BTS parapneumonic pH algorithm to blood or chyle in the pleural space | Teaching point, not a sourced fact (reviewed 28 December 2026). The BTS 2023 pH and LDH thresholds in this tab are written for suspected pleural infection |
 
 ### Malignant effusion
 | Point | Detail | Provenance |

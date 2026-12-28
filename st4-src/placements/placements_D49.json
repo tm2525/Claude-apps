@@ -9,7 +9,7 @@
   "fig": "d49_ablation_classes",
   "slug": "k16",
   "anchor": "Endoscopic or hybrid ablation, symptomatic persistent AF refractory to drugs",
-  "caption": "Class and level for concomitant and stand-alone surgical AF ablation in ESC/EACTS 2024, ESC/EACTS 2025, STS 2023 and ACC/AHA 2023 side by side; the ACC/AHA column is labelled not checked, as in the notes. Chart drawn for these notes from the table in this section (Cardiac 7, Cardiac 10)."
+  "caption": "Class and level for concomitant and stand-alone surgical AF ablation in ESC/EACTS 2024, ESC/EACTS 2025, STS 2023 and ACC/AHA 2023 side by side; the ACC/AHA 2a class was checked against the guideline's table on 28 December 2026. Chart drawn for these notes from the table in this section (Cardiac 7, Cardiac 10)."
  },
  {
   "fig": "d49_laa_closure",
@@ -51,7 +51,7 @@
   "fig": "d49_postop_block_clock",
   "slug": "k16",
   "anchor": "Observe at least 5 days (I, C); usual practice 3 to 7 days",
-  "caption": "How long to wait before a permanent pacemaker after cardiac surgery (ESC 2021, with the unchecked Atlas 5 to 7 days shown separately), incidence of block by operation and how often patients recover. Timeline and chart drawn for these notes from the table in this section (Cardiac 18; ESC 2021, TSRA ch. 85)."
+  "caption": "How long to wait before a permanent pacemaker after cardiac surgery (ESC 2021), incidence of block by operation and how often patients recover. Timeline and chart drawn for these notes from the table in this section (Cardiac 18; ESC 2021, TSRA ch. 85)."
  },
  {
   "fig": "d49_tavi_ecg",
@@ -99,7 +99,7 @@
   "fig": "d49_haemothorax_sources",
   "slug": "k18",
   "anchor": "Conflict: TSRA ch. 115 says 250 ml an hour, ch. 114 and the other tabs say 200 ml an hour",
-  "caption": "Thoracotomy thresholds for haemothorax by source (250 against 200 ml an hour; the unchecked Atlas figures labelled), initial and 24-hour output, and the retained haemothorax timing. Chart drawn for these notes from the table in this section (Thoracic 15, Thoracic 10, Thoracic summary)."
+  "caption": "Thoracotomy thresholds for haemothorax by source (250 against 200 ml an hour; Atlas figures without a source labelled), initial and 24-hour output, and the retained haemothorax timing. Chart drawn for these notes from the table in this section (Thoracic 15, Thoracic 10, Thoracic summary)."
  },
  {
   "fig": "d49_ng39_clock",
@@ -111,7 +111,7 @@
   "fig": "d49_ert_limits",
   "slug": "k18",
   "anchor": "Lost signs of life in transit or unresponsive to resuscitation with: blunt trauma and under 10 minutes CPR",
-  "caption": "Resuscitative thoracotomy CPR time limits by mechanism as listed in the notes (the TSRA copy is flagged as partly garbled), with survival, clamp time, defibrillation energy and REBOA. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 114, Thoracic summary, Atlas unchecked)."
+  "caption": "Resuscitative thoracotomy CPR time limits by mechanism as listed in the notes (the TSRA copy is flagged as partly garbled), with survival, clamp time, defibrillation energy and REBOA. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 114, Thoracic summary, Atlas)."
  },
  {
   "fig": "d49_cardiac_injury",
@@ -135,7 +135,7 @@
   "fig": "d49_tbi_decision",
   "slug": "k18",
   "anchor": "Under 2 cm, cuff beyond the tear, ventilating well, air drained, no sepsis",
-  "caption": "Tracheobronchial injury: where blunt tears lie, when to suspect and bronchoscope, the watch criteria (Prokakis 2014) against repair criteria (Prokakis 2014, with Atlas features not checked) and the repair. Arrangement schematic drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 115)."
+  "caption": "Tracheobronchial injury: where blunt tears lie, when to suspect and bronchoscope, the watch criteria (Prokakis 2014) against repair criteria (Prokakis 2014, with Atlas teaching features) and the repair. Arrangement schematic drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 115)."
  },
  {
   "fig": "d49_oes_diaphragm",

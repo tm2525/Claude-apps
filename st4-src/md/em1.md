@@ -116,7 +116,7 @@ Sources: ICS/FICM "Guidance for: Tracheostomy care", August 2020 (full text read
 
 **First minutes:** cuff, finger, tube, theatre (Thoracic 12; TSRA ch. 40):
 1. Overinflate the tracheostomy cuff.
-2. If that fails: finger through the stoma, press the artery forward against the sternum (Utley manoeuvre: Atlas name).
+2. If that fails: finger through the stoma, press the artery forward against the sternum (Utley manoeuvre; name also in StatPearls).
 3. Intubate from above (oral), or a smaller tube through the stoma.
 4. Theatre, with bypass on standby (Cardiac 13; TSRA Primer).
 
@@ -125,7 +125,7 @@ Sources: ICS/FICM "Guidance for: Tracheostomy care", August 2020 (full text read
 | Point | Detail | Source |
 |---|---|---|
 | Graft | Vein graft only if EEG changes on clamping | (Thoracic 9; Tapias and Mathisen 2018) |
-| Infected field | No synthetic graft | (Atlas draft, unchecked) |
+| Infected field | No synthetic graft | (Checked 28 December 2026: grafts are not standard because of infection, StatPearls, how-to section below) |
 | Frequency after tracheal resection | 2 of 901 (0.2%) | (Thoracic 9; MGH series) |
 | Mechanism | Low tracheostomy; tube tip or high-pressure cuff erodes the artery | (Thoracic 12; TSRA ch. 40) |
 | Prevention at tracheal resection | Do not dissect behind the artery; interpose tissue | (Thoracic 9; Tapias and Mathisen 2018) |
@@ -170,7 +170,7 @@ Sources: TSRA ch. 40 (on disk, full text); StatPearls "Tracheoinnominate fistula
 **Then:**
 - Bronchial artery embolisation without delay: the most effective first treatment, even when no source is seen (Thoracic 17; TSRA ch. 22). Stops bleeding at once in 70 to 99%; 10 to 57% recur (Panda 2017).
 - Planned resection, usually lobectomy, after control, because re-bleeding is common (Thoracic 17; TSRA ch. 22).
-- Operate during bleeding only for trauma, pulmonary artery rupture or tracheo-innominate fistula (Thoracic 17; TSRA ch. 22). Atlas adds bleeding that fails or recurs after embolisation, and a Rasmussen aneurysm (unchecked).
+- Operate during bleeding only for trauma, pulmonary artery rupture or tracheo-innominate fistula (Thoracic 17; TSRA ch. 22). Also when embolisation fails, or for pulmonary artery bleeding from a destructive process (CIRSE 2022, Thoracic 17; checked in part 28 December 2026: the term Rasmussen aneurysm not found).
 
 | Number | Value | Source |
 |---|---|---|
@@ -258,7 +258,7 @@ Source: Association of Anaesthetists Quick Reference Handbook card 3-7 "Patient 
 
 **Recognise:** the airway is divided and the oral tube no longer ventilates the distal lung; or the cross-field tube is displaced, or hypoxia develops on one lung (Thoracic 2; Thoracic 12, ST4 course slide 150).
 
-**First minutes: cross-field ventilation** (Thoracic 2, steps marked from memory; Thoracic 12, ST4 course slide 150):
+**First minutes: cross-field ventilation** (Thoracic 2; Thoracic 12, ST4 course slide 150. Checked in part 28 December 2026: tube withdrawal, sterile distal tube and advancing the oral tube agree with slide 150; traction sutures with TSRA Clinical Scenarios ch. 29 and Tapias and Lanuti 2018; clamping the pulmonary artery with Thoracic 7. Tying a suture to the oral tube: not found):
 1. Before dividing the airway: sterile armoured tube, connector and circuit on the table, passed off to the anaesthetist.
 2. Traction sutures in the distal bronchus, then divide. The anaesthetist withdraws the oral tube into the proximal trachea (some tie a suture to its tip to draw it back later).
 3. Intubate the distal airway (left main bronchus in a carinal resection) across the field and ventilate.
@@ -277,7 +277,7 @@ Source: Association of Anaesthetists Quick Reference Handbook card 3-7 "Patient 
 
 **Pitfalls and viva points:**
 - Hazards taught: tube crowds the field; surgeon and anaesthetist must work in step; mucosal trauma and disruption of the reconstruction; ventilation stops for short periods (Thoracic 12; ST4 course slide 150).
-- Conflict: the course allows a standard or double-lumen tube at the start; Thoracic 2 (from memory) prefers a long single-lumen tube. Both agree on the sequence (Thoracic 12).
+- Conflict: the course allows a standard or double-lumen tube at the start; Thoracic 2 prefers a long single-lumen tube (checked 28 December 2026: Tapias and Lanuti 2018 use a flexible extra-long single-lumen tube, web extract). Both agree on the sequence (Thoracic 12).
 - Trauma: a lower tracheal transection is ventilated the same way, with a sterile tube placed into the distal airway through a right anterolateral or clamshell thoracotomy (Thoracic 15; TSRA ch. 115).
 - Aim to extubate in theatre: positive pressure stresses the suture line (Thoracic 9; Tapias and Mathisen 2018).
 
@@ -342,7 +342,7 @@ Source: Association of Anaesthetists Quick Reference Handbook card 3-7 "Patient 
 
 ## Acute stridor and the obstructed airway
 
-**Recognise:** noisy breathing, tachypnoea, accessory muscle use; often mislabelled adult-onset asthma. Voice change or stridor points to glottic or subglottic disease; hoarseness with a tumour suggests nerve or nodal involvement (Thoracic 12; TSRA ch. 40). Symptoms appear when the lumen reaches about 5 mm (Thoracic 12; TSRA ch. 40); Atlas draft: stridor at rest under 5 to 6 mm, roughly over 70% obstruction (unchecked).
+**Recognise:** noisy breathing, tachypnoea, accessory muscle use; often mislabelled adult-onset asthma. Voice change or stridor points to glottic or subglottic disease; hoarseness with a tumour suggests nerve or nodal involvement (Thoracic 12; TSRA ch. 40). Symptoms appear when the lumen reaches about 5 mm (Thoracic 12; TSRA ch. 40); at rest, usually under 30% of normal diameter (TSRA Clinical Scenarios ch. 28; checked 28 December 2026). The Atlas range of 5 to 6 mm was not found.
 
 Settings to think of (k20 "Stridor"; Thoracic 12, 15, 18): post-intubation or tracheostomy stenosis (A-shaped stomal, O-shaped cuff), tracheal tumour, after tracheal resection, tracheobronchial injury, oesophageal stent, aortic aneurysm, retrosternal goitre, anterior mediastinal mass.
 
@@ -452,7 +452,7 @@ Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021
 
 ## Tracheobronchial injury: blunt and penetrating
 
-**Recognise:** a lung that will not re-expand after a drain, a large continuous air leak, stridor, extensive surgical or mediastinal air; inability to oxygenate and ventilate after intubation is the first sign of a major injury (Thoracic 15; TSRA ch. 115). Blunt tears lie above the thoracic inlet or within 2 cm of the carina (TSRA ch. 115); over 80% within 2.5 cm, right main bronchus more often, "fallen lung" sign (Atlas, unchecked). Penetrating injury can be anywhere (TSRA ch. 115).
+**Recognise:** a lung that will not re-expand after a drain, a large continuous air leak, stridor, extensive surgical or mediastinal air; inability to oxygenate and ventilate after intubation is the first sign of a major injury (Thoracic 15; TSRA ch. 115). Blunt tears lie above the thoracic inlet or within 2 cm of the carina (TSRA ch. 115); 75 to 80% within 2.5 cm (corrected 28 December 2026 from the Atlas "over 80%"; Prokakis 2014, k18), right main bronchus more often (Kiser 2001), "fallen lung" sign (Prokakis 2014; both checked in Thoracic 15). Penetrating injury can be anywhere (TSRA ch. 115).
 
 **First minutes** (Thoracic 15; TSRA ch. 115):
 1. Treat tension physiology without waiting for CT (Thoracic 7). Agree the airway plan (oxygenation, lung isolation, bronchoscopy, surgical rescue) with senior anaesthetic and thoracic staff (Thoracic 7).
@@ -470,7 +470,7 @@ Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021
 | Distal left main bronchus | Left thoracotomy | (Thoracic 15; Atlas) |
 
 - Repair: debride; mobilise only in front of the trachea or between trachea and oesophagus to keep the lateral blood supply; interrupted absorbable sutures without tension; vascularised flap (intercostal muscle, pericardium, pericardial fat, pleura, azygos stump); nasogastric tube to protect the oesophagus; bronchoscopy at 1 week (Thoracic 15; TSRA ch. 115).
-- Non-operative: tear under 2 cm, cuff beyond it, ventilating well, air drained, no sepsis (Prokakis 2014). Repair: loss of airway, inadequate ventilation, sepsis or late presentation (Prokakis 2014); Atlas adds, not checked, over one third of the circumference, full-thickness cartilaginous rupture, unexpanded lung, oesophageal injury.
+- Non-operative: tear under 2 cm, cuff beyond it, ventilating well, air drained, no sepsis (Prokakis 2014). Repair: loss of airway, inadequate ventilation, sepsis or late presentation (Prokakis 2014); Atlas adds (28 December 2026: the one-third threshold was not found) over one third of the circumference, full-thickness cartilaginous rupture, unexpanded lung, oesophageal injury.
 
 **Pitfalls and viva points:**
 - Look for the oesophageal injury: contrast swallow then CT (Thoracic 15; TSRA ch. 115).
@@ -506,7 +506,7 @@ Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021
 **Pitfalls and viva points:**
 - Risk factors: repeated forced attempts, stylet or introducer beyond the tube tip, inexperience, age, female sex, COPD, weak membranous wall (Cardillo 2022).
 - Series of 62: 55 conservative, 7 operated, no deaths in hospital or at 30 days (Cardillo 2022).
-- Conflict: older practice used length (conservative under 3 cm in Cardillo's review of earlier work; under 2 cm in the Atlas draft, unchecked); Cardillo 2022 uses depth.
+- Conflict: older practice used length (conservative under 3 cm in Cardillo's review of earlier work; under 2 cm in Prokakis 2014 and the Atlas draft, checked 28 December 2026 in Thoracic 15); Cardillo 2022 uses depth.
 
 !fig em1_tear | Post-intubation tracheal laceration: the Cardillo levels and the treatment each calls for. Drawn for these notes from Cardillo et al., Front Surg 2022
 
@@ -516,7 +516,7 @@ Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021
 
 **First minutes:** two versions of the drill; they agree on the first two steps.
 
-| Step | Ashok and Francis 2018 (BJA Education) | Atlas model answer (Thoracic 7; unchecked) |
+| Step | Ashok and Francis 2018 (BJA Education) | Atlas model answer (Thoracic 7; teaching) |
 |---|---|---|
 | 1 | FiO2 1.0 (not after bleomycin) | FiO2 1.0 |
 | 2 | Recheck the position of the tube or blocker | Fibreoptic check of tube or blocker; suction secretions |
@@ -532,7 +532,7 @@ Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021
 
 **Pitfalls and viva points:**
 - Position with a fibreoptic bronchoscope to avoid lobar obstruction (Thoracic 7; ERAS/ESTS 2019). A left tube's bronchial cuff should not herniate over the carina; a right tube's side opening must face the right upper lobe bronchus; depth guide 12 + height/10 cm at the teeth (Ashok and Francis 2018).
-- Shunt: hypoxic vasoconstriction diverts about 40 to 50% of the collapsed lung's flow (Atlas draft, unchecked). Modern volatiles at 1 MAC or less do not differ meaningfully from intravenous anaesthesia (Thoracic 7; ERAS/ESTS 2019).
+- Shunt: hypoxic vasoconstriction diverts about 40 to 50% of the collapsed lung's flow (searched 28 December 2026 in these notes only, no source found: do not quote the share). Modern volatiles at 1 MAC or less do not differ meaningfully from intravenous anaesthesia (Thoracic 7; ERAS/ESTS 2019).
 - High pressures or volumes can cause tension pneumothorax in the dependent lung, especially in emphysema; peak pressure not more than 35 cmH2O (Ashok and Francis 2018).
 - Double-lumen tube: more stable, more airway injury; blocker for the difficult airway (Thoracic 7; ERAS/ESTS 2019).
 - Named malposition patterns (too deep, too shallow, wrong side) with their signs: no source read.
@@ -704,16 +704,16 @@ Prevention: the cuff leak test (Thoracic 12; ATS/CHEST 2017):
 - Oxygen limit for airway energy: under 30% (TSRA ch. 3, Nd:YAG) against under 40% (de Lima 2018) against under 50% at tracheostomy (TSRA Primer).
 - Fresh tracheostomy tract: under 14 days (TSRA Primer) against under 10 days for percutaneous stomas (LITFL).
 - Blunt airway tear: within 2 cm of the carina (TSRA ch. 115) against 2.5 cm (Thoracic summary; Atlas).
-- Tracheal tear after intubation: depth-based (Cardillo 2022) against length-based thresholds (under 3 cm in older practice; under 2 cm in the Atlas draft).
+- Tracheal tear after intubation: depth-based (Cardillo 2022) against length-based thresholds (under 3 cm in older practice; under 2 cm in Prokakis 2014 and the Atlas draft).
 - Haemoptysis definition: about 150 mL in 24 hours or over 100 mL an hour (TSRA ch. 22) against 100 to 600 mL in 24 hours (Atlas draft).
 - Mediastinoscopy bleeding: right thoracotomy for the azygos (TSRA Primer) against sternotomy as the usual approach (Park 2003; TSRA ch. 42).
-- Double-lumen tube at the start of a carinal resection: allowed (ST4 course) against long single-lumen tube preferred (Thoracic 2, from memory).
+- Double-lumen tube at the start of a carinal resection: allowed (ST4 course) against long single-lumen tube preferred (Thoracic 2; Tapias and Lanuti 2018, checked 28 December 2026).
 - One-lung hypoxia drill: order of PEEP, CPAP and recruitment differs between BJA Education 2018 and the Atlas model answer.
 
 **Not found or not opened:**
 - DAS 2025 full text and algorithm PDFs (abstract, editorial abstract, NYSORA summary and one local adaptation only); attempt limits and eFONA kit are from the local adaptation.
 - NTSP primary paper (McGrath 2012); the red-algorithm steps in the notes are less detailed than the green.
-- Tracheo-innominate fistula: mortality and timing from a primary source (timing is Atlas, unchecked).
+- Tracheo-innominate fistula: mortality and timing from a primary source (reviewed 28 December 2026: secondary sources only. Timing, peak 2 to 4 weeks, TSRA Clinical Scenarios ch. 28; perioperative mortality over 50%, StatPearls).
 - Lung isolation technique for a stump fistula in a ventilated patient; tube position for a post-intubation tear when ventilation is unavoidable.
 - Heliox mix and dose; treatment doses for established post-extubation stridor.
 - Choking (complete obstruction) algorithm and any guideline on adult foreign body aspiration.

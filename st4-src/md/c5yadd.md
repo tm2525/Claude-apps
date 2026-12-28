@@ -1721,7 +1721,7 @@ Added 18 December 2026. Tests who needs carotid screening before CABG, how to se
 
 **Where the notes differ.**
 - Screening: ESC 2024 (Cardiac 10, "ESC 2024 peripheral arterial guidelines: polyvascular disease and PAD in cardiac surgical patients", and Cardiac 5, "Carotid and subclavian disease ... 2024 ESC PAAD guidelines") recommends duplex before CABG with TIA or stroke in the past 6 months (IIa B) and allows it otherwise (IIb C); the chapter quotes the 2011 American and European advice.
-- Benefit: ESC 2024 in the notes says adding CEA to CABG is unlikely to reduce stroke; the notes' Atlas-derived line on CABACS (Cardiac 5, marked not checked against a primary source) agrees. The chapter treats combined or staged CEA as standard for the groups above.
+- Benefit: ESC 2024 in the notes says adding CEA to CABG is unlikely to reduce stroke; the notes' Atlas-derived line on CABACS (Cardiac 5, checked 28 December 2026 against the CABACS abstracts) agrees. The chapter treats combined or staged CEA as standard for the groups above.
 - Thresholds: the chapter quotes symptomatic stenosis over 80% (IIa C) in one place and at least 50% on duplex in its pearls; the notes' TSRA Review section (Cardiac 5, "Combined carotid and coronary artery surgery (TSRA)") uses 50% or more in men and 70% or more in women for symptomatic disease, and bilateral 50% or unilateral 50% with contralateral occlusion for asymptomatic disease.
 - Pressure on bypass: the chapter says MAP over 70 mmHg; the notes record the 2024 EACTS bypass guideline as 50 to 80 mmHg (I A) without vasopressors to exceed 80 (Cardiac 5, FRCS Atlas section).
 

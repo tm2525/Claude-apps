@@ -988,7 +988,7 @@ Added 23 December 2026 from Aydın Y, Ulaş AB, Dostbil A. Current management of
 
 **Viva line.** "A smooth round lesion in a patient from a sheep-farming area: I would ask about hydatid before anyone puts a needle in it."
 
-- (Caution about needling: general teaching, from memory; the review does not discuss biopsy.)
+- (Checked in part 28 December 2026: the same review advises against percutaneous aspiration and injection for lung cysts. Diagnostic biopsy: not found.)
 
 Source: Aydın Y, Ulaş AB, Dostbil A. Current management of pulmonary hydatid cyst. Eurasian J Med 2025;57(1):e24761. doi:10.5152/eurasianjmed.2025.24761
 

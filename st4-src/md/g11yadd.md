@@ -283,7 +283,7 @@ Added 18 December 2026. Tests work-up of MAPCAs, the four strategies, and the fl
 - Early single-stage repair limits RVH and spells.
 
 **Where the notes differ.**
-- VSD closure threshold: chapter gives mean PA 25 mmHg or less on the flow study and an index over 200 mm²/m²; g11, "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)", gives under 25 mmHg; the notes' FRCS Atlas line gives an RV/LV pressure ratio below 0.7 (marked unchecked). Both stated.
+- VSD closure threshold: chapter gives mean PA 25 mmHg or less on the flow study and an index over 200 mm²/m²; g11, "Pulmonary atresia with VSD and MAPCAs (TSRA ch. 99)", gives under 25 mmHg; the notes' FRCS Atlas line gives an RV/LV pressure ratio below 0.7 (teaching only). Quote the chapter: 25 mmHg or less.
 - Timing: g11 gives 3 to 6 months after stabilisation; chapter says early single-stage. Consistent.
 - Strategy-by-anatomy table consistent with g11.
 

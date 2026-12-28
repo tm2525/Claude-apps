@@ -57,7 +57,7 @@
   "fig": "d45_clad_prevalence",
   "slug": "k9",
   "anchor": "Chronic rejection 22% at 2 years, 50% at 5, 77% at 10",
-  "caption": "Chronic lung allograft dysfunction over time (22%, 50%, 77%) and the BOS against restrictive phenotype split. Chart drawn for these notes from the table in this section (Thoracic 14; Kotecha 2020; ISHLT registry 2019; FRCS Atlas draft for the phenotype split, not checked)."
+  "caption": "Chronic lung allograft dysfunction over time (22%, 50%, 77%) and the BOS against restrictive phenotype split. Chart drawn for these notes from the table in this section (Thoracic 14; Kotecha 2020; ISHLT registry 2019; FRCS Atlas draft for the phenotype split; labels in the notes)."
  },
  {
   "fig": "d45_heart_lung_survival",
@@ -69,7 +69,7 @@
   "fig": "d45_lvad_profile_class",
   "slug": "k9",
   "anchor": "Survival benefit from LVAD",
-  "caption": "INTERMACS profile against the class of recommendation for durable LVAD (1 to 3 I A; 4 IIb B; 5 to 7 insufficient evidence), the \"I NEED HELP\" triggers and the contraindications. Schematic drawn for these notes from the table in this section (Cardiac 15; ISHLT 2023; profile 3 to 7 descriptions FRCS Atlas draft, not checked)."
+  "caption": "INTERMACS profile against the class of recommendation for durable LVAD (1 to 3 I A; 4 IIb B; 5 to 7 insufficient evidence), the \"I NEED HELP\" triggers and the contraindications. Schematic drawn for these notes from the table in this section (Cardiac 15; ISHLT 2023; profile 3 to 7 descriptions FRCS Atlas draft; labels in the notes)."
  },
  {
   "fig": "d45_papi",
@@ -135,7 +135,7 @@
   "fig": "d45_qpqs_sampling",
   "slug": "k10",
   "anchor": "(SaO2 − mixed venous) / (pulmonary venous − PA sat)",
-  "caption": "The four saturations in the Qp:Qs formula and where each is sampled, shunt size bands, and indexed PVR bands for operability (the memory figures labelled as unchecked, beside the TSRA figures). Arrangement schematic drawn for these notes from the table in this section (Congenital 5; Congenital 8; Congenital 3)."
+  "caption": "The four saturations in the Qp:Qs formula and where each is sampled, shunt size bands, and indexed PVR bands for operability (Rosenzweig 2019 beside the TSRA figures). Arrangement schematic drawn for these notes from the table in this section (Congenital 5; Congenital 8; Congenital 3)."
  },
  {
   "fig": "d45_closure_timing",
@@ -165,13 +165,13 @@
   "fig": "d45_pge1_ladder",
   "slug": "k10",
   "anchor": "Increase by 0.05 microgram/kg/min every 5 to 10 min up to 0.4",
-  "caption": "Prostaglandin E1 dose ladder: start, escalation and maintenance, preparation with a worked example, and targets. Schematic drawn for these notes from the table in this section (Congenital 13; Aggarwal 2011; Congenital 5 for the shunt line, BT size from memory as labelled); not to scale."
+  "caption": "Prostaglandin E1 dose ladder: start, escalation and maintenance, preparation with a worked example, and targets. Schematic drawn for these notes from the table in this section (Congenital 13; Aggarwal 2011; Congenital 5 for the shunt line, BT size: John 2020); not to scale."
  },
  {
   "fig": "d45_zscore_line",
   "slug": "k10",
   "anchor": "Z over 2 (diameter over 2 SD above predicted)",
-  "caption": "Z-score cut-offs on one line, from the tricuspid valve in PA-IVS and the transverse arch to aortic dilatation, HTAD referral and Turner thresholds. Chart drawn for these notes from the table in this section (Congenital 10; Congenital 11; Cardiac 6; arch figure from the FRCS Atlas draft, not checked)."
+  "caption": "Z-score cut-offs on one line, from the tricuspid valve in PA-IVS and the transverse arch to aortic dilatation, HTAD referral and Turner thresholds. Chart drawn for these notes from the table in this section (Congenital 10; Congenital 11; Cardiac 6; arch figure: one of several definitions)."
  },
  {
   "fig": "d45_prais2_or",

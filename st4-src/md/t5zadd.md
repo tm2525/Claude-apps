@@ -456,20 +456,20 @@ This tab already holds TSRA ch. 42 and 43, the ESMO 2015 thymic guideline in ful
 ### Myasthenia gravis
 | Point | Detail | Provenance |
 |---|---|---|
-| Antibody frequencies | Anti-AChR in about 85%; anti-MuSK in about 5 to 8% (test MuSK if AChR negative) | FRCS Atlas draft; not checked |
-| Overlap from the myasthenia side | 10 to 15% of patients with myasthenia have a thymoma (30 to 50% of thymoma patients have myasthenia, already in this tab) | FRCS Atlas draft; not checked |
-| Postoperative respiratory failure | FVC under 15 mL/kg is the trigger for early intubation; hold pyridostigmine once ventilated; treat myasthenic crisis with IVIG or plasmapheresis | FVC threshold FRCS Atlas draft, not checked (course gives preoperative vital capacity under about 2 to 2.9 L as a risk factor) |
+| Antibody frequencies | Anti-AChR in about 85%; anti-MuSK in about 5 to 8% (test MuSK if AChR negative) | Checked in part 28 December 2026: AChR antibodies are the commonest (Wendell and Levine, Neurohospitalist 2011, web extract) and MuSK is found mainly in AChR-negative disease (ST4 course slide 138, this tab). The percentages 85% and 5 to 8%: not found |
+| Overlap from the myasthenia side | 10 to 15% of patients with myasthenia have a thymoma (30 to 50% of thymoma patients have myasthenia, already in this tab) | Checked 28 December 2026: 10 to 15% (TSRA Clinical Scenarios ch. 30, this tab); 15% overall, and 32% of patients in crisis (Wendell and Levine 2011, web extract) |
+| Postoperative respiratory failure | Vital capacity under 1 L, or under 20 to 25 mL/kg, or an inspiratory force weaker than -20 cmH2O marks crisis: call for help and plan intubation, do not wait for 15 mL/kg; hold pyridostigmine once ventilated; treat myasthenic crisis with IVIG or plasmapheresis | **Corrected 28 December 2026**: those are the usual crisis thresholds, and any need for ventilation is crisis whatever the numbers. In that review 15 mL/kg is the level above which weaning starts, not a trigger to intubate. Stopping pyridostigmine in crisis, and IVIG or plasma exchange, are supported (Wendell and Levine 2011, web extract) (course gives preoperative vital capacity under about 2 to 2.9 L as a risk factor) |
 
 ### Thymectomy technique
 | Point | Detail | Provenance |
 |---|---|---|
 | Size for minimally invasive resection | VATS or RATS for encapsulated thymomas up to about 4 to 5 cm without vascular invasion; sternotomy or hemiclamshell for larger tumours or innominate vein, SVC, pericardial or lung invasion | FRCS Atlas draft; ESMO 2015 frames this by stage (minimally invasive for presumed stage I, possibly II; not for stage III) |
-| Unilateral phrenic sacrifice | If one phrenic nerve must be taken for R0 in a fit patient, consider plication of that hemidiaphragm at the same operation | FRCS Atlas draft; not checked |
+| Unilateral phrenic sacrifice | If one phrenic nerve must be taken for R0 in a fit patient, consider plication of that hemidiaphragm at the same operation | Checked in part 28 December 2026: plication (irreversible, and benefit may fade over years) and immediate phrenic nerve reconstruction are both options, and loss of one nerve can cut sitting FVC by about 30% and worsen myasthenia (Hamada, Mediastinum 2025, Thoracic 13, "Phrenic nerve sacrificed with the tumour"). Evidence that plication at the same operation is better than waiting: not found |
 
 ### Germ cell tumour
 | Point | Detail | Provenance |
 |---|---|---|
-| Regimen | First-line chemotherapy for mediastinal non-seminomatous germ cell tumour is BEP (bleomycin, etoposide, cisplatin); resect residual masses once markers normalise, salvage resection for chemo-refractory disease | Platinum chemotherapy then resection checked (TSRA ch. 43); BEP name FRCS Atlas draft, not checked |
+| Regimen | First-line chemotherapy for mediastinal non-seminomatous germ cell tumour is BEP (bleomycin, etoposide, cisplatin); resect residual masses once markers normalise, salvage resection for chemo-refractory disease | Platinum chemotherapy then resection checked (TSRA ch. 43); checked 28 December 2026: four cycles of BEP are standard for poor-prognosis disease, which includes every mediastinal non-seminoma [I, A]; four of VIP if bleomycin is contraindicated (ESMO-EURACAN 2022, this tab, Clinical Scenarios ch. 30 "Current position"). TSRA Clinical Scenarios uses etoposide, ifosfamide and cisplatin, and says residual disease is increasingly resected whatever the markers |
 
 ### Worked cases from the drafts
 - 26-year-old man, 9 to 10 cm prevascular mass, AFP 1,420 to 4,200 ng/mL, beta-hCG raised: non-seminomatous germ cell tumour; chemotherapy first, not sternotomy.

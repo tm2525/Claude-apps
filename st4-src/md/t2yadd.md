@@ -45,7 +45,7 @@ Added 24 November 2026 from Zer A, Ahn M-J, Barlesi F, et al., on behalf of the 
 - Only the two ends of the scale are graded in the main text: 60% or more (go ahead) and under 30% (CPET). Steps for values of 30 to 59% would be in the online algorithm (Figure S2), which was not read. Do not quote an ESMO step for that band.
 - The CPET cut-off: under 10 mL/kg/min means sublobar resection or non-surgical treatment. ESMO says "discuss"; it does not forbid lobectomy.
 - NICE NG122 (1.4.12) lets a patient with ppoFEV1 or ppoTLCO under 30% still have curative treatment if they accept the risk. NICE marks good function as a shuttle walk over 400 m or VO2 max over 15 mL/kg/min (1.4.13, 1.4.14). ESMO gives no upper VO2 max threshold in the main text.
-- ThRCRI is named but its weights are not given. The weights in this tab come from the FRCS Atlas draft and are still unchecked against a primary source; this guideline does not settle them.
+- ThRCRI is named but its weights are not given. The weights (cerebrovascular disease 1.5, ischaemia 1.5, pneumonectomy 1.5, renal disease 1) were checked 28 December 2026 against the abstract of Brunelli 2010 (Ann Thorac Surg).
 - ILD: the guideline gives no figure for the risk of acute exacerbation. It asks for ILD expert input [III, B] and allows SBRT for selected patients with pulmonary fibrosis [III, B].
 - After resection, with or without neoadjuvant chemo-immunotherapy, readmission is associated with resection type, age, neoadjuvant therapy and comorbidity, and readmission for a complication goes with a significant rise in 90-day mortality. Most respiratory, infective and cardiac complications fall in the first 30 days.
 

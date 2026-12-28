@@ -45,7 +45,7 @@
   "fig": "d50_lva_timeline",
   "slug": "k19",
   "anchor": "5 to 10 days; fibrous replacement complete by 6 to 8 weeks",
-  "caption": "LV aneurysm: timeline of wall weakness and scar formation after infarction, and the two end-systolic volume index thresholds for reconstruction (Atlas draft 60, not checked; TSRA over 80). Drawn for these notes from this section (TSRA Review ch. 69; Cardiac 18); arrangement schematic, not to scale."
+  "caption": "LV aneurysm: timeline of wall weakness and scar formation after infarction, and the two end-systolic volume index thresholds for reconstruction (Atlas draft 60, no source found; TSRA over 80). Drawn for these notes from this section (TSRA Review ch. 69; Cardiac 18); arrangement schematic, not to scale."
  },
  {
   "fig": "d50_smr_thresholds",
@@ -87,13 +87,13 @@
   "fig": "d50_frame_dissection",
   "slug": "k20",
   "anchor": "ADD-RS: 1 point each for high-risk condition, pain, examination",
-  "caption": "Viva framework flow for aortic dissection: recognise, immediate, investigate, definitive by type, the trap and the key numbers. Drawn for these notes from the rows of this section (Cardiac 6; ESC 2024 PAAD, EACTS/STS 2024); the tamponade point is a memory row, not checked."
+  "caption": "Viva framework flow for aortic dissection: recognise, immediate, investigate, definitive by type, the trap and the key numbers. Drawn for these notes from the rows of this section (Cardiac 6; ESC 2024 PAAD, EACTS/STS 2024); tamponade point: AATS 2021."
  },
  {
   "fig": "d50_frame_stridor",
   "slug": "k20",
   "anchor": "Buy time: steroids, nebulised adrenaline, heliox reduce oedema",
-  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 12, 15; TSRA Review); the stent point and the lumen figures are from the FRCS Atlas draft, not checked."
+  "caption": "Viva framework flow for stridor: recognise, immediate, investigate, definitive, the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 12, 15; TSRA Review); stent point and lumen figures checked 28 December 2026 (Thoracic 12)."
  },
  {
   "fig": "d50_frame_pneumothorax",
@@ -111,7 +111,7 @@
   "fig": "d50_frame_haemothorax",
   "slug": "k20",
   "anchor": "Shock, dull chest, white-out on film",
-  "caption": "Viva framework flow for acute haemothorax: recognise, immediate, investigate, definitive (trauma thresholds, retained blood, after cardiac surgery), the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 15, Cardiac 17; TSRA Review ch. 114, 115, 118); drain size and site are from the FRCS Atlas draft, not checked."
+  "caption": "Viva framework flow for acute haemothorax: recognise, immediate, investigate, definitive (trauma thresholds, retained blood, after cardiac surgery), the trap and the key numbers. Drawn for these notes from the rows of this section (Thoracic 15, Cardiac 17; TSRA Review ch. 114, 115, 118); drain size: Inaba 2012, EAST 2021."
  },
  {
   "fig": "d50_frame_lcos",
