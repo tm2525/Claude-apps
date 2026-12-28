@@ -863,6 +863,89 @@ High-risk type B features, as in EACTS/STS 2024: entry over 10 mm, on the inner 
 - "Prevention: CTA, epiaortic scan, a healthy cannulation site, clamping at MAP 65 to 70, and TEVAR oversizing of no more than 5% in dissection."
 - "The consensus has no classes or levels. I quote it as expert consensus."
 
+## Samurai cannulation (direct open true-lumen) in acute type A dissection
+
+Added 28 December 2026. Sources and how each was read:
+- Kitamura T, et al. Samurai cannulation for acute Stanford type A aortic dissection. Oper Tech Thorac Cardiovasc Surg 2023 (journal page, S1522294223000405): the step-by-step account. Full page read through a web extraction tool.
+- Kitamura T, Torii S, Kobayashi K, et al. Samurai cannulation (direct true-lumen cannulation) for acute Stanford type A aortic dissection. Eur J Cardiothorac Surg 2018;54(3):498-503 (ezy066). Full text, same way.
+- El Beyrouti H, et al. PLoS One 2020;15(10):e0240144 (Mainz). Full text, same way.
+- Atik C. Early results of direct true lumen cannulation (Samurai technique) in aortic dissection surgery. Ann Med Res 2023;30(9):1131-5 (Osmaniye). Full PDF, same way.
+- Arterial cannulation and brain perfusion strategies for acute type A dissection in North America. Ann Thorac Surg 2025 (STS database). Abstract only.
+- Fukuzumi M, Kitamura T, et al. 11-year experience with 190 patients. Ann Thorac Surg Short Rep 2026 (10.1016/j.atssr.2026.06.036). Title only: its results could not be opened, so none are quoted.
+
+**In one line.** Drain the patient into the reservoir until the pressure is about 30 mmHg, cut the ascending aorta open, put the arterial cannula into the true lumen under direct vision, and snare the aorta on it.
+
+**The name.** Direct true-lumen cannulation through an aortic incision was described by Jakob, then by Conzelmann, who snared the aorta with a tape. Kitasato University Hospital in Japan has used its modified version, "Samurai", since 2013 (Kitamura 2023).
+
+### Why do it
+
+- You see the true lumen, so no wire or echo window is needed. Seldinger cannulation is difficult when the ascending dissection goes all the way round; Samurai still works (Kitamura 2018 and 2023).
+- Flow is antegrade, and usually there is no groin or axillary cut. The authors suggest it helps in morbid obesity, peripheral arterial disease, a diseased descending aorta or an abdominal aneurysm (Kitamura 2023).
+- It is quick. Mainz preferred it in shock, tamponade, cerebral malperfusion and patients being resuscitated (El Beyrouti).
+
+### How to do it
+
+!fig g28_samurai_steps | The six steps of Samurai cannulation: tape, drain, cut, cannulate, snare, flow and check. Original schematic drawn for these notes from the text of Kitamura 2018 and 2023, El Beyrouti 2020 and Atik 2023.
+
+1. **Prepare.** Radial and dorsalis pedis pressure lines, forehead NIRS, TOE, bladder and rectal temperature. Sternotomy. Expose the arch vessels as the operation needs, then open the pericardium.
+2. **Tape.** Dissect round the ascending aorta, starting at the roof of the pulmonary artery bifurcation. Pass two umbilical tapes as tourniquets.
+3. **Heparin only when ready.** Tapes on, and the bypass and cardioplegia circuits primed: then give heparin.
+4. **Venous side.** Right atrial cannula, LV vent through the right superior pulmonary vein, and a retrograde cardioplegia cannula. Clamp the vent line so it cannot suck air into the ventricle.
+5. **Warn the team.** Ventilate with 100% oxygen. Anaesthetist and perfusionist must expect blood to leave the patient before there is any arterial line. The planned low-pressure time is about 1 minute at normal temperature.
+6. **Drain.** ACT at target, head down, open the vent and venous line. The pressure falls to about 30 mmHg in 10 to 15 seconds.
+7. **Cut.** Lift the aorta with the left hand. Cut the outer wall and the flap together with large Metzenbaum scissors. If you are still in the false lumen, suck it dry, find the flap and cut it.
+8. **Cannulate.** 24 Fr cannula, line running at low flow, into the true lumen under vision. Do not push it far, and keep the tip off the wall (El Beyrouti).
+9. **Snare.** Let the blood well up to clear the air, then tighten the tapes on the cannula.
+10. **Flow.** Check that line pressure is not high, then go to 2.4 to 2.5 L/min/m2. Cool and give retrograde cardioplegia. If the retrograde cannula will not go in, give it directly into the ostia.
+11. **Fix** the cannula to the sternal retractor, or away from it if you want to work on the root while cooling.
+12. **At arrest,** release the tapes, take the cannula out, inspect the arch and do the open distal anastomosis. Then cannulate the graft and restart antegrade flow (El Beyrouti). Kitasato uses bladder 25 to 28°C with selective cerebral perfusion.
+
+| Detail | Kitasato (Kitamura) | Mainz (El Beyrouti) | Osmaniye (Atik) |
+|---|---|---|---|
+| Pressure before the cut | About 30 mmHg | About 30 mmHg systolic | About 40 mmHg systolic |
+| Low-pressure time | Mean 43 s, range 28 to 65 (21 patients timed on video) | Under 90 s | Under 90 s |
+| Cannula | 24 Fr with a bump | 24 Fr straight tip | 24 Fr flat tip |
+| Where the aorta is cut | Ascending aorta | Halfway between the sinotubular junction and the innominate | Ascending aorta |
+
+### When it goes wrong
+
+!fig g28_samurai_bevel | A large arch tear: a bevel facing the tear drives flow into the false lumen; turning it away sends flow down the true lumen. Original schematic drawn for these notes from the text of Kitamura 2023.
+
+| Problem | What to do |
+|---|---|
+| Large tear in the arch | Keep the bevel facing away from the tear. In one patient NIRS swung and TOE showed mostly false-lumen flow; turning the cannula corrected both (Kitamura 2023) |
+| Lower-body malperfusion | Add a femoral cannula on the affected side. Done in 5 of 145 (Kitamura 2023) |
+| Clot in the false lumen | Take care not to drop it into the true lumen (Kitamura 2018) |
+| Aorta bleeds while you pass the tapes | Press with a hand and go femoral. One adventitial injury in 146 attempts (Kitamura 2023) |
+| Root ruptures before bypass | Control it by hand, drain the right atrium, cut the mid-ascending aorta, cannula in at low flow with an oblique clamp, then a tape beyond (one patient, Kitamura 2023) |
+| Malperfusion after starting through the axillary artery | Open true-lumen cannulation can be the rescue (MMCTS video tutorial 1697; summary only read) |
+
+**Think twice if:** there are dense adhesions round the aorta or a haematoma behind it, as dissecting there can cause serious bleeding. Kitasato did not use it for one redo, for two shocked patients who needed femoral bypass, or when the surgeon did not know the technique (Kitamura 2023). No paper gives a formal list of contraindications.
+
+**Drawback:** the cannula sits in the ascending aorta, so you cannot do much to the root while cooling, which may lengthen ischaemia (Kitamura 2023).
+
+### Results
+
+!fig g28_samurai_results | Thirty-day death and new stroke or neurological events in the three comparative series. Chart drawn for these notes from Kitamura 2018, El Beyrouti 2020 and Atik 2023.
+
+| Series | Patients | Death | Stroke or new neurology | Other |
+|---|---|---|---|---|
+| Kitasato 2018 | 61 Samurai v 39 other | 30-day 5% v 8% (p 0.57); in hospital 7% v 15% (p 0.15) | 7% v 10% (p 0.51) | Skin to bypass 63 v 73 min (p 0.01); cannulation complications 0 v 3 (p 0.028) |
+| Mainz 2020 | 277 v 251 | 30-day 11.6% v 12.0%; in hospital 10.1% v 11.1% | 8.5% v 8.0% | Samurai group sicker: shock 26% v 13%, tamponade 20% v 12% |
+| Osmaniye 2023 | 71 v 53 | 30-day 9.9% v 9.4% (p 0.40) | 11.3% v 15.1% (p 0.10) | Skin to bypass 51 v 64 min (p 0.04). Text and table disagree on hospital deaths |
+| Kitasato 2023 | 146 attempted, 145 done | 30-day 5%; in hospital 7% | 5% | No comparison group |
+
+- All are single-centre and retrospective, and the surgeon chose the site. They show it is feasible and quick. They do not show it saves more lives.
+- Bigger picture, 47,936 operations in the STS database (2011 to 2023): direct aortic cannulation of any kind rose from 19% to 32%. Against axillary with antegrade cerebral perfusion, aortic with antegrade perfusion had slightly higher mortality once hospital volume was allowed for (adjusted OR 1.17, 1.01 to 1.36); aortic with retrograde perfusion was similar (1.12, 0.96 to 1.31). The abstract does not separate open from Seldinger cannulation.
+- Guideline classes for axillary, direct aortic and femoral inflow are in Cardiac 14, "Cannulation for bypass 6: choosing the site (calcified aorta, type A dissection, redo, minimal access)".
+
+### Viva lines
+
+- "Samurai is open true-lumen cannulation. I tape the aorta, drain to about 30 mmHg head down, cut both layers, place a 24 Fr cannula in the true lumen under vision and snare it. It takes about a minute."
+- "I would use it when I need fast antegrade flow and the axillary is unsuitable, or when the flap is circumferential and Seldinger is unsafe."
+- "Its price is a short low-pressure period at normal temperature. My checks are NIRS on both sides, TOE, line pressure, and upper and lower limb pressures. If they are wrong, I turn the bevel, add a femoral cannula or change site."
+- "The evidence is retrospective. I would choose the route my team does well."
+
 ## Viva case: acute type A aortic dissection (TSRA Clinical Scenarios ch. 53)
 
 Added 18 December 2026. Tests diagnosis, anti-impulse control, cannulation choices and the standard open-distal hemiarch repair, then the root, malperfusion and neurological variants.

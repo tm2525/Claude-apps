@@ -674,6 +674,11 @@ except ImportError:
     pass
 
 try:
+    from figs_dec28 import *  # noqa: F401,F403  Samurai cannulation, 28 December 2026
+except ImportError:
+    pass
+
+try:
     from figs_dec23 import *  # noqa: F401,F403  drawings of 23 December 2026
 except ImportError:
     pass

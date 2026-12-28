@@ -4471,5 +4471,40 @@
   "sec": "Descending thoracic aneurysm, TEVAR and thoracoabdominal aneurysm: additions from the FRCS Atlas HTML builds",
   "src": "FRCS Atlas draft, not checked",
   "tag": "complication"
+ },
+ {
+  "q": "What is Samurai cannulation, and what are its steps?",
+  "a": "- **Open true-lumen cannulation** of the ascending aorta in type A dissection\n- **Two tapes** round the ascending aorta; circuits ready, then heparin\n- RA cannula + LV vent; 100% oxygen; **head down**; drain to **~30 mmHg** (10-15 s)\n- Cut outer wall **and flap** together with large scissors\n- **24 Fr** cannula at low flow into the true lumen under vision; de-air; **snare**\n- Full flow 2.4-2.5 L/min/m2, cool, retrograde cardioplegia",
+  "sec": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
+  "src": "Kitamura 2018 (EJCTS) and 2023 (Oper Tech)",
+  "tag": "technique"
+ },
+ {
+  "q": "When would you choose Samurai cannulation, and when would you think twice?",
+  "a": "- For: **circumferential flap** or collapsed true lumen (Seldinger difficult), shock or tamponade needing **fast antegrade** flow, unsuitable axillary or femoral vessels\n- Think twice: dense **adhesions or redo**, haematoma behind the aorta, team not familiar with it\n- Drawback: cannula limits root work during cooling",
+  "sec": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
+  "src": "Kitamura 2023; El Beyrouti 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "How long is the low-pressure period in Samurai cannulation?",
+  "a": "- Kitasato: mean **43 s** (range 28-65), timed on video in 21 patients\n- Mainz and Osmaniye: **under 90 s**\n- It happens at **normal temperature**, so ventilate with 100% oxygen first",
+  "sec": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
+  "src": "Kitamura 2018; El Beyrouti 2020; Atik 2023",
+  "tag": "number"
+ },
+ {
+  "q": "After Samurai cannulation the NIRS swings and TOE shows mostly false-lumen flow. What do you do?",
+  "a": "- Suspect an **arch tear** with the cannula **bevel facing it**\n- **Rotate** the cannula so the bevel faces away; recheck NIRS and TOE\n- Lower body still malperfused: **add a femoral cannula** on that side\n- Still wrong: change site",
+  "sec": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
+  "src": "Kitamura 2023; last step is general principle (TSRA Clinical Scenarios ch. 53)",
+  "tag": "complication"
+ },
+ {
+  "q": "What do the comparative series show for Samurai cannulation?",
+  "a": "- Kitasato 2018, 61 v 39: 30-day death **5% v 8%**, stroke 7% v 10%, both not significant; cannulation complications **0 v 3**\n- Mainz 2020, 277 v 251: **11.6% v 12.0%** though the Samurai group was sicker\n- Osmaniye 2023, 71 v 53: 9.9% v 9.4%\n- All retrospective: **feasible and quick, no proven survival gain**",
+  "sec": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
+  "src": "Kitamura 2018; El Beyrouti 2020; Atik 2023",
+  "tag": "trial"
  }
 ]
