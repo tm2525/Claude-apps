@@ -113,7 +113,7 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 | ASE echo guidelines (native regurgitation 2017, prosthetic 2024, TOE 2013) | as listed | no newer edition of these found; new ASE 2026 guideline on imaging during mitral edge-to-edge repair | CURRENT; one NEW (minor) | [asecho.org](https://www.asecho.org/guideline/) ; [asecho.org](https://www.asecho.org/news/ase-publishes-new-guideline-to-standardize-imaging-for-m-teer-procedures/) | ASE list page (shows only five items) and news page |
 | SCCT CT before TAVI | 2019 | not confirmed; a search hit suggests SCCT "updated guidance" exists | COULD NOT CHECK | [radiologybusiness.com](https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/scct-ct-use-during-tavi-tavr-procedures) (search hit, not opened) | search title only |
 | EuroSCORE (k25, c6) | EuroSCORE II; c6 says "EuroSCORE III in progress" | EuroSCORE 3 presented at EACTS, 8 October 2026; not published | NEW (not yet usable) | [tctmd.com](https://www.tctmd.com/news/upcoming-euroscore-update-highlights-current-models-drawbacks) | news report (secondary) |
-| NICE heart valve disease NG208 | not cited | TAVI recommendations being updated; scope gave September 2026 as the expected date; publication not confirmed | COULD NOT CHECK | [nice.org.uk](https://www.nice.org.uk/guidance/ng208) ; [nice.org.uk](https://www.nice.org.uk/guidance/gid-ng10457/documents/final-scope) | NICE pages (stored copies) |
+| NICE heart valve disease NG208 | not cited | TAVI recommendations being updated; NICE's page now gives the publication date as TBC (checked 28 December 2026); the scope had said September 2026 | COULD NOT CHECK | [nice.org.uk](https://www.nice.org.uk/guidance/ng208) ; [nice.org.uk](https://www.nice.org.uk/guidance/gid-ng10457/documents/final-scope) | NICE pages (stored copies) |
 | NICE CG64 endocarditis prophylaxis | CG64 | CG64; 2024 exceptional surveillance listed, decision text not shown | CURRENT | [nice.org.uk](https://www.nice.org.uk/Guidance/cg64/Evidence) | NICE page |
 
 ### Perioperative, critical care, transplant and congenital
@@ -289,6 +289,22 @@ Searched again for guidelines published since the 15 December check, with the do
 | NICE cancer drug appraisals | A tracker listed 9 new appraisals on 18 December 2026, including amivantamab. Not opened; check before quoting a drug | Thoracic 4 |
 
 This was a targeted search, not a full repeat of the 15 December review.
+
+## Update check, 28 December 2026
+
+A short search for what had changed since 23 December, and for trials the notes listed as awaited.
+
+| Item | Result | Where in the notes |
+|---|---|---|
+| ISCHEMIA-EXTEND, final survival (JAMA, December 2026) | **Changes the notes.** No significant difference in all-cause or cardiovascular death at 11 years; the 7-year cardiovascular benefit is superseded | Cardiac 5; Landmark trials |
+| NOBLE, 10 years (Lancet 2026) | **Added.** Death 23% PCI v 25% CABG, no difference | Cardiac 5; Landmark trials |
+| Emergency CABG against PCI | **New section**, six sources | Cardiac 5 |
+| ROMA | Still not reported | Cardiac 5 |
+| NICE NG208, TAVI update | Still in progress; date now "TBC" | Cardiac 4 |
+| EuroSCORE 3 | No full publication found | Cheat sheet, scores |
+| ASYM (ablation for asymptomatic AF, JAMA Cardiology, 16 December 2026) and EMPAVR (empagliflozin after TAVI, 2 December 2026) | Seen as titles only; not added | None yet |
+
+This was a targeted search. It was not a full repeat of the 15 December review.
 
 ## Conflicts between sources, worked through 24 December 2026
 

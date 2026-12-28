@@ -382,14 +382,14 @@ Primary end point: 10-year graft failure (angiographic). Long-term mortality was
 ### ROMA: has it reported?
 - ROMA (NCT03217006) randomises patients aged 18 to 70 having primary isolated non-emergent CABG to two or more arterial grafts or a single arterial graft. Primary outcome: death, any stroke, post-discharge MI or repeat revascularisation.
 - First patient January 2018; **last patient enrolled 14 April 2023** (patient number 4,375).
-- The 2024 EJCTS report states the primary analysis had not yet been performed and gives no outcome data. No published primary result was found in the searches made for these notes (November 2026). Treat ROMA as **not yet reported** unless a newer source shows otherwise.
+- The 2024 EJCTS report states the primary analysis had not yet been performed and gives no outcome data. No published primary result was found in the searches made for these notes (November 2026). Treat ROMA as **not yet reported** unless a newer source shows otherwise. (Searched again 28 December 2026: still no result found.)
 
 ### Viva points
 - Landmarks: biceps aponeurosis "V" proximally, FCR and radial styloid distally, medial edge of brachioradialis between.
 - Nerves: lateral antebrachial cutaneous (superficial, over brachioradialis) and superficial radial (lateral to the artery, under brachioradialis).
 - Clamp and check back-bleeding before dividing; leave the deep fascia open.
 - RAPCO: radial beat free RITA and vein on 10-year patency. RADIAL: radial beat vein on hard events at 10 years (HR 0.73).
-- ROMA enrolled about 4,300 patients and had not reported when last checked.
+- ROMA enrolled about 4,300 patients and had not reported when last checked (28 December 2026).
 
 ## Cardiac rehabilitation in the UK: BACPR standards, NHS England commissioning standards and sternal precautions
 
@@ -1730,3 +1730,52 @@ Added 18 December 2026. Tests who needs carotid screening before CABG, how to se
 - CABACS: Knipp SC, Holst T, Bilbilis K, et al., Stroke 2022;53(11):3270-3277, doi 10.1161/STROKEAHA.121.037493 (5-year results): 127 patients with asymptomatic severe (70% or more) carotid stenosis at 17 centres randomised to CABG plus CEA or CABG alone; stopped early for slow recruitment. Stroke or death at 5 years 40.6% against 35.0% (p 0.58); non-fatal stroke 19.3% against 7.1% at 1 year (p 0.09) and 29.4% against 18.8% at 5 years; all-cause death 25.4% against 23.3%; underpowered, no benefit shown (PubMed abstract and a library record, read through a summarising tool). This confirms the Atlas-derived CABACS line in Cardiac 5.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 50, "Combined coronary and carotid procedures", by Adnan Al Ayoubi and Sharon Beth Larson (adapted from the 1st edition chapter by Gabriel Loor and Douglas R. Johnston), pp. 404 to 407 (Tobin's uploaded copy, read in full). The synchronous against staged figures are from the chapter's readings (likely Naylor and Bown, Eur J Vasc Endovasc Surg 2011, or Burger et al., Ann Thorac Surg 1999; the text does not say which); cited by the chapter; not read. The 2011 ACCF/AHA multisociety carotid guideline (Brott et al.) is cited by the chapter; not read.
+
+## Emergency and urgent CABG against stents: the newest evidence
+
+Added 28 December 2026. Sources, and how each was read, are at the end.
+
+**In one line.** Nobody has randomised emergency CABG against PCI. In STEMI, stent first and operate if PCI cannot be done or fails. In NSTEMI with multivessel disease, and in shock with three-vessel disease, observational data favour CABG.
+
+This adds to "ESC 2023 acute coronary syndromes guideline: CABG and mechanical complications" earlier in this tab, which holds the classes.
+
+### Who goes where
+
+!fig g28_acs_route | Acute coronary syndrome: first move, and when surgery comes in, for STEMI, cardiogenic shock, very high-risk NSTEMI and stable NSTEMI. Drawn for these notes from the ESC 2023 acute coronary syndromes guideline as written up in this tab.
+
+### What the studies show
+
+!fig g28_acs_forest | Effect on death of CABG against PCI in shock, NSTEMI with multivessel disease and left main disease. Chart drawn for these notes from the two 2025 preprints, SWEDEHEART 2025, the 2026 meta-analysis and NOBLE at 10 years.
+
+| Source | Patients | Death | Read it with care because |
+|---|---|---|---|
+| NSTEMI with shock and three-vessel disease (preprint, May 2025) | 7,585 CABG v 2,805 PCI, US inpatient database 2016 to 2020 | In hospital 11.2% v 25.3%; adjusted OR 0.41 (0.31 to 0.54) | Retrospective coding data; not peer reviewed as far as the page shows; fitter patients may have gone to surgery |
+| STEMI with shock and three-vessel disease (preprint, February 2025) | 3,950 CABG v 3,565 PCI, same database | Adjusted OR 0.34 (0.26 to 0.44) | As above. Do not quote its raw 31.7% v 68.3%: they add up to 100%, so they look like shares of all deaths, not death rates |
+| SWEDEHEART, NSTEMI with multivessel disease (2025) | 42,190 PCI v 14,907 CABG, 2005 to 2022, median 7.1 years | PCI v CABG OR 1.67 (1.54 to 1.81) | Observational. Shock or arrest before admission, previous stroke, renal failure, cancer and dementia were excluded |
+| Meta-analysis, multivessel NSTE-ACS (2026) | 77,989 in 14 studies | Long term RR 0.80 (0.68 to 0.93) with CABG; no difference at 30 days | Abstract only read |
+| FAME 3, acute coronary syndrome subgroup (2025) | Three-vessel disease, no left main | 3-year result 11.8% in each arm | Subgroup; read through a journal club review |
+| NOBLE, left main, 10 years (2026) | 1,201 randomised, 1,184 analysed | 23% PCI v 25% CABG, HR 0.93 (0.74 to 1.18). ACS subgroup favoured PCI: HR 0.57 (0.32 to 0.99) | STEMI excluded; the subgroup is small and its upper limit only just clears 1 |
+
+- SWEDEHEART, other outcomes, PCI v CABG: MI 1.51 (1.41 to 1.62), repeat revascularisation 3.01 (2.57 to 3.51), heart failure 1.15 (1.07 to 1.25), stroke no difference (0.93, 0.85 to 1.03). MI was commoner with CABG in the first year.
+- Who gained most from CABG in SWEDEHEART: under 70, poor LV function, severe coronary disease. Diabetes and sex made no difference to the effect.
+- The journal's editorial on SWEDEHEART asks for randomised trials.
+- Left main: the notes above favour CABG for fewer MIs and repeat procedures. That stands. The new point is that survival at 10 years is the same in patients suitable for either.
+
+### Viva lines
+
+- "For STEMI I want the artery open fastest, so primary PCI. I offer emergency CABG if PCI is not feasible or fails and a large area is at risk."
+- "In shock I open the culprit. If PCI cannot do it, emergency CABG is class I in ESC 2023."
+- "For stable NSTEMI with multivessel disease I go to the heart team. Registry data favour CABG long term, with no difference at 30 days."
+- "The evidence is observational. The sickest patients may never reach theatre, and that flatters surgery."
+
+Source: Movahed MR, Siby A, McCoy D, Hashemzadeh M. CABG v PCI in NSTEMI with cardiogenic shock and three-vessel disease. medRxiv 2025, doi:10.1101/2025.05.07.25327193, preprint, full page read through a web extraction tool
+
+Source: Movahed MR, McCoy D, Hashemzadeh M. CABG v PCI in STEMI with cardiogenic shock and three-vessel disease. medRxiv 2025, doi:10.1101/2025.02.25.25322704, preprint, full page read through a web extraction tool
+
+Source: Omerovic E, et al. Percutaneous vs. surgical revascularization of NSTEMI with multivessel disease: the SWEDEHEART registry. Eur Heart J 2025;46(6):518-531, doi:10.1093/eurheartj/ehae700, methods and results read through a web extraction tool; the discussion was cut off
+
+Source: Surgical versus percutaneous revascularization in multivessel non-ST-elevation acute coronary syndrome: a meta-analysis of 77 989 patients. Coron Artery Dis 2026, doi:10.1097/mca.0000000000001642, abstract only
+
+Source: Holck EN, Holm NR, Hildick-Smith D, et al. NOBLE 10-year final results. Lancet 2026;407:1374-1382, abstract, with the subgroup figures from a TCT 2025 meeting report
+
+Source: FAME 3 acute coronary syndrome analysis, 2025, read only through the EAPCI/PCR journal club review

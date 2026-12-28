@@ -737,7 +737,8 @@ Added 20 November 2026 from Vrints C, Andreotti F, Koskinas KC, Rossello X, et a
 | Post-ISCHEMIA meta-analyses | Similar overall survival. More procedural MI, but fewer spontaneous MIs, less unstable angina and less angina after revascularisation |
 | Meta-analysis with longest follow-up | Revascularisation + GDMT reduced cardiac mortality vs GDMT alone. Benefit grew with follow-up and tracked lower spontaneous MI |
 | ISCHEMIA, 5 years | Conservative arm had more spontaneous MIs, which were linked to later CV death |
-| ISCHEMIA-EXTEND (7 years) | CV mortality 2.2% lower in absolute terms with invasive strategy (adjusted HR 0.78; 95% CI 0.63–0.96). Greatest in multivessel CAD (≥70% on CCTA; HR 0.68; 0.48–0.97). Offset by 1.2% more non-cardiac death. All-cause mortality not different (−0.7%) |
+| ISCHEMIA-EXTEND, interim (7 years); superseded by the row below | CV mortality 2.2% lower in absolute terms with invasive strategy (adjusted HR 0.78; 95% CI 0.63–0.96). Greatest in multivessel CAD (≥70% on CCTA; HR 0.68; 0.48–0.97). Offset by 1.2% more non-cardiac death. All-cause mortality not different (−0.7%) |
+| **ISCHEMIA-EXTEND, final (JAMA 2026)** | 5,179 patients, follow-up to 13 years, 1,071 deaths. At 11 years: all-cause death 25.8% invasive v 26.9% conservative; CV death 15.8% v 17.1%; non-CV death 9.1% v 8.1%. **None significant**, so the 7-year CV benefit should no longer be quoted as the final word. Left main, LVEF under 35% and recent ACS were excluded (added 28 December 2026; abstract and a news summary read, not the paper) |
 | Meta-analysis of 18 trials | Non-cardiac mortality not different between strategies (preserved or slightly reduced LVEF) |
 | ISCHEMIA post hoc | Greater CAD severity linked to death, MI and the primary endpoint, especially multivessel disease and/or proximal LAD stenosis ≥70% on CCTA |
 
@@ -828,8 +829,10 @@ IPD meta-analysis of four RCTs (4394 patients, 2005–2015):
 | SYNTAX extended (SYNTAXES) | | All-cause death | 10 years | Left main: 27% vs 28%; HR 0.92 (0.69–1.22) |
 | NOBLE (non-inferiority) | 1201 left main; stable or unstable angina or NSTEMI | Death, non-procedural MI, repeat revascularisation, stroke | 3.1 years (mean) | 28% vs 18%; HR 1.51 (1.13–2.00); P = .004 for superiority |
 | NOBLE extended | | | 4.9 years (median) | 28% vs 19%; HR 1.58 (1.24–2.01); P < .001 |
+| NOBLE final (Lancet 2026; added 28 December 2026, abstract) | | All-cause death | 10 years | 23% vs 25%; HR 0.93 (0.74–1.18); P = .56 |
 | EXCEL (non-inferiority) | 1905 left main, SYNTAX ≤32 | Death, stroke or MI | 3 years (median) | 15.4% vs 14.7%; ARD 0.7% (upper 97.5% limit 4%); P = .02 non-inferiority; HR 1.00 (0.79–1.26) |
 | EXCEL extended | | | 5 years | 22.0% vs 19.2%; ARD 2.8% (−0.9 to 6.5); P = .13; OR 1.19 (0.95–1.50) |
+| Four trials pooled (EuroPCR 2026; meeting report only, added 28 December 2026) | 4,394 suitable for either | All-cause death | 10 years (EXCEL 5) | 23.5% vs 23.1%; HR 1.04 (0.90–1.19); P = .62. SYNTAX ≤22: 19.7% vs 20.2% |
 
 ### Multivessel disease and diabetes
 - SYNTAXES (10 years): all-cause death similar overall, but higher with PCI if SYNTAX ≥33 (HR 1.41; 1.05–1.89).

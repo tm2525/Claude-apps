@@ -1,5 +1,5 @@
-const CACHE='st4cards-fa4292e0e7';
-const ASSETS=["./", "index.html", "cards.json?v=fa4292e0e7", "figs.json?v=fa4292e0e7", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
+const CACHE='st4cards-b00c67bd9e';
+const ASSETS=["./", "index.html", "cards.json?v=b00c67bd9e", "figs.json?v=b00c67bd9e", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:/json.v/.test(u)?'default':'no-cache'})))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('st4cards-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==location.origin||!u.pathname.includes('/st4cards/'))return;

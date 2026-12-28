@@ -233,7 +233,7 @@ CABG remains the survival operation for left main and three-vessel disease, part
 | ISCHEMIA, NEJM 2020 | Invasive against conservative strategy in stable disease with ischaemia | No difference in the primary outcome; mostly PCI, left main excluded (from memory) (checked 25 November 2026: primary result and left main exclusion against the ESC 2024 section in Cardiac 5 and TSRA ch. 50; "mostly PCI" (74% of revascularisations, 26% CABG) from a secondary trial summary, WikiJournalClub, not the paper) |
 | ART ten-year, NEJM 2019 | Bilateral against single internal thoracic artery | No difference by intention to treat; heavy crossover and radial use in the single arm (from memory) (checked 25 November 2026 against the abstract of Taggart et al., N Engl J Med 2019: 3,102 patients; death at 10 years 20.3% against 21.2%, HR 0.96; 13.9% of the bilateral group received a single graft and 21.8% of the single group also had a radial graft) |
 | RADIAL pooled analysis, JAMA 2020 | Radial artery against saphenous vein | Fewer cardiac events with the radial (from memory) (corrected 25 November 2026: confirmed against the RADIAL pooled analysis: death, MI or repeat revascularisation HR 0.73 at 10 years; see Cardiac 5, Radial artery harvest: landmarks, operative steps, and the RAPCO, RADIAL and ROMA trials) |
-| ROMA | Multiple against single arterial grafting | Enrolment complete; results awaited when last checked |
+| ROMA | Multiple against single arterial grafting | Enrolment complete; no result published when last checked (28 December 2026) |
 
 ### Practice points
 

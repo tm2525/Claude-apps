@@ -1989,9 +1989,9 @@
  },
  {
   "q": "What did ISCHEMIA and ISCHEMIA-EXTEND show?",
-  "a": "- ISCHEMIA (no LM, EF not <35%): **no benefit** of initial invasive strategy for events or death up to 5 yrs; fewer spontaneous MIs, better angina status\n- Conservative arm: more spontaneous MIs, linked to later CV death\n- **ISCHEMIA-EXTEND (7 yrs)**: CV mortality **2.2% lower** with invasive (HR 0.78), greatest in MVD (HR 0.68); offset by 1.2% more non-cardiac death; **all-cause no different**\n- Longest-follow-up MA: revasc + GDMT reduced cardiac mortality",
+  "a": "- **ISCHEMIA** (no LM, EF not <35%): **no benefit** of an initial invasive strategy for events or death; fewer spontaneous MIs, better angina status\n- **ISCHEMIA-EXTEND, final (11 yrs, JAMA 2026)**: death **25.8% v 26.9%**, CV death **15.8% v 17.1%**, non-CV 9.1% v 8.1%: **none significant**\n- The 7-yr interim CV benefit (HR 0.78) is **superseded**\n- So: revascularise stable disease for symptoms or high-risk anatomy, not routinely",
   "sec": "ESC 2024 chronic coronary syndromes: revascularisation part 1 (indications, ISCHEMIA, ischaemic cardiomyopathy, completeness, risk scores)",
-  "src": "ESC 2024 CCS s4.4-4.4.4",
+  "src": "ESC 2024 CCS s4.4; ISCHEMIA-EXTEND, JAMA 2026 (abstract and news summary)",
   "tag": "trial"
  },
  {
@@ -2052,7 +2052,7 @@
  },
  {
   "q": "Compare the NOBLE and EXCEL left main trials.",
-  "a": "- **NOBLE** (1,201): death, non-procedural MI, repeat revasc, stroke **28% v 18%** (HR 1.51, CABG superior); 4.9 yrs 28% v 19% (HR 1.58)\n- **EXCEL** (1,905, SYNTAX ≤32): death, stroke, MI at 3 yrs **15.4% v 14.7%** (non-inferior); 5 yrs **22.0% v 19.2%** (P = .13)\n- Different endpoints: NOBLE includes repeat revasc",
+  "a": "- **NOBLE** (1,201): death, non-procedural MI, repeat revasc, stroke **28% v 18%** (HR 1.51, CABG superior); 4.9 yrs 28% v 19% (HR 1.58)\n- **EXCEL** (1,905, SYNTAX ≤32): death, stroke, MI at 3 yrs **15.4% v 14.7%** (non-inferior); 5 yrs **22.0% v 19.2%** (P = .13)\n- Different endpoints: NOBLE includes repeat revasc\n- **NOBLE at 10 yrs** (Lancet 2026): all-cause death **23% v 25%** (HR 0.93, NS)",
   "sec": "ESC 2024 chronic coronary syndromes: revascularisation part 2 (CABG vs PCI by anatomy, left main, diabetes, physiology, imaging, hybrid, Heart Team)",
   "src": "ESC 2024 CCS s4.4.5-4.4.7, Table 9",
   "tag": "trial"
@@ -2525,5 +2525,33 @@
   "sec": "ESC 2024 chronic coronary syndromes: gaps in evidence and \"What to do / not to do\" (diagnosis and antianginal items)",
   "src": "ESC 2024 CCS, Table 10",
   "tag": "drug"
+ },
+ {
+  "q": "When does a STEMI patient go for emergency CABG rather than primary PCI?",
+  "a": "- **Primary PCI first**\n- Emergency CABG **should be considered** (ESC 2023, **IIa C**) if PCI is **not feasible or fails** and a **large area** is at risk\n- Cardiogenic shock, culprit PCI not feasible or unsuccessful: emergency CABG (**I B**)\n- Mechanical complication: call the surgeon whatever the coronary plan",
+  "sec": "Emergency and urgent CABG against stents: the newest evidence",
+  "src": "ESC 2023 ACS guideline",
+  "tag": "guideline"
+ },
+ {
+  "q": "What did SWEDEHEART show for PCI v CABG in NSTEMI with multivessel disease?",
+  "a": "- 57,097 patients, median **7.1 yrs**\n- PCI v CABG: death **OR 1.67** (1.54-1.81), MI 1.51, repeat revasc 3.01; **stroke no different**\n- Greatest CABG gain: **under 70, poor LV, severe CAD**\n- Observational; pre-admission shock excluded",
+  "sec": "Emergency and urgent CABG against stents: the newest evidence",
+  "src": "Omerovic, Eur Heart J 2025",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the evidence for CABG v PCI in cardiogenic shock with three-vessel disease, and what is wrong with it?",
+  "a": "- US database preprints, 2025: NSTEMI in-hospital death **11.2% v 25.3%** (OR 0.41); STEMI **OR 0.34**\n- **Not randomised**, coding data, preprints\n- **Selection and survivor bias**: the sickest may never reach theatre",
+  "sec": "Emergency and urgent CABG against stents: the newest evidence",
+  "src": "Movahed, medRxiv 2025 (two preprints)",
+  "tag": "viva"
+ },
+ {
+  "q": "What did NOBLE show at 10 years?",
+  "a": "- Left main, PCI v CABG: all-cause death **23% v 25%** (HR 0.93, 0.74-1.18): **no difference**\n- Small ACS subgroup favoured PCI (HR 0.57, 0.32-0.99); STEMI excluded\n- Earlier results still show **more MI and repeat revascularisation with PCI**",
+  "sec": "Emergency and urgent CABG against stents: the newest evidence",
+  "src": "Holck, Lancet 2026 (abstract)",
+  "tag": "trial"
  }
 ]

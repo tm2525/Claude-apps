@@ -180,3 +180,49 @@ def g28_samurai_results():
     b += _tag(12, y + 8, 'Surgeons chose the site. In Mainz the Samurai group arrived sicker (shock 26% v 13%).', 'start')
     b += _tag(12, y + 24, 'Small groups: "not significant" does not prove the sites are equal.', 'start')
     return svg(y + 36, b)
+
+
+def g28_acs_forest():
+    """CABG against PCI in acute settings: effect on death, log scale."""
+    import math
+    rows = [('STEMI + shock, 3 vessels', 'US database 2016 to 2020, preprint', .34, .26, .44, 'OR', 'ok'),
+            ('NSTEMI + shock, 3 vessels', 'US database 2016 to 2020, preprint', .41, .31, .54, 'OR', 'ok'),
+            ('NSTEMI, multivessel', 'SWEDEHEART 2025, median 7.1 years', .60, .55, .65, 'OR', 'ok'),
+            ('NSTE-ACS, multivessel', 'Meta-analysis 2026, long term', .80, .68, .93, 'RR', 'ok'),
+            ('Left main, all', 'NOBLE trial, 10 years', 1.08, .85, 1.35, 'HR', 'b1'),
+            ('Left main, ACS subgroup', 'NOBLE trial, 10 years', 1.75, 1.01, 3.13, 'HR', 'warn')]
+    x0, x1 = 268, 590
+    X = lambda v: x0 + (math.log(v) - math.log(.25)) / (math.log(4) - math.log(.25)) * (x1 - x0)
+    b = T(12, 22, 'Death after CABG against PCI in acute coronary disease: what each source shows', 'f-h', 'start')
+    b += T(X(.5), 46, 'favours CABG', 'f-s') + T(X(2), 46, 'favours PCI', 'f-s')
+    y = 62
+    for v in (.25, .5, 1, 2, 4):
+        b += line(X(v), y, X(v), y + 46 * len(rows), 'f-grid' if v != 1 else 'f-l') + T(X(v), y + 46 * len(rows) + 16, f'{v:g}', 'f-s')
+    for i, (n, sub, m, lo, hi, k, c) in enumerate(rows):
+        yy = y + 46 * i + 23
+        b += T(12, yy - 2, n, 'f-t', 'start') + T(12, yy + 13, sub, 'f-s', 'start')
+        b += line(X(lo), yy, X(hi), yy) + f'<circle cx="{X(m):.1f}" cy="{yy}" r="7" class="f-{c}"/>'
+        b += T(604, yy + 4, f'{k} {m:.2f} ({lo:.2f}-{hi:.2f})', 'f-s', 'start')
+    yb = y + 46 * len(rows) + 38
+    b += T(12, yb, 'Green: observational; fitter patients may be chosen for surgery. Blue, red: randomised, no STEMI.', 'f-s', 'start')
+    b += T(12, yb + 16, 'SWEDEHEART and NOBLE report PCI against CABG (1.67, 0.93, 0.57); inverted here to match.', 'f-s', 'start')
+    return svg(yb + 28, b)
+
+
+def g28_acs_route():
+    b = T(12, 22, 'Acute coronary syndrome: who goes for a stent and who goes for surgery', 'f-h', 'start')
+    cols = [('STEMI', 'Primary PCI first', ['PCI not possible or failed,', 'large area at risk: emergency', 'CABG should be considered', '(ESC 2023, IIa C)']),
+            ('Cardiogenic shock', 'Open the culprit now', ['Culprit PCI not feasible or', 'unsuccessful: emergency', 'CABG (ESC 2023, I B)']),
+            ('Very high-risk NSTEMI', 'PCI: it is faster', ['CABG if a mechanical', 'complication needs', 'surgery anyway']),
+            ('Stable NSTEMI,', 'Heart team', ['Choose as for chronic', 'disease: vessels, SYNTAX,', 'diabetes, LV, surgical risk.', '(ESC 2023)'])]
+    w, g = 170, 6
+    for i, (h, first, s) in enumerate(cols):
+        x = 11 + i * (w + g + 1)
+        b += box(x, 38, w, 46, [h, 'multivessel or left main'] if i == 3 else [h], 'b0', 'f-h' if i != 3 else 'f-s')
+        b += arrow(x + w / 2, 84, x + w / 2, 106)
+        b += box(x, 108, w, 44, [first], 'b1' if i < 3 else 'ok', 'f-h')
+        b += arrow(x + w / 2, 152, x + w / 2, 174)
+        b += box(x, 176, w, 92, s, 'warn' if i < 3 else 'ok', 'f-s')
+    b += box(11, 286, 698, 46, ['Papillary muscle, septal or free-wall rupture: call the surgeon now,', 'whatever the coronary plan'], 'warn', 'f-s')
+    b += T(12, 352, 'Blue: first move. Red: when the surgeon is called. From the ESC 2023 section in Cardiac 5.', 'f-s', 'start')
+    return svg(364, b)
