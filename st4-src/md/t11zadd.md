@@ -481,33 +481,33 @@ This tab already holds the BTS 2023 guideline in detail, so most of the Atlas pl
 ### Pleural infection
 | Point | Detail | Provenance |
 |---|---|---|
-| Blood culture bottles | The draft says inoculating blood culture bottles raises microbiological yield by about 20% | BTS 2023 (PDF p. 23) confirms improved yield but gives no percentage; the 20% is FRCS Atlas draft, not checked |
-| Bleeding with tPA/DNase | The draft gives a bleeding risk of about 4 to 5% | BTS 2023 (PDF p. 22) asks for consent because of bleeding risk but gives no figure; FRCS Atlas draft, not checked |
-| Chronic empyema in an unfit patient | Open-window thoracostomy (Eloesser flap) gives permanent drainage | FRCS Atlas draft; not checked (BTS 2023 lists non-intubated rib resection, already in this tab) |
+| Blood culture bottles | The draft says inoculating blood culture bottles raises microbiological yield by about 20% | BTS 2023 (PDF p. 23) confirms improved yield but gives no percentage; the figure is checked 28 December 2026: yield rose by 20.8 percentage points, 37.7% to 58.5% (Menzies, Thorax 2011;66:658, abstract) |
+| Bleeding with tPA/DNase | The draft gives a bleeding risk of about 4 to 5% | BTS 2023 (PDF p. 22) asks for consent because of bleeding risk but gives no figure; checked 28 December 2026: 4.1% (76 of 1,833); 9.6% if anticoagulation continued against 2.6% if held (Akulian, Chest 2022;162, abstract). So hold anticoagulation first |
+| Chronic empyema in an unfit patient | Open-window thoracostomy (Eloesser flap) gives permanent drainage | Checked 28 December 2026: Eloesser flap in an unfit septic patient (TSRA Clinical Scenarios ch. 9, Thoracic 11); open window thoracostomy (Thoracic 17) (BTS 2023 lists non-intubated rib resection, already in this tab) |
 | Viva trap | Do not apply the BTS parapneumonic pH algorithm to blood or chyle in the pleural space | FRCS Atlas draft (Thoracic-and-Congenital); not checked |
 
 ### Malignant effusion
 | Point | Detail | Provenance |
 |---|---|---|
-| TAPPS trial | Named in the draft as showing equivalent pleurodesis rates for thoracoscopic poudrage and talc slurry. BTS 2023 pools the poudrage-against-slurry trials: fewer re-interventions with poudrage (138 against 206 per 1000), pleurodesis failure possibly lower (low certainty) | Trial name and result: FRCS Atlas draft, not checked. BTS pooled figures already in this tab |
-| IPC-PLUS | The draft names the trial behind talc through an indwelling catheter in expandable lung as IPC-PLUS (BTS 2023 cites "one paper") | FRCS Atlas draft; not checked |
+| TAPPS trial | Named in the draft as showing equivalent pleurodesis rates for thoracoscopic poudrage and talc slurry. BTS 2023 pools the poudrage-against-slurry trials: fewer re-interventions with poudrage (138 against 206 per 1000), pleurodesis failure possibly lower (low certainty) | Trial checked 28 December 2026: 330 patients, failure at 90 days 22% poudrage against 24% slurry, p 0.74 (Bhatnagar, JAMA 2020;323:60, abstract). It shows no significant difference, which is not proof of equivalence. BTS pooled figures already in this tab |
+| IPC-PLUS | The draft names the trial behind talc through an indwelling catheter in expandable lung as IPC-PLUS (BTS 2023 cites "one paper") | Checked 28 December 2026: pleurodesis at day 35 in 43% with talc through the catheter against 23% with placebo, hazard ratio 2.20 (Bhatnagar, N Engl J Med 2018;378:1313, abstract) |
 
 ### Mesothelioma
 | Point | Detail | Provenance |
 |---|---|---|
 | Staging before any surgery | CT chest, abdomen and pelvis and FDG-PET; cardiopulmonary testing; if imaging suggests resectable disease, invasive staging by mediastinoscopy and diagnostic laparoscopy; VATS biopsy if the diagnosis or subtype is not yet confirmed | Checked: TSRA ch. 24 (treatment section) |
-| Biopsy technique | Full-thickness pleural biopsy reaching the extrapleural fat, to prove stromal invasion | FRCS Atlas draft; not checked |
-| Immunohistochemistry | Positive: calretinin, WT-1, D2-40, CK5/6. Negative (positive in lung adenocarcinoma): TTF-1, CEA, Ber-EP4. Loss of BAP1 or MTAP (CDKN2A deletion) supports malignancy over reactive mesothelium | Calretinin and WT-1 already in the course; the rest FRCS Atlas draft, not checked |
-| Sarcomatoid histology | Not an operative candidate (worst prognosis, no benefit from radical surgery) | FRCS Atlas draft; not checked (TSRA ch. 24 says sarcomatoid responds least to multimodality treatment) |
+| Biopsy technique | Full-thickness pleural biopsy reaching the extrapleural fat, to prove stromal invasion | Checked 28 December 2026: deep full-thickness biopsies showing invasion (ST4 course slides, Thoracic 8, case 29) |
+| Immunohistochemistry | Positive: calretinin, WT-1, D2-40, CK5/6. Negative (positive in lung adenocarcinoma): TTF-1, CEA, Ber-EP4. Loss of BAP1 or MTAP (CDKN2A deletion) supports malignancy over reactive mesothelium | Calretinin and WT-1 already in the course; the rest checked 28 December 2026: use two mesothelial markers (calretinin, CK5/6, WT-1, D2-40) and two carcinoma markers; claudin-4 is now preferred with MOC-31. BAP1 or MTAP loss is highly specific for malignancy (Chapel 2020, PMC7082260, abstract) |
+| Sarcomatoid histology | Not an operative candidate (worst prognosis, no benefit from radical surgery) | Checked 28 December 2026: ASCO 2025 offers surgery only to highly selected early-stage (T1 to 3 N0) **epithelioid** disease; first line for non-epithelioid is ipilimumab with nivolumab (guideline summary) (TSRA ch. 24 says sarcomatoid responds least to multimodality treatment) |
 | MARS (MARS 1) | Extrapleural pneumonectomy had higher morbidity and mortality and worse survival than no EPP; EPP is now largely abandoned | FRCS Atlas draft; not checked (corrected 29 November 2026: see the MARS 1 summary in the section "Mesothelioma surgical trials: MARS 1 and MesoVATS read", added 29 November 2026) |
 | MARS 2: extra figures | Hazard ratio for death 1.28 over the first 42 months with extended pleurectomy decortication | FRCS Atlas draft; not checked (median survival, restricted mean survival and serious adverse event ratio already in this tab from the abstract) (checked 3 December 2026 against the PMC full text: confirmed, HR 1.28, 95% CI 1.02 to 1.60, p=0.032, for 0 to 42 months) |
 | First-line systemic therapy | CheckMate 743: nivolumab plus ipilimumab, with the larger gain in non-epithelioid disease (corrected 21 November 2026: NICE TA818 funds nivolumab plus ipilimumab for all histologies, ECOG 0 to 1 — see the mesothelioma first-line systemic trials section added today); platinum-pemetrexed with or without bevacizumab or pembrolizumab remain options | FRCS Atlas draft; not checked (TSRA ch. 24 mentions nivolumab only as second line) |
-| ASCO 2025 guideline | Cytoreductive surgery considered only in highly selected, favourable patients with full staging and expert multimodality care | FRCS Atlas draft (Thoracic-and-Congenital); not checked |
+| ASCO 2025 guideline | Cytoreductive surgery considered only in highly selected, favourable patients with full staging and expert multimodality care | Checked 28 December 2026: recommendations 2.1 and 2.2 say this, limited to T1 to 3 N0 epithelioid tumours (J Clin Oncol 2025;43:1006, guideline summary) |
 
 ### Chylothorax
 | Point | Detail | Provenance |
 |---|---|---|
-| Low-output leak | Conservative trial (nil by mouth and TPN, or a medium-chain triglyceride diet, with octreotide) if output is under 500 mL a day | FRCS Atlas draft; not checked (TSRA ch. 25 calls somatostatin of unproven benefit) |
+| Low-output leak | Conservative trial (nil by mouth and TPN, or a medium-chain triglyceride diet, with octreotide) if output is under 500 mL a day | Checked in part 28 December 2026: the ERS 2024 statement also splits low from high output at 500 mL a day (Eur Respir J 2024;64:2400470, extract). Other authors use 800 mL or 1 litre, so name your threshold (TSRA ch. 25 calls somatostatin of unproven benefit) |
 
 ### Worked case from the drafts
 Day 3 after Ivor Lewis oesophagectomy: milky right effusion, 1,400 mL a day, triglyceride 4.8 mmol/L, cholesterol 1.9 mmol/L. Answer: high-output chylothorax (triglyceride over 1.24 mmol/L, BTS 2023 Appendix 1 p. 4); start TPN, and proceed early to right-sided supradiaphragmatic duct ligation or lymphangiography with embolisation rather than a prolonged failing conservative trial.

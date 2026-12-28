@@ -338,6 +338,39 @@ The Atlas drafts put many statements into the cardiac tabs with the label "not c
 
 **Searched or considered, still open:** the ESVS 2026 graft infection recommendations (the guideline exists, its text was not read); V/Q sensitivity of 96%; the 60 mL/m² threshold for ventricular reconstruction; "about 70%" obstruction in hypertrophic cardiomyopathy; free-wall rupture as 10 to 15% of infarct deaths; the drug list for antibody-mediated rejection. Lines still labelled "not checked" elsewhere have not been looked at in this round.
 
+## FRCS Atlas lines checked on 28 December 2026: thoracic trauma and pleura
+
+The second round. It settled the trauma, oesophageal perforation, pleural and mesothelioma lines below, and the same facts in the cheat sheets and emergency pages.
+
+**Wrong or out of date in the Atlas draft: now corrected**
+
+| Topic | Atlas draft | Say this | Source, read as |
+|---|---|---|---|
+| When not to fix ribs (Thoracic 15) | Severe contusion; unrecovered head injury; ribs 1 to 2 and 11 to 12 | Contusion is **not** a contraindication; brain injury is not an absolute one. Do not fix in haemodynamic instability. Consider ribs 2 to 10 | WSES and CWIS position paper 2024, first part, web extraction |
+| Mackler triad (Thoracic 15) | Present in under half | All three in only about 14% | 2025 review, web extract |
+| Tracheo-innominate fistula (Thoracic 12) | 1 to 3 weeks after tracheostomy | Peak 2 to 4 weeks, 75% in the first month | TSRA Clinical Scenarios, in the notes |
+| Retained haemothorax (Thoracic 15) | VATS at 3 to 5 days | Within 4 days | EAST 2021, in the notes |
+| Blunt arrest, no signs of life (Thoracic 15) | Survival under 1 to 2% | EAST 2015 conditionally recommends against thoracotomy; the percentage was not seen | Abstract and summary |
+| TAPPS (Thoracic 11) | "Equivalent" | No significant difference, 22% against 24% failure. Not an equivalence trial | JAMA 2020, abstract |
+
+**Confirmed: the main ones**
+
+| Topic | Figure | Source, read as |
+|---|---|---|
+| Drain for haemothorax | 28 to 32F as good as 36 to 40F; 14F pigtail if stable | Inaba 2012, abstract; EAST 2021 |
+| Penetrating heart wounds | Right ventricle 43%, left 33%, right atrium 14%, left 5% | Review of 1,802 cases |
+| FAST | 5 of 42 false negatives, all with left haemothorax | Journal Watch summary, 2010 |
+| Blunt cardiac injury | Normal ECG and normal troponin rule it out | EAST 2012, abstract |
+| Airway tears | 76% within 2 cm of the carina | Kiser 2001, abstract |
+| tPA and DNase | Bleeding 4.1%; 9.6% if anticoagulation continued, 2.6% if held | Akulian 2022, abstract |
+| Culture bottles | Yield 37.7% to 58.5% | Menzies 2011, abstract |
+| IPC-PLUS | Pleurodesis 43% with talc against 23% | NEJM 2018, abstract |
+| SWOG 9416 | Five-year survival 44%, 54% after complete resection | Rusch 2007, abstract |
+| Mesothelioma surgery | Selected T1 to 3 N0 epithelioid disease only | ASCO 2025, guideline summary |
+| Bronchial artery embolisation | Immediate control 70 to 99%; 10 to 57% recur | Panda 2017, abstract |
+
+**Still open:** the "one third of the circumference" rule for airway repair (searched, not found); the 300 to 500 mL volume for retained haemothorax; the "hidden six" list and "over 85% need no thoracotomy"; output over 150 mL an hour in frail patients; fluconazole or caspofungin; mesh and hormones after catamenial pneumothorax; the "accelerated Clagett" sequence.
+
 ## Conflicts between sources, worked through 24 December 2026
 
 The flashcard check on 23 December found places where two sources, or two parts of these notes, disagreed. Each is corrected where it stands; this table is the short answer.

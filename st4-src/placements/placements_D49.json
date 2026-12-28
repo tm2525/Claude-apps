@@ -116,8 +116,8 @@
  {
   "fig": "d49_cardiac_injury",
   "slug": "k18",
-  "anchor": "RV, then LV, RA, LA (Atlas: RV about 40 to 50%, LV 30 to 40%, unchecked)",
-  "caption": "Cardiac injury: chamber order in penetrating wounds (Atlas shares unchecked), blunt valve injury order, FAST and blunt screening, and the repair by wound. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 114)."
+  "anchor": "RV, then LV, RA, LA (43%, 33%, 14%, 5% in 1,802 cases)",
+  "caption": "Cardiac injury: chamber order in penetrating wounds (shares from 1,802 cases), blunt valve injury order, FAST and blunt screening, and the repair by wound. Chart drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 114)."
  },
  {
   "fig": "d49_btai_guidelines",
@@ -134,8 +134,8 @@
  {
   "fig": "d49_tbi_decision",
   "slug": "k18",
-  "anchor": "Membranous tear under 2 cm, little leak, expanded lung, no oesophageal injury",
-  "caption": "Tracheobronchial injury: where blunt tears lie, when to suspect and bronchoscope, the watch against repair criteria (FRCS Atlas draft, unchecked) and the repair. Arrangement schematic drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 115)."
+  "anchor": "Under 2 cm, cuff beyond the tear, ventilating well, air drained, no sepsis",
+  "caption": "Tracheobronchial injury: where blunt tears lie, when to suspect and bronchoscope, the watch criteria (Prokakis 2014) against repair criteria (Prokakis 2014, with Atlas features not checked) and the repair. Arrangement schematic drawn for these notes from the table in this section (Thoracic 15; TSRA ch. 115)."
  },
  {
   "fig": "d49_oes_diaphragm",

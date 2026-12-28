@@ -454,7 +454,7 @@ Added 18 December 2026. Tests the split between the stable and the dying patient
 - Cardiac box: the chapter's box runs between the midclavicular lines from notch to xiphoid; "Cardiac injury" (TSRA Review ch. 114) gives right midclavicular to left midaxillary line, clavicles to epigastrium.
 - Time limit for thoracotomy: about 20 minutes in the chapter; "Cardiac injury" lists under 15 minutes of CPR for penetrating chest trauma (TSRA Review ch. 114, flagged for checking against EAST), and the ATLS section quotes RCEMLearning's 10 minutes for tamponade.
 - Pericardiocentesis: a temporising bridge in the chapter; the "Immediately life-threatening injuries" table says theatre or thoracotomy, not pericardiocentesis; the ATLS section allows it only when nobody can open the chest. Compatible, but say "bridge only".
-- Foley balloon for an LV hole: "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds" marks this as an unchecked Atlas row; this chapter is a second source for it.
+- Foley balloon for an LV hole: "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds" now cites this chapter as its source.
 - Coronary sinus injury (ligate) and the heparin-avoiding clamp repair of atrial wounds are not yet in the tab: additions.
 - Otherwise consistent with "Cardiac injury" (pericardiotomy in front of the phrenic, mattress sutures under coronaries, vein grafts for major coronary injury).
 

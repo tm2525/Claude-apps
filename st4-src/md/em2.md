@@ -69,7 +69,7 @@ Sources for this block: UK Defence CGO needle thoracocentesis and thoracostomy p
 **First minutes:**
 1. Treat life-threatening bleeding without waiting for CT (Thoracic 7).
 2. Major haemorrhage protocol on physiological criteria; tranexamic acid within 3 hours; 1 unit plasma to 1 unit red cells; restrictive volume until bleeding is controlled (Thoracic 15; NICE NG39 1.5.4, 1.5.13, 1.5.18, 1.5.22).
-3. Large-bore drain, 28 to 32F, 5th space between anterior and mid-axillary lines, cell salvage ready (Thoracic 15; FRCS Atlas draft, not checked).
+3. Large-bore drain, 28 to 32F, 5th space between anterior and mid-axillary lines, cell salvage ready (Thoracic 15; 28 to 32F as good as 36 to 40F, Inaba 2012).
 4. Record the output on insertion and each hour against the thresholds below (Thoracic 15; TSRA ch. 115).
 
 | Trigger for theatre | Figure | Source |
@@ -113,7 +113,7 @@ Sources for this block: BTS 2010 pleural procedures guideline (Havelock et al., 
 
 ## Cardiac tamponade from penetrating injury, and resuscitative thoracotomy
 
-**Recognise:** Shock with a wound in the cardiac box (right mid-clavicular line to left mid-axillary line, clavicles to epigastrium); FAST positive (sensitivity about 100%, specificity 97.3%) (Thoracic 15; TSRA ch. 114). A lacerated left pleura can give a false-negative FAST (Thoracic 15; FRCS Atlas draft, not checked).
+**Recognise:** Shock with a wound in the cardiac box (right mid-clavicular line to left mid-axillary line, clavicles to epigastrium); FAST positive (sensitivity about 100%, specificity 97.3%) (Thoracic 15; TSRA ch. 114). With a left haemothorax a negative FAST cannot be trusted: 5 of 42 were false negatives, all with left haemothorax (Thoracic 15).
 
 **First minutes:**
 1. Theatre, or resuscitative thoracotomy if signs of life are lost; not pericardiocentesis (Thoracic 15; TSRA ch. 114).
@@ -123,7 +123,7 @@ Sources for this block: BTS 2010 pleural procedures guideline (Havelock et al., 
 | Resuscitative thoracotomy: lost signs of life with | Limit | Source |
 |---|---|---|
 | Penetrating chest | CPR under 15 minutes | (Thoracic 15; TSRA ch. 114, list partly garbled: check against EAST) |
-| Blunt trauma | CPR under 10 minutes; survival without signs of life under 1 to 2% (Atlas draft, not checked) | (Thoracic 15; TSRA ch. 114) |
+| Blunt trauma | CPR under 10 minutes; no signs of life: EAST 2015 conditionally recommends against | (Thoracic 15; TSRA ch. 114) |
 | Penetrating neck or limb | CPR under 5 minutes | (Thoracic 15; TSRA ch. 114) |
 | Signs of life present | Systolic under 60 mmHg | (Thoracic 15; TSRA ch. 114) |
 
@@ -131,7 +131,7 @@ Sources for this block: BTS 2010 pleural procedures guideline (Havelock et al., 
 1. Supine, left side bumped; 4th or 5th space from sternum past the posterior axillary line.
 2. Enter over the top of the rib; Finochietto with the handle to the axilla.
 3. Open the pericardium 1 cm in front of and parallel to the phrenic nerve.
-4. Control the wound (finger; Foley balloon is Atlas draft, not checked); internal massage; adrenaline 1 mg every 3 to 5 minutes; internal defibrillation 10 to 20 J (TSRA gives 30 J).
+4. Control the wound (finger; Foley balloon, TSRA Clinical Scenarios ch. 52); internal massage; adrenaline 1 mg every 3 to 5 minutes; internal defibrillation 10 to 20 J (TSRA gives 30 J).
 5. Cross-clamp the descending aorta below the left hilum, tolerated about 30 minutes.
 6. Clamshell if needed; ligate both internal mammary arteries once perfusion returns.
 
@@ -530,18 +530,18 @@ Sources for this block: BTS 2010 guideline (main text read through a web extract
 | Effect | Mortality OR 0.30; pneumonia OR 0.24; tracheostomy OR 0.24; ventilation −6.1 days; ICU −4.2 days | (Thoracic 15; EAST 2017) |
 | EAST 2012 | Level 3: may be considered in severe flail failing to wean, or when thoracotomy is needed anyway | (Thoracic 7; EAST 2012) |
 | TSRA indications | Pain preventing pulmonary toilet; failure to wean; chest open for another reason (LoE III) | (Thoracic 15; TSRA ch. 115) |
-| Timing | Within 72 hours (Thoracic); Atlas draft 48 to 72 hours (not checked) | (Thoracic; Thoracic 15) |
+| Timing | Within 72 hours (Thoracic); 48 to 72 hours (WSES and CWIS 2024, grade A) | (Thoracic; Thoracic 15) |
 | Non-flail | EAST 2017: no recommendation; Marasco 2022 and Meyer 2023: no benefit | (Thoracic 15) |
 | Dehghan 2022 (207) | Ventilator-free days 22.7 against 20.6 (p = 0.09); gain only in those ventilated | (Thoracic 15) |
 
 **Pitfalls and viva points:**
-- Not indicated (Atlas draft, not checked): severe contusion without instability; unrecovered head injury; ribs 1 to 2 and 11 to 12 rarely plated (Thoracic 15).
+- Do not fix in haemodynamic instability. Contusion is not a contraindication; brain injury is not an absolute one. Plate ribs 2 to 10 (Thoracic 15; WSES and CWIS 2024).
 - Sternal fracture: work up for blunt cardiac injury; fix only severely displaced unstable fragments (Thoracic 15; TSRA ch. 115).
 - NG39 has no rib fracture recommendation (Thoracic 15).
 
 ## Oesophageal perforation and Boerhaave rupture
 
-**Recognise:** Vomiting, lower chest pain, surgical emphysema (Mackler triad, present in under half; Atlas draft, not checked). Thoracic: emphysema, effusion on either side, tachycardia, sepsis. Iatrogenic injury is the commonest cause. Boerhaave: longitudinal tear, left posterolateral wall, 2 to 6 cm above the diaphragm (Thoracic 15; TSRA ch. 36). Atlas draft: 2 to 3 cm above the junction (not checked).
+**Recognise:** Vomiting, lower chest pain, surgical emphysema (Mackler triad; all three in only about 14%, so never wait for it). Thoracic: emphysema, effusion on either side, tachycardia, sepsis. Iatrogenic injury is the commonest cause. Boerhaave: longitudinal tear, left posterolateral wall, 2 to 6 cm above the diaphragm (Thoracic 15; TSRA ch. 36). Atlas draft: 2 to 3 cm above the junction (not checked).
 
 **First minutes (Thoracic 15; TSRA ch. 36):**
 1. Nil by mouth; broad antibiotics with antifungal cover; resuscitate.

@@ -49,7 +49,7 @@ Primary sources for checking: TSRA Review ch. 40 and 41 (the basis of this tab).
 |---|---|---|
 | Anastomotic dehiscence: timing | Usually days 5 to 10 | FRCS Atlas draft; not checked (TSRA: days to weeks) |
 | Dehiscence: graded response | Minor separation: conservative care, stent or tracheostomy through or below the anastomosis. Major dehiscence: urgent re-operation with muscle flap buttress or a T-tube | FRCS Atlas draft; not checked |
-| Tracheo-innominate fistula: timing | Sentinel bleed typically 1 to 3 weeks after a low tracheostomy | FRCS Atlas draft; not checked |
+| Tracheo-innominate fistula: timing | Sentinel bleed typically 1 to 3 weeks after a low tracheostomy | **Corrected 28 December 2026**: peak 2 to 4 weeks, 75% in the first month (TSRA Clinical Scenarios, Thoracic 12) |
 | Digital compression | The finger-through-the-stoma manoeuvre is called the Utley manoeuvre. If the cuff fails: intubate orally past the stoma, remove the tracheostomy tube, then compress | Name FRCS Atlas draft, not checked; sequence consistent with TSRA ch. 40 |
 
 ### Tracheal tumours

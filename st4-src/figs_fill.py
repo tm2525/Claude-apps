@@ -36342,7 +36342,7 @@ def d44_perf_numbers():
              (['Late presentation', 'repair can still', 'succeed at', '24 to 48 h'], 'ok')]
     for i, (t, cls) in enumerate(cells):
         b += _d44_cell(10 + i * (w + 9.3), y + 4, w, 78, t, cls)
-    b += _d44_note(y + 100, 'Atlas draft (not checked): Boerhaave 2 to 3 cm above the GOJ; Mackler triad present in under half.')
+    b += _d44_note(y + 100, 'Boerhaave: 2 to 4 cm above the GOJ. Full Mackler triad in only about 14% (2025 review).')
     return svg(y + 112, b)
 
 
@@ -40818,12 +40818,12 @@ def d49_ert_limits():
 
 def d49_cardiac_injury():
     b = _d49_hd('Cardiac injury: which chamber, which test, which repair')
-    b += _d49_S(12, 44, 'Penetrating: chamber order (TSRA ch. 114); shares from the FRCS Atlas draft, unchecked', 'start', 'f-h')
+    b += _d49_S(12, 44, 'Penetrating: chamber order (TSRA ch. 114); shares from 1,802 published cases', 'start', 'f-h')
     y = 54
-    for lab, v, cls in [('Right ventricle', (40, 50), 'warn'), ('Left ventricle', (30, 40), 'b1')]:
+    for lab, v, cls in [('Right ventricle', 43, 'warn'), ('Left ventricle', 33, 'b1')]:
         b += _d49_bar(y, lab, v, cls, 60, lab_w=200, span=330, h=18)
         y += 26
-    b += _d49_S(200, y + 12, 'then right atrium, then left atrium', 'start')
+    b += _d49_S(200, y + 12, 'then right atrium 14%, left atrium 5%', 'start')
     y += 34
     b += _d49_S(12, y, 'Blunt valve injury, commonest first (TSRA ch. 114)', 'start', 'f-h')
     y += 10
@@ -40835,9 +40835,9 @@ def d49_cardiac_injury():
     y += 50
     b += _d49_S(12, y, 'Finding it', 'start', 'f-h')
     y += 10
-    b += _d49_lbox(10, y, 345, 98, ['Sensitivity about 100%, specificity 97.3%;', 'false negative if blood drains into a', 'lacerated left pleura (Atlas, unchecked).',
+    b += _d49_lbox(10, y, 345, 98, ['Sensitivity about 100%, specificity 97.3%;', 'but do not trust a negative scan with a', 'left haemothorax (5 of 42 false negatives).',
                                 'Wound in the box + positive FAST: theatre'], 'b1', 'FAST for pericardial fluid')
-    b += _d49_lbox(365, y, 345, 98, ['ECG and troponin; echo if abnormal.', 'RBBB or any heart block needs', 'assessment; a sternal fracture', 'prompts a search'], 'b0',
+    b += _d49_lbox(365, y, 345, 98, ['Normal ECG and normal troponin rule it', 'out (EAST 2012). RBBB or any heart block', 'needs assessment; a sternal fracture', 'prompts a search'], 'b0',
                'Blunt screening')
     y += 116
     b += _d49_S(12, y, 'Repair by wound (TSRA ch. 114)', 'start', 'f-h')
@@ -40949,14 +40949,14 @@ def d49_tbi_decision():
     b += _d49_rect(cx - 26, 172, 52, 40, 'warn', 6) + T(cx, 197, '2 cm', 'f-s')
     b += _d49_S(cx + 40, 150, ['most blunt tears:', 'above the inlet or', 'within 2 cm of', 'the carina'], 'start', 'f-s')
     b += T(cx - 80, 290, 'right main', 'f-s') + T(cx + 80, 290, 'left main', 'f-s')
-    b += _d49_S(cx, 316, ['Arrangement schematic. Within 2.5 cm', '(summary); over 80% within 2.5 cm', '(Atlas, unchecked). Right main more', 'often (Atlas)'], 'middle')
+    b += _d49_S(cx, 316, ['Arrangement schematic. 76% lie within', '2 cm of the carina, 43% in the first', '2 cm of the right main bronchus', '(Kiser 2001)'], 'middle')
     x = 300
-    b += _d49_lbox(x, 40, 410, 82, ['lung that will not re-expand, large continuous', 'leak, stridor, extensive surgical or mediastinal', 'air ("fallen lung" sign, Atlas)'], 'b1',
+    b += _d49_lbox(x, 40, 410, 82, ['lung that will not re-expand, large continuous', 'leak, stridor, extensive surgical or mediastinal', 'air ("fallen lung" sign)'], 'b1',
                'Suspect, then bronchoscope')
-    b += _d49_lbox(x, 130, 200, 128, ['membranous tear under', '2 cm, little leak, lung', 'expanded, no oesophageal', 'injury'], 'ok', 'Watch')
-    b += _d49_lbox(x + 210, 130, 200, 128, ['over one third of the', 'circumference, full-thickness', 'cartilaginous rupture,', 'unexpanded lung, or', 'oesophageal injury'], 'warn',
+    b += _d49_lbox(x, 130, 200, 128, ['tear under 2 cm, cuff', 'beyond it, ventilating', 'well, air drained,', 'no sepsis'], 'ok', 'Watch')
+    b += _d49_lbox(x + 210, 130, 200, 128, ['airway lost, cannot ventilate,', 'sepsis or late presentation;', 'also full-thickness cartilage', 'rupture, unexpanded lung,', 'oesophageal injury (Atlas)'], 'warn',
                'Repair')
-    b += _d49_S(x, 274, 'Watch and repair criteria: FRCS Atlas draft, unchecked', 'start')
+    b += _d49_S(x, 274, 'Criteria: Prokakis 2014; Atlas items not checked', 'start')
     b += _d49_lbox(x, 290, 410, 98, ['Debride; keep the lateral blood supply; interrupted', 'absorbable sutures without tension; vascularised', 'flap; bronchoscopy at 1 week (TSRA ch. 115).',
                                  'Lower injuries: right thoracotomy or clamshell.'], 'b0', 'Repair')
     return svg(402, b)

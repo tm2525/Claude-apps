@@ -508,7 +508,7 @@ Added 18 December 2026. Tests three tracheostomy complications in one case: an a
 
 **Where the notes differ.**
 - Tracheo-innominate fistula operation: chapter, ligation of the innominate artery; "Post-intubation injuries" (TSRA ch. 40) says resect and reconstruct, anatomic or extra-anatomic, with healthy tissue over the suture lines; the FRCS Atlas additions note the drafts' division and oversewing.
-- Timing of TIF: chapter peak 2 to 4 weeks, 75% in the first month; FRCS Atlas additions 1 to 3 weeks (draft, not checked).
+- Timing of TIF: chapter peak 2 to 4 weeks, 75% in the first month; the FRCS Atlas draft said 1 to 3 weeks; use the chapter.
 - Cuff pressure: the chapter gives 30 cmH2O (22 mmHg); the FRCS Atlas additions record the drafts disagreeing on the unit. This is a printed figure from the chapter, not a guideline.
 - Anaesthesia for stenosis: chapter, intravenous without relaxant; "Tracheal resection and reconstruction" (TSRA ch. 41), inhalational without relaxant. Ch. 29 (next case) allows either.
 - Suture: chapter 4-0 absorbable (Vicryl or PDS), interrupted or running; notes single-layer PDS. Suprahyoid gain: chapter 1 to 1.5 cm; ch. 29 1 to 2 cm; Atlas draft 1.5 to 2 cm.

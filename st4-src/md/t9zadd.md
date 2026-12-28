@@ -165,8 +165,8 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (53-chapter me
 Sleeve, lobectomy, segmentectomy, conversion and post-induction hilar fibrosis are already covered here and in Thoracic 2. Nothing new was found on those.
 
 ### Superior sulcus (Pancoast) tumours
-- Evidence for the standard sequence: the Atlas names SWOG 9416 / Intergroup 0160 as the trial behind induction chemoradiotherapy followed by en bloc R0 resection. (FRCS Atlas draft; not checked against a primary source. The sequence itself is confirmed in TSRA ch. 9, PDF p. 100, already in this tab.)
-- Third approach: the anterior transmanubrial approach (Grunenwald) is given as an alternative to Dartevelle's for tumours involving the subclavian vessels. Shaw-Paulson's posterior approach is for posterior, vertebral or T1-root disease. (FRCS Atlas draft; not checked against a primary source)
+- Evidence for the standard sequence: the Atlas names SWOG 9416 / Intergroup 0160 as the trial behind induction chemoradiotherapy followed by en bloc R0 resection. (Checked 28 December 2026: 110 patients, T3 to 4 N0 to 1; complete resection 76%; five-year survival 44% overall, 54% after complete resection (Rusch, J Clin Oncol 2007;25:313, abstract). Single arm, no control group. The sequence itself is confirmed in TSRA ch. 9, PDF p. 100, already in this tab.)
+- Third approach: the anterior transmanubrial approach (Grunenwald) is given as an alternative to Dartevelle's for tumours involving the subclavian vessels. Shaw-Paulson's posterior approach is for posterior, vertebral or T1-root disease. (Checked 28 December 2026: Petrella 2023, in "Superior sulcus approaches" (this tab))
 
 ### Chest wall invasion (T3)
 | Point | FRCS Atlas draft | Primary source |

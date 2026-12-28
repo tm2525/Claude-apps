@@ -134,13 +134,13 @@ Advance one grade for multiple penetrating wounds to one chamber or for injury t
 ## Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds
 Added 20 November 2026 after comparing the FRCS Atlas HTML builds (53-chapter merger ch. 43; 42-chapter merger ch. 29; 42-chapter merger ch. 32 and 53-chapter ch. 42 for oesophageal perforation; Consolidated ch. 39 and 48; index_5 and Thoracic-and-Congenital trauma and perforation parts) with this tab. Only points not already in the ST4 course are listed; each says whether it was checked against a primary source.
 
-Primary sources for checking: TSRA Review ch. 115 and ch. 36, and the EAST 2012 flail chest guideline (all already in this tab or Thoracic 7). None of them contains the extra figures below, so nearly all rows are unchecked. Penetrating cardiac trauma in the Atlas builds (31-chapter updater ch. 30) belongs with the cardiac tabs and is not repeated here.
+Primary sources for checking: TSRA Review ch. 115 and ch. 36, and the EAST 2012 flail chest guideline (all already in this tab or Thoracic 7). None of them contains the extra figures below, so nearly all rows were unchecked when added; many were settled on 28 December 2026 and say so. Penetrating cardiac trauma in the Atlas builds (31-chapter updater ch. 30) belongs with the cardiac tabs and is not repeated here.
 
 ### Where the Atlas drafts disagree with the primary source
 | Topic | Primary source (already in this tab) | What the FRCS Atlas draft states |
 |---|---|---|
 | Ongoing drain loss sending a patient to theatre | TSRA ch. 115: over 250 mL an hour for 2 to 4 hours (ch. 114: 200 mL an hour) | 200 mL an hour for 2 to 4 hours; over 150 mL an hour in elderly or frail patients; or immediate output over 20 mL/kg as an alternative to 1,500 mL |
-| Retained haemothorax: timing of VATS | TSRA ch. 115: VATS within 72 hours (level II) | Early VATS within 3 to 5 days; defined as over 300 to 500 mL of clotted blood on CT after drainage |
+| Retained haemothorax: timing of VATS | TSRA ch. 115: VATS within 72 hours (level II) (EAST 2021, now the best answer: within **4 days**) | Early VATS within 3 to 5 days; defined as over 300 to 500 mL of clotted blood on CT after drainage |
 | Tracheobronchial injury: distance from carina | TSRA ch. 115: within 2 cm of the carina | Over 80% within 2.5 cm of the carina |
 | Trauma pneumonectomy mortality | TSRA ch. 115: over 50% | Over 50 to 70%, mostly acute RV failure |
 | Blunt diaphragmatic rupture: approach for chronic hernia | TSRA ch. 115: either approach; chest avoids adhesions | Thoracotomy (safe adhesiolysis from lung and pericardium); laparotomy for acute injury (consistent) |
@@ -150,44 +150,44 @@ Primary sources for checking: TSRA Review ch. 115 and ch. 36, and the EAST 2012 
 |---|---|---|
 | Hidden six | Potentially lethal injuries sought in the secondary survey. The 42-chapter draft lists blunt aortic injury, tracheobronchial disruption, blunt cardiac injury, oesophageal rupture, diaphragmatic rupture and simple haemo- or pneumothorax (other versions of this list include pulmonary contusion instead) | FRCS Atlas draft; not checked |
 | Most chest trauma is managed without thoracotomy | Over 85% of blunt and penetrating chest injuries need only airway care, analgesia and a chest drain | FRCS Atlas draft; not checked |
-| Drain for massive haemothorax | Large-bore 28 to 32F in the 5th space between anterior and mid-axillary lines, with cell salvage or autotransfusion ready | FRCS Atlas draft; not checked |
-| Resuscitative thoracotomy in blunt arrest | Survival without signs of life under 1 to 2% | FRCS Atlas draft; not checked (TSRA ch. 114 indication times already in this tab) |
+| Drain for massive haemothorax | Large-bore 28 to 32F in the 5th space between anterior and mid-axillary lines, with cell salvage or autotransfusion ready | Checked in part 28 December 2026: 28 to 32F did as well as 36 to 40F in 353 trauma drains (Inaba 2012, abstract). In a stable patient EAST 2021 conditionally prefers a 14F or smaller pigtail. The 5th space site is already in this tab; cell salvage not checked |
+| Resuscitative thoracotomy in blunt arrest | Survival without signs of life under 1 to 2% | Checked in part 28 December 2026: EAST 2015 conditionally recommends **against** emergency thoracotomy in blunt pulseless patients without signs of life; survival with signs of life was 4.6% of 454 (Seamon, J Trauma 2015;79:159, abstract and summary). The 1 to 2% figure was not seen (TSRA ch. 114 indication times already in this tab) |
 
 ### Tracheobronchial injury
 | Point | Detail | Provenance |
 |---|---|---|
-| Side | Right main bronchus injured more often than left | FRCS Atlas draft; not checked |
-| Fallen lung sign | With complete main bronchus transection the collapsed lung drops inferiorly and laterally away from the hilum on CXR or CT | FRCS Atlas draft; not checked |
-| Who can be managed without repair | Small (under 2 cm) membranous tears with little air leak, an expanded lung and no oesophageal injury | FRCS Atlas draft; not checked |
-| Who needs repair | Over one third of the circumference, full-thickness cartilaginous rupture, unexpanded lung, or oesophageal injury. Right posterolateral thoracotomy for trachea, carina and right bronchus; left thoracotomy for distal left main bronchus; interrupted absorbable sutures with intercostal muscle or pericardial fat buttress | Approaches and suture technique consistent with TSRA ch. 115; size thresholds FRCS Atlas draft, not checked |
+| Side | Right main bronchus injured more often than left | Checked 28 December 2026: 43% of blunt tears lay in the first 2 cm of the right main bronchus, and 76% within 2 cm of the carina (Kiser, Ann Thorac Surg 2001, abstract) |
+| Fallen lung sign | With complete main bronchus transection the collapsed lung drops inferiorly and laterally away from the hilum on CXR or CT | Checked 28 December 2026: the lung falls below its hilar attachment, down and **posteriorly**; rare but diagnostic (Prokakis, J Cardiothorac Surg 2014;9:117, web extraction) |
+| Who can be managed without repair | Small (under 2 cm) membranous tears with little air leak, an expanded lung and no oesophageal injury | Checked 28 December 2026: under 2 cm, secure airway with the cuff beyond the tear, adequate ventilation, pleural air drained, emphysema not increasing, no sepsis (Prokakis 2014). These are mainly iatrogenic tears |
+| Who needs repair | Over one third of the circumference, full-thickness cartilaginous rupture, unexpanded lung, or oesophageal injury. Right posterolateral thoracotomy for trachea, carina and right bronchus; left thoracotomy for distal left main bronchus; interrupted absorbable sutures with intercostal muscle or pericardial fat buttress | Approaches and suture technique consistent with TSRA ch. 115; checked in part 28 December 2026: Prokakis 2014 operates for loss of airway, inadequate ventilation, sepsis or late presentation. The "one third of the circumference" threshold was **not found** |
 
 ### Rib fixation (SSRF) in current teaching
 This tab and Thoracic 7 hold EAST 2012, which predates the fixation trials; the course marks later fixation guidance as memory. The Atlas drafts give the following, attributed to Chest Wall Injury Society and EAST guidance. None of it could be checked against a primary source here.
 | Point | Detail |
 |---|---|
-| Timing | Early, ideally within 48 to 72 hours, before callus and sepsis |
+| Timing | Within 48 to 72 hours (checked 28 December 2026: WSES and CWIS 2024, grade A); if early surgery is contraindicated, within 3 to 7 days (grade B) |
 | Implant | Pre-contoured titanium locking plates |
 | Indication: flail | Clinical or radiographic flail chest; in ventilated flail patients, fewer ventilator days, less ICU time, pneumonia and tracheostomy, and lower mortality |
 | Indication: non-flail | Three or more bicortically displaced fractures with refractory pain, failing incentive spirometry, respiratory deterioration, deformity or impaling fragments, or failure to wean (corrected 21 November 2026: EAST 2017 makes no recommendation for non-flail fractures, and two RCTs in non-ventilated non-flail patients found no benefit — see the rib fixation section added today) |
 | On the way out | Fixation at a thoracotomy done for another reason |
-| Not indicated | Severe contusion without mechanical instability; severe unrecovered head injury that will prevent extubation; mild undisplaced fractures controlled with analgesia |
-| Ribs rarely plated | 1 to 2 and 11 to 12 |
+| Not indicated | **Corrected 28 December 2026**: the 2024 WSES and CWIS position paper says pulmonary contusion is **not** a contraindication and brain injury is not an absolute one; decide case by case (both grade B). Haemodynamic instability is the clear reason not to fix (grade D). The Atlas listed severe contusion and unrecovered head injury |
+| Ribs rarely plated | 1, 11 and 12 (corrected 28 December 2026: the position paper considers ribs 2 to 10; the Atlas excluded rib 2) |
 | Combine | VATS evacuation of retained haemothorax at the same operation |
 
 ### Diaphragm
 | Point | Detail | Provenance |
 |---|---|---|
 | Side | Blunt rupture 75 to 80% left, because the liver protects the right | Left predominance checked (TSRA ch. 29: 75% left, in Thoracic 13); mechanism FRCS Atlas draft, not checked |
-| Sign | Nasogastric tube curling into the left hemithorax | FRCS Atlas draft; not checked |
+| Sign | Nasogastric tube curling into the left hemithorax | Checked in part 28 December 2026: the sign is described for congenital hernia (Thoracic 13) and gastric volvulus (Thoracic 18) in these notes; no trauma source read |
 
 ### Oesophageal perforation
 | Point | Detail | Provenance |
 |---|---|---|
-| Mackler triad | Vomiting, lower chest pain, subcutaneous emphysema; present in under half | FRCS Atlas draft; not checked |
-| Boerhaave site | 2 to 3 cm above the gastro-oesophageal junction | FRCS Atlas draft; not checked (TSRA ch. 36 in this tab: 2 to 6 cm above the diaphragm) |
-| Contrast | Never barium first: it causes severe mediastinitis | FRCS Atlas draft; not checked (TSRA ch. 36: water-soluble first, thin barium if suspicion remains) |
+| Mackler triad | Vomiting, lower chest pain, subcutaneous emphysema; present in under half | **Corrected 28 December 2026**: one 2025 review puts the full triad at only about 14% (PMC12443452, web extract). Never wait for it |
+| Boerhaave site | 2 to 3 cm above the gastro-oesophageal junction | Checked 28 December 2026: a 2025 review gives 2 to 4 cm above the junction (PMC12443452, web extract). The two landmarks describe the same area (TSRA ch. 36 in this tab: 2 to 6 cm above the diaphragm) |
+| Contrast | Never barium first: it causes severe mediastinitis | The order is checked (TSRA ch. 36: water-soluble first, thin barium if suspicion remains) |
 | Antifungal choice | Fluconazole or caspofungin | FRCS Atlas draft; not checked |
-| Pittsburgh Perforation Severity Score | Used to stratify; a contained perforation in a stable non-septic patient with a score of 2 or less can be treated non-operatively or endoscopically | FRCS Atlas draft; not checked |
+| Pittsburgh Perforation Severity Score | Used to stratify; a contained perforation in a stable non-septic patient with a score of 2 or less can be treated non-operatively or endoscopically | Checked in part 28 December 2026: scores run 0 to 18; low is 2 or less, middle 3 to 5, high over 5, and high scores were 3.37 times likelier to have surgery (Schweigert 2016, 269 patients, abstract). A low score does not by itself mean no operation: at Cleveland over half of those scoring 2 or less had a primary repair |
 | Endoscopic options | Covered stent or endoscopic vacuum therapy (EndoVAC, Eso-SPONGE) for contained, non-septic perforations | FRCS Atlas draft; not checked (TSRA ch. 37 stent role in Thoracic 18) |
 | Repair detail | Myotomy to expose the full mucosal tear because the mucosa always tears further than the muscle; two-layer repair over a bougie; buttress with intercostal muscle, pericardial fat, omentum or a Thal fundic patch; jejunostomy | Bougie and flap buttress checked (TSRA ch. 36); "mucosa tears further" rationale and Thal patch FRCS Atlas draft, not checked |
 
@@ -205,14 +205,14 @@ Primary source for checking: TSRA Review 3rd ed., ch. 114 (Luc, Skarsgard), alre
 ### Additions
 | Point | Detail | Provenance |
 |---|---|---|
-| How often each chamber is hit | Right ventricle about 40 to 50% (it forms most of the front of the heart), left ventricle about 30 to 40%, then right atrium and left atrium | Order checked: TSRA ch. 114, PDF p. 864 (RV > LV > RA > LA, already here). Percentages FRCS Atlas draft, not checked |
+| How often each chamber is hit | Right ventricle about 40 to 50% (it forms most of the front of the heart), left ventricle about 30 to 40%, then right atrium and left atrium | Order checked: TSRA ch. 114, PDF p. 864 (RV > LV > RA > LA, already here). Percentages checked 28 December 2026: 1,802 cases, right ventricle 43%, left 33%, right atrium 14%, left 5% (review in McGill J Med); a later series gave 45.9, 40.3, 10.1 and 0.9% (Arch Surg 2011;146:1061, abstract) |
 | Two ways to present | Tamponade (Beck's triad) or haemorrhage into the pleura. Tamponade buys time by limiting exsanguination | Two presentations checked: TSRA ch. 114, PDF p. 864 (most arrive in extremis from tamponade or haemorrhage). "Buys time" FRCS Atlas draft, not checked |
-| FAST pitfall | A false-negative eFAST for haemopericardium when pericardial blood drains into a lacerated left pleura | FRCS Atlas draft; not checked (TSRA gives sensitivity about 100% with trained examiners, already here) |
-| Temporary control at resuscitative thoracotomy | Digital pressure, or a Foley balloon catheter in the wound, taking care not to enlarge the tear | Pressure checked: TSRA ch. 114, PDF p. 867 (pressure or atraumatic clamps until bypass). Foley balloon FRCS Atlas draft, not checked |
+| FAST pitfall | A false-negative eFAST for haemopericardium when pericardial blood drains into a lacerated left pleura | Checked 28 December 2026: in one series of penetrating heart wounds 37 scans were positive and 5 falsely negative; all 5 had a left haemothorax (NEJM Journal Watch summary, 2010). With a left haemothorax do not trust a negative scan (TSRA gives sensitivity about 100% with trained examiners, already here) |
+| Temporary control at resuscitative thoracotomy | Digital pressure, or a Foley balloon catheter in the wound, taking care not to enlarge the tear | Pressure checked: TSRA ch. 114, PDF p. 867 (pressure or atraumatic clamps until bypass). Foley balloon checked 28 December 2026: TSRA Clinical Scenarios ch. 52, this tab |
 | Coronary injury in blunt trauma | Laceration, thrombosis or dissection. Acute coronary syndrome after blunt cardiac injury: consider catheterisation with stenting, or bypass, ideally as a multidisciplinary decision | Checked: TSRA ch. 114, PDF pp. 863 and 867 |
-| Blunt chamber rupture | Most often the right atrial appendage or right ventricle; also valve rupture | Valve rupture checked: TSRA ch. 114, PDF p. 863 (aortic > mitral > tricuspid > pulmonary, already here). TSRA lists right ventricle and either atrium among ruptured chambers (AAST scale, PDF p. 862) but gives no ranking; "right atrial appendage first" FRCS Atlas draft, not checked |
-| Ruling out blunt cardiac injury | Normal ECG plus normal troponin effectively excludes significant blunt cardiac injury | FRCS Atlas draft; not checked (TSRA refers to the EAST screening algorithm but does not reproduce it) |
-| Before discharge after repair | Transthoracic echo to exclude a missed traumatic VSD, valve injury or pericardial effusion | Septal and valve injury as penetrating lesions checked: TSRA ch. 114, PDF p. 864. Routine echo before discharge FRCS Atlas draft, not checked |
+| Blunt chamber rupture | Most often the right atrial appendage or right ventricle; also valve rupture | Valve rupture checked: TSRA ch. 114, PDF p. 863 (aortic > mitral > tricuspid > pulmonary, already here). TSRA lists right ventricle and either atrium among ruptured chambers (AAST scale, PDF p. 862) but gives no ranking; Checked in part 28 December 2026: in one series right atrium 40.6%, right ventricle 31.3%, left atrium 25%, left ventricle 12.5% (PMC1358255); within the right atrium the appendage is the commonest site (J Cardiothorac Surg 2019, review of 75 cases). Rates vary widely between series |
+| Ruling out blunt cardiac injury | Normal ECG plus normal troponin effectively excludes significant blunt cardiac injury | Checked 28 December 2026: EAST 2012, level 2: a normal ECG **and** normal troponin I rule it out; ECG alone does not. A normal ECG with raised troponin still needs monitoring (TSRA refers to the EAST screening algorithm but does not reproduce it) |
+| Before discharge after repair | Transthoracic echo to exclude a missed traumatic VSD, valve injury or pericardial effusion | Septal and valve injury as penetrating lesions checked: TSRA ch. 114, PDF p. 864. Checked in part 28 December 2026: follow-up echo found effusions, wall motion abnormality, valve injury and pseudoaneurysm (Arch Surg 2011;146:1061, abstract). A rule for routine echo was not seen |
 | Major coronary laceration | Do not attempt definitive repair without bypass if distal myocardium is threatened; small distal branches can be tied | Consistent with TSRA ch. 114, PDF p. 867 (close and graft with vein; tie small branches), already here |
 
 ### Worked case (from the Atlas; answers checked against TSRA ch. 114 where stated)

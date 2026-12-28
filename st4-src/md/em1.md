@@ -112,7 +112,7 @@ Sources: ICS/FICM "Guidance for: Tracheostomy care", August 2020 (full text read
 
 ## Tracheo-innominate fistula bleeding
 
-**Recognise:** any sentinel bleed after a low tracheostomy or tracheal surgery is this until bronchoscopy shows otherwise; then massive haemoptysis (Thoracic 12; TSRA ch. 40; Thoracic 9, Tapias and Mathisen 2018). A large bleed from a mature stoma is a fistula until proved otherwise (Cardiac 13; TSRA Primer). Typically 1 to 3 weeks after tracheostomy (Atlas draft, unchecked). Distinguish from granulation bleeding or irritation: bronchoscopy with temporary removal of the tube (TSRA ch. 40, re-read 3 December 2026).
+**Recognise:** any sentinel bleed after a low tracheostomy or tracheal surgery is this until bronchoscopy shows otherwise; then massive haemoptysis (Thoracic 12; TSRA ch. 40; Thoracic 9, Tapias and Mathisen 2018). A large bleed from a mature stoma is a fistula until proved otherwise (Cardiac 13; TSRA Primer). Peak 2 to 4 weeks after tracheostomy, 75% in the first month (Thoracic 12; TSRA Clinical Scenarios). Distinguish from granulation bleeding or irritation: bronchoscopy with temporary removal of the tube (TSRA ch. 40, re-read 3 December 2026).
 
 **First minutes:** cuff, finger, tube, theatre (Thoracic 12; TSRA ch. 40):
 1. Overinflate the tracheostomy cuff.
@@ -157,7 +157,7 @@ Sources: TSRA ch. 40 (on disk, full text); StatPearls "Tracheoinnominate fistula
 
 ## Massive haemoptysis
 
-**Recognise:** about 150 mL in 24 hours or over 100 mL an hour; the risk of asphyxia matters more than the volume (Thoracic 17; TSRA ch. 22). Atlas draft: over 100 to 600 mL in 24 hours, or any volume threatening asphyxia (unchecked). Causes seen by surgeons: lung cancer, bronchiectasis, tuberculosis, abscess, aspergilloma (Thoracic 17).
+**Recognise:** about 150 mL in 24 hours or over 100 mL an hour; the risk of asphyxia matters more than the volume (Thoracic 17; TSRA ch. 22). Published definitions run from 100 to 1,000 mL in 24 hours. Causes seen by surgeons: lung cancer, bronchiectasis, tuberculosis, abscess, aspergilloma (Thoracic 17).
 
 **First minutes** (Thoracic 17; TSRA ch. 22):
 1. Bleeding side down. Known pathology guides the side, because spill-over confuses the examination.
@@ -168,7 +168,7 @@ Sources: TSRA ch. 40 (on disk, full text); StatPearls "Tracheoinnominate fistula
 6. CT when stable, without then with contrast.
 
 **Then:**
-- Bronchial artery embolisation without delay: the most effective first treatment, even when no source is seen (Thoracic 17; TSRA ch. 22). Controls over 80 to 90% (Atlas draft, unchecked).
+- Bronchial artery embolisation without delay: the most effective first treatment, even when no source is seen (Thoracic 17; TSRA ch. 22). Stops bleeding at once in 70 to 99%; 10 to 57% recur (Panda 2017).
 - Planned resection, usually lobectomy, after control, because re-bleeding is common (Thoracic 17; TSRA ch. 22).
 - Operate during bleeding only for trauma, pulmonary artery rupture or tracheo-innominate fistula (Thoracic 17; TSRA ch. 22). Atlas adds bleeding that fails or recurs after embolisation, and a Rasmussen aneurysm (unchecked).
 
@@ -470,7 +470,7 @@ Source: Bajaj, Sachdeva and Deepak, "Foreign body aspiration", J Thorac Dis 2021
 | Distal left main bronchus | Left thoracotomy | (Thoracic 15; Atlas) |
 
 - Repair: debride; mobilise only in front of the trachea or between trachea and oesophagus to keep the lateral blood supply; interrupted absorbable sutures without tension; vascularised flap (intercostal muscle, pericardium, pericardial fat, pleura, azygos stump); nasogastric tube to protect the oesophagus; bronchoscopy at 1 week (Thoracic 15; TSRA ch. 115).
-- Non-operative (Atlas, unchecked): membranous tear under 2 cm, little leak, expanded lung, no oesophageal injury. Repair needed (Atlas, unchecked): over one third of the circumference, full-thickness cartilaginous rupture, unexpanded lung, oesophageal injury.
+- Non-operative: tear under 2 cm, cuff beyond it, ventilating well, air drained, no sepsis (Prokakis 2014). Repair: loss of airway, inadequate ventilation, sepsis or late presentation (Prokakis 2014); Atlas adds, not checked, over one third of the circumference, full-thickness cartilaginous rupture, unexpanded lung, oesophageal injury.
 
 **Pitfalls and viva points:**
 - Look for the oesophageal injury: contrast swallow then CT (Thoracic 15; TSRA ch. 115).
