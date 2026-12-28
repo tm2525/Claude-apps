@@ -760,7 +760,7 @@ After cardioplegia, over 6.5 to 7 mmol/L: consider ultrafiltration, calcium or i
 - Reversing polarity, a skin indifferent electrode, and isoprenaline for pacing failure.
 - Steroids in vasoplegia; rhythm management specific to RV failure.
 - A guideline statement on stroke imaging and thrombectomy after cardiac surgery (Atlas draft and a scoping review only).
-- Still marked unchecked in the notes: the vasoplegia figures, the systolic 120 to 130 target for medical bleeding, the RV pressure figures, the tamponade-in-dissection drainage rule, the no-thrombolysis rule in dissection.
+- Still marked unchecked in the notes: the systolic 120 to 130 target for medical bleeding, the RV pressure figures, the tamponade-in-dissection drainage rule, the no-thrombolysis rule in dissection.
 
 
 ## Gaps filled (13 December 2026): where to put the internal paddles

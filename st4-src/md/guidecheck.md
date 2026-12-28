@@ -306,6 +306,38 @@ A short search for what had changed since 23 December, and for trials the notes 
 
 This was a targeted search. It was not a full repeat of the 15 December review.
 
+## FRCS Atlas lines checked on 28 December 2026
+
+The Atlas drafts put many statements into the cardiac tabs with the label "not checked against a primary source". This round settled 55 of them. "Read as" says how each source was read.
+
+**Wrong or misleading in the Atlas draft: now corrected**
+
+| Topic | Atlas draft | Say this | Source, read as |
+|---|---|---|---|
+| No-touch vein harvest (Cardiac 5) | "Slightly more" leg wound trouble | Leg wounds needing surgery 10.3% against 4.3% | 2024 ESC/EACTS conduit consensus, in the notes |
+| Cardiac metastases (Cardiac 16) | 20 to 40 times commoner than primary tumours | 20 to 30 times | Course-day page |
+| INTERMACS nickname (Cardiac 15) | 4 to 7 "walking wounded" | Profile 6 only. Elective window is 3 and 4 | ESC 2026 heart failure guideline, Figure 17, in the notes |
+| SVC tear at lead extraction (Cardiac 18) | 1 to 2% | Under 0.5% (maker's figure). Survival 88.2% with a balloon properly used, 56.9% without | Azarrafiy 2019, abstract; maker's brochure |
+| INSTEAD-XL (Cardiac 6) | Aortic death only | All-cause death was **not** significantly different: 11.1% against 19.3%, p 0.13 | Nienaber 2013, abstract |
+| IMPROVE-AD (Cardiac 6) | Four-year endpoint | A 2025 review says six years; protocol not read | J Cardiovasc Surg 2025, abstract |
+
+**Confirmed: the main ones**
+
+| Topic | Figure | Source, read as |
+|---|---|---|
+| CABACS | Stroke or death at 30 days 18.5% combined against 9.7% CABG alone; underpowered | Weimar 2017, Knipp 2022, abstracts |
+| CORONARY | 23.1% off-pump against 23.6% on-pump at 4.8 years | Lamy 2016, abstract |
+| CTSN ablation | Free of AF 63.2% against 29.4%; pacemakers 21.5 against 8.1 per 100 patient-years | Gillinov 2015, abstract and ACC summary |
+| STICH hypothesis 2 | Volume index down 19% against 6%; no outcome gain | NEJM 2009, web extract |
+| TAVI explant against redo | 30-day death 13.6% against 3.4% | Tang 2023, abstract |
+| SVS 2026 blunt aortic injury | Grade table and brain injury advice match | Published summary, not the full text |
+| Fenestrated and branched repair | Early death 2.7%; 5-year death 45.7%; reintervention 40.3% | Oderich 2024, abstract |
+| MAGIC criteria | Definitions match | Lyons 2016, abstract |
+| Pulmonary endarterectomy | 20 minutes at a time at about 20 °C; no routine tricuspid repair | Madani 2016, web extraction |
+| Vasoplegia | Pressure under 65, index over 2.2, resistance under 800; definitions vary | ICVTS 2025, web extract |
+
+**Searched or considered, still open:** the ESVS 2026 graft infection recommendations (the guideline exists, its text was not read); V/Q sensitivity of 96%; the 60 mL/m² threshold for ventricular reconstruction; "about 70%" obstruction in hypertrophic cardiomyopathy; free-wall rupture as 10 to 15% of infarct deaths; the drug list for antibody-mediated rejection. Lines still labelled "not checked" elsewhere have not been looked at in this round.
+
 ## Conflicts between sources, worked through 24 December 2026
 
 The flashcard check on 23 December found places where two sources, or two parts of these notes, disagreed. Each is corrected where it stands; this table is the short answer.

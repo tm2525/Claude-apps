@@ -4173,7 +4173,7 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Ma
 
 Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Master-Updater-14-Chapters, chapter "Blunt thoracic aortic injury (BTAI)"; trauma chapters in the 42- and 53-chapter mergers; short section in FRCS-Atlas-Consolidated) with this tab. Only points not already in the ST4 course are listed; each says whether it was checked against a primary source.
 
-**The 2026 SVS focused update, as the Atlas reports it** (DuBose et al; described as updating the 2011 SVS guideline with 13 recommendations). FRCS Atlas draft; not checked against a primary source: the SVS document is not among the sources available here.
+**The 2026 SVS focused update, as the Atlas reports it** (DuBose et al; described as updating the 2011 SVS guideline with 13 recommendations). Checked 28 December 2026: against a published summary of its recommendations, not the full text (Guideline Central; SVS, 24 March 2026). The table matches. Additions: grade II gets at least one scan at 1 to 3 months; left subclavian revascularisation and heparin are case by case. The Atlas list of high-risk grade III features was not in the summary.
 
 | Grade | SVS 2026 per the Atlas | Primary sources already in this tab (checked) |
 |---|---|---|
@@ -4184,12 +4184,12 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Ma
 
 The grade I and II rows conflict with EACTS/STS, ACC/AHA and ESC, which all keep imaging surveillance for grade I and allow repair of high-risk or progressing grade II. Quote the European and American recommendations in the exam; mention the SVS update only as reported.
 
-**Anti-impulse therapy with traumatic brain injury** (FRCS Atlas draft; not checked against a primary source)
+**Anti-impulse therapy with traumatic brain injury** (Checked 28 December 2026: the SVS 2026 summary agrees: against anti-impulse therapy in grade I or II with brain injury, individual joint decisions in grade III)
 - Per the Atlas, SVS 2026 advises **against** anti-impulse therapy in grade I or II injury with concomitant TBI; blood pressure targets follow cerebral perfusion pressure, not the minimal aortic injury.
 - Grade III with TBI or solid-organ injury: timing, pressure targets and heparin dose (reduced-dose or heparin-free TEVAR with severe intracranial haemorrhage) are agreed jointly by trauma, neurosurgery and the aortic team.
 
 **TEVAR technique in young trauma patients** (FRCS Atlas draft; not checked against a primary source unless stated)
-- Steep narrow "gothic" arch: risk of proximal bird-beak and stent-graft collapse. Oversize by the device instructions; sources differ (the Atlas draft says about 10 to 20%, TSRA ch. 59 says under 10% in trauma). Avoid excessive oversizing in a small healthy aorta; avoid excessive oversizing in a small healthy aorta.
+- Steep narrow "gothic" arch: risk of proximal bird-beak and stent-graft collapse. Oversize by the device instructions; sources differ (the Atlas draft says about 10 to 20%, TSRA ch. 59 says under 10% in trauma). Avoid excessive oversizing in a small healthy aorta.
 - Stent-graft collapse presents as upper-body hypertension with absent femoral pulses (pseudocoarctation).
 - Small iliofemoral arteries: check the sheath-to-vessel ratio to avoid iliac avulsion.
 - Spinal cord ischaemia is rare (under 1 to 2%) because coverage is short (10 to 15 cm); routine prophylactic CSF drainage is not indicated.
@@ -4210,10 +4210,10 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Ao
 
 | Trial | What the Atlas adds | Provenance |
 |---|---|---|
-| INSTEAD-XL | Five-year aorta-specific mortality 6.9% with TEVAR against 19.3% with medical therapy alone. Aorta-specific, not all-cause, mortality; patients were stable survivors randomised after the earliest acute phase | FRCS Atlas draft; not checked against a primary source. ACC/AHA 2022 (PDF p79), EACTS/STS 2024 (p27) and ESC 2024 (p91) confirm only "improved 5-year aorta-specific survival and delayed progression", without figures |
-| IMPROVE-AD | Rationale and design paper (2026): planned 1,100-patient pragmatic randomised trial; upfront TEVAR against medical therapy with selective TEVAR; primary endpoint at four years is all-cause mortality plus major aortic complications | FRCS Atlas draft; not checked against a primary source |
-| EARNEST | UK randomised trial: early TEVAR plus best medical therapy and surveillance against best medical therapy and surveillance; five-year composite endpoint (different from IMPROVE-AD) | FRCS Atlas draft; not checked against a primary source |
-| SUNDAY | A further randomised programme on uncomplicated type B, discussed by investigators at an ESVS roundtable (October 2026) | FRCS Atlas draft; not checked against a primary source |
+| INSTEAD-XL | Five-year aorta-specific mortality 6.9% with TEVAR against 19.3% with medical therapy alone. Aorta-specific, not all-cause, mortality; patients were stable survivors randomised after the earliest acute phase | Checked 28 December 2026: 6.9% against 19.3%, p 0.04; progression 27.0% against 46.1%. **All-cause death was not significantly different**: 11.1% against 19.3%, p 0.13 (Nienaber, Circ Cardiovasc Interv 2013;6:407, abstract). ACC/AHA 2022 (PDF p79), EACTS/STS 2024 (p27) and ESC 2024 (p91) confirm only "improved 5-year aorta-specific survival and delayed progression", without figures |
+| IMPROVE-AD | Rationale and design paper (2026): planned 1,100-patient pragmatic randomised trial; upfront TEVAR against medical therapy with selective TEVAR; primary endpoint at four years is all-cause mortality plus major aortic complications | Checked in part 28 December 2026: 1,100 patients, North America, death or major aortic complications, still enrolling. A 2025 review of the three trials gives follow-up as **six** years, not four; the protocol was not read (J Cardiovasc Surg 2025;66:405, abstract) |
+| EARNEST | UK randomised trial: early TEVAR plus best medical therapy and surveillance against best medical therapy and surveillance; five-year composite endpoint (different from IMPROVE-AD) | Checked 28 December 2026: 470 patients, TEVAR in the subacute phase within 3 months, five-year outcomes, recruiting in November 2026 (ISRCTN30838068; HRA summary) |
+| SUNDAY | A further randomised programme on uncomplicated type B, discussed by investigators at an ESVS roundtable (October 2026) | Checked 28 December 2026: Scandinavian trial in the subacute phase: remodelling, safety and long-term survival (J Cardiovasc Surg 2025;66:405, abstract) |
 
 - None of IMPROVE-AD, EARNEST or SUNDAY has reported outcomes. For the viva: a rationale paper, registry entry or roundtable is not an outcome result. (FRCS Atlas draft; not checked against a primary source.)
 
@@ -4242,7 +4242,7 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-De
 
 | Study | Population | Results | Provenance |
 |---|---|---|---|
-| Oderich et al., Circulation 2024 | 1,109 selected patients, elective repair of asymptomatic intact TAAA, 8 prospective non-randomised investigational device studies | Early mortality 2.7%; early major adverse events 20.4%. At 5 years: late aortic rupture 2.7%, all-cause mortality 45.7%, secondary intervention 40.3% | FRCS Atlas draft; not checked against a primary source |
+| Oderich et al., Circulation 2024 | 1,109 selected patients, elective repair of asymptomatic intact TAAA, 8 prospective non-randomised investigational device studies | Early mortality 2.7%; early major adverse events 20.4%. At 5 years: late aortic rupture 2.7%, all-cause mortality 45.7%, secondary intervention 40.3% | Checked 28 December 2026: all figures match (Circulation 2024;150:1343, abstract and ACC summary). Aorta-related death at 5 years was only 3.8% |
 | 2026 observational cohort, long-term FB-EVAR outcomes | 916 analysed; elective and urgent cases | Technical success 93.6% | FRCS Atlas draft; not checked against a primary source |
 
 - For consent: 40.3% secondary intervention is not 40.3% rupture or failure at discharge. Exclusion protects against rupture but leaves a large competing mortality and a large follow-up burden. The Oderich series was not randomised against open repair, surveillance or another device, and does not apply to rupture. The two series used different populations and definitions, so do not compare them head to head. (FRCS Atlas draft.)
@@ -4295,12 +4295,12 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Ma
 - Organisms by timing: early infection is often virulent (S. aureus, Gram-negative bacilli). Late infection includes coagulase-negative staphylococci, streptococci, enterococci, anaerobes and fungi. (FRCS Atlas draft; not checked against a primary source.)
 - INAA: Salmonella is notably aggressive, with rapid growth and rupture. Up to 20–30% of cases are culture-negative, especially if antibiotics started before sampling. (FRCS Atlas draft; not checked against a primary source. EACTS/STS 2024 p66 confirms only that S. aureus, streptococci and Salmonella are the commonest organisms, which is why empirical cover must include Gram-positive cocci and Gram-negative rods.)
 
-**MAGIC criteria in detail** (FRCS Atlas draft; not checked against a primary source. EACTS/STS 2024 p60 confirms only that MAGIC defines major and minor criteria.)
+**MAGIC criteria in detail** (Checked 28 December 2026: Lyons, Eur J Vasc Endovasc Surg 2016;52:758, abstract; all points below match)
 - Three categories: clinical or surgical, radiological, and laboratory. Each has major and minor criteria.
 - **Diagnosed:** one major criterion plus any criterion from a different category. **Suspected:** one major criterion alone, or two minor criteria from different categories.
 - Examples of major criteria: pus or exposed graft at operation, or a fistula (clinical); perigraft fluid **≥3 months** or perigraft gas **≥7 weeks** after implantation, or increasing perigraft gas (radiological); organisms from an explanted graft or a percutaneous aspirate (laboratory).
 
-**ESVS 2026 graft infection guideline as quoted by the Atlas** (FRCS Atlas draft; not checked against a primary source. The ESVS 2026 document is not in the source folder.)
+**ESVS 2026 graft infection guideline as quoted by the Atlas** (Checked in part 28 December 2026: the guideline exists, with 81 recommendations (Lejay, Eur J Vasc Endovasc Surg 2026;72:227). The points below were not checked against its text)
 - Refer every suspected or confirmed intracavitary graft infection to a tertiary centre with an MDT. Add GI or thoracic surgeons, or urologists, when there is a bowel, airway or urinary fistula.
 - Multiphase CTA is the first-line test. If CTA is equivocal in a stable patient, FDG PET/CT or labelled white-cell scintigraphy improves accuracy.
 - Sonication of explanted graft material may be considered, to break up biofilm and improve culture yield.

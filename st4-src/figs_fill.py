@@ -36903,7 +36903,7 @@ def d45_lvad_profile_class():
             b += _d45_cell(x, 34, w, 84, 'warn', desc[i], str(i + 1), 'f-s')
         else:
             b += _d45_cell(x, 34, w, 34, 'b1' if i == 3 else 'b0', [], str(i + 1))
-    b += _d45_cell(313, 74, 397, 44, 'b0', ['4 to 7: resting symptoms to exertion-limited', '("walking wounded")'])
+    b += _d45_cell(313, 74, 397, 44, 'b0', ['4 symptoms at rest, 5 exertion intolerant,', '6 exertion limited ("walking wounded"), 7 NYHA III'])
     y = 126
     b += _d45_cell(10, y, 296, 44, 'ok', ['Profiles 1 to 3: survival benefit'], 'I, A')
     b += _d45_cell(313, y, 94, 44, 'b1', ['may benefit'], 'IIb, B')

@@ -644,7 +644,7 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Ma
 - MRA surveillance after TEVAR can be considered in younger patients with non-ferromagnetic grafts to reduce radiation, provided artefact does not hide the seal zones. (FRCS Atlas draft; not checked against a primary source.)
 - Bird-beak: incomplete apposition of the graft along the inner curve of the proximal seal zone, expected in type III arches with a small radius (EACTS/STS 2024 p51; checked). Measure the proximal seal zone along the inner curve. Report the bird-beak length; the Atlas worked case uses 12 mm next to a type Ia leak (FRCS Atlas draft).
 
-**Graft and native aortic infection on imaging** (FRCS Atlas draft; not checked against a primary source unless stated)
+**Graft and native aortic infection on imaging** (MAGIC criteria checked 28 December 2026 against Lyons 2016; the rest is FRCS Atlas draft, not checked)
 - MAGIC radiological major criteria: perigraft fluid **≥3 months** or perigraft gas **≥7 weeks** after implantation, or increasing perigraft gas. Earlier fluid and gas can be normal after surgery, as this tab already notes.
 - Graft infection: loss of the fat plane between the aorta and the oesophagus or duodenum suggests a secondary fistula. Other signs are an anastomotic pseudoaneurysm and contrast leaking into bowel or airway.
 - Infected native aneurysm: a rapidly enlarging lobulated saccular aneurysm, periaortic stranding, fluid or gas, and erosion of the adjacent vertebral body.
