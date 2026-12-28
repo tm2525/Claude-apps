@@ -148,9 +148,9 @@
  },
  {
   "q": "What CFS level defines frailty, and how does each step affect mortality?",
-  "a": "- Frail if **4 or more** (quoted from EACTS/EAPC 2023, **not checked**)\n- Each step raised medium-term death by **21.2%** (Rockwood 2005)",
+  "a": "- Frail if **4 or more** (EACTS/EAPC 2023, by news report); the scale itself calls 4 vulnerable and **5 mildly frail**\n- Each step raised medium-term death by **21.2%** (Rockwood 2005)",
   "sec": "Clinical Frailty Scale",
-  "src": "Rockwood 2005 abstract; EACTS/EAPC 2023 (not checked)",
+  "src": "Rockwood 2005 abstract; EACTS/EAPC 2023 by news report, checked in part 28 Dec 2026, paper not opened",
   "tag": "number"
  },
  {

@@ -191,7 +191,7 @@ Added 21 November 2026 from Kaul P. Sternal reconstruction after post-sternotomy
 
 ### Diagnosis
 - Clinical: pain on coughing, persistent discharge, a mobile sternum, fever and malaise.
-- CT showing sternal disruption with retrosternal fluid and air is diagnostic (Kaul). Gas and fluid are normal for two to three weeks after surgery (already in Cardiac 9), so early CT needs care. Culture pus or an aspirate to direct antibiotics.
+- CT showing sternal disruption with retrosternal fluid and air is diagnostic (Kaul). Gas and fluid can be normal for several weeks after surgery (Cardiac 9; corrected 28 December 2026), so early CT needs care. Culture pus or an aspirate to direct antibiotics.
 - Sternal instability or exposed wires or bone mean open mediastinal exploration (TSRA ch. 118).
 
 ## Deep sternal wound infection: debridement, negative-pressure therapy and flap closure

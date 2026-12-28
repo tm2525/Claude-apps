@@ -512,9 +512,9 @@
  },
  {
   "q": "How should phase II data like MDT-BRIDGE be quoted?",
-  "a": "- MDT-BRIDGE: resection in **74.6%**; R0 **96.2% of those operated on**, not of all enrolled\n- **Give the denominator**: high R0 among operated says nothing about those who never reached surgery",
+  "a": "- MDT-BRIDGE (142 patients, single arm, median follow-up 10.9 months): resection in **74.6%**; R0 **96.2% of those operated on**, not of all enrolled\n- **Give the denominator**: high R0 among operated says nothing about those who never reached surgery",
   "sec": "Trials from the Atlas evidence lists: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 16; news report of MDT-BRIDGE, 30 Oct 2026, checked 28 Dec 2026; paper not read",
   "tag": "viva"
  },
  {

@@ -57,9 +57,9 @@
  },
  {
   "q": "Why must CT of the root and ascending aorta be ECG-gated?",
-  "a": "The root moves several millimetres each beat. An ungated scan blurs it, makes root diameters unreliable, and produces a double contour in the ascending aorta that can mimic a dissection flap. The arch and descending aorta move little and do not need gating.",
+  "a": "The root moves several millimetres each beat. An ungated scan blurs it, makes root diameters unreliable, and produces a double contour in the ascending aorta that can mimic a dissection flap. The arch and descending aorta move less, but ESC 2024 recommends ECG-triggered CT for the whole aorta, above all the root and ascending part (I, C).",
   "sec": "2. How and where to measure",
-  "src": "Cardiac 9 tab; ESC 2024 section 5.4",
+  "src": "Cardiac 9; ESC 2024 section 5.4, corrected 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -570,7 +570,7 @@
   "q": "Pitfall: \"The cusps look perfect for valve-sparing, so let's operate on this 44 mm root.\" How do you respond?",
   "a": "Keep three decisions separate: is repair indicated, how much aorta to replace, can the valve be kept. Favourable valve-sparing anatomy does not justify operating on a small low-risk root. Consent for the fallback (composite graft) and agree beforehand what converts the plan.",
   "sec": "14. Viva pitfalls",
-  "src": "Cardiac 6 tab (FRCS Atlas draft, not checked against a primary source)",
+  "src": "Cardiac 6; thresholds v EACTS/STS 2024 and ESC 2024, checked 28 Dec 2026",
   "tag": "viva"
  },
  {

@@ -162,9 +162,9 @@
  },
  {
   "q": "Bilateral lung adenocarcinomas in one patient: why does the multifocal vs metastatic call matter?",
-  "a": "- Differential: multifocal adenocarcinoma or **synchronous primaries**\n- Metastatic: palliative systemic therapy, prognosis ~12–18 months (9–12 with doublet chemo; not checked)\n- If two lesions judged synchronous: resect both, or SABR to one or both\n- **Calling it metastatic removes a curative option**",
+  "a": "- Differential: multifocal adenocarcinoma or **synchronous primaries**\n- Metastatic: palliative systemic therapy, no single prognosis figure fits; in squamous disease median survival 11.3 months with chemo, 15.9 with pembrolizumab added (KEYNOTE-407)\n- If two lesions judged synchronous: resect both, or SABR to one or both\n- **Calling it metastatic removes a curative option**",
   "sec": "Case 7: cystic lesion with a mural nodule, and a second lesion",
-  "src": "MDT course case 7 (prognosis figures not checked)",
+  "src": "MDT course case 7; KEYNOTE-407, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -421,9 +421,9 @@
  },
  {
   "q": "Where did the course notes differ from published sources on EBUS NPV, benign resection rate and over-80s SABR data?",
-  "a": "- EBUS NPV noted 0.85–0.9; slide deck quotes 94.6% (prevalence-dependent); ASTER 94% is **sensitivity, not NPV**\n- Benign resection: 5% UK in one place, ~10% or less acceptable elsewhere\n- Over-80s JCO gap noted ~4%: SORT gives **4.3 points (−3.7 to 12.3, p = 0.62), not significant**\n- Metastatic prognosis 12–18 months: not checked",
+  "a": "- EBUS NPV noted 0.85–0.9; slide deck quotes 94.6% (prevalence-dependent); ASTER 94% is **sensitivity, not NPV**\n- Benign resection: 5% UK in one place, ~10% or less acceptable elsewhere\n- Over-80s JCO gap noted ~4%: SORT gives **4.3 points (−3.7 to 12.3, p = 0.62), not significant**\n- Metastatic prognosis noted 12–18 months: no single figure fits; KEYNOTE-407 (squamous) 11.3 v 15.9 months",
   "sec": "Where my notes differ from published sources",
-  "src": "Notes' comparison table (corrected 29 Nov 2026)",
+  "src": "Notes' comparison table (corrected 29 Nov 2026); KEYNOTE-407, checked in part 28 Dec 2026",
   "tag": "viva"
  },
  {
@@ -505,9 +505,9 @@
  },
  {
   "q": "How is an anterior mediastinal mass classified and what is the differential?",
-  "a": "- ITMIG three compartments: **prevascular, visceral, paravertebral**\n- Slides: prevascular 50–60% of mediastinal tumours, others ~25% each (not checked)\n- **Four Ts**: thymic tumour, teratoma/germ cell, \"terrible\" lymphoma, thyroid\n- Not lung cancer: thymic tumours staged after resection by TNM (thymic) and Masaoka–Koga",
+  "a": "- ITMIG three compartments: **prevascular, visceral, paravertebral**\n- **Four Ts**: thymic tumour, teratoma/germ cell, \"terrible\" lymphoma, thyroid\n- Not lung cancer: thymic tumours staged after resection by TNM (thymic) and Masaoka–Koga",
   "sec": "MDT course case 12: anterior mediastinal mass found on lung screening",
-  "src": "ST4 course slides 125–140 (fictional case)",
+  "src": "Thoracic 5, 8; ITMIG; course slides 125–140; share by compartment: no source found",
   "tag": "classification"
  },
  {

@@ -395,7 +395,7 @@
   "q": "What is the oxygen delivery equation?",
   "a": "DO2 = cardiac output × (**1.34 × Hb × SaO2 + 0.003 × PaO2**)\nMultiply by **10** to convert per decilitre to per litre",
   "sec": "Ward call: tachycardia",
-  "src": "Formula from memory; checked 25 Nov 2026 vs TSRA ch. 122",
+  "src": "Cardiac 13; TSRA ch. 122 (content formula), checked 25 Nov 2026",
   "tag": "physiology"
  },
  {

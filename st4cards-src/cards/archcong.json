@@ -127,9 +127,9 @@
  },
  {
   "q": "What triggers pulmonary valve replacement after Fallot repair, and what must be checked at operation?",
-  "a": "Triggers: symptoms; RVESVi over 80 mL/m², EDVi 160 mL/m² or more, falling RV or LV function, progressive TR, **QRS over 180 ms**, sustained arrhythmia\nOperation: surgical or transcatheter PVR; **check coronary course** before RVOT work; treat arrhythmia substrate at the same time",
+  "a": "- **Symptoms** with at least moderate valve dysfunction\n- **No symptoms** (ACC/AHA 2025, STS 2026): **two or more criteria**, such as RVESVi 80 mL/m² or more, or falling RV or LV function\n- RVEDVi 160 mL/m² alone is an **ESC 2020** trigger only\n- **QRS 180 ms or more**: assess arrhythmia risk\n- Operation: surgical or transcatheter; **check coronary course** before RVOT work; treat arrhythmia substrate at the same time",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "Congenital 3; ACC/AHA 2025, STS 2026, ESC 2020; table not rechecked in full",
   "tag": "decision"
  },
  {
@@ -169,9 +169,9 @@
  },
  {
   "q": "What should you expect and prepare for at redo sternotomy in a congenital patient?",
-  "a": "- A **conduit, dilated RV or the aorta** directly behind the sternum, particularly after arterial switch with **Lecompte**\n- **CT before every reoperation**\n- Peripheral cannulation ready; a plan for controlled entry",
+  "a": "- A **conduit, dilated RV or outflow patch** directly behind the sternum\n- After arterial switch with **Lecompte**: the **pulmonary arteries** lie in front of the aorta, so expect them first\n- **CT before every reoperation**\n- Peripheral cannulation ready; a plan for controlled entry",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "Cardiac 11; TSRA ch. 104, Clinical Scenarios ch. 87, corrected 28 Dec 2026",
   "tag": "technique"
  },
  {

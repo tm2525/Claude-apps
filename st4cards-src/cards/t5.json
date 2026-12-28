@@ -171,7 +171,7 @@
   "q": "How do you distinguish myasthenic from cholinergic crisis after thymectomy?",
   "a": "- **Myasthenic**: too little drug, infection, surgical stress\n- **Cholinergic**: too much pyridostigmine: salivation, sweating, **small pupils**, bradycardia, fasciculation\n- If in doubt: **stop anticholinesterase**, support ventilation, IVIg or plasma exchange\n- Improvement after thymectomy takes months to years",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "Abel and Eisenkraft 2002 (partly); sugammadex and other drugs from memory",
+  "src": "Thoracic 5; Abel and Eisenkraft 2002; Wendell and Levine 2011, checked in part 28 Dec 2026; cholinergic signs from memory",
   "tag": "complication"
  },
  {
@@ -399,10 +399,10 @@
   "tag": "decision"
  },
  {
-  "q": "Which older mediastinal compartment models does the course compare with ITMIG, and what is the share of tumours by ITMIG compartment?",
-  "a": "- Traditional three-compartment (anterior, middle, posterior)\n- Four-compartment: **superior mediastinum above sternal angle to T4–5 disc**, then anterior, middle, posterior\n- Shields' modified three (anterior, visceral, paravertebral sulci), later defined by ITMIG on CT\n- As taught: prevascular **50–60%**, visceral **25%**, paravertebral **25%** (unchecked)",
+  "q": "Which older mediastinal compartment models does the course compare with ITMIG?",
+  "a": "- Traditional three-compartment (anterior, middle, posterior)\n- Four-compartment: **superior mediastinum above the plane from sternal angle to T4-5 disc**, then anterior, middle, posterior\n- Shields' modified three (anterior, visceral, paravertebral sulci), later defined by ITMIG on CT as **prevascular, visceral, paravertebral**",
   "sec": "ST4 course slides: anterior mediastinum, thymoma and myasthenia (what the course adds)",
-  "src": "ST4 course slides 128-140 (shares not checked)",
+  "src": "ST4 course slides 128 to 140, as taught; compartment shares searched 28 Dec 2026, no source found, removed",
   "tag": "anatomy"
  },
  {
@@ -1036,24 +1036,24 @@
   "tag": "viva"
  },
  {
-  "q": "What antibody frequencies in myasthenia and what postoperative ventilation trigger does the Atlas give?",
-  "a": "- Anti-AChR about **85%**; anti-MuSK about **5 to 8%** (test MuSK if AChR negative)\n- **FVC under 15 mL/kg**: trigger for early intubation; hold pyridostigmine once ventilated; crisis: IVIG or plasmapheresis\n- Course gives pre-op VC under about 2 to 2.9 L as a risk factor",
+  "q": "Which antibodies are tested in myasthenia, and what marks crisis and the need to plan intubation after surgery?",
+  "a": "- **Antibodies**: anti-AChR commonest; test MuSK if AChR negative\n- **Crisis, plan intubation**: vital capacity **under 1 L**, or **under 20 to 25 mL/kg**, or inspiratory force weaker than **-20 cmH2O**; do not wait for 15 mL/kg (the level above which weaning starts)\n- Hold pyridostigmine once ventilated; **IVIG or plasma exchange**\n- Course gives pre-op VC under about 2 to 2.9 L as a risk factor",
   "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 5; Wendell and Levine 2011, corrected 28 Dec 2026; antibody percentages: no source found, removed",
   "tag": "number"
  },
  {
   "q": "What size limit does the Atlas give for minimally invasive thymectomy, and what if one phrenic must be sacrificed?",
-  "a": "- VATS/RATS for encapsulated thymomas up to about **4 to 5 cm** without vascular invasion; sternotomy or hemiclamshell for larger or invading tumours\n- ESMO 2015 frames by stage: presumed stage I (possibly II), not III\n- One phrenic taken for R0 in a fit patient: consider **plication of that hemidiaphragm** at the same operation (unchecked)\n- Atlas 42-chapter build says TNM 9th replaced Masaoka-Koga: quote both, name the one you use",
+  "a": "- VATS/RATS for encapsulated thymomas up to about **4 to 5 cm** without vascular invasion; sternotomy or hemiclamshell for larger or invading tumours\n- ESMO 2015 frames by stage: presumed stage I (possibly II), not III\n- One phrenic taken for R0 in a fit patient: consider **plication** or immediate **phrenic nerve reconstruction**; no evidence that same-operation plication beats waiting\n- TNM 9th edition now covers thymus (UICC, from 1 January 2026); ESMO 2015 used Masaoka-Koga: quote both, name the one you use",
   "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft; ESMO 2015 frames by stage",
+  "src": "Thoracic 5; size limit FRCS Atlas draft, not checked; ESMO 2015; plication Hamada 2025, checked in part 28 Dec 2026; TNM 9 UICC",
   "tag": "decision"
  },
  {
   "q": "A 26-year-old man has a 10 cm prevascular mass with AFP 4,200 ng/mL. A 48-year-old woman has a 4 cm circumscribed mass, normal markers, AChR positive. How do you manage each?",
-  "a": "- **Man**: non-seminomatous germ cell tumour: **chemotherapy first (BEP)**, not sternotomy; resect residual once markers normalise; salvage resection for refractory disease\n- **Woman**: **no CT-guided biopsy**; optimise myasthenia, then extended **R0 thymectomy**",
+  "a": "- **Man**: non-seminomatous germ cell tumour: **chemotherapy first (four cycles of BEP; VIP if bleomycin is contraindicated)**, not sternotomy; resect residual once markers normalise (increasingly whatever the markers); salvage resection for refractory disease\n- **Woman**: **no CT-guided biopsy**; optimise myasthenia, then extended **R0 thymectomy**",
   "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft worked cases; BEP name unchecked",
+  "src": "Thoracic 5; ESMO-EURACAN 2022 (BEP), checked 28 Dec 2026; cases FRCS Atlas draft",
   "tag": "viva"
  },
  {

@@ -66,28 +66,28 @@
   "q": "Why map and ablate VT substrate before implanting a pulmonary valve in repaired Fallot?",
   "a": "- Slow-conducting **RVOT VT isthmuses** lie under the future valve frame or ring\n- Once the valve is in, it **blocks catheter access**\n- So map and ablate first (catheter or intraoperative cryoablation)",
   "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against primary source",
+  "src": "Cardiac 3; ACC/AHA 2025 adult congenital guideline, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
   "q": "Why is a wide native transannular-patch RVOT a problem for transcatheter PVR, and what has helped?",
-  "a": "- Often **no rigid landing zone** for a balloon-expandable valve\n- **Self-expanding platforms** (Harmony, Venus-P) have widened candidacy\n- Surgical replacement still allows tricuspid annuloplasty, RVOT plication and cryoablation at the same operation",
+  "a": "- Often **no rigid landing zone** for a balloon-expandable valve\n- **Harmony**, and the **Alterra prestent with a SAPIEN 3**, were made for large native or patched outflow tracts (FDA approval 2021)\n- Surgical replacement still allows tricuspid annuloplasty, RVOT plication and cryoablation at the same operation",
   "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against primary source",
+  "src": "Cardiac 3; ACC expert analysis 2023, checked in part 28 Dec 2026; Venus-P: no source found",
   "tag": "decision"
  },
  {
   "q": "What is the rate of sudden death after Fallot repair, and which ECG features mark arrhythmic risk?",
-  "a": "- About **1.5 per 1,000 patient-years**\n- **QRS 180 ms or more** and **fragmented QRS**",
+  "a": "- About **1.5 per 1,000 patient-years**, rising in the third and fourth decades\n- **QRS 180 ms or more** and **fragmented QRS**",
   "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against primary source",
+  "src": "Cardiac 3; ACC/AHA 2025 adult congenital guideline, checked 28 Dec 2026",
   "tag": "number"
  },
  {
   "q": "A 27-year-old asymptomatic man with transannular patch repair has PR fraction 42%, RVESVi 88, RVEDV:LVEDV 2.3, RVEF 44%, LVEF 56%. What is your recommendation on PVR and what do you check first?",
   "a": "- Meets **three criteria** (RVESVi, volume ratio, RVEF), so replacement is **reasonable (2a)**\n- Before procedure: map coronary course (exclude **LAD crossing the RVOT**; compression testing before balloon-expandable valve)\n- Consider EP study with ablation of any VT isthmus (QRS 184 ms, fragmented)",
   "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against primary source",
+  "src": "Cardiac 3; Atlas worked case, checked against ACC/AHA 2025",
   "tag": "viva"
  }
 ]

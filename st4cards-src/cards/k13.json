@@ -176,9 +176,9 @@
  },
  {
   "q": "What heparin dose and ACT are used for cardiopulmonary bypass?",
-  "a": "- PBM 2024: **300 to 600 IU/kg**; ACT **300 to 600 s** by method\n- CPB 2024: ACT **>480 s** accepted\n- Atlas: 300–400 IU/kg, ACT ≥480 s, recheck every 30 min (Atlas draft, not checked)",
+  "a": "- PBM 2024: **300 to 600 IU/kg**; ACT **300 to 600 s** by method\n- CPB 2024: ACT **>480 s** accepted\n- **300 IU/kg** is the reference dose\n- Recheck at regular intervals (I C); a French survey advises less than 30 min apart",
   "sec": "Heparin and protamine (see bypass card)",
-  "src": "Cardiac 14; PBM 2024; CPB 2024; FRCS Atlas draft, not checked",
+  "src": "Cardiac 14; PBM 2024; CPB 2024, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {

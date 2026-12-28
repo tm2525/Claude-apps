@@ -204,9 +204,9 @@
  },
  {
   "q": "What are the Mayo echo criteria for constrictive pericarditis?",
-  "a": "- Septal bounce or shift **plus** medial e′ **over 8 cm/s** or hepatic vein expiratory diastolic reversal ratio **over 0.78**: sens **87%**, spec **91%**\n- All criteria: 64% and 97%\n- FRCS Atlas draft gives medial e′ 9 cm/s or more (unchecked); quote ESC 2025",
+  "a": "- Septal bounce or shift **plus** medial e′ **over 8 cm/s** or hepatic vein expiratory diastolic reversal ratio **over 0.78**: sens **87%**, spec **91%**\n- All criteria: 64% and 97%\n- Do not use the Atlas figure of 9 cm/s or more",
   "sec": "Constriction: diagnosis",
-  "src": "Cardiac 16; ESC 2025 (Atlas draft value unchecked)",
+  "src": "Cardiac 16; ESC 2025; corrected 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -218,9 +218,9 @@
  },
  {
   "q": "How often is pericardial thickness normal in constriction, and how should constriction be imaged?",
-  "a": "- Normal thickness in up to **20%** (FRCS Atlas draft: 18%)\n- Multimodality imaging in all **(I, C)**; catheter only if inconclusive **(IIa, C)**; CT for calcification **(I, C)**\n- MRI shows thickening better than CT (TSRA; Atlas calls CT gold standard, unchecked)",
+  "a": "- Normal thickness in up to **20%**\n- Multimodality imaging in all **(I, C)**; catheter only if inconclusive **(IIa, C)**; CT for calcification **(I, C)**\n- MRI shows thickening better than CT (TSRA); CT before surgery maps the calcium",
   "sec": "Constriction: diagnosis",
-  "src": "Cardiac 16; ESC 2025; Atlas draft unchecked",
+  "src": "Cardiac 16; ESC 2025, checked 28 Dec 2026; TSRA ch. 86",
   "tag": "guideline"
  },
  {
@@ -253,9 +253,9 @@
  },
  {
   "q": "What are the mortality and outcomes of pericardiectomy?",
-  "a": "- Mortality **6 to 10%** overall; **under 1.5%** idiopathic (ESC 2025); Mayo series 2.3%\n- Mayo: atrial arrhythmia 13%, prolonged ventilation 11%; survival **80%, 60%, 38%** at 5, 10, 15 years\n- Worst outcome: **radiation-induced** constriction (FRCS Atlas draft, unchecked)\n- Contraindications: cirrhosis with ascites, uncontrolled sepsis, other life-limiting disease",
+  "a": "- Mortality **6 to 10%** overall; **under 1.5%** idiopathic (ESC 2025); Mayo series 2.3%\n- Mayo: atrial arrhythmia 13%, prolonged ventilation 11%; survival **80%, 60%, 38%** at 5, 10, 15 years\n- Worst outcome: **radiation-induced** constriction\n- Contraindications: cirrhosis with ascites, uncontrolled sepsis, other life-limiting disease",
   "sec": "Pericardiectomy",
-  "src": "Cardiac 16; ESC 2025; TSRA ch. 86; Atlas draft unchecked",
+  "src": "Cardiac 16; ESC 2025; TSRA ch. 86; Clinical Scenarios ch. 63, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -407,9 +407,9 @@
  },
  {
   "q": "What are the results of pulmonary endarterectomy (ESC/ERS 2022)?",
-  "a": "- PVR falls about **65%**\n- Peri-operative mortality **under 2.5%** in CTEPH centres\n- Post-op PH about 25%; survival ~90% at 3 years\n- Declined surgery: 5-year survival **53% vs 83%**\n- mPAP ≥38 with PVR ≥5 WU after PEA: worse long-term survival\n- Other quotes: TSRA \"as low as 5%\"; Atlas draft under 2–4% (unchecked) – quote ESC/ERS",
+  "a": "- PVR falls about **65%**\n- Peri-operative mortality **under 2.5%** in CTEPH centres\n- Post-op PH about 25%; survival ~90% at 3 years\n- Declined surgery: 5-year survival **53% vs 83%**\n- mPAP ≥38 with PVR ≥5 WU after PEA: worse long-term survival\n- Other quotes: TSRA \"as low as 5%\"; San Diego 4.4% in its first 1,500 and 2.2% in its latest 500. Quote ESC/ERS",
   "sec": "CTEPH: operability, results and classifications",
-  "src": "Cardiac 16; ESC/ERS 2022",
+  "src": "Cardiac 16; ESC/ERS 2022; Madani 2016, checked 28 Dec 2026",
   "tag": "number"
  },
  {

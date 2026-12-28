@@ -864,21 +864,21 @@
   "q": "Why can systemic hypotension tip a pressure-loaded RV into ischaemic failure?",
   "a": "- RV coronary perfusion normally runs in **systole and diastole** while RV pressure is low\n- When RV systolic pressure nears systemic (severe PH), RV perfusion **depends on systemic arterial pressure**",
   "sec": "Anatomy and haemodynamics: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Cardiac 19, checked in part 28 Dec 2026 (ISHLT 2023: raise systemic pressure to perfuse the RV); systolic and diastolic flow pattern: no source found, teaching only",
   "tag": "physiology"
  },
  {
   "q": "Six hours after AVR+MVR: BP 82/50, HR 118, CVP 21, PA 32/21, wedge 21, CI 1.5, SvO2 49%, drains stopped 90 min ago. Diagnosis and action?",
   "a": "- **Tamponade**: equalised pressures, low output, drains stopped\n- **TOE only if it causes no delay**, then **back to theatre**\n- **ICU re-sternotomy** if peri-arrest",
   "sec": "Anatomy and haemodynamics: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Cardiac 19; TSRA ch. 116, checked 28 Dec 2026; numbers are a teaching case",
   "tag": "viva"
  },
  {
   "q": "How do the FRCS Atlas and TSRA differ on Laplace and the AV node position?",
-  "a": "- Laplace: Atlas wall stress = (P × r) ÷ **2h**; TSRA tension = (P × r) ÷ **wall thickness**\n- AV node: Atlas \"at the anteroseptal commissure\"; TSRA: **centre of Koch's triangle**, His bundle running toward the anteroseptal commissure",
+  "a": "- **Laplace**: Atlas wall stress = (P × r) ÷ **2h**; TSRA tension = (P × r) ÷ **wall thickness**\n- **AV node**: at the **apex** of Koch's triangle, by the anteroseptal commissure (the answer to give)\n- Atlas: \"at the anteroseptal commissure\"; TSRA ch. 45: centre of the triangle, His bundle running toward the commissure",
   "sec": "Anatomy and haemodynamics: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 45-46 v FRCS Atlas draft",
+  "src": "Cardiac 19 and 2; TSRA ch. 45, 46; AV node position checked 28 Dec 2026",
   "tag": "anatomy"
  }
 ]

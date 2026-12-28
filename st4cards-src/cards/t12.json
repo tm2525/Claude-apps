@@ -519,9 +519,9 @@
  },
  {
   "q": "Where do the notes disagree on tracheo-innominate fistula and tracheal surgery details (ch. 28)?",
-  "a": "- TIF operation: ch. 28 **ligation**; TSRA ch. 40 resect and reconstruct; Atlas division and oversewing\n- TIF timing: ch. 28 2-4 weeks; Atlas 1-3 weeks (unchecked)\n- Anaesthesia for stenosis: ch. 28 IV; TSRA ch. 41 inhalational\n- Suture: ch. 28 4-0 absorbable; notes single-layer PDS\n- Suprahyoid gain: 1-1.5 (ch. 28), 1-2 (ch. 29), 1.5-2 cm (Atlas)",
+  "a": "- TIF operation: ch. 28 **ligation**; TSRA ch. 40 resect and reconstruct; Atlas division and oversewing\n- TIF timing: **2-4 weeks, 75% in the first month** (ch. 28); the Atlas 1-3 weeks is wrong\n- Anaesthesia for stenosis: ch. 28 IV; TSRA ch. 41 inhalational\n- Suture: ch. 28 4-0 absorbable; notes single-layer PDS\n- Suprahyoid gain: 1-1.5 (ch. 28), **1-2 cm** (ch. 29; Broussard 2018); not the Atlas 1.5-2 cm",
   "sec": "Viva case: tracheo-oesophageal fistula, tracheo-innominate bleed and post-tracheostomy stenosis (TSRA Clinical Scenarios ch. 28)",
-  "src": "TSRA Clinical Scenarios ch. 28 (Robich, Raymond); TSRA ch. 40/41; Atlas drafts",
+  "src": "TSRA Clinical Scenarios ch. 28, 29; TSRA ch. 40/41; corrected 28 Dec 2026",
   "tag": "viva"
  },
  {
@@ -609,38 +609,38 @@
   "tag": "viva"
  },
  {
-  "q": "What anatomical and assessment points do the FRCS Atlas drafts add for the trachea?",
-  "a": "- Cricoid at **C6**, carina at **T4-T5**\n- RLN enters larynx posteriorly at **cricothyroid joint** (why posterior cricoid plate kept)\n- Stridor at rest: lumen **<5-6 mm**, roughly **>70%** obstruction\n- Idiopathic subglottic stenosis: middle-aged women\n- Stomal stenosis = **A-frame deformity**",
+  "q": "What anatomical and assessment points matter for the trachea?",
+  "a": "- Carina at **T4-T5**; cricoid at C6 (no source found)\n- Posterior cricoid plate is kept to protect the **RLNs** where they enter the larynx\n- Stridor: lumen about **5 mm**; at rest usually **under 30% of normal diameter**\n- Idiopathic subglottic stenosis: women in their 40s and 50s\n- Stomal stenosis = **A-frame deformity**",
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 12; TSRA ch. 1, 40, Scenarios ch. 28; Hattab 2024, checked in part 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "Why should a permanent metal stent not be placed in an operable benign tracheal stenosis?",
-  "a": "- Causes **granulation and erosion of healthy rings**\n- Can turn a resectable **2-3 cm** stricture into an **unresectable long** one\n- Use rigid dilatation, laser, cryotherapy or a **temporary silicone stent** only as a bridge or in truly inoperable disease",
+  "a": "- Causes **granulation and erosion of healthy rings**\n- Lengthens the segment to be resected; can make a short stricture **unresectable**\n- Use rigid dilatation, laser, cryotherapy or a **temporary silicone stent** only as a bridge or in truly inoperable disease",
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; consistent with TSRA ch. 3",
+  "src": "Thoracic 12; Auchincloss and Wright 2016, Hattab 2024, checked 28 Dec 2026; TSRA ch. 3",
   "tag": "decision"
  },
  {
-  "q": "What resection technique details do the FRCS Atlas drafts add (release lengths, guardian stitch, approach)?",
-  "a": "- Suprahyoid release **1.5-2 cm**; right hilar/pericardial release 1.5-2 cm\n- Hilar release: divide inferior pulmonary ligament, **U-shaped pericardial incision** round inferior PV\n- Guardian stitch **5-7 days** (or 7); avoid hyperextension\n- Interrupted **4-0 absorbable**, knots outside\n- Distal trachea/carina: right posterolateral thoracotomy, **4th space**\n- Single-stage resection of 2.5 cm stenosis succeeds **>90%**",
+  "q": "What are the key points of tracheal resection technique (release lengths, guardian stitch, approach)?",
+  "a": "- Suprahyoid release gains **1-2 cm**; hilar release adds **little length by itself**; pericardial release helps more (no figure given)\n- Hilar release: divide inferior pulmonary ligament, **U-shaped pericardial incision** round inferior PV, behind the phrenic\n- Guardian stitch usually out on **day 7**, bronchoscopy days 5-7; stops hyperextension\n- Interrupted **4-0 absorbable**, knots outside\n- Distal trachea/carina: right posterolateral thoracotomy, **4th or 5th space**\n- Wright series (901 resections): good result in **95%**; separation doubles once over 4 cm is removed",
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 12; Broussard and Mathisen 2018, corrected 28 Dec 2026; Tapias and Lanuti 2018",
   "tag": "technique"
  },
  {
-  "q": "What do the FRCS Atlas drafts say about anastomotic dehiscence and tracheo-innominate timing?",
-  "a": "- Dehiscence usually **days 5-10** (TSRA: days to weeks)\n- Minor: conservative, stent or tracheostomy through/below anastomosis\n- Major: urgent re-operation with **muscle flap** or T-tube\n- TIF sentinel bleed **1-3 weeks** after low tracheostomy\n- Finger manoeuvre = **Utley**; if cuff fails intubate orally past stoma, remove trach tube, compress",
+  "q": "How is anastomotic dehiscence managed after tracheal resection, and when does tracheo-innominate fistula bleed?",
+  "a": "- Dehiscence: mostly in the **first days or weeks**\n- Small, few symptoms: antibiotics, drainage, voice rest, neck flexion, muscle flap cover if needed\n- Large: **secure the airway** (T-tube through the defect, or tracheostomy if the larynx is swollen), drain, cover with muscle, **revise later**; avoid immediate revision\n- TIF: peak **2-4 weeks**, 75% in the first month\n- Finger manoeuvre = **Utley**; if cuff fails intubate orally past stoma, remove trach tube, compress",
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 12; Auchincloss and Wright 2016, TSRA ch. 40, Scenarios ch. 28, 29; corrected 28 Dec 2026",
   "tag": "complication"
  },
  {
-  "q": "What proportions and outcomes do the FRCS Atlas drafts give for primary tracheal tumours?",
-  "a": "- About **80%** of adult primary tracheal tumours malignant\n- **SCC ~50%**, **ACC ~35%** (TSRA names both without %)\n- ACC after R1 with PORT: 5-yr survival **>70%**\n- SCC: R0 resection plus adjuvant RT (not confirmed by later check)",
+  "q": "What proportions and outcomes are quoted for primary tracheal tumours?",
+  "a": "- Most adult primary tracheal tumours are malignant (**86%** in one 57-patient series; Atlas about 80%)\n- **SCC commonest, then ACC** (41% and 20% of malignant tumours there); shares vary, and the Atlas 50% and 35% were not found\n- ACC after a positive margin: 5-yr survival **82.0% with PORT, 82.4% without**, so no proof radiotherapy helps\n- SCC after R0: adjuvant RT unproven; \"discuss at MDT\", not \"always\"",
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 12; Jiang 2020, Yang 2020, TSRA Scenarios ch. 29, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {

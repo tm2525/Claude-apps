@@ -78,9 +78,9 @@
  },
  {
   "q": "What are the ThRCRI event rates and cardiology trigger?",
-  "a": "- Classes A to D: major cardiac events **0.9%, 4.2%, 8%, 18%** (external validation, 2,621)\n- Score **2 or more**: cardiology work-up (FRCS Atlas draft, not checked)\n- c-index 0.72 v 0.62 for RCRI (derivation); UK series AUC 0.57",
+  "a": "- Classes A to D: major cardiac events **0.9%, 4.2%, 8%, 18%** (external validation, 2,621)\n- Classes: A 0, B 1 to 1.5, C 2 to 2.5, D over 2.5. Sending a score of 2 or more to cardiology is an Atlas rule with no source\n- c-index 0.72 v 0.62 for RCRI (derivation); UK series AUC 0.57",
   "sec": "Lung resection risk: cardiac and physiological",
-  "src": "Brunelli 2010 and 2011 (abstracts); Thoracic 2",
+  "src": "Brunelli 2010 and 2011 (abstracts); Wotton 2013; referral rule: no source found, teaching only",
   "tag": "number"
  },
  {
@@ -330,9 +330,9 @@
  },
  {
   "q": "How are AIS and ISS calculated, and what ISS thresholds appear in chest trauma?",
-  "a": "- AIS: each injury **1 to 6**; worst injury per region; 6 regions\n- ISS: sum of squares of highest AIS in three worst regions (from memory, unchecked)\n- AIS 6 anywhere: ISS **75**, the maximum\n- ISS **over 16** predicted death in blunt chest trauma; over 12 used as an inclusion cut-off",
+  "a": "- AIS: each injury **1 to 6**; worst injury per region; 6 regions\n- ISS: sum of squares of highest AIS in three worst regions\n- AIS 6 anywhere: ISS **75**, the maximum\n- ISS **over 16** predicted death in blunt chest trauma; over 12 used as an inclusion cut-off",
   "sec": "Chest trauma and ribs",
-  "src": "MDCalc ISS page (secondary); Manay 2017, Payrastre 2012 (ISS formula from memory, unchecked)",
+  "src": "NSW trauma network page, checked 28 Dec 2026; MDCalc; Manay 2017, Payrastre 2012",
   "tag": "classification"
  },
  {
@@ -379,9 +379,9 @@
  },
  {
   "q": "What is the Clinical Frailty Scale threshold for frailty and how was it validated?",
-  "a": "- Levels 1 (very fit) to 9 (terminally ill)\n- Frail if **4 or more** (EACTS/EAPC 2023, not checked)\n- Each step raised medium-term death by **21.2%**; AUC 0.77 for 18-month death (2,305)\n- No thoracic threshold in the notes",
+  "a": "- Levels 1 (very fit) to 9 (terminally ill)\n- Frail if **4 or more** (EACTS/EAPC 2023, by news report; the scale itself calls 5 mildly frail)\n- Each step raised medium-term death by **21.2%**; AUC 0.77 for 18-month death (2,305)\n- No thoracic threshold in the notes",
   "sec": "Performance status, frailty and ASA",
-  "src": "Rockwood 2005 (abstract); k25; Cardiac 10 (EACTS/EAPC threshold not checked)",
+  "src": "Rockwood 2005 (abstract); EACTS/EAPC 2023 by news report, paper not opened, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {

@@ -400,16 +400,16 @@
  },
  {
   "q": "How is flail chest defined, and what is its mortality?",
-  "a": "- **Three or more adjacent ribs** each fractured in **two or more places** (or costochondral separation), segment moves paradoxically (memory)\n- Thoracic injury up to **25%** of blunt trauma deaths; flail chest mortality **10 to 20%** (checked)",
+  "a": "- **Three or more adjacent ribs** each fractured in **two or more places** (or costochondral separation), segment moves paradoxically\n- Thoracic injury up to **25%** of blunt trauma deaths; flail chest mortality **10 to 20%**",
   "sec": "Flail chest and pulmonary contusion: EAST guideline",
-  "src": "EAST 2012 (Simon, J Trauma Acute Care Surg); definition and contusion course from memory",
+  "src": "Thoracic 7; EAST 2012 (Simon); definition TSRA ch. 115, checked 28 Dec 2026",
   "tag": "classification"
  },
  {
   "q": "What causes respiratory failure in flail chest, and how does pulmonary contusion evolve?",
-  "a": "- The **underlying contusion and pain**, not the paradoxical movement\n- Ventilating to \"splint\" until bony union is **obsolete**\n- Contusion: hypoxia worsens over **24 to 48 hours**, usually clears within a week; CT more sensitive than film (memory)",
+  "a": "- The **underlying contusion and pain**, not the paradoxical movement\n- Ventilating to \"splint\" until bony union is **obsolete**\n- Contusion: hypoxia can worsen for **up to 72 hours**; the film lags by up to 48 hours and usually clears in **3 to 14 days**; CT more sensitive than film",
   "sec": "Flail chest and pulmonary contusion: EAST guideline",
-  "src": "EAST 2012 (Simon, J Trauma Acute Care Surg); definition and contusion course from memory",
+  "src": "Thoracic 7; EAST 2012 (Simon); contusion course Ganie 2013, corrected 28 Dec 2026",
   "tag": "physiology"
  },
  {
@@ -442,9 +442,9 @@
  },
  {
   "q": "What has changed in rib fixation since 2012, and what are typical indications?",
-  "a": "- **EAST 2017** conditionally recommends fixation for flail to reduce ventilator days, pneumonia, LOS\n- UK: NICE IPG and BOAST; usually **within 72 hours**\n- Indications: flail with respiratory compromise or failure to wean; **three or more displaced fractures** with uncontrolled pain; deformity or lung herniation; \"on the way out\" after thoracotomy",
+  "a": "- **EAST 2017** conditionally recommends fixation for flail to reduce mortality, ventilator days, pneumonia, LOS\n- UK: NICE HTG234 and the British Orthopaedic Association standard: **within 48 hours of the decision**; WSES/CWIS 2024: within 48 to 72 hours\n- Indications: flail with respiratory compromise or failure to wean; **three or more displaced fractures** with uncontrolled pain; deformity or lung herniation; \"on the way out\" after thoracotomy\n- Non-flail: EAST makes no recommendation; two trials in patients not ventilated found no benefit",
   "sec": "Flail chest and pulmonary contusion: EAST guideline",
-  "src": "Memory, to be checked (EAST 2017, NICE IPG, BOAST)",
+  "src": "Thoracic 7, 15; EAST 2017; NICE HTG234; BOA 2016; WSES/CWIS 2024, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -477,9 +477,9 @@
  },
  {
   "q": "What operation is done for recurrent pneumothorax, when is surgery triggered, and what are recurrence rates?",
-  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after **5 to 7 days** (BTS 2023; was 3 to 5 in 2010)\n- Recurrence after VATS pleurectomy **1 to 5%**; after drainage alone about **30%** (first primary)\n- Flying: not until radiological resolution, commonly **a further week**; diving barred unless **bilateral pleurectomy**",
+  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after **5 to 7 days** (BTS 2023; was 3 to 5 in 2010)\n- Recurrence about **3%** after VATS, **1.5%** after thoracotomy; about **32%** without surgery (first primary)\n- Flying: not until radiological resolution, then **7 days** after the film shows it; diving discouraged for life unless a **secure procedure** such as surgical pleurectomy",
   "sec": "Spontaneous pneumothorax: BTS 2023",
-  "src": "Surgical points from memory (not checked)",
+  "src": "Thoracic 7, 11; BTS 2023, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -904,9 +904,9 @@
  },
  {
   "q": "How does hypoxic pulmonary vasoconstriction affect shunt during one-lung ventilation?",
-  "a": "- OLV in lateral position creates a **right-to-left shunt** through the collapsed operative lung\n- HPV diverts about **40 to 50%** of that lung's blood flow to the ventilated dependent lung",
+  "a": "- OLV in lateral position creates a **right-to-left shunt** through the collapsed operative lung\n- HPV **diverts blood flow** from that lung to the ventilated dependent lung, so the shunt falls\n- Modern volatiles at 1 MAC or less inhibit it only weakly",
   "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 7; ERAS/ESTS 2019, checked in part 28 Dec 2026; share of flow diverted: no source found",
   "tag": "physiology"
  },
  {
@@ -932,9 +932,9 @@
  },
  {
   "q": "SpO2 falls to 86% during one-lung ventilation for right upper lobectomy. What is your drill?",
-  "a": "1. **FiO2 1.0**\n2. Check DLT/blocker position with **fibreoptic bronchoscope**; suction\n3. **PEEP to the ventilated** (dependent) lung\n4. **CPAP about 5 cmH2O** to the operative lung\n5. Tell the surgeon: if resection under way, **clamping the PA** of the operated lung removes the shunt",
+  "a": "1. **FiO2 1.0**\n2. Check DLT/blocker position with **fibreoptic bronchoscope**; suction\n3. Support cardiac output; recruit, then **PEEP to the ventilated** (dependent) lung\n4. **CPAP about 5 cmH2O** to the operative lung\n5. Tell the surgeon: if resection under way, **clamping the PA** of the operated lung removes the shunt\n- Sudden severe desaturation: **back to two-lung ventilation**",
   "sec": "Lung isolation and one-lung ventilation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 7; Ashok and Francis, BJA Education 2018, checked 28 Dec 2026",
   "tag": "viva"
  },
  {

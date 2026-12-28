@@ -92,9 +92,9 @@
  },
  {
   "q": "Give the ERS/ESTS 2025 ppo risk tiers and the action at each.",
-  "a": "Lower of ppoFEV1/ppoDLCO:\n- **>60%** normal: surgery, no further testing\n- **40–59%** moderate: stair climb or shuttle; MDT\n- **<40%** high: CPET and V/Q SPECT; explicit consent; consider sublobar or SABR\n- **<30%** very high: not absolute contraindication; exercise test, MDT, consider SABR/ablation",
+  "a": "Use both ppoFEV1 and ppoDLCO, stratify on the lower:\n- **60% or more** both: lower risk\n- **40–59%** moderate: stair climb or walk test; MDT\n- **<40%** (ppoDLCO): one **relative** high-risk factor; slides: CPET, V/Q SPECT, explicit consent, consider sublobar or SABR\n- **<30%** (slides): very high, not an absolute contraindication",
   "sec": "ppo risk tiers: 2025 tiers against the older scheme",
-  "src": "ERS/ESTS 2025 as taught on slides; exact cut-offs not checked",
+  "src": "Thoracic 2; ERS/ESTS 2025 (Brunelli), checked 24 Dec 2026; actions at <40% and <30% from slides",
   "tag": "classification"
  },
  {
@@ -106,9 +106,9 @@
  },
  {
   "q": "What do the different sources say about operating when ppo is below 30%?",
-  "a": "- NICE: below 30% **still offer curative treatment** if patient accepts risk (NG122 1.4.12)\n- Bands are risk strata, not eligibility cut-offs (Atlas draft, not checked)\n- TSRA ch. 4: ppo <40% very high risk, consider non-operative\n- 2019 survey: nearly 2/3 of surgeons used **40%** rather than 30%\n- Course deck: pneumonectomy needs ppoFEV1 >40% (conflicts with its own <30% slide)",
+  "a": "- NICE: below 30% **still offer curative treatment** if patient accepts risk (NG122 1.4.12)\n- Bands are risk strata, not eligibility cut-offs (ERS/ESTS 2025)\n- TSRA ch. 4: ppo <40% very high risk, consider non-operative\n- 2019 survey: nearly 2/3 of surgeons used **40%** rather than 30%\n- Course deck: pneumonectomy needs ppoFEV1 >40% (conflicts with its own <30% slide)",
   "sec": "ppo risk tiers: 2025 tiers against the older scheme",
-  "src": "NICE NG122 1.4.12; Thoracic 1, 8, 17; Atlas draft not checked",
+  "src": "NICE NG122 1.4.12; Thoracic 1, 2, 8, 17; Brunelli 2025, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -182,10 +182,10 @@
   "tag": "guideline"
  },
  {
-  "q": "What are the components of the ThRCRI and when does it trigger cardiology work-up?",
-  "a": "- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine **>2 mg/dL**: **1.0**\n- Planned pneumonectomy **1.5**\n- Score **≥2**: cardiology work-up\n(RCRI ≥3 or new symptoms: cardiology review first)",
+  "q": "What are the components and bands of the ThRCRI?",
+  "a": "- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine over 2 mg/dL **1.0**\n- Planned pneumonectomy **1.5**\n- Published bands: **0, 1 to 1.5, 2 to 2.5, over 2.5**\n- \"2 or more: cardiology work-up\" is the Atlas rule: no source found\n(RCRI ≥3 or new symptoms: cardiology review first)",
   "sec": "Cardiac risk",
-  "src": "Thoracic 2; FRCS Atlas draft, not checked",
+  "src": "Thoracic 2; Brunelli 2010, abstract; Wotton 2013, checked 28 Dec 2026; referral rule: no source found",
   "tag": "classification"
  },
  {
@@ -197,9 +197,9 @@
  },
  {
   "q": "What does the ERS/ESTS 2025 guideline add compared with 2009?",
-  "a": "- DLCO-led tiers: **60%, 40–59%, <40%** (<30% very high)\n- One field test (6MWT, shuttle, stair or BODE)\n- VE/VCO2 added\n- Frailty, nutrition, prehabilitation\n- Re-measure after induction\n- Risk-stratified consent\n(categories confirmed, exact cut-offs not checked)",
+  "a": "- ppo values as standard: **60%** and **40%** (ppoDLCO <40% is one relative risk factor)\n- One field test: walk **400 m** or stairs **10 m**; fail means CPET\n- Peak VO2 **15 and 12**; VE/VCO2 slope added, **35 and 40**\n- Frailty, nutrition, prehabilitation\n- Re-measure after induction\n- Risk-stratified consent",
   "sec": "Guideline algorithms compared",
-  "src": "Thoracic 2, 6, 8; ERS/ESTS 2025, cut-offs not checked",
+  "src": "Thoracic 2, 6, 8; ERS/ESTS 2025 (Brunelli), checked 24 Dec 2026",
   "tag": "guideline"
  },
  {

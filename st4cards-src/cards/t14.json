@@ -365,9 +365,9 @@
  },
  {
   "q": "Compare CPB, VA-ECMO and VV-ECMO for intraoperative support in lung transplant.",
-  "a": "- **CPB**: both lungs out, simultaneous reperfusion; raises PGD risk in PH (TSRA)\n- **VA-ECMO**: central or peripheral; can continue post-op for RV recovery in PH\n- **VV-ECMO**: gas exchange only\n- Claim that central VA-ECMO \"largely replaced\" CPB with less PGD: **unchecked**",
+  "a": "- **CPB**: both lungs out, simultaneous reperfusion; raises PGD risk in PH (TSRA)\n- **VA-ECMO**: central or peripheral; can continue post-op for RV recovery in PH\n- **VV-ECMO**: gas exchange only\n- ECMO needs less heparin (ACT about **180 to 200 s**); outcome data are **equivocal**. Practice varies: \"largely replaced CPB\" overstates it",
   "sec": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
-  "src": "Elgharably JTD 2021; Gust JTD 2018 (centre reviews, full text); TSRA ch. 21",
+  "src": "Thoracic 14; Elgharably 2021; Gust 2018; TSRA ch. 21; Clinical Scenarios ch. 20, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -645,30 +645,30 @@
  },
  {
   "q": "Define a giant bulla and when bullectomy helps.",
-  "a": "- Bulla occupying **>one third of the hemithorax**, compressing adjacent lung\n- Bullectomy (VATS, buttressed staple line) improves FEV1 and breathlessness when compressed lung is useful (FEV1 >40–50%, normal DLCO favourable)\n- NICE NG115: refer for bullectomy if bulla ≥1/3 hemithorax",
+  "a": "- Bulla filling **at least one third of the hemithorax**, compressing adjacent lung\n- Bullectomy helps when the compressed lung is useful; one VATS case rose from FEV1 31% to 45% predicted\n- **Less gain when FEV1 is under 35%**\n- NICE NG115: refer for bullectomy if breathless with a bulla ≥1/3 hemithorax",
   "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; NICE NG115",
+  "src": "Thoracic 14; NICE NG115; Huang 2014, checked in part 28 Dec 2026; FEV1 40–50% and DLCO markers: no source found",
   "tag": "decision"
  },
  {
   "q": "What did the CELEB trial show?",
-  "a": "- UK RCT: unilateral VATS LVRS vs endobronchial valves in patients suitable for both\n- Change in **iBODE** at 12 months similar\n- Pneumothorax **4.5%** after LVRS vs **30.4%** after valves (42-chapter draft)\n- Complementary MDT options",
+  "a": "- UK RCT, five hospitals, **88 randomised**: LVRS (41) vs endobronchial valves (47) in patients suitable for both\n- Change in **i-BODE** at 12 months: **-1.10 v -0.82** (P = 0.54), similar\n- Only 49 had complete data; one death in each arm\n- Surgery not shown to be substantially better",
   "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 14; Buttery, ERJ 2023, abstract, checked in part 28 Dec 2026; pneumothorax rates not found in the abstract",
   "tag": "trial"
  },
  {
-  "q": "How is PGD treated according to the Atlas, and what is the worked case answer?",
-  "a": "- Protective ventilation **6 mL/kg** donor IBW, conservative fluids, inhaled NO/epoprostenol, then early **VV-ECMO** (VA if RV failing)\n- Exclude cardiogenic oedema, venous obstruction (TOE), infection, hyperacute rejection\n- Case: P/F 135 on PEEP 10 + iNO, infiltrates, normal LV and veins at 36 h → **PGD 3**; early VV-ECMO",
+  "q": "How is PGD treated, and what is the worked case answer?",
+  "a": "- Protective ventilation **5 to 7 mL/kg** donor weight, careful fluids, inhaled vasodilators as salvage, **early ECMO** (VV and VA both used)\n- Exclude cardiogenic oedema, venous obstruction (TOE), infection, hyperacute rejection\n- Case: P/F 135 on PEEP 10 + iNO, infiltrates, normal LV and veins at 36 h → **PGD 3**; early VV-ECMO (VA if the RV fails)",
   "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 14; Rosenheck 2018; Gust 2018; Morrison 2017, checked in part 28 Dec 2026; exact 6 mL/kg and VV first: no source found",
   "tag": "viva"
  },
  {
-  "q": "What airway complication rates and rejection treatments does the Atlas give after lung transplant?",
-  "a": "- Airway complications **5–15%** (or 5–10%): short donor bronchus, wrap; debridement, dilatation, stents\n- Acute cellular rejection A2+: pulsed IV methylprednisolone\n- AMR (DSA + C4d): plasmapheresis, IVIG, rituximab\n- CLAD ~50% by 5 years; BOS ~70%, RAS ~30% (worse); azithromycin slows BOS",
+  "q": "What are the airway complication rates and rejection treatments after lung transplant?",
+  "a": "- Airway complications **2 to 33%**, most centres **7 to 8%**: short donor bronchus; balloon dilatation and ablation; stents for severe refractory stenosis\n- Acute cellular rejection A2+: pulsed IV methylprednisolone\n- AMR: weigh **five features** (dysfunction, histology, C4d, DSA, other causes excluded); neither C4d nor DSA is essential; plasmapheresis, IVIG, rituximab, steroids\n- CLAD ~**50% by 5 years**; RAS (restrictive) ~30%; azithromycin can improve spirometry in BOS",
   "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 14; Crespo 2021 and Subramani 2022, corrected 28 Dec 2026; Kotecha 2020; BOS share: no source found",
   "tag": "complication"
  },
  {
@@ -791,17 +791,17 @@
   "tag": "technique"
  },
  {
-  "q": "What NETT high-risk figure discrepancy and candidate trends does the Atlas note?",
-  "a": "- Atlas: 30-day mortality **16%** in high-risk group; NETT 2003 gives **90-day 28.6% vs 0%** (16% from earlier report)\n- ILD/IPF now the commonest indication\n- CF referrals falling with CFTR modulators\n- Bilateral mandatory for septic disease and PAH; single for older, frailer ILD/COPD",
+  "q": "What do the two NETT high-risk mortality figures mean, and how are lung transplant candidates changing?",
+  "a": "- NETT high-risk group: **30-day 16% v 0%** (NEJM 2001); **90-day 28.6% v 0%** (NEJM 2003)\n- Restrictive disease (ILD) now the commonest indication: **74.4%** of US transplants in 2022\n- CF transplants falling with CFTR modulators (US, 243 to 56.7 a year)\n- Bilateral for **septic disease**, usual for PAH, preferred in COPD; single for older ILD patients",
   "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
-  "src": "NETT 2003 checked; Atlas draft",
+  "src": "Thoracic 14; NETT NEJM 2001 (abstract) and 2003; SRTR 2022; Pena 2024; TSRA Clinical Scenarios ch. 20, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {
-  "q": "What preservation and support points does the Atlas make for lung transplant?",
-  "a": "- Controlled DCD (**Maastricht III**): outcomes similar to DBD in selected cases\n- EVLP 4–6 h normothermic; replaced \"15–20% more donors\" with trial conversion rates\n- Viva trap: static storage and EVLP are **preservation methods**, not selection criteria\n- Central VA-ECMO \"largely replaced\" bypass (ACT 180–220): unchecked",
+  "q": "What preservation and support points matter for lung transplant?",
+  "a": "- Controlled DCD (**Maastricht III**): 5-year survival **63% v 61%** after brain-dead donation\n- EVLP made declined lungs usable in **34%** (DEVELOP-UK) and **50.9%** (NOVEL)\n- Viva trap: static cold storage is **preservation only**; EVLP is **both** preservation and assessment, so it helps decide acceptance\n- VA-ECMO: less heparin (ACT 180 to 200 s), equivocal outcome data; some centres routine, others selective bypass",
   "sec": "Emphysema, bullae and lung transplantation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 14; Van Raemdonck 2019, abstract; DEVELOP-UK, NOVEL; TSRA Clinical Scenarios ch. 20, corrected 28 Dec 2026",
   "tag": "technique"
  }
 ]

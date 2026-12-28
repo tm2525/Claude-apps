@@ -316,9 +316,9 @@
  },
  {
   "q": "What did NETT show, and who benefits most from lung volume reduction surgery?",
-  "a": "1,218 with severe emphysema:\n- Overall mortality same (0.11/person-year; RR 1.01)\n- Exercise +10 W at 24 months: **15% vs 3%**\n- **Upper-lobe + low exercise capacity:** mortality lower (RR **0.47**)\n- Non-upper-lobe + high exercise: higher (RR **2.06**)\n- High-risk subgroup (140) excluded; usually FEV1 ≤20% with homogeneous emphysema or TLCO ≤20% (memory, not checked)",
+  "a": "1,218 with severe emphysema:\n- Overall mortality same (0.11/person-year; RR 1.01)\n- Exercise +10 W at 24 months: **15% vs 3%**\n- **Upper-lobe + low exercise capacity:** mortality lower (RR **0.47**)\n- Non-upper-lobe + high exercise: higher (RR **2.06**)\n- High-risk subgroup (140) excluded: FEV1 ≤20% with either homogeneous emphysema or TLCO ≤20%; 90-day mortality **28.6% with surgery v 0%**",
   "sec": "Read from the PDFs you sent",
-  "src": "NETT, NEJM 2003;348:2059 (abstract); high-risk definition from memory",
+  "src": "NETT, NEJM 2003;348:2059, read in full (Thoracic 16), checked 28 Dec 2026",
   "tag": "trial"
  },
  {

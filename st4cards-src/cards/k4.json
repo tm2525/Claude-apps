@@ -1,9 +1,9 @@
 [
  {
   "q": "What ACT is required before going on bypass, and what heparin dose do the sources give?",
-  "a": "- ACT **over 480 s** accepted (Australian survey 480, range 400 to 500)\n- PBM 2024: **300 to 600 IU/kg**, ACT 300 to 600 s by method\n- TSRA Primer: **400 units/kg**, ACT over 480\n- TSRA ch. 55/56: 400 units/kg, ACT over **420**\n- Atlas (not checked): 300 to 400 IU/kg, ACT ≥480, recheck every 30 min",
+  "a": "- ACT **over 480 s** accepted (Australian survey 480, range 400 to 500)\n- PBM 2024: **300 to 600 IU/kg**, ACT 300 to 600 s by method\n- TSRA Primer: **400 units/kg**, ACT over 480\n- TSRA ch. 55/56: 400 units/kg, ACT over **420**\n- Recheck ACT at regular intervals (I C); under 30 min advised after a French survey",
   "sec": "Heparin and ACT",
-  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; TSRA Primer; FRCS Atlas draft, not checked",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024, checked in part 28 Dec 2026; TSRA Primer; TSRA ch. 55, 56",
   "tag": "number"
  },
  {
@@ -99,16 +99,16 @@
  },
  {
   "q": "Describe HTK (Custodiol) and St Thomas' No. 2 cardioplegia.",
-  "a": "HTK:\n- **Intracellular** crystalloid, **single dose**\n- Do not correct the hyponatraemia\n- One dose **120 to 180 min** (Atlas; only partly supported)\nSt Thomas' No. 2:\n- **Extracellular** crystalloid, **multidose**",
+  "a": "HTK:\n- **Intracellular** crystalloid, **single dose**\n- Do not correct the hyponatraemia\n- One dose is claimed to last **up to 3 h** (Edelman 2013); the UK SmPC gives no duration\nSt Thomas' No. 2:\n- **Extracellular** crystalloid, **multidose**",
   "sec": "Cardioplegia",
-  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft, not checked",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; Edelman 2013; UK SmPC, checked in part 28 Dec 2026",
   "tag": "drug"
  },
  {
   "q": "Describe Buckberg and del Nido cardioplegia.",
-  "a": "Buckberg:\n- Blood:crystalloid **4:1**; cold induction, cold multidose, warm terminal reperfusion\ndel Nido:\n- Blood:crystalloid **1:4**\n- Single dose up to **90 min** (guideline); 60 to 90 min with lidocaine, magnesium, mannitol (Atlas, unchecked)",
+  "a": "Buckberg:\n- Blood:crystalloid **4:1**; cold induction, cold multidose, warm terminal reperfusion\ndel Nido:\n- Blood:crystalloid **1:4**\n- Single dose up to **90 min** (guideline); contains lidocaine, magnesium and mannitol",
   "sec": "Cardioplegia",
-  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; Matte 2012, checked 28 Dec 2026",
   "tag": "drug"
  },
  {
@@ -316,9 +316,9 @@
  },
  {
   "q": "What are the rates and outcomes of re-exploration for bleeding, and the drain removal threshold?",
-  "a": "- Re-operation **under 4%**; **over 50%** surgically correctable\n- ACTACC 2018 mortality **15%**\n- Drain removal RCT: output **under 200 ml over last 4 h**\n- BP for medical bleeding: systolic 120 to 130 or less (Atlas, not checked)",
+  "a": "- Re-operation **under 4%**; **over 50%** surgically correctable\n- ACTACC 2018 mortality **15%**\n- Drain removal RCT: output **under 200 ml over last 4 h**\n- Medical bleeding: control hypertension; the 120 to 130 mmHg target has no source",
   "sec": "Post-op bleeding and re-exploration",
-  "src": "Cardiac 17; PBM 2024; FRCS Atlas draft, not checked",
+  "src": "Cardiac 17; PBM 2024; BP target: no source found",
   "tag": "number"
  },
  {

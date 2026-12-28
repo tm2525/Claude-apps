@@ -391,7 +391,7 @@ The third round went through every remaining line in the app marked unchecked or
 | Airway complications after lung transplant (Thoracic 14) | 5 to 15% | 2 to 33%, mostly 7 to 8% | Crespo 2021, web extract |
 | Heart transplant and PVR (Cardiac 15, Congenital 5) | Over 3 to 5 Wood units as a contraindication | No absolute cut-off; test reversibility | ISHLT 2024, in the notes |
 | Septal rupture timing (Cardiac 5) | 45 to 60% early, 15 to 20% after 7 to 14 days | Repair within 7 days 40 to 90% mortality, later 10 to 40%, biased by selection | ESC 2024 consensus, in the notes |
-| Free-wall and septal rupture support (Cardiac 11, 17) | Impella listed as a vent, no exceptions | Not alone with a large septal defect, and not before a free-wall repair | EACTS 2025, in the notes |
+| Unloading in septal or free-wall rupture (Cardiac 5) | Impella listed as a vent, no exceptions | Not alone with a large septal defect, and not before a free-wall repair | EACTS/STS/AATS 2025 and ESC/EACTS 2026, in the notes |
 | Negative pressure dressing (Cardiac 17) | Paraffin gauze prevents right ventricular rupture | It does not reliably prevent rupture | Lindstedt 2011, web extract |
 | Prosthesis choice (Cardiac 4) | 2021 classes; 2025 not confirmed | Mechanical under 60 aortic, under 65 mitral (IIa C); lifelong aspirin after a bioprosthesis IIb C | ESC/EACTS 2025, in the notes |
 | Perceval guiding sutures (Cardiac 4) | Three sutures at the nadirs | 2 to 3 mm below the hinge, never tied | Glauber 2020, in the notes |
@@ -408,7 +408,7 @@ The third round went through every remaining line in the app marked unchecked or
 
 **Searched, no source found (do not quote these in a viva):** shares of masses by mediastinal compartment; the "one-third of the circumference" limit for direct airway repair; a ThRCRI score that triggers cardiology referral; haemothorax extras (20 mL/kg, 150 mL an hour); yield of staging laparoscopy; 10 mL/kg a day for chylothorax; BOS at 70% of chronic graft dysfunction; Fogarty catheters in pulmonary embolectomy; 8 cm mediastinum on the trauma film; the 2026 fenestrated repair cohort and the 2026 frozen elephant trunk series; 60 mL/m² for ventricular reconstruction; "about 70%" obstruction in hypertrophic cardiomyopathy; 1.6 cm² tricuspid tenting area; failing Fontan CVP; 145 HU for thrombus against pannus; fast-track failure figures; systolic 120 to 130 mmHg for bleeding; the frailty cut-offs, which rest on a news report.
 
-**Sources added in this round**
+Sources added in this round:
 
 - NETT Research Group, N Engl J Med 2001;345:1075-83 (30-day mortality in the high-risk group). Abstract. https://pubmed.ncbi.nlm.nih.gov/11596586/
 - Buttery SC, et al., Eur Respir J 2023;61:2202063 (CELEB: LVRS against valves). Abstract. https://spiral.imperial.ac.uk/entities/publication/47651cde-8484-4914-9022-b53c2a4728c1

@@ -463,23 +463,23 @@
  },
  {
   "q": "Where is the conduction tissue relative to each VSD type, and why does a small doubly committed VSD need early closure?",
-  "a": "- Perimembranous and inlet: bundle along **posteroinferior rim**; outlet: **remote** (Atlas draft; TSRA warns only for perimembranous/inlet)\n- Doubly committed: **Venturi effect** draws unsupported right coronary cusp into defect → prolapse and AR even with Qp:Qs <1.5",
+  "a": "- Perimembranous and inlet: bundle along **posteroinferior rim** (TSRA); outlet: **remote** (Atlas draft only)\n- Doubly committed: every outlet defect is listed for closure, because the **right coronary cusp prolapses** into it and causes AR, even with a small shunt. The Venturi explanation is teaching, with no source",
   "sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Congenital 9; TSRA ch. 93, Clinical Scenarios ch. 72, ACC/AHA 2025, checked in part 28 Dec 2026; Venturi effect and remote outlet bundle not found",
   "tag": "anatomy"
  },
  {
   "q": "A 32-year-old with unrepaired secundum ASD, SpO2 84%, PVR 11.4 WU unresponsive to NO and Qp:Qs 0.7. What do you do?",
-  "a": "**Do not close by either route.** PAH therapy and pregnancy counselling.\n\nEisenmenger = irreversible arteriolar remodelling, **Heath-Edwards IV–VI**.",
+  "a": "**Do not close by either route.** PAH therapy and pregnancy counselling.\n\nEisenmenger = irreversible arteriolar remodelling. Operability rests on **PVR**, not biopsy grade (Heath-Edwards IV–VI is teaching, with no source).",
   "sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft worked case, not checked against a primary source",
+  "src": "FRCS Atlas draft worked case, not checked against a primary source; Heath-Edwards: no source found, teaching only",
   "tag": "viva"
  },
  {
   "q": "What is the classic error at PDA ligation and the structure at greatest risk?",
-  "a": "- Ligating the **left pulmonary artery or descending aorta** instead of the duct\n- Positively identify arch, descending aorta, LPA and left RLN looping under the duct before tying\n- Structure at greatest risk via left thoracotomy: **left recurrent laryngeal nerve**",
+  "a": "- Ligating the **left pulmonary artery or descending aorta** instead of the duct\n- Positively identify arch, descending aorta, LPA and left RLN looping under the duct before tying\n- **Test-occlude first**: if pressure, heart rate and saturation fall, release and check for the aorta or LPA\n- Structure at greatest risk via left thoracotomy: **left recurrent laryngeal nerve**",
   "sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Congenital 9; TSRA Clinical Scenarios ch. 70, checked 28 Dec 2026; nerve point FRCS Atlas draft",
   "tag": "complication"
  },
  {

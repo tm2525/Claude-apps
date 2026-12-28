@@ -476,10 +476,10 @@
   "tag": "physiology"
  },
  {
-  "q": "What Fontan pressures and plastic bronchitis treatments does the FRCS Atlas quote?",
-  "a": "- Typical CVP **12–15** minus atrial pressure 5–7 mmHg drives flow\n- Failing Fontan: CVP persistently **>15–18 mmHg**\n- Plastic bronchitis: inhaled tPA, lymphatic imaging and embolisation, haemodynamic optimisation\n(All FRCS Atlas draft, not checked)",
+  "q": "What is the usual Fontan pressure, and how is plastic bronchitis treated?",
+  "a": "- Usual Fontan CVP **12 to 14 mmHg** (Mazza 2021); atrial pressure 5 to 7 (Atlas, not found)\n- Failing Fontan is a **clinical picture**: no sourced CVP cut-off (the Atlas 15 to 18 is not to be quoted)\n- Plastic bronchitis: rule out **pathway obstruction** first; airway clearance, inhaled tPA, pulmonary vasodilators, lymphatic embolisation, fenestration",
   "sec": "Single ventricle, Fontan and coronary anomalies: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Congenital 12; Mazza 2021, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {

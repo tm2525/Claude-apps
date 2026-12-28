@@ -285,7 +285,7 @@ Source: Association of Anaesthetists Quick Reference Handbook card 3-7 "Patient 
 
 ## Post-pneumonectomy stump dehiscence with airway flooding
 
-**Recognise:** productive cough or fever with a fall in the air-fluid level on the film (Thoracic 17; TSRA ch. 13). Atlas worked viva: day 8 after right pneumonectomy, 300 mL of brownish-pink fluid coughed up, hypoxia, fluid level down 4 cm (Thoracic 17; answers checked against TSRA ch. 13). Early fistula: persistent or continuous air leak, progressive surgical emphysema, productive cough, respiratory insufficiency (Thoracic 17; TSRA ch. 13). Atlas threshold: fall of more than 1.5 to 2 cm, or new air (unchecked; TSRA says only "a drop"). The danger is aspiration into the remaining lung (TSRA ch. 13).
+**Recognise:** productive cough or fever with a fall in the air-fluid level on the film (Thoracic 17; TSRA ch. 13). Atlas worked viva: day 8 after right pneumonectomy, 300 mL of brownish-pink fluid coughed up, hypoxia, fluid level down 4 cm (Thoracic 17; answers checked against TSRA ch. 13). Early fistula: persistent or continuous air leak, progressive surgical emphysema, productive cough, respiratory insufficiency (Thoracic 17; TSRA ch. 13). An abrupt fall of more than 2 cm, or new air, suggests a fistula; under 1.5 cm may be posture or breathing (checked 28 December 2026, Thoracic 17). The danger is aspiration into the remaining lung (TSRA ch. 13).
 
 **First minutes** (Thoracic 17; TSRA ch. 13):
 1. Operated side down, head up, at once.

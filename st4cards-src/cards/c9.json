@@ -15,9 +15,9 @@
  },
  {
   "q": "What TOE targets confirm a good aortic valve repair or valve-sparing root?",
-  "a": "- **Effective height ≥~9 mm**\n- **Coaptation length ≥~5 mm**, above the annular plane\n- No more than mild central AR\n- **Any eccentric jet = residual prolapse**",
+  "a": "- **Effective height at least 9 mm** (target 9 to 10); under 9 mm counts as prolapse\n- **Coaptation length at least 4 mm**, above the annular plane\n- AR grade 1 or less, and central\n- **Any eccentric jet = residual prolapse**",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (numbers from memory)",
+  "src": "Cardiac 4, 9; EACTS 2026 valve repair consensus, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -31,14 +31,14 @@
   "q": "How do the surgical and 3D en face views of the mitral valve correspond on TOE?",
   "a": "- Aortic valve at the top, appendage on the left → **A1/P1 on the left, A3/P3 on the right**\n- Long-axis plane cuts **A2 and P2**\n- Commissural plane cuts **P3, A2, P1**",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 9; ASE/SCA 2013 (planes checked 25 Nov 2026)",
   "tag": "anatomy"
  },
  {
   "q": "What predicts systolic anterior motion after mitral repair and how is it managed?",
-  "a": "Predictors:\n- AL:PL length ratio **≤1.3**\n- Coaptation-septum distance **<2.5 cm**\n- Posterior leaflet **>1.5 cm**\n- Basal septum **>1.5 cm**\n- Small hyperdynamic LV; narrow aorto-mitral angle\n\nIf it appears: **fill, slow the heart, stop inotropes, raise afterload** before going back on bypass.",
+  "a": "Predictors:\n- AL:PL length ratio **under about 1.3** (TSRA under 1.4)\n- Coaptation-septum distance **<2.5 cm**\n- Posterior leaflet **>1.5 cm**\n- Basal septum **>1.5 cm**\n- Small hyperdynamic LV; aorto-mitral angle **<120°**\n\nIf it appears: **fill, slow the heart, stop inotropes, raise afterload** before going back on bypass.",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 1, 9; TSRA ch. 60; EJCTS reviews (confirmed in Cardiac 1)",
   "tag": "number"
  },
  {
@@ -52,14 +52,14 @@
   "q": "What does CT tell the surgeon before a redo sternotomy and about the ascending aorta?",
   "a": "- **Re-entry:** distance from sternum to RV, aorta, innominate vein, conduits; patent ITA course across midline → peripheral cannulation/bypass before sternotomy, oscillating saw, alternative incision\n- **Clamp/cannulate:** calcification, porcelain aorta → no-touch/off-pump, axillary/femoral, arrest, or transcatheter\n- Request redo scan **with contrast** if grafts present",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 9, 11; TSRA ch. 57; ACC/AHA 2022, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What does CT assess for TAVI suitability and stenosis severity?",
-  "a": "- Annulus **area and perimeter** (systole, 30–40% R-R); LVOT calcium; coronary heights; sinus width; STJ; bicuspid; ilio-femoral lumen **≥~5–5.5 mm**\n- Discordant echo: **calcium score** – severe likely at ~**2,000 AU men, 1,200 women**\n- Non-gated run to femoral heads for access",
+  "a": "- Annulus **area and perimeter** (in **systole**; the 30–40% R-R window is teaching); LVOT calcium; coronary heights; sinus width; STJ; bicuspid; ilio-femoral lumen **≥~5–5.5 mm**\n- Discordant echo: **calcium score** – severe likely at ~**2,000 AU men, 1,200 women**\n- Non-gated run to femoral heads for access",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (SCCT 2019 confirmed; numbers from memory)",
+  "src": "Cardiac 4, 9; calcium ESC/EACTS 2025, access TSRA ch. 58; the 30–40% window: no source found",
   "tag": "number"
  },
  {
@@ -183,9 +183,9 @@
  },
  {
   "q": "When should you go back on bypass for a prosthetic leak after valve replacement?",
-  "a": "- Small leaks inside the ring in expected pattern: **normal**\n- Tiny PVL common **before protamine**; many seal\n- Go back for: **more than mild PVL**, any **rocking**, a **leaflet that does not move**, or a gradient that doesn't fit the valve size\n- Judgement vs a second cross-clamp (practice-based, from memory)",
+  "a": "- Small leaks inside the ring in expected pattern: **normal**\n- Tiny PVL common **before protamine**; many seal\n- Go back for: **moderate or severe PVL**, any **rocking**, a **leaflet that does not move**, or a gradient that doesn't fit the valve size\n- Judgement vs a second cross-clamp (teaching point, not a sourced fact)",
   "sec": "Prosthetic valves: washing jets and paravalvular leak",
-  "src": "Cardiac 4 notes; practice-based, from memory",
+  "src": "Cardiac 9; ASE 2020; TSRA Clinical Scenarios ch. 45, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -232,58 +232,58 @@
  },
  {
   "q": "Why is ECG gating needed for imaging the aortic root?",
-  "a": "- Root and ascending aorta move several mm per beat; ungated scan blurs → **double contour mimicking a dissection flap**, unreliable diameters\n- EACTS/STS: ECG-triggered or fast acquisition for root and ascending aorta\n- Arch and descending aorta do not need it",
+  "a": "- Root and ascending aorta move several mm per beat; ungated scan blurs → **double contour mimicking a dissection flap**, unreliable diameters\n- EACTS/STS: ECG-triggered or fast acquisition for root and ascending aorta\n- Arch and descending aorta move less, but ESC 2024 recommends ECG-triggered CT for the **whole aorta** (I, C)",
   "sec": "ECG gating",
-  "src": "EACTS/STS 2024 (confirmed); physics from memory",
+  "src": "Cardiac 9; EACTS/STS 2024; ESC 2024, checked 28 Dec 2026",
   "tag": "physiology"
  },
  {
   "q": "Compare prospective triggering with retrospective gating for cardiac CT.",
-  "a": "- **Prospective:** beam on only in a window after the R wave; **1–5 mSv**; one phase; needs slow regular rhythm (**<65/min**); coronaries, root, grafts\n- **Retrospective:** beam on all cycle, sorted after; **8–15 mSv**; any phase/cine; tolerates high rates and ectopics; TAVI planning, leaflet motion, AF",
+  "a": "- **Prospective:** beam on only in a window after the R wave; **1–5 mSv**; one phase; needs slow regular rhythm (**60 to 65/min or less**); coronaries, root, grafts\n- **Retrospective:** beam on all cycle, sorted after; **8–15 mSv**; any phase/cine; tolerates high rates and ectopics; TAVI planning, leaflet motion, AF\n- One trial: **3.5 v 11.2 mSv**",
   "sec": "ECG gating",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 9; SCCT 2011, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "Which cardiac phase is used for coronaries, TAVI annulus and aortic surveillance?",
-  "a": "- **Coronaries:** mid-diastole **70–80%** at slow rates; end-systole **35–45%** above ~70/min\n- **TAVI annulus:** **systole 30–40%** (largest, roundest; diastole undersizes)\n- **Surveillance:** one consistent phase, usually diastole, perpendicular to centreline\n- **Prosthetic leaflets:** all phases (retrospective)",
+  "a": "- **Coronaries:** mid-diastole at slow rates (taught as 70–80%); end-systole at fast rates (35–45%)\n- **TAVI annulus:** **systole** (taught as 30–40%); largest and roundest, diastole undersizes\n- **Surveillance:** one consistent phase, **end-diastole** (ESC 2024), perpendicular to centreline\n- **Prosthetic leaflets:** all phases (retrospective)",
   "sec": "ECG gating",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 9; CAR/CSTR 2024; ESC 2024, checked in part 28 Dec 2026; phase percentages: no source found, teaching only",
   "tag": "number"
  },
  {
   "q": "What practical points apply to gated CT in AF, dissection and coronary imaging?",
-  "a": "- Beta-blocker or ivabradine + sublingual nitrate before CTCA; **not blindly in severe AS**\n- AF: systolic triggering with absolute delay, retrospective gating, or wide-detector single-beat\n- Dissection/TAVI: gated thorax + ungated run to femorals on one injection\n- **Acute dissection: do not delay for gating**\n- Stair-step artefact = rhythm changed",
+  "a": "- Beta-blocker or ivabradine + sublingual nitrate before CTCA; **no beta-blocker in severe AS**\n- AF: systolic triggering with absolute delay, retrospective gating, or wide-detector single-beat\n- Dissection/TAVI: gated thorax + ungated run to femorals on one injection\n- **Acute dissection: do not delay for gating**\n- Stair-step artefact = rhythm changed",
   "sec": "ECG gating",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 9; CAR/CSTR 2024, checked in part 28 Dec 2026; ivabradine and nitrate points: no source found",
   "tag": "technique"
  },
  {
   "q": "When is non-contrast versus contrast CT used before cardiac surgery?",
   "a": "- **Ascending aorta calcium:** non-contrast (calcium best seen without)\n- **Redo sternotomy:** contrast, gated (grafts, RV)\n- **Discordant AS:** non-contrast calcium score\n- **TAVI/minimal access:** contrast, gated chest + aorta to femorals\n- **Coronaries, lower-risk valve patient:** contrast gated (ESC/EACTS 2025)\n- **Aneurysm/dissection:** non-contrast first (IMH = bright crescent), then contrast",
   "sec": "Non-contrast or contrast CT around cardiac surgery",
-  "src": "Cardiac 4 notes (practice-based, from memory)",
+  "src": "Cardiac 9; ACC/AHA 2022, EACTS/STS 2024, ESC/EACTS 2025, TSRA ch. 57, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "Which CT is used for postoperative problems after cardiac surgery?",
-  "a": "- **Bleeding/tamponade, no echo window:** non-contrast then arterial + delayed (enlarging blush = active bleeding); don't delay re-exploration if unstable\n- **DSWI:** contrast; gas and fluid normal for **2–3 weeks**; clinical diagnosis first\n- **High prosthetic gradient:** gated all-phase (thrombus vs pannus)\n- **Stroke:** non-contrast head then CTA arch to vertex (thrombectomy still possible)\n- **Mesenteric ischaemia:** arterial + portal; don't withhold contrast for creatinine",
+  "a": "- **Bleeding/tamponade, no echo window:** non-contrast then arterial + delayed (enlarging blush = active bleeding); don't delay re-exploration if unstable\n- **DSWI:** contrast; gas and fluid can be normal for **several weeks**; clinical diagnosis first\n- **High prosthetic gradient:** gated all-phase (thrombus vs pannus)\n- **Stroke:** non-contrast head then CTA arch to vertex (thrombectomy still possible)\n- **Mesenteric ischaemia:** arterial + portal; don't withhold contrast for creatinine",
   "sec": "Non-contrast or contrast CT around cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Cardiac 9; EACTS/STS 2024, ESC/EACTS 2025, checked in part 28 Dec 2026; bleeding, stroke and abdominal rows are teaching",
   "tag": "decision"
  },
  {
   "q": "What does the ACR/NKF 2020 consensus say about contrast and the kidney?",
-  "a": "- Risk from modern IV contrast has been **overstated**\n- Higher risk: AKI, or eGFR **<30** (older KDIGO: 45)\n- Saline prophylaxis in those groups if not on dialysis and can tolerate volume (not HF)\n- **Do not withhold** a contrast scan when no alternative and result changes management\n- Metformin: withhold if eGFR <30 or AKI (memory)",
+  "a": "- Risk from modern IV contrast has been **overstated**\n- Higher risk: AKI, or eGFR **<30** (older KDIGO: 45)\n- Saline prophylaxis in those groups if not on dialysis and can tolerate volume (not HF)\n- **Do not withhold** a contrast scan when no alternative and result changes management\n- Metformin: withhold for **48 h** after contrast if eGFR <30 or AKI\n- Leave **24 to 72 h** between contrast and surgery where possible (ADQI, 2C)",
   "sec": "Non-contrast or contrast CT around cardiac surgery",
-  "src": "ACR/NKF consensus 2020 (extracts); metformin/allergy from memory",
+  "src": "Cardiac 9; ACR/NKF 2020 (extracts); ADQI 20, 2018; Merck Manual 2025, checked 28 Dec 2026",
   "tag": "guideline"
  },
  {
   "q": "What CT protocols are used for the aorta by indication?",
   "a": "- **Acute aortic syndrome:** non-contrast, then arterial above arch to femorals; EACTS/STS: CTA carotid to femoral first line (**I**)\n- **Surveillance:** gated arterial; same method each time; non-contrast acceptable; MRI for young\n- **After EVAR/TEVAR:** non-contrast, arterial, **delayed** (endoleak)\n- **After open repair:** non-contrast + arterial baseline before discharge",
   "sec": "CT angiography of the aorta: protocols, how and where to measure, and what the numbers mean",
-  "src": "EACTS/STS 2024; ACC/AHA 2022 (extracts); protocols from memory",
+  "src": "Cardiac 6, 9; EACTS/STS 2024; ACC/AHA 2022; ESC 2024, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -295,9 +295,9 @@
  },
  {
   "q": "What ascending aortic diameters trigger surgery?",
-  "a": "- **45 mm:** refer for CT/MRI (ESC 2024); operate at AVR; Loeys-Dietz SMAD3\n- **50 mm:** root phenotype, bicuspid with risk factors, Marfan, low-risk in experienced centres\n- **>52 mm:** ascending phenotype, low risk, experienced centres (EACTS/STS)\n- **55 mm:** everyone\n- Normal ascending ~30–37 mm; descending ~25 mm (memory)",
+  "a": "- **45 mm:** refer for CT/MRI (ESC 2024); operate at AVR; Loeys-Dietz SMAD3\n- **50 mm:** root phenotype, bicuspid with risk factors, Marfan, low-risk in experienced centres\n- **>52 mm:** ascending phenotype, low risk, experienced centres (EACTS/STS)\n- **55 mm:** everyone\n- Upper limit of normal, ascending: **40 mm** men, **36 mm** women; dilated from 40 mm, aneurysm from 45 mm",
   "sec": "CT angiography of the aorta: protocols, how and where to measure, and what the numbers mean",
-  "src": "ESC 2024; EACTS/STS 2024 (extracts); normal values from memory",
+  "src": "Cardiac 6, 9; ESC 2024; EACTS/STS 2024 (normal values, checked in part 28 Dec 2026)",
   "tag": "number"
  },
  {
@@ -316,9 +316,9 @@
  },
  {
   "q": "What are the types of endoleak and how is each managed?",
-  "a": "- **I (a/b/c):** seal failure; systemic pressure; **treat promptly** (extend or convert); commonest after TEVAR\n- **II (a/b):** retrograde side branches; low pressure; commonest after EVAR; watch, embolise if sac grows\n- **III (a/b):** component separation or fabric tear; treat (reline)\n- **IV:** porosity; resolves\n- **V (endotension):** sac grows, no leak seen; look for occult I–III",
+  "a": "- **I (a/b/c):** seal failure; systemic pressure; **treat promptly** (extend or convert); commonest after TEVAR (3 to 16%, v 3.3% for type II)\n- **II (a/b):** retrograde side branches; low pressure; commonest after EVAR; watch, embolise if sac grows\n- **III (a/b):** component separation or fabric tear; treat (reline)\n- **IV:** porosity; resolves\n- **V (endotension):** sac grows, no leak seen; look for occult I–III",
   "sec": "Endoleaks",
-  "src": "EACTS/STS 2024 p58; FRCS Atlas draft (balloon point unchecked)",
+  "src": "Cardiac 9; EACTS/STS 2024 p58; Ameli-Renani 2020, checked 28 Dec 2026",
   "tag": "classification"
  },
  {
@@ -337,16 +337,16 @@
  },
  {
   "q": "What are the CT signs of early complications after aortic valve and root surgery?",
-  "a": "- **Haematoma/tamponade:** high density on non-contrast; compressed RA/LA; enlarging blush\n- **Pseudoaneurysm:** contrast in perigraft space at **coronary button** (weak point of Bentall) or suture lines\n- **Button problem:** kinked/narrowed ostium, wall thinning → ischaemia, VT, failure to wean\n- **Infection:** large low-density collection, extravasation, gas, fistula\n- Leaflet thrombosis: low-density thickening on gated scan",
+  "a": "- **Haematoma/tamponade:** high density on non-contrast; compressed RA/LA; enlarging blush\n- **Pseudoaneurysm:** contrast in perigraft space at **coronary button** (weak point of Bentall) or suture lines\n- **Button problem:** kinked/narrowed ostium, wall thinning → ischaemia, VT, failure to wean\n- **Infection:** large low-density collection, extravasation, fistula; gas after about **6 weeks** or fluid after about **3 months**\n- Leaflet thrombosis: low-density thickening on gated scan",
   "sec": "Early complications on CT after aortic valve and root surgery",
-  "src": "RadioGraphics reviews (extracts); timings from memory",
+  "src": "Cardiac 9; RadioGraphics reviews; Green 2019 for timings, checked 28 Dec 2026",
   "tag": "complication"
  },
  {
   "q": "Which normal postoperative CT findings mimic complications after aortic surgery?",
-  "a": "- **Felt pledgets/strips**: bright where leaks occur – but equally bright on **non-contrast**\n- Reimplanted button: **trumpet-shaped** origin, normal\n- Graft folds, branched graft side branches\n- Small uniform perigraft fluid and air early\n- Space under an inclusion wrap (flow into it is not normal)\n- Haemostatic agents with gas (mimic abscess); elephant trunk (mimics flap); Cabrol conduit",
+  "a": "- **Felt pledgets/strips**: bright where leaks occur – but equally bright on **non-contrast**\n- Reimplanted button: **trumpet-shaped** origin, normal\n- Graft folds, branched graft side branches\n- Small uniform perigraft air (to about 6 weeks) and fluid (to about 3 months)\n- Space under an inclusion wrap (flow into it is not normal)\n- Haemostatic agents with gas (mimic abscess); **conventional** elephant trunk (mimics flap; a frozen one is stented and does not); Cabrol conduit",
   "sec": "Early complications on CT after aortic valve and root surgery",
-  "src": "RadioGraphics reviews; some points from memory",
+  "src": "Cardiac 9; RadioGraphics reviews; Green 2019, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
@@ -476,10 +476,10 @@
   "tag": "number"
  },
  {
-  "q": "What is the CT measurement convention warning, and what HU discriminates thrombus from pannus?",
-  "a": "- Report method, phase and edge convention\n- **EACTS/STS outer-edge** and another framework's **inner-edge** measurements cannot be mixed to infer growth\n- Prosthetic mass near **145 HU** discriminator (thrombus vs pannus) is supportive, not decisive",
+  "q": "What is the CT measurement convention warning for the aorta?",
+  "a": "- Report method, phase and edge convention\n- **EACTS/STS** uses **outer edge**; **ACC/AHA 2022 and ESC 2024** use **inner edge**\n- The two cannot be mixed to infer growth",
   "sec": "CT measurement convention",
-  "src": "Society-integrated handbook, as taught; sources not checked",
+  "src": "Cardiac 6, 9, checked in part 28 Dec 2026; 145 HU: no source found, teaching only",
   "tag": "number"
  },
  {
@@ -512,16 +512,16 @@
  },
  {
   "q": "Which society documents cover valve and aortic disease for EACTS, STS and AATS?",
-  "a": "- **EACTS:** 2025 ESC/EACTS VHD; 2024 EACTS/STS aortic\n- **STS:** ACC/AHA valve 2020; EACTS/STS 2024; ACC/AHA 2022 aortic; 2022 STS/AATS type B\n- **AATS:** ACC/AHA valve 2020; ACC/AHA 2022 aortic; 2021 AATS type A consensus; 2018 bicuspid aortopathy (memory)",
+  "a": "- **EACTS:** 2025 ESC/EACTS VHD; 2024 EACTS/STS aortic\n- **STS:** ACC/AHA valve 2020; EACTS/STS 2024; ACC/AHA 2022 aortic; 2022 STS/AATS type B\n- **AATS:** ACC/AHA valve 2020; ACC/AHA 2022 aortic; 2021 AATS type A consensus; 2018 bicuspid aortopathy",
   "sec": "CT in aortic and mitral disease: what EACTS, STS and AATS say",
-  "src": "Extracts 18 Nov 2026; AATS 2018 from memory",
+  "src": "Cardiac 9; extracts 18 Nov 2026; AATS 2018 (Borger, JTCVS), checked 28 Dec 2026",
   "tag": "guideline"
  },
  {
   "q": "What is the role of CT in mitral valve surgery?",
   "a": "No class-rated CT recommendation for mitral surgery in 2025 extracts. Uses:\n- **MAC** extent before surgery vs transcatheter (TMVR in MAC **IIb**, confirmed)\n- TMVR/ViV/ViR sizing and **predicted neo-LVOT**\n- CTCA if likelihood ≤50%\n- **Minimally invasive/robotic:** aorto-iliac atheroma before retrograde perfusion (MIMS **IIb** in experienced centres)\n- Redo re-entry; circumflex and CS position for annuloplasty devices",
   "sec": "CT in aortic and mitral disease: what EACTS, STS and AATS say",
-  "src": "ESC/EACTS 2025 (extracts); most uses from memory",
+  "src": "Cardiac 1, 9; ESC/EACTS 2025; TSRA, checked in part 28 Dec 2026; circumflex, coronary sinus and stroke points: no source found",
   "tag": "decision"
  },
  {
@@ -1169,17 +1169,17 @@
   "tag": "number"
  },
  {
-  "q": "Why can the admission CT undersize a stent graft in blunt aortic injury, and what chest film threshold does the Atlas give?",
-  "a": "- ESC 2024: diameter fluctuates with shock and resuscitation; admission CT may be imprecise; **IVUS improves accuracy** (checked)\n- Atlas: hypovolaemic vasoconstriction in young patients → aorta **10–20% smaller** → undersizing, type Ia endoleak, graft collapse; re-measure after resuscitation (not checked)\n- Atlas: widened mediastinum on supine film **>8 cm** (not checked; TSRA gives no number, film can be normal)",
+  "q": "Why can the admission CT undersize a stent graft in blunt aortic injury?",
+  "a": "- Diameter fluctuates with shock and resuscitation; admission CT may be imprecise; **IVUS improves accuracy** (ESC 2024)\n- In unstable trauma the aorta measured about **13% smaller** on admission than on a later scan\n- Risk: undersizing, type Ia endoleak, graft collapse\n- **Repeat CT or IVUS after resuscitation**\n- Chest film can be normal; no sourced width threshold for the mediastinum",
   "sec": "Aortic measurement and trauma CT: additions from the FRCS Atlas HTML builds",
-  "src": "ESC 2024 §9.3.1.4.3 (checked); FRCS Atlas draft, not checked",
+  "src": "Cardiac 6, 9; ESC 2024; Jonker 2010 (via review), checked 28 Dec 2026; 8 cm mediastinum: no source found",
   "tag": "technique"
  },
  {
   "q": "How should an indeterminate endoleak be investigated, and which sac-size thresholds apply?",
-  "a": "- Triphasic CTA cannot separate I/III from II: **time-resolved MRA, contrast US** (abdominal only) or **catheter angiography** (Atlas draft, not checked)\n- Guidelines use **10 mm**: growth ≥10 mm triggers treatment of type II or V (EACTS/STS 2024; ESC 2024); early shrinkage >10 mm = low risk\n- FRCS Atlas draft uses **5 mm** for both\n- MRA surveillance in young with non-ferromagnetic grafts (draft)",
+  "a": "- Triphasic CTA may not separate I/III from II: **MRI** is an accepted alternative (ESC 2024, IIa B); contrast ultrasound for abdominal segments only\n- Time-resolved MRA or catheter angiography next: Atlas only, no source found\n- Guidelines use **10 mm**: growth ≥10 mm triggers treatment of type II or V; early shrinkage >10 mm = low risk (the Atlas 5 mm is not the guideline figure)\n- MRI instead of CT after year 1 if frequent imaging is needed (ESC 2024, IIa C)",
   "sec": "Aortic imaging after TEVAR and in graft infection: additions from the FRCS Atlas HTML builds",
-  "src": "EACTS/STS 2024 Table 29; ESC 2024 Table 42; FRCS Atlas draft, not checked",
+  "src": "Cardiac 6, 9; EACTS/STS 2024 Table 29; ESC 2024 Table 42, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -1193,7 +1193,7 @@
   "q": "What imaging features suggest aortic graft or native aortic infection (FRCS Atlas additions)?",
   "a": "- **MAGIC major:** perigraft fluid **≥3 months** or gas **≥7 weeks** after implant, or increasing gas\n- Lost fat plane with oesophagus/duodenum → **fistula**; anastomotic pseudoaneurysm\n- Infected native aneurysm: enlarging **lobulated saccular**, stranding, gas, vertebral erosion\n- PET: focal intense = infection; diffuse linear = uninfected graft\n- WCC scan alternative (ESVS 2026 via Atlas)\n- Type B report: entry-to-LSA distance, rupture, organ enhancement, landing zones",
   "sec": "Aortic imaging after TEVAR and in graft infection: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Cardiac 9; MAGIC criteria v Lyons 2016, abstract, checked 28 Dec 2026; the rest FRCS Atlas draft, not checked",
   "tag": "decision"
  },
  {

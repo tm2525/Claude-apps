@@ -463,30 +463,30 @@
  },
  {
   "q": "When is a thoracotomy not enough for coarctation repair?",
-  "a": "- Transverse arch hypoplasia with z-score **below −2**, or VSD/intracardiac lesion\n- → **Median sternotomy on bypass** with antegrade cerebral perfusion for extended arch reconstruction\n- Recoarctation after extended end-to-end about **5%** (TSRA ch. 90: 3–15%)",
+  "a": "- Transverse arch hypoplasia (z-score **below −2** is one definition), or a **large VSD** unlikely to close; a small VSD alone is not a reason\n- → **Median sternotomy on bypass** for arch reconstruction, with circulatory arrest or selective cerebral perfusion\n- Recoarctation after extended end-to-end about **5%** (series 0–11%; TSRA ch. 90: 3–15% in neonates and infants)",
   "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Congenital 10; Margarint 2024, Beckmann 2018, TSRA Clinical Scenarios ch. 73, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What increases spinal cord ischaemia risk in coarctation repair and how is it prevented?",
-  "a": "- Risk: cross-clamp **>30 min**, poor collaterals (mild gradient or recoarctation), normothermia\n- Protect: distal aortic pressure **>45–50 mmHg**, left heart bypass in adults with poor collaterals, preserve intercostals\n- Paraplegia rate <0.5% (TSRA)",
+  "a": "- Risk: long cross-clamp (keep **under 20 to 30 min**), poor collaterals (mild gradient or recoarctation), normothermia\n- Protect: distal perfusion if longer, cool passively to **34–35°C**, avoid hypotension on the clamp, preserve intercostals. The 45–50 mmHg distal pressure target has no source\n- Paraplegia rate <0.5% (TSRA)",
   "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Congenital 10; TSRA ch. 96 and Clinical Scenarios ch. 73, checked in part 28 Dec 2026",
   "tag": "complication"
  },
  {
   "q": "Three days after coarctation repair a 10-year-old has BP 165/100 and abdominal pain. What is it and how do you treat it?",
-  "a": "- **Paradoxical hypertension with mesenteric arteritis** (post-coarctation syndrome)\n- Biphasic: immediate sympathetic surge, then renin-angiotensin phase days **2–4**\n- IV beta-blocker (esmolol or labetalol), then ACE inhibitor or vasodilator",
+  "a": "- **Paradoxical hypertension with mesenteric arteritis** (post-coarctation syndrome)\n- Biphasic: first rise within **24 h**, then a renin-angiotensin phase at **48–72 h**\n- Treat at once: **bowel rest** and IV esmolol, labetalol or nitroprusside; ACE inhibitors are accepted after repair",
   "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Congenital 10; Martinez 2025, TSRA Clinical Scenarios ch. 73, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
   "q": "What late problems follow single-stage IAA repair, and where is the rib notching in coarctation?",
-  "a": "- IAA: **subaortic stenosis** and **left main bronchus compression** by the reconstructed arch\n- Rib notching: inferior margins of ribs **3 to 8** (TSRA says only \"chronic cases\")\n- Late pseudoaneurysm after patch aortoplasty up to **30%**",
+  "a": "- IAA: **subaortic stenosis** (commonest reason for reoperation, about 20%), then recurrent arch obstruction. Left main bronchus compression is taught, but no source was found\n- Rib notching: inferior margins of ribs **3 to 8**, seldom before 5 years of age\n- Late aneurysm after patch aortoplasty: **20 to 40%** with Dacron, about **7%** with PTFE",
   "sec": "Coarctation, interrupted arch and rings: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Congenital 10; TSRA ch. 95, Nguyen and Cook 2015, Beckmann 2018, corrected 28 Dec 2026; bronchus compression not found",
   "tag": "complication"
  },
  {

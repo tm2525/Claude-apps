@@ -36,7 +36,7 @@
  },
  {
   "q": "What is the order of division for left upper and left lower lobectomy (anterior VATS), and what is at risk?",
-  "a": "- **Left upper**: superior vein, first arterial branches, upper lobe bronchus, remaining arteries (**3-7**, variable), fissure; protect main PA behind bronchus, **RLN at station 5**, common venous trunk\n- **Left lower**: ligament and vein, arteries in fissure, bronchus; protect lingular artery and vein, common venous trunk\n- Fissure-last technique reduces air leak when fissure fused",
+  "a": "- **Left upper**: superior vein, first arterial branches, upper lobe bronchus, remaining arteries (**2 to 7** branches in all, variable), fissure; protect main PA behind bronchus, **RLN at station 5**, common venous trunk\n- **Left lower**: ligament and vein, arteries in fissure, bronchus; protect lingular artery and vein, common venous trunk\n- Fissure-last technique reduces air leak when fissure fused",
   "sec": "Lobectomy",
   "src": "Thoracic 9 operative notes; standard technique from memory, not checked against a source",
   "tag": "technique"
@@ -183,9 +183,9 @@
  },
  {
   "q": "How are laryngeal oedema, recurrent nerve palsy and swallowing dysfunction after tracheal resection managed?",
-  "a": "- **Laryngeal oedema**: head up, voice rest, steroids 24-48 h, diuresis, nebulised adrenaline, heliox; small uncuffed tube if severe; tracheostomy if persists\n- **RLN palsy** (0.8% after laryngotracheal): laryngoscopy; no permanent medialisation for **6 months**; temporary injection if aspirating; bilateral: tracheostomy\n- **Swallowing**: after suprahyoid release, long resections, elderly; NBM early, SALT assessment\n- Guardian chin-to-chest stitch: duration ~7 days from memory, unconfirmed",
+  "a": "- **Laryngeal oedema**: head up, voice rest, steroids 24-48 h, diuresis, nebulised adrenaline, heliox; small uncuffed tube if severe; tracheostomy if persists\n- **RLN palsy** (0.8% after laryngotracheal): laryngoscopy; no permanent medialisation for **6 months**; temporary injection if aspirating; bilateral: tracheostomy\n- **Swallowing**: after suprahyoid release, long resections, elderly; NBM early, SALT assessment\n- Guardian chin-to-chest stitch: usually removed on **day 7**, with bronchoscopy on days 5 to 7; some centres leave it out",
   "sec": "Tracheal resection: preventing and managing complications",
-  "src": "Tapias and Mathisen, Ann Cardiothorac Surg 2018 (MGH series, full text)",
+  "src": "Tapias and Mathisen 2018 (full text); stitch: Thoracic 12, Tapias and Lanuti 2018, checked 28 Dec 2026",
   "tag": "complication"
  },
  {
@@ -336,24 +336,24 @@
   "tag": "viva"
  },
  {
-  "q": "Define R0, R(un), R1 and R2 under the IASLC proposal.",
-  "a": "- **R0**: clear margins, systematic or lobe-specific nodal dissection, **highest mediastinal node removed negative**\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, CIS at bronchial margin, or positive lavage (**TNM 9 now calls these R1(is) and R1(cy+)**)\n- **R1**: microscopic residual (positive margin, extranodal extension of an involved N1 or N2 node, malignant effusion)\n- **R2**: macroscopic residual",
+  "q": "Define R0, R(un), R1 and R2 (IASLC proposal and TNM 9).",
+  "a": "- **R0**: clear margins, **at least six node stations** including station 7 and two other mediastinal stations, **highest mediastinal station negative** (TNM 9; lobe-specific dissection no longer counts)\n- **R(un)**: margins clear but: fewer than 3 mediastinal stations (or no subcarinal), highest node positive, CIS at bronchial margin, or positive lavage (**TNM 9 now calls the last two R1(is) and R1(cy+)**)\n- **R1**: microscopic residual (positive margin, extranodal extension of an involved node, malignant pleural or pericardial nodules or effusion)\n- **R2**: macroscopic residual, in the chest or in nodes left behind",
   "sec": "Resection margin: the R classification and the positive bronchial margin",
-  "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
+  "src": "Thoracic 9; TNM 9; ESMO 2025; IASLC proposal checked in part 25 Nov 2026",
   "tag": "classification"
  },
  {
   "q": "What did the IASLC analysis of margin status (Edwards 2020) show?",
   "a": "- 14,712 cases: conventionally 14,293 R0, 263 R1, 156 R2\n- ≥3 N2 stations explored in only **63%**; highest station positive 6.4%; lavage positive 3.5%\n- Uncertain category moved **56% out of R0** (mostly inadequate nodal assessment): 6,070 R0, **8,185 R(un)**\n- Node-positive: median survival **70 months R0, 50 R(un), 30 R1**; node-negative R0 and R(un) did not differ",
   "sec": "Resection margin: the R classification and the positive bronchial margin",
-  "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
+  "src": "Edwards, J Thorac Oncol 2020 (abstract), via Thoracic 9",
   "tag": "trial"
  },
  {
   "q": "What are the practical implications of the R(un) category?",
   "a": "- More than half of \"complete\" resections don't meet the nodal standard\n- In node-positive disease that costs survival (under-staging or disease left)\n- **Systematic nodal dissection with a named highest station** is what makes an R0\n- R(un) with positive nodes: discuss adjuvant treatment as for incompletely staged disease",
   "sec": "Resection margin: the R classification and the positive bronchial margin",
-  "src": "IASLC proposal (from memory, partly checked vs ESMO 2025); Edwards, J Thorac Oncol 2020 (abstract)",
+  "src": "Thoracic 9; Edwards, J Thorac Oncol 2020 (abstract)",
   "tag": "decision"
  },
  {
@@ -575,9 +575,9 @@
  },
  {
   "q": "How does ESMO 2025 differ from NICE NG122 on sublobar resection?",
-  "a": "- ESMO 2025 replaces 2017; sublobar for small peripheral N0 tumours now **[I, A]**\n- **NICE NG122** (2019, unamended 2026): **lobectomy is standard**; sublobar or SABR only if lobectomy declined or contraindicated\n- Superior sulcus trial (SWOG 9416/Intergroup 0160) not cited in ESMO text: attribution unchecked",
+  "a": "- ESMO 2025 replaces 2017; sublobar for small peripheral N0 tumours now **[I, A]**\n- **NICE NG122** (2019, unamended 2026): **lobectomy is standard**; sublobar or SABR only if lobectomy declined or contraindicated\n- Superior sulcus: ESMO does not cite the trial. It is SWOG 9416/Intergroup 0160: 110 patients, single arm, five-year survival 44%",
   "sec": "ESMO 2025: surgical recommendations for resectable stage I to III NSCLC",
-  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text)",
+  "src": "Zer et al., ESMO 2025, Ann Oncol 2025;36:1245 (full text); Rusch 2007, abstract, checked 28 Dec 2026",
   "tag": "guideline"
  },
  {
@@ -945,10 +945,10 @@
   "tag": "viva"
  },
  {
-  "q": "Which trial does the Atlas name for induction chemoradiotherapy in Pancoast tumours, and how are chest wall margins and reconstruction resolved?",
-  "a": "- **SWOG 9416 / Intergroup 0160** (Atlas, not checked); sequence confirmed in TSRA ch. 9\n- Atlas: 3-4 cm margin with a rib above and below; TSRA: **ideally 2 cm** – use TSRA\n- Reconstruct for defect **>5 cm** (Atlas adds 3-4 or more ribs, unchecked), especially anterior/lateral; posterior under scapula excepted",
+  "q": "Which trial supports induction chemoradiotherapy in Pancoast tumours, and what chest wall margin and reconstruction rules apply?",
+  "a": "- **SWOG 9416 / Intergroup 0160**: 110 patients, T3 to 4 N0 to 1, single arm; complete resection 76%; five-year survival **44%**, **54%** after complete resection\n- Margin: TSRA **ideally 2 cm** (the Atlas gave 3-4 cm: use TSRA)\n- Reconstruct for defect **>5 cm** (Atlas adds 3-4 or more ribs, not checked), especially anterior/lateral; posterior under scapula excepted",
   "sec": "Superior sulcus tumours and chest wall invasion: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TSRA ch. 9",
+  "src": "Thoracic 9; Rusch 2007 (abstract), checked 28 Dec 2026; TSRA ch. 9; 3 to 4 rib count not checked",
   "tag": "trial"
  },
  {

@@ -148,9 +148,9 @@
  },
  {
   "q": "What are the first steps for a bleeding patient after cardiac surgery, in order?",
-  "a": "1. **Warm to 37°C**; control pressure, agitation, shivering (systolic ≤120-130, Atlas, not checked)\n2. Check drains patent\n3. **Protamine** if ACT **>130 s** or aPTT >1.5 × normal\n4. Correct temperature, acid-base, ionised Ca, coagulopathy (I C); products for what is abnormal\n5. Tell surgeon early; viscoelastic testing must not delay indicated re-exploration",
+  "a": "1. **Warm to 37°C**; control pressure, agitation, shivering (no sourced systolic target)\n2. Check drains patent\n3. **Protamine** if ACT **>130 s** or aPTT >1.5 × normal\n4. Correct temperature, acid-base, ionised Ca, coagulopathy (I C); products for what is abnormal\n5. Tell surgeon early; viscoelastic testing must not delay indicated re-exploration",
   "sec": "3. Mediastinal bleeding and re-exploration",
-  "src": "Cardiac 13, 17; TSRA Primer; EACTS/EACTAIC PBM 2024",
+  "src": "Cardiac 13, 17; TSRA Primer; EACTS/EACTAIC PBM 2024; systolic target: no source found",
   "tag": "decision"
  },
  {
@@ -295,9 +295,9 @@
  },
  {
   "q": "How is tamponade in type A dissection and catheter-induced dissection managed?",
-  "a": "- Tamponade: do not drain unless arresting, then only enough to restore output (memory row, not checked); AATS: acceptable for imminent arrest, must not delay surgery\n- Catheter dissection confined to root: non-operative reasonable (AATS IIa B)\n- EACTS 2026 (Dunning class): I stented or watched; II controversial (watch, ostial stent or ascending replacement); III to tertiary aortic centre",
+  "a": "- Tamponade: do not drain unless **arrest is imminent** (AATS 2021), and it must not delay surgery. Draining \"just enough\" is teaching, no source found\n- Catheter dissection confined to root: non-operative reasonable (AATS IIa B)\n- EACTS 2026 (Dunning class): I stented or watched; II controversial (watch, ostial stent or ascending replacement); III to tertiary aortic centre",
   "sec": "6. Acute type A dissection (first hour) and complicated type B",
-  "src": "k20; Cardiac 6; ESC 2024, EACTS/STS 2024, AATS 2021, TSRA ch. 75",
+  "src": "k20; Cardiac 6; AATS 2021; ESC 2024, EACTS/STS 2024, TSRA ch. 75; tamponade row, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -400,44 +400,44 @@
  },
  {
   "q": "How is acute RV failure recognised after cardiac surgery?",
-  "a": "- Low output despite volume with normal LV; **high CVP, normal wedge**\n- CVP >15, CVP:wedge **>0.8** (Atlas, not checked)\n- Echo: TAPSE **<1.7 cm**, S' **<10 cm/s**, FAC **<35%**\n- TAPSE and S' can fall after surgery without true dysfunction",
+  "a": "- Low output despite volume with normal LV; **high CVP, normal wedge**\n- CVP >15, CVP:wedge **0.8 or more** (EACTS 2025; ISHLT 2023 uses >0.63)\n- Echo: TAPSE **<1.7 cm**, S' **<10 cm/s**, FAC **<35%**\n- TAPSE and S' can fall after surgery without true dysfunction",
   "sec": "10. Acute right ventricular failure",
-  "src": "Cardiac 13, 17; TSRA Primer; FRCS Atlas draft (not checked) for CVP figures",
+  "src": "Cardiac 13, 15, 17, 19; TSRA Primer; EACTS 2025 and ISHLT 2023, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "How is acute RV failure managed after cardiac surgery?",
   "a": "1. Find cause: ischaemia/**right coronary air**, protamine reaction, PH crisis, embolism, tamponade\n2. Preload: small boluses only if empty; otherwise offload (diuresis, filtration)\n3. Afterload: correct hypoxia, hypercapnia, acidosis; lower PEEP; **iNO or prostacyclin**\n4. Inotrope after excluding ischaemia (milrinone/dobutamine or adrenaline) + **vasopressor** for coronary perfusion\n5. Then RV support device; VA-ECMO if LV failing too; Impella RP up to 4 L/min",
   "sec": "10. Acute right ventricular failure",
-  "src": "Cardiac 13, 17; TSRA Primer; FRCS Atlas draft (not checked) for CVP figures",
+  "src": "Cardiac 13, 17; TSRA Primer; TSRA ch. 116, 121",
   "tag": "decision"
  },
  {
   "q": "What are the pitfalls in RV failure after cardiac surgery?",
   "a": "- Distended RV pushes the septum left and underfills the LV: **more fluid makes it worse**\n- At least **20%** after an LVAD\n- Right coronary air after de-airing: back on bypass at **high perfusion pressure**; usually reversible (ISHLT 2023)",
   "sec": "10. Acute right ventricular failure",
-  "src": "Cardiac 13, 17; TSRA Primer; FRCS Atlas draft (not checked) for CVP figures",
+  "src": "Cardiac 13, 15; TSRA Primer; ISHLT 2023",
   "tag": "complication"
  },
  {
   "q": "How is vasoplegia defined after cardiac surgery, and who is at risk?",
-  "a": "- Low pressure, normal/high output, low resistance; **5-25%** of cardiac surgery\n- MAP **<60-65**, index **>2.2**, SVR **<800**, not corrected by filling (Atlas, not checked)\n- Risk: **ACE inhibitors**, calcium blockers, endocarditis, long bypass, low EF, **LVAD** (primary vasoplegia after LVAD 33-48%)",
+  "a": "- Low pressure, normal/high output, low resistance; **5-25%** of cardiac surgery\n- MAP **<65**, index **>2.2**, SVR **<800**, not corrected by filling; cut-offs vary between studies\n- Risk: **ACE inhibitors**, calcium blockers, endocarditis, long bypass, low EF, **LVAD** (primary vasoplegia after LVAD 33-48%)",
   "sec": "11. Vasoplegia",
-  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft (not checked) for numbers",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; ICVTS 2025;40:ivaf075, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What is the drug ladder for vasoplegia (EACTS/EACTAIC/EBCP 2024)?",
   "a": "1. Exclude low output, bleeding, tamponade; stop vasodilators; cultures if fever\n2. Alpha-1 agonist and/or vasopressin (**I C**): noradrenaline from **0.05 mcg/kg/min**; vasopressin **0.01-0.04 units/min**\n3. Refractory: **methylene blue or terlipressin (IIa B)**\n4. Then **hydroxocobalamin or angiotensin II (IIb C)**\n- Titrate to MAP >65",
   "sec": "11. Vasoplegia",
-  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft (not checked) for numbers",
+  "src": "Cardiac 14, 17; EACTS/EACTAIC/EBCP 2024; TSRA Primer doses",
   "tag": "drug"
  },
  {
   "q": "What are the cautions with vasoplegia rescue drugs?",
-  "a": "- Methylene blue: avoid in **G6PD deficiency** (Atlas, not checked); SSRI interaction mentioned but source not located\n- Rescue drugs can cause **peripheral and splanchnic ischaemia**\n- Guideline classes written for vasoplegia on bypass; same ladder applied after bypass\n- No source in notes for steroids in vasoplegia",
+  "a": "- Methylene blue: avoid in **G6PD deficiency**; with an **SSRI** it can cause **serotonin syndrome**\n- Rescue drugs can cause **peripheral and splanchnic ischaemia**\n- Guideline classes written for vasoplegia on bypass; same ladder applied after bypass\n- No source in notes for steroids in vasoplegia",
   "sec": "11. Vasoplegia",
-  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; FRCS Atlas draft (not checked) for numbers",
+  "src": "Cardiac 14; EACTS/EACTAIC/EBCP 2024; ICVTS 2025;40:ivaf075, checked 28 Dec 2026; EACTS 2024 medication guideline",
   "tag": "complication"
  },
  {
@@ -673,9 +673,9 @@
  },
  {
   "q": "How is stroke after cardiac surgery recognised and managed?",
-  "a": "- Incidence **1-4%**; deficit on waking (intraoperative, **70-80% embolic**) or after normal interval\n- Call stroke team; non-contrast CT head, then **CT angiogram arch to vertex** (Atlas, not checked)\n- Thrombolysis usually **contraindicated** after cardiac surgery\n- Large vessel occlusion can still have **thrombectomy** (small retrospective series)",
+  "a": "- Incidence **1-4%**; deficit on waking (intraoperative, **70-80% embolic**) or after normal interval\n- Call stroke team; non-contrast CT head, then **CT angiogram arch to vertex** (no guideline rule found: follow the local stroke pathway)\n- Thrombolysis usually **contraindicated** after cardiac surgery\n- Large vessel occlusion can still have **thrombectomy** (small retrospective series)",
   "sec": "18. Stroke, hyperkalaemia and heparin-induced thrombocytopenia in brief; trauma",
-  "src": "AHA 2020 summary page; TSRA ch. 118; D'Anna, JAHA 2024 scoping review; Atlas draft",
+  "src": "Cardiac 17; AHA 2020 summary; TSRA ch. 118; D'Anna, JAHA 2024, abstract, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -707,10 +707,10 @@
   "tag": "viva"
  },
  {
-  "q": "Which emergency step sequences had no source found and which figures remain unchecked?",
-  "a": "- No source: pump/electrical failure and accidental decannulation on bypass; air in ECMO circuit; arrest on VA-ECMO; IABP-induced limb ischaemia; reversing pacing polarity/isoprenaline; steroids in vasoplegia\n- Unchecked: vasoplegia figures, systolic 120-130 target for medical bleeding, RV pressure figures, tamponade-in-dissection drainage rule, no-thrombolysis rule in dissection",
+  "q": "Which emergency step sequences still have no source, and which figures were settled?",
+  "a": "- No source: pump or electrical failure and accidental decannulation on bypass; air in ECMO circuit; arrest on VA-ECMO; IABP-induced limb ischaemia; reversing pacing polarity, isoprenaline; steroids in vasoplegia\n- No source either: systolic 120-130 target for medical bleeding; a guideline on stroke imaging after cardiac surgery\n- Settled: vasoplegia figures; RV pressure figures (EACTS 2025, ISHLT 2023); drain a dissection tamponade only for imminent arrest (AATS 2021)",
   "sec": "Sources and what was not found",
-  "src": "em3 source summary",
+  "src": "em3 source summary, updated 28 Dec 2026",
   "tag": "viva"
  },
  {

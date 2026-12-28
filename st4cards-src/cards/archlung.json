@@ -71,79 +71,79 @@
  },
  {
   "q": "Which CT signs of chest wall invasion are reliable and unreliable?",
-  "a": "- **Reliable**: rib destruction; soft tissue mass in the wall\n- **Unreliable**: pleural contact **>3 cm**, obtuse angle, lost fat plane, pleural thickening\n- **Localised pain** is more predictive than CT; US or dynamic imaging for sliding; MRI for apex",
+  "a": "- **Reliable**: rib destruction; soft tissue mass in the wall\n- **Unreliable**: pleural contact **>3 cm**, obtuse angle, pleural thickening (two or three together: sensitivity 87%, specificity 59%); lost fat plane\n- **Focal pain** is more specific than CT (**94%**)\n- Ultrasound: sensitivity 89%, specificity 95%; MRI for the apex",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: Quint 2003; Beer 2020; Glazer 1985 and Chest 2008, abstracts",
   "tag": "number"
  },
  {
   "q": "Which CT signs of mediastinal invasion are reliable, and when is a tumour likely resectable?",
-  "a": "- Reliable: **encasement** of vessels, airway or oesophagus; gross fat infiltration\n- Unreliable: **contact alone**\n- Likely resectable if contact **<3 cm**, aorta touched **<90°**, fat plane preserved",
+  "a": "- Suggests invasion: **encasement** of vessels, airway or oesophagus; gross fat infiltration\n- Unreliable: **contact alone**; CT cannot separate touching from invading\n- Likely resectable if **any one** of: contact **3 cm or less**, aorta touched **<90°**, fat plane preserved (**97%** resectable, Glazer)",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: Glazer 1989, abstract; Quint 2003; Beer 2020",
   "tag": "number"
  },
  {
   "q": "What features argue against resection of a superior sulcus tumour on MRI?",
-  "a": "- Brachial plexus involvement **above T1**\n- Vertebral body **>half** involved\n- **N2 or N3** disease",
+  "a": "- Brachial plexus involvement **above T1**\n- Vertebral body **>half** involved\n- **N2 or N3** disease, distant metastasis\n- Oesophageal or tracheal invasion",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: Foroulis 2013",
   "tag": "decision"
  },
  {
   "q": "How is airway involvement staged, and how is collapse beyond a tumour assessed?",
   "a": "- Main bronchus is **T2** whatever the distance from the carina; carina is **T4**\n- Bronchoscopy decides sleeve or pneumonectomy\n- CT can't separate tumour from atelectasis: use **PET or MRI**\n- Effusion is M1a only if **malignant** on cytology",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: TNM 9 card; Beer 2020; Erasmus 2023",
   "tag": "classification"
  },
  {
   "q": "How are separate tumour nodules and resectable T4 tumours classified?",
   "a": "- Same lobe **T3**; different ipsilateral lobe **T4**; contralateral **M1a**\n- Consider synchronous primaries if morphology differs\n- T4 resectable in selected: **carina, SVC, left atrium, vertebral body, aorta**\n- Not resectable: **oesophagus**, heart beyond the atrium, long tracheal involvement",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: TNM 9 card; Quint 2003; Thoracic 1",
   "tag": "classification"
  },
  {
   "q": "What are the sensitivity and specificity of CT, PET-CT and EBUS for mediastinal nodes?",
-  "a": "- **CT** (≥10 mm short axis): ~**55%** / ~**80%**\n- **PET-CT**: ~**80%** / ~**88%**; NPV ~**95%** for peripheral cT1 N0\n- **EBUS ± EUS**: ~**90%** / near **100%**; negative with high suspicion → surgical staging",
+  "a": "- **CT** (≥10 mm short axis): ~**55%** / ~**81%**\n- **PET-CT** (uptake above background, Cochrane): **77%** / **90%**; a positive result needs tissue\n- **EBUS ± EUS**: sensitivity **85%** alone, **94%** with surgical staging added (ASTER); specificity near 100%\n- Negative with high suspicion: consider surgical staging",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1: ESTS 2014; Cochrane 2014; ASTER. EBUS specificity from archive notes, not checked",
   "tag": "number"
  },
  {
   "q": "When is invasive mediastinal staging needed despite a negative PET?",
-  "a": "- **Central** tumour\n- Tumour **>3 cm**\n- **N1 suspected**",
+  "a": "- **Central** tumour\n- **N1 suspected**\n- Tumour **>3 cm** (ESTS 2014: \"may be considered\", mainly avid adenocarcinoma)\n- Tumour not FDG-avid\nFirst test: **endosonography**",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1; ESTS 2014; ERS/ESGE/ESTS 2026",
   "tag": "decision"
  },
  {
   "q": "What are the landmarks between nodal stations 4R/4L, 10R/10L, 5 and 6?",
   "a": "- 4R and 4L divide at the **left lateral border of the trachea**\n- 4R → 10R at **lower border of the azygos**\n- 4L → 10L at **upper rim of the left PA**\n- Station 5 **lateral to the ligamentum**; 6 anterior and lateral to the arch\n- Station 1 (supraclavicular/low cervical) is **N3**",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: IASLC node map, Kim 2015",
   "tag": "anatomy"
  },
  {
   "q": "What nodal details should be reported, and which N2 group may still be resected?",
   "a": "- Number of N2 stations (**N2a or N2b**), discrete or infiltrative, largest short axis\n- **Discrete single-station** disease may still be resected\n- TNM 9: T1N1 **IIA**; T1N2a **IIB**; T2N2b **IIIB**",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Archive lung notes; Thoracic 16 (TNM 9 stage groups)",
   "tag": "decision"
  },
  {
   "q": "How is an adrenal lesion assessed in lung cancer staging?",
-  "a": "- **<10 HU** on unenhanced CT = adenoma\n- Otherwise washout, PET, and **biopsy before a solitary lesion denies surgery**\n- Single brain or adrenal metastasis with resectable primary can still be treated radically",
+  "a": "- **<10 HU** on unenhanced CT = adenoma\n- Lipid-poor lesion: chemical-shift MRI (10 to 20 HU) or washout CT (>20 HU); PET\n- **Biopsy an avid adrenal that is the only distant site** before denying surgery\n- Single brain or adrenal metastasis with resectable primary can still be treated radically",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Thoracic 1, reading the staging CT: Beer 2020; ACR 2018; NICE NG122",
   "tag": "decision"
  },
  {
   "q": "What surgical anatomy should be reported from the staging CT?",
   "a": "- Fissures: **incomplete in ~half**; plan fissureless dissection\n- Arteries: truncus anterior branches; posterior ascending; **mediastinal lingular artery**; tumour at main PA\n- Veins: common left trunk; middle lobe vein to lower vein; RUL vein behind bronchus intermedius\n- Tracheal bronchus; azygos lobe; aberrant right subclavian (**non-recurrent laryngeal**); left SVC\n- **ILD**: risk of acute exacerbation after resection and RT",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes; imaging accuracy and CT invasion criteria from memory, not checked",
+  "src": "Archive lung notes, from memory; vein and lingular variants sourced in Thoracic 1 (Polaczek 2020; He 2021)",
   "tag": "anatomy"
  },
  {
@@ -323,58 +323,58 @@
  },
  {
   "q": "What are the high-risk CT features of a lung nodule?",
-  "a": "- **Spiculation**: strongest single predictor (OR **5.54**)\n- **Upper lobe** independent in every model\n- Lobulated margin, pleural tethering, air bronchograms in solid part, satellites, nodes >1 cm, effusion\n- Growth: VDT **<400 days** or volume increase **≥25%**",
+  "a": "- **Spiculation**: strongest single predictor\n- **Upper lobe** independent in every model\n- Lobulated margin, pleural tethering, air bronchograms in solid part, satellites, nodes >1 cm, effusion\n- Growth: VDT **<400 days** or volume increase **≥25%**",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck, as taught; spiculation odds ratio: no source found",
   "tag": "number"
  },
  {
   "q": "How do the Brock, Herder and Mayo models compare in thresholds and performance?",
   "a": "- **Brock**: after CT; <10% surveillance, >10% PET-CT; AUC **>0.90**\n- **Herder**: after PET; <10% surveillance, 10–70% biopsy, >70% surgery; AUC **0.92**\n- **Mayo**: solid, no PET; <5% low, 5–65% intermediate, >65% resect\n- PET avidity graded **visually against blood pool**, not SUV",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck; Brock and Herder cut-offs agree with BTS 2015, checked 28 Dec 2026",
   "tag": "classification"
  },
  {
   "q": "What are the NELSON volumetric rules?",
-  "a": "- Volume: negative **<50 mm³**; indeterminate **50–500**; positive **>500 mm³** (~9.8 mm)\n- VDT: negative **>600 days**; indeterminate 400–600; positive **<400**\n- 5.5-year cancer risk: **1.0% / 5.7% / 48.3%**\n- VDT = (ln 2 × days) ÷ ln (V2 ÷ V1)",
+  "a": "- Volume: negative **<50 mm³**; indeterminate **50–500**; positive **>500 mm³** (~9.8 mm)\n- VDT: negative **>600 days**; indeterminate 400–600; positive **<400**\n- VDT = (ln 2 × days) ÷ ln (V2 ÷ V1)",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck, as taught; NELSON risk table: no source found, teaching only",
   "tag": "classification"
  },
  {
   "q": "When should a nodule be biopsied and when operated without biopsy?",
   "a": "Biopsy:\n- Brock >10% after CT; Herder **10–70%**; solid >8 mm with high-risk feature; part-solid >6 mm solid; mediastinal nodes; inadequate EBUS\nOperate without biopsy:\n- Herder **>70%**, operable, PET-negative mediastinum; classic spiculated avid growing; central lesion with unacceptable biopsy risk; new solid component in GGO",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck; Brock and Herder cut-offs agree with BTS 2015, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "How do central and peripheral lesions differ in work-up?",
   "a": "- **Central** (inner third, endobronchial, or within 2 cm of carina): bronchoscopy + EBUS-TBNA; **EBUS first even if PET-negative**; CT within 4 weeks; sleeve/pneumonectomy more likely\n- **Peripheral**: CT biopsy (~90% over 2 cm) or VATS wedge; direct surgery if **≤3 cm, outer third, PET-negative**\n- Error: peripheral = unnecessary biopsy; central = **under-staged mediastinum**",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck, as taught; CT timing and biopsy yield: no source found, teaching only",
   "tag": "decision"
  },
  {
   "q": "What are the indications and performance of EBUS-TBNA and mediastinoscopy?",
-  "a": "- **EBUS-TBNA** first-line: tumour >3 cm, central, cN1–N3, PET+ nodes, restaging; stations **2, 4, 7, 10, 11**; accuracy **93.9%**, NPV **94.6%**\n- **Mediastinoscopy**: selective, negative EBUS with positive imaging; stations **5, 6** need anterior mediastinotomy\n- **MEDIASTrial**: after a negative EBUS, mediastinoscopy found N2/N3 in **8.0%**, but unforeseen N2 at surgery differed by only **1.03%** (8.8% vs 7.7%), so omitting it was non-inferior; 10 days' delay, 6.3% morbidity",
+  "a": "- **EBUS-TBNA** first-line: tumour >3 cm, central, cN1–N3, PET+ nodes, restaging; stations **2, 4, 7, 10, 11**; sensitivity **85%** for endosonography alone (ASTER). The slide NPV of 94.6% is not confirmed\n- **Mediastinoscopy**: selective, negative EBUS with positive imaging; stations **5, 6** need anterior mediastinotomy\n- **MEDIASTrial**: after a negative EBUS, mediastinoscopy found N2/N3 in **8.0%**, but unforeseen N2 at surgery differed by only **1.03%** (8.8% vs 7.7%), so omitting it was non-inferior; 10 days' delay, 6.3% morbidity",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck; MEDIASTrial figures, checked 28 Dec 2026; ASTER",
   "tag": "number"
  },
  {
   "q": "What are the indications for frozen section during lung resection?",
   "a": "- **Bronchial margin**\n- **Sublobar margin** (2 cm or tumour diameter)\n- Unexpected node\n- Undiagnosed nodule\n- N1 node to set extent\n(Navigation/robotic bronchoscopy yield ~70–80% for <2 cm lesions without bronchus sign)",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck, as taught; bronchoscopy yield: no source found, teaching only",
   "tag": "technique"
  },
  {
   "q": "Which immunohistochemistry markers distinguish lung adenocarcinoma, squamous, small cell and mesothelioma?",
-  "a": "- **Adeno**: TTF-1+ (65–94%), **Napsin-A+** (87%)\n- **Squamous**: **p40**, p63, CK5/6 +\n- **Small cell**: TTF-1+ (85–90%), synaptophysin, chromogranin, CD56 +; Ki-67 >70%, crush artefact\n- **Mesothelioma**: **calretinin, WT-1** +\n- TTF-1 + Napsin-A **99.1%** specific for lung adeno; p40 more specific than p63",
+  "a": "- **Adeno**: TTF-1+, **Napsin-A+** (use the two together)\n- **Squamous**: **p40**, p63, CK5/6 +; p40 more specific than p63\n- **Small cell**: TTF-1+, synaptophysin, chromogranin, CD56 +; high Ki-67, crush artefact\n- **Mesothelioma**: **calretinin, WT-1** +\n- TTF-1 alone can be positive in colorectal, gastric, pancreatic and endometrial tumours",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "Slide deck; marker patterns agree with pathology notes, reviewed 28 Dec 2026; percentages: no source found",
   "tag": "classification"
  },
  {
@@ -388,14 +388,14 @@
   "q": "What is the shelf life of investigations before lung resection?",
   "a": "- Contrast CT: **4 weeks** (central, growing, nodes, effusion); **6 weeks** stable peripheral\n- PET-CT: **8 weeks**\n- MRI brain: **4 weeks** (stage II–III)\n- Spirometry + transfer factor (both mandatory): **3 months**\n- Bronchoscopy for central lesions: **2 weeks**; bloods 4 weeks",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "Slide deck, as taught; timings: no source found, teaching only",
   "tag": "number"
  },
  {
-  "q": "How is risk stratified by predicted postoperative transfer factor (ERS/ESTS 2025 per slides)?",
-  "a": "- **>60%**: normal, surgery\n- **40–59%**: moderate; stair climb or shuttle; MDT\n- **<40%**: high; **CPET** and V/Q SPECT; consider sublobar or SABR\n- **<30%**: very high, **not absolute** contraindication\n- Stratify on the **lower** of ppoFEV1 and ppoTLCO; TLCO better in COPD",
+  "q": "How is risk stratified by predicted postoperative transfer factor (ERS/ESTS 2025)?",
+  "a": "- **60% or more** (ppoFEV1 and ppoTLCO): lower risk\n- **40–59%**: moderate; stair climb or walk test; MDT\n- **<40%**: one **relative** high-risk factor; slides: **CPET** and V/Q SPECT, consider sublobar or SABR\n- **<30%** (slides): very high, **not absolute** contraindication\n- High risk overall = one absolute or two relative factors",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "Thoracic 2; ERS/ESTS 2025 (Brunelli), checked 24 Dec 2026; actions at <40% and <30% from slides",
   "tag": "number"
  },
  {
@@ -407,16 +407,16 @@
  },
  {
   "q": "What low-technology exercise test thresholds indicate increased risk?",
-  "a": "- Stair climb **<12 m** (3–4 storeys)\n- Incremental shuttle walk **<400 m**\n- Six-minute walk **<400 m**\n- Satisfactory low-tech test allows surgery without CPET\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
+  "a": "Published ERS/ESTS 2025, go to CPET if:\n- Stair climb **<10 m**\n- Shuttle walk **<400 m**\n- Six-minute walk **<400 m**\nSatisfactory low-tech test allows surgery without CPET\n(The course slides said 12 m for stairs)",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "Thoracic 2; ERS/ESTS 2025 (Brunelli), checked 24 Dec 2026",
   "tag": "number"
  },
  {
   "q": "How is VO2 max used to guide lung resection?",
-  "a": "- **>20 mL/kg/min**: low, any resection incl pneumonectomy\n- **15–20**: lobectomy generally appropriate\n- **10–15**: intermediate, sublobar preferred\n- **<10**: high, SABR or ablation\n- VE/VCO2 slope **>35** caution; **>41–42** high (2024 three-tier model)\n- **Slide version.** Published ERS/ESTS 2025: VO2 **15 and 12**, slope **35 and 40**, stairs **10 m**",
+  "a": "Published ERS/ESTS 2025 (mL/kg/min):\n- **15 or more**: lower risk\n- **12 to 15**: in between\n- **<12**: high-risk marker (**relative**)\n- VE/VCO2 slope: **<35** lower risk; 35 to 40 in between; **>40** high (**absolute**)\n- High risk = one absolute or two relative factors\n(The slides said 20, 15, 10 and slope 41 to 42: not the published figures)",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "Thoracic 2; ERS/ESTS 2025 (Brunelli), checked 24 Dec 2026",
   "tag": "number"
  },
  {
@@ -435,9 +435,9 @@
  },
  {
   "q": "Compare JCOG0802 and CALGB 140503.",
-  "a": "- **JCOG0802**: 1,106 Japan; segment vs lobe; OS primary; 5-year **94.3% vs 91.1%**; 10-year **83.6% vs 79.8%** (no longer significant); local recurrence **11.2% vs 5.8%**\n- **CALGB 140503**: 697; sublobar vs lobe; DFS non-inferiority; non-inferior; similar recurrence\n- Lobectomy standard **>2 cm**; NICE still recommends lobectomy",
+  "a": "- **JCOG0802**: 1,106 Japan; segment vs lobe; OS primary; 5-year **94.3% vs 91.1%**; 10-year **83.6% vs 79.8%** (no longer significant); local recurrence **10.5% vs 5.4%** (Lancet 2022; slides 11.2% vs 5.8%)\n- **CALGB 140503**: 697; sublobar vs lobe; DFS non-inferiority; non-inferior; similar recurrence\n- Lobectomy standard **>2 cm**; NICE still recommends lobectomy",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "JCOG0802 (Lancet 2022) and CALGB 140503 (NEJM 2023), confirmed; recurrence 11.2% v 5.8% from slides",
   "tag": "trial"
  },
  {
@@ -451,7 +451,7 @@
   "q": "What surveillance follows lung cancer resection, and what is the role of ctDNA?",
   "a": "- **6 weeks**: clinic + CXR\n- **3 months**: baseline non-contrast CT\n- **6 and 12 months**: CT; PET if suspicious\n- **Years 2–5**: annual CT; after 5 years annual for second primaries\n- ctDNA detected recurrence **4.7 months** before imaging in ADAURA; not yet standard",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "Slide deck, as taught; follow-up schedule: no source found, teaching only",
   "tag": "decision"
  },
  {
@@ -703,7 +703,7 @@
   "q": "What is the diagnostic yield of EBUS in sarcoidosis, and when is biopsy unnecessary?",
   "a": "- **GRANULOMA** (JAMA 2013): endosonographic aspiration found granulomas in **80%**, more than bronchoscopy with lung biopsy\n- Later trial: EBUS **70%**, oesophageal sampling **68%**\n- BTS: no biopsy when highly probable, e.g. **Löfgren syndrome**\n- Surgical biopsy for non-diagnostic needle sample where lymphoma/cancer possible",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; BTS sarcoidosis statement, GRANULOMA, WHO, NICE NG33 (imaging table not checked)",
+  "src": "BTS sarcoidosis statement; GRANULOMA, JAMA 2013; EBUS v oesophageal sampling trial (all confirmed)",
   "tag": "trial"
  },
  {
@@ -717,7 +717,7 @@
   "q": "How are TB empyema, bronchial stenosis and constrictive pericarditis managed surgically?",
   "a": "- **TB empyema/trapped lung**: drain, treat, then **decortication**; thoracoplasty or open window if lung destroyed\n- **Bronchial stenosis**: dilatation or sleeve resection once inactive\n- **Constrictive pericarditis**: pericardiectomy",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; BTS sarcoidosis statement, GRANULOMA, WHO, NICE NG33 (imaging table not checked)",
+  "src": "Archive notes; decortication and pericardiectomy checked v TSRA ch. 22; stenosis row from memory",
   "tag": "decision"
  },
  {
@@ -878,14 +878,14 @@
   "q": "How do variable extrathoracic, variable intrathoracic and fixed obstruction appear on the loop?",
   "a": "- **Variable extrathoracic**: **inspiratory plateau**; MEF/MIF **>1** (often >2): cord palsy, goitre, cervical malacia\n- **Variable intrathoracic**: **expiratory plateau**; ratio well <1: lower tracheal tumour or malacia\n- **Fixed**: both limbs flattened (box); ratio ~1: post-intubation stenosis, circumferential tumour",
   "sec": "Flow-volume loops",
-  "src": "Archive notes, from memory (partly checked v TSRA ch. 40, Hattab 2024)",
+  "src": "Archive notes; patterns checked v Stoller 1992 and TSRA ch. 40; ratio values from memory",
   "tag": "physiology"
  },
  {
   "q": "Why does a floppy airway segment behave differently inside and outside the chest?",
   "a": "- **Outside**: surrounded by atmospheric pressure; on inspiration intraluminal pressure falls → **narrows on inspiration**\n- **Inside**: surrounded by pleural pressure; on forced expiration pleural > airway pressure → **narrows on expiration**\n- Rigid lesion: limits flow equally both ways",
   "sec": "Flow-volume loops",
-  "src": "Archive notes, from memory (partly checked v TSRA ch. 40, Hattab 2024)",
+  "src": "Archive notes; checked v Stoller 1992",
   "tag": "physiology"
  },
  {

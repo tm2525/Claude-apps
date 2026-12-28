@@ -1,9 +1,9 @@
 [
  {
   "q": "What does the society handbook say about tricuspid repair for moderate TR at left-sided surgery, and how did the ST4 doc differ?",
-  "a": "- Handbook: **consider repair** of moderate TR **without requiring an annulus of 40 mm**\n- Mild TR with annular dilatation is a **separate, weaker pathway**\n- Older doc wording (moderate TR with annulus ≥40 mm, IIa) was corrected to the handbook wording, which matches the 2025 ESC/EACTS guideline (author's memory)",
+  "a": "- Handbook: **consider repair** of moderate TR **without requiring an annulus of 40 mm**\n- Mild TR with annular dilatation is a **separate, weaker pathway**\n- Older doc wording (moderate TR with annulus ≥40 mm, IIa) was corrected to the handbook wording, which matches ESC/EACTS 2025 (moderate TR IIa, no annulus condition)",
   "sec": "Part 2: where the two disagree",
-  "src": "Society handbook vs ST4 doc, Part 2; ESC/EACTS 2025 from memory",
+  "src": "Society handbook Part 2; ESC/EACTS 2025 Rec Table 9 (Cardiac 2)",
   "tag": "guideline"
  },
  {
@@ -71,9 +71,9 @@
  },
  {
   "q": "What caveat does the handbook give about its own recommendations' sources?",
-  "a": "- Several recommendations were checked against **abstracts or society summaries, not full texts**\n- Every handbook source dated 2026 (AATS N2 consensus, EACTS aortic repair document, PROGRESS, EACTS robotic standards, iatrogenic dissection consensus, ESC/EACTS post-infarction rupture statement) was reproduced, not checked by the author",
+  "a": "- Several recommendations were checked against **abstracts or society summaries, not full texts**\n- Handbook sources dated 2026 (AATS N2 consensus, EACTS aortic repair document, PROGRESS, EACTS robotic standards, ESC/EACTS post-infarction rupture statement) were reproduced as given\n- Exception: the iatrogenic dissection consensus has since been read in full (Cardiac 6)",
   "sec": "Part 3: where the handbook additions now live",
-  "src": "Society handbook A5 and Part 2",
+  "src": "Society handbook A5 and Part 2; dissection consensus read 19 Dec 2026 (Cardiac 6)",
   "tag": "guideline"
  },
  {

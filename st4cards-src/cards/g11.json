@@ -274,23 +274,23 @@
  },
  {
   "q": "When should the native pulmonary annulus be abandoned for a transannular patch in Fallot (TSRA vs Atlas)?",
-  "a": "- TSRA ch. 98: Z-score **below −2** traditionally led to transannular patch\n- Atlas: valve-sparing at about −2 to −2.5 (53-chapter: −2 to −3); TAP below **−3** (not checked)\n- Atlas: transatrial-transpulmonary repair avoiding large ventriculotomy\n- Pentalogy = TOF + ASD (Atlas, not checked)",
+  "a": "- TSRA ch. 98: Z-score **below −2** traditionally led to transannular patch\n- Atlas: valve-sparing at about −2 to −2.5 (or −3); TAP below **−3** (Atlas draft)\n- Transatrial-transpulmonary repair avoids a large ventriculotomy (fits AATS 2022)\n- Pentalogy = TOF + ASD (teaching point)",
   "sec": "Right heart and conotruncal lesions: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 98; FRCS Atlas drafts, not checked",
+  "src": "Congenital 11; TSRA ch. 98; Atlas Z-score bands from the FRCS Atlas draft, not checked",
   "tag": "decision"
  },
  {
-  "q": "What Atlas additions apply to MAPCA VSD closure, the arterial switch and truncus genetics?",
-  "a": "- Close VSD after unifocalisation if flow study predicts RV/LV ratio **<0.7** (tab: RV under about half to two-thirds systemic)\n- ASO: **trapdoor** incision for coronary button; late survival >90–95% at 20 years\n- Early death: coronary button kinking; late reintervention: supravalvar/branch PS from LeCompte\n- Truncus 22q11 about **30–40%**\n(all Atlas draft, not checked)",
+  "q": "What are the points on VSD closure with MAPCAs, the arterial switch and truncus genetics?",
+  "a": "- **MAPCAs**: close the VSD if mean PA pressure is **25 mmHg or less** on the flow study (not an RV/LV ratio below 0.7)\n- **Arterial switch**: survival **over 90%** of hospital survivors at **30 years**; trapdoor incision to seat a coronary button (teaching)\n- Early death: coronary button kinking; late reintervention: supravalvar or branch PS from Lecompte\n- **Truncus** is linked with 22q11 deletion; no sourced percentage",
   "sec": "Right heart and conotruncal lesions: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas drafts, not checked; TSRA ch. 104, 109",
+  "src": "Congenital 11; TSRA Clinical Scenarios ch. 75, Reddy 1997, ESC 2020, corrected 28 Dec 2026; trapdoor incision: no source found, teaching only",
   "tag": "number"
  },
  {
   "q": "How common are accessory pathways in Ebstein anomaly?",
-  "a": "- Roughly **15 to 25%**\n- Usually **right-sided**, often **multiple**\n- Sudden death most likely with one\n- 2025 ACC/AHA EP study and ablation before tricuspid surgery: in the ACHD tab",
+  "a": "- **10 to 25%** across series (Mayo 13.7%)\n- Usually **right-sided**; **multiple** in a third to a half\n- Sudden death most likely with one\n- ACC/AHA 2025 on EP study and ablation before tricuspid surgery: in the ACHD tab",
   "sec": "Ebstein anomaly: pre-excitation figure: gap filled from the Atlas audit",
-  "src": "Atlas audit; standard textbook series, not checked against a primary source",
+  "src": "Congenital 11; Mayo cohort; TSRA Clinical Scenarios ch. 81; ACC/AHA 2025, checked 28 Dec 2026",
   "tag": "number"
  },
  {

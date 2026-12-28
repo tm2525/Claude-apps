@@ -183,9 +183,9 @@
  },
  {
   "q": "What transit-time flow values suggest a satisfactory left-sided graft?",
-  "a": "- Mean flow **over 15 to 20 ml/min**\n- PI **under 3 to 5**\n- Diastolic filling **over 50 to 70%**",
+  "a": "- Mean flow **at least 15 mL/min**\n- PI **3 or less**\n- Diastolic filling **over 50%**\n- Song accepts over 10 mL/min and PI under 5",
   "sec": "Coronary: conduit patency and graft flow",
-  "src": "Cardiac 5; FRCS Atlas draft, not checked",
+  "src": "Cardiac 5; Ramponi 2018, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -245,10 +245,10 @@
   "tag": "guideline"
  },
  {
-  "q": "How does timing affect mortality of post-MI VSD repair according to the Atlas draft?",
-  "a": "- Repair in **fresh necrosis**: **45 to 60%** mortality\n- After **7 to 14 days**: **15 to 20%**\n- Atlas \"posteromedial PMR 6 to 12 times commoner\" conflicts with TSRA **75% v 25%**",
+  "q": "How does timing affect mortality of post-MI VSD repair, and which papillary muscle ruptures more often?",
+  "a": "- Within **7 days**: **40 to 90%** operative mortality\n- Later: **10 to 40%**, biased by selection\n- Posteromedial papillary rupture is **75 to 77%** of cases, about 3 to 1 (not the Atlas \"6 to 12 times\")",
   "sec": "Coronary: post-infarct mechanical complications",
-  "src": "Cardiac 5; FRCS Atlas draft, not checked",
+  "src": "Cardiac 5; ESC 2024 consensus (Schlotter), corrected 28 Dec 2026; TSRA ch. 51",
   "tag": "number"
  },
  {
@@ -330,9 +330,9 @@
  },
  {
   "q": "How is Qp:Qs calculated, and how is mixed venous saturation estimated with an atrial step-up?",
-  "a": "- Qp:Qs = (SaO2 − mixed venous) / (pulmonary venous − PA sat); use **100%** for PV if not given\n- Mixed venous = **(3 × SVC + 1 × IVC) / 4** (memory; not on slides)",
+  "a": "- Qp:Qs = (SaO2 − mixed venous) / (pulmonary venous − PA sat); use **100%** for PV if not given\n- Mixed venous = **(3 × SVC + 1 × IVC) / 4**",
   "sec": "Congenital: Qp:Qs and PVR for operability",
-  "src": "Congenital 5 course slides; Congenital 8 TSRA ch. 88",
+  "src": "Congenital 5; Wilkinson, Heart 2001;85:113, checked 28 Dec 2026",
   "tag": "physiology"
  },
  {
@@ -351,9 +351,9 @@
  },
  {
   "q": "What PVR values make a child's shunt lesion inoperable?",
-  "a": "- Irreversible: PVR above **8 to 10 WU·m²** (TSRA ch. 88)\n- VSD repair contraindicated: PVR above **8 WU·m²** not falling with NO or 100% O2\n- ASD contraindication: fixed PVR **8 to 12 WU·m²** despite vasodilator challenge\n- Memory rule (not checked): operable under about **4**, 4 to 8 grey, over about **8** inoperable",
+  "a": "- Irreversible: PVR above **8 to 10 WU·m²** (TSRA ch. 88)\n- VSD repair contraindicated: PVR above **8 WU·m²** not falling with NO or 100% O2\n- ASD contraindication: fixed PVR **8 to 12 WU·m²** despite vasodilator challenge\n- Rosenzweig 2019: under **4** correctable, 4 to 8 individual assessment in a tertiary centre, over **8** not correctable",
   "sec": "Congenital: Qp:Qs and PVR for operability",
-  "src": "Congenital 8, 9; TSRA ch. 88, 92, 93; Congenital 5 memory, not checked",
+  "src": "Congenital 8, 9; TSRA ch. 88, 92, 93; Rosenzweig 2019, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -589,9 +589,9 @@
  },
  {
   "q": "What modified BT shunt size and heparin dose are used in a neonate, and what predicts shunt failure?",
-  "a": "- Size about **3.5 to 4 mm** (memory); **5 mm** performed better than 4 and 3 mm (Yuan 2009)\n- Heparin **50 to 100 units/kg** off bypass (Primer); about **1 mg/kg** (Yuan)\n- Failure risk: weight **under 3 to 3.6 kg**, pulmonary atresia, small graft",
+  "a": "- Size **3.5 mm** over 2.5 kg; in Yuan's series **5 mm** performed better than 4 and 3 mm (Yuan 2009)\n- Heparin **50 to 100 units/kg** off bypass (Primer); about **1 mg/kg** (Yuan)\n- Failure risk: weight **under 3 to 3.6 kg**, pulmonary atresia, small graft",
   "sec": "Congenital: duct, prostaglandin and shunts",
-  "src": "Congenital 5; memory; Yuan 2009; TSRA Primer",
+  "src": "Congenital 5; John and McKenzie 2020, checked 28 Dec 2026; Yuan 2009; TSRA Primer",
   "tag": "technique"
  },
  {
@@ -603,9 +603,9 @@
  },
  {
   "q": "What Z-score cut-offs are given for the mitral valve, transverse arch and tricuspid valve in PA-IVS?",
-  "a": "- Mitral valve area Z below **2.5 to 3.0** (as printed): very unlikely to be competent\n- Transverse arch Z below **−2**: sternotomy and extended arch repair (Atlas draft, not checked)\n- Tricuspid in PA-IVS: studies used minimum Z **−5 to −1** for \"favourable\"; **no agreed cut-off**",
+  "a": "- Mitral valve area Z below **2.5 to 3.0** (as printed): very unlikely to be competent\n- Transverse arch Z below **−2**: one of several definitions of hypoplasia; favours sternotomy and extended arch repair\n- Tricuspid in PA-IVS: studies used minimum Z **−5 to −1** for \"favourable\"; **no agreed cut-off**",
   "sec": "Congenital: Z-score cut-offs",
-  "src": "Congenital 10 TSRA ch. 102; FRCS Atlas draft; Congenital 11 Manhem review",
+  "src": "Congenital 10 and 11; TSRA ch. 102; Margarint 2024, checked in part 28 Dec 2026; Manhem review",
   "tag": "number"
  },
  {

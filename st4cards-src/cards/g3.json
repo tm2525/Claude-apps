@@ -29,9 +29,9 @@
  },
  {
   "q": "What closure thresholds does the 2025 ACC/AHA guideline set for ASD, VSD and duct, and how do they compare with ESC?",
-  "a": "- ASD: Qp:Qs **≥1.5** with RV dilation, PVR **≤2 WU**: close (recommended); secundum: **device preferred**; PVR 5-8 on therapy: fenestrated closure uncertain\n- VSD: Qp:Qs ≥1.5 with LV dilatation, PVR ≤2 WU: close; **Eisenmenger: do not close**\n- Duct: left heart enlargement, PVR ≤2: close; Eisenmenger or **PVR >10 WU**: do not\n- ESC 2020 (from memory in this note) uses <3 and 3-5 WU: **say which document you quote**",
+  "a": "- ASD: Qp:Qs **≥1.5** with RV dilation, PVR **≤2 WU**: close (recommended); secundum: **device preferred**; PVR 5-8 on therapy: fenestrated closure uncertain\n- VSD: Qp:Qs ≥1.5 with LV dilatation, PVR ≤2 WU: close; **Eisenmenger: do not close**\n- Duct: left heart enlargement, PVR ≤2: close; Eisenmenger or **PVR >10 WU**: do not\n- ESC 2020 uses <3 WU (I) and 3-5 WU (IIa C): **say which document you quote**",
   "sec": "2025 ACC/AHA adult congenital guideline: when to intervene",
-  "src": "Gurvitz Circulation 2026, script-extracted recs (strength from wording)",
+  "src": "Gurvitz, Circulation 2026 (script-extracted recs); ESC 2020, checked 28 Dec 2026",
   "tag": "guideline"
  },
  {
@@ -57,9 +57,9 @@
  },
  {
   "q": "What are the 2025 ACC/AHA criteria for PVR in asymptomatic repaired tetralogy and for significant coarctation?",
-  "a": "- Asymptomatic rTOF, ≥moderate PV dysfunction plus **≥2 of**: RVESVi **>80 mL/m²**; RVEDV **≥2x LVEDV**; RVEF **≤46%**; LVEF **≤50%**; falling exercise capacity (reasonable)\n- ESC 2020 (from memory here) uses RVEDVi 160 instead of the LV ratio\n- Significant coarctation: arm-leg **>20 mmHg**; Doppler mean **>20**; catheter peak-to-peak **>20**; diastolic tail; isthmus ratio **<0.5-0.7**; collaterals",
+  "a": "- Asymptomatic rTOF, ≥moderate PV dysfunction plus **≥2 of**: RVESVi **>80 mL/m²**; RVEDV **≥2x LVEDV**; RVEF **≤46%**; LVEF **≤50%**; falling exercise capacity (reasonable)\n- ESC 2020 uses RVEDVi 160 or RVESVi 80 mL/m² instead of the LV ratio (IIa C)\n- Significant coarctation: arm-leg **>20 mmHg**; Doppler mean **>20**; catheter peak-to-peak **>20**; diastolic tail; isthmus ratio **<0.5-0.7**; collaterals",
   "sec": "2025 ACC/AHA adult congenital guideline: when to intervene",
-  "src": "Gurvitz Circulation 2026, script-extracted recs (strength from wording)",
+  "src": "Gurvitz, Circulation 2026 (script-extracted recs); ESC 2020, checked 28 Dec 2026",
   "tag": "guideline"
  },
  {

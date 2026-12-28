@@ -3,42 +3,42 @@
   "q": "Why is a redo sternotomy more dangerous than a first operation?",
   "a": "- **Structures stuck to the sternum**: RV, aorta or aortic graft, innominate vein, conduit, patent grafts\n- **Patent LIMA** crossing the midline: the injury that kills; ischaemia and arrest follow at once\n- Adhesions: longer dissection, more bleeding, harder protection\n- Old atheromatous vein grafts embolise when handled\n- Older patient, worse ventricle, more comorbidity",
   "sec": "Why a redo is different",
-  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "src": "Cardiac 11; TSRA Review ch. 57, Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
   "q": "What must the preoperative CT show before a redo sternotomy?",
   "a": "Contrast CT chest in every redo:\n- Distance from sternum to **RV, aorta and grafts**\n- Course of the mammary graft relative to the midline\n- Aortic calcification\n- Femoral and axillary vessels for cannulation",
   "sec": "Before theatre",
-  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "src": "Cardiac 11; TSRA Review ch. 57, Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "How do you plan a redo re-entry by risk, and what must be ready in theatre?",
   "a": "- **Low risk** (nothing adherent): standard re-entry\n- **High risk** (aorta, graft or ventricle on the sternum): expose or cannulate peripheral vessels first; consider **bypass before the saw**\n- Ready: cross-matched blood, **external defib pads**, oscillating saw, cell salvage, perfusionist primed\n- Old operation note and graft angiography",
   "sec": "Before theatre",
-  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "src": "Cardiac 11; TSRA Review ch. 57, Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026 (cell salvage not found)",
   "tag": "decision"
  },
  {
   "q": "The right ventricle or aorta is entered at redo sternotomy. What do you do?",
   "a": "- **Do not spread** the retractor\n- Pack and compress\n- Heparinise, go on bypass **peripherally**, cool\n- Then open and repair with the heart **decompressed**",
   "sec": "If it goes wrong",
-  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "src": "Cardiac 11; TSRA Review ch. 57, Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
   "q": "How do you manage a divided mammary graft or air at redo surgery?",
   "a": "- **Mammary divided**: bypass at once; perfuse the graft or its territory if possible; regraft\n- **Air**: head down, CO2 in the field, vent the aorta",
   "sec": "If it goes wrong",
-  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "src": "Cardiac 11; TSRA Review ch. 57, Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026",
   "tag": "complication"
  },
  {
   "q": "How is myocardial protection managed with a patent mammary graft or diseased vein grafts at redo?",
   "a": "- **Patent LIMA**: dissect and clamp it during arrest, or leave it open with **systemic cooling** so its flow does not rewarm and wash out cardioplegia\n- **Diseased vein grafts**: no-touch; antegrade then retrograde; divide and replace diseased grafts\n- **Retrograde** useful when natives occluded and grafts diseased",
   "sec": "Myocardial protection with patent grafts",
-  "src": "Cardiac 11 notes (from memory and course teaching; checked 19 Nov 2026)",
+  "src": "Cardiac 11; TSRA Review ch. 57, Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -106,16 +106,16 @@
  },
  {
   "q": "Describe the technique of redo sternal re-entry.",
-  "a": "- Peripheral access (femoral/axillary exposed or wires) **before skin** in a high-risk chest\n- Cut but leave old wires as a **depth guard**, remove after anterior table divided\n- Oscillating saw through anterior table, then posterior table **under vision** with edges lifted; ventilation held\n- Very high risk: bypass, cool, decompress before the posterior table",
+  "a": "- Peripheral access (femoral/axillary exposed or wires) **before skin** in a high-risk chest\n- Cut but leave old wires as a **depth guard**, remove after anterior table divided\n- Oscillating saw through anterior table, then posterior table **under vision** with edges lifted (TSRA: heavy scissors); ventilation held (teaching)\n- Very high risk: bypass, cool, decompress before the posterior table",
   "sec": "Re-entry",
-  "src": "Cardiac 11 notes (wire-by-wire steps from memory, not checked)",
+  "src": "Cardiac 11; Slisatkorn 2022; TSRA Clinical Scenarios ch. 37, checked in part 28 Dec 2026; when to pull wires and holding ventilation: no source found",
   "tag": "technique"
  },
  {
   "q": "In what order do you dissect after redo re-entry?",
   "a": "- Start at the **diaphragm** and work up the **right side**\n- Right atrium and aorta first for cannulation\n- Leave the left side and the grafts until on bypass",
   "sec": "Re-entry",
-  "src": "Cardiac 11 notes (wire-by-wire steps from memory, not checked)",
+  "src": "Cardiac 11; Slisatkorn 2022; TSRA Clinical Scenarios ch. 37 and 41, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -456,9 +456,9 @@
  },
  {
   "q": "What lies behind the sternum at a congenital redo, and how do you prepare?",
-  "a": "- A **conduit**, a dilated RV, or the aorta directly behind the sternum, particularly after an arterial switch with the **Lecompte** manoeuvre\n- **CT before every reoperation**, peripheral cannulation ready, a plan for controlled entry",
+  "a": "- A **conduit**, a dilated RV or an outflow patch directly behind the sternum\n- After an arterial switch with the **Lecompte** manoeuvre the PA bifurcation lies in front of the aorta: expect the **pulmonary arteries first**\n- **CT before every reoperation**, peripheral cannulation ready, a plan for controlled entry",
   "sec": "Redo in congenital patients",
-  "src": "Cardiac 11 notes",
+  "src": "Cardiac 11; TSRA ch. 104 and Scenarios ch. 87, corrected 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -680,16 +680,16 @@
  },
  {
   "q": "How do you tell thrombus from pannus when a mechanical valve gradient rises?",
-  "a": "- **Thrombus**: acute/subacute, often subtherapeutic INR; inflow surface, may be mobile; CT **under about 145 HU**; shrinks on anticoagulation\n- **Pannus**: gradual, usually over 1 to 2 years after implant; fibrous ring at sewing ring, subvalvular; **145 HU or more**; no response, needs surgery\n- D-dimer alone does not distinguish; 145 HU supports but does not decide",
+  "a": "- **Thrombus**: acute or subacute, often **low INR**; on leaflets or occluder, may be mobile; low CT attenuation; shrinks on anticoagulation\n- **Pannus**: gradual, usually over 1 to 2 years after implant; fibrous ring at sewing ring, often subvalvular; high attenuation; no response, needs surgery\n- Use **TOE and/or CT** (ESC/EACTS 2025)\n- D-dimer alone does not distinguish; do not quote the 145 HU cut-off as a rule",
   "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TOE and CT tab",
+  "src": "Cardiac 11; ESC/EACTS 2025, checked in part 28 Dec 2026; onset, site and 145 HU: no source found, teaching only",
   "tag": "decision"
  },
  {
   "q": "Which paravalvular leaks suit transcatheter plug closure versus redo surgery?",
-  "a": "- **Plug**: focal, crescent-shaped leak, under about **one-third** of the circumference, no rocking\n- **Redo surgery**: rocking dehiscence, large or circumferential leaks, endocarditis\n(FRCS Atlas draft, not checked; guideline wording only \"suitable\" size and location)",
+  "a": "- **Plug**: focal leak, no rocking, suitable size and site, high surgical risk, with haemolysis or NYHA III to IV (AHA/ACC 2020, IIa)\n- **Redo surgery**: rocking dehiscence (over **40%** of the ring), large leaks, **endocarditis**; otherwise surgery (I)\n- The Atlas \"one-third of the circumference\" limit has no source",
   "sec": "Prosthetic valve dysfunction and redo valve surgery: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TOE and CT tab",
+  "src": "Cardiac 11; AHA/ACC 2020; ESC/EACTS 2025, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {

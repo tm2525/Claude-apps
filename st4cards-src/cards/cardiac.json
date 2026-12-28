@@ -792,16 +792,16 @@
  },
  {
   "q": "What did the CTSN mitral ablation trial and LAAOS III show?",
-  "a": "- **CTSN**: freedom from AF at 1 yr **63% v 29%**; pacemakers **21% v 8%** (Atlas: 21.5 v 8.1 per 100 patient-years, unchecked; \"more pacemakers\" confirmed)\n- **LAAOS III**: occlusion at surgery cut stroke/systemic embolism **7.0% to 4.8%** over ~4 years, on top of continued anticoagulation",
+  "a": "- **CTSN**: freedom from AF at 1 yr **63% v 29%**; pacemakers **21.5 v 8.1 per 100 patient-years** (not percentages)\n- **LAAOS III**: occlusion at surgery cut stroke/systemic embolism **7.0% to 4.8%** over ~4 years, on top of continued anticoagulation",
   "sec": "Surgical management of atrial fibrillation",
-  "src": "CTSN mitral ablation trial (corrected 24 Nov 2026, Atlas draft unchecked); LAAOS III",
+  "src": "Cardiac 7; Gillinov, NEJM 2015, abstract, checked 28 Dec 2026; LAAOS III, NEJM 2021",
   "tag": "trial"
  },
  {
   "q": "How should the left atrial appendage be closed, and what follow-up is needed after surgical ablation?",
-  "a": "- **Amputation and oversew** or **epicardial clip**\n- Incomplete ligation or **stump over 1 cm** is worse than leaving it\n- After: anticoagulate, antiarrhythmic **2–3 months**, rhythm monitor at **6–12 months** before stopping anything",
+  "a": "- **Amputation and oversew** or **epicardial clip**; confirm closure on TOE\n- Avoid a residual stump over 1 cm (teaching figure)\n- After: antiarrhythmic **2–3 months**, rhythm monitoring for **at least a year**\n- Anticoagulate by **stroke risk**, whatever the rhythm and even with the appendage closed",
   "sec": "Surgical management of atrial fibrillation",
-  "src": "CTSN mitral ablation trial (corrected 24 Nov 2026, Atlas draft unchecked); LAAOS III",
+  "src": "Cardiac 7; STS 2023; ESC 2024, checked 28 Dec 2026; 1 cm stump limit: no source found, teaching only",
   "tag": "technique"
  },
  {

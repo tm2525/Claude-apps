@@ -232,9 +232,9 @@
  },
  {
   "q": "How is frailty assessed before cardiac surgery?",
-  "a": "- **Clinical Frailty Scale**: 1 very fit to 9 terminally ill; frail if **4 or more** (EACTS/EAPC 2023, not checked). Score usual state ~2 weeks before illness; if two levels fit take the higher\n- **5-m gait speed**: frail if under **0.8 m/s** (not checked)\n- **Essential Frailty Toolset**: chair rises, cognition, anaemia, hypoalbuminaemia; frail if 3+; strongest of 7 scales for 1-year death (OR 3.72) in 1,020 TAVI/SAVR",
+  "a": "- **Clinical Frailty Scale**: 1 very fit to 9 terminally ill; frail if **4 or more** (EACTS/EAPC 2023, by news report; the scale itself calls 5 mildly frail). Score usual state ~2 weeks before illness; if two levels fit take the higher\n- **5-m gait speed**: frail if under **0.8 m/s** (same report)\n- **Essential Frailty Toolset**: chair rises, cognition, anaemia, hypoalbuminaemia; frail if 3+; strongest of 7 scales for 1-year death (OR 3.72) in 1,020 TAVI/SAVR",
   "sec": "Operative risk: Parsonnet, ACEF and frailty",
-  "src": "Dalhousie CFS 2020; Afilalo 2017 (abstract); EACTS/EAPC 2023 via news report, not checked",
+  "src": "Dalhousie CFS 2020; Afilalo 2017 (abstract); EACTS/EAPC 2023 by news report, paper not opened, checked in part 28 Dec 2026",
   "tag": "classification"
  },
  {

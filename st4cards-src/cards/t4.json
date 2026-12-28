@@ -176,7 +176,7 @@
  },
  {
   "q": "What systemic treatment is given in unresectable stage III, stage IV and small cell lung cancer?",
-  "a": "- **III unresectable**: concurrent CRT then **durvalumab 12 months**; osimertinib if EGFR\n- **IV driver**: matched targeted drug first\n- **IV, PD-L1 ≥50%**: pembrolizumab alone or chemo-IO\n- **IV, PD-L1 <50%**: platinum doublet + IO\n- **SCLC limited**: CRT then durvalumab; **extensive**: platinum-etoposide + atezolizumab or durvalumab",
+  "a": "- **III unresectable**: concurrent CRT then **durvalumab 12 months**; osimertinib if EGFR\n- **IV driver**: matched targeted drug first (not KRAS G12C: sotorasib only after earlier treatment)\n- **IV, PD-L1 ≥50%**: pembrolizumab alone or chemo-IO\n- **IV, PD-L1 <50%**: platinum doublet + IO\n- **SCLC limited**: CRT then durvalumab; **extensive**: platinum-etoposide + atezolizumab or durvalumab",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
   "src": "General knowledge, not checked (17 Nov 2026)",
   "tag": "decision"
@@ -210,10 +210,10 @@
   "tag": "decision"
  },
  {
-  "q": "What did the CheckMate 816 5-year update show by PD-L1, and which perioperative trials also showed EFS benefit?",
-  "a": "- PD-L1 ≥1%: HR **0.51**; <1%: **0.89**\n- EFS **59.6 vs 21.1** months (HR 0.68)\n- Perioperative EFS benefit: **AEGEAN** (durvalumab), **CheckMate 77T** (nivolumab)\n- Slide cites LACE (adjuvant meta-analysis) for **5.4%** benefit with cisplatin",
+  "q": "What did the CheckMate 816 5-year update show, and which perioperative trials also showed EFS benefit?",
+  "a": "- 5-year OS **65% v 55%** (HR 0.72); pCR 24% v 2.2%\n- EFS **59.6 v 21.1** months (HR 0.68)\n- Perioperative EFS benefit: **AEGEAN** (durvalumab), **CheckMate 77T** (nivolumab)",
   "sec": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
-  "src": "Course pack archive slide (as taught, not checked)",
+  "src": "Course pack archive slide; survival figures and AEGEAN and 77T gains checked in part 28 Dec 2026 (ESMO 2025); 5-year PD-L1 HRs and LACE figure: no source found, removed",
   "tag": "trial"
  },
  {
@@ -981,23 +981,23 @@
  },
  {
   "q": "What denominator issue arises with MDT-BRIDGE?",
-  "a": "- **74.6%** of the enrolled cohort (incl borderline resectable) went to resection\n- **96.2% R0** refers only to those operated, **not all enrolled**\n- Quote the denominator",
+  "a": "- **74.6%** of the enrolled cohort (incl borderline resectable) went to resection\n- **96.2% R0** refers only to those operated, **not all enrolled**\n- Resection in **81.5%** of those resectable and **62%** of those borderline at the start (142 patients, single arm)\n- Quote the denominator",
   "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Thoracic 4; news report 30 Oct 2026, checked 28 Dec 2026; paper not read",
   "tag": "trial"
  },
  {
   "q": "Why do EGFR- or ALK-driven tumours skip neoadjuvant immunotherapy?",
-  "a": "- **Poor response** to IO\n- **More toxicity, especially pneumonitis**, when a TKI follows IO\n- Known EGFR/ALK excluded from CheckMate 816",
+  "a": "- **Poor response** to IO\n- **More severe immune toxicity** when a TKI follows IO (shown for osimertinib; pneumonitis rate and ALK: no source found)\n- Known EGFR/ALK excluded from CheckMate 816",
   "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
-  "src": "Forde NEJM 2022 (exclusion checked); FRCS Atlas draft (toxicity, not checked)",
+  "src": "Thoracic 4; Forde NEJM 2022 (exclusion checked); toxicity checked in part 28 Dec 2026 (PMID 30847464, title only)",
   "tag": "decision"
  },
  {
   "q": "How should you respond in the viva to a phase II platform reporting a high pCR rate?",
-  "a": "Ask for:\n- An **adequately controlled comparison**\n- **Patient-important outcomes**\n- **Toxicity**\n- **UK approval**\nbefore calling it a new standard. (A 2024 JAMA Netw Open review supports response/EFS signals but can't replace the missing head-to-head trial.)",
+  "a": "Ask for:\n- An **adequately controlled comparison**\n- **Patient-important outcomes**\n- **Toxicity**\n- **UK approval**\nbefore calling it a new standard.\n\nZhou 2024 (5 trials, 2,385 patients), EFS v chemo: HR 0.57 with an adjuvant part, 0.63 neoadjuvant only. Indirect comparison 0.90 (0.63 to 1.30): **no significant gain from the adjuvant part**, more side effects. No head-to-head trial.",
   "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Thoracic 4, Atlas viva advice; Zhou, JAMA Netw Open 2024, checked in part 28 Dec 2026",
   "tag": "viva"
  }
 ]

@@ -66,7 +66,7 @@
   "q": "Which items make up TRI-SCORE and what score is high risk?",
   "a": "Items: age **≥70**, NYHA **III–IV**, right heart failure signs, **high-dose diuretic**, **renal** dysfunction, **liver** dysfunction, **LVEF <60%**, **RV dysfunction**\n- Range **0–12**\n- **6 or more** = high risk; at this level early intervention gave **no benefit** over conservative care (ESC/EACTS 2025 summary)",
   "sec": "Overview",
-  "src": "ST4 notes, Cardiac 2; items from memory, checked v Dreyfus 2022 abstract",
+  "src": "Cardiac 2; Dreyfus 2022 (abstract), checked 25 Nov 2026; ESC/EACTS 2025",
   "tag": "classification"
  },
  {
@@ -169,9 +169,9 @@
  },
  {
   "q": "How are the 12 points of TRI-SCORE allocated?",
-  "a": "- **1 point each**: age ≥70, NYHA III–IV, LVEF <60%, moderate or severe RV dysfunction\n- **2 points each**: right heart failure signs, furosemide **≥125 mg/day**, GFR **<30 mL/min**, bilirubin above normal\n- Bands: low 0–3, intermediate 4–5, high ≥6 (band labels from memory)",
+  "a": "- **1 point each**: age ≥70, NYHA III–IV, LVEF <60%, moderate or severe RV dysfunction\n- **2 points each**: right heart failure signs, furosemide **≥125 mg/day**, GFR **<30 mL/min**, bilirubin above normal\n- Bands: low 0–3, intermediate 4–5, high ≥6",
   "sec": "TRI-SCORE calculator",
-  "src": "Dreyfus et al, Eur Heart J 2022;43:654-662 (points checked)",
+  "src": "Dreyfus, Eur Heart J 2022 (points) and 2023 (bands), checked 28 Dec 2026",
   "tag": "classification"
  },
  {
@@ -185,35 +185,35 @@
   "q": "What are the borders of the triangle of Koch, and what lies at its apex?",
   "a": "- **Posterior**: tendon of Todaro, from the Eustachian valve to the central fibrous body\n- **Anterior**: tricuspid annulus at the septal leaflet\n- **Base**: coronary sinus opening\n- **Apex**: central fibrous body and membranous septum; **compact AV node**, with the His bundle penetrating there",
   "sec": "Triangle of Koch",
-  "src": "Atlas of Human Cardiac Anatomy, Minnesota (borders checked); apex contents from memory",
+  "src": "Cardiac 2; Minnesota Atlas; TSRA ch. 45, McCarthy 2011, Anderson 2025, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "How does the triangle of Koch govern sutures in tricuspid annuloplasty and replacement?",
   "a": "- **Annuloplasty**: no deep bites from the **anteroseptal commissure** along the septal annulus towards the coronary sinus; ring or band open over this segment\n- **Replacement**: septal sutures through the **leaflet base**, not the annulus; leave the leaflet in place",
   "sec": "Triangle of Koch",
-  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "src": "Cardiac 2; TSRA Review and Clinical Scenarios, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "Where is the conduction tissue at risk in ASD, AVSD and perimembranous VSD repair?",
   "a": "- **Secundum/sinus venosus ASD**: safe on the rim of the fossa; watch the inferior rim near the coronary sinus\n- **Primum ASD/AVSD**: node displaced **posteriorly and inferiorly**, between coronary sinus and crest\n- **Perimembranous VSD**: bundle on the **postero-inferior rim**: superficial bites on the RV side or through the septal leaflet base",
   "sec": "Triangle of Koch",
-  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "src": "Cardiac 2; TSRA Review and Clinical Scenarios, checked 28 Dec 2026; ASD rim and leaflet-base points: no source found, teaching only",
   "tag": "anatomy"
  },
  {
   "q": "Which mitral and aortic sutures can injure the AV node?",
   "a": "The node lies behind the **right fibrous trigone**. Deep sutures can cause block at:\n- the **posteromedial commissure** of the mitral valve\n- beneath the **non-coronary/right coronary** commissure of the aortic valve",
   "sec": "Triangle of Koch",
-  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "src": "Cardiac 2; TSRA Review and Clinical Scenarios, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "What are the ablation targets for typical flutter and AV nodal re-entry in relation to the triangle of Koch?",
-  "a": "- **Flutter**: the **cavotricuspid isthmus**, from the IVC to the tricuspid annulus below the triangle, bounded by the Eustachian ridge\n- **AV nodal re-entry**: the **slow pathway**, in the lower triangle between the coronary sinus ostium and the tricuspid annulus",
+  "a": "- **Flutter**: the **cavotricuspid isthmus**, from the IVC to the tricuspid annulus below the triangle\n- **AV nodal re-entry**: the **slow pathway**, in the lower triangle between the coronary sinus ostium and the tricuspid annulus",
   "sec": "Triangle of Koch",
-  "src": "ST4 notes, Triangle of Koch (from memory)",
+  "src": "Cardiac 2; Anderson 2025, Asirvatham 2008, checked in part 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -276,21 +276,21 @@
   "q": "Describe the three tricuspid leaflets and their papillary muscles.",
   "a": "- **Anterior**: largest, most mobile; largest papillary muscle, receives the moderator band\n- **Posterior**: smallest, often scalloped; papillary muscles often multiple\n- **Septal**: least mobile, short chords direct to the septum; papillary muscle small or absent",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, tricuspid anatomy (mostly from memory)",
+  "src": "Cardiac 2; Yucel 2020, TSRA ch. 45, checked in part 28 Dec 2026; posterior and septal papillary details not found",
   "tag": "anatomy"
  },
  {
   "q": "What is the shape of the tricuspid annulus, and how does it dilate?",
   "a": "- Largest of the four valve orifices; **D-shaped and saddle-shaped**; little fibrous skeleton except at the septum\n- Dilates along the **free wall** (anterior and posterior segments); septal segment relatively fixed\n- Becomes **rounder and flatter**",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, tricuspid anatomy (from memory)",
+  "src": "Cardiac 2; Yucel 2020, Schlossbauer 2021, TSRA ch. 65, checked 28 Dec 2026; D shape not found",
   "tag": "anatomy"
  },
  {
   "q": "Which structures around the tricuspid annulus are at risk from sutures?",
-  "a": "- **Right coronary artery**: AV groove outside the anterior and posterior annulus\n- **Aortic root**: non-coronary sinus behind the **anteroseptal commissure**\n- **AV node**: apex of the triangle of Koch; **His bundle** under the anteroseptal commissure and membranous septum",
+  "a": "- **Right coronary artery**: AV groove outside the anterior and posterior annulus; closest near the anteroposterior commissure\n- **Aortic root**: non-coronary sinus behind the **anteroseptal commissure**\n- **AV node**: apex of the triangle of Koch; **His bundle** under the anteroseptal commissure and membranous septum",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, tricuspid anatomy (RCA and His details from memory)",
+  "src": "Cardiac 2; TSRA ch. 45, Clinical Scenarios ch. 47, Anderson 2025, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -302,23 +302,23 @@
  },
  {
   "q": "What is the tendon of Todaro, and how do you find it at operation?",
-  "a": "- Fibrous cord beneath the endocardium, continuing the commissure of the **Eustachian and Thebesian valves** to the **central fibrous body**\n- Not visible: **traction on the Eustachian valve** tents it up as a ridge",
+  "a": "- Fibrous cord beneath the endocardium, running from the **Eustachian valve** to the **central fibrous body**\n- Sometimes prominent; if not, **traction on the Eustachian valve** tents it up as a ridge",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, tendon of Todaro (from memory)",
+  "src": "Cardiac 2; Minnesota Atlas; Shanubhogue 2016, corrected 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "How is TR classified by cause?",
   "a": "- **Primary**: abnormal leaflets (prolapse, Ebstein, endocarditis, rheumatic, carcinoid, trauma)\n- **Secondary ventricular**: normal leaflets tethered by a dilated RV\n- **Secondary atrial**: dilated annulus and RA; AF, HFpEF\n- **Device lead-related**: no longer counted as primary",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, TR classification (categories checked; some examples from memory)",
+  "src": "Cardiac 2; ESC/EACTS 2025, TSRA ch. 65, checked 28 Dec 2026",
   "tag": "classification"
  },
  {
   "q": "How does Carpentier's functional classification apply to TR?",
   "a": "- **I**: normal motion (annular dilatation, perforation)\n- **II**: excess motion (prolapse, flail)\n- **IIIa**: restricted in diastole and systole (rheumatic, carcinoid)\n- **IIIb**: restricted in systole (tethering)",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, Carpentier type (from memory)",
+  "src": "Cardiac 2; TSRA ch. 66, checked in part 28 Dec 2026; IIIa/IIIb split carried over from the mitral valve",
   "tag": "classification"
  },
  {
@@ -337,37 +337,37 @@
  },
  {
   "q": "Why were massive and torrential grades of TR added, and when should TR be graded?",
-  "a": "- Transcatheter trial patients were up to **two grades above** the old severe threshold\n- Grading is **load-dependent**: assess off the ventilator and not volume-depleted",
+  "a": "- Transcatheter trial patients were up to **two grades above** the old severe threshold\n- Grading is **load-dependent**: assess when **euvolaemic**, and decide on the **awake transthoracic** study",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, TR grading (loading advice from memory)",
+  "src": "Cardiac 2; ESC/EACTS 2025, TSRA Clinical Scenarios ch. 47, corrected 28 Dec 2026",
   "tag": "classification"
  },
  {
   "q": "How do the bedside signs of tricuspid regurgitation and stenosis differ?",
   "a": "- **Regurgitation**: systolic v wave, pulsatile liver, pansystolic murmur\n- **Stenosis**: giant a wave, slow y descent, mid-diastolic murmur\n- Both murmurs are louder on **inspiration**",
   "sec": "Tricuspid valve: anatomy, classification of disease and operative techniques",
-  "src": "ST4 notes, TR against TS table (signs from memory)",
+  "src": "Cardiac 2; TSRA ch. 66, Clinical Scenarios ch. 47, checked in part 28 Dec 2026; pulsatile liver and inspiration not found",
   "tag": "viva"
  },
  {
   "q": "When would you choose resection, repair or replacement of the tricuspid valve?",
   "a": "- **Repair**: first choice for secondary TR and most primary lesions\n- **Replacement**: carcinoid, rheumatic stenosis, radiation, destroyed valve, extreme dilatation with tethering, failed repair\n- **Valvectomy**: destroyed valve in endocarditis when continued injecting makes prosthetic reinfection likely; a first stage",
   "sec": "Resection, repair or replacement",
-  "src": "ST4 notes; Luc 2019, de Waha 2026, Belluschi 2018, ESC/EACTS 2025 (part from memory)",
+  "src": "Cardiac 2; de Waha 2026, Belluschi 2018, ESC/EACTS 2025 (checked)",
   "tag": "decision"
  },
  {
   "q": "Why can a patient survive tricuspid valvectomy without a prosthesis?",
-  "a": "The pulmonary circulation is **low-pressure**, so free regurgitation is tolerated for a time **if pulmonary vascular resistance is normal**.",
+  "a": "The pulmonary circulation is **low-pressure**, so free regurgitation is tolerated for a time **if pulmonary pressure and vascular resistance are normal**.",
   "sec": "Resection, repair or replacement",
-  "src": "ST4 notes, resection table (from memory)",
+  "src": "Cardiac 2; Luc 2019, checked 28 Dec 2026",
   "tag": "physiology"
  },
  {
   "q": "Describe the steps of a tricuspid valvectomy.",
   "a": "- Bicaval bypass, right atriotomy\n- Excise vegetations, leaflets and chords to a **clean annulus**\n- Stay **superficial on the septal side**\n- Culture the tissue; close",
   "sec": "Resection, repair or replacement",
-  "src": "ST4 notes, resection table (from memory)",
+  "src": "Cardiac 2; TSRA ch. 65, AHA 2022, checked in part 28 Dec 2026; superficial septal cuts not found",
   "tag": "technique"
  },
  {
@@ -414,58 +414,58 @@
  },
  {
   "q": "How do you set up and cannulate for tricuspid surgery?",
-  "a": "- Aortic and **bicaval** cannulation, cavae **snared**; SVC cannula well away from the atriotomy\n- Left-sided valve work first\n- Oblique atriotomy from appendage towards IVC, **1–2 cm** from the AV groove\n- Stay sutures; sump in the coronary sinus\n- Inject saline to see where the valve leaks",
+  "a": "- Aortic and **bicaval** cannulation, cavae **snared**; SVC cannula well away from the atriotomy\n- Left-sided valve work first\n- Oblique atriotomy from appendage towards IVC, **1–2 cm** from the AV groove\n- Stay sutures; sump in the coronary sinus\n- Fill the RV with saline, PA compressed, to see where the valve leaks",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, set-up table (from memory)",
+  "src": "Cardiac 2; TSRA ch. 65, McCarthy 2011, checked in part 28 Dec 2026; SVC site, 1–2 cm, stay sutures and sump not found",
   "tag": "technique"
  },
  {
   "q": "What is the advantage of doing the tricuspid repair on a beating heart?",
-  "a": "You **see heart block appear** as a septal suture is placed, and can remove that suture at once.",
+  "a": "You **see heart block appear** as a septal suture is placed, and can remove that suture at once. Close any patent foramen ovale first.",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "src": "Cardiac 2; TSRA ch. 65, McCarthy 2011, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "Where should ring annuloplasty bites be placed in the tricuspid annulus?",
   "a": "- At the **hinge, 1–2 mm from the leaflet**; not the leaflet, not deep atrial wall\n- **Wider bites on the annulus than the ring** along the free wall give the plication\n- No sutures from the anteroseptal commissure to the mid-septal annulus",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, ring annuloplasty table (bite detail from memory)",
+  "src": "Cardiac 2; McCarthy 2011, checked in part 28 Dec 2026; the 1–2 mm not found",
   "tag": "technique"
  },
  {
   "q": "What ring size do most adults with secondary TR take?",
   "a": "- Most take **26–30 mm**\n- The Gammie trial specified undersized rigid rings of **26, 28 or 30 mm**\n- Sizer matched to the **anteroseptal to posteroseptal** commissure distance",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "src": "Cardiac 2; Belluschi 2018 and Gammie 2022 (checked)",
   "tag": "number"
  },
  {
   "q": "How do you test a tricuspid repair, and what result is acceptable?",
-  "a": "- Saline into the RV with the **pulmonary artery compressed**\n- Then echo off bypass: accept **mild or less**\n- New heart block: suspect a **septal suture**",
+  "a": "- Saline into the RV with the **pulmonary artery compressed**\n- Then echo off bypass: accept **mild or less**\n- New heart block: suspect a **septal suture** and remove it at once",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, ring annuloplasty table (from memory)",
+  "src": "Cardiac 2; TSRA ch. 65, McCarthy 2011, checked in part 28 Dec 2026; \"mild or less\" not found",
   "tag": "technique"
  },
  {
   "q": "What do you add when a tricuspid ring alone is not enough?",
   "a": "- **Severe tethering**: anterior leaflet augmentation or replacement\n- **Prolapse or flail**: neochordae or clover stitch, plus ring\n- **Trapped lead**: free it; consider removal and an epicardial lead\n- **Endocarditis**: vegetectomy, patch, bicuspidisation; avoid prosthetic material where possible",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "src": "Cardiac 2; Belluschi 2018, ESC/EACTS 2025 (checked)",
   "tag": "decision"
  },
  {
   "q": "Describe suture placement and valve orientation in tricuspid valve replacement.",
   "a": "- Leave a **2–3 mm leaflet fringe**; keep the septal leaflet\n- **Everting pledgeted** 2-0 or 3-0 mattress sutures, atrium to ventricle\n- Septal sutures through **leaflet tissue**; tie these first\n- Stent posts at **12, 4 and 8 o'clock**, clear of the RVOT",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, tricuspid technique (Belluschi 2018 checked; other steps from memory)",
+  "src": "Cardiac 2; Belluschi 2018 (checked)",
   "tag": "technique"
  },
  {
   "q": "How do you look after the right ventricle and rhythm after tricuspid surgery?",
-  "a": "- Avoid high airway pressures, hypoxia and acidosis\n- Inotrope or **inhaled pulmonary vasodilator** if the RV struggles against a competent valve\n- **Atrial and ventricular wires** in every patient\n- Continue diuretics; baseline echo before discharge",
+  "a": "- Avoid high airway pressures, hypoxia and acidosis\n- Inotrope or **inhaled pulmonary vasodilator** if the RV struggles against a competent valve\n- Pacing wires: TSRA uses **two ventricular sets**, plus an atrial set if there is heart block\n- Continue diuretics; baseline echo before discharge",
   "sec": "Operative technique step by step",
-  "src": "ST4 notes, postoperative list (from memory)",
+  "src": "Cardiac 2; TSRA Clinical Scenarios ch. 47, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -1172,14 +1172,14 @@
   "q": "Why can abolishing severe TR be dangerous in severe pre-capillary pulmonary hypertension?",
   "a": "- The leaking valve acts as a **\"pop-off\"** for the RV\n- Abolishing it can precipitate acute, sometimes fatal, **RV failure**\n- So catheterise every candidate to exclude masked severe pre-capillary PH",
   "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
-  "src": "\"Pop-off\" reasoning: FRCS Atlas draft, not checked; catheter rule 2025 ESC/EACTS",
+  "src": "Cardiac 2; catheter rule ESC/EACTS 2025; \"pop-off\" reasoning is a teaching point, not a sourced fact",
   "tag": "physiology"
  },
  {
   "q": "How do you support the RV against afterload mismatch after correcting severe TR?",
   "a": "- **Cautious preload**: avoid overdistension\n- **Milrinone**\n- **Inhaled nitric oxide or epoprostenol** if PVR is raised\n- Keep sinus rhythm; early, aggressive **diuresis**\n- Watch for **complete heart block**",
   "sec": "Tricuspid regurgitation and right-sided valve surgery: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Cardiac 2; TSRA Clinical Scenarios ch. 47; ISHLT 2023 (LVAD), checked in part 28 Dec 2026; afterload mismatch explanation not found",
   "tag": "decision"
  },
  {

@@ -3,7 +3,7 @@
   "q": "How does BTS 2015 manage a solid pulmonary nodule below 8 mm by size?",
   "a": "- **<5 mm or <80 mm³:** discharge\n- **5 to <6 mm:** CT at 1 year; stable by volumetry → discharge; stable by diameter only → CT at 2 years\n- **≥6 mm or ≥80 mm³** (below 8 mm/300 mm³): CT at **3 months**; doubling time ≤400 days → work up; otherwise CT at 1 year",
   "sec": "Pulmonary nodules",
-  "src": "BTS pulmonary nodule guideline 2015 (thresholds confirmed); algorithm diagram drawn from memory",
+  "src": "Thoracic 1; BTS pulmonary nodule guideline 2015; diagram checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -57,23 +57,23 @@
  },
  {
   "q": "How do the main nodule types differ in CT appearance and risk (slide deck)?",
-  "a": "- **Solid:** moderate; size and spiculation drive risk\n- **Part-solid:** higher than solid of same size; solid part **>6 mm** high risk\n- **Pure GGO:** low short-term; new solid component → MDT whatever the size\n- **Perifissural:** smooth, triangular, on fissure; intrapulmonary node, no follow-up\n- **Calcified** (popcorn/central): benign\n- **Cavitating:** wall **>4 mm**, irregular; high risk (squamous)\n- Sub-solid has a separate pathway (EACTS/ESTS, dated 2022 on slide; corrected to 2023)",
+  "a": "- **Solid:** moderate; size and spiculation drive risk\n- **Part-solid:** higher than solid of same size; solid part **>6 mm** high risk\n- **Pure GGO:** low short-term; new solid component → MDT whatever the size\n- **Perifissural:** smooth, triangular, on fissure; intrapulmonary node, no follow-up\n- **Calcified** (popcorn/central): benign\n- **Cavitating:** wall **>4 mm**, irregular; high risk (squamous)\n- Sub-solid has a separate pathway (EACTS/ESTS 2023)",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck 'From lung nodule to resection' (figures not checked independently)",
+  "src": "Thoracic 1 slide deck, as taught; guideline year corrected 28 Dec 2026",
   "tag": "classification"
  },
  {
   "q": "Which CT features predict malignancy in a nodule?",
-  "a": "- **Spiculation** strongest single predictor (**OR 5.54**)\n- **Upper lobe** independent in every validated model\n- Lobulated/irregular margin, pleural tethering, air bronchograms in the solid part, satellites, nodes >1 cm, effusion, invasion\n- Growth: doubling time **<400 days** or volume increase **≥25%**",
+  "a": "- **Spiculation** strongest single predictor (slide odds ratio has no source: do not quote)\n- **Upper lobe** independent in every validated model\n- Lobulated/irregular margin, pleural tethering, air bronchograms in the solid part, satellites, nodes >1 cm, effusion, invasion\n- Growth: doubling time **<400 days** or volume increase **≥25%**",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck (not checked independently)",
+  "src": "Thoracic 1 slide deck, as taught, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {
   "q": "How do the Brock, Herder and Mayo models compare?",
   "a": "- **Brock:** after CT, before PET; <10% surveillance, >10% PET-CT; AUC >0.90\n- **Herder:** after PET-CT; <10% surveillance, **10–70% biopsy**, **>70% surgery**; AUC 0.92\n- **Mayo:** solid nodules, no PET; <5% low, 5–65% intermediate, **>65% resect**\n- Mayo logit: −6.8272 + 0.0391×age + 0.7917×smoker + 1.3388×cancer + 0.1274×diameter + 1.0407×spiculation + 0.7838×upper lobe",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck (not checked independently)",
+  "src": "Thoracic 1; Brock and Herder cut-offs and AUCs agree with BTS 2015, checked 28 Dec 2026; Mayo as on the slide",
   "tag": "classification"
  },
  {
@@ -85,16 +85,16 @@
  },
  {
   "q": "What are the NELSON volumetric categories and how is doubling time calculated?",
-  "a": "- **Negative:** <50 mm³; VDT >600 days; 5.5-year cancer risk **1.0%**\n- **Indeterminate:** 50–500 mm³; VDT 400–600; **5.7%**\n- **Positive:** >500 mm³ (~9.8 mm); VDT <400; **48.3%**\n- **VDT = (ln 2 × days) ÷ ln(V2/V1)**\n- BTS thresholds (5 mm, 80 mm³) follow the same logic",
+  "a": "- **Negative:** <50 mm³; VDT >600 days\n- **Indeterminate:** 50 to 500 mm³; VDT 400 to 600 days\n- **Positive:** >500 mm³ (about 9.8 mm); VDT <400 days\n- **VDT = (ln 2 × days) ÷ ln(V2/V1)**\n- BTS thresholds (5 mm, 80 mm³) follow the same logic",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck citing NELSON (not checked independently)",
+  "src": "Thoracic 1 slide deck; checked in part 28 Dec 2026; NELSON risk percentages: no source found, removed",
   "tag": "number"
  },
  {
   "q": "When should a nodule be sampled first and when can it go straight to surgery?",
   "a": "**Sample:** Brock >10% after CT; Herder 10–70% after PET; solid >8 mm with high-risk feature; part-solid solid part >6 mm; growth/new solid component; moderate–intense FDG or mediastinal nodes\n\n**Operate without biopsy:** Herder >70%, operable, PET-negative mediastinum; classic spiculated, avid, growing; central lesion with unacceptable biopsy risk; part-solid with enlarging solid part >15 mm; inconclusive EBUS in stage I–II",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck (not checked independently)",
+  "src": "Thoracic 1 slide deck; Brock and Herder cut-offs agree with BTS 2015, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -113,16 +113,16 @@
  },
  {
   "q": "What are the uses and performance of EBUS-TBNA, mediastinoscopy and navigation bronchoscopy on the slides?",
-  "a": "- **EBUS-TBNA:** first line for tumour >3 cm, central, cN1–N3, PET+ nodes, restaging; stations 2, 4, 7, 10, 11; accuracy **93.9%**, specificity 99%, NPV **94.6%**\n- **Mediastinoscopy:** negative EBUS with CT/PET-positive mediastinum; 5 and 6 need anterior mediastinotomy\n- **MEDIASTrial** (slide: 1.03% more disease): 1.03% is the difference in unforeseen N2 (8.8% v 7.7%); add-on yield was 8.0%\n- **Navigation:** <2 cm without bronchus sign; yield ~70–80%",
+  "a": "- **EBUS-TBNA:** first line for tumour >3 cm, central, cN1–N3, PET+ nodes, restaging; stations 2, 4, 7, 10, 11; sensitivity **85%** for endosonography alone (ASTER); the slide's NPV of 94.6% is not confirmed\n- **Mediastinoscopy:** negative EBUS with CT/PET-positive mediastinum; 5 and 6 need anterior mediastinotomy\n- **MEDIASTrial**: add-on yield **8.0%**; unforeseen N2 8.8% v 7.7%, difference only **1.03%**\n- **Navigation:** <2 cm without bronchus sign; yield ~70–80%",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck (not checked); MEDIASTrial figures from ERS/ESGE/ESTS 2026",
+  "src": "Thoracic 1 slide deck; MEDIASTrial and ASTER figures, checked in part 28 Dec 2026",
   "tag": "trial"
  },
  {
   "q": "Which immunohistochemical markers distinguish lung adenocarcinoma, squamous, small cell carcinoma and mesothelioma?",
-  "a": "- **Adeno:** TTF-1 + (65–94%), Napsin-A + (87%); together **99.1% specific**\n- **Squamous:** p40, p63, CK5/6 + (**p40 more specific**)\n- **Small cell:** TTF-1 + (85–90%), synaptophysin, chromogranin, CD56 +; Ki-67 **>70%**, crush artefact\n- **Mesothelioma:** calretinin, WT-1 +\n- TTF-1 alone can be + in colorectal, gastric, pancreatic, endometrial\n- Every resectable tumour: PD-L1 + panel (EGFR, ALK, ROS1, KRAS G12C, MET, BRAF, NTRK, RET, HER2)",
+  "a": "- **Adeno:** TTF-1 +, Napsin-A +; use the two together\n- **Squamous:** p40, p63, CK5/6 + (**p40 more specific**)\n- **Small cell:** TTF-1 +, synaptophysin, chromogranin, CD56 +; very high Ki-67, crush artefact\n- **Mesothelioma:** calretinin, WT-1 +\n- TTF-1 alone can be + in colorectal, gastric, pancreatic, endometrial\n- Every resectable tumour: PD-L1 + panel (EGFR, ALK, ROS1, KRAS G12C, MET, BRAF, NTRK, RET, HER2)",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck (not checked independently)",
+  "src": "Thoracic 1 slide deck; marker patterns agree with the pathology sections, checked in part 28 Dec 2026; percentages: no source found, removed",
   "tag": "classification"
  },
  {
@@ -211,30 +211,30 @@
  },
  {
   "q": "What did NLST, NELSON and MILD show, and how did they change nodule practice?",
-  "a": "- **NLST:** US RCT, LDCT vs CXR, **20% relative reduction** in lung cancer mortality\n- **NELSON:** volumetry and VDT; mortality reduction with fewer false positives → BTS adopted **5 mm/80 mm³** and volumetry\n- **MILD:** annual/biennial LDCT; sustained benefit with prolonged screening\n- Shift to asymptomatic subcentimetre peripheral nodules; \"not to biopsy may be the best biopsy\"",
+  "a": "- **NLST:** US RCT, LDCT vs CXR, **20% relative reduction** in lung cancer mortality\n- **NELSON:** volumetry and VDT; mortality down **24% in men, 33% in women**, with fewer false positives → BTS adopted **5 mm/80 mm³** and volumetry\n- **MILD:** annual/biennial LDCT; sustained benefit with prolonged screening\n- Shift to asymptomatic subcentimetre peripheral nodules; \"not to biopsy may be the best biopsy\"",
   "sec": "Speaker notes from the original lung-nodule slides",
-  "src": "Slide speaker notes, as taught, not checked",
+  "src": "Thoracic 1 slide speaker notes; NLST and NELSON figures checked in part 28 Dec 2026; MILD as taught",
   "tag": "trial"
  },
  {
   "q": "What are the risk-defining features and practice consequences of the BTS/NELSON logic in the speaker notes?",
   "a": "- Features: volume/diameter, **VDT 400–600 vs <400 days**, sub-solid with enlarging solid part, spiculation, upper lobe, emphysema, family history, age, smoking; Brock baseline, Herder after PET\n- Most solid **<5 mm/80 mm³** need no prolonged follow-up\n- **Volumetry beats axial diameter** for borderline lesions\n- Sub-solid needs longer observation\n- High-risk nodule may go to treatment without histology if MDT confident and biopsy risk high",
   "sec": "Speaker notes from the original lung-nodule slides",
-  "src": "Slide speaker notes, as taught, not checked",
+  "src": "Thoracic 1 slide speaker notes; BTS points checked in part 28 Dec 2026; the rest is teaching opinion",
   "tag": "decision"
  },
  {
   "q": "When can the mediastinum be left unsampled before surgery, according to the slides?",
   "a": "- **Peripheral outer-third ≤3 cm, PET-negative, no enlarged nodes:** often yes (ESTS)\n- **Central tumour**, even CT/PET negative: usually no (occult N2)\n- **PET-positive hilar N1:** no (skip/associated N2)\n- **CT-enlarged or PET-avid mediastinal nodes:** no – tissue mandatory\n- Peripheral: diagnosis challenge; central: staging challenge",
   "sec": "Speaker notes from the original lung-nodule slides",
-  "src": "Slide speaker notes, as taught, not checked",
+  "src": "Thoracic 1 slide speaker notes, checked in part 28 Dec 2026; teaching opinion citing ESTS",
   "tag": "decision"
  },
  {
   "q": "How specific is TTF-1 for lung adenocarcinoma, and what identifies large cell neuroendocrine carcinoma?",
-  "a": "- TTF-1 sensitive (**94%**) but positive in colorectal (5.2%), gastric (5.9%), pancreatic (**7.3%**), endometrial carcinomas\n- TTF-1 + napsin-A: **99.1%** specificity\n- **LCNEC:** large cells, neuroendocrine morphology, neuroendocrine markers, high Ki-67",
+  "a": "- TTF-1 is sensitive but **not fully specific**: it can be positive in colorectal, gastric, pancreatic and endometrial carcinomas\n- Use **TTF-1 with napsin-A** together\n- **LCNEC:** large cells, neuroendocrine morphology, neuroendocrine markers, high Ki-67",
   "sec": "Speaker notes from the original lung-nodule slides",
-  "src": "Slide 12 speaker notes, not checked",
+  "src": "Thoracic 1 slide 12 speaker notes, reviewed 28 Dec 2026; percentages: no source found, removed",
   "tag": "number"
  },
  {
@@ -281,9 +281,9 @@
  },
  {
   "q": "What is cystic lung cancer and how is it classified?",
-  "a": "- Tumour along/around a pre-existing or tumour-formed airspace; **not** a cavitating cancer\n- Mostly **adenocarcinoma**; male 60–70, smoker, peripheral (epidemiology from memory)\n- **Mascalchi/Fintelmann:** I nodule outside abutting wall; II nodule inside from wall; III wall thickening; IV multicystic with soft tissue/GGO\n- **Shen 2019:** I thin wall <2 mm; II thick ≥2 mm circumferential; III mural nodule; IV multicystic/mixed\n- Reader agreement modest",
+  "a": "- Tumour along/around a pre-existing or tumour-formed airspace; **not** a cavitating cancer\n- Mostly **adenocarcinoma**; often peripheral; typical patient male, 60 to 70, smoker (from memory)\n- **Mascalchi/Fintelmann:** I nodule outside abutting wall; II nodule inside from wall; III wall thickening; IV multicystic with soft tissue/GGO\n- **Shen 2019:** I thin wall <2 mm; II thick ≥2 mm circumferential; III mural nodule; IV multicystic/mixed\n- Reader agreement modest",
   "sec": "Cystic lung tumours: wall changes and staging",
-  "src": "TLCR 2026 narrative review; RadioGraphics 2018; epidemiology from memory",
+  "src": "Thoracic 1; TLCR 2026 narrative review; RadioGraphics 2018; histology and site checked 3 Dec 2026 (Valsecchi 2025); age, sex and smoking from memory",
   "tag": "classification"
  },
  {
@@ -316,23 +316,23 @@
  },
  {
   "q": "Which CT features raise cancer probability on the archive slide, and how soon before surgery should the CT be done?",
-  "a": "- Spiculation (**OR 5.54**); upper lobe; solid **>8 mm** → PET-CT; part-solid solid part **>6 mm**\n- VDT **<400 days** NELSON positive; **<100 days** rapid\n- CT **within 4 weeks**: spiculated solid >20 mm, new solid component, rapid growth, central/endobronchial, nodes, post-obstructive change, effusion\n- **4–6 weeks** acceptable for stable peripheral lesion (central anatomy changes fast)",
+  "a": "- **Spiculation**; upper lobe; solid **>8 mm** → PET-CT; part-solid solid part **>6 mm**\n- VDT **<400 days** NELSON positive; **<100 days** rapid\n- CT **within 4 weeks**: spiculated solid >20 mm, new solid component, rapid growth, central/endobronchial, nodes, post-obstructive change, effusion\n- **4–6 weeks** acceptable for stable peripheral lesion (central anatomy changes fast)",
   "sec": "Interactive course pack, 18 November 2026: items from the archive slides not previously in these notes",
-  "src": "ST4 course pack archive slides, as taught, not checked",
+  "src": "ST4 archive slide; 400 days and 8 mm agree with BTS 2015, checked in part 28 Dec 2026; CT timing: no source found, teaching only",
   "tag": "number"
  },
  {
   "q": "What postoperative surveillance schedule does the archive slide give after lung resection, and what is the role of ctDNA?",
   "a": "- **6 weeks:** review + CXR\n- **3 months:** non-contrast CT (new baseline)\n- **6 months:** CT\n- **12 months:** CT, PET if suspicious (highest risk year)\n- **2 years:** CT; **3–5 years:** annual CT; **>5 years:** annual CT or review (second primary)\n- ctDNA MRD preceded radiological recurrence by median **4.7 months** (ADAURA, Nat Med 2025); tumour-informed assay, low early-stage sensitivity; trials only",
   "sec": "Interactive course pack, 18 November 2026: items from the archive slides not previously in these notes",
-  "src": "ST4 course pack archive slides, not checked",
+  "src": "ST4 archive slide, reviewed 28 Dec 2026; no source found, teaching only",
   "tag": "guideline"
  },
  {
   "q": "What novel investigations are listed on the archive slide, and what is the pathology of the main lung tumours?",
-  "a": "- **Quantitative/dual-energy CT:** emphysema, perfusion, ppoFEV1 from lobar volumes\n- **SPECT/CT perfusion:** better than segment counting in heterogeneous emphysema\n- NGS panel; robotic bronchoscopy (~70–80%); EBUS elastography; functional MRI; AI CT; methylation tests; breath VOCs\n- Adeno: napsin-A 87% sens, 98% spec; CK7+, CK20−\n- Squamous: keratinisation, bridges; small cell: salt-and-pepper, crush\n- PD-L1 TPS decides immunotherapy",
+  "a": "- **Quantitative/dual-energy CT:** emphysema, perfusion, ppoFEV1 from lobar volumes\n- **SPECT/CT perfusion:** better than segment counting in heterogeneous emphysema\n- NGS panel; robotic bronchoscopy; EBUS elastography; functional MRI; AI CT; methylation tests; breath VOCs\n- Adeno: TTF-1+, napsin-A+, CK7+, CK20−\n- Squamous: keratinisation, bridges; small cell: salt-and-pepper, crush\n- PD-L1 TPS decides immunotherapy",
   "sec": "Interactive course pack, 18 November 2026: items from the archive slides not previously in these notes",
-  "src": "ST4 course pack archive slides, not checked",
+  "src": "ST4 archive slide; marker patterns checked in part 28 Dec 2026; percentages: no source found, removed",
   "tag": "technique"
  },
  {
@@ -1142,9 +1142,9 @@
  },
  {
   "q": "Which perioperative and systemic therapy trials does the slide deck quote for lung cancer?",
-  "a": "- **CheckMate 816:** neoadjuvant nivolumab + chemo ×3; pCR 24% v 2.2%; 5-year OS 65% v 55%\n- **ADAURA:** osimertinib 3 years, EGFR; 5-year OS 88% v 78%\n- **ALINA:** alectinib 2 years, ALK; DFS HR 0.24\n- **IMpower010:** atezolizumab after chemo, PD-L1 ≥1%; DFS benefit\n- **LACE:** adjuvant cisplatin, +5.4% 5-year OS\n- **PACIFIC:** durvalumab after CRT, stage III; OS HR 0.71",
+  "a": "- **CheckMate 816:** neoadjuvant nivolumab + chemo ×3; pCR 24% v 2.2%; 5-year OS 65% v 55%\n- **ADAURA:** osimertinib 3 years, EGFR; 5-year OS 88% v 78%\n- **ALINA:** alectinib 2 years, ALK; DFS HR 0.24\n- **IMpower010:** atezolizumab after chemo, PD-L1 ≥1%; DFS benefit\n- **LACE:** adjuvant cisplatin-based chemo, OS benefit\n- **PACIFIC:** durvalumab after CRT, stage III; OS HR 0.71",
   "sec": "Lung nodule to resection: teaching slide deck, part 1 (pathway, risk models, tissue and staging)",
-  "src": "Teaching slide deck (lung_nodule.pptx), not checked",
+  "src": "Teaching slide deck (lung_nodule.pptx), not checked; LACE figure: no source found, removed",
   "tag": "trial"
  },
  {
@@ -1219,9 +1219,9 @@
  },
  {
   "q": "When is neoadjuvant chemoimmunotherapy used for resectable NSCLC, and what did CheckMate 816 show?",
-  "a": "- **Indication:** resectable IB–IIIA (≥4 cm or node-positive), **EGFR/ALK negative**\n- **Regimen:** nivolumab 360 mg plus platinum doublet × 3, then surgery\n- **CheckMate 816:** pCR **24% v 2.2%**; 5-year OS **65% v 55%** (HR 0.72); EFS 59.6 v 21.1 months. PD-L1 ≥1% HR 0.51; <1% HR 0.89\n- **Perioperative:** AEGEAN, CheckMate 77T, EFS benefit\n- **Not for:** <4 cm N0, EGFR/ALK positive, unfit for chemo",
+  "a": "- **Indication:** resectable IB–IIIA (≥4 cm or node-positive), **EGFR/ALK negative**\n- **Regimen:** nivolumab 360 mg plus platinum doublet × 3, then surgery\n- **CheckMate 816:** pCR **24% v 2.2%**; 5-year OS **65% v 55%** (HR 0.72); EFS 59.6 v 21.1 months.\n- **Perioperative:** AEGEAN, CheckMate 77T, EFS benefit\n- **Not for:** <4 cm N0, EGFR/ALK positive, unfit for chemo",
   "sec": "Lung nodule to resection: teaching slide deck, part 2 (fitness, operation choice, perioperative therapy, follow-up)",
-  "src": "Teaching slide deck (lung_nodule.pptx), not checked",
+  "src": "Teaching slide deck (lung_nodule.pptx), not checked; CheckMate 816 pCR and survival checked in part 28 Dec 2026; 5-year PD-L1 subgroup HRs: no source found, removed",
   "tag": "trial"
  },
  {
@@ -1310,9 +1310,9 @@
  },
  {
   "q": "Which FRCS Atlas draft statements on nodules and staging conflict with the primary source?",
-  "a": "- **Solid 5–7.9 mm:** draft, CT at 3 and 12 months. **BTS 2015:** 5 to <6 mm CT at 1 year; 6 to <8 mm CT at 3 months\n- **Tumour >3 cm, normal mediastinum:** draft, invasive staging \"mandatory\". **ESTS 2014:** \"may be considered\" (IIB); central or suspected N1 are the firm indications\n- **2 mm growth:** draft, of the solid component. **BTS 2015** uses 2 mm for a pure ground-glass nodule\n- After a benign resection, hand over surveillance explicitly (draft)",
+  "a": "- **Solid 5–7.9 mm:** draft, CT at 3 and 12 months. **BTS 2015:** 5 to <6 mm CT at 1 year; 6 to <8 mm CT at 3 months\n- **Tumour >3 cm, normal mediastinum:** draft, invasive staging \"mandatory\". **ESTS 2014:** \"may be considered\" (IIB); central or suspected N1 are the firm indications\n- **Growth:** draft, 2 mm of the solid part as a sign of invasion (not found). **BTS 2015**: **any** growth of the solid part favours resection; 2 mm belongs to pure ground-glass nodules\n- After a benign resection, hand over surveillance explicitly (draft)",
   "sec": "Nodules and mediastinal staging: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; BTS 2015; ESTS 2014",
+  "src": "Thoracic 1; BTS 2015; ESTS 2014, corrected 28 Dec 2026; benign resection point FRCS Atlas draft, not checked",
   "tag": "guideline"
  },
  {
@@ -1450,9 +1450,9 @@
  },
  {
   "q": "Why is TTF-1 alone not enough to prove a lung primary?",
-  "a": "- It can be positive in colorectal (**5.2%**), gastric (**5.9%**), pancreatic (**7.3%**) and endometrial cancers\n- Also positive in **thyroid**\n- Use TTF-1 **plus Napsin-A**",
+  "a": "- It can be positive in **colorectal, gastric, pancreatic and endometrial** cancers\n- Also positive in **thyroid**\n- Use TTF-1 **plus Napsin-A**",
   "sec": "Lung nodule to resection: teaching slide deck, part 1 (pathway, risk models, tissue and staging)",
-  "src": "Teaching slide deck (lung_nodule.pptx), not checked",
+  "src": "Teaching slide deck (lung_nodule.pptx), not checked; percentages: no source found, removed",
   "tag": "classification"
  },
  {

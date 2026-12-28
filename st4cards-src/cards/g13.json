@@ -330,16 +330,16 @@
  },
  {
   "q": "What are the markers of low cardiac output after paediatric bypass, and what other measures does the Atlas add?",
-  "a": "- Mixed venous sat **<50-55%**, fall in **NIRS**, tachycardia, cool mottled peripheries, oliguria, rising lactate\n- **PRIMACORP**: prophylactic milrinone reduced LCOS (not checked)\n- **Delayed sternal closure** when myocardial oedema is severe",
+  "a": "- Mixed venous sat **<50-55%**, fall in **NIRS**, tachycardia, cool mottled peripheries, oliguria, rising lactate\n- **PRIMACORP**: prophylactic **high-dose** milrinone cut LCOS to **11.7% v 25.9%** on placebo (238 children)\n- **Delayed sternal closure** when myocardial oedema is severe",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Congenital 13; milrinone trial (Circulation 2003, abstract), checked 28 Dec 2026; markers and delayed closure FRCS Atlas draft, not checked",
   "tag": "decision"
  },
  {
   "q": "What is the full management bundle for junctional ectopic tachycardia after paediatric surgery?",
-  "a": "- **Cool to about 35°C**\n- Correct potassium and magnesium\n- **Reduce exogenous catecholamines**\n- IV **amiodarone** (alternatives dexmedetomidine, esmolol)\n- **Atrial overdrive pacing** once the rate slows, to restore AV synchrony\n(Atlas draft, not checked)",
+  "a": "- **Cool to about 35°C**\n- **Sedation and analgesia**\n- Correct potassium and magnesium\n- Reduce exogenous catecholamines (Atlas only)\n- IV **amiodarone** (dexmedetomidine as possible prevention)\n- **Atrial overdrive pacing** once the rate slows, to restore AV synchrony",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Congenital 11, 13; TSRA Clinical Scenarios, checked in part 28 Dec 2026; esmolol and cutting catecholamines: no source found",
   "tag": "decision"
  },
  {
@@ -350,10 +350,10 @@
   "tag": "decision"
  },
  {
-  "q": "How is a pulmonary hypertensive crisis rescued in a child, in numbers (Atlas)?",
-  "a": "- Hand-ventilate with **100% O2**; PaCO2 **30-35 mmHg**, pH **>7.45**\n- **Fentanyl + neuromuscular blocker**\n- **iNO 20 ppm**; IV bicarbonate for acidosis; vasopressor to keep RV coronary perfusion\n- Start **sildenafil before weaning NO** (prevents rebound)\n- AHA 2025 confirms NO first and alkalosis; Atlas PaCO2/pH targets unchecked",
+  "q": "How is a pulmonary hypertensive crisis rescued in a child?",
+  "a": "- **Inhaled NO or prostacyclin first** (class 1)\n- **100% O2** and induced alkalosis while they start (2a)\n- Refractory: **ECMO** (2b)\n- Also taught: hand-ventilate, fentanyl + neuromuscular blocker, vasopressor to keep RV coronary perfusion, sildenafil before weaning NO\n- Do not quote the Atlas PaCO2, pH or ppm figures: no source found",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Congenital 13; AHA 2025 PALS, checked in part 28 Dec 2026; PaCO2 and pH targets, 20 ppm and sildenafil: no source found",
   "tag": "decision"
  },
  {
@@ -365,9 +365,9 @@
  },
  {
   "q": "What did the paediatric goal-directed perfusion RCT show?",
-  "a": "- Single centre, 312 children\n- AKI **28.1% vs 42.2%** (RR 0.67, 95% CI 0.49 to 0.91)\n- One centre's result, not a universal target\n(Atlas draft, not checked)",
+  "a": "- Single centre, 312 children\n- AKI **28.1% vs 42.2%** (RR 0.67, 95% CI 0.49 to 0.91)\n- One centre's result, not a universal target\n- Indexed oxygen delivery kept at **360 mL/min/m²** or more",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Congenital 13; Ann Thorac Surg 2025;119:891, abstract, checked 28 Dec 2026",
   "tag": "trial"
  },
  {

@@ -28,10 +28,10 @@
   "tag": "number"
  },
  {
-  "q": "When does ThRCRI trigger cardiology review before lobectomy or pneumonectomy?",
-  "a": "- Score **over 1.5** (class C or D), new cardiac symptoms, or poor functional capacity: cardiology review\n- FRCS Atlas says **2 or more** (not checked)\n- Classes: 0 / 1-1.5 / 2-2.5 / >2.5 (Wotton 2013)\n- Validated in 2,621 resections (Brunelli 2011); UK AUC **0.57** (Wotton 2013)",
+  "q": "What are the ThRCRI classes, how well does it perform, and when is cardiology review suggested?",
+  "a": "- Classes: **0 / 1-1.5 / 2-2.5 / >2.5** (Wotton 2013)\n- Validated in 2,621 resections (Brunelli 2011); UK AUC **0.57** (Wotton 2013)\n- Cardiology review: score over 1.5 (class C or D), new cardiac symptoms, or poor functional capacity\n- The Atlas \"2 or more\" referral rule has no source; the bands do",
   "sec": "ThRCRI (thoracic revised cardiac risk index)",
-  "src": "Brunelli 2010/2011 (abstract); Wotton 2013 tables; Atlas figure not checked",
+  "src": "Brunelli 2010/2011, abstract; Wotton 2013; Atlas referral rule: no source found, 28 Dec 2026",
   "tag": "decision"
  },
  {

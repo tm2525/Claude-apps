@@ -29,7 +29,7 @@ LEADLIST = re.compile(r'<p\b[^>]*>((?:(?!</p>).){0,600}:)\s*</p>\s*<(ul|ol)\b[^>
 ITEM = re.compile(r'<li\b[^>]*>(.*?)(?=<li\b|</li>|$)', re.S)
 
 
-def _blocks(html):
+def _blocks(html, lists_only=False):
     # a source line that ends in a colon with its papers listed underneath
     for m in LEADLIST.finditer(html):
         if LEAD.match(unescape(TAG.sub('', m.group(1))).strip()):
@@ -37,6 +37,8 @@ def _blocks(html):
                 t = re.sub(r'\s+', ' ', unescape(TAG.sub('', it.group(1)))).strip()
                 if t:
                     yield 'Source: ' + t
+    if lists_only:
+        return
     for m in BLOCK.finditer(html):
         txt = unescape(TAG.sub('', m.group(2))).strip()
         txt = re.sub(r'\s+', ' ', txt)
@@ -115,7 +117,7 @@ def build(pages, titles, skip=(), cards=()):
         if slug in skip or slug not in titles:
             continue
         seen, refs = set(), []
-        frags = [(f, True) for line in _blocks(pages[slug]) for f in _split(line)]
+        frags = [(f, True) for line in _blocks(pages[slug], slug == 'guidecheck') for f in _split(line)]
         if slug in cards:
             frags += [(f, False) for f in _short_cites(pages[slug])]
         for frag, full in frags:

@@ -714,17 +714,17 @@
   "tag": "viva"
  },
  {
-  "q": "What additional pectus points do the FRCS Atlas drafts make?",
-  "a": "Unchecked Atlas draft:\n- Excavatum ~90% of congenital chest wall deformities\n- Haller at deepest point, end-expiration\n- Nuss: thoracoscopy from the right; **sternal elevation (crane)** in severe cases\n- Intercostal **cryoablation** cuts opioids and stay\n- Ravitch for severe asymmetric, rigid adult, mixed, failed Nuss\n- Carinatum dynamic bracing **>80%** success; Ravitch or Abramson if rigid",
+  "q": "What additional pectus points were added from the FRCS Atlas drafts, as now checked?",
+  "a": "- Excavatum **over 90%** of congenital chest wall deformities\n- Haller index on CT at **end-expiration** (UK 2024, class I), shortest sternum-to-vertebra distance\n- Nuss: thoracoscopy and **sternal elevation** before tunnelling\n- Intercostal **cryoablation** should be considered for pain (UK 2024, IIa B)\n- Age alone does not rule out Nuss; Ravitch for mixed or asymmetric deformity\n- Carinatum bracing succeeds in **up to about 80%**; Ravitch if rigid",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 13; UK 2024 pectus guideline; Nuss 2016; TSRA ch. 26, Clinical Scenarios ch. 91, corrected 28 Dec 2026 (some points in part)",
   "tag": "technique"
  },
  {
   "q": "What does the Atlas worked case of a 6 cm grade 2 costochondral chondrosarcoma recommend?",
-  "a": "54-year-old, anterior 4th–6th costochondral junctions, no metastases:\n- **No neoadjuvant therapy**\n- Wide en bloc resection (ribs 3–7)\n- Rigid reconstruction (titanium + mesh) and muscle flap for 12 × 10 cm defect\n- Atlas also: consider plication at same operation if one phrenic resected for R0 thymoma; beware scapular tip entrapment with posterior ribs 5–6",
+  "a": "54-year-old, anterior 4th–6th costochondral junctions, no metastases:\n- **No neoadjuvant therapy**\n- Wide en bloc resection (ribs 3–7)\n- Rigid reconstruction (titanium + mesh) and muscle flap for 12 × 10 cm defect\n- Atlas also: if one phrenic is resected for R0 thymoma, consider plication or nerve reconstruction (no evidence that same-operation plication is better); beware scapular tip entrapment with posterior ribs 5–6",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft worked case, not checked",
+  "src": "FRCS Atlas draft worked case, not checked; scapular and phrenic points checked in part 28 Dec 2026 (TSRA Clinical Scenarios ch. 6; Hamada 2025)",
   "tag": "viva"
  },
  {
@@ -764,30 +764,30 @@
  },
  {
   "q": "How do you plan a biopsy of a chest wall mass?",
-  "a": "- **Core or incisional** biopsy\n- Placed **along the future incision**, so the tract is excised en bloc\n- Avoid excisional biopsy of lesions over 3 to 5 cm (Atlas figure)",
+  "a": "- **Core or incisional** biopsy\n- Placed **along the future incision**, so the tract is excised en bloc\n- Excisional biopsy only **under 5 cm**; incisional over 5 cm",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
-  "src": "Tract excision checked (TSRA ch. 27); size limit FRCS Atlas draft, not checked",
+  "src": "Thoracic 13; TSRA ch. 27, Clinical Scenarios ch. 6, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "When does a chest wall defect need reconstruction, and what is the exception under the scapula?",
-  "a": "- Over **5 cm**, **four or more ribs**, or **sternum** (TSRA)\n- No reconstruction under the scapula\n- But beware **scapular tip entrapment** when ribs 5 to 6 are resected posteriorly",
+  "a": "- Over **5 cm**, **four or more ribs**, or **sternum** (TSRA)\n- No reconstruction under the scapula\n- But resecting the **5th rib** risks **scapular tip entrapment**: reconstruct posterior defects **below the 4th rib**",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 27 (checked); ribs 5 to 6 detail FRCS Atlas draft, not checked",
+  "src": "Thoracic 13; TSRA ch. 27, Clinical Scenarios ch. 6; Sanna 2017, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What are the materials for chest wall reconstruction, rigid, non-rigid and cover?",
-  "a": "- **Rigid**: titanium plates or bars, methylmethacrylate sandwich\n- **Non-rigid**: PTFE, polypropylene, Vicryl or biological mesh\n- **Cover**: latissimus dorsi, pectoralis major, VRAM or omentum\n- Cover is essential in irradiated or infected fields",
+  "a": "- **Rigid**: titanium plates or bars, methylmethacrylate sandwich\n- **Non-rigid**: PTFE (not in an infected field), polypropylene, Vicryl or biological mesh\n- **Cover**: latissimus dorsi, pectoralis major, VRAM; omentum as a fallback\n- Cover is essential in irradiated or infected fields",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
-  "src": "Mesh, struts, flaps checked (TSRA ch. 27); rigid systems and omentum FRCS Atlas, not checked",
+  "src": "Thoracic 13; TSRA ch. 27; Sanna 2017, Colella 2022, Girotti 2023, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "How does pectus excavatum affect the heart?",
-  "a": "- **RV outflow and tricuspid indentation**\n- Reduced **stroke volume on exercise**\n- TSRA: RV compression, reduced filling",
+  "a": "- **RV compression** and reduced filling\n- Echo may show RV dysfunction and mitral or tricuspid **prolapse**\n- Exercise limits tested with CPET: VO2 max **under 85% predicted** is abnormal (UK 2024)",
   "sec": "Chest wall, pectus and diaphragm: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TSRA ch. 26",
+  "src": "Thoracic 13; TSRA ch. 26, Clinical Scenarios ch. 91; UK 2024 pectus guideline, checked in part 28 Dec 2026",
   "tag": "physiology"
  },
  {

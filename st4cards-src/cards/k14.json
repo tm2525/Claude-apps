@@ -148,9 +148,9 @@
  },
  {
   "q": "What energy is used for internal defibrillation?",
-  "a": "- **20 J** (CALS, from memory)\n- **10–20 J** (handbook)\n- **30 J** at resuscitative thoracotomy (TSRA ch. 114)",
+  "a": "- **10 to 20 J** (TSRA Primer); **20 J** in CALS-ANZ 2022\n- **30 J** at resuscitative thoracotomy (TSRA ch. 114)",
   "sec": "Emergency resternotomy",
-  "src": "Cardiac 10; Cardiac 13; Thoracic 15 (CALS figure from memory)",
+  "src": "Cardiac 10 and 13; Thoracic 15; TSRA ch. 114, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -309,9 +309,9 @@
  },
  {
   "q": "What are the first steps for medical bleeding after cardiac surgery?",
-  "a": "- Warm to **37°C**; control BP and shivering; check drains\n- **Protamine** if ACT **>130 s** or aPTT **>1.5 × normal**; then products\n- BP target systolic **120–130 mmHg** or less (FRCS Atlas draft, not checked)\n- Drain removal RCT: **≤24 h** if output **<200 ml** over last 4 h",
+  "a": "- Warm to **37°C**; control BP and shivering; check drains\n- **Protamine** if ACT **>130 s** or aPTT **>1.5 × normal**; then products\n- Control hypertension (TSRA); no sourced systolic target\n- Drain removal RCT: **≤24 h** if output **<200 ml** over last 4 h",
   "sec": "Bleeding after cardiac surgery: re-exploration",
-  "src": "Cardiac 13 (Minasyan); Cardiac 17; BP from FRCS Atlas draft, not checked",
+  "src": "Cardiac 13 (Minasyan); Cardiac 17, BP checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -351,9 +351,9 @@
  },
  {
   "q": "What are the thresholds for taking a haemothorax to theatre?",
-  "a": "Sources differ:\n- TSRA ch. 115: **>1,500 ml** at once; **>250 ml/h for 2–4 h**; >1,500 ml in 24 h\n- TSRA ch. 114/summary tab: >1,500 ml on insertion; **>200 ml/h for 2–4 h**\n- Drain size **28–32F**, 5th space (FRCS Atlas draft, not checked)",
+  "a": "Sources differ:\n- TSRA ch. 115: **>1,500 ml** at once; **>250 ml/h for 2–4 h**; >1,500 ml in 24 h\n- TSRA ch. 114/summary tab: >1,500 ml on insertion; **>200 ml/h for 2–4 h**\n- Drain size **28–32F**, 5th space (as good as 36 to 40F); **14F pigtail** if stable (EAST 2021)",
   "sec": "Tension pneumothorax and chest trauma",
-  "src": "Thoracic 15; TSRA ch. 114, 115; drain size FRCS Atlas draft, not checked",
+  "src": "Thoracic 15; TSRA ch. 114, 115; drain size Inaba 2012 and EAST 2021, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -365,9 +365,9 @@
  },
  {
   "q": "What are the indications for resuscitative thoracotomy and the key steps once open?",
-  "a": "- Blunt with CPR **<10 min**; penetrating chest **<15 min**; penetrating neck/limb **<5 min**; or signs of life with systolic **<60 mmHg**\n- Adrenaline 1 mg every 3–5 min; internal defibrillation **10–20 J** (TSRA says 30); aortic cross-clamp about **30 min**\n- Blunt arrest survival **<1–2%** without signs of life (FRCS Atlas draft, not checked)",
+  "a": "- Blunt with CPR **<10 min**; penetrating chest **<15 min**; penetrating neck/limb **<5 min**; or signs of life with systolic **<60 mmHg**\n- Adrenaline 1 mg every 3–5 min; internal defibrillation **30 J** (TSRA; others start at 10 to 20); aortic cross-clamp about **30 min**\n- Blunt arrest **without signs of life**: EAST 2015 advises against it; survival with signs of life 4.6%",
   "sec": "Tension pneumothorax and chest trauma",
-  "src": "Thoracic 15; TSRA ch. 114; survival FRCS Atlas draft, not checked",
+  "src": "Thoracic 15; TSRA ch. 114; EAST 2015, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {

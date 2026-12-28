@@ -78,9 +78,9 @@
  },
  {
   "q": "What transit-time flow values suggest a satisfactory graft?",
-  "a": "- Mean flow **over 15–20 mL/min**\n- **PI under 3–5**\n- **Diastolic filling over 50–70%** in left grafts\n(FRCS Atlas draft, not checked)",
+  "a": "- Mean flow **at least 15 mL/min**\n- PI **3 or less**\n- Diastolic filling **over 50%**\n- Song accepts over 10 mL/min and PI under 5",
   "sec": "1. Isolated first-time CABG: indications and steps",
-  "src": "Cardiac 5; FRCS Atlas draft, not checked",
+  "src": "Cardiac 5; Ramponi 2018, checked 28 Dec 2026",
   "tag": "number"
  },
  {

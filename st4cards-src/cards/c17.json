@@ -260,9 +260,9 @@
  },
  {
   "q": "What organisms cause sternal infection, and how is it diagnosed?",
-  "a": "- TSRA: **S. aureus**, then S. epidermidis and MRSA\n- Kaul: CoNS in obesity/dehiscence; S. aureus after contamination; Gram-negatives seeded from elsewhere\n- Ennker: S. epidermidis 38%, E. faecalis 19%, S. aureus 14%\n- Clinical: pain on coughing, discharge, **mobile sternum**, fever\n- CT: sternal disruption with retrosternal fluid and air (but gas/fluid normal for 2-3 weeks); instability or exposed wires → open exploration",
+  "a": "- TSRA: **S. aureus**, then S. epidermidis and MRSA\n- Kaul: CoNS in obesity/dehiscence; S. aureus after contamination; Gram-negatives seeded from elsewhere\n- Ennker: S. epidermidis 38%, E. faecalis 19%, S. aureus 14%\n- Clinical: pain on coughing, discharge, **mobile sternum**, fever\n- CT: sternal disruption with retrosternal fluid and air (but gas/fluid can be normal for several weeks); instability or exposed wires → open exploration",
   "sec": "Deep sternal wound infection and mediastinitis: definitions, classification and risk",
-  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118",
+  "src": "Kaul, J Cardiothorac Surg 2017; Ennker 2009; TSRA ch. 118; gas timing Cardiac 9, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -274,9 +274,9 @@
  },
  {
   "q": "How is negative pressure wound therapy applied for mediastinitis, and what are its dangers?",
-  "a": "- Petzina: **−125 mmHg**, polyurethane foam, changes every 2-4 days in theatre; closure after mean 3.5 changes\n- Deniz: 75-125 mmHg intermittent; changes 48-72 h with culture; rewire after **three negative cultures**\n- Ennker: <120 mmHg seal fails\n- **RV rupture** under suction from sharp unstable sternal edges: restabilise, protect heart (Atlas: non-adherent layer over RV, aorta, grafts – unchecked)",
+  "a": "- Petzina: **−125 mmHg**, polyurethane foam, changes every 2-4 days in theatre; closure after mean 3.5 changes\n- Deniz: 75-125 mmHg intermittent; changes 48-72 h with culture; rewire after **three negative cultures**\n- Ennker: <120 mmHg seal fails\n- **RV rupture** under suction from sharp unstable sternal edges: restabilise the sternum. A non-adherent layer keeps foam off the heart but does **not reliably prevent rupture** (Lindstedt 2011)",
   "sec": "Deep sternal wound infection: debridement, negative-pressure therapy and flap closure",
-  "src": "Kaul 2017; Ennker 2009; Yu BET ICVTS 2013; Petzina 2010; Deniz 2012",
+  "src": "Cardiac 17; Petzina 2010; Ennker 2009; Deniz 2012; Lindstedt 2011, corrected 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -1253,10 +1253,10 @@
   "tag": "viva"
  },
  {
-  "q": "What extra practical points does the Atlas add on NPWT, sternal closure, medical bleeding and postoperative stroke?",
-  "a": "- NPWT: **non-adherent protective layer** (paraffin gauze, silicone) over RV, aorta and grafts before foam (prevents RV rupture)\n- DSWI risks: re-exploration, prolonged ventilation; closure options include rewiring, plating, rectus flap\n- Medical bleeding: control systolic to **120-130 mmHg or less**\n- New focal deficit: **immediate CT and CT angiography** so thrombectomy can be considered",
+  "q": "What practical points apply to NPWT, sternal closure, medical bleeding and postoperative stroke?",
+  "a": "- NPWT: **non-adherent layer** (paraffin gauze, silicone) over RV, aorta and grafts before foam, but do not rely on it to prevent RV rupture; a pig study favours a rigid disc\n- DSWI risks: re-exploration, prolonged ventilation; closure options include rewiring and rectus flap (plating of an infected sternum: not found)\n- Medical bleeding: control hypertension; the 120-130 mmHg target has no source\n- New focal deficit: **CT and CT angiography** by the local stroke pathway, so thrombectomy can be considered (limited evidence)",
   "sec": "Critical care after cardiac surgery: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Cardiac 17; Lindstedt 2011, Kaul 2017, TSRA ch. 118, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {

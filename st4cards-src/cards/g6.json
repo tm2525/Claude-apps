@@ -3,28 +3,28 @@
   "q": "What is an aortopulmonary window and how is it distinguished from truncus arteriosus?",
   "a": "- Round defect between ascending aorta and pulmonary trunk\n- **Two separate semilunar valves** distinguish it from truncus\n- Types: proximal (just above sinuses), distal (near the RPA), total",
   "sec": "Aortopulmonary window",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 110, Bin-Moallim 2020, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "What lesions are associated with aortopulmonary window, and how is it repaired?",
-  "a": "- Half have other lesions: **interrupted arch type A**, RPA from the aorta, anomalous coronary origin\n- Physiology of a very large duct: failure in the first weeks, early pulmonary vascular disease\n- Repair **early**, on bypass, through the aorta or window, with a patch; **check the coronary ostia**",
+  "a": "- A third to a half have other lesions: **interrupted arch type A**, RPA from the aorta, anomalous coronary origin\n- Physiology of a very large duct: failure in the first weeks, early pulmonary vascular disease\n- Repair **early**, on bypass, through the aorta or window, with a patch; **check the coronary ostia**",
   "sec": "Aortopulmonary window",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 110, corrected 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "Describe the anatomy and physiology of congenitally corrected transposition.",
   "a": "- **Discordant AV and VA** connections\n- RA → morphological LV → PA; LA → morphological RV → aorta\n- Blood goes the right way, but the **RV and tricuspid valve are systemic**\n- Late: systemic RV failure and TR in adult life",
   "sec": "Congenitally corrected transposition",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; Kumar 2020, TSRA ch. 104, ACC/AHA 2025, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "What lesions are associated with congenitally corrected transposition, and what is the heart block risk?",
-  "a": "- VSD about **70%**\n- Pulmonary stenosis about **40%**\n- Ebstein-like tricuspid valve\n- Anterior AV node with long fragile bundle: complete heart block about **2% a year**",
+  "a": "- VSD **70 to 80%**\n- Pulmonary outflow obstruction **25 to 50%**\n- Ebstein-like tricuspid valve\n- Anterior AV node with long fragile bundle: complete heart block about **2% a year**",
   "sec": "Congenitally corrected transposition",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; Kumar 2020; block rate ESC 2020, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -38,77 +38,77 @@
   "q": "What is the double switch operation for congenitally corrected transposition?",
   "a": "- Atrial switch (**Senning or Mustard**) plus **arterial switch**, or plus **Rastelli** when VSD and PS\n- Makes the LV systemic\n- LV may first need **training with a PA band**",
   "sec": "Congenitally corrected transposition",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; Kumar 2020, Lee 2025, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "How is the lung supplied in pulmonary atresia with VSD and MAPCAs, and what happens to collaterals over time?",
   "a": "- No connection from RV to PAs (extreme of Fallot)\n- Supply: duct to confluent central PAs, **MAPCAs** from the descending aorta, or both; each segment from native artery, collateral, or both\n- Collaterals **stenose** with time or, if unobstructed, cause segmental pulmonary vascular disease\n- 22q11 deletion common",
   "sec": "Pulmonary atresia with VSD and collaterals",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 99, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "What is the surgical strategy for pulmonary atresia with VSD and MAPCAs, and when can the VSD be closed?",
-  "a": "- Map every collateral (CT or catheter); small confluent PAs give a **seagull** appearance\n- **Unifocalisation** in one or more stages\n- RV–PA conduit\n- Close VSD when the bed is adequate: intraoperative **flow study** or RV pressure under about **half to two-thirds systemic** after closure",
+  "a": "- Map every collateral (CT or catheter); small confluent PAs give a **seagull** appearance\n- **Unifocalisation** in one or more stages\n- RV–PA conduit\n- Close VSD when the bed is adequate: intraoperative **flow study** with mean PA pressure **25 mmHg or less** (in the Stanford series RV pressure stayed under half systemic after closure)",
   "sec": "Pulmonary atresia with VSD and collaterals",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 99 and Scenarios ch. 75, corrected 28 Dec 2026; seagull sign: not found",
   "tag": "technique"
  },
  {
   "q": "What are the features and management of subvalvar aortic stenosis, and when should it be operated on?",
-  "a": "- Discrete fibromuscular membrane or ridge; tunnel; HCM\n- Jet damages the aortic valve → AR; recurs after resection\n- Resection with myectomy; **modified Konno** for tunnel\n- Operate when **symptomatic with mean gradient ≥40 mmHg**",
+  "a": "- Discrete fibromuscular membrane or ridge; tunnel; HCM\n- Jet damages the aortic valve → AR; recurs after resection (10% to 25%)\n- Resection with myectomy; **modified Konno** for tunnel\n- Operate when **symptomatic with mean gradient ≥40 mmHg**",
   "sec": "Left ventricular outflow obstruction, sinus of Valsalva, mitral",
-  "src": "Indication checked ESC 2020 extract; rest from memory",
+  "src": "Congenital 6; TSRA ch. 103, ACC/AHA 2025, ESC 2020, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What are the features of supravalvar aortic stenosis and the patch options for repair?",
   "a": "- Hourglass narrowing at the STJ\n- **Williams syndrome** (elastin, 7q11.23) with peripheral pulmonary stenoses\n- Coronary ostia may be obstructed: **anaesthesia hazardous**\n- Patches: one sinus (**McGoon**), two (**Doty**, inverted Y), three (**Brom**)",
   "sec": "Left ventricular outflow obstruction, sinus of Valsalva, mitral",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 103, ACC/AHA 2025, checked 28 Dec 2026 (band 7q11.23 not found)",
   "tag": "technique"
  },
  {
   "q": "What is Shone complex?",
   "a": "Serial left-sided obstructions:\n- Supramitral ring\n- Parachute mitral valve\n- Subaortic stenosis\n- Coarctation",
   "sec": "Left ventricular outflow obstruction, sinus of Valsalva, mitral",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 102 and 103, checked 28 Dec 2026",
   "tag": "classification"
  },
  {
   "q": "How does a ruptured sinus of Valsalva aneurysm present and how is it repaired?",
   "a": "- Usually **right sinus** (then non-coronary)\n- Ruptures into RV or RA: sudden **continuous murmur** and failure\n- Associated with outlet VSD and AR\n- Patch closure **from both sides**, with VSD closure and valve repair",
   "sec": "Left ventricular outflow obstruction, sinus of Valsalva, mitral",
-  "src": "Congenital 6, from memory; sourced detail in Congenital 2",
+  "src": "Congenital 2 and 6; Arcario 2021, Joshi 2021, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What are the forms of congenital mitral disease and the approach to treatment?",
   "a": "- Cleft anterior leaflet (isolated or with AVSD)\n- Parachute valve (single papillary muscle)\n- Supramitral ring, double orifice, arcade\n- **Repair preferred**; replacement in small children has poor results\n- Valvar AS: critical neonatal stenosis is duct dependent; balloon or surgical valvotomy, later Ross, repair or replacement",
   "sec": "Left ventricular outflow obstruction, sinus of Valsalva, mitral",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 102 and 103, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "Describe the anatomy of Ebstein anomaly.",
-  "a": "- Septal and posterior tricuspid leaflets fail to delaminate, displaced apically **more than 8 mm/m²**\n- Large **sail-like anterior leaflet**\n- Atrialised RV inlet\n- ASD or PFO with right-to-left shunt\n- Accessory pathways (WPW) in up to **a fifth**",
+  "a": "- Septal and posterior tricuspid leaflets fail to delaminate, displaced apically **more than 8 mm/m²** (teaching figure)\n- Large **sail-like anterior leaflet**\n- Atrialised RV inlet\n- ASD or PFO with right-to-left shunt\n- Accessory pathways (WPW) in **10 to 25%**",
   "sec": "Ebstein anomaly and pulmonary atresia with intact septum",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 11 (Ebstein section); 8 mm/m² not found in a source",
   "tag": "anatomy"
  },
  {
   "q": "What is the Carpentier classification of Ebstein anomaly and what repair is used?",
   "a": "- **Types A to D** by increasing atrialisation and tethering of the anterior leaflet\n- Repair: **cone reconstruction (da Silva)**\n- Glenn added when RV poor (**one-and-a-half ventricle** repair)",
   "sec": "Ebstein anomaly and pulmonary atresia with intact septum",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 11; Neumann 2021, Sainathan 2020",
   "tag": "classification"
  },
  {
   "q": "How is the RV graded in pulmonary atresia with intact septum?",
   "a": "- By its three parts: **tripartite, bipartite, unipartite**\n- By tricuspid valve **z-score**\n- Check for **RV-dependent coronary circulation** before any decompression",
   "sec": "Ebstein anomaly and pulmonary atresia with intact septum",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 4 and 11; AATS 2025 (secondary summary), Manhem review, checked in part 28 Dec 2026",
   "tag": "classification"
  },
  {
@@ -122,126 +122,126 @@
   "q": "What are the consequences of an unroofed coronary sinus and of an interrupted IVC with azygos continuation?",
   "a": "- Unroofed CS with left SVC: **right-to-left shunt** to the LA\n- Interrupted IVC with azygos continuation: with **left isomerism**; a Glenn then carries almost all venous return (**Kawashima**)",
   "sec": "Systemic venous anomalies",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6 and 12; Azizova 2020, Ghandour 2016, Larsen 2013, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "What is the anatomy and operation for a double aortic arch?",
   "a": "- Both fourth arches persist; **right usually dominant**\n- True ring around trachea and oesophagus\n- **Left thoracotomy**: divide the smaller arch and the ligament",
   "sec": "Vascular rings and slings",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 97, Weinberg 2006, Priya 2018, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "How is a right arch with aberrant left subclavian ring treated?",
   "a": "- Ring completed by the ligament from a **Kommerell diverticulum**\n- Compresses trachea and oesophagus\n- Divide the ligament; **resect the diverticulum and reimplant the subclavian** if large",
   "sec": "Vascular rings and slings",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 97, Weinberg 2006, Priya 2018, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "What is a pulmonary artery sling and how is it repaired?",
-  "a": "- LPA arises from the RPA and passes **between trachea and oesophagus**\n- Compresses trachea from behind; **complete tracheal rings in about half**\n- Median sternotomy on bypass: reimplant the LPA; slide tracheoplasty if needed\n- Barium: **anterior** oesophageal indentation only in the sling (rings give posterior)",
+  "a": "- LPA arises from the RPA and passes **between trachea and oesophagus**\n- Compresses trachea from behind; complete tracheal rings can coexist (taught as about half, no source found)\n- Median sternotomy on bypass: reimplant the LPA; slide tracheoplasty if needed\n- Barium: **anterior** oesophageal indentation only in the sling (rings give posterior)",
   "sec": "Vascular rings and slings",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 97, Weinberg 2006, Priya 2018, checked in part 28 Dec 2026; tracheal rings in about half: no source found",
   "tag": "technique"
  },
  {
   "q": "How do vascular rings present and how are they investigated? Name the commonest arch anomaly.",
   "a": "- Stridor, noisy breathing, recurrent infections, feeding difficulty\n- Barium: posterior indentation (rings); CT or MRI defines; bronchoscopy for rings and malacia\n- Innominate compression: aortopexy\n- Commonest anomaly: **left arch with aberrant right subclavian**; not a ring; rarely dysphagia lusoria; usually no treatment",
   "sec": "Vascular rings and slings",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 97, Weinberg 2006, Priya 2018, checked in part 28 Dec 2026; aortopexy: no source found",
   "tag": "anatomy"
  },
  {
   "q": "Compare rhabdomyoma and fibroma in children.",
-  "a": "- **Rhabdomyoma**: commonest; multiple, ventricular; **tuberous sclerosis**; regresses → operate only for obstruction or arrhythmia\n- **Fibroma**: single, septum or free wall; **does not regress**; arrhythmia and sudden death → resect\n- Others: teratoma (pericardial, infancy), myxoma (older children; **Carney complex**)",
+  "a": "- **Rhabdomyoma**: commonest; multiple, ventricular; **tuberous sclerosis**; regresses → operate only for obstruction or arrhythmia (TSRA also before 1 year if no tuberous sclerosis)\n- **Fibroma**: single, septum or free wall; **does not regress**; arrhythmia and sudden death → resect\n- Others: teratoma (pericardial, infancy), myxoma (older children; **Carney complex**)",
   "sec": "Cardiac tumours in children",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 83, checked in part 28 Dec 2026; pericardial teratoma: not found",
   "tag": "classification"
  },
  {
   "q": "Into which five physiological groups can every congenital heart lesion be placed?",
   "a": "1. **Left-to-right shunt** (excess pulmonary flow)\n2. **Left-sided obstruction** (pressure load or duct-dependent systemic flow)\n3. **Reduced pulmonary flow** (right-to-left shunt from right-sided obstruction)\n4. **Parallel circulation or mixing**\n5. **Regurgitant or myocardial** (volume load, ischaemia)",
   "sec": "Physiology first: five groups",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; teaching framework, no source listed",
   "tag": "physiology"
  },
  {
   "q": "When and how do left-to-right shunt lesions present, and which lesions are they?",
   "a": "- Excess pulmonary flow once PVR falls at **4 to 6 weeks**\n- VSD, AVSD, duct, AP window, ASD (late), partial anomalous veins\n- Heart failure, failure to thrive; pulmonary vascular disease if left",
   "sec": "Physiology first: five groups",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6 and 9; TSRA ch. 93 (PVR fall); grouping is teaching",
   "tag": "physiology"
  },
  {
   "q": "Which lesions cause left-sided obstruction, reduced pulmonary flow, or mixing, and how does each group present?",
   "a": "- Left-sided obstruction (coarctation, IAA, AS, HLHS): **shock as the duct closes**; hypertension later\n- Reduced pulmonary flow (Fallot, PA, critical PS, tricuspid atresia, Ebstein): **cyanosis, spells**\n- Parallel/mixing (TGA, TAPVD, truncus, single ventricle): cyanosis ± failure\n- Regurgitant/myocardial (Ebstein, truncal valve, ALCAPA): failure, ischaemia",
   "sec": "Physiology first: five groups",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; teaching framework, no source listed",
   "tag": "physiology"
  },
  {
   "q": "What happens at weeks 3 and 4 of cardiac development, and what does abnormal looping cause?",
   "a": "- Week 3: cardiac crescent fuses into the primitive heart tube; beats by about **day 22**\n- Week 4: **D-loop** brings the future RV to the right\n- **L-loop**: congenitally corrected transposition; abnormal laterality: isomerism",
   "sec": "Embryology",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 87, checked in part 28 Dec 2026; day 22 and exact weeks: no source found",
   "tag": "anatomy"
  },
  {
   "q": "Describe atrial septation and the defects that result from its failure.",
   "a": "- Weeks 4 to 6: septum primum grows to the endocardial cushions (closing ostium primum)\n- Ostium secundum forms in it; septum secundum overlaps to make the flap valve of the foramen ovale\n- **Secundum ASD**: deficient flap\n- **Primum ASD**: cushion failure\n- Cushion fusion failure (weeks 4 to 7): AVSD (trisomy 21)",
   "sec": "Embryology",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 87, checked in part 28 Dec 2026; exact weeks: no source found",
   "tag": "anatomy"
  },
  {
   "q": "How does outflow tract septation occur and which defects result when it fails?",
   "a": "- Weeks 5 to 8: **neural crest** cells form spiral conotruncal ridges dividing the trunk into aorta and PA\n- No septation: **truncus**\n- No spiral: **transposition**\n- Malalignment: **Fallot, DORV**\n- Also AP window; 22q11 deletion",
   "sec": "Embryology",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 87, checked in part 28 Dec 2026; exact weeks: no source found",
   "tag": "anatomy"
  },
  {
   "q": "Which defects arise from abnormal pulmonary vein and sinus venosus development?",
   "a": "- Pulmonary vein bud from LA joins lung plexus; sinus venosus absorbed into RA (weeks 5 to 8)\n- Failures: anomalous pulmonary venous drainage, **cor triatriatum**, sinus venosus ASD, persistent left SVC\n- Ventricular septation: membranous septum closes last → perimembranous and muscular VSD",
   "sec": "Embryology",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 87, checked in part 28 Dec 2026; exact weeks: no source found",
   "tag": "anatomy"
  },
  {
   "q": "What does each pharyngeal aortic arch become?",
   "a": "- 1 and 2: largely regress\n- 3: common and proximal internal carotid\n- 4 left: arch between left carotid and left subclavian\n- 4 right: proximal right subclavian\n- 5: regresses\n- 6 left: proximal LPA and **ductus**; 6 right: proximal RPA\n- 7th intersegmental: subclavian arteries",
   "sec": "Embryology",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 87, Priya 2018, checked in part 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "Why do the left and right recurrent laryngeal nerves hook around different vessels?",
   "a": "- They hook under the **sixth arch**\n- Left: under the **duct**\n- Right: under the **subclavian (fourth arch)** because the right sixth arch regresses distally",
   "sec": "Embryology",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 87, checked in part 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "What is the 'facing sinuses' rule and the Leiden convention for coronary origins?",
-  "a": "- Coronaries arise from the two aortic sinuses that **face the pulmonary trunk**\n- Leiden: stand in the non-facing sinus looking at the pulmonary trunk; **sinus 1 on your right hand, sinus 2 on your left**\n- Usual TGA: 1 gives LAD and circumflex, 2 gives RCA (about two-thirds)",
+  "a": "- In almost every heart the coronaries arise from the two aortic sinuses that **face the pulmonary trunk**; rarely one comes from the non-facing sinus\n- Leiden: stand in the non-facing sinus looking at the pulmonary trunk; **sinus 1 on your right hand, sinus 2 on your left**\n- Usual TGA: 1 gives LAD and circumflex, 2 gives RCA (about two-thirds)",
   "sec": "Coronary anatomy and its variants",
-  "src": "Congenital 6, from memory / as taught",
+  "src": "Congenital 6; TSRA ch. 104, corrected 28 Dec 2026; about two-thirds as taught",
   "tag": "anatomy"
  },
  {
   "q": "What are the coronary variants in transposition and Fallot that matter to the surgeon?",
-  "a": "- TGA: circumflex from RCA (**commonest variant**); single coronary; inverted; **intramural** course makes the switch harder\n- Fallot: **LAD from RCA** crossing the RVOT in **2 to 4%** → avoid transannular incision, may need a conduit",
+  "a": "- TGA: circumflex from RCA (**commonest variant**, 20 to 22%); single coronary; inverted; **intramural** course makes the switch harder\n- Fallot: **LAD from RCA** crossing the RVOT in **2 to 4%** → avoid transannular incision, may need a conduit",
   "sec": "Coronary anatomy and its variants",
-  "src": "Congenital 6, from memory / as taught",
+  "src": "Congenital 6; TSRA ch. 104, checked 28 Dec 2026; Fallot figure as taught",
   "tag": "anatomy"
  },
  {
   "q": "Describe the pathophysiology, presentation and repair of ALCAPA.",
-  "a": "- Left coronary from the PA\n- Symptom-free while PVR high; as PVR falls flow reverses from RCA via collaterals into PA (**steal**)\n- Infarction, MR, dilated LV at **2 to 3 months**\n- Any infant with DCM needs coronary origins shown\n- Repair: **reimplantation into the aorta**; **Takeuchi tunnel** if it won't reach",
+  "a": "- Left coronary from the PA\n- Symptom-free while PVR high; as PVR falls flow reverses from RCA via collaterals into PA (**steal**)\n- Infarction, MR, dilated LV usually at **4 to 6 weeks**\n- Any infant with DCM needs coronary origins shown\n- Repair: **reimplantation into the aorta**; **Takeuchi tunnel** if it won't reach",
   "sec": "Coronary anatomy and its variants",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 111, corrected 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -255,14 +255,14 @@
   "q": "Why do anomalous aortic coronary origins cause sudden death, and what operations are used?",
   "a": "- Slit-like ostium, acute take-off angle, **intramural segment**, compression between great arteries on exertion\n- Operation: **unroofing** of the intramural segment; reimplantation or PA translocation if no intramural segment\n- Coronary fistula: usually RCA to a right chamber; continuous murmur, steal; close if large",
   "sec": "Coronary anatomy and its variants",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 111, AATS 2017, ACC/AHA 2025, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "What happens to the coronaries in pulmonary atresia with intact septum?",
-  "a": "- **Sinusoids and fistulae** from a hypertensive RV\n- If coronaries depend on the RV, decompressing it causes **infarction**",
+  "a": "- **Sinusoids and fistulae** from a hypertensive RV\n- Dependence needs coronary **stenosis or atresia** as well as fistulae\n- If coronaries depend on the RV, decompressing it causes **infarction**",
   "sec": "Coronary anatomy and its variants",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; AATS 2025 (secondary summary), checked 28 Dec 2026",
   "tag": "physiology"
  },
  {
@@ -309,9 +309,9 @@
  },
  {
   "q": "What is the isolated left subclavian artery with a right arch, and how is it treated?",
-  "a": "- About **1.5%**; subclavian detached from the arch, fills by collaterals, vertebral or duct\n- Not a ring\n- **Subclavian steal**, weak left arm; vertebral flow reversal on phase-contrast MR\n- More heart disease than type II; Fallot, duct, 22q11 (memory/Priya)\n- Treatment: carotid to subclavian bypass / re-implant onto carotid",
+  "a": "- About **1.5%**; subclavian detached from the arch, fills by collaterals, vertebral or duct\n- Not a ring\n- **Subclavian steal**, weak left arm; vertebral flow reversal on phase-contrast MR\n- More heart disease than type II; Fallot, duct, 22q11\n- Treatment: carotid to subclavian bypass / re-implant onto carotid",
   "sec": "Arch sidedness",
-  "src": "StatPearls; Priya 2018 (P); Fallot link from memory",
+  "src": "Congenital 6; Priya 2018, StatPearls, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -325,21 +325,21 @@
   "q": "Why does arch sidedness matter for a Blalock-Taussig shunt?",
   "a": "- Classic shunt placed on the side **opposite the arch** (innominate side), where the subclavian turns down without kinking\n- Results were worse on the side of the arch (Yuan 2009)\n- Modified shunt usually from the innominate or its subclavian branch",
   "sec": "Arch sidedness",
-  "src": "Yuan 2009, checked; rest from memory",
+  "src": "Congenital 6; Yuan 2009; TSRA Scenarios ch. 78, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "How does arch sidedness change the approach for coarctation, ring division and oesophageal atresia?",
-  "a": "- Coarctation/duct ligation: thoracotomy on the **side of the arch** (left for left arch); right arch changes approach and RLN position\n- Ring division: through the side of the ligament or smaller arch, usually left\n- Oesophageal atresia: thoracotomy **opposite** the arch\n- Unifocalisation: collaterals arise from the descending aorta on the side of the arch",
+  "a": "- Coarctation/duct ligation: thoracotomy on the **side of the arch** (left for left arch); right arch changes approach and RLN position\n- Ring division: through the side of the ligament or smaller arch, usually left\n- Oesophageal atresia: traditionally **opposite** the arch, but **unproven**; both sides may be needed\n- Unifocalisation: collaterals arise from the descending aorta on the side of the arch",
   "sec": "Arch sidedness",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 97 and 99; 2018 systematic review, PubMed 30318282, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What practical points about arterial lines and genetics follow from arch anatomy?",
   "a": "- With an aberrant subclavian, that arm is **post-ductal**: measure pre-ductal saturation and pressure in the other arm\n- Right arch with conotruncal lesion: test for **22q11 deletion** (irradiated blood, calcium)\n- Arch reconstruction: branching order dictates cannulation and cerebral perfusion",
   "sec": "Arch sidedness",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; teaching point, reviewed 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -428,9 +428,9 @@
  },
  {
   "q": "How does the 2025 ACC/AHA adult congenital guideline define pulmonary hypertension and a significant shunt?",
-  "a": "- PAH: mean PA pressure **over 20 mmHg**, PVR **over 2 Wood units**, wedge **15 mmHg or less**\n- Significant left-to-right shunt: **Qp:Qs 1.5 or more**\n- Replaces the from-memory European figures (3 and 5 WU) in Congenital 5; name the guideline when quoting",
+  "a": "- PAH: mean PA pressure **over 20 mmHg**, PVR **over 2 Wood units**, wedge **15 mmHg or less**\n- Significant left-to-right shunt: **Qp:Qs 1.5 or more**\n- ESC 2020 uses different cut-offs (**3 and 5 WU**): name the guideline when quoting",
   "sec": "Checked against the 2025 ACC/AHA adult congenital guideline",
-  "src": "ACC/AHA 2025 ACHD guideline (Circulation 2026), section 4 read",
+  "src": "ACC/AHA 2025 ACHD guideline (Circulation 2026), section 4 read; ESC 2020",
   "tag": "number"
  },
  {
@@ -484,9 +484,9 @@
  },
  {
   "q": "How do the 2025 ACC/AHA adult guideline and the 2017 AATS consensus differ on anomalous coronary origin?",
-  "a": "- 2025 adult: CTA (MR if CT contraindicated); surgery if symptomatic or ischaemia; asymptomatic, opposite sinus, no ischaemia → benefit **not established**, observe or operate\n- 2017 AATS (mainly the young): left from right sinus → **offer surgery**\n- Reason: sudden death risk falls after about **30 to 35** (memory)",
+  "a": "- 2025 adult: CTA (MR if CT contraindicated); surgery if symptomatic or ischaemia; asymptomatic, opposite sinus, no ischaemia → benefit **not established**, observe or operate (**2b**); left coronary with high-risk anatomy (intramural, slit-like ostium): surgery reasonable (**2a**)\n- 2017 AATS (mainly the young): left from right sinus → **offer surgery**\n- ACC/AHA links sudden death mostly to **extreme exertion under 35**; no proven benefit in middle age without those features",
   "sec": "Checked against the 2025 ACC/AHA adult congenital guideline",
-  "src": "ACC/AHA 2025 ACHD guideline; AATS 2017; age point from memory",
+  "src": "Congenital 6; ACC/AHA 2025 ACHD guideline; AATS 2017, corrected 28 Dec 2026",
   "tag": "guideline"
  },
  {
@@ -500,42 +500,42 @@
   "q": "How does the position of the VSD determine the operation in double outlet right ventricle?",
   "a": "- Subaortic, no PS: behaves like large VSD → **tunnel LV to aorta**\n- Subaortic with PS: like Fallot → tunnel + RVOT relief\n- Subpulmonary (**Taussig-Bing**): like TGA with VSD → **arterial switch** with VSD closure to neo-aorta\n- Doubly committed: tunnel\n- Non-committed: complex tunnel or single-ventricle pathway",
   "sec": "Double outlet right ventricle and the Rastelli operation",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 108, checked 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What is the Rastelli operation, its late problems and alternatives?",
   "a": "- For TGA (or DORV) with **VSD and pulmonary stenosis**\n- Patch tunnels LV through VSD to aorta; pulmonary trunk closed; **valved RV–PA conduit**\n- Late: conduit replacement, tunnel obstruction, arrhythmia\n- Alternatives: **REV** (no conduit), **Nikaidoh** (aortic root translocation)",
   "sec": "Double outlet right ventricle and the Rastelli operation",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 104 and 108, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "How does cardiopulmonary bypass in neonates differ from adults?",
   "a": "- Prime volume a large fraction of blood volume (blood prime)\n- High flow ~**150 mL/kg/min**\n- More inflammation and capillary leak; **modified ultrafiltration** after bypass\n- Bicaval, small cannulae; ligate the duct on starting bypass (steal)\n- **pH-stat** during cooling",
   "sec": "Bypass in children, immature myocardium and support",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; AATS TSRA Primer; pH-stat, Cardiac 14, checked in part 28 Dec 2026",
   "tag": "physiology"
  },
  {
   "q": "What are the limits and alternatives for deep hypothermic circulatory arrest in children?",
   "a": "- DHCA at about **18°C** for arch and some neonatal repairs\n- Generally kept **under 40 minutes**\n- Alternatives: low-flow bypass, **selective antegrade cerebral perfusion**",
   "sec": "Bypass in children, immature myocardium and support",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; adult guidance (30 to 40 minutes), checked in part 28 Dec 2026",
   "tag": "number"
  },
  {
   "q": "How does the immature myocardium differ from the adult heart?",
-  "a": "- Fewer contractile elements\n- Relies on **extracellular calcium**\n- Uses glucose\n- Tolerates ischaemia relatively well but is **stiff**: output depends on **heart rate**",
+  "a": "- Fewer contractile elements\n- Relies on **extracellular calcium**\n- Uses lactate and glucose more than fatty acids\n- Is **stiff**: output depends on **heart rate**",
   "sec": "Bypass in children, immature myocardium and support",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; TSRA ch. 88, Mussa 2024, checked 28 Dec 2026; ischaemia tolerance: no source found",
   "tag": "physiology"
  },
  {
   "q": "What problems follow paediatric cardiac surgery, and what support and transplant options exist?",
-  "a": "- Low cardiac output at **6 to 12 hours**; JET\n- Pulmonary hypertensive crises: sedation, oxygen, **alkalosis**, nitric oxide\n- VA-ECMO for failure to wean or arrest; **Berlin Heart** as bridge; single ventricle does worse on both\n- Transplant barriers: raised PVR and sensitisation from homografts",
+  "a": "- Low cardiac output at **6 to 18 hours**; JET\n- Pulmonary hypertensive crises: sedation, oxygen, **alkalosis**, nitric oxide\n- VA-ECMO for failure to wean or arrest; **Berlin Heart** as bridge; congenital patients do worse on a device than cardiomyopathy (12-month survival 60.9% v 76.8%)\n- Transplant barriers: raised PVR and sensitisation from homografts",
   "sec": "Bypass in children, immature myocardium and support",
-  "src": "Congenital 6 draft, from memory, not checked",
+  "src": "Congenital 6; Chandler 2016 (corrected 28 Dec 2026); Pedimacs; ISHLT 2024",
   "tag": "complication"
  },
  {

@@ -512,9 +512,9 @@
  },
  {
   "q": "What should new weakness after a CSF drain make you think of?",
-  "a": "A **neuraxial haematoma**.",
+  "a": "A **neuraxial (spinal) haematoma**. Image with MRI or CT.",
   "sec": "Spinal cord protection",
-  "src": "FRCS Atlas draft, not checked (via Cardiac 6)",
+  "src": "Cardiac 6; TSRA Clinical Scenarios ch. 59, checked 28 Dec 2026",
   "tag": "complication"
  },
  {

@@ -190,9 +190,9 @@
  },
  {
   "q": "Which other pulmonary vein variants matter at lobectomy and what do you do?",
-  "a": "- RML vein to inferior vein or atrium: divided in lower lobectomy: trace on CT\n- Right posterior segment vein behind bronchus intermedius: bleeding at subcarinal dissection\n- Lingular vein to inferior vein: identify before dividing inferior vein\n- PAPVD of a remaining lobe: right heart failure after resection: count four veins\n- Short intrapericardial trunk: open pericardium\n(from memory)",
+  "a": "- RML vein to inferior vein or atrium: divided in lower lobectomy: trace on CT\n- Right posterior segment vein behind bronchus intermedius: bleeding at subcarinal dissection\n- Lingular vein to inferior vein: identify before dividing inferior vein\n- PAPVD of a remaining lobe: right heart failure after resection: count four veins\n- Short intrapericardial trunk: open pericardium",
   "sec": "Pulmonary vein variants before lung resection",
-  "src": "Thoracic 2, from memory, not checked",
+  "src": "Thoracic 2, from memory, not checked; anomalous drainage point: Kaku 2025 (Thoracic 9), checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -469,17 +469,17 @@
   "tag": "number"
  },
  {
-  "q": "Give the ThRCRI weights as in the FRCS Atlas.",
-  "a": "- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine >2 mg/dL **1.0**\n- Planned pneumonectomy **1.5**\n- Score **≥2**: cardiology work-up\n- NICE instead: ≤2 risk factors with good capacity: no further tests",
+  "q": "Give the ThRCRI weights.",
+  "a": "- Ischaemic heart disease **1.5**\n- Cerebrovascular disease **1.5**\n- Creatinine >2 mg/dL **1.0**\n- Planned pneumonectomy **1.5**\n- Atlas rule: score **≥2**, cardiology work-up (no source found)\n- NICE instead: ≤2 risk factors with good capacity: no further tests",
   "sec": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas 42-chapter draft, not checked",
+  "src": "Thoracic 2; Brunelli, Ann Thorac Surg 2010 abstract, checked 28 Dec 2026; cardiology rule: no source found",
   "tag": "classification"
  },
  {
   "q": "Work through the Atlas case: 68-year-old, 2.8 cm RUL adenocarcinoma, FEV1 65%, DLCO 52%.",
-  "a": "- RUL: × 16/19 (0.842): ppoFEV1 **54.7%**, ppoDLCO **43.8%**\n- 43.8% = moderate (40–59%): stair climb or shuttle\n- CPET VO2 **15.5**: low to intermediate: lobectomy appropriate\n- Answer: VATS or robotic RUL lobectomy with prehabilitation, smoking cessation, ERAS\n- Note: ERS/ESTS tiers are risk strata, not eligibility cut-offs (Atlas, not checked)",
+  "a": "- RUL: × 16/19 (0.842): ppoFEV1 **54.7%**, ppoDLCO **43.8%**\n- 43.8% = moderate (40–59%): stair climb or shuttle\n- CPET VO2 **15.5**: low to intermediate: lobectomy appropriate\n- Answer: VATS or robotic RUL lobectomy with prehabilitation, smoking cessation, ERAS\n- Note: ERS/ESTS tiers are risk strata, not eligibility cut-offs",
   "sec": "Fitness for lung resection: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas 53-chapter build worked case (arithmetic rechecked)",
+  "src": "Thoracic 2; Atlas worked case (arithmetic rechecked); ERS/ESTS 2025, Brunelli, checked 28 Dec 2026",
   "tag": "viva"
  },
  {

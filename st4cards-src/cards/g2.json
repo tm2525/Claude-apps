@@ -248,35 +248,35 @@
   "q": "What foundation principles underpin the timing of congenital heart surgery?",
   "a": "- Sequential segmental analysis: situs, AV connection, VA connection, then associated lesions\n- **Qp:Qs over 1.5** = significant L→R shunt; PVR decides operability\n- Duct-dependent circulation: prostaglandin until palliation or repair\n- Neonatal bypass: higher flows/kg, haemodilution, modified ultrafiltration, selective cerebral perfusion instead of circulatory arrest for arch work",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 90 to 111, checked in part 28 Dec 2026",
   "tag": "physiology"
  },
  {
   "q": "When and how are ASDs closed?",
   "a": "- **Secundum**: RV volume overload; usually at **2–5 years** or when found in adults; device if rims adequate, otherwise patch\n- **Sinus venosus**: same timing; patch baffle of anomalous veins, or **Warden**",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 90 to 111, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What are the indications for VSD closure, and where is the conduction tissue?",
   "a": "- Heart failure or failure to thrive in infancy; **PA pressure over half systemic by the end of year 1**; aortic cusp prolapse; endocarditis\n- Patch through the right atrium\n- Conduction tissue runs on the **postero-inferior rim** of a perimembranous defect",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 90 to 111, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "When and how are partial and complete AVSD repaired?",
   "a": "- **Partial (primum)**: elective at **1–3 years**; patch and close the left AV valve cleft\n- **Complete**: **3–6 months**, before pulmonary vascular disease; one-patch, two-patch or modified single-patch\n- Left AV valve regurgitation is the main cause of reoperation",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 90 to 111, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "When are a PDA, coarctation and vascular ring treated, and how?",
-  "a": "- **PDA**: symptoms or left heart volume load; device; surgical ligation in preterm infants\n- **Coarctation**: neonate at presentation; older if gradient **>20 mmHg** with hypertension; resection with extended end-to-end anastomosis in infants, stent in adults\n- **Vascular ring**: stridor or dysphagia; divide ring and ligamentum; treat a Kommerell diverticulum",
+  "a": "- **PDA**: symptoms or left heart volume load; device; surgical ligation in preterm infants\n- **Coarctation**: neonate at presentation; older if gradient **>20 mmHg** with hypertension; resection with extended end-to-end anastomosis in infants, stent in adults\n- **Vascular ring**: stridor or dysphagia; divide ring and ligamentum; a Kommerell diverticulum need not always be resected (TSRA ch. 97)",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 90 to 111, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -288,9 +288,9 @@
  },
  {
   "q": "How are TGA with VSD and PS, truncus arteriosus and interrupted arch managed?",
-  "a": "- **TGA/VSD/PS**: at about **6 months**, shunt first if needed; **Rastelli, Nikaidoh or REV**; conduit replacement later\n- **Truncus**: neonatal; VSD closure and RV-PA conduit; truncal valve regurgitation, repeated conduit change\n- **Interrupted arch**: neonatal single-stage arch repair with VSD closure; watch for **subaortic obstruction**",
+  "a": "- **TGA/VSD/PS**: later in infancy or childhood; **Rastelli, Nikaidoh or REV**; conduit replacement later\n- **Truncus**: neonatal; VSD closure and RV-PA conduit; truncal valve regurgitation, repeated conduit change\n- **Interrupted arch**: neonatal single-stage arch repair with VSD closure; watch for **subaortic obstruction**",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 90 to 111, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -311,21 +311,21 @@
   "q": "When is attrition highest in the single ventricle pathway, and how does late Fontan failure present?",
   "a": "- **Interstage period between stages 1 and 2** carries the highest attrition; home monitoring reduces it\n- Late Fontan failure: arrhythmia, protein-losing enteropathy, plastic bronchitis, liver fibrosis and, rarely, **hepatocellular carcinoma**",
   "sec": "Lesions: timing and operation",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 106, checked in part 28 Dec 2026; liver cancer after Fontan: no source found",
   "tag": "complication"
  },
  {
   "q": "What are the three components of the Norwood procedure?",
   "a": "- **Neoaorta**: divide MPA, join proximal end to hypoplastic ascending aorta and arch (DKS-type), homograft arch augmentation, resect all ductal and coarctation tissue – native ascending aorta becomes coronary supply\n- **Atrial septectomy**: excise septum primum so pulmonary venous blood crosses freely\n- **Pulmonary blood flow**: modified BTT shunt (**3.5 mm**, innominate to RPA) or **Sano** RV-PA shunt (**5–6 mm**)",
   "sec": "Norwood procedure",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 106, John and McKenzie 2020, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
   "q": "How is the Norwood conducted in terms of timing, perfusion and chest closure?",
-  "a": "- First week of life, on prostaglandin until then\n- Bypass with deep hypothermia; **selective antegrade cerebral perfusion** through a graft on the innominate artery instead of circulatory arrest in most units\n- Chest often left open **24–72 hours**",
+  "a": "- First week of life, on prostaglandin until then\n- Bypass with deep hypothermia; **selective antegrade cerebral perfusion** through a graft on the innominate artery instead of circulatory arrest in most units\n- Chest often left open **24–72 hours** (closed at about 48 hours in the sources read)",
   "sec": "Norwood procedure",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 106, John and McKenzie 2020, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -346,28 +346,28 @@
   "q": "What are the haemodynamic targets after a Norwood, and what does high saturation with low BP mean?",
   "a": "- Target Qp:Qs near 1: arterial sat **75–85%**, mixed venous **>50%**\n- High sat + low BP, acidosis, rising lactate = **pulmonary overcirculation**: lower FiO₂, allow mild hypercapnia, reduce afterload (milrinone; phenoxybenzamine in some units), consider narrowing shunt\n- Monitor NIRS, lactate and SvO₂, not arterial sat alone",
   "sec": "Norwood procedure",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 106, John and McKenzie 2020, checked in part 28 Dec 2026; SvO2 over 50% and phenoxybenzamine: not found",
   "tag": "physiology"
  },
  {
   "q": "How do you manage low saturation or sudden collapse after a Norwood?",
   "a": "- **Low saturation**: exclude shunt thrombosis or kinking, pulmonary venous desaturation, restrictive atrial septum and low output **before** raising pulmonary flow\n- **Sudden collapse**: shunt occlusion or coronary ischaemia – **heparin bolus, raise the pressure, ECMO early**",
   "sec": "Norwood procedure",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2 and 13; RCUK 2025 (shunt block), checked in part 28 Dec 2026",
   "tag": "viva"
  },
  {
   "q": "What are the early and late complications of the Norwood?",
-  "a": "- **Early**: low output, shunt thrombosis, coronary insufficiency from kinked native aorta, recurrent laryngeal and phrenic injury, chylothorax, NEC\n- **Later**: recoarctation at distal arch (~**10–20%**, usually ballooned), TR, RV dysfunction, branch PA distortion",
+  "a": "- **Early**: low output, shunt thrombosis, coronary insufficiency from kinked native aorta, recurrent laryngeal and phrenic injury, chylothorax, NEC\n- **Later**: recoarctation at distal arch (usually ballooned; the taught 10–20% has no source), TR, RV dysfunction, branch PA distortion",
   "sec": "Norwood procedure",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 106, John and McKenzie 2020, checked in part 28 Dec 2026; recoarctation rate: no source found",
   "tag": "complication"
  },
  {
   "q": "What are the risk factors for the Norwood, and what are the alternatives and results?",
-  "a": "- Risk: birth weight **<2.5 kg**, prematurity, aortic atresia with tiny ascending aorta, restrictive/intact atrial septum, significant TR, genetic/extracardiac anomalies\n- Alternatives: **hybrid** (bilateral PA bands, duct stent, septostomy; arch moves to comprehensive stage 2); primary transplant (donor-limited)\n- Hospital survival ~**85–90%**; interstage mortality ~10–15%, falling with home monitoring",
+  "a": "- Risk: birth weight **<2.5 kg**, prematurity, aortic atresia with tiny ascending aorta, restrictive/intact atrial septum, significant TR, genetic/extracardiac anomalies\n- Alternatives: **hybrid** (bilateral PA bands, duct stent, septostomy; arch moves to comprehensive stage 2); primary transplant (donor-limited)\n- Hospital survival near **90%** in expert centres; STS operative mortality **15–20%**; interstage deaths fall with home monitoring",
   "sec": "Norwood procedure",
-  "src": "Congenital 2 notes, from memory",
+  "src": "Congenital 2; TSRA ch. 106, John and McKenzie 2020, checked in part 28 Dec 2026; interstage figure: no source found",
   "tag": "number"
  },
  {
@@ -409,7 +409,7 @@
   "q": "What are the key facts on TAPVD and cor triatriatum from the Lyen review?",
   "a": "- TAPVD ~**2%** of CHD; supracardiac gives **snowman** CXR; obstructed is a surgical emergency; echo is the mainstay\n- Seale (422 patients): 14% associated lesions; **PV obstruction before or after repair independent risk factor for death**\n- **Cor triatriatum**: fenestrated membrane divides LA, veins enter posterior chamber; up to 0.1% of CHD; behaves as MS; excise membrane",
   "sec": "Anomalous pulmonary venous drainage",
-  "src": "Lyen 2017; Seale (as quoted); repair points from memory",
+  "src": "Congenital 2; Lyen 2017; Seale (as quoted); membrane excision TSRA ch. 92, checked 28 Dec 2026",
   "tag": "number"
  },
  {

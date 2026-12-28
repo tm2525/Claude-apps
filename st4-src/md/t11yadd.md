@@ -153,7 +153,7 @@ By histology (2-year data, as reported in NICE TA818): non-epithelioid median OS
 - Recommended as an option for untreated unresectable malignant pleural mesothelioma in adults **only if ECOG performance status is 0 or 1** and the company supplies it under the commercial arrangement. Routine commissioning, not the Cancer Drugs Fund.
 - No histology restriction. The committee thought histology probably modifies the effect but appraised the full marketing authorisation. The NHS funds up to 2 years.
 - Comparator: pemetrexed with cisplatin or carboplatin. In the trial two thirds of the chemotherapy arm had carboplatin.
-- This corrects the unchecked Atlas line above: the larger gain in non-epithelioid disease is right, but UK funding is not limited to it.
+- This corrects the Atlas line above: the larger gain in non-epithelioid disease is right, but UK funding is not limited to it.
 
 ### IND.227/KEYNOTE-483
 | Item | Detail |

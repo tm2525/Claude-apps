@@ -50,9 +50,9 @@
  },
  {
   "q": "What are the adverse effects of prostaglandin infusion, and how common is apnoea?",
-  "a": "- Apnoea in about **10 to 12%**: dose related, commoner under **2 kg** and in the **first hour**; give only where ventilation is immediately available\n- Fever, flushing, hypotension, bradycardia, diarrhoea, hypokalaemia, platelet inhibition\n- Gastric outlet obstruction (antral hyperplasia) after **>120 h**; cortical hyperostosis with long courses (memory)",
+  "a": "- Apnoea in about **10 to 12%**: dose related, commoner under **2 kg** and in the **first hour**; give only where ventilation is immediately available\n- Fever, flushing, hypotension, bradycardia, diarrhoea, hypokalaemia, platelet inhibition\n- Gastric outlet obstruction (antral hyperplasia) after **>120 h**; cortical hyperostosis with long courses, reversible on stopping",
   "sec": "Duct-dependent circulations",
-  "src": "Prostin VR SmPC; hyperostosis from memory",
+  "src": "Congenital 5; Prostin VR SmPC, checked 28 Dec 2026",
   "tag": "drug"
  },
  {
@@ -78,9 +78,9 @@
  },
  {
   "q": "How do you distinguish cardiac, lung and PPHN causes of a cyanosed newborn at the bedside?",
-  "a": "- Cardiac: fast breathing, **minimal distress**; usually no arm-leg difference; pCO2 normal or low; **no change** in 100% O2\n- Lung: fast with distress; pCO2 **high**; saturation rises\n- PPHN: fast with distress; right arm **>10% higher** than leg; pCO2 normal or high; may or may not change\n- Screening: post-ductal <95% or >3% below pre-ductal needs assessment (memory)",
+  "a": "- Cardiac: fast breathing, **minimal distress**; usually no arm-leg difference; pCO2 normal or low; **no change** in 100% O2\n- Lung: fast with distress; pCO2 **high**; saturation rises\n- PPHN: fast with distress; right arm **>10% higher** than leg; pCO2 normal or high; may or may not change\n- Screening: **90 to 94%**, or a pre- to post-ductal difference of **3% or more**: repeat in 2 hours; **under 90%**, or still abnormal: urgent review",
   "sec": "Duct-dependent circulations",
-  "src": "Aggarwal 2011; screening threshold from memory",
+  "src": "Congenital 5 and 13; Aggarwal 2011; screening NHS GGC guideline, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -248,7 +248,7 @@
   "q": "Describe the steps of the arterial switch operation.",
   "a": "- Prostaglandin ± emergency **Rashkind** septostomy first\n- Divide both great arteries above the STJ\n- Excise coronary buttons; transfer to facing sinuses of pulmonary root (**neo-aorta**)\n- **Lecompte** manoeuvre after mobilising branch PAs\n- Neo-aorta to ascending aorta; reconstruct neo-pulmonary root with autologous pericardium\n- Close VSD through RA, then ASD",
   "sec": "Transposition of the great arteries",
-  "src": "London Deanery 2024 (from memory); checked 25 Nov 2026 vs TSRA ch. 104",
+  "src": "Congenital 5; TSRA ch. 104, checked 25 Nov 2026",
   "tag": "technique"
  },
  {
@@ -290,7 +290,7 @@
   "q": "Give the Collett and Edwards and Van Praagh classifications of truncus arteriosus.",
   "a": "- CE I: MPA from trunk; II: separate adjacent posterior branches; III: separate lateral branches; IV: no PAs from trunk (really pulmonary atresia)\n- Van Praagh A1 = CE I; A2 = CE II and III; A3 = unilateral pulmonary atresia with collateral supply; A4 = interrupted arch, hypoplastic arch or coarctation\n- A with VSD, B without",
   "sec": "Total anomalous pulmonary venous drainage",
-  "src": "From memory; checked 25 Nov 2026 vs TSRA ch. 109 Tables 109-1, 109-2",
+  "src": "Congenital 5; TSRA ch. 109 Tables 109-1 and 109-2, checked 25 Nov 2026",
   "tag": "classification"
  },
  {
@@ -372,9 +372,9 @@
  },
  {
   "q": "Describe the classic, modified BT, Waterston and Potts shunts.",
-  "a": "- Classic BT: subclavian divided and turned down end to side to PA; sacrifices subclavian\n- Modified BT: **Gore-Tex** tube subclavian or innominate to PA; used now; about **3.5–4 mm** in a neonate (memory)\n- Waterston: ascending aorta to RPA: historical\n- Potts: descending aorta to LPA: historical; occasionally reverse Potts for severe PH",
+  "a": "- Classic BT: subclavian divided and turned down end to side to PA; sacrifices subclavian\n- Modified BT: **Gore-Tex** tube subclavian or innominate to PA; used now; **3.5 mm** in a neonate over 2.5 kg\n- Waterston: ascending aorta to RPA: historical\n- Potts: descending aorta to LPA: historical; occasionally reverse Potts for severe PH",
   "sec": "Duct, coarctation and arch",
-  "src": "London Deanery 2024 slide figure; notes from memory",
+  "src": "Congenital 5; TSRA ch. 89, John and McKenzie 2020, checked 28 Dec 2026",
   "tag": "classification"
  },
  {

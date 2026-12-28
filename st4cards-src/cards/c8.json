@@ -204,16 +204,16 @@
  },
  {
   "q": "What is the endocarditis prophylaxis regimen for dental procedures?",
-  "a": "- Single dose, oral 30–60 min before: **amoxicillin 2 g** (child 50 mg/kg, max 2 g)\n- Penicillin allergy: clarithromycin or azithromycin 500 mg\n- IV: amoxicillin 2 g; allergy: cefazolin 1 g or ceftriaxone 1 g, **but no cephalosporin after anaphylaxis, angioedema or urticaria**\n- **Clindamycin dropped** (ESC 2023, AHA 2021)\n- Extractions/oral surgery: offer; gingival/periapical: consider\n- No chlorhexidine mouthwash",
+  "a": "- Single dose, oral 30–60 min before: **amoxicillin 2 g** (child 50 mg/kg, max 2 g)\n- Penicillin allergy: clarithromycin or azithromycin 500 mg\n- IV: amoxicillin 2 g; allergy: cefazolin 1 g or ceftriaxone 1 g, **but no cephalosporin after anaphylaxis, angioedema or urticaria**\n- **Clindamycin dropped** (ESC 2023, AHA 2021): frequent adverse events, mainly C. difficile\n- Extractions/oral surgery: offer; gingival/periapical: consider\n- No chlorhexidine mouthwash",
   "sec": "Preventing endocarditis after valve surgery: the guidelines",
-  "src": "SDCEP; NICE (checked); clindamycin reason from memory",
+  "src": "SDCEP; NICE; ESC 2023 (clindamycin reason), checked 28 Dec 2026",
   "tag": "drug"
  },
  {
   "q": "What perioperative measures reduce endocarditis risk around valve surgery?",
-  "a": "- Dental clearance before elective valve surgery, ideally **≥2 weeks** ahead\n- Nasal S. aureus screening and decolonisation\n- Perioperative antibiotics before incision, stopped within **48 h**\n- Remove lines early; strict asepsis\n- Patient education: oral health, symptoms, avoid piercing/tattoos",
+  "a": "- Dental clearance before elective valve surgery, **≥2 weeks** ahead unless urgent (IIa C)\n- Nasal S. aureus screening, and decolonisation of carriers (I A)\n- Perioperative antibiotics before incision, for 24 h and no longer than **48 h** (EACTS 2024)\n- Remove lines early; strict asepsis\n- Patient education: oral health, symptoms, avoid piercing/tattoos",
   "sec": "Preventing endocarditis after valve surgery: the guidelines",
-  "src": "ESC 2023 as recalled (from memory, not checked); education points checked (NICE, SDCEP)",
+  "src": "Cardiac 8; ESC 2023 and EACTS 2024, checked 28 Dec 2026; education points NICE, SDCEP",
   "tag": "guideline"
  },
  {

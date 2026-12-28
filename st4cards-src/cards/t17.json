@@ -78,9 +78,9 @@
  },
  {
   "q": "What is the surgical role in fungal lung disease?",
-  "a": "- **Aspergilloma**: air crescent (Monod); leave if silent; haemoptysis: embolise but **>half re-bleed**, so resect if fit\n- **Invasive aspergillosis**: mortality 60%\n- **Mucormycosis**: amphotericin + urgent aggressive resection\n- Histoplasma: mediastinal granuloma; Coccidioides: cavities rupture; Cryptococcus: check CSF",
+  "a": "- **Aspergilloma**: air crescent (Monod); leave if silent; haemoptysis: embolise (**>half re-bleed**), then **antifungals first** (itraconazole); resect the fit mainly for major bleeding that recurs despite them\n- **Invasive aspergillosis**: mortality 60%\n- **Mucormycosis**: amphotericin + urgent aggressive resection\n- Histoplasma: mediastinal granuloma; Coccidioides: cavities rupture; Cryptococcus: check CSF",
   "sec": "Lung abscess and fungal disease",
-  "src": "TSRA Review (Thoracic 17)",
+  "src": "TSRA Review (Thoracic 17); BTS 2025 clinical statement, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -806,9 +806,9 @@
  },
  {
   "q": "How should a pneumonectomy space be drained and what should the film look like?",
-  "a": "- **Balanced or clamped** drainage only, never wall suction (pulls mediastinum across); remove ~24 h\n- Space fills with serosanguinous fluid over weeks–months; gentle shift **towards** operated side\n- Fistula: lower air-fluid level or mediastinal shift (Atlas: fall >1.5–2 cm)",
+  "a": "- **Balanced or clamped** drainage only, never suction (pulls mediastinum across); out on **day 1 or 2**. Some leave no drain\n- Space fills with fluid: about half by day 4 to 5, **80 to 90% by 2 weeks**; gentle shift **towards** operated side\n- Fistula: lower air-fluid level or mediastinal shift. An abrupt fall **>2 cm** or a new level is suspicious",
   "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TSRA ch. 13",
+  "src": "Thoracic 17; TSRA ch. 13 and Clinical Scenarios ch. 4, Motas 2022, checked in part 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -840,10 +840,10 @@
   "tag": "viva"
  },
  {
-  "q": "Where does the FRCS Atlas disagree with TSRA on massive haemoptysis, and what does it add?",
-  "a": "- Definition: TSRA ~150 mL/24 h or >100 mL/h; Atlas **100–600 mL/24 h** or any volume threatening asphyxia\n- Aspergilloma unfit for lobectomy: **cavernostomy** with thoracoplasty/myoplasty\n- PA source in **5%** (TSRA); Rasmussen aneurysm (Atlas, not checked)\n- Imaging: CT bronchial angiography before embolisation",
+  "q": "How is massive haemoptysis defined, and how do current sources correct the FRCS Atlas on aspergilloma?",
+  "a": "- Definition: TSRA ~150 mL/24 h or >100 mL/h; Atlas 100–600 mL/24 h or any volume threatening asphyxia\n- Aspergilloma: control bleeding, then **antifungals first** (itraconazole). Resect in the fit mainly for major bleeding that recurs. The Atlas went straight to lobectomy\n- PA source in **5%** (TSRA): urgent surgery if from a destructive process (CIRSE 2022)\n- Imaging: CT angiography before embolisation",
   "sec": "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, partly checked vs TSRA ch. 22",
+  "src": "Thoracic 17; TSRA ch. 22; BTS 2025 and CIRSE 2022, corrected 28 Dec 2026",
   "tag": "decision"
  },
  {
@@ -1128,23 +1128,23 @@
  },
  {
   "q": "What are the risk factors for any complication after pneumonectomy, and what causes death after a fistula?",
-  "a": "- Older age, induction therapy, immunosuppression, **completion** pneumonectomy, inflammatory/infective disease, extended operations, extrapleural pneumonectomy\n- Fistula deaths (30–50%): mostly **sepsis, respiratory failure, malnutrition**; rarely bronchovascular\n- \"Accelerated Clagett\": debridement, irrigation, flap as one sequence (Atlas)",
+  "a": "- Older age, induction therapy, immunosuppression, **completion** pneumonectomy, inflammatory/infective disease, extended operations, extrapleural pneumonectomy\n- Fistula deaths (30–50%): mostly **sepsis, respiratory failure, malnutrition**; rarely bronchovascular\n- Accelerated treatment (Schneiter 2008, 75 patients): repeated debridement, povidone-iodine packs, flap over any fistula, antibiotic fill and closure; success 97.3%",
   "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 13 (checked); Atlas draft",
+  "src": "Thoracic 17; TSRA ch. 13 (checked); Schneiter 2008 (abstract), checked in part 28 Dec 2026",
   "tag": "complication"
  },
  {
   "q": "What extra points about cardiac herniation does TSRA ch. 13 give?",
-  "a": "- Can follow **extended lobectomy** as well as pneumonectomy\n- Signs: cyanosis, raised CVP, hypotension, tachycardia, chest pain, displaced apex\n- Left: strangulated ventricle impairs diastole, systole, coronary perfusion\n- Arrest: consider reopening thoracotomy to reposition before theatre\n- Atlas: within 24 h (TSRA <72 h); stop suction; fenestrated patch",
+  "a": "- Can follow **extended lobectomy** as well as pneumonectomy\n- Signs: cyanosis, raised CVP, hypotension, tachycardia, chest pain, displaced apex\n- Left: strangulated ventricle impairs diastole, systole, coronary perfusion\n- Arrest: consider reopening thoracotomy to reposition before theatre\n- Timing: early, **under 72 h** (Atlas: within 24 h). Reduce and patch; a **fenestrated** patch avoids tamponade",
   "sec": "Pneumonectomy, the postoperative space and bronchopleural fistula: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 13 (checked); Atlas draft",
+  "src": "Thoracic 17; TSRA ch. 13 (checked); Solli 2018, checked in part 28 Dec 2026",
   "tag": "complication"
  },
  {
-  "q": "Where do aspergillomas form, and how effective is bronchial artery embolisation according to the Atlas?",
-  "a": "- In old cavities from **TB** (checked) or bronchiectasis (not checked)\n- Atlas: BAE controls **>80–90%** (TSRA: most effective first treatment)\n- Emergency resection: failure/recurrence after BAE, or PA source",
+  "q": "Where do aspergillomas form, and how effective is bronchial artery embolisation?",
+  "a": "- In old **TB** cavities, bullae, fibrosis and sarcoid bullae (bronchiectasis: no source found)\n- Embolisation: early success **82 to 100%**, later 70 to 92%; **10 to 57%** bleed again\n- Emergency resection: failure or recurrence after embolisation, or PA source",
   "sec": "Massive haemoptysis and aspergilloma: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 22; FRCS Atlas draft",
+  "src": "Thoracic 17; TSRA ch. 22; CIRSE 2022, Panda 2017, checked 28 Dec 2026",
   "tag": "number"
  },
  {

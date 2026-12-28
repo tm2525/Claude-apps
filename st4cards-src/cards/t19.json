@@ -227,7 +227,7 @@
   "q": "What are the three types of thoracic outlet syndrome and their relative frequencies?",
   "a": "- **Neurogenic >95%**: plexus compression; pain, numbness, paraesthesia\n- **Venous 3%**: may progress to Paget-Schroetter (effort thrombosis) in pitchers, swimmers\n- **Arterial 1%**: embolism, thrombosis, aneurysm, claudication\n- Age 20–40; **4× commoner in women**\n- FRCS Atlas draft: >90%, ~5%, <2%",
   "sec": "Thoracic outlet syndrome (TSRA ch. 28)",
-  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full; Atlas shares not checked",
+  "src": "TSRA Review 3rd ed. ch. 28 (Wang, Jaklitsch), read in full; Atlas figures differ, quote TSRA",
   "tag": "classification"
  },
  {
@@ -304,28 +304,28 @@
   "q": "What are the three sites of compression in thoracic outlet syndrome?",
   "a": "- **Scalene (interscalene) triangle**: anterior and middle scalene and first rib\n- **Costoclavicular** space\n- **Subcoracoid** (pectoralis minor) space\n- TSRA names only scalene and costoclavicular",
   "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 19; Suzuki 2022, Teijink 2023, checked 28 Dec 2026",
   "tag": "anatomy"
  },
  {
   "q": "How do neurogenic and venous TOS present and how are they managed (FRCS Atlas additions)?",
-  "a": "- Neurogenic: lower plexus **C8–T1**, medial forearm and ulnar hand, weakness, positive Roos; structured physio **3 to 6 months** first\n- Venous (Paget-Schroetter): anticoagulation; catheter-directed thrombolysis **within 14 days**; then early first rib resection, scalenectomy, venolysis",
+  "a": "- Neurogenic: lower plexus **C8–T1**, medial forearm and ulnar hand, weakness, positive Roos; structured physio first; duration varies (4 to 6 weeks before reassessment in TSRA, at least 4 to 6 months in Jones 2019)\n- Venous (Paget-Schroetter): anticoagulation; catheter-directed thrombolysis (Atlas: within 14 days, not found); then early first rib resection, scalenectomy, venolysis",
   "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; physio-first and lysis-then-decompression checked (TSRA ch. 28)",
+  "src": "Thoracic 19; TSRA ch. 28, Jones 2019, Teijink 2023, checked in part 28 Dec 2026; 14-day window: no source found",
   "tag": "decision"
  },
  {
   "q": "What is the usual cause of arterial TOS and which approach suits each TOS type?",
-  "a": "- Arterial: almost always **cervical rib** or anomalous first rib; stenosis, post-stenotic aneurysm, digital emboli; urgent rib resection + reconstruction\n- Atlas: transaxillary for venous/neurogenic; **supraclavicular for arterial**, cervical rib, neurolysis\n- Corrected (Teijink 2023): any approach for any type; paraclavicular mainly venous",
+  "a": "- Arterial: typically **cervical rib** or anomalous first rib; stenosis, post-stenotic aneurysm, digital emboli; urgent rib resection + reconstruction\n- Approach (Teijink 2023): **any approach for any type**; paraclavicular mainly for venous. The Atlas split by type is not supported",
   "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; corrected 24 Nov 2026 per Teijink 2023",
+  "src": "Thoracic 19; TSRA ch. 28, Jones 2019, checked in part 28 Dec 2026; approach Teijink 2023",
   "tag": "decision"
  },
  {
   "q": "Which nerves are at risk in supraclavicular thoracic outlet decompression?",
   "a": "- **Phrenic nerve** on the front of anterior scalene, running lateral to medial: identify before scalenectomy\n- **Long thoracic nerve** pierces middle scalene: injury gives a **winged scapula**",
   "sec": "Thoracic outlet syndrome: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 19; Teijink 2023, TSRA Scenarios ch. 17, checked in part 28 Dec 2026; phrenic direction and winged scapula: not found",
   "tag": "anatomy"
  },
  {

@@ -400,9 +400,9 @@
  },
  {
   "q": "Describe the three achalasia subtypes (Chicago classification).",
-  "a": "- **I (classic)**: raised IRP, 100% failed peristalsis, no pressurisation\n- **II**: plus **panoesophageal pressurisation in ≥20%** – **best response**\n- **III**: raised IRP with **≥20% spastic, premature** contractions – **hardest to treat**; ganglion cells preserved\n- Atlas: POEM preferred in type III (tailored long myotomy)",
+  "a": "- **I (classic)**: raised IRP, 100% failed peristalsis, no pressurisation\n- **II**: plus **panoesophageal pressurisation in ≥20%** – **best response**\n- **III**: raised IRP with **≥20% spastic, premature** contractions – **hardest to treat**; ganglion cells preserved\n- Type III: POEM often preferred, but that is opinion: one non-randomised series, 98% v 80%, no trial",
   "sec": "Oesophageal motility disorders (TSRA ch. 35)",
-  "src": "TSRA ch. 35 (Kuckelman, Marshall); Chicago name and POEM point FRCS Atlas draft",
+  "src": "Thoracic 18; TSRA ch. 35; ESGE 2020, checked in part 28 Dec 2026",
   "tag": "classification"
  },
  {
@@ -554,30 +554,30 @@
  },
  {
   "q": "What is the CROSS regimen, and what does CheckMate 577 add?",
-  "a": "- **CROSS**: weekly **carboplatin + paclitaxel with 41.4 Gy**, then surgery; standard for **squamous** (high pCR) (Atlas)\n- **CheckMate 577**: **adjuvant nivolumab** improves DFS with **residual disease** after neoadjuvant CRT and R0 resection",
+  "a": "- **CROSS**: weekly **carboplatin + paclitaxel with 41.4 Gy**, then surgery; standard for **squamous** (ESMO 2026 [I, A])\n- **CheckMate 577**: **adjuvant nivolumab** improves DFS with **residual disease** after neoadjuvant CRT and R0 resection: **22.4 v 11.0 months**, HR 0.69; overall survival gain not significant",
   "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft; CheckMate 577 later confirmed via NICE",
+  "src": "Thoracic 18; ESOPEC and Kelly NEJM 2021, abstracts; NICE TA746, checked in part 28 Dec 2026",
   "tag": "trial"
  },
  {
-  "q": "What does the Atlas add on staging laparoscopy and T1b nodal risk?",
-  "a": "- **Staging laparoscopy** for GOJ/distal adeno: occult peritoneal mets in **15–20%**\n- **T1b**: ~**20% nodal risk** → oesophagectomy rather than ER\n(TSRA: superficial pT1b adeno may have ER)",
+  "q": "When is staging laparoscopy used in oesophageal cancer, and what is the T1b nodal risk?",
+  "a": "- **Staging laparoscopy**: only if it will guide management (NICE NG83); TSRA uses it for T3 or node-positive disease\n- **T1b**: about **25%** nodal risk (T1a under 3%), so oesophagectomy\n- Selected superficial T1b adenocarcinoma may have endoscopic resection\n- T1b N0 squamous: chemoradiotherapy or surgery (NICE)",
   "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Thoracic 18; TSRA Clinical Scenarios ch. 21; NICE NG83, checked in part 28 Dec 2026; laparoscopy yield: no source found",
   "tag": "number"
  },
  {
-  "q": "What does the Atlas teach about anastomotic leak and chylothorax after oesophagectomy?",
-  "a": "- Leak **5–12%** or **8–15%** (builds differ); TSRA 11% intrathoracic vs 19% cervical\n- Suspect days **4–8**: tachycardia, **new AF**, CRP, turbid drain\n- Chyle: **1–4%**; under 500 mL/day trial; **>1,000 mL/day or >10 mL/kg/day >3–5 days** → **duct ligation just above the hiatus (between aorta and azygos)** or embolisation",
+  "q": "What are the key figures for anastomotic leak and chylothorax after oesophagectomy?",
+  "a": "- Leak: 11% intrathoracic vs 19% cervical (TSRA)\n- Sepsis on **day 4** is leak or necrosis until proved otherwise\n- Chyle leak **0.4 to 2.7%** (TSRA ch. 31)\n- Under **500 mL/day**: conservative trial\n- **Over 1 L/day, or not sealed by 3 to 5 days**: **duct ligation just above the hiatus (between aorta and azygos)** or embolisation",
   "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TSRA ch. 25, 31",
+  "src": "Thoracic 18, 19; TSRA ch. 25, 31; Clinical Scenarios ch. 13, 21, checked in part 28 Dec 2026; 10 mL/kg and days 4–8: no source found",
   "tag": "number"
  },
  {
-  "q": "What does the Atlas say about the Ivor Lewis anastomosis level and McKeown trade-offs?",
-  "a": "- Ivor Lewis: intrathoracic anastomosis **above the azygos arch**; less RLN injury and stricture than neck\n- McKeown: for **mid/upper tumours**; neck leak drains locally, lower mortality; more RLN palsy and stricture\n- **Two-field** lymphadenectomy; **narrow gastric tube** on right gastroepiploic",
+  "q": "Where is the Ivor Lewis anastomosis, and what are the McKeown trade-offs?",
+  "a": "- Ivor Lewis: intrathoracic anastomosis **above the divided azygos**; fewer recurrent nerve palsies and leaks than a neck anastomosis\n- McKeown: for **mid/upper tumours**; neck leak drains locally, lower mortality; more RLN palsy\n- **Two-field** lymphadenectomy (NICE: consider)\n- Gastric tube on the right gastroepiploic",
   "sec": "Oesophageal cancer, oesophagectomy and benign oesophageal disease: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TSRA ch. 31",
+  "src": "Thoracic 18; TSRA ch. 31; Clinical Scenarios ch. 21; NICE NG83, checked in part 28 Dec 2026; stricture rates and narrow tube: no source found",
   "tag": "technique"
  },
  {
@@ -771,9 +771,9 @@
  },
  {
   "q": "What nodal risk does each T stage carry in oesophageal cancer, per the TSRA viva?",
-  "a": "- **T1a: under 3%**\n- **T1b: about 25%** (Atlas ~20%)\n- **T2: 25–50%**\n- **T3: 75–80%**\n- Positive deep EMR margin = at least T1b → complete staging",
+  "a": "- **T1a: under 3%**\n- **T1b: about 25%**\n- **T2: 25–50%**\n- **T3: 75–80%**\n- Positive deep EMR margin = at least T1b → complete staging",
   "sec": "Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)",
-  "src": "TSRA Clinical Scenarios ch. 21 (Mozer, Odell); FRCS Atlas draft",
+  "src": "Thoracic 18; TSRA Clinical Scenarios ch. 21 (Mozer, Odell), checked 28 Dec 2026",
   "tag": "number"
  },
  {

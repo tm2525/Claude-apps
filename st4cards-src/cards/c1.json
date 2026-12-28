@@ -42,8 +42,8 @@
   "tag": "trial"
  },
  {
-  "q": "How do COAPT and MITRA-FR differ, and what is proportionate MR?",
-  "a": "- **COAPT**: TEER vs medical therapy, fewer HF admissions and deaths, sustained at 5 years\n- **MITRA-FR**: more dilated ventricles, less severe MR: **no benefit**\n- Proportionate MR: benefit when MR is severe **relative to a ventricle not yet end-stage**\n- RESHAPE-HF2 (505, LVEF 20–50%, moderate–severe MR): fewer HF events",
+  "q": "How do COAPT and MITRA-FR differ, and what is disproportionate MR?",
+  "a": "- **COAPT**: TEER vs medical therapy, fewer HF admissions and deaths, sustained at 5 years\n- **MITRA-FR**: more dilated ventricles, less severe MR: **no benefit**\n- **Disproportionate** MR: more leak than the ventricular size explains (COAPT type), where TEER helped. A hypothesis, not proven\n- RESHAPE-HF2 (505, LVEF 20–50%, moderate–severe MR): fewer HF events",
   "sec": "Mitral valve",
   "src": "COAPT 2018/2023; MITRA-FR 2018; RESHAPE-HF2 2024",
   "tag": "trial"
@@ -470,9 +470,9 @@
  },
  {
   "q": "Describe the blood supply of the papillary muscles and its clinical consequence.",
-  "a": "- **Anterolateral**: usually single head; **dual** supply (LAD diagonal + circumflex OM)\n- **Posteromedial**: usually two heads; **single** supply from **PDA** (RCA, or circumflex in left dominance, 10–15%)\n- Posteromedial rupture **6–12×** commoner; inferior infarct ruptures/tethers it",
+  "a": "- **Anterolateral**: usually single head; **dual** supply (LAD diagonal + circumflex OM)\n- **Posteromedial**: usually two heads; **single** supply from **PDA** (RCA, or circumflex in left dominance, 10–15%)\n- Posteromedial rupture is **75 to 77%** of cases, about 3 to 1 (not \"6 to 12 times\"); inferior infarct ruptures/tethers it",
   "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
-  "src": "Adv Clin Exp Med 2021; EuroIntervention 2015; Cardiol J 2022",
+  "src": "Adv Clin Exp Med 2021; Cardiol J 2022; TSRA ch. 51, ESC/EACTS 2026, corrected 28 Dec 2026",
   "tag": "anatomy"
  },
  {
@@ -1163,9 +1163,9 @@
  },
  {
   "q": "A 68-year-old with non-ischaemic DCM (LVEF 32%, LVESD 58) has severe SMR at NYHA III after 6 months of quadruple therapy. What do you offer?",
-  "a": "- **M-TEER, Class I A** if Table 7 criteria met (LVEF 20–50%, LVESD ≤70, no severe RV failure/PH)\n- If CABG needed with 12-mm tenting: **chordal-sparing replacement**\n- Basal LV aneurysm/dyskinesia also predicts ring failure (Atlas, not checked)",
+  "a": "- **M-TEER, Class I A** if Table 7 criteria met (LVEF 20–50%, LVESD ≤70, no severe RV failure/PH)\n- If CABG needed with 12-mm tenting: **chordal-sparing replacement**\n- Basal LV aneurysm or dyskinesia: one of ten variables in the CTSN model (Kron 2015); not yet validated for choosing the operation",
   "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
-  "src": "Atlas worked case; ESC/EACTS 2025",
+  "src": "Atlas worked case; ESC/EACTS 2025; Kron 2015 abstract, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
@@ -1347,7 +1347,7 @@
   "q": "Which operation is done for papillary muscle rupture after infarction?",
   "a": "- **Emergency** surgery\n- Usually **replacement**, preserving what remains\n- Sometimes reimplantation of a single head\n- CABG in almost half",
   "sec": "Mitral valve repair and replacement: session notes, 18 November 2026",
-  "src": "Ann Cardiothorac Surg operative strategies; reimplantation is teaching from memory",
+  "src": "Cardiac 1 and 5; papillary reimplantation: post-infarction section, Cardiac 5",
   "tag": "technique"
  },
  {
@@ -1464,9 +1464,9 @@
  },
  {
   "q": "Which features predict that a restrictive ring will fail in ventricular secondary MR?",
-  "a": "- Coaptation depth **≥10 mm**\n- Tenting area **>2.5 cm²**\n- Posterior leaflet angle **>45°**\n- LVEDD **>65 mm**\n- Basal LV aneurysm or dyskinesia (Atlas, not checked)\n\nPrefer chordal-sparing replacement.",
+  "a": "- Coaptation depth **≥10 mm**\n- Tenting area **>2.5 cm²**\n- Posterior leaflet angle **>45°**\n- LVEDD **>65 mm**\n- Basal LV aneurysm or dyskinesia: one of ten variables in the CTSN model (Kron 2015); not yet validated for choosing the operation\n\nPrefer chordal-sparing replacement.",
   "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
-  "src": "Thresholds from this tab; basal aneurysm from FRCS Atlas draft, not checked",
+  "src": "Cardiac 1; basal aneurysm: Kron 2015 abstract, checked 28 Dec 2026",
   "tag": "decision"
  },
  {

@@ -43,16 +43,16 @@
  },
  {
   "q": "What criteria indicate readiness for early extubation after cardiac surgery?",
-  "a": "- Awake, obeying commands\n- Warm (**≥36 °C**)\n- Not bleeding (drains under ~**100 mL/hour**)\n- Stable on little or no inotrope; no significant arrhythmia\n- Adequate gas exchange on **FiO2 ≤0.4** with low PEEP\n- Reversed neuromuscular block",
+  "a": "- Awake, obeying commands\n- **Warm (36 °C), stable and dry**\n- Little or no inotrope; no significant arrhythmia\n- Adequate gas exchange; rapid shallow breathing index **under 105**, inspiratory force better than **-30**, tidal volume **over 5 mL/kg** (TSRA)\n- Neuromuscular block reversed, with monitoring",
   "sec": "Fast tracking and same-day extubation",
-  "src": "Practical points from memory (check before quoting)",
+  "src": "Cardiac 10; TSRA ch. 116; EACTS/EACTAIC/EBCP 2024, checked in part 28 Dec 2026",
   "tag": "decision"
  },
  {
   "q": "What predicts failure of fast-track extubation, and how is failure defined?",
   "a": "- Predictors: age, poor LV function, renal impairment, COPD, redo or combined surgery, long bypass, emergency, balloon pump, transfusion, re-exploration\n- Failure: **reintubation, return to ICU, or stay beyond planned time** – audit as balancing measure\n- Needs a step-down unit managing pacing, drains, vasoactives",
   "sec": "Fast tracking and same-day extubation",
-  "src": "From memory (check before quoting)",
+  "src": "Cardiac 10, searched 28 Dec 2026; no source found, teaching only",
   "tag": "complication"
  },
  {
@@ -92,9 +92,9 @@
  },
  {
   "q": "How do you perform an emergency resternotomy and internal massage?",
-  "a": "- Remove dressing, cut skin suture to wires; cut wires and pull out with heavy needle holder\n- Suction; retractor – may relieve tamponade\n- Two-handed massage: right hand flat behind heart, left on front, squeeze apex to base **100–120/min**, check grafts, fingers flat; **do not lift apex**\n- Internal defibrillation **20 J**\n- Control bleeding; call team",
+  "a": "- Remove dressing, cut skin suture down to the wires; cut all wires with the wire cutter, pull out with the heavy needle holder\n- Suction; retractor (may relieve tamponade)\n- Two-handed massage: right hand flat behind the heart, left on the front, squeeze apex to base **100 to 120/min**, check grafts first, fingers flat; **do not lift the apex**\n- Internal defibrillation **10 to 20 J** (20 J in CALS-ANZ 2022)\n- Control bleeding; call surgeon and theatre team",
   "sec": "Cardiac arrest after cardiac surgery",
-  "src": "From memory as taught on CALS; apex warning checked vs STS",
+  "src": "Cardiac 10; STS 2017 step list, checked 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -1870,16 +1870,16 @@
  },
  {
   "q": "What do EuroSCORE II and STS-PROM leave out that you should raise in a viva?",
-  "a": "- Biological frailty\n- **Cirrhosis** (Child-Pugh or MELD)\n- Hostile mediastinum\n- Severe pulmonary hypertension\n- Poor distal coronary targets\n- Never quote a score alone: combine with frailty, anatomy and the patient's goals in the Heart Team",
+  "a": "- Biological **frailty**\n- **Cirrhosis** graded by Child-Pugh or MELD (STS lists liver disease, but not its grade)\n- Hostile mediastinum\n- Poor distal coronary targets\n- **Not** pulmonary hypertension: EuroSCORE II counts it\n- Never quote a score alone: combine with frailty, anatomy and the patient's goals in the Heart Team",
   "sec": "Risk scores: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft; not checked against a primary source",
+  "src": "Cardiac 10, corrected 28 Dec 2026; hostile mediastinum and coronary targets: no source found, teaching only",
   "tag": "viva"
  },
  {
   "q": "What did ECLS-SHOCK show, and why is it not a postcardiotomy trial?",
   "a": "- Infarct-related shock with planned early revascularisation; routine early ECLS vs usual care\n- 30-day mortality **47.8% vs 49.0%**: no benefit\n- Not a trial of rescue after cardiac surgery: do not quote it for or against **postcardiotomy ECMO**",
   "sec": "Mechanical support evidence: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft; confirmed against NEJM 2023 (24 Nov 2026)",
+  "src": "Cardiac 10; ECLS-SHOCK, NEJM 2023, confirmed 24 Nov 2026",
   "tag": "trial"
  },
  {

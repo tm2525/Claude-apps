@@ -57,9 +57,9 @@
  },
  {
   "q": "What CT attenuation helps distinguish prosthetic valve thrombus from pannus?",
-  "a": "- About **145 HU** discriminates thrombus from pannus\n- Supportive only (handbook, unchecked)",
+  "a": "- About **145 HU** discriminates thrombus from pannus\n- Supportive only (handbook), never decisive",
   "sec": "TAVI and aortic root CT",
-  "src": "Cardiac 9; handbook, unchecked",
+  "src": "Cardiac 9; handbook; no source found, teaching only",
   "tag": "number"
  },
  {
@@ -78,23 +78,23 @@
  },
  {
   "q": "How is the phase of coronary CTA chosen, and how does dose compare between prospective and retrospective gating?",
-  "a": "- **Mid-diastole (70-80%)** at slow rates; **end-systole (35-45%)** above about 70/min; target rate **under 65**\n- Prospective **1-5 mSv** vs retrospective **8-15 mSv** (range unchecked)\n- One 64-slice study: 4.1 vs 20.0 mSv (79% less)",
+  "a": "- **Mid-diastole** at slow rates; **end-systole** at fast rates (taught as 70 to 80% and 35 to 45% of R-R); target rate **60 to 65 or less**\n- Prospective gating gives a much lower dose: **3.5 v 11.2 mSv** in one trial; 4.1 v 20.0 mSv in a 64-slice study (79% less)",
   "sec": "Re-entry, cannulation and the CT phase",
-  "src": "Cardiac 9; dose range unchecked; PMID 18574140",
+  "src": "Cardiac 9; SCCT 2011, Canadian CT guideline 2024, checked in part 28 Dec 2026; PMID 18574140; exact phase percentages: no source found",
   "tag": "technique"
  },
  {
   "q": "What CT protocol is recommended for suspected aortic dissection?",
-  "a": "- Non-contrast then arterial phase, **carotids to femorals** (class I)\n- **Do not delay for gating**\n- Root and ascending otherwise: ECG-triggered or fast acquisition; arch and descending need no gating",
+  "a": "- Non-contrast then arterial phase, **carotids to femorals** (class I)\n- **Do not delay for gating**\n- Otherwise: ECG-triggered or fast acquisition for the root and ascending (EACTS/STS); ESC 2024 recommends ECG-triggered CT for the **whole aorta** (I, C)",
   "sec": "Re-entry, cannulation and the CT phase",
-  "src": "Cardiac 9; EACTS/STS 2024",
+  "src": "Cardiac 9; EACTS/STS 2024; ESC 2024, corrected 28 Dec 2026",
   "tag": "guideline"
  },
  {
   "q": "Which CT phases are needed after EVAR/TEVAR, for postoperative bleeding and for sternal infection?",
-  "a": "- After EVAR/TEVAR: non-contrast, arterial, **delayed** (delayed finds type II leak)\n- Bleeding: contrast blush that **grows on the delayed phase**; never delay re-exploration in the unstable\n- Sternal infection: gas and fluid are **normal for 2-3 weeks**",
+  "a": "- After EVAR/TEVAR: non-contrast, arterial, **delayed** (delayed finds type II leak)\n- Bleeding: contrast blush that **grows on the delayed phase**; never delay re-exploration in the unstable\n- Sternal infection: gas and fluid can be **normal for several weeks**, so early scans are hard to read",
   "sec": "Re-entry, cannulation and the CT phase",
-  "src": "Cardiac 9",
+  "src": "Cardiac 9; RadioGraphics root review, corrected 28 Dec 2026",
   "tag": "technique"
  },
  {
@@ -106,9 +106,9 @@
  },
  {
   "q": "What are normal aortic diameters and the measurement error on CT?",
-  "a": "- Ascending about **30-37 mm**; descending about **25 mm** (memory)\n- Error about **2 mm**; under **3 mm** is not growth unless confirmed (memory)",
+  "a": "- **Ascending**, upper limit of normal: **40 mm men, 36 mm women**\n- **Proximal descending**: 29 mm men, 26 mm women\n- Error about **2 mm**; under **3 mm** is not growth unless confirmed on the same modality and method",
   "sec": "Aortic CT: how to measure and what the numbers mean",
-  "src": "Cardiac 9 (normal values and error from memory)",
+  "src": "Cardiac 9; ESC 2024; Quint 2013, checked in part 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -267,9 +267,9 @@
  },
  {
   "q": "What effective height and coaptation length targets apply in aortic valve repair?",
-  "a": "- Effective height **8-10 mm**, target **9-10**; <9 mm prolapse; <0 complete prolapse\n- Coaptation length **4-5 mm**; **<4 mm** against repair (EACTS 2026)\n- Older Cardiac 9 (unchecked): eH about 9 mm or more, coaptation about 5 mm or more",
+  "a": "- Effective height: at least **9 mm**, target **9 to 10**; <9 mm prolapse; <0 complete prolapse\n- Coaptation length **4 to 5 mm**; **<4 mm** against repair",
   "sec": "Theatre TOE: aortic valve repair and valve-sparing root",
-  "src": "Cardiac 4; EACTS 2026 (corrected 25 Nov 2026); Cardiac 9 unchecked",
+  "src": "Cardiac 4; EACTS 2026 repair consensus, checked 28 Dec 2026",
   "tag": "number"
  },
  {
@@ -351,9 +351,9 @@
  },
  {
   "q": "Who is at higher risk of contrast-associated kidney injury, and how is it handled?",
-  "a": "- AKI or eGFR **<30** (older KDIGO **45**)\n- Saline if not on dialysis and no heart failure\n- **Do not withhold a decisive scan**\n- Metformin: withhold after contrast if eGFR <30 or AKI (memory)",
+  "a": "- AKI or eGFR **<30** (older KDIGO **45**)\n- Saline if not on dialysis and no heart failure\n- **Do not withhold a decisive scan**\n- Metformin: withhold for **48 hours** after contrast if eGFR <30 or AKI; restart once kidney function is satisfactory",
   "sec": "V/Q, ppo and radiation and contrast",
-  "src": "Cardiac 9; ACR/NKF 2020; metformin from memory",
+  "src": "Cardiac 9; ACR/NKF 2020; metformin Merck Manual 2025, checked 28 Dec 2026",
   "tag": "number"
  }
 ]

@@ -623,10 +623,10 @@
   "tag": "viva"
  },
  {
-  "q": "How do you manage acute shunt thrombosis according to the FRCS Atlas?",
-  "a": "Viva: 2 h post-shunt, sats 80% → 48%, murmur gone = **shunt thrombosis until proven otherwise**.\n- 100% oxygen, fluid bolus\n- Phenylephrine or noradrenaline to raise driving pressure\n- IV heparin **100 IU/kg**\n- Catheter rescue or surgical revision; ECMO backup\n(Atlas draft; heparin dose and stenting not checked)",
+  "q": "How do you manage acute shunt thrombosis?",
+  "a": "Viva: 2 h post-shunt, sats 80% → 48%, murmur gone = **shunt thrombosis until proven otherwise**.\n- 100% oxygen; fluid if hypovolaemic\n- Phenylephrine or noradrenaline to raise driving pressure\n- IV heparin **50 to 100 units/kg**, then an infusion\n- Urgent catheter rescue or surgical revision; early after surgery, immediate re-sternotomy may help\n- ECMO backup",
   "sec": "Embryology, duct dependence and palliation: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked",
+  "src": "Congenital 8; RCUK 2025, AHA 2025, checked 28 Dec 2026",
   "tag": "viva"
  },
  {
