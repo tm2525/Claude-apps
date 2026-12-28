@@ -376,6 +376,24 @@ def harvest(pages, titles):
     return t, v, g, len(trials), len(viva), len(gallery)
 
 
+def own_ids(page):
+    """Give every drawing its own ids. Shared ids resolve to the first drawing in the page; when that one is on a
+    hidden tab, browsers draw nothing for arrowheads and clips in all the others."""
+    n = [0]
+
+    def one(m):
+        g = m.group(0)
+        n[0] += 1
+        if 'url(#ah)' not in g:
+            g = re.sub(r'<defs><marker\b[^>]*\bid="ah".*?</marker></defs>', '', g, count=1, flags=re.S)
+        for i in set(re.findall(r'\bid="([^"]+)"', g)):
+            if f'#{i})' in g or f'"#{i}"' in g:
+                k = f'{i}_{n[0]}'
+                g = g.replace(f'id="{i}"', f'id="{k}"').replace(f'(#{i})', f'(#{k})').replace(f'"#{i}"', f'"#{k}"')
+        return g
+    return re.sub(r'<svg\b.*?</svg>', one, page, flags=re.S)
+
+
 def main():
     global CALCS
     CALCS = load_calcs()
@@ -457,7 +475,7 @@ def main():
     print('cross-references linked:', _xc[0], 'exact sections:', _xc[1], 'guessed sections:', _xc[2])
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     tpl = tpl.replace('{{CALCS}}', json.dumps(CALCS, ensure_ascii=False).replace('</', '<\\/'))
-    page = tpl.replace('{{NAV}}', nav).replace('{{SECTIONS}}', secs).replace('{{BUILD}}', BUILD_DATE)
+    page = tpl.replace('{{NAV}}', nav).replace('{{SECTIONS}}', own_ids(secs)).replace('{{BUILD}}', BUILD_DATE)
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page)
 
     assets = ['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png']

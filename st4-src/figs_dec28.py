@@ -1,7 +1,7 @@
 """Samurai cannulation drawings, 28 December 2026. Original schematics, drawn from the text of the sources only."""
 from figs import svg, T, box, line, arrow, W
 
-TRUE, FALSE = 'var(--tint)', 'var(--warnbg)'
+TRUE, FALSE = 'color-mix(in srgb, #2f7fc1 26%, var(--bg))', 'var(--warnbg)'
 
 
 def _p(d, w, col, cap='butt', extra=''):
@@ -68,7 +68,7 @@ def _tape(x1, x2, y, snug=False, tail=26):
 
 def g28_samurai_steps():
     b = T(12, 22, 'Samurai cannulation: open the aorta, see the true lumen, put the cannula in it', 'f-h', 'start')
-    b += '<rect x="12" y="34" width="16" height="12" fill="var(--tint)" stroke="var(--ink)"/>' + _tag(34, 45, 'true lumen', 'start')
+    b += '<rect x="12" y="34" width="16" height="12" fill="color-mix(in srgb, #2f7fc1 26%, var(--bg))" stroke="var(--ink)"/>' + _tag(34, 45, 'true lumen', 'start')
     b += '<rect x="118" y="34" width="16" height="12" fill="var(--warnbg)" stroke="var(--ink)"/>' + _tag(140, 45, 'false lumen', 'start')
     b += line(232, 40, 252, 40, 'f-cut') + _tag(258, 45, 'dissection flap', 'start')
     b += '<rect x="366" y="36" width="20" height="7" rx="3" fill="var(--ok)"/>' + _tag(392, 45, 'tape (tourniquet)', 'start')

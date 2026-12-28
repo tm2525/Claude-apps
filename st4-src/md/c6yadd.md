@@ -865,13 +865,7 @@ High-risk type B features, as in EACTS/STS 2024: entry over 10 mm, on the inner 
 
 ## Samurai cannulation (direct open true-lumen) in acute type A dissection
 
-Added 28 December 2026. Sources and how each was read:
-- Kitamura T, et al. Samurai cannulation for acute Stanford type A aortic dissection. Oper Tech Thorac Cardiovasc Surg 2023 (journal page, S1522294223000405): the step-by-step account. Full page read through a web extraction tool.
-- Kitamura T, Torii S, Kobayashi K, et al. Samurai cannulation (direct true-lumen cannulation) for acute Stanford type A aortic dissection. Eur J Cardiothorac Surg 2018;54(3):498-503 (ezy066). Full text, same way.
-- El Beyrouti H, et al. PLoS One 2020;15(10):e0240144 (Mainz). Full text, same way.
-- Atik C. Early results of direct true lumen cannulation (Samurai technique) in aortic dissection surgery. Ann Med Res 2023;30(9):1131-5 (Osmaniye). Full PDF, same way.
-- Arterial cannulation and brain perfusion strategies for acute type A dissection in North America. Ann Thorac Surg 2025 (STS database). Abstract only.
-- Fukuzumi M, Kitamura T, et al. 11-year experience with 190 patients. Ann Thorac Surg Short Rep 2026 (10.1016/j.atssr.2026.06.036). Title only: its results could not be opened, so none are quoted.
+Added 28 December 2026. Sources, and how each was read, are at the end of this section.
 
 **In one line.** Drain the patient into the reservoir until the pressure is about 30 mmHg, cut the ascending aorta open, put the arterial cannula into the true lumen under direct vision, and snare the aorta on it.
 
@@ -945,6 +939,15 @@ Added 28 December 2026. Sources and how each was read:
 - "I would use it when I need fast antegrade flow and the axillary is unsuitable, or when the flap is circumferential and Seldinger is unsafe."
 - "Its price is a short low-pressure period at normal temperature. My checks are NIRS on both sides, TOE, line pressure, and upper and lower limb pressures. If they are wrong, I turn the bevel, add a femoral cannula or change site."
 - "The evidence is retrospective. I would choose the route my team does well."
+
+### Sources and how each was read
+
+- Kitamura T, et al. Samurai cannulation for acute Stanford type A aortic dissection. Oper Tech Thorac Cardiovasc Surg 2023 (journal page, S1522294223000405): the step-by-step account. Full page read through a web extraction tool.
+- Kitamura T, Torii S, Kobayashi K, et al. Samurai cannulation (direct true-lumen cannulation) for acute Stanford type A aortic dissection. Eur J Cardiothorac Surg 2018;54(3):498-503 (ezy066). Full text, same way.
+- El Beyrouti H, et al. PLoS One 2020;15(10):e0240144 (Mainz). Full text, same way.
+- Atik C. Early results of direct true lumen cannulation (Samurai technique) in aortic dissection surgery. Ann Med Res 2023;30(9):1131-5 (Osmaniye). Full PDF, same way.
+- Arterial cannulation and brain perfusion strategies for acute type A dissection in North America. Ann Thorac Surg 2025 (STS database). Abstract only.
+- Fukuzumi M, Kitamura T, et al. 11-year experience with 190 patients. Ann Thorac Surg Short Rep 2026 (10.1016/j.atssr.2026.06.036). Title only: its results could not be opened, so none are quoted.
 
 ## Viva case: acute type A aortic dissection (TSRA Clinical Scenarios ch. 53)
 
