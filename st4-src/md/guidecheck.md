@@ -423,14 +423,14 @@ Sources added in this round:
 - Auchincloss HG, Wright CD. Complications after tracheal resection and reconstruction: prevention and treatment. J Thorac Dis 2016;8(Suppl 2):S160-S167 (results, dehiscence, metal stents). Web extract. https://jtd.amegroups.org/article/view/6700/html
 - Tapias L, Lanuti M. Carinal resections. Ann Cardiothorac Surg 2018;7:309-313 (limits, mortality, tube, incision, suture, guardian stitch). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5900090
 - Jiang M, Lei Q, Lv X, et al. Clinical features and prognosis analysis of 57 patients with primary tracheal tumors. Transl Cancer Res 2020;9:613-619 (tumour proportions). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8799271
-- Single-centre radiotherapy series of 32 primary tracheal cancers, 1996 to 2016; joint first authors Ruifang Zeng and Hanyu Wang; title, journal and year not shown in the extract (adjuvant dose, no guideline). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8361538
+- Zeng R, Wang H, Cai X, et al. Radiotherapy for primary tracheal carcinoma: experience at a single institution. Technol Cancer Res Treat 2021;20:15330338211034273 (32 patients; adjuvant dose, no guideline). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8361538
 - Wendell LC, Levine JM. Myasthenic crisis. Neurohospitalist 2011;1:16-22 (crisis thresholds, treatment, thymoma share). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC3726100
 - Nuss D, Obermeyer RJ, Kelly RE Jr. Pectus excavatum from a pediatric surgeon's perspective. Ann Cardiothorac Surg 2016;5:493-500 (sternal elevation, adults, bracing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5056929
 - Bonatti M, Lombardo F, Vezzali N, et al. Blunt diaphragmatic lesions: imaging findings and pitfalls. World J Radiol 2016;8:819-828 (nasogastric tube sign). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5084060
 - Saji H, Lancet 2022;399:1607-17 (JCOG0802 relapse-free survival). Abstract (BVS record). https://pesquisa.bvsalud.org/oncologiauy/resource/en/mdl-35461558
 - Zhou Y, JAMA Netw Open 2024, doi:10.1001/jamanetworkopen.2024.1285 (neoadjuvant with or without adjuvant immunotherapy). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC10921251
 - Managed Healthcare Executive, 30 October 2026 (MDT-BRIDGE, reporting the Nature Medicine paper). Web extract of a news report; paper not read. https://www.managedhealthcareexecutive.com/view/team-based-reassessment-helps-most-patients-borderline-resectable-lung-cancer-reach-surgery-after-immunotherapy
-- PMID 30847464 (sequential PD-(L)1 blockade and osimertinib, immune-related adverse events). Title only, from a search result. https://pesquisa.bvsalud.org/portal/resource/en/mdl-30847464
+- Schoenfeld AJ, Arbour KC, Rizvi H, et al. Severe immune-related adverse events are common with sequential PD-(L)1 blockade and osimertinib. Ann Oncol 2019;30:839-844. Abstract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7360149
 - Schneiter D, J Thorac Cardiovasc Surg 2008;136:179-85 (accelerated treatment of postpneumonectomy empyema). Abstract (library record). https://opact.sdu.edu.tr/vufind/SummonRecord/FETCH-LOGICAL-c555t-106a3a9f9a8bb72557e483b9b296bf790058741160208e3640bc0db24d95821f3
 - Famiglietti A, J Thorac Dis 2020;12:1022-30 (leaks after oesophagectomy, narrative review). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7139088
 - WSES oesophageal emergencies guideline, World J Emerg Surg 2019 (perforation). Web extract, first 100,000 of 159,000 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC6544956
@@ -445,15 +445,15 @@ Sources added in this round:
 - Kron, J Thorac Cardiovasc Surg 2015;149:752 (predicting recurrent MR after repair, CTSN). Abstract. https://experts.arizona.edu/en/publications/predicting-recurrent-mitral-regurgitation-after-mitral-valve-repa-2/
 - McIlroy, J Thorac Cardiovasc Surg 2019;158:1370 (postoperative blood pressure and bleeding). Abstract. https://research.monash.edu/en/publications/association-of-postoperative-blood-pressure-and-bleeding-after-ca/
 - Lee, Circ J 2024;88:309 (stent grafting for infective aortic aneurysm, Taiwan). Web extract. https://www.jstage.jst.go.jp/article/circj/88/3/88_CJ-23-0146/_html/-char/en
-- J Am Coll Cardiol 2019;73(8):964-976 (PCI and CABG for treating stable coronary artery disease; surgical collateralisation). Abstract; authors not shown on the page read. https://pubmed.ncbi.nlm.nih.gov/30819365/
-- Ann Thorac Surg 2025;119(4):891-898 (goal-directed perfusion and acute kidney injury in children). Abstract; authors not shown on the page read. https://pubmed.ncbi.nlm.nih.gov/39486762/
-- Circulation, 26 February 2003, PMID 12600913 (prophylactic milrinone, low cardiac output after paediatric surgery). Abstract; authors not shown on the page read. https://www.qxmd.com/r/12600913
+- Doenst T, Haverich A, Serruys P, et al. PCI and CABG for treating stable coronary artery disease. J Am Coll Cardiol 2019;73:964-976 (surgical collateralisation). Abstract. https://pubmed.ncbi.nlm.nih.gov/30819365/
+- Goal-directed perfusion to reduce acute kidney injury after pediatric cardiac operation. Ann Thorac Surg 2025;119:891-898 (randomised trial; authors not shown on the page read). Abstract. https://pubmed.ncbi.nlm.nih.gov/39486762/
+- Hoffman TM, Wernovsky G, Atz AM, et al. Efficacy and safety of milrinone in preventing low cardiac output syndrome in infants and children after corrective surgery for congenital heart disease. Circulation 2003;107:996-1002 (PRIMACORP). Abstract. https://www.qxmd.com/r/12600913
 - Martinez HR, Salazar-Alejo M, et al., Front Surg 2025;12:1518720 (postcoarctectomy syndrome, systematic review). Web extraction, most of the page. https://www.frontiersin.org/articles/10.3389/fsurg.2025.1518720/full
 - Beckmann E, Jassar AS, J Vis Surg 2018;4:76 (coarctation repair, redo in adults). Web extraction, most of the page. https://pmc.ncbi.nlm.nih.gov/articles/PMC5945897
-- Margarint I-M, Youssef T, Robu M, et al., J Pers Med 2024, doi 10.3390/jpm14070732 (coarctation with hypoplastic arch, review; journal inferred from the DOI). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC11277657
+- Margarint I-M, Youssef T, Robu M, et al. J Pers Med 2024, doi 10.3390/jpm14070732 (coarctation with hypoplastic arch, review). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC11277657
 - Nguyen L, Cook SC, Cardiol Clin 2015 (coarctation: strategies for improving outcomes). Web extract. https://www.chp.edu/-/media/chp/departments-and-services/heart/documents/coarctation-review-article.pdf
 - MSD Manual Professional, Coarctation of the aorta (rib notching, drugs after repair). Web extract. https://www.msdmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/coarctation-of-the-aorta
-- Rosenzweig EB, Abman SH, Adatia I, et al., Eur Respir J 2019;53:1801916 (paediatric pulmonary hypertension, operability by PVR). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/6351335
+- Rosenzweig EB, Abman SH, Adatia I, et al. Paediatric pulmonary arterial hypertension: updates on definition, classification, diagnostics and management. Eur Respir J 2019;53:1801916 (operability by PVR). Web extraction. https://doi.org/10.1183/13993003.01916-2018
 - Mazza GA, Gribaudo E, Agnoletti G, Acta Biomed 2021;92(5):e2021260 (Fontan pathophysiology and complications). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC8689331
 - Qiao ZC, Buvaneswarran S, Chen CK, Shen L, Quek SC, Front Cardiovasc Med 2025;12, doi 10.3389/fcvm.2025.1594779 (ductal stent against shunt, network meta-analysis). Web extraction, most of the page. https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2025.1594779/full
 - Yucel E, Bertrand PB, Churchill JL, Namasivayam M. J Thorac Dis 2020 (tricuspid anatomy and functional regurgitation). Web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC7330354
@@ -464,9 +464,9 @@ Sources added in this round:
 - Dreyfus J, et al. TRI-SCORE and benefit of intervention in severe tricuspid regurgitation. Eur Heart J 2023. ESC 365 page, web extraction. https://esc365.escardio.org/journal/75491
 - Abdelbar A, et al. Minimally invasive tricuspid valve surgery. J Thorac Dis 2021;13(3). Web extraction. https://jtd.amegroups.org/article/view/42384/html
 - Modi P, et al. Robotic mitral valve repair. Heart Surg Forum 2026 (narrative review). Web extraction, first part of the page only. https://www.imrpress.com/journal/HSF/29/10/10.31083/HSF51431
-- Westaby JD, Sheppard MN. Mitral valve pathology (journal and year not shown). Web extraction. https://openaccess.sgul.ac.uk/id/eprint/113161/1/Mitral%20valve%20pathology.pdf
+- Westaby JD, Sheppard MN. Mitral valve pathology. In: Wells FC, Anderson RH, eds. Mitral Valve Disease. Springer 2021:97-111. Web extraction of the accepted version. https://openaccess.sgul.ac.uk/id/eprint/113161/1/Mitral%20valve%20pathology.pdf
 - Glaser N, et al. Mechanical against biological AVR, age 50 to 69, Eur Heart J 2016 (Swedish registry). Abstract, web extract. https://esc365.escardio.org/journal/26663
-- Systematic review of randomised trials of biological and mechanical valves (which valves each trial used). Web extract. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6424027/
+- Comparison of biological and mechanical prostheses for heart valve surgery: a systematic review of randomized controlled trials. Arq Bras Cardiol 2019, doi 10.5935/abc.20180272 (which valves each trial used). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC6424027
 - FDA letter to health care providers, Abbott Trifecta valves, 2023 (early deterioration, end of sales). Web extract. https://www.fda.gov/medical-devices/letters-health-care-providers/abbott-trifecta-valves-potential-risk-early-structural-valve-deterioration-letter-health-care
 - ACC journal scan 2014, early structural deterioration of Mitroflow, 617 patients. Web extract. https://www.acc.org/latest-in-cardiology/journal-scans/2014/11/05/16/48/early-structural-valve-deterioration-of-mitroflow-aortic
 - Artivion, On-X aortic valve product page (design, low INR labelling; manufacturer). Web extract. https://artivion.com/product/on-x-aortic/
@@ -476,10 +476,10 @@ Sources added in this round:
 - CTSNet, How to do it: redo sternotomy (wires cut, oscillating saw). Web extract. https://ctsnet.org/article/how-do-it-redo-sternotomy
 - Nazerian P, et al. ADvISED study, doi 10.1161/CIRCULATIONAHA.117.029457 (ADD-RS plus D-dimer, false negatives). Web extract. https://iris.unito.it/retrieve/e27ce434-4f13-2581-e053-d805fe0acbaa/ADVISED_postprint.pdf
 - Green DB, et al. Mimics of complications in the postsurgical aorta at CT, Radiol Cardiothorac Imaging 2019;1:e190080 (haemostatic agents, elephant trunk, gas and fluid timing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7977720
-- RadioGraphics review of imaging the aortic root, doi 10.1148/rg.2016150053 (Ross, valve-sparing, landmarks, mediastinal air). Web extract, first 100,000 of 139,230 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC4734055/
+- Hanneman K, Chan FP, Mitchell RS, et al. Pre- and postoperative imaging of the aortic root. Radiographics 2016;36:19-37 (Ross, valve-sparing, landmarks, mediastinal air). Web extract, first 100,000 of 139,230 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC4734055/
 - Quint LE, et al. Int J Cardiovasc Imaging 2013;29:479 (CT aortic measurement variability). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC3529204
 - Ameli-Renani S, et al. Cardiovasc Intervent Radiol 2020;43:1839 (endoleak after TEVAR). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC7649162
-- Meta-analysis of retrograde type A dissection after TEVAR, authors not shown in the extract (ballooning, oversizing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5634245
+- Retrograde type A aortic dissection after thoracic endovascular aortic repair: a systematic review and meta-analysis. J Am Heart Assoc 2017, PMID 28939705 (ballooning, oversizing). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC5634245
 - Halliburton SS, et al. SCCT radiation dose guideline, J Cardiovasc Comput Tomogr 2011;5:198 (gating, dose, rate limit). Web extract, first 100,000 of 244,879 characters. https://pmc.ncbi.nlm.nih.gov/articles/PMC3391026
 - Nguyen et al. CAR/CSTR cardiac CT guideline part 1, Can Assoc Radiol J 2024 (phase, beta-blocker cautions, annulus in systole). Web extract. https://car.ca/wp-content/uploads/2025/05/CAR-and-CSTR-Cardiac-Computed-Tomography-CT-Practice-Guidelines-Part-1-Coronary-CT-Angiography_2024.pdf
 - Mafraji MA. Merck Manual Professional, radiographic contrast agents, updated September 2025 (metformin, allergy). Web extract. https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions
@@ -490,7 +490,7 @@ Sources added in this round:
 - Wilkinson JL. Heart 2001;85:113-120 (mixed venous saturation). Web extract; formula image not visible, worked example read. https://heart.bmj.com/content/heartjnl/85/1/113.full.pdf
 - Grady RM, et al. J Am Coll Cardiol 2021;78:468-477 (pulmonary-to-systemic shunts in children). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC8715478
 - Prostin VR SmPC, electronic medicines compendium (alprostadil adverse effects). Web extract. https://www.medicines.org.uk/emc/product/1092/smpc
-- Systematic review, 2018, PubMed 30318282 (side of thoracotomy in oesophageal atresia with right arch; authors and journal not shown on the page). Abstract. https://pubmed.ncbi.nlm.nih.gov/30318282/
+- Mentessidou A, Avgerinos I, Avgerinos N, et al. Right or left thoracotomy for esophageal atresia and right aortic arch? Systematic review and surgicoanatomic justification. J Pediatr Surg 2018;53:2128-2135. Abstract. https://pubmed.ncbi.nlm.nih.gov/30318282/
 - NICE HTG234, metal rib reinforcements for a flail chest wall, section 1. Web extract. https://www.nice.org.uk/guidance/HTG234/chapter/1-Recommendations
 - British Orthopaedic Association, The management of blunt chest wall trauma, April 2016 (fixation within 48 hours of decision). Web extract. https://www.boa.ac.uk/static/ef5f6208-c6dd-4f19-b9b3ee628d28b774/boast%20-%20the%20management%20of%20blunt%20chest%20wall%20trauma.pdf
 - Ganie FA, et al. Bull Emerg Trauma 2013;1:7-16 (pulmonary contusion course). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC4771236
@@ -499,11 +499,11 @@ Sources added in this round:
 - Yamamoto L, et al. Thoracic trauma: the deadly dozen. 2005, PMID 15732422 (lethal six and hidden six). Abstract. https://pubmed.ncbi.nlm.nih.gov/15732422/
 - NSW Agency for Clinical Innovation, injury scoring (ISS formula and body regions). Web extract. https://aci.health.nsw.gov.au/networks/trauma/data/injury-scoring
 - Brunelli A, et al. Recalibration of the revised cardiac risk index in lung resection candidates. Ann Thorac Surg 2010 (weights). Repository record. https://gredos.usal.es/handle/10366/162995
-- Open Heart 2022;9:e002011, Table 1 (one centre's tricuspid protocol: tenting height and area). Web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC9328083/table/T1
+- Rodriguez Torres D, Torres Quintero L, Segura Rodriguez D, et al. Surgical management of tricuspid regurgitation: a new algorithm. Open Heart 2022;9:e002011 (one centre's protocol: tenting height and area). Table 1, web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC9328083/table/T1
 - Joglar JA, et al. 2023 ACC/AHA/ACCP/HRS atrial fibrillation guideline (concomitant surgical ablation, 2a B-R). Guideline table, web extract. https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T79
-- J Stroke Cerebrovasc Dis 2021;30:105851 (thrombectomy for large-vessel stroke after cardiac surgery). Abstract. https://pubmed.ncbi.nlm.nih.gov/34020323/
-- J Am Heart Assoc 2024;13:e034783 (thrombectomy in stroke from heart disease, scoping review). Abstract. https://pmc.ncbi.nlm.nih.gov/articles/PMC11646491
-- Evolution of pulmonary valve management in tetralogy repair, 14-year series, 2023 (annulus Z-scores by technique). Abstract. https://profiles.wustl.edu/en/publications/evolution-of-pulmonary-valve-management-during-repair-of-tetralog/
+- Wilkinson DA, Koduri S, Anand SK, et al. Mechanical thrombectomy improves outcome for large vessel occlusion stroke after cardiac surgery. J Stroke Cerebrovasc Dis 2021;30:105851. Abstract. https://pubmed.ncbi.nlm.nih.gov/34020323/
+- D'Anna L, Abu-Rumeileh S, Merlino G, et al. Safety and outcomes of mechanical thrombectomy in acute ischemic stroke attributable to cardiological diseases: a scoping review. J Am Heart Assoc 2024;13:e034783. Abstract. https://pmc.ncbi.nlm.nih.gov/articles/PMC11646491
+- Schulte LJ, Miller PC, Bhat AN, et al. Evolution of pulmonary valve management during repair of tetralogy of Fallot: a 14-year experience. Ann Thorac Surg 2023;115:462-469 (annulus Z-scores by technique). Abstract. https://profiles.wustl.edu/en/publications/evolution-of-pulmonary-valve-management-during-repair-of-tetralog/
 
 ## Conflicts between sources, worked through 24 December 2026
 
