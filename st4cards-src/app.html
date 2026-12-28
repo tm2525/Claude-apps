@@ -134,6 +134,9 @@ mark{background:#ffe08a;color:inherit;border-radius:2px}
 .kbd{font-size:12px;color:var(--mute);text-align:center;margin-top:10px}
 @media (hover:none){.kbd{display:none}}
 @media (max-width:520px){.kbd{display:none}.card{padding:18px 16px 14px}.card .q{font-size:20px}main{padding:12px 10px calc(env(safe-area-inset-bottom) + 90px)}}
+/* drawings keep one palette on every page: blue against red (warn) and green (ok) */
+figure.fg svg,#zoom svg{--sec:#3d5a80;--tint:#dfe9f5}
+@media (prefers-color-scheme:dark){figure.fg svg,#zoom svg{--sec:#8fb3e0;--tint:#1a2a40}}
 figure.fg{margin:14px 0 4px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);cursor:zoom-in}
 figure.fg svg{display:block;width:100%;height:auto;padding:8px}
 figure.fg figcaption{font-size:13px;color:var(--mute);background:var(--panel);padding:8px 12px}

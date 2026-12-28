@@ -25,7 +25,18 @@ BLOCK = re.compile(r'<(p|li|td)\b[^>]*>(.*?)</\1>', re.S)
 TAG = re.compile(r'<[^>]+>')
 
 
+LEADLIST = re.compile(r'<p\b[^>]*>((?:(?!</p>).){0,600}:)\s*</p>\s*<(ul|ol)\b[^>]*>(.*?)</\2>', re.S)
+ITEM = re.compile(r'<li\b[^>]*>(.*?)(?=<li\b|</li>|$)', re.S)
+
+
 def _blocks(html):
+    # a source line that ends in a colon with its papers listed underneath
+    for m in LEADLIST.finditer(html):
+        if LEAD.match(unescape(TAG.sub('', m.group(1))).strip()):
+            for it in ITEM.finditer(m.group(3)):
+                t = re.sub(r'\s+', ' ', unescape(TAG.sub('', it.group(1)))).strip()
+                if t:
+                    yield 'Source: ' + t
     for m in BLOCK.finditer(html):
         txt = unescape(TAG.sub('', m.group(2))).strip()
         txt = re.sub(r'\s+', ' ', txt)

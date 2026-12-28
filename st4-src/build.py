@@ -166,6 +166,39 @@ def fig_html(name, cap):
     return f'<figure class="svgfig" data-fig="{name}">{fit_text(name, figs.FIGS[name]())}<figcaption>{escape(cap)}</figcaption></figure>'
 
 
+LISTLINE = re.compile(r'^( *)([-*+]|\d{1,2}\.) +(?=\S)')
+
+
+def fix_lists(text):
+    """The notes are written with lists straight under their lead-in line and with 2 or 3 space nesting.
+    The converter needs a blank line before a list and 4 spaces per level, or the items run together as text."""
+    out, kind, unit, code = [], None, 0, False      # kind: None, 'p', 'ul' or 'ol' for the block we are in
+    listing = None                                  # kind of the last list, kept across blank lines
+    for ln in text.split('\n'):
+        if ln.startswith('```'):
+            code = not code
+        m = None if code else LISTLINE.match(ln)
+        if not ln.strip():
+            kind = None
+        elif m:
+            ind, k = len(m.group(1)), 'ol' if m.group(2)[0].isdigit() else 'ul'
+            if ind == 0:
+                if kind == 'p' or (kind in ('ul', 'ol') and kind != k):
+                    out.append('')
+                kind = listing = k
+                unit = 0
+            elif listing:
+                unit = unit or ind
+                ln = ' ' * (4 * max(1, round(ind / unit))) + ln.lstrip()
+                kind = kind or listing
+        elif kind is None:
+            kind = 'p'
+            if not ln.startswith(' '):
+                listing = None
+        out.append(ln)
+    return '\n'.join(out)
+
+
 def md_to_sections(slug, text):
     """Markdown -> (title, intro_html, [(h2 text, body html)])"""
     toks = {}
@@ -187,6 +220,7 @@ def md_to_sections(slug, text):
     text = re.sub(r'^(\d+\. .*)\n(- )', r'\1\n\n\2', text, flags=re.M)
     # a table needs a blank line before its header row, or it prints as raw text
     text = re.sub(r'^((?!\s*\|).*\S.*)\n(\|.*\|[ \t]*\n\|[ :|-]+\|[ \t]*$)', r'\1\n\n\2', text, flags=re.M)
+    text = fix_lists(text)
     html = markdown.markdown(text, extensions=['tables', 'sane_lists'])
     for k, v in toks.items():
         html = html.replace(f'<p>{k}</p>', v)
@@ -242,7 +276,7 @@ def load_pages():
 def block_html(r):
     if 'fig' in r:
         return fig_html(r['fig'], r['caption'])
-    h = markdown.markdown(re.sub(r'^((?!\s*\|).*\S.*)\n(\|.*\|[ \t]*\n\|[ :|-]+\|[ \t]*$)', r'\1\n\n\2', r['md'], flags=re.M), extensions=['tables', 'sane_lists'])
+    h = markdown.markdown(fix_lists(re.sub(r'^((?!\s*\|).*\S.*)\n(\|.*\|[ \t]*\n\|[ :|-]+\|[ \t]*$)', r'\1\n\n\2', r['md'], flags=re.M)), extensions=['tables', 'sane_lists'])
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'<p>(Sources?: )', r'<p class="src">\1', h)
     return '<div class="addtab">' + h + '</div>'

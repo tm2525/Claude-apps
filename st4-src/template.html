@@ -116,6 +116,9 @@ td:first-child{font-weight:560}
 td p,th p,li p{margin:.2em 0}
 figure{margin:1.1em 0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 figure img{display:block;width:100%;height:auto;cursor:zoom-in}
+/* drawings keep one palette on every page: blue against red (warn) and green (ok) */
+figure.svgfig svg,#zoom svg{--sec:#3d5a80;--tint:#dfe9f5}
+@media (prefers-color-scheme:dark){figure.svgfig svg,#zoom svg{--sec:#8fb3e0;--tint:#1a2a40}}
 figure.svgfig{background:var(--paper);cursor:zoom-in}
 figure.svgfig svg{display:block;width:100%;height:auto;padding:8px}
 figcaption{padding:8px 13px;font-size:.84em;color:var(--mute);background:var(--panel);border-top:1px solid var(--line)}

@@ -1435,7 +1435,7 @@ def f12_flaps():
     # latissimus behind
     b += '<path d="M160 130 C130 200 140 280 180 320" class="f-dash"/>'
     b += T(20, 30, 'Choice by level of the defect', 'f-h', 'start')
-    b += arrow(610, 90, 520, 110) + T(616, 70, ['Pectoralis: upper', 'and middle; the', 'workhorse. Lower', 'third may need the', 'insertion divided'], 'f-s', 'start')
+    b += arrow(610, 90, 520, 110) + T(616, 70, ['Pectoralis: upper', 'and middle; the', 'workhorse. Lower', 'third may need', 'the insertion', 'divided'], 'f-s', 'start')
     b += arrow(612, 250, 424, 284) + T(616, 232, ['Rectus: lower', 'third; usually the', 'side opposite the', 'LIMA'], 'f-s', 'start')
     b += arrow(612, 318, 512, 326) + T(616, 318, ['Omentum: any', 'level, fills dead', 'space, resists', 'infection'], 'f-s', 'start')
     b += arrow(110, 230, 150, 230) + T(104, 214, ['Latissimus', '(on the back):', 'bulk for massive', 'loss'], 'f-s', 'end')
@@ -6317,7 +6317,7 @@ def f71_pears_root():
     b = '<defs><clipPath id="f71clipA"><path d="' + aorta + '"/></clipPath></defs>'
     # brachiocephalic artery
     b += '<path d="M206 52 L196 14 L232 14 L238 42" class="f-b1"/>'
-    b += T(214, 10, 'Brachiocephalic', 'f-s')
+    b += T(244, 24, 'Brachiocephalic', 'f-s', 'start')
     b += f'<path d="{aorta}" class="f-b1"/>'
     # mesh: from annulus to just beyond the brachiocephalic artery
     b += '<g clip-path="url(#f71clipA)">' + _f71_hatch(110, 30, 276, 346) + '</g>'
@@ -20053,7 +20053,7 @@ def d4_shock_profiles():
     rows = [('Failing, congested', ['Normal', 'High', 'Low', 'High', 'Normal or high'], ['Venodilator, diuretic,', 'inotrope']),
             ('Hypertensive', ['High', 'High', 'Normal', 'High', 'High'], ['Vasodilator']),
             ('Hypovolaemic', ['Low', 'Low', 'Low', 'Low', 'High'], ['Volume']),
-            ('Cardiogenic shock', ['Low', 'High', 'Low', 'High', 'High'], ['Inotrope, balloon pump,', 'vasodilator']),
+            ('Cardiogenic shock', ['Low', 'High', 'Low', 'High', 'High'], ['Inotrope, balloon', 'pump, vasodilator']),
             ('Vasoplegic', ['Low', 'Normal or low', 'Normal or high', 'Normal or low', 'Low'], ['Alpha agonist'])]
     cw, x0, y0, rh = 84, 160, 36, 46
     b = T(10, 26, 'Pattern', 'f-h', 'start')
@@ -24594,7 +24594,7 @@ def d11_htad_ladder():
     top = 44
     for v in range(40, 57, 2):
         b += line(X(v), top - 6, X(v), top + len(rows) * 30, 'f-grid') + T(X(v), top - 10, f'{v}', 'f-s')
-    b += T(x1 + 24, top - 10, 'mm', 'f-s')
+    b += T(x1 + 30, top - 10, 'mm', 'f-s', 'end')
     for i, (n, v, c, hv, hc) in enumerate(rows):
         y = top + 14 + i * 30
         b += T(x0 - 10, y + 5, n, 'f-h' if i == 0 else '', 'end')
@@ -54870,7 +54870,7 @@ def d65_decort_plane():
     b += T(240, 398, 'abdomen', 'f-s')
     # apex vessels
     b += _d65_d65_p('M110 58 C170 44 230 46 290 64', 'f-vessel', 'stroke-width:9')
-    b += T(104, 56, 'subclavian vessels', 'f-s', 'end')
+    b += T(106, 56, 'subclavian vessels', 'f-s', 'end')
     # danger numbers
     b += _d65_d65_num(150, 60, 1, 'warn') + _d65_d65_num(132, 196, 2, 'warn') + _d65_d65_num(132, 300, 3, 'warn')
     b += _d65_d65_num(286, 372, 4, 'warn') + _d65_d65_num(272, 230, 5, 'ok')
