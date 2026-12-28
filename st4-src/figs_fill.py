@@ -36909,8 +36909,8 @@ def d45_lvad_profile_class():
     b += _d45_cell(313, y, 94, 44, 'b1', ['may benefit'], 'IIb, B')
     b += _d45_cell(414, y, 296, 44, 'b0', ['Profiles 5 to 7: insufficient evidence', 'for routine implant (ROADMAP)'])
     y += 52
-    b += _d45_small(12, y + 10, ['Profile 1: stabilise with temporary support first. Descriptions of profiles 3 to 7 are from the FRCS Atlas draft',
-                             '(not checked). Indication: NYHA IIIB to IV refractory, inotrope-dependent or on temporary MCS (I, A).'])
+    b += _d45_small(12, y + 10, ['Profile 1: stabilise with temporary support first. Profile descriptions: ESC 2026 heart failure guideline.',
+                             'Indication: NYHA IIIB to IV refractory, inotrope-dependent or on temporary MCS (I, A).'])
     y += 36
     b += T(12, y + 10, '"I NEED HELP": referral triggers', 'f-h', 'start')
     y += 20
