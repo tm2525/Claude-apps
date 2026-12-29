@@ -1,0 +1,2718 @@
+{
+ "old_order": [
+  "9c3a09038a",
+  "7a8f1e3aab",
+  "1b05ba2e30",
+  "1e7e016d32",
+  "1522fc0cd5",
+  "ff03dc3369",
+  "264ea92c82",
+  "26a71fb591",
+  "0fc52e4b92",
+  "eb6b7f7138",
+  "6b8f874fe1",
+  "b31da969b0",
+  "01480d092a",
+  "2153e7d5da",
+  "674ddb6449",
+  "7159733b46",
+  "0d88f9877f",
+  "c239292012",
+  "8a284d5890",
+  "dba8028f5c",
+  "4202f6b452",
+  "8756626b67",
+  "dc24d5df31",
+  "d43e4a640a",
+  "c852a78fa6",
+  "86cb19e99c",
+  "ebbd3daba6",
+  "39a77f2b08",
+  "f40b4d1a01",
+  "a47dcbc364",
+  "1c180b67a8",
+  "fb127ebd95",
+  "1f79ee0856",
+  "f28cdd9722",
+  "bd87d6d4cf",
+  "32bd0c2e08",
+  "4abdcf591e",
+  "0fde569fe1",
+  "fea2e3fcb8",
+  "94af18acbe",
+  "a254143bb2",
+  "ae45d17cd6",
+  "fa679f8b94",
+  "a421fe81ff",
+  "92f75a53ef",
+  "7e60461026",
+  "b195d7eec6",
+  "8e319280d4",
+  "cbde8c6ff1",
+  "f724fb14e7",
+  "7947ed942a",
+  "53a20e88d1",
+  "9828b97a22",
+  "5176b348cf",
+  "c2ef2f3751",
+  "46147f9869",
+  "886168aaa0",
+  "85df81a826",
+  "2d0da912d7",
+  "92cf1897f8",
+  "323261c580",
+  "3afd8de0b8",
+  "8f3003294c",
+  "852c6ee4e8",
+  "ac79863f1c",
+  "5825c963fc",
+  "226e10319b",
+  "326e8275c8",
+  "40acdbd8d4",
+  "fb632d924e",
+  "e558e4572b",
+  "17b366a43b",
+  "ba3315ae31",
+  "cfb1341906",
+  "0794e1c249",
+  "93522a2d81",
+  "23590975b9",
+  "4416e71ddb",
+  "234d33e011",
+  "bf2b2ffffc",
+  "a98f2c9a32",
+  "d087691765",
+  "4810081b9d",
+  "09e6be7065",
+  "a2d2a7273b",
+  "6550d1052a",
+  "bd4dfef0f0",
+  "458648c615",
+  "afea681492",
+  "9c129bdb91",
+  "9b669e8c01",
+  "95e0a8817f",
+  "994e9b8c70",
+  "8227620006",
+  "44eb894d7c",
+  "e31fe93874",
+  "9df9e34497",
+  "81f06055bb",
+  "f2aa2f9acb",
+  "706aaf7b60",
+  "457a4b7f1d",
+  "7b8a5d253d"
+ ],
+ "cards": [
+  {
+   "id": "9c3a09038a",
+   "page": "ecgbasic",
+   "sec": "Rate",
+   "q": "Formula for rate from large squares between R waves?",
+   "a": "300 ÷ large squares (1500 ÷ small squares). Irregular rhythm: QRS in a 10 s strip × 6.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "7a8f1e3aab",
+   "page": "ecgbasic",
+   "sec": "Intervals",
+   "q": "Upper limit of normal QTc, by sex, and the LQTS diagnostic cut-off?",
+   "a": "450 ms men, 460 ms women. QTc ≥480 on repeated ECGs (or ≥460 with unexplained syncope) = LQTS; >500 ms = high torsades risk.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "1b05ba2e30",
+   "page": "ecgbasic",
+   "sec": "Intervals",
+   "q": "Bazett formula and its weakness?",
+   "a": "QTc = QT / √RR. Over-corrects >100 bpm, under-corrects <60 bpm; use Fridericia (QT / ∛RR) or Framingham at the extremes. In wide QRS use JT or subtract the QRS excess.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "1e7e016d32",
+   "page": "ecgbasic",
+   "sec": "Intervals",
+   "q": "Where is ST deviation measured and against what baseline?",
+   "a": "At the J point, relative to the PQ junction (QRS onset). Use the TP segment only when the PR segment is unusable.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "1522fc0cd5",
+   "page": "ecgbasic",
+   "sec": "Axis",
+   "q": "Lead I positive, aVF negative. What next?",
+   "a": "Check lead II: if positive, axis 0 to −30 (normal); if negative, left axis deviation (−30 to −90).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "ff03dc3369",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "ST elevation thresholds in V2–V3?",
+   "a": "≥2 mm men ≥40 · ≥2.5 mm men <40 · ≥1.5 mm women. All other leads ≥1 mm, in two contiguous leads, in the absence of LVH or LBBB.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "264ea92c82",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "Inferior STEMI with hypotension — what do you do to the ECG?",
+   "a": "Right-sided leads (ESC 2023 Class I): STE ≥0.5 mm in V4R (≥1 mm men <30) = RV infarction. Avoid nitrates; give volume. Also record V7–V9.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "id": "26a71fb591",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "Horizontal ST depression V1–V3 with tall R and upright T?",
+   "a": "Posterior MI until proven otherwise. Record V7–V9 (STE ≥0.5 mm diagnostic; ≥1 mm men <40).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     6
+    ]
+   ]
+  },
+  {
+   "id": "0fc52e4b92",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "Wellens syndrome: pattern and significance?",
+   "a": "Biphasic (A) or deeply inverted (B) T waves V2–V3 in a pain-free patient with preserved R waves and STE <1 mm. Critical proximal LAD stenosis; no exercise testing, urgent angiography.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "eb6b7f7138",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "de Winter T waves?",
+   "a": "Upsloping STD >1 mm at J point V1–V6 with tall symmetric T, slight STE aVR, no precordial STE. Proximal LAD occlusion equivalent.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "6b8f874fe1",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "Sgarbossa criteria, points, and the Smith modification?",
+   "a": "Concordant STE ≥1 mm = 5; concordant STD ≥1 mm V1–V3 = 3; discordant STE ≥5 mm = 2. ≥3 points (very specific, insensitive). Smith: any lead with discordant STE/S ≤ −0.25 replaces the 5 mm rule.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "b31da969b0",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "Chest pain with LBBB that may be old — STEMI pathway or not?",
+   "a": "ESC 2023: LBBB, RBBB or paced rhythm with high suspicion of ongoing ischaemia → primary PCI strategy regardless of whether the block is new. New LBBB alone is not a STEMI equivalent.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "01480d092a",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "Pathological Q wave definition (Fifth Universal Definition, 2026)?",
+   "a": "≥40 ms and/or ≥25% of the R wave depth, in two contiguous leads. The 2018 version used ≥20 ms or QS in V2–V3 and ≥30 ms with ≥1 mm depth elsewhere.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "2153e7d5da",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "ST depression in ≥6 leads with ST elevation in aVR?",
+   "a": "Multivessel or left main ischaemia, especially with haemodynamic compromise (ESC 2023 very-high-risk, immediate invasive). Subendocardial pattern; also demand ischaemia (tachyarrhythmia, anaemia, bleeding, post-ROSC).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     7
+    ]
+   ]
+  },
+  {
+   "id": "674ddb6449",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Regular narrow-complex tachycardia at exactly ~150 bpm?",
+   "a": "Atrial flutter with 2:1 block until proven otherwise. Vagal manoeuvre or adenosine reveals flutter waves.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "7159733b46",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Three findings that essentially confirm VT in a broad-complex tachycardia?",
+   "a": "AV dissociation, capture beats, fusion beats. Also: extreme axis, concordance, absence of RS in all precordial leads.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "0d88f9877f",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Vereckei aVR algorithm steps?",
+   "a": "1. Initial R wave in aVR → VT. 2. Initial r or q >40 ms → VT. 3. Notch on the descending limb of a negative QRS → VT. 4. vi/vt <1 → VT.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "c239292012",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Mobitz I vs Mobitz II — ECG and management difference?",
+   "a": "Mobitz I: progressive PR lengthening then dropped beat, grouped beating, nodal, usually benign. Mobitz II: fixed PR with sudden dropped beats, infranodal, often broad QRS, needs pacing.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "8a284d5890",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Complete heart block: how do you tell escape level?",
+   "a": "Narrow QRS escape 40–60 bpm = junctional (more stable). Broad QRS escape 20–40 bpm = ventricular (unstable; pace).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "dba8028f5c",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Irregularly irregular broad-complex tachycardia at 250–300 bpm with varying QRS width?",
+   "a": "Pre-excited AF (WPW). DC cardioversion if unstable; ibutilide/procainamide. Avoid adenosine, verapamil, diltiazem, digoxin, β-blockers and amiodarone (ESC 2019 Class III).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "4202f6b452",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "Bradycardia with adverse features — ResUK 2025 drug sequence?",
+   "a": "Atropine 500 mcg IV, repeat to 3 mg; then isoprenaline 5 mcg/min or adrenaline 2–10 mcg/min, or transcutaneous pacing. Asystole risk: recent asystole, Mobitz II, CHB with broad QRS, pause >3 s.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "8756626b67",
+   "page": "rhythm",
+   "sec": "Rhythm",
+   "q": "A pause on telemetry — what must you look for before calling sinus arrest or AV block?",
+   "a": "A non-conducted (blocked) premature P wave hidden in the preceding T wave. Blocked PACs are the commonest cause of a misread pause.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "dc24d5df31",
+   "page": "rhythm",
+   "sec": "Monitor",
+   "q": "Why not diagnose ischaemia from a monitor trace?",
+   "a": "Monitor filters (0.5–40 Hz) distort the ST segment and low-frequency components; get a 12-lead in diagnostic mode (0.05–150 Hz).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "d43e4a640a",
+   "page": "rhythm",
+   "sec": "Monitor",
+   "q": "Pacing spike with no following QRS on telemetry?",
+   "a": "Failure to capture: check wire connections, output (mA) against threshold, battery, and lead position; consider rising threshold from oedema, displacement, hyperkalaemia or acidosis.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "c852a78fa6",
+   "page": "rhythm",
+   "sec": "Monitor",
+   "q": "Monitor alarms “VT” but the patient is fine — what do you look for?",
+   "a": "Narrow QRS complexes marching through the noise at the expected RR, artefact confined to limb leads, unchanged pleth/arterial trace. Tremor, scratching and toothbrushing mimic VT.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "86cb19e99c",
+   "page": "rhythm",
+   "sec": "Conduction",
+   "q": "RBBB criteria?",
+   "a": "QRS ≥120 ms, rSR′ (M) in V1–V2, broad slurred S in I, aVL, V5–V6, R-peak time V1 >50 ms, secondary TWI V1–V3.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "ebbd3daba6",
+   "page": "rhythm",
+   "sec": "Conduction",
+   "q": "LBBB criteria?",
+   "a": "QRS ≥120 ms, broad notched or monophasic R in I, aVL, V5–V6, QS or rS in V1, absent q in I/V5/V6 (narrow q in aVL allowed), R-peak time V5–V6 >60 ms, discordant ST/T.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "39a77f2b08",
+   "page": "rhythm",
+   "sec": "Conduction",
+   "q": "Left anterior fascicular block?",
+   "a": "Axis −45 to −90, qR in aVL with R-peak time ≥45 ms, rS in II/III/aVF, QRS <120 ms, no other cause of LAD.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "f40b4d1a01",
+   "page": "rhythm",
+   "sec": "Conduction",
+   "q": "Why does AHA 2009 discourage \"trifascicular block\"?",
+   "a": "The term implies His-Purkinje disease in all three fascicles, which a 1° AV block cannot prove (it may be nodal). Describe by components: RBBB + LAFB + 1° AV block.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "a47dcbc364",
+   "page": "ecgbasic",
+   "sec": "Hypertrophy",
+   "q": "Sokolow–Lyon and Cornell LVH criteria?",
+   "a": "Sokolow–Lyon: S V1 + R V5/V6 >35 mm. Cornell: R aVL + S V3 >28 mm men, >20 mm women. R aVL >11 mm alone also counts. Invalid in BBB; unreliable under 40.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "1c180b67a8",
+   "page": "ecgbasic",
+   "sec": "Hypertrophy",
+   "q": "Differential for dominant R wave in V1?",
+   "a": "RVH, posterior MI, RBBB, WPW type A, HCM, dextrocardia, Duchenne, lead misplacement, normal in children.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "fb127ebd95",
+   "page": "ecgbasic",
+   "sec": "Hypertrophy",
+   "q": "P mitrale vs P pulmonale?",
+   "a": "P mitrale (LAE): P ≥120 ms, bifid in II, terminal negative V1 ≥1 mm × 40 ms. P pulmonale (RAE): P >2.5 mm tall in II.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "1f79ee0856",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "Hyperkalaemia progression and first drug?",
+   "a": "Peaked T → PR prolongation and P flattening → QRS widening → sine wave → VF/asystole. 10 ml 10% calcium chloride over 5 min first, then insulin-glucose and salbutamol.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "f28cdd9722",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "Hypokalaemia ECG?",
+   "a": "Flattened T, prominent U waves, ST depression, apparent QT (QU) prolongation, ectopy; risk of torsades.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "bd87d6d4cf",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "Hypocalcaemia vs hypercalcaemia on QT?",
+   "a": "Hypocalcaemia lengthens the ST segment (long QT); hypercalcaemia shortens it (short QT), Osborn-like J waves if severe.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "32bd0c2e08",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "Digoxin effect vs toxicity?",
+   "a": "Effect: sagging reverse-tick STD, short QT, flat T (therapeutic). Toxicity: arrhythmias — atrial tachycardia with block, bidirectional VT, regularised AF, slow AF.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "4abdcf591e",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "Osborn waves — temperature and other causes?",
+   "a": "Hypothermia, typically <30 °C (may appear from ~32; amplitude rises as temperature falls); also hypercalcaemia, Brugada/early repolarisation, SAH, ischaemia.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "0fde569fe1",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "TCA overdose ECG?",
+   "a": "Broad QRS (>100 ms seizures, >160 ms arrhythmias), terminal R in aVR >3 mm or R/S >0.7, right axis of terminal QRS, long QT, sinus tachycardia. Bicarbonate.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "fea2e3fcb8",
+   "page": "ecgother",
+   "sec": "Metabolic",
+   "q": "Torsades de pointes — immediate management?",
+   "a": "Magnesium 2 g IV, potassium to upper normal, stop QT-prolonging drugs; overdrive pacing or isoprenaline if pause/bradycardia-dependent; unsynchronised shock if pulseless.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "94af18acbe",
+   "page": "ecgother",
+   "sec": "Pericardium",
+   "q": "Pericarditis vs STEMI — three discriminators?",
+   "a": "Diffuse concave STE without territorial pattern; PR depression with reciprocal PR elevation in aVR; no reciprocal STD except aVR/V1. ST/T ratio V6 >0.25.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "a254143bb2",
+   "page": "ecgother",
+   "sec": "Pericardium",
+   "q": "What is the Spodick sign?",
+   "a": "A downsloping TP segment, best seen in lead II (≥1 mm in ≥2 leads), in acute pericarditis. PR elevation in aVR is the reciprocal of PR depression, not the Spodick sign.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "ae45d17cd6",
+   "page": "ecgother",
+   "sec": "Pericardium",
+   "q": "Early repolarisation hallmark?",
+   "a": "Concave STE with J-point notch or slur (\"fish hook\"), most in V2–V5, tall T, ST/T ratio V6 <0.25, stable over time.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "fa679f8b94",
+   "page": "ecgother",
+   "sec": "Other",
+   "q": "ECG signs of pulmonary embolism?",
+   "a": "Sinus tachycardia, RV strain TWI V1–V4 ± inferior, new RBBB, S1Q3T3, RAD, P pulmonale, AF. Anterior + inferior TWI together favours PE.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "a421fe81ff",
+   "page": "ecgother",
+   "sec": "Other",
+   "q": "Brugada type 1 pattern?",
+   "a": "Coved STE ≥2 mm with negative T in at least one of V1–V2 placed in the 2nd–4th intercostal space. Spontaneous type 1 is diagnostic; type 2 (saddleback) needs provocation.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "92f75a53ef",
+   "page": "ecgother",
+   "sec": "Other",
+   "q": "Short QT syndrome cut-offs?",
+   "a": "QTc ≤340 ms diagnostic alone; ≤360 ms with a pathogenic variant, family history of SQTS or SCD <40, or survived VT/VF without structural disease.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "7e60461026",
+   "page": "ecgother",
+   "sec": "Other",
+   "q": "WPW features and pathway side?",
+   "a": "PR <120 ms, delta wave, QRS >110 ms, secondary ST/T change. Positive delta with R/S >1 in V1 (type A) = left-sided pathway; negative in V1–V2 (type B) = right-sided.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "b195d7eec6",
+   "page": "ecgother",
+   "sec": "Other",
+   "q": "Limb lead reversal (LA–RA) signature?",
+   "a": "Inverted P and QRS in lead I, aVR and aVL swap appearance, normal precordial R progression (unlike dextrocardia).",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "8e319280d4",
+   "page": "ecgother",
+   "sec": "Other",
+   "q": "Low voltage with tachycardia and electrical alternans after cardiac surgery?",
+   "a": "Tamponade until excluded — urgent echo. Low voltage: limb <5 mm, precordial <10 mm. Surgical emphysema also attenuates voltage.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "ECG",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "cbde8c6ff1",
+   "page": "postop",
+   "sec": "Post-op",
+   "q": "New high-grade AV block after AVR — how long before PPM decision?",
+   "a": "ESC 2021: observe at least 5 days on epicardial wires before permanent pacing; earlier if recovery is unlikely (CHB with slow or absent escape). Sinus node dysfunction: up to 6 weeks.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "f724fb14e7",
+   "page": "postop",
+   "sec": "Post-op",
+   "q": "Commonest arrhythmia after cardiac surgery, timing, and the potassium target?",
+   "a": "Post-operative AF, peak day 2–3, 20–40% after CABG, up to ~50% after valve surgery. TIGHT K (2024): supplement only when K⁺ ≤3.6 is non-inferior to maintaining ≥4.5; correct Mg²⁺; β-blocker Class I.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "7947ed942a",
+   "page": "postop",
+   "sec": "Post-op",
+   "q": "What replaced Type 5 (CABG-related) MI in 2026?",
+   "a": "Procedure-related MI. Coronary complication within 30 days of any cardiac procedure, with acute myocardial injury and at least one of: ischaemic symptoms, new ischaemic ECG change, new pathological Q waves, or unexplained sudden deterioration under sedation. Confirm with angiography (such as graft failure) or imaging showing new wall motion abnormality or lost viable myocardium in that territory; both are needed if it happened during the procedure or the operation was for acute MI. Troponin alone is not enough: nearly every surgical patient passes 10× URL. A rise still climbing at 24 h to >35× URL makes it likely, but that figure is not a validated cut-off.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "53a20e88d1",
+   "page": "mi",
+   "sec": "STEMI",
+   "q": "The three clinical types of MI in the Fifth Universal Definition (2026)?",
+   "a": "Primary (acute coronary pathology: atherothrombosis, dissection, embolism, spasm), secondary (supply-demand imbalance) and procedure-related (within 30 days of a cardiac procedure). They replace Types 1 to 5.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "9828b97a22",
+   "page": "postop",
+   "sec": "Post-op",
+   "q": "Post-op atrial flutter on wires — non-drug option?",
+   "a": "Overdrive atrial pacing: pace 10–20 bpm above the flutter rate for 10–30 s, then stop abruptly; confirm atrial capture first. Not for AF.",
+   "src": "Lead II and Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "ecg",
+   "fig": null
+  },
+  {
+   "id": "5176b348cf",
+   "page": "views",
+   "sec": "Views",
+   "q": "Which projection is the “spider” and what is it for?",
+   "a": "LAO ~45° caudal ~30°. Left main, the LAD/circumflex bifurcation and the proximal segments of both; it foreshortens the mid/distal LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "c2ef2f3751",
+   "page": "views",
+   "sec": "Views",
+   "q": "Best views for the mid and distal LAD and diagonal origins?",
+   "a": "RAO 30 cranial 25–30 and LAO 45 cranial 25; AP cranial as a third. Cranial angulation separates the diagonals from the LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "46147f9869",
+   "page": "views",
+   "sec": "Views",
+   "q": "Best view for proximal and mid RCA? For PDA and PL?",
+   "a": "LAO 30–45 for proximal/mid RCA; RAO 30 lays out the mid RCA, PDA and PL along their length; LAO cranial opens the crux.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     6,
+     7,
+     8
+    ]
+   ]
+  },
+  {
+   "id": "886168aaa0",
+   "page": "views",
+   "sec": "Views",
+   "q": "How do you tell LAO from RAO on a still frame?",
+   "a": "Spine on the right of the image = LAO; spine on the left = RAO. More diaphragm in frame = cranial angulation.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "85df81a826",
+   "page": "views",
+   "sec": "Views",
+   "q": "Best view for a LIMA–LAD anastomosis?",
+   "a": "Lateral (90°) and AP cranial; LAO cranial for the LIMA body. Engage from the left subclavian.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": null
+  },
+  {
+   "id": "2d0da912d7",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "Define coronary dominance and give the proportions.",
+   "a": "The artery supplying the PDA and at least one posterolateral branch. Right ~85%, left ~8%, co-dominant ~7%.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": [
+    "dom",
+    null
+   ]
+  },
+  {
+   "id": "92cf1897f8",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "SYNTAX segment numbers for left main, proximal LAD, mid LAD, proximal Cx, PDA?",
+   "a": "LM 5, proximal LAD 6, mid LAD 7, proximal Cx 11, PDA 4. RCA 1–3, D1 9, D2 10, ramus 12, OM1 12a, OM2 12b, distal Cx 13, PL-left 14, PDA from a dominant Cx 15, PL-right 16.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": null
+  },
+  {
+   "id": "323261c580",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "Which coronary anomaly is malignant and why?",
+   "a": "RCA (or LM) arising from the opposite sinus with an interarterial course between aorta and pulmonary artery — compression/slit-like ostium causes ischaemia and sudden death, especially on exertion.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": [
+    "anom",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "3afd8de0b8",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "Anomalous circumflex from the right sinus — surgical relevance?",
+   "a": "It runs retro-aortic in the AV groove; benign, but vulnerable during aortic root/AVR surgery and mitral annuloplasty. Document before valve surgery.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": [
+    "anom",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "8f3003294c",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Thresholds for a significant stenosis by eye and by physiology?",
+   "a": "By eye: 70% or more, or 50% or more in the left main.\nIntermediate lesions need a test: 40 to 90% outside the left main, 40 to 70% in it.\n- **FFR** 0.80 or less\n- **iFR** 0.89 or less\n- **QFR** 0.80 or less\n- **Left main IVUS** lumen area below 6 mm²",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "classification",
+   "anchor": "stenosis",
+   "fig": null
+  },
+  {
+   "id": "852c6ee4e8",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "TIMI flow grades?",
+   "a": "0 no antegrade flow; 1 penetration without distal perfusion; 2 complete but slow filling (>3 beats); 3 normal flow.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "flow",
+   "fig": [
+    "timi",
+    null
+   ]
+  },
+  {
+   "id": "ac79863f1c",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Rentrop collateral grades?",
+   "a": "0 none; 1 filling of side branches only; 2 partial filling of the epicardial recipient artery; 3 complete epicardial filling.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "flow",
+   "fig": [
+    "ren",
+    null
+   ]
+  },
+  {
+   "id": "5825c963fc",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Medina 1,0,1 means?",
+   "a": "Proximal main vessel ≥50% stenosed, distal main vessel <50%, side branch ≥50% — a bifurcation lesion sparing the distal main.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "226e10319b",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "J-CTO score components?",
+   "a": "Blunt stump, calcification, bending >45°, length >20 mm, previous failed attempt — one point each; ≥3 very difficult.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "postcabg",
+   "fig": [
+    "jcto",
+    null
+   ]
+  },
+  {
+   "id": "326e8275c8",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "SYNTAX tertiles and the multipliers for stenosis vs occlusion?",
+   "a": "≤22 low, 23–32 intermediate, ≥33 high. Segment weight ×2 for 50–99% stenosis, ×5 for total occlusion, plus adverse-lesion points.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "stenosis",
+   "fig": null
+  },
+  {
+   "id": "40acdbd8d4",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "What makes a lesion ACC/AHA type C?",
+   "a": ">20 mm long, excessive tortuosity, >90° angulation, occlusion >3 months or bridging collaterals, inability to protect a major side branch, degenerated vein graft.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "stenosis",
+   "fig": [
+    "shape",
+    null
+   ]
+  },
+  {
+   "id": "fb632d924e",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Minimum vessel calibre to graft, and typical distal targets?",
+   "a": "≥1.5 mm with a disease-free landing zone and run-off. Distal LAD 1.5–2 mm, OMs 1.5–2.5 mm, PDA 1.5–2 mm.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "stenosis",
+   "fig": null
+  },
+  {
+   "id": "e558e4572b",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "Three-vessel disease in a diabetic: guideline position?",
+   "a": "CABG over PCI, Class I (ESC 2024; FREEDOM trial). PCI is IIa, and only at very high surgical risk.",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "summary",
+   "fig": null
+  },
+  {
+   "id": "17b366a43b",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "Left main with SYNTAX ≥33?",
+   "a": "CABG Class I. ESC 2024 supports PCI as an alternative up to 32: Class I at ≤22 and IIa at 23–32, if it can be as complete. The 2018 guideline gave PCI Class III at ≥33.",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "summary",
+   "fig": null
+  },
+  {
+   "id": "ba3315ae31",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "Multivessel disease with LVEF ≤35%?",
+   "a": "CABG preferred over PCI (STICH/STICHES: survival benefit at 10 years); assess viability, ischaemic MR and the need for a surgical ventricular approach.",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "summary",
+   "fig": null
+  },
+  {
+   "id": "cfb1341906",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "Conduit strategy recommended by ESC/EACTS 2018?",
+   "a": "LIMA to LAD (I); a second arterial graft — radial for targets with >70% stenosis, or RIMA — IIa; bilateral IMA with attention to sternal-wound risk (diabetes, obesity, COPD).",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "summary",
+   "fig": null
+  },
+  {
+   "id": "0794e1c249",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "Coronary disease found at pre-valve work-up: when to graft?",
+   "a": "CABG at the time of valve surgery is recommended for stenosis of 70% or more, and should be considered for 50 to 70%.",
+   "src": "ESC/EACTS valve guideline 2025",
+   "tag": "decision",
+   "anchor": "summary",
+   "fig": null
+  },
+  {
+   "id": "93522a2d81",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "What is the LIMA string sign?",
+   "a": "A diffusely narrow, thread-like LIMA caused by competitive flow when the native LAD stenosis is not flow-limiting. It is not a graft failure; it reflects the target, not the conduit.",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "postcabg",
+   "fig": [
+    "comp",
+    null
+   ]
+  },
+  {
+   "id": "23590975b9",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "SVG attrition rates?",
+   "a": "10–25% fail within the first year (thrombosis, anastomotic hyperplasia), then ~2–5% per year from atherosclerosis; about half are occluded at 10 years.",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "summary",
+   "fig": null
+  },
+  {
+   "id": "4416e71ddb",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "A proximal RCA looks 90% stenosed with pressure damping on engagement. Next step?",
+   "a": "Suspect catheter-induced spasm or ostial engagement artefact: withdraw slightly, give intracoronary GTN, re-inject non-selectively in the sinus, and look in a second view.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pressure",
+   "fig": [
+    "pit",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "234d33e011",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "Mid LAD narrows in systole and is normal in diastole?",
+   "a": "Myocardial bridge. Compare diastolic frames; usually benign, avoid stenting; rarely unroofing or grafting if symptomatic ischaemia.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pitfalls",
+   "fig": [
+    "pit",
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "bf2b2ffffc",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "Why can a single projection miss a significant stenosis?",
+   "a": "Eccentric plaque and foreshortening: a slit-like lumen looks normal face-on. Every lesion needs two orthogonal views.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pitfalls",
+   "fig": [
+    "ecc",
+    null
+   ]
+  },
+  {
+   "id": "a98f2c9a32",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "Contrast persists outside the lumen after injection — meaning?",
+   "a": "Dissection (linear contrast staining, flap) or perforation (extraluminal contrast, pericardial blush). Emergency: balloon tamponade/covered stent, reverse anticoagulation, echo, surgical standby.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "culprit",
+   "fig": [
+    "feat",
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "id": "d087691765",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "What does TIMI 2 flow with no stenosis suggest?",
+   "a": "Microvascular dysfunction, distal embolisation or spasm; quantify with TIMI frame count and myocardial blush grade.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pitfalls",
+   "fig": null
+  },
+  {
+   "id": "4810081b9d",
+   "page": "views",
+   "sec": "Views",
+   "q": "What is the \"box of four\" for the left coronary?",
+   "a": "RAO cranial and LAO cranial for the LAD; RAO caudal and LAO caudal (spider) for the circumflex. Expect all four unless a tight left main cut the study short.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": [
+    "box4",
+    null
+   ]
+  },
+  {
+   "id": "09e6be7065",
+   "page": "views",
+   "sec": "Views",
+   "q": "Which two views are usually enough in a critical left main?",
+   "a": "LAO cranial and RAO caudal. Fewer injections means less risk. Omit the LV gram if it adds danger and use echo instead.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "views",
+   "fig": null
+  },
+  {
+   "id": "a2d2a7273b",
+   "page": "views",
+   "sec": "Views",
+   "q": "Which views show a vein graft to the RCA? To a marginal?",
+   "a": "RCA: LAO cranial, RAO and AP cranial. Marginal: LAO caudal and RAO caudal.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "postcabg",
+   "fig": [
+    "gview",
+    null
+   ]
+  },
+  {
+   "id": "6550d1052a",
+   "page": "views",
+   "sec": "Views",
+   "q": "Which walls do you see on an RAO LV gram, and on an LAO?",
+   "a": "RAO: anterior, apex, inferior. LAO with cranial tilt: septum and lateral wall, and the best view of a VSD.",
+   "src": "Angiogram Reading System",
+   "tag": "technique",
+   "anchor": "lvgram",
+   "fig": [
+    "lvg",
+    null
+   ]
+  },
+  {
+   "id": "bd4dfef0f0",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "Left main from the right sinus: what does an anterior dot in RAO mean?",
+   "a": "An interarterial course, between the aorta and pulmonary artery. It is the dangerous one: exertional angina, syncope, sudden death.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "458648c615",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "What does a posterior dot in RAO mean?",
+   "a": "A retroaortic vessel: a circumflex, or rarely the left main, from the right sinus. Usually benign, but at risk in aortic and mitral valve surgery.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "afea681492",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "An \"eye\" in RAO: how do you tell the septal from the anterior course?",
+   "a": "Septal: left main forms the lower edge and gives off septal branches. Anterior: left main forms the upper edge and crosses the RV outflow. Both have a short LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "9c129bdb91",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "Coronary artery from the wrong sinus: when is surgery recommended?",
+   "a": "With symptoms or proven ischaemia. In an asymptomatic adult it is reasonable for a left coronary with high-risk anatomy; otherwise observation or surgery may be reasonable (ACC/AHA 2025).",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "anatomy",
+   "fig": null
+  },
+  {
+   "id": "9b669e8c01",
+   "page": "anatomy",
+   "sec": "Anatomy",
+   "q": "What is the usual order of vein graft origins on the aorta?",
+   "a": "RCA graft lowest and at the front, LAD and diagonal higher and more to the left, marginals highest and farthest left.",
+   "src": "Angiogram Reading System",
+   "tag": "anatomy",
+   "anchor": "postcabg",
+   "fig": [
+    "gview",
+    null
+   ]
+  },
+  {
+   "id": "95e0a8817f",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "FFR: how is it measured and what is the cut-off?",
+   "a": "Mean pressure beyond the lesion divided by mean aortic pressure at maximal hyperaemia. Significant at 0.80 or less.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "significance",
+   "fig": [
+    "ffr",
+    null
+   ]
+  },
+  {
+   "id": "994e9b8c70",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "A left main looks 50%. IVUS minimum lumen area is 7.5 mm². What does it mean?",
+   "a": "It is above 6 mm², so revascularisation of the left main can be safely deferred. Match it with symptoms and physiology.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "stenosis",
+   "fig": null
+  },
+  {
+   "id": "8227620006",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Normal TIMI frame counts for the LAD, circumflex and RCA?",
+   "a": "At 30 frames/s: LAD 36 (21 after dividing by 1.7), circumflex 22, RCA 20. Halve them at 15 frames/s.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "stenosis",
+   "fig": null
+  },
+  {
+   "id": "44eb894d7c",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Angiographic mitral regurgitation 3+ and 4+?",
+   "a": "3+: left atrium as dark as the ventricle. 4+: darker than the ventricle, with dye in the pulmonary veins.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "lvgram",
+   "fig": [
+    "mrg",
+    null
+   ]
+  },
+  {
+   "id": "e31fe93874",
+   "page": "grading",
+   "sec": "Grading",
+   "q": "Angiographic aortic regurgitation 1+ to 4+?",
+   "a": "1+ thin jet that clears each beat; 2+ faint filling of the whole LV; 3+ LV as dark as the aorta; 4+ LV darker than the aorta.",
+   "src": "Angiogram Reading System",
+   "tag": "classification",
+   "anchor": "lvgram",
+   "fig": [
+    "arg",
+    null
+   ]
+  },
+  {
+   "id": "9df9e34497",
+   "page": "decision",
+   "sec": "Decision",
+   "q": "Does FFR guidance improve graft patency after CABG?",
+   "a": "Not proven. In GRAFFITI it led to fewer anastomoses with the same one-year patency. Grafts to vessels that are not flow-limiting are still at risk from competitive flow.",
+   "src": "Angiogram Reading System",
+   "tag": "decision",
+   "anchor": "significance",
+   "fig": [
+    "comp",
+    null
+   ]
+  },
+  {
+   "id": "81f06055bb",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "Pressure ventricularises on engaging the left main. What does it suggest?",
+   "a": "An ostial left main stenosis, or a catheter wedged deep in the LAD. Withdraw at once, take a brief look and avoid repeated engagement.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pressure",
+   "fig": [
+    "press",
+    null
+   ]
+  },
+  {
+   "id": "f2aa2f9acb",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "Long left main with a tiny circumflex: what must you exclude?",
+   "a": "A circumflex arising from the right sinus or proximal RCA, rather than an occluded one.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pitfalls",
+   "fig": [
+    "miss",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "706aaf7b60",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "No circumflex is seen, but the left main is short. What else could explain it?",
+   "a": "The catheter may be sitting in the LAD. Pull back, or flush the sinus, before calling an occlusion.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pitfalls",
+   "fig": [
+    "miss",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "457a4b7f1d",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "Why does hypotension matter so much in a tight left main?",
+   "a": "Perfusion is roughly aortic diastolic pressure minus the gradient minus LVEDP. With 80, 40 and 10 it is 30 mmHg; at a diastolic of 60 it is only 10.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pressure",
+   "fig": [
+    "lmperf",
+    null
+   ]
+  },
+  {
+   "id": "7b8a5d253d",
+   "page": "pitfalls",
+   "sec": "Pitfalls",
+   "q": "What gives false mitral regurgitation on an LV gram?",
+   "a": "Ectopic beats during the injection, or a catheter caught in the mitral apparatus.",
+   "src": "Angiogram Reading System",
+   "tag": "pitfall",
+   "anchor": "pitfalls",
+   "fig": null
+  },
+  {
+   "id": "c2afb9ff4a",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "Which arterial access does ESC 2024 prefer for coronary angiography?",
+   "a": "Radial (class I, level A).",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "8ec94aa74a",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "ESC 2024: how should an intermediate stenosis outside the left main be assessed before treating it?",
+   "a": "With FFR or iFR (class I, level A), or QFR (class I, level B). It counts 40 to 90% by eye as intermediate.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "guideline",
+   "anchor": "significance",
+   "fig": [
+    "ffr",
+    null
+   ]
+  },
+  {
+   "id": "7d3fd3134c",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "ESC 2024: what should be considered for an intermediate left main stenosis?",
+   "a": "FFR or iFR (IIa, level A), or IVUS (IIa, level B), before revascularisation. Intermediate here is 40 to 70% by eye.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "guideline",
+   "anchor": "significance",
+   "fig": null
+  },
+  {
+   "id": "5cd6f5cbdc",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "Should every coronary be pressure-wired as a routine?",
+   "a": "No. ESC 2024 advises against systematic wiring of all vessels (class III). Test the intermediate lesions.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "guideline",
+   "anchor": "significance",
+   "fig": null
+  },
+  {
+   "id": "ef809b12de",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "When is IVUS or OCT recommended to guide PCI?",
+   "a": "For anatomically complex lesions: left main, true bifurcations and long lesions (ESC 2024, class I). The ACC/AHA 2025 guideline makes it class 1 for complex lesions in ACS.",
+   "src": "ESC chronic coronary syndromes guideline 2024; ACC/AHA acute coronary syndromes guideline 2025",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "d77aac349d",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "Angina, but no obstructive disease on the angiogram. What next?",
+   "a": "Invasive coronary function testing, if symptoms persist despite treatment (class I). It looks for spasm with acetylcholine and for small vessel disease with CFR and IMR.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "416159e8ff",
+   "page": "guide",
+   "sec": "Doing the angiogram",
+   "q": "eGFR below 30 and an angiogram is needed. What does ESC 2026 advise?",
+   "a": "Use low or iso-osmolar contrast with contrast-sparing technique (class I). IV hydration around the procedure may be considered (IIb). Do not withhold a needed angiogram because of the kidneys.",
+   "src": "ESC heart and kidney disease guideline 2026",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "1fbeadaab0",
+   "page": "guide",
+   "sec": "Acute coronary syndromes",
+   "q": "Multivessel disease in STEMI or NSTE-ACS: treat only the culprit?",
+   "a": "No. ACC/AHA 2025 recommends complete revascularisation in both (class 1). PCI or CABG depends on how complex the disease is and on comorbidity.",
+   "src": "ACC/AHA acute coronary syndromes guideline 2025",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "e536a6f5bb",
+   "page": "guide",
+   "sec": "Acute coronary syndromes",
+   "q": "NSTE-ACS at intermediate or high risk: when should angiography happen?",
+   "a": "During the same admission, with the intention to revascularise. Unstable patients go sooner.",
+   "src": "ACC/AHA acute coronary syndromes guideline 2025",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "332d5c153a",
+   "page": "guide",
+   "sec": "Before surgery",
+   "q": "When can CT replace an invasive angiogram before valve surgery?",
+   "a": "When the likelihood of obstructive coronary disease is low or moderate, 50% or less. A good-quality scan can rule it out.",
+   "src": "ESC/EACTS valve guideline 2025",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "29afd227e5",
+   "page": "guide",
+   "sec": "Before surgery",
+   "q": "Why be careful with FFR in severe aortic stenosis?",
+   "a": "The valve lesion changes coronary flow, so the usual cut-offs are not well established.",
+   "src": "ESC/EACTS valve guideline 2025",
+   "tag": "guideline",
+   "anchor": "significance",
+   "fig": null
+  },
+  {
+   "id": "ca06d64919",
+   "page": "guide",
+   "sec": "Before surgery",
+   "q": "Coronary disease before TAVI: when is PCI considered?",
+   "a": "PCI should be considered for 90% or tighter in a vessel of at least 2.5 mm. From 70% it may be considered, depending on symptoms.",
+   "src": "ESC/EACTS valve guideline 2025",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "c6d5b0e060",
+   "page": "guide",
+   "sec": "Before surgery",
+   "q": "Heart failure: when is invasive coronary angiography recommended?",
+   "a": "With angina and a high probability of obstructive disease, if the patient could have revascularisation (class I). In HFrEF with a high likelihood of disease it should be considered (IIa).",
+   "src": "ESC heart failure guideline 2026",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "a0cd375fa6",
+   "page": "guide",
+   "sec": "Before surgery",
+   "q": "Left main stenosis found before elective non-cardiac surgery. What does AHA/ACC 2026 say?",
+   "a": "Revascularising first and deferring the operation is reasonable if the left main stenosis is significant, 50% or more (class 2a). Routine revascularisation before non-cardiac surgery is not recommended without left main disease.",
+   "src": "AHA/ACC non-cardiac surgery guideline 2026",
+   "tag": "guideline",
+   "anchor": "updates",
+   "fig": null
+  },
+  {
+   "id": "ad8035d24c",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**RAO caudal**\nCircumflex, marginals, proximal LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "d2a15ca905",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**AP caudal**\nLeft main and its split.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "5a788c1cb1",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**LAO caudal, spider**\nLeft main bifurcation, ostial LAD and LCx.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ce83ee4a44",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**RAO cranial**\nMid and distal LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "3beee15d7b",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**AP cranial**\nLAD, diagonals against septals.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "id": "a51ed6c0f1",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**LAO cranial**\nMid LAD, diagonal origins.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "id": "7cd2b2498d",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**RCA, LAO**\nProximal and mid RCA: a letter C.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     6
+    ]
+   ]
+  },
+  {
+   "id": "388c27fd84",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**RCA, RAO**\nMid RCA, PDA along its length.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     7
+    ]
+   ]
+  },
+  {
+   "id": "d0eb9b1d74",
+   "page": "views",
+   "sec": "Name the view",
+   "q": "Which view is this?",
+   "a": "**RCA, LAO cranial**\nThe crux: PDA and posterolateral split.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "views",
+   "fig": [
+    "views",
+    [
+     8
+    ]
+   ]
+  },
+  {
+   "id": "9524b9f353",
+   "page": "anatomy",
+   "sec": "Dominance",
+   "q": "Which dominance pattern is this? RCA in red, circumflex in amber.",
+   "a": "**Right dominant, about 85%**\nThe RCA (red) gives the PDA and posterolateral branches.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "dom",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "a719bd1ceb",
+   "page": "anatomy",
+   "sec": "Dominance",
+   "q": "Which dominance pattern is this? RCA in red, circumflex in amber.",
+   "a": "**Left dominant, about 8%**\nThe circumflex (amber) gives both. Left main disease then threatens the whole left ventricle.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "dom",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "3b1bb13678",
+   "page": "anatomy",
+   "sec": "Dominance",
+   "q": "Which dominance pattern is this? RCA in red, circumflex in amber.",
+   "a": "**Co-dominant, about 7%**\nRCA gives the PDA, circumflex gives the posterolaterals.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "dom",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "4e1dbad35c",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "Seen from below. What is abnormal?",
+   "a": "**RCA between the great vessels**\nInterarterial course from the left sinus. Carries a risk of sudden death.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "anom",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "9347ef1203",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "Seen from below. What is abnormal?",
+   "a": "**Circumflex behind the aorta**\nUsually harmless, but it lies next to an aortic or mitral suture line.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "anom",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acfebf46c5",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "Seen from below. What is abnormal?",
+   "a": "**LAD in front of the PA**\nCrosses the RV outflow. Know it before any incision there.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "anom",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "717a858427",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "RAO view, left main from the right sinus (left main black, LAD teal, circumflex amber). Which course, and is it dangerous?",
+   "a": "**Eye, left main below: through the septum**\nSeptal branches come off the left main itself. The LAD is short. Usually benign.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "03d155bd23",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "RAO view, left main from the right sinus (left main black, LAD teal, circumflex amber). Which course, and is it dangerous?",
+   "a": "**Eye, left main above: in front of the RV**\nCrosses the RV outflow and pulmonary artery. The LAD is short. Usually benign, but it lies under the sternum.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "f9042fb976",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "RAO view, left main from the right sinus (left main black, LAD teal, circumflex amber). Which course, and is it dangerous?",
+   "a": "**Dot behind the aorta: retroaortic**\nSame sign as a circumflex from the right sinus. Usually benign. The LAD is of normal length.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "86ff01ef4a",
+   "page": "anatomy",
+   "sec": "Abnormal origins",
+   "q": "RAO view, left main from the right sinus (left main black, LAD teal, circumflex amber). Which course, and is it dangerous?",
+   "a": "**Dot in front of the aorta: between the great vessels**\nThe dangerous one: exertional angina, syncope and sudden death. The LAD is of normal length.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "anatomy",
+   "fig": [
+    "eye",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "307cfca39b",
+   "page": "grading",
+   "sec": "Stenosis",
+   "q": "Estimate the diameter stenosis.",
+   "a": "**50%**\nSignificant in the left main. Elsewhere, test with FFR or iFR.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "stenosis",
+   "fig": [
+    "sten",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "b265c1da34",
+   "page": "grading",
+   "sec": "Stenosis",
+   "q": "Estimate the diameter stenosis.",
+   "a": "**70%**\nSignificant. The area is already down by 91%.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "stenosis",
+   "fig": [
+    "sten",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "9560abee98",
+   "page": "grading",
+   "sec": "Stenosis",
+   "q": "Estimate the diameter stenosis.",
+   "a": "**90%**\nCritical. Flow beyond is often slow.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "stenosis",
+   "fig": [
+    "sten",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "3c3cc2444c",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What TIMI flow grade is this?",
+   "a": "**TIMI 0**\nNothing passes the lesion.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "timi",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "11ef74f6a4",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What TIMI flow grade is this?",
+   "a": "**TIMI 1**\nDye passes but never fills the far vessel.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "timi",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "9701ce291c",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What TIMI flow grade is this?",
+   "a": "**TIMI 2**\nThe whole vessel fills, slowly.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "timi",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "b4e902cd80",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What TIMI flow grade is this?",
+   "a": "**TIMI 3**\nNormal, brisk fill and clearance.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "timi",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "37debfd4d7",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What Rentrop collateral grade is this?",
+   "a": "**Rentrop 0**\nNo filling.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "ren",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "c48f529122",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What Rentrop collateral grade is this?",
+   "a": "**Rentrop 1**\nSide branches only.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "ren",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "8b14203c66",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What Rentrop collateral grade is this?",
+   "a": "**Rentrop 2**\nMain vessel fills in part.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "ren",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "06b118298c",
+   "page": "grading",
+   "sec": "Flow",
+   "q": "What Rentrop collateral grade is this?",
+   "a": "**Rentrop 3**\nMain vessel fills completely.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "flow",
+   "fig": [
+    "ren",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "d5231b207a",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**1,1,1**\nTrue.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "882d50541b",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**1,0,1**\nTrue.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "16f652c9c9",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**0,1,1**\nTrue.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "285ea0827c",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**1,1,0**\nMain vessel only.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "c4b529b29d",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**1,0,0**\nAbove the split.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "id": "68feb34e5a",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**0,1,0**\nBelow the split.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ba01450726",
+   "page": "grading",
+   "sec": "Bifurcation",
+   "q": "Give the Medina class. Is it a true bifurcation lesion?",
+   "a": "**0,0,1**\nSide branch origin.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "medina",
+   "fig": [
+    "med",
+    [
+     6
+    ]
+   ]
+  },
+  {
+   "id": "033a44189c",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "How is the wall at the apex moving? Dashed line is end-diastole.",
+   "a": "**Normal**\nEvery wall moves in together. Dashed line: end-diastole.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "wm",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "5a0cb15373",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "How is the wall at the apex moving? Dashed line is end-diastole.",
+   "a": "**Hypokinetic**\nThe wall moves in, but less.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "wm",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "5dcf6885c5",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "How is the wall at the apex moving? Dashed line is end-diastole.",
+   "a": "**Akinetic**\nThe wall does not move.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "wm",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "dc9ce0db24",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "How is the wall at the apex moving? Dashed line is end-diastole.",
+   "a": "**Dyskinetic**\nThe wall bulges out in systole: aneurysm or a fresh infarct.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "wm",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "0ba26c28f9",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "Grade the mitral regurgitation.",
+   "a": "**1+**\nFaint, and clears with each beat.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "mrg",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "2b82caf755",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "Grade the mitral regurgitation.",
+   "a": "**2+**\nWhole atrium fills, but stays paler than the ventricle.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "mrg",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "f63c5f9f9e",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "Grade the mitral regurgitation.",
+   "a": "**3+**\nAtrium as dark as the ventricle.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "mrg",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "8395ea0aa4",
+   "page": "grading",
+   "sec": "LV gram",
+   "q": "Grade the mitral regurgitation.",
+   "a": "**4+**\nAtrium darker than the ventricle. Dye enters the pulmonary veins.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "mrg",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "52301bede3",
+   "page": "grading",
+   "sec": "Root shot",
+   "q": "Grade the aortic regurgitation.",
+   "a": "**1+**\nA thin jet that clears with each beat.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "arg",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "240abf5f19",
+   "page": "grading",
+   "sec": "Root shot",
+   "q": "Grade the aortic regurgitation.",
+   "a": "**2+**\nWhole ventricle fills faintly.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "arg",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "e7d3f59661",
+   "page": "grading",
+   "sec": "Root shot",
+   "q": "Grade the aortic regurgitation.",
+   "a": "**3+**\nVentricle as dark as the aorta.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "arg",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "a4b0f1f945",
+   "page": "grading",
+   "sec": "Root shot",
+   "q": "Grade the aortic regurgitation.",
+   "a": "**4+**\nVentricle darker than the aorta, and it stays.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "lvgram",
+   "fig": [
+    "arg",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "3d509b90f4",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which culprit feature is this?",
+   "a": "**Filling defect**\nA lucency with dye around it.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "feat",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "7e58ac2b49",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which culprit feature is this?",
+   "a": "**Abrupt cut-off**\nEnds square or bulges back towards the catheter.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "feat",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "be6c559fcf",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which culprit feature is this?",
+   "a": "**Ulceration**\nDye and a hazy edge outside the line of the lumen.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "feat",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "22bc3fd2eb",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which culprit feature is this?",
+   "a": "**Irregular or overhanging**\nRagged margins, a lip or shelf.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "feat",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "5df6a797b3",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which culprit feature is this?",
+   "a": "**Dissection**\nA flap, two lumens or dye left in the wall.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "feat",
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "id": "0a209bcee5",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Is this occlusion acute or chronic?",
+   "a": "**Acute**\nConvex or square edge, dye hangs up, nothing much beyond it. ECG and wall motion fit.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "occl",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "0b44472151",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Is this occlusion acute or chronic?",
+   "a": "**Chronic**\nTapered or blunt stump, tiny bridging vessels, calcium, and a far vessel that still fills.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "occl",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "96a4d3f4bb",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which angiographic type of SCAD is this?",
+   "a": "**Type 1**\nDouble lumen or dye left in the wall.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "scad",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "720f27cc31",
+   "page": "pitfalls",
+   "sec": "Culprit signs",
+   "q": "Which angiographic type of SCAD is this?",
+   "a": "**Type 2**\nLong smooth narrowing that starts suddenly. The commonest type.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "culprit",
+   "fig": [
+    "scad",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "74caba705a",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "What does this pressure trace at the catheter tip show?",
+   "a": "**Normal at the tip**\nSharp upstroke, a notch, and a diastolic pressure that stays up.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "pressure",
+   "fig": [
+    "press",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "903f6b5cde",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "What does this pressure trace at the catheter tip show?",
+   "a": "**Damped**\nRounded and small. The tip is against the wall, wedged in a branch or plugging a tight opening.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "pressure",
+   "fig": [
+    "press",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "073345ac4b",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "What does this pressure trace at the catheter tip show?",
+   "a": "**Ventricularised**\nDiastolic pressure collapses and the trace looks like a ventricle. The catheter is blocking the inflow.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "pressure",
+   "fig": [
+    "press",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "423c07e57f",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "A catheter tip and a narrowing. What is going on?",
+   "a": "**Catheter spasm**\nSmooth, near the tip, and gone after GTN.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "pitfalls",
+   "fig": [
+    "pit",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "619776c9ab",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "A catheter tip and a narrowing. What is going on?",
+   "a": "**Hidden ostial lesion**\nThe catheter sits past it. Watch the pressure trace and shoot from the sinus.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "pitfalls",
+   "fig": [
+    "pit",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "f581f9c30e",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "A vessel seems to be missing (dashed). What else could explain it?",
+   "a": "**Short left main**\nThe catheter sits in the LAD, so the circumflex looks blocked. Pull back or flush the sinus.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "pitfalls",
+   "fig": [
+    "miss",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "eedc42731e",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "A vessel seems to be missing (dashed). What else could explain it?",
+   "a": "**Conus branch injected**\nA small branch fills and the main RCA does not. It may have its own opening.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "pitfalls",
+   "fig": [
+    "miss",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "7c8ef2aa86",
+   "page": "pitfalls",
+   "sec": "Traps",
+   "q": "A vessel seems to be missing (dashed). What else could explain it?",
+   "a": "**Long left main, tiny circumflex**\nThink of a circumflex arising from the right sinus before calling it occluded.",
+   "src": "Kern, Cardiac Catheterization Handbook, 5th ed, 2011",
+   "tag": "picture",
+   "anchor": "pitfalls",
+   "fig": [
+    "miss",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "34cf30b399",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Anterior**\nLook first at proximal LAD, mid LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     0
+    ]
+   ]
+  },
+  {
+   "id": "2d2ff65c81",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Proximal LAD**\nLook first at proximal LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "2123f902ce",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**High lateral**\nLook first at first diagonal, intermediate (ramus), first obtuse marginal.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "id": "159ac78652",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Inferior, RCA pattern**\nLook first at proximal RCA, mid RCA, distal RCA.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     3
+    ]
+   ]
+  },
+  {
+   "id": "a931aa1371",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Inferior plus right ventricle**\nLook first at proximal RCA.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "id": "92caf3842c",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Inferior, circumflex pattern**\nLook first at proximal circumflex, first obtuse marginal, distal circumflex.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a93e2927d8",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Posterior**\nLook first at proximal circumflex, first obtuse marginal, second obtuse marginal, distal circumflex, left posterolateral.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ed576e35f2",
+   "page": "mi",
+   "sec": "Name the territory",
+   "q": "ST elevation in orange, ST depression in blue. What is the pattern, and which artery do you look at first?",
+   "a": "**Wide ST depression, aVR up**\nLook first at left main, proximal LAD.",
+   "src": "Angiogram Reading System",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "ecg",
+    [
+     7
+    ]
+   ]
+  }
+ ]
+}

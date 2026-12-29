@@ -1,6 +1,6 @@
 # Angiogram Reading System
 
-Coronary angiogram and ECG reader with a reading guide. The ECG page reads by hand, holds criteria and links the lead pattern to the culprit ranking. The angiogram page opens video, DICOM and still runs, measures stenosis, counts TIMI frames and ranks candidate culprit lesions with the evidence for and against. Has separate anatomy, how-to-read, upload, ECG, flashcard and scoring tabs. The scoring log here saves in the browser only. Works offline. Files are opened on the device and are not uploaded.
+Coronary angiogram and ECG reader with a reading guide. The ECG page reads by hand, holds criteria and links the lead pattern to the culprit ranking. The angiogram page opens video, DICOM and still runs, measures stenosis, counts TIMI frames and ranks candidate culprit lesions with the evidence for and against. Has separate anatomy, how-to-read, upload, ECG and scoring tabs. The flashcards are a separate app in ../angiocards. The scoring log here saves in the browser only. Works offline. Files are opened on the device and are not uploaded.
 
 Claude's reading of ECG photos and angiogram frames only works in the copy inside Claude.
 
