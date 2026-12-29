@@ -520,6 +520,8 @@ def main():
     import xlinks
     secs, _xc = xlinks.link_all(secs, set(titles))
     print('cross-references linked:', _xc[0], 'exact sections:', _xc[1], 'guessed sections:', _xc[2])
+    import angiolinks
+    secs = angiolinks.add(secs)
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     tpl = tpl.replace('{{CALCS}}', json.dumps(CALCS, ensure_ascii=False).replace('</', '<\\/'))
     page = tpl.replace('{{NAV}}', nav).replace('{{SECTIONS}}', own_ids(secs)).replace('{{BUILD}}', BUILD_DATE)

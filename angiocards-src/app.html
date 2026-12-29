@@ -138,6 +138,7 @@ figure.fg figcaption{font-size:13px;color:var(--mute);background:var(--panel);pa
 #zoom .zs svg{display:block;width:100%;height:auto}
 #zoom button{position:fixed;top:calc(env(safe-area-inset-top) + 10px);right:14px;z-index:21}
 .fs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:4px;padding:6px}.fs.one{grid-template-columns:1fr}.fs.one svg{max-height:300px}.fs>div{min-width:0}.fs small{display:block;padding:0 6px 6px;font:13px/1.35 var(--sans);color:var(--mute)}.fs small b{color:var(--ink);display:block}
+#vbody .st{scroll-margin-top:calc(env(safe-area-inset-top) + 66px);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 12px;background:var(--paper)}#vbody .st>b.n{display:block;color:var(--sec);font-size:13px;margin-bottom:3px}#vbody .st .vq{font:500 19px/1.4 var(--serif)}#vbody .va{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}#vbody .va ul,#v-viva .stem ul{margin:.3em 0 .3em 1.1em;padding:0}#vbody .va p{margin:.35em 0}#vbody .va b{color:var(--sec)}#vbody figure.fg{margin:12px 0 4px}#vbody .fs{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}#vbody .fs.one{grid-template-columns:1fr}#vbody .fs.one svg{max-height:340px}#vbody .mk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}#vbody .mk .gb{min-height:44px;opacity:.55}#vbody .mk .gb.on{opacity:1;outline:2px solid currentColor}#v-viva .stem{background:var(--tint);border-radius:14px;padding:14px 16px;margin-bottom:12px}#vclock{font-variant-numeric:tabular-nums}#vclock.over{color:var(--warn);font-weight:700}
 .q figure.fg{margin-right:0}#gin .gb,.btn{min-height:44px}.star{min-width:44px;min-height:44px}
 </style>
 </head>
@@ -174,6 +175,11 @@ figure.fg figcaption{font-size:13px;color:var(--mute);background:var(--panel);pa
  <div class="done" id="done" hidden></div>
 </section>
 
+<section class="view" id="v-viva" hidden>
+ <div id="vlist"></div>
+ <div id="vcase" hidden><div class="row small muted" style="margin:0 4px 8px"><span id="vclock">0:00</span><span id="vprog"></span><span id="vscore"></span></div><div class="stem" id="vstem"></div><div id="vbody"></div></div>
+</section>
+
 <section class="view" id="v-search" hidden>
  <input class="sbox" id="sq" type="search" placeholder="Search questions, answers and sources" autocomplete="off">
  <div class="chips" id="stags"></div>
@@ -196,7 +202,7 @@ figure.fg figcaption{font-size:13px;color:var(--mute);background:var(--panel);pa
 
 </main>
 <div class="grades" id="grades" hidden><div class="in" id="gin"></div></div>
-<nav class="tabs" id="tabs" hidden><button data-v="home" class="on"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></b>Decks</button><button data-v="search"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></b>Search</button><button data-v="stats"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></b>Progress</button></nav>
+<nav class="tabs" id="tabs" hidden><button data-v="home" class="on"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></b>Decks</button><button data-v="viva"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg></b>Viva</button><button data-v="search"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></b>Search</button><button data-v="stats"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></b>Progress</button></nav>
 <div class="toast" id="toast"></div>
 <div id="zoom" hidden><button class="btn" id="zx">Close</button><div class="zs" id="zs"></div></div>
 <script>
@@ -208,7 +214,7 @@ var TAGS=D.tags;
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 var KEY='angiocards-v1',S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
- if(!S||typeof S!=='object')S={};S.c=S.c||{};S.star=S.star||{};S.days=S.days||{};S.newper=S.newper==null?20:S.newper;S.shuf=S.shuf==null?true:!!S.shuf;S.tags=S.tags||[]}
+ if(!S||typeof S!=='object')S={};S.c=S.c||{};S.star=S.star||{};S.days=S.days||{};S.newper=S.newper==null?20:S.newper;S.shuf=S.shuf==null?true:!!S.shuf;S.tags=S.tags||[];S.v=S.v||{}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save progress on this device')}}
 load();
 // carry over the boxes from the old Flashcards tab: same site storage, or #p=... from the copy inside Claude
@@ -232,9 +238,9 @@ function md(t){var lines=esc(t).split('\n'),out='',inl=false;
  if(inl)out+='</ul>';return out}
 var SL={};P.forEach(function(p){p.n=''});function xl(h){return h}
 var FG=null,fgErr=false;
-function loadFigs(){fgErr=false;fetch('figs.json?v=/*VER*/').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs()}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
+function loadFigs(){fgErr=false;fetch('figs.json?v=/*VER*/').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs();if(VC)renderCase(true)}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
 function fig(x,cap){var a=FG[x[0]],ix=x[1]||a.map(function(_,i){return i}),d=document.createElement('figure');d.className='fg';
- d.innerHTML='<div class="fs'+(ix.length===1?' one':'')+'">'+ix.map(function(i){var f=a[i];return '<div>'+f[0]+(cap&&f[1]?'<small><b>'+esc(f[1])+'</b>'+esc(f[2].slice(f[1].length).trim())+'</small>':'')+'</div>'}).join('')+'</div>';
+ d.innerHTML='<div class="fs'+(ix.length===1?' one':'')+'">'+ix.map(function(i){var f=a[i];return '<div>'+f[0]+(cap&&f[1]?'<small><b>'+esc(f[1])+'</b>'+(cap==='t'?'':esc(f[2].slice(f[1].length).trim()))+'</small>':'')+'</div>'}).join('')+'</div>';
  if(!cap)d.querySelectorAll('svg').forEach(function(v){v.setAttribute('aria-label','Drawing for this question')});
  d.onclick=function(e){e.stopPropagation();$('#zs').innerHTML='';$('#zs').appendChild(d.querySelector('.fs').cloneNode(true));$('#zoom').hidden=false};return d}
 function figs(){var qf=$('#qf'),af=$('#af');if(!cur||!af)return;qf.innerHTML='';af.innerHTML='';if(!cur[8])return;var pic=cur[7]==='picture';
@@ -256,17 +262,45 @@ function show(v,push){if(push!==false&&view!==v)hist.push(view);view=v;
  $('#tabs').hidden=v==='study';$('#grades').hidden=v!=='study';
  $('#back').hidden=v==='home';$('#undo').hidden=v!=='study'||!undoStack.length;
  if(v==='home'){$('#title').textContent='Angiogram and ECG cards';document.body.dataset.g='';renderHome()}
+ if(v==='viva')renderViva();else stopClock();
  if(v==='search'){$('#title').textContent='Search';document.body.dataset.g='';renderTagChips($('#stags'),doSearch);setTimeout(function(){$('#sq').focus()},50)}
  if(v==='stats'){$('#title').textContent='Progress';document.body.dataset.g='';renderStats()}
  window.scrollTo(0,0)}
-$('#back').onclick=function(){if(view==='study'){cur=null;Q=[]}var p=hist.pop()||'home';if(p==='study')p='home';show(p,false)};
-$$('#tabs button').forEach(function(b){b.onclick=function(){hist=[];show(b.dataset.v,false)}});
+$('#back').onclick=function(){if(view==='viva'&&VC){VC=null;renderViva();window.scrollTo(0,0);return}if(view==='study'){cur=null;Q=[]}var p=hist.pop()||'home';if(p==='study')p='home';show(p,false)};
+$$('#tabs button').forEach(function(b){b.onclick=function(){hist=[];VC=null;show(b.dataset.v,false)}});
+// ---- viva: one case at a time, questions uncovered one by one, marked by the reader ----
+var VC=null,VT=null,V0=0,VI=0;
+function stopClock(){clearInterval(VT);VT=null}
+function clock(){var s=Math.floor((Date.now()-V0)/1e3),e=$('#vclock');e.textContent=Math.floor(s/60)+':'+('0'+s%60).slice(-2);e.classList.toggle('over',s>=600)}
+function renderViva(){document.body.dataset.g='angio';$('#vlist').hidden=!!VC;$('#vcase').hidden=!VC;$('#back').hidden=!VC;
+ if(VC)return;stopClock();$('#title').textContent='Viva cases';
+ var L=D.viva,done=L.filter(function(c){return S.v[c.id]}).length;
+ $('#vlist').innerHTML='<div class="hero"><p style="margin:0 0 12px">Answer out loud, then uncover the model answer and mark yourself. '+done+' of '+L.length+' cases done.</p><div class="row"><button class="btn pri" id="vnext">'+(done<L.length?'Next new case':'Weakest case')+'</button><button class="btn" id="vrand">Random case</button></div></div><div class="grp"><div class="pages" style="border:0">'+L.map(function(c,i){var r=S.v[c.id];return '<div class="pg" data-vc="'+i+'" role="button" tabindex="0"><div class="t">'+(i+1)+'. '+esc(c.t)+'<small>'+c.q.length+' questions'+(r?' · last '+r.p+'% · done '+r.n+(r.n===1?' time':' times'):' · new')+'</small>'+(r?'<div class="bar"><i style="width:'+r.p+'%"></i></div>':'')+'</div><span class="muted">›</span></div>'}).join('')+'</div></div><p class="small muted">Invented patients. The drawings are schematic. For learning only.</p>';
+ $$('[data-vc]').forEach(function(e){e.onclick=function(){openCase(+e.dataset.vc)};e.onkeydown=function(k){if(k.key==='Enter')e.click()}});
+ $('#vnext').onclick=function(){var b=0,s=999;L.forEach(function(c,i){var x=S.v[c.id]?S.v[c.id].p:-1;if(x<s){s=x;b=i}});openCase(b)};
+ $('#vrand').onclick=function(){openCase(Math.floor(Math.random()*L.length))}}
+function openCase(i){VI=i;VC={at:0,open:false,m:[]};V0=Date.now();stopClock();VT=setInterval(clock,1000);clock();renderViva();renderCase()}
+function renderCase(keep){var c=D.viva[VI],b=$('#vbody'),n=c.q.length;$('#title').textContent='Viva '+(VI+1)+': '+c.t;$('#vstem').innerHTML='<b>The case.</b> '+esc(c.s);
+ $('#vprog').textContent='Question '+Math.min(VC.at+1,n)+' of '+n;b.innerHTML='';
+ function pics(ix,cap,to){if(!ix.length)return;if(!FG){var p=document.createElement('p');p.className='small muted';p.textContent=fgErr?'The drawings did not load. Check your signal and reopen the case.':'Loading the drawing…';to.appendChild(p);return}to.appendChild(fig(['viva',ix],cap))}
+ for(var k=0;k<=Math.min(VC.at,n-1);k++)(function(k){var q=c.q[k],d=document.createElement('div'),seen=k<VC.at||VC.open;d.className='st';d.innerHTML='<b class="n">Question '+(k+1)+'</b><div class="vq">'+esc(q[0])+'</div>';
+  if(!(seen&&q[3].length))pics(q[2],'t',d);
+  if(!seen){var s=document.createElement('button');s.className='btn pri';s.style.cssText='width:100%;margin-top:12px';s.id='vshow';s.textContent='Show model answer';s.onclick=function(){VC.open=true;renderCase(true)};d.appendChild(s)}
+  else{var a=document.createElement('div');a.className='va';pics(q[3],true,a);a.insertAdjacentHTML('beforeend',md(q[1]));d.appendChild(a);
+   var m=document.createElement('div');m.className='mk';m.innerHTML=[['Missed',0],['Partly',1],['Got it',2]].map(function(x){return '<button class="gb g'+x[1]+(VC.m[k]===x[1]?' on':'')+'" data-m="'+x[1]+'">'+x[0]+'</button>'}).join('');
+   [].forEach.call(m.children,function(e){if(VC.m[k]==null)e.style.opacity=1;e.onclick=function(){var first=VC.m[k]==null;VC.m[k]=+e.dataset.m;if(first&&k===VC.at){VC.at++;VC.open=false;if(VC.at===n){stopClock();finish(true)}}else if(VC.at===n)finish();renderCase();
+     var t=b.lastElementChild;if(first&&t)t.scrollIntoView({block:'start',behavior:'smooth'})}});d.appendChild(m)}
+  b.appendChild(d)})(k);
+ var got=VC.m.reduce(function(x,y){return x+(y||0)},0);$('#vscore').textContent=VC.m.length?'Score '+got+' of '+2*VC.m.length:'';
+ if(VC.at===n){$('#vprog').textContent='Finished';var e=document.createElement('div');e.className='st';e.innerHTML='<div class="vq">'+Math.round(50*got/n)+'% in '+$('#vclock').textContent+' minutes</div><div class="src">Sources: '+esc(c.src)+'<br><a href="../angio/#'+c.a+'" target="_blank" rel="noopener">Read about this in the angiogram app ↗</a></div><div class="row" style="margin-top:12px"><button class="btn pri" id="vnx">Next case</button><button class="btn" id="vall">All cases</button></div>';b.appendChild(e);
+  $('#vnx').onclick=function(){openCase((VI+1)%D.viva.length);window.scrollTo(0,0)};$('#vall').onclick=function(){VC=null;renderViva();window.scrollTo(0,0)}}}
+function finish(add){var c=D.viva[VI],r=S.v[c.id]||{n:0};S.v[c.id]={p:Math.round(50*VC.m.reduce(function(x,y){return x+(y||0)},0)/c.q.length),n:r.n+(add?1:0),d:today()};if(add)dayRec().r++;save()}
 var openG={};try{openG=JSON.parse(localStorage.getItem('angiocards-open')||'{}')}catch(e){}
 function counts(filter){var n=0,nw=0,due=0,seen=0,t=today();
  for(var k=0;k<C.length;k++){var c=C[k];if(!filter(c)||!tagOk(c))continue;n++;var s=S.c[c[0]];if(!s)nw++;else{seen++;if(s.d<=t)due++}}
  return {n:n,nw:nw,due:due,seen:seen}}
 function renderHome(){
- $('#built').textContent=C.length.toLocaleString('en-GB')+' cards from '+P.length+' decks · built '+D.built;
+ $('#built').textContent=C.length.toLocaleString('en-GB')+' cards from '+P.length+' decks · '+D.viva.length+' viva cases · built '+D.built;
  var all=counts(function(){return true});
  $('#s-due').textContent=all.due;$('#s-new').textContent=Math.min(newLeft(),all.nw);
  $('#s-seen').textContent=all.seen.toLocaleString('en-GB');$('#s-seen-l').textContent='of '+all.n.toLocaleString('en-GB')+' seen';
@@ -311,7 +345,7 @@ function render(){cur=Q[pos];shown=false;
  var s=S.c[cur[0]];
  $('#meta').innerHTML='<span class="where"><b>'+esc(p.t)+'</b> › '+esc(cur[2])+'</span><span class="pill">'+esc(cur[7])+'</span><span>'+(s?'review':'new')+'</span><span>'+(Q.length-pos)+' left</span>'+(mode==='cram'||mode==='cram30'?'<span class="pill">practice, not scheduled</span>':'');
  $('#q').innerHTML=esc(cur[4])+'<div id="qf"></div>';$('#ans').hidden=true;$('#hint').hidden=false;
- $('#ans').innerHTML=(cur[7]==='picture'?'<div id="af"></div>'+md(cur[5]):md(cur[5])+'<div id="af"></div>')+'<div class="src">Source: '+esc(cur[6])+'<br><a href="../angio/#'+encodeURIComponent(cur[3])+'" target="_blank" rel="noopener">Open this in the angiogram app ↗</a></div>';
+ $('#ans').innerHTML=(cur[7]==='picture'?'<div id="af"></div>'+md(cur[5]):md(cur[5])+'<div id="af"></div>')+'<div class="src">Source: '+esc(cur[6])+(cur[9]?'':'. Standard teaching, not re-read against the source.')+'<br><a href="../angio/#'+encodeURIComponent(cur[3])+'" target="_blank" rel="noopener">Open this in the angiogram app ↗</a></div>';
  $('#star').classList.toggle('on',!!S.star[cur[0]]);$('#star').textContent=S.star[cur[0]]?'★':'☆';
  figs();grades();window.scrollTo(0,0)}
 function grades(){var gin=$('#gin');
@@ -358,14 +392,14 @@ function renderStats(){var all=counts(function(){return true}),mat=0,young=0,id,
  var tc={};C.forEach(function(c){tc[c[7]]=(tc[c[7]]||0)+1});
  $('#tagstats').innerHTML='<p><b>Due over the next 7 days:</b> '+fut.join(' · ')+'</p><p><b>Cards by type:</b> '+Object.keys(tc).sort(function(a,b){return tc[b]-tc[a]}).map(function(k){return k+' '+tc[k]}).join(' · ')+'</p>';
  $('#newper').value=S.newper;$('#shuf').checked=S.shuf;
- $('#about').innerHTML='Built '+esc(D.built)+'. Each card names its source. Progress is kept on this device, so use Export to back it up. For learning only. <a href="../angio/">Open the angiogram app</a>.'}
+ $('#about').innerHTML='Built '+esc(D.built)+'. Each card names its source. '+C.filter(function(c){return c[9]}).length+' of '+C.length+' were checked against it in December 2026. The rest are marked as standard teaching. Progress is kept on this device, so use Export to back it up. For learning only. <a href="../angio/">Open the angiogram app</a>.'}
 $('#newper').onchange=function(){S.newper=Math.max(0,Math.min(500,parseInt(this.value,10)||0));save()};
 $('#shuf').onchange=function(){S.shuf=this.checked;save()};
 $('#exp').onclick=function(){var b=new Blob([JSON.stringify({app:'angiocards',v:1,at:new Date().toISOString(),data:S})],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='angio-cards-progress-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)};
 $('#imp').onclick=function(){$('#impf').click()};
 $('#impf').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);if(!j||j.app!=='angiocards'||!j.data)throw 0;S=j.data;save();load();renderStats();toast('Progress restored')}catch(e){toast('That file is not a backup from this app')}};r.readAsText(f)};
 $('#reset').onclick=function(){if(confirm('Reset all flashcard progress on this device?')){try{localStorage.removeItem(KEY)}catch(e){}load();save();undoStack=[];renderStats();toast('Progress reset')}};
-show('home',false);loadFigs();
+show('home',false);loadFigs();if(/^#viva/.test(location.hash))show('viva',false);
 var off=$('#offl');
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(){off.textContent='Saved on this device: works offline.'}).catch(function(){off.textContent='Could not save for offline use in this browser.'})}
 else off.textContent='This browser cannot save the app for offline use. Open it in Safari.';
