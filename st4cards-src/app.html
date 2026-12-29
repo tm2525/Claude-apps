@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="ST4 cards">
 <meta name="theme-color" content="#16323a">
 <title>ST4 flashcards</title>
@@ -36,10 +36,10 @@
 [data-g=ref]{--sec:#8fb3e0;--tint:#1a2636}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 var(--sans);min-height:100vh;-webkit-tap-highlight-color:transparent}
+body{margin:0;padding-top:calc(54px + env(safe-area-inset-top));box-sizing:border-box;background:var(--bg);color:var(--ink);font:17px/1.45 var(--sans);min-height:100vh;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit}
 a{color:var(--sec)}
-header{position:sticky;top:0;z-index:5;background:var(--bar);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 16px 10px;display:flex;align-items:center;gap:10px}
+header{position:fixed;top:0;left:0;right:0;box-sizing:border-box;height:calc(54px + env(safe-area-inset-top));z-index:5;background:var(--bar);color:#fff;padding:calc(env(safe-area-inset-top) + 8px) 16px 8px;display:flex;align-items:center;gap:10px}
 header h1{font:600 18px/1.2 var(--sans);margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header button{background:rgba(255,255,255,.12);border:0;color:#fff;border-radius:10px;padding:7px 12px;font-size:15px;cursor:pointer}
 header button[hidden]{display:none}

@@ -22,7 +22,20 @@ OUT = os.path.join(ROOT, 'st4')
 sys.path.insert(0, HERE)
 import figs  # noqa: E402
 
-BUILD_DATE = '25 December 2026'
+def _stamp(folder):
+    """Today's date in London and this folder's next update number (commits so far plus this one)."""
+    import datetime, subprocess, zoneinfo
+    d = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/London'))
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:
+        n = int(subprocess.run(['git', 'rev-list', '--count', 'HEAD', '--', folder], cwd=root,
+                               capture_output=True, text=True, check=True).stdout) + 1
+    except Exception:
+        n = 0
+    return f'{d.day} {d:%B %Y}', n
+
+
+BUILD_DATE, BUILD_NO = _stamp('st4')
 
 # slug, title, kind   (kind: topic | course | digest | ref | new)
 SECTIONS = [
@@ -264,7 +277,7 @@ def load_pages():
             base = slug[:-4] if slug.endswith(('zadd', 'yadd')) else slug[:-3]
             _, intro, secs = md_to_sections(base, text)
             add = ''.join(sec_html(base, h, b) for h, b in secs)
-            pages[base] = pages[base] + f'<div class="grp">Added {BUILD_DATE}</div>' + intro + add
+            pages[base] = pages[base] + f'<div class="grp">Added 25 December 2026</div>' + intro + add
         else:
             title, intro, secs = md_to_sections(slug, text)
             body = ''.join(sec_html(slug, h, b) for h, b in secs)
@@ -484,7 +497,7 @@ def main():
     crit = ''.join(f'<a href="#{s}">{escape(n)}</a>' for n, s in CRITICAL)
     idxp = ''.join(f'<a href="#{s}">{escape(n)}</a>' for n, s in INDEX_PROC)
     total_secs = sum(a for s, (a, b) in meta.items() if s not in ('trials', 'viva'))
-    home = (f'<div class="hero"><p class="kick">FRCS (C-Th) revision · built {BUILD_DATE}</p>'
+    home = (f'<div class="hero"><p class="kick">FRCS (C-Th) revision · update {BUILD_NO} · {BUILD_DATE}</p>'
             '<h1>Cardiothoracic surgery notes</h1>'
             f'<p>{len(titles) - 5} topics, {total_secs} sections and {ng} figures, each tied to its source. '
             'Search everything from the bar above, or start from a list below.</p>'

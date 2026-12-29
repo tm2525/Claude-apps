@@ -7,7 +7,21 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'st4cards')
 CARDS = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/agents/cardsapp/out'
-BUILT = sys.argv[2] if len(sys.argv) > 2 else '25 December 2026'
+def _stamp(folder):
+    """Today's date in London and this folder's next update number (commits so far plus this one)."""
+    import datetime, subprocess, zoneinfo
+    d = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/London'))
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:
+        n = int(subprocess.run(['git', 'rev-list', '--count', 'HEAD', '--', folder], cwd=root,
+                               capture_output=True, text=True, check=True).stdout) + 1
+    except Exception:
+        n = 0
+    return f'{d.day} {d:%B %Y}', n
+
+
+_d, _n = _stamp('st4cards')
+BUILT = sys.argv[2] if len(sys.argv) > 2 else f'{_d} (update {_n})'
 TAGS = {'number', 'decision', 'technique', 'anatomy', 'physiology', 'classification',
         'trial', 'guideline', 'complication', 'drug', 'viva', 'picture'}
 
