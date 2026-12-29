@@ -164,14 +164,133 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
 #method section>.film{max-width:46rem}#tree .pin{r:13px;fill:#0d6b7a}#tree .seg{fill:#fff;font-size:12px}
 .dg.three{grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr))}.dg[data-d=sten]{grid-template-columns:repeat(auto-fill,minmax(min(100%,12rem),1fr))}
 @media(max-width:600px){.dg .ecg>div{grid-template-columns:minmax(0,1fr)}.dg .ecg svg.mini{max-height:190px}}
+#cards:not([hidden]),#ecg:not([hidden]){display:flex;flex-direction:column;gap:1rem}
+#plan{display:flex;flex-direction:column;gap:.7rem}#plan .nums div span{color:var(--muted)}#c-ef{max-width:100%}
+#ecgroot{--panel:#fff;--panel2:#f3f5f7;--trace:#0a5560;--amber:#8a5a00;--red:#b3261e;--blue:#1f5fa8;--sans:var(--body)}
+#ecg,#cards{max-width:46rem}#ecgroot nav{display:flex;gap:.4rem;flex-wrap:wrap}
+#ecgroot nav button{min-height:44px;padding:.5rem .9rem;border-radius:6px;border:1px solid var(--line);background:#fff;font-weight:500;cursor:pointer}
+#ecgroot nav button[aria-selected=true]{background:var(--accent-soft);border-color:var(--accent)}
+#ecgroot section.tab{padding-top:14px}
+#ecgroot .step{border-top:1px solid var(--line);padding:16px 0}
+#ecgroot .step:first-child{border-top:0}
+#ecgroot .step h2{display:flex;gap:10px;align-items:baseline;font:600 14px/1.25 var(--sans);color:var(--muted);margin:0 0 12px}
+#ecgroot .step h2 b{color:var(--trace);font-weight:600}
+#ecgroot .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+#ecgroot label.f{display:flex;flex-direction:column;gap:4px;min-width:0}
+#ecgroot label.f span{font:500 14px/1.25 var(--sans);color:var(--muted)}
+#ecgroot input,#ecgroot select,#ecgroot textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--fg);font:500 16px/1.2 var(--mono);padding:9px 10px;border-radius:6px;font-variant-numeric:tabular-nums}
+#ecgroot textarea{font:15px/1.4 var(--sans);resize:vertical;min-height:64px}
+#ecgroot select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px}
+#ecgroot .out{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+#ecgroot .chip{font:500 14px/1.25 var(--sans);padding:6px 9px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--fg);font-variant-numeric:tabular-nums}
+#ecgroot .chip.ok{border-color:var(--trace);color:var(--trace)}
+#ecgroot .chip.warn{border-color:var(--amber);color:var(--amber)}
+#ecgroot .chip.crit{border-color:var(--red);color:var(--red)}
+#ecgroot .chip.info{border-color:var(--blue);color:var(--blue)}
+#ecgroot .checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px}
+#ecgroot .checks label{display:flex;gap:8px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:8px 10px;border-radius:6px;font-size:14px;cursor:pointer;min-width:0}
+#ecgroot .checks input{width:16px;height:16px;margin:0;accent-color:var(--trace);flex:none}
+#ecgroot .leads{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:8px}
+#ecgroot .leads button,#ecgroot .leads span{background:var(--panel);border:1px solid var(--line);color:var(--muted);font:500 14px/1.25 var(--sans);padding:9px 0;border-radius:6px;cursor:pointer;text-align:center}
+#ecgroot .leads span{cursor:default}
+#ecgroot .leads [aria-pressed="true"],#ecgroot .leads .on{color:var(--bg);background:var(--red);border-color:var(--red)}
+#ecgroot .leads.dep [aria-pressed="true"],#ecgroot .leads.dep .on{background:var(--amber);border-color:var(--amber)}
+#ecgroot .hint{font-size:13px;color:var(--muted);margin:8px 0 0}
+#ecgroot .report{background:var(--panel);border:1px solid var(--trace);border-radius:6px;padding:14px;font:14px/1.6 var(--mono);white-space:pre-wrap;word-break:break-word;min-height:120px}
+#ecgroot .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#ecgroot .btn{background:transparent;border:1px solid var(--line);color:var(--fg);font:500 14px/1.25 var(--sans);padding:10px 14px;border-radius:6px;cursor:pointer}
+#ecgroot .btn.primary{background:var(--trace);border-color:var(--trace);color:var(--bg)}
+#ecgroot .btn.danger{border-color:var(--red);color:var(--red)}
+#ecgroot .btn:disabled{opacity:.45;cursor:default}
+#ecgroot .surg{margin-top:10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:10px 12px}
+#ecgroot .surg>label.tog{display:flex;gap:10px;align-items:center;cursor:pointer;font-weight:500}
+#ecgroot .surg>label.tog input{width:16px;height:16px;margin:0;accent-color:var(--trace)}
+#ecgroot .surg .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:10px}
+#ecgroot .expect{display:grid;gap:4px;margin-top:8px;font-size:13px}
+#ecgroot .expect div{display:flex;gap:8px;align-items:flex-start}
+#ecgroot .expect .ok::before{content:"●";color:var(--trace)}
+#ecgroot .expect .crit::before{content:"●";color:var(--red)}
+#ecgroot .drop{border:1px dashed var(--line);border-radius:6px;background:var(--panel);padding:22px 16px;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px}
+#ecgroot .drop.has{padding:8px}
+#ecgroot .drop img{max-width:100%;max-height:360px;border-radius:2px;display:block}
+#ecgroot .drop .big{font:500 15px/1.3 var(--sans)}
+#ecgroot .drop .sm{font:12px/1.4 var(--sans);color:var(--muted)}
+#ecgroot .mode{display:flex;gap:4px}
+#ecgroot .mode button{flex:1;background:var(--panel);border:1px solid var(--line);color:var(--muted);font:500 14px/1.25 var(--sans);padding:10px 0;border-radius:6px;cursor:pointer}
+#ecgroot .mode button[aria-pressed="true"]{color:var(--trace);border-color:var(--trace)}
+#ecgroot .head{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:6px;border:1px solid var(--line);background:var(--panel)}
+#ecgroot .head.crit{border-color:var(--red)}
+#ecgroot .head.warn{border-color:var(--amber)}
+#ecgroot .head.ok{border-color:var(--trace)}
+#ecgroot .head .hl{font:600 18px/1.3 var(--sans);text-wrap:balance}
+#ecgroot .head .meta{display:flex;gap:8px;flex-wrap:wrap}
+#ecgroot .flags{display:grid;gap:6px;margin-top:10px}
+#ecgroot .flag{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--red);border-left-width:4px;border-radius:6px;padding:9px 12px;font-size:14px}
+#ecgroot .flag::before{content:"⚑";color:var(--red);font-family:var(--mono)}
+#ecgroot .meas{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:6px;margin-top:10px}
+#ecgroot .meas div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0}
+#ecgroot .meas div span{display:block;font:500 14px/1.25 var(--sans);color:var(--muted);margin-bottom:4px}
+#ecgroot .meas div b{font:500 17px/1.2 var(--mono);font-variant-numeric:tabular-nums}
+#ecgroot .meas div b.warn{color:var(--amber)}
+#ecgroot .meas div b.crit{color:var(--red)}
+#ecgroot .list{margin:8px 0 0;padding-left:18px;font-size:14px}
+#ecgroot .list li{margin:3px 0}
+#ecgroot h3.sub{font:600 14px/1.25 var(--sans);color:var(--muted);margin:16px 0 6px}
+#ecgroot .think{font:14px/1.6 var(--mono);color:var(--muted);white-space:pre-wrap;word-break:break-word;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;max-height:200px;overflow:auto}
+#ecgroot .pulse{color:var(--trace)}
+@media (prefers-reduced-motion:no-preference){#ecgroot .pulse{animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.35}}
+}
+#ecgroot .chat{display:grid;gap:8px;margin-top:10px}
+#ecgroot .msg{padding:10px 12px;border-radius:6px;font-size:14px;line-height:1.5;white-space:pre-wrap;word-break:break-word}
+#ecgroot .msg.u{background:var(--panel2);border:1px solid var(--line)}
+#ecgroot .msg.a{background:var(--panel);border:1px solid var(--trace)}
+#ecgroot .ref{display:grid;gap:10px}
+#ecgroot details{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+#ecgroot summary{cursor:pointer;padding:12px 14px;font:600 14px/1.3 var(--sans);list-style:none;display:flex;justify-content:space-between;gap:10px}
+#ecgroot summary::-webkit-details-marker{display:none}
+#ecgroot summary::after{content:"+";font-family:var(--mono);color:var(--muted)}
+#ecgroot details[open] summary::after{content:"–"}
+#ecgroot .body{padding:0 14px 14px;font-size:14px;color:var(--fg)}
+#ecgroot .body table{width:100%;border-collapse:collapse;font-size:13px;margin:6px 0}
+#ecgroot .body td,#ecgroot .body th{text-align:left;padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+#ecgroot .body th{font:500 14px/1.25 var(--sans);color:var(--muted);border-top:0}
+#ecgroot .body td:first-child{font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+#ecgroot .tbl{overflow-x:auto}
+#ecgroot .body ul{margin:6px 0;padding-left:18px}
+#ecgroot .body li{margin:2px 0}
+#ecgroot .k{color:var(--trace);font-family:var(--mono)}
+#ecgroot .w{color:var(--amber)}
+#ecgroot .r{color:var(--red)}
+#ecgroot .filter{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+#ecgroot .filter button{background:transparent;border:1px solid var(--line);color:var(--muted);font:500 14px/1.25 var(--sans);padding:7px 10px;border-radius:6px;cursor:pointer}
+#ecgroot .filter button[aria-pressed="true"]{color:var(--trace);border-color:var(--trace)}
+#ecgroot .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:22px 18px;min-height:200px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+#ecgroot .card .tag{font:500 14px/1.25 var(--sans);color:var(--muted)}
+#ecgroot .card .q{font:500 19px/1.35 var(--sans);text-wrap:balance}
+#ecgroot .card .a{font:14px/1.5 var(--sans);color:var(--fg);border-top:1px dashed var(--line);padding-top:12px}
+#ecgroot .stats{display:flex;gap:14px;font:500 14px/1.25 var(--sans);color:var(--muted);margin-bottom:10px;flex-wrap:wrap}
+#ecgroot .stats b{color:var(--fg);font-weight:500}
+@media (prefers-reduced-motion:no-preference){#ecgroot .card{transition:border-color .15s}
+}
+@media (max-width:420px){#ecgroot .leads{grid-template-columns:repeat(4,1fr)}
+}
+#ecgroot .step h2{font:400 1.5rem/1.15 var(--display);color:var(--fg)}#ecgroot h3.sub{font:600 1rem/1.3 var(--body);color:var(--fg)}
+#ecgroot .btn,#ecgroot .mode button,#ecgroot .filter button{min-height:44px}#ecgroot .leads button{min-height:44px}
+#ecgroot .check input{width:22px;height:22px;padding:0}#ecgroot canvas.ph{display:block;width:100%;border:1px solid var(--line);border-radius:6px}#ecgroot canvas.ph.on{touch-action:none;cursor:crosshair}
+#ecgroot .link{border:1px solid var(--accent);border-radius:6px;padding:1rem;margin-top:14px;display:flex;flex-direction:column;gap:.7rem}#ecgroot .link:empty{display:none}
+#ecgroot .link h3{font-size:1.35rem}#ecgroot .link .pair{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:.8rem;align-items:center}#ecgroot .link svg{width:100%;height:auto;max-height:220px}
+#ecgroot .step{display:block}#ecgroot .step:last-child{border-bottom:0}#ecgroot .step h2 span{font:400 1rem/1.3 var(--body)}#ecgroot th{text-transform:none;letter-spacing:0;font-family:var(--body);font-size:.85rem}#ecgroot .body td:first-child{white-space:normal;font-family:var(--body);font-weight:600}#ecgroot input,#ecgroot select,#ecgroot .chip,#ecgroot .meas b{font-family:var(--body)}#ecgroot .step h2 b{font-family:var(--display)}
+#ecgroot .ref{grid-template-columns:minmax(0,1fr)}#ecgroot .ref>*,#ecgroot .body,#ecgroot .tbl{min-width:0;max-width:100%}
+@media(max-width:600px){#ecgroot .link .pair{grid-template-columns:minmax(0,1fr)}}
 #keys,.check,#read,#ai-msg,#challenge{display:none!important}
 </style>
 </head><body>
 <main class="wide">
 <header>
   <h1>Angiogram Reading System</h1>
-  <p class="lede">Load a run, find and measure the lesions, and see which one the evidence points to.</p>
-  <nav class="tabs" aria-label="Pages"><a href="#workbench" aria-current="page">Workbench</a><a href="#method">Reading method</a></nav>
+  <p class="lede">Read the ECG, load the angiogram, and see which lesion the evidence points to.</p>
+  <nav class="tabs" aria-label="Pages"><a href="#workbench" aria-current="page">Angiogram</a><a href="#ecg">ECG</a><a href="#method">Reading method</a><a href="#cards">Flashcards</a></nav>
 </header>
 <div id="workbench">
 <div class="col">
@@ -217,7 +336,8 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
  <div id="verdict" aria-live="polite"></div>
  <div class="block"><h2>Clinical picture</h2>
   <div class="row"><label class="f">Presentation<select id="c-pres"></select></label><label class="f">Dominance<select id="c-dom"><option value="">Not known</option><option value="R">Right</option><option value="L">Left</option><option value="C">Co-dominant</option></select></label></div>
-  <div class="row"><label class="f">ECG<select id="c-ecg"></select></label></div>
+  <div class="row"><label class="f">Diabetes<select id="c-dm"><option value="">Not known</option><option value="Y">Yes</option><option value="N">No</option></select></label><label class="f">LVEF, %<input id="c-ef" type="number" inputmode="numeric" min="5" max="80"></label></div>
+  <div class="row" style="align-items:flex-end"><label class="f">ECG<select id="c-ecg"></select></label><a class="b" href="#ecg" style="text-decoration:none;display:inline-flex;align-items:center">Read an ECG</a></div>
   <div class="row"><label class="f">New wall motion abnormality<select id="c-wma"></select></label></div>
  </div>
  <div class="block"><h2>Candidate lesions</h2>
@@ -228,11 +348,232 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
   <div class="row"><button class="b" id="challenge">Argue against this ranking</button></div>
   <div class="reply" id="chal"></div>
  </div>
+ <div class="block"><h2>Extent and treatment</h2><div id="plan"></div><p class="note">Uses your confirmed lesions. The score is simplified, so use the <a href="https://syntaxscore.org">official calculator</a> before a Heart Team decision. Classes are from <a href="https://academic.oup.com/ejcts/article/66/4/ezae360/7823197">ESC 2024</a>.</p></div>
  <div class="block"><h2>Report</h2><div id="rep"></div><div class="row"><button class="b go" id="copy">Copy report</button><button class="b" id="clear">Clear everything</button></div></div>
  <p class="note">For learning and as a second look. It is not a medical device, its culprit ranking hasn't been validated. The operator's review of the full cine decides.</p>
 </div>
 </div>
-<div id="method" hidden><nav class="toc" aria-label="Sections"><a href="#anatomy">Anatomy</a><a href="#views">Views</a><a href="#passes">Seven passes</a><a href="#stenosis">Stenosis</a><a href="#flow">Flow</a><a href="#medina">Bifurcations</a><a href="#culprit">Culprit</a><a href="#syntax">SYNTAX</a><a href="#summary">Report</a><a href="#grafts">Grafts</a><a href="#pitfalls">Pitfalls</a></nav>
+<div id="ecgroot"><div id="ecg" hidden>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="scan">Photo</button>
+  <button role="tab" aria-selected="false" data-tab="read">By hand</button>
+  <button role="tab" aria-selected="false" data-tab="ref">Reference</button>
+</nav>
+
+<!-- ============ SCAN ============ -->
+<section class="tab" id="e-tab-scan" role="tabpanel">
+
+<div class="step">
+  <h2><b>1</b> What are you photographing</h2>
+  <div class="mode" id="e-mode">
+    <button type="button" aria-pressed="true" data-m="12">12-lead ECG</button>
+    <button type="button" aria-pressed="false" data-m="mon">Monitor / telemetry</button>
+    <button type="button" aria-pressed="false" data-m="strip">Rhythm strip</button>
+  </div>
+  <p class="hint" id="e-modeHint">Lay the paper flat, fill the frame, avoid glare across the grid. Include the calibration pulse and the 25 mm/s label if visible.</p>
+</div>
+
+<div class="step">
+  <h2><b>2</b> Photo</h2>
+  <input type="file" id="e-photo" accept="image/*" hidden>
+  <div class="drop" id="e-drop" role="button" tabindex="0">
+    <div class="big">Take or choose a photo</div>
+    <div class="sm">Use the camera or pick a saved picture</div>
+  </div>
+  <div id="e-pics" style="display:grid;gap:10px"></div>
+  <div class="row">
+    <button class="btn" id="e-cover" aria-pressed="false" hidden>Cover details</button>
+    <button class="btn" id="e-uncover" hidden>Undo last box</button>
+    <button class="btn" id="e-retake" hidden>Replace photo</button>
+    <button class="btn" id="e-priorBtn" hidden>Add previous ECG for comparison</button>
+    <input type="file" id="e-prior" accept="image/*" hidden>
+    <span class="chip info" id="e-priorChip" hidden>Previous ECG attached</span>
+  </div>
+  <p class="hint" id="e-coverHint" hidden>ECG printouts usually carry a name and date of birth. Press Cover details, then drag a box over them. Boxes are painted in before anything is sent.</p>
+  <label class="check" id="e-anonRow" hidden style="margin-top:10px"><input type="checkbox" id="e-anon"><span>No patient identifiers are visible, and I'm allowed to use this picture this way.</span></label>
+  <p class="hint" id="e-noSample" hidden>Photo reading needs this page opened inside Claude; use By hand to work through the ECG yourself.</p>
+</div>
+
+<div class="step">
+  <h2><b>3</b> Context <span style="color:var(--muted);font-weight:400;letter-spacing:0;text-transform:none">(optional, improves the read)</span></h2>
+  <div class="grid">
+    <label class="f"><span>Age</span><input id="e-cAge" type="number" inputmode="numeric" placeholder="yrs"></label>
+    <label class="f"><span>Sex</span><select id="e-cSex"><option value="">—</option><option value="M">Male</option><option value="F">Female</option></select></label>
+    <label class="f"><span>Paper speed</span><select id="e-cSpeed"><option value="25">25 mm/s</option><option value="50">50 mm/s</option><option value="auto">Not sure</option></select></label>
+    <label class="f"><span>K⁺ (mmol/L)</span><input id="e-cK" type="number" inputmode="decimal" step="0.1" placeholder="e.g. 4.2"></label>
+  </div>
+  <div class="surg" id="e-cSurg">
+    <label class="tog"><input type="checkbox" id="e-cSurgOn">Recent cardiac surgery</label>
+    <div class="fields" id="e-cSurgFields" hidden>
+      <label class="f"><span>Operation</span><select id="e-cOp"><option value="">—</option><option value="cabg">CABG</option><option value="avr">AVR / aortic root</option><option value="mv">Mitral repair / replacement</option><option value="tv">Tricuspid surgery</option><option value="multi">Combined CABG + valve</option><option value="myectomy">Septal myectomy</option><option value="maze">Maze / LAA / atrial surgery</option><option value="aorta">Aortic dissection / arch</option><option value="tx">Heart transplant</option><option value="lvad">LVAD</option><option value="tavi">TAVI</option><option value="thoracic">Thoracic (lobectomy / pneumonectomy / oesophagectomy)</option><option value="other">Other cardiac</option></select></label>
+      <label class="f"><span>Post-op day</span><input id="e-cPod" type="number" inputmode="numeric" min="0" placeholder="0 = day of surgery"></label>
+      <label class="f"><span>Bypass</span><select id="e-cCpb"><option value="">—</option><option>On-pump, cardioplegic arrest</option><option>On-pump, beating heart</option><option>Off-pump</option></select></label>
+      <label class="f"><span>Epicardial wires</span><select id="e-cWires"><option value="">—</option><option>None</option><option>In situ, not pacing</option><option>Pacing AAI</option><option>Pacing DDD</option><option>Pacing VVI</option><option>Removed</option></select></label>
+      <label class="f"><span>Pre-op rhythm</span><select id="e-cPreRhythm"><option value="">—</option><option>Sinus</option><option>AF</option><option>Paced (PPM)</option><option>Pre-existing BBB</option><option>Unknown</option></select></label>
+      <label class="f"><span>Chest</span><select id="e-cChest"><option value="">—</option><option>Closed, drains in</option><option>Closed, drains out</option><option>Open chest</option><option>Surgical emphysema</option></select></label>
+    </div>
+    <div class="expect" id="e-cExpect" hidden></div>
+  </div>
+  <label class="f" style="margin-top:10px"><span>Presentation, drugs, prior ECG findings</span><textarea id="e-cNotes" placeholder="e.g. New irregular rhythm on telemetry, on amiodarone. Prior ECG: sinus, RBBB."></textarea></label>
+  <div class="row">
+    <button class="btn primary" id="e-readBtn" disabled>Read ECG</button>
+    <button class="btn danger" id="e-stopBtn" hidden>Stop</button>
+  </div>
+</div>
+
+<div class="step" id="e-resultStep" hidden>
+  <h2><b>4</b> Interpretation</h2>
+  <div class="think" id="e-think" hidden></div>
+  <div class="link" id="e-linkA"></div>
+  <div id="e-result"></div>
+  <div class="row" id="e-resultRow" hidden>
+    <button class="btn primary" id="e-copyScan">Copy report</button>
+    <button class="btn" id="e-toRead">Check it by hand</button>
+    <button class="btn" id="e-again2">Read again</button>
+  </div>
+  <h3 class="sub" id="e-chatHead" hidden>Ask about this ECG</h3>
+  <div class="chat" id="e-chat"></div>
+  <div class="row" id="e-chatRow" hidden>
+    <input id="e-q" placeholder="e.g. Could this be Mobitz II? Is the QT safe for sotalol?" style="flex:1;min-width:200px;font:15px/1.3 var(--sans)">
+    <button class="btn" id="e-ask">Ask</button>
+  </div>
+  <p class="hint">Photo interpretation is an aid for a clinician, not a device reading. Measurements from a photograph are approximate; confirm intervals on the machine printout, repeat the ECG if quality is poor, and act on the patient, not the picture.</p>
+</div>
+
+</section>
+
+<!-- ============ READ ============ -->
+<section class="tab" id="e-tab-read" role="tabpanel" hidden>
+
+<div class="step">
+  <h2><b>0</b> Context</h2>
+  <div class="surg" id="e-rSurg">
+    <label class="tog"><input type="checkbox" id="e-rSurgOn">Recent cardiac surgery</label>
+    <div class="fields" id="e-rSurgFields" hidden>
+      <label class="f"><span>Operation</span><select id="e-rOp"><option value="">—</option><option value="cabg">CABG</option><option value="avr">AVR / aortic root</option><option value="mv">Mitral repair / replacement</option><option value="tv">Tricuspid surgery</option><option value="multi">Combined CABG + valve</option><option value="myectomy">Septal myectomy</option><option value="maze">Maze / LAA / atrial surgery</option><option value="aorta">Aortic dissection / arch</option><option value="tx">Heart transplant</option><option value="lvad">LVAD</option><option value="tavi">TAVI</option><option value="thoracic">Thoracic (lobectomy / pneumonectomy / oesophagectomy)</option><option value="other">Other cardiac</option></select></label>
+      <label class="f"><span>Post-op day</span><input id="e-rPod" type="number" inputmode="numeric" min="0" placeholder="0 = day of surgery"></label>
+      <label class="f"><span>Bypass</span><select id="e-rCpb"><option value="">—</option><option>On-pump, cardioplegic arrest</option><option>On-pump, beating heart</option><option>Off-pump</option></select></label>
+      <label class="f"><span>Epicardial wires</span><select id="e-rWires"><option value="">—</option><option>None</option><option>In situ, not pacing</option><option>Pacing AAI</option><option>Pacing DDD</option><option>Pacing VVI</option><option>Removed</option></select></label>
+      <label class="f"><span>Pre-op rhythm</span><select id="e-rPreRhythm"><option value="">—</option><option>Sinus</option><option>AF</option><option>Paced (PPM)</option><option>Pre-existing BBB</option><option>Unknown</option></select></label>
+      <label class="f"><span>Chest</span><select id="e-rChest"><option value="">—</option><option>Closed, drains in</option><option>Closed, drains out</option><option>Open chest</option><option>Surgical emphysema</option></select></label>
+    </div>
+    <div class="expect" id="e-rExpect" hidden></div>
+  </div>
+</div>
+
+<div class="step">
+  <h2><b>1</b> Rate</h2>
+  <div class="grid">
+    <label class="f"><span>Large squares R–R</span><input id="e-rrBig" type="number" inputmode="decimal" step="0.5" min="0.5" placeholder="e.g. 4"></label>
+    <label class="f"><span>or QRS in 10 s</span><input id="e-qrs10" type="number" inputmode="numeric" min="0" placeholder="e.g. 12"></label>
+    <label class="f"><span>or HR directly</span><input id="e-hrDirect" type="number" inputmode="numeric" min="10" max="400" placeholder="bpm"></label>
+  </div>
+  <div class="out" id="e-rateOut"></div>
+</div>
+
+<div class="step">
+  <h2><b>2</b> Rhythm</h2>
+  <div class="grid">
+    <label class="f"><span>Regularity</span><select id="e-reg"><option value="">—</option><option>Regular</option><option>Regularly irregular</option><option>Irregularly irregular</option></select></label>
+    <label class="f"><span>P waves</span><select id="e-pw"><option value="">—</option><option>Present, upright I/II</option><option>Absent</option><option>Inverted II/III/aVF</option><option>Sawtooth (flutter)</option><option>Fibrillatory baseline</option></select></label>
+    <label class="f"><span>P : QRS</span><select id="e-pq"><option value="">—</option><option>1:1, every P conducts</option><option>Progressive PR prolongation then drop</option><option>Fixed PR, intermittent drop</option><option>Dissociated</option><option>2:1 conduction</option></select></label>
+  </div>
+  <div class="out" id="e-rhythmOut"></div>
+</div>
+
+<div class="step">
+  <h2><b>3</b> Axis</h2>
+  <div class="grid">
+    <label class="f"><span>Lead I net (mm)</span><input id="e-axI" type="number" inputmode="decimal" step="0.5" placeholder="+ up / − down"></label>
+    <label class="f"><span>Lead aVF net (mm)</span><input id="e-axF" type="number" inputmode="decimal" step="0.5" placeholder="+ up / − down"></label>
+  </div>
+  <div class="out" id="e-axisOut"></div>
+  <p class="hint">Net deflection = R height minus S depth. Degrees computed from I and aVF (orthogonal), rounded; treat as approximate.</p>
+</div>
+
+<div class="step">
+  <h2><b>4</b> Intervals</h2>
+  <div class="grid">
+    <label class="f"><span>PR (ms)</span><input id="e-pr" type="number" inputmode="numeric" step="10" placeholder="120–200"></label>
+    <label class="f"><span>QRS (ms)</span><input id="e-qrsd" type="number" inputmode="numeric" step="10" placeholder="&lt;120"></label>
+    <label class="f"><span>QT (ms)</span><input id="e-qt" type="number" inputmode="numeric" step="10" placeholder="measured"></label>
+    <label class="f"><span>Sex (QTc limit)</span><select id="e-sex"><option value="M">Male · 450</option><option value="F">Female · 460</option></select></label>
+  </div>
+  <div class="out" id="e-intOut"></div>
+  <p class="hint">QTc by Bazett, Fridericia, Framingham and Hodges. Bazett over-corrects above ~100 bpm and under-corrects below ~60; Fridericia is used outside 60–100. With QRS ≥120 ms the page also shows JTc and QTc − (QRS − 100). Limits: 450 M / 460 F; ≥480 repeated = LQTS; ≤340 short.</p>
+</div>
+
+<div class="step">
+  <h2><b>5</b> Morphology</h2>
+  <span class="chip" style="border-color:transparent;padding-left:0">ST elevation — tap leads</span>
+  <div class="leads" id="e-steLeads"></div>
+  <span class="chip" style="border-color:transparent;padding-left:0;margin-top:10px;display:inline-block">ST depression / T inversion — tap leads</span>
+  <div class="leads dep" id="e-stdLeads"></div>
+  <div class="out" id="e-stOut"></div>
+  <div class="link" id="e-linkB"></div>
+  <div class="grid" style="margin-top:12px">
+    <label class="f"><span>S in V1 (mm)</span><input id="e-sv1" type="number" inputmode="decimal" step="0.5"></label>
+    <label class="f"><span>Tallest R V5/V6 (mm)</span><input id="e-rv56" type="number" inputmode="decimal" step="0.5"></label>
+    <label class="f"><span>R in aVL (mm)</span><input id="e-ravl" type="number" inputmode="decimal" step="0.5"></label>
+    <label class="f"><span>S in V3 (mm)</span><input id="e-sv3" type="number" inputmode="decimal" step="0.5"></label>
+  </div>
+  <div class="out" id="e-lvhOut"></div>
+  <div class="checks" style="margin-top:12px" id="e-morphChecks">
+    <label><input type="checkbox" value="RBBB pattern (rSR′ V1, broad S I/V6)">RBBB pattern</label>
+    <label><input type="checkbox" value="LBBB pattern (broad notched R I/V6, QS/rS V1)">LBBB pattern</label>
+    <label><input type="checkbox" value="Pathological Q waves (≥40 ms and/or ≥25% of R, in 2 contiguous leads)">Pathological Q waves</label>
+    <label><input type="checkbox" value="Delta wave / short PR (pre-excitation)">Delta wave</label>
+    <label><input type="checkbox" value="Peaked T waves">Peaked T waves</label>
+    <label><input type="checkbox" value="Prominent U waves">U waves</label>
+    <label><input type="checkbox" value="Diffuse concave ST elevation with PR depression">Pericarditis pattern</label>
+    <label><input type="checkbox" value="S1Q3T3 / RV strain pattern">S1Q3T3</label>
+    <label><input type="checkbox" value="Low voltage (limb <5 mm, precordial <10 mm)">Low voltage</label>
+    <label><input type="checkbox" value="Poor R-wave progression">Poor R progression</label>
+    <label><input type="checkbox" value="Paced rhythm (pacing spikes)">Paced</label>
+    <label><input type="checkbox" value="Osborn (J) waves">Osborn waves</label>
+  </div>
+</div>
+
+<div class="step">
+  <h2><b>6</b> Report</h2>
+  <div class="report" id="e-report">Enter findings above; the report assembles here.</div>
+  <div class="row">
+    <button class="btn primary" id="e-copyBtn">Copy report</button>
+    <button class="btn danger" id="e-resetBtn">Clear</button>
+  </div>
+  <p class="hint">A systematic reading aid, not a diagnostic device. Treat the ECG in the clinical context and compare with the previous trace.</p>
+</div>
+
+</section>
+
+<!-- ============ REFERENCE ============ -->
+<section class="tab" id="e-tab-ref" role="tabpanel" hidden>
+<div class="filter" id="e-refFilter"></div>
+<div class="ref" id="e-refList"></div>
+<p class="hint">Criteria checked October 2026, and MI definitions updated December 2026, against ESC ACS 2023, Fifth Universal Definition of MI 2026, AHA/ACCF/HRS 2009 standardisation statements, ESC pacing 2021, ESC SVT 2019, ESC VA 2022, Resuscitation Council UK 2025, TIGHT K (JAMA 2024), LITFL and ECGpedia.</p>
+</section>
+
+</div>
+<div id="cards" hidden><h2>Flashcards</h2>
+<!-- ============ DRILL ============ -->
+<section class="tab" id="e-tab-drill">
+<div class="filter" id="e-deck"><button type="button" data-k="all" aria-pressed="true">All</button><button type="button" data-k="angio" aria-pressed="false">Angiogram</button><button type="button" data-k="ecg" aria-pressed="false">ECG</button></div>
+<div class="stats" id="e-drillStats"></div>
+<div class="card" id="e-card">
+  <div class="tag" id="e-cTag"></div>
+  <div class="q" id="e-cQ"></div>
+  <div class="a" id="e-cA" hidden></div>
+</div>
+<div class="row" id="e-drillRow">
+  <button class="btn primary" id="e-reveal">Reveal</button>
+  <button class="btn" id="e-again" hidden>Again</button>
+  <button class="btn" id="e-got" hidden style="border-color:var(--trace);color:var(--trace)">Got it</button>
+  <button class="btn" id="e-skip">Skip</button>
+</div>
+<p class="hint">Three-box Leitner: a card you miss returns soon; one you get moves back. Progress stays in this browser only.</p>
+</section>
+</div></div>
+<div id="method" hidden><nav class="toc" aria-label="Sections"><a href="#anatomy">Anatomy</a><a href="#views">Views</a><a href="#passes">Seven passes</a><a href="#stenosis">Stenosis</a><a href="#flow">Flow</a><a href="#medina">Bifurcations</a><a href="#culprit">Culprit</a><a href="#syntax">SYNTAX</a><a href="#summary">Report</a><a href="#grafts">Grafts</a><a href="#postcabg">After CABG, CTO</a><a href="#pitfalls">Pitfalls</a><a href="#updates">New guidance</a></nav>
 
 <section id="anatomy">
   <span class="eyebrow">Orientation</span>
@@ -514,12 +855,12 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
   <div class="tbl"><table>
     <thead><tr><th>Score</th><th>Tertile</th><th>Three-vessel / LM disease: where the evidence sits</th></tr></thead>
     <tbody>
-      <tr><td class="num">0 – 22</td><td>Low</td><td>PCI and CABG comparable for LM; CABG still favoured for 3VD in diabetics and low EF</td></tr>
-      <tr><td class="num">23 – 32</td><td>Intermediate</td><td>CABG favoured for 3VD; LM debated, Heart Team decision</td></tr>
+      <tr><td class="num">0 – 22</td><td>Low</td><td>Left main: CABG preferred, PCI an accepted alternative. Three-vessel with diabetes or low LVEF: CABG</td></tr>
+      <tr><td class="num">23 – 32</td><td>Intermediate</td><td>Left main: CABG preferred, PCI should be considered. Three-vessel: CABG favoured</td></tr>
       <tr><td class="num">≥ 33</td><td>High</td><td>CABG</td></tr>
     </tbody>
   </table></div>
-<div class="dg" data-d="wts"></div>  <p class="note">SYNTAX II adds age, creatinine clearance, LVEF, sex, COPD and peripheral vascular disease. Quote the anatomical score in the summary and keep the clinical factors in the sentence after it.</p>
+<div class="dg" data-d="wts"></div><h3>Stable disease: ESC 2024 classes</h3><div class="tbl"><table><thead><tr><th>Anatomy</th><th>CABG</th><th>PCI</th></tr></thead><tbody><tr><td style="white-space:normal">Left main, SYNTAX 0 to 22</td><td>I, preferred</td><td>I, if as complete</td></tr><tr><td style="white-space:normal">Left main, SYNTAX 23 to 32</td><td>I, preferred</td><td>IIa, if as complete</td></tr><tr><td style="white-space:normal">Multivessel with diabetes</td><td>I</td><td>IIa, very high surgical risk only</td></tr><tr><td style="white-space:normal">Three-vessel, no diabetes</td><td>I</td><td>I, if low to intermediate complexity, preserved LVEF and as complete</td></tr><tr><td style="white-space:normal">One or two vessels, proximal LAD</td><td>I</td><td>I</td></tr><tr><td style="white-space:normal">One or two vessels, no proximal LAD</td><td>IIb, if unsuitable for PCI</td><td>I, for symptoms</td></tr><tr><td style="white-space:normal">Multivessel, LVEF 35% or less</td><td>I</td><td>IIb, high surgical risk</td></tr></tbody></table></div><p class="note">From the <a href="https://academic.oup.com/ejcts/article/66/4/ezae360/7823197">EACTS summary of the 2024 ESC guideline</a>, for people fit for surgery unless stated.</p>  <p class="note">SYNTAX II adds age, creatinine clearance, LVEF, sex, COPD and peripheral vascular disease. Quote the anatomical score in the summary and keep the clinical factors in the sentence after it.</p>
 </section>
 
 <section id="summary">
@@ -569,6 +910,15 @@ Aortogram: mild root calcification, no porcelain aorta.</div>
   </div>
 </section>
 
+<section id="postcabg">
+  <span class="eyebrow">After surgery</span>
+  <h2>Reading grafts and chronic occlusions</h2>
+  <ul><li><b>Find every graft</b>: operation note first; look for markers/clips; aortography if a graft cannot be engaged: a flush occlusion leaves a stump or nothing</li><li><b>LIMA</b>: engage from the left subclavian (JR4/IM catheter); patency ~90–95% at 10 y. <b>String sign</b> = diffusely narrow LIMA from competitive flow into a non-critical native LAD, not a graft failure to treat</li><li><b>SVG</b>: 10–25% fail in year 1 (thrombosis, anastomotic intimal hyperplasia), then ~2–5%/year atherosclerosis; 50% occluded at 10 y. Degenerated SVG = diffuse, friable disease: high embolic risk for PCI, redo-CABG consideration</li><li><b>Radial</b>: spasm-prone at angiography (give verapamil/GTN); patency depends on target stenosis ≥70%</li><li><b>Anastomotic stenosis</b> (distal) vs body vs proximal aortic: location changes management (PCI of anastomosis vs native vessel)</li><li><b>Native vessel</b> beyond a patent graft usually progresses to occlusion; report native disease for completeness but grafted territory is what matters</li><li><b>Redo decisions</b>: patent LIMA–LAD is the strongest reason to avoid redo sternotomy: consider PCI of other targets or MIDCAB/hybrid</li></ul>
+  <h3>How hard is this occlusion to open?</h3>
+  <p>J-CTO gives one point for each of these: 0 easy, 1 intermediate, 2 difficult, 3 or more very difficult.</p>
+  <div class="dg" data-d="jcto"></div>
+</section>
+
 <section id="pitfalls">
   <span class="eyebrow">Pitfalls</span>
   <h2>Where readings go wrong</h2><div class="dg" data-d="pit"></div>
@@ -585,7 +935,17 @@ Aortogram: mild root calcification, no porcelain aorta.</div>
   </div>
 </section>
 
-<footer>Grading systems: TIMI (TIMI Study Group 1985), Rentrop (1985), ACC/AHA lesion classification (1988, Ellis 1990 B1/B2 split), Medina (2006), SYNTAX (Sianos 2005; segment definitions from <a href="https://syntaxscore.org/index.php/tutorial/definitions/14-appendix-i-segment-definitions">syntaxscore.org</a>). Culprit definition: <a href="https://academic.oup.com/eurheartj/article-pdf/37/3/267/23493022/ehv320.pdf">ESC 2015 NSTE-ACS guideline</a>, section 5.6. Thresholds for revascularisation strategy follow the 2018 ESC/EACTS and 2021 ACC/AHA guidance. This is a reading aid, not a substitute for the Heart Team.</footer>
+<section id="updates">
+  <span class="eyebrow">Checked December 2026</span>
+  <h2>What changed in 2025 and 2026</h2>
+  <ul><li><strong>MI types 1 to 5 have gone.</strong> The <a href="https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag101/8766309?login=false">Fifth Universal Definition</a> (August 2026) uses primary, secondary and procedure-related MI. Dissection, embolism and spasm now count as primary MI, so look for them when there is no plaque culprit.</li>
+  <li><strong>MI after CABG is redefined.</strong> It covers a coronary complication within 30 days of any cardiac procedure, shown by angiography or new loss of wall motion or viable muscle. A troponin multiple alone no longer makes the diagnosis.</li>
+  <li><strong>Occlusion without ST elevation is recognised.</strong> The same document names Wellens, de Winter, posterior, Aslanger and Sgarbossa patterns.</li>
+  <li><strong>Intravascular imaging is a class 1 recommendation</strong> to guide PCI in complex ACS lesions, and complete revascularisation is advised for multivessel disease in both STEMI and NSTE-ACS (<a href="https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009">ACC/AHA 2025</a>).</li>
+  <li><strong>Poor LV with multivessel disease.</strong> If the Heart Team chooses revascularisation at an LVEF of 35% or less, CABG should be the first choice (<a href="https://doi.org/10.1093/eurheartj/ehag100">ESC heart failure guideline 2026</a>).</li></ul>
+</section>
+
+<footer>Grading systems: TIMI (TIMI Study Group 1985), Rentrop (1985), ACC/AHA lesion classification (1988, Ellis 1990 B1/B2 split), Medina (2006), SYNTAX (Sianos 2005; segment definitions from <a href="https://syntaxscore.org/index.php/tutorial/definitions/14-appendix-i-segment-definitions">syntaxscore.org</a>). Culprit definition: <a href="https://academic.oup.com/eurheartj/article-pdf/37/3/267/23493022/ehv320.pdf">ESC 2015 NSTE-ACS guideline</a>, section 5.6. Thresholds for revascularisation strategy follow the 2018 ESC/EACTS and 2021 ACC/AHA guidance, with the later changes listed above. This is a reading aid, not a substitute for the Heart Team.</footer>
 </div>
 </main>
 <script>
@@ -678,18 +1038,19 @@ const ECG=[['','Not entered'],['none','Normal or not localising'],
  ['ant','ST elevation V1 to V4',['6','7'],['5','8','9']],['antp','ST elevation V1 to V4 plus aVR or aVL, inferior depression',['6'],['5','7']],
  ['hl','High lateral: I and aVL, with or without V2',['9','12','12a'],['6','10','11']],['lat','Lateral: V5 and V6, with or without I and aVL',['11','12','12a','12b'],['8','9','10','13','14']],
  ['infR','Inferior, III higher than II, aVL depressed',['1','2','3'],['4','11','13','15','16']],['infC','Inferior, II equal to or higher than III, aVL not depressed',['11','12a','13'],['1','2','3','4','8','12b','14','15','16']],
+ ['inf','Inferior, artery not clear from the ECG',['1','2','3','11','12a','13'],['4','8','12b','14','15','16']],
  ['rv','Inferior with V1 or V4R elevation',['1'],['2']],['post','Posterior: V1 to V3 depression, V7 to V9 elevation',['11','12a','12b','13','14'],['1','2','3','15','16']],
  ['diff','Widespread ST depression with aVR elevation',['5','6'],ALL],['wel','Wellens or de Winter pattern in V2 to V4',['6'],['7']]];
 const WMA=[['','Not known'],['none','None new, or global only'],['ant','Anterior, septal or apical',['6','7'],['5','8','9','10']],['inf','Inferior',['1','2','3','4'],['8','11','13','15','16']],['lat','Lateral or posterolateral',['11','12','12a','12b','14'],['5','9','10','13','16']]];
 const PRES=[['','Not entered'],['stemi','STEMI'],['nstemi','NSTEMI'],['ua','Unstable angina'],['arrest','Cardiac arrest or shock'],['stable','Stable angina or pre-op work-up']];
-const FEAT=[['thr','Filling defect (thrombus)'],['cut','Abrupt squared or convex cut-off'],['ulc','Ulceration'],['irr','Irregular or overhanging edges'],['dis','Dissection'],['haze','Haziness'],['stain','Contrast hang-up'],['bridgecol','Bridging collaterals'],['taper','Tapered chronic stump'],['calc','Heavy calcium'],['stent','Within a stent'],['spasm','Possible spasm'],['mb','Narrows in systole only']];
+const FEAT=[['thr','Filling defect (thrombus)'],['cut','Abrupt squared or convex cut-off'],['ulc','Ulceration'],['irr','Irregular or overhanging edges'],['dis','Dissection'],['haze','Haziness'],['stain','Contrast hang-up'],['bridgecol','Bridging collaterals'],['taper','Tapered chronic stump'],['calc','Heavy calcium'],['stent','Within a stent'],['spasm','Possible spasm'],['mb','Narrows in systole only'],['bif','At a bifurcation'],['ost','Ostial'],['long','Longer than 20 mm'],['tort','Severe tortuosity'],['diff','Diffuse or small vessel']];
 const fName=Object.fromEntries(FEAT);
 const VIEWS=['Projection not set','RAO cranial','AP cranial','LAO cranial','RAO straight','AP','LAO straight','RAO caudal','AP caudal','LAO caudal (spider)','Lateral'],VES=['Artery not set','Left coronary','Right coronary','Arterial graft','Vein graft','Aortogram or LV'];
 const opts=(a,v)=>a.map(x=>Array.isArray(x)?x:[x,x]).map(([k,l])=>`<option value="${esc(k)}"${k===v?' selected':''}>${esc(l)}</option>`).join('');
 $('c-pres').innerHTML=opts(PRES);$('c-ecg').innerHTML=opts(ECG.map(e=>e.slice(0,2)));$('c-wma').innerHTML=opts(WMA.map(e=>e.slice(0,2)));$('view').innerHTML=opts(VIEWS);$('vessel').innerHTML=opts(VES);
 
 // ---------- state ----------
-let runs=[],cur=null,fi=0,playing=false,tool='',enh=false,inv=false,zoom=1,pan=[.5,.5],hi=null,uid=1,lesions=[],demo=true,sample=null,maxImg=0,ctl=null,drag=null,split=[null,null];
+let ecgNote=null,runs=[],cur=null,fi=0,playing=false,tool='',enh=false,inv=false,zoom=1,pan=[.5,.5],hi=null,uid=1,lesions=[],demo=true,sample=null,maxImg=0,ctl=null,drag=null,split=[null,null];
 const msg=(t,id='work-msg')=>{$(id).textContent=t};
 
 const unc=()=>{$('anon').checked=false};
@@ -819,8 +1180,31 @@ $('s0').onclick=()=>{split[0]=fi;panels()};$('s1').onclick=()=>{split[1]=fi;pane
 $('splitGo').onclick=async()=>{const r=cur,a=r.t0+split[0]*r.dt,b=r.t0+(split[1]+1)*r.dt;$('splitGo').disabled=true;try{const n=await loadVideo(r.file,a,b);n.long=false;n.masks=r.masks.map(m=>[...m]);unc();analyse(n);runs.splice(runs.indexOf(r)+1,0,n);msg('Added as its own run. Remove the original once you have split out every injection.');choose(n)}catch(e){msg("Couldn't split that section: "+e.message)}};
 $('qcaUse').onclick=()=>{const l=lesions.find(x=>x.id==$('qcaTo').value),o=qcaOf(cur);if(l&&o.ds!=null){l.sten=Math.round(o.ds);l.qca={ds:l.sten,mld:o.mld,ref:o.ref};board()}};
 
+// ---------- link between the ECG page and the ranking ----------
+const LINK=window.angioLink={};
+// turns lead findings into one of the ECG choices above; says so when it can't
+LINK.pattern=({ste=[],std=[],twi=[],order=null,text='',source='12-lead'})=>{
+  const U=new Set(ste),X=new Set(std),D=new Set([...std,...twi]),n=(s,...a)=>a.filter(x=>s.has(x)).length,out=(code,text,extra)=>({code,title:code==='none'?'Not localising':label(ECG,code),text,warn,...extra});
+  const said=re=>{const m=text.match(re);return m&&!/\b(no|not|without|exclude[sd]?|against)\b[^.]*$/i.test(text.slice(0,m.index))};
+  let warn='';if(said(/\bLBBB\b|left bundle|\bpaced\b|ventricular pacing/i))warn='Left bundle branch block or pacing makes ST territory unreliable. Use the modified Sgarbossa criteria.';else if(said(/\bLVH\b|pre-?excitation|\bWPW\b|delta wave/i))warn='LVH or pre-excitation can mimic ST change. Check against an old ECG.';
+  if(source&&source!=='12-lead')return{title:'Needs a 12-lead',text:"A monitor or rhythm strip can't show which artery is involved. Record a 12-lead.",warn:''};
+  const inf=n(U,'II','III','aVF')>=2,ant=n(U,'V1','V2','V3','V4')>=2;
+  if(inf&&n(U,'V2','V3','V4')>=2)return{title:'Two territories are up',text:'Inferior and anterior leads together suggest an LAD that wraps the apex, more than one culprit, or a diffuse cause such as pericarditis. Choose the ECG pattern yourself.',warn};
+  if(inf){if(U.has('V4R')||(U.has('V1')&&!U.has('V2')))return out('rv','Inferior elevation with a right-sided lead up points to the proximal RCA. Avoid nitrates.');
+    const r=(order==='III>II')+D.has('aVL'),x=(order==='II>=III')+(n(U,'V5','V6')>0);
+    return r>x?out('infR','III above II, or aVL down, favours the RCA. Record V4R.'):x>r?out('infC','II at or above III, or lateral leads up, favours the circumflex.'):out('inf',"The signs that separate RCA from circumflex are missing or disagree. Compare III with II, look at aVL, and record V4R and V7 to V9.")}
+  if(n(X,'I','II','III','aVL','aVF','V1','V2','V3','V4','V5','V6')>=6&&(U.has('aVR')||U.has('V1')))return out('diff','Widespread depression with aVR up suggests left main, proximal LAD or multivessel ischaemia, or a supply problem such as bleeding or a fast rhythm.');
+  if(!ant&&said(/wellens|de winter/i))return out('wel','This pattern points to the proximal LAD even without ST elevation.');
+  if(ant)return(U.has('aVR')||U.has('aVL'))&&n(D,'II','III','aVF')?out('antp','Anterior elevation with aVR or aVL up and inferior depression points above the first septal or diagonal.'):out('ant','Anterior elevation points to the LAD.');
+  if(U.has('I')&&U.has('aVL'))return n(U,'V5','V6')?out('lat','Lateral elevation points to the circumflex, a marginal or a diagonal.'):out('hl','High lateral elevation points to the first diagonal, ramus or a high marginal.');
+  if(n(U,'V5','V6')>=2)return out('lat','Lateral elevation points to the circumflex, a marginal or a diagonal.');
+  if(n(U,'V7','V8','V9')||n(X,'V1','V2','V3')>=2)return out('post',n(U,'V7','V8','V9')?'Posterior leads are up: look at the circumflex and marginals first.':'V1 to V3 depression may be a posterior infarct. Confirm with V7 to V9 before relying on it.');
+  if(!ste.length&&!D.size)return null;
+  return out('none',"These changes don't pick out one artery.")};
+LINK.use=(code,text,by)=>{if(demo){const k=LINK.reset;LINK.reset=null;clearAll();LINK.reset=k}$('c-ecg').value=code;ecgNote={text:text.slice(0,400),by};board();location.hash='workbench';route();msg('ECG added to the clinical picture.');setTimeout(()=>$('verdict').scrollIntoView({block:'center'}))};
+
 // ---------- culprit reasoning ----------
-const ctx=()=>({pres:$('c-pres').value,dom:$('c-dom').value,ecg:$('c-ecg').value,wma:$('c-wma').value});
+const ctx=()=>({pres:$('c-pres').value,dom:$('c-dom').value,ecg:$('c-ecg').value,wma:$('c-wma').value,dm:$('c-dm').value,ef:$('c-ef').value});
 function territory(tab,key,seg,dom){const e=tab.find(x=>x[0]===key);if(!e||!e[2]||/G/.test(seg))return null;let[a,b]=[e[2],e[3]];
   if(dom==='L'&&/^inf|^rv/.test(key)&&artery(seg)==='RCA')return 0;if(dom==='L'&&/^inf/.test(key)&&['11','13','15'].includes(seg))return 2;
   return a.includes(seg)?2:b.includes(seg)?1:0}
@@ -849,6 +1233,24 @@ function verdictOf(R){const c=ctx(),lead=R.filter(x=>x.a.k===4),ar=[...new Set(l
   if(lead.length)return[segName[lead[0].l.seg],`Leading culprit candidate: ${lead[0].a.acute.join(', ')}.${un(lead[0])}`,1];
   const p=R.filter(x=>x.a.k>=2);if(p.length)return['Culprit not established',`Strongest possibility: ${segName[p[0].l.seg]}. It does not have two acute features in a matching territory. Look again in an orthogonal view, then consider OCT or IVUS.${un(p[0])}`,0];
   return['No culprit identified','Recheck branch ostia, flush occlusions and grafts. Then consider spasm, embolism, dissection, takotsubo and myocarditis; OCT and cardiac MRI help.',0]}
+
+// ---------- approximate SYNTAX and treatment pointers, from confirmed lesions ----------
+const WT={1:[1,0],2:[1,0],3:[1,0],4:[1,0],16:[.5,0],5:[5,6],6:[3.5,3.5],7:[2.5,2.5],8:[1,1],9:[1,1],10:[.5,.5],11:[1.5,2.5],12:[1,1],'12a':[1,1],'12b':[1,1],13:[.5,1.5],14:[.5,1],15:[0,1]};
+function syntaxOf(ls,dom){let t=0;for(const l of ls){if(/G/.test(l.seg)||l.sten<50||l.f.includes('mb')||l.f.includes('spasm'))continue;const F=k=>l.f.includes(k),w=WT[l.seg][dom==='L'?1:0],occ=l.sten>=100;if(!w)continue;
+  t+=w*(occ?5:2)+(occ&&isChronic(l)?1:0)+(occ&&F('bridgecol')?1:0)+(F('bif')?1:0)+(F('ost')&&['1','5'].includes(l.seg)?1:0)+(F('tort')?2:0)+(F('long')&&!occ?1:0)+(F('calc')?2:0)+(F('thr')?1:0)+(F('diff')?1:0)}return t}
+function plan(){const c=ctx(),ls=lesions.filter(l=>l.status==='ok'),nat=ls.filter(l=>!/G/.test(l.seg)&&!l.f.includes('mb')&&!l.f.includes('spasm')),sc=syntaxOf(ls,c.dom),lm=nat.some(l=>l.seg==='5'&&l.sten>=50),V=[...new Set(nat.filter(l=>l.seg!=='5'&&l.sten>=70).map(l=>artery(l.seg)))],plad=nat.some(l=>l.seg==='6'&&l.sten>=70),mid=nat.filter(l=>l.seg!=='5'&&l.sten>=50&&l.sten<70),graft=ls.some(l=>/G/.test(l.seg)),ef=c.ef===''?null:+c.ef,P=[],G=[];
+  const n=V.length,multi=lm||n>=2;
+  if(['stemi','nstemi','ua','arrest'].includes(c.pres)&&(n||lm))P.push('Acute event: deal with the culprit first. The classes below are for stable disease and guide what comes after.');
+  if(graft)P.push('Previous CABG: SYNTAX was not designed for grafted patients, so ignore the score. A patent LIMA to the LAD is a strong reason to avoid a redo.');
+  if(ef!=null&&ef<=35&&multi)P.push('LVEF 35% or less: if the Heart Team chooses revascularisation, CABG is first choice. PCI may be considered at high surgical risk (IIb).');
+  if(lm)P.push(sc<=22?'Left main, low complexity: CABG preferred (I). PCI is an alternative if it can be as complete (I).':sc<=32?'Left main, intermediate complexity: CABG preferred (I). PCI should be considered if it can be as complete (IIa).':'Left main, high complexity: CABG (I).');
+  if(c.dm==='Y'&&n>=2)P.push('Diabetes with multivessel disease: CABG over PCI (I). PCI only at very high surgical risk (IIa).');
+  else if(n===3)P.push(sc<=32?'Three-vessel disease: CABG (I). PCI if complexity is low to intermediate, LV function is preserved and it can be as complete (I).':'Three-vessel disease, high complexity: CABG (I).');
+  else if(n&&!lm)P.push(plad?'One or two vessels with proximal LAD: CABG or PCI (I). CABG if the lesion suits PCI poorly (I).':'One or two vessels without proximal LAD: PCI for symptoms (I). CABG if unsuitable for PCI (IIb).');
+  if(mid.length)P.push(`Test before treating: ${mid.map(l=>segName[l.seg]+' '+l.sten+'%').join(', ')}. FFR 0.80 or less, or iFR 0.89 or less, is significant.`);
+  if(multi||n){if(V.includes('LAD')||lm)G.push('LIMA to the LAD, beyond the disease');if(V.includes('Circumflex')||lm)G.push('Radial or vein to the best marginal');if(V.includes('RCA'))G.push(c.dom==='L'?'RCA is non-dominant: rarely worth a graft':'Vein or radial to the PDA')}
+  return{sc,n,lm,V,P,G,graft,any:nat.length>0}}
+function drawPlan(){const p=plan();$('plan').innerHTML=!p.any&&!p.graft?'<p class="note">Confirm a lesion to see this.</p>':`<div class="nums">${num(p.graft?'n/a':Math.round(p.sc*2)/2,'approximate SYNTAX')}${num(p.n,'vessels at 70% or more')}${num(p.lm?'Yes':'No','left main 50% or more')}</div><ul>${p.P.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.G.length?`<p><strong>If surgery:</strong> ${esc(p.G.join('; '))}. Each target needs to be 1.5 mm or more. Radial grafts need a native stenosis of at least 70%, and nearer 90% in the RCA.</p>`:''}`}
 
 // ---------- board ----------
 // ---------- diagrams: every drawing below is computed here; dye is dark, plaque sand, clot orange ----------
@@ -896,9 +1298,13 @@ D.flow=()=>`<ol class="algo"><li><b>Is this an acute event?</b><span>If not, sto
 const LEADS=['I','aVR','V1','V4','II','aVL','V2','V5','III','aVF','V3','V6'];
 const lead=(n,s,x,y)=>{const c=s>0?CLOT:s<0?VEIN:'#b9bec6',st=s*8;return`<rect x="${x}" y="${y}" width="46" height="36" fill="${s>0?'#fdeee6':s<0?'#e9eef9':'#fff'}" stroke="#e3e6ea"/>`+tx(x+4,y+11,n,'#15181d','start',9.5)+ln(`M${x+4} ${y+26}h6l2-3 2 3h3l1.5 3 2.5-15 2.5 15 1.5 ${-3-st}h7q3-5 6 0 1 ${st} 3 ${st}h4`,c,1.5)};
 const EP=[['Anterior','ant',{V1:1,V2:1,V3:1,V4:1}],['Proximal LAD','antp',{V1:1,V2:1,V3:1,V4:1,aVL:1,aVR:1,II:-1,III:-1,aVF:-1}],['High lateral','hl',{I:1,aVL:1,V2:1,III:-1,aVF:-1}],['Inferior, RCA pattern','infR',{II:.6,III:1,aVF:1,I:-1,aVL:-1}],['Inferior plus right ventricle','rv',{II:.6,III:1,aVF:1,aVL:-1,I:-1,V1:1,V4R:1}],['Inferior, circumflex pattern','infC',{II:1,III:.7,aVF:1,V5:1,V6:1}],['Posterior','post',{V1:-1,V2:-1,V3:-1,V8:1}],['Wide ST depression, aVR up','diff',{I:-1,II:-1,aVL:-1,V3:-1,V4:-1,V5:-1,V6:-1,aVR:1,V1:.6}]];
-D.ecg=()=>EP.map(([n,k,m])=>{const e=ECG.find(x=>x[0]===k),L=[...LEADS,...['V4R','V8'].filter(q=>m[q])];const t=$('tree').cloneNode(true);t.removeAttribute('id');t.setAttribute('class','mini');t.querySelectorAll('text.nm,text.lbl').forEach(q=>q.remove());t.querySelectorAll('[data-seg]').forEach(g=>{const s=g.dataset.seg;if(!e[2].includes(s))g.remove();else{g.firstChild.setAttribute('r',22);g.firstChild.setAttribute('style','fill:'+CLOT);g.lastChild.setAttribute('style','font-size:20px;fill:#fff');g.lastChild.setAttribute('dy',4)}});
- return`<figure class="ecg"><div><svg viewBox="0 0 190 ${L.length>12?152:114}" role="img" aria-label="${n} ECG pattern">${L.map((q,i)=>lead(q,m[q]||0,1+i%4*47,1+(i>>2)*37)).join('')}</svg>${t.outerHTML}</div><figcaption><b>${n}.</b> Look first at ${e[2].map(s=>segName[s].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase())).join(', ')}.</figcaption></figure>`}).join('');
+const leadGrid=(m,n)=>{const L=[...LEADS,...['V4R','V7','V8','V9'].filter(q=>m[q])];return`<svg viewBox="0 0 190 ${L.length>12?152:114}" role="img" aria-label="${n} ECG pattern">${L.map((q,i)=>lead(q,m[q]||0,1+i%4*47,1+(i>>2)*37)).join('')}</svg>`};
+const miniTree=segs=>{const t=$('tree').cloneNode(true);t.removeAttribute('id');t.setAttribute('class','mini');t.setAttribute('aria-label','Segments to look at first');t.querySelectorAll('text.nm,text.lbl').forEach(q=>q.remove());t.querySelectorAll('[data-seg]').forEach(g=>{if(!segs.includes(g.dataset.seg))g.remove();else{g.firstChild.setAttribute('style','r:22px;fill:'+CLOT);g.lastChild.setAttribute('style','font-size:20px;fill:#fff');g.lastChild.setAttribute('dy',4)}});return t.outerHTML};
+const lower=x=>segName[x].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase());
+D.ecg=()=>EP.map(([n,k,m])=>{const e=ECG.find(x=>x[0]===k);return`<figure class="ecg"><div>${leadGrid(m,n)}${miniTree(e[2])}</div><figcaption><b>${n}.</b> Look first at ${e[2].map(lower).join(', ')}.</figcaption></figure>`}).join('');
+LINK.figure=(code,{ste,std=[],twi=[]})=>{const m={};[...std,...twi].forEach(l=>m[l]=-1);ste.forEach(l=>m[l]=1);const e=ECG.find(x=>x[0]===code);return leadGrid(m,'This')+miniTree(e[2]||[])};
 D.cabg=()=>{const t=$('tree').cloneNode(true);t.removeAttribute('id');t.setAttribute('viewBox','40 -50 580 500');t.querySelectorAll('[data-seg],text').forEach(q=>q.remove());t.querySelectorAll('.v').forEach(q=>q.setAttribute('style','stroke:#b9bec6'));const s=ln('M455 -50C440 40 408 130 350 276',RCAc,8)+ln('M335 22C450 -36 585 60 530 214',VEIN,9)+ln('M262 24C120 20 90 330 196 384 232 398 268 384 296 354',VEIN,9)+[[374,150],[440,126],[187,200]].map(([x,y])=>`<g stroke="${CLOT}" stroke-width="6"><path d="M${x-10} ${y-10}L${x+10} ${y+10}M${x+10} ${y-10}L${x-10} ${y+10}"/></g>`).join('')+tx(300,52,'aorta','#4a515c','middle',15)+tx(446,-28,'LIMA to mid LAD',RCAc,'end',17,1)+tx(610,250,'vein to OM1',VEIN,'end',17,1)+tx(60,420,'vein to PDA',VEIN,'start',17,1);return`<figure class="wide">${t.outerHTML.replace('</svg>',s+'</svg>')}<figcaption><b>A standard three-vessel plan.</b> Each graft lands beyond the disease (orange crosses), on a target of at least 1.5 mm.</figcaption></figure>`};
+D.jcto=()=>P(tube(zero,zero,0,84)+ln('M112 40H160','#8b929d',18,'style="stroke-linecap:butt"'),'Blunt stump','No taper to aim the wire at.')+P(tube(x=>x>50?15*(x-50)/34:0,x=>x>50?15*(x-50)/34:0,0,84)+[88,96,104].map((x,i)=>`<rect x="${x}" y="${i%2?34:44}" width="7" height="4" fill="#6b7280"/>`).join('')+ln('M114 40H160','#8b929d',18,'style="stroke-linecap:butt"'),'Calcium','Any calcium within the occlusion.')+P(ln('M8 22H70',DYE,18,'style="stroke-linecap:butt"')+ln('M70 22L104 56',GREY,2,'stroke-dasharray="4 4"')+ln('M104 56L118 76','#8b929d',18,'style="stroke-linecap:butt"'),'Bend over 45°','Within the occluded stretch.')+P(tube(zero,zero,0,44)+ln('M126 40H160','#8b929d',30,'style="stroke-linecap:butt"')+arrow(84,62,48,62)+arrow(86,62,122,62)+tx(85,76,'20 mm or more'),'Length','Measured with collateral filling.')+P(ln('M10 40C50 30 70 50 88 40',LADc,3)+ln('M88 28L104 52M104 28L88 52',CLOT,4)+tx(80,72,'failed before'),'Previous failed attempt','One point, whatever the reason.');
 D.comp=()=>P(wall()+tube(sym(.85,48,12),sym(.85,48,12))+`<path d="M150 0C146 16 134 22 122 27" fill="none" stroke="${RCAc}" stroke-width="9"/>`,'Tight native lesion','The graft carries the flow and stays wide.')+P(wall()+tube(sym(.45,48,12),sym(.45,48,12))+`<path d="M150 0C146 16 134 22 122 27" fill="none" stroke="${RCAc}" stroke-width="2.6"/>`,'Moderate native lesion','The native artery competes. The LIMA can shrink to a string.');
 
 // ---------- 3D coronary model, projected at any C-arm angle ----------
@@ -947,30 +1353,31 @@ function board(){const R=ranked(),v=verdictOf(R);$('verdict').className=v[2]?'':
    <details ${l.open?'open':''}><summary>Edit findings</summary><div class="block"><div class="row"><label class="f">Segment<select data-e="seg" id="l${l.id}s">${opts(SEG.map(([k,n])=>[k,segLabel(k)]),l.seg)}</select></label><label class="f">Stenosis<select data-e="sten" id="l${l.id}n">${opts([...new Set([...ST,l.sten??70])].sort((x,y)=>x-y).map(n=>[String(n),n+'%']),String(l.sten??70))}</select></label></div>
    <div class="row"><label class="f">Flow beyond it<select data-e="timi" id="l${l.id}t">${opts([['','Not judged'],['0','TIMI 0'],['1','TIMI 1'],['2','TIMI 2'],['3','TIMI 3']],l.timi==null?'':String(l.timi))}</select></label><label class="f">Collaterals<select data-e="ren" id="l${l.id}r">${opts([['','Not judged'],['0','Rentrop 0'],['1','Rentrop 1'],['2','Rentrop 2'],['3','Rentrop 3']],l.ren==null?'':String(l.ren))}</select></label></div>
    <div class="chips">${FEAT.map(([k,n])=>`<button class="b" data-f="${k}" aria-pressed="${l.f.includes(k)}">${n}</button>`).join('')}</div><div class="row"><button class="b" data-a="del">Remove lesion</button></div></div></details></article>`).join('')||'<p class="note">Nothing listed yet.</p>';
-  panels();report();$('challenge').disabled=!sample||!lesions.length;show()}
+  panels();drawPlan();report();$('challenge').disabled=!sample||!lesions.length;show()}
 $('list').addEventListener('toggle',e=>{const a=e.target.closest('[data-l]'),l=a&&lesions.find(x=>x.id==a.dataset.l);if(l)l.open=e.target.open},true);
 $('list').addEventListener('change',e=>{const l=lesions.find(x=>x.id==e.target.closest('[data-l]')?.dataset.l),k=e.target.dataset.e;if(!l||!k)return;const id=e.target.id;if(k==='seg')l.seg=e.target.value;else l[k]=e.target.value===''?null:+e.target.value;if(k==='sten'){delete l.qca;l.src='me'}if(l.status==='new')l.status='ok';board();$(id)?.focus()});
 $('list').addEventListener('click',e=>{const b=e.target.closest('button'),l=b&&lesions.find(x=>x.id==b.closest('[data-l]').dataset.l);if(!l)return;const{a,f}=b.dataset;
   if(f){l.f=l.f.includes(f)?l.f.filter(x=>x!==f):[...l.f,f];if(l.status==='new')l.status='ok';board();document.querySelector(`[data-l="${l.id}"] [data-f="${f}"]`)?.focus()}
   if(a==='ok'||a==='no'){l.status=a;board()}if(a==='del'){lesions=lesions.filter(x=>x!==l);board()}
   if(a==='go'){const s=l.seen.find(s=>runs.some(r=>r.id===s.run));choose(runs.find(r=>r.id===s.run),s.frame);cv.scrollIntoView({block:'center'})}if(a==='zoom')secondLook(l)});
-['c-pres','c-dom','c-ecg','c-wma'].forEach(i=>$(i).onchange=board);
+['c-pres','c-dom','c-wma','c-dm','c-ef'].forEach(i=>$(i).onchange=board);$('c-ecg').onchange=()=>{ecgNote=null;board()};
 $('addSeg').innerHTML=opts([['','Add a lesion by name'],...SEG.map(([k])=>[k,segLabel(k)])]);$('addSeg').onchange=e=>{const v=e.target.value;e.target.value='';if(v)addLesion(v)};
 
 // ---------- report ----------
 const label=(t,k)=>(t.find(x=>x[0]===k)||[])[1];
 function report(){const R=ranked(),c=ctx(),ok=R.filter(x=>x.l.status==='ok'),nw=R.filter(x=>x.l.status==='new'),v=ok.length?verdictOf(ok):['not assessed','No finding has been confirmed yet.'],L=[];
   if(demo)L.push('EXAMPLE CASE, NOT A PATIENT','');
-  L.push(`Presentation: ${label(PRES,c.pres)}`,`ECG: ${label(ECG,c.ecg)}`,`Wall motion: ${label(WMA,c.wma)}`,`Dominance: ${{R:'right',L:'left',C:'co-dominant'}[c.dom]||'not recorded'}`);
+  L.push(`Presentation: ${label(PRES,c.pres)}`,`ECG: ${label(ECG,c.ecg)}`,...(ecgNote?[`ECG read (${ecgNote.by==='Claude'?'by Claude, accepted by reader':'by hand'}): ${ecgNote.text}`]:[]),`Wall motion: ${label(WMA,c.wma)}`,`Dominance: ${{R:'right',L:'left',C:'co-dominant'}[c.dom]||'not recorded'}`);
   const rs=runs.filter(r=>!r.demo);if(rs.length)L.push('Runs reviewed: '+rs.map((r,i)=>r.angle||(r.view!==VIEWS[0]?r.view:'run '+(i+1)+', projection not set')).join('; '));
   L.push('','Lesions');if(!ok.length)L.push('None confirmed.');
   const order=ALL;[...ok].sort((x,y)=>order.indexOf(x.l.seg)-order.indexOf(y.l.seg)).forEach(({l})=>L.push(`- ${segLabel(l.seg)}: ${l.sten}%${l.qca?` measured${l.qca.mld?`, minimum ${l.qca.mld.toFixed(1)} mm, reference ${l.qca.ref.toFixed(1)} mm`:''}`:l.src==='ai'?' (Claude\'s estimate, accepted by reader)':' by eye'}${l.timi!=null?`, TIMI ${l.timi}`:''}${l.ren!=null?`, Rentrop ${l.ren}`:''}${l.f.length?', '+l.f.map(k=>fName[k].toLowerCase()).join(', '):''}`));
   runs.forEach(r=>{const f=flowOf(r);if(f)L.push(`- TIMI frame count${r.view!==VIEWS[0]?` (${r.view})`:''}: ${Math.round(f.n)} at 30 fps${f.lad?`; ${Math.round(f.n/1.7)} if LAD`:''}`)});
   L.push('',`Culprit: ${v[0]}. ${v[1]}`);if(ok[0]&&ok[0].a.k>=2)ok[0].a.ev.forEach(([k,t])=>L.push(`  ${k==='for'?'For':k==='against'?'Against':'Note'}: ${t}`));
+  const pl=plan();if(ok.length){L.push('',`Extent: ${pl.n}-vessel disease at 70% or more${pl.lm?', with left main':''}${pl.graft?'':`; approximate SYNTAX ${Math.round(pl.sc*2)/2}`}`);if(c.ef)L.push(`LVEF ${c.ef}%`);if(c.dm)L.push(`Diabetes: ${c.dm==='Y'?'yes':'no'}`);pl.P.forEach(x=>L.push('- '+x))}
   if(nw.length)L.push('',`Not included: ${nw.length} finding${nw.length>1?'s':''} from Claude awaiting your confirmation (${nw.map(x=>segName[x.l.seg]).join(', ')}).`);
   $('rep').textContent=L.join('\n')}
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('rep').textContent);$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('rep'));$('copy').textContent='Selected, now copy'}setTimeout(()=>$('copy').textContent='Copy report',1600)};
-function clearAll(){stopPlay();runs.forEach(r=>r.close?.());runs=[];cur=null;lesions=[];demo=false;hi=null;['c-pres','c-dom','c-ecg','c-wma'].forEach(i=>$(i).value='');unc();$('chal').textContent='';msg('');msg('','ai-msg');drawRuns();drawCurve();board()}
+function clearAll(){stopPlay();runs.forEach(r=>r.close?.());runs=[];cur=null;lesions=[];demo=false;hi=null;ecgNote=null;LINK.reset?.();['c-pres','c-dom','c-ecg','c-wma','c-dm','c-ef'].forEach(i=>$(i).value='');unc();$('chal').textContent='';msg('');msg('','ai-msg');drawRuns();drawCurve();board()}
 $('clear').onclick=clearAll;
 
 // ---------- Claude ----------
@@ -1045,15 +1452,679 @@ async function startDemo(){const r=makeDemo();analyse(r);runs=[r];const L=r.lad,
   await measure(r,'ref',k,...across(.38,.034));await measure(r,'les',k,...across(r.LX,.03));
   const c=r.pt(k,L[Math.round(r.LX*n)]),o=qcaOf(r);
   lesions=[{id:uid++,seg:'7',sten:Math.round(o.ds||75),qca:o.ds?{ds:o.ds}:undefined,timi:2,ren:null,f:['thr','irr'],src:'me',status:'ok',seen:[{run:r.id,frame:k,box:[c[0]-.04,c[1]-.04,.08,.08]}]},{id:uid++,seg:'2',sten:100,timi:0,ren:3,f:['taper','bridgecol'],src:'me',status:'ok',seen:[]},{id:uid++,seg:'12a',sten:80,timi:3,ren:null,f:['calc'],src:'me',status:'ok',seen:[]}];
-  $('c-pres').value='stemi';$('c-ecg').value='ant';$('c-wma').value='ant';$('c-dom').value='R';choose(r,k);board()}
+  $('c-pres').value='stemi';$('c-ecg').value='ant';$('c-wma').value='ant';$('c-dom').value='R';$('c-dm').value='N';$('c-ef').value='45';choose(r,k);board()}
 
 // ---------- pages, saved state, start ----------
-function route(){const h=location.hash.slice(1),sec=h&&$('method').querySelector('section[id="'+CSS.escape(h)+'"]'),m=h==='method'||!!sec;$('workbench').hidden=m;$('method').hidden=!m;document.querySelectorAll('.tabs a').forEach(a=>a.toggleAttribute('aria-current',false));document.querySelector(`.tabs a[href="#${m?'method':'workbench'}"]`).setAttribute('aria-current','page');if(!m)show();return sec}
+function route(){const h=location.hash.slice(1),sec=h&&$('method').querySelector('section[id="'+CSS.escape(h)+'"]'),p=['ecg','cards'].includes(h)?h:h==='method'||sec?'method':'workbench';
+  for(const i of['workbench','ecg','method','cards'])$(i).hidden=i!==p;document.querySelectorAll('.tabs a').forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(p==='workbench')show();return sec}
 addEventListener('hashchange',()=>{const t=route();t?t.scrollIntoView():scrollTo(0,0)});addEventListener('resize',()=>show());
-const start=async d=>{route();if(d&&d.lesions&&!d.demo){demo=false;lesions=d.lesions.map(l=>({...l,seen:[]}));uid=Math.max(uid,...lesions.map(l=>l.id+1),1);for(const k in d.ctx)$('c-'+k).value=d.ctx[k];drawRuns();board();msg('The page updated. Your findings are kept; add the runs again to see them.')}else await startDemo()};
-window.claude?.hot?.snapshot?.(()=>({demo,ctx:ctx(),lesions:lesions.map(({seen,...l})=>l)}));
+const start=async d=>{route();if(d&&d.lesions&&!d.demo){demo=false;ecgNote=d.ecgNote||null;lesions=d.lesions.map(l=>({...l,seen:[]}));uid=Math.max(uid,...lesions.map(l=>l.id+1),1);for(const k in d.ctx)$('c-'+k).value=d.ctx[k];drawRuns();board();msg('The page updated. Your findings are kept; add the runs again to see them.')}else await startDemo()};
+window.claude?.hot?.snapshot?.(()=>({demo,ecgNote,ctx:ctx(),lesions:lesions.map(({seen,...l})=>l)}));
 panels();if(window.claude?.hot?.ready)window.claude.hot.ready(start);else start(window.claude?.hot?.data);
 }
+</script>
+<script>
+(()=>{const LINK=window.angioLink;
+// ---------- helpers ----------
+const E=document.getElementById('ecgroot'),hid=s=>s.replace(/#(?=[a-zA-Z])/g,'#e-'),$=s=>E.querySelector(hid(s)),$$=s=>[...E.querySelectorAll(hid(s))];
+const num=id=>{const v=parseFloat($('#'+id).value);return Number.isFinite(v)?v:null};
+const chip=(t,c='')=>`<span class="chip ${c}">${esc(t)}</span>`;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LEADS=['I','II','III','aVR','aVL','aVF','V1','V2','V3','V4','V5','V6','V4R','V7','V8','V9'];
+const TERR={inferior:['II','III','aVF'],septal:['V1','V2'],anterior:['V3','V4'],lateral:['I','aVL','V5','V6']};
+const RECIP={inferior:['I','aVL'],septal:[],anterior:['II','III','aVF'],lateral:['II','III','aVF']};
+const ADJ=[['II','III'],['II','aVF'],['III','aVF'],['I','aVL'],['V1','V2'],['V2','V3'],['V3','V4'],['V4','V5'],['V5','V6']];
+const contiguous=a=>ADJ.some(([x,y])=>a.includes(x)&&a.includes(y));
+
+// tabs
+function goTab(name){$$('nav [role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===name));
+  $$('#ecg section.tab'.replace('#ecg ','')).filter(s=>s.id!=='e-tab-drill').forEach(s=>s.hidden=s.id!=='e-tab-'+name);try{localStorage.setItem('lead2.tab',name)}catch(e){}}
+$$('nav [role=tab]').forEach(b=>b.addEventListener('click',()=>goTab(b.dataset.tab)));
+try{const t=localStorage.getItem('lead2.tab');if(t&&$(`[data-tab=${t}]`))goTab(t)}catch(e){}
+
+// ========== SCAN ==========
+let mode='12',photoFile=null,priorFile=null,sampleFn=null,lastJSON=null,ctl=null,turns=[];
+const HINTS={'12':'Lay the paper flat, fill the frame, avoid glare across the grid. Include the calibration pulse and the 25 mm/s label if visible.',
+  mon:'Photograph the monitor square-on with the brightness turned up. Include the HR readout and any frozen/alarm strip; a longer strip reads better than a few beats.',
+  strip:'Flatten the strip and capture at least 6–10 s. Keep the whole grid in focus; note the lead (usually II) if printed.'};
+$$('#mode button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;$$('#mode button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#modeHint').textContent=HINTS[mode]});
+const drop=$('#drop'),photo=$('#photo');
+drop.onclick=()=>photo.click();drop.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();photo.click()}};
+drop.ondragover=e=>{e.preventDefault()};drop.ondrop=e=>{e.preventDefault();const f=e.dataTransfer.files?.[0];if(f)setPhoto(f)};
+photo.onchange=()=>{if(photo.files[0])setPhoto(photo.files[0])};
+let pics=[],covering=false;
+async function makePic(f,label){const b=await createImageBitmap(f),k=Math.min(1,2600/Math.max(b.width,b.height)),src=document.createElement('canvas');src.width=Math.round(b.width*k);src.height=Math.round(b.height*k);src.getContext('2d').drawImage(b,0,0,src.width,src.height);
+  const c=document.createElement('canvas');c.className='ph';c.width=src.width;c.height=src.height;c.setAttribute('role','img');c.setAttribute('aria-label',label);const p={src,c,m:[],label};let s=null;
+  const at=e=>{const r=c.getBoundingClientRect();return[Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))]},box=(x,y)=>[Math.min(x[0],y[0]),Math.min(x[1],y[1]),Math.abs(x[0]-y[0]),Math.abs(x[1]-y[1])];
+  p.draw=t=>{const x=c.getContext('2d');x.drawImage(src,0,0);x.fillStyle='#000';for(const m of[...p.m,...(t?[t]:[])])x.fillRect(m[0]*c.width,m[1]*c.height,m[2]*c.width,m[3]*c.height)};
+  c.onpointerdown=e=>{if(!covering)return;s=at(e);try{c.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault()};c.onpointermove=e=>{if(s)p.draw(box(s,at(e)))};c.onpointercancel=()=>{s=null;p.draw()};
+  c.onpointerup=e=>{if(!s)return;const m=box(s,at(e));s=null;if(m[2]>.01&&m[3]>.01){p.m.push(m);p.t=Date.now();$('#anon').checked=false;gate()}p.draw()};p.draw();return p}
+const gate=()=>{$('#readBtn').disabled=!(sampleFn&&pics[0]&&$('#anon').checked)&&true};
+function showPics(){$('#pics').replaceChildren(...pics.flatMap(p=>{const n=document.createElement('span');n.className='hint';n.textContent=p.label;return[n,p.c]}));const on=!!pics.length;drop.hidden=on;for(const i of['retake','cover','uncover','coverHint'])$('#'+i).hidden=!on;$('#anonRow').hidden=!on||!sampleFn;$('#priorBtn').hidden=!on||!sampleFn;$('#anon').checked=false;pics.forEach(p=>p.c.classList.toggle('on',covering));gate()}
+async function setPhoto(f){try{pics[0]=await makePic(f,'This ECG');photoFile=f;showPics()}catch(e){$('#coverHint').hidden=false;$('#coverHint').textContent='That picture could not be opened. Try a JPEG or PNG.'}}
+$('#cover').onclick=()=>{covering=!covering;$('#cover').setAttribute('aria-pressed',covering);$('#cover').textContent=covering?'Done covering':'Cover details';pics.forEach(p=>p.c.classList.toggle('on',covering))};
+$('#uncover').onclick=()=>{const p=pics.filter(p=>p.m.length).sort((x,y)=>y.t-x.t)[0];if(p){p.m.pop();p.draw();$('#anon').checked=false;gate()}};$('#anon').onchange=gate;
+const cut=(p,x,w)=>new Promise((ok,no)=>{const c=document.createElement('canvas'),k=Math.min(1,1500/Math.max(p.c.width*w,p.c.height));c.width=Math.round(p.c.width*w*k);c.height=Math.round(p.c.height*k);c.getContext('2d').drawImage(p.c,p.c.width*x,0,p.c.width*w,p.c.height,0,0,c.width,c.height);c.toBlob(b=>b?ok(b):no({code:'image_rejected'}),'image/jpeg',.93)});
+let maxImgs=1,sent={halves:false,prior:false};
+async function shots(){const p=pics[0],q=pics[1],o=[await cut(p,0,1)],room=maxImgs-(q?1:0);sent={halves:mode==='12'&&p.c.width>p.c.height*1.15&&room>=3,prior:!!q&&maxImgs>1};if(sent.halves)o.push(await cut(p,0,.54),await cut(p,.46,.54));if(sent.prior)o.push(await cut(q,0,1));return o}
+const imgText=w=>`Image 1 is ${w}.${sent.halves?' Images 2 and 3 are enlarged left and right halves of image 1, the same recording: use them for measurements.':''}${sent.prior?` Image ${sent.halves?4:2} is the patient's PREVIOUS ECG for comparison; describe what has changed.`:''} Solid black boxes are privacy masks, not part of the trace.`;
+$('#retake').onclick=()=>photo.click();
+$('#priorBtn').onclick=()=>$('#prior').click();
+$('#prior').onchange=async()=>{const f=$('#prior').files[0];if(!f)return;try{pics[1]=await makePic(f,'Previous ECG');priorFile=f;showPics()}catch(e){}};
+
+(async()=>{
+  const s=await (window.claude?.use?.('sample')??Promise.resolve(null));
+  if(!s){$('#noSample').hidden=false;$('#readBtn').disabled=true;return}
+  const lim=await s.limits().catch(()=>null);
+  if(!lim?.images){$('#noSample').hidden=false;$('#noSample').textContent='This view cannot send images to Claude; use By hand to work through the ECG yourself.';return}
+  sampleFn=s;if(lim.images.mediaTypes?.length)photo.accept=lim.images.mediaTypes.join(',');
+  maxImgs=lim.images.maxCount||1;if(pics.length)showPics();
+})();
+
+
+// ---- post-cardiac-surgery expectations ----
+const OPS={
+ cabg:{name:'CABG',expect:['Diffuse concave ST change and PR depression (postpericardiotomy) from day 1–3','Non-specific T flattening/inversion, especially after cardioplegic arrest','Post-op AF peak day 2–3 (20–40%)','New incomplete/complete RBBB after RV vent or cannulation','Sinus brady or junctional rhythm on β-blocker / after cardioplegia','Transient low voltage with hypothermia, oedema and drains'],concern:['Territorial ST elevation with reciprocal change or new Q waves → graft occlusion / procedure-related MI: echo and angiography','Sustained VT or VF: ischaemia, K⁺/Mg²⁺','New high-grade AV block (uncommon after isolated CABG)','Low voltage + tachycardia + alternans → tamponade']},
+ avr:{name:'AVR / aortic root',expect:['LVH voltage with strain persists for months','New first-degree block or LBBB (annular debridement, septal oedema), often resolving by day 5','Postpericardiotomy ST/PR change','Post-op AF (up to ~50%)'],concern:['Complete heart block or Mobitz II → keep wires, observe ≥5 days (ESC 2021) before PPM; earlier if no escape','New RBBB + LAFB with 1° block after root/annular surgery: high CHB risk','Territorial STE: ostial coronary compromise after root replacement or reimplantation','Paced rhythm without capture: wire failure']},
+ mv:{name:'Mitral surgery',expect:['AF, atypical flutter or junctional rhythm (atriotomy, LA enlargement)','P mitrale persists','Postpericardiotomy ST/PR change','Transient first-degree block'],concern:['Inferior or lateral ST elevation → circumflex injury from annuloplasty sutures (posterior annulus): urgent echo/angiography','Complete heart block (less common than AVR but occurs with annular calcification)','Pre-excited or very fast AF with haemodynamic compromise']},
+ tv:{name:'Tricuspid surgery',expect:['First-degree block, junctional rhythm (AV node proximity)','RAE pattern, incomplete RBBB','AF/flutter'],concern:['Complete heart block → wires, ≥5 days observation; high PPM rate','Loss of atrial wire capture (RA wires fail first)']},
+ multi:{name:'CABG + valve',expect:['Union of CABG and valve expectations: postpericardiotomy change, AF, conduction delay','Longer cross-clamp: more T-wave change and low voltage early'],concern:['Territorial STE or new Q → graft or ostial problem','High-grade AV block','Tamponade pattern']},
+ myectomy:{name:'Septal myectomy',expect:['New LBBB is expected (septal resection)','Pre-existing LVH and deep lateral q waves of HCM persist','Prolonged QTc early'],concern:['Complete heart block, especially with pre-existing RBBB (needs PPM in ~5–10%)','Sgarbossa-positive change on the new LBBB → ischaemia','VT: HCM substrate']},
+ maze:{name:'Maze / atrial surgery',expect:['Junctional rhythm or sinus brady for days (atrial lesions), often requiring AAI/DDD pacing','Atypical flutter early is common and often transient','Low-amplitude or absent P waves'],concern:['Persistent sinus node dysfunction beyond weeks → PPM (ESC 2021: observe up to 6 weeks)','Pacing failure with no escape','Tamponade (LAA excision / atrial suture lines)']},
+ aorta:{name:'Aortic dissection / arch',expect:['Diffuse ST/T change after deep hypothermic circulatory arrest, Osborn waves while cold','Low voltage, bradycardia on rewarming','AF'],concern:['Inferior STE → RCA ostial involvement by dissection flap','Any territorial STE after root reimplantation','New CHB']},
+ tx:{name:'Heart transplant',expect:['Two sets of P waves if biatrial anastomosis (recipient P dissociated, non-conducted)','Sinus rate 90–110, no respiratory variation, no response to atropine (denervated)','Incomplete/complete RBBB common','Sinus node dysfunction early'],concern:['New low voltage or AF → rejection or effusion: echo, biopsy','Bradycardia needs isoprenaline/pacing, not atropine','Persistent SND → PPM after observation up to 6 weeks']},
+ lvad:{name:'LVAD',expect:['Low voltage QRS','Electrical interference artefact from the pump','Pre-existing LBBB/paced rhythm'],concern:['Sustained VT/VF may be tolerated haemodynamically but still needs treatment','Suction events causing ectopy → volume status','RV failure signs: RAD, RV strain']},
+ tavi:{name:'TAVI',expect:['New LBBB (common, especially self-expanding valves)','First-degree block'],concern:['High-degree or complete AV block → PPM after 24–48 h if persistent (ESC 2021)','New LBBB with QRS >150 ms or PR >240 ms, or progressing: prolonged monitoring/EP evaluation']},
+ thoracic:{name:'Thoracic surgery',expect:['Post-op AF 10–20% (more after pneumonectomy, oesophagectomy)','Right axis shift and poor R progression after right pneumonectomy / mediastinal shift','Low voltage with surgical emphysema','Lead placement altered by dressings and drains'],concern:['New RV strain pattern (RAD, TWI V1–V4, RBBB) with hypoxia → PE','Territorial STE in a patient with coronary disease','Rate >150 sustained or broad-complex tachycardia']},
+ other:{name:'Cardiac surgery',expect:['Postpericardiotomy ST/PR change','Post-op AF peak day 2–3','Transient conduction delay','Low voltage early'],concern:['Territorial STE / new Q','High-grade AV block','Tamponade pattern','Sustained VT']},
+};
+const WIRE_NOTE='Epicardial wires in situ: check capture threshold and sensitivity daily; thresholds rise day 3–7; atrial wires fail first; undersensing or failure to capture on the trace is a wire problem until proven otherwise.';
+function surgState(p){const on=$('#'+p+'SurgOn').checked;if(!on)return null;return{op:$('#'+p+'Op').value,pod:num(p+'Pod'),cpb:$('#'+p+'Cpb').value,wires:$('#'+p+'Wires').value,pre:$('#'+p+'PreRhythm').value,chest:$('#'+p+'Chest').value}}
+function surgText(s){if(!s)return'';const o=OPS[s.op];const bits=[o?`Operation: ${o.name}`:'Recent cardiac surgery (type not stated)',s.pod!==null?`post-op day ${s.pod}`:'',s.cpb,s.wires?`epicardial wires: ${s.wires}`:'',s.pre?`pre-op rhythm: ${s.pre}`:'',s.chest?`chest: ${s.chest}`:''].filter(Boolean).join('; ');
+  const ex=o?`\nExpected after this operation (do not over-call these): ${o.expect.join('; ')}.\nConcerning after this operation (flag explicitly): ${o.concern.join('; ')}.`:'';
+  return `\nPOST-OPERATIVE CONTEXT — ${bits}.${ex}${/In situ|Pacing/.test(s.wires)?'\n'+WIRE_NOTE:''}${s.pod!==null&&s.pod<=3?'\nEarly post-op (≤ day 3): postpericardiotomy ST/PR change, T-wave change, low voltage and AF are common; distinguish diffuse from territorial change and compare with the pre-op ECG if available.':''}${s.pod!==null&&s.pod>=5&&/block/i.test(s.pre)?'':''}
+Interpret every finding as expected-for-this-operation or concerning, and say which. Ask for the pre-operative ECG if a new BBB or Q wave cannot otherwise be dated.`;}
+function renderExpect(p){const s=surgState(p),el=$('#'+p+'Expect');$('#'+p+'SurgFields').hidden=!s;if(!s||!OPS[s.op]){el.hidden=true;el.innerHTML='';return}
+  const o=OPS[s.op];el.hidden=false;el.innerHTML=`<div class="ok"><span><b>Expected after ${esc(o.name)}:</b> ${esc(o.expect.join(' · '))}</span></div><div class="crit"><span><b>Concerning:</b> ${esc(o.concern.join(' · '))}</span></div>${/In situ|Pacing/.test(s.wires)?`<div class="ok"><span>${esc(WIRE_NOTE)}</span></div>`:''}`}
+['c','r'].forEach(p=>{$$('#'+p+'Surg input,#'+p+'Surg select').forEach(el=>el.addEventListener('input',()=>{renderExpect(p);if(p==='r')update()}));renderExpect(p)});
+
+function buildPrompt(){
+  const age=num('cAge'),sex=$('#cSex').value,speed=$('#cSpeed').value,k=num('cK'),notes=$('#cNotes').value.trim();
+  const ctx=[age?`Age ${age}`:'',sex?(sex==='M'?'male':'female'):'',k!==null?`K+ ${k} mmol/L`:'',speed==='auto'?'paper speed not stated — infer from the calibration pulse and QRS width':`paper speed ${speed} mm/s`].filter(Boolean).join('; ');
+  const what=mode==='12'?'a photograph of a 12-lead ECG printout':mode==='mon'?'a photograph of a bedside monitor or telemetry screen (one or more rhythm leads)':'a photograph of a single- or dual-lead rhythm strip';
+  const monExtra=mode!=='12'?`\nThis is a monitor/strip, not a 12-lead: do not report axis or territorial ST changes; concentrate on rate, regularity, P-wave relationship, QRS width, ectopy, pauses, pacing capture/sensing, and artefact. Monitor filters distort ST segments, so never call ischaemia from this trace; recommend a diagnostic-mode 12-lead if ischaemia is a question. Check that the displayed heart rate matches your own count (double-counting of T waves or pacing spikes, under-counting of small QRS).`:'';
+  return `You are assisting a cardiothoracic surgical registrar. ${imgText(what)}
+${ctx?`Clinical context: ${ctx}.`:''}${notes?`\nNotes from the clinician: ${notes}`:''}${surgText(surgState('c'))}${monExtra}
+
+Read it systematically. First establish calibration from the calibration pulse and grid (1 small square = 40 ms and 0.1 mV at 25 mm/s, 10 mm/mV; check for half-gain and 50 mm/s). Estimate rate from R-R spacing over the longest strip, not from any printed number unless the trace is unreadable. Rhythm: regularity, P morphology and PR relationship; before calling a pause, sinus arrest or AV block, look for a non-conducted premature P hidden in the preceding T wave (blocked PAC). Before calling VT, VF or asystole on a noisy trace, look for narrow QRS complexes marching through the noise at a regular interval, artefact confined to one lead group, and a flat line that may be a lead off. Axis from net QRS in I and aVF (indeterminate if both isoelectric). Measure PR, QRS and QT in the lead where each is longest and clearly seen; QT by the tangent method, excluding the U wave; compute QTc by Bazett and also Fridericia when rate is <60 or >100; if QRS ≥120 ms say QTc is unreliable and give JT. Judge ST at the J point relative to the PQ junction, naming only leads you can actually see (include V4R and V7 to V9 only if they are labelled on the print), and apply the age/sex thresholds (V2–V3: ≥2 mm men ≥40, ≥2.5 mm men <40, ≥1.5 mm women; other leads ≥1 mm; two contiguous leads; not valid with LVH or LBBB). With LBBB, RBBB or paced rhythm apply Smith-modified Sgarbossa and say that the block does not exclude occlusion if symptoms are ongoing. Look specifically for hyperacute T, de Winter, posterior (STD V1–V3 with upright T) and Wellens patterns and name them in red_flags. If there is inferior ST elevation, recommend V4R and V7–V9. If the print shows a monitor bandwidth (e.g. 0.5–40 Hz), is from a screen, or is heavily filtered, state that ST assessment is unreliable and lower confidence on ST calls. Check for lead reversal (inverted P and QRS in lead I; flat lead II) and high V1/V2 placement. If the photo is blurred, cropped, skewed, or has glare, say so and lower confidence rather than guess. Never invent a lead or a measurement you cannot see; use null.
+
+Reply with ONLY one JSON object, no prose outside it, in exactly this shape:
+{"quality":{"readable":true,"issues":["short strings"]},
+ "source":"12-lead"|"monitor"|"rhythm-strip"|"unknown",
+ "paper_speed_mm_s":25,
+ "rate_bpm":number|null,
+ "regularity":"regular"|"regularly irregular"|"irregularly irregular"|null,
+ "rhythm":"one line, e.g. Sinus rhythm with first-degree AV block",
+ "axis":{"degrees":number|null,"label":"Normal"|"Left axis deviation"|"Right axis deviation"|"Extreme axis"|"Not assessable"},
+ "intervals":{"pr_ms":number|null,"qrs_ms":number|null,"qt_ms":number|null,"qtc_ms":number|null,"qtc_method":"Bazett"|"Fridericia"|null},
+ "st_elevation_leads":["II","III","aVF"],
+ "st_depression_leads":[],
+ "t_inversion_leads":[],
+ "inferior_st_order":"III>II"|"II>=III"|null,
+ "morphology":["short findings: Q waves, BBB, LVH voltage, pacing, delta, U waves, hyperacute T, lead reversal, etc."],
+ "lead_placement_issue":"suspected reversal/misplacement, or null",
+ "ectopy_pauses":"ventricular/atrial ectopics, couplets, pauses, blocked beats — or null",
+ "comparison":"what changed from the previous ECG, or null",
+ "postop":{"expected":["findings explained by the recent operation"],"concerning":["findings NOT explained by it"]}|null,
+ "interpretation":"ONE sentence headline a consultant would say",
+ "red_flags":["only time-critical findings: STEMI/OMI pattern (incl. hyperacute T, de Winter, posterior, Wellens, Sgarbossa-positive BBB), VT, high-grade block, QTc>500, hyperkalaemia pattern, pre-excited AF, pacing failure, tamponade pattern"],
+ "differential":["ranked alternatives"],
+ "actions":["concrete next steps appropriate to this clinician: repeat ECG, posterior/right leads, bloods, cath lab call, pacing wires check, drug review, continuous monitoring"],
+ "confidence":"high"|"moderate"|"low",
+ "measurement_uncertainty":"e.g. ±20 ms on intervals from this image",
+ "limitations":"one or two sentences on what the photo did not allow",
+ "report":"a full formal report paragraph in UK style: Rate, Rhythm, Axis, Intervals, QRS morphology, ST/T, Conclusion"}`;
+}
+
+const copyFor=c=>({not_granted:'Reading needs permission to use Claude from this page.',sampling_disabled:'Claude is not available on this account.',rate_limited:'Too many reads just now; try again in a minute.',image_rejected:'That image could not be used; try a sharper JPEG or PNG.',images_unavailable:'This view cannot send images.',invalid_json:'The reply did not parse; tap Read again.',refused:'Claude declined to read this image.',upstream_error:'Connection problem; try again.',cancelled:''}[c]??'Something went wrong; try again.');
+
+async function readECG(){
+  if(!sampleFn||!pics[0]||!$('#anon').checked)return;
+  $('#resultStep').hidden=false;$('#result').innerHTML='';$('#linkA').innerHTML='';$('#resultRow').hidden=true;$('#chatHead').hidden=true;$('#chatRow').hidden=true;$('#chat').innerHTML='';turns=[];
+  const th=$('#think');th.hidden=false;th.innerHTML='<span class="pulse">●</span> Reading the trace…';
+  $('#readBtn').disabled=true;$('#stopBtn').hidden=false;ctl=new AbortController();
+  $('#resultStep').scrollIntoView({behavior:'smooth',block:'start'});
+  try{
+    const imgs=await shots();
+    lastJSON=await sampleFn.json(buildPrompt(),{images:imgs,modelTier:'complex',effort:'high',signal:ctl.signal,cache:false,
+      onText:({text})=>{th.textContent=text.slice(-900)}});
+    th.hidden=true;renderResult(lastJSON);
+  }catch(e){th.hidden=true;if(e.code!=='cancelled')$('#result').innerHTML=chip(copyFor(e.code),'warn');
+    if(e.code==='not_granted'||e.code==='sampling_disabled'){sampleFn=null;$('#noSample').hidden=false}}
+  finally{gate();$('#stopBtn').hidden=true;ctl=null}
+}
+$('#readBtn').onclick=readECG;$('#again2').onclick=readECG;$('#stopBtn').onclick=()=>ctl?.abort();
+
+function lvl(v,lo,hi,crit){if(v==null)return'';if(crit&&v>=crit)return'crit';return(v<lo||v>hi)?'warn':''}
+function renderResult(r){
+  const flags=Array.isArray(r.red_flags)?r.red_flags.filter(Boolean):[];
+  const cls=flags.length?'crit':(r.confidence==='low'||!r.quality?.readable)?'warn':'ok';
+  const iv=r.intervals||{},ax=r.axis||{};
+  const m=(label,v,unit,c)=>`<div><span>${label}</span><b class="${c||''}">${v==null?'—':esc(v)}${v==null?'':unit}</b></div>`;
+  const qtcLim=$('#cSex').value==='F'?460:450;
+  let h=`<div class="head ${cls}"><div class="hl">${esc(r.interpretation||r.rhythm||'No interpretation returned')}</div><div class="meta">
+    ${chip((r.source||'ECG')+(r.paper_speed_mm_s?` · ${r.paper_speed_mm_s} mm/s`:''))}
+    ${chip('Confidence '+(r.confidence||'?'),r.confidence==='high'?'ok':r.confidence==='low'?'warn':'')}
+    ${r.quality&&r.quality.readable===false?chip('Poor image quality','crit'):''}
+    ${(r.quality?.issues||[]).map(i=>chip(i,'warn')).join('')}</div></div>`;
+  if(flags.length)h+=`<div class="flags">${flags.map(f=>`<div class="flag">${esc(f)}</div>`).join('')}</div>`;
+  h+=`<div class="meas">${m('Rate',r.rate_bpm,' bpm',lvl(r.rate_bpm,60,100,150))}${m('PR',iv.pr_ms,' ms',lvl(iv.pr_ms,120,200))}${m('QRS',iv.qrs_ms,' ms',lvl(iv.qrs_ms,0,119))}${m('QT',iv.qt_ms,' ms','')}${m('QTc '+(iv.qtc_method||''),iv.qtc_ms,' ms',lvl(iv.qtc_ms,350,qtcLim,500))}${m('Axis',ax.degrees!=null?(ax.degrees>0?'+':'')+ax.degrees+'°':ax.label||null,'',ax.label&&!/Normal|Not/.test(ax.label)?'warn':'')}</div>`;
+  h+=`<h3 class="sub">Rhythm</h3><div class="out" style="margin-top:0">${chip(r.rhythm||'—')}${r.regularity?chip(r.regularity):''}${ax.label&&ax.degrees==null?chip(ax.label):''}</div>`;
+  if(r.ectopy_pauses)h+=`<p class="list" style="padding:0;margin-top:6px">${esc(r.ectopy_pauses)}</p>`;
+  const se=r.st_elevation_leads||[],sd=[...new Set([...(r.st_depression_leads||[]),...(r.t_inversion_leads||[])])];
+  if(r.source==='12-lead'||se.length||sd.length){
+    h+=`<h3 class="sub">ST elevation</h3><div class="leads">${LEADS.map(l=>`<span class="${se.includes(l)?'on':''}">${l}</span>`).join('')}</div>
+        <h3 class="sub">ST depression / T inversion</h3><div class="leads dep">${LEADS.map(l=>`<span class="${sd.includes(l)?'on':''}">${l}</span>`).join('')}</div>`;
+  }
+  const ul=(t,a)=>Array.isArray(a)&&a.length?`<h3 class="sub">${t}</h3><ul class="list">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+  h+=ul('Morphology',r.morphology);
+  if(r.comparison)h+=`<h3 class="sub">Compared with previous</h3><p class="list" style="padding:0">${esc(r.comparison)}</p>`;
+  if(r.postop&&(r.postop.expected?.length||r.postop.concerning?.length))h+=`<h3 class="sub">Post-operative context</h3><div class="expect">${(r.postop.expected||[]).map(x=>`<div class="ok"><span>${esc(x)}</span></div>`).join('')}${(r.postop.concerning||[]).map(x=>`<div class="crit"><span>${esc(x)}</span></div>`).join('')}</div>`;
+  h+=ul('Differential',r.differential)+ul('Suggested actions',r.actions);
+  h+=`<h3 class="sub">Report</h3><div class="report" id="e-scanReport">${esc(r.report||'')}</div>`;
+  if(r.limitations)h+=`<p class="hint">${esc(r.limitations)}</p>`;
+  $('#result').innerHTML=h;link('#linkA',{ste:se,std:r.st_depression_leads||[],twi:r.t_inversion_leads||[],order:r.inferior_st_order,source:r.source,text:[...(r.red_flags||[]),...(r.morphology||[]),r.rhythm].join('. ')},`${r.rhythm||''}. ${r.interpretation||''}`.replace(/\.\s*\./g,'.').trim(),'Claude');$('#resultRow').hidden=false;$('#chatHead').hidden=false;$('#chatRow').hidden=false;
+}
+$('#copyScan').onclick=async()=>{const t=$('#scanReport')?.textContent||'';try{await navigator.clipboard.writeText(t);$('#copyScan').textContent='Copied';setTimeout(()=>$('#copyScan').textContent='Copy report',1200)}
+  catch(e){const r=document.createRange();r.selectNodeContents($('#scanReport'));const s=getSelection();s.removeAllRanges();s.addRange(r)}};
+$('#toRead').onclick=()=>{const r=lastJSON;if(!r)return;const iv=r.intervals||{};
+  $('#resetBtn').click();
+  if(r.rate_bpm)$('#hrDirect').value=Math.round(r.rate_bpm);
+  if(iv.pr_ms)$('#pr').value=Math.round(iv.pr_ms);if(iv.qrs_ms)$('#qrsd').value=Math.round(iv.qrs_ms);if(iv.qt_ms)$('#qt').value=Math.round(iv.qt_ms);
+  if($('#cSex').value)$('#sex').value=$('#cSex').value;
+  const regMap={'regular':'Regular','regularly irregular':'Regularly irregular','irregularly irregular':'Irregularly irregular'};if(regMap[r.regularity])$('#reg').value=regMap[r.regularity];
+  (r.st_elevation_leads||[]).forEach(l=>ste.add(l));[...(r.st_depression_leads||[]),...(r.t_inversion_leads||[])].forEach(l=>std.add(l));
+  $$('#steLeads button').forEach(b=>b.setAttribute('aria-pressed',ste.has(b.textContent)));$$('#stdLeads button').forEach(b=>b.setAttribute('aria-pressed',std.has(b.textContent)));
+  update();goTab('read');window.scrollTo({top:0,behavior:'smooth'})};
+
+async function ask(){
+  const q=$('#q').value.trim();if(!q||!sampleFn||!lastJSON)return;$('#q').value='';
+  const chat=$('#chat');chat.insertAdjacentHTML('beforeend',`<div class="msg u">${esc(q)}</div>`);
+  const a=document.createElement('div');a.className='msg a';a.innerHTML='<span class="pulse">●</span> Thinking…';chat.appendChild(a);
+  turns.push({role:'user',content:q});
+  const lead=`The attached images are the ECG we are discussing. ${imgText('the ECG')} Your earlier structured read of it was:\n${JSON.stringify(lastJSON).slice(0,6000)}\nAnswer the clinician's questions concisely and specifically about this trace, re-examining the image as needed. Say plainly when the photo cannot answer the question.`;
+  $('#ask').disabled=true;const c=new AbortController();ctl=c;$('#stopBtn').hidden=false;
+  try{const {text}=await sampleFn([{role:'user',content:lead},...turns],{images:(await shots()).slice(0,maxImgs),signal:c.signal,cache:false,onText:({text})=>{a.textContent=text}});
+    turns.push({role:'assistant',content:text});}
+  catch(e){a.textContent=e.text||copyFor(e.code)}
+  finally{$('#ask').disabled=false;$('#stopBtn').hidden=true;ctl=null}
+}
+$('#ask').onclick=ask;$('#q').onkeydown=e=>{if(e.key==='Enter')ask()};
+
+// ========== READ ==========
+const ste=new Set(), std=new Set();
+function buildLeads(el,set){LEADS.forEach(l=>{const b=document.createElement('button');b.textContent=l;b.type='button';b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{set.has(l)?set.delete(l):set.add(l);b.setAttribute('aria-pressed',set.has(l));update()};el.appendChild(b)})}
+buildLeads($('#steLeads'),ste);buildLeads($('#stdLeads'),std);
+const S={};
+function rate(){
+  let hr=null,src='';
+  if(num('hrDirect')){hr=num('hrDirect');src='stated'}
+  else if(num('qrs10')){hr=num('qrs10')*6;src='10 s count × 6'}
+  else if(num('rrBig')){hr=Math.round(300/num('rrBig'));src='300 / large squares'}
+  S.hr=hr;let h='';
+  if(hr){const cls=hr<50?'crit':hr<60?'warn':hr>150?'crit':hr>100?'warn':'ok';
+    const lab=hr<60?'bradycardia':hr>100?'tachycardia':'normal rate';
+    h=chip(`${hr} bpm · ${lab}`,cls)+chip(src);S.rateTxt=`${hr} bpm (${lab})`}
+  else S.rateTxt='';
+  $('#rateOut').innerHTML=h;
+}
+function rhythm(){
+  const r=$('#reg').value,p=$('#pw').value,q=$('#pq').value,hr=S.hr;let dx='',cls='info';
+  if(r==='Irregularly irregular'&&(p==='Absent'||p==='Fibrillatory baseline'||!p)){dx=hr>100?'Atrial fibrillation, fast ventricular response':hr&&hr<60?'Atrial fibrillation, slow ventricular response':'Atrial fibrillation';cls='warn'}
+  else if(p==='Sawtooth (flutter)'){dx='Atrial flutter'+(q==='2:1 conduction'?' with 2:1 block':'');cls='warn'}
+  else if(q==='Progressive PR prolongation then drop'){dx='Second-degree AV block, Mobitz I (Wenckebach)';cls='warn'}
+  else if(q==='Fixed PR, intermittent drop'){dx='Second-degree AV block, Mobitz II';cls='crit'}
+  else if(q==='Dissociated'){dx=hr&&hr>100?'AV dissociation — consider VT if QRS broad':'Complete (third-degree) AV block';cls='crit'}
+  else if(q==='2:1 conduction'&&p!=='Sawtooth (flutter)'){dx='2:1 AV block (Mobitz type indeterminate)';cls='crit'}
+  else if(p==='Inverted II/III/aVF'&&r==='Regular'){dx='Low atrial / junctional rhythm';cls='warn'}
+  else if(p==='Present, upright I/II'&&r==='Regular'&&(q==='1:1, every P conducts'||!q)){dx=hr?(hr<60?'Sinus bradycardia':hr>100?'Sinus tachycardia':'Sinus rhythm'):'Sinus rhythm';cls=hr&&(hr<60||hr>100)?'warn':'ok'}
+  else if(r==='Irregularly irregular'&&p==='Present, upright I/II'){dx=hr&&hr>100?'Multifocal atrial tachycardia (≥3 P morphologies) vs AF with visible P — recheck':'Wandering atrial pacemaker / sinus arrhythmia with ectopy';cls='warn'}
+  else if(p==='Present, upright I/II'&&r==='Regularly irregular'){dx='Sinus rhythm with ectopy or sinus arrhythmia';cls='warn'}
+  else if(p==='Absent'&&r==='Regular'){dx=hr&&hr>100?'Regular tachycardia without P waves — SVT vs VT, check QRS width':'Junctional or ventricular escape rhythm';cls='crit'}
+  S.rhythmTxt=dx;const parts=[r,p,q].filter(Boolean).join('; ');
+  $('#rhythmOut').innerHTML=(dx?chip(dx,cls):'')+(parts?chip(parts):'');
+}
+function axis(){
+  const i=num('axI'),f=num('axF');S.axisTxt='';
+  if(i===null||f===null){$('#axisOut').innerHTML='';return}
+  if(i===0&&f===0){S.axisTxt='Indeterminate axis (I and aVF isoelectric)';$('#axisOut').innerHTML=chip('Indeterminate axis','warn');return}
+  let deg=Math.round(Math.atan2(f,i)*180/Math.PI);
+  let lab,cls='ok';
+  if(deg>=-30&&deg<=90)lab='Normal axis';
+  else if(deg<-30&&deg>=-45){lab='Left axis deviation (moderate)';cls='warn'}
+  else if(deg<-45&&deg>=-90){lab='Left axis deviation (marked, LAFB range)';cls='warn'}
+  else if(deg>90&&deg<=180){lab='Right axis deviation';cls='warn'}
+  else{lab='Extreme (northwest) axis';cls='crit'}
+  S.axisTxt=`${lab} (~${deg}°)`;
+  $('#axisOut').innerHTML=chip(`${deg>0?'+':''}${deg}° · ${lab}`,cls)+chip(`I ${i>0?'+':i<0?'−':'iso'} / aVF ${f>0?'+':f<0?'−':'iso'}`);
+}
+function intervals(){
+  const pr=num('pr'),q=num('qrsd'),qt=num('qt'),hr=S.hr,sex=$('#sex').value;let h='',t=[];
+  if(pr!==null){if(pr>200){h+=chip(`PR ${pr} ms · prolonged (1° AV block)`,'warn');t.push(`PR ${pr} ms, first-degree AV block`)}
+    else if(pr<120){h+=chip(`PR ${pr} ms · short`,'warn');t.push(`PR ${pr} ms, short (pre-excitation?)`)}
+    else{h+=chip(`PR ${pr} ms`,'ok');t.push(`PR ${pr} ms`)}}
+  if(q!==null){if(q>=120){h+=chip(`QRS ${q} ms · broad`,'crit');t.push(`QRS ${q} ms, broad`)}
+    else if(q>=110){h+=chip(`QRS ${q} ms · incomplete BBB range`,'warn');t.push(`QRS ${q} ms (incomplete block range)`)}
+    else{h+=chip(`QRS ${q} ms`,'ok');t.push(`QRS ${q} ms`)}}
+  if(qt!==null&&hr){
+    const rr=60/hr,lim=sex==='F'?460:450,ext=hr<60||hr>100;
+    const baz=Math.round(qt/Math.sqrt(rr)),fri=Math.round(qt/Math.cbrt(rr)),fra=Math.round(qt+154*(1-rr)),hod=Math.round(qt+1.75*(hr-60));
+    const ref=ext?fri:baz;
+    const cls=ref>500?'crit':ref>lim?'warn':ref<=360?'warn':'ok';
+    h+=chip(`QTc Bazett ${baz}`,ext?'':cls)+chip(`Fridericia ${fri}`,ext?cls:'')+chip(`Framingham ${fra}`)+chip(`Hodges ${hod}`);
+    if(ref>500)h+=chip('QTc >500 — torsades risk','crit');
+    else if(ref>=480)h+=chip('QTc ≥480 — LQTS range if repeated','warn');
+    if(ref<=340)h+=chip('QTc ≤340 — short QT','warn');
+    const lab=ref>lim?`prolonged (${sex==='F'?'F':'M'} limit ${lim})`:ref<=340?'short (SQTS criteria)':ref<=360?'borderline short':'normal';
+    t.push(`QT ${qt} ms, QTc ${ref} ms (${ext?'Fridericia':'Bazett'}) — ${lab}`);
+    if(q!==null&&q>=120){const jt=qt-q,jtc=Math.round(jt/Math.sqrt(rr)),adj=Math.round(ref-(q-100));h+=chip(`Wide QRS: JTc ${jtc} · QTc−(QRS−100) ${adj}`,'info');t.push(`QRS ≥120 so QTc unreliable; JTc ${jtc} ms, QRS-adjusted QTc ${adj} ms`)}
+  }else if(qt!==null)h+=chip('Enter rate to correct QT','info');
+  S.intTxt=t.join('; ');$('#intOut').innerHTML=h;
+}
+function st(){
+  const e=[...ste],d=[...std];let h='',t=[];
+  if(e.length){
+    const terr=Object.keys(TERR).filter(k=>contiguous(TERR[k].filter(l=>e.includes(l))));
+    if(!terr.length&&contiguous(e.filter(l=>['V1','V2','V3','V4'].includes(l))))terr.push('anteroseptal');
+    if(!terr.length&&e.includes('I')&&e.includes('aVL')&&e.includes('V2'))terr.push('high lateral (South African flag)');
+    const recip=terr.some(k=>RECIP[k].some(l=>d.includes(l)));
+    const avr=e.includes('aVR');
+    if(terr.length){h+=chip(`ST elevation · ${terr.join(' + ')} territory`,'crit')+(recip?chip('Reciprocal change present','crit'):'');
+      t.push(`ST elevation in ${e.join(', ')} (${terr.join('/')} territory${recip?', with reciprocal depression':''}) — contiguous leads; apply J-point thresholds vs PQ junction (V2–V3 ≥2 mm men ≥40, ≥2.5 mm men <40, ≥1.5 mm women; others ≥1 mm) in the absence of LVH/LBBB`)}
+    else if((avr||e.includes('V1'))&&d.length>=6){h+=chip('STD ≥6 leads + STE aVR/V1 — multivessel/LMCA or demand ischaemia','crit');t.push('ST depression in ≥6 leads with ST elevation in aVR/V1 — multivessel or left main ischaemia (very-high-risk if haemodynamically compromised) vs demand ischaemia')}
+    else{h+=chip(`ST elevation · ${e.join(', ')} (non-contiguous)`,'warn');t.push(`ST elevation in ${e.join(', ')} (not two contiguous leads)`)}
+    if(terr.some(k=>/anterior|septal/.test(k))&&contiguous(e.filter(l=>['V1','V2','V3','V4'].includes(l))))h+=chip('Anteroseptal: consider hyperacute T / de Winter if STE marginal','info');
+    if(e.length>=6&&!recip)h+=chip('Diffuse — consider pericarditis: check PR depression; STE in aVR argues against','info');
+    if(terr.includes('inferior')&&e.includes('V4R'))h+=chip('V4R elevation: RV infarct, proximal RCA','crit');
+    if(terr.includes('inferior'))h+=chip('Inferior: do right-sided leads (V4R) and posterior (V7–V9)','info');
+  }
+  if(d.length&&!e.length){h+=chip(`ST depression / TWI · ${d.join(', ')}`,'warn');t.push(`ST depression / T-wave inversion in ${d.join(', ')}`);
+    if(d.includes('V1')&&d.includes('V2')&&d.includes('V3')&&!d.includes('V5'))h+=chip('V1–V3 depression: posterior MI? Do V7–V9','crit');
+    if(d.includes('V2')&&d.includes('V3')&&!d.includes('II'))h+=chip('Biphasic/deep TWI V2–V3 → Wellens (proximal LAD)','crit')}
+  else if(d.length&&e.length)t.push(`ST depression / TWI in ${d.join(', ')}`);
+  S.stTxt=t.join('. ');$('#stOut').innerHTML=h;
+}
+function lvh(){
+  const s1=num('sv1'),r56=num('rv56'),ravl=num('ravl'),s3=num('sv3'),sex=$('#sex').value;let h='',t=[];
+  if(s1!==null&&r56!==null){const sl=s1+r56;const pos=sl>35;h+=chip(`Sokolow–Lyon ${sl} mm${pos?' · LVH voltage':''}`,pos?'warn':'ok');if(pos)t.push(`Sokolow–Lyon ${sl} mm (>35)`)}
+  if(ravl!==null&&s3!==null){const c=ravl+s3,lim=sex==='F'?20:28;const pos=c>lim;h+=chip(`Cornell ${c} mm${pos?' · LVH voltage':''}`,pos?'warn':'ok');if(pos)t.push(`Cornell ${c} mm (>${lim})`)}
+  if(ravl!==null&&ravl>11){h+=chip('R aVL >11 mm','warn');t.push('R aVL >11 mm')}
+  if(t.length&&$$('#morphChecks input:checked').some(c=>/BBB|Paced|Delta/.test(c.value)))h+=chip('Voltage criteria invalid in BBB/paced/WPW','info');
+  S.lvhTxt=t.length?`LVH voltage criteria: ${t.join(', ')}`:'';$('#lvhOut').innerHTML=h;
+}
+function report(){
+  const checks=$$('#morphChecks input:checked').map(c=>c.value);
+  const lines=[];
+  if(S.rateTxt)lines.push(`Rate: ${S.rateTxt}`);
+  if(S.rhythmTxt)lines.push(`Rhythm: ${S.rhythmTxt}`);
+  if(S.axisTxt)lines.push(`Axis: ${S.axisTxt}`);
+  if(S.intTxt)lines.push(`Intervals: ${S.intTxt}`);
+  if(S.stTxt)lines.push(`ST/T: ${S.stTxt}`);
+  if(S.lvhTxt)lines.push(S.lvhTxt);
+  if(checks.length)lines.push(`Other: ${checks.join('; ')}`);
+  const sg=surgState('r');if(sg){const o=OPS[sg.op];lines.push(`Context: ${o?o.name:'recent cardiac surgery'}${sg.pod!==null?`, day ${sg.pod}`:''}${sg.wires?`, wires ${sg.wires.toLowerCase()}`:''}${sg.pre?`, pre-op ${sg.pre.toLowerCase()}`:''}`)}
+  const flags=[];
+  if(S.stTxt&&/territory/.test(S.stTxt))flags.push('STEMI pattern — activate cath lab pathway if clinically consistent');
+  if(/Mobitz II|Complete/.test(S.rhythmTxt||''))flags.push('High-grade AV block — pacing assessment');
+  if(/QTc (5\d\d|[6-9]\d\d)/.test(S.intTxt||''))flags.push('Marked QT prolongation — review drugs, K⁺/Mg²⁺/Ca²⁺');
+  if(/broad/.test(S.intTxt||'')&&/tachycardia/.test(S.rateTxt||'')&&!checks.some(c=>/BBB|Paced/.test(c)))flags.push('Broad-complex tachycardia — treat as VT until proven otherwise');
+  if(checks.some(c=>/Peaked T/.test(c))&&/broad/.test(S.intTxt||''))flags.push('Peaked T + broad QRS — hyperkalaemia until excluded');
+  if(/BBB|Paced/.test(checks.join())&&S.stTxt)flags.push('BBB/paced with ST change — Smith-modified Sgarbossa; with ongoing ischaemic symptoms treat on STEMI pathway regardless of block age (ESC 2023)');
+  if(/territory/.test(S.stTxt||'')&&/inferior/.test(S.stTxt))flags.push('Inferior STE — record V4R and V7–V9 (ESC 2023 Class I); avoid nitrates if RV involved');
+  if(/QTc (5\d\d|[6-9]\d\d)/.test(S.intTxt||''))flags.push('Torsades prevention: Mg²⁺ 2 g IV, K⁺ to upper normal, stop culprit drugs');
+  if(checks.some(c=>/Low voltage/.test(c))&&/tachycardia/.test(S.rateTxt||''))flags.push('Low voltage + tachycardia — effusion/tamponade until excluded (echo)');
+  if(sg){const o=OPS[sg.op];
+    if(/territory/.test(S.stTxt||''))flags.push(`Territorial ST elevation after ${o?o.name:'surgery'} is NOT an expected post-op change — graft/ostial occlusion until excluded: echo, troponin, angiography`);
+    if(/Mobitz II|Complete/.test(S.rhythmTxt||''))flags.push(sg.pod!==null&&sg.pod<5?'High-grade block early post-op: pace via wires, observe ≥5 days before PPM (ESC 2021) unless no escape':'High-grade block persisting ≥5 days post-op → permanent pacing referral');
+    if(/Atrial fibrillation|flutter/i.test(S.rhythmTxt||'')&&sg.pod!==null&&sg.pod<=5)flags.push('Post-op AF/flutter: β-blocker if tolerated, K⁺ >3.6 and Mg²⁺ replaced, consider overdrive atrial pacing for flutter via wires, DC cardioversion if compromised');
+    if(/Diffuse|pericarditis/i.test($('#stOut').textContent)&&!/territory/.test(S.stTxt||''))flags.push('Diffuse concave ST/PR change: consistent with postpericardiotomy — compare with pre-op, no action if stable');
+    if(/In situ|Pacing/.test(sg.wires)&&checks.some(c=>/Paced/.test(c)))flags.push('Paced via wires: confirm capture after every spike and sensing of intrinsic beats; check threshold today');
+    if(sg.op==='tx'&&/bradycardia/.test(S.rateTxt||''))flags.push('Transplanted heart: denervated — atropine ineffective, use isoprenaline or pacing');
+    if(sg.op==='mv'&&/lateral|inferior/.test(S.stTxt||''))flags.push('Inferior/lateral STE after mitral surgery: circumflex injury from annuloplasty sutures until excluded');
+    if(sg.op==='tavi'&&checks.some(c=>/LBBB/.test(c)))flags.push('New LBBB after TAVI: monitor; QRS >150 or PR >240 ms, or progression → EP evaluation / PPM consideration');
+  }
+  if(flags.length)lines.push('','⚑ '+flags.join('\n⚑ '));
+  $('#report').textContent=lines.length?lines.join('\n'):'Enter findings above; the report assembles here.';
+}
+function link(id,d,note,by){const el=$(id),p=LINK.pattern(d),surg=surgState(by==='Claude'?'c':'r');if(!p){el.innerHTML='';return}
+  el.innerHTML=`<h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>${p.code&&p.code!=='none'?`<div class="pair">${LINK.figure(p.code,d)}</div>`:''}${p.warn?`<p class="hint">${esc(p.warn)}</p>`:''}${surg?'<p class="hint">Recent surgery: diffuse ST change is expected. Only a territorial pattern should steer you to a vessel or graft.</p>':''}${p.code?'<div class="row"><button type="button" class="btn primary">Use in culprit ranking</button></div>':''}`;
+  const b=el.querySelector('button');if(b)b.onclick=()=>LINK.use(p.code,note,by)}
+function linkManual(){link('#linkB',{ste:[...ste],std:[...std],twi:[],source:'12-lead',text:$$('#morphChecks input:checked').map(c=>c.value).join('. ')},[S.rhythmTxt,S.stTxt].filter(Boolean).join('. '),'you')}
+function update(){rate();rhythm();axis();intervals();st();lvh();report();linkManual()}
+$$('#tab-read input,#tab-read select').forEach(el=>el.addEventListener('input',update));
+$('#copyBtn').onclick=async()=>{const t=$('#report').textContent;try{await navigator.clipboard.writeText(t);$('#copyBtn').textContent='Copied';setTimeout(()=>$('#copyBtn').textContent='Copy report',1200)}
+  catch(e){const r=document.createRange();r.selectNodeContents($('#report'));const s=getSelection();s.removeAllRanges();s.addRange(r)}};
+$('#resetBtn').onclick=()=>{$$('#tab-read input').forEach(i=>i.type==='checkbox'?i.checked=false:i.value='');$$('#tab-read select').forEach(s=>s.selectedIndex=0);renderExpect('r');ste.clear();std.clear();$$('.leads button').forEach(b=>b.setAttribute('aria-pressed','false'));update()};
+$('#rrBig').value=3.5;$('#reg').value='Regular';$('#pw').value='Present, upright I/II';$('#pq').value='1:1, every P conducts';$('#axI').value=8;$('#axF').value=4;$('#pr').value=160;$('#qrsd').value=90;$('#qt').value=360;
+update();
+
+// ========== REFERENCE ==========
+const REF=[
+ {g:'Basics',t:'Normal values at a glance',b:`<div class="tbl"><table><tr><th>Measure</th><th>Normal</th><th>Note</th></tr>
+ <tr><td>Rate</td><td>60–100 bpm</td><td>300 ÷ large squares; 1500 ÷ small squares; irregular: QRS in 10 s × 6</td></tr>
+ <tr><td>PR</td><td>120–200 ms</td><td>3–5 small squares</td></tr>
+ <tr><td>QRS</td><td>&lt;110 ms</td><td>110–119 incomplete BBB range; ≥120 complete BBB (AHA/ACCF/HRS 2009)</td></tr>
+ <tr><td>QTc</td><td>&lt;450 M / &lt;460 F</td><td>≥480 repeated = LQTS; &gt;500 = high torsades risk; ≤340 short, ≤360 with supporting features</td></tr>
+ <tr><td>Axis</td><td>−30° to +90°</td><td>LAD −30 to −90; RAD +90 to +180; extreme −90 to ±180; indeterminate if I and aVF both isoelectric</td></tr>
+ <tr><td>P wave</td><td>&lt;120 ms, &lt;2.5 mm</td><td>Tall II = RAE; broad bifid II / deep terminal negative V1 = LAE</td></tr>
+ <tr><td>ST</td><td>Isoelectric</td><td>Measure at the J point against the PQ junction (QRS onset); TP segment only if PR unusable</td></tr></table></div>`},
+ {g:'Basics',t:'Axis by quadrant (leads I and aVF)',b:`<ul><li><span class="k">I + / aVF +</span> normal</li><li><span class="k">I + / aVF −</span> leftward: check lead II — II positive = 0 to −30° (normal); II negative = LAD. −30 to −45 moderate, −45 to −90 marked (LAFB range)</li><li><span class="k">I − / aVF +</span> right axis deviation</li><li><span class="k">I − / aVF −</span> extreme (north-west) axis — VT, hyperkalaemia, lead reversal, severe RVH, paced</li><li><span class="k">I and aVF both isoelectric</span> indeterminate axis</li></ul><p>The isoelectric lead lies perpendicular to the axis; the axis points toward the most positive lead.</p>`},
+ {g:'Waves',t:'P wave',b:`<p><b>Normal</b>: &lt;120 ms, &lt;2.5 mm limb / &lt;1.5 mm precordial; axis 0° to +75°; upright I, II, aVF, V3–V6; inverted aVR; biphasic V1 with terminal negative &lt;1 mm × 40 ms.</p>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Criteria</th><th>Causes</th></tr>
+ <tr><td>P pulmonale (RAE)</td><td>&gt;2.5 mm in II/III/aVF; initial positive V1 &gt;1.5 mm; duration normal; rightward P axis</td><td>Pulmonary hypertension, COPD, PE, TS/TR, congenital, RVH. Pseudo: tachycardia, hypokalaemia</td></tr>
+ <tr><td>P mitrale (LAE)</td><td>≥120 ms, bifid in II (peaks ≥40 ms apart); terminal negative V1 ≥1 mm × 40 ms</td><td>MS/MR, LVH, diastolic dysfunction; interatrial (Bachmann) block mimics without enlargement</td></tr>
+ <tr><td>Biatrial</td><td>Both: ≥120 ms and &gt;2.5 mm in II, or V1 initial &gt;1.5 mm with terminal ≥1 mm × 40 ms</td><td>Mixed valve disease, biventricular failure, HCM, restrictive CM</td></tr>
+ <tr><td>Inverted II/III/aVF, PR ≥120</td><td>Low atrial / coronary sinus focus</td><td>Ectopic atrial rhythm; check limb-lead reversal (inverted P and QRS in I) and dextrocardia</td></tr>
+ <tr><td>Retrograde P</td><td>Inverted inferior P buried in or just after QRS; RP &lt;70 ms AVNRT, 70–200 ms AVRT</td><td>Junctional rhythm, AVNRT (pseudo-S inferior / pseudo-r′ V1), AVRT, VT with 1:1 VA, V-pacing</td></tr>
+ <tr><td>Premature / ectopic P</td><td>Early, different shape, often in preceding T; non-compensatory pause; may be <b>blocked</b> (P without QRS → "pause")</td><td>PAC. Blocked PAC is the commonest cause of a misread sinus pause or AV block: look in the T wave before the pause</td></tr>
+ <tr><td>Absent</td><td>No P, regular QRS</td><td>Junctional rhythm, SVT with hidden P, hyperkalaemia (sinoventricular conduction), fine AF, sinus arrest with escape</td></tr>
+ <tr><td>Sawtooth F waves</td><td>Regular 250–350/min, no isoelectric baseline; typical flutter negative in II/III/aVF, positive V1</td><td>Atrial flutter; 2:1 = ventricular ~150</td></tr>
+ <tr><td>Fibrillatory f waves</td><td>Irregular baseline 350–600/min; coarse &gt;0.5 mm vs fine</td><td>AF. Regularised AF = junctional rhythm (digoxin), CHB or pacing</td></tr>
+ <tr><td>Dissociated</td><td>PP and RR regular, no fixed PR</td><td>CHB (atrial faster, slow escape); isorhythmic dissociation; VT (ventricular faster)</td></tr>
+ <tr><td>≥3 morphologies</td><td>&lt;100 wandering pacemaker; &gt;100 MAT</td><td>COPD, hypoxia, theophylline, digoxin</td></tr>
+ <tr><td>Interatrial block</td><td>Partial ≥120 ms; advanced ≥120 ms + biphasic (+/−) in III/aVF</td><td>Bayés syndrome: strong AF/stroke predictor</td></tr></table></div>`},
+ {g:'Waves',t:'PR interval and segment',b:`<p><b>Normal</b> 120–200 ms (shortens with rate; children 90–160). PR segment isoelectric.</p>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Criteria</th><th>Causes / note</th></tr>
+ <tr><td>Short</td><td>&lt;120 ms</td><td>WPW (delta, wide QRS), enhanced AV conduction, low atrial/junctional rhythm, HCM, Fabry, Pompe. Short PR + normal QRS alone (“LGL”) is not a diagnosis</td></tr>
+ <tr><td>Long</td><td>&gt;200 ms, all conducted</td><td>Vagal tone, AV-nodal drugs, inferior MI, infiltrative (sarcoid, amyloid), myocarditis, Lyme, hyperkalaemia, post-AVR/myectomy. &gt;300 ms: P may hide in preceding T</td></tr>
+ <tr><td>Lengthening then dropped</td><td>Wenckebach; increments shrink, RR shortens, pause &lt; 2× shortest RR, grouped beating</td><td>AV nodal; usually benign</td></tr>
+ <tr><td>Fixed then dropped</td><td>Mobitz II, often with wide QRS</td><td>Infranodal; pace</td></tr>
+ <tr><td>2:1</td><td>Cannot type from a single ratio</td><td>Narrow QRS + long PR → nodal; wide QRS + normal PR → infranodal. Atropine/exercise improve nodal, worsen infranodal</td></tr>
+ <tr><td>PR depression</td><td>&gt;0.8 mm (0.5 mm with STE) in several leads; PR elevation in aVR</td><td>Pericarditis (most specific sign); atrial infarction (focal, with inferior MI); atrial repolarisation Ta wave is normal if &lt;0.8 mm</td></tr></table></div>`},
+ {g:'Waves',t:'Q waves',b:`<p><b>Normal septal q</b>: &lt;40 ms, &lt;2 mm, &lt;25% of R, in I, aVL, V5–V6 (and inferior leads with a vertical axis). Isolated Q in III that fades on deep inspiration is normal; Q/QS in aVR and QS in V1 normal; QS in V2 is not.</p>
+ <p><b>Pathological Q (Fifth Universal Definition of MI, 2026)</b>: ≥40 ms and/or ≥25% of the R wave depth, in two contiguous leads. Q waves can be transient early after CABG. The Fourth Definition (2018) used ≥20 ms or QS in V2–V3 and ≥30 ms with ≥1 mm depth elsewhere, so older papers and exam answers may quote that. A dominant R in V1–V2 with upright T is the posterior equivalent.</p>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Clue</th></tr>
+ <tr><td>Infarct Q</td><td>Territorial; appears within hours, persists in ~70%, may regress; Q with STE does not exclude reperfusion benefit</td></tr>
+ <tr><td>LBBB</td><td>QS/rS V1–V3 expected; a q in I, aVL, V5–V6 implies septal scar. Use Sgarbossa for acute MI</td></tr>
+ <tr><td>LVH</td><td>Deep narrow lateral q (septal hypertrophy); QS/poor R V1–V3 mimics anterior MI</td></tr>
+ <tr><td>WPW</td><td>Negative delta reads as Q: inferior (posteroseptal pathway), lateral (left lateral). Short PR gives it away</td></tr>
+ <tr><td>HCM</td><td>Deep but narrow (&lt;40 ms) “dagger” q laterally/inferiorly, tall R V1; apical variant giant TWI</td></tr>
+ <tr><td>Lead placement</td><td>V1/V2 too high → Q/QS V1–V2 with negative P in V1; arm reversal → Q in I; dextrocardia → Q I/aVL with reversed R progression</td></tr>
+ <tr><td>Others</td><td>PE (Q III, S1Q3T3), LAFB (qrS V1–V2), DCM, sarcoid/amyloid, myocarditis, COPD, left pneumothorax, Duchenne, transient Q (hyperacute ischaemia, Takotsubo, hypothermia)</td></tr></table></div>`},
+ {g:'Waves',t:'R wave and progression',b:`<p><b>Normal</b>: R grows V1→V5 (max V5), S shrinks; transition V3–V4. V1 r &lt;7 mm with R/S &lt;1; V5/V6 R ≤25–26 mm; aVR R &lt;3 mm. Intrinsicoid deflection &lt;50 ms V5–V6, &lt;35 ms V1.</p>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Criteria</th><th>Differential</th></tr>
+ <tr><td>Poor R progression</td><td>R ≤3 mm in V3 (± V4) or transition beyond V4</td><td>Prior anteroseptal MI, LVH, LBBB/LAFB, COPD, obesity, DCM, infiltrative, WPW, leads too high, normal variant (~20% of normals, women, clockwise rotation). Low specificity: look for Q, T change, prior ECG</td></tr>
+ <tr><td>Reversed progression</td><td>R V1 &gt; V2 &gt; V3</td><td>Posterior MI, RVH, dextrocardia (inverted P in I), lead swap, WPW, HCM, Duchenne</td></tr>
+ <tr><td>Dominant R in V1</td><td>R/S &gt;1 or R ≥7 mm</td><td>RBBB (rSR′, ≥120 ms); RVH (RAD, S V5–V6 &gt;7 mm, strain V1–V3, RAE); posterior MI (R ≥40 ms, STD, upright T); WPW type A; HCM; dextrocardia; Duchenne; V1/V2 misplacement; children/young adults; TCA (R aVR); acute RV strain</td></tr>
+ <tr><td>Tall lateral R</td><td>R aVL &gt;11 mm; R I &gt;15 mm; R V5/V6 &gt;26 mm; Sokolow–Lyon ≥35; Cornell &gt;28 M / &gt;20 F</td><td>LVH (voltage alone unreliable under 40 y, athletes, thin habitus); specificity improves with LAE, strain, LAD</td></tr>
+ <tr><td>R in aVR</td><td>≥3 mm or R/S &gt;0.7</td><td>Na-channel blockade (TCA: predicts seizures/arrhythmia), VT (initial R in aVR, Vereckei), extreme axis, hyperkalaemia, dextrocardia, limb reversal, lateral MI</td></tr></table></div>`},
+ {g:'Waves',t:'QRS complex',b:`<p><b>Normal</b> 70–100 ms (&lt;110 acceptable; 110–119 incomplete block range; ≥120 complete BBB per AHA/ACCF/HRS 2009). Measure in the widest lead. Axis −30° to +90°.</p>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Criteria</th><th>Causes / note</th></tr>
+ <tr><td>Low voltage</td><td>&lt;5 mm all limb leads and/or &lt;10 mm all precordial</td><td>Pericardial effusion (+ tachycardia + alternans = tamponade), pleural effusion, obesity, emphysema, myxoedema, amyloid (low voltage with LVH on echo), end-stage DCM, large prior MI, myocarditis, left pneumothorax, <b>surgical emphysema post-thoracic surgery</b>, half-gain setting (check calibration mark)</td></tr>
+ <tr><td>High voltage</td><td>Sokolow–Lyon ≥35 mm; Cornell &gt;28 M / &gt;20 F; Cornell product &gt;2440 mm·ms; R aVL &gt;11</td><td>LVH; athletes; young thin men; invalid in LBBB/WPW</td></tr>
+ <tr><td>Fragmented QRS</td><td>Extra R′ or notch in R/S nadir in ≥2 contiguous territory leads, QRS &lt;120; in BBB ≥2 notches</td><td>Scar (MI, sarcoid, ARVC, cardiomyopathy); sensitivity comparable to Q waves; arrhythmic risk marker</td></tr>
+ <tr><td>rSR′ in V1, QRS &lt;120</td><td>r′ &lt; R</td><td>Incomplete RBBB / crista pattern, V1–V2 too high (negative P V1), ASD (secundum: RAD; primum: LAD), pectus, Brugada (coved r′ with STE ≥2 mm), ARVC (epsilon, TWI V1–V3), athletes</td></tr>
+ <tr><td>Delta wave</td><td>Slurred first 20–60 ms, PR &lt;120, QRS &gt;110, discordant ST/T</td><td>WPW. Delta positive V1 with dominant R = left-sided (type A); negative V1 = right-sided (type B); negative inferior delta = posteroseptal. Shortest pre-excited RR in AF &lt;250 ms = high risk</td></tr>
+ <tr><td>Epsilon wave</td><td>Small blip after QRS end, V1–V2 (to V4); Fontaine leads increase yield</td><td>ARVC (most specific finding); also RV/posterior infarct, sarcoid, infiltrative disease</td></tr>
+ <tr><td>Osborn (J) wave</td><td>Positive hump at J point, height tracks temperature; inferior/lateral</td><td>Hypothermia (usually &lt;32 °C), hypercalcaemia, Brugada/early repolarisation, SAH, ischaemia (giant J before VF)</td></tr>
+ <tr><td>Electrical alternans</td><td>Beat-to-beat QRS amplitude/axis alternation at regular rhythm</td><td>Large effusion / tamponade (urgent echo post-cardiac surgery), AVRT (~25%), severe LV failure. Bigeminy is not alternans</td></tr>
+ <tr><td>Pacing spikes</td><td>&lt;2 ms narrow deflection; bipolar leads give tiny spikes, often invisible on 40 Hz monitors</td><td>RV apex → LBBB-like with superior axis; RVOT/septal → inferior axis; BiV → dominant R V1, q in I; His/LBB area → near-normal QRS</td></tr></table></div>`},
+ {g:'Waves',t:'J point and ST segment',b:`<p><b>Measure at the J point</b> against the TP (or PQ) baseline (AHA 2009, UDMI). Normal: within 0.5 mm in limb leads; V2–V3 up to 1 mm (men ≥40), 2 mm (men &lt;40), 1.5 mm (women). Monitor-mode filtering (≥0.5 Hz high-pass) distorts ST: never call ischaemia from a monitor trace.</p>
+ <div class="tbl"><table><tr><th>STE shape</th><th>Typical of</th></tr>
+ <tr><td>Concave</td><td>Early repolarisation, pericarditis, LVH/LBBB (secondary), normal. But 30–40% of early STEMIs are concave: shape alone never excludes</td></tr>
+ <tr><td>Convex / coved</td><td>STEMI, Brugada 1 (V1–V2 with TWI), LV aneurysm, hyperkalaemia</td></tr>
+ <tr><td>Straight / oblique</td><td>STEMI</td></tr>
+ <tr><td>Tombstone / shark fin</td><td>Large transmural occlusion; R lost; impending VF</td></tr>
+ <tr><td>Saddleback</td><td>Brugada 2 (r′ ≥2 mm, β-angle &gt;58°), pectus, athletes, hyperkalaemia</td></tr></table></div>
+ <div class="tbl"><table><tr><th>STD shape</th><th>Typical of</th></tr>
+ <tr><td>Horizontal (≥0.5–1 mm at J+60–80)</td><td>Subendocardial ischaemia, reciprocal change</td></tr>
+ <tr><td>Downsloping</td><td>Ischaemia; LVH strain (asymmetric lateral TWI); digoxin (scooped, short QT, U); hypokalaemia; secondary to BBB/pacing/WPW</td></tr>
+ <tr><td>Upsloping</td><td>Usually benign (rate-related J-point depression) <b>except de Winter</b> (≥1 mm at J point V1–V6 + tall symmetric T ± STE aVR = proximal LAD)</td></tr>
+ <tr><td>Reciprocal</td><td>aVL (inferior MI, earliest sign), III/aVF (high lateral), V1–V3 (posterior), supports STEMI over pericarditis/BER (which lack it except aVR/V1)</td></tr>
+ <tr><td>Diffuse STD + STE aVR</td><td>≥6 leads, maximal V4–V6, I, II: LMCA/3VD or demand ischaemia (tachyarrhythmia, anaemia, GI bleed, post-ROSC)</td></tr></table></div>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Discriminators</th></tr>
+ <tr><td>Early repolarisation</td><td>Concave STE &lt;2 mm precordial / &lt;0.5 mm limb, J-point notch V4, tall asymmetric T, ST/T V6 &lt;0.25, no reciprocal or PR change, stable, lessens with tachycardia. Inferolateral J waves &gt;1 mm carry small idiopathic VF risk</td></tr>
+ <tr><td>Pericarditis</td><td>Widespread concave STE, PR depression (PR elevation + STD in aVR), ST/T V6 &gt;0.25, T inverts only after ST normalises, no Q, no reciprocal change</td></tr>
+ <tr><td>LVH strain</td><td>Lateral STD + asymmetric TWI; discordant STE V1–V3 proportional to S depth. Concordance = ischaemia</td></tr>
+ <tr><td>LV aneurysm</td><td>Persistent STE &gt;2–3 weeks post-MI with QS waves, small/inverted T; T/QRS ratio V1–V4 &lt;0.36 favours aneurysm over acute STEMI (&gt;0.36)</td></tr>
+ <tr><td>Takotsubo</td><td>Anterior/widespread STE sparing V1, no reciprocal STD, then deep diffuse TWI and QTc &gt;500 at 24–48 h; needs angiography acutely</td></tr>
+ <tr><td>Hyperkalaemia pseudo-STEMI</td><td>Tented T, STE V1–V3 (Brugada-like), wide QRS, flat P, long PR, bradycardia; check K⁺ before cath lab</td></tr>
+ <tr><td>Post-cardiotomy</td><td>Diffuse concave STE + PR depression from day 1–3 usually pericardial. Territorial/convex STE, new Q or disproportionate troponin → graft occlusion until excluded</td></tr>
+ <tr><td>Others</td><td>Myocarditis (focal STE, AV block, low voltage), PE (STE aVR/V1, RBBB, TWI), vasospasm (transient, GTN-responsive), SAH (diffuse STE/STD, deep TWI, long QT), left pneumothorax (phasic voltage, poor R)</td></tr></table></div>`},
+ {g:'Waves',t:'T wave',b:`<p><b>Normal</b>: asymmetric (slow up, fast down); &lt;5 mm limb, &lt;10 mm precordial (men) / &lt;8 mm (women); upright I, II, V3–V6; inverted aVR, often V1; variable III, aVL, aVF, V2. Persistent juvenile pattern (shallow &lt;3 mm asymmetric TWI V1–V3) is a normal variant, commonest in young Afro-Caribbean women.</p>
+ <div class="tbl"><table><tr><th>Pattern</th><th>Criteria</th><th>Causes</th></tr>
+ <tr><td>Hyperacute</td><td>Broad-based, bulky, area large relative to QRS, straightened ST take-off; territorial</td><td>Earliest sign of coronary occlusion; repeat ECG every 5–10 min. Also de Winter, vasospasm</td></tr>
+ <tr><td>Peaked / tented</td><td>Narrow-based, tall, symmetric, pointed; diffuse; QT short</td><td>Hyperkalaemia (&gt;5.5–6.5); also BER, LVH, early ischaemia, SAH. Narrow base distinguishes from hyperacute</td></tr>
+ <tr><td>Inverted — physiological</td><td>aVR, III, V1 (V2–V3 in children/young women; Afro-Caribbean athletes V1–V4 with preceding convex STE)</td><td>—</td></tr>
+ <tr><td>Inverted — pathological</td><td>Symmetric, with STD, Q or territorial pattern</td><td>Ischaemia/MI, Wellens, PE (V1–V4 + III), strain (asymmetric), BBB (secondary), HCM (deep lateral), ARVC (V1–V3 adults), myo/pericarditis, Takotsubo, SAH (giant, wide), cardiac memory (after pacing/WPW/VT: positive T aVL, TWI where paced QRS was negative), digoxin, hypokalaemia, MVP, cocaine, hyperventilation, post-tachycardia</td></tr>
+ <tr><td>Biphasic</td><td>Positive→negative (Wellens A) vs negative→positive (hypokalaemia T then U)</td><td>Terminal direction matters</td></tr>
+ <tr><td>Wellens</td><td>Pain-free; V2–V3 (± V1, V4–V6); STE &lt;1 mm, no Q, R preserved. Type A (25%) biphasic; Type B (75%) deep symmetric TWI</td><td>Critical proximal LAD; no stress test; angiography</td></tr>
+ <tr><td>Flattened</td><td>&lt;1 mm, esp. I, II, V4–V6</td><td>Hypokalaemia, hypomagnesaemia, ischaemia, digoxin, hypothyroidism, effusion, non-specific</td></tr>
+ <tr><td>Notched / bifid</td><td>Distinguish from superimposed U or P</td><td>LQT2, hypokalaemia (T–U fusion), children, hypothermia, SAH</td></tr>
+ <tr><td>Giant TWI</td><td>&gt;10 mm, broad, with long QT</td><td>SAH/ICH, Takotsubo, apical HCM (Yamaguchi, V3–V6), Wellens B, post-pacing memory, post-syncope</td></tr>
+ <tr><td>T alternans</td><td>Beat-to-beat amplitude/polarity change with constant QRS</td><td>LQTS, ischaemia, electrolyte flux; warning of torsades</td></tr>
+ <tr><td>Camel-hump</td><td>Extra hump on T</td><td>Hidden P (long PR, sinus tach, dissociation, AT with block), T–U fusion (hypokalaemia), LQT2, Osborn + T</td></tr></table></div>`},
+ {g:'Waves',t:'QT interval and U wave',b:`<p><b>Measure</b> from earliest QRS onset to T end (return to baseline) in the lead with the longest clearly seen QT (usually II, V5–V6); <b>tangent method</b> (steepest T downslope to baseline) is most reproducible; exclude U unless fused. Average 3–5 beats; in AF average 10 beats or use the beat after a mean RR.</p>
+ <div class="tbl"><table><tr><th>Formula (RR in s)</th><th>Expression</th><th>Behaviour</th></tr>
+ <tr><td>Bazett</td><td>QT / √RR</td><td>Over-corrects &gt;100 bpm, under-corrects &lt;60; worst at extremes</td></tr>
+ <tr><td>Fridericia</td><td>QT / ∛RR</td><td>Better in tachycardia; standard in drug studies</td></tr>
+ <tr><td>Framingham</td><td>QT + 154 (1 − RR)</td><td>Linear; good across range</td></tr>
+ <tr><td>Hodges</td><td>QT + 1.75 (HR − 60)</td><td>Linear; good at extremes</td></tr></table></div>
+ <p><b>Limits</b>: prolonged ≥450 ms M / ≥460 ms F (LITFL quotes &gt;440 M); &gt;500 ms or ΔQTc &gt;60 ms = torsades risk; short &lt;350 ms (SQTS consideration &lt;330–360 with symptoms). <b>Wide QRS</b>: use JT (QT − QRS) or subtract the QRS excess over 100–120 ms; Bogossian for LBBB: QT − 48.5% × QRS.</p>
+ <p><b>Long QT causes</b> — congenital: LQT1 broad T (exercise/swimming), LQT2 notched low T (startle, post-partum), LQT3 long isoelectric ST, late T (sleep). Acquired: hypokalaemia, hypomagnesaemia, hypocalcaemia (long ST), hypothermia, SAH, ischaemia, Takotsubo, bradycardia/AV block (pause-dependent TdP), hypothyroidism; drugs — class Ia/III (amiodarone, sotalol, dofetilide, ibutilide), macrolides, fluoroquinolones, azoles, ondansetron, droperidol, domperidone, haloperidol, quetiapine, methadone, TCAs, citalopram/escitalopram, hydroxychloroquine (see CredibleMeds). <b>Short QT</b>: hypercalcaemia, hyperkalaemia, digoxin, hyperthermia, acidosis, SQTS.</p>
+ <div class="tbl"><table><tr><th>U wave</th><th>Note</th></tr>
+ <tr><td>Normal</td><td>&lt;1–2 mm, same polarity as T, best V2–V3, more prominent at slow rates</td></tr>
+ <tr><td>Prominent</td><td>Hypokalaemia (flat T + U = apparent long “QU”), bradycardia, hypothermia, hypercalcaemia, digoxin, class Ia/III, LVH, HCM, SAH, LQT7 (Andersen–Tawil)</td></tr>
+ <tr><td>Inverted</td><td>Ischaemia (LAD; may be the sole sign during pain), hypertensive LVH, AR/MR, RVH, cardiomyopathy</td></tr></table></div>`},
+ {g:'Monitor',t:'Filters, rate miscounts and artefact',b:`<div class="tbl"><table><tr><th>Setting</th><th>Bandwidth</th><th>Effect</th></tr>
+ <tr><td>Diagnostic 12-lead</td><td>0.05–150 Hz</td><td>Faithful ST/T; baseline wander</td></tr>
+ <tr><td>Monitor mode</td><td>0.5–40 Hz (or 1–30)</td><td>High-pass distorts ST (false STE after deep S, STD after tall R); low-pass attenuates pacing spikes, notches and QRS amplitude (voltage criteria invalid). A printed strip stating 0.5–40 Hz or “monitor” is not diagnostic for ST</td></tr></table></div>
+ <p><b>Rate miscounts</b> — undercount: low-amplitude QRS, pulsus alternans, bigeminy with small R, intermittent lead-off, failed capture (device counts spike). Overcount: tall T or pacing spike counted as QRS (HR doubles), tall P in sinus tach, notched wide QRS, tremor/shivering (false VT), CPR (100–120/min), interference. Confirm with pleth or arterial line.</p>
+ <div class="tbl"><table><tr><th>Artefact</th><th>Looks like</th><th>Discriminator</th></tr>
+ <tr><td>Tremor (Parkinson 4–6 Hz, essential 6–12 Hz)</td><td>Flutter waves, VT or VF</td><td>Narrow QRS marching through at regular RR; limb leads only; stops when limb held</td></tr>
+ <tr><td>Shivering / rigors</td><td>Irregular high-frequency fuzz</td><td>Hypothermia (Osborn waves), sepsis</td></tr>
+ <tr><td>Respiration / movement</td><td>Slow baseline wander, phasic amplitude</td><td>Matches breathing; marked in effusion/COPD</td></tr>
+ <tr><td>50 Hz mains</td><td>Thick uniform fuzz</td><td>Notch filter, earthing, pumps, warming blankets, diathermy, CPB/ECMO circuits</td></tr>
+ <tr><td>Lead off / poor contact</td><td>Flat line (false asystole), square waves, erratic single lead</td><td>Check the patient first; one electrode affects its lead family (RA → I, II, aVR)</td></tr>
+ <tr><td>CPR</td><td>Regular broad 100–120/min oscillation</td><td>Rhythm check only in the compression pause (&lt;5 s, RCUK ALS)</td></tr>
+ <tr><td>Pseudo-VT (motion, toothbrushing, scratching)</td><td>Wide irregular complexes</td><td>Sinus notches visible within the noise at the expected RR; pleth and art line unchanged</td></tr>
+ <tr><td>Limb lead reversal</td><td>LA/RA: inverted P/QRS/T in I, aVR and aVL swap. RA/RL: lead II near flat. LA/LL: I and II swap, III inverts, aVL/aVF swap (P in I taller than II). RL/LL: no change</td><td>Dextrocardia also reverses precordial R progression; reversal does not</td></tr>
+ <tr><td>Precordial misplacement</td><td>V1/V2 too high: rSr′, negative P V1, Q/QS, Brugada-like STE</td><td>Common with sternotomy dressings and drains; place V leads consistently and document</td></tr>
+ <tr><td>Diathermy</td><td>Trace obliterated</td><td>Pacemaker to asynchronous (DOO/VOO) during re-operation</td></tr></table></div>`},
+ {g:'Monitor',t:'Pacing malfunction and device behaviour',b:`<div class="tbl"><table><tr><th>Problem</th><th>ECG</th><th>Causes → action</th></tr>
+ <tr><td>Failure to capture</td><td>Spike with no P/QRS (outside refractory period)</td><td>Lead displacement/fracture, rising threshold (fibrosis, hyperkalaemia, acidosis, ischaemia, class Ic/III), low output, battery. Epicardial wires: threshold rises day 3–7. Increase output, check connections/polarity, correct K⁺, CXR</td></tr>
+ <tr><td>No output</td><td>No spikes when rate falls below set rate</td><td>Oversensing, battery/generator, lead fracture, loose connection, hysteresis (normal), crosstalk in DDD. Magnet on permanent device; swap box on temporary</td></tr>
+ <tr><td>Undersensing</td><td>Spikes after intrinsic beats (asynchronous); R-on-T risk</td><td>Small intrinsic signal (ischaemia, scar, PVC), displacement, sensitivity value too high, post-shock, hyperkalaemia. Increase sensitivity (lower mV)</td></tr>
+ <tr><td>Oversensing</td><td>Pauses/inhibition with no spike</td><td>T waves, myopotentials, interference, lead fracture noise, far-field signals. Decrease sensitivity (raise mV); asynchronous mode in theatre</td></tr>
+ <tr><td>Pacemaker-mediated tachycardia</td><td>Dual-chamber pacing at upper rate, paced QRS, starts after PVC</td><td>Retrograde P sensed → V pace → loop. Magnet, adenosine, lengthen PVARP</td></tr>
+ <tr><td>Upper-rate behaviour (normal)</td><td>Pacemaker Wenckebach (AP–VP lengthens then drops) or abrupt 2:1 when atrial rate exceeds TARP</td><td>Expected; adjust UTR/PVARP; mode-switch in atrial arrhythmia</td></tr>
+ <tr><td>Pacemaker syndrome</td><td>VVI with retrograde P in ST/T, cannon waves, hypotension</td><td>Restore AV synchrony</td></tr>
+ <tr><td>Fusion / pseudofusion</td><td>Hybrid QRS, or spike on an unaltered intrinsic QRS</td><td>Normal when rates coincide</td></tr>
+ <tr><td>Runaway</td><td>Paced rate above programmed upper limit</td><td>Generator fault; disconnect/replace</td></tr>
+ <tr><td>Temporary epicardial, post-cardiac surgery</td><td>—</td><td>Check threshold and sensitivity each shift; atrial wires fail first; test underlying rhythm by slowly reducing rate, never abrupt off; fixed-rate mode under diathermy</td></tr></table></div>`},
+ {g:'Variants',t:'Age, athletes and other normal variants',b:`<div class="tbl"><table><tr><th>Age</th><th>HR</th><th>PR (ms)</th><th>QRS (ms)</th><th>Axis</th><th>Notes</th></tr>
+ <tr><td>Neonate</td><td>90–160</td><td>80–120</td><td>≤80</td><td>+60 to +180</td><td>Dominant R V1; T upright V1 until ~day 7 then inverts</td></tr>
+ <tr><td>1–12 mo</td><td>100–160</td><td>80–140</td><td>≤80</td><td>+30 to +120</td><td>TWI V1–V3 normal (juvenile pattern)</td></tr>
+ <tr><td>1–5 y</td><td>70–130</td><td>90–150</td><td>≤80</td><td>0 to +110</td><td>R/S V1 may be &gt;1 to ~5–8 y</td></tr>
+ <tr><td>6–12 y</td><td>60–110</td><td>100–160</td><td>≤90</td><td>0 to +100</td><td>Adult LVH voltage criteria unreliable</td></tr>
+ <tr><td>13–18 y</td><td>50–100</td><td>110–180</td><td>≤100</td><td>−30 to +90</td><td>Adult pattern; juvenile T may persist</td></tr></table></div>
+ <p>Approximate ranges (Davignon); upright T in V1 after the first week and before puberty suggests RVH; infant rate &gt;220 suggests SVT.</p>
+ <p><b>Athletes (International criteria 2017)</b> — normal: sinus brady ≥30, sinus arrhythmia, ectopic atrial/junctional rhythm, 1° AVB (PR ≤400), Wenckebach resolving on exercise, incomplete RBBB, isolated voltage LVH/RVH, early repolarisation, TWI V1–V4 after J-point elevation in Black athletes, juvenile TWI V1–V3 under 16. Borderline (two or more → evaluate): LAD, LAE, RAD, RAE, complete RBBB. Abnormal: TWI ≥1 mm in ≥2 contiguous leads (other than the above), STD ≥0.5 mm, pathological Q, LBBB, QRS ≥140, epsilon, pre-excitation, QTc ≥470 M / ≥480 F, QTc ≤320, Brugada 1, sinus brady &lt;30 or pause ≥3 s, PR ≥400, Mobitz II/CHB, ≥2 PVCs per 10 s, atrial or ventricular tachyarrhythmia.</p>
+ <p><b>Adults</b>: elderly — LAD, 1° AVB, lower voltage, longer PR/QT, LAFB. Obesity — low voltage, leftward axis, poor R progression. Pregnancy — sinus tach, leftward shift, small Q/TWI in III. Women — lower LVH voltage thresholds, longer QTc, lower V2–V3 STE thresholds.</p>`},
+ {g:'Rhythm',t:'Narrow-complex tachycardia',b:`<ul><li><b>Sinus tachycardia</b> — gradual onset, P before every QRS, rate usually &lt;150 at rest, &lt;220 − age</li><li><b>AF</b> — irregularly irregular, no P, fibrillatory baseline</li><li><b>Flutter</b> — sawtooth II/III/aVF, atrial 250–350, ventricular commonly 150 (2:1). Any regular narrow tachycardia at ~150 is flutter until proven otherwise. Atypical (scar) flutter is common after valve/atrial surgery</li><li><b>AVNRT</b> — regular, P buried or pseudo-r′ in V1 / pseudo-S inferiorly; abrupt on/off</li><li><b>AVRT (orthodromic)</b> — retrograde P after QRS (RP &lt; PR); delta wave in sinus rhythm = WPW</li><li><b>Atrial tachycardia</b> — abnormal P morphology, warm-up, variable AV block possible</li><li><b>MAT</b> — ≥3 P morphologies, irregular, COPD</li><li><b>Junctional tachycardia</b> — narrow, P absent or retrograde; post-valve surgery, digoxin</li></ul><p class="w">Vagal manoeuvres / adenosine unmask flutter and terminate AVNRT/AVRT. In pre-excited AF adenosine, verapamil, diltiazem, digoxin, β-blockers <b>and amiodarone</b> are harmful (ESC 2019 Class III): DC cardioversion, or ibutilide/procainamide.</p>`},
+ {g:'Rhythm',t:'Broad-complex tachycardia: VT vs SVT with aberrancy',b:`<p><b>Favours VT</b> (treat as VT if unsure, especially with structural heart disease or prior MI):</p><ul><li>AV dissociation, capture or fusion beats</li><li>Extreme (north-west) axis</li><li>QRS &gt;160 ms (LBBB-like) or &gt;140 ms (RBBB-like)</li><li>Positive or negative concordance V1–V6</li><li>RBBB morphology with monophasic R or Rsr′ (taller left rabbit ear) in V1; R:S &lt;1 in V6</li><li>Brugada algorithm (sens ~99%, spec ~97%): no RS in any precordial lead; RS &gt;100 ms in any precordial lead; AV dissociation; morphology criteria</li><li>Vereckei aVR: initial R wave; initial r or q &gt;40 ms; notch on descending limb of a negative QRS; vi/vt &lt;1</li></ul><p><b>Favours SVT with aberrancy</b>: typical RBBB/LBBB morphology identical to prior sinus ECG, rate-related onset, termination with adenosine.</p><p class="r">Adverse features (ResUK 2025: shock, syncope, myocardial ischaemia, severe heart failure) → synchronised DC cardioversion up to 3 attempts, then amiodarone 300 mg IV over 10–20 min.</p>`},
+ {g:'Rhythm',t:'Bradycardia and AV block',b:`<div class="tbl"><table><tr><th>Block</th><th>ECG</th><th>Level / action</th></tr>
+ <tr><td>1°</td><td>PR &gt;200 ms, every P conducts</td><td>AV node; benign alone</td></tr>
+ <tr><td>2° Mobitz I</td><td>PR lengthens, then dropped QRS; grouped beating</td><td>AV node; usually benign, watch post-op</td></tr>
+ <tr><td>2° Mobitz II</td><td>Fixed PR, sudden dropped QRS; often broad QRS</td><td>Infranodal; <span class="r">pacing</span></td></tr>
+ <tr><td>2:1</td><td>Alternate P conducted</td><td>Type indeterminate; narrow QRS + long PR → likely nodal; atropine/exercise improve nodal, worsen infranodal</td></tr>
+ <tr><td>3°</td><td>AV dissociation, atrial &gt; ventricular rate, regular escape</td><td>Narrow escape 40–60 (junctional) vs broad 20–40 (ventricular); <span class="r">pacing</span></td></tr></table></div>
+ <p><b>ResUK 2025 bradycardia</b>: adverse features (shock, syncope, ischaemia, heart failure) → atropine 500 mcg IV, repeat to 3 mg; then isoprenaline 5 mcg/min, adrenaline 2–10 mcg/min, or transcutaneous pacing. Risk of asystole: recent asystole, Mobitz II, CHB with broad QRS, pause &gt;3 s.</p>
+ <p><b>After cardiac surgery</b> (ESC 2021 pacing): new high-grade AV block — observe <b>at least 5 days</b> on epicardial wires before permanent pacing (Class I); shorten when recovery is unlikely (CHB with slow or absent escape). Sinus node dysfunction after surgery/transplant — observe up to 6 weeks (IIa). Highest risk: AVR, septal myectomy, tricuspid surgery, extensive annular debridement.</p>`},
+ {g:'Conduction',t:'Bundle branch and fascicular blocks',b:`<ul><li><b>RBBB</b> — QRS ≥120, rSR′ in V1–V2 (M pattern), broad slurred S in I, aVL, V5–V6; R-peak time V1 &gt;50 ms; secondary TWI V1–V3 only. Common post-op after RV venting/cannulation; isolated RBBB in a young fit patient is usually benign</li><li><b>LBBB</b> — QRS ≥120, broad notched/monophasic R in I, aVL, V5–V6; QS or rS in V1; absent q in I, V5, V6 (a narrow q in aVL is allowed); R-peak time V5–V6 &gt;60 ms; discordant ST/T</li><li><b>LAFB</b> — axis −45 to −90, qR in aVL with R-peak time ≥45 ms, rS in II/III/aVF, QRS &lt;120</li><li><b>LPFB</b> — axis +90 to +180, rS in I/aVL, qR in III/aVF, no other cause of RAD</li><li><b>RBBB + LAFB/LPFB ± 1° block</b> — describe by components; AHA 2009 discourages “bifascicular/trifascicular”. RBBB + LPFB in anterior MI carries high CHB risk</li></ul>
+ <p><b>BBB with ischaemic symptoms</b> (ESC 2023): LBBB, RBBB or paced rhythm with high suspicion of ongoing ischaemia → primary PCI strategy <b>regardless of whether the block is new</b>. New LBBB alone is no longer a STEMI equivalent (ACC 2022). <b>Sgarbossa</b>: concordant STE ≥1 mm (5) · concordant STD ≥1 mm V1–V3 (3) · discordant STE ≥5 mm (2); ≥3 points spec ~96–98%, sens ~20–36%. <b>Smith-modified</b>: any lead with discordant STE/S ratio ≤ −0.25 replaces the 5 mm rule (binary, more sensitive); less validated in paced rhythm.</p>`},
+ {g:'Ischaemia',t:'STEMI criteria and territories',b:`<p><b>New ST elevation at the J point in two contiguous leads</b>, against the PQ junction, in the absence of LVH or LBBB:</p><ul><li>V2–V3: ≥2 mm men ≥40 · ≥2.5 mm men &lt;40 · ≥1.5 mm women</li><li>All other leads: ≥1 mm</li><li>Posterior V7–V9: ≥0.5 mm (≥1 mm men &lt;40) · Right V3R–V4R: ≥0.5 mm (≥1 mm men &lt;30). ESC 2023 Class I: record both in inferior STEMI</li></ul>
+ <div class="tbl"><table><tr><th>Territory</th><th>Leads</th><th>Artery</th><th>Reciprocal</th></tr>
+ <tr><td>Inferior</td><td>II, III, aVF</td><td>RCA (80%) / LCx</td><td>I, aVL</td></tr>
+ <tr><td>Septal</td><td>V1–V2</td><td>Proximal LAD</td><td>—</td></tr>
+ <tr><td>Anterior</td><td>V3–V4</td><td>LAD</td><td>II, III, aVF</td></tr>
+ <tr><td>Lateral</td><td>I, aVL (high); V5–V6 (apical)</td><td>LCx / diagonal</td><td>II, III, aVF</td></tr>
+ <tr><td>Posterior</td><td>STD V1–V3, R ≥40 ms V1–V2, upright T</td><td>LCx / RCA</td><td>mirror of V7–V9</td></tr>
+ <tr><td>RV</td><td>V4R (with inferior)</td><td>Proximal RCA</td><td>—</td></tr></table></div>
+ <p>Contiguity: V1→V6 in sequence; limb leads in Cabrera order aVL–I–(−aVR)–II–aVF–III. III &gt; II elevation and STD in I/aVL favour RCA; II ≥ III with lateral elevation favours LCx. Hypotension + inferior STEMI → RV involvement; avoid nitrates, give volume.</p>`},
+ {g:'Ischaemia',t:'Occlusion patterns and high-risk equivalents',b:`<ul><li><b>Hyperacute T</b> — broad-based, bulky relative to QRS, straightened ST take-off; earliest sign; repeat ECG every 5–10 min</li><li><b>Wellens</b> — biphasic (A, 25%) or deeply inverted (B, 75%) T in V2–V3, pain-free, R preserved, STE &lt;1 mm, little or no troponin rise: critical proximal LAD. No stress test; urgent angiography (emergent if pain recurs)</li><li><b>de Winter</b> — upsloping STD &gt;1 mm at J point V1–V6, tall symmetric T, STE aVR 0.5–1 mm, no precordial STE: proximal LAD occlusion (~2% of LAD occlusions)</li><li><b>Posterior MI</b> — horizontal STD V1–V3 with upright T, R ≥30–40 ms and R/S &gt;1 in V2: confirm with V7–V9</li><li><b>STD ≥1 mm in ≥6 leads with STE in aVR and/or V1</b> — multivessel or LMCA ischaemia, especially with haemodynamic compromise (ESC 2023 very-high-risk → immediate invasive). Subendocardial, not an occlusion pattern as such; also seen with demand (tachyarrhythmia, anaemia, bleeding, post-ROSC)</li><li><b>BBB / paced with ongoing ischaemia</b> — see Conduction (Smith-modified Sgarbossa)</li><li><b>Other taught patterns</b> — Aslanger (inferior OMI with multivessel disease: STE in III only, STD V4–V6 with STE V1), South African flag (high lateral: STE I, aVL, V2 with STD III), shark fin (massive transmural ischaemia)</li><li><b>Pathological Q</b> — Fifth Universal Definition 2026: ≥40 ms and/or ≥25% of the R wave depth, in two contiguous leads. Not Q in III or aVR alone</li><li><b>Procedure-related MI (2026; replaces Type 5)</b> — Coronary complication within 30 days of any cardiac procedure, with acute myocardial injury and at least one of: ischaemic symptoms, new ischaemic ECG change, new pathological Q waves, or unexplained sudden deterioration under sedation. Confirm with angiography (such as graft failure) or imaging showing new wall motion abnormality or lost viable myocardium in that territory; both are needed if it happened during the procedure or the operation was for acute MI. Troponin alone is not enough: nearly every surgical patient passes 10× URL. A rise still climbing at 24 h to >35× URL makes it likely, but that figure is not a validated cut-off</li></ul>`},
+ {g:'Ischaemia',t:'Pericarditis vs STEMI vs early repolarisation',b:`<div class="tbl"><table><tr><th>Feature</th><th>Pericarditis</th><th>STEMI</th><th>Early repol</th></tr>
+ <tr><td>STE shape</td><td>Concave, diffuse</td><td>Convex / straight / tombstone, territorial (30–40% concave early)</td><td>Concave, J-point notch (fish hook)</td></tr>
+ <tr><td>Reciprocal STD</td><td>Only aVR (± V1)</td><td>Present</td><td>None</td></tr>
+ <tr><td>PR segment</td><td>Widespread PR depression; reciprocal PR elevation aVR ± V1 (“knuckle sign”)</td><td>Normal</td><td>Normal</td></tr>
+ <tr><td>Spodick sign</td><td>Downsloping TP segment, best in II (≥1 mm in ≥2 leads)</td><td>—</td><td>—</td></tr>
+ <tr><td>ST/T ratio V6</td><td>&gt;0.25</td><td>—</td><td>&lt;0.25</td></tr>
+ <tr><td>Evolution</td><td>Days–weeks, T inverts after ST normalises</td><td>Hours, Q waves</td><td>Stable</td></tr></table></div>
+ <p>Post-cardiotomy: diffuse ST change with PR depression in the first week is common and usually pericardial; territorial change, new Q or disproportionate troponin should prompt echo and graft review.</p>`},
+ {g:'Chambers',t:'Hypertrophy and enlargement',b:`<ul><li><b>LVH voltage</b> — Sokolow–Lyon S V1 + R V5/V6 &gt;35 mm; Cornell R aVL + S V3 &gt;28 mm M / &gt;20 mm F; R aVL &gt;11 mm; Peguero–Lo Presti deepest S + S V4 ≥28 M / ≥23 F; Romhilt–Estes ≥5 definite, 4 probable. Invalid in LBBB/RBBB/WPW; unreliable under 40 and in athletes. Strain: asymmetric STD/TWI in lateral leads</li><li><b>RVH</b> — RAD, dominant R in V1 (R/S &gt;1, R ≥7 mm), R V1 + S V5/6 &gt;10.5 mm, deep S in V5–V6, RV strain TWI V1–V3; usually with RAE</li><li><b>RAE (P pulmonale)</b> — P &gt;2.5 mm in II, initial positive V1 &gt;1.5 mm</li><li><b>LAE (P mitrale)</b> — P ≥120 ms, bifid in II, terminal negative V1 ≥1 mm × 40 ms</li></ul>
+ <p>Dominant R in V1 differential: RVH, posterior MI, RBBB, WPW (type A), HCM, dextrocardia, Duchenne, lead misplacement, normal in children.</p>`},
+ {g:'Metabolic',t:'Electrolytes, drugs, temperature',b:`<div class="tbl"><table><tr><th>Cause</th><th>Pattern</th></tr>
+ <tr><td>Hyper-K⁺</td><td>Peaked narrow T → PR prolongation, flattened P → broad QRS → sine wave / asystole. ECG correlates poorly with level; a normal ECG does not exclude. <span class="r">Calcium first</span>: 10 ml 10% CaCl₂ over 5 min (or 30 ml 10% gluconate over 10 min), then insulin 10 U + 25 g glucose, salbutamol 10–20 mg neb (ResUK 2025; severe &gt;6.5)</td></tr>
+ <tr><td>Hypo-K⁺</td><td>Flattened T, prominent U, STD, apparent QT prolongation (QU); ectopy, torsades</td></tr>
+ <tr><td>Hyper-Ca²⁺</td><td>Short QT (short ST segment), Osborn-like J waves when severe</td></tr>
+ <tr><td>Hypo-Ca²⁺</td><td>Long QT from long ST segment, T duration normal</td></tr>
+ <tr><td>Hypo-Mg²⁺</td><td>Mirrors hypo-K⁺; refractory arrhythmia until replaced</td></tr>
+ <tr><td>Digoxin effect</td><td>Sagging "reverse tick" STD, short QT, flattened T, long PR — not toxicity</td></tr>
+ <tr><td>Digoxin toxicity</td><td>Any arrhythmia; classic: atrial tachycardia with block, bidirectional VT, regularised or slow AF. Hyperkalaemia marks severity; hypokalaemia potentiates</td></tr>
+ <tr><td>Hypothermia</td><td>Bradycardia, Osborn (J) waves (typically &lt;30 °C, may appear from ~32; amplitude rises as temperature falls), prolonged intervals, shivering artefact, AF</td></tr>
+ <tr><td>TCA / Na⁺ blockade</td><td>QRS &gt;100 ms (seizures), &gt;160 ms (arrhythmia); terminal R in aVR &gt;3 mm or R/S aVR &gt;0.7; RAD; long QT. Bicarbonate; avoid Ia/Ic, β-blockers, amiodarone</td></tr>
+ <tr><td>Torsades</td><td>Polymorphic VT on long QT, often pause-dependent. Mg²⁺ 2 g IV, correct K⁺ to upper normal, stop culprit drugs, overdrive pacing or isoprenaline for bradycardia-dependent; DC shock if pulseless</td></tr></table></div>`},
+ {g:'Other',t:'Pulmonary embolism',b:`<ul><li>Sinus tachycardia (most common)</li><li>RV strain: TWI V1–V4 ± inferior leads; new RBBB (complete or incomplete)</li><li>S1Q3T3 — present in a minority, not specific</li><li>RAD, P pulmonale, clockwise rotation (S persists to V6), STE aVR/V1</li><li>New AF</li></ul><p>Simultaneous TWI in anterior and inferior leads (Kosuge) in a breathless patient favours PE over ACS.</p>`},
+ {g:'Other',t:'Channelopathies and pre-excitation',b:`<ul><li><b>Brugada type 1</b> — coved STE ≥2 mm with negative T in at least one of V1–V2 placed in the 2nd, 3rd or 4th intercostal space. Spontaneous type 1 is diagnostic; drug-induced type 1 needs supporting clinical/family criteria (ESC 2022). Type 2 (saddleback; former types 2–3 merged in 2012): r′ ≥2 mm, STE ≥0.5 mm, β-angle &gt;58° — not diagnostic without provocation. Unmasked by fever, Na-blockers, vagal tone</li><li><b>Long QT</b> — QTc ≥480 on repeated ECGs (or Schwartz &gt;3) = LQTS; ≥460 with unexplained syncope; &gt;500 high risk. LQT1 broad T, LQT2 notched low-amplitude T, LQT3 long isoelectric ST then late T</li><li><b>Short QT</b> — QTc ≤340 diagnostic alone; ≤360 with pathogenic variant, family history of SQTS or SCD &lt;40, or survived VT/VF; tall narrow T, short/absent ST</li><li><b>ARVC</b> — epsilon wave V1–V3, TWI V1–V3 over age 14 without complete RBBB (major), terminal activation duration ≥55 ms, LBBB-morphology VT with superior axis</li><li><b>WPW</b> — PR &lt;120, delta wave, QRS &gt;110, secondary ST/T change. Type A (positive delta, R/S &gt;1 in V1) left-sided pathway; type B (negative V1–V2) right-sided. Pre-excited AF: irregular, broad, very fast — DC cardioversion or ibutilide/procainamide; avoid adenosine, verapamil, diltiazem, digoxin, β-blockers and amiodarone</li></ul>`},
+ {g:'Other',t:'Cardiomyopathy, tamponade and neurological patterns',b:`<ul><li><b>HCM</b> — deep narrow dagger q laterally/inferiorly, LVH voltage, tall R V1; apical variant (Yamaguchi) giant TWI V3–V6</li><li><b>Takotsubo</b> — anterior/widespread STE sparing V1, no reciprocal STD, then diffuse deep TWI and QTc &gt;500 at 24–48 h; indistinguishable from LAD occlusion acutely</li><li><b>Pericardial effusion / tamponade</b> — low voltage (limb &lt;5 mm, precordial &lt;10 mm), electrical alternans, sinus tachycardia; urgent echo after cardiac surgery (also consider surgical emphysema as a cause of low voltage)</li><li><b>SAH / raised ICP</b> — giant wide TWI, long QT, bradycardia, diffuse ST change</li><li><b>Dextrocardia vs LA/RA reversal</b> — both invert P and QRS in I; dextrocardia also reverses precordial R progression, reversal does not</li></ul>`},
+ {g:'Post-op',t:'Expected ECG changes by operation',b:`<p>Tick "Recent cardiac surgery" on the Photo or By hand page to apply these automatically. <span class="k">Expected</span> changes should be read against the pre-op ECG, not acted on alone; <span class="r">concerning</span> changes are those the operation does not explain.</p>
+ <div class="tbl"><table><tr><th>Operation</th><th>Expected</th><th>Concerning</th></tr>
+ ${Object.values(OPS).map(o=>`<tr><td>${o.name}</td><td>${o.expect.join('; ')}</td><td class="r">${o.concern.join('; ')}</td></tr>`).join('')}</table></div>
+ <p><b>General mechanisms</b>: cardioplegic arrest and reperfusion → diffuse T change and transient ST shift; pericardiotomy → pericarditis-pattern STE with PR depression from day 1–3; hypothermia on bypass → bradycardia, long intervals, Osborn waves until rewarmed; atrial cannulation/atriotomy → AF, flutter, junctional rhythm, sinus node dysfunction; septal and annular surgery → AV block and bundle branch block; RV venting → RBBB; oedema, drains, dressings and surgical emphysema → low voltage and altered precordial placement; electrolyte flux (K⁺, Mg²⁺, Ca²⁺ with blood products and diuresis) → T/U change, QT prolongation, ectopy; inotropes and vasopressors → sinus tachycardia and ectopy. Anything <b>territorial</b> (contiguous STE with reciprocal change, new Q) is graft, ostial or native-vessel occlusion until excluded.</p>`}, 
+ {g:'Post-op',t:'After cardiac surgery',b:`<ul><li><b>Post-operative AF</b> — peak day 2–3; 20–40% after CABG, up to ~50% after valve surgery. β-blocker continuation/prophylaxis Class I; amiodarone alternative. TIGHT K (JAMA 2024): supplementing K⁺ only when ≤3.6 mmol/L was non-inferior to maintaining ≥4.5 for POAF — keep K⁺ &gt;3.6, correct Mg²⁺</li><li><b>AV block</b> — observe ≥5 days on wires before PPM (ESC 2021); earlier if recovery unlikely</li><li><b>Atypical flutter / junctional tachycardia</b> — common after atriotomy, valve and septal surgery; rate control, overdrive atrial pacing via wires, DC cardioversion</li><li><b>Temporary epicardial pacing</b> — modes AAI (sinus brady, intact AV node), DDD (AV block), VVI (AF with slow response), AOO/DOO under diathermy; overdrive atrial pacing (rate 10–20 above flutter/tachycardia, then abrupt stop) for post-op flutter/AT. Check capture threshold and sensitivity each shift (set output 2–3× threshold); atrial wires fail first; thresholds rise day 3–7</li><li><b>Procedure-related MI (2026; replaces Type 5)</b> — territorial STE or new Q after CABG means urgent echo and angiography. Do not wait for a troponin threshold</li><li><b>Low voltage / alternans</b> — effusion until excluded; surgical emphysema after thoracic surgery also attenuates voltage</li></ul>`},
+];
+const CARDS=[
+ ['Rate','Formula for rate from large squares between R waves?','300 ÷ large squares (1500 ÷ small squares). Irregular rhythm: QRS in a 10 s strip × 6.'],
+ ['Intervals','Upper limit of normal QTc, by sex, and the LQTS diagnostic cut-off?','450 ms men, 460 ms women. QTc ≥480 on repeated ECGs (or ≥460 with unexplained syncope) = LQTS; >500 ms = high torsades risk.'],
+ ['Intervals','Bazett formula and its weakness?','QTc = QT / √RR. Over-corrects >100 bpm, under-corrects <60 bpm; use Fridericia (QT / ∛RR) or Framingham at the extremes. In wide QRS use JT or subtract the QRS excess.'],
+ ['Intervals','Where is ST deviation measured and against what baseline?','At the J point, relative to the PQ junction (QRS onset). Use the TP segment only when the PR segment is unusable.'],
+ ['Axis','Lead I positive, aVF negative. What next?','Check lead II: if positive, axis 0 to −30 (normal); if negative, left axis deviation (−30 to −90).'],
+ ['STEMI','ST elevation thresholds in V2–V3?','≥2 mm men ≥40 · ≥2.5 mm men <40 · ≥1.5 mm women. All other leads ≥1 mm, in two contiguous leads, in the absence of LVH or LBBB.'],
+ ['STEMI','Inferior STEMI with hypotension — what do you do to the ECG?','Right-sided leads (ESC 2023 Class I): STE ≥0.5 mm in V4R (≥1 mm men <30) = RV infarction. Avoid nitrates; give volume. Also record V7–V9.'],
+ ['STEMI','Horizontal ST depression V1–V3 with tall R and upright T?','Posterior MI until proven otherwise. Record V7–V9 (STE ≥0.5 mm diagnostic; ≥1 mm men <40).'],
+ ['STEMI','Wellens syndrome: pattern and significance?','Biphasic (A) or deeply inverted (B) T waves V2–V3 in a pain-free patient with preserved R waves and STE <1 mm. Critical proximal LAD stenosis; no exercise testing, urgent angiography.'],
+ ['STEMI','de Winter T waves?','Upsloping STD >1 mm at J point V1–V6 with tall symmetric T, slight STE aVR, no precordial STE. Proximal LAD occlusion equivalent.'],
+ ['STEMI','Sgarbossa criteria, points, and the Smith modification?','Concordant STE ≥1 mm = 5; concordant STD ≥1 mm V1–V3 = 3; discordant STE ≥5 mm = 2. ≥3 points (very specific, insensitive). Smith: any lead with discordant STE/S ≤ −0.25 replaces the 5 mm rule.'],
+ ['STEMI','Chest pain with LBBB that may be old — STEMI pathway or not?','ESC 2023: LBBB, RBBB or paced rhythm with high suspicion of ongoing ischaemia → primary PCI strategy regardless of whether the block is new. New LBBB alone is not a STEMI equivalent.'],
+ ['STEMI','Pathological Q wave definition (Fifth Universal Definition, 2026)?','≥40 ms and/or ≥25% of the R wave depth, in two contiguous leads. The 2018 version used ≥20 ms or QS in V2–V3 and ≥30 ms with ≥1 mm depth elsewhere.'],
+ ['STEMI','ST depression in ≥6 leads with ST elevation in aVR?','Multivessel or left main ischaemia, especially with haemodynamic compromise (ESC 2023 very-high-risk, immediate invasive). Subendocardial pattern; also demand ischaemia (tachyarrhythmia, anaemia, bleeding, post-ROSC).'],
+ ['Rhythm','Regular narrow-complex tachycardia at exactly ~150 bpm?','Atrial flutter with 2:1 block until proven otherwise. Vagal manoeuvre or adenosine reveals flutter waves.'],
+ ['Rhythm','Three findings that essentially confirm VT in a broad-complex tachycardia?','AV dissociation, capture beats, fusion beats. Also: extreme axis, concordance, absence of RS in all precordial leads.'],
+ ['Rhythm','Vereckei aVR algorithm steps?','1. Initial R wave in aVR → VT. 2. Initial r or q >40 ms → VT. 3. Notch on the descending limb of a negative QRS → VT. 4. vi/vt <1 → VT.'],
+ ['Rhythm','Mobitz I vs Mobitz II — ECG and management difference?','Mobitz I: progressive PR lengthening then dropped beat, grouped beating, nodal, usually benign. Mobitz II: fixed PR with sudden dropped beats, infranodal, often broad QRS, needs pacing.'],
+ ['Rhythm','Complete heart block: how do you tell escape level?','Narrow QRS escape 40–60 bpm = junctional (more stable). Broad QRS escape 20–40 bpm = ventricular (unstable; pace).'],
+ ['Rhythm','Irregularly irregular broad-complex tachycardia at 250–300 bpm with varying QRS width?','Pre-excited AF (WPW). DC cardioversion if unstable; ibutilide/procainamide. Avoid adenosine, verapamil, diltiazem, digoxin, β-blockers and amiodarone (ESC 2019 Class III).'],
+ ['Rhythm','Bradycardia with adverse features — ResUK 2025 drug sequence?','Atropine 500 mcg IV, repeat to 3 mg; then isoprenaline 5 mcg/min or adrenaline 2–10 mcg/min, or transcutaneous pacing. Asystole risk: recent asystole, Mobitz II, CHB with broad QRS, pause >3 s.'],
+ ['Rhythm','A pause on telemetry — what must you look for before calling sinus arrest or AV block?','A non-conducted (blocked) premature P wave hidden in the preceding T wave. Blocked PACs are the commonest cause of a misread pause.'],
+ ['Monitor','Why not diagnose ischaemia from a monitor trace?','Monitor filters (0.5–40 Hz) distort the ST segment and low-frequency components; get a 12-lead in diagnostic mode (0.05–150 Hz).'],
+ ['Monitor','Pacing spike with no following QRS on telemetry?','Failure to capture: check wire connections, output (mA) against threshold, battery, and lead position; consider rising threshold from oedema, displacement, hyperkalaemia or acidosis.'],
+ ['Monitor','Monitor alarms “VT” but the patient is fine — what do you look for?','Narrow QRS complexes marching through the noise at the expected RR, artefact confined to limb leads, unchanged pleth/arterial trace. Tremor, scratching and toothbrushing mimic VT.'],
+ ['Conduction','RBBB criteria?','QRS ≥120 ms, rSR′ (M) in V1–V2, broad slurred S in I, aVL, V5–V6, R-peak time V1 >50 ms, secondary TWI V1–V3.'],
+ ['Conduction','LBBB criteria?','QRS ≥120 ms, broad notched or monophasic R in I, aVL, V5–V6, QS or rS in V1, absent q in I/V5/V6 (narrow q in aVL allowed), R-peak time V5–V6 >60 ms, discordant ST/T.'],
+ ['Conduction','Left anterior fascicular block?','Axis −45 to −90, qR in aVL with R-peak time ≥45 ms, rS in II/III/aVF, QRS <120 ms, no other cause of LAD.'],
+ ['Conduction','Why does AHA 2009 discourage "trifascicular block"?','The term implies His-Purkinje disease in all three fascicles, which a 1° AV block cannot prove (it may be nodal). Describe by components: RBBB + LAFB + 1° AV block.'],
+ ['Hypertrophy','Sokolow–Lyon and Cornell LVH criteria?','Sokolow–Lyon: S V1 + R V5/V6 >35 mm. Cornell: R aVL + S V3 >28 mm men, >20 mm women. R aVL >11 mm alone also counts. Invalid in BBB; unreliable under 40.'],
+ ['Hypertrophy','Differential for dominant R wave in V1?','RVH, posterior MI, RBBB, WPW type A, HCM, dextrocardia, Duchenne, lead misplacement, normal in children.'],
+ ['Hypertrophy','P mitrale vs P pulmonale?','P mitrale (LAE): P ≥120 ms, bifid in II, terminal negative V1 ≥1 mm × 40 ms. P pulmonale (RAE): P >2.5 mm tall in II.'],
+ ['Metabolic','Hyperkalaemia progression and first drug?','Peaked T → PR prolongation and P flattening → QRS widening → sine wave → VF/asystole. 10 ml 10% calcium chloride over 5 min first, then insulin-glucose and salbutamol.'],
+ ['Metabolic','Hypokalaemia ECG?','Flattened T, prominent U waves, ST depression, apparent QT (QU) prolongation, ectopy; risk of torsades.'],
+ ['Metabolic','Hypocalcaemia vs hypercalcaemia on QT?','Hypocalcaemia lengthens the ST segment (long QT); hypercalcaemia shortens it (short QT), Osborn-like J waves if severe.'],
+ ['Metabolic','Digoxin effect vs toxicity?','Effect: sagging reverse-tick STD, short QT, flat T (therapeutic). Toxicity: arrhythmias — atrial tachycardia with block, bidirectional VT, regularised AF, slow AF.'],
+ ['Metabolic','Osborn waves — temperature and other causes?','Hypothermia, typically <30 °C (may appear from ~32; amplitude rises as temperature falls); also hypercalcaemia, Brugada/early repolarisation, SAH, ischaemia.'],
+ ['Metabolic','TCA overdose ECG?','Broad QRS (>100 ms seizures, >160 ms arrhythmias), terminal R in aVR >3 mm or R/S >0.7, right axis of terminal QRS, long QT, sinus tachycardia. Bicarbonate.'],
+ ['Metabolic','Torsades de pointes — immediate management?','Magnesium 2 g IV, potassium to upper normal, stop QT-prolonging drugs; overdrive pacing or isoprenaline if pause/bradycardia-dependent; unsynchronised shock if pulseless.'],
+ ['Pericardium','Pericarditis vs STEMI — three discriminators?','Diffuse concave STE without territorial pattern; PR depression with reciprocal PR elevation in aVR; no reciprocal STD except aVR/V1. ST/T ratio V6 >0.25.'],
+ ['Pericardium','What is the Spodick sign?','A downsloping TP segment, best seen in lead II (≥1 mm in ≥2 leads), in acute pericarditis. PR elevation in aVR is the reciprocal of PR depression, not the Spodick sign.'],
+ ['Pericardium','Early repolarisation hallmark?','Concave STE with J-point notch or slur ("fish hook"), most in V2–V5, tall T, ST/T ratio V6 <0.25, stable over time.'],
+ ['Other','ECG signs of pulmonary embolism?','Sinus tachycardia, RV strain TWI V1–V4 ± inferior, new RBBB, S1Q3T3, RAD, P pulmonale, AF. Anterior + inferior TWI together favours PE.'],
+ ['Other','Brugada type 1 pattern?','Coved STE ≥2 mm with negative T in at least one of V1–V2 placed in the 2nd–4th intercostal space. Spontaneous type 1 is diagnostic; type 2 (saddleback) needs provocation.'],
+ ['Other','Short QT syndrome cut-offs?','QTc ≤340 ms diagnostic alone; ≤360 ms with a pathogenic variant, family history of SQTS or SCD <40, or survived VT/VF without structural disease.'],
+ ['Other','WPW features and pathway side?','PR <120 ms, delta wave, QRS >110 ms, secondary ST/T change. Positive delta with R/S >1 in V1 (type A) = left-sided pathway; negative in V1–V2 (type B) = right-sided.'],
+ ['Other','Limb lead reversal (LA–RA) signature?','Inverted P and QRS in lead I, aVR and aVL swap appearance, normal precordial R progression (unlike dextrocardia).'],
+ ['Other','Low voltage with tachycardia and electrical alternans after cardiac surgery?','Tamponade until excluded — urgent echo. Low voltage: limb <5 mm, precordial <10 mm. Surgical emphysema also attenuates voltage.'],
+ ['Post-op','New high-grade AV block after AVR — how long before PPM decision?','ESC 2021: observe at least 5 days on epicardial wires before permanent pacing; earlier if recovery is unlikely (CHB with slow or absent escape). Sinus node dysfunction: up to 6 weeks.'],
+ ['Post-op','Commonest arrhythmia after cardiac surgery, timing, and the potassium target?','Post-operative AF, peak day 2–3, 20–40% after CABG, up to ~50% after valve surgery. TIGHT K (2024): supplement only when K⁺ ≤3.6 is non-inferior to maintaining ≥4.5; correct Mg²⁺; β-blocker Class I.'],
+ ['Post-op','What replaced Type 5 (CABG-related) MI in 2026?','Procedure-related MI. Coronary complication within 30 days of any cardiac procedure, with acute myocardial injury and at least one of: ischaemic symptoms, new ischaemic ECG change, new pathological Q waves, or unexplained sudden deterioration under sedation. Confirm with angiography (such as graft failure) or imaging showing new wall motion abnormality or lost viable myocardium in that territory; both are needed if it happened during the procedure or the operation was for acute MI. Troponin alone is not enough: nearly every surgical patient passes 10× URL. A rise still climbing at 24 h to >35× URL makes it likely, but that figure is not a validated cut-off.'],
+ ['STEMI','The three clinical types of MI in the Fifth Universal Definition (2026)?','Primary (acute coronary pathology: atherothrombosis, dissection, embolism, spasm), secondary (supply-demand imbalance) and procedure-related (within 30 days of a cardiac procedure). They replace Types 1 to 5.'],
+ ['Post-op','Post-op atrial flutter on wires — non-drug option?','Overdrive atrial pacing: pace 10–20 bpm above the flutter rate for 10–30 s, then stop abruptly; confirm atrial capture first. Not for AF.'],
+].concat([
+ ['Views','Which projection is the “spider” and what is it for?','LAO ~45° caudal ~30°. Left main, the LAD/circumflex bifurcation and the proximal segments of both; it foreshortens the mid/distal LAD.'],
+ ['Views','Best views for the mid and distal LAD and diagonal origins?','RAO 30 cranial 25–30 and LAO 45 cranial 25; AP cranial as a third. Cranial angulation separates the diagonals from the LAD.'],
+ ['Views','Best view for proximal and mid RCA? For PDA and PL?','LAO 30–45 for proximal/mid RCA; RAO 30 lays out the mid RCA, PDA and PL along their length; LAO cranial opens the crux.'],
+ ['Views','How do you tell LAO from RAO on a still frame?','Spine on the right of the image = LAO; spine on the left = RAO. More diaphragm in frame = cranial angulation.'],
+ ['Views','Best view for a LIMA–LAD anastomosis?','Lateral (90°) and AP cranial; LAO cranial for the LIMA body. Engage from the left subclavian.'],
+ ['Anatomy','Define coronary dominance and give the proportions.','The artery supplying the PDA and at least one posterolateral branch. Right ~85%, left ~8%, co-dominant ~7%.'],
+ ['Anatomy','SYNTAX segment numbers for left main, proximal LAD, mid LAD, proximal Cx, PDA?','LM 5, proximal LAD 6, mid LAD 7, proximal Cx 11, PDA 4. RCA 1–3, D1 9, D2 10, ramus 12, OM1 12a, OM2 12b, distal Cx 13, PL-left 14, PDA from a dominant Cx 15, PL-right 16.'],
+ ['Anatomy','Which coronary anomaly is malignant and why?','RCA (or LM) arising from the opposite sinus with an interarterial course between aorta and pulmonary artery — compression/slit-like ostium causes ischaemia and sudden death, especially on exertion.'],
+ ['Anatomy','Anomalous circumflex from the right sinus — surgical relevance?','It runs retro-aortic in the AV groove; benign, but vulnerable during aortic root/AVR surgery and mitral annuloplasty. Document before valve surgery.'],
+ ['Grading','Thresholds for a significant stenosis by eye and by physiology?','≥70% diameter stenosis (≥50% for left main); FFR ≤0.80 or iFR ≤0.89 for intermediate (50–69%) lesions; LM IVUS MLA <6 mm².'],
+ ['Grading','TIMI flow grades?','0 no antegrade flow; 1 penetration without distal perfusion; 2 complete but slow filling (>3 beats); 3 normal flow.'],
+ ['Grading','Rentrop collateral grades?','0 none; 1 filling of side branches only; 2 partial filling of the epicardial recipient artery; 3 complete epicardial filling.'],
+ ['Grading','Medina 1,0,1 means?','Proximal main vessel ≥50% stenosed, distal main vessel <50%, side branch ≥50% — a bifurcation lesion sparing the distal main.'],
+ ['Grading','J-CTO score components?','Blunt stump, calcification, bending >45°, length >20 mm, previous failed attempt — one point each; ≥3 very difficult.'],
+ ['Grading','SYNTAX tertiles and the multipliers for stenosis vs occlusion?','≤22 low, 23–32 intermediate, ≥33 high. Segment weight ×2 for 50–99% stenosis, ×5 for total occlusion, plus adverse-lesion points.'],
+ ['Grading','What makes a lesion ACC/AHA type C?','>20 mm long, excessive tortuosity, >90° angulation, occlusion >3 months or bridging collaterals, inability to protect a major side branch, degenerated vein graft.'],
+ ['Grading','Minimum vessel calibre to graft, and typical distal targets?','≥1.5 mm with a disease-free landing zone and run-off. Distal LAD 1.5–2 mm, OMs 1.5–2.5 mm, PDA 1.5–2 mm.'],
+ ['Decision','Three-vessel disease in a diabetic: guideline position?','CABG over PCI, Class I (ESC 2024; FREEDOM trial). PCI is IIa, and only at very high surgical risk.'],
+ ['Decision','Left main with SYNTAX ≥33?','CABG Class I. ESC 2024 supports PCI as an alternative up to 32: Class I at ≤22 and IIa at 23–32, if it can be as complete. The 2018 guideline gave PCI Class III at ≥33.'],
+ ['Decision','Multivessel disease with LVEF ≤35%?','CABG preferred over PCI (STICH/STICHES: survival benefit at 10 years); assess viability, ischaemic MR and the need for a surgical ventricular approach.'],
+ ['Decision','Conduit strategy recommended by ESC/EACTS 2018?','LIMA to LAD (I); a second arterial graft — radial for targets with >70% stenosis, or RIMA — IIa; bilateral IMA with attention to sternal-wound risk (diabetes, obesity, COPD).'],
+ ['Decision','Coronary disease found at pre-valve work-up: when to graft?','Stenoses ≥70% in major epicardial vessels (≥50% LM or proximal LAD) at the time of valve surgery — Class I/IIa.'],
+ ['Decision','What is the LIMA string sign?','A diffusely narrow, thread-like LIMA caused by competitive flow when the native LAD stenosis is not flow-limiting. It is not a graft failure; it reflects the target, not the conduit.'],
+ ['Decision','SVG attrition rates?','10–25% fail within the first year (thrombosis, anastomotic hyperplasia), then ~2–5% per year from atherosclerosis; about half are occluded at 10 years.'],
+ ['Pitfalls','A proximal RCA looks 90% stenosed with pressure damping on engagement. Next step?','Suspect catheter-induced spasm or ostial engagement artefact: withdraw slightly, give intracoronary GTN, re-inject non-selectively in the sinus, and look in a second view.'],
+ ['Pitfalls','Mid LAD narrows in systole and is normal in diastole?','Myocardial bridge. Compare diastolic frames; usually benign, avoid stenting; rarely unroofing or grafting if symptomatic ischaemia.'],
+ ['Pitfalls','Why can a single projection miss a significant stenosis?','Eccentric plaque and foreshortening: a slit-like lumen looks normal face-on. Every lesion needs two orthogonal views.'],
+ ['Pitfalls','Contrast persists outside the lumen after injection — meaning?','Dissection (linear contrast staining, flap) or perforation (extraluminal contrast, pericardial blush). Emergency: balloon tamponade/covered stent, reverse anticoagulation, echo, surgical standby.'],
+ ['Pitfalls','What does TIMI 2 flow with no stenosis suggest?','Microvascular dysfunction, distal embolisation or spasm; quantify with TIMI frame count and myocardial blush grade.'],
+].map(([g,q,a])=>['Angiogram, '+g.toLowerCase(),q,a]));
+const inDeck=i=>deck==='all'||(deck==='angio')===CARDS[i][0].startsWith('Angiogram');let deck='all';
+
+const groups=[...new Set(REF.map(r=>r.g))];let refG='All';
+function renderRef(){
+  $('#refFilter').innerHTML=['All',...groups].map(g=>`<button type="button" aria-pressed="${g===refG}" data-g="${g}">${g}</button>`).join('');
+  $$('#refFilter button').forEach(b=>b.onclick=()=>{refG=b.dataset.g;renderRef()});
+  $('#refList').innerHTML=REF.filter(r=>refG==='All'||r.g===refG).map(r=>`<details><summary>${r.t}</summary><div class="body">${r.b}</div></details>`).join('');
+}
+renderRef();
+
+// ========== DRILL ==========
+
+let boxes;try{boxes=JSON.parse(localStorage.getItem('lead2.boxes')||'null')}catch(e){}
+if(!Array.isArray(boxes)||boxes.length!==CARDS.length)boxes=CARDS.map(()=>1);
+let cur=-1,seen=0,hits=0;
+function pick(){
+  const w=boxes.map((b,i)=>!inDeck(i)||i===cur?0:b===1?4:b===2?2:1);let tot=w.reduce((a,b)=>a+b,0),r=Math.random()*tot,i=0;
+  for(;i<w.length;i++){r-=w[i];if(r<=0)break}
+  return Math.min(i,CARDS.length-1);
+}
+function showCard(){
+  cur=pick();const [g,q,a]=CARDS[cur];
+  $('#cTag').textContent=`${g} · box ${boxes[cur]}`;$('#cQ').textContent=q;$('#cA').textContent=a;$('#cA').hidden=true;
+  $('#reveal').hidden=false;$('#again').hidden=true;$('#got').hidden=true;$('#card').style.borderColor='var(--line)';
+  const c1=boxes.filter((b,i)=>inDeck(i)&&b===1).length,c2=boxes.filter((b,i)=>inDeck(i)&&b===2).length,c3=boxes.filter((b,i)=>inDeck(i)&&b===3).length;
+  $('#drillStats').innerHTML=`<span>Box 1 <b>${c1}</b></span><span>Box 2 <b>${c2}</b></span><span>Box 3 <b>${c3}</b></span><span>Session <b>${hits}/${seen}</b></span>`;
+}
+function save(){try{localStorage.setItem('lead2.boxes',JSON.stringify(boxes))}catch(e){}}
+$('#reveal').onclick=()=>{$('#cA').hidden=false;$('#reveal').hidden=true;$('#again').hidden=false;$('#got').hidden=false;$('#card').style.borderColor='var(--trace)'};
+$('#again').onclick=()=>{boxes[cur]=1;seen++;save();showCard()};
+$('#got').onclick=()=>{boxes[cur]=Math.min(3,boxes[cur]+1);seen++;hits++;save();showCard()};
+$('#skip').onclick=showCard;
+showCard();
+$$('#deck button').forEach(b=>b.onclick=()=>{deck=b.dataset.k;$$('#deck button').forEach(x=>x.setAttribute('aria-pressed',x===b));showCard()});
+LINK.reset=()=>{pics=[];lastJSON=null;$('#resultStep').hidden=true;$('#linkA').innerHTML='';showPics()};
+})();
 </script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body></html>

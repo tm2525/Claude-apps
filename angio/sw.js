@@ -1,4 +1,4 @@
-const CACHE='angio-bdde9f5d0b';
+const CACHE='angio-34a43c31ad';
 const ASSETS=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'no-cache'})))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('angio-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
