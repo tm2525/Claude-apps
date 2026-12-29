@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angiogram Reading System</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Angio">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column (≈68ch) with full-width "film" panels for the diagrams; dark panels echo the fluoroscopy screen in both themes */
+:root{color-scheme:light;
+  --bg:#ffffff; --fg:#15181d; --muted:#59606b; --line:#dfe2e7;
+  --accent:#0d6b7a; --accent-ink:#0a5560; --accent-soft:#e6f2f4;
+  --film:#ffffff; --film-fg:#15181d; --film-dim:#59606b; --film-line:#dfe2e7;
+  --vessel:#2b3038; --contrast:#1b1e24; --warn:#b4491b; --ok:#23703f;
+  --display:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;
+  padding-block:2.5rem 5rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:46rem;margin:0 auto;display:flex;flex-direction:column;gap:3rem}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.4rem,7vw,3.6rem)}
+h2{font-size:1.9rem}
+h3{font-size:1.3rem}
+p{margin:0}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+header{display:flex;flex-direction:column;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:2rem}
+header p.lede{font-size:1.1rem;color:var(--muted);max-width:60ch}
+section{display:flex;flex-direction:column;gap:1.1rem}
+section>p,section li{max-width:68ch}
+ul,ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.35rem}
+strong{font-weight:600}
+em{font-family:var(--display);font-style:italic;font-size:1.06em}
+code,.mono{font-family:var(--mono);font-size:.88em}
+.film{background:var(--film);color:var(--film-fg);border-radius:6px;padding:1rem;overflow-x:auto}
+.film svg{display:block;width:100%;height:auto;max-width:100%}
+.film .cap{font-family:var(--mono);font-size:.74rem;color:var(--film-dim);margin-top:.6rem;letter-spacing:.02em}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:0}
+.step{display:grid;grid-template-columns:3.2rem 1fr;gap:0 .8rem;padding:1rem 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step .n{font-family:var(--display);font-size:2rem;line-height:1;color:var(--accent-ink)}
+.step h3{margin-bottom:.3rem}
+.step .q{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-top:.5rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+.tbl{overflow-x:auto}
+th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td:first-child{font-weight:600;white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+@media (max-width:620px){.two{grid-template-columns:1fr}}
+.two>*{min-width:0}
+.report{background:var(--accent-soft);border-left:3px solid var(--accent);padding:1rem 1.1rem;font-family:var(--mono);font-size:.85rem;line-height:1.65;white-space:pre-wrap;border-radius:0 6px 6px 0}
+.pit{display:grid;grid-template-columns:1fr;gap:.6rem}
+.pit div{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:baseline}
+.pit .tag{font-family:var(--mono);font-size:.72rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.note{color:var(--muted);font-size:.92rem}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:1.2rem;max-width:68ch}
+a{color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* ---- workbench ---- */
+main.wide{max-width:76rem}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap}
+.tabs a{padding:.7rem 1.1rem;min-height:44px;border-radius:6px;text-decoration:none;color:var(--fg);border:1px solid var(--line);font-weight:500}
+.tabs a[aria-current=page]{background:var(--accent-ink);color:var(--bg);border-color:var(--accent-ink)}
+#workbench:not([hidden]){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.6rem;align-items:start}
+@media(max-width:900px){#workbench:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+#method:not([hidden]){display:flex;flex-direction:column;gap:3rem;max-width:46rem}
+.col{display:flex;flex-direction:column;gap:1.6rem;min-width:0}
+.block:not([hidden]){display:flex;flex-direction:column;gap:.8rem;min-width:0}
+.block h2{font-size:1.6rem}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+button,select,input,textarea{font:inherit;color:inherit}
+.b{min-height:44px;padding:.5rem .9rem;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer;font-weight:500}
+.b:hover{border-color:var(--accent)}
+.b[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--fg)}
+.b.go{background:var(--accent-ink);border-color:var(--accent-ink);color:var(--bg)}
+.b:disabled{opacity:.45;cursor:default}
+.filebtn{display:inline-flex;align-items:center;position:relative;overflow:hidden}
+.filebtn input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:16px}
+.filebtn:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+label.f{display:flex;flex-direction:column;gap:.25rem;font-size:.86rem;color:var(--muted);min-width:0;flex:1 1 12rem}
+label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;font-size:16px;padding:.5rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);text-overflow:ellipsis}
+.sel{width:auto;max-width:100%}
+.viewer{background:#fff;border:1px solid var(--line);color:var(--film-fg);border-radius:6px;padding:.7rem;display:flex;flex-direction:column;gap:.6rem;min-width:0}
+.viewer .b{background:transparent;border-color:var(--film-line);color:var(--film-fg)}
+.viewer .b[aria-pressed=true]{background:#d5ebef;border-color:#4fb3c4}
+.viewer .sel{background:var(--film);color:var(--film-fg);border-color:var(--film-line)}
+.viewer .note{color:#59606b;font-size:.88rem;margin:0}
+#cv{display:block;width:100%;border-radius:4px;background:#000;touch-action:pan-y}
+#cv.tool{touch-action:none;cursor:crosshair}
+.hud{display:flex;justify-content:space-between;gap:.6rem;font-size:.85rem;color:#59606b;flex-wrap:wrap}
+#curve{display:block;width:100%;height:54px}
+#scrub{width:100%;accent-color:#4fb3c4;min-height:32px;margin:0}
+.runs{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.2rem}
+.runs button{flex:none;width:104px;padding:0;border:2px solid var(--film-line);border-radius:5px;background:#fff;color:var(--film-fg);cursor:pointer;text-align:left;font-size:.78rem;overflow:hidden}
+.runs button[aria-pressed=true]{border-color:#4fb3c4}
+.runs canvas{display:block;width:100%;height:76px;object-fit:cover}
+.runs span{display:block;padding:.25rem .4rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.big{font-family:var(--display);font-size:1.7rem;line-height:1}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.4rem,1fr));gap:.7rem}
+.nums div span{display:block;font-size:.82rem;color:#59606b}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:.4rem}
+.keys figure{margin:0;background:var(--film);color:var(--film-fg);border-radius:4px;overflow:hidden;font-size:.76rem}
+.keys canvas{display:block;width:100%}
+.keys figcaption{padding:.2rem .35rem}
+.check{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem}
+.check input{width:22px;height:22px;flex:none;margin-top:.1rem;accent-color:var(--accent)}
+#verdict{background:var(--accent-ink);color:var(--bg);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem}
+#verdict h3{font-size:1.55rem}
+#verdict.none{background:#eef0f3;color:var(--fg)}
+.les{border-top:1px solid var(--line);padding:.9rem 0;display:flex;flex-direction:column;gap:.55rem}
+.les.top{border-top:3px solid var(--warn)}
+.les.out{opacity:.55}
+.les header{all:unset;display:flex;justify-content:space-between;gap:.8rem;align-items:baseline;flex-wrap:wrap}
+.les h3{font-size:1.35rem}
+.tagv{font-weight:600;font-size:.9rem}
+.tagv.a{color:var(--warn)}.tagv.c{color:var(--muted)}
+.ev{list-style:none;padding:0;font-size:.92rem;gap:.2rem}
+.ev li{display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:.5rem}
+.ev b{font-weight:600}.ev .for b{color:var(--ok)}.ev .against b{color:var(--warn)}.ev .check1 b{color:var(--muted)}
+.les details{font-size:.95rem}
+.les summary{cursor:pointer;min-height:36px;color:var(--accent-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.chips .b{font-size:.86rem;min-height:40px;padding:.35rem .7rem;font-weight:400}
+.map{max-width:34rem}
+.map .pin{cursor:pointer}
+.pin.hot{fill:#ff8a4c!important}.pin.mid{fill:#f0c65a!important}.pin.low{fill:#9aa1ac!important}
+#work-msg:empty,#ai-msg:empty{display:none}
+#work-msg,#ai-msg{font-size:.95rem}
+#rep{white-space:pre-wrap;font-family:var(--mono);font-size:.85rem;line-height:1.6;border:1px solid var(--line);border-radius:6px;padding:.9rem;overflow-wrap:anywhere}
+.reply{white-space:pre-wrap;font-size:.95rem;border-left:0;background:var(--accent-soft);border-radius:6px;padding:.8rem .9rem}
+.reply:empty{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.map .seg{font-size:12px;fill:#fff;pointer-events:none}.map .pin{r:13px;fill:#0d6b7a}
+.pin.hot+.seg,.pin.mid+.seg,.pin.low+.seg{fill:#111419}
+@media(max-width:600px){.tabs a,.viewer .b{padding-inline:.75rem}.ev li{grid-template-columns:3.9rem minmax(0,1fr)}}
+@media(max-width:600px){#method .film svg[viewBox^="-24"]{width:640px;max-width:none}}
+.film{border:1px solid var(--line)}
+#method:not([hidden]){max-width:none}#method section>*{max-width:46rem}#method section>.dg,#method section>.film{max-width:none}
+.toc{display:flex;gap:.3rem 1.1rem;flex-wrap:wrap}.toc a{min-height:36px;display:inline-flex;align-items:center}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:1rem}
+.dg.three{grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
+.dg figure{margin:0;border:1px solid var(--line);border-radius:6px;padding:.8rem;display:flex;flex-direction:column;gap:.5rem;min-width:0;background:#fff}
+.dg svg{display:block;width:100%;height:auto;max-height:330px;font-family:var(--body)}
+.dg figcaption{font-size:.92rem;line-height:1.4;color:var(--muted)}.dg figcaption b{color:var(--fg)}
+.dg .wide{grid-column:1/-1;max-width:46rem;width:100%}
+.dg .ecg>div{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:.6rem;align-items:center}
+.dg[data-d=ecg]{grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr))}
+.wr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:.6rem;font-size:.9rem;align-items:center}.wr.head{color:var(--muted)}
+.bar{display:flex;align-items:center;gap:.4rem;font-variant-numeric:tabular-nums}.bar i{display:block;height:14px;background:var(--accent)}
+.algo{list-style:none;counter-reset:q;padding:0;gap:1.5rem;grid-column:1/-1;max-width:40rem}
+.algo li{counter-increment:q;position:relative;border:1px solid var(--line);border-radius:6px;padding:.7rem .9rem .7rem 3rem;display:flex;flex-direction:column}
+.algo li::before{content:counter(q);position:absolute;left:.95rem;top:.45rem;font-family:var(--display);font-size:1.7rem;color:var(--accent-ink)}
+.algo li:not(:last-child)::after{content:"";position:absolute;left:1.25rem;bottom:-1.25rem;border:8px solid transparent;border-top:11px solid var(--accent);border-bottom:0}
+.algo span{color:var(--muted)}
+.arm{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.2rem;border:1px solid var(--line);border-radius:6px;padding:1rem}
+.arm #armv{max-height:520px}.armc{display:flex;flex-direction:column;gap:.8rem}.armc input[type=range]{padding:0;border:0;accent-color:var(--accent)}.insets{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media(max-width:700px){.arm{grid-template-columns:minmax(0,1fr)}}
+.armc label.f{flex:none}.dg figcaption b{display:block}#method section>h3{margin-top:.8rem}
+#method section>.film{max-width:46rem}#tree .pin{r:13px;fill:#0d6b7a}#tree .seg{fill:#fff;font-size:12px}
+.dg.three{grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr))}.dg[data-d=sten]{grid-template-columns:repeat(auto-fill,minmax(min(100%,12rem),1fr))}
+@media(max-width:600px){.dg .ecg>div{grid-template-columns:minmax(0,1fr)}.dg .ecg svg.mini{max-height:190px}}
+#keys,.check,#read,#ai-msg,#challenge{display:none!important}
+</style>
+</head><body>
+<main class="wide">
+<header>
+  <h1>Angiogram Reading System</h1>
+  <p class="lede">Load a run, find and measure the lesions, and see which one the evidence points to.</p>
+  <nav class="tabs" aria-label="Pages"><a href="#workbench" aria-current="page">Workbench</a><a href="#method">Reading method</a></nav>
+</header>
+<div id="workbench">
+<div class="col">
+ <div class="viewer">
+  <div class="row"><label class="b filebtn" style="background:#4fb3c4;color:#0a0c10;border-color:#4fb3c4">Add angiogram runs<input type="file" id="files" multiple aria-label="Add angiogram runs"></label>
+  <span class="note" id="srcnote">Video, DICOM or stills</span></div>
+  <div id="work-msg" role="status"></div>
+  <div class="runs" id="runs"></div>
+  <canvas id="cv" width="640" height="640" aria-label="Angiogram frame"></canvas>
+  <div class="hud"><span id="hud1"></span><span id="hud2"></span></div>
+  <svg id="curve" viewBox="0 0 600 54" preserveAspectRatio="none" role="img" aria-label="Contrast in the vessels over time"></svg>
+  <input type="range" id="scrub" min="0" max="1" value="0" aria-label="Frame">
+  <div class="row">
+   <button class="b" id="play">Play</button><button class="b" id="prev" aria-label="Previous frame">◀</button><button class="b" id="next" aria-label="Next frame">▶</button>
+   <select class="sel" id="speed" aria-label="Playback speed"><option value="1">Full speed</option><option value=".5" selected>Half speed</option><option value=".25">Quarter speed</option></select>
+   <button class="b" id="keybtn" aria-pressed="false">Key frame</button>
+  </div>
+  <div class="row" id="toolTabs"></div>
+  <div id="p-look" class="block" hidden><div class="row"><button class="b" id="enh" aria-pressed="false">Sharpen vessels</button><button class="b" id="inv" aria-pressed="false">Invert</button><button class="b" id="zoom">Zoom 1×</button><button class="b" id="dropRun">Remove run</button></div>
+   <div class="row"><select class="sel" id="view" aria-label="Projection"></select><select class="sel" id="vessel" aria-label="Artery injected"></select></div>
+   <p class="note">Zoomed in, drag the picture to move around. The curve above shows how much contrast is in the vessels, frame by frame.</p></div>
+  <div id="p-meas" class="block" hidden><div class="row"><button class="b" data-tool="ref">Reference</button><button class="b" data-tool="les">Narrowest point</button><button class="b" data-tool="cath">Catheter</button><select class="sel" id="fr" aria-label="Catheter size"><option value="4">4 Fr</option><option value="5">5 Fr</option><option value="6" selected>6 Fr</option><option value="7">7 Fr</option></select></div>
+   <div class="nums" id="qca"></div><div class="row"><select class="sel" id="qcaTo" aria-label="Lesion to update"></select><button class="b" id="qcaUse">Use this value</button></div>
+   <p class="note">Pick a tool, then drag a short line straight across the vessel, a little wider than it. The edges are found for you. Measure all three on the same frame.</p></div>
+  <div id="p-flow" class="block" hidden><div class="row"><button class="b" id="m0">Dye enters here</button><button class="b" id="m1">Dye reaches landmark here</button><select class="sel" id="rate" aria-label="Speed of the exported clip"><option value="1">Clip is real time</option><option value="2">Clip is half speed</option><option value="4">Clip is quarter speed</option></select></div>
+   <div class="nums" id="ctfc"></div><p class="note">Landmarks: LAD, the distal bifurcation near the apex. Circumflex, the distal branch of the longest marginal. RCA, the first branch of the posterolateral.</p></div>
+  <div id="p-mask" class="block" hidden><div class="row"><button class="b" data-tool="mask">Draw a black box</button><button class="b" id="unmask">Undo last box</button><button class="b" id="maskAll">Copy boxes to every run</button></div>
+   <p class="note">Cover any name, date of birth or hospital number burned into the picture. Boxes are painted over the frames before they go anywhere.</p></div>
+  <div id="p-split" class="block" hidden><div class="row"><button class="b" id="s0">Start here</button><button class="b" id="s1">End here</button><button class="b" id="splitGo">Make this its own run</button></div>
+   <p class="note" id="splitNote">Use this when you filmed a whole study in one video. Each injection should be its own run.</p></div>
+ </div>
+
+ <div class="block"><h2>Reading by Claude</h2>
+  <p class="note">Claude's reading only works in the copy of this page inside Claude. Here you can still view, measure, count TIMI frames and rank lesions you enter yourself. Your video never leaves this device.</p>
+  <div class="keys" id="keys"></div>
+  <label class="check"><input type="checkbox" id="anon"><span>I've checked these frames: no patient identifiers are visible, and I'm allowed to use these images this way.</span></label>
+  <div class="row"><button class="b go" id="read" disabled>Read runs</button><button class="b" id="stop" hidden>Stop</button></div>
+  <div id="ai-msg" role="status"></div>
+ </div>
+</div>
+
+<div class="col">
+ <div id="verdict" aria-live="polite"></div>
+ <div class="block"><h2>Clinical picture</h2>
+  <div class="row"><label class="f">Presentation<select id="c-pres"></select></label><label class="f">Dominance<select id="c-dom"><option value="">Not known</option><option value="R">Right</option><option value="L">Left</option><option value="C">Co-dominant</option></select></label></div>
+  <div class="row"><label class="f">ECG<select id="c-ecg"></select></label></div>
+  <div class="row"><label class="f">New wall motion abnormality<select id="c-wma"></select></label></div>
+ </div>
+ <div class="block"><h2>Candidate lesions</h2>
+  <div class="film map" id="map"></div>
+  <p class="note">Tap a segment to add a lesion. Orange is the leading candidate, yellow possible, grey unlikely.</p>
+  <select class="sel" id="addSeg" aria-label="Add a lesion by name"></select>
+  <div id="list"></div>
+  <div class="row"><button class="b" id="challenge">Argue against this ranking</button></div>
+  <div class="reply" id="chal"></div>
+ </div>
+ <div class="block"><h2>Report</h2><div id="rep"></div><div class="row"><button class="b go" id="copy">Copy report</button><button class="b" id="clear">Clear everything</button></div></div>
+ <p class="note">For learning and as a second look. It is not a medical device, its culprit ranking hasn't been validated. The operator's review of the full cine decides.</p>
+</div>
+</div>
+<div id="method" hidden><nav class="toc" aria-label="Sections"><a href="#anatomy">Anatomy</a><a href="#views">Views</a><a href="#passes">Seven passes</a><a href="#stenosis">Stenosis</a><a href="#flow">Flow</a><a href="#medina">Bifurcations</a><a href="#culprit">Culprit</a><a href="#syntax">SYNTAX</a><a href="#summary">Report</a><a href="#grafts">Grafts</a><a href="#pitfalls">Pitfalls</a></nav>
+
+<section id="anatomy">
+  <span class="eyebrow">Orientation</span>
+  <h2>The tree, with the segment numbers everyone uses</h2>
+  <p>Before any lesion is described, name the segment. The SYNTAX / CASS numbering below is what the report, the Heart Team form and the SYNTAX calculator all expect. Know it cold and your descriptions become unambiguous.</p>
+  <div class="film">
+    <svg id="tree" viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic coronary tree with SYNTAX segment numbers">
+      <defs><style>
+        .v{fill:none;stroke:var(--vessel);stroke-linecap:round;stroke-linejoin:round}
+        .lbl{font-family:var(--mono);font-size:11px;fill:var(--film-dim)}
+        .seg{font-family:var(--mono);font-size:11px;font-weight:500;fill:var(--film)}
+        .pin{fill:var(--accent)}
+        .nm{font-family:var(--body);font-size:12px;fill:var(--film-fg)}
+      </style></defs>
+      <!-- aortic root -->
+      <ellipse cx="300" cy="46" rx="62" ry="30" fill="none" stroke="var(--film-dim)" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="300" y="50" text-anchor="middle" class="lbl">aortic root</text>
+      <!-- RCA -->
+      <path class="v" stroke-width="9" d="M252 70 C205 115 182 180 190 240"/>
+      <path class="v" stroke-width="8" d="M190 240 C196 280 205 300 215 312"/>
+      <path class="v" stroke-width="5" d="M215 312 C250 340 285 352 320 350"/>
+      <path class="v" stroke-width="5" d="M215 312 C222 345 238 365 252 380"/>
+      <path class="v" stroke-width="3.5" d="M226 112 C250 120 268 128 282 140"/>
+      <path class="v" stroke-width="3" d="M188 180 C170 200 160 220 158 240"/>
+      <!-- LM -->
+      <path class="v" stroke-width="10" d="M346 72 C356 82 364 92 372 100"/>
+      <!-- LAD -->
+      <path class="v" stroke-width="9" d="M372 100 C378 140 375 180 364 220"/>
+      <path class="v" stroke-width="7" d="M364 220 C352 270 340 320 332 365"/>
+      <path class="v" stroke-width="4.5" d="M332 365 C326 390 316 410 300 425"/>
+      <!-- diagonals -->
+      <path class="v" stroke-width="5" d="M376 140 C400 170 420 200 440 240"/>
+      <path class="v" stroke-width="4.5" d="M356 240 C378 272 396 300 410 330"/>
+      <!-- septals -->
+      <path class="v" stroke-width="2.5" d="M372 170 L350 200"/>
+      <path class="v" stroke-width="2.5" d="M362 215 L342 245"/>
+      <path class="v" stroke-width="2.5" d="M350 268 L330 298"/>
+      <!-- LCx -->
+      <path class="v" stroke-width="8" d="M372 100 C410 104 445 125 462 165"/>
+      <path class="v" stroke-width="6" d="M462 165 C476 205 478 250 466 300"/>
+      <!-- intermediate -->
+      <path class="v" stroke-width="4" d="M392 104 C420 150 440 190 452 230"/>
+      <!-- OMs -->
+      <path class="v" stroke-width="5.5" d="M448 136 C490 160 520 190 540 230"/>
+      <path class="v" stroke-width="5" d="M476 212 C510 230 535 260 548 300"/>
+      <!-- pins: segment numbers -->
+      <g>
+        <g data-seg="1"><circle class="pin" cx="222" cy="104" r="9"/><text class="seg" x="222" y="108" text-anchor="middle">1</text></g>
+        <g data-seg="2"><circle class="pin" cx="186" cy="178" r="9"/><text class="seg" x="186" y="182" text-anchor="middle">2</text></g>
+        <g data-seg="3"><circle class="pin" cx="200" cy="280" r="9"/><text class="seg" x="200" y="284" text-anchor="middle">3</text></g>
+        <g data-seg="4"><circle class="pin" cx="290" cy="352" r="9"/><text class="seg" x="290" y="356" text-anchor="middle">4</text></g>
+        <g data-seg="16"><circle class="pin" cx="245" cy="372" r="9"/><text class="seg" x="245" y="376" text-anchor="middle">16</text></g>
+        <g data-seg="5"><circle class="pin" cx="356" cy="83" r="9"/><text class="seg" x="356" y="87" text-anchor="middle">5</text></g>
+        <g data-seg="6"><circle class="pin" cx="378" cy="118" r="9"/><text class="seg" x="378" y="122" text-anchor="middle">6</text></g>
+        <g data-seg="7"><circle class="pin" cx="353" cy="285" r="9"/><text class="seg" x="353" y="289" text-anchor="middle">7</text></g>
+        <g data-seg="8"><circle class="pin" cx="320" cy="400" r="9"/><text class="seg" x="320" y="404" text-anchor="middle">8</text></g>
+        <g data-seg="9"><circle class="pin" cx="420" cy="202" r="9"/><text class="seg" x="420" y="206" text-anchor="middle">9</text></g>
+        <g data-seg="10"><circle class="pin" cx="396" cy="300" r="9"/><text class="seg" x="396" y="304" text-anchor="middle">10</text></g>
+        <g data-seg="11"><circle class="pin" cx="428" cy="112" r="9"/><text class="seg" x="428" y="116" text-anchor="middle">11</text></g>
+        <g data-seg="12"><circle class="pin" cx="438" cy="195" r="9"/><text class="seg" x="438" y="199" text-anchor="middle">12</text></g>
+        <g data-seg="13"><circle class="pin" cx="478" cy="262" r="9"/><text class="seg" x="478" y="266" text-anchor="middle">13</text></g>
+        <g data-seg="12a"><circle class="pin" cx="512" cy="186" r="9"/><text class="seg" x="512" y="190" text-anchor="middle">12a</text></g>
+        <g data-seg="12b"><circle class="pin" cx="532" cy="268" r="9"/><text class="seg" x="532" y="272" text-anchor="middle">12b</text></g>
+      </g>
+      <!-- names -->
+      <text class="nm" x="150" y="150" text-anchor="end">RCA</text>
+      <text class="nm" x="150" y="250" text-anchor="end">conus / RV br.</text>
+      <text class="nm" x="284" y="378" style="font-size:11px">PDA</text>
+      <text class="nm" x="262" y="396" style="font-size:11px">PLV</text>
+      <text class="nm" x="300" y="434" text-anchor="middle" style="font-size:11px">apical LAD</text>
+      <text class="nm" x="452" y="258" style="font-size:11px">D1</text>
+      <text class="nm" x="418" y="346" style="font-size:11px">D2</text>
+      <text class="nm" x="548" y="240" style="font-size:11px">OM1</text>
+      <text class="nm" x="556" y="314" style="font-size:11px">OM2</text>
+      <text class="nm" x="466" y="320" style="font-size:11px" text-anchor="middle">distal LCx</text>
+      <text class="nm" x="466" y="100" style="font-size:11px">LCx</text>
+      <text class="nm" x="364" y="150" text-anchor="end" style="font-size:11px">LAD</text>
+      <text class="nm" x="328" y="236" text-anchor="end" style="font-size:11px">septals</text>
+    </svg>
+    <p class="cap">1–3 RCA prox · mid · distal &nbsp; 4 PDA &nbsp; 16 PLV &nbsp; 5 LM &nbsp; 6–8 LAD prox · mid · apical &nbsp; 9–10 D1 · D2 &nbsp; 11 prox LCx &nbsp; 12 intermediate (ramus) &nbsp; 13 distal LCx &nbsp; 12a/12b OM1 · OM2 &nbsp; (not drawn: 14 left posterolateral, 15 PDA from a dominant LCx)</p>
+  </div>
+  <p><strong>Boundaries (SYNTAX).</strong> RCA: proximal runs from the ostium halfway to the acute margin, mid from there to the acute margin, distal from the margin to the PDA origin. LAD: proximal runs up to and including the first major septal, mid from there to the bend seen in RAO (or halfway to the apex), apical beyond. LCx: proximal runs to the origin of OM1, distal lies beyond the last marginal.</p>
+  <p><strong>Dominance</strong> is decided by which artery gives the PDA and the PLV branch: right (~85%), left (~8%), co-dominant (~7%). It changes the weight of an RCA lesion, the SYNTAX multiplier and whether an inferior wall needs a graft at all.</p><div class="dg" data-d="dom"></div><h3>Territories</h3><div class="dg" data-d="bull"></div><h3>Origins a surgeon must not miss</h3><div class="dg" data-d="anom"></div>
+</section>
+
+<section id="views">
+  <span class="eyebrow">Views</span>
+  <h2>What each angle is for</h2>
+  <p>The view label names where the image intensifier sits: RAO means the detector is over the patient's right-anterior chest, cranial means tilted toward the head. Every lesion has to be seen in at least two views that differ by about 60°, and each segment has a view that lays it out without foreshortening or overlap. The map below is the one the operator is working through in their head.</p>
+  <div class="film">
+    <svg viewBox="-24 0 664 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of standard angiographic views by RAO/LAO and cranial/caudal angulation">
+      <defs><style>
+        .ax{stroke:var(--film-line);stroke-width:1}
+        .axl{font-family:var(--mono);font-size:11px;fill:var(--film-dim)}
+        .vw{fill:var(--film);stroke:var(--accent);stroke-width:2}
+        .vl{font-family:var(--body);font-size:12px;fill:var(--film-fg)}
+        .vs{font-family:var(--mono);font-size:10.5px;fill:var(--film-dim)}
+      </style></defs>
+      <!-- grid: x from RAO 60 (x=80) to LAO 60 (x=560); y cranial 40 (y=60) to caudal 40 (y=360) -->
+      <line class="ax" x1="80" y1="210" x2="560" y2="210"/>
+      <line class="ax" x1="320" y1="60" x2="320" y2="360"/>
+      <line class="ax" x1="80" y1="60" x2="80" y2="360" stroke-dasharray="3 5"/>
+      <line class="ax" x1="560" y1="60" x2="560" y2="360" stroke-dasharray="3 5"/>
+      <line class="ax" x1="80" y1="60" x2="560" y2="60" stroke-dasharray="3 5"/>
+      <line class="ax" x1="80" y1="360" x2="560" y2="360" stroke-dasharray="3 5"/>
+      <text class="axl" x="80" y="385" text-anchor="middle">RAO 60°</text>
+      <text class="axl" x="200" y="385" text-anchor="middle">RAO 30°</text>
+      <text class="axl" x="320" y="385" text-anchor="middle">AP 0°</text>
+      <text class="axl" x="440" y="385" text-anchor="middle">LAO 30°</text>
+      <text class="axl" x="560" y="385" text-anchor="middle">LAO 60°</text>
+      <text class="axl" x="60" y="64" text-anchor="end">CRANIAL 40°</text>
+      <text class="axl" x="60" y="214" text-anchor="end">0°</text>
+      <text class="axl" x="60" y="364" text-anchor="end">CAUDAL 40°</text>
+      <!-- views: x = 320 + angle*4 (LAO +, RAO -); y = 210 - cranial*3.75 -->
+      <!-- RAO 30 cranial 30 -->
+      <circle class="vw" cx="200" cy="98" r="7"/>
+      <text class="vl" x="200" y="82" text-anchor="middle">RAO cranial</text>
+      <text class="vs" x="200" y="118" text-anchor="middle">mid/distal LAD, diagonals</text>
+      <!-- AP cranial 40 -->
+      <circle class="vw" cx="320" cy="60" r="7"/>
+      <text class="vl" x="320" y="44" text-anchor="middle">AP cranial</text>
+      <text class="vs" x="320" y="78" text-anchor="middle">LAD, septals vs diagonals</text>
+      <!-- LAO 45 cranial 30 -->
+      <circle class="vw" cx="500" cy="98" r="7"/>
+      <text class="vl" x="500" y="82" text-anchor="middle">LAO cranial</text>
+      <text class="vs" x="500" y="118" text-anchor="middle">mid LAD, D origins · crux, PDA/PLV</text>
+      <!-- LAO 45 straight -->
+      <circle class="vw" cx="500" cy="210" r="7"/>
+      <text class="vl" x="485" y="203" text-anchor="end">LAO straight</text>
+      <text class="vs" x="485" y="226" text-anchor="end">RCA prox &amp; mid ("C")</text>
+      <!-- RAO 30 straight -->
+      <circle class="vw" cx="200" cy="210" r="7"/>
+      <text class="vl" x="185" y="206" text-anchor="end">RAO straight</text>
+      <text class="vs" x="185" y="222" text-anchor="end">RCA mid, PDA &amp; PLV</text>
+      <!-- RAO 30 caudal 30 -->
+      <circle class="vw" cx="200" cy="322" r="7"/>
+      <text class="vl" x="200" y="347" text-anchor="middle">RAO caudal</text>
+      <text class="vs" x="200" y="305" text-anchor="middle">LCx, OMs, prox LAD</text>
+      <!-- AP caudal 30 -->
+      <circle class="vw" cx="320" cy="322" r="7"/>
+      <text class="vl" x="320" y="347" text-anchor="middle">AP caudal</text>
+      <text class="vs" x="320" y="286" text-anchor="middle">distal LM, LAD/LCx split</text>
+      <!-- LAO 45 caudal 30 spider -->
+      <circle class="vw" cx="500" cy="322" r="7"/>
+      <text class="vl" x="500" y="347" text-anchor="middle">LAO caudal · "spider"</text>
+      <text class="vs" x="500" y="305" text-anchor="middle">LM bifurcation, ostial LAD/LCx</text>
+      <!-- LAO 60 straight -->
+      <circle class="vw" cx="560" cy="210" r="5" stroke-dasharray="2 2"/>
+      <text class="vs" x="566" y="236" text-anchor="middle">LAO 60: RCA ostium</text>
+    </svg>
+    <p class="cap">Left system is usually shot in 5–7 views; right in 2–3. Cranial views open up the LAD and the crux; caudal views open up the LM and LCx. A segment seen in one view only has not been seen.</p></div><h3>Turn the C-arm yourself</h3><p>Drag the sliders or pick a view. The arteries are projected from a simplified 3D heart, so real patients differ. The pale column is the spine: it moves to the right of the picture in LAO and to the left in RAO. The model measures foreshortening only, not overlap, so where it differs from the table of best views, follow the table.</p><div class="dg" data-d="arm"></div><h3>The nine working views</h3><div class="dg three" data-d="views"></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Target</th><th>Best view(s)</th><th>What goes wrong elsewhere</th></tr></thead>
+    <tbody>
+      <tr><td>LM ostium / shaft</td><td>AP or shallow LAO caudal; LAO straight for the ostium</td><td>Catheter deep-seated past an ostial lesion hides it; look at the first frame before the catheter engages</td></tr>
+      <tr><td>LM bifurcation</td><td>LAO 45 caudal 30 (spider), AP caudal</td><td>Foreshortened in cranial views; overlapped by LCx in RAO</td></tr>
+      <tr><td>Proximal LAD</td><td>AP caudal, RAO caudal, spider</td><td>D1 and septal overlap in cranial views</td></tr>
+      <tr><td>Mid / distal LAD</td><td>RAO cranial, AP cranial, LAO cranial</td><td>Caudal views foreshorten the LAD and stack the diagonals on it</td></tr>
+      <tr><td>LCx and OMs</td><td>RAO caudal, AP caudal, LAO caudal</td><td>Cranial views bury the LCx behind the LAD</td></tr>
+      <tr><td>RCA proximal / mid</td><td>LAO 30–45 straight, RAO straight</td><td>Ostium needs LAO 60 or AP; proximal bend foreshortens in RAO</td></tr>
+      <tr><td>Crux, PDA, PLV</td><td>LAO cranial, AP cranial, RAO straight</td><td>In LAO straight the PDA and PLV lie on top of each other</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="passes">
+  <span class="eyebrow">Protocol</span>
+  <h2>Seven passes, in order, every time</h2>
+  <p>Read the whole study the same way whether it is a one-vessel pre-valve angiogram or a diffuse three-vessel referral. The order forces you to finish the inventory before you start forming the operative plan.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div>
+      <h3>Frame: who, why, what was done</h3>
+      <p>Indication, prior PCI or CABG, renal function, access. Read the catheter position and view label on every run. Note the fluoro before contrast: coronary calcium, aortic root and arch calcium, valve calcium, pacing leads, sternal wires.</p>
+      <p class="q">Ask: is there a porcelain aorta or a patent LIMA crossing the midline I need to know about before the chest is opened?</p>
+    </div></div>
+    <div class="step"><div class="n">2</div><div>
+      <h3>Dominance and anatomy</h3>
+      <p>Which artery gives the PDA and PLV? Any anomalous origin (LCx from right cusp, RCA from left), separate ostia, large ramus, a short LM? Confirm the LAD wraps the apex or not.</p>
+      <p class="q">Ask: how many territories need protecting, and which artery owns the inferior wall?</p>
+    </div></div>
+    <div class="step"><div class="n">3</div><div>
+      <h3>Trace each artery proximal to distal, in two views</h3>
+      <p>Follow the lumen edge, not the silhouette. Pause at every branch point and every change in calibre. Write lesions down by segment number as you find them; do not grade yet.</p>
+      <p class="q">Ask: have I seen segments 5, 6, 11 and 1 in a view where they are not foreshortened?</p>
+    </div></div>
+    <div class="step"><div class="n">4</div><div>
+      <h3>Grade each lesion</h3>
+      <p>Four descriptors per lesion: <strong>severity</strong> (% diameter against the adjacent normal reference, worst view), <strong>length</strong> (discrete &lt;10 mm, tubular 10–20 mm, diffuse &gt;20 mm), <strong>morphology</strong> (concentric or eccentric, calcified, ulcerated, thrombus, ostial, bifurcation with its Medina code, tortuosity, bridging) and <strong>flow</strong> (TIMI 0–3). Then the ACC/AHA class A/B1/B2/C falls out.</p>
+      <p class="q">Ask: is this 50–70% lesion actually significant, or does it need FFR/iFR before anyone operates on it?</p>
+    </div></div>
+    <div class="step"><div class="n">5</div><div>
+      <h3>Occlusions and collaterals</h3>
+      <p>For every TIMI 0 segment: is it an acute thrombotic occlusion or a chronic total occlusion (blunt stump, bridging collaterals, side branch at the stump, calcium)? Where do the collaterals come from and how well do they fill (Rentrop 0–3)? Does the distal vessel reconstitute, and at what calibre?</p>
+      <p class="q">Ask: can I see the distal target of a CTO well enough to promise a graft to it?</p>
+    </div></div>
+    <div class="step"><div class="n">6</div><div>
+      <h3>Target assessment: the surgeon's pass</h3>
+      <p>Now re-read every diseased artery as a graft target. Distal vessel diameter (≥1.5 mm is graftable), diffuse distal disease, intramyocardial LAD (diving under muscle in RAO cranial, no epicardial fat shadow), run-off, territory viability. Decide which conduit goes where in your head, and what you would say if asked to defend it.</p>
+      <p class="q">Ask: is the LAD a LIMA target at the mid segment, or does disease run to the apex?</p>
+    </div></div>
+    <div class="step"><div class="n">7</div><div>
+      <h3>Synthesise</h3>
+      <p>Vessel count (one, two, three vessel ± LM), SYNTAX score, LV function from the gram or echo, aortogram findings, grafts if post-CABG. Write the one-paragraph summary in the fixed format below.</p>
+      <p class="q">Ask: what would change this from CABG to PCI, or from on-pump to off-pump, or from CABG alone to CABG plus something?</p>
+    </div></div>
+  </div>
+</section>
+
+<section id="stenosis">
+  <span class="eyebrow">Grading · severity</span>
+  <h2>Diameter stenosis, by eye</h2>
+  <p>Visual estimation over-reads moderate lesions and under-reads diffuse disease. Anchor to the adjacent normal reference diameter and take the worst of the two orthogonal views. Quantitative angiography and physiology exist because the eye is poor between 40 and 70%.</p>
+  <div class="dg" data-d="sten"></div><h3>Shape and length</h3><div class="dg" data-d="shape"></div><h3>Why one view is never enough</h3><div class="dg" data-d="ecc"></div><div class="dg" data-d="area"></div><p class="note">Report: "segment 7, 80%, tubular, eccentric, calcified, TIMI 3". Four descriptors plus flow. Nothing else is needed and nothing less is complete.</p>
+  <div class="two">
+    <div class="tbl"><table>
+      <thead><tr><th colspan="2">ACC/AHA lesion class</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>&lt;10 mm, concentric, readily accessible, non-angulated, smooth, little/no calcium, not ostial, no major branch, no thrombus</td></tr>
+        <tr><td>B</td><td>10–20 mm, eccentric, moderate tortuosity or angulation (45–90°), irregular contour, moderate/heavy calcium, ostial, bifurcation needing two wires, some thrombus, occlusion &lt;3 months. B1 = one feature, B2 = two or more</td></tr>
+        <tr><td>C</td><td>&gt;20 mm, excessive tortuosity, angulation &gt;90°, occlusion &gt;3 months with bridging collaterals, inability to protect a major side branch, degenerated vein graft</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tbl"><table>
+      <thead><tr><th colspan="2">Length</th></tr></thead>
+      <tbody>
+        <tr><td>Discrete</td><td>&lt; 10 mm</td></tr>
+        <tr><td>Tubular</td><td>10 – 20 mm</td></tr>
+        <tr><td>Diffuse</td><td>&gt; 20 mm; or whole-segment irregularity without a normal reference. Lesion length is measured by the catheter: a 6 Fr diagnostic catheter is 2 mm wide.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="flow">
+  <span class="eyebrow">Grading · flow</span>
+  <h2>TIMI flow, blush and collaterals</h2>
+  <div class="dg" data-d="timi"></div><h3>What each part of the run tells you</h3><div class="dg" data-d="timing"></div><p class="note">Corrected TIMI frame count: frames (at 30 fps) to opacify a distal landmark; normal ≈21, LAD count divided by 1.7. Myocardial blush grade 0–3 reads tissue perfusion after the epicardial vessel is open.</p>
+  <div class="dg" data-d="ren"></div><div class="tbl"><table>
+    <thead><tr><th>Rentrop</th><th>Collateral filling of the occluded artery</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0</td><td>No visible collaterals</td></tr>
+      <tr><td class="num">1</td><td>Side branches of the occluded artery fill, epicardial segment does not</td></tr>
+      <tr><td class="num">2</td><td>Partial filling of the epicardial segment</td></tr>
+      <tr><td class="num">3</td><td>Complete filling of the epicardial segment beyond the occlusion</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Name the donor: septal collaterals from the LAD to the PDA, atrial branch to distal RCA, OM to PLV. A patient whose RCA territory lives on LAD septals is a patient in whom the LAD graft protects two territories, and in whom a technical problem on the LAD during the case is an emergency.</p>
+</section>
+
+<section id="medina">
+  <span class="eyebrow">Grading · bifurcations</span>
+  <h2>Medina classification</h2>
+  <p>Three binary digits, in a fixed order: proximal main vessel, distal main vessel, side branch. 1 means a ≥50% stenosis at the bifurcation (SYNTAX counts within 3 mm). Medina 1,1,1, 1,0,1 and 0,1,1 are the "true" bifurcation lesions, because the side branch is involved with the main vessel. At the left main they add complexity that belongs in the Heart Team discussion.</p>
+  <div class="dg" data-d="med"></div>
+</section>
+
+<section id="culprit">
+  <span class="eyebrow">Acute coronary syndromes</span>
+  <h2>Finding the culprit</h2>
+  <p>The tightest lesion is often not the one that ruptured. European guidance (ESC 2015, repeated in 2020) asks for <strong>at least two of five features</strong> before a lesion is called the culprit on angiography:</p>
+  <ol><li>Filling defect consistent with thrombus, including an acute occlusion that ends abruptly with a squared-off or convex edge</li><li>Plaque ulceration: contrast and a hazy contour beyond the lumen</li><li>Plaque irregularity: irregular margins or overhanging edges</li><li>Dissection</li><li>Impaired flow</li></ol>
+<div class="dg" data-d="feat"></div>  <h3>Acute or chronic occlusion?</h3><div class="dg" data-d="occl"></div>  <h3>Working through it</h3><div class="dg" data-d="flow"></div>  <h3>Match the ECG</h3>
+  <p>Then ask whether the territory matches the ECG and the new wall motion abnormality. The workbench applies this same rule and shows its reasoning.</p>
+  <div class="tbl"><table><thead><tr><th>ECG</th><th>Look first at</th></tr></thead><tbody>
+  <tr><td style="white-space:normal">V1 to V4 elevation</td><td>LAD. With aVR or aVL up and inferior depression, proximal to the first septal or diagonal</td></tr>
+  <tr><td style="white-space:normal">Inferior, III above II, aVL down</td><td>RCA. Add V1 or V4R elevation and it is proximal, with RV involvement</td></tr>
+  <tr><td style="white-space:normal">Inferior, II at or above III</td><td>Circumflex, or a dominant marginal</td></tr>
+  <tr><td style="white-space:normal">I, aVL, with or without V2</td><td>First diagonal, high marginal or ramus</td></tr>
+  <tr><td style="white-space:normal">V1 to V3 depression, V7 to V9 up</td><td>Circumflex or marginal; sometimes distal RCA</td></tr>
+  <tr><td style="white-space:normal">Wide ST depression, aVR up</td><td>Left main, proximal LAD or three-vessel disease. Not a localising pattern</td></tr></tbody></table></div>
+  <div class="dg" data-d="ecg"></div><p class="note">Orange leads are up, blue leads are down.</p><h3>Spontaneous dissection</h3><p>Suspect it in younger patients, especially women, with few risk factors.</p><div class="dg" data-d="scad"></div><h3>When it won't resolve</h3>
+  <ul><li>Imaging review found no identifiable culprit in more than 30% of ACS patients, and several in more than 10% (<a href="https://www.iris.unict.it/retrieve/b774620c-1d7a-41c4-ae3b-d9939fac3bda/Clinical%20use%20of%20intracoronary%20imaging.%20Part%202.pdf">European consensus on intracoronary imaging</a>).</li><li>In a 104-patient NSTEMI study, MRI with OCT pointed to a different lesion from the angiogram in 16% (<a href="https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........96fecc0a8f60854d5a0ed081ded4416f">abstract</a>).</li><li>A missing branch is a finding. A flush occlusion leaves no stump, so count the marginals and diagonals.</li><li>A chronic occlusion can sit beside the real culprit, which may be the donor artery feeding its collaterals.</li><li>With no lesion at all, think spasm, embolism, spontaneous dissection, takotsubo or myocarditis.</li></ul>
+</section>
+
+<section id="syntax">
+  <span class="eyebrow">Synthesis</span>
+  <h2>SYNTAX, and what the number is for</h2>
+  <p>SYNTAX scores each lesion ≥50% in a vessel ≥1.5 mm, weighted by the segment's share of myocardium (dominance matters), then adds for total occlusion, trifurcation, bifurcation and its Medina type, aorto-ostial position, severe tortuosity, length &gt;20 mm, heavy calcification, thrombus and diffuse small-vessel disease. Use the online calculator; do not do it by hand in the MDT.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Score</th><th>Tertile</th><th>Three-vessel / LM disease: where the evidence sits</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0 – 22</td><td>Low</td><td>PCI and CABG comparable for LM; CABG still favoured for 3VD in diabetics and low EF</td></tr>
+      <tr><td class="num">23 – 32</td><td>Intermediate</td><td>CABG favoured for 3VD; LM debated, Heart Team decision</td></tr>
+      <tr><td class="num">≥ 33</td><td>High</td><td>CABG</td></tr>
+    </tbody>
+  </table></div>
+<div class="dg" data-d="wts"></div>  <p class="note">SYNTAX II adds age, creatinine clearance, LVEF, sex, COPD and peripheral vascular disease. Quote the anatomical score in the summary and keep the clinical factors in the sentence after it.</p>
+</section>
+
+<section id="summary">
+  <span class="eyebrow">Output</span>
+  <h2>The summary, in one fixed shape</h2>
+  <p>Dominance, then vessel count, then each artery proximal to distal with segment numbers, then occlusions with their collateral supply, then targets, then scores. Same order every time so a colleague reading it at 02:00 knows where each fact will be.</p>
+  <div class="report">Right-dominant. Three-vessel disease, no LM involvement.
+
+LM   normal (seen in spider and AP caudal).
+LAD  seg 6: 40% eccentric
+     seg 7: 90% tubular calcified after D1, TIMI 3
+     seg 8: mild diffuse disease; 1.8 mm at mid for LIMA
+D1   seg 9: 70% ostial (Medina 0,0,1), 2.0 mm, graftable
+LCx  seg 11: 70% discrete; OM1 (12a) 80% proximal, 1.7 mm distally
+RCA  seg 2: CTO, blunt stump, Rentrop 3 via septals from LAD;
+     reconstitutes at crux; PDA 1.6 mm, PLV small.
+
+Targets: LIMA → mid LAD; SVG → OM1; SVG → PDA. D1 ? sequential.
+SYNTAX 29 (intermediate). LVEF 45%, inferior hypokinesia.
+Aortogram: mild root calcification, no porcelain aorta.</div>
+</section>
+
+<section id="grafts">
+  <span class="eyebrow">Surgeon's checklist</span>
+  <h2>What the operation needs from the film</h2><div class="dg" data-d="cabg"></div><h3>Why moderate lesions make poor graft targets</h3><div class="dg" data-d="comp"></div>
+  <div class="two">
+    <div>
+      <h3>Targets and conduits</h3>
+      <ul>
+        <li>Distal calibre of each target (≥1.5 mm; &lt;1.25 mm rarely worth a graft)</li>
+        <li>Diffuse distal disease, which converts a simple anastomosis into an endarterectomy or a long onlay patch</li>
+        <li>Intramyocardial LAD: deep, straight course, septals leaving at odd angles, no fat line. Plan to find it by the diagonal or at the apex</li>
+        <li>Competitive flow risk: a LIMA to an LAD with only a 50–60% lesion</li>
+        <li>LIMA angiography or subclavian run-off if there is any doubt about the left subclavian</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The rest of the chest</h3>
+      <ul>
+        <li>Aortic root and ascending aortic calcium on the aortogram and on fluoro: cross-clamp site, cannulation, consider epiaortic scanning</li>
+        <li>Aortic regurgitation on the root shot (needs a vent and antegrade cardioplegia strategy)</li>
+        <li>LV gram: EF, regional wall motion, aneurysm, mitral regurgitation</li>
+        <li>Post-CABG: which grafts are patent, where the LIMA runs relative to the sternum, degenerated vein grafts that will embolise on manipulation</li>
+        <li>Coronary anomalies crossing the field, e.g. an anomalous LCx behind the aorta during a root procedure</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="pitfalls">
+  <span class="eyebrow">Pitfalls</span>
+  <h2>Where readings go wrong</h2><div class="dg" data-d="pit"></div>
+  <div class="pit">
+    <div><span class="tag">Foreshortening</span><p>A vessel running toward the detector looks short and fat; a lesion in it is hidden or exaggerated. Fix: the orthogonal view.</p></div>
+    <div><span class="tag">Overlap</span><p>A branch crossing the segment mimics a stenosis or hides one. Fix: a view where the branch separates, usually by changing cranial/caudal.</p></div>
+    <div><span class="tag">Eccentric lesion</span><p>Slit-like lumen reads 30% in one plane and 90% in the other. Report the worst view; this is the classic reason two readers disagree.</p></div>
+    <div><span class="tag">Ostial lesions</span><p>Hidden by a deep-seated catheter or by contrast reflux. Fix: look at the first frames and at a non-selective aortic root shot.</p></div>
+    <div><span class="tag">Spasm</span><p>Catheter-induced, typically proximal RCA, resolves with intracoronary GTN. A smooth, tapering narrowing at the tip in a young patient is spasm until proven otherwise.</p></div>
+    <div><span class="tag">Bridging</span><p>Systolic compression of an intramyocardial LAD segment that opens in diastole. Watch the cine, not the still.</p></div>
+    <div><span class="tag">Diffuse disease</span><p>No normal reference segment, so a 70% lesion reads as 30%. The whole artery is narrow: compare calibre to the catheter and to the branches.</p></div>
+    <div><span class="tag">Under-filling</span><p>Weak injection or a non-coaxial catheter gives streaming contrast and a false TIMI 2 or a false lesion. Check the reflux into the sinus.</p></div>
+    <div><span class="tag">Calcium</span><p>Read the fluoro before contrast: tram-line calcium in the LAD or a calcified root changes the operation more than the stenosis does.</p></div>
+  </div>
+</section>
+
+<footer>Grading systems: TIMI (TIMI Study Group 1985), Rentrop (1985), ACC/AHA lesion classification (1988, Ellis 1990 B1/B2 split), Medina (2006), SYNTAX (Sianos 2005; segment definitions from <a href="https://syntaxscore.org/index.php/tutorial/definitions/14-appendix-i-segment-definitions">syntaxscore.org</a>). Culprit definition: <a href="https://academic.oup.com/eurheartj/article-pdf/37/3/267/23493022/ehv320.pdf">ESC 2015 NSTE-ACS guideline</a>, section 5.6. Thresholds for revascularisation strategy follow the 2018 ESC/EACTS and 2021 ACC/AHA guidance. This is a reading aid, not a substitute for the Heart Team.</footer>
+</div>
+</main>
+<script>
+{
+// ---------- DICOM: reads pixels and geometry only; patient fields are never read out ----------
+function parseDicom(buf){
+  const u=new Uint8Array(buf),dv=new DataView(buf),s=(o,n)=>String.fromCharCode(...u.subarray(o,o+n)).replace(/[\0 ]+$/,'');
+  let o=132,ts='1.2.840.10008.1.2.1',expl=true;const T={},LONG='OB OW OF OD OL OV SQ UC UR UT UN SV UV';
+  function head(ex){const g=dv.getUint16(o,true),e=dv.getUint16(o+2,true);o+=4;let vr='',len;
+    if(g===0xFFFE){len=dv.getUint32(o,true);o+=4}
+    else if(ex){vr=s(o,2);if(LONG.includes(vr)){len=dv.getUint32(o+4,true);o+=8}else{len=dv.getUint16(o+2,true);o+=4}}
+    else{len=dv.getUint32(o,true);o+=4}
+    return{k:(g*65536+e).toString(16).padStart(8,'0'),vr,len}}
+  function skipSeq(ex){for(;o<u.length;){const h=head(ex);if(h.k==='fffee0dd')return;if(h.len===0xFFFFFFFF)skipItem(ex);else o+=h.len}}
+  function skipItem(ex){for(;o<u.length;){const h=head(ex);if(h.k==='fffee00d')return;if(h.len===0xFFFFFFFF)skipSeq(ex);else o+=h.len}}
+  while(o<u.length-8){
+    const meta=dv.getUint16(o,true)===2;if(!meta&&T['00020010']){ts=s(...T['00020010']);if(ts==='1.2.840.10008.1.2')expl=false;if(ts==='1.2.840.10008.1.2.2')throw Error('big-endian DICOM')}
+    const h=head(meta||expl);
+    if(h.k==='7fe00010'){T.px=[o,h.len];break}
+    if(h.len===0xFFFFFFFF){skipSeq(expl);continue}
+    T[h.k]=[o,h.len];o+=h.len}
+  if(!T.px)throw Error('no pictures in this file');
+  const us=k=>T[k]?dv.getUint16(T[k][0],true):undefined,ds=k=>{const a=T[k]&&s(...T[k]).split('\\').map(Number);return a&&a.every(isFinite)&&T[k][1]?a:undefined};
+  const w=us('00280011'),h=us('00280010'),n=(ds('00280008')||[1])[0],ba=us('00280100')||8,bs=us('00280101')||ba,spp=us('00280002')||1;
+  const phot=T['00280004']?s(...T['00280004']):'MONOCHROME2',ft=(ds('00181063')||[])[0],vec=ds('00181065'),rate=(ds('00180040')||ds('00082144')||[])[0];
+  const dt=(ft>0?ft:vec&&vec.length>1?vec.slice(1).reduce((a,b)=>a+b,0)/(vec.length-1):1000/(rate||15))/1000;
+  const sp=ds('00181164'),sid=(ds('00181110')||[])[0],sod=(ds('00181111')||[])[0],mag=(ds('00181114')||[])[0]||(sid&&sod?sid/sod:0);
+  const wc=(ds('00281050')||[])[0],ww=(ds('00281051')||[])[0];
+  // encapsulated fragments
+  let fr=null;if(T.px[1]===0xFFFFFFFF){o=T.px[0];const items=[];while(o<u.length-7){const x=head(expl);if(x.k!=='fffee000')break;items.push([o,x.len]);o+=x.len}
+    const bot=items.shift();fr=[];
+    if(items.length===n)fr=items.map(([a,l])=>u.subarray(a,a+l));
+    else if(n===1)fr=[join(items)];
+    else if(bot&&bot[1]>=4*n){const off=[...Array(n)].map((_,i)=>dv.getUint32(bot[0]+4*i,true)),base=items[0][0]-8;fr=off.map((a,i)=>join(items.filter(t=>t[0]-8-base>=a&&(i===n-1||t[0]-8-base<off[i+1]))))}
+    else throw Error('a frame layout this page cannot split')}
+  function join(it){const r=new Uint8Array(it.reduce((a,b)=>a+b[1],0));let p=0;for(const[a,l]of it){r.set(u.subarray(a,a+l),p);p+=l}return r}
+  const lo=ww?wc-ww/2:0,hi=ww?wc+ww/2:(1<<bs)-1,mono1=phot==='MONOCHROME1',win=v=>{let q=(v-lo)/(hi-lo)*255;q=q<0?0:q>255?255:q;return mono1?255-q:q};
+  const map=a=>{const g=new Uint8ClampedArray(w*h);for(let i=0;i<g.length;i++)g[i]=win(a[i]);return g};
+  async function frame(i){
+    if(!fr){const st=T.px[0]+i*w*h*spp*(ba/8),g=new Uint16Array(w*h);if(ba===16)for(let j=0;j<g.length;j++)g[j]=dv.getUint16(st+2*j,true)&((1<<bs)-1);else for(let j=0;j<g.length;j++)g[j]=u[st+j*spp];return map(g)}
+    if(ts.endsWith('.4.57')||ts.endsWith('.4.70'))return map(decodeLossless(fr[i]).data);
+    if(ts.endsWith('.4.50')){const b=await createImageBitmap(new Blob([fr[i]],{type:'image/jpeg'}));const g=toGrey(b,w,h);return mono1?g.map(v=>255-v):g}
+    throw Error('a compression type ('+ts+') this page cannot open')}
+  const ang=(ds('00181510')||[])[0],ang2=(ds('00181511')||[])[0];
+  return{w,h,n,dt,frame,ang,ang2,mmWidth:sp&&mag?sp[1]/mag*w:0}
+}
+// JPEG lossless (process 14), the usual cath-lab disc format
+function decodeLossless(d){
+  let p=2,W,H,P,ri=0,sel=1,pt=0;const H_={};let comp;
+  const u16=()=>{const v=d[p]<<8|d[p+1];p+=2;return v};
+  for(;;){while(d[p]!==0xFF)p++;while(d[p]===0xFF)p++;const m=d[p++];const L=u16(),end=p+L-2;
+    if(m===0xC3){P=d[p];p++;H=u16();W=u16();if(d[p]!==1)throw Error('colour lossless frames')}
+    else if(m===0xC4){while(p<end){const id=d[p++]&15,cnt=[...d.subarray(p,p+16)];p+=16;const lut={};let c=0;const maxc=[],minc=[],ptr=[];let k=0;const vals=d.slice(p,p+cnt.reduce((a,b)=>a+b,0));p+=vals.length;
+      for(let l=1;l<=16;l++){ptr[l]=k;minc[l]=c;c+=cnt[l-1];k+=cnt[l-1];maxc[l]=cnt[l-1]?c-1:-1;c<<=1}H_[id]={minc,maxc,ptr,vals}}}
+    else if(m===0xDD)ri=u16();
+    else if(m===0xDA){p++;p++;comp=d[p++]>>4;sel=d[p];pt=d[p+2]&15;p=end;break}
+    else if(m>=0xC0&&m<=0xCF&&m!==0xC8&&m!==0xCC)throw Error('an unexpected JPEG type');
+    p=end}
+  const t=H_[comp],out=new Uint16Array(W*H);let bits=0,nb=0;
+  const bit=()=>{if(!nb){let b=d[p];if(b===undefined)b=0;p++;if(b===0xFF){const n=d[p];if(n===0)p++;else{p--;b=0}}bits=b;nb=8}nb--;return bits>>nb&1};
+  const cat=()=>{let c=0;for(let l=1;l<=16;l++){c=c<<1|bit();if(t.maxc[l]>=0&&c<=t.maxc[l]&&c>=t.minc[l])return t.vals[t.ptr[l]+c-t.minc[l]]}throw Error('a damaged frame')};
+  const mask=(1<<P)-1,init=1<<(P-pt-1);let since=0,rst=true,firstRow=0;
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+    if(ri&&since===ri){nb=0;while(!(d[p]===0xFF&&d[p+1]>=0xD0&&d[p+1]<=0xD7)&&p<d.length)p++;p+=2;since=0;rst=true;firstRow=y}
+    const s=cat();let df=0;if(s===16)df=32768;else if(s){let v=0;for(let i=0;i<s;i++)v=v<<1|bit();df=v<1<<(s-1)?v-(1<<s)+1:v}
+    const i=y*W+x;let pr;
+    if(rst){pr=init;rst=false}else if(y===firstRow)pr=out[i-1];else if(x===0)pr=out[i-W];
+    else{const a=out[i-1],b=out[i-W],c=out[i-W-1];pr=sel===1?a:sel===2?b:sel===3?c:sel===4?a+b-c:sel===5?a+(b-c>>1):sel===6?b+(a-c>>1):a+b>>1}
+    out[i]=pr+df&mask;since++}
+  if(pt)for(let i=0;i<out.length;i++)out[i]<<=pt;
+  return{w:W,h:H,data:out}
+}
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const clamp=(v,a,b)=>v<a?a:v>b?b:v,tick=()=>new Promise(r=>setTimeout(r));
+const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+function toGrey(img,w,h){const c=mk(w,h),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0,w,h);const d=x.getImageData(0,0,w,h).data,g=new Uint8ClampedArray(w*h);for(let i=0,j=0;i<g.length;i++,j+=4)g[i]=d[j]*.299+d[j+1]*.587+d[j+2]*.114;return g}
+function shrink(g,w,h,W,H){if(w===W&&h===H)return g;const c=mk(w,h);c.getContext('2d').putImageData(img(g,w,h),0,0);return toGrey(c,W,H)}
+function img(g,w,h){const im=new ImageData(w,h),d=im.data;for(let i=0,j=0;i<g.length;i++,j+=4){d[j]=d[j+1]=d[j+2]=g[i];d[j+3]=255}return im}
+function blur(g,w,h,r){const t=new Float32Array(w*h),o=new Float32Array(w*h);
+  for(let y=0;y<h;y++){let s=0;for(let x=-r;x<=r;x++)s+=g[y*w+clamp(x,0,w-1)];for(let x=0;x<w;x++){t[y*w+x]=s/(2*r+1);s+=g[y*w+Math.min(w-1,x+r+1)]-g[y*w+Math.max(0,x-r)]}}
+  for(let x=0;x<w;x++){let s=0;for(let y=-r;y<=r;y++)s+=t[clamp(y,0,h-1)*w+x];for(let y=0;y<h;y++){o[y*w+x]=s/(2*r+1);s+=t[Math.min(h-1,y+r+1)*w+x]-t[Math.max(0,y-r)*w+x]}}return o}
+const fit=(w,h,m)=>{const k=Math.min(1,m/Math.max(w,h));return[Math.round(w*k),Math.round(h*k)]};
+
+// ---------- data ----------
+const SEG=[['1','Proximal RCA'],['2','Mid RCA'],['3','Distal RCA'],['4','PDA'],['16','Posterolateral (RCA)'],['5','Left main'],['6','Proximal LAD'],['7','Mid LAD'],['8','Apical LAD'],['9','First diagonal'],['10','Second diagonal'],['11','Proximal circumflex'],['12','Intermediate (ramus)'],['12a','First obtuse marginal'],['12b','Second obtuse marginal'],['13','Distal circumflex'],['14','Left posterolateral'],['15','PDA from circumflex'],['AG','Arterial graft'],['VG','Vein graft']];
+const segName=Object.fromEntries(SEG),segLabel=s=>segName[s]+(/^\d/.test(s)?` (segment ${s})`:'');
+const artery=s=>['1','2','3','4','16'].includes(s)?'RCA':s==='5'?'Left main':['6','7','8','9','10'].includes(s)?'LAD':/G/.test(s)?'Graft '+s:'Circumflex';
+const ALL=SEG.map(s=>s[0]);
+const ECG=[['','Not entered'],['none','Normal or not localising'],
+ ['ant','ST elevation V1 to V4',['6','7'],['5','8','9']],['antp','ST elevation V1 to V4 plus aVR or aVL, inferior depression',['6'],['5','7']],
+ ['hl','High lateral: I and aVL, with or without V2',['9','12','12a'],['6','10','11']],['lat','Lateral: V5 and V6, with or without I and aVL',['11','12','12a','12b'],['8','9','10','13','14']],
+ ['infR','Inferior, III higher than II, aVL depressed',['1','2','3'],['4','11','13','15','16']],['infC','Inferior, II equal to or higher than III, aVL not depressed',['11','12a','13'],['1','2','3','4','8','12b','14','15','16']],
+ ['rv','Inferior with V1 or V4R elevation',['1'],['2']],['post','Posterior: V1 to V3 depression, V7 to V9 elevation',['11','12a','12b','13','14'],['1','2','3','15','16']],
+ ['diff','Widespread ST depression with aVR elevation',['5','6'],ALL],['wel','Wellens or de Winter pattern in V2 to V4',['6'],['7']]];
+const WMA=[['','Not known'],['none','None new, or global only'],['ant','Anterior, septal or apical',['6','7'],['5','8','9','10']],['inf','Inferior',['1','2','3','4'],['8','11','13','15','16']],['lat','Lateral or posterolateral',['11','12','12a','12b','14'],['5','9','10','13','16']]];
+const PRES=[['','Not entered'],['stemi','STEMI'],['nstemi','NSTEMI'],['ua','Unstable angina'],['arrest','Cardiac arrest or shock'],['stable','Stable angina or pre-op work-up']];
+const FEAT=[['thr','Filling defect (thrombus)'],['cut','Abrupt squared or convex cut-off'],['ulc','Ulceration'],['irr','Irregular or overhanging edges'],['dis','Dissection'],['haze','Haziness'],['stain','Contrast hang-up'],['bridgecol','Bridging collaterals'],['taper','Tapered chronic stump'],['calc','Heavy calcium'],['stent','Within a stent'],['spasm','Possible spasm'],['mb','Narrows in systole only']];
+const fName=Object.fromEntries(FEAT);
+const VIEWS=['Projection not set','RAO cranial','AP cranial','LAO cranial','RAO straight','AP','LAO straight','RAO caudal','AP caudal','LAO caudal (spider)','Lateral'],VES=['Artery not set','Left coronary','Right coronary','Arterial graft','Vein graft','Aortogram or LV'];
+const opts=(a,v)=>a.map(x=>Array.isArray(x)?x:[x,x]).map(([k,l])=>`<option value="${esc(k)}"${k===v?' selected':''}>${esc(l)}</option>`).join('');
+$('c-pres').innerHTML=opts(PRES);$('c-ecg').innerHTML=opts(ECG.map(e=>e.slice(0,2)));$('c-wma').innerHTML=opts(WMA.map(e=>e.slice(0,2)));$('view').innerHTML=opts(VIEWS);$('vessel').innerHTML=opts(VES);
+
+// ---------- state ----------
+let runs=[],cur=null,fi=0,playing=false,tool='',enh=false,inv=false,zoom=1,pan=[.5,.5],hi=null,uid=1,lesions=[],demo=true,sample=null,maxImg=0,ctl=null,drag=null,split=[null,null];
+const msg=(t,id='work-msg')=>{$(id).textContent=t};
+
+const unc=()=>{$('anon').checked=false};
+// phones get smaller working frames; paused frames, measuring and Claude always use the sharp original
+const PLAY=Math.min(screen.width,screen.height)<600?440:560,MAXN=PLAY<500?120:150;
+// ---------- loading ----------
+const once=(el,ok,ms=20000)=>new Promise((res,rej)=>{const t=setTimeout(()=>{off();rej(Error('it took too long to open'))},ms);const y=()=>{off();res()},n=()=>{off();rej(Error('this browser cannot play that video format. Export it as MP4 (H.264)'))};const off=()=>{clearTimeout(t);el.removeEventListener(ok,y);el.removeEventListener('error',n)};el.addEventListener(ok,y);el.addEventListener('error',n)});
+const newRun=o=>({id:uid++,masks:[],q:{},m:[null,null],rate:1,view:VIEWS[0],vessel:VES[0],mmWidth:0,...o});
+async function seek(v,t){if(Math.abs(v.currentTime-t)<1e-4&&v.readyState>=2)return;const p=once(v,'seeked',6000);v.currentTime=t;await p}
+async function loadVideo(file,t0,t1){
+  const v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='auto';v.src=URL.createObjectURL(file);
+  const ready=once(v,'loadeddata');v.load();await ready;
+  try{await v.play();v.pause()}catch(e){}
+  let D=v.duration;if(!isFinite(D)){try{await seek(v,1e6)}catch(e){}D=v.currentTime||10}
+  t0=t0??0;t1=Math.min(t1??D,D);const n=clamp(Math.round((t1-t0)*20),1,MAXN),dt=(t1-t0)/n,[w,h]=fit(v.videoWidth,v.videoHeight,PLAY),[W,H]=fit(v.videoWidth,v.videoHeight,1400),frames=[],at=i=>Math.min(D-.001,t0+(i+.5)*dt);
+  for(let i=0;i<n;i++){await seek(v,at(i));frames.push(toGrey(v,w,h));if(i%5===0){msg(`Opening ${file.name}: ${Math.round(i/n*100)}%`);await tick()}}
+  let q=Promise.resolve();const full=i=>q=q.catch(()=>{}).then(async()=>{await seek(v,at(i));return{g:toGrey(v,W,H),w:W,h:H}});
+  return newRun({name:file.name,w,h,n,dt,frames,full,file,t0,long:(t1-t0)>9,close:()=>{URL.revokeObjectURL(v.src);v.removeAttribute('src');v.load()}})}
+async function loadDicom(buf,name){
+  const d=parseDicom(buf),n=Math.min(d.n,MAXN),[w,h]=fit(d.w,d.h,PLAY),[W,H]=fit(d.w,d.h,1400),frames=[];
+  for(let i=0;i<n;i++){frames.push(shrink(await d.frame(i),d.w,d.h,w,h));if(i%4===0){msg(`Opening ${name}: ${Math.round(i/n*100)}%`);await tick()}}
+  const full=async i=>({g:shrink(await d.frame(i),d.w,d.h,W,H),w:W,h:H});let view=VIEWS[0],angle='';
+  if(isFinite(d.ang)&&isFinite(d.ang2)){const a=d.ang,b=d.ang2;angle=`${Math.abs(a)<1?'AP':(a>0?'LAO ':'RAO ')+Math.round(Math.abs(a))} ${Math.abs(b)<1?'':(b>0?'cranial ':'caudal ')+Math.round(Math.abs(b))}`.trim();
+    const v=Math.abs(b)<10?'straight':b>0?'cranial':'caudal',s=Math.abs(a)>=75?'Lateral':Math.abs(a)<10?'AP':a>0?'LAO':'RAO';view=s==='Lateral'?s:s==='AP'&&v==='straight'?'AP':s==='LAO'&&v==='caudal'?'LAO caudal (spider)':s+' '+v}
+  return newRun({name,w,h,n,dt:d.dt,frames,full,view,angle,mmWidth:d.mmWidth})}
+async function loadFile(f){
+  const head=new Uint8Array(await f.slice(0,132).arrayBuffer()),isD=String.fromCharCode(...head.slice(128,132))==='DICM';
+  if(isD)return loadDicom(await f.arrayBuffer(),f.name);
+  if(/^image\//.test(f.type)){const b=await createImageBitmap(f),[w,h]=fit(b.width,b.height,PLAY),[W,H]=fit(b.width,b.height,1400);const g={g:toGrey(b,W,H),w:W,h:H};return newRun({name:f.name,w,h,n:1,dt:1,frames:[toGrey(b,w,h)],full:async()=>g})}
+  return loadVideo(f)}
+$('files').onchange=async e=>{const fs=[...e.target.files];e.target.value='';let first=null;const bad=[];
+  for(const f of fs){if(runs.filter(r=>!r.demo).length>=8){bad.push('Eight runs is the limit; remove one to add more.');break}
+    try{msg('Opening '+f.name);const r=await loadFile(f);if(demo)clearAll();unc();analyse(r);runs.push(r);first=first||r;if(r.long)bad.push(`${f.name} is long. If it holds several injections, use Split to separate them.`)}
+    catch(x){bad.push(`Couldn't open ${f.name}: ${x.message||x}.`)}}
+  msg(bad.join(' '));if(first)choose(first);else drawRuns()};
+
+// ---------- contrast curve and key frames ----------
+function analyse(r){
+  const [w,h]=fit(r.w,r.h,150),sm=r.frames.map(f=>shrink(f,r.w,r.h,w,h)),raw=sm.map(g=>{const b=blur(g,w,h,6);let s=0;for(let i=0;i<g.length;i++){const d=b[i]-g[i]-7;if(d>0)s+=d}return s/g.length});
+  const sr=raw.map((_,i)=>{const a=raw.slice(Math.max(0,i-1),i+2);return a.reduce((x,y)=>x+y,0)/a.length}),lo=Math.min(...sr),top=Math.max(...sr);
+  r.curve=sr.map(v=>top>lo?(v-lo)/(top-lo):0);r.flat=r.n<4||top-lo<.12*(top+.01);
+  r.motion=sm.map((g,i)=>{let s=0,c=0;for(const k of[i-1,i+1])if(sm[k]){c++;for(let j=0;j<g.length;j+=2)s+=Math.abs(g[j]-sm[k][j])}return c?s/c:0});
+  const c=r.curve,pk=c.indexOf(Math.max(...c)),keys=new Map();
+  if(r.n<=5)for(let i=0;i<r.n;i++)keys.set(i,'still');
+  else if(r.flat)[.1,.3,.5,.7,.9].forEach(k=>keys.set(Math.floor(k*r.n),'even'));
+  else{let a=pk;while(a>0&&c[a]>.35)a--;keys.set(a,'early');
+    const full=c.map((v,i)=>[r.motion[i],i,v]).filter(x=>x[2]>.75).sort((x,y)=>x[0]-y[0]),gap=Math.max(2,Math.floor(full.length/4));let k=0;
+    for(const[,i]of full){if(k>=3)break;if([...keys.keys()].every(j=>Math.abs(j-i)>=gap)){keys.set(i,'full');k++}}
+    let z=pk;while(z<r.n-1&&c[z]>.45)z++;if(![...keys.keys()].some(j=>Math.abs(j-z)<2))keys.set(z,'late')}
+  r.keys=keys;r.best=[...keys].find(([,t])=>t==='full')?.[0]??pk}
+const kName={early:'Filling',full:'Full',late:'Washout',even:'Sampled',still:'Still',you:'Your pick'};
+
+// ---------- viewer ----------
+function choose(r,i){stopPlay();cur=r;fi=clamp(i??r.best??0,0,r.n-1);hi=null;zoom=1;pan=[.5,.5];split=[null,null];$('zoom').textContent='Zoom 1×';$('scrub').max=r.n-1;$('view').value=r.view;$('vessel').value=r.vessel;$('rate').value=r.rate;drawRuns();drawCurve();show();sharp();panels()}
+function process(g,w,h){if(enh){const b=blur(g,w,h,Math.max(4,w>>4)),o=new Uint8ClampedArray(g.length);for(let i=0;i<g.length;i++)o[i]=140+(g[i]-b[i])*2.3;g=o}if(inv){const o=new Uint8ClampedArray(g.length);for(let i=0;i<g.length;i++)o[i]=255-g[i];g=o}return g}
+const cv=$('cv'),cx=cv.getContext('2d');let off=mk(2,2);
+const T=()=>{const s=1/zoom;return{x:clamp(pan[0]-s/2,0,1-s),y:clamp(pan[1]-s/2,0,1-s),s}};
+function show(){
+  if(!cur){cx.fillStyle='#000';cx.fillRect(0,0,cv.width,cv.height);$('hud1').textContent='No runs yet';$('hud2').textContent='';return}
+  const r=cur,H=hi&&hi.run===r&&hi.i===fi?hi:{g:r.frames[fi],w:r.w,h:r.h},dpr=Math.min(2,devicePixelRatio||1),W=Math.round((cv.clientWidth||600)*dpr),Hh=Math.round(W*r.h/r.w);
+  if(cv.width!==W||cv.height!==Hh){cv.width=W;cv.height=Hh}
+  if(off.width!==H.w||off.height!==H.h)off=mk(H.w,H.h);off.getContext('2d').putImageData(img(process(H.g,H.w,H.h),H.w,H.h),0,0);
+  const t=T();cx.imageSmoothingQuality='high';cx.drawImage(off,t.x*H.w,t.y*H.h,t.s*H.w,t.s*H.h,0,0,W,Hh);
+  const X=x=>(x-t.x)/t.s*W,Y=y=>(y-t.y)/t.s*Hh;
+  cx.fillStyle='#000';for(const m of r.masks)cx.fillRect(X(m[0]),Y(m[1]),m[2]/t.s*W,m[3]/t.s*Hh);
+  cx.lineWidth=2*dpr;cx.font=`${13*dpr}px system-ui`;
+  if(!playing)for(const l of lesions)for(const s of l.seen||[])if(s.run===r.id&&s.box&&s.frame===fi&&l.status!=='no'){const b=s.box;cx.strokeStyle='#ff8a4c';cx.setLineDash(l.status==='ok'?[]:[6*dpr,5*dpr]);cx.beginPath();const ex=X(b[0]+b[2]/2),ey=Y(b[1]+b[3]/2),rr=Math.max(18*dpr,Math.max(b[2]/t.s*W,b[3]/t.s*Hh)*.62);cx.arc(ex,ey,rr,0,7);cx.stroke();cx.setLineDash([]);const lab=segName[l.seg],tw=cx.measureText(lab).width,lx=clamp(ex+rr+8*dpr,6*dpr,W-tw-6*dpr),ly=clamp(ey-rr*.6,18*dpr,Hh-8*dpr);cx.fillStyle='rgba(10,12,16,.82)';cx.fillRect(lx-5*dpr,ly-14*dpr,tw+10*dpr,20*dpr);cx.fillStyle='#ffb48c';cx.fillText(lab,lx,ly)}
+  const col={ref:'#7fe0a0',les:'#ffd166',cath:'#8ab4ff'};
+  for(const k in r.q){const q=r.q[k];if(q.i!==fi)continue;cx.strokeStyle=col[k];cx.fillStyle=col[k];cx.beginPath();cx.moveTo(X(q.a[0]),Y(q.a[1]));cx.lineTo(X(q.b[0]),Y(q.b[1]));cx.globalAlpha=.45;cx.stroke();cx.globalAlpha=1;for(const e of q.e||[]){cx.beginPath();cx.arc(X(e[0]),Y(e[1]),3.5*dpr,0,7);cx.fill()}}
+  if(drag&&drag.b){cx.strokeStyle='#fff';if(tool==='mask'){const m=rect(drag.a,drag.b);cx.strokeRect(X(m[0]),Y(m[1]),m[2]/t.s*W,m[3]/t.s*Hh)}else{cx.beginPath();cx.moveTo(X(drag.a[0]),Y(drag.a[1]));cx.lineTo(X(drag.b[0]),Y(drag.b[1]));cx.stroke()}}
+  $('hud1').textContent=`${r.demo?'Computer-drawn example, not a patient':r.name}${r.angle?' · '+r.angle:r.view!==VIEWS[0]?' · '+r.view:''}`;$('hud2').textContent=`Frame ${fi+1} of ${r.n} · ${(fi*r.dt/r.rate).toFixed(2)} s`;
+  $('scrub').value=fi;$('keybtn').setAttribute('aria-pressed',r.keys.has(fi));const cl=document.querySelector('#curve .now');if(cl){const x=r.n>1?fi/(r.n-1)*600:0;cl.setAttribute('x1',x);cl.setAttribute('x2',x)}}
+let shT;function sharp(){clearTimeout(shT);shT=setTimeout(async()=>{const r=cur,i=fi;if(!r||playing)return;try{const f=await r.full(i);if(cur===r&&fi===i&&!playing){hi={run:r,i,...f};show()}}catch(e){}},160)}
+const go=i=>{if(!cur)return;fi=clamp(i,0,cur.n-1);show();sharp()};
+let raf,last;function stopPlay(){playing=false;cancelAnimationFrame(raf);$('play').textContent='Play'}
+$('play').onclick=()=>{if(!cur||cur.n<2)return;if(playing){stopPlay();show();sharp();return}playing=true;$('play').textContent='Pause';last=performance.now();let acc=0;const step=t=>{if(!playing)return;acc+=(t-last)/1000*$('speed').value;last=t;const d=cur.dt/cur.rate;if(acc>=d){fi=(fi+Math.floor(acc/d))%cur.n;acc%=d;show()}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+$('prev').onclick=()=>{stopPlay();go(fi-1)};$('next').onclick=()=>{stopPlay();go(fi+1)};$('scrub').oninput=e=>{stopPlay();go(+e.target.value)};
+$('keybtn').onclick=()=>{if(!cur)return;cur.keys.has(fi)?cur.keys.delete(fi):(cur.keys.set(fi,'you'),unc());drawCurve();show();drawKeys()};
+function drawCurve(){const r=cur;if(!r){$('curve').innerHTML='';return}const x=i=>r.n>1?i/(r.n-1)*600:0,pts=r.curve.map((v,i)=>`${x(i).toFixed(1)},${(50-v*44).toFixed(1)}`).join(' ');
+  $('curve').innerHTML=`<polygon points="0,52 ${pts} 600,52" fill="#d5ebef"/><polyline points="${pts}" fill="none" stroke="#0d6b7a" stroke-width="2" vector-effect="non-scaling-stroke"/>${[...r.keys.keys()].map(i=>`<line x1="${x(i)}" x2="${x(i)}" y1="44" y2="54" stroke="#59606b" stroke-width="3" vector-effect="non-scaling-stroke"/>`).join('')}<line class="now" y1="0" y2="54" stroke="#ff8a4c" stroke-width="2" vector-effect="non-scaling-stroke"/>`}
+function thumb(c,r,i,w){c.width=w;c.height=Math.round(w*r.h/r.w);const o=mk(r.w,r.h);o.getContext('2d').putImageData(img(r.frames[i],r.w,r.h),0,0);const x=c.getContext('2d');x.drawImage(o,0,0,c.width,c.height);x.fillStyle='#000';for(const m of r.masks)x.fillRect(m[0]*c.width,m[1]*c.height,m[2]*c.width,m[3]*c.height)}
+function drawRuns(){$('runs').innerHTML=runs.map((r,k)=>`<button data-k="${k}" aria-pressed="${r===cur}"><canvas></canvas><span>${r.demo?'Example':'Run '+(k+1)}${r.view!==VIEWS[0]?' · '+esc(r.view):''}</span></button>`).join('');
+  $('runs').querySelectorAll('button').forEach(b=>{const r=runs[b.dataset.k];thumb(b.firstChild,r,r.best||0,200);b.onclick=()=>choose(r)});drawKeys()}
+const sendable=()=>runs.filter(r=>!r.demo&&r.keys.size);
+const pick=r=>{let k=[...r.keys].sort((a,b)=>a[0]-b[0]);const cap=Math.max(1,Math.min(maxImg||8,8));if(k.length>cap)k=k.filter((_,i)=>Math.floor(i*cap/k.length)!==Math.floor((i-1)*cap/k.length));return k};
+function drawKeys(){const rs=sendable();$('keys').innerHTML=rs.flatMap(r=>pick(r).map(([i,t])=>`<figure data-r="${r.id}" data-i="${i}"><canvas></canvas><figcaption>Run ${runs.indexOf(r)+1} · ${kName[t]}</figcaption></figure>`)).join('');
+  $('keys').querySelectorAll('figure').forEach(f=>thumb(f.firstChild,runs.find(r=>r.id==f.dataset.r),+f.dataset.i,180));aiState()}
+
+// ---------- tools ----------
+const TABS=[['look','Look'],['meas','Measure'],['flow','Flow'],['mask','Hide details'],['split','Split']];let tab='look';
+$('toolTabs').innerHTML=TABS.map(([k,l])=>`<button class="b" data-t="${k}">${l}</button>`).join('');
+$('toolTabs').onclick=e=>{const k=e.target.dataset.t;if(!k)return;tab=k;setTool('');panels()};
+function setTool(t){tool=t;cv.classList.toggle('tool',!!t||zoom>1);document.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tool===t))}
+document.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>{stopPlay();setTool(tool===b.dataset.tool?'':b.dataset.tool);show();sharp()});
+$('enh').onclick=e=>{enh=!enh;e.target.setAttribute('aria-pressed',enh);show()};$('inv').onclick=e=>{inv=!inv;e.target.setAttribute('aria-pressed',inv);show()};
+$('zoom').onclick=()=>{zoom=zoom>=4?1:zoom===1?2:zoom+1;$('zoom').textContent=`Zoom ${zoom}×`;setTool(tool);show()};
+$('dropRun').onclick=()=>{if(!cur)return;const r=cur;if(r.demo){clearAll();return}r.close?.();runs=runs.filter(x=>x!==r);lesions.forEach(l=>l.seen=(l.seen||[]).filter(s=>s.run!==r.id));cur=null;if(runs[0])choose(runs[0]);else{drawRuns();drawCurve();show()}board()};
+$('view').onchange=e=>{if(cur){cur.view=e.target.value;cur.angle='';drawRuns();show();board()}};$('vessel').onchange=e=>{if(cur){cur.vessel=e.target.value;panels()}};$('rate').onchange=e=>{if(cur){cur.rate=+e.target.value;show();panels()}};$('fr').onchange=()=>panels();
+const rect=(a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1])];
+const pos=e=>{const b=cv.getBoundingClientRect(),t=T();return[clamp(t.x+(e.clientX-b.left)/b.width*t.s,0,1),clamp(t.y+(e.clientY-b.top)/b.height*t.s,0,1)]};
+cv.onpointerdown=e=>{if(!cur||(!tool&&zoom===1))return;try{cv.setPointerCapture(e.pointerId)}catch(x){}drag={a:pos(e),p0:[e.clientX,e.clientY],pan:[...pan]};e.preventDefault()};
+cv.onpointermove=e=>{if(!drag)return;if(!tool){const b=cv.getBoundingClientRect(),h=.5/zoom;pan=[clamp(drag.pan[0]-(e.clientX-drag.p0[0])/b.width/zoom,h,1-h),clamp(drag.pan[1]-(e.clientY-drag.p0[1])/b.height/zoom,h,1-h)]}else drag.b=pos(e);show()};
+cv.onpointercancel=()=>{drag=null;show()};
+cv.onpointerup=async()=>{const d=drag;drag=null;if(!d||!d.b||!tool){show();return}
+  if(tool==='mask'){const m=rect(d.a,d.b);if(m[2]>.01&&m[3]>.01){cur.masks.push(m);unc();drawRuns()}show();return}
+  await measure(cur,tool,fi,d.a,d.b);show();panels()};
+$('unmask').onclick=()=>{cur?.masks.pop();unc();drawRuns();show()};$('maskAll').onclick=()=>{if(cur)runs.forEach(r=>{if(r!==cur)r.masks=cur.masks.map(m=>[...m])});unc();drawRuns();msg('Boxes copied to every run.')};
+// width of the dark band across a drawn line, at half depth on each side
+function edges(g,w,h,a,b){const ax=a[0]*w,ay=a[1]*h,bx=b[0]*w,by=b[1]*h,L=Math.hypot(bx-ax,by-ay);if(L<4)return null;const ux=(bx-ax)/L,uy=(by-ay)/L,n=Math.ceil(L*2),p=[],half=Math.max(1,w/500);
+  const at=(x,y)=>{x=clamp(x,0,w-1.001);y=clamp(y,0,h-1.001);const X=x|0,Y=y|0,fx=x-X,fy=y-Y,i=Y*w+X;return(g[i]*(1-fx)+g[i+1]*fx)*(1-fy)+(g[i+w]*(1-fx)+g[i+w+1]*fx)*fy};
+  for(let i=0;i<=n;i++){const t=i/n*L;let s=0;for(let k=-2;k<=2;k++)s+=at(ax+ux*t-uy*k*half/2,ay+uy*t+ux*k*half/2);p.push(s/5)}
+  const q=p.map((_,i)=>(p[Math.max(0,i-1)]+p[i]*2+p[Math.min(n,i+1)])/4);let m=Math.round(n/2);for(let i=Math.floor(n*.15);i<=n*.85;i++)if(q[i]<q[m])m=i;
+  const med=s=>{s=[...s].sort((x,y)=>x-y);return s[s.length>>1]},o=Math.max(2,Math.round(n*.14)),B1=med(q.slice(0,o)),B2=med(q.slice(-o)),raw={d:L/w,e:[a,b],auto:false};
+  if(Math.min(B1,B2)-q[m]<8)return raw;const l1=(B1+q[m])/2,l2=(B2+q[m])/2;let i=m,j=m;while(i>0&&q[i]<l1)i--;while(j<n&&q[j]<l2)j++;if(i===0||j===n)return raw;
+  const f1=i+(q[i]-l1)/(q[i]-q[i+1]||1),f2=j-(q[j]-l2)/(q[j]-q[j-1]||1),P=k=>[(ax+ux*k/n*L)/w,(ay+uy*k/n*L)/h];return{d:(f2-f1)/n*L/w,e:[P(f1),P(f2)],auto:true}}
+async function measure(r,k,i,a,b){const f=await r.full(i),e=edges(f.g,f.w,f.h,a,b);if(e)r.q[k]={i,a,b,...e}}
+function qcaOf(r){const q=r?.q||{},o={};const mm=q.cath?(+$('fr').value/3)/q.cath.d:r?.mmWidth||0;o.src=q.cath?'catheter':r?.mmWidth?'file geometry':'';if(q.ref&&q.les){o.ds=clamp(1-q.les.d/q.ref.d,0,1)*100;o.as=(1-(1-o.ds/100)**2)*100}if(mm){if(q.ref)o.ref=q.ref.d*mm;if(q.les)o.mld=q.les.d*mm}o.warn=q.ref&&q.les&&q.ref.i!==q.les.i?'Reference and lesion are on different frames.':Object.values(q).some(x=>!x.auto)?'An edge was unclear, so the length you drew was used.':'';return o}
+function flowOf(r){if(!r||r.m[0]==null||r.m[1]==null||r.m[1]<=r.m[0])return null;const n=(r.m[1]-r.m[0])*r.dt/r.rate*30,lad=r.vessel!=='Right coronary';return{n,lad,err:r.dt/r.rate*30}}
+const num=(v,l)=>`<div><b class="big">${v}</b><span>${l}</span></div>`;
+function panels(){TABS.forEach(([k])=>$('p-'+k).hidden=k!==tab);$('toolTabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tab));
+  const o=qcaOf(cur);$('qca').innerHTML=(o.ds!=null?num(o.ds.toFixed(0)+'%','diameter stenosis')+num(o.as.toFixed(0)+'%','area stenosis, if round'):`<span class="note">Draw the reference and the narrowest point.</span>`)+(o.mld?num(o.mld.toFixed(1)+' mm','narrowest'):'')+(o.ref?num(o.ref.toFixed(1)+' mm','reference'):'')+(o.src?`<p class="note" style="grid-column:1/-1">Scaled from ${o.src}. ${o.warn}</p>`:o.warn?`<p class="note" style="grid-column:1/-1">${o.warn}</p>`:'');
+  $('qcaTo').innerHTML=lesions.length?lesions.map(l=>`<option value="${l.id}">${esc(segName[l.seg])}</option>`).join(''):'<option>No lesions listed</option>';$('qcaUse').disabled=o.ds==null||!lesions.length;
+  const f=flowOf(cur);$('ctfc').innerHTML=f?num(Math.round(f.n),'frames at 30 a second')+(f.lad?num(Math.round(f.n/1.7),'if this is the LAD'):'')+`<p class="note" style="grid-column:1/-1">Normal is about 21; above 27 is slow. Accurate to about ${Math.ceil(f.err)} frames at this clip's sampling.</p>`:'<span class="note">Mark both moments to get a TIMI frame count.</span>';
+  $('m0').setAttribute('aria-pressed',cur?.m[0]!=null);$('m1').setAttribute('aria-pressed',cur?.m[1]!=null);$('s0').setAttribute('aria-pressed',split[0]!=null);$('s1').setAttribute('aria-pressed',split[1]!=null);$('splitGo').disabled=!(cur?.file&&split[0]!=null&&split[1]>split[0])}
+$('m0').onclick=()=>{if(cur){cur.m[0]=fi;panels();report()}};$('m1').onclick=()=>{if(cur){cur.m[1]=fi;panels();report()}};
+$('s0').onclick=()=>{split[0]=fi;panels()};$('s1').onclick=()=>{split[1]=fi;panels()};
+$('splitGo').onclick=async()=>{const r=cur,a=r.t0+split[0]*r.dt,b=r.t0+(split[1]+1)*r.dt;$('splitGo').disabled=true;try{const n=await loadVideo(r.file,a,b);n.long=false;n.masks=r.masks.map(m=>[...m]);unc();analyse(n);runs.splice(runs.indexOf(r)+1,0,n);msg('Added as its own run. Remove the original once you have split out every injection.');choose(n)}catch(e){msg("Couldn't split that section: "+e.message)}};
+$('qcaUse').onclick=()=>{const l=lesions.find(x=>x.id==$('qcaTo').value),o=qcaOf(cur);if(l&&o.ds!=null){l.sten=Math.round(o.ds);l.qca={ds:l.sten,mld:o.mld,ref:o.ref};board()}};
+
+// ---------- culprit reasoning ----------
+const ctx=()=>({pres:$('c-pres').value,dom:$('c-dom').value,ecg:$('c-ecg').value,wma:$('c-wma').value});
+function territory(tab,key,seg,dom){const e=tab.find(x=>x[0]===key);if(!e||!e[2]||/G/.test(seg))return null;let[a,b]=[e[2],e[3]];
+  if(dom==='L'&&/^inf|^rv/.test(key)&&artery(seg)==='RCA')return 0;if(dom==='L'&&/^inf/.test(key)&&['11','13','15'].includes(seg))return 2;
+  return a.includes(seg)?2:b.includes(seg)?1:0}
+const isChronic=l=>l.sten>=99&&!l.f.includes('thr')&&!l.f.includes('cut')&&(l.f.includes('taper')||l.f.includes('bridgecol')||l.ren>=2);
+function assess(l,c){const F=k=>l.f.includes(k),chronic=isChronic(l),ev=[],acute=[];
+  if(F('thr')||F('cut'))acute.push(F('thr')?'filling defect consistent with thrombus':'abrupt squared or convex cut-off');if(F('ulc'))acute.push('ulceration');if(F('irr'))acute.push('irregular or overhanging edges');if(F('dis'))acute.push('dissection');if(l.timi!=null&&l.timi<=2&&!chronic)acute.push(`impaired flow (TIMI ${l.timi})`);
+  if(acute.length)ev.push(['for',`${acute.length} of 5 acute features: ${acute.join(', ')}`]);else ev.push(['against','No acute plaque features recorded']);
+  if(F('haze'))ev.push(['for','Haziness, which can be thrombus']);if(F('stain'))ev.push(['for','Contrast hang-up after washout']);
+  const e=territory(ECG,c.ecg,l.seg,c.dom),w=territory(WMA,c.wma,l.seg,c.dom);
+  if(e!=null)ev.push([e?'for':'against',e===2?'ECG points to this segment':e===1?'ECG is compatible with this segment':'ECG points elsewhere']);
+  if(w!=null)ev.push([w?'for':'against',w===2?'Wall motion fits this territory':w===1?'Wall motion is compatible':'Wall motion points elsewhere']);
+  if(l.sten!=null)ev.push(['check1',`${l.sten}% diameter stenosis${l.qca?', measured':', estimated'}${l.sten>=90?'. Tight, but severity alone does not make a culprit':''}`]);
+  if(chronic)ev.push(['against','Looks like a chronic occlusion: '+[F('taper')&&'tapered stump',F('bridgecol')&&'bridging collaterals',l.ren>=2&&`Rentrop ${l.ren} collaterals`].filter(Boolean).join(', ')]);
+  if(F('spasm'))ev.push(['check1','Repeat after intracoronary GTN']);if(F('mb'))ev.push(['against','Narrows in systole only, which suggests a bridge']);if(F('stent')&&(F('thr')||F('cut')))ev.push(['check1','Inside a stent: consider stent thrombosis']);if(F('dis'))ev.push(['check1','Spontaneous dissection changes management; avoid needless wiring']);
+  const views=new Set((l.seen||[]).map(s=>runs.find(r=>r.id===s.run)).filter(Boolean).map(r=>r.view));if((l.seen||[]).length&&views.size<2)ev.push(['check1','Seen in one projection only']);
+  const known=[e,w].filter(x=>x!=null),fits=known.some(x=>x>0),clash=known.length>0&&!fits;let k,t;
+  if(l.status==='no'){k=-1;t='Rejected by you'}else if(chronic){k=1;t='Chronic occlusion pattern'}
+  else if(acute.length>=2&&!clash){k=4;t='Leading candidate'}else if(acute.length>=2){k=3;t='Acute features, wrong territory'}
+  else if((acute.length===1||F('haze')||F('stain'))&&fits){k=3;t='Possible culprit'}else if(l.sten>=70&&known.includes(2)){k=2;t='Possible, on territory alone'}else{k=0;t='Not supported'}
+  return{k,t,ev,acute,fit:Math.max(0,...known)}}
+function ranked(){const c=ctx();return lesions.map(l=>({l,a:assess(l,c)})).sort((x,y)=>y.a.k-x.a.k||y.a.acute.length-x.a.acute.length||y.a.fit-x.a.fit||(y.l.sten||0)-(x.l.sten||0))}
+function verdictOf(R){const c=ctx(),lead=R.filter(x=>x.a.k===4),ar=[...new Set(lead.map(x=>artery(x.l.seg)))],un=x=>x.l.status==='new'?' Claude found this and you have not confirmed it.':'';
+  if(c.pres==='stable')return['No culprit to find','Culprit applies to an acute event. Use the lesion list, physiology and SYNTAX for a stable patient.',0];
+  if(!lesions.length)return['No lesions listed','Read your runs, or tap a segment on the map to add one.',0];
+  if(ar.length>1)return['More than one possible culprit',`${lead.map(x=>segName[x.l.seg]).join(' and ')} both meet the angiographic definition. Intracoronary imaging can separate them.`,1];
+  if(lead.length)return[segName[lead[0].l.seg],`Leading culprit candidate: ${lead[0].a.acute.join(', ')}.${un(lead[0])}`,1];
+  const p=R.filter(x=>x.a.k>=2);if(p.length)return['Culprit not established',`Strongest possibility: ${segName[p[0].l.seg]}. It does not have two acute features in a matching territory. Look again in an orthogonal view, then consider OCT or IVUS.${un(p[0])}`,0];
+  return['No culprit identified','Recheck branch ostia, flush occlusions and grafts. Then consider spasm, embolism, dissection, takotsubo and myocarditis; OCT and cardiac MRI help.',0]}
+
+// ---------- board ----------
+// ---------- diagrams: every drawing below is computed here; dye is dark, plaque sand, clot orange ----------
+const DYE='#2b3038',PLQ='#ecd3b0',CLOT='#e0672f',GREY='#8b929d',LADc='#0d6b7a',CXc='#b86a00',RCAc='#b5364a',VEIN='#3b62b5';
+const f1=v=>v.toFixed(1),xs=(a,b,s=1.5)=>{const o=[];for(let x=a;x<b;x+=s)o.push(x);o.push(b);return o};
+const band=(a,b,t,u,fill=DYE,x='')=>`<path d="M${xs(a,b).map(x=>f1(x)+' '+f1(t(x))).join('L')}L${xs(a,b).reverse().map(x=>f1(x)+' '+f1(u(x))).join('L')}Z" fill="${fill}" ${x}/>`;
+const ln=(d,c=DYE,w=2,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+const tx=(x,y,s,c='#4a515c',a='middle',z=11,w='')=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" font-size="${z}" ${w?'font-weight="600"':''}>${s}</text>`;
+const G=(x,c,w)=>Math.exp(-(((x-c)/w)**2)),CY=40,R0=15;
+const wall=(a=0,b=160)=>`<rect x="${a}" y="${CY-R0}" width="${b-a}" height="${2*R0}" fill="${PLQ}"/>`;
+const tube=(top,bot,a=0,b=160,fill)=>band(a,b,x=>CY-R0+top(x),x=>CY+R0-bot(x),fill);
+const sym=(p,c=80,w=17)=>x=>R0*p*G(x,c,w),zero=()=>0;
+const P=(svg,h,t='',vb='0 0 160 80')=>`<figure><svg viewBox="${vb}" role="img" aria-label="${h}">${svg}</svg><figcaption><b>${h}</b>${t?' '+t:''}</figcaption></figure>`;
+const arrow=(x1,y1,x2,y2,c=GREY)=>{const a=Math.atan2(y2-y1,x2-x1),q=(s)=>`${f1(x2-6*Math.cos(a+s))} ${f1(y2-6*Math.sin(a+s))}`;return ln(`M${x1} ${y1}L${x2} ${y2}`,c,1.6)+`<path d="M${x2} ${y2}L${q(.5)}L${q(-.5)}Z" fill="${c}"/>`};
+const D={};
+D.sten=()=>[30,50,70,90].map(p=>P(wall()+tube(sym(p/100),sym(p/100)),p+'%',{30:'Mild.',50:'Significant in the left main. Elsewhere, test with FFR or iFR.',70:'Significant. The area is already down by 91%.',90:'Critical. Flow beyond is often slow.'}[p])).join('')+P(wall()+tube(zero,zero,0,74)+band(74,79,x=>CY-R0*(1-(x-74)/6),x=>CY+R0*(1-(x-74)/6))+ln('M96 40H160',DYE,3,'stroke-dasharray="4 5"'),'100%','Dashed: the far vessel filling by collaterals.');
+D.shape=()=>P(wall()+tube(sym(.6,80,9),sym(.6,80,9)),'Discrete','Under 10 mm.')+P(wall()+tube(x=>9*Math.exp(-(((x-80)/30)**6)),x=>9*Math.exp(-(((x-80)/30)**6))),'Tubular','10 to 20 mm.')+P(wall()+tube(x=>7+1.6*Math.sin(x/7),x=>7+1.6*Math.sin(x/5+1)),'Diffuse','Over 20 mm. No normal reference, so it is easily under-called.')+P(wall()+tube(sym(1.25),zero),'Eccentric','Plaque on one wall. Its severity depends on the view.')+P(wall()+tube(sym(.65),sym(.65))+[52,60,69,78,88,97,106].map((x,i)=>`<rect x="${x}" y="${i%2?17:58}" width="6" height="3.4" fill="#6b7280"/>`).join('')+ln('M44 21H116M44 59H116','#6b7280',1.4,'stroke-dasharray="7 3"'),'Calcified','Tram lines, seen on fluoroscopy before contrast.')+P(`<path d="M0 62C40 62 48 60 62 40S92 14 104 30 118 66 160 62" fill="none" stroke="${DYE}" stroke-width="17"/>`,'Tortuous or angulated','Bends over 90° make it type C.');
+D.ecc=()=>{const c=(x)=>`<circle cx="${x}" cy="60" r="30" fill="${PLQ}" stroke="${GREY}"/><ellipse cx="${x}" cy="60" rx="27" ry="8" fill="${DYE}"/>`;
+ return P(c(80)+arrow(80,2,80,24)+tx(80,12,'beam','#4a515c','start').replace('x="80"','x="88"')+ln('M53 104H107',DYE,6)+ln('M50 112H110',GREY,1.5)+tx(80,128,'sees 27 of 30'),'View A: 10% narrowing','The slit is seen on its wide side and looks nearly normal.','0 0 160 134')+P(c(70)+arrow(6,60,32,60)+tx(6,52,'beam','#4a515c','start')+ln('M116 52V68',DYE,6)+ln('M124 30V90',GREY,1.5)+tx(130,64,'8 of 30','#4a515c','start'),'View B: 73% narrowing','The same lesion turned by 90°. Always report the worst view.','0 0 170 134')};
+D.area=()=>{const X=v=>44+v*3.9,Y=v=>190-v*1.6;return`<figure class="wide"><svg viewBox="0 0 470 235" role="img" aria-label="Area stenosis against diameter stenosis">${[0,25,50,75,100].map(v=>ln(`M44 ${Y(v)}H434`,'#e3e6ea',1)+tx(38,Y(v)+4,v+'%','#4a515c','end')+tx(X(v),208,v+'%')).join('')}${ln('M'+xs(0,100,2).map(v=>f1(X(v))+' '+f1(Y((1-(1-v/100)**2)*100))).join('L'),LADc,3)}${[[50,75],[70,91],[90,99]].map(([a,b])=>`<circle cx="${X(a)}" cy="${Y(b)}" r="5" fill="${CLOT}"/>`+tx(X(a)+(a===90?0:8),Y(b)+(a===90?-9:19),`${a}% wide = ${b}% area`,'#15181d',a===90?'end':'start',12)).join('')}${tx(239,228,'Diameter stenosis','#15181d')}${tx(50,20,'Area stenosis','#15181d','start')}</svg><figcaption><b>Diameter and area are different numbers.</b> CT and IVUS often quote area; angiography quotes diameter. This assumes a round lumen.</figcaption></figure>`};
+D.timi=()=>{const s=x=>R0*.72*G(x,60,13),w=band(0,160,()=>CY-R0,()=>CY+R0,'#f1f2f4')+ln(`M0 25H160M0 55H160`,GREY,1),pre=tube(s,s,0,60);
+ return P(w+pre,'TIMI 0','Nothing passes the lesion.')+P(w+pre+tube(s,s,60,98,'#9aa1ac'),'TIMI 1','Dye passes but never fills the far vessel.')+P(w+pre+tube(s,s,60,160,'#6d7480')+arrow(108,40,140,40,'#fff'),'TIMI 2','The whole vessel fills, slowly.')+P(w+tube(s,s)+arrow(84,40,110,40,'#fff')+arrow(116,40,142,40,'#fff'),'TIMI 3','Normal, brisk fill and clearance.')};
+D.ren=()=>[0,1,2,3].map(g=>{const c='#c9cdd3',far=g===3?DYE:g===2?'url(#rg)':c;return P(`<defs><linearGradient id="rg"><stop offset=".45" stop-color="#c9cdd3"/><stop offset=".5" stop-color="${DYE}"/></linearGradient></defs>`+ln('M4 18C50 12 110 12 156 20',DYE,9)+(g?[70,98,126].map(x=>ln(`M${x} 18C${x+9} 34 ${x-7} 46 ${x+3} 60`,LADc,1.8)).join(''):'')+`<path d="M4 82L52 82" stroke="${DYE}" stroke-width="10"/>`+`<path d="M64 77H156V87H64Z" fill="${far}"/>`+[84,112,138].map(x=>ln(`M${x} 86L${x+8} 104`,g?DYE:c,2.6)).join('')+ln('M56 73V91',CLOT,3),'Rentrop '+g,['No filling.','Side branches only.','Main vessel fills in part.','Main vessel fills completely.'][g],'0 0 160 110')}).join('');
+D.timing=()=>`<figure class="wide"><svg viewBox="0 0 640 210" role="img" aria-label="What to look for as contrast fills and clears"><rect x="60" y="20" width="150" height="130" fill="#e8f3f5"/><rect x="210" y="20" width="220" height="130" fill="#d3e8ec"/><rect x="430" y="20" width="190" height="130" fill="#e8f3f5"/>${ln('M20 146C80 146 110 120 150 80S230 36 300 34 400 34 430 52 500 128 620 142',LADc,4)}${tx(135,168,'Filling','#15181d','middle',14,1)}${tx(320,168,'Full','#15181d','middle',14,1)}${tx(525,168,'Washout','#15181d','middle',14,1)}${tx(135,188,'Ostia, slow flow,')}${tx(135,202,'branch order')}${tx(320,188,'Severity, edges, branches;')}${tx(320,202,'use still, end-diastolic frames')}${tx(525,188,'Hang-up, thrombus,')}${tx(525,202,'late collaterals')}</svg><figcaption><b>Three moments in one run.</b> The workbench picks its key frames from this same curve.</figcaption></figure>`;
+D.med=()=>[[1,1,1,'True'],[1,0,1,'True'],[0,1,1,'True'],[1,1,0,'Main vessel only'],[1,0,0,'Above the split'],[0,1,0,'Below the split'],[0,0,1,'Side branch origin']].map(([a,b,c,t])=>P(ln('M8 34H152',DYE,19,'style="stroke-linecap:butt"')+ln('M80 34L128 92',DYE,15,'style="stroke-linecap:butt"')+(a?ln('M34 25.5Q50 37 66 25.5M34 42.5Q50 31 66 42.5',CLOT,4):'')+(b?ln('M98 25.5Q114 37 130 25.5M104 42.5Q117 31 130 42.5',CLOT,4):'')+(c?ln('M90 58Q104 60 104 74M101 49Q104 60 117 67',CLOT,4):''),`${a},${b},${c}`,t+'.','0 0 160 100')).join('');
+D.feat=()=>{const n=x=>R0*.55*G(x,80,20);return P(wall()+tube(n,n)+`<ellipse cx="86" cy="40" rx="15" ry="4.6" fill="${CLOT}"/>`,'Filling defect','A lucency with dye around it.')
+ +P(wall()+tube(zero,zero,0,82)+`<path d="M82 25C70 32 70 48 82 55Z" fill="${CLOT}"/><rect x="82" y="25" width="26" height="30" fill="${CLOT}"/>`,'Abrupt cut-off','Ends square or bulges back towards the catheter.')
+ +P(wall()+tube(x=>n(x)-(x>66&&x<92?17*Math.sin((x-66)/26*Math.PI):0),n)+ln('M68 16Q79 2 90 16',GREY,1,'stroke-dasharray="2 3"'),'Ulceration','Dye and a hazy edge outside the line of the lumen.')
+ +P(wall()+tube(x=>n(x)+(x>60&&x<104?3.4*Math.sin(x*1.1):0),x=>x>70&&x<74?11:x>=74&&x<100?5+2.6*Math.sin(x*.9):n(x)),'Irregular or overhanging','Ragged margins, a lip or shelf.')
+ +P(wall()+tube(zero,zero)+ln('M36 30C60 48 96 30 128 47','#fff',2.6)+band(60,120,()=>CY+4,()=>CY+R0,'#6d7480'),'Dissection','A flap, two lumens or dye left in the wall.')
+ +P(band(0,160,()=>25,()=>55,'#f1f2f4')+tube(x=>11*G(x,60,13),x=>11*G(x,60,13),0,60)+tube(x=>11*G(x,60,13),x=>11*G(x,60,13),60,160,'#8b929d')+arrow(104,40,136,40,'#fff'),'Impaired flow','TIMI 0, 1 or 2 beyond the lesion.')};
+D.occl=()=>P(tube(zero,zero,0,92)+`<path d="M92 25C80 32 80 48 92 55Z" fill="${CLOT}"/><rect x="92" y="25" width="30" height="30" fill="${CLOT}"/>`+ln('M122 25H160M122 55H160',GREY,1.2,'stroke-dasharray="4 4"')+ln('M52 55L64 78',DYE,5),'Acute','Convex or square edge, dye hangs up, nothing much beyond it. ECG and wall motion fit.','0 0 160 84')+P(band(0,84,x=>CY-R0*(1-Math.max(0,(x-46)/38)),x=>CY+R0*(1-Math.max(0,(x-46)/38)))+band(116,160,()=>32,()=>48,'#6d7480')+ln('M66 27C78 6 104 6 122 31M60 51C78 74 104 70 124 49M72 32C86 20 100 22 118 34',LADc,1.8)+[88,97,106].map(x=>`<rect x="${x}" y="${x%2?34:43}" width="6" height="3" fill="#6b7280"/>`).join(''),'Chronic','Tapered or blunt stump, tiny bridging vessels, calcium, and a far vessel that still fills.','0 0 160 84');
+D.scad=()=>P(tube(zero,zero)+ln('M30 34C60 46 100 30 134 46','#fff',2.6),'Type 1','Double lumen or dye left in the wall.')+P(tube(x=>x>40?9*Math.min(1,(x-40)/8):0,x=>x>40?9*Math.min(1,(x-40)/8):0),'Type 2','Long smooth narrowing that starts suddenly. The commonest type.')+P(tube(sym(.62,80,13),sym(.62,80,13)),'Type 3','Looks like ordinary plaque. OCT or IVUS tells them apart.');
+D.pit=()=>P(`<path d="M6 20C40 20 58 36 80 44" fill="none" stroke="${DYE}" stroke-width="13"/><circle cx="84" cy="46" r="10" fill="${DYE}"/><path d="M90 50C110 60 130 62 154 62" fill="none" stroke="${DYE}" stroke-width="11"/>`,'Foreshortening','A segment pointing at the detector shrinks to a dense blob.')+P(ln('M4 40H156',DYE,15)+`<path d="M46 4L112 78" stroke="${DYE}" stroke-width="10" opacity=".75"/>`,'Overlap','A crossing branch hides or mimics a lesion.')+P(tube(x=>10*G(x,46,10),x=>10*G(x,46,10))+ln('M0 40H28','#8ab4d8',7)+arrow(46,8,46,22),'Catheter spasm','Smooth, near the tip, and gone after GTN.')+P(wall(0,46)+tube(x=>10*G(x,26,14),x=>10*G(x,26,14),0,160)+ln('M0 40H60','#8ab4d8',8),'Hidden ostial lesion','The catheter sits past it. Watch the pressure trace and shoot from the sinus.')+P(tube(x=>10.5*Math.exp(-(((x-80)/26)**6)),x=>10.5*Math.exp(-(((x-80)/26)**6))),'Bridge in systole','Squeezed flat.')+P(tube(zero,zero),'Same bridge in diastole','Normal again. Always watch the movie.')+P(tube(zero,zero,0,160,'#9aa1ac')+band(0,160,x=>30+4*Math.sin(x/11),x=>41+3*Math.sin(x/8)),'Streaming','Weak injection: unmixed dye looks like a defect.')+P(tube(zero,zero)+ln('M70 25L70 8',GREY,2,'stroke-dasharray="3 4"')+tx(76,12,'branch missing','#b4572a','start'),'Flush occlusion','No stump at all. Count the branches.');
+D.dom=()=>{const h='<path d="M80 18C130 14 150 44 138 84 126 122 96 138 80 142 62 136 32 120 22 84 12 44 34 14 80 18Z" fill="#f6f1ec" stroke="#d9cfc4"/>',pda=c=>ln('M80 58V124',c,5),r=ln('M146 34C140 52 112 58 80 58',RCAc,7),l=ln('M14 34C20 52 34 57 54 58',CXc,6);
+ const f=(s,n,t)=>P(h+s,n,t,'0 0 160 148');return f(ln('M14 34C20 48 26 52 34 54',CXc,6)+r+ln('M80 58H58L48 92M66 58L62 98',RCAc,4)+pda(RCAc),'Right dominant, about 85%','The RCA (red) gives the PDA and posterolateral branches.')+f(ln('M146 34C142 46 132 50 122 52',RCAc,5)+l+ln('M54 58H80M50 57L42 92M64 58L60 98',CXc,5)+pda(CXc),'Left dominant, about 8%','The circumflex (amber) gives both. Left main disease then threatens the whole left ventricle.')+f(l+r+ln('M46 57L40 92M56 58L54 96',CXc,4)+pda(RCAc),'Co-dominant, about 7%','RCA gives the PDA, circumflex gives the posterolaterals.')};
+D.bull=()=>{const C=130,seg=(r0,r1,a0,a1,c,n)=>{const p=(r,a)=>`${f1(C+r*Math.cos(a))} ${f1(C-r*Math.sin(a))}`,d=Math.PI/180;a0*=d;a1*=d;const m=(a0+a1)/2,q=(r0+r1)/2;return`<path d="M${p(r0,a0)}L${p(r1,a0)}A${r1} ${r1} 0 0 0 ${p(r1,a1)}L${p(r0,a1)}A${r0} ${r0} 0 0 1 ${p(r0,a0)}Z" fill="${c}" stroke="#fff" stroke-width="2"/>`+tx(f1(C+q*Math.cos(m)),f1(C-q*Math.sin(m)+4),n,'#fff','middle',13,1)},a={1:LADc,2:LADc,7:LADc,8:LADc,13:LADc,14:LADc,3:RCAc,4:RCAc,9:RCAc,10:RCAc,15:RCAc,5:CXc,6:CXc,11:CXc,12:CXc,16:CXc};let s='';
+ for(let i=0;i<6;i++){s+=seg(88,122,60+i*60,120+i*60,a[i+1],i+1)+seg(54,88,60+i*60,120+i*60,a[i+7],i+7)}for(let i=0;i<4;i++)s+=seg(22,54,45+i*90,135+i*90,a[i+13],i+13);
+ return`<figure class="wide"><svg viewBox="0 0 470 262" role="img" aria-label="Left ventricular segments coloured by artery">${s}<circle cx="130" cy="130" r="21" fill="${LADc}"/>${tx(130,134,'17','#fff','middle',13,1)}${[[60,LADc,'LAD','Anterior wall, front septum, apex'],[125,CXc,'Circumflex','Lateral and inferolateral wall'],[190,RCAc,'RCA','Inferior wall, back of the septum']].map(([y,c,n,t])=>`<rect x="275" y="${y-14}" width="16" height="16" fill="${c}"/>`+tx(300,y,n,'#15181d','start',15,1)+tx(300,y+18,t,'#4a515c','start',12)).join('')}</svg><figcaption><b>Which wall belongs to which artery.</b> The standard 17-segment map. Outer ring is the base, centre is the apex, anterior at the top. Real supply varies, most of all at the apex and inferolateral wall.</figcaption></figure>`};
+D.anom=()=>{const base='<circle cx="98" cy="36" r="21" fill="#dfe6f3" stroke="#3b62b5"/><circle cx="74" cy="78" r="21" fill="#f7e1e4" stroke="#b5364a"/>'+tx(98,40,'PA','#3b62b5','middle',12,1)+tx(74,82,'Ao','#b5364a','middle',12,1),rn=ln('M58 65C44 54 34 58 20 74',RCAc,5),lad=ln('M112 72C126 66 134 48 140 24',LADc,5),cx_=ln('M112 72C126 80 134 92 144 110',CXc,5),lm=ln('M94 72H112',DYE,6),f=(s,n,t)=>P(base+s,n,t,'0 0 160 124');
+ return f(rn+lm+lad+cx_,'Normal','Seen from below, front of the chest at the top.')+f(lm+lad+cx_+ln('M91 65C82 52 74 50 58 54 42 58 32 62 20 74',RCAc,5),'RCA between the great vessels','Interarterial course from the left sinus. Carries a risk of sudden death.')+f(rn+ln('M94 72H112',DYE,5)+lad+ln('M56 70C38 84 54 108 80 108 108 110 126 104 144 112',CXc,5),'Circumflex behind the aorta','Usually harmless, but it lies next to an aortic or mitral suture line.')+f(rn+cx_+ln('M94 72H112',DYE,5)+ln('M62 61C54 30 72 8 98 8 122 8 134 14 142 28',LADc,5),'LAD in front of the PA','Crosses the RV outflow. Know it before any incision there.')};
+D.wts=()=>`<figure class="wide weights"><div class="wr head"><span>Segment</span><span>Right dominant</span><span>Left dominant</span></div>${[['5 Left main',5,6],['6 Proximal LAD',3.5,3.5],['7 Mid LAD',2.5,2.5],['8 Apical LAD',1,1],['9 D1',1,1],['10 D2',.5,.5],['11 Proximal LCx',1.5,2.5],['12, 12a, 12b Ramus, OMs',1,1],['13 Distal LCx',.5,1.5],['14 Left posterolateral',.5,1],['1, 2, 3 RCA, each',1,0],['4 or 15 PDA',1,1],['16 RCA posterolateral',.5,0]].map(([n,a,b])=>`<div class="wr"><span>${n}</span>${[a,b].map(v=>`<span class="bar"><i style="width:${v/6*78}%"></i>${v}</span>`).join('')}</div>`).join('')}<figcaption><b>What each segment is worth.</b> Multiply by 2 for a 50 to 99% stenosis and by 5 for an occlusion, then add the lesion's difficult features.</figcaption></figure>`;
+D.flow=()=>`<ol class="algo"><li><b>Is this an acute event?</b><span>If not, stop: a stable patient has significant lesions, not a culprit.</span></li><li><b>Count every branch</b><span>A missing one may be a flush occlusion.</span></li><li><b>List each lesion's acute features</b><span>Two of the five are needed.</span></li><li><b>Match the territory</b><span>ECG, wall motion and dominance.</span></li><li><b>Set aside chronic occlusions</b><span>Then recheck the artery feeding their collaterals.</span></li><li><b>One clear winner?</b><span>Yes: that is your culprit. Two or none: orthogonal views, then OCT, IVUS or cardiac MRI.</span></li></ol>`;
+// ECG pattern beside the segments it points to
+const LEADS=['I','aVR','V1','V4','II','aVL','V2','V5','III','aVF','V3','V6'];
+const lead=(n,s,x,y)=>{const c=s>0?CLOT:s<0?VEIN:'#b9bec6',st=s*8;return`<rect x="${x}" y="${y}" width="46" height="36" fill="${s>0?'#fdeee6':s<0?'#e9eef9':'#fff'}" stroke="#e3e6ea"/>`+tx(x+4,y+11,n,'#15181d','start',9.5)+ln(`M${x+4} ${y+26}h6l2-3 2 3h3l1.5 3 2.5-15 2.5 15 1.5 ${-3-st}h7q3-5 6 0 1 ${st} 3 ${st}h4`,c,1.5)};
+const EP=[['Anterior','ant',{V1:1,V2:1,V3:1,V4:1}],['Proximal LAD','antp',{V1:1,V2:1,V3:1,V4:1,aVL:1,aVR:1,II:-1,III:-1,aVF:-1}],['High lateral','hl',{I:1,aVL:1,V2:1,III:-1,aVF:-1}],['Inferior, RCA pattern','infR',{II:.6,III:1,aVF:1,I:-1,aVL:-1}],['Inferior plus right ventricle','rv',{II:.6,III:1,aVF:1,aVL:-1,I:-1,V1:1,V4R:1}],['Inferior, circumflex pattern','infC',{II:1,III:.7,aVF:1,V5:1,V6:1}],['Posterior','post',{V1:-1,V2:-1,V3:-1,V8:1}],['Wide ST depression, aVR up','diff',{I:-1,II:-1,aVL:-1,V3:-1,V4:-1,V5:-1,V6:-1,aVR:1,V1:.6}]];
+D.ecg=()=>EP.map(([n,k,m])=>{const e=ECG.find(x=>x[0]===k),L=[...LEADS,...['V4R','V8'].filter(q=>m[q])];const t=$('tree').cloneNode(true);t.removeAttribute('id');t.setAttribute('class','mini');t.querySelectorAll('text.nm,text.lbl').forEach(q=>q.remove());t.querySelectorAll('[data-seg]').forEach(g=>{const s=g.dataset.seg;if(!e[2].includes(s))g.remove();else{g.firstChild.setAttribute('r',22);g.firstChild.setAttribute('style','fill:'+CLOT);g.lastChild.setAttribute('style','font-size:20px;fill:#fff');g.lastChild.setAttribute('dy',4)}});
+ return`<figure class="ecg"><div><svg viewBox="0 0 190 ${L.length>12?152:114}" role="img" aria-label="${n} ECG pattern">${L.map((q,i)=>lead(q,m[q]||0,1+i%4*47,1+(i>>2)*37)).join('')}</svg>${t.outerHTML}</div><figcaption><b>${n}.</b> Look first at ${e[2].map(s=>segName[s].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase())).join(', ')}.</figcaption></figure>`}).join('');
+D.cabg=()=>{const t=$('tree').cloneNode(true);t.removeAttribute('id');t.setAttribute('viewBox','40 -50 580 500');t.querySelectorAll('[data-seg],text').forEach(q=>q.remove());t.querySelectorAll('.v').forEach(q=>q.setAttribute('style','stroke:#b9bec6'));const s=ln('M455 -50C440 40 408 130 350 276',RCAc,8)+ln('M335 22C450 -36 585 60 530 214',VEIN,9)+ln('M262 24C120 20 90 330 196 384 232 398 268 384 296 354',VEIN,9)+[[374,150],[440,126],[187,200]].map(([x,y])=>`<g stroke="${CLOT}" stroke-width="6"><path d="M${x-10} ${y-10}L${x+10} ${y+10}M${x+10} ${y-10}L${x-10} ${y+10}"/></g>`).join('')+tx(300,52,'aorta','#4a515c','middle',15)+tx(446,-28,'LIMA to mid LAD',RCAc,'end',17,1)+tx(610,250,'vein to OM1',VEIN,'end',17,1)+tx(60,420,'vein to PDA',VEIN,'start',17,1);return`<figure class="wide">${t.outerHTML.replace('</svg>',s+'</svg>')}<figcaption><b>A standard three-vessel plan.</b> Each graft lands beyond the disease (orange crosses), on a target of at least 1.5 mm.</figcaption></figure>`};
+D.comp=()=>P(wall()+tube(sym(.85,48,12),sym(.85,48,12))+`<path d="M150 0C146 16 134 22 122 27" fill="none" stroke="${RCAc}" stroke-width="9"/>`,'Tight native lesion','The graft carries the flow and stays wide.')+P(wall()+tube(sym(.45,48,12),sym(.45,48,12))+`<path d="M150 0C146 16 134 22 122 27" fill="none" stroke="${RCAc}" stroke-width="2.6"/>`,'Moderate native lesion','The native artery competes. The LIMA can shrink to a string.');
+
+// ---------- 3D coronary model, projected at any C-arm angle ----------
+const RAD=Math.PI/180,frame=(az,cr)=>{const t=az*RAD,g=cr*RAD;return{d:[Math.sin(t)*Math.cos(g),Math.cos(t)*Math.cos(g),Math.sin(g)],r:[Math.cos(t),-Math.sin(t),0],u:[-Math.sin(t)*Math.sin(g),-Math.cos(t)*Math.sin(g),Math.cos(g)]}},dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const HX=frame(47,-35),HT=8.6,surf=(psi,t)=>{const k=clamp(t/HT,0,1),q=4.3*Math.sqrt(Math.max(0,1-k**2.6))*(1+.1*Math.sin(Math.PI*k)),c=Math.cos(psi*RAD)*q,s=Math.sin(psi*RAD)*q;return[0,1,2].map(i=>HX.r[i]*c+HX.u[i]*s+HX.d[i]*(t-3))};
+const inside=(p,k)=>p.map((v,i)=>v*(1-k)+HX.d[i]*0*k);
+const spl=(a,n=14)=>{const o=[];for(let i=0;i<a.length-1;i++){const p=[a[i-1]||a[i],a[i],a[i+1],a[i+2]||a[i+1]];for(let j=0;j<n;j++){const t=j/n;o.push([0,1,2].map(k=>.5*(2*p[1][k]+(p[2][k]-p[0][k])*t+(2*p[0][k]-5*p[1][k]+4*p[2][k]-p[3][k])*t*t+(3*p[1][k]-p[0][k]-3*p[2][k]+p[3][k])*t*t*t)))}}o.push(a[a.length-1]);return o};
+const onS=a=>spl(a.map(([p,t])=>surf(p,t))),root=[0,1,2].map(i=>HX.u[i]*2.6+HX.r[i]*-.3+HX.d[i]*-3.4),ostL=root.map((v,i)=>v+HX.r[i]*.7+HX.u[i]*.35),ostR=root.map((v,i)=>v-HX.r[i]*.7+HX.d[i]*.7+HX.u[i]*.3);
+const M3=[{n:'LM',s:'L',w:5,c:DYE,p:spl([ostL,ostL.map((v,i)=>(v+surf(66,.1)[i])/2+HX.u[i]*.1),surf(66,.1)])},
+ {n:'proximal LAD',s:'L',w:4.6,c:LADc,p:onS([[66,.1],[74,1],[80,2.1]])},{n:'mid LAD',s:'L',w:4,c:LADc,p:onS([[80,2.1],[86,3.6],[88,5.2]]),lab:'LAD'},{n:'apical LAD',s:'L',w:3,c:LADc,p:onS([[88,5.2],[90,6.8],[92,8],[90,8.55]])},
+ {n:'D1',s:'L',w:2.8,c:LADc,p:onS([[79,1.9],[62,3],[48,4.3],[40,5.8]]),lab:'D1'},{n:'D2',s:'L',w:2.4,c:LADc,p:onS([[86,3.7],[72,5],[60,6.3],[52,7.3]]),lab:'D2'},
+ ...[2.4,3.2,4.1].map(t=>({n:'septals',s:'L',w:1.4,c:LADc,p:spl([surf(84,t),surf(84,t+.3).map((v,i)=>v-HX.u[i]*1.3),surf(84,t+.6).map((v,i)=>v-HX.u[i]*2.7)])})),
+ {n:'proximal LCx',s:'L',w:4.2,c:CXc,p:onS([[66,.1],[46,0],[28,0]]),lab:'LCx'},{n:'distal LCx',s:'L',w:3,c:CXc,p:onS([[28,0],[6,0],[-20,0],[-46,.1]])},
+ {n:'OM1',s:'L',w:3.2,c:CXc,p:onS([[28,0],[24,1.6],[22,3.4],[24,5.4]]),lab:'OM1'},{n:'OM2',s:'L',w:2.8,c:CXc,p:onS([[0,0],[-4,1.6],[-6,3.3],[-2,5]]),lab:'OM2'},
+ {n:'proximal RCA',s:'R',w:4.6,c:RCAc,p:spl([ostR,surf(122,.2),surf(142,.1),surf(160,0)]),lab:'RCA'},{n:'mid RCA',s:'R',w:4.4,c:RCAc,p:onS([[160,0],[182,0],[208,0]])},{n:'distal RCA',s:'R',w:4,c:RCAc,p:onS([[208,0],[234,0],[262,0]])},
+ {n:'PDA',s:'R',w:3,c:RCAc,p:onS([[262,0],[266,1.8],[268,3.8],[268,6]]),lab:'PDA'},{n:'posterolateral',s:'R',w:2.8,c:RCAc,p:onS([[262,0],[284,.1],[300,1.2],[308,3.2]]),lab:'PLV'},{n:'RV marginal',s:'R',w:2,c:RCAc,p:onS([[204,0],[206,1.8],[212,3.6],[224,5.2]])}];
+const LEN=p=>{let s=0;for(let i=1;i<p.length;i++)s+=Math.hypot(...p[i].map((v,k)=>v-p[i-1][k]));return s};
+const proj=(az,cr)=>{const f=frame(az,cr);return p=>[dot(p,f.r),-dot(p,f.u)]};
+const shown=(m,az,cr)=>{const q=proj(az,cr);return LEN(m.p.map(p=>[...q(p),0]))/LEN(m.p)};
+function heart(az,cr,side,fitIt,labels=true){const q=proj(az,cr),ms=M3.filter(m=>side==='B'||m.s===side),all=ms.flatMap(m=>m.p.map(q)),mm=k=>[Math.min(...all.map(v=>v[k])),Math.max(...all.map(v=>v[k]))],bx=mm(0),by=mm(1),K=fitIt?Math.min(38,205/(bx[1]-bx[0]),215/(by[1]-by[0])):25,ox=(bx[0]+bx[1])/2,oy=(by[0]+by[1])/2,A=p=>{const v=q(p);return[150+(v[0]-ox)*K,135+(v[1]-oy)*K]};
+ const sp=xs(-14,14,1.5).map(z=>A([0,-7.4,z])),used=[];let s=ln('M'+sp.map(p=>p.map(f1).join(' ')).join('L'),'#e6e3dd',30,'stroke-dasharray="17 4" style="stroke-linecap:butt"');
+ const o=A(root);s+=`<circle cx="${f1(o[0])}" cy="${f1(o[1])}" r="19" fill="none" stroke="${GREY}" stroke-dasharray="3 4"/>`;
+ for(const m of ms)s+=ln('M'+m.p.map(p=>A(p).map(f1).join(' ')).join('L'),m.c,m.w*1.35);
+ if(labels)for(const m of ms.filter(m=>m.lab)){const e=A(m.p[['LAD','RCA','LCx'].includes(m.lab)?m.p.length>>1:m.p.length-1]);let x=e[0]+(e[0]>150?11:-11),y=e[1]+4,n=0;const a=e[0]>150?'start':'end';while(n++<9&&used.some(u=>Math.abs(u[1]-y)<12&&Math.abs(u[0]-x)<30))y+=12;used.push([x,y]);s+=`<text x="${f1(x)}" y="${f1(y)}" text-anchor="${a}" font-size="12" font-weight="600" fill="${m.c}" stroke="#fff" stroke-width="3.5" paint-order="stroke">${m.lab}</text>`}
+ return s}
+const VG=[['RAO caudal',-20,-25,'L','Circumflex, marginals, proximal LAD'],['AP caudal',0,-30,'L','Left main and its split'],['LAO caudal, spider',45,-30,'L','Left main bifurcation, ostial LAD and LCx'],['RAO cranial',-30,30,'L','Mid and distal LAD'],['AP cranial',0,38,'L','LAD, diagonals against septals'],['LAO cranial',45,28,'L','Mid LAD, diagonal origins'],['RCA, LAO',45,0,'R','Proximal and mid RCA: a letter C'],['RCA, RAO',-30,0,'R','Mid RCA, PDA along its length'],['RCA, LAO cranial',30,28,'R','The crux: PDA and posterolateral split']];
+D.views=()=>VG.map(([n,a,c,s,t])=>P(heart(a,c,s,true),n,t+'.','0 0 300 270')).join('');
+D.arm=()=>`<div class="arm"><svg id="armv" viewBox="0 0 300 270" role="img" aria-label="Coronary arteries at the chosen angle"></svg><div class="armc"><div class="row" id="armp">${VG.map((v,i)=>`<button class="b" data-v="${i}">${v[0]}</button>`).join('')}</div><label class="f">RAO to LAO<input type="range" id="arma" min="-90" max="90" value="45"></label><label class="f">Caudal to cranial<input type="range" id="armb" min="-45" max="45" value="-30"></label><label class="f">Arteries<select id="arms"><option value="L">Left</option><option value="R">Right</option><option value="B">Both</option></select></label><div class="insets"><svg id="ax" viewBox="0 0 140 110" role="img" aria-label="Detector position, seen from the feet"></svg><svg id="sg" viewBox="0 0 140 110" role="img" aria-label="Detector position, seen from the side"></svg></div><p id="armt" role="status"></p></div></div>`;
+function armDraw(){const a=+$('arma').value,c=+$('armb').value,s=$('arms').value;$('armv').innerHTML=heart(a,c,s);
+ const det=(ang,cx0,cy0,dir)=>{const t=ang*RAD,dx=Math.sin(t)*dir,dy=-Math.cos(t),X=cx0+dx*42,Y=cy0+dy*42;return ln(`M${f1(cx0-dx*46)} ${f1(cy0-dy*46)}L${f1(X)} ${f1(Y)}`,CLOT,1.5,'stroke-dasharray="4 4"')+ln(`M${f1(X-dy*15)} ${f1(Y+dx*15)}L${f1(X+dy*15)} ${f1(Y-dx*15)}`,DYE,7)+`<circle cx="${f1(cx0-dx*46)}" cy="${f1(cy0-dy*46)}" r="4" fill="${CLOT}"/>`};
+ $('ax').innerHTML=`<ellipse cx="70" cy="56" rx="38" ry="24" fill="#f6f1ec" stroke="#d9cfc4"/><circle cx="70" cy="74" r="6" fill="#d8d4cc"/><ellipse cx="77" cy="50" rx="12" ry="9" fill="${RCAc}" opacity=".55"/>`+det(a,70,56,1)+tx(8,60,'R')+tx(132,60,'L')+tx(70,108,'From the feet');
+ $('sg').innerHTML=`<rect x="6" y="46" width="128" height="24" rx="10" fill="#f6f1ec" stroke="#d9cfc4"/><circle cx="17" cy="58" r="11" fill="#f6f1ec" stroke="#d9cfc4"/><ellipse cx="70" cy="54" rx="11" ry="7" fill="${RCAc}" opacity=".55"/>`+det(c,70,57,-1)+tx(14,36,'Head','#4a515c','start')+tx(126,36,'Feet','#4a515c','end')+tx(70,108,'From the side');
+ const v={};M3.filter(m=>(s==='B'||m.s===s)&&!/sept|marg/.test(m.n)).forEach(m=>v[m.n]=shown(m,a,c));const so=Object.entries(v).sort((x,y)=>y[1]-x[1]),bad=so.filter(x=>x[1]<.6).map(x=>x[0]).reverse();
+ $('armt').textContent=`${Math.abs(a)<1?'AP':(a>0?'LAO ':'RAO ')+Math.abs(a)+'°'}${Math.abs(c)<1?'':(c>0?', cranial ':', caudal ')+Math.abs(c)+'°'}. Laid out best: ${so.slice(0,3).map(x=>x[0]).join(', ')}. ${bad.length?'Foreshortened: '+bad.join(', ')+'.':'Nothing badly foreshortened.'}`}
+document.querySelectorAll('[data-d]').forEach(e=>{e.innerHTML=D[e.dataset.d]()});
+['arma','armb','arms'].forEach(i=>$(i).addEventListener('input',armDraw));$('armp').onclick=e=>{const v=VG[e.target.dataset.v];if(!v)return;$('arma').value=v[1];$('armb').value=v[2];$('arms').value=v[3];armDraw()};armDraw();
+$('map').innerHTML=$('tree').outerHTML.replace('id="tree"','');
+$('map').addEventListener('click',e=>{const g=e.target.closest('[data-seg]');if(g)addLesion(g.dataset.seg)});
+function addLesion(seg){let l=lesions.find(x=>x.seg===seg);if(!l){l={id:uid++,seg,sten:70,timi:3,ren:null,f:[],src:'me',status:'ok',seen:[]};lesions.push(l)}l.open=true;board();document.querySelector(`[data-l="${l.id}"]`)?.scrollIntoView({block:'nearest'})}
+const ST=[30,50,60,70,80,90,95,99,100];
+function board(){const R=ranked(),v=verdictOf(R);$('verdict').className=v[2]?'':'none';$('verdict').innerHTML=`<h3>${esc(v[0])}</h3><p>${esc(v[1])}</p>`;
+  $('map').querySelectorAll('[data-seg]').forEach(g=>{const x=R.find(y=>y.l.seg===g.dataset.seg&&y.a.k>=0),p=g.querySelector('.pin');p.classList.remove('hot','mid','low');if(x)p.classList.add(x.a.k===4?'hot':x.a.k>=2?'mid':'low')});
+  $('list').innerHTML=R.map(({l,a})=>`<article class="les ${a.k===4?'top':''} ${a.k<0?'out':''}" data-l="${l.id}"><header><h3>${esc(segName[l.seg])}</h3><span class="tagv ${a.k>=3?'a':a.k<2?'c':''}">${a.t}</span></header>
+   <ul class="ev">${a.ev.map(([k,t])=>`<li class="${k}"><b>${k==='for'?'For':k==='against'?'Against':'Note'}</b><span>${esc(t)}</span></li>`).join('')}</ul>${l.note?`<p class="note">${esc(l.note)}</p>`:''}
+   <div class="row">${l.status==='new'?`<button class="b" data-a="ok">Confirm</button><button class="b" data-a="no">Reject</button>`:l.status==='no'?`<button class="b" data-a="ok">Restore</button>`:''}${(l.seen||[]).some(s=>runs.some(r=>r.id===s.run))?`<button class="b" data-a="go">Show on film</button>`:''}${sample&&maxImg&&(l.seen||[]).some(s=>s.box&&runs.some(r=>r.id===s.run&&!r.demo))?`<button class="b" data-a="zoom">Zoom and re-read</button>`:''}</div><div class="reply">${esc(l.second||'')}</div>
+   <details ${l.open?'open':''}><summary>Edit findings</summary><div class="block"><div class="row"><label class="f">Segment<select data-e="seg" id="l${l.id}s">${opts(SEG.map(([k,n])=>[k,segLabel(k)]),l.seg)}</select></label><label class="f">Stenosis<select data-e="sten" id="l${l.id}n">${opts([...new Set([...ST,l.sten??70])].sort((x,y)=>x-y).map(n=>[String(n),n+'%']),String(l.sten??70))}</select></label></div>
+   <div class="row"><label class="f">Flow beyond it<select data-e="timi" id="l${l.id}t">${opts([['','Not judged'],['0','TIMI 0'],['1','TIMI 1'],['2','TIMI 2'],['3','TIMI 3']],l.timi==null?'':String(l.timi))}</select></label><label class="f">Collaterals<select data-e="ren" id="l${l.id}r">${opts([['','Not judged'],['0','Rentrop 0'],['1','Rentrop 1'],['2','Rentrop 2'],['3','Rentrop 3']],l.ren==null?'':String(l.ren))}</select></label></div>
+   <div class="chips">${FEAT.map(([k,n])=>`<button class="b" data-f="${k}" aria-pressed="${l.f.includes(k)}">${n}</button>`).join('')}</div><div class="row"><button class="b" data-a="del">Remove lesion</button></div></div></details></article>`).join('')||'<p class="note">Nothing listed yet.</p>';
+  panels();report();$('challenge').disabled=!sample||!lesions.length;show()}
+$('list').addEventListener('toggle',e=>{const a=e.target.closest('[data-l]'),l=a&&lesions.find(x=>x.id==a.dataset.l);if(l)l.open=e.target.open},true);
+$('list').addEventListener('change',e=>{const l=lesions.find(x=>x.id==e.target.closest('[data-l]')?.dataset.l),k=e.target.dataset.e;if(!l||!k)return;const id=e.target.id;if(k==='seg')l.seg=e.target.value;else l[k]=e.target.value===''?null:+e.target.value;if(k==='sten'){delete l.qca;l.src='me'}if(l.status==='new')l.status='ok';board();$(id)?.focus()});
+$('list').addEventListener('click',e=>{const b=e.target.closest('button'),l=b&&lesions.find(x=>x.id==b.closest('[data-l]').dataset.l);if(!l)return;const{a,f}=b.dataset;
+  if(f){l.f=l.f.includes(f)?l.f.filter(x=>x!==f):[...l.f,f];if(l.status==='new')l.status='ok';board();document.querySelector(`[data-l="${l.id}"] [data-f="${f}"]`)?.focus()}
+  if(a==='ok'||a==='no'){l.status=a;board()}if(a==='del'){lesions=lesions.filter(x=>x!==l);board()}
+  if(a==='go'){const s=l.seen.find(s=>runs.some(r=>r.id===s.run));choose(runs.find(r=>r.id===s.run),s.frame);cv.scrollIntoView({block:'center'})}if(a==='zoom')secondLook(l)});
+['c-pres','c-dom','c-ecg','c-wma'].forEach(i=>$(i).onchange=board);
+$('addSeg').innerHTML=opts([['','Add a lesion by name'],...SEG.map(([k])=>[k,segLabel(k)])]);$('addSeg').onchange=e=>{const v=e.target.value;e.target.value='';if(v)addLesion(v)};
+
+// ---------- report ----------
+const label=(t,k)=>(t.find(x=>x[0]===k)||[])[1];
+function report(){const R=ranked(),c=ctx(),ok=R.filter(x=>x.l.status==='ok'),nw=R.filter(x=>x.l.status==='new'),v=ok.length?verdictOf(ok):['not assessed','No finding has been confirmed yet.'],L=[];
+  if(demo)L.push('EXAMPLE CASE, NOT A PATIENT','');
+  L.push(`Presentation: ${label(PRES,c.pres)}`,`ECG: ${label(ECG,c.ecg)}`,`Wall motion: ${label(WMA,c.wma)}`,`Dominance: ${{R:'right',L:'left',C:'co-dominant'}[c.dom]||'not recorded'}`);
+  const rs=runs.filter(r=>!r.demo);if(rs.length)L.push('Runs reviewed: '+rs.map((r,i)=>r.angle||(r.view!==VIEWS[0]?r.view:'run '+(i+1)+', projection not set')).join('; '));
+  L.push('','Lesions');if(!ok.length)L.push('None confirmed.');
+  const order=ALL;[...ok].sort((x,y)=>order.indexOf(x.l.seg)-order.indexOf(y.l.seg)).forEach(({l})=>L.push(`- ${segLabel(l.seg)}: ${l.sten}%${l.qca?` measured${l.qca.mld?`, minimum ${l.qca.mld.toFixed(1)} mm, reference ${l.qca.ref.toFixed(1)} mm`:''}`:l.src==='ai'?' (Claude\'s estimate, accepted by reader)':' by eye'}${l.timi!=null?`, TIMI ${l.timi}`:''}${l.ren!=null?`, Rentrop ${l.ren}`:''}${l.f.length?', '+l.f.map(k=>fName[k].toLowerCase()).join(', '):''}`));
+  runs.forEach(r=>{const f=flowOf(r);if(f)L.push(`- TIMI frame count${r.view!==VIEWS[0]?` (${r.view})`:''}: ${Math.round(f.n)} at 30 fps${f.lad?`; ${Math.round(f.n/1.7)} if LAD`:''}`)});
+  L.push('',`Culprit: ${v[0]}. ${v[1]}`);if(ok[0]&&ok[0].a.k>=2)ok[0].a.ev.forEach(([k,t])=>L.push(`  ${k==='for'?'For':k==='against'?'Against':'Note'}: ${t}`));
+  if(nw.length)L.push('',`Not included: ${nw.length} finding${nw.length>1?'s':''} from Claude awaiting your confirmation (${nw.map(x=>segName[x.l.seg]).join(', ')}).`);
+  $('rep').textContent=L.join('\n')}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('rep').textContent);$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('rep'));$('copy').textContent='Selected, now copy'}setTimeout(()=>$('copy').textContent='Copy report',1600)};
+function clearAll(){stopPlay();runs.forEach(r=>r.close?.());runs=[];cur=null;lesions=[];demo=false;hi=null;['c-pres','c-dom','c-ecg','c-wma'].forEach(i=>$(i).value='');unc();$('chal').textContent='';msg('');msg('','ai-msg');drawRuns();drawCurve();board()}
+$('clear').onclick=clearAll;
+
+// ---------- Claude ----------
+const WHY={not_granted:'This page needs your permission to use Claude.',sampling_disabled:'Claude is not available on this account.',rate_limited:'Claude is busy or you have reached a usage limit. Try again later.',images_unavailable:'This view cannot send pictures to Claude.',image_rejected:'One of the frames could not be used.',refused:'Claude declined to read these frames.',invalid_json:'The reply came back garbled. Try again.',session_expired:'Sign in to Claude again.'},why=e=>e.code==='cancelled'?'Stopped.':WHY[e.code]||'The connection dropped. Try again.';
+function aiState(){const rs=sendable(),n=rs.reduce((s,r)=>s+pick(r).length,0);$('read').disabled=!!ctl||!sample||!maxImg||!n||!$('anon').checked;$('read').textContent=n?`Read ${rs.length} run${rs.length>1?'s':''}, ${n} frame${n>1?'s':''}`:'Read runs';if(!n&&!ctl&&!$('ai-msg').textContent.startsWith('Read'))msg(demo?'The example is computer-drawn. Add your own runs to have them read.':'','ai-msg');else if($('ai-msg').textContent.startsWith('The example'))msg('','ai-msg')}
+$('anon').onchange=aiState;$('stop').onclick=()=>ctl?.abort();
+async function jpeg(r,i,crop){const f=await r.full(i),c=mk(f.w,f.h),x=c.getContext('2d');x.putImageData(img(f.g,f.w,f.h),0,0);x.fillStyle='#000';for(const m of r.masks)x.fillRect(m[0]*f.w,m[1]*f.h,m[2]*f.w,m[3]*f.h);
+  let o=c;if(crop){const s=768;o=mk(s,s);o.getContext('2d').imageSmoothingQuality='high';o.getContext('2d').drawImage(c,crop[0]*f.w,crop[1]*f.h,crop[2]*f.w,crop[3]*f.h,0,0,s,s)}else{const[w,h]=fit(f.w,f.h,1090);o=mk(w,h);o.getContext('2d').drawImage(c,0,0,w,h)}
+  return new Promise((res,rej)=>o.toBlob(b=>b?res(b):rej(Error('frame')),'image/jpeg',.93))}
+const segList=SEG.map(([k,n])=>k+' '+n).join(', '),featList=FEAT.map(([k,n])=>k+' = '+n).join('; ');
+const readPrompt=(r,ks)=>`You are giving a second look at one coronary angiogram run for a cardiothoracic surgical registrar who will check every finding against the full cine. The ${ks.length} images are frames from ONE run in time order: ${ks.map(([i,t],n)=>`image ${n+1} at ${(i*r.dt/r.rate).toFixed(2)} s (${kName[t].toLowerCase()})`).join('; ')}.
+Projection: ${r.angle||(r.view!==VIEWS[0]?r.view:'not recorded; infer it if you can')}. Artery injected: ${r.vessel!==VES[0]?r.vessel:'not recorded; infer it'}.
+You are deliberately not told the ECG or history. Do not guess a culprit.
+
+Work in this order: (1) decide projection, artery, and whether the frames are diagnostic; (2) trace each visible vessel from ostium to tip; (3) compare the same point across frames, because a real lesion persists while overlap, streaming and motion change; (4) check that each branch you expect is present, since a flush occlusion shows only as a missing branch; (5) look at the washout frame for hang-up, and for late filling by collaterals.
+Report only what you can see. An empty lesions list is a good answer. Prefer "low" confidence to a guess. Do not call a crossing vessel, a foreshortened bend, a catheter tip or a black box (a privacy mask) a lesion.
+Segments (SYNTAX): ${segList}.
+Feature codes: ${featList}.
+Reply with ONLY JSON:
+{"diagnostic":true,"projection":"one of: ${VIEWS.slice(1).join(' | ')}, or null","artery":"one of: ${VES.slice(1).join(' | ')}, or null","dominance":"R, L, C or null","lesions":[{"segment":"7","stenosis":80,"features":["thr"],"timi":2,"rentrop":null,"image":2,"box":[0.41,0.33,0.08,0.07],"confidence":"high, moderate or low","why":"one short sentence on what is visible","mimic":"the likeliest false-positive explanation"}],"missing":"any branch that should be seen and is not, or null","limits":"one sentence on what this run cannot show"}
+box is [left, top, width, height] as fractions of that image, tight around the lesion. timi and rentrop are null when these frames cannot show them.`;
+const int=(v,a,b)=>{const n=Math.round(Number(v));return v!==null&&v!==''&&isFinite(n)&&n>=a&&n<=b?n:null};
+function merge(r,ks,o){let n=0;
+  if(o.projection&&VIEWS.includes(o.projection)&&r.view===VIEWS[0])r.view=o.projection;if(o.artery&&VES.includes(o.artery)&&r.vessel===VES[0])r.vessel=o.artery;if(/^[RLC]$/.test(o.dominance||'')&&!$('c-dom').value)$('c-dom').value=o.dominance;
+  for(const x of Array.isArray(o.lesions)?o.lesions:[]){const seg=String(x.segment);if(!segName[seg])continue;const im=int(x.image,1,ks.length)||1,bx=Array.isArray(x.box)&&x.box.length===4&&x.box.every(v=>isFinite(v)&&v>=0&&v<=1)?x.box.map(Number):null,f=(Array.isArray(x.features)?x.features:[]).filter(k=>fName[k]),sten=int(x.stenosis,0,100),k=runs.indexOf(r)+1;
+    const note=`Claude, run ${k}: ${String(x.why||'').slice(0,240)} Confidence ${['high','moderate','low'].includes(x.confidence)?x.confidence:'not given'}.${x.mimic?' Could be: '+String(x.mimic).slice(0,140)+'.':''}`,seen={run:r.id,frame:ks[im-1][0],box:bx};let l=lesions.find(y=>y.seg===seg);n++;
+    if(l){l.seen.push(seen);l.note=(l.note?l.note+' ':'')+note;if(l.status==='new'){l.f=[...new Set([...l.f,...f])];if(sten!=null)l.sten=Math.max(l.sten||0,sten);const t=int(x.timi,0,3);if(t!=null)l.timi=l.timi==null?t:Math.min(l.timi,t);const q=int(x.rentrop,0,3);if(q!=null)l.ren=Math.max(l.ren??0,q)}}
+    else lesions.push({id:uid++,seg,sten:sten??50,timi:int(x.timi,0,3),ren:int(x.rentrop,0,3),f,src:'ai',status:'new',seen:[seen],note})}
+  return n}
+$('read').onclick=async()=>{const rs=sendable();ctl=new AbortController();const sig=ctl.signal;$('stop').hidden=false;aiState();const out=[];
+  // a fresh read replaces Claude's unconfirmed findings and keeps yours
+  lesions=lesions.filter(l=>l.status!=='new');lesions.forEach(l=>{l.seen=l.seen.filter(s=>!s.box);if(l.src==='ai')l.note=''});
+  try{for(const r of rs){const ks=pick(r),k=runs.indexOf(r)+1;msg(`Reading run ${k} of ${runs.length}. This can take a minute or two.`,'ai-msg');const im=[];for(const[i]of ks)im.push(await jpeg(r,i));
+      const o=await sample.json(readPrompt(r,ks),{images:im,modelTier:'complex',effort:'high',cache:false,signal:sig});
+      if(!o||typeof o!=='object')throw{code:'invalid_json'};const n=merge(r,ks,o);out.push(`Run ${k}: ${o.diagnostic===false?'not diagnostic':n?n+' finding'+(n>1?'s':''):'no lesion seen'}.${o.missing?' Missing branch? '+String(o.missing).slice(0,160):''}${o.limits?' '+String(o.limits).slice(0,200):''}`);drawRuns();board()}
+    msg('Read complete. Confirm or reject each finding against the film.\n'+out.join('\n'),'ai-msg')}
+  catch(e){msg(why(e)+(out.length?'\n'+out.join('\n'):''),'ai-msg')}
+  finally{ctl=null;$('stop').hidden=true;aiState();if(cur){$('view').value=cur.view;$('vessel').value=cur.vessel}board()}};
+$('ai-msg').style.whiteSpace='pre-line';
+async function secondLook(l){if(!$('anon').checked){msg('Tick the box above the Read button first: this sends close-ups to Claude.','ai-msg');$('anon').focus();return}
+  const s=l.seen.find(s=>s.box&&runs.some(r=>r.id===s.run)),r=runs.find(x=>x.id===s.run),b=s.box,ar=r.w/r.h,h=clamp(Math.max(b[2]*ar,b[3])*3.2,.22,1),w=Math.min(1,h/ar),c=[clamp(b[0]+b[2]/2-w/2,0,1-w),clamp(b[1]+b[3]/2-h/2,0,1-h),w,h],d=Math.max(1,Math.round(.12*r.rate/r.dt)),is=[...new Set([s.frame-d,s.frame,s.frame+d].map(i=>clamp(i,0,r.n-1)))].slice(0,maxImg);
+  l.second='Looking closely...';board();
+  try{const im=[];for(const i of is)im.push(await jpeg(r,i,c));const{text}=await sample(`These ${is.length} images are close-ups of the same spot on a coronary angiogram, a fraction of a second apart. A first read suggested a lesion in the ${segName[l.seg]}. Your job is to try to disprove it. Consider overlap, foreshortening, streaming, spasm, a branch origin, motion blur and a systolic bridge. Then say in at most 90 plain words, no markdown: whether a true narrowing is supported, doubtful or cannot be told; the approximate diameter stenosis; whether you can see a filling defect, ulceration, irregular edge or haziness; and the one extra projection that would settle it. If the close-up is too soft to judge, say so.`,{images:im,modelTier:'complex',effort:'high',cache:false});l.second=text}
+  catch(e){l.second=why(e)}board()}
+$('challenge').onclick=async()=>{const R=ranked().filter(x=>x.a.k>=0),c=ctx();$('chal').textContent='Thinking...';$('challenge').disabled=true;
+  try{await sample(`A cardiothoracic surgical registrar has ranked candidate culprit lesions on a coronary angiogram. Argue the strongest honest case AGAINST the ranking.
+Presentation: ${label(PRES,c.pres)}. ECG: ${label(ECG,c.ecg)}. New wall motion: ${label(WMA,c.wma)}. Dominance: ${c.dom||'unknown'}.
+Ranking, first is the leading one:
+${R.map((x,i)=>`${i+1}. ${segLabel(x.l.seg)}, ${x.l.sten}%, TIMI ${x.l.timi??'not judged'}, Rentrop ${x.l.ren??'not judged'}, features: ${x.l.f.map(k=>fName[k]).join(', ')||'none'}. Status: ${x.a.t}. ${x.l.status==='new'?'AI finding, unconfirmed.':''}`).join('\n')}
+You cannot see the images, so reason only from this. In at most 130 plain words, no markdown: the best alternative explanation; which recorded finding, if wrong, would overturn the ranking; and the single next step that would best settle it. If the ranking is sound, say so rather than inventing doubt.`,{modelTier:'complex',onText:({text})=>{$('chal').textContent=text}})}
+  catch(e){$('chal').textContent=e.text||why(e)}finally{$('challenge').disabled=false}};
+(async()=>{let s=null;try{s=await window.claude?.use?.('sample')}catch(e){}if(s){sample=s;const lim=await s.limits().catch(()=>null);maxImg=lim?.images?.maxCount||0}if(!sample||!maxImg)msg('Claude can\'t read pictures in this view. The viewer, measurements and culprit ranking still work.','ai-msg');drawKeys();board()})();
+
+// ---------- worked example: a drawn run, so the page opens in use ----------
+function makeDemo(){const S=512,N=54,dt=1/15;
+  const path=(p,n=90)=>{const o=[];for(let s=0;s+3<p.length;s+=3)for(let i=0;i<n;i++){const t=i/n,u=1-t;o.push([0,1].map(k=>u*u*u*p[s][k]+3*u*u*t*p[s+1][k]+3*u*t*t*p[s+2][k]+t*t*t*p[s+3][k]))}return o};
+  const V=[{p:path([[168,92],[186,96],[196,104],[212,116]]),w:[17,16],d:0},
+   {p:path([[212,116],[262,120],[292,168],[306,214],[320,262],[352,330],[402,402]]),w:[14,6],d:.12,lad:1},
+   {p:path([[212,116],[206,172],[176,214],[150,282],[138,316],[140,350],[150,384]]),w:[12,5],d:.12},
+   {p:path([[272,148],[330,158],[376,192],[420,250]]),w:[8,3.5],d:.3},{p:path([[338,288],[384,292],[420,316],[452,350]]),w:[6,3],d:.95},
+   {p:path([[186,206],[214,256],[222,312],[250,372]]),w:[8,3.5],d:.4},{p:path([[298,190],[276,226],[270,262],[262,300]]),w:[4,2],d:.35},{p:path([[322,258],[300,292],[298,322],[290,352]]),w:[4,2],d:.95}];
+  const move=k=>{const a=Math.sin(k*dt*2*Math.PI*1.15);return{s:1+.02*a,x:4*a,y:-5*a}},pt=(k,p)=>{const m=move(k);return[(p[0]-256)*m.s+256+m.x,(p[1]-256)*m.s+256+m.y]};
+  let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,noise=new Int8Array(S*S*2).map(()=>(rnd()+rnd()-1)*13);
+  const LX=.5,bg=mk(S,S),b=bg.getContext('2d');let g=b.createRadialGradient(270,240,40,256,256,380);g.addColorStop(0,'#b9b9b9');g.addColorStop(.6,'#989898');g.addColorStop(1,'#5a5a5a');b.fillStyle=g;b.fillRect(0,0,S,S);
+  b.fillStyle='rgba(60,60,60,.35)';for(let i=0;i<9;i++)b.fillRect(24,i*62-10,62,44);b.strokeStyle='rgba(70,70,70,.25)';b.lineWidth=16;for(let i=0;i<6;i++){b.beginPath();b.moveTo(80,40+i*90);b.quadraticCurveTo(300,-10+i*90,530,110+i*90);b.stroke()}b.fillStyle='rgba(50,50,50,.5)';b.beginPath();b.ellipse(330,560,300,120,0,0,7);b.fill();{let q=toGrey(bg,S,S);for(let i=0;i<3;i++)q=blur(q,S,S,6);b.putImageData(img(Uint8ClampedArray.from(q),S,S),0,0)}
+  const frames=[];for(let k=0;k<N;k++){const c=mk(S,S),x=c.getContext('2d');x.drawImage(bg,0,0);const v=mk(S,S),y=v.getContext('2d');y.strokeStyle='#2c2c2c';y.lineWidth=9;y.beginPath();y.moveTo(120,-5);y.quadraticCurveTo(140,60,pt(k,[168,92])[0],pt(k,[168,92])[1]);y.stroke();x.globalAlpha=.55;x.drawImage(v,0,0);y.clearRect(0,0,S,S);
+    const t=k*dt;for(const q of V){const n=q.p.length;for(let i=0;i<n;i++){const f=i/n;let arr=.45+q.d+f*(q.lad?.55:.6);if(q.lad&&f>LX)arr+=.55+(f-LX)*1.1;const on=clamp((t-arr)/.16,0,1),out=clamp((t-arr-1.55)/.7,0,1),a=on*(1-out*.92);if(a<.03)continue;let w=q.w[0]+(q.w[1]-q.w[0])*f;if(q.lad){const z=(f-LX)/.035;w*=1-.76*Math.exp(-z*z)}const P=pt(k,q.p[i]);y.fillStyle=`rgba(22,22,22,${a})`;y.beginPath();y.arc(P[0],P[1],w/2,0,7);y.fill()}}
+    x.globalAlpha=.82;x.drawImage(v,0,0);const G=toGrey(c,S,S),o=(k*7919)%(S*S);for(let i=0;i<G.length;i++)G[i]+=noise[i+o];frames.push(G)}
+  const r=newRun({name:'Example',demo:true,w:S,h:S,n:N,dt,frames,full:async i=>({g:frames[i],w:S,h:S}),view:'RAO cranial',vessel:'Left coronary'});r.pt=(k,p)=>pt(k,p).map(v=>v/S);r.lad=V[1].p;r.LX=LX;return r}
+async function startDemo(){const r=makeDemo();analyse(r);runs=[r];const L=r.lad,n=L.length,k=[...r.keys].filter(x=>x[1]==='full').map(x=>x[0]).sort((a,b)=>b-a)[0]??r.best;r.best=k;
+  const across=(f,len)=>{const i=Math.round(f*n),a=r.pt(k,L[i-3]),b=r.pt(k,L[i+3]),c=r.pt(k,L[i]),d=Math.hypot(b[0]-a[0],b[1]-a[1]),u=[-(b[1]-a[1])/d,(b[0]-a[0])/d];return[[c[0]-u[0]*len,c[1]-u[1]*len],[c[0]+u[0]*len,c[1]+u[1]*len]]};
+  await measure(r,'ref',k,...across(.38,.034));await measure(r,'les',k,...across(r.LX,.03));
+  const c=r.pt(k,L[Math.round(r.LX*n)]),o=qcaOf(r);
+  lesions=[{id:uid++,seg:'7',sten:Math.round(o.ds||75),qca:o.ds?{ds:o.ds}:undefined,timi:2,ren:null,f:['thr','irr'],src:'me',status:'ok',seen:[{run:r.id,frame:k,box:[c[0]-.04,c[1]-.04,.08,.08]}]},{id:uid++,seg:'2',sten:100,timi:0,ren:3,f:['taper','bridgecol'],src:'me',status:'ok',seen:[]},{id:uid++,seg:'12a',sten:80,timi:3,ren:null,f:['calc'],src:'me',status:'ok',seen:[]}];
+  $('c-pres').value='stemi';$('c-ecg').value='ant';$('c-wma').value='ant';$('c-dom').value='R';choose(r,k);board()}
+
+// ---------- pages, saved state, start ----------
+function route(){const h=location.hash.slice(1),sec=h&&$('method').querySelector('section[id="'+CSS.escape(h)+'"]'),m=h==='method'||!!sec;$('workbench').hidden=m;$('method').hidden=!m;document.querySelectorAll('.tabs a').forEach(a=>a.toggleAttribute('aria-current',false));document.querySelector(`.tabs a[href="#${m?'method':'workbench'}"]`).setAttribute('aria-current','page');if(!m)show();return sec}
+addEventListener('hashchange',()=>{const t=route();t?t.scrollIntoView():scrollTo(0,0)});addEventListener('resize',()=>show());
+const start=async d=>{route();if(d&&d.lesions&&!d.demo){demo=false;lesions=d.lesions.map(l=>({...l,seen:[]}));uid=Math.max(uid,...lesions.map(l=>l.id+1),1);for(const k in d.ctx)$('c-'+k).value=d.ctx[k];drawRuns();board();msg('The page updated. Your findings are kept; add the runs again to see them.')}else await startDemo()};
+window.claude?.hot?.snapshot?.(()=>({demo,ctx:ctx(),lesions:lesions.map(({seen,...l})=>l)}));
+panels();if(window.claude?.hot?.ready)window.claude.hot.ready(start);else start(window.claude?.hot?.data);
+}
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
+</body></html>
