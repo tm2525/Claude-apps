@@ -68,7 +68,7 @@ main.wide{max-width:76rem}
 .tabs a[aria-current=page]{background:var(--accent-ink);color:var(--bg);border-color:var(--accent-ink)}
 #workbench:not([hidden]){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.6rem;align-items:start}
 @media(max-width:900px){#workbench:not([hidden]){grid-template-columns:minmax(0,1fr)}}
-#method:not([hidden]){display:flex;flex-direction:column;gap:3rem;max-width:46rem}
+:is(#method,#anatomy):not([hidden]){display:flex;flex-direction:column;gap:3rem;max-width:46rem}
 .col{display:flex;flex-direction:column;gap:1.6rem;min-width:0}
 .block:not([hidden]){display:flex;flex-direction:column;gap:.8rem;min-width:0}
 .block h2{font-size:1.6rem}
@@ -138,9 +138,9 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
 .map .seg{font-size:12px;fill:#fff;pointer-events:none}.map .pin{r:13px;fill:#0d6b7a}
 .pin.hot+.seg,.pin.mid+.seg,.pin.low+.seg{fill:#111419}
 @media(max-width:600px){.tabs a,.viewer .b{padding-inline:.75rem}.ev li{grid-template-columns:3.9rem minmax(0,1fr)}}
-@media(max-width:600px){#method .film svg[viewBox^="-24"]{width:640px;max-width:none}}
+@media(max-width:600px){:is(#method,#anatomy) .film svg[viewBox^="-24"]{width:640px;max-width:none}}
 .film{border:1px solid var(--line)}
-#method:not([hidden]){max-width:none}#method section>*{max-width:46rem}#method section>.dg,#method section>.film{max-width:none}
+:is(#method,#anatomy):not([hidden]){max-width:none}:is(#method,#anatomy) section>*{max-width:46rem}:is(#method,#anatomy) section>.dg,:is(#method,#anatomy) section>.film{max-width:none}
 .toc{display:flex;gap:.3rem 1.1rem;flex-wrap:wrap}.toc a{min-height:36px;display:inline-flex;align-items:center}
 .dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:1rem}
 .dg.three{grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr))}
@@ -160,12 +160,16 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
 .arm{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1.2rem;border:1px solid var(--line);border-radius:6px;padding:1rem}
 .arm #armv{max-height:520px}.armc{display:flex;flex-direction:column;gap:.8rem}.armc input[type=range]{padding:0;border:0;accent-color:var(--accent)}.insets{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 @media(max-width:700px){.arm{grid-template-columns:minmax(0,1fr)}}
-.armc label.f{flex:none}.dg figcaption b{display:block}#method section>h3{margin-top:.8rem}
-#method section>.film{max-width:46rem}#tree .pin{r:13px;fill:#0d6b7a}#tree .seg{fill:#fff;font-size:12px}
+.armc label.f{flex:none}.dg figcaption b{display:block}:is(#method,#anatomy) section>h3{margin-top:.8rem}
+:is(#method,#anatomy) section>.film{max-width:46rem}#tree .pin{r:13px;fill:#0d6b7a}#tree .seg{fill:#fff;font-size:12px}
 .dg.three{grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr))}.dg[data-d=sten]{grid-template-columns:repeat(auto-fill,minmax(min(100%,12rem),1fr))}
 @media(max-width:600px){.dg .ecg>div{grid-template-columns:minmax(0,1fr)}.dg .ecg svg.mini{max-height:190px}}
 #cards:not([hidden]),#ecg:not([hidden]){display:flex;flex-direction:column;gap:1rem}
 #plan{display:flex;flex-direction:column;gap:.7rem}#plan .nums div span{color:var(--muted)}#c-ef{max-width:100%}
+#scoring:not([hidden]){display:flex;flex-direction:column;gap:1rem;max-width:46rem}#scoring .nums div span{color:var(--muted)}#marks{display:flex;flex-direction:column;gap:1rem}
+.mets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.4rem}.met{display:flex;flex-direction:column;gap:.35rem}.met .big{font-size:2.6rem}.met small{color:var(--muted);font-size:.86rem}
+.rng{position:relative;height:14px;background:#e8ebef;border-radius:3px}.rng i{position:absolute;top:0;bottom:0;background:#8cc4cd;border-radius:3px}.rng u{position:absolute;top:-3px;bottom:-3px;width:4px;margin-left:-2px;background:var(--accent-ink)}
+.tagv.good{color:var(--ok)}#log-msg:empty,#lock-msg:empty,#where:empty{display:none}
 #ecgroot{--panel:#fff;--panel2:#f3f5f7;--trace:#0a5560;--amber:#8a5a00;--red:#b3261e;--blue:#1f5fa8;--sans:var(--body)}
 #ecg,#cards{max-width:46rem}#ecgroot nav{display:flex;gap:.4rem;flex-wrap:wrap}
 #ecgroot nav button{min-height:44px;padding:.5rem .9rem;border-radius:6px;border:1px solid var(--line);background:#fff;font-weight:500;cursor:pointer}
@@ -283,14 +287,14 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
 #ecgroot .step{display:block}#ecgroot .step:last-child{border-bottom:0}#ecgroot .step h2 span{font:400 1rem/1.3 var(--body)}#ecgroot th{text-transform:none;letter-spacing:0;font-family:var(--body);font-size:.85rem}#ecgroot .body td:first-child{white-space:normal;font-family:var(--body);font-weight:600}#ecgroot input,#ecgroot select,#ecgroot .chip,#ecgroot .meas b{font-family:var(--body)}#ecgroot .step h2 b{font-family:var(--display)}
 #ecgroot .ref{grid-template-columns:minmax(0,1fr)}#ecgroot .ref>*,#ecgroot .body,#ecgroot .tbl{min-width:0;max-width:100%}
 @media(max-width:600px){#ecgroot .link .pair{grid-template-columns:minmax(0,1fr)}}
-#keys,.check,#read,#ai-msg,#challenge{display:none!important}
+#keys,.check,#read,#ai-msg,#challenge,#lockC{display:none!important}
 </style>
 </head><body>
 <main class="wide">
 <header>
   <h1>Angiogram Reading System</h1>
-  <p class="lede">Read the ECG, load the angiogram, and see which lesion the evidence points to.</p>
-  <nav class="tabs" aria-label="Pages"><a href="#workbench" aria-current="page">Angiogram</a><a href="#ecg">ECG</a><a href="#method">Reading method</a><a href="#cards">Flashcards</a></nav>
+  <p class="lede">Learn the anatomy and how to read a film, then upload one.</p>
+  <nav class="tabs" aria-label="Pages"><a href="#anatomy">Anatomy</a><a href="#method">How to read</a><a href="#workbench">Upload</a><a href="#ecg">ECG</a><a href="#cards">Flashcards</a><a href="#scoring">Scoring</a></nav>
 </header>
 <div id="workbench">
 <div class="col">
@@ -350,8 +354,22 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
  </div>
  <div class="block"><h2>Extent and treatment</h2><div id="plan"></div><p class="note">Uses your confirmed lesions. The score is simplified, so use the <a href="https://syntaxscore.org">official calculator</a> before a Heart Team decision. Classes are from <a href="https://academic.oup.com/ejcts/article/66/4/ezae360/7823197">ESC 2024</a>.</p></div>
  <div class="block"><h2>Report</h2><div id="rep"></div><div class="row"><button class="b go" id="copy">Copy report</button><button class="b" id="clear">Clear everything</button></div></div>
+ <div class="block" id="lockBox"><h2>Score this case</h2><p class="note">Know the culprit from the cath report, or will later? Lock the answer first, then compare. It stays hidden until you enter the report.</p><div class="row"><button class="b go" id="lockC" disabled>Lock Claude's answer</button><button class="b" id="lockR" disabled>Lock the ranking of my findings</button></div><p class="note" id="lock-msg" role="status"></p></div>
  <p class="note">For learning and as a second look. It is not a medical device, its culprit ranking hasn't been validated. The operator's review of the full cine decides.</p>
 </div>
+</div>
+<div id="scoring" hidden>
+ <h2>Scoring log</h2>
+ <p>How often the app's answer matches the cath report. Answers are locked before the report goes in, so neither can sway the other.</p>
+ <p class="note" id="where"></p>
+ <div class="row" id="logSrc"><button class="b" data-s="claude">Claude's reads</button><button class="b" data-s="rule">My findings, app's ranking</button></div>
+ <div id="log-msg" role="status"></div>
+ <div id="marks"></div>
+ <div id="cases"></div>
+ <div class="row"><button class="b" id="csv" disabled>Copy as a table</button></div><textarea id="csvOut" class="sel" rows="5" hidden readonly aria-label="Log as text"></textarea>
+ <h3>How it's marked</h3>
+ <ul><li><strong>Right artery:</strong> the app's top culprit is in the same artery as the report's.</li><li><strong>Right segment:</strong> it is the exact SYNTAX segment.</li><li><strong>No culprit named</strong> counts as wrong, unless the report found none either.</li><li><strong>Missed and overcalled:</strong> a lesion in the next-door segment counts as found.</li><li>Only the first complete read of a set of runs can be locked, so re-reading until it looks right doesn't help.</li></ul>
+ <p class="note">Use consecutive cases if you can. Picking clear-cut ones will flatter the result. Checking the app this way for your own learning is one thing; using it to assess a tool for patient care may need approval from your trust.</p>
 </div>
 <div id="ecgroot"><div id="ecg" hidden>
 <nav role="tablist">
@@ -557,7 +575,7 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
 <div id="cards" hidden><h2>Flashcards</h2>
 <!-- ============ DRILL ============ -->
 <section class="tab" id="e-tab-drill">
-<div class="filter" id="e-deck"><button type="button" data-k="all" aria-pressed="true">All</button><button type="button" data-k="angio" aria-pressed="false">Angiogram</button><button type="button" data-k="ecg" aria-pressed="false">ECG</button></div>
+<div class="filter" id="e-deck"><button type="button" data-k="angio" aria-pressed="true">Angiogram</button><button type="button" data-k="ecg" aria-pressed="false">ECG</button></div>
 <div class="stats" id="e-drillStats"></div>
 <div class="card" id="e-card">
   <div class="tag" id="e-cTag"></div>
@@ -573,11 +591,8 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
 <p class="hint">Three-box Leitner: a card you miss returns soon; one you get moves back. Progress stays in this browser only.</p>
 </section>
 </div></div>
-<div id="method" hidden><nav class="toc" aria-label="Sections"><a href="#anatomy">Anatomy</a><a href="#views">Views</a><a href="#passes">Seven passes</a><a href="#stenosis">Stenosis</a><a href="#flow">Flow</a><a href="#medina">Bifurcations</a><a href="#culprit">Culprit</a><a href="#syntax">SYNTAX</a><a href="#summary">Report</a><a href="#grafts">Grafts</a><a href="#postcabg">After CABG, CTO</a><a href="#pitfalls">Pitfalls</a><a href="#updates">New guidance</a></nav>
-
-<section id="anatomy">
-  <span class="eyebrow">Orientation</span>
-  <h2>The tree, with the segment numbers everyone uses</h2>
+<div id="anatomy" hidden><section>
+  <h2>Coronary anatomy</h2>
   <p>Before any lesion is described, name the segment. The SYNTAX / CASS numbering below is what the report, the Heart Team form and the SYNTAX calculator all expect. Know it cold and your descriptions become unambiguous.</p>
   <div class="film">
     <svg id="tree" viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic coronary tree with SYNTAX segment numbers">
@@ -657,7 +672,9 @@ label.f select,label.f input,label.f textarea,.sel{width:100%;min-height:44px;fo
   </div>
   <p><strong>Boundaries (SYNTAX).</strong> RCA: proximal runs from the ostium halfway to the acute margin, mid from there to the acute margin, distal from the margin to the PDA origin. LAD: proximal runs up to and including the first major septal, mid from there to the bend seen in RAO (or halfway to the apex), apical beyond. LCx: proximal runs to the origin of OM1, distal lies beyond the last marginal.</p>
   <p><strong>Dominance</strong> is decided by which artery gives the PDA and the PLV branch: right (~85%), left (~8%), co-dominant (~7%). It changes the weight of an RCA lesion, the SYNTAX multiplier and whether an inferior wall needs a graft at all.</p><div class="dg" data-d="dom"></div><h3>Territories</h3><div class="dg" data-d="bull"></div><h3>Origins a surgeon must not miss</h3><div class="dg" data-d="anom"></div>
-</section>
+</section><p><a class="b" style="text-decoration:none;display:inline-flex;align-items:center" href="#method">Next: how to read a film</a></p></div><div id="method" hidden><nav class="toc" aria-label="Sections"><a href="#views">Views</a><a href="#passes">Seven passes</a><a href="#stenosis">Stenosis</a><a href="#flow">Flow</a><a href="#medina">Bifurcations</a><a href="#culprit">Culprit</a><a href="#syntax">SYNTAX</a><a href="#summary">Report</a><a href="#grafts">Grafts</a><a href="#postcabg">After CABG, CTO</a><a href="#pitfalls">Pitfalls</a><a href="#updates">New guidance</a></nav>
+
+
 
 <section id="views">
   <span class="eyebrow">Views</span>
@@ -946,7 +963,7 @@ Aortogram: mild root calcification, no porcelain aorta.</div>
 </section>
 
 <footer>Grading systems: TIMI (TIMI Study Group 1985), Rentrop (1985), ACC/AHA lesion classification (1988, Ellis 1990 B1/B2 split), Medina (2006), SYNTAX (Sianos 2005; segment definitions from <a href="https://syntaxscore.org/index.php/tutorial/definitions/14-appendix-i-segment-definitions">syntaxscore.org</a>). Culprit definition: <a href="https://academic.oup.com/eurheartj/article-pdf/37/3/267/23493022/ehv320.pdf">ESC 2015 NSTE-ACS guideline</a>, section 5.6. Thresholds for revascularisation strategy follow the 2018 ESC/EACTS and 2021 ACC/AHA guidance, with the later changes listed above. This is a reading aid, not a substitute for the Heart Team.</footer>
-</div>
+<p><a class="b" style="text-decoration:none;display:inline-flex;align-items:center" href="#workbench">Next: upload one</a></p></div>
 </main>
 <script>
 {
@@ -1050,6 +1067,7 @@ const opts=(a,v)=>a.map(x=>Array.isArray(x)?x:[x,x]).map(([k,l])=>`<option value
 $('c-pres').innerHTML=opts(PRES);$('c-ecg').innerHTML=opts(ECG.map(e=>e.slice(0,2)));$('c-wma').innerHTML=opts(WMA.map(e=>e.slice(0,2)));$('view').innerHTML=opts(VIEWS);$('vessel').innerHTML=opts(VES);
 
 // ---------- state ----------
+let firstRead=null,logs=[],store=null,logSrc='',draft=null,sure=null;
 let ecgNote=null,runs=[],cur=null,fi=0,playing=false,tool='',enh=false,inv=false,zoom=1,pan=[.5,.5],hi=null,uid=1,lesions=[],demo=true,sample=null,maxImg=0,ctl=null,drag=null,split=[null,null];
 const msg=(t,id='work-msg')=>{$(id).textContent=t};
 
@@ -1225,7 +1243,7 @@ function assess(l,c){const F=k=>l.f.includes(k),chronic=isChronic(l),ev=[],acute
   else if(acute.length>=2&&!clash){k=4;t='Leading candidate'}else if(acute.length>=2){k=3;t='Acute features, wrong territory'}
   else if((acute.length===1||F('haze')||F('stain'))&&fits){k=3;t='Possible culprit'}else if(l.sten>=70&&known.includes(2)){k=2;t='Possible, on territory alone'}else{k=0;t='Not supported'}
   return{k,t,ev,acute,fit:Math.max(0,...known)}}
-function ranked(){const c=ctx();return lesions.map(l=>({l,a:assess(l,c)})).sort((x,y)=>y.a.k-x.a.k||y.a.acute.length-x.a.acute.length||y.a.fit-x.a.fit||(y.l.sten||0)-(x.l.sten||0))}
+function ranked(ls=lesions,c=ctx()){return ls.map(l=>({l,a:assess(l,c)})).sort((x,y)=>y.a.k-x.a.k||y.a.acute.length-x.a.acute.length||y.a.fit-x.a.fit||(y.l.sten||0)-(x.l.sten||0))}
 function verdictOf(R){const c=ctx(),lead=R.filter(x=>x.a.k===4),ar=[...new Set(lead.map(x=>artery(x.l.seg)))],un=x=>x.l.status==='new'?' Claude found this and you have not confirmed it.':'';
   if(c.pres==='stable')return['No culprit to find','Culprit applies to an acute event. Use the lesion list, physiology and SYNTAX for a stable patient.',0];
   if(!lesions.length)return['No lesions listed','Read your runs, or tap a segment on the map to add one.',0];
@@ -1353,7 +1371,7 @@ function board(){const R=ranked(),v=verdictOf(R);$('verdict').className=v[2]?'':
    <details ${l.open?'open':''}><summary>Edit findings</summary><div class="block"><div class="row"><label class="f">Segment<select data-e="seg" id="l${l.id}s">${opts(SEG.map(([k,n])=>[k,segLabel(k)]),l.seg)}</select></label><label class="f">Stenosis<select data-e="sten" id="l${l.id}n">${opts([...new Set([...ST,l.sten??70])].sort((x,y)=>x-y).map(n=>[String(n),n+'%']),String(l.sten??70))}</select></label></div>
    <div class="row"><label class="f">Flow beyond it<select data-e="timi" id="l${l.id}t">${opts([['','Not judged'],['0','TIMI 0'],['1','TIMI 1'],['2','TIMI 2'],['3','TIMI 3']],l.timi==null?'':String(l.timi))}</select></label><label class="f">Collaterals<select data-e="ren" id="l${l.id}r">${opts([['','Not judged'],['0','Rentrop 0'],['1','Rentrop 1'],['2','Rentrop 2'],['3','Rentrop 3']],l.ren==null?'':String(l.ren))}</select></label></div>
    <div class="chips">${FEAT.map(([k,n])=>`<button class="b" data-f="${k}" aria-pressed="${l.f.includes(k)}">${n}</button>`).join('')}</div><div class="row"><button class="b" data-a="del">Remove lesion</button></div></div></details></article>`).join('')||'<p class="note">Nothing listed yet.</p>';
-  panels();drawPlan();report();$('challenge').disabled=!sample||!lesions.length;show()}
+  panels();drawPlan();report();drawLock();$('challenge').disabled=!sample||!lesions.length;show()}
 $('list').addEventListener('toggle',e=>{const a=e.target.closest('[data-l]'),l=a&&lesions.find(x=>x.id==a.dataset.l);if(l)l.open=e.target.open},true);
 $('list').addEventListener('change',e=>{const l=lesions.find(x=>x.id==e.target.closest('[data-l]')?.dataset.l),k=e.target.dataset.e;if(!l||!k)return;const id=e.target.id;if(k==='seg')l.seg=e.target.value;else l[k]=e.target.value===''?null:+e.target.value;if(k==='sten'){delete l.qca;l.src='me'}if(l.status==='new')l.status='ok';board();$(id)?.focus()});
 $('list').addEventListener('click',e=>{const b=e.target.closest('button'),l=b&&lesions.find(x=>x.id==b.closest('[data-l]').dataset.l);if(!l)return;const{a,f}=b.dataset;
@@ -1377,7 +1395,7 @@ function report(){const R=ranked(),c=ctx(),ok=R.filter(x=>x.l.status==='ok'),nw=
   if(nw.length)L.push('',`Not included: ${nw.length} finding${nw.length>1?'s':''} from Claude awaiting your confirmation (${nw.map(x=>segName[x.l.seg]).join(', ')}).`);
   $('rep').textContent=L.join('\n')}
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('rep').textContent);$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('rep'));$('copy').textContent='Selected, now copy'}setTimeout(()=>$('copy').textContent='Copy report',1600)};
-function clearAll(){stopPlay();runs.forEach(r=>r.close?.());runs=[];cur=null;lesions=[];demo=false;hi=null;ecgNote=null;LINK.reset?.();['c-pres','c-dom','c-ecg','c-wma','c-dm','c-ef'].forEach(i=>$(i).value='');unc();$('chal').textContent='';msg('');msg('','ai-msg');drawRuns();drawCurve();board()}
+function clearAll(){stopPlay();runs.forEach(r=>r.close?.());runs=[];cur=null;lesions=[];demo=false;hi=null;ecgNote=null;firstRead=null;LINK.reset?.();['c-pres','c-dom','c-ecg','c-wma','c-dm','c-ef'].forEach(i=>$(i).value='');unc();$('chal').textContent='';msg('');msg('','ai-msg');drawRuns();drawCurve();board()}
 $('clear').onclick=clearAll;
 
 // ---------- Claude ----------
@@ -1407,13 +1425,13 @@ function merge(r,ks,o){let n=0;
     if(l){l.seen.push(seen);l.note=(l.note?l.note+' ':'')+note;if(l.status==='new'){l.f=[...new Set([...l.f,...f])];if(sten!=null)l.sten=Math.max(l.sten||0,sten);const t=int(x.timi,0,3);if(t!=null)l.timi=l.timi==null?t:Math.min(l.timi,t);const q=int(x.rentrop,0,3);if(q!=null)l.ren=Math.max(l.ren??0,q)}}
     else lesions.push({id:uid++,seg,sten:sten??50,timi:int(x.timi,0,3),ren:int(x.rentrop,0,3),f,src:'ai',status:'new',seen:[seen],note})}
   return n}
-$('read').onclick=async()=>{const rs=sendable();ctl=new AbortController();const sig=ctl.signal;$('stop').hidden=false;aiState();const out=[];
+$('read').onclick=async()=>{const rs=sendable();ctl=new AbortController();const sig=ctl.signal;$('stop').hidden=false;aiState();const out=[],raw=[];
   // a fresh read replaces Claude's unconfirmed findings and keeps yours
   lesions=lesions.filter(l=>l.status!=='new');lesions.forEach(l=>{l.seen=l.seen.filter(s=>!s.box);if(l.src==='ai')l.note=''});
   try{for(const r of rs){const ks=pick(r),k=runs.indexOf(r)+1;msg(`Reading run ${k} of ${runs.length}. This can take a minute or two.`,'ai-msg');const im=[];for(const[i]of ks)im.push(await jpeg(r,i));
       const o=await sample.json(readPrompt(r,ks),{images:im,modelTier:'complex',effort:'high',cache:false,signal:sig});
-      if(!o||typeof o!=='object')throw{code:'invalid_json'};const n=merge(r,ks,o);out.push(`Run ${k}: ${o.diagnostic===false?'not diagnostic':n?n+' finding'+(n>1?'s':''):'no lesion seen'}.${o.missing?' Missing branch? '+String(o.missing).slice(0,160):''}${o.limits?' '+String(o.limits).slice(0,200):''}`);drawRuns();board()}
-    msg('Read complete. Confirm or reject each finding against the film.\n'+out.join('\n'),'ai-msg')}
+      if(!o||typeof o!=='object')throw{code:'invalid_json'};const n=merge(r,ks,o);addRaw(raw,o);out.push(`Run ${k}: ${o.diagnostic===false?'not diagnostic':n?n+' finding'+(n>1?'s':''):'no lesion seen'}.${o.missing?' Missing branch? '+String(o.missing).slice(0,160):''}${o.limits?' '+String(o.limits).slice(0,200):''}`);drawRuns();board()}
+    keepRead(rs,raw);msg('Read complete. Confirm or reject each finding against the film.\n'+out.join('\n'),'ai-msg')}
   catch(e){msg(why(e)+(out.length?'\n'+out.join('\n'):''),'ai-msg')}
   finally{ctl=null;$('stop').hidden=true;aiState();if(cur){$('view').value=cur.view;$('vessel').value=cur.vessel}board()}};
 $('ai-msg').style.whiteSpace='pre-line';
@@ -1454,9 +1472,55 @@ async function startDemo(){const r=makeDemo();analyse(r);runs=[r];const L=r.lad,
   lesions=[{id:uid++,seg:'7',sten:Math.round(o.ds||75),qca:o.ds?{ds:o.ds}:undefined,timi:2,ren:null,f:['thr','irr'],src:'me',status:'ok',seen:[{run:r.id,frame:k,box:[c[0]-.04,c[1]-.04,.08,.08]}]},{id:uid++,seg:'2',sten:100,timi:0,ren:3,f:['taper','bridgecol'],src:'me',status:'ok',seen:[]},{id:uid++,seg:'12a',sten:80,timi:3,ren:null,f:['calc'],src:'me',status:'ok',seen:[]}];
   $('c-pres').value='stemi';$('c-ecg').value='ant';$('c-wma').value='ant';$('c-dom').value='R';$('c-dm').value='N';$('c-ef').value='45';choose(r,k);board()}
 
+// ---------- scoring log: a locked answer, then the cath report, then the marks ----------
+// Each record holds segments and dates only. There is nowhere to type a name or number.
+const NEAR='1-2 2-3 3-4 3-16 5-6 5-11 5-12 6-7 6-9 7-8 7-9 7-10 8-10 11-12 11-12a 11-13 12a-12b 12b-13 13-14 13-15 14-15'.split(' ').map(x=>x.split('-')),near=(a,b)=>NEAR.some(([x,y])=>(x===a&&y===b)||(x===b&&y===a));
+const signif=l=>l.sten>=70||(l.seg==='5'&&l.sten>=50);
+// Claude's findings exactly as given, kept apart from anything the reader confirms or edits
+function addRaw(raw,o){for(const x of Array.isArray(o.lesions)?o.lesions:[]){const seg=String(x.segment);if(!segName[seg])continue;const f=(Array.isArray(x.features)?x.features:[]).filter(k=>fName[k]),st=int(x.stenosis,0,100),t=int(x.timi,0,3),q=int(x.rentrop,0,3),l=raw.find(y=>y.seg===seg);
+  if(l){l.f=[...new Set([...l.f,...f])];if(st!=null)l.sten=Math.max(l.sten,st);if(t!=null)l.timi=l.timi==null?t:Math.min(l.timi,t);if(q!=null)l.ren=Math.max(l.ren??0,q)}else raw.push({seg,sten:st??50,timi:t,ren:q,f,status:'ok',seen:[]})}}
+function keepRead(rs,raw){const key=rs.map(r=>r.id).join();if(firstRead?.key===key)firstRead.reads++;else firstRead={key,ls:raw,n:rs.length,reads:1,locked:false}}
+function match(a,b){a=[...a];b=[...b];for(const t of[(x,y)=>x===y,near])for(let i=a.length-1;i>=0;i--){const j=b.findIndex(y=>t(a[i],y));if(j>=0){a.splice(i,1);b.splice(j,1)}}return{a,b}}
+function mark(r){const t=r.truth;if(!t)return null;const call=r.calls[0]||null,all=[...new Set([...t.sig,...t.cul])];
+  return{call,none:!call,art:t.none?!call:!!call&&t.cul.some(s=>artery(s)===artery(call)),seg:t.none?!call:!!call&&t.cul.includes(call),total:all.length,missed:match(all,r.all).a,extra:match(r.sig,all).a}}
+function wilson(k,n){if(!n)return[0,1];const z=1.96,p=k/n,d=1+z*z/n,c=(p+z*z/2/n)/d,h=z*Math.sqrt(p*(1-p)/n+z*z/4/n/n)/d;return[Math.max(0,c-h),Math.min(1,c+h)]}
+function lockAnswer(src){const c=ctx(),ls=src==='claude'?firstRead?.ls:lesions.filter(l=>l.status==='ok');if(demo||!ls||(src==='claude'?firstRead.locked:!ls.length)||!store)return;
+  const R=ranked(ls,c),rec={v:1,n:Math.max(0,...logs.map(x=>x.n))+1,at:new Date().toISOString(),src,pres:c.pres,ecg:c.ecg,wma:c.wma,dom:c.dom,runs:runs.filter(r=>!r.demo).length,reads:src==='claude'?firstRead.reads:0,calls:R.filter(x=>x.a.k===4).map(x=>x.l.seg),all:ls.map(l=>l.seg),sig:ls.filter(signif).map(l=>l.seg),truth:null};
+  if(src==='claude')firstRead.locked=true;const id='c'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);save({id,...rec},`Case ${rec.n} is locked. Note that number beside the case in your own records.`).then(ok=>{if(!ok&&src==='claude')firstRead.locked=false;if(ok){logSrc=src;draft={id,cul:[],none:false,sig:[]};location.hash='scoring';route()}drawLog();drawLock();if(!ok)msg("The answer didn't save. Check your connection and try again.",'lock-msg')})}
+async function save(r,done){const{id,...body}=JSON.parse(JSON.stringify(r));msg('Saving...','log-msg');try{await store.put(id,body);msg(done||'Saved.','log-msg');return true}catch(e){msg(e?.code==='quota_exceeded'?'The log is full. Copy it out, then delete old cases.':"That didn't save. Check your connection and try again.",'log-msg');return false}}
+const names=a=>a.length?a.map(s=>segName[s]).join(', '):'none',day=s=>new Date(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+function drawLock(){const c=firstRead&&!firstRead.locked,own=!demo&&lesions.some(l=>l.status==='ok');$('lockC').disabled=!c||!store;$('lockR').disabled=!own||!store;
+  $('lock-msg').textContent=demo?"The example can't be scored. Add your own runs first.":firstRead?.locked?'Claude\'s answer for these runs is already locked.':c?`Claude's first complete read of ${firstRead.n===1?'this run':'these '+firstRead.n+' runs'} is ready to lock. Your edits don't change it. Set the ECG first if you want it counted.`:''}
+const pct=v=>Math.round(v*100)+'%';
+function meter(k,n,t){const[a,b]=wilson(k,n);return`<div class="met"><b class="big">${pct(k/n)}</b><span>${t}: ${k} of ${n}</span><div class="rng" role="img" aria-label="Likely range ${pct(a)} to ${pct(b)}"><i style="left:${a*100}%;width:${(b-a)*100}%"></i><u style="left:${k/n*100}%"></u></div><small>True figure likely ${pct(a)} to ${pct(b)}</small></div>`}
+function drawLog(){const src=logSrc||(logs.some(r=>r.src==='claude')||!logs.length?'claude':'rule'),L=logs.filter(r=>r.src===src).sort((a,b)=>b.n-a.n),D=L.map(r=>({r,m:mark(r)})).filter(x=>x.m),n=D.length,sum=f=>D.reduce((s,x)=>s+f(x.m),0);
+  $('logSrc').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===src));
+  $('marks').innerHTML=!n?`<p class="note">${L.length?'Add the report to a locked case to see the first marks.':'No cases yet. Read your own runs, then lock the answer from the Upload tab.'}</p>`:`<div class="mets">${meter(sum(m=>m.art),n,'Right artery')}${meter(sum(m=>m.seg),n,'Right segment')}</div><div class="nums">${num(`${sum(m=>m.total-m.missed.length)} of ${sum(m=>m.total)}`,'reported lesions found')}${num((sum(m=>m.extra.length)/n).toFixed(1),'lesions overcalled per case')}${num(sum(m=>m.none),'cases with no culprit named')}</div><p class="note">${n<10?'Too few cases to judge yet. ':n<20?'An early signal only; aim for at least 20. ':''}The wider the bar, the less the percentage tells you.</p>`;
+  const chip=(k,s,on,t)=>`<button class="b" data-g="${k}" data-s="${s}" aria-pressed="${on}">${esc(t)}</button>`;
+  $('cases').innerHTML=L.map(r=>{const m=mark(r),d=draft?.id===r.id;return`<article class="les" data-c="${r.id}"><header><h3>Case ${Number(r.n)||'?'}</h3><span class="tagv ${m?(m.seg?'good':m.art?'':'a'):'c'}">${!m?'Waiting for the report':m.seg?'Right segment':m.art?'Right artery, wrong segment':m.none?'No culprit named':'Wrong artery'}</span></header><p class="note">Locked ${esc(day(r.at))}. ${r.pres?esc(label(PRES,r.pres))+'. ':''}${r.ecg?'ECG used':'No ECG used'}.</p>
+   ${m&&!d?`<ul class="ev"><li><b>App</b><span>${esc(r.calls.length?names(r.calls):'No clear culprit')}</span></li><li><b>Report</b><span>${esc(r.truth.none?'No culprit':names(r.truth.cul))}</span></li><li><b>Missed</b><span>${esc(names(m.missed))}</span></li><li><b>Overcalled</b><span>${esc(names(m.extra))}</span></li></ul>`:''}
+   ${d?`<div class="block"><p><strong>Culprit in the report</strong></p><div class="chips">${chip('none','',draft.none,'No culprit')}${SEG.map(([s,t])=>chip('cul',s,draft.cul.includes(s),t)).join('')}</div><p><strong>Other significant lesions in the report</strong><br><span class="note">70% or more, or left main 50% or more.</span></p><div class="chips">${SEG.filter(([s])=>!draft.cul.includes(s)).map(([s,t])=>chip('sig',s,draft.sig.includes(s),t)).join('')}</div><div class="row"><button class="b go" data-a="save" ${draft.none||draft.cul.length?'':'disabled'}>Save and mark</button><button class="b" data-a="cancel">Cancel</button></div></div>`:`<div class="row"><button class="b" data-a="edit">${m?'Correct the report':'Add the report'}</button><button class="b" data-a="del">${sure===r.id?'Tap again to delete':'Delete case'}</button></div>`}</article>`}).join('');$('csv').disabled=!logs.length}
+$('cases').onclick=async e=>{const b=e.target.closest('button'),r=b&&logs.find(x=>x.id===b.closest('[data-c]').dataset.c);if(!r)return;const{a,g,s}=b.dataset;if(a!=='del')sure=null;
+  if(g){if(g==='none'){draft.none=!draft.none;if(draft.none)draft.cul=[]}else{const k=draft[g];draft[g]=k.includes(s)?k.filter(x=>x!==s):[...k,s];if(g==='cul'){draft.none=false;draft.sig=draft.sig.filter(x=>!draft.cul.includes(x))}}drawLog();$('cases').querySelector(`[data-g="${g}"][data-s="${s}"]`)?.focus();return}
+  if(a==='edit')draft={id:r.id,cul:[...r.truth?.cul||[]],none:!!r.truth?.none,sig:[...r.truth?.sig||[]]};if(a==='cancel')draft=null;
+  if(a==='save'){b.disabled=true;const t={cul:draft.cul,none:draft.none,sig:draft.sig,at:new Date().toISOString()};if(await save({...r,truth:t},`Case ${r.n} marked.`))draft=null}
+  if(a==='del'){if(sure===r.id){sure=null;try{await store.del(r.id);msg('Case deleted.','log-msg')}catch(x){msg("That didn't delete. Try again.",'log-msg')}}else sure=r.id}drawLog()};
+$('logSrc').onclick=e=>{if(e.target.dataset.s){logSrc=e.target.dataset.s;draft=null;drawLog()}};$('lockC').onclick=()=>lockAnswer('claude');$('lockR').onclick=()=>lockAnswer('rule');
+$('csv').onclick=async()=>{const q=v=>`"${String(v??'').replace(/"/g,'""')}"`,H=['case','locked','answered by','presentation','ECG','app culprit','report culprit','right artery','right segment','missed','overcalled'],T=[H,...[...logs].sort((a,b)=>a.n-b.n).map(r=>{const m=mark(r);return[r.n,r.at.slice(0,10),r.src==='claude'?'Claude':'reader findings, app ranking',label(PRES,r.pres),label(ECG,r.ecg),names(r.calls),r.truth?(r.truth.none?'none':names(r.truth.cul)):'',m?(m.art?'yes':'no'):'',m?(m.seg?'yes':'no'):'',m?names(m.missed):'',m?names(m.extra):'']})].map(r=>r.map(q).join(',')).join('\n');try{await navigator.clipboard.writeText(T);msg('Copied. Paste it into a spreadsheet.','log-msg')}catch(e){$('csvOut').hidden=false;$('csvOut').value=T;$('csvOut').select();msg('Copy the text below.','log-msg')}};
+const good=r=>r&&typeof r==='object'&&Array.isArray(r.calls)&&Array.isArray(r.sig)&&Array.isArray(r.all)&&typeof r.at==='string'&&(!r.truth||Array.isArray(r.truth.cul)&&Array.isArray(r.truth.sig));
+(async()=>{let db=null;if(window.claude?.use){msg('Opening your log...','log-msg');try{db=await window.claude.use('db')}catch(e){}}
+  if(db){const c=db.collection('scores');store={put:(id,r)=>c.doc(id).set(r),del:id=>c.doc(id).delete()};$('where').textContent='Saved with this page in your Claude account, so it follows you between devices. Only you can read it.';
+    const t=setTimeout(()=>msg("Your log can't be reached yet. Cases may be missing below.",'log-msg'),10000);
+    c.onSnapshot(s=>{logs=s.docs.map(d=>({id:d.id,...d.data()})).filter(good);if(!s.metadata.fromCache){clearTimeout(t);if(/^(Opening|Your log)/.test($('log-msg').textContent))msg('','log-msg')}drawLog();drawLock()},()=>{clearTimeout(t);store=null;msg('The log is not available in this view.','log-msg');drawLock()})}
+  else{const K='angio.scores',get=()=>{try{return JSON.parse(localStorage.getItem(K)||'[]').filter(good)}catch(e){return[]}},set=a=>{localStorage.setItem(K,JSON.stringify(a));logs=a};logs=get();
+    store={put:async(id,r)=>set([...get().filter(x=>x.id!==id),{id,...r}]),del:async id=>set(get().filter(x=>x.id!==id))};$('where').textContent='Saved in this browser only. It does not sync, and clearing site data deletes it, so copy it out now and then.';msg('','log-msg')}
+  drawLog();drawLock()})();
+
 // ---------- pages, saved state, start ----------
-function route(){const h=location.hash.slice(1),sec=h&&$('method').querySelector('section[id="'+CSS.escape(h)+'"]'),p=['ecg','cards'].includes(h)?h:h==='method'||sec?'method':'workbench';
-  for(const i of['workbench','ecg','method','cards'])$(i).hidden=i!==p;document.querySelectorAll('.tabs a').forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(p==='workbench')show();return sec}
+const PAGES=['anatomy','method','workbench','ecg','cards','scoring'];
+function route(){let h=location.hash.slice(1);if(!h)try{h=localStorage.getItem('angio.page')||''}catch(e){}
+  const sec=h&&!PAGES.includes(h)?$('method').querySelector('section[id="'+CSS.escape(h)+'"]'):null,p=PAGES.includes(h)?h:sec?'method':'anatomy';try{localStorage.setItem('angio.page',p)}catch(e){}
+  for(const i of PAGES)$(i).hidden=i!==p;document.querySelectorAll('.tabs a').forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(p==='workbench')show();return sec}
 addEventListener('hashchange',()=>{const t=route();t?t.scrollIntoView():scrollTo(0,0)});addEventListener('resize',()=>show());
 const start=async d=>{route();if(d&&d.lesions&&!d.demo){demo=false;ecgNote=d.ecgNote||null;lesions=d.lesions.map(l=>({...l,seen:[]}));uid=Math.max(uid,...lesions.map(l=>l.id+1),1);for(const k in d.ctx)$('c-'+k).value=d.ctx[k];drawRuns();board();msg('The page updated. Your findings are kept; add the runs again to see them.')}else await startDemo()};
 window.claude?.hot?.snapshot?.(()=>({demo,ecgNote,ctx:ctx(),lesions:lesions.map(({seen,...l})=>l)}));
@@ -2089,7 +2153,7 @@ const CARDS=[
  ['Pitfalls','Contrast persists outside the lumen after injection — meaning?','Dissection (linear contrast staining, flap) or perforation (extraluminal contrast, pericardial blush). Emergency: balloon tamponade/covered stent, reverse anticoagulation, echo, surgical standby.'],
  ['Pitfalls','What does TIMI 2 flow with no stenosis suggest?','Microvascular dysfunction, distal embolisation or spasm; quantify with TIMI frame count and myocardial blush grade.'],
 ].map(([g,q,a])=>['Angiogram, '+g.toLowerCase(),q,a]));
-const inDeck=i=>deck==='all'||(deck==='angio')===CARDS[i][0].startsWith('Angiogram');let deck='all';
+const inDeck=i=>(deck==='angio')===CARDS[i][0].startsWith('Angiogram');let deck='angio';
 
 const groups=[...new Set(REF.map(r=>r.g))];let refG='All';
 function renderRef(){
