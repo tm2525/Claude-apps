@@ -104,5 +104,12 @@ share('c13', 'ellis', 2, 'Right coronary, after a large balloon'); share('c13b',
 share('c14', 'dunning', 1, 'Aortic root, after the catheter was withdrawn'); share('c14b', 'dunning', 2, 'CT, two hours later');
 share('c15', 'resternum', 2, 'CT chest, axial'); share('c16', 'unusual', 3, 'Mechanism'); share('c17', 'lm10', 0, 'Evidence');
 share('c18', 'unusual', 0, 'LAD'); share('c19', 'endo', 2, 'Artery during acetylcholine'); share('c19b', 'endo', 1, 'Another patient, during acetylcholine');
+// ECG first, wall at risk in the answer
+ecg('c21a', 'V1 V2 V3 V4 aVR aVL', 'II III aVF V6', 'ECG 1', 'V1 to V4, aVR and aVL up. II, III, aVF and V6 down.');
+ecg('c21b', 'V3 V4 V5 V6 II III aVF', '', 'ECG 2', 'V3 to V6 up, with II, III and aVF also up.');
+ecg('c21c', 'I aVL V2', 'III aVF', 'ECG 3', 'I, aVL and V2 up. III and aVF down.');
+ecg('c21d', 'II III aVF V1 V4R', 'I aVL', 'ECG 4', 'II, III, aVF, V1 and V4R up. I and aVL down.');
+ecg('c21e', 'II III aVF V7 V8 V9', 'V1 V2 V3', 'ECG 5', 'II, III, aVF and V7 to V9 up. V1 to V3 down.');
+share('w1', 'terrb', 1, 'Wall'); share('w2', 'terrb', 3, 'Wall'); share('w3', 'terrb', 4, 'Wall'); share('w4', 'terrb', 8, 'Wall'); share('w5', 'terrb', 7, 'Wall');
 return {out, ix};
 })()

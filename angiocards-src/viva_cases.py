@@ -159,4 +159,12 @@ CASES=[
  ('Would you offer CABG?','Rarely. The far vessels are usually too poor to graft. ISHLT 2023 puts it at IIb. PCI helps focal lesions but does not stop the disease.',[],[]),
  ('What is the definitive treatment?','Re-transplant, for selected patients with advanced vasculopathy and graft dysfunction without active rejection (IIa). Meanwhile: a statin, and review of immunosuppression.',[],[]),
 ],['ISHLT CAV grades 2010','ISHLT listing criteria','ISHLT CABG class read in a 2025 review'],'unusual'),
+('nametheartery','Five ECGs: name the artery','You are shown five ECGs from patients with acute chest pain. For each, give the artery, the level of the block and the wall at risk.',[
+ ('ECG 1.','The LAD, before the first septal and the first diagonal.\naVR and V1 up point to the septal. II, III and aVF down point to the diagonal. Expect a big infarct, and watch for new right bundle branch block.',['c21aq'],['c21aa','w1a']),
+ ('ECG 2.','The LAD beyond the diagonal, with a long LAD that wraps the apex.\nThe inferior leads are up, not down. It can look like pericarditis, so check the old ECG and echo.',['c21bq'],['c21ba','w2a']),
+ ('ECG 3.','The first diagonal. A high marginal can look the same.\nThe leads that rise are not next to each other on the page, so this is often missed.',['c21cq'],['c21ca','w3a']),
+ ('ECG 4.','The RCA, before the right ventricular branch.\nV4R up means the right ventricle is involved. Avoid nitrates.',['c21dq'],['c21da','w4a']),
+ ('ECG 5.','The inferior wall and the back of the side wall together. The usual cause is a dominant circumflex, or a large dominant RCA.\nLook at III against II and at aVL. III higher with aVL down favours the RCA.',['c21eq'],['c21ea','w5a']),
+ ('Why might the ECG name the wrong artery?','Dominance, a wrapping LAD, collaterals, old infarcts and bypass grafts. In one MRI study, 68% of defects in the mid anterolateral segment traced to the LAD, although the standard map gives it to the circumflex.',[],[]),
+],['LAD level from the ECG, PMC6931954','ECG against cardiac MRI, PMC6932424','Chest 2002;122:134','Eur Heart J Cardiovasc Imaging, PMC5841878'],'territory'),
 ]

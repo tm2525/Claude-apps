@@ -3974,6 +3974,386 @@
    "fig": null,
    "chk": 1,
    "n": 1
+  },
+  {
+   "id": "d3545598e3",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**Left main**\n- **ECG:** Wide ST depression with aVR up, from a tight but open left main. Severe three-vessel disease, anaemia or a fast rhythm look the same.\n- **Watch for:** Shock and VF.",
+   "src": "Standard teaching",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 2
+  },
+  {
+   "id": "6e99746963",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**LAD, before the first septal**\n- **ECG:** V1 to V4 up, with aVR or V1 clearly up. II, III and aVF down. V6 may be down.\n- **Watch for:** New right bundle branch block, high-grade block below the AV node, shock, clot at the apex, and rupture of the septum near the apex.",
+   "src": "LAD level from the ECG, PMC6931954",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "98d6be1387",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**LAD, after the septal, before the diagonal**\n- **ECG:** V2 to V5 up, I and aVL up. II, III and aVF down. V1 and aVR are not up.\n- **Watch for:** Clot at the apex, later aneurysm.",
+   "src": "LAD level from the ECG, PMC6931954",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "cee4d4492b",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**LAD, after the diagonal**\n- **ECG:** V3 to V6 up. II, III and aVF are flat or slightly up, not down.\n- **Watch for:** Clot at the apex. Often mistaken for pericarditis, because the ST rise is widespread.",
+   "src": "LAD level from the ECG, PMC6931954",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     3
+    ]
+   ],
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "5d7e4e5ab4",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**First diagonal**\n- **ECG:** I and aVL up, often with V2. III and aVF down, and this may be the clearest sign.\n- **Watch for:** Easily missed, because the leads that rise are not next to each other on the page.",
+   "src": "ECG against cardiac MRI by segment, PMC6932424",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     4
+    ]
+   ],
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "ece636577b",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**Circumflex, near its start**\n- **ECG:** V5, V6 and V7 to V9 up, with V1 to V3 down. If the inferior leads rise, II is as high as III.\n- **Watch for:** The quietest artery on a 12-lead ECG. Do V7 to V9 if the pain fits. Mitral regurgitation.",
+   "src": "Standard teaching",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     5
+    ]
+   ],
+   "chk": 0,
+   "n": 2
+  },
+  {
+   "id": "1b685732fc",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**First marginal**\n- **ECG:** Small rises in I, aVL and V6, or only V7 to V9. The ECG can be normal.\n- **Watch for:** A missed infarct labelled non-STEMI.",
+   "src": "Standard teaching",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     6
+    ]
+   ],
+   "chk": 0,
+   "n": 2
+  },
+  {
+   "id": "f0c437f7f5",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**Left-dominant circumflex, far end**\n- **ECG:** II, III and aVF up with V7 to V9 up and V1 to V3 down.\n- **Watch for:** AV block, and rupture of the posteromedial papillary muscle.",
+   "src": "Standard teaching",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     7
+    ]
+   ],
+   "chk": 0,
+   "n": 2
+  },
+  {
+   "id": "f6610d5d16",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**RCA, before the RV branch**\n- **ECG:** III higher than II, aVL down, with V1 or V4R up.\n- **Watch for:** Low output with clear lungs, slow rhythm and AV block. Avoid nitrates.",
+   "src": "Chest 2002;122:134; ESC ACS guideline 2023",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     8
+    ]
+   ],
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "6658535c51",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "This wall is at risk (dark: usually, pale: often). Which artery is blocked, and where? What will the ECG show?",
+   "a": "**RCA, after the RV branch**\n- **ECG:** III higher than II, aVL down. V4R flat.\n- **Watch for:** AV block, posteromedial papillary muscle rupture, and septal rupture near the base.",
+   "src": "Chest 2002;122:134",
+   "tag": "picture",
+   "anchor": "territory",
+   "fig": [
+    "terrb",
+    [
+     9
+    ]
+   ],
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "af95be4a5a",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Anterior STEMI. Which leads tell you the block is before the first septal?",
+   "a": "aVR or V1 up, or V6 down.",
+   "src": "LAD level from the ECG, PMC6931954",
+   "tag": "ECG",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "b9b2d00580",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Anterior STEMI. Which leads tell you the block is before the first diagonal?",
+   "a": "II, III and aVF down. In one series this was 73% sensitive and 90% specific.",
+   "src": "LAD level from the ECG, PMC6931954",
+   "tag": "ECG",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "ed3fa14e76",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Anterior STEMI with II, III and aVF also up. What does that suggest?",
+   "a": "A block beyond the diagonal, in a long LAD that wraps the apex. It can mimic pericarditis.",
+   "src": "LAD level from the ECG, PMC6931954",
+   "tag": "ECG",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "dab9323c10",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Leads V1 and V2: which wall?",
+   "a": "The septum and the base of the front wall: segments 1, 2 and 8.",
+   "src": "ECG against cardiac MRI by segment, PMC6932424",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "35170d35a9",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Leads V3 and V4: which wall?",
+   "a": "The front wall towards the apex: segments 7, 13 and 14.",
+   "src": "ECG against cardiac MRI by segment, PMC6932424",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "3f7b73ea24",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Leads I and aVL: which wall, and which arteries?",
+   "a": "The high side wall: segments 6 and 12. First diagonal, first marginal or proximal LAD.",
+   "src": "ECG against cardiac MRI by segment, PMC6932424",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "9e1f1ebc40",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Leads V5 and V6: which wall, and which arteries?",
+   "a": "The low side wall and apex: segments 11, 15 and 16. Far LAD, circumflex or a large RCA.",
+   "src": "ECG against cardiac MRI by segment, PMC6932424",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "9200a3ade6",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Which leads look at the back of the side wall, and which artery feeds it?",
+   "a": "V7 to V9, with V1 to V3 down as the mirror. Usually the circumflex or a marginal.",
+   "src": "ECG against cardiac MRI by segment, PMC6932424; ESC ACS guideline 2023",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "b1c10ba2cb",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Which segments of the 17 swap most often between LAD and circumflex?",
+   "a": "Segments 12 and 16, on the side wall. In one MRI study, 68% and 58% of defects there traced to the LAD.",
+   "src": "PMC5841878; ECG against cardiac MRI by segment, PMC6932424",
+   "tag": "pitfall",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "3552846730",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Inferior infarct: how often is it the RCA?",
+   "a": "About 4 in 5. III higher than II with aVL down favours the RCA.",
+   "src": "Chest 2002;122:134",
+   "tag": "ECG",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "fb3a3b5d8a",
+   "page": "territory",
+   "sec": "Conduction and muscles",
+   "q": "What feeds the AV node?",
+   "a": "The RCA alone in about 82%, the left coronary alone in about 15%. That is why inferior infarcts cause AV block.",
+   "src": "Meta-analysis, Clin Anat 2023",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "39e908830f",
+   "page": "territory",
+   "sec": "Conduction and muscles",
+   "q": "What feeds the sinus node?",
+   "a": "The RCA in 68%, the circumflex in 22%.",
+   "src": "Meta-analysis, PLoS One 2016",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 1,
+   "n": 2
+  },
+  {
+   "id": "e1d00c1a76",
+   "page": "territory",
+   "sec": "Conduction and muscles",
+   "q": "New right bundle branch block in an anterior infarct. What does it mean?",
+   "a": "The septal branches are lost, so the block in the LAD is high. A large infarct with a poor outlook.",
+   "src": "Standard teaching",
+   "tag": "ECG",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 0,
+   "n": 2
+  },
+  {
+   "id": "8d59ad9534",
+   "page": "territory",
+   "sec": "Conduction and muscles",
+   "q": "Septal rupture: where is the hole after an anterior infarct, and after an inferior one?",
+   "a": "Anterior: near the apex. Inferior: near the base, at the back, and often complex.",
+   "src": "Standard teaching",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": null,
+   "chk": 0,
+   "n": 2
+  },
+  {
+   "id": "66004e7971",
+   "page": "territory",
+   "sec": "Artery, wall and leads",
+   "q": "Where does each lead look from?",
+   "a": "Leads side by side see the same wall. Leads opposite each other show mirror changes, such as aVL and III.",
+   "src": "Standard teaching",
+   "tag": "anatomy",
+   "anchor": "territory",
+   "fig": [
+    "leadseye",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 2
   }
  ]
 }
