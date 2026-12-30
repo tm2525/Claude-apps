@@ -19,6 +19,7 @@
 --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
 [data-g=angio]{--sec:#0a5560;--tint:#e3f0f1}
 [data-g=ecg]{--sec:#a3324a;--tint:#f8e6ea}
+[data-g=adv]{--sec:#7a4a12;--tint:#f6ecdf}
 [data-g=guide]{--sec:#5b3f8c;--tint:#ece6f5}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -209,7 +210,7 @@ figure.fg figcaption{font-size:13px;color:var(--mute);background:var(--panel);pa
 function runApp(DECK){
 'use strict';
 var D=DECK,P=D.pages,C=D.cards; // card: [id,pageIdx,sec,anchor,q,a,src,tag]
-var GROUPS=[['angio','Angiogram'],['ecg','ECG'],['guide','Current guidelines']];
+var GROUPS=[['angio','Angiogram'],['adv','Advanced'],['ecg','ECG'],['guide','Current guidelines']];
 var TAGS=D.tags;
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 var KEY='angiocards-v1',S;
@@ -275,7 +276,7 @@ function clock(){var s=Math.floor((Date.now()-V0)/1e3),e=$('#vclock');e.textCont
 function renderViva(){document.body.dataset.g='angio';$('#vlist').hidden=!!VC;$('#vcase').hidden=!VC;$('#back').hidden=!VC;
  if(VC)return;stopClock();$('#title').textContent='Viva cases';
  var L=D.viva,done=L.filter(function(c){return S.v[c.id]}).length;
- $('#vlist').innerHTML='<div class="hero"><p style="margin:0 0 12px">Answer out loud, then uncover the model answer and mark yourself. '+done+' of '+L.length+' cases done.</p><div class="row"><button class="btn pri" id="vnext">'+(done<L.length?'Next new case':'Weakest case')+'</button><button class="btn" id="vrand">Random case</button></div></div><div class="grp"><div class="pages" style="border:0">'+L.map(function(c,i){var r=S.v[c.id];return '<div class="pg" data-vc="'+i+'" role="button" tabindex="0"><div class="t">'+(i+1)+'. '+esc(c.t)+'<small>'+c.q.length+' questions'+(r?' · last '+r.p+'% · done '+r.n+(r.n===1?' time':' times'):' · new')+'</small>'+(r?'<div class="bar"><i style="width:'+r.p+'%"></i></div>':'')+'</div><span class="muted">›</span></div>'}).join('')+'</div></div><p class="small muted">Invented patients. The drawings are schematic. For learning only.</p>';
+ $('#vlist').innerHTML='<div class="hero"><p style="margin:0 0 12px">Answer out loud, then uncover the model answer and mark yourself. '+done+' of '+L.length+' cases done.</p><div class="row"><button class="btn pri" id="vnext">'+(done<L.length?'Next new case':'Weakest case')+'</button><button class="btn" id="vrand">Random case</button></div></div><div class="grp"><div class="pages" style="border:0">'+L.map(function(c,i){var r=S.v[c.id];return '<div class="pg" data-vc="'+i+'" role="button" tabindex="0"><div class="t">'+(i+1)+'. '+esc(c.t)+'<small>'+c.q.length+' questions'+(r?' · last '+r.p+'% · done '+r.n+(r.n===1?' time':' times'):' · new')+'</small>'+(r?'<div class="bar"><i style="width:'+r.p+'%"></i></div>':'')+'</div><span class="muted">›</span></div>'}).join('')+'</div></div><p class="small muted">Invented patients. The drawings are schematic. For learning only. Section 2 of the FRCS(CTh) has a cardiac station on instruments, imaging and investigations.</p>';
  $$('[data-vc]').forEach(function(e){e.onclick=function(){openCase(+e.dataset.vc)};e.onkeydown=function(k){if(k.key==='Enter')e.click()}});
  $('#vnext').onclick=function(){var b=0,s=999;L.forEach(function(c,i){var x=S.v[c.id]?S.v[c.id].p:-1;if(x<s){s=x;b=i}});openCase(b)};
  $('#vrand').onclick=function(){openCase(Math.floor(Math.random()*L.length))}}

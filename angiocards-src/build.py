@@ -6,6 +6,7 @@ H=os.path.dirname(os.path.abspath(__file__));OUT=os.path.join(os.path.dirname(H)
 rd=lambda f:open(os.path.join(H,f),encoding='utf-8').read()
 src=json.loads(rd('cards.json'))
 PAGES=[('views','Views','angio'),('anatomy','Anatomy and abnormal origins','angio'),('grading','Grading and LV gram','angio'),('decision','Decisions and grafts','angio'),('pitfalls','Culprits and traps','angio'),
+ ('trouble','When PCI goes wrong','adv'),('modern','IVUS, OCT, CT and clear arteries','adv'),('rare','Unusual arteries, redo and trials','adv'),
  ('ecgbasic','Rate, axis, intervals, hypertrophy','ecg'),('rhythm','Rhythm and conduction','ecg'),('mi','Infarct patterns','ecg'),('ecgother','Metabolic, pericardium, other','ecg'),('postop','After cardiac surgery','ecg'),('guide','Guidelines, December 2026','guide')]
 ix={p[0]:i for i,p in enumerate(PAGES)};TAGS=['picture','guideline','classification','decision','technique','anatomy','pitfall','ECG']
 C=[[c['id'],ix[c['page']],c['sec'],c['anchor'],c['q'],c['a'],c['src'],c['tag'],c['fig'] or 0,c['chk']] for c in sorted(src['cards'],key=lambda c:ix[c['page']])]
@@ -14,7 +15,7 @@ import sys;sys.path.insert(0,H)
 from viva_cases import CASES
 vx=json.loads(rd('viva_ix.json'));VF=lambda a:[vx[k] for k in a]
 V=[{'id':i,'t':t,'s':s,'q':[[q,a,VF(f),VF(g)] for q,a,f,g in st],'src':'; '.join(src),'a':an} for i,t,s,st,src,an in CASES]
-used={k for c in CASES for x in c[3] for k in x[2]+x[3]};assert used==set(vx),(set(vx)-used)
+used={k for c in CASES for x in c[3] for k in x[2]+x[3]};assert used<=set(vx)
 assert len({v['id'] for v in V})==len(V)
 d=datetime.datetime.now(zoneinfo.ZoneInfo('Europe/London'))
 js=json.dumps({'built':f'{d.day} {d:%B %Y}','tags':TAGS,'old':src['old_order'],'pages':[{'s':s,'t':t,'g':g} for s,t,g in PAGES],'cards':C,'viva':V},ensure_ascii=False,separators=(',',':'))

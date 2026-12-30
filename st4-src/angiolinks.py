@@ -26,6 +26,14 @@ LINKS = {
     'fc1--8-ffr-thresholds-and-recommendations': [(A + 'significance', 'Which lesions matter')],
     'g12--anomalous-aortic-origin-of-a-coronary-artery-aats-2017-recommendations': [(A + 'anatomy', 'Abnormal origins, drawn'), V],
     'g12--coronary-artery-anomalies': [(A + 'anatomy', 'Abnormal origins, drawn')],
+    'fc1--6-complications': [(A + 'trouble', 'When PCI goes wrong, drawn'), V],
+    'fc1--14-intracoronary-imaging-ivus-and-oct': [(A + 'inside', 'IVUS and OCT drawings, and the 2026 trials')],
+    'fc1--12-microvascular-disease-anoca-inoca': [(A + 'anoca', 'Clear arteries, drawn')],
+    'c11--viva-case-redo-coronary-artery-bypass-tsra-clinical-scenarios-ch-37': [(A + 'redo', 'Redo CABG or PCI'), (A + 'ct', 'CT behind the sternum'), V],
+    'c5--esc-2024-guideline-subclavian-artery-stenosis-and-the-internal-mammary': [(A + 'unusual', 'Steal, drawn'), V],
+    'g3--american-achd-guideline-2025-coronary-anomalies-coronary-fistula-and-v': [(A + 'unusual', 'Fistula and ALCAPA, drawn')],
+    'g12--kawasaki-disease-coronary-bypass-in-children': [(A + 'unusual', 'Aneurysms, drawn'), V],
+    'c5--coronary-surgery-evidence-2025-to-2026-newton-cabg-favor-iv-qvas-two-s': [(A + 'evidence', 'Trials to have ready')],
     'k27--coronary-angiogram-what-to-look-for-in-two-minutes': [(A + 'passes', 'The reading order'), V],
 }
 

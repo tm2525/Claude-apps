@@ -1,6 +1,6 @@
 // Runs inside the angiogram app page (window.__D). Returns the drawings for the viva cases as [svg, title, caption, class].
 (() => {
-const {M3, proj, RAD, leadGrid, HX, root} = window.__D, f1 = v => (+v).toFixed(1);
+const {M3, proj, RAD, leadGrid, HX, root, D} = window.__D, f1 = v => (+v).toFixed(1);
 const DYE = '#22262d', HIT = '#d9541e';
 const DOWN = {LM: ['proximal LAD', 'mid LAD', 'apical LAD', 'D1', 'D2', 'septals', 'proximal LCx', 'distal LCx', 'OM1', 'OM2'],
   'proximal LAD': ['mid LAD', 'apical LAD', 'D1', 'D2', 'septals'], 'mid LAD': ['apical LAD', 'D2'], 'apical LAD': [],
@@ -98,5 +98,11 @@ pair('c11', 'Left, RAO cranial', -30, 30, 'L', [{v: 'mid LAD', at: .45, len: .55
 // 12 posterior
 ecg('c12e', 'V7 V8 V9', 'V1 V2 V3 V4', 'ECG', 'ST depression V1 to V4. ST elevation V7 to V9.');
 pair('c12', 'Left, LAO caudal (spider)', 45, -30, 'L', [{v: 'proximal LCx', at: .5, occl: true, lab: 'circumflex', dy: 26}], 'Cut off before the first marginal. TIMI 0.');
+// drawings shared with the Advanced page: k+q hides the name, k+a shows it
+const share = (k, set, i, t) => { const e = document.createElement('div'); e.innerHTML = D[set](); const f = e.querySelectorAll('figure')[i], v = f.querySelector('svg'), c = f.querySelector('figcaption'), n = c.querySelector('b').textContent; v.setAttribute('aria-label', 'Case drawing'); add(k + 'q', v.outerHTML, t); add(k + 'a', v.outerHTML, n, c.textContent.slice(n.length).trim()); };
+share('c13', 'ellis', 2, 'Right coronary, after a large balloon'); share('c13b', 'ellis', 1, 'A second patient');
+share('c14', 'dunning', 1, 'Aortic root, after the catheter was withdrawn'); share('c14b', 'dunning', 2, 'CT, two hours later');
+share('c15', 'resternum', 2, 'CT chest, axial'); share('c16', 'unusual', 3, 'Mechanism'); share('c17', 'lm10', 0, 'Evidence');
+share('c18', 'unusual', 0, 'LAD'); share('c19', 'endo', 2, 'Artery during acetylcholine'); share('c19b', 'endo', 1, 'Another patient, during acetylcholine');
 return {out, ix};
 })()

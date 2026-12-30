@@ -4,7 +4,7 @@ import sys,json,os
 from playwright.sync_api import sync_playwright
 H=os.path.dirname(os.path.abspath(__file__));t=open(sys.argv[1]).read()
 k='function armDraw(){';assert t.count(k)==1
-t=t.replace(k,'window.__D={M3,proj,RAD,leadGrid,HX,root};'+k);open('/tmp/vf.html','w').write(t)
+t=t.replace(k,'window.__D={M3,proj,RAD,leadGrid,HX,root,D};'+k);open('/tmp/vf.html','w').write(t)
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page();e=[];g.on('pageerror',lambda x:e.append(str(x)))
     g.goto('file:///tmp/vf.html');g.wait_for_timeout(800);r=g.evaluate(open(os.path.join(H,'viva_figs.js')).read());print(e)

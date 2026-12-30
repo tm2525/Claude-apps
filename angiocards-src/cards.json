@@ -181,7 +181,7 @@
    "page": "mi",
    "sec": "STEMI",
    "q": "Inferior STEMI with hypotension — what do you do to the ECG?",
-   "a": "Record right-sided leads: ESC 2023 recommends V3R, V4R and V7 to V9 in inferior STEMI.\nST elevation of 0.5 mm or more in V4R (1 mm in men under 30) means RV infarction. Avoid nitrates and give volume.",
+   "a": "Record right-sided leads: ESC 2023 recommends V3R, V4R and V7 to V9 in inferior STEMI.\nST elevation of 0.5 mm or more in V4R (1 mm in men under 30) means RV infarction. Avoid nitrates (ESC 2023). Small, repeated fluid challenges are standard teaching.",
    "src": "ESC acute coronary syndromes guideline 2023; Fifth Universal Definition of MI 2026",
    "tag": "classification",
    "anchor": "ecg",
@@ -215,7 +215,7 @@
    "page": "mi",
    "sec": "STEMI",
    "q": "Wellens syndrome: pattern and significance?",
-   "a": "Biphasic (A) or deeply inverted (B) T waves V2–V3 in a pain-free patient with preserved R waves and STE <1 mm. Critical proximal LAD stenosis; no exercise testing, urgent angiography.",
+   "a": "Biphasic (A) or deeply inverted (B) T waves V2–V3 in a pain-free patient with preserved R waves and STE <1 mm. Critical proximal LAD stenosis; no exercise testing, urgent angiography.\nIn the 1982 series, 4 of 26 had type A and 22 of 26 had type B.",
    "src": "Fifth Universal Definition of MI 2026 for the pattern; LITFL ECG Library",
    "tag": "classification",
    "anchor": "ecg",
@@ -227,7 +227,7 @@
    "page": "mi",
    "sec": "STEMI",
    "q": "de Winter T waves?",
-   "a": "Upsloping STD >1 mm at J point V1–V6 with tall symmetric T, slight STE aVR, no precordial STE. Proximal LAD occlusion equivalent.",
+   "a": "Upsloping STD >1 mm at J point V1–V6 with tall symmetric T, slight STE aVR, no precordial STE. Proximal LAD occlusion equivalent.\nFound in 30 of 1,532 anterior infarcts (2%) in the first report.",
    "src": "Fifth Universal Definition of MI 2026 for the pattern; LITFL ECG Library",
    "tag": "classification",
    "anchor": "ecg",
@@ -239,7 +239,7 @@
    "page": "mi",
    "sec": "STEMI",
    "q": "Sgarbossa criteria, points, and the Smith modification?",
-   "a": "Concordant STE ≥1 mm = 5; concordant STD ≥1 mm V1–V3 = 3; discordant STE ≥5 mm = 2. ≥3 points (very specific, insensitive). Smith: any lead with discordant STE/S ≤ −0.25 replaces the 5 mm rule.",
+   "a": "Concordant STE ≥1 mm = 5; concordant STD ≥1 mm V1–V3 = 3; discordant STE ≥5 mm = 2. ≥3 points (very specific, insensitive). Smith: any lead with discordant STE/S ≤ −0.25 replaces the 5 mm rule.\nSmith rule: sensitivity 91% and specificity 90% when derived, 80% and 99% when validated.",
    "src": "ACC chest pain pathway 2022; Fifth Universal Definition of MI 2026",
    "tag": "classification",
    "anchor": "ecg",
@@ -429,7 +429,7 @@
    "tag": "ECG",
    "anchor": "ecg",
    "fig": null,
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "ebbd3daba6",
@@ -441,7 +441,7 @@
    "tag": "ECG",
    "anchor": "ecg",
    "fig": null,
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "39a77f2b08",
@@ -2903,6 +2903,1077 @@
     ]
    ],
    "chk": 0
+  },
+  {
+   "id": "76d479d342",
+   "page": "trouble",
+   "sec": "Perforation",
+   "q": "A balloon has just been deflated. What grade of perforation is this?",
+   "a": "**Ellis I**\nA crater outside the lumen. No leak.",
+   "src": "GNOCCI, J Am Heart Assoc 2022",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "ellis",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "fa1ac2c22d",
+   "page": "trouble",
+   "sec": "Perforation",
+   "q": "A balloon has just been deflated. What grade of perforation is this?",
+   "a": "**Ellis II**\nA blush in the muscle or pericardium.",
+   "src": "GNOCCI, J Am Heart Assoc 2022",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "ellis",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "5f0f54e24b",
+   "page": "trouble",
+   "sec": "Perforation",
+   "q": "A balloon has just been deflated. What grade of perforation is this?",
+   "a": "**Ellis III**\nDye streams out through a hole of 1 mm or more. Tamponade follows.",
+   "src": "GNOCCI, J Am Heart Assoc 2022",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "ellis",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "4679e39963",
+   "page": "trouble",
+   "sec": "Perforation",
+   "q": "A balloon has just been deflated. What grade of perforation is this?",
+   "a": "**Cavity spilling**\nDye runs into a chamber or the coronary sinus. Usually better tolerated.",
+   "src": "GNOCCI, J Am Heart Assoc 2022",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "ellis",
+    [
+     3
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "ad3182241f",
+   "page": "trouble",
+   "sec": "Perforation",
+   "q": "Ellis III perforation: first moves, in order?",
+   "a": "1. Balloon across or just above the hole\n2. Echo, and drain a tamponade\n3. Covered stent, or a coil or fat for a small far vessel\n4. Reverse heparin once the equipment is out\n5. Surgery if it will not seal",
+   "src": "Standard teaching; outcomes in GNOCCI 2022",
+   "tag": "technique",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "7253f93462",
+   "page": "trouble",
+   "sec": "Perforation",
+   "q": "How dangerous is an Ellis III perforation?",
+   "a": "In the Glasgow series, 21% died at the procedure and 14% needed surgery. For Ellis II, 1.7% died.",
+   "src": "GNOCCI, J Am Heart Assoc 2022",
+   "tag": "classification",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "77d6ded7ad",
+   "page": "trouble",
+   "sec": "Aortic dissection",
+   "q": "Dunning classes of catheter dissection into the aorta?",
+   "a": "- **I:** coronary cusp only\n- **II:** up the aorta, under 40 mm\n- **III:** 40 mm or more",
+   "src": "Dunning classes from Arq Bras Cardiol 2017",
+   "tag": "classification",
+   "anchor": "trouble",
+   "fig": [
+    "dunning",
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "f438abdb0a",
+   "page": "trouble",
+   "sec": "Aortic dissection",
+   "q": "Dissection from the right coronary into the aorta. Which Dunning class?",
+   "a": "**Dunning I**\nStays in the coronary cusp.",
+   "src": "Dunning classes from Arq Bras Cardiol 2017",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "dunning",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "e5c4396e31",
+   "page": "trouble",
+   "sec": "Aortic dissection",
+   "q": "Dissection from the right coronary into the aorta. Which Dunning class?",
+   "a": "**Dunning III**\n40 mm or more up the aorta.",
+   "src": "Dunning classes from Arq Bras Cardiol 2017",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "dunning",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "9e6623bd29",
+   "page": "trouble",
+   "sec": "Aortic dissection",
+   "q": "Catheter dissection into the aorta: when do you operate?",
+   "a": "When it spreads, or with tamponade, aortic regurgitation, a lost coronary or shock. Otherwise stent the ostium to seal the entry, then repeat CT. Stable class III has been managed this way too.",
+   "src": "JSCAI 2022 review; AORTA 2016 review",
+   "tag": "decision",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "d613b866b3",
+   "page": "trouble",
+   "sec": "Coronary dissection",
+   "q": "Which NHLBI type of coronary dissection is this?",
+   "a": "**Type A**\nA faint haze. No dye left behind.",
+   "src": "NHLBI types. Standard teaching",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "nhlbi",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "aff4aab67c",
+   "page": "trouble",
+   "sec": "Coronary dissection",
+   "q": "Which NHLBI type of coronary dissection is this?",
+   "a": "**Type B**\nTwo tracks. No dye left behind.",
+   "src": "NHLBI types. Standard teaching",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "nhlbi",
+    [
+     1
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "54159fae79",
+   "page": "trouble",
+   "sec": "Coronary dissection",
+   "q": "Which NHLBI type of coronary dissection is this?",
+   "a": "**Type C**\nDye stays outside the lumen as a cap.",
+   "src": "NHLBI types. Standard teaching",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "nhlbi",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "a25f1cd8d6",
+   "page": "trouble",
+   "sec": "Coronary dissection",
+   "q": "Which NHLBI type of coronary dissection is this?",
+   "a": "**Type D**\nA spiral line of dye.",
+   "src": "NHLBI types. Standard teaching",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "nhlbi",
+    [
+     3
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "ae36de40ef",
+   "page": "trouble",
+   "sec": "Coronary dissection",
+   "q": "Which NHLBI type of coronary dissection is this?",
+   "a": "**Type E**\nA filling defect that persists.",
+   "src": "NHLBI types. Standard teaching",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "nhlbi",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "fabe2b6276",
+   "page": "trouble",
+   "sec": "Coronary dissection",
+   "q": "Which NHLBI type of coronary dissection is this?",
+   "a": "**Type F**\nEnds in an occlusion.",
+   "src": "NHLBI types. Standard teaching",
+   "tag": "picture",
+   "anchor": "trouble",
+   "fig": [
+    "nhlbi",
+    [
+     5
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "55ae7a7962",
+   "page": "trouble",
+   "sec": "Stent thrombosis",
+   "q": "Stent thrombosis: the time bands?",
+   "a": "- **Acute:** up to 24 hours\n- **Subacute:** 24 hours to 30 days\n- **Late:** 30 days to 1 year\n- **Very late:** after 1 year",
+   "src": "ARC-2 consensus, Circulation 2018",
+   "tag": "classification",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "663fe5b396",
+   "page": "trouble",
+   "sec": "Stent thrombosis",
+   "q": "Definite or probable stent thrombosis: what is the difference?",
+   "a": "**Definite** is proven on angiography or at post-mortem. **Probable** is an MI in the stent territory with no other clear cause. ARC-2 advises dropping \"possible\".",
+   "src": "ARC-2 consensus, Circulation 2018",
+   "tag": "classification",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "19e5043fc4",
+   "page": "trouble",
+   "sec": "Trapped equipment",
+   "q": "A guidewire is trapped in the LAD and cannot be pulled back. What is the surgical aim?",
+   "a": "Graft the vessel, and leave nothing in the aortic root where it can clot. A small fragment in a distal or already blocked vessel can stay.",
+   "src": "Texas Heart Inst J 2002; Iturbe 2012",
+   "tag": "technique",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "945cd0faea",
+   "page": "trouble",
+   "sec": "Contrast",
+   "q": "Contrast and the kidneys: when does the risk rise?",
+   "a": "Mainly at an eGFR under 30. Hydrate and use the least dye. Do not delay an emergency scan.",
+   "src": "NICE NG148; draft RCR contrast guidance",
+   "tag": "guideline",
+   "anchor": "trouble",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "74ef928034",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "A cross-section from inside the artery. What does it show?",
+   "a": "**Plaque rupture**\nA torn cap with a cavity opening into the lumen.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "picture",
+   "anchor": "inside",
+   "fig": [
+    "cross",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "c2d4479483",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "A cross-section from inside the artery. What does it show?",
+   "a": "**Plaque erosion**\nClot on an intact cap. OCT only: IVUS cannot see it.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "picture",
+   "anchor": "inside",
+   "fig": [
+    "cross",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "57aabbb6c3",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "A cross-section from inside the artery. What does it show?",
+   "a": "**Calcified nodule**\nA hard lump pushing in, with a shadow behind. Often leaves the stent underexpanded.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "picture",
+   "anchor": "inside",
+   "fig": [
+    "cross",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "44d7b5a7b7",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "A cross-section from inside the artery. What does it show?",
+   "a": "**Edge dissection**\nA flap in the lumen at the end of a stent.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "picture",
+   "anchor": "inside",
+   "fig": [
+    "cross",
+    [
+     3
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "db5cf5f5f3",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "A cross-section from inside the artery. What does it show?",
+   "a": "**Underexpanded stent**\nThe struts touch the wall, but the ring is small. Usually calcium.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "picture",
+   "anchor": "inside",
+   "fig": [
+    "cross",
+    [
+     4
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "0eee8f5978",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "A cross-section from inside the artery. What does it show?",
+   "a": "**Malapposed stent**\nStruts float away from the wall.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "picture",
+   "anchor": "inside",
+   "fig": [
+    "cross",
+    [
+     5
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "8791fbb04f",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "Which can IVUS not show: rupture, erosion or a calcified nodule?",
+   "a": "Erosion. IVUS is too coarse to show an intact cap with clot on it. OCT can.",
+   "src": "OCT morphology review 2022",
+   "tag": "pitfall",
+   "anchor": "inside",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "b264886a45",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "Smallest acceptable stent area outside the left main?",
+   "a": "Over 5.5 mm² on IVUS, or over 4.5 mm² on OCT. Or over 80% of the average normal lumen.",
+   "src": "EAPCI consensus, from a 2022 review",
+   "tag": "classification",
+   "anchor": "inside",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "4102937c60",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "On OCT, what calcium predicts an underexpanded stent?",
+   "a": "The rule of fives: an arc over 50% of the circle (180°), over 0.5 mm thick and over 5 mm long.",
+   "src": "Intracoronary imaging review, npj Cardiovasc Health 2025",
+   "tag": "classification",
+   "anchor": "inside",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "4c53da4675",
+   "page": "modern",
+   "sec": "IVUS and OCT",
+   "q": "Does IVUS-guided left main PCI improve outcomes?",
+   "a": "Know both sides. ESC 2024 gives imaging class I in complex PCI, including the left main. In 2026, OPTIMAL (806 left main patients) found 33.7% events with IVUS and 30.9% without. IVUS-CHIP was also neutral.",
+   "src": "ESC chronic coronary syndromes guideline 2024; OPTIMAL and IVUS-CHIP, NEJM 2026",
+   "tag": "guideline",
+   "anchor": "inside",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "461a4ff6bf",
+   "page": "modern",
+   "sec": "CT",
+   "q": "CAD-RADS 2.0: the stenosis categories?",
+   "a": "- **0:** none\n- **1:** 1 to 24%\n- **2:** 25 to 49%\n- **3:** 50 to 69%\n- **4A:** 70 to 99% in one or two vessels\n- **4B:** left main 50% or more, or three vessels 70% or more\n- **5:** occluded",
+   "src": "CAD-RADS 2.0, 2022",
+   "tag": "classification",
+   "anchor": "ct",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "2f0b6e3e0d",
+   "page": "modern",
+   "sec": "CT",
+   "q": "CT report says CAD-RADS 4B/P4/HRP. Translate it.",
+   "a": "Left main 50% or more, or three-vessel disease of 70% or more. Calcium score 1,000 or more, or a very heavy plaque burden. High-risk plaque features.",
+   "src": "CAD-RADS 2.0, 2022",
+   "tag": "classification",
+   "anchor": "ct",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "5aa4623113",
+   "page": "modern",
+   "sec": "CT",
+   "q": "High-risk plaque on CT: four features?",
+   "a": "- Outward remodelling\n- Low density\n- Spotty calcium\n- Napkin-ring sign",
+   "src": "CAD-RADS 2.0, 2022",
+   "tag": "classification",
+   "anchor": "ct",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "e8726a9674",
+   "page": "modern",
+   "sec": "CT",
+   "q": "What did FASTTRACK CABG show?",
+   "a": "A team could plan CABG from CT and FFR-CT alone in 99.1% of 114 patients. One arm, one scanner type, not powered for outcomes. Feasible, not proven equal.",
+   "src": "FASTTRACK CABG, Eur Heart J 2024",
+   "tag": "guideline",
+   "anchor": "ct",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "a68d81c0d5",
+   "page": "modern",
+   "sec": "CT",
+   "q": "CT before a redo sternotomy. What does it show, and what does it change?",
+   "a": "**Stuck to the bone**\nPlan peripheral cannulation, and bypass before the saw if needed.",
+   "src": "Standard teaching",
+   "tag": "picture",
+   "anchor": "ct",
+   "fig": [
+    "resternum",
+    [
+     1
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "5909491592",
+   "page": "modern",
+   "sec": "CT",
+   "q": "CT before a redo sternotomy. What does it show, and what does it change?",
+   "a": "**Graft at the midline**\nA patent graft crossing behind the saw line. The most feared injury.",
+   "src": "Standard teaching",
+   "tag": "picture",
+   "anchor": "ct",
+   "fig": [
+    "resternum",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "8dca316f63",
+   "page": "modern",
+   "sec": "CT",
+   "q": "CT before redo sternotomy: what do you check?",
+   "a": "Right ventricle, aorta, innominate vein and every graft against the bone. Aortic calcium. Femoral and axillary arteries.",
+   "src": "Standard teaching",
+   "tag": "technique",
+   "anchor": "ct",
+   "fig": null,
+   "chk": 0,
+   "n": 1
+  },
+  {
+   "id": "90107cdb2b",
+   "page": "modern",
+   "sec": "Clear arteries",
+   "q": "Abnormal CFR and IMR in ANOCA?",
+   "a": "CFR under 2.5 (some use under 2.0 with thermodilution). IMR 25 or more.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "classification",
+   "anchor": "anoca",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "16f8546ff1",
+   "page": "modern",
+   "sec": "Clear arteries",
+   "q": "Clear arteries on the resting film. This is during acetylcholine, with pain and ECG change. What is it?",
+   "a": "**Epicardial spasm**\nAcetylcholine: 90% narrowing or more, with pain and ECG change.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "picture",
+   "anchor": "anoca",
+   "fig": [
+    "endo",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "a4af61902f",
+   "page": "modern",
+   "sec": "Clear arteries",
+   "q": "Clear arteries on the resting film. This is during acetylcholine, with pain and ECG change. What is it?",
+   "a": "**Microvascular spasm**\nAcetylcholine: pain and ECG change, but the artery stays under 90%.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "picture",
+   "anchor": "anoca",
+   "fig": [
+    "endo",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "c4da366efb",
+   "page": "modern",
+   "sec": "Clear arteries",
+   "q": "MINOCA: what do the letters mean in the 2026 definition?",
+   "a": "Myocardial **injury** with non-obstructive coronary arteries, no stenosis of 50% or more. It is a working diagnosis. Do a cardiac MRI within 2 weeks. Infarction is confirmed in 22 to 27%.",
+   "src": "Fifth Universal Definition of MI 2026",
+   "tag": "classification",
+   "anchor": "anoca",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "3e19abb5d2",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "What is this?",
+   "a": "**Aneurysm**\nFocal, at least 1.5 times the normal segment. Look for clot inside and a stenosis at each end.",
+   "src": "ACC/AHA adult congenital guideline 2025; coronary aneurysm review 2024",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "unusual",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "be18b2ee04",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "What is this?",
+   "a": "**Ectasia**\nLong and wide. Dye swirls and clears slowly.",
+   "src": "ACC/AHA adult congenital guideline 2025; coronary aneurysm review 2024",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "unusual",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "7a55b9036e",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "What is this?",
+   "a": "**Fistula**\nA big, winding artery that empties into the wrong place.",
+   "src": "ACC/AHA adult congenital guideline 2025; coronary aneurysm review 2024",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "unusual",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "e53ecaace4",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "What is this?",
+   "a": "**Vein graft aneurysm**\nLate, often a mass on the chest film. The part lined with clot is not seen by dye.",
+   "src": "ACC/AHA adult congenital guideline 2025; coronary aneurysm review 2024",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "unusual",
+    [
+     4
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "b2335ec8dc",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "What is this?",
+   "a": "**ALCAPA in an adult**\nThe left coronary joins the pulmonary artery. It fills backwards from a large right coronary.",
+   "src": "ACC/AHA adult congenital guideline 2025; coronary aneurysm review 2024",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "unusual",
+    [
+     5
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "001979e71c",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "Coronary aneurysm: definition in an adult?",
+   "a": "At least 1.5 times the normal segment next to it. No agreed size for \"giant\".",
+   "src": "Coronary aneurysm review 2024",
+   "tag": "classification",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "bfb2c94817",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "Kawasaki disease: what makes an aneurysm giant?",
+   "a": "A z-score of 10 or more, or 8 mm or more.",
+   "src": "AHA Kawasaki statement 2017",
+   "tag": "classification",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "a66f273812",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "Coronary fistula closure: the main risk afterwards?",
+   "a": "MI, in 11 to 15% after surgery. The wide, slow artery clots.",
+   "src": "ACC/AHA adult congenital guideline 2025",
+   "tag": "pitfall",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "d416a68dc6",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "ALCAPA found in an adult: what operation?",
+   "a": "Surgery is class I. Reimplant the artery into the aorta. If it will not reach, tie it at the pulmonary artery and graft, usually LIMA to LAD.",
+   "src": "ACC/AHA adult congenital guideline 2025",
+   "tag": "decision",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "fe4b4b4456",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "Symptomatic myocardial bridge despite drugs: unroof or graft?",
+   "a": "Unroof. The artery is open in diastole, so it competes with a graft and the graft can fail. Avoid nitrates and stents.",
+   "src": "EHJ Case Reports; unroofing series 2022",
+   "tag": "decision",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "6c37ee5cfd",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "LIMA to LAD, angina on using the left arm. Diagnosis?",
+   "a": "Coronary-subclavian steal. Measure both arms: a difference over 10 to 15 mmHg is suspicious. Treating the subclavian is IIa with ischaemia, and before CABG if you will use that mammary.",
+   "src": "ESC peripheral arterial and aortic guideline 2024",
+   "tag": "decision",
+   "anchor": "unusual",
+   "fig": [
+    "unusual",
+    [
+     3
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "d75b1410a1",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "Mediastinal mass 15 years after CABG. What must you exclude?",
+   "a": "A vein graft aneurysm. Do a CT: clot hides the true size on angiography. Most complications occur above 40 mm.",
+   "src": "PMC4360750; World J Emerg Med 2025",
+   "tag": "pitfall",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "627d806ff4",
+   "page": "rare",
+   "sec": "Unusual arteries",
+   "q": "Disease only at both coronary openings. What causes do you consider?",
+   "a": "Chest radiotherapy, Takayasu arteritis, syphilis, catheter injury. Check the mammary after radiotherapy, and the subclavian in Takayasu.",
+   "src": "Medicine 2018 case report and references",
+   "tag": "pitfall",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "4041d48885",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "In-stent restenosis. Which Mehran pattern?",
+   "a": "**Mehran I**\nFocal, 10 mm or less.",
+   "src": "Mehran et al, Circulation 1999, from a 2026 review",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "isr",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "de4d533ef5",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "In-stent restenosis. Which Mehran pattern?",
+   "a": "**Mehran II**\nDiffuse, over 10 mm, inside the stent.",
+   "src": "Mehran et al, Circulation 1999, from a 2026 review",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "isr",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "bbdcdb01ad",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "In-stent restenosis. Which Mehran pattern?",
+   "a": "**Mehran III**\nRuns beyond the ends of the stent.",
+   "src": "Mehran et al, Circulation 1999, from a 2026 review",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "isr",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "fd26baf1eb",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "In-stent restenosis. Which Mehran pattern?",
+   "a": "**Mehran IV**\nOccluded. No flow through the stent.",
+   "src": "Mehran et al, Circulation 1999, from a 2026 review",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "isr",
+    [
+     3
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "40075263a8",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "Collaterals to a chronic occlusion. Which Werner grade?",
+   "a": "**CC0**\nNo continuous connection.",
+   "src": "EuroCTO consensus 2012",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "werner",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "6e1160e012",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "Collaterals to a chronic occlusion. Which Werner grade?",
+   "a": "**CC1**\nA continuous thread.",
+   "src": "EuroCTO consensus 2012",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "werner",
+    [
+     1
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "35dbea75d2",
+   "page": "rare",
+   "sec": "Stents and occlusions",
+   "q": "Collaterals to a chronic occlusion. Which Werner grade?",
+   "a": "**CC2**\nAs big as a small side branch.",
+   "src": "EuroCTO consensus 2012",
+   "tag": "picture",
+   "anchor": "unusual",
+   "fig": [
+    "werner",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "c72b1033cf",
+   "page": "rare",
+   "sec": "Transplant",
+   "q": "Transplanted heart: what makes vasculopathy CAV 3?",
+   "a": "Any of:\n- left main 50% or more\n- two main vessels 70% or more\n- branches 70% or more in all three systems\n- milder disease with LVEF 45% or less, or restrictive filling",
+   "src": "ISHLT grades 2010",
+   "tag": "classification",
+   "anchor": "unusual",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "4ca0c59e62",
+   "page": "rare",
+   "sec": "Redo",
+   "q": "Late vein graft failure with an open LIMA: PCI or redo?",
+   "a": "PCI first, to the native vessel rather than the old vein graft (IIa). Redo CABG is IIa when there is no open LIMA to the LAD.",
+   "src": "ESC chronic coronary syndromes guideline 2024",
+   "tag": "guideline",
+   "anchor": "redo",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "49e18f1a92",
+   "page": "rare",
+   "sec": "Redo",
+   "q": "Hybrid revascularisation: what is it, and what class?",
+   "a": "LIMA to LAD through a small incision, with stents elsewhere. IIb in ESC/EACTS 2018, in experienced centres.",
+   "src": "ESC/EACTS myocardial revascularisation guideline 2018",
+   "tag": "guideline",
+   "anchor": "redo",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "3117ff77eb",
+   "page": "rare",
+   "sec": "Trials",
+   "q": "NOBLE at 10 years: the result?",
+   "a": "Left main disease, 1,184 analysed. Death 23% with PCI, 25% with CABG (HR 0.93, 0.74 to 1.18). No difference. At 5 years PCI had more MI and repeat procedures.",
+   "src": "NOBLE, Lancet 2026",
+   "tag": "guideline",
+   "anchor": "evidence",
+   "fig": [
+    "lm10",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "5c4a8d92e0",
+   "page": "rare",
+   "sec": "Trials",
+   "q": "Survival is equal in left main disease. Why still offer CABG?",
+   "a": "Fewer later infarcts and repeat procedures. Stronger still with diabetes and multivessel disease, complex anatomy or poor LV. The trials took patients fit for both, and few had high SYNTAX scores.",
+   "src": "NOBLE 2026; pooled analysis, EuroPCR 2026",
+   "tag": "decision",
+   "anchor": "evidence",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "6b07d95a01",
+   "page": "rare",
+   "sec": "Trials",
+   "q": "FAME 3 at 5 years: the result?",
+   "a": "Three-vessel disease, no left main. Death, stroke or MI: 16.0% PCI, 14.1% CABG, not significantly different. More MI and repeat procedures after PCI.",
+   "src": "FAME 3, Lancet 2025, from summaries",
+   "tag": "guideline",
+   "anchor": "evidence",
+   "fig": null,
+   "chk": 1,
+   "n": 1
+  },
+  {
+   "id": "9c90f9f74b",
+   "page": "rare",
+   "sec": "Trials",
+   "q": "FAVOR IV-QVAS: what did it test?",
+   "a": "Grafting at valve surgery by angiogram-derived FFR against grafting every 50% lesion. Events at 30 days: 7.8% against 13.4%.",
+   "src": "FAVOR IV-QVAS, Lancet 2026, abstract",
+   "tag": "guideline",
+   "anchor": "evidence",
+   "fig": null,
+   "chk": 1,
+   "n": 1
   }
  ]
 }
