@@ -78,9 +78,9 @@
  },
  {
   "q": "Describe the Carpentier functional classification of mitral regurgitation.",
-  "a": "- **I**: normal leaflet motion – annular dilatation, perforation\n- **II**: excessive – prolapse or flail (chordal elongation/rupture, papillary rupture)\n- **IIIa**: restricted in systole and diastole – rheumatic, calcific\n- **IIIb**: restricted in systole – ischaemic tethering, dilated ventricle\nJet runs **away from a prolapsing** leaflet and **towards a restricted** one. Tricuspid uses the same scheme.",
+  "a": "- **I**: normal leaflet motion – annular dilatation, perforation\n- **II**: excessive – prolapse or flail (chordal elongation/rupture, papillary rupture)\n- **IIIa**: restricted in systole and diastole – rheumatic, calcific\n- **IIIb**: restricted in systole – ischaemic tethering, dilated ventricle\nJet runs **away from a prolapsing** leaflet and **towards a restricted** one. The tricuspid version uses types I, II and III, with no a/b split.",
   "sec": "Valve: classifications and severity",
-  "src": "Cardiac 1 (TSRA ch. 59); Carpentier, year not checked",
+  "src": "TSRA ch. 59 and ch. 48 (jet direction), via the notes; StatPearls, Mitral Regurgitation (NBK553135); tricuspid types: Cardiac 2 textbook section",
   "tag": "classification"
  },
  {

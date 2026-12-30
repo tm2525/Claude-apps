@@ -470,9 +470,9 @@
  },
  {
   "q": "A 32-year-old with unrepaired secundum ASD, SpO2 84%, PVR 11.4 WU unresponsive to NO and Qp:Qs 0.7. What do you do?",
-  "a": "**Do not close by either route.** PAH therapy and pregnancy counselling.\n\nEisenmenger = irreversible arteriolar remodelling. Operability rests on **PVR**, not biopsy grade (Heath-Edwards IV–VI is teaching, with no source).",
+  "a": "**Do not close by either route** (Eisenmenger: class **3, harm**). PAH therapy; **advise against pregnancy** and offer contraception.\n\nOperability rests on **PVR**, not biopsy grade: ESC 2020 allows ASD closure at 5 WU or more only if it falls below 5 on PAH therapy, and then fenestrated. (Heath-Edwards IV–VI as the irreversible grades is teaching.)",
   "sec": "Shunt lesions: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft worked case, not checked against a primary source; Heath-Edwards: no source found, teaching only",
+  "src": "ACC/AHA ACHD 2025 (closure and pregnancy, both 3: Harm) and ESC 2020; via the notes. The case is a FRCS Atlas teaching case; Heath-Edwards grades IV to VI: no source found",
   "tag": "viva"
  },
  {

@@ -631,7 +631,7 @@
  },
  {
   "q": "What did CLASP II TR show?",
-  "a": "- Repair won **47.5% v 24%** of pairwise comparisons, mainly from **quality of life**\n- 1-year death **8.8% v 4.6%** (not significant); HF admission 13.2% v 12.9%\n- TR moderate or less: **80% v 30%**\n- KCCQ +10.9 at 6 months",
+  "a": "- Repair won **47.5% v 24%** of pairwise comparisons (win ratio 1.98, 1.47 to 2.67), mainly from **quality of life**\n- 1-year death **8.8% v 4.6%** (not significant); HF admission 13.2% v 12.9%\n- TR moderate or less: **80% v 30%**\n- KCCQ +10.9 at 6 months",
   "sec": "Transcatheter tricuspid repair, late 2026: CLASP II TR and the TRIC-I-HF subgroups",
   "src": "TCT 2026 presentations, read from TCTMD reports only (no journal paper)",
   "tag": "trial"

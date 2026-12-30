@@ -332,7 +332,7 @@
   "q": "What are the markers of low cardiac output after paediatric bypass, and what other measures does the Atlas add?",
   "a": "- Mixed venous sat **<50-55%**, fall in **NIRS**, tachycardia, cool mottled peripheries, oliguria, rising lactate\n- **PRIMACORP**: prophylactic **high-dose** milrinone cut LCOS to **11.7% v 25.9%** on placebo (238 children)\n- **Delayed sternal closure** when myocardial oedema is severe",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "Congenital 13; milrinone trial (Circulation 2003, abstract), checked 28 Dec 2026; markers and delayed closure FRCS Atlas draft, not checked",
+  "src": "PRIMACORP (Circulation 2003, abstract, via the notes); venous and NIRS oximetry detect low output earlier than lactate: Chandler and Kirsch 2016. The 50 to 55% cut-off, bedside signs and delayed closure: FRCS Atlas only, no source found",
   "tag": "decision"
  },
  {
@@ -344,9 +344,9 @@
  },
  {
   "q": "Who is at risk of a pulmonary hypertensive crisis after paediatric surgery, and how does it present?",
-  "a": "- At risk: high preop pulmonary flow – **AVSD, truncus, large VSD, obstructed TAPVC**\n- Triggers: **suctioning**, pain, hypoxia, hypercapnia, acidosis\n- PA pressure surges to systemic or above, systemic pressure falls, desaturation, bradycardia",
+  "a": "- At risk: large preoperative shunt or late repair – **truncus, obstructed TAPVC**, large VSD, AVSD\n- Triggers: **suctioning**, pain, agitation, hypoxia, hypercapnia, acidosis\n- PA to systemic pressure ratio **above 0.75**, mean systemic pressure falls **20% or more**, saturation **under 90%**, CVP rises; bradycardia is taught as a late sign",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Kameny, Adv Pulm Hypertens 2016 (web extract); hypercarbia raises PVR: AHA 2025 PALS, via the notes. AVSD by name and bradycardia: FRCS Atlas only, no source found",
   "tag": "decision"
  },
  {
@@ -358,9 +358,9 @@
  },
  {
   "q": "A 4-month-old with Down syndrome is suctioned 8 h after AVSD repair: BP 78/45 to 38/20, SpO2 98 to 68%, PA 65/35. Four hours later, narrow-complex tachycardia at 205 with AV dissociation. Diagnoses?",
-  "a": "- First event: **pulmonary hypertensive crisis** – rescue with 100% O2, hyperventilation, sedation/paralysis, iNO\n- Second: **junctional ectopic tachycardia** – cool, correct K/Mg, reduce catecholamines, amiodarone, atrial pacing\n(Atlas worked case, not checked)",
+  "a": "- First event: **pulmonary hypertensive crisis** – 100% O2, sedation and analgesia, **iNO** (or prostacyclin) first line, brief hyperventilation/alkalosis while it starts; ECMO if refractory\n- Second: **junctional ectopic tachycardia** – cool to 35°C, correct K/Mg, sedate, amiodarone, atrial overdrive pacing; reducing catecholamines is taught\n(Atlas teaching case)",
   "sec": "Paediatric cardiac intensive care: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked against a primary source",
+  "src": "Crisis treatment: AHA 2025 PALS and Kameny 2016; JET: TSRA Clinical Scenarios (Fallot case); via the notes. The case is a FRCS Atlas teaching case; reducing catecholamines: no source found",
   "tag": "viva"
  },
  {

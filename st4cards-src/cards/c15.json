@@ -113,9 +113,9 @@
  },
  {
   "q": "Describe the generations of durable VAD and their key evidence.",
-  "a": "- **First**, pulsatile: HeartMate I: **REMATCH**, basis for destination therapy\n- **Second**, axial: HeartMate II: survival 80% at 1 year, 69% at 2 (INTERMACS); pump thrombosis about 10%\n- **Third**, centrifugal: **HeartMate 3** (maglev): MOMENTUM 3: fewer strokes, **14.6%** less pump thrombosis, 15.4% fewer reoperations v HMII; HVAD (ADVANCE, ENDURANCE; withdrawn 2021, from memory)",
+  "a": "- **First**, pulsatile: HeartMate XVE: **REMATCH** (1-year survival **52% v 25%** on drugs), basis for destination therapy\n- **Second**, axial: HeartMate II: survival 80% at 1 year, 69% at 2 (INTERMACS); pump thrombosis about 10%\n- **Third**, centrifugal: **HeartMate 3** (maglev): MOMENTUM 3: fewer strokes, **14.6%** (absolute) less pump thrombosis, 15.4% fewer reoperations v HMII\n- HVAD (ADVANCE, ENDURANCE): sales stopped **June 2021** for more strokes and deaths and failure to restart",
   "sec": "Durable ventricular assist devices",
-  "src": "Cardiac 15 core notes (HVAD withdrawal from memory)",
+  "src": "TSRA ch. 72 (HeartMate II figures, MOMENTUM 3); REMATCH device: ESC 2026 heart failure guideline and TSRA Clinical Scenarios; HVAD: Medtronic release 3 June 2021 and ISHLT 2023; via the notes (Cardiac 15, Congenital 13)",
   "tag": "trial"
  },
  {
@@ -4271,9 +4271,9 @@
  },
  {
   "q": "CHIP-BCIS3: does an Impella CP help during complex PCI in severe LV dysfunction without shock?",
-  "a": "No. 300 patients, median 22 months: no advantage on the composite end point, with a signal of more cardiovascular deaths in the pump arm.",
+  "a": "No. 300 patients, median 22 months: no advantage on the composite end point, win ratio 0.85 (0.63 to 1.15). Deaths 47 with the pump v 33 without, HR 1.54 (0.99 to 2.41).",
   "sec": "Cardiogenic shock and ECPR trials: DanGer Shock, ECLS-SHOCK, ARREST, Prague OHCA, INCEPTION",
-  "src": "Cardiac 15; CHIP-BCIS3 2026, TCTMD report",
+  "src": "Cardiac 15; CHIP-BCIS3, NEJM 2026 (abstract)",
   "tag": "trial"
  },
  {

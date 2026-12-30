@@ -463,16 +463,16 @@
  },
  {
   "q": "What did PROTECT H2H and PROTEMBO IDE show about cerebral embolic protection?",
-  "a": "- **PROTECT H2H** (522): Emboliner vs Sentinel; 30-day death, stroke or AKI **4.5% vs 5.0%**, non-inferior; stroke ~2% both; technical success 96% vs 87%\n- **PROTEMBO IDE** (305, 2:1:1): safety met; efficacy failed (new MRI lesion volume 402, 357, 366 mm³); stopped for futility\n- No device has shown fewer clinical strokes; nothing changes routine practice",
+  "a": "- **PROTECT H2H** (522): Emboliner vs Sentinel; 30-day death, stroke or AKI **4.9% vs 5.0%**, non-inferior; stroke ~2% both; technical success 96% vs 87%\n- **PROTEMBO IDE** (305, 2:1:1): safety met; efficacy failed (new MRI lesion volume 402, 357, 366 mm³); stopped for futility\n- No device has shown fewer clinical strokes; nothing changes routine practice",
   "sec": "Transcatheter trials 2026: cerebral protection head to head, anticoagulation after TAVI and two-year transseptal mitral replacement",
-  "src": "ACC.org summaries (ACC.26, TCT 2026); no full papers",
+  "src": "Meeting reports (ACC.26, TCT 2026); no full papers; H2H figure corrected 30 Dec 2026",
   "tag": "trial"
  },
  {
   "q": "What did ACASA-TAVI report, and should it change practice?",
-  "a": "- 360 TAVI patients: 12 months **DOAC alone vs aspirin alone**\n- DOAC reduced **HALT** on CT; non-inferior for bleeding, thromboembolism or death\n- Life-threatening/fatal bleeds only in aspirin arm (presenter)\n- No event rates read: **provisional**; does not yet change the single-antiplatelet default (ESC/EACTS 2025)",
+  "a": "- 360 TAVI patients: 12 months **DOAC alone vs aspirin alone**\n- DOAC reduced **HALT** on CT: **16.2% v 28.6%** (RR 0.55)\n- Bleeding, thromboembolism or death 7.5% v 10.6%: non-inferior\n- Life-threatening/fatal bleeds only in aspirin arm (presenter)\n- HALT is an imaging finding: this does not change the single-antiplatelet default (ESC/EACTS 2025)",
   "sec": "Transcatheter trials 2026: cerebral protection head to head, anticoagulation after TAVI and two-year transseptal mitral replacement",
-  "src": "ACC ESC 2026 summary only; no event rates",
+  "src": "ACASA-TAVI, JAMA 2026;336:1922 (abstract)",
   "tag": "trial"
  },
  {

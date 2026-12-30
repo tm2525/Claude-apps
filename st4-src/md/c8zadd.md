@@ -1458,11 +1458,12 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 | Outcome at 6 months unless stated | Stop when stable (255) | Standard course (253) |
 |---|---|---|
 | Median length of treatment | 26 days | 41 days |
-| Death, unplanned valve surgery or symptomatic embolism | 8.2% | 10.7% (non-inferior, P < 0.001) |
+| Primary efficacy end point: median days alive without antibiotics | 183 | 169 |
+| Primary safety end point: death, unplanned valve surgery or symptomatic embolism | 8.2% (21) | 10.7% (27) (non-inferior, P < 0.001) |
 | Death | 5.1% | 4.3%; HR 1.18 (0.53 to 2.63) |
 | Unplanned cardiac surgery | 2% | 4%; HR 0.49 (0.17 to 1.45) |
 | Symptomatic embolism | 2.4% | 3.2%; HR 0.75 (0.26 to 2.15) |
-| Relapse (time point not given in the report) | about 5% | 1.6%; P = 0.04 |
+| Relapse (time point not given in the report) | 13 patients (about 5%) | 4 patients (1.6%); P = 0.04 |
 
 - **Relapse is the catch.** It was more common after stopping early, and it was not part of the primary end point. Adding it did not change the conclusion. Most relapses were native valve infections treated with more antibiotics.
 - *E. faecalis* leaned towards the standard course. Be cautious with that organism.
@@ -1471,7 +1472,7 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 - It does not replace the 4 to 6 week courses in ESC 2023 or the AHA 2026 advice on treatment after surgery (at least 14 days after the operation). No guideline has adopted it in what I read. There were no UK sites.
 - Viva: "POET-II supports a shorter, response-guided course in selected stable patients, decided by an experienced Endocarditis Team with repeat TOE. I would warn about relapse and follow up closely. I would not do it for *E. faecalis* outside a specialist decision."
 
-Source: Bundgaard H, Pries-Heje M, Hjulmand J, et al. Response-tailored or standard-duration antibiotic treatment for infective endocarditis. N Engl J Med 2026, online ahead of print (ESC Congress, Munich, 28 August 2026); doi not given in the report. Read as the TCTMD report through an extraction tool; abstract and paper not read. https://www.tctmd.com/news/poet-ii-supports-shorter-antibiotic-course-infective-endocarditis
+Source: Bundgaard H, Pries-Heje M, Hjulmand J, et al. Response-tailored or standard-duration antibiotic treatment for infective endocarditis. N Engl J Med 2026, online ahead of print (ESC Congress, Munich, 28 August 2026); doi:10.1056/NEJMoa2607887. Read as the TCTMD report and the ACC meeting summary through an extraction tool; abstract and paper not read. https://www.tctmd.com/news/poet-ii-supports-shorter-antibiotic-course-infective-endocarditis
 
 ### Long-acting lipoglycopeptides
 - Dalbavancin and oritavancin; half-life >200 h. Systematic review of dalbavancin: clinical failure <10% in most studies. One centre: 61 older comorbid patients, 1090 hospital days saved, cure 86.9%.

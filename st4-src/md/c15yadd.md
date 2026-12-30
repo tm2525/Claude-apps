@@ -591,13 +591,13 @@ How to reconcile them in a viva:
 
 - Question: does an Impella CP during complex PCI help patients with severe LV dysfunction and extensive coronary disease who are **not** in shock?
 - Design: randomised trial, 300 patients, PCI with or without the pump, median follow-up 22 months.
-- Result: no advantage on the composite of death, disabling stroke, spontaneous MI, cardiovascular admission or periprocedural myocardial injury. An investigator described almost twice as many cardiovascular deaths with the pump. The report I read gave no event rates or confidence intervals, so quote the direction only.
+- Result: no advantage on the composite of death, disabling stroke, spontaneous MI, cardiovascular admission or periprocedural myocardial injury. Win ratio 0.85 (0.63 to 1.15), P = 0.30. Death from any cause was 47 patients with the pump against 33 without: HR 1.54 (0.99 to 2.41), so a worrying trend but not significant. Bleeding and vascular complications were similar (PubMed abstract). An investigator described almost twice as many cardiovascular deaths with the pump (TCTMD report).
 - Substudy (97 patients): the pump raised mean arterial pressure and cardiac index and lowered wedge pressure. Loss of pulse pressure was much more common (RR 7.83, 2.53 to 24.24) and was linked to myocardial injury. Whether it causes the injury is disputed.
 - Do not mix this with DanGer Shock. That trial took STEMI with shock and showed fewer deaths. Better numbers on the monitor did not become better outcomes here.
 - It weakens the ESC 2024 class IIb option for a pump in high-risk PCI. The class itself has not been changed in anything I read.
 - Viva: "In a patient with poor LV function and complex disease, routine Impella-protected PCI is not supported. That makes the heart team discussion about CABG more important."
 
-Source: CHIP-BCIS3, N Engl J Med, March 2026 (paper not read; full citation not captured); haemodynamic substudy, Ezad S, EuroPCR, 21 May 2026. Read as the TCTMD report of 26 May 2026 through an extraction tool. https://www.tctmd.com/news/chip-bcis3-hemodynamic-substudy-aims-clarify-why-impella-didnt-benefit-high-risk-pci
+Source: CHIP-BCIS3. Left ventricular unloading in high-risk percutaneous coronary intervention. N Engl J Med, online 29 March 2026, doi:10.1056/NEJMoa2515704, PMID 41910380; PubMed abstract read on 30 December 2026, full paper not read. https://pubmed.ncbi.nlm.nih.gov/41910380/ Haemodynamic substudy, Ezad S, EuroPCR, 21 May 2026, read as the TCTMD report of 26 May 2026 through an extraction tool. https://www.tctmd.com/news/chip-bcis3-hemodynamic-substudy-aims-clarify-why-impella-didnt-benefit-high-risk-pci
 
 ### Refractory out-of-hospital arrest: ECPR trials
 !fig f22_ecpr_trials | Primary end points of ARREST, Prague OHCA and INCEPTION (drawn for these notes from the three papers)

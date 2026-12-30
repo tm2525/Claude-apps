@@ -16,5 +16,17 @@
   "slug": "t6",
   "anchor": "This replaces the AATS 2023 document. A panel of 14 surgeons",
   "caption": "The AATS 2026 route from CT to adjuvant treatment. Drawn for these notes from the consensus (Kidane 2026)"
+ },
+ {
+  "fig": "d30_airway_collapse",
+  "slug": "t12",
+  "anchor": "Two problems make the central airway collapse on breathing out",
+  "caption": "Central airway collapse on expiration, and what the mesh does. Original drawing for these notes, after Buitrago 2017"
+ },
+ {
+  "fig": "d30_sgs_recur",
+  "slug": "t12",
+  "anchor": "Rule of thumb: short, simple, web-like scar",
+  "caption": "Repeat operation by first treatment in idiopathic subglottic stenosis (810 patients). Drawn for these notes from Gelbard 2020"
  }
 ]

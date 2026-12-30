@@ -62,7 +62,7 @@ Primary MR is a surgical disease with repair as the goal; secondary MR is a vent
 - Posterior leaflet: resect when there is excess tissue and height; otherwise respect it with PTFE neochordae. Reduce posterior height to about 15 mm or less to avoid systolic anterior motion.
 - Anterior leaflet: neochordae or chordal transfer; never resect more than a small triangle.
 - Ring: size to the anterior leaflet surface and intertrigonal distance; true-size for degenerative disease, undersize only for ischaemic annular dilatation.
-- Test with saline, look for a symmetrical line of closure in the posterior third of the orifice, then confirm on TOE: no more than mild MR, coaptation length 5–8 mm, mean gradient under 5 mmHg.
+- Test with saline, look for a symmetrical line of closure in the posterior third of the orifice, then confirm on TOE: no more than mild MR, coaptation length at least 8 mm between A2 and P2 (corrected 30 December 2026 from 5–8 mm: Dreyfus and Jouan 2026, in Cardiac 1), mean gradient under 5 mmHg.
 - Annular sutures: stay shallow at the anterolateral commissure and P1 (circumflex) and at the posteromedial commissure (conduction tissue).
 
 ## Tricuspid valve
@@ -297,7 +297,7 @@ The surgical and 3D en face views match: aortic valve at the top, appendage on t
 - If it appears: fill, slow the heart, stop inotropes and raise afterload before going back on bypass.
 - Functional mitral regurgitation is underestimated under anaesthesia; rely on the preoperative awake study for the decision.
 - Atheroma that is mobile or over 4–5 mm thick in the ascending aorta changes the cannulation and clamp strategy; epiaortic scanning sees the distal ascending aorta that TOE cannot.
-- Contraindications: oesophageal stricture, tumour, recent oesophageal or gastric surgery, perforation; caution with varices.
+- Contraindications (corrected 30 December 2026, ASE/SCA 2013 and TSRA ch. 48). Absolute: oesophageal stricture, tumour, diverticulum, perforation or fistula, active upper gastrointestinal bleeding. Relative: recent upper gastrointestinal surgery, varices, coagulopathy, cervical spine disease, large hiatus hernia.
 - Standard: the ASE and SCA comprehensive examination of 28 views (2013).
 
 ### Cardiac CT: what the surgeon needs from it
@@ -309,7 +309,7 @@ The surgical and 3D en face views match: aortic valve at the top, appendage on t
 | Is minimally invasive surgery suitable? | Aorto-iliac atheroma and tortuosity; femoral vessel size; chest wall shape; mitral annular calcification | Retrograde perfusion is avoided with significant atheroma; choose sternotomy or antegrade perfusion |
 | Does a transcatheter valve fit? | Annulus area and perimeter; calcium in the LVOT; coronary heights; sinus width; sinotubular junction; bicuspid morphology; ilio-femoral lumen of about 5–5.5 mm or more | Valve type and size; coronary protection; access route; or surgery |
 | How severe is the stenosis when echo is discordant? | Valve calcium score | Severe is likely at about 2,000 units in men and 1,200 in women |
-| Is there coronary disease? | Coronary CT angiography | Can replace invasive angiography before valve surgery when the probability is low; also for a vegetation on the aortic valve |
+| Is there coronary disease? | Coronary CT angiography | Recommended instead of invasive angiography when the pre-test likelihood is 50% or less (ESC/EACTS 2025, I B; updated 30 December 2026); also for a vegetation on the aortic valve |
 | How big is the aorta? | Gated root; double-oblique diameters at the annulus, sinuses, sinotubular junction, ascending, arch and descending; compare like with like over time | Thresholds in the Echo and CT thresholds tab |
 | Dissection | Entry tear, extent, branch vessel and coronary involvement, malperfusion, effusion, false lumen at the cannulation site | Extent of repair and cannulation |
 | Endocarditis | Abscess, false aneurysm, fistula, prosthetic dehiscence; splenic, renal and cerebral emboli | Extent of reconstruction; timing |

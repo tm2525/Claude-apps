@@ -150,63 +150,63 @@
   "q": "What are the main classes of systemic anti-cancer therapy in lung cancer and their toxicities?",
   "a": "- **Cytotoxic**: platinum + pemetrexed/vinorelbine/gemcitabine/paclitaxel; myelosuppression, nausea, renal and hearing damage (cisplatin), neuropathy\n- **Immunotherapy**: PD-1, PD-L1, CTLA-4; pneumonitis, colitis, hepatitis, thyroiditis, hypophysitis, adrenal insufficiency, myocarditis\n- **Targeted**: rash, diarrhoea, ILD, QT, LFTs\n- **ADCs** (trastuzumab deruxtecan): ILD, myelosuppression",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "Immune toxicities and class of each drug: course and presentation slides; osimertinib toxicities and antibody targets via the notes (Thoracic 4). Cytotoxic and trastuzumab deruxtecan toxicities: no source found in the notes (30 Dec 2026)",
   "tag": "drug"
  },
  {
   "q": "Name the immunotherapy agents by target.",
-  "a": "- **PD-1**: nivolumab, pembrolizumab\n- **PD-L1**: atezolizumab, durvalumab\n- **CTLA-4**: ipilimumab",
+  "a": "- **PD-1**: nivolumab, pembrolizumab\n- **PD-L1**: atezolizumab, durvalumab\n- **CTLA-4**: ipilimumab (given with nivolumab, NICE TA724)",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "PD-1 and PD-L1 agents: trial presentation slides 12 to 28, via the notes (Thoracic 4). Ipilimumab is in NICE TA724; its CTLA-4 target: no source found in the notes (30 Dec 2026)",
   "tag": "drug"
  },
  {
   "q": "Name the targeted drugs for each driver mutation in NSCLC.",
-  "a": "- EGFR: **osimertinib**\n- ALK: **alectinib, lorlatinib**\n- ROS1: **entrectinib**\n- BRAF: **dabrafenib + trametinib**\n- MET exon 14: **tepotinib**\n- RET: **selpercatinib**\n- KRAS G12C: **sotorasib, adagrasib**",
+  "a": "- EGFR: **osimertinib**\n- ALK: **alectinib, brigatinib, lorlatinib**\n- ROS1: **entrectinib**, crizotinib\n- BRAF V600: **dabrafenib + trametinib**\n- MET exon 14: **tepotinib**\n- RET: **selpercatinib**\n- KRAS G12C: **sotorasib**, only after earlier treatment",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "NICE treatment pathways, November 2026, via the notes (Thoracic 4)",
   "tag": "drug"
  },
  {
   "q": "What systemic treatment is given by stage in resectable NSCLC?",
-  "a": "- **IA**: none\n- **IB**: adjuvant osimertinib (EGFR) or alectinib (ALK, ≥4 cm); otherwise chemo only for high-risk features\n- **II–III, no EGFR/ALK**: neoadjuvant or perioperative chemo-IO; or surgery then adjuvant chemo ± IO\n- **II–III, EGFR/ALK**: surgery, then **osimertinib 3 years** or **alectinib 2 years**",
+  "a": "- **IA**: none\n- **IB** (over 3 to 4 cm): adjuvant osimertinib if EGFR; otherwise surveillance, MDT if high-risk features\n- **≥4 cm or node positive (II–III), no EGFR/ALK**: neoadjuvant or perioperative chemo-IO; or surgery then adjuvant chemo ± IO\n- **II–III, EGFR**: surgery, cisplatin doublet if fit, then **osimertinib 3 years**\n- **ALK, ≥4 cm or node positive**: surgery, then **alectinib 2 years**",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "ESMO 2025; AATS 2026; NICE TA1014 and TA1043, via the notes (Thoracic 4, 6)",
   "tag": "decision"
  },
  {
   "q": "What systemic treatment is given in unresectable stage III, stage IV and small cell lung cancer?",
-  "a": "- **III unresectable**: concurrent CRT then **durvalumab 12 months**; osimertinib if EGFR\n- **IV driver**: matched targeted drug first (not KRAS G12C: sotorasib only after earlier treatment)\n- **IV, PD-L1 ≥50%**: pembrolizumab alone or chemo-IO\n- **IV, PD-L1 <50%**: platinum doublet + IO\n- **SCLC limited**: CRT then durvalumab; **extensive**: platinum-etoposide + atezolizumab or durvalumab",
+  "a": "- **III unresectable**: concurrent CRT then **durvalumab 12 months** (NICE: PD-L1 **≥1%**); osimertinib if EGFR\n- **IV driver**: matched targeted drug first (not KRAS G12C: sotorasib only after earlier treatment)\n- **IV, PD-L1 ≥50%**: pembrolizumab or atezolizumab alone; chemo-IO if a fast response is needed\n- **IV, PD-L1 <50%**: platinum doublet + IO\n- **SCLC limited**: CRT then durvalumab; **extensive**: platinum-etoposide + atezolizumab or durvalumab",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "ESMO 2025; NICE TA798, TA1156, TA1099, TA638, TA1041 and the NICE NSCLC pathways, via the notes (Thoracic 3, 4, 5)",
   "tag": "decision"
  },
  {
   "q": "What does the surgeon need to do about systemic therapy before and after resection?",
-  "a": "- Get **enough tissue** at first biopsy for PD-L1 and sequencing (EBUS cytology often insufficient)\n- Know EGFR/ALK **before the MDT decides**\n- Operate **4–6 weeks** after last neoadjuvant cycle\n- Refer every resected **IB–III** to oncology with molecular results",
+  "a": "- Get **enough tissue** at first biopsy for PD-L1 and sequencing; EBUS samples are **usually suitable for PD-L1**, but repeat if cells are few\n- Know EGFR, ALK and PD-L1 **before the MDT decides**\n- Operate **within 6 weeks** of the last neoadjuvant cycle (CheckMate 816)\n- Refer every resected **IB–III** to oncology with molecular results",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "ERS/ESGE/ESTS 2026 (EBUS); ESMO 2025 (V, A); CheckMate 816, NEJM 2022; AATS 2026 (I, A), via the notes (Thoracic 1, 4, 6, 16)",
   "tag": "decision"
  },
  {
   "q": "What checks are needed before operating after immunotherapy, and when should bevacizumab stop?",
-  "a": "- Check for **pneumonitis** (repeat transfer factor), **thyroid and adrenal function**, liver tests\n- **Steroid cover** if adrenal axis suppressed\n- Stop **bevacizumab ~6 weeks** before surgery\n- Discuss holding targeted drugs with oncology",
+  "a": "- Repeat **FEV1 and transfer factor** after neoadjuvant treatment (pneumonitis can lower it)\n- Look for immune toxicity: lung, **thyroid, adrenal/pituitary**, liver, bowel; **steroid cover** if adrenal axis suppressed\n- Stop **bevacizumab at least 6–8 weeks** before elective surgery (half-life ~20 days); restart no sooner than **28 days** after and once healed\n- Targeted drugs: agree with oncology; NeoADAURA allowed osimertinib until just before surgery",
   "sec": "Systemic anti-cancer therapy: overview for the surgeon",
-  "src": "General knowledge, not checked (17 Nov 2026)",
+  "src": "Roche medical information (bevacizumab, web extract); ERS/ESTS 2025 (repeat lung function) and NeoADAURA protocol via the notes; toxicity screen as in the course teaching (Thoracic 4)",
   "tag": "decision"
  },
  {
   "q": "When is neoadjuvant chemoimmunotherapy indicated, according to the course slide?",
-  "a": "- Resectable NSCLC **stage IB–IIIA** (tumour **≥4 cm or node positive**)\n- **No EGFR or ALK** alteration\n- Nivolumab 360 mg + platinum doublet × **3 cycles**, then surgery",
+  "a": "- Resectable NSCLC, **≥4 cm or node positive** (stage IB–IIIA in the 7th edition used by the trial)\n- **No EGFR or ALK** alteration\n- Nivolumab 360 mg + platinum doublet × **3 cycles**, then surgery within 6 weeks",
   "sec": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
-  "src": "Course pack archive slide (as taught, not checked)",
+  "src": "CheckMate 816 (Forde, NEJM 2022, read in full) and NICE TA876, via the notes (Thoracic 4, 16)",
   "tag": "decision"
  },
  {
   "q": "When should neoadjuvant treatment not be given?",
-  "a": "- **Stage I** (<4 cm, N0): surgery first\n- **EGFR or ALK positive**: surgery then adjuvant targeted therapy\n- **Unfit for chemotherapy**\n- **Emergency or urgent** resection needed",
+  "a": "- **Stage I** (<4 cm, N0): surgery first\n- **EGFR or ALK positive**: surgery then adjuvant targeted therapy\n- **Not eligible for chemo-immunotherapy**: surgery then adjuvant chemo if possible; AATS: if only immunotherapy is contraindicated, give the platinum doublet alone\n- **Emergency or urgent** resection needed",
   "sec": "Interactive course pack, 18 November 2026: \"When is neoadjuvant indicated\" (archive slide)",
-  "src": "Course pack archive slide (as taught, not checked)",
+  "src": "ESMO 2025 and AATS 2026, via the notes (Thoracic 4, 6). Emergency or urgent resection: course slide, no published source found in the notes (30 Dec 2026)",
   "tag": "decision"
  },
  {
@@ -449,9 +449,9 @@
  },
  {
   "q": "What is Triple M after checkpoint inhibition and how is it managed?",
-  "a": "- Concurrent **myocarditis, myositis, myasthenia**, usually within **1–2 months**, high mortality\n- Tests: troponin, CK, LFTs, **AChR antibodies**; ECG, echo, cardiac MRI; EMG\n- Stop drug; **high-dose methylprednisolone** early; IVIg or plasma exchange; escalate to mycophenolate, abatacept, tocilizumab, rituximab\n- New ptosis, proximal weakness or troponin rise: **don't go to theatre** until excluded",
+  "a": "- Concurrent **myocarditis, myositis, myasthenia**, usually **2–4 weeks** after starting (median **21 days**); mortality **40–60%**\n- Tests: troponin, CK, LFTs, **AChR antibodies** (negative in up to a third); ECG, echo, cardiac MRI; EMG (may be normal)\n- Stop drug; **methylprednisolone 500–1000 mg/day**; early **IVIg**; escalate: mycophenolate, abatacept + ruxolitinib, tocilizumab, rituximab. Plasma exchange: benefit doubtful\n- New ptosis, proximal weakness or troponin rise: **don't go to theatre** until excluded",
   "sec": "Your presentation: targeted therapy and immunotherapy trials",
-  "src": "Thoracic 4 notes (management from memory, not checked)",
+  "src": "Sánchez-Camacho, Front Immunol 2025 (case series and review, web extract); presentation slide 34 via the notes (Thoracic 4). The theatre advice is a teaching point",
   "tag": "complication"
  },
  {
@@ -743,9 +743,9 @@
  },
  {
   "q": "What does \"EGFR positive\" mean, and what is the exon distribution of EGFR mutations?",
-  "a": "- EGFR is a normal receptor; \"positive\" = a **sensitising mutation** leaving signal switched on\n- 40–50% in Asians; UK average **16%** (not confirmed; notes say 10–15% in Europeans)\n- Exon 19 del **48.2%**, L858R **47.2%**, exon 20 ins **3.7%** (resistant), G719X 3.2%",
+  "a": "- EGFR is a normal receptor; 'positive' = a **sensitising mutation** leaving signal switched on\n- About **49%** in Asian and **14%** in European patients; UK average 16% as taught\n- Of EGFR mutations: exon 19 del **40–67%**, L858R **28–41%** by region (slide: 48% and 47%)\n- As taught: exon 20 ins **3.7%** (resistant to standard drugs), G719X 3.2%",
   "sec": "ST4 course slides: EGFR inhibitors, ADAURA and other drivers (what the course adds)",
-  "src": "Course slides 175-178 (exon distribution and UK rate not checked)",
+  "src": "Meta-analysis in Mol Diagn Ther, doi 10.1007/s40291-021-00563-1 (web extract); ST4 course slides 175-178. UK 16%, exon 20 and G719X figures: slide only, no published source found (30 Dec 2026)",
   "tag": "number"
  },
  {
@@ -1013,5 +1013,12 @@
   "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
   "src": "Thoracic 4; MDT-BRIDGE 2026, news reports",
   "tag": "viva"
+ },
+ {
+  "q": "What is NICE's position on sotorasib, lurbinectedin maintenance and serplulimab at December 2026?",
+  "a": "- **Sotorasib** (KRAS G12C, after earlier treatment): final draft July 2026 says it should not be used; appeal in December, outcome not found\n- **Lurbinectedin with atezolizumab** (TA1198): no recommendation, company withdrew\n- **Serplulimab** with chemotherapy, extensive small-cell (TA1167): recommended\n- No change to perioperative options",
+  "sec": "NICE lung cancer appraisals: position at 30 December 2026",
+  "src": "Thoracic 4; NICE, read as search extracts 30 Dec 2026",
+  "tag": "guideline"
  }
 ]

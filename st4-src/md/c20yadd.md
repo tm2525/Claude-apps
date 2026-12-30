@@ -77,7 +77,7 @@ Reading it: routine use of this device does not prevent early stroke after TAVI.
 
 ## Transcatheter trials 2026: cerebral protection head to head, anticoagulation after TAVI and two-year transseptal mitral replacement
 
-Added 24 November 2026 from (1) PROTECT H2H (Emboliner against Sentinel), ACC.26, read from "ACC.26 structural intervention trials offer viable options" (ACC.org, April 2026); journal not given. (2) PROTEMBO IDE, TCT 2026 Late-Breaking Clinical Trials, read from the ACC TCT 2026 summary; journal not given. (3) ACASA-TAVI (presented by Øyvind Lie), ESC Congress 2026 and JAMA 2026, read from the ACC ESC 2026 summary only (no event rates were given). (4) ENCIRCLE two-year results (SAPIEN M3 transseptal mitral replacement), TCT 2026 and JACC 2026, read from the ACC TCT 2026 JACC summary only. No full papers were opened.
+Added 24 November 2026 from (1) PROTECT H2H (Emboliner against Sentinel), ACC.26, read from "ACC.26 structural intervention trials offer viable options" (ACC.org, April 2026); journal not given. (2) PROTEMBO IDE, TCT 2026 Late-Breaking Clinical Trials, read from the ACC TCT 2026 summary; journal not given. (3) ACASA-TAVI: Dodgson CS, Herstad J, Kløve SF, et al. JAMA 2026;336(21):1922-1931, doi:10.1001/jama.2026.17036; abstract read on 30 December 2026, with the ACC ESC 2026 summary. (4) ENCIRCLE two-year results (SAPIEN M3 transseptal mitral replacement), TCT 2026 and JACC 2026, read from the ACC TCT 2026 JACC summary only. No full papers were opened.
 
 BHF PROTECT-TAVI (Sentinel did not reduce stroke), UK TAVI and SMART are already in this tab.
 
@@ -85,14 +85,14 @@ BHF PROTECT-TAVI (Sentinel did not reduce stroke), UK TAVI and SMART are already
 
 | Trial | Design | Result |
 |---|---|---|
-| PROTECT H2H (ACC.26) | Open-label RCT, 522 randomised (485 analysed), Emboliner against Sentinel; 30-day death, stroke or stage 3 AKI, non-inferiority | 4.5% against 5.0%, non-inferior; stroke about 2% in both; technical success 96% against 87% (p=0.0005); more debris captured with Emboliner |
+| PROTECT H2H (ACC.26) | Open-label RCT, 522 randomised (485 analysed), Emboliner against Sentinel; 30-day death, stroke or stage 3 AKI, non-inferiority | 4.9% against 5.0%, non-inferior (corrected 30 December 2026 from three meeting reports; the first summary read gave 4.5%); stroke about 2% in both; technical success 96% against 87% (p=0.0005); more debris captured with Emboliner |
 | PROTEMBO IDE (TCT 2026) | RCT 2:1:1, 305 patients: ProtEmbo against Sentinel against no protection | Safety met (MACCE 7.6%, 8.5%, 11.6%; ProtEmbo below a 19% goal). Efficacy failed: median new MRI lesion volume at 36 hours 402, 357 and 366 mm3. Stopped early for futility |
 
 What it changes: nothing yet for routine practice. After BHF PROTECT-TAVI, no device has shown fewer clinical strokes; PROTECT H2H only compares two devices, and PROTEMBO showed no reduction in new brain lesions against no protection.
 
 ### ACASA-TAVI (ESC 2026, JAMA)
 
-360 patients having TAVI for severe AS, randomised to 12 months of a direct oral anticoagulant alone or aspirin alone. Anticoagulation reduced hypoattenuated leaflet thickening (HALT) on CT and was non-inferior for bleeding, thromboembolism or death; the presenter noted that life-threatening and fatal bleeds occurred only in the aspirin arm. Event rates and confidence intervals were not in the summary I read, so treat this as provisional until the paper is checked. Until the full results are read it should not be taken to change the single-antiplatelet default in the 2025 ESC/EACTS guideline.
+360 patients having TAVI for severe AS, randomised to 12 months of a direct oral anticoagulant alone or aspirin alone. Anticoagulation reduced hypoattenuated leaflet thickening (HALT) on CT at 12 months: 16.2% against 28.6%, RR 0.55 (0.37 to 0.82), P = 0.004 (168 scanned in each arm). It was non-inferior for bleeding, thromboembolism or death: 7.5% against 10.6%, difference -3.3 points (-9.5 to 2.8). The presenter noted that life-threatening and fatal bleeds occurred only in the aspirin arm. HALT is an imaging finding, and the trial was small, so it was not built to show fewer strokes or deaths (my reading). It should not be taken to change the single-antiplatelet default in the 2025 ESC/EACTS guideline.
 
 
 ### EMPAVR: empagliflozin after TAVI does not speed LV mass regression (added 30 December 2026)

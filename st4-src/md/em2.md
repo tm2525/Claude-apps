@@ -216,7 +216,7 @@ Sources for this block: TSRA ch. 115 (on disk, full text); "The pulmonary hilum 
 **Then:** State who compresses, who opens, who gets control and who tells the anaesthetist (Thoracic 7).
 
 **Pitfalls and viva points:**
-- "Conversion for bleeding is not a complication, delay is" (Thoracic 9). Conversion 5 to 10% expected (Thoracic 9).
+- "Conversion for bleeding is not a complication, delay is" (Thoracic 9). Conversion 2 to 15% across series, about 5.7% in VIOLET (Thoracic 9).
 - No clips or energy into a field that cannot be seen (Thoracic).
 - Sponge stick on the table for every VATS hilar dissection; drape for thoracotomy (Thoracic; Cheat sheet 21).
 

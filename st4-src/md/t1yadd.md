@@ -887,3 +887,24 @@ Added 18 December 2026. Tests who needs invasive staging, which test reaches whi
 - Single-station 5/6 disease is N2a in TNM 9, so a T1 tumour with it is stage IIB (Thoracic 16 "TNM 9 stage groups"); the chapter uses TNM 8. The chapter's "level 5 and 6 are level 2 nodes" is a misprint for N2.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 7, "Mediastinal staging", by Sarah Yousef MD and Matthew Schuchert MD (adapted from the 1st edition chapter by David D. Odell and Jonathan D'Cuhna), pp. 72 to 78 (Tobin's uploaded copy, read in full).
+
+## Lung-RADS 2026: what changed (added 30 December 2026)
+
+The American College of Radiology released version 2026 on 30 November 2026. It replaces version 2022. It is for screening CT in the United States. **UK screening uses volumes and the BTS approach**, so quote it as the American system.
+
+| Item | 2022 | 2026 |
+|---|---|---|
+| Size | To one decimal place, volumes allowed | Whole millimetres; volumes removed |
+| Growth within 12 months | More than 1.5 mm | **2 mm or more** (same rule for cyst wall thickness) |
+| Ground-glass under 6 mm | Category 2 | Category 1 |
+| Typical solid nodule on the pleura, under 10 mm | Category 2 | Category 1, even if new or growing |
+| Growing ground-glass, 30 mm or more | No separate rule | 4B |
+| Multilocular cyst, no solid part | 4A | **3** |
+| Cyst with any solid part | Depended on change | **4B** |
+| PET-CT for category 4A | An option | Removed: CT at 3 months or referral |
+| Category 3 name | Probably benign | Low suspicion for malignancy |
+
+- Category 4B: PET-CT if the solid part is 8 mm or more, with tissue or referral.
+- Category 0 is narrower: consolidation, or a solid nodule of 8 mm or more that looks infected. Repeat CT in 1 to 3 months.
+
+Source: American College of Radiology Bulletin, "Lung-RADS v2026: what to expect", 30 November 2026 (read; gives no numbers). Figures from a secondary summary, RT Medical Systems, "Lung-RADS v2026: what changes in lung CT reports" (web extract). Hammer M, Petranovic M, Prosper AE, et al. ACR Lung-RADS v2026: updated assessment categories and management recommendations. Radiology, online 22 December 2026 (abstract only). The ACR category table itself was not opened, so check it before using a category in practice. https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/lung-rads-v2026-what-to-expect https://rtmedical.com.br/en/lung-rads-v2026-changes/

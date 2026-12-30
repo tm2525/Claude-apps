@@ -267,9 +267,9 @@
  },
  {
   "q": "What is the hemi-Commando, and what are the risks and results of Commando-type operations?",
-  "a": "- Hemi-Commando: root homograft with attached anterior mitral leaflet rebuilds curtain; native mitral kept\n- Risks: bleeding from long suture lines, patch dehiscence, long cross-clamp (**184–218 min**); heart block and pseudoaneurysm (from memory)\n- Elgharably 2018: 37 hemi-Commando, 73% prosthetic; hospital death **8%**\n- Commando survival no worse than abscess surgery with curtain preserved",
+  "a": "- Hemi-Commando: root homograft with attached anterior mitral leaflet rebuilds curtain; native mitral kept\n- Risks: bleeding from long suture lines, patch dehiscence, long cross-clamp (**184–218 min**), heart block (permanent pacemaker in **all 4** of one small series); pseudoaneurysm is taught\n- Elgharably 2018: 37 hemi-Commando, 73% prosthetic; hospital death **8%**\n- Commando survival no worse than abscess surgery with curtain preserved",
   "sec": "Endocarditis: surgical approach and operative strategy",
-  "src": "Navia 2023; Elgharably EJCTS 2018; Medicina 2026; Perri 2022",
+  "src": "Navia 2023; Elgharably EJCTS 2018; Medicina 2026; Perri 2022; Sidik 2025 (via the notes); pacemaker: Chen 2021 (PMC full text). Pseudoaneurysm after a Commando: no source found (looked 30 Dec 2026)",
   "tag": "complication"
  },
  {
@@ -288,9 +288,9 @@
  },
  {
   "q": "What are the intraoperative principles of endocarditis surgery?",
-  "a": "- Median sternotomy (I); TOE mandatory (I)\n- Bicaval if mitral, tricuspid, RA or curtain may need work\n- Minimal handling before clamp (from memory)\n- **Radical debridement** of all infected tissue and foreign material (I); resect first, judge reconstruction after\n- Irrigate, change gloves and instruments; send culture, PCR, histology\n- Inspect all valves for drop lesions\n- No evidence for antibiotic-soaked grafts",
+  "a": "- Median sternotomy (I); TOE mandatory (I)\n- Bicaval if mitral, tricuspid, RA or curtain may need work\n- Minimal handling before clamp (teaching, borrowed from tumour surgery)\n- **Radical debridement** of all infected tissue and foreign material (I); resect first, judge reconstruction after\n- Irrigate, change gloves and instruments; send culture, PCR, histology\n- Inspect all valves for drop lesions\n- No evidence for antibiotic-soaked grafts",
   "sec": "Endocarditis: surgical approach and operative strategy",
-  "src": "AATS 2016; Pettersson and Hussain 2019; Quintana 2019",
+  "src": "AATS 2016; Pettersson and Hussain 2019; Quintana 2019; ESC 2023; TSRA ch. 67 (via the notes). Minimal handling before the clamp: no endocarditis source found; TSRA ch. 83 gives the rule for cardiac tumours",
   "tag": "technique"
  },
  {
@@ -1471,9 +1471,9 @@
  },
  {
   "q": "Which techniques make up a mitral valve repair for endocarditis?",
-  "a": "- Excise the vegetation and necrotic tissue; leaflet resection\n- **Pericardial patch** for a perforation with intact free margin and chordae\n- Annuloplasty ring or band whenever appropriate\n- Neochordae (for the mitral valve, from memory; sourced only for tricuspid repair)",
+  "a": "- Excise the vegetation and necrotic tissue; leaflet resection\n- **Pericardial patch** for a perforation with intact free margin and chordae\n- Annuloplasty ring or band whenever appropriate\n- Neochordae (sourced for tricuspid repair; teaching for the mitral valve)",
   "sec": "Endocarditis: surgical approach and operative strategy",
-  "src": "TSRA ch. 67; ESC 2023 s. 10.3; Pettersson and Hussain 2019; neochordae from memory",
+  "src": "TSRA ch. 67; ESC 2023 s. 10.3; Pettersson and Hussain 2019 (via the notes). Neochordae: source in the notes is for tricuspid repair only (Sidik 2025); no mitral source found",
   "tag": "technique"
  },
  {
@@ -1513,9 +1513,9 @@
  },
  {
   "q": "The debridement is finished. What do you do before starting the reconstruction in endocarditis surgery?",
-  "a": "- Generous **irrigation**\n- **Change gloves, instruments and suction**\n- Send valve and abscess wall for **culture, PCR and histology**\n- Inspect all four valves; look for a drop lesion on the anterior mitral leaflet (checking the curtain and membranous septum is from memory)",
+  "a": "- Generous **irrigation**\n- **Change gloves, instruments and suction**\n- Send valve and abscess wall for **culture, PCR and histology**\n- Inspect all four valves; look for a drop lesion on the anterior mitral leaflet (also check the curtain and membranous septum: teaching)",
   "sec": "Endocarditis: surgical approach and operative strategy",
-  "src": "Pettersson and Hussain 2019; ESC 2023 s. 10.3; TSRA ch. 67; part from memory",
+  "src": "Pettersson and Hussain 2019; ESC 2023 s. 10.3; TSRA ch. 67 (via the notes). Checking the curtain and membranous septum: teaching, no source found",
   "tag": "technique"
  },
  {

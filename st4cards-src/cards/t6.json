@@ -673,7 +673,7 @@
  },
  {
   "q": "Why does AATS 2026 favour immunotherapy before surgery over adjuvant immunotherapy?",
-  "a": "- Adjuvant trials **conflict**: IMpower010 and KEYNOTE-091 improved disease-free survival; **BR.31** (HR 0.93) and **ANVIL** (HR 0.97) did not\n- None of the major adjuvant trials shows an overall survival gain in its whole population\n- Neoadjuvant and perioperative trials are consistent: CheckMate 816 and KEYNOTE-671 both improved survival (HR 0.72 each)",
+  "a": "- Adjuvant trials **conflict**: IMpower010 and KEYNOTE-091 improved disease-free survival; **BR.31** (HR 0.93) and **ANVIL** (HR 0.97, 0.81 to 1.17) did not\n- None of the major adjuvant trials shows an overall survival gain in its whole population\n- Neoadjuvant and perioperative trials are consistent: CheckMate 816 and KEYNOTE-671 both improved survival (HR 0.72 each)",
   "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
   "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "evidence"

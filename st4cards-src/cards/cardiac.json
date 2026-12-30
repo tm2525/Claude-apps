@@ -113,9 +113,9 @@
  },
  {
   "q": "Where in the heart do the different cardiac sarcomas arise?",
-  "a": "- **Angiosarcoma**: right atrium (~**75%**), near AV groove (memory)\n- **Undifferentiated pleomorphic sarcoma**: left atrium (**81%**), posterior wall\n- Leiomyosarcoma: usually posterior LA; osteosarcoma: mostly LA\n- **Pulmonary artery intimal sarcoma**: great-vessel entity (WHO 2021)",
+  "a": "- **Angiosarcoma**: right atrium (~**75%**); near the AV groove is teaching\n- **Undifferentiated pleomorphic sarcoma**: left atrium (**81%**), posterior wall\n- Leiomyosarcoma: usually posterior LA; osteosarcoma: mostly LA\n- **Pulmonary artery intimal sarcoma**: great-vessel entity (WHO 2021)",
   "sec": "Cardiac tumours",
-  "src": "Tyebally 2020; ICCR 2nd ed.; \"near AV groove\" from memory",
+  "src": "Tyebally, JACC CardioOncol 2020; ICCR 2nd ed. (WHO 2021); via the notes. \"Near the AV groove\": no source in the notes, not searched online",
   "tag": "anatomy"
  },
  {
@@ -561,7 +561,7 @@
  },
  {
   "q": "What TOE findings after mitral repair indicate an acceptable result?",
-  "a": "- **No more than mild** residual MR\n- Mean mitral gradient **under 5 mmHg**\n- Coaptation length **at least 5–8 mm**\n- **No SAM**",
+  "a": "- **No more than mild** residual MR\n- Mean mitral gradient **under 5 mmHg**\n- Coaptation length **at least 5–8 mm** (course); published target **8 mm or more** at A2–P2\n- **No SAM**",
   "sec": "Transoesophageal echo for surgeons",
   "src": "ST4 course notes, TOE for surgeons",
   "tag": "number"
@@ -708,7 +708,7 @@
  },
  {
   "q": "How is SAM after mitral repair managed?",
-  "a": "- Check: saline test, then TOE (no more than mild MR, coaptation **5–8 mm or more**, mean gradient **under 5 mmHg**)\n- SAM: **fill, stop inotropes, raise afterload, slow the heart**\n- Persists: back on bypass, **shorten the posterior leaflet or upsize the ring**",
+  "a": "- Check: saline test, then TOE (no more than mild MR, coaptation **8 mm or more at A2–P2**, mean gradient **under 5 mmHg**)\n- SAM: **fill, stop inotropes, raise afterload, slow the heart**\n- Persists: back on bypass, **shorten the posterior leaflet or upsize the ring**",
   "sec": "Mitral valve disease: repair and replacement",
   "src": "ST4 notes, mitral repair and replacement",
   "tag": "complication"

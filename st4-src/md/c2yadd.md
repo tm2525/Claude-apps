@@ -19,7 +19,7 @@ Added 24 November 2026 from four best evidence topics in Interactive CardioVascu
 
 ## Transcatheter tricuspid repair, late 2026: CLASP II TR and the TRIC-I-HF subgroups
 
-Added 24 November 2026 from (1) Arnold S, Davidson C, et al. CLASP II TR randomised trial, TCT 2026 Late-Breaking Clinical Trials (2 November 2026). Read from the TCTMD report only; no journal paper was named. (2) Hausleiter J, et al. TRIC-I-HF-DZHK24 subgroup analyses, TCT 2026 Late-Breaking Clinical Science (1 November 2026). Read from the TCTMD report only. The main TRIC-I-HF result (NEJM 2026) is already in this tab.
+Added 24 November 2026 from (1) Arnold S, Davidson C, et al. CLASP II TR randomised trial, TCT 2026 Late-Breaking Clinical Trials (2 November 2026). Read from the TCTMD report and, on 30 December 2026, the Healio report (13 November 2026); no journal paper was found. (2) Hausleiter J, et al. TRIC-I-HF-DZHK24 subgroup analyses, TCT 2026 Late-Breaking Clinical Science (1 November 2026). Read from the TCTMD report only. The main TRIC-I-HF result is already in this tab: Hausleiter J, Stocker TJ, Geisler T, et al. Tricuspid-valve intervention in heart failure. N Engl J Med, online 30 August 2026, PMID 42670975; abstract read on 30 December 2026 and the figures confirmed. Major adverse events within 30 days of repair: 5.9%.
 
 ### CLASP II TR: PASCAL edge-to-edge repair against medical therapy
 
@@ -29,7 +29,7 @@ Added 24 November 2026 from (1) Arnold S, Davidson C, et al. CLASP II TR randomi
 | Patients | Symptomatic severe or worse TR despite medical therapy, NYHA II to IV, intermediate or higher surgical risk (mean STS about 7.5%); two-thirds CKD stage 3 or worse; over 40% massive or torrential TR |
 | Change of plan | Primary end point moved from 24 to 6 months because control patients left once TriClip and EVOQUE were approved |
 | Primary end point | Hierarchical win ratio at 6 months: death, RVAD or transplant, tricuspid surgery or intervention, heart failure admission, KCCQ |
-| Result | Repair won 47.5% of pairwise comparisons, control 24%; the difference came mainly from quality of life (the win ratio itself was not given in the report) |
+| Result | Repair won 47.5% of pairwise comparisons, control 24%; win ratio 1.98 (1.47 to 2.67), P < 0.001; the difference came mainly from quality of life |
 | Hard outcomes at 1 year | Death 8.8% against 4.6% (not significant); heart failure admission 13.2% against 12.9% |
 | TR at 1 year | Moderate or less in 80% against 30% |
 | KCCQ | +13.7 points over control at 30 days, +10.9 at 6 months |

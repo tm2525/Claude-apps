@@ -1366,9 +1366,9 @@
  },
  {
   "q": "What genes and wall thickness define HCM, and what does the fifth position of the pacing code mean?",
-  "a": "- Autosomal dominant, sarcomeric: **MYH7, MYBPC3**\n- Unexplained wall thickness **≥15 mm**; **≥13 mm** in first-degree relatives\n- Pacing code position V: **multisite pacing**",
+  "a": "- Autosomal dominant, sarcomeric: **MYBPC3** (about 50%) and **MYH7** (about 33%) are the commonest genes\n- Unexplained wall thickness **≥15 mm**; **≥13 mm** in first-degree relatives\n- Pacing code position V: **multisite pacing**",
   "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
-  "src": "Cardiac 18; ESC 2023, AHA/ACC 2024, TSRA Clinical Scenarios ch. 67, checked 28 Dec 2026; genes not checked",
+  "src": "ESC 2023; AHA/ACC 2024; TSRA Clinical Scenarios ch. 67 (via the notes); genes: GeneReviews, Nonsyndromic HCM, 2025",
   "tag": "classification"
  }
 ]

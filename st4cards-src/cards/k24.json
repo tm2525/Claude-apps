@@ -253,7 +253,7 @@
  },
  {
   "q": "What TOE criteria accept a mitral repair, and what should you look for after bypass?",
-  "a": "Accept:\n- No more than **mild MR**; coaptation **5-8 mm**; mean gradient **<5 mmHg**\nAfter bypass:\n- New lateral hypokinesia (**circumflex**)\n- New AR (stitch through non- or left coronary cusp)\n- Functional MR is underestimated under anaesthesia: **decide on the awake study**",
+  "a": "Accept:\n- No more than **mild MR**; coaptation **8 mm or more at A2–P2** (course: 5-8 mm); mean gradient **<5 mmHg**\nAfter bypass:\n- New lateral hypokinesia (**circumflex**)\n- New AR (stitch through non- or left coronary cusp)\n- Functional MR is underestimated under anaesthesia: **decide on the awake study**",
   "sec": "Theatre TOE: mitral repair",
   "src": "Cardiac 1; Cardiac 9",
   "tag": "number"

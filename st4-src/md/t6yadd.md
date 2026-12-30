@@ -416,8 +416,8 @@ This replaces the AATS 2023 document. A panel of 14 surgeons, 2 medical oncologi
 | KEYNOTE-671 | 3-year survival 71% against 64%; HR 0.72 (0.56 to 0.93) |
 | AEGEAN | Event-free survival HR 0.68 (0.53 to 0.88); no survival gain shown yet |
 | BR.31, adjuvant durvalumab (1,415) | No gain: DFS HR 0.93 (0.71 to 1.25) |
-| ANVIL, adjuvant nivolumab (ASCO 2026) | No gain: DFS HR 0.97; also none with PD-L1 of 50% or more |
-| NADIM-ADJUVANT (meeting report) | Chemotherapy with nivolumab together: median DFS 31.0 against 17.0 months |
+| ANVIL, adjuvant nivolumab (935; ASCO 2026 and JAMA 2026) | No gain: DFS HR 0.97 (0.81 to 1.17), median 71.3 against 68.8 months; also none with PD-L1 of 50% or more, HR 0.86 (0.59 to 1.25). Intervals and medians from the JAMA abstract (Chaft JE, et al. JAMA 2026, doi:10.1001/jama.2026.8992), read 30 December 2026 |
+| NADIM-ADJUVANT (206; interim, meeting reports) | Chemotherapy with nivolumab together: 90-day landmark DFS HR 0.60 (0.37 to 0.99); relapse at 3 years 26.7% against 40.1%. The 31.0 against 17.0 months quoted from the AATS paper is the **first quartile** of DFS, not the median; the median was not reached in either arm (corrected 30 December 2026 from the ILCN and ASCO Post reports) |
 | AIM-HIGH | Stage IA to IIA, high risk on a 14-gene test: adjuvant chemotherapy improved 24-month DFS |
 | Lung ART (501) | Radiotherapy for N2: 3-year DFS 47% against 44%; late grade 3 to 4 heart and lung toxicity 11% against 5% |
 

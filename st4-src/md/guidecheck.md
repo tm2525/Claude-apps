@@ -173,13 +173,13 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 | --- | --- | --- | --- | --- | --- |
 | BTS pulmonary nodules | BTS 2015 (t1, k6, k27, t6 "Guideline update") | Draft new BTS Guideline for pulmonary nodules, public consultation October 2026, comments due 15 December 2026 (meta text says 1 December); not yet published | UPDATED (draft only; 2015 is still the published guideline) | [brit-thoracic.org.uk](https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pulmonary-nodules-guideline-consultation/) ; [brit-thoracic.org.uk](https://www.brit-thoracic.org.uk/document-library/guidelines/pulmonary-nodules/bts-guideline-for-pulmonary-nodules-draft) | Consultation page read; draft read in two passes (characters 0 to 100,000 and 100,000 to 128,417). Algorithm flowcharts are images and their values were not readable |
 | Fleischner incidental nodules | 2017 | 2017 (no newer edition surfaced in search) | CURRENT | [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28240562/) (search result only) | Search results only; no Fleischner site page fetched |
-| Lung-RADS | v2022 ("from memory", t1) | Lung-RADS v2026 (ACR Bulletin article dated 30 November 2026) | UPDATED | [acr.org](https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/lung-rads-v2026-what-to-expect) | Bulletin article only; the v2026 document itself not opened |
+| Lung-RADS | v2022 ("from memory", t1) | Lung-RADS v2026 (ACR Bulletin article dated 30 November 2026) | UPDATED | [acr.org](https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/lung-rads-v2026-what-to-expect) | Bulletin article and a radiology summary read; the v2026 table itself not opened. See Thoracic 1 (30 December 2026) |
 | IASLC/UICC TNM 9 lung | 9th (t16, k6) | 9th; UICC 9th edition book announced 3 July 2025, UICC effective date 1 January 2026 | CURRENT | [uicc.org](https://www.uicc.org/news-and-updates/25-7-announcements/9th-edition-uicc-tnm-classification-malignant-tumours-now-available) | UICC announcement page |
 | TNM thymic epithelial tumours | 8th-edition table as printed in ESMO 2015 (k8 "Thymic tumours: IASLC/ITMIG TNM"; k8 says no 9th table is set out) | 9th edition (UICC lists thymus among changed sites; IASLC proposal Ruffini et al., J Thorac Oncol 2023;18:1655-1671) | UPDATED | same UICC page; [iris.unimore.it](https://iris.unimore.it/retrieve/4dfd3f37-d12f-4513-88ff-238c6198c467/1-s2.0-S1556086423008043-main.pdf) | IASLC proposal paper, repository PDF, full text |
 | TNM pleural mesothelioma | 9th (t11, t8) | 9th | CURRENT | UICC page above | UICC announcement |
 | TNM oesophagus | AJCC 8th (k8) | UICC 9th announcement does not list oesophagus among changed sites | CURRENT (not independently confirmed beyond that page) | UICC page above | UICC announcement |
 | NICE NG122 lung cancer | February 2026 update | February 2026 is the last entry on the update page | CURRENT | [nice.org.uk](https://www.nice.org.uk/guidance/ng122/chapter/Update-information) | Update-information page (stored copy, date not reported) |
-| NICE lung TAs (perioperative and SCLC) | To TA1165; TA1127 (4 February 2026) | Could not list: NICE lung products page returned a stale stored copy with nothing after early 2025 | COULD NOT CHECK | [nice.org.uk](https://www.nice.org.uk/guidance/conditions-and-diseases/cancer/lung-cancer/products) | Stale stored copy |
+| NICE lung TAs (perioperative and SCLC) | To TA1165; TA1127 (4 February 2026) | Updated 30 December 2026: TA1167 (serplulimab, June 2026) and TA1198 (lurbinectedin, terminated October 2026) are new; sotorasib final draft negative, under appeal. No new approval found July to December 2026. See Thoracic 4 | CHECKED BY SEARCH | [nice.org.uk](https://www.nice.org.uk/guidance/conditions-and-diseases/cancer/lung-cancer/products) | Stale stored copy |
 | ESMO early and locally advanced NSCLC | 2025 (Zer et al.) | 2025 (Guideline Central rundown, August 2026, lists it as the current ESMO document) | CURRENT | [guidelinecentral.com](https://www.guidelinecentral.com/insights/aug-2026-nsclc-guideline-rundown/) | Secondary list page |
 | ESMO SCLC | 2021 (Dingemans) | 2021; no eUpdate shown on esmo.org page | CURRENT (esmo.org copy undated) | [esmo.org](https://www.esmo.org/guidelines/lung-and-chest-tumours/small-cell-lung-cancer) | esmo.org page, stored copy |
 | ASCO SCLC systemic therapy | not cited as a guideline (t5 uses ESMO 2021, notes it predates ADRIATIC) | ASCO guideline with rapid update: consolidation durvalumab after chemoradiotherapy in limited stage (strong) | NEW (minor) | [ace.asco.org](https://ace.asco.org/guidelines/189544) | ASCO guideline page, stored copy |
@@ -331,6 +331,12 @@ A search for trials, cohorts and guidelines from September to December 2026, plu
 | ROBOT-2 (JAMA Surg, September 2026) | Robot removed 36 nodes v 32; no survival gain shown | Thoracic 18 |
 | WSES-AAST thoracic trauma guidelines (October 2025) | Missed before. Theatre at 200 mL an hour for 3 hours | Thoracic 15 |
 | Time to surgery in stage I lung cancer; MDT-BRIDGE; day surgery | Added | Thoracic 6, 4, 7 |
+| Airway surgery: central airway collapse and tracheobronchoplasty; tracheal stenosis evidence; tracheal replacement (TRITON-01) | **New to the notes** | Thoracic 12 |
+| SURViV, mitral valve-in-valve against redo surgery | **Corrected:** cardiac readmission was higher after valve-in-valve (16.0% v 2.8%). The arms had been swapped | Cardiac 1 |
+| Lung-RADS 2026 (30 November 2026) | **New:** whole-millimetre sizes, growth is 2 mm or more, multilocular cyst now category 3 | Thoracic 1 |
+| CHIP-BCIS3, ACASA-TAVI, SIMPLAAFY, TAVI PCI, SWEDEGRAFT, ANVIL | Now read as journal abstracts, with confidence intervals | Cardiac 15, 20, 7, 4, 5; Thoracic 6 |
+| 224 flashcards that were still marked unchecked | All checked against the notes or a source. 59 corrected; the rest say plainly which piece has no source | Flashcards |
+| NICE lung cancer appraisals to December 2026 | No change for the surgeon; sotorasib under appeal | Thoracic 4 |
 | AATS early-stage lung cancer consensus | **Revised 2026, now read in full.** Softer nodal wording, wedge accepted at 2 cm or less, limited nodes for ground-glass tumours, new brain imaging rule | Thoracic 6 |
 
 **Documents and what could be read**
@@ -593,3 +599,107 @@ The flashcard check on 23 December found places where two sources, or two parts 
 | Coblation for papillomas (Thoracic 12): less or more thermal damage? | A comparative study; only small series found |
 | PAH in the 2025 adult congenital guideline (Congenital 3): "20 or more" or "over 20"? | The guideline prints both |
 | Patent duct with PVR 8 to 10 WU (Congenital 3) | The guideline gives no advice |
+
+## Flashcard and trial check, 30 December 2026
+
+224 flashcards still said "unchecked" or "from memory". Each was compared with the checked notes first, then with published sources. Most web pages were read through an extraction tool, not word for word.
+
+| Result | Cards |
+|---|---|
+| Confirmed | 54 |
+| Corrected | 59 |
+| Part confirmed: the card says which piece has no source | 107 |
+| Teaching point, nothing to source | 3 |
+| No source found | 1 |
+
+**Corrections that matter most**
+
+| Topic | Was | Now | Where |
+|---|---|---|---|
+| SURViV, cardiac readmission | Lower after mitral valve-in-valve | **Higher after valve-in-valve**: 16.0% against 2.8% | Cardiac 1 |
+| Mean gradient in mitral stenosis | Over 10 mmHg means severe | Usually 5 to 10 in severe; over 10 is very severe | Cardiac 1 |
+| Progression of aortic stenosis | About 0.3 m/s a year | About 0.2 on average; 0.3 or more is rapid | Cardiac 4 |
+| Coronary CT before valve surgery | "Can replace" if probability is low | Recommended at a likelihood of 50% or less (I B) | Cardiac 9 |
+| Coaptation after mitral repair | 5 to 8 mm | 8 mm or more between A2 and P2 | Cardiac 1 |
+| Aspergilloma with haemoptysis | Resect if fit | Antifungals first; resect the fit for recurrent major bleeding (BTS 2025) | Thoracic 1 |
+| Surgery for tuberculosis | After 2 to 3 months of drugs | After 4 to 6 months | Thoracic 1 |
+| Bevacizumab before surgery | Stop about 6 weeks before | At least 6 to 8 weeks; restart no sooner than 28 days after | Thoracic 4 |
+| Alectinib after resection | All stage IB | Only if 4 cm or more, or node positive | Thoracic 2, 4 |
+| Failing Fontan | Conversion in selected cases | Transplant assessment; conversion only for an atriopulmonary Fontan with refractory atrial arrhythmia | Congenital 3 |
+| Regional cerebral perfusion in neonates | 30 to 50 mL/kg/min | 40 to 60 mL/kg/min | Congenital 5 |
+| REMATCH device | HeartMate I | HeartMate XVE | Cardiac 15 |
+
+**Still from news or meeting reports only** (no paper or abstract could be read): ART at 15 years, VESALIUS-CV after CABG, the pooled left main trials, SURViV, POET-II, the women's analysis of the haemodilution trial, the DCD heart registry, BEAT-AF, EMPAVR, PROTECT H2H, PROTEMBO, CLASP II TR, the rheumatic ablation trial, MDT-BRIDGE and NADIM-ADJUVANT.
+
+Sources added in this round:
+
+- Bomanji JB, Gupta N, Gulati P, Das CJ. Imaging in Tuberculosis. Cold Spring Harb Perspect Med 2015;5(6):a017814. https://pmc.ncbi.nlm.nih.gov/articles/PMC4448708
+- Radiopaedia. Sarcoidosis (thoracic manifestations). https://radiopaedia.org/articles/sarcoidosis-thoracic-manifestations-2?lang=us
+- Hutomo F, Yudistiro R, Mulyanto ID, Budiawan H. False positive finding from malignancy-like lesions on FDG PET/CT: case report of tuberculosis patients. 2020. doi:10.1186/s12880-020-00427-w. https://pmc.ncbi.nlm.nih.gov/articles/PMC7059263
+- Nykaza I, Murciano-Goroff YR, Desilets A, et al. Sarcoid-like reactions in patients treated with checkpoint inhibitors for advanced solid tumors. Oncologist 2025;30(5):oyaf017. https://pmc.ncbi.nlm.nih.gov/articles/PMC12065934
+- Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51. https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433
+- Subotic D, Yablonskiy P, Sulis G, et al. Surgery and pleuro-pulmonary tuberculosis: a scientific literature review. J Thorac Dis 2016;8(7):E474-E485. doi:10.21037/jtd.2016.05.59. https://jtd.amegroups.org/article/view/7868/html
+- Snoeckx A, Reyntiens P, Carp L, et al. Diagnostic and clinical features of lung cancer associated with cystic airspaces. J Thorac Dis 2019;11(3):987-1004. doi:10.21037/jtd.2019.02.91. https://pmc.ncbi.nlm.nih.gov/articles/PMC6462709
+- Hammer M, Petranovic M, Prosper AE, et al. ACR Lung-RADS v2026: Updated Assessment Categories and Management Recommendations for Lung Cancer Screening. Radiology, published online 22 December 2026 (abstract only read). https://pubs.rsna.org/doi/10.1148/radiol.262534
+- Bousema JE, Dijkgraaf MGW, van der Heijden EHFM, et al; MEDIASTrial study group. Endosonography With or Without Confirmatory Mediastinoscopy for Resectable Lung Cancer: A Randomized Clinical Trial. J Clin Oncol 2023;41(22):3805-3815. https://pmc.ncbi.nlm.nih.gov/articles/PMC10419618
+- World Health Organization. Global cancer burden growing, amidst mounting need for services. 1 February 2024 (GLOBOCAN 2022 figures). https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services
+- Bellizzi AM. An Algorithmic Immunohistochemical Approach to Define Tumor Type and Assign Site of Origin. Adv Anat Pathol 2020;27(3):114-163. https://pmc.ncbi.nlm.nih.gov/articles/PMC7700753
+- Heerink WJ, de Bock GH, de Jonge GJ, Groen HJM, Vliegenthart R, Oudkerk M. Complication rates of CT-guided transthoracic lung biopsy: meta-analysis. Eur Radiol 2017;27(1):138-148. doi:10.1007/s00330-016-4357-8. https://pmc.ncbi.nlm.nih.gov/articles/PMC5127875
+- Möller K, Gulzar T, Lennartz M, et al. TTF-1 is a highly sensitive but not fully specific marker for pu[...] (title cut short in the link read). Virchows Arch 2024. doi:10.1007/s00428-024-03926-1. https://www.springermedizin.de/ttf-1-is-a-highly-sensitive-but-not-fully-specific-marker-for-pu/50087374
+- Thompson M, Rosenzweig KE. The evolving toxicity profile of SBRT for lung cancer. Transl Lung Cancer Res 2019;8(1):48-57. doi:10.21037/tlcr.2018.10.06. https://pmc.ncbi.nlm.nih.gov/articles/PMC6351399 (web extract)
+- NICE TA1037. Pembrolizumab for adjuvant treatment of resected non-small-cell lung cancer: committee discussion, sections 3.2 to 3.5. https://www.nice.org.uk/guidance/TA1037/chapter/committee-discussion (web extract; the recommendation page would not open)
+- Bailey GL, Wells AU, Desai SR. Imaging of pulmonary sarcoidosis: a review. J Clin Med 2024;13(3):822. doi:10.3390/jcm13030822. https://pmc.ncbi.nlm.nih.gov/articles/PMC10856519 (web extract)
+- WHO Regional Office for Europe. The role of surgery in the treatment of pulmonary TB and multidrug- and extensively drug-resistant TB (expert opinion, not a WHO recommendation). https://who-sandbox.squiz.cloud/__data/assets/pdf_file/0005/259691/The-role-of-surgery-in-the-treatment-of-pulmonary-TB-and-multidrug-and-extensively-drug-resistant-TB.pdf (web extract)
+- Sikorski PM, Kaminski HJ, Kusner LL. Thymic hyperplasia in myasthenia gravis: a narrative review. Mediastinum 2025;9:17. doi:10.21037/med-25-12. https://med.amegroups.org/article/view/10248/html (web extract)
+- Nacu A, Andersen JB, Lisnic V, Owe JF, Gilhus NE. Complicating autoimmune diseases in myasthenia gravis: a review. Autoimmunity 2015;48(6):362-368. doi:10.3109/08916934.2015.1030614. https://pmc.ncbi.nlm.nih.gov/articles/PMC4616023/ (web extract)
+- Sarkar M, Madabhavi IV, Mehta SP, Mohanty S. Use of flow volume curve to evaluate large airway obstruction. Monaldi Arch Chest Dis 2022;92:1947. doi:10.4081/monaldi.2022.1947. https://monaldi-archives.org/macd/article/download/1947/1409/13666 (web extract)
+- Raposo LBPA, Bugalho A, Gomes MJM. Contribution of flow-volume curves to the detection of central airway obstruction. J Bras Pneumol 2013;39(4):447-454. https://pmc.ncbi.nlm.nih.gov/articles/PMC4075873 (web extract)
+- Elenius H, Nieman LK. Recognition and management of ectopic ACTH secreting tumors. J Endocr Soc 2025;9(2):bvae194. doi:10.1210/jendso/bvae194. https://pmc.ncbi.nlm.nih.gov/articles/PMC11788505/ (web extract)
+- Nieman LK, et al. Treatment of Cushing's syndrome: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2015;100:2807-2831. https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003 (web extract of the first part)
+- Roche Medical Information. Perioperative use of Avastin. https://medically.roche.com/global/en/medinfo/avastin/perioperative-use-of-avastin.html (web extract)
+- Sánchez-Camacho A, Torres-Zurita A, et al. Management of immune-related myocarditis, myositis and myasthenia gravis (MMM) overlap syndrome: a single institution case series and literature review. Front Immunol 2025;16:1597259. doi:10.3389/fimmu.2025.1597259. https://www.frontiersin.org/articles/10.3389/fimmu.2025.1597259/pdf (web extract)
+- Systematic review and meta-analysis of EGFR mutation prevalence in advanced NSCLC, Mol Diagn Ther (journal inferred from the DOI; authors and year not shown on the page read). doi:10.1007/s40291-021-00563-1. https://link.springer.com/article/10.1007/s40291-021-00563-1 (web extract)
+- Meriggioli MN, Sanders DB. Muscle autoantibodies in myasthenia gravis: beyond diagnosis? Expert Rev Clin Immunol 2012;8(5):427-438. https://pmc.ncbi.nlm.nih.gov/articles/PMC3505488
+- Liu C, Liu P, Zhang XJ, Li WQ, Qi G. Assessment of the risks of a myasthenic crisis after thymectomy in patients with myasthenia gravis: a systematic review and meta-analysis of 25 studies. J Cardiothorac Surg 2020;15:270. https://pmc.ncbi.nlm.nih.gov/articles/PMC7526111/
+- StatPearls. Anesthesia for Patients With Myasthenia Gravis (authors and date not captured). https://statpearls.com/point-of-care/132873
+- Hashisako M, Fukuoka J. Pathology of idiopathic interstitial pneumonias. Clin Med Insights Circ Respir Pulm Med 2016;9(Suppl 1):123-133. https://pmc.ncbi.nlm.nih.gov/articles/PMC4772910
+- Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement. Eur Respir J 2025;66(6):2500158. doi:10.1183/13993003.00158-2025 (abstract). https://pubmed.ncbi.nlm.nih.gov/40774805/
+- NYSORA. Thymectomy: anesthetic management (web page, authors and date not captured). https://nysora.com/anesthesia/thymectomy-anesthetic-management/
+- Chang DY, Lin KC, Pan JY, Liu HW, Kuo SH, Lee L. Pulmonary artery intimal sarcoma: a case report and literature review. Respirol Case Rep 2020. doi:10.1002/rcr2.530. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7002898/
+- Maurizi G, D'Andrilli A, Venuta F, Rendina EA. Reconstruction of the bronchus and pulmonary artery. J Thorac Dis 2016;8(Suppl 2):S168-S180. https://pmc.ncbi.nlm.nih.gov/articles/PMC4775260
+- Safdie FM, Villa Sanchez M, Sarkaria IS. Prevention and management of intraoperative crisis in VATS and open chest surgery: how to avoid emergency conversion. J Vis Surg 2017;3:87. doi:10.21037/jovs.2017.05.02. https://pmc.ncbi.nlm.nih.gov/articles/PMC5638443
+- Onaitis MW, Petersen RP, Balderson SS, et al. Thoracoscopic lobectomy is a safe and versatile procedure: experience with 500 consecutive patients. Ann Surg 2006;244(3):420-425 (full text). https://pmc.ncbi.nlm.nih.gov/articles/PMC1856541
+- McKenna RJ, Houck W, Fuller CB. Video-assisted thoracic surgery lobectomy: experience with 1,100 cases. Ann Thorac Surg 2006;81:421 (abstract, library record). https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_70696849
+- Zhang X, Li C, Jin R, Li H. Intraoperative identification of the intersegmental plane: from the beginning to the future. Front Surg 2022. doi:10.3389/fsurg.2022.948878. https://pmc.ncbi.nlm.nih.gov/articles/PMC9304928
+- Elshiekh MAF, Lo TTH, Shipolini AR, McCormack DJ. Does muscle-sparing thoracotomy as opposed to posterolateral thoracotomy result in better recovery? Interact Cardiovasc Thorac Surg 2012;16(1):60-67. https://pmc.ncbi.nlm.nih.gov/articles/PMC3523615
+- European Society of Cardiovascular Radiology consensus on CT and MR before TAVI, 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC7160220 (first 100,000 of 150,639 characters read)
+- Harloff MT, Chowdhury M, Hirji SA, et al. A step-by-step guide to transseptal valve-in-valve transcatheter mitral valve replacement. Ann Cardiothorac Surg 2021;10(1):113-121. doi:10.21037/acs-2020-mv-104. https://pmc.ncbi.nlm.nih.gov/articles/PMC7867431 (quotes Yoon SH, et al. JACC Cardiovasc Interv 2019;12:182-93; Yoon itself not opened)
+- Baumgartner H, et al. Recommendations on the echocardiographic assessment of aortic valve stenosis: a focused update from the EACVI and ASE, 2017. https://asecho.org/wp-content/uploads/2017/04/2017ValveStenosisGuideline.pdf (read through a page reader, characters 0 to 100,000 of 118,905)
+- Table 1, AS severity grades citing AHA/ACC and EAE/ASE. PMC4213201. https://pmc.ncbi.nlm.nih.gov/articles/PMC4213201/table/t1-cmc-suppl.1-2014-015 (table only; article title not read)
+- Grimard BH, Larson JM. Aortic Stenosis: Diagnosis and Treatment. Am Fam Physician 2008;78(6):717-724. https://www.aafp.org/afp/2008/0915/p717.html
+- Aortic Stenosis Progression: Review and Meta-Analysis. ACC journal scan, 14 December 2022 (summary only; the page as read did not name the paper's authors). https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2022/12/14/14/11/aortic-stenosis-progression
+- 2020 ACC/AHA Heart Valve Disease Guideline: Key Perspectives, Part 1. ACC, 16 December 2020 (summary). https://acc.org/latest-in-cardiology/ten-points-to-remember/2020/12/16/21/58/2020-acc-aha-vhd-gl-pt-1-gl-vhd
+- Salsano A, Nenna A, Molinari N, et al. Impact of Mitral Regurgitation Recurrence on Mitral Valve Repair for Secondary Ischemic Mitral Regurgitation. 2023. doi:10.3390/jcdd10030124. https://pmc.ncbi.nlm.nih.gov/articles/PMC10053850
+- Merck Manual Professional, Mitral Stenosis. https://www.merckmanuals.com/en-ca/professional/cardiovascular-disorders/valvular-disorders/mitral-stenosis
+- ASE guideline on echocardiographic evaluation of prosthetic valves, J Am Soc Echocardiogr 2024 (Tables 5, 7, 11, 12). https://www.asecho.org/wp-content/uploads/2024/01/PIIS0894731723005333.pdf (read through a page reader, first 200,000 characters)
+- Edwards SAPIEN 3 / SAPIEN 3 Ultra instructions for use, Table 2, FDA P140031/S162. https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S162C.pdf (first 100,000 characters read)
+- Ribeiro HB, Rodés-Cabau J, Blanke P, et al. Incidence, predictors, and clinical outcomes of coronary obstruction following TAVR for degenerative bioprosthetic surgical valves: insights from the VIVID registry. Eur Heart J 2017. doi:10.1093/eurheartj/ehx455. https://boris.unibe.ch/107410/1/ehx455.pdf
+- Jaiswal V, Agrawal V, Khulbe Y, et al. Cardiac amyloidosis and aortic stenosis: a state-of-the-art review. Eur Heart J Open 2023. doi:10.1093/ehjopen/oead106. https://pmc.ncbi.nlm.nih.gov/articles/PMC10630099
+- Willson K. Ultrasound Physics 1, Royal Brompton course slides. https://rbht.nhs.uk/sites/nhs/files/2018-11/Willson%3B%20%20Ultrasound%20Physics%20-%201.pdf
+- StatPearls, Ultrasound Physics and Instrumentation. https://www.ncbi.nlm.nih.gov/books/NBK570593/
+- Willson K. Ultrasound physics: instrumentation, Doppler physics and safety, Royal Brompton course slides. https://www.rbht.nhs.uk/sites/nhs/files/Education%20and%20training/Course%20materials/Ultrasound%20physics%20-%20Instrumentation%2C%20Doppler%20physics%20and%20safety%20-%20Keith%20Willson.pdf
+- Murphy DJ, Keraliya AR, Agrawal MD, et al. Cross-sectional imaging of aortic infections. Insights Imaging 2016;7(6):801-818. doi:10.1007/s13244-016-0522-5. https://link.springer.com/article/10.1007/s13244-016-0522-5 (first 100,000 of 174,033 characters read)
+- Husmann L, Huellner MW, Eberhard N, et al. PET/CT in therapy control of infective native aortic aneurysms. Sci Rep 2021;11. doi:10.1038/s41598-021-84658-z. https://pmc.ncbi.nlm.nih.gov/articles/PMC7930044
+- Chandiramani, Ali. Narrative review of frailty in cardiac surgery. J Cardiovasc Dev Dis 2025;12:127. doi:10.3390/jcdd12040127. https://pmc.ncbi.nlm.nih.gov/articles/PMC12028191
+- Nonsyndromic Hypertrophic Cardiomyopathy Overview. GeneReviews (NBK1768), last updated 6 March 2025. https://www.ncbi.nlm.nih.gov/books/NBK1768/
+- ESVS. ESVS VGEI guidelines (press page, no recommendations listed). https://esvs.org/esvs-vgei-guidelines/
+- Khiabani AJ, MacGregor RM, Bakir NH, et al. The long-term outcomes and durability of the Cox-Maze IV procedure for atrial fibrillation. J Thorac Cardiovasc Surg 2022;163(2):629-641.e7. https://pmc.ncbi.nlm.nih.gov/articles/PMC9810144
+- Henn MC, Lancaster TS, Miller JR, et al. Late outcomes following the Cox-Maze IV procedure for atrial fibrillation. J Thorac Cardiovasc Surg 2015;150(5):1168-1178.e2. https://pmc.ncbi.nlm.nih.gov/articles/PMC4637220
+- Phan K, et al. Biatrial ablation vs. left atrial concomitant surgical ablation for treatment of atrial fibrillation: a meta-analysis. Europace 2015 (university repository record only). https://cris.maastrichtuniversity.nl/en/publications/biatrial-ablation-vs-left-atrial-concomitant-surgical-ablation-fo
+- Chen P, Chang C, Chuang Y, Chen I, Lin T. Modified commando procedure in complicated infective endocarditis: a case series. 2021. doi:10.1186/s13019-021-01480-4. https://pmc.ncbi.nlm.nih.gov/articles/PMC8045356
+- Chandler HK, Kirsch R. Management of the low cardiac output syndrome following surgery for congenital heart disease. Curr Cardiol Rev 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC4861938
+- Kameny RJ, Fineman J, Adatia I. Perioperative Management of Pediatric Pulmonary Hypertension. Advances in Pulmonary Hypertension 2016;15(2):87-91. doi:10.21693/1933-088X-15.2.87. https://aph.kglmeridian.com/view/journals/adph/15/2/article-p87.xml
+- Cesnjevar RA, Purbojo A, Muench F, Juengert J, Rueffer A. Goal-directed-perfusion in neonatal aortic arch surgery. Transl Pediatr 2016;5(3):134-141. doi:10.21037/tp.2016.07.03. https://tp.amegroups.org/article/view/10977/html
+- Hauck A, Porta N, Lestrud S, Berger S. The Pulmonary Circulation in the Single Ventricle Patient. Children 2017. doi:10.3390/children4080071. https://pmc.ncbi.nlm.nih.gov/articles/PMC5575593
+- Causes of mitral regurgitation by Carpentier type: Table 2 of the review PMC7165127 (table page only; title and authors of the parent article not shown there). https://pmc.ncbi.nlm.nih.gov/articles/PMC7165127/table/Tab2
+- Mitral Regurgitation. StatPearls (NBK553135). https://ncbi.nlm.nih.gov/books/NBK553135

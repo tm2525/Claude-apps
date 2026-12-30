@@ -120,9 +120,9 @@
  },
  {
   "q": "How often do myasthenia and thymoma coexist?",
-  "a": "- In myasthenia: thymoma about **10–15%**; hyperplasia about 65% (unconfirmed): image every new diagnosis\n- In thymoma: myasthenia about **30–40%** (TSRA ~30%; ESMO a third), most often **type B**\n- Antibody-positive without symptoms: a minority develop myasthenia after surgery, sometimes years later",
+  "a": "- In myasthenia: thymoma about **10–15%**; hyperplasia in 50–60% of early-onset cases: image every new diagnosis\n- In thymoma: myasthenia about **30–40%** (TSRA ~30%; ESMO a third), most often **type B**\n- Antibody-positive without symptoms: a minority develop myasthenia after surgery, sometimes years later",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "TSRA ch. 43; ESMO 2015; Abel and Eisenkraft 2002 (65% unconfirmed)",
+  "src": "TSRA ch. 43; ESMO 2015; Abel and Eisenkraft 2002; Sikorski 2025",
   "tag": "number"
  },
  {
@@ -155,23 +155,23 @@
  },
  {
   "q": "What predicts postoperative ventilation after thymectomy for myasthenia (Leventhal criteria)?",
-  "a": "- Disease duration **6 years or more**\n- Chronic respiratory disease\n- Pyridostigmine **750 mg/day or more**\n- Vital capacity **2.9 L or less**\n- Also (unchecked): bulbar symptoms, previous crisis, high antibody titre",
+  "a": "- Disease duration **6 years or more**\n- Chronic respiratory disease\n- Pyridostigmine **750 mg/day or more**\n- Vital capacity **2.9 L or less**\n- Also predict crisis after thymectomy (Liu 2020): **bulbar symptoms** (OR 3.7), **previous crisis** (OR 4.1), AChR antibody over 100 nmol/L (OR 8.7), thymoma (OR 3.0)",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "Leventhal 1980 (checked 3 Dec 2026); other factors unchecked",
+  "src": "Leventhal 1980 (via the notes); StatPearls; Liu 2020 meta-analysis of 25 studies",
   "tag": "number"
  },
  {
   "q": "How is myasthenia managed perioperatively, and which drugs worsen it?",
-  "a": "- Operate when controlled; treat bulbar/respiratory weakness first with **IVIg or plasma exchange**\n- Continue pyridostigmine and steroids; steroid cover\n- Avoid/greatly reduce **non-depolarising relaxants**, monitor NMJ; sugammadex; remifentanil\n- Worsen MG: **aminoglycosides, fluoroquinolones, macrolides, magnesium, beta-blockers**, new high-dose steroids",
+  "a": "- Operate when controlled; treat bulbar/respiratory weakness first with **IVIg or plasma exchange**\n- Continue pyridostigmine and steroids; steroid cover\n- Avoid/greatly reduce **non-depolarising relaxants**, monitor NMJ; propofol with remifentanil\n- **Sugammadex** reverses rocuronium or vecuronium, but the response has varied: keep watching for weakness\n- Worsen MG: **aminoglycosides, magnesium, beta-blockers**; also fluoroquinolones, macrolides, new high-dose steroids",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "Abel and Eisenkraft 2002 (partly); sugammadex and other drugs from memory",
+  "src": "Abel and Eisenkraft 2002 and Narayanaswami 2021 via the notes; StatPearls and NYSORA (sugammadex, remifentanil, magnesium); fluoroquinolones, macrolides and new high-dose steroids: no source read (looked 30 Dec 2026)",
   "tag": "drug"
  },
  {
   "q": "How do you distinguish myasthenic from cholinergic crisis after thymectomy?",
-  "a": "- **Myasthenic**: too little drug, infection, surgical stress\n- **Cholinergic**: too much pyridostigmine: salivation, sweating, **small pupils**, bradycardia, fasciculation\n- If in doubt: **stop anticholinesterase**, support ventilation, IVIg or plasma exchange\n- Improvement after thymectomy takes months to years",
+  "a": "- **Myasthenic**: too little drug, infection, surgical stress\n- **Cholinergic**: too much pyridostigmine: weakness plus **small pupils**, salivation, lacrimation, bradycardia, urination, defecation (also sweating, fasciculation)\n- If in doubt: **stop anticholinesterase**, support ventilation, IVIg or plasma exchange\n- Improvement after thymectomy takes months to years",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "Thoracic 5; Abel and Eisenkraft 2002; Wendell and Levine 2011, checked in part 28 Dec 2026; cholinergic signs from memory",
+  "src": "StatPearls (cholinergic signs); Abel and Eisenkraft 2002 and Wendell and Levine 2011 via the notes; sweating, fasciculation and time to improvement: no source read (looked 30 Dec 2026)",
   "tag": "complication"
  },
  {
@@ -197,30 +197,30 @@
  },
  {
   "q": "How is ectopic ACTH Cushing syndrome worked up?",
-  "a": "- Confirm: **24-h urinary free cortisol**, late-night salivary cortisol, or no suppression on **1 mg overnight dexamethasone**\n- ACTH not suppressed = ACTH-dependent\n- Ectopic favoured: no suppression on high-dose dex, no CRH response; **IPSS gradient under 2 (under 3 after CRH)**\n- Source: thin-section CT CAP; then **Ga-68 DOTATATE PET**, then FDG PET; repeat if occult\n- Typical carcinoid FDG-negative, DOTATATE-positive; incidental nodules common",
+  "a": "- Confirm with **at least two** of: 24-h urinary free cortisol, late-night salivary cortisol, low-dose dexamethasone\n- ACTH not suppressed = ACTH-dependent\n- High-dose dexamethasone: suppression points to the **pituitary**; failure to suppress does not settle it. CRH has been withdrawn\n- **IPSS** central:peripheral ACTH **2 or more** (3 or more after desmopressin) = pituitary; lower favours ectopic\n- Source: CT or MRI with functional imaging, preferably **Ga-68 DOTATATE PET**; FDG often unhelpful in slow-growing tumours; repeat if occult",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "src": "Elenius and Nieman, J Endocr Soc 2025; TSRA ch. 11, 14 via the notes",
   "tag": "technique"
  },
  {
   "q": "How is a patient with ectopic ACTH prepared for surgery?",
-  "a": "- **Control cortisol first**: metyrapone, ketoconazole or osilodrostat; **etomidate infusion** in emergency\n- Untreated: sepsis, thromboembolism, poor healing, psychosis\n- Correct K and glucose; **extended thromboprophylaxis**; consider **Pneumocystis prophylaxis**\n- Fallback: **bilateral adrenalectomy**",
+  "a": "- **Control cortisol first**: metyrapone, ketoconazole or osilodrostat; **etomidate** is the last resort\n- Untreated: infection, thromboembolism, poor healing, psychosis\n- Correct K and glucose; **thromboprophylaxis** and **Pneumocystis prophylaxis** when hypercortisolism is severe\n- **Bilateral adrenalectomy** if drugs fail or the tumour is occult or unresectable",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "src": "Elenius and Nieman 2025; ST4 course list of risks via the notes; psychosis and extended duration of thromboprophylaxis: no source found (looked 30 Dec 2026)",
   "tag": "drug"
  },
  {
   "q": "What happens after successful resection of an ACTH-secreting tumour?",
-  "a": "- Cure produces **adrenal insufficiency** (suppressed axis): **hydrocortisone cover from resection**, wean over months with endocrinology\n- **Low morning cortisol** in first days = best early sign of cure\n- Follow ACTH and cortisol; relapse = recurrent or metastatic tumour",
+  "a": "- Cure produces **adrenal insufficiency** (suppressed axis), lasting **at least 6 months**: hydrocortisone cover from resection, wean with endocrinology\n- Low morning cortisol in the first days suggests cure; confirm remission with low-dose dexamethasone, urinary free cortisol or bedtime salivary cortisol\n- Follow ACTH, cortisol and periodic imaging; relapse = recurrent or metastatic tumour",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "src": "Elenius and Nieman 2025; low morning cortisol as the best early sign of cure: no source found (looked 30 Dec 2026)",
   "tag": "complication"
  },
  {
   "q": "Match the hormone syndromes to their thoracic tumours.",
   "a": "- **SIADH**: small-cell\n- **PTHrP hypercalcaemia**: squamous\n- **Carcinoid syndrome**: bronchial carcinoid, usually only with liver mets\n- **Lambert-Eaton**: small-cell\n- **MG, red cell aplasia, hypogammaglobulinaemia**: thymoma\n- **Doege-Potter hypoglycaemia** + clubbing: SFT of pleura\n- **Acromegaly (ectopic GHRH)**: bronchial carcinoid, rare",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "ST4 notes (work-up from memory, partly checked vs TSRA)",
+  "src": "TSRA ch. 10, 11, 14, 43 via the notes; StatPearls (PTHrP) via the notes; Doege-Potter with clubbing, and GHRH as the cause of acromegaly: no source read",
   "tag": "classification"
  },
  {
@@ -1046,7 +1046,7 @@
   "q": "What size limit does the Atlas give for minimally invasive thymectomy, and what if one phrenic must be sacrificed?",
   "a": "- VATS/RATS for encapsulated thymomas up to about **4 to 5 cm** without vascular invasion; sternotomy or hemiclamshell for larger or invading tumours\n- ESMO 2015 frames by stage: presumed stage I (possibly II), not III\n- One phrenic taken for R0 in a fit patient: consider **plication** or immediate **phrenic nerve reconstruction**; no evidence that same-operation plication beats waiting\n- TNM 9th edition now covers thymus (UICC, from 1 January 2026); ESMO 2015 used Masaoka-Koga: quote both, name the one you use",
   "sec": "Mediastinal masses, thymoma and myasthenia gravis: additions from the FRCS Atlas HTML builds",
-  "src": "Thoracic 5; size limit FRCS Atlas draft, not checked; ESMO 2015; plication Hamada 2025, checked in part 28 Dec 2026; TNM 9 UICC",
+  "src": "ESMO 2015, Hamada 2025 and UICC TNM 9 via the notes; 4 to 5 cm size limit: FRCS Atlas draft only, no published source found in the notes",
   "tag": "decision"
  },
  {

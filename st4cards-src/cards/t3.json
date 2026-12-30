@@ -204,9 +204,9 @@
  },
  {
   "q": "Which chemotherapy doublets are used with concurrent radiotherapy in stage III NSCLC?",
-  "a": "- ESMO 2025 (I, A): platinum doublet **2-3 cycles**\n- **Cisplatin-etoposide** or **carboplatin-paclitaxel** (any histology)\n- **Cisplatin-pemetrexed** for non-squamous\n- Cisplatin-vinorelbine is in the notes from memory only; no source read names it",
+  "a": "- ESMO 2025 (I, A): platinum doublet **2-3 cycles**\n- **Cisplatin-etoposide** or **carboplatin-paclitaxel** (any histology)\n- **Cisplatin-pemetrexed** for non-squamous\n- Cisplatin-vinorelbine is not on the ESMO 2025 preferred list",
   "sec": "Definitive chemoradiotherapy for unresectable stage III NSCLC",
-  "src": "ESMO 2025 (checked 24 Nov 2026); vinorelbine from memory, unconfirmed",
+  "src": "ESMO 2025, read in full, via the notes (Thoracic 3)",
   "tag": "drug"
  },
  {

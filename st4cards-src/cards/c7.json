@@ -3,21 +3,21 @@
   "q": "How does ESC/EACTS 2024 view AF in patients referred for cardiac surgery?",
   "a": "AF is a significant risk factor for **early mortality, late mortality and stroke**. With the chest open and on bypass, **ablation and appendage management can be added**.",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "src": "Adding ablation (I mitral, IIa other) and appendage closure (I B): ESC/EACTS 2024, via the notes. The risk factor sentence is the course slide's wording; not found in the guideline text read",
   "tag": "guideline"
  },
  {
   "q": "What are the four surgical AF lesion sets and their typical fit?",
   "a": "- **Full biatrial Cox-Maze IV**: open LA surgery, **persistent AF**\n- **Left-sided maze**: open LA cases where biatrial isn't feasible\n- **PVI ± box**: **paroxysmal AF**; CABG or AVR\n- **Hybrid/thoracoscopic (convergent)**: epicardial box + clip, then endocardial touch-up; **stand-alone refractory persistent AF**",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "src": "Biatrial for persistent, PVI for paroxysmal: TSRA Clinical Scenarios ch. 46; hybrid for drug-refractory persistent AF: ESC/EACTS 2024 (IIa); via the notes. The left-sided maze \"where biatrial isn't feasible\" and \"convergent\" as a label: course slide only",
   "tag": "decision"
  },
  {
   "q": "What is the difference between pulmonary vein isolation and a box lesion?",
   "a": "- **PVI**: left and right vein pairs encircled **separately** with bipolar RF\n- **Box**: **roof and floor lines** join the two circles and **isolate the posterior wall**",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "src": "TSRA Clinical Scenarios ch. 46 (separate right and left vein isolation; floor and roof lines make the box); EHRA/HRS 2024 consensus; via the notes",
   "tag": "technique"
  },
  {
@@ -38,21 +38,21 @@
   "q": "What are the key pitfalls of each component of the Cox-Maze IV?",
   "a": "- **Left atrium**: gaps in box or mitral line (→ **atrial flutter**); **circumflex injury**\n- **Right atrium**: **sinus node** and **phrenic nerve** injury\n- **Energy/testing**: unconfirmed block; failed posterior isolation",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "src": "TSRA Clinical Scenarios ch. 46 (perimitral flutter, circumflex, sinus node, phrenic nerve); EHRA/HRS 2024 (document block); STS 2023 (posterior wall isolation); via the notes",
   "tag": "complication"
  },
  {
   "q": "What results does biatrial Cox-Maze IV achieve?",
-  "a": "- Freedom from AF **92% at 1 year**, **84% at 5 years**, **77% at 10 years**\n- **61% off antiarrhythmics** at 10 years\n- n=853; stand-alone equal to concomitant",
+  "a": "- Freedom from atrial tachyarrhythmia, on or off drugs: **92% at 1 year**, **84% at 5 years**, **77% at 10 years**\n- Free of arrhythmia **and off antiarrhythmics**: 84%, 71% and **61%**\n- n=853, single centre; no significant difference between stand-alone and concomitant",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slide; Khiabani JTCVS 2022 (not checked)",
+  "src": "Khiabani, J Thorac Cardiovasc Surg 2022;163:629 (PMC full text)",
   "tag": "number"
  },
  {
   "q": "How important is the box lesion, and how does biatrial compare with left-sided maze?",
-  "a": "- Box vs no box: **78% vs 45%** free of AF at 5 years (Henn, n=576): **posterior wall isolation matters**\n- Biatrial vs left-sided: **77.8% vs 71.1%** at 12 months; gap **not sustained** after 1 year (Phan meta-analysis, n=2,225)",
+  "a": "- Box vs no box: **78% vs 45%** free of atrial arrhythmia at 5 years, P=0.005 (off drugs 66% vs 33%) (Henn, n=576): **posterior wall isolation matters**\n- Biatrial vs left-sided: more sinus rhythm at 6 and 12 months (**77.8% vs 71.1%** on the course slide); gap **not sustained** after 1 year, and **more pacemakers** with biatrial (Phan meta-analysis, n=2,225)",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slide; Henn JTCVS 2015, Phan Europace 2015 (not checked)",
+  "src": "Henn, JTCVS 2015 (PMC full text): confirmed. Phan, Europace 2015, repository record only: 10 studies, n=2,225 and loss of the gap after 1 year confirmed; the 77.8% and 71.1% figures are from the course slide, no source found",
   "tag": "number"
  },
  {
@@ -66,14 +66,14 @@
   "q": "How effective is an appendage clip alone for rhythm?",
   "a": "- Sinus rhythm **21% at 3 months**, **16% at 12 months**\n- Only **15%** in SR at every visit\n- **A clip treats stroke risk, not rhythm**",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slide; Perclip trial J Cardiothorac Surg 2026 (not checked)",
+  "src": "Course slide, citing the Perclip trial (J Cardiothorac Surg 2026); trial paper not found (looked 30 Dec 2026), so do not quote the figures as checked",
   "tag": "number"
  },
  {
   "q": "How do you read the evidence on surgical AF lesion sets?",
   "a": "- Within CTSN: **the lesion set did not matter, but ablating did**\n- Across cohort data: the **posterior wall (box)** separates good from poor results\n- A clip treats **stroke risk, not rhythm**",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "src": "CTSN: Gillinov, NEJM 2015 (ACC summary, via the notes); Henn, JTCVS 2015 (PMC full text); appendage: ESC/EACTS 2024, via the notes",
   "tag": "viva"
  },
  {
@@ -169,9 +169,9 @@
  },
  {
   "q": "How do ESC/EACTS 2024 and the 2024 consensus line up for the surgeon?",
-  "a": "- **Mitral + AF**: ESC I / to do → biatrial Cox-Maze IV (left-sided if not feasible)\n- **CABG/AVR + AF**: ESC IIa / to do if drugs failed → **PVI, ideally with box**\n- **Any surgery + AF**: close appendage, ESC I → clip or excision and suture\n- **Stand-alone persistent**: ESC IIa / may be appropriate → epicardial box and clip, endocardial touch-up",
+  "a": "- **Mitral + AF**: ESC I / to do → biatrial Cox-Maze IV, or at least PVI with posterior wall isolation\n- **CABG/AVR + AF**: ESC IIa / to do if drugs failed, may be appropriate if none tried → **PVI, ideally with box**\n- **Any surgery + AF**: close appendage, ESC I, as an adjunct to anticoagulation → clip or excision and suture\n- **Stand-alone persistent, after failed drugs or catheter ablation**: ESC IIa / may be appropriate → epicardial box and clip, endocardial touch-up",
   "sec": "AF surgery: 2024 ESC/EACTS guideline and 2024 EHRA/HRS/APHRS/LAHRS consensus",
-  "src": "Course slides 18 Nov 2026 (as taught, not checked); ESC/EACTS 2024; EHRA 2024 consensus",
+  "src": "ESC/EACTS 2024 recommendations and EHRA/HRS/APHRS/LAHRS 2024 section 12; via the notes (Cardiac 7)",
   "tag": "decision"
  },
  {
@@ -694,9 +694,9 @@
  },
  {
   "q": "SIMPLAAFY: which drug plan is needed after a Watchman FLX Pro implant?",
-  "a": "Single therapy was non-inferior to DAPT. Death, stroke, embolism or major bleeding at 6 months: DAPT 6.9%, reduced-dose DOAC 5.1%, aspirin 3.3%. The gain was mainly less bleeding.",
+  "a": "Single therapy was non-inferior to DAPT. Death, stroke, embolism or major bleeding at 6 months: DAPT 6.9%, reduced-dose DOAC 5.1%, aspirin 3.3%. The gain was mainly less bleeding. Risk ratio v DAPT: aspirin 0.49 (0.29 to 0.82), DOAC 0.75 (0.48 to 1.18).",
   "sec": "STS 2023 guideline: surgical treatment of atrial fibrillation, part 2 (evidence, LAA, transcatheter, follow-up)",
-  "src": "Cardiac 7; SIMPLAAFY 2026, ACC meeting summary",
+  "src": "Cardiac 7; SIMPLAAFY, JAMA 2026 (abstract)",
   "tag": "trial"
  },
  {

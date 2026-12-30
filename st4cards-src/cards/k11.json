@@ -8,9 +8,9 @@
  },
  {
   "q": "Which causes are listed for Carpentier IIIa mitral disease, and how well sourced are they?",
-  "a": "- **Rheumatic**: checked against TSRA ch. 59\n- **Carcinoid**: marked memory; fits the restrictive pathology but no source places it in IIIa, so **unconfirmed**",
+  "a": "- **Rheumatic**: the classic cause (TSRA ch. 59, StatPearls)\n- **Carcinoid**: listed under IIIa in one published review table; uncommon on the left, because the lungs inactivate the mediators\n- Mitral annular calcification also restricts the leaflets (notes list it under IIIa)",
   "sec": "Cardiac: valve classifications",
-  "src": "Cardiac 2; rheumatic checked vs TSRA ch. 59; carcinoid from memory, unconfirmed",
+  "src": "Rheumatic: TSRA ch. 59 (via the notes) and StatPearls NBK553135; carcinoid: review table PMC7165127, Table 2 (table only seen)",
   "tag": "classification"
  },
  {

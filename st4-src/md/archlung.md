@@ -209,7 +209,7 @@ SABR treats node-negative tumours up to 5 cm; the tumour's distance from the cen
 ### Outcomes and toxicity
 
 - Local control about 90% at 3 years (RTOG 0236: primary tumour control 98%, overall survival 56% in medically inoperable patients). (Checked 3 December 2026 against the abstract, Timmerman et al., JAMA 2010: 55 evaluable patients, three-year primary tumour control 97.6%, primary tumour and involved lobe 90.6%, survival 55.8%.)
-- Failures are regional and distant: there is no pathological nodal staging, and occult N1 or N2 disease is present in roughly 10–15% of clinical stage I.
+- Failures are regional and distant: there is no pathological nodal staging, and occult nodal disease is present in about 6% (tumours of 2 cm or less, CALGB 140503) to 9% (EBUS after a negative PET-CT, AATS 2026) of clinically node-negative patients.
 - Toxicity: fatigue, pneumonitis (grade 2 or more about 10%), rib fracture and chest wall pain for peripheral tumours, airway stenosis and haemorrhage for central ones, brachial plexopathy at the apex.
 - Follow-up is hard to read: fibrosis evolves for 1–2 years. Enlargement after 12 months, a bulging margin or loss of air bronchograms suggests recurrence; PET helps after 6 months. Salvage surgery is feasible.
 
@@ -554,7 +554,7 @@ A satisfactory low-tech test allows surgery without a formal exercise test; an i
 | Procedure | Indication | Note |
 | --- | --- | --- |
 | VATS or robotic lobectomy | Stage I–II | Standard |
-| Anatomical segmentectomy | 2 cm or less, peripheral, solid component over half | JCOG0802; wedge is not equivalent |
+| Anatomical segmentectomy | 2 cm or less, peripheral, solid component over half | JCOG0802 tested segmentectomy only; wedge is also reasonable for peripheral node-negative tumours of 2 cm or less (CALGB 140503; AATS 2026, IIa, A) |
 | Wedge | High-risk patient, diagnostic resection, ground-glass-dominant lesion | Higher local recurrence for solid tumours |
 | Sleeve lobectomy | Central tumour at a lobar orifice | Preferred to pneumonectomy |
 | Pneumonectomy | Central tumour not suitable for a sleeve | Mortality 5–8%; last resort |
@@ -576,7 +576,7 @@ Lobectomy remains standard above 2 cm. The ten-year JCOG0802 survival difference
 | --- | --- | --- |
 | IA | Any | None |
 | IB | EGFR exon 19 deletion or L858R | Osimertinib for 3 years |
-| IB | ALK rearranged | Alectinib for 2 years |
+| IB | ALK rearranged | Alectinib for 2 years only if the tumour is 4 cm or more (7th edition IB; ESMO 2025, NICE TA1014) |
 | IB | Neither | Consider chemotherapy only for high-risk features (pleural or vascular invasion, poor differentiation; the slide's "over 4 cm" is 7th edition staging, now stage II) |
 | II–IIIA | EGFR mutant | Cisplatin doublet × 4, then osimertinib for 3 years |
 | II–IIIA | ALK rearranged | Cisplatin doublet × 4, then alectinib for 2 years (the slides; ALINA itself gave alectinib in place of chemotherapy) |
@@ -901,11 +901,11 @@ From general knowledge, not checked against sources on 17 November 2026; drug av
 
 **What the surgeon needs to do**
 
-- Get enough tissue at the first biopsy for PD-L1 and a sequencing panel; EBUS cytology is often insufficient.
+- Get enough tissue at the first biopsy for PD-L1 and a sequencing panel; EBUS samples are usually suitable for PD-L1 (ERS/ESGE/ESTS 2026), but repeat sampling if cell numbers are low.
 - Know the result before the MDT decides: EGFR and ALK tumours do not get immunotherapy.
 - Time surgery 4–6 weeks after the last neoadjuvant cycle, once counts have recovered.
 - Before operating after immunotherapy, check for pneumonitis (repeat transfer factor), thyroid and adrenal function, and liver tests; give steroid cover if the adrenal axis is suppressed.
-- Stop bevacizumab about 6 weeks before surgery; discuss holding a targeted drug around surgery with the oncologist.
+- Stop bevacizumab at least 6 to 8 weeks before elective surgery and restart no sooner than 28 days after it, once healed (Roche medical information); discuss holding a targeted drug around surgery with the oncologist.
 - Refer every resected stage IB–III patient to oncology for adjuvant discussion, with the molecular results.
 - Salvage surgery after a good response to targeted or immune therapy in initially unresectable or oligometastatic disease is a growing MDT question; operations are harder for the same fibrotic reasons.
 
@@ -963,13 +963,13 @@ Both produce PET-avid nodules and nodes that mimic lung cancer and its nodal spr
 | Undiagnosed nodule that proves to be a tuberculoma | Wedge for diagnosis; frozen section shows necrotising granulomas; send fresh tissue for culture; treat medically afterwards |
 | Multidrug-resistant disease, localised | WHO gives a conditional recommendation for elective lobectomy or wedge resection alongside a recommended regimen, only with experienced surgeons, good facilities and careful selection. The supporting analysis favoured partial resection over pneumonectomy (last point checked 25 November 2026 against the WHO operational handbook, tbksp.who.int node 2982, and TSRA ch. 22: partial resection went with higher treatment success, pneumonectomy did not) |
 | Massive haemoptysis | Bronchial artery embolisation first; resection for failure or recurrence with localised disease |
-| Aspergilloma in an old cavity | Resection for haemoptysis if fit; high risk in complex disease with pleural thickening |
+| Aspergilloma in an old cavity | Antifungals first for haemoptysis; resection mainly for recurrent major haemoptysis despite them, if fit (BTS 2025); high risk in complex disease with pleural thickening |
 | Destroyed lung | Pneumonectomy, often extrapleural; cover the stump with muscle |
 | Tuberculous empyema, trapped lung | Drain, treat, then decortication if the lung will not expand; thoracoplasty or open window if the lung is destroyed |
 | Bronchial stenosis | Dilatation or sleeve resection once disease is inactive |
 | Constrictive pericarditis | Pericardiectomy |
 
-- Operate after sputum conversion where possible, usually after at least two to three months of effective treatment, and continue drugs afterwards.
+- Operate after sputum conversion where possible, usually after four to six months of effective treatment (corrected 30 December 2026 from "two to three months": WHO Europe expert opinion on surgery for pulmonary tuberculosis; TSRA ch. 22 says several months, with culture conversion; Subotic 2016 advises 6 to 8 months for persistent cavities), and continue drugs afterwards.
 - Expect dense adhesions, obliterated fissures and calcified nodes fused to the pulmonary artery: get proximal arterial control first and consider intrapericardial dissection.
 - Stump: avoid devascularising it, check the margin is free of endobronchial disease, and buttress it.
 - Standard medical treatment of drug-sensitive disease is two months of four drugs and four months of two (NICE NG33). WHO recommended a six-month all-oral regimen (BPaLM) for multidrug-resistant disease in 2022, which has reduced the number referred for surgery.
@@ -1041,11 +1041,11 @@ Every thymoma is resected whether or not the patient has myasthenia, and every p
 
 | Starting from | Proportion | Consequence |
 | --- | --- | --- |
-| Myasthenia | About 10–15% have a thymoma; about 65% have thymic hyperplasia | Image the mediastinum in every new diagnosis |
+| Myasthenia | About 10–15% have a thymoma; lymphoid hyperplasia is found in about 50–60% of early-onset cases (Sikorski, Mediastinum 2025) | Image the mediastinum in every new diagnosis |
 | Thymoma | About 30–40% have myasthenia, most often with type B histology (corrected 25 November 2026: about a third, 30% in TSRA ch. 43 and one-third in ESMO 2015; commonest in AB, B1 and B2) | Check acetylcholine receptor antibody before any thymectomy, symptoms or not |
 | Thymoma with positive antibody but no symptoms | A minority develop myasthenia after surgery, sometimes years later | Warn the patient and the anaesthetist; follow up with neurology |
 
-Proportions are from memory (25 November 2026: the thymoma row was checked and corrected as shown; the 10–15% thymoma and 65% hyperplasia figures appear only in the FRCS Atlas draft and remain unchecked). (3 December 2026: thymoma in 10–15% of patients with myasthenia checked against Abel and Eisenkraft, Anesthetic implications of myasthenia gravis, Mt Sinai J Med 2002;69(1–2), read online; the 65% hyperplasia figure is still unconfirmed.)
+Proportions are from memory (25 November 2026: the thymoma row was checked and corrected as shown; the 10–15% thymoma and 65% hyperplasia figures appear only in the FRCS Atlas draft and remain unchecked). (3 December 2026: thymoma in 10–15% of patients with myasthenia checked against Abel and Eisenkraft, Anesthetic implications of myasthenia gravis, Mt Sinai J Med 2002;69(1–2), read online; the old 65% hyperplasia figure had no source and was replaced on 30 December 2026 by 50 to 60% of early-onset cases, Sikorski 2025.)
 
 - Thymoma-associated myasthenia is almost always acetylcholine receptor antibody positive; titin and ryanodine receptor antibodies in a younger patient point to a thymoma.
 - Other paraneoplastic conditions: pure red cell aplasia, hypogammaglobulinaemia (Good syndrome, hence immunoglobulins in the BTOG work-up), and less often limbic encephalitis or myositis.
@@ -1098,7 +1098,7 @@ Proportions are from memory (25 November 2026: the thymoma row was checked and c
 
 ### Status
 
-Confirmed on 17 November 2026: MGTX entry criteria, the three-year effect sizes and the five-year extension ([investigator slides](https://cme.utsouthwestern.edu/sites/default/files/S-3_Results%20from%20the%20MGTX%20Extension%20Study_G.%20Wolfe.pdf), [five-year report](https://mdedge.com/content/clinical-benefits-persist-5-years-after-thymectomy-myasthenia-gravis)); the 2020 international consensus statements on refractory disease and on endoscopic and robotic thymectomy ([summary](https://medicaldialogues.in/neurology-neurosurgery/guidelines/management-of-myasthenia-gravis-international-consensus-guidance-74498), [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/)). Everything else in this section is from memory (partly checked 25 November 2026 against ESMO 2015 and TSRA ch. 43, Thoracic 5: extent of thymectomy, en bloc resection of involved structures, the phrenic nerve trade-off, completeness of resection as the main prognostic factor, follow-up for 10 to 15 years; the perioperative myasthenia points and antibody details remain unchecked). (3 December 2026: thymoma in 10–15% of myasthenia, the Leventhal risk factors, sensitivity to non-depolarising relaxants, steroid cover, aminoglycosides and beta-blockers as aggravating drugs, and cholinergic crisis from excess anticholinesterase were checked against Abel and Eisenkraft, Mt Sinai J Med 2002, and the Leventhal 1980 criteria; the 65% hyperplasia figure, sugammadex, the other listed drugs and the antibody details remain from memory.)
+Confirmed on 17 November 2026: MGTX entry criteria, the three-year effect sizes and the five-year extension ([investigator slides](https://cme.utsouthwestern.edu/sites/default/files/S-3_Results%20from%20the%20MGTX%20Extension%20Study_G.%20Wolfe.pdf), [five-year report](https://mdedge.com/content/clinical-benefits-persist-5-years-after-thymectomy-myasthenia-gravis)); the 2020 international consensus statements on refractory disease and on endoscopic and robotic thymectomy ([summary](https://medicaldialogues.in/neurology-neurosurgery/guidelines/management-of-myasthenia-gravis-international-consensus-guidance-74498), [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/)). Everything else in this section is from memory (partly checked 25 November 2026 against ESMO 2015 and TSRA ch. 43, Thoracic 5: extent of thymectomy, en bloc resection of involved structures, the phrenic nerve trade-off, completeness of resection as the main prognostic factor, follow-up for 10 to 15 years; the perioperative myasthenia points and antibody details remain unchecked). (3 December 2026: thymoma in 10–15% of myasthenia, the Leventhal risk factors, sensitivity to non-depolarising relaxants, steroid cover, aminoglycosides and beta-blockers as aggravating drugs, and cholinergic crisis from excess anticholinesterase were checked against Abel and Eisenkraft, Mt Sinai J Med 2002, and the Leventhal 1980 criteria; sugammadex, the other listed drugs and the antibody details remain from memory.)
 
 ## Flow-volume loops
 
@@ -1122,8 +1122,8 @@ A flattened inspiratory limb puts the lesion outside the chest, a flattened expi
 | Normal | Early peak, near-linear descent, semicircular inspiration | About 1 or just under |  |
 | Obstructive | Reduced peak; concave, scooped descending limb |  | COPD, asthma. Emphysema: abrupt early fall then a long low tail from airway collapse |
 | Restrictive | Tall and narrow; volumes reduced, shape preserved, flows normal or high for the volume |  | Fibrosis, chest wall disease, pleural thickening, after resection. Neuromuscular weakness also lowers the peak and blunts both limbs |
-| Variable extrathoracic obstruction | Inspiratory plateau; expiration normal | Over 1, often over 2 | Vocal cord palsy or dysfunction, goitre, cervical tracheomalacia, laryngeal tumour |
-| Variable intrathoracic obstruction | Expiratory plateau; inspiration normal | Well under 1 | Tumour or malacia of the lower trachea or carina |
+| Variable extrathoracic obstruction | Inspiratory plateau; expiration normal | Over 1 | Vocal cord palsy or dysfunction, goitre, cervical tracheomalacia, laryngeal tumour |
+| Variable intrathoracic obstruction | Expiratory plateau; inspiration normal | Under 0.3 (Sarkar 2022) | Tumour or malacia of the lower trachea or carina |
 | Fixed obstruction | Both limbs flattened into a box | About 1 | Post-intubation or post-tracheostomy stenosis, circumferential tumour, large goitre, bilateral cord fixation |
 | One main bronchus obstructed | Biphasic expiratory limb: fast early emptying of the good lung, then a slow tail |  | Bronchial tumour, anastomotic stricture after sleeve resection or transplant |
 | Sawtooth | Regular oscillation on either limb |  | Upper airway instability: sleep apnoea, neuromuscular or extrapyramidal disease |
@@ -1480,7 +1480,7 @@ Ectopic ACTH from a thoracic neuroendocrine tumour accounts for most non-pituita
 
 1. Confirm hypercortisolism: 24-hour urinary free cortisol, late-night salivary cortisol, or failure to suppress on 1 mg overnight dexamethasone.
 2. ACTH not suppressed, so ACTH-dependent.
-3. Pituitary or ectopic: pituitary MRI; no suppression on high-dose dexamethasone and no response to CRH favour ectopic; inferior petrosal sinus sampling with a central-to-peripheral gradient under 2 (under 3 after CRH) confirms ectopic.
+3. Pituitary or ectopic: pituitary MRI; suppression on high-dose dexamethasone points to the pituitary, but failure to suppress does not settle it, and CRH has been withdrawn; at inferior petrosal sinus sampling a central-to-peripheral ACTH ratio of 2 or more (3 or more after desmopressin) means pituitary, and a lower ratio favours ectopic (corrected 30 December 2026: Elenius and Nieman, J Endocr Soc 2025).
 4. Find the source: thin-section CT of the chest, abdomen and pelvis first. If negative, somatostatin receptor PET-CT (gallium-68 DOTATATE), then FDG PET-CT. Repeat imaging at intervals if still occult.
 
 - A small nodule on CT is not automatically the source: confirm with functional imaging where possible, because incidental nodules are common.

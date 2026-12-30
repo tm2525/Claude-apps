@@ -106,9 +106,9 @@
  },
  {
   "q": "What are the sensitivity and specificity of CT, PET-CT and EBUS for mediastinal nodes?",
-  "a": "- **CT** (≥10 mm short axis): ~**55%** / ~**81%**\n- **PET-CT** (uptake above background, Cochrane): **77%** / **90%**; a positive result needs tissue\n- **EBUS ± EUS**: sensitivity **85%** alone, **94%** with surgical staging added (ASTER); specificity near 100%\n- Negative with high suspicion: consider surgical staging",
+  "a": "- **CT** (≥10 mm short axis): ~**55%** / ~**81%**\n- **PET-CT** (uptake above background, Cochrane): **77%** / **90%**; a positive result needs tissue\n- **EBUS ± EUS**: sensitivity **85%** alone, **94%** with surgical staging added (ASTER); specificity **97–100%**\n- After a negative EBUS: no routine mediastinoscopy (ERS/ESGE/ESTS 2026); consider surgical staging if suspicion stays high (NICE)",
   "sec": "Reading the staging CT",
-  "src": "Thoracic 1: ESTS 2014; Cochrane 2014; ASTER. EBUS specificity from archive notes, not checked",
+  "src": "ESTS 2014 (CT; EBUS specificity); Cochrane 2014; ASTER 2010 abstract; ERS/ESGE/ESTS 2026; NICE NG122 1.2.22, all via the notes (Thoracic 1)",
   "tag": "number"
  },
  {
@@ -141,9 +141,9 @@
  },
  {
   "q": "What surgical anatomy should be reported from the staging CT?",
-  "a": "- Fissures: **incomplete in ~half**; plan fissureless dissection\n- Arteries: truncus anterior branches; posterior ascending; **mediastinal lingular artery**; tumour at main PA\n- Veins: common left trunk; middle lobe vein to lower vein; RUL vein behind bronchus intermedius\n- Tracheal bronchus; azygos lobe; aberrant right subclavian (**non-recurrent laryngeal**); left SVC\n- **ILD**: risk of acute exacerbation after resection and RT",
+  "a": "- Fissures: often incomplete; if so plan fissureless dissection\n- Arteries: truncus anterior branches; posterior ascending; **mediastinal lingular artery** (~**29%**); tumour at main PA\n- Veins: left common trunk; middle lobe vein to lower vein (**3%**); RUL vein behind bronchus intermedius (**8%**)\n- Tracheal bronchus; azygos lobe; aberrant right subclavian (**non-recurrent laryngeal**); left SVC\n- **ILD**: acute exacerbation after resection **9.3%**, with **44%** mortality",
   "sec": "Reading the staging CT",
-  "src": "Archive lung notes, from memory; vein and lingular variants sourced in Thoracic 1 (Polaczek 2020; He 2021)",
+  "src": "Polaczek 2020 (veins); He 2021 (lingular artery); Sato 2014 abstract (ILD), via the notes. Fissure frequency, tracheal bronchus, azygos lobe, left SVC and subclavian points: no source in the notes (looked 30 Dec 2026)",
   "tag": "anatomy"
  },
  {
@@ -176,9 +176,9 @@
  },
  {
   "q": "How does SABR fail and what are its toxicities?",
-  "a": "- Failures **regional and distant**: occult N1/N2 in ~**10–15%** of clinical stage I\n- Fatigue, pneumonitis (grade ≥2 ~**10%**)\n- Peripheral: **rib fracture**, chest wall pain; central: airway stenosis, haemorrhage; apex: brachial plexopathy",
+  "a": "- Failures mostly **nodal and distant**: revised STARS at 5 years, local **6%**, regional **12.5%**, distant **9%**\n- Why: no node dissection. Occult nodes in **6.4%** (≤2 cm, CALGB 140503) to **8.6%** (EBUS after negative PET-CT, AATS 2026)\n- Grade 3–5 toxicity under **5%** in randomised trials (ESMO 2025)\n- Peripheral: chest wall pain, **rib fracture** (~**9–17%**); central: airway damage, fatal haemorrhage; apex: brachial plexopathy",
   "sec": "SABR",
-  "src": "Archive lung notes; SABR toxicity rates from memory, not checked",
+  "src": "ESMO 2025, CALGB 140503 and AATS 2026 via the notes; Thompson and Rosenzweig, Transl Lung Cancer Res 2019 (web extract)",
   "tag": "complication"
  },
  {
@@ -316,9 +316,9 @@
  },
  {
   "q": "How do nodule types differ in risk and management?",
-  "a": "- **Solid**: moderate; size and spiculation drive risk\n- **Part-solid**: higher than solid of same size; solid component **>6 mm** high risk\n- **Pure GGO**: low short-term; new solid component → MDT\n- **Perifissural**: usually benign (intrapulmonary node), no follow-up\n- **Calcified** (popcorn/central): benign\n- **Cavitating**, wall **>4 mm**, irregular: high (squamous)",
+  "a": "- **Solid**: moderate; size and spiculation drive risk\n- **Part-solid**: higher than solid; solid component **≥6 mm** high risk\n- **Pure GGO**: low short-term; CT at 1, 2 and 4 years; new solid component → favour resection, MDT\n- **Perifissural**, typical, **<10 mm**: benign (intrapulmonary node), no follow-up\n- **Calcified** (popcorn/central): benign\n- **Cavitating**, thick irregular wall: suspicious (squamous)",
   "sec": "From the slide deck: nodule to diagnosis",
-  "src": "Slide deck \"From lung nodule to resection\" (as given, not checked)",
+  "src": "BTS 2015 and BTS 2026 consultation draft via the notes (Thoracic 1). Cavity wall over 4 mm, and the 'moderate/high' risk labels, are the slide deck's: no source found in the notes (30 Dec 2026)",
   "tag": "classification"
  },
  {
@@ -381,7 +381,7 @@
   "q": "What is the ERS/ESTS 2025 principle for fitness assessment?",
   "a": "The question is no longer **fit or unfit**, but **what the risk profile is** and **whether the patient accepts it**.",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "Course slide wording, attributed there to ERS/ESTS 2025; not a quotation found in the guideline. It fits the guideline, which says high risk does not mean no treatment (via the notes, Thoracic 2)",
   "tag": "guideline"
  },
  {
@@ -402,7 +402,7 @@
   "q": "How is predicted postoperative lung function calculated?",
   "a": "- Preop value × (1 − **functional segments resected ÷ unobstructed segments**)\n- Right pneumonectomy removes **10**, left **9**\n- Heterogeneous emphysema: segment counting **overestimates** loss; V/Q SPECT can move unfit to fit",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "BJA Education 2019 (formula, as corrected by erratum); segment counts 10 and 9 of 19; perfusion scan for heterogeneous emphysema: Arnon-Sheleg 2020, via the notes (Thoracic 2, 17). 'Unfit to fit' is the slide's wording",
   "tag": "physiology"
  },
  {
@@ -421,16 +421,16 @@
  },
  {
   "q": "How are high-risk patients managed when considered for lung resection?",
-  "a": "- VO2 max **<10**: SABR for peripheral stage I\n- ppoFEV1 and TLCO both **<30%**: SABR or thermal ablation\n- Cancer in a **destroyed lobe** with severe COPD: resection + **LVR**\n- **Pulmonary fibrosis**: sublobar with ILD team; acute exacerbation about **9%**, 44% mortality (Sato 2014)\n- Frailty: **prehabilitation 2–6 weeks**",
+  "a": "- High risk (ERS/ESTS 2025) = **one absolute** factor (VE/VCO2 slope **>40**, ECOG ≥2, pulmonary hypertension, high cardiac risk) or **two relative** (VO2 max **<12**, ppoTLCO **<40%**)\n- VO2 max **<10**: sublobar resection or non-surgical treatment such as SABR (ESMO 2025)\n- ppo values **<30%**: not a bar if the patient accepts the risk (NICE); measure VO2 max\n- **Pulmonary fibrosis**: involve the ILD team; acute exacerbation **9.3%**, 44% mortality (Sato 2014)\n- As taught: resection + **LVR** for cancer in a destroyed lobe; **prehabilitation 2–6 weeks** if frail",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "ERS/ESTS 2025; ESMO 2025; NICE NG122 1.4.12; Sato 2014 abstract, via the notes (Thoracic 2, 19). LVR and prehabilitation length: course slide only",
   "tag": "decision"
  },
  {
   "q": "What are the indications for each type of lung resection?",
-  "a": "- VATS/robotic lobectomy: stage I–II, standard\n- Segmentectomy: **≤2 cm**, peripheral, solid >half (JCOG0802); wedge not equivalent\n- Wedge: high-risk, diagnostic, GGO-dominant\n- **Sleeve**: central at lobar orifice, preferred to pneumonectomy\n- **Pneumonectomy**: mortality **5–8%**, last resort",
+  "a": "- VATS/robotic lobectomy: stage I–II, standard; the NICE first choice\n- Segmentectomy: **≤2 cm**, peripheral, node-negative, solid >half (JCOG0802)\n- Wedge: also reasonable for peripheral node-negative cancer **≤2 cm** (AATS 2026; **59%** of CALGB 140503 sublobar arm); high-risk, diagnostic, GGO-dominant\n- **Sleeve**: central at lobar orifice, preferred to pneumonectomy\n- **Pneumonectomy**: in-hospital mortality about **5–6%**, last resort",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "JCOG0802; CALGB 140503; AATS 2026 (IIa, A); NICE NG122; ESTS Silver Book 2020 (5.5%) and SCTS 2018 (5.3%, open), via the notes (Thoracic 6, 16, 17)",
   "tag": "decision"
  },
  {
@@ -442,9 +442,9 @@
  },
  {
   "q": "What adjuvant therapy is given by stage and molecular status after resection (slide deck)?",
-  "a": "- **IA**: none\n- **IB**: EGFR → osimertinib 3y; ALK → alectinib 2y; neither → chemo only for high-risk features\n- **II–IIIA**: EGFR → cisplatin × 4 then osimertinib; ALK → cisplatin then alectinib (ALINA gave alectinib **instead of** chemo)\n- Neither, PD-L1 ≥1%: cisplatin × 4 then atezolizumab or pembrolizumab; PD-L1 <1%: cisplatin × 4",
+  "a": "- **IA**: none\n- **IB**: EGFR, tumour ≥3 cm → osimertinib 3y; ALK only if **≥4 cm** → alectinib 2y; neither → no routine chemo, discuss high-risk features at MDT\n- **II–IIIA**: EGFR → cisplatin × 4 if fit, then osimertinib 3y; ALK → alectinib 2y (**instead of** chemo in ALINA)\n- Neither: cisplatin doublet, then **pembrolizumab** (any PD-L1) or **atezolizumab** (PD-L1 ≥1% ESMO; **≥50%** NICE)",
   "sec": "From the slide deck: fitness, operation and after",
-  "src": "Slide deck (ERS/ESTS 2025 tiers, per the slides; not checked)",
+  "src": "ESMO 2025, ALINA, ADAURA and NICE TA1014, TA1043, TA1071 via the notes (Thoracic 4); TA1037 committee discussion (web extract)",
   "tag": "decision"
  },
  {
@@ -673,7 +673,7 @@
  },
  {
   "q": "What does the archive say surgeons must do about systemic therapy timing and toxicity?",
-  "a": "- Get enough tissue for PD-L1 and sequencing\n- Operate **4–6 weeks** after last neoadjuvant cycle\n- Check pneumonitis, thyroid, adrenal, LFTs after IO; steroid cover if needed\n- Stop **bevacizumab ~6 weeks** before\n- Refer every resected IB–III to oncology",
+  "a": "- Get enough tissue for PD-L1 and sequencing\n- Operate **4–6 weeks** after last neoadjuvant cycle\n- Check pneumonitis, thyroid, adrenal, LFTs after IO; steroid cover if needed\n- Stop **bevacizumab at least 6–8 weeks** before; restart no sooner than 28 days after\n- Refer every resected IB–III to oncology",
   "sec": "Questions from the session",
   "src": "Archive lung notes, session Q&A (standard teaching unless sourced)",
   "tag": "decision"
@@ -687,16 +687,16 @@
  },
  {
   "q": "How do TB, sarcoidosis and lung cancer differ on nodal and lung imaging?",
-  "a": "- **TB nodes**: asymmetric, often unilateral R paratracheal/hilar; low-density centre, rim enhancement\n- **Sarcoid nodes**: **symmetric bilateral hilar** + R paratracheal; eggshell calcification\n- **TB lung**: upper lobe/apical lower; cavity; tree-in-bud; tuberculoma\n- **Sarcoid lung**: perilymphatic nodules, galaxy sign\n- Cancer: nodes follow lobar drainage",
+  "a": "- **Sarcoid nodes**: **symmetric bilateral hilar** + R paratracheal; calcification bilateral, eggshell reported\n- **TB nodes**: calcification more often one-sided; **necrotic** nodes should prompt a search for TB\n- **Sarcoid lung**: galaxy sign in nearly a third, not specific\n- **TB lung**: upper lobe/apical; cavity; tree-in-bud; satellite nodules, calcification\n- Cancer: nodes follow lobar drainage\n- PET does not separate them",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive lung notes (imaging table from memory, not checked)",
+  "src": "Bailey 2024 (sarcoid and node rows, web extract); ST4 course slide 122 (TB lung). TB rim enhancement and the cancer drainage row: no source found in the notes or that review (30 Dec 2026)",
   "tag": "classification"
  },
  {
   "q": "Why can granulomas on a needle sample not exclude cancer?",
-  "a": "- **Sarcoid-like reaction** occurs in nodes draining a tumour and **after immunotherapy**\n- A PET-avid node that would change the operation needs sampling whatever the suspected cause\n- Send samples for **AFB smear, culture and PCR** as well as cytology; formalin can't be cultured",
+  "a": "- **Sarcoid-like reaction** can occur in nodes draining a tumour and after immunotherapy\n- A PET-avid node that would change the operation needs sampling whatever the suspected cause\n- Send samples for **AFB smear, culture and PCR** as well as cytology; never put culture samples in formalin",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; BTS sarcoidosis statement, GRANULOMA, WHO, NICE NG33 (imaging table not checked)",
+  "src": "Cochrane 2014 and NICE NG122 (avid node needs tissue); NICE NG33 1.3.5.2 (formalin), via the notes. Sarcoid-like reaction: no source found in the notes (30 Dec 2026)",
   "tag": "decision"
  },
  {
@@ -708,23 +708,23 @@
  },
  {
   "q": "What operations does the thoracic surgeon do for tuberculosis?",
-  "a": "- Tuberculoma: wedge; fresh tissue for culture; treat medically\n- Localised **MDR-TB**: WHO conditional recommendation for **lobectomy or wedge** with regimen, experienced surgeons; partial resection better than pneumonectomy\n- Massive haemoptysis: **bronchial artery embolisation first**\n- Aspergilloma: resect for haemoptysis if fit\n- Destroyed lung: pneumonectomy, often extrapleural; muscle over stump",
+  "a": "- Localised **MDR-TB**: WHO conditional recommendation for **lobectomy or wedge** with a recommended regimen and experienced surgeons; partial resection does better than pneumonectomy\n- Also: drugs failed or likely to fail (NICE NG33)\n- Massive haemoptysis: **bronchial artery embolisation first**\n- Aspergilloma: leave if silent; antifungals first for haemoptysis; resect mainly for **recurrent major haemoptysis** (BTS 2025)\n- Destroyed lung: pneumonectomy, usually extrapleural\n- Tuberculoma: usually found at diagnostic wedge; send fresh tissue for culture, then treat medically",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; BTS sarcoidosis statement, GRANULOMA, WHO, NICE NG33 (imaging table not checked)",
+  "src": "WHO module 4 (2025), NICE NG33 1.4.1.8, TSRA ch. 22, BTS Aspergillus statement 2025, ST4 course (tuberculoma), via the notes; Subotic 2016 (destroyed lung, web extract)",
   "tag": "decision"
  },
  {
   "q": "How are TB empyema, bronchial stenosis and constrictive pericarditis managed surgically?",
-  "a": "- **TB empyema/trapped lung**: drain, treat, then **decortication**; thoracoplasty or open window if lung destroyed\n- **Bronchial stenosis**: dilatation or sleeve resection once inactive\n- **Constrictive pericarditis**: pericardiectomy",
+  "a": "- **TB empyema/trapped lung**: drain, treat, then **decortication**; thoracoplasty, or open window then muscle, when decortication is not possible\n- **Bronchial stenosis**: treat active disease first; dilatation or sleeve resection once inactive\n- **Constrictive pericarditis**: pericardiectomy",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; decortication and pericardiectomy checked v TSRA ch. 22; stenosis row from memory",
+  "src": "TSRA ch. 22 (decortication, pericardiectomy); Subotic 2016 (thoracoplasty, open window; web extract). Dilatation or sleeve for stenosis: no source found (30 Dec 2026); TSRA gives inhaled steroids and drainage of the nodes",
   "tag": "decision"
  },
  {
   "q": "What are the operative principles for TB surgery?",
-  "a": "- Operate after **sputum conversion**, usually after **2–3 months** effective treatment; continue drugs\n- Dense adhesions, calcified nodes fused to PA: **proximal arterial control first**, consider intrapericardial dissection\n- Stump: don't devascularise, check margin free of endobronchial disease, **buttress**\n- Airborne precautions; notify",
+  "a": "- Operate after **culture conversion** where possible, after **4–6 months** of effective treatment; complete the full drug course afterwards\n- **Bronchoscopy first**: endobronchial TB raises the risk of bronchopleural fistula, so do not resect through it\n- Dense adhesions, calcified nodes stuck to the PA: **proximal arterial control early**\n- Resistant organism: cover the stump with a **vascularised pedicle**\n- Infection control in theatre; notify",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; BTS sarcoidosis statement, GRANULOMA, WHO, NICE NG33 (imaging table not checked)",
+  "src": "WHO Europe expert opinion (4–6 months, bronchoscopy, infection control) and Subotic 2016, web extracts; TSRA ch. 22, TSRA Clinical Scenarios ch. 11 and ST4 course slide 219 (arterial control), via the notes",
   "tag": "technique"
  },
  {
@@ -743,9 +743,9 @@
  },
  {
   "q": "What should be checked before surgery in a patient with sarcoidosis, and what if a lung cancer patient has symmetric avid nodes?",
-  "a": "- Screen for **cardiac involvement** (ECG, MRI if abnormal), **pulmonary hypertension**, **hypercalcaemia**; cover steroids\n- Lung cancer + symmetric avid nodes: **EBUS before staging**; if benign, treat cancer on true stage and sample nodes at resection\n- Late surgery: aspergilloma; transplant for stage IV",
+  "a": "- Look for **cardiac involvement** (ECG, MRI if abnormal), **pulmonary hypertension**, **hypercalcaemia**; cover long-term steroids\n- Lung cancer + symmetric avid nodes: **EBUS before staging**; if benign, treat cancer on true stage and sample nodes at resection\n- Late surgery: aspergilloma; transplant for advanced fibrosis",
   "sec": "Tuberculosis and sarcoidosis",
-  "src": "Archive notes; BTS sarcoidosis statement, GRANULOMA, WHO, NICE NG33 (imaging table not checked)",
+  "src": "NICE NG122 and ERS/ESGE/ESTS 2026 (sample avid nodes) via the notes. Preoperative sarcoid screen: no source found in the notes (30 Dec 2026)",
   "tag": "decision"
  },
  {
@@ -792,9 +792,9 @@
  },
  {
   "q": "How are myasthenia gravis and thymoma related?",
-  "a": "- Myasthenia: **10–15%** have thymoma; ~**65%** hyperplasia (unconfirmed) → image every new diagnosis\n- Thymoma: about **one third** have myasthenia (commonest AB, B1, B2)\n- Thymoma-MG almost always **AChR positive**; titin and ryanodine antibodies in a young patient point to thymoma",
+  "a": "- Myasthenia: **10–15%** have thymoma → image every new diagnosis\n- Thymic hyperplasia: **50–60%** of **early-onset** disease\n- Thymoma: about **one third** have myasthenia (commonest AB, B1, B2)\n- Thymoma-MG is always or almost always **AChR positive**; titin (**90%**) and ryanodine (**75%**) antibodies. Titin is also common in MG after 50, so it points to thymoma mainly in the young",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "Archive notes; checked v TSRA ch. 43, ESMO 2015, Abel 2002 (65% hyperplasia unchecked)",
+  "src": "Abel 2002; TSRA ch. 43; ESMO 2015, via the notes; Sikorski 2025 (hyperplasia) and Nacu 2015 (antibodies), web extracts",
   "tag": "number"
  },
  {
@@ -834,9 +834,9 @@
  },
  {
   "q": "What are the risk factors for postoperative ventilation after thymectomy in myasthenia (Leventhal)?",
-  "a": "- Duration **≥6 years**\n- **Chronic respiratory disease**\n- Pyridostigmine **≥750 mg/day**\n- Vital capacity **≤2.9 L**\n(Bulbar symptoms, previous crisis, high titre: not checked)",
+  "a": "- Duration **≥6 years**\n- **Chronic respiratory disease**\n- Pyridostigmine **≥750 mg/day**\n- Vital capacity **≤2.9 L**\n- Reported since: bulbar symptoms, previous crisis",
   "sec": "Myasthenia gravis and thymoma",
-  "src": "Leventhal, Anesthesiology 1980 (via Grant 1982 abstract)",
+  "src": "Leventhal, Anesthesiology 1980 (via Grant 1982 abstract); Du, J Cardiothorac Surg 2021 (bulbar); World J Surg Oncol series 2017 (previous crisis), all via the notes",
   "tag": "number"
  },
  {
@@ -862,23 +862,23 @@
  },
  {
   "q": "How is a flow-volume loop read?",
-  "a": "- Expiration above axis, from TLC (left) to RV (right); inspiration below\n- First quarter of expiration **effort-dependent** (peak flow); rest effort-independent (small airways)\n- Whole inspiratory limb effort-dependent\n- Quality: sharp early peak, no cough, **three reproducible loops**",
+  "a": "- Expiration above axis, from TLC (left) to RV (right); inspiration below\n- First **25%** of expired volume **effort-dependent** (peak flow); rest effort-independent (small airways)\n- Whole inspiratory limb effort-dependent\n- Quality: sharp early peak, no cough; **at least three** loops, **two reproducible**",
   "sec": "Flow-volume loops",
-  "src": "Archive notes, from memory (partly checked v TSRA ch. 40, Hattab 2024)",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022 (effort, three manoeuvres) and Raposo, J Bras Pneumol 2013 (at least three curves, two reproducible), web extracts; peak and cough check is standard teaching",
   "tag": "physiology"
  },
  {
   "q": "What do obstructive and restrictive flow-volume loops look like?",
-  "a": "- **Obstructive**: reduced peak, **concave scooped** descending limb; emphysema: abrupt early fall then long low tail\n- **Restrictive**: **tall and narrow**; volumes reduced, flows normal or high for volume\n- Neuromuscular: low peak, both limbs blunted",
+  "a": "- **Obstructive**: reduced peak, **concave scooped** descending limb; airway collapse (emphysema): abrupt early fall, then a long low tail\n- **Restrictive**, lung fibrosis: **tall and narrow**, steep descent ('witch's hat')\n- **Restrictive**, chest wall: a **miniature** of the normal loop\n- Neuromuscular: low peak, both limbs blunted",
   "sec": "Flow-volume loops",
-  "src": "Archive notes, from memory (partly checked v TSRA ch. 40, Hattab 2024)",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022 (web extract). Neuromuscular shape: no source found (30 Dec 2026)",
   "tag": "physiology"
  },
  {
   "q": "How do variable extrathoracic, variable intrathoracic and fixed obstruction appear on the loop?",
-  "a": "- **Variable extrathoracic**: **inspiratory plateau**; MEF/MIF **>1** (often >2): cord palsy, goitre, cervical malacia\n- **Variable intrathoracic**: **expiratory plateau**; ratio well <1: lower tracheal tumour or malacia\n- **Fixed**: both limbs flattened (box); ratio ~1: post-intubation stenosis, circumferential tumour",
+  "a": "- **Variable extrathoracic**: **inspiratory plateau**; MEF50/MIF50 **>1**: cord palsy, neck goitre, cervical malacia\n- **Variable intrathoracic**: **expiratory plateau**; ratio **<0.3**: tracheal tumour, tracheobronchomalacia\n- **Fixed**: both limbs flattened (box); ratio **~1**: post-intubation stenosis, circumferential tumour",
   "sec": "Flow-volume loops",
-  "src": "Archive notes; patterns checked v Stoller 1992 and TSRA ch. 40; ratio values from memory",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022 (patterns, ratios, causes; web extract); Stoller 1992 and TSRA ch. 40 via the notes",
   "tag": "physiology"
  },
  {
@@ -890,16 +890,16 @@
  },
  {
   "q": "What other loop patterns and indices suggest central airway obstruction?",
-  "a": "- One main bronchus: **biphasic expiratory limb**\n- **Sawtooth**: upper airway instability (OSA, neuromuscular)\n- **Empey index**: FEV1 (mL) ÷ PEF (L/min) **>10**\n- PEF reduced out of proportion to FEV1\n- Insensitive: trachea usually **≤8 mm** before plateau; normal loop doesn't exclude stenosis",
+  "a": "- One main bronchus: **biphasic expiratory limb**\n- **Sawtooth**: upper airway instability (OSA, Parkinson's, neuromuscular)\n- **Empey index**: FEV1 (mL) ÷ PEF (L/min) **>10**; the 2005 lung function guidance uses **≥8**\n- So PEF falls out of proportion to FEV1\n- Insensitive: abnormal only once the trachea is **<8 mm** (≥80% narrowed); a normal loop doesn't exclude stenosis",
   "sec": "Flow-volume loops",
-  "src": "Archive notes, from memory (partly checked v TSRA ch. 40, Hattab 2024)",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022; Raposo, J Bras Pneumol 2013 (citing Pellegrino 2005), web extracts; Hattab 2024 via the notes",
   "tag": "physiology"
  },
  {
   "q": "Where does the flow-volume loop matter in thoracic surgery?",
-  "a": "- Stridor after intubation/tracheostomy: **fixed pattern** points to stenosis; follow dilatation/stent\n- Goitre and anterior mediastinal masses: inspiratory or fixed plateau\n- \"Asthma\" unresponsive with preserved gas transfer: look for tracheal tumour\n- After sleeve or transplant: biphasic limb → anastomotic stricture",
+  "a": "- Stridor after intubation/tracheostomy: **fixed pattern** points to stenosis; loop can follow treatment\n- Neck goitre: inspiratory plateau; anterior mediastinal mass: upright and supine loops show fixed or variable obstruction\n- 'Asthma' or COPD not responding: look for a central airway lesion\n- After single lung transplant: biphasic limb → bronchial stenosis\n- Never use a normal loop to exclude stenosis",
   "sec": "Flow-volume loops",
-  "src": "Archive notes, from memory (partly checked v TSRA ch. 40, Hattab 2024)",
+  "src": "TSRA ch. 40 and mediastinoscopy chapter; Hattab 2024 (via the notes); Sarkar 2022 (web extract). Using the loop to follow dilatation: no source found (30 Dec 2026)",
   "tag": "decision"
  },
  {
@@ -1065,51 +1065,51 @@
  },
  {
   "q": "Which thoracic tumours cause ectopic ACTH Cushing syndrome, and how do they present?",
-  "a": "- **Bronchial carcinoid**: commonest neuroendocrine source; small (<1–2 cm), perihilar, often occult; slow onset, classic cushingoid\n- **SCLC**: rapid onset; **hypokalaemic alkalosis**, hyperglycaemia, weakness, pigmentation; very high ACTH; not surgical\n- **Thymic NET**: anterior mediastinal, aggressive, **MEN1**\n- LCNEC uncommon",
+  "a": "- **Bronchial carcinoid**: commonest source (lung NET **48%** of 361 pooled cases); often small and occult; slower onset, classic cushingoid\n- **SCLC**: about **5%** of that series, probably under-reported; rapid onset, often without the classic look; **hypokalaemia**, hyperglycaemia, oedema, weakness, hypertension\n- **Thymic NET**: **6%**; anterior mediastinal, aggressive, linked with **MEN1**",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes; series confirmed; work-up from memory, partly checked v TSRA ch. 10-14, 43",
+  "src": "Elenius and Nieman, J Endocr Soc 2025 (web extract); TSRA ch. 11 via the notes. Carcinoid size and tempo, and the MEN1 link for thymic tumours: no source found (30 Dec 2026)",
   "tag": "classification"
  },
  {
   "q": "Why should an ACTH-secreting carcinoid have an anatomical resection rather than a wedge?",
-  "a": "ACTH-secreting carcinoids have **more nodal disease** than other carcinoids of the same size: **anatomical resection with systematic node dissection**.",
+  "a": "- Nodes may be involved, so do an **anatomical resection with systematic node dissection**\n- ENETS 2025: this is the standard for most lung carcinoids; if R1, consider re-operation, especially with Cushing syndrome\n- Endocrine Society: resect ectopic ACTH tumours **with node dissection as appropriate**",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes; series confirmed; work-up from memory, partly checked v TSRA ch. 10-14, 43",
+  "src": "ENETS 2025 (via the notes, Thoracic 5); Endocrine Society 2015 (web extract). That ACTH-secreting carcinoids have more nodal disease than others of the same size: no source found in the notes (30 Dec 2026)",
   "tag": "decision"
  },
  {
   "q": "How common is ectopic ACTH and how often is it cured by resection?",
-  "a": "- Ectopic = ~**10–20%** of ACTH-dependent Cushing; ~**half** in the chest\n- Italian series (110): bronchial carcinoid **40.9%**, occult 22.7%; curative surgery in **70%** of carcinoids\n- London: carcinoid **30%**; first imaging found source in **65%**; cure **10 of 12**",
+  "a": "- Ectopic = about **15%** of endogenous Cushing\n- Over **half** in the chest: lung NET **48%**, thymic NET 6%, SCLC 5% (361 cases)\n- Italian series (110): bronchial carcinoid **40.9%**, occult 22.7%; curative surgery in **70%** of carcinoids\n- London: carcinoid **30%**; first imaging found source in **65%**; cure **10 of 12**\n- Overall, resection cured **76%** without overt metastases",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes; series confirmed; work-up from memory, partly checked v TSRA ch. 10-14, 43",
+  "src": "Elenius and Nieman 2025 and Endocrine Society 2015 (web extracts); Italian and London series via the notes (Thoracic 5)",
   "tag": "number"
  },
  {
   "q": "How is ectopic ACTH syndrome worked up?",
-  "a": "- Confirm: 24-h UFC, late-night salivary cortisol, or failed **1 mg overnight dex** suppression\n- ACTH not suppressed → ACTH-dependent\n- Ectopic: no suppression on high-dose dex, no CRH response; **IPSS** gradient **<2** (<3 after CRH)\n- Find source: thin-section CT CAP → **Ga-68 DOTATATE PET** → FDG PET\n- Typical carcinoids may be FDG-negative, DOTATATE-positive",
+  "a": "- Confirm with **at least two** of: 24-h UFC, late-night salivary cortisol, low-dose (1 mg overnight) dex suppression\n- ACTH not suppressed (**>20 pg/mL**) → ACTH-dependent\n- Best test for source: **IPSS**; gradient **<2** (<3 after stimulation) = ectopic\n- High-dose dex is weak for ectopic; CRH has been **withdrawn from the market**\n- Find source: CT → **Ga-68 DOTATATE PET**; FDG PET often unhelpful in slow-growing tumours",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes (detailed work-up unchecked)",
+  "src": "Elenius and Nieman, J Endocr Soc 2025 (web extract)",
   "tag": "decision"
  },
  {
   "q": "How is the patient with ectopic ACTH prepared for surgery?",
-  "a": "- **Control cortisol first**: metyrapone, ketoconazole or osilodrostat; **etomidate** infusion in emergency\n- Correct K and glucose; **extended thromboprophylaxis**; consider **Pneumocystis** prophylaxis\n- Bilateral adrenalectomy if source not found/resectable and medical control fails",
+  "a": "- **Control cortisol first**: ketoconazole or metyrapone first line; osilodrostat; **etomidate** infusion if seriously ill\n- Correct K and glucose; **thromboprophylaxis** (risk highest in the **4 weeks** after surgery); **Pneumocystis** prophylaxis if severe\n- Bilateral adrenalectomy if source not found/resectable and medical control fails, or as an emergency",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes (perioperative points unchecked)",
+  "src": "Elenius and Nieman 2025; Endocrine Society 2015 (web extracts); perioperative risks also on ST4 course slide 170 (via the notes)",
   "tag": "drug"
  },
  {
   "q": "What happens after successful resection of an ACTH-secreting tumour?",
-  "a": "- **Adrenal insufficiency** (suppressed axis): hydrocortisone cover from resection, wean over months\n- **Low morning cortisol** in first days = best early sign of cure\n- Relapse of Cushing usually means recurrent/metastatic tumour",
+  "a": "- **Adrenal insufficiency** (suppressed axis): glucocorticoid replacement until the axis recovers, about **6–12 months** in adults\n- **Morning cortisol <138 nmol/L** within **7 days** = remission\n- Keep following ACTH and cortisol: levels can rise again",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes; series confirmed; work-up from memory, partly checked v TSRA ch. 10-14, 43",
+  "src": "Endocrine Society 2015; Elenius and Nieman 2025 (web extracts)",
   "tag": "complication"
  },
  {
   "q": "Match thoracic tumours to their paraneoplastic syndromes.",
-  "a": "- **SIADH**, **Lambert-Eaton**: SCLC\n- **Hypercalcaemia (PTHrP)**: squamous\n- **Carcinoid syndrome**: bronchial carcinoid, usually only with liver metastases (<3%)\n- **MG, red cell aplasia, hypogammaglobulinaemia**: thymoma\n- **Hypoglycaemia (Doege-Potter)**: solitary fibrous tumour of pleura\n- **Acromegaly** (GHRH): carcinoid, rare",
+  "a": "- **SIADH**, **Lambert-Eaton**: SCLC\n- **Hypercalcaemia (PTHrP)**: squamous\n- **Carcinoid syndrome**: bronchial carcinoid, almost only with metastases (**<3%**)\n- **MG, red cell aplasia, hypogammaglobulinaemia**: thymoma\n- **Acromegaly**: carcinoid, rare\n- **Hypoglycaemia (Doege-Potter)**: solitary fibrous tumour of pleura",
   "sec": "Thoracic tumours that cause Cushing syndrome",
-  "src": "Archive notes; series confirmed; work-up from memory, partly checked v TSRA ch. 10-14, 43",
+  "src": "TSRA ch. 10, 11, 14 and 43, via the notes. Doege-Potter row: no source found in the notes or TSRA (30 Dec 2026)",
   "tag": "classification"
  },
  {

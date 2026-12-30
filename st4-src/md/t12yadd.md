@@ -568,3 +568,96 @@ Added 18 December 2026. Tests work-up and resectability of a tracheal tumour, th
 - Adjuvant radiotherapy after R0 resection of squamous carcinoma (FRCS Atlas draft): not confirmed; one search found no guideline or comparative study, and the database study above covers adenoid cystic carcinoma only. Searched again 28 December 2026: nothing read that settles R0 disease. A matched SEER analysis whose title reports a survival benefit from radiotherapy in primary tracheal malignancy was listed but not opened (PMC10423124), so check it before quoting. A radiotherapy series of 32 tracheal cancers (16 resected, 9 of them R0) says no comprehensive guideline exists and gave 50 to 60 Gy after surgery (PMC8361538, web extract).
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 29, "Malignant lesions of the trachea", by Timothy J. Pirolli and William D. Ogden, pp. 245 to 251 (Tobin's uploaded copy, read in full). The chapter attributes the 4.5 cm limit to "MGH data" without a specific reference; Gaissert 2009 and the other suggested readings were not read.
+
+## Central airway collapse and tracheobronchoplasty (added 30 December 2026)
+
+Two problems make the central airway collapse on breathing out. They can coexist.
+
+| | Excessive dynamic airway collapse (EDAC) | Tracheobronchomalacia (TBM) |
+|---|---|---|
+| What is weak | The posterior membrane bulges forward | The cartilage rings lose their stiffness |
+| Section on expiration | Crescent or "frown", rings normal | Sabre-sheath, crescent or circumferential |
+| Does a posterior mesh help? | Yes | Yes if the membrane collapses; **no if the collapse is concentric** |
+
+- **Symptoms:** breathlessness, barking or intractable cough, retained secretions, repeated infections, failed ventilator weaning. Often labelled asthma or COPD.
+- **Causes:** often none found. Think of COPD, relapsing polychondritis, tracheobronchomegaly (Mounier-Kuhn), goitre and vascular compression.
+- **Diagnosis:** dynamic flexible bronchoscopy with forced expiration, light sedation, or dynamic expiratory CT. Spirometry can be normal: about 21% had normal flow-volume loops.
+- **How much collapse matters?** Over 50% is the old definition, but many healthy people reach it. Severe disease, the surgical group, means **over 90%**.
+
+### Who gets an operation
+
+1. Treat what mimics or worsens it first: asthma or COPD, reflux, vocal cord dysfunction. Add airway clearance and CPAP.
+2. If it is severe and still limiting: a **short stent trial**, with a silicone Y-stent for up to about 2 weeks.
+3. Better with the stent, and fit: tracheobronchoplasty. No better: do not operate.
+4. Take the stent out. It is a test, not the treatment: it plugs and causes granulations.
+
+### Tracheobronchoplasty, step by step (Boston technique)
+
+1. Right posterolateral thoracotomy, or robot. Ventilate the left lung.
+2. Divide the azygos vein. Protect the right vagus nerve.
+3. Free the membranous wall only as far as the cartilage tips. Going further laterally risks ischaemia.
+4. Measure the width at each level. Cut a knitted polypropylene mesh into a Y.
+5. Fix it with rows of four **partial-thickness** 4-0 polypropylene sutures. The mesh is narrower than the wall, so each row draws the membrane tight.
+6. Work down the thoracic trachea, then the right main bronchus and bronchus intermedius, then the left main bronchus.
+7. Check with the bronchoscope that no stitch is in the lumen.
+
+### Results
+
+| Series | Finding |
+|---|---|
+| Boston, open, 63 operations (2002 to 2009) | Deaths 3.2%, complications 38%. Symptoms better in 78% at 3 months and 65% at 5 years (only 20 patients left by then) |
+| Open 69 against robotic 43 (Eur J Cardiothorac Surg 2025, not randomised) | No deaths. Robot slower (8.4 against 6.2 hours) but shorter stay (5 against 7 days). Same function at 3 months. 3 conversions |
+| First 43 robotic cases (Ann Thorac Surg Short Rep 2026) | No 30-day deaths. Any complication 58%, major 21% |
+| EDAC 47 against TBM 26 (Ann Thorac Surg 2025) | Major complications 21% against 35%, not significant |
+
+**Say in a viva:** "This is a quality-of-life operation in a few expert centres. I confirm severe collapse on dynamic bronchoscopy or CT, treat other lung disease, and use a short stent trial to pick out who will benefit."
+
+Source: Buitrago DH, Wilson JL, Parikh M, Majid A, Gangadharan SP. Current concepts in severe adult tracheobronchomalacia: evaluation and treatment. J Thorac Dis 2017;9(1):E57-E66, doi:10.21037/jtd.2017.01.13 (full text, web extract). Cho JM, Carpenter SL, Mathew F, et al. The first comparative analysis of open and robotic tracheobronchoplasty for excessive central airway collapse. Eur J Cardiothorac Surg 2025;67(3):ezaf026, doi:10.1093/ejcts/ezaf026 (abstract). Cho JM, de Angelis P, Mathew F, et al. Tracheobronchoplasty for excessive dynamic airway collapse and tracheobronchomalacia. Ann Thorac Surg 2025;120(6):1062-1070, doi:10.1016/j.athoracsur.2025.07.029 (abstract). Perioperative outcomes of 43 robotic tracheobronchoplasties for excessive dynamic airway collapse. Ann Thorac Surg Short Rep 2026;4(1):273-277, doi:10.1016/j.atssr.2025.08.003 (search extract of the abstract).
+
+## Tracheal stenosis and tracheal replacement: 2025 to 2026 evidence (added 30 December 2026)
+
+### Dilate or resect?
+
+| Study | Finding |
+|---|---|
+| Idiopathic subglottic stenosis, 810 patients, prospective cohort (JAMA Otolaryngol 2020) | Repeat operation within 3 years: dilatation **28%**, endoscopic resection with drug treatment **12%**, cricotracheal resection **1%**. Resection had the worst voice score and the highest operative risk |
+| Complex tracheal stenosis, STARS, 125 patients, six centres, not randomised (2025) | Symptom-free at 1 year without reintervention: resection 89 of 95, silicone stent 21 of 30. Adjusted odds ratio 3.95 (1.11 to 14.8). In high-risk patients the difference was not significant |
+
+**Rule of thumb:** short, simple, web-like scar: dilate, and accept repeats. Long, malacic or damaged cartilage, or repeated failure, in a fit patient: resect. Unfit: silicone stent.
+
+### Modern results of airway resection
+
+- **Three European centres, 640 resections, 2013 to 2023:** median length 25 mm. In-hospital death **0.3%**, partial dehiscence **2%**, restenosis **3.1%**, permanent tracheostomy 1.4%, normal healing 93%.
+- **Ankara, 62 benign stenoses:** no deaths, complications 21%, restenosis 14.5%, all managed by dilatation. Problems were commoner with resections over 3 cm and with upper or subglottic disease.
+- **Redo resection against first resection (25 years, matched):** results were not significantly worse after matching.
+
+### Korean guideline on adult subglottic and tracheal stenosis (2026)
+
+| Recommendation | Strength |
+|---|---|
+| See it directly (bronchoscopy or laryngoscopy) and measure it on CT | Strong |
+| Resect and reconstruct when endoscopic treatment fails | Strong |
+| Resect when there is malacia or cartilage collapse | Strong |
+| Low-pressure cuffs and short intubation to prevent it | Strong |
+| Idiopathic subglottic: CO2 laser resection with drug treatment first | Conditional |
+| Mitomycin C or injected steroid as an adjunct | Conditional |
+
+- Cuff pressure: aim for about 25 cmH2O. Above 30 is a major risk.
+- Simple resection and anastomosis is for **under two-thirds** of the tracheal length in this guideline. That is an outer limit. The risk at the join rises once 4 to 5 cm is removed.
+- Mitomycin C: in the trial cited, 5-year recurrence was about 70% with one or two applications. It delays, it does not cure.
+- Prefer silicone to metal stents.
+
+### Tumour: treatment before resection
+
+22 selected patients from one Chinese centre (10 squamous, 10 adenoid cystic) had drug or radiation treatment before tracheal or carinal resection. R0 73%, complete response 18%, anastomotic complications 18%, no deaths at 90 days, 5-year survival 69%. It is feasible, not a standard.
+
+### When the gap is too long to join: tracheal replacement
+
+- **Stented cryopreserved aortic allograft (TRITON-01, 50 patients, one French team):** 30-day deaths 4%, major complications 30%, 74% alive at last follow-up. Granuloma from the stent in 52%; stent removed in 30%.
+- **All reports pooled (147 patients, 2000 to 2026):** 30-day deaths 4.8%, 90-day 9.5%, restenosis 19%.
+- The patient's own vascularised tissue has the most experience in the neck. Aortic allograft is the reference for a full tube.
+- Bioengineered tracheas remain experimental. This is for specialist centres, after an MDT has ruled out resection and stenting.
+
+**Say in a viva:** "Resection with primary anastomosis is the standard for a fit patient with a resectable benign stenosis. Replacement is only for lesions too long to join, in a specialist programme."
+
+Source: Gelbard A, Anderson C, Berry LD, et al. Comparative treatment outcomes for patients with idiopathic subglottic stenosis. JAMA Otolaryngol Head Neck Surg 2020;146(1):20-29, doi:10.1001/jamaoto.2019.3022 (abstract). Marchioni A, Moretti A, Tonelli R, et al. Stent and resection anastomosis in patients with complex tracheal stenosis: the STARS retrospective multicenter trial. Interdiscip Cardiovasc Thorac Surg 2025, doi:10.1093/icvts/ivaf261 (full text, web extract). Mercier O, Ibrahim M, Evermann M, et al. Complications following airway resections: insights from a large contemporary multi-institutional cohort. J Thorac Cardiovasc Surg 2026;171(3):773-784 (abstract). Valiyev E, Tombul İ, Artıran B, et al. Surgical outcomes and risk factors for complications after tracheal resection in benign tracheal stenosis. Turk J Thorac Cardiovasc Surg 2026;34(4):446-451, doi:10.4274/tjtcs.2026.2026-4-1 (web extract). Hasanzade A, et al. Outcomes of redo and initial tracheal resection and anastomosis. JTCVS Open 2026, PMID 42948501 (search extract of the abstract). Cho JH, Huh G, Cho JK, et al. Guidelines for the management of adult subglottic and tracheal stenosis (Korean Bronchoesophagological Society). Clin Exp Otorhinolaryngol 2026;19(1):1-20, doi:10.21053/ceo.2025-00089 (first two-thirds of the full text, web extract). Chen J, Deng H, Li J, et al. Neoadjuvant therapy followed by tracheal/carinal resection and reconstruction. Transl Lung Cancer Res 2026;15(6):163, doi:10.21037/tlcr-2026-1-0242 (web extract). Martinod E, et al. Tracheobronchial replacement using cryopreserved aortic allografts: results in 50 patients (TRITON-01 registry). Eur J Cardiothorac Surg 2026;68(1):ezaf445, doi:10.1093/ejcts/ezaf445 (search extract of the abstract). Su Q, Liu D, Han Y. Feasibility and outcomes of long-segment tracheal replacement with biological and engineered scaffolds. Gen Thorac Cardiovasc Surg 2026, doi:10.1007/s11748-026-02416-2 (abstract, web extract).

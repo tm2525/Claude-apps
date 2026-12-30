@@ -15,9 +15,9 @@
  },
  {
   "q": "How is a flow-volume loop read, and which parts are effort-dependent?",
-  "a": "- Expiration above axis from TLC (left) to RV (right); inspiration below\n- First quarter of expiration effort-dependent (peak flow); rest effort-independent (small airways)\n- Whole inspiratory limb effort-dependent\n- Quality: sharp early peak, no cough, **three reproducible** loops; rounded low peak = poor effort",
+  "a": "- Expiration above axis, from TLC (left) to RV (right); inspiration below\n- First **25%** of expired volume **effort-dependent** (peak flow); rest effort-independent (small airways)\n- Whole inspiratory limb effort-dependent\n- Quality: sharp early peak, no cough; **at least three** loops, **two reproducible**; low rounded peak = poor effort",
   "sec": "Flow-volume loops",
-  "src": "Thoracic 2, from memory; partly checked vs Stoller 1992",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022 and Raposo, J Bras Pneumol 2013 (web extracts); peak, cough and poor-effort checks are standard teaching",
   "tag": "physiology"
  },
  {
@@ -36,23 +36,23 @@
  },
  {
   "q": "Describe obstructive, restrictive, single-bronchus and sawtooth flow-volume loops.",
-  "a": "- Obstructive: reduced peak, **scooped** descending limb; emphysema: abrupt fall then long low tail\n- Restrictive: tall, narrow; flows normal or high for volume\n- One main bronchus: **biphasic** expiratory limb (tumour, sleeve or transplant stricture)\n- Sawtooth: oscillation: sleep apnoea, neuromuscular or extrapyramidal disease",
+  "a": "- Obstructive: reduced peak, **scooped** descending limb; airway collapse (emphysema): abrupt fall then long low tail\n- Restrictive: lung fibrosis tall, narrow, steep; chest wall disease a **miniature** normal loop\n- One main bronchus: **biphasic** expiratory limb (e.g. bronchial stenosis after single lung transplant)\n- Sawtooth: oscillation: sleep apnoea, Parkinson's, neuromuscular disease, tracheobronchomalacia",
   "sec": "Flow-volume loops",
-  "src": "Thoracic 2, from memory, not checked",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022 (web extract)",
   "tag": "classification"
  },
  {
   "q": "How sensitive is the flow-volume loop for tracheal stenosis, and what numbers suggest central obstruction?",
-  "a": "- Insensitive: trachea usually narrowed to about **8 mm** or less before a plateau appears\n- Normal loop does not exclude stenosis: CT and bronchoscopy do\n- Empey index: FEV1 (mL) ÷ PEF (L/min)\n- PEF reduced out of proportion to FEV1\n(from memory)",
+  "a": "- Insensitive: loop abnormal only once the trachea is **<8 mm** (≥80% narrowed)\n- Normal loop does not exclude stenosis: CT and bronchoscopy do\n- Empey index: FEV1 (mL) ÷ PEF (L/min) **>10** suggests central obstruction (**≥8** in the 2005 lung function guidance)\n- So PEF is reduced out of proportion to FEV1",
   "sec": "Flow-volume loops",
-  "src": "Thoracic 2, from memory, not checked",
+  "src": "Sarkar, Monaldi Arch Chest Dis 2022; Raposo, J Bras Pneumol 2013 (citing Pellegrino 2005), web extracts; Hattab 2024 via the notes",
   "tag": "number"
  },
  {
   "q": "Where does the flow-volume loop help in thoracic surgical practice?",
-  "a": "- Stridor after intubation or tracheostomy: fixed pattern = stenosis; follows dilatation, stenting, resection\n- Goitre and anterior mediastinal mass: inspiratory or fixed plateau = compression (CT has replaced erect/supine loops)\n- Non-responding asthma/COPD with preserved gas transfer: look for tracheal tumour\n- After sleeve or transplant: biphasic limb = stricture",
+  "a": "- Stridor after intubation or tracheostomy: fixed pattern = stenosis; loop can follow treatment\n- Neck goitre: inspiratory plateau; anterior mediastinal mass: upright and supine loops show fixed or variable obstruction, but plan on CT and symptoms\n- Non-responding asthma/COPD: look for a central airway lesion\n- After single lung transplant: biphasic limb = bronchial stenosis",
   "sec": "Flow-volume loops",
-  "src": "Thoracic 2, from memory, not checked",
+  "src": "TSRA ch. 40 and mediastinoscopy chapter (via the notes and the book); Sarkar 2022 (web extract). Following dilatation by loop, and CT replacing supine loops: no source found (30 Dec 2026)",
   "tag": "decision"
  },
  {
@@ -190,16 +190,16 @@
  },
  {
   "q": "Which other pulmonary vein variants matter at lobectomy and what do you do?",
-  "a": "- RML vein to inferior vein or atrium: divided in lower lobectomy: trace on CT\n- Right posterior segment vein behind bronchus intermedius: bleeding at subcarinal dissection\n- Lingular vein to inferior vein: identify before dividing inferior vein\n- PAPVD of a remaining lobe: right heart failure after resection: count four veins\n- Short intrapericardial trunk: open pericardium",
+  "a": "- RML vein to inferior vein (**3%**): divide the inferior vein distally in lower lobectomy; RML vein straight to atrium (**25%**): easy to miss\n- Right posterior upper lobe vein behind bronchus intermedius (**8%**): bleeds at subcarinal dissection\n- Lingular vein to inferior vein: identify before dividing inferior vein\n- PAPVD of a remaining lobe: right heart failure after resection: account for every vein\n- Short intrapericardial trunk: open pericardium",
   "sec": "Pulmonary vein variants before lung resection",
-  "src": "Thoracic 2, from memory, not checked; anomalous drainage point: Kaku 2025 (Thoracic 9), checked 28 Dec 2026",
+  "src": "Polaczek 2020 (middle lobe and posterior veins); Kaku 2025 (anomalous drainage), via the notes (Thoracic 1, 9). Lingular vein and short trunk advice: no source found in the notes (30 Dec 2026)",
   "tag": "anatomy"
  },
  {
   "q": "What is the pre-resection CT checklist for pulmonary veins?",
   "a": "- Count veins entering LA each side\n- Left common trunk? How long before it divides?\n- Where does the middle lobe vein go?\n- Vessel behind the bronchus intermedius?\n- Any vein draining to SVC, brachiocephalic, azygos or IVC?",
   "sec": "Pulmonary vein variants before lung resection",
-  "src": "Thoracic 2, from memory",
+  "src": "Practical checklist. Each item matches a variant reported in Polaczek 2020, Seok and Lee 2016 (abstract) or Kaku 2025, via the notes; no published checklist found in the notes (30 Dec 2026)",
   "tag": "anatomy"
  },
  {
@@ -528,7 +528,7 @@
   "q": "Which Thoracoscore categories raise the score for ASA, performance status, dyspnoea and comorbidity?",
   "a": "Cut-offs as taught:\n- ASA: I-II or **III-V**\n- Performance status: ECOG 0-2 or **3-4**\n- Dyspnoea: MRC 0-2 or **3-5**\n- Comorbidities: 0, 1-2, **3 or more**\n- Age: under 55, 55-64, **65 or over**",
   "sec": "ST4 MDT course: fitness assessment, points new to these notes",
-  "src": "ST4 MDT course slide 9 (not checked against Falcoz 2007)",
+  "src": "ST4 MDT course slide 9. The nine variables match Djurić 2018 citing Falcoz 2007 (via the notes, scores sheet); the cut-offs come from the slide only, as Falcoz 2007 was read as an abstract",
   "tag": "classification"
  },
  {

@@ -108,7 +108,7 @@ The pathway (Figure 2) points:
 | CALGB 9633 | Adjuvant carboplatin-paclitaxel, stage IB (TNM7) | Survival benefit only in tumours 4 cm or more |
 | IMpower010 | Atezolizumab 1 year after cisplatin, IB to IIIA (TNM7) | Stage II (T 5 cm or more) to IIIA, PD-L1 1% or more: 5-year DFS HR 0.70 (0.55 to 0.91); OS trend HR 0.77 (0.56 to 1.06); PD-L1 50% or more: OS HR 0.47 (0.28 to 0.77) |
 | PEARLS/KEYNOTE-091 | Pembrolizumab 1 year, IB to IIIA | DFS HR 0.76 (0.63 to 0.91) |
-| CCTG BR.31 | Adjuvant durvalumab, IB to IIIA (T 4 cm or more) | No DFS gain over placebo, HR 0.93 (0.71 to 1.25; AATS 2026); differences in the patient population may explain the result. ANVIL (adjuvant nivolumab, ASCO 2026) was also negative, HR 0.97: see AATS 2026 in Thoracic 6 |
+| CCTG BR.31 | Adjuvant durvalumab, IB to IIIA (T 4 cm or more) | No DFS gain over placebo, HR 0.93 (0.71 to 1.25; AATS 2026); differences in the patient population may explain the result. ANVIL (adjuvant nivolumab, JAMA 2026, abstract) was also negative, HR 0.97 (0.81 to 1.17): see AATS 2026 in Thoracic 6 |
 | ADAURA | Osimertinib up to 3 years, IB (T 3 cm or more) to IIIA | OS HR 0.49 (0.34 to 0.70); DFS HR 0.27 (0.21 to 0.34); CNS DFS HR 0.24 (0.14 to 0.42) in II to IIIA; OS HR 0.47 (0.25 to 0.83) without prior chemotherapy |
 | ALINA | Alectinib 2 years against 4 cycles of platinum chemotherapy, IB (4 cm or more) to IIIA | DFS HR 0.24 (0.13 to 0.43); CNS DFS HR 0.22 (0.08 to 0.58); OS not reported |
 | CheckMate 816 | 3 cycles of neoadjuvant chemotherapy with or without nivolumab | pCR 24% against 2.2%; EFS HR 0.63 (97% CI 0.43 to 0.91); OS HR 0.72 (0.52 to 0.99), 5-year 65.4% against 55.0%; 5-year OS 95.3% after pCR (exploratory) |
@@ -319,3 +319,20 @@ Added 18 December 2026. Tests the Pancoast work-up and trimodality pathway, then
 - Chapter slips: "Intergroup 1060" in the text, 0160 in its reading list; multiple contralateral nodules called M1c and given chemoradiotherapy with durvalumab, though its own list puts contralateral nodules in M1a.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 2, "Advanced non-small cell lung cancer", by Miguel M. Leiva-Juarez MD and Frank D'Ovidio MD, PhD (adapted from the 1st edition chapter by Benjamin Wei and Betty Tong), pp. 32 to 43 (Tobin's uploaded copy, read in full; two arrows print as empty boxes).
+
+## NICE lung cancer appraisals: position at 30 December 2026
+
+| Drug | NICE position | Status |
+|---|---|---|
+| Osimertinib after chemoradiotherapy, unresectable EGFR-mutated (TA1156, 21 May 2026) | Recommended | Current; already in this tab |
+| Amivantamab with chemotherapy, EGFR exon 20 insertion (TA1158, 28 May 2026) | Cancer Drugs Fund | Current; review listed 18 December 2026 |
+| Cemiplimab with chemotherapy, advanced NSCLC (TA1165, 16 June 2026) | Recommended with limits | Current; replaces TA1108 |
+| Serplulimab with carboplatin and etoposide, extensive small-cell (TA1167, 18 June 2026) | Recommended | **New to these notes** |
+| Lurbinectedin with atezolizumab maintenance, extensive small-cell (TA1198, 13 October 2026) | **No recommendation**: the company withdrew | **New to these notes** |
+| Sotorasib after earlier treatment, KRAS G12C (ID6287, review of TA781) | Final draft, July 2026: **should not be used**. It was appealed; the hearing was listed for 11 December 2026 | Outcome not found. Patients already on it may continue |
+
+- No new NICE approval for lung cancer was found between July and December 2026.
+- **Nothing changed for the surgeon.** Neoadjuvant nivolumab, and perioperative pembrolizumab, durvalumab and nivolumab (TA1127), stand as described above.
+- NICE reviewed its NG122 page in November 2026. A search extract says it only added links to appraisals.
+
+Source: NICE, technology appraisal appeals page; NICE project page GID-TA11484 (sotorasib), final draft guidance July 2026; NICE TA1198 (terminated, 13 October 2026); NICE NG122 update information. All read as search extracts on 30 December 2026. Dates of TA1150 to TA1167 from a secondary list synced to NICE on 29 December 2026 (priyalifescience.com/nice-appraisals) and the Northern Ireland Department of Health list of endorsed appraisals 2026/2027. NICE's own product list could not be opened. https://www.nice.org.uk/guidance/terminated/ta1198 https://www.nice.org.uk/guidance/indevelopment/gid-ta11484

@@ -52,14 +52,14 @@
   "q": "How do you analyse and repair the posterior and anterior mitral leaflets?",
   "a": "- Use **P1 as the reference** and compare each segment with nerve hooks; then annulus, leaflets, chords, papillary muscles\n- Posterior: resect when excess tissue and height; otherwise **respect** with PTFE neochordae\n- Reduce posterior height to about **15 mm or less** to avoid SAM\n- Anterior: neochordae or chordal transfer; never resect more than a small triangle",
   "sec": "Mitral valve",
-  "src": "Cardiac 1; P1 reference, Loulmet 2013; 15 mm height, SAM predictor papers; rest teaching, not checked",
+  "src": "Loulmet 2013 (P1), TSRA Scenarios ch. 43 (resection, neochordae, height under 15 mm) and SAM predictor papers, via the notes; limit of a small anterior triangle: no source found, teaching point",
   "tag": "technique"
  },
  {
   "q": "How do you size the mitral ring, test the repair and avoid injury with annular sutures?",
-  "a": "- Size ring to anterior leaflet surface and intertrigonal distance; **true-size for degenerative**, undersize only for ischaemic dilatation\n- Saline test: symmetrical closure line in the **posterior third** of the orifice\n- TOE: no more than mild MR, coaptation **5-8 mm**, mean gradient **under 5 mmHg**\n- Shallow bites at anterolateral commissure and P1 (**circumflex**) and posteromedial commissure (**conduction tissue**)",
+  "a": "- Size ring to anterior leaflet surface and intertrigonal distance; **true-size for degenerative**, undersize only for ischaemic dilatation\n- Saline test: symmetrical closure line, posterior leaflet **a third or less** of the orifice\n- TOE: no more than mild MR (aim for trivial), A2-P2 coaptation **at least 8 mm**, mean gradient **under 5 mmHg**, no SAM\n- Shallow bites at anterolateral commissure and P1 (**circumflex**) and posteromedial commissure (**conduction tissue**)",
   "sec": "Mitral valve",
-  "src": "Cardiac 1; ring sizing checked 25 Nov 2026 (Kon and Riley 2022; TSRA ch. 59); rest teaching, not checked",
+  "src": "Dreyfus and Jouan 2026 (closure line; coaptation at least 8 mm), Zamper 2022 (gradient), Nicoara 2020 (mild MR), Kon and Riley 2022 and TSRA ch. 59 (ring), Dumps 2023 (circumflex), TSRA ch. 45 (conduction), via the notes",
   "tag": "technique"
  },
  {
@@ -274,9 +274,9 @@
  },
  {
   "q": "What are the practice points on conduit choice and antiplatelet therapy after CABG?",
-  "a": "- **ITA to LAD always**\n- Radial to a tightly stenosed non-LAD target (**over 70%, ideally 90%**) is the best-supported second arterial graft\n- BITA **skeletonised**; avoid in obese, diabetic or COPD patients at sternal risk\n- **DAPT** after CABG for ACS; consider for vein graft patency after off-pump",
+  "a": "- **ITA to LAD always**\n- Radial to a tightly stenosed non-LAD target (**over 70%, ideally over 90%**) is the best-supported second arterial graft\n- BITA **skeletonised**; sternal wound risk is higher in obese and diabetic patients\n- **DAPT after ACS**: guidance is **12 months** (ESC 2023, I C), but TACSI 2025 found no fewer events and more major bleeding (**4.9% v 2.0%**)\n- DAPT in chronic coronary disease: may be considered for graft patency if bleeding risk is low (**IIb**)",
   "sec": "Coronary surgery",
-  "src": "Cardiac 5; radial threshold ESC/EACTS 2018; rest practice points, not checked",
+  "src": "ESC/EACTS 2018 (radial, bilateral mammary), ESC 2023 ACS, EACTS 2024 and TACSI 2025 (DAPT), via the notes",
   "tag": "technique"
  },
  {
@@ -295,9 +295,9 @@
  },
  {
   "q": "How does malperfusion change management of type A dissection, and what is non-A non-B dissection?",
-  "a": "- **Mesenteric malperfusion** has the worst outcome; may justify reperfusion **before central repair** in selected patients\n- Non-A non-B: arch involved without ascending aorta; recognised in TEM; **higher complication rate than type B**",
+  "a": "- **Mesenteric malperfusion** has the worst outcome; may justify reperfusion **before central repair** in selected patients\n- Non-A non-B: arch involved without ascending aorta; recognised in TEM\n- Conservative care of non-A non-B carries **high mortality** (malperfusion, rupture): surgery or endovascular repair favoured **within 14 days**",
   "sec": "Aortic surgery",
-  "src": "Cardiac 6; mesenteric: AATS 2021, ACC/AHA 2022, EACTS/STS 2024, checked; complication rate not checked",
+  "src": "AATS 2021, ACC/AHA 2022, EACTS/STS 2024 (mesenteric); ESC 2024 and EACTS/STS 2024 (non-A non-B), via the notes; direct comparison of complications with type B: no source found, so replaced",
   "tag": "complication"
  },
  {
@@ -311,7 +311,7 @@
   "q": "What does the surgeon need from TOE before and after bypass in every case?",
   "a": "Before bypass:\n- LV/RV function; **AR** (cardioplegia and venting); aortic atheroma; PFO; appendage thrombus; position of coronary sinus cannula, venous cannula/wire, IABP tip\nAfter bypass:\n- De-airing; new RWMA; filling and function; cannulation site and descending aorta for dissection",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Archive; TOE checklists from memory (partly checked 25 Nov 2026)",
+  "src": "Nicoara 2020, Reeves 2013 and Hahn 2013 (ASE/SCA), White 2021 and Douflé 2015, via the notes (Cardiac 9, \"Reading a TOE study in theatre\", part 3)",
   "tag": "technique"
  },
  {
@@ -325,7 +325,7 @@
   "q": "What does the surgeon need from TOE in type A dissection, myectomy and endocarditis?",
   "a": "- Type A: entry tear, true/false lumen, AR mechanism, effusion, coronary ostia; after: wire and cannula in **true lumen**, valve competence after resuspension, residual false lumen flow\n- Myectomy: septal thickness, contact point, mitral/subvalvar anatomy; after: residual gradient, SAM, **iatrogenic VSD**, AR\n- IE: vegetation, perforation, abscess, fistula, fibrous body; after: residual shunt or leak",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Archive; TOE checklists from memory",
+  "src": "Nicoara 2020 (ASE/SCA/STS) for type A and myectomy, read 30 Dec 2026; ESC 2023 via the notes for endocarditis before bypass; residual shunt or leak after endocarditis surgery: no source found, teaching point",
   "tag": "technique"
  },
  {
@@ -374,7 +374,7 @@
   "q": "What are the CT pitfalls in measuring the aorta and identifying appendage thrombus?",
   "a": "- Measure **perpendicular to the centreline**; axial diameters **overestimate** a tortuous aorta\n- Compare like with like over time\n- **Delayed phase** separates appendage thrombus from slow flow\n- MAC/TMVR: calcium extent and predicted neo-LVOT (AV groove disruption, LVOT obstruction)",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 9; ESC 2024 and ACC/AHA 2022 for measurement, checked 28 Dec 2026; appendage and MAC points from memory",
+  "src": "ESC 2024 and ACC/AHA 2022 (measurement) and Ascione 2022 (AV groove) via the notes; ESCR 2019 (second acquisition for appendage); Harloff 2021, quoting Yoon 2019 (neo-LVOT)",
   "tag": "technique"
  }
 ]

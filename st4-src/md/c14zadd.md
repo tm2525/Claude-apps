@@ -1092,7 +1092,7 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 | Death | 1.4% v 1.6%; RR 0.87 (0.42 to 1.76) | no significant difference |
 | Acute kidney injury | 8.5% v 8.9%; RR 0.95 (0.71 to 1.26) | not read |
 
-In women, intensive care stay was also about 21 hours longer with ANH (95% CI 2 to 40).
+In women, intensive care stay was also about 21 hours longer with ANH (95% CI 2 to 40), and hospital stay about 2 days longer (0.1 to 3.7).
 
 **Caveats:** centres used their own transfusion protocols. The analysis in women was post hoc and too small to rule out a modest benefit. Its secondary outcomes are exploratory.
 
@@ -1100,7 +1100,7 @@ In women, intensive care stay was also about 21 hours longer with ANH (95% CI 2 
 
 Sources: Monaco F, Lei C, Bonizzoni MA, et al. A randomized trial of acute normovolemic hemodilution in cardiac surgery. N Engl J Med 2025;393:450-460, doi:10.1056/NEJMoa2504948. Web extraction of a full-text repository copy. https://www.nejm.org/doi/full/10.1056/NEJMoa2504948
 
-McNeil JS, et al. Safety and efficacy of acute normovolemic hemodilution in female patients: a secondary analysis of the ANH trial. JAMA Surg, online 14 October 2026. News report only (Physician's Weekly); the paper was not opened. https://jamanetwork.com/journals/jamasurgery/fullarticle/2855272
+Pruna A, Scandroglio AM, Lei C, et al. Safety and efficacy of acute normovolemic hemodilution in female patients: a secondary analysis of the ANH trial. JAMA Surg, online 14 October 2026, doi:10.1001/jamasurg.2026.4786. News reports only (Physician's Weekly and Medical Dialogues); the paper was not opened. Authors as listed by Medical Dialogues; these notes had earlier named McNeil JS first, so check before citing. https://jamanetwork.com/journals/jamasurgery/fullarticle/2855272
 
 ## FRCS Atlas teaching notes: adult bypass and myocardial protection
 

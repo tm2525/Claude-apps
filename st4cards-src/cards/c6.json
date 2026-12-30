@@ -3788,9 +3788,9 @@
  },
  {
   "q": "What viva pitfalls does the FRCS Atlas add for arch and type A surgery?",
-  "a": "- **Retrograde arterial inflow** (femoral) ≠ **retrograde cerebral perfusion** (SVC)\n- Dissected axillary/innominate may not deliver ACP reliably\n- Discharge handover: zones replaced, branch reconstruction, LSCA status, distal extent, residual disease, second stage\n- Atlas also quotes a 2026 FET series: paper not found, so do not quote its figures",
+  "a": "- **Retrograde arterial inflow** (femoral) ≠ **retrograde cerebral perfusion** (SVC)\n- Dissected axillary/innominate may not deliver ACP reliably\n- Discharge handover: zones replaced, branch reconstruction, LSCA status, distal extent, residual disease, second stage\n- FET for acute type A (Ma 2026, observational, one surgical team): operative mortality **8.4%** (71/850); **16.9%** with malperfusion v **6.7%** without. Selected patients: not proof that FET improves survival",
   "sec": "Arch replacement, cerebral protection and acute type A dissection: additions from the FRCS Atlas HTML builds",
-  "src": "Cardiac 6; FRCS Atlas teaching points, not checked",
+  "src": "FET series: Ma, Eur Heart J 2026;47:2452-2465 (found 30 Dec 2026, via the notes); diseased or dissected axillary artery: TSRA ch. 75; the other points are FRCS Atlas teaching",
   "tag": "viva"
  },
  {
@@ -3916,7 +3916,7 @@
   "q": "What does the ESVS 2026 graft infection guideline (as quoted by the Atlas) recommend?",
   "a": "- Tertiary MDT; add GI/thoracic surgeons or urologists for fistulae\n- **Multiphase CTA** first; FDG PET/CT or WBC scan if equivocal\n- Sonication of explant\n- Fit: **complete explantation + in situ reconstruction** first line\n- Bovine pericardial tubes for thoracic/arch/TAAA; **NAIS** (femoral vein) best for abdominal\n- Antimicrobials: guidelines **≥6 weeks**",
   "sec": "Aortic infection and infected grafts: additions from the FRCS Atlas HTML builds",
-  "src": "Cardiac 6; ESVS 2026 (Lejay) as quoted by the Atlas; guideline confirmed 28 Dec 2026, these points not checked against its text",
+  "src": "Guideline exists with 81 recommendations (ESVS page; Lejay, EJVES 2026;72:227); its text could not be opened 30 Dec 2026, so the points rest on the FRCS Atlas. At least 6 weeks of antimicrobials: EACTS/STS 2024 (I C) and ACC/AHA 2022, via the notes",
   "tag": "guideline"
  },
  {

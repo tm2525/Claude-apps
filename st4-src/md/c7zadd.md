@@ -180,14 +180,14 @@ Added 20 November 2026 from Wyler von Ballmoos MC, Hui DS, Mehaffey JH, Malaisri
 |---|---|---|---|
 | Death, stroke, systemic embolism or major bleeding | 6.9% | 5.1% | 3.3% |
 | Major bleeding | 4.5% | 2.7% | 1.7% |
-| Device-related thrombus | 3.4% | 0.9% | 2.7% |
+| Device-related thrombus (at 45 days) | 3.4% | 0.9% | 2.7% |
 
-- Both single-drug plans were non-inferior to DAPT (P < 0.001). Risk ratios were 0.75 for the DOAC and 0.49 for aspirin. Stroke rates were similar. The report I read gave no confidence intervals.
-- Caveat: open label, one device, and only after a successful uncomplicated implant. The gain is mainly less bleeding; the bleeding analysis was exploratory. The trial was not built to compare stroke alone (my reading).
+- Both single-drug plans were non-inferior to DAPT (P < 0.001). Risk ratios were 0.75 (0.48 to 1.18) for the DOAC and 0.49 (0.29 to 0.82) for aspirin. Stroke rates were similar.
+- Caveat: open label, one device, and only after a successful uncomplicated implant. The gain is mainly less bleeding; the bleeding and device thrombus analyses were exploratory. The trial was not built to compare stroke alone (my reading).
 - Do not carry this over to surgical closure. In LAAOS III patients were expected to stay on anticoagulation, and closure was an adjunct to it.
 - Viva: "After a device, single therapy is enough for most patients. After surgical closure in AF, I continue anticoagulation by stroke risk."
 
-Source: Reddy VY, Kar S, et al. SIMPLAAFY. JAMA 2026, doi:10.1001/jama.2026.21361 (TCT 2026, 2 November 2026; NCT06521463). Read as the ACC meeting summary through an extraction tool; paper not read. https://www.acc.org/Latest-in-Cardiology/Articles/2026/11/01/00/11/mon-149pm-simplaafy-tct-2026
+Source: Reddy VY, Saliba WI, Waggoner T, et al. Antithrombotic therapy after left atrial appendage occlusion: the SIMPLAAFY randomized clinical trial. JAMA, online 2 November 2026, doi:10.1001/jama.2026.21361 (NCT06521463). Abstract read on 30 December 2026; full text not read. https://jamanetwork.com/journals/jama/fullarticle/2856271 Also the ACC meeting summary: https://www.acc.org/Latest-in-Cardiology/Articles/2026/11/01/00/11/mon-149pm-simplaafy-tct-2026
 
 ### Patients considered for transcatheter valve therapy
 - TAVR landmark trials: one-third to one-half had AF; low-risk trials 15% to 18%, mostly untreated.

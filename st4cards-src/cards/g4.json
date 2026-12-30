@@ -71,9 +71,9 @@
  },
  {
   "q": "Which AATS documents on Ebstein anomaly were flagged in the December 2026 guideline check?",
-  "a": "- AATS Ebstein consensus documents: **2024** (neonates and infants) and **2025** (children and adults), J Thorac Cardiovasc Surg\n- To read for cone repair timing and neonatal strategy\n- Only the AATS event page was read; no recommendations read",
+  "a": "- **2024**, neonates and infants (Konstantinov, JTCVS 2024): circular shunt and unstable: interrupt it urgently; refractory shock: **Starnes**, biventricular repair may follow; stable without high-risk features: watch for ductal closure; poor pulmonary flow: ductal stent or shunt\n- **2025**, children and adults (JTCVS): exists, recommendations still to read\n- For adults use ACC/AHA 2025: at least moderate TR with heart failure, falling exercise capacity or progressive RV dysfunction: surgery",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "Guideline check 15 Dec 2026; AATS event page only, not checked",
+  "src": "AATS 2024: Konstantinov, JTCVS 2024;168:311-324 (abstract, via the notes); AATS 2025: doi 10.1016/j.jtcvs.2025.03.014, existence confirmed only, recommendations not read",
   "tag": "guideline"
  }
 ]

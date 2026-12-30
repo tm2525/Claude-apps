@@ -64,7 +64,7 @@
  },
  {
   "q": "What result do you accept after mitral repair, and where are the dangerous annular suture sites?",
-  "a": "- Saline test: symmetrical closure line in posterior third\n- TOE: **≤mild MR**, coaptation **5–8 mm**, mean gradient **<5 mmHg**\n- Shallow at **anterolateral commissure and P1** (circumflex)\n- Shallow at **posteromedial commissure** (conduction tissue)",
+  "a": "- Saline test: symmetrical closure line in posterior third\n- TOE: **≤mild MR**, coaptation **8 mm or more at A2–P2** (course: 5–8 mm), mean gradient **<5 mmHg**\n- Shallow at **anterolateral commissure and P1** (circumflex)\n- Shallow at **posteromedial commissure** (conduction tissue)",
   "sec": "Mitral valve",
   "src": "Wet-lab technique points",
   "tag": "technique"
@@ -239,7 +239,7 @@
  },
  {
   "q": "Give the echo thresholds for severe mitral stenosis.",
-  "a": "- MVA **≤1.5 cm²** severe; **≤1.0** very severe (planimetry preferred)\n- PHT **≥150 ms** (≥220 very severe)\n- Mean gradient **>10 mmHg** at 60–80 bpm\n- SPAP **>50 mmHg**\n- Exercise mean gradient **>15 mmHg**",
+  "a": "- MVA **≤1.5 cm²** severe; **≤1.0** very severe (planimetry preferred)\n- PHT **≥150 ms** (≥220 very severe)\n- Mean gradient at 60–80 bpm: usually **5–10** in severe, **>10 mmHg** in very severe\n- SPAP **>50 mmHg**\n- Exercise mean gradient **>15 mmHg**",
   "sec": "Thresholds: Mitral stenosis",
   "src": "ESC/EACTS 2025 valve guideline",
   "tag": "number"
@@ -535,7 +535,7 @@
   "q": "What tips help exposure of the mitral valve?",
   "a": "- Develop Sondergaard's groove well\n- Table tilted left, head up; back and shoulders raised\n- Snare/retract cavae; keep aortic root empty\n- Extend incision **behind the IVC** / medially under aorta, not toward annulus inferiorly",
   "sec": "Mitral valve trials and the surgical approach",
-  "src": "Kon & Riley CTSNet 2022 (partly); from memory",
+  "src": "Kon and Riley, CTSNet 2022 (table left, back and shoulders raised, incision medially under the aorta and away from the annulus) and TSRA Scenarios ch. 43 (groove), via the notes; head up, snaring cavae, empty root and extending behind the IVC: no source found, teaching points",
   "tag": "technique"
  },
  {
@@ -778,9 +778,9 @@
  },
  {
   "q": "What did SURViV show?",
-  "a": "- 150 failed mitral bioprostheses, 7 Brazilian centres; mean age **58**, 72% women\n- Redo surgical MVR vs transcatheter **valve-in-valve**\n- Death or disabling stroke at 1 yr **20.8% vs 5.3%** (HR 0.23)\n- Driven by early surgical deaths; cardiac readmission 16.0% vs 2.8%\n- Small, one country, 1-yr only; redo surgery if ViV unsuitable (endocarditis, concomitant lesion)",
+  "a": "- 150 failed mitral bioprostheses, 7 Brazilian centres; mean age **58**, 72% women\n- Redo surgical MVR vs transcatheter **valve-in-valve**\n- Death or disabling stroke at 1 yr **20.8% vs 5.3%** (HR 0.23)\n- Driven by early surgical deaths\n- But cardiac readmission was **higher after valve-in-valve: 16.0% vs 2.8%**, and its gradient was higher (6.7 v 5.4 mmHg)\n- Small, one country, 1-yr only; redo surgery if ViV unsuitable (endocarditis, concomitant lesion)",
   "sec": "SURViV: redo mitral replacement against transcatheter mitral valve-in-valve (ACC.26)",
-  "src": "ACC.26 summary (ACC.org); paper not opened",
+  "src": "ACC.26, PCRonline and MIMS meeting reports; no journal paper found (corrected 30 Dec 2026)",
   "tag": "trial"
  },
  {

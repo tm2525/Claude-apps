@@ -120,9 +120,9 @@
  },
  {
   "q": "What did AVATAR and RECOVERY show for early surgery in asymptomatic severe AS?",
-  "a": "- **AVATAR** (2022, n 157): early SAVR vs conservative; lower composite at 2.5 y\n- **RECOVERY** (2020, n 145, very severe AS): lower all-cause mortality (6.2 y); primary operative or CV death at 10 y **2.7% vs 23.6%** (HR 0.10); CV death 1.4% vs 18.8%",
+  "a": "- **AVATAR** (2022, n 157): early SAVR vs conservative; lower composite at 2.5 y\n- **RECOVERY** (2020, n 145, very severe AS): lower all-cause mortality (6.2 y); primary operative or CV death over a median of 12 y **2.7% vs 23.6%** (HR 0.10); CV death at 10 y 1.4% vs 18.8%",
   "sec": "Aortic stenosis: when to intervene, and mechanical valve anticoagulation",
-  "src": "ESC/EACTS 2025; RECOVERY 10-y from AHA 2025 meeting report only",
+  "src": "ESC/EACTS 2025; NEJM 2026;394:1167, read as journal summaries",
   "tag": "trial"
  },
  {
@@ -199,7 +199,7 @@
   "q": "What did POET show in endocarditis?",
   "a": "- Oral step-down vs continued IV, **stable left-sided IE**; n 400\n- Oral **non-inferior**; 6-month composite (death, unplanned surgery, embolism, relapse) less common with oral\n- Oral step-down in stable patients",
   "sec": "Endocarditis, aorta and AF",
-  "src": "AHA 2026 in Cardiac 8; percentages not checked",
+  "src": "POET, NEJM 2019, as summarised in the AHA 2026 endocarditis statement; via the notes (Cardiac 8)",
   "tag": "trial"
  },
  {
@@ -267,9 +267,9 @@
  },
  {
   "q": "What did REMATCH, MOMENTUM 3 and ENDURANCE show for LVADs?",
-  "a": "- **REMATCH**: HeartMate I vs medical; basis for destination therapy\n- **MOMENTUM 3**: HM3 vs HMII; pump thrombosis 14.6% lower, reoperation 15.4% lower; stroke **3.3× lower** after 180 days; 5-y survival ~**58%**\n- **ENDURANCE**: HVAD ischaemic stroke 17.6% vs 8.1%, haemorrhagic 14.9% vs 4.0%; HVAD withdrawn 2021 (memory)",
+  "a": "- **REMATCH**: HeartMate XVE vs medical: 1-year survival **52% vs 25%**; basis for destination therapy\n- **MOMENTUM 3**: HM3 vs HMII; pump thrombosis 14.6% lower (absolute), reoperation 15.4% lower; stroke **3.3× lower** after 180 days; survival **79%** at 2 y, **58%** at 5 y\n- **ENDURANCE**: HVAD vs HMII at 2 y: ischaemic stroke 17.6% vs 8.1%, haemorrhagic 14.9% vs 4.0%; HVAD sales stopped **June 2021**",
   "sec": "Heart failure, shock and mechanical support",
-  "src": "Cardiac 15; HVAD withdrawal from memory",
+  "src": "TSRA ch. 72 and ESC 2026 heart failure guideline (REMATCH, MOMENTUM 3); ISHLT 2023 MCS guideline (stroke figures); HVAD: Medtronic release 3 June 2021; via the notes",
   "tag": "trial"
  },
  {

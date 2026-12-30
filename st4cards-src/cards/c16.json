@@ -911,9 +911,9 @@
  },
  {
   "q": "How do you recognise and treat transient inflammatory constriction?",
-  "a": "- CMR: pericardial **oedema on T2 and late gadolinium enhancement**, with raised CRP\n- NSAID or aspirin with colchicine; low-dose steroid or anti-IL-1 agent\n- Trial of **3 to 6 months** (ESC 2025) before pericardiectomy",
+  "a": "- CMR: pericardial **oedema on T2 and late gadolinium enhancement**, with raised CRP\n- Anti-inflammatory treatment if stable (**I C**): NSAID or aspirin with colchicine\n- If these fail or are contraindicated, as for pericarditis: low to medium dose steroid (IIa); anti-IL-1 agent for recurrence with raised CRP (I A)\n- Trial of **3 to 6 months** (ESC 2025) before pericardiectomy",
   "sec": "Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds",
-  "src": "Cardiac 16; ESC 2025, checked 25 Nov 2026; TSRA Review ch. 86; steroid and anti-IL-1 from FRCS Atlas draft, not checked",
+  "src": "ESC 2025 myocarditis and pericarditis guideline (Table 18, Recommendation Table 24 and pericarditis drug table); TSRA Review ch. 86; via the notes (Cardiac 16)",
   "tag": "decision"
  },
  {

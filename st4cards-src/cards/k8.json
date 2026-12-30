@@ -288,9 +288,9 @@
  },
  {
   "q": "How often do thymoma and myasthenia coexist, and what are the other paraneoplastic syndromes?",
-  "a": "- Thymoma in myasthenia about **10 to 15%**; hyperplasia about 65% (from memory, unconfirmed)\n- Myasthenia in thymoma about **30%** (TSRA); an autoimmune disorder in a third (ESMO)\n- Pure red cell aplasia 5 to 15% (TSRA) or 5% (ESMO); hypogammaglobulinaemia under 5% (TSRA) or 5% (ESMO)\n- **Anti-AChR** is the commonest antibody; **anti-MuSK** is found mainly in AChR-negative disease",
+  "a": "- Thymoma in myasthenia **10 to 15%**; thymic hyperplasia in **50 to 60%** of early-onset cases\n- Myasthenia in thymoma about **30%** (TSRA); an autoimmune disorder in a third (ESMO)\n- Pure red cell aplasia 5 to 15% (TSRA) or 5% (ESMO); hypogammaglobulinaemia under 5% (TSRA) or 5% (ESMO)\n- **Anti-AChR** in about **80 to 85%** of generalised disease; **anti-MuSK** in up to half of the AChR-negative",
   "sec": "Myasthenia gravis and thymectomy",
-  "src": "Thoracic 5; TSRA ch. 43 and Clinical Scenarios ch. 30; ESMO 2015; Wendell 2011, checked in part 28 Dec 2026; hyperplasia from memory, antibody percentages no source found",
+  "src": "TSRA ch. 43; ESMO 2015; Abel and Eisenkraft 2002 (via the notes); Meriggioli and Sanders 2012",
   "tag": "number"
  },
  {
@@ -304,7 +304,7 @@
   "q": "What are the risk factors for myasthenic crisis after thymectomy, and when do you plan intubation?",
   "a": "- Bulbar symptoms; VC under about **2 to 2.9 L**; previous crisis; pyridostigmine over about **750 mg/day**; high titre\n- Plan intubation: vital capacity **under 1 L** or **under 20 to 25 mL/kg**, or inspiratory force **weaker than -20 cmH2O**. Do not wait for 15 mL/kg: that is a weaning level\n- Avoid: aminoglycosides, fluoroquinolones, macrolides, magnesium, beta-blockers\n- Elective only; never to treat a crisis; **IVIG or plasma exchange first** for bulbar or respiratory weakness",
   "sec": "Myasthenia gravis and thymectomy",
-  "src": "Thoracic 5; Wendell and Levine 2011, corrected 28 Dec 2026; Leventhal 1980; bulbar symptoms, previous crisis and titre from memory",
+  "src": "Liu 2020 meta-analysis (bulbar symptoms, previous crisis, lung function, titre); Leventhal 1980 and Wendell and Levine 2011 via the notes; aminoglycosides, magnesium, beta-blockers: StatPearls; fluoroquinolones and macrolides: no source read (looked 30 Dec 2026)",
   "tag": "complication"
  },
  {
@@ -360,7 +360,7 @@
   "q": "What guideline updates were flagged on 15 December 2026 for the oesophagus and mediastinum card?",
   "a": "- TNM 9th edition for thymic tumours (effective **1 Jan 2026**): T1a ≤5 cm, T1b >5 cm; lung and phrenic now T2; stage II includes lung/phrenic invasion\n- STS 2024 thymoma consensus: title only, not read\n- ESMO 2026 gastric/oesophageal: durvalumab + perioperative FLOT [I, A]; FLOT alone if unavailable (secondary summary only)",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "Guideline check 15 Dec 2026; Ruffini JTO 2023; ESMO 2026 via secondary summary, not checked",
+  "src": "IASLC proposal, Ruffini 2023 (full text, via the notes) for TNM 9; STS 2024: title only; ESMO 2026: secondary summary, the paper itself was not opened",
   "tag": "guideline"
  }
 ]

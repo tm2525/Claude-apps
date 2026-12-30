@@ -134,37 +134,37 @@
  },
  {
   "q": "What are the thresholds for bicuspid aortopathy surgery listed in the adult congenital table?",
-  "a": "- Valve thresholds as for any aortic valve\n- Root phenotype **50 mm**; ascending **55 mm**, or **50 mm** with risk factors\n- Repair in selected valves; Ross in young adults at expert centres",
+  "a": "- Valve thresholds as for any aortic valve\n- Root phenotype **50 mm**; ascending **55 mm**, over **52 mm** if low surgical risk, or **50 mm** with risk factors\n- At aortic valve surgery: **45 mm**\n- Repair in selected valves; Ross in young adults at expert centres",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "ESC 2024 aortic guideline and EACTS/STS 2024 (Table 12); EACTS 2026 Ross and valve repair consensus; via the notes (Cardiac 4 and 6)",
   "tag": "number"
  },
  {
   "q": "How are coarctation and recoarctation managed in adults?",
-  "a": "- Trigger: gradient over **20 mmHg** with hypertension; **50% narrowing**\n- **Covered stent** in adults; surgery for complex arch or aneurysm\n- Lifelong imaging for aneurysm at the repair site",
+  "a": "- Hypertension with invasive peak-to-peak gradient **20 mmHg or more**: treat (**I**); same gradient, normotensive: **IIa**\n- Hypertension with **over 50% narrowing** relative to the aorta at the diaphragm, even if the gradient is under 20: **IIa**\n- **Covered stent** first choice in adults if anatomy suits; surgery (interposition graft) if not\n- Lifelong CT or MRI every **3 to 5 years**: recoarctation, aneurysm at the repair site",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "ESC 2024 aortic guideline (Table 69, Figure 44), in line with ESC 2020 ACHD; via the notes (Cardiac 6)",
   "tag": "decision"
  },
  {
   "q": "How are adult secundum and sinus venosus ASDs managed?",
-  "a": "- Secundum: RV volume overload with acceptable PVR; **device if rims allow**; surgery for sinus venosus and primum defects\n- Sinus venosus with anomalous vein: **patch baffle or Warden**; protect the sinus node and avoid SVC obstruction",
+  "a": "- Secundum: RV volume overload with acceptable PVR; **device if rims allow**; surgery for sinus venosus and primum defects\n- PVR to close: ESC 2020 **under 3 WU** (I), **3 to 5 WU** with Qp:Qs over 1.5 (IIa); ACC/AHA 2025 **2 WU or less** (1), over 2 to under 5 (2a)\n- Sinus venosus with anomalous vein: **patch baffle or Warden**; protect the sinus node and avoid SVC obstruction. Catheter closure of selected superior defects is 2b (ACC/AHA 2025)",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "ESC 2020 ACHD and ACC/AHA ACHD 2025 (ASD section); sinus node artery and late SVC obstruction: Congenital 5, SVC-type anomalous vein repair; via the notes",
   "tag": "decision"
  },
  {
   "q": "What are the triggers and operations for subaortic stenosis and anomalous aortic origin of a coronary in adults?",
-  "a": "- **Subaortic stenosis**: symptoms with **mean gradient ≥40 mmHg**, or severe AR (ESC 2020, I C); ACC/AHA 2025 goes by symptoms; membrane resection with myectomy; recurrence common\n- **AAOCA**: interarterial or intramural course with ischaemia, syncope or aborted sudden death; **unroofing or reimplantation**",
+  "a": "- **Subaortic stenosis**: symptoms with **mean gradient ≥40 mmHg**, or severe AR (ESC 2020, I C); ACC/AHA 2025 goes by symptoms; membrane resection with myectomy; recurrence **10%** (TSRA) to **25%** (ACC/AHA)\n- **AAOCA**: symptoms or ischaemia from the anomalous artery: surgery (**class 1**); asymptomatic anomalous **left** with high-risk anatomy (slit orifice, acute angle, intramural): **2a**\n- **Unroofing or reimplantation**",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "ESC 2020 ACHD; ACC/AHA ACHD 2025; TSRA ch. 103; via the notes (Congenital 3 and 6)",
   "tag": "decision"
  },
  {
   "q": "How are a systemic right ventricle and a failing Fontan managed in adults?",
-  "a": "- **Systemic RV**: progressive systemic TR before RV failure; early tricuspid replacement; advanced heart failure pathway\n- **Failing Fontan** (arrhythmia, PLE, liver disease, ventricular failure): conversion with arrhythmia surgery in selected cases; transplant assessment",
+  "a": "- **Systemic RV, congenitally corrected**: symptomatic severe TR with EF **over 40%**: tricuspid replacement (**I**); IIb once EF is 40% or less, so operate before the RV fails\n- **After atrial switch**: severe systemic AV valve regurgitation with EF over 40%: repair or replace (IIa); heart failure: refer for mechanical support and transplant assessment\n- **Failing Fontan**: catheterise, fix obstruction, cardiovert new atrial arrhythmia, refer to a transplant team experienced in Fontan\n- **Fontan conversion**: only an atriopulmonary Fontan with refractory atrial arrhythmia, preserved ventricle and acceptable risk (**2b**)",
   "sec": "What the adult cardiac surgeon meets",
-  "src": "Archive adult problems table (from memory, not checked)",
+  "src": "ESC 2020 ACHD and ACC/AHA ACHD 2025; via the notes (Congenital 3)",
   "tag": "decision"
  },
  {

@@ -605,7 +605,7 @@
   "q": "List the duct-dependent pulmonary and systemic lesions.",
   "a": "- **Pulmonary**: PA/IVS, PA/VSD, PA with single ventricle, critical PS, severe Ebstein, TOF with critical RVOTO\n- **Systemic**: interrupted arch, HLHS, critical AS, critical coarctation\n- **Admixture**: TGA with intact septum",
   "sec": "Duct-dependent circulations: lesion table (supplied image)",
-  "src": "Teaching figure (FRCS Atlas p. 1070), source not checked",
+  "src": "Aggarwal 2011, Table 1 (read in full, via the notes, Congenital 5)",
   "tag": "classification"
  },
  {
@@ -638,9 +638,9 @@
  },
  {
   "q": "What haemodynamic criteria are required before a Fontan?",
-  "a": "- Mean PA pressure **≤15 mmHg**\n- PVR under ~2–3 WU·m² (recalled); TSRA ch. 107 and Choussat: **PVR under 4 WU·m²**\n- TPG ~6–8 or less (as recalled, not checked)\n- Good ventricular function, competent AV valve, unobstructed PAs",
+  "a": "- Mean PA pressure **under 15 mmHg**\n- PVR **under 4 WU·m²** (TSRA ch. 107); **3 or less** gives acceptable outcomes (Hauck 2017)\n- Transpulmonary gradient **under 6 mmHg** (up to 8 at altitude) (Hauck 2017)\n- Good ventricular function, competent AV valve, adequate unobstructed PAs",
   "sec": "Shunt antiplatelet therapy and cavopulmonary criteria: gaps filled from the Atlas audit",
-  "src": "TSRA ch. 107; Choussat 1977 via Clift 2013; TPG partly from memory",
+  "src": "Mean PA pressure and PVR under 4: TSRA ch. 107 (via the notes); PVR 3 or less and gradient: Hauck, Children 2017 (PMC full text)",
   "tag": "number"
  },
  {

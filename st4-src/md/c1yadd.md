@@ -14,7 +14,7 @@ Added 24 November 2026 from two best evidence topics in Interactive CardioVascul
 
 ## SURViV: redo mitral replacement against transcatheter mitral valve-in-valve (ACC.26)
 
-Added 24 November 2026 from the SURViV trial, presented at the American College of Cardiology Scientific Session, March 2026, as summarised in "ACC.26 structural intervention trials offer viable options" (ACC.org, April 2026). Read from that summary only; the journal and confidence intervals were not given, and the paper was not opened.
+Added 24 November 2026 from the SURViV trial, presented at the American College of Cardiology Scientific Session, March 2026, as summarised in "ACC.26 structural intervention trials offer viable options" (ACC.org, April 2026). Read from that summary and, on 30 December 2026, from the PCRonline, ACC and MIMS meeting reports. No journal paper of the results was found.
 
 The notes cover mitral valve-in-valve through the 2025 ESC/EACTS guideline (Transcatheter tab). SURViV is the first randomised comparison with redo surgery that I could find.
 
@@ -25,15 +25,15 @@ The notes cover mitral valve-in-valve through the 2025 ESC/EACTS guideline (Tran
 | Design | Investigator-initiated randomised trial, seven Brazilian centres, 1:1 |
 | Patients | 150 with a failed mitral bioprosthesis suitable for either strategy; mean age 58; 72% women |
 | Arms | Redo surgical mitral valve replacement against transcatheter mitral valve-in-valve |
-| Primary end point | Death or disabling stroke at 1 year: 20.8% surgery against 5.3% valve-in-valve (HR 0.23, p=0.005) |
+| Primary end point | Death or disabling stroke at 1 year: 20.8% surgery against 5.3% valve-in-valve (HR 0.23, 0.07 to 0.68, p=0.005) |
 | Driver | Early postoperative deaths in the surgical arm |
-| Secondary | Cardiac readmission 16.0% against 2.8%; all-cause readmission similar; less major bleeding, renal dysfunction and shorter stay with valve-in-valve |
+| Secondary | Cardiac readmission was **higher after valve-in-valve**: 16.0% against 2.8% after surgery (p=0.02), partly from leaflet thrombosis (corrected 30 December 2026; the arms had been read the wrong way round). All-cause readmission similar. Valve-in-valve had less major bleeding (1.3% against 11.1%), less acute kidney injury (0% against 15.3%) and a shorter stay (median 4 against 14 days), but a higher mean gradient at 1 year (6.7 against 5.4 mmHg) |
 
 !fig f47_surviv | SURViV: death or disabling stroke and cardiac readmission at one year, redo surgical mitral replacement against transcatheter valve-in-valve. Drawn for these notes from the ACC.26 trial summary
 
 ### How to read it
 
-- The patients were young (mean 58) and mostly women, the trial was small and single-country, and the benefit came from early surgical deaths. One-year data say nothing about valve-in-valve durability. (Interpretation for these notes, not from the trial report.)
+- The patients were young (mean 58) and mostly women, the trial was small and single-country, and the benefit came from early surgical deaths. One-year data say nothing about valve-in-valve durability, and the higher gradient and cardiac readmission after valve-in-valve need watching. (Interpretation for these notes, not from the trial report.)
 - Viva line: for a failed mitral bioprosthesis that suits both, valve-in-valve now has randomised support. Redo surgery remains the answer when the valve-in-valve route is unsuitable (for example endocarditis or a concomitant lesion needing surgery); these exceptions are general principles, not SURViV findings.
 
 ## ESC 2026 heart failure guideline (full text): mitral regurgitation in heart failure

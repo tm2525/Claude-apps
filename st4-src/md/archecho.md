@@ -23,7 +23,7 @@ Severe AS is Vmax ≥4.0 m/s, mean gradient ≥40 mmHg and AVA ≤1.0 cm²; when
 | Parameter | Mild | Moderate | Severe | Very severe |
 | --- | --- | --- | --- | --- |
 | Peak velocity (m/s) | 2.6–2.9 | 3.0–3.9 | ≥4.0 | >5.0 |
-| Mean gradient (mmHg) | <20 | 20–39 (corrected 24 November 2026: ESC/EACTS 2025 and TSRA ch. 48 give 25–40) | ≥40 | ≥60 |
+| Mean gradient (mmHg) | <20 | 20–39 (EACVI/ASE 2017 grading: 20–40, checked 30 December 2026; ESC/EACTS 2025 Rec Table 5 uses 25–40 to define moderate AS for concomitant AVR, and TSRA ch. 48 gives 25–40) | ≥40 | ≥60 |
 | AVA (cm²) | >1.5 | 1.0–1.5 | ≤1.0 |  |
 | Indexed AVA (cm²/m²) | >0.85 | 0.60–0.85 | ≤0.6 |  |
 | Dimensionless index (LVOT VTI ÷ AV VTI) | >0.50 | 0.25–0.50 | <0.25 |  |
@@ -75,7 +75,7 @@ Severe AS is Vmax ≥4.0 m/s, mean gradient ≥40 mmHg and AVA ≤1.0 cm²; when
 
 - Angina occurs in severe AS with normal coronaries, from hypertrophy, raised wall stress and reduced coronary flow reserve. Radiation to the jaw does not separate it from coronary disease.
 - Dyspnoea at rest suggests raised filling pressures or early LV failure and is the worst prognostic symptom of the classic triad.
-- AS typically progresses about 0.3 m/s per year, so new symptoms usually mean decompensation of an already severe valve, not sudden progression.
+- AS progresses on average about 0.2 m/s per year (corrected 30 December 2026 from 0.3: pooled 0.19, 95% CI 0.13 to 0.24, ACC summary of a 2022 meta-analysis; 0.3 or more counts as rapid), so new symptoms usually mean decompensation of an already severe valve, not sudden progression.
 - A normal angiogram within the previous year makes new flow-limiting disease unlikely, but plaque rupture on non-obstructive plaque is still possible. Troponin is often chronically raised in severe AS; the trend and ECG matter more than one value.
 - Exclude new AF, falling LV function (a lower gradient on repeat echo is then not reassuring), endocarditis, new MR, pulmonary embolism, anaemia or infection, and dissection if the valve is bicuspid.
 - Rest symptoms need same-day assessment and admission: ECG, serial troponin, BNP, chest radiograph, repeat echo. Take care with nitrates, vasodilators and over-diuresis.
@@ -183,7 +183,7 @@ Clinically significant rheumatic MS is a valve area ≤1.5 cm²; surgery is for 
 | Mitral valve area (planimetry preferred) | ≤1.5 cm² | Severe |
 | Mitral valve area | ≤1.0 cm² | Very severe |
 | Pressure half-time | ≥150 ms | Supports severe (≥220 ms very severe) |
-| Mean gradient at 60–80 bpm | >10 mmHg | Supports severe; rate and flow dependent |
+| Mean gradient at 60–80 bpm | Usually 5–10 mmHg severe, >10 mmHg very severe | Rate and flow dependent (corrected 30 December 2026: over 10 mmHg is severe only in the 2009 scheme, where severe means an area under 1.0 cm²) |
 | Resting SPAP | >50 mmHg | Haemodynamic consequence; trigger in the asymptomatic patient |
 | Exercise mean gradient | >15 mmHg | Haemodynamically significant when resting values are equivocal |
 
@@ -408,7 +408,7 @@ Gated CT decides the access and the operation more often than the indication: an
 | Sternum to RV, aorta or graft | <10 mm, or structure adherent to the sternum | High-risk re-entry: expose or cannulate peripherally before sternotomy |
 | Patent LIMA or vein graft crossing the midline | Any | As above; consider non-sternotomy approach |
 | Aorto-iliac atheroma or tortuosity | Mobile or protruding atheroma | Avoid retrograde femoral perfusion in minimally invasive surgery |
-| Coronary CT angiography | Good-quality study with no significant disease | Can replace invasive angiography before valve intervention in low to intermediate pre-test probability |
+| Coronary CT angiography | Good-quality study with no significant disease | Recommended instead of invasive angiography when the pre-test likelihood is 50% or less (ESC/EACTS 2025, I B; updated 30 December 2026) |
 
 ### Mitral and tricuspid
 

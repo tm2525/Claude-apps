@@ -4724,7 +4724,7 @@ def f47_surviv():
     """SURViV (ACC.26): redo surgical MVR vs transcatheter mitral valve-in-valve."""
     a = bars([('Redo surgical MVR', 20.8, 'warn'), ('Mitral valve-in-valve', 5.3, 'ok')], '%', 25,
              'SURViV: death or disabling stroke at 1 year lower with valve-in-valve')
-    b = bars([('Redo surgical MVR', 16.0, 'warn'), ('Mitral valve-in-valve', 2.8, 'ok')], '%', 25,
+    b = bars([('Redo surgical MVR', 2.8, 'ok'), ('Mitral valve-in-valve', 16.0, 'warn')], '%', 25,
              'Cardiac readmission at 1 year')
     return _f47_stack(a, b)
 
@@ -28052,7 +28052,7 @@ def d18_ms_grading():
     b += T((px(1.0) + x1) / 2, 66, 'Very severe: 1.0 or less', 'f-h')
     b += T(110, 96, 'Half-time', 'f-s', 'end')
     b += T((px(1.5) + px(1.0)) / 2, 96, '150 ms or more', 'f-s') + T((px(1.0) + x1) / 2, 96, '220 ms or more', 'f-s')
-    b += T(120, 120, ['Supporting: mean gradient over 10 mmHg at 60 to 80 bpm (rate and flow dependent) ·', 'resting SPAP over 50 mmHg · exercise mean gradient over 15 mmHg. Planimetry preferred for area.'], 'f-s', 'start')
+    b += T(120, 120, ['Mean gradient at 60 to 80 bpm: usually 5 to 10 mmHg severe, over 10 very severe ·', 'resting SPAP over 50 mmHg · exercise mean gradient over 15 mmHg. Planimetry preferred for area.'], 'f-s', 'start')
     # decision
     b += box(200, 158, 320, 40, 'Symptomatic, area 1.5 cm² or less', 'b1', 'f-h')
     b += arrow(290, 198, 170, 226) + arrow(430, 198, 550, 226)
@@ -32597,7 +32597,7 @@ def d40_as_ladder():
     y, o = _d40_ladder(32, cols, rows, lab_w=180)
     b += o
     b += box(10, y + 6, 340, 66, ['Moderate AS for concomitant AVR', 'ESC/EACTS 2025 and TSRA ch. 48: 25–40 mmHg', 'Grading sheet: 20–39 mmHg'], 'b0', 'f-s')
-    b += box(370, y + 6, 340, 66, ['Typical progression: about 0.3 m/s per year', 'Upper limit of normal flow:', 'cardiac index 4.3 L/min/m², SVi 58 mL/m²'], 'b0', 'f-s')
+    b += box(370, y + 6, 340, 66, ['Average progression 0.2 m/s a year; 0.3+ is rapid', 'Upper limit of normal flow:', 'cardiac index 4.3 L/min/m², SVi 58 mL/m²'], 'b0', 'f-s')
     b += _d40_note(y + 92, 'Mean gradient is the most reliable parameter; peak velocity is the strongest single predictor (ESC/EACTS 2025).')
     return svg(y + 104, b)
 
@@ -33113,8 +33113,8 @@ def d40_theatre_measures():
     b += '<path d="M254 112 C214 118 168 128 148 150 L148 206" class="f-l" style="stroke-width:4"/>'
     b += T(56, 142, 'Anterior', 'f-s') + T(236, 142, 'Posterior', 'f-s')
     b += _d40_dim(166, 152, 166, 204)
-    b += T(176, 176, ['Coaptation length', '5–8 mm'], 'f-n', 'start')
-    b += box(10, 270, 340, 84, ['Accept', 'No more than mild MR · mean gradient <5 mmHg', 'coaptation length 5–8 mm · no SAM', 'Carpentier rule: A2–P2 height ≥8 mm, trivial MR'], 'ok', 'f-s')
+    b += T(176, 176, ['Coaptation length', '8 mm or more'], 'f-n', 'start')
+    b += box(10, 270, 340, 84, ['Accept', 'No more than mild MR · mean gradient <5 mmHg', 'coaptation 8 mm or more (course: 5–8) · no SAM', 'Carpentier rule: A2–P2 height ≥8 mm, trivial MR'], 'ok', 'f-s')
     b += box(10, 362, 340, 66, ['Go back on bypass', 'More than mild MR, gradient >5 mmHg,', 'short coaptation, or persistent SAM'], 'warn', 'f-s')
     # ---- aortic: basal ring at y=210, cusps rise to meet in the midline
     cx = 536
@@ -33483,10 +33483,10 @@ def d41_mitral_accept():
     b += '<path d="M186 206 L150 270 M194 206 L232 270" class="f-dash"/>'
     # coaptation bracket
     b += line(206, 150, 222, 150, 'f-grid') + line(206, 206, 222, 206, 'f-grid') + _d41_dim(216, 152, 216, 204)
-    b += T(228, 174, ['Coaptation', '5 to 8 mm'], 'f-n', 'start')
+    b += T(228, 174, ['Coaptation', '8 mm or more'], 'f-n', 'start')
     b += T(170, 322, 'Arrangement schematic, systole', 'f-s')
     x, w = 356, 354
-    b += _d41_lbox(x, 34, w, 80, ['No more than mild MR', 'Coaptation length 5 to 8 mm', 'Mean gradient under 5 mmHg'], 'ok', 'Accept the repair')
+    b += _d41_lbox(x, 34, w, 80, ['No more than mild MR', 'Coaptation 8 mm or more, A2 to P2', 'Mean gradient under 5 mmHg'], 'ok', 'Accept the repair')
     b += _d41_lbox(x, 122, w, 80, ['New lateral hypokinesia: circumflex', 'New AR: stitch through the non- or left', 'coronary cusp'], 'warn', 'After bypass, look for')
     b += _d41_lbox(x, 210, w, 62, ['Fill, slow the heart, stop inotropes, raise afterload', 'before going back on'], 'b1', 'SAM in theatre (1 to 2% of repairs)')
     b += T(x, 294, ['Functional MR is underestimated under', 'anaesthesia: decide on the awake study.'], 'f-s', 'start')
@@ -42034,7 +42034,7 @@ def d51_lobectomy_strip():
              ('Vessels', 'Perivascular plane; no traction on vessels; see the vein and artery of the lobe that stays', 'b0'),
              ('Bronchus', 'Divide close to the origin; reinflate before firing if in doubt; test under water to 20 to 25 cmH2O', 'b0'),
              ('Nodes', 'At least three mediastinal stations including 7 (ESTS)', 'b0'),
-             ('Expect', 'Conversion in 5 to 10%: bleeding, adherent nodes, failure to progress', 'warn')]
+             ('Expect', 'Conversion in 2 to 15% across series: vessel injury, adherent nodes', 'warn')]
     y, c = _d51_cards(steps, 36, 4)
     b += c
     b += box(10, y + 12, 700, 44, ['PA bleed: compress (sponge stick or lung) and wait; tell the team; proximal control, opening the',
@@ -56470,7 +56470,7 @@ def em2_pa_bleed():
         if i < 3:
             b += arrow(x + 167, 105, x + 177, 105)
     b += box(10, 186, 344, 62, ['Do not clamp blindly, and do not grab', 'with clips or energy'], 'warn', 'f-s')
-    b += box(366, 186, 344, 62, ['Convert without delay if control is not certain.', 'Conversion for bleeding is not a complication;', 'delay is. Expected conversion rate 5 to 10%'], 'b0', 'f-s')
+    b += box(366, 186, 344, 62, ['Convert without delay if control is not certain.', 'Conversion for bleeding is not a complication;', 'delay is. Conversion: 2 to 15% across series'], 'b0', 'f-s')
     b += T(360, 270, 'Before every VATS hilar dissection: sponge stick on the table; conversion incision and blood agreed at the brief', 'f-s')
     return svg(282, b)
 
@@ -56805,3 +56805,42 @@ def d30_aats_flow():
         b += T(X(i) + w / 2, 392, h, 'f-s') + box(X(i), 402, w, 50, t, k, 'f-s')
     b += T(12, 476, 'UK practice follows NICE NG122 and the MDT. Classes in brackets are AATS 2026.', 'f-s', 'start')
     return svg(490, b)
+
+
+def d30_airway_collapse():
+    """Expiratory airway cross-sections: normal, EDAC, TBM, after mesh."""
+    b = T(12, 22, 'Trachea in cross-section, breathing out (front at the top)', 'f-h', 'start')
+    cx = [96, 272, 448, 624]; cy = 108; r = 46
+    names = ['Normal', 'EDAC', 'TBM, sabre-sheath', 'After tracheobronchoplasty']
+    notes = [['Rings firm,', 'membrane nearly flat'], ['Rings firm, membrane', 'bulges: crescent lumen'],
+             ['Rings soft: the walls', 'fall in sideways'], ['Mesh behind pulls the', 'membrane flat and tight']]
+    import math
+    def ring(x, a, c):
+        x0, x1 = x - a * math.sin(math.radians(128)), x + a * math.sin(math.radians(128))
+        y0 = cy - c * math.cos(math.radians(128))
+        return x0, x1, y0, f'<path d="M{x0:.1f},{y0:.1f} A{a},{c} 0 1 1 {x1:.1f},{y0:.1f}" fill="none" stroke="#8a97a8" stroke-width="9" stroke-linecap="round"/>'
+    for i, x in enumerate(cx):
+        a, c = (20, 50) if i == 2 else (r, r)
+        x0, x1, y0, p = ring(x, a, c)
+        dy = {0: -8, 1: -92, 2: -10, 3: 0}[i]
+        ia, ic = a, c
+        b += f'<path d="M{x0:.1f},{y0:.1f} A{ia},{ic} 0 1 1 {x1:.1f},{y0:.1f} Q{x},{y0 + dy:.1f} {x0:.1f},{y0:.1f} Z" fill="#dbeafe" stroke="none"/>'
+        b += p + f'<path d="M{x0:.1f},{y0:.1f} Q{x},{y0 + dy:.1f} {x1:.1f},{y0:.1f}" fill="none" stroke="#c2413b" stroke-width="5"/>'
+        if i == 3:
+            b += f'<path d="M{x0 - 4:.1f},{y0 + 9:.1f} L{x1 + 4:.1f},{y0 + 9:.1f}" stroke="#2f4f8f" stroke-width="5" stroke-dasharray="7 4" fill="none"/>'
+            for k in range(4):
+                sx = x0 + (x1 - x0) * (k + .5) / 4
+                b += f'<circle cx="{sx:.1f}" cy="{y0 + 5:.1f}" r="3" fill="#1f2937"/>'
+        b += T(x, 184, names[i], 'f-h') + T(x, 204, notes[i][0], 'f-s') + T(x, 222, notes[i][1], 'f-s')
+    b += T(12, 254, 'Red: membranous wall. Grey: cartilage. Blue area: lumen. Blue dashes: mesh, fixed by rows of four partial-thickness sutures.', 'f-s', 'start')
+    return svg(270, b)
+
+
+def d30_sgs_recur():
+    """Idiopathic subglottic stenosis: repeat operation within 3 years."""
+    b = T(12, 22, 'Idiopathic subglottic stenosis: repeat operation within 3 years', 'f-h', 'start')
+    for i, (n, v, m) in enumerate([('Dilatation', 28.0, '169 of 603'), ('Endoscopic resection + drugs', 12.4, '15 of 121'), ('Cricotracheal resection', 1.2, '1 of 86')]):
+        y = 44 + i * 44
+        b += T(222, y + 19, n, 'f-s', 'end') + f'<rect x="234" y="{y}" width="{v * 12:.0f}" height="28" rx="4" class="f-b1"/>' + T(244 + v * 12, y + 19, f'{v}% ({m})', 'f-s', 'start')
+    b += T(12, 194, 'The price of resection: the worst voice score and the highest operative risk. Not randomised.', 'f-s', 'start')
+    return svg(210, b)

@@ -22,7 +22,7 @@
  },
  {
   "q": "Which AS parameter is most reliable and which most reproducible, and what is normal flow and typical progression?",
-  "a": "- Mean gradient: **most reliable** (ESC/EACTS 2025)\n- Peak velocity: strongest single predictor and **most reproducible**\n- Progression about **0.3 m/s per year**\n- Upper limit of normal flow: CI **4.3 L/min/m²**, SVi **58 mL/m²**",
+  "a": "- Mean gradient: **most reliable** (ESC/EACTS 2025)\n- Peak velocity: strongest single predictor and **most reproducible**\n- Average progression about **0.2 m/s per year**; 0.3 or more is rapid\n- Upper limit of normal flow: CI **4.3 L/min/m²**, SVi **58 mL/m²**",
   "sec": "Aortic stenosis: severity grading",
   "src": "Cardiac 4; ESC/EACTS 2025",
   "tag": "number"
@@ -183,7 +183,7 @@
  },
  {
   "q": "Grade mitral stenosis by area, PHT and gradient.",
-  "a": "- MVA **≤1.5 cm²**: clinically significant or severe (planimetry preferred)\n- MVA **≤1.0 cm²**: very severe (ACC/AHA)\n- PHT **≥150 ms** supports severe (≥220 very severe)\n- Mean gradient **>10 mmHg** at 60–80 bpm supports severe\n- MVA = 220 ÷ PHT: unreliable after PMC, with AR, or a stiff LV",
+  "a": "- MVA **≤1.5 cm²**: clinically significant or severe (planimetry preferred)\n- MVA **≤1.0 cm²**: very severe (ACC/AHA)\n- PHT **≥150 ms** supports severe (≥220 very severe)\n- Mean gradient at 60–80 bpm: usually **5–10** in severe, **>10 mmHg** in very severe\n- MVA = 220 ÷ PHT: unreliable after PMC, with AR, or a stiff LV",
   "sec": "Mitral stenosis: grading and intervention",
   "src": "Cardiac 1; Cardiac 9; ESC/EACTS 2025",
   "tag": "number"
@@ -386,7 +386,7 @@
  },
  {
   "q": "What are the TOE acceptance criteria after mitral repair?",
-  "a": "- No more than **mild** MR\n- Mean gradient **<5 mmHg**\n- Coaptation length **5–8 mm** (Carpentier rule: A2–P2 coaptation height **≥8 mm**)\n- **No SAM**\n- Otherwise go back on bypass",
+  "a": "- No more than **mild** MR\n- Mean gradient **<5 mmHg**\n- Coaptation: A2–P2 **≥8 mm** (course: at least 5–8 mm)\n- **No SAM**\n- Otherwise go back on bypass",
   "sec": "TOE in theatre: measurements and acceptance criteria",
   "src": "Cardiac 1; Cardiac day summary; Dreyfus",
   "tag": "number"

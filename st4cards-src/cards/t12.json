@@ -267,16 +267,16 @@
  },
  {
   "q": "How do argon plasma coagulation, cryotherapy and Nd:YAG laser work in malignant airway obstruction (course teaching)?",
-  "a": "- **APC**: non-contact; ionised argon carries current; superficial haemostasis, ablation; up to 4000 V (unchecked)\n- **Cryotherapy**: freeze-thaw → vasoconstriction, microthrombi, necrosis; ~10 s applications (slides) vs 3-5 cycles of 30-60 s (Tandon, unresolved); delayed, repeat bronchoscopy\n- **Nd:YAG**: penetration 5-10 mm, coagulates/vaporises; **fire parallel to the airway**; smoke evacuator, eye protection",
+  "a": "- **APC**: non-contact; ionised argon carries current; superficial haemostasis, ablation; up to 4000 V (slide figure only)\n- **Cryotherapy**: freeze-thaw → vasoconstriction, microthrombi, necrosis; 3 to 5 cycles of 30 to 60 s (Tandon; the slides say about 10 s); delayed, repeat bronchoscopy\n- **Nd:YAG**: penetration 5 to 10 mm, coagulates/vaporises; **fire parallel to the airway**; smoke evacuator, eye protection",
   "sec": "Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline",
-  "src": "ST4 course slides 292-295; TSRA ch. 3",
+  "src": "TSRA ch. 3 (APC non-contact; laser depth up to 10 mm) and Tandon 2020 via the notes; 4000 V and 10 s cryotherapy: ST4 course slides 292 to 293 only",
   "tag": "technique"
  },
  {
   "q": "Compare covered metal, uncovered metal and silicone stents as taught on the ST4 course.",
   "a": "- **Covered metal**: stops ingrowth, fewer fractures, spreads radial force\n- **Uncovered metal**: incorporated and epithelialised in **3-4 months**; ingrowth makes removal extremely hard: **permanent**\n- **Silicone**: cheap, inert, no ingrowth, easily removed; migrates more (10% taught; 3-10% elsewhere); thick wall, secretions; rigid scope needed\n- Balloon steps e.g. 6, 8, 10 mm",
   "sec": "Endobronchial treatment of malignant airway obstruction: course teaching and the CHEST 2025 guideline",
-  "src": "ST4 course slides 295-301 (3-4 months and 10% not checked)",
+  "src": "ST4 course slides 295 to 301; TSRA ch. 3 and Tandon 2020 via the notes (silicone removable, rigid scope, migration 3 to 10%); 3 to 4 months to epithelialise: slide only",
   "tag": "decision"
  },
  {
@@ -603,9 +603,9 @@
  },
  {
   "q": "Where do the FRCS Atlas drafts disagree with TSRA on airway surgery?",
-  "a": "- TIF operation: TSRA resect and reconstruct; Atlas: divide/resect innominate, oversew stumps with muscle, **no synthetic graft in infected field**\n- Circumferential dissection: notes **1-1.5 cm** vs Atlas 1-2 cm beyond margins\n- Cuff pressure causing stenosis: TSRA above mucosal perfusion (no number); Atlas **>25-30 cmH2O** (builds disagree on unit)",
+  "a": "- TIF operation: TSRA Review resects and reconstructs; Atlas divides and oversews with muscle, **no synthetic graft in an infected field**. TSRA Clinical Scenarios also prefers **ligation in a contaminated emergency**; MGH uses vein graft only if EEG changes on clamping\n- Circumferential dissection: notes **1 to 1.5 cm**, MGH about **1 cm** beyond each cut; Atlas 1 to 2 cm\n- Cuff pressure: about **30 cmH2O (22 mmHg)** impairs mucosal flow (TSRA Clinical Scenarios). The Atlas builds disagree on the unit for 25 to 30: cmH2O fits, mmHg does not",
   "sec": "Airway surgery, tracheal stenosis and tracheal tumours: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas draft, not checked; TSRA ch. 40",
+  "src": "TSRA Review ch. 40; TSRA Clinical Scenarios ch. 28; Tapias and Mathisen 2018 (all via the notes); Atlas side: FRCS Atlas draft",
   "tag": "viva"
  },
  {
@@ -789,5 +789,68 @@
   "sec": "Recurrent respiratory papillomatosis, part 2: surgery, adjuvants and PRGN-2012",
   "src": "Ivancic; Welschmeyer; NICE IP 992",
   "tag": "complication"
+ },
+ {
+  "q": "How do excessive dynamic airway collapse and tracheobronchomalacia differ?",
+  "a": "- **EDAC**: the posterior **membrane** bulges in; cartilage normal\n- **TBM**: the **cartilage** is weak; sabre-sheath, crescent or circumferential\n- They can coexist\n- Concentric collapse does not respond to a posterior mesh",
+  "sec": "Central airway collapse and tracheobronchoplasty (added 30 December 2026)",
+  "src": "Thoracic 12; Buitrago, J Thorac Dis 2017",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How is severe central airway collapse diagnosed, and what threshold matters for surgery?",
+  "a": "- Dynamic flexible bronchoscopy with forced expiration, or dynamic expiratory CT\n- Over 50% is the old definition, but many healthy people reach it\n- **Over 90%** is severe, the surgical group\n- Spirometry can be normal (about 21% normal loops)",
+  "sec": "Central airway collapse and tracheobronchoplasty (added 30 December 2026)",
+  "src": "Thoracic 12; Buitrago, J Thorac Dis 2017",
+  "tag": "investigation"
+ },
+ {
+  "q": "Who is offered tracheobronchoplasty, and what is the stent trial for?",
+  "a": "- Severe, still limiting after treating COPD or asthma, reflux and vocal cord dysfunction\n- **Silicone Y-stent for up to about 2 weeks**: operate only if clearly better\n- The stent is a test, not the treatment: it plugs and granulates",
+  "sec": "Central airway collapse and tracheobronchoplasty (added 30 December 2026)",
+  "src": "Thoracic 12; Buitrago, J Thorac Dis 2017",
+  "tag": "indication"
+ },
+ {
+  "q": "Describe the steps of a tracheobronchoplasty.",
+  "a": "- Right posterolateral thoracotomy or robot; left lung ventilation\n- Divide the azygos; protect the right vagus\n- Free the membrane to the cartilage tips, no further laterally (ischaemia)\n- Y-shaped polypropylene mesh, rows of **four partial-thickness 4-0 sutures**\n- Trachea, then right main and intermedius, then left main; check with the bronchoscope",
+  "sec": "Central airway collapse and tracheobronchoplasty (added 30 December 2026)",
+  "src": "Thoracic 12; Buitrago, J Thorac Dis 2017",
+  "tag": "technique"
+ },
+ {
+  "q": "What are the results of open and robotic tracheobronchoplasty?",
+  "a": "- Open, 63 patients: deaths **3.2%**, complications 38%, better in 78% at 3 months\n- Open 69 v robotic 43: no deaths; robot 8.4 v 6.2 h, stay **5 v 7 days**, same function at 3 months\n- Robotic series: any complication 58%, major 21%",
+  "sec": "Central airway collapse and tracheobronchoplasty (added 30 December 2026)",
+  "src": "Buitrago 2017; Cho, EJCTS 2025 (abstract); Ann Thorac Surg Short Rep 2026",
+  "tag": "evidence"
+ },
+ {
+  "q": "Idiopathic subglottic stenosis: how do dilatation, endoscopic resection and cricotracheal resection compare?",
+  "a": "- Repeat operation within 3 years: **28%, 12%, 1%** (810 patients, not randomised)\n- Resection lasts longest but has the worst voice score and highest operative risk",
+  "sec": "Tracheal stenosis and tracheal replacement: 2025 to 2026 evidence (added 30 December 2026)",
+  "src": "Gelbard, JAMA Otolaryngol 2020 (abstract)",
+  "tag": "evidence"
+ },
+ {
+  "q": "What results should a modern airway resection achieve?",
+  "a": "- 640 resections in three European centres: in-hospital death **0.3%**, partial dehiscence **2%**, restenosis **3.1%**\n- Permanent tracheostomy 1.4%; median length 25 mm\n- Risk at the join rises once 4 to 5 cm is removed",
+  "sec": "Tracheal stenosis and tracheal replacement: 2025 to 2026 evidence (added 30 December 2026)",
+  "src": "Mercier, JTCVS 2026 (abstract); Korean guideline 2026",
+  "tag": "evidence"
+ },
+ {
+  "q": "Complex benign tracheal stenosis: resect or stent?",
+  "a": "- **Resect if fit**: clear at 1 year in 89 of 95, against 21 of 30 with a silicone stent (STARS, not randomised)\n- High risk or stenosis over 3 cm with comorbidity: difference not significant, so a stent is reasonable\n- Silicone rather than metal",
+  "sec": "Tracheal stenosis and tracheal replacement: 2025 to 2026 evidence (added 30 December 2026)",
+  "src": "STARS, ICVTS 2025; Korean guideline 2026",
+  "tag": "evidence"
+ },
+ {
+  "q": "When is tracheal replacement considered, and what are the results of aortic allograft?",
+  "a": "- Only when the gap is too long to join, in a specialist programme\n- **TRITON-01** (50 patients, stented cryopreserved aortic allograft): 30-day deaths **4%**, major complications 30%, 74% alive at last follow-up\n- Stent granuloma 52%; stent removed in 30%\n- Bioengineered tracheas remain experimental",
+  "sec": "Tracheal stenosis and tracheal replacement: 2025 to 2026 evidence (added 30 December 2026)",
+  "src": "Martinod, EJCTS 2026 (abstract extract); Su, Gen Thorac Cardiovasc Surg 2026",
+  "tag": "evidence"
  }
 ]

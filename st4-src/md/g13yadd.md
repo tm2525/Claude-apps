@@ -210,7 +210,7 @@ Added 18 December 2026. Tests ECMO rescue, moving to a VAD, device choice by siz
 
 **Where the notes differ.**
 - Outcomes: chapter gives 40 to 50% survival to discharge on cardiac ECMO (about 90% after discharge); g13, "Paediatric mechanical circulatory support", gives EXCOR IDE (90% to transplant or explant against 67 to 75% for ECMO controls). Different end points.
-- HVAD: the chapter lists it as a current device; c15 notes carry an unchecked memory flag that it was withdrawn from sale in 2021 (c15, "Memory, not from this source" line). Not resolved here; check before quoting it.
+- HVAD: the chapter lists it as a current device; it was withdrawn from sale in June 2021 (Cardiac 15; Medtronic, ISHLT 2023).
 - The printed page itself (PDF p. 666, checked) gives no end-organ examples after "include:".
 
 **Current position (checked 18 December 2026).**

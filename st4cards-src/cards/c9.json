@@ -3,14 +3,14 @@
   "q": "What should intraoperative TOE assess before and after bypass in every cardiac case?",
   "a": "- **Before:** LV/RV function; AR (cardioplegia, venting); ascending/arch atheroma; PFO; appendage thrombus; position of CS cannula, venous cannula/wire, IABP tip\n- **After:** de-airing; new RWMA; filling and function; cannulation site and descending aorta for dissection",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (ASE/SCA 2013 confirmed; checklists from memory)",
+  "src": "Nicoara 2020, Reeves 2013 and Hahn 2013 (ASE/SCA), White 2021 and Douflé 2015, via the notes (this tab, \"Reading a TOE study in theatre\", part 3)",
   "tag": "technique"
  },
  {
   "q": "What must TOE show after mitral repair?",
   "a": "- Residual MR **no more than mild**\n- Coaptation length; mean gradient\n- **SAM**\n- New lateral wall hypokinesia (**circumflex**)\n- New AR (stitch through non- or left coronary cusp)",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Nicoara 2020 (ASE/SCA/STS), read 30 Dec 2026 (MR, gradient, SAM, circumflex, new AR); Dreyfus 2026 (coaptation) and Front Cardiovasc Med 2018 (cusps at risk) via the notes",
   "tag": "decision"
  },
  {
@@ -24,7 +24,7 @@
   "q": "What does TOE assess in type A dissection, myectomy and endocarditis?",
   "a": "- **Type A:** entry tear, true/false lumen, AR mechanism, effusion, ostia; after: wire/cannula in true lumen, valve after resuspension, residual false lumen flow\n- **Myectomy:** septal thickness and contact point, mitral/subvalvar anatomy; after: residual gradient, SAM, iatrogenic VSD, AR\n- **Endocarditis:** vegetation, perforation, abscess, fistula, intervalvular fibrous body",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Nicoara 2020 (ASE/SCA/STS), read 30 Dec 2026 (type A, myectomy, abscess, fistula, intervalvular fibrosa); ESC 2023 via the notes (vegetation, perforation)",
   "tag": "technique"
  },
  {
@@ -43,9 +43,9 @@
  },
  {
   "q": "What pitfalls and contraindications apply to intraoperative TOE?",
-  "a": "- Functional MR **underestimated under anaesthesia**: use the awake study\n- Ascending atheroma mobile or **>4–5 mm** changes cannulation/clamp; epiaortic scan sees distal ascending aorta\n- Contraindications: oesophageal stricture, tumour, recent oesophageal/gastric surgery, perforation; caution with varices\n- Standard: ASE/SCA 28 views (2013)",
+  "a": "- Functional MR **underestimated under anaesthesia**: use the awake study\n- Ascending atheroma mobile or **≥4 mm** (severe, ESC 2024) changes cannulation/clamp; epiaortic scan sees distal ascending aorta\n- **Absolute** contraindications: oesophageal stricture, tumour, diverticulum, perforation or fistula; active upper GI bleeding\n- **Relative**: recent upper GI surgery, varices, coagulopathy, cervical spine disease, large hiatus hernia\n- Standard: ASE/SCA 28 views (2013)",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "Hahn 2013 (ASE/SCA) and Nicoara 2020; ESC 2024 atheroma grades, via the notes",
   "tag": "decision"
  },
  {
@@ -64,9 +64,9 @@
  },
  {
   "q": "What other questions does cardiac CT answer for the surgeon?",
-  "a": "- **Minimally invasive:** aorto-iliac atheroma/tortuosity; avoid retrograde perfusion if significant\n- **Coronary CTA:** can replace angiography before valve surgery if low probability; and with aortic valve vegetation\n- **Aorta:** gated, double-oblique, perpendicular to centreline (axial overestimates tortuous aorta)\n- **Endocarditis:** abscess, false aneurysm, fistula, emboli\n- **MAC/TMVR:** predicted neo-LVOT area\n- Delayed phase separates appendage thrombus from slow flow",
+  "a": "- **Minimally invasive:** aorto-iliac atheroma/tortuosity; avoid retrograde perfusion if significant\n- **Coronary CTA:** recommended before valve surgery if pre-test likelihood is **≤50%** (ESC/EACTS 2025, **I B**); and with aortic valve vegetation\n- **Aorta:** gated, double-oblique, perpendicular to centreline (axial overestimates tortuous aorta)\n- **Endocarditis:** abscess, false aneurysm, fistula, emboli\n- **MAC/TMVR:** predicted neo-LVOT area (**≤170 mm²**: obstruction risk)\n- Delayed phase separates appendage thrombus from slow flow",
   "sec": "TOE and CT for cardiac surgery",
-  "src": "Cardiac 4 notes (from memory)",
+  "src": "ESC/EACTS 2025 (coronary CT, I B), ESC 2023 (endocarditis), ESC 2024 and ACC/AHA 2022 (aorta), J Vis Surg review (atheroma), via the notes; ESCR 2019 (appendage); Harloff 2021 quoting Yoon 2019 (neo-LVOT)",
   "tag": "decision"
  },
  {
@@ -197,9 +197,9 @@
  },
  {
   "q": "What are the key ultrasound physics principles for echo?",
-  "a": "- Ultrasound **>20 kHz**; echo 2–10 MHz; piezoelectric crystal\n- Machine assumes **1,540 m/s**: echo after 130 µs = 10 cm\n- Echoes at impedance changes; air/metal reflect almost all (shadow)\n- Axial resolution ~½ pulse length (better with frequency); lateral best at focus\n- Attenuation ~0.5 dB/cm/MHz: doubling frequency halves depth\n- Narrow sector for higher frame rate",
+  "a": "- Ultrasound **>20 kHz**; diagnostic range about 2–12 MHz; piezoelectric crystal\n- Machine assumes **1,540 m/s**: echo after 130 µs = 10 cm\n- Echoes at impedance changes; air/metal reflect almost all (shadow)\n- Axial resolution depends on pulse length (better with frequency); lateral best at focus\n- Attenuation **~1 dB/cm/MHz** in the sources read (0.5 is also quoted): higher frequency, less depth\n- Narrow sector or less depth for higher frame rate",
   "sec": "Ultrasound and Doppler physics",
-  "src": "Partly checked vs StatPearls; attenuation figure unchecked",
+  "src": "Willson, Royal Brompton physics slides, and StatPearls (1 dB/cm/MHz, resolution, frame rate); \"half the pulse length\" and the 0.5 dB figure: no source found",
   "tag": "physiology"
  },
  {
@@ -213,7 +213,7 @@
   "q": "Compare pulsed-wave, continuous-wave and colour Doppler.",
   "a": "- **PW:** velocity at a chosen depth (LVOT, mitral inflow, PVs); aliases above Nyquist ~**1–1.5 m/s**\n- **CW:** any velocity (stenotic, regurgitant jets); **no depth** information\n- **Colour:** map of PW mean velocities; aliases at **50–70 cm/s**; depends on gain, scale, frame rate\n- Convergence method: lower baseline to 30–40 cm/s",
   "sec": "Ultrasound and Doppler physics",
-  "src": "Cardiac 4 notes (Doppler limits unchecked)",
+  "src": "Willson, Royal Brompton Doppler slides (Nyquist = half the PRF, no depth with CW, colour shows mean velocity and aliases earlier); ASE 2017 via the notes (30-40 cm/s baseline); colour limit of 50-70 cm/s: no source found",
   "tag": "physiology"
  },
  {
@@ -227,7 +227,7 @@
   "q": "How are the continuity equation and PISA method used, and what are their errors?",
   "a": "- **Continuity:** AVA = LVOT area × LVOT VTI ÷ AV VTI; LVOT diameter squared, so **2 mm error ≈ 20%** area change\n- **SV** = CSA × VTI at the same site\n- **PISA:** flow = 2πr² × aliasing velocity; EROA = flow ÷ peak jet velocity; RVol = EROA × VTI\n- PISA assumes round orifice, hemispherical shell → **under-reads slit-like secondary MR**",
   "sec": "Ultrasound and Doppler physics",
-  "src": "Cardiac 4 notes (formulas unchecked)",
+  "src": "EACVI/ASE 2017 (continuity equation, LVOT squared); 2 mm error is arithmetic (20 mm outflow tract: +21% or -19%); ESC/EACTS 2025 via the notes (lower EROA cut-off for an elliptical orifice); PISA formulas: standard geometry, no source opened",
   "tag": "physiology"
  },
  {
@@ -1193,7 +1193,7 @@
   "q": "What imaging features suggest aortic graft or native aortic infection (FRCS Atlas additions)?",
   "a": "- **MAGIC major:** perigraft fluid **≥3 months** or gas **≥7 weeks** after implant, or increasing gas\n- Lost fat plane with oesophagus/duodenum → **fistula**; anastomotic pseudoaneurysm\n- Infected native aneurysm: enlarging **lobulated saccular**, stranding, gas, vertebral erosion\n- PET: focal intense = infection; diffuse linear = uninfected graft\n- WCC scan alternative (ESVS 2026 via Atlas)\n- Type B report: entry-to-LSA distance, rupture, organ enhancement, landing zones",
   "sec": "Aortic imaging after TEVAR and in graft infection: additions from the FRCS Atlas HTML builds",
-  "src": "Cardiac 9; MAGIC criteria v Lyons 2016, abstract, checked 28 Dec 2026; the rest FRCS Atlas draft, not checked",
+  "src": "MAGIC criteria, Lyons 2016 (abstract) via the notes; Murphy 2016 (infected native aneurysm); Husmann 2021 (focal PET uptake); lost fat plane, diffuse linear uptake, white cell scan and type B checklist: no source found beyond the FRCS Atlas draft",
   "tag": "decision"
  },
  {

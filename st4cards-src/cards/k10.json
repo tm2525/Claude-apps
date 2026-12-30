@@ -547,9 +547,9 @@
  },
  {
   "q": "What criteria make a patient eligible for Fontan completion?",
-  "a": "- Mean PA pressure **under 15 mmHg**; PVR **under 4 WU·m²** (TSRA ch. 107, checked; Choussat 1977 same)\n- Adequate PAs, competent AV valve, good ventricle\n- Recalled textbook figures (unchecked): TPG 6 to 8 or less, PVR under 2 to 3",
+  "a": "- Mean PA pressure **under 15 mmHg**\n- PVR **under 4 WU·m²** (TSRA ch. 107); **3 or less** gives acceptable outcomes (Hauck 2017)\n- Transpulmonary gradient **under 6 mmHg** (up to 8 at altitude) (Hauck 2017)\n- Good ventricular function, competent AV valve, adequate unobstructed PAs",
   "sec": "Congenital: single ventricle, Glenn and Fontan",
-  "src": "Congenital 12 TSRA ch. 107; Congenital 8 Atlas audit, TPG and 2-3 figure recalled",
+  "src": "Mean PA pressure and PVR under 4: TSRA ch. 107 (via the notes); PVR 3 or less and gradient: Hauck, Children 2017 (PMC full text)",
   "tag": "number"
  },
  {

@@ -659,9 +659,9 @@
  },
  {
   "q": "Where does the FRCS Atlas disagree with TSRA ch. 115 on trauma numbers?",
-  "a": "- Drain loss: TSRA **>250 mL/h** (ch. 114: 200) v Atlas 200 mL/h; the Atlas extras (>150 mL/h if frail, >20 mL/kg) have no source, so do not quote\n- Retained haemothorax: TSRA **72 h**, Atlas 3 to 5 days; **EAST 2021: within 4 days** (the best answer)\n- Tracheobronchial: TSRA within **2 cm** of the carina (76%, Kiser); **75 to 80% within 2.5 cm** (Prokakis), not the Atlas \"over 80%\"\n- Trauma pneumonectomy mortality: >50% v Atlas 50 to 70%",
+  "a": "- Drain loss: TSRA **>250 mL/h** (ch. 114: 200) v Atlas 200 mL/h; the Atlas extras (>150 mL/h if frail, >20 mL/kg) have no source, so do not quote\n- Retained haemothorax: TSRA **72 h**, Atlas 3 to 5 days; **EAST 2021: within 4 days** (the best answer)\n- Tracheobronchial: TSRA within **2 cm** of the carina (76%, Kiser); **75 to 80% within 2.5 cm** (Prokakis), not the Atlas \"over 80%\"\n- Trauma pneumonectomy mortality: quote TSRA **>50%** (Atlas 50 to 70%)",
   "sec": "Thoracic trauma, rib fixation, airway and diaphragmatic injury: additions from the FRCS Atlas HTML builds",
-  "src": "Thoracic 15; TSRA ch. 114, 115; EAST 2021; Kiser 2001, Prokakis 2014, reviewed 28 Dec 2026; other figures FRCS Atlas draft, not checked",
+  "src": "TSRA ch. 114, 115; EAST 2021; Kiser 2001; Prokakis 2014 (via the notes); Atlas figures quoted only as the Atlas draft's",
   "tag": "viva"
  },
  {
@@ -701,9 +701,9 @@
  },
  {
   "q": "How do the Atlas and TSRA differ on the cardiac box and suture for a ventricular laceration?",
-  "a": "- Box: TSRA **right MCL to left MAL, clavicles to epigastrium**; Atlas clavicles to costal margin, between MCLs\n- Suture: TSRA **pledgeted 4-0 polypropylene**; Atlas **3-0 on Teflon felt**",
+  "a": "- Box: TSRA **right MCL to left MAL, clavicles to epigastrium**; Atlas clavicles to costal margin, between MCLs\n- Suture: TSRA **pledgeted 4-0 polypropylene**; Atlas **3-0 on Teflon felt**\n- Quote TSRA for both",
   "sec": "Penetrating and blunt cardiac injury: additions from the FRCS Atlas HTML builds",
-  "src": "TSRA ch. 114 vs FRCS Atlas draft, not checked",
+  "src": "TSRA ch. 114 (pp. 864, 866) via the notes; Atlas side: FRCS Atlas draft",
   "tag": "viva"
  },
  {

@@ -172,4 +172,4 @@ Sleeve, lobectomy, segmentectomy, conversion and post-induction hilar fibrosis a
 | Point | FRCS Atlas draft | Primary source |
 |---|---|---|
 | Margin | En bloc lobectomy with chest wall, at least 1 rib above and 1 below, margin 3 to 4 cm | TSRA ch. 9, PDF p. 101: adequate margins, ideally 2 cm (already in this tab). **Contradiction:** use the TSRA figure. The rib-above-and-below rule belongs to primary chest wall tumours (Thoracic 7, chest wall sarcoma section) |
-| Reconstruct when | Defect over 5 cm or 3 to 4 or more ribs, especially anterior or lateral, to prevent flail; posterior defects under the scapula excepted | TSRA ch. 9, p. 101: no skeletal reconstruction under 5 cm or posterior under the scapula (agrees). The "3 to 4 ribs" count is not checked |
+| Reconstruct when | Defect over 5 cm or 3 to 4 or more ribs, especially anterior or lateral, to prevent flail; posterior defects under the scapula excepted | TSRA ch. 9, p. 101: no skeletal reconstruction under 5 cm or posterior under the scapula (agrees). The rib count: TSRA ch. 27 gives four or more ribs, or the sternum (Thoracic 13), so use that and not the Atlas 3 to 4 |

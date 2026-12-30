@@ -225,7 +225,7 @@
  },
  {
   "q": "A patient with known severe AS develops new rest dyspnoea. What do you do?",
-  "a": "- Usually **decompensation**, not sudden progression (AS progresses ~0.3 m/s/yr)\n- Exclude new AF, falling LV function, endocarditis, new MR, PE, anaemia, **dissection if bicuspid**\n- **Same-day assessment and admission**: ECG, serial troponin, BNP, CXR, repeat echo\n- Care with nitrates, vasodilators, over-diuresis\n- Class I; **inpatient** work-up for SAVR or TAVI",
+  "a": "- Usually **decompensation**, not sudden progression (AS progresses ~0.2 m/s/yr; 0.3 or more is rapid)\n- Exclude new AF, falling LV function, endocarditis, new MR, PE, anaemia, **dissection if bicuspid**\n- **Same-day assessment and admission**: ECG, serial troponin, BNP, CXR, repeat echo\n- Care with nitrates, vasodilators, over-diuresis\n- Class I; **inpatient** work-up for SAVR or TAVI",
   "sec": "Thresholds: Aortic stenosis",
   "src": "Cardiac 4 thresholds; ESC/EACTS 2025 (course pack correction 18 Nov 2026)",
   "tag": "viva"
@@ -1016,9 +1016,9 @@
  },
  {
   "q": "What did RECOVERY show at ten years?",
-  "a": "- 145 Korean, mostly very severe asymptomatic AS: early SAVR vs conservative\n- Operative or CV death **2.7% vs 23.6%** (HR 0.10)\n- CV death **1.4% vs 18.8%**; all-cause **11.0% vs 25.0%**\n- HF admission **0% vs 19.4%**\n- **85%** of conservative arm had AVR (median ~2.9 years); no interaction by Vmax 5 m/s",
+  "a": "- 145 Korean, mostly very severe asymptomatic AS: early SAVR vs conservative\n- Operative or CV death **2.7% vs 23.6%** (HR 0.10)\n- CV death **1.4% vs 18.8%**; all-cause **11.0% vs 25.0%** at 10 years, 15% vs 32% over a median of 12 (HR 0.42)\n- HF admission **0% vs 19.4%**\n- **85%** of conservative arm had AVR (median ~2.9 years); no interaction by Vmax 5 m/s",
   "sec": "Aortic valve trials 2025 to 2026: TAVI PCI, RECOVERY at ten years, SEASON-AR and TAVI against surgery for regurgitation",
-  "src": "AHA 2025 meeting report",
+  "src": "AHA 2025 report; NEJM 2026;394:1167, read as journal summaries",
   "tag": "trial"
  },
  {
@@ -1898,9 +1898,9 @@
  },
  {
   "q": "What are the red flags for transthyretin amyloid in a patient with AS?",
-  "a": "- Hypertrophy **out of proportion** to the valve\n- **Bilateral carpal tunnel**, ruptured biceps tendon, lumbar canal stenosis, deafness\n- **Low voltage** for wall thickness, AV block\n- Low-flow phenotype (Atlas draft)",
+  "a": "- Hypertrophy **out of proportion** to the valve\n- **Bilateral carpal tunnel**, ruptured biceps tendon, lumbar canal stenosis, deafness\n- **Low voltage** for wall thickness, AV block\n- **Low-flow, low-gradient** phenotype",
   "sec": "Aortic stenosis and aortic regurgitation: additions from the FRCS Atlas HTML builds",
-  "src": "Cardiac 4; ESC 2026 heart failure guideline, via Cardiac 18, checked 28 Dec 2026; low-flow phenotype: FRCS Atlas draft, not checked",
+  "src": "ESC 2026 heart failure guideline via the notes; Jaiswal 2023 (low-flow, low-gradient phenotype)",
   "tag": "decision"
  },
  {

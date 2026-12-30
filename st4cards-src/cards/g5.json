@@ -547,9 +547,9 @@
  },
  {
   "q": "How is regional cerebral perfusion given in neonates, and how is modified ultrafiltration set up?",
-  "a": "- **3.5 mm Gore-Tex graft** on innominate with 7-0 (like a BT shunt); head vessels snared; right radial pressure; graft can become the shunt\n- Flow: reader said 1 mL/kg/min (wrong); usual 30–50 (memory); John and McKenzie use **50 mL/kg/min**\n- MUF after weaning: blood from **aortic cannula** through filter to **RA** (checked vs EACTS 2024)\n- Prime volume can exceed blood volume: oedema",
+  "a": "- **3.5 mm Gore-Tex graft** on innominate with 7-0 (like a BT shunt); head vessels snared; right radial pressure; graft can become the shunt\n- Flow: published protocols use **40 to 60 mL/kg/min** (40 TSRA, 50 John and McKenzie, 52 to 60 Cesnjevar with radial mean 35 to 50 mmHg); the reader's 1 mL/kg/min is wrong\n- MUF after weaning: blood from **aortic cannula** through filter to **RA** (EACTS 2024, an adult guideline)\n- Prime volume can exceed blood volume: oedema",
   "sec": "Four more TSRA Primer chapters",
-  "src": "AATS TSRA Primer; EACTS 2024 bypass guideline; 30-50 range from memory",
+  "src": "AATS TSRA Primer; EACTS 2024 bypass guideline; flow: TSRA Clinical Scenarios ch. 79 (40), John and McKenzie 2020 (50), all via the notes; Cesnjevar, Transl Pediatr 2016 (52 to 60)",
   "tag": "technique"
  },
  {

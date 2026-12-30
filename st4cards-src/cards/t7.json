@@ -190,16 +190,16 @@
  },
  {
   "q": "How do you recognise and treat pulmonary artery intimal sarcoma?",
-  "a": "- Mimics **chronic thromboembolic disease**\n- Suspect if filling defect **expands the artery**, enhances, **PET-avid**, extends **against flow** into valve or RV, or **no response to anticoagulation**\n- PEA or pneumonectomy at a PH surgical centre\n- Median survival about **one to two years**",
+  "a": "- Mimics **thromboembolic disease**: over half are first misdiagnosed as PE\n- Suspect if filling defect **expands the artery**, enhances, is **PET-avid**, extends **against flow** into valve or RV outflow, or **does not respond to anticoagulation**\n- Complete resection, by PEA or arterial resection and graft (pneumonectomy if needed), at a PH surgical centre\n- Median survival about **36 months** after complete resection, **11** after incomplete, about 1.5 untreated",
   "sec": "Sarcoma for the thoracic surgeon",
-  "src": "ST4 notes; intrathoracic sarcoma section from memory, unconfirmed",
+  "src": "Chang 2020 (case report and literature review); lack of response to anticoagulation and pneumonectomy as an option: no source found (looked 30 Dec 2026)",
   "tag": "decision"
  },
  {
   "q": "How are primary pulmonary sarcoma, mediastinal MPNST and solitary fibrous tumour of the pleura managed?",
   "a": "- **Primary pulmonary sarcoma**: exclude metastasis and **sarcomatoid carcinoma** first; anatomical resection without routine nodal dissection\n- **MPNST in NF1**: complete resection where possible\n- **SFT of pleura**: mostly benign; clear margin; follow for years (**late recurrence**); Doege-Potter hypoglycaemia\n- Cardiac: RA angiosarcoma commonest, tamponade or obstruction, usually metastatic",
   "sec": "Sarcoma for the thoracic surgeon",
-  "src": "ST4 notes; intrathoracic sarcoma section from memory, unconfirmed",
+  "src": "UK soft tissue sarcoma guideline 2025 (SFT: complete resection, clear margins) and Tyebally 2020 (angiosarcoma right atrial in about 75%) via the notes; pulmonary sarcoma, MPNST, SFT late recurrence and Doege-Potter: no source read",
   "tag": "decision"
  },
  {

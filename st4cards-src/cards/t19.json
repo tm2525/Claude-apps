@@ -346,7 +346,7 @@
   "q": "Describe the Huins classification of retrosternal goitre.",
   "a": "- Grade **1**: above the aortic arch → transcervical\n- Grade **2**: arch to pericardium → manubriotomy\n- Grade **3**: down to the right atrium → full sternotomy\n- Review of 2,426: ~84% via neck; complications and chest approach rose **>10-fold** once goitre reached the arch",
   "sec": "Retrosternal goitre: definition, classification, CT predictors of sternotomy and choice of approach",
-  "src": "Huins Int J Surg 2008 (abstract); grades as quoted in StatPearls, not checked",
+  "src": "Huins, Int J Surg 2008 (abstract); grades as given in StatPearls and Leivaditis 2025 (via the notes; full Huins paper not opened)",
   "tag": "classification"
  },
  {
@@ -505,9 +505,9 @@
  },
  {
   "q": "What is the difference between an interstitial lung abnormality and ILD, and what does 'pneumonia' mean in the IIP names?",
-  "a": "- ILA: **incidental radiological** finding; ILD: recognised disease with symptoms\n- Over 100 causes; idiopathic two thirds; IPF over 30% of ILD (not checked)\n- \"Pneumonia\" in DIP, AIP, NSIP, COP, LIP = **macrophage infiltration**, not infection\n- IPF: men, ex-smokers, onset 60–80, reflux; TGF-β drives fibrosis",
+  "a": "- ILA: **incidental radiological** finding; ILD: recognised disease with symptoms; about 100 causes\n- \"Pneumonia\" here means **inflammation or fibrosis, not infection**, and the cells differ:\n- **DIP**: macrophages filling alveoli; **LIP**: lymphocytes; **NSIP**: uniform septal inflammation or fibrosis; **COP**: organising airspace plugs; **AIP**: diffuse alveolar damage\n- ERS/ATS 2025 renames DIP **alveolar macrophage pneumonia** and AIP **idiopathic diffuse alveolar damage**\n- IPF: older men, ex-smokers, reflux; TGF-β drives fibrosis",
   "sec": "Interstitial lung disease for the lung cancer surgeon: course teaching, NICE antifibrotics, and the risk of resection",
-  "src": "ST4 course slides 324-330 (some not checked)",
+  "src": "Hashisako and Fukuoka 2016; ERS/ATS 2025 (abstract); TSRA ch. 19 via the notes; ILA and IPF lines as taught, ST4 course slides 326 to 328",
   "tag": "classification"
  },
  {

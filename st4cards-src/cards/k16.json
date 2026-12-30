@@ -458,7 +458,7 @@
   "q": "What are the main changes in the 2026 lead management and extraction update?",
   "a": "Replaces HRS 2017 (classes from a manufacturer summary; full text not read):\n- **Early removal for infection** is its own recommendation (**1, B-NR**); early = **<7 days**\n- Removal over abandonment reasonable for malfunctioning leads and superfluous leads at upgrade/downgrade/revision (**2a, B-NR** each)",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "HRS et al. 2026 update, Heart Rhythm 2026; secondary summaries only, not checked",
+  "src": "HRS and others 2026, Heart Rhythm, doi 10.1016/j.hrthm.2026.04.015: classes from a manufacturer summary, under 7 days from that and a news page (via the notes); full text not read",
   "tag": "guideline"
  },
  {

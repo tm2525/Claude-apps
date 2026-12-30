@@ -456,16 +456,16 @@
  },
  {
   "q": "What causes mesothelioma, and what happened in Cappadocia?",
-  "a": "- Pleura 87% (also peritoneum, pericardium) – not checked\n- Asbestos (blue and brown): building, brakes, shipbuilding, railways; household exposure\n- Others: SV40, ionising radiation, genetics\n- **Cappadocia (Tuzköy, Karain)**: fibre is **erionite**, at least as potent as asbestos; >50% of deaths from mesothelioma; **autosomal dominant susceptibility** (gene-environment); later BAP1 work supports",
+  "a": "- Pleura 87% (also peritoneum, pericardium): course figure\n- Asbestos (blue and brown): building, brakes, shipbuilding, railways; household exposure\n- Others, as taught: SV40, ionising radiation, genetics\n- **Cappadocia (Tuzköy, Karain)**: fibre is **erionite**, at least as potent as asbestos; >50% of deaths from mesothelioma; **autosomal dominant susceptibility** (gene-environment); later BAP1 work supports",
   "sec": "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging",
-  "src": "ST4 course slides; Emri, Ann Transl Med 2017",
+  "src": "Emri 2017 (Cappadocia) and BTS 2018 (household exposure) via the notes; 87% pleural, SV40 and radiation: ST4 course slide 312, no other source found in the notes",
   "tag": "viva"
  },
  {
   "q": "What must a mesothelioma biopsy show, and what does ASCO 2025 say about surgery?",
-  "a": "- Biopsy must show **tumour invading the chest wall**; awake thoracoscopy biopsies may miss full thickness: take generous biopsies\n- Cytology can't show invasion, rarely definitive\n- As taught (not checked): P/D preferred lung-sparing; EPD over EPP for maximal cytoreduction; EPP only highly selected\n- ASCO 2025: surgery only for highly selected **T1 to 3 N0 epithelioid** disease, with full staging and expert multimodality care",
+  "a": "- Biopsy must show **tumour invading the chest wall**; awake thoracoscopy biopsies may miss full thickness: take generous biopsies\n- Cytology can't show invasion, rarely definitive\n- ASCO 2025: surgery only for highly selected **T1 to 3 N0 epithelioid** disease, with full staging and expert multimodality care\n- Operation: P/D or extended P/D favoured over EPP (STS 2026); EPP only highly selected (as taught)\n- **UK differs**: BTS 2018 says no EPP, and no extended P/D outside a trial",
   "sec": "Mesothelioma: course teaching, Cappadocia, and 9th edition clinical T staging",
-  "src": "ST4 course slides; ASCO 2025 (guideline summary), checked 28 Dec 2026; choice of operation as taught, not checked",
+  "src": "ASCO 2025 recs 2.1 and 2.2 (guideline summary), BTS 2018, STS 2026 (news release), via the notes; EPD over EPP as ASCO wording: course slide 315, ASCO text would not open 30 Dec 2026",
   "tag": "decision"
  },
  {

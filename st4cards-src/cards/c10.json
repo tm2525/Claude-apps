@@ -106,9 +106,9 @@
  },
  {
   "q": "How do you manage failure to wean, SAM and new regional dysfunction in theatre?",
-  "a": "- **Failure to wean**: review rhythm, loading, oxygenation, temperature, protection, mechanical lesions **before inotropes**\n- **SAM**: fill, reduce inotropes, control rate; revise persistent mechanical problem\n- **New regional dysfunction**: think graft, button or coronary injury; decide early on imaging or revascularisation",
+  "a": "- **Failure to wean**: review rhythm, loading, oxygenation, temperature, protection, then structural lesions (shunt, valve leak, occluded graft: revise) **before escalating inotropes**; then mechanical support\n- **SAM**: fill, stop inotropes and vasodilators, beta-blocker, vasopressor; revise persistent mechanical problem\n- **New regional dysfunction**: think graft, button or coronary injury; decide early on imaging or revascularisation",
   "sec": "Rescue in theatre and recent consensus documents",
-  "src": "Handbook (practical); sources not checked",
+  "src": "Weaning: EACTS/EACTAIC/EBCP CPB guideline 2024, weaning algorithm. SAM: TSRA Clinical Scenarios ch. 43. Both via the notes. The new regional dysfunction line is handbook teaching, no source found",
   "tag": "decision"
  },
  {
@@ -164,7 +164,7 @@
   "q": "What does the handbook teach about enhanced recovery and bleeding after cardiac surgery?",
   "a": "- Before: optimise anaemia, nutrition, frailty, diabetes, meds without harmful delay; prehab; antithrombotic plan\n- After: early extubation where suitable, **never through shock, bleeding or respiratory failure**\n- Bleeding: separate surgical from coagulopathic; **viscoelastic testing must not delay indicated re-exploration**\n- Transfusion not decided on Hb alone",
   "sec": "Enhanced recovery after cardiac surgery: the 2019 guideline and the 2024 consensus",
-  "src": "Society-integrated handbook (sources not checked)",
+  "src": "Before surgery: ERAS 2019 and 2024. Extubation when warm, stable and dry: TSRA ch. 116. Not a single Hb value: ISHLT 2023 (written for LVAD patients). All via the notes. \"Must not delay re-exploration\" is handbook teaching, no source found",
   "tag": "decision"
  },
  {
@@ -409,7 +409,7 @@
   "q": "What frailty cut-offs were reported for the EACTS/EAPC 2023 consensus?",
   "a": "- **5-m gait speed <0.8 m/s**\n- **Clinical Frailty Scale ≥4**\n- **SPPB <10**\n- **Fried phenotype ≥3** criteria\n- CT psoas area **<8.5 cm²/m² men, <6.5 women**\n- Nutrition and cognition: assess; no cut-off\n- Reported by Deutsches Ärzteblatt; not checked against paper",
   "sec": "Frailty before cardiac surgery and TAVI: EACTS/EAPC 2023 consensus",
-  "src": "Deutsches Ärzteblatt report 27 Oct 2023 (not checked vs paper)",
+  "src": "Cut-offs only from Deutsches Ärzteblatt, 27 Oct 2023, reporting Sündermann, EJCTS 2023 (ezad181). Consensus full text not reached (looked 30 Dec 2026), so no figure is confirmed from the paper",
   "tag": "number"
  },
  {

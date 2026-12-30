@@ -48,13 +48,13 @@ Guidelines and trials for the congenital day, with the lesions and operations in
 | --- | --- | --- |
 | Pulmonary regurgitation after Fallot repair | Symptoms with at least moderate dysfunction. No symptoms: ACC/AHA 2025 and STS 2026 want two or more criteria (such as RVESVi 80 mL/m² or more, or falling RV or LV function); RVEDVi 160 alone is an ESC 2020 trigger only. QRS 180 ms or more: assess arrhythmia risk | Surgical or transcatheter pulmonary valve replacement; check coronary course before any RV outflow work; treat arrhythmia substrate at the same time |
 | Bicuspid aortic valve and aortopathy | Valve thresholds as for any aortic valve; root phenotype 50 mm, ascending 55 mm or 50 mm with risk factors | Repair in selected valves; Ross in young adults at expert centres; thresholds in the Echo and CT thresholds tab |
-| Coarctation or recoarctation | Gradient over 20 mmHg with hypertension; 50% narrowing | Covered stent in adults; surgery for complex arch or aneurysm; lifelong imaging for aneurysm at the repair site |
+| Coarctation or recoarctation | Hypertension with an invasive gradient of 20 mmHg or more (I); hypertension with over 50% narrowing even if the gradient is lower (IIa); normotensive with a gradient of 20 mmHg or more (IIa) | Covered stent in adults; surgery for complex arch or aneurysm; lifelong imaging for aneurysm at the repair site |
 | Secundum ASD found in adult life | RV volume overload with acceptable pulmonary vascular resistance | Device if rims allow; surgery for sinus venosus and primum defects |
 | Sinus venosus defect with anomalous pulmonary vein | As for ASD | Patch baffle or Warden; protect the sinus node and avoid SVC obstruction |
 | Subaortic stenosis | Symptoms with mean gradient 40 mmHg or more, or severe AR (ESC 2020); ACC/AHA 2025 goes by symptoms (older rule: gradient 50 or more) | Membrane resection with myectomy; recurrence is common |
 | Anomalous aortic origin of a coronary artery | Interarterial or intramural course with ischaemia, syncope or aborted sudden death | Unroofing or reimplantation |
 | Systemic right ventricle (after atrial switch, or congenitally corrected transposition) | Progressive systemic tricuspid regurgitation before RV failure | Tricuspid replacement early; advanced heart failure pathway |
-| Failing Fontan | Arrhythmia, protein-losing enteropathy, liver disease, ventricular failure | Conversion with arrhythmia surgery in selected cases; transplant assessment |
+| Failing Fontan | Arrhythmia, protein-losing enteropathy, liver disease, ventricular failure | Transplant assessment (class 1). Conversion only for an atriopulmonary Fontan with refractory atrial arrhythmia, preserved ventricular function and acceptable risk (ACC/AHA 2025, 2b) |
 | Conduit or pulmonary valve endocarditis | Any acute or subacute bioprosthetic pulmonary valve failure | PET-CT; surgical replacement |
 
 ### Redo sternotomy in congenital patients

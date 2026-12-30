@@ -473,7 +473,7 @@ Endorsed by nine national surgical societies including SCTS. Its points:
 
 ## Aortic valve trials 2025 to 2026: TAVI PCI, RECOVERY at ten years, SEASON-AR and TAVI against surgery for regurgitation
 
-Added 24 November 2026 from (1) Stähli BE, et al. TAVI PCI trial. N Engl J Med 2026; doi:10.1056/NEJMoa2606924 (ESC Congress 2026 Hot Line). Read from the ESC press release, the CI Today report and the ACC meeting summary; the paper was not opened. (2) RECOVERY trial final outcomes, AHA Scientific Sessions November 2025. Read from the AHA meeting report only; the journal was not named. (3) Gao XF, Zhang JJ, et al. Transcatheter aortic-valve replacement in pure aortic regurgitation: the randomized SEASON-AR clinical trial. Circulation 2026 (online November 2026; TCT 2026). Read from the TCTMD report only. (4) Unnamed eight-centre trial of TAVR against SAVR in severe aortic regurgitation, TCT 2026 Late-Breaking Clinical Science with JAMA. Read from the ACC meeting summary only.
+Added 24 November 2026 from (1) Stähli BE, et al. Timing of PCI in patients undergoing transcatheter aortic-valve implantation (TAVI PCI). N Engl J Med 2026;395(23):2319-2331, doi:10.1056/NEJMoa2606924, PMID 42670987. Abstract read on 30 December 2026; the bleeding and subgroup lines come from the ESC press release, the CI Today report and the ACC meeting summary. (2) RECOVERY final outcomes: Kang DH, Park SJ, Kim GY, et al. Early surgery or conservative care for asymptomatic aortic stenosis at 10 years. N Engl J Med 2026;394:1167-1174, doi:10.1056/NEJMoa2511920. Read from the AHA meeting report and, on 30 December 2026, the ACC, CTSNet and TCTMD summaries of the paper; the paper itself was not opened. (3) Gao XF, Zhang JJ, et al. Transcatheter aortic-valve replacement in pure aortic regurgitation: the randomized SEASON-AR clinical trial. Circulation 2026 (online November 2026; TCT 2026). Read from the TCTMD report only. (4) Unnamed eight-centre trial of TAVR against SAVR in severe aortic regurgitation, TCT 2026 Late-Breaking Clinical Science with JAMA. Read from the ACC meeting summary only.
 
 PRO-TAVI, NOTION-3, TCW, PROGRESS, EARLY TAVR, EVOLVED and the 2020 RECOVERY paper are already in this tab. These four are not.
 
@@ -485,7 +485,7 @@ PRO-TAVI, NOTION-3, TCW, PROGRESS, EARLY TAVR, EVOLVED and the 2020 RECOVERY pap
 | Patients | 986 with severe AS and coronary disease judged suitable for both TAVI and PCI; mean age 82; 34% women |
 | Arms | TAVI then angiography-guided PCI, or PCI then TAVI; both done within 1 to 45 days of each other |
 | Primary end point (1 year) | Death, non-fatal MI, ischaemia-driven revascularisation, valve-, procedure- or heart failure-related readmission, or major, disabling or life-threatening bleeding |
-| Result | 22.2% against 24.2%; difference −2.0 points (−7.4 to 3.4); non-inferior, p<0.001 |
+| Result | 22.2% (105 patients) against 24.2% (112 patients); difference −2.0 points (−7.4 to 3.4); non-inferior, p<0.001, against a margin of 6.6 points |
 | Bleeding | 6.6% against 9.7% |
 | Other | Components similar; no subgroup heterogeneity (age, sex, PCI complexity); fewer TAVI-first patients went on to PCI; coronary access after the valve was not a problem |
 
@@ -499,9 +499,10 @@ What it changes: with PRO-TAVI (deferral is safe) and NOTION-3 (PCI of significa
 
 | Outcome | Early surgery | Conservative |
 |---|---|---|
-| Operative or cardiovascular death (primary) | 2.7% | 23.6% (HR 0.10, p=0.002) |
+| Operative or cardiovascular death (primary), whole follow-up, median 12 years | 2.7% (2 of 73) | 23.6% (17 of 72); HR 0.10 (0.02 to 0.43), p=0.002 |
 | Cardiovascular death at 10 years | 1.4% | 18.8% (p<0.001) |
 | All-cause death at 10 years | 11.0% | 25.0% (p=0.012) |
+| All-cause death, whole follow-up | 15% (11 of 73) | 32% (23 of 72); HR 0.42 (0.21 to 0.86) |
 | Heart failure admission | 0% | 19.4% |
 
 No operative deaths in either arm. 85% of the conservative arm had AVR eventually, at a median of about 2.9 years. No interaction by peak velocity above or below 5 m/s. It strengthens the case for early surgery in asymptomatic severe AS at low surgical risk.

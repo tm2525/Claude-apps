@@ -832,7 +832,7 @@ IPD meta-analysis of four RCTs (4394 patients, 2005–2015):
 | NOBLE final (Lancet 2026; added 28 December 2026, abstract) | | All-cause death | 10 years | 23% vs 25%; HR 0.93 (0.74–1.18); P = .56 |
 | EXCEL (non-inferiority) | 1905 left main, SYNTAX ≤32 | Death, stroke or MI | 3 years (median) | 15.4% vs 14.7%; ARD 0.7% (upper 97.5% limit 4%); P = .02 non-inferiority; HR 1.00 (0.79–1.26) |
 | EXCEL extended | | | 5 years | 22.0% vs 19.2%; ARD 2.8% (−0.9 to 6.5); P = .13; OR 1.19 (0.95–1.50) |
-| Four trials pooled (EuroPCR 2026; meeting report only, added 28 December 2026) | 4,394 suitable for either | All-cause death | 10 years (EXCEL 5) | 23.5% vs 23.1%; HR 1.04 (0.90–1.19); P = .62. SYNTAX ≤22: 19.7% vs 20.2% |
+| Four trials pooled (EuroPCR 2026; meeting report only, added 28 December 2026) | 4,394 suitable for either | All-cause death | 10 years (EXCEL 5) | 23.5% vs 23.1%; HR 1.04 (0.90–1.19); P = .62. SYNTAX ≤22: 19.7% vs 20.2%. Only the trials followed to 10 years: 22.3% vs 23.3% (press release) |
 
 ### Multivessel disease and diabetes
 - SYNTAXES (10 years): all-cause death similar overall, but higher with PCI if SYNTAX ≥33 (HR 1.41; 1.05–1.89).
