@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>UK surgical finder</title>
+<meta name="description" content="Unofficial referral finder for UK clinicians: patient postcode to local hospital and specialist inpatient services.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Surgical finder"><meta name="theme-color" content="#0b4a50"><meta name="robots" content="noindex">
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1819);--ink:light-dark(#10201f,#e9f1f0);--soft:light-dark(#4c5f5e,#a3b8b6);--line:light-dark(#d3dcdb,#2a3d3e);--red:light-dark(#c0142f,#ff7b73);--redbg:light-dark(#c0142f,#b3172e);--pale:light-dark(#fbe9ea,#34191d);--band:light-dark(#0b4a50,#082e32);--land:light-dark(#17666d,#12474c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:18px}
+h1,h2,h3,p{margin:0}h2{font-size:25px;line-height:1.15;font-weight:600}h3{font-size:19px;line-height:1.25;font-weight:600}
+a{color:inherit;text-underline-offset:3px}.soft{color:var(--soft)}.s{font-size:14px}[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #ffb84d;outline-offset:2px}
+.top{background:var(--band);color:#fff;padding-block:20px 14px}
+h1{font-size:28px;line-height:1.05;font-weight:600}
+form{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:14px}
+form>*{height:50px;border:0;border-radius:6px}
+form input,form select{background:#fff;color:#10201f;padding:0 12px;width:100%}
+form input{grid-column:1/-1;font-size:18px;font-weight:600}form input::placeholder{font-weight:400;color:#5d6f6e}
+form button{background:#c0142f;color:#fff;font-weight:600;padding:0 22px}
+#msg{margin-top:10px;min-height:24px;font-size:15px}
+#pick{display:flex;flex-wrap:wrap;gap:8px}#pick button{min-height:44px;padding:6px 14px;border:1px solid #ffffff90;border-radius:6px;background:none;color:#fff;text-align:left}
+#pick:not(:empty){margin-top:8px}
+@media(min-width:860px){.top .w{display:grid;grid-template-columns:auto 1fr;column-gap:56px;align-items:center}h1{font-size:36px}form{grid-template-columns:1.2fr 1fr auto;margin:0}form input{grid-column:auto}#msg,#pick{grid-column:2}}
+main{padding-block:22px 10px}
+.res{display:grid;gap:30px}
+.map{position:relative;background:var(--band);margin-inline:-18px;color:#fff}
+#map{display:block;width:100%;height:330px}
+.map button{position:absolute;right:12px;bottom:12px;min-height:44px;padding:0 14px;border:1px solid #ffffff80;border-radius:6px;background:var(--band);color:#fff;font-size:14px}
+.key{position:absolute;left:18px;bottom:14px;font-size:13px;line-height:1.5}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;border:2px solid #fff}.key i.f{background:#ff5148}
+@media(min-width:860px){.res{grid-template-columns:1fr 440px;column-gap:52px;align-items:start}.map{grid-column:2;grid-row:1/4;margin:0;border-radius:8px;overflow:hidden;position:sticky;top:16px}#map{height:620px}.res section{grid-column:1}}
+.lab{color:var(--red);font-weight:600;font-size:15px}
+.name{font-size:29px;line-height:1.08;font-weight:600;margin:3px 0 6px}
+.tel{display:inline-flex;align-items:center;min-height:44px;font-size:19px;font-weight:600;white-space:nowrap}.big>.tel{font-size:28px;min-height:52px}
+.big{background:var(--pale);margin-inline:-18px;padding:20px 18px}.big p+p{margin-top:6px}
+.warn{font-weight:600}@media(max-width:859px){.big{margin-top:-22px}}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:14px;font-weight:600;border-radius:4px;padding:3px 9px;background:var(--redbg);border:1.5px solid var(--redbg);color:#fff}.tag.q{background:none;border:1.5px dashed var(--red);color:var(--red)}
+.act{min-height:44px;border:1.5px solid var(--ink);background:none;border-radius:6px;padding:0 16px;font-weight:600}
+.rows{border-top:2px solid var(--ink);margin-top:14px}
+.rows article{padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.r{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.r>span:last-child{white-space:nowrap;flex:none}
+.opt{display:grid;margin-top:4px}.opt>div{padding:8px 0 2px;border-top:1px dashed var(--line)}.big .opt>div{border-color:var(--red)}
+.link{background:none;border:0;padding:0;min-height:44px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:860px){.big{margin:0;padding:24px;border-radius:8px}}
+#dir{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.chips button{min-height:44px;padding:0 13px;border-radius:6px;border:1.5px solid var(--line);background:none;font-weight:500}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.find{display:flex;gap:8px;margin:8px 0 12px;max-width:560px}.find input{flex:1}.find input,.find select{height:48px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 12px}
+.find select{max-width:46%}
+#all{display:grid}#all article{padding:15px 0;border-bottom:1px solid var(--line)}#more{margin-top:18px}
+@media(min-width:860px){#all{grid-template-columns:1fr 1fr;column-gap:52px}}
+.src{margin:44px 0 40px}.src p,.src ul{max-width:70ch}.src ul{padding-left:20px;margin:10px 0}.src li{margin-bottom:7px}
+summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+</style></head><body>
+<header class="top"><div class="w"><h1>UK surgical finder</h1>
+<form id="f"><input id="pc" autocomplete="off" spellcheck="false" maxlength="60" placeholder="Patient postcode" aria-label="Patient postcode, or a hospital name"><select id="need" aria-label="What the patient needs"></select><button>Find</button></form>
+<p id="msg" role="status">Loading UK hospitals…</p><div id="pick"></div></div></header>
+<main class="w"><div class="res" id="res" hidden>
+<section class="big" id="hero" aria-live="polite" hidden></section>
+<section id="local"></section>
+<div class="map"><svg id="map" role="img" aria-label="Map of UK hospitals"></svg><div class="key" id="key"></div><button id="zoom" type="button">Whole UK</button></div>
+<section><h2 id="rh">Refer to</h2><div class="rows" id="refer"></div></section>
+</div>
+<section id="dir" hidden><h2>Hospitals and their inpatient services</h2>
+<p class="soft" style="margin-top:6px">Tap services to see hospitals that have all of them on site.</p>
+<div class="chips" id="chips" role="group" aria-label="Services on site"></div>
+<div class="find"><input id="q" type="search" autocomplete="off" placeholder="Hospital or town" aria-label="Search hospitals by name or town"><select id="nat" aria-label="Nation or region"><option value="">All UK</option><option value="L">London</option><option value="E">England</option><option value="S">Scotland</option><option value="W">Wales</option><option value="N">Northern Ireland</option></select></div>
+<p class="soft s" id="count" role="status"></p><div id="all"></div><button class="act" id="more" type="button">Show more</button></section>
+<section class="src s"><h2>Check before you rely on it</h2>
+<ul>
+<li>An unofficial aid, not a network or NHS product. NHS adult services only. Compiled 30 December 2026 from public pages, some of them old. It does not replace your local pathway.</li>
+<li>“Local” means the nearest emergency department in a straight line from the middle of the postcode sector. It ignores roads, estuaries and agreed catchments, and some departments listed are not open 24 hours. Repatriation usually goes back to the referring hospital.</li>
+<li>“Named link” means the hub, network or a public report names that hospital as one it serves. Some of those pages are several years old. Everything else is simply the nearest unit.</li>
+<li>General medicine, general surgery and critical care point to the nearest emergency department. Whether each is on site there has not been checked hospital by hospital.</li>
+<li>Numbers marked “confirm” come from an older hospital directory. The rest were on a trust, NHS, network or professional society page when this was compiled.</li>
+</ul>
+<details><summary>How each service was compiled, and sources</summary>
+<ul>
+<li><b>Cardiac and thoracic:</b> the SCTS list. Cardiac surgery at Manchester Royal Infirmary is shown at Wythenshawe, where it moved.</li>
+<li><b>Vascular:</b> hubs from NCEPOD, plus Scottish units. Two later changes are applied: Bedford’s hub moved to Luton in April 2026, and arterial surgery at Raigmore stopped in 2025.</li>
+<li><b>Neurosurgery:</b> the SBNS unit list, with Sussex moved to Brighton and St Mary’s added for trauma.</li>
+<li><b>Major trauma:</b> adult centres. The ambulance service’s triage tool decides where a patient goes.</li>
+<li><b>Stroke unit:</b> hospitals giving thrombolysis in the open stroke-maps data for England, Wales and Northern Ireland, which is a few years old, and units with stroke beds in Scotland’s 2019 audit. Known later changes are noted on the hospital. In London only the eight hyper-acute units are marked. Suspected stroke goes by 999 and the ambulance pathway.</li>
+<li><b>ECMO:</b> adult respiratory centres. Each region has an agreed centre, which may not be the nearest. <b>Transplant:</b> adult heart or lung centres.</li>
+<li><b>“Confirm” on a service</b> means sources disagree. King’s: NCEPOD lists it as a vascular hub, but St Thomas’ describes itself as the hub. Queen’s Romford: the NHS website lists arterial surgery, but NCEPOD does not list it as a hub. UCH: its own page mentions inpatient vascular care, with the Royal Free as hub. Leicester Royal: NCEPOD lists both Leicester sites.</li>
+</ul>
+<p>Sources: <a href="https://scts.org/patients/hospitals/">SCTS hospital finder</a>, <a href="https://ncepod.org.uk/pdf/ALI/Vascular%20Hubs.pdf">NCEPOD vascular hubs</a>, <a href="https://www.sbns.org.uk/about-us/neurosurgical-units-in-the-uk.html">SBNS units</a>, <a href="https://en.wikipedia.org/wiki/Major_trauma_centre">Major trauma centres</a>, <a href="https://services.nhslothian.scot/majortraumaservice/adult-major-trauma-centre/">Scottish trauma centres</a>, <a href="https://gettingitrightfirsttime.co.uk/wp-content/uploads/2025/08/Mechanical-Thrombectomy-delivery-in-England-Final-V1-October-2023.pdf">Thrombectomy in England</a>, <a href="https://www.nhshighland.scot.nhs.uk/about/board-and-committee-meetings/board-meetings/board-meetings-in-2026/6-november-2026-annual-review/">Scotland</a>, <a href="https://jcc.nhs.wales/latest-news/mechanical-thrombectomy-service-expands-access-for-south-wales-stroke-patients/">Wales</a>, <a href="https://www.health-ni.gov.uk/news/health-minister-announces-247-thrombectomy-service">Northern Ireland</a>, <a href="https://waitingtime.co.uk/hospitals">A&amp;E sites, England and Scotland</a>, <a href="https://aewaittimes.uk/hospitals/">A&amp;E sites, Wales and Northern Ireland</a>, <a href="https://www.scotmt.scot.nhs.uk/specialty/specialty-programmes/national/vascular-surgery/">Scottish vascular units</a>, <a href="https://getinvolved.gmintegratedcare.org.uk/en-GB/projects/cardiac">Greater Manchester cardiac</a>, <a href="https://www.pressandjournal.co.uk/fp/news/7114887/nhs-highland-whistleblowers-patient-safety-complaints-upheld/">NHS Highland vascular</a>, <a href="https://www.stgeorges.nhs.uk/service/cardiovascular/vascular/">St George’s</a>, <a href="https://www.guysandstthomas.nhs.uk/referral-guide/vascular-surgery">Guy’s and St Thomas’</a>, <a href="https://www.royalfree.nhs.uk/services/vascular-surgery">Royal Free</a>, <a href="https://www.imperial.nhs.uk/our-services/surgery/vascular-surgery">Imperial</a>, <a href="https://www.lnwh.nhs.uk/west-london-vascular-and-interventional-centre/">London North West</a>, <a href="https://www.uclh.nhs.uk/our-services/find-service/cardiac-services/thoracic-surgery">UCLH</a>, <a href="https://www.rbht.nhs.uk/our-services/clinical_support/critical-care-and-anaesthesia/ecmo-and-severe-respiratory-failure-service/joint-acute-aortic-dissection-referrals">Brompton and Harefield</a>, <a href="https://pypi.org/project/stroke-maps/">Stroke teams (stroke-maps, MIT licence)</a>, <a href="https://www.ekhuft.nhs.uk/news/build-preparations-to-get-underway-for-hyper-acute-stroke-unit/">East Kent stroke move</a>, <a href="https://www.haveyoursay.hduhb.wales.nhs.uk/clinical-services-plan-phase-2-stroke-services">Hywel Dda stroke plan</a>, <a href="https://lincolnshire.moderngov.co.uk/documents/s66337/06%20Lincolnshire%20Acute%20Service%20Review%20-%20Stroke%20Services%20Implementation%20Update.pdf">Lincolnshire stroke</a>, <a href="https://www.bedfordshirehospitals.nhs.uk/our-services/vascular/">Bedfordshire vascular</a>, <a href="https://blackcountryvascularnetwork.co.uk/">Black Country vascular</a>, <a href="https://www.uhd.nhs.uk/services/vascular-surgery">Dorset and Wiltshire vascular</a>, <a href="https://www.lancsteachinghospitals.nhs.uk/our-services?service=64">Lancashire vascular</a>, <a href="https://bset.co.uk/media/xlsmhxq5/addenbrookes-cambridge-2021.pdf">Cambridge vascular</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5696921/">Bristol and Bath vascular</a>, <a href="https://www.england.nhs.uk/north-east-yorkshire/wp-content/uploads/sites/49/2019/08/vascular-consultation-document-full.pdf">Yorkshire vascular</a>, <a href="https://www.newcastle-hospitals.nhs.uk/services/vascular-surgery/">Newcastle vascular</a>, <a href="https://www.kch.nhs.uk/news/15-years-of-major-trauma-at-kings/">King’s trauma network</a>, <a href="https://www.kmcc.nhs.uk/s3/assets/kmcc-lung-poc-final-v7.0-.docx-22.02.23..pdf">Kent lung pathway</a>, <a href="https://www.medway.nhs.uk/services/vascular-surgery/">Kent and Medway vascular</a>, <a href="https://www.guysandstthomas.nhs.uk/referral-guide/heart-cardiac-surgery">Guy’s and St Thomas’ cardiac</a>, <a href="https://www.guysandstthomas.nhs.uk/referral-guide/thoracic-surgery">Guy’s and St Thomas’ thoracic</a>, <a href="https://www.ekhuft.nhs.uk/news/mechanical-thrombectomy-suite-allows-patients-to-have-life-saving-treatment-locally/">Canterbury thrombectomy</a>. Transplant centres are from NHS Blood and Transplant, and ECMO centres from the Association of Chartered Physiotherapists in Respiratory Care. Postcode positions are from 2016 open data.</p>
+</details></section></main>
+<script>{
+const $=i=>document.getElementById(i),SV=['Cardiac','Thoracic','Vascular','Neurosurgery','Major trauma','Stroke unit','Thrombectomy','ECMO','Transplant'];
+const LONG=['Cardiac surgery','Thoracic surgery','Vascular surgery','Neurosurgery','Major trauma centre','Stroke unit','Stroke thrombectomy','Respiratory ECMO','Heart or lung transplant','Aortic dissection','General medicine','General surgery','Critical care'];
+const GEN=[['Ask the switchboard for the on-call medical registrar.'],['Ask the switchboard for the on-call general surgical registrar.'],['Ask the switchboard for the on-call critical care consultant or registrar.']];
+const ASK=['Ask the switchboard for the on-call cardiac surgical registrar.','Ask the switchboard for the on-call thoracic surgical registrar.','Ask the switchboard for the on-call vascular registrar.','Ask the switchboard for the on-call neurosurgical registrar.','Ask the switchboard for the trauma team leader.','Ask the switchboard for the on-call stroke team.','Ask the switchboard for the on-call stroke team.','Ask the switchboard for the on-call ECMO team, and confirm this is your region’s centre.','Ask the switchboard for the transplant coordinator, and check it covers the organ needed.'];
+const ORDER=[9,0,1,2,3,4,5,6,7,8];
+let H=[],by={},cur=null,need=-1,wide=false,shown=12,SHAPES=[];const on=new Set(),SEC={},OUT={};
+const AREA={NC:'North Central',NE:'North East',NW:'North West',SE:'South East',SW:'South West',KM:'Kent and Medway'};
+const VASC={stt:['07717 513348','On-call vascular registrar for threat to life or limb. Then complete the Referapatient form.',1]};
+const AAD={
+NW:['har','01895 823737','Joint rota for Harefield, Hammersmith and Royal Brompton. Ask for the on-call specialist aortic surgeon, who will name the receiving site.'],
+SE:['stt','020 7188 7188','King’s and St Thomas’ have run a joint 24-hour dissection rota (published 2019). Ask for the on-call cardiac surgeon and confirm which site is receiving. King’s: 020 3299 9000.'],
+SW:['stg','020 8672 1255','Ask for the on-call cardiac surgeon. No published dissection rota was found for this area.'],
+NE:['sbh','020 7377 7000','St Bartholomew’s has 24/7 emergency aortic surgeons supporting north and east London. Ask for the on-call cardiac surgeon. Alternative switchboard: 020 3416 5000.']};
+AAD.NC=AAD.NE;AAD.KM=['stt','020 7188 7188','Kent and Medway’s vascular pathway sends thoracic aortic emergencies to St Thomas’. Ask for the on-call cardiac surgeon, or call the on-call vascular registrar on 07717 513348.'];
+const load=t=>{let pl='';for(const r of t.trim().split('\n').slice(1)){const[k,a,o,b]=r.split(',');if(b)pl=b=='-'?'':b;SEC[k]={la:+a,lo:+o,b:pl.replace('*','')};(OUT[k.split(' ')[0]]??=[]).push(SEC[k])}};
+const mid=a=>a.map(Number).sort((x,y)=>x-y)[a.length>>1];
+const km=(a,b)=>Math.hypot((a.la-b.la)*111.2,(a.lo-b.lo)*111.3*Math.cos((a.la+b.la)*Math.PI/360));
+const X=o=>(o+8.7)*100,Y=l=>(76-Math.log(Math.tan(Math.PI/4+l*Math.PI/360))*180/Math.PI)*100;
+const dist=d=>d<.05?'On site':d<1?'Under 1 km':Math.round(d)+' km';
+const tel=(n,ok=1)=>!n?'<span class="tel soft" style="font-size:16px;font-weight:500">Number not listed</span>':`<a class="tel" href="tel:${n.replace(/ /g,'')}">${n}</a>${ok?'':' <span class="soft s">confirm</span>'}`;
+const tags=h=>h.s.some(x=>x)?`<div class="tags">${SV.map((s,i)=>h.s[i]?`<span class="tag${h.s[i]==1?'':' q'}">${s}${h.s[i]==1?'':': confirm'}</span>`:'').join('')}</div>`:'<p class="soft s">None of the nine services on site.</p>';
+const norm=t=>t.toLowerCase().replace(/[’‘'.,]/g,'').replace(/\bsaint\b/g,'st').replace(/\s+/g,' ').trim();
+const ALIAS={qmc:'queens medical',jr:'john radcliffe',mri:'manchester royal infirmary',bri:'bristol royal infirmary',rvi:'royal victoria infirmary',lgi:'leeds general',qeuh:'queen elizabeth university hospital',rie:'royal infirmary of edinburgh',gri:'glasgow royal',uhw:'university hospital of wales',lhch:'liverpool heart',qe:'queen elizabeth',qeh:'queen elizabeth',barts:'st bartholomew',gstt:'st thomas',tommys:'st thomas',uclh:'university college hospital',rfh:'royal free',cxh:'charing cross',bch:'heartlands',nnuh:'norfolk and norwich',rcht:'royal cornwall',ruh:'royal united',uhcw:'university hospital coventry',pruh:'princess royal university',rlh:'royal london',kch:'kings college',nph:'northwick',qeqm:'queen mother',jcuh:'james cook',ngh:'northern general'};
+const parse=t=>{
+ const u=t.toUpperCase().replace(/[^A-Z0-9 ]/g,'').trim().replace(/\s+/g,' '),c=u.replace(/ /g,'');let out,sec,m;
+ if(m=c.match(/^([A-Z]{1,2}\d[A-Z\d]?)(\d)[A-Z]{2}$/)){out=m[1];sec=m[2]}
+ else if(m=u.match(/^([A-Z]{1,2}\d[A-Z\d]?) (\d)[A-Z]?$/)){out=m[1];sec=m[2]}
+ else if(/^[A-Z]{1,2}\d[A-Z\d]?$/.test(c)){out=c}
+ else{
+  const n=norm(t);if(n.length<2||/\d/.test(n))return{err:'That does not look like a postcode. Try NG9 1AA, NG9 1 or NG9, or type a hospital name.'};
+  const w=(ALIAS[n]||n).split(' '),hit=H.filter(h=>{const x=' '+norm(h.n+' '+(h.a||'')+' '+(h.t||''));return w.every(z=>x.includes(' '+z))}),ex=hit.filter(h=>norm(h.n.split(',')[0])==(ALIAS[n]||n)||norm(h.n)==(ALIAS[n]||n));
+  const l=ex.length==1?ex:hit;
+  return !l.length?{err:'No hospital matches that. Try part of the name or the town, or use a postcode.'}:l.length>1?{pick:l}:at(l[0]);
+ }
+ if(sec&&SEC[out+' '+sec])return{...SEC[out+' '+sec],lab:out+' '+sec,ni:out.startsWith('BT')};
+ const o=OUT[out];if(!o)return{err:`${out} is not a UK postcode district in this tool.`};
+ return{la:mid(o.map(x=>x.la)),lo:mid(o.map(x=>x.lo)),b:o[0].b,lab:out,ni:out.startsWith('BT'),rough:sec?`Sector ${out} ${sec} was not found, so this uses the middle of ${out}.`:`Using the middle of ${out}. Add the next digit for a closer match.`};
+};
+const at=h=>({la:h.la,lo:h.lo,lab:h.n.split(',')[0],at:h,ni:h.nat=='N'});
+const near=(p,f)=>H.filter(h=>f(h)&&(h.nat=='N')==p.ni).map(h=>({h,d:km(p,h)})).sort((a,b)=>a.d-b.d);
+// one entry per service: centre, number, who to ask, why this one, other options
+const calc=p=>{
+ const ed=near(p,h=>h.ed),L=p.at||ed[0].h,R=SV.map((_,i)=>{
+  const f=h=>h.s[i]==1;let u=near(p,f),sea='';
+  if(!u.length){u=near({...p,ni:false},f);sea='None in Northern Ireland. Nearest in Great Britain in a straight line. '}
+  const lk=L.net?.[i],h=lk?by[lk[0]]:L.s[i]==1?L:u[0].h;
+  const why=sea||(h==L?`On site at ${L.n.split(',')[0]}.`:lk?(lk[1]?`Named link for ${L.n.split(',')[0]}.`:`Likely hub. Confirm it takes ${L.n.split(',')[0]} patients.`):u.length==1?'The only listed unit in Northern Ireland.':'Nearest unit, not a confirmed network link.');
+  const v=i==2&&VASC[h.id]||[h.ph,ASK[i],h.ok];
+  return{i,h,d:km(p,h),num:v[0],ask:v[1],ok:v[2],why,q:L.s[i]==2?`${L.n.split(',')[0]} itself is marked “confirm” for this.`:'',alt:u.filter(x=>x.h!=h).slice(0,2),note:h!=L&&h.note||''};
+ });
+ const A=L.area&&AAD[L.area],c=R[0];
+ R[9]=A?{i:9,h:by[A[0]],d:km(p,by[A[0]]),num:A[1],ok:1,ask:A[2],why:`Based on ${L.n} being in ${AREA[L.area]}${L.area=='KM'?'':' London'}.`,q:'',alt:near(p,h=>h.s[0]==1&&h!=by[A[0]]).slice(0,2),note:''}:{...c,i:9,ask:'Ask the switchboard for the on-call cardiac surgeon.',why:(c.h==L?'On site.':'Nearest cardiac surgery unit.')+' No regional dissection rota is held here for this area.'};
+ const G=ed[0].h;GEN.forEach((g,j)=>{R[10+j]={i:10+j,h:G,d:ed[0].d,num:G.ph,ok:G.ok,ask:g[0]+' To send a patient back, the site or bed manager arranges the bed.',why:'Nearest hospital with an emergency department. Confirm the service is on site and a bed is available.',q:'',alt:ed.slice(1,3),note:G.note}});
+ return{p,ed,L,R};
+};
+const opts=a=>a.map(x=>`<div><div class="r"><span>${x.h.n}</span><span class="soft s">${dist(x.d)}</span></div>${tel(x.h.ph,x.h.ok)}</div>`).join('');
+const hot=window.claude?.hot;
+const draw=()=>{
+ const r=calc(cur),{p,ed,L,R}=r,E=ed.filter(x=>x.h!=L),close=!p.at&&ed[1].d-ed[0].d<1;
+ $('msg').textContent=p.at?`From ${L.n}.`:`${p.lab}${p.b?', '+p.b:''}. ${p.rough||''}`;
+ const x=R[need];$('hero').hidden=!x;
+ if(x)$('hero').innerHTML=`<p class="lab">${LONG[need]}</p><p class="name">${x.h.n}</p>${tel(x.num,x.ok)}<p>${x.ask}</p>${need<10&&x.h!=L?`<p>${L.n.split(',')[0]}, the ${p.at?'hospital you entered':'patient’s local hospital'}, ${L.s[need==9?0:need]==2?'may have this on site. Confirm.':`is not listed as having ${need==9?'cardiac surgery':'this'} on site.`}</p>`:''}<p class="s">${dist(x.d)}${x.d<.05?'':' away'}. ${x.why} ${x.q}${need==9?' Follow your own hospital’s dissection pathway first.':''}${need==5||need==6||need==4?' New emergencies go by 999 and the ambulance pathway.':''}</p>${x.note?`<p class="s warn">${x.note}</p>`:''}<button class="act" id="outline" type="button" style="margin-top:14px">Copy referral outline</button>${x.alt.length?`<p class="s" style="margin-top:16px"><b>Next options</b></p><div class="opt">${opts(x.alt)}</div>`:''}`;
+ $('local').innerHTML=`<p class="lab">${p.at?'Your hospital':'Local hospital for '+p.lab}</p><p class="name">${L.n}</p><p class="soft">${[L.t,L.a,L.pc].filter(Boolean).join(', ')}${p.at?'':'. '+dist(ed[0].d)+' away'}</p>${tel(L.ph,L.ok)}${tags(L)}${L.note?`<p class="s" style="margin-top:8px">${L.note}</p>`:''}<p class="s soft" style="margin:10px 0 12px">${close?`<b>Close call:</b> ${ed[1].h.n} is almost as near (${dist(ed[1].d)}, ${ed[1].h.ph||'number not listed'}).`:`Next nearest emergency department: ${E[0].h.n}, ${dist(E[0].d)}, ${E[0].h.ph||'number not listed'}.`}</p><button class="act" id="copy" type="button">Copy summary</button>`;
+ $('rh').textContent=x?'Everything else':'Refer to';
+ const here=ORDER.filter(i=>i!=need&&i<9&&R[i].h==L);
+ $('refer').innerHTML=(here.length?`<article><p><b>On site at ${L.n.split(',')[0]}:</b> ${here.map(i=>LONG[i].toLowerCase().replace('ecmo','ECMO')).join(', ')}.</p>${here.includes(6)&&L.note.includes('hrombectomy')?`<p class="s warn">${L.note}</p>`:''}</article>`:'')+ORDER.filter(i=>i!=need&&!here.includes(i)).map(i=>{const x=R[i];return`<article><div class="r"><span class="lab">${LONG[i]}</span><span class="soft s">${dist(x.d)}</span></div><h3>${x.h.n}</h3><p class="soft s">${x.why} ${x.q}</p>${i==6&&x.note.includes('hrombectomy')?`<p class="s warn">${x.note}</p>`:''}<div class="r" style="align-items:center"><span>${tel(x.num,x.ok)}</span><span><button class="link s" type="button" data-more="${i}" aria-expanded="false">Who to ask</button></span></div><div hidden><p class="s">${x.ask}</p>${x.note&&!(i==6&&x.note.includes('hrombectomy'))?`<p class="s warn">${x.note}</p>`:''}${x.alt.length?`<p class="s" style="margin-top:8px"><b>Next options</b></p><div class="opt">${opts(x.alt)}</div>`:""}</div></article>`}).join('');
+ const clip=async(b,t,l)=>{try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Copy was blocked'}setTimeout(()=>{b.textContent=l},1800)};
+ if(x)$('outline').onclick=e=>clip(e.target,`REFERRAL: ${LONG[need]}\nTo: ${x.h.n}, ${x.num||'number not listed'}\n${p.at?'From':'Patient’s local hospital'}: ${L.n}\nPatient area: ${p.at?'':p.lab}\n\nReferring hospital, team and contact:\nConsultant:\nDiagnosis:\nTreatment so far, with dates:\nReason for referral or transfer:\nCurrent condition and observations:\nLines, drains and oxygen:\nInfection status:\nMedicines, including anticoagulation:\nEscalation status:\nFollow-up plan:\nAccepted by, with time:`,'Copy referral outline');
+ $('copy').onclick=e=>{const one=i=>`${LONG[i]}: ${R[i].h.n}, ${R[i].num||'number not listed'}`;const t=[p.at?`From: ${L.n}`:`Postcode ${p.lab}${p.b?` (${p.b})`:''}\nLocal hospital: ${L.n}, ${L.ph||'number not listed'}`,...(x?[one(need),R[need].ask,...x.alt.map(a=>`Next option: ${a.h.n}, ${a.h.ph||'number not listed'}`)]:ORDER.map(one)),'Confirm numbers and pathway locally.'].join('\n');
+  clip(e.target,t,'Copy summary')};
+ list();map(r);
+};
+$('refer').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(!b)return;const d=b.closest('article').lastElementChild;d.hidden=!d.hidden;b.setAttribute('aria-expanded',!d.hidden);b.textContent=d.hidden?'Who to ask':'Close'});
+const list=()=>{
+ $('chips').innerHTML=SV.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="${on.has(i)}">${s}</button>`).join('')+`<button type="button" data-i="9" aria-pressed="${on.has(9)}">Include none of these</button>`;
+ const q=norm($('q').value),n=$('nat').value,f=[...on].filter(i=>i<9);
+ const a=H.filter(h=>(f.length?f.every(i=>h.s[i]):on.has(9)||h.s.some(x=>x))&&(!n||h.nat==n||(n=='E'&&h.nat=='L'))&&(!q||norm(h.n+' '+(h.a||'')+' '+(h.t||'')+(h.nat=='L'?' London':'')).includes(q))).map(h=>({h,d:km(cur,h)})).sort((x,y)=>x.d-y.d);
+ const qn=a.filter(x=>f.some(i=>x.h.s[i]==2)).length;
+ $('count').textContent=a.length?`${a.length} hospital${a.length>1?'s':''}, nearest to ${cur.lab} first.${qn?` ${qn} to confirm.`:''}`:'No hospital matches. Remove a service or shorten the name.';
+ $('all').innerHTML=a.slice(0,shown).map(({h,d})=>`<article><div class="r"><h3>${h.n}</h3><span class="soft s">${dist(d)}</span></div><p class="soft s">${[h.t,h.a,h.pc].filter(Boolean).join(', ')}</p>${tel(h.ph,h.ok)}${tags(h)}${h.note?`<p class="s soft" style="margin-top:6px">${h.note}</p>`:''}</article>`).join('');
+ $('more').hidden=a.length<=shown;$('more').textContent=`Show more (${a.length-shown} left)`;
+};
+const map=r=>{
+ const el=$('map'),W=el.clientWidth||360,HT=el.clientHeight||330,x=r.R[need],sv=need==9?0:need,gen=need>9;
+ const hits=[...new Set(x?[r.L,x.h,...x.alt.map(a=>a.h)]:[r.L,...r.R.slice(0,7).filter(z=>z.d<250).map(z=>z.h)])],lit=h=>gen?h.ed:x?h.s[sv]==1:h.s.includes(1);
+ $('key').innerHTML=`<i class="f"></i>${gen?'Emergency department':x?SV[sv]:'Inpatient unit'}<br><i></i>${gen?'No emergency department':(x?'Not on site':'None')+', or to confirm'}`;
+ const pts=wide?[[60,60],[1040,2010]]:[r.p,...hits].map(h=>[X(h.lo),Y(h.la)]);
+ let x0=Math.min(...pts.map(a=>a[0])),x1=Math.max(...pts.map(a=>a[0])),y0=Math.min(...pts.map(a=>a[1])),y1=Math.max(...pts.map(a=>a[1]));
+ const pad=wide?10:70,k=Math.min((W-2*pad)/Math.max(x1-x0,4),(HT-2*(wide?20:58))/Math.max(y1-y0,4)),cx=(x0+x1)/2,cy=(y0+y1)/2;
+ const sx=x=>(x-cx)*k+W/2,sy=y=>(y-cy)*k+HT/2-(wide?0:12),q=h=>[sx(X(h.lo)),sy(Y(h.la))],[px,py]=q(r.p);
+ el.setAttribute('viewBox',`0 0 ${W} ${HT}`);
+ let s=`<g transform="translate(${W/2-cx*k} ${HT/2-(wide?0:12)-cy*k}) scale(${k})">${SHAPES.filter(p=>k>5||p.k=='uk').map(({d})=>`<path d="${d}" fill="var(--land)" stroke="var(--band)" stroke-width="${wide?.4:1.3}" vector-effect="non-scaling-stroke"/>`).join('')}</g>`;
+ for(const h of hits){const[a,b]=q(h);s+=`<path d="M${px} ${py}L${a} ${b}" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4" opacity=".75"/>`}
+ const boxes=[[px-9,py-9,18,18],[0,HT-52,140,52],[W-120,HT-60,120,60]];
+ for(const h of [...H].sort((a,b)=>hits.includes(a)-hits.includes(b))){const[a,b]=q(h),big=hits.includes(h),un=lit(h);if(big)boxes.push([a-8,b-8,16,16]);
+  s+=`<circle cx="${a}" cy="${b}" r="${wide?(big?5:un?3.2:1.4):big?8:5}" fill="${un?'#ff5148':'var(--band)'}" stroke="#fff" stroke-width="${wide?(big?1.6:un?.8:.6):big?2.5:1.3}"><title>${h.n}</title></circle>`}
+ s+=`<rect x="${px-6}" y="${py-6}" width="12" height="12" transform="rotate(45 ${px} ${py})" fill="#ffc14d" stroke="#10201f" stroke-width="1.5"/>`;
+ const hit=(a,b)=>Math.max(0,Math.min(a[0]+a[2],b[0]+b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[1]+a[3],b[1]+b[3])-Math.max(a[1],b[1]));
+ const short=h=>h.n.replace(/ University Hospital| Hospital(?!s)|University Hospital |/g,'').split(',')[0].replace('National for Neurology and Neurosurgery','Queen Square').replace('The ','');
+ for(const h of wide?[r.p]:r.p.at?hits:[r.p,...hits]){const t=h.lab&&!h.at?h.lab:h.at?short(h.at):short(h),[a,b]=q(h),w=t.length*7.4+8;let best,bs=1e9;
+  for(const[c,d]of[[12,-9],[-12-w,-9],[-w/2,-29],[-w/2,11],[10,-26],[10,9],[-10-w,-26],[-10-w,9],[-w/2,-44],[-w/2,28]]){const z=[a+c,b+d,w,18];let v=boxes.reduce((n,o)=>n+hit(z,o),0);if(z[0]<4||z[0]+w>W-4||z[1]<4||z[1]>HT-20)v+=900;if(v<bs-.5){bs=v;best=z}}
+  boxes.push(best);s+=`<text x="${best[0]+4}" y="${best[1]+14}" font-size="14" font-weight="600" fill="${h.lab?'#ffd27a':'#fff'}" stroke="var(--band)" stroke-width="4" paint-order="stroke" stroke-linejoin="round">${t}</text>`}
+ el.innerHTML=s;$('zoom').textContent=wide?'Zoom to result':'Whole UK';
+};
+const blank=b=>{$('res').hidden=b;$('dir').hidden=b};
+const show=p=>{$('pick').innerHTML='';blank(false);cur=p;wide=false;draw();return true};
+let picks=[];
+const go=t=>{const p=parse(t);$('pick').innerHTML='';
+ if(p.pick){blank(true);picks=p.pick.slice(0,12);$('msg').textContent=`${p.pick.length} hospitals match.${p.pick.length>12?' Showing 12. Add another word to narrow it.':' Choose one.'}`;$('pick').innerHTML=picks.map((h,i)=>`<button type="button" data-p="${i}">${h.n}</button>`).join('');return true}
+ if(p.err){$('msg').textContent=p.err;blank(true);return false}
+ return show(p)};
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const h=picks[b.dataset.p];$('pc').value=h.n;show(at(h))}});
+$('f').addEventListener('submit',e=>{e.preventDefault();if(go($('pc').value))$('pc').blur()});
+const op=i=>`<option value="${i}">${LONG[i]}</option>`;
+$('need').innerHTML='<option value="-1">Need: show all</option><optgroup label="Local hospital care">'+[10,11,12].map(op).join('')+'</optgroup><optgroup label="Specialist service">'+ORDER.map(op).join('')+'</optgroup>';
+$('need').addEventListener('change',()=>{need=+$('need').value;if($('pc').value.trim()&&($('res').hidden||!cur.ex))go($('pc').value);else if(cur&&!$('res').hidden){wide=false;const m=$('msg').textContent;draw();if(cur.ex)$('msg').textContent=m}});
+$('zoom').addEventListener('click',()=>{wide=!wide;map(calc(cur))});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);shown=12;list();$('chips').querySelector(`[data-i="${i}"]`).focus()}});
+$('q').addEventListener('input',()=>{shown=12;list()});$('nat').addEventListener('change',()=>{shown=12;list()});$('more').addEventListener('click',()=>{shown+=24;list()});
+let lw=0;new ResizeObserver(()=>{const w=$('map').clientWidth;if(cur&&w&&w!=lw){lw=w;map(calc(cur))}}).observe($('map'));
+const start=d=>{need=d?.need??-1;$('need').value=need;for(const i of d?.on||[])on.add(i);$('q').value=d?.q||'';$('nat').value=d?.n||'';const t=d?.t||'';$('pc').value=t;if(!t||!go(t)){show({...parse('NG9 1'),ex:1});$('msg').textContent='Showing an example, NG9 1. What you type is not saved or sent.'}};
+hot?.snapshot?.(()=>({t:$('pc').value,need,on:[...on],q:$('q').value,n:$('nat').value}));
+const get=u=>fetch(u).then(x=>{if(!x.ok)throw 0;return x});
+Promise.all([get('postcodes.csv').then(x=>x.text()),get('hospitals.json').then(x=>x.json()),get('map.json').then(x=>x.json()).catch(()=>[])]).then(([a,h,m])=>{load(a);SHAPES=m;H=h.map(x=>({ok:0,ed:0,ph:'',note:'',...x}));by=Object.fromEntries(H.map(x=>[x.id,x]));hot?.ready?hot.ready(start):start(hot?.data)}).catch(()=>{$('msg').textContent='The hospital data did not load. Reload the page to try again.'});
+}</script></body></html>
