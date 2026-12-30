@@ -598,7 +598,7 @@
   "q": "What are the HRS 2017 class I indications for lead extraction for infection?",
   "a": "- **Definite CIED system infection**: complete removal (I B-NR); within **3 days** linked to lower mortality\n- **Valve endocarditis** even without lead involvement (I B-NR)\n- **Persistent/recurrent bacteraemia** or fungaemia without other source (I B-NR)\n- Epicardial leads with pus around intrathoracic part (I C-EO)\n- LVAD + CIED infection: remove CIED\n- **Erosion** = whole system; superficial incisional infection alone is not",
   "sec": "Transvenous lead extraction: HRS 2017 indications, EHRA 2018 definitions, ELECTRa outcomes and surgical back-up",
-  "src": "HRS 2017 lead extraction consensus 8.2.2",
+  "src": "HRS 2017 lead extraction consensus (replaced by HRS 2026: see the newer cards)",
   "tag": "guideline"
  },
  {
@@ -612,7 +612,7 @@
   "q": "What are the HRS 2017 non-infective indications for lead extraction?",
   "a": "- Class I: **thromboembolism** from lead thrombus; **SVC stenosis/occlusion** blocking a needed lead or for stenting; **life-threatening arrhythmia** from retained lead\n- IIa: severe chronic pain; ipsilateral occlusion needing access; **>4 leads one side or >5 through SVC**; malignancy treatment; abandoned lead interfering\n- IIb: recalled lead; to allow MRI; normally functioning lead\n- Radiotherapy: relocate if in beam; >10 MV neutrons concern",
   "sec": "Transvenous lead extraction: HRS 2017 indications, EHRA 2018 definitions, ELECTRa outcomes and surgical back-up",
-  "src": "HRS 2017 lead extraction consensus section 9",
+  "src": "HRS 2017 lead extraction consensus (replaced by HRS 2026: see the newer cards)",
   "tag": "guideline"
  },
  {
@@ -1036,17 +1036,17 @@
   "tag": "number"
  },
  {
-  "q": "What does the 2026 lead management update change on infection-related extraction?",
-  "a": "- **Early removal** (<7 days) its own recommendation: 1 B-NR\n- S. aureus bacteraemia: with lead involvement 1 C-LD; persisting **>4 days** 1 B-NR; without conclusive lead infection 2a\n- Gram-negative without pocket/imaging signs: antibiotics alone reasonable (2a)\n- Fungaemia with suspected device involvement: 1\n- Debridement + chronic suppression if prohibitive risk: 2b C-LD\n- Replaces HRS 2017",
-  "sec": "Guideline updates to check (15 December 2026)",
-  "src": "2026 HRS/multisociety lead update via manufacturer summary (secondary; confirm vs paper)",
+  "q": "When must an infected pacemaker or ICD system come out (HRS 2026)?",
+  "a": "- **Pocket infection or erosion** (I)\n- *S. aureus* bacteraemia with lead involvement, or lasting **more than 4 days** (I); unproven lead infection (IIa)\n- Coagulase-negative staphylococci, enterococci or viridans streptococci with a lead vegetation (I); no other source (IIa)\n- Fungaemia with suspected involvement (I)\n- **Within 7 days** (I, B-NR)",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
   "tag": "guideline"
  },
  {
-  "q": "What does the 2026 lead update say about lead-related TR, vegetations and surgical back-up?",
-  "a": "- Severe lead-related TR: removal 2a B-NR; leads across TV before **transcatheter TVR: remove** (1 C-LD); assess TR within 1 year of RV lead\n- Vegetations: transvenous removal reasonable even if large; aspiration >1-2 cm (2b); surgical extraction at very high TV risk (2b)\n- Back-up: **rescue balloon** (1 C-LD); emergency sternotomy and bypass (1 B-NR); EP + surgeon + anaesthetist team; written protocol\n- Pacing-dependent after infected removal: **leadless** (1 C-LD)",
-  "sec": "Guideline updates to check (15 December 2026)",
-  "src": "2026 HRS/multisociety lead update via manufacturer summary (secondary; confirm vs paper)",
+  "q": "What does HRS 2026 say about tricuspid regurgitation, vegetations and leads?",
+  "a": "- Severe TR caused by a lead: removal IIa; check TR within 1 year of implant (I)\n- **Before a transcatheter tricuspid valve: remove leads** (I)\n- Transvenous removal reasonable even with a larger vegetation (IIa)\n- **Aspiration over 1 to 2 cm: IIa**\n- Open extraction for very high risk, e.g. very large vegetation (IIb)",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
   "tag": "guideline"
  },
  {
@@ -1370,5 +1370,54 @@
   "sec": "HOCM, ventricular aneurysm and rhythm devices: additions from the FRCS Atlas HTML builds",
   "src": "ESC 2023; AHA/ACC 2024; TSRA Clinical Scenarios ch. 67 (via the notes); genes: GeneReviews, Nonsyndromic HCM, 2025",
   "tag": "classification"
+ },
+ {
+  "q": "You are operating for valve endocarditis in a patient with a pacemaker. What happens to the device (HRS 2026)?",
+  "a": "- **Remove the whole system** (I, B-NR), above all with *S. aureus*\n- Still needs pacing: **epicardial system** (I, C-LD)\n- Leave no lead material behind",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "guideline"
+ },
+ {
+  "q": "After an infected device is removed, when can a new one go in?",
+  "a": "- **Pocket only, cultures negative:** at once or later, other side or leadless\n- **Bloodstream, no valve endocarditis:** cultures negative for **72 h**\n- **Valve endocarditis:** at least **14 days** after negative cultures\n- In one series 37% no longer needed a device",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "guideline"
+ },
+ {
+  "q": "How is a pacing-dependent patient bridged after infected device removal?",
+  "a": "- Active-fixation lead with an external generator (I): stable for weeks, allows walking\n- Or a **leadless pacemaker** (I)\n- Epicardial system only if already having surgery; otherwise benefit not established (IIb)",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "guideline"
+ },
+ {
+  "q": "Lead extraction: the pressure drops. What do you do?",
+  "a": "- Stop pulling; **TOE**, and screen the right chest\n- **SVC tear:** inflate the balloon (I)\n- **Tamponade:** drain only if it does not delay surgery (I)\n- Not controlled: **sternotomy, bypass, repair** (I)\n- Check the tricuspid valve before leaving (IIa)",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "emergency"
+ },
+ {
+  "q": "What must be in place before a lead extraction starts?",
+  "a": "- General anaesthetic with a tube, arterial line, femoral venous sheath (I)\n- **Stiff wire beyond the SVC** and balloon ready if injury is a concern (IIa)\n- Surgeon, cardiac anaesthetist, perfusionist, bypass circuit, blood\n- Written protocol (I)",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "technique"
+ },
+ {
+  "q": "How do you deal with device leads at heart transplant or tricuspid surgery (HRS 2026)?",
+  "a": "- Remove **all** lead material (I)\n- Cut leads **as high as possible in the SVC**; leave the device and proximal leads in the pocket\n- Extract the remnants by the usual route **before discharge**\n- Up to 39% are otherwise left with remnants",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the PREDICT-SAB score?",
+  "a": "- *S. aureus* bacteraemia with a device and no pocket signs\n- Bacteraemia **4 days or more: 5**; pacemaker: **4**; more than one device procedure: **3.5**\n- Score 0: about **7%** risk of device infection; 12.5: **84%**",
+  "sec": "HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)",
+  "src": "HRS and others 2026, Heart Rhythm 2026;23:e1716, read from the full paper",
+  "tag": "score"
  }
 ]

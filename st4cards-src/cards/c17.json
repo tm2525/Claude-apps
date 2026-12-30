@@ -854,10 +854,10 @@
   "tag": "guideline"
  },
  {
-  "q": "What new HIT, postoperative AF and AKI guidance should be checked against the critical care notes?",
-  "a": "- **AATS 2026 HIT**: HIT ~1% of cardiac operations; **biphasic** platelet fall (recovery ~day 4, second fall days 5-7) → 4Ts, stop heparin, test; immunoassay false positives **60-80%** after cardiac surgery (not graded)\n- **STS 2026 POAF**: anticoagulation **IIb**, individualised, not routine\n- **KDIGO 2026 draft**: biomarker-based definitions and AKD framework; not final, 2012 stands",
+  "q": "Which HIT, postoperative AF and AKI documents of 2026 affect the critical care notes?",
+  "a": "- **AATS 2026 HIT** (read in full): no 4Ts before day 5; look for a second platelet fall\n- **STS 2026 postoperative AF**: summary only\n- **KDIGO 2026 AKI**: draft only",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "AATS 2026 HIT consensus (abstract/news); STS 2026 POAF (secondary); KDIGO 2026 draft",
+  "src": "AATS 2026 HIT consensus, full text; STS 2026 AF (secondary); KDIGO 2026 draft",
   "tag": "guideline"
  },
  {
@@ -1426,5 +1426,54 @@
   "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
   "src": "Cardiac 17; Spinella 2026, abstract",
   "tag": "trial"
+ },
+ {
+  "q": "Why should you not use the 4Ts score in the first four days after bypass, and what is the exception?",
+  "a": "- A **25 to 50% fall** within 48 to 72 h is expected, so the score overcalls HIT\n- **Exception:** a new clot in a patient given heparin in the **5 to 10 days before surgery**: send an immunoassay at once, no score (I)",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "From day 5 after cardiac surgery, which three findings should make you score the 4Ts?",
+  "a": "- A **second fall of 30% or more** after recovery\n- A count **stuck under 100** that falls a further 30%\n- A **new thrombosis**\nMeasure from the highest count **after** surgery",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "HIT suspected after cardiac surgery: when do you start a non-heparin drug, and when is it reasonable to wait?",
+  "a": "- **Start now:** 4Ts 6 to 8, or OD 1.0 or more, or rapid assay over 1.0 U/mL (I)\n- **May wait:** 4Ts 4 to 5 with no clot, until the immunoassay; and OD 0.40 to 0.99 until the functional assay (IIa)\n- Reason: major bleeding in 36 to 44% on these drugs",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which anticoagulant for HIT after cardiac surgery (AATS 2026)?",
+  "a": "- Unstable, bleeding risk or more procedures: **IV bivalirudin or argatroban** (IIb)\n- Kidneys failing: argatroban, or reduced bivalirudin. Liver failing: bivalirudin\n- Stable: fondaparinux, danaparoid or a DOAC (IIb)\n- **No warfarin** until platelets are above **150** (III); reverse it if already given",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "HIT: how long do you anticoagulate, and when do you give platelets?",
+  "a": "- No clot: until platelets plateau, up to **3 months** (I)\n- Clot: **3 to 6 months** (IIa)\n- Four-limb ultrasound looks for silent DVT (IIa)\n- Platelets only for active bleeding (IIa), not routinely (III)",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "A patient with previous or current HIT needs cardiac surgery. What does AATS 2026 advise?",
+  "a": "- Not an emergency: immunoassay first (I); if HIT confirmed, wait until the **functional assay is negative** (I)\n- **Functional assay negative: use heparin** for bypass, even if the immunoassay is positive (I)\n- Cannot wait and still positive: **bivalirudin**, or heparin after **IVIg or plasma exchange** (IIb)",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "HIT on ECMO or with an Impella: what does AATS 2026 advise?",
+  "a": "- Do not use the 4Ts (III); test if platelets stay low **5 to 14 days** after first heparin (IIa)\n- HIT suspected: switch to a thrombin inhibitor, stop all heparin (I)\n- Impella: **bicarbonate purge** (IIa)\n- No proven need to change a heparin-coated ECMO circuit",
+  "sec": "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
+  "tag": "guideline"
  }
 ]

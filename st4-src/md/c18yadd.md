@@ -708,6 +708,8 @@ The surgical points to check against the full text when it can be read: the clas
 
 Added 21 November 2026 from (1) Kusumoto FM, Schoenfeld MH, Wilkoff BL, et al. 2017 HRS expert consensus statement on cardiovascular implantable electronic device lead management and extraction. Heart Rhythm 2017;14(12):e503–e551; doi:10.1016/j.hrthm.2017.09.001. Read from the full-text PDF (LAHRS copy) by targeted extraction in three parts: sections 7.4, 8.1 to 8.2, 9, 10, 11 and 12 and Tables 3 to 5 (the extraction paraphrased the recommendation wording; classes and levels were asked for explicitly). Section 8.3 on reimplantation was not reached. (2) Bongiorni MG, Burri H, Deharo JC, et al. 2018 EHRA expert consensus statement on lead extraction: recommendations on definitions, endpoints, research trial design, and data collection requirements for clinical scientific studies and registries. Europace 2018;20:1217; doi:10.1093/europace/euy050. Read from the full-text PDF (University of Modena repository copy) by targeted extraction. (3) Auricchio A, Regoli F, Conte G, Caputo ML. Key lessons from the ELECTRa registry in the modern era of transvenous lead extraction. Arrhythm Electrophysiol Rev 2017;6(3):111–113; doi:10.15420/aer.2017.25.1. Read from the online full text (PMC). The ELECTRa paper itself (Bongiorni MG, et al. Eur Heart J 2017;38(40):2995) was not opened; its figures are as this review and the EHRA document quote them.
 
+**HRS 2026 has replaced the HRS 2017 classes below: use "HRS 2026: lead management and extraction" at the end of this tab.** The risk factor and outcome tables here still stand as 2017 data.
+
 This replaces the gap noted in the device section above ("EHRA 2018 and HRS 2017 could not be read"). Note what each document is: **HRS 2017 holds the graded indications**; **EHRA 2018 grades nothing**: it sets definitions, end points and registry data standards. Device infection and endocarditis management are also in the endocarditis tab (ESC 2023).
 
 ### Definitions (EHRA 2018, matching HRS 2017)
@@ -1495,7 +1497,7 @@ Compared with ISHLT 2023 (Cardiac 15): the content largely matches. Grades diffe
 
 Added 15 December 2026 from the guideline currency check (see Guideline check, 15 December 2026). Each item says how its source was read. Nothing here replaces an existing line: the older wording stays until the primary document has been read.
 
-- **HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS 2026 update on lead management and extraction** (Heart Rhythm 2026, doi:10.1016/j.hrthm.2026.04.015). Updated: it replaces HRS 2017. Source: [publisher press release](https://www.elsevier.com/about/press-releases/new-global-consensus-establishes-blueprint-for-holistic-cardiovascular-implantable-electronic-device-lead-management-and-lifelong-patient-safety); [manufacturer summary sheet](https://www.documents.philips.com/assets/20260608/69a1b87a625f4feab525b4630059b6fe.pdf). How read: publisher press release, a hospital news page and a manufacturer's summary of the new and modified recommendations (secondary), through a summarising fetch tool. The Heart Rhythm full text was not read; every class and level below is from the manufacturer summary and needs confirming against the paper.
+- **HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS 2026 update on lead management and extraction** (Heart Rhythm 2026;23:e1716, doi:10.1016/j.hrthm.2026.04.015). It replaces HRS 2017. **Now read from the full paper (30 December 2026): see "HRS 2026: lead management and extraction" in this tab.** One class quoted earlier from a manufacturer's summary was wrong: aspiration of vegetations over 1 to 2 cm is IIa, not IIb.
     - "Transvenous lead extraction: HRS 2017 indications, EHRA 2018 definitions..." (section title): retitle and re-source to the 2026 update once checked.
     - "extraction within 3 days of diagnosis is linked to lower in-hospital mortality": the 2026 update makes early removal a recommendation of its own (1, B-NR); the summary sheet and the news page define early as under 7 days.
     - "Abandoning or removing an unnecessary or non-functional lead are both reasonable (IIa, B-NR)": 2026 leans to removal. Removal over abandonment is reasonable for malfunctioning leads and for superfluous leads at upgrade, downgrade or revision (2a, B-NR each).
@@ -1592,6 +1594,94 @@ Added 18 December 2026. Tests a systematic answer to "the pacing isn't working",
 - Arrest: consistent with the STS consensus (Cardiac 17). Sgarbossa and perforation management are not yet in the notes.
 
 **Current position (checked 18 December 2026).**
-- Lead perforation: not confirmed. The 2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS lead management and extraction update (Cha Y-M et al., Heart Rhythm 2026, doi 10.1016/j.hrthm.2026.04.015; replaces HRS 2017) was reached only through its abstract record and a manufacturer's summary of new and modified recommendations, and neither covers perforation; the journal full text was not accessible. The 2026 update does grade the surgical back-up for extraction (see the vascular injury viva case in Cardiac 11). No other perforation source was searched.
+- Lead perforation: not confirmed. The 2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS lead management and extraction update (Cha Y-M et al., Heart Rhythm 2026, doi 10.1016/j.hrthm.2026.04.015; replaces HRS 2017) has now been read (30 December 2026). It recommends removing a lead that has perforated and is causing pain, bleeding or other complications (I, B-NR); conservative management had more complications than early revision. The 2026 update does grade the surgical back-up for extraction (see the vascular injury viva case in Cardiac 11). No other perforation source was searched.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 67, "Pacemakers – Managing and Troubleshooting", by Jessica G.Y. Luc, Christopher C. Cheung and Jamil Bashir, pp. 524 to 536 (Tobin's uploaded copy, read in full). The chapter's Figure 1 (a decision tree for choosing the mode) is not in the text layer, and two rows of the mode table (DVI, DDDR) are scrambled; they were read from their surviving words.
+
+## HRS 2026: lead management and extraction (read from the full paper, 30 December 2026)
+
+This replaces HRS 2017. It has 108 recommendations from nine societies, including the STS. Literature to December 2024. I read every recommendation, and the infection, extraction, tricuspid and complication sections in full.
+
+### What is new since 2017
+
+- **Infected device: remove within 7 days** (I, B-NR).
+- **Percutaneous aspiration** of vegetations over 1 to 2 cm (IIa, C-LD).
+- **Remove leads before a transcatheter tricuspid valve replacement** (I, C-LD). In 32 patients with jailed leads, 31% had lead problems at a median of 210 days.
+- **Leadless pacemaker** after infected system removal (I, C-LD).
+- **Antibacterial envelope** in high-risk patients (IIa, B-R).
+- Rescue balloon if a vein tears (I, C-LD).
+
+### Infection: when does the whole system come out?
+
+| Situation | Class, level |
+|---|---|
+| Pocket infection or erosion | I, B-NR |
+| *S. aureus* in blood with lead involvement on imaging | I, C-LD |
+| *S. aureus* in blood for more than 4 days | I, B-NR |
+| *S. aureus* in blood, lead infection not proven | IIa, C-LD |
+| Coagulase-negative staphylococci, enterococci or viridans streptococci, with a lead vegetation | I, C-LD |
+| Those organisms, *Pseudomonas* or *Serratia*, no other source | IIa, C-LD |
+| Fungus in blood with suspected device involvement | I, C-LD |
+| Other Gram-negative, no pocket or imaging signs | Antibiotics alone reasonable: IIa, C-LD |
+| **Having surgery for valve endocarditis** | **Remove the whole system: I, B-NR** |
+| LVAD in place | Remove the device, leave the LVAD: IIb, C-LD |
+
+- Two sets of blood cultures before antibiotics (I). TTE first, then TOE if TTE is negative or unclear and suspicion is high (I). PET-CT if echo does not settle it (IIa).
+- Stable pocket infection: it may be reasonable to hold antibiotics until removal, to improve cultures (IIb).
+- Antibiotics after removal: 7 to 14 days for the pocket, 4 to 6 weeks for bloodstream infection (I, C-EO). The text allows 2 weeks for uncomplicated bacteraemia.
+- PREDICT-SAB score: bacteraemia of 4 days or more 5 points, pacemaker 4, more than one device procedure 3.5. A score of 0 means about a 7% risk, 12.5 means 84%.
+
+### Pacing and when to reimplant
+
+| Situation | Advice |
+|---|---|
+| Pacing dependent after removal | Active-fixation lead with an external generator (I, C-LD), or a leadless pacemaker (I, C-LD) |
+| **Needs pacing, at endocarditis surgery** | **Epicardial system (I, C-LD)** |
+| Epicardial system just because of transvenous removal | Benefit not established (IIb, C-LD) |
+| Pocket infection, cultures negative | Reimplant at once or later, on the other side or leadless |
+| Bloodstream infection, no valve endocarditis | After cultures have been negative for 72 hours |
+| With valve endocarditis | At least 14 days after negative cultures |
+
+### Percutaneous or surgical?
+
+- Transvenous removal is reasonable even with a larger vegetation (IIa, C-LD). Clots to the lung are common on CT but rarely matter clinically.
+- **Open surgical extraction may be considered** (IIb, C-LD) for very high transvenous risk: very large vegetation, more than 4 leads, long dwell time, high-risk leads, low BMI, female sex, no previous cardiac surgery.
+- Very large means about 3 to 4 cm: aspirate or operate.
+- **At transplant or tricuspid surgery, take out all lead material** (I, C-LD). Cut the leads as high as possible in the SVC, leave the device in the pocket, and extract the rest before discharge.
+
+### Other reasons to extract
+
+| Reason | Class |
+|---|---|
+| Symptomatic venous stenosis or occlusion; before a stent over a lead; clot on a lead; arrhythmia from a lead; perforation with pain or bleeding | I |
+| Severe TR caused by the lead; severe pocket pain; failed or superfluous lead; to regain access | IIa |
+| Working lead under recall; to allow MRI; device in a radiotherapy field | IIb |
+
+Lead-related TR: check within 1 year of implant (I). Act within 1 to 2 years. After about 7 years the leaflet is often stuck, and taking the lead out may not help.
+
+### The surgeon's job on the day
+
+1. Plan complex cases with the electrophysiologist and cardiac anaesthetist (I, C-LD). Written protocol (I). A room where the chest can be opened at once (I, B-NR).
+2. General anaesthetic with a tube (I, B-NR), arterial line (I), femoral venous sheath (I). Echo throughout if injury is a concern (IIa).
+3. **Stiff wire beyond the SVC before you start**, with a rescue balloon ready (IIa, B-NR). A wire passed after a tear can go out through the hole.
+4. In the room: bypass circuit, sternotomy set, balloon, blood. The team is a surgeon, anaesthetist, perfusionist and scrub staff.
+
+**The pressure drops:**
+
+1. Stop pulling. Look at the echo for tamponade, and screen the right chest for blood.
+2. SVC tear: inflate the balloon to buy time (I, C-LD).
+3. Tamponade: drain it only if that does not delay surgery (I, B-NR).
+4. Not controlled: **sternotomy and bypass, and repair** (I, B-NR).
+5. Check the tricuspid valve before leaving (IIa, B-NR).
+
+Risk factors for perforation in the Canadian series: no previous cardiac surgery, female sex, LVEF 40% or more, lead over 8 years old, more than 2 leads, diabetes. A previous sternotomy makes a tear less likely, but rescue slower.
+
+### Prevention
+
+- One dose of antibiotic before the incision, usually cefazolin (I, A). No extra antibiotics afterwards.
+- Envelope: major infection 0.7% against 1.2% (WRAP-IT).
+- Axillary or cephalic access rather than subclavian (I, B-R). Single-coil ICD lead (I). As few leads as possible (I).
+
+**Say in a viva:** "Infected device: cultures, echo, whole system out within a week at an extraction centre. I want a wire across the SVC and a balloon ready, a bypass circuit in the room and the chest prepared. If the pressure drops, balloon, echo, and a low threshold for sternotomy. If I am already operating for endocarditis, the whole system comes out and I place epicardial wires if pacing is needed."
+
+Source: Cha Y-M, El-Chami MF, Liu CF, et al. 2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on cardiovascular implantable electronic device lead management and extraction. Heart Rhythm 2026;23:e1716-e1792, doi:10.1016/j.hrthm.2026.04.015. Read from the PDF you uploaded: all recommendations, and sections 7 to 11; the sections on lead testing and recalls were only scanned, and the supplementary tables were not read. https://doi.org/10.1016/j.hrthm.2026.04.015

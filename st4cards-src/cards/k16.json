@@ -392,17 +392,17 @@
   "tag": "classification"
  },
  {
-  "q": "What are the Class I indications for lead extraction (HRS 2017)?",
-  "a": "- Definite CIED infection: complete removal (**I B-NR**); within 3 days linked to lower mortality\n- Valve endocarditis even without proven lead involvement (I B-NR)\n- Persistent/recurrent bacteraemia or fungaemia, no other source (I B-NR)\n- Pus around epicardial leads/patches (I C-EO)\n- Lead thrombus embolism; SVC occlusion blocking a needed lead; arrhythmia from retained lead (I C-EO)",
+  "q": "What are the class I indications for lead extraction (HRS 2026)?",
+  "a": "- Pocket infection or erosion; bacteraemia or fungaemia with lead involvement; *S. aureus* for over 4 days\n- **At surgery for valve endocarditis**\n- Symptomatic venous occlusion; clot on a lead; before a stent over a lead\n- Arrhythmia from a lead; perforation with pain or bleeding\n- Before transcatheter tricuspid replacement\n- At transplant or tricuspid surgery: take out all lead material",
   "sec": "Lead extraction",
-  "src": "Cardiac 18; HRS 2017 (2026 update replaces it; not yet checked)",
+  "src": "Cardiac 18; HRS 2026, full paper",
   "tag": "guideline"
  },
  {
-  "q": "What are the IIa/IIb indications for lead extraction and what is not an indication?",
-  "a": "- **IIa:** severe chronic pain; ipsilateral occlusion needing access; **>4 leads one side or >5 through SVC**\n- **IIb:** recalled lead; to allow MRI; working non-recalled lead\n- **Not an indication:** superficial incisional infection alone\n- **Erosion of any part = whole system out**",
+  "q": "What are the IIa and IIb reasons for lead extraction (HRS 2026)?",
+  "a": "- **IIa:** *S. aureus* bacteraemia without proven lead infection; severe TR from the lead; severe pocket pain; failed or superfluous lead; to regain venous access\n- **IIb:** working lead under recall; to allow MRI; device in a radiotherapy field\n- **Erosion of any part = whole system out**",
   "sec": "Lead extraction",
-  "src": "Cardiac 18; HRS 2017",
+  "src": "Cardiac 18; HRS 2026, full paper",
   "tag": "guideline"
  },
  {
@@ -414,16 +414,16 @@
  },
  {
   "q": "What surgical back-up is required for lead extraction and when is open extraction indicated?",
-  "a": "- Surgeon able to open the chest within **5–10 min**; femoral wire for an SVC occlusion balloon; blood in the room\n- Open extraction: failed percutaneous attempt, other cardiac surgery needed, or lead mass **>2.5 cm**\n- SVC tear quoted under **0.5%**; survival 88% with a balloon, 57% without",
+  "a": "- Written protocol, surgeon and perfusionist ready, bypass circuit in the room; **sternotomy within 5 to 10 min** (2017 figure)\n- **Stiff wire past the SVC first**, rescue balloon ready (IIa); inflate for a tear (I)\n- Open extraction: very large vegetation (about 3 to 4 cm), more than 4 leads, long dwell, failed percutaneous attempt, or other surgery needed (IIb)\n- SVC tear under **0.5%**; survival 88% with a balloon, 57% without",
   "sec": "Lead extraction",
-  "src": "Cardiac 18; HRS 2017; Azarrafiy 2019 (abstract)",
+  "src": "Cardiac 18; HRS 2026, full paper; HRS 2017; Azarrafiy 2019 (abstract)",
   "tag": "decision"
  },
  {
   "q": "How long are antibiotics given after lead extraction?",
-  "a": "- Pocket infection: about **2 weeks**\n- Bacteraemia: at least **2 weeks**\n- Endocarditis: **4–6 weeks**",
+  "a": "- Pocket: **7 to 14 days** (7 for erosion, 10 with pus)\n- Bloodstream: **4 to 6 weeks**; 2 weeks may do if uncomplicated\n- Counted after complete removal",
   "sec": "Lead extraction",
-  "src": "Cardiac 18; HRS 2017",
+  "src": "Cardiac 18; HRS 2026, full paper",
   "tag": "number"
  },
  {
@@ -455,10 +455,10 @@
   "tag": "drug"
  },
  {
-  "q": "What are the main changes in the 2026 lead management and extraction update?",
-  "a": "Replaces HRS 2017 (classes from a manufacturer summary; full text not read):\n- **Early removal for infection** is its own recommendation (**1, B-NR**); early = **<7 days**\n- Removal over abandonment reasonable for malfunctioning leads and superfluous leads at upgrade/downgrade/revision (**2a, B-NR** each)",
+  "q": "What are the main changes in the HRS 2026 lead statement?",
+  "a": "- **Infected system out within 7 days** (I)\n- **Aspiration** of vegetations over 1 to 2 cm (IIa)\n- **Leads out before a transcatheter tricuspid valve** (I)\n- **Leadless pacemaker** after infected removal (I)\n- Antibacterial envelope for high-risk patients (IIa)\n- Removal rather than abandoning failed or superfluous leads (IIa)",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "HRS and others 2026, Heart Rhythm, doi 10.1016/j.hrthm.2026.04.015: classes from a manufacturer summary, under 7 days from that and a news page (via the notes); full text not read",
+  "src": "Cardiac 18; HRS 2026, full paper",
   "tag": "guideline"
  },
  {

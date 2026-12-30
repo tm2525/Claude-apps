@@ -532,10 +532,10 @@
   "tag": "classification"
  },
  {
-  "q": "Which HIT guidance updates affect the 4Ts card as of December 2026?",
-  "a": "- **BSH third edition** (Dec 2023) supersedes 2012; adds functional assays, DOACs, IVIG and plasma exchange (full text not read)\n- **AATS 2026** HIT consensus (32 recs): reported HIT ~1% of cardiac operations; biphasic platelet fall prompts 4Ts; immunoassay false-positive **60 to 80%** after cardiac surgery (news only, not class-graded)",
+  "q": "How do AATS 2026 and BSH change the use of the 4Ts after cardiac surgery?",
+  "a": "- **AATS 2026:** not before day 5; then score on a second fall, a count that never recovers, or a new clot\n- Low score excludes HIT (99.8%); intermediate is right in only 14%, high in 64%\n- **EACTS 2024** prefers HIT Expert Probability or Lillo-Le Louët (I B)\n- **BSH third edition** (Dec 2023) replaces 2012; full text not read",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "BSH 3rd ed. landing page; AATS 2026 HIT consensus (abstract and news only)",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text; EACTS 2024; BSH landing page",
   "tag": "guideline"
  }
 ]

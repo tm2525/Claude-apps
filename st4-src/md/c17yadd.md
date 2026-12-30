@@ -1202,7 +1202,7 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **ERC Guidelines 2025 and Resuscitation Council UK Guidelines 2025** (adult advanced life support and special circumstances; published 27 October 2025). Updated: they replace ERC 2015 and ERC 2021. Source: [RCUK special circumstances](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines); [AHA 2025 Highlights PDF](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en). How read: RCUK web pages through a fetch tool that paraphrases; the ERC journal chapter was not opened. The RCUK pages carry no class or level. Verify each number on the RCUK page before it replaces a line.
     - "ERC post-cardiotomy guidance: re-sternotomy within 5 minutes of arrest; defer external CPR up to 1 minute to allow 3 stacked shocks or epicardial pacing; caution against 1 mg IV adrenaline" and "Built on AHA 2015 ... ERC 2015": re-source to ERC/RCUK 2025. The 2025 text, as read: confirm arrest by clinical signs and pulseless pressure waveforms and consider ultrasound for reversible causes; up to 3 consecutive shocks for initial VF/pVT; pause epicardial pacing to look for underlying VF, then pace at maximum output for asystole or extreme bradycardia; resternotomy within 5 minutes, up to 10 days after surgery; internal massage once open; reduce IV adrenaline to 0.05 to 0.1 mg (50 to 100 micrograms); consider ECPR for prolonged resuscitation or after minimally invasive surgery where reopening may be delayed.
     - "arrhythmias and cardiac arrest in LVAD inpatients": RCUK 2025: unresponsive LVAD patient, call the specialist team and troubleshoot the device first; with several rescuers start CPR while restoring the device; a single rescuer may delay CPR up to 2 minutes to restore the device. AHA 2025 (Highlights PDF, class inferred from wording): chest compressions should be performed in unresponsive patients with a durable LVAD and impaired perfusion.
-- **AATS 2026 expert consensus on diagnosis and management of HIT in cardiac surgery patients** (Chatterjee S, Girardi NI, Crow J, et al. J Thorac Cardiovasc Surg, online 4 May 2026, doi:10.1016/j.jtcvs.2026.03.619; 32 recommendations in five domains). New. Affects "postoperative bleeding, re-exploration, VTE prophylaxis and HIT". It is now the only cardiac-surgery-specific HIT document and should be read in full and set beside ASH 2018 and EACTS 2024. Reported by the news article only (not class-graded; do not quote as recommendations): HIT in about 1% of cardiac operations; a biphasic platelet fall (recovery by about day 4, second fall on days 5 to 7) should prompt a 4Ts score, stopping heparin and antibody testing; immunoassay false-positive rates of 60 to 80% after cardiac surgery, so testing and alternative anticoagulation should be more selective than "treat when you send the test". Source: [abstract, repository page](https://anesthesiology.weill.cornell.edu/publications/2026-american-association-for-thoracic-surgery-aats-expert-consensus-document-diagnosis); [news article](https://cardiovascularbusiness.com/topics/clinical/cardiac-surgery/aats-offers-guidance-heart-surgeons-treating-heparin-induced-thrombocytopenia). How read: abstract and one news article. The individual recommendations and classes were not readable.
+- **AATS 2026 expert consensus on diagnosis and management of HIT in cardiac surgery patients** (Chatterjee S, Girardi NI, Crow J, et al. J Thorac Cardiovasc Surg, online 4 May 2026, doi:10.1016/j.jtcvs.2026.03.619; 32 recommendations in five domains). New. Affects "postoperative bleeding, re-exploration, VTE prophylaxis and HIT". It is the only HIT document specific to cardiac surgery. **Now read in full (30 December 2026): see "AATS 2026: heparin-induced thrombocytopenia after cardiac surgery" in Cardiac 17.** In short: no 4Ts score before day 5; from day 5 look for a second fall; at 4 or more stop heparin and send an immunoassay; treat at once if the score is 6 to 8, the assay is strongly positive or there is a clot; delay elective surgery until the functional assay is negative; heparin is then safe for bypass.
 - **STS 2026 guideline on new-onset postoperative AF after cardiac surgery** (Chatterjee S, Grant MC, Hui DS, et al. Ann Thorac Surg 2026;122(2):255-277, doi:10.1016/j.athoracsur.2026.04.002). New. This tab has no graded line on anticoagulation for new postoperative AF. STS 2026, as reported by the trade-press article only: anticoagulation Class IIb, individualised by stroke risk and other indications, not routine. Level not seen. Source: [STS news page](https://www.sts.org/node/8705); [news report](https://cardiovascularbusiness.com/topics/clinical/cardiac-surgery/new-sts-guideline-tackles-prevention-afib-after-cardiac-surgery). How read: STS news pages, an abstract on a repository page and a trade-press report that gives the classes (secondary). Full recommendation table and levels of evidence not read.
 - **KDIGO AKI/AKD guideline, 2026 draft** (public review from 28 March 2026, extended to 11 May 2026; not finalised). Watch note, not a change. KDIGO 2012 staging remains the published standard, so "Acute kidney injury after cardiac surgery: definition, risk and prevention" stays as written. The draft proposes definitions that combine functional criteria with structural biomarkers, and a new AKD framework; no final publication date is given. Source: [KDIGO announcement](https://kdigo.org/kdigo-2026-aki-akd-guideline-draft-available-for-public-review/). How read: KDIGO web pages; the draft PDF was not opened.
 - **Optional new documents with no existing line to change.**
@@ -1210,3 +1210,87 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - ELSO 2025 consensus on nutrition during ECMO (ASAIO J 2026;72:99-110), relevant to "Nutrition and feeding in the cardiac ICU: ESPEN 2023": 25 kcal/kg/day when calorimetry is unavailable, under 70% of target for the first 3 days, protein not above 1.3 g/kg/day. Source: [ELSO PDF](https://www.elso.org/Portals/0/Files/Guideline/2025_elso_consensus_statement_for_the_provision.pdf). How read: ELSO PDF, summarised by a fetch tool.
     - Surviving Sepsis Campaign 2026 (Prescott HC et al., 23 March 2026, doi:10.1007/s00134-026-08361-1; 129 statements, 46 new or revised). Reported by a secondary summary only: NEWS/NEWS2, MEWS or SIRS rather than qSOFA alone for screening; antimicrobials ideally within 1 hour in septic shock; prolonged beta-lactam infusion upgraded to strong; initial MAP about 65 mmHg managed as a range, 60 to 65 suggested in those aged 65 or over; balanced crystalloids; active fluid removal after resuscitation. Source: [ESICM announcement](https://www.esicm.org/?p=449735); [secondary summary](https://epocrates.com/online/article/sepsis-care-gets-sharper-and-more-selective-in-major-2026-guideline-update). How read: announcement and a secondary summary; the guideline itself was not opened.
     - Second Universal Definition of Heart Failure (AHA/ACC/ESC/WHF, announced 29 to 30 June 2026): exists; content not read. Source: [ACC press release](https://www.acc.org/About-ACC/Press-Releases/2026/06/30/17/59/Global-experts-update-heart-failure-definition-to-improve-prevention-diagnosis-and-care). How read: search results only.
+
+## AATS 2026: heparin-induced thrombocytopenia after cardiac surgery (read in full, 30 December 2026)
+
+The first HIT document written for cardiac surgery. 17 experts, 32 statements, 75% agreement needed. Literature to December 2024. Two of the authors wrote the ASH 2018 guideline.
+
+**The idea in one line:** platelets fall in everyone after bypass, so before day 5 do not chase HIT unless there is a new clot. From day 5, look for a **second fall**.
+
+### How often, and when
+
+- HIT follows 0.5 to 3% of cardiac operations. Up to 50% of patients make antibodies, but few get HIT.
+- 30 to 60% of HIT cases have a thrombosis.
+- About 75% start on days 5 to 10. About 10% are early, in patients given heparin in the 5 to 10 days before surgery. 10 to 15% are late.
+- Expected after bypass: a 25 to 50% fall within 48 to 72 hours, recovering by about day 5.
+
+### Diagnosis
+
+| Statement | Class, level |
+|---|---|
+| Daily platelet count while in hospital | I, C-EO |
+| Days 0 to 4: do **not** use the 4Ts score | III, C-EO |
+| Days 0 to 4: new thrombosis **and** heparin in the 5 to 10 days before surgery: send an immunoassay straight away | I, B-NR |
+| Days 5 to 30: score the 4Ts if there is a second fall of 30% or more, **or** a count stuck under 100 that falls a further 30%, **or** a new thrombosis | I, B-NR |
+| Immunoassay available 7 days a week, result within 24 hours | I, C-EO |
+| 4Ts 0 to 3: do not stop heparin, test or treat | III, B-NR |
+| 4Ts 4 or more: stop heparin and send an immunoassay | I, B-NR |
+| 4Ts 4 to 5, no thrombosis: reasonable to wait for the immunoassay before a non-heparin drug | IIa, C-EO |
+| Negative immunoassay, properly timed: stop there | III, B-NR |
+| Positive immunoassay: confirm with a functional assay | I, B-NR |
+| 4Ts 4 to 5, weak positive (OD 0.40 to 0.99), no thrombosis: reasonable to wait for the functional assay | IIa, C-EO |
+| 4Ts 6 to 8, **or** OD 1.0 or more, **or** rapid assay over 1.0 U/mL: treat at full dose now | I, B-NR |
+
+- Measure the fall from the **highest count after surgery**, not the preoperative count.
+- 4Ts: a low score has a negative predictive value of 99.8%. An intermediate score is right in only 14%, a high score in 64%.
+- Why not treat everyone? Major bleeding was 36% in confirmed HIT and 44% in those who turned out not to have it (one cohort, mostly argatroban).
+
+### Treatment
+
+| Statement | Class, level |
+|---|---|
+| Critically ill, bleeding risk or more procedures likely: IV bivalirudin or argatroban | IIb, C-LD |
+| Stable, low bleeding risk: fondaparinux, danaparoid or a DOAC | IIb, B-NR |
+| **No warfarin** until platelets are above 150. If already on it, reverse with IV vitamin K | III, B-NR |
+| Refractory HIT: add IVIg or plasma exchange | IIb, C-LD |
+| Active bleeding: reasonable to pause the anticoagulant | IIa, C-EO |
+| Platelet transfusion: not routinely if not bleeding | III, C-LD |
+| Platelet transfusion: reasonable if actively bleeding | IIa, C-EO |
+| Four-limb ultrasound for silent DVT | IIa, B-NR |
+| No thrombosis: anticoagulate until platelets plateau, up to 3 months | I, B-NR |
+| Thrombosis: 3 to 6 months | IIa, B-NR |
+
+- Choose bivalirudin if the **liver** is failing, argatroban if the **kidneys** are failing. Dose-reduced bivalirudin is also acceptable in renal dysfunction.
+- Argatroban raises the INR, which confuses the change to warfarin.
+- LMWH rather than unfractionated heparin for prophylaxis after surgery lowers the risk of HIT (IIa, B-NR).
+
+### Previous or current HIT and an operation
+
+| Situation | Plan | Class, level |
+|---|---|---|
+| Any history of HIT, not an emergency | Immunoassay first | I, C-EO |
+| Confirmed HIT, can wait | Delay until the **functional assay is negative** (antibodies usually last 60 to 90 days) | I, B-NR |
+| Functional assay positive, cannot wait | Bivalirudin alone, or heparin after IVIg or plasma exchange | IIb, C-LD |
+| Functional assay negative, even if the immunoassay is positive | **Use heparin** for bypass | I, C-LD |
+
+On bypass with a thrombin inhibitor: no heparin-bonded parts where possible, no stagnant blood, ultrafiltration after bypass to clear the drug, circuit blood through the cell saver, citrate rather than heparin flush.
+
+### ECMO and Impella
+
+- Do not use the 4Ts on ECMO after cardiotomy (III, B-NR). Test if platelets stay low 5 to 14 days after first heparin (IIa, B-NR).
+- A thrombin inhibitor from the start is reasonable (IIa, B-NR). If HIT is suspected, switch to one and stop all heparin (I, C-EO).
+- Microaxial pump with suspected HIT: bicarbonate purge rather than heparin (IIa, B-NR).
+- No evidence that a heparin-coated ECMO circuit must be changed.
+
+### Where guidelines disagree
+
+| Point | AATS 2026 | EACTS/EACTAIC 2024 |
+|---|---|---|
+| Score after cardiac surgery | 4Ts, but only from day 5. Says other scores have not done better | HIT Expert Probability or Lillo-Le Louët rather than the 4Ts (I, B) |
+| Surgery that cannot wait | Bivalirudin, or heparin with IVIg or plasma exchange (IIb) | Bivalirudin first (IIa, B); argatroban if renal dysfunction (IIb, C) |
+
+ASH 2018 starts a non-heparin drug earlier in intermediate-probability patients. AATS holds back because bleeding risk is high after surgery.
+
+**Say in a viva:** "A platelet fall in the first four days is expected. I worry about a second fall from day 5, a count that never recovers, or a new clot. I score the 4Ts, and at 4 or more I stop all heparin, including flushes, and send an immunoassay. I treat at once if the score is high, the assay is strongly positive or there is a thrombosis. I avoid warfarin until platelets recover, and I delay elective surgery until the functional assay is negative."
+
+Source: Chatterjee S, Girardi NI, Crow J, et al. 2026 American Association for Thoracic Surgery Expert Consensus Document: diagnosis and management of heparin-induced thrombocytopenia in patients who undergo cardiac surgery. J Thorac Cardiovasc Surg 2026;172:487-509, doi:10.1016/j.jtcvs.2026.03.619. Full text read from the PDF you uploaded; the online appendix was not read. EACTS lines from the notes. https://doi.org/10.1016/j.jtcvs.2026.03.619

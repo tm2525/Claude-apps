@@ -56844,3 +56844,47 @@ def d30_sgs_recur():
         b += T(222, y + 19, n, 'f-s', 'end') + f'<rect x="234" y="{y}" width="{v * 12:.0f}" height="28" rx="4" class="f-b1"/>' + T(244 + v * 12, y + 19, f'{v}% ({m})', 'f-s', 'start')
     b += T(12, 194, 'The price of resection: the worst voice score and the highest operative risk. Not randomised.', 'f-s', 'start')
     return svg(210, b)
+
+
+def d30_hit_path():
+    """AATS 2026 HIT after cardiac surgery: platelet curve and actions."""
+    X = lambda d: 70 + d * 42
+    Y = lambda p: 170 - p * 1.1
+    b = T(12, 22, 'Platelets after bypass: expected dip against HIT', 'f-h', 'start')
+    b += f'<rect x="{X(0)}" y="40" width="{X(4.5) - X(0)}" height="130" class="f-b0"/>' + f'<rect x="{X(4.5)}" y="40" width="{X(10.5) - X(4.5)}" height="130" class="f-warn"/>'
+    b += T((X(0) + X(4.5)) / 2, 58, 'Days 0 to 4: no 4Ts', 'f-s') + T((X(4.5) + X(10.5)) / 2, 58, 'Days 5 to 10: 75% of HIT', 'f-s')
+    b += line(X(0), 170, X(14.6), 170) + line(X(0), 40, X(0), 170)
+    for d in range(0, 15, 2):
+        b += T(X(d), 188, str(d), 'f-s')
+    b += T(X(14.6) + 6, 174, 'day', 'f-s', 'start')
+    pts = lambda L: ' '.join(f'{X(d):.0f},{Y(p):.0f}' for d, p in L)
+    nor = [(0, 85), (1, 55), (2, 45), (3, 50), (4, 62), (5, 78), (7, 92), (10, 102), (14, 106)]
+    hit = [(5, 78), (6, 82), (7, 70), (8, 42), (9, 25), (10, 20)]
+    b += f'<polyline points="{pts(nor)}" fill="none" stroke="#2f7d4f" stroke-width="3"/>' + f'<polyline points="{pts(hit)}" fill="none" stroke="#c2413b" stroke-width="3" stroke-dasharray="7 4"/>'
+    b += T(X(11), Y(102) + 22, 'normal recovery', 'f-s', 'start') + T(X(10.6), Y(20) + 4, 'second fall: think HIT', 'f-s', 'start')
+    y = 206; w = 224; g = 12; XX = lambda i: 12 + i * (w + g)
+    b += box(12, y, 696, 44, ['From day 5: second fall of 30% or more, or stuck under 100 with a further 30% fall, or a new clot', '→ score the 4Ts'], 'b0', 'f-s')
+    y += 58
+    for i, (h, t, k) in enumerate([('4Ts 0 to 3', ['Carry on with heparin.', 'No test. Re-score if things change'], 'ok'), ('4Ts 4 to 5', ['Stop heparin, send immunoassay.', 'No clot: may wait for the result'], 'b1'), ('4Ts 6 to 8', ['Stop heparin, send immunoassay.', 'Full-dose non-heparin drug now'], 'warn')]):
+        b += T(XX(i) + w / 2, y + 4, h, 'f-h') + box(XX(i), y + 12, w, 50, t, k, 'f-s')
+    y += 86
+    b += T(12, y, 'Immunoassay result', 'f-h', 'start')
+    for i, (h, t, k) in enumerate([('Negative', ['HIT excluded.', 'Heparin can be used'], 'ok'), ('Weak: OD 0.40 to 0.99', ['Functional assay. No clot:', 'may wait before treating'], 'b1'), ('Strong: OD 1.0 or more', ['Treat now, and confirm', 'with a functional assay'], 'warn')]):
+        b += T(XX(i) + w / 2, y + 24, h, 'f-s') + box(XX(i), y + 32, w, 48, t, k, 'f-s')
+    b += T(12, y + 102, 'New clot in days 0 to 4 after recent preoperative heparin: immunoassay at once, no score. Curves are schematic.', 'f-s', 'start')
+    return svg(y + 118, b)
+
+
+def d30_lead_tear():
+    """Lead extraction: set-up and what to do when the pressure drops."""
+    b = T(12, 22, 'Lead extraction: ready before you pull', 'f-h', 'start')
+    for i, t in enumerate([['Tube, arterial line,', 'TOE, blood in the room'], ['Femoral venous sheath,', 'stiff wire past the SVC'], ['Rescue balloon', 'marked and ready'], ['Bypass circuit, surgeon,', 'perfusionist, chest prepped']]):
+        b += box(12 + i * 176, 34, 168, 50, t, 'b0', 'f-s')
+    b += box(12, 104, 696, 34, ['The pressure drops: stop pulling. Look at the TOE, and screen the right chest'], 'warn', 'f-h')
+    for i, (h, t) in enumerate([('SVC tear', ['Inflate the balloon across', 'the SVC. It buys time only']), ('Tamponade', ['Drain only if it does not', 'delay the operation']), ('Transient drop, clear TOE', ['Release traction, give', 'volume, watch, reassess'])]):
+        x = 12 + i * 236
+        b += T(x + 112, 162, h, 'f-h') + box(x, 172, 224, 50, t, 'b1' if i < 2 else 'ok', 'f-s')
+    b += line(124, 222, 124, 246) + line(360, 222, 360, 246)
+    b += box(12, 246, 460, 50, ['Not controlled: sternotomy, bypass and repair', 'Previous sternotomy: tear less likely, rescue slower'], 'warn', 'f-s')
+    b += box(484, 246, 224, 50, ['Before leaving: check the', 'tricuspid valve on TOE'], 'b0', 'f-s')
+    return svg(312, b)

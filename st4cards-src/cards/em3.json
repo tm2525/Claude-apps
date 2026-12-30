@@ -770,10 +770,10 @@
   "tag": "guideline"
  },
  {
-  "q": "What does the AATS 2026 HIT consensus report about HIT after cardiac surgery?",
-  "a": "- 32 recommendations in five domains; only cardiac-surgery-specific HIT document\n- HIT in about **1%** of cardiac operations\n- **Biphasic** platelet fall (recovery ~day 4, second fall days 5-7) should prompt 4Ts, stopping heparin, antibody testing\n- Immunoassay false-positive rates **60-80%** after cardiac surgery: be more selective than \"treat when you send the test\"",
+  "q": "HIT after cardiac surgery: what does AATS 2026 tell you to do on the ward?",
+  "a": "- **Days 0 to 4:** a fall is expected; do not use the 4Ts\n- **From day 5:** score if second fall of 30% or more, or stuck under 100 with a further 30% fall, or a new clot\n- **4 or more:** stop heparin, send an immunoassay; confirm a positive with a functional assay\n- Treat at once if 6 to 8, OD 1.0 or more, or a clot\n- HIT follows 0.5 to 3% of cardiac operations; 30 to 60% of cases clot",
   "sec": "Guideline updates to check (15 December 2026)",
-  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026): abstract and news only, not class-graded",
+  "src": "AATS 2026 HIT consensus (Chatterjee, JTCVS 2026;172:487), full text",
   "tag": "guideline"
  },
  {

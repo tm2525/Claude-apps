@@ -28,5 +28,23 @@
   "slug": "t12",
   "anchor": "Rule of thumb: short, simple, web-like scar",
   "caption": "Repeat operation by first treatment in idiopathic subglottic stenosis (810 patients). Drawn for these notes from Gelbard 2020"
+ },
+ {
+  "fig": "d30_hit_path",
+  "slug": "c17",
+  "anchor": "The idea in one line: platelets fall in everyone after bypass",
+  "caption": "HIT after cardiac surgery: the platelet curve and the AATS 2026 steps. Original drawing for these notes, after Chatterjee 2026"
+ },
+ {
+  "fig": "d30_hit_path",
+  "slug": "k29",
+  "anchor": "After cardiac surgery, AATS 2026 (read in full) changes this",
+  "caption": "HIT after cardiac surgery: the platelet curve and the AATS 2026 steps. Original drawing for these notes, after Chatterjee 2026"
+ },
+ {
+  "fig": "d30_lead_tear",
+  "slug": "c18",
+  "anchor": "Check the tricuspid valve before leaving (IIa, B-NR)",
+  "caption": "Lead extraction: set-up and emergency drill. Original drawing for these notes, after HRS 2026; stopping traction and giving volume are teaching points"
  }
 ]
