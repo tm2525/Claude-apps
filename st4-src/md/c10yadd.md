@@ -155,6 +155,17 @@ The current guideline line already in this tab (total dose no more than 100 mg/k
 
 The statin BET (2015) predates the guideline line already in this tab: the 2024 EACTS perioperative medication guideline says do not start a statin shortly before surgery because of kidney injury (class III) but continue an existing one (IIa). Mention the change.
 
+
+### BEAT-AF: amiodarone patches on the atria do not prevent AF (added 30 December 2026)
+
+- Question: do amiodarone-soaked patches on the atria prevent AF after cardiac surgery?
+- Design: placebo-controlled randomised trial at one centre in China. 502 patients having elective sternotomy surgery, 76% isolated CABG. Two oxidised cellulose patches (Surgicel Fibrillar), one on each atrium, soaked in amiodarone or saline.
+- Result: AF of 30 seconds or more within 5 days in 13.4% with amiodarone against 15.5% with placebo; adjusted OR 0.84 (0.51 to 1.40). AF burden, stay and cardioversion did not differ. No safety signal.
+- Caveat: AF was less common than planned for, so the trial was underpowered. 87% had a posterior pericardiotomy and 90% took beta-blockers, which may explain the low rate (my reading). A meeting report only.
+- Viva: "The proven steps are perioperative beta-blockade and posterior pericardiotomy, with oral or intravenous amiodarone in selected patients. A topical amiodarone patch is not supported."
+
+Source: Lemma M. Biodegradable soaked amiodarone patch used for the prevention of atrial fibrillation after cardiac surgery (BEAT-AF): primary efficacy analysis. EACTS 2026, Barcelona, 9 October 2026 (NCT06722196). No journal paper found. Read as the TCTMD report through an extraction tool. https://www.tctmd.com/news/amiodarone-patch-doesnt-prevent-postoperative-af-after-cardiac-surgery-beat-af
+
 ### Other drugs and wound infection
 
 | Three-part question | Papers (found, best) | Bottom line and numbers | Citation, how read |

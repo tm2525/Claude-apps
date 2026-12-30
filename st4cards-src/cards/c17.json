@@ -1419,5 +1419,12 @@
   "sec": "STS expert consensus: resuscitation after cardiac surgery, part 2 (emergency resternotomy and special circumstances)",
   "src": "Dunning et al., STS expert consensus 2017",
   "tag": "decision"
+ },
+ {
+  "q": "What did CHIPS (JAMA 2026) show about cold-stored platelets after cardiac surgery, and what was the warning signal?",
+  "a": "Platelets kept cold for up to 21 days were non-inferior to room-temperature platelets for haemostasis (score difference 0.09, -0.06 to 0.23). Re-exploration was more frequent with cold platelets.",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): procoagulant drugs, blood products and transfusion triggers",
+  "src": "Cardiac 17; Spinella 2026, abstract",
+  "tag": "trial"
  }
 ]

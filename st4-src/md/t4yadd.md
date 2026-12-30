@@ -16,7 +16,7 @@ The notes already cover the first analyses of CheckMate 816, KEYNOTE-671, AEGEAN
 | CheckMate 77T update (ASCO 2025) | Phase III, double-blind; 229 nivolumab against 232 placebo; stage IIA to IIIB | Median 41.0 months | Median 46.6 against 16.9 months, HR 0.61 (0.46 to 0.80); 30-month 61% against 43% | First interim: HR 0.85 (97.63% CI 0.58 to 1.25), boundary not crossed; 30-month 78% against 72% | Lung-cancer-specific survival HR 0.60 (0.40 to 0.89) |
 | RATIONALE-315 final (WCLC 2025) | Phase III, placebo-controlled; tislelizumab with platinum doublet for 3 to 4 cycles, then adjuvant tislelizumab; stage II to IIIA, EGFR/ALK wild type; dual primary end points of MPR and EFS | Not given in the report | Median not reached against 30.6 months, HR 0.58 (0.43 to 0.79); 48-month 61.2% against 41.1% | HR 0.65 (0.45 to 0.93), p=0.009; 48-month 72.3% against 62.2% | Significant survival benefit. EU approval August 2025 |
 | Neotorch final (ESMO 2026) | Phase III, double-blind; 501 patients, stage II to III; toripalimab or placebo with chemotherapy for 3 cycles before and 1 after surgery, then up to 13 cycles of maintenance | Median 48.2 months | Stage II to III: median not reached against 20.2 months, HR 0.52 (0.39 to 0.68) | HR 0.66 (0.49 to 0.89), p=0.0072 | MPR 47% against 9%; pCR 26% against 1%. Note that all patients were Chinese and aged 18 to 70 |
-| IMpower030 final (WCLC 2026) | Phase III; atezolizumab or placebo with platinum chemotherapy, perioperative; resectable stage II to IIIB | Not given | Median 62.8 against 34.9 months, **not significant** | "Improvements" reported, no figures given | Primary end point missed. pCR 29.6% against 8.5%; MPR 53.6% against 24.4% (ecancer figures; ASCO Post gives 30.6% and 54.3%) |
+| IMpower030 final (WCLC 2026) | Phase III; atezolizumab or placebo with platinum chemotherapy, perioperative; resectable stage II to IIIB; 440 without EGFR or ALK changes, of whom 397 with stage IIB to IIIB formed the main efficacy group | Median 69.3 months (OncLive, 12 September 2026) | Median 62.8 against 34.9 months, **not significant** | "Improvements" reported, no figures given | Primary end point missed. pCR 29.6% against 8.5%; MPR 53.6% against 24.4% (ecancer figures; ASCO Post gives 30.6% and 54.3%) |
 
 ### Biomarker reports that change how results are read
 
@@ -39,6 +39,33 @@ The notes already cover the first analyses of CheckMate 816, KEYNOTE-671, AEGEAN
 - Neoadjuvant-only against perioperative: there is still no randomised comparison. At the 2026 symposium Forde said the survival curves "look remarkably similar", and the trials cannot show whether the adjuvant phase adds benefit or whether the patients who received it were simply fitter. Viva answer: the benefit of the adjuvant phase is unproven.
 - Adjuvant-only immunotherapy now has two final analyses (PEARLS and IMpower010) with no overall survival benefit. This supports giving immunotherapy before surgery rather than after it.
 - ctDNA clearance and a pCR identify patients with an excellent prognosis. ctDNA that becomes positive after surgery predicts relapse. Neither result yet guides treatment outside trials.
+
+
+### Borderline resectable NSCLC: MDT-BRIDGE, with LORIN for ALK (added 30 December 2026)
+
+Question: if a stage III tumour is only borderline resectable, how often does systemic treatment first get the patient to theatre?
+
+MDT-BRIDGE is a single-arm phase 2 study of 142 patients with stage IIB to IIIB disease, at 43 sites. They had two cycles of durvalumab with platinum chemotherapy, then the MDT decided again. Resectable patients had one or two more cycles and surgery. The others had chemoradiotherapy. Both groups went on to durvalumab for up to a year.
+
+| Outcome | Result |
+|---|---|
+| Resected, all enrolled | 74.6% |
+| Resected, resectable at the start | 81.5% (72.1 to 88.9) |
+| Resected, borderline at the start | 62.0% (47.2 to 75.3) |
+| Borderline patients who had surgery or chemoradiotherapy | 43 of 50 (86%) |
+| Switched to chemoradiotherapy | 25, and all completed it |
+| R0, among those resected | 96.2% |
+| pCR, among 121 judged resectable at review | 27.3% |
+| 12-month event-free survival | 88.5%; median follow-up only 10.9 months |
+| Adverse events leading to death | 3 patients (2.1%) |
+
+LORIN is a smaller phase 2 study of lorlatinib for 12 weeks before local treatment in 43 patients with ALK-positive stage III disease. The response rate was 84% and one-year event-free survival 97.1% (91.5 to 100). The report gives no surgical figures.
+
+Caveats: neither study has a control arm. In MDT-BRIDGE each local team decided what "borderline" meant, with no central review, so the 62% may not transfer to your MDT. Neither proves that surgery is better than chemoradiotherapy with durvalumab in this group.
+
+Viva answer: "I would settle the plan at the MDT before the first cycle, restage after two cycles, and keep chemoradiotherapy ready as the fallback. About six in ten borderline patients reached resection in MDT-BRIDGE."
+
+Source: MDT-BRIDGE, Nature Medicine, 26 October 2026 (NCT05925530), read from two news reports, not the paper: Managed Healthcare Executive, https://www.managedhealthcareexecutive.com/view/team-based-reassessment-helps-most-patients-borderline-resectable-lung-cancer-reach-surgery-after-immunotherapy and OncLive, 13 November 2026, https://www.onclive.com/view/neoadjuvant-chemoimmunotherapy-anchors-expanding-treatment-paradigm-in-resectable-nsclc. LORIN (NCT05740943): the OncLive report only.
 
 ## ESMO 2025: neoadjuvant, perioperative and adjuvant systemic therapy for resectable NSCLC
 

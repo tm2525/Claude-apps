@@ -1069,15 +1069,38 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 
 ### Acute normovolaemic haemodilution (ANH)
 - Blood taken just before surgery, replaced with equal volume, returned after CPB (lower HCT during surgery).
-- Meta-analysis of 29 RCTs (21 with transfusion end point): **−0.79 PRBC units** (−1.25 to −0.34); bleeding 388 vs 450 ml (clinically irrelevant). Large benefits were mostly in studies before 2001; only half of later studies showed benefit.
+- Meta-analysis of 29 RCTs (21 with transfusion end point): **−0.79 PRBC units** (−1.25 to −0.34); bleeding 388 vs 450 ml (clinically irrelevant). Large benefits were mostly in studies before 2001; only half of later studies showed benefit. (Superseded 30 December 2026: the ANH trial, 2,010 patients, N Engl J Med 2025, found no fewer patients transfused, 27.3% v 29.2%, RR 0.93, 0.81 to 1.07; see the ANH trial section in this tab.)
 - PSM 168 patients, large-volume (median 1100 ml) vs small (400 ml) ANH: RR 0.58 for red cells, 0.63 for other components.
 - RCT of combined haemodilution reduction (ANH + RAP + smaller oxygenator; net prime 400 vs 1500 ml): PRBC 0.0 vs 1.4 units, so the ANH effect cannot be isolated.
 
 | Recommendation (Table 9) | Class | Level |
 |---|---|---|
 | Limit haemodilution as part of blood conservation | I | A |
-| ANH to reduce postoperative transfusion | IIb | A |
+| ANH to reduce postoperative transfusion (written before the neutral ANH trial of 2025) | IIb | A |
 | Modern low-molecular-weight starches in priming or non-priming fluids | III | B |
+
+
+### Acute normovolaemic haemodilution: the ANH trial and the 2026 analysis in women (added 30 December 2026)
+
+**ANH trial (N Engl J Med 2025):** does taking at least 650 mL of whole blood before bypass, and returning it afterwards, spare patients a red cell transfusion? Pragmatic, single-blind randomised trial, 2,010 adults, 32 centres in 11 countries.
+
+| ANH against usual care | Whole trial (2,010) | Women only (405, post hoc) |
+|---|---|---|
+| Any allogeneic red cells | 27.3% v 29.2%; RR 0.93 (0.81 to 1.07) | 38.8% v 44.6%; RR 0.87 (0.69 to 1.10) |
+| Reoperation for bleeding | 3.8% v 2.6%; RR 1.45 (0.89 to 2.37) | not read |
+| Hypotension | not read | 16.0% v 4.8%; RR 3.30 (1.62 to 6.74) |
+| Death | 1.4% v 1.6%; RR 0.87 (0.42 to 1.76) | no significant difference |
+| Acute kidney injury | 8.5% v 8.9%; RR 0.95 (0.71 to 1.26) | not read |
+
+In women, intensive care stay was also about 21 hours longer with ANH (95% CI 2 to 40).
+
+**Caveats:** centres used their own transfusion protocols. The analysis in women was post hoc and too small to rule out a modest benefit. Its secondary outcomes are exploratory.
+
+**In a viva:** ANH is safe overall but does not reduce the number of patients transfused, so do not offer it as routine blood conservation. The IIb, A recommendation above was written before this trial. Rely on treating anaemia, tranexamic acid, a small prime, autologous priming and cell salvage. Be more cautious in women, who start with a lower haemoglobin and a smaller blood volume.
+
+Sources: Monaco F, Lei C, Bonizzoni MA, et al. A randomized trial of acute normovolemic hemodilution in cardiac surgery. N Engl J Med 2025;393:450-460, doi:10.1056/NEJMoa2504948. Web extraction of a full-text repository copy. https://www.nejm.org/doi/full/10.1056/NEJMoa2504948
+
+McNeil JS, et al. Safety and efficacy of acute normovolemic hemodilution in female patients: a secondary analysis of the ANH trial. JAMA Surg, online 14 October 2026. News report only (Physician's Weekly); the paper was not opened. https://jamanetwork.com/journals/jamasurgery/fullarticle/2855272
 
 ## FRCS Atlas teaching notes: adult bypass and myocardial protection
 

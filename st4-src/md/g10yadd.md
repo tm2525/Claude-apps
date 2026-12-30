@@ -214,3 +214,27 @@ Added 18 December 2026. Tests sling against ring on imaging, LPA reimplantation,
 - Consistent with g10, "Vascular rings, pulmonary artery sling and tracheal anomalies (TSRA ch. 97)" (repair all slings; slide tracheoplasty preferred; anterior versus posterior oesophageal indentation). The chapter adds the resection limits (under 30% of length or under 4 rings) and the 50%-of-expected-diameter rule.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 85, "Pulmonary artery sling and vascular rings", by Laura Seese and Harma Turbendian, pp. 657 to 663 (Tobin's uploaded copy, read in full; the chapter's two tables were read in the layout text and re-sorted here, not copied). Backer 2012, Huang 2012, Stephens 2019 and Yong 2012 and 2019 are cited by the chapter; not read.
+
+## Borderline left heart: one ventricle or two (added 30 December 2026)
+
+**New document, read only in part.** STS published an expert consensus on the borderline left heart and biventricular conversion online on 20 October 2026. It leaves out unbalanced AVSD. From the part of the abstract that could be read: a newborn in the grey zone can start with a Norwood or a hybrid stage 1, with the atrial septum possibly kept restrictive, and later have fibroelastosis resected with aortic and mitral valve repair. The graded statements were not read.
+
+Until the statements are read, these working figures come from a 2024 narrative review (117 records found, 20 studies used). They are from small, selected series.
+
+| Tool or measure | Favours two ventricles |
+|---|---|
+| Rhodes score | −0.35 or more |
+| Discriminant score | −0.65 or more |
+| CHSS-1 and CHSS-2 | Below 0 |
+| 2V score | 16.2 or less |
+| Mitral to tricuspid valve ratio | Over 0.66, with an AV annulus Z-score above −3 |
+| Conversion later, HLHS variants | Indexed LV volume over 40 mL/m² **and** LV end-diastolic pressure under 13 mmHg |
+| Conversion later, unbalanced AVSD | Indexed LV volume over 20 mL/m² |
+
+- For HLHS variants, a volume under 20 mL/m² with an end-diastolic pressure over 13 mmHg points to Fontan completion.
+- **Buy time if unsure.** Either a Norwood, then at about 4 to 6 months a modified ("Super") Glenn with resection of endocardial fibroelastosis, or bilateral PA bands with a ductal stent and a decision at 6 to 8 months.
+- In one staged series of 43, 46% had a bad composite outcome at a median of 5.2 years, and 22 needed reintervention. Fibroelastosis and a low LV stroke volume (under 28 mL/m²) predicted it.
+
+**Say in a viva:** "No single score decides. I look at inflow, cavity, outflow and arch together. A wrong early commitment to two ventricles is dangerous, so a staged or hybrid route that keeps both options open is reasonable. A stiff ventricle, not only a small one, is what fails."
+
+Source: (1) The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Borderline Left Heart Excluding Unbalanced Atrioventricular Septal Defect and Strategies for Biventricular Conversion. Ann Thorac Surg, online 20 October 2026, doi:10.1016/j.athoracsur.2026.09.059. Part of the abstract from a PubMed search extract, PMID 42901411; title and date from the STS document list. https://www.sts.org/resources/clinical-decision-making/clinical-practice-documents-and-policies (2) Albrahimi E, Korun O. Contemporary management of borderline left ventricle. Eur J Cardiothorac Surg 2024;66(1):ezae247. Web extraction, first 100,000 of 192,477 characters. https://academic.oup.com/ejcts/article/66/1/ezae247/7698034

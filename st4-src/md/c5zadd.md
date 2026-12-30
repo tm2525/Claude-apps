@@ -314,7 +314,7 @@ Added 20 November 2026 from Vrints C, Andreotti F, Koskinas KC, Rossello X, et a
 | LVEF ≤35%: choose between revascularisation and medical therapy alone after careful evaluation, preferably by the Heart Team, of anatomy, correlation between CAD and LV dysfunction, comorbidity, life expectancy, risk–benefit and patient view (new) | I | C |
 | Selected CCS patients with functionally significant MVD and LVEF ≤35% at high surgical risk or inoperable: PCI may be considered as an alternative to CABG (revised) | IIb | B |
 | HF with LVEF ≤35% and suspected obstructive CAD: ICA recommended with a view to improving prognosis by CABG, weighing procedural risk–benefit (new) | I | B |
-| Selected HFrEF patients having high-risk PCI for complex CAD: microaxial flow pump may be considered in experienced centres (new) | IIb | C |
+| Selected HFrEF patients having high-risk PCI for complex CAD: microaxial flow pump may be considered in experienced centres (new). Since then CHIP-BCIS3 (NEJM 2026, 300 patients) found no benefit; see Cardiac 15 (added 30 December 2026) | IIb | C |
 
 - 2018 wording replaced: PCI as alternative to CABG in 1–2-vessel disease with LVEF ≤35% when complete revascularisation achievable (IIa C); PCI in 3-vessel disease with LVEF ≤35% on Heart Team assessment of anatomy, completeness, diabetes and comorbidity (IIa C).
 

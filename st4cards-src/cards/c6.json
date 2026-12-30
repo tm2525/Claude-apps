@@ -4506,5 +4506,19 @@
   "sec": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
   "src": "Kitamura 2018; El Beyrouti 2020; Atik 2023",
   "tag": "trial"
+ },
+ {
+  "q": "Ma 2026, frozen elephant trunk for acute type A (850 patients): what were operative mortality and 10 and 20-year survival?",
+  "a": "Operative mortality 8.4% (16.9% with malperfusion, 6.7% without). Survival 77.7% at 10 years and 70.0% at 20 years.",
+  "sec": "Arch replacement, cerebral protection and acute type A dissection: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 6; Ma 2026, full text",
+  "tag": "number"
+ },
+ {
+  "q": "Does Ma 2026 prove that a frozen elephant trunk beats hemiarch repair in acute type A dissection?",
+  "a": "No. It is not randomised and has only 72 matched pairs. Late aortic events were fewer (HR 0.50, 0.25 to 0.98), but operative and late mortality did not differ significantly.",
+  "sec": "Arch replacement, cerebral protection and acute type A dissection: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 6; Ma 2026, full text",
+  "tag": "viva"
  }
 ]

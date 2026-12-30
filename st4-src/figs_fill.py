@@ -56721,3 +56721,57 @@ def em3_ecmo_crises():
     b += box(484, 336, 226, 96, ['LV distension (PA diastolic', 'over 25): unload. Cold leg:', 'distal perfusion cannula', '(within 4 hours)'], 'b1', 'f-s')
     b += arrow(60, 336, 60, 242)
     return svg(442, b)
+
+
+def d30_trials_2026():
+    """Forest plot of the late-2026 surgical trial results, hazard or risk ratios as reported."""
+    x0, x1 = 330, 590
+    lo, hi = math.log(0.25), math.log(4)
+
+    def X(v):
+        return x0 + (math.log(v) - lo) / (hi - lo) * (x1 - x0)
+    rows = [('ART, two mammaries v one', 'death, 15 years', 1.00, 0.89, 1.12, 'b1'),
+            ('SWEDEGRAFT, no-touch vein', 'death, MI, redo; 7 years', 0.98, 0.73, 1.31, 'b1'),
+            ('VESALIUS-CV, evolocumab', 'after CABG, 4-part end point', 0.72, 0.57, 0.92, 'ok'),
+            ('ANH v usual care', 'red cells given (RR)', 0.93, 0.81, 1.07, 'b1'),
+            ('BEAT-AF, amiodarone patch', 'postoperative AF (OR)', 0.84, 0.51, 1.40, 'b1'),
+            ('Early surgery, silent MR', 'asymptomatic; NOT randomised', 0.69, 0.41, 0.94, 'warn')]
+    b = T(12, 20, 'Study', 'f-h', 'start') + T(460, 20, 'Ratio, 95% CI', 'f-h')
+    y = 52
+    for n, o, e, l, h, k in rows:
+        b += T(12, y, n, '', 'start') + T(12, y + 18, o, 'f-s', 'start')
+        b += line(X(l), y + 4, X(h), y + 4, 'f-l')
+        b += f'<rect x="{X(e) - 6:.1f}" y="{y - 2}" width="12" height="12" class="f-{k}"/>'
+        b += T(708, y + 9, f'{e:.2f} ({l:.2f}–{h:.2f})', 'f-s', 'end')
+        y += 48
+    ay = y - 6
+    b += line(X(1), 30, X(1), ay, 'f-l') + line(x0, ay, x1, ay, 'f-l')
+    for v in (0.25, 0.5, 1, 2, 4):
+        b += line(X(v), ay, X(v), ay + 6) + T(X(v), ay + 22, f'{v:g}', 'f-s')
+    b += T(X(0.46), ay + 42, '← favours the new option', 'f-s') + T(X(2.2), ay + 42, 'favours control →', 'f-s')
+    b += T(360, ay + 66, 'A bar that crosses 1 shows no proven difference. End points differ, so do not compare rows.', 'f-s')
+    return svg(ay + 80, b)
+
+
+def d30_pleural_clock():
+    """BTS Quality Standard 2026: when to call the thoracic surgeon."""
+    X = lambda d: 60 + d * 78
+    b = T(12, 22, 'Air leak on a chest drain (days)', 'f-h', 'start')
+    y = 70
+    b += f'<rect x="{X(0)}" y="{y - 14}" width="{X(3) - X(0)}" height="28" class="f-b0"/>'
+    b += f'<rect x="{X(3)}" y="{y - 14}" width="{X(5) - X(3)}" height="28" class="f-warn"/>'
+    b += f'<rect x="{X(5)}" y="{y - 14}" width="{X(7) - X(5)}" height="28" class="f-b1"/>'
+    b += T(X(1.5), y + 5, 'drain and reassess daily', 'f-s') + T(X(4), y + 5, 'CALL', 'f-h') + T(X(6), y + 5, 'BTS 2023 list', 'f-s')
+    for d in range(0, 8):
+        b += line(X(d), y + 14, X(d), y + 20) + T(X(d), y + 36, str(d), 'f-s')
+    b += T(X(0), y + 60, '2026 standard: leak for 3 to 5 days, discuss with surgery within 24 hours. The date of surgery has no trial behind it.', 'f-s', 'start')
+    y = 172
+    b += T(12, y, 'Suspected pleural infection', 'f-h', 'start')
+    w, g = 158, 21
+    for i, (t, k) in enumerate([(['Effusion 2 cm', 'or more: sample', 'within 24 hours'], 'b0'), (['pH at once: 7.2 or', 'less, small-bore', 'drain + antibiotics'], 'b0'),
+                                (['Drain stopped,', 'collection left,', 'still septic'], 'warn'), (['Within 48 hours:', 'tPA + DNase, or', 'surgery, or both'], 'b1')]):
+        x = 12 + i * (w + g)
+        b += box(x, y + 16, w, 66, t, k, 'f-s')
+        if i < 3:
+            b += T(x + w + g / 2, y + 54, '→', 'f-h')
+    return svg(y + 96, b)

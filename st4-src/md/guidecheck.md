@@ -13,7 +13,7 @@ Eleven society documents were opened and compared with the notes: nine statement
 | Pulmonary vein isolation alone | [STS 2017 AF guideline](https://www.sts.org/sites/default/files/documents/SurgicalTreatmentAfib.pdf) | Added | Not recommended alone with left atrium ≥4.5 cm or more than moderate MR |
 | Endocarditis timing and reconstruction | [AATS 2016 endocarditis consensus, ACC summary](https://acc.org/latest-in-cardiology/ten-points-to-remember/2017/06/22/13/10/2016-the-american-association-for-thoracic-surgery) | Tightened | Delay after intracranial haemorrhage is 3 weeks or more in AATS (4 weeks in ESC); biological root preferred for destruction beyond the annulus; avoid mechanical valves after intracranial bleeding |
 | Empyema | [AATS 2017 empyema guideline](https://www.aast.org/Assets/0a6bd0b8-32d9-4c58-b44e-e062c78a0189/638659079374000000/t6-aats-guideline-empyema-j-thorac-cardiovasc-surg-2017-pdf) | Difference flagged | AATS uses LDH >1,000 and glucose <2.2 mmol/L, advises against routine fibrinolytics and puts VATS first for stage II; the sheet's table follows BTS and MIST-2 |
-| Early-stage lung cancer | [AATS 2023 expert consensus, Guideline Central](https://guidelinecentral.com/guideline/3110985) | Corrected | Nodal standard is three mediastinal stations and one hilar station; neoadjuvant chemo-immunotherapy preferred for operable stage II–III; no routine radiotherapy for unexpected N2 |
+| Early-stage lung cancer | [AATS 2023 expert consensus, Guideline Central](https://guidelinecentral.com/guideline/3110985) | Corrected | Nodal standard is three mediastinal stations and one hilar station; neoadjuvant chemo-immunotherapy preferred for operable stage II–III; no routine radiotherapy for unexpected N2. (30 December 2026: a revised version appeared in September 2026; its statements have not been read, see Thoracic 6) |
 | Pulmonary metastasectomy | [STS 2019 expert consensus](https://core.ac.uk/download/162543658.pdf) | Agreed, detail added | Best with three or fewer metastases; minimally invasive preferred; pneumonectomy discouraged |
 | Arrest after cardiac surgery | [STS expert consensus on resuscitation](https://www.sts.org/sites/default/files/documents/ExpertConsensus_ResuscitationAfterCardiacSurgery.pdf) | Agreed, detail added | Three shocks or pacing before massage, amiodarone 300 mg, no routine adrenaline, resternotomy within 5 minutes up to day 10 |
 | Tetralogy of Fallot timing | [AATS 2022 expert consensus (abstract)](https://profiles.wustl.edu/en/publications/the-american-association-for-thoracic-surgery-aats-2022-expert-co/) | Agreed, detail added | Repair at 3–6 months in asymptomatic infants; palliation or primary repair in symptomatic neonates |
@@ -197,7 +197,7 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 | ESMO mesothelioma | 2021/2022 (Popat) | 2021; no eUpdate shown | CURRENT (esmo.org copy undated) | [esmo.org](https://esmo.org/guidelines/lung-and-chest-tumours/malignant-pleural-mesothelioma) | esmo.org page, stored copy |
 | ASCO mesothelioma | 2025 | 2025 | CURRENT | [ascopubs.org](https://ascopubs.org/doi/10.1200/JCO-24-02425) (search result) | Search result |
 | STS mesothelioma | not cited | STS 2026 Expert Consensus on the Multimodal Treatment of Pleural Mesothelioma (Velotta), Ann Thorac Surg, 15 May 2026 | NEW | [sts.org](https://www.sts.org/node/8721) | STS news release; paper not opened |
-| BTS pleural disease | 2023 | 2023 | CURRENT | BTS subject page above | BTS subject page |
+| BTS pleural disease | 2023 | 2023 guideline; a BTS Quality Standard followed on 21 May 2026 (Thoracic 11) | CURRENT, with a new standard | BTS subject page above | BTS subject page |
 | ERS/ESTS pleural infection | BTS 2023 and AATS 2017 used; ERS/ESTS statement not cited | No 2026 ERS/ESGE/ESTS pleural infection guideline found. The only document is the ERS/ESTS statement on pleural infection in adults, Eur Respir J 2023;61:2201062 (a statement, not a graded guideline) | CURRENT; the "2026" guideline does not exist as far as two searches show | [publications.ersnet.org](https://publications.ersnet.org/content/erj/61/2/2201062) | Search results (standard and extended); a 2025 review (PMC12373619) read, which cites only BTS 2023, the ERS/ESTS statement and AATS |
 | AATS empyema | 2017 | No newer AATS empyema document in the AATS 2026 list or searches | CURRENT | [guidelinecentral.com](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/) | Secondary list page |
 | ERS/EACTS/ESTS spontaneous pneumothorax | 2024 | 2024 (EJCTS guideline list shows nothing newer) | CURRENT | [academic.oup.com](https://academic.oup.com/ejcts/pages/guidelines) | EJCTS guideline list (stored copy 11 December 2026) |
@@ -210,7 +210,7 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 | NICE NG83 oesophago-gastric cancer | 2018, reviewed 13 May 2026 | Last update entry January 2025 (IPG688 link only) | CURRENT | [nice.org.uk](https://www.nice.org.uk/guidance/ng83/chapter/Update-information) | Update page, stored copy |
 | AATS oesophageal cancer | 2025 | 2025 | CURRENT | AATS list above | Secondary list |
 | STS/ASTRO locally advanced oesophageal cancer | not cited | Updated STS/ASTRO guideline, 2024 (online 2 November 2023) | NEW (title only) | [sts.org](https://www.sts.org/node/8174) | STS list; ASTRO page failed |
-| Oesophageal perforation | TSRA ch. 36 and series (t15, t18, em2) | STS 2026 expert consensus on management of esophageal perforation, Ann Thorac Surg (presented 30 January 2026) | NEW | [sts.org](https://www.sts.org/node/8624) | STS news release; paper not opened |
+| Oesophageal perforation | TSRA ch. 36 and series (t15, t18, em2) | STS 2026 expert consensus on management of esophageal perforation, Ann Thorac Surg (presented 30 January 2026; published online 17 September 2026, still unread) | NEW | [sts.org](https://www.sts.org/node/8624) | STS news release; paper not opened |
 | Airway: CHEST central airway obstruction | 2025 | 2025 | CURRENT (not re-searched in depth) | n/a | Combined search only |
 | DAS difficult airway | 2025 | 2025 | CURRENT (not re-searched) | n/a | Not separately checked |
 | GOLD | 2025 pocket guide plus "Key changes GOLD 2026" (t14, t17) | GOLD 2027 report, previewed 5 to 9 November 2026, publication stated for 18 November 2026 | UPDATED | [healio.com](https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd) ; [hcplive.com](https://www.hcplive.com/view/what-s-new-in-2027-gold-report-copd) | News reports of the GOLD conference presentation; the report itself not opened |
@@ -220,7 +220,7 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 | ISHLT lung transplant, other | PGD 2016, CLAD 2019, rejection 2007 | New 2026 ISHLT documents: ALAD consensus (13 May 2026), pulmonary AMR statement (11 June 2026), BLAD consensus (11 August 2026), frailty in candidates (20 August 2026), perioperative ECLS (1 January 2026), short telomere syndrome (8 January 2026). No replacement of the PGD 2016 or CLAD 2019 documents seen on page 1 | NEW | [ishlt.org](https://www.ishlt.org/list-pages/standards-guidelines) | ISHLT list page 1 only; ALAD detail page read (introduction only) |
 | AATS lung transplant size matching | ISHLT registry 2019 (t14 "Size matching") | AATS 2026 expert consensus: donor/recipient size-matching in lung transplantation, 20 recommendations (3 May 2026) | NEW | [guidelinecentral.com](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/) | Secondary list; not read |
 | ATLS | 10th edition, secondary reports (t15, k18) | ATLS 11th edition, launched September 2025 | UPDATED | [facs.org](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/) ; [journalfeed.org](https://journalfeed.org/article-a-day/2026/new-atls-update-what-you-need-to-know/) | ACS news page; JournalFeed summary of Injury 2026;57(4):113079. Manual not read |
-| EAST chest trauma PMGs | EAST 2012 (contusion/flail), 2015 (ED thoracotomy), 2017 (rib fixation) | Same editions; EAST marks rib fixation 2017 and retained haemothorax 2020 as "update in process"; a 2022 PMG on non-surgical management and analgesia for older adults with multiple rib fractures exists | CURRENT (one minor NEW 2022 document) | [east.org](https://www.east.org/education-resources/practice-management-guidelines) | EAST list page (stored copy 15 December 2026) |
+| EAST chest trauma PMGs | EAST 2012 (contusion/flail), 2015 (ED thoracotomy), 2017 (rib fixation) | Same editions; EAST marks rib fixation 2017 and retained haemothorax 2020 as "update in process"; a 2022 PMG on non-surgical management and analgesia for older adults with multiple rib fractures exists | CURRENT (one minor NEW 2022 document). Also NEW: WSES-AAST thoracic trauma guidelines, October 2025 (Thoracic 15) | [east.org](https://www.east.org/education-resources/practice-management-guidelines) | EAST list page (stored copy 15 December 2026) |
 | Chest Wall Injury Society / rib fixation | t15 says CWIS statements "not found" | WSES and CWIS position paper on SSRF, World J Emerg Surg 2024;19, doi:10.1186/s13017-024-00559-2 (39 graded statements); ACS Best Practices Guidelines for the Management of Chest Wall Injuries, 11 November 2025 (CWIS-endorsed) | NEW | [hsrc.himmelfarb.gwu.edu](https://hsrc.himmelfarb.gwu.edu/gwhpubs/5809) ; [facs.org](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/november-11-2025-issue/download-new-best-practices-guidelines-for-managing-chest-wall-injuries/) | Abstract record; ACS news page. Statements not read (see section c) |
 | NICE NG39 / NG40 major trauma | 2016 | Not re-checked | COULD NOT CHECK | n/a | n/a |
 | ERAS/ESTS lung surgery | 2019 (Batchelor) | 2019; ERAS Society thoracic page lists nothing newer | CURRENT | [erassociety.org](https://erassociety.org/specialty/thoracic/) | ERAS Society page |
@@ -302,9 +302,54 @@ A short search for what had changed since 23 December, and for trials the notes 
 | ROMA | Still not reported | Cardiac 5 |
 | NICE NG208, TAVI update | Still in progress; date now "TBC" | Cardiac 4 |
 | EuroSCORE 3 | No full publication found | Cheat sheet, scores |
-| ASYM (ablation for asymptomatic AF, JAMA Cardiology, 16 December 2026) and EMPAVR (empagliflozin after TAVI, 2 December 2026) | Seen as titles only; not added | None yet |
+| ASYM (ablation for asymptomatic AF, JAMA Cardiology, 16 December 2026) and EMPAVR (empagliflozin after TAVI, 2 December 2026) | Seen as titles only; not added. Updated 30 December 2026: EMPAVR now added from a news report; ASYM still not read | Cardiac 20 (EMPAVR) |
 
 This was a targeted search. It was not a full repeat of the 15 December review.
+
+
+## Update check, 30 December 2026: latest literature
+
+A search for trials, cohorts and guidelines from September to December 2026, plus earlier 2026 papers the notes had missed. Many were read as abstracts or news reports; each section says which.
+
+**What changed or was added**
+
+| Item | Effect on the notes | Where |
+|---|---|---|
+| ART at 15 years (JAMA Cardiol, September 2026) | Death 37.8% v 37.6%, HR 1.00. Replaces the 10-year figure as the latest | Cardiac 5 |
+| SWEDEGRAFT at 7 years (JAMA Cardiol, September 2026) | No clinical gain from no-touch vein, HR 0.98. **Replaces HR 1.30** | Cardiac 5 |
+| VESALIUS-CV, previous CABG (EACTS, October 2026) | Evolocumab cut events, HR 0.72, but not death | Cardiac 5 |
+| Early surgery in asymptomatic severe primary MR (JAMA Netw Open, October 2026) | Favours early surgery, HR 0.69; not randomised | Cardiac 1 |
+| POET-II (reported August 2026) | Stopping antibiotics once stable was non-inferior, with **more relapse** | Cardiac 8 |
+| Surgery within 7 days of ischaemic stroke in endocarditis (two cohorts) | Supports ESC 2023 | Cardiac 8 |
+| Frozen elephant trunk in type A, 850 patients (Eur Heart J 2026) | **Found.** The notes had said "paper not found"; figures confirmed | Cardiac 6 |
+| ANH trial (NEJM 2025) and women (JAMA Surg, October 2026) | **Overturns** the favourable meta-analysis: no fewer patients transfused | Cardiac 14 |
+| CHIPS cold platelets (JAMA 2026) | Non-inferior haemostasis; more re-exploration | Cardiac 17 |
+| DCD hearts: 5-year registry, and cold recovery without reanimation | Survival similar; about twice the severe graft dysfunction | Cardiac 15 |
+| CHIP-BCIS3 (NEJM 2026) | Weakens the case for Impella in high-risk PCI outside shock | Cardiac 15 |
+| SIMPLAAFY, BEAT-AF, EMPAVR | One drug after a device; no gain from an amiodarone patch or empagliflozin | Cardiac 7, 10, 20 |
+| BTS Quality Standard for pleural disease (May 2026) | **Changes** referral of an air leak: 3 to 5 days, not 5 to 7 | Thoracic 11, 7 |
+| ROBOT-2 (JAMA Surg, September 2026) | Robot removed 36 nodes v 32; no survival gain shown | Thoracic 18 |
+| WSES-AAST thoracic trauma guidelines (October 2025) | Missed before. Theatre at 200 mL an hour for 3 hours | Thoracic 15 |
+| Time to surgery in stage I lung cancer; MDT-BRIDGE; day surgery | Added | Thoracic 6, 4, 7 |
+| AATS early-stage lung cancer consensus | **Revised September 2026.** The revision has not been read | Thoracic 6 |
+
+**Documents and what could be read**
+
+| Document | Status | Where in the notes |
+|---|---|---|
+| BTS Quality Standard for pleural disease (21 May 2026) | **New to the notes.** Read. Changes when to refer an air leak | Thoracic 11, Thoracic 7 |
+| STS borderline left heart and biventricular conversion (20 October 2026) | **New to the notes.** Part of the abstract only | Congenital 10 |
+| STS/WSPCHS/ECHSA pulmonary valve replacement in **children** after Fallot repair (26 July 2026) and the exercise testing paper (22 May 2026) | Exist as separate papers. Not read | Congenital 3 |
+| STS oesophageal perforation | Now published (online 17 September 2026). Statements not read | Thoracic 15, Thoracic 18 |
+| STS postoperative AF 2026 | The journal PDF would not open. The STS summary agrees with the notes: 15 recommendations, 2 Class I (oral amiodarone; cardioversion if unstable), 2 Class IIa (posterior pericardiotomy; beta-blockers), 8 Class IIb, 3 Class III | Cardiac 7 |
+| AATS heparin-induced thrombocytopenia 2026 | Still not readable | Cheat sheets, heparin and protamine |
+| AATS primary chest wall malignancies 2026 | The journal page would not open | Thoracic 13 |
+| AATS/STS small aortic root 2026 | Date confirmed (3 December 2026). Statements not read | Cardiac 4 |
+| European paediatric pulmonary vascular network (EPPVDN): two 2026 consensus statements, on the Fontan circulation (online 11 November 2026) and on paediatric pulmonary hypertension | Both exist and are open access, but the pages would not open. Do not quote them | Congenital 3 |
+
+One search for new UK documents (NICE, BTS, SCTS) showed nothing else new. ESC, AHA/ACC, ISHLT, EAST, ERS and AEPC were not searched one by one on this day; the 15 December check stands for them. This was a targeted search, not a full review.
+
+Source: STS clinical practice documents list, web extraction, stored copy of 30 December 2026. https://www.sts.org/resources/clinical-decision-making/clinical-practice-documents-and-policies STS news page on postoperative AF, web extraction. https://www.sts.org/news/new-guidelines-offer-comprehensive-phase-based-framework-managing-new-onset-postoperative-atrial
 
 ## FRCS Atlas lines checked on 28 December 2026
 
@@ -406,7 +451,7 @@ The third round went through every remaining line in the app marked unchecked or
 | Newborn oximetry (Congenital 5) | Under 95% | 90 to 94% or 3% difference: repeat in 2 hours. Under 90%: urgent review | NHS Greater Glasgow and Clyde 2026, web extract |
 | Coarctation patch aneurysm (Congenital 10) | Up to 30% | 20 to 40% with Dacron, about 7% with PTFE | Margarint 2024 and Beckmann 2018, web extracts |
 
-**Searched, no source found (do not quote these in a viva):** shares of masses by mediastinal compartment; the "one-third of the circumference" limit for direct airway repair; a ThRCRI score that triggers cardiology referral; haemothorax extras (20 mL/kg, 150 mL an hour); yield of staging laparoscopy; 10 mL/kg a day for chylothorax; BOS at 70% of chronic graft dysfunction; Fogarty catheters in pulmonary embolectomy; 8 cm mediastinum on the trauma film; the 2026 fenestrated repair cohort and the 2026 frozen elephant trunk series; 60 mL/m² for ventricular reconstruction; "about 70%" obstruction in hypertrophic cardiomyopathy; 1.6 cm² tricuspid tenting area; failing Fontan CVP; 145 HU for thrombus against pannus; fast-track failure figures; systolic 120 to 130 mmHg for bleeding; the frailty cut-offs, which rest on a news report.
+**Searched, no source found (do not quote these in a viva):** shares of masses by mediastinal compartment; the "one-third of the circumference" limit for direct airway repair; a ThRCRI score that triggers cardiology referral; haemothorax extras (20 mL/kg, 150 mL an hour); yield of staging laparoscopy; 10 mL/kg a day for chylothorax; BOS at 70% of chronic graft dysfunction; Fogarty catheters in pulmonary embolectomy; 8 cm mediastinum on the trauma film; the 2026 fenestrated repair cohort (the 2026 frozen elephant trunk series was found on 30 December 2026: Ma et al., Eur Heart J 2026;47:2452-2465, now in Cardiac 6); 60 mL/m² for ventricular reconstruction; "about 70%" obstruction in hypertrophic cardiomyopathy; 1.6 cm² tricuspid tenting area; failing Fontan CVP; 145 HU for thrombus against pannus; fast-track failure figures; systolic 120 to 130 mmHg for bleeding; the frailty cut-offs, which rest on a news report.
 
 Sources added in this round:
 

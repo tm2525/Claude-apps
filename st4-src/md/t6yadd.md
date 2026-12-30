@@ -296,6 +296,28 @@ How far short the service is: the NLCA 2026 report (Cardiac 10) gives a median r
 
 **Viva line**: since October 2023 there are three standards: 28 days to be told (FDS, 75% rising to 80%), 31 days from decision to treatment (96%), and 62 days from urgent referral or upgrade to first treatment (85%, missed nationally since 2015, 68.8% in October 2025). The lung pathway aims for treatment by day 49, but the median wait for surgery is about 81 days.
 
+
+### Time from diagnosis to resection in stage I NSCLC (added 30 December 2026)
+
+Question: does surgery within 4 weeks of diagnosis go with better survival in stage I NSCLC?
+
+Design: retrospective US National Cancer Database cohort, 2004 to 2023, 157,894 patients. Propensity matching gave 56,386 in each group. Waits over 120 days were excluded.
+
+| Measure | Result |
+|---|---|
+| 5-year overall survival, surgery within 4 weeks | 74.1% (95% CI 73.8 to 74.5) |
+| 5-year overall survival, surgery after 4 weeks | 69.9% (69.5 to 70.3) |
+| Adjusted hazard, week 5 against week 1 | HR 0.98 (0.92 to 1.04) |
+| Adjusted hazard, beyond 10 weeks against week 1 | HR 1.21 (1.13 to 1.29) |
+
+Caveat: this shows association, not cause. The registry does not say why surgery was delayed, and patients who wait are often less fit or need more tests. Week by week, weeks 2 to 4 did slightly better than week 1 and week 5 was no worse. The clear harm is in long waits, so 4 weeks is not a cliff edge.
+
+UK relevance: the clock here starts at diagnosis, not at referral, so it cannot be laid directly over the 49-day or 62-day pathway. It still supports pressure on waits, since the median from referral to surgery in England is about 81 days (this section).
+
+Viva answer: "I would not skip staging, fitness tests or prehabilitation to hit 4 weeks, but I would run them in parallel and avoid waits beyond about 10 weeks from diagnosis."
+
+Source: Krishna V, Perez C, Bolster D, et al. Early Surgical Resection and Survival in Patients With Stage I Non-Small Cell Lung Cancer. JAMA Netw Open 2026;9(11):e2643684, doi:10.1001/jamanetworkopen.2026.43684. PMC full-text page read through a summarising tool. https://pmc.ncbi.nlm.nih.gov/articles/PMC13760509/
+
 ## Guideline register update, 3 December 2026: what was and was not obtained in full
 
 Added 3 December 2026. Status of six documents that these notes held from abstracts or memory.
@@ -321,3 +343,21 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **STS 2026 expert consensus on the multimodal treatment of pleural mesothelioma** (Velotta; Ann Thorac Surg, 15 May 2026). New. Affects "MARS 2 ... supports BTS against the ESMO statement on selected resection". STS 2026 still supports surgery within multimodal treatment for selected patients (epithelioid, localised disease, good performance status, high-volume centre), favours pleurectomy/decortication or extended P/D over EPP, and questions MARS 2 on trial design and surgical expertise. Neoadjuvant and adjuvant chemotherapy are both considered reasonable. US consensus (STS 2026, ASCO 2025) and UK guidance (BTS 2018, MARS 2) now diverge explicitly. No grades available. Source: [STS news release](https://www.sts.org/node/8721). How read: STS release only; the paper was not opened.
 - **ATLS 11th edition** (launched September 2025). Updated: it supersedes the 10th edition. Affects the ATLS trauma threshold line in this tab: label it as 10th edition, now superseded. Whether the 11th edition changes the decompression site (4th to 5th space) or the haemothorax thresholds (1,500 mL; 200 mL an hour) is not known from what was read. Source: [ACS announcement](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/); [JournalFeed summary](https://journalfeed.org/article-a-day/2026/new-atls-update-what-you-need-to-know/). How read: ACS news page and a JournalFeed summary of Injury 2026;57(4):113079 (secondary). The manual was not read, and neither source gives the chest-specific items.
 - **CHEST guideline "Management of patients with early-stage NSCLC" (June 2025) and SITC lung cancer and mesothelioma immunotherapy guideline (July 2025).** New, titles only; not read. Source: [Guideline Central rundown, August 2026](https://www.guidelinecentral.com/insights/aug-2026-nsclc-guideline-rundown/). How read: secondary list page (titles only).
+
+
+### AATS early-stage NSCLC consensus: revised in 2026 (added 30 December 2026)
+
+The AATS has published revised recommendations to its 2023 consensus on staging and multidisciplinary care of early-stage NSCLC. They appeared online on 25 September 2026. The 2023 document quoted in these notes is therefore no longer the latest version.
+
+**What is known, from a third-party summary only:**
+
+- It is an update of the 2023 document that takes in later trials. It holds no new patient data.
+- Chemo-immunotherapy before surgery, with or without a phase after it, now has more randomised support.
+- Patients with an actionable mutation should be offered adjuvant targeted therapy.
+- The place of adjuvant immunotherapy in patients who had no treatment before surgery is described as still changing.
+
+**What is not known:** how many statements changed, their class, and whether the nodal standard (three mediastinal stations and one hilar) or the sublobar advice was altered. The summary does not mention either. Do not say in a viva that they changed, or that they did not.
+
+UK relevance: NICE NG122 leads in the UK. The 2023 figures can still be quoted, if they are labelled as 2023.
+
+Source: 2026 Revised recommendations of the AATS 2023 Expert Consensus Document: staging and multidisciplinary management of patients with early-stage non-small cell lung cancer. J Thorac Cardiovasc Surg 2026, doi:10.1016/j.jtcvs.2026.08.024, PMID 42790620. Neither the abstract nor the paper was read; the points above come from a summary page. https://www.reachrx.ai/hub/papers/10.1016%2Fj.jtcvs.2026.08.024

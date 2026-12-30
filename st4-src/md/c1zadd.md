@@ -375,6 +375,27 @@ The Atlas mitral chapters add almost nothing this tab does not already hold, che
 |---|---|---|
 | Early repair in asymptomatic severe primary MR with preserved LV | Early repair is "recommended" when any one extra marker is present: new AF, SPAP over 50 mmHg, or LAVI 60 mL/m² or more (LA diameter 55 mm or more) | Class I B only when at least **three** of four are present: AF, SPAP at rest over 50 mmHg, LA dilatation (LAVI 60 mL/m² or more, or diameter 55 mm or more), secondary TR at least moderate (Recommendation Table 6, p. 4675). AF or PH alone: surgery should be considered (IIa B). LA dilatation alone, at a Heart Valve Centre with a durable repair likely: repair should be considered (IIa B) (Table 4, p. 4646) |
 
+
+### Early surgery for asymptomatic severe primary MR: Korean target trial emulation (added 30 December 2026)
+
+- Question: does surgery within 6 months beat watchful waiting in asymptomatic severe primary MR?
+- Design: observational. A target trial emulation (registry data analysed as if randomised) of 802 patients at three Seoul hospitals, 2000 to 2022. Early surgery 344, watchful waiting 458. Median follow-up 7.4 years.
+
+| Outcome | Early surgery against watchful waiting |
+|---|---|
+| Death from any cause | HR 0.69 (0.41 to 0.94) |
+| Weighted survival at 5 years | 91.9% against 85.4% |
+| Weighted survival at 15 years | 79.6% against 65.7% |
+| Average survival time gained over the first 5 years | 66 days (19 to 129) |
+| Death or heart failure admission | HR 0.73 (0.45 to 0.95) |
+| No LV decompensation at entry (503 patients) | Death HR 0.61 (0.31 to 0.96) |
+
+- Caveat: not randomised. Surgeon experience and social factors were not measured, there was no follow-up echo, and complications of surgery were not reported. About 19% of the waiting group had surgery after the 6-month window.
+- It agrees in direction with the MIDA registry. It does not change the 2025 ESC/EACTS triggers in this tab.
+- Viva: "Observational data favour early repair, but no randomised trial has settled it. I would offer it to a low-risk patient with a very high chance of durable repair in an expert centre, using the guideline triggers."
+
+Source: Ahn J, Kwak S, Lim J, et al. Early mitral valve surgery and survival in asymptomatic severe primary mitral regurgitation. JAMA Netw Open 2026;9(10):e2637061, doi:10.1001/jamanetworkopen.2026.37061. Open full text, read in part through an extraction tool (about the first two thirds of the page). https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2854832
+
 ### Worked cases (from the Atlas, answers corrected where needed)
 
 **Case 1: asymptomatic P2 flail.** Man aged 58, isolated P2 flail, LVEF 64%, LVESD 37 mm, LAVI 66 mL/m², SPAP 38 mmHg, sinus rhythm, no TR stated, EuroSCORE II 0.8%.

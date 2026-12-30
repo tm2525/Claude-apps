@@ -140,7 +140,7 @@ Added 20 November 2026 from TSRA Review of Cardiothoracic Surgery 3rd ed., ch. 1
 | Indication | Class (ACC/AHA) |
 |---|---|
 | Acute MI with cardiogenic shock | **IIa** in the book; **now class 3, no benefit, for routine use** (ACC/AHA 2025; ESC class III) |
-| Elective adjunct to high-risk PCI (up to **34% reduction** in long-term all-cause mortality in studies) | **IIb** |
+| Elective adjunct to high-risk PCI (up to **34% reduction** in long-term all-cause mortality in studies; not confirmed by the randomised CHIP-BCIS3 trial, NEJM 2026, 300 patients, no benefit; news report, added 30 December 2026) | **IIb** |
 | Acute MI without shock | Conflicting evidence; guidelines silent |
 | Other uses: preoperative stabilisation, weaning from CPB, bridge to transplant or VAD | - |
 
@@ -2347,6 +2347,20 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 | Severe bleeding: stop all anticoagulation and correct coagulopathy | I | C |
 | Circuit thrombi: adjust anticoagulation and/or exchange the component | I | C |
 | Blood count, fibrinogen, INR, AT, D-dimer, plasma free Hb and viscoelastic test at least daily early on, less often when stable | I | C |
+
+
+### Apixaban with a durable LVAD: small trials only (added 30 December 2026)
+
+| Trial | Patients | Finding |
+|---|---|---|
+| DOT-HeartMate 3 (2024) | 45, three arms: apixaban with or without aspirin, or VKA with aspirin | No pump thrombosis, disabling stroke or major bleeding in any arm at 6 months |
+| DOAC LVAD (2024) | 30: apixaban or warfarin, both with aspirin | At 24 weeks, no events with apixaban; 2 major gastrointestinal bleeds with warfarin |
+| ApixaVAD (interim, 2025) | Number not given; apixaban 2.5 mg twice daily or VKA | Similar event-free survival at 6 months; still running |
+
+- These trials are far too small to prove safety. They do not change the class III advice against DOACs in the table above.
+- Viva: "Standard care is a vitamin K antagonist, INR 2 to 3. With a HeartMate 3, ARIES-HM3 supports leaving out aspirin. Apixaban is promising but still a trial question."
+
+Source: DOT-HeartMate 3: Netuka 2024, Circulation. DOAC LVAD: Shah 2024, JACC Heart Fail. ApixaVAD: Schnegg 2025, J Heart Lung Transplant. All read second hand in a Pharmacy Times review, 19 May 2026, through an extraction tool; none of the papers was read. One search on 30 December 2026 showed no larger result. https://www.pharmacytimes.com/view/rethinking-antithrombotic-therapy-for-lvads-is-less-more-
 
 ## FRCS Atlas teaching notes: mechanical support and heart transplantation
 

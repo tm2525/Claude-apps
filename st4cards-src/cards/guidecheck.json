@@ -229,5 +229,12 @@
   "sec": "Guideline currency check, 15 December 2026",
   "src": "Guideline currency check 15 Dec 2026",
   "tag": "guideline"
+ },
+ {
+  "q": "STS 2026 guideline on AF after cardiac surgery: what is Class I and what is Class IIa?",
+  "a": "Class I: perioperative oral amiodarone, and cardioversion for unstable AF. Class IIa: posterior pericardiotomy and perioperative beta-blockers.",
+  "sec": "Update check, 30 December 2026: latest literature",
+  "src": "Guideline check; STS news page 2026, web extraction",
+  "tag": "guideline"
  }
 ]

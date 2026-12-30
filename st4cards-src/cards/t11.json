@@ -701,9 +701,9 @@
  },
  {
   "q": "What are the BTS 2023 accepted indications for a thoracic surgical opinion in pneumothorax?",
-  "a": "- First pneumothorax with **tension**; first SSP with significant physiological compromise\n- **Second ipsilateral**; **first contralateral**\n- Synchronous bilateral\n- Persistent air leak despite **5-7 days** of drainage, or failed re-expansion\n- Spontaneous haemothorax\n- At-risk professions (pilots, divers)\n- **Pregnancy**",
+  "a": "- First pneumothorax with **tension**; first SSP with significant physiological compromise\n- **Second ipsilateral**; **first contralateral**\n- Synchronous bilateral\n- Persistent air leak despite **5-7 days** of drainage, or failed re-expansion\n- Spontaneous haemothorax\n- At-risk professions (pilots, divers)\n- **Pregnancy**\n- **BTS Quality Standard 2026**: discuss with surgery within 24 h once a leak has lasted **3 to 5 days**",
   "sec": "BTS pleural disease guideline 2023: spontaneous pneumothorax part 2 (recurrence, persistent air leak, surgery, special groups)",
-  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text)",
+  "src": "Roberts et al., BTS Guideline for pleural disease 2023 (full text); updated 30 Dec 2026",
   "tag": "decision"
  },
  {
@@ -932,9 +932,9 @@
  },
  {
   "q": "Where do FRCS Atlas pleural figures disagree with primary sources, so you know which to quote?",
-  "a": "- Recurrence after surgery: BTS **31 vs 15/1000** (VATS vs thoracotomy); Atlas 3-5% vs ~1%\n- PAL opinion: BTS 5-7 days (2010: 3-5); Atlas >3-5 days\n- Mesothelioma latency: TSRA 15-50; Atlas 20-50\n- Chylothorax surgery: TSRA ≥1 L/day for 3-5 days; Atlas >1,000 mL or >10 mL/kg/day, or failure after 5-7 days",
+  "a": "- Recurrence after surgery: BTS **31 vs 15/1000** (VATS vs thoracotomy); Atlas 3-5% vs ~1%\n- PAL opinion: BTS 5-7 days (2010: 3-5); Atlas >3-5 days\n- Mesothelioma latency: TSRA 15-50; Atlas 20-50\n- Chylothorax surgery: TSRA ≥1 L/day for 3-5 days; Atlas >1,000 mL or >10 mL/kg/day, or failure after 5-7 days\n- **BTS Quality Standard 2026**: discuss with surgery within 24 h once a leak has lasted **3 to 5 days**",
   "sec": "Pleura: additions from the FRCS Atlas HTML builds",
-  "src": "FRCS Atlas drafts vs primary sources (BTS 2023, TSRA ch. 23-25)",
+  "src": "FRCS Atlas drafts vs primary sources (BTS 2023, TSRA ch. 23-25); updated 30 Dec 2026",
   "tag": "viva"
  },
  {
@@ -1047,6 +1047,27 @@
   "a": "- Only **highly selected** patients: early stage (**T1 to 3 N0**), **epithelioid**, expert centre\n- Not on anatomical resectability alone\n- **Non-epithelioid**: ipilimumab with nivolumab first",
   "sec": "Pleura: additions from the FRCS Atlas HTML builds",
   "src": "ASCO 2025, J Clin Oncol 43:1006 (guideline summary)",
+  "tag": "decision"
+ },
+ {
+  "q": "BTS Quality Standard 2026: when should a pneumothorax with an air leak be discussed with thoracic surgery?",
+  "a": "Within 24 hours of calling the leak prolonged. Prolonged means still leaking after 3 to 5 days of chest drainage. The 2023 guideline listed 5 to 7 days.",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Thoracic 11; BTS Quality Standard 2026, web extraction",
+  "tag": "guideline"
+ },
+ {
+  "q": "BTS Quality Standard 2026: what is failed medical treatment of pleural infection, and what must happen next?",
+  "a": "The drain has stopped, a collection remains despite a well-placed drain, and inflammatory markers or sepsis persist. Within 48 hours offer tPA with DNase, a thoracic surgical opinion, or both. VATS is preferred to thoracotomy.",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Thoracic 11; BTS Quality Standard 2026, web extraction",
+  "tag": "decision"
+ },
+ {
+  "q": "Pleural fluid cytology is negative on 25 mL or more. What does the BTS 2026 standard advise?",
+  "a": "Do not repeat cytology. If fluid and imaging have not given the diagnosis, offer pleural biopsy, by image guidance or thoracoscopy.",
+  "sec": "BTS pleural disease guideline 2023: pleural malignancy, malignant pleural effusion and indwelling pleural catheters",
+  "src": "Thoracic 11; BTS Quality Standard 2026, web extraction",
   "tag": "decision"
  }
 ]

@@ -789,5 +789,19 @@
   "sec": "Viva case: pulmonary artery sling with complete tracheal rings (TSRA Clinical Scenarios ch. 85)",
   "src": "TSRA Clinical Scenarios ch. 85",
   "tag": "viva"
+ },
+ {
+  "q": "Borderline left heart in an HLHS variant: which LV volume and pressure support later conversion to two ventricles?",
+  "a": "Indexed LV volume over 40 mL/m² with LV end-diastolic pressure under 13 mmHg. Under 20 mL/m² with a pressure over 13 mmHg points to Fontan completion. Figures from a 2024 review of small series.",
+  "sec": "Borderline left heart: one ventricle or two (added 30 December 2026)",
+  "src": "Congenital 10; Albrahimi and Korun 2024, web extraction",
+  "tag": "number"
+ },
+ {
+  "q": "You cannot tell at birth if a small left ventricle will cope. How do you keep both options open?",
+  "a": "Stage it. Either bilateral PA bands with a ductal stent and a decision at 6 to 8 months, or a Norwood, then a modified Glenn with resection of endocardial fibroelastosis.",
+  "sec": "Borderline left heart: one ventricle or two (added 30 December 2026)",
+  "src": "Congenital 10; Albrahimi and Korun 2024, web extraction",
+  "tag": "decision"
  }
 ]

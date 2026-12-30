@@ -1534,6 +1534,20 @@ Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA
 - Extra risks: neoaortic dilation, Norwood anastomosis obstruction, systemic RV with single tricuspid valve, coronary ischaemia (coronaries arise from the hypoplastic root), earlier Fontan failure, ventricular and AV valve dysfunction, neurocognitive problems.
 - Use MR or CT angiography (echo cannot see the distal ascending aorta adequately). Neoaortic root pathology increases operative complexity at transplant; interval individualised.
 
+
+### Udenafil and the Fontan liver: FUEL FALD (added 30 December 2026)
+
+This was a before-and-after study inside the FUEL open-label extension, with no control group. Of 88 patients enrolled, all were to take udenafil 87.5 mg twice daily for 12 months.
+
+- **Liver stiffness did not change overall.** Ultrasound elastography went from 2.0 to 1.9 m/s (P=0.28; 75 pairs). MR elastography went from 5.3 to 5.2 kPa (P=0.68; 43 pairs).
+- A blood fibrosis score (ELF) fell from 10.4 to 9.8 (P<0.0001). That score has not been validated in Fontan liver disease.
+- Stiffer livers at the start seemed to improve, but this is a subgroup, and very high values tend to fall on repeat testing anyway.
+- The maker of the drug funded the study.
+
+**Say in a viva:** "No drug has been shown to prevent Fontan liver disease. FUEL missed its primary exercise endpoint, and this study has no controls. I would keep up yearly liver surveillance and look for a correctable cause of high venous pressure." A second trial, FUEL-2, is registered; no result was found on 30 December 2026.
+
+Source: Schumacher KR, Dillman J, Goldberg DJ, et al. The FUEL FALD study: effects of udenafil on liver stiffness and fibrosis after Fontan. Pediatr Cardiol 2026, doi:10.1007/s00246-026-04334-9. Journal page, web extraction; exact publication date not shown. https://link.springer.com/article/10.1007/s00246-026-04334-9
+
 ## American ACHD guideline 2025: Eisenmenger syndrome
 
 Added 20 November 2026 from Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease (the American guideline). Circulation 2026;153:e115–e251. Section 4.4.6 read in full (PDF pages 93 to 97, e207 to e211).

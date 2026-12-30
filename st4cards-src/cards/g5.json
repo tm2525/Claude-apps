@@ -775,5 +775,12 @@
   "sec": "Cardiopulmonary bypass in children",
   "src": "TSRA Primer, paediatric bypass page (as read in Congenital 5); EACTS/EACTAIC/EBCP 2024 for the MUF circuit",
   "tag": "physiology"
+ },
+ {
+  "q": "Neonatal bypass: what did the 2026 Fuwai trial of 600 against 400 U/kg heparin show?",
+  "a": "76 neonates. 600 U/kg gave less thrombin generation (F1+2 rise 0.70 v 4.08 nmol/L) and more reached an ACT over 480 s after the first dose (84.2% v 44.7%). Transfusion did not differ. It was too small to judge bleeding or death.",
+  "sec": "Heparin dose for neonatal bypass: 600 or 400 U/kg (added 30 December 2026)",
+  "src": "Congenital 5; Wang 2026, full text, web extraction",
+  "tag": "trial"
  }
 ]

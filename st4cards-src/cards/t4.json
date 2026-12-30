@@ -999,5 +999,19 @@
   "sec": "Perioperative systemic therapy for NSCLC: additions from the FRCS Atlas HTML builds",
   "src": "Thoracic 4, Atlas viva advice; Zhou, JAMA Netw Open 2024, checked in part 28 Dec 2026",
   "tag": "viva"
+ },
+ {
+  "q": "MDT-BRIDGE: what share of borderline resectable NSCLC reached resection after neoadjuvant durvalumab with chemotherapy?",
+  "a": "62.0% (47.2 to 75.3), against 81.5% of those resectable at the start. Single arm, 142 patients, with borderline defined by each local team.",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "Thoracic 4; MDT-BRIDGE 2026, news reports",
+  "tag": "trial"
+ },
+ {
+  "q": "A borderline resectable stage III NSCLC starts chemo-immunotherapy. What must be agreed first?",
+  "a": "The MDT plan: restage after two cycles, operate if resectable, and have radical chemoradiotherapy ready as the fallback.",
+  "sec": "Perioperative immunotherapy: survival updates, mid-2025 to November 2026",
+  "src": "Thoracic 4; MDT-BRIDGE 2026, news reports",
+  "tag": "viva"
  }
 ]

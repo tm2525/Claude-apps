@@ -1223,5 +1223,19 @@
   "sec": "Viva case: Zenker's, epiphrenic and mid-oesophageal diverticula (TSRA Clinical Scenarios ch. 26)",
   "src": "ESGE 2020; TSRA Clinical Scenarios 2nd ed. ch. 26",
   "tag": "number"
+ },
+ {
+  "q": "ROBOT-2 (JAMA Surg 2026): who was randomised, and what was the primary result?",
+  "a": "218 patients with oesophageal or junctional adenocarcinoma, robotic v conventional thoracolaparoscopic oesophagectomy. Median nodes 36 v 32, P=0.005.",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "Thoracic 18; Berlth 2026, abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "Does ROBOT-2 prove that robotic oesophagectomy improves survival?",
+  "a": "No. The end point was node count, a surrogate. One-year survival and complications were similar, and there was no open arm.",
+  "sec": "Oesophageal and junctional cancer: confirmed trial results (ESOPEC, CheckMate 577, SANO, RAMIE)",
+  "src": "Thoracic 18; Berlth 2026, abstract",
+  "tag": "viva"
  }
 ]

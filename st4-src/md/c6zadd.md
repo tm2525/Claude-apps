@@ -4139,8 +4139,8 @@ EACTS/STS 2024 (organ protection, brain, p. 42) recommends bilateral NIRS "combi
 - A dissected or heavily diseased axillary or innominate artery may not be a reliable route for antegrade delivery.
 - Hand over at discharge: zones replaced or covered, how each branch was reconstructed, left subclavian status, distal graft extent, residual disease, and whether a second stage is already indicated or depends on reassessment.
 
-**Frozen elephant trunk for acute type A: a 2026 observational series** (Searched 28 December 2026, paper not found: do not quote these figures)
-- Ma et al, 2026, multicentre series: operative mortality **8.4% (71/850)**; **16.9%** with malperfusion at presentation versus **6.7%** without.
+**Frozen elephant trunk for acute type A: a 2026 observational series** (Corrected 30 December 2026: paper found and the figures below confirmed. Ma et al., Eur Heart J 2026;47:2452-2465; see the Ma 2026 section in this tab)
+- Ma et al, 2026, one surgical team across several hospitals (not a multicentre registry): operative mortality **8.4% (71/850)**; **16.9%** with malperfusion at presentation versus **6.7%** without.
 - Selected patients in experienced centres. The root-procedure subgroup comparison was not a randomisation of hemiarch versus total arch, so it cannot show that adding FET improves survival for all type A patients. Use it for feasibility and selection, not to override the tear-oriented approach.
 
 **Type A worked case and viva (Atlas)**
@@ -4149,6 +4149,26 @@ EACTS/STS 2024 (organ protection, brain, p. 42) recommends bilateral NIRS "combi
 - Viva: new ventricular dysfunction on separation is not automatically "poor protection". Look for coronary compromise, residual AR, loading and a technical cause.
 - Viva: the patient asks whether the dissection is "gone". Explain repair of the dangerous segment versus residual distal disease, which segments need imaging and who arranges it.
 - SBA: adequate proximal repair, then rising acidosis, new abdominal tenderness and a previously dissected SMA. Best next priority? A wait for the scheduled scan; B assume vasoplegia; **C urgent multidisciplinary assessment for residual visceral malperfusion and bowel injury**; D diagnose necrosis from lactate alone; E exclude ischaemia because the SMA enhanced before surgery. Answer C. Central repair can relieve dynamic obstruction but does not guarantee tissue perfusion.
+
+
+### Frozen elephant trunk in acute type A: Ma 2026, outcomes to 20 years (added 30 December 2026)
+
+**Question:** how do patients fare long term after total arch replacement with a frozen elephant trunk (FET) for acute type A dissection? **Design:** retrospective series from one surgical team working in several hospitals, 850 patients operated on from April 2003 to December 2014, mean age 46.5, followed to July 2025 (mean 12.5 years).
+
+| Outcome | Result |
+|---|---|
+| Operative mortality | 8.4% (71/850); 16.9% with malperfusion, 6.7% without |
+| Stroke; spinal cord injury; dialysis | 3.5%; 2.5%; 8.7% |
+| Survival at 5, 10, 15, 20 years | 86.2%, 77.7%, 72.4%, 70.0% (20-year 95% CI 65.8 to 74.0) |
+| Freedom from reoperation at 10 and 20 years | 90.5% and 85.4% |
+| Matched against hemiarch (72 pairs): operative mortality | 6.9% v 4.2%, P = 0.72 |
+| Matched: free of late death, reoperation or distal dilatation at 20 years | 78.0% v 45.6%; HR 0.50 (0.25 to 0.98) |
+
+**Caveats:** not randomised, only 72 matched pairs, and a young, selected group: many had already survived 48 to 72 hours. Late death alone did not differ significantly (P = 0.088). About a third of survivors had no late imaging. Older age, malperfusion, longer bypass and added CABG predicted operative death. Marfan syndrome predicted reoperation (HR 1.94).
+
+**In a viva:** the first job is a live patient with the tear resected. FET is reasonable in expert hands for an arch tear, arch aneurysm or distal malperfusion. This series suggests fewer late aortic events, not proven better survival. The authors do not advise it for every type I dissection. A UK patient is usually older than this cohort, so do not carry the survival figures across.
+
+Source: Ma WG, Chen Y, Chen SW, et al. Frozen elephant trunk for acute type A aortic dissection: long-term outcomes over two decades. Eur Heart J 2026;47:2452-2465, doi:10.1093/eurheartj/ehaf1117. Read 30 December 2026 as a web extraction of the full-text PDF in the University of Insubria repository. https://doi.org/10.1093/eurheartj/ehaf1117
 
 ## Heritable thoracic aortic disease and pregnancy: additions from the FRCS Atlas HTML builds
 

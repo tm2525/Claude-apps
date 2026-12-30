@@ -477,9 +477,9 @@
  },
  {
   "q": "What operation is done for recurrent pneumothorax, when is surgery triggered, and what are recurrence rates?",
-  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after **5 to 7 days** (BTS 2023; was 3 to 5 in 2010)\n- Recurrence about **3%** after VATS, **1.5%** after thoracotomy; about **32%** without surgery (first primary)\n- Flying: not until radiological resolution, then **7 days** after the film shows it; diving discouraged for life unless a **secure procedure** such as surgical pleurectomy",
+  "a": "- **VATS bullectomy** (stapled apical wedge) + **pleurectomy or abrasion**; talc poudrage as alternative/adjunct\n- Trigger: persistent leak or failure to re-expand after **5 to 7 days** (BTS 2023; was 3 to 5 in 2010)\n- Recurrence about **3%** after VATS, **1.5%** after thoracotomy; about **32%** without surgery (first primary)\n- Flying: not until radiological resolution, then **7 days** after the film shows it; diving discouraged for life unless a **secure procedure** such as surgical pleurectomy\n- **BTS Quality Standard 2026**: discuss with surgery within 24 h once a leak has lasted **3 to 5 days**",
   "sec": "Spontaneous pneumothorax: BTS 2023",
-  "src": "Thoracic 7, 11; BTS 2023, checked 28 Dec 2026",
+  "src": "Thoracic 7, 11; BTS 2023, checked 28 Dec 2026; updated 30 Dec 2026",
   "tag": "technique"
  },
  {
@@ -957,5 +957,12 @@
   "sec": "Best evidence topics: paravertebral block and prophylactic minitracheostomy",
   "src": "Abdelaziz, ICVTS 2011 (abstract only)",
   "tag": "decision"
+ },
+ {
+  "q": "Day surgery or next-day discharge after lung cancer resection: what does the 2026 meta-analysis (Jiang) show?",
+  "a": "No clear rise in readmission in selected patients (adjusted OR 0.94 and 1.10, both crossing 1). All observational, GRADE very low, non-inferiority not shown.",
+  "sec": "Day surgery and next-day discharge after lung cancer resection (added 30 December 2026)",
+  "src": "Thoracic 7; Jiang 2026, full text in part",
+  "tag": "viva"
  }
 ]

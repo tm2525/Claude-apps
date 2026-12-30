@@ -164,3 +164,24 @@ Decisions also weigh anaesthetic depth, haemodynamics, vasoactive drugs and the 
 !fig f61_residual_vsd | Original decision chart for a residual VSD on post-bypass TOE, with the guideline thresholds for other lesions after repair. Drawn for these notes from Puchalski et al., ASE 2019.
 
 Percentages of patients who return to bypass after intraoperative TOE were not given in the guideline text read.
+
+## Heparin dose for neonatal bypass: 600 or 400 U/kg (added 30 December 2026)
+
+**Question:** in newborns, does a bigger first dose of heparin hold back clotting on bypass better?
+
+**Design:** randomised trial at one centre (Fuwai, Beijing), 76 babies aged 28 days or less, 38 in each arm. Both arms were topped up to keep the ACT over 480 seconds.
+
+| Result | 600 U/kg | 400 U/kg |
+|---|---|---|
+| Rise in prothrombin fragment F1+2, a marker of thrombin made (primary) | 0.70 nmol/L | 4.08 nmol/L |
+| Reached the ACT target after the first dose | 84.2% | 44.7% |
+| Major bleeding | 0 of 38 | 1 of 38 |
+| Death in hospital | 1 of 38 | 0 of 38 |
+
+The difference in F1+2 was −3.38 nmol/L (95% CI −4.58 to −2.18; P<0.001). Transfusion did not differ.
+
+**Caveat:** the main result is a blood marker, not a clinical outcome. The trial is far too small to show safety, and the perfusionists and anaesthetists were not blinded.
+
+**Say in a viva:** "The usual children's dose is 300 to 400 units/kg, checked by ACT. Newborns often need more: in this trial fewer than half reached 480 seconds after 400 units/kg. I would follow my unit's protocol and never go on bypass on the dose alone. I check the ACT."
+
+Source: Wang H, Liu Q, Gao P, et al. Optimization of anticoagulation strategy during cardiopulmonary bypass in neonates with congenital heart disease: a randomized controlled trial. Drug Des Devel Ther 2026;20:634756, doi:10.2147/DDDT.S634756 (15 October 2026). Full text, web extraction. https://pmc.ncbi.nlm.nih.gov/articles/PMC13679529

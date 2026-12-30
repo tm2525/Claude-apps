@@ -110,7 +110,7 @@ No evidence found; no recommendation on early elective surgery.
 2. Second ipsilateral pneumothorax.
 3. First contralateral pneumothorax.
 4. Synchronous bilateral SP.
-5. Persistent air leak despite **5–7 days** of chest tube drainage, or failure of lung re-expansion.
+5. Persistent air leak despite **5–7 days** of chest tube drainage, or failure of lung re-expansion. (BTS Quality Standard 2026: discuss with thoracic surgery within 24 hours once a leak has lasted 3 to 5 days.)
 6. Spontaneous haemothorax.
 7. Professions at risk (pilots, divers), even after a single episode.
 8. Pregnancy.
@@ -427,6 +427,31 @@ MRI detected subtle chest wall and diaphragm invasion better than CT; malignancy
    - **No** → IPC or therapeutic aspiration.
    - **Yes** → either ambulatory, extended pleurodesis strategy: **IPC ± talc**; or inpatient, early pleurodesis strategy: **chest tube and slurry, or thoracoscopy and poudrage**.
 4. Non-draining septated effusion → consider fibrinolytics.
+
+
+### BTS Quality Standard for pleural disease 2026: the time limits (added 30 December 2026)
+
+This is a UK audit standard that sits on top of the 2023 BTS guideline. It has 16 quality statements. It does not replace the guideline, and BTS says its measures are not mandatory targets. For a surgeon, the new part is the clock.
+
+| Situation | Standard |
+|---|---|
+| Air leak still present after 3 to 5 days of drainage | Call it prolonged. Discuss with thoracic surgery within 24 hours and write down a plan |
+| Second pneumothorax on the same side, or first on the other side | Consider elective surgery if the patient is fit for it |
+| First primary spontaneous pneumothorax | Patient chooses: conservative, ambulatory, aspiration or drain |
+| Chest infection with an effusion of 2 cm or more on ultrasound | Sample within 24 hours; pH at once |
+| Medical treatment of pleural infection has failed | Within 48 hours offer tPA with DNase, a thoracic surgical opinion, or both. VATS before thoracotomy |
+| After discharge with pleural infection | Specialist clinic within 4 weeks |
+| Suspected pleural cancer | Sample within 5 working days of referral; first pathology within 3 working days of sampling |
+| Cytology negative on 25 mL or more | Do not repeat it. Go to image-guided or thoracoscopic biopsy |
+| Malignant effusion | Offer both talc and an indwelling catheter. If the lung will not expand, a catheter |
+
+Failure of medical treatment means the drain has stopped, a collection remains despite a well-placed drain, and inflammatory markers or signs of sepsis persist.
+
+**Difference from the 2023 guideline:** the guideline lists 5 to 7 days of air leak as an indication for a surgical opinion. The 2026 standard goes back to 3 to 5 days.
+
+**Say in a viva:** "I expect the referral at 3 to 5 days, not at a week. I would then decide on fitness, underlying lung disease and the patient's wishes. The date to operate has no trial behind it."
+
+Source: Roberts ME, Rahman NM, Addala DN, et al. British Thoracic Society Quality Standard for Pleural Disease. BMJ Open Respir Res 2026;13:e003760, doi:10.1136/bmjresp-2025-003760 (online 21 May 2026). Read on the BTS page through a web extraction tool that paraphrases; check exact wording before quoting. https://www.brit-thoracic.org.uk/document-library/quality-standards/pleural-disease/bts-quality-standard-for-pleural-disease/
 
 ## FRCS Atlas teaching notes: pneumothorax, pleural infection, malignant effusion, chylothorax and haemothorax
 

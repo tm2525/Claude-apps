@@ -1354,7 +1354,7 @@ Added 24 November 2026 from Køber L, Adamo M, et al. 2026 ESC Guidelines for th
 
 - The footnote defines the scope: severe **high-gradient** stenosis whatever the LVEF, and **low-flow low-gradient** stenosis with HFrEF. In low-flow low-gradient stenosis with HFpEF the text says intervention "should be considered" and defers to the 2025 ESC/EACTS valve guideline. The text adds a life expectancy over 1 year.
 - Aortic stenosis is present in 3% to 7% of chronic HF (more in HFpEF); about 50% of TAVI patients have HF. Once HF appears, intervention is "mandatory" and HF drugs must not delay it.
-- DapaTAVI (open label, 1,222 patients with HF and a risk factor): dapagliflozin after TAVI cut death or worsening HF by 28% at 1 year, mainly worsening HF, so an SGLT2 inhibitor is "reasonable" after TAVI.
+- DapaTAVI (open label, 1,222 patients with HF and a risk factor): dapagliflozin after TAVI cut death or worsening HF by 28% at 1 year, mainly worsening HF, so an SGLT2 inhibitor is "reasonable" after TAVI. EMPAVR (JAMA Cardiol, December 2026, 206 patients, double blind; news report) found no extra LV mass regression with empagliflozin at 6 months; it was not powered for clinical events (added 30 December 2026).
 - Severe aortic regurgitation: ACE inhibitor, ARNI, ARB or MRA while awaiting surgery may help; beta-blockers lengthen diastole and need care. Indications are in the 2025 valve guideline.
 
 ### Other cardiovascular comorbidities

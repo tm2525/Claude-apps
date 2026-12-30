@@ -539,7 +539,27 @@ TACSI, TOP-CABG, DACAB one-year, ROMA, RAPCO and ART are already in this tab. No
 | Result | 21.7% (149 of 686) against 19.7% (127 of 644) of grafts (difference 2.0%, −3.1 to 7.1, p=0.44) despite LDL falling 52% against 4% |
 | Occlusion | Totally occluded grafts 17% against 16%; patients with any occluded graft 30% against 28% (ACC summary; not in the abstract) |
 
-What it changes: early vein graft disease was not reduced by extra LDL lowering, which points to technical and thrombotic causes (my reading, not the trial's conclusion); the conduit-handling consensus and antiplatelet trials earlier in this tab address those. Statins after CABG remain standard; adding a PCSK9 inhibitor for graft patency is not supported.
+What it changes: early vein graft disease was not reduced by extra LDL lowering, which points to technical and thrombotic causes (my reading, not the trial's conclusion); the conduit-handling consensus and antiplatelet trials earlier in this tab address those. Statins after CABG remain standard; adding a PCSK9 inhibitor for graft patency is not supported. For clinical events years after CABG the picture differs: see the VESALIUS-CV subgroup below (added 30 December 2026).
+
+
+### VESALIUS-CV: evolocumab in patients with previous CABG (added 30 December 2026)
+
+1,432 patients in VESALIUS-CV had previous CABG (about 7 years earlier on average) and no previous MI. They had evolocumab 140 mg every 2 weeks or placebo, for a median of 4.5 years. Baseline LDL was 3.0 mmol/L and 88% took a statin.
+
+| Outcome | Evolocumab | Placebo | HR (95% CI) |
+|---|---|---|---|
+| Coronary death, MI, ischaemic stroke or ischaemia-driven revascularisation | 18.4% | 24.6% | 0.72 (0.57 to 0.92) |
+| The same without revascularisation | 9.0% | 11.5% | 0.75 (0.53 to 1.06) |
+| MI | 3.5% | 8.0% | 0.45 (0.27 to 0.74) |
+| Death from any cause | 9.7% | 10.4% | 0.82 (0.58 to 1.17) |
+
+- LDL fell by about 56%. The number needed to treat was 16 for the four-part end point.
+- Caveat: a subgroup shown at a meeting, with no interaction test in the report. There was no significant fall in death. The presenter declared links with the sponsor.
+- It does not contradict NEWTON-CABG. That trial looked at vein graft disease at 2 years in new grafts; this one looked at clinical events years after surgery.
+- Viva: "Lower LDL after CABG prevents events, mostly MI and repeat revascularisation. It has not been shown to protect early vein grafts."
+- UK: statin first, then ezetimibe. Check the current NICE criteria before offering a PCSK9 inhibitor; I did not check them.
+
+Source: Verma S, et al. Evolocumab in patients with prior CABG, VESALIUS-CV subgroup. EACTS 2026, Barcelona, 8 October 2026. No journal citation given. Read as the TCTMD report (12 October 2026) through an extraction tool. https://www.tctmd.com/news/evolocumab-reduces-mace-patients-prior-cabg-no-mi-vesalius-cv
 
 ### FAVOR IV-QVAS: physiology-guided grafting at valve surgery
 
@@ -1398,13 +1418,33 @@ Why it should work is in the consensus section above (intact vasa vasorum, adven
 | PATENCY (China; Circulation 2021, BMJ 2025) | 2,655 patients, 7 centres; CT angiography | Occlusion 2.8% against 4.8% at 3 months; 3.7% against 6.5% at 12 months; 5.7% against 9.0% at 3 years | Surgical treatment of the leg wound by 3 months 10.3% against 4.3% |
 | SWEDEGRAFT (ESC 2024) | Registry-based, 902 patients, 8 Swedish centres and 1 Danish | Graft failure (occlusion or over 50% stenosis on CT or angiogram, or death) at 2 years 19.8% against 24.0%; difference -4.3% (-10.1 to 1.6), P = 0.15 | 24.7% against 13.8% at 3 months; 49.6% against 25.2% at 2 years |
 
-- Clinical outcomes. PATENCY at 3 years: non-fatal MI 1.2% against 2.7%, repeat revascularisation 1.1% against 2.2%, recurrent angina 6.2% against 8.4%, cardiac readmission 7.1% against 10.2%, all lower with no-touch; no difference in death or the combined end point (press release; no hazard ratios given). SWEDEGRAFT: death, MI or revascularisation 12.6% against 9.9% at a mean of 52 months, HR 1.30 (0.87 to 1.93). SUPERIOR SVG: 18.1% against 15.4%.
+- Clinical outcomes. PATENCY at 3 years: non-fatal MI 1.2% against 2.7%, repeat revascularisation 1.1% against 2.2%, recurrent angina 6.2% against 8.4%, cardiac readmission 7.1% against 10.2%, all lower with no-touch; no difference in death or the combined end point (press release; no hazard ratios given). SWEDEGRAFT: death, MI or revascularisation 12.6% against 9.9% at a mean of 52 months, HR 1.30 (0.87 to 1.93); superseded at a median of 6.5 years by 19.8% against 20.4%, HR 0.98 (0.73 to 1.31) (JAMA Cardiol 2026, abstract; added 30 December 2026). SUPERIOR SVG: 18.1% against 15.4%.
 - A trial name to get right: the large Chinese trial is PATENCY. "PATENT SVG" is the small pilot.
 - Wound risk in PATENCY was higher in women, diabetics and hypertensives, and fell as the trial went on.
 - Mannion: harvest-site complications needing vacuum dressing or intravenous antibiotics 18% with no-touch against 2% with endoscopic harvest (as quoted by Papakonstantinou).
-- Reading: no-touch reliably lowers early occlusion in the largest trial and in its home centre; the Scandinavian pragmatic trial did not confirm it; every trial shows more leg wound trouble. The 2018 guideline's IIa B for no-touch with open harvest predates SWEDEGRAFT.
+- Reading: no-touch reliably lowers early occlusion in the largest trial and in its home centre; the Scandinavian pragmatic trial did not confirm it, and found no clinical benefit at 7 years; every trial shows more leg wound trouble. The 2018 guideline's IIa B for no-touch with open harvest predates SWEDEGRAFT.
 
 !fig f99_patency_evidence | Graft results by conduit and harvest method: RAPS late angiography, 16-year patency in the Souza trial with Suma's gastroepiploic series for scale, graft failure in the three multicentre no-touch trials, and the PREVENT IV harvest analysis. Bars from zero; each panel has its own definition of failure, so compare within panels only. Drawn for these notes from the sources listed in parts 2, 4 and 5
+
+
+### SWEDEGRAFT at 7 years: no clinical gain from no-touch vein (added 30 December 2026)
+
+| Item | Result |
+|---|---|
+| Design | Prespecified extended follow-up of the randomised trial; 8 Swedish centres and 1 Danish |
+| Patients | 902 randomised, 900 analysed: 454 no-touch, 446 conventional; mean age 67; 12% women; median follow-up 6.5 years |
+| Primary composite (the extract I read did not define it; components reported are below) | 19.8% no-touch against 20.4% conventional; HR 0.98 (0.73 to 1.31), P = 0.90 |
+| Death | HR 0.84 (0.53 to 1.35) |
+| Myocardial infarction | HR 0.74 (0.44 to 1.24) |
+| Repeat revascularisation | HR 1.07 (0.73 to 1.56) |
+
+- This supersedes the interim figure in this section (HR 1.30 at a mean of 52 months). The early lean against no-touch has gone, but no benefit has appeared.
+- The authors weigh this against the extra leg wound trouble already reported, and do not find a net benefit from routine use.
+- Caveat: the intervals are wide. A modest benefit or harm is not excluded. PATENCY, which is larger, still shows less vein occlusion to 3 years.
+- Viva: "No-touch can improve early patency, but SWEDEGRAFT found no difference in graft failure at 2 years or clinical events at 7 years, with more leg wound problems. I would not use it routinely."
+- UK: this supports endoscopic or careful open harvest as the default, with no-touch kept for selected patients (my reading, not the trial's wording).
+
+Source: Dalén M, Modrau IS, Jeppsson A, et al. No-touch vs conventional vein grafts in coronary surgery. JAMA Cardiol 2026, doi:10.1001/jamacardio.2026.4222 (NCT03501303). Abstract read on a reference-manager page through an extraction tool; full text not read. The PubMed page would not open. https://www.citedrive.com/en/discovery/no-touch-vs-conventional-vein-grafts-in-coronary-surgery/
 
 ### Leg wound complications, in one table
 
@@ -1421,7 +1461,7 @@ Management of a leg wound that breaks down was not covered in the sources read f
 ### Viva lines
 
 - "PREVENT IV raised the alarm but was not randomised for harvest. REGROUP, which was, found no difference in death, infarction or revascularisation at about 3 and 5 years with expert harvesters, and fewer leg infections. VICO shows open harvest keeps slightly more endothelium, with no difference in events."
-- "No-touch means a fat pedicle, no distension and storage in blood. It halves occlusion in PATENCY; SWEDEGRAFT was neutral; leg wound problems roughly double. I would use it in a thin, non-diabetic patient with a good leg and endoscopic harvest in an obese diabetic."
+- "No-touch means a fat pedicle, no distension and storage in blood. It halves occlusion in PATENCY; SWEDEGRAFT was neutral for graft failure at 2 years and for clinical events at 7 years; leg wound problems roughly double. I would use it in a thin, non-diabetic patient with a good leg and endoscopic harvest in an obese diabetic."
 
 
 ## Conduit harvest in drawings 5: second mammary, gastroepiploic and short saphenous vein, and choosing by target
@@ -1451,6 +1491,25 @@ Added 15 December 2026 from: (1) Taggart DP, Benedetto U, Gerry S, et al.; Arter
 
 - Guideline position: bilateral mammary grafting is IIa B when sternal risk is not excessive (STS 2016; ESC/EACTS 2018), with skeletonised harvest (STS IIa B), smoking cessation (I C) and glycaemic control (IIa B) to protect the sternum. The sternal wound figures from ART are in the 2018 guideline section of this tab.
 - Harvest of the right mammary follows the left; a source describing right-sided differences step by step was not read for these notes.
+
+
+### ART at 15 years: still no survival gain from two mammaries (added 30 December 2026)
+
+| Item | 15-year result |
+|---|---|
+| Design | Extended follow-up (secondary analysis) of the ART randomised trial; 28 centres, 7 countries, recruited 2004 to 2007 |
+| Patients | 3,102: 1,548 bilateral, 1,554 single; vital status known in 98% |
+| Death from any cause | 37.8% bilateral against 37.6% single; HR 1.00 (0.89 to 1.12), P = 0.97 |
+| Death, MI or stroke | 43.9% against 45.8%; HR 0.94 (0.85 to 1.05) |
+| Crossover | 14% of the bilateral arm ended with one arterial graft; 23% of the single arm also had a radial artery |
+
+- This replaces the 10-year result as the latest ART figure. Mortality was the same in both arms at 15 years.
+- The caveat has not changed. Crossover and radial use in the single arm pull the result towards no difference, so ART does not prove that a second arterial graft is useless.
+- The single-arm radial figure is 23% here and 21.8% in the 10-year abstract. Quote "about a fifth to a quarter".
+- Viva: "ART showed no survival advantage by intention to treat at 10 or 15 years. I choose a second arterial graft by age, target, stenosis and sternal risk. The radial has pooled randomised support. ROMA is the trial that should answer the wider question."
+- UK: a UK-led trial, so expect to be asked about it.
+
+Source: Taggart DP, Gaudino M, Gerry S, et al. Long-term outcomes following bilateral vs single internal thoracic artery grafts: a secondary analysis of a randomized clinical trial. JAMA Cardiol 2026, online 2 September 2026, doi:10.1001/jamacardio.2026.3232. Read as a news report of the paper (Medical Dialogues) through an extraction tool; abstract, full text and the published letters not read. https://medicaldialogues.in/cardiology-ctvs/news/bilateral-vs-single-arterial-grafting-in-cabg-no-survival-advantage-at-15-years-suggests-jama-study-178893
 
 ### Right gastroepiploic artery (Suma 2013)
 
@@ -1531,7 +1590,7 @@ Also class I: refractory angina despite medical therapy and PCI; survivors of is
 | Diabetes | FREEDOM (1900): 5-year death, MI or stroke 18.7% against 26.6% with PCI (p 0.005), across all SYNTAX tertiles |
 | EF 35% or less | STICH: death at 56 months 36% against 41% (p 0.12); STICHES at about 10 years 58.9% against 66.1% (p 0.02) |
 | Off- or on-pump | CORONARY and ROOBY no 30-day difference; ROOBY at 5 years more deaths off-pump (15.2% against 11.9%); off-pump may suit selected high-risk patients (Gaudino review) |
-| Two mammaries | ART (3102): 10-year death HR 0.96 (0.82 to 1.12); heavy crossover (13.9% and 21.8%); sternal complications 2 to 3 times higher with both |
+| Two mammaries | ART (3102): 10-year death HR 0.96 (0.82 to 1.12), 15-year death HR 1.00 (0.89 to 1.12); heavy crossover (13.9% and 21.8%); sternal complications 2 to 3 times higher with both |
 | Vein harvest | REGROUP (1150): endoscopic and open similar, MACE HR 1.12 (0.83 to 1.51) |
 | Radial as second conduit | RADIAL pooled (1036): death, MI or repeat revascularisation HR 0.67 (0.49 to 0.90); occlusion HR 0.44 |
 | Graft flow | TTFM meta-analysis: sensitivity 0.25 to 0.46, specificity 0.94 to 0.98; abnormal if mean flow under 15 (arterial) or 20 (vein) mL/min, pulsatility index about 5 or more, diastolic filling under 50% |

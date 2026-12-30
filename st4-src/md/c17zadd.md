@@ -404,7 +404,20 @@ Added 20 November 2026 from Casselman FPA, Lance MD, Ahmed A, et al. 2024 EACTS/
 - Stored and fresh products are equally effective; they differ in infection, TRALI and TRIM risk. To reduce TRALI, FFP and platelets come from men, never-pregnant women or HLA-antibody-negative women.
 - Storage age: RECESS (1098 patients, ≤10 vs ≥21 days, leucodepleted): no difference in organ dysfunction or death. Swedish registry 47,071 patients and the ABLE trial: storage time does not affect mortality, adverse events or infection.
 - Leucodepletion (standard in Europe): RCT 1085 patients, infection lower with leucodepleted cells (21.6% vs 31.6%), no mortality difference; another study: ventilation 10.2 vs 14.7 h.
-- Platelets: single-donor apheresis or pooled from 4–5 donors (pooled carries more infection risk). Storage 2–5 days not linked to outcome (3272 patients).
+- Platelets: single-donor apheresis or pooled from 4–5 donors (pooled carries more infection risk). Storage 2–5 days not linked to outcome (3272 patients). Cold storage for up to 21 days was non-inferior for haemostasis in CHIPS, JAMA 2026 (added 30 December 2026; see the CHIPS section in this tab).
+
+
+### Cold-stored platelets for bleeding after bypass: CHIPS 2026 (added 30 December 2026)
+
+**Question:** do platelets kept in the fridge for up to 21 days stop bleeding as well as standard room-temperature platelets kept for up to 7 days? **Design:** randomised (2 to 1), partially blinded, non-inferiority trial at 27 sites in the USA and Australia. Children and adults who were actively bleeding after surgery on bypass; 989 analysed (650 cold, 339 room temperature).
+
+**Result:** the haemostatic score (1 to 5, higher is worse) differed by only 0.09 (95% credible interval -0.06 to 0.23) against a margin of 1 point, so cold platelets were non-inferior at every storage time tested. Median 24-hour chest drain loss was 8.9 against 8.4 mL/kg, not significant. Thrombosis, kidney failure and death did not differ, but **re-exploration was more frequent with cold platelets** (figures not in the abstract).
+
+**Caveats:** the main end point is a clinical score, the margin is wide, and the mean age of 42 mixes infants with adults.
+
+**In a viva:** the gain is supply, with less waste and a longer shelf life, not better haemostasis. The trigger is unchanged: give platelets for bleeding with a count under 50 × 10⁹/L, or for bleeding on antiplatelet drugs (IIa, C). Mention the re-exploration signal. Whether your UK blood service issues cold platelets was not checked.
+
+Source: Spinella PC, Zantek ND, VanBuren JM, et al. Cold and room-temperature platelets in cardiac surgery: the CHIPS randomized clinical trial. JAMA 2026;336(14):1216-1227, doi:10.1001/jama.2026.13328 (online 17 August 2026). Abstract, web extraction. https://jamanetwork.com/journals/jama/article-abstract/2852953
 
 ### POC-guided algorithms
 - Cardiac surgery uses 20% of US blood products; significant postoperative bleeding in 5–10%.

@@ -43,9 +43,9 @@
  },
  {
   "q": "What were the ART trial 10-year results?",
-  "a": "- **3,102** patients\n- 10-year death **20.3% vs 21.2%** (HR 0.96)\n- **13.9%** crossover; **21.8%** of single-artery patients also got a radial",
+  "a": "- **3,102** patients\n- 10-year death **20.3% vs 21.2%** (HR 0.96)\n- **13.9%** crossover; **21.8%** of single-artery patients also got a radial\n- **15 years** (JAMA Cardiol 2026): death **37.8% v 37.6%**, HR 1.00: still no difference",
   "sec": "What is confirmed, and sources",
-  "src": "ART (checked by card-checking pass)",
+  "src": "ART (checked by card-checking pass); updated 30 Dec 2026",
   "tag": "trial"
  },
  {

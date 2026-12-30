@@ -712,5 +712,12 @@
   "sec": "UK TAVI, SMART and BHF PROTECT-TAVI: three recent TAVI trials",
   "src": "Kharbanda NEJM 2025 (abstract)",
   "tag": "trial"
+ },
+ {
+  "q": "EMPAVR: does empagliflozin increase LV mass regression after TAVI?",
+  "a": "No. Adjusted difference 2.03 g/m2 (-1.61 to 5.67), P = 0.27, at 6 months in 206 patients. It was not powered for clinical events, so it does not overturn DapaTAVI.",
+  "sec": "Transcatheter trials 2026: cerebral protection head to head, anticoagulation after TAVI and two-year transseptal mitral replacement",
+  "src": "Cardiac 20; Sørensen 2026, news report",
+  "tag": "trial"
  }
 ]

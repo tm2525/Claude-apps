@@ -8,9 +8,9 @@
  },
  {
   "q": "What drain outputs mandate exploration for traumatic haemothorax in TSRA ch. 115, and how do chapters differ?",
-  "a": "- **More than 1,500 ml at once**\n- **More than 250 ml/h for 2–4 h** (ch. 114: **200 ml/h**)\n- **More than 1,500 ml in 24 h**\n- **Physiology overrides the numbers** (level II)",
+  "a": "- **More than 1,500 ml at once**\n- **More than 250 ml/h for 2–4 h** (ch. 114: **200 ml/h**)\n- **More than 1,500 ml in 24 h**\n- **Physiology overrides the numbers** (level II)\n- **WSES-AAST 2025**: over **200 mL/h for 3 h**, or over 1,500 mL in 24 h",
   "sec": "Haemothorax and pneumothorax in trauma",
-  "src": "TSRA ch. 115; ch. 114",
+  "src": "TSRA ch. 115; ch. 114; updated 30 Dec 2026",
   "tag": "number"
  },
  {
@@ -449,9 +449,9 @@
  },
  {
   "q": "What ATLS haemothorax thresholds should be quoted?",
-  "a": "- **1,500 mL at once** (or one third of blood volume)\n- **200 mL/h for 2–4 h** (2–4 h cited to the 9th edition)\n- Continuing transfusion need\n- **Physiology decides, not the bottle**\n- Tubes **28–32F** (RCEMLearning)",
+  "a": "- **1,500 mL at once** (or one third of blood volume)\n- **200 mL/h for 2–4 h** (2–4 h cited to the 9th edition)\n- Continuing transfusion need\n- **Physiology decides, not the bottle**\n- Tubes **28–32F** (RCEMLearning)\n- **WSES-AAST 2025**: over **200 mL/h for 3 h**, or over 1,500 mL in 24 h",
   "sec": "ATLS 10th edition: needle decompression site and thoracotomy thresholds for haemothorax (secondary reports)",
-  "src": "RCEMLearning (ATLS 9th); Trauma Bundle (secondary)",
+  "src": "RCEMLearning (ATLS 9th); Trauma Bundle (secondary); updated 30 Dec 2026",
   "tag": "number"
  },
  {
@@ -774,6 +774,27 @@
   "a": "- Box: TSRA Clin Scen ch. 52 **between MCLs, notch to xiphoid** vs TSRA ch. 114 **right MCL to left MAL, clavicles to epigastrium**\n- Time: chapter ~**20 min**; ch. 114 **<15 min CPR** (penetrating); RCEM **10 min** for tamponade; **ERC 2025: ≤15 min** (supports ch. 114)\n- Pericardiocentesis: say **\"bridge only\"**",
   "sec": "Viva case: penetrating cardiac trauma (TSRA Clinical Scenarios ch. 52)",
   "src": "TSRA Clin Scen ch. 52; TSRA ch. 114; ERC 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "WSES-AAST 2025: when does traumatic haemothorax need an operation?",
+  "a": "Instability from chest bleeding, over 1,500 mL in 24 hours, or over 200 mL an hour for 3 consecutive hours.",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Thoracic 15; WSES-AAST 2025",
+  "tag": "number"
+ },
+ {
+  "q": "WSES-AAST 2025: which stable patients with traumatic haemothorax need a drain?",
+  "a": "Drain at 500 mL or more. Under 300 mL, manage conservatively. If unstable, drain whatever the volume.",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Thoracic 15; WSES-AAST 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Rib fixation without a flail: how do WSES-AAST 2025, EAST 2017 and the trials differ?",
+  "a": "WSES-AAST: consider for 3 or more severely displaced fractures on one side, within 48 to 72 hours. EAST 2017: no recommendation. Marasco 2022 and Meyer 2023: no benefit.",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Thoracic 15; WSES-AAST 2025",
   "tag": "viva"
  }
 ]

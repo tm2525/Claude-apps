@@ -1489,5 +1489,19 @@
   "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
   "src": "2025 ESC/EACTS, as quoted in the Atlas worked case",
   "tag": "guideline"
+ },
+ {
+  "q": "What is the newest evidence for early surgery in asymptomatic severe primary MR, and how strong is it?",
+  "a": "A Korean target trial emulation, 802 patients: death HR 0.69 (0.41 to 0.94); weighted 15-year survival 79.6% against 65.7%. It is observational, so it supports early repair but does not prove it.",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 1; Ahn 2026, full text read in part",
+  "tag": "trial"
+ },
+ {
+  "q": "What is a target trial emulation?",
+  "a": "Observational data analysed as if they came from a randomised trial, with set entry criteria, a time zero and defined strategies. It reduces timing bias. Unmeasured confounding remains.",
+  "sec": "Mitral regurgitation and stenosis: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 1; Ahn 2026, full text read in part",
+  "tag": "viva"
  }
 ]

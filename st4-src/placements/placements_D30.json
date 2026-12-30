@@ -1,0 +1,14 @@
+[
+ {
+  "fig": "d30_trials_2026",
+  "slug": "guidecheck",
+  "anchor": "A search for trials, cohorts and guidelines from September to December 2026",
+  "caption": "New trial results added on 30 December 2026: square = estimate, line = 95% CI. Drawn for these notes from the reports cited in Cardiac 1, 5, 10 and 14"
+ },
+ {
+  "fig": "d30_pleural_clock",
+  "slug": "t11",
+  "anchor": "This is a UK audit standard that sits on top of the 2023 BTS guideline",
+  "caption": "When to call the thoracic surgeon: BTS Quality Standard for pleural disease 2026. Drawn for these notes from the standard"
+ }
+]

@@ -78,9 +78,9 @@
  },
  {
   "q": "What are the indications for surgery in spontaneous pneumothorax?",
-  "a": "- Air leak **≥3 days** (TSRA); despite **5 to 7 days** drainage or failure to re-expand (BTS 2023; BTS 2010 said opinion at 3 to 5)\n- Second ipsilateral; first contralateral; synchronous bilateral\n- First with tension; first SSP with significant compromise\n- Spontaneous haemothorax\n- High-risk job (pilots, divers); living far from care; pregnancy",
+  "a": "- Air leak **≥3 days** (TSRA); despite **5 to 7 days** drainage or failure to re-expand (BTS 2023; BTS 2010 said opinion at 3 to 5)\n- Second ipsilateral; first contralateral; synchronous bilateral\n- First with tension; first SSP with significant compromise\n- Spontaneous haemothorax\n- High-risk job (pilots, divers); living far from care; pregnancy\n- **BTS Quality Standard 2026**: discuss with surgery within 24 h once a leak has lasted **3 to 5 days**",
   "sec": "Pneumothorax: indications for surgery and results",
-  "src": "Thoracic 11; TSRA ch. 23; BTS 2023",
+  "src": "Thoracic 11; TSRA ch. 23; BTS 2023; updated 30 Dec 2026",
   "tag": "decision"
  },
  {
@@ -274,9 +274,9 @@
  },
  {
   "q": "What chest drain outputs indicate thoracotomy for haemothorax?",
-  "a": "- Initial **>1,500 mL** at once\n- Ongoing **>250 mL/h for 2 to 4 h** (ch. 115); **200 mL/h** for 2 to 4 h (ch. 114, summary)\n- **>1,500 mL in 24 h**\n- Thoracic 10: 1000 to 1500 on insertion; continuing transfusion\n- **Physiology overrides the numbers**; blocked drain doesn't exclude bleeding",
+  "a": "- Initial **>1,500 mL** at once\n- Ongoing **>250 mL/h for 2 to 4 h** (ch. 115); **200 mL/h** for 2 to 4 h (ch. 114, summary)\n- **>1,500 mL in 24 h**\n- Thoracic 10: 1000 to 1500 on insertion; continuing transfusion\n- **Physiology overrides the numbers**; blocked drain doesn't exclude bleeding\n- **WSES-AAST 2025**: over **200 mL/h for 3 h**, or over 1,500 mL in 24 h",
   "sec": "Chest trauma: tension, massive haemothorax and thoracotomy",
-  "src": "Thoracic 15; TSRA ch. 115, 114; Thoracic 10; Thoracic summary",
+  "src": "Thoracic 15; TSRA ch. 115, 114; Thoracic 10; Thoracic summary; updated 30 Dec 2026",
   "tag": "number"
  },
  {

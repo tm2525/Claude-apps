@@ -22,9 +22,9 @@
  },
  {
   "q": "What were the confirmed long-term figures from STICHES and ART?",
-  "a": "- **STICHES** (median 9.8 yrs): death **58.9% v 66.1%** (HR 0.84), **NNT 14**\n- **ART** (10 yrs): death **20.3%** BITA v **21.2%** single ITA (HR 0.96)\n- ART crossover: 13.9% of BITA got one ITA; 21.8% of single arm also had a radial\n- ROMA: enrolment complete, results awaited when last checked",
+  "a": "- **STICHES** (median 9.8 yrs): death **58.9% v 66.1%** (HR 0.84), **NNT 14**\n- **ART** (10 yrs): death **20.3%** BITA v **21.2%** single ITA (HR 0.96)\n- ART crossover: 13.9% of BITA got one ITA; 21.8% of single arm also had a radial\n- ROMA: enrolment complete, results awaited when last checked\n- **15 years** (JAMA Cardiol 2026): death **37.8% v 37.6%**, HR 1.00: still no difference",
   "sec": "Coronary surgery",
-  "src": "Cardiac 5 overview (guideline table; STICH/ART confirmed 17 Nov 2026)",
+  "src": "Cardiac 5 overview (guideline table; STICH/ART confirmed 17 Nov 2026); updated 30 Dec 2026",
   "tag": "trial"
  },
  {
@@ -253,9 +253,9 @@
  },
  {
   "q": "What is the evidence for no-touch vein harvest?",
-  "a": "- Network MA (18 RCTs, 6,543 pts): occlusion **RR 0.56**\n- Tian RCT (2,655): occlusion **2.8% v 4.8%** at 3 months; **3.7% v 6.5%** at 12 months\n- But leg wound complications needing surgery **10.3% v 4.3%** (OR 2.55)\n- **SWEDEGRAFT** (900, registry RCT) result not in consensus\n- No convincing evidence of better **cardiac outcomes**, only patency",
+  "a": "- Network MA (18 RCTs, 6,543 pts): occlusion **RR 0.56**\n- Tian RCT (2,655): occlusion **2.8% v 4.8%** at 3 months; **3.7% v 6.5%** at 12 months\n- But leg wound complications needing surgery **10.3% v 4.3%** (OR 2.55)\n- **SWEDEGRAFT** (900, registry RCT) result not in consensus\n- No convincing evidence of better **cardiac outcomes**, only patency\n- **SWEDEGRAFT 7 years** (2026): events 19.8% v 20.4%, HR 0.98: no clinical gain",
   "sec": "Conduit harvest and handling: the 2024 ESC/EACTS consensus, endoscopic or open vein harvest (REGROUP), no-touch vein and the radial artery",
-  "src": "ESC/EACTS 2024 conduit consensus (Sandner, EHJ 2025)",
+  "src": "ESC/EACTS 2024 conduit consensus (Sandner, EHJ 2025); updated 30 Dec 2026",
   "tag": "trial"
  },
  {
@@ -1261,9 +1261,9 @@
  },
  {
   "q": "Compare the PATENCY and SWEDEGRAFT trials of no-touch vein harvest.",
-  "a": "- **PATENCY** (China, 2,655, CT): occlusion **2.8% v 4.8%** (3 mo), **3.7% v 6.5%** (12 mo), **5.7% v 9.0%** (3 yrs); fewer MI, revasc, angina; no death difference; leg surgery 10.3% v 4.3%\n- **SWEDEGRAFT** (902, pragmatic): graft failure or death at 2 yrs **19.8% v 24.0%** (P = 0.15, **neutral**); wound problems **49.6% v 25.2%** at 2 yrs; MACE HR 1.30 NS\n- 2018 IIa B for no-touch predates SWEDEGRAFT",
+  "a": "- **PATENCY** (China, 2,655, CT): occlusion **2.8% v 4.8%** (3 mo), **3.7% v 6.5%** (12 mo), **5.7% v 9.0%** (3 yrs); fewer MI, revasc, angina; no death difference; leg surgery 10.3% v 4.3%\n- **SWEDEGRAFT** (902, pragmatic): graft failure or death at 2 yrs **19.8% v 24.0%** (P = 0.15, **neutral**); wound problems **49.6% v 25.2%** at 2 yrs; MACE HR 1.30 NS\n- 2018 IIa B for no-touch predates SWEDEGRAFT\n- **SWEDEGRAFT 7 years** (2026): events 19.8% v 20.4%, HR 0.98: no clinical gain",
   "sec": "Conduit harvest in drawings 4: the vein harvest evidence and the no-touch technique",
-  "src": "PATENCY (AHA news, BMJ press release); SWEDEGRAFT (ESC 2024 press release)",
+  "src": "PATENCY (AHA news, BMJ press release); SWEDEGRAFT (ESC 2024 press release); updated 30 Dec 2026",
   "tag": "trial"
  },
  {
@@ -1275,16 +1275,16 @@
  },
  {
   "q": "Give the viva lines on vein harvest evidence and when to use no-touch.",
-  "a": "- **PREVENT IV** raised alarm but not randomised; **REGROUP** (randomised, experts) no difference in events, fewer leg infections; **VICO**: open keeps more endothelium, no event difference\n- **No-touch**: fat pedicle, no distension, blood storage; **halves occlusion** in PATENCY; SWEDEGRAFT neutral; leg wound problems roughly double\n- Use no-touch in a **thin non-diabetic** with good leg; endoscopic in an **obese diabetic**",
+  "a": "- **PREVENT IV** raised alarm but not randomised; **REGROUP** (randomised, experts) no difference in events, fewer leg infections; **VICO**: open keeps more endothelium, no event difference\n- **No-touch**: fat pedicle, no distension, blood storage; **halves occlusion** in PATENCY; SWEDEGRAFT neutral; leg wound problems roughly double\n- Use no-touch in a **thin non-diabetic** with good leg; endoscopic in an **obese diabetic**\n- **SWEDEGRAFT 7 years** (2026): events 19.8% v 20.4%, HR 0.98: no clinical gain",
   "sec": "Conduit harvest in drawings 4: the vein harvest evidence and the no-touch technique",
-  "src": "PATENCY (AHA news, BMJ press release); SWEDEGRAFT (ESC 2024 press release)",
+  "src": "PATENCY (AHA news, BMJ press release); SWEDEGRAFT (ESC 2024 press release); updated 30 Dec 2026",
   "tag": "viva"
  },
  {
   "q": "What did the ART trial show at 10 years, and why might it be neutral?",
-  "a": "- **3,102** patients: bilateral v single IMA\n- 10-yr death **20.3% v 21.2%** (HR 0.96, P = 0.62)\n- Death, MI or stroke 24.9% v 27.3% (HR 0.90)\n- Crossover: **13.9%** of BIMA got one IMA; **21.8%** of single group also had a radial (two arterial grafts)\n- BIMA **IIa B** if sternal risk not excessive; skeletonise (IIa B), stop smoking (I C), glycaemic control (IIa B)",
+  "a": "- **3,102** patients: bilateral v single IMA\n- 10-yr death **20.3% v 21.2%** (HR 0.96, P = 0.62)\n- Death, MI or stroke 24.9% v 27.3% (HR 0.90)\n- Crossover: **13.9%** of BIMA got one IMA; **21.8%** of single group also had a radial (two arterial grafts)\n- BIMA **IIa B** if sternal risk not excessive; skeletonise (IIa B), stop smoking (I C), glycaemic control (IIa B)\n- **15 years** (JAMA Cardiol 2026): death **37.8% v 37.6%**, HR 1.00: still no difference",
   "sec": "Conduit harvest in drawings 5: second mammary, gastroepiploic and short saphenous vein, and choosing by target",
-  "src": "Taggart NEJM 2019 (ART, abstract); STS 2016; ESC/EACTS 2018",
+  "src": "Taggart NEJM 2019 (ART, abstract); STS 2016; ESC/EACTS 2018; updated 30 Dec 2026",
   "tag": "trial"
  },
  {
@@ -2553,5 +2553,47 @@
   "sec": "Emergency and urgent CABG against stents: the newest evidence",
   "src": "Holck, Lancet 2026 (abstract)",
   "tag": "trial"
+ },
+ {
+  "q": "ART at 15 years: what happened to survival with bilateral against single mammary grafting?",
+  "a": "No difference. Death 37.8% against 37.6%, HR 1.00 (0.89 to 1.12). Death, MI or stroke 43.9% against 45.8%, HR 0.94 (0.85 to 1.05).",
+  "sec": "Conduit harvest in drawings 5: second mammary, gastroepiploic and short saphenous vein, and choosing by target",
+  "src": "Cardiac 5; Taggart 2026, news report of the paper",
+  "tag": "trial"
+ },
+ {
+  "q": "Why does a neutral ART not prove that a second arterial graft is useless?",
+  "a": "Crossover: at 15 years 14% of the bilateral arm had ended with one arterial graft, and 23% of the single arm also had a radial artery. Both dilute any difference.",
+  "sec": "Conduit harvest in drawings 5: second mammary, gastroepiploic and short saphenous vein, and choosing by target",
+  "src": "Cardiac 5; Taggart 2026, news report of the paper",
+  "tag": "viva"
+ },
+ {
+  "q": "SWEDEGRAFT at 7 years: does no-touch vein harvest reduce clinical events?",
+  "a": "No. Primary composite 19.8% no-touch against 20.4% conventional, HR 0.98 (0.73 to 1.31), at a median of 6.5 years.",
+  "sec": "Conduit harvest in drawings 4: the vein harvest evidence and the no-touch technique",
+  "src": "Cardiac 5; Dalén 2026, abstract",
+  "tag": "trial"
+ },
+ {
+  "q": "How do you reconcile PATENCY and SWEDEGRAFT on no-touch vein?",
+  "a": "PATENCY (2,655 patients) showed less vein occlusion to 3 years. SWEDEGRAFT (900) showed no significant difference in graft failure at 2 years or in events at 7 years. Both had more leg wound trouble. Selective, not routine, use.",
+  "sec": "Conduit harvest in drawings 4: the vein harvest evidence and the no-touch technique",
+  "src": "Cardiac 5; Dalén 2026, abstract",
+  "tag": "viva"
+ },
+ {
+  "q": "VESALIUS-CV, previous CABG subgroup: what did evolocumab do?",
+  "a": "Four-part MACE 18.4% against 24.6%, HR 0.72 (0.57 to 0.92); MI HR 0.45 (0.27 to 0.74). Death was not significantly lower, HR 0.82 (0.58 to 1.17). Subgroup, meeting report only.",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "Cardiac 5; VESALIUS-CV, EACTS 2026, TCTMD report",
+  "tag": "trial"
+ },
+ {
+  "q": "NEWTON-CABG was neutral but VESALIUS-CV was positive after CABG. Why is that not a contradiction?",
+  "a": "Different questions. NEWTON-CABG measured vein graft disease at 2 years in new grafts. VESALIUS-CV measured clinical events in patients about 7 years after CABG.",
+  "sec": "Coronary surgery evidence 2025 to 2026: NEWTON-CABG, FAVOR IV-QVAS, two STS registry analyses and the ESC/EACTS consensus on mechanical complications",
+  "src": "Cardiac 5; VESALIUS-CV, EACTS 2026, TCTMD report",
+  "tag": "viva"
  }
 ]

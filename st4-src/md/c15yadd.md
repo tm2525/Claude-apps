@@ -586,6 +586,19 @@ How to reconcile them in a viva:
 - Different devices. A microaxial pump unloads the LV. Peripheral VA-ECLS supports both circulations but raises LV afterload, and few ECLS-SHOCK patients were vented.
 - Both raised bleeding and limb ischaemia. DanGer Shock: one death prevented for every 8 treated, one composite complication for every 6.
 
+
+### CHIP-BCIS3: unloading the LV during high-risk PCI did not help (added 30 December 2026)
+
+- Question: does an Impella CP during complex PCI help patients with severe LV dysfunction and extensive coronary disease who are **not** in shock?
+- Design: randomised trial, 300 patients, PCI with or without the pump, median follow-up 22 months.
+- Result: no advantage on the composite of death, disabling stroke, spontaneous MI, cardiovascular admission or periprocedural myocardial injury. An investigator described almost twice as many cardiovascular deaths with the pump. The report I read gave no event rates or confidence intervals, so quote the direction only.
+- Substudy (97 patients): the pump raised mean arterial pressure and cardiac index and lowered wedge pressure. Loss of pulse pressure was much more common (RR 7.83, 2.53 to 24.24) and was linked to myocardial injury. Whether it causes the injury is disputed.
+- Do not mix this with DanGer Shock. That trial took STEMI with shock and showed fewer deaths. Better numbers on the monitor did not become better outcomes here.
+- It weakens the ESC 2024 class IIb option for a pump in high-risk PCI. The class itself has not been changed in anything I read.
+- Viva: "In a patient with poor LV function and complex disease, routine Impella-protected PCI is not supported. That makes the heart team discussion about CABG more important."
+
+Source: CHIP-BCIS3, N Engl J Med, March 2026 (paper not read; full citation not captured); haemodynamic substudy, Ezad S, EuroPCR, 21 May 2026. Read as the TCTMD report of 26 May 2026 through an extraction tool. https://www.tctmd.com/news/chip-bcis3-hemodynamic-substudy-aims-clarify-why-impella-didnt-benefit-high-risk-pci
+
 ### Refractory out-of-hospital arrest: ECPR trials
 !fig f22_ecpr_trials | Primary end points of ARREST, Prague OHCA and INCEPTION (drawn for these notes from the three papers)
 
@@ -826,10 +839,42 @@ The authors said the metabolic (lactate) assessment needed more study; that ques
 
 !fig f23_dcd_heart | DCD heart trial 2023 and PROCEED II: survival and primary graft dysfunction by arm. Drawn for these notes from Schroder et al., NEJM 2023 and Ardehali et al., Lancet 2015 (abstract)
 
+
+### DCD hearts at 5 years: US registry 2026 (added 30 December 2026)
+
+**Question:** does the early DCD result hold in national practice? **Design:** retrospective analysis of the UNOS registry. 19,432 adult heart transplants, December 2019 to December 2025; 2,588 (13.3%) used DCD hearts.
+
+| Outcome | DCD | DBD |
+|---|---|---|
+| Death at 30 days | 2.8% | 2.7% |
+| Survival at 5 years | 77.3% | 78.3% |
+| Severe primary graft dysfunction (recorded only from September 2023) | 10.3% | 5.3% |
+| ECMO before transplant | 3.9% | 8.1% |
+
+- The pattern matches the randomised trial: similar survival, about twice the severe graft dysfunction.
+- Caveats: not randomised. DCD recipients were less often on ECMO beforehand, which favours DCD. Few DCD patients can have reached 5 years yet (my reading). The report gave no confidence intervals and did not split machine perfusion from regional perfusion.
+- Viva: "DCD hearts give similar survival to 5 years in registry data. I plan for more early graft dysfunction, with ECMO ready."
+- UK: American data. UK DCD outcomes are still not in these notes.
+
+Source: Cho PD, Kibel T, Raina A, et al. National 6-year experience of transplantation using donor hearts after circulatory death. Ann Thorac Surg 2026, doi:10.1016/j.athoracsur.2026.09.002. Read as a Medical Dialogues news report (5 November 2026) through an extraction tool; abstract not read. https://medicaldialogues.in/amp/cardiology-ctvs/news/dcd-heart-transplants-show-comparable-5-year-survival-finds-study-182499
+
 ### Viva points
-- DCD heart trial: 6-month survival 94% v 90%, non-inferior; moderate or severe PGD doubled (22% v 10%); 89% of perfused DCD hearts used.
+- DCD heart trial: 6-month survival 94% v 90%, non-inferior; moderate or severe PGD doubled (22% v 10%); 89% of perfused DCD hearts used. US registry 2026 (2,588 DCD hearts, news report): 5-year survival 77.3% v 78.3%, severe PGD 10.3% v 5.3% (added 30 December 2026).
 - PROCEED II: OCS for DBD hearts non-inferior on 30-day survival (94% v 97%) with about 2 hours more out-of-body time.
 - A margin of 20 points (DCD trial) is wide; say so if asked to criticise it.
+
+
+### A third route for DCD hearts: ultraoxygenated cold recovery (REUP), 2026 (added 30 December 2026)
+
+**Question:** can a DCD heart be transplanted without first being restarted, on a machine or in the donor? **Design:** retrospective case series from one US centre (Vanderbilt), 24 recipients, November 2024 to July 2025. The heart is flushed with an oxygenated mix of blood and del Nido cardioplegia, then kept at 10 °C.
+
+**Result:** median total ischaemic time was 258.5 minutes, and more than half of the hearts went past 4 hours. Severe primary graft dysfunction occurred in 1 patient (4%). Survival at 30 days was about 96%. Kidney replacement therapy was needed in 10 patients (42%).
+
+**Caveats:** very small, no comparison group, mean follow-up under 6 months. No rejection or vasculopathy data beyond the early period. The heart is never seen beating before implant, so function cannot be tested first.
+
+**In a viva:** the two established routes are direct procurement with machine perfusion, and normothermic regional perfusion (above). REUP is a possible third: cheaper, and it avoids the ethical debate about restarting circulation in the donor. It is not proven and is not a UK standard in these notes.
+
+Source: Williams AM, Trahanas J, Bommareddi S, et al. Donation after circulatory death heart transplant without preimplant reanimation using rapid ultraoxygenated recovery. JAMA 2026;335(10):885-893, doi:10.1001/jama.2025.25169 (online 26 January 2026). Web extraction of most of the full text. https://jamanetwork.com/journals/jama/articlepdf/2844448/jama_williams_2026_oi_250120_1772129393.49007.pdf
 
 ## Heart transplant outcomes in the ISHLT registry (2019 report)
 

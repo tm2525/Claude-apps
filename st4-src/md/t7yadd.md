@@ -370,3 +370,22 @@ Question: in high-risk patients (smoker, poor lung function, ischaemic heart dis
 | Au 1989, non-randomised, 144 | Toilet bronchoscopy fell from 9% to 4% over four years as minitracheostomy use rose |
 
 No study showed a difference in mortality, ICU stay or hospital stay. Insertion complications ran from 5.6% to 57% across studies; of 227 patients, 1% had a life-threatening complication (the reply letter names haemorrhage, tube migration and oesophageal perforation) and there were no deaths. Bottom line: it reduces sputum retention, atelectasis and in some trials pneumonia, without proven effect on survival or stay. This matches the weak, low-evidence ERAS/ESTS recommendation already in Thoracic 17.
+
+## Day surgery and next-day discharge after lung cancer resection (added 30 December 2026)
+
+Question: is it safe to send selected patients home on the same or next day after lung cancer resection?
+
+Design: systematic review and meta-analysis of eight comparative reports, all observational. The large ones are US registries that may overlap, so the authors give no overall patient total. "Day surgery" covered planned pathways, discharge within 24 hours and discharge on day 1.
+
+| Outcome, early against later discharge | Result |
+|---|---|
+| Readmission, adjusted, two registry reports | OR 0.94 (0.76 to 1.16) and OR 1.10 (0.79 to 1.49) |
+| Readmission, crude pool of three reports | RR 0.84 (0.47 to 1.47) |
+| Complications, one planned pathway, crude | RR 1.02 (0.57 to 1.84) |
+| Certainty (GRADE) | Very low for every outcome |
+
+Caveat: patients who go home early are those who recovered well, so the comparison is biased in their favour. The authors say non-inferiority is not established. Deaths were too few to judge.
+
+Viva answer: next-day discharge is feasible in selected patients in a mature enhanced recovery programme. It needs no air leak, the drain out, oral analgesia, support at home and a clear route back. It is not a proven standard. The discharge criteria in this answer are teaching advice, not findings of the review.
+
+Source: Jiang Z, Mai Z, Wang Y, Xian L. Day surgery and early discharge after lung cancer resection in the enhanced recovery after surgery era: a systematic review and meta-analysis. Front Surg 2026;13:2007870, doi:10.3389/fsurg.2026.2007870 (16 December 2026). Most of the open full text read through a summarising tool; the last eighth of the page was not read. https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2026.2007870/full

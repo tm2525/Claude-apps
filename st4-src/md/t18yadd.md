@@ -135,9 +135,29 @@ Caveats: not individually randomised, 2-year follow-up only (authors call for lo
 | Grade 3 or worse complications | 12% against 10%; one treatment-related death per arm |
 | Early results (Ann Surg 2022) | Shorter operation (204 against 245 minutes); more thoracic nodes after neoadjuvant therapy (15 against 12); left recurrent laryngeal nerve node dissection achieved in 79.5% against 67.6%; anastomotic leak 12.2% against 11.3%, RLN palsy 32.6% against 27.1%, pulmonary complications 13.8% against 14.7% (complication differences not significant); 90-day mortality 0.6% each |
 
-Viva point: RAMIE compares two minimally invasive operations in SCC at high-volume centres; it does not test robot against open surgery, and generalising to Western adenocarcinoma is uncertain. NICE NG83 accepts open or minimally invasive oesophagectomy without naming a platform.
+Viva point: RAMIE compares two minimally invasive operations in SCC at high-volume centres; it does not test robot against open surgery, and its survival result should not be carried over to Western adenocarcinoma. For adenocarcinoma, see ROBOT-2 (JAMA Surg 2026) in this section: more nodes, similar early safety, no survival gain shown. NICE NG83 accepts open or minimally invasive oesophagectomy without naming a platform.
 
 !fig f14_trial_results | CheckMate 577 disease-free and overall survival, and RAMIE 5-year overall survival. Chart drawn for these notes from Kelly et al. NEJM 2021, the ASCO 2025 final OS abstract and the RAMIE 2026 abstract
+
+
+### ROBOT-2: robot-assisted against conventional MIE for adenocarcinoma (added 30 December 2026)
+
+Question: in oesophageal or junctional adenocarcinoma, does the robot improve lymph node clearance over conventional thoracolaparoscopic surgery?
+
+| Item | Detail |
+|---|---|
+| Design | Phase 3 RCT, 1:1, four high-volume European centres (Mainz, Cologne, Amsterdam, Zurich), January 2021 to March 2025 |
+| Patients | cT1-4a, cN0-3, cM0 adenocarcinoma; 218 randomised, 202 analysed (101 in each arm, modified intention to treat) |
+| Primary end point | Median lymph nodes removed: **36 robotic against 32 conventional**, P=0.005 |
+| R0 resection (luminal margin) | 99.0% against 97.0% |
+| 90-day mortality | 1.0% against 3.0%, P=0.62 |
+| Complications and 1-year survival | Reported as similar; no figures in the part read |
+
+Caveats: node count is a surrogate, and a gain of four nodes has not been shown to improve survival. Sixteen randomised patients were not in the analysis. The surgeons worked in expert units. Leak, pneumonia and recurrent nerve palsy rates were not in the part read, so do not quote any.
+
+Viva answer: the robot gives a slightly larger lymphadenectomy with similar early safety in adenocarcinoma (ROBOT-2). A survival gain is not proven. RAMIE gives the longer follow-up, but in squamous cancer. Neither trial compares the robot with open surgery. In the UK, NICE NG83 accepts open or minimally invasive surgery and names no platform.
+
+Source: Berlth F, Gisbertz SS, Tagkalos E, et al. Robotic vs Thoracolaparoscopic Esophagectomy for Esophageal Cancer: A Randomized Clinical Trial. JAMA Surg 2026;161(11):1135-1142, doi:10.1001/jamasurg.2026.4478 (online 30 September 2026; NCT04306458). Abstract page of the publisher's PDF read through a summarising tool; full text not read. https://jamanetwork.com/journals/jamasurgery/articlepdf/2854536/jamasurgery_berlth_2026_oi_260066_1790600037.35894.pdf
 
 ## 2025 AATS expert consensus on surgery for oesophageal and GOJ cancer: what could be confirmed
 
@@ -273,7 +293,7 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - Adjuvant nivolumab (CheckMate 577) lines: ESMO 2026 gives adjuvant nivolumab after R0 resection with residual disease in squamous cancer [I, A], and for selected PD-L1-positive adenocarcinoma after chemoradiotherapy [I, B].
     - SANO section: ESMO 2026 still recommends surgery after neoadjuvant CROSS for squamous cancer even with an apparent complete clinical response [I, A]; definitive chemoradiotherapy for unresectable disease or patients declining surgery [III, B]; salvage surgery in selected patients at experienced centres [IV, C].
     - Follow-up after resection: every 3 months for 2 years, then 6-monthly to at least 5 years [IV, B].
-- **STS 2026 expert consensus on management of oesophageal perforation** (Ann Thorac Surg; presented 30 January 2026). New. Affects "Stents for perforation". STS supports endoscopic therapy for stable patients with confirmed perforation, matched to anatomy and expertise; surgery remains essential for unstable or complex cases; CT oesophagram is supported by "strong data"; mortality and morbidity rise when treatment is delayed beyond 24 hours; spontaneous pneumomediastinum may not need further work-up. Add as a cited source; no number in the notes is contradicted by what was read. No statement list or grades available. Source: [STS news release](https://www.sts.org/node/8624). How read: STS news release only; the paper was not opened.
+- **STS 2026 expert consensus on management of oesophageal perforation** (Ann Thorac Surg, online 17 September 2026; presented 30 January 2026). New. Affects "Stents for perforation". STS supports endoscopic therapy for stable patients with confirmed perforation, matched to anatomy and expertise; surgery remains essential for unstable or complex cases; CT oesophagram is supported by "strong data"; mortality and morbidity rise when treatment is delayed beyond 24 hours; spontaneous pneumomediastinum may not need further work-up. Add as a cited source; no number in the notes is contradicted by what was read. No statement list or grades available. Source: [STS news release](https://www.sts.org/node/8624). How read: STS news release only; the paper was not opened.
 - **STS/ASTRO updated guideline on multimodality therapy for locally advanced oesophageal or junctional cancer** (2024; online 2 November 2023). New, title only; not read. Source: [STS guideline list](https://www.sts.org/node/8174). How read: STS list page (title only); the ASTRO page failed.
 
 ## Viva case: oesophageal cancer, from staging to the black conduit (TSRA Clinical Scenarios ch. 21)

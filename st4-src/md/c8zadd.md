@@ -923,7 +923,7 @@ Added 20 November 2026 from Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 E
 
 ### Timing of surgery after ischaemic and haemorrhagic stroke (10.4)
 
-- No RCTs; evidence is observational. Neurological deterioration can occur during or after surgery; peri-operative measures to limit it are in Supplementary Table S10.
+- No RCTs; evidence is observational. (Two 2026 cohorts, Lao and COOPER, agree with early surgery after ischaemic stroke; see the section on them in this tab. Added 30 December 2026.) Neurological deterioration can occur during or after surgery; peri-operative measures to limit it are in Supplementary Table S10.
 - With haemodynamic disturbance, operate **without delay**.
 - Commoner scenario: surgery to prevent recurrent embolism after stroke because of large vegetations (>10 mm).
   - **TIA**: low risk; operate without delay.
@@ -1333,7 +1333,7 @@ Added 20 November 2026 from DeSimone DC, Marks L, Dayer MJ, Esquer Garrigos Z, M
 ### Status of the document
 - A scientific statement, not a guideline: there are no classes of recommendation or levels of evidence. It gives "take-home points"; some are marked "consensus was reached".
 - 12-member international writing group; Embase and Medline search 27 June 2025.
-- Only one adequately sized antimicrobial RCT exists in IE: POET (2019, partial oral therapy).
+- Only one adequately sized antimicrobial RCT exists in IE: POET (2019, partial oral therapy). (Superseded: POET-II, 508 patients, reported in August 2026; see the POET-II section in this tab. Added 30 December 2026.)
 - Rising incidence driven by injection drug use (especially in the US), an older comorbid population, indwelling cardiovascular devices and bioprosthetic material.
 - Companion American documents: IE prevention (2021), IE in people who inject drugs (PWID, 2022), CIED infection (2024), blood culture-negative IE (2025), ACC/AHA valve guideline (2020), science advisories on non-dental procedures (2023), non-valvular device infection (2026) and percutaneous mechanical aspiration in right-sided IE (2026).
 
@@ -1447,6 +1447,31 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 | Other | — | Cannot have standard OPAT (no IV access, unstable housing, active or recent injection drug use) |
 | Exclusions | BMI >40; poor GI absorption; other infection needing IV therapy | Cost; availability |
 | Cautions | Drug interactions, allergy, poor adherence; few PVE cases in POET | Drug monitoring expected in future |
+
+
+### POET-II: stopping antibiotics early in stable left-sided endocarditis (added 30 December 2026)
+
+**Question:** once a patient with left-sided endocarditis is stable, can antibiotics stop, instead of running to the full 4 to 6 weeks? **Design:** randomised trial, 508 adults, 13 sites in Denmark, Sweden and the USA, mean age 70. Streptococci 57%, *S. aureus* 24%, *E. faecalis* 19%. Everyone first had at least 2 to 4 weeks of treatment.
+
+**Stable meant all of these:** temperature under 38°C for 2 days or more; CRP under half its peak and under 40 mg/L; white cells under 10 × 10⁹/L; procalcitonin under 0.5 ng/mL; no progression on TOE within 48 hours of randomisation; no further surgery planned.
+
+| Outcome at 6 months unless stated | Stop when stable (255) | Standard course (253) |
+|---|---|---|
+| Median length of treatment | 26 days | 41 days |
+| Death, unplanned valve surgery or symptomatic embolism | 8.2% | 10.7% (non-inferior, P < 0.001) |
+| Death | 5.1% | 4.3%; HR 1.18 (0.53 to 2.63) |
+| Unplanned cardiac surgery | 2% | 4%; HR 0.49 (0.17 to 1.45) |
+| Symptomatic embolism | 2.4% | 3.2%; HR 0.75 (0.26 to 2.15) |
+| Relapse (time point not given in the report) | about 5% | 1.6%; P = 0.04 |
+
+- **Relapse is the catch.** It was more common after stopping early, and it was not part of the primary end point. Adding it did not change the conclusion. Most relapses were native valve infections treated with more antibiotics.
+- *E. faecalis* leaned towards the standard course. Be cautious with that organism.
+- Results were consistent for native and prosthetic valves, and for medical and surgical treatment. These are subgroups.
+- POET changed the route. POET-II changed the length. Do not mix them up.
+- It does not replace the 4 to 6 week courses in ESC 2023 or the AHA 2026 advice on treatment after surgery (at least 14 days after the operation). No guideline has adopted it in what I read. There were no UK sites.
+- Viva: "POET-II supports a shorter, response-guided course in selected stable patients, decided by an experienced Endocarditis Team with repeat TOE. I would warn about relapse and follow up closely. I would not do it for *E. faecalis* outside a specialist decision."
+
+Source: Bundgaard H, Pries-Heje M, Hjulmand J, et al. Response-tailored or standard-duration antibiotic treatment for infective endocarditis. N Engl J Med 2026, online ahead of print (ESC Congress, Munich, 28 August 2026); doi not given in the report. Read as the TCTMD report through an extraction tool; abstract and paper not read. https://www.tctmd.com/news/poet-ii-supports-shorter-antibiotic-course-infective-endocarditis
 
 ### Long-acting lipoglycopeptides
 - Dalbavancin and oritavancin; half-life >200 h. Systematic review of dalbavancin: clinical failure <10% in most studies. One centre: 61 older comorbid patients, 1090 hospital days saved, cure 86.9%.
@@ -1563,7 +1588,7 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 
 ### Timing of surgery after stroke
 - Stroke is the second commonest complication of left-sided IE and, with heart failure, a leading cause of death. Sentinel neurological events cluster in the first 2 weeks of IV antibiotics. Embolic risk depends on vegetation size, site and mobility and on duration of therapy.
-- Neurology input and brain MRI for all with neurological symptoms. The main concern is haemorrhagic conversion with bypass anticoagulation. No large prospective studies.
+- Neurology input and brain MRI for all with neurological symptoms. The main concern is haemorrhagic conversion with bypass anticoagulation. No large prospective studies (COOPER 2026 is a prospective cohort of 288 with cerebral complications; next section).
 
 | Brain finding | Timing |
 |---|---|
@@ -1578,6 +1603,30 @@ Added 20 November 2026 from DeSimone DC, et al. Infective endocarditis: diagnosi
 - **Exclude mycotic aneurysm (CT/CTA or MRI/MRA) before cardiac surgery.**
 - Team decision with neurology and neurosurgery.
 - Mechanical thrombectomy: IV thrombolysis in IE stroke raised mortality by 20% through haemorrhage. Thrombectomy does not appear to cause haemorrhage but can cause vasospasm and endothelial damage; a review found similar neurological outcome and mortality to thrombolysis. Feasible for large vessel occlusion; more data needed.
+
+
+### Surgery soon after ischaemic stroke in endocarditis: two 2026 cohorts (added 30 December 2026)
+
+**Question:** is it safe to operate in the first week after an ischaemic stroke from endocarditis?
+
+**Lao 2026.** One American centre's database, 1999 to 2025. 240 patients with ischaemic stroke; preoperative brain haemorrhage was excluded. Surgery within 7 days (109) against 8 to 30 days (131). After matching, 194 patients:
+
+| Outcome | Within 7 days | 8 to 30 days | P |
+|---|---|---|---|
+| Haemorrhagic transformation | 6.2% | 4.1% | 0.73 |
+| New postoperative stroke | 10.3% | 9.3% | > 0.99 |
+| Death at 30 days | 6.2% | 10.3% | 0.42 |
+| Survival at 4 years | 68.0% | 57.4% | 0.07 |
+
+The hazard ratio for death was 0.67 (0.44 to 1.03) with early surgery.
+
+**COOPER 2026.** French prospective cohort, 2013 to 2021. 288 of 1,230 patients had cerebral complications. Surgery was indicated in 86%. Death at one month was 5.9% in operated patients and 27% in those not operated on (adjusted OR 0.24, 0.10 to 0.56). Neither the type of lesion nor the timing of surgery appeared to change prognosis.
+
+- Caveats: neither study is randomised. Only 10 patients in Lao had haemorrhagic transformation, so a real difference could be missed. Sicker patients may be refused or may die before surgery, which flatters surgery in COOPER (my reading). The Lao report did not give stroke size, so do not apply it to a major infarct.
+- This supports ESC 2023: no delay after ischaemic stroke if there is a surgical indication, no coma and no haemorrhage on imaging. It does not overturn the AHA 2026 advice to wait at least 2 weeks, preferably 4, after a major infarct or a bleed.
+- Viva: "Stroke alone is not a reason to wait. I scan first, exclude bleeding and a mycotic aneurysm, take neurology advice, and operate urgently if there is heart failure, uncontrolled infection or high embolic risk."
+
+Sources: (1) Lao JY, Waseem L, Sperry AE, et al. J Thorac Cardiovasc Surg 2026, online 30 November 2026, doi:10.1016/j.jtcvs.2026.10.026. Paper title not captured. Read as a Medical Dialogues news report through an extraction tool. https://medicaldialogues.in/amp/surgery/news/early-cardiac-surgery-appears-safe-in-patients-of-infective-endocarditis-complicated-by-ischemic-stroke-study-184107 (2) Characteristics and outcomes of operated versus nonoperated patients with infective endocarditis and cerebral complications: the COOPER study. Can J Cardiol 2026, online 19 March 2026, doi:10.1016/j.cjca.2026.03.022. Authors not shown on the page. PubMed abstract read through an extraction tool. https://pubmed.ncbi.nlm.nih.gov/41864422/
 
 ### CIED in valvular IE
 - A CIED is a minor Duke–ISCVID criterion. CIED IE needs complete extraction (AHA 2024): relapse is high if the device is retained or partly removed.

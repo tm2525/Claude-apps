@@ -377,7 +377,36 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **ACS Trauma Quality Programs: Best Practices Guidelines for the Management of Chest Wall Injuries** (11 November 2025; endorsed by CWIS and the Orthopaedic Trauma Association). New. Not read: the ACS page carries a notice restricting use of its content in AI tools, so the PDF was not extracted. Read it directly. Source: [ACS news page](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/november-11-2025-issue/download-new-best-practices-guidelines-for-managing-chest-wall-injuries/); [PDF](https://www.facs.org/media/qdgliayt/2025_tr_bestpracticesguidelines_chest-wall.pdf). How read: ACS news page only.
 - **EAST practice management guidelines.** EAST lists its 2017 rib fixation guideline and its 2020 retained haemothorax guideline as "update in process"; EAST 2012 (contusion and flail) is unchanged. A 2022 guideline on non-surgical management and analgesia for older adults with multiple rib fractures exists and is not cited here (new, minor; not read). Source: [EAST guideline list](https://www.east.org/education-resources/practice-management-guidelines). How read: EAST list page (stored copy, 15 December 2026).
 - **ATLS 11th edition** (launched September 2025). Updated: it supersedes the 10th edition. Affects "ATLS 10th edition: needle decompression site and thoracotomy thresholds": label as 10th edition, now superseded. Whether the 11th edition changes the decompression site (4th to 5th space) or the haemothorax thresholds (1,500 mL; 200 mL an hour) is not known from what was read. Reported in the 11th edition: xABCDE primary survey (control of exsanguinating external haemorrhage first); TXA within 3 hours, 1 g bolus then 1 g infusion; balanced 1:1:1 or whole blood; video laryngoscopy first; new chapters on thoracic and penetrating trauma. Source: [ACS announcement](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/); [JournalFeed summary](https://journalfeed.org/article-a-day/2026/new-atls-update-what-you-need-to-know/). How read: ACS news page and a JournalFeed summary of Injury 2026;57(4):113079 (secondary). The manual was not read, and neither source gives the chest-specific items.
-- **STS 2026 expert consensus on management of oesophageal perforation** (Ann Thorac Surg; presented 30 January 2026). New. Affects the oesophageal perforation section. STS supports endoscopic therapy for stable patients with confirmed perforation, matched to anatomy and expertise; surgery remains essential for unstable or complex cases; CT oesophagram is supported by "strong data"; mortality and morbidity rise when treatment is delayed beyond 24 hours; spontaneous pneumomediastinum may not need further work-up. Add as a cited source; no number in the notes is contradicted by what was read. No statement list or grades available. Source: [STS news release](https://www.sts.org/node/8624). How read: STS news release only; the paper was not opened.
+- **STS 2026 expert consensus on management of oesophageal perforation** (Ann Thorac Surg, online 17 September 2026; presented 30 January 2026). New. Affects the oesophageal perforation section. STS supports endoscopic therapy for stable patients with confirmed perforation, matched to anatomy and expertise; surgery remains essential for unstable or complex cases; CT oesophagram is supported by "strong data"; mortality and morbidity rise when treatment is delayed beyond 24 hours; spontaneous pneumomediastinum may not need further work-up. Add as a cited source; no number in the notes is contradicted by what was read. No statement list or grades available. Source: [STS news release](https://www.sts.org/node/8624). How read: STS news release only; the paper was not opened.
+
+
+### WSES-AAST thoracic trauma guidelines 2025: the decision numbers (added 30 December 2026)
+
+This is the most recent broad chest trauma guideline found in this search. It was published in October 2025, so it is not new this autumn, but these notes had missed it. It is a joint document from the World Society of Emergency Surgery and the American Association for the Surgery of Trauma. Strength of recommendation is given in brackets.
+
+| Situation | What it advises |
+|---|---|
+| Haemothorax, stable patient | Under 300 mL: conservative. 500 mL or more: drain (both moderate). No rule was seen for 300 to 500 mL |
+| Haemothorax, unstable patient | Large drain whatever the volume (moderate) |
+| Operate for bleeding | Instability from chest bleeding, or over 1,500 mL in 24 hours, or over 200 mL an hour for 3 hours running with no other source (strong, on low-level evidence) |
+| Small pneumothorax, 2 cm or less, stable | Observe for at least 24 hours (moderate). The commentary also accepts observing an apical rim up to 3.5 cm, so size limits vary within the document |
+| Needle decompression | 2nd space mid-clavicular, or 5th space mid-axillary. Finger thoracostomy is an option (ungraded) |
+| Flail chest, stable | Consider fixation (moderate) |
+| Three or more severely displaced fractures on one side, ribs 3 to 10, or failure to wean | Consider fixation (moderate) |
+| Timing of fixation | Within 48 to 72 hours (strong). If that is not possible, days 3 to 7 (moderate) |
+| Fixation and instability | Do not fix (strong). Brain injury and lung contusion are not absolute bars |
+| Diaphragm injury | Always repair once the patient's condition allows (strong) |
+| Blunt aortic injury, stable | Endovascular repair first (moderate) |
+
+**Where it differs from these notes.** TSRA ch. 115 uses 250 mL an hour for 2 to 4 hours as the theatre trigger. This guideline uses 200 mL an hour for 3 hours, which is close to TSRA ch. 114 and the ATLS figure. It is also more willing to fix non-flail fractures than EAST 2017, which made no recommendation. The Marasco and Meyer trials found no benefit in that group.
+
+Caveat: most of this rests on low or moderate evidence. The extraction did not show recommendations on resuscitative thoracotomy, blunt cardiac injury or the timing of VATS for retained haemothorax. Keep the existing sources for those.
+
+UK relevance: NICE NG39 still leads here. It prefers open thoracostomy to a needle where the skill exists.
+
+Viva answer: "I would operate for instability, for 1,500 mL, or for a continuing loss of about 200 mL an hour over 3 hours. Physiology comes before the numbers."
+
+Source: Coccolini F, Cremonini C, Moore EE, et al. Thoracic trauma WSES-AAST guidelines. World J Emerg Surg 2025;20:78, doi:10.1186/s13017-025-00651-1. Open full text read through a summarising tool, about nine tenths of the page; check a grade in the paper before quoting it. https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690
 
 ## Viva case: transmediastinal gunshot wound and penetrating chest injury (TSRA Clinical Scenarios ch. 16)
 

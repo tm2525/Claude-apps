@@ -621,5 +621,26 @@
   "sec": "ESMO 2025 early and locally advanced NSCLC guideline: status in these notes",
   "src": "ESMO 2025, Figure 2 and footnotes",
   "tag": "guideline"
+ },
+ {
+  "q": "Stage I NSCLC, US registry 2026 (Krishna): 5-year survival with surgery within v after 4 weeks of diagnosis?",
+  "a": "74.1% v 69.9% after propensity matching. Observational, so confounding by the reason for delay remains.",
+  "sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+  "src": "Thoracic 6; Krishna 2026, PMC page",
+  "tag": "number"
+ },
+ {
+  "q": "In Krishna 2026, at what wait was the adjusted hazard of death clearly raised?",
+  "a": "Beyond 10 weeks from diagnosis: HR 1.21 (1.13 to 1.29) against week 1. Week 5 was no worse than week 1.",
+  "sec": "Cancer waiting times in England: the three standards since October 2023, current performance, and the lung pathway",
+  "src": "Thoracic 6; Krishna 2026, PMC page",
+  "tag": "viva"
+ },
+ {
+  "q": "Is the AATS 2023 early-stage NSCLC consensus still the latest version?",
+  "a": "No. Revised recommendations appeared in September 2026 (J Thorac Cardiovasc Surg). Label the 2023 nodal and sublobar statements as 2023; the revised wording has not been read.",
+  "sec": "Guideline updates to check (15 December 2026)",
+  "src": "Thoracic 6; AATS 2026 revision, summary page only",
+  "tag": "guideline"
  }
 ]

@@ -1163,9 +1163,9 @@
  },
  {
   "q": "What kind of document is the AHA 2026 endocarditis statement, and what do endocarditis teams achieve?",
-  "a": "- A scientific statement: **no classes or levels**, only take-home points\n- Only one adequately sized antimicrobial RCT exists in IE: **POET**\n- Dedicated teams: lower short-term mortality, shorter time to surgery, more surgery\n- Hub-and-spoke model for community hospitals\n- Addiction medicine essential for people who inject drugs",
+  "a": "- A scientific statement: **no classes or levels**, only take-home points\n- Only one adequately sized antimicrobial RCT exists in IE: **POET**\n- Dedicated teams: lower short-term mortality, shorter time to surgery, more surgery\n- Hub-and-spoke model for community hospitals\n- Addiction medicine essential for people who inject drugs\n- **Since then**: POET-II (2026, 508 patients) is a second one: stopping once stable was non-inferior, with more relapse",
   "sec": "Infective endocarditis: American Heart Association 2026 statement, part 1 (team, diagnosis, imaging)",
-  "src": "AHA 2026 statement (DeSimone, Circulation 2026)",
+  "src": "AHA 2026 statement (DeSimone, Circulation 2026); updated 30 Dec 2026",
   "tag": "guideline"
  },
  {
@@ -2028,5 +2028,40 @@
   "sec": "Penicillin-intermediate streptococci",
   "src": "GAMES cohort; ESC 2023",
   "tag": "trial"
+ },
+ {
+  "q": "POET-II: what was tested, and what was the result?",
+  "a": "Stopping antibiotics once stable against the standard 4 to 6 weeks, in 508 adults with left-sided endocarditis. Median 26 against 41 days. Death, unplanned valve surgery or embolism at 6 months 8.2% against 10.7%: non-inferior.",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "Cardiac 8; POET-II 2026, TCTMD report",
+  "tag": "trial"
+ },
+ {
+  "q": "What is the main warning from POET-II?",
+  "a": "Relapse was higher after stopping early: about 5% against 1.6%, P = 0.04. It was outside the primary end point. E. faecalis leaned towards the standard course.",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "Cardiac 8; POET-II 2026, TCTMD report",
+  "tag": "viva"
+ },
+ {
+  "q": "Which stability criteria did POET-II use before stopping antibiotics?",
+  "a": "At least 2 to 4 weeks treated, under 38°C for 2 days, CRP under half of peak and under 40 mg/L, white cells under 10 × 10⁹/L, procalcitonin under 0.5 ng/mL, no progression on TOE within 48 hours, no surgery planned.",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 2 (antimicrobial regimens, oral and long-acting therapy)",
+  "src": "Cardiac 8; POET-II 2026, TCTMD report",
+  "tag": "decision"
+ },
+ {
+  "q": "Endocarditis with ischaemic stroke: did surgery within 7 days cause more brain haemorrhage than surgery at 8 to 30 days (Lao 2026)?",
+  "a": "No significant difference. Haemorrhagic transformation 6.2% against 4.1% (P = 0.73) in 194 matched patients. 30-day death 6.2% against 10.3% (P = 0.42). Single centre, few events, preoperative bleeds excluded.",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 4 (surgery, stroke timing, devices, aspiration, suppression)",
+  "src": "Cardiac 8; Lao 2026, news report",
+  "tag": "trial"
+ },
+ {
+  "q": "COOPER 2026: one-month death in endocarditis with cerebral complications, operated against not operated?",
+  "a": "5.9% against 27%; adjusted OR for surgery 0.24 (0.10 to 0.56). Observational, so patients fit enough for surgery were selected.",
+  "sec": "Infective endocarditis: American Heart Association 2026 statement, part 4 (surgery, stroke timing, devices, aspiration, suppression)",
+  "src": "Cardiac 8; COOPER 2026, abstract",
+  "tag": "number"
  }
 ]

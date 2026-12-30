@@ -92,9 +92,9 @@
  },
  {
   "q": "What chest drain outputs trigger thoracotomy for haemothorax?",
-  "a": "- Initial **more than 1,500 mL** at once\n- Ongoing **more than 250 mL/h for 2 to 4 h** (TSRA ch. 115) – other sources **200 mL/h** for 2–4 h (TSRA ch. 114, Thoracic 10)\n- **More than 1,500 mL in 24 h**\n- Primer variant: 1000–1500 mL on insertion; continuing transfusion need",
+  "a": "- Initial **more than 1,500 mL** at once\n- Ongoing **more than 250 mL/h for 2 to 4 h** (TSRA ch. 115) – other sources **200 mL/h** for 2–4 h (TSRA ch. 114, Thoracic 10)\n- **More than 1,500 mL in 24 h**\n- Primer variant: 1000–1500 mL on insertion; continuing transfusion need\n- **WSES-AAST 2025**: over **200 mL/h for 3 h**, or over 1,500 mL in 24 h",
   "sec": "Massive haemothorax",
-  "src": "Thoracic 15; TSRA ch. 114, 115; Thoracic 10",
+  "src": "Thoracic 15; TSRA ch. 114, 115; Thoracic 10; updated 30 Dec 2026",
   "tag": "number"
  },
  {
@@ -834,9 +834,9 @@
  },
  {
   "q": "Which key numbers conflict between sources in the chest emergencies notes?",
-  "a": "- Haemothorax ongoing loss: **250 mL/h** (TSRA ch. 115) vs **200 mL/h** (ch. 114)\n- Retained haemothorax: 72 h vs 3–7 days vs 3–5 days\n- Bleeding after resection: 200 mL/h × 3 h (Xu) vs 100 mL/h × 2 h (Hasumi)\n- Boerhaave: 2–6 cm (TSRA) vs 2–3 cm (Atlas)\n- BTAI subclavian coverage: over half vs **39.6%** (ESVS 2026)",
+  "a": "- Haemothorax ongoing loss: **250 mL/h** (TSRA ch. 115) vs **200 mL/h** (ch. 114)\n- Retained haemothorax: 72 h vs 3–7 days vs 3–5 days\n- Bleeding after resection: 200 mL/h × 3 h (Xu) vs 100 mL/h × 2 h (Hasumi)\n- Boerhaave: 2–6 cm (TSRA) vs 2–3 cm (Atlas)\n- BTAI subclavian coverage: over half vs **39.6%** (ESVS 2026)\n- **WSES-AAST 2025**: over **200 mL/h for 3 h**, or over 1,500 mL in 24 h",
   "sec": "Sources and what was not found",
-  "src": "Chest emergencies source summary",
+  "src": "Chest emergencies source summary; updated 30 Dec 2026",
   "tag": "viva"
  },
  {

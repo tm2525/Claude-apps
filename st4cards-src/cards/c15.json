@@ -4254,5 +4254,40 @@
   "sec": "Circulatory support and heart transplantation: additions from the FRCS Atlas HTML builds",
   "src": "Cardiac 15; ESC 2026 heart failure guideline Figure 17; ISHLT 2023",
   "tag": "classification"
+ },
+ {
+  "q": "What is REUP in DCD heart transplantation, and how strong is the evidence?",
+  "a": "Rapid recovery with an oxygenated blood and del Nido flush, then storage at 10 °C, with no machine perfusion, regional perfusion or restarting of the heart. Evidence is one US series of 24 (severe graft dysfunction 4%, 30-day survival about 96%), with no comparison group.",
+  "sec": "DCD heart transplantation trial (Schroder 2023) and PROCEED II: the numbers",
+  "src": "Cardiac 15; Williams 2026, full text",
+  "tag": "technique"
+ },
+ {
+  "q": "DCD against DBD hearts in the US registry (2026): 5-year survival and severe graft dysfunction?",
+  "a": "Survival 77.3% against 78.3%. Severe primary graft dysfunction 10.3% against 5.3%. 2,588 DCD hearts among 19,432 transplants; not randomised.",
+  "sec": "DCD heart transplantation trial (Schroder 2023) and PROCEED II: the numbers",
+  "src": "Cardiac 15; Cho 2026, news report",
+  "tag": "number"
+ },
+ {
+  "q": "CHIP-BCIS3: does an Impella CP help during complex PCI in severe LV dysfunction without shock?",
+  "a": "No. 300 patients, median 22 months: no advantage on the composite end point, with a signal of more cardiovascular deaths in the pump arm.",
+  "sec": "Cardiogenic shock and ECPR trials: DanGer Shock, ECLS-SHOCK, ARREST, Prague OHCA, INCEPTION",
+  "src": "Cardiac 15; CHIP-BCIS3 2026, TCTMD report",
+  "tag": "trial"
+ },
+ {
+  "q": "Why do DanGer Shock and CHIP-BCIS3 not contradict each other?",
+  "a": "Different patients. DanGer Shock took STEMI with cardiogenic shock and lowered 180-day death. CHIP-BCIS3 took planned complex PCI in severe LV dysfunction without shock and showed no benefit.",
+  "sec": "Cardiogenic shock and ECPR trials: DanGer Shock, ECLS-SHOCK, ARREST, Prague OHCA, INCEPTION",
+  "src": "Cardiac 15; DanGer Shock 2024; CHIP-BCIS3 2026, TCTMD report",
+  "tag": "viva"
+ },
+ {
+  "q": "Can apixaban replace warfarin in a patient with a HeartMate 3?",
+  "a": "Not as standard care. DOT-HeartMate 3 (45 patients) and DOAC LVAD (30) showed no pump thrombosis or excess harm with apixaban, but they are too small. The 2024 blood management guideline gives DOACs class III.",
+  "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): anticoagulation, bleeding and transfusion on temporary and durable MCS",
+  "src": "Cardiac 15; Pharmacy Times review 2026",
+  "tag": "drug"
  }
 ]

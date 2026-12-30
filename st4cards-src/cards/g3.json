@@ -1769,5 +1769,12 @@
   "sec": "American ACHD guideline 2025: Eisenmenger syndrome",
   "src": "ACC/AHA 2025 ACHD guideline (Gurvitz) 4.4.6",
   "tag": "classification"
+ },
+ {
+  "q": "Does udenafil improve Fontan-associated liver disease?",
+  "a": "Not shown. In FUEL FALD (88 enrolled, 12 months, no controls) liver stiffness did not change overall. A blood fibrosis score fell, but it is not validated in Fontan patients. Keep up yearly liver surveillance.",
+  "sec": "American ACHD guideline 2025: Fontan circulation, part 2 (supportive detail) and HLHS",
+  "src": "Congenital 3; Schumacher 2026, web extraction",
+  "tag": "trial"
  }
 ]

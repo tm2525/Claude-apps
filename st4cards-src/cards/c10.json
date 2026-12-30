@@ -2119,5 +2119,12 @@
   "sec": "Patients who refuse blood, including Jehovah's Witnesses",
   "src": "Chambault, Perfusion 2020",
   "tag": "trial"
+ },
+ {
+  "q": "BEAT-AF: do amiodarone-soaked atrial patches prevent AF after cardiac surgery?",
+  "a": "Not shown. AF within 5 days 13.4% against 15.5%, adjusted OR 0.84 (0.51 to 1.40), 502 patients. Underpowered because AF was uncommon in both arms.",
+  "sec": "ICVTS best evidence topics: perioperative drugs, AF prophylaxis and wound infection",
+  "src": "Cardiac 10; BEAT-AF, EACTS 2026, TCTMD report",
+  "tag": "trial"
  }
 ]

@@ -94,6 +94,17 @@ What it changes: nothing yet for routine practice. After BHF PROTECT-TAVI, no de
 
 360 patients having TAVI for severe AS, randomised to 12 months of a direct oral anticoagulant alone or aspirin alone. Anticoagulation reduced hypoattenuated leaflet thickening (HALT) on CT and was non-inferior for bleeding, thromboembolism or death; the presenter noted that life-threatening and fatal bleeds occurred only in the aspirin arm. Event rates and confidence intervals were not in the summary I read, so treat this as provisional until the paper is checked. Until the full results are read it should not be taken to change the single-antiplatelet default in the 2025 ESC/EACTS guideline.
 
+
+### EMPAVR: empagliflozin after TAVI does not speed LV mass regression (added 30 December 2026)
+
+- Question: does empagliflozin help the left ventricle recover after TAVI?
+- Design: double-blind, placebo-controlled randomised trial at one centre in Copenhagen. 206 patients, mean age 80, 6 months of empagliflozin 10 mg or placebo. LVEF under 45% was excluded.
+- Result: LV mass index on CT fell by 14.9 g/m2 with empagliflozin and 11.9 g/m2 with placebo. The adjusted difference was 2.03 g/m2 (-1.61 to 5.67), P = 0.27. NT-proBNP, strain and quality of life did not differ. Three patients died in each arm.
+- Caveat: a small mechanistic trial, not powered for clinical events. It does not overturn DapaTAVI, which was open label, enrolled patients at higher heart failure risk and found fewer deaths or heart failure events at 1 year (HR 0.72, 0.55 to 0.95).
+- Viva: "I would give an SGLT2 inhibitor after TAVI for heart failure, diabetes or kidney disease, not to shrink the ventricle."
+
+Source: Sørensen LM, Reinert MS, Raja AA, et al. Empagliflozin after aortic valve replacement: the EMPAVR randomized clinical trial. JAMA Cardiol 2026, online 2 December 2026, doi:10.1001/jamacardio.2026.5399 (NCT06171802). Read as the AJMC news report through an extraction tool; abstract and paper not read. https://www.ajmc.com/view/empagliflozin-fails-to-boost-lv-mass-regression-after-tavi
+
 ### ENCIRCLE at two years (TCT 2026, JACC)
 
 Transseptal SAPIEN M3 mitral replacement for symptomatic MR (main study cohort); 202 of 299 treated patients had two-year data.
