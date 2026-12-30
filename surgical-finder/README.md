@@ -7,7 +7,7 @@ Patient postcode in, local hospital and the right inpatient service out. For cli
 ## Updating
 Edit `hospitals.json`, one hospital per line:
 
-- `s`: cardiac, thoracic, vascular, neurosurgery, major trauma, stroke unit, thrombectomy, ECMO, heart or lung transplant, heart attack centre, adult congenital heart surgery, kidney unit, liver transplant, burns, spinal injuries. 1 yes, 0 no, 2 confirm.
+- `s`: cardiac, thoracic, vascular, neurosurgery, major trauma, stroke unit, thrombectomy, ECMO, heart or lung transplant, heart attack centre, adult congenital heart surgery, kidney unit, liver transplant, burns, spinal injuries. 1 yes, 0 no, 2 confirm, 3 weekdays only.
 - `net`: named centre for a service, as `{service number: [hospital id, 1 confirmed or 0 likely]}`, counting services from 0.
 - `ph`: phone. `ok`: 1 if checked on a public page. `ed`: 1 if it has an emergency department.
 - `nat`: L London, E England, S Scotland, W Wales, N Northern Ireland, I Channel Islands and Isle of Man.
