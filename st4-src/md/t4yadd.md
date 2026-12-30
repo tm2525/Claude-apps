@@ -108,7 +108,7 @@ The pathway (Figure 2) points:
 | CALGB 9633 | Adjuvant carboplatin-paclitaxel, stage IB (TNM7) | Survival benefit only in tumours 4 cm or more |
 | IMpower010 | Atezolizumab 1 year after cisplatin, IB to IIIA (TNM7) | Stage II (T 5 cm or more) to IIIA, PD-L1 1% or more: 5-year DFS HR 0.70 (0.55 to 0.91); OS trend HR 0.77 (0.56 to 1.06); PD-L1 50% or more: OS HR 0.47 (0.28 to 0.77) |
 | PEARLS/KEYNOTE-091 | Pembrolizumab 1 year, IB to IIIA | DFS HR 0.76 (0.63 to 0.91) |
-| CCTG BR.31 | Adjuvant durvalumab, IB to IIIA (T 4 cm or more) | No DFS gain over placebo; differences in the patient population may explain the result |
+| CCTG BR.31 | Adjuvant durvalumab, IB to IIIA (T 4 cm or more) | No DFS gain over placebo, HR 0.93 (0.71 to 1.25; AATS 2026); differences in the patient population may explain the result. ANVIL (adjuvant nivolumab, ASCO 2026) was also negative, HR 0.97: see AATS 2026 in Thoracic 6 |
 | ADAURA | Osimertinib up to 3 years, IB (T 3 cm or more) to IIIA | OS HR 0.49 (0.34 to 0.70); DFS HR 0.27 (0.21 to 0.34); CNS DFS HR 0.24 (0.14 to 0.42) in II to IIIA; OS HR 0.47 (0.25 to 0.83) without prior chemotherapy |
 | ALINA | Alectinib 2 years against 4 cycles of platinum chemotherapy, IB (4 cm or more) to IIIA | DFS HR 0.24 (0.13 to 0.43); CNS DFS HR 0.22 (0.08 to 0.58); OS not reported |
 | CheckMate 816 | 3 cycles of neoadjuvant chemotherapy with or without nivolumab | pCR 24% against 2.2%; EFS HR 0.63 (97% CI 0.43 to 0.91); OS HR 0.72 (0.52 to 0.99), 5-year 65.4% against 55.0%; 5-year OS 95.3% after pCR (exploratory) |

@@ -504,10 +504,10 @@
   "tag": "guideline"
  },
  {
-  "q": "What do the AATS 2023 early-stage NSCLC guideline and STS statements say?",
-  "a": "- **AATS 2023**: lobectomy standard; anatomical sublobar acceptable for low nodal-risk; **≥3 mediastinal + 1 hilar** station; neoadjuvant chemo-IO preferred for operable II–III without EGFR/ALK; **no routine RT for unexpected N2**\n- **STS 2025**: resection of primary as local consolidative therapy in selected stage IV\n- **STS 2019 metastasectomy**: best with **≤3** metastases; MIS preferred; pneumonectomy discouraged",
+  "q": "What do the AATS 2026 early-stage NSCLC consensus and the STS statements say?",
+  "a": "- **AATS 2026** (replaces 2023): lobectomy standard; sublobar reasonable if peripheral, N0, **2 cm or less** (IIa); **multiple N2 stations + at least one N1** (I); chemo-IO before or around surgery for operable II–III without EGFR/ALK (I); **no routine RT for unexpected N2** (I)\n- **STS 2025**: resection of primary as local consolidative therapy in selected stage IV\n- **STS 2019 metastasectomy**: best with **≤3** metastases; MIS preferred; pneumonectomy discouraged",
   "sec": "Guideline update",
-  "src": "Guideline check 17 Nov 2026 (NICE NG122 opened; others as marked)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text; STS as in guideline check",
   "tag": "guideline"
  },
  {

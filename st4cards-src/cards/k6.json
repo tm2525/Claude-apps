@@ -273,10 +273,10 @@
   "tag": "classification"
  },
  {
-  "q": "What constitutes adequate lymph node assessment under IASLC TNM 9, ESTS 2006 and AATS 2023?",
-  "a": "- **TNM 9**: **6 stations** incl. station 7 and ≥2 other mediastinal (rest hilar); stations not nodes; preop EBUS/mediastinoscopy stations count; lobe-specific dissection dropped\n- **ESTS 2006**: ≥3 mediastinal stations incl. 7, plus hilar/intrapulmonary; ≥6 nodes\n- **AATS 2023**: ≥3 mediastinal + 1 hilar (Class I)",
+  "q": "What constitutes adequate lymph node assessment under IASLC TNM 9, ESTS 2006 and AATS 2026?",
+  "a": "- **TNM 9**: **6 stations** incl. station 7 and ≥2 other mediastinal (rest hilar); stations not nodes; preop EBUS/mediastinoscopy stations count; lobe-specific dissection dropped\n- **ESTS 2006**: ≥3 mediastinal stations incl. 7, plus hilar/intrapulmonary; ≥6 nodes\n- **AATS 2026**: multiple mediastinal + at least 1 hilar (I); text cites 3 + 1. Limited sampling if ground-glass dominant, CTR ≤0.5, ≤3 cm (IIa)",
   "sec": "Complete resection: R status (TNM 9)",
-  "src": "Detterbeck 2024; Lardinois 2006 (checked 25 Nov 2026); AATS 2023",
+  "src": "Detterbeck 2024; Lardinois 2006 (checked 25 Nov 2026); AATS 2026, full text",
   "tag": "guideline"
  },
  {

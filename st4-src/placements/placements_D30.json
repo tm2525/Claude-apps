@@ -10,5 +10,11 @@
   "slug": "t11",
   "anchor": "This is a UK audit standard that sits on top of the 2023 BTS guideline",
   "caption": "When to call the thoracic surgeon: BTS Quality Standard for pleural disease 2026. Drawn for these notes from the standard"
+ },
+ {
+  "fig": "d30_aats_flow",
+  "slug": "t6",
+  "anchor": "This replaces the AATS 2023 document. A panel of 14 surgeons",
+  "caption": "The AATS 2026 route from CT to adjuvant treatment. Drawn for these notes from the consensus (Kidane 2026)"
  }
 ]

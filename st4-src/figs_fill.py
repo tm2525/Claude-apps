@@ -56775,3 +56775,33 @@ def d30_pleural_clock():
         if i < 3:
             b += T(x + w + g / 2, y + 54, '→', 'f-h')
     return svg(y + 96, b)
+
+
+def d30_aats_flow():
+    """AATS 2026 early-stage NSCLC: pathway from CT to adjuvant treatment."""
+    b = T(12, 22, 'Resectable NSCLC: the AATS 2026 route', 'f-h', 'start')
+    w = 224; g = 12
+    X = lambda i: 12 + i * (w + g)
+    b += T(12, 52, '1. Stage', 'f-h', 'start')
+    for i, t in enumerate([['CT and PET', 'for all (I)'], ['Brain imaging if N+', 'or 4 cm or more (I)'], ['EBUS if central, 3 cm or', 'more, or nodes suspect (I)']]):
+        b += box(X(i), 62, w, 50, t, 'b0', 'f-s')
+    b += T(360, 132, '↓', 'f-h')
+    b += T(12, 152, '2. Test early: EGFR, ALK, PD-L1 (I). Then MDT', 'f-h', 'start')
+    b += T(360, 176, '↓', 'f-h')
+    b += T(12, 200, '3. Treat', 'f-h', 'start')
+    for i, (h, t, k) in enumerate([
+        ('Peripheral, N0, 2 cm or less', ['Lobe, or sublobar with', 'good margins (IIa)'], 'b0'),
+        ('Over 2 cm, N0', ['Lobectomy is the', 'standard'], 'b0'),
+        ('Stage II to III', ['No EGFR or ALK: chemo-', 'immunotherapy first (IIa)'], 'warn')]):
+        b += T(X(i) + w / 2, 222, h, 'f-s') + box(X(i), 232, w, 50, t, k, 'f-s')
+    b += T(360, 302, '↓', 'f-h')
+    b += T(12, 322, '4. At resection: R0, several N2 stations and at least one N1 (I)', 'f-h', 'start')
+    b += T(360, 346, '↓', 'f-h')
+    b += T(12, 370, '5. Pathology decides what follows', 'f-h', 'start')
+    for i, (h, t, k) in enumerate([
+        ('EGFR or ALK, IB to III', ['Osimertinib or alectinib,', 'with or without chemo (I)'], 'b1'),
+        ('Unexpected N2', ['Systemic treatment; no', 'routine radiotherapy (I)'], 'b1'),
+        ('Positive margin', ['Re-resect if possible;', 'else radiotherapy (IIa)'], 'b1')]):
+        b += T(X(i) + w / 2, 392, h, 'f-s') + box(X(i), 402, w, 50, t, k, 'f-s')
+    b += T(12, 476, 'UK practice follows NICE NG122 and the MDT. Classes in brackets are AATS 2026.', 'f-s', 'start')
+    return svg(490, b)

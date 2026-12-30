@@ -175,10 +175,10 @@
   "tag": "guideline"
  },
  {
-  "q": "What does the AATS 2023 early-stage NSCLC consensus recommend?",
-  "a": "- Lobectomy standard; anatomical sublobar acceptable for low nodal-risk tumours\n- At least **three mediastinal and one hilar** station\n- Neoadjuvant chemo-IO preferred for operable stage II–III without EGFR/ALK\n- **No routine radiotherapy** for unexpected N2",
+  "q": "What does the AATS 2026 early-stage NSCLC consensus recommend for the operation itself?",
+  "a": "- **Lobectomy** is the standard above 2 cm\n- **Sublobar** (wedge included) is reasonable if peripheral, N0 and 2 cm or less, with good margins (IIa, A)\n- **R0**, multiple N2 stations and at least one N1 (I, B-R)\n- No recommendation for completion lobectomy if high-risk histology appears after a sublobar resection",
   "sec": "Guideline update",
-  "src": "AATS 2023 consensus, opened",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "guideline"
  },
  {
@@ -637,10 +637,66 @@
   "tag": "viva"
  },
  {
-  "q": "Is the AATS 2023 early-stage NSCLC consensus still the latest version?",
-  "a": "No. Revised recommendations appeared in September 2026 (J Thorac Cardiovasc Surg). Label the 2023 nodal and sublobar statements as 2023; the revised wording has not been read.",
-  "sec": "Guideline updates to check (15 December 2026)",
-  "src": "Thoracic 6; AATS 2026 revision, summary page only",
+  "q": "What changed between the AATS 2023 and 2026 early-stage NSCLC consensus?",
+  "a": "- Nodes: “three plus one” became **multiple N2 and at least one N1**\n- **Limited nodes** allowed for ground-glass dominant tumours (IIa)\n- Sublobar at 2 cm or less now **includes wedge**\n- Adjuvant immunotherapy trials are described as **conflicting**\n- Unchanged: chemo-immunotherapy for II–III; no routine radiotherapy for unexpected N2",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "AATS 2026: who needs brain imaging before lung cancer surgery, and how does NICE differ?",
+  "a": "- AATS: **nodes involved or tumour 4 cm or more** (I); consider it below 4 cm if symptoms\n- MRI with contrast preferred\n- **NICE NG122**: none in asymptomatic stage I; contrast CT in stage II; contrast MRI in stage III",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "AATS 2026: who needs tissue staging of the mediastinum before resection?",
+  "a": "- **Central** tumour, **3 cm or more**, or suspicious nodes on CT or PET (I)\n- Consider it for peripheral tumours over 2 cm\n- Sample at least **4R, 7 and 4L** plus any abnormal node\n- Occult nodes in **8.6%** with a negative PET-CT: test 12 to find one",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "When does AATS 2026 accept limited mediastinal node sampling, and on what trial?",
+  "a": "- Ground-glass dominant: **consolidation-to-tumour ratio 0.5 or less**, **3 cm or less**, clinically N0 (IIa, B-R)\n- **ECTOP-1009** (302 patients): no mediastinal node metastasis in either arm; stopped early because full dissection caused more harm\n- Caveat: the “no dissection” arm still had a mean of 3 nodes sampled",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "AATS 2026: neoadjuvant or perioperative chemo-immunotherapy, and is it better than surgery first?",
+  "a": "- Stage II to III without EGFR or ALK: platinum doublet with immunotherapy (**I, A**)\n- Preferred to surgery first, but weaker: **IIa, B-R**, as no trial compares them in the immunotherapy era\n- Neoadjuvant or perioperative: **no consensus**; both beat chemotherapy alone\n- Do **not** add radiotherapy",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why does AATS 2026 favour immunotherapy before surgery over adjuvant immunotherapy?",
+  "a": "- Adjuvant trials **conflict**: IMpower010 and KEYNOTE-091 improved disease-free survival; **BR.31** (HR 0.93) and **ANVIL** (HR 0.97) did not\n- None of the major adjuvant trials shows an overall survival gain in its whole population\n- Neoadjuvant and perioperative trials are consistent: CheckMate 816 and KEYNOTE-671 both improved survival (HR 0.72 each)",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "evidence"
+ },
+ {
+  "q": "AATS 2026: how is a superior sulcus tumour without N2 treated before surgery?",
+  "a": "- **Unclear**: chemoradiotherapy or chemo-immunotherapy, decided at the MDT (**IIb**)\n- Chemoradiotherapy rests on SWOG 9416: complete resection 76%, 5-year survival 44% (54% after R0)\n- The immunotherapy trials did not report these tumours separately",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "AATS 2026: what follows a positive margin, or unexpected N2, after resection?",
+  "a": "- **Positive margin**: re-resect if feasible; otherwise consider radiotherapy (IIa)\n- **Unexpected N2**: systemic treatment guided by markers; **no routine radiotherapy** (I, A)\n- Lung ART: 3-year disease-free survival 47% v 44%; late grade 3 to 4 heart and lung toxicity **11% v 5%**",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
+  "tag": "guideline"
+ },
+ {
+  "q": "AATS 2026: who is referred for adjuvant treatment after lung resection?",
+  "a": "- **All pathological stage IB to III** (I, A), with full molecular testing and PD-L1\n- **EGFR or ALK**: osimertinib or alectinib, with or without chemotherapy (I)\n- II to III, no treatment before surgery, no EGFR or ALK: consider immunotherapy after chemotherapy (I)\n- N0 with vessel or pleural invasion or larger size: consider referral (IIa)",
+  "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "guideline"
  }
 ]

@@ -28,10 +28,10 @@
   "tag": "guideline"
  },
  {
-  "q": "What are the key AATS 2023 consensus points for early-stage lung cancer surgery?",
-  "a": "- Nodal standard: **three mediastinal stations and one hilar station**\n- **Neoadjuvant chemo-immunotherapy** preferred for operable stage II to III\n- **No routine radiotherapy** for unexpected N2",
+  "q": "What are the key AATS 2026 consensus points for early-stage lung cancer surgery?",
+  "a": "- Nodes: **multiple mediastinal stations and at least one hilar** (I); the text still cites three plus one\n- **Chemo-immunotherapy before or around surgery** for operable stage II to III without EGFR or ALK (I)\n- Sublobar resection, wedge included, reasonable at **2 cm or less**, peripheral, N0 (IIa)\n- **No routine radiotherapy** for unexpected N2 (I)",
   "sec": "Checked against society documents",
-  "src": "AATS 2023 expert consensus, early-stage lung cancer (Guideline Central)",
+  "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "guideline"
  },
  {

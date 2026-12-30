@@ -245,10 +245,10 @@
   "tag": "viva"
  },
  {
-  "q": "What did the AATS 2023 expert consensus on early-stage lung cancer recommend?",
-  "a": "- Nodal standard: **three mediastinal stations and one hilar station**\n- Neoadjuvant chemo-immunotherapy preferred for operable **stage II–III**\n- **No routine radiotherapy** for unexpected N2",
+  "q": "What does the AATS consensus on early-stage lung cancer recommend (2023, revised 2026)?",
+  "a": "- Nodes 2026: **multiple mediastinal stations and at least one hilar** (2023 said three plus one)\n- Chemo-immunotherapy before or around surgery for operable **stage II–III** without EGFR or ALK\n- **No routine radiotherapy** for unexpected N2 (both versions)",
   "sec": "Handbook and guideline cross-check: thoracic",
-  "src": "Society handbook cross-check; AATS 2023 expert consensus (Guideline Central)",
+  "src": "Society handbook cross-check; AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "guideline"
  },
  {
@@ -309,9 +309,9 @@
  },
  {
   "q": "What are the nodal dissection standard and the biomarker/neoadjuvant recommendations for operable NSCLC?",
-  "a": "- At least **three mediastinal stations and one hilar** (AATS 2023, Class I); European practice always includes **station 7**\n- Test **EGFR, ALK, PD-L1** before neoadjuvant decisions\n- AATS: neoadjuvant platinum doublet + immunotherapy for operable stage II–III without EGFR/ALK, whatever PD-L1 (Class I)\n- Approach (VATS, robotic, open) chosen by size, hilar involvement, chest wall/sleeve need, experience; plan conversion",
+  "a": "- **Multiple mediastinal stations and at least one hilar** (AATS 2026, Class I; text cites three plus one); European practice always includes **station 7**\n- Test **EGFR, ALK, PD-L1** before neoadjuvant decisions\n- AATS 2026: neoadjuvant or perioperative platinum doublet + immunotherapy for operable stage II–III without EGFR/ALK, whatever PD-L1 (Class I)\n- Approach (VATS, robotic, open) chosen by size, hilar involvement, chest wall/sleeve need, experience; plan conversion",
   "sec": "Evidence for lung cancer surgery and surgical approaches",
-  "src": "ST4 course thoracic day; AATS 2023 (Class I)",
+  "src": "ST4 course thoracic day; AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "guideline"
  },
  {

@@ -344,20 +344,97 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
 - **ATLS 11th edition** (launched September 2025). Updated: it supersedes the 10th edition. Affects the ATLS trauma threshold line in this tab: label it as 10th edition, now superseded. Whether the 11th edition changes the decompression site (4th to 5th space) or the haemothorax thresholds (1,500 mL; 200 mL an hour) is not known from what was read. Source: [ACS announcement](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/); [JournalFeed summary](https://journalfeed.org/article-a-day/2026/new-atls-update-what-you-need-to-know/). How read: ACS news page and a JournalFeed summary of Injury 2026;57(4):113079 (secondary). The manual was not read, and neither source gives the chest-specific items.
 - **CHEST guideline "Management of patients with early-stage NSCLC" (June 2025) and SITC lung cancer and mesothelioma immunotherapy guideline (July 2025).** New, titles only; not read. Source: [Guideline Central rundown, August 2026](https://www.guidelinecentral.com/insights/aug-2026-nsclc-guideline-rundown/). How read: secondary list page (titles only).
 
+## AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)
 
-### AATS early-stage NSCLC consensus: revised in 2026 (added 30 December 2026)
+This replaces the AATS 2023 document. A panel of 14 surgeons, 2 medical oncologists, a radiation oncologist and a pathologist voted by a modified Delphi process, with 75% agreement needed. The literature search ran to 15 January 2026. It is American advice: in the UK, NICE NG122 and the MDT come first.
 
-The AATS has published revised recommendations to its 2023 consensus on staging and multidisciplinary care of early-stage NSCLC. They appeared online on 25 September 2026. The 2023 document quoted in these notes is therefore no longer the latest version.
+### What changed from the 2023 wording in these notes
 
-**What is known, from a third-party summary only:**
+| Topic | 2023 | 2026 |
+|---|---|---|
+| Nodes at resection | At least three mediastinal stations and one hilar | **Multiple** mediastinal stations and at least one hilar (I, B-R). The text still cites the American standard of three plus one |
+| Ground-glass tumours | Not in these notes | Limited or directed nodal sampling is acceptable if the consolidation-to-tumour ratio is 0.5 or less and the size 3 cm or less (IIa, B-R) |
+| Sublobar resection | Anatomical sublobar for low nodal risk | Sublobar, **wedge included**, is reasonable for a peripheral node-negative cancer of 2 cm or less (IIa, A). Lobectomy stays the standard above 2 cm |
+| Before or after surgery | Chemo-immunotherapy first for operable stage II to III | Unchanged as the regimen (I, A). Preferring it to surgery first is weaker: IIa, B-R |
+| Adjuvant immunotherapy | Not in these notes | Still a referral (I, A), but the panel stresses that the trials conflict and none of the major ones shows an overall survival gain |
+| Unexpected N2 | No routine radiotherapy | Unchanged (I, A) |
 
-- It is an update of the 2023 document that takes in later trials. It holds no new patient data.
-- Chemo-immunotherapy before surgery, with or without a phase after it, now has more randomised support.
-- Patients with an actionable mutation should be offered adjuvant targeted therapy.
-- The place of adjuvant immunotherapy in patients who had no treatment before surgery is described as still changing.
+### Diagnosis, staging and resection
 
-**What is not known:** how many statements changed, their class, and whether the nodal standard (three mediastinal stations and one hilar) or the sublobar advice was altered. The summary does not mention either. Do not say in a viva that they changed, or that they did not.
+| Statement | Class, level | Agreement |
+|---|---|---|
+| CT and PET for a new lung cancer | I, B-R | 82% |
+| Brain imaging if nodes are involved or the tumour is 4 cm or more; may be considered under 4 cm if symptoms or other factors | I, B-NR | 100% |
+| Tissue staging of the mediastinum for central tumours, tumours of 3 cm or more, or suspicious nodes; consider it for peripheral tumours over 2 cm | I, B-NR | 100% |
+| Early biomarker testing in clinical stage IB to III | I, A | 100% |
+| R0 resection with systematic nodes: multiple N2 stations and at least one N1 | I, B-R | 93% |
+| Limited nodes for selected ground-glass tumours (above) | IIa, B-R | 100% |
+| Sublobar resection for selected tumours of 2 cm or less (above) | IIa, A | 100% |
 
-UK relevance: NICE NG122 leads in the UK. The 2023 figures can still be quoted, if they are labelled as 2023.
+- MRI with contrast is the preferred brain scan.
+- Sample at least 4R, 7 and 4L, and any abnormal node. Consider sampling N1 nodes by EBUS as well.
+- Occult nodes turn up at EBUS in 8.6% of patients with a negative PET-CT: test 12 to find one.
+- After a negative EBUS with abnormal nodes on imaging, repeat EBUS is a reasonable alternative to mediastinoscopy.
+- If you operate without a biopsy: PET first, then wedge for tissue. Prefer a biopsy before a lobectomy when a wedge is not possible.
+- Wedge margin: at least the tumour diameter, or at least 1 to 1.5 cm.
+- No recommendation for completion lobectomy when high-risk histology appears after a sublobar resection.
 
-Source: 2026 Revised recommendations of the AATS 2023 Expert Consensus Document: staging and multidisciplinary management of patients with early-stage non-small cell lung cancer. J Thorac Cardiovasc Surg 2026, doi:10.1016/j.jtcvs.2026.08.024, PMID 42790620. Neither the abstract nor the paper was read; the points above come from a summary page. https://www.reachrx.ai/hub/papers/10.1016%2Fj.jtcvs.2026.08.024
+### Before surgery
+
+| Statement | Class, level |
+|---|---|
+| Resectable stage III: systemic treatment **without** radiotherapy | I, B-NR |
+| Superior sulcus tumour without N2: chemoradiotherapy or chemo-immunotherapy, decided at the MDT; no trial compares them | IIb, B-NR |
+| Stage II to III, no EGFR or ALK change: platinum doublet with immunotherapy, before or around surgery | I, A |
+| The same patients: treatment first is preferred to surgery first | IIa, B-R |
+
+- Neoadjuvant or perioperative? No consensus. Both beat chemotherapy alone.
+- If immunotherapy is contraindicated, give the platinum doublet alone.
+- Do not add radiotherapy to neoadjuvant chemo-immunotherapy: toxicity is high.
+- EGFR or ALK change: do not give chemo-immunotherapy first. Targeted neoadjuvant treatment is not yet established.
+
+### After surgery
+
+| Statement | Class, level | Agreement |
+|---|---|---|
+| Pathological stage IB to III: refer to oncology | I, A | 94% |
+| Node-negative with high-risk features (vessel or pleural invasion, larger size): consider referral and MDT | IIa, C-LD | 100% |
+| Positive margin: consider radiation oncology. Re-resect first if feasible | IIa, C-LD | 87% |
+| Stage IB to III: full molecular testing and PD-L1 | I, A | 94% |
+| Stage IB to III adenocarcinoma with EGFR or ALK: refer for targeted treatment, with or without chemotherapy | I, B-R | 100% |
+| Stage II to III, no treatment before surgery, no EGFR or ALK: refer to consider immunotherapy after chemotherapy | I, A | 100% |
+| Unexpected N2: systemic treatment; no routine radiotherapy | I, A | 100% |
+
+### The trials behind it, as the paper reports them
+
+| Trial | Result |
+|---|---|
+| ECTOP-1009 (302, ground-glass dominant) | No mediastinal node metastasis in either arm. Stopped early: full dissection meant longer surgery, more blood loss and more complications |
+| JCOG0802 | Segment against lobe: 5-year survival 94.3% against 91.1%; no longer superior at 10 years. Local recurrence 11% against 5% |
+| CALGB 140503 (697, 59% wedges) | 5-year disease-free survival 63.6% against 64.1%; overall survival 80.3% against 78.9% |
+| CheckMate 816 | 5-year survival 65.4% against 55.0%; HR 0.72 |
+| KEYNOTE-671 | 3-year survival 71% against 64%; HR 0.72 (0.56 to 0.93) |
+| AEGEAN | Event-free survival HR 0.68 (0.53 to 0.88); no survival gain shown yet |
+| BR.31, adjuvant durvalumab (1,415) | No gain: DFS HR 0.93 (0.71 to 1.25) |
+| ANVIL, adjuvant nivolumab (ASCO 2026) | No gain: DFS HR 0.97; also none with PD-L1 of 50% or more |
+| NADIM-ADJUVANT (meeting report) | Chemotherapy with nivolumab together: median DFS 31.0 against 17.0 months |
+| AIM-HIGH | Stage IA to IIA, high risk on a 14-gene test: adjuvant chemotherapy improved 24-month DFS |
+| Lung ART (501) | Radiotherapy for N2: 3-year DFS 47% against 44%; late grade 3 to 4 heart and lung toxicity 11% against 5% |
+
+### Cautions when quoting it
+
+- The statement on resectable stage III (systemic treatment without radiotherapy) is in the text but missing from the paper's Table 2, so no agreement figure is given.
+- The paper prints the IMpower010 interval as 0.70 (0.55 to 0.99). The ESMO guideline gives 0.55 to 0.91 (Thoracic 4). Quote ESMO's.
+- Many panel members declare links with the makers of the drugs discussed.
+
+### Against UK practice
+
+| Question | AATS 2026 | UK or European position in these notes |
+|---|---|---|
+| Brain imaging | Nodes involved, or 4 cm or more | NICE NG122: none in asymptomatic stage I; contrast CT in stage II; contrast MRI in stage III |
+| Small peripheral tumour | Lobe or sublobar | NICE NG122: lobectomy; sublobar or SABR if lobectomy is declined or contraindicated |
+| Superior sulcus | Either route, by MDT | ESMO 2025: chemoradiotherapy then surgery can be recommended for T3 to T4 N0 to N1 |
+
+**Say in a viva:** "I stage with CT and PET, image the brain by stage, and prove the mediastinum if the tumour is central, 3 cm or more, or the nodes look abnormal. I test for EGFR, ALK and PD-L1 before the MDT. For resectable stage II to III without a driver mutation I would favour chemo-immunotherapy before surgery. For a peripheral node-negative tumour of 2 cm or less, a sublobar resection with good margins and proper nodal sampling is acceptable. Lobectomy remains the standard above that."
+
+Source: Kidane B, Bott M, Spicer J, et al. 2026 Revised recommendations of the American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: staging and multidisciplinary management of patients with early-stage non-small cell lung cancer. J Thorac Cardiovasc Surg 2026;172:1432-1454, doi:10.1016/j.jtcvs.2026.08.024. Full text read from the PDF you uploaded; the online supplements were not read. Open access (CC BY). https://doi.org/10.1016/j.jtcvs.2026.08.024
