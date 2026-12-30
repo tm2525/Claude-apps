@@ -1260,6 +1260,13 @@ The first HIT document written for cardiac surgery. 17 experts, 32 statements, 7
 | No thrombosis: anticoagulate until platelets plateau, up to 3 months | I, B-NR |
 | Thrombosis: 3 to 6 months | IIa, B-NR |
 
+| Drug | Given | Half-life | Cleared by | Watch with |
+|---|---|---|---|---|
+| Bivalirudin | IV infusion | 25 min (34 to 57 in renal impairment, 3 to 5 h on dialysis) | Enzymes; 20% kidney | aPTT 1.5 to 2.5 times baseline; ACT on bypass |
+| Argatroban | IV infusion | 39 to 51 min (181 in liver impairment) | Liver | aPTT 1.5 to 3 times baseline. Raises the INR |
+| Fondaparinux | Under the skin | 17 to 21 h | Kidney, about 77% | Anti-Xa. Avoid in severe renal dysfunction |
+| Danaparoid | Injection | About 25 h (29 to 35 h in renal impairment) | Mostly kidney | Its own anti-Xa, 0.5 to 0.8 units/mL |
+
 - Choose bivalirudin if the **liver** is failing, argatroban if the **kidneys** are failing. Dose-reduced bivalirudin is also acceptable in renal dysfunction.
 - Argatroban raises the INR, which confuses the change to warfarin.
 - LMWH rather than unfractionated heparin for prophylaxis after surgery lowers the risk of HIT (IIa, B-NR).

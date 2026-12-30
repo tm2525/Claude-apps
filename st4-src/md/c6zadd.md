@@ -4309,6 +4309,16 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Ma
 ## Aortic infection and infected grafts: additions from the FRCS Atlas HTML builds
 Added 20 November 2026 after comparing the FRCS Atlas HTML builds (FRCS-Atlas-Master-Updater-14-Chapters, chapter "Aortic infection and infected vascular grafts", which cites the 2026 ESVS graft and endograft infection guideline; short versions in FRCS-Atlas-Consolidated_2) with this tab. Only points not already in the ST4 course are listed; each says whether it was checked against a primary source.
 
+**Native or graft infection: side by side** (from the lines below)
+
+| | Infected native aneurysm | Infected graft or stent graft |
+|---|---|---|
+| Old name | Mycotic aneurysm | Graft infection |
+| Commonest organisms | *S. aureus*, streptococci, *Salmonella* | Early or late after surgery: organisms by timing are teaching only |
+| Clue | Fever or pain with a fast-growing or odd-shaped aneurysm; cultures negative in 60% of one series | Early (3 months or less): fever and back pain. Late: slow and vague |
+| How to confirm | CT and cultures | MAGIC criteria |
+| Worst complication | Rupture | Fistula to gut or airway |
+
 **Definitions and timing**
 - The Atlas uses the ESVS terms: infected native aortic aneurysm (INAA, formerly "mycotic") and vascular graft or endograft infection (VGEI). Keep the two apart, and report a secondary fistula (aorto-enteric, aorto-oesophageal or aorto-bronchial) separately because it carries a far worse prognosis. (Checked in part 28 December 2026: "infected native aortic aneurysm" has replaced "mycotic" in current papers (Lee, Circ J 2024;88:309, web extract); EACTS/STS 2024 and ACC/AHA 2022 say "infectious aortitis". Fistula is uniformly fatal without open surgery (EACTS/STS 2024, this tab).)
 - Early and late graft infection: ACC/AHA 2022 defines early as **≤3 months** (PDF p101; checked). The FRCS Atlas draft puts the cut-off at 4 months.

@@ -1,0 +1,179 @@
+[
+ {
+  "fig": "d31_pci_complications",
+  "slug": "fc1",
+  "h2": "6. Complications",
+  "caption": "How often angiography and PCI go wrong, and which problems reach the surgeon. Original drawing for these notes, from ESC 2024 and TSRA ch. 52 as given in this section",
+  "end": true
+ },
+ {
+  "fig": "d31_ffr_vessel",
+  "slug": "fc1",
+  "h2": "7. FFR: principle",
+  "caption": "FFR on one vessel: aortic pressure, wire pressure and a worked value. Original drawing for these notes",
+  "end": true
+ },
+ {
+  "fig": "d31_ffr_scale",
+  "slug": "fc1",
+  "h2": "8. FFR: thresholds and recommendations",
+  "caption": "Cut-offs for FFR, QFR and iFR, and the grey zone. Original drawing for these notes, from ESC 2024",
+  "end": true
+ },
+ {
+  "fig": "d31_inoca",
+  "slug": "fc1",
+  "h2": "12. Microvascular disease (ANOCA/INOCA)",
+  "caption": "Angina with open arteries: what each functional test shows. Original drawing for these notes, from ESC 2024",
+  "end": true
+ },
+ {
+  "fig": "d31_imaging_trials",
+  "slug": "fc1",
+  "h2": "14. Intracoronary imaging: IVUS and OCT",
+  "caption": "Event rates with and without imaging guidance in three trials. Original drawing for these notes, from ESC 2024 as given in this section",
+  "end": true
+ },
+ {
+  "fig": "d31_competitive_flow",
+  "slug": "fc1",
+  "h2": "15. Physiology and the surgeon",
+  "caption": "Competitive flow: why a graft to a mildly narrowed artery fails. Schematic. Original drawing for these notes",
+  "end": true
+ },
+ {
+  "fig": "d31_ie_clock",
+  "slug": "fc3",
+  "h2": "1. Principles and timing",
+  "caption": "Endocarditis: how soon to operate, and how the word urgent differs between guidelines. Original drawing for these notes, from ESC 2023, AHA 2026 and AATS 2016",
+  "end": true
+ },
+ {
+  "fig": "d31_ie_hf",
+  "slug": "fc3",
+  "h2": "2. Heart failure",
+  "caption": "Heart failure in endocarditis: three states and what to do. Original drawing for these notes, from ESC 2023",
+  "end": true
+ },
+ {
+  "fig": "d31_ie_uncontrolled",
+  "slug": "fc3",
+  "h2": "3. Uncontrolled infection",
+  "caption": "Uncontrolled infection: local, persistent, or a difficult organism. Original drawing for these notes, from ESC 2023",
+  "end": true
+ },
+ {
+  "fig": "d31_ie_outcomes",
+  "slug": "fc3",
+  "h2": "14. Risk scores and outcomes",
+  "caption": "Death, survival and recurrence after endocarditis, and the PALSUSE items. Original drawing for these notes, from ESC 2023 and TSRA ch. 67",
+  "end": true
+ },
+ {
+  "fig": "d31_diameter_risk",
+  "slug": "fc2",
+  "h2": "4. Natural history: dissection risk and growth",
+  "caption": "Ascending aortic diameter: where the risk turns. Original drawing for these notes, from EACTS/STS 2024, ESC 2024 and TSRA",
+  "end": true
+ },
+ {
+  "fig": "d31_centre_volume",
+  "slug": "fc2",
+  "h2": "6. Lower thresholds at an expert centre",
+  "caption": "Operative mortality in proximal aortic surgery, emergency against elective. Original drawing for these notes, from the figures in this section",
+  "end": true
+ },
+ {
+  "fig": "d31_growth_check",
+  "slug": "fc2",
+  "h2": "7. Growth-rate triggers",
+  "caption": "Growth-rate triggers against scan error, and how to check growth. Original drawing for these notes, from ACC/AHA 2022, ESC 2024 and EACTS/STS 2024",
+  "end": true
+ },
+ {
+  "fig": "d31_aorta_drugs",
+  "slug": "fc2",
+  "h2": "12. Medical therapy",
+  "caption": "Drugs in thoracic aortic disease. Original drawing for these notes, from ESC 2024 and ACC/AHA 2022",
+  "end": true
+ },
+ {
+  "fig": "d31_area_height",
+  "slug": "c9",
+  "anchor": "The circle is an approximation: an eccentric section",
+  "caption": "Cross-sectional area divided by height, for three heights. Calculated and drawn for these notes; the trigger of 10 is ACC/AHA 2022"
+ },
+ {
+  "fig": "d31_shocked_aorta",
+  "slug": "c9",
+  "anchor": "The Atlas puts a figure on it: hypovolaemic vasoconstriction",
+  "caption": "The aorta measures small in shock. Original drawing for these notes, from Jonker 2010 as read in a review, and ESC 2024"
+ },
+ {
+  "fig": "d31_scope_bleed",
+  "slug": "t1",
+  "anchor": "If the scope fills with blood at 4R",
+  "caption": "Major bleeding at mediastinoscopy: which vessel, which move. Original drawing for these notes, from TSRA Clinical Scenarios ch. 7"
+ },
+ {
+  "fig": "d31_magic",
+  "slug": "c6",
+  "anchor": "Examples of major criteria: pus or exposed graft",
+  "caption": "Aortic graft infection: MAGIC criteria and the treatment route. Original drawing for these notes, from Lyons 2016 (abstract) and the FRCS Atlas"
+ },
+ {
+  "fig": "d31_neonate_heparin",
+  "slug": "g5",
+  "anchor": "The difference in F1+2 was",
+  "caption": "First heparin dose in newborns, 600 against 400 U/kg. Original drawing for these notes, from the trial in this section"
+ },
+ {
+  "fig": "d31_borderline_lv",
+  "slug": "g10",
+  "anchor": "For HLHS variants, a volume under 20 mL/m",
+  "caption": "Borderline left heart: four things to look at, and the volume guide for later conversion. Original drawing for these notes, from the 2024 review in this section"
+ },
+ {
+  "fig": "d31_lungrads",
+  "slug": "t1",
+  "anchor": "Category 0 is narrower: consolidation",
+  "caption": "Lung-RADS: categories that changed between 2022 and 2026. Original drawing for these notes, from the summary in this section"
+ },
+ {
+  "fig": "d31_day_surgery",
+  "slug": "t7",
+  "anchor": "Caveat: patients who go home early are those who recovered well",
+  "caption": "Early against later discharge after lung resection: estimate and 95% CI. Original drawing for these notes, from the review in this section"
+ },
+ {
+  "fig": "d31_hit_drugs",
+  "slug": "c17",
+  "anchor": "Argatroban raises the INR, which confuses the change to warfarin",
+  "caption": "Half-lives of the non-heparin drugs, and which to choose in organ failure. Original drawing for these notes, from Chatterjee 2026"
+ },
+ {
+  "fig": "d31_hit_theatre",
+  "slug": "c17",
+  "anchor": "On bypass with a thrombin inhibitor: no heparin-bonded parts",
+  "caption": "Past or present HIT and heart surgery: the AATS 2026 route. Original drawing for these notes"
+ },
+ {
+  "fig": "d31_sab_device",
+  "slug": "c18",
+  "anchor": "PREDICT-SAB score: bacteraemia of 4 days or more",
+  "caption": "S. aureus in the blood of a patient with a pacemaker or ICD, and the PREDICT-SAB score. Original drawing for these notes, from HRS 2026"
+ },
+ {
+  "fig": "d31_lead_reimplant",
+  "slug": "c18",
+  "anchor": "Epicardial system just because of transvenous removal",
+  "caption": "When to put a new device in after an infected one comes out. Original drawing for these notes, from HRS 2026"
+ },
+ {
+  "fig": "d31_lead_reimplant",
+  "slug": "k16",
+  "h2": "Lead extraction",
+  "caption": "When to put a new device in after an infected one comes out. Original drawing for these notes, from HRS 2026",
+  "end": true
+ }
+]

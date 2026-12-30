@@ -886,6 +886,16 @@ Added 18 December 2026. Tests who needs invasive staging, which test reaches whi
 - Station access: chapter, EBUS 2, 3, 4, 7, 10, 11. Notes (Thoracic 1 "Mediastinal staging of lung cancer (TSRA ch. 5)") already record that the TSRA Review chapters list different stations.
 - Single-station 5/6 disease is N2a in TNM 9, so a T1 tumour with it is stage IIB (Thoracic 16 "TNM 9 stage groups"); the chapter uses TNM 8. The chapter's "level 5 and 6 are level 2 nodes" is a misprint for N2.
 
+**Which test reaches which station (this chapter)**
+
+| Test | Stations it reaches | Remember |
+|---|---|---|
+| EBUS | 2, 3, 4, 7, 10, 11 | First choice; fewer complications |
+| EUS | 5, 7, 8, 9 | Adds the lower mediastinum |
+| Cervical mediastinoscopy | 2, 4, 7 | Sample at least 4R, 4L and 7 |
+| VATS | 5, 6 | Can resect at the same sitting |
+| Chamberlain (anterior mediastinotomy) | 5, 6 | For a left upper lobe tumour |
+
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 7, "Mediastinal staging", by Sarah Yousef MD and Matthew Schuchert MD (adapted from the 1st edition chapter by David D. Odell and Jonathan D'Cuhna), pp. 72 to 78 (Tobin's uploaded copy, read in full).
 
 ## Lung-RADS 2026: what changed (added 30 December 2026)

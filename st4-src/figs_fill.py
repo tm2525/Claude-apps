@@ -56888,3 +56888,420 @@ def d30_lead_tear():
     b += box(12, 246, 460, 50, ['Not controlled: sternotomy, bypass and repair', 'Previous sternotomy: tear less likely, rescue slower'], 'warn', 'f-s')
     b += box(484, 246, 224, 50, ['Before leaving: check the', 'tricuspid valve on TOE'], 'b0', 'f-s')
     return svg(312, b)
+
+
+# ---- d31: 30 December 2026, charts for sections that had none ----
+from math import pi, sqrt
+
+
+def _d31_scale(x0, x1, lo, hi):
+    return lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+
+
+def _d31_cards(items, y, h, n=3, x0=12, gap=12, W_=696):
+    """items: (heading, lines, cls). Headed cards in rows of n."""
+    w = (W_ - (n - 1) * gap) / n
+    b = ''
+    for i, (hd, ls, k) in enumerate(items):
+        x = x0 + (i % n) * (w + gap)
+        yy = y + (i // n) * (h + 12)
+        b += f'<rect x="{x:.0f}" y="{yy}" width="{w:.0f}" height="{h}" rx="9" class="f-{k}"/>'
+        b += T(x + 12, yy + 22, hd, 'f-h', 'start') + T(x + 12, yy + 42, ls, 'f-s', 'start')
+    return b, y + ((len(items) - 1) // n + 1) * (h + 12)
+
+
+def d31_ffr_vessel():
+    """What FFR measures: a narrowed vessel with Pa and Pd, and a worked value."""
+    b = T(12, 22, 'FFR compares pressure beyond the narrowing with pressure in the aorta', 'f-h', 'start')
+    b += '<path d="M70 80 H300 C330 80 340 104 365 104 S400 80 430 80 H650 V150 H430 C400 150 390 126 365 126 S330 150 300 150 H70 Z" class="f-b0"/>'
+    b += '<path d="M300 80 C330 80 340 104 365 104 S400 80 430 80 Z" class="f-warn"/><path d="M300 150 C330 150 340 126 365 126 S400 150 430 150 Z" class="f-warn"/>'
+    b += '<path d="M70 115 H560" fill="none" stroke="#3b5b8c" stroke-width="3"/><circle cx="560" cy="115" r="7" fill="#3b5b8c"/><circle cx="120" cy="115" r="7" fill="#c2413b"/>'
+    b += T(120, 70, 'Pa: aorta, 100 mmHg', 'f-s') + T(560, 70, 'Pd: wire tip, 72 mmHg', 'f-s') + T(365, 172, 'narrowing', 'f-s') + arrow(180, 140, 250, 140) + T(215, 168, 'flow', 'f-s')
+    b += box(12, 190, 340, 56, ['Worked example at full hyperaemia', 'FFR = Pd ÷ Pa = 72 ÷ 100 = 0.72'], 'b1', 'f-h')
+    b += box(368, 190, 340, 56, ['0.80 or less is significant.', 'Here the vessel can carry 72% of normal peak flow'], 'warn', 'f-s')
+    b += T(12, 270, 'Hyperaemia: adenosine 140 micrograms/kg/min IV, or into the artery 100 micrograms right, 200 micrograms left.', 'f-s', 'start')
+    b += T(12, 288, 'Venous pressure is left out because it is low. The pressures here are invented to show the sum.', 'f-s', 'start')
+    return svg(302, b)
+
+
+def d31_ffr_scale():
+    """Cut-offs for the pressure and flow indices, on one page."""
+    b = T(12, 22, 'Where each index becomes abnormal', 'f-h', 'start')
+    X = _d31_scale(190, 660, 0.6, 1.0)
+    rows = [('FFR (wire, hyperaemia)', 0.80, '0.80 or less'), ('QFR (angiogram only)', 0.80, '0.80 or less'), ('iFR (wire, at rest)', 0.89, '0.89 or less')]
+    y = 48
+    for n, c, l in rows:
+        b += T(180, y + 17, n, '', 'end') + f'<rect x="{X(.6)}" y="{y}" width="{X(c) - X(.6):.0f}" height="26" class="f-warn"/><rect x="{X(c):.0f}" y="{y}" width="{X(1) - X(c):.0f}" height="26" class="f-ok"/>'
+        b += T((X(.6) + X(c)) / 2 - (40 if 'FFR (' in n and 'Q' not in n else 0), y + 17, l + ': significant', 'f-s')
+        y += 38
+    b += f'<rect x="{X(.75):.0f}" y="48" width="{X(.8) - X(.75):.0f}" height="26" fill="#d9a441" fill-opacity=".55"/>'
+    for v in (0.6, 0.7, 0.8, 0.9, 1.0):
+        b += line(X(v), y - 6, X(v), y) + T(X(v), y + 16, f'{v:.2f}', 'f-s')
+    y += 36
+    c, y = _d31_cards([('Grey zone 0.75 to 0.80', ['Weigh symptoms and pullback.', 'One big step favours a stent;', 'a slow drift argues against.'], 'b0'), ('Do not test every vessel', ['Intermediate lesions only (I A).', 'Routine testing of all', 'vessels is class III.'], 'b0'), ('Unreliable in', ['Severe valve disease, above all', 'aortic stenosis. Do not decide', 'a graft on FFR alone there.'], 'warn')], y, 100)
+    return svg(y + 4, b + c)
+
+
+def d31_pci_complications():
+    """Complication rates of angiography and PCI."""
+    y, b = bars([('Periprocedural MI', 6, 'b1'), ('In-stent restenosis, 5 years', (5, 10), 'b1'), ('Major bleeding, 30 days', (2, 3), 'b1'), ('Diagnostic angiogram, femoral: any major', (0.5, 2), 'b1'), ('Stroke, 30 days (under)', 1, 'b1')], '%', 11, 'How often: angiography and PCI', 290)
+    c, y = _d31_cards([('Comes to the surgeon', ['Perforation or dissection the', 'catheter lab cannot fix. Graft', 'beyond the injury, and treat other', 'important lesions.'], 'warn'), ('Back to the catheter lab', ['Stent thrombosis: urgent', 'angiogram, image inside the', 'stent, then balloon or restent.'], 'b0'), ('Which MI matters', ['Spontaneous MI after 24 hours', 'predicts death. One within', '24 hours of PCI did not (TSRA).'], 'b0')], y + 4, 118)
+    return svg(y + 4, b + c)
+
+
+def d31_inoca():
+    """Angina with open arteries: how functional testing sorts it."""
+    b = box(180, 10, 360, 44, ['Angina, no tight narrowing (or FFR above 0.80)', 'Poor quality of life on treatment: test (I B)'], 'b1', 'f-s')
+    b += arrow(290, 54, 180, 80) + arrow(430, 54, 540, 80)
+    b += T(180, 98, 'Adenosine: can small vessels open?', 'f-h') + T(540, 98, 'Acetylcholine: do they clamp down?', 'f-h')
+    for i, (m, v) in enumerate([('Flow reserve (CFR)', 'under 2.5'), ('Resistance (IMR)', '25 or more'), ('Doppler resistance (HMR)', 'over 2.5'), ('Resistance reserve (MRR)', 'under 2.7')]):
+        b += f'<rect x="12" y="{110 + i * 32}" width="336" height="28" rx="6" class="f-b0"/>' + T(24, 129 + i * 32, m, 'f-s', 'start') + T(336, 129 + i * 32, v, 'f-n', 'end')
+    b += box(12, 244, 336, 40, 'Abnormal: microvascular dysfunction', 'warn', 'f-h')
+    b += box(372, 110, 160, 92, ['Symptoms + ECG change', '+ lumen falls', 'by 90% or more'], 'b0', 'f-s') + box(548, 110, 160, 92, ['Symptoms + ECG change', 'but lumen falls', 'by less than 90%'], 'b0', 'f-s')
+    b += arrow(452, 202, 452, 240) + arrow(628, 202, 628, 240) + box(372, 244, 160, 40, 'Epicardial spasm', 'warn', 'f-h') + box(548, 244, 160, 40, 'Microvascular spasm', 'warn', 'f-h')
+    b += T(12, 308, 'IMR = distal pressure × mean transit time, both at hyperaemia. Acetylcholine can slow the heart: give atropine.', 'f-s', 'start')
+    return svg(322, b)
+
+
+def d31_imaging_trials():
+    """Imaging-guided against angiogram-guided PCI: event rates."""
+    b = T(12, 22, 'Stenting guided by IVUS or OCT, against angiogram alone', 'f-h', 'start')
+    y = 40
+    for n, a, c, note in [('RENOVATE-COMPLEX-PCI', 7.7, 12.3, 'HR 0.64'), ('OCTOBER (bifurcations, OCT)', 10.1, 14.1, 'HR 0.70'), ('ILUMIEN IV (OCT)', 7.4, 8.2, 'not significant')]:
+        b += T(12, y + 26, n, '', 'start') + T(12, y + 44, note, 'f-s', 'start')
+        for j, (v, k) in enumerate([(a, 'ok'), (c, 'warn')]):
+            b += f'<rect x="230" y="{y + 6 + j * 24}" width="{v * 26:.0f}" height="20" rx="4" class="f-{k}"/>' + T(230 + v * 26 + 8, y + 21 + j * 24, f'{v}%', 'f-n', 'start')
+        y += 68
+    b += f'<rect x="230" y="{y}" width="14" height="14" class="f-ok"/>' + T(250, y + 12, 'imaging', 'f-s', 'start') + f'<rect x="320" y="{y}" width="14" height="14" class="f-warn"/>' + T(340, y + 12, 'angiogram alone', 'f-s', 'start')
+    b += T(12, y + 38, 'Main outcome of each trial. Compare within a trial, not across. ILUMIEN IV stent thrombosis: 0.5% v 1.4%.', 'f-s', 'start')
+    b += T(12, y + 56, 'ESC 2024: use it for left main, true bifurcation and long lesions (I A).', 'f-s', 'start')
+    return svg(y + 70, b)
+
+
+def d31_competitive_flow():
+    """Why a graft to a mildly narrowed artery fails."""
+    b = ''
+    for x, h, tight, res, k in [(12, 'Tight narrowing: the graft is needed', True, ['Most flow comes down the graft.', 'It stays open.'], 'ok'), (372, 'Mild narrowing: the graft competes', False, ['Native flow meets graft flow.', 'Slow flow in the graft: it narrows or shuts.'], 'warn')]:
+        b += T(x + 168, 22, h, 'f-h')
+        b += f'<path d="M{x + 10} 120 H{x + 326} V150 H{x + 10} Z" class="f-b0"/>'
+        d = 11 if tight else 4
+        b += f'<path d="M{x + 70} 120 Q{x + 95} {120 + 2 * d} {x + 120} 120 Z" class="f-warn"/><path d="M{x + 70} 150 Q{x + 95} {150 - 2 * d} {x + 120} 150 Z" class="f-warn"/>'
+        b += f'<path d="M{x + 60} 44 C{x + 180} 40 {x + 225} 70 {x + 232} 120" fill="none" stroke="#c2413b" stroke-width="{9 if tight else 4}" stroke-opacity=".75"/>'
+        b += T(x + 60, 74, 'graft', 'f-s')
+        b += f'<line x1="{x + 14}" y1="135" x2="{x + 60}" y2="135" stroke="#3b5b8c" stroke-width="{2 if tight else 7}"/>'
+        b += arrow(x + 240, 135, x + 318, 135)
+        if not tight:
+            b += f'<line x1="{x + 124}" y1="135" x2="{x + 205}" y2="135" stroke="#3b5b8c" stroke-width="6"/>'
+        b += box(x, 166, 336, 48, res, k, 'f-s')
+    b += box(12, 228, 696, 62, ['Radial artery: use on a non-LAD target narrowed by more than 70%, ideally 90%.', 'Redo: if the old vein graft is over 50% narrowed, leave it alone and put the new graft on the native artery.'], 'b1', 'f-s')
+    b += T(12, 310, 'Schematic. The radial and redo rules are practice points from Cardiac 5, not graded recommendations.', 'f-s', 'start')
+    return svg(324, b)
+
+
+def d31_ie_clock():
+    """Endocarditis: how soon to operate, by indication and by guideline."""
+    b = T(12, 22, 'Endocarditis: how soon? (ESC 2023)', 'f-h', 'start')
+    c, y = _d31_cards([('Emergency: within 24 h', ['Pulmonary oedema or shock', 'from severe regurgitation,', 'obstruction or fistula.', 'Do not wait for antibiotics,', 'a meeting or an angiogram.'], 'warn'), ('Urgent: 3 to 5 days', ['Heart failure signs on echo.', 'Abscess, false aneurysm, fistula,', 'dehiscence, new AV block.', 'Vegetation 10 mm or more', 'after an embolus.'], 'b1'), ('Same admission', ['Fungi and resistant organisms,', 'if the patient is stable.', 'Not S. aureus: that is urgent.'], 'b0')], 34, 134)
+    b += c
+    b += T(12, y + 16, 'The word "urgent" is not the same everywhere', 'f-h', 'start')
+    X = _d31_scale(230, 690, 0, 7)
+    y += 30
+    for n, lo, hi, k in [('ESC 2023, main definition', 3, 5, 'b1'), ('ESC 2023, surgery after stroke', 2, 3, 'b1'), ('AHA 2026, early surgery', 2, 3, 'ok'), ('AATS 2016, once indicated', 0, 6.4, 'ok')]:
+        b += T(222, y + 16, n, 'f-s', 'end') + f'<rect x="{X(lo):.0f}" y="{y}" width="{X(hi) - X(lo):.0f}" height="22" rx="4" class="f-{k}"/>'
+        b += T((X(lo) + X(hi)) / 2, y + 16, {3: '3 to 5 days', 2: '48 to 72 h', 0: '"within days", no number given'}[lo], 'f-s')
+        y += 28
+    b += line(X(0), y, X(7), y)
+    for d in range(8):
+        b += T(X(d), y + 16, str(d), 'f-s')
+    b += T(222, y + 16, 'days from decision', 'f-s', 'end')
+    return svg(y + 28, b)
+
+
+def d31_ie_uncontrolled():
+    """Uncontrolled infection: local, persistent, organism."""
+    b = box(150, 8, 420, 36, 'Fever or sepsis on treatment: which kind of failure?', 'b1', 'f-h')
+    for x in (122, 360, 598):
+        b += arrow(360, 44, x, 66)
+    c, y = _d31_cards([('Local spread', ['Abscess, false aneurysm, fistula', 'Growing vegetation', 'Prosthesis coming loose', 'New AV block', '', 'Urgent surgery: I B'], 'warn'), ('Blood still positive', ['Over 1 week on the right drug.', 'First look for a spleen, spine,', 'brain or kidney focus, an', 'infected line, or drug fever', '', 'Consider urgent surgery: IIa B'], 'b1'), ('Difficult organism', ['Fungi, resistant bacteria: I C,', 'timing by haemodynamics', 'Prosthesis with S. aureus or', 'non-HACEK Gram-negative:', '', 'consider urgent surgery: IIa C'], 'b1')], 68, 152)
+    b += c + box(12, y + 2, 696, 44, ['Septic shock is in 5 to 10%. Surgery is still advised unless futile.', 'On bypass expect vasoplegia: noradrenaline, then vasopressin, then methylene blue as rescue.'], 'b0', 'f-s')
+    return svg(y + 58, b)
+
+
+def d31_ie_hf():
+    """Heart failure in endocarditis: act on haemodynamics."""
+    b = box(170, 8, 380, 40, ['Severe acute regurgitation, obstruction or fistula'], 'b1', 'f-h')
+    for x in (122, 360, 598):
+        b += arrow(360, 48, x, 72)
+    c, y = _d31_cards([('Pulmonary oedema, shock', ['Emergency surgery,', 'within 24 hours.', 'Class I B', 'No coronary imaging if it', 'would delay you (IIa C)'], 'warn'), ('Symptoms, or echo strain', ['Urgent surgery.', 'Class I B', 'Echo: high LA pressure, raised', 'LVEDP, pulmonary hypertension,', 'effusion'], 'b1'), ('Neither', ['Antibiotics and close review.', 'Early surgery is still a', 'good option if the', 'operative risk is low'], 'ok')], 74, 134)
+    b += c + T(12, y + 12, 'Heart failure is the commonest reason to operate: 19 to 73% of left-sided cases. The gain is greatest in NYHA III to IV.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+def d31_ie_outcomes():
+    """Outcome after endocarditis, and the PALSUSE letters."""
+    y, b = bars([('Death in hospital after surgery (ESC)', (10, 20), 'warn'), ('Alive at 1 year', (85, 90), 'ok'), ('Alive at 5 years', (70, 80), 'ok'), ('Alive at 10 years (TSRA)', (50, 60), 'ok'), ('Infection comes back (ESC)', (2, 9), 'b1')], '%', 104, 'Outcome after endocarditis', 270)
+    b += T(12, y + 14, 'PALSUSE: what goes into the surgical risk score', 'f-h', 'start')
+    for i, (l, w) in enumerate([('P', 'Prosthesis'), ('A', 'Age ≥70'), ('L', 'Destruction'), ('S', 'Staph'), ('U', 'Urgent'), ('S', 'Sex: female'), ('E', 'Euro ≥10')]):
+        x = 12 + i * 100
+        b += f'<rect x="{x}" y="{y + 26}" width="94" height="58" rx="8" class="f-b1"/>' + T(x + 47, y + 50, l, 'f-h') + T(x + 47, y + 72, w, 'f-s')
+    b += T(12, y + 108, 'Same germ within 6 months: relapse. New germ, usually later: reinfection. No score should decide on its own.', 'f-s', 'start')
+    b += T(12, y + 126, 'One- and five-year figures are for patients who completed treatment.', 'f-s', 'start')
+    return svg(y + 140, b)
+
+
+def d31_diameter_risk():
+    """Aortic diameter ruler: where risk turns and where guidelines act."""
+    b = T(12, 22, 'Ascending aorta: where the risk turns', 'f-h', 'start')
+    X = _d31_scale(40, 680, 35, 65)
+    for a, z, k, l in [(35, 45, 'ok', 'watch'), (45, 50, 'b1', 'act if high risk'), (50, 55, 'warn', 'zone of change'), (55, 65, 'warn', 'operate')]:
+        b += f'<rect x="{X(a):.0f}" y="110" width="{X(z) - X(a):.0f}" height="34" class="f-{k}"/>' + T((X(a) + X(z)) / 2, 132, l, 'f-s')
+    for v in range(35, 66, 5):
+        b += line(X(v), 144, X(v), 151) + T(X(v), 166, str(v), 'f-s')
+    b += T(X(65) + 4, 184, 'mm', 'f-s', 'end')
+    for v, t, yy, an in [(52.5, ['52.5 and 57.5 mm: hinge points', '(EACTS/STS)'], 44, 'end'), (57.5, None, 44, 'start'), (60, ['60 mm: the old', 'turning point (TSRA)'], 66, 'start')]:
+        b += line(X(v), yy + (28 if t else 28), X(v), 110)
+        if t:
+            b += T(X(v) + (4 if an == 'start' else 60), yy, t, 'f-s', an)
+    b += line(X(50), 172, X(50), 206) + T(X(50) - 6, 204, '50 mm: root phenotype turns earlier', 'f-s', 'end')
+    c, y = _d31_cards([('Event risk', ['Under 1% below the turn.', '4 to 5% once past', '52.5 to 53 mm.'], 'b0'), ('Why 55 mm misses many', ['About 60% of type A', 'dissections in IRAD were', 'under 55 mm.'], 'warn'), ('The torn aorta stretches', ['Before it dissected, the', 'ascending was 18 to 32%', 'smaller.'], 'b0')], 222, 98)
+    return svg(y + 4, b + c)
+
+
+def d31_centre_volume():
+    """Proximal aortic surgery: elective against emergency mortality."""
+    y, b = bars([('Emergency (STS)', 17.2, 'warn'), ('Older elective figure', 3, 'b1'), ('Elective (STS)', 2.2, 'b1'), ('Recent elective (under)', 1.5, 'ok'), ('Experienced centres (under)', 1, 'ok'), ('High-volume centres', 0.25, 'ok')], '%', 18.5, 'Operative death: why an expert team can operate earlier', 230)
+    b += box(12, y + 4, 336, 56, ['ACC/AHA 2022: 50 mm is reasonable with an', 'experienced surgeon and aortic team (2a)'], 'b1', 'f-s') + box(372, y + 4, 336, 56, ['Root mortality climbs when a unit does', 'fewer than 30 to 40 cases a year'], 'warn', 'f-s')
+    return svg(y + 72, b)
+
+
+def d31_growth_check():
+    """Before operating on growth: check it is real."""
+    b = T(12, 22, 'Growth: is it real, and is it enough?', 'f-h', 'start')
+    X = _d31_scale(230, 680, 0, 6)
+    y = 36
+    b += f'<rect x="{X(0)}" y="{y}" width="{X(3) - X(0):.0f}" height="132" class="f-b0"/>' + T((X(0) + X(3)) / 2, y + 16, 'within scan error: up to 3 mm', 'f-s')
+    for i, (n, v) in enumerate([('ACC/AHA, 2 years running', 3), ('ACC/AHA, in 1 year', 5), ('ESC: scan every 6 months', 3), ('Heritable or bicuspid', 3)]):
+        yy = y + 38 + i * 24
+        b += T(222, yy + 4, n, 'f-s', 'end') + line(X(0), yy, X(v), yy) + f'<circle cx="{X(v):.0f}" cy="{yy}" r="6" class="f-{"warn" if i < 2 else "b1"}"/>' + T(X(v) + 12, yy + 4, f'{v} mm/yr', 'f-s', 'start')
+    y += 132
+    for v in range(7):
+        b += T(X(v), y + 16, str(v), 'f-s')
+    b += T(222, y + 16, 'mm in a year', 'f-s', 'end')
+    c, y = _d31_cards([('1  Same method', ['Gated CT or MRI, both times.', 'Same edge-to-edge rule.'], 'b0'), ('2  Same place', ['Centreline, at right angles,', 'old and new side by side.'], 'b0'), ('3  Then decide', ['ACC/AHA: class 1 below 55 mm.', 'ESC: a risk factor at 50 mm.'], 'b1')], y + 30, 72)
+    return svg(y + 4, b + c)
+
+
+def d31_aorta_drugs():
+    """Medical treatment of thoracic aneurysm at a glance."""
+    b = T(12, 22, 'Drugs and the thoracic aorta', 'f-h', 'start')
+    c, y = _d31_cards([('Pressure', ['ESC: systolic 120 to 129 (I A)', 'ACC/AHA: 130/80 or lower'], 'b1'), ('Marfan', ['Beta-blocker or ARB, full dose (I)', 'Both together: IIa'], 'b1'), ('Loeys-Dietz', ['Beta-blocker or ARB, or both', '(2a, ACC/AHA)'], 'b1'), ('Vascular Ehlers-Danlos', ['Celiprolol (IIa, ESC)'], 'b1'), ('Everyone', ['Stop smoking (I A)', 'Statin may be considered (IIb)'], 'ok'), ('Avoid', ['Heavy straining, cocaine', 'Calcium blockers in Marfan', 'Fluoroquinolones if another will do'], 'warn')], 34, 92)
+    return svg(y + 4, b + c)
+
+
+def d31_area_height():
+    """Cross-sectional area over height against diameter."""
+    X = _d31_scale(70, 560, 40, 60)
+    Y = lambda v: 316 - (v - 6) * 22
+    b = T(12, 22, 'Area ÷ height: the same aorta matters more in a shorter person', 'f-h', 'start')
+    b += f'<rect x="70" y="{Y(18):.0f}" width="490" height="{Y(10) - Y(18):.0f}" class="f-warn" fill-opacity=".5"/>'
+    b += line(70, Y(6), 560, Y(6)) + line(70, Y(18), 70, Y(6))
+    for v in range(6, 19, 2):
+        b += T(62, Y(v) + 4, str(v), 'f-s', 'end')
+    for d in range(40, 61, 5):
+        b += T(X(d), Y(6) + 18, str(d), 'f-s')
+    b += T(315, Y(6) + 36, 'diameter, mm', 'f-s') + T(70, Y(18) - 6, 'cm² per metre', 'f-s', 'start')
+    b += T(552, Y(10) + 16, 'above 10: consider surgery (ACC/AHA)', 'f-s', 'end')
+    for h, col in [(1.55, '#c2413b'), (1.70, '#b7791f'), (1.85, '#2f7d4f')]:
+        f = lambda d: pi * (d / 20) ** 2 / h
+        dmax = min(60, 20 * sqrt(18 * h / pi))
+        pts = ' '.join(f'{X(d):.1f},{Y(f(d)):.1f}' for d in [40 + i * (dmax - 40) / 40 for i in range(41)])
+        dc = 20 * sqrt(10 * h / pi)
+        b += f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="3"/><circle cx="{X(dc):.0f}" cy="{Y(10):.0f}" r="5" fill="{col}"/>'
+    for i, (h, col) in enumerate([(1.55, '#c2413b'), (1.70, '#b7791f'), (1.85, '#2f7d4f')]):
+        dc = 20 * sqrt(10 * h / pi)
+        yy = 96 + i * 54
+        b += f'<rect x="578" y="{yy}" width="14" height="14" fill="{col}"/>' + T(598, yy + 12, f'{h:.2f} m tall', 'f-h', 'start') + T(598, yy + 30, f'crosses at {dc:.0f} mm', 'f-s', 'start')
+    b += T(12, 374, 'Calculated for a round aorta: area = π × (diameter ÷ 2)². An oval section, or growth, needs its own judgement.', 'f-s', 'start')
+    return svg(388, b)
+
+
+def d31_shocked_aorta():
+    """The aorta shrinks in shock: undersized stent grafts."""
+    b = T(12, 22, 'Blunt aortic injury: the shocked aorta measures small', 'f-h', 'start')
+    for x, r, h, k in [(130, 52 * .87, 'Admission CT, in shock', 'warn'), (370, 52, 'After resuscitation', 'ok')]:
+        b += f'<circle cx="{x}" cy="112" r="{r:.0f}" class="f-{k}"/><circle cx="{x}" cy="112" r="{r - 7:.0f}" class="f-b0"/>' + T(x, 188, h, 'f-h')
+    b += T(130, 117, '87%', 'f-h') + T(370, 117, '100%', 'f-h') + arrow(195, 112, 305, 112) + T(250, 100, 'fluid, blood', 'f-s')
+    b += box(460, 50, 248, 122, ['Too small a graft:', 'leak at the top end,', 'or the graft folds in.', '', 'Re-measure once filled,', 'or use IVUS (ESC 2024).'], 'b1', 'f-s')
+    b += T(12, 214, 'About 13% smaller on the first CT in unstable patients (Jonker 2010, read in a review). Circles drawn to that scale.', 'f-s', 'start')
+    return svg(228, b)
+
+
+def d31_scope_bleed():
+    """Bleeding at mediastinoscopy by vessel."""
+    b = box(12, 8, 696, 46, ['Blood fills the scope: PACK IT, and leave the pack in', 'Tell anaesthesia. Blood and lines. Second surgeon. Perfusion. The neck and chest are already prepped'], 'warn', 'f-s')
+    # schematic: trachea, carina and great vessels from the front (patient's right is on the left)
+    b += '<path d="M28 268 C60 254 100 256 176 270" fill="none" stroke="#3b5b8c" stroke-width="15" stroke-opacity=".7"/>'
+    b += '<path d="M116 66 V204 L82 246 M146 66 V204 L180 246 M131 222 L108 250 M131 222 L154 250" fill="none" stroke="#7a8794" stroke-width="5"/>'
+    b += '<path d="M46 224 C54 198 78 190 108 200" fill="none" stroke="#3b5b8c" stroke-width="10" stroke-opacity=".7"/>'
+    b += '<path d="M92 292 C84 190 112 160 150 158 C196 156 218 184 218 236 V292" fill="none" stroke="#c2413b" stroke-width="20" stroke-opacity=".6"/>'
+    b += '<path d="M118 158 C108 130 86 106 58 82" fill="none" stroke="#c2413b" stroke-width="13" stroke-opacity=".7"/>'
+    for x, y, n in [(80, 102, '1'), (58, 202, '2'), (52, 260, '3'), (184, 166, '4'), (131, 240, '5')]:
+        b += f'<circle cx="{x}" cy="{y}" r="11" class="f-b1"/>' + T(x, y + 5, n, 'f-h')
+    b += T(135, 314, ['from the front: patient\'s right', 'on the left. Schematic'], 'f-s')
+    for i, (n, h, t) in enumerate([('1', 'Innominate artery', 'Sternotomy, heparin, control each side, repair or tube graft'), ('2', 'Azygos vein', 'Often looks like a 4R node. Sternotomy reaches it'), ('3', 'Right pulmonary artery', 'Sternotomy. Cannot control it: full heparin and bypass'), ('4', 'Arch, underside', 'Sternotomy, echo. Stitch, or cool to 20 °C and stop the pump'), ('5', 'Bronchial or nodal vessel at 7', 'Gauze and pressure for 2 to 10 minutes. No diathermy near 4L')]):
+        y = 66 + i * 45
+        b += f'<rect x="270" y="{y}" width="438" height="40" rx="7" class="f-b0"/>' + T(282, y + 25, n, 'f-h', 'start') + T(300, y + 17, h, 'f-h', 'start') + T(300, y + 33, t, 'f-s', 'start')
+    return svg(342, b)
+
+
+def d31_magic():
+    """MAGIC criteria for aortic graft infection."""
+    b = T(12, 22, 'Is the graft infected? MAGIC criteria', 'f-h', 'start')
+    c, y = _d31_cards([('Clinical or surgical', ['Pus or exposed graft', 'at operation', 'A fistula to gut or airway'], 'b1'), ('Imaging', ['Fluid at 3 months or later', 'Gas at 7 weeks or later', 'Gas that is increasing'], 'b1'), ('Laboratory', ['Organism from the explanted', 'graft, or from fluid', 'drawn through the skin'], 'b1')], 34, 96)
+    b += c + T(12, y + 12, 'These are examples of major criteria. Each group also has minor ones.', 'f-s', 'start')
+    b += box(12, y + 24, 342, 48, ['Diagnosed: 1 major + any 1', 'from a different group'], 'warn', 'f-s') + box(366, y + 24, 342, 48, ['Suspected: 1 major alone, or 2 minor', 'from different groups'], 'b0', 'f-s')
+    y += 86
+    x = 12
+    for i, t in enumerate([['Refer to an', 'expert centre'], ['CT angiogram;', 'PET-CT if unclear'], ['Fit: take out', 'the whole graft'], ['Rebuild in place:', 'pericardium or vein'], ['Culture-led', 'antibiotics']]):
+        b += box(12 + i * 142, y, 128, 48, t, 'ok' if i in (2, 3) else 'b0', 'f-s')
+        if i:
+            b += arrow(12 + i * 142 - 13, y + 24, 12 + i * 142 - 1, y + 24)
+    b += T(12, y + 68, ['Bottom row: ESVS 2026 as quoted by the FRCS Atlas, not checked against its text.', 'A bleed from gut or airway with an aortic graft is a fistula until shown otherwise.'], 'f-s', 'start')
+    return svg(y + 100, b)
+
+
+def d31_neonate_heparin():
+    """600 against 400 U/kg heparin in neonates."""
+    b = ''
+    for x, t, u, a, c, mx in [(12, 'Reached ACT target after the first dose', '%', 84.2, 44.7, 100), (372, 'Rise in F1+2, a marker of clotting', ' nmol/L', 0.70, 4.08, 5)]:
+        b += T(x, 22, t, 'f-h', 'start')
+        for i, (n, v, k) in enumerate([('600 U/kg', a, 'ok'), ('400 U/kg', c, 'warn')]):
+            y = 38 + i * 38
+            b += T(x + 66, y + 18, n, 'f-s', 'end') + f'<rect x="{x + 74}" y="{y}" width="{v / mx * 180:.0f}" height="26" rx="4" class="f-{k}"/>' + T(x + 82 + v / mx * 180, y + 18, f'{v:g}{u}' if u == '%' else f'{v:.2f}{u}', 'f-n', 'start')
+    b += box(12, 122, 696, 46, ['One centre, 76 babies. Better numbers in the blood, but too small to show fewer bleeds or deaths.', 'Whatever the dose: no bypass until the ACT is at target.'], 'b0', 'f-s')
+    return svg(180, b)
+
+
+def d31_borderline_lv():
+    """Borderline left heart: four gates and the route that keeps options open."""
+    b = T(12, 22, 'Borderline left heart: look at all four, not one score', 'f-h', 'start')
+    c, y = _d31_cards([('Inflow', ['Mitral to tricuspid', 'ratio over 0.66', 'AV annulus Z', 'above −3'], 'b1'), ('Cavity', ['Volume for size', 'and stiffness:', 'fibroelastosis is', 'a bad sign'], 'b1'), ('Outflow', ['Aortic valve and', 'the tract below it'], 'b1'), ('Arch', ['Narrow or', 'interrupted arch', 'adds to the load'], 'b1')], 34, 110, 4)
+    b += c
+    X = _d31_scale(60, 660, 0, 60)
+    b += T(12, y + 14, 'Later conversion in HLHS variants: indexed LV volume', 'f-h', 'start')
+    y += 26
+    for a, z, k, t in [(0, 20, 'warn', 'under 20, and LVEDP over 13'), (20, 40, 'b0', 'grey zone'), (40, 60, 'ok', 'over 40, and LVEDP under 13')]:
+        b += f'<rect x="{X(a):.0f}" y="{y}" width="{X(z) - X(a):.0f}" height="34" class="f-{k}"/>' + T((X(a) + X(z)) / 2, y + 22, t, 'f-s')
+    for v in (0, 20, 40, 60):
+        b += T(X(v), y + 50, str(v), 'f-s')
+    b += T(X(10), y + 68, 'towards Fontan', 'f-s') + T(X(30), y + 68, 'mL/m²', 'f-s') + T(X(50), y + 68, 'towards two ventricles', 'f-s')
+    b += box(12, y + 80, 696, 44, ['Not sure? Norwood, or PA bands with a duct stent, then decide at about 4 to 8 months.', 'Forcing two ventricles too early is the dangerous mistake.'], 'b1', 'f-s')
+    return svg(y + 136, b)
+
+
+def d31_lungrads():
+    """Lung-RADS 2022 to 2026: what moved."""
+    b = T(12, 22, 'Lung-RADS 2026: which nodules moved', 'f-h', 'start')
+    X = {'1': 330, '2': 415, '3': 500, '4A': 585, '4B': 670}
+    for k, x in X.items():
+        b += f'<rect x="{x - 36}" y="36" width="72" height="196" rx="7" class="f-{"ok" if k in "12" else "b0" if k == "3" else "warn"}"/>' + T(x, 56, k, 'f-h')
+    for i, (n, a, z) in enumerate([(['Ground-glass', 'under 6 mm'], '2', '1'), (['Typical pleural nodule', 'under 10 mm'], '2', '1'), (['Cyst with many chambers,', 'no solid part'], '4A', '3'), (['Growing ground-glass,', '30 mm or more'], None, '4B')]):
+        y = 84 + i * 42
+        b += T(284, y - 4, n, 'f-s', 'end')
+        if a:
+            b += f'<circle cx="{X[a]}" cy="{y}" r="7" class="f-b1"/>' + arrow(X[a] - 9, y, X[z] + 10, y)
+        b += f'<circle cx="{X[z]}" cy="{y}" r="8" fill="#3b5b8c"/>'
+        if not a:
+            b += T(X['4A'], y + 4, 'new rule', 'f-s')
+    b += T(12, 256, 'Open circle: 2022. Filled circle: 2026. Any solid part in a cyst now makes it 4B.', 'f-s', 'start')
+    b += T(12, 274, 'Growth is now 2 mm or more in 12 months (was over 1.5). American system: UK screening uses volume and BTS.', 'f-s', 'start')
+    return svg(288, b)
+
+
+def d31_day_surgery():
+    """Early discharge after lung resection: forest plot."""
+    X = lambda v: 395 + 165 * _d31_ln(v) / _d31_ln(2)
+    b = T(12, 22, 'Home by the next day, against staying longer', 'f-h', 'start')
+    b += line(X(1), 36, X(1), 206)
+    for i, (n, m, lo, hi) in enumerate([('Readmission, registry 1', .94, .76, 1.16), ('Readmission, registry 2', 1.10, .79, 1.49), ('Readmission, crude pool', .84, .47, 1.47), ('Complications, one pathway', 1.02, .57, 1.84)]):
+        y = 58 + i * 38
+        b += T(12, y + 4, n, 'f-s', 'start') + line(X(lo), y, X(hi), y) + f'<rect x="{X(m) - 6:.0f}" y="{y - 6}" width="12" height="12" class="f-b1"/>' + T(708, y + 4, f'{m:.2f} ({lo:.2f} to {hi:.2f})', 'f-s', 'end')
+    b += line(X(.5), 206, X(2), 206)
+    for v in (0.5, 0.7, 1, 1.4, 2):
+        b += T(X(v), 222, f'{v:g}', 'f-s')
+    b += T(X(.7), 240, 'favours early discharge', 'f-s') + T(X(1.4), 240, 'favours staying', 'f-s')
+    b += box(12, 252, 696, 44, ['Every interval crosses 1 and every result is very low certainty. Fitter patients go home first.', 'Send home only with: no air leak, drain out, pain controlled by mouth, help at home, a number to call.'], 'b0', 'f-s')
+    return svg(308, b)
+
+
+def _d31_ln(v):
+    from math import log as _l
+    return _l(v)
+
+
+def d31_hit_drugs():
+    """Non-heparin drugs for HIT: half-life and organ failure."""
+    b = T(12, 22, 'HIT: how long each drug lasts', 'f-h', 'start')
+    X = lambda h: 170 + 330 * (_d31_ln(h * 60) - _d31_ln(20)) / (_d31_ln(30 * 60) - _d31_ln(20))
+    for i, (n, lo, hi, lab, k) in enumerate([('Bivalirudin', 25 / 60, 5, '25 min; up to 3 to 5 h on dialysis', 'ok'), ('Argatroban', 39 / 60, 181 / 60, '39 to 51 min; 181 min in liver failure', 'ok'), ('Fondaparinux', 17, 21, '17 to 21 h', 'b1'), ('Danaparoid', 24, 26, 'about 25 h', 'b1')]):
+        y = 40 + i * 36
+        b += T(160, y + 17, n, '', 'end') + f'<rect x="{X(lo):.0f}" y="{y}" width="{max(8, X(hi) - X(lo)):.0f}" height="24" rx="5" class="f-{k}"/>'
+        b += T(712, y + 17, lab, 'f-s', 'end') if X(hi) < 440 else T(X(lo) - 10, y + 17, lab, 'f-s', 'end')
+    y = 188
+    b += line(X(1 / 3), y, X(30), y)
+    for h, t in [(.5, '30 min'), (1, '1 h'), (3, '3 h'), (10, '10 h'), (24, '24 h')]:
+        b += line(X(h), y, X(h), y + 6) + T(X(h), y + 20, t, 'f-s')
+    c, y = _d31_cards([('Kidneys failing', ['Argatroban (cleared by the', 'liver). Avoid fondaparinux.'], 'b1'), ('Liver failing', ['Bivalirudin (split by enzymes,', '20% by the kidney)'], 'b1'), ('Going back to theatre', ['Choose a short one:', 'bivalirudin or argatroban'], 'ok')], 220, 78)
+    b += c + T(12, y + 12, 'Log time scale. No specific antidote for these four. Argatroban raises the INR by itself.', 'f-s', 'start')
+    return svg(y + 26, b)
+
+
+def d31_hit_theatre():
+    """Past or present HIT and an operation: AATS 2026."""
+    b = box(190, 8, 340, 38, 'HIT now or in the past, and needs bypass', 'b1', 'f-h')
+    b += arrow(360, 46, 360, 62) + box(190, 64, 340, 34, 'Immunoassay; if positive, functional assay', 'b0', 'f-s')
+    b += arrow(290, 98, 140, 122) + arrow(430, 98, 540, 122)
+    b += box(12, 124, 270, 58, ['Functional assay NEGATIVE', '(even if immunoassay positive)'], 'ok', 'f-s') + box(372, 124, 336, 58, ['Functional assay POSITIVE', 'The antibody can still set off platelets'], 'warn', 'f-s')
+    b += arrow(147, 182, 147, 202) + arrow(450, 182, 420, 202) + arrow(630, 182, 640, 202)
+    b += box(12, 204, 270, 74, ['Use heparin for bypass (I)', 'In theatre only: none before or after.', 'Keep counting platelets'], 'ok', 'f-s')
+    b += box(300, 204, 190, 74, ['Can wait: delay (I)', 'Usually 60 to 90 days,', 'then repeat the assay'], 'b1', 'f-s')
+    b += box(502, 204, 206, 74, ['Cannot wait (IIb):', 'bivalirudin, or heparin after', 'IVIg or plasma exchange'], 'warn', 'f-s')
+    b += T(12, 302, 'After Chatterjee 2026 (AATS). "Theatre only" is from ASH 2018.', 'f-s', 'start')
+    return svg(316, b)
+
+
+def d31_lead_reimplant():
+    """After an infected system is out: when to put a new one in."""
+    b = T(12, 22, 'New device after an infected one is removed', 'f-h', 'start')
+    X = _d31_scale(230, 690, 0, 21)
+    for i, (n, a, t, k) in enumerate([('Pocket only, cultures negative', 0, 'at once or later', 'ok'), ('Bloodstream, valves clean', 3, 'after 72 h of negative cultures', 'b1'), ('Valve endocarditis', 14, 'after 14 days', 'warn')]):
+        y = 40 + i * 38
+        b += T(222, y + 18, n, 'f-s', 'end') + f'<rect x="{X(0):.0f}" y="{y}" width="{X(21) - X(0):.0f}" height="26" rx="5" class="f-track"/><rect x="{X(a):.0f}" y="{y}" width="{X(21) - X(a):.0f}" height="26" rx="5" class="f-{k}"/>'
+        b += T((X(a) + X(21)) / 2, y + 18, t, 'f-s')
+    for d in (0, 3, 7, 14, 21):
+        b += T(X(d), 168, str(d), 'f-s')
+    b += T(222, 168, 'days', 'f-s', 'end')
+    b += T(12, 196, 'Does the patient still need one? 300 patients after removal for infection', 'f-h', 'start')
+    x = 12
+    for v, t, k in [(41, 'same device', 'b1'), (23, 'different device', 'b0'), (37, 'no device', 'ok')]:
+        w = 696 * v / 101
+        b += f'<rect x="{x:.0f}" y="206" width="{w:.0f}" height="34" class="f-{k}"/>' + T(x + w / 2, 228, f'{t} {v}%', 'f-s')
+        x += w
+    b += T(12, 262, 'Pacing needed meanwhile: active-fixation lead on an outside generator, or a leadless pacemaker (both class I).', 'f-s', 'start')
+    b += T(12, 280, 'Use the other side, or leadless. Percentages are as printed and add to 101 by rounding. After HRS 2026.', 'f-s', 'start')
+    return svg(294, b)
+
+
+def d31_sab_device():
+    """S. aureus in the blood with a pacemaker or ICD."""
+    b = box(170, 8, 380, 38, 'S. aureus in the blood, and a pacemaker or ICD', 'b1', 'f-h')
+    b += arrow(360, 46, 360, 60) + box(170, 62, 380, 34, 'Pocket check, TTE then TOE, PET-CT if still unclear', 'b0', 'f-s')
+    for x in (122, 360, 598):
+        b += arrow(360, 96, x, 116)
+    c, y = _d31_cards([('Lead or pocket involved', ['Whole system out', 'Class I'], 'warn'), ('Positive over 4 days', ['Whole system out', 'Class I'], 'warn'), ('Not proven', ['Removal reasonable (IIa)', 'PREDICT-SAB can help'], 'b1')], 118, 74)
+    b += c + T(12, y + 14, 'PREDICT-SAB: how likely is the device to be infected?', 'f-h', 'start')
+    y += 26
+    for i, (n, v) in enumerate([('Bacteraemia 4 days or more', 5), ('Pacemaker', 4), ('More than one device procedure', 3.5)]):
+        b += T(232, y + 16 + i * 26, n, 'f-s', 'end') + f'<rect x="240" y="{y + i * 26}" width="{v * 32:.0f}" height="20" rx="4" class="f-b1"/>' + T(248 + v * 32, y + 16 + i * 26, f'{v:g}', 'f-n', 'start')
+    b += box(470, y, 112, 72, ['Score 0', '7% risk'], 'ok', 'f-h') + box(596, y, 112, 72, ['Score 12.5', '84% risk'], 'warn', 'f-h')
+    return svg(y + 86, b)
