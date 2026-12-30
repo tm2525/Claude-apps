@@ -319,11 +319,12 @@ function show(slug,hid){
   var g=hid&&$('.hsec[data-g="'+hid+'"]');if(g){g.scrollIntoView();return}window.scrollTo(0,0);return}
  if(!DERIVED[slug])store('st4-last',slug);
  openg(s.dataset.g);
- var t=hid&&document.getElementById(hid);
+ var full=hid&&(hid.indexOf('--')>0?hid:slug+'--'+hid),t=hid&&(document.getElementById(hid)||document.getElementById(full)||$('[id^="'+full.replace(/["\\]/g,'')+'"]',s));
  if(t){var d=t.closest('details.sec');if(d)d.open=true;(d||t).scrollIntoView()}else window.scrollTo(0,0);
  var on=$('a.nav.on');if(on&&on.scrollIntoView)on.scrollIntoView({block:'nearest'});
 }
 function route(){var h=decodeURIComponent(location.hash.slice(1)),p=h?h.split('/'):['home'];
+ if(!p[1]&&p[0].indexOf('--')>0)p=[p[0].split('--')[0],p[0]];
  B.classList.remove('searching');show(p[0],p[1]);if(narrow())B.classList.add('closed')}
 window.addEventListener('hashchange',route);
 // search
