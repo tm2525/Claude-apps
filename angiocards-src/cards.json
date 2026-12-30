@@ -182,7 +182,7 @@
    "sec": "Axis",
    "q": "Lead I positive, aVF negative. What next?",
    "a": "Check lead II: if positive, axis 0 to −30 (normal); if negative, left axis deviation (−30 to −90).",
-   "src": "AHA/ACCF/HRS ECG standards 2009",
+   "src": "AHA/ACCF/HRS ECG standards 2009, part III",
    "tag": "ECG",
    "anchor": "ecg",
    "fig": [
@@ -195,7 +195,7 @@
      4
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -250,11 +250,11 @@
    "sec": "STEMI",
    "q": "Wellens syndrome: pattern and significance?",
    "a": "Biphasic (A) or deeply inverted (B) T waves V2–V3 in a pain-free patient with preserved R waves and STE <1 mm. Critical proximal LAD stenosis; no exercise testing, urgent angiography.\nIn the 1982 series, 4 of 26 had type A and 22 of 26 had type B.",
-   "src": "Fifth Universal Definition of MI 2026 for the pattern; LITFL ECG Library",
+   "src": "LITFL ECG Library; Fifth Universal Definition of MI 2026 for the pattern",
    "tag": "classification",
    "anchor": "ecg",
    "fig": null,
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "eb6b7f7138",
@@ -262,11 +262,11 @@
    "sec": "STEMI",
    "q": "de Winter T waves?",
    "a": "Upsloping STD >1 mm at J point V1–V6 with tall symmetric T, slight STE aVR, no precordial STE. Proximal LAD occlusion equivalent.\nFound in 30 of 1,532 anterior infarcts (2%) in the first report.",
-   "src": "Fifth Universal Definition of MI 2026 for the pattern; LITFL ECG Library",
+   "src": "LITFL ECG Library; Fifth Universal Definition of MI 2026 for the pattern",
    "tag": "classification",
    "anchor": "ecg",
    "fig": null,
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "6b8f874fe1",
@@ -642,7 +642,7 @@
      3
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -701,7 +701,7 @@
      0
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -709,8 +709,8 @@
    "page": "ecgother",
    "sec": "Metabolic",
    "q": "Hypocalcaemia vs hypercalcaemia on QT?",
-   "a": "Hypocalcaemia lengthens the ST segment (long QT); hypercalcaemia shortens it (short QT), Osborn-like J waves if severe.",
-   "src": "LITFL ECG Library",
+   "a": "Hypocalcaemia lengthens the ST segment (long QT); hypercalcaemia shortens it (short QT). The T wave itself is usually normal in hypocalcaemia.",
+   "src": "ECGpedia, electrolyte disorders",
    "tag": "ECG",
    "anchor": "ecg",
    "fig": [
@@ -720,7 +720,7 @@
      1
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -820,7 +820,7 @@
    "page": "ecgother",
    "sec": "Pericardium",
    "q": "What is the Spodick sign?",
-   "a": "A downsloping TP segment, best seen in lead II (≥1 mm in ≥2 leads), in acute pericarditis. PR elevation in aVR is the reciprocal of PR depression, not the Spodick sign.",
+   "a": "A downsloping TP segment, best seen in lead II and the lateral chest leads (≥1 mm in ≥2 leads). Seen in about 3 in 10 people with pericarditis. PR elevation in aVR is the reciprocal of PR depression, not the Spodick sign.",
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
@@ -830,7 +830,7 @@
      3
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -869,7 +869,7 @@
      3
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -924,7 +924,7 @@
      0
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -943,7 +943,7 @@
      1
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "tr": 1
   },
   {
@@ -1273,14 +1273,14 @@
    "sec": "Grading",
    "q": "What makes a lesion ACC/AHA type C?",
    "a": ">20 mm long, excessive tortuosity, >90° angulation, occlusion >3 months or bridging collaterals, inability to protect a major side branch, degenerated vein graft.",
-   "src": "ACC/AHA lesion classification 1988",
+   "src": "ACC/AHA lesion classification, as set out in published trial protocols",
    "tag": "classification",
    "anchor": "stenosis",
    "fig": [
     "shape",
     null
    ],
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "fb632d924e",
@@ -1403,8 +1403,8 @@
    "page": "pitfalls",
    "sec": "Pitfalls",
    "q": "Mid LAD narrows in systole and is normal in diastole?",
-   "a": "Myocardial bridge. Compare diastolic frames; usually benign, avoid stenting; rarely unroofing or grafting if symptomatic ischaemia.",
-   "src": "Standard teaching",
+   "a": "Myocardial bridge. Compare diastolic frames. Usually benign.\nIf it causes symptoms: beta-blocker first, or a rate-slowing calcium channel blocker. Nitrates can make it worse. Unroofing, grafting or a stent is for symptoms that drugs do not control, and long-term results are uncertain.",
+   "src": "Lee and Chen, Myocardial Bridging: An Up-to-Date Review, 2015",
    "tag": "pitfall",
    "anchor": "pitfalls",
    "fig": [
@@ -1414,7 +1414,7 @@
      5
     ]
    ],
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "bf2b2ffffc",
@@ -2885,7 +2885,7 @@
    "sec": "Culprit signs",
    "q": "Which angiographic type of SCAD is this?",
    "a": "**Type 1**\nDouble lumen or dye left in the wall.",
-   "src": "Yip-Saw classification",
+   "src": "ESC Cardiology Practice, spontaneous coronary dissection",
    "tag": "picture",
    "anchor": "culprit",
    "fig": [
@@ -2894,7 +2894,7 @@
      0
     ]
    ],
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "720f27cc31",
@@ -2902,7 +2902,7 @@
    "sec": "Culprit signs",
    "q": "Which angiographic type of SCAD is this?",
    "a": "**Type 2**\nLong smooth narrowing that starts suddenly. The commonest type.",
-   "src": "Yip-Saw classification",
+   "src": "ESC Cardiology Practice, spontaneous coronary dissection (type 2 in 67%)",
    "tag": "picture",
    "anchor": "culprit",
    "fig": [
@@ -2911,7 +2911,7 @@
      1
     ]
    ],
-   "chk": 0
+   "chk": 1
   },
   {
    "id": "74caba705a",
@@ -3363,7 +3363,7 @@
    "sec": "Coronary dissection",
    "q": "Which NHLBI type of coronary dissection is this?",
    "a": "**Type A**\nA faint haze. No dye left behind.",
-   "src": "NHLBI types. Standard teaching",
+   "src": "NHLBI types, 1989, as set out in published trial protocols",
    "tag": "picture",
    "anchor": "trouble",
    "fig": [
@@ -3372,7 +3372,7 @@
      0
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3381,7 +3381,7 @@
    "sec": "Coronary dissection",
    "q": "Which NHLBI type of coronary dissection is this?",
    "a": "**Type B**\nTwo tracks. No dye left behind.",
-   "src": "NHLBI types. Standard teaching",
+   "src": "NHLBI types, 1989, as set out in published trial protocols",
    "tag": "picture",
    "anchor": "trouble",
    "fig": [
@@ -3390,7 +3390,7 @@
      1
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3399,7 +3399,7 @@
    "sec": "Coronary dissection",
    "q": "Which NHLBI type of coronary dissection is this?",
    "a": "**Type C**\nDye stays outside the lumen as a cap.",
-   "src": "NHLBI types. Standard teaching",
+   "src": "NHLBI types, 1989, as set out in published trial protocols",
    "tag": "picture",
    "anchor": "trouble",
    "fig": [
@@ -3408,7 +3408,7 @@
      2
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3417,7 +3417,7 @@
    "sec": "Coronary dissection",
    "q": "Which NHLBI type of coronary dissection is this?",
    "a": "**Type D**\nA spiral line of dye.",
-   "src": "NHLBI types. Standard teaching",
+   "src": "NHLBI types, 1989, as set out in published trial protocols",
    "tag": "picture",
    "anchor": "trouble",
    "fig": [
@@ -3426,7 +3426,7 @@
      3
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3435,7 +3435,7 @@
    "sec": "Coronary dissection",
    "q": "Which NHLBI type of coronary dissection is this?",
    "a": "**Type E**\nA filling defect that persists.",
-   "src": "NHLBI types. Standard teaching",
+   "src": "NHLBI types, 1989, as set out in published trial protocols",
    "tag": "picture",
    "anchor": "trouble",
    "fig": [
@@ -3444,7 +3444,7 @@
      4
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3453,7 +3453,7 @@
    "sec": "Coronary dissection",
    "q": "Which NHLBI type of coronary dissection is this?",
    "a": "**Type F**\nEnds in an occlusion.",
-   "src": "NHLBI types. Standard teaching",
+   "src": "NHLBI types, 1989, as set out in published trial protocols",
    "tag": "picture",
    "anchor": "trouble",
    "fig": [
@@ -3462,7 +3462,7 @@
      5
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3740,7 +3740,7 @@
    "sec": "CT",
    "q": "CT before a redo sternotomy. What does it show, and what does it change?",
    "a": "**Stuck to the bone**\nPlan peripheral cannulation, and bypass before the saw if needed.",
-   "src": "Standard teaching",
+   "src": "Reviews of CT before redo sternotomy (PMC8980975, PMC6732917)",
    "tag": "picture",
    "anchor": "ct",
    "fig": [
@@ -3749,7 +3749,7 @@
      1
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3757,8 +3757,8 @@
    "page": "modern",
    "sec": "CT",
    "q": "CT before a redo sternotomy. What does it show, and what does it change?",
-   "a": "**Graft at the midline**\nA patent graft crossing behind the saw line. The most feared injury.",
-   "src": "Standard teaching",
+   "a": "**Graft at the midline**\nA patent graft crossing behind the saw line. Cutting it can be fatal.",
+   "src": "Reviews of CT before redo sternotomy (PMC8980975, PMC6732917)",
    "tag": "picture",
    "anchor": "ct",
    "fig": [
@@ -3767,7 +3767,7 @@
      2
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -3776,11 +3776,11 @@
    "sec": "CT",
    "q": "CT before redo sternotomy: what do you check?",
    "a": "Right ventricle, aorta, innominate vein and every graft against the bone. Aortic calcium. Femoral and axillary arteries.",
-   "src": "Standard teaching",
+   "src": "Reviews of CT before redo sternotomy (PMC8980975, PMC6732917)",
    "tag": "technique",
    "anchor": "ct",
    "fig": null,
-   "chk": 0,
+   "chk": 1,
    "n": 1
   },
   {
@@ -4617,12 +4617,12 @@
    "page": "territory",
    "sec": "Conduction and muscles",
    "q": "New right bundle branch block in an anterior infarct. What does it mean?",
-   "a": "The septal branches are lost, so the block in the LAD is high. A large infarct with a poor outlook.",
-   "src": "Standard teaching",
+   "a": "The septal branches are lost, so the block in the LAD is high. A large infarct with a poor outlook.\nIn one series, new RBBB had the highest hospital mortality of any bundle branch block: 18.8%.",
+   "src": "Strauss and colleagues, JACC 2013; Widimsky and colleagues, Eur Heart J 2012",
    "tag": "ECG",
    "anchor": "territory",
    "fig": null,
-   "chk": 0,
+   "chk": 1,
    "n": 2
   },
   {
@@ -4631,11 +4631,11 @@
    "sec": "Conduction and muscles",
    "q": "Septal rupture: where is the hole after an anterior infarct, and after an inferior one?",
    "a": "Anterior: near the apex. Inferior: near the base, at the back, and often complex.",
-   "src": "Standard teaching",
+   "src": "Septal rupture: Cleveland Clinic J Med 2006; Heart 2003 (PMC1767981)",
    "tag": "anatomy",
    "anchor": "territory",
    "fig": null,
-   "chk": 0,
+   "chk": 1,
    "n": 2
   },
   {
@@ -4644,7 +4644,7 @@
    "sec": "Artery, wall and leads",
    "q": "Where does each lead look from?",
    "a": "Leads side by side see the same wall. Leads opposite each other show mirror changes, such as aVL and III.",
-   "src": "Standard teaching",
+   "src": "Meek and Morris, BMJ 2002",
    "tag": "anatomy",
    "anchor": "territory",
    "fig": [
@@ -4653,7 +4653,7 @@
      0
     ]
    ],
-   "chk": 0,
+   "chk": 1,
    "n": 2
   },
   {

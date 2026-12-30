@@ -216,8 +216,11 @@ var $=function(s){return document.querySelector(s)},$$=function(s){return [].sli
 var KEY='angiocards-v1',S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
  if(!S||typeof S!=='object')S={};S.c=S.c||{};S.star=S.star||{};S.days=S.days||{};S.newper=S.newper==null?20:S.newper;S.shuf=S.shuf==null?true:!!S.shuf;S.tags=S.tags||[];S.v=S.v||{}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save progress on this device')}}
-load();
+// topic totals for the progress page in ../angio: [cards seen, cards known (gap of 7 days or more)]
+var TOPIC={views:'view',anatomy:'anat',grading:'les',decision:'graft',pitfalls:'les',territory:'ecg',trouble:'les',modern:'phys',rare:'graft',ecgbasic:'ecg',rhythm:'ecg',mi:'ecg',ecgother:'ecg',postop:'ecg',guide:'next'};
+function sum(){var o={};C.forEach(function(c){var s=S.c[c[0]];if(!s)return;var t=TOPIC[P[c[1]].s];if(!t)return;o[t]=o[t]||[0,0];o[t][0]++;if(s.i>=7)o[t][1]++});try{localStorage.setItem('angiocards-sum',JSON.stringify(o))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save progress on this device')}sum()}
+load();sum();
 // carry over the boxes from the old Flashcards tab: same site storage, or #p=... from the copy inside Claude
 (function(){var h=(location.hash.match(/^#p=([123]{1,200})$/)||[])[1],b=null,n=0;if(h){b=h.split('').map(Number);try{history.replaceState(null,'',location.pathname)}catch(e){}}
  else if(!S.moved){try{b=JSON.parse(localStorage.getItem('lead2.boxes')||'null')}catch(e){}}
@@ -239,7 +242,7 @@ function md(t){var lines=esc(t).split('\n'),out='',inl=false;
  if(inl)out+='</ul>';return out}
 var SL={};P.forEach(function(p){p.n=''});function xl(h){return h}
 var FG=null,fgErr=false;
-function loadFigs(){fgErr=false;fetch('figs.json?v=02a74f8c19').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs();if(VC)renderCase(true)}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
+function loadFigs(){fgErr=false;fetch('figs.json?v=2a2a836660').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs();if(VC)renderCase(true)}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
 function fig(x,cap){var a=FG[x[0]],ix=x[1]||a.map(function(_,i){return i}),d=document.createElement('figure');d.className='fg';
  d.innerHTML='<div class="fs'+(ix.length===1?' one':'')+'">'+ix.map(function(i){var f=a[i];return '<div>'+f[0]+(cap&&f[1]?'<small><b>'+esc(f[1])+'</b>'+(cap==='t'?'':esc(f[2].slice(f[1].length).trim()))+'</small>':'')+'</div>'}).join('')+'</div>';
  if(!cap)d.querySelectorAll('svg').forEach(function(v){v.setAttribute('aria-label','Drawing for this question')});
@@ -406,13 +409,13 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(
 else off.textContent='This browser cannot save the app for offline use. Open it in Safari.';
 }
 (function(){
-var SIZE=128329,id=function(x){return document.getElementById(x)};
+var SIZE=129262,id=function(x){return document.getElementById(x)};
 function fail(e){id('bt').textContent='The cards did not load';id('bm').textContent='Check your signal and try again. ('+(e&&e.message||e)+')';id('br').hidden=false}
 function boot(){id('br').hidden=true;id('bt').textContent='Loading the cards…';id('bb').style.width='2%';
  var stall,ctl=window.AbortController?new AbortController():null;
  function tick(){clearTimeout(stall);stall=setTimeout(function(){if(ctl)ctl.abort();fail('the download stalled')},30000)}
  tick();
- fetch('cards.json?v=02a74f8c19',ctl?{signal:ctl.signal}:{}).then(function(res){if(!res.ok)throw new Error('server said '+res.status);
+ fetch('cards.json?v=2a2a836660',ctl?{signal:ctl.signal}:{}).then(function(res){if(!res.ok)throw new Error('server said '+res.status);
   if(!res.body||!res.body.getReader)return res.text();
   var rd=res.body.getReader(),parts=[],n=0,dec=new TextDecoder();
   return (function step(){return rd.read().then(function(x){if(x.done)return parts.join('')+dec.decode();tick();n+=x.value.length;parts.push(dec.decode(x.value,{stream:true}));

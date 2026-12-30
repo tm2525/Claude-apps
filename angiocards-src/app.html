@@ -216,8 +216,11 @@ var $=function(s){return document.querySelector(s)},$$=function(s){return [].sli
 var KEY='angiocards-v1',S;
 function load(){try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
  if(!S||typeof S!=='object')S={};S.c=S.c||{};S.star=S.star||{};S.days=S.days||{};S.newper=S.newper==null?20:S.newper;S.shuf=S.shuf==null?true:!!S.shuf;S.tags=S.tags||[];S.v=S.v||{}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save progress on this device')}}
-load();
+// topic totals for the progress page in ../angio: [cards seen, cards known (gap of 7 days or more)]
+var TOPIC={views:'view',anatomy:'anat',grading:'les',decision:'graft',pitfalls:'les',territory:'ecg',trouble:'les',modern:'phys',rare:'graft',ecgbasic:'ecg',rhythm:'ecg',mi:'ecg',ecgother:'ecg',postop:'ecg',guide:'next'};
+function sum(){var o={};C.forEach(function(c){var s=S.c[c[0]];if(!s)return;var t=TOPIC[P[c[1]].s];if(!t)return;o[t]=o[t]||[0,0];o[t][0]++;if(s.i>=7)o[t][1]++});try{localStorage.setItem('angiocards-sum',JSON.stringify(o))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Could not save progress on this device')}sum()}
+load();sum();
 // carry over the boxes from the old Flashcards tab: same site storage, or #p=... from the copy inside Claude
 (function(){var h=(location.hash.match(/^#p=([123]{1,200})$/)||[])[1],b=null,n=0;if(h){b=h.split('').map(Number);try{history.replaceState(null,'',location.pathname)}catch(e){}}
  else if(!S.moved){try{b=JSON.parse(localStorage.getItem('lead2.boxes')||'null')}catch(e){}}
