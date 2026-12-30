@@ -959,3 +959,110 @@ Added 23 December 2026. (1) Lau C, Desai ND, Romano MA, et al. The 2026 AATS/STS
 **Viva line.** "The Y-incision enlarges the surgical annulus, where the valve is sewn, and the root. It does not enlarge the virtual basal ring, which is what CT and echo measure. It buys room for the next valve." (Critics say this means it is not a true annular enlargement; Yang replies that surgeons do not sew at the basal ring: Said and Jahanyar, JTCVS Tech 2022;16:21; Yang, reply, PMC10859663; search extracts read.)
 
 Source: Lau C, Desai ND, Romano MA, et al. The 2026 AATS/STS expert consensus document: surgical management of the small aortic root and annulus. Ann Thorac Surg 2026. doi:10.1016/j.athoracsur.2026.11.001 (abstract). Aortic root enlargement in the era of lifetime management: a narrative review of techniques and outcomes. J Clin Med 2026;15(24):9850
+
+## Left ventricular size in valve disease: LVIDd, LVIDs, LVEDV and LVESV (added 30 December 2026)
+
+**The one-minute version**
+
+- **AR:** the ventricle dilates. Operate at LVESD **over 50 mm**, LVESDi **over 25 mm/m²** or LVEF **50% or less**. Low risk: consider at LVESDi over 22 mm/m², LVESVi over 45 mL/m² or LVEF 55% or less.
+- **Primary MR:** the ventricle dilates, but the ejection fraction flatters. Operate at LVESD **40 mm or more**, LVESDi **20 mm/m² or more** or LVEF **60% or less**.
+- **AS:** the ventricle thickens. There is **no size trigger**. Use LVEF: under 50% (Class I), under 55% (IIa).
+- **MS:** the ventricle is small or normal. There is no size trigger.
+
+### What the letters mean
+
+| Name | Also called | What it is | How it is measured |
+|---|---|---|---|
+| LVIDd | LVEDD | Diameter when full | Parasternal long axis, at or just below the mitral leaflet tips, at right angles to the long axis, inner edge to inner edge. Frame before the mitral valve closes |
+| LVIDs | LVESD | Diameter when empty | Same place. Frame where the aortic valve closes |
+| LVEDV | EDV | Volume when full | Biplane Simpson's, apical four- and two-chamber views, or CMR |
+| LVESV | ESV | Volume when empty | Same |
+| "i" at the end | LVESDi, LVESVi | Divided by body surface area | Matters most in small patients |
+
+- **LVEF** = (LVEDV − LVESV) ÷ LVEDV.
+- **Relative wall thickness** = (septum + posterior wall) ÷ LVIDd. Over 0.42 is concentric; 0.42 or less is eccentric.
+- **Why surgeons care about end-systole:** LVESD and LVESV depend less on filling, so they show the muscle failing earlier.
+- CMR volumes read larger than echo. In one series of primary MR the median LVEDVi was 116 mL/m² on CMR and 103 on echo in the same patients (124 and 106 in those who did badly later). Do not mix the two when following a patient.
+
+### Normal and dilated: British values (BSE 2020)
+
+| Men | Normal | Mild | Moderate | Severe |
+|---|---|---|---|---|
+| LVIDd, mm | 37 to 56 | 57 to 61 | 62 to 65 | over 65 |
+| LVIDs, mm | 22 to 41 | 42 to 45 | 46 to 50 | over 50 |
+| LVEDVi, mL/m² | 30 to 79 | 80 to 91 | 92 to 103 | over 103 |
+| LVESVi, mL/m² | 9 to 31 | 32 to 36 | 37 to 42 | over 42 |
+| LV mass index, g/m² | 40 to 110 | 111 to 127 | 128 to 145 | over 145 |
+
+| Women | Normal | Mild | Moderate | Severe |
+|---|---|---|---|---|
+| LVIDd, mm | 35 to 51 | 52 to 55 | 56 to 59 | over 59 |
+| LVIDs, mm | 20 to 37 | 38 to 42 | 43 to 46 | over 46 |
+| LVEDVi, mL/m² | 29 to 70 | 71 to 81 | 82 to 91 | over 91 |
+| LVESVi, mL/m² | 8 to 27 | 28 to 32 | 33 to 37 | over 37 |
+| LV mass index, g/m² | 33 to 99 | 100 to 115 | 116 to 131 | over 131 |
+
+- Unindexed volumes: LVEDV 53 to 156 mL in men and 46 to 121 mL in women; LVESV 15 to 62 mL and 13 to 47 mL.
+- Walls: septum 6 to 12 mm in men, 5 to 11 mm in women; posterior wall 6 to 12 mm in both.
+- LVEF: normal 55% or more, borderline 50 to 54%, impaired 36 to 49%, severely impaired 35% or less.
+- **Trap:** a woman with LVIDs of 47 mm already has severe dilatation, yet is under the 50 mm trigger for AR. Use the index.
+- **Trap:** a man with LVIDs of 40 mm is inside the normal range, yet has reached the trigger for primary MR.
+
+### What each lesion does to the ventricle
+
+| Lesion | Load | Cavity | Wall | What misleads you |
+|---|---|---|---|---|
+| AS | Pressure | Normal or small; dilates late | Thick: concentric | A small stiff cavity gives a normal LVEF with a low stroke volume |
+| Chronic AR | Volume and pressure | Large, LVIDd and LVEDV first, then LVIDs | Eccentric hypertrophy | Patients feel well until late |
+| Acute AR | Sudden volume | **Normal size**, very high pressure | Normal | Small heart does not mean mild AR |
+| Chronic primary MR | Volume | Large | Eccentric | LVEF overestimates the muscle, because blood escapes into the atrium |
+| Secondary MR | The muscle is the disease | Large and round | Thin or scarred | The valve is the victim |
+| MS | Underfilled | Small or normal | Normal | Low output with a normal LV |
+
+### Triggers side by side
+
+| Lesion | Class I | Earlier or optional | ACC/AHA 2020 |
+|---|---|---|---|
+| Severe AR, no symptoms | LVESD over 50 mm, LVESDi over 25 mm/m² or LVEF 50% or less (I B) | Low risk: LVESDi over 22 mm/m², LVESVi over 45 mL/m² or LVEF 55% or less (IIb B). Text only: LVEDD over 65 mm and growing | LVEF 55% or less (1); LVESD over 50 mm or over 25 mm/m² (2a); LVEDD over 65 mm, low risk (2b) |
+| Severe primary MR, no symptoms | LVESD 40 mm or more, LVESDi 20 mm/m² or more, or LVEF 60% or less (I B) | Normal LV: 3 of AF, SPAP over 50, large LA, secondary TR (I B) | LVEF 60% or less or LVESD 40 mm or more (1) |
+| Severe AS, no symptoms | LVEF under 50% (I) | LVEF under 55% (IIa) | No LV size trigger |
+| Ventricular secondary MR, for TEER | LVEF 20 to 50% and LVESD 70 mm or less | | Same limits |
+| MS | None | | None |
+
+ESC/EACTS 2025 unless stated. Symptoms are a reason to operate in severe disease whatever the numbers.
+
+### Body size changes the answer
+
+- LVESDi of 25 mm/m² equals an LVESD of **42 mm** at a BSA of 1.68 m², 45 mm at 1.8 m² and 50 mm at 2.0 m².
+- So below a BSA of 2.0 m² the index is reached before 50 mm. The guideline stresses it under 1.68 m².
+- In primary MR, 20 mm/m² equals 34 mm at 1.68 m² and 40 mm at 2.0 m².
+- **Worked example.** Woman, BSA 1.6 m², severe AR, no symptoms, LVEF 58%, LVESD 42 mm. LVESDi = 42 ÷ 1.6 = **26 mm/m²**. That is a Class I indication, although 42 mm looks safe.
+
+### Aortic stenosis: what LV size does tell you
+
+- 747 patients with AS and preserved LVEF: 53% had concentric hypertrophy, 23% concentric remodelling, 9% eccentric hypertrophy, 15% normal geometry. Mean LVIDd was 47 mm, so a clearly dilated LV in "pure" AS should make you look for AR, MR, ischaemia or cardiomyopathy.
+- Six-year survival was 61% with concentric hypertrophy and 70 to 71% with the other patterns. The link held in women, not in men.
+- Cardiac damage stage 1 in AS: LV mass index over 115 g/m² in men or 95 in women, E/e' over 14, or LVEF under 50%. One-year death after valve replacement was 4.4% at stage 0 and 9.2% at stage 1.
+- AS with LVEF 35% or less: in one small series (52 replacements) LVESVi was the only predictor of cardiac death, with 90 mL/m² the best cut-off.
+- In theatre, a small thick ventricle needs volume and sinus rhythm, not inotropes, and can obstruct its outflow once the valve is replaced.
+
+### Newer evidence: volumes may beat diameters
+
+| Study | Patients | Finding |
+|---|---|---|
+| Yang, JAMA Cardiol 2021 | 492, moderate-severe or severe AR, no symptoms | Risk rose from LVESDi 21 to 22 mm/m², LVESVi 40 to 45 mL/m² and LVEF under 60%. LVESVi over 45: HR 1.93 for death |
+| Malahfji, JACC 2023 (CMR) | Moderate or severe AR, no symptoms, preserved LVEF | LVESVi 43 mL/m² or more (HR 2.53) and LVEDVi 109 mL/m² or more marked worse outcome |
+| Lopez Santi, JAMA Cardiol 2026 | 808, 40% women | Risk rose at LVESDi 20 mm/m² in both sexes, LVESVi **40 mL/m² in women and 45 in men**. Before surgery, LVESVi predicted later death; LVESDi did not |
+| Altes, JASE 2026 | 223 repairs for primary MR | LVEF fell below 50% in 18%. An LVESDi of 18 mm/m² or more was the best single warning, but only moderate (AUC 0.70) |
+
+These are observational. They explain the 2025 optional triggers; they do not replace the Class I numbers.
+
+### Secondary MR: is the leak in proportion to the ventricle?
+
+- LVEDVi averaged **101 mL/m² in COAPT** (clip helped) and **135 mL/m² in MITRA-FR** (clip did not).
+- The idea: a big leak in a modest ventricle (disproportionate) gains from the valve; a big ventricle with a leak to match (proportionate) does not.
+- A later analysis of MITRA-FR did not strongly support it. Quote it as a hypothesis, not a rule.
+
+**Say in a viva:** "I want the end-systolic diameter and volume, both indexed, and the trend over time. In AR I act at 50 mm, 25 mm/m² or an ejection fraction of 50%. In primary MR I act earlier, at 40 mm or 60%, because the ejection fraction is flattered. In AS the ventricle is thick and small, so I look at ejection fraction and stroke volume, not diameter."
+
+Sources: Harkness A, Ring L, Augustine DX, et al. Normal reference intervals for cardiac dimensions and function: a guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G1-G18, doi:10.1530/ERP-19-0050, with its erratum (doi:10.1530/ERP-19-0050e) and poster (web extracts; the three agree). ASE chamber quantification quick guide 2018 (web extract; measuring position). ESC/EACTS 2025 and ACC/AHA 2020 thresholds from this tab and Cardiac 1. Yang LT, et al. JAMA Cardiol 2021 (PMC7643045, search extract). Malahfji M, et al. J Am Coll Cardiol 2023;81:1885-98 (search extract). Lopez Santi P, et al. JAMA Cardiol 2026, doi:10.1001/jamacardio.2025.5249 (ACC journal summary). Altes A, et al. J Am Soc Echocardiogr 2026;39:28-40, doi:10.1016/j.echo.2025.09.015 (web extract). Capoulade R, et al. Eur Heart J Cardiovasc Imaging 2017;18:1378-87, doi:10.1093/ehjci/jew288 (web extract). Généreux P, et al. Eur Heart J 2017;38:3351-8, doi:10.1093/eurheartj/ehx381 (search extract). Tarantini G, et al. Eur J Cardiothorac Surg 2003;24:879-85 (abstract). COAPT and MITRA-FR volumes from PMC11520926 and PMC7859876 (search extracts). The physiology column and the theatre line are teaching points.

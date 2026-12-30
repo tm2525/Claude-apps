@@ -1,0 +1,167 @@
+{
+ "id": "lv_size",
+ "title": "Left ventricular size: indexed diameters, volumes and mass",
+ "group": "cardiac",
+ "what": "LVESDi, LVEDDi, LVEDVi, LVESVi, LVEF, relative wall thickness and LV mass index from the echo or CMR report",
+ "model": "formula",
+ "inputs": [
+  {
+   "id": "ht",
+   "label": "Height",
+   "type": "number",
+   "unit": "cm",
+   "min": 120,
+   "max": 220,
+   "default": 170
+  },
+  {
+   "id": "wt",
+   "label": "Weight",
+   "type": "number",
+   "unit": "kg",
+   "min": 30,
+   "max": 220,
+   "default": 70
+  },
+  {
+   "id": "lvd",
+   "label": "LVIDd (LVEDD)",
+   "type": "number",
+   "unit": "mm",
+   "min": 20,
+   "max": 110,
+   "default": 50
+  },
+  {
+   "id": "lvs",
+   "label": "LVIDs (LVESD)",
+   "type": "number",
+   "unit": "mm",
+   "min": 10,
+   "max": 100,
+   "default": 33
+  },
+  {
+   "id": "ivs",
+   "label": "Septum in diastole",
+   "type": "number",
+   "unit": "mm",
+   "min": 4,
+   "max": 35,
+   "default": 10
+  },
+  {
+   "id": "pw",
+   "label": "Posterior wall in diastole",
+   "type": "number",
+   "unit": "mm",
+   "min": 4,
+   "max": 35,
+   "default": 10
+  },
+  {
+   "id": "edv",
+   "label": "LVEDV",
+   "type": "number",
+   "unit": "mL",
+   "min": 20,
+   "max": 700,
+   "default": 120
+  },
+  {
+   "id": "esv",
+   "label": "LVESV",
+   "type": "number",
+   "unit": "mL",
+   "min": 5,
+   "max": 600,
+   "default": 45
+  }
+ ],
+ "formula": "lvs/Math.sqrt(ht*wt/3600)",
+ "result": {
+  "label": "LVESDi",
+  "unit": "mm/m²",
+  "decimals": 1
+ },
+ "band_on": "result",
+ "bands": [
+  {
+   "max": 19.99,
+   "label": "Under 20: below the indexed triggers for MR and AR"
+  },
+  {
+   "max": 22,
+   "label": "20 to 22: primary MR trigger reached (I); AR not"
+  },
+  {
+   "max": 25,
+   "label": "Over 22: AR, optional if low risk (IIb)"
+  },
+  {
+   "label": "Over 25: AR trigger reached (I)"
+  }
+ ],
+ "outputs": [
+  {
+   "label": "BSA",
+   "unit": "m²",
+   "decimals": 2,
+   "formula": "Math.sqrt(ht*wt/3600)"
+  },
+  {
+   "label": "LVEDDi",
+   "unit": "mm/m²",
+   "decimals": 1,
+   "formula": "lvd/Math.sqrt(ht*wt/3600)"
+  },
+  {
+   "label": "LVEDVi",
+   "unit": "mL/m²",
+   "decimals": 0,
+   "formula": "edv/Math.sqrt(ht*wt/3600)"
+  },
+  {
+   "label": "LVESVi",
+   "unit": "mL/m²",
+   "decimals": 0,
+   "formula": "esv/Math.sqrt(ht*wt/3600)"
+  },
+  {
+   "label": "LVEF",
+   "unit": "%",
+   "decimals": 0,
+   "formula": "100*(edv-esv)/edv"
+  },
+  {
+   "label": "Relative wall thickness",
+   "unit": "",
+   "decimals": 2,
+   "formula": "(ivs+pw)/lvd"
+  },
+  {
+   "label": "LV mass index",
+   "unit": "g/m²",
+   "decimals": 0,
+   "formula": "(0.8*1.04*(Math.pow((lvd+ivs+pw)/10,3)-Math.pow(lvd/10,3))+0.6)/Math.sqrt(ht*wt/3600)"
+  }
+ ],
+ "notes": "Bands apply to severe primary MR or severe AR without symptoms (ESC/EACTS 2025). Also act on the plain numbers: LVESD 40 mm or more or LVEF 60% or less in MR; LVESD over 50 mm or LVEF 50% or less in AR; LVESVi over 45 mL/m² is an optional AR trigger. AS has no size trigger. Relative wall thickness over 0.42 is concentric. Normal LV mass index: up to 110 g/m² in men, 99 in women (BSE 2020). BSA by Mosteller.",
+ "source": "Thresholds: ESC/EACTS 2025 valve guideline (notes, Cardiac 4 and Cardiac 1). Ranges and relative wall thickness: BSE 2020, Echo Res Pract 2020;7:G1. LV mass: ASE linear (cube) formula, 0.8 x 1.04 x [(LVIDd + septum + posterior wall)³ - LVIDd³] + 0.6 g, in cm; standard formula, not re-read from the paper for this page.",
+ "verified": "secondary: the notes and web extracts",
+ "example": {
+  "inputs": {
+   "ht": 160,
+   "wt": 57.6,
+   "lvd": 60,
+   "lvs": 42,
+   "ivs": 10,
+   "pw": 10,
+   "edv": 190,
+   "esv": 80
+  },
+  "expect": 26.3,
+  "from": "Worked case in Cardiac 4: BSA 1.60 m2, LVESD 42 mm -> LVESDi 26.3 mm/m2, over 25 (hand-computed)"
+ },
+ "order": 5
+}

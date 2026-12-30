@@ -57305,3 +57305,67 @@ def d31_sab_device():
         b += T(232, y + 16 + i * 26, n, 'f-s', 'end') + f'<rect x="240" y="{y + i * 26}" width="{v * 32:.0f}" height="20" rx="4" class="f-b1"/>' + T(248 + v * 32, y + 16 + i * 26, f'{v:g}', 'f-n', 'start')
     b += box(470, y, 112, 72, ['Score 0', '7% risk'], 'ok', 'f-h') + box(596, y, 112, 72, ['Score 12.5', '84% risk'], 'warn', 'f-h')
     return svg(y + 86, b)
+
+
+# ---- d32: LV size in valve disease ----
+def d32_lv_shapes():
+    """Short-axis LV by lesion: cavity and wall, schematic."""
+    b = T(12, 22, 'The same ventricle, five different loads', 'f-h', 'start')
+    cx = [82, 221, 360, 499, 638]
+    for x, (h, r, w, k, t) in zip(cx, [('Normal', 27, 9, 'ok', ['LVIDd up to 56 mm men,', '51 mm women']), ('AS', 22, 20, 'warn', ['Thick, small cavity', 'No size trigger:', 'use LVEF']), ('Chronic AR', 45, 13, 'b1', ['Big cavity', 'LVESD over 50 mm', 'LVESDi over 25']), ('Primary MR', 42, 9, 'b1', ['Big, LVEF flattered', 'LVESD 40 mm or more', 'LVESDi 20 or more']), ('MS', 22, 9, 'ok', ['Underfilled', 'No size trigger'])]):
+        b += T(x, 46, h, 'f-h') + f'<circle cx="{x}" cy="118" r="{r + w}" fill="#c98b83" stroke="#8c3b33" stroke-width="1.5"/><circle cx="{x}" cy="118" r="{r}" class="f-{k}"/>'
+        b += T(x, 200, t, 'f-s')
+    b += T(12, 262, 'Short axis when full. Schematic, not to scale. Numbers: ESC/EACTS 2025 Class I triggers, no symptoms.', 'f-s', 'start')
+    return svg(276, b)
+
+
+def d32_lv_scale():
+    """BSE 2020 grades for LV size with the surgical triggers marked."""
+    b = T(12, 22, 'Normal to severely dilated (BSE 2020), and where surgery comes in', 'f-h', 'start')
+    y = 40
+    rows = [('LVIDd, mm', 35, 75, [('Men', 56, 61, 65), ('Women', 51, 55, 59)], [(65, 'AR: over 65 (optional)')]),
+            ('LVIDs, mm', 20, 60, [('Men', 41, 45, 50), ('Women', 37, 42, 46)], [(40, 'MR: 40'), (50, 'AR: over 50')]),
+            ('LVESVi, mL/m²', 10, 60, [('Men', 31, 36, 42), ('Women', 27, 32, 37)], [(45, 'AR: over 45 (low risk)')])]
+    for n, lo, hi, G, tr in rows:
+        X = _d31_scale(150, 700, lo, hi)
+        b += T(12, y + 40, n, 'f-h', 'start')
+        for v, t in tr:
+            b += T(X(v), y + 10, t, 'f-s')
+        for j, (s, a, m, sv) in enumerate(G):
+            yy = y + 18 + j * 24
+            b += T(144, yy + 15, s, 'f-s', 'end')
+            for p, q, f in [(lo, a, '#bfe3cb'), (a, m, '#f6e3a6'), (m, sv, '#f0bd8a'), (sv, hi, '#e79a90')]:
+                b += f'<rect x="{X(p):.0f}" y="{yy}" width="{X(q) - X(p):.0f}" height="20" fill="{f}"/>'
+            for v in (a, m, sv):
+                b += f'<text x="{X(v) + (15 if v == 41 else -4):.0f}" y="{yy + 14}" text-anchor="end" font-size="11" fill="#1b2a33">{v}</text>'
+        for v, t in tr:
+            b += line(X(v), y + 14, X(v), y + 66)
+        y += 84
+    x = 150
+    for f, t in [('#bfe3cb', 'normal'), ('#f6e3a6', 'mild'), ('#f0bd8a', 'moderate'), ('#e79a90', 'severe')]:
+        b += f'<rect x="{x}" y="{y}" width="14" height="14" fill="{f}"/>' + T(x + 20, y + 12, t, 'f-s', 'start')
+        x += 100
+    b += T(12, y + 38, ['The number at each edge is the top of that grade. A woman is "severe" at LVIDs 47 mm, before the 50 mm trigger.', 'A man at the MR trigger of 40 mm is still inside the normal range.'], 'f-s', 'start')
+    return svg(y + 70, b)
+
+
+def d32_bsa_trigger():
+    """LVESD at which each indexed trigger is reached, by BSA."""
+    X = _d31_scale(70, 500, 1.4, 2.3)
+    Y = lambda v: 280 - (v - 25) * 7.4
+    b = T(12, 22, 'At what LVESD does your patient reach the trigger?', 'f-h', 'start')
+    b += line(70, Y(25), 500, Y(25)) + line(70, Y(55), 70, Y(25))
+    for v in range(25, 56, 5):
+        b += T(62, Y(v) + 4, str(v), 'f-s', 'end')
+    for s in (1.4, 1.6, 1.8, 2.0, 2.2):
+        b += T(X(s), Y(25) + 18, f'{s:.1f}', 'f-s')
+    b += T(285, Y(25) + 36, 'body surface area, m²', 'f-s') + T(70, Y(55) - 6, 'LVESD, mm', 'f-s', 'start')
+    for k, cap, col, dash in [(25, 50, '#c2413b', ''), (22, None, '#b7791f', ' stroke-dasharray="7 4"'), (20, 40, '#3b5b8c', '')]:
+        P = [(1.4, 1.4 * k)] + ([(cap / k, cap), (2.3, cap)] if cap else [(50 / k, 50)])
+        b += '<polyline points="' + ' '.join(f'{X(s):.0f},{Y(v):.0f}' for s, v in P) + f'" fill="none" stroke="{col}" stroke-width="3"{dash}/>'
+    b += f'<line x1="{X(1.68):.0f}" y1="{Y(54)}" x2="{X(1.68):.0f}" y2="{Y(25)}" stroke="#7a8794" stroke-dasharray="3 3"/>' + T(X(1.68), Y(54) - 4, 'BSA 1.68', 'f-s')
+    for i, (col, h, t) in enumerate([('#c2413b', 'AR, Class I', ['over 25 mm/m² or 50 mm']), ('#b7791f', 'AR, low risk (IIb)', ['over 22 mm/m²']), ('#3b5b8c', 'Primary MR, Class I', ['20 mm/m² or 40 mm'])]):
+        yy = 76 + i * 56
+        b += f'<rect x="520" y="{yy}" width="14" height="14" fill="{col}"/>' + T(540, yy + 12, h, 'f-h', 'start') + T(540, yy + 30, t, 'f-s', 'start')
+    b += T(12, 340, 'Above a line: trigger reached. Lines go flat where the plain diameter takes over. Calculated, ESC/EACTS 2025.', 'f-s', 'start')
+    return svg(354, b)

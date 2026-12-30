@@ -1,0 +1,26 @@
+[
+ {
+  "fig": "d32_lv_shapes",
+  "slug": "c4",
+  "anchor": "MS: the ventricle is small or normal. There is no size trigger",
+  "caption": "How each valve lesion changes the left ventricle, with the size triggers. Original drawing for these notes, thresholds from ESC/EACTS 2025"
+ },
+ {
+  "fig": "d32_lv_scale",
+  "slug": "c4",
+  "anchor": "Trap: a man with LVIDs of 40 mm is inside the normal range",
+  "caption": "Left ventricular size grades for men and women with the surgical triggers marked. Original drawing for these notes, from BSE 2020 and ESC/EACTS 2025"
+ },
+ {
+  "fig": "d32_bsa_trigger",
+  "slug": "c4",
+  "anchor": "In primary MR, 20 mm/m² equals 34 mm at 1.68 m²",
+  "caption": "The LVESD at which each trigger is reached, by body surface area. Calculated and drawn for these notes from ESC/EACTS 2025"
+ },
+ {
+  "fig": "d32_lv_scale",
+  "slug": "k1",
+  "anchor": "AS and MS have no LV size trigger",
+  "caption": "Left ventricular size grades for men and women with the surgical triggers marked. Original drawing for these notes, from BSE 2020 and ESC/EACTS 2025"
+ }
+]
