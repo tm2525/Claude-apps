@@ -6,6 +6,7 @@ H=os.path.dirname(os.path.abspath(__file__));OUT=os.path.join(os.path.dirname(H)
 rd=lambda f:open(os.path.join(H,f),encoding='utf-8').read()
 src=json.loads(rd('cards.json'))
 PAGES=[('views','Views','angio'),('anatomy','Anatomy and abnormal origins','angio'),('grading','Grading and LV gram','angio'),('decision','Decisions and grafts','angio'),('pitfalls','Culprits and traps','angio'),
+ ('territory','ECG and territory','angio'),
  ('trouble','When PCI goes wrong','adv'),('modern','IVUS, OCT, CT and clear arteries','adv'),('rare','Unusual arteries, redo and trials','adv'),
  ('ecgbasic','Rate, axis, intervals, hypertrophy','ecg'),('rhythm','Rhythm and conduction','ecg'),('mi','Infarct patterns','ecg'),('ecgother','Metabolic, pericardium, other','ecg'),('postop','After cardiac surgery','ecg'),('guide','Guidelines, December 2026','guide')]
 ix={p[0]:i for i,p in enumerate(PAGES)};TAGS=['picture','guideline','classification','decision','technique','anatomy','pitfall','ECG']
