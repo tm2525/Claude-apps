@@ -113,8 +113,14 @@
    "src": "Standard formula",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_rate",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "7a8f1e3aab",
@@ -125,8 +131,14 @@
    "src": "ESC ventricular arrhythmia guideline 2022; Drew et al, AHA/ACCF statement on torsades, 2010; AHA/ACCF/HRS ECG standards 2009",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_qtc",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "1b05ba2e30",
@@ -137,8 +149,14 @@
    "src": "Drew et al, AHA/ACCF statement on torsades, 2010",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_qt",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "1e7e016d32",
@@ -149,8 +167,14 @@
    "src": "Fifth Universal Definition of MI 2026; ACC chest pain pathway 2022",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_stmeasure",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "1522fc0cd5",
@@ -161,8 +185,18 @@
    "src": "AHA/ACCF/HRS ECG standards 2009",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_axis",
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "ff03dc3369",
@@ -296,8 +330,15 @@
    "src": "ESC supraventricular tachycardia guideline 2019",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_sinus150",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "7159733b46",
@@ -308,8 +349,15 @@
    "src": "Katritsis and Brugada 2020, from ESC supraventricular tachycardia guideline 2019",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_vt",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "0d88f9877f",
@@ -320,8 +368,17 @@
    "src": "Vereckei et al, Heart Rhythm 2008",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_vereckei",
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "c239292012",
@@ -332,8 +389,15 @@
    "src": "ESC pacing guideline 2021",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_avb",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "8a284d5890",
@@ -344,8 +408,15 @@
    "src": "ESC pacing guideline 2021",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_avb",
+    [
+     3,
+     4
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "dba8028f5c",
@@ -356,8 +427,14 @@
    "src": "ESC supraventricular tachycardia guideline 2019",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_preaf",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "4202f6b452",
@@ -368,8 +445,14 @@
    "src": "Resuscitation Council UK 2025",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_brady",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "8756626b67",
@@ -380,8 +463,15 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_pause",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "dc24d5df31",
@@ -392,8 +482,15 @@
    "src": "AHA/ACCF/HRS ECG standards 2009",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_monfilter",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "d43e4a640a",
@@ -404,8 +501,14 @@
    "src": "Gillham and Barr, BJA Education 2023",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_capture",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "c852a78fa6",
@@ -416,8 +519,14 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_falsevt",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "86cb19e99c",
@@ -428,8 +537,15 @@
    "src": "AHA/ACCF/HRS ECG standards 2009",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_bbb",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "ebbd3daba6",
@@ -440,8 +556,15 @@
    "src": "AHA/ACCF/HRS ECG standards 2009",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_bbb",
+    [
+     2,
+     3
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "39a77f2b08",
@@ -452,8 +575,15 @@
    "src": "AHA/ACCF/HRS ECG standards 2009, as given in the MSD Manual",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_fasc",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "f40b4d1a01",
@@ -464,8 +594,15 @@
    "src": "AHA/ACCF/HRS ECG standards 2009",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_bifasc",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "a47dcbc364",
@@ -476,8 +613,16 @@
    "src": "LITFL ECG Library and published LVH tables",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_sok",
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "1c180b67a8",
@@ -488,8 +633,17 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_domr",
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "fb127ebd95",
@@ -500,8 +654,17 @@
    "src": "AHA/ACCF/HRS ECG standards 2009; LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_pwave",
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "1f79ee0856",
@@ -512,8 +675,16 @@
    "src": "UK Kidney Association hyperkalaemia guideline, July 2026",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_highk",
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "f28cdd9722",
@@ -524,8 +695,14 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_lowk",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "bd87d6d4cf",
@@ -536,8 +713,15 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_calcium",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "32bd0c2e08",
@@ -548,8 +732,15 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_dig",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "4abdcf591e",
@@ -560,8 +751,14 @@
    "src": "Kanna and Wani 2003; LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_osborn",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "0fde569fe1",
@@ -572,8 +769,14 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_tca",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "fea2e3fcb8",
@@ -584,8 +787,14 @@
    "src": "Drew et al, AHA/ACCF statement on torsades, 2010",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_torsades",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "94af18acbe",
@@ -596,8 +805,15 @@
    "src": "Marinella 1998; Alraies and Klein, Cleve Clin J Med 2013",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_pericard",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "a254143bb2",
@@ -608,8 +824,14 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_pericard",
+    [
+     3
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "ae45d17cd6",
@@ -620,8 +842,14 @@
    "src": "Marinella 1998; Alraies and Klein, Cleve Clin J Med 2013",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_pericard",
+    [
+     2
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "fa679f8b94",
@@ -632,8 +860,17 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_pe",
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "a421fe81ff",
@@ -644,8 +881,15 @@
    "src": "ESC ventricular arrhythmia guideline 2022",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_brugada",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "92f75a53ef",
@@ -656,8 +900,14 @@
    "src": "ESC ventricular arrhythmia guideline 2022",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_shortqt",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "7e60461026",
@@ -668,8 +918,14 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_wpw",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "b195d7eec6",
@@ -680,8 +936,15 @@
    "src": "LITFL ECG Library",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 0
+   "fig": [
+    "t_reversal",
+    [
+     0,
+     1
+    ]
+   ],
+   "chk": 0,
+   "tr": 1
   },
   {
    "id": "8e319280d4",
@@ -692,8 +955,14 @@
    "src": "Alraies and Klein, Cleve Clin J Med 2013",
    "tag": "ECG",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_tamp",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "cbde8c6ff1",
@@ -704,8 +973,14 @@
    "src": "ESC pacing guideline 2021",
    "tag": "decision",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_trop",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "f724fb14e7",
@@ -752,8 +1027,14 @@
    "src": "Gillham and Barr, BJA Education 2023; ESC supraventricular tachycardia guideline 2019",
    "tag": "decision",
    "anchor": "ecg",
-   "fig": null,
-   "chk": 1
+   "fig": [
+    "t_overdrive",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "tr": 1
   },
   {
    "id": "5176b348cf",
@@ -2998,7 +3279,12 @@
    "src": "GNOCCI, J Am Heart Assoc 2022",
    "tag": "classification",
    "anchor": "trouble",
-   "fig": null,
+   "fig": [
+    "ellisbar",
+    [
+     0
+    ]
+   ],
    "chk": 1,
    "n": 1
   },
@@ -3387,7 +3673,12 @@
    "src": "ESC chronic coronary syndromes guideline 2024; OPTIMAL and IVUS-CHIP, NEJM 2026",
    "tag": "guideline",
    "anchor": "inside",
-   "fig": null,
+   "fig": [
+    "imgtr",
+    [
+     0
+    ]
+   ],
    "chk": 1,
    "n": 1
   },
@@ -3901,7 +4192,12 @@
    "src": "ESC chronic coronary syndromes guideline 2024",
    "tag": "guideline",
    "anchor": "redo",
-   "fig": null,
+   "fig": [
+    "redoflow",
+    [
+     0
+    ]
+   ],
    "chk": 1,
    "n": 1
   },
@@ -4294,7 +4590,12 @@
    "src": "Meta-analysis, Clin Anat 2023",
    "tag": "anatomy",
    "anchor": "territory",
-   "fig": null,
+   "fig": [
+    "cond",
+    [
+     0
+    ]
+   ],
    "chk": 1,
    "n": 2
   },
@@ -4354,6 +4655,600 @@
    ],
    "chk": 0,
    "n": 2
+  },
+  {
+   "id": "873e309169",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Atrial fibrillation**\nIrregular, no P waves. Unstable: shock. Stable: rate control, and correct potassium and magnesium.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_narrow",
+    [
+     1
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "45c2ecf435",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Atrial flutter, 2:1**\nA regular rate near 150 is flutter until proved otherwise. After surgery, overdrive with the atrial wires.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_narrow",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "765ca93496",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**AVNRT**\nRegular, narrow, no clear P. Vagal manoeuvre, then adenosine.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_narrow",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "0e5ec5c805",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Ventricular tachycardia**\nThe arrows mark P waves unrelated to the QRS. No pulse or unstable: shock. Then look for ischaemia and electrolytes.",
+   "src": "Standard teaching; Resuscitation Council UK 2025",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_broad",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "42e1dede29",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Torsades de pointes**\nMagnesium 2 g IV, stop QT drugs, pace faster. Shock if it is sustained.",
+   "src": "Standard teaching; Resuscitation Council UK 2025",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_broad",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "ac8ecd43c6",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Ventricular fibrillation**\nShock. After cardiac surgery: up to three stacked shocks, then re-open the chest within 5 minutes.",
+   "src": "Standard teaching; Resuscitation Council UK 2025",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_broad",
+    [
+     3
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "df304777aa",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Pre-excited AF**\nFast, irregular, changing width. Shock, or ibutilide or procainamide. Never a drug that blocks the AV node.",
+   "src": "Standard teaching; Resuscitation Council UK 2025",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_broad",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "0a098812fa",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Mobitz I (Wenckebach)**\nPR grows until a beat drops. Usually watch.",
+   "src": "Standard teaching; ESC pacing guideline 2021",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_avb",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "432981ccd3",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Mobitz II**\nPR is fixed, then a beat drops. Keep the wires connected and plan pacing.",
+   "src": "Standard teaching; ESC pacing guideline 2021",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_avb",
+    [
+     1
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "8e123df0b7",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**2:1 block**\nOne ratio cannot tell type I from type II. A wide QRS and normal PR point below the node.",
+   "src": "Standard teaching; ESC pacing guideline 2021",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_avb",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "67216f24ac",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Complete heart block, narrow escape**\nP and QRS are both regular but unrelated.",
+   "src": "Standard teaching; ESC pacing guideline 2021",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_avb",
+    [
+     3
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "3e0ab40de2",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Complete heart block, wide escape**\nUnreliable, and can stop. Pace now.",
+   "src": "Standard teaching; ESC pacing guideline 2021",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_avb",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "4b25298c23",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Artefact**\nThe arrows show normal QRS complexes marching through. Look at the patient and the arterial line.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_artefact",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "c85f780f63",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Failure to capture**\nRaise the output, check the connections and wire, and swap polarity if needed.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_pacing",
+    [
+     1
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "e3ed841193",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Failure to sense**\nMake the box more sensitive (a lower mV value).",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_pacing",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "19106379c9",
+   "page": "rhythm",
+   "sec": "Name the rhythm",
+   "q": "What rhythm is this, and what do you do?",
+   "a": "**Electrical alternans with low voltage**\nTamponade until excluded. Echo now.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_tamp",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "16d33b12c6",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Brugada type 1**, lead V1\nCoved ST falling into an inverted T.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_channel",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "7d5e6ba40d",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Epsilon wave**, lead V1\nThink of ARVC.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_channel",
+    [
+     5
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "ce8d5c4ef3",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Osborn wave**\nHypothermia first. Also high calcium.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_osborn",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "adfa7d35ff",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Severe hyperkalaemia: sine wave**\nCalcium now.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_lytes",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "bb085d5b9c",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Early hyperkalaemia**\nNarrow, pointed, even T waves.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_lytes",
+    [
+     0
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "18e0b40aa7",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Low calcium**\nA long flat ST with a normal T.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_lytes",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "407318bb4b",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Tricyclic overdose**, lead aVR\nLate R of 3 mm or more and a wide QRS.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_drugs",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "6121134159",
+   "page": "mi",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Wellens type A**, lead V2 or V3\nCritical proximal LAD disease.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_twave",
+    [
+     3
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "017353632b",
+   "page": "mi",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Wellens type B**, lead V2 or V3\nCritical proximal LAD disease.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_twave",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "fcd28872f2",
+   "page": "mi",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**De Winter pattern**\nTreat as an LAD occlusion.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_st",
+    [
+     5
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "4f1d77ddd2",
+   "page": "mi",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Digoxin effect**\nScooped ST. Not toxicity.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_st",
+    [
+     4
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "513dc62a3a",
+   "page": "rhythm",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**LBBB**, lead V1\nThe ST and T point away from the QRS.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_bbb",
+    [
+     2
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "814290933a",
+   "page": "rhythm",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**LBBB**, lead V6\nBroad notched R with no q.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_bbb",
+    [
+     3
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "00c78955f1",
+   "page": "ecgother",
+   "sec": "Name the pattern",
+   "q": "One lead. What is the diagnosis?",
+   "a": "**Arm leads swapped**, lead I\nRepeat the ECG.",
+   "src": "Standard teaching; pattern drawn, not a real trace",
+   "tag": "picture",
+   "anchor": "ecg",
+   "fig": [
+    "t_reversal",
+    [
+     1
+    ]
+   ],
+   "chk": 0,
+   "n": 3
+  },
+  {
+   "id": "f43e6398f9",
+   "page": "decision",
+   "sec": "Charts",
+   "q": "CABG or PCI: what classes does ESC 2024 give, by anatomy?",
+   "a": "Read down the chart. CABG is class I everywhere except one or two vessels without the proximal LAD.",
+   "src": "ESC chronic coronary syndromes guideline 2024, from the EACTS summary",
+   "tag": "guideline",
+   "anchor": "syntax",
+   "fig": [
+    "heat",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 3
+  },
+  {
+   "id": "8ec914f79a",
+   "page": "decision",
+   "sec": "Charts",
+   "q": "Which grafts are still open at 10 years?",
+   "a": "LIMA to LAD over 95%. Right mammary 83 to 96%. Radial 80 to 90%. Gastroepiploic 66%. Vein 50 to 60%.",
+   "src": "TSRA Clinical Scenarios",
+   "tag": "classification",
+   "anchor": "grafts",
+   "fig": [
+    "patency",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 3
+  },
+  {
+   "id": "1648dad493",
+   "page": "decision",
+   "sec": "Charts",
+   "q": "How tight must a stenosis be, by situation?",
+   "a": "Left main 50%. Elsewhere 90%, or FFR 0.80 or less from 40 to 89%. Graft at valve surgery 70% (I), 50 to 69% (IIa). PCI before TAVI 90% (IIa).",
+   "src": "ESC chronic coronary syndromes guideline 2024; ESC/EACTS valve guideline 2025",
+   "tag": "classification",
+   "anchor": "updates",
+   "fig": [
+    "thr",
+    [
+     0
+    ]
+   ],
+   "chk": 1,
+   "n": 3
   }
  ]
 }
