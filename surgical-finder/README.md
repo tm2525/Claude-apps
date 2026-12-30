@@ -7,10 +7,10 @@ Patient postcode in, local hospital and the right inpatient service out. For cli
 ## Updating
 Edit `hospitals.json`, one hospital per line:
 
-- `s`: cardiac, thoracic, vascular, neurosurgery, major trauma, stroke unit, thrombectomy, ECMO, transplant. 1 yes, 0 no, 2 confirm.
+- `s`: cardiac, thoracic, vascular, neurosurgery, major trauma, stroke unit, thrombectomy, ECMO, heart or lung transplant, heart attack centre, adult congenital heart surgery, kidney unit, liver transplant, burns, spinal injuries. 1 yes, 0 no, 2 confirm.
 - `net`: named centre for a service, as `{service number: [hospital id, 1 confirmed or 0 likely]}`, counting services from 0.
 - `ph`: phone. `ok`: 1 if checked on a public page. `ed`: 1 if it has an emergency department.
-- `nat`: L London, E England, S Scotland, W Wales, N Northern Ireland.
+- `nat`: L London, E England, S Scotland, W Wales, N Northern Ireland, I Channel Islands and Isle of Man.
 
 ## Data credits
-Sources are listed at the foot of the page. Stroke teams in England, Wales and Northern Ireland come from [stroke-maps](https://pypi.org/project/stroke-maps/), MIT licence, copyright 2023 stroke-modelling (see `LICENSE-stroke-maps.txt`). Postcode positions come from open data (2016): contains OS data and Royal Mail data, Crown copyright and database right.
+Sources are listed at the foot of the page. Stroke teams in England, Wales and Northern Ireland come from [stroke-maps](https://pypi.org/project/stroke-maps/), MIT licence, copyright 2023 stroke-modelling (see `LICENSE-stroke-maps.txt`). Postcode positions come from the ONS Postcode Directory, February 2026 (Open Government Licence v3.0), with 2016 open data for Northern Ireland and retired postcodes. Contains OS data © Crown copyright and database right 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Source: Office for National Statistics licensed under the Open Government Licence v3.0.
