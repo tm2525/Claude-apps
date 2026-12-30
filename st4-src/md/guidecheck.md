@@ -338,7 +338,6 @@ A search for trials, cohorts and guidelines from September to December 2026, plu
 | 224 flashcards that were still marked unchecked | All checked against the notes or a source. 59 corrected; the rest say plainly which piece has no source | Flashcards |
 | NICE lung cancer appraisals to December 2026 | No change for the surgeon; sotorasib under appeal | Thoracic 4 |
 | AATS early-stage lung cancer consensus | **Revised 2026, now read in full.** Softer nodal wording, wedge accepted at 2 cm or less, limited nodes for ground-glass tumours, new brain imaging rule | Thoracic 6 |
-
 | AATS 2026 heparin-induced thrombocytopenia | **Now read in full.** 32 statements; no 4Ts score before day 5 | Cardiac 17; cheat sheet on heparin |
 | HRS 2026 lead extraction | **Now read.** Replaces HRS 2017; one class corrected (aspiration IIa) | Cardiac 18; cheat sheet 16 |
 
