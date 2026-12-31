@@ -6,7 +6,8 @@ import json, re, os, sys, hashlib, html, shutil, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'st4cards')
-CARDS = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/agents/cardsapp/out'
+_AG = '/home/claude/agents/cardsapp/out'  # one chat's working copy; the copy in cards/ is the one kept on GitHub
+CARDS = sys.argv[1] if len(sys.argv) > 1 else (_AG if os.path.isdir(_AG) else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cards'))
 def _stamp(folder):
     """Today's date in London and this folder's next update number (commits so far plus this one)."""
     import datetime, subprocess, zoneinfo
@@ -149,5 +150,6 @@ open(os.path.join(OUT, 'README.md'), 'w').write(
 if os.path.isdir(CARDS):
     os.makedirs(os.path.join(HERE, 'cards'), exist_ok=True)
     for f in files:
-        shutil.copy(f, os.path.join(HERE, 'cards', os.path.basename(f)))
+        if os.path.abspath(f) != os.path.join(HERE, 'cards', os.path.basename(f)):
+            shutil.copy(f, os.path.join(HERE, 'cards', os.path.basename(f)))
 print('pages', len(P), 'cards', len(C), 'no-anchor', miss, 'bad', bad, 'cards.json', len(js) // 1024, 'KB')
