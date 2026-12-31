@@ -57369,3 +57369,18 @@ def d32_bsa_trigger():
         b += f'<rect x="520" y="{yy}" width="14" height="14" fill="{col}"/>' + T(540, yy + 12, h, 'f-h', 'start') + T(540, yy + 30, t, 'f-s', 'start')
     b += T(12, 340, 'Above a line: trigger reached. Lines go flat where the plain diameter takes over. Calculated, ESC/EACTS 2025.', 'f-s', 'start')
     return svg(354, b)
+
+
+def d33_sov_ladder():
+    """Sinus of Valsalva diameter ladder: who is operated at which size."""
+    b = T(12, 22, 'Sinuses of Valsalva: who has surgery at which size', 'f-h', 'start')
+    X = _d31_scale(330, 700, 38, 60)
+    for i, (n, v, k, c) in enumerate([('Any valve', 55, 'warn', 'I'), ('Bicuspid, root phenotype', 50, 'warn', 'I'), ('Tricuspid, root phenotype, low risk', 50, 'b1', 'IIa / IIb'), ('Marfan', 50, 'warn', 'I'), ('Marfan, high-risk features', 45, 'b1', 'IIa'), ('Loeys-Dietz (TGFBR1, TGFBR2)', 45, 'warn', 'I / IIa'), ('Loeys-Dietz, high-risk features', 40, 'b1', 'IIa / IIb'), ('Chest open for valve or ascending', 45, 'b1', 'IIa')]):
+        y = 38 + i * 30
+        b += T(318, y + 16, n, 'f-s', 'end') + f'<rect x="{X(38):.0f}" y="{y}" width="{X(60) - X(38):.0f}" height="22" rx="4" class="f-track"/><rect x="{X(v):.0f}" y="{y}" width="{X(60) - X(v):.0f}" height="22" rx="4" class="f-{k}"/>'
+        b += T(X(v) + 8, y + 16, f'{v} mm · {c}', 'f-s', 'start')
+    y = 38 + 8 * 30
+    for v in (40, 45, 50, 55):
+        b += line(X(v), y - 4, X(v), y + 3) + T(X(v), y + 18, str(v), 'f-s')
+    b += T(12, y + 42, 'Bar starts where surgery is recommended or reasonable. Red: Class I. Two classes: EACTS/STS, then ESC (or, for', 'f-s', 'start') + T(12, y + 58, 'high-risk Loeys-Dietz, TGFBR2 then TGFBR1). ACC/AHA 2022 allows 50 mm for any valve with an expert team (2a).', 'f-s', 'start')
+    return svg(y + 72, b)
