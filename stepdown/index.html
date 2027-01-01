@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stepdown</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Stepdown">
+<script>window.STEPDOWN_LOCAL=true</script>
+<meta name="claude:search" content="A live 16-bed cardiac surgery intensive care board. Tap to admit, to switch CVS support, renal replacement and a tracheostomy on or off, to record each day what is keeping a patient in ICU and to send a patient to the ward; the app times everything and predicts length of stay from operation, urgency, surgeon, redo, EuroSCORE II, bypass and clamp time. Past months can be added to improve it, and it keeps working without signal. Compact white cards under a black header, with a green, amber or red dot for the chance of going to the ward in 24 hours. Also known as an ICU bed tracker or length-of-stay predictor.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f0f0f2,#0c0c0d);--card:light-dark(#fff,#1a1a1c);--ink:light-dark(#111113,#f5f5f6);--mute:light-dark(#5d5d63,#a5a5ac);--line:light-dark(#dfdfe3,#333337);--soft:light-dark(#ececef,#29292c);--band:light-dark(#cfcfd6,#4a4a50);--red:#e4002b;--redtext:light-dark(#c90026,#ff6b80);--head:light-dark(#111113,#161618);--nor:light-dark(#7026b8,#b98af0);--fil:light-dark(#005fb8,#6fb4ff);--tra:light-dark(#00695c,#4fc9b7);--on:light-dark(#fff,#0c0c0d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.w{max-width:1240px;margin:auto;padding-inline:max(14px,3.5vw)}
+h1,h2,h3,p{margin:0}h1,h2,.num{font-stretch:112%;font-weight:800;line-height:1.08;letter-spacing:-.01em}.num{font-variant-numeric:tabular-nums}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;font-weight:650;cursor:pointer;touch-action:manipulation}
+button.pri{background:var(--red);border-color:var(--red);color:#fff}button.ink{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+button.link{border:0;background:none;padding:0 6px;text-decoration:underline;text-underline-offset:3px}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.mute{color:var(--mute)}.red{color:var(--redtext)}[hidden]{display:none!important}
+.card{background:var(--card);border-radius:18px;padding:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--head);color:#fff;padding-block:8px 16px;border-radius:0 0 24px 24px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:12px}header h1{font-size:15.5px}
+#sync{min-height:44px;border:0;background:none;color:#b9b9c0;font-size:11px;font-weight:500;padding:0;display:flex;align-items:center;gap:7px;text-align:right}
+#sync::before{content:"";flex:none;width:7px;height:7px;border-radius:7px;background:#8d8d94}#sync.ok::before{background:#fff}#sync.off::before{background:none;border:2px solid #ff8093}
+.big{display:flex;align-items:center;gap:11px}.big .num{font-size:39.5px;line-height:1}.big p{font-size:12px;line-height:1.35;font-weight:600}.big p span{color:#b9b9c0;font-weight:400}
+#strip{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin-top:12px}
+#strip button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:54px;padding:0;line-height:1.15;border:0;background:#ffffff14;color:#a9a9b1;border-radius:11px;font-size:12px;font-weight:650}
+#strip em{font-style:normal;font-size:10.5px;font-weight:500;color:#5d5d63}#strip .on{background:#fff;color:#111113}
+.dot{display:inline-block;flex:none;width:8px;height:8px;border-radius:8px}.dot.go{background:#15994a}.dot.may{background:#eda100}.dot.no{background:#e4002b}#strip .dot{margin-top:2px;width:7px;height:7px}
+@media(max-width:700px){#strip{grid-template-columns:repeat(8,1fr)}}
+#fore{margin-top:12px;font-size:12px}#sup{display:flex;flex-wrap:wrap;margin-top:3px;font-size:11px;color:#b9b9c0}#sup span+span::before{content:"\00b7";margin:0 6px}
+nav{position:sticky;top:0;background:var(--bg);z-index:5;padding-block:10px 8px}
+nav .w>div,.seg{display:flex;background:var(--soft);border-radius:12px;padding:3px}
+nav a{flex:1 1 auto;text-align:center;color:var(--mute);text-decoration:none;font-weight:650;font-size:12px;padding:10px 0;border-radius:9px;line-height:1.45}nav a[aria-current=page]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
+</style>
+<header><div class="w">
+  <div class="hrow"><h1>Stepdown</h1><button id="sync">Opening</button></div>
+  <div class="big"><div class="num" id="occ">–</div><p id="occt">of 16 beds<br>loading</p></div>
+  <div id="strip" aria-label="Beds at a glance"></div>
+  <p id="fore"></p><div id="sup"></div>
+</div></header>
+<nav aria-label="Views"><div class="w"><div><a href="#beds">Beds</a><a href="#euro">EuroSCORE</a><a href="#log">Log</a><a href="#model">Model</a></div></div></nav>
+
+<style>
+main{padding-block:4px 80px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}.bar .pri{font-size:12px;padding:0 15px}
+.seg button{border:0;background:none;font-size:11px;color:var(--mute);min-height:38px;padding:0 13px;border-radius:9px}.seg [aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
+#board{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:860px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1180px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#v-beds .card{box-shadow:0 1px 2px #0000000d,0 6px 18px #0000000a}
+.bed{padding:13px 14px 12px;display:flex;flex-direction:column}
+.top{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:11px;width:100%;border:0;background:none;padding:0;text-align:left;font-weight:400;align-items:start;border-radius:10px}
+.top>.num{width:42px;height:46px;border-radius:12px;background:var(--soft);color:var(--ink);display:grid;place-content:center;justify-items:center;font-size:15.5px;line-height:1.05}.top em{font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:0;line-height:1.2;color:var(--mute)}
+.top b{font-size:14px;line-height:1.25;display:block}.top small{font-size:11px;color:var(--mute);display:block;line-height:1.35}
+.odds{text-align:right;white-space:nowrap}.odds>span{display:flex;align-items:center;justify-content:flex-end;gap:6px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.35}.odds small{font-size:10.5px}
+.track{position:relative;height:5px;background:var(--soft);border-radius:9px;margin:14px 0 9px}
+.track i{position:absolute;top:0;bottom:0;border-radius:9px}.track .rng{background:var(--band)}.track .el{background:var(--ink);left:0}.track .mid{width:11px;height:11px;margin-left:-5px;top:-3px;bottom:auto;background:var(--card);border:3px solid var(--ink)}
+.cap{display:flex;justify-content:space-between;gap:10px;font-size:11px;line-height:1.35}.cap span:last-child{text-align:right}
+.sd{margin-top:9px;padding-top:4px;border-top:1px solid var(--line);font-size:11px;line-height:1.35;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}.sd button{border:0;background:none;font-size:11px;padding:0 0 0 10px;color:var(--mute)}.sd button.need{color:var(--redtext)}
+.round{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:10px;padding:10px 10px 10px 14px;font-size:12px}.round small{display:block;color:var(--mute);font-size:11px}.round button{font-size:11px;padding:0 14px}
+.nine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nine button{min-height:60px;padding:6px 2px;font-size:clamp(11px,3.35vw,13px);line-height:1.2;border-radius:14px}.nine small{display:block;font-size:11px;font-weight:500;color:var(--mute);margin-top:2px}.nine [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.nine [aria-pressed=true] small{color:inherit}
+.nine [data-tog=norad][aria-pressed=true]{background:var(--nor);border-color:var(--nor);color:var(--on)}.nine [data-tog=filter][aria-pressed=true]{background:var(--fil);border-color:var(--fil);color:var(--on)}.nine [data-tog=trach][aria-pressed=true]{background:var(--tra);border-color:var(--tra);color:var(--on)}
+.dayrow{display:flex;gap:7px;overflow-x:auto;padding:3px 3px 10px;margin:0 -3px 6px}.dayrow button{flex:none;padding:0 13px;font-size:13px}.dayrow [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{width:auto;min-width:100%}.grid td,.grid th{text-align:center;padding:7px 5px;white-space:nowrap}.grid td:first-child,.grid th:first-child{padding-right:12px;position:sticky;left:0;background:var(--card)}.grid i{display:inline-block;width:14px;height:14px;border-radius:5px;background:var(--ink);vertical-align:-2px}.grid i.no{background:var(--soft)}.scroll{overflow-x:auto}
+.tog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.1fr);gap:6px;margin-top:auto;padding-top:5px}
+.tog button{padding:3px 2px;min-height:44px;font-size:11px;line-height:1.2;border-radius:11px;border-width:1px}.tog small{display:block;font-size:10.5px;font-weight:500;color:var(--mute)}
+.tog [aria-pressed=true]{color:var(--on)}.tog [aria-pressed=true] small{color:inherit}
+[data-tog=norad][aria-pressed=true]{background:var(--nor);border-color:var(--nor)}[data-tog=filter][aria-pressed=true]{background:var(--fil);border-color:var(--fil)}[data-tog=trach][aria-pressed=true]{background:var(--tra);border-color:var(--tra)}
+.freeb{margin-top:10px;padding:13px 14px 14px;font-size:11px}.freeb h2{font-size:13px;margin:0}.freeb .g8{margin-top:10px}.freeb button{font-size:12px;border-width:1px;background:var(--soft);border-color:transparent}.g8{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}.g8 button{padding:0;border-radius:11px}.g8 .tk{background:var(--soft)}
+.key{font-size:11px;margin:12px 2px 0;line-height:1.7}.key .dot{margin:0 5px 0 0}.key .dot:not(:first-child){margin-left:10px}
+</style>
+<main class="w">
+<section id="v-beds">
+  <div class="bar"><div class="seg" role="group" aria-label="Order"><button id="by-bed" aria-pressed="true">By bed</button><button id="by-out" aria-pressed="false">Next out</button></div><button class="pri" id="admit-any">Admit patient</button></div>
+  <div class="card round" id="round" hidden></div>
+  <div id="board"></div><div class="card freeb" id="freeb" hidden></div>
+  <p class="mute key" id="bkey" hidden><i class="dot go"></i>Ward in 24 h likely, 50% or more<i class="dot may"></i>Possible, 20 to 49%<i class="dot no"></i>Not likely, under 20%<br>Dark bar: time in ICU. Shaded: where 8 in 10 similar patients leave. Ring: predicted step-down.</p>
+</section>
+
+<style>
+#find{width:100%;min-height:48px;border:1.5px solid var(--line);background:var(--card);padding:0 14px;border-radius:12px;margin:12px 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats .num{font-size:clamp(21.5px,6.02vw,31px)}.stats div{font-size:12px;line-height:1.3}
+.two2{display:grid;gap:12px}@media(min-width:860px){.two2{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.card h2{font-size:18px;margin-bottom:6px}.card h2+.stats,.card p+.stats{margin-top:12px}
+.mon{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:11px 0;border-top:1.5px solid var(--line);align-items:center}.mon small{display:block;color:var(--mute);font-size:12px}
+.acts{display:flex;flex-wrap:wrap;gap:9px}
+.stay{display:grid;grid-template-columns:82px minmax(0,1fr);gap:10px;width:100%;text-align:left;border:0;border-radius:0;border-bottom:1.5px solid var(--line);padding:12px 0;font-weight:400}.stay:last-of-type{border-bottom:0}
+.stay .num{font-size:16.5px;padding-top:2px}.stay b{font-weight:700}.stay small{display:block;font-size:12px;color:var(--mute)}
+.tag{display:inline-block;font-size:11px;font-weight:650;border-radius:7px;padding:1px 7px;margin:3px 5px 0 0;background:var(--soft);color:var(--ink)}.tag.kn{color:var(--nor)}.tag.kf{color:var(--fil)}.tag.kt{color:var(--tra)}
+</style>
+<section id="v-euro" class="euro" hidden><div class="card"></div><div class="foot"></div></section>
+<section id="v-log" hidden>
+  <div class="two2"><div class="card" id="months"></div><div class="card" id="look"></div></div>
+  <input id="find" type="search" placeholder="Search patient, surgeon or operation" aria-label="Search stays" autocomplete="off">
+  <div class="card" id="logs" style="padding-block:4px"></div>
+  <div class="acts" style="margin-top:14px"><button id="imp">Import a spreadsheet</button><button id="exp">Export CSV</button></div>
+</section>
+
+<style>
+#v-model .card{margin-bottom:12px}#mhead{font-size:clamp(21.5px,5.50vw,31px)}#v-model p{max-width:70ch}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;width:100%;border:0;border-top:1.5px solid var(--line);border-radius:0;padding:11px 0;text-align:left;font-weight:400;background:none}
+.hb b{font-weight:650}.hb .num{font-size:14.5px}.hb .b{grid-column:1/-1;position:relative;height:9px;background:var(--soft);border-radius:9px;margin:3px 0}.hb .b i{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:9px}.hb .b u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--red)}
+.hb small{grid-column:1/-1;color:var(--mute);font-size:12px}.list{margin-top:10px}summary{padding:13px 0;font-weight:650;cursor:pointer;border-top:1.5px solid var(--line)}
+#nat td:nth-child(n+2),#nat th:nth-child(n+2){width:31%}#nat table+table{margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}th,td{text-align:right;padding:8px 0 8px 8px;border-top:1.5px solid var(--line);font-variant-numeric:tabular-nums;vertical-align:top}th:first-child,td:first-child{text-align:left;padding-left:0}th{font-size:12px;color:var(--mute);font-weight:500;border:0}
+ul{padding-left:20px;margin:8px 0 0;max-width:70ch}li{margin:6px 0}a{color:inherit;text-underline-offset:3px}
+@media(max-width:420px){table{font-size:12px}th{font-size:11px}}
+</style>
+<section id="v-model" hidden>
+  <div class="card"><h2 id="mhead"></h2><p id="msub" class="mute"></p><div class="stats" id="mstats"></div></div>
+  <div class="two2"><div>
+  <div class="card"><h2>What lengthens a stay</h2><p class="mute">Learned from your stays, starting from cautious published values.</p><div id="facs" class="list"></div></div>
+  <div class="card"><h2>What keeps patients in ICU</h2><p class="mute">While one of these applies, from the timers or the latest daily update, the forecast assumes at least this much longer in ICU. These are estimates, so tap to set your own.</p><div id="gaps" class="list"></div></div>
+  <div class="card"><h2>Surgeons</h2><p class="mute">Effect on stay after allowing for the operation, urgency, redo, endocarditis, EuroSCORE II and pump times. It is not a measure of surgical quality: case mix is only partly accounted for, and small numbers move it a lot.</p><div id="surgs" class="list"></div><button id="addsurg" style="margin-top:12px">Add surgeon</button></div>
+  <div class="card"><h2>National standard and your unit</h2><p class="mute">National figures are the starting point. Yours appear once you have 3 patients of that kind.</p><div id="nat"></div>
+    <p class="mute" style="font-size:12px;margin-top:10px">Sources: <a href="https://www.nicor.org.uk/national-cardiac-audit-programme/previous-reports/adult-cardiac-surgery-1/2023/appendix-of-data-for-2023?layout=file" target="_blank" rel="noopener">NICOR audit appendix</a> for pump times, <a href="https://www.nicor.org.uk/interactive-reports/national-adult-cardiac-surgery-audit-nacsa" target="_blank" rel="noopener">NICOR 2026 report</a> for CABG stay (England 2025/26), renal support and redo share, and registry studies of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13630039/" target="_blank" rel="noopener">valve surgery</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10801157/" target="_blank" rel="noopener">redo root</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8720141/" target="_blank" rel="noopener">type A dissection</a>. The type A clamp and arrest times are from a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11825214/" target="_blank" rel="noopener">UK audit of 334 patients</a>. NICOR publishes hospital stay, not ICU stay.</p></div>
+  <div class="card"><h2>What guidelines say</h2><ul>
+    <li><b>ICU stay:</b> no target length was found. Studies call a stay prolonged at anything from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10010497" target="_blank" rel="noopener">over 48 h to over 14 days</a>.</li>
+    <li><b>Extubation:</b> aim for <a href="https://www.annalsthoracicsurgery.org/article/S0003-4975(23)01317-6/fulltext" target="_blank" rel="noopener">within 6 h after elective surgery</a> (ERAS and STS 2024).</li>
+    <li><b>Bypass and clamp time:</b> no time limit was found in the parts checked of the <a href="https://academic.oup.com/ejcts/article/67/2/ezae354/8011475" target="_blank" rel="noopener">2024 EACTS bypass guideline</a>. Bypass time appears there as a risk factor.</li>
+    <li><b>EuroSCORE II:</b> low risk under 4%, high risk over 8% (<a href="https://dx.doi.org/10.1093/eurheartj/ehaf194" target="_blank" rel="noopener">ESC and EACTS 2025, valve disease</a>). It predicts death, not length of stay.</li>
+    <li><b>Step-down:</b> the <a href="https://ics.ac.uk/static/0c68f8b6-d1ed-4b87-8a828592efdd8021/2021-03-Levelsofcaresecondedition-1.pdf" target="_blank" rel="noopener">Intensive Care Society</a> puts renal replacement outside a renal unit at critical care level 2 or 3. It allows a stable patient on a vasopressor alone in an enhanced care area.</li></ul>
+  </div><div>
+  <div class="card"><h2>Usual stay by operation</h2><p class="mute">Bar: what the model uses now. Red mark: the starting estimate. “Your data” shows how far your own stays have replaced it. Tap one to change the estimate.</p><div id="procs" class="list"></div><button id="addproc" style="margin-top:12px">Add operation</button></div>
+  <div class="card"><h2>How it works</h2><ul>
+    <li>Each operation starts from a usual ICU stay. Urgency, redo, endocarditis, EuroSCORE II, bypass, clamp and arrest time and surgeon then lengthen or shorten it.</li>
+    <li>Every completed stay updates all of those, including past months you add. Groups with few cases stay near average until numbers build.</li>
+    <li>The forecast moves as hours pass, and changes again if a patient starts renal replacement or has a tracheostomy.</li>
+    <li>Patients still in ICU or moved to another ICU count as “at least this long”. Deaths are logged but not learned from.</li></ul></div>
+  <div class="card"><h2>Limits</h2><p>The starting ICU stays are estimates, because NICOR does not publish them, so correct them for your unit. Starting effects are judgements set with these in mind: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3480596" target="_blank" rel="noopener">Widyastuti 2012</a> for bypass, redo and emergency surgery, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8536812" target="_blank" rel="noopener">a 609-patient series</a> for clamp time and EuroSCORE, <a href="https://core.ac.uk/download/80781617.pdf" target="_blank" rel="noopener">a 7,620-patient CABG series</a> for renal replacement, and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4476773/" target="_blank" rel="noopener">232 tracheostomies in one cardiothoracic ICU</a>. Widyastuti found that no model they tested could predict an individual patient’s stay. Use this for bed planning, not clinical decisions. It has not been validated.</p></div>
+  </div></div>
+</section>
+</main>
+
+<style>
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);width:min(620px,100%);max-width:100%;max-height:93dvh;margin:auto;overflow:auto;overscroll-behavior:contain;border-radius:20px}
+dialog::backdrop{background:#000a}
+@media(max-width:640px){dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px 8px;position:sticky;top:0;background:var(--card);z-index:3}.dh h2{font-size:20.5px}
+.db{padding:4px 16px 20px}.f{margin-bottom:18px}.f>label,.f>.l{display:block;font-weight:700;margin-bottom:7px}
+.f input,.f select,.f textarea{width:100%;min-height:50px;border:1.5px solid var(--line);background:var(--card);padding:0 12px;border-radius:12px}.f textarea{padding:10px 12px;min-height:130px}
+.gl{width:100%;font-size:12px;color:var(--mute);margin:8px 0 -2px}.gl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{padding:6px 14px;font-weight:600;font-size:13px}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.step{display:grid;grid-template-columns:50px minmax(0,1fr) 50px;gap:5px}.step button{padding:0;font-size:19px;min-height:50px}.step input{text-align:center;font-weight:700;padding:0 4px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}.dt{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px}
+.err{color:var(--redtext);font-size:12px;font-weight:650;margin-top:5px}.err:empty{display:none}
+.foot{position:sticky;bottom:0;background:var(--card);border-top:1.5px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;align-items:center;justify-content:space-between;z-index:3}
+.foot .num{font-size:20.5px}.foot small{display:block;font-size:11px;color:var(--mute)}.foot .acts{flex-wrap:nowrap;flex:none}
+.tl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;border-top:1.5px solid var(--line);padding:10px 0}.tl:first-of-type{border-top:0}.tl b{display:block}.tl small{display:block;font-size:12px;color:var(--mute);line-height:1.5}
+#toast button{white-space:nowrap;padding-inline:12px;flex:none}#toast{gap:8px}.f input,.f select,.f textarea,.iv input,#find{font-size:16px!important;min-height:44px}.step button{min-height:44px}.chips button{min-height:40px}.foot .pri{flex:none;white-space:nowrap}.euro{max-width:720px;margin-inline:auto}.euro .foot{border:1.5px solid var(--line);border-radius:16px;margin-top:10px;bottom:10px;box-shadow:0 6px 24px #0002;padding-bottom:12px}.eud{margin-top:12px;font-size:12px;color:var(--mute)}.eud summary{cursor:pointer;min-height:40px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px}.eud p{margin:0 0 9px}.eud b{color:var(--ink)}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;border-top:1.5px solid var(--line);padding:9px 0;gap:12px}.kv b{font-variant-numeric:tabular-nums}
+.iv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) 44px;gap:8px;align-items:end;margin-bottom:10px}.iv label{font-size:12px;color:var(--mute)}.iv input{min-height:48px;padding:0 6px;font-size:14px}.iv button{padding:0;min-height:48px;font-size:17px}
+@media(max-width:480px){.iv{grid-template-columns:minmax(0,1fr) 44px}.iv label:nth-child(2){grid-column:1;grid-row:2}}
+#toast{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:560px;margin:auto;background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:20;min-height:56px}
+dialog #toast{bottom:calc(94px + env(safe-area-inset-bottom,0px))}
+#toast button{background:none;border-color:currentColor}
+</style>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<div id="toast" role="status" hidden></div>
+<script id="model">
+/* Length-of-stay model. log(hours) = log(usual stay) + unit + operation + surgeon + EuroSCORE + bypass + clamp + redo + urgency + endocarditis + circulatory arrest + balloon pump or ECMO on arrival,
+   plus filter and tracheostomy when opt.flags is set (used only once a patient has had one),
+   with normal priors on every effect, Student-t (5 df) scatter, and censored stays handled by EM. Pure functions. */
+const HR=36e5, B0=16; // B0: number of effects before the operations
+const PRIOR={unit:.3,proc:.2,surg:.15,es:[Math.log(1.15),.07],cpb:[Math.log(1.09),.04],xc:[Math.log(1.08),.04],redo:[Math.log(1.2),.12],filter:[Math.log(3.5),.35],trach:[Math.log(8),.4],urgent:[Math.log(1.08),.08],emergency:[Math.log(1.35),.15],salvage:[Math.log(1.8),.25],endo:[Math.log(1.4),.15],dhca:[Math.log(1.1),.07],iabpPre:[Math.log(1.5),.2],iabpPost:[Math.log(2),.25],ecmoPre:[Math.log(5),.35],ecmoPost:[Math.log(6),.35],s0:.5,n0:15};
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+function tS(t,df=5){ // upper tail, df 5 or 7
+  if(t<0)return 1-tS(-t,df);
+  const k=Math.atan2(Math.sqrt(df),t),c=Math.cos(k),s=Math.sin(k); // k = pi/2 - theta: sin(theta)=c, cos(theta)=s
+  const series=s+2/3*s**3+(df===7?8/15*s**5:0);
+  return Math.max(1e-9,(k-c*series)/Math.PI);
+}
+const tf=t=>8/(3*Math.PI*Math.sqrt(5))*(1+t*t/5)**-3;
+function tInv(p){ // value with upper tail p
+  let a=-400,b=400;for(let i=0;i<70;i++){const m=(a+b)/2;tS(m)>p?a=m:b=m}return(a+b)/2;
+}
+function inv(A){
+  const n=A.length,M=A.map((r,i)=>[...r,...r.map((_,j)=>i===j?1:0)]);
+  for(let c=0;c<n;c++){
+    let p=c;for(let r=c+1;r<n;r++)if(Math.abs(M[r][c])>Math.abs(M[p][c]))p=r;
+    [M[c],M[p]]=[M[p],M[c]];const d=M[c][c];for(let j=c;j<2*n;j++)M[c][j]/=d;
+    for(let r=0;r<n;r++)if(r!==c&&M[r][c]){const f=M[r][c];for(let j=c;j<2*n;j++)M[r][j]-=f*M[c][j]}
+  }
+  return M.map(r=>r.slice(n));
+}
+const isNum=x=>typeof x==='number'&&isFinite(x);
+function layout(cfg){const ix={};cfg.procs.forEach((p,i)=>ix['p:'+p.id]=B0+i);cfg.surgeons.forEach((s,i)=>ix['s:'+s.id]=B0+cfg.procs.length+i);return ix}
+const ever=(s,k)=>!!(s.had?.[k]||s[k]?.length||(s.days&&Object.values(s.days).some(d=>d?.[k]===true)));
+const URG={urgent:7,emergency:8,salvage:9}; // elective is the reference
+function feats(s,cfg,ix,flags){
+  const p=cfg.procs.find(x=>x.id===s.proc)||cfg.procs[cfg.procs.length-1],x=[[0,1]];
+  const es=isNum(s.es)?clamp(Math.log2(Math.max(.5,s.es)/p.es),-3,5):0;
+  const off=s.off||s.cpb===0; // off pump: no pump-time adjustment, rather than stretching the minutes effect down to zero
+  const b=!off&&isNum(s.cpb)?clamp((s.cpb-p.cpb)/30,-5,12):0,c=!off&&isNum(s.xc)?clamp((s.xc-p.xc)/30,-5,12):0;
+  if(es)x.push([1,es]);if(b)x.push([2,b]);if(c)x.push([3,c]);
+  const h=!off&&isNum(s.dhca)?clamp((s.dhca-(p.dhca||0))/20,-4,6):0;if(h)x.push([11,h]); // per 20 min, against the operation's usual arrest time
+  const u=s.urg||p.urg||'elective',r=p.urg||'elective';if(u!==r){if(URG[u])x.push([URG[u],1]);if(URG[r])x.push([URG[r],-1])} // relative to the operation's usual urgency
+  if(s.redo)x.push([4,1]);if(s.endo)x.push([10,1]);
+  // the largest effect stands in for the ones it covers: tracheostomy, then ECMO, then RRT and balloon pump
+  const at=k=>s[k+'At']||(flags&&ever(s,k)?'post':''),ec=at('ecmo'),ib=at('iabp');
+  if(flags&&ever(s,'trach'))x.push([6,1]);else if(ec)x.push([ec==='pre'?14:15,1]);else{if(flags&&ever(s,'filter'))x.push([5,1]);if(ib)x.push([ib==='pre'?12:13,1])}
+  x.push([ix['p:'+p.id],1]);if(ix['s:'+s.surgeon]!=null)x.push([ix['s:'+s.surgeon],1]);
+  return{x,off:Math.log(p.hours)};
+}
+const learned=s=>s.out&&(s.dest==='ward'||s.dest==='hdu');
+function fit(stays,cfg,now,opt={}){
+  const ix=layout(cfg),n=B0+cfg.procs.length+cfg.surgeons.length,P=PRIOR;
+  const m0=Array(n).fill(0),pr=Array(n).fill(0);
+  const E0=[P.es,P.cpb,P.xc,P.redo,P.filter,P.trach,P.urgent,P.emergency,P.salvage,P.endo,P.dhca,P.iabpPre,P.iabpPost,P.ecmoPre,P.ecmoPost];E0.forEach((e,i)=>{m0[i+1]=e[0]});
+  pr[0]=P.unit**-2;E0.forEach((e,i)=>{pr[i+1]=e[1]**-2});
+  for(let i=B0;i<n;i++)pr[i]=(i<B0+cfg.procs.length?P.proc:P.surg)**-2;
+  const rows=[];let k=0;
+  for(const s of stays){
+    if(s.dest==='died'||opt.skip?.(s))continue;
+    const obs=learned(s),h=((s.out||now)-s.in)/HR;
+    if(!obs&&h<1)continue;if(obs)k++;
+    const f=feats(s,cfg,ix,opt.flags);rows.push({x:f.x,y:Math.log(Math.max(1,h))-f.off,obs});
+  }
+  const used=new Set(rows.flatMap(r=>r.x.map(f=>f[0])));
+  let b=opt.start?[...opt.start.b]:[...m0],s2=opt.start?opt.start.s2:P.s0**2,V;
+  const dot=(x,v)=>x.reduce((t,[i,a])=>t+a*v[i],0);
+  for(let it=0;it<(opt.start?15:60);it++){
+    const A=pr.map((q,i)=>{const r=Array(n).fill(0);r[i]=q;return r}),g=m0.map((m,i)=>m*pr[i]),sg=Math.sqrt(s2),E=[];
+    for(const r of rows){
+      const e=dot(r.x,b),z=(r.y-e)/sg;let w,wy;
+      if(r.obs){w=6/(5+z*z);wy=w*r.y;E.push([w])}
+      else{const S=tS(z),q=tf(z)/S;w=tS(z*Math.sqrt(7/5),7)/S;wy=w*e+sg*q;E.push([w,q,1+z*q,e])}
+      for(const[i,a]of r.x){g[i]+=a*wy/s2;for(const[j,c]of r.x)A[i][j]+=w*a*c/s2}
+    }
+    const U=[...used],W=inv(U.map(i=>U.map(j=>A[i][j])));V=pr.map((q,i)=>{const r=Array(n).fill(0);r[i]=1/q;return r});U.forEach((i,a)=>U.forEach((j,c)=>{V[i][j]=W[a][c]})); // effects with no data keep their prior
+    const nb=V.map(r=>r.reduce((t,v,j)=>t+v*g[j],0));
+    let ss=P.n0*P.s0**2;
+    rows.forEach((r,i)=>{const e=dot(r.x,nb),q=E[i];
+      if(r.obs)ss+=q[0]*(r.y-e)**2;else{const d=q[3]-e;ss+=s2*q[2]+2*sg*d*q[1]+d*d*q[0]}});
+    const ns=ss/(P.n0+rows.length),move=Math.max(Math.abs(ns-s2),...nb.map((v,i)=>Math.abs(v-b[i])));
+    b=nb;s2=ns;if(move<1e-5)break;
+  }
+  return{b,V,s2,ix,n:k,cfg,flags:!!opt.flags};
+}
+function predict(m,s,elapsed=0){ // total stay in hours, given already in for `elapsed`
+  const{x,off}=feats(s,m.cfg,m.ix,m.flags);let mu=off,v=m.s2;
+  for(const[i,a]of x){mu+=a*m.b[i];for(const[j,c]of x)v+=a*c*m.V[i][j]}
+  const sd=Math.sqrt(v),S0=elapsed>0?tS((Math.log(elapsed)-mu)/sd):1;
+  const q=p=>Math.exp(mu+sd*tInv(S0*(1-p)));
+  const stay=h=>h<=elapsed?1:Math.min(1,tS((Math.log(h)-mu)/sd)/S0); // P(total stay > h)
+  return{m:q(.5),lo:q(.1),hi:q(.9),stay};
+}
+</script>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const BEDS=16,ALL=Array.from({length:BEDS},(_,i)=>i+1),DEST={ward:'Ward',hdu:'HDU',icu:'Another ICU',died:'Died in ICU'},/* 'norad' is the stored name for CVS support: any vasopressor or inotrope */SUP={norad:'CVS support',iabp:'Balloon pump (IABP)',ecmo:'ECMO',filter:'Renal replacement therapy',trach:'Tracheostomy'};
+/* usual ICU hours, bypass, clamp, EuroSCORE II, usual urgency. Hours are estimates. Pump times for CABG, AVR, mitral and the type A clamp time follow NICOR / UK audit figures */
+const GROUPS=[['Coronary',[['cabg','CABG',24,90,57,1.5],['opcab','Off-pump CABG',22,0,0,1.5]]],
+['Aortic valve',[['avr','AVR',24,90,68,1.5],['avrcabg','AVR + CABG',34,125,92,3],['avrre','AVR + root enlargement',28,115,88,2],['avrasc','AVR + ascending',34,140,100,3],['avrmvr','AVR + mitral repair',42,150,115,3.5],['avrcabgaf','AVR + CABG + AF ablation + LAAO',40,155,115,4],['tavix','TAVI explant + AVR',48,150,105,6]]],
+['Root and aorta',[['bentall','Bentall',36,160,125,3],['vsarr','Valve-sparing root (VSARR)',34,175,145,2],['root','Aortic root replacement',36,160,120,3],['bentval','Bentall + TVR ± MVR',60,220,165,6],['bentfet','Bentall + FET',96,260,180,7],['pseudo','Root pseudoaneurysm',60,220,150,7],['asc','Ascending',30,120,80,2.5],['ascdhca','Ascending, circulatory arrest',36,150,90,3],['hemi','Ascending / hemiarch',38,160,95,3],['arch','Total arch (TAR)',70,220,140,6],['tarfet','TAR + FET',84,230,140,6],['fet','FET',84,225,135,6],['typea','Acute type A dissection',96,210,122,8,'emergency'],['typeb','Acute type B dissection',60,0,0,5,'emergency']]],
+['Mitral and tricuspid',[['mvrep','Mitral repair',26,110,82,1.5],['mv','Mitral replacement ± tricuspid',28,104,78,2],['mvrepcabg','Mitral repair + CABG',42,140,108,3.5],['mvcabg','Mitral replacement + CABG',46,145,110,4],['multi','Aortic + mitral replacement',46,160,122,4]]],
+['Other',[['vsd','Post-infarct VSD',140,150,100,15,'urgent'],['minor','ASD / myxoma',22,65,40,1],['wire','Pacing wire removal',12,0,0,2],['other','Other',30,110,75,2]]]];
+const PROCS=GROUPS.flatMap(([g,L])=>L.map(([id,name,hours,cpb,xc,es,urg])=>({id,name,hours,cpb,xc,es,urg:urg||'elective',g}))),grp=p=>PROCS.find(d=>d.id===p.id)?.g||'Other',ARREST={ascdhca:20,hemi:20,arch:35,tarfet:45,fet:45,bentfet:50,typea:30}; // usual deep hypothermic arrest, minutes; type A from the UK audit, the rest estimates
+const V2=['cabg','opcab','avr','mv','avrcabg','mvcabg','multi','root','arch','typea','typeb','vsd','minor','other'],WAS={mv:'Mitral ± tricuspid',mvcabg:'Mitral + CABG',multi:'Aortic + mitral',root:'Root / ascending',arch:'Arch',typea:'Type A dissection'};
+const NAT=[['CABG',s=>s.proc==='cabg'&&!s.redo,91,57,1.1,7.7,true],['AVR',s=>s.proc==='avr'&&!s.redo,90,68,2,9,true],['Mitral',s=>['mv','mvrep'].includes(s.proc)&&!s.redo,104,78,2,9,true],['Redo root',s=>['root','bentall','vsarr'].includes(s.proc)&&s.redo,234,156,11,11,false],['Acute type A dissection',s=>s.proc==='typea',null,122,15,13,false,30]];
+/* daily record, in the order asked for. norad, filter and trach are the live timers; the rest are ticks for that day, stored as the time ticked */
+const DAILY=[['int','Intubated','intubated'],['pace','Pacing dependent','pacing dependent'],['conf','Confusion','confusion'],['filter','Renal replacement therapy','on RRT'],['trach','Trachy','trachy in'],['norad','CVS support','on CVS support'],['iabp','IABP','IABP'],['ecmo','ECMO','ECMO'],['niv','NIV','on NIV'],['one','1:1 care','1:1 care'],['cpap','CPAP','on CPAP'],['lac','High lactate','high lactate'],['gas','Deranged gases','deranged gases'],['fio2','High FiO₂','high FiO₂'],['bleed','Bleeding','bleeding'],['reop','Reopening','reopening'],['tamp','Tamponade','tamponade'],['pleff','Pleural effusion','pleural effusion'],['drain','Drain insertion','drain insertion'],['ppm','Needed pacemaker','needed pacemaker'],['theatre','Back to theatre','back to theatre'],['stroke','Stroke','stroke'],['inf','Infection','infection'],['mob','Mobility','mobility']],TIMER=['norad','iabp','ecmo','filter','trach'],MCS=['iabp','ecmo'],PP={pre:'pre-op',post:'post-op'},DN=Object.fromEntries(DAILY.map(d=>[d[0],d]));
+const GAPS={norad:6,filter:24,trach:48,int:24,niv:24,cpap:12,one:12,lac:12,gas:12,bleed:12,reop:24,tamp:24,pleff:6,drain:12,ppm:24,theatre:24,iabp:24,ecmo:72,stroke:24,inf:24,mob:12,fio2:12},URGS=[['elective','Elective'],['urgent','Inpatient urgent'],['emergency','Emergency'],['salvage','Salvage']].map(([id,name])=>({id,name})),uname=id=>URGS.find(u=>u.id===id)?.name;
+
+let stays=[],cfg={surgeons:[],procs:PROCS,gaps:GAPS},ready=false,order='bed',shown=40,form=null,sheet=null;
+
+/* ---------- saved data: a copy on this device plus a queue of changes waiting to send ----------
+   Every tap is stored here first, so nothing depends on signal. Each change is a small patch to one stay. */
+const LOCAL=!!window.STEPDOWN_LOCAL; // set only by the separate offline build, which has no shared store
+const mem={};let diskOK=true;
+const disk={get(k){try{return JSON.parse(localStorage.getItem('sd:'+k)??'null')}catch{return mem[k]??null}},set(k,v){mem[k]=v;try{localStorage.setItem('sd:'+k,JSON.stringify(v))}catch{diskOK=false}},del(k){delete mem[k];try{localStorage.removeItem('sd:'+k)}catch{}},
+  ops(){const o={};for(const k in mem)if(k.startsWith('q:'))o[k]=mem[k];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('sd:q:'))o[k.slice(3)]=JSON.parse(localStorage.getItem(k))}}catch{}return Object.values(o).filter(Boolean).sort((a,b)=>a.n-b.n)}};
+let server=new Map(),cfgDoc=null,cfgKnown=LOCAL,queue=[],db=null,live=false,sending=false,nextN=0,retry=0,rt;
+const normCfg=c=>{c=c||{};let P=Array.isArray(c.procs)&&c.procs.length?c.procs:PROCS;
+  if(c.v!==3&&P!==PROCS){const nm=id=>PROCS.find(d=>d.id===id).name; // lists saved before this version: new names, plus the added operations
+    P=P.map(p=>WAS[p.id]===p.name?{...p,name:nm(p.id)}:p);P=[...P,...PROCS.filter(d=>(!V2.includes(d.id)||d.id==='typeb'&&c.v!==2)&&!P.some(p=>p.id===d.id))];
+    const at=p=>{const i=PROCS.findIndex(d=>d.id===p.id);return i<0?PROCS.length-1.5:i};P=[...P].sort((a,b)=>at(a)-at(b))}
+  P=P.map(p=>({...p,dhca:p.dhca??ARREST[p.id]??0}));
+  return{surgeons:Array.isArray(c.surgeons)?c.surgeons:[],procs:P,gaps:{...GAPS,...c.gaps}}};
+function withCfg(c,o){c=normCfg(c);if(o.k==='gaps')return{...c,gaps:{...c.gaps,...o.item}};const L=c[o.k];return{...c,[o.k]:o.rm?L.filter(x=>x.id!==o.rm):L.some(x=>x.id===o.item.id)?L.map(x=>x.id===o.item.id?o.item:x):[...L,o.item]}}
+const sane=s=>s&&isNum(s.in)&&typeof s.ref==='string';
+function applyStay(m,o){if(o.del)m.delete(o.sid);else if(o.create||m.has(o.sid)){const b=m.get(o.sid),n={...b,...o.patch};if(b?.days&&o.patch.days){n.days={...b.days};for(const d in o.patch.days)n.days[d]={...b.days[d],...o.patch.days[d]}}m.set(o.sid,n)}}
+function view(){const m=new Map(server);let c=cfgDoc;for(const o of queue)if(!o.bad)o.t==='cfg'?c=withCfg(c,o):applyStay(m,o);
+  cfg=normCfg(c);stays=[...m].map(([id,d])=>({...d,id})).filter(sane)}
+const mirror=()=>disk.set('m',{stays:[...server],cfg:cfgDoc});
+function push(o){if(LOCAL){o.t==='cfg'?cfgDoc={...withCfg(cfgDoc,o),v:3}:applyStay(server,o);mirror()}
+  else{o.n=nextN=Math.max(Date.now(),nextN+1);o.key='q:'+o.n+Math.random().toString(36).slice(2,6);queue.push(o);disk.set(o.key,o)}}
+function commit(...ops){ops.forEach(push);update();flush()}
+const put=(sid,patch,create)=>({t:'stay',sid,patch,...(create?{create:true}:{})}),uid=()=>'x'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const wait=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r({code:'timeout'}),ms))]);
+async function flush(){
+  if(sending||!db||LOCAL||navigator.onLine===false)return;sending=true;clearTimeout(rt);
+  try{for(;;){const o=queue.find(x=>!x.bad&&(x.t!=='cfg'||cfgKnown));if(!o)break;drawSync();
+    try{
+      if(o.t==='cfg'){const c={...withCfg(cfgDoc,o),v:3};await wait(db.doc('settings/main').set(JSON.parse(JSON.stringify(c))),2e4);cfgDoc=c}
+      else{const r=db.doc('stays/'+o.sid);if(o.del)await wait(r.delete(),2e4);else if(o.create)await wait(r.set(o.patch),2e4);else if(live&&!server.has(o.sid)){/* deleted on another device */}else await wait(r.update(o.patch),2e4);applyStay(server,o)}
+      queue=queue.filter(x=>x!==o);disk.del(o.key);retry=0
+    }catch(e){
+      if(['invalid_argument','quota_exceeded','transform_error'].includes(e?.code)){o.bad=e.code;disk.set(o.key,o);update();continue}
+      retry++;rt=setTimeout(flush,Math.min(6e4,4000*2**Math.min(retry,4)));break}
+  }mirror()}finally{sending=false;drawSync()}
+}
+function drawSync(){const n=queue.length,bad=queue.some(o=>o.bad),off=navigator.onLine===false,b=$('sync');
+  b.className=LOCAL||live&&!n&&!off?'ok':off||bad?'off':'';
+  b.textContent=LOCAL?'Saved on this device':bad?'Some changes not accepted':off?(n?`Offline, ${n} to send`:'Offline, still saving here'):n?(retry||!db?`${n} waiting to send`:'Sending'):live?'Saved':'Connecting'}
+
+/* ---------- time and wording ---------- */
+const dur=h=>{h=Math.max(0,h);if(h<1)return Math.round(h*60)+' min';const r=Math.round(h);return r<48?r+' h':Math.floor(r/24)+' d'+(r%24?' '+r%24+' h':'')};
+const short=h=>h<1?Math.round(h*60)+' min':h<48?Math.round(h)+' h':Math.round(h/24)+' d';
+const WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),MONTH='January February March April May June July August September October November December'.split(' ');
+const day0=t=>{const d=new Date(t);return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5};
+function when(t,now=Date.now()){const h=new Date(t).getHours(),night=h>=22||h<6,sh=night?6*HR:0,d=new Date(t-sh),k=day0(t-sh)-day0(now-sh),part=night?'night':h<12?'morning':h<17?'afternoon':'evening';
+  if(k<=0)return night?'tonight':'this '+part;if(k===1)return'tomorrow '+part;return WD[d.getDay()]+(k>6?' '+d.getDate()+' '+MO[d.getMonth()]:'')+' '+part}
+const pad=n=>String(n).padStart(2,'0'),stamp=t=>{const d=new Date(t);return`${d.getDate()} ${MO[d.getMonth()]} ${pad(d.getHours())}:${pad(d.getMinutes())}`};
+const toLocal=t=>{if(!t)return'';const d=new Date(t);return`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`};
+const mkey=t=>toLocal(t).slice(0,7),mname=k=>MONTH[+k.slice(5)-1]+' '+k.slice(0,4),mshift=(k,n)=>{const d=new Date(+k.slice(0,4),+k.slice(5)-1+n,1);return`${d.getFullYear()}-${pad(d.getMonth()+1)}`};
+const proc=id=>cfg.procs.find(p=>p.id===id)||{name:'Unknown operation'},surg=id=>cfg.surgeons.find(s=>s.id===id)?.name||'No surgeon',get=id=>stays.find(s=>s.id===id);
+const iniOf=n=>{const w=String(n||'').replace(/\b(mr|mrs|miss|ms|mx|dr|prof|professor|sir|dame)\b\.?/gi,'').split(/[\s.-]+/).filter(Boolean);return(w.length>1?w.map(x=>x[0]).join('').slice(0,3):(w[0]||'').length<=3?w[0]||'':w[0].slice(0,2)).toUpperCase()},ini=id=>{const x=cfg.surgeons.find(s=>s.id===id);return x?x.ini||iniOf(x.name):''};
+const active=()=>stays.filter(s=>!s.out),los=(s,now=Date.now())=>((s.out||now)-s.in)/HR,times=x=>'×'+x.toFixed(x<10?2:0),opname=s=>{const n=s.opText||proc(s.proc).name;return s.redo?'Redo '+n.replace(/^Acute/,'acute'):n},isOff=s=>!!s.off||s.cpb===0,opfull=s=>opname(s)+(isOff(s)&&proc(s.proc).cpb>0&&!/off.?pump/i.test(s.opText||'')?', off pump':'')+(s.endo&&!/endocard/i.test(s.opText||'')?', endocarditis':'')+(s.dhca>0?`, DHCA ${s.dhca} min`:'')+(s.acp>0?`, ACP ${s.acp} min`:'')+(s.urg?', '+uname(s.urg).toLowerCase():'');
+const openIv=(s,k)=>s[k]?.find(v=>!v.b),hoursOn=(s,k,now=Date.now())=>(s[k]||[]).reduce((t,v)=>t+((v.b||s.out||now)-v.a)/HR,0);
+const dkey=t=>toLocal(t).slice(0,10),today=()=>dkey(Date.now()),dshift=(k,n)=>{const[y,m,d]=k.split('-').map(Number);return dkey(new Date(y,m-1,d+n,12).getTime())},dstart=k=>new Date(k+'T00:00').getTime(),dname=k=>{const d=new Date(k+'T12:00');return`${WD[d.getDay()]} ${d.getDate()}`};
+const daysOf=s=>{const L=[],e=dkey(s.out||Date.now());for(let k=dkey(s.in);k<=e&&L.length<400;k=dshift(k,1))L.push(k);return L};
+const rec=(s,d)=>s.days?.[d]?.at?s.days[d]:null; // null until someone has recorded that day
+const onDay=(s,k,d)=>{const v=s.days?.[d]?.[k];if(!TIMER.includes(k))return!!v;if(typeof v==='boolean')return v;const a=dstart(d),b=dstart(dshift(d,1));return(s[k]||[]).some(i=>i.a<b&&(i.b||s.out||Date.now())>a)};
+const nDays=(s,k)=>daysOf(s).filter(d=>onDay(s,k,d)).length;
+const flags=s=>{const t=today(),r=rec(s,t)||rec(s,dshift(t,-1));return r?Object.keys(DN).filter(k=>!TIMER.includes(k)&&r[k]):[]}; // latest record, today's or yesterday's
+const due=s=>!s.out&&!rec(s,today()); // every day from admission until To ward
+const holds=s=>TIMER.filter(k=>openIv(s,k));
+const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const med=a=>{a=[...a].sort((x,y)=>x-y);const k=a.length>>1;return a.length%2?a[k]:(a[k-1]+a[k])/2};
+
+/* ---------- model upkeep ---------- */
+let M0,M1,own={},cv=null,fitAt=0;
+function refit(){const now=Date.now();M0=fit(stays,cfg,now);M1=fit(stays,cfg,now,{flags:true});own={};cv=null;fitAt=now}
+const mcsAt=(s,k)=>s[k+'At']||(ever(s,k)?'post':''); // put in during the ICU stay counts as post-op
+const flagged=s=>ever(s,'filter')||ever(s,'trach')||MCS.some(k=>!s[k+'At']&&ever(s,k));
+function modelFor(s,flags=flagged(s)){if(!s.id)return flags?M1:M0;return own[s.id+flags]??=fit(stays,cfg,Date.now(),{skip:x=>x.id===s.id,start:flags?M1:M0,flags})} // a patient's own stay never feeds their own forecast
+const gap=s=>Math.max(0,...[...holds(s),...flags(s)].map(k=>cfg.gaps[k]||0));
+const fc=s=>predict(modelFor(s),s,Math.max(0,los(s))+gap(s));
+const p24=(s,p)=>1-p.stay(Math.max(0,los(s))+24),chance=v=>v>=.5?['go','likely']:v>=.2?['may','possible']:['no','not likely'];
+const late=s=>los(s)>(s.pred?.hi??predict(modelFor(s,false),s).hi);
+function crossCheck(){if(cv)return cv;const L=stays.filter(learned);if(L.length<20)return null;const now=Date.now(),miss=[];let hit=0;
+  for(let k=0;k<10;k++){const T=L.filter((_,i)=>i%10===k),ids=new Set(T.map(s=>s.id)),m=fit(stays,cfg,now,{skip:s=>ids.has(s.id),start:M0});for(const s of T){const p=predict(m,s),h=los(s);miss.push(Math.abs(h-p.m));if(h>=p.lo&&h<=p.hi)hit++}}
+  return cv={miss:med(miss),hit:hit/L.length,n:L.length}}
+
+/* ---------- drawing ---------- */
+function render(){const f=document.activeElement?.dataset?.k;drawSync();if(!M0)refit();drawHead();drawBoard();if(!$('v-log').hidden)drawLog();if(!$('v-model').hidden)drawModel();
+  if(f&&!$('dlg').open)document.querySelector(`[data-k="${CSS.escape(f)}"]`)?.focus({preventScroll:true})}
+function drawHead(){
+  if(!ready){$('strip').innerHTML=ALL.map(b=>`<button disabled>${b}</button>`).join('');return}
+  const a=active(),P=a.map(s=>[s,fc(s)]),free=BEDS-new Set(a.map(s=>s.bed)).size,on=k=>a.filter(s=>openIv(s,k)).length;
+  $('occ').textContent=a.length;$('occt').innerHTML=`of ${BEDS} beds taken<br><span>${free} free</span>`;
+  $('strip').innerHTML=ALL.map(b=>{const x=P.find(([s])=>s.bed===b),s=x?.[0],c=x&&chance(p24(...x));
+    return`<button data-k="st${b}" data-go="${b}" class="${s?'on':''}" aria-label="Bed ${b}, ${s?`${esc(s.ref)}, ${esc(surg(s.surgeon))}, ward in 24 hours ${c[1]}`:'free'}">${b}${s?`<em>${esc(ini(s.surgeon))}</em><i class="dot ${c[0]}"></i>`:''}</button>`}).join('');
+  const ex=h=>P.reduce((t,[s,p])=>t+1-p.stay(Math.max(0,los(s))+h),0).toFixed(0),d=ex(24),e=ex(48);
+  $('fore').textContent=a.length?(d==='0'?'No beds likely to free in 24 h':`About ${d} bed${d==='1'?'':'s'} likely to free in 24 h`)+(e==='0'?', or in 48 h':`, ${e} in 48 h`):'Tap a bed to admit the first patient.';
+  $('sup').innerHTML=[['norad','kn','on CVS support'],['ecmo','kn','on ECMO'],['iabp','kn','on IABP'],['filter','kf','on RRT'],['trach','kt','with trachy']].map(([k,c,l])=>on(k)?`<span>${on(k)} ${l}</span>`:'').join('')+[['int','intubated'],['one','on 1:1 care']].map(([k,l])=>{const n=a.filter(s=>flags(s).includes(k)).length;return n?`<span>${n} ${l}</span>`:''}).join('');
+}
+const togs=(s,w)=>{const t=(k,l,on,off)=>{const o=openIv(s,k);return`<button data-k="${k+esc(s.id)}" data-tog="${k}" data-id="${esc(s.id)}" aria-pressed="${!!o}" aria-label="${SUP[k]} ${o?on:off}">${l}<small>${o?on+' '+short((Date.now()-o.a)/HR):s[k]?.length?off:k==='trach'?'None':'Off'}</small></button>`};
+  return`<div class="tog">${t('norad','CVS','On','Off')}${t('filter','RRT','On','Off')}${t('trach','Trachy','In','Out')}${w}</div>`};
+const stepLine=s=>{const A=DAILY.filter(([k])=>openIv(s,k)||flags(s).includes(k)),r=rec(s,today());
+  return`<div class="sd"><p>${A.length?`<b>In ICU for:</b> ${A.map(d=>d[2]).join(', ')}`:`<span class="mute">${r?'Nothing recorded today that needs ICU':'No update yet today'}</span>`}</p><button data-k="dy${esc(s.id)}" data-daily="${esc(s.id)}" class="${r?'':'need'}">${r?'Updated':'Update'}</button></div>`};
+function drawBoard(){
+  if(!ready){$('board').innerHTML='<p class="card mute">Loading the board</p>';return}
+  const now=Date.now(),I=active().map(s=>({s,p:fc(s)})).sort((x,y)=>order==='out'?x.s.in+x.p.m*HR-y.s.in-y.p.m*HR:x.s.bed-y.s.bed),dup=b=>I.filter(x=>x.s.bed===b).length>1;
+  $('board').innerHTML=I.map(({s,p})=>{const t=Math.max(0,los(s,now)),mx=Math.max(p.hi,t)*1.03,l=late(s),pc=x=>(clamp(x/mx,0,1)*100).toFixed(1);
+    const v=p24(s,p),c=chance(v),pct=Math.round(v*100);
+    return`<article class="card bed"><button class="top" data-k="op${esc(s.id)}" data-open="${esc(s.id)}" aria-label="Bed ${s.bed}, ${esc(s.ref)}, open details"><span class="num">${s.bed}<em>${esc(ini(s.surgeon))}</em></span><span><b>${esc(s.ref)}</b><small>${esc(opfull(s))}</small>${dup(s.bed)?'<small class="red">Two patients are recorded in this bed</small>':''}</span><span class="odds" aria-label="Ward in 24 hours ${c[1]}, ${pct}%"><span><i class="dot ${c[0]}"></i>${pct<1?'&lt;1':pct}%</span><small>ward in 24 h</small></span></button>
+      <div class="track"><i class="rng" style="left:${pc(p.lo)}%;right:${100-pc(p.hi)}%"></i><i class="el" style="width:${pc(t)}%"></i><i class="mid" style="left:${pc(p.m)}%"></i></div>
+      <div class="cap"><span><b>${dur(t)}</b> in${l?', <span class="red">longer than predicted</span>':''}</span><span>Out <b>${when(s.in+p.m*HR,now)}</b></span></div>
+      ${stepLine(s)}${togs(s,`<button class="ink" data-k="wd${esc(s.id)}" data-ward="${esc(s.id)}">To ward</button>`)}</article>`}).join('');
+  const A=active(),D=A.filter(due).length,T=A.filter(s=>rec(s,today())).length;$('round').hidden=!A.length;
+  $('round').innerHTML=`<div><b>Daily update</b><small>${D?`${D} patient${D===1?'':'s'} still to update today`:`All ${T} done for today`}</small></div><button data-k="round" id="go-round" class="${D?'ink':''}">${D?'Start round':'Open'}</button>`;
+  const tk=new Set(active().map(s=>s.bed)),F=ALL.filter(b=>!tk.has(b));$('freeb').hidden=!F.length;$('bkey').hidden=!I.length;
+  $('freeb').innerHTML=`<h2>${F.length===BEDS?'All 16 beds are free':'Free beds'}</h2><p class="mute">Tap a bed when the patient arrives</p><div class="g8">${F.map(b=>`<button data-k="ad${b}" data-admit="${b}" aria-label="Admit to bed ${b}">${b}</button>`).join('')}</div>`;
+}
+function monthStats(k){const L=stays.filter(s=>mkey(s.in)===k),D=L.filter(learned);return{L,D,med:D.length?med(D.map(s=>los(s))):null,over:D.filter(s=>los(s)>48).length,fil:L.filter(s=>ever(s,'filter')).length,tr:L.filter(s=>ever(s,'trach')).length}}
+function drawLog(){
+  const now=mkey(Date.now()),K=[mshift(now,-2),mshift(now,-1),now],L=stays.filter(s=>s.out).sort((a,b)=>b.out-a.out),q=$('find').value.trim().toLowerCase();
+  $('months').innerHTML='<h2>Past months</h2><p class="mute" style="margin-bottom:10px">Add earlier patients here so the predictions learn from them.</p>'+K.map(k=>{const m=monthStats(k),n=m.L.length;
+    return`<div class="mon"><span><b>${mname(k)}</b><small>${n?`${n} patient${n===1?'':'s'}${m.med?`, median ${dur(m.med)}, ${m.over} over 48 h`:''}${m.fil?`, ${m.fil} on RRT`:''}${m.tr?`, ${m.tr} tracheostomy`:''}`:'Nothing entered yet'}</small></span><button data-k="mo${k}" data-past="${k}">Add</button></div>`}).join('');
+  const P=stays.filter(s=>K.slice(0,2).includes(mkey(s.in))),days=(new Date(+now.slice(0,4),+now.slice(5)-1,1)-new Date(+K[0].slice(0,4),+K[0].slice(5)-1,1))/864e5,mn=MONTH[+now.slice(5)-1],from=MONTH[+K[0].slice(5)-1]+' and '+MONTH[+K[1].slice(5)-1];
+  if(P.length>=10){const r=P.length/Math.round(days),mean=P.reduce((t,s)=>t+los(s),0)/P.length,lam=r*mean/24,dim=new Date(+now.slice(0,4),+now.slice(5),0).getDate();
+    $('look').innerHTML=`<h2>Outlook for ${mn}</h2><p class="mute">If ${mn} runs like ${from}.</p><div class="stats"><div><div class="num">${Math.round(r*dim)}</div>admissions</div><div><div class="num">${lam.toFixed(lam<10?1:0)}</div>beds used on an average day</div><div><div class="num">${Math.ceil(lam+1.28*Math.sqrt(lam))}</div>beds on a busy day, about 1 in 10</div></div><p class="mute" style="font-size:12px;margin-top:12px">Based on ${P.length} stays. Only right if every patient from both months has been entered.</p>`}
+  else $('look').innerHTML=`<h2>Outlook for ${mn}</h2><p class="mute">Once ${from} are in, this shows likely admissions and beds needed in ${mn}. ${P.length?`${P.length} entered so far, and it needs at least 10.`:'It needs at least 10 past stays.'}</p>`;
+  const H=q?L.filter(s=>[s.ref,surg(s.surgeon),opfull(s)].join(' ').toLowerCase().includes(q)):L,tag=(s,k,c,l)=>ever(s,k)?`<span class="tag ${c}">${l}</span>`:'';
+  $('logs').innerHTML=(H.slice(0,shown).map(s=>`<button class="stay" data-k="lg${esc(s.id)}" data-edit="${esc(s.id)}"><span class="num">${dur(los(s))}</span><span><b>${esc(s.ref)}</b>, ${esc(opfull(s))}<small>${esc(surg(s.surgeon))}. ${DEST[s.dest]||'Left'} ${stamp(s.out)}${s.pred?`. Predicted ${dur(s.pred.m)}`:''}</small>${tag(s,'norad','kn','CVS support')}${MCS.map(k=>mcsAt(s,k)?`<span class="tag kn">${k.toUpperCase()} ${PP[mcsAt(s,k)]}</span>`:'').join('')}${tag(s,'filter','kf','RRT')}${tag(s,'trach','kt','Tracheostomy')}</span></button>`).join('')+(H.length>shown?'<button id="more" class="link">Show more</button>':''))||`<p class="mute" style="padding:14px 0">${L.length?'No stays match that search.':'No completed stays yet. They appear here when you tap To ward or add a past patient.'}</p>`;
+  $('exp').disabled=!stays.length;
+}
+function drawModel(){
+  const n=M0.n,c=crossCheck(),K=stays.filter(s=>learned(s)&&s.pred),b=M1.b;
+  $('mhead').textContent=n?`Learning from ${n} completed stay${n===1?'':'s'}`:'Starting from national figures';
+  $('msub').textContent=n<50?`It shifts towards your own practice with every completed stay. Treat predictions as rough until about 50 are in.${n<20?' Add past months in the Log to get there sooner.':''}`:'Predictions now lean mainly on your own unit’s data.';
+  const st=(a,l)=>`<div><div class="num">${a}</div>${l}</div>`;
+  $('mstats').innerHTML=c?st(dur(c.miss),'typical miss when tested on your own stays')+st(Math.round(c.hit*100)+'%','fell in the predicted range (aim: 80%)')+st(c.n,'stays tested'):K.length?st(dur(med(K.map(s=>Math.abs(los(s)-s.pred.m)))),'typical miss so far')+st(`${K.filter(s=>{const h=los(s);return h>=s.pred.lo&&h<=s.pred.hi}).length}/${K.length}`,'fell in the predicted range'):'';
+  const cnt=f=>stays.filter(s=>learned(s)&&f(s)).length,pl=n=>`${n} stay${n===1?'':'s'}`,R=cfg.procs.map(p=>({p,h:p.hours*Math.exp(M0.b[0]+M0.b[M0.ix['p:'+p.id]])})),mx=Math.max(...R.map(r=>Math.max(r.h,r.p.hours)));
+  const own100=id=>{const i=M0.ix['p:'+id],V=M0.V;return Math.round(100*clamp(1-(V[0][0]+V[i][i]+2*V[0][i])/(PRIOR.unit**2+PRIOR.proc**2),0,1))};
+  const line=({p,h})=>`<button class="hb" data-k="pr${esc(p.id)}" data-proc="${esc(p.id)}"><b>${esc(p.name)}</b><span class="num">${dur(h)}</span><span class="b"><i style="width:${h/mx*100}%"></i><u style="left:calc(${p.hours/mx*100}% - 1px)"></u></span><small>${(k=>k?pl(k)+', '+own100(p.id)+'% your data':n?'No stays yet, adjusted from your other operations':'No stays yet')(cnt(s=>s.proc===p.id))}. EuroSCORE II ${p.es}%, ${p.cpb?`bypass ${p.cpb}, clamp ${p.xc}${p.dhca?`, arrest ${p.dhca}`:''} min`:'no bypass'}${p.urg&&p.urg!=='elective'?', '+uname(p.urg).toLowerCase():''}</small></button>`,has=r=>cnt(s=>s.proc===r.p.id)>0,Y=R.filter(has),N=R.filter(r=>!has(r)),op=$('procs').querySelector('details')?.open;
+  $('procs').innerHTML=Y.map(line).join('')+`<details ${op||!Y.length?'open':''}><summary>${Y.length?'No stays yet':'All operations'} (${N.length})</summary>${N.map(line).join('')}</details>`;
+  $('facs').innerHTML=[['EuroSCORE II doubled',M0.b[1]],['30 min more bypass',M0.b[2]],['30 min more cross-clamp',M0.b[3]],['20 min more deep hypothermic arrest',M0.b[11],pl(cnt(s=>s.dhca>0))+' with arrest'],['Redo surgery',M0.b[4],pl(cnt(s=>s.redo))+'. On top of what EuroSCORE II already counts'],['Endocarditis',M0.b[10],pl(cnt(s=>s.endo))+'. On top of what EuroSCORE II already counts'],['Inpatient urgent',M0.b[7],pl(cnt(s=>s.urg==='urgent'))+'. Compared with elective'],['Emergency',M0.b[8],pl(cnt(s=>s.urg==='emergency'))+'. Compared with elective'],['Salvage',M0.b[9],pl(cnt(s=>s.urg==='salvage'))+'. Compared with elective'],...[['Balloon pump pre-op',12,'iabp','pre'],['Balloon pump post-op',13,'iabp','post'],['ECMO pre-op',14,'ecmo','pre'],['ECMO post-op',15,'ecmo','post']].map(([t,i,k,w])=>[t,b[i],pl(cnt(s=>mcsAt(s,k)===w))]),['Needing renal replacement',b[5],pl(cnt(s=>ever(s,'filter')))],['Needing a tracheostomy',b[6],pl(cnt(s=>ever(s,'trach')))+'. Used in place of the RRT, balloon pump and ECMO effects']].map(([t,v,s])=>`<div class="hb"><b>${t}</b><span class="num">${times(Math.exp(v))}</span>${s?`<small>${s}</small>`:''}</div>`).join('');
+  const av=(L,k,mean)=>{const v=L.filter(s=>!isOff(s)).map(s=>s[k]).filter(isNum);return v.length<3?null:Math.round(mean?v.reduce((a,b)=>a+b)/v.length:med(v))};
+  const ra=stays.length;
+  $('nat').innerHTML=`<table><thead><tr><th style="color:var(--ink);font-weight:700">All surgery</th><th>National</th><th>Yours${ra?` (${ra})`:''}</th></tr></thead><tbody><tr><td>Redo surgery</td><td>4.7%</td><td><b>${ra<3?'–':Math.round(100*stays.filter(s=>s.redo).length/ra)+'%'}</b></td></tr></tbody></table>`+NAT.map(([t,f,cp,xc,rr,los_,mean,ar])=>{const L=stays.filter(f),n=L.length,u=(x,y)=>x==null?'–':x+y,c=(l,a,b)=>`<td>${l}</td><td>${a}</td><td><b>${b}</b></td>`;return`<table><thead><tr><th style="color:var(--ink);font-weight:700">${t}</th><th>National</th><th>Yours${n?` (${n})`:''}</th></tr></thead><tbody>${cp?`<tr>${c('Bypass',cp+' min',u(av(L,'cpb',mean),' min'))}</tr>`:''}<tr>${c('Cross-clamp',xc+' min',u(av(L,'xc',mean),' min'))}</tr>${ar?`<tr>${c('Hypothermic arrest',ar+' min',u(av(L.filter(s=>s.dhca>0),'dhca'),' min'))}</tr>`:''}<tr>${c('Needed RRT',rr+'%',n<3?'–':Math.round(L.filter(s=>ever(s,'filter')).length/n*100)+'%')}</tr><tr>${c('Hospital stay',los_+' days','–')}</tr></tbody></table>`}).join('');
+  $('gaps').innerHTML=Object.keys(GAPS).map(k=>`<button class="hb" data-k="gp${k}" data-gap="${k}"><b>${DN[k][1]}</b><span class="num">${cfg.gaps[k]} h</span><small>Tap to change</small></button>`).join('');
+  $('surgs').innerHTML=cfg.surgeons.map(s=>{const i=M0.ix['s:'+s.id],m=M0.b[i],d=1.28*Math.sqrt(M0.V[i][i]);return`<button class="hb" data-k="su${esc(s.id)}" data-surg="${esc(s.id)}"><b>${esc(s.name)} (${esc(ini(s.id))})</b><span class="num">${times(Math.exp(m))}</span><small>${pl(cnt(x=>x.surgeon===s.id))}. Likely between ${times(Math.exp(m-d))} and ${times(Math.exp(m+d))}. Tap to edit or delete</small></button>`}).join('')||'<p class="mute">None yet. Add them here or while admitting a patient.</p>';
+}
+function update(){view();refit();render();if(form&&$('c-proc')){if(!form.adding)chips();preview()}else if(sheet?.kind==='daily'&&dlg.open){get(sheet.id)?daily(sheet.id,sheet.day,sheet.round):close()}else if(sheet?.kind==='detail'&&dlg.open){const y=dlg.scrollTop,s=get(sheet.id);s&&!s.out?detail(sheet.id):close();dlg.scrollTop=y}}
+
+/* ---------- messages ---------- */
+let tt;function toast(msg,undo,more){clearTimeout(tt);const t=$('toast'),dst=dlg.open?dlg:document.body;if(t.parentNode!==dst)dst.append(t);t.replaceChildren(Object.assign(document.createElement('span'),{textContent:msg}));
+  if(undo){const b=Object.assign(document.createElement('button'),{textContent:'Undo'});b.onclick=()=>{t.hidden=true;undo()};t.append(b);if(more){const c=Object.assign(document.createElement('button'),{textContent:more[0]});c.onclick=()=>{t.hidden=true;more[1]()};t.insertBefore(c,b)}}t.hidden=false;tt=setTimeout(()=>t.hidden=true,undo?10000:4500)}
+
+/* ---------- patient actions ---------- */
+function toggle(id,k){const s=get(id),now=Date.now(),L=(s[k]||[]).map(v=>({...v})),was=s[k]||[],l=L[L.length-1];let m;
+  if(l&&!l.b){if(now-l.a<12e4)L.pop();else l.b=now;m=`${SUP[k]} ${TW[k][3]==='in'?'out':'off'} at ${stamp(now).slice(-5)}.`}else{if(l&&now-l.b<12e4)l.b=null;else L.push({a:Math.max(now,s.in),b:null});m=`${SUP[k]} ${TW[k][3]} at ${stamp(now).slice(-5)}.`}
+  commit(put(id,{[k]:L}),...(sheet?[dayPut(id,today(),{})]:[]));toast(m,()=>commit(put(id,{[k]:was})),['Change time',()=>timesSheet(id,k)])}
+const perSup=f=>Object.fromEntries(Object.keys(SUP).map(k=>[k,f(k)])),closeIv=(L,t)=>(L||[]).map(v=>v.b?v:{...v,b:Math.max(t,v.a)});
+const ward=id=>leave(id,'ward');
+function leave(id,dest){const s=get(id);if(!s||s.out)return;const out=Math.max(Date.now(),s.in+6e4),was={out:null,dest:null,...perSup(k=>s[k]||[])};
+  close();commit(put(id,{out,dest,...perSup(k=>closeIv(s[k],out))}));toast(`${s.ref}: ${DEST[dest].toLowerCase()} after ${dur((out-s.in)/HR)}.`,()=>back(id,was))}
+function back(id,was){const s=get(id);if(!s)return;const tk=new Set(active().map(x=>x.bed));let bed=s.bed;if(!bed||tk.has(bed))bed=ALL.find(b=>!tk.has(b));if(!bed)return toast('All 16 beds are taken, so there is nowhere to return this patient.');
+  const re=L=>(L||[]).map(v=>v.b===s.out?{...v,b:null}:v);close();commit(put(id,{...(was||{out:null,dest:null,...perSup(k=>re(s[k]))}),bed}));toast(`${s.ref} is back in bed ${bed}.`)}
+
+/* ---------- sheets ---------- */
+const dlg=$('dlg');
+function show(title,body,foot=''){const t=$('toast');if(dlg.contains(t))document.body.append(t);dlg.innerHTML=`<div class="dh"><h2 id="dt">${esc(title)}</h2><button data-close class="link">Close</button></div><div class="db">${body}</div>${foot}`;if(!dlg.open){t.hidden=true;dlg.showModal()}dlg.scrollTop=0;if(!t.hidden)dlg.append(t);keep()}
+function close(){form=null;sheet=null;parked=null;tret=null;inList=false;if(dlg.open)dlg.close();keep()}
+dlg.addEventListener('close',()=>{form=null;sheet=null;parked=null;tret=null;inList=false;document.body.append($('toast'));keep()});
+dlg.addEventListener('click',e=>{if(e.target===dlg&&!form)parked?surgBack():close()});
+const row=(l,v)=>`<div class="kv"><span>${l}</span><b>${v}</b></div>`;
+function detail(id){
+  const s=get(id);if(!s)return;const m=modelFor(s),p=fc(s),t=Math.max(0,los(s)),pr=proc(s.proc),b=m.b,g0=gap(s),{x}=feats(s,cfg,m.ix,m.flags),g=i=>x.find(f=>f[0]===i)?.[1]||0,f=i=>times(Math.exp(g(i)*b[i])),pct=v=>{v=Math.round(v*100);return v<1?'under 1%':v>99?'over 99%':v+'%'},given=(v,u)=>isNum(v)?v+u:'not entered';
+  sheet={kind:'detail',id,day:today()};const rt=rec(s,today()),pv=rec(s,dshift(today(),-1));
+  show('Bed '+s.bed,`<p style="font-size:17px;font-weight:700">${esc(s.ref)}</p><p class="mute">${esc(opfull(s))}, ${esc(surg(s.surgeon))}. Arrived ${stamp(s.in)}</p>
+    <h3 style="margin:18px 0 8px">What is keeping them in ICU today</h3>${boxes(s,today())}
+    <p class="mute" style="margin:10px 0;font-size:13px">${rt?`Updated ${stamp(rt.at)}.`:'Not updated yet today. Tap all that apply.'}</p>
+    <div class="acts">${!rt&&pv?`<button data-same="${esc(id)}">Same as day before</button>`:''}<button data-daily="${esc(id)}">Other days</button></div>
+    <h3 style="margin:22px 0 2px">Support times</h3>${timeline(s)}
+    <p style="margin-top:18px">Likely out</p><p class="num" style="font-size:27.5px">${when(s.in+p.m*HR)}</p>
+    <p class="mute" style="margin:6px 0 14px">Total stay about ${dur(p.m)}. 8 in 10 similar patients leave between ${dur(p.lo)} and ${dur(p.hi)}.${g0?` Assumes at least ${g0} h more, for what they still need.`:''}</p>
+    ${row('Chance of leaving in the next 24 h',pct(1-p.stay(t+24)))}${row('Chance of still being here in 48 h',pct(p.stay(t+48)))}${s.pred?row('Predicted on arrival',dur(s.pred.m)):''}${['norad',...MCS].map(k=>s[k]?.length?row(SUP[k]+', total',dur(hoursOn(s,k))):'').join('')}${s.filter?.length?row('Renal replacement, total',dur(hoursOn(s,'filter'))):''}${s.trach?.length?row('Tracheostomy, total',dur(hoursOn(s,'trach'))):''}
+    ${sumDays(s).length?'<h3 style="margin:20px 0 6px">Days recorded</h3>'+sumDays(s).map(([l,n])=>row(l,n+(n===1?' day':' days'))).join(''):''}
+    <h3 style="margin:20px 0 6px">What drives this</h3>
+    ${row('Usual stay, '+esc(pr.name)+(s.opText?' (closest match)':''),dur(pr.hours*Math.exp(b[0]+(b[m.ix['p:'+s.proc]]||0))))}${s.redo?row('Redo surgery',f(4)):''}${s.endo?row('Endocarditis',f(10)):''}${row('EuroSCORE II, '+given(s.es,'%'),f(1))}${isOff(s)?row('Off pump','no pump times'):row('Bypass, '+given(s.cpb,' min'),f(2))+row('Cross-clamp, '+given(s.xc,' min'),f(3))+(s.dhca!=null||pr.dhca?row('Deep hypothermic arrest, '+given(s.dhca,' min'),f(11)):'')+(s.acp>0?row('ACP, '+s.acp+' min','not used'):'')}${row(esc(surg(s.surgeon)),times(Math.exp(b[m.ix['s:'+s.surgeon]]||0)))}${[7,8,9].some(g)?row(uname(s.urg)+', compared with usual',times(Math.exp([7,8,9].reduce((t,i)=>t+g(i)*b[i],0)))):''}${[[12,'IABP, pre-op'],[13,'IABP, post-op'],[14,'ECMO, pre-op'],[15,'ECMO, post-op']].map(([i,l])=>g(i)?row(l,f(i)):'').join('')}${g(5)?row('Needed RRT',f(5)):''}${g(6)?row('Tracheostomy',f(6)):''}
+    <div class="acts" style="margin-top:20px"><button data-move="${esc(id)}">Move bed</button><button data-edit="${esc(id)}">Edit details</button><button data-other="${esc(id)}">Other outcome</button></div>`,
+    `<div class="foot"><div><small>In ICU</small><span class="num">${dur(t)}</span></div><button class="pri" data-ward="${esc(id)}">To ward now</button></div>`);
+}
+/* when each support started, stopped and restarted. tret is the page to go back to */
+const TW={iabp:['Inserted','Removed','Reinserted','in'],ecmo:['Started','Stopped','Restarted','on'],norad:['Started','Stopped','Restarted','on'],filter:['Started','Stopped','Restarted','on'],trach:['Inserted','Removed','Reinserted','in']};let tret=null;
+function timeline(s){return Object.keys(SUP).map(k=>{const L=s[k]||[],[a,b,c,on]=TW[k];return`<div class="tl"><div><b>${SUP[k]}${MCS.includes(k)&&mcsAt(s,k)?', '+PP[mcsAt(s,k)]:''}</b>${L.map((v,i)=>`<small>${i?c:a} ${stamp(v.a)}${v.b?'':`, still ${on}`}</small>${v.b?`<small>${b} ${stamp(v.b)}</small>`:''}`).join('')||'<small>No times recorded</small>'}</div><button data-times="${esc(s.id)}" data-k="${k}" aria-label="${L.length?'Edit':'Add'} ${SUP[k]} times">${L.length?'Edit':'Add'}</button></div>`}).join('')}
+const ivRow=(k,v={})=>`<div class="iv" data-iv="${k}" data-a="${v.a||''}" data-b="${v.b||''}"><label><span></span><input type="datetime-local" value="${toLocal(v.a)}"></label><label><span></span><input type="datetime-local" value="${toLocal(v.b)}"></label><button data-rmiv aria-label="Remove this period">×</button></div>`;
+function ivLabels(){for(const k in SUP){const w=$('iv-'+k);if(!w)continue;const L=w.querySelectorAll('.iv');L.forEach((r,i)=>{const x=r.querySelectorAll('span');x[0].textContent=TW[k][i?2:0];x[1].textContent=TW[k][1]});dlg.querySelector(`[data-addiv="${k}"]`).textContent=L.length?(TW[k][3]==='in'?'Add a reinsertion':'Add a restart'):'Add a time'}}
+function timesSheet(id,only){const s=get(id),K=only?[only]:Object.keys(SUP);tret=sheet?{...sheet}:null;sheet=null;
+  show(only?SUP[only]:'Support times',`<p class="mute" style="margin-bottom:14px">${s.bed&&!s.out?`Bed ${s.bed}, `:''}${esc(s.ref)}. Arrived ${stamp(s.in)}. ${only&&TW[only][3]==='in'?'Leave Removed empty while it is still in.':'Leave Stopped empty while it is still on.'}</p>${K.map(k=>`<div class="f">${only?'':`<div class="l">${SUP[k]}</div>`}<div id="iv-${k}">${(s[k]?.length?s[k]:only?[{}]:[]).map(v=>ivRow(k,v)).join('')}</div><button data-addiv="${k}"></button></div>`).join('')}<div class="err" id="iv-err"></div>`,`<div class="foot"><span></span><button class="pri" data-ivok="${esc(id)}">Save</button></div>`);ivLabels()}
+function addIv(k){const w=$('iv-'+k),l=w.lastElementChild,e=$('iv-err');e.textContent='';if(l){const[a,b]=l.querySelectorAll('input');if(!a.value||!b.value){e.textContent=!a.value?`Enter when it was ${TW[k][0].toLowerCase()} first.`:`Enter when it was ${TW[k][1].toLowerCase()} first.`;(a.value?b:a).focus();return}}
+  w.insertAdjacentHTML('beforeend',ivRow(k));ivLabels();w.lastElementChild.querySelector('input').focus()}
+function timesBack(){const r=tret;tret=null;const s=r&&get(r.id);if(!s||s.out&&r.kind==='detail')return close();sheet=null;r.kind==='daily'?daily(r.id,r.day,r.round):detail(r.id)}
+function timesOk(id){const s=get(id),now=Date.now(),out={},end=s.out||now,rd=(el,old)=>!el.value?null:old&&el.value===toLocal(+old)?+old:new Date(el.value).getTime();let er='';
+  for(const k in SUP)if($('iv-'+k))out[k]=[];
+  for(const r of dlg.querySelectorAll('[data-iv]')){const k=r.dataset.iv,w=TW[k],[i,j]=r.querySelectorAll('input');let a=rd(i,r.dataset.a),b=rd(j,r.dataset.b);if(!a&&!b)continue;if(a&&a<s.in&&toLocal(a)===toLocal(s.in))a=s.in;
+    if(!a)er=`Enter when it was ${w[0].toLowerCase()}.`;else if(a<s.in&&a!==+r.dataset.a)er=`${w[0]} is before they arrived in ICU (${stamp(s.in)}). If it was already ${w[3]}, use the arrival time.`;else if(a>end+6e4||b&&b>end+6e4)er='A time is later than '+(s.out?'the patient left.':'now.');else if(b&&b<=a)er=`${w[1]} must be after ${w[0].toLowerCase()}.`;else if(!b&&s.out)er=`This patient has left, so enter when it was ${w[1].toLowerCase()}, or when they left.`;out[k].push({a,b})}
+  for(const k in out){out[k].sort((x,y)=>x.a-y.a);if(!er&&out[k].some((v,i)=>i&&(!out[k][i-1].b||out[k][i-1].b>v.a)))er=SUP[k]+' times overlap.'}
+  if(er){$('iv-err').textContent=er;$('iv-err').scrollIntoView({block:'nearest'});return}
+  const had={...s.had},days={},old={had:s.had||{}};
+  for(const k in out){old[k]=s[k]||[];if(!out[k].length&&s[k]?.length)had[k]=false;const on=(L,d)=>onDay({...s,[k]:L,days:null},k,d); // a day ticked by hand gives way where the new times say otherwise
+    for(const d in s.days||{}){const v=s.days[d]?.[k];if(typeof v==='boolean'&&on(s[k],d)!==on(out[k],d)){(days[d]??={})[k]=null;((old.days??={})[d]??={})[k]=v}}}
+  const back=()=>commit(put(id,old));commit(put(id,{...out,had,...(Object.keys(days).length?{days}:{})}));timesBack();toast('Times saved.',back)}
+const sumDays=s=>DAILY.map(([k,l])=>[l,nDays(s,k)]).filter(x=>x[1]);
+function boxes(s,day){const now=day===today()&&!s.out,r=rec(s,day),none=r&&!DAILY.some(([k])=>now&&TIMER.includes(k)?openIv(s,k):onDay(s,k,day));
+  return`<div class="nine">${DAILY.map(([k,l])=>{const live=now&&TIMER.includes(k),o=live?openIv(s,k):null,v=live?!!o:onDay(s,k,day),L=live&&!o&&s[k]?.length&&onDay(s,k,day)?s[k][s[k].length-1]:null;return`<button ${live?`data-tog="${k}"`:`data-day="${k}"`} data-id="${esc(s.id)}" aria-pressed="${v}">${l}${live?`<small>${o?(TW[k][3]==='in'?'In ':'On ')+short((Date.now()-o.a)/HR):L?TW[k][1]+' '+stamp(L.b).slice(-5):'Off'}</small>`:''}</button>`}).join('')}<button data-none="${esc(s.id)}" aria-pressed="${!!none}" ${r&&!none?'disabled':''}>None of these</button></div>`}
+function daily(id,day,round){const s=get(id);if(!s)return;const D=daysOf(s);day=D.includes(day)?day:D[D.length-1];const now=day===today()&&!s.out,r=rec(s,day),prev=rec(s,dshift(day,-1)),y=dlg.open&&sheet?.kind==='daily'&&sheet.id===id?dlg.scrollTop:0,x0=$('dayrow')?.scrollLeft;
+  const same=sheet?.kind==='daily'&&sheet.id===id;sheet={kind:'daily',id,day,round};
+  const G=D.slice(-14);
+  show(s.bed&&!s.out?`Bed ${s.bed}, ${s.ref}`:s.ref,`<p class="mute" style="margin-bottom:12px">${esc(opfull(s))}. ICU day ${D.indexOf(day)+1}.</p>
+    ${D.length>1?`<div class="dayrow" id="dayrow">${D.map(d=>`<button data-pickday="${d}" data-id="${esc(id)}" aria-pressed="${d===day}">${d===today()?'Today':dname(d)}${rec(s,d)?' \u2713':''}</button>`).join('')}</div>`:''}
+    ${boxes(s,day)}
+    <p class="mute" style="margin:12px 0;font-size:13px">${r?`Updated ${stamp(r.at)}.`:'Not updated yet. Tap all that apply.'}${now?' CVS support, IABP, ECMO, RRT and trachy start and stop their timers.':''}</p>
+    <div class="acts">${!r&&prev?`<button data-same="${esc(id)}">Same as day before</button>`:''}<button data-times="${esc(id)}">Edit support times</button></div>
+    ${D.length>1?`<h3 style="margin:22px 0 4px">Day by day</h3><div class="scroll"><table class="grid"><thead><tr><th></th>${G.map(d=>`<th>${dname(d)}</th>`).join('')}</tr></thead><tbody>${DAILY.map(([k,l])=>`<tr><td>${k==='filter'?'RRT':l}</td>${G.map(d=>{const v=onDay(s,k,d);return`<td>${v||rec(s,d)?`<i class="${v?'':'no'}" role="img" aria-label="${v?'Yes':'No'}"></i>`:''}</td>`}).join('')}</tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:12px;margin-top:6px">Dark: yes. Pale: no. Blank: not recorded.</p>`:''}`,
+    round?`<div class="foot"><div><small>Daily update</small><span class="num">${round.i+1} of ${round.ids.length}</span></div><button class="pri" id="r-next">${round.i+1<round.ids.length?'Next patient':'Finish'}</button></div>`:`<div class="foot"><span class="mute">${r?'Saved':''}</span><button class="ink" data-close>Done</button></div>`);
+  const w=$('dayrow');if(w)w.scrollLeft=same&&x0!=null&&day!==D[D.length-1]?x0:w.scrollWidth;const gr=dlg.querySelector('.scroll');if(gr)gr.scrollLeft=gr.scrollWidth;dlg.scrollTop=y}
+const dayPut=(id,day,v)=>put(id,{days:{[day]:{...v,at:Date.now()}}});
+function dayTap(id,k){const s=get(id),d=sheet.day,v=!onDay(s,k,d),ops=[dayPut(id,d,{[k]:TIMER.includes(k)?v:v?Date.now():null})];commit(...ops)}
+function daySame(id){const s=get(id),d=sheet.day,p=rec(s,dshift(d,-1)),v={};for(const[k]of DAILY)if(!TIMER.includes(k))v[k]=p[k]?Date.now():null;commit(dayPut(id,d,v))}
+function startRound(){const A=active().sort((a,b)=>a.bed-b.bed),L=A.filter(due),ids=(L.length?L:A).map(s=>s.id);if(ids.length){sheet=null;daily(ids[0],today(),{ids,i:0})}}
+function nextRound(){$('toast').hidden=true;const r=sheet.round;let i=r.i+1;while(i<r.ids.length&&(!get(r.ids[i])||get(r.ids[i]).out))i++;if(i<r.ids.length){sheet=null;return daily(r.ids[i],today(),{ids:r.ids,i})}const n=active().filter(due).length;close();toast(n?`Round finished. ${n} patient${n===1?'':'s'} not updated.`:'Round finished. Everyone is updated for today.')}
+function otherOut(id){const s=get(id);sheet=null;show('Where is the patient going?',`<p class="mute" style="margin-bottom:14px">${esc(s.ref)}, bed ${s.bed}. This records the time now. You can correct it in the Log.</p><div class="acts">${['hdu','icu','died'].map(d=>`<button data-leave="${d}" data-id="${esc(id)}">${DEST[d]}</button>`).join('')}</div>`)}
+function moveBed(id){const s=get(id),tk=new Set(active().map(x=>x.bed));sheet=null;show('Move '+s.ref,`<p class="mute" style="margin-bottom:14px">Now in bed ${s.bed}. Choosing a grey bed swaps the two patients.</p><div class="g8">${ALL.map(b=>`<button data-to="${b}" data-id="${esc(id)}" class="${tk.has(b)?'tk':''}" ${b===s.bed?'disabled':''}>${b}</button>`).join('')}</div>`)}
+function syncSheet(){const n=queue.length,bad=queue.filter(o=>o.bad).length;sheet=null;show('Saving',LOCAL?'<p>Everything is kept on this device only.</p>':`<p>${n?`${n} change${n===1?' is':'s are'} saved on this device and waiting to send.`:live?'Everything is saved to your account.':'Showing the copy on this device. It will update when the connection returns.'}</p>${bad?`<p class="red" style="margin-top:10px">${bad} ${bad===1?'was':'were'} not accepted. This can mean you have view-only access or storage is full.</p>`:''}${diskOK?'':'<p class="red" style="margin-top:10px">This device is not letting the app keep a copy, so keep it open until everything has sent.</p>'}<p class="mute" style="margin-top:10px">Keep using the board without signal. Changes are sent in order once you are back online.</p>${n?`<div class="acts" style="margin-top:16px"><button id="send">Try now</button>${bad?'<button id="drop">Discard the refused changes</button>':''}</div>`:''}`)}
+
+/* ---------- admit, edit and past-patient form: state lives in `form`, and survives closing the app ---------- */
+function openForm(f){
+  form=f;sheet=null;const past=f.mode!=='in',quick=past&&!f.id,tk=new Set(active().filter(s=>s.id!==f.id).map(s=>s.bed));
+  const num=(k,l,st)=>`<div class="f"><label for="f-${k}">${l}</label><div class="step"><button type="button" data-step="${k}" data-by="-${st}" aria-label="${l}, ${st} less">−</button><input id="f-${k}" inputmode="decimal" autocomplete="off" value="${esc(f[k])}"><button type="button" data-step="${k}" data-by="${st}" aria-label="${l}, ${st} more">+</button></div><div class="err" id="e-${k}"></div></div>`;
+  const now=mkey(Date.now()),mons=Array.from({length:12},(_,i)=>mshift(now,-i));
+  show(f.id?'Edit stay':past?'Add past patient':'Admit patient',`
+    ${quick?`<div class="f"><label for="f-month">Month</label><select id="f-month">${mons.map(k=>`<option value="${k}" ${k===f.month?'selected':''}>${mname(k)}</option>`).join('')}</select></div><div class="two"><div class="f"><label for="f-inD">Arrived in ICU</label><select id="f-inD"></select><input id="f-inT" type="time" aria-label="Arrival time" value="${esc(f.inT)}" style="margin-top:8px"></div><div class="f"><label for="f-outD">Left ICU</label><select id="f-outD"></select><input id="f-outT" type="time" aria-label="Leaving time" value="${esc(f.outT)}" style="margin-top:8px"></div></div><div class="err" id="e-in" style="margin:-10px 0 14px"></div><div class="err" id="e-out" style="margin:-10px 0 14px"></div>`:''}
+    <div class="two">${past?'':`<div class="f"><label for="f-bed">Bed</label><select id="f-bed">${ALL.map(b=>`<option value="${b}" ${tk.has(b)?'disabled':''} ${b===+f.bed?'selected':''}>${b}${tk.has(b)?' (taken)':''}</option>`).join('')}</select></div>`}<div class="f" ${past?'style="grid-column:1/-1"':''}><label for="f-ref">Patient</label><input id="f-ref" maxlength="40" autocomplete="off" value="${esc(f.ref)}"></div></div>
+    <p class="mute" style="margin:-10px 0 4px;font-size:12px">Use initials or a code, not a full name or NHS number.</p><div class="err" id="e-ref"></div>
+    <div class="f" style="margin-top:16px"><div class="l">Operation</div><div class="chips" id="c-proc"></div><div id="w-proc"></div><div class="err" id="e-proc"></div></div>
+    <div class="f"><div class="l">Urgency</div><div class="chips" id="c-urg"></div><div class="err" id="e-urg"></div></div>
+    <div class="two"><div class="f"><div class="l">Previous heart surgery</div><div class="chips" id="c-redo"></div></div><div class="f"><div class="l">Endocarditis</div><div class="chips" id="c-endo"></div></div></div>
+    <div class="f"><div class="l">Surgeon</div><div class="chips" id="c-surg"></div><div class="err" id="e-surgeon"></div></div>
+    ${num('es','EuroSCORE II (%)',.5)}<p class="mute" id="es-band" style="margin:-12px 0 10px;font-size:12px"></p><button type="button" id="es-work" style="margin-bottom:18px">Work out the EuroSCORE</button><div class="f"><div class="l">Bypass</div><div class="chips" id="c-off"></div></div><div class="two" id="pump">${num('cpb','Bypass (min)',5)}${num('xc','Clamp (min)',5)}<div style="grid-column:1/-1">${num('dhca','Deep hypothermic arrest (min)',5)}${num('acp','Antegrade cerebral perfusion, ACP (min)',5)}</div></div>
+    <div class="f"><div class="l">Balloon pump (IABP)</div><div class="chips" id="c-iabpAt"></div></div><div class="f"><div class="l">ECMO</div><div class="chips" id="c-ecmoAt"></div><p class="mute" style="font-size:12px;margin-top:6px">When it was put in. Post-op includes in theatre.${past||f.id?'':' The timer starts on arrival. If it is already out, clear its time afterwards on the patient.'}</p></div>
+    ${f.id&&!past?'':`<div class="f"><div class="l">${past?'Needed during the stay':'On arrival'}</div><div class="chips" id="c-sup"></div></div>`}
+    ${quick?'':`<div class="f"><label for="f-in">Arrived in ICU</label>${!f.id&&!f.in?'<div id="nowrow" class="hrow"><span>Now, timed when you tap Admit</span><button type="button" id="settime">Change</button></div>':''}<input id="f-in" type="datetime-local" value="${esc(f.in)}" ${!f.id&&!f.in?'hidden':''}><div class="err" id="e-in"></div></div>`}
+    ${past&&f.id?`<div class="f"><label for="f-out">Left ICU</label><input id="f-out" type="datetime-local" value="${esc(f.out)}"><div class="err" id="e-out"></div></div>`:''}
+    ${past?'<div class="f"><div class="l">Went to</div><div class="chips" id="c-dest"></div></div>':''}
+    ${f.id?`<div class="acts">${past?`<button type="button" data-back="${esc(f.id)}">Undo discharge</button><button type="button" data-times="${esc(f.id)}">Support times</button><button type="button" data-daily="${esc(f.id)}">Daily record</button>`:''}<button type="button" data-del="${esc(f.id)}">Delete stay</button></div>`:''}`,
+    `<div class="foot"><div><small id="pl">Predicted stay</small><span class="num" id="pv">–</span><small id="pr"></small></div><div class="acts">${quick?'<button id="f-next">Save, add next</button>':''}<button class="pri" id="f-save">${f.id||past?'Save':'Admit'}</button></div></div>`);
+  if(quick)dayLists();chips();preview();
+}
+function dayLists(){const f=form,y=+f.month.slice(0,4),m=+f.month.slice(5)-1,today=toLocal(Date.now()).slice(0,10),ds=(d,i)=>{const t=toLocal(d.getTime()).slice(0,10);return t<=today?`<option value="${t}">${WD[d.getDay()]} ${d.getDate()} ${MO[d.getMonth()]}${i>=0?i?` (+${i})`:' (same day)':''}</option>`:''};
+  $('f-inD').innerHTML='<option value="">Choose day</option>'+Array.from({length:new Date(y,m+1,0).getDate()},(_,i)=>ds(new Date(y,m,i+1),-1)).join('');$('f-inD').value=f.inD;if($('f-inD').value!==f.inD)f.inD='';
+  const a=f.inD?new Date(f.inD+'T12:00'):null;$('f-outD').innerHTML='<option value="">Choose day</option>'+(a?Array.from({length:121},(_,i)=>ds(new Date(a.getFullYear(),a.getMonth(),a.getDate()+i,12),i)).join(''):'');$('f-outD').disabled=!a;$('f-outD').value=f.outD;if($('f-outD').value!==f.outD)f.outD=''}
+function chips(){const c=(l,k,on=o=>form[k]===o.id)=>l.map(o=>`<button type="button" data-pick="${k}" data-v="${esc(o.id)}" aria-pressed="${on(o)}">${esc(o.name)}</button>`).join('');
+  const sel=cfg.procs.find(p=>p.id===form.proc);
+  const own='<button type="button" id="writeop">Write it in</button>';$('c-proc').hidden=!!form.write;if(!form.write)$('w-proc').innerHTML='';else if(!$('f-opText'))drawWrite();
+  $('c-proc').innerHTML=form.write?'':sel&&!form.all?c([sel],'proc')+'<button type="button" class="link" id="allops">Change</button>'+own:own+GROUPS.map(([g])=>{const L=cfg.procs.filter(p=>grp(p)===g);return L.length?`<div class="gl">${g}</div>`+c(L,'proc'):''}).join('');
+  $('c-off').innerHTML=c([{id:'',name:'On pump'},{id:'1',name:'Off pump'}],'off');$('pump').hidden=!!form.off;$('c-endo').innerHTML=c([{id:'',name:'No'},{id:'1',name:'Yes'}],'endo');$('c-urg').innerHTML=c(URGS,'urg');$('c-redo').innerHTML=c([{id:'',name:'First time'},{id:'1',name:'Redo'}],'redo');
+  $('c-surg').innerHTML=c(cfg.surgeons,'surgeon')+(form.adding?'':'<button type="button" id="newsurg">+ Add surgeon</button>'+(cfg.surgeons.length?'<button type="button" class="link" id="surg-edit">Edit</button>':''));
+  if(form.adding){const d=document.createElement('div');d.className='f';d.style.cssText='display:flex;gap:8px;width:100%;margin:0';d.innerHTML='<input id="f-ns" maxlength="40" placeholder="Name or initials" aria-label="New surgeon" autocomplete="off"><button type="button" class="ink" id="ns-ok">Add</button>';$('c-surg').append(d)}
+  if($('c-sup'))$('c-sup').innerHTML=c(Object.entries(SUP).filter(([k])=>!MCS.includes(k)).map(([id,name])=>({id,name})),'sup',o=>form.sup.includes(o.id));
+  for(const k of MCS)$('c-'+k+'At').innerHTML=c([{id:'',name:'None'},{id:'pre',name:'Pre-op'},{id:'post',name:'Post-op'}],k+'At');
+  if($('c-dest'))$('c-dest').innerHTML=c(Object.entries(DEST).map(([id,name])=>({id,name})),'dest');
+  const p=cfg.procs.find(x=>x.id===form.proc);for(const k of['es','cpb','xc','dhca'])$('f-'+k).placeholder=p?k==='dhca'?p.dhca?'usual '+p.dhca:'none':(k==='es'?'usual ':'~')+p[k]:'';$('f-acp').placeholder='not entered'}
+function drawWrite(){const o=p=>`<option value="${esc(p.id)}" ${p.id===form.proc?'selected':''}>${esc(p.name)}</option>`;
+  $('w-proc').innerHTML=`<input id="f-opText" maxlength="80" autocomplete="off" aria-label="Operation, in your own words" placeholder="Type the operation" value="${esc(form.opText)}"><label for="f-proc" style="display:block;margin:12px 0 7px;font-weight:700">Predict as</label><select id="f-proc">${GROUPS.map(([g])=>{const L=cfg.procs.filter(p=>grp(p)===g);return L.length?`<optgroup label="${g}">${L.map(o).join('')}</optgroup>`:''}).join('')}</select><p class="mute" style="font-size:12px;margin:6px 0 10px">The closest listed operation sets the forecast. Change it if it is wrong.</p><button type="button" id="listop">Choose from the list</button>`}
+/* operations that are normally off pump switch it on by themselves; CABG and Off-pump CABG swap to match */
+function autoOff(){const z=proc(form.proc).cpb===0;if(z&&!form.off){form.off='1';form.offAuto=true}else if(!z&&form.offAuto){form.off='';form.offAuto=false}}
+function pickOff(){form.offAuto=false;const to=form.off?'opcab':'cabg';if(form.proc===(form.off?'cabg':'opcab')&&cfg.procs.some(p=>p.id===to)){form.proc=to;if($('f-proc'))$('f-proc').value=to}}
+const otherOp=()=>(cfg.procs.find(p=>p.id==='other')||cfg.procs[cfg.procs.length-1]).id;
+function typedOp(){const t=form.opText;if(!form.baseSet){form.proc=opFor(t)?.id||otherOp();$('f-proc').value=form.proc} // the words themselves can also say redo or endocarditis
+  if(/^\s*redo\b/i.test(t))form.redo='1';if(/endocard/i.test(t))form.endo='1';autoOff();if(/off.?pump/i.test(t)){form.off='1';form.offAuto=false}chips()}
+const cleanOp=t=>t.trim().replace(/^redo[\s-]*/i,'').replace(/^./,c=>c.toUpperCase());
+const val=k=>{const v=String(form[k]??'').trim().replace(',','.');return v===''?null:+v};
+const inputs=()=>({id:form.id,proc:form.proc,surgeon:form.surgeon,urg:form.urg||null,redo:!!form.redo,endo:!!form.endo,es:val('es'),off:!!form.off||val('cpb')===0,cpb:form.off?0:val('cpb'),xc:form.off||val('cpb')===0?0:val('xc'),iabpAt:form.iabpAt||null,ecmoAt:form.ecmoAt||null,dhca:form.off||val('cpb')===0?0:val('dhca'),acp:form.off||val('cpb')===0?0:val('acp')});
+const span=()=>{const f=form;if(f.id)return[f.in?new Date(f.in).getTime():null,f.out?new Date(f.out).getTime():null];return[f.inD&&f.inT?new Date(f.inD+'T'+f.inT).getTime():null,f.outD&&f.outT?new Date(f.outD+'T'+f.outT).getTime():null]};
+function preview(){const e=val('es');$('es-band').textContent=e===null||!(e>0)?'Guideline bands: low under 4%, high over 8%.':e<4?'Low risk (under 4%).':e<=8?'Intermediate risk (4 to 8%).':'High risk (over 8%).';const past=form.mode!=='in';if(past){const[a,b]=span();$('pl').textContent='ICU stay';$('pv').textContent=a&&b&&b>a?dur((b-a)/HR):'–';$('pr').textContent=form.added?`${form.added} added`:'';return}
+  if(!form.proc){$('pv').textContent='–';$('pr').textContent='Choose an operation';return}
+  const s=inputs(),m=form.id&&get(form.id)?modelFor(get(form.id),false):M0,p=predict(m,s);$('pv').textContent=dur(p.m);$('pr').textContent=`Range ${dur(p.lo)} to ${dur(p.hi)}`}
+function submit(next){
+  const f=form,past=f.mode!=='in',quick=past&&!f.id,E={},s=inputs(),now=Date.now(),old=f.id&&get(f.id);
+  if(!f.ref.trim())E.ref='Enter initials or a code.';if(f.write&&!cleanOp(f.opText))E.proc='Type the operation, or choose from the list.';else if(!f.proc)E.proc='Choose an operation.';if(!f.urg)E.urg='Choose the urgency.';if(!f.surgeon)E.surgeon='Choose or add a surgeon.';
+  if(s.es!==null&&!(s.es>=.1&&s.es<=100))E.es='Enter a percentage up to 100.';
+  for(const k of['cpb','xc'])if(s[k]!==null&&!(s[k]>=0&&s[k]<=900))E[k]='Enter minutes, 0 to 900.';if(!E.cpb&&!E.xc&&s.cpb!==null&&s.xc>s.cpb)E.xc='Clamp time is longer than bypass time.';
+  if(s.dhca!==null&&!(s.dhca>=0&&s.dhca<=300))E.dhca='Enter minutes, 0 to 300.';else if(s.cpb!==null&&s.dhca>s.cpb)E.dhca='Arrest time is longer than bypass time.';if(s.acp!==null&&!(s.acp>=0&&s.acp<=300))E.acp='Enter minutes, 0 to 300.';else if(s.cpb!==null&&s.acp>s.cpb)E.acp='ACP time is longer than bypass time.';
+  const keepS=(k,v)=>v&&old&&f[k]===toLocal(old[k])?old[k]:v,sp=past?span():[f.in?new Date(f.in).getTime():null,null]; // keep seconds when untouched
+  const tin=keepS('in',sp[0])??(f.id||past?null:now),out=past?keepS('out',sp[1]):null;
+  if(!tin)E.in='Enter when the patient arrived.';else if(tin>now+6e4)E.in='The arrival time is in the future.';
+  if(past&&!E.in)if(!out)E.out='Enter when the patient left.';else if(out<=tin)E.out='Leaving must be after arrival.';else if(out>now+6e4)E.out='The leaving time is in the future.';
+  if(!past&&active().some(x=>x.bed===+f.bed&&x.id!==f.id))E.ref=`Bed ${f.bed} has just been taken. Choose another.`;
+  if(quick&&!E.ref&&!E.in&&stays.some(x=>x.ref===f.ref.trim()&&x.in===tin))E.ref='This patient is already in the log with that arrival time.';
+  for(const k of['in','out','ref','proc','urg','surgeon','es','cpb','xc','dhca','acp'])if($('e-'+k))$('e-'+k).textContent=E[k]||'';
+  const bad=['in','out','ref','proc','urg','surgeon','es','cpb','xc','dhca','acp'].find(k=>E[k]);if(bad){$('e-'+bad).scrollIntoView({block:'center'});return}
+  const d={ref:f.ref.trim(),proc:s.proc,opText:f.write?cleanOp(f.opText):null,surgeon:s.surgeon,urg:s.urg,redo:s.redo,endo:s.endo,off:s.off,es:s.es,cpb:s.cpb,xc:s.xc,dhca:s.dhca,acp:s.acp,in:tin,out,dest:past?f.dest:null,bed:past?(old?.bed??null):+f.bed};
+  const has=k=>MCS.includes(k)?!!f[k+'At']:f.sup.includes(k);
+  for(const k of MCS){const now=f[k+'At'],was=old?mcsAt(old,k):'';d[k+'At']=old&&now===was?old[k+'At']??null:now||null; // untouched: keep as it was, so one put in during the stay is not recorded as there on arrival
+    if(old&&!past&&now!==was){if(!now){d[k]=[];d.had={...old.had,...d.had,[k]:false}}else if(!old[k]?.length)d[k]=[{a:tin,b:null}]}}
+  if(!f.id&&!past){for(const k in SUP)d[k]=has(k)?[{a:tin,b:null}]:[]}
+  if(past){d.had=perSup(has);if(old)for(const k in SUP)if(!d.had[k])d[k]=[];else if(old[k]?.length)d[k]=old[k].map(v=>v.b===old.out||v.b>out?{...v,b:Math.max(out,v.a)}:v)}
+  const changed=!old||['proc','surgeon','urg','es','cpb','xc','dhca','iabpAt','ecmoAt'].some(k=>(old[k]??null)!==d[k])||!!old.redo!==d.redo||!!old.endo!==d.endo;
+  if(changed&&(!past||old?.pred)){const m=old?modelFor(old,false):M0,p=predict(m,s);d.pred={m:+p.m.toFixed(1),lo:+p.lo.toFixed(1),hi:+p.hi.toFixed(1),n:m.n}}else if(!old)d.pred=null;
+  const id=f.id||uid();
+  if(next){const nf={...blank('past'),month:f.month,inD:f.inD,inT:f.inT,outT:f.outT,surgeon:f.surgeon,added:(f.added||0)+1};form=null;commit(put(id,d,true));openForm(nf);toast(`${d.ref} added.`);return}
+  if(f.fromEu){eu=euBlank();if(!$('v-euro').hidden){$('v-euro').querySelector('.card').innerHTML='';setTimeout(euDraw)}}
+  close();commit(put(id,d,!f.id));toast(f.id?'Saved.':past?'Past patient added.':`${d.ref} admitted to bed ${d.bed}. Predicted stay ${dur(d.pred.m)}.`)}
+function addSurg(name,i){name=name.trim();if(!name)return null;const hit=cfg.surgeons.find(s=>s.name.toLowerCase()===name.toLowerCase());if(hit)return hit.id;const id=uid();commit({t:'cfg',k:'surgeons',item:{id,name,...(i?{ini:i}:{})}});return id}
+const blank=(mode,bed)=>({mode,bed,ref:'',proc:'',write:false,opText:'',baseSet:false,urg:'',redo:'',endo:'',off:'',offAuto:false,surgeon:'',es:'',cpb:'',xc:'',dhca:'',acp:'',iabpAt:'',ecmoAt:'',in:'',out:'',dest:'ward',sup:[],month:mkey(Date.now()),inD:'',inT:'14:00',outD:'',outT:'11:00'});
+function admit(bed,pre){const tk=new Set(active().map(s=>s.bed));if(!ready)return toast('The board is still loading.');bed??=ALL.find(b=>!tk.has(b));if(!bed)return toast('All 16 beds are taken.');openForm({...blank('in',bed),...pre})}
+function edit(id){const s=get(id);if(s)openForm({...blank(s.out?'past':'in',s.bed),id,ref:s.ref,proc:s.proc,write:!!s.opText,opText:s.opText||'',baseSet:!!s.opText,urg:s.urg||'',redo:s.redo?'1':'',endo:s.endo?'1':'',surgeon:s.surgeon,es:s.es??'',off:isOff(s)?'1':'',cpb:isOff(s)?'':s.cpb??'',xc:isOff(s)?'':s.xc??'',dhca:isOff(s)?'':s.dhca??'',acp:isOff(s)?'':s.acp??'',in:toLocal(s.in),out:toLocal(s.out),dest:s.dest||'ward',iabpAt:mcsAt(s,'iabp'),ecmoAt:mcsAt(s,'ecmo'),sup:Object.keys(SUP).filter(k=>!MCS.includes(k)&&ever(s,k))})}
+
+/* small editors */
+const foot=(a,v)=>`<div class="foot"><span></span><button class="pri" ${a}="${esc(v||'')}">Save</button></div>`,noRm='<p class="mute" style="font-size:12px;margin-top:6px">Has recorded stays, so cannot be removed.</p>';
+let parked=null,inList=false; // parked: a part-filled form waiting while surgeons are edited
+function surgList(){if(form){parked=form;form=null}inList=true;sheet=null;
+  show('Surgeons',(cfg.surgeons.map(x=>{const n=stays.filter(s=>s.surgeon===x.id).length;return`<button class="hb" data-surg="${esc(x.id)}"><b>${esc(x.name)}</b><span class="num">${esc(ini(x.id))}</span><small>${n} patient${n===1?'':'s'}. Tap to edit or delete</small></button>`}).join('')||'<p class="mute">No surgeons yet.</p>')+'<button id="surg-add" style="margin-top:14px">Add surgeon</button>',`<div class="foot"><span></span><button class="pri" id="surg-done">${parked?'Back to patient':'Done'}</button></div>`)}
+function surgBack(){inList=false;if(!parked)return close();const f=parked;parked=null;if(!cfg.surgeons.some(x=>x.id===f.surgeon))f.surgeon='';openForm(f)}
+function editSurg(id){const s=cfg.surgeons.find(x=>x.id===id);sheet=null;
+  show(s?'Edit surgeon':'Add surgeon',`<div class="f"><label for="s-name">Name</label><input id="s-name" maxlength="40" autocomplete="off" value="${esc(s?.name)}"></div><div class="f"><label for="s-ini">Initials shown by the bed</label><input id="s-ini" maxlength="3" autocomplete="off" autocapitalize="characters" value="${esc(s?.ini)}" placeholder="${esc(s?iniOf(s.name):'Worked out from the name')}"></div>${s?`<button data-delsurg="${esc(id)}">Delete surgeon</button>`:''}`,foot('data-sok',id))}
+function delSurg(id){const x=cfg.surgeons.find(s=>s.id===id),n=stays.filter(s=>s.surgeon===id).length;
+  show('Delete '+x.name+'?',n?`<div class="f"><label for="s-to">${n} patient${n===1?' is':'s are'} under this surgeon. Move ${n===1?'it':'them'} to</label><select id="s-to"><option value="">No surgeon</option>${cfg.surgeons.filter(s=>s.id!==id).map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</select></div><p class="mute">The patients themselves are kept.</p>`:'<p>No patients are recorded under this surgeon.</p>',`<div class="foot"><button data-surg="${esc(id)}">Cancel</button><button class="pri" data-rm="${esc(id)}">Delete</button></div>`)}
+const surgNext=()=>inList?surgList():close();
+function editGap(k){sheet=null;show(DN[k][1],`<div class="f"><label for="g-h">Least further time in ICU while it applies (hours)</label><input id="g-h" inputmode="decimal" autocomplete="off" value="${cfg.gaps[k]}"><div class="err" id="g-err"></div></div>`,foot('data-gok',k))}
+function editProc(id){const p=cfg.procs.find(x=>x.id===id),used=stays.some(x=>x.proc===id),n=(k,l)=>`<div class="f"><label for="p-${k}">${l}</label><input id="p-${k}" inputmode="decimal" autocomplete="off" value="${esc(p?.[k])}"></div>`;sheet=null;
+  show(p?p.name:'Add operation',`<div class="f"><label for="p-name">Name</label><input id="p-name" maxlength="40" autocomplete="off" value="${esc(p?.name)}"></div>${n('hours','Usual ICU stay in your unit (hours)')}<p class="mute" style="margin-bottom:12px">For a typical patient having this operation, with:</p><div class="two">${n('cpb','Bypass (min)')}${n('xc','Clamp (min)')}</div>${n('dhca','Deep hypothermic arrest (min, 0 if none)')}${n('es','EuroSCORE II (%)')}<div class="err" id="p-err"></div>${p?`<button data-prm="${esc(id)}" ${used||cfg.procs.length<2?'disabled':''}>Remove</button>${used?noRm:''}`:''}`,foot('data-pok',id))}
+function procOk(id){const g=k=>{const v=$('p-'+k).value.trim().replace(',','.');return v===''?NaN:+v},p={urg:cfg.procs.find(x=>x.id===id)?.urg||'elective',id:id||uid(),name:$('p-name').value.trim(),hours:g('hours'),cpb:g('cpb'),xc:g('xc'),dhca:$('p-dhca').value.trim()===''?0:g('dhca'),es:g('es')};
+  if(!p.name||!(p.hours>=1&&p.hours<=2000)||!(p.cpb>=0&&p.cpb<=900)||!(p.xc>=0&&p.xc<=900)||!(p.dhca>=0&&p.dhca<=300)||!(p.es>=.5&&p.es<=100)){$('p-err').textContent='Fill in every box. Stay must be at least 1 hour and EuroSCORE II at least 0.5.';return}close();commit({t:'cfg',k:'procs',item:p})}
+
+/* ---------- spreadsheet in and out ---------- */
+const COLS=['patient','operation','urgency','redo','endocarditis','surgeon','euroscore','off_pump','bypass','clamp','dhca','acp','arrived','left','destination','cvs_support','iabp','ecmo','rrt','tracheostomy'];
+const cell=v=>{v=String(v??'');if(/^[=+@-]/.test(v))v="'"+v;return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v},yn=b=>b?'yes':'no';
+function toCSV(){return[[...COLS,'bed','stay_hours','predicted_hours','cvs_support_hours','iabp_hours','ecmo_hours','rrt_hours','tracheostomy_hours','daily_records','intubated_days','pacing_days','confusion_days','rrt_days','trachy_days','cvs_support_days','iabp_days','ecmo_days','niv_days','one_to_one_days','cpap_days','high_lactate_days','deranged_gases_days','high_fio2_days','bleeding_days','reopening_days','tamponade_days','pleural_effusion_days','drain_insertion_days','needed_pacemaker_days','back_to_theatre_days','stroke_days','infection_days','mobility_days'],...[...stays].sort((a,b)=>a.in-b.in).map(s=>[s.ref,s.opText||proc(s.proc).name,uname(s.urg),yn(s.redo),yn(s.endo),surg(s.surgeon),s.es,yn(isOff(s)),isOff(s)?'':s.cpb,isOff(s)?'':s.xc,isOff(s)?'':s.dhca,isOff(s)?'':s.acp,toLocal(s.in).replace('T',' '),toLocal(s.out).replace('T',' '),s.out?DEST[s.dest]:'',yn(ever(s,'norad')),...MCS.map(k=>mcsAt(s,k)||'no'),yn(ever(s,'filter')),yn(ever(s,'trach')),s.bed,s.out?los(s).toFixed(1):'',s.pred?.m,...['norad',...MCS].map(k=>s[k]?.length?hoursOn(s,k).toFixed(1):''),s.filter?.length?hoursOn(s,'filter').toFixed(1):'',s.trach?.length?hoursOn(s,'trach').toFixed(1):'',daysOf(s).filter(d=>rec(s,d)).length,...DAILY.map(([k])=>nDays(s,k))])].map(r=>r.map(cell).join(',')).join('\n')}
+function parseCSV(t){const sep=t.split('\n')[0].includes('\t')?'\t':',',R=[];let r=[],c='',q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=h}else if(h==='"')q=true;else if(h===sep){r.push(c);c=''}else if(h==='\n'){r.push(c);R.push(r);r=[];c=''}else if(h!=='\r')c+=h}r.push(c);R.push(r);return R.map(r=>r.map(x=>x.trim())).filter(r=>r.some(Boolean))}
+function when2(s){let m=/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})[ T,]+(\d{1,2}):(\d{2})/.exec(s),a;if(m)a=[+m[3],+m[2],+m[1],+m[4],+m[5]];else if(m=/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(s))a=m.slice(1).map(Number);else return null;const d=new Date(a[0],a[1]-1,a[2],a[3],a[4]);return d.getMonth()===a[1]-1&&d.getDate()===a[2]?d.getTime():null}
+const ALIAS=[[/tavi.*expl|expl.*tavi/,'tavix'],[/bentall.*\bfet|\bfet.*bentall/,'bentfet'],[/\btar\b.*\bfet/,'tarfet'],[/\bfet\b|frozen/,'fet'],[/\btar\b|total arch/,'arch'],[/bentall.*(tvr|mvr|tricusp|mitral)/,'bentval'],[/pseudoan/,'pseudo'],[/\bvsa*r+\b|valve.?spar|david/,'vsarr'],[/dissect.*\bb\b|type b/,'typeb'],[/dissect|type a\b/,'typea'],[/avr.*(\bre\b|root enl)/,'avrre'],[/bentall/,'bentall'],[/hemi/,'hemi'],[/asc.*(circ|dhca)/,'ascdhca'],[/avr.*asc/,'avrasc'],[/ascend/,'asc'],[/avr.*cabg.*(\baf\b|laa)/,'avrcabgaf'],[/avr.*cabg|cabg.*avr/,'avrcabg'],[/avr.*(mv ?repair|mitral repair)/,'avrmvr'],[/avr.*(mvr|mitral)/,'multi'],[/(mv ?r?|mitral )repair.*cabg/,'mvrepcabg'],[/(mvr|mitral).*cabg/,'mvcabg'],[/(mv ?r?|mitral )repair|mvrepair/,'mvrep'],[/mvr|mitral/,'mv'],[/root/,'root'],[/wire/,'wire'],[/off.?pump|opcab/,'opcab'],[/vsd/,'vsd'],[/\bavr\b/,'avr'],[/cabg/,'cabg']];
+const opFor=n=>{const e=n.trim().toLowerCase().replace(/^redo[\s-]*/,''),k=e.replace(/x\s*\d+/g,'').replace(/\+\/-|[+\/,-]/g,' ').replace(/\s+/g,' ');return cfg.procs.find(p=>p.name.toLowerCase()===e)||cfg.procs.find(p=>p.id===ALIAS.find(([r])=>r.test(k))?.[1])};
+function readRows(t){const R=parseCSV(t),H=(R.shift()||[]).map(h=>h.toLowerCase()),at=k=>H.indexOf(k),miss=['operation','surgeon','arrived','left'].filter(k=>at(k)<0);if(miss.length)return{err:'Missing column: '+miss.join(', ')};
+  const good=[],bad=[],seen=new Set(stays.map(s=>s.ref+'|'+toLocal(s.in)));let dup=0;
+  R.forEach((r,i)=>{const g=k=>at(k)<0?'':r[at(k)]||'',n=k=>{const v=g(k).replace('%','');return v===''?null:+v},y=k=>/^(y|yes|true|1|redo|x)$/i.test(g(k)),pp=k=>/pre/i.test(g(k))?'pre':/post/i.test(g(k))||y(k)?'post':null,a=when2(g('arrived')),o=when2(g('left')),ds=g('destination');
+    const x={ref:(g('patient')||'Past '+(i+1)).replace(/^'/,'').slice(0,40),op:g('operation'),urg:/salv/i.test(g('urgency'))?'salvage':/emerg/i.test(g('urgency'))?'emergency':/urg|inpat/i.test(g('urgency'))?'urgent':/elect/i.test(g('urgency'))?'elective':null,redo:y('redo')||/^redo\b/i.test(g('operation')),endo:y('endocarditis')||/endocard/i.test(g('operation')),su:g('surgeon').slice(0,40),es:n('euroscore'),off:y('off_pump')||n('bypass')===0||/off.?pump|opcab/i.test(g('operation')),cpb:n('bypass'),xc:n('clamp'),dhca:n('dhca'),acp:n('acp'),in:a,out:o,dest:/died|death|dead/i.test(ds)?'died':/hdu/i.test(ds)?'hdu':/icu|itu/i.test(ds)?'icu':'ward',iabpAt:pp('iabp'),ecmoAt:pp('ecmo'),had:{iabp:!!pp('iabp'),ecmo:!!pp('ecmo'),norad:y('cvs_support')||y('norad'),filter:y('rrt')||y('filter'),trach:y('tracheostomy')}},ok=(v,a,b)=>v===null||v>=a&&v<=b;
+    if(!x.op||!x.su||!a||!o||o<=a||o>Date.now()+6e4||!ok(x.es,.1,100)||!ok(x.cpb,0,900)||!ok(x.xc,0,900)||!ok(x.dhca,0,300)||!ok(x.acp,0,300))bad.push(i+2);else if(seen.has(x.ref+'|'+toLocal(a)))dup++;else{seen.add(x.ref+'|'+toLocal(a));good.push(x)}});return{good,bad,dup}}
+function importer(){sheet=null;show('Import past patients',`<p class="mute" style="margin-bottom:12px">First row: column headings. Only operation, surgeon, arrived and left are required. Dates as 31/12/2026 14:30, and yes or no for redo, endocarditis, off_pump, cvs_support, rrt and tracheostomy, and pre, post or no for iabp and ecmo. Leave out names and NHS numbers.</p><button id="i-cols" style="margin-bottom:16px">Copy the headings</button>
+  <div class="f"><label for="i-file">Choose a CSV file</label><input id="i-file" type="file" accept=".csv,text/csv,text/plain" style="padding:10px 12px"></div><div class="f"><label for="i-text">Or paste rows from a spreadsheet</label><textarea id="i-text" spellcheck="false"></textarea></div><p id="i-msg" role="status"></p>`,'<div class="foot"><span></span><button class="pri" id="i-go" disabled>Import</button></div>')}
+let imp=null;
+function checkImport(){const t=$('i-text').value.replace(/^\uFEFF/,'').trim();imp=null;if(!t){$('i-msg').textContent='';$('i-go').disabled=true;return}const r=readRows(t);if(r.err){$('i-msg').textContent=r.err;$('i-go').disabled=true;return}
+  imp=r.good;const nw=[...new Set(r.good.map(x=>x.op).filter(o=>!opFor(o)))];$('i-msg').textContent=`${r.good.length} stays ready.`+(r.dup?` ${r.dup} already in the log.`:'')+(r.bad.length?` Skipping row${r.bad.length>1?'s':''} ${r.bad.slice(0,8).join(', ')}${r.bad.length>8?' and more':''} (missing or impossible values).`:'')+(nw.length?` Not in your list, so kept as written and predicted as Other: ${nw.slice(0,6).join(', ')}.`:'');$('i-go').disabled=!r.good.length}
+function runImport(){const L=imp;if(!L?.length)return;const ops=[],ss=[...cfg.surgeons],sid=n=>{let s=ss.find(x=>x.name.toLowerCase()===n.toLowerCase());if(!s){ss.push(s={id:uid(),name:n});ops.push({t:'cfg',k:'surgeons',item:s})}return s.id};
+  if(!cfg.procs.some(p=>p.id==='other')&&L.some(x=>!opFor(x.op)))ops.push({t:'cfg',k:'procs',item:PROCS[PROCS.length-1]});
+  const rows=L.map(x=>put(uid(),{ref:x.ref,proc:x.off&&opFor(x.op)?.id==='cabg'&&cfg.procs.some(p=>p.id==='opcab')?'opcab':opFor(x.op)?.id||'other',off:x.off,opText:opFor(x.op)?null:cleanOp(x.op).slice(0,80),urg:x.urg,redo:x.redo,endo:x.endo,surgeon:sid(x.su),es:x.es,cpb:x.off?0:x.cpb,xc:x.off?0:x.xc,dhca:x.off?0:x.dhca,acp:x.off?0:x.acp,iabpAt:x.iabpAt,ecmoAt:x.ecmoAt,in:x.in,out:x.out,dest:x.dest,had:x.had,bed:null,pred:null},true));close();commit(...ops,...rows);toast(`${rows.length} past stays added. Predictions updated.`)}
+async function doExport(){const data=toCSV(),filename=`stepdown-${toLocal(Date.now()).slice(0,10)}.csv`;try{if(LOCAL){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/csv'}));a.download=filename;a.click();return}const dl=await window.claude?.use?.('downloads').catch(()=>null);if(dl){await dl.save({filename,data});return}await navigator.clipboard.writeText(data);toast('Downloads are not available here, so the CSV was copied instead.')}catch{toast('The export was not saved.')}}
+
+/* ---------- EuroSCORE II (Nashef et al, Eur J Cardiothorac Surg 2012): published logistic model, unchanged ---------- */
+const EU={age:.0285181,female:.2196434,renal:{ok:0,mod:.303553,sev:.8592256,dial:.6421508},f:{pvd:.5360268,mob:.2407181,redo:1.118599,cld:.1886564,endo:.6194522,crit:1.086517,dm:.3542749,ccs4:.2226147,mi:.1528943,aorta:.6527205},
+  nyha:{1:0,2:.1070545,3:.2958358,4:.5597929},lv:{good:0,mod:.3150652,poor:.8084096,vpoor:.9346919},pa:{no:0,mod:.1788899,sev:.3491475},urg:{elective:0,urgent:.3174673,emergency:.7039121,salvage:1.362947},wt:{0:0,1:.0062118,2:.5521478,3:.9724533},c:-5.324537};
+const EUF={pvd:'Extracardiac arteriopathy',cld:'Chronic lung disease',mob:'Poor mobility',redo:'Previous heart surgery',endo:'Active endocarditis',crit:'Critical preoperative state',dm:'Diabetes on insulin',ccs4:'Angina at rest (CCS 4)',mi:'MI in last 90 days',aorta:'Surgery on thoracic aorta'};
+const EUO={nyha:[['1','I'],['2','II'],['3','III'],['4','IV']],lv:[['good','Good, over 50%'],['mod','Moderate, 31 to 50%'],['poor','Poor, 21 to 30%'],['vpoor','Very poor, 20% or less']],pa:[['no','Normal, 30 or less'],['mod','31 to 55'],['sev','Over 55']],renal:[['ok','Over 85'],['mod','51 to 85'],['sev','50 or less'],['dial','Dialysis']],urg:URGS.map(u=>[u.id,u.name]),wt:[['0','CABG only'],['1','One, not CABG'],['2','Two'],['3','Three or more']],sex:[['m','Male'],['f','Female']]};
+/* weight of procedure and thoracic aorta for the listed operations; left out where the published definition does not settle it */
+const EUW={cabg:0,opcab:0,avr:1,avrcabg:2,avrre:1,avrasc:2,avrmvr:2,avrcabgaf:3,tavix:1,bentall:3,vsarr:3,root:3,bentval:3,bentfet:3,asc:1,ascdhca:1,hemi:1,arch:1,tarfet:1,fet:1,typea:1,typeb:1,mvrep:1,mv:1,mvrepcabg:2,mvcabg:2,multi:2,vsd:1,minor:1},EUA=['avrasc','bentall','vsarr','root','bentval','bentfet','pseudo','asc','ascdhca','hemi','arch','tarfet','fet','typea','typeb'];
+const euBlank=()=>({age:'',sex:'',cr:'',kg:'',renal:'',op:'',nyha:'',lv:'',pa:'',urg:'',wt:'',on:[]});let eu=euBlank();
+const euS=()=>parked?.eu||eu,euN=(v,a,b)=>{const t=String(v??'').trim().replace(',','.'),n=+t;return t!==''&&n>=a&&n<=b?n:null};
+const euCC=e=>{const a=euN(e.age,18,110),c=euN(e.cr,20,2500),k=euN(e.kg,25,300);return a&&c&&k&&e.sex?(140-a)*k*88.4/(72*c)*(e.sex==='f'?.85:1):null};
+const euKidney=e=>{if(e.renal)return e.renal;const c=euCC(e);return c===null?'':c>85?'ok':c>50?'mod':'sev'};
+function euCalc(e){const a=euN(e.age,18,110),K=euKidney(e),T=[];if(a===null||!e.sex||e.wt==='')return null;const add=(l,v)=>v&&T.push([l,v]),nm=(k,v)=>EUO[k].find(o=>o[0]===v)?.[1];
+  add('Age '+a,EU.age*(a<=60?1:a-59));if(e.sex==='f')add('Female',EU.female);add('Kidney function: '+(K==='dial'?'dialysis':'clearance '+nm('renal',K)),EU.renal[K]);
+  for(const k of e.on)add(EUF[k],EU.f[k]);add('NYHA '+nm('nyha',e.nyha),EU.nyha[e.nyha]);add('LV function: '+nm('lv',e.lv),EU.lv[e.lv]);add('PA systolic '+nm('pa',e.pa),EU.pa[e.pa]);add(uname(e.urg),EU.urg[e.urg]);add('Weight of operation: '+nm('wt',e.wt)?.toLowerCase(),EU.wt[e.wt]);
+  const y=EU.c+T.reduce((t,x)=>t+x[1],0);return{p:100/(1+Math.exp(-y)),T:T.sort((x,y)=>y[1]-x[1])}}
+const euChips=(e,k)=>EUO[k].map(([v,l])=>`<button type="button" data-eu="${k}" data-v="${v}" aria-pressed="${(k==='renal'?euKidney(e):e[k])===v}">${l}</button>`).join('');
+const euYes=(e,L)=>L.map(k=>`<button type="button" data-eu="on" data-v="${k}" aria-pressed="${e.on.includes(k)}">${EUF[k]}</button>`).join('');
+const euBand=p=>p<4?'Low risk (under 4%)':p<=8?'Intermediate risk (4 to 8%)':'High risk (over 8%)';
+function euOut(R,e){const r=euCalc(e),c=euCC(e),q=x=>R.querySelector(x),need=[euN(e.age,18,110)===null&&'age',!e.sex&&'sex',e.wt===''&&'weight of operation'].filter(Boolean),as=[!euKidney(e)&&'kidney function',!e.nyha&&'NYHA class',!e.lv&&'LV function',!e.pa&&'PA pressure',!e.urg&&'urgency'].filter(Boolean);
+  q('[data-euq=kid]').innerHTML=euChips(e,'renal');q('[data-euq=cc]').textContent=c===null?'Enter age, sex, creatinine and weight to work this out, or choose below.':`Creatinine clearance ${Math.round(c)} mL/min (Cockcroft-Gault).`;
+  q('[data-euq=age]').textContent=String(e.age).trim()&&euN(e.age,18,110)===null&&String(e.age).trim().length>1?'Enter an age from 18 to 110.':'';
+  q('[data-euq=why]').innerHTML=r?`<h3 style="margin:0 0 6px">What makes up the score</h3>${r.T.map(([l,v])=>`<div class="kv"><span>${esc(l)}</span><b>odds ×${Math.exp(v).toFixed(2)}</b></div>`).join('')}`:'';
+  q('[data-euq=as]').textContent=r&&as.length?`Not entered, so counted as normal: ${as.join(', ')}.`:'';
+  q('.foot').innerHTML=`<div><small>EuroSCORE II</small><span class="num">${r?r.p.toFixed(2)+'%':'–'}</span><small>${r?euBand(r.p):'Still needs '+need.join(', ')}</small></div><button type="button" class="pri" data-euuse ${r?'':'disabled'}>${parked?'Use this score':'Admit patient'}</button>`}
+function euHTML(e){const n=(k,l)=>`<div class="f"><label>${l}<input data-euin="${k}" inputmode="decimal" autocomplete="off" value="${esc(e[k])}" style="margin-top:7px"></label></div>`,g=(k,l)=>`<div class="f"><div class="l">${l}</div><div class="chips" role="group" aria-label="${l}">${euChips(e,k)}</div></div>`;
+  return`<div class="f"><div class="l">Operation</div><select data-euop aria-label="Operation"><option value="">Choose, or set the weight below</option>${GROUPS.map(([G])=>{const L=cfg.procs.filter(p=>grp(p)===G);return L.length?`<optgroup label="${G}">${L.map(p=>`<option value="${esc(p.id)}" ${p.id===e.op?'selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`:''}).join('')}</select></div>
+  <div class="f"><div class="l">Weight of operation</div><div class="chips" role="group" aria-label="Weight of operation">${euChips(e,'wt')}</div><p class="mute" style="font-size:12px;margin-top:6px">Number of major heart procedures. ${e.op?(EUW[e.op]!=null?'Set from the operation, so check it.':'Choose this yourself for this operation.'):''}</p><div class="chips" style="margin-top:8px">${euYes(e,['aorta'])}</div></div>${g('urg','Urgency')}
+  <div class="two">${n('age','Age')}${g('sex','Sex')}</div><div class="err" data-euq="age" style="margin:-12px 0 14px"></div>
+  <div class="two">${n('cr','Creatinine (µmol/L)')}${n('kg','Weight (kg)')}</div>
+  <div class="f"><div class="l">Creatinine clearance (mL/min)</div><p class="mute" data-euq="cc" style="font-size:12px;margin:-2px 0 8px"></p><div class="chips" data-euq="kid" role="group" aria-label="Creatinine clearance"></div></div>
+  <div class="f"><div class="l">Tap all that apply</div><div class="chips">${euYes(e,['redo','endo','crit','pvd','cld','mob','dm','mi','ccs4'])}</div>
+  <details class="eud"><summary>What counts?</summary><p><b>Critical preoperative state</b>: this admission, any of VT, VF or aborted sudden death, cardiac massage, ventilation, inotropes, balloon pump or VAD before the anaesthetic room, or acute renal failure (urine under 10 mL/h).</p><p><b>Extracardiac arteriopathy</b>: claudication, carotid occlusion or stenosis over 50%, amputation for arterial disease, or past or planned surgery to the abdominal aorta, limb arteries or carotids.</p><p><b>Chronic lung disease</b>: long-term bronchodilators or steroids for the lungs.</p><p><b>Poor mobility</b>: severely limited by a muscle, joint or nerve problem.</p><p><b>Active endocarditis</b>: still on antibiotics for it at surgery.</p></details></div>
+  ${g('nyha','NYHA class')}${g('lv','LV function (ejection fraction)')}${g('pa','PA systolic pressure (mmHg)')}
+  <p data-euq="as" style="margin-bottom:14px;font-weight:600"></p><div data-euq="why"></div>
+  <p class="mute" style="font-size:12px;margin-top:14px">The published 2012 formula. It estimates the risk of dying in hospital after heart surgery, not the length of stay. It supports clinical judgement and does not replace it. <a href="https://www.euroscore.org/index.php?fid=201" target="_blank" rel="noopener">Source paper</a></p>`}
+function euDraw(){const e=euS(),R=parked?.eu?dlg:$('v-euro'),y=dlg.scrollTop;if(R===dlg){if(!dlg.querySelector('[data-euop]'))show('EuroSCORE II',euHTML(e),'<div class="foot"></div>');else{dlg.querySelector('.db').innerHTML=euHTML(e);dlg.scrollTop=y}}else{const o=R.querySelector('details')?.open;R.querySelector('.card').innerHTML=`<div class="hrow" style="margin-bottom:14px"><h2>EuroSCORE II</h2><button type="button" class="link" data-euclear>Clear</button></div>`+euHTML(e);if(o)R.querySelector('details').open=true}euOut(R,e);keep()}
+function euOp(e,id){e.op=id;e.wt=EUW[id]!=null?String(EUW[id]):'';e.on=e.on.filter(k=>k!=='aorta');if(EUA.includes(id))e.on.push('aorta');if(!e.urg&&proc(id).urg==='emergency')e.urg='emergency'}
+function euFrom(){const f=form;parked=f;form=null;sheet=null;const e=f.eu||euBlank();if(f.proc&&f.proc!==e.op)euOp(e,f.proc);if(f.urg)e.urg=f.urg;for(const k of['redo','endo'])e.on=[...e.on.filter(x=>x!==k),...(f[k]?[k]:[])];if(MCS.some(k=>f[k+'At']==='pre')&&!e.on.includes('crit'))e.on.push('crit');f.eu=e;euDraw()}
+function euTap(d,t){const e=euS();
+  if('euclear'in d){const was=eu;eu=euBlank();euDraw();return toast('EuroSCORE cleared.',()=>{eu=was;if(!$('v-euro').hidden)euDraw();keep()})}
+  if('euuse'in d){const r=euCalc(e);if(!r)return;const v={es:r.p.toFixed(2),redo:e.on.includes('redo')?'1':'',endo:e.on.includes('endo')?'1':'',...(e.urg?{urg:e.urg}:{})};
+    if(parked){Object.assign(parked,v);if(!parked.proc&&e.op)parked.proc=e.op;surgBack();$('f-es').scrollIntoView({block:'center'});return toast(`EuroSCORE II ${v.es}% added.`)}
+    return admit(undefined,{...v,...(e.op?{proc:e.op,...(proc(e.op).cpb===0?{off:'1',offAuto:true}:{})}:{}),eu:{...e,on:[...e.on]},fromEu:true})}
+  if(d.eu==='on')e.on=e.on.includes(d.v)?e.on.filter(k=>k!==d.v):[...e.on,d.v];else e[d.eu]=e[d.eu]===d.v?'':d.v;
+  euDraw();(parked?dlg:$('v-euro')).querySelector(`[data-eu="${d.eu}"][data-v="${d.v}"]`)?.focus({preventScroll:true})}
+document.addEventListener('input',x=>{const k=x.target.dataset?.euin;if(!k)return;const e=euS();e[k]=x.target.value;if(k!=='age'&&e.renal!=='dial')e.renal='';euOut(parked?dlg:$('v-euro'),e);keepSoon()});
+document.addEventListener('change',x=>{if(x.target.dataset&&'euop'in x.target.dataset){const e=euS();if(x.target.value)euOp(e,x.target.value);else e.op='';euDraw()}});
+
+/* ---------- pick up where you left off ---------- */
+let booted=false;const tabNow=()=>['euro','log','model'].includes(location.hash.slice(1))?location.hash.slice(1):'beds';
+const uiState=()=>({tab:tabNow(),order,y:scrollY,find:$('find').value,form:form||parked,sheet,eu});
+function keep(){if(booted)disk.set('ui',uiState())}
+function route(){const h=tabNow();for(const v of['beds','euro','log','model'])$('v-'+v).hidden=v!==h;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(ready&&M0){if(h==='euro'&&!parked&&!$('v-euro').querySelector('[data-euop]'))euDraw();if(h==='log')drawLog();if(h==='model')drawModel()}keep()}
+const setOrder=o=>{order=o;$('by-bed').setAttribute('aria-pressed',o==='bed');$('by-out').setAttribute('aria-pressed',o==='out')};
+addEventListener('hashchange',()=>{route();scrollTo(0,Math.min(scrollY,document.querySelector('nav').offsetTop))});
+
+/* ---------- events ---------- */
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('button');if(!t||t.disabled)return;const d=t.dataset;
+  if('close'in d)return parked?surgBack():tret?timesBack():close();if(d.eu||'euuse'in d||'euclear'in d)return euTap(d,t);
+  if(d.go){const s=active().find(x=>x.bed===+d.go);return s?detail(s.id):admit(+d.go)}
+  if(d.daily)return daily(d.daily);if(d.pickday){const r=sheet.round;return daily(d.id,d.pickday,r)}if(d.day)return dayTap(d.id,d.day);if(d.same)return daySame(d.same);if(d.none)return commit(dayPut(d.none,sheet.day,{}));if(d.tog)return toggle(d.id,d.tog);if(d.times)return timesSheet(d.times,d.k);
+  if(d.addiv)return addIv(d.addiv);if('rmiv'in d){t.closest('.iv').remove();$('iv-err').textContent='';return ivLabels()}if(d.ivok)return timesOk(d.ivok);
+  if(d.admit)return admit(+d.admit);if(d.open)return detail(d.open);if(d.ward)return ward(d.ward);if(d.leave)return leave(d.id,d.leave);
+  if(d.other)return otherOut(d.other);if(d.move)return moveBed(d.move);if(d.edit)return edit(d.edit);if(d.back)return back(d.back);
+  if(d.past){return openForm({...blank('past'),month:d.past})}
+  if(d.to){const s=get(d.id),b=+d.to,o=active().find(x=>x.bed===b),from=s.bed;close();commit(...(o?[put(o.id,{bed:from})]:[]),put(s.id,{bed:b}));return toast(`${s.ref} moved to bed ${b}.`)}
+  if(d.del){if(!d.sure){d.sure=1;t.textContent='Tap again to delete for good';return}const{id,...body}=get(d.del);close();commit({t:'stay',sid:id,del:true});return toast(`${body.ref} deleted.`,()=>commit(put(id,body,true)))}
+  if(d.pick){if(d.pick==='sup')form.sup=form.sup.includes(d.v)?form.sup.filter(x=>x!==d.v):[...form.sup,d.v];else form[d.pick]=d.v;if(d.pick==='proc')form.all=false;if($('e-'+d.pick))$('e-'+d.pick).textContent='';
+    if(d.pick==='proc'&&!form.urg&&proc(d.v).urg==='emergency'){form.urg='emergency';$('e-urg').textContent=''}
+    if(d.pick==='proc')autoOff();if(d.pick==='off')pickOff();
+    chips();preview();keep();dlg.querySelector(`[data-pick="${d.pick}"][data-v="${CSS.escape(d.v)}"]`)?.focus({preventScroll:true});return}
+  if(d.step){const k=d.step,p=cfg.procs.find(x=>x.id===form.proc),c=val(k)??(p?p[k]:k==='es'?2:90)??0,v=Math.max(k==='es'?.5:0,+(c+ +d.by).toFixed(2));form[k]=String(v);$('f-'+k).value=v;$('e-'+k).textContent='';keep();return preview()}
+  if(d.proc)return editProc(d.proc);if(d.surg)return editSurg(d.surg);if(d.gap)return editGap(d.gap);if('pok'in d)return procOk(d.pok);
+  if(d.gok){const v=+$('g-h').value.replace(',','.');if(!(v>=0&&v<=240)||$('g-h').value.trim()===''){$('g-err').textContent='Enter hours, 0 to 240.';return}close();return commit({t:'cfg',k:'gaps',item:{[d.gok]:v}})}
+  if(d.prm){close();return commit({t:'cfg',k:'procs',rm:d.prm})}if(d.delsurg)return delSurg(d.delsurg);
+  if(d.rm){const x=cfg.surgeons.find(s=>s.id===d.rm),to=$('s-to')?.value||'',L=stays.filter(s=>s.surgeon===d.rm).map(s=>s.id);commit({t:'cfg',k:'surgeons',rm:d.rm},...L.map(i=>put(i,{surgeon:to})));surgNext();
+    return toast(`${x.name} deleted.`,()=>{commit({t:'cfg',k:'surgeons',item:x},...L.filter(get).map(i=>put(i,{surgeon:x.id})));if(inList)surgList()})}
+  if('sok'in d){const n=$('s-name').value.trim(),i=$('s-ini').value.trim().toUpperCase();if(!n)return;if(d.sok)commit({t:'cfg',k:'surgeons',item:{id:d.sok,name:n,...(i?{ini:i}:{})}});else addSurg(n,i);return surgNext()}
+  switch(t.id){
+    case'go-round':return startRound();case'r-next':return nextRound();case'sync':return syncSheet();case'send':retry=0;close();return flush();case'drop':queue.filter(o=>o.bad).forEach(o=>disk.del(o.key));queue=queue.filter(o=>!o.bad);close();return update();
+    case'admit-any':return admit();case'by-bed':case'by-out':setOrder(t.id.slice(3));drawBoard();return keep();
+    case'f-save':return submit();case'f-next':return submit(true);case'settime':$('nowrow').remove();form.in=toLocal(Date.now());$('f-in').value=form.in;$('f-in').hidden=false;keep();return $('f-in').focus();
+    case'es-work':return euFrom();case'surg-edit':return surgList();case'surg-add':return editSurg();case'surg-done':return surgBack();case'allops':form.all=true;return chips();case'writeop':Object.assign(form,{write:true,all:false,opText:'',baseSet:false,proc:form.proc||otherOp()});chips();preview();keep();return $('f-opText').focus();case'listop':Object.assign(form,{write:false,opText:'',baseSet:false,proc:'',all:true});chips();preview();return keep();case'newsurg':form.adding=true;chips();return $('f-ns').focus();
+    case'ns-ok':{const n=$('f-ns').value;if(!n.trim())return;form.adding=false;form.surgeon=addSurg(n);chips();preview();return keep()}
+    case'imp':return importer();case'i-go':return runImport();case'exp':return doExport();case'i-cols':try{await navigator.clipboard.writeText(COLS.join('\t'));t.textContent='Copied. Paste into row 1'}catch{$('i-msg').textContent=COLS.join(', ')}return;
+    case'more':shown+=100;return drawLog();case'addproc':return editProc();case'addsurg':return editSurg()}
+});
+let kt;const keepSoon=()=>{clearTimeout(kt);kt=setTimeout(keep,250)};
+dlg.addEventListener('input',e=>{const k=e.target.id;if(k==='i-text')return checkImport();if(form&&k.startsWith('f-')&&k!=='f-ns'){const n=k.slice(2);form[n]=e.target.value;if(n==='opText')typedOp();if(n==='proc'){form.baseSet=true;autoOff();chips()}if(n==='month'){form.inD=form.outD='';dayLists()}if(n==='inD'){form.outD='';dayLists()}
+  for(const x of[n,n==='cpb'?'xc':'',/^in/.test(n)?'in':'',/^(in|out)/.test(n)?'out':''])if(x&&$('e-'+x))$('e-'+x).textContent='';preview();keepSoon()}});
+dlg.addEventListener('change',async e=>{if(e.target.id==='i-file'&&e.target.files[0]){$('i-text').value=await e.target.files[0].text();checkImport()}});
+dlg.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;if(e.target.id==='f-ns')$('ns-ok').click();else if(['s-name','s-ini','g-h'].includes(e.target.id))dlg.querySelector('.foot .pri').click()});
+$('find').addEventListener('input',()=>{shown=40;drawLog();keepSoon()});addEventListener('scroll',keepSoon,{passive:true});
+addEventListener('pagehide',keep);addEventListener('online',()=>{retry=0;drawSync();flush()});addEventListener('offline',()=>drawSync());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)keep();else if(ready){render();flush()}});
+addEventListener('storage',e=>{if(e.key?.startsWith('sd:q:')&&!sending){queue=disk.ops();update()}else if(LOCAL&&e.key==='sd:m'){loadMirror();update()}});
+
+/* ---------- start: show this device's copy at once, then catch up with the account ---------- */
+function loadMirror(){const m=disk.get('m');if(!m)return false;server=new Map(Array.isArray(m.stays)?m.stays:[]);cfgDoc=m.cfg;return true}
+function open(d){ready=true;update();if(booted)return;const u=d.ui||disk.get('ui')||{};setOrder(u.order==='out'?'out':'bed');$('find').value=u.find||'';
+  if(u.eu)eu={...euBlank(),...u.eu};if(!location.hash&&['euro','log','model'].includes(u.tab))history.replaceState(null,'','#'+u.tab);route();render();if(u.y)scrollTo(0,u.y);
+  if(u.form&&(!u.form.id||get(u.form.id)))openForm({...blank(u.form.mode),...u.form,adding:false});else if(u.sheet?.kind==='daily'&&get(u.sheet.id))daily(u.sheet.id,u.sheet.day,u.sheet.round);else if(u.sheet?.kind==='detail'&&get(u.sheet.id)&&!get(u.sheet.id).out)detail(u.sheet.id);booted=true}
+async function start(d={}){
+  const had=loadMirror();queue=disk.ops();route();drawSync();
+  if(had||LOCAL||queue.length)open(d);else{drawHead();drawBoard()}
+  setInterval(()=>{if(!ready)return;if(Date.now()-fitAt>9e5)refit();if(!document.hidden&&!dlg.open){drawHead();drawBoard()}drawSync()},30000);
+  if(LOCAL)return;
+  const slow=setTimeout(()=>{if(!ready){open(d);toast('Cannot reach your saved data yet. Anything you add is kept on this device and sent later.')}},9000);
+  db=await(window.claude?.use?.('db')??Promise.resolve(null)).catch(()=>null);if(!db){if(!ready)open(d);return drawSync()}
+  let gotS=false;const dead=()=>{live=false;db=null;drawSync();if(!ready)open(d)};
+  const got=()=>{if(!gotS||!cfgKnown)return;clearTimeout(slow);live=true;mirror();open(d);flush()};
+  db.doc('settings/main').onSnapshot(s=>{if(s.metadata.fromCache&&cfgDoc)return;cfgDoc=s.exists?s.data():null;if(!s.metadata.fromCache)cfgKnown=true;got()},dead);
+  db.collection('stays').onSnapshot(q=>{if(q.metadata.fromCache&&server.size)return;server=new Map(q.docs.map(x=>[x.id,x.data()]));if(!q.metadata.fromCache)gotS=true;got()},dead);
+}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({ui:uiState()}));
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');navigator.storage?.persist?.()</script>
+</body>
+</html>

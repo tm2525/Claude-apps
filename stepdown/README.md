@@ -1,0 +1,11 @@
+# Stepdown
+
+A 16-bed cardiac surgery ICU board. Admit a patient, record each day what is keeping them in ICU, send them to the ward, and see a predicted length of stay. Includes a EuroSCORE II calculator.
+
+Works offline. Everything typed is kept in that browser on that device: nothing is sent anywhere, and it does not share data with the copy inside Claude. Move completed stays between copies with Export CSV and Import in the Log. Clearing the browser's website data deletes the stays, so export regularly.
+
+Predictions start from published UK figures and estimates, then learn from the stays entered. They are not validated and do not replace clinical judgement. Not a medical device.
+
+Never commit patient data to this repository. In the app, use initials or a code, not names or NHS numbers.
+
+When `index.html` changes, change the version name at the top of `sw.js` so phones pick up the update.

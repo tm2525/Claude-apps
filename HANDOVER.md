@@ -8,6 +8,7 @@ Read this first if you are a new chat working on this repository.
 | Flashcards | /st4cards/ | `st4cards-src/` (cards in `cards/*.json`) | `cd st4cards-src && python3 build.py`, after the notes |
 | Angiogram Reading System | /angio/ | `angio/index.html` (one file) | none |
 | Angiogram and ECG cards | /angiocards/ | `angiocards-src/` | `cd angiocards-src && python3 build.py` |
+| Stepdown (ICU board) | /stepdown/ | `stepdown/index.html` (one file) | none; change the version in `stepdown/sw.js` |
 
 Live site: https://tm2525.github.io/Claude-apps/
 
