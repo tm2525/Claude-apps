@@ -108,6 +108,7 @@ main{padding-block:4px 80px}
   <div class="card" id="logs" style="padding-block:4px"></div>
   <div class="card" id="moveall" style="margin-top:12px"><h2>Move or back up everything</h2><p class="mute" style="margin-bottom:12px">One file with every patient, including those in ICU now, plus daily updates, support times, surgeons and settings. Export it from one copy of Stepdown and import it in the other.</p><div class="acts"><button id="all-out" class="ink">Export all data</button><button id="all-in">Import all data</button></div></div>
   <div class="acts" style="margin-top:14px"><button id="imp">Import a spreadsheet</button><button id="exp">Export CSV</button></div>
+  <div class="hrow" id="ver" style="margin-top:18px" hidden><span class="mute" style="font-size:13px"></span><button type="button" id="newest">Get the latest version</button></div>
 </section>
 
 <style>
@@ -830,6 +831,6 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>({ui:uiState()}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
 </script>
-<script>if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',()=>{if(!had)return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
+<script>const PV='stepdown-25';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
 </body>
 </html>

@@ -8,4 +8,4 @@ Predictions start from published UK figures and estimates, then learn from the s
 
 Never commit patient data to this repository. In the app, use initials or a code, not names or NHS numbers.
 
-When `index.html` changes, change the version name at the top of `sw.js` so phones pick up the update.
+When `index.html` changes, change the version in both `sw.js` and the `PV` line near the end of `index.html` so phones pick up the update.
