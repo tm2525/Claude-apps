@@ -71,7 +71,7 @@ main{padding-block:4px 80px}
 .cap{display:flex;justify-content:space-between;gap:10px;font-size:11px;line-height:1.35}.cap span:last-child{text-align:right}
 .sd{margin-top:9px;padding-top:4px;border-top:1px solid var(--line);font-size:11px;line-height:1.35;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}.sd button{border:0;background:none;font-size:11px;padding:0 0 0 10px;color:var(--mute)}.sd button.need{color:var(--redtext)}
 .round{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:10px;padding:10px 10px 10px 14px;font-size:12px}.round small{display:block;color:var(--mute);font-size:11px}.round button{font-size:11px;padding:0 14px}
-.nine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.dot.na{background:var(--mute)}.who{display:grid;grid-template-columns:82px minmax(0,1fr) 70px;gap:12px;align-items:end}.who.past{grid-template-columns:minmax(0,1fr) 70px}.picked{margin-bottom:10px;font-size:13px}.nine .gl{grid-column:1/-1;margin:8px 0 -1px;font-weight:700}.nine .wide{grid-column:1/-1;min-height:42px}.nine button{min-height:50px;padding:6px 2px;font-size:clamp(11px,3.35vw,13px);line-height:1.2;border-radius:14px}.nine small{display:block;font-size:11px;font-weight:500;color:var(--mute);margin-top:2px}.nine [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.nine [aria-pressed=true] small{color:inherit}
+.nine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.dot.na{background:var(--mute)}.who{display:grid;grid-template-columns:82px minmax(0,1fr) 70px;gap:12px;align-items:end}.who.past{grid-template-columns:minmax(0,1fr) 70px}.code{font:600 17px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.03em;background:var(--soft);padding:10px 12px;border-radius:10px;user-select:all;-webkit-user-select:all;overflow-wrap:anywhere}#pair-in{font-family:ui-monospace,Menlo,monospace}.picked{margin-bottom:10px;font-size:13px}.nine .gl{grid-column:1/-1;margin:8px 0 -1px;font-weight:700}.nine .wide{grid-column:1/-1;min-height:42px}.nine button{min-height:50px;padding:6px 2px;font-size:clamp(11px,3.35vw,13px);line-height:1.2;border-radius:14px}.nine small{display:block;font-size:11px;font-weight:500;color:var(--mute);margin-top:2px}.nine [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.nine [aria-pressed=true] small{color:inherit}
 .nine [data-tog=norad][aria-pressed=true]{background:var(--nor);border-color:var(--nor);color:var(--on)}.nine [data-tog=filter][aria-pressed=true]{background:var(--fil);border-color:var(--fil);color:var(--on)}.nine [data-tog=trach][aria-pressed=true]{background:var(--tra);border-color:var(--tra);color:var(--on)}
 .dayrow{display:flex;gap:7px;overflow-x:auto;padding:3px 3px 10px;margin:0 -3px 6px}.dayrow button{flex:none;padding:0 13px;font-size:13px}.dayrow [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{width:auto;min-width:100%}.grid td,.grid th{text-align:center;padding:7px 5px;white-space:nowrap}.grid td:first-child,.grid th:first-child{padding-right:12px;position:sticky;left:0;background:var(--card)}.grid i{display:inline-block;width:14px;height:14px;border-radius:5px;background:var(--ink);vertical-align:-2px}.grid i.no{background:var(--soft)}.scroll{overflow-x:auto}
@@ -106,6 +106,7 @@ main{padding-block:4px 80px}
   <div class="two2"><div class="card" id="months"></div><div class="card" id="look"></div></div>
   <input id="find" type="search" placeholder="Search patient, surgeon or operation" aria-label="Search stays" autocomplete="off">
   <div class="card" id="logs" style="padding-block:4px"></div>
+  <div class="card" id="synccard" style="margin-top:12px" hidden><h2>Sync between devices</h2><p class="mute" style="margin-bottom:12px">See and change the same board on your phone and computer. Patients are encrypted before they leave this device.</p><div class="acts"><button id="pair" class="ink">Set up or see your code</button></div></div>
   <div class="card" id="moveall" style="margin-top:12px"><h2>Move or back up everything</h2><p class="mute" style="margin-bottom:12px">One file with every patient, including those in ICU now, plus daily updates, support times, surgeons and settings. Export it from one copy of Stepdown and import it in the other.</p><div class="acts"><button id="all-out" class="ink">Export all data</button><button id="all-in">Import all data</button></div></div>
   <div class="acts" style="margin-top:14px"><button id="imp">Import a spreadsheet</button><button id="exp">Export CSV</button></div>
   <div class="hrow" id="ver" style="margin-top:18px" hidden><span class="mute" style="font-size:13px"></span><button type="button" id="newest">Get the latest version</button></div>
@@ -297,10 +298,11 @@ let stays=[],cfg={surgeons:[],procs:PROCS,gaps:GAPS},ready=false,order='bed',sho
 
 /* ---------- saved data: a copy on this device plus a queue of changes waiting to send ----------
    Every tap is stored here first, so nothing depends on signal. Each change is a small patch to one stay. */
-const LOCAL=!!window.STEPDOWN_LOCAL; // set only by the separate offline build, which has no shared store
+const PWA=!!window.STEPDOWN_LOCAL; // set only by the separate offline build, which has no Claude store
 const mem={};let diskOK=true;
 const disk={get(k){try{return JSON.parse(localStorage.getItem('sd:'+k)??'null')}catch{return mem[k]??null}},set(k,v){mem[k]=v;try{localStorage.setItem('sd:'+k,JSON.stringify(v))}catch{diskOK=false}},del(k){delete mem[k];try{localStorage.removeItem('sd:'+k)}catch{}},
   ops(){const o={};for(const k in mem)if(k.startsWith('q:'))o[k]=mem[k];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('sd:q:'))o[k.slice(3)]=JSON.parse(localStorage.getItem(k))}}catch{}return Object.values(o).filter(Boolean).sort((a,b)=>a.n-b.n)}};
+const SYNC=PWA?disk.get('sync'):null,LOCAL=PWA&&!SYNC?.code; // LOCAL: on this device only. With a sync code it works like the Claude version, through syncDb
 let server=new Map(),cfgDoc=null,cfgKnown=LOCAL,queue=[],db=null,live=false,sending=false,nextN=0,retry=0,rt;
 const normCfg=c=>{c=c||{};let P=Array.isArray(c.procs)&&c.procs.length?c.procs:PROCS;
   if(c.v!==3&&P!==PROCS){const nm=id=>PROCS.find(d=>d.id===id).name; // lists saved before this version: new names, plus the added operations
@@ -324,7 +326,8 @@ async function flush(){
   if(sending||!db||LOCAL||navigator.onLine===false)return;sending=true;clearTimeout(rt);
   try{for(;;){const o=queue.find(x=>!x.bad&&(x.t!=='cfg'||cfgKnown));if(!o)break;drawSync();
     try{
-      if(o.t==='cfg'){const c={...withCfg(cfgDoc,o),v:3};await wait(db.doc('settings/main').set(JSON.parse(JSON.stringify(c))),2e4);cfgDoc=c}
+      if(o.t==='cfg'&&db.merge)cfgDoc=await db.merge('settings/main',c=>({...withCfg(c,o),v:3}));
+      else if(o.t==='cfg'){const c={...withCfg(cfgDoc,o),v:3};await wait(db.doc('settings/main').set(JSON.parse(JSON.stringify(c))),2e4);cfgDoc=c}
       else{const r=db.doc('stays/'+o.sid);if(o.del)await wait(r.delete(),2e4);else if(o.create)await wait(r.set(o.patch),2e4);else if(live&&!server.has(o.sid)){/* deleted on another device */}else await wait(r.update(o.patch),2e4);applyStay(server,o)}
       queue=queue.filter(x=>x!==o);disk.del(o.key);retry=0
     }catch(e){
@@ -332,9 +335,9 @@ async function flush(){
       retry++;rt=setTimeout(flush,Math.min(6e4,4000*2**Math.min(retry,4)));break}
   }mirror()}finally{sending=false;drawSync()}
 }
-function drawSync(){const n=queue.length,bad=queue.some(o=>o.bad),off=navigator.onLine===false,b=$('sync');
+function drawSync(){if($('pair-st'))$('pair-st').innerHTML=pairState();const n=queue.length,bad=queue.some(o=>o.bad),off=navigator.onLine===false,b=$('sync');
   b.className=LOCAL||live&&!n&&!off?'ok':off||bad?'off':'';
-  b.textContent=LOCAL?'Saved on this device':bad?'Some changes not accepted':off?(n?`Offline, ${n} to send`:'Offline, still saving here'):n?(retry||!db?`${n} waiting to send`:'Sending'):live?'Saved':'Connecting'}
+  b.textContent=LOCAL?'Saved on this device':SYNC&&disk.get('syncbad')?'Sync code not working':bad?'Some changes not accepted':off?(n?`Offline, ${n} to send`:'Offline, still saving here'):n?(retry||!db?`${n} waiting to send`:'Sending'):live?(SYNC?'Synced':'Saved'):'Connecting'}
 
 /* ---------- time and wording ---------- */
 const dur=h=>{h=Math.max(0,h);if(h<1)return Math.round(h*60)+' min';const r=Math.round(h);return r<48?r+' h':Math.floor(r/24)+' d'+(r%24?' '+r%24+' h':'')};
@@ -537,7 +540,7 @@ function startRound(){const A=active().sort((a,b)=>a.bed-b.bed),L=A.filter(due),
 function nextRound(){$('toast').hidden=true;const r=sheet.round;let i=r.i+1;while(i<r.ids.length&&(!get(r.ids[i])||get(r.ids[i]).out))i++;if(i<r.ids.length){sheet=null;return daily(r.ids[i],today(),{ids:r.ids,i})}const n=active().filter(due).length;close();toast(n?`Round finished. ${n} patient${n===1?'':'s'} not updated.`:'Round finished. Everyone is updated for today.')}
 function otherOut(id){const s=get(id);sheet=null;show('Where is the patient going?',`<p class="mute" style="margin-bottom:14px">${esc(s.ref)}, bed ${s.bed}. This records the time now. You can correct it in the Log.</p><div class="acts">${['hdu','icu','died'].map(d=>`<button data-leave="${d}" data-id="${esc(id)}">${DEST[d]}</button>`).join('')}</div>`)}
 function moveBed(id){const s=get(id),tk=new Set(active().map(x=>x.bed));sheet=null;show('Move '+s.ref,`<p class="mute" style="margin-bottom:14px">Now in bed ${s.bed}. Choosing a grey bed swaps the two patients.</p><div class="g8">${ALL.map(b=>`<button data-to="${b}" data-id="${esc(id)}" class="${tk.has(b)?'tk':''}" ${b===s.bed?'disabled':''}>${b}</button>`).join('')}</div>`)}
-function syncSheet(){const n=queue.length,bad=queue.filter(o=>o.bad).length;sheet=null;show('Saving',LOCAL?'<p>Everything is kept on this device only.</p>':`<p>${n?`${n} change${n===1?' is':'s are'} saved on this device and waiting to send.`:live?'Everything is saved to your account.':'Showing the copy on this device. It will update when the connection returns.'}</p>${bad?`<p class="red" style="margin-top:10px">${bad} ${bad===1?'was':'were'} not accepted. This can mean you have view-only access or storage is full.</p>`:''}${diskOK?'':'<p class="red" style="margin-top:10px">This device is not letting the app keep a copy, so keep it open until everything has sent.</p>'}<p class="mute" style="margin-top:10px">Keep using the board without signal. Changes are sent in order once you are back online.</p>${n?`<div class="acts" style="margin-top:16px"><button id="send">Try now</button>${bad?'<button id="drop">Discard the refused changes</button>':''}</div>`:''}`)}
+function syncSheet(){if(PWA)return pairSheet();const n=queue.length,bad=queue.filter(o=>o.bad).length;sheet=null;show('Saving',LOCAL?'<p>Everything is kept on this device only.</p>':`<p>${n?`${n} change${n===1?' is':'s are'} saved on this device and waiting to send.`:live?(SYNC?'Everything is synced.':'Everything is saved to your account.'):'Showing the copy on this device. It will update when the connection returns.'}</p>${bad?`<p class="red" style="margin-top:10px">${bad} ${bad===1?'was':'were'} not accepted. This can mean you have view-only access or storage is full.</p>`:''}${diskOK?'':'<p class="red" style="margin-top:10px">This device is not letting the app keep a copy, so keep it open until everything has sent.</p>'}<p class="mute" style="margin-top:10px">Keep using the board without signal. Changes are sent in order once you are back online.</p>${n?`<div class="acts" style="margin-top:16px"><button id="send">Try now</button>${bad?'<button id="drop">Discard the refused changes</button>':''}</div>`:''}`)}
 
 /* ---------- admit, edit and past-patient form: state lives in `form`, and survives closing the app ---------- */
 function openForm(f){
@@ -665,7 +668,7 @@ function runImport(){const L=imp;if(!L?.length)return;const ops=[],ss=[...cfg.su
   if(!cfg.procs.some(p=>p.id==='other')&&L.some(x=>!x.nc&&!opFor(x.op)))ops.push({t:'cfg',k:'procs',item:PROCS[PROCS.length-1]});
   const rows=L.map(x=>put(uid(),x.nc?{ref:x.ref,nc:true,proc:'nc',opText:x.op.replace(/^non.?cardiac:?\s*/i,'').slice(0,80)||null,surgeon:'',urg:null,redo:false,endo:false,off:false,age:x.age,sex:x.sex,es:null,cpb:null,xc:null,in:x.in,out:x.out,dest:x.dest,had:x.had,bed:null,pred:null}:{ref:x.ref,proc:x.off&&opFor(x.op)?.id==='cabg'&&cfg.procs.some(p=>p.id==='opcab')?'opcab':opFor(x.op)?.id||'other',off:x.off,opText:opFor(x.op)?null:cleanOp(x.op).slice(0,80),urg:x.urg,redo:x.redo,endo:x.endo,surgeon:sid(x.su),age:x.age,sex:x.sex,es:x.es,cpb:x.off?0:x.cpb,xc:x.off?0:x.xc,dhca:x.off?0:x.dhca,acp:x.off?0:x.acp,rcp:x.off?0:x.rcp,iabpAt:x.iabpAt,ecmoAt:x.ecmoAt,in:x.in,out:x.out,dest:x.dest,had:x.had,bed:null,pred:null},true));close();commit(...ops,...rows);toast(`${rows.length} past stays added. Predictions updated.`)}
 async function saveFile(filename,data,type){ // true when handed over, false when the person said no, null when files cannot be saved here
-  try{if(LOCAL){const f=new File([data],filename,{type});if(navigator.maxTouchPoints>0&&navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});return true}
+  try{if(PWA){const f=new File([data],filename,{type});if(navigator.maxTouchPoints>0&&navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});return true}
       const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);return true}
     const dl=await window.claude?.use?.('downloads').catch(()=>null);if(!dl)return null;await dl.save({filename,data});return true}
   catch(e){return e?.name==='AbortError'||['declined','rate_limited'].includes(e?.code)?false:null}}
@@ -690,7 +693,7 @@ function cStay(x){const id=cId(x?.id),ref=cStr(x?.ref,40),tin=cTime(x?.in),out=x
   const p=x.pred,q=p&&{m:cNum(p.m,0,1e5),lo:cNum(p.lo,0,1e5),hi:cNum(p.hi,0,1e6),n:cNum(p.n,0,1e6)};d.pred=!d.nc&&q&&!Object.values(q).includes(null)?q:null;
   return{id,d}}
 let allIn=null;
-function importAll(){if(!ready)return toast('The board is still loading.');allIn=null;sheet=null;show('Import all data',`<p class="mute" style="margin-bottom:14px">In the other copy of Stepdown, go to Log and tap Export all data. Then choose that file here, or paste what you copied. Patients already here are kept.</p><div class="f"><label for="all-file">Choose the file</label><input id="all-file" type="file" style="padding:9px 12px"></div><div class="f"><label for="all-paste">Or paste it</label><textarea id="all-paste" spellcheck="false" autocomplete="off"></textarea></div><p id="all-msg" role="status"></p>`,'<div class="foot"><span></span><button class="pri" id="all-go" disabled>Import</button></div>')}
+function importAll(){fromBefore=false;if(!ready)return toast('The board is still loading.');allIn=null;sheet=null;show('Import all data',`<p class="mute" style="margin-bottom:14px">In the other copy of Stepdown, go to Log and tap Export all data. Then choose that file here, or paste what you copied. Patients already here are kept.</p><div class="f"><label for="all-file">Choose the file</label><input id="all-file" type="file" style="padding:9px 12px"></div><div class="f"><label for="all-paste">Or paste it</label><textarea id="all-paste" spellcheck="false" autocomplete="off"></textarea></div><p id="all-msg" role="status"></p>`,'<div class="foot"><span></span><button class="pri" id="all-go" disabled>Import</button></div>')}
 function checkAll(t){allIn=null;$('all-go').disabled=true;t=t.replace(/^\uFEFF/,'').trim();const say=m=>$('all-msg').textContent=m;if(!t)return say('');
   let j;try{j=JSON.parse(t)}catch{return say(/^patient,operation/i.test(t)?'This is the CSV. Close this and use Import a spreadsheet.':'This is not a complete Stepdown export. Export it again and choose the .json file.')}
   if(j?.app!=='stepdown'||!Array.isArray(j.stays))return say('This is not a Stepdown export. Choose the .json file from Export all data.');
@@ -705,7 +708,7 @@ function checkAll(t){allIn=null;$('all-go').disabled=true;t=t.replace(/^\uFEFF/,
   allIn={L,S:S.filter(x=>!sm[x.id]),P:P.filter(x=>!pm[x.id]),G};const a=L.filter(x=>!x.d.out).length,pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
   say(`${pl(L.length,'patient')} ready, ${a} in ICU now.`+(isNum(j.at)?` Exported ${stamp(j.at)}.`:'')+(upd?` ${upd} already here will be updated from the file.`:'')+(left?` ${left} left ICU here since the export, so ${left===1?'stays as it is':'stay as they are'}.`:'')+(moved?` ${pl(moved,'patient')} will go to a free bed, because theirs is taken.`:'')+(full?` ${pl(full,'patient')} will share a bed number, because all 16 are taken.`:'')+(bad?` Skipping ${pl(bad,'damaged record')}.`:''));
   $('all-go').disabled=!L.length&&!S.length}
-function runAll(){const I=allIn;if(!I)return;allIn=null;const ops=[],undo=[],eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function runAll(){const I=allIn;if(!I)return;if(fromBefore){fromBefore=false;disk.del('before')}allIn=null;const ops=[],undo=[],eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   for(const x of I.S){const o=cfg.surgeons.find(y=>y.id===x.id);if(o&&eq(cSurg(o),x))continue;ops.push({t:'cfg',k:'surgeons',item:x});undo.push(o?{t:'cfg',k:'surgeons',item:o}:{t:'cfg',k:'surgeons',rm:x.id})}
   for(const x of I.P){const o=cfg.procs.find(y=>y.id===x.id);if(o&&eq(cProc(o),x))continue;ops.push({t:'cfg',k:'procs',item:{...o,...x}});undo.push(o?{t:'cfg',k:'procs',item:o}:{t:'cfg',k:'procs',rm:x.id})}
   if(Object.keys(I.G).some(k=>I.G[k]!==cfg.gaps[k])){ops.push({t:'cfg',k:'gaps',item:I.G});undo.push({t:'cfg',k:'gaps',item:{...cfg.gaps}})}
@@ -793,7 +796,7 @@ document.addEventListener('click',async e=>{
     return toast(`${x.name} deleted.`,()=>{commit({t:'cfg',k:'surgeons',item:x},...L.filter(get).map(i=>put(i,{surgeon:x.id})));if(inList)surgList()})}
   if('sok'in d){const n=$('s-name').value.trim(),i=$('s-ini').value.trim().toUpperCase();if(!n)return;if(d.sok)commit({t:'cfg',k:'surgeons',item:{id:d.sok,name:n,...(i?{ini:i}:{})}});else addSurg(n,i);return surgNext()}
   switch(t.id){
-    case'go-round':return startRound();case'r-next':return nextRound();case'sync':return syncSheet();case'send':retry=0;close();return flush();case'drop':queue.filter(o=>o.bad).forEach(o=>disk.del(o.key));queue=queue.filter(o=>!o.bad);close();return update();
+    case'go-round':return startRound();case'r-next':return nextRound();case'sync':case'pair':return syncSheet();case'pair-new':return pairNew(t);case'pair-before':return addBefore();case'pair-have':return pairJoinSheet();case'pair-go':return pairJoin(t);case'pair-copy':try{await navigator.clipboard.writeText(showCode(SYNC.code));t.textContent='Copied'}catch{t.textContent='Press and hold the code to copy'}return;case'pair-stop':return pairStop(t);case'pair-wipe':return pairWipe(t);case'send':retry=0;close();return flush();case'drop':queue.filter(o=>o.bad).forEach(o=>disk.del(o.key));queue=queue.filter(o=>!o.bad);close();return update();
     case'admit-any':return admit();case'by-bed':case'by-out':setOrder(t.id.slice(3));drawBoard();return keep();
     case'f-save':return submit();case'f-next':return submit(true);case'settime':$('nowrow').remove();form.in=toLocal(Date.now());$('f-in').value=form.in;$('f-in').hidden=false;keep();return $('f-in').focus();
     case'es-work':return euFrom();case'surg-edit':return surgList();case'surg-add':return editSurg();case'surg-done':return surgBack();case'allops':form.all=true;return chips();case'writeop':Object.assign(form,{write:true,all:false,opText:'',baseSet:false,proc:form.proc||otherOp()});chips();preview();keep();return $('f-opText').focus();case'listop':Object.assign(form,{write:false,opText:'',baseSet:false,proc:'',all:true});chips();preview();return keep();case'newsurg':form.adding=true;chips();return $('f-ns').focus();
@@ -805,11 +808,74 @@ let kt;const keepSoon=()=>{clearTimeout(kt);kt=setTimeout(keep,250)};
 dlg.addEventListener('input',e=>{const k=e.target.id;if(k==='i-text')return checkImport();if(k==='all-paste')return checkAll(e.target.value);if(form&&k.startsWith('f-')&&k!=='f-ns'){const n=k.slice(2);form[n]=e.target.value;if(n==='opText')typedOp();if(n==='proc'){form.baseSet=true;autoOff();chips()}if(n==='month'){form.inD=form.outD='';dayLists()}if(n==='inD'){form.outD='';dayLists()}
   for(const x of[n,n==='cpb'?'xc':'',/^in/.test(n)?'in':'',/^(in|out)/.test(n)?'out':''])if(x&&$('e-'+x))$('e-'+x).textContent='';preview();keepSoon()}});
 dlg.addEventListener('change',async e=>{if(e.target.id==='all-file'&&e.target.files[0]){const t=await e.target.files[0].text();if($('all-msg')){$('all-paste').value='';checkAll(t)}return}if(e.target.id==='i-file'&&e.target.files[0]){$('i-text').value=await e.target.files[0].text();checkImport()}});
-dlg.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;if(e.target.id==='f-ns')$('ns-ok').click();else if(['s-name','s-ini','g-h'].includes(e.target.id))dlg.querySelector('.foot .pri').click()});
+dlg.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;if(e.target.id==='f-ns')$('ns-ok').click();else if(e.target.id==='pair-in')$('pair-go').click();else if(['s-name','s-ini','g-h'].includes(e.target.id))dlg.querySelector('.foot .pri').click()});
 $('find').addEventListener('input',()=>{shown=40;drawLog();keepSoon()});addEventListener('scroll',keepSoon,{passive:true});
 addEventListener('pagehide',keep);addEventListener('online',()=>{retry=0;drawSync();flush()});addEventListener('offline',()=>drawSync());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)keep();else if(ready){render();flush()}});
-addEventListener('storage',e=>{if(e.key?.startsWith('sd:q:')&&!sending){queue=disk.ops();update()}else if(LOCAL&&e.key==='sd:m'){loadMirror();update()}});
+addEventListener('storage',e=>{if(e.key?.startsWith('sd:q:')&&!sending){queue=disk.ops();update()}else if(PWA&&e.key==='sd:sync')location.reload();else if(LOCAL&&e.key==='sd:m'){loadMirror();update()}});
+
+/* ---------- sync between devices (GitHub build) ----------
+   The code is the only secret. The room id, the access token and the keys are all derived from it here, so the server
+   holds ciphertext it cannot read. Each stay is one document; an edit is re-applied to the latest copy if another device got there first. */
+const SYNC_URL='https://stepdown-sync.tpmangel.workers.dev/v1/room/',B32='0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+const newCode=()=>[...crypto.getRandomValues(new Uint8Array(25))].map(b=>B32[b&31]).join(''),showCode=c=>c.match(/.{5}/g).join('-');
+const readCode=t=>{const c=String(t||'').toUpperCase().replace(/O/g,'0').replace(/[IL]/g,'1').replace(/[^0-9A-Z]/g,'');return c.length===25&&[...c].every(x=>B32.includes(x))?c:null};
+async function syncDb(code){
+  const te=new TextEncoder(),S=crypto.subtle,hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),K=await S.importKey('raw',te.encode(code),'HKDF',false,['deriveBits']);
+  const bits=(info,n)=>S.deriveBits({name:'HKDF',hash:'SHA-256',salt:te.encode('stepdown-sync-v1'),info:te.encode(info)},K,n);
+  const room=hex(await bits('room',128)),tok=hex(await bits('auth',256)),key=await S.importKey('raw',await bits('key',256),'AES-GCM',false,['encrypt','decrypt']),nk=await S.importKey('raw',await bits('name',256),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  const kOf=async p=>hex(await S.sign('HMAC',nk,te.encode(p))).slice(0,32),ad=k=>te.encode(room+k);
+  const seal=async(k,o)=>{const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await S.encrypt({name:'AES-GCM',iv,additionalData:ad(k)},key,te.encode(JSON.stringify(o))));let t='';for(const a of[iv,c])for(let i=0;i<a.length;i+=8192)t+=String.fromCharCode(...a.subarray(i,i+8192));return btoa(t)};
+  const unseal=async(k,t)=>{const a=Uint8Array.from(atob(t),c=>c.charCodeAt(0));return JSON.parse(new TextDecoder().decode(await S.decrypt({name:'AES-GCM',iv:a.subarray(0,12),additionalData:ad(k)},key,a.subarray(12))))};
+  async function call(method,path,body){let r;const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),15000);
+    try{r=await fetch(SYNC_URL+room+path,{method,cache:'no-store',signal:ac.signal,headers:{authorization:'Bearer '+tok,...(body?{'content-type':'application/json'}:{})},body:body&&JSON.stringify(body)});if(r.ok)return await r.json()}catch{throw{code:'unavailable'}}finally{clearTimeout(tm)}
+    throw{code:{404:'no_room',409:'conflict',410:'gone',413:'quota_exceeded',507:'quota_exceeded',400:'invalid_argument'}[r.status]||'unavailable'}}
+  const C=new Map();let seq=0,synced=false,chain=Promise.resolve(),L=[],state=()=>{}; // C: document name -> {v, p: path, b: body, or null once deleted}
+  const lock=f=>{const r=chain.then(f);chain=r.catch(()=>{});return r};
+  const snap=(id,b)=>({id,exists:!!b,data:()=>b,metadata:{fromCache:false}}),body=p=>[...C.values()].find(x=>x.p===p)?.b||null;
+  const emit=()=>L.forEach(f=>f());
+  async function pull(){let ch=!synced,more=true;while(more){const j=await call('GET','/docs?since='+seq);for(const x of j.docs){const c=C.get(x.k);if(c&&c.v>=x.v)continue;let o={p:c?.p,b:null};if(x.d!==null)try{o=await unseal(x.k,x.d)}catch{continue}C.set(x.k,{v:x.v,p:o.p,b:o.b});ch=true}seq=j.seq;more=j.more}synced=true;return ch}
+  const poll=()=>lock(pull).then(ch=>{state('ok');if(ch)emit()},e=>state(e?.code||'unavailable'));
+  // make(b) gets the latest copy and returns the new one; undefined leaves it alone
+  const edit=(p,make)=>lock(async()=>{const k=await kOf(p);let moved=false;try{if(!synced)moved=await pull();for(let n=0;n<8;n++){const c=C.get(k),b=make(c?.b||null);if(b===undefined)return c?.b||null;const base=c?.v||0;
+      try{const r=await call('PUT','/doc/'+k,{d:b===null?null:await seal(k,{p,b}),base});C.set(k,{v:r.v,p,b});return b}catch(e){if(e.code!=='conflict')throw e;moved=await pull()||moved}}throw{code:'unavailable'}}finally{if(moved)setTimeout(emit)}});
+  return{room,pull:()=>lock(pull),create:()=>call('POST',''),wipe:()=>call('DELETE',''),has:async p=>C.has(await kOf(p)),stays:()=>[...C.values()].filter(x=>x.b&&x.p.startsWith('stays/')).map(x=>[x.p.slice(6),x.b]),cfg:()=>body('settings/main'),
+    merge:(p,f)=>edit(p,f),
+    doc:p=>({set:b=>edit(p,()=>JSON.parse(JSON.stringify(b))),delete:()=>edit(p,b=>b?null:undefined),update:patch=>edit(p,b=>{if(!b)return;const m=new Map([['x',b]]);applyStay(m,{sid:'x',patch:JSON.parse(JSON.stringify(patch))});return m.get('x')}),
+      onSnapshot:f=>{const g=()=>synced&&f(snap(p,body(p)));L.push(g);g()}}),
+    collection:c=>({onSnapshot:f=>{const g=()=>synced&&f({docs:[...C.values()].filter(x=>x.b&&x.p.startsWith(c+'/')).map(x=>snap(x.p.slice(c.length+1),x.b)),metadata:{fromCache:false}});L.push(g);g()}}),
+    watch(f){state=f;const go=()=>{if(!document.hidden&&navigator.onLine!==false)poll()};setTimeout(go);setInterval(go,8000);document.addEventListener('visibilitychange',go);addEventListener('online',go);return this}}}
+function syncState(c){if(c==='gone')return goSolo('The synced copy was deleted. This device has kept its patients.');if(c==='no_room'){disk.set('syncbad',1)}else disk.del('syncbad');const was=live;live=c==='ok'&&cfgKnown;if(was!==live)drawSync();if(live&&queue.length&&!sending)flush()}
+/* back to this device only, keeping everything seen here, sent or not */
+function goSolo(msg){const S=new Map(stays.map(({id,...b})=>[id,b]));try{for(const{id,...b}of JSON.parse(disk.get('before')||'{}').stays||[])if(!S.has(id))S.set(id,b)}catch{}disk.ops().forEach(o=>disk.del(o.key));disk.set('m',{stays:[...S],cfg:{...normCfg(cfg),v:3}});disk.del('sync');disk.del('before');disk.set('say',msg);location.reload()}
+const errText=e=>({no_room:'No board uses that code. Check it and try again.',gone:'That synced board was deleted.',conflict:'Syncing is not available just now. Try again later.'})[e?.code]||'Could not reach the sync service. Check your signal and try again.';
+const pairState=()=>{const n=queue.length;return disk.get('syncbad')?'<span class="red">This code no longer opens a synced board.</span>':n?`${n} change${n===1?'':'s'} saved here and waiting to send.`:live?'Synced. Changes on other devices show here within about 10 seconds.':'Not connected. Keep using the board, and changes are sent when the signal returns.'};
+function pairSheet(){sheet=null;const n=queue.length,bad=queue.filter(o=>o.bad).length;
+  if(!SYNC)return show('Sync between devices',`<p>This board is saved on this device only.</p><p class="mute" style="margin:10px 0 16px">Turn on syncing to see and change the same board on your phone and computer. Patients are encrypted here before they are sent, and only devices with your code can read them.</p><div class="acts"><button id="pair-new" class="ink">Start syncing</button><button id="pair-have">I have a code</button></div><p class="err" id="pair-err"></p>`);
+  show('Sync between devices',`<p id="pair-st">${pairState()}</p>${bad?`<p class="red" style="margin-top:8px">${bad} not accepted.</p><div class="acts" style="margin-top:8px"><button id="drop">Discard the refused changes</button></div>`:''}
+    <h3 style="margin:18px 0 6px">Your sync code</h3><p class="code" id="pair-code">${showCode(SYNC.code)}</p><div class="acts" style="margin:10px 0 14px"><button id="pair-copy" class="ink">Copy the code</button></div>
+    <p class="mute">On the other device, open this same page, tap the saved status at the top, then I have a code. Anyone with the code can see and change this board, so treat it like a password. It cannot be recovered if you lose it.</p>
+    ${disk.get('before')?'<div class="acts" style="margin-top:14px"><button id="pair-before">See patients only on this device</button></div>':''}
+    <div class="acts" style="margin-top:18px"><button id="pair-stop">Stop syncing here</button><button id="pair-wipe">Delete the synced copy</button></div><p class="err" id="pair-err"></p>`)}
+function pairJoinSheet(){sheet=null;show('Enter your sync code',`<div class="f"><label for="pair-in">Code from your other device</label><input id="pair-in" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="60" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX"><p class="err" id="pair-err"></p></div><p class="mute">On the device that is already syncing, tap the status at the top to see the code.</p>`,'<div class="foot"><span></span><button class="pri" id="pair-go">Connect</button></div>')}
+const cfgOps=()=>{const d=normCfg(null),eq=(a,b)=>JSON.stringify(cProc(a))===JSON.stringify(cProc(b));return[...cfg.surgeons.map(item=>({t:'cfg',k:'surgeons',item})),...cfg.procs.filter(p=>!d.procs.some(q=>q.id===p.id&&eq(p,q))).map(item=>({t:'cfg',k:'procs',item})),...d.procs.filter(p=>!cfg.procs.some(q=>q.id===p.id)).map(p=>({t:'cfg',k:'procs',rm:p.id})),{t:'cfg',k:'gaps',item:{...cfg.gaps}}]};
+function queueUp(ops){let i=0;const t0=Date.now()-1e5;for(const o of ops){o.n=t0+i++; // earlier than any change made afterwards
+    o.key='q:'+o.n+Math.random().toString(36).slice(2,6);disk.set(o.key,o)}}
+async function pairNew(t){const er=$('pair-err');er.textContent='';t.disabled=true;t.textContent='Starting';try{const code=newCode(),S=await syncDb(code);await S.create();
+    queueUp([...cfgOps(),...stays.map(({id,...b})=>put(id,JSON.parse(JSON.stringify(b)),true))]);if(!diskOK)throw{code:'disk'};disk.set('sync',{code});disk.set('pairshow',1);location.reload()}
+  catch(e){disk.ops().forEach(o=>disk.del(o.key));t.disabled=false;t.textContent='Start syncing';er.textContent=e?.code==='disk'?'This device has no room to save, so syncing was not started.':errText(e)}}
+async function pairJoin(t){const er=$('pair-err'),code=readCode($('pair-in').value);er.textContent='';if(!code){er.textContent='The code has 25 letters and numbers.';return}t.disabled=true;t.textContent='Connecting';
+  try{const S=await syncDb(code);await S.pull();
+    // patients only on this device are offered afterwards; anyone already on the synced board keeps the synced record
+    const R=S.stays(),ids=new Set(R.map(x=>x[0])),same=s=>R.some(([,b])=>b.ref===s.ref&&toLocal(b.in)===toLocal(s.in)),mine=[];for(const s of stays)if(!ids.has(s.id)&&!same(s)&&!await S.has('stays/'+s.id))mine.push(s);
+    disk.del('beforeseen');if(mine.length)disk.set('before',JSON.stringify({...JSON.parse(allData()),stays:mine}));else disk.del('before');
+    disk.set('m',{stays:R,cfg:S.cfg()});disk.set('sync',{code});disk.set('say','Connected. This device now shows the synced board.');location.reload()}
+  catch(e){t.disabled=false;t.textContent='Connect';er.textContent=errText(e)}}
+let asked=false;function afterJoin(){if(asked||form||dlg.open)return;asked=true;if(disk.get('pairshow')){disk.del('pairshow');return pairSheet()}
+  if(disk.get('before')&&!disk.get('beforeseen')){disk.set('beforeseen',1);$('toast').hidden=true;addBefore()}}
+let fromBefore=false;function addBefore(){const t=disk.get('before');if(!t)return;importAll();fromBefore=true;$('dt').textContent='Patients only on this device';dlg.querySelector('.db .mute').textContent='These were saved here before you connected and are not on the synced board. Tap Import to add them, or Close to leave them for later.';dlg.querySelectorAll('.db .f').forEach(x=>x.hidden=true);checkAll(t)}
+async function pairStop(t){if(queue.length&&!t.dataset.sure){t.dataset.sure=1;$('pair-err').textContent=`${queue.length} change${queue.length===1?' has':'s have'} not reached your other devices yet.`;t.textContent='Stop anyway';return}goSolo('Syncing stopped. This device has kept its patients.')}
+async function pairWipe(t){if(!t.dataset.sure){t.dataset.sure=1;t.textContent='Tap again to delete for good';$('pair-err').textContent='Syncing stops on every device. Each one keeps the patients it has now.';return}t.disabled=true;try{await db.wipe()}catch(e){if(e?.code!=='gone'){t.disabled=false;$('pair-err').textContent=errText(e);return}}goSolo('The synced copy was deleted. This device has kept its patients.')}
 
 /* ---------- start: show this device's copy at once, then catch up with the account ---------- */
 function loadMirror(){const m=disk.get('m');if(!m)return false;server=new Map(Array.isArray(m.stays)?m.stays:[]);cfgDoc=m.cfg;return true}
@@ -817,14 +883,15 @@ function open(d){ready=true;update();if(booted)return;const u=d.ui||disk.get('ui
   if(u.eu)eu={...euBlank(),...u.eu};if(!location.hash&&['euro','log','model'].includes(u.tab))history.replaceState(null,'','#'+u.tab);route();render();if(u.y)scrollTo(0,u.y);
   if(u.form&&(!u.form.id||get(u.form.id)))openForm({...blank(u.form.mode),...u.form,adding:false});else if(u.sheet?.kind==='daily'&&get(u.sheet.id))daily(u.sheet.id,u.sheet.day,u.sheet.round);else if(u.sheet?.kind==='detail'&&get(u.sheet.id)&&!get(u.sheet.id).out)detail(u.sheet.id);booted=true}
 async function start(d={}){
+  const say=PWA&&disk.get('say');if(say){disk.del('say');if(!disk.get('before')||disk.get('beforeseen'))setTimeout(()=>toast(say),400)}if(PWA)$('synccard').hidden=false;
   const had=loadMirror();queue=disk.ops();route();drawSync();
   if(had||LOCAL||queue.length)open(d);else{drawHead();drawBoard()}
   setInterval(()=>{if(!ready)return;if(Date.now()-fitAt>9e5)refit();if(!document.hidden&&!dlg.open){drawHead();drawBoard()}drawSync()},30000);
   if(LOCAL)return;
   const slow=setTimeout(()=>{if(!ready){open(d);toast('Cannot reach your saved data yet. Anything you add is kept on this device and sent later.')}},9000);
-  db=await(window.claude?.use?.('db')??Promise.resolve(null)).catch(()=>null);if(!db){if(!ready)open(d);return drawSync()}
+  db=SYNC?await syncDb(SYNC.code).then(x=>x.watch(syncState)).catch(()=>null):await(window.claude?.use?.('db')??Promise.resolve(null)).catch(()=>null);if(!db){if(!ready)open(d);return drawSync()}
   let gotS=false;const dead=()=>{live=false;db=null;drawSync();if(!ready)open(d)};
-  const got=()=>{if(!gotS||!cfgKnown)return;clearTimeout(slow);live=true;mirror();open(d);flush()};
+  const got=()=>{if(!gotS||!cfgKnown)return;clearTimeout(slow);live=true;mirror();open(d);flush();if(SYNC)afterJoin()};
   db.doc('settings/main').onSnapshot(s=>{if(s.metadata.fromCache&&cfgDoc)return;cfgDoc=s.exists?s.data():null;if(!s.metadata.fromCache)cfgKnown=true;got()},dead);
   db.collection('stays').onSnapshot(q=>{if(q.metadata.fromCache&&server.size)return;server=new Map(q.docs.map(x=>[x.id,x.data()]));if(!q.metadata.fromCache)gotS=true;got()},dead);
 }
@@ -832,6 +899,6 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>({ui:uiState()}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
 </script>
-<script>const PV='stepdown-26';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
+<script>const PV='stepdown-27';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
 </body>
 </html>
