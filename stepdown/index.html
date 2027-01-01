@@ -87,7 +87,7 @@ main{padding-block:4px 80px}
   <div class="bar"><div class="seg" role="group" aria-label="Order"><button id="by-bed" aria-pressed="true">By bed</button><button id="by-out" aria-pressed="false">Next out</button></div><button class="pri" id="admit-any">Admit patient</button></div>
   <div class="card round" id="round" hidden></div>
   <div id="board"></div><div class="card freeb" id="freeb" hidden></div>
-  <p class="mute key" id="bkey" hidden><i class="dot go"></i>Ward in 24 h likely, 50% or more<i class="dot may"></i>Possible, 20 to 49%<i class="dot no"></i>Not likely, under 20%<i class="dot na"></i>Non-cardiac, no forecast<br>Dark bar: time in ICU. Shaded: where 8 in 10 similar patients leave. Ring: predicted step-down.</p>
+  <p class="mute key" id="bkey" hidden><i class="dot go"></i>Ward in 24 h likely, 50% or more<i class="dot may"></i>Possible, 20 to 49%<i class="dot no"></i>Not likely, under 20%<i class="dot na"></i>Non-cardiac or repat, no forecast<br>Dark bar: time in ICU. Shaded: where 8 in 10 similar patients leave. Ring: predicted step-down.</p>
 </section>
 
 <style>
@@ -221,9 +221,10 @@ function feats(s,cfg,ix,flags){
   return{x,off:Math.log(p.hours)};
 }
 const DAYMS=864e5;
-function readyAt(s,now=Date.now()){const D=s.days||{},K=Object.keys(D).filter(d=>D[d]?.at).sort();let t=0;
-  for(let i=K.length-1;i>=0&&D[K[i]].bedw;i--){const a=new Date(K[i]+'T00:00').getTime(),v=D[K[i]].bedw;t=v>=a&&v<a+DAYMS?v:a+DAYMS/2}
-  return t?clamp(t,s.in+HR,Math.max(s.in+HR,s.out||now)):null}
+function runAt(s,key,now=Date.now()){const D=s.days||{},K=Object.keys(D).filter(d=>D[d]?.at).sort();let t=0;
+  for(let i=K.length-1;i>=0&&D[K[i]][key];i--){const a=new Date(K[i]+'T00:00').getTime(),v=D[K[i]][key];t=v>=a&&v<a+DAYMS?v:a+DAYMS/2}
+  const end=s.out||now;return t?clamp(t,Math.min(s.in+HR,end),end):null}
+const readyAt=(s,now)=>runAt(s,'bedw',now);
 const learned=s=>!s.nc&&s.out&&(s.dest==='ward'||s.dest==='hdu');
 function fit(stays,cfg,now,opt={}){
   const ix=layout(cfg),n=B0+cfg.procs.length+cfg.surgeons.length,P=PRIOR;
@@ -290,9 +291,10 @@ const DG=[['Breathing',[['int','Intubated','intubated'],['trach','Trachy','trach
 ['Bleeding and theatre',[['bleed','Bleeding','bleeding'],['tamp','Tamponade','tamponade'],['reop','Reopening','reopening'],['theatre','Back to theatre','back to theatre'],['hit','HIT','HIT']]],
 ['Infection',[['inf','Infection','infection'],['dswi','Deep sternal wound','deep sternal wound infection']]],
 ['Gut and liver',[['bowel','Bowel ischaemia','bowel ischaemia'],['gib','GI bleed','GI bleed'],['prb','PR bleeding','PR bleeding'],['liver','Liver failure','liver failure']]],
-['General',[['one','1:1 care','1:1 care'],['mob','Mobility','mobility'],['mof','Multi-organ failure','multi-organ failure'],['bedw','Ready, no ward bed','ready, waiting for a ward bed'],['oth','Other','other']]]],DAILY=DG.flatMap(g=>g[1]),
-DCOL={int:'intubated',pace:'pacing',conf:'confusion',filter:'rrt',norad:'cvs_support',one:'one_to_one',lac:'high_lactate',bleed:'bleeding',drain:'drain_insertion',fio2:'high_fio2',aki:'aki',dswi:'deep_sternal_wound',bedw:'ready_no_bed'},dcol=([k,l])=>(DCOL[k]||l.toLowerCase().replace(/[^a-z0-9]+/g,'_'))+'_days',TIMER=['norad','iabp','ecmo','filter','trach'],MCS=['iabp','ecmo'],PP={pre:'pre-op',post:'post-op'},DN=Object.fromEntries(DAILY.map(d=>[d[0],d]));
-const GAPS={norad:6,filter:24,trach:48,int:24,niv:24,cpap:12,one:12,lac:12,gas:12,bleed:12,reop:24,tamp:24,pleff:6,drain:12,ppm:24,theatre:24,iabp:24,ecmo:72,stroke:24,inf:24,mob:12,fio2:12,pneu:24,phren:24,af:12,lowco:24,pmi:24,aki:12,cord:24,hit:12,dswi:48,bowel:48,gib:24,prb:24,liver:24,mof:48,bedw:0,oth:12},URGS=[['elective','Elective'],['urgent','Inpatient urgent'],['emergency','Emergency'],['salvage','Salvage']].map(([id,name])=>({id,name})),uname=id=>URGS.find(u=>u.id===id)?.name;
+['Waiting to leave',[['bedw','No ward bed available','no ward bed available'],['repat','Awaiting repat to local ICU','awaiting repat to local ICU']]],
+['General',[['one','1:1 care','1:1 care'],['mob','Mobility','mobility'],['mof','Multi-organ failure','multi-organ failure'],['oth','Other','other']]]],DAILY=DG.flatMap(g=>g[1]),
+DCOL={int:'intubated',pace:'pacing',conf:'confusion',filter:'rrt',norad:'cvs_support',one:'one_to_one',lac:'high_lactate',bleed:'bleeding',drain:'drain_insertion',fio2:'high_fio2',aki:'aki',dswi:'deep_sternal_wound',bedw:'ready_no_bed',repat:'awaiting_repat'},dcol=([k,l])=>(DCOL[k]||l.toLowerCase().replace(/[^a-z0-9]+/g,'_'))+'_days',TIMER=['norad','iabp','ecmo','filter','trach'],MCS=['iabp','ecmo'],PP={pre:'pre-op',post:'post-op'},DN=Object.fromEntries(DAILY.map(d=>[d[0],d]));
+const GAPS={norad:6,filter:24,trach:48,int:24,niv:24,cpap:12,one:12,lac:12,gas:12,bleed:12,reop:24,tamp:24,pleff:6,drain:12,ppm:24,theatre:24,iabp:24,ecmo:72,stroke:24,inf:24,mob:12,fio2:12,pneu:24,phren:24,af:12,lowco:24,pmi:24,aki:12,cord:24,hit:12,dswi:48,bowel:48,gib:24,prb:24,liver:24,mof:48,bedw:0,repat:0,oth:12},URGS=[['elective','Elective'],['urgent','Inpatient urgent'],['emergency','Emergency'],['salvage','Salvage']].map(([id,name])=>({id,name})),uname=id=>URGS.find(u=>u.id===id)?.name;
 
 let stays=[],cfg={surgeons:[],procs:PROCS,gaps:GAPS},ready=false,order='bed',shown=40,form=null,sheet=null;
 
@@ -373,7 +375,7 @@ const flagged=s=>ever(s,'filter')||ever(s,'trach')||MCS.some(k=>!s[k+'At']&&ever
 function modelFor(s,flags=flagged(s)){if(!s.id)return flags?M1:M0;return own[s.id+flags]??=fit(stays,cfg,Date.now(),{skip:x=>x.id===s.id,start:flags?M1:M0,flags})} // a patient's own stay never feeds their own forecast
 const gap=s=>Math.max(0,...[...holds(s),...flags(s)].map(k=>cfg.gaps[k]||0));
 const fc=s=>s.nc?null:predict(modelFor(s),s,Math.max(0,los(s))+gap(s));
-const pBy=(s,p,h)=>Math.max(waiting(s)?.5:0,p?1-p.stay(Math.max(0,los(s))+h):0),p24=(s,p)=>pBy(s,p,24),need=s=>((readyAt(s)||s.out||Date.now())-s.in)/HR,waiting=s=>!s.out&&!!readyAt(s),light=(s,p)=>s.nc&&!waiting(s)?['na','no forecast']:chance(p24(s,p)),badge=s=>s.nc?'NC':ini(s.surgeon),chance=v=>v>=.5?['go','likely']:v>=.2?['may','possible']:['no','not likely'];
+const pBy=(s,p,h)=>repat(s)?0:Math.max(waiting(s)?.5:0,p?1-p.stay(Math.max(0,los(s))+h):0),p24=(s,p)=>pBy(s,p,24),need=s=>((readyAt(s)||s.out||Date.now())-s.in)/HR,waiting=s=>!s.out&&!!readyAt(s),repat=s=>!s.out&&!waiting(s)&&!!runAt(s,'repat'),exitBtn=(s,now)=>repat(s)?`data-leave="icu" data-id="${esc(s.id)}">To local ICU${now}`:`data-ward="${esc(s.id)}">To ward${now}`,light=(s,p)=>(s.nc||repat(s))&&!waiting(s)?['na','no forecast']:chance(p24(s,p)),badge=s=>s.nc?'NC':ini(s.surgeon),chance=v=>v>=.5?['go','likely']:v>=.2?['may','possible']:['no','not likely'];
 const late=s=>!s.nc&&need(s)>(s.pred?.hi??predict(modelFor(s,false),s).hi);
 function crossCheck(){if(cv)return cv;const L=stays.filter(learned);if(L.length<20)return null;const now=Date.now(),miss=[];let hit=0;
   for(let k=0;k<10;k++){const T=L.filter((_,i)=>i%10===k),ids=new Set(T.map(s=>s.id)),m=fit(stays,cfg,now,{skip:s=>ids.has(s.id),start:M0});for(const s of T){const p=predict(m,s),h=need(s);miss.push(Math.abs(h-p.m));if(h>=p.lo&&h<=p.hi)hit++}}
@@ -391,25 +393,25 @@ function drawHead(){
     return`<button data-k="st${b}" data-go="${b}" class="${s?'on':''}" aria-label="Bed ${b}, ${s?`${esc(s.ref)}, ${s.nc?'non-cardiac':esc(surg(s.surgeon))}, ward in 24 hours ${c[1]}`:'free'}">${s?`<span class="bn">${b}<i class="dot ${c[0]}"></i></span><b>${esc(short4(s.ref))}</b><em>${esc(badge(s))||'&nbsp;'}</em>`:b}</button>`}).join('');
   const ex=h=>P.reduce((t,[s,p])=>t+pBy(s,p,h),0).toFixed(0),d=ex(24),e=ex(48);
   $('fore').textContent=a.length?(d==='0'?'No beds likely to free in 24 h':`About ${d} bed${d==='1'?'':'s'} likely to free in 24 h`)+(e==='0'?', or in 48 h':`, ${e} in 48 h`):'Tap a bed to admit the first patient.';
-  const ncn=a.filter(s=>s.nc).length;$('sup').innerHTML=(ncn?`<span>${ncn} non-cardiac</span>`:'')+[['norad','kn','on CVS support'],['ecmo','kn','on ECMO'],['iabp','kn','on IABP'],['filter','kf','on RRT'],['trach','kt','with trachy']].map(([k,c,l])=>on(k)?`<span>${on(k)} ${l}</span>`:'').join('')+[['int','intubated'],['one','on 1:1 care'],['bedw','ready, no ward bed']].map(([k,l])=>{const n=a.filter(s=>flags(s).includes(k)).length;return n?`<span>${n} ${l}</span>`:''}).join('');
+  const ncn=a.filter(s=>s.nc).length;$('sup').innerHTML=(ncn?`<span>${ncn} non-cardiac</span>`:'')+[['norad','kn','on CVS support'],['ecmo','kn','on ECMO'],['iabp','kn','on IABP'],['filter','kf','on RRT'],['trach','kt','with trachy']].map(([k,c,l])=>on(k)?`<span>${on(k)} ${l}</span>`:'').join('')+[['int','intubated'],['one','on 1:1 care'],['bedw','ready, no ward bed'],['repat','awaiting repat']].map(([k,l])=>{const n=a.filter(s=>flags(s).includes(k)).length;return n?`<span>${n} ${l}</span>`:''}).join('');
 }
 const togs=(s,w)=>{const t=(k,l,on,off)=>{const o=openIv(s,k);return`<button data-k="${k+esc(s.id)}" data-tog="${k}" data-id="${esc(s.id)}" aria-pressed="${!!o}" aria-label="${SUP[k]} ${o?on:off}">${l}<small>${o?on+' '+short((Date.now()-o.a)/HR):s[k]?.length?off:k==='trach'?'None':'Off'}</small></button>`};
   return`<div class="tog">${t('norad','CVS','On','Off')}${t('filter','RRT','On','Off')}${t('trach','Trachy','In','Out')}${w}</div>`};
 const noteOf=s=>(rec(s,today())||rec(s,dshift(today(),-1)))?.note||'',why=(s,d,n=noteOf(s))=>d[0]==='oth'&&n?esc(n):d[2];
 const stepLine=s=>{const A=DAILY.filter(([k])=>openIv(s,k)||flags(s).includes(k)),r=rec(s,today());
   return`<div class="sd"><p>${A.length?`<b>In ICU for:</b> ${A.map(d=>why(s,d)).join(', ')}`:`<span class="mute">${r?'Nothing recorded today that needs ICU':'No update yet today'}</span>`}</p><button data-k="dy${esc(s.id)}" data-daily="${esc(s.id)}" class="${r?'':'need'}">${r?'Updated':'Update'}</button></div>`};
-const ncCard=(s,now,dup)=>`<article class="card bed"><button class="top" data-k="op${esc(s.id)}" data-open="${esc(s.id)}" aria-label="Bed ${s.bed}, ${esc(s.ref)}, non-cardiac, open details"><span class="num">${s.bed}<em>NC</em></span><span><b>${esc(s.ref)}</b><small>${esc(opfull(s))}</small>${dup?'<small class="red">Two patients are recorded in this bed</small>':''}</span><span class="odds"><span><i class="dot ${light(s,null)[0]}"></i>${waiting(s)?'Ready':'NC'}</span><small>${waiting(s)?'no ward bed':'no forecast'}</small></span></button>
-      <div class="cap" style="margin-top:9px"><span><b>${dur(Math.max(0,los(s,now)))}</b> in</span><span>${waiting(s)?`Ready since <b>${stamp(readyAt(s))}</b>`:`Since <b>${stamp(s.in)}</b>`}</span></div>
-      ${stepLine(s)}${togs(s,`<button class="ink" data-k="wd${esc(s.id)}" data-ward="${esc(s.id)}">To ward</button>`)}</article>`;
+const ncCard=(s,now,dup)=>`<article class="card bed"><button class="top" data-k="op${esc(s.id)}" data-open="${esc(s.id)}" aria-label="Bed ${s.bed}, ${esc(s.ref)}, non-cardiac, open details"><span class="num">${s.bed}<em>NC</em></span><span><b>${esc(s.ref)}</b><small>${esc(opfull(s))}</small>${dup?'<small class="red">Two patients are recorded in this bed</small>':''}</span><span class="odds"><span><i class="dot ${light(s,null)[0]}"></i>${waiting(s)?'Ready':repat(s)?'Repat':'NC'}</span><small>${waiting(s)?'no ward bed':repat(s)?'to local ICU':'no forecast'}</small></span></button>
+      <div class="cap" style="margin-top:9px"><span><b>${dur(Math.max(0,los(s,now)))}</b> in</span><span>${waiting(s)?`Ready since <b>${stamp(readyAt(s))}</b>`:repat(s)?`Waiting since <b>${stamp(runAt(s,'repat'))}</b>`:`Since <b>${stamp(s.in)}</b>`}</span></div>
+      ${stepLine(s)}${togs(s,`<button class="ink" data-k="wd${esc(s.id)}" ${exitBtn(s,'')}</button>`)}</article>`;
 function drawBoard(){
   if(!ready){$('board').innerHTML='<p class="card mute">Loading the board</p>';return}
   const now=Date.now(),I=active().map(s=>({s,p:fc(s)})).sort((x,y)=>order==='out'&&(x.p||y.p)?(x.p?x.s.in+x.p.m*HR:9e15)-(y.p?y.s.in+y.p.m*HR:9e15):x.s.bed-y.s.bed),dup=b=>I.filter(x=>x.s.bed===b).length>1;
   $('board').innerHTML=I.map(({s,p})=>{if(s.nc)return ncCard(s,now,dup(s.bed));const t=Math.max(0,los(s,now)),mx=Math.max(p.hi,t)*1.03,l=late(s),pc=x=>(clamp(x/mx,0,1)*100).toFixed(1);
-    const v=p24(s,p),c=chance(v),pct=Math.round(v*100);
-    return`<article class="card bed"><button class="top" data-k="op${esc(s.id)}" data-open="${esc(s.id)}" aria-label="Bed ${s.bed}, ${esc(s.ref)}, open details"><span class="num">${s.bed}<em>${esc(ini(s.surgeon))}</em></span><span><b>${esc(s.ref)}</b><small>${esc(opfull(s))}</small>${dup(s.bed)?'<small class="red">Two patients are recorded in this bed</small>':''}</span><span class="odds" aria-label="${waiting(s)?'Ready, no ward bed':`Ward in 24 hours ${c[1]}, ${pct}%`}"><span><i class="dot ${c[0]}"></i>${waiting(s)?'Ready':(pct<1?'&lt;1':pct)+'%'}</span><small>${waiting(s)?'no ward bed':'ward in 24 h'}</small></span></button>
+    const v=p24(s,p),c=light(s,p),rp=repat(s),pct=Math.round(v*100);
+    return`<article class="card bed"><button class="top" data-k="op${esc(s.id)}" data-open="${esc(s.id)}" aria-label="Bed ${s.bed}, ${esc(s.ref)}, open details"><span class="num">${s.bed}<em>${esc(ini(s.surgeon))}</em></span><span><b>${esc(s.ref)}</b><small>${esc(opfull(s))}</small>${dup(s.bed)?'<small class="red">Two patients are recorded in this bed</small>':''}</span><span class="odds" aria-label="${waiting(s)?'Ready, no ward bed':rp?'Awaiting repatriation to local ICU':`Ward in 24 hours ${c[1]}, ${pct}%`}"><span><i class="dot ${c[0]}"></i>${waiting(s)?'Ready':rp?'Repat':(pct<1?'&lt;1':pct)+'%'}</span><small>${waiting(s)?'no ward bed':rp?'to local ICU':'ward in 24 h'}</small></span></button>
       <div class="track"><i class="rng" style="left:${pc(p.lo)}%;right:${100-pc(p.hi)}%"></i><i class="el" style="width:${pc(t)}%"></i><i class="mid" style="left:${pc(p.m)}%"></i></div>
-      <div class="cap"><span><b>${dur(t)}</b> in${l?', <span class="red">longer than predicted</span>':''}</span><span>${waiting(s)?`Ready since <b>${stamp(readyAt(s))}</b>`:`Out <b>${when(s.in+p.m*HR,now)}</b>`}</span></div>
-      ${stepLine(s)}${togs(s,`<button class="ink" data-k="wd${esc(s.id)}" data-ward="${esc(s.id)}">To ward</button>`)}</article>`}).join('');
+      <div class="cap"><span><b>${dur(t)}</b> in${l?', <span class="red">longer than predicted</span>':''}</span><span>${waiting(s)?`Ready since <b>${stamp(readyAt(s))}</b>`:rp?`Waiting since <b>${stamp(runAt(s,'repat'))}</b>`:`Out <b>${when(s.in+p.m*HR,now)}</b>`}</span></div>
+      ${stepLine(s)}${togs(s,`<button class="ink" data-k="wd${esc(s.id)}" ${exitBtn(s,'')}</button>`)}</article>`}).join('');
   const A=active(),D=A.filter(due).length,T=A.filter(s=>rec(s,today())).length;$('round').hidden=!A.length;
   $('round').innerHTML=`<div><b>Daily update</b><small>${D?`${D} patient${D===1?'':'s'} still to update today`:`All ${T} done for today`}</small></div><button data-k="round" id="go-round" class="${D?'ink':''}">${D?'Start round':'Open'}</button>`;
   const tk=new Set(active().map(s=>s.bed)),F=ALL.filter(b=>!tk.has(b));$('freeb').hidden=!F.length;$('bkey').hidden=!I.length;
@@ -458,7 +460,7 @@ function toggle(id,k){const s=get(id),now=Date.now(),L=(s[k]||[]).map(v=>({...v}
 const perSup=f=>Object.fromEntries(Object.keys(SUP).map(k=>[k,f(k)])),closeIv=(L,t)=>(L||[]).map(v=>v.b?v:{...v,b:Math.max(t,v.a)});
 const ward=id=>leave(id,'ward');
 function leave(id,dest){const s=get(id);if(!s||s.out)return;const out=Math.max(Date.now(),s.in+6e4),was={out:null,dest:null,...perSup(k=>s[k]||[])};
-  close();commit(put(id,{out,dest,...perSup(k=>closeIv(s[k],out))}));toast(`${s.ref}: ${DEST[dest].toLowerCase()} after ${dur((out-s.in)/HR)}.`,()=>back(id,was))}
+  close();commit(put(id,{out,dest,...perSup(k=>closeIv(s[k],out))}));toast(`${s.ref}: ${DEST[dest].toLowerCase().replace(/icu|hdu/,x=>x.toUpperCase())} after ${dur((out-s.in)/HR)}.`,()=>back(id,was))}
 function back(id,was){const s=get(id);if(!s)return;const tk=new Set(active().map(x=>x.bed));let bed=s.bed;if(!bed||tk.has(bed))bed=ALL.find(b=>!tk.has(b));if(!bed)return toast('All 16 beds are taken, so there is nowhere to return this patient.');
   const re=L=>(L||[]).map(v=>v.b===s.out?{...v,b:null}:v);close();commit(put(id,{...(was||{out:null,dest:null,...perSup(k=>re(s[k]))}),bed}));toast(`${s.ref} is back in bed ${bed}.`)}
 
@@ -476,11 +478,11 @@ function detailNc(s){const id=s.id,t=Math.max(0,los(s)),rt=rec(s,today()),pv=rec
     <p class="mute" style="margin:10px 0;font-size:13px">${rt?`Updated ${stamp(rt.at)}.`:'Not updated yet today. Tap all that apply.'}</p>
     <div class="acts">${!rt&&pv?`<button data-same="${esc(id)}">Same as day before</button>`:''}<button data-daily="${esc(id)}">Other days</button></div>
     <h3 style="margin:22px 0 2px">Support times</h3>${timeline(s)}
-    ${waiting(s)?row('Ready for the ward since',stamp(readyAt(s)))+row('Waiting for a bed',dur(t-need(s))):''}${totals(s)}
+    ${waiting(s)?row('Ready for the ward since',stamp(readyAt(s)))+row('Waiting for a bed',dur(t-need(s))):repat(s)?row('Awaiting repat since',stamp(runAt(s,'repat'))):''}${totals(s)}
     ${sumDays(s).length?'<h3 style="margin:20px 0 6px">Days recorded</h3>'+sumDays(s).map(([l,n])=>row(l,n+(n===1?' day':' days'))).join(''):''}
     <p class="mute" style="margin-top:16px;font-size:13px">No forecast: predictions here are for heart surgery only, and this stay does not change them.</p>
     <div class="acts" style="margin-top:20px"><button data-move="${esc(id)}">Move bed</button><button data-edit="${esc(id)}">Edit details</button><button data-other="${esc(id)}">Other outcome</button></div>`,
-    `<div class="foot"><div><small>In ICU</small><span class="num">${dur(t)}</span></div><button class="pri" data-ward="${esc(id)}">To ward now</button></div>`)}
+    `<div class="foot"><div><small>In ICU</small><span class="num">${dur(t)}</span></div><button class="pri" ${exitBtn(s,' now')}</button></div>`)}
 function detail(id){
   const s=get(id);if(!s)return;if(s.nc)return detailNc(s);const m=modelFor(s),p=fc(s),t=Math.max(0,los(s)),pr=proc(s.proc),b=m.b,g0=gap(s),{x}=feats(s,cfg,m.ix,m.flags),g=i=>x.find(f=>f[0]===i)?.[1]||0,f=i=>times(Math.exp(g(i)*b[i])),pct=v=>{v=Math.round(v*100);return v<1?'under 1%':v>99?'over 99%':v+'%'},given=(v,u)=>isNum(v)?v+u:'not entered';
   sheet={kind:'detail',id,day:today()};const rt=rec(s,today()),pv=rec(s,dshift(today(),-1));
@@ -489,14 +491,14 @@ function detail(id){
     <p class="mute" style="margin:10px 0;font-size:13px">${rt?`Updated ${stamp(rt.at)}.`:'Not updated yet today. Tap all that apply.'}</p>
     <div class="acts">${!rt&&pv?`<button data-same="${esc(id)}">Same as day before</button>`:''}<button data-daily="${esc(id)}">Other days</button></div>
     <h3 style="margin:22px 0 2px">Support times</h3>${timeline(s)}
-    ${waiting(s)?`<p style="margin-top:18px">Ready for the ward since</p><p class="num" style="font-size:27.5px">${stamp(readyAt(s))}</p>`:`<p style="margin-top:18px">Likely out</p><p class="num" style="font-size:27.5px">${when(s.in+p.m*HR)}</p>`}
+    ${waiting(s)?`<p style="margin-top:18px">Ready for the ward since</p><p class="num" style="font-size:27.5px">${stamp(readyAt(s))}</p>`:repat(s)?`<p style="margin-top:18px">Awaiting repat to local ICU since</p><p class="num" style="font-size:27.5px">${stamp(runAt(s,'repat'))}</p>`:`<p style="margin-top:18px">Likely out</p><p class="num" style="font-size:27.5px">${when(s.in+p.m*HR)}</p>`}
     <p class="mute" style="margin:6px 0 14px">Total stay about ${dur(p.m)}. 8 in 10 similar patients leave between ${dur(p.lo)} and ${dur(p.hi)}.${g0?` Assumes at least ${g0} h more, for what they still need.`:''}</p>
-    ${waiting(s)?row('Waiting for a bed',dur(t-need(s))):row('Chance of leaving in the next 24 h',pct(1-p.stay(t+24)))+row('Chance of still being here in 48 h',pct(p.stay(t+48)))}${s.pred?row('Predicted on arrival',dur(s.pred.m)):''}${['norad',...MCS].map(k=>s[k]?.length?row(SUP[k]+', total',dur(hoursOn(s,k))):'').join('')}${s.filter?.length?row('Renal replacement, total',dur(hoursOn(s,'filter'))):''}${s.trach?.length?row('Tracheostomy, total',dur(hoursOn(s,'trach'))):''}
+    ${waiting(s)?row('Waiting for a bed',dur(t-need(s))):repat(s)?row('Waiting for repat',dur((Date.now()-runAt(s,'repat'))/HR)):row('Chance of leaving in the next 24 h',pct(1-p.stay(t+24)))+row('Chance of still being here in 48 h',pct(p.stay(t+48)))}${s.pred?row('Predicted on arrival',dur(s.pred.m)):''}${['norad',...MCS].map(k=>s[k]?.length?row(SUP[k]+', total',dur(hoursOn(s,k))):'').join('')}${s.filter?.length?row('Renal replacement, total',dur(hoursOn(s,'filter'))):''}${s.trach?.length?row('Tracheostomy, total',dur(hoursOn(s,'trach'))):''}
     ${sumDays(s).length?'<h3 style="margin:20px 0 6px">Days recorded</h3>'+sumDays(s).map(([l,n])=>row(l,n+(n===1?' day':' days'))).join(''):''}
     <h3 style="margin:20px 0 6px">What drives this</h3>
     ${row('Usual stay, '+esc(pr.name)+(s.opText?' (closest match)':''),dur(pr.hours*Math.exp(b[0]+(b[m.ix['p:'+s.proc]]||0))))}${isNum(s.age)?row('Age, '+s.age,f(16)):''}${s.sex==='f'?row('Female',f(17)):''}${s.redo?row('Redo surgery',f(4)):''}${s.endo?row('Endocarditis',f(10)):''}${row('EuroSCORE II, '+given(s.es,'%'),f(1))}${isOff(s)?row('Off pump','no pump times'):row('Bypass, '+given(s.cpb,' min'),f(2))+row('Cross-clamp, '+given(s.xc,' min'),f(3))+(s.dhca!=null||pr.dhca?row('Deep hypothermic arrest, '+given(s.dhca,' min'),f(11)):'')+(s.acp>0?row('ACP, '+s.acp+' min','not used'):'')+(s.rcp>0?row('RCP, '+s.rcp+' min','not used'):'')}${row(esc(surg(s.surgeon)),times(Math.exp(b[m.ix['s:'+s.surgeon]]||0)))}${[7,8,9].some(g)?row(uname(s.urg)+', compared with usual',times(Math.exp([7,8,9].reduce((t,i)=>t+g(i)*b[i],0)))):''}${[[12,'IABP, pre-op'],[13,'IABP, post-op'],[14,'ECMO, pre-op'],[15,'ECMO, post-op']].map(([i,l])=>g(i)?row(l,f(i)):'').join('')}${g(5)?row('Needed RRT',f(5)):''}${g(6)?row('Tracheostomy',f(6)):''}
     <div class="acts" style="margin-top:20px"><button data-move="${esc(id)}">Move bed</button><button data-edit="${esc(id)}">Edit details</button><button data-other="${esc(id)}">Other outcome</button></div>`,
-    `<div class="foot"><div><small>In ICU</small><span class="num">${dur(t)}</span></div><button class="pri" data-ward="${esc(id)}">To ward now</button></div>`);
+    `<div class="foot"><div><small>In ICU</small><span class="num">${dur(t)}</span></div><button class="pri" ${exitBtn(s,' now')}</button></div>`);
 }
 /* when each support started, stopped and restarted. tret is the page to go back to */
 const TW={iabp:['Inserted','Removed','Reinserted','in'],ecmo:['Started','Stopped','Restarted','on'],norad:['Started','Stopped','Restarted','on'],filter:['Started','Stopped','Restarted','on'],trach:['Inserted','Removed','Reinserted','in']};let tret=null;
@@ -899,6 +901,6 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>({ui:uiState()}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
 </script>
-<script>const PV='stepdown-27';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
+<script>const PV='stepdown-28';{const v=document.getElementById('ver'),b=document.getElementById('newest');v.hidden=false;v.firstElementChild.textContent='Version '+PV.slice(9);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{const r=await fetch('sw.js',{cache:'no-store'}),n=/stepdown-(\d+)/.exec(await r.text())?.[1];if(!r.ok||!n)throw 0;if(n===PV.slice(9)){b.textContent='You have the latest';return}  for(const k of(await caches.keys()).filter(k=>k.startsWith('stepdown')))await(await caches.open(k)).addAll(['./','index.html'].map(f=>new Request(f,{cache:'reload'})));location.reload()}catch{b.textContent='No signal, try again'}finally{b.disabled=false}}}if('serviceWorker'in navigator){const w=navigator.serviceWorker,had=!!w.controller;w.register('sw.js',{updateViaCache:'none'}).then(r=>{const u=()=>{if(!document.hidden)r.update().catch(()=>{})};u();document.addEventListener('visibilitychange',u)}).catch(()=>{});w.addEventListener('controllerchange',async()=>{if(!had||(await caches.keys()).includes(PV))return;const d=document.getElementById('dlg');d&&d.open?d.addEventListener('close',()=>location.reload(),{once:true}):location.reload()})}navigator.storage?.persist?.()</script>
 </body>
 </html>
